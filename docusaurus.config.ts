@@ -14,7 +14,14 @@ const config: Config = {
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
     v4: true, // Improve compatibility with the upcoming Docusaurus v4
-    faster: true,
+    // The v4 flag turns on every Docusaurus Faster option except the one
+    // turned off here. The SWC HTML minifier's native addon must unpack itself
+    // into a cache folder that no other user can write to, a check that fails
+    // on Cloudflare's build machines. Docusaurus falls back to
+    // html-minifier-terser.
+    faster: {
+      swcHtmlMinimizer: false,
+    },
   },
 
   // Production URL. The site is deployed to Cloudflare Workers (see wrangler.jsonc).
