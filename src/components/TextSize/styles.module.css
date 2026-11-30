@@ -1,0 +1,132 @@
+/* A round button in the navbar (beside the color mode toggle on desktop and
+   beside search on phones) that opens a small panel */
+.wrapper {
+  position: relative;
+  display: flex;
+  flex: none;
+  align-items: center;
+  padding: 0 var(--ifm-navbar-item-padding-horizontal);
+}
+
+@media (max-width: 996px) {
+  .wrapper {
+    padding: 0 0.5rem 0 0;
+  }
+
+  /* Docusaurus pins the search container to the right edge on phones with
+     absolute positioning, which would put it on top of this button. Let it
+     flow after the button instead. */
+  :global(.navbar__items--right) > :global([class*="navbarSearchContainer"]) {
+    position: static;
+  }
+}
+
+.toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  color: var(--ifm-navbar-link-color);
+  transition: background-color var(--ifm-transition-fast);
+}
+
+.toggle:hover,
+.toggle[aria-expanded="true"] {
+  background: var(--ifm-color-emphasis-200);
+}
+
+.toggle:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+.panel {
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  right: 0;
+  z-index: var(--ifm-z-index-dropdown);
+  width: 15rem;
+  padding: 0.75rem 0.85rem 0.85rem;
+  border-radius: var(--ifm-global-radius);
+  background: var(--ifm-dropdown-background-color);
+  box-shadow: var(--ifm-global-shadow-md);
+}
+
+.panel[hidden] {
+  display: none;
+}
+
+.panelLegend {
+  margin-bottom: 0.5rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--ifm-color-emphasis-800);
+}
+
+/* Shared size options: a segmented control built on native radio buttons, so
+   arrow keys move between sizes. */
+.fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+.options {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2px;
+  padding: 3px;
+  border-radius: 10px;
+  background: var(--ifm-color-emphasis-200);
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 2.25rem;
+  border-radius: 8px;
+  color: var(--ifm-color-emphasis-700);
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color var(--ifm-transition-fast),
+    color var(--ifm-transition-fast);
+}
+
+.option:hover {
+  color: var(--ifm-color-emphasis-900);
+}
+
+.optionSelected {
+  background: var(--ifm-background-surface-color);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12);
+  color: var(--ifm-color-primary-darker);
+}
+
+[data-theme="dark"] .optionSelected {
+  background: var(--ifm-color-emphasis-100);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+  color: var(--ifm-color-primary);
+}
+
+.option:has(.radio:focus-visible) {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 1px;
+}
+
+.radio,
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}

@@ -2,7 +2,7 @@
 
 .journalContainer {
   color: var(--color-slate-700);
-  font-size: 0.85rem;
+  font-size: 0.85em;
   margin-bottom: 2rem;
 }
 
@@ -124,7 +124,7 @@
 
 @media (max-width: 768px) {
   .journalContainer {
-    font-size: 0.8rem;
+    font-size: 0.8em;
   }
   .headerDate,
   .dateCell {

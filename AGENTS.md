@@ -80,7 +80,8 @@ cpabear-book/
 ├── src/
 │   ├── components/
 │   │   ├── AuditReport/      # Sample auditor's report styled as a signed report on letterhead
-│   │   └── JournalEntry/     # Custom component to render accounting journal entries
+│   │   ├── JournalEntry/     # Custom component to render accounting journal entries
+│   │   └── TextSize/         # "Aa" reader text size control in the navbar
 │   ├── css/
 │   │   └── custom.css        # Global custom CSS, including the home and blueprint page tokens
 │   ├── pages/
@@ -90,6 +91,7 @@ cpabear-book/
 │   └── theme/
 │       ├── CodeBlock/        # Swizzled CodeBlock to intercept `journal` language fences
 │       ├── Mermaid/          # Swizzled Mermaid: serial rendering and click-to-enlarge viewer
+│       ├── NavbarItem/       # Registers custom navbar item types (custom-textSize)
 │       └── SearchBar/        # Pagefind search
 ├── i18n/en/code.json         # Overrides for theme labels (sentence-case admonition titles)
 ├── static/                   # Static assets (images, favicon, `_redirects`)
@@ -195,6 +197,8 @@ These rules apply to every page and component, including the home page, the blue
 
 - **No all-caps labels.** Do not set kickers, badges, tags, eyebrows, subtitles, or headings in all capitals, whether with `text-transform: uppercase`, `font-variant: small-caps`, or typed capitals, unless it is strictly necessary. Use normal casing (sentence case for labels) with the same letter spacing as the surrounding headings or paragraphs, not the wide tracking that usually comes with capitals. Capitals that belong to the text itself, such as acronyms (FAR, PCAOB) and verbatim quotes, are fine.
 - Docusaurus and Infima uppercase admonition headings by default. `src/css/custom.css` turns that off, and `i18n/en/code.json` capitalizes the default admonition labels (`Note`, `Tip`, `Warning`) that appear when an admonition has no custom title. Keep both in place.
+- **Letter spacing.** Body text uses `-0.01em` (`--ifm-letter-spacing-base`) and headings `-0.025em` (`--ifm-letter-spacing-headings`), both in `custom.css`.
+- **Reader text size.** The "Aa" button in the navbar (`src/components/TextSize`) lets readers pick Small, Default, Large, or Extra large. It stores the choice in `localStorage` and sets `data-text-size` on `<html>`, and a `headTags` script in `docusaurus.config.ts` applies it before the page paints, so keep the key and values in sync between the two. `custom.css` sizes chapter text (`.markdown`) as `--cpab-text-base` (16px, or 17px below 996px) times `--cpab-text-scale`, and scales content headings the same way. Only chapter content scales; the navbar, sidebar, and table of contents do not. **Components that render inside chapters must size their text in `em`, not `rem`**, so they follow the reader's choice (`JournalEntry` and `AuditReport` do).
 
 ## Sidebar Configuration
 

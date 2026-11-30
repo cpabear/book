@@ -71,6 +71,20 @@ const config: Config = {
     },
   ],
 
+  // Apply the reader's saved text size before the page paints, so chapter text
+  // does not jump after hydration. Keep the key and values in sync with
+  // src/components/TextSize.
+  headTags: [
+    {
+      tagName: "script",
+      attributes: {},
+      innerHTML:
+        "(function(){try{var s=localStorage.getItem('cpabear-text-size');" +
+        "if(s==='small'||s==='large'||s==='xlarge'){" +
+        "document.documentElement.setAttribute('data-text-size',s);}}catch(e){}})();",
+    },
+  ],
+
   themes: ["@docusaurus/theme-mermaid"],
   markdown: {
     mermaid: true,
@@ -144,6 +158,11 @@ const config: Config = {
         {
           href: "https://github.com/subwaymatch/cpabear-book",
           label: "GitHub",
+          position: "right",
+        },
+        // Reader text size control (src/components/TextSize)
+        {
+          type: "custom-textSize",
           position: "right",
         },
       ],

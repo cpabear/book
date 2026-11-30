@@ -20,7 +20,7 @@
 
   --ifm-font-family-base: "Inter", system-ui, sans-serif;
   --ifm-heading-font-family: "Inter", system-ui, sans-serif;
-  --ifm-letter-spacing-base: -0.02em; /* for body text */
+  --ifm-letter-spacing-base: -0.01em; /* for body text: slightly tight, less than headings */
   --ifm-letter-spacing-headings: -0.025em; /* for headings */
 
   --doc-sidebar-width: 260px;
@@ -68,13 +68,72 @@ h6 {
   letter-spacing: inherit;
 }
 
-/* On phones and tablets (Docusaurus's mobile layout), set the reading text
-   1px larger than the 16px default. Headings, the sidebar, and components
-   sized in rem keep their sizes. */
+/* Chapter text size. The base is 16px, or 17px on phones and tablets
+   (Docusaurus's mobile layout). Readers can scale it with the text size
+   control in the navbar (src/components/TextSize), which sets data-text-size
+   on <html>. Only chapter content scales: its text, headings, and components
+   sized in em. The navbar, sidebar, and table of contents keep their sizes. */
+:root {
+  --cpab-text-base: 1rem;
+  --cpab-text-scale: 1;
+}
+
+html[data-text-size="small"] {
+  --cpab-text-scale: 0.9375;
+}
+
+html[data-text-size="large"] {
+  --cpab-text-scale: 1.125;
+}
+
+html[data-text-size="xlarge"] {
+  --cpab-text-scale: 1.25;
+}
+
 @media (max-width: 996px) {
-  .markdown {
-    font-size: 1.0625rem;
+  :root {
+    --cpab-text-base: 1.0625rem;
   }
+}
+
+.markdown {
+  font-size: calc(var(--cpab-text-base) * var(--cpab-text-scale));
+}
+
+/* Long display formulas scroll sideways instead of being cut off at the edge
+   of narrow screens. The padding keeps tall fractions from being clipped, and
+   the smaller margin keeps the total spacing at KaTeX's default 1em. */
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  margin: 0.5em 0;
+  padding: 0.5em 0;
+}
+
+/* Infima sizes headings with --ifm-hN-font-size, which .markdown overrides on
+   desktop; multiply whatever value applies. */
+.markdown h1 {
+  font-size: calc(var(--ifm-h1-font-size) * var(--cpab-text-scale));
+}
+
+.markdown h2 {
+  font-size: calc(var(--ifm-h2-font-size) * var(--cpab-text-scale));
+}
+
+.markdown h3 {
+  font-size: calc(var(--ifm-h3-font-size) * var(--cpab-text-scale));
+}
+
+.markdown h4 {
+  font-size: calc(var(--ifm-h4-font-size) * var(--cpab-text-scale));
+}
+
+.markdown h5 {
+  font-size: calc(var(--ifm-h5-font-size) * var(--cpab-text-scale));
+}
+
+.markdown h6 {
+  font-size: calc(var(--ifm-h6-font-size) * var(--cpab-text-scale));
 }
 
 .theme-doc-sidebar-menu {
