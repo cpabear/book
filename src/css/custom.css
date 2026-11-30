@@ -58,6 +58,16 @@ h6 {
   letter-spacing: var(--ifm-letter-spacing-headings);
 }
 
+/* Site-wide rule: no all-caps labels. Docusaurus and Infima uppercase
+   admonition headings by default; show them in the casing they are written in,
+   with the same letter spacing as other text. The default admonition labels
+   are capitalized in i18n/en/code.json. */
+.theme-admonition [class*="admonitionHeading"],
+.alert__heading {
+  text-transform: none;
+  letter-spacing: inherit;
+}
+
 .theme-doc-sidebar-menu {
   font-size: 0.9rem; /* default ≈ 1rem (16px) */
   line-height: 1.4;

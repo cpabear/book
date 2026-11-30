@@ -91,6 +91,7 @@ cpabear-book/
 │       ├── CodeBlock/        # Swizzled CodeBlock to intercept `journal` language fences
 │       ├── Mermaid/          # Swizzled Mermaid: serial rendering and click-to-enlarge viewer
 │       └── SearchBar/        # Pagefind search
+├── i18n/en/code.json         # Overrides for theme labels (sentence-case admonition titles)
 ├── static/                   # Static assets (images, favicon, `_redirects`)
 │   └── img/illustrations/    # Home and blueprint page illustrations (WebP, transparent)
 ├── docusaurus.config.ts      # Site configuration (title, navbar, footer, plugins)
@@ -163,7 +164,7 @@ Cr. Common Stock[e] 10,000
 
 ### Sample Auditor's Reports
 
-The `AuditReport` component in `src/components/AuditReport` renders a sample report styled like a signed report on firm letterhead. It is used on the AUD page `sample-audit-reports.mdx`. Pass `standard="aicpa"` (nonissuer) or `standard="pcaob"` (issuer, which adds the tenure line), and write the report body as MDX children. Use `<ReportHeading>` for section headings (they stay out of the page's table of contents) and `<Changed>` (inline) or `<Changed block>` (whole paragraphs) to mark wording that differs from the unmodified report; add `highlightable` to show the Highlight changes button. Sections that repeat across reports live in MDX partials in `_sample-audit-reports/`, which Docusaurus does not publish as pages. Base report wording on the current AU-C and PCAOB illustrations, and escape dollar signs as in the rest of the book.
+The `AuditReport` component in `src/components/AuditReport` renders a sample report styled like a signed report on firm letterhead. It is used on the AUD page `sample-audit-reports.mdx`. On desktop the report sits on a sheet marked only by a soft shadow; on phones it has no box at all and uses the full text column, set off by its letterhead rule and a closing rule. Keep it that way: no outer card, border, or tinted background. Pass `standard="aicpa"` (nonissuer) or `standard="pcaob"` (issuer, which adds the tenure line), and write the report body as MDX children. Use `<ReportHeading>` for section headings (they stay out of the page's table of contents) and `<Changed>` (inline) or `<Changed block>` (whole paragraphs) to mark wording that differs from the unmodified report; add `highlightable` to show the Highlight changes button. Sections that repeat across reports live in MDX partials in `_sample-audit-reports/`, which Docusaurus does not publish as pages. Base report wording on the current AU-C and PCAOB illustrations, and escape dollar signs as in the rest of the book.
 
 ### Writing Style
 
@@ -187,6 +188,13 @@ Because a bare `$` starts math, always escape dollar amounts in prose and tables
 ### Diagrams
 
 Use standard Mermaid syntax in ` ```mermaid ` fences. Readers can click any diagram to open it full screen, but every diagram should still be legible inline. The docs column is about 860px wide on desktop, so prefer left-to-right (`LR`) layouts for trees with many siblings, split large diagrams, and break long labels with `<br/>`.
+
+## Design Rules
+
+These rules apply to every page and component, including the home page, the blueprint guide, and theme overrides.
+
+- **No all-caps labels.** Do not set kickers, badges, tags, eyebrows, subtitles, or headings in all capitals, whether with `text-transform: uppercase`, `font-variant: small-caps`, or typed capitals, unless it is strictly necessary. Use normal casing (sentence case for labels) with the same letter spacing as the surrounding headings or paragraphs, not the wide tracking that usually comes with capitals. Capitals that belong to the text itself, such as acronyms (FAR, PCAOB) and verbatim quotes, are fine.
+- Docusaurus and Infima uppercase admonition headings by default. `src/css/custom.css` turns that off, and `i18n/en/code.json` capitalizes the default admonition labels (`Note`, `Tip`, `Warning`) that appear when an admonition has no custom title. Keep both in place.
 
 ## Sidebar Configuration
 

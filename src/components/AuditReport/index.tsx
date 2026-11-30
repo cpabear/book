@@ -77,7 +77,7 @@ export default function AuditReport({
 
       <div className={styles.toolbar}>
         <span className={styles.toolbarLabel}>
-          <span className={styles.sampleTag}>Sample</span>
+          <span className={styles.sampleTag}>Sample report</span>
           {source && <span className={styles.source}>{source}</span>}
         </span>
         {highlightable && (
