@@ -68,6 +68,15 @@ h6 {
   letter-spacing: inherit;
 }
 
+/* On phones and tablets (Docusaurus's mobile layout), set the reading text
+   1px larger than the 16px default. Headings, the sidebar, and components
+   sized in rem keep their sizes. */
+@media (max-width: 996px) {
+  .markdown {
+    font-size: 1.0625rem;
+  }
+}
+
 .theme-doc-sidebar-menu {
   font-size: 0.9rem; /* default ≈ 1rem (16px) */
   line-height: 1.4;
