@@ -1,0 +1,316 @@
+/* Sample auditor's report: a sheet of firm letterhead resting on a tinted frame. */
+
+.frame {
+  --report-frame-bg: #f1f3ee;
+  --report-frame-line: #dfe3db;
+  --report-paper: #ffffff;
+  --report-ink: #1f2421;
+  --report-ink-soft: #59615b;
+  --report-rule: #d6dad3;
+  --report-accent: #8a5a0b;
+  --report-shadow: 0 1px 2px rgba(20, 32, 25, 0.06),
+    0 10px 28px -14px rgba(20, 32, 25, 0.28);
+  --report-mark: #fdeb8f;
+  --report-mark-block: rgba(253, 235, 143, 0.5);
+  --report-mark-edge: #e3b507;
+
+  margin: 0 0 calc(var(--ifm-leading) * 1.5);
+  padding: 0.6rem 1rem 1.25rem;
+  border: 1px solid var(--report-frame-line);
+  border-radius: 12px;
+  background: var(--report-frame-bg);
+}
+
+[data-theme="dark"] .frame {
+  --report-frame-bg: #141715;
+  --report-frame-line: #2a2f2c;
+  --report-paper: #202422;
+  --report-ink: #e6e9e6;
+  --report-ink-soft: #a3aca5;
+  --report-rule: #39403b;
+  --report-accent: #e9a83c;
+  --report-shadow: 0 1px 2px rgba(0, 0, 0, 0.4),
+    0 12px 30px -14px rgba(0, 0, 0, 0.7);
+  --report-mark: rgba(234, 179, 8, 0.32);
+  --report-mark-block: rgba(234, 179, 8, 0.13);
+  --report-mark-edge: #ca8a04;
+}
+
+/* Toolbar above the sheet */
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding: 0.1rem 0 0.6rem;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  color: var(--report-ink-soft);
+}
+
+.toolbarLabel {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.sampleTag {
+  padding: 0.1rem 0.5rem;
+  border: 1px solid var(--report-frame-line);
+  border-radius: 999px;
+  background: var(--report-paper);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--report-accent);
+}
+
+.highlightToggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.25rem 0.7rem;
+  border: 1px solid var(--report-frame-line);
+  border-radius: 999px;
+  background: var(--report-paper);
+  color: var(--report-ink-soft);
+  font: inherit;
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s, background-color 0.15s;
+}
+
+.highlightToggle:hover {
+  border-color: var(--report-mark-edge);
+  color: var(--report-ink);
+}
+
+.highlightToggle[aria-pressed="true"] {
+  border-color: var(--report-mark-edge);
+  background: var(--report-mark);
+  color: var(--report-ink);
+}
+
+.highlightToggle:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+/* The sheet */
+.paper {
+  padding: 2.5rem 3.25rem 2.75rem;
+  border-radius: 3px;
+  background: var(--report-paper);
+  box-shadow: var(--report-shadow);
+  color: var(--report-ink);
+  font-family: "Source Serif 4", Georgia, Cambria, "Times New Roman", Times,
+    serif;
+  font-size: 0.97rem;
+  line-height: 1.62;
+  letter-spacing: normal;
+  font-optical-sizing: auto;
+}
+
+.paper p {
+  margin: 0 0 0.95em;
+}
+
+.paper ul {
+  margin: 0 0 0.95em;
+  padding-left: 1.6em;
+}
+
+.paper li {
+  margin-bottom: 0.35em;
+}
+
+.paper li > p {
+  margin: 0;
+}
+
+/* Letterhead */
+.letterhead {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 0.9rem;
+  margin-bottom: 2.25rem;
+  border-bottom: 1px solid var(--report-rule);
+}
+
+.firmIdentity {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.firmMark {
+  flex: none;
+  width: 2rem;
+  height: 2rem;
+  fill: none;
+  stroke: var(--report-accent);
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+}
+
+.firmName {
+  font-size: 1.05rem;
+  font-weight: 600;
+  font-variant: small-caps;
+  letter-spacing: 0.06em;
+  line-height: 1.2;
+}
+
+.firmTagline,
+.firmAddress {
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--report-ink-soft);
+}
+
+.firmAddress {
+  text-align: right;
+}
+
+/* Title, addressee, and section headings */
+.paper .title {
+  margin-bottom: 1.5rem;
+  font-size: 1.12rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.paper .addressee {
+  margin-bottom: 1.6rem;
+}
+
+.paper .heading {
+  margin: 1.5rem 0 0.45rem;
+  font-weight: 700;
+}
+
+.paper .subheading {
+  margin-top: 1.1rem;
+  font-style: italic;
+  font-weight: 600;
+}
+
+.body > :first-child {
+  margin-top: 0;
+}
+
+/* Signature block */
+.signatureBlock {
+  margin-top: 2rem;
+}
+
+.signatureBlock p {
+  margin: 0;
+}
+
+.paper .signature {
+  margin-bottom: 0.6rem;
+  font-family: "Mrs Saint Delafield", "Segoe Script", "Brush Script MT",
+    "Snell Roundhand", cursive;
+  font-size: 2.1rem;
+  font-weight: 400;
+  line-height: 1.15;
+  color: var(--report-ink);
+}
+
+/* Changed wording. Spacing stays the same when highlighting is off, so the
+   text does not shift when the reader toggles it. */
+.changed {
+  padding: 0.05em 0.12em;
+  margin: 0 -0.12em;
+  border-radius: 2px;
+  background: transparent;
+  color: inherit;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  transition: background-color 0.15s;
+}
+
+.highlightOn .changed {
+  background: var(--report-mark);
+}
+
+.changedBlock {
+  padding: 0.55rem 0.75rem 0.05rem;
+  margin: 0 -0.75rem 0.95em;
+  border-left: 3px solid transparent;
+  border-radius: 0 3px 3px 0;
+  transition: background-color 0.15s, border-color 0.15s;
+}
+
+.changedBlock > :last-child {
+  margin-bottom: 0.5rem;
+}
+
+.highlightOn .changedBlock {
+  border-left-color: var(--report-mark-edge);
+  background: var(--report-mark-block);
+}
+
+/* A changed block already carries the highlight, so inline marks inside it
+   would double up. */
+.highlightOn .changedBlock .changed {
+  background: transparent;
+}
+
+@media (max-width: 996px) {
+  .paper {
+    padding: 2rem 2rem 2.25rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .frame {
+    padding: 0.5rem 0.5rem 0.75rem;
+    border-radius: 10px;
+  }
+
+  .paper {
+    padding: 1.4rem 1.1rem 1.6rem;
+    font-size: 0.92rem;
+  }
+
+  .letterhead {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.35rem;
+    margin-bottom: 1.6rem;
+  }
+
+  .firmAddress {
+    text-align: left;
+  }
+
+  .changedBlock {
+    padding-left: 0.6rem;
+    padding-right: 0.6rem;
+    margin-left: -0.6rem;
+    margin-right: -0.6rem;
+  }
+}
+
+@media print {
+  .toolbar {
+    display: none;
+  }
+
+  .frame {
+    padding: 0;
+    border: none;
+    background: none;
+  }
+
+  .paper {
+    box-shadow: none;
+  }
+}

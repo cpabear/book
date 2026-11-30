@@ -79,6 +79,7 @@ cpabear-book/
 │   └── tcp/                  # Tax Compliance and Planning pages
 ├── src/
 │   ├── components/
+│   │   ├── AuditReport/      # Sample auditor's report styled as a signed report on letterhead
 │   │   └── JournalEntry/     # Custom component to render accounting journal entries
 │   ├── css/
 │   │   └── custom.css        # Global custom CSS, including the home and blueprint page tokens
@@ -159,6 +160,10 @@ Dr. Cash[a] 10,000
 Cr. Common Stock[e] 10,000
 ```
 ````
+
+### Sample Auditor's Reports
+
+The `AuditReport` component in `src/components/AuditReport` renders a sample report styled like a signed report on firm letterhead. It is used on the AUD page `sample-audit-reports.mdx`. Pass `standard="aicpa"` (nonissuer) or `standard="pcaob"` (issuer, which adds the tenure line), and write the report body as MDX children. Use `<ReportHeading>` for section headings (they stay out of the page's table of contents) and `<Changed>` (inline) or `<Changed block>` (whole paragraphs) to mark wording that differs from the unmodified report; add `highlightable` to show the Highlight changes button. Sections that repeat across reports live in MDX partials in `_sample-audit-reports/`, which Docusaurus does not publish as pages. Base report wording on the current AU-C and PCAOB illustrations, and escape dollar signs as in the rest of the book.
 
 ### Writing Style
 

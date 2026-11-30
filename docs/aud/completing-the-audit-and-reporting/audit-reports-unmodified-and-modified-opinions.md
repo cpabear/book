@@ -1,6 +1,6 @@
 # Audit Reports: Unmodified and Modified Opinions
 
-The auditor's report is the one part of the audit most users ever see, so its wording is tightly prescribed. A reader who knows the standard report can spot in seconds when something is different and what kind of difference it is. This chapter first walks through the standard unmodified report for nonissuers (AICPA standards) and issuers (PCAOB standards), including key audit matters and critical audit matters. It then covers the three modified opinions (qualified, adverse, and disclaimer) and how each changes the report.
+The auditor's report is the one part of the audit most users ever see, so its wording is tightly prescribed. A reader who knows the standard report can spot in seconds when something is different and what kind of difference it is. This chapter first walks through the standard unmodified report for nonissuers (AICPA standards) and issuers (PCAOB standards), including key audit matters and critical audit matters. It then covers the three modified opinions (qualified, adverse, and disclaimer) and how each changes the report. To see each of these reports in full, for both nonissuers and issuers, turn to [Sample Audit Reports](./sample-audit-reports.mdx).
 
 **Issuers** are entities whose securities are registered with the SEC, and their audits follow PCAOB standards. **Nonissuers** are all other entities, and their audits follow the AICPA's Statements on Auditing Standards (GAAS).
 
@@ -84,7 +84,7 @@ If the auditor determines there are no CAMs, the report says so. Communicating a
 
 **Key audit matters (KAMs)**, governed by AU-C 701, are the nonissuer counterpart of CAMs. They are the matters that, in the auditor's professional judgment, were of **most significance** in the audit of the current period, selected from the matters communicated with those charged with governance. Unlike CAMs, KAMs are **optional**: the auditor reports them only when engaged to do so, or when law or regulation requires it.
 
-For each KAM, the auditor describes why it was considered one of the most significant matters, how it was addressed in the audit, and where it is disclosed in the financial statements, if applicable. If the auditor is engaged to report KAMs and concludes there are none, the report says so. The auditor does **not** report KAMs when disclaiming an opinion, because describing individual matters could suggest the auditor obtained more evidence than it did.
+For each KAM, the auditor describes why it was considered one of the most significant matters, how it was addressed in the audit, and where it is disclosed in the financial statements, if applicable. If the auditor is engaged to report KAMs and concludes there are none, the report says so. The auditor does **not** report KAMs when expressing an adverse opinion or disclaiming an opinion, unless law or regulation requires them. With a disclaimer in particular, describing individual matters could suggest the auditor obtained more evidence than it did.
 
 ---
 
@@ -124,7 +124,7 @@ A **disclaimer of opinion** states that the auditor **does not express an opinio
 | Adverse | Adverse Opinion | "...the financial statements do not present fairly..." | Basis for Adverse Opinion |
 | Disclaimer | Disclaimer of Opinion | "We were engaged to audit... we do not express an opinion..." | Basis for Disclaimer of Opinion |
 
-A disclaimer changes more than the opinion. The report states that the auditor was **engaged to audit** the statements rather than that the auditor audited them, omits the statement that the evidence obtained is sufficient and appropriate, and revises the auditor's responsibilities section to explain that the auditor could not obtain sufficient appropriate evidence. Key audit matters are not reported. PCAOB reports follow the same logic under AS 3105, with the reasons for a modification set out in the report.
+A disclaimer changes more than the opinion. The report states that the auditor was **engaged to audit** the statements rather than that the auditor audited them, omits the statement that the evidence obtained is sufficient and appropriate, and revises the auditor's responsibilities section to explain that the auditor could not obtain sufficient appropriate evidence. Key audit matters are not reported. PCAOB reports follow the same logic under AS 3105, with the reasons for a modification set out in the report. [Sample Audit Reports](./sample-audit-reports.mdx) shows every modified report in full, with the changed wording highlighted.
 
 ---
 
