@@ -1,6 +1,7 @@
 /* Journal entry: a small ledger table with no fill. Like chapter tables, it
-   has 1px rules in the text color above and below the header, after each
-   row, and between columns, with open outer edges.
+   has 1px rules in the text color under the header, after each row, and
+   between columns, with open outer edges. The top rule runs only over the
+   Debit and Credit labels (see "Open corner").
 
    Width: every journal shares a preferred width (--journal-width) and grows
    past it only when an account name or amount would otherwise wrap, up to
@@ -66,6 +67,19 @@
 .headerAmount {
   border-top: 1px solid var(--journal-rule);
   font-weight: 600;
+}
+
+/* Open corner: the empty header cells over the date and account columns
+   have no top rule and no line between them, so Debit and Credit read as a
+   header over the amounts. The Debit label keeps the line on its left. The
+   rules stay transparent rather than removed, so the row heights match. */
+.headerDate,
+.headerAccount {
+  border-top-color: transparent;
+}
+
+.headerDate {
+  border-right-color: transparent;
 }
 
 /* Debit and Credit labels sit over the right edge of their amounts */
