@@ -87,6 +87,9 @@ const config: Config = {
     },
   ],
 
+  // Centers wide chapter tables and indents narrow ones (see the module)
+  clientModules: ["./src/clientModules/tableLayout.ts"],
+
   themes: ["@docusaurus/theme-mermaid"],
   markdown: {
     mermaid: true,

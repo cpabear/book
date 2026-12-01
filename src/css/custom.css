@@ -24,7 +24,10 @@
   --cpab-font-body: "Source Serif 4", Georgia, Cambria, "Times New Roman",
     Times, serif;
   --ifm-letter-spacing-base: -0.01em; /* for body text: slightly tight, less than headings */
-  --ifm-letter-spacing-headings: -0.025em; /* for headings */
+  --ifm-letter-spacing-headings: -0.02em; /* for headings */
+  /* Bold is semibold everywhere, headings included (Infima sets heading
+     weight from this variable). Avoid 700 unless it is strictly necessary. */
+  --ifm-font-weight-bold: 600;
 
   --doc-sidebar-width: 260px;
   --ifm-menu-link-padding-vertical: 0.4rem;
@@ -111,12 +114,12 @@ html[data-text-size="xlarge"] {
   font-family: var(--ifm-font-family-base);
 }
 
-/* Bold text, including table headers, is semibold in both fonts. Set here
-   rather than through --ifm-font-weight-bold, which Infima also uses for
-   heading weight. */
+/* Bold text, including table headers, is semibold in both fonts. This
+   matches --ifm-font-weight-bold and covers the browser's own bold defaults. */
 b,
 strong,
-th {
+th,
+.footer__title {
   font-weight: 600;
 }
 
@@ -127,16 +130,28 @@ th {
    cells align to the top so each row reads straight across. A cell given its
    own background (to highlight it) still shows it. */
 .markdown {
-  --cpab-table-rule: #e2e5e9;
-  --cpab-table-rule-strong: #b6bcc3;
+  /* Rules use the text color; the header rule is thicker, not darker. */
+  --cpab-table-rule: var(--ifm-font-color-base);
+  --cpab-table-rule-strong: var(--ifm-font-color-base);
   --ifm-table-border-color: var(--cpab-table-rule);
   --ifm-table-stripe-background: transparent;
   --ifm-table-head-background: transparent;
 }
 
-[data-theme="dark"] .markdown {
-  --cpab-table-rule: #3a3f45;
-  --cpab-table-rule-strong: #6b737d;
+/* Tables take their natural width (wrapping and scrolling as before when
+   they do not fit) and are centered. Tables no wider than half the text
+   column get data-narrow from src/clientModules/tableLayout.ts and sit at the
+   list indent instead. */
+.markdown table {
+  width: fit-content;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.markdown table[data-narrow] {
+  margin-left: var(--ifm-list-left-padding);
+  margin-right: 0;
 }
 
 /* Equal-width digits so amounts line up in right-aligned columns. Body cells
