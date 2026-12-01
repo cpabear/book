@@ -362,6 +362,58 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
   line-height: 1.4;
 }
 
+/* Previous and Next links at the bottom of each page: plain text with no box,
+   padding, or hover background. The "Previous" and "Next" labels are Inter in
+   a quiet gray; the page names are the body serif in the link color, with an
+   underline on hover. Lucide chevrons replace Infima's << and >>
+   (src/theme/PaginatorNavLink). Navigation, so it does not follow the
+   reader's text size. */
+.pagination-nav__link,
+.pagination-nav__link:hover,
+.pagination-nav__link:active {
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  background: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.pagination-nav__sublabel {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.3rem;
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.9375rem;
+  font-weight: 450;
+  color: var(--ifm-color-gray-700);
+}
+
+[data-theme="dark"] .pagination-nav__sublabel {
+  color: var(--ifm-color-gray-600);
+}
+
+.pagination-nav__link--next .pagination-nav__sublabel {
+  justify-content: flex-end;
+}
+
+.pagination-nav__label {
+  font-family: var(--cpab-font-body);
+  font-size: 1.0625rem;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.pagination-nav__link--prev .pagination-nav__label::before,
+.pagination-nav__link--next .pagination-nav__label::after {
+  content: none;
+}
+
+.pagination-nav__link:hover .pagination-nav__label {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+
 /* Design tokens for the home page and the blueprint guide. Both pages wrap
    their content in `.landing` and read every color from these variables. */
 .landing {
