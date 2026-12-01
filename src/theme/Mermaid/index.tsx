@@ -32,6 +32,9 @@ function renderSerially(
 ): Promise<RenderResult> {
   const run = renderQueue.then(async () => {
     const mermaid = await loadMermaid();
+    // Mermaid measures label text to size each node, so load the label font
+    // (the body serif) first; otherwise it measures a fallback font.
+    await document.fonts?.load('16px "Source Serif 4"').catch(() => undefined);
     mermaid.initialize(config);
     try {
       return await mermaid.render(id, text);

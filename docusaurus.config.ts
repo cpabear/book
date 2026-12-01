@@ -116,7 +116,10 @@ const config: Config = {
       theme: { light: "neutral", dark: "dark" },
       options: {
         themeVariables: {
-          fontFamily: "Inter, Arial, sans-serif",
+          // The body serif. Mermaid sizes nodes by measuring labels in this
+          // font, so it must match the CSS (src/css/custom.css).
+          fontFamily:
+            '"Source Serif 4", Georgia, Cambria, "Times New Roman", serif',
         },
       },
     },

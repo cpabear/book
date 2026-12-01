@@ -192,7 +192,7 @@ Because a bare `$` starts math, always escape dollar amounts in prose and tables
 
 ### Diagrams
 
-Use standard Mermaid syntax in ` ```mermaid ` fences. Readers can click any diagram to open it full screen, but every diagram should still be legible inline. The docs column is about 860px wide on desktop, so prefer left-to-right (`LR`) layouts for trees with many siblings, split large diagrams, and break long labels with `<br/>`.
+Use standard Mermaid syntax in ` ```mermaid ` fences. Readers can click any diagram to open it full screen, but every diagram should still be legible inline. Diagrams are centered, with labels in the body serif (set in both `docusaurus.config.ts`, so Mermaid sizes nodes with it, and `custom.css`) and transparent nodes with 1px borders in the text color. To highlight an outcome, color a node with `style X fill:#d9ead3,stroke:#333` (light fills only); such nodes keep their fill and get dark label text in both color modes. The docs column is about 860px wide on desktop, so prefer left-to-right (`LR`) layouts for trees with many siblings, split large diagrams, and break long labels with `<br/>`.
 
 ## Design Rules
 

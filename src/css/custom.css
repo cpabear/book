@@ -192,6 +192,39 @@ th,
     0 0 / 0.75rem 4px repeat-x;
 }
 
+/* Mermaid diagrams. Labels use the body serif (docusaurus.config.ts passes
+   the same font to Mermaid, which sizes nodes with it). Nodes have no fill
+   and a 1px border in the text color, in both themes and in the enlarged
+   view. A node an author colors with `style X fill:...` keeps its fill,
+   which Mermaid writes inline with !important, and gets dark label text,
+   since those fills are light. Edge labels sit on the background color so
+   the lines behind them stay hidden. */
+:root {
+  --cpab-diagram-background: var(--ifm-background-color);
+}
+
+svg[id^="mermaid-svg"] .node .label-container:not([style*="fill"]) {
+  fill: transparent !important;
+  stroke: var(--ifm-font-color-base) !important;
+  stroke-width: 1px !important;
+}
+
+svg[id^="mermaid-svg"] :is(.nodeLabel, .edgeLabel, .node .label) {
+  color: var(--ifm-font-color-base) !important;
+}
+
+svg[id^="mermaid-svg"] .node:has(.label-container[style*="fill"]) .nodeLabel {
+  color: #1c1e21 !important;
+}
+
+svg[id^="mermaid-svg"] :is(.edgeLabel, .edgeLabel p, .labelBkg) {
+  background-color: var(--cpab-diagram-background) !important;
+}
+
+svg[id^="mermaid-svg"] .edgeLabel rect {
+  fill: var(--cpab-diagram-background) !important;
+}
+
 /* Long display formulas scroll sideways instead of being cut off at the edge
    of narrow screens. The padding keeps tall fractions from being clipped, and
    the smaller margin keeps the total spacing at KaTeX's default 1em. */

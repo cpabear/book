@@ -3,8 +3,11 @@
   max-width: 100%;
 }
 
+/* Centered in the text column (Mermaid caps the SVG at its natural width) */
 .container > svg {
+  display: block;
   max-width: 100%;
+  margin: 0 auto;
 }
 
 /* Inline diagram with an enlarge control */
@@ -101,6 +104,8 @@
   border-radius: 12px;
   background: var(--ifm-background-surface-color);
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  /* Edge labels mask the lines behind them with this color */
+  --cpab-diagram-background: var(--ifm-background-surface-color);
 }
 
 /* margin: auto centers small diagrams but, unlike grid or flex centering,
