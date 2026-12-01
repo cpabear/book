@@ -42,7 +42,7 @@ export default function HomeBreadcrumbItem(): React.JSX.Element {
           href={homeHref}
         >
           <Book
-            size="1.1rem"
+            size="0.95rem"
             strokeWidth={1.8}
             aria-hidden="true"
             className={styles.icon}
