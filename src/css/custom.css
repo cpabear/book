@@ -440,6 +440,13 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
   line-height: 1.4;
 }
 
+/* Desktop sidebar: room below the last item, so a long sidebar can scroll it
+   up off the bottom edge of the window. The padding is on the list rather
+   than the scrolling nav, so every browser counts it as scrollable. */
+.theme-doc-sidebar-container .theme-doc-sidebar-menu {
+  padding-bottom: 4rem;
+}
+
 /* Previous and Next links at the bottom of each page: plain text with no box,
    padding, or hover background. The "Previous" and "Next" labels are Inter in
    a quiet gray; the page names are the body serif in the link color, with an
