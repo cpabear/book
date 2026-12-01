@@ -184,6 +184,18 @@ th,
   border-right: none;
 }
 
+/* Section breaks (<hr>): a short centered rule in the text color with
+   generous space around it. The following heading's top margin collapses
+   into this space. The color is set explicitly because browsers give <hr>
+   a gray default color. */
+.markdown hr {
+  width: 4rem;
+  height: 1px;
+  margin: 3.5rem auto;
+  border: 0;
+  background-color: var(--ifm-font-color-base);
+}
+
 /* Long display formulas scroll sideways instead of being cut off at the edge
    of narrow screens. The padding keeps tall fractions from being clipped, and
    the smaller margin keeps the total spacing at KaTeX's default 1em. */
