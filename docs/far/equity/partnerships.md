@@ -51,7 +51,7 @@ Partners share profits and losses according to their **partnership agreement**. 
 Bear, Polar, and Panda are partners in Kodiak Partners. Their agreement provides salary allowances of \$40,000, \$30,000, and \$20,000; interest of 10% on beginning capital balances of \$200,000, \$150,000, and \$100,000; and a residual ratio of 40%, 35%, and 25%. Net income for the year is \$170,000:
 
 | Step | Bear | Polar | Panda | Total |
-|---|---|---|---|---|
+|---|--:|--:|--:|--:|
 | Salary allowances | \$40,000 | \$30,000 | \$20,000 | \$90,000 |
 | Interest (10% of capital) | \$20,000 | \$15,000 | \$10,000 | \$45,000 |
 | Subtotal allocated | \$60,000 | \$45,000 | \$30,000 | \$135,000 |
@@ -196,7 +196,7 @@ Dr. Panda, Capital[e] 18,000
 The partnership pays the \$60,000 of liabilities, leaving cash of \$150,000 (\$30,000 + \$180,000 - \$60,000), which is distributed according to the capital balances:
 
 | Partner | Original Capital | Loss Allocation | Ending Capital and Cash Received |
-|---|---|---|---|
+|---|--:|--:|--:|
 | Bear | \$120,000 | (\$45,000) | \$75,000 |
 | Polar | \$72,000 | (\$27,000) | \$45,000 |
 | Panda | \$48,000 | (\$18,000) | \$30,000 |
@@ -209,7 +209,7 @@ A **capital deficiency** occurs when a partner's capital account has a **debit b
 Change the facts: capital balances are Bear \$130,000, Polar \$80,000, and Panda \$30,000 (still \$240,000 in total), and the noncash assets sell for only \$60,000, a loss of \$210,000:
 
 | Partner | Original Capital | Loss (50:30:20) | Ending Capital |
-|---|---|---|---|
+|---|--:|--:|--:|
 | Bear | \$130,000 | (\$105,000) | \$25,000 |
 | Polar | \$80,000 | (\$63,000) | \$17,000 |
 | Panda | \$30,000 | (\$42,000) | **(\$12,000)** |

@@ -76,7 +76,7 @@ Engineering follow-through and adaptation for a customer are common distractors.
 Bear Co. incurs these costs in Year 1 while developing a new product.
 
 | Cost | Amount | In R&D expense? |
-| --- | --- | --- |
+| --- | --: | --- |
 | Salaries of R&D lab staff | \$400,000 | Yes |
 | Materials consumed in experiments | \$120,000 | Yes |
 | Equipment bought solely for this project (no alternative future use) | \$250,000 | Yes, full cost |
@@ -89,7 +89,7 @@ Bear Co. incurs these costs in Year 1 while developing a new product.
 Depreciation on the multi-use equipment is \$300,000 / 5 = \$60,000. Total R&D expense is:
 
 | Component | Amount |
-| --- | --- |
+| --- | --: |
 | R&D salaries | \$400,000 |
 | Materials consumed | \$120,000 |
 | Equipment with no alternative future use | \$250,000 |
@@ -124,7 +124,7 @@ A related case is an **R&D funding arrangement** (ASC 730-20), in which outside 
 In Year 2, Bear Co. runs two of its own projects and performs one project for a client that owns the results and pays a fixed \$200,000.
 
 | Cost | Project Alpha | Project Beta | Client contract |
-| --- | --- | --- | --- |
+| --- | --: | --: | --: |
 | Personnel | \$200,000 | \$150,000 | \$100,000 |
 | Materials consumed | \$50,000 | \$70,000 | \$40,000 |
 | Depreciation on shared R&D equipment | \$30,000 | \$20,000 | \$10,000 |
@@ -171,7 +171,7 @@ IPR&D acquired in a **business combination** is capitalized even if it has no al
 Polar Inc. acquires 100% of Kodiak Biotech in a business combination for \$8,000,000 cash. The acquisition-date fair values of the identifiable net assets are:
 
 | Item | Fair value |
-| --- | --- |
+| --- | --: |
 | Tangible net assets | \$4,500,000 |
 | Customer relationships (finite-lived) | \$800,000 |
 | IPR&D (a drug in Phase II clinical trials) | \$1,200,000 |

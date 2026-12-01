@@ -142,7 +142,7 @@ Dr. Interest expense 1,800
 The part of a long-term obligation that is due within the next 12 months is classified as a **current liability**. Grizzly Inc. has a \$300,000 term loan requiring annual principal payments of \$60,000. At year-end, it reports:
 
 | Line Item | Amount |
-|---|---|
+|---|--:|
 | Current portion of long-term debt | \$60,000 |
 | Long-term debt (net of current portion) | \$240,000 |
 

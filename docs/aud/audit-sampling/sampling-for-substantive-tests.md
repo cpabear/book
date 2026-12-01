@@ -69,7 +69,7 @@ For each misstatement found, the auditor computes a **projected misstatement**:
 **Example.** Polar Inc.'s receivables total \$5,000,000. Tolerable misstatement is \$150,000, the confidence level is 95%, and no misstatements are expected, so the sample size is 100 and the interval is \$50,000. The auditor finds three overstatements:
 
 | Customer | Recorded | Audited | Misstatement | Tainting | Projected misstatement |
-|---|---|---|---|---|---|
+|---|--:|--:|--:|---|---|
 | A | \$80,000 | \$76,000 | \$4,000 | Not applicable (item exceeds interval) | \$4,000 |
 | B | \$10,000 | \$9,000 | \$1,000 | 10% | 10% × \$50,000 = \$5,000 |
 | C | \$2,000 | \$1,500 | \$500 | 25% | 25% × \$50,000 = \$12,500 |
@@ -147,7 +147,7 @@ The auditor compares the client's recorded amount to the confidence interval aro
 Sloth Security has 3,000 customer accounts ranging from \$100 to \$750,000. The auditor stratifies the population:
 
 | Stratum | Balance range | Number of accounts | Approach |
-|---|---|---|---|
+|---|---|--:|---|
 | 1 | Over \$100,000 | 25 | Test all 25 (individually significant) |
 | 2 | \$10,000 to \$100,000 | 275 | Select a sample |
 | 3 | Under \$10,000 | 2,700 | Select a smaller sample |

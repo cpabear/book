@@ -132,7 +132,7 @@ Cr. Fund Balance (Nonspendable)[e] 75,000
 **Panda Township General Fund, June 30, 20X5.** Total fund balance is \$4,200,000. The township has the following items:
 
 | Item | Amount | Source of constraint |
-|---|---|---|
+|---|--:|---|
 | Inventory of supplies | \$90,000 | Not in spendable form |
 | Prepaid insurance | 35,000 | Not in spendable form |
 | Unspent state grant for road maintenance | 600,000 | State law |
@@ -144,7 +144,7 @@ Cr. Fund Balance (Nonspendable)[e] 75,000
 **Classification:**
 
 | Classification | Components | Amount |
-|---|---|---|
+|---|---|--:|
 | **Nonspendable** | Inventory \$90,000 + prepaid insurance \$35,000 | **\$125,000** |
 | **Restricted** | State road grant \$600,000 + federal grant \$280,000 | **\$880,000** |
 | **Committed** | Fire station ordinance | **\$1,000,000** |

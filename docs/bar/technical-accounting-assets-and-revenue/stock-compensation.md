@@ -105,7 +105,7 @@ Suppose instead the RSUs vested one-third each year (**graded vesting**), so eac
 - **Graded (accelerated) attribution**: each tranche is treated as a separate award and expensed over its own vesting period.
 
 | Year | Tranche 1 (1 year) | Tranche 2 (2 years) | Tranche 3 (3 years) | Graded expense | Straight-line expense |
-| --- | --- | --- | --- | --- | --- |
+| --- | --: | --: | --: | --: | --: |
 | 1 | \$60,000 | \$30,000 | \$20,000 | \$110,000 | \$60,000 |
 | 2 | | \$30,000 | \$20,000 | \$50,000 | \$60,000 |
 | 3 | | | \$20,000 | \$20,000 | \$60,000 |
@@ -142,7 +142,7 @@ A **nonpublic entity** may elect to measure all of its liability-classified awar
 On January 1, Year 1, Polar Inc. grants employees 6,000 cash-settled SARs with a base price of \$30. Each SAR pays the excess of the share price over \$30. The SARs cliff-vest after 3 years. Fair values per SAR are:
 
 | Date | Fair value per SAR |
-| --- | --- |
+| --- | --: |
 | Jan 1, Year 1 (grant) | \$7 |
 | Dec 31, Year 1 | \$9 |
 | Dec 31, Year 2 | \$11 |

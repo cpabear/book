@@ -40,7 +40,7 @@ $$
 **Example: Bear Co.**
 
 | Item | Amount |
-|---|---|
+|---|--:|
 | Net Income | \$240,000 |
 | Interest Expense | \$30,000 |
 | Income Tax Expense | \$60,000 |
@@ -61,7 +61,7 @@ Management often goes a step further and presents "Adjusted EBITDA," which also 
 **Example: Bear Co.**
 
 | Item | Amount |
-|---|---|
+|---|--:|
 | EBITDA | \$390,000 |
 | Add: Restructuring charges | \$50,000 |
 | Add: Stock-based compensation | \$25,000 |
@@ -80,7 +80,7 @@ $$
 **Example: Polar Inc.**
 
 | Item | Amount |
-|---|---|
+|---|--:|
 | Cash Flow from Operations | \$520,000 |
 | Capital Expenditures | (\$180,000) |
 | **Free Cash Flow** | **\$340,000** |
@@ -94,7 +94,7 @@ Both measures try to show sustainable earning power. **Core earnings** remove ga
 **Example: Kodiak Partners**
 
 | Item | Amount |
-|---|---|
+|---|--:|
 | GAAP Net Income | \$180,000 |
 | Less: Gain on sale of subsidiary (after tax) | (\$45,000) |
 | Add: Restructuring charge (after tax) | \$20,000 |
@@ -142,7 +142,7 @@ Non-financial measures track the customers, employees, and operations that produ
 Grizzly Industries tracks the following metrics for the first quarter:
 
 | Metric | Value |
-|---|---|
+|---|--:|
 | Customers at start of Q1 | 2,000 |
 | New customers acquired in Q1 | 350 |
 | Customers at end of Q1 | 2,150 |

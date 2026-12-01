@@ -68,7 +68,7 @@ Because the schedule is RSI, it sits after the notes to the basic financial stat
 **For the Fiscal Year Ended June 30, 20X7**
 
 | | Original Budget | Final Budget | Variance: Original to Final, Increase (Decrease) | Actual (Budgetary Basis) | Variance: Final to Actual, Favorable (Unfavorable) |
-|---|---|---|---|---|---|
+|---|--:|--:|--:|--:|--:|
 | **Revenues:** | | | | | |
 | Property taxes | \$8,000,000 | \$8,000,000 | \$0 | \$8,150,000 | \$150,000 |
 | Sales taxes | 3,500,000 | 3,700,000 | 200,000 | 3,620,000 | (80,000) |
@@ -108,7 +108,7 @@ When the two bases differ, the budgetary schedule must be accompanied by a **rec
 ### Example Reconciliation
 
 | Item | Amount |
-|---|---|
+|---|--:|
 | Net change in fund balance (budgetary basis) | \$1,670,000 |
 | Add: Encumbrances outstanding at year-end (budgetary expenditures, not GAAP expenditures) | 95,000 |
 | Less: Encumbrances outstanding at the beginning of the year (charged to last year's budget, but GAAP expenditures this year when the goods arrived) | (72,000) |

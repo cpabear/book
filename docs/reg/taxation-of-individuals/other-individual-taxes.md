@@ -37,7 +37,7 @@ Tips and overtime are earnings like any other for these taxes. The income tax de
 An **additional 0.9% Medicare tax** applies to wages and self-employment income above a threshold. The thresholds are fixed by statute and are not indexed, so they can be tested.
 
 | Filing Status | Threshold |
-|---|---|
+|---|--:|
 | Married filing jointly | \$250,000 |
 | Married filing separately | \$125,000 |
 | All others (single, HOH, QSS) | \$200,000 |

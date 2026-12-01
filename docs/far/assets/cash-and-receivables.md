@@ -48,7 +48,7 @@ Only the book-side items need journal entries. The bank-side items will clear on
 - a \$450 check to a supplier that Bear recorded as \$540
 
 | Balance per bank | | Balance per books | |
-| --- | --- | --- | --- |
+| --- | --: | --- | --: |
 | Balance, Dec 31 | \$48,000 | Balance, Dec 31 | \$45,860 |
 | Add: deposits in transit | 6,000 | Add: note collected by bank | 1,800 |
 | Less: outstanding checks | (7,500) | Add: error on check (\$540 - \$450) | 90 |
@@ -102,7 +102,7 @@ For current accounts receivable and current contract assets that arise under ASC
 Polar Co. begins the year with a \$5,000 credit balance in the allowance. During the year it writes off \$4,500 of specific accounts and recovers \$500 of an account written off earlier. At December 31, gross accounts receivable are \$200,000, and its aging schedule shows:
 
 | Age | Balance | Expected loss rate | Required allowance |
-| --- | --- | --- | --- |
+| --- | --: | --- | --: |
 | Current | \$150,000 | 1% | \$1,500 |
 | 1-30 days past due | 30,000 | 5% | 1,500 |
 | 31-90 days past due | 15,000 | 10% | 1,500 |
@@ -145,7 +145,7 @@ Polar reports accounts receivable of \$200,000 less an allowance of \$6,000, or 
 A **rollforward** explains how a balance moved from the beginning of the period to the end, and it is a favorite simulation format because it can be used to solve for any one missing amount. The two rollforwards for receivables are:
 
 | Accounts receivable | | Allowance for credit losses | |
-| --- | --- | --- | --- |
+| --- | --: | --- | --: |
 | Beginning balance | \$180,000 | Beginning balance | \$5,000 |
 | Add: credit sales | 900,000 | Add: credit loss expense | 5,000 |
 | Less: write-offs | (4,500) | Less: write-offs | (4,500) |

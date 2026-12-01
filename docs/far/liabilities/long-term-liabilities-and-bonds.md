@@ -150,7 +150,7 @@ Dr. Interest expense           23,070
 New carrying value = \$461,391 + \$3,070 = \$464,461. The schedule continues the same way:
 
 | Period | Beginning Carrying Value | Interest Expense (5%) | Cash Paid (4%) | Discount Amortized | Ending Carrying Value |
-|---|---|---|---|---|---|
+|---|--:|--:|--:|--:|--:|
 | 1 | \$461,391 | \$23,070 | \$20,000 | \$3,070 | \$464,461 |
 | 2 | \$464,461 | \$23,223 | \$20,000 | \$3,223 | \$467,684 |
 | 3 | \$467,684 | \$23,384 | \$20,000 | \$3,384 | \$471,068 |

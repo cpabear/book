@@ -30,7 +30,7 @@ The two kinds of costs are treated differently. **Transaction costs** (such as c
 Bear Co. holds a commodity that trades in two active markets. Neither market is the principal market.
 
 | Market | Price | Transaction Costs | Transport Costs | Net Proceeds |
-|---|---|---|---|---|
+|---|--:|--:|--:|--:|
 | Market A | \$105 | \$3 | \$2 | \$100 |
 | Market B | \$103 | \$1 | \$1 | \$101 |
 

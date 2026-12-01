@@ -151,7 +151,7 @@ Ask two questions. First: is it an interfund service at external prices between 
 Bear City has these interfund transactions during the year. The water utility and the transit system are enterprise funds (business-type activities). The General Fund, debt service fund, and special revenue fund are governmental.
 
 | # | Transaction | Amount |
-|---|-------------|--------|
+|---|-------------|-------:|
 | 1 | General Fund lends cash to the Water Utility Fund, repayable next year | \$100,000 |
 | 2 | Water Utility Fund bills the General Fund for water at standard rates | \$75,000 |
 | 3 | General Fund transfers an operating subsidy to the Transit Fund | \$300,000 |
@@ -242,7 +242,7 @@ Cr. Transfer Out to Debt Service Fund 400,000
 The due to and due from amounts from transactions 1 and 2 become internal balances. Governmental activities have a net internal receivable of \$25,000 (\$100,000 lent less \$75,000 owed for water), and business-type activities have the matching \$25,000 payable.
 
 | Line | Governmental activities | Business-type activities | Total |
-|------|------------------------|-------------------------|----------------|
+|------|------------------------|------------------------:|---------------:|
 | Internal balances (statement of net position) | \$25,000 | (\$25,000) | \$0 |
 | Transfers (statement of activities) | (\$300,000) | \$300,000 | \$0 |
 | Transfer between General Fund and Debt Service Fund | Eliminated | | |

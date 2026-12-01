@@ -157,7 +157,7 @@ Consolidated net income belongs to two groups of owners, so the income statement
 Continue the Bear Co. and Polar Co. acquisition from the [Business Combinations](./business-combinations.md) chapter: Bear owns 80%, and Polar's equipment was stepped up by \$100,000 at acquisition. Assume the equipment has a remaining life of 10 years, Polar reports net income of \$100,000 for the year, and the \$6,000 of upstream unrealized profit computed above is still in Bear's inventory:
 
 | Item | Amount |
-|---|---|
+|---|--:|
 | Polar's reported net income | \$100,000 |
 | Less: depreciation of the equipment step-up (\$100,000 ÷ 10) | (10,000) |
 | Less: unrealized profit on upstream sale | (6,000) |
@@ -167,7 +167,7 @@ Continue the Bear Co. and Polar Co. acquisition from the [Business Combinations]
 If consolidated net income is \$500,000, the consolidated income statement ends:
 
 | Line Item | Amount |
-|---|---|
+|---|--:|
 | **Consolidated net income** | **\$500,000** |
 | Less: Net income attributable to the noncontrolling interest | (16,800) |
 | **Net income attributable to Bear Co.** | **\$483,200** |

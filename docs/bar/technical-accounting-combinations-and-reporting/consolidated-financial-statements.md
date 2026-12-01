@@ -114,7 +114,7 @@ Losses are attributed to the NCI even if that drives the NCI balance below zero.
 Bear Co. owns 80% of Sloth Security. This year, Bear Co.'s own operations earn \$500,000 and Sloth earns \$200,000, with no intercompany items. The NCI's share is 20% × \$200,000 = \$40,000.
 
 | | Amount |
-| --- | --- |
+| --- | --: |
 | Consolidated net income | \$700,000 |
 | Less: net income attributable to the NCI | (\$40,000) |
 | **Net income attributable to Bear Co.** | **\$660,000** |
@@ -177,7 +177,7 @@ The direction of the adjustment is intuitive: when the foreign currency weakens 
 Bear Co. owns 100% of Grizzly Ltd., a U.K. subsidiary whose functional currency is the British pound. Rates for Year 2, in U.S. dollars per pound:
 
 | Rate | Dollars per pound |
-| --- | --- |
+| --- | --: |
 | January 1, Year 2 | \$1.25 |
 | December 31, Year 2 | \$1.20 |
 | Weighted average, Year 2 | \$1.22 |
@@ -195,7 +195,7 @@ Grizzly's Year 2 figures in pounds: total assets £960,000, total liabilities £
 **Step 4: Balance sheet.**
 
 | Account | Pounds | Rate | Dollars |
-| --- | --- | --- | --- |
+| --- | --- | --- | --: |
 | Total assets | £960,000 | \$1.20 current | \$1,152,000 |
 | Total liabilities | £400,000 | \$1.20 current | \$480,000 |
 | Common stock | £200,000 | \$1.50 historical | \$300,000 |
@@ -206,7 +206,7 @@ Grizzly's Year 2 figures in pounds: total assets £960,000, total liabilities £
 **Step 6: Translation adjustment for Year 2.** AOCI moved from a \$55,000 debit to an \$81,000 debit, so the Year 2 adjustment in OCI is a **\$26,000 loss**. You can confirm it directly by applying each rate change to the items it affected:
 
 | Source | Calculation | Effect |
-| --- | --- | --- |
+| --- | --- | --: |
 | Beginning net assets | £500,000 × (\$1.20 - \$1.25) | (\$25,000) |
 | Net income | £80,000 × (\$1.20 - \$1.22) | (\$1,600) |
 | Dividends | -£20,000 × (\$1.20 - \$1.23) | \$600 |
@@ -219,13 +219,13 @@ The loss makes sense: the pound weakened during the year, so Grizzly's net asset
 The year's translation adjustment appears in OCI, and the cumulative amount appears in AOCI within equity:
 
 | Consolidated statement of comprehensive income (partial) | Amount |
-| --- | --- |
+| --- | --: |
 | Net income | \$97,600 |
 | Other comprehensive loss: foreign currency translation adjustment | (\$26,000) |
 | **Comprehensive income** | **\$71,600** |
 
 | Equity attributable to Grizzly in consolidation | Amount |
-| --- | --- |
+| --- | --: |
 | Common stock | \$300,000 |
 | Retained earnings | \$453,000 |
 | AOCI (translation adjustment) | (\$81,000) |
@@ -272,7 +272,7 @@ The balancing figure is a **remeasurement gain or loss**, and it is reported in 
 Bear Co. owns 100% of Panda Industries, a subsidiary in Mexico that keeps its books in pesos (MXN). Panda sells mainly to U.S. customers and is financed in dollars by Bear Co., so its functional currency is the U.S. dollar.
 
 | Rate | Dollars per peso |
-| --- | --- |
+| --- | --: |
 | Current (December 31) | \$0.055 |
 | When fixed assets were bought | \$0.065 |
 | When ending inventory was bought | \$0.060 |
@@ -280,7 +280,7 @@ Bear Co. owns 100% of Panda Industries, a subsidiary in Mexico that keeps its bo
 | Weighted average for the year | \$0.058 |
 
 | Balance sheet | Pesos | Rate | Dollars |
-| --- | --- | --- | --- |
+| --- | --- | --- | --: |
 | Cash | MXN 2,000,000 | \$0.055 current | \$110,000 |
 | Accounts receivable | MXN 3,000,000 | \$0.055 current | \$165,000 |
 | Inventory at cost | MXN 4,000,000 | \$0.060 historical | \$240,000 |
@@ -293,7 +293,7 @@ Bear Co. owns 100% of Panda Industries, a subsidiary in Mexico that keeps its bo
 | Beginning retained earnings | | From last year | \$297,500 |
 
 | Income statement | Pesos | Rate | Dollars |
-| --- | --- | --- | --- |
+| --- | --- | --- | --: |
 | Revenues | MXN 12,000,000 | \$0.058 average | \$696,000 |
 | Cost of goods sold | MXN 7,000,000 | \$0.060 historical | (\$420,000) |
 | Depreciation | MXN 1,000,000 | \$0.065 historical | (\$65,000) |

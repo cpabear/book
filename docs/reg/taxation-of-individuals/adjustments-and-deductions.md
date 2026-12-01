@@ -249,7 +249,7 @@ The deductible loss is computed in four steps:
 **Example:** A federally declared tornado damages Victor's home, which has a basis of \$300,000. The home's FMV falls by \$40,000, and insurance pays \$25,000. Victor's AGI is \$90,000.
 
 | Step | Amount |
-|---|---|
+|---|--:|
 | Loss (lesser of \$40,000 FMV decline or \$300,000 basis) | \$40,000 |
 | Less: insurance reimbursement | (\$25,000) |
 | Less: \$100 per-event floor | (\$100) |

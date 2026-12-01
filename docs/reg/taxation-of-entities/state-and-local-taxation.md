@@ -79,7 +79,7 @@ Most states have moved away from equal weighting. Some **double-weight the sales
 Polar Co. operates in several states and has \$2,000,000 of apportionable business income. It also has \$100,000 of nonbusiness interest income, allocable to its commercial domicile, which is State A. Its factors for State A are:
 
 | Factor | State A | Everywhere | Ratio |
-|--------|----------|-------------------|-------|
+|--------|---------:|------------------:|-------|
 | Property | \$3,000,000 | \$10,000,000 | 30% |
 | Payroll | \$1,500,000 | \$5,000,000 | 30% |
 | Sales | \$4,000,000 | \$8,000,000 | 50% |

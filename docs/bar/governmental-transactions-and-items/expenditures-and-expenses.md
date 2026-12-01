@@ -143,7 +143,7 @@ When the government-wide statements are prepared, governmental fund expenditures
 Bear City's General Fund reports these expenditures:
 
 | Item | Expenditure |
-|---|---|
+|---|--:|
 | Salaries | \$2,000,000 |
 | Supplies (purchase method) | 300,000 |
 | Capital outlay (equipment) | 400,000 |
@@ -159,7 +159,7 @@ Additional information:
 - The compensated absences liability rose by \$60,000, none of which has matured.
 
 | Adjustment | Amount |
-|---|---|
+|---|--:|
 | Total fund expenditures | \$3,050,000 |
 | Remove capital outlay | (400,000) |
 | Add depreciation | 180,000 |

@@ -42,7 +42,7 @@ Dr. Net identifiable assets    450,000
 Bear Co. acquires 80% of Polar Co. on January 1 for **\$640,000** of consideration. The fair value of the 20% NCI is **\$160,000**. Polar Co.'s balances at acquisition are:
 
 | Account | Book Value | Fair Value |
-|---|---|---|
+|---|--:|--:|
 | Total assets | \$700,000 | \$850,000 |
 | Total liabilities | \$200,000 | \$200,000 |
 | **Net assets** | **\$500,000** | **\$650,000** |

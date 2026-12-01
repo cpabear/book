@@ -44,7 +44,7 @@ GASB 34 requires a reconciliation from **total governmental fund balances** to *
 **Grizzly County: Reconciliation of the Governmental Funds Balance Sheet to the Statement of Net Position, June 30, 20X5**
 
 | Item | Amount |
-|---|---|
+|---|--:|
 | **Total governmental fund balances** | **\$12,400,000** |
 | Capital assets used in governmental activities (cost \$85,000,000, less accumulated depreciation \$32,000,000) | 53,000,000 |
 | Deferred outflows of resources related to pensions | 2,100,000 |
@@ -73,7 +73,7 @@ A parallel reconciliation converts the **net change in fund balances** for the y
 **Grizzly County: Reconciliation of the Statement of Revenues, Expenditures, and Changes in Fund Balances to the Statement of Activities, Year Ended June 30, 20X5**
 
 | Item | Amount |
-|---|---|
+|---|--:|
 | **Net change in fund balances, total governmental funds** | **\$1,800,000** |
 | Capital outlay reported as expenditures | 6,200,000 |
 | Depreciation expense | (3,400,000) |

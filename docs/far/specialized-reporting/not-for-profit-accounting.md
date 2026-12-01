@@ -323,7 +323,7 @@ The \$80,000 loss is reported in **net assets with donor restrictions**, and the
 Bear Valley Hospital has gross charges of \$5,000,000, contractual adjustments of \$1,200,000, and \$150,000 it expects not to collect from self-pay patients at the time of service. Charity care at standard rates would have been \$300,000.
 
 | Line | Amount |
-|---|---|
+|---|--:|
 | Gross patient charges | \$5,000,000 |
 | Less: contractual adjustments | (\$1,200,000) |
 | Less: implicit price concessions | (\$150,000) |
@@ -338,7 +338,7 @@ The \$300,000 of charity care is excluded from revenue entirely and disclosed at
 Bruin Community Foundation reports the following activity for the year ended December 31:
 
 | Transaction | Amount | Classification |
-|---|---|---|
+|---|--:|---|
 | Unrestricted contributions received | \$800,000 | Without donor restrictions |
 | Donor-restricted contribution for scholarships | \$200,000 | With donor restrictions |
 | Scholarships awarded (satisfying the restriction; expense included in program services) | \$120,000 | Release from restrictions |
@@ -351,7 +351,7 @@ Bruin Community Foundation reports the following activity for the year ended Dec
 **Bruin Community Foundation: Statement of Activities (simplified)**
 
 | | Without Donor Restrictions | With Donor Restrictions | Total |
-|---|---|---|---|
+|---|--:|--:|--:|
 | Contributions | \$800,000 | \$200,000 | \$1,000,000 |
 | Investment return | 45,000 | (30,000) | 15,000 |
 | Net assets released from restrictions | 120,000 | (120,000) | 0 |

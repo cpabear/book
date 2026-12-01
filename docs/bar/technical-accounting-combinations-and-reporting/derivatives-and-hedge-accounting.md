@@ -208,7 +208,7 @@ Cr. Interest Expense 20,000
 ```
 
 | | Year 1 | Year 2 |
-| --- | --- | --- |
+| --- | --- | --: |
 | Interest on the loan | \$80,000 | \$100,000 |
 | Reclassified from AOCI | | (\$20,000) |
 | **Net interest expense** | **\$80,000** | **\$80,000** |

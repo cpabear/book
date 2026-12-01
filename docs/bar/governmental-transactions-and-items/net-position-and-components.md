@@ -59,7 +59,7 @@ $$
 Bear City reports:
 
 | Item | Amount |
-|---|---|
+|---|--:|
 | Capital assets, at cost | \$50,000,000 |
 | Accumulated depreciation | 18,000,000 |
 | Bonds payable, all issued for capital projects | 22,000,000 |
@@ -209,7 +209,7 @@ The restatement appears as an adjustment to beginning net position, displayed fo
 **Bear City governmental activities, December 31, 20X4.**
 
 | Item | Amount |
-|---|---|
+|---|--:|
 | Capital assets, at cost | \$85,000,000 |
 | Accumulated depreciation | 32,000,000 |
 | Other assets (cash, investments, receivables) | 14,500,000 |
@@ -226,7 +226,7 @@ Other assets include \$5,000,000 of unspent bond proceeds restricted for constru
 ### Step 1: Total Net Position
 
 | | Amount |
-|---|---|
+|---|--:|
 | Capital assets, net (\$85,000,000 - \$32,000,000) | \$53,000,000 |
 | Other assets | 14,500,000 |
 | **Total assets** | **67,500,000** |
@@ -268,7 +268,7 @@ $$
 $$
 
 | Component | Amount |
-|---|---|
+|---|--:|
 | Net investment in capital assets | \$19,650,000 |
 | Restricted | 3,000,000 |
 | Unrestricted | (18,700,000) |

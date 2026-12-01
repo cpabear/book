@@ -69,7 +69,7 @@ Ten years of data are not required on day one. A government builds the schedules
 ### Example: Schedule of Changes in Net Pension Liability (Three Years Accumulated)
 
 | | Year 3 | Year 2 | Year 1 |
-|---|---|---|---|
+|---|--:|--:|--:|
 | **Total pension liability** | | | |
 | Service cost | \$2,400,000 | \$2,300,000 | \$2,200,000 |
 | Interest | 3,600,000 | 3,400,000 | 3,200,000 |

@@ -74,7 +74,7 @@ The statement of changes ends with the net increase (decrease) in fiduciary net 
 **Bear City Employees' Pension Trust Fund, Trial Balance, June 30, 20X7**
 
 | Account | Debit | Credit |
-|---|---|---|
+|---|--:|--:|
 | Cash | \$2,500,000 | |
 | Investments (fair value) | 48,000,000 | |
 | Accrued Interest Receivable | 350,000 | |
@@ -97,7 +97,7 @@ To prepare the statements, sort the accounts: the asset and liability accounts g
 **Bear City Employees' Pension Trust Fund, Statement of Fiduciary Net Position, June 30, 20X7**
 
 | | Amount |
-|---|---|
+|---|--:|
 | **Assets** | |
 | Cash | \$2,500,000 |
 | Investments, at fair value | 48,000,000 |
@@ -115,7 +115,7 @@ To prepare the statements, sort the accounts: the asset and liability accounts g
 **Bear City Employees' Pension Trust Fund, Statement of Changes in Fiduciary Net Position, Year Ended June 30, 20X7**
 
 | | Amount |
-|---|---|
+|---|--:|
 | **Additions:** | |
 | Employer contributions | \$3,600,000 |
 | Employee contributions | 1,800,000 |

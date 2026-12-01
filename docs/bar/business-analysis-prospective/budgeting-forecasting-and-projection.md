@@ -86,7 +86,7 @@ Bear Co. is preparing a cash budget for the second quarter (April through June) 
 **Step 1: Cash collections**
 
 | Source | April | May | June |
-|---|---|---|---|
+|---|--:|--:|--:|
 | Current month sales (60%) | \$120,000 | \$144,000 | \$156,000 |
 | Prior month sales (35%) | \$63,000 | \$70,000 | \$84,000 |
 | **Total collections** | **\$183,000** | **\$214,000** | **\$240,000** |
@@ -94,7 +94,7 @@ Bear Co. is preparing a cash budget for the second quarter (April through June) 
 **Step 2: Cash disbursements**
 
 | Item | April | May | June |
-|---|---|---|---|
+|---|--:|--:|--:|
 | Purchases (50% of next month's sales) | \$120,000 | \$130,000 | \$130,000 |
 | Fixed operating expenses (cash portion) | \$35,000 | \$35,000 | \$35,000 |
 | **Total disbursements** | **\$155,000** | **\$165,000** | **\$165,000** |
@@ -102,7 +102,7 @@ Bear Co. is preparing a cash budget for the second quarter (April through June) 
 **Step 3: Cash budget summary**
 
 | Line | April | May | June |
-|---|---|---|---|
+|---|--:|--:|--:|
 | Beginning cash balance | \$25,000 | \$53,000 | \$102,000 |
 | Add: Total collections | \$183,000 | \$214,000 | \$240,000 |
 | Less: Total disbursements | (\$155,000) | (\$165,000) | (\$165,000) |
@@ -211,7 +211,7 @@ A 10% drop in price cuts operating income by **50%**. Profit is highly sensitive
 What-if analysis changes **several inputs together**. Management often models a best case, a most likely case, and a worst case.
 
 | Scenario | Units Sold | Price | Variable Cost | Fixed Cost | Operating Income |
-|---|---|---|---|---|---|
+|---|--:|--:|--:|--:|--:|
 | **Best case** | 12,000 | \$52 | \$29 | \$100,000 | \$176,000 |
 | **Most likely** | 10,000 | \$50 | \$30 | \$100,000 | \$100,000 |
 | **Worst case** | 8,000 | \$47 | \$32 | \$105,000 | \$15,000 |

@@ -163,7 +163,7 @@ $$
 **Kodiak County governmental activities capital assets, June 30, 20X5:**
 
 | Category | Cost | Accumulated depreciation or amortization | Net |
-|---|---|---|---|
+|---|--:|---|--:|
 | Land | \$4,500,000 | N/A | \$4,500,000 |
 | Buildings | 28,000,000 | (\$8,400,000) | 19,600,000 |
 | Improvements other than buildings | 6,200,000 | (2,480,000) | 3,720,000 |
