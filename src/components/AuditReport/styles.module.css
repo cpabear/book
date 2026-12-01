@@ -38,6 +38,7 @@
   justify-content: space-between;
   gap: 0.5rem 1rem;
   margin-bottom: 0.9rem;
+  font-family: var(--ifm-font-family-base);
   font-size: 0.85rem;
   line-height: 1.4;
   color: var(--report-ink-soft);
@@ -89,8 +90,7 @@
   border-radius: 4px;
   box-shadow: var(--report-shadow);
   color: var(--report-ink);
-  font-family: "Source Serif 4", Georgia, Cambria, "Times New Roman", Times,
-    serif;
+  font-family: var(--cpab-font-body);
   font-size: 0.97em;
   line-height: 1.62;
   letter-spacing: normal;

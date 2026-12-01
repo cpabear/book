@@ -20,6 +20,9 @@
 
   --ifm-font-family-base: "Inter", system-ui, sans-serif;
   --ifm-heading-font-family: "Inter", system-ui, sans-serif;
+  /* Body text in chapters. Headings and interface text stay in Inter. */
+  --cpab-font-body: "Source Serif 4", Georgia, Cambria, "Times New Roman",
+    Times, serif;
   --ifm-letter-spacing-base: -0.01em; /* for body text: slightly tight, less than headings */
   --ifm-letter-spacing-headings: -0.025em; /* for headings */
 
@@ -97,7 +100,24 @@ html[data-text-size="xlarge"] {
 }
 
 .markdown {
+  font-family: var(--cpab-font-body);
   font-size: calc(var(--cpab-text-base) * var(--cpab-text-scale));
+}
+
+/* Controls inside chapters (tabs, buttons) stay in the interface font.
+   Headings already use --ifm-heading-font-family. */
+.markdown .tabs,
+.markdown button {
+  font-family: var(--ifm-font-family-base);
+}
+
+/* Bold text, including table headers, is semibold in both fonts. Set here
+   rather than through --ifm-font-weight-bold, which Infima also uses for
+   heading weight. */
+b,
+strong,
+th {
+  font-weight: 600;
 }
 
 /* Long display formulas scroll sideways instead of being cut off at the edge

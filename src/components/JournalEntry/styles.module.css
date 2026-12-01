@@ -2,6 +2,8 @@
 
 .journalContainer {
   color: var(--color-slate-700);
+  /* A ledger table, so it keeps the interface font rather than the body serif */
+  font-family: var(--ifm-font-family-base);
   font-size: 0.85em;
   margin-bottom: 2rem;
 }

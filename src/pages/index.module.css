@@ -504,8 +504,10 @@
   color: var(--land-ink-2);
 }
 
+/* The excerpt previews a chapter, so its paragraphs use the chapter body font */
 .sampleBody p {
   margin: 0 0 0.85rem;
+  font-family: var(--cpab-font-body);
 }
 
 .sampleBody strong {
