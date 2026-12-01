@@ -165,21 +165,14 @@ export default function JournalEntry({
             .map((p) => p.value)
             .join("");
 
-          // MODIFICATION: Build class names instead of using inline styles
           const accountCellClasses = clsx(styles.accountCell, {
             [styles.isCreditRow]: entry.isCreditRow,
             [styles.isDebitRow]: entry.isDebitRow,
-            [styles.firstRow]: index === 0,
-            [styles.entryRowSeparator]: index > 0,
-            [styles.lastRow]: index === entries.length - 1,
           });
 
           const amountCellClasses = clsx(styles.amountCell, {
             [styles.isCreditRow]: entry.isCreditRow,
             [styles.isDebitRow]: entry.isDebitRow,
-            [styles.firstRow]: index === 0,
-            [styles.entryRowSeparator]: index > 0,
-            [styles.lastRow]: index === entries.length - 1,
           });
 
           return (
