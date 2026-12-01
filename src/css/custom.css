@@ -167,6 +167,9 @@ th,
   border-bottom-width: 1px;
 }
 
+/* Headers default to the left instead of the browser's centered default. A
+   column aligned in Markdown (|---:|) sets an inline style on its header,
+   which wins, so amount headers sit right-aligned over their numbers. */
 .markdown table th {
   font-family: var(--ifm-font-family-base);
   font-size: 0.94em;
