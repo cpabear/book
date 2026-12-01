@@ -123,23 +123,19 @@ th,
   font-weight: 600;
 }
 
-/* Chapter tables: no fills or stripes, and no outer left or right border or
-   padding, so the first column lines up with the text around the table.
-   Light rules separate the rows and columns, and a stronger rule sits under
-   the header. Header cells use the interface font and sit on that rule; body
-   cells align to the top so each row reads straight across. A cell given its
-   own background (to highlight it) still shows it. */
+/* Chapter tables: no fills or stripes. 1px rules in the text color
+   separate the rows and columns; the outer left and right edges have no rule.
+   Header cells use the interface font and sit on the header rule; body cells
+   align to the top so each row reads straight across. A cell given its own
+   background (to highlight it) still shows it. */
 .markdown {
-  /* Rules use the text color; the header rule is thicker, not darker. */
-  --cpab-table-rule: var(--ifm-font-color-base);
-  --cpab-table-rule-strong: var(--ifm-font-color-base);
-  --ifm-table-border-color: var(--cpab-table-rule);
+  --ifm-table-border-color: var(--ifm-font-color-base);
   --ifm-table-stripe-background: transparent;
   --ifm-table-head-background: transparent;
 }
 
-/* Tables take their natural width (wrapping and scrolling as before when
-   they do not fit) and are centered. Tables no wider than half the text
+/* Tables take their natural width (wrapping and scrolling when they do not
+   fit) and are centered. Tables no wider than half the text
    column get data-narrow from src/clientModules/tableLayout.ts and sit at the
    list indent instead. */
 .markdown table {
@@ -166,8 +162,9 @@ th,
   vertical-align: top;
 }
 
+/* Infima draws a 2px rule under the header; keep every rule at 1px. */
 .markdown table thead tr {
-  border-bottom: 2px solid var(--cpab-table-rule-strong);
+  border-bottom-width: 1px;
 }
 
 .markdown table th {
@@ -180,13 +177,11 @@ th,
 .markdown table th:first-child,
 .markdown table td:first-child {
   border-left: none;
-  padding-left: 0;
 }
 
 .markdown table th:last-child,
 .markdown table td:last-child {
   border-right: none;
-  padding-right: 0;
 }
 
 /* Long display formulas scroll sideways instead of being cut off at the edge
