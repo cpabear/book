@@ -122,16 +122,44 @@ th {
 
 /* Chapter tables: no fills or stripes, and no outer left or right border or
    padding, so the first column lines up with the text around the table.
-   Horizontal rules separate the header and the rows, and vertical rules
-   separate the columns. A cell given its own background (to highlight it)
-   still shows it. */
+   Light rules separate the rows and columns, and a stronger rule sits under
+   the header. Header cells use the interface font and sit on that rule; body
+   cells align to the top so each row reads straight across. A cell given its
+   own background (to highlight it) still shows it. */
 .markdown {
+  --cpab-table-rule: #e2e5e9;
+  --cpab-table-rule-strong: #b6bcc3;
+  --ifm-table-border-color: var(--cpab-table-rule);
   --ifm-table-stripe-background: transparent;
   --ifm-table-head-background: transparent;
 }
 
+[data-theme="dark"] .markdown {
+  --cpab-table-rule: #3a3f45;
+  --cpab-table-rule-strong: #6b737d;
+}
+
+/* Equal-width digits so amounts line up in right-aligned columns. Body cells
+   only: in Inter (the header font) this setting also widens hyphens. */
+.markdown table td {
+  font-variant-numeric: tabular-nums;
+}
+
+.markdown table th,
+.markdown table td {
+  padding: 0.55rem 0.75rem;
+  vertical-align: top;
+}
+
+.markdown table thead tr {
+  border-bottom: 2px solid var(--cpab-table-rule-strong);
+}
+
 .markdown table th {
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.94em;
   text-align: left;
+  vertical-align: bottom;
 }
 
 .markdown table th:first-child,
