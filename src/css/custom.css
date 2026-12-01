@@ -222,9 +222,16 @@ th,
    and a 1px border in the text color, in both themes and in the enlarged
    view. A node an author colors with `style X fill:...` keeps its fill,
    which Mermaid writes inline with !important, and gets dark label text,
-   since those fills are light. Edge labels sit on the background color so
-   the lines behind them stay hidden. */
+   since those fills are light. Edge labels sit on the background color, with
+   a small halo, so the lines behind them stay hidden. */
+/* Infima's --ifm-background-color is transparent in light mode, so the
+   label background is set explicitly for each mode. The enlarged view
+   overrides it with its own surface color. */
 :root {
+  --cpab-diagram-background: #fff;
+}
+
+[data-theme="dark"] {
   --cpab-diagram-background: var(--ifm-background-color);
 }
 
@@ -248,6 +255,16 @@ svg[id^="mermaid-svg"] :is(.edgeLabel, .edgeLabel p, .labelBkg) {
 
 svg[id^="mermaid-svg"] .edgeLabel rect {
   fill: var(--cpab-diagram-background) !important;
+}
+
+/* A small halo in the background color, so a line passing close to a label
+   stops short of the letters. The label's foreignObject must not clip it. */
+svg[id^="mermaid-svg"] .labelBkg {
+  box-shadow: 0 0 0 4px var(--cpab-diagram-background);
+}
+
+svg[id^="mermaid-svg"] .edgeLabel foreignObject {
+  overflow: visible;
 }
 
 /* Long display formulas scroll sideways instead of being cut off at the edge
