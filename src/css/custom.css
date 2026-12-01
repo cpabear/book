@@ -355,6 +355,58 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
   }
 }
 
+/* Desktop sidebar scrollbar: a thin rounded thumb in a quiet gray on a clear
+   track, with no arrow buttons. It widens and darkens while hovered or
+   dragged, and its 10px gutter stays the grab area. Infima's thin-scrollbar
+   sets scrollbar-width: thin, which makes Chromium ignore the
+   ::-webkit-scrollbar styles and draw its own thin scrollbar (with arrow
+   buttons on Windows), so browsers that support those styles get
+   scrollbar-width reset, and Firefox gets the standard properties. */
+.theme-doc-sidebar-container .thin-scrollbar {
+  --cpab-scrollbar-thumb: var(--ifm-color-gray-400);
+  --cpab-scrollbar-thumb-hover: var(--ifm-color-gray-600);
+}
+
+[data-theme="dark"] .theme-doc-sidebar-container .thin-scrollbar {
+  --cpab-scrollbar-thumb: var(--ifm-color-gray-700);
+  --cpab-scrollbar-thumb-hover: var(--ifm-color-gray-600);
+}
+
+@supports selector(::-webkit-scrollbar) {
+  .theme-doc-sidebar-container .thin-scrollbar {
+    scrollbar-width: auto;
+    scrollbar-color: auto;
+  }
+
+  .theme-doc-sidebar-container .thin-scrollbar::-webkit-scrollbar {
+    width: 10px;
+  }
+
+  .theme-doc-sidebar-container .thin-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .theme-doc-sidebar-container .thin-scrollbar::-webkit-scrollbar-thumb {
+    border: 3px solid transparent;
+    border-radius: 10px;
+    background-color: var(--cpab-scrollbar-thumb);
+    background-clip: content-box;
+  }
+
+  .theme-doc-sidebar-container .thin-scrollbar::-webkit-scrollbar-thumb:hover,
+  .theme-doc-sidebar-container .thin-scrollbar::-webkit-scrollbar-thumb:active {
+    border-width: 2px;
+    background-color: var(--cpab-scrollbar-thumb-hover);
+  }
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  .theme-doc-sidebar-container .thin-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: var(--cpab-scrollbar-thumb) transparent;
+  }
+}
+
 /* Sidebar category chevrons: lucide's chevron-down, drawn as a mask so CSS
    sets its color, at the menu text size (1em) instead of Infima's larger
    Material icon. It points down when a category is open and right when it
