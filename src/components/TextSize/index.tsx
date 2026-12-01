@@ -1,47 +1,63 @@
-import React, { useCallback, useEffect, useId, useRef, useState } from "react";
+import React, {
+  useCallback,
+  useEffect,
+  useId,
+  useRef,
+  useState,
+  type CSSProperties,
+} from "react";
 import clsx from "clsx";
 import { ALargeSmall } from "lucide-react";
 import styles from "./styles.module.css";
 
-// Reader text size control. The choice is stored in localStorage and applied as
-// a data-text-size attribute on <html>; src/css/custom.css turns that into a
-// scale factor for chapter text. A script in docusaurus.config.ts applies the
-// saved size before the page paints, so keep STORAGE_KEY and the size values
-// in sync with it.
+// Reader text size control: a slider with seven stops from 90% to 150%.
+// The choice is stored in localStorage and applied as the --cpab-text-scale
+// custom property on <html>, which src/css/custom.css uses to size chapter
+// text. A script in docusaurus.config.ts applies the saved size before the
+// page paints, so keep STORAGE_KEY, the stops, and the legacy mapping in sync
+// with it.
 
 export const STORAGE_KEY = "cpabear-text-size";
 const CHANGE_EVENT = "cpabear-text-size-change";
+const SCALE_PROPERTY = "--cpab-text-scale";
 
-type TextSize = "small" | "default" | "large" | "xlarge";
+const STOPS = [0.9, 1, 1.1, 1.2, 1.3, 1.4, 1.5];
+const DEFAULT_INDEX = 1;
 
-const SIZES: { value: TextSize; label: string; glyph: string }[] = [
-  { value: "small", label: "Small", glyph: "0.75rem" },
-  { value: "default", label: "Default", glyph: "0.92rem" },
-  { value: "large", label: "Large", glyph: "1.1rem" },
-  { value: "xlarge", label: "Extra large", glyph: "1.3rem" },
-];
+// Values saved by the earlier four-preset control
+const LEGACY_VALUES: Record<string, number> = {
+  small: 0.9,
+  large: 1.1,
+  xlarge: 1.3,
+};
 
-function isTextSize(value: unknown): value is TextSize {
-  return SIZES.some((size) => size.value === value);
+function stopIndex(value: string | null): number {
+  if (!value) return DEFAULT_INDEX;
+  const scale = LEGACY_VALUES[value] ?? parseFloat(value);
+  const index = STOPS.findIndex((stop) => Math.abs(stop - scale) < 0.001);
+  return index === -1 ? DEFAULT_INDEX : index;
 }
 
-function readTextSize(): TextSize {
-  const value = document.documentElement.dataset.textSize;
-  return isTextSize(value) ? value : "default";
+function readIndex(): number {
+  return stopIndex(
+    document.documentElement.style.getPropertyValue(SCALE_PROPERTY).trim() ||
+      null,
+  );
 }
 
-function applyTextSize(size: TextSize): void {
+function applyIndex(index: number): void {
   const root = document.documentElement;
-  if (size === "default") {
-    delete root.dataset.textSize;
+  const scale = STOPS[index];
+  if (index === DEFAULT_INDEX) {
+    root.style.removeProperty(SCALE_PROPERTY);
   } else {
-    root.dataset.textSize = size;
+    root.style.setProperty(SCALE_PROPERTY, String(scale));
   }
   try {
-    if (size === "default") {
+    if (index === DEFAULT_INDEX) {
       localStorage.removeItem(STORAGE_KEY);
     } else {
-      localStorage.setItem(STORAGE_KEY, size);
+      localStorage.setItem(STORAGE_KEY, String(scale));
     }
   } catch {
     // Storage can be unavailable (private browsing); the size still applies
@@ -50,17 +66,15 @@ function applyTextSize(size: TextSize): void {
   window.dispatchEvent(new CustomEvent(CHANGE_EVENT));
 }
 
-function useTextSize(): [TextSize, (size: TextSize) => void] {
-  // Render "default" on the server and first client render, then read the
+function useTextSizeIndex(): [number, (index: number) => void] {
+  // Render the default on the server and first client render, then read the
   // real value, so hydration matches.
-  const [size, setSize] = useState<TextSize>("default");
+  const [index, setIndex] = useState(DEFAULT_INDEX);
 
   useEffect(() => {
-    const sync = () => setSize(readTextSize());
+    const sync = () => setIndex(readIndex());
     const syncFromStorage = (event: StorageEvent) => {
-      if (event.key !== STORAGE_KEY) return;
-      const value = event.newValue;
-      applyTextSize(isTextSize(value) ? value : "default");
+      if (event.key === STORAGE_KEY) applyIndex(stopIndex(event.newValue));
     };
     sync();
     window.addEventListener(CHANGE_EVENT, sync);
@@ -71,57 +85,21 @@ function useTextSize(): [TextSize, (size: TextSize) => void] {
     };
   }, []);
 
-  return [size, applyTextSize];
+  return [index, applyIndex];
 }
 
-function SizeOptions({
-  size,
-  onChange,
-  legendClassName,
-}: {
-  size: TextSize;
-  onChange: (size: TextSize) => void;
-  legendClassName?: string;
-}): React.JSX.Element {
-  const name = useId();
-  return (
-    <fieldset className={styles.fieldset}>
-      <legend className={legendClassName}>Text size</legend>
-      <div className={styles.options}>
-        {SIZES.map((option) => (
-          <label
-            key={option.value}
-            className={clsx(
-              styles.option,
-              size === option.value && styles.optionSelected,
-            )}
-            title={option.label}
-          >
-            <input
-              type="radio"
-              className={styles.radio}
-              name={name}
-              value={option.value}
-              checked={size === option.value}
-              onChange={() => onChange(option.value)}
-            />
-            <span aria-hidden="true" style={{ fontSize: option.glyph }}>
-              A
-            </span>
-            <span className={styles.visuallyHidden}>{option.label}</span>
-          </label>
-        ))}
-      </div>
-    </fieldset>
-  );
+function percent(index: number): string {
+  return `${Math.round(STOPS[index] * 100)}%`;
 }
 
 function TextSizeButton(): React.JSX.Element {
-  const [size, setSize] = useTextSize();
+  const [index, setIndex] = useTextSizeIndex();
   const [open, setOpen] = useState(false);
   const wrapperRef = useRef<HTMLDivElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
+  const sliderRef = useRef<HTMLInputElement>(null);
   const panelId = useId();
+  const labelId = useId();
 
   const close = useCallback((returnFocus: boolean) => {
     setOpen(false);
@@ -130,6 +108,8 @@ function TextSizeButton(): React.JSX.Element {
 
   useEffect(() => {
     if (!open) return;
+    // Move focus to the slider so arrow keys work right away
+    sliderRef.current?.focus();
     const onPointerDown = (event: PointerEvent) => {
       if (!wrapperRef.current?.contains(event.target as Node)) close(false);
     };
@@ -143,6 +123,8 @@ function TextSizeButton(): React.JSX.Element {
       document.removeEventListener("keydown", onKeyDown);
     };
   }, [open, close]);
+
+  const fill = `${(index / (STOPS.length - 1)) * 100}%`;
 
   return (
     <div className={styles.wrapper} ref={wrapperRef}>
@@ -159,11 +141,58 @@ function TextSizeButton(): React.JSX.Element {
         <ALargeSmall size={22} strokeWidth={1.8} aria-hidden="true" />
       </button>
       <div id={panelId} className={styles.panel} hidden={!open}>
-        <SizeOptions
-          size={size}
-          onChange={setSize}
-          legendClassName={styles.panelLegend}
-        />
+        <div className={styles.panelHeader}>
+          <span id={labelId} className={styles.panelLegend}>
+            Text size
+          </span>
+          <span className={styles.value} aria-hidden="true">
+            {percent(index)}
+          </span>
+        </div>
+
+        <div className={styles.sliderRow}>
+          <span className={styles.glyphSmall} aria-hidden="true">
+            A
+          </span>
+          <div className={styles.sliderTrack}>
+            <input
+              ref={sliderRef}
+              type="range"
+              className={styles.slider}
+              min={0}
+              max={STOPS.length - 1}
+              step={1}
+              value={index}
+              aria-labelledby={labelId}
+              aria-valuetext={percent(index)}
+              style={{ "--fill": fill } as CSSProperties}
+              onChange={(event) => setIndex(Number(event.target.value))}
+            />
+            <div className={styles.ticks} aria-hidden="true">
+              {STOPS.map((stop, i) => (
+                <span
+                  key={stop}
+                  className={clsx(
+                    styles.tick,
+                    i === DEFAULT_INDEX && styles.tickDefault,
+                  )}
+                />
+              ))}
+            </div>
+          </div>
+          <span className={styles.glyphLarge} aria-hidden="true">
+            A
+          </span>
+        </div>
+
+        <button
+          type="button"
+          className={styles.reset}
+          disabled={index === DEFAULT_INDEX}
+          onClick={() => setIndex(DEFAULT_INDEX)}
+        >
+          Reset to 100%
+        </button>
       </div>
     </div>
   );

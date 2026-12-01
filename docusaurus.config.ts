@@ -80,10 +80,13 @@ const config: Config = {
     {
       tagName: "script",
       attributes: {},
+      // Accepts the slider's stops (0.9 to 1.5) and the earlier presets.
       innerHTML:
         "(function(){try{var s=localStorage.getItem('cpabear-text-size');" +
-        "if(s==='small'||s==='large'||s==='xlarge'){" +
-        "document.documentElement.setAttribute('data-text-size',s);}}catch(e){}})();",
+        "var v={small:0.9,large:1.1,xlarge:1.3}[s]||parseFloat(s);" +
+        "if(v>=0.9&&v<=1.5&&v!==1){" +
+        "document.documentElement.style.setProperty('--cpab-text-scale',String(v));}" +
+        "}catch(e){}})();",
     },
   ],
 

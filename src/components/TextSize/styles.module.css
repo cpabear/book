@@ -47,8 +47,8 @@
   top: calc(100% + 0.5rem);
   right: 0;
   z-index: var(--ifm-z-index-dropdown);
-  width: 15rem;
-  padding: 0.75rem 0.85rem 0.85rem;
+  width: 16rem;
+  padding: 0.8rem 0.9rem 0.75rem;
   border-radius: var(--ifm-global-radius);
   background: var(--ifm-dropdown-background-color);
   box-shadow: var(--ifm-global-shadow-md);
@@ -58,75 +58,170 @@
   display: none;
 }
 
-.panelLegend {
-  margin-bottom: 0.5rem;
+.panelHeader {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 0.6rem;
   font-size: 0.85rem;
+}
+
+.panelLegend {
   font-weight: 600;
   color: var(--ifm-color-emphasis-800);
 }
 
-/* Shared size options: a segmented control built on native radio buttons, so
-   arrow keys move between sizes. */
-.fieldset {
-  min-width: 0;
-  margin: 0;
-  padding: 0;
-  border: none;
+.value {
+  font-variant-numeric: tabular-nums;
+  color: var(--ifm-color-emphasis-700);
 }
 
-.options {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 2px;
-  padding: 3px;
-  border-radius: 10px;
-  background: var(--ifm-color-emphasis-200);
+/* Slider with a small and a large A on either side */
+.sliderRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
 }
 
-.option {
+.glyphSmall,
+.glyphLarge {
+  flex: none;
+  /* Line up with the slider track, not the tick row below it */
+  height: 1.5rem;
   display: flex;
   align-items: center;
-  justify-content: center;
-  height: 2.25rem;
-  border-radius: 8px;
-  color: var(--ifm-color-emphasis-700);
   font-weight: 600;
   line-height: 1;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.glyphSmall {
+  font-size: 0.75rem;
+}
+
+.glyphLarge {
+  font-size: 1.15rem;
+}
+
+.sliderTrack {
+  flex: 1;
+  min-width: 0;
+}
+
+/* The range input. The filled part of the track runs up to the thumb
+   (--fill is set inline). Thumb: 18px. */
+.slider {
+  display: block;
+  width: 100%;
+  height: 1.5rem;
+  margin: 0;
+  background: transparent;
   cursor: pointer;
-  transition: background-color var(--ifm-transition-fast),
-    color var(--ifm-transition-fast);
+  -webkit-appearance: none;
+  appearance: none;
+  --track-fill: var(--ifm-color-primary);
+  --track-rest: var(--ifm-color-emphasis-300);
 }
 
-.option:hover {
-  color: var(--ifm-color-emphasis-900);
+.slider::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 2px;
+  background: linear-gradient(
+    to right,
+    var(--track-fill) var(--fill),
+    var(--track-rest) var(--fill)
+  );
 }
 
-.optionSelected {
-  background: var(--ifm-background-surface-color);
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12);
-  color: var(--ifm-color-primary-darker);
+.slider::-moz-range-track {
+  height: 4px;
+  border-radius: 2px;
+  background: linear-gradient(
+    to right,
+    var(--track-fill) var(--fill),
+    var(--track-rest) var(--fill)
+  );
 }
 
-[data-theme="dark"] .optionSelected {
-  background: var(--ifm-color-emphasis-100);
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+.slider::-webkit-slider-thumb {
+  width: 18px;
+  height: 18px;
+  margin-top: -7px;
+  border: 2px solid var(--ifm-dropdown-background-color);
+  border-radius: 50%;
+  background: var(--ifm-color-primary);
+  box-shadow: 0 0 0 1px var(--ifm-color-primary);
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border: 2px solid var(--ifm-dropdown-background-color);
+  border-radius: 50%;
+  background: var(--ifm-color-primary);
+  box-shadow: 0 0 0 1px var(--ifm-color-primary);
+}
+
+.slider:focus {
+  outline: none;
+}
+
+.slider:focus-visible::-webkit-slider-thumb {
+  box-shadow:
+    0 0 0 1px var(--ifm-color-primary),
+    0 0 0 4px color-mix(in srgb, var(--ifm-color-primary) 30%, transparent);
+}
+
+.slider:focus-visible::-moz-range-thumb {
+  box-shadow:
+    0 0 0 1px var(--ifm-color-primary),
+    0 0 0 4px color-mix(in srgb, var(--ifm-color-primary) 30%, transparent);
+}
+
+/* One tick per stop, centered under each thumb position (the thumb's center
+   travels from 9px to the width minus 9px). The default stop is taller. */
+.ticks {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 8px;
+}
+
+.tick {
+  width: 2px;
+  height: 5px;
+  border-radius: 1px;
+  background: var(--ifm-color-emphasis-400);
+}
+
+.tickDefault {
+  height: 8px;
+  background: var(--ifm-color-emphasis-700);
+}
+
+.reset {
+  display: block;
+  margin: 0.55rem 0 0 auto;
+  padding: 0.15rem 0;
+  border: none;
+  background: none;
+  font: inherit;
+  font-size: 0.8rem;
   color: var(--ifm-color-primary);
+  cursor: pointer;
 }
 
-.option:has(.radio:focus-visible) {
+.reset:hover:not(:disabled) {
+  text-decoration: underline;
+}
+
+.reset:disabled {
+  color: var(--ifm-color-emphasis-500);
+  cursor: default;
+}
+
+.reset:focus-visible {
   outline: 2px solid var(--ifm-color-primary);
-  outline-offset: 1px;
-}
-
-.radio,
-.visuallyHidden {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  margin: -1px;
-  padding: 0;
-  overflow: hidden;
-  clip: rect(0 0 0 0);
-  white-space: nowrap;
-  border: 0;
+  outline-offset: 2px;
 }

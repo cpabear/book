@@ -75,25 +75,14 @@ h6 {
 }
 
 /* Chapter text size. The base is 16px, or 17px on phones and tablets
-   (Docusaurus's mobile layout). Readers can scale it with the text size
-   control in the navbar (src/components/TextSize), which sets data-text-size
-   on <html>. Only chapter content scales: its text, headings, and components
-   sized in em. The navbar, sidebar, and table of contents keep their sizes. */
+   (Docusaurus's mobile layout). Readers can scale it from 90% to 150% with
+   the text size slider in the navbar (src/components/TextSize), which sets
+   --cpab-text-scale inline on <html>. Only chapter content scales: its text,
+   headings, and components sized in em. The navbar, sidebar, and table of
+   contents keep their sizes. */
 :root {
   --cpab-text-base: 1rem;
   --cpab-text-scale: 1;
-}
-
-html[data-text-size="small"] {
-  --cpab-text-scale: 0.9375;
-}
-
-html[data-text-size="large"] {
-  --cpab-text-scale: 1.125;
-}
-
-html[data-text-size="xlarge"] {
-  --cpab-text-scale: 1.25;
 }
 
 @media (max-width: 996px) {
