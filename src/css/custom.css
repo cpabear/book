@@ -89,14 +89,22 @@ h6 {
   font-size: 0.95em;
 }
 
+.theme-admonition [class*="admonitionHeading"]:not(:last-child) {
+  margin-bottom: 0.55em;
+}
+
 .theme-admonition [class*="admonitionIcon"] {
   display: flex;
   margin-right: 0;
 }
 
+/* Lucide outline icons (src/theme/Admonition/Icon) in the admonition's
+   text color. Docusaurus fills its own icons, so the fill is turned off. */
 .theme-admonition [class*="admonitionIcon"] svg {
   width: 1.1em;
   height: 1.1em;
+  fill: none;
+  stroke: currentColor;
 }
 
 /* Chapter text size. The base is 16px, or 17px on phones and tablets
