@@ -94,11 +94,36 @@ function MermaidDiagram({ value }: Props): React.JSX.Element | null {
 }
 
 // A Mermaid diagram with an "Enlarge" control that opens it at full size in
-// an overlay, where it can be zoomed and scrolled.
+// an overlay, where it can be zoomed and scrolled. The control (and clicking
+// the diagram) is offered only when the diagram is drawn smaller than its
+// natural size to fit the column; a diagram already shown in full needs no
+// enlarged view.
 export default function Mermaid(props: Props): React.JSX.Element {
   const figureRef = useRef<HTMLDivElement>(null);
   const expandButtonRef = useRef<HTMLButtonElement>(null);
   const [source, setSource] = useState<SVGSVGElement | null>(null);
+  const [scaledDown, setScaledDown] = useState(false);
+
+  // Compare the drawn width with the diagram's natural width (its viewBox).
+  // The figure resizes when the diagram renders and when the column width
+  // changes, so observing it covers both.
+  useEffect(() => {
+    const figure = figureRef.current;
+    if (!figure) return;
+    const update = () => {
+      const svg = figure.querySelector<SVGSVGElement>(
+        `.${MermaidContainerClassName} svg`,
+      );
+      const natural = svg?.viewBox.baseVal?.width ?? 0;
+      setScaledDown(
+        !!svg && natural > 0 && svg.getBoundingClientRect().width < natural - 1,
+      );
+    };
+    update();
+    const observer = new ResizeObserver(update);
+    observer.observe(figure);
+    return () => observer.disconnect();
+  }, []);
 
   const open = useCallback(() => {
     // The diagram renders client-side, so it may not exist yet.
@@ -115,7 +140,11 @@ export default function Mermaid(props: Props): React.JSX.Element {
 
   return (
     <div className={styles.figure} ref={figureRef}>
-      <div className={styles.diagram} onClick={open} title="Click to enlarge">
+      <div
+        className={scaledDown ? styles.zoomable : undefined}
+        onClick={scaledDown ? open : undefined}
+        title={scaledDown ? "Click to enlarge" : undefined}
+      >
         <ErrorBoundary
           fallback={(params) => (
             <ErrorBoundaryErrorMessageFallback {...params} />
@@ -124,16 +153,18 @@ export default function Mermaid(props: Props): React.JSX.Element {
           <MermaidDiagram {...props} />
         </ErrorBoundary>
       </div>
-      <button
-        ref={expandButtonRef}
-        type="button"
-        className={styles.expandButton}
-        onClick={open}
-        aria-label="Enlarge diagram"
-        title="Enlarge diagram"
-      >
-        <Maximize2 size={16} aria-hidden="true" />
-      </button>
+      {scaledDown && (
+        <button
+          ref={expandButtonRef}
+          type="button"
+          className={styles.expandButton}
+          onClick={open}
+          aria-label="Enlarge diagram"
+          title="Enlarge diagram"
+        >
+          <Maximize2 size={16} aria-hidden="true" />
+        </button>
+      )}
       {source && <ZoomOverlay source={source} onClose={close} />}
     </div>
   );

@@ -16,7 +16,8 @@
   margin-bottom: var(--ifm-leading);
 }
 
-.diagram {
+/* Set only when the diagram is drawn smaller than its natural size */
+.zoomable {
   cursor: zoom-in;
 }
 
