@@ -74,6 +74,31 @@ h6 {
   letter-spacing: inherit;
 }
 
+/* Admonitions: a little more space around them, a heading slightly larger
+   than Docusaurus's fixed 14px (in em, so it follows the reader's text size),
+   and an icon about the height of the heading text instead of 1.6 times it */
+.theme-admonition {
+  margin-top: 1.75em;
+  margin-bottom: 1.75em;
+}
+
+.theme-admonition [class*="admonitionHeading"] {
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+  font-size: 0.95em;
+}
+
+.theme-admonition [class*="admonitionIcon"] {
+  display: flex;
+  margin-right: 0;
+}
+
+.theme-admonition [class*="admonitionIcon"] svg {
+  width: 1.1em;
+  height: 1.1em;
+}
+
 /* Chapter text size. The base is 16px, or 17px on phones and tablets
    (Docusaurus's mobile layout). Readers can scale it from 90% to 150% with
    the text size slider in the navbar (src/components/TextSize), which sets
