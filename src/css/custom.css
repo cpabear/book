@@ -184,16 +184,20 @@ th,
   border-right: none;
 }
 
-/* Section breaks (<hr>): a short centered rule in the text color with
-   generous space around it. The following heading's top margin collapses
-   into this space. The color is set explicitly because browsers give <hr>
-   a gray default color. */
+/* Section breaks (<hr>): three small centered dots in the text color, like
+   a printed section break, with generous space around them. The following
+   heading's top margin collapses into this space. */
 .markdown hr {
-  width: 4rem;
-  height: 1px;
+  width: 2.25rem;
+  height: 4px;
   margin: 3.5rem auto;
   border: 0;
-  background-color: var(--ifm-font-color-base);
+  background: radial-gradient(
+      circle,
+      var(--ifm-font-color-base) 1.6px,
+      transparent 2.1px
+    )
+    0 0 / 0.75rem 4px repeat-x;
 }
 
 /* Long display formulas scroll sideways instead of being cut off at the edge
