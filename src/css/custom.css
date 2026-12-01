@@ -120,19 +120,14 @@ th {
   font-weight: 600;
 }
 
-/* Chapter tables: no fills, stripes, or vertical borders, and no outer cell
+/* Chapter tables: no fills or stripes, and no outer left or right border or
    padding, so the first column lines up with the text around the table.
-   Horizontal rules separate the header and the rows. A cell given its own
-   background (to highlight it) still shows it. */
+   Horizontal rules separate the header and the rows, and vertical rules
+   separate the columns. A cell given its own background (to highlight it)
+   still shows it. */
 .markdown {
   --ifm-table-stripe-background: transparent;
   --ifm-table-head-background: transparent;
-}
-
-.markdown table th,
-.markdown table td {
-  border-left: none;
-  border-right: none;
 }
 
 .markdown table th {
@@ -141,11 +136,13 @@ th {
 
 .markdown table th:first-child,
 .markdown table td:first-child {
+  border-left: none;
   padding-left: 0;
 }
 
 .markdown table th:last-child,
 .markdown table td:last-child {
+  border-right: none;
   padding-right: 0;
 }
 
