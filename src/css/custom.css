@@ -317,23 +317,35 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
 }
 
 /* Sidebar and breadcrumbs: no backgrounds. The current page is marked by
-   its color alone, and a hovered item turns the link color, as table of
-   contents links do. The two Infima variables cover every hover background
-   in both: menu links, carets, collapsible categories, and breadcrumb
-   links. The breadcrumbs' book icon and section crumb come from
+   the link color alone. Other links rest in the menu gray and move to the
+   full text color on hover (white in dark mode), a quiet cue that does not
+   look like the current page. The two Infima variables cover every hover
+   background in both: menu links, carets, collapsible categories, and
+   breadcrumb links. The breadcrumbs' book icon and section crumb come from
    src/theme/DocBreadcrumbs/Items/Home. */
 :root {
   --ifm-menu-color-background-hover: transparent;
   --ifm-breadcrumb-item-background-active: transparent;
+  --cpab-nav-hover-color: var(--ifm-font-color-base);
+}
+
+[data-theme="dark"] {
+  --cpab-nav-hover-color: var(--ifm-color-white);
 }
 
 .menu__link--active:not(.menu__link--sublist) {
   background-color: transparent;
 }
 
-.menu__link:hover,
+/* Infima is in a cascade layer, so this unlayered rule would beat its color
+   for the current crumb; leave that one out. */
+.breadcrumbs__item:not(.breadcrumbs__item--active) .breadcrumbs__link {
+  color: var(--ifm-menu-color);
+}
+
+.menu__link:not(.menu__link--active):hover,
 .breadcrumbs__link:any-link:hover {
-  color: var(--ifm-link-color);
+  color: var(--cpab-nav-hover-color);
 }
 
 /* Desktop sidebar: no rule between it and the page */
