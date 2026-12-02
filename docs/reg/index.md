@@ -10,6 +10,14 @@ The **Taxation and Regulation (REG)** section of the CPA Exam tests the rules a 
 
 This page explains what the 2027 blueprint covers, how this part of the book is organized, and how to approach your study.
 
+:::info[Exam Structure]
+
+The REG exam is **4 hours** long and contains **72 multiple-choice questions (MCQs)** and **8 task-based simulations (TBSs)**. MCQs and TBSs each count for **50%** of the score. The questions come in five testlets: two of 36 MCQs each, then three of simulations (2, 3, and 3 TBSs). REG is one of three Core sections, alongside AUD (Auditing and Attestation) and FAR (Financial Accounting and Reporting); every candidate passes all three, plus one Discipline section.
+
+Core sections can be scheduled year-round. In 2027 the exam moves to a new delivery platform: no exams are given July 1-11, 2027, and testing resumes July 12, 2027.
+
+:::
+
 ---
 
 ## What the 2027 Blueprint Covers

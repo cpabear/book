@@ -10,11 +10,19 @@ Auditing and Attestation is the Core section of the CPA exam that asks you to th
 
 Whether a publicly traded company like **Grizzly Industries** files its statements with the SEC or a private business like **Honey Entertainment** needs a review for its bank, the ideas in this section apply. The difference is which set of standards governs the work, and the exam expects you to notice it.
 
+:::info[Exam Structure]
+
+The AUD exam is **4 hours** long and contains **78 multiple-choice questions (MCQs)** and **7 task-based simulations (TBSs)**. MCQs and TBSs each count for **50%** of the score. The questions come in five testlets: two of 39 MCQs each, then three of simulations (2, 3, and 2 TBSs).
+
+Core sections can be scheduled year-round, apart from the July 2027 pause described below.
+
+:::
+
 ---
 
 ## The Exam at a Glance
 
-AUD is a four-hour section with **78 multiple-choice questions** and **7 task-based simulations**. Each format counts for 50% of the score. The AICPA blueprint divides the content into four areas:
+The AICPA blueprint divides AUD's content into four areas:
 
 | Blueprint area | Weight |
 |---|---|
