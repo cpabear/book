@@ -121,7 +121,7 @@ The cumulative rule is the most commonly tested nuance. A cumulative preferred d
 Shares are weighted by the **fraction of the year** they were outstanding. Bear Co. has the following common stock activity during the year:
 
 | Date | Event | Shares |
-|---|---|---|
+|---|---|--:|
 | Jan 1 | Beginning balance | 100,000 |
 | Apr 1 | Issued new shares | +20,000 |
 | Oct 1 | Repurchased treasury shares | (10,000) |
@@ -217,7 +217,7 @@ If an entity reports a **loss from continuing operations**, every potential comm
 Sloth Security has income available to common shareholders of \$400,000 and 100,000 weighted average shares, so basic EPS is \$4.00. It has three potentially dilutive securities:
 
 | Security | Numerator Effect | Denominator Effect | Incremental EPS |
-|---|---|---|---|
+|---|--:|--:|--:|
 | Options | \$0 | +5,000 | \$0.00 |
 | Convertible bonds | +\$30,000 | +10,000 | \$3.00 |
 | Convertible preferred | +\$80,000 | +15,000 | \$5.33 |
@@ -254,7 +254,7 @@ $$
 Options (treasury stock method): 15,000 - (15,000 × \$25 ÷ \$50) = 15,000 - 7,500 = **7,500 net shares**
 
 | Security | Numerator Effect | Denominator Effect | Incremental EPS |
-|---|---|---|---|
+|---|---|--:|--:|
 | Options | \$0 | +7,500 | \$0.00 |
 | Convertible bonds | +\$30,000 (= \$40,000 × 0.75) | +20,000 | \$1.50 |
 

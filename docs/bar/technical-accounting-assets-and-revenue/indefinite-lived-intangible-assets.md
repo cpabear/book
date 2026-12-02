@@ -44,7 +44,7 @@ When the acquirer buys 100% in a single transaction, the middle two terms are ze
 Bear Co. pays \$5,000,000 in cash for 100% of Cub Entertainment. At the acquisition date, the fair values of Cub's identifiable assets and liabilities are:
 
 | Item | Fair value |
-|------|-----------|
+|------|----------:|
 | Current assets | \$1,200,000 |
 | Property, plant, and equipment | 2,400,000 |
 | Customer relationships (finite-lived intangible) | 600,000 |
@@ -168,7 +168,7 @@ This single-step test came from ASU 2017-04, which eliminated the old Step 2 (co
 Bear Co. tests a reporting unit with these amounts:
 
 | Item | Amount |
-|------|--------|
+|------|-------:|
 | Carrying amount of identifiable net assets | \$3,500,000 |
 | Goodwill | 1,200,000 |
 | **Carrying amount of the reporting unit** | **\$4,700,000** |

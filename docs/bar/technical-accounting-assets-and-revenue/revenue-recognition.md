@@ -120,7 +120,7 @@ $$
 Polar Inc. agrees to build a warehouse on Bear Co.'s land for a fixed price of \$3,000,000, with total estimated costs of \$2,400,000. Because Bear Co. controls the asset as it is built (the second criterion), Polar Inc. recognizes revenue over time using cost-to-cost.
 
 | | Year 1 | Year 2 | Year 3 |
-| --- | --- | --- | --- |
+| --- | --: | --: | --: |
 | Cumulative costs incurred | \$720,000 | \$1,800,000 | \$2,400,000 |
 | Percent complete (÷ \$2,400,000) | 30% | 75% | 100% |
 | Cumulative revenue | \$900,000 | \$2,250,000 | \$3,000,000 |
@@ -151,7 +151,7 @@ If revised estimates show that a construction-type or production-type contract w
 Bear Co. sells three products together for \$180,000. Their standalone selling prices (SSPs), the prices at which Bear Co. sells each one separately, total \$200,000, so the bundle carries a \$20,000 discount. Absent evidence otherwise, the discount is spread across all three in proportion to SSP:
 
 | Product | SSP | Share of total SSP | Allocated price |
-| --- | --- | --- | --- |
+| --- | --: | --- | --: |
 | A | \$80,000 | 40% | \$72,000 |
 | B | \$60,000 | 30% | \$54,000 |
 | C | \$60,000 | 30% | \$54,000 |
@@ -227,7 +227,7 @@ $$
 Bear Co.'s quarterly dashboard shows the following (dollar amounts in thousands):
 
 | Metric | Q1 | Q2 | Q3 | Q4 |
-| --- | --- | --- | --- | --- |
+| --- | --: | --: | --: | --: |
 | Revenue | \$1,200 | \$1,250 | \$1,180 | \$1,890 |
 | New contracts signed | 45 | 48 | 42 | 47 |
 | DSO (days) | 38 | 40 | 39 | 62 |
@@ -269,7 +269,7 @@ Bear Co. signs a contract with Polar Inc. for a fixed price of \$620,000 that in
 **Step 4: Allocation.** The bonus depends only on how the equipment performs, so it is allocated entirely to the equipment. That treatment is allowed when a variable payment relates specifically to one performance obligation and the result is consistent with the allocation objective. The fixed \$620,000 is allocated by relative SSP:
 
 | Obligation | SSP | Share | Fixed price allocated | Bonus | Total allocated |
-| --- | --- | --- | --- | --- | --- |
+| --- | --: | --- | --: | --: | --: |
 | Equipment | \$450,000 | 60% | \$372,000 | \$40,000 | \$412,000 |
 | Installation | \$75,000 | 10% | \$62,000 | | \$62,000 |
 | Maintenance | \$225,000 | 30% | \$186,000 | | \$186,000 |

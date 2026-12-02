@@ -95,7 +95,7 @@ $w_d$, $w_p$, and $w_e$ are the weights of debt, preferred stock, and common equ
 **Example: Grizzly Industries**
 
 | Component | Market Value | Weight | Cost |
-|---|---|---|---|
+|---|--:|---|---|
 | Debt | \$4,000,000 | 40% | 5.0% (after-tax) |
 | Preferred Stock | \$1,000,000 | 10% | 7.0% |
 | Common Equity | \$5,000,000 | 50% | 12.0% |
@@ -211,7 +211,7 @@ When a company needs capital, management compares the alternatives against its t
 **Example:** Sloth Security, which has 500,000 shares outstanding, needs \$2,000,000 for an expansion. It can borrow at 6% or issue 100,000 new shares at \$20. Expected EBIT after the expansion is \$800,000, and the tax rate is 25%.
 
 | Scenario | Method | Shares Outstanding | EBIT | Interest | Tax (25%) | Net Income | EPS |
-|---|---|---|---|---|---|---|---|
+|---|---|--:|--:|--:|--:|--:|--:|
 | A | Borrow at 6% | 500,000 | \$800,000 | \$120,000 | \$170,000 | \$510,000 | \$1.02 |
 | B | Issue 100,000 shares at \$20 | 600,000 | \$800,000 | \$0 | \$200,000 | \$600,000 | \$1.00 |
 

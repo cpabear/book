@@ -25,7 +25,7 @@ $$
 **Example: Bear Co. Revenue Trend**
 
 | Year | Revenue | Dollar Change | % Change |
-|---|---|---|---|
+|---|--:|---|---|
 | 20X1 | \$800,000 | N/A | N/A |
 | 20X2 | \$920,000 | \$120,000 | 15.0% |
 | 20X3 | \$1,012,000 | \$92,000 | 10.0% |
@@ -43,7 +43,7 @@ $$
 **Example: Bear Co. Common-Size Income Statement (20X3)**
 
 | Line Item | Amount | % of Revenue |
-|---|---|---|
+|---|--:|---|
 | Net Revenue | \$1,012,000 | 100.0% |
 | Cost of Goods Sold | \$607,000 | 60.0% |
 | Gross Profit | \$405,000 | 40.0% |
@@ -249,7 +249,7 @@ A variance is **favorable** if it increases income (more revenue or less expense
 **Example: Sloth Security Budget vs. Actual**
 
 | Line Item | Budget | Actual | Variance | F / U |
-|---|---|---|---|---|
+|---|--:|--:|--:|---|
 | Service Revenue | \$400,000 | \$425,000 | \$25,000 | Favorable |
 | Labor Costs | \$200,000 | \$215,000 | (\$15,000) | Unfavorable |
 | Supplies Expense | \$30,000 | \$28,000 | \$2,000 | Favorable |

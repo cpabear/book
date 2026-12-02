@@ -136,7 +136,7 @@ A partner's share of **partnership liabilities**, recourse and nonrecourse, is p
 **Example: outside basis computation.** Sarah contributes \$40,000 of cash to Grizzly Partners for a 50% interest. The partnership borrows \$100,000 from a bank, and Sarah's share of that liability is \$50,000, so her initial outside basis is \$90,000. During the year, the partnership earns \$60,000 of ordinary income and \$10,000 of tax-exempt interest and distributes \$20,000 of cash to Sarah.
 
 | Adjustment | Amount |
-|-----------|--------|
+|-----------|-------:|
 | Beginning basis (\$40,000 cash + \$50,000 share of liabilities) | \$90,000 |
 | + Share of ordinary income (50%) | \$30,000 |
 | + Share of tax-exempt income (50%) | \$5,000 |

@@ -1,152 +1,164 @@
-/* src/components/styles.module.css */
+/* Journal entry: a small ledger table with no fill. Like chapter tables, it
+   has 1px rules in the text color under the header, after each row, and
+   between columns, with open outer edges. The top rule runs only over the
+   Debit and Credit labels (see "Open corner").
+
+   Width: every journal shares a preferred width (--journal-width) and grows
+   past it only when an account name or amount would otherwise wrap, up to
+   the full text column, where text finally wraps. 38em fits 86% of the
+   book's journals; the widest still fits the desktop text column. Journals
+   are centered, like chapter tables wider than half the column. Sizes are in
+   em so the journal follows the reader's text size. */
 
 .journalContainer {
-  color: var(--color-slate-700);
-  font-size: 0.85rem;
-  margin-bottom: 2rem;
-}
+  --journal-rule: var(--ifm-font-color-base);
+  --journal-width: 38em;
+  --journal-amount-width: 7.5em;
 
-:global([data-theme="dark"]) .journalContainer {
-  color: var(--color-zinc-100);
+  margin-bottom: 2rem;
+  color: var(--ifm-font-color-base);
+  /* A ledger, so it keeps the interface font rather than the body serif */
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.85em;
 }
 
 .journalGrid {
   display: grid;
-  gap: 0 2px;
+  width: max-content;
+  min-width: min(var(--journal-width), 100%);
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
 }
 
+/* The account column takes the space left over. It may shrink below its
+   longest word, so a journal never overflows the column; see .accountCell. */
 .withDate {
-  grid-template-columns: 0.25fr 0.75fr 105px 105px;
+  grid-template-columns:
+    max-content minmax(0, 1fr)
+    repeat(2, minmax(var(--journal-amount-width), max-content));
 }
 
 .withoutDate {
-  grid-template-columns: 1fr 105px 105px;
+  grid-template-columns:
+    minmax(0, 1fr)
+    repeat(2, minmax(var(--journal-amount-width), max-content));
 }
 
-/* Header styles */
+/* Cells and rules */
 .headerDate,
 .headerAccount,
 .headerAmount,
-.accountCell,
-.amountCell {
-  padding: 0.35rem 0.5rem;
-}
-
-.headerDate,
-.headerAccount {
-  background-color: transparent;
-}
-
-.headerAmount {
-  color: var(--color-slate-500);
-  background-color: var(--color-slate-200);
-  text-align: center;
-}
-
-:global([data-theme="dark"]) .headerAmount {
-  color: var(--color-zinc-300);
-  background-color: var(--color-zinc-700);
-}
-
-.headerDebit {
-  border-radius: 6px 0 0 0;
-}
-
-.headerCredit {
-  border-radius: 0 6px 0 0;
-}
-
-.headerAccount {
-  text-align: left;
-}
-
 .dateCell,
 .accountCell,
 .amountCell {
-  background-color: var(--color-slate-100);
+  padding: 0.45em 0.75em;
+  border-right: 1px solid var(--journal-rule);
+  border-bottom: 1px solid var(--journal-rule);
 }
 
-:global([data-theme="dark"]) .dateCell,
-:global([data-theme="dark"]) .accountCell,
-:global([data-theme="dark"]) .amountCell {
-  background-color: var(--color-zinc-800);
+.headerCredit,
+.amountCell.credit {
+  border-right: none;
 }
 
-/* Date cell that spans rows */
+.headerDate,
+.headerAccount,
+.headerAmount {
+  border-top: 1px solid var(--journal-rule);
+  font-weight: 600;
+}
+
+/* Open corner: the empty header cells over the date and account columns
+   have no top rule and no line between them, so Debit and Credit read as a
+   header over the amounts. The Debit label keeps the line on its left. The
+   rules stay transparent rather than removed, so the row heights match. */
+.headerDate,
+.headerAccount {
+  border-top-color: transparent;
+}
+
+.headerDate {
+  border-right-color: transparent;
+}
+
+/* Debit and Credit labels sit over the right edge of their amounts */
+.headerAmount {
+  text-align: right;
+}
+
 .dateCell {
-  padding: 0.45rem 0.35rem 0.45rem 0.5rem;
-  border-radius: 6px 0 0 6px;
-}
-/* Account and amount cells */
-.accountCell {
-  text-align: left;
+  white-space: nowrap;
 }
 
-/* MODIFICATION: Handle padding-left for debit/credit accounts */
-.accountCell.isDebitRow {
-  padding-left: 1rem;
+/* Long words break, with a hyphen where the browser can, only when an
+   account column is too narrow for them (small phones) */
+.accountCell {
+  overflow-wrap: anywhere;
+  hyphens: auto;
 }
+
+/* Credits are indented under debits */
+.accountCell.isDebitRow {
+  padding-left: 0.75em;
+}
+
 .accountCell.isCreditRow {
-  padding-left: 3rem;
+  padding-left: 3.1em;
 }
 
 .amountCell {
-  font-variant-numeric: tabular-nums;
   display: flex;
+  align-items: flex-start;
   justify-content: space-between;
-  align-items: center;
+  gap: 0.5em;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 
-.withoutDate .accountCell.firstRow {
-  border-radius: 6px 0 0 0;
-}
-
-.withoutDate .accountCell.lastRow {
-  border-radius: 0 0 0 6px;
-}
-
-.amountCell.credit.lastRow {
-  border-radius: 0 0 6px 0;
-}
-
+/* The dollar sign on the first debit and first credit, kept quiet */
 .currencySymbol {
-  color: var(--color-slate-300);
-}
-
-:root[data-theme="dark"] .currencySymbol {
-  color: var(--color-zinc-700);
-}
-
-/* MODIFICATION: Add vertical spacing between entry rows */
-.entryRowSeparator {
-  margin-top: 2px;
+  color: color-mix(in srgb, var(--ifm-font-color-base) 40%, transparent);
 }
 
 @media (max-width: 768px) {
+  /* Amount columns shrink toward their numbers, leaving more room for
+     account names on narrow screens */
   .journalContainer {
-    font-size: 0.8rem;
+    --journal-amount-width: 5.5em;
+    font-size: 0.8em;
   }
+
+  /* No date column on small screens */
   .headerDate,
   .dateCell {
     display: none;
   }
+
+  .withDate {
+    grid-template-columns:
+      minmax(0, 1fr)
+      repeat(2, minmax(var(--journal-amount-width), max-content));
+  }
+
+  /* Tighter cells and a smaller credit indent, so account names keep
+     whole words on narrow phones */
+  .headerAccount,
+  .headerAmount,
   .accountCell,
   .amountCell {
-    padding: 0.3rem 0.4rem;
+    padding: 0.4em 0.5em;
   }
-  .withDate {
-    grid-template-columns: 1fr 105px 105px;
-  }
+
   .accountCell.isDebitRow {
-    padding-left: 0.75rem;
+    padding-left: 0.5em;
   }
+
   .accountCell.isCreditRow {
-    padding-left: 2rem;
+    padding-left: 1.6em;
   }
-  .accountCell.firstRow {
-    border-radius: 6px 0 0 0;
-  }
-  .accountCell.lastRow {
-    border-radius: 0 0 0 6px;
+
+  .amountCell {
+    gap: 0.3em;
   }
 }

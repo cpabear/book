@@ -112,7 +112,7 @@ When both classes are outstanding, dividends go to preferred stockholders first,
 Polar Co. has 10,000 shares of \$100 par, 6% cumulative preferred stock and 200,000 shares of \$1 par common stock. Preferred dividends are two years in arrears, and the board declares total dividends of \$200,000 in Year 3. The annual preferred dividend is \$60,000 (10,000 × \$100 × 6%):
 
 | Allocation | Preferred | Common |
-|---|---|---|
+|---|--:|--:|
 | Arrears (2 years × \$60,000) | \$120,000 | \$0 |
 | Current year preference | \$60,000 | \$0 |
 | Remainder (\$200,000 - \$180,000) | \$0 | \$20,000 |
@@ -256,7 +256,7 @@ A **large stock dividend** (more than 20% to 25%) is likely to reduce the market
 A **stock split** increases the number of shares outstanding and reduces the par value per share in proportion, so total par value does not change. **No journal entry is required**; only a memo entry is made. Grizzly Inc. has 100,000 shares of \$10 par common stock outstanding and declares a 2-for-1 split:
 
 | | Before Split | After Split |
-|---|---|---|
+|---|--:|--:|
 | Shares outstanding | 100,000 | 200,000 |
 | Par value per share | \$10 | \$5 |
 | Total par value | \$1,000,000 | \$1,000,000 |

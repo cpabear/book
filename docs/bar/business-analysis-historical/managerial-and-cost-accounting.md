@@ -57,7 +57,7 @@ $$
 Bear Co. recorded these utility costs over six months:
 
 | Month | Machine-Hours | Utility Cost |
-|---|---|---|
+|---|--:|--:|
 | January | 2,000 | \$2,100 |
 | February | 3,200 | \$2,860 |
 | March | 2,800 | \$2,580 |
@@ -126,7 +126,7 @@ Because some units are only partly finished at the end of a period, costs are sp
 Polar Inc.'s Mixing Department reports the following for June:
 
 | Item | Units | % Complete (Conversion) |
-|---|---|---|
+|---|--:|---|
 | Beginning WIP | 3,000 | 40% |
 | Started during June | 18,000 | N/A |
 | Completed and transferred out | 17,000 | 100% |
@@ -161,7 +161,7 @@ Traditional costing often spreads overhead using one broad base, such as labor h
 **Example:** Grizzly Industries makes two products and has two activity pools:
 
 | Activity Pool | Total Cost | Cost Driver | Total Driver Volume |
-|---|---|---|---|
+|---|--:|---|--:|
 | Machine setups | \$180,000 | Number of setups | 600 |
 | Quality inspections | \$90,000 | Inspection hours | 1,500 |
 
@@ -356,7 +356,7 @@ In all of these, a positive result is favorable. Some questions measure the volu
 Bear Co. sells two products. Actual variable cost per unit equaled budget.
 
 | Product | Budgeted Units | Budgeted Price | Budgeted CM/Unit | Actual Units | Actual Price |
-|---|---|---|---|---|---|
+|---|--:|--:|--:|--:|--:|
 | Alpha | 6,000 | \$40 | \$16 | 5,500 | \$42 |
 | Beta | 4,000 | \$60 | \$30 | 5,500 | \$58 |
 | **Total** | **10,000** | | | **11,000** | |

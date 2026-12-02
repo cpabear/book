@@ -1,50 +1,45 @@
-/* Sample auditor's report: a sheet of firm letterhead resting on a tinted frame. */
+/* Sample auditor's report. On wide screens the report sits on a sheet marked
+   only by a soft shadow; on phones it flows with the page, set off by its
+   letterhead rule and spacing rather than a box. */
 
 .frame {
-  --report-frame-bg: #f1f3ee;
-  --report-frame-line: #dfe3db;
-  --report-paper: #ffffff;
   --report-ink: #1f2421;
-  --report-ink-soft: #59615b;
-  --report-rule: #d6dad3;
+  --report-ink-soft: #5d665f;
+  --report-rule: #dcdfd9;
   --report-accent: #8a5a0b;
-  --report-shadow: 0 1px 2px rgba(20, 32, 25, 0.06),
-    0 10px 28px -14px rgba(20, 32, 25, 0.28);
+  --report-shadow: 0 1px 2px rgba(20, 32, 25, 0.05),
+    0 10px 32px -12px rgba(20, 32, 25, 0.22);
+  --report-button: rgba(20, 32, 25, 0.06);
   --report-mark: #fdeb8f;
-  --report-mark-block: rgba(253, 235, 143, 0.5);
+  --report-mark-block: rgba(253, 235, 143, 0.45);
   --report-mark-edge: #e3b507;
 
-  margin: 0 0 calc(var(--ifm-leading) * 1.5);
-  padding: 0.6rem 1rem 1.25rem;
-  border: 1px solid var(--report-frame-line);
-  border-radius: 12px;
-  background: var(--report-frame-bg);
+  margin: 0 0 calc(var(--ifm-leading) * 2);
 }
 
 [data-theme="dark"] .frame {
-  --report-frame-bg: #141715;
-  --report-frame-line: #2a2f2c;
-  --report-paper: #202422;
   --report-ink: #e6e9e6;
   --report-ink-soft: #a3aca5;
-  --report-rule: #39403b;
+  --report-rule: #343a36;
   --report-accent: #e9a83c;
-  --report-shadow: 0 1px 2px rgba(0, 0, 0, 0.4),
-    0 12px 30px -14px rgba(0, 0, 0, 0.7);
+  --report-shadow: 0 1px 2px rgba(0, 0, 0, 0.5),
+    0 12px 36px -10px rgba(0, 0, 0, 0.85);
+  --report-button: rgba(255, 255, 255, 0.08);
   --report-mark: rgba(234, 179, 8, 0.32);
-  --report-mark-block: rgba(234, 179, 8, 0.13);
+  --report-mark-block: rgba(234, 179, 8, 0.12);
   --report-mark-edge: #ca8a04;
 }
 
-/* Toolbar above the sheet */
+/* Label and highlight control above the report */
 .toolbar {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 0.5rem 1rem;
-  padding: 0.1rem 0 0.6rem;
-  font-size: 0.8rem;
+  margin-bottom: 0.9rem;
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.85rem;
   line-height: 1.4;
   color: var(--report-ink-soft);
 }
@@ -52,19 +47,12 @@
 .toolbarLabel {
   display: inline-flex;
   flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem;
+  align-items: baseline;
+  gap: 0.25rem 0.6rem;
 }
 
 .sampleTag {
-  padding: 0.1rem 0.5rem;
-  border: 1px solid var(--report-frame-line);
-  border-radius: 999px;
-  background: var(--report-paper);
-  font-size: 0.7rem;
   font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
   color: var(--report-accent);
 }
 
@@ -72,23 +60,21 @@
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
-  padding: 0.25rem 0.7rem;
-  border: 1px solid var(--report-frame-line);
+  padding: 0.3rem 0.75rem;
+  border: none;
   border-radius: 999px;
-  background: var(--report-paper);
+  background: var(--report-button);
   color: var(--report-ink-soft);
   font: inherit;
   cursor: pointer;
-  transition: border-color 0.15s, color 0.15s, background-color 0.15s;
+  transition: color 0.15s, background-color 0.15s;
 }
 
 .highlightToggle:hover {
-  border-color: var(--report-mark-edge);
   color: var(--report-ink);
 }
 
 .highlightToggle[aria-pressed="true"] {
-  border-color: var(--report-mark-edge);
   background: var(--report-mark);
   color: var(--report-ink);
 }
@@ -98,16 +84,14 @@
   outline-offset: 2px;
 }
 
-/* The sheet */
+/* The report */
 .paper {
-  padding: 2.5rem 3.25rem 2.75rem;
-  border-radius: 3px;
-  background: var(--report-paper);
+  padding: 2.75rem 3.25rem 3rem;
+  border-radius: 4px;
   box-shadow: var(--report-shadow);
   color: var(--report-ink);
-  font-family: "Source Serif 4", Georgia, Cambria, "Times New Roman", Times,
-    serif;
-  font-size: 0.97rem;
+  font-family: var(--cpab-font-body);
+  font-size: 0.97em;
   line-height: 1.62;
   letter-spacing: normal;
   font-optical-sizing: auto;
@@ -135,7 +119,7 @@
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
-  gap: 1rem;
+  gap: 0.25rem 1rem;
   padding-bottom: 0.9rem;
   margin-bottom: 2.25rem;
   border-bottom: 1px solid var(--report-rule);
@@ -149,8 +133,8 @@
 
 .firmMark {
   flex: none;
-  width: 2rem;
-  height: 2rem;
+  width: 2.05em;
+  height: 2.05em;
   fill: none;
   stroke: var(--report-accent);
   stroke-width: 1.6;
@@ -158,18 +142,15 @@
 }
 
 .firmName {
-  font-size: 1.05rem;
+  font-size: 1.11em;
   font-weight: 600;
-  font-variant: small-caps;
-  letter-spacing: 0.06em;
-  line-height: 1.2;
+  line-height: 1.25;
 }
 
 .firmTagline,
 .firmAddress {
-  font-size: 0.74rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.845em;
+  line-height: 1.35;
   color: var(--report-ink-soft);
 }
 
@@ -180,8 +161,8 @@
 /* Title, addressee, and section headings */
 .paper .title {
   margin-bottom: 1.5rem;
-  font-size: 1.12rem;
-  font-weight: 700;
+  font-size: 1.155em;
+  font-weight: 600;
   text-align: center;
 }
 
@@ -191,7 +172,7 @@
 
 .paper .heading {
   margin: 1.5rem 0 0.45rem;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .paper .subheading {
@@ -217,7 +198,7 @@
   margin-bottom: 0.6rem;
   font-family: "Mrs Saint Delafield", "Segoe Script", "Brush Script MT",
     "Snell Roundhand", cursive;
-  font-size: 2.1rem;
+  font-size: 2.165em;
   font-weight: 400;
   line-height: 1.15;
   color: var(--report-ink);
@@ -265,30 +246,23 @@
 
 @media (max-width: 996px) {
   .paper {
-    padding: 2rem 2rem 2.25rem;
+    padding: 2.25rem 2.25rem 2.5rem;
   }
 }
 
-@media (max-width: 576px) {
-  .frame {
-    padding: 0.5rem 0.5rem 0.75rem;
-    border-radius: 10px;
-  }
-
+/* Phones and small tablets: no sheet. The report uses the full text column and
+   is framed by its letterhead rule and a closing rule. */
+@media (max-width: 768px) {
   .paper {
-    padding: 1.4rem 1.1rem 1.6rem;
-    font-size: 0.92rem;
+    padding: 0;
+    border-radius: 0;
+    box-shadow: none;
+    font-size: 0.94em;
   }
 
-  .letterhead {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0.35rem;
-    margin-bottom: 1.6rem;
-  }
-
-  .firmAddress {
-    text-align: left;
+  .signatureBlock {
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--report-rule);
   }
 
   .changedBlock {
@@ -299,15 +273,22 @@
   }
 }
 
+@media (max-width: 576px) {
+  .letterhead {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 1.75rem;
+  }
+
+  .firmAddress {
+    padding-left: 2.65rem;
+    text-align: left;
+  }
+}
+
 @media print {
   .toolbar {
     display: none;
-  }
-
-  .frame {
-    padding: 0;
-    border: none;
-    background: none;
   }
 
   .paper {

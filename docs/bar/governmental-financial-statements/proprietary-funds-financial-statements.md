@@ -62,7 +62,7 @@ It is split into the same three components used government-wide: **net investmen
 **Bear City Water Utility Fund: Statement of Net Position, December 31, 20X5**
 
 | | Amount |
-|---|---|
+|---|--:|
 | **Assets** | |
 | Current assets: | |
 | &emsp;Cash and cash equivalents | \$2,450,000 |
@@ -145,7 +145,7 @@ During 20X5 the water utility transferred \$150,000 to the General Fund (a payme
 **Bear City Water Utility Fund: Statement of Revenues, Expenses, and Changes in Fund Net Position, Year Ended December 31, 20X5**
 
 | | Amount |
-|---|---|
+|---|--:|
 | **Operating revenues:** | |
 | &emsp;Charges for services | \$8,200,000 |
 | &emsp;Connection fees | 340,000 |
@@ -202,7 +202,7 @@ The four categories move several items to different places than FASB uses. Most 
 **Bear City Water Utility Fund: Statement of Cash Flows, Year Ended December 31, 20X5**
 
 | | Amount |
-|---|---|
+|---|--:|
 | **Cash flows from operating activities:** | |
 | &emsp;Cash received from customers | \$8,320,000 |
 | &emsp;Cash paid to employees | (2,760,000) |
@@ -232,7 +232,7 @@ The ending cash ties to the statement of net position. Significant noncash inves
 Even though the body uses the direct method, GASB also requires a reconciliation of **operating income** to net cash from operating activities. In effect you prepare both methods: direct in the statement, indirect in the schedule. Note that the reconciliation starts from operating income, not from the change in net position.
 
 | | Amount |
-|---|---|
+|---|--:|
 | Operating income | \$1,380,000 |
 | Adjustments: | |
 | &emsp;Depreciation | 1,400,000 |

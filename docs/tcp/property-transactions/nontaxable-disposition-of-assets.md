@@ -74,7 +74,7 @@ The holding period of the relinquished property **tacks onto** the replacement p
 > **Example:** Bear Co. exchanges a warehouse (adjusted basis \$200,000, FMV \$350,000) used in its business for an office building (FMV \$350,000) owned by Grizzly Inc.
 
 | Step | Calculation | Amount |
-|---|---|---|
+|---|---|--:|
 | FMV of office building received | | \$350,000 |
 | Adjusted basis of warehouse given | | \$200,000 |
 | **Realized gain** | \$350,000 - \$200,000 | **\$150,000** |
@@ -89,7 +89,7 @@ Check: \$350,000 FMV - \$150,000 deferred gain = \$200,000.
 > **Example:** Jordan exchanges an apartment building held for investment (adjusted basis \$300,000, FMV \$500,000) with Alex for retail space (FMV \$440,000) plus \$60,000 of cash.
 
 | Step | Calculation | Amount |
-|---|---|---|
+|---|---|--:|
 | Amount realized | \$440,000 + \$60,000 cash | \$500,000 |
 | Adjusted basis of apartment building | | \$300,000 |
 | **Realized gain** | \$500,000 - \$300,000 | **\$200,000** |
@@ -104,7 +104,7 @@ Check: \$440,000 FMV - \$140,000 deferred gain = \$300,000.
 > **Example:** Polar Inc. owns a factory (adjusted basis \$400,000, FMV \$700,000) subject to a \$150,000 mortgage. It exchanges the factory for Dana's distribution center (FMV \$550,000), and Dana assumes the mortgage. For Polar Inc., the mortgage relief is boot received.
 
 | Step | Calculation | Amount |
-|---|---|---|
+|---|---|--:|
 | Amount realized | \$550,000 + \$150,000 mortgage relief | \$700,000 |
 | Adjusted basis of factory | | \$400,000 |
 | **Realized gain** | \$700,000 - \$400,000 | **\$300,000** |
@@ -119,7 +119,7 @@ Check: \$550,000 FMV - \$150,000 deferred gain = \$400,000.
 > **Example:** Sam owns a rental property (adjusted basis \$250,000, FMV \$600,000) subject to a \$200,000 mortgage. Sam exchanges it for Priya's office building (FMV \$500,000), which is subject to a \$100,000 mortgage, and each party assumes the other's mortgage. Sam is relieved of \$200,000 and assumes \$100,000, so Sam has **\$100,000 of net boot received**.
 
 | Step | Calculation | Amount |
-|---|---|---|
+|---|---|--:|
 | Amount realized | \$500,000 + (\$200,000 - \$100,000) | \$600,000 |
 | Adjusted basis of rental property | | \$250,000 |
 | **Realized gain** | \$600,000 - \$250,000 | **\$350,000** |
@@ -166,7 +166,7 @@ If the taxpayer has **actual or constructive receipt** of the proceeds, for exam
 > **Example:** On March 1, Ursa Security transfers a commercial building (adjusted basis \$500,000) to a buyer for \$900,000, which a QI holds. On April 10 (within 45 days), Ursa Security identifies an office complex. On July 15 (within 180 days), the QI uses the \$900,000 to buy the \$950,000 office complex, and Ursa Security pays the other \$50,000.
 
 | Step | Calculation | Amount |
-|---|---|---|
+|---|---|--:|
 | FMV of office complex received | | \$950,000 |
 | Adjusted basis of old building plus cash paid | \$500,000 + \$50,000 | \$550,000 |
 | **Realized gain** | \$950,000 - \$550,000 | **\$400,000** |
@@ -233,7 +233,7 @@ When the election is made, the holding period of the converted property tacks on
 > **Example:** Bear Co.'s warehouse (adjusted basis \$300,000) is destroyed by fire. Bear Co. receives \$500,000 of insurance proceeds and spends all of it on a new warehouse within 2 years.
 
 | Step | Calculation | Amount |
-|---|---|---|
+|---|---|--:|
 | **Realized gain** | \$500,000 - \$300,000 | **\$200,000** |
 | Proceeds not reinvested | \$500,000 - \$500,000 | \$0 |
 | **Recognized gain** | min(\$200,000, \$0) | **\$0** |
@@ -247,7 +247,7 @@ The deferred gain lives on in the lower basis of the new warehouse.
 > **Example:** The city condemns investment land owned by Kodiak Partners (adjusted basis \$150,000) for a highway and pays a \$400,000 award. Kodiak Partners elects §1033 and buys replacement investment land for \$350,000 within 3 years (condemned investment real property, so the 3-year period applies).
 
 | Step | Calculation | Amount |
-|---|---|---|
+|---|---|--:|
 | **Realized gain** | \$400,000 - \$150,000 | **\$250,000** |
 | Proceeds not reinvested | \$400,000 - \$350,000 | \$50,000 |
 | **Recognized gain** | min(\$250,000, \$50,000) | **\$50,000** |
@@ -259,7 +259,7 @@ The deferred gain lives on in the lower basis of the new warehouse.
 > **Example:** Morgan's rental property (adjusted basis \$180,000) is destroyed by a storm. Morgan receives \$280,000 of insurance but spends only \$170,000 on replacement rental property within the replacement period.
 
 | Step | Calculation | Amount |
-|---|---|---|
+|---|---|--:|
 | **Realized gain** | \$280,000 - \$180,000 | **\$100,000** |
 | Proceeds not reinvested | \$280,000 - \$170,000 | \$110,000 |
 | **Recognized gain** | min(\$100,000, \$110,000) | **\$100,000** |
@@ -339,7 +339,7 @@ A common trap: §1031 **defers losses**. If a question presents a like-kind exch
 A sale under **threat of condemnation** is treated as a condemnation, so §1033 applies. Because the property is business real property, the replacement period is 3 years and the like-kind standard applies.
 
 | Step | Calculation | Amount |
-|---|---|---|
+|---|---|--:|
 | **Realized gain** | \$200,000 - \$120,000 | **\$80,000** |
 | Proceeds not reinvested | \$200,000 - \$185,000 | \$15,000 |
 | **Recognized gain** | min(\$80,000, \$15,000) | **\$15,000** |

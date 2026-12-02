@@ -244,7 +244,7 @@ Bear Co. also records, in the current period, any extra amortization on the \$25
 On April 1, Bear Co. acquires 75% of Polar Inc. It pays \$450,000 in cash, issues 15,000 shares of \$1 par common stock with a fair value of \$20 per share (\$300,000), and agrees to an earn-out with an acquisition-date fair value of \$60,000. Total consideration is **\$810,000**. Bear Co. also pays \$30,000 of advisory fees. The fair value of the 25% NCI is **\$260,000**.
 
 | Polar Inc. | Book value | Fair value |
-| --- | --- | --- |
+| --- | --: | --: |
 | Cash | \$80,000 | \$80,000 |
 | Accounts receivable | \$120,000 | \$115,000 |
 | Inventory | \$200,000 | \$230,000 |

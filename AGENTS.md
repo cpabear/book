@@ -80,7 +80,10 @@ cpabear-book/
 ├── src/
 │   ├── components/
 │   │   ├── AuditReport/      # Sample auditor's report styled as a signed report on letterhead
-│   │   └── JournalEntry/     # Custom component to render accounting journal entries
+│   │   ├── JournalEntry/     # Custom component to render accounting journal entries
+│   │   └── TextSize/         # "Aa" reader text size control in the navbar
+│   ├── clientModules/
+│   │   └── tableLayout.ts    # Centers wide chapter tables and indents narrow ones
 │   ├── css/
 │   │   └── custom.css        # Global custom CSS, including the home and blueprint page tokens
 │   ├── pages/
@@ -89,8 +92,13 @@ cpabear-book/
 │   │   └── blueprint/2027/   # CPA Exam Blueprints 2027 guide (/blueprint/2027)
 │   └── theme/
 │       ├── CodeBlock/        # Swizzled CodeBlock to intercept `journal` language fences
+│       ├── Admonition/Icon/  # Lucide icons for admonitions (Note, Tip, Info, Warning, Danger)
 │       ├── Mermaid/          # Swizzled Mermaid: serial rendering and click-to-enlarge viewer
+│       ├── DocBreadcrumbs/   # Book icon home crumb plus the exam section crumb (FAR, AUD, ...)
+│       ├── NavbarItem/       # Registers custom navbar item types (custom-textSize)
+│       ├── PaginatorNavLink/ # Previous and Next links with lucide chevrons
 │       └── SearchBar/        # Pagefind search
+├── i18n/en/code.json         # Overrides for theme labels (sentence-case admonition titles)
 ├── static/                   # Static assets (images, favicon, `_redirects`)
 │   └── img/illustrations/    # Home and blueprint page illustrations (WebP, transparent)
 ├── docusaurus.config.ts      # Site configuration (title, navbar, footer, plugins)
@@ -163,7 +171,7 @@ Cr. Common Stock[e] 10,000
 
 ### Sample Auditor's Reports
 
-The `AuditReport` component in `src/components/AuditReport` renders a sample report styled like a signed report on firm letterhead. It is used on the AUD page `sample-audit-reports.mdx`. Pass `standard="aicpa"` (nonissuer) or `standard="pcaob"` (issuer, which adds the tenure line), and write the report body as MDX children. Use `<ReportHeading>` for section headings (they stay out of the page's table of contents) and `<Changed>` (inline) or `<Changed block>` (whole paragraphs) to mark wording that differs from the unmodified report; add `highlightable` to show the Highlight changes button. Sections that repeat across reports live in MDX partials in `_sample-audit-reports/`, which Docusaurus does not publish as pages. Base report wording on the current AU-C and PCAOB illustrations, and escape dollar signs as in the rest of the book.
+The `AuditReport` component in `src/components/AuditReport` renders a sample report styled like a signed report on firm letterhead. It is used on the AUD page `sample-audit-reports.mdx`. On desktop the report sits on a sheet marked only by a soft shadow; on phones it has no box at all and uses the full text column, set off by its letterhead rule and a closing rule. Keep it that way: no outer card, border, or tinted background. Pass `standard="aicpa"` (nonissuer) or `standard="pcaob"` (issuer, which adds the tenure line), and write the report body as MDX children. Use `<ReportHeading>` for section headings (they stay out of the page's table of contents) and `<Changed>` (inline) or `<Changed block>` (whole paragraphs) to mark wording that differs from the unmodified report; add `highlightable` to show the Highlight changes button. Sections that repeat across reports live in MDX partials in `_sample-audit-reports/`, which Docusaurus does not publish as pages. Base report wording on the current AU-C and PCAOB illustrations, and escape dollar signs as in the rest of the book.
 
 ### Writing Style
 
@@ -186,7 +194,23 @@ Because a bare `$` starts math, always escape dollar amounts in prose and tables
 
 ### Diagrams
 
-Use standard Mermaid syntax in ` ```mermaid ` fences. Readers can click any diagram to open it full screen, but every diagram should still be legible inline. The docs column is about 860px wide on desktop, so prefer left-to-right (`LR`) layouts for trees with many siblings, split large diagrams, and break long labels with `<br/>`.
+Use standard Mermaid syntax in ` ```mermaid ` fences. A diagram that is drawn smaller than its natural size (on phones, or when it is wider than the column) gets an expand button and opens full screen on click; a diagram shown at full size has neither. Every diagram should still be legible inline. Diagrams are centered, with labels in the body serif (set in both `docusaurus.config.ts`, so Mermaid sizes nodes with it, and `custom.css`) and transparent nodes with 1px borders in the text color. To highlight an outcome, color a node with `style X fill:#d9ead3,stroke:#333` (light fills only); such nodes keep their fill and get dark label text in both color modes. The docs column is about 860px wide on desktop, so prefer left-to-right (`LR`) layouts for trees with many siblings, split large diagrams, and break long labels with `<br/>`.
+
+## Design Rules
+
+These rules apply to every page and component, including the home page, the blueprint guide, and theme overrides.
+
+- **No all-caps labels.** Do not set kickers, badges, tags, eyebrows, subtitles, or headings in all capitals, whether with `text-transform: uppercase`, `font-variant: small-caps`, or typed capitals, unless it is strictly necessary. Use normal casing (sentence case for labels) with the same letter spacing as the surrounding headings or paragraphs, not the wide tracking that usually comes with capitals. Capitals that belong to the text itself, such as acronyms (FAR, PCAOB) and verbatim quotes, are fine.
+- Docusaurus and Infima uppercase admonition headings by default. `src/css/custom.css` turns that off, and `i18n/en/code.json` capitalizes the default admonition labels (`Note`, `Tip`, `Warning`) that appear when an admonition has no custom title. Keep both in place. `custom.css` also sets admonition headings to 1em with an icon 1.1em tall and 0.55em of space below, and 1.75em of space above and below each admonition. Admonition icons are lucide outline icons in the admonition's text color, from `src/theme/Admonition/Icon` (Note: notebook-pen, Tip: lightbulb, Info: info, Warning and Caution: triangle-alert, Danger: octagon-alert).
+- **Typefaces.** Chapter body text (`.markdown`: paragraphs, lists, tables, admonition text) uses Source Serif 4 through `--cpab-font-body`. Headings and interface text (navbar, sidebar, table of contents, breadcrumbs, buttons, tabs) use Inter. Components inside chapters that act as controls or ledgers, such as `JournalEntry` and the `AuditReport` toolbar, set `font-family: var(--ifm-font-family-base)` to stay in Inter. The home and blueprint pages use Inter, except the chapter excerpt on the home page. Both fonts load from Google Fonts in `docusaurus.config.ts`.
+- **Font weight.** Do not use weights above 600 unless it is strictly necessary. Headings, `<strong>`, `<b>`, and table headers are 600 in both fonts; `custom.css` sets `--ifm-font-weight-bold` to 600, which Infima also uses for heading weight. Sidebar and mobile drawer menu items (`.menu__link`) use 450. The desktop sidebar is 14px with 0.35rem vertical item padding; the mobile drawer keeps Infima's 16px and wider spacing for tapping.
+- **Sidebar and breadcrumbs.** No backgrounds, on hover or for the current page: the current page is marked by the link color only. Other sidebar items and ancestor breadcrumbs rest in the menu gray and move to the full text color on hover (white in dark mode), a quiet cue that does not look like the current page. On desktop the sidebar has no rule along its right edge, and its scrollbar is a thin rounded thumb in a quiet gray on a clear track, with no arrow buttons, that widens and darkens while hovered or dragged. Infima's `thin-scrollbar` sets `scrollbar-width: thin`, which makes Chromium ignore `::-webkit-scrollbar` styles (and draw arrow buttons on Windows), so `custom.css` resets it where those styles are supported and uses the standard properties in Firefox. The desktop sidebar's list ends with 4rem of padding, so its last item can scroll up off the bottom edge. Sidebar category chevrons are lucide's chevron-down, drawn as a CSS mask at the menu text size (`--cpab-chevron` in `custom.css`). Breadcrumbs start with a lucide book icon (the home link) and the page's exam section (FAR, AUD, REG, BAR, ISC, TCP), both from `src/theme/DocBreadcrumbs/Items/Home`.
+- **Chapter tables.** No fills or stripes. Rules are 1px in the text color between rows and columns, including under the header, with no rule on the outer left and right edges (outer cells keep their padding). Tables take their natural width and are centered; tables no wider than half the text column sit at the list indent instead (`src/clientModules/tableLayout.ts` marks them with `data-narrow`). Header cells are Inter and sit on the header rule; body cells align to the top. Body cells use equal-width digits, so right-align amount columns in Markdown (`|---:|`) to line amounts up. That marker right-aligns the column's header too, so the label sits over its numbers; other headers are left-aligned. Set in `custom.css`.
+- **Journal entries.** No fill, with the same 1px rules in the text color as chapter tables, except that the empty header corner over the date and account columns is open: the top rule runs only over Debit and Credit, and Debit keeps the line on its left. Every journal shares a preferred width (`--journal-width`, 38em, which fits 86% of the book's journals) and grows past it only when an account name or amount would otherwise wrap, up to the full text column; journals are centered. On screens up to 768px, amount columns shrink toward their numbers and cells tighten so account names keep whole words. Set in `src/components/JournalEntry/styles.module.css`.
+- **Previous and Next links.** The links at the bottom of each page have no box, padding, or hover background. The "Previous" and "Next" labels are Inter at 15px and weight 450 in a quiet gray (Infima's gray-700 in light mode, gray-600 in dark), with lucide chevrons before "Previous" and after "Next" (`src/theme/PaginatorNavLink`) in place of Infima's `«` and `»`. Page names are Source Serif 4 at the body text size (`--cpab-text-base`: 16px, or 17px below 996px) and weight 500 in the link color, underlined on hover. They are navigation, so they do not follow the reader's text size. Set in `custom.css`.
+- **Section breaks.** A `---` in a chapter renders as three small centered dots in the text color, with 3.5rem of space above and below. Set in `custom.css`.
+- **Letter spacing.** Body text uses `-0.01em` (`--ifm-letter-spacing-base`) and chapter headings `-0.02em` (`--ifm-letter-spacing-headings`), both in `custom.css`. Display headings on the home and blueprint pages set their own, slightly tighter values for their larger sizes.
+- **Reader text size.** The "Aa" button in the navbar (`src/components/TextSize`) opens a slider with seven stops from 90% to 150% (default 100%). It stores the chosen scale in `localStorage` and sets `--cpab-text-scale` inline on `<html>`, and a `headTags` script in `docusaurus.config.ts` applies it before the page paints (and maps the earlier Small, Large, and Extra large presets to 90%, 110%, and 130%), so keep the key, the range, and the legacy mapping in sync between the two. `custom.css` sizes chapter text (`.markdown`) as `--cpab-text-base` (16px, or 17px below 996px) times `--cpab-text-scale`, and scales content headings the same way. Only chapter content scales; the navbar, sidebar, and table of contents do not. **Components that render inside chapters must size their text in `em`, not `rem`**, so they follow the reader's choice (`JournalEntry` and `AuditReport` do).
 
 ## Sidebar Configuration
 

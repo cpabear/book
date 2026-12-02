@@ -192,7 +192,7 @@ Total indebtedness in the government-wide statement of net position includes eve
 **Grizzly County total indebtedness:**
 
 | Liability | Amount |
-|---|---|
+|---|--:|
 | General obligation bonds payable | \$45,000,000 |
 | Less unamortized discount on GO bonds | (900,000) |
 | Revenue bonds payable (enterprise fund) | 18,000,000 |
@@ -293,7 +293,7 @@ In both cases, experience differences and assumption changes are deferred and re
 Kodiak County provides retiree health benefits on a pay-as-you-go basis. Its measurement date is its fiscal year-end. For the year:
 
 | | Amount |
-|---|---|
+|---|--:|
 | Total OPEB liability, beginning | \$10,000,000 |
 | Service cost | 500,000 |
 | Interest on the total OPEB liability | 350,000 |
@@ -352,7 +352,7 @@ In the notes, GASB 101 lets the government disclose just the **net change** in t
 At year-end, Polar County employees have 30,000 hours of unused vacation and 50,000 hours of unused sick leave. Both carry forward. Based on its history, the county expects 25,000 vacation hours and 20,000 sick hours to be used as time off or paid. The average pay rate at year-end is \$40 per hour, and the employer's Social Security and Medicare rate is 7.65%.
 
 | Component | Calculation | Amount |
-|---|---|---|
+|---|---|--:|
 | Vacation | 25,000 hours × \$40 | \$1,000,000 |
 | Sick leave | 20,000 hours × \$40 | 800,000 |
 | Salary-related payments | \$1,800,000 × 7.65% | 137,700 |

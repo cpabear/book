@@ -20,8 +20,14 @@
 
   --ifm-font-family-base: "Inter", system-ui, sans-serif;
   --ifm-heading-font-family: "Inter", system-ui, sans-serif;
-  --ifm-letter-spacing-base: -0.02em; /* for body text */
-  --ifm-letter-spacing-headings: -0.025em; /* for headings */
+  /* Body text in chapters. Headings and interface text stay in Inter. */
+  --cpab-font-body: "Source Serif 4", Georgia, Cambria, "Times New Roman",
+    Times, serif;
+  --ifm-letter-spacing-base: -0.01em; /* for body text: slightly tight, less than headings */
+  --ifm-letter-spacing-headings: -0.02em; /* for headings */
+  /* Bold is semibold everywhere, headings included (Infima sets heading
+     weight from this variable). Avoid 700 unless it is strictly necessary. */
+  --ifm-font-weight-bold: 600;
 
   --doc-sidebar-width: 260px;
   --ifm-menu-link-padding-vertical: 0.4rem;
@@ -58,9 +64,439 @@ h6 {
   letter-spacing: var(--ifm-letter-spacing-headings);
 }
 
+/* Site-wide rule: no all-caps labels. Docusaurus and Infima uppercase
+   admonition headings by default; show them in the casing they are written in,
+   with the same letter spacing as other text. The default admonition labels
+   are capitalized in i18n/en/code.json. */
+.theme-admonition [class*="admonitionHeading"],
+.alert__heading {
+  text-transform: none;
+  letter-spacing: inherit;
+}
+
+/* Admonitions: a little more space around them, a heading slightly larger
+   than Docusaurus's fixed 14px (in em, so it follows the reader's text size),
+   and an icon about the height of the heading text instead of 1.6 times it */
+.theme-admonition {
+  margin-top: 1.75em;
+  margin-bottom: 1.75em;
+}
+
+.theme-admonition [class*="admonitionHeading"] {
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+  font-size: 1em;
+}
+
+.theme-admonition [class*="admonitionHeading"]:not(:last-child) {
+  margin-bottom: 0.55em;
+}
+
+.theme-admonition [class*="admonitionIcon"] {
+  display: flex;
+  margin-right: 0;
+}
+
+/* Lucide outline icons (src/theme/Admonition/Icon) in the admonition's
+   text color. Docusaurus fills its own icons, so the fill is turned off. */
+.theme-admonition [class*="admonitionIcon"] svg {
+  width: 1.1em;
+  height: 1.1em;
+  fill: none;
+  stroke: currentColor;
+}
+
+/* Chapter text size. The base is 16px, or 17px on phones and tablets
+   (Docusaurus's mobile layout). Readers can scale it from 90% to 150% with
+   the text size slider in the navbar (src/components/TextSize), which sets
+   --cpab-text-scale inline on <html>. Only chapter content scales: its text,
+   headings, and components sized in em. The navbar, sidebar, and table of
+   contents keep their sizes. */
+:root {
+  --cpab-text-base: 1rem;
+  --cpab-text-scale: 1;
+}
+
+@media (max-width: 996px) {
+  :root {
+    --cpab-text-base: 1.0625rem;
+  }
+}
+
+.markdown {
+  font-family: var(--cpab-font-body);
+  font-size: calc(var(--cpab-text-base) * var(--cpab-text-scale));
+}
+
+/* Controls inside chapters (tabs, buttons) stay in the interface font.
+   Headings already use --ifm-heading-font-family. */
+.markdown .tabs,
+.markdown button {
+  font-family: var(--ifm-font-family-base);
+}
+
+/* Bold text, including table headers, is semibold in both fonts. This
+   matches --ifm-font-weight-bold and covers the browser's own bold defaults. */
+b,
+strong,
+th,
+.footer__title {
+  font-weight: 600;
+}
+
+/* Chapter tables: no fills or stripes. 1px rules in the text color
+   separate the rows and columns; the outer left and right edges have no rule.
+   Header cells use the interface font and sit on the header rule; body cells
+   align to the top so each row reads straight across. A cell given its own
+   background (to highlight it) still shows it. */
+.markdown {
+  --ifm-table-border-color: var(--ifm-font-color-base);
+  --ifm-table-stripe-background: transparent;
+  --ifm-table-head-background: transparent;
+}
+
+/* Tables take their natural width (wrapping and scrolling when they do not
+   fit) and are centered. Tables no wider than half the text
+   column get data-narrow from src/clientModules/tableLayout.ts and sit at the
+   list indent instead. */
+.markdown table {
+  width: fit-content;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.markdown table[data-narrow] {
+  margin-left: var(--ifm-list-left-padding);
+  margin-right: 0;
+}
+
+/* Equal-width digits so amounts line up in right-aligned columns. Body cells
+   only: in Inter (the header font) this setting also widens hyphens. */
+.markdown table td {
+  font-variant-numeric: tabular-nums;
+}
+
+.markdown table th,
+.markdown table td {
+  padding: 0.55rem 0.75rem;
+  vertical-align: top;
+}
+
+/* Infima draws a 2px rule under the header; keep every rule at 1px. */
+.markdown table thead tr {
+  border-bottom-width: 1px;
+}
+
+/* Headers default to the left instead of the browser's centered default. A
+   column aligned in Markdown (|---:|) sets an inline style on its header,
+   which wins, so amount headers sit right-aligned over their numbers. */
+.markdown table th {
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.94em;
+  text-align: left;
+  vertical-align: bottom;
+}
+
+.markdown table th:first-child,
+.markdown table td:first-child {
+  border-left: none;
+}
+
+.markdown table th:last-child,
+.markdown table td:last-child {
+  border-right: none;
+}
+
+/* Section breaks (<hr>): three small centered dots in the text color, like
+   a printed section break, with generous space around them. The following
+   heading's top margin collapses into this space. */
+.markdown hr {
+  width: 2.25rem;
+  height: 4px;
+  margin: 3.5rem auto;
+  border: 0;
+  background: radial-gradient(
+      circle,
+      var(--ifm-font-color-base) 1.6px,
+      transparent 2.1px
+    )
+    0 0 / 0.75rem 4px repeat-x;
+}
+
+/* Mermaid diagrams. Labels use the body serif (docusaurus.config.ts passes
+   the same font to Mermaid, which sizes nodes with it). Nodes have no fill
+   and a 1px border in the text color, in both themes and in the enlarged
+   view. A node an author colors with `style X fill:...` keeps its fill,
+   which Mermaid writes inline with !important, and gets dark label text,
+   since those fills are light. Edge labels sit on the background color, with
+   a small halo, so the lines behind them stay hidden. */
+/* Infima's --ifm-background-color is transparent in light mode, so the
+   label background is set explicitly for each mode. The enlarged view
+   overrides it with its own surface color. */
+:root {
+  --cpab-diagram-background: #fff;
+}
+
+[data-theme="dark"] {
+  --cpab-diagram-background: var(--ifm-background-color);
+}
+
+svg[id^="mermaid-svg"] .node .label-container:not([style*="fill"]) {
+  fill: transparent !important;
+  stroke: var(--ifm-font-color-base) !important;
+  stroke-width: 1px !important;
+}
+
+svg[id^="mermaid-svg"] :is(.nodeLabel, .edgeLabel, .node .label) {
+  color: var(--ifm-font-color-base) !important;
+}
+
+svg[id^="mermaid-svg"] .node:has(.label-container[style*="fill"]) .nodeLabel {
+  color: #1c1e21 !important;
+}
+
+svg[id^="mermaid-svg"] :is(.edgeLabel, .edgeLabel p, .labelBkg) {
+  background-color: var(--cpab-diagram-background) !important;
+}
+
+svg[id^="mermaid-svg"] .edgeLabel rect {
+  fill: var(--cpab-diagram-background) !important;
+}
+
+/* A small halo in the background color, so a line passing close to a label
+   stops short of the letters. The label's foreignObject must not clip it. */
+svg[id^="mermaid-svg"] .labelBkg {
+  box-shadow: 0 0 0 4px var(--cpab-diagram-background);
+}
+
+svg[id^="mermaid-svg"] .edgeLabel foreignObject {
+  overflow: visible;
+}
+
+/* Long display formulas scroll sideways instead of being cut off at the edge
+   of narrow screens. The padding keeps tall fractions from being clipped, and
+   the smaller margin keeps the total spacing at KaTeX's default 1em. */
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  margin: 0.5em 0;
+  padding: 0.5em 0;
+}
+
+/* Infima sizes headings with --ifm-hN-font-size, which .markdown overrides on
+   desktop; multiply whatever value applies. */
+.markdown h1 {
+  font-size: calc(var(--ifm-h1-font-size) * var(--cpab-text-scale));
+}
+
+.markdown h2 {
+  font-size: calc(var(--ifm-h2-font-size) * var(--cpab-text-scale));
+}
+
+.markdown h3 {
+  font-size: calc(var(--ifm-h3-font-size) * var(--cpab-text-scale));
+}
+
+.markdown h4 {
+  font-size: calc(var(--ifm-h4-font-size) * var(--cpab-text-scale));
+}
+
+.markdown h5 {
+  font-size: calc(var(--ifm-h5-font-size) * var(--cpab-text-scale));
+}
+
+.markdown h6 {
+  font-size: calc(var(--ifm-h6-font-size) * var(--cpab-text-scale));
+}
+
+/* Sidebar and mobile drawer menu items: a touch lighter than Infima's 500 */
+.menu__link {
+  font-weight: 450;
+}
+
+/* Sidebar and breadcrumbs: no backgrounds. The current page is marked by
+   the link color alone. Other links rest in the menu gray and move to the
+   full text color on hover (white in dark mode), a quiet cue that does not
+   look like the current page. The two Infima variables cover every hover
+   background in both: menu links, carets, collapsible categories, and
+   breadcrumb links. The breadcrumbs' book icon and section crumb come from
+   src/theme/DocBreadcrumbs/Items/Home. */
+:root {
+  --ifm-menu-color-background-hover: transparent;
+  --ifm-breadcrumb-item-background-active: transparent;
+  --cpab-nav-hover-color: var(--ifm-font-color-base);
+}
+
+[data-theme="dark"] {
+  --cpab-nav-hover-color: var(--ifm-color-white);
+}
+
+.menu__link--active:not(.menu__link--sublist) {
+  background-color: transparent;
+}
+
+/* Infima is in a cascade layer, so this unlayered rule would beat its color
+   for the current crumb; leave that one out. */
+.breadcrumbs__item:not(.breadcrumbs__item--active) .breadcrumbs__link {
+  color: var(--ifm-menu-color);
+}
+
+.menu__link:not(.menu__link--active):hover,
+.breadcrumbs__link:any-link:hover {
+  color: var(--cpab-nav-hover-color);
+}
+
+/* Desktop sidebar: no rule between it and the page */
+@media (min-width: 997px) {
+  aside[class*="docSidebarContainer"] {
+    border-right: none;
+  }
+}
+
+/* Desktop sidebar scrollbar: a thin rounded thumb in a quiet gray on a clear
+   track, with no arrow buttons. It widens and darkens while hovered or
+   dragged, and its 10px gutter stays the grab area. Infima's thin-scrollbar
+   sets scrollbar-width: thin, which makes Chromium ignore the
+   ::-webkit-scrollbar styles and draw its own thin scrollbar (with arrow
+   buttons on Windows), so browsers that support those styles get
+   scrollbar-width reset, and Firefox gets the standard properties. */
+.theme-doc-sidebar-container .thin-scrollbar {
+  --cpab-scrollbar-thumb: var(--ifm-color-gray-400);
+  --cpab-scrollbar-thumb-hover: var(--ifm-color-gray-600);
+}
+
+[data-theme="dark"] .theme-doc-sidebar-container .thin-scrollbar {
+  --cpab-scrollbar-thumb: var(--ifm-color-gray-700);
+  --cpab-scrollbar-thumb-hover: var(--ifm-color-gray-600);
+}
+
+@supports selector(::-webkit-scrollbar) {
+  .theme-doc-sidebar-container .thin-scrollbar {
+    scrollbar-width: auto;
+    scrollbar-color: auto;
+  }
+
+  .theme-doc-sidebar-container .thin-scrollbar::-webkit-scrollbar {
+    width: 10px;
+  }
+
+  .theme-doc-sidebar-container .thin-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .theme-doc-sidebar-container .thin-scrollbar::-webkit-scrollbar-thumb {
+    border: 3px solid transparent;
+    border-radius: 10px;
+    background-color: var(--cpab-scrollbar-thumb);
+    background-clip: content-box;
+  }
+
+  .theme-doc-sidebar-container .thin-scrollbar::-webkit-scrollbar-thumb:hover,
+  .theme-doc-sidebar-container .thin-scrollbar::-webkit-scrollbar-thumb:active {
+    border-width: 2px;
+    background-color: var(--cpab-scrollbar-thumb-hover);
+  }
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  .theme-doc-sidebar-container .thin-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: var(--cpab-scrollbar-thumb) transparent;
+  }
+}
+
+/* Sidebar category chevrons: lucide's chevron-down, drawn as a mask so CSS
+   sets its color, at the menu text size (1em) instead of Infima's larger
+   Material icon. It points down when a category is open and right when it
+   is collapsed. */
+.menu__link--sublist-caret::after,
+.menu__caret::before {
+  width: 1em;
+  min-width: 1em;
+  height: 1em;
+  background: var(--ifm-menu-color);
+  filter: none;
+  -webkit-mask: var(--cpab-chevron) center / contain no-repeat;
+  mask: var(--cpab-chevron) center / contain no-repeat;
+  transform: none;
+}
+
+.menu__list-item--collapsed .menu__link--sublist::after,
+.menu__list-item--collapsed .menu__caret::before {
+  transform: rotate(-90deg);
+}
+
+:root {
+  --cpab-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+}
+
+/* Desktop docs sidebar: 14px with slightly tighter item spacing. The mobile
+   drawer keeps Infima's 16px and the wider spacing, which suit tapping. */
 .theme-doc-sidebar-menu {
-  font-size: 0.9rem; /* default ≈ 1rem (16px) */
+  --ifm-menu-link-padding-vertical: 0.35rem;
+  font-size: 0.875rem;
   line-height: 1.4;
+}
+
+/* Desktop sidebar: room below the last item, so a long sidebar can scroll it
+   up off the bottom edge of the window. The padding is on the list rather
+   than the scrolling nav, so every browser counts it as scrollable. */
+.theme-doc-sidebar-container .theme-doc-sidebar-menu {
+  padding-bottom: 4rem;
+}
+
+/* Previous and Next links at the bottom of each page: plain text with no box,
+   padding, or hover background. The "Previous" and "Next" labels are Inter in
+   a quiet gray; the page names are the body serif in the link color, with an
+   underline on hover. Lucide chevrons replace Infima's << and >>
+   (src/theme/PaginatorNavLink). Navigation, so it does not follow the
+   reader's text size. */
+.pagination-nav__link,
+.pagination-nav__link:hover,
+.pagination-nav__link:active {
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  background: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.pagination-nav__sublabel {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.3rem;
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.9375rem;
+  font-weight: 450;
+  color: var(--ifm-color-gray-700);
+}
+
+[data-theme="dark"] .pagination-nav__sublabel {
+  color: var(--ifm-color-gray-600);
+}
+
+.pagination-nav__link--next .pagination-nav__sublabel {
+  justify-content: flex-end;
+}
+
+.pagination-nav__label {
+  font-family: var(--cpab-font-body);
+  font-size: var(--cpab-text-base); /* body text size: 16px, 17px on phones */
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.pagination-nav__link--prev .pagination-nav__label::before,
+.pagination-nav__link--next .pagination-nav__label::after {
+  content: none;
+}
+
+.pagination-nav__link:hover .pagination-nav__label {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
 }
 
 /* Design tokens for the home page and the blueprint guide. Both pages wrap

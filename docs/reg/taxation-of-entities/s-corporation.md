@@ -173,7 +173,7 @@ Because distributions come off **before** losses, a large distribution can use u
 > **Example:** Jamie owns 100% of Honey Security, an S corporation. Her stock basis at the start of the year is \$50,000. During the year, Honey Security has \$80,000 of ordinary business income, \$5,000 of tax-exempt interest, \$8,000 of charitable contributions, and \$2,000 of nondeductible expenses, and it distributes \$30,000 to her.
 
 | Step | Amount |
-|------|--------|
+|------|-------:|
 | Beginning stock basis | \$50,000 |
 | + Ordinary income | \$80,000 |
 | + Tax-exempt interest | \$5,000 |

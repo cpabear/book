@@ -104,7 +104,7 @@ $$
 **Example (Kodiak Partners):** Kodiak Partners invests \$40,000 in a project with these cash flows:
 
 | Year | Cash Flow | Cumulative |
-|---|---|---|
+|---|--:|--:|
 | 1 | \$12,000 | \$12,000 |
 | 2 | \$14,000 | \$26,000 |
 | 3 | \$16,000 | \$42,000 |
@@ -205,7 +205,7 @@ Make-or-buy and system replacement decisions use the same principle: only **diff
 **Example (Cub Entertainment):** Cub Entertainment makes a component at these per-unit costs:
 
 | Cost Element | Per Unit |
-|---|---|
+|---|--:|
 | Direct materials | \$8.00 |
 | Direct labor | \$12.00 |
 | Variable overhead | \$5.00 |
@@ -266,7 +266,7 @@ Volatility raises the value of both calls and puts. The risk-free rate moves the
 Grizzly Industries is choosing between two mutually exclusive projects. Each costs \$200,000, and the required rate of return is 12%.
 
 | Year | PV Factor at 12% | Alpha Cash Flow | PV of Alpha | Beta Cash Flow | PV of Beta |
-|---|---|---|---|---|---|
+|---|---|--:|--:|--:|--:|
 | 1 | 0.8929 | \$80,000 | \$71,432 | \$30,000 | \$26,787 |
 | 2 | 0.7972 | \$70,000 | \$55,804 | \$50,000 | \$39,860 |
 | 3 | 0.7118 | \$60,000 | \$42,708 | \$70,000 | \$49,826 |

@@ -52,7 +52,7 @@ Several costs are expensed even when they are incurred during the application de
 Bear Co. incurs the following costs to develop a custom ERP system for its own use.
 
 | Cost | Amount | Stage |
-| --- | --- | --- |
+| --- | --: | --- |
 | Feasibility study and vendor evaluation | \$50,000 | Preliminary project |
 | External consultant (coding and configuration) | \$400,000 | Application development |
 | Salaries of programmers working directly on the project | \$200,000 | Application development |
@@ -156,7 +156,7 @@ Three kinds of cost are not capitalized as software:
 Bear Co. develops a tax preparation product and incurs these costs:
 
 | Cost | Amount | Timing |
-| --- | --- | --- |
+| --- | --: | --- |
 | Market research and concept design | \$100,000 | Before technological feasibility |
 | Coding and testing of an early prototype | \$300,000 | Before technological feasibility |
 | *Working model completed (technological feasibility)* | | *Milestone* |

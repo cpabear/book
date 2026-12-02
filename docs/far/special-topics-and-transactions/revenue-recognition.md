@@ -115,7 +115,7 @@ A discount is allocated to **all** performance obligations proportionally, unles
 Grizzly Inc. enters a \$120,000 contract for equipment and installation. The SSPs are \$100,000 (equipment) and \$40,000 (installation), a total of \$140,000. The \$20,000 discount is spread across both obligations by allocating the \$120,000 price in proportion to SSP:
 
 | Obligation | SSP | Ratio | Allocated Price |
-|---|---|---|---|
+|---|--:|---|--:|
 | Equipment | \$100,000 | 71.4% | \$85,714 |
 | Installation | \$40,000 | 28.6% | \$34,286 |
 | **Total** | **\$140,000** | **100%** | **\$120,000** |

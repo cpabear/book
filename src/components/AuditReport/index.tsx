@@ -16,10 +16,10 @@ const TITLES: Record<Standard, string> = {
   pcaob: "Report of Independent Registered Public Accounting Firm",
 };
 
-// A serif face for the report body and a script face for the firm signature.
-// Loaded only on pages that render a report.
+// A script face for the firm signature, loaded only on pages that render a
+// report. The report body uses the site's body font (Source Serif 4).
 const FONT_STYLESHEET =
-  "https://fonts.googleapis.com/css2?family=Mrs+Saint+Delafield&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap";
+  "https://fonts.googleapis.com/css2?family=Mrs+Saint+Delafield&display=swap";
 
 interface AuditReportProps {
   /** "aicpa" for a nonissuer (GAAS) report, "pcaob" for an issuer report. */
@@ -77,7 +77,7 @@ export default function AuditReport({
 
       <div className={styles.toolbar}>
         <span className={styles.toolbarLabel}>
-          <span className={styles.sampleTag}>Sample</span>
+          <span className={styles.sampleTag}>Sample report</span>
           {source && <span className={styles.source}>{source}</span>}
         </span>
         {highlightable && (

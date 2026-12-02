@@ -242,7 +242,7 @@ The cash basis is not GAAP, and the exam assumes the accrual basis unless a ques
 Sloth Security collected \$300,000 in cash from customers during the year. Additional information:
 
 | Item | Beginning of Year | End of Year |
-|---|---|---|
+|---|--:|--:|
 | Accounts receivable (AR) | \$40,000 | \$55,000 |
 | Unearned revenue | \$10,000 | \$6,000 |
 

@@ -139,7 +139,7 @@ Cr. Deferred Inflows of Resources (Unavailable Revenue) 100,000
 ```
 
 | Component | Amount | Modified accrual treatment |
-|---|---|---|
+|---|--:|---|
 | Collected during fiscal 20X5 | \$9,200,000 | Revenue |
 | Collected within 60 days after year-end | 500,000 | Revenue |
 | Collected after 60 days | 100,000 | Deferred inflow |

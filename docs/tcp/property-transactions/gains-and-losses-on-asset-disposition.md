@@ -231,7 +231,7 @@ Investors in a small corporation that fails would normally have a capital loss, 
 | **Active business** | For the 5 years before the loss (or the corporation's life, if shorter), more than **50%** of gross receipts came from sources other than passive income such as rents, royalties, dividends, and interest |
 
 | Filing Status | Maximum Ordinary Loss Per Year |
-|---|---|
+|---|--:|
 | Single, head of household, or married filing separately | **\$50,000** |
 | Married filing jointly | **\$100,000** |
 

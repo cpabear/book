@@ -259,7 +259,7 @@ Because the two sets of statements measure different things, the governmental fu
 **Example: Bear City**
 
 | | Amount |
-|---|---|
+|---|--:|
 | Total fund balances (governmental funds) | \$10,490,000 |
 | Capital assets used in governmental activities | 68,000,000 |
 | Accumulated depreciation | (22,000,000) |

@@ -62,6 +62,8 @@ const config: Config = {
 
   stylesheets: [
     "https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap",
+    // Body text (see --cpab-font-body in src/css/custom.css)
+    "https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap",
     {
       href: "https://cdn.jsdelivr.net/npm/katex@0.16.47/dist/katex.min.css",
       type: "text/css",
@@ -70,6 +72,26 @@ const config: Config = {
       crossorigin: "anonymous",
     },
   ],
+
+  // Apply the reader's saved text size before the page paints, so chapter text
+  // does not jump after hydration. Keep the key and values in sync with
+  // src/components/TextSize.
+  headTags: [
+    {
+      tagName: "script",
+      attributes: {},
+      // Accepts the slider's stops (0.9 to 1.5) and the earlier presets.
+      innerHTML:
+        "(function(){try{var s=localStorage.getItem('cpabear-text-size');" +
+        "var v={small:0.9,large:1.1,xlarge:1.3}[s]||parseFloat(s);" +
+        "if(v>=0.9&&v<=1.5&&v!==1){" +
+        "document.documentElement.style.setProperty('--cpab-text-scale',String(v));}" +
+        "}catch(e){}})();",
+    },
+  ],
+
+  // Centers wide chapter tables and indents narrow ones (see the module)
+  clientModules: ["./src/clientModules/tableLayout.ts"],
 
   themes: ["@docusaurus/theme-mermaid"],
   markdown: {
@@ -94,7 +116,10 @@ const config: Config = {
       theme: { light: "neutral", dark: "dark" },
       options: {
         themeVariables: {
-          fontFamily: "Inter, Arial, sans-serif",
+          // The body serif. Mermaid sizes nodes by measuring labels in this
+          // font, so it must match the CSS (src/css/custom.css).
+          fontFamily:
+            '"Source Serif 4", Georgia, Cambria, "Times New Roman", serif',
         },
       },
     },
@@ -144,6 +169,11 @@ const config: Config = {
         {
           href: "https://github.com/subwaymatch/cpabear-book",
           label: "GitHub",
+          position: "right",
+        },
+        // Reader text size control (src/components/TextSize)
+        {
+          type: "custom-textSize",
           position: "right",
         },
       ],

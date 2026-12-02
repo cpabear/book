@@ -109,7 +109,7 @@ An accrued warranty liability works the same way: the expense is recorded for bo
 Panda Industries has pretax financial income of \$500,000 and a 21% tax rate. The following differences arose this year:
 
 | Item | Amount | Type |
-|---|---|---|
+|---|--:|---|
 | Municipal bond interest | \$20,000 | Permanent |
 | Excess tax depreciation | \$40,000 | Temporary (DTL) |
 | Warranty accrual (not yet paid) | \$15,000 | Temporary (DTA) |
@@ -232,7 +232,7 @@ A company sometimes takes a position on its return that the tax authority might 
 Polar Co. takes a deduction worth \$21,000 of tax on its return and concludes the position is more likely than not to be sustained. It estimates these possible outcomes:
 
 | Benefit Realized | Probability | Cumulative Probability |
-|---|---|---|
+|--:|---|---|
 | \$21,000 | 30% | 30% |
 | \$15,000 | 30% | 60% |
 | \$8,000 | 40% | 100% |
@@ -292,7 +292,7 @@ Within these categories, any reconciling item equal to at least **5%** of the am
 For Panda Industries in the comprehensive example, the only reconciling item is the nontaxable municipal bond interest:
 
 | | Amount | Percent |
-|---|---|---|
+|---|--:|---|
 | Tax at the U.S. federal statutory rate (\$500,000 × 21%) | \$105,000 | 21.00% |
 | Nontaxable or nondeductible items (municipal bond interest) | (4,200) | (0.84%) |
 | **Income tax expense and effective rate** | **\$100,800** | **20.16%** |

@@ -36,7 +36,7 @@ When several assets are acquired for one price, the total cost is **allocated ba
 Polar Co. pays \$900,000 for land, a building, and equipment. Independent appraisals show:
 
 | Asset | Appraised Value | Proportion | Allocated Cost |
-|-------|----------------|------------|----------------|
+|-------|---------------:|------------|---------------:|
 | Land | \$400,000 | 40% | \$360,000 |
 | Building | \$500,000 | 50% | \$450,000 |
 | Equipment | \$100,000 | 10% | \$90,000 |
@@ -73,7 +73,7 @@ The amount capitalized is **avoidable interest**: the interest the company would
 Kodiak Partners begins constructing a warehouse on January 1. Expenditures during the year are:
 
 | Date | Amount | Months Outstanding | Weight | Weighted Amount |
-|------|--------|-------------------|--------|-----------------|
+|------|-------:|-------------------|--------|----------------:|
 | Jan 1 | \$200,000 | 12/12 | 1.00 | \$200,000 |
 | Jul 1 | \$300,000 | 6/12 | 0.50 | \$150,000 |
 | Oct 1 | \$100,000 | 3/12 | 0.25 | \$25,000 |
@@ -150,7 +150,7 @@ $$
 Panda Industries purchases equipment for \$100,000 with a \$10,000 salvage value and a five-year useful life:
 
 | Year | Straight-Line | SYD | DDB |
-|------|--------------|-----|-----|
+|------|-------------:|----:|----:|
 | 1 | \$18,000 | \$30,000 | \$40,000 |
 | 2 | \$18,000 | \$24,000 | \$24,000 |
 | 3 | \$18,000 | \$18,000 | \$14,400 |

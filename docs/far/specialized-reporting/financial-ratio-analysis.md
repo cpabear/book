@@ -420,7 +420,7 @@ Asset turnover is often listed as a performance metric as well; it is covered wi
 Below is a condensed set of financial data for **Cub Entertainment** for the year ended December 31, 2024. All sales are on credit, so net credit sales equal net sales. Every ratio below is computed from this single data set.
 
 | Item | Amount |
-|------|--------|
+|------|-------:|
 | Cash | \$80,000 |
 | Marketable Securities | \$20,000 |
 | Net Accounts Receivable (ending) | \$150,000 |

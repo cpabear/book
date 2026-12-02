@@ -95,7 +95,7 @@ Dr. Deferred tax liability      8,400
 The statement of retained earnings shows the correction as an adjustment to the beginning balance:
 
 | Line | Amount |
-|---|---|
+|---|--:|
 | Beginning retained earnings (as previously reported) | \$500,000 |
 | Prior period adjustment (net of tax) | (\$31,600) |
 | **Beginning retained earnings (as restated)** | **\$468,400** |
