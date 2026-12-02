@@ -10,6 +10,14 @@ The **Financial Accounting and Reporting (FAR)** section of the CPA Exam tests w
 
 FAR is one of three Core sections of the Uniform CPA Examination, along with AUD (Auditing and Attestation) and REG (Taxation and Regulation). Each candidate also takes one Discipline section: BAR (Business Analysis and Reporting), ISC (Information Systems and Controls), or TCP (Tax Compliance and Planning). In most jurisdictions, you must pass all four sections within a rolling 30-month window.
 
+:::info[Exam Structure]
+
+The FAR exam is **4 hours** long and contains **50 multiple-choice questions (MCQs)** and **7 task-based simulations (TBSs)**. MCQs and TBSs each count for **50%** of the score. The questions come in five testlets: two of 25 MCQs each, then three of simulations (2, 3, and 2 TBSs).
+
+Core sections can be scheduled year-round. In 2027 the exam moves to a new delivery platform: no exams are given July 1-11, 2027, and testing resumes July 12, 2027.
+
+:::
+
 ---
 
 ## What the 2027 Blueprint Covers
