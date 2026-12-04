@@ -49,7 +49,9 @@ adjustment does and how adjusting entries differ from correcting entries.
   including contrast (52 of 52 text samples pass).
 - The narration was transcribed back and compared with the script: it matched,
   apart from numbers written as digits and "Bear Co." read as "Bear Company".
-- Loudness was measured, not listened to: each clip is normalized to -16 LUFS
-  with peaks under -1.5 dBTP. There is no music bed.
+- Loudness was measured, not listened to. Each mono clip is normalized to
+  -16 LUFS; the render carries it on both stereo channels, so the MP4 measures
+  -13.5 LUFS integrated with a -1.4 dBFS true peak, close to the -14 LUFS that
+  streaming players normalize to. There is no music bed.
 - Text is sized for a desktop or TV screen. On a phone held upright the tables
   and journal entries are small; a portrait cut would need its own layouts.
