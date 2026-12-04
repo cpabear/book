@@ -2,7 +2,7 @@
 
 Information systems change constantly. Vendors release patches, developers fix bugs and add features, and administrators adjust configurations as the business grows. Each change is a chance to introduce an error, open a security hole, or knock a critical system offline. **Change management** is the set of processes and controls that govern how changes to systems are requested, approved, tested, put into production, and monitored afterward.
 
-Change management failures are among the deficiencies the exam tests most often, because one weak spot (a developer who can push code straight to production) breaks several control principles at once. This chapter covers the purpose of change management, the tools and documentation it relies on, the separate environments changes move through, the types of testing, approaches to converting to a new system, patch management, and configuration settings. It closes with how to test change control policies, including in organizations that deploy code continuously.
+Change management failures are among the deficiencies the exam tests most often, because one weak spot (a developer who can push code straight to production) breaks several control principles at once. This chapter covers the purpose of change management, the tools and documentation it relies on, the separate environments changes move through, the types of testing, approaches to converting to a new system, patch management, emergency changes, and configuration settings. It closes with how to test change control policies, including in organizations that deploy code continuously.
 
 ---
 
@@ -17,6 +17,8 @@ A sound change management process makes sure that every change to a system is:
 - **Reversible**, so that a failed change can be rolled back.
 
 Without these, an unauthorized change can slip in malicious code or errors, an untested change can corrupt data, and an undocumented change makes problems impossible to trace. The risks apply to hardware as much as to software: replacing a server or reconfiguring a firewall needs the same discipline as changing application code.
+
+Change management carries on the discipline of the **system development life cycle (SDLC)**, the sequence of phases through which a new system is planned, analyzed (requirements gathered), designed, developed or acquired, tested, implemented, and then maintained. Once a system is in production, each change to it makes a small trip through the same phases: someone requests and justifies it, it is designed and built, it is tested, it is approved, and it is deployed. In a SOC 2® engagement, these controls are evaluated against common criterion **CC8.1**, under which the entity "authorizes, designs, develops or acquires, configures, documents, tests, approves, and implements changes to infrastructure, data, software, and procedures to meet its objectives."
 
 ---
 
@@ -111,10 +113,20 @@ When an organization replaces a system, it must decide how to move from the old 
 3. **Testing** the patch in a non-production environment to make sure it does not break anything.
 4. **Scheduling** deployment for a window that limits disruption.
 5. **Deploying** the patch to production.
-6. **Validating** that the patch installed correctly and the system works.
+6. **Validating** that the patch installed correctly and the system works, and monitoring the system afterward for unexpected effects.
 7. **Documenting** what was patched, where, and with what result.
 
-A critical vulnerability that attackers are already exploiting may justify an emergency process that shortens testing. Even then, the emergency change should be documented and reviewed after deployment.
+A critical vulnerability that attackers are already exploiting may justify the emergency change process described next, which shortens testing. Even then, the change should be documented and reviewed after deployment.
+
+---
+
+## Emergency Changes
+
+Some changes cannot wait for the normal cycle: a production failure in the middle of month-end close, or a flaw that attackers are actively exploiting. A sound policy allows for these without letting "emergency" become a back door around the controls. It defines what qualifies as an emergency and who may authorize one, often a designated manager who can approve by phone. It grants any access needed to fix production through a temporary, logged emergency account (sometimes called a firefighter or break-glass account) rather than standing developer access. And it requires every emergency change to be documented, tested, and formally approved after the fact within a set period, such as the next business day, with a review of whether it was a genuine emergency.
+
+To test the design, the auditor inspects the emergency change policy for these elements. To test operation, the auditor obtains the list of emergency changes for the period and, for a sample, inspects the after-the-fact approval, testing, and review, and compares the emergency account's activity log with the change tickets. A high share of changes labeled "emergency" is a warning sign in itself.
+
+**Example:** At **Panda Industries**, 30 of the year's 120 production changes were logged as emergencies. For 8 of the 30, no one approved the change after the fact, and the emergency account was used for work that had no ticket at all. Its policy contains all of these elements, but it was not followed: these are operating deviations, and the 25% emergency rate suggests the emergency process is being used to skip normal review.
 
 ---
 
@@ -182,6 +194,7 @@ Any difference between the observed procedure and the documented policy is a dev
 | Testing | Unit, integration, system, and acceptance testing, plus regression testing |
 | Conversion approaches | Direct (highest risk), parallel (lowest risk), pilot, and phased |
 | Patch management | Monitor, prioritize, test, schedule, deploy, validate, document |
+| Emergency changes | Defined criteria, temporary logged access, and documented approval and testing after the fact |
 | Configuration parameters | Baseline the settings, restrict changes, route them through change management, and monitor for drift |
 | CI/CD | Independent review before merge, test gates that cannot be bypassed, a protected pipeline, and a full log |
 

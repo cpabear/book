@@ -2,7 +2,7 @@
 
 A control makes sense only against a threat. A firewall answers outsiders probing the network, security training answers phishing, and segregation of duties answers the insider who might misuse access. Before a CPA can judge whether an organization's security controls are adequate, the CPA has to know who might attack, how they attack, and what they are after.
 
-This chapter starts with the attackers themselves (threat agents), then the main types of attacks and the specific techniques they use, then the stages a cyber-attack typically moves through. It then looks at the risks specific to cloud, Internet of Things, and mobile environments, at threat modeling, and at how to determine the threats facing a particular organization. Most of this is tested at the Remembering and Understanding level, but expect scenario questions that ask you to identify the threat in a set of facts.
+This chapter starts with the attackers themselves (threat agents), then the main types of attacks and the specific techniques they use, then the stages a cyber-attack typically moves through. It then looks at the risks specific to cloud, Internet of Things, and mobile environments, at threat modeling and the changing threat landscape (including AI-enabled attacks), and at how to determine the threats facing a particular organization. Most of this is tested at the Remembering and Understanding level, but expect scenario questions that ask you to identify the threat in a set of facts.
 
 ---
 
@@ -11,6 +11,8 @@ This chapter starts with the attackers themselves (threat agents), then the main
 A **threat agent**, also called a **threat actor**, is any person, group, or organization that could harm an organization's information systems. The blueprint classifies threat agents two ways: by their relationship to the organization (internal or external) and by their backing (nation-state sponsored or not).
 
 **Internal threats** come from people who have, or had, authorized access: employees, contractors, temporary workers, and business partners with system access. They are dangerous because they already hold credentials, know the systems, and can often walk into the building, so their activity looks normal. Not every insider means harm; a careless employee who emails the wrong file is an internal threat too. **External threats** come from people with no authorized access who try to get past the organization's defenses.
+
+The blueprint also uses **adversary**, **attacker**, and **hacker**. All three mean someone who tries to compromise a system; "adversary" is common in NIST publications. Hackers are sometimes sorted by intent: a **black-hat** hacker breaks in for gain or harm, a **white-hat** (ethical) hacker tests systems with the owner's permission, as a penetration tester does, and a **gray-hat** hacker probes without permission but without malicious intent. Permission is what separates a white hat from the rest.
 
 | Threat Actor | Description | Typical Motivation | Sophistication |
 |---|---|---|---|
@@ -80,6 +82,7 @@ A **distributed denial of service (DDoS)** attack floods a server, application, 
 | **Smishing** | Phishing by text message | Text message |
 | **Pretexting** | Inventing a believable scenario to win trust and extract information | Any |
 | **Baiting** | Leaving infected media, such as USB drives, where someone will plug them in | Physical |
+| **Deepfake impersonation** | AI-generated audio or video of a trusted person, such as the CFO, used to approve a payment or reset a password | Phone or video call |
 
 Social engineering is one of the most common ways attackers get in, and technical controls cannot fully stop it because it targets people. **Security awareness training**, together with procedures such as calling a vendor back at a known number before changing its bank details, is the key control.
 
@@ -195,6 +198,10 @@ Mobile devices carry corporate data outside the organization's physical perimete
 
 The **threat landscape** is the full set of threats facing an organization at a given time. It depends on the organization's industry, its locations and the laws that apply there, its technology and attack surface, its public profile, and current events and attack trends. Because the landscape keeps changing, organizations should reassess it regularly so their controls keep up.
 
+Artificial intelligence is the clearest recent change. Attackers use generative AI to write fluent, personalized phishing messages at scale, to clone voices and fake video for business email compromise and vishing, and to speed up reconnaissance and malware development. Organizations that adopt AI tools also add new targets, such as **prompt injection** (hiding instructions in the input an AI tool reads, so that it leaks data or takes an action it should not) and **data poisoning** (corrupting the data a model learns from). The defenses are mostly the familiar ones, applied with less trust in what looks authentic.
+
+**Example:** A treasury clerk at **Panda Industries** joins a video call with what appear to be the CFO and two colleagues and is told to wire \$2,000,000 to a new supplier that day. All three were AI-generated deepfakes. Training alone may not catch a convincing fake, so the control that works is procedural: any new payee or urgent wire needs a second approver and a call-back to a phone number already on file.
+
 ---
 
 ## Determining the Threats to an Organization
@@ -235,7 +242,7 @@ Always fit the analysis to the organization. A hospital's top threats (ransomwar
 | Techniques | Buffer overflow, mobile code, XSS, SQL injection, race conditions, covert channels, replay, return-oriented programming |
 | Attack stages | Reconnaissance, gaining access, escalating privileges, maintaining access, network exploitation, covering tracks |
 | Cloud, IoT, and mobile | Misconfiguration and shared-responsibility gaps; default credentials and unpatched devices; BYOD, lost devices, and unsecured Wi-Fi |
-| Threat modeling | Structured methods such as STRIDE, PASTA, and attack trees; the threat landscape changes and must be reassessed |
+| Threat modeling | Structured methods such as STRIDE, PASTA, and attack trees; the threat landscape changes (AI-enabled phishing and deepfakes are the latest shift) and must be reassessed |
 | Determining threats | Look at third-party connections and at each type of asset, in the context of the organization's industry |
 
 ---

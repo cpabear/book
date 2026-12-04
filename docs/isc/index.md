@@ -12,9 +12,9 @@ This part of the book follows the exam's three content areas in order: informati
 
 :::info[Exam Structure]
 
-The ISC exam is **4 hours** long and contains **82 multiple-choice questions (MCQs)** and **6 task-based simulations (TBSs)**. MCQs count for **60%** of the score and TBSs for **40%**. ISC is one of three Discipline sections, alongside BAR (Business Analysis and Reporting) and TCP (Tax Compliance and Planning); candidates pass one of the three.
+The ISC exam is **4 hours** long and contains **82 multiple-choice questions (MCQs)** and **6 task-based simulations (TBSs)**. The questions come in five testlets: two of 41 MCQs each, then three of simulations. MCQs count for **60%** of the score and TBSs for **40%**, the only section not weighted 50/50. ISC is one of three Discipline sections, alongside BAR (Business Analysis and Reporting) and TCP (Tax Compliance and Planning); candidates pass one of the three.
 
-Discipline sections can be taken only in the first month of each calendar quarter. In 2027 the exam moves to a new delivery platform: no exams are given July 1-11, 2027, and the third-quarter Discipline window runs July 12 to August 12, 2027.
+Discipline sections can be taken only in the first month of each calendar quarter. In 2027 the exam moves to a new delivery platform: no exams are given July 1-11, 2027, and the third-quarter Discipline window runs July 12 to August 12, 2027. The switch changes the interface, not what is tested. Discipline scores are released once for each window, several weeks after it closes. The 2027 target dates are March 16 (January window), June 9 (April window), September 28 (July 12 to August 12 window), and December 17 (October window). Check the AICPA's score release page before you schedule, because these target dates can change.
 
 :::
 
@@ -42,9 +42,9 @@ This book follows the **2027 ISC Blueprint**, which the AICPA Board of Examiners
 
 ISC leans more on Remembering and Understanding than any other section. Most of the Analysis tasks ask you to detect deficiencies in the design and operation of controls.
 
-:::note[Testing before January 1, 2027?]
+:::note[Started with 2026 materials?]
 
-Sittings through December 31, 2026 (the last ISC window of 2026 is October) use the 2026 Blueprint. Everything in this book still applies to you. The one difference is that the 2026 Blueprint also includes the COSO blockchain task described above; the [Enterprise and Accounting Information Systems](./information-systems/enterprise-and-accounting-information-systems.md) chapter has a short note on it.
+The last ISC window under the 2026 Blueprint ran October 1-31, 2026, so every ISC sitting from here on uses the 2027 Blueprint. Material written for 2026 still applies, except the COSO blockchain task and publication described above, which you can skip; the [Enterprise and Accounting Information Systems](./information-systems/enterprise-and-accounting-information-systems.md) chapter has a short note on it.
 
 :::
 
@@ -82,12 +82,14 @@ The ISC References limit what can be tested: a task that names a framework is te
 | **COSO guidance** | *Enterprise Risk Management for Cloud Computing* and *Managing Cyber Risk in a Digital Age* |
 | **COBIT 2019** | ISACA's governance framework for enterprise information and technology (Introduction and Methodology, Chapters 1-5) |
 | **NIST Cybersecurity Framework (CSF)** | Framework for managing cybersecurity risk; version 2.0 (2024) is current |
-| **NIST Privacy Framework** | Framework for managing privacy risk (introduction, basics, and glossary) |
+| **NIST Privacy Framework** | Framework for managing privacy risk (introduction, basics, and glossary); version 1.0 (2020) is current |
 | **NIST SP 800-53 Rev. 5** | Catalog of security and privacy controls (Chapters 1 and 2) |
 | **CIS Controls v8.1** | Eighteen prioritized controls (overview of each control) |
-| **HIPAA** | Security and Privacy Rules for protected health information (45 CFR 164.103-164.530) |
+| **HIPAA** | Security, Breach Notification, and Privacy Rules for protected health information (45 CFR 164.103-164.530) |
 | **GDPR** | EU General Data Protection Regulation (Articles 4-34) |
 | **PCI DSS v4.x** | Requirements for protecting payment account data |
+
+Several of these sources are being revised. The AICPA exposed proposed 2027 Trust Services Criteria for comment in October 2026, ISACA released COBIT 7 in November 2026, NIST's Privacy Framework 1.1 is still a draft, and HHS has proposed, but not finalized, an overhaul of the HIPAA Security Rule. None of these changes is in the 2027 References. Where the References name a version, that version is the one tested, so study the sources as listed above. The [Regulations, Standards, and Frameworks](./regulations-standards-and-frameworks/regulations-standards-and-frameworks.md) chapter says where the HIPAA, NIST, and COBIT changes stand.
 
 ---
 

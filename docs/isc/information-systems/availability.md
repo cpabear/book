@@ -2,7 +2,7 @@
 
 A system that is accurate and secure but down during month-end close is not much use. **Availability** is the ability of an information system to be up and usable when it is needed. For a company that bills customers, pays suppliers, and closes its books through its systems, even a few hours of downtime can mean lost revenue, missed deadlines, and broken promises to customers.
 
-This chapter covers how organizations plan for disruptions (business resiliency, continuity plans, and disaster recovery plans), how they keep copies of data and systems (mirroring, replication, and backups), how they decide what to protect first (business impact analysis), and how availability is measured. It ends with how a service auditor evaluates availability controls in a SOC 2® engagement. Expect both recall questions and scenarios that ask whether a backup strategy meets the organization's recovery objectives.
+This chapter covers how organizations plan for disruptions (business resiliency, continuity plans, disaster recovery plans, and recovery sites), how they keep copies of data and systems (mirroring, replication, and backups), how they decide what to protect first (business impact analysis), and how availability is measured. It ends with how a service auditor evaluates availability controls in a SOC 2® engagement. Expect both recall questions and scenarios that ask whether a backup strategy meets the organization's recovery objectives.
 
 ---
 
@@ -18,6 +18,19 @@ This chapter covers how organizations plan for disruptions (business resiliency,
 The DRP is usually a component of the BCP: the continuity plan says which business functions must keep going, and the recovery plan says how the technology behind them comes back.
 
 When evaluating either plan, ask whether it covers all critical functions and systems, assigns specific people to specific recovery tasks, includes a communication protocol for employees, customers, and regulators, and is updated when systems or personnel change. Above all, ask whether it has been **tested**. Tests range from a tabletop exercise (walking through a scenario in a meeting) to a simulation, to a parallel test (bringing up the recovery site while production keeps running), to a full interruption test (actually switching over). A plan that has never been tested gives false comfort, and exam scenarios often feature a well-written plan that fails the first time it is used.
+
+### Alternate Processing Sites
+
+A DRP also says **where** processing will resume if the primary site is lost. The choice of recovery site is a trade-off between cost and recovery speed:
+
+| Site | What It Has | Time to Resume | Cost |
+|---|---|---|---|
+| **Hot site** | A fully equipped facility with current systems and data, ready to take over | Minutes to hours | Highest |
+| **Warm site** | Hardware and connections in place, but systems and data must be loaded and brought up to date | Hours to days | Moderate |
+| **Cold site** | Space, power, and cooling only; equipment must be delivered and installed | Days to weeks | Lowest |
+| **Cloud-based recovery** | Systems and data replicated to a cloud provider and started there on demand (sometimes sold as disaster recovery as a service) | Minutes to hours, depending on the setup | Pay mainly for storage until it is used |
+
+The site must match the recovery objectives set in the business impact analysis, covered below: a system that must be back within 4 hours cannot rely on a cold site.
 
 ---
 
@@ -59,7 +72,7 @@ Three metrics come out of the BIA:
 | **Recovery point objective (RPO)** | The largest acceptable amount of data loss, measured in time | Bear Co.'s financial database has an RPO of 1 hour, so it must be backed up or replicated at least hourly |
 | **Maximum tolerable downtime (MTD)** | The total time a function can be unavailable before the damage becomes severe or irreversible | Bear Co.'s online sales system has an MTD of 72 hours |
 
-The RTO must be shorter than the MTD, since recovery has to finish before the damage becomes intolerable.
+The RTO can be no longer than the MTD, and is usually set shorter, since recovery has to finish before the damage becomes intolerable.
 
 :::tip[Exam Tip]
 
@@ -130,8 +143,8 @@ When a SOC 2® engagement includes the availability category, the service audito
 | Criterion | In Plain English |
 |---|---|
 | **A1.1** | The entity monitors and manages processing capacity so it can meet demand, adding capacity when needed |
-| **A1.2** | The entity puts in place and maintains environmental protections, software, data backup processes, and recovery infrastructure |
-| **A1.3** | The entity tests its recovery plan procedures |
+| **A1.2** | The entity puts in place and maintains environmental protections, software, data backup processes, and recovery infrastructure, including offsite backups and alternate processing sites |
+| **A1.3** | The entity tests its recovery plan procedures, including whether backup data is complete and can be restored |
 
 As elsewhere in SOC 2®, the auditor distinguishes design deficiencies from operating deviations:
 
@@ -148,9 +161,9 @@ As elsewhere in SOC 2®, the auditor distinguishes design deficiencies from oper
 
 | Topic | Key Takeaway |
 |---|---|
-| Business resiliency | The broad goal; the BCP keeps the business running and the DRP restores the technology |
+| Business resiliency | The broad goal; the BCP keeps the business running and the DRP restores the technology; hot, warm, and cold sites trade cost against recovery speed |
 | Mirroring and replication | Keep live copies for fast failover; they copy errors too, so they do not replace backups |
-| Business impact analysis | Identifies critical functions and sets RTOs and RPOs; the RTO must be shorter than the MTD |
+| Business impact analysis | Identifies critical functions and sets RTOs and RPOs; the RTO cannot exceed the MTD |
 | Availability measures | Agreed service time and downtime give the availability percentage; MTBF and MTTR describe reliability |
 | Backup types | Full, incremental, and differential trade backup time and storage against restore time |
 | SOC 2® availability | Criteria A1.1-A1.3 cover capacity, backup and recovery infrastructure, and recovery testing |

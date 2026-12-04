@@ -44,7 +44,7 @@ The **Privacy Rule** starts from a simple position: a covered entity may not use
 5. **For public interest and benefit activities**, such as uses required by law, public health activities, reporting abuse, judicial proceedings, law enforcement, and preventing a serious threat to health or safety.
 6. **As a limited data set** (PHI with direct identifiers removed) for research, public health, or health care operations, under a data use agreement.
 
-Most other uses, such as marketing, require the individual's written authorization. When PHI is used or disclosed, the **minimum necessary** standard generally limits it to the least information needed for the purpose; the standard does not apply to disclosures for treatment or to the individual.
+Most other uses, such as marketing, require the individual's written authorization. When PHI is used or disclosed, the **minimum necessary** standard generally limits it to the least information needed for the purpose. The standard has exceptions, including disclosures to a health care provider for treatment, disclosures to the individual, and uses or disclosures the individual has authorized.
 
 :::tip[Exam Tip]
 
@@ -70,7 +70,7 @@ The Security Rule is flexible and risk-based: each covered entity chooses safegu
 | **Physical** | Facility access controls, workstation use and security, device and media controls |
 | **Technical** | Access controls, audit controls, integrity controls, authentication, transmission security |
 
-HHS proposed a major overhaul of the Security Rule in January 2025. It is not final, and the exam tests the rule as currently in force.
+HHS proposed a major overhaul of the Security Rule in January 2025. It is still not final (HHS's regulatory agenda now projects final action in July 2027), and the exam tests the rule as currently in force. In November 2026 HHS did finalize narrower changes to the Privacy Rule, such as cutting the time a covered entity has to act on an individual's request for access to his or her PHI from 30 days to 15. Those changes take effect in January 2027. Under the AICPA's policy, a change in federal law becomes eligible for testing in the calendar quarter that begins six months after its effective date, so they are not tested before October 2027.
 
 ---
 
@@ -115,7 +115,7 @@ Processing is lawful only on one of six bases in Article 6: the data subject's c
 | **Processor** | An organization that processes personal data on the controller's behalf |
 | **Consent** | Freely given, specific, informed, and unambiguous agreement, as easy to withdraw as to give |
 | **Pseudonymization** | Processing data so it cannot be linked to a person without separately held additional information; pseudonymized data is still personal data |
-| **Data subject rights** | Rights of access, rectification, erasure ("right to be forgotten"), restriction of processing, data portability, and objection |
+| **Data subject rights** | Rights of access, rectification, erasure ("right to be forgotten"), restriction of processing, data portability, and objection, plus the right not to be subject to a decision based solely on automated processing that significantly affects the person |
 | **Data protection by design and by default** | Building data protection into systems from the start, and processing only the data needed by default |
 | **Breach notification** | The controller notifies the supervisory authority within **72 hours** of becoming aware of a breach, unless the breach is unlikely to result in a risk to individuals; it notifies affected individuals without undue delay when the risk is high; a processor notifies the controller without undue delay |
 
@@ -124,6 +124,8 @@ Processing is lawful only on one of six bases in Article 6: the data subject's c
 **Data minimization** is tested often. It does not mean collecting no data. It means collecting only what is adequate, relevant, and limited to what the stated purpose needs.
 
 :::
+
+In November 2025 the European Commission proposed amendments to the GDPR as part of its "Digital Omnibus" package, including a longer, 96-hour deadline for notifying the supervisory authority of a breach. As of late 2026 they are still working through the EU legislative process and are not law, so the exam tests the GDPR as currently in force, with the 72-hour deadline.
 
 ---
 
@@ -350,7 +352,7 @@ Do not confuse COBIT's **six governance system principles**, which describe what
 
 :::
 
-ISACA announced COBIT 7 for October 2026. The 2027 Blueprint still cites COBIT 2019, and new versions are tested only once the References list them, so study COBIT 2019.
+ISACA released COBIT 7 in November 2026. The 2027 Blueprint still cites COBIT 2019, and new versions are tested only once the References list them, so study COBIT 2019.
 
 ---
 

@@ -59,7 +59,7 @@ The causes of modification and their usual results:
 
 A deviation in test results does **not** automatically modify the opinion. The question is whether, considering all the evidence (including other controls that address the same objective or criterion), the control objective was still achieved or the criterion still met. A Type 2 report often contains exceptions alongside an unmodified opinion.
 
-When the opinion is modified, a paragraph before the opinion describes the matter, and the opinion is phrased to fit. A qualified opinion in a SOC 2® Type 2 report might read: "In our opinion, except for the matter described in the preceding paragraph, in all material respects... the controls stated in the description operated effectively throughout the period..."
+When the opinion is modified, a paragraph before the opinion describes all the reasons for the modification, and the opinion is phrased to fit. A qualified opinion in a SOC 2® Type 2 report might read: "In our opinion, except for the effects of the matter giving rise to the modification described in the preceding paragraph, in all material respects... the controls stated in the description operated effectively throughout the period..." The opinion is expressed **directly on the subject matter** (the description and the controls). AT-C 205 requires a qualified or adverse opinion caused by a misstatement to be expressed that way, even if management revises its assertion to acknowledge the problem. A disclaimer, by contrast, does not describe the procedures the service auditor performed, because doing so might overshadow the disclaimer, but it still identifies any deficiencies the service auditor found.
 
 ---
 
@@ -135,7 +135,7 @@ Deciding the appropriate form and content of the report comes down to including 
 2. An **addressee**, usually the service organization's management or board.
 3. A **scope** section identifying the description, the period, the criteria, and how CUECs, subservice organizations, and any other information are treated.
 4. The **service organization's responsibilities** for the description, the assertion, the controls, and the commitments.
-5. The **service auditor's responsibilities**, including that the examination was conducted under AICPA attestation standards to obtain reasonable assurance.
+5. The **service auditor's responsibilities**, including that the examination was conducted under AICPA attestation standards to obtain reasonable assurance, and that the service auditor is required to be independent and to meet its other ethical responsibilities.
 6. The **inherent limitations** of controls, including the risk of projecting conclusions to future periods.
 7. A reference to the **description of tests of controls** and their results.
 8. The **opinion**.
@@ -148,11 +148,11 @@ A Type 1 report omits the operating effectiveness opinion and the tests of opera
 
 | Dimension | SOC 1® | SOC 2® |
 |---|---|---|
-| **Standard** | AT-C 320 | AT-C 105 and 205, with the SOC 2® guide |
+| **Standard** | AT-C 320 (with AT-C 105 and 205), and the SOC 1® guide | AT-C 105 and 205, with the SOC 2® guide |
 | **Criteria** | Control objectives relevant to user entities' ICFR | Trust Services Criteria (security, plus any other categories selected) and the description criteria |
 | **Primary users** | User auditors and user entity management | User entities and other specified parties: customers, business partners, regulators |
 | **Use** | Restricted (Type 1 and Type 2) | Restricted (Type 1 and Type 2); SOC 3® is the general-use alternative |
-| **Supports a financial statement audit?** | Yes, directly | No; it addresses operational and compliance concerns |
+| **Supports a financial statement audit?** | Yes, directly | Not designed to; it addresses operational and compliance concerns |
 
 **Example:** **Kingfisher Industries** runs its accounting on a cloud ERP application and receives two reports from the provider. Its external auditor uses the **SOC 1®** report to evaluate controls relevant to financial reporting, such as controls over automated calculations, interfaces, and changes to the application. Kingfisher's IT governance team uses the **SOC 2®** report to evaluate the provider's security, availability, and confidentiality controls.
 

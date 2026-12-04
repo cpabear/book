@@ -19,6 +19,8 @@ This chapter follows data through its life: how it is extracted, where it is sto
 
 ETL is worth knowing step by step. **Extract** pulls the data from the sources. **Transform** cleans, validates, standardizes, and deduplicates it. **Load** writes it to the target. A weakness at any step, such as a transform step that never checks record counts against the source, makes the loaded data unreliable.
 
+Extractions also differ in how much they pull each time. A **full extraction** copies every record, which is simple and complete but slow for large tables. An **incremental extraction** pulls only the records added or changed since the last run, identified by a timestamp or by **change data capture**, which reads the database's own log of changes. Incremental runs are faster, but a record changed without updating its timestamp can be missed, so a periodic full extraction, or a comparison of record counts and totals with the source, is a useful check.
+
 ---
 
 ## Data Storage Types
@@ -28,7 +30,7 @@ Organizations store data differently depending on what they need to do with it:
 | Storage Type | Description | Typical Use |
 |---|---|---|
 | **Data warehouse** | A central repository of structured, integrated data from many sources, organized for querying and reporting | Enterprise-wide reporting and analytics on historical data |
-| **Data lake** | A large repository that holds raw data in its native format (structured, semi-structured, or unstructured) until it is needed | Storing large, varied data for exploration and machine learning |
+| **Data lake** | A large repository that holds raw data in its native format (structured tables, semi-structured files such as web logs, or unstructured documents and images) until it is needed | Storing large, varied data for exploration and machine learning |
 | **Data mart** | A subset of a warehouse focused on one function or department | Faster, simpler reporting for finance, sales, or HR |
 
 ```mermaid
@@ -40,7 +42,7 @@ graph TD
     A -->|"Raw ingestion"| F["Data Lake<br/>(Raw, unstructured)"]
 ```
 
-**Example:** **Polar Inc.** consolidates data from its ERP system, its CRM system, and external market feeds in a data warehouse. The finance team works from a finance **data mart** that holds only the data it needs, so its queries run faster than they would against the whole warehouse.
+**Example:** **Polar Inc.** consolidates data from its ERP system, its customer relationship management (CRM) system, and external market feeds in a data warehouse. The finance team works from a finance **data mart** that holds only the data it needs, so its queries run faster than they would against the whole warehouse.
 
 The key contrast is when structure is imposed. A warehouse applies structure before data is loaded (cleaned, consistent, ready for reliable reporting). A lake stores data first and applies structure only when someone reads it (flexible, but less controlled).
 
@@ -83,6 +85,8 @@ The blueprint defines the **data life cycle** as the span of the use of informat
 | **Archival** | Data no longer in active use but still required is moved to long-term storage | Retention policies, access controls, retrieval procedures |
 | **Disposition** | Data no longer needed is destroyed | Secure deletion or destruction, documentation of destruction, adherence to retention schedules |
 
+Someone has to decide what these controls are and see that they run. That is the job of **data governance**: the policies, roles, and standards that set how data is defined, classified, kept accurate, retained, and destroyed. Each important data set has a **data owner**, usually a business manager accountable for it (the controller for general ledger data, for example), who approves who may access it and how long it is kept. A **data steward** often looks after its definitions and quality day to day. When nobody owns a data set, its life-cycle controls tend to slip.
+
 Disposition is the stage most often neglected. Deleting a file usually removes only the pointer to it, so the data can often be recovered until it is overwritten or the media is destroyed. The [Confidentiality and Privacy](../confidentiality-privacy-and-incident-response/confidentiality-and-privacy.md) chapter covers secure destruction methods.
 
 ---
@@ -95,7 +99,7 @@ A **relational database** stores data in **tables** (also called relations). Eac
 
 | Integrity Type | Rule | Example |
 |---|---|---|
-| **Entity integrity** | Every table has a **primary key**, and no primary key value may be null or duplicated | Every row in the Customers table has a unique, non-null CustomerID |
+| **Entity integrity** | Every table has a **primary key** (the column that uniquely identifies each row), and no primary key value may be null (empty) or duplicated | Every row in the Customers table has a unique, non-null CustomerID |
 | **Referential integrity** | Every **foreign key** value must match a primary key value in the related table (or be null, if allowed) | Every CustomerID in the Orders table must exist in the Customers table |
 | **Domain integrity** | Values in a column must fit the column's data type, format, and allowed values | An InvoiceDate column holds only valid dates; a State column holds only valid two-letter codes |
 
@@ -153,7 +157,7 @@ Two joins matter most. An `INNER JOIN` (or plain `JOIN`) returns only rows that 
 | `AND`, `OR`, `NOT` | Combine or negate conditions | `WHERE Status = 'Active' AND Balance > 0` |
 | `IN` | Matches any value in a list | `WHERE State IN ('IL', 'NY', 'CA')` |
 | `BETWEEN` | Matches a range, including both endpoints | `WHERE Amount BETWEEN 1000 AND 5000` |
-| `LIKE` | Matches a pattern; `%` stands for any characters, `_` for one character | `WHERE CustomerName LIKE 'Bear%'` |
+| `LIKE` | Matches a pattern; `%` stands for any number of characters (including none), `_` for exactly one | `WHERE CustomerName LIKE 'Bear%'` |
 | `IS NULL` | Finds missing values | `WHERE ApprovalDate IS NULL` |
 
 ### Aggregate and String Functions
@@ -219,6 +223,8 @@ Suppose Bear Co.'s system stores debits as positive amounts and credits as negat
 
 Integration can be done by **ETL** into a central repository (the most common approach), by **data virtualization** (leaving the data in place and presenting a combined view), by **API integration** (systems exchanging data in real time), or by **manual consolidation** in spreadsheets, which carries the highest risk of error. Whatever the method, reconcile the integrated result back to the sources, for example by comparing record counts and control totals.
 
+**Example:** **Panda Industries** wants 2025 gross margin by customer. Its online store system holds \$3,000,000 of 2025 sales and its ERP system holds \$7,000,000 of wholesale sales, for \$10,000,000 in total, which agrees with revenue in the general ledger. The two systems use different customer IDs and date formats, and 40 customers buy through both. The analyst converts the store's dates to the ERP format, builds a mapping table that links each store customer ID to its ERP customer number so that each of the 40 shared customers appears once, and then combines the data with product costs from the ERP system. Before anyone uses the margins, the analyst checks that the combined data set still totals \$10,000,000. If it showed \$9,800,000, the missing \$200,000 (perhaps sales to customers left out of the mapping table and dropped by an inner join) would have to be found first.
+
 ---
 
 ## Business Process Models
@@ -241,10 +247,10 @@ When reading a model, look for **redundant steps** that add no value, **manual s
 
 | Topic | Key Takeaway |
 |---|---|
-| Data extraction | Manual export, queries, APIs, and ETL; ETL transforms and validates data before loading it |
+| Data extraction | Manual export, queries, APIs, and ETL, run as full or incremental extractions; ETL transforms and validates data before loading it |
 | Storage types | Warehouses hold structured, integrated data; lakes hold raw data; marts are departmental subsets |
 | Schemas | Star schemas are denormalized and fast; snowflake schemas are normalized and use less storage |
-| Data life cycle | Creation, storage, use, archival, and disposition, each with its own controls |
+| Data life cycle | Creation, storage, use, archival, and disposition, each with its own controls, set through data governance and assigned to data owners |
 | Relational databases | Entity, referential, and domain integrity; a data dictionary; normalization to 3NF |
 | SQL | Read queries for relevance and completeness; watch `WHERE` conditions, join types, and date ranges |
 | Data integration | Resolve format, duplicate, quality, timing, and meaning differences, then reconcile to sources |
