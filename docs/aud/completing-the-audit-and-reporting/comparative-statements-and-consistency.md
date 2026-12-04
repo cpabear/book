@@ -15,7 +15,7 @@ A change in accounting principle is a change from one generally accepted princip
 - **Voluntary changes**, such as Bear Co. switching from FIFO to weighted-average cost for inventory. Management must justify that the new principle is **preferable**, and the auditor evaluates that justification, along with whether the new principle is generally accepted and whether the change is properly accounted for and disclosed.
 - **Changes required by a new standard**, such as adopting a new FASB standard on leases or credit losses. Preferability is established by the standard setter.
 
-Under ASC 250, most changes in principle are applied **retrospectively**, restating the prior periods presented, unless the new standard says otherwise.
+Under ASC 250, most changes in principle are applied **retrospectively**: the prior periods presented are adjusted as if the new principle had always been used, unless the new standard says otherwise. (ASC 250 reserves the word **restatement** for the correction of an error.)
 
 A change in **accounting estimate**, such as revising an asset's useful life, is not a consistency matter. The one exception is a change in estimate effected by a change in principle, such as a change in depreciation method. ASC 250 accounts for it prospectively, like an estimate, but for the auditor's consistency evaluation it is treated as a **change in accounting principle**.
 
@@ -65,7 +65,7 @@ When the prior year was audited by a different firm, the predecessor's report ma
 
 **If the predecessor's report is reissued**, both reports appear. Management, not the successor, asks the predecessor to reissue. Before doing so, the predecessor reads the current financial statements, compares the prior-period statements it reported on with those now presented, and obtains **representation letters** from management and from the successor auditor (the successor's letter states whether its audit revealed anything that might materially affect the prior-period statements).
 
-**If the predecessor's report is not reissued**, the successor includes an **other-matter paragraph** stating that the prior-period statements were audited by another auditor, the date of that report, the type of opinion, and, if the opinion was modified, the reasons. The successor does not name the predecessor unless the predecessor's practice was acquired by or merged with the successor's.
+**If the predecessor's report is not reissued**, the successor includes an **other-matter paragraph** stating that the prior-period statements were audited by another auditor, the date of that report, the type of opinion, and, if the opinion was modified, the reasons. If the predecessor's report included an emphasis-of-matter or other-matter paragraph, the successor's paragraph also describes its nature. The successor does not name the predecessor unless the predecessor's practice was acquired by or merged with the successor's.
 
 > *The financial statements of Sloth Security as of and for the year ended December 31, 20X4, were audited by other auditors, whose report dated March 15, 20X5, expressed an unmodified opinion on those statements.*
 

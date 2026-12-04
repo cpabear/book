@@ -54,6 +54,8 @@ The PCAOB window used to be 45 days. **AS 1000**, adopted in 2024, shortened it 
 
 During the assembly period, the team performs administrative work: organizing and cross-referencing the file, signing off on completion checklists, and discarding superseded drafts. Assembly is not a time to perform new procedures or reach new conclusions. Firms may keep files longer than the minimums, and laws or regulators may require them to.
 
+Retention means more than storing the file. Whether the file is on paper or electronic, the firm's quality management policies should keep it confidential, protect it from unauthorized changes, and make sure it can still be retrieved and read throughout the retention period. For electronic files, that usually means access controls and an audit trail of who changed what; when paper documents are scanned into an electronic file, the scanned copies should be complete and legible.
+
 **Example:** Panda Industries, a private company, receives its audit report on March 15. Under AU-C 230, the team must complete the final file by May 14, 60 days later. If Polar Inc., an issuer, receives its report on the same day, its file must be complete by March 29.
 
 :::caution

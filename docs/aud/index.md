@@ -42,7 +42,7 @@ This book is written for the **2027 CPA Exam Blueprints**, which take effect Jan
 - **Sampling techniques** now pairs the methods with the procedures: attribute sampling for tests of controls and variables sampling for tests of details.
 - **Investments in securities** now focuses on the audit considerations for measuring and disclosing the fair value of investments, rather than on the accounting itself.
 
-Several new standards also become eligible for testing on January 1, 2027: the PCAOB's **QC 1000**, *A Firm's System of Quality Control* (except the provisions the PCAOB amended in September 2026, which await SEC approval); **SAS 149** on audits of group financial statements; and **SSARS 27**, which clarifies that the preparation standard does not apply to financial statements prepared as part of certain consulting engagements. Each is covered on the relevant page.
+Several new standards also become eligible for testing on January 1, 2027: the PCAOB's **QC 1000**, *A Firm's System of Quality Control* (except the provisions the PCAOB amended in September 2026, which become eligible on July 12, 2027, the first day of testing in the third quarter); **SAS 149** on audits of group financial statements; and **SSARS 27**, which clarifies that the preparation standard does not apply to financial statements prepared as part of certain consulting engagements. Each is covered on the relevant page.
 
 :::note[Testing before January 1, 2027?]
 

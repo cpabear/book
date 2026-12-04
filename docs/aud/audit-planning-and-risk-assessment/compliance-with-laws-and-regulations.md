@@ -15,13 +15,17 @@ Every entity operates under laws: tax codes, pension rules, environmental and wo
 
 A practical test: if a law tells you **how much** to record or **what** to disclose, it has a direct effect. If it governs **how the business operates**, it belongs to the other category.
 
-PCAOB AS 2405 draws the same distinction between illegal acts with a direct and material effect and those with an indirect effect. The PCAOB has proposed replacing AS 2405 with a new standard on noncompliance, but none has been adopted, so AS 2405 remains the standard for issuer audits.
+PCAOB AS 2405 draws the same distinction between illegal acts with a direct and material effect and those with an indirect effect. In 2023 the PCAOB proposed replacing AS 2405 with a new standard on noncompliance, but it has not adopted one, so AS 2405 remains the standard for issuer audits.
 
 ---
 
 ## Procedures the Auditor Performs
 
-As part of understanding the entity, the auditor obtains a general understanding of the legal and regulatory framework that applies to the entity and its industry, and of how the entity complies with it. For **other laws**, the specified procedures are to **inquire** of management and those charged with governance about compliance and to **inspect correspondence** with licensing and regulatory authorities. Beyond that, the auditor stays alert throughout the audit, because ordinary procedures often bring noncompliance to light.
+As part of understanding the entity, the auditor obtains a general understanding of the legal and regulatory framework that applies to the entity and its industry, and of how the entity complies with it.
+
+For **direct-effect laws**, compliance is tested like any other assertion, as part of the procedures on the affected amounts. The auditor recalculates income tax expense and payroll withholdings under the tax law, or tests whether costs charged to a government grant are allowable under its terms. For Bear Co., the auditor would select costs billed on its government contracts and agree each one to the contract's cost accounting rules.
+
+For **other laws**, the specified procedures are to **inquire** of management and those charged with governance about compliance and to **inspect correspondence** with licensing and regulatory authorities. Beyond that, the auditor stays alert throughout the audit, because ordinary procedures often bring noncompliance to light.
 
 | Procedure | What It Involves |
 |---|---|
@@ -60,7 +64,7 @@ NOCLAR also affects new engagements. Under **SAS 147**, before accepting an enga
 
 ### Inside the Entity
 
-The auditor communicates to **those charged with governance** all matters involving identified or suspected noncompliance that come to the auditor's attention, other than matters that are clearly inconsequential. Noncompliance that the auditor believes is **intentional and material** is communicated as soon as practicable. If senior management or those charged with governance are involved, the auditor goes to the **next higher level of authority**, such as the audit committee; if there is none, the auditor considers obtaining legal advice.
+The auditor communicates to **those charged with governance** all matters involving identified or suspected noncompliance that come to the auditor's attention, other than matters that are clearly inconsequential. Noncompliance that the auditor believes is **intentional and material** is communicated as soon as practicable. If the auditor suspects that management or those charged with governance are involved, the auditor goes to the **next higher level of authority**, such as the audit committee; if there is none, the auditor considers obtaining legal advice.
 
 ### Outside the Entity
 
@@ -99,7 +103,7 @@ Section 10A of the Securities Exchange Act of 1934 sets out a sequence for illeg
 
 ## Related Procedures
 
-Two other parts of the audit often surface noncompliance. The **letter of audit inquiry to the client's lawyers**, which the auditor sends and the lawyer answers directly to the auditor, corroborates management's information about litigation, claims, and assessments; it is covered in the litigation chapter. And noncompliance can threaten an entity's survival. When Cub Entertainment's state liquor commission moves to revoke the license that its concert venues depend on, the auditor must evaluate whether there is substantial doubt about Cub's ability to continue as a going concern, as described in the [Going Concern](../completing-the-audit-and-reporting/going-concern.md) chapter.
+Two other parts of the audit often surface noncompliance. The **letter of audit inquiry to the client's lawyers**, which the auditor sends and the lawyer answers directly to the auditor, corroborates management's information about litigation, claims, and assessments; it is covered in [Litigation, Claims, and Assessments](../auditing-specific-accounts-and-transactions/litigation-claims-and-assessments.md). And noncompliance can threaten an entity's survival. When Cub Entertainment's state liquor commission moves to revoke the license that its concert venues depend on, the auditor must evaluate whether there is substantial doubt about Cub's ability to continue as a going concern, as described in the [Going Concern](../completing-the-audit-and-reporting/going-concern.md) chapter.
 
 ---
 

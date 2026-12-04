@@ -73,9 +73,9 @@ Under PCAOB standards, negative confirmations are never enough on their own.
 | **Investments** | Custodians, brokers | Securities held and their quantities |
 | **Inventory held by others** | Warehouses, consignees | Quantities held for the entity |
 
-Letters to the entity's lawyers about litigation are a related form of external evidence, governed by AU-C 501 and covered in the litigation chapter.
+Letters to the entity's lawyers about litigation are a related form of external evidence, governed by AU-C 501 and covered in [Litigation, Claims, and Assessments](../auditing-specific-accounts-and-transactions/litigation-claims-and-assessments.md).
 
-**Example:** Bear Co., a nonissuer, has three banks and 365 customers. The auditor sends positive confirmations to all three banks, positive confirmations to the 25 largest customers (78% of receivables), and negative confirmations to the other 340 customers, whose balances are all under \$5,000. The negative requests are acceptable as the only confirmation evidence for those small balances because all four conditions are met, including tested controls over billing and cash receipts.
+**Example:** Bear Co., a nonissuer, has three banks and 365 customers. The auditor sends positive confirmations to all three banks, positive confirmations to the 25 largest customers (78% of receivables), and negative confirmations to the other 340 customers, whose balances are all under \$5,000. The negative requests are acceptable as the only substantive procedure for those small balances because all four conditions are met: the auditor assessed the risk as low and tested controls over billing and cash receipts, the balances are small and similar, few exceptions are expected, and nothing suggests customers would ignore the requests. If Bear Co. were an issuer, the negative requests would have to be combined with other substantive procedures.
 
 ---
 
@@ -130,7 +130,7 @@ An **exception** is a response that differs from the entity's records. Not every
 | **Misstatement** | Wrong amount recorded, or a fictitious transaction | Propose an adjustment; consider the cause, including fraud |
 | **Respondent error** | The confirming party made a mistake | Resolve with the respondent |
 
-**Example:** Bear Co.'s auditor sends positive confirmations to 30 customers. Twenty-five agree without exception. Three report payments mailed before year-end that arrived in January, which the auditor verifies in the January cash receipts records. One customer disputes a \$12,000 invoice for goods it returned as defective in November; receiving records show the return arrived but was never recorded, so the auditor proposes a \$12,000 reduction of receivables. The last customer confirms a \$45,000 balance as zero, and investigation shows that a sales manager recorded a fictitious sale. That finding triggers expanded fraud procedures.
+**Example:** Bear Co.'s auditor sends positive confirmations to 30 customers. Twenty-five agree without exception. Three report payments mailed before year-end that arrived in January, which the auditor verifies in the January cash receipts records. One customer disputes a \$12,000 invoice for goods it returned as defective in November; receiving records show the return arrived but was never recorded, so the auditor proposes a \$12,000 reduction of receivables. The last customer reports owing nothing on a recorded \$45,000 balance, and investigation shows that a sales manager recorded a fictitious sale. That finding triggers expanded fraud procedures.
 
 ### Nonresponses
 

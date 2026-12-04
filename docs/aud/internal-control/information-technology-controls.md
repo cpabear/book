@@ -14,7 +14,9 @@ The **IT environment** consists of the entity's IT applications and the supporti
 - **IT infrastructure**: the network, operating systems, databases, and hardware, whether on-site or provided through **cloud computing or hosting arrangements**; and
 - **IT processes**: the processes for managing access, managing program and other changes, and managing IT operations.
 
-The auditor obtains an understanding of how the entity uses IT to capture, store, and process information, and identifies the **IT applications** that are relevant to the audit: for example, applications whose automated controls the auditor plans to rely on, or that produce reports or data the auditor will use as evidence. For those applications, the auditor identifies the **risks arising from the use of IT**, such as unauthorized access to data or unauthorized changes to programs, and the general IT controls that address them.
+The auditor obtains an understanding of how the entity uses IT to capture, store, and process information, and identifies the **IT applications** that are relevant to the audit: for example, applications whose automated controls the auditor plans to rely on, or that produce reports or data the auditor will use as evidence. For those applications, the auditor identifies the **risks arising from the use of IT**, such as unauthorized access to data or unauthorized changes to programs, and the general IT controls that address them. The auditor then evaluates the **design** of each of those general IT controls and determines whether it has been **implemented**, as it does for other identified controls. This is not yet a test of operating effectiveness; that comes only if the auditor plans to rely on the controls.
+
+The kind of software matters. A **packaged** application bought from a vendor, whose source code the entity cannot change, carries little risk of unauthorized program changes, so the auditor's work focuses on access and on how the entity configures it. A **custom** or heavily modified application, or an ERP system that the entity's own programmers can change, calls for more attention to program change controls.
 
 When an application or its infrastructure is run by an outside provider, such as a cloud-based accounting system, the provider is a service organization. The auditor's understanding then often relies on a SOC 1 report, covered in [SOC Reports](/aud/internal-control/soc-reports).
 
@@ -22,7 +24,7 @@ When an application or its infrastructure is run by an outside provider, such as
 
 ## General IT Controls and Application Controls
 
-IT controls fall into two broad categories.
+IT controls fall into two broad categories. General IT controls are also called **IT general controls (ITGCs)**, the term the blueprint uses; the two names mean the same thing.
 
 | Category | What it does | Scope |
 |---|---|---|

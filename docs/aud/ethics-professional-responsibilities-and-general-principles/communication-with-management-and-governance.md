@@ -20,6 +20,8 @@ Early in the engagement, the auditor communicates an overview of the **planned s
 
 The auditor is careful not to say so much that the procedures become predictable, because predictable procedures are easier to circumvent. That is one reason specific materiality amounts and detailed sample sizes are usually not shared.
 
+For issuers, AS 1301 calls for the same kind of overview: the overall audit strategy and timing, and the significant risks identified in risk assessment. It also lists items to cover where they apply: the specialized skill or knowledge the audit needs; the planned use of the company's internal auditors; the names, locations, and planned responsibilities of other accounting firms that will perform audit procedures; and the basis for concluding that the firm can serve as lead auditor when other auditors perform significant parts of the audit.
+
 Communication runs both ways. The auditor asks those charged with governance about their views on risks, known or suspected fraud, significant communications with regulators, and other matters relevant to the audit.
 
 The auditor also coordinates practical matters with **management**: the fieldwork schedule, a **client assistance request list** (often called a PBC, or "prepared by client," list) of the schedules and documents the team will need, access to people, facilities, and systems, and the timing of management's draft financial statements.
@@ -28,7 +30,7 @@ The auditor also coordinates practical matters with **management**: the fieldwor
 
 ### Presentation Materials and Supporting Schedules
 
-The blueprint expects candidates to be able to prepare the materials used in these communications. For an audit committee meeting, these usually include a summary of the engagement terms, a short presentation of the audit plan (key risks, approach, team, and timeline), a packet of the communications the standards require, and supporting schedules, such as a summary of corrected and uncorrected misstatements with their individual and aggregate effects. Written communications are expected for significant matters. When the auditor communicates something orally, the auditor documents what was said, when, and to whom.
+The blueprint expects candidates to be able to prepare the materials used in these communications. For an audit committee meeting, these usually include a summary of the engagement terms, a short presentation of the audit plan (key risks, approach, team, and timeline), a packet of the communications the standards require, and supporting schedules, such as a summary of corrected and uncorrected misstatements with their individual and aggregate effects. Significant findings must be communicated in writing when, in the auditor's judgment, oral communication would not be adequate. When the auditor communicates something orally, the auditor documents what was said, when, and to whom.
 
 ---
 
@@ -52,7 +54,7 @@ Two factors drive the classification: the **likelihood** that the deficiency cou
 
 ## Communicating Deficiencies
 
-Under AU-C 265, the auditor must communicate **significant deficiencies and material weaknesses** identified during the audit **in writing** to those charged with governance. This is required even if the matters were discussed orally or were reported in a prior year and remain uncorrected. The auditor also communicates to **management**:
+Under AU-C 265, the auditor must communicate **significant deficiencies and material weaknesses** identified during the audit **in writing** to those charged with governance, including those that management **remediated during the audit**. This is required even if the matters were discussed orally or were reported in a prior year and remain uncorrected. The auditor also communicates to **management**:
 
 - in writing, the significant deficiencies and material weaknesses communicated to those charged with governance (unless communicating them directly to management would be inappropriate, for example when management is involved in the problem); and
 - other deficiencies that are important enough to merit management's attention, either orally or in writing.

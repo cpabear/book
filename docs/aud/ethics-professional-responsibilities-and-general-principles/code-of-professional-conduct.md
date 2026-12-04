@@ -24,11 +24,13 @@ For an auditor, Part 1 matters most. Its main rules are summarized below. Indepe
 | **Compliance With Standards** | Follow the standards issued by bodies the AICPA has designated, such as the Auditing Standards Board, the Accounting and Review Services Committee, and the PCAOB |
 | **Accounting Principles** | Do not state that financial statements follow GAAP if they contain a material departure, unless unusual circumstances would make following GAAP misleading (then disclose the departure, its effects, and the reason) |
 | **Acts Discreditable** | Do not commit acts that discredit the profession, such as keeping client records after the client asks for them back |
-| **Contingent Fees** | Do not charge a contingent fee to a client for whom the firm performs an audit, review, examination of prospective financial information, or a compilation that third parties will use without an independence disclosure; never charge one for preparing an original or amended tax return |
+| **Contingent Fees** | Do not charge a contingent fee to a client for whom the firm performs an audit, review, examination of prospective financial information, or a compilation that third parties will use without an independence disclosure; never charge one for preparing an original or amended tax return or a claim for a tax refund |
 | **Commissions and Referral Fees** | Do not accept a commission involving a client for whom the firm performs an audit, review, or similar attest service; disclose any permitted commission or referral fee to the client |
 | **Advertising and Solicitation** | Do not advertise or solicit in a false, misleading, or deceptive way |
 | **Confidential Client Information** | Do not disclose confidential client information without the client's specific consent, except as the rule permits |
 | **Form of Organization and Name** | Practice only in a permitted form of organization, under a name that is not misleading |
+
+The Code cites its guidance by section number (ET sec.). In the current numbering, used since the Code was reorganized in 2014, the first digit is the part: ET sec. 1.200.001 is the Independence Rule in Part 1, ET sec. 1.210.010 is the Conceptual Framework for Independence, and ET sec. 1.700.001 is the Confidential Client Information Rule. Older study materials use the earlier rule numbers, such as Rule 101 for independence and Rule 301 for confidentiality, which no longer appear in the Code.
 
 ---
 
@@ -51,7 +53,7 @@ No list of rules can anticipate every situation. The Code therefore includes **c
 
 The order matters. If a specific rule or interpretation addresses the situation, the member follows it, and safeguards cannot rescue a relationship that a rule prohibits. The framework fills the gaps between the rules.
 
-**Example:** Bear Co. asks its audit firm to train its staff on a new accounting system. No interpretation addresses this exact service. The auditor identifies a possible management participation threat (the firm could end up running the system), judges it modest if the training is general, and applies safeguards: Bear Co. management makes every decision about how the system is configured and used. With those safeguards, the threat is at an acceptable level and the firm can provide the training.
+**Example:** Bear Co. hires a new CFO, who turns out to be the brother of the engagement partner's spouse. A brother-in-law is neither immediate family nor a close relative as the Code defines those terms (both are explained below), so no specific rule addresses the relationship. The firm applies the framework. The relationship creates a familiarity threat, and because the two families are close and the CFO is responsible for the financial statements, the firm judges the threat significant. It applies a safeguard: a different partner takes over the engagement. With that safeguard, the threat is at an acceptable level and the firm can continue the audit.
 
 ---
 
@@ -86,6 +88,8 @@ Independence rules apply to **covered members**. A covered member is:
 
 A covered member's **immediate family** (spouse, spousal equivalent, and dependents) is generally subject to the same rules as the covered member. **Close relatives** (parents, siblings, and nondependent children) are treated more leniently, as described below.
 
+Independence can also reach beyond the firm. Many firms belong to a **network**, an association of firms that cooperate and share one or more characteristics, such as a common brand name, common control, shared profits or costs, a common business strategy, a significant part of their professional resources, or common quality policies and procedures. Each **network firm** must be independent of the financial statement audit and review clients of the other network firms when the use of the audit or review report is not restricted. For other attest clients, the firm considers any threats it knows or has reason to believe network firms' interests and relationships create.
+
 A revised definition of the **attest engagement team** takes effect for attest engagements beginning on or after December 15, 2026. It states explicitly that internal auditors, the auditor's external specialists, and referred-to auditors and practitioners are not part of the team. Under the AICPA's policy for new pronouncements, the revised definition should become eligible for testing in the second quarter of 2027.
 
 ### Financial Interests
@@ -104,7 +108,7 @@ For **close relatives**, the rule is narrower. Independence is impaired if an in
 
 The Code also limits working for an attest client while working for the firm. Under a revised interpretation effective September 15, 2026, covered members may not be simultaneously employed by or associated with an attest client, and partners and professional employees of the firm generally may not hold a key position at one; the exceptions are narrow, such as certain independent contractor arrangements. A team member who is considering an offer of employment from an attest client must report it to the firm and step off the engagement until the offer is rejected or employment is no longer being sought.
 
-When a **former partner or professional employee** joins an attest client in a key position or as a board member, the firm's independence is impaired unless the individual has truly separated from the firm. The amounts owed to the individual (capital balances and retirement benefits) must be immaterial to the firm and fixed as to amount and payment dates, and the individual may not participate, or appear to participate, in the firm's business or be in a position to influence it. The firm also considers whether the familiarity threat requires safeguards, such as changing the engagement team.
+When a **former partner or professional employee** joins an attest client in a key position or as a board member, the firm's independence is impaired unless the individual has truly separated from the firm. The amounts owed to the individual (capital balances and retirement benefits) must be immaterial to the firm, the formula used to calculate the payments must stay fixed during the payout period, and the individual may not participate, or appear to participate, in the firm's business or be in a position to influence it. The firm also considers whether the familiarity threat requires safeguards, such as changing the engagement team.
 
 **Example:** A senior manager who worked on the Honey Entertainment audit leaves the firm to become Honey Entertainment's controller. If her retirement balance with the firm will vary with the firm's future profits, the amount is not fixed, and independence is impaired. If the balance is fixed, immaterial, and paid on a set schedule, and she has no further involvement with the firm, independence can be preserved, although the firm should consider modifying the audit plan because she knows the firm's approach.
 
@@ -174,6 +178,7 @@ The blueprint specifically tests confidentiality when a member uses **automated 
 | Conceptual framework | Identify threats, evaluate significance, apply safeguards; if threats remain, decline or end the service. A specific rule overrides the framework. |
 | Direct financial interest | Always impairs independence (unsolicited interests must be disposed of within 30 days) |
 | Indirect financial interest | Impairs independence only if material to the covered member |
+| Network firms | Must be independent of other network firms' audit and review clients when the report's use is not restricted |
 | Immediate family in key position | Impairs independence |
 | Close relative of a team member | Key position, or a known material financial interest, impairs independence |
 | Former employee joins client | Amounts owed must be immaterial and fixed; no continued participation in the firm |

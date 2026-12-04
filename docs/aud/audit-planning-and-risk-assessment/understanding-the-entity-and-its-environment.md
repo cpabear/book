@@ -110,10 +110,12 @@ The auditor understands the **applicable financial reporting framework** (U.S. G
 The auditor obtains an understanding of the entity's **system of internal control**, organized around the five COSO components (covered in detail in the [COSO Framework](../internal-control/coso-framework.md) chapter). SAS 145 distinguishes what the auditor does for each:
 
 - **Control environment, the entity's risk assessment process, and its process for monitoring controls**: the auditor understands them and evaluates whether they are appropriate for the entity's circumstances. Weaknesses here are often financial statement level risks.
-- **Information system and communication**: the auditor understands how significant transactions are initiated, recorded, processed, and reported, including the IT involved, and how the entity communicates responsibilities.
-- **Control activities**: the auditor identifies the controls that address risks at the assertion level (including controls over significant risks, controls over journal entries, and controls the auditor plans to test), then **evaluates their design** and **determines whether they have been implemented**.
+- **Information system and communication**: the auditor understands how significant transactions are initiated, recorded, processed, and reported, including the IT involved, and how the entity communicates responsibilities, then evaluates whether the system appropriately supports the preparation of the financial statements.
+- **Control activities**: the auditor identifies the controls that address risks at the assertion level: controls over significant risks, controls over journal entries, controls the auditor plans to test, and any others the auditor judges appropriate. (Before SAS 145, these were called "controls relevant to the audit.") For each one, the auditor **evaluates its design** and **determines whether it has been implemented**.
 
-The auditor also understands the **IT environment**: the IT applications that produce financial information, the supporting infrastructure (including cloud and hosted systems), and the IT processes for managing access, program changes, and operations. From that, the auditor identifies the **risks arising from the use of IT** and the **IT general controls** that address them.
+Controls that operate across the whole organization rather than within one process are often called **entity-level controls**. Examples are the tone at the top and code of conduct, audit committee oversight, the risk assessment process, controls over management override, the period-end financial reporting process, and monitoring by internal audit. Most entity-level controls work indirectly, by making the process-level controls more reliable, so a weakness in them tends to affect many assertions at once. A few, such as a detailed monthly review of results by location, can be precise enough to catch a misstatement in a specific account.
+
+The auditor also understands the **IT environment**: the IT applications that produce financial information, the supporting infrastructure (including cloud and hosted systems), and the IT processes for managing access, program changes, and operations. From that, the auditor identifies the **risks arising from the use of IT** and the **IT general controls** that address them, and evaluates the design and implementation of those IT general controls as well.
 
 :::caution
 
@@ -150,5 +152,5 @@ The auditor documents the key elements of the understanding, the sources used, t
 | **Economic concepts** | Supply and demand, elasticity, marginal revenue equals marginal cost, business cycle phases, leading, coincident, and lagging indicators |
 | **Internal factors** | Operations, ownership and governance, investments and financing, accounting policies, strategies, technology and AI |
 | **SOX governance** | Audit committee (301), certifications (302), executive loans (402), internal control reporting (404), code of ethics (406), financial expert (407) |
-| **Internal control** | Understand all components; evaluate design and implementation of identified controls; understand the IT environment and ITGCs |
+| **Internal control** | Understand all components, including entity-level controls; evaluate design and implementation of identified controls and the related ITGCs |
 | **Walkthroughs** | Follow one transaction from initiation to reporting to confirm the understanding |

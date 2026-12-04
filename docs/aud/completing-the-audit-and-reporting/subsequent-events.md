@@ -1,6 +1,6 @@
 # Subsequent Events
 
-The balance sheet captures one moment, but the auditor's report is usually dated weeks or months later, and business does not stop in between. A customer goes bankrupt, a lawsuit settles, a warehouse burns down. Some of these events tell us more about conditions that already existed at year-end; others are new. The first kind changes the numbers, the second kind may need to be disclosed, and the auditor has to look for both. This chapter explains the two types of subsequent events, the procedures the auditor performs to find them, how the report date limits the auditor's responsibility, what happens when the auditor learns of a fact after the report date, and when to dual date the report.
+The balance sheet captures one moment, but the auditor's report is usually dated weeks or months later, and business does not stop in between. A customer goes bankrupt, a lawsuit settles, a warehouse burns down. Some of these events tell us more about conditions that already existed at year-end; others are new. The first kind changes the numbers, the second kind may need to be disclosed, and the auditor has to look for both. This chapter explains the two types of subsequent events, the procedures the auditor performs to find them, how the report date limits the auditor's responsibility, what happens when the auditor learns of a fact after the report date, when to dual date the report, and how a registration statement extends the search.
 
 For nonissuers, the standard is **AU-C 560**, *Subsequent Events and Subsequently Discovered Facts*. For issuers, the corresponding standards are **AS 2801**, *Subsequent Events*, and **AS 2905**, *Subsequent Discovery of Facts Existing at the Date of the Auditor's Report*. The concepts are the same.
 
@@ -36,7 +36,7 @@ The same kind of event can fall on either side of the line. A customer's bankrup
 
 **Example:** On February 5, 20X5, a fire destroys Polar Inc.'s main warehouse. The warehouse was intact at December 31, so the 20X4 statements are not adjusted. Polar Inc. discloses the fire and an estimate of its financial effect.
 
-The entity evaluates subsequent events through the date its financial statements are issued (or, for many nonpublic entities, available to be issued, a date they must disclose). The auditor's responsibility to search for them runs through the date of the auditor's report.
+The entity evaluates subsequent events through the date its financial statements are issued (for SEC filers) or available to be issued (for other entities, which must also disclose that date). The auditor's responsibility to search for them runs through the date of the auditor's report.
 
 ---
 
@@ -101,7 +101,7 @@ Do not confuse this situation with ordinary subsequent events. After the report 
 
 ## Dual Dating
 
-Suppose a subsequent event comes to the auditor's attention after the report date but before the report is released, and management revises the financial statements to reflect it. The auditor has two choices for dating the report.
+Suppose a subsequent event comes to the auditor's attention after the report date but before the report is released, and management revises the financial statements to reflect it. The auditor has two choices for dating the report (AU-C 560; for issuers, AS 3110, *Dating of the Independent Auditor's Report*).
 
 **Dual dating.** The report keeps its original date for everything except the revised matter, which receives a later date. For example: "March 5, 20X5, except for Note 15, as to which the date is March 22, 20X5." The auditor's procedures after the original date are limited to the revised matter, and so is the auditor's responsibility.
 
@@ -112,13 +112,28 @@ Suppose a subsequent event comes to the auditor's attention after the report dat
 | **Dual dating** | Original date, plus a later date for the specific matter | Limited to the specific matter |
 | **Single later date** | Later date for the entire report | All subsequent events through the later date |
 
-**Example:** Grizzly Industries' report was originally dated March 5, 20X5. On March 22, the auditor learns that a major lawsuit was filed on March 18 over an accident that happened in March. Grizzly adds a disclosure in Note 15. The auditor dual dates the report: "March 5, 20X5, except for Note 15, as to which the date is March 22, 20X5." The auditor's responsibility for other events still ends on March 5.
+**Example:** Grizzly Industries' report was originally dated March 5, 20X5. On March 22, before the report is released, the auditor learns that a major lawsuit was filed on March 18 over an accident at one of Grizzly's plants on March 12. The condition arose after year-end, so Grizzly adds a disclosure in Note 15 rather than adjusting the statements. The auditor dual dates the report: "March 5, 20X5, except for Note 15, as to which the date is March 22, 20X5." The auditor's responsibility for other events still ends on March 5.
 
 :::tip[Exam Tip]
 
 Dual dating is usually preferred because it limits the auditor's added work and responsibility to one matter. Choosing a single later date is allowed, but it means extending all subsequent events procedures to the new date.
 
 :::
+
+---
+
+## Registration Statements Under the Securities Act of 1933
+
+There is one important exception to the rule that the search ends on the report date. When audited financial statements are included in a **registration statement** filed under the Securities Act of 1933, such as a Form S-1 for an initial public offering, the registration statement speaks as of its **effective date**, which can be weeks or months after the report date. The auditor can be liable for misleading statements as of that date unless it made a "reasonable investigation," so the auditor **extends its subsequent events procedures to the effective date**, or as close to it as is reasonable and practicable. This work is sometimes called an S-1 review.
+
+The requirements are in **AS 4101** for issuers and **AU-C 925** for nonissuers whose statements appear in a 1933 Act filing. At or near the effective date, the auditor performs the usual subsequent events procedures and also:
+
+- reads the entire prospectus and other pertinent portions of the registration statement; and
+- inquires of, and obtains written representations from, officers and other executives responsible for financial and accounting matters about whether any events have occurred, other than those already reflected or disclosed in the registration statement, that have a material effect on the audited statements or should be disclosed.
+
+A **predecessor auditor** whose report on earlier years appears in the filing has a narrower duty. It reads the pertinent portions of the prospectus and registration statement and obtains a representation letter from the successor auditor stating whether the successor's audit revealed anything that might materially affect the earlier statements.
+
+**Example:** Panda Industries' auditor dates its report on the December 31, 20X4 statements March 5, 20X5. Panda then files a registration statement for a stock offering, which becomes effective on May 20, 20X5. The auditor's subsequent events procedures now run to May 20: it reads the entire prospectus, reads the latest minutes and interim statements, and obtains written representations from Panda's CEO and CFO near the effective date. If these procedures reveal an event that requires adjustment or disclosure, the auditor responds as described earlier in this chapter.
 
 ---
 
@@ -135,3 +150,4 @@ Dual dating is usually preferred because it limits the auditor's added work and 
 | **After release, management refuses** | Notify management and governance, then act to prevent reliance on the report |
 | **Dual dating** | Extends responsibility only for the specific matter |
 | **Single later date** | Extends responsibility for all matters through the later date |
+| **1933 Act registration statement** | Extend subsequent events procedures to the effective date; read the prospectus and obtain written representations from officers |

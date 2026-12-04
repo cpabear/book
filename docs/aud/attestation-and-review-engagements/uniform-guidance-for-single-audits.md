@@ -21,6 +21,8 @@ Subpart F applies to non-federal entities: states, local governments, Indian tri
 
 The \$1,000,000 threshold applies to fiscal years beginning on or after October 1, 2024. For earlier fiscal years the threshold was \$750,000, so older study materials and questions may show the lower figure.
 
+Federal awards include awards received directly from a federal agency and awards received as a **subrecipient** through a **pass-through entity**, such as a state agency that passes federal money on to local nonprofits. Payments an entity earns as a **contractor** (a vendor selling goods or services under someone else's award) are not federal awards to it. Noncash assistance, such as donated property or food commodities, counts at fair market value when received, and a loan program counts new loans made during the year plus beginning balances of earlier loans that still carry compliance requirements. Subpart F does not apply to for-profit entities. An entity below the threshold is exempt from federal audit requirements for that year, but its records must remain available to federal agencies, pass-through entities, and the GAO.
+
 **Example:** Panda Community Clinic, a nonprofit, is awarded a \$2 million federal grant but spends only \$820,000 of it during its fiscal year. Because expenditures are below \$1,000,000, no single audit is required, even though the award is larger. The next year the clinic spends \$1.1 million of federal awards, and a single audit is required for that year.
 
 ---
@@ -46,7 +48,7 @@ The **SEFA** lists every federal award the auditee expended during the period. *
 - Total federal awards expended for each program
 - Amounts the auditee **passed through to subrecipients**
 - For loan and loan guarantee programs, balances outstanding at year-end
-- Notes describing the basis of accounting used
+- Notes describing the significant accounting policies used and whether the auditee elected the **de minimis indirect cost rate** (up to 15% under the 2024 revision)
 
 The auditor reports on whether the SEFA is fairly stated, in all material respects, **in relation to the financial statements as a whole** (an "in relation to" opinion, the same approach used for supplementary information).
 
@@ -150,7 +152,7 @@ Testing compliance is only half of the major program work. For each major progra
 3. **Perform the tests of controls** as planned
 4. Evaluate deficiencies and report significant deficiencies and material weaknesses in internal control over compliance
 
-This is stricter than a financial statement audit, where testing controls is optional unless the auditor plans to rely on them. The one exception: if the controls over a compliance requirement are **likely to be ineffective**, the auditor does not have to plan for a low level of control risk, but must report the matter as a significant deficiency or material weakness.
+This is stricter than a financial statement audit, where testing controls is optional unless the auditor plans to rely on them. The one exception: if the controls over a compliance requirement are **likely to be ineffective**, the auditor does not have to plan and perform those tests. Instead, the auditor reports the matter as a significant deficiency or material weakness, assesses control risk at the maximum, and considers whether more compliance testing is needed.
 
 Internal control over compliance is a separate subject from internal control over financial reporting. An entity can keep excellent accounting records and still have weak controls over who qualifies for its program.
 
@@ -179,13 +181,13 @@ The auditor also prepares the **schedule of findings and questioned costs**, whi
 2. **Financial statement findings** required to be reported under GAGAS
 3. **Federal award findings and questioned costs**
 
-**Questioned costs** are costs the auditor questions because they result from a violation of a requirement, are not supported by adequate documentation, or appear unreasonable. Each finding presents the federal program and award, the **criteria**, the **condition**, the **cause**, the **effect**, any **questioned costs**, whether it repeats a prior finding, a **recommendation**, and the views of responsible officials.
+**Questioned costs** are costs the auditor questions because they result from a violation of a requirement, are not supported by adequate documentation, or appear unreasonable. The federal award findings must include significant deficiencies and material weaknesses in internal control over major programs, material noncompliance related to a major program, known questioned costs whenever known or likely questioned costs exceed **\$25,000** for a type of compliance requirement in a major program, and known or likely fraud affecting a federal award. Each finding presents the federal program and award, the **criteria**, the **condition**, the **cause**, the **effect**, any **questioned costs**, whether it repeats a prior finding, a **recommendation**, and the views of responsible officials.
 
 **Example:** Sloth County, a local government, receives a qualified compliance opinion on its federal transit grant because \$85,000 of travel costs were not allowable. The finding gives the program and Assistance Listing Number, the condition (unallowable travel charged to the grant), the criteria (the grant agreement and the federal cost principles), the cause and effect, the \$85,000 of questioned costs, and a recommendation.
 
 ### The Auditee's Documents
 
-The auditee, not the auditor, prepares the **summary schedule of prior audit findings** (the status of findings from earlier audits) and a **corrective action plan** for each current-year finding. The full reporting package (financial statements, SEFA, auditor's reports, schedule of findings and questioned costs, summary schedule of prior audit findings, and corrective action plan) is submitted electronically to the **Federal Audit Clearinghouse**, together with the **data collection form (Form SF-SAC)**, which summarizes the audit results and is completed by both the auditee and the auditor.
+The auditee, not the auditor, prepares the **summary schedule of prior audit findings** (the status of findings from earlier audits) and a **corrective action plan** for each current-year finding. The auditor follows up on prior findings, and if the summary schedule materially misrepresents the status of a prior finding, the auditor reports that as a current-year finding. The full reporting package (financial statements, SEFA, auditor's reports, schedule of findings and questioned costs, summary schedule of prior audit findings, and corrective action plan) is submitted electronically to the **Federal Audit Clearinghouse**, together with the **data collection form (Form SF-SAC)**, which summarizes the audit results. The auditee and the auditor each complete and sign their parts of the form.
 
 ### Submission Deadline
 
@@ -196,7 +198,7 @@ The submission is due by the **earlier of**:
 
 **Example:** Sloth County's fiscal year ends June 30, and it receives the auditor's reports on October 15. The package is due November 14 (30 days after receipt), which is earlier than the nine-month deadline of March 31.
 
-Late submission keeps an auditee from qualifying as low risk and can lead federal agencies to impose sanctions, such as withholding payments.
+Late submission keeps an auditee from qualifying as low risk and can lead federal agencies to impose sanctions, such as withholding payments. The auditor, for its part, keeps the audit documentation for at least **three years** after the date of the auditor's reports, longer if a federal agency or pass-through entity asks in writing.
 
 ---
 

@@ -181,9 +181,14 @@ const KEY_DATES = [
     body: "The AICPA Board of Examiners approves the revisions. None changes the format, weights, or skill levels.",
   },
   {
+    date: "November 2, 2026",
+    title: "SEC approves the QC 1000 amendments",
+    body: "The SEC approves the amendments to QC 1000 that the PCAOB adopted on September 9, 2026. The effective date stays December 15, 2026.",
+  },
+  {
     date: "January 1, 2027",
     title: "2027 blueprints take effect",
-    body: "QC 1000, the PCAOB's quality control standard, also becomes eligible in AUD. Its September 2026 amendments become eligible in the first quarter that begins six months after the SEC approves them.",
+    body: "QC 1000, the PCAOB's quality control standard, also becomes eligible in AUD, except the provisions changed by its September 2026 amendments.",
   },
   {
     date: "July 1 to 11, 2027",
@@ -193,7 +198,7 @@ const KEY_DATES = [
   {
     date: "July 12, 2027",
     title: "New delivery platform",
-    body: "Testing resumes with an updated interface. For the first 12 months, scores are released on an adjusted, roughly quarterly schedule.",
+    body: "Testing resumes with an updated interface. For the first 12 months, scores are released on an adjusted, roughly quarterly schedule. As the first day of testing in the third quarter, this is also when the 2026 amendments to QC 1000 become eligible in AUD.",
   },
 ];
 
@@ -211,8 +216,8 @@ const SOURCES = [
     href: "https://assets.ctfassets.net/rb9cdnjh59cm/7E8iJ3Bqw2n90Ckm3RJokr/be209fa92afc4b6abaed980c3186757f/Testing_of_H.R._1_on_the_CPA_Exam.pdf",
   },
   {
-    label: "Testing of QC 1000 on the CPA Exam",
-    href: "https://assets.ctfassets.net/rb9cdnjh59cm/1niPPEpfNfWwknXYA1Sa8w/3a50dec5ee6bfc711b1451acf9d2acfd/QC_1000_Announcement.pdf",
+    label: "Testing of QC 1000 on the CPA Exam (November 11, 2026 update)",
+    href: "https://assets.ctfassets.net/rb9cdnjh59cm/7s5ilInuEhcPRdwEpCyvod/775210da6db3671e655a9359aa67b3e6/QC_1000_Updated_Communicationv__November_11_update_.pdf",
   },
   {
     label: "CPA Exam user interface changes coming in 2027",
@@ -594,10 +599,11 @@ export default function Blueprint2027(): React.JSX.Element {
                     REG and TCP since July 1, 2026.
                   </li>
                   <li>
-                    <strong>Two topics differ.</strong> QC 1000 in AUD is not tested
-                    until January 1, 2027, and the 2026 ISC blueprint still includes a
-                    task on using COSO to evaluate blockchain risks. The AUD and ISC
-                    chapters point out both.
+                    <strong>A few topics differ.</strong> In AUD, QC 1000, SAS 149
+                    (group audits), and SSARS 27 are not tested until January 1, 2027,
+                    and the 2026 ISC blueprint still includes a task on using COSO to
+                    evaluate blockchain risks. The AUD and ISC chapters point out each
+                    difference.
                   </li>
                 </ul>
               </div>

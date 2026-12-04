@@ -16,6 +16,8 @@ Litigation creates a **loss contingency** under ASC 450-20, and the accounting d
 
 When a probable loss is estimated as a range and no amount in the range is a better estimate than any other, the entity accrues the **minimum** of the range and discloses the possible additional loss. If Bear Co.'s lawyers and management conclude that a class-action product liability suit will probably result in a loss of \$3,000,000 to \$8,000,000, with no amount more likely than another, Bear Co. accrues \$3,000,000 and discloses the range.
 
+To evaluate this accounting, the auditor needs evidence about three things for each matter: the period in which the underlying cause occurred (a matter that arose from events before year-end can require an accrual even if the suit was filed later), the likelihood of an unfavorable outcome, and the amount or range of the potential loss.
+
 ---
 
 ## Procedures to Detect Litigation
@@ -48,7 +50,7 @@ A typical inquiry letter includes:
 
 Lawyers may limit their responses for legitimate reasons, and not every limit is a problem. A lawyer may respond only about matters to which the lawyer has given substantive attention. The lawyer and auditor may agree on a materiality threshold, so that only matters above a stated amount are covered. A lawyer may also say that a matter's outcome is too uncertain to evaluate. That last case is an **inherent uncertainty**, not a limitation on the audit; the auditor evaluates whether the financial statements disclose it adequately.
 
-Evidence from in-house counsel helps, but it does not replace a response that outside counsel refuses to give. When a matter is complex or management and the lawyer disagree, the auditor may meet with the lawyer, with management's permission and usually with a member of management present.
+When in-house counsel is responsible for the entity's legal matters, the auditor also sends a similar letter of inquiry to in-house counsel. That evidence helps, but it does not replace direct communication with outside counsel. If the auditor learns that the entity has changed law firms or that its lawyer has resigned, the auditor considers asking why, since a lawyer may be required to resign when the client disregards the lawyer's advice on accounting for or disclosing a legal matter. When a matter is complex or management and the lawyer disagree, the auditor may meet with the lawyer, with management's permission and usually with a member of management present.
 
 ### Example: Grizzly Industries
 
@@ -68,8 +70,8 @@ The management representation letter states that management has disclosed all kn
 
 | Situation | Effect on the report |
 |---|---|
-| Management **refuses to send** the inquiry letter, or will not let the auditor communicate with the lawyer | A scope limitation imposed by management: qualified opinion or disclaimer, and the auditor considers withdrawing |
-| The lawyer **refuses to furnish** the requested information, in writing or orally | A scope limitation sufficient to preclude an unmodified opinion: qualified opinion or disclaimer |
+| Management **refuses to send** the inquiry letter, or will not let the auditor communicate with the lawyer | A scope limitation imposed by management: the opinion must be modified, and AU-C 501 points to a disclaimer or, when practicable, withdrawal from the engagement |
+| The lawyer **refuses to furnish** the requested information, in writing or orally | A scope limitation sufficient to preclude an unmodified opinion: qualified opinion or disclaimer (under AU-C 501, when alternative procedures cannot provide the evidence instead) |
 | The lawyer limits the response to an **agreed materiality threshold** | Not a scope limitation |
 | The lawyer **cannot evaluate** the outcome because of inherent uncertainty | Not a scope limitation; the auditor evaluates the disclosure |
 

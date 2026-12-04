@@ -59,7 +59,7 @@ Section 201 of SOX, implemented by the SEC's rules, prohibits a registered firm 
 | **Legal services and expert services unrelated to the audit** | The auditor would act as the client's advocate |
 | **Any other service the PCAOB determines by regulation is impermissible** | A catch-all |
 
-Services not on the list, most notably **tax compliance and tax planning**, remain permitted if the audit committee preapproves them and they do not fall within the PCAOB's specific tax prohibitions described below.
+Services not on the list, most notably **tax compliance and tax planning**, remain permitted if the audit committee preapproves them and they do not fall within the PCAOB's specific tax prohibitions described below. A related SEC rule keeps partners from pushing those services: the firm is not independent if any audit partner earns or receives compensation based on selling services other than audit, review, or attest services to the audit client.
 
 ---
 
@@ -69,7 +69,7 @@ SOX puts the audit committee, not management, in charge of the auditor relations
 
 The audit committee must **preapprove** every audit service and every permitted nonaudit service. It may do so engagement by engagement or through detailed preapproval policies, and it may delegate the authority to one or more of its own members (who report back to the full committee). It may never delegate preapproval to management. A narrow **de minimis exception** covers nonaudit services that were not recognized as nonaudit services when the engagement began, if their total is no more than 5% of the fees the client paid the auditor for the year and they are promptly brought to the committee and approved before the audit is completed.
 
-The PCAOB adds two communication rules. Before the audit committee preapproves a tax service, the firm must describe the scope of the service and its fee structure in writing, discuss with the committee how the service could affect independence, and document that discussion (Rule 3524). And before accepting an initial engagement, and at least annually afterward, the firm must describe in writing all relationships between the firm and the company that may reasonably be thought to bear on independence, discuss their potential effects with the audit committee, and affirm in writing that the firm is independent (Rule 3526).
+The PCAOB adds communication rules of its own. Before the audit committee preapproves a tax service, the firm must describe the scope of the service and its fee structure in writing, discuss with the committee how the service could affect independence, and document that discussion (Rule 3524). Rule 3525 requires the same written description, discussion, and documentation before the committee preapproves a nonaudit service related to internal control over financial reporting. And before accepting an initial engagement, and at least annually afterward, the firm must describe in writing all relationships between the firm (or its affiliates) and the company or people in financial reporting oversight roles there that may reasonably be thought to bear on independence, discuss their potential effects with the audit committee, and document the discussion. The annual communication also affirms in writing that the firm is independent (Rule 3526).
 
 **Example:** At the start of each year, Grizzly Industries' audit committee preapproves a list of permitted tax compliance services and estimated fees. In July, the audit firm proposes a new advisory project. Because it is not covered by the existing preapproval, the firm must obtain the committee's specific approval before starting the work.
 
@@ -95,7 +95,7 @@ Remember the pairs **5 and 5** for the lead and engagement quality review partne
 
 ### Employment Cooling-Off
 
-When a member of the audit engagement team leaves the firm to join an issuer audit client in a **financial reporting oversight role** (such as CEO, CFO, controller, chief accounting officer, or any role with influence over the financial statements), the firm's independence is impaired unless the individual did not participate in the audit during the **one-year period** before the audit procedures began for the fiscal period that includes the date the individual was hired. Team members who provided 10 or fewer hours of audit services are excluded.
+When a member of the audit engagement team leaves the firm to join an issuer audit client in a **financial reporting oversight role** (such as CEO, CFO, controller, chief accounting officer, or any role with influence over the financial statements), the firm's independence is impaired unless the individual did not participate in the audit during the **one-year period** before the audit procedures began for the fiscal period that includes the date the individual was hired. Team members who provided 10 or fewer hours of audit, review, or attest services during that year are excluded, except the lead partner and the concurring (engagement quality review) partner, who are covered no matter how few hours they worked.
 
 **Example:** A senior manager on the Polar Inc. audit accepts a job as Polar Inc.'s controller. If she worked on the Polar Inc. audit during the year before the current audit began, the firm is not independent. Polar Inc. would have to engage a different firm or wait until the cooling-off period has passed. The AICPA, by contrast, has no fixed waiting period; it looks at the amounts owed to the former employee, her continuing ties to the firm, and the familiarity threat.
 
@@ -106,7 +106,7 @@ When a member of the audit engagement team leaves the firm to join an issuer aud
 Tax services are not banned for issuer audit clients, but the PCAOB restricts them in three ways:
 
 - **Confidential and aggressive tax transactions (Rule 3522).** The firm is not independent if it markets, plans, or opines in favor of the tax treatment of a confidential transaction or an aggressive tax position transaction. An aggressive tax position transaction is a listed transaction (one the IRS has identified as tax avoidance) or a transaction the firm initially recommended, with a significant purpose of tax avoidance, unless the proposed tax treatment is at least more likely than not to be allowed.
-- **Tax services for people in financial reporting oversight roles (Rule 3523).** The firm is not independent if it provides tax services to a person in a financial reporting oversight role at the audit client, or to that person's immediate family.
+- **Tax services for people in financial reporting oversight roles (Rule 3523).** The firm is not independent if it provides tax services to a person in a financial reporting oversight role at the audit client, or to that person's immediate family. People who hold that role only because they sit on the board of directors are an exception.
 - **Preapproval documentation (Rule 3524).** As described above, tax services require written disclosure to, and discussion with, the audit committee before preapproval.
 
 **Example:** Kodiak Partners, a public company, asks its audit firm to prepare its corporate income tax return. That is permitted once the audit committee preapproves it. If the firm also offered to prepare the personal tax return of Kodiak Partners' CFO, or to design and market a tax shelter to Kodiak Partners, independence would be impaired.
@@ -125,7 +125,7 @@ Auditors who perform audits or attestation engagements under **Government Auditi
 
 GAGAS uses a conceptual framework much like the AICPA's: identify threats, evaluate their significance, and apply safeguards, declining or ending the engagement if threats cannot be reduced to an acceptable level. Its stricter features concern **nonaudit services**. Before providing one to an audited entity, the auditor must determine that management will assume all management responsibilities and has designated an individual with suitable skill, knowledge, or experience to oversee the service, and the auditor documents that conclusion. Some services, such as assuming management responsibilities, impair independence regardless of safeguards. Others create significant threats that must be documented and addressed with safeguards; for example, GAGAS treats preparing an entity's financial statements in their entirety from its trial balance as a significant threat.
 
-The [Governmental Auditing](/aud/attestation-and-review-engagements/governmental-auditing) chapter covers GAGAS engagements in more detail.
+The current edition of GAGAS is the 2024 revision, effective for financial audits, attestation engagements, and reviews of financial statements for periods beginning on or after December 15, 2025. Its main changes were to quality management; the independence framework described here carries forward. The [Governmental Auditing](/aud/attestation-and-review-engagements/governmental-auditing) chapter covers GAGAS engagements in more detail.
 
 ---
 
@@ -158,10 +158,10 @@ State boards license CPAs and may impose independence rules beyond those of the 
 | SEC general standard | Not independent if not capable of objective and impartial judgment, in fact or in the eyes of a reasonable investor |
 | SOX prohibited services | Nine categories prohibited for issuer audit clients; safeguards cannot cure them |
 | Audit committee | Appoints and oversees the auditor; preapproves all audit and permitted nonaudit services; cannot delegate to management |
-| PCAOB communications | Written independence communication before the engagement and at least annually (Rule 3526); written description and discussion before preapproving tax services (Rule 3524) |
+| PCAOB communications | Written independence communication before the engagement and at least annually, with an annual affirmation of independence (Rule 3526); written description and discussion before preapproving tax services (Rule 3524) or internal control-related nonaudit services (Rule 3525) |
 | Partner rotation | Lead and engagement quality review partners 5 years on, 5 off; other audit partners 7 on, 2 off |
 | Employment cooling-off | One year before a former team member can take a financial reporting oversight role at the issuer |
-| PCAOB tax rules | No confidential or aggressive tax position transactions; no tax services for people in financial reporting oversight roles |
+| PCAOB tax rules | No confidential or aggressive tax position transactions; no tax services for people in financial reporting oversight roles (directors excepted) |
 | EI 1000 | Replaces ET 102 on December 15, 2026; expected to be testable January 1, 2027 |
 | GAO | Conceptual framework plus strict documentation and limits on nonaudit services |
 | DOL | Applies during the period covered by the financial statements, reaches the plan sponsor, and prohibits maintaining the plan's records |

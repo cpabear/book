@@ -27,7 +27,7 @@ The 2027 blueprint asks candidates to determine the sources of information to be
 | **Developed by the audit team** from internal or external data | The auditor's own recalculation of depreciation, an independent expectation of interest expense, a data analysis of all sales transactions | The reliability of the underlying data and the soundness of the auditor's method |
 | **Generated using technologies, including artificial intelligence** | A reconciliation produced by the entity's automation tool, a contract summary produced by an AI tool | How the output was produced, the data that went in, the controls over the tool, and whether the output agrees to its sources |
 
-Information produced by the entity deserves special attention because so much evidence starts there. Before using an entity-prepared report, the auditor obtains evidence about its **accuracy and completeness** (for example, by testing the report's logic or agreeing its totals to the general ledger) and evaluates whether it is **precise and detailed enough** for the procedure. The [Reliability of Data and Information](./reliability-of-data-and-information.md) chapter covers these procedures in depth.
+Information produced by the entity deserves special attention because so much evidence starts there. Before using an entity-prepared report, the auditor obtains evidence about its **accuracy and completeness** (for example, by testing the report's logic or agreeing its totals to the general ledger) and evaluates whether it is **precise and detailed enough** for the procedure. AS 1105 contains the same requirement for issuer audits and, for fiscal years beginning on or after December 15, 2025, adds procedures for external information that the company receives and keeps in its own systems. The [Reliability of Data and Information](./reliability-of-data-and-information.md) chapter covers these procedures in depth.
 
 ### Information Generated Using Technology and AI
 
@@ -38,7 +38,9 @@ Information is not reliable just because software produced it. Whether a schedul
 - **Controls:** Who can change the tool or its settings, and are changes tested and approved?
 - **Output risks:** Could the tool produce plausible but wrong results (for example, an AI summary that invents a contract term) or results biased toward a desired answer?
 
-When the audit team uses its own technology, the auditor remains fully responsible for the evidence, so the team must understand the tool, supervise its use, and review its output like any other work. The phrase "generated using various technologies including artificial intelligence" is new to this blueprint task in 2027, so a 2026 candidate would not see it listed there.
+These questions apply the four reliability attributes discussed below (**completeness**, **accuracy**, **authenticity**, and **susceptibility to management bias**) to the tool and its output. The [Reliability of Data and Information](./reliability-of-data-and-information.md#information-generated-using-technology-and-ai) chapter works through an AI-generated schedule attribute by attribute.
+
+When the audit team uses its own technology, the auditor remains fully responsible for the evidence, so the team must understand the tool, supervise its use, and review its output like any other work. The 2027 blueprint added information "generated using various technologies including artificial intelligence" to the sources of evidence listed in this task; the 2026 version did not mention it.
 
 ---
 

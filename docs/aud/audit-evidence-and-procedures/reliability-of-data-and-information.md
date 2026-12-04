@@ -32,7 +32,7 @@ The source of data strongly affects how much testing it needs.
 
 **Example:** To evaluate Bear Co.'s allowance for doubtful accounts, the auditor needs the receivables aging report. Management exports it from the ERP system. The auditor reconciles its total to the general ledger, agrees a sample of invoices to sales orders and shipping documents (including the aging buckets), and relies on tested IT general controls over the billing module. A credit report on Bear Co.'s largest customer, obtained by the auditor directly from a credit agency, needs much less testing because management did not produce it.
 
-External information that **reaches the auditor through the company** is a middle case. A price file or bank data that the company downloads and hands over could have been altered along the way. PCAOB amendments to AS 1105, effective for fiscal years beginning on or after December 15, 2025, specify the auditor's responsibilities here: the auditor understands where the information came from and how the company received and processed it, and then either tests the controls over that process or tests the information itself, for example by obtaining it directly from the source.
+External information that **reaches the auditor through the company** is a middle case. A price file or bank data that the company downloads and hands over could have been altered along the way. PCAOB amendments to AS 1105, effective for fiscal years beginning on or after December 15, 2025, specify the auditor's responsibilities here: the auditor understands where the information came from and how the company received, maintained, and processed it, and then either tests the company's controls over that information or tests the information to determine whether the company modified it, for example by comparing it with the same information obtained directly from the source.
 
 ---
 
@@ -116,7 +116,21 @@ Typical procedures for technology-generated information are:
 5. **Compare outputs**: agree the output to independent expectations or other sources
 6. **Involve specialists**: for complex models, consider an IT audit specialist or data scientist
 
-The same thinking applies to the audit team's own tools: evidence produced by the firm's software is only as reliable as the data it used and the team's understanding of how it works.
+### Applying the Four Attributes to an AI-Generated Schedule
+
+**Example:** Polar Inc. uses a generative AI tool to read its 240 lease contracts and produce a lease schedule (commencement date, term, monthly payment, renewal options) that feeds its lease liability calculation. The auditor wants to use the schedule as evidence and asks the same four questions as for any other schedule, plus one about the tool itself.
+
+| Attribute | What Could Go Wrong With the AI Tool | What the Auditor Does |
+|---|---|---|
+| **Completeness** | The tool skips contracts it cannot read, such as poor scans or handwritten amendments, or was never given some contracts | Agrees the number of contracts processed to the contract repository and the tool's error log; traces recurring payments to lessors in the cash disbursements records to the schedule to find leases that are missing |
+| **Accuracy** | The tool misreads a term or invents one that is not in the contract (often called a "hallucination") | Agrees a sample of extracted terms to the signed contracts, focusing on the fields that drive the accounting (payments, term, options), and recalculates the liability from the verified terms |
+| **Authenticity** | Someone edits the schedule after the tool produces it, or the tool was fed drafts instead of signed contracts | Obtains the output directly from the tool or its run log and compares it with the schedule management provided; checks that the source documents are executed contracts |
+| **Susceptibility to management bias** | Management writes the prompts, chooses the settings, and decides which outputs to override | Reads the prompts and settings; reviews manual overrides, who approved them, and whether they consistently push the liability in one direction (for example, shorter lease terms) |
+| **Controls over the tool** | The model, prompts, or settings change during the year without testing, or no one checks the output | Evaluates access to the tool, change management over model versions and prompts, and how precisely management reviews the output against the contracts before it is recorded |
+
+If the auditor tests the controls over the tool and finds them effective, the auditor can test fewer contracts directly. If the auditor cannot get comfortable, for example because the tool's output cannot be explained or agreed to the contracts, the auditor does not rely on the schedule and instead obtains the evidence another way, such as testing the leases directly from the contracts.
+
+The same thinking applies to the audit team's own tools: evidence produced by the firm's software, including AI tools the firm has approved, is only as reliable as the data it used and the team's understanding of how it works. The team checks a tool's output against source documents before relying on it, just as it would review a staff member's work.
 
 ---
 
@@ -142,4 +156,4 @@ On the exam, when an answer choice validates the data **before** the analysis is
 | **Query validation** | Review and reperform the criteria used to produce the data |
 | **Control totals and completeness** | Reconcile totals and record counts; test date ranges, sequences, and cross-references |
 | **IT general controls** | Effective ITGCs support reliance on system data; deficient ITGCs call for more testing |
-| **Technology and AI** | Understand inputs, logic, and controls; test the output like any other management-produced data |
+| **Technology and AI** | Understand inputs, logic, and controls over the tool; test the output's completeness, accuracy, authenticity, and susceptibility to bias like any other management-produced data |
