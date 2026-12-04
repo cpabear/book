@@ -95,7 +95,7 @@ Application controls operate at the transaction level and are usually grouped by
 
 Because an automated control performs consistently, an auditor who tests it once can rely on it for the whole period, but only if GITCs show that the program was not changed and the control was not bypassed. If GITCs are weak, the auditor cannot simply rely on the automated control and must either test it more extensively or obtain the evidence some other way.
 
-Manual controls depend on IT more often than they seem to. A manager who reviews an aging report for unusual balances is performing a manual control, but the review is only as good as the report. When a control or a substantive procedure uses **information produced by the entity**, the auditor obtains evidence that the information is complete and accurate, for example by testing the report's logic and the GITCs over the application that produces it.
+Manual controls depend on IT more often than they seem to. A manager who reviews an aging report for unusual balances is performing a manual control, but the review is only as good as the report. When a control or a substantive procedure uses **information produced by the entity**, the auditor obtains evidence that the information is complete and accurate, for example by testing the report's logic and the GITCs over the application that produces it. [Business Processes and Walkthroughs](./business-processes-and-walkthroughs.md) shows how the auditor finds automated and manual controls in the flow of a process, records them in a risk and control matrix, and concludes on their design and implementation.
 
 ---
 

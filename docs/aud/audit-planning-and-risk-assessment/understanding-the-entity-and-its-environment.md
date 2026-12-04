@@ -127,9 +127,7 @@ Understanding internal control is required in **every** audit. **Testing** contr
 
 ## Business Processes and Walkthroughs
 
-The auditor learns how each significant class of transactions is **initiated**, **authorized**, **recorded**, **processed**, **corrected**, and **reported**, and documents that flow with **flowcharts**, **process diagrams**, or **narratives**. A **walkthrough** follows a single transaction through the whole process to confirm the understanding and identify the controls along the way.
-
-**Example:** The auditor walks one Bear Co. sale from the customer's purchase order through credit approval, shipment, invoicing, recording in the sales journal, and posting to the general ledger. At each step the auditor notes who acts, what system is used, and what control is applied, such as the credit check before shipment.
+The auditor learns how each significant class of transactions is **initiated**, **authorized**, **recorded**, **processed**, **corrected**, and **reported**, and documents that flow with **flowcharts**, **process diagrams**, or **narratives**. A **walkthrough** follows a single transaction, such as one Bear Co. sale, from the customer's purchase order to the general ledger and the financial statements, using the entity's own documents and systems, to confirm the understanding and to evaluate the design and implementation of the controls along the way. [Business Processes and Walkthroughs](../internal-control/business-processes-and-walkthroughs.md) covers identifying significant processes and data flows, performing and documenting a walkthrough, and concluding whether transaction-level controls are effectively designed and placed in operation.
 
 ---
 
@@ -153,4 +151,4 @@ The auditor documents the key elements of the understanding, the sources used, t
 | **Internal factors** | Operations, ownership and governance, investments and financing, accounting policies, strategies, technology and AI |
 | **SOX governance** | Audit committee (301), certifications (302), executive loans (402), internal control reporting (404), code of ethics (406), financial expert (407) |
 | **Internal control** | Understand all components, including entity-level controls; evaluate design and implementation of identified controls and the related ITGCs |
-| **Walkthroughs** | Follow one transaction from initiation to reporting to confirm the understanding |
+| **Business processes and walkthroughs** | Follow one transaction from initiation to reporting to confirm the understanding and evaluate the controls; see [Business Processes and Walkthroughs](../internal-control/business-processes-and-walkthroughs.md) |

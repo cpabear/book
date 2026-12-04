@@ -130,6 +130,7 @@ const sidebars: SidebarsConfig = {
         "aud/internal-control/coso-framework",
         "aud/internal-control/limitations-of-controls-and-management-override",
         "aud/internal-control/information-technology-controls",
+        "aud/internal-control/business-processes-and-walkthroughs",
         "aud/internal-control/soc-reports",
       ],
     },
