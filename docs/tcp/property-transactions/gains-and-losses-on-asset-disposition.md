@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Selling a business asset raises two questions: how much gain or loss, and what kind. The amount is the familiar amount realized minus adjusted basis. The character is where TCP goes beyond REG. Gain on depreciable property can be partly ordinary income (depreciation recapture), partly gain taxed at a maximum 25% rate, and partly long-term capital gain, while losses on the same kind of property can be fully ordinary.
+Selling a business asset raises two questions: how much gain or loss, and what kind. The amount is the familiar amount realized minus adjusted basis, as in REG's [Gains and Losses](../../reg/property-transactions/gains-and-losses.md) chapter. The character is where TCP goes beyond REG. Gain on depreciable property can be partly ordinary income (depreciation recapture), partly gain taxed at a maximum 25% rate, and partly long-term capital gain, while losses on the same kind of property can be fully ordinary.
 
 This chapter builds the character analysis in the order you apply it: Section 1231, recapture under Sections 1245 and 1250, unrecaptured Section 1250 gain, and then the netting and lookback steps that finish the job. It then covers small business stock under Sections 1244 and 1202, installment sales, and how to review a client's schedule of asset dispositions.
 
@@ -122,14 +122,20 @@ $$
 \text{Excess Depreciation} = \text{Depreciation Taken} - \text{Straight-Line Depreciation}
 $$
 
-Since 1987, residential rental property (27.5 years) and nonresidential real property (39 years) must be depreciated straight-line. With no accelerated depreciation, excess depreciation is zero, so **§1250 recapture is usually zero for buildings placed in service after 1986**. You will see it mainly for older buildings that used accelerated methods.
+Buildings placed in service after 1986 must be depreciated straight-line: residential rental property over 27.5 years and nonresidential real property over 39 years (31.5 years before May 13, 1993). With no accelerated depreciation, excess depreciation is zero, so **§1250 recapture is usually zero for buildings placed in service after 1986**. You will see it mainly for older buildings that used accelerated methods.
 
-> **Example:** Morgan bought an apartment building in 1985 for \$500,000 (excluding land) and used accelerated depreciation, claiming \$320,000. Straight-line depreciation would have been \$280,000. Morgan sells the building for \$400,000.
+> **Example:** Morgan bought an apartment building in 1985 for \$500,000 (excluding land) and used accelerated depreciation, claiming \$320,000. Straight-line depreciation would have been \$280,000. Ten years after buying it, Morgan sells the building for \$400,000.
 >
 > - Adjusted basis = \$500,000 - \$320,000 = **\$180,000**
 > - Gain = \$400,000 - \$180,000 = **\$220,000**
 > - Excess depreciation = \$320,000 - \$280,000 = **\$40,000**, which is §1250 ordinary income
-> - The remaining **\$180,000** is §1231 gain, all of it unrecaptured §1250 gain (explained next), because it is less than the \$280,000 of straight-line depreciation
+> - The remaining **\$180,000** is §1231 gain, all of it unrecaptured §1250 gain (explained below), because it is less than the \$280,000 of straight-line depreciation
+
+### Bonus Depreciation and §179 on Real Property
+
+Recapture on real property is not only a pre-1987 issue. **Qualified improvement property (QIP)**, the 15-year interior improvements to a nonresidential building, is §1250 property that is eligible for bonus depreciation. The regulations treat bonus depreciation as **not** straight-line, so when the building is sold, the depreciation claimed on the QIP in excess of straight-line is §1250 ordinary income. Real property improvements expensed under **§179**, such as a new roof or HVAC system on a nonresidential building, go further: they are §1245 property to the extent of the §179 deduction, so that amount is recaptured in full.
+
+> **Example:** Avery adds \$100,000 of QIP to an office building and claims 100% bonus depreciation. Avery later sells the building, and \$100,000 of the gain is attributable to the improvements, whose basis is now zero. Straight-line depreciation on them through the date of sale would have been \$20,000. Of the \$100,000 gain, **\$80,000** (\$100,000 - \$20,000) is §1250 ordinary income, and **\$20,000** is unrecaptured §1250 gain.
 
 ### Corporations: The §291 Add-On
 
@@ -180,7 +186,7 @@ For post-1986 buildings, §1250 recapture is almost always zero, so the real iss
 When a taxpayer sells business property during the year, characterize the results in this order:
 
 1. **Compute the gain or loss** on each asset.
-2. **Apply recapture** to each asset sold at a gain: §1245 (all depreciation), §1250 (excess depreciation), and, for corporations, §291. Recapture is ordinary income.
+2. **Apply recapture** to each asset sold at a gain: §1245 (all depreciation), §1250 (excess depreciation), and, for corporations, §291. Recapture is ordinary income. If the buyer is a related controlled entity, §1239 makes the entire gain on depreciable property ordinary (see [Related Party Transactions](/tcp/property-transactions/related-party-transactions)).
 3. **Treat the rest as §1231 gain or loss** for business property held more than one year. For buildings sold by noncorporate taxpayers, note how much of the §1231 gain is unrecaptured §1250 gain.
 4. **Net all §1231 gains and losses.** A net loss is ordinary, and you are done.
 5. **Apply the lookback rule** to a net gain: it is ordinary income to the extent of nonrecaptured net §1231 losses from the prior 5 years.
@@ -264,12 +270,12 @@ OBBBA expanded the exclusion for stock acquired after July 4, 2025. These change
 | Rule | Stock Acquired After July 4, 2025 | Older Stock |
 |---|---|---|
 | **Exclusion** | 50% if held at least 3 years, 75% at 4 years, 100% at 5 years or more | Requires more than 5 years; the percentage depends on when the stock was acquired (100% for stock acquired after September 27, 2010) |
-| **Per-issuer gain cap** | Greater of \$15,000,000 (indexed after 2026) or 10 times basis | Greater of \$10,000,000 or 10 times basis |
-| **Gross assets limit at issuance** | \$75,000,000 (indexed after 2026) | \$50,000,000 |
+| **Per-issuer gain cap** | Greater of \$15,000,000 (indexed after 2026; \$15,480,000 for 2027) or 10 times basis | Greater of \$10,000,000 or 10 times basis |
+| **Gross assets limit at issuance** | \$75,000,000 (indexed after 2026; \$77,390,000 for 2027) | \$50,000,000 |
 
-The excluded gain on the newer stock is not an AMT preference. The part of a gain that is not excluded is taxed at a maximum 28% rate.
+The excluded gain on the newer stock is not an AMT preference. When a partial exclusion applies, the part of the gain left taxable is taxed at a maximum 28% rate.
 
-> **Example:** Casey buys newly issued QSBS from Salmon Entertainment Inc. in September 2025 for \$1,000,000 and sells it in October 2029, more than 4 years but less than 5 years later, for \$5,000,000. Of the \$4,000,000 gain, 75% (\$3,000,000) is excluded, and the remaining \$1,000,000 is taxed at a maximum 28%. Had Casey held the stock until September 2030, the entire gain would have been excluded.
+> **Example:** Casey buys newly issued QSBS from Grizzly Inc., a manufacturer, in September 2025 for \$1,000,000 and sells it in October 2029, more than 4 years but less than 5 years later, for \$5,000,000. The \$4,000,000 gain is well under the per-issuer cap. Of the gain, 75% (\$3,000,000) is excluded, and the remaining \$1,000,000 is taxed at a maximum 28%. Had Casey held the stock for at least 5 years, the entire gain would have been excluded.
 
 ---
 
@@ -337,7 +343,7 @@ A mortgage the buyer assumes is not a payment, except for any part that exceeds 
 
 ### Depreciation Recapture Is Never Deferred
 
-All §1245 and §1250 recapture is recognized **in the year of sale**, even if no cash is received that year. Only the gain above the recapture can be spread over the payments. The recapture is added to basis when computing the gross profit percentage, so it is not taxed twice.
+All §1245 and §1250 recapture is recognized **in the year of sale**, even if no cash is received that year. Only the gain above the recapture can be spread over the payments. The recapture is added to basis when computing the gross profit percentage, so it is not taxed twice. Unrecaptured §1250 gain is different: it is not recapture, so it is spread over the payments like other §1231 gain, and the regulations treat it as received first, ahead of gain taxed at 0%, 15%, or 20%.
 
 > **Example:** Quinn sells equipment (§1245 property) for \$300,000. It cost \$220,000, and \$120,000 of depreciation was taken, so its adjusted basis is \$100,000. The buyer pays \$100,000 at closing and \$100,000 in each of the next 2 years.
 >
@@ -414,6 +420,9 @@ The blueprint asks you to review a client's schedule of asset dispositions and t
 | Lookback rule not applied | Review the prior 5 years and recharacterize as needed |
 | §1244 loss claimed on shares bought from another shareholder | Disallow ordinary treatment; the loss is capital |
 | Form 1099-DA shows proceeds but no basis | The asset is noncovered; the taxpayer must supply basis from their own records for that wallet or account |
+| A Form 1099-S, 1099-B, or 1099-DA has no matching line on the schedule | Find the disposition and report it; a sale reported on a Form 1099 belongs on the return even when its gain is excluded or deferred |
+| No depreciation was claimed on a business asset that was sold | Basis is still reduced by the depreciation allowable; recompute the gain and the recapture, and consider an accounting method change to claim the missed deductions |
+| Gain on property sold to the seller's more-than-50%-owned entity, which will depreciate it, reported as §1231 gain | Reclassify the entire gain as ordinary income under §1239 |
 
 :::tip[Exam Tip]
 
@@ -432,7 +441,7 @@ In a review scenario, ask four questions of every line: Is the amount right? Is 
 | **§1231 netting** | Net gain is long-term capital gain; net loss is ordinary |
 | **§1231 lookback** | Net gain is ordinary to the extent of nonrecaptured §1231 losses from the prior 5 years |
 | **§1245 recapture** | Ordinary income up to **all** depreciation, including bonus and §179 |
-| **§1250 recapture** | Ordinary income up to **excess** depreciation; usually zero after 1986 |
+| **§1250 recapture** | Ordinary income up to **excess** depreciation; usually zero for buildings placed in service after 1986, but bonus depreciation on QIP counts as excess |
 | **§291** | Corporations treat 20% of the depreciation-related gain on buildings as ordinary |
 | **Unrecaptured §1250 gain** | Depreciation portion of §1231 gain on buildings; maximum 25% for individuals; limited to net §1231 gain and reduced first by lookback recapture |
 | **§1244 stock** | Ordinary loss up to \$50,000 (\$100,000 MFJ) a year; excess is capital |

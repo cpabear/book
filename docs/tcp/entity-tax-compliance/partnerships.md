@@ -34,7 +34,7 @@ Contributing property to a partnership in exchange for an interest is generally 
 
 Contributing mortgaged property has two effects at once. The partner is relieved of the whole debt, which is treated as a cash distribution, and the partner picks up a share of the same debt as a partnership liability, which is treated as a cash contribution. Only the net relief reduces basis. If the net relief exceeds the partner's basis, the excess is gain.
 
-> **Example:** Jordan contributes land (FMV \$200,000, adjusted basis \$120,000, subject to a \$90,000 mortgage) to Kodiak Partners for a 50% interest. The partnership assumes the mortgage.
+> **Example:** Jordan contributes land (FMV \$200,000, adjusted basis \$120,000, subject to a \$90,000 recourse mortgage) to Kodiak Partners for a 50% interest. The partnership assumes the mortgage, and the two partners bear its risk of loss equally.
 >
 > | Calculation | Amount |
 > |---|---|
@@ -43,7 +43,7 @@ Contributing mortgaged property has two effects at once. The partner is relieved
 > | Plus: Jordan's 50% share of the mortgage | \$45,000 |
 > | **Jordan's outside basis** | **\$75,000** |
 >
-> Jordan's net relief of \$45,000 is less than his \$120,000 basis, so he recognizes no gain. Kodiak's basis in the land is \$120,000. If the mortgage had been \$300,000 instead, Jordan's net relief of \$150,000 would exceed his \$120,000 basis by \$30,000: he would recognize \$30,000 of gain, and his outside basis would be zero.
+> Jordan's net relief of \$45,000 is less than his \$120,000 basis, so he recognizes no gain. Kodiak's basis in the land is \$120,000. If Jordan's basis in the land had been only \$30,000 instead, his net relief of \$45,000 would exceed that basis by \$15,000: he would recognize \$15,000 of gain (treated as gain from selling a partnership interest), and his outside basis would be zero.
 
 ### Partnership Liabilities and Partner Loans
 
@@ -129,6 +129,8 @@ A partner who works for the partnership can be paid in two ways, and the differe
 | **Not as a partner** (as an outsider would) | **§707(a) payment** | Treated exactly like a payment to a nonpartner: the partner reports it under the partner's own method, and the partnership deducts or capitalizes it under the normal rules |
 
 > **Example:** Dana, a partner in Kodiak Partners, is a lawyer. If the partnership agreement pays her \$80,000 a year for managing the partnership's legal affairs, that is a guaranteed payment: ordinary income to Dana, deductible by Kodiak, and subject to self-employment tax. If she instead handles a separate lawsuit for Kodiak under an engagement letter, on the same terms she offers her other clients, the fee is a §707(a) payment. Dana reports it with the rest of her law practice's income (where self-employment tax applies, as it would for any client), and Kodiak deducts it when its accounting method allows.
+
+A partner can also be paid for services with the partnership interest itself. A **capital interest** (a share of existing partnership capital) received for services is ordinary income to the partner equal to its FMV. A **profits interest** (a share only of future profits and appreciation) is generally not taxed when it is received. [Formation and Liquidation](../entity-tax-planning/formation-and-liquidation.md) compares this with equity for services in a corporation.
 
 **Disguised payments.** If a partner performs services or transfers property and receives a related allocation and distribution that is really a payment for them, §707(a)(2) recharacterizes the arrangement as a payment to a nonpartner. For services performed and property transferred after July 4, 2025, OBBBA made this rule apply "except as provided by the Secretary", so it no longer waits on regulations. Disguised sales of property are covered under Distributions below.
 

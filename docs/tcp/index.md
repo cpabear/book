@@ -12,7 +12,9 @@ TCP is one of three Discipline sections, along with BAR (Business Analysis and R
 
 :::info[Exam Structure]
 
-The TCP exam is **4 hours** long and contains **68 multiple-choice questions (MCQs)** and **7 task-based simulations (TBSs)**.
+The TCP exam is **4 hours** long and contains **68 multiple-choice questions (MCQs)** and **7 task-based simulations (TBSs)**. MCQs and TBSs each count for **50%** of the score. The questions come in five testlets: two of 34 MCQs each, then three of simulations (2, 3, and 2 TBSs).
+
+Discipline sections can be taken only during testing windows, normally the first month of each calendar quarter. In 2027 the exam moves to a new delivery platform: no exams are given July 1-11, 2027, and testing resumes on the new platform July 12, 2027, so the third-quarter window runs July 12 to August 12, 2027. The switch changes the interface, not what is tested. Discipline scores are released once after each window. The AICPA's target release dates for 2027 are March 16 (January window), June 9 (April window), September 28 (July 12 to August 12 window), and December 17 (October window). Check the AICPA's score release page before you schedule, because these dates can change.
 
 :::
 
@@ -38,9 +40,9 @@ The blueprint also weights questions by skill level. TCP tests the first three l
 | Analysis | 25-35% |
 | Evaluation | Not tested in TCP |
 
-:::note[Testing in 2026?]
+:::note[Started with 2026 materials?]
 
-You can use this book as is. The TCP blueprint did not change for 2027, and the tax law tested in late 2026 is the same law this book teaches: the Internal Revenue Code as amended by the One Big Beautiful Bill Act.
+They still apply. The last TCP window under the 2026 Blueprint ran October 1-31, 2026, so every TCP sitting from here on uses the 2027 Blueprint, but the TCP blueprint did not change for 2027. The tax law it tests is the law this book teaches: the Internal Revenue Code as amended by the One Big Beautiful Bill Act, plus later laws as they become eligible under the six-month rule.
 
 :::
 
@@ -56,9 +58,11 @@ The AICPA set a special testing rule for OBBBA. Provisions with effective dates 
 
 The blueprint adds three assumptions that shape how questions are written:
 
-1. **No memorizing indexed amounts.** You are not tested on rates, amounts, or limits that are indexed to inflation. When one matters, the question gives it to you. This book shows an indexed amount only when it helps an example, and labels it with its year. Amounts fixed in the statute, such as the \$3,000 capital loss limit or the \$25,000 rental loss allowance, can be tested.
+1. **No memorizing indexed amounts.** You are not tested on rates, amounts, or limits that are indexed to inflation. When one matters, the question gives it to you. This book shows an indexed amount only when it helps, and labels it with its year. Amounts fixed in the statute, such as the \$3,000 capital loss limit or the \$25,000 rental loss allowance, can be tested.
 2. **Wages exclude tips and overtime.** A reference to an individual's wages or compensation does not include overtime or tips unless the question says so.
 3. **Current year unless dated.** Unless a question gives dates, assume the transaction happened in the current year and apply the most recent law. Questions where timing matters, such as net operating losses, give real dates.
+
+**Which year's indexed amounts apply in 2027.** The inflation adjustments for 2027 (Rev. Proc. 2026-35) apply to tax years beginning in 2027. Under the six-month rule, they become eligible in the calendar quarter that begins July 1, 2027, which, because of the July 1-11 testing pause, means from July 12, 2027. Exams from January 1 through June 30, 2027 use the 2026 amounts (Rev. Proc. 2025-32). Either way, a question that depends on an indexed amount gives you the figure, so the mechanics are what you need to know. Where a chapter states an indexed amount, it gives the 2026 figure with the 2027 figure next to it; worked examples keep the year they state.
 
 ---
 
@@ -68,7 +72,7 @@ The blueprint adds three assumptions that shape how questions are written:
 
 This is the largest area. It covers nonroutine individual compliance and the planning advice a CPA gives while reviewing a return.
 
-- **[Individual Compliance and Tax Planning](/tcp/individual-compliance-and-tax-planning)**: equity compensation, the alternative minimum tax (AMT), the kiddie tax, imputed interest, income earned abroad, FSAs and HSAs, itemizing versus the standard deduction, estimated taxes, gifts of noncash property, and year-end planning around changing law.
+- **[Individual Compliance and Tax Planning](/tcp/individual-compliance-and-tax-planning)**: equity compensation, the alternative minimum tax (AMT), the kiddie tax, imputed interest, income earned abroad, FSAs and HSAs, itemizing versus the standard deduction, the temporary deductions for tips, overtime, car loan interest, and seniors, estimated taxes, charitable gifts of noncash property, and year-end planning around changing law.
 - **[Passive Activity and At-Risk Loss Limitations](/tcp/passive-activity-and-at-risk-loss-limitations)**: the basis, at-risk, passive activity, and excess business loss limits, and the release of suspended losses when an activity is sold.
 - **[Gift Taxation](/tcp/gift-taxation)**: the annual exclusion, the marital deduction, the unified credit, and choosing which property to give.
 - **[Personal Financial Planning](/tcp/personal-financial-planning)**: retirement plans, investment risk and after-tax returns, education funding, insurance, and how ownership and beneficiary designations affect an estate.
@@ -104,6 +108,7 @@ The blueprint lists the sources that questions are drawn from:
 | **Other administrative pronouncements** | Revenue rulings, revenue procedures, notices, and other IRS guidance |
 | **Case law on federal taxation** | Court decisions interpreting the Code |
 | **Revised Uniform Partnership Act, Revised Uniform Limited Partnership Act, Revised Model Business Corporation Act** | State-law rules for forming and operating partnerships and corporations |
+| **Current textbooks on federal taxation, personal financial planning, and tax planning** | General background, especially for the personal financial planning topics |
 
 ---
 

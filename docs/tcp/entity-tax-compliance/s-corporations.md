@@ -49,7 +49,7 @@ A shareholder who contributes property to an S corporation follows the same **§
 
 The corporation's assumption of a liability on the property is treated as money received for basis purposes, so it **reduces** stock basis.
 
-> **Example:** Jordan contributes equipment (FMV \$80,000, adjusted basis \$50,000, subject to a \$20,000 liability that the corporation assumes) to Bear Co., an S corporation he controls. Jordan recognizes no gain because the liability does not exceed his basis. His added stock basis is \$50,000 - \$20,000 = **\$30,000**, and Bear Co.'s basis in the equipment is **\$50,000**. If the liability had been \$65,000, Jordan would recognize \$15,000 of gain (\$65,000 - \$50,000) and add zero to his stock basis.
+> **Example:** Jordan contributes equipment (FMV \$80,000, adjusted basis \$50,000, subject to a \$20,000 liability that the corporation assumes) to Bear Co., an S corporation he controls. Jordan recognizes no gain because the liability does not exceed his basis. His added stock basis is \$50,000 - \$20,000 = **\$30,000**, and Bear Co.'s basis in the equipment is **\$50,000**. If the liability had been \$65,000, Jordan would recognize \$15,000 of gain (\$65,000 - \$50,000) and add zero to his stock basis (\$50,000 - \$65,000 + \$15,000), and Bear Co.'s basis in the equipment would be \$50,000 + \$15,000 = **\$65,000**.
 
 ---
 
@@ -69,9 +69,9 @@ Losses reduce stock basis first. Once stock basis reaches zero, further losses r
 
 ### Restoring Debt Basis and Repayments
 
-In a later year, net income restores **debt basis first**, up to its original amount, before increasing stock basis. If the corporation repays the loan while debt basis is still reduced, the shareholder recognizes gain equal to the repayment minus the reduced debt basis. The gain is capital if the loan is evidenced by a note, and ordinary if it is an open account advance.
+In a later year, net income restores **debt basis first**, up to its original amount, before increasing stock basis. If the loan is repaid during a year, that year's net income restores debt basis effective immediately before the repayment. If the corporation repays the loan in full while debt basis is still reduced, the shareholder recognizes gain equal to the repayment minus the reduced debt basis. A partial repayment is gain in proportion: each dollar repaid carries the same fraction of gain as the loan as a whole (see REG's [S Corporation](../../reg/taxation-of-entities/s-corporation.md#repayment-of-a-shareholder-loan-with-reduced-basis) chapter). The gain is capital if the loan is evidenced by a note, and ordinary if it is an open account advance.
 
-> **Example:** Dana's stock basis in Bear Co. is \$10,000, and her debt basis is \$25,000 from a direct loan evidenced by a note. Bear Co. allocates a \$30,000 loss to her. The first \$10,000 reduces stock basis to zero, and the next \$20,000 reduces debt basis to \$5,000. If Bear Co. repays the full \$25,000 next year before earning any income, Dana recognizes a **\$20,000 capital gain** (\$25,000 - \$5,000).
+> **Example:** Dana's stock basis in Bear Co. is \$10,000, and her debt basis is \$25,000 from a direct loan evidenced by a note. Bear Co. allocates a \$30,000 loss to her. The first \$10,000 reduces stock basis to zero, and the next \$20,000 reduces debt basis to \$5,000. If Bear Co. repays the full \$25,000 next year and has no net income that year to restore her debt basis, Dana recognizes a **\$20,000 capital gain** (\$25,000 - \$5,000).
 
 :::warning
 
@@ -104,7 +104,7 @@ An S corporation that distributes appreciated property recognizes **gain** as if
 
 ### Liquidating Distributions
 
-In a complete liquidation, the S corporation recognizes gain and loss on its assets as if it sold them at FMV (§336). That gain or loss passes through and adjusts stock basis first. Then each shareholder treats the distribution as payment for the stock and recognizes **capital gain or loss** equal to the FMV received minus the adjusted stock basis (§331). The shareholder's basis in the property received is FMV. If the corporation converted from C status within the last 5 years, the built-in gains tax may also apply at the entity level.
+In a complete liquidation, the S corporation recognizes gain and loss on its assets as if it sold them at FMV (§336). That gain or loss passes through and adjusts stock basis first. Then each shareholder treats the distribution as payment for the stock and recognizes **capital gain or loss** equal to the FMV received minus the adjusted stock basis (§331). The shareholder's basis in the property received is FMV. If the corporation converted from C status within the last 5 years, the built-in gains tax may also apply at the entity level (see [Tax Planning for S Corporations](../entity-tax-planning/tax-planning-for-s-corporations.md)).
 
 > **Example:** Polar Inc., an S corporation owned entirely by Alex, liquidates by distributing land (FMV \$300,000, basis \$120,000). Alex's stock basis is \$100,000. Polar's \$180,000 gain passes through and raises Alex's basis to \$280,000. Alex then receives land worth \$300,000 and recognizes a **\$20,000 capital gain**. In total Alex is taxed on \$200,000, which is exactly the land's value minus his original basis. There is one level of tax, not two.
 
@@ -129,7 +129,7 @@ The blueprint asks you to review a shareholder's basis schedules and the source 
 | Losses applied before distributions | Order is income, distributions, nondeductible expenses, then losses |
 | Tax-exempt income or nondeductible expenses omitted | Both adjust stock basis |
 | Later income added to stock basis while debt basis is still reduced | Net income restores debt basis first |
-| Loan repayment treated as tax-free when debt basis was reduced | Repayment in excess of reduced debt basis is gain |
+| Loan repayment treated as tax-free when debt basis was reduced | A repayment is gain in proportion to the unrestored reduction in debt basis |
 | Distribution in excess of stock basis not reported | The excess is capital gain |
 
 ---
@@ -142,7 +142,7 @@ The blueprint asks you to review a shareholder's basis schedules and the source 
 | Noncash contributions | §351 if 80% control; liabilities assumed reduce stock basis; gain if liabilities exceed basis |
 | Debt basis | Only from direct shareholder loans or actual payments on a guarantee |
 | Loss order | Stock basis, then debt basis, then suspended indefinitely |
-| Restoring debt basis | Net income restores debt basis first; repayment above reduced debt basis is gain |
+| Restoring debt basis | Net income restores debt basis first; repaying a loan with reduced debt basis produces gain in proportion to the reduction |
 | Distributions with no AE&P | Tax-free to the extent of stock basis; excess is capital gain |
 | Distributions with AE&P | AAA, then AE&P (dividend), then remaining basis, then capital gain |
 | Property distributions | Corporation recognizes gain (not loss), which passes through; shareholder takes FMV basis |

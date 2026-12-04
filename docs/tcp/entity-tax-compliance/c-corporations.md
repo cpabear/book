@@ -2,7 +2,7 @@
 
 A C corporation is a separate taxpayer. It pays its own tax at a flat 21% rate, and its shareholders pay a second tax when earnings come out as dividends. REG introduces this double taxation; TCP asks what happens in the harder cases: a loss year, a capital loss the corporation cannot use, a shareholder who contributes or receives property instead of cash, a group of corporations filing one return, and income that crosses a border. Most questions here are calculations, so most rules below come with a worked example. The chapter moves from loss carryovers to shareholder transactions, then to consolidated returns and international issues.
 
-The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) left the 21% rate and the NOL rules unchanged, but it rewrote parts of the international rules for tax years beginning after December 31, 2025. Those changes have been eligible for TCP testing since July 1, 2026.
+The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) left the 21% rate and the NOL rules unchanged, but it rewrote parts of the international rules for tax years beginning after December 31, 2025. Those changes have been eligible for TCP testing since July 1, 2026. Its changes to the computation of corporate taxable income (the 1% floor on charitable contributions, the restored EBITDA-based §163(j) interest limit, current deduction of domestic research costs under §174A, and permanent 100% bonus depreciation) are explained in REG's [C Corporation](../../reg/taxation-of-entities/c-corporation.md) chapter. They feed into the NOL and E&P computations below.
 
 ---
 
@@ -94,13 +94,36 @@ Current E&P is allocated pro rata to all distributions during the year. Accumula
 
 > **Example:** Bear Co. distributes \$150,000 to its sole shareholder, Dana. Bear Co. has \$90,000 of current and accumulated E&P, and Dana's stock basis is \$40,000. The first \$90,000 is a dividend. The next \$40,000 reduces Dana's basis to zero. The remaining **\$20,000** is capital gain.
 
-**Distributions of property.** When a corporation distributes property instead of cash, it is treated as if it sold the property at fair market value (FMV). It recognizes **gain** on appreciated property (§311(b)) but **no loss** on property that has declined in value. If the property is subject to a liability, its FMV is treated as no less than the liability. On the shareholder's side:
+**Computing current E&P.** Current E&P starts with the year's taxable income and adjusts it toward what the corporation could actually pay out. The usual adjustments are:
 
-- The **amount distributed** is the property's FMV minus any liability the shareholder assumes.
+| Adjustment | Common items |
+|---|---|
+| **Add** income that is excluded or deferred for tax | Tax-exempt interest, life insurance proceeds, deferred gain on an installment sale |
+| **Add back** deductions that are not current outlays | The DRD, and NOL, capital loss, and charitable contribution carryovers deducted this year |
+| **Add back** accelerated cost recovery | Tax depreciation, including bonus depreciation, in excess of straight-line (ADS) depreciation; §179 expense, which E&P spreads over 5 years |
+| **Subtract** outlays that are not deductible | Federal income tax, fines and penalties, the disallowed half of business meals, a net capital loss, and charitable contributions not deductible this year (above the 10% limit or below the 1% floor) |
+
+Because OBBBA made 100% bonus depreciation permanent for property acquired after January 19, 2025, the depreciation add-back can be large.
+
+> **Example:** Bear Co.'s 2026 taxable income is \$500,000, after a \$40,000 DRD and \$100,000 of bonus depreciation on equipment whose ADS depreciation would be \$10,000. Bear Co. also earned \$10,000 of tax-exempt interest, paid a \$5,000 fine, and owes \$105,000 of federal income tax (21% × \$500,000). Current E&P is \$500,000 + \$40,000 + \$90,000 + \$10,000 - \$5,000 - \$105,000 = **\$530,000**.
+
+**When an E&P balance is negative.** The layers above assume both E&P balances are positive. When one is a deficit:
+
+| Current E&P | Accumulated E&P | Dividend |
+|---|---|---|
+| Positive | Deficit | Up to current E&P; the accumulated deficit is ignored |
+| Deficit | Positive | Net the two as of the distribution date (the current deficit is prorated through the year unless the actual amount to that date is known); dividend up to any positive balance |
+| Deficit | Deficit | None |
+
+> **Example:** Polar Inc. starts the year with a \$100,000 accumulated deficit, has \$30,000 of current E&P, and distributes \$50,000 to its sole shareholder. The first \$30,000 is a dividend even though Polar's E&P since formation is still negative, and the other \$20,000 reduces stock basis. If Polar had instead started with \$40,000 of accumulated E&P and had a \$60,000 current deficit that arose evenly, a midyear distribution would be a dividend only to the extent of \$40,000 - \$30,000 = **\$10,000**.
+
+**Distributions of property.** When a corporation distributes property instead of cash, it is treated as if it sold the property at fair market value (FMV). It recognizes **gain** on appreciated property (§311(b)) but **no loss** on property that has declined in value. If the property is subject to a liability, its FMV is treated as no less than the liability. Three other results follow:
+
+- The shareholder's **amount distributed** is the property's FMV minus any liability the shareholder assumes.
 - The shareholder's **basis** in the property is its full **FMV**.
-- The corporation's E&P increases by the recognized gain and decreases by the amount distributed.
+- The corporation's E&P increases by the recognized gain and decreases by the property's FMV (its adjusted basis, if higher), net of any liability the shareholder assumes.
 
-> **Example:** Panda Industries distributes land (FMV \$80,000, adjusted basis \$30,000, subject to a \$10,000 mortgage that the shareholder assumes) to its shareholder, Alex. Panda recognizes a **\$50,000** gain. Alex receives a distribution of \$80,000 - \$10,000 = **\$70,000**, a dividend to the extent of Panda's E&P. Alex's basis in the land is **\$80,000**.
+> **Example:** Panda Industries distributes land (FMV \$80,000, adjusted basis \$30,000, subject to a \$10,000 mortgage that the shareholder assumes) to its shareholder, Alex. Panda recognizes a **\$50,000** gain, which increases its E&P, and its E&P then decreases by \$70,000 for the distribution. Alex receives a distribution of \$80,000 - \$10,000 = **\$70,000**, a dividend to the extent of Panda's E&P. Alex's basis in the land is **\$80,000**.
 
 ### Liquidating Distributions
 
@@ -246,7 +269,8 @@ The limitation is computed separately for each category (basket) of income, such
 | §382 | After a more-than-50-point ownership change, annual use of pre-change NOLs is limited to stock value × long-term tax-exempt rate |
 | Capital losses | Offset capital gains only; 3-year carryback and 5-year carryforward, always as short-term |
 | §351 contributions | No gain or loss with 80% control; gain to the extent of boot; liabilities over basis are gain (§357(c)) |
-| Nonliquidating distributions | Dividend to the extent of E&P, then return of basis, then capital gain; corporation recognizes gain (not loss) on property; shareholder takes FMV basis |
+| Nonliquidating distributions | Dividend to the extent of E&P, then return of basis, then capital gain; positive current E&P is a dividend source even with an accumulated deficit; corporation recognizes gain (not loss) on property; shareholder takes FMV basis |
+| Current E&P | Taxable income plus excluded income and the DRD, plus tax depreciation over ADS, minus federal income tax and other nondeductible outlays |
 | Liquidations | Corporation recognizes gain and loss (with related-party loss limits); shareholder has capital gain or loss; §332 makes an 80% subsidiary's liquidation tax-free |
 | Shareholder loans | Below-market loans impute interest (§7872); loans without real debt features may be treated as equity |
 | Consolidated returns | 80% vote and value; defer intercompany gains, eliminate intercompany dividends |

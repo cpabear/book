@@ -214,7 +214,7 @@ A nonliquidating distribution to shareholders is taxed in three tiers:
 2. **Return of capital**, tax-free, to the extent of the shareholder's stock basis
 3. **Capital gain** for any excess
 
-Dividends are not deductible by the corporation, which is the source of double taxation. A corporation that distributes appreciated property also recognizes gain as if it had sold the property. Property distributions, E&P computations, liquidations, and reorganizations are tested in TCP and covered in [Formation and Liquidation](../../tcp/entity-tax-planning/formation-and-liquidation.md).
+Dividends are not deductible by the corporation, which is the source of double taxation. A corporation that distributes appreciated property also recognizes gain as if it had sold the property. Property distributions, E&P computations, liquidations, and reorganizations are tested in TCP: distributions and E&P in [C Corporations](../../tcp/entity-tax-compliance/c-corporations.md#nonliquidating-distributions), and liquidations and reorganizations in [Formation and Liquidation](../../tcp/entity-tax-planning/formation-and-liquidation.md).
 
 ### Formation
 

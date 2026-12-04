@@ -1,6 +1,6 @@
 # Trusts
 
-A trust is an arrangement in which a **grantor** transfers property to a **trustee**, who holds and manages it for one or more **beneficiaries**. For income tax purposes, most trusts are partial pass-through entities: income the trust distributes is taxed to the beneficiaries, and income it keeps is taxed to the trust. The tool that splits the income between them is **distributable net income (DNI)**. TCP tests the vocabulary (simple, complex, grantor, and revocable trusts, and the roles of the parties) and the computations: trust accounting income, DNI, the income distribution deduction, and the trust's taxable income. This chapter covers the types of trusts first, then works through one set of numbers from accounting income to taxable income.
+A trust is an arrangement in which a **grantor** transfers property to a **trustee**, who holds and manages it for one or more **beneficiaries**. For income tax purposes, most trusts are partial pass-through entities: income the trust distributes is taxed to the beneficiaries, and income it keeps is taxed to the trust. The tool that splits the income between them is **distributable net income (DNI)**. TCP tests the vocabulary (simple, complex, grantor, and revocable trusts, and the roles of the parties) and the computations: trust accounting income, DNI, the income distribution deduction, and the trust's taxable income. This chapter covers the types of trusts first, then works through one set of numbers from accounting income to taxable income, and ends with the filing rules for Form 1041.
 
 The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) did not amend the trust income tax rules, and it made the current rate structure permanent.
 
@@ -68,7 +68,7 @@ flowchart TD
     C --> E["Trust Claims Income Distribution Deduction"]
 ```
 
-Keeping income in the trust is expensive. The trust brackets use the same 10%, 24%, 35%, and 37% rates as individuals, but they are compressed: for 2026 the 37% rate applies to taxable income over \$16,000 (the bracket amounts are indexed). Undistributed net investment income above that same point is also subject to the 3.8% net investment income tax. Distributing income to beneficiaries in lower brackets therefore saves tax. A complex trust can even elect to treat distributions made within the first **65 days** of the next year as made on the last day of the current year, which lets the trustee fine-tune the deduction after year-end.
+Keeping income in the trust is expensive. The trust brackets use four of the individual rates, 10%, 24%, 35%, and 37%, but they are compressed: for 2026 the 37% rate applies to taxable income over \$16,000 (\$16,500 for 2027; the bracket amounts are indexed). Undistributed net investment income above that same point is also subject to the 3.8% net investment income tax. Distributing income to beneficiaries in lower brackets therefore saves tax. A complex trust can even elect to treat distributions made within the first **65 days** of the next year as made on the last day of the current year, which lets the trustee fine-tune the deduction after year-end.
 
 ---
 
@@ -107,7 +107,7 @@ Keeping income in the trust is expensive. The trust brackets use the same 10%, 2
 
 Deductible expenses reduce DNI whether the trustee charges them to income or to corpus. Trustee fees and other costs that arise only because property is held in trust are deductible under §67(e), so the permanent repeal of miscellaneous itemized deductions does not reach them. The part of any expense that is allocable to tax-exempt income is not deductible.
 
-> **Example:** The Kodiak Family Trust, a complex trust, has the following items for the year. The trustee allocates \$1,000 of the fees to the tax-exempt interest, so that \$1,000 is not deductible.
+> **Example:** The Kodiak Family Trust, a complex trust, has the following items for the year. Fees that are not tied to one kind of income are allocated in part to tax-exempt income, usually in proportion to its share of the trust's income. Here \$1,000 of the fees is allocated to the tax-exempt interest (an exam question gives this amount or the ratio to compute it), so that \$1,000 is not deductible.
 >
 > | Item | Amount |
 > |---|---|
@@ -162,6 +162,10 @@ Distributions carry out each class of income in DNI in proportion to its share o
 >
 > Sam reports \$37,500 + \$15,750 = **\$53,250** and excludes the \$6,750. The trust's distribution deduction is the lesser of \$60,000 or \$80,000, minus the \$6,750 of tax-exempt interest, which is **\$53,250**, matching what Sam reports. The trust's taxable income is \$95,900 - \$53,250 = **\$42,650**: the \$25,000 capital gain plus the \$17,750 of interest and dividends it kept, less the \$100 exemption.
 
+**Several beneficiaries.** When a complex trust's distributions exceed DNI, DNI is carried out first to income that must be distributed currently (the **first tier**), and any DNI left is shared pro rata among all other distributions (the **second tier**), such as discretionary payments and distributions of corpus. A beneficiary never reports more than the DNI assigned to him or her; the rest of the distribution is a tax-free distribution of corpus.
+
+> **Example:** Suppose instead that the Kodiak Family Trust must pay Dana \$50,000 of income each year, and this year it also makes a \$60,000 discretionary distribution to Sam. Dana's first-tier \$50,000 carries out \$50,000 of the \$80,000 of DNI. Only \$30,000 of DNI is left for the second tier, so Sam's \$60,000 carries out \$30,000 of DNI, and the other \$30,000 reaches him tax-free.
+
 ### Other Deduction Rules
 
 | Deduction | Rule |
@@ -169,6 +173,19 @@ Distributions carry out each class of income in DNI in proportion to its share o
 | **Charitable contributions** | Deductible with no percentage limit if paid out of gross income under the terms of the trust instrument (simple trusts cannot make them) |
 | **Depreciation** | Divided between the trust and the beneficiaries in proportion to the accounting income allocated to each, unless the instrument requires a depreciation reserve |
 | **Expenses allocable to tax-exempt income** | Not deductible |
+
+---
+
+## Filing Form 1041
+
+A non-grantor trust reports its income, deductions, and income distribution deduction on **Form 1041**, and gives each beneficiary a Schedule K-1 showing the share of each class of income carried out.
+
+| Item | Rule |
+|---|---|
+| **Who must file** | Any trust with taxable income, gross income of \$600 or more, or a beneficiary who is a nonresident alien |
+| **Tax year** | A calendar year (an estate may choose a fiscal year) |
+| **Due date** | The 15th day of the 4th month after the year ends (April 15 for a calendar year), with an automatic 5½-month extension available |
+| **Estimated tax** | Generally required on the same basis as for individuals |
 
 ---
 
@@ -183,5 +200,6 @@ Distributions carry out each class of income in DNI in proportion to its share o
 | Accounting income | Set by the instrument, then state law; capital gains usually go to corpus |
 | DNI | Taxable income before the distribution deduction + exemption + net tax-exempt interest - corpus capital gains |
 | Distribution deduction | Lesser of amounts distributed (or required) or DNI, minus tax-exempt income carried out |
-| Character | Each distribution carries out a pro rata share of each class of income in DNI |
-| Rates | Same rates as individuals, but the 37% rate starts at a low, indexed amount; the 65-day election helps time distributions |
+| Character | Each distribution carries out a pro rata share of each class of income in DNI; required (first-tier) distributions absorb DNI before other (second-tier) distributions |
+| Form 1041 | Required with any taxable income or \$600 of gross income; calendar year; due April 15 |
+| Rates | Four of the individual rates (10%, 24%, 35%, 37%), but the 37% rate starts at a low, indexed amount; the 65-day election helps time distributions |
