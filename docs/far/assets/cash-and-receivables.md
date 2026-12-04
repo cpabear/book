@@ -69,7 +69,7 @@ Dr. Bank service charge expense 50
     Cr. Accounts payable[l] 90
 ```
 
-If the two adjusted balances do not agree, something is unreconciled. Investigate before booking a plug: the difference is usually an unrecorded book-side item or an error on one side, and only a book-side item calls for an adjustment to the general ledger.
+If the two adjusted balances do not agree, something is unreconciled. Investigate before booking a plug: the difference is usually an unrecorded book-side item or an error on one side, and only a book-side item calls for an adjustment to the general ledger. [Exercise 1 in Reconciliations and Rollforwards](../accounting-basics/reconciliations-and-rollforwards.md#exercise-1-bear-co-bank-reconciliation) works a reconciliation that does not balance, from the bank statement to the adjusting entry.
 
 ## Trade Receivables
 
@@ -157,7 +157,7 @@ A **rollforward** explains how a balance moved from the beginning of the period 
 
 If the cash collected were unknown, you could solve for it as the amount that makes the column foot to \$200,000.
 
-The same logic applies to the **accounts receivable subledger**, which lists each customer's balance. The subledger total should equal the general ledger control account. When it does not, look for postings recorded in one but not the other (for example, a credit memo entered in the subledger but not posted to the ledger), cutoff errors at period-end, and transposed amounts. Adjust the general ledger only for errors in the ledger itself.
+The same logic applies to the **accounts receivable subledger**, which lists each customer's balance. The subledger total should equal the general ledger control account. When it does not, trace each difference to its source, such as a credit memo entered in the subledger but not posted to the ledger. Adjust the general ledger only for errors in the ledger itself, and correct subledger errors in the subledger. [Exercise 2 in Reconciliations and Rollforwards](../accounting-basics/reconciliations-and-rollforwards.md#exercise-2-polar-co-trade-receivables) carries Polar Co. into the next year: it builds the rollforward from the sales journal, cash receipts, credit memos, write-offs, and recoveries, reconciles the subledger to the ledger, and recomputes the allowance on the corrected aging.
 
 ## Notes Receivable
 

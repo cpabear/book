@@ -114,9 +114,9 @@ The FAR chapters build from foundations to specialized topics. The sidebar group
 | **Equity** | Stockholders' equity, partnerships |
 | **Special Topics and Transactions** | Revenue recognition, leases, income taxes, accounting changes and error corrections, business combinations, consolidated financial statements, foreign currency, subsequent events, fair value measurement |
 | **Specialized Reporting** | Not-for-profit accounting, governmental accounting, modified cash basis, public company reporting, financial ratio analysis |
-| **Accounting Basics** | Types of accounts, adjusting journal entries |
+| **Accounting Basics** | Types of accounts, adjusting journal entries, reconciliations and rollforwards |
 
-If your debits and credits are rusty, read the two Accounting Basics chapters first.
+If your debits and credits are rusty, read the first two Accounting Basics chapters first. The third, [Reconciliations and Rollforwards](./accounting-basics/reconciliations-and-rollforwards.md), works bank, receivables, inventory, PP&E, and payables reconciliations from source data to the adjusting entries, the Analysis-level work of Area II; it draws on the asset and liability chapters, so read it after them.
 
 ### Conventions
 

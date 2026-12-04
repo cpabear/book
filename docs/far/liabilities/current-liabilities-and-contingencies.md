@@ -114,6 +114,8 @@ Had the subledger been wrong instead, Grizzly would correct the subledger and le
 
 Agreement between the two records does not prove that payables are complete, because an invoice that has not arrived is in neither one. At year-end, look for **unrecorded liabilities**: goods received before year-end (shown on receiving reports) with no recorded invoice, and services received but not yet billed. Both are accrued. Accrued liability accounts are checked the same way, against supporting schedules such as a list of unused vacation by employee.
 
+[Exercise 5 in Reconciliations and Rollforwards](../accounting-basics/reconciliations-and-rollforwards.md#exercise-5-grizzly-inc-payables-and-accrued-liabilities) works a vendor statement reconciliation and a subledger-to-ledger reconciliation for Grizzly Inc., including an unrecorded liability found in the search and a goods-received-not-invoiced accrual.
+
 ---
 
 ### Notes Payable and Accrued Interest

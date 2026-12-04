@@ -93,6 +93,7 @@ const sidebars: SidebarsConfig = {
       items: [
         "far/accounting-basics/types-of-accounts",
         "far/accounting-basics/adjusting-journal-entries",
+        "far/accounting-basics/reconciliations-and-rollforwards",
       ],
     },
   ],
