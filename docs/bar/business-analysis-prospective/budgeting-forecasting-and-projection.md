@@ -24,7 +24,7 @@ The old rule "garbage in, garbage out" applies. A budget built on duplicate tran
 
 ## Budgeting Overview
 
-A budget does four jobs at once. It forces **planning**, because management must put numbers on its goals. It aids **coordination**, because the sales plan drives the production plan, which drives purchasing and hiring. It supports **control**, because actual results can be measured against it. And it allows **performance evaluation**, through the variance analysis covered in [Managerial and Cost Accounting](../business-analysis-historical/managerial-and-cost-accounting.md).
+A budget does four jobs at once. It forces **planning**, because management must put numbers on its goals. It aids **coordination**, because the sales plan drives the production plan, which drives purchasing and hiring. It supports **control**, because actual results can be measured against it. And it allows **performance evaluation**, through the variance analysis covered in [Variance Analysis](../business-analysis-historical/variance-analysis.md).
 
 Budgets fall into three broad types:
 

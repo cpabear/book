@@ -280,6 +280,8 @@ const sidebars: SidebarsConfig = {
         "bar/business-analysis-historical/financial-statement-analysis",
         "bar/business-analysis-historical/non-financial-and-non-gaap-measures",
         "bar/business-analysis-historical/managerial-and-cost-accounting",
+        "bar/business-analysis-historical/costing-methods",
+        "bar/business-analysis-historical/variance-analysis",
       ],
     },
     {
