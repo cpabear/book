@@ -1,6 +1,6 @@
 # C Corporations
 
-A C corporation is a separate taxpayer. It pays its own tax at a flat 21% rate, and its shareholders pay a second tax when earnings come out as dividends. REG introduces this double taxation; TCP asks what happens in the harder cases: a loss year, a capital loss the corporation cannot use, a shareholder who contributes or receives property instead of cash, a group of corporations filing one return, and income that crosses a border. Most questions here are calculations, so most rules below come with a worked example. The chapter moves from loss carryovers to shareholder transactions, then to consolidated returns and international issues.
+A C corporation is a separate taxpayer. It pays its own tax at a flat 21% rate, and its shareholders pay a second tax when earnings come out as dividends. REG introduces this double taxation; TCP asks what happens in the harder cases: a loss year, a capital loss the corporation cannot use, a shareholder who contributes or receives property instead of cash, a group of corporations filing one return, and income that crosses a border. Most questions here are calculations, so most rules below come with a worked example. The chapter moves from loss carryovers to shareholder transactions, then to a short introduction to consolidated returns (covered in full in [Consolidated Returns](./consolidated-returns.md)) and to international issues.
 
 The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) left the 21% rate and the NOL rules unchanged, but it rewrote parts of the international rules for tax years beginning after December 31, 2025. Those changes have been eligible for TCP testing since July 1, 2026. Its changes to the computation of corporate taxable income (the 1% floor on charitable contributions, the restored EBITDA-based §163(j) interest limit, current deduction of domestic research costs under §174A, and permanent 100% bonus depreciation) are explained in REG's [C Corporation](../../reg/taxation-of-entities/c-corporation.md) chapter. They feed into the NOL and E&P computations below.
 
@@ -155,35 +155,7 @@ A loan between a corporation and its shareholder is respected only if it looks l
 
 ## Consolidated Tax Returns
 
-### Who Can File
-
-An **affiliated group** may elect to file one consolidated Form 1120 in place of separate returns. The main advantage is that one member's losses offset another member's income.
-
-| Requirement | Detail |
-|---|---|
-| **Common parent** | Must directly own at least 80% of the voting power **and** 80% of the value of at least one includible corporation |
-| **Other members** | Each must be at least 80% owned (vote and value) by the parent or other members |
-| **Not includible** | Tax-exempt organizations, foreign corporations, S corporations, REITs, RICs, and certain insurance companies |
-| **Election** | Every member must consent in the first consolidated year; the group must then keep filing consolidated returns unless the IRS permits otherwise |
-
-### Computing Consolidated Taxable Income
-
-Start with each member's separate taxable income, then make two kinds of adjustments. First, **intercompany transactions** are adjusted so the group is taxed as if it were one corporation. Second, certain items are computed **for the group as a whole**: capital gains and losses, §1231 gains and losses, charitable contributions, and NOLs.
-
-| Intercompany item | Treatment |
-|---|---|
-| **Sale of inventory** | Profit is **deferred** until the buyer resells to an outsider |
-| **Sale of depreciable property** | Gain is deferred and taken into income as the buyer depreciates the property (or sells it outside the group) |
-| **Dividends** | **Eliminated** |
-| **Interest** | Income to the lender and expense to the borrower offset each other |
-
-> **Example:** Bear Co. owns 100% of Cub Supply, and they file a consolidated return. Bear Co.'s separate taxable income is \$400,000, which includes \$50,000 of profit on inventory it sold to Cub Supply for \$200,000 (cost \$150,000). By year-end, Cub Supply has resold 60% of that inventory to outside customers. Cub Supply's separate return shows an \$80,000 loss. Bear Co. defers the profit on the 40% still in the group, \$20,000. Consolidated taxable income is \$400,000 - \$80,000 - \$20,000 = **\$300,000**.
-
-:::tip[Exam Tip]
-
-Intercompany profit is deferred, not eliminated forever. When the buying member sells to an outsider, or depreciates the asset, the deferred amount comes back into consolidated income.
-
-:::
+An **affiliated group** (a common parent corporation and the subsidiaries in which it and the other members own at least 80% of the vote and value) may elect to file one consolidated Form 1120 in place of separate returns. One member's losses then offset another member's income, and gains on sales between members are deferred until the group deals with an outsider. Who may file, the election, the computation of consolidated taxable income, the elimination of intercompany transactions, and consolidated NOLs are covered, with a full worked case, in [Consolidated Returns](./consolidated-returns.md).
 
 ---
 
@@ -273,7 +245,7 @@ The limitation is computed separately for each category (basket) of income, such
 | Current E&P | Taxable income plus excluded income and the DRD, plus tax depreciation over ADS, minus federal income tax and other nondeductible outlays |
 | Liquidations | Corporation recognizes gain and loss (with related-party loss limits); shareholder has capital gain or loss; §332 makes an 80% subsidiary's liquidation tax-free |
 | Shareholder loans | Below-market loans impute interest (§7872); loans without real debt features may be treated as equity |
-| Consolidated returns | 80% vote and value; defer intercompany gains, eliminate intercompany dividends |
+| Consolidated returns | 80% vote and value; defer intercompany gains, exclude intercompany dividends (see [Consolidated Returns](./consolidated-returns.md)) |
 | Sourcing | Services where performed; interest by payer's residence; dividends by payer's country; produced inventory where produced |
 | Foreign corporations | ECI taxed at 21% plus branch profits tax; FDAP withheld at 30% unless a treaty reduces it |
 | CFCs | U.S. shareholders include Subpart F income and NCTI (formerly GILTI) currently; 40% §250 deduction and 90% deemed-paid credit for NCTI |

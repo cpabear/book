@@ -440,6 +440,7 @@ const sidebars: SidebarsConfig = {
       label: "Entity Tax Compliance",
       items: [
         "tcp/entity-tax-compliance/c-corporations",
+        "tcp/entity-tax-compliance/consolidated-returns",
         "tcp/entity-tax-compliance/s-corporations",
         "tcp/entity-tax-compliance/partnerships",
         "tcp/entity-tax-compliance/reviewing-basis-schedules",
