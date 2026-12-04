@@ -239,6 +239,7 @@ const sidebars: SidebarsConfig = {
         "reg/property-transactions/determination-of-basis",
         "reg/property-transactions/gains-and-losses",
         "reg/property-transactions/cost-recovery-depreciation-and-amortization",
+        "reg/property-transactions/reviewing-a-depreciation-schedule",
       ],
     },
     {

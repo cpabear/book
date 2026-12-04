@@ -4,7 +4,7 @@
 
 A business that buys an asset lasting more than a year generally cannot deduct the cost right away. It recovers the cost over time through **depreciation** (for tangible property) or **amortization** (for intangibles). For most tangible property, the rules come from the **Modified Accelerated Cost Recovery System (MACRS)**. Two provisions let a business deduct much more in the first year: **bonus depreciation** and the **Section 179** election. Both were expanded by the One Big Beautiful Bill Act (OBBBA) in 2025, so they matter more on the exam than ever.
 
-This chapter covers MACRS recovery periods, methods, and conventions; then bonus depreciation and Section 179 and how they fit together; then listed property, amortization of intangibles, and research expenditures. It ends with how to review a depreciation schedule, which the blueprint tests directly.
+This chapter covers MACRS recovery periods, methods, and conventions; then bonus depreciation and Section 179 and how they fit together; then listed property, amortization of intangibles, and research expenditures. The blueprint also tests reviewing a depreciation schedule against its source data, which has its own chapter, [Review Exercise: Depreciation Schedule](./reviewing-a-depreciation-schedule.md).
 
 ---
 
@@ -179,20 +179,7 @@ Starting with tax years beginning after 2024, **domestic** research and experime
 
 ## Reviewing a Depreciation Schedule
 
-The blueprint asks candidates to review a depreciation and amortization schedule against its source data and to resolve discrepancies flagged by diagnostic software. A careful review checks:
-
-- **Additions:** each new asset's cost, placed-in-service date, and class match the invoices, and land is not being depreciated.
-- **Conventions:** the mid-quarter test was performed, and real property uses the mid-month convention.
-- **Elections:** bonus depreciation was applied (or elected out of) consistently by class, the acquisition date supports the bonus rate used, and Section 179 stays within both the dollar limit and the business income limit.
-- **Listed property:** business-use percentages are documented, and vehicles stay within the annual caps.
-- **Disposals:** sold or retired assets are removed, with depreciation in the year of disposal computed under the right convention.
-- **Intangibles:** each Section 197 intangible is amortized over 180 months from the month acquired.
-
-:::tip[Exam Tip]
-
-Diagnostic flags in a simulation often point to one of a few errors: depreciating land, using the half-year convention when the mid-quarter test was met, claiming bonus depreciation on a building, or taking Section 179 above the business income limit. Check those first.
-
-:::
+The blueprint asks candidates to review a depreciation and amortization schedule against its source data and to resolve the discrepancies that tax software flags. A reviewer ties each addition to its invoice and placed-in-service date, checks every class, convention, and election against the rules in this chapter, and agrees the schedule to Form 4562 and the return. [Review Exercise: Depreciation Schedule](./reviewing-a-depreciation-schedule.md) walks through that review and a full exercise with planted errors, software messages, and a worked solution.
 
 ---
 

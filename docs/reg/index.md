@@ -90,7 +90,7 @@ The **Uniform Commercial Code (UCC) Article 2** governs the sale of goods and re
 
 ### Federal Taxation of Property Transactions
 
-These chapters cover **basis** (purchased, gifted, inherited, and converted property, stock acquired in a wash sale, and intangibles such as start-up costs), the **character** of gains and losses, including digital assets, and **cost recovery** under MACRS, Section 179, bonus depreciation, and Section 197 amortization. Dispositions of business property (Sections 1231, 1245, and 1250), like-kind exchanges, and installment sales are tested in TCP rather than REG.
+These chapters cover **basis** (purchased, gifted, inherited, and converted property, stock acquired in a wash sale, and intangibles such as start-up costs), the **character** of gains and losses, including digital assets, and **cost recovery** under MACRS, Section 179, bonus depreciation, and Section 197 amortization. [Review Exercise: Depreciation Schedule](./property-transactions/reviewing-a-depreciation-schedule.md) applies the cost recovery rules to a draft 2026 schedule, working through the software's messages on conventions, bonus depreciation, Section 179, listed property, and amortization. Dispositions of business property (Sections 1231, 1245, and 1250), like-kind exchanges, and installment sales are tested in TCP rather than REG.
 
 :::caution[Common Trap]
 
