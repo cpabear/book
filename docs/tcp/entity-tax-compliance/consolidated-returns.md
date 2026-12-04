@@ -1,0 +1,381 @@
+# Consolidated Returns
+
+A parent corporation and its subsidiaries are separate taxpayers, and each could file its own Form 1120. If the parent owns at least 80% of each subsidiary, the group can choose instead to file one **consolidated return** and pay tax on the income of the group as a whole. One member's loss then offsets another member's income in the same year, and a profit earned by selling to another member is not taxed until the group deals with an outsider. In exchange, the group accepts a long set of regulations, a binding election, and joint responsibility for the tax.
+
+The TCP blueprint tests consolidated returns in two tasks. At the **Remembering and Understanding** level: "Recall the requirements for filing a consolidated federal Form 1120" (the U.S. Corporation Income Tax Return). At the **Application** level: "Calculate taxable income for a consolidated federal Form 1120 ... including elimination of intercompany transactions." Expect a multiple-choice question about which corporations can join a group, and a simulation that hands you each member's results and a list of intercompany transactions and asks for consolidated taxable income.
+
+This chapter covers who may file and what the election commits the group to, then the order of the computation and the intercompany transaction rules. A worked case follows a parent and two subsidiaries through 2026 and 2027. The chapter closes with consolidated NOLs, basis in subsidiary stock, and practice questions. The single-corporation rules the computation builds on (the DRD, the charitable limits, capital losses, and NOLs) are in REG's [C Corporation](../../reg/taxation-of-entities/c-corporation.md) chapter and TCP's [C Corporations](./c-corporations.md) chapter.
+
+---
+
+## Who May File
+
+### The Affiliated Group
+
+Only an **affiliated group** may file a consolidated return. Under §1504(a), an affiliated group is one or more chains of **includible corporations** connected through stock ownership with a **common parent** that is itself an includible corporation, where:
+
+1. The common parent **directly** owns stock with at least **80% of the total voting power and at least 80% of the total value** of at least one other includible corporation.
+2. Every other member is owned at the same 80% vote **and** value level by one or more of the other members, directly.
+
+Both tests must be met. Owning 80% of the votes but only 75% of the value is not enough. Plain nonvoting preferred stock (limited and preferred as to dividends, not convertible, and with no real share in growth) is left out of the count, so issuing it to outsiders does not break affiliation.
+
+Ownership can be combined. If Bear Co. owns 60% of Den Builders Inc. and Cub Supply, a Bear Co. subsidiary, owns another 25%, the members together own 85% and Den Builders is a member. What cannot be combined is ownership by **individuals**. Two corporations owned by the same person are a brother-sister controlled group, but there is no parent corporation, so they cannot file a consolidated return.
+
+An **includible corporation** is any corporation except those listed in §1504(b): tax-exempt organizations, life insurance companies (unless the group elects to include them), **foreign corporations**, RICs and REITs, DISCs, and **S corporations**. A wholly owned foreign subsidiary therefore stays outside the group, although its earnings may still reach the parent through the CFC rules in [C Corporations](./c-corporations.md#controlled-foreign-corporations).
+
+### The Election and What It Commits the Group To
+
+Filing a consolidated return is an election that the group makes by filing one. The rules are in the regulations under §1502:
+
+| Requirement | Rule |
+|---|---|
+| **Consent** | Every corporation that was a member during any part of the first consolidated year must consent. Each subsidiary consents by signing **Form 1122**, Authorization and Consent of Subsidiary Corporation To Be Included in a Consolidated Income Tax Return. Form 1122 is attached only for the first year and for each subsidiary that joins later |
+| **Return** | The common parent files one Form 1120 for the group, checks the consolidated return box, and attaches **Form 851**, Affiliations Schedule, every year. Form 851 lists each member, its ownership, and its share of the estimated tax payments |
+| **Deadline** | The first consolidated return must be filed by the parent's due date, including extensions. It cannot be withdrawn after that date |
+| **Tax year** | Every member uses the **common parent's tax year**. A subsidiary with a different year changes to the parent's year when it joins |
+| **Continuing** | Once the group files a consolidated return, it must keep filing them. It can stop only with IRS permission, which is granted for good cause, such as a change in the law with a substantial adverse effect on the group |
+| **Agent** | The common parent is the **sole agent** for every member in all matters relating to the group's tax for the year: it files, signs, requests extensions, receives notices, and claims refunds |
+| **Liability** | Each corporation that was a member during any part of the year is **severally liable** for the group's entire tax for that year. An agreement among the members cannot reduce that liability |
+| **Estimated tax** | After two consecutive consolidated years, the group pays estimated tax as a single corporation |
+
+The Form 1120 shows group totals, net of eliminations, with supporting schedules for each member.
+
+:::tip[Exam Tip]
+
+Remember the two forms by when they are used. **Form 851** goes with every consolidated return. **Form 1122** is a subsidiary's one-time consent, attached in the group's first consolidated year or the year that subsidiary joins.
+
+:::
+
+### Members Joining and Leaving
+
+A corporation becomes or stops being a member **at the end of the day** its ownership changes, and its tax year ends at that point. Its income for the part of the year before it joins goes on its own separate return (or another group's consolidated return), and its income from the next day on goes on the group's return. The same split happens in reverse when a member leaves. Unless the parties elect to allocate the year's items ratably by day, each part of the year uses the member's actual results.
+
+Leaving has three further consequences:
+
+- **Deferred intercompany items come due.** Any gain or loss deferred on transactions between the departing member and the rest of the group is taken into account immediately before the member leaves, on the group's return (the acceleration rule, below).
+- **The member takes its share of the losses.** Consolidated NOLs and capital losses that are attributable to the departing member and not used by the group in the year of departure go with it to its separate returns.
+- **It cannot come back quickly.** A corporation that leaves generally cannot rejoin the same group's consolidated return until the 61st month after its first tax year outside the group, unless the IRS waives the rule (§1504(a)(3)).
+
+A corporation that joins brings its own NOLs with it, but the group's use of those losses is limited (see [Losses Brought Into the Group](#losses-brought-into-the-group-srly-and-382) below).
+
+### Advantages and Disadvantages
+
+Most groups that qualify do elect, because the main benefits are large and current:
+
+- **Losses offset income now.** One member's operating loss reduces another member's income in the same year, instead of waiting until the loss member is profitable. One member's capital loss offsets the others' capital gains.
+- **Intercompany gains are deferred** until the group sells outside, depreciates the asset, or the member leaves.
+- **Intercompany dividends are simply excluded.** (Filing separately, most would get a 100% DRD anyway.)
+- **Limits are measured on group income.** The charitable floor and cap, the DRD limit, the §163(j) interest limit, and the 80% NOL limit are computed once, on consolidated amounts, which helps a member with little income of its own.
+- **Stock basis tracks the subsidiary's income**, so selling a subsidiary does not tax the same income twice.
+
+The costs are real:
+
+- **The election is binding** and can be dropped only with IRS permission.
+- **Intercompany losses are deferred too**, on the same terms as gains.
+- **Every member must use the parent's tax year**, and the group must track intercompany items and stock basis for years.
+- **Every member is liable for the whole group's tax**, which matters to a buyer of a subsidiary.
+- **Acquired losses are restricted** by the SRLY rules and §382, and a member that leaves takes its share of the group's losses with it.
+
+---
+
+## Computing Consolidated Taxable Income
+
+### The Order of the Computation
+
+The regulations build **consolidated taxable income (CTI)** in layers. Think of it as adding up the members, cleaning out what happened inside the group, and then computing the items that have group-wide limits once, on the totals.
+
+1. **Compute each member's separate taxable income** under the normal corporate rules, but leave out the items in step 3: capital gains and losses, §1231 gains and losses, charitable contributions, the DRD, and NOL deductions.
+2. **Adjust for intercompany transactions.** Defer gains and losses on property still inside the group, take into account items deferred in earlier years whose time has come, and exclude intercompany dividends. Intercompany interest, rent, and service fees need no adjustment because the income and deduction offset.
+3. **Compute the consolidated items on group totals**: the consolidated net §1231 gain or loss, consolidated capital gain net income, the charitable deduction, the DRD for dividends from corporations outside the group, and the NOL deduction.
+4. **Apply the 21% rate** to CTI, and claim credits against the group's tax.
+
+If you studied consolidated financial statements for FAR, steps 1 and 2 will look familiar: the intercompany profit in ending inventory and on land is eliminated in much the same way (see [Consolidated Financial Statements](../../far/special-topics-and-transactions/consolidated-financial-statements.md#intercompany-land-and-depreciable-assets)). The tax rules differ in three ways. The threshold is 80% of vote and value rather than control. There is no noncontrolling interest: a subsidiary that is 85% owned is included in full. And the tax rules defer an intercompany gain by changing when the selling member reports it, not by restating the buyer's basis.
+
+### Items Computed for the Group as a Whole
+
+| Item | How the group computes it |
+|---|---|
+| **§1231 gains and losses** | All members' §1231 items are netted. A net gain is treated as long-term capital gain (subject to the 5-year lookback on the group's prior net §1231 losses); a net loss is ordinary |
+| **Capital gains and losses** | All members' capital gains and losses, plus any net §1231 gain, are netted. A consolidated net capital loss cannot offset ordinary income; it carries back 3 years and forward 5 as short-term |
+| **Charitable contributions** | All members' contributions are added together and deducted above a **1% floor** and up to a **10% cap** of adjusted CTI |
+| **DRD** | Dividends from corporations outside the group get the usual 50% or 65% DRD, with the taxable income limit measured on CTI |
+| **NOL deduction** | Consolidated NOL carryforwards are deducted up to **80%** of CTI computed before the NOL deduction |
+
+**Adjusted CTI**, the base for the charitable floor and cap, is CTI computed before the charitable deduction, the DRD, and any NOL or capital loss carryback. The 1% floor comes from the One Big Beautiful Bill Act (OBBBA, P.L. 119-21) and applies to tax years beginning after December 31, 2025. The regulation for groups applies the percentage limits in §170(b)(2)(A), which now contain both the floor and the cap, to adjusted CTI, so a group meets its floor once, on its combined income. The single-corporation versions of these rules, with examples, are in REG's [C Corporation](../../reg/taxation-of-entities/c-corporation.md#charitable-contributions) chapter, including [the order in which the charitable deduction and the DRD are computed](../../reg/taxation-of-entities/c-corporation.md#putting-it-together).
+
+Two other OBBBA changes reach a consolidated computation. The **§163(j)** limit on business interest is computed once for the group, on consolidated adjusted taxable income, which for tax years beginning after 2024 again adds back depreciation and amortization; interest on loans between members is ignored for this purpose. And while OBBBA made **100% bonus depreciation** permanent for property acquired after January 19, 2025, a member that buys used property from another member cannot claim it, because property acquired from a member of the same controlled group does not qualify.
+
+---
+
+## Intercompany Transactions
+
+### The Matching Rule
+
+An **intercompany transaction** is any transaction between two members of the group. The regulations call the member that sells or performs **S** and the member that buys or pays **B**. S's income, gain, deduction, or loss from the transaction is its **intercompany item**; B's later income, deduction, gain, or loss from what it bought is its **corresponding item**.
+
+The guiding idea is that S and B are treated as **divisions of a single corporation**. A transfer between two divisions of one company changes nothing for tax, and the group's income over time should come out the same. The **matching rule** achieves that by changing the timing of S's item:
+
+> Each year, S takes into account enough of its intercompany item to make up the difference between B's corresponding item and the **recomputed corresponding item**, the amount B would have reported if S and B were divisions of one corporation (so that B had S's basis).
+
+S's gain is not erased. It waits until B does something with the asset that would have produced income for a single corporation: resells it outside the group, depreciates it, or uses it up. Holding periods of S and B are added together, and the character of the items is also set on a single-corporation basis. If S is a dealer in the property, for example, B's later gain may be ordinary even though B held the property as an investment.
+
+### Inventory
+
+When one member sells inventory to another, S's profit is deferred until B sells the goods to an outsider. B's cost of goods sold reflects the price it paid S, so the group is taxed on the right total once both members' items are counted.
+
+> **Example:** In 2026, Panda Industries sells goods that cost \$150,000 to its subsidiary Panda Retail for \$200,000, a \$50,000 intercompany profit. By year-end, Panda Retail has resold 60% of the goods to customers. Panda Industries takes **\$30,000** (60% × \$50,000) of its profit into account in 2026 and defers the **\$20,000** on goods still in Panda Retail's inventory. When Panda Retail sells the rest in 2027, Panda Industries takes the remaining \$20,000 into account.
+
+### Land and Other Property Held by the Group
+
+For land and other property that is not depreciated, S's entire gain is deferred until B sells the property outside the group. When it does, S takes its gain into account and B reports its own gain or loss, and the two together equal what a single corporation would have reported.
+
+> **Example:** In 2026, Panda Retail sells investment land with a basis of \$70,000 to Panda Industries for \$100,000. Panda Retail's \$30,000 gain is deferred, and nothing is reported in 2026. In 2027, Panda Industries sells the land to an outsider for \$110,000:
+>
+> | | Panda Retail (S) | Panda Industries (B) | Group |
+> |---|---:|---:|---:|
+> | 2026 | \$0 | \$0 | \$0 |
+> | 2027 | \$30,000 | \$10,000 | \$40,000 |
+>
+> The group's \$40,000 gain equals \$110,000 - \$70,000, the gain a single corporation would have had. If Panda Industries had sold the land for only \$90,000, it would report a \$10,000 loss, and Panda Retail would still take its full \$30,000 gain into account in 2027, for a group gain of \$20,000 (\$90,000 - \$70,000).
+
+An intercompany **loss** works the same way: it is deferred until B sells outside the group, then taken into account. It is not disallowed, as a loss on a sale to a related party outside a consolidated group can be (see [Related Party Transactions](../property-transactions/related-party-transactions.md#loss-disallowance-irc-267a1)).
+
+### Depreciable Property
+
+When B buys depreciable property from S, B depreciates its higher cost. S's gain is taken into account each year in an amount equal to B's extra depreciation, so the two offset and the group's net deduction is the depreciation a single corporation would have had. The gain taken in this way is ordinary income, because it offsets ordinary depreciation.
+
+> **Example:** Panda Industries bought equipment for \$100,000 on January 1, 2024, and depreciates it straight-line over 10 years. (To keep the numbers round, the example ignores bonus depreciation and conventions, as the regulation's own example does.) On January 1, 2026, with an adjusted basis of \$80,000, it sells the equipment to Panda Retail for \$130,000, a **\$50,000** intercompany gain.
+>
+> Panda Retail continues Panda Industries' depreciation on the first \$80,000 of its basis, \$10,000 a year, and depreciates the \$50,000 of extra basis as new 10-year property, \$5,000 a year, for a total of \$15,000. Each year, Panda Industries takes **\$5,000** of its gain into account as ordinary income. The group's net deduction stays at \$10,000, as if the sale had not happened.
+>
+> If Panda Retail sells the equipment to an outsider on January 1, 2028 for \$110,000, its basis is \$100,000 (\$130,000 - 2 × \$15,000), so it reports a \$10,000 gain, and Panda Industries takes the remaining **\$40,000** (\$50,000 - 2 × \$5,000) into account. The group's total gain is \$50,000, which equals \$110,000 minus the \$60,000 basis a single corporation would have had after four years of \$10,000 depreciation.
+
+### Services, Rent, and Interest
+
+When one member performs services for another, rents it property, or lends it money, S's income and B's deduction usually fall in the same year and cancel out in CTI. Nothing needs to be adjusted, but both sides must stay in: removing only the income, or only the deduction, is a common error. If B capitalizes the cost instead of deducting it (for example, fees for work on a building B is constructing), S's income is deferred and taken into account as B depreciates the building.
+
+### Intercompany Dividends
+
+A dividend from one member to another is **excluded** from the receiving member's gross income. No DRD is claimed on it, and it does not count in the DRD limit. Instead, the parent reduces its basis in the paying subsidiary's stock (see [Basis in Subsidiary Stock](#basis-in-subsidiary-stock)). Dividends from corporations **outside** the group, even ones the parent owns 79% of, are included in income and get the regular DRD.
+
+### The Acceleration Rule
+
+Sometimes the matching rule can no longer work, because S or B is leaving the group, or because the property leaves in a way that will never produce a matching item for B. In that case, the **acceleration rule** takes S's remaining deferred item into account immediately before the event. If Panda Industries sold all of Panda Retail's stock in the depreciation example above at the end of 2027, Panda Industries would take its remaining \$40,000 of deferred gain into account on the group's 2027 return.
+
+---
+
+## Worked Case: The Bear Co. Group
+
+### The Facts
+
+Bear Co., a manufacturer, has owned all of the stock of **Cub Supply Inc.**, a distributor, and **Kodiak Realty Inc.**, which owns and leases commercial buildings, since 2018. The three calendar-year corporations have filed consolidated returns every year since. Bear Co. also owns 25% of **Polar Inc.**, an unrelated domestic corporation.
+
+```mermaid
+flowchart TD
+  B["Bear Co.<br/>common parent"] -->|"100%"| C["Cub Supply Inc."]
+  B -->|"100%"| K["Kodiak Realty Inc."]
+  B -->|"25%"| P["Polar Inc.<br/>not a member"]
+```
+
+Each member's 2026 results, computed as if it filed alone, are:
+
+| Item | Bear Co. | Cub Supply | Kodiak Realty |
+|---|---:|---:|---:|
+| Ordinary income (loss) | \$600,000 | \$150,000 | (\$150,000) |
+| Dividend from Cub Supply | \$60,000 | | |
+| Dividend from Polar Inc. | \$40,000 | | |
+| Capital gain (loss) | (\$20,000) | \$100,000 | |
+| §1231 gain (loss) | | (\$20,000) | \$50,000 |
+| Charitable contributions | \$30,000 | \$25,000 | \$0 |
+
+The intercompany transactions behind these figures are:
+
+- **Inventory.** Bear Co. sold goods that cost \$200,000 to Cub Supply for \$300,000. Bear Co.'s ordinary income includes the \$100,000 profit. Cub Supply resold 70% of the goods to customers in 2026, so its cost of goods sold includes \$210,000 for them, and 30% are in its ending inventory.
+- **Land.** On June 1, 2026, Cub Supply sold investment land it had held since 2019 (basis \$150,000) to Kodiak Realty for \$250,000. Kodiak Realty also holds the land as an investment. Cub Supply's \$100,000 capital gain is that sale.
+- **Interest and fees.** Bear Co. received \$30,000 of interest on a loan to Cub Supply and \$24,000 of management fees from Kodiak Realty. Both are in Bear Co.'s ordinary income and deducted by the payers.
+- **Dividend.** Cub Supply paid Bear Co. a \$60,000 cash dividend.
+
+The other items involve outsiders. Bear Co. sold stock of an unrelated company at a \$20,000 long-term capital loss. Cub Supply sold old delivery equipment at a \$20,000 loss, and Kodiak Realty sold a storage lot it used in its business at a \$50,000 gain; both are §1231 items, and the group has no net §1231 losses in the prior five years. All contributions were paid in cash to public charities.
+
+### 2026: The Consolidation Worksheet
+
+| Step | Amount |
+|---|---:|
+| Members' ordinary income: \$600,000 + \$150,000 - \$150,000 | \$600,000 |
+| Defer Bear Co.'s profit on goods in Cub's inventory: 30% × \$100,000 | (\$30,000) |
+| Intercompany interest and fees: income and deductions offset | \$0 |
+| **Ordinary income after intercompany adjustments** | **\$570,000** |
+| Consolidated net §1231 gain: \$50,000 - \$20,000, treated as long-term capital gain | \$30,000 |
+| Bear Co.'s capital loss | (\$20,000) |
+| Cub Supply's \$100,000 gain on the land sold to Kodiak: deferred | \$0 |
+| **Consolidated capital gain net income** | **\$10,000** |
+| Dividend from Polar Inc. (the \$60,000 from Cub Supply is excluded) | \$40,000 |
+| **Adjusted CTI** | **\$620,000** |
+| Charitable deduction: \$55,000 - \$6,200 floor (1% × \$620,000) | (\$48,800) |
+| CTI before the DRD | \$571,200 |
+| DRD: 65% × \$40,000 | (\$26,000) |
+| **Consolidated taxable income** | **\$545,200** |
+| **Tax at 21%** | **\$114,492** |
+
+Walking through the steps:
+
+- **Intercompany items.** Only the inventory profit on goods still inside the group and the land gain are deferred. The \$70,000 of inventory profit on goods Cub Supply resold stays in income, because the group sold those goods to outsiders. The interest and fees need no entry, and the intercompany dividend is simply left out.
+- **§1231 and capital items.** Netting the group's §1231 items gives a \$30,000 net gain, which becomes long-term capital gain and absorbs Bear Co.'s \$20,000 capital loss. On its own return, Bear Co. could not have deducted that loss at all this year.
+- **Charitable contributions.** The group's contributions total \$55,000. The floor is \$6,200 and the cap is \$62,000. Because the contributions do not exceed the cap, the group deducts \$48,800, and the \$6,200 below the floor is lost for good rather than carried forward.
+- **DRD.** The DRD limit, 65% × \$571,200 = \$371,280, is far above the \$26,000 DRD, so it does not apply.
+
+### What Consolidation Changed
+
+Filed separately, the three members would have reported:
+
+| Member | Separate returns |
+|---|---:|
+| Bear Co. | \$591,000 |
+| Cub Supply | \$209,300 |
+| Kodiak Realty | NOL of \$100,000 |
+| **Total taxable income** | **\$800,300** |
+| **Tax at 21%** | **\$168,063** |
+
+Bear Co.'s separate figure is \$700,000 of income before the charitable deduction (including both dividends), less a \$23,000 charitable deduction and an \$86,000 DRD (65% of the Polar dividend and 100% of the Cub dividend). Cub Supply's is \$230,000 (with the land gain and its §1231 loss as an ordinary loss), less a \$20,700 charitable deduction, with \$4,300 of contributions carried forward. Bear Co.'s \$20,000 capital loss would be carried to other years. Kodiak Realty's \$150,000 loss, less its \$50,000 §1231 gain, is a \$100,000 NOL.
+
+Consolidation lowers 2026 taxable income by **\$255,100** and the tax by **\$53,571**. The pieces are Kodiak Realty's \$100,000 loss, used now instead of carried forward; \$130,000 of deferred intercompany gain (\$30,000 on inventory and \$100,000 on land); Bear Co.'s \$20,000 capital loss, absorbed by the group's §1231 gain; and a charitable deduction that is \$5,100 larger. Most of this is timing. The deferred gains come back in 2027, and on separate returns the NOL and capital loss would have carried forward to later years, usable only if those members had enough income of the right kind. The intercompany dividend changes nothing: separately, Bear Co. would have deducted all of it.
+
+### 2027: The Land Leaves the Group
+
+In 2027, Cub Supply sells the rest of the goods it bought from Bear Co. to customers, and on October 1, 2027, Kodiak Realty sells the land to an unrelated buyer for \$280,000. The members' ordinary results, computed as if each filed alone, are Bear Co. \$650,000, Cub Supply \$180,000, and Kodiak Realty (\$60,000), and there are no other capital, §1231, dividend, or charitable items.
+
+| Step | Amount |
+|---|---:|
+| Members' ordinary income: \$650,000 + \$180,000 - \$60,000 | \$770,000 |
+| Bear Co.'s deferred inventory profit, now that the goods are sold | \$30,000 |
+| **Ordinary income** | **\$800,000** |
+| Kodiak Realty's gain on the land: \$280,000 - \$250,000 | \$30,000 |
+| Cub Supply's deferred gain on the land, taken into account now | \$100,000 |
+| **Consolidated capital gain net income** | **\$130,000** |
+| **Consolidated taxable income** | **\$930,000** |
+| **Tax at 21%** | **\$195,300** |
+
+Over the two years, the land produces exactly what a single corporation would have reported:
+
+| Year | Cub Supply (S) | Kodiak Realty (B) | Group |
+|---|---:|---:|---:|
+| 2026 | \$0 | \$0 | \$0 |
+| 2027 | \$100,000 | \$30,000 | \$130,000 |
+
+The group's \$130,000 equals the outside price of \$280,000 minus Cub Supply's original \$150,000 basis. Both pieces are long-term capital gain: the holding periods of Cub Supply and Kodiak Realty are added together, and neither holds land for sale to customers.
+
+---
+
+## Consolidated Net Operating Losses
+
+### The CNOL and the 80% Limit
+
+If the group's deductions exceed its income, the result is a **consolidated net operating loss (CNOL)**. It follows the single-corporation NOL rules in [C Corporations](./c-corporations.md#net-operating-losses): for a loss arising after 2017, no carryback (except for farming losses), an indefinite carryforward, and a deduction limited to **80% of CTI** computed before the NOL deduction (see [Carryforward and the 80% Limit](./c-corporations.md#carryforward-and-the-80-limit)).
+
+The CNOL belongs to the group, but it is also **attributed to the members** that produced it, in proportion to their separate losses. The attribution matters when a member leaves, because the departing member takes its share with it.
+
+> **Example:** In 2025, Panda Industries has \$100,000 of income and its subsidiary Panda Retail has a \$500,000 loss, so the Panda group has a **\$400,000** CNOL. Panda Retail is the only member with a loss, so the whole CNOL is attributed to it. In 2026, the group's CTI before the NOL deduction is \$300,000. The deduction is limited to 80% × \$300,000 = **\$240,000**, so CTI is \$60,000 and the tax is \$12,600. The remaining **\$160,000** carries forward to 2027. If Panda Industries sold Panda Retail's stock, Panda Retail would take whatever part of the \$160,000 the group had not used in the year of the sale.
+
+### Losses Brought Into the Group: SRLY and §382
+
+A group cannot buy a loss corporation and use its old NOLs freely against the group's income. Two rules limit losses that a member brings with it.
+
+The **separate return limitation year (SRLY)** rule applies to a loss that arose in a year when the member was not part of the group. The group may deduct that loss only to the extent of the loss member's own **cumulative contribution** to CTI since it joined, in effect only against income the loss member itself earns inside the group. For a loss arising after 2017, the 80% limit applies to that contribution too.
+
+**Section 382** applies when a loss corporation has an **ownership change**, an increase of more than 50 percentage points in ownership by 5% shareholders within three years. It caps the annual use of pre-change losses at the value of the loss corporation's stock times the long-term tax-exempt rate (see [Section 382](./c-corporations.md#section-382-nols-after-an-ownership-change)).
+
+When a group buys 80% or more of a loss corporation at once, the purchase is both a SRLY event and an ownership change. Under the **overlap rule**, if the corporation joins the group within six months of an ownership change, only §382 applies. SRLY matters on its own mainly when a corporation joins the group without an ownership change, for example when a parent that has long held a majority stake buys enough more to reach 80%.
+
+> **Example:** Grizzly Inc. has owned 70% of Sun Bear Sporting Inc. since 2019. At the close of December 31, 2025, it buys another 15%, so Sun Bear Sporting joins the Grizzly group for 2026. Grizzly's ownership rose only 15 points within three years, so there is no ownership change and §382 does not apply. Sun Bear Sporting has a \$300,000 NOL from 2024, a SRLY.
+>
+> In 2026, the Grizzly group's CTI before the NOL deduction is \$900,000, of which Sun Bear Sporting's items contribute \$100,000. The SRLY limit is 80% × \$100,000 = **\$80,000**. The group's own 80% limit (\$720,000) is not the constraint. The group deducts \$80,000 of Sun Bear Sporting's NOL, so CTI is \$820,000 and the tax is \$172,200. The other **\$220,000** carries forward, still usable only against future income from Sun Bear Sporting.
+
+---
+
+## Basis in Subsidiary Stock
+
+Because a subsidiary's income is taxed on the group's return, the parent's basis in the subsidiary's stock has to move with it. Otherwise, selling the subsidiary would tax its earnings a second time, or let the group deduct the subsidiary's losses twice. The **investment adjustment** rules adjust the parent's basis in each subsidiary's stock at the end of every year:
+
+| Increases basis | Decreases basis |
+|---|---|
+| The subsidiary's taxable income included in CTI | The subsidiary's taxable loss, to the extent the group uses it |
+| The subsidiary's tax-exempt income, such as excluded intercompany dividends it receives | Its noncapital, nondeductible expenses, including the federal income tax allocated to it |
+| | Distributions it pays to the parent |
+
+A deferred intercompany gain changes basis only when it is taken into account. If the negative adjustments exceed the parent's basis, the result is negative basis, called an **excess loss account**, which is taken into income if the parent sells the stock or the subsidiary leaves the group.
+
+> **Example:** At the start of 2026, Bear Co.'s basis in its Kodiak Realty stock is \$800,000. In the worked case, the group uses Kodiak's \$150,000 ordinary loss and \$50,000 §1231 gain, a net taxable loss of \$100,000. Assume no tax is allocated to Kodiak and it pays no dividends. Bear Co.'s basis falls to **\$700,000**. In 2027, Kodiak's \$60,000 loss and its \$30,000 gain on the land together reduce the basis by another \$30,000, to **\$670,000**. Cub Supply's \$100,000 land gain increases Bear Co.'s basis in Cub Supply in 2027, the year it is taken into account, not 2026. Cub Supply's \$60,000 dividend in 2026 reduces that basis.
+
+---
+
+## Summary
+
+| Topic | Key rule |
+|---|---|
+| Affiliated group | Common parent directly owns 80% of vote **and** value of at least one includible corporation; each other member is 80% owned by members |
+| Not includible | Exempt organizations, life insurance companies, foreign corporations, RICs, REITs, DISCs, S corporations |
+| Election | Form 1122 consent from each subsidiary in the first year (or the year it joins); Form 851 every year; binding until the IRS permits a change |
+| Administration | Parent's tax year for all members; parent is sole agent; every member severally liable for the whole tax |
+| Joining and leaving | End-of-day rule splits the year; leaving accelerates deferred items and takes the member's share of losses; 5-year wait to rejoin |
+| Computation | Separate taxable incomes, intercompany adjustments, then §1231, capital, charitable, DRD, and NOL items on group totals, taxed at 21% |
+| Intercompany sales | Gain or loss deferred until B sells outside the group (inventory, land) or as B depreciates (depreciable property); character and holding period set as for one corporation |
+| Services, rent, interest | Income and deduction offset; no adjustment |
+| Intercompany dividends | Excluded; no DRD; reduce the parent's basis in the payer |
+| Charitable contributions | 1% floor and 10% cap of adjusted CTI (from 2026) |
+| CNOL | Indefinite carryforward, limited to 80% of CTI; attributed to the members that produced it |
+| SRLY and §382 | SRLY losses usable only against the loss member's own contribution to CTI; §382 alone applies if the member joins within six months of an ownership change |
+| Stock basis | Up for the subsidiary's income, down for its losses used, distributions, and allocated tax |
+
+## Common Traps
+
+- **Brother-sister corporations.** Two corporations owned by the same individual cannot file together. A consolidated return needs a parent **corporation**.
+- **Vote and value.** 80% of the vote with 79% of the value fails. Plain nonvoting preferred stock is ignored in both tests.
+- **Deferred, not eliminated.** An intercompany gain comes back when B sells outside the group, depreciates the asset, or either member leaves. In a two-year question, the second year almost always picks it up.
+- **Only the unsold part is deferred.** For inventory, defer the profit on goods still in the buying member's ending inventory, not the whole profit.
+- **Excluded dividends versus the DRD.** Dividends between members are excluded with no DRD. Dividends from outside the group, even from a 79%-owned corporation, get the regular DRD on the consolidated return.
+- **Group-level limits.** Apply the charitable floor and cap, capital loss netting, §1231 netting, the DRD limit, and the 80% NOL limit to group totals, not member by member. A net capital loss still cannot reduce ordinary income.
+- **One-sided eliminations.** Intercompany interest, rent, and fees cancel out by themselves. Removing only one side misstates CTI.
+
+---
+
+## Practice Questions
+
+1. Grizzly Inc. owns 90% of the vote and value of Den Builders Inc. Den Builders owns 50% of the stock of Salmon Logistics Inc., and Grizzly owns another 35%. Grizzly also owns 100% of Grizzly GmbH, a German corporation, and 75% of Honey Supply Inc. Which corporations can join Grizzly in a consolidated return?
+
+2. Bear Co. and its two subsidiaries will file their first consolidated return for 2026. Which forms are required, and by when must the return be filed? What changes for 2027?
+
+3. Salmon Entertainment Inc. sells goods that cost \$80,000 to its wholly owned subsidiary for \$120,000 in 2026, and the subsidiary resells 75% of them to customers by year-end. Salmon's separate taxable income, which includes the full profit, is \$500,000, and the subsidiary's is \$100,000. There are no other intercompany items or consolidated items. What are the group's 2026 consolidated taxable income and tax? What happens in 2027 when the subsidiary sells the rest?
+
+4. In 2026, a member sells land with a basis of \$200,000 to another member for \$150,000. In 2028, the buying member sells the land to an outsider for \$170,000. What does each member report, and when?
+
+5. A consolidated group has adjusted CTI of \$2,000,000 in 2026. The parent contributes \$150,000 to charity and a subsidiary contributes \$80,000. What is the group's charitable deduction, and how much carries forward?
+
+6. A consolidated group carries a \$500,000 CNOL from 2024 into 2026, when its CTI before the NOL deduction is \$450,000. Compute the NOL deduction, CTI, tax, and carryforward.
+
+7. At the close of December 31, 2025, Bear Co. buys all of the stock of Sloth Security, which has a \$600,000 NOL. Sloth's stock is worth \$2,000,000, and the long-term tax-exempt rate is 3.5%. In 2026, the Bear group's CTI before the NOL deduction is \$500,000, of which Sloth contributes \$300,000. Which limitation applies, and how much of Sloth's NOL can the group deduct?
+
+8. In 2024, Kodiak Realty sold land to Bear Co. at a \$40,000 gain, which is still deferred because Bear Co. still holds the land. At the end of 2026, Bear Co. sells all of its Kodiak Realty stock to an unrelated buyer. What happens to the deferred gain?
+
+9. A parent's basis in its subsidiary's stock is \$500,000 at the start of the year. The subsidiary contributes \$120,000 of taxable income to CTI, is allocated \$25,200 of the group's federal income tax, and pays the parent a \$50,000 dividend. What is the parent's basis at year-end?
+
+:::tip[Answers]
+
+1. **Den Builders and Salmon Logistics.** Grizzly directly owns 90% of Den Builders, which meets the parent test. Members together own 85% of Salmon Logistics (50% + 35%), which is enough. Grizzly GmbH is a foreign corporation and is not includible, and 75% of Honey Supply is below 80%.
+
+2. The common parent files Form 1120 for the group with **Form 851** attached and a **Form 1122** from each subsidiary, by Bear Co.'s due date, including extensions (April 15, 2027, or October 15, 2027, if extended). For 2027, the group must file a consolidated return again, with Form 851; Form 1122 is needed only for a subsidiary that joins.
+
+3. **CTI \$590,000; tax \$123,900.** The intercompany profit is \$40,000, and 25% of the goods are still in the subsidiary's inventory, so \$10,000 is deferred: \$500,000 + \$100,000 - \$10,000. In 2027, Salmon takes the \$10,000 into account when the subsidiary sells the rest.
+
+4. **Nothing in 2026; a net \$30,000 loss in 2028.** The \$50,000 intercompany loss is deferred, not disallowed. In 2028, the buyer reports a \$20,000 gain (\$170,000 - \$150,000), and the seller takes its \$50,000 loss into account, for a net loss of \$30,000, the same as \$170,000 - \$200,000 for a single corporation.
+
+5. **\$180,000 deduction; \$50,000 carryforward.** Contributions total \$230,000. The floor is \$20,000 and the cap is \$200,000, so the deduction is \$200,000 - \$20,000. The \$30,000 above the cap carries forward, and because the cap was exceeded, so does the \$20,000 below the floor.
+
+6. **Deduction \$360,000; CTI \$90,000; tax \$18,900; carryforward \$140,000.** The deduction is limited to 80% × \$450,000.
+
+7. **Section 382 only.** The purchase is an ownership change, and Sloth joined the group within six months of it, so the overlap rule turns off the SRLY limit. The SRLY limit, which would have been 80% × \$300,000 = \$240,000, does not apply. The §382 limit is \$2,000,000 × 3.5% = **\$70,000**, less than the group's 80% limit of \$400,000, so the group deducts \$70,000 and CTI is \$430,000. The other \$530,000 carries forward.
+
+8. Under the **acceleration rule**, Kodiak Realty takes the \$40,000 gain into account immediately before it leaves, on the group's 2026 consolidated return. The gain also increases Bear Co.'s basis in the Kodiak Realty stock, which reduces Bear Co.'s gain on selling it. Kodiak Realty files separate returns from the next day, takes its share of any unused group losses with it, and cannot rejoin the group for five years without IRS consent.
+
+9. **\$544,800.** \$500,000 + \$120,000 of taxable income - \$25,200 of allocated tax - \$50,000 dividend.
+
+:::

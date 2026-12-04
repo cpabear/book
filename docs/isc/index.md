@@ -12,9 +12,9 @@ This part of the book follows the exam's three content areas in order: informati
 
 :::info[Exam Structure]
 
-The ISC exam is **4 hours** long and contains **82 multiple-choice questions (MCQs)** and **6 task-based simulations (TBSs)**. MCQs count for **60%** of the score and TBSs for **40%**. ISC is one of three Discipline sections, alongside BAR (Business Analysis and Reporting) and TCP (Tax Compliance and Planning); candidates pass one of the three.
+The ISC exam is **4 hours** long and contains **82 multiple-choice questions (MCQs)** and **6 task-based simulations (TBSs)**. The questions come in five testlets: two of 41 MCQs each, then three of simulations. MCQs count for **60%** of the score and TBSs for **40%**, the only section not weighted 50/50. ISC is one of three Discipline sections, alongside BAR (Business Analysis and Reporting) and TCP (Tax Compliance and Planning); candidates pass one of the three.
 
-Discipline sections can be taken only in the first month of each calendar quarter. In 2027 the exam moves to a new delivery platform: no exams are given July 1-11, 2027, and the third-quarter Discipline window runs July 12 to August 12, 2027.
+Discipline sections can be taken only in the first month of each calendar quarter. In 2027 the exam moves to a new delivery platform: no exams are given July 1-11, 2027, and the third-quarter Discipline window runs July 12 to August 12, 2027. The switch changes the interface, not what is tested. Discipline scores are released once for each window, several weeks after it closes. The 2027 target dates are March 16 (January window), June 9 (April window), September 28 (July 12 to August 12 window), and December 17 (October window). Check the AICPA's score release page before you schedule, because these target dates can change.
 
 :::
 
@@ -42,9 +42,9 @@ This book follows the **2027 ISC Blueprint**, which the AICPA Board of Examiners
 
 ISC leans more on Remembering and Understanding than any other section. Most of the Analysis tasks ask you to detect deficiencies in the design and operation of controls.
 
-:::note[Testing before January 1, 2027?]
+:::note[Started with 2026 materials?]
 
-Sittings through December 31, 2026 (the last ISC window of 2026 is October) use the 2026 Blueprint. Everything in this book still applies to you. The one difference is that the 2026 Blueprint also includes the COSO blockchain task described above; the [Enterprise and Accounting Information Systems](./information-systems/enterprise-and-accounting-information-systems.md) chapter has a short note on it.
+The last ISC window under the 2026 Blueprint ran October 1-31, 2026, so every ISC sitting from here on uses the 2027 Blueprint. Material written for 2026 still applies, except the COSO blockchain task and publication described above, which you can skip; the [Enterprise and Accounting Information Systems](./information-systems/enterprise-and-accounting-information-systems.md) chapter has a short note on it.
 
 :::
 
@@ -56,17 +56,17 @@ For a section-by-section summary, see the [2027 blueprint guide](/blueprint/2027
 
 ### Area I: Information Systems and Data Management (35-45%)
 
-Area I treats information systems in a modern, largely cloud-based setting. [IT Infrastructure](./information-systems/it-infrastructure.md) introduces the parts of an IT environment, the cloud service and deployment models, and the shared responsibility between a cloud provider and its customer. [Enterprise and Accounting Information Systems](./information-systems/enterprise-and-accounting-information-systems.md) covers ERP systems, the business processes they run, the systems they exchange data with, and controls over processing integrity. [Availability](./information-systems/availability.md) covers continuity and recovery planning, backups, and availability measures, and [Change Management](./information-systems/change-management.md) covers how changes to systems are approved, tested, and moved into production. [Data Management](./data-management/data-management.md) closes the area with storage types, relational databases, SQL queries, data integration, and business process models.
+Area I treats information systems in a modern, largely cloud-based setting. [IT Infrastructure](./information-systems/it-infrastructure.md) introduces the parts of an IT environment, the cloud service and deployment models, and the shared responsibility between a cloud provider and its customer. [Enterprise and Accounting Information Systems](./information-systems/enterprise-and-accounting-information-systems.md) covers ERP systems, the business processes they run, the systems they exchange data with, and controls over processing integrity. [Availability](./information-systems/availability.md) covers continuity and recovery planning, backups, and availability measures, and [Change Management](./information-systems/change-management.md) covers how changes to systems are approved, tested, and moved into production. [Data Management](./data-management/data-management.md) covers storage types, the data life cycle, and data integration. [Relational Databases](./data-management/relational-databases.md) explains tables, keys, and relationships, then shows how to examine a database's structure for data integrity rules, a data dictionary, and normalization, and [SQL Queries](./data-management/sql-queries.md) teaches you to read a query and judge whether the data it returns is relevant and complete. [Business Process Models](./data-management/business-process-models.md) closes the area: reading flowcharts, data flow diagrams, and BPMN diagrams for improvements, reconciling a walkthrough to the documented process, and choosing among RPA, system changes, and outsourcing.
 
 The higher-order tasks in this area ask you to trace a real process against its documentation and to spot where a control is missing or was not performed. Learn the vocabulary, but practice applying it to scenarios.
 
 ### Area II: Security, Confidentiality and Privacy (35-45%)
 
-Area II starts with [Regulations, Standards, and Frameworks](./regulations-standards-and-frameworks/regulations-standards-and-frameworks.md): HIPAA, the GDPR, PCI DSS, the NIST Cybersecurity Framework and Privacy Framework, NIST SP 800-53, the CIS Controls, and COBIT 2019. These are tested at the Remembering and Understanding level, and they supply the vocabulary for the rest of the area. [Threats and Attacks](./security/threats-and-attacks.md) describes who attacks and how, [Mitigation](./security/mitigation.md) covers the controls that prevent, detect, and correct those attacks, and [Security Testing](./security/security-testing.md) shows how a CPA tests those controls. [Confidentiality and Privacy](./confidentiality-privacy-and-incident-response/confidentiality-and-privacy.md) and [Incident Response](./confidentiality-privacy-and-incident-response/incident-response.md) finish the area.
+Area II starts with two chapters on the sources the rest of the area draws on, all tested at the Remembering and Understanding level: [HIPAA, GDPR, and PCI DSS](./regulations-standards-and-frameworks/regulations-standards-and-frameworks.md) covers the two laws and the industry standard, and [NIST, CIS, and COBIT Frameworks](./regulations-standards-and-frameworks/nist-cis-and-cobit.md) covers the NIST Cybersecurity Framework and Privacy Framework, NIST SP 800-53, the CIS Controls, and COBIT 2019. Together they supply the vocabulary for the rest of the area. [Threats and Attacks](./security/threats-and-attacks.md) describes who attacks and how, [Mitigation](./security/mitigation.md) covers the controls that prevent, detect, and correct those attacks, and [Security Testing](./security/security-testing.md) shows how a CPA tests those controls. [Confidentiality and Privacy](./confidentiality-privacy-and-incident-response/confidentiality-and-privacy.md) and [Incident Response](./confidentiality-privacy-and-incident-response/incident-response.md) finish the area.
 
 ### Area III: Considerations for SOC Engagements (15-25%)
 
-Area III applies the first two areas to SOC engagements. [Planning and Performing SOC Engagements](./soc-engagements/planning-and-performing-soc-engagements.md) covers the Trust Services Criteria, the SOC report types and their users, management's assertions, materiality, subservice organizations, system descriptions, and complementary user entity controls. [Reporting on SOC Engagements](./soc-engagements/reporting-on-soc-engagements.md) covers opinions, report modifications, the presentation of test results and exceptions, and the form and content of SOC 1® and SOC 2® reports. The exam's SOC 1® coverage includes planning, certain procedures, and reporting, but not the testing of controls over financial reporting itself.
+Area III applies the first two areas to SOC engagements. [Planning and Performing SOC Engagements](./soc-engagements/planning-and-performing-soc-engagements.md) covers the Trust Services Criteria, the SOC report types and their users, management's assertions, materiality, subservice organizations, and complementary user entity controls. [The System Description](./soc-engagements/the-system-description.md) explains the purpose and common sections of SOC 1® and SOC 2® descriptions and the description criteria, how to understand a system and its boundaries, and how to compare a draft description with the criteria. [Evaluating SOC 2® Controls](./soc-engagements/evaluating-soc-2-controls.md) teaches you to tell design deficiencies from operating deviations, investigate deviations, and write test results, with one case each for processing integrity, availability, security, and confidentiality and privacy. [Reporting on SOC Engagements](./soc-engagements/reporting-on-soc-engagements.md) covers opinions, report modifications, the presentation of test results and exceptions, and the form and content of SOC 1® and SOC 2® reports. The exam's SOC 1® coverage includes planning, certain procedures, and reporting, but not the testing of controls over financial reporting itself.
 
 ---
 
@@ -82,18 +82,20 @@ The ISC References limit what can be tested: a task that names a framework is te
 | **COSO guidance** | *Enterprise Risk Management for Cloud Computing* and *Managing Cyber Risk in a Digital Age* |
 | **COBIT 2019** | ISACA's governance framework for enterprise information and technology (Introduction and Methodology, Chapters 1-5) |
 | **NIST Cybersecurity Framework (CSF)** | Framework for managing cybersecurity risk; version 2.0 (2024) is current |
-| **NIST Privacy Framework** | Framework for managing privacy risk (introduction, basics, and glossary) |
+| **NIST Privacy Framework** | Framework for managing privacy risk (introduction, basics, and glossary); version 1.0 (2020) is current |
 | **NIST SP 800-53 Rev. 5** | Catalog of security and privacy controls (Chapters 1 and 2) |
 | **CIS Controls v8.1** | Eighteen prioritized controls (overview of each control) |
-| **HIPAA** | Security and Privacy Rules for protected health information (45 CFR 164.103-164.530) |
+| **HIPAA** | Security, Breach Notification, and Privacy Rules for protected health information (45 CFR 164.103-164.530) |
 | **GDPR** | EU General Data Protection Regulation (Articles 4-34) |
 | **PCI DSS v4.x** | Requirements for protecting payment account data |
+
+Several of these sources are being revised. The AICPA exposed proposed 2027 Trust Services Criteria for comment in October 2026, ISACA released COBIT 7 in November 2026, NIST's Privacy Framework 1.1 is still a draft, and HHS has proposed, but not finalized, an overhaul of the HIPAA Security Rule. None of these changes is in the 2027 References. Where the References name a version, that version is the one tested, so study the sources as listed above. [HIPAA, GDPR, and PCI DSS](./regulations-standards-and-frameworks/regulations-standards-and-frameworks.md) says where the HIPAA changes stand, and [NIST, CIS, and COBIT Frameworks](./regulations-standards-and-frameworks/nist-cis-and-cobit.md) does the same for NIST and COBIT.
 
 ---
 
 ## How to Study ISC
 
-Start with Area I. It carries as much weight as Area II and gives you the technical base for everything else. Then work through Area II, beginning with the frameworks chapter so that the controls in later chapters have a "why" behind them. Finish with Area III, which assumes you already know the controls and asks how a service auditor examines and reports on them.
+Start with Area I. It carries as much weight as Area II and gives you the technical base for everything else. Then work through Area II, beginning with the two chapters on regulations, standards, and frameworks so that the controls in later chapters have a "why" behind them. Finish with Area III, which assumes you already know the controls and asks how a service auditor examines and reports on them.
 
 Throughout, learn the terms precisely. ISC questions often turn on one word: IaaS versus PaaS, an IDS versus an IPS, a design deficiency versus an operating deviation, the carve-out method versus the inclusive method. Then practice with scenarios, because a single TBS can draw on all three areas. A question about **Polar Inc.**'s cloud provider might require you to know the service model (Area I), the threat (Area II), and how the provider's SOC 2® report treats its subservice organizations (Area III).
 

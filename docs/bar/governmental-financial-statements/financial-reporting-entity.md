@@ -85,6 +85,8 @@ GASB Statement No. 103, effective for fiscal years beginning after June 15, 2025
 - Each **major** component unit is presented in its own column in the government-wide statement of net position and statement of activities, unless doing so would reduce the readability of those statements.
 - If separate columns would reduce readability, **combining statements** of the major component units are presented after the fund financial statements.
 
+Nonmajor component units are aggregated in a single column. Whether a component unit is major is a judgment about the nature and significance of its relationship to the primary government, not a size test like the 10% and 5% tests for major funds. A component unit is generally major if its services to citizens are essential for readers to see separately, if it has significant transactions with the primary government, or if there is a significant financial benefit or burden relationship.
+
 | Statement | Presentation of Discretely Presented Component Units |
 |---|---|
 | Government-wide statement of net position | Columns to the right of the primary government total, one for each major component unit (or a total column supported by combining statements) |
@@ -95,7 +97,7 @@ GASB Statement No. 103, effective for fiscal years beginning after June 15, 2025
 
 :::warning[Common Exam Trap]
 
-Discretely presented component units appear **only** in the government-wide statements. Blended component units appear in **both** the fund statements and the government-wide statements, because they are treated as part of the primary government.
+Discretely presented component units appear **only** in the government-wide statements. Blended component units appear in **both** the fund statements and the government-wide statements, because they are treated as part of the primary government. A **fiduciary component unit**, such as a legally separate pension plan, is the reverse of a discretely presented one: it is reported only in the fiduciary fund statements, alongside the primary government's own fiduciary funds, and never in the government-wide statements.
 
 :::
 
@@ -104,6 +106,7 @@ Discretely presented component units appear **only** in the government-wide stat
 | **Primary government** | Included | Included |
 | **Blended component unit** | Combined with the primary government | Reported as funds of the primary government |
 | **Discretely presented component unit** | Separate columns and rows | Not included |
+| **Fiduciary component unit** | Not included | Reported in the fiduciary fund statements |
 
 ---
 
@@ -127,7 +130,7 @@ Related organizations are a favorite distractor. The primary government appoints
 |---|---|
 | **GASB 14** (1991) | Defined the financial reporting entity and the component unit criteria |
 | **GASB 39** (2002) | Added criteria for including legally separate, tax-exempt organizations such as foundations |
-| **GASB 61** (2010) | Added the benefit or burden requirement for fiscally dependent organizations and tightened the "same governing body" blending criterion |
+| **GASB 61** (2010) | Added the benefit or burden requirement for fiscally dependent organizations, tightened the "same governing body" blending criterion, and added blending when the primary government will repay the component unit's debt |
 | **GASB 80** (2016) | Added blending for not-for-profit corporations in which the primary government is the sole corporate member |
 | **GASB 97** (2020) | Clarified the criteria for defined contribution pension and OPEB plans and Section 457 deferred compensation plans that have no governing board |
 | **GASB 103** (2024) | Requires each major component unit to be presented separately in the government-wide statements, or in combining statements; removed the notes option |
@@ -141,7 +144,7 @@ Bear City has relationships with four organizations:
 | Organization | Board Appointed by City? | Impose Will or Benefit or Burden? | Serves | Debt Repaid From |
 |---|---|---|---|---|
 | Bear City Transit Authority | Yes (7 of 9 members) | City guarantees the Authority's bonds | The public | Fare revenues |
-| Bear City Parking Garage Corp. | Yes (city council members serve as the board) | Same governing body | The city only | City payments |
+| Bear City Parking Garage Corp. | Yes (city council members serve as the board) | Yes: the board is the city council, and city payments repay its debt | The city only | City payments |
 | Bear City Arts Foundation | Yes (4 of 7 members) | Neither | The public | Its own revenues |
 | County Library District | No | Not applicable | The public | Its own tax levy |
 
@@ -149,7 +152,7 @@ Bear City has relationships with four organizations:
 |---|---|---|
 | Bear City Transit Authority | Yes: the city appoints a majority and bears a financial burden (the guarantee) | **Discretely presented**: it serves the public and repays its own debt |
 | Bear City Parking Garage Corp. | Yes: the city appoints the entire board, and because the board is the city council, the city can impose its will | **Blended**: it serves the city exclusively, and its debt is repaid with city resources |
-| Bear City Arts Foundation | No: the city appoints a majority but is not financially accountable | **Related organization**: note disclosure only |
+| Bear City Arts Foundation | No: the city appoints a majority but is not financially accountable, and the city cannot access the foundation's resources, so leaving it out is not misleading | **Related organization**: note disclosure only |
 | County Library District | No: the city does not appoint the board and the district is fiscally independent | Not part of the reporting entity |
 
 :::tip[Exam Tip]

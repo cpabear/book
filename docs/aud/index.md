@@ -42,7 +42,7 @@ This book is written for the **2027 CPA Exam Blueprints**, which take effect Jan
 - **Sampling techniques** now pairs the methods with the procedures: attribute sampling for tests of controls and variables sampling for tests of details.
 - **Investments in securities** now focuses on the audit considerations for measuring and disclosing the fair value of investments, rather than on the accounting itself.
 
-Several new standards also become eligible for testing on January 1, 2027: the PCAOB's **QC 1000**, *A Firm's System of Quality Control* (except the provisions the PCAOB amended in September 2026, which await SEC approval); **SAS 149** on audits of group financial statements; and **SSARS 27**, which clarifies that the preparation standard does not apply to financial statements prepared as part of certain consulting engagements. Each is covered on the relevant page.
+Several new standards also become eligible for testing on January 1, 2027: the PCAOB's **QC 1000**, *A Firm's System of Quality Control* (except the provisions the PCAOB amended in September 2026, which become eligible on July 12, 2027, the first day of testing in the third quarter); **SAS 149** on audits of group financial statements; and **SSARS 27**, which clarifies that the preparation standard does not apply to financial statements prepared as part of certain consulting engagements. Each is covered on the relevant page.
 
 :::note[Testing before January 1, 2027?]
 
@@ -62,7 +62,7 @@ The pages follow the order of an actual engagement, which is also the order of t
 
 **Ethics, Professional Responsibilities, and General Principles** (Area I) starts with the AICPA Code of Professional Conduct and its independence rules, then the stricter SEC, PCAOB, GAO, and Department of Labor rules. It continues with professional skepticism, the types of engagements, engagement acceptance and terms, documentation, communications with management and those charged with governance, and quality management at the firm and engagement level.
 
-**Audit Planning and Risk Assessment** and **Internal Control** (Area II) cover the overall strategy, understanding the entity and its environment, materiality, risk assessment, fraud risk, and compliance with laws and regulations. The internal control pages explain the COSO framework, the limits of any control system, IT general controls, and how a user auditor relies on a SOC 1 report.
+**Audit Planning and Risk Assessment** and **Internal Control** (Area II) cover the overall strategy, understanding the entity and its environment, materiality, risk assessment, fraud risk, and compliance with laws and regulations. The internal control pages explain the COSO framework, the limits of any control system, IT general controls, [business processes and walkthroughs](./internal-control/business-processes-and-walkthroughs.md) (including how to conclude whether transaction-level controls are effectively designed and placed in operation), and how a user auditor relies on a SOC 1 report.
 
 **Audit Evidence and Procedures**, **Audit Sampling**, and **Auditing Specific Accounts and Transactions** (Area III) are the heart of fieldwork: what makes evidence sufficient and appropriate, tests of controls and substantive procedures, analytical procedures, data analytics, confirmations, using the work of others, sampling, and the audit approach for cash, receivables, inventory, estimates, litigation, related parties, and other accounts.
 

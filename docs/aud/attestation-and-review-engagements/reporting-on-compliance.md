@@ -33,7 +33,9 @@ The report states that nothing came to the auditor's attention that caused the a
 
 ## Compliance Attestation (AT-C 315)
 
-When compliance is the principal objective, the engagement falls under **AT-C 315**. The practitioner may **examine** compliance with specified requirements, or perform **agreed-upon procedures** on compliance or on internal control over compliance. A review is not permitted.
+When compliance is the principal objective, the engagement falls under **AT-C 315**. The practitioner may **examine** compliance with specified requirements, or perform **agreed-upon procedures** on compliance or on internal control over compliance. A review is not permitted. A practitioner can also be engaged to examine the effectiveness of internal control over compliance, but that engagement follows the general examination standard, AT-C 205, rather than AT-C 315.
+
+Before accepting a compliance engagement, the practitioner needs the responsible party to accept responsibility for the entity's compliance and for its internal control over compliance, and to evaluate whether the entity complied.
 
 ### Examination of Compliance
 
@@ -58,7 +60,7 @@ Compliance opinions follow the same logic as audit opinions:
 
 When material noncompliance exists, the practitioner reports directly on compliance (the subject matter), not on management's assertion.
 
-**Example:** Polar Inc. undergoes an examination of its compliance with a regulator's environmental reporting requirements. It failed to file two of six required quarterly reports, and the unreported emissions are a large part of the total. Because the noncompliance is material and pervasive, the CPA issues an **adverse opinion** on compliance.
+**Example:** Polar Inc. undergoes an examination of its compliance with a regulator's environmental reporting requirements. It failed to file two of the four quarterly reports required for the year, and the unreported emissions are a large part of the total. Because the noncompliance is material and pervasive, the CPA issues an **adverse opinion** on compliance.
 
 ---
 
@@ -66,7 +68,7 @@ When material noncompliance exists, the practitioner reports directly on complia
 
 When a governmental audit requirement, such as the Uniform Guidance, calls for an audit of compliance in addition to the financial statement audit, the auditor follows **AU-C 935**, together with GAGAS and the governmental requirement itself. The single audit is the main example. It is required for non-federal entities that expend **\$1,000,000 or more** of federal awards in a fiscal year beginning on or after October 1, 2024 (the threshold was \$750,000 for earlier years).
 
-In a compliance audit, the auditor identifies the compliance requirements that apply to each major program (using the OMB Compliance Supplement), assesses the risk of material noncompliance, tests internal control over compliance, and performs tests of compliance. **Materiality is set for each major program**, not for the financial statements as a whole. The result is a **separate compliance opinion for each major program** and a report on internal control over compliance.
+In a compliance audit, the auditor identifies the compliance requirements that apply to each major program (using the OMB Compliance Supplement), assesses the risk of material noncompliance, tests internal control over compliance, and performs tests of compliance. **Materiality is set for each major program**, not for the financial statements as a whole. As in a financial statement audit, the auditor also obtains written representations from management (here, about compliance) and looks for subsequent events, such as noncompliance occurring after the period, that could affect the compliance report. The result is a **separate compliance opinion for each major program** and a report on internal control over compliance.
 
 Do not confuse this with the GAGAS report on compliance that accompanies every Yellow Book financial audit. That report covers compliance that could have a direct and material effect on the **financial statements**, and it gives **no opinion**. The single audit report covers each **major program** and **does** give an opinion.
 

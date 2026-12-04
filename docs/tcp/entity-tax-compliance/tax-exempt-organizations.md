@@ -26,7 +26,7 @@ Section 501(c)(3) lists the qualifying purposes: **religious, charitable, scient
 | **Form 1023** | The standard application for recognition of §501(c)(3) status |
 | **Form 1023-EZ** | A shorter online application for small organizations that meet the IRS eligibility worksheet |
 | **Timing** | If filed within **27 months** after the organization is formed, recognition is retroactive to the date of formation |
-| **Who need not apply** | Churches, and organizations whose gross receipts are normally \$5,000 or less |
+| **Who need not apply** | Churches, and organizations (other than private foundations) whose gross receipts are normally \$5,000 or less |
 | **Result** | An IRS determination letter recognizing the exemption |
 
 Every §501(c)(3) organization is presumed to be a **private foundation** unless it shows that it is a public charity, typically by showing broad public support. The distinction matters because private foundations are subject to additional excise taxes and stricter rules.
@@ -89,7 +89,7 @@ The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) changed
 | Tax | Rule |
 |---|---|
 | **Excess compensation (§4960)** | The organization pays a **21%** excise tax on pay over **\$1,000,000** to a **covered employee**, and on excess parachute payments. OBBBA expanded "covered employee" from the five highest-paid employees to **any** current employee, and any former employee who was an employee in a tax year beginning after 2016. |
-| **Net investment income of private colleges (§4968)** | Applies only to private colleges and universities with at least **3,000** tuition-paying students, more than half of them in the United States. The rate depends on the endowment per student: **1.4%** for \$500,000 to \$750,000, **4%** for \$750,000 to \$2,000,000, and **8%** above \$2,000,000. |
+| **Net investment income of private colleges (§4968)** | Applies only to private colleges and universities with at least **3,000** tuition-paying students, more than half of them in the United States. The rate depends on the endowment per student: **1.4%** for \$500,000 to \$750,000, **4%** for \$750,000 to \$2,000,000, and **8%** above \$2,000,000. Below \$500,000 per student, no tax applies. |
 
 > **Example:** Cub Arts Foundation pays its chief executive \$1,400,000. The foundation owes a §4960 excise tax of 21% × \$400,000 = **\$84,000**. Because "covered employee" now means any employee, the same tax would apply if the \$1,400,000 went to someone outside the five highest-paid group.
 

@@ -2,7 +2,7 @@
 
 ## Introduction
 
-REG teaches the everyday parts of an individual return: filing status, dependents, gross income, and deductions. This chapter picks up the items that make a return nonroutine, the ones TCP expects you to handle when you prepare or review a return and when a client asks what to do before year end. We start with income items (equity compensation, the alternative minimum tax, the kiddie tax, imputed interest, and income earned abroad), then turn to the planning tools (benefit accounts, deductions, estimated taxes, and gifts of property), and finish with year-end planning.
+REG teaches the everyday parts of an individual return: filing status, dependents, gross income, and deductions. This chapter picks up the items that make a return nonroutine, the ones TCP expects you to handle when you prepare or review a return and when a client asks what to do before year end. We start with income items (equity compensation, the alternative minimum tax, the kiddie tax, imputed interest, and income earned abroad), then turn to the planning tools (benefit accounts, deductions, estimated taxes, and gifts of property). The year-end review that puts these tools to work, including the effect of changing tax law on timing, has its own chapter, [Year-End Tax Planning](./year-end-tax-planning.md).
 
 Throughout, the chapter teaches the law as amended by the **One Big Beautiful Bill Act** (OBBBA, P.L. 119-21), enacted July 4, 2025. The provisions discussed here have been eligible for testing since July 1, 2026, unless the text says otherwise.
 
@@ -75,7 +75,7 @@ The AMT is a second tax computation that runs alongside the regular one. It star
 | Less: Regular tax | |
 | **Equals: AMT** | If positive |
 
-OBBBA made the larger TCJA exemption permanent but made it disappear faster at high incomes. Starting in 2026, the exemption is reduced by 50 cents (previously 25 cents) for each dollar of AMTI above the phase-out threshold, and the threshold was reset to \$500,000 (\$1,000,000 for joint filers) for 2026, indexed starting in 2027. The exemption amounts are indexed (for 2026, \$90,100 single and \$140,200 joint). The faster phase-out means a large ISO exercise is more likely to trigger AMT than it was in 2025.
+OBBBA made the larger TCJA exemption permanent but made it disappear faster at high incomes. Starting in 2026, the exemption is reduced by 50 cents (previously 25 cents) for each dollar of AMTI above the phase-out threshold, and the threshold was reset to \$500,000 (\$1,000,000 for joint filers) for 2026, indexed starting in 2027 (\$515,950 and \$1,031,900 for 2027). The exemption amounts are indexed (for 2026, \$90,100 single and \$140,200 joint; for 2027, \$93,000 and \$144,700). The faster phase-out means a large ISO exercise is more likely to trigger AMT than it was in 2025.
 
 ### Common Adjustments and Preferences
 
@@ -107,11 +107,13 @@ The kiddie tax applies to a child who, at the end of the year:
 1. Is under age 18, or is age 18 or a full-time student age 19 through 23 whose earned income does not exceed half of the child's own support,
 2. Has at least one living parent,
 3. Does not file a joint return, and
-4. Has unearned income above the threshold (\$2,700 for 2026, indexed).
+4. Has unearned income above the threshold (\$2,700 for 2026 and \$2,800 for 2027, indexed).
 
-The child's unearned income (interest, dividends, capital gains, and other investment income) is split into three layers. The first layer is offset by the child's standard deduction, the second is taxed at the child's own rates, and everything above that is **net unearned income** taxed at the parent's rate. Each of the first two layers is \$1,350 for 2026. Earned income, such as wages from a summer job, is always taxed at the child's rates.
+The child's unearned income (interest, dividends, capital gains, and other investment income) is split into three layers. The first layer is offset by the child's standard deduction, the second is taxed at the child's own rates, and everything above that is **net unearned income** taxed at the parent's rate. Each of the first two layers is \$1,350 for 2026 (\$1,400 for 2027). Earned income, such as wages from a summer job, is always taxed at the child's rates.
 
-> **Example:** Dana's 16-year-old child has \$5,000 of dividends and no other income in 2026. The first \$1,350 is offset by the child's standard deduction, the next \$1,350 is taxed at the child's rate, and the remaining \$2,300 of net unearned income is taxed at Dana's marginal rate.
+> **Example:** Dana's 16-year-old child has \$5,000 of taxable interest and no other income in 2026. The first \$1,350 is offset by the child's standard deduction, the next \$1,350 is taxed at the child's rate, and the remaining \$2,300 of net unearned income is taxed at Dana's marginal rate. If the child's rate is 10% and Dana's is 32%, the child's tax is 10% × \$1,350 = \$135 plus 32% × \$2,300 = \$736, a total of \$871.
+
+The child normally reports the kiddie tax on the child's own return (Form 8615). If the child's only income is interest and dividends below an indexed ceiling, the parent can instead elect to include it on the parent's return (Form 8814), which avoids a separate return but can raise the parent's AGI and shrink the parent's AGI-based benefits.
 
 Because the kiddie tax reaches only current income, gifts to children work better when the property produces little current income: growth stock that will not be sold until the child is older, or tax-exempt bonds. Accounts that defer income, such as a 529 plan or a Trump account (see [Personal Financial Planning](/tcp/personal-financial-planning)), avoid the kiddie tax while the money stays in the account.
 
@@ -142,7 +144,7 @@ To use the FEIE, the taxpayer must have a **tax home** in a foreign country and 
 - **Bona fide residence test:** a bona fide resident of a foreign country for an uninterrupted period that includes an entire tax year, or
 - **Physical presence test:** physically present in a foreign country for at least **330 full days** during any 12 consecutive months.
 
-The exclusion covers **earned income only** (wages, salaries, and self-employment income), not interest, dividends, or pensions. The maximum is indexed (\$132,900 for 2026) and is prorated for a partial qualifying year. A taxpayer can also exclude or deduct a **foreign housing amount**, the reasonable housing costs above a base amount.
+The exclusion covers **earned income only** (wages, salaries, and self-employment income), not interest, dividends, or pensions. The maximum is indexed (\$132,900 for 2026 and \$137,300 for 2027) and is prorated for a partial qualifying year. A taxpayer can also exclude or deduct a **foreign housing amount**, the reasonable housing costs above a base amount.
 
 Two rules surprise people. First, the exclusion does not remove income from the bottom of the rate schedule. Under the **stacking rule**, the remaining income is taxed at the rates that would apply if the excluded income were still included. Second, the FEIE is an income tax rule only: self-employment tax is still due on excluded self-employment income.
 
@@ -156,7 +158,7 @@ Both accounts let a client pay medical costs with pretax dollars. When contribut
 
 ### Flexible Spending Accounts
 
-A **health FSA** is funded by salary reduction up to an indexed limit (\$3,400 for 2026). The full annual election is available from the first day of the plan year. Unspent amounts are generally forfeited at year end, although a plan may allow a limited carryover or a grace period of up to two and a half months.
+A **health FSA** is funded by salary reduction up to an indexed limit (\$3,400 for 2026 and \$3,500 for 2027). The full annual election is available from the first day of the plan year. Unspent amounts are generally forfeited at year end, although a plan may allow a limited carryover or a grace period of up to two and a half months.
 
 A **dependent care FSA** (a dependent care assistance program under §129) works the same way for child care. Starting in 2026, the exclusion rises from \$5,000 to **\$7,500** (\$3,750 for married filing separately). This amount is fixed in the statute and not indexed.
 
@@ -178,7 +180,7 @@ An **HSA** is a savings account the individual owns, paired with a **high-deduct
 | **HDHP coverage** | Required. Starting in 2026, bronze and catastrophic plans bought on an exchange count as HDHPs. |
 | **No other coverage** | No Medicare and no general-purpose health FSA (a limited-purpose dental and vision FSA is allowed). Telehealth coverage before the deductible is permanently allowed, and starting in 2026 a direct primary care arrangement does not disqualify the account. |
 | **Not a dependent** | The account holder cannot be claimed as someone else's dependent. |
-| **Contribution limits** | Indexed (\$4,400 self-only and \$8,750 family for 2026), plus a \$1,000 catch-up at age 55 or older. |
+| **Contribution limits** | Indexed (\$4,400 self-only and \$8,750 family for 2026; \$4,500 and \$9,000 for 2027), plus a \$1,000 catch-up at age 55 or older. |
 
 :::tip[Planning Opportunity]
 
@@ -190,7 +192,7 @@ Both accounts save income tax and, when funded through payroll, FICA. The HSA's 
 
 ## Deductions After OBBBA
 
-Every individual deducts the larger of the standard deduction or itemized deductions. OBBBA made the larger standard deduction permanent (\$16,100 single and \$32,200 joint for 2026, indexed) and reworked several itemized deductions. It also created four temporary deductions for 2025 through 2028 that are claimed whether or not the taxpayer itemizes. Because those four are available either way, they do not change the itemize-or-not decision, but their income phase-outs matter for planning.
+Every individual deducts the larger of the standard deduction or itemized deductions. OBBBA made the larger standard deduction permanent (\$16,100 single and \$32,200 joint for 2026, and \$16,600 and \$33,200 for 2027, indexed) and reworked several itemized deductions. It also created four temporary deductions for 2025 through 2028 that are claimed whether or not the taxpayer itemizes. Because those four are available either way, they do not change the itemize-or-not decision, but their income phase-outs matter for planning.
 
 ### Temporary Deductions for 2025-2028
 
@@ -198,7 +200,7 @@ These deductions are taken after AGI, so they reduce taxable income but not AGI.
 
 | Deduction | Maximum | Phase-Out | Key Conditions |
 |---|---|---|---|
-| **Qualified tips** | \$25,000 per return | \$100 for each \$1,000 of MAGI over \$150,000 (\$300,000 MFJ) | Voluntary tips in an occupation on Treasury's list of tipped occupations, reported on a W-2, 1099, or Form 4137; not earned in a specified service trade or business |
+| **Qualified tips** | \$25,000 per return | \$100 for each \$1,000 of MAGI over \$150,000 (\$300,000 MFJ) | Voluntary tips in an occupation on Treasury's list of tipped occupations, reported on a W-2, 1099, or Form 4137; not earned in a specified service trade or business (the QBI deduction's list of fields such as health, law, and consulting) |
 | **Qualified overtime** | \$12,500 (\$25,000 MFJ) | Same as tips | Only the premium the Fair Labor Standards Act (FLSA) requires: the "half" in time-and-a-half |
 | **Car loan interest** | \$10,000 | \$200 for each \$1,000 (or part) of MAGI over \$100,000 (\$200,000 MFJ) | Loan taken out after 2024 to buy a new personal-use vehicle with final assembly in the U.S., secured by the vehicle; VIN on the return |
 | **Senior deduction** | \$6,000 per person age 65 or older | 6% of MAGI over \$75,000 (\$150,000 MFJ) | Each qualifying spouse on a joint return gets one |
@@ -241,6 +243,8 @@ Most taxpayers take the standard deduction, so the planning question is whether 
 >
 > Bunching adds \$3,400 of deductions over two years. A donor-advised fund lets Alex take the bunched deduction in Year 1 while the fund makes grants to charities over both years.
 
+[Year-End Tax Planning](./year-end-tax-planning.md#deductions-itemize-or-take-the-standard-deduction) shows how to combine bunching with a donor-advised fund and gifts of appreciated stock in a full planning case.
+
 ---
 
 ## Estimated Tax Payments
@@ -250,7 +254,7 @@ Wages come with withholding; investment income, self-employment income, and gain
 No penalty applies if the tax due after withholding is less than \$1,000. Otherwise, the taxpayer must pay, through withholding and estimates, the **required annual payment**, which is the **lesser of**:
 
 - **90%** of the current year's tax, or
-- **100%** of the prior year's tax (**110%** if prior-year AGI exceeded \$150,000, or \$75,000 for married filing separately). This safe harbor is not available if the prior tax year was shorter than 12 months.
+- **100%** of the prior year's tax (**110%** if prior-year AGI exceeded \$150,000, or \$75,000 for married filing separately). This safe harbor is not available if the prior tax year was shorter than 12 months or the taxpayer did not file a return for it.
 
 Each installment is 25% of the required annual payment, due April 15, June 15, September 15, and January 15 of the following year (moved to the next business day when a date falls on a weekend or holiday).
 
@@ -263,6 +267,8 @@ Each installment is 25% of the required annual payment, due April 15, June 15, S
 > Morgan needs \$14,000 beyond withholding, or \$3,500 per quarter. Paying under the prior-year safe harbor avoids the penalty even though Morgan will still owe \$16,000 with the return.
 
 Two tools help clients with uneven income. Withholding is treated as paid evenly through the year no matter when it was withheld, so increasing withholding in December can cure underpaid earlier installments. And the **annualized income installment method** lets a taxpayer whose income arrives late in the year (for example, a large gain in November) base each installment on the income actually earned through that quarter.
+
+For a year-end case that sizes the fourth-quarter payment and cures earlier shortfalls with December withholding, see [Year-End Tax Planning](./year-end-tax-planning.md#the-fourth-quarter-estimate).
 
 ---
 
@@ -303,42 +309,7 @@ The blueprint asks you to pick the property that minimizes the current year's ta
 
 ## Year-End Tax Planning
 
-Year-end planning is where the pieces of this chapter come together. In a typical scenario you review a client's projected income and deductions in the fall and recommend moves before December 31. The basic principle is to recognize income in the year it will be taxed at the lower rate and to take deductions in the year they save the most.
-
-| Move | When It Helps |
-|---|---|
-| **Defer income** (delay a bonus, use an installment sale, postpone a sale of appreciated property) | The client expects a lower rate next year, or deferral keeps MAGI below a phase-out |
-| **Accelerate income** (exercise options, sell appreciated property, convert to a Roth IRA) | The client expects a higher rate next year, or this year has unusually large deductions or losses |
-| **Accelerate deductions** (prepay deductible expenses, bunch charitable gifts) | This year's rate is higher, or a deduction is scheduled to shrink |
-| **Defer deductions** | Next year's rate will be higher |
-
-### Phase-Outs and Interacting Limits
-
-Many benefits shrink as MAGI rises, so a dollar of extra income can cost more than the marginal rate suggests. The statutory thresholds that come up most often:
-
-- **Child tax credit** (\$2,200 per child for 2026, indexed): reduced by \$50 for each \$1,000 of MAGI above \$200,000 (\$400,000 MFJ)
-- **Tips and overtime deductions:** phase-out starts at \$150,000 (\$300,000 MFJ)
-- **Senior deduction:** phase-out starts at \$75,000 (\$150,000 MFJ)
-- **SALT cap:** phase-down starts at \$505,000 for 2026, rising 1% a year
-- **\$25,000 rental real estate loss allowance:** phased out between \$100,000 and \$150,000 of MAGI
-
-> **Example:** Jamie (single) expects 2027 MAGI of \$165,000, including \$10,000 of qualified overtime premium. The overtime deduction is reduced by \$100 for each \$1,000 of MAGI over \$150,000: 15 × \$100 = \$1,500, leaving \$8,500. If Jamie makes an additional \$10,000 pretax 401(k) contribution, MAGI falls to \$155,000, the reduction falls to \$500, and the deduction rises to \$9,500. The contribution removes \$10,000 from taxable income directly and restores \$1,000 of overtime deduction, so it shelters \$11,000 of income in all.
-
-### Changing Tax Law
-
-The blueprint also asks how changing rates and legislation affect timing. The biggest recent change removed a deadline. Before OBBBA, the TCJA's individual rules were set to expire after 2025, and planners pulled income into 2025 to beat expected rate increases. OBBBA made those rules permanent, so that cliff is gone. The scheduled changes still in the law are narrower:
-
-- The four temporary deductions (tips, overtime, car loan interest, and the senior deduction) end after 2028.
-- The SALT cap keeps rising 1% a year through 2029 and then falls to \$10,000 in 2030. A deduction that will shrink is worth more while the higher limit applies, to the extent the payment is deductible when made.
-- The individual clean energy credits are gone: no credit for energy-efficient home improvements or residential clean energy property after 2025 (§25C and §25D), and none for clean vehicles acquired after September 30, 2025.
-
-A few provisions take effect after 2026 and, under the AICPA's six-month rule, are tested later. For example, the new credit of up to \$1,700 for contributions to scholarship granting organizations applies to tax years ending after December 31, 2026, so it should not be eligible for testing before July 1, 2027.
-
-:::warning
-
-Year-end planning questions often involve several moving parts at once: income timing, deduction timing, estimated payments, and MAGI-based phase-outs. Read the scenario carefully and identify which variable the question asks you to optimize.
-
-:::
+Year-end planning is where the pieces of this chapter come together: before December 31, you review a client's projected income and deductions and recommend moves such as deferring income, bunching charitable gifts, harvesting losses, and topping up retirement and health accounts. The principle is to recognize income in the year it is taxed at the lower effective rate, after phase-outs, and to take deductions in the year they save the most, while making sure the estimated tax safe harbors are met. [Year-End Tax Planning](./year-end-tax-planning.md) works through the projection, the timing rules and scheduled changes in the law, and a full case.
 
 ---
 
@@ -357,4 +328,4 @@ Year-end planning questions often involve several moving parts at once: income t
 | Deductions | Permanent larger standard deduction; four temporary deductions for 2025-2028; SALT cap with phase-down; 0.5% charitable floor and 2/37 limit from 2026 |
 | Estimated taxes | Lesser of 90% of current-year tax or 100% (110%) of prior-year tax |
 | Noncash charitable gifts | Give appreciated long-term property; sell loss property and give the cash |
-| Year-end planning | Income in the lower-rate year, deductions in the higher-rate year; watch phase-outs and scheduled changes |
+| Year-end planning | Income in the lower-rate year, deductions in the higher-rate year; covered in [Year-End Tax Planning](./year-end-tax-planning.md) |

@@ -31,6 +31,8 @@ A **permanent difference** is an item that is counted for book purposes but neve
 | **Employer-provided meals** at an on-site eating facility or for the employer's convenience, from 2026 | Expense | Not deductible, with limited exceptions | Add back |
 | **Fines and penalties** paid to a government | Expense | Not deductible (§162(f)) | Add back |
 | **Political contributions and lobbying** | Expense | Not deductible (§162(e)) | Add back |
+| **Interest on debt used to buy or carry tax-exempt bonds** | Expense | Not deductible (§265) | Add back |
+| **Public company pay over \$1 million** to a covered employee | Expense | Not deductible (§162(m)) | Add back the excess |
 | **Federal income tax expense** | Expense | Not deductible (§275) | Add back |
 
 The **dividends-received deduction** is also a permanent difference. Because it is a special deduction taken after the line where Schedule M-1 ends, it does not appear in the M-1 reconciliation.
@@ -52,12 +54,15 @@ A **temporary difference** arises when an item is recognized in **different year
 | **Rent received in advance** | Recognized over the lease term | Taxable when received | **Higher** than book in the year received |
 | **Installment sales** | Full gain at the time of sale | Gain recognized as payments are received (§453) | **Lower** than book in the year of sale |
 | **Organizational and start-up costs** | Expensed when incurred | \$5,000 deducted, the rest amortized over 180 months | **Higher** than book in the first year |
+| **Foreign research and experimental costs** | Expensed when incurred | Amortized over 15 years (§174) | **Higher** than book in the early years |
 | **Business interest over the §163(j) limit** | Expense | Disallowed now, carried forward indefinitely | **Higher** than book in the year disallowed |
 | **Net capital loss** | Reduces book income | Not deductible this year; carried back 3 years and forward 5 | **Higher** than book in the loss year |
 | **Charitable contributions over the 10% limit** | Expense | Carried forward 5 years | **Higher** than book in the year given |
 | **NOL carryforward** | No book deduction | Deducted in later years, up to 80% of taxable income | **Lower** than book in the carryforward year |
 
 Starting in 2026, a corporation may deduct charitable contributions only to the extent they exceed **1%** of taxable income, still subject to the 10% cap. The part below the 1% floor carries forward only from a year in which contributions also exceeded the 10% cap; otherwise it is lost, which makes it a **permanent** difference. The details are in [C Corporation](./c-corporation.md#charitable-contributions).
+
+**Domestic** research and experimental costs no longer create a difference for most corporations. For tax years beginning after 2024, §174A lets a corporation deduct them when paid or incurred, as the books expense them. From 2022 through 2024 they had to be capitalized and amortized over 5 years, so a corporation still deducting that older balance has a reversing temporary difference.
 
 > **Example:** In 2026, Panda Industries buys equipment for \$100,000 and claims 100% bonus depreciation. For the books, it depreciates the equipment straight-line over 10 years, or \$10,000 a year (assume a full year). Tax depreciation of \$100,000 exceeds book depreciation by \$90,000, so taxable income is \$90,000 lower than book income this year. That temporary difference creates a **deferred tax liability**, which reverses over the next 9 years as Panda records \$10,000 of book depreciation each year with no tax depreciation left to claim.
 
@@ -84,7 +89,7 @@ $$\text{Taxable Income} = \text{Book Income} + \text{Additions} - \text{Subtract
 > **Polar Co.** reports the following for 2026:
 >
 > | Item | Amount |
-> |---|---|
+> |---|---:|
 > | Net income per books (after tax) | \$400,000 |
 > | Federal income tax expense | \$100,000 |
 > | Tax-exempt interest income | \$15,000 |
@@ -95,7 +100,7 @@ $$\text{Taxable Income} = \text{Book Income} + \text{Additions} - \text{Subtract
 > **Schedule M-1 reconciliation:**
 >
 > | | Amount |
-> |---|---|
+> |---|---:|
 > | Net income per books | \$400,000 |
 > | **Add:** Federal income tax expense | +\$100,000 |
 > | **Add:** Life insurance premiums | +\$8,000 |
@@ -139,7 +144,8 @@ When you review an adjusted trial balance, certain accounts should prompt you to
 | Bad debt expense and allowance for doubtful accounts | Book expense versus actual write-offs | Temporary |
 | Warranty expense and warranty liability | Accruals versus payments | Temporary |
 | Deferred revenue | Whether advance payments were taxable when received | Temporary |
-| Interest expense | Whether the §163(j) limit applies | Temporary |
+| Interest expense | Whether the §163(j) limit applies (temporary) or the debt carries tax-exempt bonds (permanent) | Temporary or permanent |
+| Research and development expense | Whether any costs are for foreign research, which is amortized over 15 years | Temporary |
 | Charitable contributions | The 1% floor and 10% cap | Temporary or permanent |
 | Capital gains and losses | Whether a net capital loss must be carried over | Temporary |
 | Federal income tax expense | Not deductible | Permanent |

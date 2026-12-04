@@ -50,7 +50,7 @@ Cash that is restricted for a long-term purpose is **not** a current asset. A **
 
 ### Noncurrent Assets
 
-**Investments and funds** include equity method investments, held-to-maturity debt securities, AFS debt securities not expected to be sold within one year, sinking funds, and the cash surrender value of life insurance. Whether an AFS security is current depends on management's intent to sell it within a year, not on its maturity date.
+**Investments and funds** include equity method investments, held-to-maturity debt securities, AFS debt securities not expected to be sold within one year, sinking funds, and the cash surrender value of life insurance. Whether an AFS debt security is current depends on when management expects to turn it into cash, by selling it or collecting it at maturity, not on its original term. A 10-year bond that management plans to sell next quarter is current.
 
 **Property, plant, and equipment (PP&E)** is reported at cost less accumulated depreciation. Land is not depreciated. Companies usually present PP&E by major class, with the accumulated depreciation shown on the face of the statement or in the notes:
 
@@ -152,6 +152,12 @@ Bear Co. has current assets of \$548,000 and current liabilities of \$310,000. I
 In the **account format**, assets appear on the left and liabilities and equity on the right, mirroring the accounting equation. In the **report format**, the most common in practice, assets come first, followed by liabilities and then equity, from top to bottom.
 
 Some details are shown **parenthetically** on the face of the balance sheet, such as the allowance for credit losses, accumulated depreciation, the par value of stock, and the number of shares authorized, issued, and outstanding. Much more appears in the notes: accounting policies (for inventory, depreciation, and revenue), contingencies and guarantees, debt and lease maturities, fair value information, related party transactions, and subsequent events. The notes chapter covers these.
+
+:::tip[Errors to look for]
+
+When a simulation asks you to agree a balance sheet to a trial balance and supporting documents, the errors are usually in classification, not arithmetic. Check that the current portion of long-term debt has been moved to current liabilities, that each contra account (the allowance, accumulated depreciation, a bond discount) reduces the right account, that a bank overdraft is reported as a current liability rather than as negative cash (unless it can be offset against another account at the same bank), that dividends declared but unpaid are a liability, and that treasury stock is subtracted from equity.
+
+:::
 
 ---
 

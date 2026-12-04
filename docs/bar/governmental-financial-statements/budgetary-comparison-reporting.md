@@ -85,7 +85,7 @@ Because the schedule is RSI, it sits after the notes to the basic financial stat
 | Other financing sources (uses) | (400,000) | (400,000) | 0 | (400,000) | 0 |
 | **Net change in fund balance** | **\$1,500,000** | **\$1,500,000** | **\$0** | **\$1,670,000** | **\$170,000** |
 
-Reading the schedule tells a story. During the year the council raised the sales tax estimate by \$200,000 and added \$250,000 of appropriations, mostly for public safety and general government. Actual sales taxes still fell \$80,000 short of the revised estimate. Public works spent \$2,550,000 against a final appropriation of \$2,500,000. If appropriations are legally controlled at the function level, that \$50,000 overspending is a violation of the budget, and it is exactly the kind of significant variance the notes to RSI must explain.
+Reading the schedule tells a story. During the year the council raised the sales tax estimate by \$200,000 and added \$250,000 of appropriations, mostly for public safety and general government. Actual sales taxes still fell \$80,000 short of the revised estimate. Public works spent \$2,550,000 against a final appropriation of \$2,500,000. If appropriations are legally controlled at the function level, that \$50,000 overspending is a violation of the budget, and it is exactly the kind of significant variance the notes to RSI must explain. The notes to RSI must also disclose any excess of expenditures over appropriations in the funds presented, and if the overspending is a significant violation of finance-related legal provisions, the notes to the basic financial statements disclose it as well, with the actions taken to address it.
 
 For the final-to-actual column, a revenue variance is favorable when actual revenue **exceeds** the budget, and an expenditure variance is favorable when actual spending is **less** than the budget. GASB's own illustrations label the variance columns "over (under)" instead. Either labeling works if it is applied consistently.
 
@@ -93,7 +93,7 @@ For the final-to-actual column, a revenue variance is favorable when actual reve
 
 ## Budgetary Basis and GAAP Basis
 
-Many governments budget on a basis that differs from GAAP. Common differences include:
+Many governments budget on a basis that differs from GAAP. The most common difference involves **encumbrances**, the commitments a government records when it orders goods or services it has not yet received, such as an open purchase order ([Budgetary Accounting and Encumbrances](../governmental-transactions-and-items/budgetary-accounting-and-encumbrances.md) covers the entries). Common differences include:
 
 | Item | Budgetary Basis Treatment | GAAP (Modified Accrual) Treatment |
 |---|---|---|

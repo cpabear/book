@@ -1,6 +1,6 @@
 # Tax Planning for S Corporations
 
-S corporation planning is about keeping the benefits of pass-through treatment while working inside the rules that come with it. Most of the traps come from a corporation's C corporation past: the built-in gains tax on appreciation from before the election, and accumulated earnings and profits that can turn distributions into dividends or even end the election. The TCP blueprint asks you to project the built-in gains tax on a proposed sale, identify what happens when an election terminates, work out the tax result of contributions, distributions, and loans between the corporation and its shareholders, and evaluate the election to distribute accumulated earnings and profits before the accumulated adjustments account. This chapter builds on [S Corporations](../entity-tax-compliance/s-corporations.md) and takes those topics in turn.
+S corporation planning is about keeping the benefits of pass-through treatment while working inside the rules that come with it. Most of the traps come from a corporation's C corporation past: the built-in gains tax on appreciation from before the election, and accumulated earnings and profits that can turn distributions into dividends or even end the election. The TCP blueprint asks you to project the built-in gains tax on a proposed sale, identify what happens when an election terminates, work out the tax result of contributions, distributions, and loans between the corporation and its shareholders, and evaluate the election to distribute accumulated earnings and profits before the accumulated adjustments account. This chapter builds on [S Corporations](../entity-tax-compliance/s-corporations.md) and takes those topics in turn, adding the one planning question every owner-employee faces: how much salary to take.
 
 The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) did not change the S corporation rules. It did make the 20% qualified business income deduction permanent for tax years beginning after December 31, 2025, which keeps the S election attractive for profitable businesses whose owners would otherwise face two levels of tax in a C corporation.
 
@@ -92,10 +92,14 @@ A contribution of property to an S corporation follows §351, exactly as for a C
 | Property | Planning point |
 |---|---|
 | **Appreciated property** | The gain is deferred, and the corporation takes a carryover basis; when it sells, the gain passes through to **all** shareholders by ownership |
-| **Property worth less than its basis** | No loss is recognized; selling it first lets the shareholder deduct the loss |
+| **Property worth less than its basis** | No loss is recognized; selling it to an unrelated buyer first lets the shareholder deduct the loss |
 | **Mortgaged property** | The liability reduces stock basis, and gain results if liabilities exceed the basis of the property contributed |
 
 The first row is the important difference from a partnership. A partnership allocates built-in gain on contributed property back to the contributing partner under §704(c). An S corporation has no such rule: every item passes through in proportion to stock ownership. If one shareholder contributes appreciated property and the corporation sells it, all shareholders share the gain, so the owners should account for the built-in gain when they set the number of shares issued, or use a sale instead of a contribution.
+
+### Distributing Property
+
+A distribution of property is taxed as if the S corporation sold it. Gain on appreciated property is recognized and passes through to the shareholders. A loss on property worth less than its basis is never recognized, and the shareholder takes an FMV basis, so the loss disappears. [S Corporations](../entity-tax-compliance/s-corporations.md#distributions-of-noncash-property) shows how the gain and the distribution adjust stock basis. Two planning points follow. Sell loss property and distribute the cash, so the shareholders get the deduction. And within the recognition period, distributing an asset that had built-in gain at conversion triggers the BIG tax just as selling it would.
 
 ### Distributions From AAA and AE&P
 
@@ -134,9 +138,17 @@ A back-to-back loan must have substance: the shareholder must be personally liab
 
 ### Repaying a Shareholder Loan
 
-If losses have reduced debt basis, repaying the loan produces gain equal to the repayment minus the reduced debt basis. Net income in a later year restores debt basis first, so the timing of a repayment matters.
+If losses have reduced debt basis, repaying the loan produces gain. A full repayment produces gain equal to the repayment minus the reduced debt basis, and a partial repayment produces gain in the same proportion (see [S Corporation](../../reg/taxation-of-entities/s-corporation.md#repayment-of-a-shareholder-loan-with-reduced-basis) in REG). The gain is capital if the loan is evidenced by a note and ordinary if it is an open account. Net income restores debt basis before stock basis, and income for the year of a repayment restores it before the repayment is measured, so the timing of a repayment matters.
 
-> **Example:** Dana lent \$50,000 to Panda Industries, an S corporation, and losses have reduced her debt basis to \$15,000. If Panda repays the full loan now, Dana recognizes a **\$35,000 gain** (\$50,000 - \$15,000). If Panda first allocates \$35,000 of net income to her, that income restores her debt basis to \$50,000, and the repayment is then tax-free.
+> **Example:** Dana lent \$50,000 to Panda Industries, an S corporation, and losses have reduced her debt basis to \$15,000. If Panda repays the full loan now, Dana recognizes a **\$35,000 gain** (\$50,000 - \$15,000), capital if the loan is evidenced by a note. If Panda first allocates \$35,000 of net income to her, that income restores her debt basis to \$50,000, and the repayment is then tax-free.
+
+### Reasonable Compensation
+
+A shareholder who works in the business must be paid a **reasonable salary** before taking distributions (see [S Corporation](../../reg/taxation-of-entities/s-corporation.md#compensation-issues) in REG). The salary is wages: the corporation deducts it, and the corporation and the shareholder each pay FICA, 15.3% in total below the Social Security wage base. Distributions and the rest of the pass-through income bear no payroll or self-employment tax. That gap is the S corporation's main payroll tax advantage over a partnership or sole proprietorship, and it is why the IRS treats distributions as wages when an owner-employee takes too little salary.
+
+The QBI deduction pulls the other way, but only partly. Wages paid to a shareholder are not qualified business income, so a higher salary shrinks the deduction. Above the income threshold, though, the deduction is limited by the W-2 wages the business pays, including the owner's own salary, so a salary set too low can also cut it.
+
+> **Example:** Jordan owns all of Polar Inc., an S corporation, and works in it full time. Polar earns \$200,000 before paying him, and comparable businesses would pay \$80,000 for his work. If Polar pays him an \$80,000 salary, the salary bears \$12,240 of FICA (15.3% × \$80,000, half paid by Polar, which deducts its share), and the rest of the income passes through free of payroll and self-employment tax. If Polar pays no salary and distributes everything, the IRS can treat \$80,000 of the distributions as wages and assess the payroll taxes, plus penalties and interest. As a sole proprietor, Jordan would owe self-employment tax on the business's net earnings, not just on a salary.
 
 ---
 
@@ -176,7 +188,9 @@ Because the window is short, plan the AAA distributions and any contributions ne
 | Termination events | Revocation with more than 50% consent, failing to qualify, or 3 years of excess passive income with AE&P |
 | After termination | S and C short years; 5-year wait to re-elect; relief for inadvertent terminations |
 | Contributions | §351 applies; no §704(c) equivalent, so gain on contributed property is shared by all shareholders |
+| Property distributions | Gain recognized and passed through; no loss, so sell loss property first; BIG tax applies within the recognition period |
 | AAA and AE&P | Default order is AAA first; the §1368(e)(3) or deemed dividend election purges AE&P |
 | Loans | Direct and back-to-back loans create debt basis; guarantees do not until paid |
-| Loan repayments | Gain to the extent repayment exceeds reduced debt basis; net income restores debt basis first |
+| Loan repayments | Gain to the extent repayment exceeds reduced debt basis (proportionate for a partial repayment); net income restores debt basis first |
+| Reasonable compensation | Salary bears FICA and is not QBI; distributions bear neither payroll nor self-employment tax; too little salary invites recharacterization |
 | PTTP | About 1 year to take AAA distributions tax-free and deduct suspended losses against stock basis |

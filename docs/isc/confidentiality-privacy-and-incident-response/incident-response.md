@@ -17,6 +17,8 @@ Security tools record millions of occurrences, and nearly all of them are harmle
 
 Every incident begins as one or more events, but few events become incidents. A firewall blocking a port scan is an event: the control worked and nothing was compromised. Malware that runs on a laptop and begins contacting an outside server is an incident.
 
+The AICPA's Trust Services Criteria, which a SOC 2® examination uses, word the distinction a little differently. Their **security event** is narrower: an occurrence, arising from actual or attempted unauthorized access or use, that impairs or could impair the availability, integrity, or confidentiality of information or systems. A **security incident** is "a security event that requires action on the part of an entity in order to protect information assets and resources." Three common criteria trace the path from event to recovery: under **CC7.3** the entity evaluates security events to find those that could cause, or have caused, it to miss its objectives (its security incidents); under **CC7.4** it responds to them through a defined incident response program; and under **CC7.5** it recovers from them. Under either vocabulary, the test is the same: an incident is an event that threatens the entity's information or objectives and calls for a response.
+
 Organizations decide whether to escalate an event using defined criteria: its actual or likely **impact** on confidentiality, integrity, or availability; its **scope** (how many systems, users, or records); the **sensitivity** of the data involved; whether it could trigger **legal notification** duties; and its **business impact**. Incidents are then given a severity level that sets the speed of the response. A typical scheme:
 
 | Level | Description | Example | Response |
@@ -101,11 +103,14 @@ Many incidents trigger legal duties to notify regulators or affected people with
 | Regime | Who Is Notified | Deadline |
 |---|---|---|
 | **GDPR** | The supervisory authority; affected individuals when the risk to them is high | Authority within 72 hours of becoming aware, unless the breach is unlikely to result in a risk to individuals; individuals without undue delay |
-| **HIPAA Breach Notification Rule** | Affected individuals, HHS, and in larger breaches the media | Individuals without unreasonable delay and within 60 days of discovery |
+| **HIPAA Breach Notification Rule** | Affected individuals, HHS, and, when more than 500 residents of a state are affected, the media | Individuals and the media without unreasonable delay and within 60 days of discovery; HHS at the same time if 500 or more people are affected, otherwise within 60 days after the end of the calendar year |
 | **SEC rules for public companies** | Investors, through a Form 8-K filing | Within four business days after the company determines the incident is material |
-| **SEC Regulation S-P** (broker-dealers, investment advisers, and other covered financial firms) | Affected individuals whose sensitive customer information was involved | As soon as practicable, and within 30 days |
+| **SEC Regulation S-P** (broker-dealers, investment advisers, and other covered financial firms) | Affected individuals whose sensitive customer information was involved | As soon as practicable, and within 30 days of becoming aware of the breach |
+| **FTC Safeguards Rule** (nonbank financial institutions under the Gramm-Leach-Bliley Act, including tax preparers) | The FTC, when unencrypted information about 500 or more consumers is involved | As soon as possible, and within 30 days of discovery |
 | **State breach notification laws** | Affected residents, and often the state attorney general | Varies by state |
 | **Cyber insurance policy** | The insurer | As the policy requires, often immediately |
+
+Of these regimes, only the GDPR (whose breach notice rules sit in Articles 33 and 34) and HIPAA (45 CFR 164.400-164.414) fall within the sections of the ISC References. Know their deadlines; treat the rest of the table as background for how a real plan is built.
 
 :::note[SEC Cybersecurity Disclosure Rules]
 
@@ -126,7 +131,16 @@ The most widely taught model of the response itself comes from NIST's *Computer 
 | **3. Containment, eradication, and recovery** | Limit the damage, remove the threat, and restore operations | Isolate affected systems, preserve evidence, remove malware, close the vulnerability, restore from clean backups, verify systems before returning them to service |
 | **4. Post-incident activity** | Learn and improve | Hold a lessons-learned review, write the incident report, fix control gaps, update the plan and detection rules |
 
-NIST replaced Revision 2 in 2025 with a Revision 3 that organizes its incident response recommendations around the six functions of the Cybersecurity Framework 2.0 (Govern, Identify, and Protect cover readiness; Detect, Respond, and Recover cover the incident itself). The four-phase model remains the standard way textbooks describe the work, and the two map onto each other closely.
+In April 2025 NIST replaced Revision 2 with Revision 3, *Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile*. Revision 3 treats incident response as part of everyday cybersecurity risk management rather than a separate cycle, and organizes it around the six functions of the NIST Cybersecurity Framework (CSF) 2.0. Govern, Identify, and Protect are the preparation layer, broader risk management activities that also support incident response. Detect, Respond, and Recover are the incident response itself. Lessons learned from every function feed the Improvement category of Identify, at any time rather than only after an incident closes. NIST maps the old phases to the functions this way:
+
+| Revision 2 Phase | CSF 2.0 Functions in Revision 3 |
+|---|---|
+| Preparation | Govern, Identify, Protect |
+| Detection and analysis | Detect |
+| Containment, eradication, and recovery | Respond, Recover |
+| Post-incident activity | Identify (its Improvement category) |
+
+The four-phase model remains the standard way textbooks describe the work, so expect either vocabulary in a question.
 
 **Example:** **Illini Entertainment** notices unusual queries against its customer data table (detection and analysis). The team isolates the database server from the network (containment), finds that an attacker exploited an unpatched SQL injection flaw and patches it (eradication), and restores verified clean data from backups (recovery). The lessons-learned review leads to automated patching for all database servers (post-incident activity).
 
@@ -168,7 +182,7 @@ Common findings, and why they matter:
 | Cyber insurance | Transfers part of an incident's financial impact; first-party and third-party coverage; required controls and exclusions matter |
 | Incident response plan | Roles, responsibilities, methods, steps, communication, timelines, documentation, and post-incident review |
 | Notification deadlines | GDPR 72 hours; HIPAA within 60 days; SEC Form 8-K four business days after a materiality determination; state laws vary |
-| Response phases | Preparation; detection and analysis; containment, eradication, and recovery; post-incident activity |
+| Response phases | Preparation; detection and analysis; containment, eradication, and recovery; post-incident activity; SP 800-61 Rev. 3 maps them to the CSF 2.0 functions |
 | Testing compliance | Trace actual incidents through the plan; check timing, notifications, documentation, and lessons learned |
 
 ---

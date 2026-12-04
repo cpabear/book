@@ -1,6 +1,6 @@
 # Modified Cash Basis and Other Special Purpose Frameworks
 
-Not every set of financial statements follows U.S. GAAP. A small business that answers to one bank and its owners may find full GAAP more expensive than it is worth, and a company whose lender only wants to see the numbers from its tax return can simply report on that basis. **Special purpose frameworks** are bases of accounting other than GAAP, described in AU-C Section 800 of the auditing standards: the **cash basis**, the **modified cash basis**, the **income tax basis**, **regulatory** bases, and **contractual** bases. They are often called by their older name, **other comprehensive bases of accounting (OCBOA)**. FAR tests four skills here: choosing the right statement titles, preparing cash and modified cash basis statements, converting cash basis amounts to the accrual basis, and preparing income tax basis statements. The chapter takes them in that order.
+Not every set of financial statements follows U.S. GAAP. A small business that answers to one bank and its owners may find full GAAP more expensive than it is worth, and a company whose lender only wants to see the numbers from its tax return can simply report on that basis. **Special purpose frameworks** are bases of accounting other than GAAP, described in AU-C Section 800 of the auditing standards: the **cash basis** (including the **modified cash basis**), the **income tax basis**, **regulatory** bases, **contractual** bases, and **other** bases that apply a definite set of logical, reasonable criteria to all material items. The cash, tax, regulatory, and other bases are often called by their older name, **other comprehensive bases of accounting (OCBOA)**. FAR tests four skills here: choosing the right statement titles, preparing cash and modified cash basis statements, converting cash basis amounts to the accrual basis, and preparing income tax basis statements. The chapter takes them in that order.
 
 ## Presentation Rules and Statement Titles
 
@@ -110,7 +110,7 @@ On the accrual basis, Kodiak would also accrue interest on the note. If the note
 
 ## Income Tax Basis
 
-**Income tax basis** statements use the same methods the entity uses to file its federal income tax return, either the **cash method** or the **accrual method** of tax accounting. Owners and lenders of closely held businesses often prefer them because they are cheap to prepare and tie directly to the return.
+**Income tax basis** statements use the same methods the entity uses to file its federal income tax return, either the **cash method** or the **accrual method** of tax accounting. Owners and lenders of closely held businesses often prefer them because they are cheap to prepare and tie directly to the return. Statements on the tax cash method look much like modified cash basis statements: revenue when collected and expenses when paid, except that equipment is capitalized and recovered through tax depreciation, as tax law requires. Statements on the tax accrual method look more like GAAP statements.
 
 Several items differ from GAAP, and the differences are the usual exam questions:
 

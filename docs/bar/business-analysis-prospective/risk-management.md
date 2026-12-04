@@ -2,7 +2,7 @@
 
 Every strategy carries risk. A new product may not sell, a key supplier may fail, interest rates may jump, or a customer may never pay. **Risk management** is the discipline of identifying such events, judging how likely and how serious they are, and deciding what to do about them. The goal is not to eliminate risk, which would mean doing nothing, but to keep it within limits the organization has chosen so it can pursue its strategy with confidence.
 
-The BAR section tests the COSO Enterprise Risk Management (ERM) framework, including its application to environmental, social, and governance (ESG) risks, along with practical tools: strategies for mitigating financial risks, approaches to managing working capital, SWOT analysis, and the effect of a proposed transaction on key performance measures. This chapter covers them in that order.
+The BAR section tests the COSO Enterprise Risk Management (ERM) framework, including its application to environmental, social, and governance (ESG) risks, along with practical tools: strategies for mitigating financial risks, SWOT analysis, and the effect of a proposed transaction on key performance measures. This chapter covers them in that order. The blueprint also lists strategies for managing working capital with these topics; a short section here introduces them, and [Working Capital Management](./working-capital-management.md) covers them in full.
 
 ---
 
@@ -36,7 +36,9 @@ Risk appetite and tolerance work at different levels. The board sets the **risk 
 
 ## The COSO ERM Framework (2017)
 
-The Committee of Sponsoring Organizations of the Treadway Commission (COSO) published *Enterprise Risk Management: Integrating with Strategy and Performance* in 2017. Its central message is in the title. Risk is managed as part of setting and carrying out strategy, not as a separate compliance exercise. The framework's purpose is to help an organization create, preserve, and realize value by considering risk when it chooses a strategy and when it measures performance. (COSO's separate *Internal Control* framework addresses the narrower subject of internal control over operations, reporting, and compliance.)
+The Committee of Sponsoring Organizations of the Treadway Commission (COSO) published *Enterprise Risk Management: Integrating with Strategy and Performance* in 2017. Its central message is in the title. Risk is managed as part of setting and carrying out strategy, not as a separate compliance exercise. The framework's purpose is to help an organization create, preserve, and realize value by considering risk when it chooses a strategy and when it measures performance. COSO accordingly defines ERM as "the culture, capabilities, and practices, integrated with strategy-setting and its performance, that organizations rely on to manage risk in creating, preserving, and realizing value." ERM is not a department or a checklist; it is how the whole organization makes decisions. (COSO's separate *Internal Control* framework addresses the narrower subject of internal control over operations, reporting, and compliance.)
+
+COSO lists the benefits an organization can expect: a wider range of opportunities, risks identified and managed entity-wide, more positive outcomes with fewer negative surprises, less variability in performance, better deployment of resources, and greater resilience (the ability to anticipate and respond to change).
 
 ### Five Components and Twenty Principles
 
@@ -151,77 +153,7 @@ Liquidity risk is the risk that an entity cannot meet its obligations as they co
 
 ## Working Capital Management
 
-**Working capital** is current assets minus current liabilities. Managing it is a balancing act. Too little, and the entity risks missing payments. Too much, and cash sits idle when it could be earning a return.
-
-$$
-\text{Working Capital} = \text{Current Assets} - \text{Current Liabilities}
-$$
-
-### Aggressive and Conservative Strategies
-
-The blueprint asks you to compare strategies for managing working capital. They differ in how much the entity holds in current assets and how it finances them.
-
-| Strategy | Current Assets Held | Financing | Result |
-|---|---|---|---|
-| **Conservative** | Ample cash and inventory | Long-term funds finance even some seasonal needs | Lower liquidity risk, lower return (more idle, costly funds) |
-| **Matching (hedging)** | Moderate | Maturity of financing matched to the life of the asset: short-term debt for seasonal needs, long-term funds for permanent needs | Balanced risk and return |
-| **Aggressive** | Lean cash and inventory | Short-term debt finances even some permanent needs | Higher return, higher liquidity and refinancing risk |
-
-### Cash Conversion Cycle
-
-The **cash conversion cycle (CCC)** measures the number of days between paying suppliers for inventory and collecting cash from customers. A shorter cycle means the entity gets its cash back sooner and needs less financing.
-
-$$
-\text{CCC} = \text{DSO} + \text{DIO} - \text{DPO}
-$$
-
-DSO is days sales outstanding (the collection period for receivables), DIO is days inventory outstanding (also called days in inventory), and DPO is days payable outstanding (the time taken to pay suppliers).
-
-**Example: Cub Entertainment**
-
-| Metric | Calculation | Days |
-|---|---|---|
-| DSO | (\$400,000 receivables ÷ \$6,000,000 revenue) × 365 | 24.3 |
-| DIO | (\$500,000 inventory ÷ \$3,600,000 COGS) × 365 | 50.7 |
-| DPO | (\$300,000 payables ÷ \$3,600,000 COGS) × 365 | 30.4 |
-| **CCC** | 24.3 + 50.7 - 30.4 | **44.6** |
-
-Cub Entertainment's cash is tied up for about 45 days. It can shorten the cycle by collecting faster, holding less inventory, or paying suppliers more slowly. Each lever has a cost, as the next three topics show.
-
-### Receivables
-
-| Approach | Description | Trade-Off |
-|---|---|---|
-| **Tighter credit policy** | Stricter credit standards and shorter terms | Fewer bad debts, but possibly lower sales |
-| **Looser credit policy** | More lenient terms to attract customers | More sales, but higher bad debts and DSO |
-| **Factoring** | Selling receivables to a third party at a discount | Immediate cash, at the cost of the discount |
-| **Early payment discounts** | Terms such as 2/10, net 30 | Faster collection, but less cash per dollar of sales |
-
-### Inventory
-
-| Strategy | Description | Best For |
-|---|---|---|
-| **Economic order quantity (EOQ)** | The order size that minimizes total ordering and holding costs | Stable demand |
-| **Just-in-time (JIT)** | Inventory arrives just when needed, so little is held | Reliable suppliers and predictable demand |
-| **Safety stock** | Extra inventory held as a buffer | Volatile demand or unreliable supply |
-
-$$
-EOQ = \sqrt{\frac{2DS}{H}}
-$$
-
-$D$ is annual demand in units, $S$ is the cost of placing one order, and $H$ is the cost of holding one unit for a year. If annual demand is 10,000 units, each order costs \$50, and holding a unit costs \$4 a year, the EOQ is $\sqrt{2 \times 10{,}000 \times 50 \div 4} = \sqrt{250{,}000} = 500$ units.
-
-### Payables
-
-Paying suppliers later keeps cash in the business longer, but it can cost more than it appears to, because it often means giving up an early payment discount.
-
-**Example (Kodiak Partners):** A supplier offers Kodiak Partners terms of 2/10, net 30: a 2% discount for paying within 10 days, otherwise the full amount in 30 days. Skipping the discount means paying 2% more to keep the money for 20 extra days. The annualized cost is:
-
-$$
-\text{Annualized Cost} = \frac{\text{Discount \%}}{1 - \text{Discount \%}} \times \frac{365}{\text{Full Period} - \text{Discount Period}} = \frac{0.02}{0.98} \times \frac{365}{20} \approx 37.2\%
-$$
-
-That is an expensive source of credit. Kodiak should take the discount if it has the cash, or if it can borrow for less than 37.2%. Stretching payments beyond the agreed terms is not a sustainable strategy: it damages supplier relationships, may trigger penalties, and can disrupt supply.
+Managing working capital is liquidity risk management in daily practice: deciding how much to hold in cash, receivables, and inventory, how quickly to pay suppliers, and how to finance the difference. The blueprint asks you to compare strategies for doing it, and the [Working Capital Management](./working-capital-management.md) chapter does so with one company's numbers, covering conservative, matching, and aggressive strategies, the cash conversion cycle, credit policy, factoring and bank lines, inventory models, and the cost of skipping a trade discount.
 
 ---
 

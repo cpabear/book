@@ -14,7 +14,7 @@ This page explains what the 2027 blueprint covers, how this part of the book is 
 
 The REG exam is **4 hours** long and contains **72 multiple-choice questions (MCQs)** and **8 task-based simulations (TBSs)**. MCQs and TBSs each count for **50%** of the score. The questions come in five testlets: two of 36 MCQs each, then three of simulations (2, 3, and 3 TBSs). REG is one of three Core sections, alongside AUD (Auditing and Attestation) and FAR (Financial Accounting and Reporting); every candidate passes all three, plus one Discipline section.
 
-Core sections can be scheduled year-round. In 2027 the exam moves to a new delivery platform: no exams are given July 1-11, 2027, and testing resumes July 12, 2027.
+Core sections can be scheduled year-round. In 2027 the exam moves to a new delivery platform: no exams are given July 1-11, 2027, and testing resumes July 12, 2027. For about a year after the launch, scores are released on an adjusted, roughly quarterly schedule.
 
 :::
 
@@ -43,7 +43,7 @@ REG tests the first three skill levels. Remembering and Understanding is concent
 
 :::note[Testing in 2026?]
 
-You can use this book as is. The REG blueprint structure, content areas, and weights for 2027 are the same as for 2026. The tax law tested is also the same: the provisions of the One Big Beautiful Bill Act (OBBBA, P.L. 119-21) with 2024 or 2025 effective dates have been eligible for testing since July 1, 2026, and this book teaches that law. The 2027 change is mainly that the capital gains task now names digital assets (alongside stocks and bonds) as an example of an investment whose sale you may need to report. For a section-by-section summary, see the [2027 blueprint guide](/blueprint/2027).
+You can use this book as is. The REG blueprint structure, content areas, and weights for 2027 are the same as for 2026. The only change to a task is that the capital gains task now names digital assets (alongside stocks and bonds) as an example of an investment whose sale you may need to report. The tax law tested is also largely the same: the provisions of the One Big Beautiful Bill Act (OBBBA, P.L. 119-21) with 2024 or 2025 effective dates have been eligible for testing since July 1, 2026, and this book teaches that law. Later changes become eligible on the schedule described below. For a section-by-section summary, see the [2027 blueprint guide](/blueprint/2027).
 
 :::
 
@@ -51,9 +51,13 @@ You can use this book as is. The REG blueprint structure, content areas, and wei
 
 The REG blueprint lists a few assumptions that shape how this book teaches tax:
 
-- **Indexed amounts are not tested.** Candidates are not expected to know rates, amounts, or limits that are indexed to inflation. This book teaches the mechanics and, when an indexed figure helps, gives it once with its year. Amounts fixed in the statute (such as the \$3,000 capital loss limit) are fair game.
+- **Indexed amounts are not tested.** Candidates are not expected to know rates, amounts, or limits that are indexed to inflation. This book teaches the mechanics and, when an indexed figure helps, gives it once, with its 2026 and 2027 values. Amounts fixed in the statute (such as the \$3,000 capital loss limit) are fair game.
 - **Wages exclude tips and overtime.** Unless a question says otherwise, references to an individual's wages or compensation do not include overtime or tips.
 - **Current year, current law.** Absent other facts, assume transactions happened in the current year and apply the most recent tax law that is eligible for testing.
+
+When does a new law become eligible? Under the AICPA's policy on new pronouncements, a change to the Internal Revenue Code or Treasury regulations is eligible for testing in the calendar quarter that begins six months after the later of its effective date or its enactment date. A change to other federal law follows the same six-month rule from its effective date, and a change to a uniform act, such as the UCC, becomes eligible in the calendar quarter that begins one year after a majority of jurisdictions adopt it. Once a change is eligible, the rule it replaced is no longer tested. OBBBA, enacted July 4, 2025, got a special rule: every provision with a 2024 or 2025 effective date (which the AICPA reads to include provisions effective on enactment and for tax years beginning after December 31, 2025) became eligible on July 1, 2026, and its other provisions follow the normal six-month rule.
+
+The same rule decides which year's inflation-indexed amounts you will see. A REG question supplies any indexed amount it needs, such as a standard deduction or a phase-out threshold, so you do not have to memorize them. The IRS published most of the 2027 amounts in Rev. Proc. 2026-35 on November 5, 2026. They apply to tax years beginning in 2027, so they become eligible in the quarter that begins July 1, 2027, which, because of the July 1-11 testing pause, means from July 12, 2027. Exams from January 1 through June 30, 2027 use the 2026 amounts. That is why, wherever this book states an indexed figure, it gives both years, such as the Section 179 limit of \$2,560,000 for 2026 and \$2,640,000 for 2027.
 
 ---
 
@@ -86,7 +90,7 @@ The **Uniform Commercial Code (UCC) Article 2** governs the sale of goods and re
 
 ### Federal Taxation of Property Transactions
 
-These chapters cover **basis** (purchased, gifted, inherited, and converted property, stock acquired in a wash sale, and intangibles such as start-up costs), the **character** of gains and losses, including digital assets, and **cost recovery** under MACRS, Section 179, bonus depreciation, and Section 197 amortization. Dispositions of business property (Sections 1231, 1245, and 1250), like-kind exchanges, and installment sales are tested in TCP rather than REG.
+These chapters cover **basis** (purchased, gifted, inherited, and converted property, stock acquired in a wash sale, and intangibles such as start-up costs), the **character** of gains and losses, including digital assets, and **cost recovery** under MACRS, Section 179, bonus depreciation, and Section 197 amortization. [Review Exercise: Depreciation Schedule](./property-transactions/reviewing-a-depreciation-schedule.md) applies the cost recovery rules to a draft 2026 schedule, working through the software's messages on conventions, bonus depreciation, Section 179, listed property, and amortization. Dispositions of business property (Sections 1231, 1245, and 1250), like-kind exchanges, and installment sales are tested in TCP rather than REG.
 
 :::caution[Common Trap]
 
@@ -99,8 +103,9 @@ When a donor gives property whose fair market value (FMV) is *below* the donor's
 Individual taxation follows Form 1040 from gross income to the final tax:
 
 - **Gross income:** wages, interest, dividends, business income, capital gains, retirement income, and the main exclusions (municipal bond interest, life insurance proceeds, gifts, and inheritances)
-- **Adjustments and deductions:** above-the-line deductions, the standard deduction, itemized deductions (including the state and local tax cap, which OBBBA raised to \$40,000 for 2025 with a phase-down at higher incomes), the QBI deduction, and the temporary 2025-2028 deductions for qualified tips, qualified overtime, car loan interest, and seniors
+- **Adjustments and deductions:** above-the-line deductions, the standard deduction, itemized deductions (including the state and local tax cap, which OBBBA raised to \$40,000 for 2025 and \$40,400 for 2026, with a phase-down at higher incomes), the charitable changes that start in 2026 (a 0.5%-of-AGI floor for itemizers and a deduction for non-itemizers), the QBI deduction, and the temporary 2025-2028 deductions for qualified tips, qualified overtime, car loan interest, and seniors
 - **Loss limitations, filing status, tax, and credits:** capital loss limits, basis limits for pass-through losses, filing status and dependents, refundable and nonrefundable credits, the net investment income tax, and estimated tax safe harbors
+- **[Review Exercise: Form 1040](./taxation-of-individuals/reviewing-form-1040.md):** two prepared 2026 returns with the software's diagnostic and validation messages, worked through to corrected gross income, AGI, taxable income, and losses, the review tasks the blueprint tests at the Analysis level
 
 ### Federal Taxation of Entities
 
@@ -141,7 +146,7 @@ REG rewards a structured plan because its two halves, law and tax, use different
    - *Kodiak Partners* hires a bookkeeper who sets her own hours and uses her own software. Is she an employee or an independent contractor?
 4. **Memorize the fixed numbers.** Focus on amounts written into the law, not indexed ones:
    - Statute of Frauds for goods: **\$500** (UCC)
-   - General assessment period for tax: **3 years** from filing
+   - General assessment period for tax: **3 years** from the later of filing or the due date
    - Omission of more than 25% of gross income: **6 years**
    - Accuracy-related penalty: **20%** of the underpayment
    - Civil fraud penalty: **75%** of the underpayment

@@ -2,7 +2,7 @@
 
 Gross income is where every individual return begins. IRC §61 defines it as "all income from whatever source derived," so the working rule is simple: an increase in wealth is taxable unless a specific provision excludes it. That is why the exam's gross income questions are mostly about the exceptions.
 
-This chapter starts with who must file, then works through the inclusions the exam tests most, the rules for capital gains (including digital assets), the major exclusions, the doctrines that decide whose income it is and when, and the final return in the year of death. It reflects the One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025), whose provisions with 2024 or 2025 effective dates have been eligible for REG testing since July 1, 2026. Filing status and the dependency tests are covered in the next chapter, [Filing Status and Dependency](./filing-status.md).
+This chapter starts with who must file, then works through the inclusions the exam tests most, the rules for capital gains (including digital assets), the major exclusions, the doctrines that decide whose income it is and when, and the final return in the year of death. It reflects the One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025), whose provisions with 2024 or 2025 effective dates have been eligible for REG testing since July 1, 2026. Filing status and the dependency tests are covered in the next chapter, [Filing Status and Dependency](./filing-status.md). [Review Exercise: Form 1040](./reviewing-form-1040.md) applies these rules to a prepared return and its source documents.
 
 ---
 
@@ -37,11 +37,11 @@ A fringe benefit is taxable compensation unless a specific section excludes it. 
 | Employer-paid health insurance and medical reimbursements (§§105, 106) | Fully excluded |
 | Group-term life insurance (§79) | Cost of the first \$50,000 of coverage |
 | Dependent care assistance (§129) | \$5,000 a year, rising to \$7,500 (\$3,750 MFS) starting in 2026 |
-| Educational assistance (§127) | \$5,250 a year, including employer payments on the employee's student loans (made permanent by OBBBA) |
-| Qualified transportation: transit passes and parking (§132(f)) | Indexed monthly limit (\$340 for 2026) |
+| Educational assistance (§127) | \$5,250 a year, indexed for inflation starting in 2027 (\$5,400 for 2027), including employer payments on the employee's student loans (made permanent by OBBBA) |
+| Qualified transportation: transit passes and parking (§132(f)) | Indexed monthly limit (\$340 for 2026, \$350 for 2027) |
 | No-additional-cost services, employee discounts, working condition and de minimis fringes (§132) | Excluded |
 | Meals and lodging on the employer's premises for the employer's convenience (§119) | Excluded |
-| Employer contributions to a Trump account (§128) | Up to \$2,500 a year per employee, starting in 2026 |
+| Employer contributions to the Trump account of an employee or the employee's dependent (§128) | Up to \$2,500 a year per employee, starting in 2026 |
 
 OBBBA also permanently ended two exclusions. Bicycle commuting reimbursements are now taxable, and so are moving expense reimbursements, except for members of the Armed Forces and certain intelligence-community employees.
 
@@ -65,13 +65,13 @@ Interest on bank accounts, certificates of deposit, corporate bonds, and U.S. Tr
 
 Rental income is included in gross income and reduced by rental expenses such as mortgage interest, property taxes, insurance, repairs, and depreciation. A net rental loss is generally passive.
 
-> **Example:** Kodiak Inc.'s sole shareholder owns a duplex that produces \$18,000 of rent and \$22,000 of deductible expenses, a \$4,000 loss. Because the owner actively participates and has AGI under \$100,000, the loss can offset nonpassive income under the \$25,000 rental allowance described in [Loss Limitations](./loss-limitations.md).
+> **Example:** Kodiak Inc.'s sole shareholder owns a duplex that produces \$18,000 of rent and \$22,000 of deductible expenses, a \$4,000 loss. Because the owner actively participates and has modified AGI under \$100,000, the loss can offset nonpassive income under the \$25,000 rental allowance described in [Loss Limitations](./loss-limitations.md).
 
 ---
 
 ## Retirement Income and Social Security
 
-Distributions from a traditional IRA, a 401(k), or a pension are ordinary income, except for any part that returns the taxpayer's after-tax contributions (basis). A **qualified Roth distribution** (the account has been open at least 5 years and the owner is 59½ or older, disabled, or deceased) is entirely tax free. A distribution before age 59½ generally also carries a 10% additional tax, with exceptions for death, disability, and a series of substantially equal periodic payments, among others. A rollover completed within 60 days is not taxable.
+Distributions from a traditional IRA, a 401(k), or a pension are ordinary income, except for any part that returns the taxpayer's after-tax contributions (basis). A **qualified Roth distribution** (the account has been open at least 5 years and the owner is 59½ or older, disabled, or deceased, or, for a Roth IRA, uses up to \$10,000 for a first-time home purchase) is entirely tax free. A distribution before age 59½ generally also carries a 10% additional tax, with exceptions for death, disability, and a series of substantially equal periodic payments, among others. A rollover completed within 60 days is not taxable.
 
 **Social Security benefits** are partly taxable once **provisional income** (AGI before the benefits, plus tax-exempt interest, plus half of the benefits) passes a base amount. The base amounts are fixed by statute:
 
@@ -99,7 +99,7 @@ An MFS filer who lived with his or her spouse at any time during the year has a 
 
 > **Example:** Dana is injured in a car accident and receives \$300,000 of compensatory damages for her injuries plus \$100,000 of punitive damages. She excludes the \$300,000 and includes the \$100,000 in gross income.
 
-**Discharge of indebtedness.** When a lender forgives debt, the borrower generally has gross income equal to the amount forgiven. The main exclusions apply when the debt is discharged in a Title 11 bankruptcy; when the taxpayer is insolvent (to the extent of the insolvency); for qualified farm debt or qualified real property business debt; and for qualified principal residence debt within the dates Congress has set. Student loans discharged because of the student's death or total and permanent disability are permanently excluded starting in 2026, but the broader exclusion for most other student loan discharges ended after 2025. A taxpayer who excludes canceled debt generally reduces tax attributes such as NOLs and basis.
+**Discharge of indebtedness.** When a lender forgives debt, the borrower generally has gross income equal to the amount forgiven. The main exclusions apply when the debt is discharged in a Title 11 bankruptcy; when the taxpayer is insolvent (to the extent of the insolvency); for qualified farm debt or qualified real property business debt; and for qualified principal residence debt, but only if it was discharged before 2026 or under a written arrangement entered into before 2026. Student loans discharged because of the student's death or total and permanent disability are permanently excluded starting in 2026, but the broader exclusion for most other student loan discharges ended after 2025. A taxpayer who excludes canceled debt generally reduces tax attributes such as NOLs and basis.
 
 > **Example:** Ivan owes \$200,000 on a business loan, and the lender accepts \$150,000 in full settlement, canceling \$50,000. Just before the discharge, Ivan has assets of \$500,000 and liabilities of \$600,000, so he is insolvent by \$100,000. Because his insolvency exceeds the \$50,000 discharged, he excludes the entire \$50,000.
 

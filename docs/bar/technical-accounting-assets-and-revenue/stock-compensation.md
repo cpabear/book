@@ -1,12 +1,12 @@
 # Stock Compensation (Share-Based Payments)
 
-Companies pay employees with stock because it ties pay to the company's success and conserves cash. The accounting question is how to put a cost on something that may be worth a lot or nothing, and that the employee earns only over several years. **ASC 718** answers in three moves: **measure** the award at fair value, **classify** it as equity or a liability, and **recognize** the cost over the period the employee works to earn it. The 2027 BAR blueprint (Area II, Group D) asks you to recall the key concepts (grant date, vesting conditions, valuation inputs and models) and to prepare journal entries from a given fair value for both equity-classified and liability-classified awards. This chapter covers the vocabulary first, then equity awards, liability awards, valuation inputs, and forfeitures.
+Companies pay employees with stock because it ties pay to the company's success and conserves cash. The accounting question is how to put a cost on something that may be worth a lot or nothing, and that the employee earns only over several years. **ASC 718** answers in three moves: **measure** the award at fair value, **classify** it as equity or a liability, and **recognize** the cost over the period the employee works to earn it. The 2027 BAR blueprint (Area II, Group D) asks you to recall the key concepts (grant date, vesting conditions, valuation inputs and models) and to prepare journal entries from a given fair value for both equity-classified and liability-classified awards. This chapter covers the vocabulary first, then equity awards, liability awards, valuation inputs and the private company expedients, forfeitures, modifications, and profits interests.
 
 ---
 
 ## The Framework
 
-ASC 718 applies whenever an entity acquires goods or services by issuing, or offering to issue, its own shares, options, or other equity instruments, or by incurring liabilities based on the price of its shares. It covers awards to **employees and nonemployees** alike. ASU 2024-01 (eligible for testing since January 1, 2025) added examples showing when profits interest awards, which are common in partnerships and LLCs, fall within Topic 718.
+ASC 718 applies whenever an entity acquires goods or services by issuing, or offering to issue, its own shares, options, or other equity instruments, or by incurring liabilities that are based on the price of its shares or that may be settled in its shares. It covers awards to **employees and nonemployees** alike, and it can also cover the profits interests that partnerships and LLCs grant (see [Profits Interests](#profits-interests) below).
 
 ```mermaid
 graph LR
@@ -111,13 +111,13 @@ Suppose instead the RSUs vested one-third each year (**graded vesting**), so eac
 | 3 | | | \$20,000 | \$20,000 | \$60,000 |
 | **Total** | **\$60,000** | **\$60,000** | **\$60,000** | **\$180,000** | **\$180,000** |
 
-Both methods recognize \$180,000 in total; graded attribution simply front-loads it. Awards with performance or market conditions must use graded attribution.
+Both methods recognize \$180,000 in total; graded attribution simply front-loads it. The election is only for awards with service conditions alone: graded-vesting awards with performance or market conditions must use graded attribution.
 
 ---
 
 ## Liability-Classified Awards
 
-An award is **liability-classified** when the entity must, or can be required to, settle it in **cash** or other assets. Cash-settled **stock appreciation rights (SARs)** and phantom stock plans are the common examples. Shares the employee can put back to the company for cash shortly after vesting are also liabilities.
+An award is **liability-classified** when the entity must, or can be required to, settle it in **cash** or other assets. Cash-settled **stock appreciation rights (SARs)** and phantom stock plans are the common examples. Shares the employee can put back to the company for cash within six months after the shares are issued are also liabilities, because the employee never bears the risks and rewards of owning them for a reasonable period.
 
 ```mermaid
 graph TD
@@ -151,7 +151,7 @@ On January 1, Year 1, Polar Inc. grants employees 6,000 cash-settled SARs with a
 The grant-date value plays no role in the accounting, because the award is remeasured at every year-end:
 
 | | Year 1 | Year 2 | Year 3 |
-| --- | --- | --- | --- |
+| --- | --: | --: | --: |
 | Fair value per SAR | \$9 | \$11 | \$10 |
 | Portion of service completed | 1/3 | 2/3 | 3/3 |
 | Cumulative cost (and liability balance) | \$18,000 | \$44,000 | \$60,000 |
@@ -192,7 +192,18 @@ Options are usually valued with the **Black-Scholes-Merton** model. You will not
 
 The intuition is that an option holder gains from upside but has limited downside. More time and more volatility both widen the range of outcomes and so add value. A higher exercise price and higher dividends (which the option holder does not receive) both reduce it.
 
-Black-Scholes-Merton assumes a single exercise date and constant inputs. A **binomial (lattice) model** handles early exercise and assumptions that change over time. A **Monte Carlo simulation** is common for awards with market conditions, such as total shareholder return targets, where the payoff depends on the path of the share price. A nonpublic entity that cannot estimate its own volatility may use the historical volatility of an appropriate industry index (the **calculated value** method).
+Black-Scholes-Merton assumes a single exercise date and constant inputs. A **binomial (lattice) model** handles early exercise and assumptions that change over time. A **Monte Carlo simulation** is common for awards with market conditions, such as total shareholder return targets, where the payoff depends on the path of the share price.
+
+### Practical Expedients for Nonpublic Entities
+
+A private company has no quoted share price and often no history of its own volatility, so ASC 718 gives a **nonpublic entity** (broadly, one whose equity does not trade in a public market) several simplifications. Each is an election, not a requirement.
+
+| Expedient | What it allows |
+| --- | --- |
+| **Calculated value** | If the entity cannot reasonably estimate its own expected volatility, it uses the historical volatility of an appropriate industry sector index instead |
+| **Current share price** (ASU 2021-07) | For equity-classified awards, the entity may use as the current share price a valuation performed under the methods that the tax rules for deferred compensation (IRC Section 409A) presume reasonable, such as an independent appraisal |
+| **Expected term** | For simple at-the-money options with a service condition, the entity may estimate the expected term as the midpoint between the vesting date and the end of the contractual term |
+| **Intrinsic value for liabilities** | The entity may measure all liability-classified awards at intrinsic value, remeasured at each reporting date |
 
 ---
 
@@ -222,6 +233,50 @@ Year 3 expense is \$55,200 - \$38,000 = \$17,200. The catch-up keeps cumulative 
 Under ASU 2025-04 (eligible for testing starting January 1, 2027), the forfeiture election is **not** available for share-based consideration payable to a **customer**, such as warrants that vest based on the customer's purchases. The grantor must estimate forfeitures for those awards, and the vesting condition is treated as a performance condition. Awards to employees and other nonemployees keep the election. See [Revenue Recognition](./revenue-recognition.md) for how these awards reduce revenue.
 
 :::
+
+---
+
+## Modifications
+
+A **modification** is any change to the terms of an award, such as lowering the exercise price of options that are underwater (a **repricing**) or extending the time to exercise. ASC 718 treats it as an exchange of the original award for a new one, and the extra value given to the employee is extra compensation:
+
+$$
+\text{Incremental cost} = \text{FV of modified award} - \text{FV of original award immediately before the modification}
+$$
+
+For a vested award, the incremental cost is expensed at once. For an unvested award, it is added to the grant-date cost not yet recognized, and the total is spread over the remaining service period. The original grant-date cost is still recognized in full, as long as the award was expected to vest before the modification, so a modification of such an award can add cost but never reduce it. A change that leaves the award's fair value, vesting conditions, and classification all the same needs no modification accounting.
+
+### Example: Bear Co. Reprices Its Options
+
+Return to Bear Co.'s 10,000 options (grant-date fair value \$8, exercise price \$25, 4-year cliff vesting, \$20,000 of cost a year). At the start of Year 3, after \$40,000 has been recognized, the share price has fallen well below \$25, and Bear Co. lowers the exercise price to \$15. Each option is worth \$2 immediately before the repricing and \$5 immediately after.
+
+$$
+\text{Incremental cost} = (\$5 - \$2) \times 10{,}000 = \$30{,}000
+$$
+
+The cost still to be recognized is the \$40,000 of original cost not yet expensed plus the \$30,000 of incremental cost, or \$70,000, which is \$35,000 in each of Years 3 and 4:
+
+```journal
+Dec 31, Year 3
+Dr. Compensation Expense 35,000
+Cr. Additional Paid-In Capital (Stock Options)[e] 35,000
+```
+
+Total cost over the four years is \$110,000: the original \$80,000 plus the \$30,000 of value the repricing added. If Bear Co. had instead **canceled** the options without granting anything in their place, it would have recognized the \$40,000 of unrecognized cost immediately.
+
+---
+
+## Profits Interests
+
+Partnerships and LLCs often pay employees with a **profits interest**: a right to share in the entity's future profits and growth in value, but not in the value that existed when the award was granted. The question is whether such an award is a share-based payment under Topic 718 or a profit-sharing or bonus arrangement under ASC 710 (Compensation, General). ASU 2024-01 (eligible for testing since January 1, 2025) answers it with an example of four cases that apply the ordinary ASC 718 scope test from the start of this chapter: an award is in scope if the holder receives an equity interest, or if a payout is based, at least in part, on the price of the entity's equity or may have to be settled in equity.
+
+| Award | In Topic 718? | Why |
+| --- | --- | --- |
+| Units that give the holder an equity interest and a share of distributions, vesting with service or on a sale of the company (two of the cases) | Yes | The entity issues equity in exchange for service |
+| Phantom units settled in cash at the fair value of the entity's equity units when the company is sold | Yes | The cash payout is based on the price of the entity's equity, so the award is a cash-settled (liability) award |
+| Phantom units that pay 1% of the prior year's net income and share in no sale proceeds | No (ASC 710) | The payout is based on an operating metric, not on the price of equity, and can never be settled in equity |
+
+Being in scope settles only which Topic applies. An in-scope award must still be classified as equity or a liability, measured, and recognized under the rules earlier in this chapter.
 
 ---
 

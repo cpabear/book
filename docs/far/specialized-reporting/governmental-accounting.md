@@ -104,7 +104,7 @@ graph TD
     D --> D1["CIPPOE<br/>Custodial<br/>Investment Trust<br/>Private Purpose Trust<br/>Pension Trust<br/>Other Employee Benefits Trust"]
 ```
 
-The mnemonics **GRaSPP** (governmental), **SE** (proprietary), and **CIPPOE** (fiduciary) are a quick way to remember the eleven fund types.
+The mnemonics **GRaSPP** (governmental), **SE** (proprietary), and **CIPPOE** (fiduciary) are a quick way to remember the fund types. GASB treats pension and other employee benefit trust funds as a single fund type, so its official count is eleven: five governmental, two proprietary, and four fiduciary.
 
 ### Governmental Funds (GRaSPP)
 
@@ -115,7 +115,7 @@ Governmental funds account for the government's general activities, which are fi
 | **General Fund** | All resources not required to be reported in another fund; every government has exactly one |
 | **Special Revenue Fund** | Proceeds of specific revenue sources that are restricted or committed to a specified purpose other than debt service or capital projects (for example, a gas tax for road maintenance) |
 | **Debt Service Fund** | Resources restricted, committed, or assigned to pay principal and interest on general long-term debt |
-| **Capital Projects Fund** | Resources restricted, committed, or assigned to acquire or construct major capital facilities (other than those of proprietary or trust funds) |
+| **Capital Projects Fund** | Resources restricted, committed, or assigned to capital outlays, such as acquiring or constructing capital facilities and other capital assets (other than those of proprietary or trust funds) |
 | **Permanent Fund** | Resources legally restricted so that only earnings, not principal, may be used to support the government's own programs (for example, a cemetery perpetual-care endowment) |
 
 ### Proprietary Funds (SE)
@@ -145,7 +145,7 @@ Fiduciary funds account for resources the government holds **in a trust or custo
 
 ## Choosing the Right Fund
 
-A government should use the **General Fund** unless a law, contract, or GASB standard calls for a separate fund, and it should use the fewest funds consistent with those requirements. The exam often describes an activity and asks which fund records it:
+A government should use the **General Fund** unless a law, contract, GASB standard, or sound financial administration calls for a separate fund. NCGA Statement 1 adds that it should establish only the minimum number of funds consistent with its legal and operating requirements. The exam often describes an activity and asks which fund records it:
 
 | Activity | Fund |
 |---|---|

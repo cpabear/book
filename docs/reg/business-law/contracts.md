@@ -20,6 +20,8 @@ Two bodies of law govern contracts. **Common law** (judge-made law) governs cont
 
 Courts also describe contracts by their legal effect. A **valid** contract is fully enforceable. A **void** contract has no legal effect at all, such as an agreement to commit a crime. A **voidable** contract is valid, but one party may choose to cancel it, such as a contract signed by a minor. An **unenforceable** contract is valid but cannot be enforced in court, such as an oral contract that the Statute of Frauds requires to be in writing.
 
+Finally, contracts are described by how far performance has gone. An **executory** contract still has performance owed by at least one party. An **executed** contract has been fully performed by both parties.
+
 ---
 
 ## Formation
@@ -34,7 +36,7 @@ An offer must be made with **intent to be bound** (judged objectively), must be 
 
 An offer ends in any of these ways:
 
-- **Revocation** by the offeror before acceptance. An offeror may generally revoke at any time, even after promising to keep the offer open, unless the offeree paid for that promise (an **option contract**) or the UCC's merchant firm offer rule applies.
+- **Revocation** by the offeror before acceptance. An offeror may generally revoke at any time, even after promising to keep the offer open, unless the offeree paid for that promise (an **option contract**) or the UCC's merchant firm offer rule applies. Once the offeree of a unilateral contract starts the requested performance, the offeror must give a reasonable time to finish.
 - **Rejection** or a **counteroffer** by the offeree
 - **Lapse** of the time stated in the offer, or of a reasonable time if none is stated
 - **Death or incapacity** of either party, or destruction of the subject matter, before acceptance
@@ -69,6 +71,7 @@ Even when an offer was accepted, a party may be able to avoid the contract if th
 | Defense | Description | Effect |
 |---|---|---|
 | **Fraud in the inducement** | A knowing misrepresentation of a material fact, intended to induce reliance, on which the other party justifiably relied | Voidable by the defrauded party |
+| **Fraud in the execution** | A party is tricked about the nature of the document itself and does not know it is a contract | Void |
 | **Innocent misrepresentation** | A material misstatement made without knowledge that it was false | Voidable (rescission, but no damages) |
 | **Mutual mistake** | Both parties are mistaken about a basic fact of the deal | Voidable by the adversely affected party |
 | **Unilateral mistake** | Only one party is mistaken | Generally binding, unless the other party knew or should have known of the mistake |
@@ -163,6 +166,8 @@ An **anticipatory repudiation**, a clear statement before performance is due tha
 
 The injured party has a **duty to mitigate**: it must take reasonable steps to limit its losses and cannot recover damages it could reasonably have avoided. **Punitive damages** are generally **not** available for breach of contract. They are possible only when the breach also involves a tort such as fraud.
 
+> **Example:** Polar Co. hires Cub Painting to paint its offices for \$20,000. Cub quits before starting, and Polar hires another painter at the going rate of \$26,000. Polar's compensatory damages are \$6,000, the extra cost of getting the performance it was promised. If Polar had turned down a \$22,000 bid and paid a pricier painter \$26,000, it could recover only \$2,000, because the other \$4,000 was a loss it could have avoided.
+
 :::tip[Exam Tip]
 
 In remedy questions, check two limits before computing damages: was the loss **foreseeable** when the contract was made, and could the injured party have **mitigated** it? Losses that fail either test are not recoverable.
@@ -180,7 +185,7 @@ In remedy questions, check two limits before computing damages: was the loss **f
 | Mirror image rule | Common law acceptance must match the offer exactly |
 | Mailbox rule | Acceptance effective on dispatch; everything else on receipt |
 | Consideration | Bargained-for legal value; not past consideration or a preexisting duty |
-| Defective assent | Fraud, misrepresentation, mutual mistake, duress, undue influence make a contract voidable |
+| Defective assent | Fraud in the inducement, misrepresentation, mutual mistake, duress, undue influence make a contract voidable; fraud in the execution makes it void |
 | Statute of Frauds | MY LEGS contracts need a signed writing |
 | Parol evidence | Cannot contradict a final writing, with exceptions; later modifications are provable |
 | Intended beneficiary | Can enforce once rights vest |

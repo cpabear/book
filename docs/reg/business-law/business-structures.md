@@ -78,7 +78,7 @@ A **limited liability company (LLC)** combines the liability shield of a corpora
 
 ### LLP
 
-A **limited liability partnership (LLP)** is a general partnership that has registered with the state as an LLP. It is popular with accounting and law firms. An LLP partner is **not** personally liable for the negligence or misconduct of **other** partners or of employees the partner does not supervise. Each partner remains liable for the partner's **own** negligence and for the work of those the partner directly supervises, and the firm's assets remain exposed. In many states, an LLP shield covers all partnership obligations, including contract debts.
+A **limited liability partnership (LLP)** is a general partnership that has registered with the state as an LLP. It is popular with accounting and law firms. An LLP partner is **not** personally liable for the negligence or misconduct of **other** partners or of employees the partner does not supervise. Each partner remains liable for the partner's **own** negligence and for the work of those the partner directly supervises, and the firm's assets remain exposed. Under RUPA, and in most states, the LLP shield covers all partnership obligations, including contract debts such as the firm's lease, not just malpractice claims.
 
 > **Example:** Kodiak Partners LLP is an accounting firm. One partner commits malpractice on an audit. The firm's assets and that partner's personal assets are exposed, but the other partners are **not** personally liable for the malpractice.
 
@@ -106,6 +106,8 @@ People often sign contracts for a corporation before it exists. A **promoter** w
 | **Shareholders** | Elect and remove directors; vote on fundamental changes (mergers, amendments to the articles, sale of substantially all assets, dissolution); receive dividends once declared; inspect corporate records for a proper purpose; sue on the corporation's behalf in a **derivative suit** when the board will not. Shareholders do **not** manage the business |
 | **Board of directors** | Sets policy, appoints and removes officers, declares dividends, and approves major transactions. Directors act as a body at meetings with a quorum, or by unanimous written consent |
 | **Officers** | Run day-to-day operations as agents of the corporation (CEO, CFO, secretary, and others) |
+
+Shareholders have no right to a dividend until the board declares one, and the board's power to declare is limited. Under the RMBCA, a corporation may not pay a dividend or other distribution if afterward it could not pay its debts as they come due, or its total assets would be less than its total liabilities (plus the amount preferred shareholders would receive in a dissolution). Directors who carelessly vote for an unlawful distribution are personally liable to the corporation for the excess, and they can recover from shareholders who accepted it knowing it was unlawful.
 
 A shareholder has a **preemptive right** to buy a share of new stock issues only if the articles provide one. A shareholder who dissents from a merger or similar fundamental change may have **appraisal rights**, the right to be paid the fair value of the shares in cash.
 
@@ -184,6 +186,7 @@ When a question asks whether a director is liable for a decision that lost money
 | LLP | Shields partners from other partners' malpractice |
 | Corporation formation | Articles filed by incorporators; promoter liable on pre-incorporation contracts unless novation |
 | Shareholder rights | Vote, dividends when declared, inspection, derivative suits, appraisal rights |
+| Distributions | Barred if the corporation would be insolvent afterward; directors who approve an unlawful one are liable |
 | Piercing the veil | Alter ego, commingling, undercapitalization, fraud |
 | Corporate dissolution | Voluntary, administrative, or judicial; creditors paid before shareholders |
 | Fiduciary duties | Care, loyalty, good faith; business judgment rule |

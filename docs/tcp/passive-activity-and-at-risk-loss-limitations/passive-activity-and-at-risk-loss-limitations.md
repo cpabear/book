@@ -2,9 +2,9 @@
 
 ## Introduction
 
-A loss on a tax return is not always a deduction. When an individual is allocated a loss from a partnership, an S corporation, or a rental property, the loss must clear a series of hurdles before it can offset wages or investment income. Each hurdle asks a different question: does the owner have enough basis, is the owner's money truly at risk, did the owner participate in the activity, and is the year's total business loss too large? This chapter takes the hurdles in the order the Code applies them, then shows how to review a client's schedules to confirm that each dollar of loss landed in the right place.
+A loss on a tax return is not always a deduction. When an individual is allocated a loss from a partnership, an S corporation, or a rental property, the loss must clear a series of hurdles before it can offset wages or investment income. Each hurdle asks a different question: does the owner have enough basis, is the owner's money truly at risk, did the owner participate in the activity, and is the year's total business loss too large? This chapter takes the hurdles in the order the Code applies them, then covers the release of suspended losses when an activity is sold. [Review Exercise: Basis Schedules](../entity-tax-compliance/reviewing-basis-schedules.md) shows how to review a client's schedules to confirm that each dollar of loss landed in the right place.
 
-TCP tests these rules more deeply than REG, mostly through calculations and schedule reviews. The blueprint excludes tax credit implications from this topic, so the chapter covers losses only.
+TCP tests these rules more deeply than REG, mostly through calculations and schedule reviews; REG's [Loss Limitations](../../reg/taxation-of-individuals/loss-limitations.md) chapter covers the basics. The blueprint excludes tax credit implications from this topic, so the chapter covers losses only.
 
 ---
 
@@ -48,6 +48,10 @@ The loss allowed is the lesser of the loss that cleared the basis limit or the a
 > - **At risk:** only the \$40,000 of cash, so \$40,000 clears the at-risk limit.
 >
 > The remaining \$15,000 is suspended until Jordan's amount at risk increases, for example through more contributions or future income allocations. The \$40,000 that cleared moves on to the passive activity rules, and because Jordan is a limited partner, it is almost certainly passive.
+
+For rental real estate, the source of the mortgage decides the amount at risk.
+
+> **Example:** Morgan buys a rental duplex for \$400,000, paying \$40,000 in cash and borrowing \$360,000 from a bank on a nonrecourse mortgage secured by the duplex. Morgan actively participates in managing it. The bank loan is qualified nonrecourse financing, so Morgan's amount at risk is the full \$400,000, and a \$20,000 rental loss easily clears the at-risk limit. The loss then moves to the passive activity rules, where the \$25,000 allowance for active participation (explained below) may let Morgan deduct it. Had the seller financed the \$360,000 with a nonrecourse note instead, the loan would not be qualified nonrecourse financing, because a loan from the person who sold the property never is. Morgan would have only \$40,000 at risk, and losses beyond that amount would be suspended under §465.
 
 ---
 
@@ -112,13 +116,17 @@ A taxpayer who qualifies as a **real estate professional** under §469(c)(7) is 
 1. Spend more than **750 hours** in real property trades or businesses in which the taxpayer materially participates, **and**
 2. Spend **more than half** of all personal services performed during the year in those real property trades or businesses.
 
-On a joint return, one spouse must meet both tests alone. Qualifying is only the first step: each rental is nonpassive only if the taxpayer also materially participates in it, unless the taxpayer elects to treat all rental real estate as a single activity.
+On a joint return, one spouse must meet both tests alone. Hours worked as an employee count as real property hours only if the taxpayer owns more than 5% of the employer.
+
+Qualifying is only the first step: each rental is nonpassive only if the taxpayer also materially participates in it. Because meeting a material participation test for each property separately is hard, most real estate professionals elect to treat all of their rental real estate as a single activity and test material participation for the combined activity. A spouse's hours count toward material participation, even though they do not count toward the two qualifying tests.
+
+> **Example:** Kai owns a real estate brokerage and works in it 1,600 hours a year. Kai also spends 550 hours managing three rental buildings and has elected to treat them as one activity. Kai qualifies as a real estate professional (more than 750 hours, and all of Kai's personal services are in real property businesses, which include brokerage) and materially participates in the combined rental activity (more than 500 hours). A \$60,000 rental loss is therefore nonpassive and can offset Kai's brokerage income, subject to the excess business loss limit. Kai's spouse, a full-time teacher who also works on the rentals, cannot qualify, because most of the spouse's working hours are spent teaching.
 
 ---
 
 ## Excess Business Loss Limitation (IRC §461(l))
 
-The last hurdle applies to noncorporate taxpayers with large business losses. After the other limits, the taxpayer's total deductions from all trades or businesses may exceed total business income and gains by no more than an annual threshold, which is indexed (\$256,000, or \$512,000 for joint filers, for 2026). The **excess business loss** is not lost. It is carried forward as part of the taxpayer's net operating loss (NOL) in the next year. Wages are not business income for this purpose, so a large business loss cannot offset a spouse's salary without limit.
+The last hurdle applies to noncorporate taxpayers with large business losses. After the other limits, the taxpayer's total deductions from all trades or businesses may exceed total business income and gains by no more than an annual threshold, which is indexed: \$256,000 (\$512,000 for joint filers) for 2026, and \$264,000 (\$528,000 for joint filers) for 2027. The **excess business loss** is not lost. It is carried forward as part of the taxpayer's net operating loss (NOL) in the next year. Wages are not business income for this purpose, so a large business loss cannot offset a spouse's salary without limit.
 
 OBBBA made this limit permanent (it had been scheduled to end after 2028) and reset the threshold's base, which is why the 2026 threshold is lower than the 2025 threshold of \$313,000 (\$626,000 joint).
 
@@ -144,35 +152,7 @@ Suspended passive losses are not lost. When a taxpayer makes a **fully taxable d
 
 ## Reviewing Basis Schedules and Supporting Documentation
 
-The blueprint asks you to review an owner's basis schedules and the source documents behind them, and to confirm how a loss was split among the amounts suspended under the at-risk rules, the amounts suspended under the passive rules, and the amount allowed.
-
-| Item | What to Check |
-|---|---|
-| **Beginning balances** | Beginning basis and amount at risk agree with the prior year's ending balances |
-| **Schedule K-1** | Income, loss, and separately stated items match the entity's return |
-| **Contributions and distributions** | Cash and property transactions are recorded at the correct amounts |
-| **Debt** | For partners, the share of recourse, nonrecourse, and qualified nonrecourse debt; for S corporation shareholders, only loans the shareholder made directly to the corporation |
-| **At-risk computation** | Only cash, property basis, recourse debt, and qualified nonrecourse financing are counted |
-| **Passive worksheets** | Material participation is supported, and passive losses offset only passive income |
-| **Carryforwards** | Each suspended amount is tracked under the limit that suspended it |
-
-> **Example:** Riley is a limited partner in Grizzly Partners. Before this year's loss, Riley has contributed \$50,000 of cash, and Riley's share of partnership debt is \$30,000 of nonrecourse debt that is not qualified nonrecourse financing. Riley's K-1 shows a \$90,000 loss. Riley also has \$15,000 of passive income from another passive activity.
->
-> | Step | Limit | Loss Allowed Through | Loss Suspended |
-> |---|---|---|---|
-> | 1. Basis | \$50,000 + \$30,000 = \$80,000 | \$80,000 | \$10,000 (§704(d)) |
-> | 2. At risk | \$50,000 (cash only) | \$50,000 | \$30,000 (§465) |
-> | 3. Passive | \$15,000 of passive income | \$15,000 | \$35,000 (§469) |
-> | 4. Excess business loss | Well under the threshold | \$15,000 | \$0 |
-> | **Deductible this year** | | **\$15,000** | **\$75,000** |
->
-> The four amounts add back to the \$90,000 loss. Each suspended amount is released under its own rule: the \$10,000 when Riley's basis increases, the \$30,000 when Riley's amount at risk increases, and the \$35,000 when Riley has more passive income or sells the interest. Riley's basis and amount at risk both fall to \$0, because each is reduced by the loss that cleared it, even though only \$15,000 was deducted.
-
-:::tip[Exam Tip]
-
-Simulations often present a completed schedule with errors planted in it. Common ones: counting nonrecourse debt as at risk, giving an S corporation shareholder basis for corporate debt the shareholder merely guaranteed, failing to reduce basis or the amount at risk for distributions, and netting passive losses against portfolio income. Work the hurdles in order and the errors show up.
-
-:::
+The blueprint asks you to review an owner's basis schedules and the source documents behind them, and to confirm how a loss was split among the amounts suspended under the at-risk rules, the amounts suspended under the passive rules, and the amount allowed. Work the hurdles in the order above, carry each suspended amount under the limit that suspended it, and remember that basis and the amount at risk fall by the loss that cleared them even when a later limit suspends it. [Review Exercise: Basis Schedules](../entity-tax-compliance/reviewing-basis-schedules.md) works through a full allocation for an S corporation owner who is also a limited partner, with errors planted in the draft.
 
 ---
 

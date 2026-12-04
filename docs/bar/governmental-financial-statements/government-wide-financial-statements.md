@@ -48,13 +48,13 @@ A total column for the entire reporting entity (primary government plus componen
 
 **Internal service funds** are usually reported with **governmental activities**, because they mainly serve governmental funds. Their assets and liabilities are folded into the governmental activities column when the fund statements are converted to the government-wide statements. An internal service fund that mainly serves enterprise funds is reported with business-type activities instead.
 
-**Fiduciary activities** (pension trust, investment trust, private-purpose trust, and custodial funds) are **never** included. Those resources belong to others and cannot be used for the government's own programs.
+**Fiduciary activities** (pension trust, investment trust, private-purpose trust, and custodial funds, plus any fiduciary component units) are **never** included. Those resources belong to others and cannot be used for the government's own programs.
 
 ---
 
 ## Measurement Focus and Basis of Accounting
 
-Under the economic resources measurement focus, the statements report all assets and liabilities, current and long-term. Under the full accrual basis, revenues are recognized when earned (or, for nonexchange revenues, when the recognition requirements are met) and expenses when incurred, regardless of when cash changes hands. The differences from the governmental funds are easiest to see transaction by transaction:
+FAR's [Governmental Accounting](../../far/specialized-reporting/governmental-accounting.md) chapter introduces the two measurement focuses and bases of accounting; this section shows what they mean for the government-wide statements. Under the economic resources measurement focus, the statements report all assets and liabilities, current and long-term. Under the full accrual basis, revenues are recognized when earned (or, for nonexchange revenues, when the recognition requirements are met) and expenses when incurred, regardless of when cash changes hands. The differences from the governmental funds are easiest to see transaction by transaction:
 
 | Item | Government-Wide Treatment | Governmental Fund Treatment |
 |---|---|---|
@@ -62,7 +62,7 @@ Under the economic resources measurement focus, the statements report all assets
 | Bond issuance | Liability | Other financing source |
 | Bond principal payment | Reduces the liability | Expenditure |
 | Accrued interest on long-term debt | Liability and expense | Generally not recorded until due |
-| Net pension liability | Long-term liability | Not reported |
+| Net pension liability | Long-term liability | Not reported, except any amount currently due to the plan |
 
 :::warning[Key Distinction]
 
@@ -88,7 +88,7 @@ A balance sheet format (assets plus deferred outflows equal liabilities plus def
 
 | Component | Definition | Example |
 |---|---|---|
-| **Net investment in capital assets** | Capital assets net of accumulated depreciation, less the outstanding debt used to acquire, build, or improve them (excluding debt whose proceeds are still unspent) | Buildings and infrastructure, less the bonds that financed them |
+| **Net investment in capital assets** | Capital assets net of accumulated depreciation, less the outstanding debt used to acquire, build, or improve them (excluding debt whose proceeds are still unspent), adjusted for any deferred outflows and inflows related to those assets or that debt | Buildings and infrastructure, less the bonds that financed them |
 | **Restricted** | Subject to constraints imposed externally (by creditors, grantors, contributors, or other governments' laws) or by the government's constitution or enabling legislation | Debt service reserves, unspent restricted grants |
 | **Unrestricted** | Everything else; internal designations do not make it restricted | Available for any lawful purpose |
 

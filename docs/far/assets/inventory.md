@@ -1,6 +1,6 @@
 # Inventory
 
-For most companies that sell goods, inventory is the largest current asset, and cost of goods sold is the largest expense. The two are linked: every dollar of cost that is not left in ending inventory ends up in cost of goods sold, so an inventory error is also an income error. FAR inventory questions usually combine three issues: who owns the goods, which cost flow assumption is used, and whether the carrying amount must be written down. This chapter takes them in that order, then covers estimation methods, purchase commitments, and the rollforward and count reconciliations that appear in simulations.
+For most companies that sell goods, inventory is the largest current asset, and cost of goods sold is the largest expense. The two are linked: every dollar of cost that is not left in ending inventory ends up in cost of goods sold, so an inventory error is also an income error. FAR inventory questions usually combine three issues: who owns the goods, which cost flow assumption is used, and whether the carrying amount must be written down. This chapter takes them in that order, then covers purchase commitments, estimation methods, and the rollforward and count reconciliations that appear in simulations.
 
 ## What Counts as Inventory
 
@@ -55,9 +55,21 @@ Goods available for sale are 300 units costing \$3,600. Bear sells 220 units, so
 
 FIFO leaves the newest costs in ending inventory, and LIFO leaves the oldest. So when prices are rising, FIFO produces the highest ending inventory and the highest net income, LIFO produces the lowest of both, and weighted average falls in between. A simple memory aid: when prices rise, LIFO means lowest. The exam often asks which method gives the highest income or the highest ending inventory rather than for every journal entry.
 
+### LIFO Layers and Dollar-Value LIFO
+
+Under LIFO, each year in which a company buys more than it sells adds a new **layer** to inventory, priced at that year's costs, on top of the older layers. If the company later sells more than it buys, it dips into the old layers, a **LIFO liquidation**. When prices have been rising, those old, low costs flow into cost of goods sold and inflate income. A company that uses LIFO on its federal income tax return must also use it in its financial statements (the **LIFO conformity rule**), and LIFO companies commonly disclose the **LIFO reserve**, the difference between inventory at FIFO (or current cost) and at LIFO.
+
+Tracking layers unit by unit is impractical for a company with thousands of products, so most LIFO companies use **dollar-value LIFO**, which measures layers in dollars with a price index. Grizzly Inc. adopted dollar-value LIFO when its inventory was \$100,000 (a base-year index of 1.00). At the end of Year 1, inventory at year-end prices is \$132,000, and the price index is 1.10:
+
+1. Convert ending inventory to base-year prices: \$132,000 ÷ 1.10 = \$120,000.
+2. Find the new layer at base-year prices: \$120,000 - \$100,000 = \$20,000.
+3. Price each layer at the index for the year it was added: (\$100,000 × 1.00) + (\$20,000 × 1.10) = \$122,000.
+
+Ending inventory under dollar-value LIFO is \$122,000. In a later year when inventory at base-year prices falls, no layer is added, and the decrease comes out of the most recent layer first, then older ones.
+
 ## Subsequent Measurement
 
-Inventory is recorded at cost, but it may not stay there. Following the recoverability idea in the conceptual framework, inventory should not be carried above what the company can recover by selling it. Which test applies depends on the cost flow method:
+Inventory is recorded at cost, but it may not stay there. ASC 330 requires a departure from cost when the goods' utility falls below their cost, through damage, obsolescence, or falling prices, because inventory should not be carried above what the company can recover by selling it. Which test applies depends on the cost flow method:
 
 | Cost flow method | Measurement rule |
 | --- | --- |
@@ -108,6 +120,14 @@ Polar Co. commits to buy materials for \$90,000. Before delivery, the market val
 ```journal
 Dr. Estimated loss on purchase commitment    16,000
     Cr. Estimated liability on purchase commitment[l]   16,000
+```
+
+When the materials arrive and Polar pays the contract price, the liability absorbs the loss already recognized, and the inventory goes on the books at \$74,000:
+
+```journal
+Dr. Inventory[a]    74,000
+Dr. Estimated liability on purchase commitment[l]   16,000
+    Cr. Cash[a]   90,000
 ```
 
 ## Estimating Ending Inventory
@@ -170,7 +190,7 @@ $$
 \text{Beginning inventory} + \text{Net purchases} - \text{Cost of goods sold} = \text{Ending inventory}
 $$
 
-A simulation may give you any three of the amounts and ask for the fourth, or give you all four and ask you to find the error.
+A simulation may give you any three of the amounts and ask for the fourth, or give you all four and ask you to find the error. Because this year's ending inventory is next year's beginning inventory, an error in ending inventory misstates income in both years; [Accounting Changes and Error Corrections](../special-topics-and-transactions/accounting-changes-and-error-corrections.md) shows how to correct one.
 
 Under a perpetual system, the general ledger balance should agree with the inventory subledger, and both should agree with the physical count. Differences point to specific problems: goods received but not yet recorded, cutoff errors at year-end (often involving FOB terms or consigned goods), pricing errors, or **shrinkage** from theft, breakage, or spoilage. Correct recording errors where they occurred. Shrinkage that is confirmed by the count is written off, usually to cost of goods sold. If Kodiak Partners' perpetual records show \$52,000 of inventory but the count supports only \$50,500, and the difference is shrinkage, Kodiak records:
 
@@ -180,3 +200,5 @@ Dr. Cost of goods sold    1,500
 ```
 
 For reference, the basic perpetual entries are a purchase (debit Inventory, credit Accounts Payable) and, for each sale, two entries: one recording the revenue and receivable at the selling price, and one moving the cost of the goods from Inventory to Cost of Goods Sold.
+
+[Exercise 3 in Reconciliations and Rollforwards](../accounting-basics/reconciliations-and-rollforwards.md#exercise-3-kodiak-partners-inventory) works a full year-end reconciliation of the general ledger, the perpetual records, and the physical count, with goods in transit, consigned goods, a cutoff error, and shrinkage, and ends with the corrected rollforward and adjusting entries.

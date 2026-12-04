@@ -16,11 +16,13 @@ SSARSs never apply to issuers. Reviews of quarterly information are a separate t
 
 A simple way to keep the three apart: each step up the ladder adds something. A compilation adds a report. A review adds independence, procedures, and limited assurance. All three engagements require a written engagement letter (or other suitable written agreement) signed by the accountant and by management or those charged with governance.
 
+All three also follow **AR-C 60**, the general principles section, which covers ethics, professional judgment, and quality management for every SSARS engagement. **SSARS 26** updated AR-C 60 and the engagement sections to match the AICPA's quality management standards, effective for engagements on financial statements for periods beginning on or after December 15, 2025. Under it, the engagement partner takes overall responsibility for managing and achieving quality on the engagement.
+
 ---
 
 ## Preparation Engagements (AR-C 70)
 
-In a **preparation engagement**, the accountant is engaged to prepare financial statements from the entity's records. The accountant does not verify the information, does not issue a report, and provides no assurance. Because no report goes out, the standard protects users another way: **each page** of the financial statements must carry a statement such as "No assurance is provided on these financial statements." If the accountant cannot include that statement on each page, the accountant either issues a disclaimer that makes clear no assurance is provided or performs a compilation instead.
+In a **preparation engagement**, the accountant is engaged to prepare financial statements from the entity's records. The accountant does not verify the information, does not issue a report, and provides no assurance. Because no report goes out, the standard protects users another way: **each page** of the financial statements must carry a statement such as "No assurance is provided on these financial statements." If the accountant cannot include that statement on each page, the accountant does one of three things: issues a disclaimer that makes clear no assurance is provided, performs a compilation instead, or withdraws from the engagement.
 
 Independence is not required, and because there is no report, a lack of independence is never disclosed. The accountant may prepare statements that **omit substantially all disclosures** the framework requires, as long as the omission is clearly indicated on the face of the statements and is not intended to mislead. Any other known departure from the framework must be disclosed in the statements.
 
@@ -28,13 +30,13 @@ Independence is not required, and because there is no report, a lack of independ
 
 ### Statements Prepared During a Consulting Engagement (SSARS 27)
 
-Accountants who provide client advisory services often produce financial statements along the way. **SSARS 27**, issued in April 2025, clarifies that AR-C 70 does not apply to financial statements prepared as part of a consulting engagement performed under the AICPA's consulting standards (CS 100) when preparing the statements is not the primary objective of that engagement. A CPA who is hired to build a cash flow model and produces monthly statements as a by-product is performing a consulting service, not a preparation engagement. SSARS 27 is effective for periods ending on or after December 15, 2026, and is eligible for testing starting January 1, 2027, so a 2026 candidate would not see this exclusion.
+Accountants who provide client advisory services often produce financial statements along the way. **SSARS 27**, issued in April 2025, clarifies that AR-C 70 does not apply to financial statements prepared as part of a consulting engagement performed under the AICPA's consulting standards (CS 100) when preparing the statements is not the primary objective of that engagement. A CPA who is hired to build a cash flow model and produces monthly statements as a by-product is performing a consulting service, not a preparation engagement. If preparing the statements is the primary objective, AR-C 70 still applies, whatever the engagement is called. SSARS 27 is effective for periods ending on or after December 15, 2026, and is eligible for testing starting January 1, 2027.
 
 ---
 
 ## Compilation Engagements (AR-C 80)
 
-In a **compilation engagement**, the accountant applies accounting and financial reporting expertise to help management present financial statements, and then issues a **compilation report**. The work is still not designed to find errors. The accountant must understand the applicable financial reporting framework and the entity's significant accounting policies, then **read the financial statements** to consider whether they are appropriate in form and free from obvious material misstatement. The accountant does not make inquiries, perform analytical procedures, or verify anything. If the accountant learns that information supplied by management is incorrect or incomplete, the accountant asks for corrected information.
+In a **compilation engagement**, the accountant applies accounting and financial reporting expertise to help management present financial statements, and then issues a **compilation report**. The work is still not designed to find errors. The accountant must understand the applicable financial reporting framework and the entity's significant accounting policies, then **read the financial statements** to consider whether they are appropriate in form and free from obvious material misstatement. The accountant is not required to make inquiries, perform analytical procedures, or verify anything. If the accountant learns that information supplied by management is incorrect or incomplete, the accountant asks for corrected information.
 
 ### The Compilation Report
 

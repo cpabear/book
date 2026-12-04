@@ -27,7 +27,7 @@ Before responding, the auditor learns how management makes each estimate: the me
 
 ## Three Ways to Respond
 
-The auditor's further procedures for an estimate use one or more of three approaches. For a high-risk estimate, the auditor often combines them to obtain more persuasive evidence.
+The auditor's further procedures for an estimate use one or more of three approaches. For a high-risk estimate, the auditor often combines them to obtain more persuasive evidence. PCAOB AS 2501 lists the same three for issuers, in its own words: testing the company's process, developing an independent expectation, and evaluating evidence from events or transactions after the measurement date.
 
 **1. Obtain evidence from events up to the date of the auditor's report.** Sometimes the answer arrives before the audit ends. If inventory written down at year-end sells in February for more than its carrying amount, or a lawsuit settles before the report date, the subsequent event provides direct evidence about the year-end estimate.
 

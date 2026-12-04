@@ -30,7 +30,7 @@ A lessee classifies a lease as a **finance lease** if it meets **any one** of th
 | **E** | Economic life | Lease term ≥ 75% of the asset's remaining economic life |
 | **S** | Specialized asset | Asset is so specialized it has no alternative use to the lessor at the end of the lease |
 
-If **none** of the criteria are met, the lease is an **operating lease**. (ASC 842 says "substantially all" and "major part"; 90% and 75% are the commonly used thresholds.) Both kinds of leases put a **right-of-use (ROU) asset** and a **lease liability** on the balance sheet. The difference is in how expense is recognized.
+If **none** of the criteria are met, the lease is an **operating lease**. (ASC 842 says "substantially all" and "major part"; 90% and 75% are the commonly used thresholds. The economic life test is skipped when the lease begins at or near the end of the asset's economic life, commonly read as its last 25%.) Both kinds of leases put a **right-of-use (ROU) asset** and a **lease liability** on the balance sheet. The difference is in how expense is recognized.
 
 ---
 
@@ -68,13 +68,15 @@ The lessee uses the rate **implicit in the lease** if it is readily determinable
 
 The **ROU asset** starts at the amount of the lease liability, adjusted for three items: add lease payments made at or before commencement and **initial direct costs** (incremental costs of obtaining the lease, such as commissions), and subtract **lease incentives** received.
 
+The first adjustment matters whenever payments are due at the **start** of each period. Kodiak Partners leases a machine for 3 years at \$10,000 per year, paid each January 1, and its discount rate is 10%. The first payment is made at commencement, so the lease liability is the PV of the two remaining payments, \$17,355 (\$10,000 × 1.73554). The ROU asset is \$27,355: the \$17,355 liability plus the \$10,000 paid at commencement, which equals the PV of all three payments as an annuity due.
+
 ---
 
 ## Lessee Operating Lease Accounting
 
 Under an operating lease, the lessee recognizes a **single lease cost on a straight-line basis** over the lease term.
 
-Polar Co. enters a 5-year operating lease for equipment on January 1. Annual payments of \$24,000 are due at the **end** of each year. The incremental borrowing rate is 6%.
+Polar Co. leases equipment for 5 years beginning January 1. Annual payments of \$24,000 are due at the **end** of each year, and the incremental borrowing rate is 6%. The equipment has a fair value of \$150,000 and an economic life of 10 years. The lease term is only 50% of the economic life, the PV of the payments (computed below) is about 67% of fair value, and none of the other criteria applies, so this is an operating lease.
 
 ### Initial Measurement
 
@@ -113,6 +115,8 @@ Dr. Lease liability            17,934
 
 At the end of Year 1, both the lease liability and the ROU asset are \$83,163 (\$101,097 - \$17,934). Because the payments are level and there is no prepaid rent, lease incentive, or initial direct cost, the two balances stay equal throughout the lease.
 
+Initial direct costs and lease incentives change the straight-line amount, because the single lease cost spreads the **total cost of the lease** evenly over its term. If Polar had also paid a \$5,000 commission to arrange the lease, the ROU asset would start at \$106,097, and lease cost would be \$25,000 per year (\$120,000 of payments plus the \$5,000 commission, divided by 5 years). Variable payments that are not in the lease liability, such as usage-based rent, are added to lease cost in the period they are incurred.
+
 ---
 
 ## Lessee Finance Lease Accounting
@@ -145,7 +149,7 @@ Dr. Lease liability            18,099
     Cr. Cash                           22,000
 ```
 
-**ROU asset amortization** is straight-line over the lease term. (If ownership transfers or a purchase option is reasonably certain to be exercised, the asset is amortized over its useful life instead.)
+**ROU asset amortization** is usually straight-line over the lease term (or the asset's useful life, if that is shorter). If ownership transfers or a purchase option is reasonably certain to be exercised, the asset is amortized over its useful life instead.
 
 $$
 \frac{\$78{,}011}{4} = \$19{,}503

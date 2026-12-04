@@ -98,11 +98,11 @@ For firms registered with the PCAOB, **QC 1000**, *A Firm's System of Quality Co
 
 QC 1000 follows the same risk-based design as SQMS 1 and has the same **eight components**: two processes (the firm's risk assessment process and monitoring and remediation) and six others (governance and leadership; ethics and independence; acceptance and continuation; engagement performance; resources; and information and communication). It also requires the firm to **evaluate its system annually** and report the results to the PCAOB on **Form QC**.
 
-On September 9, 2026, the PCAOB adopted amendments to parts of QC 1000. They still require SEC approval, so they are not settled. Among other things, the amendments would let firms choose the date of their annual evaluation (the 2024 standard sets September 30) and would remove the requirement that firms auditing more than 100 issuers establish an external quality control function.
+On September 9, 2026, the PCAOB adopted amendments to parts of QC 1000, and the SEC approved them on November 2, 2026. The amendments did not change the December 15, 2026 effective date. Among other things, they let firms choose the date of their annual evaluation (the 2024 standard set September 30) and remove the requirement that firms auditing more than 100 issuers establish an external quality control function.
 
 :::note[When QC 1000 is tested]
 
-The AICPA Board of Examiners has announced that the provisions of QC 1000 not affected by the September 2026 amendments become eligible for testing on **January 1, 2027**. The amendments become eligible in the first calendar quarter beginning six months after the SEC approves them, so no earlier than July 1, 2027. Candidates testing before January 1, 2027 are tested on the PCAOB's interim quality control standards instead.
+The AICPA Board of Examiners has announced that the provisions of QC 1000 not affected by the September 2026 amendments become eligible for testing on **January 1, 2027**. The September 2026 amendments become eligible on the first day of testing in the third quarter of 2027, which is **July 12, 2027**, after the July 1 to July 11 testing pause. Until then, the exam does not test the provisions the amendments changed. Candidates testing before January 1, 2027 are tested on the PCAOB's interim quality control standards instead.
 
 :::
 
@@ -121,7 +121,7 @@ When monitoring identifies findings, the firm:
 
 Information from outside the firm feeds the same process. AICPA members' firms that perform accounting and auditing work undergo **peer review**: a system review of the whole quality management system for firms that perform audits or examinations, or an engagement review for firms whose highest level of service is reviews, compilations, or agreed-upon procedures. Firms that audit issuers are also inspected by the **PCAOB**, annually if they audit more than 100 issuers and at least every three years otherwise.
 
-**Example:** During its annual inspection, Ursa Security's audit firm finds that three engagement files did not document the assessed risks of material misstatement at the assertion level. The firm evaluates the finding as a deficiency, because the same gap appeared on several engagements. The root-cause analysis shows that staff were not trained on the new risk assessment templates. The firm requires training, updates its templates, and checks the next round of inspected files to confirm the fix worked.
+**Example:** During its annual internal inspection, the firm that audits Ursa Security finds that three engagement files, including Ursa Security's, did not document the assessed risks of material misstatement at the assertion level. The firm evaluates the finding as a deficiency, because the same gap appeared on several engagements. The root-cause analysis shows that staff were not trained on the new risk assessment templates. The firm requires training, updates its templates, and checks the next round of inspected files to confirm the fix worked.
 
 ---
 
@@ -133,5 +133,5 @@ Information from outside the firm feeds the same process. AICPA members' firms t
 | **Eight components** | Governance and leadership; the firm's risk assessment process; relevant ethical requirements; acceptance and continuance; engagement performance; resources; information and communication; monitoring and remediation |
 | **Engagement quality review** | Objective evaluation of significant judgments; required for every issuer audit (AS 1220) and as the firm's policies require for nonissuers (SQMS 2); two-year cooling-off for a former engagement partner |
 | **AU-C 220 (SAS 146)** | The engagement partner has overall responsibility for managing and achieving quality on the engagement |
-| **QC 1000** | PCAOB firm-level standard effective December 15, 2026; tested from January 1, 2027, except the pending 2026 amendments |
+| **QC 1000** | PCAOB firm-level standard effective December 15, 2026; tested from January 1, 2027; its 2026 amendments are tested from July 12, 2027 |
 | **Monitoring and remediation** | Inspect, evaluate findings, find root causes, remediate, and confirm the fix; peer review and PCAOB inspections add external information |

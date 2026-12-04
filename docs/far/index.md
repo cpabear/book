@@ -14,7 +14,7 @@ FAR is one of three Core sections of the Uniform CPA Examination, along with AUD
 
 The FAR exam is **4 hours** long and contains **50 multiple-choice questions (MCQs)** and **7 task-based simulations (TBSs)**. MCQs and TBSs each count for **50%** of the score. The questions come in five testlets: two of 25 MCQs each, then three of simulations (2, 3, and 2 TBSs).
 
-Core sections can be scheduled year-round. In 2027 the exam moves to a new delivery platform: no exams are given July 1-11, 2027, and testing resumes July 12, 2027.
+Core sections can be scheduled year-round. In 2027 the exam moves to a new delivery platform: no exams are given July 1-11, 2027, and testing resumes on the new platform July 12, 2027. The switch changes the interface, not what is tested. For about 12 months after it, while the AICPA recalibrates questions, Core scores are released once after each testing window instead of on a rolling basis. For example, a FAR exam taken July 12 to September 30, 2027, has a target score release date of October 19, 2027. Check the AICPA's score release page before you schedule, because these target dates can change.
 
 :::
 
@@ -30,7 +30,7 @@ The American Institute of CPAs (AICPA) publishes a blueprint for each section. T
 | **Area II: Select Balance Sheet Accounts** | Cash, trade receivables, inventory, property, plant, and equipment (PP&E), investments, intangible assets, payables and accrued liabilities, long-term debt, and equity | 30%-40% |
 | **Area III: Select Transactions** | Accounting changes and error corrections, contingencies and commitments, revenue recognition, income taxes, fair value measurement, lessee accounting, and subsequent events | 25%-35% |
 
-Business combinations, foreign currency translation, stock compensation, and lessor accounting are tested in BAR rather than FAR. This book still covers business combinations and foreign currency because consolidation and foreign currency transactions build on them.
+A few related topics are split between FAR and BAR. Consolidation procedures stay in FAR (Area I, Group A, Topic 6): you may be asked to prepare or correct consolidated statements, including the adjustments and eliminations, for wholly owned subsidiaries and for subsidiaries with a noncontrolling interest. The acquisition method for business combinations, goodwill and other indefinite-lived intangible assets (including impairment), variable interest entities, foreign currency translation, stock compensation, and lessor accounting are tested in BAR. This book still covers business combinations and foreign currency in FAR because consolidation and foreign currency transactions build on them.
 
 The blueprint also weights questions by skill level. FAR tests the first three levels and not the highest, Evaluation:
 
@@ -53,17 +53,19 @@ For a section-by-section summary, see the [2027 blueprint guide](/blueprint/2027
 
 ## Where the Rules Come From
 
+The FAR blueprint lists the sources its questions are drawn from: the FASB Accounting Standards Codification and the FASB Concepts Statements; the Securities Exchange Act of 1934 and the SEC's Regulations S-X and S-K; AU-C Section 800, which describes special purpose frameworks; the GASB Codification, GASB Statements, and NCGA Statements and Interpretations; and current accounting textbooks. The sections below explain how these fit together.
+
 ### U.S. GAAP and the FASB
 
 U.S. GAAP is the body of authoritative standards for financial reporting by nongovernmental entities in the United States. The **Financial Accounting Standards Board (FASB)** sets these standards and publishes them in the **Accounting Standards Codification (ASC)**, a single source that organizes all authoritative GAAP by topic. You will see ASC topic numbers throughout this book, such as ASC 606 (Revenue from Contracts with Customers), ASC 842 (Leases), ASC 820 (Fair Value Measurement), and ASC 450 (Contingencies).
 
 ASC 105 recognizes only two levels of GAAP. **Authoritative** GAAP is the ASC, plus, for SEC registrants, the rules and interpretive releases of the Securities and Exchange Commission (SEC). Everything else is **nonauthoritative**, including widely recognized industry practice, FASB Concepts Statements, AICPA Issues Papers, International Financial Reporting Standards (IFRS), and textbooks. When the ASC does not address a transaction, first look for ASC guidance on similar transactions and apply it by analogy. Turn to nonauthoritative sources only after that.
 
-On the exam, apply the ASC unless the question tells you to use another framework, such as the cash basis or the income tax basis.
+On the exam, apply the ASC unless the question tells you to use another framework, such as the cash basis or the income tax basis. These special purpose frameworks are described in AU-C Section 800 and covered in the chapter on the modified cash basis and other special purpose frameworks.
 
 ### The SEC
 
-The **SEC** has legal authority over financial reporting by publicly traded companies. It generally relies on the FASB to set accounting standards, but it issues its own rules and guidance:
+The **SEC** has legal authority over financial reporting by publicly traded companies. Under the Securities Exchange Act of 1934, registrants file annual reports on Form 10-K, quarterly reports on Form 10-Q, and current reports on Form 8-K, which the public company reporting chapter covers. The SEC generally relies on the FASB to set accounting standards, but it issues its own rules and guidance:
 
 - **Regulation S-X**: form and content of financial statements
 - **Regulation S-K**: disclosures outside the financial statements
@@ -108,13 +110,13 @@ The FAR chapters build from foundations to specialized topics. The sidebar group
 | **Introduction and Conceptual Framework** | Financial reporting foundations, the conceptual framework |
 | **Financial Statement Presentation** | Income statement, comprehensive income, balance sheet, statement of cash flows, statement of changes in stockholders' equity, notes to financial statements |
 | **Assets** | Cash and receivables, inventory, PP&E, investments, intangible assets |
-| **Liabilities** | Current liabilities and contingencies, long-term liabilities and bonds |
+| **Liabilities** | Current liabilities, contingencies and commitments, long-term liabilities and bonds |
 | **Equity** | Stockholders' equity, partnerships |
 | **Special Topics and Transactions** | Revenue recognition, leases, income taxes, accounting changes and error corrections, business combinations, consolidated financial statements, foreign currency, subsequent events, fair value measurement |
 | **Specialized Reporting** | Not-for-profit accounting, governmental accounting, modified cash basis, public company reporting, financial ratio analysis |
-| **Accounting Basics** | Types of accounts, adjusting journal entries |
+| **Accounting Basics** | Types of accounts, adjusting journal entries, reconciliations and rollforwards |
 
-If your debits and credits are rusty, read the two Accounting Basics chapters first.
+If your debits and credits are rusty, read the first two Accounting Basics chapters first. The third, [Reconciliations and Rollforwards](./accounting-basics/reconciliations-and-rollforwards.md), works bank, receivables, inventory, PP&E, and payables reconciliations from source data to the adjusting entries, the Analysis-level work of Area II; it draws on the asset and liability chapters, so read it after them.
 
 ### Conventions
 

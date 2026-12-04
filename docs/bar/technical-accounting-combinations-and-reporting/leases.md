@@ -1,6 +1,6 @@
 # Leases
 
-FAR covers ASC 842 from the lessee's side: right-of-use assets, lease liabilities, and the split between finance and operating leases. BAR turns the lease around and looks at it from the **lessor's** side, and it adds two kinds of judgment: accounting for a **sale and leaseback** and reading a **lease agreement** to decide how the lessee should account for it. The 2027 BAR blueprint (Area II, Group I) asks you to identify the lessor classification criteria, calculate lessor balances and lease income and prepare the lessor's entries, prepare the seller-lessee's entries in a sale and leaseback, and interpret an agreement to prepare the lessee's entries. This chapter takes those tasks in that order.
+FAR covers ASC 842 from the lessee's side: right-of-use assets, lease liabilities, and the split between finance and operating leases (see the FAR [Lease Accounting](../../far/special-topics-and-transactions/lease-accounting.md) chapter, which this chapter builds on). BAR turns the lease around and looks at it from the **lessor's** side, and it adds two kinds of judgment: accounting for a **sale and leaseback** and reading a **lease agreement** to decide how the lessee should account for it. The 2027 BAR blueprint (Area II, Group I) asks you to identify the lessor classification criteria, calculate lessor balances and lease income and prepare the lessor's entries, prepare the seller-lessee's entries in a sale and leaseback, and interpret an agreement to prepare the lessee's entries. This chapter takes those tasks in that order.
 
 ---
 
@@ -47,7 +47,7 @@ graph TD
     style F fill:#fff2cc,stroke:#333
 ```
 
-A lease that is a finance lease to the lessee will be sales-type or, occasionally, direct financing to the lessor.
+Because both parties apply the same five criteria, a lease that is a finance lease to the lessee is usually a sales-type lease to the lessor. The answers can differ when the two use different discount rates (a lessee often uses its incremental borrowing rate) or different estimates.
 
 ---
 
@@ -105,6 +105,32 @@ Cr. Net Investment in Lease[a] 15,670
 | **Total** | | **\$13,410** | **\$100,000** | | |
 
 Total interest income (\$13,410) is the total cash collected (\$100,000) minus the initial net investment (\$86,590). Over the lease, Bear Co. earns \$14,590 of selling profit plus \$13,410 of interest.
+
+### Variation: An Unguaranteed Residual
+
+Now suppose the machine has a 7-year economic life and a fair value of \$94,425, and Bear Co. expects it to be worth \$10,000 when Polar returns it after the 5-year lease. No one guarantees that \$10,000. The payments and the 5% implicit rate are unchanged. The lease term is only 71% of the economic life, but the present value of the payments (\$86,590) is 92% of fair value, so the lease is still sales-type.
+
+| Item | Calculation | Amount |
+| --- | --- | ---: |
+| Lease receivable | \$20,000 × 4.32948 | \$86,590 |
+| Unguaranteed residual asset | \$10,000 × 0.78353 | \$7,835 |
+| **Net investment in the lease** | | **\$94,425** |
+| Revenue | The lease receivable (lower than fair value) | \$86,590 |
+| Cost of goods sold | \$72,000 carrying amount - \$7,835 | \$64,165 |
+| **Selling profit** | | **\$22,425** |
+
+The selling profit equals fair value minus carrying amount (\$94,425 - \$72,000), but the unguaranteed residual is left out of both revenue and cost of goods sold. A manufacturer or dealer usually presents the revenue and cost of goods sold separately:
+
+```journal
+Jan 1
+Dr. Lease Receivable[a] 86,590
+Dr. Unguaranteed Residual Asset[a] 7,835
+Dr. Cost of Goods Sold 64,165
+Cr. Sales Revenue 86,590
+Cr. Machinery Inventory[a] 72,000
+```
+
+Interest income then accrues on the whole \$94,425 net investment, so the residual asset grows to \$10,000 by the end of the lease.
 
 ---
 
@@ -236,7 +262,7 @@ If the transfer is a sale at fair value, the seller-lessee:
 
 On January 1, Bear Co. sells a building with a carrying amount of \$400,000 to Kodiak Partners for \$600,000, its fair value, and leases it back for 10 years at \$72,000 a year, paid at year-end. The building's remaining useful life is 30 years, and Bear Co.'s incremental borrowing rate is 6%. Kodiak obtains title, and Bear Co. has no repurchase option.
 
-To classify the leaseback, Bear Co. applies the lessee criteria. The lease term is 10 / 30 = 33% of the remaining life, and the present value of the payments is \$72,000 × 7.36009 = \$529,927, or 88% of fair value. Neither test is met, so the leaseback is an **operating lease**, and the transfer qualifies as a sale. The gain is \$600,000 - \$400,000 = \$200,000.
+To classify the leaseback, Bear Co. applies the lessee criteria. The lease term is 10 / 30 = 33% of the remaining life, and the present value of the payments is \$72,000 × 7.36009 = \$529,926, or 88% of fair value. Neither test is met, and the other three criteria do not apply (title stays with Kodiak, there is no purchase option, and the building is not specialized). The leaseback is therefore an **operating lease**, and the transfer qualifies as a sale. The gain is \$600,000 - \$400,000 = \$200,000.
 
 ```journal
 Jan 1
@@ -247,8 +273,8 @@ Cr. Gain on Sale of Building 200,000
 
 ```journal
 Jan 1
-Dr. Right-of-Use Asset[a] 529,927
-Cr. Lease Liability[l] 529,927
+Dr. Right-of-Use Asset[a] 529,926
+Cr. Lease Liability[l] 529,926
 ```
 
 Because the leaseback is an operating lease with level payments, Bear Co. recognizes straight-line lease expense equal to the \$72,000 payment each year. (Behind that single expense, the liability accrues interest and the right-of-use asset is reduced by the difference.)

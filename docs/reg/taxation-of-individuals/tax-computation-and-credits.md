@@ -33,7 +33,7 @@ Each rate applies only to the income that falls within its bracket. The **margin
 | Collectibles gain (art, coins, and NFTs that are collectibles) | Maximum 28% |
 | Short-term capital gain | Ordinary rates |
 
-The 0%, 15%, and 20% rates are statutory, but the breakpoints are indexed. For 2026, the 0% rate applies up to taxable income of \$49,450 (single) or \$98,900 (MFJ), and the 20% rate applies above \$545,500 (single) or \$613,700 (MFJ).
+The 0%, 15%, and 20% rates are statutory, but the breakpoints are indexed. For 2026, the 0% rate applies up to taxable income of \$49,450 (single) or \$98,900 (MFJ), and the 20% rate applies above \$545,500 (single) or \$613,700 (MFJ). For 2027, the 0% rate applies up to \$51,050 or \$102,100, and the 20% rate above \$563,200 or \$633,600.
 
 > **Example:** In 2026, Rosa, who files single, has \$40,000 of ordinary taxable income and \$20,000 of qualified dividends, for taxable income of \$60,000. The ordinary income is taxed first: \$1,240 + 12% × (\$40,000 - \$12,400) = \$4,552. The dividends sit on top. The first \$9,450 of them fills the rest of the 0% range (up to \$49,450) and is taxed at 0%; the remaining \$10,550 is taxed at 15%, or \$1,582.50. Total tax is **\$6,134.50**.
 
@@ -46,10 +46,10 @@ The **alternative minimum tax** is a parallel tax system that keeps taxpayers wi
 1. Start with regular taxable income.
 2. Add **AMT adjustments and preferences** to get alternative minimum taxable income (AMTI).
 3. Subtract the **AMT exemption**, which phases out at higher AMTI.
-4. Apply the AMT rates (26%, then 28% above an indexed breakpoint of \$244,500 for 2026) to get the TMT. Net capital gain and qualified dividends keep their lower rates.
+4. Apply the AMT rates (26%, then 28% above an indexed breakpoint of \$244,500 for 2026, or \$252,500 for 2027) to get the TMT. Net capital gain and qualified dividends keep their lower rates.
 5. **AMT = TMT - regular tax**, if positive.
 
-OBBBA made the larger exemptions permanent (indexed; \$90,100 single and \$140,200 MFJ for 2026). Starting in 2026, it also reset the point where the exemption begins to phase out to \$500,000 (single) and \$1,000,000 (MFJ), indexed after 2026, and doubled the phase-out rate: the exemption now shrinks by **50 cents** for each dollar of AMTI above that point, instead of 25 cents.
+OBBBA made the larger exemptions permanent (indexed; \$90,100 single and \$140,200 MFJ for 2026, and \$93,000 and \$144,700 for 2027). Starting in 2026, it also reset the point where the exemption begins to phase out to \$500,000 (single) and \$1,000,000 (MFJ), indexed after 2026 (\$515,950 and \$1,031,900 for 2027), and doubled the phase-out rate: the exemption now shrinks by **50 cents** for each dollar of AMTI above that point, instead of 25 cents.
 
 | Common Adjustment or Preference | AMT Treatment |
 |---|---|
@@ -80,12 +80,14 @@ A **nonrefundable** credit can reduce tax to zero but no further; any excess is 
 | Premium tax credit | The rest of the adoption credit (5-year carryforward) |
 | Excess Social Security withholding from two or more employers | Foreign tax credit |
 
+Most people receive the premium tax credit in advance, paid to their health insurer, and reconcile it on the return. Starting in 2026, OBBBA requires any excess advance payment to be repaid in full; the old income-based caps on repayment no longer apply.
+
 ### Child Tax Credit and Credit for Other Dependents
 
 | Feature | Rule |
 |---|---|
-| Amount | \$2,200 per qualifying child under age 17 at year-end (set by OBBBA for 2025 and indexed after; still \$2,200 for 2026) |
-| Refundable portion | Up to an indexed amount per child (\$1,700 for 2026), limited to 15% of earned income above \$2,500 |
+| Amount | \$2,200 per qualifying child under age 17 at year-end (set by OBBBA for 2025 and indexed after; still \$2,200 for 2026, and \$2,300 for 2027) |
+| Refundable portion | Up to an indexed amount per child (\$1,700 for 2026, \$1,800 for 2027), limited to 15% of earned income above \$2,500 |
 | Phase-out | \$50 for each \$1,000 (or part) of MAGI over \$200,000 (\$400,000 MFJ); fixed by statute |
 | SSN rules | The child needs an SSN valid for employment, issued by the return's due date; the taxpayer (or at least one spouse on a joint return) must also have an SSN |
 | Credit for other dependents | \$500, nonrefundable, for each dependent who is not a qualifying child for this credit, such as a 17-year-old child or a dependent parent |
@@ -116,15 +118,15 @@ The **earned income credit** is a **refundable** credit for low- and moderate-in
 | MAGI phase-out (MFJ) | \$160,000 to \$180,000 | \$160,000 to \$180,000 |
 | Felony drug conviction | Disqualifies | No effect |
 
-The phase-out ranges are fixed by statute. Books and supplies count for the AOTC even if they are not bought from the school. Starting in 2026, both credits require the taxpayer's SSN on the return (and the student's name and SSN, if the student is not the taxpayer or spouse), and the AOTC also requires the school's employer identification number. A missing number is treated as a math error.
+The phase-out ranges are fixed by statute. Books and supplies count for the AOTC even if they are not bought from the school. Starting in 2026, both credits require the taxpayer's SSN on the return (and the student's name and SSN, if the student is not the taxpayer or spouse). The AOTC has long required the school's employer identification number as well. A missing number is treated as a math error.
 
 ### Adoption Credit
 
-The adoption credit covers qualified adoption expenses up to an indexed maximum per child (\$17,670 for 2026), and it phases out over an indexed MAGI range. For a child with special needs, the full credit is allowed whatever the actual expenses. Starting in 2025, up to \$5,000 of the credit is **refundable** (indexed after 2025; \$5,120 for 2026). The rest is nonrefundable and carries forward up to 5 years.
+The adoption credit covers qualified adoption expenses up to an indexed maximum per child (\$17,670 for 2026, \$18,250 for 2027), and it phases out over an indexed MAGI range. For a child with special needs, the full credit is allowed whatever the actual expenses. Starting in 2025, up to \$5,000 of the credit is **refundable** (indexed after 2025; \$5,120 for 2026 and \$5,280 for 2027). The rest is nonrefundable and carries forward up to 5 years.
 
 ### Energy Credits That Have Ended
 
-OBBBA ended the main individual energy credits early. The energy efficient home improvement credit (§25C) is not available for property placed in service after December 31, 2025, and the residential clean energy credit (§25D, for solar panels and similar systems) is not available for expenditures made after that date. An expenditure is "made" when installation is complete, so a 2025 payment for a system installed in 2026 gets no credit. The new and previously owned clean vehicle credits (§§30D and 25E) are not available for vehicles acquired after September 30, 2025.
+OBBBA ended the main individual energy credits early. The energy efficient home improvement credit (§25C) is not available for property placed in service after December 31, 2025, and the residential clean energy credit (§25D, for solar panels and similar systems) is not available for expenditures made after that date. An expenditure is "made" when installation is complete, so a 2025 payment for a system installed in 2026 gets no credit. The new and previously owned clean vehicle credits (§§30D and 25E) are not available for vehicles acquired after September 30, 2025, and the credit for alternative fuel vehicle refueling property (§30C), which covered home electric vehicle chargers, is not available for property placed in service after June 30, 2026.
 
 ### A Credit That Starts in 2027
 
@@ -146,7 +148,7 @@ For tax years ending after 2026, new §25F allows a credit of up to \$1,700 per 
 | Lifetime learning credit | \$2,000 per return; nonrefundable |
 | EIC | Fully refundable; indexed income and investment income limits |
 | Adoption credit | Up to \$5,000 refundable starting in 2025; rest carries forward 5 years |
-| Energy credits | §§25C and 25D ended after 2025; clean vehicle credits ended for vehicles acquired after September 30, 2025 |
+| Energy credits | §§25C and 25D ended after 2025; clean vehicle credits ended for vehicles acquired after September 30, 2025; §30C ended for property placed in service after June 30, 2026 |
 
 :::info
 

@@ -2,7 +2,7 @@
 
 Companies hand more and more of their work to outside providers: payroll to a payroll processor, servers to a cloud host, claims to a third-party administrator. Each customer, and each customer's auditor, needs to know whether the provider's controls work, but hundreds of customers cannot all inspect the same provider. A **System and Organization Controls (SOC) report** solves the problem: one independent CPA examines the provider's system and controls, and the report serves all of its customers.
 
-This chapter covers the work before and during a SOC examination. It starts with the parties and the types of SOC reports, then the Trust Services Criteria and management's assertions. It moves on to planning matters (independence, materiality, risk assessment, and subservice organizations), then the system itself: service commitments and system requirements, the system description and its boundaries, and complementary user entity controls. It ends with reporting mechanisms, written representations, and events after the period. The blueprint tests Area III at the Remembering and Understanding and Application levels. For SOC 1® engagements the exam covers planning, certain procedures, and reporting, but not the testing of controls over financial reporting itself.
+This chapter covers the work before and during a SOC examination. It starts with the parties and the types of SOC reports, then the Trust Services Criteria and management's assertions. It moves on to planning matters (independence, materiality, risk assessment, and subservice organizations), then the system itself: service commitments and system requirements, the system description (covered in depth in [The System Description](./the-system-description.md)), and complementary user entity controls. It ends with reporting mechanisms, testing operating effectiveness, written representations, and events after the period. The blueprint tests Area III at the Remembering and Understanding and Application levels. For SOC 1® engagements the exam covers planning, certain procedures, and reporting, but not the testing of controls over financial reporting itself.
 
 ---
 
@@ -29,7 +29,7 @@ The blueprint asks you to recall the purpose and intended users of four kinds of
 | **SOC 3®** | The same subject as SOC 2®, without the detailed description or tests | Trust Services Criteria | **General use**: anyone; often posted on a company's website |
 | **SOC for Cybersecurity** | An entity's whole cybersecurity risk management program; any entity, not just a service organization | Description criteria for the program, and control criteria such as the Trust Services Criteria | **General use**: boards, investors, analysts, business partners |
 
-SOC 1® engagements are performed under AT-C section 320. SOC 2®, SOC 3®, and SOC for Cybersecurity engagements are examinations under AT-C sections 105 and 205, with AICPA guides for each. The AICPA also offers SOC for Supply Chain, which the blueprint does not list.
+SOC 1® engagements are performed under AT-C section 320, together with the general requirements of AT-C sections 105 and 205. SOC 2®, SOC 3®, and SOC for Cybersecurity engagements are examinations under AT-C sections 105 and 205, with AICPA guides for each. The AICPA also offers SOC for Supply Chain, an examination of an entity's controls over a system that produces, manufactures, or distributes products, using the Trust Services Criteria. The blueprint does not list it.
 
 SOC 1® and SOC 2® reports come in two types:
 
@@ -85,6 +85,8 @@ The **additional specific criteria** apply only when the related category is in 
 
 Each criterion comes with **points of focus** (revised in 2022): characteristics that are often relevant to the criterion, offered as guidance. They are not criteria themselves, and management need not address every point of focus for a criterion to be met.
 
+In late 2026 the AICPA exposed proposed revisions to both the Trust Services Criteria and the SOC 2® description criteria, adding points of focus and guidance on AI and other newer technologies. They are only proposals, with comments due January 15, 2027, and even if adopted, the revised Trust Services Criteria would apply to engagements beginning on or after December 31, 2027. The exam References name the 2017 criteria with the 2022 points of focus, so study those.
+
 :::tip[Exam Tip]
 
 **Security is always in scope.** Because the common criteria are the criteria for security and also underlie every other category, a SOC 2® report always covers security. Availability, processing integrity, confidentiality, and privacy are added when they are relevant to the service organization's commitments.
@@ -95,7 +97,7 @@ Each criterion comes with **points of focus** (revised in 2022): characteristics
 
 ## Management's Assertions
 
-Service organization management prepares the system description and gives the service auditor a **written assertion** about it and about its controls. The assertion is a precondition of the engagement, and the service auditor's opinion addresses the same matters. The assertions differ by report type:
+Service organization management prepares the system description and gives the service auditor a **written assertion** about it and about its controls. The assertion is a precondition of the engagement: if management refuses to provide one, the service auditor withdraws from the engagement where law or regulation permits. The service auditor's opinion addresses the same matters as the assertion. The assertions differ by report type:
 
 | Report | Management Asserts That... |
 |---|---|
@@ -205,51 +207,7 @@ The Trust Services Criteria refer throughout to the "entity's objectives." In a 
 
 ## The System Description
 
-The **system description** tells users what the system is and how it works, and it defines the scope of the engagement. Service organization **management** prepares it; the service auditor evaluates it. The criteria it must meet differ between SOC 1® and SOC 2®.
-
-**SOC 1®.** Under AT-C 320, a description fairly presents the system if it describes, as relevant:
-
-- The types of services provided, and the classes of transactions processed.
-- The procedures, automated and manual, by which transactions are initiated, authorized, recorded, processed, corrected, and transferred to reports for user entities.
-- The related accounting records and supporting information.
-- How the system captures and addresses significant events and conditions other than transactions.
-- The process used to prepare reports for user entities.
-- The specified control objectives and the controls designed to achieve them, including complementary user entity controls.
-- Services performed by subservice organizations and the method used to present them.
-- Other relevant aspects of the control environment, risk assessment, information and communication, control activities, and monitoring.
-- For a Type 2 report, relevant changes to the system during the period.
-
-The description must also not omit or distort information relevant to user entities' ICFR.
-
-**SOC 2®.** The 2018 Description Criteria (DC 200) require the description to disclose:
-
-| Criterion | Required Disclosure |
-|---|---|
-| **DC1** | The types of services provided |
-| **DC2** | The principal service commitments and system requirements |
-| **DC3** | The components of the system used to provide the services: infrastructure, software, people, procedures, and data |
-| **DC4** | Any system incidents that resulted from controls that were not suitably designed or operating effectively, or that otherwise caused a significant failure to achieve the commitments and requirements, with their nature, timing, and extent |
-| **DC5** | The applicable Trust Services Criteria and the related controls |
-| **DC6** | The complementary user entity controls (CUECs), if any |
-| **DC7** | The subservice organizations used and, depending on the method, either their relevant controls (inclusive) or the criteria they are relied on to meet and the CSOCs (carve-out) |
-| **DC8** | Any applicable Trust Services criterion that is not relevant to the system, and why |
-| **DC9** | For a Type 2 report, significant changes to the system and controls during the period |
-
-The blueprint asks you to **prepare a comparison** of management's description to these criteria. In practice, that means going criterion by criterion: confirming that each required element is included, that what the description says matches the system as actually implemented (through inquiry, observation, inspection, and walkthroughs), and that nothing is left out or overstated in a way that would mislead users. A description that omits a significant system incident, for example, does not meet DC4.
-
-### Understanding the System and Its Boundaries
-
-In a SOC 2® engagement, the service auditor must understand the system, including its **boundaries** as management defines them. The system is made up of five components:
-
-| Component | Description | Examples |
-|---|---|---|
-| **Infrastructure** | Physical and virtual resources | Servers, networks, data centers, cloud environments |
-| **Software** | Application programs and system software | The application, operating systems, middleware, utilities |
-| **People** | Personnel involved in operating and using the system | Developers, operators, security staff, support staff |
-| **Procedures** | Automated and manual procedures | Change management, incident response, access provisioning |
-| **Data** | Information used and supported by the system | Transaction data, files, databases, logs |
-
-The boundaries set what is in scope. Services described in the description, the infrastructure and software that deliver them, the service organization's controls, and (under the inclusive method) a subservice organization's controls are in. User entities' own environments, CUECs, and carved-out subservice organizations' controls are out. The service auditor evaluates whether management has drawn the boundaries clearly and appropriately. A boundary that leaves out a component actually used to deliver the service, such as the system through which customers report security incidents, makes the description misleading.
+The **system description** is management's account of the system: the services, the infrastructure, software, people, procedures, and data that provide them, and the controls over them. Management prepares it, and the service auditor evaluates whether it is fairly presented (SOC 1®, against criteria that must include the elements listed in AT-C section 320) or presented in accordance with the description criteria (SOC 2®, criteria DC1-DC9 in DC section 200). [The System Description](./the-system-description.md) covers its purpose and common sections, each criterion, how the service auditor understands the system and its boundaries, and a worked comparison of a draft description with the criteria.
 
 ---
 
@@ -285,17 +243,33 @@ The common criteria on communication (CC2.2 for internal communication and CC2.3
 
 ---
 
+## Testing Operating Effectiveness
+
+In a Type 2 engagement the service auditor has to show that each control in the description operated as designed **throughout the period**, not just on the day of a walkthrough. The exam does not test how a service auditor tests controls over financial reporting in a SOC 1® engagement, but the same approach produces the SOC 2® test results you may be asked to prepare or evaluate.
+
+AT-C 320 states the core requirements, and the SOC 2® guide applies the same approach. Inquiry alone is never enough: the service auditor combines it with inspection, observation, or reperformance to learn how the control was applied, how consistently, and by whom or by what means. Testing covers the whole period, and evidence from prior years' examinations does not reduce it, even when combined with current evidence. If a control was replaced during the period, the service auditor also tests the old (superseded) control where it matters to the objectives. How many items to test depends mainly on how often the control operates and on how many deviations the service auditor can tolerate; firms set sample sizes in their own methodologies, so a daily control calls for a much larger sample than a quarterly one. An automated control can often be tested with a single instance, provided the general IT controls over changes to it operated effectively all period.
+
+A **deviation** is an instance in which a control did not operate as designed. The service auditor investigates the nature and cause of every deviation and then decides whether the deviations are within the expected rate and acceptable, whether more testing of that control or of other controls is needed, or whether the control did not operate effectively. A deviation caused by fraud by service organization personnel also sends the service auditor back to reassess the risks. Whatever the conclusion, every deviation is reported in the description of tests, with the number of items tested and the number and nature of the deviations.
+
+**Example:** **Polar Inc.**'s operations team reviews backup job results every business day. The service auditor tests 25 days spread across the year and finds one day with no evidence of review, a deviation rate of 4% (1 of 25). The cause was a holiday on which no backup reviewer was assigned. The service auditor extends the test to 15 more days and finds no further deviations, so the rate is now 2.5% (1 of 40), and concludes that the control operated effectively. The test results still state: "For 1 of the 40 days sampled, there was no evidence of review."
+
+[Evaluating SOC 2® Controls](./evaluating-soc-2-controls.md) shows how deviations are investigated, classified as design deficiencies or operating deviations, and reported, with a case for each Trust Services category.
+
+---
+
 ## Management's Written Representations
 
 The service auditor must obtain **written representations** from service organization management in every SOC 1® and SOC 2® engagement, usually in a representation letter. They are dated as of the **date of the service auditor's report**. Typical representations confirm that management:
 
 - Reaffirms its assertion about the description and the controls.
+- Accepts responsibility for the description, the assertion, and selecting the criteria.
 - Has provided all relevant information and access agreed to.
 - Has disclosed any known deviations, design deficiencies, instances of fraud or noncompliance, and (in SOC 2®) system incidents that could affect the description or the controls.
 - Has disclosed any events after the period, up to the report date, that could significantly affect its assertion.
-- Has disclosed what it knows about subservice organizations relevant to the engagement.
 
-If management refuses to provide requested representations, the service auditor discusses the matter with management, reconsiders management's integrity and the reliability of other evidence, and takes appropriate action, which may include **disclaiming an opinion or withdrawing** from the engagement.
+Under the inclusive method, the service auditor obtains the same representations from **subservice organization management** as well.
+
+If management refuses to provide requested representations, the service auditor discusses the matter with management, reconsiders management's integrity and the reliability of other evidence, and takes appropriate action. The refusal is a **scope limitation**. It usually rules out an unmodified opinion, and depending on which representations are missing, it can lead to a qualified opinion, a **disclaimer**, or **withdrawal** from the engagement.
 
 ---
 
@@ -328,9 +302,10 @@ Two time windows follow the end of the period (or the as-of date of a Type 1 rep
 | Materiality | Relates to the description and controls, not to user entities' financial statements; heavily qualitative |
 | Subservice organizations | Inclusive includes and tests their controls; carve-out excludes them and lists CSOCs |
 | Service commitments and system requirements | The "entity's objectives" against which SOC 2® controls are evaluated |
-| System description | SOC 1® elements under AT-C 320; SOC 2® under DC1-DC9; five system components define the boundaries |
+| System description | Management's account of the system, evaluated against AT-C 320 (SOC 1®) or DC1-DC9 (SOC 2®); see [The System Description](./the-system-description.md) |
 | CUECs | Assumed controls at user entities; disclosed, not tested |
-| Representations | Written, dated as of the report date; refusal can lead to a disclaimer or withdrawal |
+| Testing (Type 2) | Inquiry plus other tests across the whole period; investigate every deviation and report it, even when the control is still judged effective |
+| Representations | Written, dated as of the report date; refusal is a scope limitation that can lead to a qualified opinion, a disclaimer, or withdrawal |
 | Events after the period | Subsequent events (period end to report date) vs. subsequently discovered facts (after the report date) |
 
 ---
@@ -339,7 +314,7 @@ Two time windows follow the end of the period (or the as-of date of a Type 1 rep
 
 1. **Bear Co.**, a payroll processor, is having a SOC 2® Type 2 examination for calendar year 2025. Its servers are hosted by **Kingfisher Industries**, and Bear Co. uses the carve-out method. The service auditor notes that Kingfisher's physical access controls are essential to meeting the security criteria. How should the report handle this, and what does it mean for Bear Co.'s customers?
 
-2. **Polar Inc.** is preparing for its first SOC 2® examination. Management wants to exclude its customer support ticketing system from the system boundaries because it "has nothing to do with security." That ticketing system is the main channel through which customers report security incidents and outages. Should the service auditor accept the boundary? Why do reporting mechanisms matter?
+2. **Polar Inc.**'s SOC 2® description says that customers report outages and suspected security problems through its help desk portal and that employees report concerns to a security mailbox. What procedures should the service auditor perform to understand these reporting mechanisms, and why do they matter?
 
 3. **Bear Co.**'s SOC 1® Type 2 report for April 1 to September 30, 2025 was dated and issued on November 14, 2025. On December 5, 2025, the service auditor learns that a key reconciliation control did not operate from July through September; the evidence the auditor examined had been fabricated by an employee who has since left. Is this a subsequent event or a subsequently discovered fact, and what should the service auditor do?
 
@@ -347,7 +322,7 @@ Two time windows follow the end of the period (or the as-of date of a Type 1 rep
 
 1. Under the **carve-out method**, Kingfisher's controls are **excluded** and not tested. Bear Co.'s description must identify Kingfisher as a subservice organization, describe the hosting services it provides, and list the **CSOCs** Bear Co. assumes Kingfisher performs, such as restricting physical access to the data center. The service auditor tests Bear Co.'s own controls for monitoring Kingfisher. Bear Co.'s customers cannot rely on Bear Co.'s report for assurance over Kingfisher's physical security; they need separate assurance, usually from Kingfisher's own SOC report.
 
-2. **No**, not without evaluating it. The boundaries must include the components actually used to provide the service and meet the commitments. The common criteria on communication (CC2.2 and CC2.3) expect the service organization to tell its personnel and external users how to report failures, incidents, concerns, and complaints, and the incident response criteria (CC7) depend on those reports reaching the right people. Leaving out the main reporting channel would leave those controls unevaluated and would make the description misleading. The service auditor should discuss expanding the boundary with management, and if management refuses, consider the effect on the description and the report.
+2. The service auditor should **inspect** the documents that tell people how to report (security and incident policies, training materials for personnel, customer contracts, and the support pages on Polar Inc.'s website), **inquire** of support and security staff and **observe** how reports are received, logged, and routed, and **trace** a sample of reported issues from the portal and the mailbox to their resolution. These mechanisms matter because the communication criteria (CC2.2 and CC2.3) expect the service organization to tell its personnel and external users how to report failures, incidents, concerns, and complaints, and incident response (CC7) depends on those reports reaching the right people. A channel this central also belongs inside the system boundaries; the [Polar Inc. case](./the-system-description.md#case-polar-incs-draft-soc-2-description) in The System Description shows the effect on the report when management leaves its help desk portal outside.
 
 3. A **subsequently discovered fact**. The facts became known on December 5, after the November 14 report date, and they existed at that date. The service auditor should discuss the matter with Bear Co.'s management promptly and determine whether the report would have been different had the facts been known. Here it would: the control failed for half the period, which would likely have led to a modified opinion. The service auditor should then ask management to inform users who are relying on the report, and consider whether to issue a revised report. If management refuses, the service auditor should take its own steps, usually with legal advice, to prevent further reliance on the report.
 

@@ -2,7 +2,7 @@
 
 A business that operates in more than one state faces two questions before it can compute any state's income tax. First, does the state have the power to tax it at all? That is the question of **nexus**. Second, if it does, how much of the business's income belongs to that state? That is the job of **allocation** and **apportionment**.
 
-The REG blueprint tests both: the concepts and rationale of nexus, allocation, and apportionment, and a computation of state taxable income using apportionment factors. This chapter follows that order and ends with combined reporting for groups of related companies. The references the blueprint names for this topic are Public Law 86-272 and the Uniform Division of Income for Tax Purposes Act (UDITPA).
+The REG blueprint tests both: the concepts and rationale of nexus, allocation, and apportionment, and a computation of state taxable income using apportionment factors. This chapter follows that order and ends with combined reporting for groups of related companies. Two of the blueprint's listed references govern this topic: Public Law 86-272 and the Uniform Division of Income for Tax Purposes Act (UDITPA).
 
 ---
 
@@ -79,7 +79,7 @@ Most states have moved away from equal weighting. Some **double-weight the sales
 Polar Co. operates in several states and has \$2,000,000 of apportionable business income. It also has \$100,000 of nonbusiness interest income, allocable to its commercial domicile, which is State A. Its factors for State A are:
 
 | Factor | State A | Everywhere | Ratio |
-|--------|---------:|------------------:|-------|
+|--------|---------:|------------------:|------:|
 | Property | \$3,000,000 | \$10,000,000 | 30% |
 | Payroll | \$1,500,000 | \$5,000,000 | 30% |
 | Sales | \$4,000,000 | \$8,000,000 | 50% |
@@ -123,7 +123,11 @@ Other states use **separate entity reporting**, in which each corporation files 
 
 ## Pass-Through Entity Taxes
 
-Most states tax partnerships and S corporations through their owners, just as the federal system does. Because individuals' federal deduction for state and local taxes is capped, many states also let a partnership or S corporation elect to pay the state income tax at the **entity level**. The entity deducts that tax in computing its federal ordinary income, so it is not limited by the owners' cap (see [Adjustments and Deductions](../taxation-of-individuals/adjustments-and-deductions.md)).
+Most states tax partnerships and S corporations through their owners, just as the federal system does. Because individuals' federal deduction for state and local taxes is capped, many states also let a partnership or S corporation elect to pay the state income tax at the **entity level**, a **pass-through entity tax (PTET)**. The entity deducts that tax in computing its federal ordinary business income, so it is not limited by the owners' cap, and the owners usually receive a state credit or exclusion so the income is not taxed twice.
+
+IRS Notice 2020-75 allows the entity-level deduction. The One Big Beautiful Bill Act (OBBBA, P.L. 119-21) raised the individual cap starting in 2025 but phases the higher cap back down to \$10,000 for high-income taxpayers, and it did not restrict PTET deductions, so the election remains valuable, especially for high-income owners (see [Adjustments and Deductions](../taxation-of-individuals/adjustments-and-deductions.md#the-salt-cap)).
+
+> **Example:** Grizzly Partners, owned equally by two partners, elects its state's PTET and pays \$50,000 of state tax on its \$1,000,000 of income. It deducts the \$50,000 in computing ordinary business income, so each partner's K-1 shows \$475,000 instead of \$500,000. Had the partners paid the tax themselves, it would have counted toward their capped itemized deductions for state and local taxes.
 
 ---
 
@@ -138,6 +142,7 @@ Most states tax partnerships and S corporations through their owners, just as th
 | **Single sales factor** | Apportions by the sales ratio alone, favoring companies with in-state property and payroll but out-of-state customers |
 | **State taxable income** | Federal taxable income, plus or minus state modifications, with business income apportioned and nonbusiness income allocated |
 | **Combined reporting** | A unitary group combines its income before apportioning it, which prevents income shifting |
+| **Pass-through entity tax** | An elective entity-level state tax that the partnership or S corporation deducts federally, outside the owners' SALT cap |
 
 :::note[CPA Exam Focus]
 

@@ -25,7 +25,7 @@ The K-1 is the bridge between the entity's return and the owner's Form 1040. It 
 
 > **Example:** Grizzly Partners earns \$200,000 of ordinary business income and \$30,000 of long-term capital gain. The capital gain is separately stated, because each partner taxes it at preferential rates and nets it against his or her own capital losses.
 
-Common separately stated items include rental real estate income, interest, dividends, capital gains and losses, §1231 gains and losses, charitable contributions, the §179 deduction, tax-exempt income, foreign taxes paid, and (for partnerships) guaranteed payments and self-employment earnings. Distributions also appear on the K-1, but they are not income; they reduce the owner's basis.
+Common separately stated items include rental real estate income, interest, dividends, capital gains and losses, §1231 gains and losses, charitable contributions, the §179 deduction, tax-exempt income, foreign taxes paid, and (for partnerships) guaranteed payments and self-employment earnings. Distributions also appear on the K-1, but they are not income; they reduce the owner's basis. The owner is taxed on his or her share of the entity's income whether or not any cash is distributed. That share follows the partnership agreement for a partner, and is strictly pro rata by shares owned and days held for an S corporation shareholder.
 
 ---
 
@@ -68,7 +68,7 @@ Under §707(c), a **guaranteed payment** is a payment to a partner for services 
 | **Partner** | Ordinary income on Schedule E, included in the partner's tax year in which the partnership's year ends; a payment for services is also self-employment income |
 | **Partnership** | Deductible in computing ordinary business income (or capitalized, if for a capital item) |
 
-> **Example:** Jordan, a general partner in Grizzly Partners, receives a \$60,000 guaranteed payment for managing the business, and the partnership also allocates Jordan \$40,000 of ordinary income. Jordan reports \$100,000 on Schedule E and owes self-employment tax on the full \$100,000.
+> **Example:** Jordan, a general partner in Grizzly Partners, receives a \$60,000 guaranteed payment for managing the business, and the partnership also allocates Jordan \$40,000 of ordinary income. Jordan reports \$100,000 on Schedule E, and all \$100,000 is self-employment income on Schedule SE (where the 92.35% factor then applies).
 
 Guaranteed payments for services are self-employment income for every partner, including a limited partner, regardless of how much the partner participates. Students often forget this.
 
@@ -80,7 +80,7 @@ Guaranteed payments for services are self-employment income for every partner, i
 |---|---|
 | **Sole proprietor or owner of a disregarded entity** | All net profit on Schedule C |
 | **General partner** | Distributive share of ordinary business income plus guaranteed payments |
-| **Limited partner** | Only guaranteed payments for services (§1402(a)(13)) |
+| **Limited partner** | Only guaranteed payments for services (§1402(a)(13)), unless the partner plays a significant role in running the business ([Limited Partnership](../taxation-of-entities/limited-partnership.md)) |
 | **S corporation shareholder** | None; flow-through income is not SE income, but a shareholder who works for the corporation must receive **reasonable compensation** as W-2 wages subject to payroll taxes |
 
 :::caution

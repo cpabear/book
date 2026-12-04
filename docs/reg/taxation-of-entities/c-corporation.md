@@ -27,7 +27,7 @@ A corporation's taxable income follows the same broad pattern as an individual's
 | Less: Special deductions | The dividends-received deduction and the NOL deduction |
 | **Taxable income** | Taxed at 21% |
 
-A C corporation must use the **accrual method** unless it meets the small business **gross receipts test**: average annual gross receipts for the prior three years at or below a threshold that is indexed for inflation (\$32 million for 2026). Inventory may be valued using FIFO, LIFO, average cost, or specific identification. A corporation that uses LIFO for tax must also use it in its financial statements (the **LIFO conformity rule**).
+A C corporation must use the **accrual method** unless it meets the small business **gross receipts test**: average annual gross receipts for the prior three years at or below a threshold that is indexed for inflation (\$32 million for 2026, \$33 million for 2027). Inventory may be valued using FIFO, LIFO, average cost, or specific identification. A corporation that uses LIFO for tax must also use it in its financial statements (the **LIFO conformity rule**).
 
 ### Compensation
 
@@ -59,7 +59,7 @@ $$
 
 ### Charitable contributions
 
-A corporation may deduct charitable contributions up to **10%** of its taxable income computed **before** the charitable deduction, the dividends-received deduction, and any NOL or capital loss carryback. Beginning in 2026, OBBBA adds a **1% floor**: contributions are deductible only to the extent they exceed 1% of that same taxable income.
+A corporation may deduct charitable contributions up to **10%** of its taxable income computed **before** the charitable deduction, the dividends-received deduction, and any NOL or capital loss carryback. Beginning in 2026, the One Big Beautiful Bill Act (OBBBA, P.L. 119-21) adds a **1% floor**: contributions are deductible only to the extent they exceed 1% of that same taxable income.
 
 | Rule | Detail |
 |------|--------|
@@ -81,7 +81,9 @@ A corporation may deduct charitable contributions up to **10%** of its taxable i
 | Carryforward | **5 years** |
 | Character when carried | Always a **short-term** capital loss |
 
-> **Example:** Bear Co. has \$600,000 of ordinary income and a \$45,000 net capital loss in 2026. It cannot deduct any of the capital loss this year. It carries the loss back 3 years, then forward up to 5 years, to offset capital gains in those years.
+The carryback is mandatory: a corporation cannot elect to skip it, and the loss goes first to the earliest of the 3 prior years.
+
+> **Example:** Bear Co. has \$600,000 of ordinary income and a \$45,000 net capital loss in 2026. It cannot deduct any of the capital loss this year. It carries the loss back to offset capital gains in 2023, 2024, and 2025, in that order, and carries any loss still unused forward to offset capital gains through 2031.
 
 ### Dividends-received deduction
 
@@ -98,7 +100,7 @@ A corporation that receives dividends from a domestic corporation may deduct par
 > **Example:** Polar Co. owns 25% of Kodiak Inc. and receives \$100,000 of dividends. Its taxable income before the DRD is \$140,000.
 >
 > | Step | Amount |
-> |------|--------|
+> |------|-------:|
 > | Dividends received | \$100,000 |
 > | DRD percentage (20% to 80% ownership) | 65% |
 > | Tentative DRD | \$65,000 |
@@ -117,6 +119,10 @@ A corporation may deduct up to **\$5,000** of organizational expenditures and, s
 
 A corporation deducts casualty and theft losses on business property as ordinary losses, without the \$100 floor or the 10%-of-AGI limit that apply to an individual's personal losses. If insurance proceeds exceed the property's adjusted basis, the resulting gain may be deferred by buying replacement property under the involuntary conversion rules.
 
+### Research and experimental expenditures
+
+For tax years beginning after 2024, a corporation may again deduct **domestic** research and experimental expenditures in the year it pays or incurs them (§174A, added by OBBBA), or elect to amortize them over at least 60 months. **Foreign** research costs must still be amortized over 15 years. The details, including the transition rules for costs capitalized in 2022 through 2024, are in [Cost Recovery, Depreciation, and Amortization](../property-transactions/cost-recovery-depreciation-and-amortization.md#research-and-experimental-expenditures).
+
 ### Net operating losses
 
 | Feature | NOLs Arising Before 2018 | NOLs Arising After 2017 |
@@ -128,6 +134,28 @@ A corporation deducts casualty and theft losses on business property as ordinary
 > **Example:** Bear Co. has a \$500,000 NOL in 2025. In 2026, its taxable income before the NOL deduction is \$400,000. It may deduct 80% × \$400,000 = **\$320,000**, leaving taxable income of \$80,000, and carries the remaining \$180,000 forward indefinitely.
 
 The 80% limit means a corporation using post-2017 NOLs still pays some tax in a profitable year. OBBBA did not change the NOL rules.
+
+A corporation's current-year NOL is its negative taxable income, with three points to keep in mind. The DRD is allowed in full, because its taxable income limit does not apply when the DRD creates or increases an NOL. A net capital loss never offsets ordinary income, so it does not add to the NOL; it carries back and forward under the capital loss rules. Charitable contributions cannot create an NOL either: the cap is 10% of taxable income before the charitable deduction and the DRD, so if that amount is zero or negative, nothing is deductible and the contributions carry forward.
+
+### Putting it together
+
+The limits interact, so apply them in order: compute taxable income before the charitable deduction and the DRD, then apply the charitable floor and cap, then compute the DRD, testing its limit against taxable income **after** the charitable deduction. An NOL carryforward, if any, is deducted last.
+
+> **Example:** In 2026, Bear Co. has \$600,000 of gross profit, \$250,000 of operating expenses, \$50,000 of dividends from a domestic corporation in which it owns 10%, and \$50,000 of charitable contributions.
+>
+> | Step | Amount |
+> |------|-------:|
+> | Gross profit | \$600,000 |
+> | Operating expenses | (\$250,000) |
+> | Dividends received | \$50,000 |
+> | Taxable income before the charitable deduction and the DRD | \$400,000 |
+> | Charitable deduction: \$40,000 cap (10%) minus \$4,000 floor (1%) | (\$36,000) |
+> | Taxable income before the DRD | \$364,000 |
+> | DRD: 50% × \$50,000 (the limit, 50% × \$364,000 = \$182,000, does not bind) | (\$25,000) |
+> | **Taxable income** | **\$339,000** |
+> | **Tax at 21%** | **\$71,190** |
+>
+> Bear Co. carries forward \$14,000 of contributions: the \$10,000 above the cap, plus the \$4,000 below the floor, which carries forward because the cap was exceeded this year.
 
 ### Book-to-tax differences
 
@@ -147,6 +175,8 @@ $$
 
 > **Example:** Panda Industries has taxable income of \$2,000,000. Its federal income tax is \$2,000,000 × 21% = **\$420,000**.
 
+Only the largest corporations, those with average annual financial statement income above \$1 billion, also face the 15% **corporate alternative minimum tax** enacted in 2022. Questions about an ordinary corporation can ignore it.
+
 ### Tax credits
 
 Credits reduce the tax dollar for dollar:
@@ -156,6 +186,10 @@ Credits reduce the tax dollar for dollar:
 | **General business credit** | An umbrella for many business credits, such as the research credit, the work opportunity credit, the low-income housing credit, and the employer credits for child care and paid family leave. Limited each year based on tax liability; unused credits carry back 1 year and forward 20 |
 | **Research credit** | 20% of qualified research expenses above a base amount, or 14% under the alternative simplified method |
 | **Foreign tax credit** | Credit for foreign income taxes, limited to the U.S. tax on foreign-source income; excess credits carry back 1 year and forward 10 |
+
+The general business credit for a year cannot exceed the corporation's net income tax minus 25% of the part of its net regular tax liability above \$25,000 (or minus its tentative minimum tax, if that is larger, which is rare outside the largest corporations).
+
+> **Example:** Panda Industries' \$420,000 tax allows up to \$420,000 - 25% × (\$420,000 - \$25,000) = \$420,000 - \$98,750 = **\$321,250** of general business credits this year. Any excess carries back 1 year and forward 20.
 
 ### Estimated tax payments
 
@@ -180,7 +214,7 @@ A nonliquidating distribution to shareholders is taxed in three tiers:
 2. **Return of capital**, tax-free, to the extent of the shareholder's stock basis
 3. **Capital gain** for any excess
 
-Dividends are not deductible by the corporation, which is the source of double taxation. A corporation that distributes appreciated property also recognizes gain as if it had sold the property. Property distributions, E&P computations, liquidations, and reorganizations are tested in TCP and covered in [Formation and Liquidation](../../tcp/entity-tax-planning/formation-and-liquidation.md).
+Dividends are not deductible by the corporation, which is the source of double taxation. A corporation that distributes appreciated property also recognizes gain as if it had sold the property. Property distributions, E&P computations, liquidations, and reorganizations are tested in TCP: distributions and E&P in [C Corporations](../../tcp/entity-tax-compliance/c-corporations.md#nonliquidating-distributions), and liquidations and reorganizations in [Formation and Liquidation](../../tcp/entity-tax-planning/formation-and-liquidation.md).
 
 ### Formation
 
@@ -203,6 +237,7 @@ Businesses often choose a C corporation when they need several classes of stock,
 - Charitable contributions are deductible only above a **1% floor** (from 2026) and up to a **10% cap** of modified taxable income; excess over the cap carries forward 5 years.
 - Capital losses offset only capital gains; they carry back 3 years and forward 5 years as short-term losses.
 - The DRD is 50%, 65%, or 100%, subject to a taxable income limit that does not apply when the full DRD creates or increases an NOL.
+- Compute the charitable deduction first; the DRD limit is tested against taxable income after the charitable deduction.
 - Post-2017 NOLs carry forward indefinitely but are limited to **80%** of taxable income.
 - Accrued bonuses must be paid within 2½ months of year end to be deducted.
 - Large corporations may use the prior-year estimated tax safe harbor only for the first installment.

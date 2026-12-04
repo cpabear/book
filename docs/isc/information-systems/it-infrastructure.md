@@ -2,7 +2,7 @@
 
 Every financial transaction a company records passes through hardware, software, and networks before it reaches the general ledger. That technology is the entity's **IT infrastructure**, and a CPA cannot judge a control without first knowing where it sits in that infrastructure. More and more of it now lives in the cloud, which changes who runs each layer and who is responsible for its controls.
 
-This chapter starts with the basic building blocks of IT architecture, then turns to cloud computing: the service models, the deployment models, and the shared responsibility between a cloud provider and its customer. It ends with COSO's guidance on governing the use of cloud services. The exam tests this material mostly at the Remembering and Understanding level, so focus on what each component does and why it matters for controls.
+This chapter starts with the basic building blocks of IT architecture, then turns to cloud computing: the service models, the deployment models, the shared responsibility between a cloud provider and its customer, and the provider's own responsibilities. It ends with COSO's guidance on governing the use of cloud services. The exam tests this material mostly at the Remembering and Understanding level, so focus on what each component does and why it matters for controls.
 
 ---
 
@@ -50,7 +50,7 @@ You will not be asked to configure any of these, but you should know what each o
 
 ## Cloud Computing
 
-**Cloud computing** delivers computing resources (processing power, storage, databases, networking, and software) over the internet, on demand, with the customer typically paying for what it uses. Instead of buying and running its own data center, an organization rents these resources from a **cloud service provider (CSP)** such as Amazon Web Services, Microsoft Azure, or Google Cloud. Resources are pooled across many customers and can be scaled up or down quickly.
+**Cloud computing** delivers computing resources (processing power, storage, databases, networking, and software) over the internet, on demand, with the customer typically paying for what it uses. Instead of buying and running its own data center, an organization rents these resources from a **cloud service provider (CSP)** such as Amazon Web Services, Microsoft Azure, or Google Cloud. Resources are pooled across many customers and can be scaled up or down quickly. NIST's widely used definition sums these features up as five essential characteristics: on-demand self-service, broad network access, resource pooling, rapid elasticity, and measured service (pay for what you use).
 
 For a CPA, the key consequence is that some controls move from the organization to the provider. Which controls move depends on the service model the organization buys.
 
@@ -98,11 +98,21 @@ When an organization moves to the cloud, responsibility for controls is divided 
 
 Two lessons follow. First, moving to the cloud never transfers all of the responsibility: even under SaaS, the customer decides who gets access and how its data is classified. Second, the customer still needs assurance over the controls the provider runs. It usually gets that assurance from the provider's **SOC reports**: a SOC 1® report for controls relevant to financial reporting, or a SOC 2® report for security, availability, and the other Trust Services categories. Those reports list **complementary user entity controls (CUECs)**, which are controls the provider assumes the customer will perform. When evaluating **Kingfisher Industries**' cloud environment, you would read the provider's SOC report and confirm that Kingfisher actually performs the CUECs and every other control that remains its responsibility.
 
----
+### Role and Responsibilities of the Cloud Service Provider
+
+The CSP's role is to deliver the service it sells, on the terms set out in its contract and service level agreement (SLA). Whatever the model, its responsibilities usually include:
+
+- **Operating and securing the layers it controls:** always the facilities, hardware, network, and virtualization layer, plus the operating system under PaaS and the application under SaaS.
+- **Keeping the service available** as the SLA promises, with its own redundancy, backups, and disaster recovery, and patching and changing its components through a controlled change process.
+- **Notifying customers promptly** of security incidents and outages that affect them.
+- **Handling data lawfully:** storing and processing customer data only where and how the contract and the law allow, and returning or deleting it when the contract ends.
+- **Giving customers assurance** over its controls, usually through SOC reports and other certifications.
+
+The customer's job is to confirm that the contract assigns these duties clearly and to monitor that the provider meets them.
 
 ## COSO Guidance on Cloud Computing Governance
 
-The blueprint asks how the COSO frameworks address cloud computing governance, and the References limit that question to COSO's publication *Enterprise Risk Management for Cloud Computing*. The guidance applies enterprise risk management (ERM) to the decision to use cloud services and to the ongoing oversight of those services. Its central message is that outsourcing the technology does not outsource accountability: the board and management remain responsible for governing the entity's use of the cloud, even though the provider operates it.
+The blueprint asks how the COSO frameworks address cloud computing governance, and the References limit that question to COSO's publication *Enterprise Risk Management for Cloud Computing* (2021). The guidance applies COSO's 2017 enterprise risk management (ERM) framework, *Enterprise Risk Management: Integrating with Strategy and Performance*, to the decision to use cloud services and to the ongoing oversight of those services, working through the framework's five components and 20 principles one by one. It also offers a roadmap for adopting cloud computing and describes the roles and responsibilities involved. Its central message is that outsourcing the technology does not outsource accountability: the board and management remain responsible for governing the entity's use of the cloud, even though the provider operates it.
 
 In practice, cloud governance asks a handful of questions:
 
@@ -113,7 +123,7 @@ In practice, cloud governance asks a handful of questions:
 - **Unauthorized use.** Can business units sign up for cloud services without IT, legal, or finance knowing (sometimes called "shadow IT")?
 - **Ongoing monitoring.** Does management review SOC reports and service-level performance, and reassess cloud risks as the business and the provider change?
 
-One way to organize these questions is by the five components of COSO's ERM framework: governance and culture (board oversight of cloud use), strategy and objective-setting (aligning cloud adoption with strategy and appetite), performance (identifying, assessing, and responding to cloud risks), review and revision (monitoring changes), and information, communication, and reporting (keeping decision makers informed). The [Mitigation](../security/mitigation.md) chapter applies the same framework to cyber risk.
+COSO's guidance organizes questions like these by the five components of the ERM framework: governance and culture (board oversight of cloud use), strategy and objective-setting (aligning cloud adoption with strategy and appetite), performance (identifying, assessing, and responding to cloud risks), review and revision (monitoring changes), and information, communication, and reporting (keeping decision makers informed). The [Mitigation](../security/mitigation.md) chapter applies the same framework to cyber risk.
 
 ---
 
@@ -125,6 +135,7 @@ One way to organize these questions is by the five components of COSO's ERM fram
 | Service models | IaaS supplies infrastructure, PaaS adds the platform, SaaS delivers the whole application |
 | Deployment models | Public, private, community, and hybrid; the choice weighs cost against control and compliance |
 | Shared responsibility | The CSP secures the cloud; the customer secures its data, access, and configuration; SOC reports give the customer assurance over the provider |
+| CSP responsibilities | Run and secure its layers, meet the SLA, notify customers of incidents, respect data location rules, provide assurance, and return data at exit |
 | COSO and cloud governance | ERM applies to cloud decisions; the board and management stay accountable for risks the provider operates |
 
 ---

@@ -2,7 +2,7 @@
 
 The federal gift tax applies when one person transfers property to another and receives nothing, or less than full value, in return. It exists mainly to protect the estate tax: without it, anyone could avoid estate tax by giving everything away shortly before death. The two taxes therefore form one **unified transfer tax system**, with one rate schedule and one lifetime exclusion, so a gift made today affects the tax due at death. The TCP blueprint asks you to recall the exclusions and deductions, explain how the annual exclusion, the marital deduction, and the unified credit work together, calculate taxable gifts, and identify which property to give to reduce a donor's future estate. This chapter takes those in order.
 
-The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) set the lifetime **basic exclusion amount** at \$15,000,000 for 2026, indexed for inflation after 2026, with no expiration date. The cut to roughly half that amount that was scheduled for 2026 under prior law never took effect. This change has been eligible for TCP testing since July 1, 2026. The amounts for later years are indexed, and the exam does not test indexed amounts.
+The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) set the lifetime **basic exclusion amount** at \$15,000,000 for 2026, indexed for inflation after 2026 (\$15,480,000 for 2027), with no expiration date. The cut to roughly half that amount that was scheduled for 2026 under prior law never took effect. This change has been eligible for TCP testing since July 1, 2026. The amounts for later years are indexed, and the exam does not test indexed amounts.
 
 ---
 
@@ -25,13 +25,13 @@ A donor must file Form 709 for any year in which gifts to any one donee (other t
 
 ### The Annual Exclusion
 
-The **annual exclusion** lets a donor give a set amount to **each** donee every year without using any of the lifetime exclusion or filing a return. It is **\$19,000 for 2026** (the same as 2025), and it is indexed for inflation. There is no limit on the number of donees.
+The **annual exclusion** lets a donor give a set amount to **each** donee every year without using any of the lifetime exclusion or filing a return. It is **\$19,000 for 2026** (the same as 2025) and **\$20,000 for 2027**, and it is indexed for inflation. There is no limit on the number of donees.
 
 The exclusion is available only for gifts of a **present interest**, meaning the donee has an immediate right to use, possess, or enjoy the property. A **future interest**, such as a remainder interest in a trust, gets no annual exclusion. A gift in trust can be made a present interest by giving the beneficiary a temporary right to withdraw each contribution (a "Crummey" power). Contributions to a 529 education savings plan qualify, and a donor can elect to spread a large 529 contribution over 5 years, using 5 years of annual exclusions at once.
 
 ### Gift Splitting
 
-A married couple can elect to **split gifts**, treating every gift either spouse makes to a third party during the year as made half by each. The election must be made on Form 709, both spouses must consent, and it applies to all of their gifts to third parties that year. In effect, it doubles the annual exclusion per donee.
+A married couple can elect to **split gifts**, treating every gift either spouse makes to a third party during the year as made half by each. The election must be made on Form 709, both spouses must consent, and it applies to all of their gifts to third parties that year. Both spouses must be U.S. citizens or residents, and they must be married to each other when the gift is made. In effect, it doubles the annual exclusion per donee.
 
 > **Example:** Sam and Pat are married and want to make gifts to their three children in 2026. By splitting gifts, they can give each child up to **\$38,000** (2 × \$19,000) with no taxable gift, even if all the money comes from Sam. That is \$114,000 for the three children.
 
@@ -58,7 +58,7 @@ Gifts to a spouse who is a **U.S. citizen** qualify for an **unlimited marital d
 | Recipient spouse | Treatment |
 |---|---|
 | **U.S. citizen** | Unlimited marital deduction |
-| **Not a U.S. citizen** | No marital deduction, but a much larger annual exclusion (\$194,000 for 2026, indexed) |
+| **Not a U.S. citizen** | No marital deduction, but a much larger annual exclusion (\$194,000 for 2026 and \$201,000 for 2027, indexed) |
 
 ### Charitable Deduction
 
@@ -70,7 +70,7 @@ Gifts to qualified charities are deductible in full for gift tax purposes. Unlik
 
 ### One Rate Schedule, One Credit
 
-Gift tax and estate tax use the same rate schedule, which rises from 18% to a top rate of **40%** (reached once cumulative transfers exceed \$1,000,000). Both taxes are reduced by the same **unified credit** (the applicable credit amount), which equals the tax on the **basic exclusion amount**: \$5,945,800, the tax on \$15,000,000 for 2026. The practical result is that a donor can make \$15,000,000 of taxable gifts and bequests, combined, before owing any transfer tax.
+Gift tax and estate tax use the same rate schedule, which rises from 18% to a top rate of **40%** (reached once cumulative transfers exceed \$1,000,000). Both taxes are reduced by the same **unified credit** (the applicable credit amount), which equals the tax on the **basic exclusion amount**: \$5,945,800, the tax on \$15,000,000 for 2026 (\$6,137,800, the tax on \$15,480,000, for 2027). The practical result is that a donor can make taxable gifts and bequests, combined, up to the basic exclusion amount before owing any transfer tax.
 
 The gift tax is **cumulative**. Each year's tax is figured on all taxable gifts made during the donor's life, so credit used against earlier gifts is not available again. At death, the estate tax is computed on the taxable estate **plus** the donor's lifetime taxable gifts (**adjusted taxable gifts**), and credit is allowed for gift tax already paid.
 
@@ -85,12 +85,12 @@ flowchart TD
 
 | Term | Meaning |
 |---|---|
-| **Basic exclusion amount** | The amount of taxable transfers the unified credit shelters: \$15,000,000 for 2026, indexed after that |
+| **Basic exclusion amount** | The amount of taxable transfers the unified credit shelters: \$15,000,000 for 2026 and \$15,480,000 for 2027, indexed |
 | **Unified credit** | The tax on the basic exclusion amount, applied against gift tax and then estate tax |
 | **Adjusted taxable gifts** | Taxable gifts made after 1976, added to the taxable estate to compute the estate tax |
 | **Portability** | An estate can elect on a timely estate tax return to pass the deceased spouse's unused exclusion (DSUE) to the surviving spouse, who can use it for gifts or at death |
 
-The generation-skipping transfer (GST) tax, a separate 40% tax on transfers to grandchildren and more remote descendants, has its own exemption, also \$15,000,000 for 2026.
+The generation-skipping transfer (GST) tax, a separate 40% tax on transfers to grandchildren and more remote descendants, has its own exemption, equal to the basic exclusion amount (\$15,000,000 for 2026 and \$15,480,000 for 2027).
 
 ---
 
@@ -152,7 +152,7 @@ A donee's basis in gifted property is generally the donor's **carryover basis**,
 That trade-off drives the planning:
 
 - If the donor's estate is likely to exceed the exclusion, a gift of appreciating property can save estate tax at 40% on all future growth.
-- If the donor's estate will stay under the \$15,000,000 exclusion, there is no estate tax to save, and holding low-basis property until death usually saves more, because the heirs get a stepped-up basis.
+- If the donor's estate will stay under the basic exclusion amount, there is no estate tax to save, and holding low-basis property until death usually saves more, because the heirs get a stepped-up basis.
 
 ### Giving Property With a Loss
 
@@ -181,12 +181,12 @@ Giving income-producing or appreciated property to a family member in a lower br
 | Concept | Key rule |
 |---|---|
 | Who pays | The donor |
-| Annual exclusion | Per donee, per year (\$19,000 for 2026, indexed); present interests only; doubled by gift splitting |
+| Annual exclusion | Per donee, per year (\$19,000 for 2026 and \$20,000 for 2027, indexed); present interests only; doubled by gift splitting |
 | Tuition and medical | Unlimited and not a gift, if paid directly to the school or provider |
 | Marital deduction | Unlimited for a U.S. citizen spouse; a larger annual exclusion for a noncitizen spouse |
 | Charitable deduction | Unlimited for gift tax purposes |
-| Basic exclusion amount | \$15,000,000 for 2026 (OBBBA), indexed after that, with no sunset; shared by gift and estate tax |
-| Unified credit | The tax on the exclusion amount (\$5,945,800 for 2026); used against lifetime gifts first, then the estate |
+| Basic exclusion amount | \$15,000,000 for 2026 (OBBBA) and \$15,480,000 for 2027, indexed, with no sunset; shared by gift and estate tax |
+| Unified credit | The tax on the exclusion amount (\$5,945,800 for 2026 and \$6,137,800 for 2027); used against lifetime gifts first, then the estate |
 | Taxable gifts | Total gifts - annual exclusions - marital deduction - charitable deduction |
 | Gift tax | Tentative tax on cumulative gifts - tentative tax on prior gifts - remaining credit; top rate 40% |
 | Appreciated property | Removes future growth from the estate; the donee takes carryover basis and loses the step-up at death |

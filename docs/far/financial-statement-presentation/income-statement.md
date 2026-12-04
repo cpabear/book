@@ -4,9 +4,9 @@ The **income statement** (also called the **statement of operations** or **profi
 
 ## Elements of the Income Statement
 
-The income statement is an accrual-basis statement: revenues are recognized when earned and expenses when incurred, regardless of when cash changes hands. It reports four elements, which the conceptual framework defines in two pairs.
+The income statement is an accrual-basis statement: revenues are recognized when earned and expenses when incurred, regardless of when cash changes hands. It reports four elements, which come in two pairs.
 
-**Revenues** and **expenses** come from the entity's ongoing major or central operations: sales revenue, service revenue, and interest revenue for a bank on one side; cost of goods sold, salaries, and depreciation on the other. **Gains** and **losses** are increases and decreases in equity from peripheral or incidental transactions, such as selling a piece of equipment or settling a lawsuit. The distinction drives where an item appears on the statement, and it also drives how the item is measured.
+**Revenues** and **expenses** come from the entity's ongoing major or central operations (the wording the Codification uses to define revenue): sales revenue, service revenue, and interest revenue for a bank on one side; cost of goods sold, salaries, and depreciation on the other. **Gains** and **losses** are increases and decreases in equity from other transactions and events, typically peripheral or incidental ones such as selling a piece of equipment or settling a lawsuit. The distinction drives where an item appears on the statement, and it also drives how the item is reported.
 
 **Revenues and expenses are reported gross. Gains and losses are reported net.** When Bear Co. sells equipment that cost \$50,000, with accumulated depreciation of \$30,000, for \$25,000, it does not report \$25,000 of revenue and \$20,000 of expense. It reports a single gain of \$5,000:
 
@@ -70,7 +70,7 @@ A **multiple-step** statement separates operating from nonoperating activities a
 | Income tax expense                    |      (30,600) |
 | **Income from continuing operations** |  **\$71,400** |
 
-Net income is the same under both formats; only the subtotals differ. The multiple-step format is tested more often, so know its order: sales, cost of goods sold, gross profit, operating expenses, operating income, other revenues, gains, expenses, and losses, income tax expense, income from continuing operations, discontinued operations (net of tax), and net income.
+Net income is the same under both formats; only the subtotals differ. (With no discontinued operations, income from continuing operations is net income.) The multiple-step format is tested more often, so know its order: sales, cost of goods sold, gross profit, operating expenses, operating income, other revenues, gains, expenses, and losses, income tax expense, income from continuing operations, discontinued operations (net of tax), and net income.
 
 ### Income from Continuing Operations
 
@@ -147,7 +147,7 @@ The same table must include certain expense amounts that GAAP already requires t
 
 For example, if Grizzly Inc., a public company, reports "Cost of sales" of \$600,000 on its income statement, its note might show that the caption includes \$380,000 of inventory purchases, \$150,000 of employee compensation, and \$40,000 of depreciation, with the remaining \$30,000 described as freight and other costs.
 
-ASU 2024-03 applies to annual periods beginning after December 15, 2026, and to interim periods beginning after December 15, 2027. It is eligible for testing starting January 1, 2027. It does not apply to private companies or not-for-profit entities.
+ASU 2024-03 applies to annual reporting periods beginning after December 15, 2026, and to interim periods within annual reporting periods beginning after December 15, 2027. ASU 2025-01 clarified that wording, so that every public business entity, including one whose fiscal year does not end in December, first applies the disclosures in an annual period. A calendar-year company first includes them in its 2027 annual financial statements and in its quarterly reports in 2028. Under the AICPA's policy on new pronouncements, ASU 2024-03 is eligible for testing starting January 1, 2027, the first calendar quarter after its earliest mandatory effective date. It does not apply to private companies or not-for-profit entities.
 
 ---
 

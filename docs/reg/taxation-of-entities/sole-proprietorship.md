@@ -19,7 +19,7 @@ All business income and deductible expenses go on **Schedule C (Profit or Loss F
 
 ### Income
 
-Gross receipts include sales (less returns and allowances), fees for services, the fair market value of goods or services received in barter, interest on business accounts, and recoveries of amounts deducted in earlier years. All of it is income whether or not a payor issues an information return. For payments made after 2025, the threshold for a business to file Form 1099-NEC or 1099-MISC rose from \$600 to \$2,000, and payment platforms file Form 1099-K only when a seller has more than \$20,000 of payments and more than 200 transactions. Fewer forms do not mean less income: a return preparer still reconciles gross receipts to the owner's own records.
+Gross receipts include sales (less returns and allowances), fees for services, the fair market value of goods or services received in barter, interest on business accounts, and recoveries of amounts deducted in earlier years. All of it is income whether or not a payor issues an information return. For payments made after 2025, the threshold for a business to file Form 1099-NEC or 1099-MISC rose from \$600 to \$2,000 (indexed for inflation after 2026, to \$2,100 for payments made in 2027), and payment platforms file Form 1099-K only when a seller has more than \$20,000 of payments and more than 200 transactions. Fewer forms do not mean less income: a return preparer still reconciles gross receipts to the owner's own records.
 
 ### Deductible business expenses
 
@@ -77,7 +77,7 @@ $$
 
 For tax years beginning after 2024, **ATI** is again computed before depreciation, amortization, and depletion, a measure much like EBITDA, which makes the 30% limit more generous for capital-intensive businesses. Disallowed interest carries forward indefinitely. The limit applies at the owner level for a sole proprietorship.
 
-Most sole proprietorships are exempt. A business whose average annual gross receipts for the prior three years do not exceed an indexed threshold (\$32 million for 2026) is not subject to §163(j).
+Most sole proprietorships are exempt. A business whose average annual gross receipts for the prior three years do not exceed an indexed threshold (\$32 million for 2026, \$33 million for 2027) is not subject to §163(j).
 
 ---
 

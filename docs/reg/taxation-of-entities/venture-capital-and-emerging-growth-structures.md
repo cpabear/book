@@ -2,7 +2,7 @@
 
 **Venture capital** is a way of financing high-growth businesses, not a separate kind of tax entity. It involves two layers of entities: the **fund** that pools investors' money, and the **portfolio companies** the fund invests in. Each layer tends to use a particular structure for tax and practical reasons.
 
-For REG, the useful takeaway is the structural logic: why funds are usually partnerships, why the startups they back are usually C corporations, and why S corporations rarely fit. This short chapter draws on the entity chapters that come before it.
+The REG blueprint does not name venture capital, so treat this short chapter as an application of the entity rules it does test: partnership pass-through treatment, S corporation eligibility, and the C corporation. It explains why funds are usually partnerships, why the startups they back are usually C corporations, and why S corporations rarely fit, drawing on the entity chapters that come before it.
 
 ## Venture capital fund structure
 
@@ -26,7 +26,7 @@ The startup that receives venture money is usually a **C corporation**, very oft
 - Admit many investors of any type
 - Offer stock options and other equity compensation easily
 - Accept institutional, foreign, and tax-exempt investors without passing taxable business income through to them
-- Qualify for the **qualified small business stock (QSBS)** exclusion of §1202, if its requirements are met. For stock issued after July 4, 2025, the One Big Beautiful Bill Act (OBBBA, P.L. 119-21) allows a 50% exclusion after 3 years, 75% after 4 years, and 100% after 5 years, and it raised the per-company gain cap to \$15 million and the gross assets test to \$75 million.
+- Qualify for the **qualified small business stock (QSBS)** exclusion of §1202, if its requirements are met. For stock acquired after July 4, 2025, the One Big Beautiful Bill Act (OBBBA, P.L. 119-21) allows a 50% exclusion after 3 years, 75% after 4 years, and 100% after 5 years, and it raised the per-company gain cap to \$15 million and the gross assets test to \$75 million (both indexed for inflation after 2026: \$15.48 million and \$77.39 million for 2027).
 
 ## Why S corporations and LLCs are less common in VC-backed companies
 
@@ -40,7 +40,7 @@ An LLC taxed as a partnership can work at an early stage, but it becomes less at
 
 ## CPA exam connections
 
-A REG question will not ask for fund documents, but it can test the logic:
+Venture capital itself is not a REG blueprint topic, but the entity rules behind these choices are, so a question about them can use a venture-backed business as its setting:
 
 - Venture funds commonly use partnership-style entities.
 - Operating companies seeking institutional growth capital commonly use C corporations.
@@ -65,4 +65,4 @@ A REG question will not ask for fund documents, but it can test the logic:
 
 ## Bottom line
 
-When a REG question mentions venture capital, match the investors to the structure: passive investors pool their money in a partnership-style fund, and the high-growth operating business is usually a C corporation.
+When a question mentions venture capital, match the investors to the structure: passive investors pool their money in a partnership-style fund, and the high-growth operating business is usually a C corporation.

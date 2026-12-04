@@ -78,7 +78,9 @@ The statistics behind sample sizes and deviation rates (attribute sampling) are 
 
 ### Testing at an Interim Date
 
-The auditor may test controls at an **interim date** and then decide what additional evidence is needed for the **remaining period** to year-end. The factors include the significance of the assessed risks, the controls tested and the results, the length of the remaining period, any changes in controls since the interim date, and whether substantive procedures will cover the remaining period.
+The auditor may test controls at an **interim date**. Because the auditor usually relies on a control for the whole year, the interim results must be **rolled forward** to year-end. AU-C 330 requires two steps: obtain evidence about any **significant changes** to the controls after the interim date, and determine what **additional evidence** is needed for the **remaining period**. The factors include the significance of the assessed risks, the controls tested and the results, the length of the remaining period, the planned reduction in substantive procedures, and the control environment.
+
+**Example:** The auditor tests Bear Co.'s credit approval control on a sample of sales from January through September and finds no deviations. During year-end fieldwork, the auditor asks the credit manager whether the approval process, the people, or the credit limits in the system changed during October through December, inspects the change log for the credit module, and tests a small additional sample of fourth-quarter sales. Together, these procedures extend the conclusion to year-end.
 
 ### Using Evidence From Prior Audits
 
@@ -127,6 +129,7 @@ Two rules apply. The sample must be large enough for **both** objectives. And th
 | **When required** | Planned reliance on controls; substantive procedures alone insufficient; integrated audit of an issuer |
 | **Procedures** | Inquiry (never alone), observation, inspection, reperformance (strongest) |
 | **Deviations** | Compare the sample rate with the tolerable rate; consider cause; evaluate as a possible deficiency |
+| **Interim testing** | Obtain evidence about significant changes after the interim date; decide what more is needed for the remaining period |
 | **Prior-year evidence** | AICPA: allowed if unchanged, test at least every third audit, significant-risk controls every year; PCAOB: no rotation |
 | **Effect on substantive work** | Effective controls reduce, but never eliminate, substantive procedures |
 | **Dual-purpose tests** | One sample, two objectives; evaluate deviations and misstatements separately |

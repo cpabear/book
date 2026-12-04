@@ -34,11 +34,13 @@ If objectivity is not adequately supported, competence is lacking, or the functi
 
 ### How Much to Use
 
-Even a strong internal audit function cannot take over the external auditor's judgments. The external auditor makes **all significant judgments** and does more of the work directly when the work involves more judgment, the assessed risk of material misstatement is higher, the function's objectivity is less strongly supported, or its competence is lower. Before using the function's work, the external auditor performs procedures on it, including reperforming some of it, to confirm it is adequate for the audit's purposes.
+Even a strong internal audit function cannot take over the external auditor's judgments. The external auditor makes **all significant judgments** and does more of the work directly when the work involves more judgment, the assessed risk of material misstatement is higher, the function's objectivity is less strongly supported, or its competence is lower. Before using the function's work, the external auditor performs procedures on it, including reperforming some of it, to confirm it is adequate for the audit's purposes. The audit documentation records the evaluation of the function, the work used, and the procedures the external auditor performed on it.
 
 ### Direct Assistance
 
 When internal auditors provide **direct assistance**, the external auditor directs, supervises, and reviews their work like that of any team member. AU-C 610 adds safeguards:
+
+- The external auditor evaluates each internal auditor's objectivity and competence, and cannot use an internal auditor who faces significant threats to objectivity or lacks the competence for the work.
 
 - The entity must agree in writing that the internal auditors may follow the external auditor's instructions without interference, and the internal auditors must agree in writing to keep the audit matters confidential and to report any threat to their objectivity.
 - Internal auditors may **not** be used to perform procedures that involve significant judgments, that relate to higher assessed risks where more than limited judgment is required, that relate to work they were involved in, or that relate to the external auditor's decisions about using the internal audit function.
@@ -59,7 +61,7 @@ A **specialist** is an individual or organization with expertise in a field **ot
 
 Common examples include valuation experts (complex financial instruments, real estate, business combinations), actuaries (pensions, insurance reserves), engineers (environmental remediation estimates), and geologists (oil, gas, and mineral reserves).
 
-**Example:** Kodiak Partners, a CPA firm, is auditing Grizzly Inc., which holds significant commercial real estate. The engagement team lacks valuation expertise, so the firm engages an independent appraiser to develop its own estimate of the properties' fair value. The team evaluates the appraiser's credentials and any financial relationship with Grizzly, agrees on the scope of the work, and then evaluates the appraiser's methods, assumptions, and source data before comparing the estimate with management's.
+**Example:** Honeycomb & Hollow LLP, a CPA firm, is auditing Grizzly Inc., which holds significant commercial real estate. The engagement team lacks valuation expertise, so the firm engages an independent appraiser to develop its own estimate of the properties' fair value. The team evaluates the appraiser's credentials and any financial relationship with Grizzly, agrees on the scope of the work, and then evaluates the appraiser's methods, assumptions, and source data before comparing the estimate with management's.
 
 The auditor does **not** refer to an auditor's specialist in a report containing an **unmodified** opinion; readers might take the reference as a qualification or as a division of responsibility. A reference is allowed only in a **modified** report when it helps explain the modification, and the report must then say that the reference does not reduce the auditor's responsibility.
 
@@ -86,7 +88,7 @@ A **group audit** is an audit of financial statements that include the financial
 - **Risk-based scoping.** The group auditor decides what work to perform, and where, based on the assessed risks of material misstatement of the group financial statements. The old concept of a "significant component" is gone.
 - **Component auditors are on the engagement team.** A component auditor performs audit work on a component for the group audit and is subject to the group engagement partner's **direction, supervision, and review**, like any other team member.
 - **Aggregation risk and component performance materiality.** Misstatements that are small in each component can add up to a material amount for the group. To address that **aggregation risk**, component performance materiality is set **lower than group performance materiality**.
-- **Two-way communication.** The group auditor tells component auditors what work is required, and component auditors report back their findings, including matters relevant to going concern.
+- **Two-way communication.** The group auditor tells component auditors what work is required and shares matters relevant to their work, such as related parties and events or conditions that may raise substantial doubt about going concern. Component auditors report back their findings, such as misstatements, control deficiencies, and fraud.
 
 ### Two Ways to Work With Another Auditor
 
@@ -97,7 +99,7 @@ A **group audit** is an audit of financial statements that include the financial
 
 When the group engagement partner is involved in a component auditor's work, the partner evaluates the component auditor's competence, capabilities, independence, and compliance with ethical requirements, communicates the work required, and determines how much of that work to review. Making reference is a choice, not an obligation, and it is available only when conditions are met. Generally, the referred-to auditor must have audited the component's financial statements under GAAS or PCAOB standards and issued a report that is not restricted, and the component's statements must use the same financial reporting framework as the group (or the group auditor must evaluate the adjustments). Even then, the group auditor still evaluates the referred-to auditor's competence and independence. The referred-to auditor is named in the report only with its permission and when its report is presented with the group auditor's report.
 
-**Example:** Cub Entertainment's group audit includes a foreign subsidiary, Polar Studios. The group engagement partner uses a component auditor in that country, who becomes part of the engagement team. The partner evaluates the firm's competence and independence, sets component performance materiality below group performance materiality, sends written instructions, and reviews the component auditor's key workpapers. Cub's domestic distribution subsidiary is audited by a different firm whose own audit report the partner decides to rely on. That firm is a referred-to auditor, and the group report makes reference to its audit.
+**Example:** Cub Entertainment's group audit includes a foreign subsidiary, Polar Studios. The group engagement partner uses a component auditor in that country, who becomes part of the engagement team. The partner evaluates the firm's competence and independence, sets component performance materiality below group performance materiality, sends written instructions, and reviews the component auditor's key workpapers. Cub's domestic distribution subsidiary is audited by a different firm, which issues its own audit report on the subsidiary. The partner confirms that the conditions for making reference are met and decides to make reference. That firm is a referred-to auditor: it is not on the engagement team, and the group report refers to its audit.
 
 **Issuer audits** follow PCAOB standards. AS 1201 governs the lead auditor's supervision of other auditors who participate in the audit, and AS 1206 permits **dividing responsibility** by making reference to the audit of another accounting firm. Both apply to audits of fiscal years ending on or after December 15, 2024.
 

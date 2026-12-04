@@ -47,7 +47,9 @@ The auditor chooses the benchmark and percentage with the **primary users** in m
 
 ### Materiality for Particular Items
 
-Sometimes users care about certain amounts or disclosures at a level **below** overall materiality, such as related party transactions, executive compensation, or a key disclosure in a regulated industry. The auditor then sets a lower **materiality level for those particular classes of transactions, account balances, or disclosures**.
+Sometimes users care about certain amounts or disclosures at a level **below** overall materiality, such as related party transactions, executive compensation, or a key disclosure in a regulated industry. The auditor then sets a lower **materiality level for those particular classes of transactions, account balances, or disclosures**, and a performance materiality for each that is lower still. PCAOB AS 2105 has the same requirement for issuers: the auditor sets a separate, lower materiality level for any account or disclosure where smaller misstatements would influence a reasonable investor.
+
+**Example:** Grizzly Inc.'s overall materiality is \$500,000. Its shareholders pay close attention to dealings with officers, so the auditor sets a materiality level of \$40,000 for related party transactions and their disclosure. An undisclosed \$60,000 purchase of supplies from a company owned by the CFO is only 12% of overall materiality, but it is material to that disclosure.
 
 ---
 
@@ -82,7 +84,7 @@ Performance materiality is used to **plan and perform** procedures. Overall mate
 | **Performance materiality** (AICPA) | Below overall materiality | Designing procedures with a cushion for undetected misstatements |
 | **Tolerable misstatement** | A sample or an account (PCAOB) | Maximum acceptable misstatement in that population or account |
 
-At the other end of the scale, the auditor also sets an amount below which misstatements are **clearly trivial**. Misstatements above that amount are accumulated and evaluated with the others found during the audit.
+At the other end of the scale, the auditor also sets an amount below which misstatements are **clearly trivial**. Clearly trivial is not another way of saying immaterial: it is a much smaller amount, for misstatements that would be inconsequential even added together. Misstatements above that amount are accumulated and evaluated with the others found during the audit.
 
 ---
 
@@ -96,7 +98,7 @@ Materiality is set early, often from estimated or interim figures, so it may nee
 
 When materiality is lowered, the auditor also reconsiders performance materiality and whether the nature, timing, and extent of further procedures are still adequate.
 
-**Example:** Kodiak Partners, a CPA firm, sets planning materiality for Sloth Security at \$250,000, which is 5% of estimated pretax income of \$5 million. During fieldwork, an unexpected impairment charge drops expected pretax income to \$2 million. Kodiak Partners lowers materiality to \$100,000 (5% of \$2 million), lowers performance materiality to \$70,000, and expands its substantive testing to match.
+**Example:** Honeycomb & Hollow LLP, a CPA firm, sets planning materiality for Sloth Security at \$250,000, which is 5% of estimated pretax income of \$5 million. During fieldwork, an unexpected impairment charge drops expected pretax income to \$2 million. The firm lowers materiality to \$100,000 (5% of \$2 million), lowers performance materiality to \$70,000, and expands its substantive testing to match.
 
 :::tip[Exam Tip]
 

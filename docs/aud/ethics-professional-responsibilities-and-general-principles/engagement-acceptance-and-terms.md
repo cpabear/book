@@ -37,14 +37,15 @@ When an entity changes auditors, the **successor auditor** must communicate with
 - information bearing on the integrity of management;
 - disagreements with management about accounting policies, auditing procedures, or other significant matters;
 - communications to those charged with governance about **identified or suspected fraud** and **noncompliance with laws and regulations**;
-- communications about significant deficiencies and material weaknesses in internal control; and
+- communications about significant deficiencies and material weaknesses in internal control;
+- the predecessor's understanding of the entity's relationships and transactions with related parties and of significant unusual transactions; and
 - the predecessor's understanding of why the entity is changing auditors.
 
 The inquiries about fraud and noncompliance were made explicit by **SAS 147**, effective for periods beginning on or after June 30, 2023, which also requires the successor to document the inquiries and the predecessor's responses.
 
-The predecessor should respond promptly and fully unless unusual circumstances, such as pending litigation, prevent it; if the response is limited, the predecessor should say so. If management refuses to let the predecessor respond, or limits the response, the successor should ask why and weigh that refusal heavily in deciding whether to accept the engagement.
+The predecessor should respond promptly and fully unless unusual circumstances, such as pending litigation, prevent it; if the response is limited, the predecessor should say so. If management refuses to let the predecessor respond, or limits the response, the successor should ask why and weigh that refusal heavily in deciding whether to accept the engagement. Issuer audits follow the same sequence under AS 2610, which also requires the successor to make these inquiries before accepting the engagement.
 
-**Example:** Kodiak Partners, a CPA firm, is considering Honey Entertainment as a new audit client. With Honey Entertainment's permission, the engagement partner contacts the predecessor auditor, who reports that management refused to correct a material misstatement in the prior year and that the predecessor communicated a suspected fraud to the board. That information goes directly to management's integrity, and Kodiak Partners decides not to accept the engagement.
+**Example:** Honeycomb & Hollow LLP, a CPA firm, is considering Honey Entertainment as a new audit client. With Honey Entertainment's permission, the engagement partner contacts the predecessor auditor, who reports that management refused to correct a material misstatement in the prior year and that the predecessor communicated a suspected fraud to the board. That information goes directly to management's integrity, and Honeycomb & Hollow decides not to accept the engagement.
 
 :::tip[Exam Tip]
 
