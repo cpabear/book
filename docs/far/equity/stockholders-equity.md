@@ -57,14 +57,14 @@ Stock issued to **nonemployees** for goods or services is a share-based payment 
 A **stock subscription** is a contract in which an investor agrees to buy shares now and pay for them later, often in installments. The shares are issued only when they are fully paid. Panda Industries receives subscriptions for 2,000 shares of \$5 par common stock at \$22 per share and collects a 50% down payment:
 
 ```journal
-Dr. Stock Subscriptions Receivable    44,000
+Dr. Stock Subscriptions Receivable[ce]    44,000
     Cr. Common Stock Subscribed[e]       10,000
     Cr. APIC (Common)[e]                 34,000
 ```
 
 ```journal
 Dr. Cash[a]                           22,000
-    Cr. Stock Subscriptions Receivable    22,000
+    Cr. Stock Subscriptions Receivable[ce]    22,000
 ```
 
 When the subscriber pays the remaining \$22,000, Panda records the cash, then issues the shares by debiting Common Stock Subscribed and crediting Common Stock for \$10,000. Until then, Stock Subscriptions Receivable is generally reported as a **deduction from stockholders' equity**, not as an asset. It may be shown as an asset only when there is substantial evidence that the subscriber will pay within a reasonably short period, and Securities and Exchange Commission (SEC) registrants generally must report it as contra-equity.
@@ -211,7 +211,7 @@ On March 1, Bear Co. declares a \$2.00 per share cash dividend on 50,000 shares 
 
 ```journal
 Mar 1
-Dr. Retained Earnings (or Dividends Declared)[e]  100,000
+Dr. Retained Earnings (or Dividends Declared)[Retained Earnings=e, Dividends Declared=ce]  100,000
     Cr. Dividends Payable[l]                       100,000
 ```
 
@@ -227,7 +227,7 @@ A **property dividend** distributes noncash assets. The asset is first **remeasu
 
 ```journal
 Dr. Investments[a]              15,000
-    Cr. Gain on Appreciation of Investments  15,000
+    Cr. Gain on Appreciation of Investments[g]  15,000
 ```
 
 ```journal

@@ -35,18 +35,18 @@ Intercompany items are eliminated **at 100%**, regardless of the parent's owners
 Bear Co. (parent) has lent Polar Co. (subsidiary) \$100,000 and charged \$3,000 of interest on the loan during the year. Bear also has a \$50,000 trade receivable from Polar. Each pair of matching accounts is eliminated:
 
 ```journal
-Dr. Notes payable (Polar)     100,000
-    Cr. Notes receivable (Bear)       100,000
+Dr. Notes payable (Polar)[l]  100,000
+    Cr. Notes receivable (Bear)[a]    100,000
 ```
 
 ```journal
-Dr. Interest revenue (Bear)     3,000
-    Cr. Interest expense (Polar)        3,000
+Dr. Interest revenue (Bear)[r]  3,000
+    Cr. Interest expense (Polar)[x]     3,000
 ```
 
 ```journal
-Dr. Accounts payable (Polar)    50,000
-    Cr. Accounts receivable (Bear)     50,000
+Dr. Accounts payable (Polar)[l]    50,000
+    Cr. Accounts receivable (Bear)[a]  50,000
 ```
 
 None of these eliminations changes consolidated net income. Each removes equal amounts from both sides.
@@ -68,15 +68,15 @@ Bear Co. sells inventory costing \$60,000 to Polar Co. for \$80,000. At year-end
 **Step 1: Eliminate the intercompany sale and COGS.**
 
 ```journal
-Dr. Sales (Bear)               80,000
-    Cr. Cost of goods sold             80,000
+Dr. Sales (Bear)[r]            80,000
+    Cr. Cost of goods sold[x]          80,000
 ```
 
 **Step 2: Eliminate the unrealized profit in ending inventory.** Unrealized profit = (\$80,000 - \$60,000) × 25% = \$5,000.
 
 ```journal
-Dr. Cost of goods sold          5,000
-    Cr. Inventory (Polar)               5,000
+Dr. Cost of goods sold[x]       5,000
+    Cr. Inventory (Polar)[a]            5,000
 ```
 
 ### Upstream Sale (Subsidiary to Parent)
@@ -86,15 +86,15 @@ Polar Co. (an 80%-owned subsidiary) sells inventory costing \$40,000 to Bear Co.
 **Step 1: Eliminate the intercompany sale and COGS.**
 
 ```journal
-Dr. Sales (Polar)               55,000
-    Cr. Cost of goods sold             55,000
+Dr. Sales (Polar)[r]            55,000
+    Cr. Cost of goods sold[x]          55,000
 ```
 
 **Step 2: Eliminate the unrealized profit.** Unrealized profit = (\$55,000 - \$40,000) × 40% = \$6,000.
 
 ```journal
-Dr. Cost of goods sold          6,000
-    Cr. Inventory (Bear)                6,000
+Dr. Cost of goods sold[x]       6,000
+    Cr. Inventory (Bear)[a]             6,000
 ```
 
 Because the sale was upstream, the \$6,000 reduction in consolidated income is shared: \$4,800 (80%) reduces the parent's share and \$1,200 (20%) reduces the NCI's share.
@@ -106,8 +106,8 @@ Because the sale was upstream, the \$6,000 reduction in consolidated income is s
 When one affiliate sells land to another, the **unrealized gain or loss** is eliminated until the land is sold to an outside party. Bear Co. sells land with a book value of \$100,000 to Polar Co. for \$130,000:
 
 ```journal
-Dr. Gain on sale of land       30,000
-    Cr. Land                           30,000
+Dr. Gain on sale of land[g]    30,000
+    Cr. Land[a]                        30,000
 ```
 
 The land stays on the consolidated balance sheet at its **original cost** of \$100,000 until it is sold outside the group.
@@ -121,16 +121,16 @@ Gain on intercompany sale = \$70,000 - (\$80,000 - \$30,000) = \$20,000
 **Step 1: Eliminate the gain and restore the original cost basis.** Equipment goes from the buyer's \$70,000 back to the original \$80,000 cost, and the original \$30,000 of accumulated depreciation is reinstated:
 
 ```journal
-Dr. Gain on sale of equipment  20,000
-Dr. Equipment                  10,000
-    Cr. Accumulated depreciation       30,000
+Dr. Gain on sale of equipment[g]  20,000
+Dr. Equipment[a]               10,000
+    Cr. Accumulated depreciation[ca]   30,000
 ```
 
 **Step 2: Eliminate the excess depreciation.** Cub records depreciation of \$70,000 ÷ 5 = \$14,000 per year. The consolidated amount is \$50,000 ÷ 5 = \$10,000. The \$4,000 difference (\$20,000 ÷ 5) is eliminated each year:
 
 ```journal
-Dr. Accumulated depreciation    4,000
-    Cr. Depreciation expense            4,000
+Dr. Accumulated depreciation[ca]    4,000
+    Cr. Depreciation expense[x]         4,000
 ```
 
 At the end of Year 1, Cub carries the equipment at \$56,000 (\$70,000 - \$14,000). The consolidated carrying amount is \$40,000 (\$80,000 cost - \$40,000 accumulated depreciation). The \$16,000 difference is the part of the gain not yet realized (\$20,000 - \$4,000). Each year, another \$4,000 of the gain is realized through the lower consolidated depreciation.
@@ -144,10 +144,10 @@ When one affiliate buys the bonds of another from outside investors, the debt is
 Grizzly Inc. (parent) has \$200,000 of bonds outstanding with a carrying amount of \$196,000. Its subsidiary, Kodiak Partners, buys these bonds on the open market for \$193,000. The constructive gain is \$196,000 - \$193,000 = \$3,000:
 
 ```journal
-Dr. Bonds payable (Grizzly)            200,000
-    Cr. Discount on bonds (Grizzly)              4,000
-    Cr. Investment in bonds (Kodiak)           193,000
-    Cr. Gain on constructive retirement          3,000
+Dr. Bonds payable (Grizzly)[l]         200,000
+    Cr. Discount on bonds (Grizzly)[cl]          4,000
+    Cr. Investment in bonds (Kodiak)[a]        193,000
+    Cr. Gain on constructive retirement[g]       3,000
 ```
 
 ---

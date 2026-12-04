@@ -229,20 +229,20 @@ Capitalize the capital outlay:
 
 ```journal
 Dr. Capital Assets[a] 8,000,000
-    Cr. Expenditures: Capital Outlay 8,000,000
+    Cr. Expenditures: Capital Outlay[xp] 8,000,000
 ```
 
 Record depreciation:
 
 ```journal
-Dr. Depreciation Expense 3,200,000
+Dr. Depreciation Expense[x] 3,200,000
     Cr. Accumulated Depreciation[ca] 3,200,000
 ```
 
 Reclassify the bond proceeds as a liability:
 
 ```journal
-Dr. Other Financing Sources: Bond Proceeds 5,000,000
+Dr. Other Financing Sources: Bond Proceeds[ofs] 5,000,000
     Cr. Bonds Payable[l] 5,000,000
 ```
 
@@ -250,13 +250,13 @@ Reclassify the principal payment as a reduction of the liability:
 
 ```journal
 Dr. Bonds Payable[l] 2,000,000
-    Cr. Expenditures: Debt Service Principal 2,000,000
+    Cr. Expenditures: Debt Service Principal[xp] 2,000,000
 ```
 
 Accrue interest:
 
 ```journal
-Dr. Interest Expense 150,000
+Dr. Interest Expense[x] 150,000
     Cr. Accrued Interest Payable[l] 150,000
 ```
 

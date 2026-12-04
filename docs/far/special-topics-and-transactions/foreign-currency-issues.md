@@ -28,8 +28,8 @@ $$
 
 ```journal
 Nov 1
-Dr. Accounts receivable       130,000
-    Cr. Sales revenue                 130,000
+Dr. Accounts receivable[a]    130,000
+    Cr. Sales revenue[r]              130,000
 ```
 
 The sale is recorded once, at \$130,000. Later rate changes affect the receivable, never the revenue.
@@ -44,8 +44,8 @@ $$
 
 ```journal
 Dec 31
-Dr. Accounts receivable         5,000
-    Cr. Foreign currency gain           5,000
+Dr. Accounts receivable[a]      5,000
+    Cr. Foreign currency gain[g]        5,000
 ```
 
 ### Settlement Date
@@ -58,9 +58,9 @@ $$
 
 ```journal
 Feb 1
-Dr. Cash                      128,000
-Dr. Foreign currency loss       7,000
-    Cr. Accounts receivable           135,000
+Dr. Cash[a]                   128,000
+Dr. Foreign currency loss[lo]   7,000
+    Cr. Accounts receivable[a]        135,000
 ```
 
 Over the life of the transaction, Bear Co. recognized a \$5,000 gain in the first year and a \$7,000 loss in the second, a net loss of \$2,000. That equals the difference between the \$130,000 recorded at the sale and the \$128,000 actually collected.
@@ -81,7 +81,7 @@ On December 31, the spot rate is \$0.0072/¥. The yen has strengthened, so Bear 
 
 ```journal
 Dec 31
-Dr. Foreign currency loss 2,000
+Dr. Foreign currency loss[lo] 2,000
     Cr. Accounts payable[l] 2,000
 ```
 
@@ -91,7 +91,7 @@ On January 30, Bear Co. pays when the spot rate is \$0.0069/¥. The payment cost
 Jan 30
 Dr. Accounts payable[l] 72,000
     Cr. Cash[a] 69,000
-    Cr. Foreign currency gain 3,000
+    Cr. Foreign currency gain[g] 3,000
 ```
 
 The inventory stays at its original \$70,000 cost throughout.

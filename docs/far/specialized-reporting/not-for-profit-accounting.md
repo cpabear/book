@@ -176,7 +176,7 @@ On November 15, a donor pledges \$100,000 to Bruin Community Foundation, payable
 Nov 15
 Dr. Pledges receivable[a] 100,000
     Cr. Allowance for uncollectible pledges[ca] 3,000
-    Cr. Contribution revenue (with donor restrictions)[e] 97,000
+    Cr. Contribution revenue (with donor restrictions)[r] 97,000
 ```
 
 Pledges due in more than one year are recorded at the **present value** of the estimated future cash flows. The discount is later accreted as additional **contribution revenue**, not interest income.
@@ -187,7 +187,7 @@ A conditional promise is **not** recognized as revenue or a receivable until the
 
 ```journal
 Dr. Pledges receivable[a] 200,000
-    Cr. Contribution revenue[e] 200,000
+    Cr. Contribution revenue[r] 200,000
 ```
 
 ### Contributed Services
@@ -202,8 +202,8 @@ When a service qualifies, the NFP records contribution revenue and an equal expe
 A licensed CPA donates 40 hours of accounting services to Polar University. The CPA's normal billing rate is \$250 per hour, so the services are worth \$10,000 (40 × \$250). The services require specialized skills that the university would otherwise purchase:
 
 ```journal
-Dr. Accounting expense 10,000
-    Cr. Contribution revenue (donated services)[e] 10,000
+Dr. Accounting expense[x] 10,000
+    Cr. Contribution revenue (donated services)[r] 10,000
 ```
 
 By contrast, fifteen volunteers who spend 200 hours sorting donations at Bruin Community Foundation's warehouse provide valuable help, but the work requires no specialized skills and does not enhance a nonfinancial asset. **No entry** is recorded. The same is true of general volunteers at a soup kitchen or gift shop.
@@ -224,7 +224,7 @@ Significant contributed materials are recognized at **fair value** as both an as
 
 ```journal
 Dr. Inventory (donated supplies)[a] 15,000
-    Cr. Contribution revenue (donated materials)[e] 15,000
+    Cr. Contribution revenue (donated materials)[r] 15,000
 ```
 
 Contributed nonfinancial assets (gifts in kind) are presented as a **separate line item** in the statement of activities, apart from contributions of cash and other financial assets, and the notes disaggregate them by category.
@@ -249,14 +249,14 @@ Grizzly Wildlife Fund, an NFP, holds a gala dinner. Tickets cost \$500 each, and
 
 ```journal
 Dr. Cash[a] 500
-    Cr. Contribution revenue[e] 380
-    Cr. Special event revenue[e] 120
+    Cr. Contribution revenue[r] 380
+    Cr. Special event revenue[r] 120
 ```
 
 The cost of the dinner, \$80 per plate, is recorded as an expense. It is the cost of what the donor bought, not a cost of raising contributions; the costs of promoting the gala, such as printed invitations, are fundraising expenses.
 
 ```journal
-Dr. Costs of direct benefits to donors 80
+Dr. Costs of direct benefits to donors[x] 80
     Cr. Cash[a] 80
 ```
 
@@ -306,7 +306,7 @@ An endowment is **underwater** when its fair value falls below the original gift
 A donor gave \$1,000,000 to Bruin Community Foundation as a permanent endowment. After market declines, the endowment's fair value drops to \$920,000:
 
 ```journal
-Dr. Unrealized loss on endowment investments 80,000
+Dr. Unrealized loss on endowment investments[lo] 80,000
     Cr. Investment in endowment[a] 80,000
 ```
 

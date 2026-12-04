@@ -110,13 +110,13 @@ The worksheet entries for Grizzly County's year are below. Each one turns a modi
 
 ```journal
 Dr. Capital Assets[a] 6,200,000
-Cr. Expenditures (Capital Outlay) 6,200,000
+Cr. Expenditures (Capital Outlay)[xp] 6,200,000
 ```
 
 **2. Record depreciation expense.**
 
 ```journal
-Dr. Depreciation Expense 3,400,000
+Dr. Depreciation Expense[x] 3,400,000
 Cr. Accumulated Depreciation[ca] 3,400,000
 ```
 
@@ -124,14 +124,14 @@ Cr. Accumulated Depreciation[ca] 3,400,000
 
 ```journal
 Dr. Accumulated Depreciation[ca] 400,000
-Dr. Loss on Disposal of Capital Assets 250,000
+Dr. Loss on Disposal of Capital Assets[lo] 250,000
 Cr. Capital Assets[a] 650,000
 ```
 
 **4. Replace bond proceeds with the liability.**
 
 ```journal
-Dr. Other Financing Sources (Bond Proceeds) 4,000,000
+Dr. Other Financing Sources (Bond Proceeds)[ofs] 4,000,000
 Cr. Bonds Payable[l] 4,000,000
 ```
 
@@ -139,13 +139,13 @@ Cr. Bonds Payable[l] 4,000,000
 
 ```journal
 Dr. Bonds Payable[l] 2,800,000
-Cr. Expenditures (Debt Service, Principal) 2,800,000
+Cr. Expenditures (Debt Service, Principal)[xp] 2,800,000
 ```
 
 **6. Accrue interest.**
 
 ```journal
-Dr. Interest Expense 45,000
+Dr. Interest Expense[x] 45,000
 Cr. Accrued Interest Payable[l] 45,000
 ```
 
@@ -153,20 +153,20 @@ Cr. Accrued Interest Payable[l] 45,000
 
 ```journal
 Dr. Premium on Bonds Payable[l] 120,000
-Cr. Interest Expense 120,000
+Cr. Interest Expense[x] 120,000
 ```
 
 **8. Recognize revenue that was earned but not available.**
 
 ```journal
-Dr. Deferred Inflows of Resources (Unavailable Revenue) 315,000
-Cr. Property Tax Revenue 315,000
+Dr. Deferred Inflows of Resources (Unavailable Revenue)[di] 315,000
+Cr. Property Tax Revenue[r] 315,000
 ```
 
 **9. Accrue the increase in compensated absences.**
 
 ```journal
-Dr. Compensated Absences Expense 180,000
+Dr. Compensated Absences Expense[x] 180,000
 Cr. Compensated Absences Payable[l] 180,000
 ```
 

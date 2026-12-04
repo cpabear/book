@@ -159,7 +159,7 @@ Dr. Cash[a] 900,000
 Dr. Investment in Sloth Security[a] 300,000
 Dr. Noncontrolling Interest[e] 200,000
 Cr. Net Assets of Sloth Security[a] 1,000,000
-Cr. Gain on Deconsolidation 400,000
+Cr. Gain on Deconsolidation[g] 400,000
 ```
 
 The gain has two parts: \$300,000 on the shares sold (\$900,000 - 60% × \$1,000,000) and \$100,000 from remeasuring the retained 20% (\$300,000 - 20% × \$1,000,000). The contrast with the first example is the exam point: selling shares while keeping control never produces a gain or loss in net income, but losing control is treated as a sale, with the gain or loss in net income.

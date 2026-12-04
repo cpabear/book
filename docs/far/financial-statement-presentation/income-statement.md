@@ -18,7 +18,7 @@ $$
 Dr. Cash[a]                       25,000
 Dr. Accumulated depreciation[ca]  30,000
     Cr. Equipment[a]                  50,000
-    Cr. Gain on sale of equipment      5,000
+    Cr. Gain on sale of equipment[g]   5,000
 ```
 
 It also helps to see expenses as **expired costs**. A cost that still has future benefit, such as prepaid insurance, inventory, or equipment, is an asset on the balance sheet. When the benefit is used up, the cost expires and moves to the income statement as an expense: insurance expense, cost of goods sold, or depreciation.
@@ -106,7 +106,7 @@ $$
 $$
 
 ```journal
-Dr. Loss on impairment (discontinued operations)    150,000
+Dr. Loss on impairment (discontinued operations)[lo]    150,000
     Cr. Net assets of discontinued component[a]          150,000
 ```
 
@@ -124,7 +124,7 @@ If fair value less costs to sell later **increases**, Polar recognizes a gain in
 
 ```journal
 Dr. Net assets of discontinued component[a]    60,000
-    Cr. Gain on recovery (discontinued operations)    60,000
+    Cr. Gain on recovery (discontinued operations)[g]    60,000
 ```
 
 Because of the limit, a component can never be written up above its carrying amount before the impairment.
@@ -169,7 +169,7 @@ Dr. Inventory[a]           110,000
 At the balance sheet date, **monetary items** denominated in a foreign currency, such as receivables and payables, are remeasured at the **current spot rate**. Nonmonetary items, such as the inventory, stay at the historical rate. If the spot rate at year-end is \$1.15 per euro, the payable is now \$115,000, and Grizzly has a \$5,000 loss:
 
 ```journal
-Dr. Foreign currency transaction loss    5,000
+Dr. Foreign currency transaction loss[lo]    5,000
     Cr. Accounts payable[l]                 5,000
 ```
 
@@ -178,7 +178,7 @@ When the transaction is settled, any further change since the last balance sheet
 ```journal
 Dr. Accounts payable[l]                 115,000
     Cr. Cash[a]                             112,000
-    Cr. Foreign currency transaction gain     3,000
+    Cr. Foreign currency transaction gain[g]  3,000
 ```
 
 Over the life of the transaction, Grizzly's net loss is \$2,000, the difference between the \$110,000 originally recorded and the \$112,000 paid.

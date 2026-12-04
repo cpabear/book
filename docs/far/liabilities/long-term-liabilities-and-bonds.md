@@ -29,8 +29,8 @@ $$
 $$
 
 ```journal
-Dr. Cash                      100,000
-    Cr. Notes payable                 100,000
+Dr. Cash[a]                   100,000
+    Cr. Notes payable[l]              100,000
 ```
 
 ### Noninterest-Bearing Notes
@@ -44,16 +44,16 @@ $$
 $$
 
 ```journal
-Dr. Cash                       41,322
-Dr. Discount on notes payable   8,678
-    Cr. Notes payable                  50,000
+Dr. Cash[a]                    41,322
+Dr. Discount on notes payable[cl]   8,678
+    Cr. Notes payable[l]               50,000
 ```
 
 Year 1 interest expense is \$41,322 × 10% = \$4,132:
 
 ```journal
-Dr. Interest expense            4,132
-    Cr. Discount on notes payable       4,132
+Dr. Interest expense[x]         4,132
+    Cr. Discount on notes payable[cl]   4,132
 ```
 
 ---
@@ -103,9 +103,9 @@ $$
 The coupon rate is below the market rate, so the bonds are issued at a **discount** of \$38,609 (\$500,000 - \$461,391).
 
 ```journal
-Dr. Cash                      461,391
-Dr. Discount on bonds payable  38,609
-    Cr. Bonds payable                 500,000
+Dr. Cash[a]                   461,391
+Dr. Discount on bonds payable[cl]  38,609
+    Cr. Bonds payable[l]              500,000
 ```
 
 ### Carrying Value and Issue Costs
@@ -116,7 +116,7 @@ The bonds' **carrying value** is face value minus any unamortized discount, or p
 
 ```journal
 Dr. Debt issue costs[cl]       12,000
-    Cr. Cash                           12,000
+    Cr. Cash[a]                        12,000
 ```
 
 The bonds' net carrying amount is then \$449,391 (\$461,391 - \$12,000). The effective rate becomes the rate that discounts the bond payments to that amount, about 5.33% per half-year instead of 5%, so first-period interest expense would be about \$23,960 (\$449,391 × 5.332%) rather than the \$23,070 computed below. To keep the numbers simple, the rest of the Grizzly example ignores issue costs.
@@ -144,9 +144,9 @@ $$
 $$
 
 ```journal
-Dr. Interest expense           23,070
-    Cr. Discount on bonds payable       3,070
-    Cr. Cash                           20,000
+Dr. Interest expense[x]        23,070
+    Cr. Discount on bonds payable[cl]   3,070
+    Cr. Cash[a]                        20,000
 ```
 
 New carrying value = \$461,391 + \$3,070 = \$464,461. The schedule continues the same way:
@@ -170,17 +170,17 @@ When bonds are issued between interest payment dates, the buyer pays the issuer 
 Kodiak Partners issues \$200,000 of 6% bonds (interest paid semiannually on January 1 and July 1) at par on March 1. Accrued interest is \$200,000 × 6% × 2/12 = \$2,000:
 
 ```journal
-Dr. Cash                      202,000
-    Cr. Bonds payable                 200,000
-    Cr. Interest payable                2,000
+Dr. Cash[a]                   202,000
+    Cr. Bonds payable[l]              200,000
+    Cr. Interest payable[l]             2,000
 ```
 
 On July 1, Kodiak Partners pays the full semiannual interest of \$6,000. Only \$4,000 (four months) is interest expense:
 
 ```journal
-Dr. Interest payable            2,000
-Dr. Interest expense            4,000
-    Cr. Cash                            6,000
+Dr. Interest payable[l]         2,000
+Dr. Interest expense[x]         4,000
+    Cr. Cash[a]                         6,000
 ```
 
 ## Year-End Accrual
@@ -192,8 +192,8 @@ $$
 $$
 
 ```journal
-Dr. Interest expense            6,000
-    Cr. Interest payable                6,000
+Dr. Interest expense[x]         6,000
+    Cr. Interest payable[l]             6,000
 ```
 
 If the bonds were issued at a premium or discount, the issuer also records amortization for the three months.
@@ -239,10 +239,10 @@ Panda Industries settles a \$500,000 note by transferring land with a book value
 - Gain on restructuring: \$500,000 - \$350,000 = \$150,000
 
 ```journal
-Dr. Notes payable             500,000
-    Cr. Land                          300,000
-    Cr. Gain on disposition of land    50,000
-    Cr. Gain on restructuring         150,000
+Dr. Notes payable[l]          500,000
+    Cr. Land[a]                       300,000
+    Cr. Gain on disposition of land[g]    50,000
+    Cr. Gain on restructuring[g]      150,000
 ```
 
 #### Equity Transfer
@@ -259,10 +259,10 @@ When the terms are modified, the debtor compares the **total undiscounted future
 Sloth Security owes a \$500,000 note plus \$50,000 of accrued interest. Because Sloth is in financial difficulty, the lender reduces the principal to \$400,000, forgives the accrued interest, and lowers the rate to 5% for the remaining 2 years. Future payments total \$440,000 (\$400,000 principal + 2 × \$20,000 interest), which is less than the \$550,000 carrying amount, so Sloth recognizes a \$110,000 gain:
 
 ```journal
-Dr. Notes payable             500,000
-Dr. Interest payable           50,000
-    Cr. Restructured note payable     440,000
-    Cr. Gain on restructuring         110,000
+Dr. Notes payable[l]          500,000
+Dr. Interest payable[l]        50,000
+    Cr. Restructured note payable[l]  440,000
+    Cr. Gain on restructuring[g]      110,000
 ```
 
 Creditors no longer apply separate TDR accounting. ASU 2022-02 eliminated the creditor TDR recognition and measurement guidance for entities that apply the current expected credit loss (CECL) model in ASC 326. A creditor now accounts for the change under the general loan modification guidance and measures credit losses under CECL. The rules above are for the **debtor**.
@@ -298,10 +298,10 @@ Cub Entertainment retires \$100,000 face value bonds (carrying value \$97,200) a
 - Loss = \$97,200 - \$102,000 = \$4,800
 
 ```journal
-Dr. Bonds payable             100,000
-Dr. Loss on extinguishment      4,800
-    Cr. Discount on bonds payable       2,800
-    Cr. Cash                          102,000
+Dr. Bonds payable[l]          100,000
+Dr. Loss on extinguishment[lo]  4,800
+    Cr. Discount on bonds payable[cl]   2,800
+    Cr. Cash[a]                       102,000
 ```
 
 The gain or loss is reported in **income from continuing operations**. The extraordinary item classification no longer exists.
@@ -321,11 +321,11 @@ Polar Co. has \$1,000,000 of convertible bonds outstanding with a carrying amoun
 - Induced conversion expense: 5,000 extra shares × \$60 = \$300,000
 
 ```journal
-Dr. Bonds payable                 1,000,000
-Dr. Induced conversion expense      300,000
-    Cr. Discount on bonds payable           20,000
-    Cr. Common stock                        25,000
-    Cr. Additional paid-in capital       1,255,000
+Dr. Bonds payable[l]              1,000,000
+Dr. Induced conversion expense[x]   300,000
+    Cr. Discount on bonds payable[cl]       20,000
+    Cr. Common stock[e]                     25,000
+    Cr. Additional paid-in capital[e]    1,255,000
 ```
 
 ASU 2024-04, eligible for testing since January 1, 2026, clarifies which settlements qualify. A settlement is accounted for as an induced conversion only if the offer gives the holder at least the consideration, in form and amount, issuable under the existing conversion privileges, tested on the date the holder accepts. If the conversion terms were changed within the past year in a modification that was not accounted for as an extinguishment, the comparison uses the terms that existed one year earlier. The guidance also applies to debt with cash conversion features and to debt that is not currently convertible, as long as the conversion feature was substantive both when the debt was issued and when the offer is accepted. A settlement that fails the test is accounted for as a debt extinguishment.

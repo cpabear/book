@@ -71,7 +71,7 @@ The entries follow the statement's own order: assets first, then liabilities, th
 An unconditional promise to give is recognized when it is made. One that will be collected over several years is measured at the present value of the cash the NFP expects to receive (ASC 958-605-30 and ASC 958-310). Grizzly expects to collect 95% of each installment, or \$95,000 a year, so the pledge is worth \$258,704 today (\$95,000 × 2.7232). The receivable stays at its \$300,000 face amount, reduced by a \$15,000 allowance for uncollectible pledges (5% of \$300,000) and a \$26,296 discount (\$285,000 of expected collections less their \$258,704 present value). The bookkeeper chose the right class: the cash arrives in later years and is restricted to the enclosure, so the revenue is with donor restrictions. Only the amount was wrong.
 
 ```journal
-Dr. Contributions with donor restrictions 41,296
+Dr. Contributions with donor restrictions[r] 41,296
     Cr. Allowance for uncollectible pledges[ca] 15,000
     Cr. Discount on pledges receivable[ca] 26,296
 ```
@@ -82,7 +82,7 @@ NFPs report investments in debt securities, and in equity securities with readil
 
 ```journal
 Dr. Investments[a] 60,000
-    Cr. Investment return 60,000
+    Cr. Investment return[g] 60,000
 ```
 
 ### 3. Contributed Land
@@ -91,7 +91,7 @@ A contributed nonfinancial asset is recognized at its fair value on the date of 
 
 ```journal
 Dr. Land[a] 180,000
-    Cr. Contributions of nonfinancial assets 180,000
+    Cr. Contributions of nonfinancial assets[r] 180,000
 ```
 
 ### 4. Conditional Grant Received in Advance
@@ -99,7 +99,7 @@ Dr. Land[a] 180,000
 Kodiak's promise contains both a **barrier** (accreditation by a set date) and a **right of return** of the money advanced, so it is a conditional contribution (ASC 958-605-25). Nothing is revenue until Grizzly overcomes the barrier, and cash received before then is a **refundable advance**, a liability. The unpaid \$60,000 is not recorded at all; Grizzly discloses it in the notes as a conditional promise.
 
 ```journal
-Dr. Contributions without donor restrictions 60,000
+Dr. Contributions without donor restrictions[r] 60,000
     Cr. Refundable advance[l] 60,000
 ```
 
@@ -108,7 +108,7 @@ Dr. Contributions without donor restrictions 60,000
 Dues that buy benefits of roughly equal value are an exchange transaction, not a contribution, so they follow ASC 606 and are earned over the membership year (ASC 958-605 explains how to tell the two apart). None of the 2027 membership year has passed, so the \$36,000 is a contract liability.
 
 ```journal
-Dr. Membership dues 36,000
+Dr. Membership dues[r] 36,000
     Cr. Dues received in advance[l] 36,000
 ```
 
@@ -117,8 +117,8 @@ Dr. Membership dues 36,000
 A gift that the donor requires to be held in perpetuity is a contribution with donor restrictions in the year it is received, however the cash is later invested (ASC 958-605 and ASC 958-205). Two entries fix the error. The first moves the revenue to the right class. The second separates the cash, because cash that a donor has limited to a long-term purpose may not be reported with cash available for current use (ASC 958-210-45).
 
 ```journal
-Dr. Contributions without donor restrictions 200,000
-    Cr. Contributions with donor restrictions 200,000
+Dr. Contributions without donor restrictions[r] 200,000
+    Cr. Contributions with donor restrictions[r] 200,000
 ```
 
 ```journal
@@ -255,5 +255,5 @@ The qualitative part explains the policy behind the numbers. Grizzly aims to kee
 ```journal
 Dec 31, 2027
 Dr. Discount on pledges receivable[ca] 12,935
-    Cr. Contributions with donor restrictions 12,935
+    Cr. Contributions with donor restrictions[r] 12,935
 ```

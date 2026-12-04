@@ -86,8 +86,8 @@ Payments to a customer, such as slotting fees or cooperative advertising allowan
 Polar Co. pays a retailer \$50,000 for shelf space. This is consideration payable to a customer, so it reduces revenue:
 
 ```journal
-Dr. Revenue (contra)           50,000
-    Cr. Cash                           50,000
+Dr. Revenue (contra)[cr]       50,000
+    Cr. Cash[a]                        50,000
 ```
 
 Some companies pay customers in equity, for example warrants that vest as the customer buys more. This **share-based consideration payable to a customer** is measured under the stock compensation guidance (ASC 718) and also reduces the transaction price. ASU 2025-04, eligible for testing January 1, 2027, clarifies three points for these awards: vesting conditions based on the customer's purchases (including purchases by the customer's own customers) are **performance conditions**; the entity must **estimate forfeitures** rather than recognize them as they occur; and the variable consideration constraint does not apply. Awards to employees and other nonemployees are unaffected.
@@ -157,13 +157,13 @@ $$
 Because the revenue has not been billed, the debit is to a contract asset:
 
 ```journal
-Dr. Contract asset            800,000
-    Cr. Revenue                       800,000
+Dr. Contract asset[a]         800,000
+    Cr. Revenue[r]                    800,000
 ```
 
 ```journal
-Dr. Construction expense      600,000
-    Cr. Cash (or Materials, Payables)  600,000
+Dr. Construction expense[x]   600,000
+    Cr. Cash (or Materials, Payables)[Cash=a, Materials=a, Payables=l]  600,000
 ```
 
 Year 1 gross profit is \$200,000 (\$800,000 - \$600,000).
@@ -183,13 +183,13 @@ If none of the over-time criteria are met, revenue is recognized at the **point 
 Bear Co. ships inventory FOB (free on board) shipping point on December 28 for \$75,000. The inventory cost \$50,000. Control transfers at shipment, so Bear Co. recognizes the sale on December 28:
 
 ```journal
-Dr. Accounts receivable        75,000
-    Cr. Sales revenue                  75,000
+Dr. Accounts receivable[a]     75,000
+    Cr. Sales revenue[r]               75,000
 ```
 
 ```journal
-Dr. Cost of goods sold         50,000
-    Cr. Inventory                      50,000
+Dr. Cost of goods sold[x]      50,000
+    Cr. Inventory[a]                   50,000
 ```
 
 ---
@@ -207,15 +207,15 @@ When performance and payment happen at different times, the contract creates an 
 Cub Entertainment receives \$30,000 upfront for a 12-month subscription service:
 
 ```journal
-Dr. Cash                       30,000
-    Cr. Contract liability             30,000
+Dr. Cash[a]                    30,000
+    Cr. Contract liability[l]          30,000
 ```
 
 Each month, as service is provided (\$30,000 ÷ 12 = \$2,500):
 
 ```journal
-Dr. Contract liability          2,500
-    Cr. Subscription revenue            2,500
+Dr. Contract liability[l]       2,500
+    Cr. Subscription revenue[r]         2,500
 ```
 
 ---
@@ -244,7 +244,7 @@ The service is provided evenly, so Bear amortizes the asset over the 3-year cont
 
 ```journal
 Dec 31
-Dr. Commission expense 4,000
+Dr. Commission expense[x] 4,000
     Cr. Contract acquisition costs[a] 4,000
 ```
 
@@ -309,15 +309,15 @@ When a customer has the right to return a product, the entity:
 Kodiak Partners sells \$500,000 of merchandise and estimates a 5% return rate based on historical data. Cost of goods is 60% of the selling price.
 
 ```journal
-Dr. Accounts receivable        500,000
-    Cr. Sales revenue                  475,000
-    Cr. Refund liability                25,000
+Dr. Accounts receivable[a]     500,000
+    Cr. Sales revenue[r]               475,000
+    Cr. Refund liability[l]             25,000
 ```
 
 ```journal
-Dr. Cost of goods sold         285,000
-Dr. Right of return asset       15,000
-    Cr. Inventory                      300,000
+Dr. Cost of goods sold[x]      285,000
+Dr. Right of return asset[a]    15,000
+    Cr. Inventory[a]                   300,000
 ```
 
 Total cost is \$500,000 × 60% = \$300,000. The cost of the expected returns is \$25,000 × 60% = \$15,000, which becomes the right of return asset.
@@ -333,8 +333,8 @@ A **gift card** is a prepayment for future goods or services, so the cash receiv
 Cub Entertainment sells \$10,000 of gift cards and expects \$1,000 (10%) never to be redeemed. During the year, customers redeem \$4,500 of cards, half of the \$9,000 Cub expects to be redeemed, so Cub also recognizes half of the expected breakage (\$500):
 
 ```journal
-Dr. Contract liability          5,000
-    Cr. Revenue                        5,000
+Dr. Contract liability[l]       5,000
+    Cr. Revenue[r]                     5,000
 ```
 
 ---

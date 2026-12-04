@@ -131,13 +131,13 @@ Each year's revenue is cumulative revenue to date minus revenue already recogniz
 ```journal
 Year 1
 Dr. Contract Asset[a] 900,000
-Cr. Construction Revenue 900,000
+Cr. Construction Revenue[r] 900,000
 ```
 
 ```journal
 Year 1
-Dr. Construction Costs 720,000
-Cr. Cash, Materials, and Payables 720,000
+Dr. Construction Costs[x] 720,000
+Cr. Cash, Materials, and Payables[Cash=a, Materials=a, Payables=l] 720,000
 ```
 
 If revised estimates show that a construction-type or production-type contract will lose money overall, the **entire expected loss** is recognized immediately (ASC 605-35), not spread over the remaining work.
@@ -189,7 +189,7 @@ Cr. Contract Liability[l] 300,000
 ```journal
 End of each year
 Dr. Contract Liability[l] 100,000
-Cr. License Revenue 100,000
+Cr. License Revenue[r] 100,000
 ```
 
 If Bear Co. instead licensed a finished software product for three years, with no further obligations, it would recognize the full \$300,000 when Polar Inc. could first use the software. Either way, revenue for a **renewal** of a license cannot be recognized before the renewal period begins.
@@ -288,7 +288,7 @@ When the equipment is 50% complete, Bear Co. has earned \$412,000 × 50% = \$206
 ```journal
 Equipment, 50% complete
 Dr. Contract Asset[a] 206,000
-Cr. Revenue 206,000
+Cr. Revenue[r] 206,000
 ```
 
 Installation revenue of \$62,000 is recognized over the two weeks of work. Maintenance revenue is recognized evenly over eight quarters, \$186,000 / 8 = \$23,250 per quarter. Assuming Bear Co. bills the maintenance quarterly as it performs, each quarter's entry is:
@@ -296,7 +296,7 @@ Installation revenue of \$62,000 is recognized over the two weeks of work. Maint
 ```journal
 Each quarter of maintenance
 Dr. Accounts Receivable[a] 23,250
-Cr. Service Revenue 23,250
+Cr. Service Revenue[r] 23,250
 ```
 
 ---

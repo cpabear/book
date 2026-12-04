@@ -99,14 +99,14 @@ The price variance depends on **when** it is measured, and the AQ in its formula
 ```journal
 Materials purchased
 Dr. Raw Materials[a] 32,500
-Dr. Materials Price Variance 1,300
+Dr. Materials Price Variance[var] 1,300
 Cr. Accounts Payable[l] 33,800
 ```
 
 ```journal
 Materials used
 Dr. Work in Process[a] 30,000
-Dr. Materials Quantity Variance 1,500
+Dr. Materials Quantity Variance[var] 1,500
 Cr. Raw Materials[a] 31,500
 ```
 

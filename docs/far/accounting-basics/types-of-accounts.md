@@ -14,7 +14,7 @@ A cash sale increases an asset (Cash) and a revenue account:
 
 ```journal
 Dr. Cash[a] 1,000
-    Cr. Sales Revenue 1,000
+    Cr. Sales Revenue[r] 1,000
 ```
 
 ### Contra-Assets

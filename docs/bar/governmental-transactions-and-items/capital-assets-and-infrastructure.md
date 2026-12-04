@@ -53,7 +53,7 @@ Under **GASB 89**, interest incurred during construction is **not** capitalized.
 Bear City buys a fire truck for \$650,000 cash, paid from the General Fund. In the General Fund, the purchase is an expenditure:
 
 ```journal
-Dr. Expenditures (Capital Outlay) 650,000
+Dr. Expenditures (Capital Outlay)[xp] 650,000
 Cr. Cash[a] 650,000
 ```
 
@@ -70,7 +70,7 @@ A developer donates land for a city park. The land's acquisition value is \$1,20
 
 ```journal
 Dr. Land[a] 1,200,000
-Cr. Capital Grants and Contributions 1,200,000
+Cr. Capital Grants and Contributions[r] 1,200,000
 ```
 
 No entry is made in the governmental funds, because no financial resources were received.
@@ -92,7 +92,7 @@ $$
 $$
 
 ```journal
-Dr. Depreciation Expense (Public Safety) 60,000
+Dr. Depreciation Expense (Public Safety)[x] 60,000
 Cr. Accumulated Depreciation (Machinery and Equipment)[ca] 60,000
 ```
 
@@ -144,7 +144,7 @@ Cr. Lease Liability[l] 420,000
 Annual amortization is \$420,000 ÷ 5 = \$84,000:
 
 ```journal
-Dr. Amortization Expense (General Government) 84,000
+Dr. Amortization Expense (General Government)[x] 84,000
 Cr. Accumulated Amortization (Lease Asset)[ca] 84,000
 ```
 
@@ -220,7 +220,7 @@ Under the **restoration cost approach**, the loss is not simply the cost of repa
 A flood damages a Kodiak County bridge with a carrying amount of \$8,000,000. Restoring it would cost \$2,500,000 today, and replacing it would cost \$12,500,000. Restoration is 20% of replacement cost (\$2,500,000 ÷ \$12,500,000), so the impairment loss is 20% of the carrying amount, or \$1,600,000.
 
 ```journal
-Dr. Impairment Loss (Public Works) 1,600,000
+Dr. Impairment Loss (Public Works)[lo] 1,600,000
 Cr. Accumulated Depreciation (Infrastructure)[ca] 1,600,000
 ```
 

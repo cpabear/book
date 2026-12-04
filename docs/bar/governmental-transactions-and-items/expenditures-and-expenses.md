@@ -50,7 +50,7 @@ Bear City starts the year with no supplies on hand, buys \$60,000 of supplies du
 Under the **purchase method**, the whole \$60,000 is an expenditure when bought:
 
 ```journal
-Dr. Expenditures 60,000
+Dr. Expenditures[xp] 60,000
 Cr. Cash[a] 60,000
 ```
 
@@ -71,7 +71,7 @@ Cr. Cash[a] 60,000
 At year-end, the \$52,000 used is recorded as an expenditure:
 
 ```journal
-Dr. Expenditures 52,000
+Dr. Expenditures[xp] 52,000
 Cr. Inventory of Supplies[a] 52,000
 ```
 
@@ -84,8 +84,8 @@ Principal and interest on general long-term debt are expenditures, usually of th
 Bear City's debt service fund pays a \$500,000 principal installment and \$75,000 of interest on their due date:
 
 ```journal
-Dr. Expenditures (Debt Service, Principal) 500,000
-Dr. Expenditures (Debt Service, Interest) 75,000
+Dr. Expenditures (Debt Service, Principal)[xp] 500,000
+Dr. Expenditures (Debt Service, Interest)[xp] 75,000
 Cr. Cash[a] 575,000
 ```
 
@@ -116,21 +116,21 @@ Under the accrual basis, an expense is recognized when the resources are used up
 Government-wide entries look like business entries. Depreciation on equipment:
 
 ```journal
-Dr. Depreciation Expense 50,000
+Dr. Depreciation Expense[x] 50,000
 Cr. Accumulated Depreciation[ca] 50,000
 ```
 
 The full cost of leave earned during the year:
 
 ```journal
-Dr. Compensated Absences Expense 120,000
+Dr. Compensated Absences Expense[x] 120,000
 Cr. Compensated Absences Payable[l] 120,000
 ```
 
 Proprietary funds record the same kinds of entries in the fund itself. For example, an enterprise fund that owes its employees \$150,000 of wages at year-end accrues them as an operating expense:
 
 ```journal
-Dr. Operating Expenses (Wages) 150,000
+Dr. Operating Expenses (Wages)[x] 150,000
 Cr. Accrued Wages Payable[l] 150,000
 ```
 

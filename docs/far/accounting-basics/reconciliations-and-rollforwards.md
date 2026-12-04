@@ -140,9 +140,9 @@ Bear records only the book-side items, in one entry. The NSF check goes back to 
 ```journal
 Nov 30
 Dr. Accounts receivable[a] 1,850
-Dr. Bank service charge expense 45
+Dr. Bank service charge expense[x] 45
 Dr. Accounts payable[l] 540
-    Cr. Interest income 60
+    Cr. Interest income[r] 60
     Cr. Cash[a] 2,375
 ```
 
@@ -249,27 +249,27 @@ The allowance rolls forward from \$6,000, less \$8,000 of write-offs, plus the \
 
 ```journal
 Dec 31
-Dr. Sales returns and allowances 4,000
+Dr. Sales returns and allowances[cr] 4,000
     Cr. Accounts receivable[a] 4,000
 ```
 
 ```journal
 Dec 31
-Dr. Sales revenue 600
+Dr. Sales revenue[r] 600
     Cr. Accounts receivable[a] 600
 ```
 
 ```journal
 Dec 31
 Dr. Accounts receivable[a] 10,000
-Dr. Cost of goods sold 6,000
-    Cr. Sales revenue 10,000
+Dr. Cost of goods sold[x] 6,000
+    Cr. Sales revenue[r] 10,000
     Cr. Inventory[a] 6,000
 ```
 
 ```journal
 Dec 31
-Dr. Credit loss expense 9,100
+Dr. Credit loss expense[x] 9,100
     Cr. Allowance for credit losses[ca] 9,100
 ```
 
@@ -306,7 +306,7 @@ The staff compared the count with the ledger and proposed writing the ledger dow
 
 ```journal
 Dec 31
-Dr. Cost of goods sold 16,300
+Dr. Cost of goods sold[x] 16,300
     Cr. Inventory[a] 16,300
 ```
 
@@ -374,7 +374,7 @@ Dr. Inventory[a] 3,500
 
 ```journal
 Dec 31
-Dr. Cost of goods sold 1,800
+Dr. Cost of goods sold[x] 1,800
     Cr. Inventory[a] 1,800
 ```
 
@@ -492,12 +492,12 @@ Dr. Accumulated depreciation[ca] 25,000
 ```journal
 Dec 31
 Dr. Accumulated depreciation[ca] 2,000
-    Cr. Loss on sale of equipment 2,000
+    Cr. Loss on sale of equipment[lo] 2,000
 ```
 
 ```journal
 Dec 31
-Dr. Depreciation expense 250
+Dr. Depreciation expense[x] 250
     Cr. Accumulated depreciation[ca] 250
 ```
 
@@ -614,7 +614,7 @@ Dr. Inventory[a] 10,500
 
 ```journal
 Dec 31
-Dr. Legal fees expense 9,500
+Dr. Legal fees expense[x] 9,500
     Cr. Accrued liabilities[l] 9,500
 ```
 

@@ -56,7 +56,7 @@ Total compensation cost is 10,000 × \$8 = \$80,000, recognized evenly at \$80,0
 
 ```journal
 Dec 31, Year 1
-Dr. Compensation Expense 20,000
+Dr. Compensation Expense[x] 20,000
 Cr. Additional Paid-In Capital (Stock Options)[e] 20,000
 ```
 
@@ -84,7 +84,7 @@ On January 1, Year 1, Bear Co. grants an executive 4,500 RSUs when its share pri
 
 ```journal
 Dec 31, Year 1
-Dr. Compensation Expense 60,000
+Dr. Compensation Expense[x] 60,000
 Cr. Additional Paid-In Capital (RSUs)[e] 60,000
 ```
 
@@ -161,7 +161,7 @@ For Year 1, \$9 × 6,000 × 1/3 = \$18,000. For Year 2, \$11 × 6,000 × 2/3 = \
 
 ```journal
 Dec 31, Year 2
-Dr. Compensation Expense 26,000
+Dr. Compensation Expense[x] 26,000
 Cr. SAR Liability[l] 26,000
 ```
 
@@ -258,7 +258,7 @@ The cost still to be recognized is the \$40,000 of original cost not yet expense
 
 ```journal
 Dec 31, Year 3
-Dr. Compensation Expense 35,000
+Dr. Compensation Expense[x] 35,000
 Cr. Additional Paid-In Capital (Stock Options)[e] 35,000
 ```
 

@@ -42,7 +42,7 @@ At year-end, fair value has risen to \$53,000:
 
 ```journal
 Dr. Investment in trading securities[a]    3,000
-    Cr. Unrealized holding gain (net income)    3,000
+    Cr. Unrealized holding gain (net income)[g]    3,000
 ```
 
 ### Available-for-Sale Securities
@@ -52,14 +52,14 @@ AFS securities are also reported at **fair value**, but the unrealized gains and
 Polar Co. buys AFS bonds at par for \$100,000. At year-end, fair value has dropped to \$92,000, and Polar determines that \$5,000 of the decline is a credit loss. The credit portion goes to net income:
 
 ```journal
-Dr. Credit loss expense                 5,000
+Dr. Credit loss expense[x]              5,000
     Cr. Allowance for credit losses (AFS)[ca]   5,000
 ```
 
 and the remaining \$3,000 goes to OCI:
 
 ```journal
-Dr. Unrealized loss on AFS (OCI)       3,000
+Dr. Unrealized loss on AFS (OCI)[oci]  3,000
     Cr. Investment in AFS securities[a]     3,000
 ```
 
@@ -89,7 +89,7 @@ $$
 ```journal
 Dr. Cash[a]                            6,000
 Dr. Investment in HTM securities[a]       713
-    Cr. Interest income                     6,713
+    Cr. Interest income[r]                  6,713
 ```
 
 After the first year, the carrying amount is \$96,613 (\$95,900 + \$713), and it reaches the \$100,000 face amount at maturity.
@@ -97,7 +97,7 @@ After the first year, the carrying amount is \$96,613 (\$95,900 + \$713), and it
 HTM securities are financial assets at amortized cost, so they follow the **current expected credit loss (CECL)** model in ASC 326-20. An allowance for **lifetime expected credit losses** is recorded from the date of purchase and adjusted at each reporting date, as with trade receivables. Expected losses may be zero for securities such as U.S. Treasuries. If Grizzly estimates lifetime expected credit losses of \$1,200 on its bond at year-end:
 
 ```journal
-Dr. Credit loss expense                  1,200
+Dr. Credit loss expense[x]               1,200
     Cr. Allowance for credit losses (HTM)[ca]  1,200
 ```
 
@@ -113,7 +113,7 @@ Kodiak Partners buys equity securities for \$30,000. At year-end, fair value has
 
 ```journal
 Dr. Investment in equity securities[a]    4,000
-    Cr. Unrealized holding gain (net income)   4,000
+    Cr. Unrealized holding gain (net income)[g]   4,000
 ```
 
 Because the carrying amount already reflects every fair value change, the gain or loss on a later sale is only the change since the last remeasurement. If Kodiak sells the securities for \$37,000:
@@ -121,7 +121,7 @@ Because the carrying amount already reflects every fair value change, the gain o
 ```journal
 Dr. Cash[a]                           37,000
     Cr. Investment in equity securities[a] 34,000
-    Cr. Gain on sale of investments         3,000
+    Cr. Gain on sale of investments[g]      3,000
 ```
 
 ### The Measurement Alternative
@@ -159,7 +159,7 @@ Panda's share of net income is \$60,000 (30% × \$200,000):
 
 ```journal
 Dr. Investment in Sloth Security[a]   60,000
-    Cr. Equity in earnings of investee     60,000
+    Cr. Equity in earnings of investee[r]  60,000
 ```
 
 Panda's share of dividends is \$15,000 (30% × \$50,000):
@@ -195,7 +195,7 @@ Panda pays \$600,000 for 30% of Sloth Security. Sloth's book value is \$1,500,00
 Each year Panda amortizes the \$60,000 building excess over 10 years. The extra depreciation is not on Sloth's books, so Panda records it as a reduction of its equity method income:
 
 ```journal
-Dr. Equity in earnings of investee     6,000
+Dr. Equity in earnings of investee[r]  6,000
     Cr. Investment in Sloth Security[a]   6,000
 ```
 

@@ -48,7 +48,7 @@ Kodiak Partners is the defendant in a lawsuit at December 31, Year 1. Legal coun
 
 ```journal
 Dec 31, Year 1
-Dr. Litigation loss 200,000
+Dr. Litigation loss[lo] 200,000
     Cr. Litigation liability[l] 200,000
 ```
 
@@ -157,7 +157,7 @@ $$
 
 ```journal
 Dec 31, Year 1
-Dr. Warranty expense 3,000
+Dr. Warranty expense[x] 3,000
     Cr. Warranty liability[l] 3,000
 ```
 
@@ -190,14 +190,14 @@ Revenue recognized at the end of Year 1:
 ```journal
 Dec 31, Year 1
 Dr. Unearned warranty revenue[l] 300
-    Cr. Warranty revenue 300
+    Cr. Warranty revenue[r] 300
 ```
 
 Actual warranty costs incurred in Year 1 are expensed as incurred:
 
 ```journal
 Year 1
-Dr. Warranty expense 180
+Dr. Warranty expense[x] 180
     Cr. Cash[a] 180
 ```
 
@@ -232,7 +232,7 @@ Dr. Premiums inventory[a] 30,000
 **Premiums distributed (8,000 toys × \$2):**
 
 ```journal
-Dr. Premium expense 16,000
+Dr. Premium expense[x] 16,000
     Cr. Premiums inventory[a] 16,000
 ```
 
@@ -240,7 +240,7 @@ Dr. Premium expense 16,000
 
 ```journal
 Dec 31
-Dr. Premium expense 8,000
+Dr. Premium expense[x] 8,000
     Cr. Estimated premium liability[l] 8,000
 ```
 
@@ -349,7 +349,7 @@ After the correction, Grizzly reports a \$400,000 liability and a separate \$150
 ```journal
 Dec 31, 2026
 Dr. Reserve for tariffs[l] 500,000
-    Cr. Tariff expense 500,000
+    Cr. Tariff expense[x] 500,000
 ```
 
 If the board wants the risk visible, it can appropriate \$500,000 of retained earnings within equity.
@@ -362,7 +362,7 @@ If the board wants the risk visible, it can appropriate \$500,000 of retained ea
 
 ```journal
 Dec 31, 2026
-Dr. Other income 50,000
+Dr. Other income[r] 50,000
     Cr. Guarantee liability[l] 50,000
 ```
 
@@ -379,7 +379,7 @@ As a check, the ending balance is the \$25,000 still expected on 2025 sales (\$8
 
 ```journal
 Dec 31, 2026
-Dr. Warranty expense 25,000
+Dr. Warranty expense[x] 25,000
     Cr. Warranty liability[l] 25,000
 ```
 
@@ -387,7 +387,7 @@ Dr. Warranty expense 25,000
 
 ```journal
 Dec 31, 2026
-Dr. Environmental remediation expense 750,000
+Dr. Environmental remediation expense[x] 750,000
     Cr. Environmental remediation liability[l] 750,000
 ```
 
@@ -395,7 +395,7 @@ Dr. Environmental remediation expense 750,000
 
 ```journal
 Dec 31, 2026
-Dr. Gain on litigation 500,000
+Dr. Gain on litigation[g] 500,000
     Cr. Litigation receivable[a] 500,000
 ```
 

@@ -39,7 +39,7 @@ The search usually runs from year-end up to near the report date, and the larger
 
 ```journal
 December 31
-Dr. Consulting Expense 150,000
+Dr. Consulting Expense[x] 150,000
 Cr. Accounts Payable[l] 150,000
 ```
 

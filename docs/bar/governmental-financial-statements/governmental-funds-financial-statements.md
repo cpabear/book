@@ -349,16 +349,16 @@ The closing entry moves the year's activity into fund balance:
 
 ```journal
 Sep 30, 20X7
-Dr. Property Tax Revenue 7,500,000
-Dr. Sales Tax Revenue 2,800,000
-Dr. Charges for Services 620,000
-    Cr. Expenditures: General Government 2,100,000
-    Cr. Expenditures: Public Safety 4,200,000
-    Cr. Expenditures: Public Works 1,500,000
-    Cr. Expenditures: Culture and Recreation 700,000
-    Cr. Expenditures: Capital Outlay 350,000
-    Cr. Transfer Out to Debt Service Fund 800,000
-    Cr. Transfer Out to Capital Projects Fund 550,000
+Dr. Property Tax Revenue[r] 7,500,000
+Dr. Sales Tax Revenue[r] 2,800,000
+Dr. Charges for Services[r] 620,000
+    Cr. Expenditures: General Government[xp] 2,100,000
+    Cr. Expenditures: Public Safety[xp] 4,200,000
+    Cr. Expenditures: Public Works[xp] 1,500,000
+    Cr. Expenditures: Culture and Recreation[xp] 700,000
+    Cr. Expenditures: Capital Outlay[xp] 350,000
+    Cr. Transfer Out to Debt Service Fund[ofu] 800,000
+    Cr. Transfer Out to Capital Projects Fund[ofu] 550,000
     Cr. Fund Balance[e] 720,000
 ```
 

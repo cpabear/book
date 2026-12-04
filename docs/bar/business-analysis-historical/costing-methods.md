@@ -85,7 +85,7 @@ Cr. Accounts Payable[l] 420,000
 ```journal
 Materials requisitioned
 Dr. Work in Process[a] 380,000
-Dr. Manufacturing Overhead 30,000
+Dr. Manufacturing Overhead[clr] 30,000
 Cr. Raw Materials[a] 410,000
 ```
 
@@ -94,7 +94,7 @@ Furniture makers worked 41,000 direct labor hours at \$20, or \$820,000. Supervi
 ```journal
 Factory labor
 Dr. Work in Process[a] 820,000
-Dr. Manufacturing Overhead 150,000
+Dr. Manufacturing Overhead[clr] 150,000
 Cr. Wages Payable[l] 970,000
 ```
 
@@ -102,7 +102,7 @@ Other actual overhead included \$240,000 of depreciation on factory equipment an
 
 ```journal
 Other overhead incurred
-Dr. Manufacturing Overhead 455,000
+Dr. Manufacturing Overhead[clr] 455,000
 Cr. Accumulated Depreciation[ca] 240,000
 Cr. Accounts Payable[l] 215,000
 ```
@@ -110,7 +110,7 @@ Cr. Accounts Payable[l] 215,000
 ```journal
 Overhead applied
 Dr. Work in Process[a] 615,000
-Cr. Manufacturing Overhead 615,000
+Cr. Manufacturing Overhead[clr] 615,000
 ```
 
 Jobs costing \$1,615,000 were finished during the year, and jobs costing \$1,315,000 were delivered to customers. Bear Co. also records each sale at the price billed (debit Accounts Receivable, credit Sales).
@@ -123,7 +123,7 @@ Cr. Work in Process[a] 1,615,000
 
 ```journal
 Jobs sold
-Dr. Cost of Goods Sold 1,315,000
+Dr. Cost of Goods Sold[x] 1,315,000
 Cr. Finished Goods[a] 1,315,000
 ```
 
@@ -158,8 +158,8 @@ The balance is closed at year-end in one of two ways. If it is **immaterial**, t
 
 ```journal
 Dec 31, 2026
-Dr. Cost of Goods Sold 20,000
-Cr. Manufacturing Overhead 20,000
+Dr. Cost of Goods Sold[x] 20,000
+Cr. Manufacturing Overhead[clr] 20,000
 ```
 
 If it is **material**, it is **prorated** among Work in Process, Finished Goods, and Cost of Goods Sold, because all three hold undercosted jobs. The most accurate basis is the applied overhead in each account's ending balance; some questions use the total ending balances instead. Bear Co.'s \$615,000 of applied overhead sits 10% in Work in Process (\$61,500), 15% in Finished Goods (\$92,250), and 75% in Cost of Goods Sold (\$461,250):
@@ -168,8 +168,8 @@ If it is **material**, it is **prorated** among Work in Process, Finished Goods,
 Dec 31, 2026
 Dr. Work in Process[a] 2,000
 Dr. Finished Goods[a] 3,000
-Dr. Cost of Goods Sold 15,000
-Cr. Manufacturing Overhead 20,000
+Dr. Cost of Goods Sold[x] 15,000
+Cr. Manufacturing Overhead[clr] 20,000
 ```
 
 Closing the whole balance to cost of goods sold raises it to \$1,335,000. Prorating raises it to \$1,330,000 and leaves \$5,000 in inventory, to be expensed when those jobs are sold. The \$20,000 is about 3% of applied overhead, which most companies would treat as immaterial and close to cost of goods sold.

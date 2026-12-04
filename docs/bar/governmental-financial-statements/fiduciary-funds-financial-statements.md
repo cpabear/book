@@ -139,8 +139,8 @@ The year's activity can be summarized in three entries. Contributions were recei
 ```journal
 Dr. Cash[a] 4,600,000
 Dr. Contributions Receivable[a] 800,000
-    Cr. Employer Contributions 3,600,000
-    Cr. Employee Contributions 1,800,000
+    Cr. Employer Contributions[add] 3,600,000
+    Cr. Employee Contributions[add] 1,800,000
 ```
 
 Net investment income includes interest and dividends plus the change in the fair value of investments. Assume \$1,600,000 was received in cash, \$350,000 of interest was accrued, and investments rose \$2,250,000 in fair value:
@@ -149,15 +149,15 @@ Net investment income includes interest and dividends plus the change in the fai
 Dr. Cash[a] 1,600,000
 Dr. Accrued Interest Receivable[a] 350,000
 Dr. Investments[a] 2,250,000
-    Cr. Net Investment Income 4,200,000
+    Cr. Net Investment Income[add] 4,200,000
 ```
 
 Benefits, refunds, and administrative expenses were paid in cash except for the amounts still payable at year-end:
 
 ```journal
-Dr. Benefit Payments 2,900,000
-Dr. Refunds to Terminated Employees 200,000
-Dr. Administrative Expenses 300,000
+Dr. Benefit Payments[ded] 2,900,000
+Dr. Refunds to Terminated Employees[ded] 200,000
+Dr. Administrative Expenses[ded] 300,000
     Cr. Cash[a] 2,850,000
     Cr. Benefits Payable[l] 430,000
     Cr. Accounts Payable[l] 120,000
@@ -171,11 +171,11 @@ Dr. Administrative Expenses 300,000
 
 ```journal
 Dr. Cash[a] 12,000,000
-    Cr. Additions: Property Tax Collections for Other Governments 12,000,000
+    Cr. Additions: Property Tax Collections for Other Governments[add] 12,000,000
 ```
 
 ```journal
-Dr. Deductions: Payments of Property Tax to Other Governments 11,500,000
+Dr. Deductions: Payments of Property Tax to Other Governments[ded] 11,500,000
     Cr. Cash[a] 11,500,000
 ```
 

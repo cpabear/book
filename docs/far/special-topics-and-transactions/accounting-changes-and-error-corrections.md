@@ -29,8 +29,8 @@ $$
 $$
 
 ```journal
-Dr. Depreciation expense       18,000
-    Cr. Accumulated depreciation        18,000
+Dr. Depreciation expense[x]    18,000
+    Cr. Accumulated depreciation[ca]    18,000
 ```
 
 A **change in depreciation method** (for example, from double-declining balance to straight-line) is a special case. It is a change in principle, but the reason for it is a new view of how the asset's benefits are consumed, which is an estimate. ASC 250 calls it a **change in estimate effected by a change in principle** and applies it **prospectively**, just like a change in estimate: the remaining book value is depreciated under the new method over the remaining life. Because it is also a change in principle, the new method must be preferable.
@@ -56,8 +56,8 @@ If determining the effect on prior periods is impracticable, the new principle i
 Polar Co. changes from FIFO to weighted-average on January 1, Year 3. The cumulative effect on prior years is a \$25,000 decrease in inventory and retained earnings. (Ignore income taxes in this example.)
 
 ```journal
-Dr. Retained earnings          25,000
-    Cr. Inventory                      25,000
+Dr. Retained earnings[e]       25,000
+    Cr. Inventory[a]                   25,000
 ```
 
 If Year 1 and Year 2 financial statements are presented for comparison, they are restated using weighted-average.
@@ -89,9 +89,9 @@ Grizzly Inc. discovers in Year 3 that it failed to record \$40,000 of depreciati
 Assume the depreciation was correctly deducted on the Year 1 tax return. Then the error affected only the books: it overstated the asset's carrying amount, which overstated the deferred tax liability by the \$8,400 tax effect (\$40,000 × 21%). The correction reduces that liability. (If the tax return had also omitted the deduction, the debit would go to income taxes payable or a refund receivable instead.)
 
 ```journal
-Dr. Retained earnings          31,600
-Dr. Deferred tax liability      8,400
-    Cr. Accumulated depreciation        40,000
+Dr. Retained earnings[e]       31,600
+Dr. Deferred tax liability[l]   8,400
+    Cr. Accumulated depreciation[ca]    40,000
 ```
 
 The statement of retained earnings shows the correction as an adjustment to the beginning balance:
@@ -129,8 +129,8 @@ If Polar discovers the error after the Year 2 books are closed, no entry is need
 A **correcting entry** fixes a mistake whenever it is found. If the mistake is discovered in the same period, before the books are closed, the entry simply moves amounts to the right accounts. Polar Co. debited Equipment for a \$5,000 repair that should have been expensed and finds the error before year-end:
 
 ```journal
-Dr. Repairs expense             5,000
-    Cr. Equipment                       5,000
+Dr. Repairs expense[x]          5,000
+    Cr. Equipment[a]                    5,000
 ```
 
 Correcting entries are different from **adjusting entries**, which are routine end-of-period entries for accruals and deferrals and are covered in [Adjusting Journal Entries](../accounting-basics/adjusting-journal-entries.md). If a mistake affects a period whose books have already been closed, the income statement accounts for that period no longer exist, so the correction goes through retained earnings as shown above.

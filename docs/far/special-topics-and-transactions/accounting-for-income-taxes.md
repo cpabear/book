@@ -86,8 +86,8 @@ $$
 $$
 
 ```journal
-Dr. Income tax expense          2,730
-    Cr. Deferred tax liability          2,730
+Dr. Income tax expense[x]       2,730
+    Cr. Deferred tax liability[l]       2,730
 ```
 
 ### Deferred Tax Asset
@@ -99,8 +99,8 @@ $$
 $$
 
 ```journal
-Dr. Deferred tax asset          6,300
-    Cr. Income tax expense              6,300
+Dr. Deferred tax asset[a]       6,300
+    Cr. Income tax expense[x]           6,300
 ```
 
 An accrued warranty liability works the same way: the expense is recorded for books now and deducted for tax when the repairs are paid.
@@ -148,10 +148,10 @@ $$
 Check: (\$500,000 - \$20,000) × 21% = \$100,800. Temporary differences shift tax between years but do not change total tax expense; only the permanent difference does.
 
 ```journal
-Dr. Income tax expense        100,800
-Dr. Deferred tax asset          3,150
-    Cr. Income tax payable             95,550
-    Cr. Deferred tax liability          8,400
+Dr. Income tax expense[x]     100,800
+Dr. Deferred tax asset[a]       3,150
+    Cr. Income tax payable[l]          95,550
+    Cr. Deferred tax liability[l]       8,400
 ```
 
 ---
@@ -172,8 +172,8 @@ Negative evidence points toward an allowance: cumulative losses in recent years,
 Kodiak Partners has a DTA of \$60,000 but determines that only \$40,000 is more likely than not to be realized:
 
 ```journal
-Dr. Income tax expense         20,000
-    Cr. Valuation allowance            20,000
+Dr. Income tax expense[x]      20,000
+    Cr. Valuation allowance[ca]        20,000
 ```
 
 The DTA is presented net: \$60,000 - \$20,000 = \$40,000. The allowance is reassessed every period. If the evidence later improves, the allowance is reduced, and the reduction lowers income tax expense.
@@ -195,8 +195,8 @@ $$
 $$
 
 ```journal
-Dr. Deferred tax liability     28,000
-    Cr. Income tax expense             28,000
+Dr. Deferred tax liability[l]  28,000
+    Cr. Income tax expense[x]          28,000
 ```
 
 ---
@@ -210,15 +210,15 @@ Because an NOL carryforward will reduce future taxes, it creates a **DTA** in th
 Sloth Security has a 2024 NOL of \$100,000 and records a DTA of \$100,000 × 21% = \$21,000:
 
 ```journal
-Dr. Deferred tax asset         21,000
-    Cr. Income tax benefit             21,000
+Dr. Deferred tax asset[a]      21,000
+    Cr. Income tax benefit[cx]         21,000
 ```
 
 In 2025, Sloth has taxable income of \$110,000 before the NOL deduction. The deduction is limited to \$110,000 × 80% = \$88,000, so taxable income after the deduction is \$22,000 and \$12,000 of the NOL carries forward. Sloth uses \$88,000 × 21% = \$18,480 of the DTA:
 
 ```journal
-Dr. Income tax expense         18,480
-    Cr. Deferred tax asset             18,480
+Dr. Income tax expense[x]      18,480
+    Cr. Deferred tax asset[a]          18,480
 ```
 
 The remaining DTA is \$2,520 (\$12,000 × 21%). Sloth also records current tax expense on the \$22,000 of taxable income that the NOL could not shelter (\$22,000 × 21% = \$4,620), so its total 2025 tax expense is \$18,480 + \$4,620 = \$23,100, the same as \$110,000 × 21%.
@@ -243,7 +243,7 @@ Polar Co. takes a deduction worth \$21,000 of tax on its return and concludes th
 The largest benefit with a cumulative probability above 50% is \$15,000, so Polar recognizes \$15,000. Because it claimed the full \$21,000 on its return, it records a **liability for unrecognized tax benefits** for the \$6,000 difference:
 
 ```journal
-Dr. Income tax expense          6,000
+Dr. Income tax expense[x]       6,000
     Cr. Liability for unrecognized tax benefits[l] 6,000
 ```
 

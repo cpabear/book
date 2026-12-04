@@ -85,8 +85,8 @@ $$
 $$
 
 ```journal
-Dr. Right-of-use asset        101,097
-    Cr. Lease liability               101,097
+Dr. Right-of-use asset[a]     101,097
+    Cr. Lease liability[l]            101,097
 ```
 
 ### Year 1: Payment and Expense
@@ -101,16 +101,16 @@ Record the payment and the straight-line lease expense:
 
 ```journal
 Dec 31
-Dr. Lease expense              24,000
-    Cr. Cash                           24,000
+Dr. Lease expense[x]           24,000
+    Cr. Cash[a]                        24,000
 ```
 
 Then reduce the lease liability and the ROU asset by the same amount:
 
 ```journal
 Dec 31
-Dr. Lease liability            17,934
-    Cr. Right-of-use asset             17,934
+Dr. Lease liability[l]         17,934
+    Cr. Right-of-use asset[a]          17,934
 ```
 
 At the end of Year 1, both the lease liability and the ROU asset are \$83,163 (\$101,097 - \$17,934). Because the payments are level and there is no prepaid rent, lease incentive, or initial direct cost, the two balances stay equal throughout the lease.
@@ -134,8 +134,8 @@ $$
 The PV is 97.5% of the machine's \$80,000 fair value, so the 90% test is met and the lease is a finance lease.
 
 ```journal
-Dr. Right-of-use asset         78,011
-    Cr. Lease liability                78,011
+Dr. Right-of-use asset[a]      78,011
+    Cr. Lease liability[l]             78,011
 ```
 
 ### Year 1
@@ -144,9 +144,9 @@ Dr. Right-of-use asset         78,011
 - **Lease liability reduction:** \$22,000 - \$3,901 = \$18,099
 
 ```journal
-Dr. Interest expense            3,901
-Dr. Lease liability            18,099
-    Cr. Cash                           22,000
+Dr. Interest expense[x]         3,901
+Dr. Lease liability[l]         18,099
+    Cr. Cash[a]                        22,000
 ```
 
 **ROU asset amortization** is usually straight-line over the lease term (or the asset's useful life, if that is shorter). If ownership transfers or a purchase option is reasonably certain to be exercised, the asset is amortized over its useful life instead.
@@ -156,8 +156,8 @@ $$
 $$
 
 ```journal
-Dr. Amortization expense       19,503
-    Cr. Right-of-use asset             19,503
+Dr. Amortization expense[x]    19,503
+    Cr. Right-of-use asset[a]          19,503
 ```
 
 Total Year 1 expense is \$23,404 (\$3,901 + \$19,503), more than the \$22,000 cash payment. That is the front-loading effect.
@@ -193,8 +193,8 @@ A lessee may elect **not** to recognize an ROU asset and lease liability for a l
 Kodiak Partners leases a copier for 10 months at \$500 per month and has elected the exception for office equipment. Each month it records:
 
 ```journal
-Dr. Lease expense                 500
-    Cr. Cash                             500
+Dr. Lease expense[x]              500
+    Cr. Cash[a]                          500
 ```
 
 ---

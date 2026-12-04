@@ -160,7 +160,7 @@ Grizzly County receives a \$1,200,000 state grant restricted to bridge repairs, 
 
 ```journal
 Dr. Cash[a] 1,200,000
-Cr. Grant Revenue 1,200,000
+Cr. Grant Revenue[r] 1,200,000
 ```
 
 Restricted net position rises by \$1,200,000. When the county spends the grant on bridge improvements that are capitalized:
@@ -177,7 +177,7 @@ The \$1,200,000 moves from restricted net position to net investment in capital 
 Bear City records \$2,500,000 of depreciation on governmental capital assets.
 
 ```journal
-Dr. Depreciation Expense 2,500,000
+Dr. Depreciation Expense[x] 2,500,000
 Cr. Accumulated Depreciation[ca] 2,500,000
 ```
 

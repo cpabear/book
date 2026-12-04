@@ -83,7 +83,7 @@ With no unguaranteed residual, revenue is \$86,590, cost of goods sold is \$72,0
 Jan 1
 Dr. Net Investment in Lease[a] 86,590
 Cr. Machinery Inventory[a] 72,000
-Cr. Selling Profit on Lease 14,590
+Cr. Selling Profit on Lease[r] 14,590
 ```
 
 Afterward, the lessor earns **interest income** on the net investment using the effective interest method. Each payment covers the interest and reduces the net investment by the rest:
@@ -91,7 +91,7 @@ Afterward, the lessor earns **interest income** on the net investment using the 
 ```journal
 Dec 31, Year 1
 Dr. Cash[a] 20,000
-Cr. Interest Income 4,330
+Cr. Interest Income[r] 4,330
 Cr. Net Investment in Lease[a] 15,670
 ```
 
@@ -125,8 +125,8 @@ The selling profit equals fair value minus carrying amount (\$94,425 - \$72,000)
 Jan 1
 Dr. Lease Receivable[a] 86,590
 Dr. Unguaranteed Residual Asset[a] 7,835
-Dr. Cost of Goods Sold 64,165
-Cr. Sales Revenue 86,590
+Dr. Cost of Goods Sold[x] 64,165
+Cr. Sales Revenue[r] 86,590
 Cr. Machinery Inventory[a] 72,000
 ```
 
@@ -170,7 +170,7 @@ Cr. Truck[a] 50,000
 ```journal
 Dec 31, Year 1
 Dr. Cash[a] 10,007
-Cr. Interest Income 2,000
+Cr. Interest Income[r] 2,000
 Cr. Net Investment in Lease[a] 8,007
 ```
 
@@ -199,12 +199,12 @@ Each year, Polar Inc. records rental income and depreciation. Its net margin is 
 ```journal
 Dec 31, Year 1
 Dr. Cash[a] 45,000
-Cr. Lease Income 45,000
+Cr. Lease Income[r] 45,000
 ```
 
 ```journal
 Dec 31, Year 1
-Dr. Depreciation Expense 20,000
+Dr. Depreciation Expense[x] 20,000
 Cr. Accumulated Depreciation (Building)[ca] 20,000
 ```
 
@@ -268,7 +268,7 @@ To classify the leaseback, Bear Co. applies the lessee criteria. The lease term 
 Jan 1
 Dr. Cash[a] 600,000
 Cr. Building[a] 400,000
-Cr. Gain on Sale of Building 200,000
+Cr. Gain on Sale of Building[g] 200,000
 ```
 
 ```journal
@@ -281,7 +281,7 @@ Because the leaseback is an operating lease with level payments, Bear Co. recogn
 
 ```journal
 Dec 31, Year 1
-Dr. Lease Expense 72,000
+Dr. Lease Expense[x] 72,000
 Cr. Cash[a] 72,000
 ```
 
@@ -359,14 +359,14 @@ At the end of Year 1, interest is \$674,264 × 7% = \$47,198, so the \$96,000 pa
 
 ```journal
 Dec 31, Year 1
-Dr. Interest Expense 47,198
+Dr. Interest Expense[x] 47,198
 Dr. Lease Liability[l] 48,802
 Cr. Cash[a] 96,000
 ```
 
 ```journal
 Dec 31, Year 1
-Dr. Amortization Expense (Right-of-Use Asset) 67,426
+Dr. Amortization Expense (Right-of-Use Asset)[x] 67,426
 Cr. Right-of-Use Asset[a] 67,426
 ```
 

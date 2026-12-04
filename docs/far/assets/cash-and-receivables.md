@@ -64,7 +64,7 @@ Bear records the book-side items in one entry. The NSF check goes back into acco
 Dec 31
 Dr. Cash[a] 640
 Dr. Accounts receivable[a] 1,200
-Dr. Bank service charge expense 50
+Dr. Bank service charge expense[x] 50
     Cr. Notes receivable[a] 1,800
     Cr. Accounts payable[l] 90
 ```
@@ -136,7 +136,7 @@ Before the year-end adjustment, the allowance has a credit balance of \$1,000 (\
 
 ```journal
 Dec 31
-Dr. Credit loss expense 5,000
+Dr. Credit loss expense[x] 5,000
     Cr. Allowance for credit losses[ca] 5,000
 ```
 
@@ -171,7 +171,7 @@ $$
 
 ```journal
 Dr. Notes receivable[a] 50,000
-    Cr. Sales revenue 42,867
+    Cr. Sales revenue[r] 42,867
     Cr. Discount on notes receivable[ca] 7,133
 ```
 
@@ -191,7 +191,7 @@ Grizzly Inc. holds a \$20,000, 9%, six-month note dated March 1. On May 1, after
 ```journal
 May 1
 Dr. Cash[a] 20,064
-Dr. Loss on sale of note receivable 236
+Dr. Loss on sale of note receivable[lo] 236
     Cr. Notes receivable[a] 20,000
     Cr. Interest receivable[a] 300
 ```
@@ -206,7 +206,7 @@ Two common borrowing arrangements are the simplest. In a **pledge**, the company
 
 ```journal
 Dr. Cash[a] 39,600
-Dr. Interest expense 400
+Dr. Interest expense[x] 400
     Cr. Notes payable[l] 40,000
 ```
 
@@ -217,7 +217,7 @@ Bear Co. factors \$120,000 of receivables without recourse. The factor charges a
 ```journal
 Dr. Cash[a] 111,600
 Dr. Due from factor[a] 6,000
-Dr. Loss on sale of receivables 2,400
+Dr. Loss on sale of receivables[lo] 2,400
     Cr. Accounts receivable[a] 120,000
 ```
 

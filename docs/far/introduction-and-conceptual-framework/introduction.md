@@ -27,8 +27,8 @@ Each statement answers a different kind of exam question. Classification questio
 Because the statements are connected, a single transaction often appears in more than one of them. Suppose Sloth Security collects \$24,000 in advance for six months of security monitoring:
 
 ```journal
-Dr. Cash                         24,000
-    Cr. Unearned revenue             24,000
+Dr. Cash[a]                      24,000
+    Cr. Unearned revenue[l]          24,000
 ```
 
 The balance sheet changes immediately: cash goes up, and so does a liability for services Sloth still owes. The statement of cash flows also shows the \$24,000 right away, as an operating inflow. The income statement is affected only later, as Sloth earns the revenue at \$4,000 per month.

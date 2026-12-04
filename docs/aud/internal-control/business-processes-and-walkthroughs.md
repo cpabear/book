@@ -264,7 +264,7 @@ On November 12, 2026, a senior on the engagement team walked one October sale th
 ```journal
 Oct 8, 2026
 Dr. Accounts Receivable[a] 34,360
-Cr. Sales Revenue 34,360
+Cr. Sales Revenue[r] 34,360
 ```
 
 5. **Unbilled shipments.** Asked for the October 8 shipments-not-invoiced report with the supervisor's initials. The review log's last entry is August 21, the former billing supervisor's last day. The report still goes each morning to her old email address, which no one reads, and her replacement (who started September 14) did not know it existed. It has gone unreviewed for 59 weekdays (August 24 through November 12). Ran the report as of November 12:

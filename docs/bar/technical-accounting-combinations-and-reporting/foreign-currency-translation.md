@@ -157,7 +157,7 @@ Return to the 100%-owned case. On January 1, Year 3, while the rate is still \$1
 ```journal
 Jan 1, Year 3
 Dr. Cash[a] 700,000
-Dr. Loss on Sale of Grizzly Ltd. 53,000
+Dr. Loss on Sale of Grizzly Ltd.[lo] 53,000
 Cr. Net Assets of Grizzly Ltd.[a] 672,000
 Cr. AOCI (Translation Adjustment)[e] 81,000
 ```

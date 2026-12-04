@@ -51,13 +51,13 @@ Water Utility Fund:
 
 ```journal
 Dr. Due from General Fund[a] 50,000
-Cr. Charges for Services 50,000
+Cr. Charges for Services[r] 50,000
 ```
 
 General Fund:
 
 ```journal
-Dr. Expenditures 50,000
+Dr. Expenditures[xp] 50,000
 Cr. Due to Water Utility Fund[l] 50,000
 ```
 
@@ -68,7 +68,7 @@ The General Fund transfers \$500,000 to a capital projects fund to help pay for 
 General Fund:
 
 ```journal
-Dr. Transfer Out to Capital Projects Fund 500,000
+Dr. Transfer Out to Capital Projects Fund[ofu] 500,000
 Cr. Cash[a] 500,000
 ```
 
@@ -76,7 +76,7 @@ Capital Projects Fund:
 
 ```journal
 Dr. Cash[a] 500,000
-Cr. Transfer In from General Fund 500,000
+Cr. Transfer In from General Fund[ofs] 500,000
 ```
 
 In governmental funds, transfers in are **other financing sources** and transfers out are **other financing uses**, reported after revenues and expenditures. In a proprietary fund, under **GASB 103**, transfers are **noncapital subsidies** (or, if restricted for capital assets, other nonoperating revenues), as explained in [Proprietary Funds Financial Statements](../governmental-financial-statements/proprietary-funds-financial-statements.md).
@@ -89,13 +89,13 @@ General Fund (the expenditure was never really its own, so it reverses it):
 
 ```journal
 Dr. Cash[a] 30,000
-Cr. Expenditures 30,000
+Cr. Expenditures[xp] 30,000
 ```
 
 Special Revenue Fund:
 
 ```journal
-Dr. Expenditures 30,000
+Dr. Expenditures[xp] 30,000
 Cr. Cash[a] 30,000
 ```
 
@@ -176,47 +176,47 @@ Cr. Due to General Fund[l] 100,000
 
 ```journal
 Dr. Due from General Fund[a] 75,000
-Cr. Charges for Services 75,000
+Cr. Charges for Services[r] 75,000
 ```
 
 ```journal
-Dr. Expenditures 75,000
+Dr. Expenditures[xp] 75,000
 Cr. Due to Water Utility Fund[l] 75,000
 ```
 
 **Transaction 3, transfer.** General Fund, then Transit Fund:
 
 ```journal
-Dr. Transfer Out to Transit Fund 300,000
+Dr. Transfer Out to Transit Fund[ofu] 300,000
 Cr. Cash[a] 300,000
 ```
 
 ```journal
 Dr. Cash[a] 300,000
-Cr. Transfer In from General Fund 300,000
+Cr. Transfer In from General Fund[tr] 300,000
 ```
 
 **Transaction 4, transfer.** General Fund, then Debt Service Fund:
 
 ```journal
-Dr. Transfer Out to Debt Service Fund 400,000
+Dr. Transfer Out to Debt Service Fund[ofu] 400,000
 Cr. Cash[a] 400,000
 ```
 
 ```journal
 Dr. Cash[a] 400,000
-Cr. Transfer In from General Fund 400,000
+Cr. Transfer In from General Fund[ofs] 400,000
 ```
 
 **Transaction 5, reimbursement.** General Fund, then Special Revenue Fund:
 
 ```journal
 Dr. Cash[a] 20,000
-Cr. Expenditures 20,000
+Cr. Expenditures[xp] 20,000
 ```
 
 ```journal
-Dr. Expenditures 20,000
+Dr. Expenditures[xp] 20,000
 Cr. Cash[a] 20,000
 ```
 
@@ -233,8 +233,8 @@ Cr. Cash[a] 20,000
 The elimination of transaction 4 within governmental activities:
 
 ```journal
-Dr. Transfer In from General Fund 400,000
-Cr. Transfer Out to Debt Service Fund 400,000
+Dr. Transfer In from General Fund[ofs] 400,000
+Cr. Transfer Out to Debt Service Fund[ofu] 400,000
 ```
 
 ### Step 3: The Result

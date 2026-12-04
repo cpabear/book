@@ -40,8 +40,8 @@ Bear Co.'s fiscal year ends December 31. On February 10, before the financial st
 Because the lawsuit existed at December 31, this is a **Type I event**. Bear Co. increases the accrual by \$100,000 (\$250,000 - \$150,000), so the year-end statements report the \$250,000 liability:
 
 ```journal
-Dr. Loss from litigation      100,000
-    Cr. Estimated liability           100,000
+Dr. Loss from litigation[lo]  100,000
+    Cr. Estimated liability[l]        100,000
 ```
 
 What matters is when the event behind the claim happened, not when the suit was filed. A December accident that leads to a suit filed in January is still a Type I event.
