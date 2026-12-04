@@ -2,7 +2,7 @@
 
 Most intangible assets wear out on a schedule: a patent expires, a customer contract ends. A few have no foreseeable end. A well-known trade name that can be renewed indefinitely, a broadcast license renewed routinely by regulators, and the goodwill bought in an acquisition can all keep producing cash flows for as long as anyone can predict. Because there is no useful life to spread their cost over, these assets are **not amortized**. Instead, they are carried at cost and tested for **impairment** at least once a year.
 
-The BAR blueprint asks you to recall the impairment indicators for goodwill and other indefinite-lived intangibles and to calculate their carrying amounts (initial measurement, subsequent measurement, and impairment) with journal entries. Because BAR may test differences between public and private companies, this chapter also covers the private company alternative for goodwill. It starts with what makes an intangible indefinite-lived, then covers initial measurement, the impairment tests, and the special situations of reclassification and disposal.
+The BAR blueprint asks you to recall the impairment indicators for goodwill and other indefinite-lived intangibles and to calculate their carrying amounts (initial measurement, subsequent measurement, and impairment) with journal entries. Because BAR may test differences between public and private companies, this chapter also covers the private company alternative for goodwill. It starts with what makes an intangible indefinite-lived, then covers initial measurement, the impairment tests, and the special situations of reclassification and disposal. Finite-lived intangibles, which are amortized, are a FAR topic covered in [Intangible Assets](../../far/assets/intangible-assets.md).
 
 ---
 
@@ -37,7 +37,7 @@ $$
 \text{Goodwill} = \text{Consideration Transferred} + \text{FV of Noncontrolling Interest} + \text{FV of Previously Held Interest} - \text{FV of Net Identifiable Assets}
 $$
 
-When the acquirer buys 100% in a single transaction, the middle two terms are zero, and goodwill is simply the price paid less the fair value of the identifiable net assets. Business combinations, including partial acquisitions, are covered in depth in their own chapter.
+When the acquirer buys 100% in a single transaction, the middle two terms are zero, and goodwill is simply the price paid less the fair value of the identifiable net assets. Business combinations, including partial acquisitions, are covered in depth in [Business Combinations](../technical-accounting-combinations-and-reporting/business-combinations.md).
 
 ### Example: Bear Co. Acquires Cub Entertainment
 
@@ -153,7 +153,7 @@ flowchart TD
     E -->|"FV below carrying"| G["Loss = carrying - FV,<br/>capped at goodwill"]
 ```
 
-**The qualitative assessment** (often called Step 0) asks whether it is more likely than not that the reporting unit's fair value is below its carrying amount. If not, the test stops.
+**The qualitative assessment** (often called Step 0) asks whether it is more likely than not that the reporting unit's fair value is below its carrying amount. If not, the test stops. As with other indefinite-lived intangibles, an entity may skip Step 0 for any reporting unit in any period and go straight to the quantitative test.
 
 **The quantitative test** compares the reporting unit's fair value (measured with income, market, or cost approaches) with its carrying amount, **including goodwill**. If fair value is lower, the impairment loss is the difference, but no more than the goodwill assigned to the unit:
 
@@ -190,7 +190,7 @@ Dr. Goodwill Impairment Loss 300,000
 Cr. Goodwill[a] 300,000
 ```
 
-Goodwill is now zero. The other \$200,000 does not create an impairment of goodwill, though the unit's other long-lived assets may need their own test under ASC 360.
+Goodwill is now zero. The remaining \$200,000 of shortfall is not recognized by the goodwill test, because that test never writes down the unit's other assets. Those assets are tested under their own rules (the indefinite-lived test above, or ASC 360 for long-lived assets), and when they are tested at the same time as goodwill, they are tested **first** (ASC 350-20-35-31). Any impairment of them lowers the reporting unit's carrying amount before the goodwill test is run.
 
 :::warning[Common Exam Trap]
 
@@ -222,7 +222,7 @@ Dr. Amortization Expense (Goodwill) 100,000
 Cr. Goodwill[a] 100,000
 ```
 
-A private company that elects the goodwill alternative may also elect not to recognize certain customer-related intangibles and noncompetition agreements separately in a business combination, subsuming them into goodwill instead.
+A private company that elects the goodwill alternative may also elect not to recognize certain intangibles separately in a business combination, subsuming them into goodwill instead: customer-related intangibles that cannot be sold or licensed apart from the business, and noncompetition agreements. The link runs one way. A company that makes this intangibles election must also amortize goodwill, but a company that amortizes goodwill need not make the intangibles election.
 
 ---
 

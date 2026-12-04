@@ -36,7 +36,9 @@ Risk appetite and tolerance work at different levels. The board sets the **risk 
 
 ## The COSO ERM Framework (2017)
 
-The Committee of Sponsoring Organizations of the Treadway Commission (COSO) published *Enterprise Risk Management: Integrating with Strategy and Performance* in 2017. Its central message is in the title. Risk is managed as part of setting and carrying out strategy, not as a separate compliance exercise. The framework's purpose is to help an organization create, preserve, and realize value by considering risk when it chooses a strategy and when it measures performance. (COSO's separate *Internal Control* framework addresses the narrower subject of internal control over operations, reporting, and compliance.)
+The Committee of Sponsoring Organizations of the Treadway Commission (COSO) published *Enterprise Risk Management: Integrating with Strategy and Performance* in 2017. Its central message is in the title. Risk is managed as part of setting and carrying out strategy, not as a separate compliance exercise. The framework's purpose is to help an organization create, preserve, and realize value by considering risk when it chooses a strategy and when it measures performance. COSO accordingly defines ERM as "the culture, capabilities, and practices, integrated with strategy-setting and its performance, that organizations rely on to manage risk in creating, preserving, and realizing value." ERM is not a department or a checklist; it is how the whole organization makes decisions. (COSO's separate *Internal Control* framework addresses the narrower subject of internal control over operations, reporting, and compliance.)
+
+COSO lists the benefits an organization can expect: a wider range of opportunities, risks identified and managed entity-wide, more positive outcomes with fewer negative surprises, less variability in performance, better deployment of resources, and greater resilience (the ability to anticipate and respond to change).
 
 ### Five Components and Twenty Principles
 

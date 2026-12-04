@@ -1,6 +1,6 @@
 # Revenue Recognition
 
-FAR tests whether you can apply the five-step revenue model in ASC 606. BAR assumes you can, and asks the harder practical question: given a real contract, or a report built from a company's revenue data, has revenue been recognized in the right amount and at the right time? The 2027 BAR blueprint (Area II, Group C) puts it in two tasks: interpret agreements and supporting documents to determine the amount and timing of revenue, and interpret data analytics output to detect, investigate, and resolve discrepancies such as errors, outliers, and unexpected contract terms. This chapter reviews the model briefly, works through the judgment calls that contracts force on you, and then turns to spotting revenue errors in data.
+FAR tests whether you can apply the five-step revenue model in ASC 606. BAR assumes you can, and asks the harder practical question: given a real contract, or a report built from a company's revenue data, has revenue been recognized in the right amount and at the right time? The 2027 BAR blueprint (Area II, Group C) puts it in two tasks: interpret agreements and supporting documents to determine the amount and timing of revenue, and interpret data analytics output to detect, investigate, and resolve discrepancies such as errors, outliers, and unexpected contract terms. This chapter reviews the model briefly, works through the judgment calls that contracts force on you, and then turns to spotting revenue errors in data. For the full five-step model, contract costs, and arrangements such as warranties, rights of return, and bill-and-hold sales, see the FAR chapter [Revenue Recognition (ASC 606)](../../far/special-topics-and-transactions/revenue-recognition.md).
 
 ---
 
@@ -16,7 +16,7 @@ ASC 606 applies one framework to every contract with a customer. The idea behind
 | **4. Allocate the transaction price** | How is the price split among the obligations? | Relative standalone selling prices, discounts, bonuses |
 | **5. Recognize revenue** | When does control transfer? | Over time or at a point in time, and how to measure progress |
 
-The five contract criteria in Step 1 are that the parties have approved the contract and are committed to it, each party's rights are identifiable, the payment terms are identifiable, the contract has commercial substance, and collection of the consideration is probable. BAR questions rarely ask you to list the steps. They give you a contract and ask for the revenue figure, the recognition pattern, or the reason a company's treatment is wrong.
+The five contract criteria in Step 1 are that the parties have approved the contract and are committed to it, each party's rights are identifiable, the payment terms are identifiable, the contract has commercial substance, and collection of substantially all of the consideration is probable. BAR questions rarely ask you to list the steps. They give you a contract and ask for the revenue figure, the recognition pattern, or the reason a company's treatment is wrong.
 
 ---
 
@@ -70,9 +70,9 @@ The estimate is then **constrained**: variable consideration is included in the 
 
 ### Example: Bear Co. Performance Bonus
 
-Bear Co. agrees to a consulting engagement with Polar Inc. for a base fee of \$200,000, plus a \$50,000 bonus if the project is finished by March 31. Bear Co. estimates a 75% chance of finishing on time, based on a strong record on similar projects.
+Bear Co. agrees to a consulting engagement with Polar Inc. for a base fee of \$200,000, plus a \$50,000 bonus if the project is finished by March 31. Bear Co. estimates a 90% chance of finishing on time, based on a strong record on similar projects.
 
-The expected value would be \$50,000 × 75% = \$37,500, but that amount cannot actually occur: Bear Co. will receive either \$50,000 or nothing. Because the outcome is binary, the **most likely amount** (\$50,000) is the better estimate. Given its track record, Bear Co. concludes that a significant reversal is not probable, so the constraint does not limit the estimate. The transaction price is \$200,000 + \$50,000 = \$250,000.
+The expected value would be \$50,000 × 90% = \$45,000, but that amount cannot actually occur: Bear Co. will receive either \$50,000 or nothing. Because the outcome is binary, the **most likely amount** (\$50,000) is the better estimate. Given its track record, Bear Co. concludes that it is probable a significant reversal will **not** occur, so the constraint does not limit the estimate. Note which way the test runs: the entity must judge that a reversal probably will not happen, a higher bar than judging that a reversal is merely not probable. The transaction price is \$200,000 + \$50,000 = \$250,000.
 
 ### Noncash Consideration and Consideration Payable to a Customer
 
@@ -80,14 +80,14 @@ The expected value would be \$50,000 × 75% = \$37,500, but that amount cannot a
 
 Two ASUs refine how these rules apply to shares and options. Both are effective for annual periods beginning after December 15, 2026, and are eligible for testing starting January 1, 2027.
 
-- **Shares or options granted to a customer (ASU 2025-04).** If the award vests based on the customer's purchases (including purchases by the customer's own customers), the vesting condition is a **performance condition** under Topic 718. The Topic 606 constraint on variable consideration does not apply to the award, and the seller must estimate forfeitures; it cannot elect to account for them as they occur. Awards to employees and other nonemployees are unchanged.
+- **Shares or options granted to a customer (ASU 2025-04).** If the award vests based on the customer's purchases (including purchases by the customer's own customers), the vesting condition is a **performance condition** under Topic 718, so the award reduces revenue only if it is probable that the customer will meet the purchase target. Topic 718 alone decides that probability: the Topic 606 constraint on variable consideration does not apply to the award. The seller must also estimate forfeitures; it cannot elect to account for them as they occur. Awards to employees and other nonemployees are unchanged.
 - **Shares or options received from a customer (ASU 2025-07).** These are accounted for as noncash consideration under Topic 606, not as a derivative (Topic 815) or an equity investment (Topic 321), until the seller's right to receive or keep them is unconditional.
 
 ---
 
 ## Over Time or at a Point in Time
 
-When revenue is recognized depends on when the customer obtains **control** of the good or service. A performance obligation is satisfied **over time** if **any one** of three criteria is met. If none is met, it is satisfied at a **point in time**, usually when the customer has legal title, physical possession, the significant risks and rewards of ownership, and has accepted the asset, and the seller has a present right to payment.
+When revenue is recognized depends on when the customer obtains **control** of the good or service. A performance obligation is satisfied **over time** if **any one** of three criteria is met. If none is met, it is satisfied at the **point in time** when control passes. Indicators that control has passed are that the seller has a present right to payment and the customer has legal title, physical possession, the significant risks and rewards of ownership, and has accepted the asset. No single indicator decides the question.
 
 | Over-time criterion | Question to ask | Typical example |
 | --- | --- | --- |
@@ -192,7 +192,11 @@ Dr. Contract Liability[l] 100,000
 Cr. License Revenue 100,000
 ```
 
-If Bear Co. instead licensed a finished software product for three years, with no further obligations, it would recognize the full \$300,000 when Polar Inc. could first use the software.
+If Bear Co. instead licensed a finished software product for three years, with no further obligations, it would recognize the full \$300,000 when Polar Inc. could first use the software. Either way, revenue for a **renewal** of a license cannot be recognized before the renewal period begins.
+
+Two more license rules come up often. First, a license fee paid as a **sales-based or usage-based royalty** is an exception to the variable consideration rules. The licensor does not estimate future royalties at contract inception; it recognizes royalty revenue when the later of two events occurs: the customer's sale or usage, or the satisfaction of the performance obligation the royalty relates to. Suppose Bear Co.'s logo license instead pays 5% of Polar Inc.'s sales of products bearing the logo, and Polar Inc. sells \$2,000,000 of them in Year 1. Bear Co. recognizes \$100,000 (\$2,000,000 × 5%) of royalty revenue in Year 1, as the sales occur, and nothing for royalties on sales Polar Inc. has not yet made, however predictable they are.
+
+Second, the license must be **distinct** before these rules apply on their own. A license that is not distinct from other promises, such as a license the customer can use only together with the seller's online service, is combined with those promises, and the combined performance obligation follows the over-time or point-in-time criteria.
 
 ### Principal or Agent
 
@@ -219,8 +223,10 @@ The second BAR task asks you to read **outputs from data analytic techniques** (
 Two ratios come up often. **Days sales outstanding (DSO)** shows how long receivables take to collect, and a sudden rise suggests revenue that customers have not accepted or are not obligated to pay yet. The **contract liability balance** (deferred revenue) should usually move with new billings; a sharp drop can mean revenue was released before the work was done.
 
 $$
-\text{DSO} = \frac{\text{Accounts receivable}}{\text{Revenue}} \times 365
+\text{DSO} = \frac{\text{Accounts receivable}}{\text{Revenue for the period}} \times \text{Days in the period}
 $$
+
+For a year, multiply by 365; for a quarter, use the quarter's revenue and about 91 days.
 
 ### Example: Reading Bear Co.'s Revenue Dashboard
 
@@ -264,7 +270,7 @@ Bear Co. signs a contract with Polar Inc. for a fixed price of \$620,000 that in
 
 **Step 2: Performance obligations.** All three deliverables are distinct. The equipment works without Bear Co.'s installation, the installation is routine and does not modify the equipment, and the maintenance is a standard service. The contract has **three** performance obligations.
 
-**Step 3: Transaction price.** The bonus has two possible outcomes, so the most likely amount (\$40,000) is used. Bear Co. has met the output level on 9 of its last 10 similar contracts, so a significant reversal is not probable and the bonus is included. The transaction price is \$620,000 + \$40,000 = \$660,000.
+**Step 3: Transaction price.** The bonus has two possible outcomes, so the most likely amount (\$40,000) is used. Bear Co. has met the output level on 9 of its last 10 similar contracts, so it is probable that a significant reversal will not occur, and the bonus is included. The transaction price is \$620,000 + \$40,000 = \$660,000.
 
 **Step 4: Allocation.** The bonus depends only on how the equipment performs, so it is allocated entirely to the equipment. That treatment is allowed when a variable payment relates specifically to one performance obligation and the result is consistent with the allocation objective. The fixed \$620,000 is allocated by relative SSP:
 
@@ -285,7 +291,7 @@ Dr. Contract Asset[a] 206,000
 Cr. Revenue 206,000
 ```
 
-Installation revenue of \$62,000 is recognized over the two weeks of work. Maintenance revenue is recognized evenly over eight quarters, \$186,000 / 8 = \$23,250 per quarter:
+Installation revenue of \$62,000 is recognized over the two weeks of work. Maintenance revenue is recognized evenly over eight quarters, \$186,000 / 8 = \$23,250 per quarter. Assuming Bear Co. bills the maintenance quarterly as it performs, each quarter's entry is:
 
 ```journal
 Each quarter of maintenance
@@ -304,7 +310,7 @@ Cr. Service Revenue 23,250
 | Shares and options with customers | Granted to a customer: Topic 718 performance condition (ASU 2025-04). Received from a customer: Topic 606 noncash consideration (ASU 2025-07) |
 | Timing | Over time if any of the three criteria is met; otherwise at the point control transfers |
 | Modifications | Separate contract only if distinct goods are added at SSP; otherwise prospective or cumulative catch-up |
-| Licenses | Functional IP at a point in time; symbolic IP over time |
+| Licenses | Functional IP at a point in time; symbolic IP over time; sales-based or usage-based royalties only as the sales or usage occur |
 | Principal or agent | Control before transfer decides gross or net |
 | Data analytics | Identify the anomaly, explain it with a revenue error, trace it to documents, correct it |
 

@@ -8,7 +8,7 @@ The BAR blueprint asks you to prepare the conversion worksheet and the two requi
 
 ## Why Conversion Is Needed
 
-The two sets of statements answer different questions. Governmental funds report the **current financial resources** available to spend in the near term, on the **modified accrual** basis. The government-wide statements report all **economic resources** and obligations, on the **accrual** basis.
+The two sets of statements answer different questions. Governmental funds report the **current financial resources** available to spend in the near term, on the **modified accrual** basis. The government-wide statements report all **economic resources** and obligations, on the **accrual** basis. (FAR covers these measurement focuses and bases; see [Governmental Accounting](../../far/specialized-reporting/governmental-accounting.md) for a refresher.)
 
 | Item | Governmental fund statements | Government-wide statements |
 |---|---|---|
@@ -32,6 +32,8 @@ Every adjustment falls into one of four groups.
 **Other accruals and deferrals.** Recognize revenue that was earned but is not yet "available," which the funds held in deferred inflows. Recognize the full liabilities for compensated absences, pensions, OPEB, and claims, along with the deferred outflows and inflows related to pensions and OPEB.
 
 **Internal service funds.** Most internal service funds mainly serve governmental departments, so their assets and liabilities are added to governmental activities. Their internal billings are eliminated, and any profit or loss they made on those billings is allocated back to the functions they charged, so that governmental expenses reflect actual cost.
+
+The worksheet also eliminates amounts due between governmental funds and transfers between them, because both sides sit inside governmental activities (see [Interfund Activity and Transfers](interfund-activity-and-transfers.md)). Each elimination removes equal amounts on both sides, so it changes the line items but not total net position, and it never appears as a line in the reconciliations below.
 
 ---
 
@@ -177,7 +179,7 @@ The pension adjustment (\$620,000) and the internal service fund adjustment (\$1
 Internal service funds are proprietary funds, but because they mainly serve governmental departments, they are reported with **governmental activities** in the government-wide statements. Three adjustments are needed:
 
 1. **Add** the internal service fund's assets and liabilities (its net position) to governmental activities.
-2. **Eliminate** the internal billings. The billing departments recorded the charges as expenditures, and the internal service fund recorded them as revenue; government-wide, both are removed so expenses are not counted twice.
+2. **Eliminate** the internal billings. The departments that were billed recorded the charges as expenditures, and the internal service fund recorded them as revenue; government-wide, both are removed so expenses are not counted twice.
 3. **Allocate** the internal service fund's net income or loss back to the functions it billed. A profit means the departments were overcharged, so their expenses are reduced; a loss means they were undercharged, so their expenses are increased. This is often called the look-back adjustment.
 
 After these steps, the expenses in the statement of activities reflect what the services actually cost: the internal service fund's own salaries, depreciation, and supplies, charged to the functions that used them.

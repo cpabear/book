@@ -11,7 +11,9 @@ ASC 730 defines the two activities this way:
 - **Research** is planned search or critical investigation aimed at discovering new knowledge, in the hope that the knowledge will help develop a new product, service, process, or technique, or significantly improve an existing one.
 - **Development** is turning research findings or other knowledge into a plan or design for a new product or process, or for a significant improvement to an existing one, whether it is meant for sale or for the entity's own use.
 
-Both are accounted for the same way, so the exam rarely asks you to tell them apart. What matters is whether a cost falls **inside or outside** ASC 730. If it is inside, it is expensed when incurred, and the entity discloses the total R&D cost charged to expense for each period presented.
+Typical R&D activities include laboratory research aimed at discovering new knowledge; designing and testing product or process alternatives; designing, building, and testing **preproduction prototypes and models**; designing tools, jigs, molds, and dies that involve **new technology**; and building and operating a **pilot plant** that is not of a scale economically feasible for commercial production.
+
+Research and development are accounted for the same way, so the exam rarely asks you to tell them apart. What matters is whether a cost falls **inside or outside** ASC 730. If it is inside, it is expensed when incurred, and the entity discloses the total R&D cost charged to expense for each period presented.
 
 Only a few R&D-related items ever appear on the balance sheet:
 
@@ -62,12 +64,13 @@ Many activities around a new product look like R&D but are part of commercial pr
 | **Engineering follow-through** in an early phase of commercial production | Production start-up, not experimentation |
 | **Troubleshooting** breakdowns during commercial production | Operations and maintenance |
 | Routine design of **tools, jigs, molds, and dies** | Part of manufacturing |
+| Designing, building, relocating, or starting up **production facilities or equipment** (other than pilot plants and facilities used only for one R&D project) | Builds production capacity, not new knowledge |
 | **Adapting an existing capability** to a particular customer's requirements | Customization within a continuing commercial activity |
 | **Seasonal or periodic design changes** and routine efforts to refine an existing product | Sustaining engineering |
 | **Legal work** on patent applications or litigation | Legal cost (patent application costs may be capitalized as part of the patent) |
 | **Market research and market testing** | Selling and marketing |
 
-Engineering follow-through and adaptation for a customer are common distractors. If the work applies a known process to production or tailors an existing product for one customer, it is not R&D.
+Engineering follow-through and adaptation for a customer are common distractors. If the work applies a known process to production or tailors an existing product for one customer, it is not R&D. The opposite trap is a prototype or a pilot plant: both come before commercial production, so their costs are R&D.
 
 ---
 
@@ -150,7 +153,7 @@ Cr. Accumulated Depreciation (Equipment)[ca] 10,000
 
 ## Acquired In-Process R&D
 
-**In-process R&D (IPR&D)** is a research project that is under way but not finished when it is acquired. Its treatment depends on how it is acquired.
+**In-process R&D (IPR&D)** is a research project that is under way but not finished when it is acquired. Its treatment depends on how it is acquired, so the first question is whether the buyer acquired a **business** (a business combination under ASC 805) or only a group of assets (an asset acquisition). That test, including the screen for deals in which substantially all of the value sits in one asset, is covered in [Business Combinations](../technical-accounting-combinations-and-reporting/business-combinations.md).
 
 | How IPR&D is acquired | Treatment |
 | --- | --- |
@@ -201,6 +204,13 @@ Dr. Impairment Loss (IPR&D) 1,200,000
 Cr. In-Process R&D[a] 1,200,000
 ```
 
+Compare an **asset acquisition**. Suppose Polar Inc. instead bought only the rights to the Phase II drug from Kodiak Biotech for \$1,200,000, with no employees or processes, so the deal is not a business. The drug project has no alternative future use, so its cost is R&D expense on the purchase date, and no goodwill is recorded:
+
+```journal
+Dr. Research and Development Expense 1,200,000
+Cr. Cash[a] 1,200,000
+```
+
 ---
 
 ## Presentation and Summary
@@ -216,4 +226,5 @@ Total R&D expense is shown on the face of the income statement or disclosed in t
 | Funded R&D the company must repay regardless of outcome? | Liability for the repayment; costs are still R&D expense |
 | IPR&D acquired in a business combination? | Capitalize at fair value as indefinite-lived until completed or abandoned |
 | IPR&D acquired in an asset acquisition, no alternative future use? | Expense immediately |
+| Prototypes, pilot plants, tools involving new technology? | R&D expense |
 | Quality control, engineering follow-through, patent legal fees? | Not R&D |

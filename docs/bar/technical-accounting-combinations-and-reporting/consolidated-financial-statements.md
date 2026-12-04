@@ -1,6 +1,6 @@
 # Consolidated Financial Statements
 
-Consolidated statements present a parent and the entities it controls as if they were one company. FAR covers the mechanics of combining and eliminating. BAR asks two questions that come before and after them: **when** must an entity consolidate another (the voting interest model or the variable interest entity model), and, when the subsidiary is foreign, **how** are its statements brought into the parent's currency and where does the resulting adjustment go. The 2027 BAR blueprint (Area II, Group G) asks you to recall consolidation terms (controlling interest, noncontrolling interest, primary beneficiary, VIE), recall the functional currency indicators, calculate translation adjustments, and present them in comprehensive income. This chapter covers ASC 810 first and then ASC 830.
+Consolidated statements present a parent and the entities it controls as if they were one company. FAR covers the mechanics of combining and eliminating (see the FAR [Consolidated Financial Statements](../../far/special-topics-and-transactions/consolidated-financial-statements.md) chapter). BAR asks two questions that come before and after them: **when** must an entity consolidate another (the voting interest model or the variable interest entity model), and, when the subsidiary is foreign, **how** are its statements brought into the parent's currency and where does the resulting adjustment go. The 2027 BAR blueprint (Area II, Group G) asks you to recall consolidation terms (controlling interest, noncontrolling interest, primary beneficiary, VIE), recall the functional currency indicators, calculate translation adjustments, and present them in comprehensive income. This chapter covers ASC 810 first, including how changes in the parent's ownership are accounted for, and then ASC 830.
 
 ---
 
@@ -54,6 +54,7 @@ An entity is a **VIE** if any of the following is true:
 | **Insufficient equity at risk** | The equity at risk is not enough to finance the entity's activities without additional subordinated financial support |
 | **Equity holders lack power** | The equity holders as a group cannot direct the activities that most significantly affect the entity's economic performance |
 | **Equity holders lack economics** | The equity holders as a group do not absorb the entity's expected losses or receive its expected residual returns |
+| **Nonsubstantive voting rights** | Some investors' voting rights are out of proportion to their economic interests, and substantially all of the entity's activities involve or are conducted on behalf of an investor with disproportionately few votes |
 
 ### The Primary Beneficiary
 
@@ -71,7 +72,9 @@ graph LR
     style C fill:#d9ead3,stroke:#333
 ```
 
-Only one party can be the primary beneficiary. Party ownership percentages do not decide it, and a small equity holder can be required to consolidate.
+Only one party can be the primary beneficiary. Ownership percentages do not decide it, and a small equity holder can be required to consolidate.
+
+When the primary beneficiary first consolidates a VIE that is a business, it applies the acquisition method described in [Business Combinations](./business-combinations.md). If the VIE is not a business, the primary beneficiary still measures the VIE's identifiable assets and liabilities and the NCI at fair value, but it recognizes **no goodwill**: any difference is a gain or loss.
 
 Private companies may elect not to apply the VIE guidance to a legal entity when both it and the private company are under common control and certain other conditions are met. Not-for-profit entities and employee benefit plans are outside the VIE guidance altogether.
 
@@ -107,7 +110,7 @@ When a subsidiary is not wholly owned, the outside shareholders' stake is presen
 | **Income statement** | Consolidated net income, then the amounts attributable to the NCI and to the parent, shown on the face |
 | **Statement of comprehensive income** | Comprehensive income attributable to the NCI and to the parent |
 
-Losses are attributed to the NCI even if that drives the NCI balance below zero. And once a parent has control, buying or selling shares of the subsidiary without losing control is an **equity transaction**: the difference between the price and the change in the NCI goes to additional paid-in capital, with no gain or loss and no change to goodwill.
+Losses are attributed to the NCI even if that drives the NCI balance below zero.
 
 ### Example: Attributing Net Income
 
@@ -118,6 +121,48 @@ Bear Co. owns 80% of Sloth Security. This year, Bear Co.'s own operations earn \
 | Consolidated net income | \$700,000 |
 | Less: net income attributable to the NCI | (\$40,000) |
 | **Net income attributable to Bear Co.** | **\$660,000** |
+
+---
+
+## Changes in the Parent's Ownership Interest
+
+Once a parent controls a subsidiary, it may buy more shares from the noncontrolling owners or sell some of its own. The accounting turns on one question: does the parent still have control afterward?
+
+### Control Is Kept: An Equity Transaction
+
+If the parent keeps control, the purchase or sale is a transaction between the owners of the consolidated group, not a sale of a business. The parent adjusts the NCI's carrying amount for the change in ownership and records any difference between the price and that adjustment in **additional paid-in capital**. There is **no gain or loss**, and goodwill and the subsidiary's net assets do not change.
+
+For example, Bear Co. owns 80% of Sloth Security. In the consolidated statements, Sloth's net assets (including goodwill) are \$1,000,000, and the NCI's carrying amount is \$200,000. Bear Co. sells 10% of Sloth to outside investors for \$130,000, keeping 70% and control. The NCI grows by 10% × \$1,000,000 = \$100,000, and the \$30,000 excess of the price over that amount goes to APIC:
+
+```journal
+Dr. Cash[a] 130,000
+Cr. Noncontrolling Interest[e] 100,000
+Cr. Additional Paid-In Capital[e] 30,000
+```
+
+A purchase of shares from the NCI works the same way in reverse: debit the NCI for the carrying amount of the shares bought, and the difference from the price paid goes to APIC.
+
+### Control Is Lost: Deconsolidation
+
+If the parent loses control, it **deconsolidates** the subsidiary: it removes the subsidiary's assets, liabilities (including goodwill), and NCI from the consolidated balance sheet and recognizes a **gain or loss in net income**:
+
+$$
+\text{Gain or loss} = (\text{FV of consideration received} + \text{FV of any retained investment} + \text{Carrying amount of NCI}) - \text{Carrying amount of subsidiary's net assets}
+$$
+
+The retained investment is remeasured to fair value, which becomes its starting carrying amount (for example, under the equity method). Amounts in AOCI that relate to the subsidiary, such as the cumulative translation adjustment discussed below, are reclassified into the gain or loss.
+
+Return to the original facts: Bear Co. owns 80% of Sloth Security, with net assets of \$1,000,000 and an NCI of \$200,000. Bear Co. sells 60% of Sloth for \$900,000 in cash and keeps 20%, which gives it significant influence. The retained 20% has a fair value of \$300,000. The gain is (\$900,000 + \$300,000 + \$200,000) - \$1,000,000 = \$400,000:
+
+```journal
+Dr. Cash[a] 900,000
+Dr. Investment in Sloth Security[a] 300,000
+Dr. Noncontrolling Interest[e] 200,000
+Cr. Net Assets of Sloth Security[a] 1,000,000
+Cr. Gain on Deconsolidation 400,000
+```
+
+The gain has two parts: \$300,000 on the shares sold (\$900,000 - 60% × \$1,000,000) and \$100,000 from remeasuring the retained 20% (\$300,000 - 20% × \$1,000,000). The contrast with the first example is the exam point: selling shares while keeping control never produces a gain or loss in net income, but losing control is treated as a sale, with the gain or loss in net income.
 
 ---
 
@@ -275,7 +320,7 @@ Bear Co. owns 100% of Panda Industries, a subsidiary in Mexico that keeps its bo
 | --- | --: |
 | Current (December 31) | \$0.055 |
 | When fixed assets were bought | \$0.065 |
-| When ending inventory was bought | \$0.060 |
+| When inventory was bought (both the goods sold and ending inventory) | \$0.060 |
 | When common stock was issued | \$0.070 |
 | Weighted average for the year | \$0.058 |
 
@@ -329,7 +374,9 @@ For example, Cub Entertainment operates in Hong Kong and keeps its books in Hong
 | --- | --- |
 | Voting interest model | Consolidate with more than 50% of the voting shares, unless control does not rest with the majority owner |
 | VIE model | Evaluated first; the primary beneficiary (power plus significant economic exposure) consolidates |
-| Noncontrolling interest | Separate component of equity; income and losses attributed even if NCI goes negative; ownership changes without loss of control go through equity |
+| Noncontrolling interest | Separate component of equity; income and losses attributed even if NCI goes negative |
+| Ownership change, control kept | Equity transaction: adjust the NCI, difference to APIC, no gain or loss |
+| Loss of control | Deconsolidate; gain or loss in net income; any retained investment remeasured to fair value |
 | Functional currency | The currency of the primary economic environment, judged from the indicators |
 | Highly inflationary economy | About 100% cumulative inflation over three years; remeasure into the reporting currency |
 | Translation (current rate) | Assets and liabilities at current rate, income at average rate; adjustment to OCI, accumulated in AOCI |

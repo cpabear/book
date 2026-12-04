@@ -1,8 +1,8 @@
 # Managerial and Cost Accounting
 
-Financial accounting reports to outsiders under GAAP. Managerial and cost accounting serves the people inside the business: it measures what products, services, and activities cost so that managers can plan, set prices, and control operations. The BAR section tests whether you can classify costs by behavior, apply the main costing methods, analyze variances from standard, and explain sales results in terms of price, volume, and mix.
+Financial accounting reports to outsiders under GAAP. Managerial and cost accounting serves the people inside the business: it measures what products, services, and activities cost so that managers can plan, set prices, and control operations. The BAR section (Area I, Group A, Topic 3 of the blueprint) tests whether you can classify costs by behavior, apply the main costing methods, choose and apply the right variance analysis, and explain sales results in terms of price, volume, and mix.
 
-The chapter follows that order. It begins with how costs behave, then covers job-order, process, activity-based, absorption, and variable costing, then standard cost variances, cost-volume-profit analysis, and finally the analysis of sales variances.
+The chapter follows that order. It begins with how costs behave, then covers job-order, process, activity-based, absorption, and variable costing, then standard cost variances and cost-volume-profit analysis (whose breakeven calculations the blueprint also lists under budgeting and planning), and finally flexible budgets and the analysis of sales variances.
 
 ---
 
@@ -35,6 +35,8 @@ On a per-unit basis the behavior flips. Fixed cost per unit **falls** as volume 
 | **Indirect cost** | Cannot be conveniently traced, so it must be allocated | Factory rent shared by all product lines |
 
 Whether a cost is direct or indirect depends on the **cost object** (the product, department, or activity being costed). A department manager's salary is a direct cost of the department but an indirect cost of each product the department makes.
+
+For decisions, one more classification matters: a cost is **relevant** only if it differs between the alternatives being considered. Sunk costs, already incurred, never are. The [Investment Alternatives](../business-analysis-prospective/investment-alternatives.md) chapter applies this idea to make-or-buy and replacement decisions.
 
 ---
 
@@ -77,7 +79,7 @@ $$
 
 The cost formula is **Total Utility Cost = \$900 + \$0.60 per machine-hour**. Using the low point gives the same answer: \$1,860 - (\$0.60 × 1,600) = \$900. To budget a month with 3,000 machine-hours, Bear Co. would expect \$900 + \$1,800 = \$2,700.
 
-The method is quick, but it uses only two data points, so one unusual month can distort the estimate. Regression analysis uses every observation and is more accurate. The exam tests both, with high-low appearing most often in calculations.
+The method is quick, but it uses only two data points, so one unusual month can distort the estimate. Regression analysis uses every observation and is more accurate (see the [worked regression example](../business-analysis-prospective/budgeting-forecasting-and-projection.md#forecasting-techniques)). The exam tests both, with high-low appearing most often in calculations.
 
 ---
 
@@ -173,9 +175,16 @@ $$
 \text{Inspection Rate} = \frac{\$90{,}000}{1{,}500} = \$60 \text{ per inspection hour}
 $$
 
-If Product A requires 200 setups and 900 inspection hours, its allocated overhead is (200 × \$300) + (900 × \$60) = \$60,000 + \$54,000 = **\$114,000**.
+If Product A requires 200 setups and 900 inspection hours, its allocated overhead is (200 × \$300) + (900 × \$60) = \$60,000 + \$54,000 = **\$114,000**. Product B, a low-volume specialty product, uses the other 400 setups and 600 inspection hours, so it is allocated (400 × \$300) + (600 × \$60) = **\$156,000**.
 
-ABC usually shifts overhead from high-volume products to low-volume products. A small specialty batch needs as many setups as a large standard batch, so under a volume-based rate the high-volume product was carrying part of the specialty product's cost. Expect questions that compare ABC with a traditional allocation and ask you to explain the difference.
+Compare a traditional system that spreads the same \$270,000 on direct labor hours. If high-volume Product A uses 80% of the labor hours, it receives \$216,000 and Product B only \$54,000:
+
+| Allocation | Product A (high volume) | Product B (low volume) | Total |
+|---|--:|--:|--:|
+| Traditional (labor hours, 80% and 20%) | \$216,000 | \$54,000 | \$270,000 |
+| Activity-based | \$114,000 | \$156,000 | \$270,000 |
+
+Under the traditional rate, Product A was carrying \$102,000 of Product B's setup and inspection costs. ABC usually shifts overhead from high-volume products to low-volume products. A small specialty batch needs as many setups as a large standard batch, so under a volume-based rate the high-volume product was carrying part of the specialty product's cost. Expect questions that compare ABC with a traditional allocation and ask you to explain the difference.
 
 ### Absorption Costing and Variable Costing
 
@@ -187,7 +196,7 @@ The two methods differ in one respect: the treatment of **fixed manufacturing ov
 | FMOH treatment | **Product cost** (inventoried) | **Period cost** (expensed immediately) |
 | Income statement format | Traditional (COGS-based) | Contribution margin format |
 
-Under absorption costing, part of each period's fixed overhead sits in ending inventory until the goods are sold. That timing difference explains every gap between the two incomes:
+Under absorption costing, part of each period's fixed overhead sits in ending inventory until the goods are sold. That timing difference explains every gap between the two incomes (assuming the fixed overhead cost per unit is the same in the beginning and ending inventory):
 
 $$
 \text{Absorption Income} - \text{Variable Income} = \text{Change in Inventory (units)} \times \text{Fixed MOH per unit}
@@ -323,9 +332,32 @@ These results hold only under CVP's assumptions: costs are linear and can be spl
 
 ---
 
+## Flexible Budget Variances
+
+Before breaking a variance into its drivers, decide what to compare actual results with. A **static budget** is set for the volume planned at the start of the period. A **flexible budget** restates revenues and costs for the volume actually achieved, using the budgeted prices and cost behavior (see [Budgeting, Forecasting, and Projection](../business-analysis-prospective/budgeting-forecasting-and-projection.md)). The flexible budget splits the total difference between actual and static budget results into two parts that answer different questions:
+
+- The **sales volume variance** (flexible budget minus static budget) asks whether the entity sold as many units as planned.
+- The **flexible budget variance** (actual minus flexible budget) asks how well the entity priced and spent, given the units it actually sold. Standard cost variances break its cost portion down further.
+
+### Worked Example: Polar Inc. (continued)
+
+Polar Inc.'s static budget is the one above: 10,000 units at \$50, with variable costs of \$30 per unit and fixed costs of \$160,000. It actually sold 9,000 units at \$52 each, with variable costs of \$31 per unit and fixed costs of \$165,000.
+
+| Item | Actual | Flexible Budget Variance | Flexible Budget (9,000 units) | Sales Volume Variance | Static Budget (10,000 units) |
+|---|--:|--:|--:|--:|--:|
+| Revenue | \$468,000 | \$18,000 F | \$450,000 | \$50,000 U | \$500,000 |
+| Variable costs | \$279,000 | \$9,000 U | \$270,000 | \$30,000 F | \$300,000 |
+| Contribution margin | \$189,000 | \$9,000 F | \$180,000 | \$20,000 U | \$200,000 |
+| Fixed costs | \$165,000 | \$5,000 U | \$160,000 | \$0 | \$160,000 |
+| **Operating income** | **\$24,000** | **\$4,000 F** | **\$20,000** | **\$20,000 U** | **\$40,000** |
+
+Polar missed its static budget by \$16,000, but the flexible budget shows why. Selling 1,000 fewer units than planned cost \$20,000 of contribution margin (1,000 × \$20). Given the units it did sell, Polar did \$4,000 better than the flexible budget: the \$2 higher price added \$18,000, which more than covered \$9,000 of extra variable cost and \$5,000 of extra fixed cost. Compared with the static budget, variable costs look \$21,000 favorable, but only because Polar made fewer units. Against the flexible budget they ran \$9,000 over, and the materials, labor, and variable overhead variances above would show where.
+
+---
+
 ## Sales Analysis: Price, Volume, and Mix Variances
 
-When actual results differ from the budget, management wants to know **why**. Sales variances split the difference into three drivers: the prices charged, the number of units sold, and the mix of products sold.
+When actual results differ from the budget, management wants to know **why**. Sales variances split the difference into three drivers: the prices charged, the number of units sold, and the mix of products sold. The flexible budget comparison above has already isolated the first two for Polar Inc.: an \$18,000 favorable sales price variance and a \$20,000 unfavorable sales volume variance.
 
 The **sales price variance** isolates the effect of charging a different price:
 
@@ -399,6 +431,7 @@ A favorable mix variance means the mix shifted toward products with **higher con
 | Breakeven (units) | Fixed costs ÷ CM per unit |
 | Breakeven (dollars) | Fixed costs ÷ CM ratio |
 | Margin of safety | Budgeted (or actual) sales - Breakeven sales |
+| Flexible budget variance | Actual result - Flexible budget amount (budget restated for actual volume) |
 | Sales price variance | (Actual price - Budgeted price) × Actual quantity |
 | Sales volume variance | (Actual quantity - Budgeted quantity) × Budgeted CM per unit |
 | Sales mix variance | (Actual mix % - Budgeted mix %) × Total actual units × Budgeted CM per unit |

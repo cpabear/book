@@ -12,7 +12,7 @@ MD&A lets the government's financial managers, who know the transactions, the fi
 
 | Characteristic | Description |
 |---|---|
-| **Authoritative source** | GASB 34, as amended by GASB 103 |
+| **Authoritative source** | GASB 103, which replaced the MD&A paragraphs of GASB 34 |
 | **Classification** | Required supplementary information (RSI) |
 | **Placement** | Immediately before the basic financial statements |
 | **Responsibility** | The government's management |
@@ -80,7 +80,7 @@ This section orients the reader. It explains what the government-wide statements
 
 The financial summary presents **condensed information from the government-wide statements**, comparing the current year with the prior year for both governmental and business-type activities. GASB 103 lists the elements to include where applicable. From the statement of net position: total assets (separating capital assets from other assets), deferred outflows, total liabilities (separating long-term liabilities from other liabilities), deferred inflows, and net position by component. From the statement of activities: program revenues by major source, general revenues by major source, total revenues, program expenses at least by function, total expenses, contributions to endowments, transfers, unusual or infrequent items, and beginning net position, change in net position, and ending net position.
 
-**Condensed Statement of Net Position (Example City)**
+**Condensed Statement of Net Position (Panda City)**
 
 | | Governmental: Current Year | Governmental: Prior Year | Business-Type: Current Year | Business-Type: Prior Year |
 |---|---:|---:|---:|---:|
@@ -97,7 +97,7 @@ The financial summary presents **condensed information from the government-wide 
 | Unrestricted | 8,000,000 | 8,800,000 | 4,100,000 | 3,500,000 |
 | **Total net position** | **\$56,000,000** | **\$55,000,000** | **\$22,100,000** | **\$20,600,000** |
 
-**Condensed Statement of Activities (Example City)**
+**Condensed Statement of Activities (Panda City)**
 
 | | Governmental: Current Year | Governmental: Prior Year | Business-Type: Current Year | Business-Type: Prior Year |
 |---|---:|---:|---:|---:|
@@ -133,7 +133,7 @@ The numbers in the financial summary are only the starting point. GASB 103 stres
 
 > *"The net position of the City's governmental activities increased by \$1,000,000 (1.8%) during the current year, compared with an increase of \$150,000 in the prior year. Property tax revenue rose \$500,000 because new construction added to the tax base, and capital grants rose \$500,000 as federal funding for the Main Street bridge project began. These increases were partly offset by a \$700,000 increase in public safety expenses under new collective bargaining agreements effective July 1."*
 
-**Major fund analysis.** Management also explains the significant changes in the fund balance or net position and results of **each major fund**, including restrictions, commitments, and assignments that significantly affect the availability of fund resources for future use. GASB 103 no longer requires an analysis of nonmajor funds in the aggregate. Where an explanation already given at the government-wide level applies to a fund, the major fund analysis may refer to it instead of repeating it.
+**Major fund analysis.** Management also explains the significant changes in the fund balance or net position and results of **each major fund**, including restrictions, commitments, and assignments that significantly affect the availability of fund resources for future use. Nonmajor funds need no analysis: GASB proposed one for nonmajor funds in the aggregate but dropped it from the final standard. Where an explanation already given at the government-wide level applies to a fund, the major fund analysis may refer to it instead of repeating it.
 
 | Fund | Typical Points to Explain |
 |---|---|

@@ -68,6 +68,16 @@ NPV uses **incremental after-tax cash flows**, not accounting income. Depreciati
 
 :::
 
+### Estimating the Cash Flows
+
+Exam questions often give revenues, costs, and depreciation instead of cash flows, so you have to build the cash flows yourself. They fall into three groups. The **initial outlay** is the purchase price, installation, and any added working capital, less the after-tax proceeds from selling an asset being replaced. The **annual operating cash flows** are the incremental cash revenues less cash expenses, after tax, plus the tax saved by depreciation. The **terminal cash flows** at the end are the after-tax salvage value and the recovery of working capital.
+
+$$
+\text{Annual After-Tax Cash Flow} = (\text{Cash Revenues} - \text{Cash Expenses}) \times (1 - T) + \text{Depreciation} \times T
+$$
+
+**Example (Panda Industries):** A \$100,000 machine with a five-year life and no salvage value would add \$60,000 a year of revenue and \$20,000 of cash operating costs. Straight-line depreciation is \$20,000 a year, and the tax rate is 25%. The annual after-tax cash flow is (\$60,000 - \$20,000) × 0.75 + \$20,000 × 0.25 = \$30,000 + \$5,000 = **\$35,000**. Adding depreciation back to net income gives the same answer: net income is (\$60,000 - \$20,000 - \$20,000) × 0.75 = \$15,000, and \$15,000 + \$20,000 = \$35,000.
+
 ---
 
 ## Internal Rate of Return (IRR)
@@ -257,7 +267,7 @@ The Black-Scholes model estimates the value of a European-style call option (one
 | Volatility of the stock | $\sigma$ | Higher volatility raises value | Bigger swings raise the chance of a large payoff, while the loss is capped at the premium |
 | Expected dividends | $q$ | Higher dividends lower value | Dividends reduce the stock price, and the option holder does not receive them |
 
-Volatility raises the value of both calls and puts. The risk-free rate moves them in opposite directions: a higher rate raises call values and lowers put values. The basic model assumes that stock returns are lognormally distributed, that the option can be exercised only at expiration, that volatility and the risk-free rate are constant, and that markets are frictionless. The same inputs drive the fair value of employee stock options, covered in [Stock Compensation](../technical-accounting-assets-and-revenue/stock-compensation.md).
+Volatility raises the value of both calls and puts. The risk-free rate moves them in opposite directions: a higher rate raises call values and lowers put values. The basic model assumes that stock prices follow a lognormal distribution, that the option can be exercised only at expiration, that volatility and the risk-free rate are constant, and that markets are frictionless. The same inputs drive the fair value of employee stock options, covered in [Stock Compensation](../technical-accounting-assets-and-revenue/stock-compensation.md).
 
 ---
 
@@ -280,10 +290,15 @@ Grizzly Industries is choosing between two mutually exclusive projects. Each cos
 
 **Simple payback:** Alpha has recovered \$150,000 after two years and needs \$50,000 of Year 3's \$60,000, so payback is 2 + 50/60 = **2.83 years**. Beta has recovered \$150,000 after three years and needs \$50,000 of Year 4's \$90,000, so payback is 3 + 50/90 = **3.56 years**.
 
+**IRR:** With uneven cash flows, the IRR comes from trial and error or a spreadsheet's IRR function. Alpha's is about **13.6%** and Beta's about **17.7%**, so both clear the 12% required return.
+
 | Metric | Project Alpha | Project Beta | Preferred |
 |---|---|---|---|
 | NPV | \$6,712 | \$36,082 | Beta |
 | PI | 1.034 | 1.180 | Beta |
+| IRR | 13.6% | 17.7% | Beta |
 | Payback | 2.83 years | 3.56 years | Alpha |
 
 Alpha pays back faster because its cash flows come early. Beta's larger later cash flows create far more value even after discounting. Because the projects are mutually exclusive, **Grizzly Industries should choose Project Beta**. This is the classic exam scenario showing why payback should not override NPV.
+
+The answer also depends on the assumptions. If Grizzly's required return rose to 14%, Alpha's NPV would turn negative (about -\$1,400) while Beta's would fall to about \$22,500. A higher discount rate shrinks distant cash flows the most, so projects whose cash arrives late, like Beta, are the most sensitive to the rate.

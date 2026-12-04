@@ -15,7 +15,7 @@ The difference between the two plan types comes down to what is promised and who
 | Does the plan report a benefit obligation? | Yes: the actuarial present value of accumulated plan benefits | No: each participant is entitled to his or her account balance |
 | Examples | Traditional pension plans | 401(k), 403(b), and profit-sharing plans |
 
-Keep the plan-level statements separate in your mind from the sponsor's own pension accounting under ASC 715, which reports the employer's pension cost and funded status. The statements in this chapter report on the plan itself as a separate entity. Health and welfare plans (ASC 965) follow a similar framework but are outside the blueprint's tasks.
+Keep the plan-level statements separate in your mind from the sponsor's own pension accounting under ASC 715, which reports the employer's pension cost and funded status. The statements in this chapter report on the plan itself as a separate entity. The blueprint's tasks for this group cover only the plan's statements, so this chapter does not teach the sponsor's side (net periodic pension cost, the funded status on the sponsor's balance sheet, and the related amounts in OCI). Health and welfare plans (ASC 965) follow a similar framework but are outside the blueprint's tasks.
 
 ---
 
@@ -31,7 +31,7 @@ A **defined benefit plan** must also present information about its obligation:
 3. The **actuarial present value of accumulated plan benefits** as of either the beginning or the end of the plan year.
 4. The **significant effects of factors that changed** the actuarial present value of accumulated plan benefits during the year.
 
-Items 3 and 4 may be presented as separate statements, combined with the net asset statements, or disclosed in the notes, as long as each is presented in its entirety in one place. If the benefit information is as of the beginning of the year, the plan presents comparative statements of net assets for the prior year as well, so the assets and the obligation are compared at the same date.
+Items 3 and 4 may be presented as separate statements, combined with the net asset statements, or disclosed in the notes, as long as each is presented in its entirety in one place. If the benefit information is as of the beginning of the year, the plan must also present a statement of net assets as of that date and a statement of changes in net assets for the preceding year, so the assets and the obligation are compared at the same date and their changes cover the same period. An end-of-year benefit date is preferred.
 
 A defined contribution plan has no benefit obligation to report, because the benefit is simply whatever is in each participant's account.
 

@@ -106,7 +106,7 @@ Restricted net position is narrower than the combination of restricted, committe
 
 :::
 
-When both restricted and unrestricted resources are available for the same expense, which is used first is a **policy choice**, and the policy is disclosed in the notes. (For fund balance, GASB 54 sets a default of restricted first; for net position, the government simply states its policy.)
+When both restricted and unrestricted resources are available for the same expense, which is used first is a **policy choice**, and the policy is disclosed in the notes. The same is true for fund balance: GASB 54 sets a default order only among committed, assigned, and unassigned amounts, not between restricted and unrestricted ones.
 
 ---
 
