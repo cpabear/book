@@ -4,6 +4,8 @@ Two bear logo candidates for CPA Bear, meant to work across every CPA Bear page,
 
 Open [contact-sheet.png](contact-sheet.png) to compare them side by side. The checkerboard behind each mark shows the transparent background.
 
+A second round of twenty circular marks, made for favicons, app icons, and avatars, is in [circular/](circular/README.md), with previews at 64, 32, and 16 px.
+
 ## How They Were Made
 
 - **Endpoint:** `POST /v1/images/generations` with `output_format: "png"`, `background: "transparent"`, `quality: "low"`, and `size: "1024x1024"`.
