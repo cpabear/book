@@ -1,11 +1,11 @@
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
-# Current Liabilities and Contingencies
+# Current Liabilities
 
-At the end of every period a business owes someone something: suppliers, employees, tax authorities, lenders. This chapter is about recognizing and measuring those obligations, and about the harder cases where it is not yet clear whether an obligation exists at all. FAR tests both skills. You will calculate accruals and prepare the journal entries for payables, and you will decide whether a lawsuit, guarantee, or warranty calls for a liability, a note disclosure, or nothing. Module 1 covers payables and accrued liabilities, including exit costs and asset retirement obligations. Module 2 covers contingencies, commitments, warranties, and premiums.
+At the end of every period a business owes someone something: suppliers, employees, tax authorities, lenders. This chapter is about recognizing and measuring those obligations. FAR tests it with classifications, calculations, and journal entries: you will classify obligations as current or non-current, record payables under the gross and net methods, reconcile the payables subledger to the general ledger, and accrue interest, wages, bonuses, taxes, payroll, vacation pay, and self-insured claims. The chapter ends with two larger accruals, exit or disposal costs and asset retirement obligations. The harder cases, where it is not yet clear whether an obligation exists at all, such as a lawsuit, a guarantee, or a warranty, are covered in [Contingencies and Commitments](./contingencies-and-commitments.md).
 
-## Module 1: Payables and Accrued Liabilities
+## Payables and Accrued Liabilities
 
 ### Liabilities Defined
 
@@ -309,7 +309,7 @@ Dr. Vacation expense 120,000
 
 A company that **self-insures** has chosen to bear its own risk instead of buying insurance. Choosing to bear a risk is not an obligation. Before a loss event occurs, no past event has created a present obligation, so the company cannot accrue for future fires, accidents, or storms, however likely they seem.
 
-Once a loss event has occurred, the ordinary contingency rules in Module 2 apply. Claims for events that happened before the balance sheet date are accrued when the loss is probable and reasonably estimable. That includes claims **incurred but not reported (IBNR)**, where the event has happened but no claim has been filed yet.
+Once a loss event has occurred, the ordinary [loss contingency](./contingencies-and-commitments.md#loss-contingencies) rules apply. Claims for events that happened before the balance sheet date are accrued when the loss is probable and reasonably estimable. That includes claims **incurred but not reported (IBNR)**, where the event has happened but no claim has been filed yet.
 
 Sloth Security self-insures its employees' medical costs. At December 31, employees have submitted \$40,000 of claims that Sloth has not yet paid. Based on its claims history, Sloth estimates another \$15,000 of claims for medical care employees have already received but not yet submitted. Sloth reports a self-insurance liability of \$55,000:
 
@@ -415,200 +415,6 @@ Two more rules are worth remembering. Accretion is classified as an **operating 
 
 ---
 
-## Module 2: Contingencies and Commitments
+## Contingencies and Commitments
 
-### Contingencies Defined
-
-A **contingency** is an existing condition, situation, or set of circumstances involving uncertainty about a possible **gain** or **loss**. The uncertainty is resolved when one or more future events occur or fail to occur (ASC 450). The key point is that the **condition already exists** at the balance sheet date. A lawsuit has been filed, a product has been sold with a warranty, a loan has been guaranteed. Only the **outcome** is uncertain.
-
----
-
-### Three Likelihood Categories
-
-The accounting depends on how likely the future event is:
-
-| Likelihood | Definition | Loss Treatment | Gain Treatment |
-|---|---|---|---|
-| **Probable** | Likely to occur | Accrue if reasonably estimable; otherwise disclose | **Disclose only**; never accrue |
-| **Reasonably possible** | More than remote but less than probable | Disclose only | Disclose only |
-| **Remote** | Slight chance of occurring | Generally no disclosure | No disclosure |
-
-The two columns are deliberately asymmetric. A probable, estimable loss is recorded now, but even a probable gain waits until it is realized, because recording it early could recognize income that never arrives.
-
----
-
-### Loss Contingencies
-
-A loss contingency is **accrued** (recognized as a liability and an expense) when **both** conditions are met:
-
-1. It is **probable** that a liability has been incurred (or an asset impaired) as of the balance sheet date.
-2. The amount of the loss can be **reasonably estimated**.
-
-If a loss is probable but cannot be reasonably estimated, or if it is only reasonably possible, the contingency is **disclosed** in the notes but not accrued. The disclosure describes the nature of the contingency and gives an estimate of the possible loss or range of loss, or states that an estimate cannot be made.
-
-Often the best that legal counsel can offer is a range. If one amount within the range is a better estimate than any other, accrue that **best estimate**. If no amount is better than any other, accrue the **minimum** of the range and disclose the possible additional loss.
-
-Kodiak Partners is the defendant in a lawsuit at December 31, Year 1. Legal counsel advises that a loss is **probable** and estimates it at between \$200,000 and \$500,000, with no amount more likely than another. Kodiak accrues the minimum:
-
-```journal
-Dec 31, Year 1
-Dr. Litigation loss 200,000
-    Cr. Litigation liability[l] 200,000
-```
-
-Kodiak Partners also **discloses** the nature of the lawsuit and the reasonably possible additional loss of up to \$300,000 above the accrued amount.
-
-Change the facts and the answer changes. If counsel instead advised that the loss was only **reasonably possible**, Kodiak would record no entry and would disclose the lawsuit and the \$200,000 to \$500,000 range. If counsel considered the loss **remote**, as with a frivolous claim, Kodiak would generally neither record nor disclose anything.
-
-In a simulation, the facts usually come from documents such as a letter from the company's lawyer, board minutes, or a contract. Read them for three things: the likelihood of loss, any estimate or range, and when the underlying event happened. A claim from an event before the balance sheet date can be accrued, and a settlement after year-end but before the statements are issued is evidence of the amount. A claim from an event after year-end is not accrued; at most it is disclosed. The [Subsequent Events](../special-topics-and-transactions/subsequent-events.md) chapter covers that timing.
-
-:::caution[Exception for remote contingencies]
-
-**Guarantees of the indebtedness of others** must be **disclosed** even when the likelihood of loss is remote. This includes loan guarantees and standby letters of credit. Separately, ASC 460 generally requires a guarantor to recognize a liability at the inception of a guarantee for the fair value of its obligation to stand ready to perform, even when a loss is remote. A parent's guarantee of its subsidiary's debt is a common exception: it is disclosed but not recognized.
-
-:::
-
----
-
-### Gain Contingencies
-
-Gain contingencies are never accrued. A probable or reasonably possible gain may be disclosed, with care not to mislead readers about how likely it is to be realized. Polar Co. files a patent infringement lawsuit against a competitor, and legal counsel considers a favorable outcome **probable**. Polar Co. may only disclose the expected gain in the notes:
-
-> *"The Company is the plaintiff in a patent infringement action. While the outcome cannot be determined with certainty, management believes a favorable resolution is probable."*
-
-The gain is recognized only when **realized**, typically when a court judgment is final or a settlement is reached.
-
----
-
-### Commitments
-
-A **commitment** is a promise to act in the future, such as a contract to buy inventory, a non-cancelable purchase obligation, or a signed construction contract. Because neither party has performed yet, an unexecuted commitment is generally **not recorded**. Significant commitments, such as unconditional purchase obligations and long-term supply contracts, are **disclosed** in the notes.
-
-There is one important exception. When the market price of goods covered by a firm, non-cancelable purchase commitment falls below the contract price, the buyer recognizes the expected loss and a liability in the current period. The [Inventory](../assets/inventory.md) chapter works through that calculation.
-
----
-
-### Premiums and Warranties
-
-Product warranties and premium offers create estimated liabilities that are accrued much like loss contingencies. The obligation arises from a past event (the sale), a future cost is probable, and the amount can be reasonably estimated from experience.
-
-#### Warranties
-
-Revenue recognition (ASC 606) sorts warranties into two kinds. An **assurance-type warranty** promises only that the product works as intended, so its expected cost is accrued as an expense at the time of sale. A **service-type warranty** is sold separately or provides a service beyond that assurance. It is a separate performance obligation, so part of the price is deferred and recognized as revenue over the coverage period. The [Revenue Recognition](../special-topics-and-transactions/revenue-recognition.md) chapter lists the indicators that separate the two.
-
-<Tabs>
-<TabItem value="expense" label="Assurance-Type Warranty (Accrual)" default>
-
-Under the **expense warranty approach** (the accrual approach), the estimated cost of an assurance-type warranty is expensed in the **same period as the sale**.
-
-Panda Industries sells 1,000 units at \$500 each during Year 1. Historical data indicates that 5% of units will require warranty service at an average cost of \$60 per unit:
-
-$$
-\text{Estimated warranty cost} = 1{,}000 \times 5\% \times \$60 = \$3{,}000
-$$
-
-```journal
-Dec 31, Year 1
-Dr. Warranty expense 3,000
-    Cr. Warranty liability[l] 3,000
-```
-
-During Year 2, Panda spends \$2,400 on actual warranty repairs:
-
-```journal
-Year 2
-Dr. Warranty liability[l] 2,400
-    Cr. Parts inventory[a] 1,600
-    Cr. Wages payable[l] 800
-```
-
-</TabItem>
-<TabItem value="sales" label="Service-Type Warranty (Deferred Revenue)">
-
-When a warranty is sold **separately**, such as an extended warranty, it is a service-type warranty (older texts call this the **sales warranty approach**). The revenue is **deferred** and recognized over the warranty period.
-
-Cub Entertainment sells a 2-year extended warranty for \$600:
-
-```journal
-At sale
-Dr. Cash[a] 600
-    Cr. Unearned warranty revenue[l] 600
-```
-
-Revenue recognized at the end of Year 1:
-
-```journal
-Dec 31, Year 1
-Dr. Unearned warranty revenue[l] 300
-    Cr. Warranty revenue 300
-```
-
-Actual warranty costs incurred in Year 1 are expensed as incurred:
-
-```journal
-Year 1
-Dr. Warranty expense 180
-    Cr. Cash[a] 180
-```
-
-</TabItem>
-</Tabs>
-
-#### Premium Offers
-
-Premium offers (for example, "send in 5 box tops and receive a free toy") create a liability similar to a warranty. The company estimates how many premiums will be redeemed and accrues the cost in the period of the sale.
-
-Bear Co. sells cereal and offers a toy (cost \$2 each) for every 5 box tops returned. During Year 1, Bear Co. sells 100,000 boxes and estimates that 60% of box tops will be redeemed:
-
-$$
-\text{Premiums expected} = \frac{100{,}000 \times 60\%}{5} = 12{,}000 \text{ toys}
-$$
-
-$$
-\text{Premium expense} = 12{,}000 \times \$2 = \$24{,}000
-$$
-
-Bear Co. purchases 15,000 toys and distributes 8,000 during Year 1:
-
-**Purchase of premiums inventory:**
-
-```journal
-Dr. Premiums inventory[a] 30,000
-    Cr. Cash[a] 30,000
-```
-
-**Premiums distributed (8,000 toys × \$2):**
-
-```journal
-Dr. Premium expense 16,000
-    Cr. Premiums inventory[a] 16,000
-```
-
-**Year-end accrual for remaining expected redemptions (12,000 - 8,000 = 4,000 toys × \$2):**
-
-```journal
-Dec 31
-Dr. Premium expense 8,000
-    Cr. Estimated premium liability[l] 8,000
-```
-
-Total Year 1 premium expense is \$24,000 (\$16,000 + \$8,000), which equals the estimate.
-
-This cost-accrual approach is the traditional way to account for premiums, and older questions use it. Under ASC 606, a promise of free goods that a company's own customers earn by buying from it is often a **material right** instead: part of the sale price is deferred as a contract liability and recognized as revenue when the premiums are redeemed, as shown in [Customer Options and Gift Cards](../special-topics-and-transactions/revenue-recognition.md#customer-options-and-gift-cards). Follow the method the question describes.
-
----
-
-### Summary: Decision Framework for Loss Contingencies
-
-```mermaid
-graph TD
-    A[Loss Contingency Identified] --> B{Is a loss probable?}
-    B -- Yes --> C{Can the amount be<br/>reasonably estimated?}
-    B -- No --> D{Is a loss<br/>reasonably possible?}
-    C -- Yes --> E["Accrue the loss<br/>(debit expense, credit liability)"]
-    C -- No --> F[Disclose in notes]
-    D -- Yes --> F
-    D -- No --> G{Is it a guarantee<br/>of another's debt?}
-    G -- Yes --> F
-    G -- No --> H[No entry or disclosure]
-```
+Some obligations are uncertain. A lawsuit may or may not be lost, a guaranteed loan may or may not go unpaid, and products already sold will need some repairs under warranty. These **contingencies** are accrued only when a loss is probable and can be reasonably estimated, and otherwise are disclosed or ignored depending on how likely the loss is, while **commitments** such as noncancelable purchase contracts are generally disclosed but not recorded. The rules, warranties and premium offers, and a review exercise based on year-end supporting documents are in [Contingencies and Commitments](./contingencies-and-commitments.md).

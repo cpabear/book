@@ -110,7 +110,7 @@ The FAR chapters build from foundations to specialized topics. The sidebar group
 | **Introduction and Conceptual Framework** | Financial reporting foundations, the conceptual framework |
 | **Financial Statement Presentation** | Income statement, comprehensive income, balance sheet, statement of cash flows, statement of changes in stockholders' equity, notes to financial statements |
 | **Assets** | Cash and receivables, inventory, PP&E, investments, intangible assets |
-| **Liabilities** | Current liabilities and contingencies, long-term liabilities and bonds |
+| **Liabilities** | Current liabilities, contingencies and commitments, long-term liabilities and bonds |
 | **Equity** | Stockholders' equity, partnerships |
 | **Special Topics and Transactions** | Revenue recognition, leases, income taxes, accounting changes and error corrections, business combinations, consolidated financial statements, foreign currency, subsequent events, fair value measurement |
 | **Specialized Reporting** | Not-for-profit accounting, governmental accounting, modified cash basis, public company reporting, financial ratio analysis |

@@ -51,6 +51,7 @@ const sidebars: SidebarsConfig = {
       label: "Liabilities",
       items: [
         "far/liabilities/current-liabilities-and-contingencies",
+        "far/liabilities/contingencies-and-commitments",
         "far/liabilities/long-term-liabilities-and-bonds",
       ],
     },

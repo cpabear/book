@@ -117,7 +117,7 @@ Dr. Loss from litigation         350,000
     Cr. Estimated liability from litigation[l]  350,000
 ```
 
-The current liabilities and contingencies chapter covers the recognition rules in full.
+[Contingencies and Commitments](../liabilities/contingencies-and-commitments.md) covers the recognition rules in full.
 
 ### Income Taxes (ASU 2023-09)
 
