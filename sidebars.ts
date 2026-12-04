@@ -79,6 +79,7 @@ const sidebars: SidebarsConfig = {
       label: "Specialized Reporting",
       items: [
         "far/specialized-reporting/not-for-profit-accounting",
+        "far/specialized-reporting/nfp-statement-of-financial-position",
         "far/specialized-reporting/governmental-accounting",
         "far/specialized-reporting/modified-cash-basis",
         "far/specialized-reporting/public-company-reporting",
@@ -263,6 +264,7 @@ const sidebars: SidebarsConfig = {
         "reg/taxation-of-entities/limited-liability-company",
         "reg/taxation-of-entities/c-corporation",
         "reg/taxation-of-entities/s-corporation",
+        "reg/taxation-of-entities/reviewing-forms-1120-s-and-1065",
         "reg/taxation-of-entities/tax-exempt-organizations",
         "reg/taxation-of-entities/state-and-local-taxation",
         "reg/taxation-of-entities/venture-capital-and-emerging-growth-structures",

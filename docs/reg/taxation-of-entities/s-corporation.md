@@ -102,7 +102,7 @@ Each shareholder reports a **pro rata share** of each item, based on the percent
 
 > **Example:** Polar Co., an S corporation with two equal shareholders, has \$900,000 of sales, \$350,000 of cost of goods sold, \$200,000 of salaries (including reasonable compensation of \$60,000 paid to each shareholder), \$50,000 of depreciation, a \$40,000 long-term capital gain, \$10,000 of charitable contributions, and a \$2,000 penalty. Ordinary business income is \$900,000 - \$350,000 - \$200,000 - \$50,000 = **\$300,000**. The capital gain and the contributions are separately stated, and the penalty is nondeductible. Each shareholder reports \$150,000 of ordinary income, \$20,000 of long-term capital gain, and \$5,000 of charitable contributions on the K-1, plus \$60,000 of wages on a W-2. Each shareholder's \$1,000 share of the penalty reduces stock basis but is never deducted.
 
-When you review a draft Form 1120-S, look for three kinds of misclassification: an item with its own shareholder-level limit (a charitable contribution, a capital loss, §179 expense) netted into ordinary income; a nondeductible item (a penalty, the disallowed half of meals) deducted; and a distribution to shareholders deducted as if it were salary. Shareholder wages belong in ordinary income; distributions never do.
+When you review a draft Form 1120-S, look for three kinds of misclassification: an item with its own shareholder-level limit (a charitable contribution, a capital loss, §179 expense) netted into ordinary income; a nondeductible item (a penalty, the disallowed half of meals) deducted; and a distribution to shareholders deducted as if it were salary. Shareholder wages belong in ordinary income; distributions never do. For practice reviewing a draft Form 1120-S and resolving software diagnostics, work the [Review Exercise: Forms 1120-S and 1065](./reviewing-forms-1120-s-and-1065.md).
 
 An S corporation usually pays no federal income tax. The exceptions apply to former C corporations: a **built-in gains tax** on appreciation that existed at conversion and is recognized within five years, and a tax on **excess net passive income** when C corporation E&P remains.
 
@@ -210,7 +210,7 @@ A shareholder can deduct passed-through losses only up to **stock basis plus deb
 
 If the corporation repays a shareholder loan whose debt basis was reduced by losses, part of each repayment is **gain**. The gain is the repayment times the ratio of the gain built into the loan (face amount minus debt basis) to the face amount. The gain is capital if the loan is evidenced by a written note, and ordinary if it is an open account.
 
-> **Example:** Continue with Marcus. The next year, before any income has restored his debt basis, Cub Entertainment repays \$6,000 of the \$15,000 loan, which is evidenced by a note. His debt basis is \$0, so the entire \$6,000 repayment is capital gain. If losses had reduced his debt basis only to \$5,000, the gain would be \$6,000 × (\$10,000 ÷ \$15,000) = \$4,000, and his debt basis would fall to \$5,000 - \$2,000 = \$3,000.
+> **Example:** Continue with Marcus. The next year, a year in which Cub Entertainment has no net income to restore his debt basis, Cub Entertainment repays \$6,000 of the \$15,000 loan, which is evidenced by a note. His debt basis is \$0, so the entire \$6,000 repayment is capital gain. If losses had reduced his debt basis only to \$5,000, the gain would be \$6,000 × (\$10,000 ÷ \$15,000) = \$4,000, and his debt basis would fall to \$5,000 - \$2,000 = \$3,000.
 
 ---
 

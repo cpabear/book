@@ -50,7 +50,7 @@ These are resources subject to **donor-imposed** stipulations of two kinds:
 - **Purpose or time restrictions**: the donor specifies how or when the funds may be used (for example, "use for scholarships next year").
 - **Perpetual restrictions**: the donor requires that the principal be maintained permanently, as in an endowment. Only the investment return may be spent, subject to any further restrictions.
 
-Notes to the statement of financial position describe the amounts and purposes of donor restrictions and board designations. NFPs also disclose information about **liquidity**: qualitative information on how they manage liquid resources to meet cash needs for general expenditures within one year, and quantitative information on the financial assets available for those expenditures within one year of the balance sheet date.
+Notes to the statement of financial position describe the amounts and purposes of donor restrictions and board designations. NFPs also disclose information about **liquidity**: qualitative information on how they manage liquid resources to meet cash needs for general expenditures within one year, and quantitative information on the financial assets available for those expenditures within one year of the balance sheet date. [Worked Example: NFP Statement of Financial Position](./nfp-statement-of-financial-position.md) builds a complete statement and its liquidity note from a trial balance and supporting documents.
 
 ---
 
