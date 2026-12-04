@@ -26,7 +26,7 @@ The startup that receives venture money is usually a **C corporation**, very oft
 - Admit many investors of any type
 - Offer stock options and other equity compensation easily
 - Accept institutional, foreign, and tax-exempt investors without passing taxable business income through to them
-- Qualify for the **qualified small business stock (QSBS)** exclusion of §1202, if its requirements are met. For stock acquired after July 4, 2025, the One Big Beautiful Bill Act (OBBBA, P.L. 119-21) allows a 50% exclusion after 3 years, 75% after 4 years, and 100% after 5 years, and it raised the per-company gain cap to \$15 million and the gross assets test to \$75 million (both indexed for inflation after 2026).
+- Qualify for the **qualified small business stock (QSBS)** exclusion of §1202, if its requirements are met. For stock acquired after July 4, 2025, the One Big Beautiful Bill Act (OBBBA, P.L. 119-21) allows a 50% exclusion after 3 years, 75% after 4 years, and 100% after 5 years, and it raised the per-company gain cap to \$15 million and the gross assets test to \$75 million (both indexed for inflation after 2026: \$15.48 million and \$77.39 million for 2027).
 
 ## Why S corporations and LLCs are less common in VC-backed companies
 

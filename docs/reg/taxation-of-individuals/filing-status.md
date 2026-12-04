@@ -139,7 +139,7 @@ For divorced or separated parents, the **custodial parent** (the one the child l
 |---|---|
 | Not a qualifying child | The person is not the qualifying child of the taxpayer or of anyone else |
 | Relationship or household | A relative listed in §152(d)(2) (children and descendants, siblings, parents and ancestors, stepparents, nieces, nephews, aunts, uncles, and in-laws), **or** any person who lives with the taxpayer all year as a member of the household |
-| Gross income | Less than the exemption amount, which still exists for this test even though the deduction is zero (indexed; \$5,300 for 2026) |
+| Gross income | Less than the exemption amount, which still exists for this test even though the deduction is zero (indexed; \$5,300 for 2026, \$5,500 for 2027) |
 | Support | The taxpayer provides more than half of the person's total support |
 
 When no single person provides more than half of a relative's support, a **multiple support agreement** (Form 2120) lets one member of the group claim the relative. The claimant must provide more than 10% of the support, and the group together must provide more than half.

@@ -51,11 +51,13 @@ You can use this book as is. The REG blueprint structure, content areas, and wei
 
 The REG blueprint lists a few assumptions that shape how this book teaches tax:
 
-- **Indexed amounts are not tested.** Candidates are not expected to know rates, amounts, or limits that are indexed to inflation. This book teaches the mechanics and, when an indexed figure helps, gives it once with its year. Amounts fixed in the statute (such as the \$3,000 capital loss limit) are fair game.
+- **Indexed amounts are not tested.** Candidates are not expected to know rates, amounts, or limits that are indexed to inflation. This book teaches the mechanics and, when an indexed figure helps, gives it once, with its 2026 and 2027 values. Amounts fixed in the statute (such as the \$3,000 capital loss limit) are fair game.
 - **Wages exclude tips and overtime.** Unless a question says otherwise, references to an individual's wages or compensation do not include overtime or tips.
 - **Current year, current law.** Absent other facts, assume transactions happened in the current year and apply the most recent tax law that is eligible for testing.
 
 When does a new law become eligible? Under the AICPA's policy on new pronouncements, a change to the Internal Revenue Code or Treasury regulations is eligible for testing in the calendar quarter that begins six months after the later of its effective date or its enactment date. A change to other federal law follows the same six-month rule from its effective date, and a change to a uniform act, such as the UCC, becomes eligible in the calendar quarter that begins one year after a majority of jurisdictions adopt it. Once a change is eligible, the rule it replaced is no longer tested. OBBBA, enacted July 4, 2025, got a special rule: every provision with a 2024 or 2025 effective date (which the AICPA reads to include provisions effective on enactment and for tax years beginning after December 31, 2025) became eligible on July 1, 2026, and its other provisions follow the normal six-month rule.
+
+The same rule decides which year's inflation-indexed amounts you will see. A REG question supplies any indexed amount it needs, such as a standard deduction or a phase-out threshold, so you do not have to memorize them. The IRS published most of the 2027 amounts in Rev. Proc. 2026-35 on November 5, 2026. They apply to tax years beginning in 2027, so they become eligible in the quarter that begins July 1, 2027, which, because of the July 1-11 testing pause, means from July 12, 2027. Exams from January 1 through June 30, 2027 use the 2026 amounts. That is why, wherever this book states an indexed figure, it gives both years, such as the Section 179 limit of \$2,560,000 for 2026 and \$2,640,000 for 2027.
 
 ---
 

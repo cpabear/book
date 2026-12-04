@@ -37,8 +37,8 @@ A fringe benefit is taxable compensation unless a specific section excludes it. 
 | Employer-paid health insurance and medical reimbursements (§§105, 106) | Fully excluded |
 | Group-term life insurance (§79) | Cost of the first \$50,000 of coverage |
 | Dependent care assistance (§129) | \$5,000 a year, rising to \$7,500 (\$3,750 MFS) starting in 2026 |
-| Educational assistance (§127) | \$5,250 a year, indexed for inflation starting in 2027, including employer payments on the employee's student loans (made permanent by OBBBA) |
-| Qualified transportation: transit passes and parking (§132(f)) | Indexed monthly limit (\$340 for 2026) |
+| Educational assistance (§127) | \$5,250 a year, indexed for inflation starting in 2027 (\$5,400 for 2027), including employer payments on the employee's student loans (made permanent by OBBBA) |
+| Qualified transportation: transit passes and parking (§132(f)) | Indexed monthly limit (\$340 for 2026, \$350 for 2027) |
 | No-additional-cost services, employee discounts, working condition and de minimis fringes (§132) | Excluded |
 | Meals and lodging on the employer's premises for the employer's convenience (§119) | Excluded |
 | Employer contributions to the Trump account of an employee or the employee's dependent (§128) | Up to \$2,500 a year per employee, starting in 2026 |

@@ -16,7 +16,7 @@ The **Federal Insurance Contributions Act (FICA)** funds Social Security and Med
 
 | Tax | Rate (employee and employer each) | Wages Subject to Tax |
 |---|---|---|
-| **Social Security** | **6.2%** | Wages up to the annual wage base, which is indexed (\$184,500 for 2026) |
+| **Social Security** | **6.2%** | Wages up to the annual wage base, which is indexed (\$184,500 for 2026, \$192,300 for 2027) |
 | **Medicare** | **1.45%** | All wages, with no cap |
 | **Additional Medicare tax** | **0.9%**, employee only | Wages above \$200,000 (\$250,000 on a joint return); the employer withholds it once an employee's wages pass \$200,000 |
 
@@ -44,7 +44,7 @@ The income tax and employee FICA an employer withholds are held **in trust** for
 
 ### Why It Matters
 
-For an **employee**, the business must withhold income tax and FICA, pay the employer's share of FICA and FUTA, and issue a Form W-2. For an **independent contractor**, it does none of these. It simply reports the payments on **Form 1099-NEC** once they reach the reporting threshold, which rose from \$600 to **\$2,000** for payments made after 2025 (and is indexed after 2026). The contractor pays self-employment tax. Misclassifying an employee as a contractor can leave the business owing the employment taxes it should have withheld and paid, plus penalties and interest.
+For an **employee**, the business must withhold income tax and FICA, pay the employer's share of FICA and FUTA, and issue a Form W-2. For an **independent contractor**, it does none of these. It simply reports the payments on **Form 1099-NEC** once they reach the reporting threshold, which rose from \$600 to **\$2,000** for payments made after 2025 (and is indexed after 2026, to \$2,100 for payments made in 2027). The contractor pays self-employment tax. Misclassifying an employee as a contractor can leave the business owing the employment taxes it should have withheld and paid, plus penalties and interest.
 
 ### The Common Law Control Test
 
@@ -135,7 +135,7 @@ On FCPA questions, ask what the payment was for. A payment to **obtain or keep b
 | Tips and overtime | Still subject to FICA; the new deductions affect income tax only |
 | Trust fund recovery penalty | 100% of unpaid withheld taxes, assessed against responsible persons |
 | Worker classification | Common law right-to-control test: behavioral, financial, relationship |
-| Form 1099-NEC threshold | \$2,000 for payments made after 2025, indexed for inflation after 2026 |
+| Form 1099-NEC threshold | \$2,000 for payments made after 2025, indexed for inflation after 2026 (\$2,100 for 2027) |
 | Employer mandate | ALEs (50 or more full-time employees) must offer affordable coverage or face §4980H payments |
 | Premium tax credit | Refundable; reconciled on Form 8962; no repayment cap from 2026 |
 | FCPA anti-bribery | No corrupt payments to foreign officials to obtain business; facilitating payment exception |

@@ -21,7 +21,7 @@ The IRS uses several methods to choose returns for examination:
 | **Related examinations** | A return may be selected because a related party, such as a business partner, is already under audit |
 | **Random selection** | The National Research Program examines randomly chosen returns to measure compliance |
 
-Information matching catches only income that a payer reports, and OBBBA cut the number of forms. A business files Form 1099-NEC or 1099-MISC only for payments to a payee of at least \$2,000 in 2026 (up from \$600, and indexed for inflation after 2026), and a payment platform files Form 1099-K only for a payee with more than \$20,000 of payments and more than 200 transactions. Income below those thresholds is still taxable, so the taxpayer's own records must capture it.
+Information matching catches only income that a payer reports, and OBBBA cut the number of forms. A business files Form 1099-NEC or 1099-MISC only for payments to a payee of at least \$2,000 in 2026 (up from \$600, and indexed for inflation after 2026; \$2,100 in 2027), and a payment platform files Form 1099-K only for a payee with more than \$20,000 of payments and more than 200 transactions. Income below those thresholds is still taxable, so the taxpayer's own records must capture it.
 
 ### Types of Audits
 
@@ -160,7 +160,7 @@ A taxpayer can avoid the accuracy-related penalty by showing **reasonable cause*
 
 | Penalty | Rate | Details |
 |---|---|---|
-| **Failure to file** | **5% per month** or partial month of the unpaid tax, up to **25%** | A return more than 60 days late owes at least the lesser of an indexed minimum (\$525 for returns due in 2026) or 100% of the tax due |
+| **Failure to file** | **5% per month** or partial month of the unpaid tax, up to **25%** | A return more than 60 days late owes at least the lesser of an indexed minimum (\$535 for returns due in 2027 and \$555 for returns due in 2028) or 100% of the tax due |
 | **Failure to pay** | **0.5% per month** or partial month of the unpaid tax, up to **25%** | Rises to 1% per month after the IRS issues a notice of intent to levy; drops to 0.25% for an individual paying under an installment agreement on a timely filed return |
 
 When both penalties apply in the same month, the failure-to-file penalty is reduced by the failure-to-pay penalty. The combined rate for that month is therefore 5%, not 5.5%.

@@ -156,7 +156,7 @@ Section 6695 penalizes routine compliance failures, whether or not any tax is un
 | Endorsing or negotiating a client's refund check | §6695(f) | Per check |
 | Failing due diligence for the earned income credit, child tax credit, American Opportunity credit, or head of household status | §6695(g) | Per failure |
 
-The dollar amounts are indexed for inflation. For returns filed in 2026, the penalty is \$65 per failure (capped at \$32,500 a year) for subsections (a) through (e), and \$650 per check or per due-diligence failure.
+The dollar amounts are indexed for inflation. For returns filed in 2027 (mostly 2026 returns), the penalty is \$65 per failure (capped at \$33,000 a year) for subsections (a) through (e), and \$665 per check or per due-diligence failure. For returns filed in 2028, the amounts are \$65 (capped at \$34,500) and \$690.
 
 > **Example:** Jamie files 600 returns during the 2026 filing season and leaves the PTIN off 10 of them. Using the 2026 amount, the penalty is 10 × \$65 = **\$650**.
 
