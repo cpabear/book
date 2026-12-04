@@ -49,7 +49,7 @@ The capital asset note is built around a **rollforward schedule**: beginning bal
 Here is a condensed rollforward for governmental activities. The lease asset rows show the GASB 104 separation.
 
 | Capital asset class | Beginning | Increases | Decreases | Ending |
-|----------------------|:-:|:-:|:-:|:-:|
+|----------------------|--:|--:|--:|--:|
 | **Not depreciated:** | | | | |
 | Land | \$5,000,000 | \$200,000 | \$0 | \$5,200,000 |
 | Construction in progress | 3,500,000 | 2,100,000 | (1,800,000) | 3,800,000 |
@@ -78,7 +78,7 @@ The notes describe the election in the accounting policies note. The detailed sc
 The long-term liability note mirrors the capital asset note. It contains a rollforward for each type of long-term liability (beginning balance, increases, decreases, ending balance) and, importantly, the **amount due within one year**. That last column is how a reader finds the current portion, because the government-wide statement of net position may show long-term liabilities in just two lines: due within one year and due in more than one year. The rollforward is presented separately for governmental and business-type activities.
 
 | Liability | Beginning | Increases | Decreases | Ending | Due within one year |
-|---------------|:-:|:-:|:-:|:-:|:-:|
+|---------------|--:|--:|--:|--:|--:|
 | General obligation bonds | \$50,000,000 | \$10,000,000 | (\$5,000,000) | \$55,000,000 | \$5,500,000 |
 | Revenue bonds | 30,000,000 | 0 | (3,000,000) | 27,000,000 | 3,100,000 |
 | Notes payable | 4,000,000 | 1,000,000 | (800,000) | 4,200,000 | 850,000 |
@@ -100,7 +100,7 @@ Beyond the rollforward, the note discloses:
 A schedule of debt service requirements for the bonds above looks like this. Note that the first year's principal (\$8,600,000) equals the bonds' combined due-within-one-year amount (\$5,500,000 + \$3,100,000).
 
 | Fiscal year | Principal | Interest | Total |
-|-------------|:-:|:-:|:-:|
+|-------------|--:|--:|--:|
 | 2027 | \$8,600,000 | \$4,100,000 | \$12,700,000 |
 | 2028 | 8,900,000 | 3,750,000 | 12,650,000 |
 | 2029 | 9,200,000 | 3,380,000 | 12,580,000 |
@@ -120,7 +120,7 @@ The blueprint focuses on the three areas above, but you should recognize the oth
 | Note | What it tells the reader |
 |------|--------------------------|
 | Deposits and investments | Custodial credit risk, credit quality ratings, concentration of credit risk, interest rate risk (for example, segmented time distribution or duration), foreign currency risk, and the fair value hierarchy level of each investment type |
-| Pensions and OPEB | Plan description, benefit terms, contribution requirements, the components of the net liability, key actuarial assumptions, the discount rate, and the liability recalculated at a discount rate 1 percentage point higher and lower |
+| Pensions and OPEB | Plan description, benefit terms, contribution requirements, the components of the net liability, key actuarial assumptions, the discount rate, and the liability recalculated at a discount rate 1 percentage point higher and lower (for OPEB, also at a health care cost trend rate 1 percentage point higher and lower) |
 | Risk management | The risks the government is exposed to, how it finances them (insurance, self-insurance, risk pools), and a reconciliation of claims liabilities |
 | Interfund balances and transfers | Amounts due between funds and transfers by fund, the purpose of each, and any balances not expected to be repaid within one year |
 | Commitments and contingencies | Construction commitments, significant encumbrances, litigation, and grant amounts that a grantor could disallow |
@@ -132,7 +132,7 @@ Four recent GASB statements added disclosures that a 2027 candidate should know:
 - **GASB 100, Accounting Changes and Error Corrections** (testable since July 1, 2023). Changes in accounting principle and error corrections are reported retroactively by restating beginning balances. The notes describe the change or error and its effects, and a **tabular reconciliation** shows each restated beginning balance (net position or fund balance) by reporting unit. Changes in estimate are applied prospectively.
 - **GASB 102, Certain Risk Disclosures** (testable since July 1, 2024). A government must assess whether a **concentration** (a lack of diversity in a significant inflow or outflow, such as reliance on one employer or one revenue source) or a **constraint** (a limit imposed by an outside party or by the government's highest decision-making authority, such as a tax cap) makes it vulnerable to a substantial impact. If an event that could cause that impact has occurred, has begun, or is more likely than not to begin within 12 months of the date the statements are issued, the notes describe the concentration or constraint, the event, and the actions the government has taken to reduce the risk.
 - **GASB 103, Financial Reporting Model Improvements** (testable since July 1, 2025). For each **unusual or infrequent item** displayed in the statements, the notes disclose the program or function it relates to and whether it was within management's control.
-- **GASB 105, Subsequent Events** (testable since July 1, 2026). Subsequent events are those that occur after the statement date but before the statements are **available to be issued**, meaning they are complete under GAAP and every approval needed for issuance has been obtained. The notes must disclose the date through which subsequent events were evaluated, and they describe the nature and estimated effect of significant events that are not recognized in the statements.
+- **GASB 105, Subsequent Events** (testable since July 1, 2026). Subsequent events are those that occur after the statement date but before the statements are **available to be issued**, meaning they are complete under GAAP and every approval needed for issuance has been obtained. The notes must disclose the date through which subsequent events were evaluated. An event that gives evidence about conditions at the statement date (a **recognized event**, such as a major customer's bankruptcy that shows a receivable was already doubtful) adjusts the estimates in the statements. A significant event that does not (a **nonrecognized event**, such as a new bond issue, a government combination, or a change in the entities that make up the reporting entity) is not recorded; instead the notes describe it and estimate its effect, or explain why no estimate can be made.
 
 Finally, under GASB 103 the notes are no longer an option for major component unit information. Each major component unit is shown in its own column on the government-wide statements or, if that would make them hard to read, in combining statements after the fund financial statements.
 

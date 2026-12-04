@@ -51,6 +51,7 @@ const sidebars: SidebarsConfig = {
       label: "Liabilities",
       items: [
         "far/liabilities/current-liabilities-and-contingencies",
+        "far/liabilities/contingencies-and-commitments",
         "far/liabilities/long-term-liabilities-and-bonds",
       ],
     },
@@ -79,6 +80,7 @@ const sidebars: SidebarsConfig = {
       label: "Specialized Reporting",
       items: [
         "far/specialized-reporting/not-for-profit-accounting",
+        "far/specialized-reporting/nfp-statement-of-financial-position",
         "far/specialized-reporting/governmental-accounting",
         "far/specialized-reporting/modified-cash-basis",
         "far/specialized-reporting/public-company-reporting",
@@ -91,6 +93,7 @@ const sidebars: SidebarsConfig = {
       items: [
         "far/accounting-basics/types-of-accounts",
         "far/accounting-basics/adjusting-journal-entries",
+        "far/accounting-basics/reconciliations-and-rollforwards",
       ],
     },
   ],
@@ -129,6 +132,7 @@ const sidebars: SidebarsConfig = {
         "aud/internal-control/coso-framework",
         "aud/internal-control/limitations-of-controls-and-management-override",
         "aud/internal-control/information-technology-controls",
+        "aud/internal-control/business-processes-and-walkthroughs",
         "aud/internal-control/soc-reports",
       ],
     },
@@ -180,6 +184,7 @@ const sidebars: SidebarsConfig = {
         "aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting",
         "aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions",
         "aud/completing-the-audit-and-reporting/sample-audit-reports",
+        "aud/completing-the-audit-and-reporting/sample-audit-letters",
         "aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs",
         "aud/completing-the-audit-and-reporting/supplementary-information",
         "aud/completing-the-audit-and-reporting/reporting-on-internal-control",
@@ -197,6 +202,7 @@ const sidebars: SidebarsConfig = {
       items: [
         "aud/attestation-and-review-engagements/attestation-engagements",
         "aud/attestation-and-review-engagements/accounting-and-review-services",
+        "aud/attestation-and-review-engagements/sample-accountant-reports",
         "aud/attestation-and-review-engagements/governmental-auditing",
         "aud/attestation-and-review-engagements/uniform-guidance-for-single-audits",
         "aud/attestation-and-review-engagements/reporting-on-compliance",
@@ -235,6 +241,7 @@ const sidebars: SidebarsConfig = {
         "reg/property-transactions/determination-of-basis",
         "reg/property-transactions/gains-and-losses",
         "reg/property-transactions/cost-recovery-depreciation-and-amortization",
+        "reg/property-transactions/reviewing-a-depreciation-schedule",
       ],
     },
     {
@@ -248,6 +255,7 @@ const sidebars: SidebarsConfig = {
         "reg/taxation-of-individuals/loss-limitations",
         "reg/taxation-of-individuals/tax-computation-and-credits",
         "reg/taxation-of-individuals/other-individual-taxes",
+        "reg/taxation-of-individuals/reviewing-form-1040",
       ],
     },
     {
@@ -261,6 +269,7 @@ const sidebars: SidebarsConfig = {
         "reg/taxation-of-entities/limited-liability-company",
         "reg/taxation-of-entities/c-corporation",
         "reg/taxation-of-entities/s-corporation",
+        "reg/taxation-of-entities/reviewing-forms-1120-s-and-1065",
         "reg/taxation-of-entities/tax-exempt-organizations",
         "reg/taxation-of-entities/state-and-local-taxation",
         "reg/taxation-of-entities/venture-capital-and-emerging-growth-structures",
@@ -276,6 +285,8 @@ const sidebars: SidebarsConfig = {
         "bar/business-analysis-historical/financial-statement-analysis",
         "bar/business-analysis-historical/non-financial-and-non-gaap-measures",
         "bar/business-analysis-historical/managerial-and-cost-accounting",
+        "bar/business-analysis-historical/costing-methods",
+        "bar/business-analysis-historical/variance-analysis",
       ],
     },
     {
@@ -283,9 +294,11 @@ const sidebars: SidebarsConfig = {
       label: "Business Analysis: Prospective Analysis",
       items: [
         "bar/business-analysis-prospective/budgeting-forecasting-and-projection",
+        "bar/business-analysis-prospective/planning-techniques",
         "bar/business-analysis-prospective/capital-structure",
         "bar/business-analysis-prospective/investment-alternatives",
         "bar/business-analysis-prospective/risk-management",
+        "bar/business-analysis-prospective/working-capital-management",
         "bar/business-analysis-prospective/economic-and-market-influences",
       ],
     },
@@ -306,6 +319,7 @@ const sidebars: SidebarsConfig = {
       items: [
         "bar/technical-accounting-combinations-and-reporting/business-combinations",
         "bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements",
+        "bar/technical-accounting-combinations-and-reporting/foreign-currency-translation",
         "bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting",
         "bar/technical-accounting-combinations-and-reporting/leases",
         "bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics",
@@ -358,13 +372,19 @@ const sidebars: SidebarsConfig = {
     {
       type: "category",
       label: "Data Management",
-      items: ["isc/data-management/data-management"],
+      items: [
+        "isc/data-management/data-management",
+        "isc/data-management/relational-databases",
+        "isc/data-management/sql-queries",
+        "isc/data-management/business-process-models",
+      ],
     },
     {
       type: "category",
       label: "Regulations, Standards, and Frameworks",
       items: [
         "isc/regulations-standards-and-frameworks/regulations-standards-and-frameworks",
+        "isc/regulations-standards-and-frameworks/nist-cis-and-cobit",
       ],
     },
     {
@@ -389,6 +409,8 @@ const sidebars: SidebarsConfig = {
       label: "System and Organization Controls (SOC) Engagements",
       items: [
         "isc/soc-engagements/planning-and-performing-soc-engagements",
+        "isc/soc-engagements/the-system-description",
+        "isc/soc-engagements/evaluating-soc-2-controls",
         "isc/soc-engagements/reporting-on-soc-engagements",
       ],
     },
@@ -400,6 +422,7 @@ const sidebars: SidebarsConfig = {
       label: "Individual Compliance and Tax Planning",
       items: [
         "tcp/individual-compliance-and-tax-planning/individual-compliance-and-tax-planning",
+        "tcp/individual-compliance-and-tax-planning/year-end-tax-planning",
       ],
     },
     {
@@ -424,8 +447,10 @@ const sidebars: SidebarsConfig = {
       label: "Entity Tax Compliance",
       items: [
         "tcp/entity-tax-compliance/c-corporations",
+        "tcp/entity-tax-compliance/consolidated-returns",
         "tcp/entity-tax-compliance/s-corporations",
         "tcp/entity-tax-compliance/partnerships",
+        "tcp/entity-tax-compliance/reviewing-basis-schedules",
         "tcp/entity-tax-compliance/trusts",
         "tcp/entity-tax-compliance/tax-exempt-organizations",
       ],
@@ -446,6 +471,7 @@ const sidebars: SidebarsConfig = {
       items: [
         "tcp/property-transactions/nontaxable-disposition-of-assets",
         "tcp/property-transactions/gains-and-losses-on-asset-disposition",
+        "tcp/property-transactions/reviewing-asset-disposition-schedules",
         "tcp/property-transactions/related-party-transactions",
       ],
     },

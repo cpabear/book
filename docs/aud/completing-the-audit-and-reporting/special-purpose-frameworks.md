@@ -22,7 +22,7 @@ The cash, tax, regulatory, and other bases were long called **other comprehensiv
 
 Under the pure cash basis, there are no receivables, payables, accruals, or deferrals; the statements show cash received and cash paid. Under a modified cash basis, the entity adds a few accrual-basis items that have substantial support in practice, such as capitalizing and depreciating property and recording long-term debt.
 
-**Example:** Bear Co., a small consulting firm, prepares cash-basis financial statements. It reports \$800,000 of revenue collected and \$620,000 of expenses paid. Unpaid client invoices and unpaid vendor bills at year-end do not appear in the statements.
+**Example:** Sloth Bear Advisors, a small consulting firm, prepares cash-basis financial statements. It reports \$800,000 of revenue collected and \$620,000 of expenses paid. Unpaid client invoices and unpaid vendor bills at year-end do not appear in the statements.
 
 ### Tax Basis
 
@@ -73,7 +73,7 @@ The auditor's report on special-purpose financial statements follows the usual f
 
 ### When the Report Restricts Its Use
 
-For two of the frameworks, the auditor's report must also include an **alert that restricts the use** of the report: statements prepared on a **contractual basis**, and statements prepared on a **regulatory basis** (unless they are intended for general use, discussed below). The alert states that the report is intended solely for the information and use of the specified parties, such as the parties to the contract or the regulator and the entity's management, and is not intended to be and should not be used by anyone else. No alert is required for the cash basis, the tax basis, or the other basis.
+For two of the frameworks, the auditor's report must also include an **alert that restricts the use** of the report: statements prepared on a **contractual basis**, and statements prepared on a **regulatory basis** (unless they are intended for general use, discussed below). The alert goes in an other-matter paragraph, usually headed "Restriction on Use," and states that the report is intended solely for the information and use of the specified parties, such as the parties to the contract or the regulator and the entity's management, and is not intended to be and should not be used by anyone else. No alert is required for the cash basis, the tax basis, or the other basis.
 
 | Framework | Restricted-use alert? |
 |---|---|

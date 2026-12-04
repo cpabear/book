@@ -51,7 +51,7 @@ A contribution of property worth less than its basis is also tax-free, and the b
 | Strategy | Description |
 |---|---|
 | **Contribute appreciated property to defer gain** | No tax now; the contributor bears the built-in gain when the partnership sells |
-| **Sell depreciated property first** | The contributor can deduct the loss now, then contribute cash, instead of waiting for the partnership to sell |
+| **Sell depreciated property first** | The contributor can sell to an unrelated buyer, deduct the loss now, and contribute cash, instead of waiting for the partnership to sell. A loss on a sale to a partnership in which the seller owns more than 50% is disallowed (§707(b)) |
 | **Watch liabilities** | If the net debt relief on mortgaged property exceeds the contributor's basis, the excess is taxed now; paying down the debt first avoids that |
 | **Choose the §704(c) method deliberately** | The traditional method can favor the contributor through the ceiling rule; the remedial method protects the other partners |
 
@@ -76,6 +76,7 @@ A **guaranteed payment** is a payment to a partner for services or for the use o
 | **Amount** | Fixed or set by formula, regardless of income | Depends on partnership income |
 | **Partnership's income** | Deducted in computing it | An allocation of it |
 | **Self-employment tax** | Yes, if paid for services | Yes for general partners; no for limited partners, whose self-employment income is limited to guaranteed payments for services |
+| **QBI deduction** | Not qualified business income to the partner | Generally qualified business income |
 | **Planning effect** | Gives the working partner a priority claim and a steady income | Varies with results |
 
 :::tip[Exam Tip]
@@ -91,7 +92,7 @@ Distinguish a guaranteed payment from a §707(a) payment. A guaranteed payment i
 | **Cash up to outside basis** | No gain; basis is reduced | Tax-free way to take money out |
 | **Cash above outside basis** | Gain, generally capital | Check basis before large distributions |
 | **Property** | No gain or loss; the partner takes the lesser of inside basis or remaining outside basis | A partner with low outside basis takes a reduced basis in the property |
-| **Contributed property to another partner within 7 years** | The contributing partner recognizes the built-in gain (§704(c)(1)(B)) | Wait 7 years, or distribute the property back to its contributor |
+| **Contributed property to another partner within 7 years** | The contributing partner recognizes the remaining built-in gain or loss (§704(c)(1)(B)) | Wait 7 years, or distribute the property back to its contributor |
 
 The 7-year rule closes an obvious loophole. Without it, a partner could contribute appreciated property, let the partnership hand it to another partner, and escape the built-in gain. A companion rule (§737) taxes the contributor if, within the same 7 years, the contributor receives **other** property while the partnership still holds the appreciated property the contributor put in.
 
@@ -209,7 +210,7 @@ In a partnership where **capital is not a material income-producing factor** (ty
 | Appreciated property | Tax-free under §721; the built-in gain goes back to the contributor under §704(c) |
 | §704(c) methods | Traditional (ceiling rule), traditional with curative allocations, or remedial |
 | Depreciated property | Built-in loss available only to the contributor (§704(c)(1)(C)); selling first gives an immediate deduction |
-| Guaranteed payments | Ordinary income, deductible by the partnership, subject to self-employment tax when for services |
+| Guaranteed payments | Ordinary income, deductible by the partnership, subject to self-employment tax when for services; not QBI |
 | §707(a) payments | Taxed as if paid to an outsider; disguised payments are recharacterized |
 | Distributions | Cash tax-free to the extent of basis; property takes the lesser of inside or outside basis |
 | 7-year rules | Contributor taxed on built-in gain if the property goes to another partner (§704(c)(1)(B)) or the contributor receives other property (§737) within 7 years |

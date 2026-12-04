@@ -1,12 +1,12 @@
 # Tax-Exempt Organizations
 
-The Internal Revenue Code exempts many kinds of organizations from federal income tax, most of them under one of the more than 30 paragraphs of §501(c). The exemption usually covers income related to the organization's exempt purpose; income from an unrelated business can still be taxed. What separates the types, for exam purposes, is what each one does, what restrictions come with its exemption, and whether a donor can deduct a contribution to it.
+The Internal Revenue Code exempts many kinds of organizations from federal income tax, most of them under one of the 29 paragraphs of §501(c). The exemption usually covers income related to the organization's exempt purpose; income from an unrelated business can still be taxed. What separates the types, for exam purposes, is what each one does, what restrictions come with its exemption, and whether a donor can deduct a contribution to it.
 
 The REG blueprint asks candidates to recall the different types of tax-exempt organizations, so this chapter is organized by type. It starts with the most important one, the §501(c)(3) charity and its split into public charities and private foundations, then covers the other common §501(c) organizations and §527 political organizations. The detailed rules for obtaining exemption and for unrelated business income are TCP topics.
 
 :::info
 
-Exempt status does not mean exempt from **every** tax. An exempt organization owes tax on **unrelated business taxable income (UBTI)**: income from a trade or business it regularly carries on that is not substantially related to its exempt purpose.
+Exempt status does not mean exempt from **every** tax. An exempt organization owes tax on **unrelated business taxable income (UBTI)**: income from a trade or business it regularly carries on that is not substantially related to its exempt purpose. UBTI is taxed at the corporate rate (or the trust rates, for an organization set up as a trust) and reported on Form 990-T. The full rules are covered in TCP's [Tax-Exempt Organizations](../../tcp/entity-tax-compliance/tax-exempt-organizations.md#unrelated-business-income).
 
 :::
 
@@ -26,7 +26,7 @@ A §501(c)(3) organization must be organized and operated **exclusively** for on
 | **Political campaigns** | Participation in any political campaign for or against a candidate is **prohibited** |
 | **Lobbying** | Allowed only if it is not a **substantial part** of the organization's activities |
 | **Private benefit** | No part of net earnings may benefit any private individual (no private inurement) |
-| **Annual filing** | Most file **Form 990**; smaller organizations file Form 990-EZ or the Form 990-N e-postcard; churches are exempt from filing |
+| **Annual filing** | Most public charities file **Form 990**; smaller ones file Form 990-EZ or the Form 990-N e-postcard; churches are exempt from filing. Every private foundation files **Form 990-PF**, whatever its size |
 
 Every §501(c)(3) organization is either a **public charity** or a **private foundation**. Private foundation status is the default; an organization must show that it qualifies as a public charity to avoid it.
 
@@ -51,14 +51,14 @@ A **private foundation** is a §501(c)(3) organization that is not a public char
 
 Donors to a private nonoperating foundation face **lower deduction limits**: generally **30%** of AGI for cash (versus 60% for a public charity) and **20%** for capital gain property (versus 30%), and gifts of appreciated property other than publicly traded stock are generally deductible only at basis.
 
-> **Example:** Marcus gives \$500,000 of cash to the Bear Family Foundation, a private foundation he created to make grants to local schools, in a year when his AGI is \$1,000,000. His deduction is limited to 30% of AGI, or \$300,000, and the \$200,000 excess carries forward 5 years. Had he given the same cash to Ursa University, a public charity, the 60% limit (\$600,000) would have let him deduct all \$500,000 that year. (Starting in 2026, either deduction is also reduced by the 0.5%-of-AGI floor on itemized charitable deductions.)
+> **Example:** Marcus gives \$500,000 of cash to the Bear Family Foundation, a private foundation he created to make grants to local schools, in a year when his AGI is \$1,000,000. Under the AGI limits alone, his deduction is limited to 30% of AGI, or \$300,000, and the \$200,000 excess carries forward 5 years. Had he given the same cash to Ursa University, a public charity, the 60% limit (\$600,000) would have let him deduct all \$500,000 that year. Starting in 2026, each result is also reduced by the floor on itemized charitable deductions, 0.5% of AGI or \$5,000 here: Marcus would deduct \$295,000 and carry forward \$205,000 from the foundation gift (the floor amount carries forward because the 30% limit was exceeded), or deduct \$495,000 from the university gift and lose the \$5,000. See [Adjustments and Deductions](../taxation-of-individuals/adjustments-and-deductions.md#charitable-contributions).
 
 ### Excise taxes on large organizations
 
 Two excise taxes changed under the One Big Beautiful Bill Act (OBBBA, P.L. 119-21) starting in 2026:
 
 - **Excess compensation (§4960).** An exempt organization pays a 21% excise tax on compensation above \$1,000,000 paid to a covered employee. A covered employee now includes **any** current employee, and any former employee who was employed in a year after 2016, rather than only the five highest paid.
-- **College endowments (§4968).** Private colleges with at least 3,000 tuition-paying students (more than half of them in the U.S.) pay a tiered tax on net investment income: 1.4%, 4%, or 8%, depending on endowment per student.
+- **College endowments (§4968).** Private colleges with at least 3,000 tuition-paying students (up from 500; more than half of them in the U.S.) and an endowment of at least \$500,000 per student pay a tiered tax on net investment income: 1.4%, 4%, or 8%, rising with endowment per student.
 
 ---
 

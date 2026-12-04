@@ -16,14 +16,14 @@ Notice what the phrase does not say. It does not say the statements are correct,
 
 ## The Nonissuer Report
 
-Under AU-C 700, the auditor's report for a nonissuer is titled **"Independent Auditor's Report"** and is addressed as the circumstances require, usually to the board of directors, the shareholders, or those charged with governance. Its sections appear in this order:
+Under AU-C 700, the auditor's report for a nonissuer has a title that includes the word "independent," usually **"Independent Auditor's Report,"** and is addressed as the circumstances require, usually to the board of directors, the shareholders, or those charged with governance. Its sections appear in this order:
 
 1. **Opinion.** Identifies the entity and each financial statement audited, the dates or periods covered, and states the opinion, naming the framework (for example, "accounting principles generally accepted in the United States of America").
 2. **Basis for Opinion.** States that the audit was conducted in accordance with GAAS, refers to the auditor's responsibilities section, states that the auditor is required to be independent and to meet other ethical responsibilities, and states that the auditor believes the evidence obtained is sufficient and appropriate to provide a basis for the opinion.
-3. **Sections that appear only when they apply**: a going concern section, emphasis-of-matter and other-matter paragraphs, and key audit matters (if the auditor is engaged to report them).
+3. **Sections that appear only when they apply**: a going concern section, key audit matters (if the auditor is engaged to report them), and emphasis-of-matter and other-matter paragraphs. The auditor places emphasis-of-matter and other-matter paragraphs according to their content, so some other-matter paragraphs appear later in the report (see item 6).
 4. **Responsibilities of Management for the Financial Statements.** Management is responsible for preparing and fairly presenting the statements, for designing, implementing, and maintaining internal control relevant to that preparation, and (when the framework requires it) for evaluating whether conditions raise substantial doubt about going concern.
 5. **Auditor's Responsibilities for the Audit of the Financial Statements.** The auditor's objectives are to obtain reasonable assurance about whether the statements are free from material misstatement, whether due to fraud or error, and to issue a report that includes an opinion. The section explains that reasonable assurance is not absolute, that the risk of not detecting fraud is higher than for error, and that the auditor exercises professional judgment and skepticism, assesses risks, considers internal control without expressing an opinion on it, evaluates accounting policies, estimates, and overall presentation, concludes on going concern, and communicates with those charged with governance.
-6. **Other Information**, when the entity issues an annual report containing the financial statements (see [Other Information in Audited Documents](./other-information-in-audited-documents.md)), and any **other reporting responsibilities** required by law or regulation.
+6. **Sections that follow the auditor's responsibilities when they apply**: other-matter sections on **supplementary information** and **required supplementary information** (see [Supplementary Information](./supplementary-information.md)), the **Other Information** section when the entity issues an annual report containing the financial statements (see [Other Information in Audited Documents](./other-information-in-audited-documents.md)), and any **other reporting responsibilities** required by law or regulation.
 7. **The firm's signature, the city and state where the auditor practices, and the date.**
 
 ---
@@ -65,7 +65,7 @@ A **critical audit matter (CAM)** is any matter arising from the audit that was 
 1. Relates to accounts or disclosures that are **material** to the financial statements, and
 2. Involved **especially challenging, subjective, or complex** auditor judgment.
 
-CAMs are required in issuer audit reports except for audits of emerging growth companies, brokers and dealers, investment companies other than business development companies, and certain employee benefit plans. In deciding whether a matter is a CAM, the auditor considers factors such as the assessed risk of material misstatement (including significant risks), the degree of auditor judgment and subjectivity involved, the nature and extent of audit effort (including the need for specialized skill), the nature of the audit evidence obtained, and whether the matter involved significant unusual transactions.
+CAMs are required in issuer audit reports except for audits of emerging growth companies, brokers and dealers, investment companies other than business development companies, and employee stock purchase, savings, and similar benefit plans. Auditors of these entities may include CAMs voluntarily. In deciding whether a matter is a CAM, the auditor considers factors such as the assessed risk of material misstatement (including significant risks), the degree of auditor judgment and subjectivity involved, the nature and extent of audit effort (including the need for specialized skill), the nature of the audit evidence obtained, and whether the matter involved significant unusual transactions.
 
 For each CAM, the report must:
 
@@ -74,7 +74,7 @@ For each CAM, the report must:
 - **Describe how** the CAM was addressed in the audit
 - **Refer to** the relevant accounts or disclosures
 
-If the auditor determines there are no CAMs, the report says so. Communicating a CAM is not a substitute for a modified opinion: a matter that requires a qualified or adverse opinion is explained in the basis for the modified opinion.
+If the auditor determines there are no CAMs, the report says so. Communicating a CAM is not a substitute for a modified opinion: a matter that requires a qualified or adverse opinion is explained in the basis for the modified opinion. A qualified report still includes the CAM section, but under AS 3105 the CAM requirements do not apply when the auditor expresses an adverse opinion or disclaims an opinion.
 
 **Example.** Polar Inc. has long-term contracts with several performance obligations, and allocating the transaction price required especially subjective auditor judgment and significant effort. The CAM section identifies revenue recognition on these contracts, explains why it was challenging, describes the procedures (such as testing management's estimates of standalone selling prices), and refers to the revenue note.
 
@@ -84,7 +84,7 @@ If the auditor determines there are no CAMs, the report says so. Communicating a
 
 **Key audit matters (KAMs)**, governed by AU-C 701, are the nonissuer counterpart of CAMs. They are the matters that, in the auditor's professional judgment, were of **most significance** in the audit of the current period, selected from the matters communicated with those charged with governance. Unlike CAMs, KAMs are **optional**: the auditor reports them only when engaged to do so, or when law or regulation requires it.
 
-For each KAM, the auditor describes why it was considered one of the most significant matters, how it was addressed in the audit, and where it is disclosed in the financial statements, if applicable. If the auditor is engaged to report KAMs and concludes there are none, the report says so. The auditor does **not** report KAMs when expressing an adverse opinion or disclaiming an opinion, unless law or regulation requires them. With a disclaimer in particular, describing individual matters could suggest the auditor obtained more evidence than it did.
+For each KAM, the auditor describes why it was considered one of the most significant matters, how it was addressed in the audit, and where it is disclosed in the financial statements, if applicable. If the auditor is engaged to report KAMs and concludes there are none, the report says so. Two kinds of matters are KAMs by their nature but are not described in the KAM section: a matter that causes a qualified opinion, and substantial doubt about going concern. Each is reported in its own section (Basis for Qualified Opinion, or the going concern section), and the KAM section refers to it. The auditor does **not** report KAMs when expressing an adverse opinion or disclaiming an opinion, unless law or regulation requires them. With a disclaimer in particular, describing individual matters could suggest the auditor obtained more evidence than it did.
 
 ---
 

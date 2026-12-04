@@ -15,7 +15,7 @@ Audited financial statements rarely travel alone. A government's statements come
 **Required supplementary information (RSI)** is information that a designated accounting standard setter, such as the GASB or the FASB, requires to accompany the basic financial statements. It is not part of the financial statements, but the standard setter considers it essential for placing them in context. Most RSI appears in governmental reports:
 
 - **Management's discussion and analysis** for state and local governments;
-- **budgetary comparison schedules** for the general fund and major special revenue funds (when not presented as basic statements); and
+- **budgetary comparison schedules** for the general fund and each major special revenue fund with a legally adopted annual budget (since GASB 103, always presented as RSI rather than as a basic statement); and
 - **pension and OPEB schedules**, such as the schedule of changes in the net pension liability and the schedule of contributions.
 
 ### Limited Procedures
@@ -75,7 +75,7 @@ The auditor reports either in an **other-matter paragraph** in the auditor's rep
 
 - If the opinion on the financial statements is **qualified** and the qualified matter affects the supplementary information, the "in relation to" opinion says so.
 - If the opinion on the financial statements is **adverse or a disclaimer**, the auditor may not give an "in relation to" opinion. Where law or regulation permits, the auditor may withdraw from the engagement to report on the supplementary information; otherwise, the report states that, because of the significance of the matter, it is inappropriate to express, and the auditor does not express, an opinion on the supplementary information.
-- If the auditor concludes that the supplementary information is **materially misstated** and management will not revise it, the auditor modifies the "in relation to" opinion and describes the misstatement, or withholds the report on the supplementary information.
+- If the auditor concludes that the supplementary information is **materially misstated** and management will not revise it, the auditor modifies the "in relation to" opinion and describes the misstatement or, if a separate report on the supplementary information was planned, withholds that report.
 
 **Example:** Panda Industries, a private company, includes a consolidating schedule that breaks its results out by subsidiary. The auditor reconciles each column to the subsidiaries' trial balances used in the audit and the totals to the consolidated financial statements, inquires about the eliminations, and obtains written representations. The other-matter paragraph states that the schedule is fairly stated, in all material respects, in relation to the consolidated financial statements as a whole.
 
@@ -85,11 +85,15 @@ An "in relation to" opinion is narrower than an opinion on the information by it
 
 :::
 
+### Issuers and Brokers and Dealers
+
+Under PCAOB standards, **AS 2701** applies when the auditor is engaged to report on supplemental information that accompanies the audited statements, most often the supporting schedules that SEC-registered brokers and dealers must file under Rule 17a-5. The idea is the same: the auditor reconciles the information to the records or the financial statements, tests its completeness and accuracy to the extent the audit did not, evaluates whether its form and content follow any regulatory requirements, obtains written representations, and gives an opinion on whether it is fairly stated, in all material respects, in relation to the financial statements as a whole. One difference is worth remembering: when the opinion on the financial statements is adverse or a disclaimer, AS 2701 calls for an adverse opinion or a disclaimer on the supplemental information, while AU-C 725 precludes any opinion on it.
+
 ---
 
 ## Other Information in the Annual Report
 
-When information that is not RSI, and that the auditor is not engaged to report on, appears in the entity's **annual report** alongside the audited statements (for example, a letter to shareholders or operating highlights), it is **other information**. The auditor reads it and considers whether it is materially inconsistent with the financial statements or with the auditor's knowledge from the audit, and remains alert for other information that appears to be materially misstated. The auditor does not express an opinion on it. These responsibilities, and the "Other Information" section of the auditor's report, are covered in [Other Information in Audited Documents](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents).
+When information that is not RSI, and that the auditor is not engaged to report on, appears in the entity's **annual report** alongside the audited statements (for example, a letter to shareholders or operating highlights), it is **other information**. The auditor reads it and considers whether it is materially inconsistent with the financial statements or with the auditor's knowledge from the audit, and remains alert for other information that appears to be materially misstated. The auditor does not express an opinion on it. These responsibilities, and the "Other Information" section of the auditor's report, are covered in [Other Information in Audited Documents](./other-information-in-audited-documents.md).
 
 ---
 

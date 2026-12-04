@@ -49,7 +49,7 @@ When an analytical procedure is used as **substantive evidence**, it must be des
 
 The auditor decides whether an analytical procedure suits the assertion and the assessed risk. Analytical procedures work best for large volumes of transactions whose relationships are **plausible and predictable** over time. That is why they often suit **income statement accounts** (interest expense, payroll, rental revenue) better than balance sheet accounts, which are snapshots that can be affected by a few unusual transactions.
 
-Analytical procedures alone are rarely enough for a **significant risk**. When the auditor responds to a significant risk only with substantive procedures, those procedures must include tests of details.
+Analytical procedures alone are rarely enough for a **significant risk**. When the auditor responds to a significant risk only with substantive procedures, those procedures must include tests of details, and PCAOB standards require tests of details for every significant risk.
 
 ### Step 2: Evaluate the Reliability of the Data
 
@@ -75,13 +75,15 @@ Before comparing, the auditor decides how large a difference can be accepted **w
 
 ### Step 5: Investigate Significant Differences
 
-For a difference above the threshold, the auditor:
+The auditor investigates any difference above the threshold. AU-C 520 also requires investigating fluctuations or relationships that are **inconsistent with other relevant information**, even when the recorded amount is close to expectations. The absence of an expected change is a warning sign too: if Bear Co. doubled its sales force but recorded flat commission expense, the auditor wants to know why. For each such difference, the auditor:
 
 1. **Inquires** of management for an explanation
 2. **Corroborates** the explanation with evidence; an explanation alone is not evidence
 3. Performs **other procedures** if the explanation cannot be corroborated
 
-A difference that remains unexplained is treated as a likely misstatement and evaluated with the other misstatements found in the audit. Under PCAOB AS 2305, when a substantive analytical procedure is the principal procedure for a significant assertion, the auditor documents the expectation and how it was developed, the results of the comparison, and any additional procedures performed.
+A difference that cannot be explained and corroborated means the procedure has not provided the planned assurance. The auditor treats it as a potential misstatement, evaluates it with the other misstatements found in the audit, and usually performs tests of details on the account.
+
+For every substantive analytical procedure, AU-C 520 requires the auditor to document the expectation and the factors considered in developing it, the results of the comparison, and any additional procedures performed on significant differences and their results. PCAOB AS 2305 requires the same documentation when a substantive analytical procedure is the principal procedure for a significant assertion.
 
 ### Worked Example
 
@@ -101,7 +103,7 @@ Notice that management's explanation did not end the work. The auditor corrobora
 
 Near the end of the audit, the auditor steps back and reads the financial statements as a whole. Do the amounts and relationships make sense given everything learned about the entity, its industry, and the economy? This review often uses the same comparisons as planning (trends, ratios, the current year against expectations) but with audited figures.
 
-If the review reveals a previously unrecognized risk of material misstatement, for example an unexplained jump in a ratio that no audit work addressed, the auditor revises the risk assessment and performs additional procedures before issuing the report.
+If the review reveals a previously unrecognized risk of material misstatement, for example an unexplained jump in a ratio that no audit work addressed, the auditor revises the risk assessment and performs additional procedures before issuing the report. The auditor specifically considers whether the results point to a previously unrecognized risk of material misstatement **due to fraud** (AU-C 240), such as revenue that rose sharply in the last month of the year while cash collections did not.
 
 ---
 
@@ -120,4 +122,6 @@ Data analytics software has made analytical procedures far more powerful. Audito
 | **Optional use** | Substantive procedures |
 | **Suitability** | Best for large volumes with predictable relationships; not enough alone for significant risks |
 | **Precision** | Improved by disaggregation, predictable relationships, reliable data, and more rigorous techniques |
-| **Investigating differences** | Inquire, corroborate, and perform other procedures; unexplained differences are likely misstatements |
+| **Investigating differences** | Inquire, corroborate, and perform other procedures; unexplained differences are potential misstatements |
+| **Documentation** | AU-C 520: expectation and its basis, comparison results, and follow-up for every substantive analytical procedure |
+| **Final review** | Required near the end of the audit; consider whether results reveal a new risk, including fraud risk |

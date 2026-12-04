@@ -79,7 +79,7 @@ book/
 │   └── tcp/                  # Tax Compliance and Planning pages
 ├── src/
 │   ├── components/
-│   │   ├── AuditReport/      # Sample auditor's report styled as a signed report on letterhead
+│   │   ├── AuditReport/      # Sample reports and letters styled as signed documents on letterhead
 │   │   ├── JournalEntry/     # Journal entries from `journal` fences, with account type labels
 │   │   └── TextSize/         # "Aa" reader text size control in the navbar
 │   ├── clientModules/
@@ -178,6 +178,7 @@ The code in brackets after an account name gives the account's type. Readers see
 | `lo` | Loss | Impairment loss, Loss on extinguishment, Loss from litigation |
 | `oci` | Other comprehensive income | Unrealized gains and losses on AFS debt securities, OCI tax effects and reclassifications |
 | `clr` | Clearing account | Income summary, Manufacturing overhead |
+| `var` | Variance account | Materials price and quantity variances, labor rate and efficiency variances |
 | `do` | Deferred outflow of resources | Deferred outflows for pensions and OPEB |
 | `di` | Deferred inflow of resources | Unavailable revenue, Deferred inflows for pensions and OPEB |
 | `xp` | Expenditure | Expenditures in governmental funds |
@@ -203,9 +204,13 @@ When one line covers accounts of more than one type, join the codes with a slash
 
 The codes and labels live in `ACCOUNT_TYPES` in `src/components/JournalEntry/index.tsx`. Keep that table and this one in sync.
 
-### Sample Auditor's Reports
+### Sample Reports and Letters
 
-The `AuditReport` component in `src/components/AuditReport` renders a sample report styled like a signed report on firm letterhead. It is used on the AUD page `sample-audit-reports.mdx`. On desktop the report sits on a sheet marked only by a soft shadow; on phones it has no box at all and uses the full text column, set off by its letterhead rule and a closing rule. Keep it that way: no outer card, border, or tinted background. Pass `standard="aicpa"` (nonissuer) or `standard="pcaob"` (issuer, which adds the tenure line), and write the report body as MDX children. Use `<ReportHeading>` for section headings (they stay out of the page's table of contents) and `<Changed>` (inline) or `<Changed block>` (whole paragraphs) to mark wording that differs from the unmodified report; add `highlightable` to show the Highlight changes button. Sections that repeat across reports live in MDX partials in `_sample-audit-reports/`, which Docusaurus does not publish as pages. Base report wording on the current AU-C and PCAOB illustrations, and escape dollar signs as in the rest of the book.
+The `AuditReport` component in `src/components/AuditReport` renders a sample report styled like a signed report on firm letterhead. It is used on the AUD pages `sample-audit-reports.mdx` and `sample-accountant-reports.mdx`. On desktop the report sits on a sheet marked only by a soft shadow; on phones it has no box at all and uses the full text column, set off by its letterhead rule and a closing rule. Keep it that way: no outer card, border, or tinted background. Pass `standard="aicpa"` (nonissuer, SSARS, or SSAE) or `standard="pcaob"` (issuer, which adds the tenure line), and write the report body as MDX children. The title defaults to the auditor's report title for the standard; pass `title` for other reports (such as "Independent Accountant's Review Report"), or `title=""` for a report with no title, such as a compilation report. Pass `firm` and `city` to sign as a firm other than Honeycomb & Hollow LLP. Use `<ReportHeading>` for section headings (they stay out of the page's table of contents) and `<Changed>` (inline) or `<Changed block>` (whole paragraphs) to mark wording that differs from the base report; add `highlightable` to show the Highlight changes button. Sections that repeat across reports live in MDX partials in `_sample-audit-reports/`, which Docusaurus does not publish as pages.
+
+The same file exports `SampleLetter` for sample letters, used on `sample-audit-letters.mdx`. A letter comes from the audit firm by default; pass `from={{ name, tagline, address }}` for a letter on the client's letterhead (a confirmation request, legal letter, or representation letter), which gets a different mark so it never looks like the firm's. Pass `date` and `recipient` (one string per line of the inside address), and write the salutation, body, and closing as children. Sign with `<Signature closing name printed title />`, or wrap several in `<Signatures>` to set them side by side. Put the tear-off part of a confirmation in `<ReplyForm>` and blank lines to fill in as `<FillIn label />`. `Changed`, `ReportHeading`, `highlightable`, and `source` work as they do in reports. Inside `<li>` elements in a letter, put any nested list on its own lines with blank lines around the item's text, or MDX fails to parse it.
+
+Base report and letter wording on the current illustrations in the AU-C, AR-C, and AT-C sections and the PCAOB standards, adapted to the book's companies, and escape dollar signs as in the rest of the book.
 
 ### Writing Style
 

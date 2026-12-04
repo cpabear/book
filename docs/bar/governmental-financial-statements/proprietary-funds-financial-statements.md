@@ -1,6 +1,6 @@
 # Proprietary Funds Financial Statements
 
-Some government activities run like businesses. A water utility bills customers for what they use, a parking garage charges by the hour, and a central motor pool bills other departments for vehicles. Governments account for these activities in **proprietary funds**, which use the same **economic resources measurement focus** and **accrual basis** as a commercial enterprise. Proprietary fund statements therefore report capital assets, depreciation, and long-term debt directly, with no conversion needed.
+Some government activities run like businesses. A water utility bills customers for what they use, a parking garage charges by the hour, and a central motor pool bills other departments for vehicles. Governments account for these activities in **proprietary funds**, which use the same **economic resources measurement focus** and **accrual basis** as a commercial enterprise. Proprietary fund statements therefore report capital assets, depreciation, and long-term debt directly, with no conversion needed. (FAR's [Governmental Accounting](../../far/specialized-reporting/governmental-accounting.md) chapter introduces the fund types and measurement focuses that this chapter builds on.)
 
 The BAR blueprint expects you to recall the basic concepts of proprietary funds and to prepare all three of their statements from trial balance data: the statement of net position, the statement of revenues, expenses, and changes in fund net position, and the statement of cash flows. This chapter explains the two kinds of proprietary funds, then works through each statement using one utility. Pay close attention to the operating statement: **GASB 103** (testable since July 1, 2025) changed its format and the definitions of operating and nonoperating items.
 
@@ -51,7 +51,7 @@ The rest of this chapter prepares all three for the **Bear City Water Utility Fu
 
 ## Statement of Net Position
 
-The statement of net position may be classified (current and noncurrent assets and liabilities) or presented in order of liquidity. Most governments use the classified format. Net position is the residual:
+The statement of net position must use a **classified** format, separating current from noncurrent assets and liabilities. (The government-wide statement of net position may instead list them in order of liquidity, but proprietary funds do not have that choice.) Net position is the residual:
 
 $$
 \text{Net Position} = \text{Assets} + \text{Deferred Outflows} - \text{Liabilities} - \text{Deferred Inflows}

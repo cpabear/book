@@ -50,6 +50,8 @@ The auditor accumulates every misstatement found during the audit other than tho
 
 **Example.** The auditor of Kodiak Partners finds three misstatements totaling \$85,000 that management declines to correct. Each is immaterial, and so is their total. The auditor still communicates all three to the audit committee, with the reasoning for treating them as immaterial. The committee may direct management to correct them anyway.
 
+For issuers, AS 1301 adds two points. The auditor gives the audit committee the schedule of uncorrected misstatements that was presented to management, and also communicates the **corrected** misstatements, other than clearly trivial ones, that might not have been detected except through the audit procedures, because they say something about the company's own financial reporting process.
+
 :::tip[Exam Tip]
 
 The auditor communicates uncorrected misstatements whether or not they are material. The cutoff is **clearly trivial**, not materiality.
@@ -64,8 +66,9 @@ For **issuers**, PCAOB Rule 3526 requires the auditor, before accepting an initi
 
 - Describe **in writing** all relationships between the firm (and its affiliates) and the company (or persons in financial reporting oversight roles) that may reasonably be thought to bear on independence
 - **Discuss** with the audit committee the potential effects of those relationships on independence
-- **Affirm in writing** that the firm is independent under PCAOB rules
 - Document the discussion
+
+In the annual communication, the firm also **affirms in writing** that it is independent under PCAOB rules.
 
 The audit committee also pre-approves the audit and any permitted non-audit services the firm provides.
 

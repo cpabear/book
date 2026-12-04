@@ -32,7 +32,7 @@ Every jurisdiction builds its license on the "three Es": education, examination,
 | **Examination** | Pass all four sections of the Uniform CPA Examination | Same |
 | **Experience** | Typically 1 year of supervised experience | 2 years of experience |
 
-The AICPA and NASBA approved model legislation for the newer pathway on May 14, 2025. It applies only in states that adopt it, so a candidate must check the rules of the board where they plan to be licensed.
+The AICPA and NASBA approved model legislation for the newer pathway in May 2025. It applies only in states that adopt it, so a candidate must check the rules of the board where they plan to be licensed.
 
 Each board also sets the **credit window** for the exam, the period in which all four sections must be passed. The NASBA model rule is a rolling 30 months, and some boards allow longer.
 
@@ -88,7 +88,7 @@ Only the board that issued a license can suspend or revoke it. The AICPA can exp
 
 ## Practicing in Other States
 
-**Mobility**, also called the **practice privilege**, lets a CPA licensed in one state serve clients in another state without getting a second license. Under the UAA approach most states follow, a CPA who holds a license in good standing can practice across state lines without notice or fees, as long as the CPA's qualifications meet the model's standards. The 2025 model legislation that added the newer licensure pathway also moves mobility to an **individual-based** test, so the privilege depends on the individual CPA's qualifications.
+**Mobility**, also called the **practice privilege**, lets a CPA licensed in one state serve clients in another state without getting a second license. Under the UAA approach most states follow, a CPA who holds a license in good standing can practice across state lines without notice or fees, as long as the CPA's qualifications meet the model's standards. The 2025 model legislation that added the newer licensure pathway also moves mobility to an **individual-based** test, so the privilege depends on the individual CPA's qualifications. A safe harbor keeps the privilege for CPAs who were licensed by December 31, 2024 under different education, experience, or exam requirements.
 
 The privilege comes with a condition: by practicing in a state, the CPA **consents to the jurisdiction** of that state's board. The CPA therefore answers to both the home state board and the board of any state where the CPA practices. A firm that performs attest work for clients based in a state generally needs a permit from that state as well.
 

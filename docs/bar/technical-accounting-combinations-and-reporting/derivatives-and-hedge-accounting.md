@@ -101,7 +101,7 @@ The rest of the chapter works through the two interest rate swap hedges the blue
 
 ## Fair Value Hedges
 
-A fixed-rate borrower has a fair value exposure: if market rates fall, its fixed-rate debt becomes more expensive relative to the market, and the debt's fair value rises. A **receive-fixed, pay-variable** swap converts the debt to variable rate, so the borrower's interest cost floats with the market and the debt's fair value no longer moves with rates.
+A fixed-rate borrower has a fair value exposure: if market rates fall, its fixed-rate debt becomes more expensive relative to the market, and the debt's fair value rises. A **receive-fixed, pay-variable** swap converts the debt to variable rate, so the borrower's interest cost floats with the market, and changes in the debt's fair value are offset by opposite changes in the swap's fair value.
 
 In a fair value hedge:
 
@@ -123,7 +123,7 @@ Dr. Interest Expense[x] 50,000
 Cr. Cash[a] 50,000
 ```
 
-On the same date, SOFR resets to **6%** for Year 2. Bear Co. now expects to pay 1% more on the swap than it receives for each of the two remaining years, so the swap has become a **liability**. Valuations show a swap fair value of \$18,000 (a liability), and a decrease of \$18,000 in the note's fair value due to the rise in the benchmark rate. The swap loss and the note gain offset:
+On the same date, SOFR resets to **6%** for Year 2. Bear Co. now expects to pay 1% more on the swap than it receives for each of the two remaining years, so the swap has become a **liability**. Valuations show a swap fair value of \$18,000 (a liability, roughly the present value at 6% of the two \$10,000 net payments), and a decrease of \$18,000 in the note's fair value due to the rise in the benchmark rate. The swap loss and the note gain offset, and both are presented in interest expense, the line where the note's interest appears:
 
 ```journal
 Dec 31, Year 1
@@ -208,7 +208,7 @@ Cr. Interest Expense[x] 20,000
 ```
 
 | | Year 1 | Year 2 |
-| --- | --- | --: |
+| --- | --: | --: |
 | Interest on the loan | \$80,000 | \$100,000 |
 | Reclassified from AOCI | | (\$20,000) |
 | **Net interest expense** | **\$80,000** | **\$80,000** |

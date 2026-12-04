@@ -75,7 +75,16 @@ For each misstatement found, the auditor computes a **projected misstatement**:
 | C | \$2,000 | \$1,500 | \$500 | 25% | 25% × \$50,000 = \$12,500 |
 | **Total** | | | **\$5,500** | | **\$21,500** |
 
-The auditor found only \$5,500 of actual misstatement, but the best estimate of misstatement in the population is \$21,500. To reach a conclusion, the auditor adds an **allowance for sampling risk** to get the **upper misstatement limit**: basic precision (reliability factor × interval, here 3.00 × \$50,000 = \$150,000) plus an incremental allowance for the misstatements found. The upper limit is then compared to tolerable misstatement. Here basic precision alone uses up the entire \$150,000 of tolerable misstatement, so any projected misstatement pushes the upper limit above it. The auditor cannot conclude that receivables are fairly stated at 95% confidence and would ask Polar Inc. to investigate and correct the population, perform additional testing, or propose an adjustment. Had the auditor expected some misstatement during planning, the sample would have been larger and left room for these findings.
+The auditor found only \$5,500 of actual misstatement, but the best estimate of misstatement in the population is \$21,500. That projection is still only a point estimate, so the auditor adds an **allowance for sampling risk** to get the **upper misstatement limit**:
+
+$$
+\text{Upper Misstatement Limit} = \text{Projected Misstatement} + \text{Basic Precision} + \text{Incremental Allowance}
+$$
+
+- **Basic precision** is the allowance the auditor would need even if the sample contained no misstatements: the reliability factor for zero misstatements times the interval, here 3.00 × \$50,000 = \$150,000.
+- The **incremental allowance** covers the extra uncertainty each misstatement adds. The auditor ranks the projected misstatements of items smaller than the interval from largest to smallest and multiplies each by the increase in the reliability factor for one more misstatement, minus 1. At 95% confidence the factors for zero, one, and two misstatements are 3.00, 4.75, and 6.30, so the multipliers are 0.75 (4.75 - 3.00 - 1) and 0.55 (6.30 - 4.75 - 1). Customer C's \$12,500 × 0.75 = \$9,375, and Customer B's \$5,000 × 0.55 = \$2,750, for a total of \$12,125. Customer A gets no allowance, because every dollar of it was tested.
+
+The upper misstatement limit is \$21,500 + \$150,000 + \$12,125 = \$183,625, which exceeds the \$150,000 tolerable misstatement. In fact, basic precision alone used up the entire tolerable misstatement, so any misstatement at all would have pushed the limit over. (Had the sample turned up no misstatements, the limit would have been exactly \$150,000, and the auditor could have accepted the balance.) The auditor cannot conclude that receivables are fairly stated at 95% confidence and would ask Polar Inc. to investigate and correct the population, perform additional testing, or propose an adjustment. Had the auditor expected some misstatement during planning, the sample would have been larger and left room for these findings.
 
 ### Advantages and Disadvantages
 
@@ -136,7 +145,7 @@ Both ratio and difference estimation need the recorded value of each item, and b
 
 ### The Decision Rule
 
-The auditor compares the client's recorded amount to the confidence interval around the estimate. Suppose the auditor estimates Kodiak Partners' receivables at \$4,850,000 with a precision of ±\$200,000, giving an interval of \$4,650,000 to \$5,050,000. The recorded balance of \$4,920,000 falls inside the interval, so the auditor concludes the balance is not materially misstated. A recorded amount outside the interval would mean the balance may be materially misstated, and the auditor would investigate further or propose an adjustment.
+The auditor compares the client's recorded amount to the confidence interval around the estimate. The width of that interval, called **precision** (the allowance for sampling risk in classical sampling), depends on the confidence level, the variability of the sample, and the sample size: a larger sample or a less variable population gives a tighter interval. Suppose the auditor estimates Kodiak Partners' receivables at \$4,850,000 with a precision of ±\$200,000, giving an interval of \$4,650,000 to \$5,050,000. The recorded balance of \$4,920,000 falls inside the interval, so the auditor concludes the balance is not materially misstated. A recorded amount outside the interval would mean the balance may be materially misstated, and the auditor would investigate further or propose an adjustment.
 
 ---
 

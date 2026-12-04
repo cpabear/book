@@ -11,7 +11,7 @@ Because these resources cannot be used for the government's own programs, they a
 GASB Statement No. 84, *Fiduciary Activities*, sets the test for when an activity is fiduciary. It turns on two questions: does the government **control** the assets, and are the assets really held for **someone else**?
 
 1. **Control.** The government holds the assets or has the ability to direct how they are used.
-2. **Held for others.** For pension and other postemployment benefit (OPEB) plans, controlled plan assets are fiduciary. For other activities, two conditions must both be met:
+2. **Held for others.** For pension and other postemployment benefit (OPEB) plans, the question is whether the plan is administered through a **qualifying trust** (contributions are irrevocable, the assets are dedicated to paying benefits, and they are legally protected from creditors). Controlled assets of such a plan are fiduciary. Assets a government sets aside for its own employees' benefits without such a trust are not fiduciary; they stay in the employer's own funds. For other activities, two conditions must both be met:
    - The assets are **not** derived from the government's own-source revenues or from its government-mandated or voluntary nonexchange transactions (such as grants). The one exception is a pass-through grant in which the government has no administrative or direct financial involvement.
    - The assets are held in a trust in which the government itself is not a beneficiary (dedicated to the beneficiaries and legally protected from the government's creditors), **or** they benefit individuals, organizations, or other governments outside the reporting entity, and the government has no **administrative involvement** (for example, monitoring eligibility or deciding how the money is spent) or **direct financial involvement** (for example, providing matching funds).
 
@@ -21,7 +21,7 @@ If the government uses the assets for its own programs, or is deeply involved in
 
 ## Types of Fiduciary Funds
 
-Fiduciary activities are reported in four fund types. The first three are trust funds, used when the assets are held in a qualifying trust. Custodial funds take everything else.
+Fiduciary activities are reported in four fund types, which FAR's [Governmental Accounting](../../far/specialized-reporting/governmental-accounting.md) chapter also introduces. The first three are trust funds, used when the assets are held in a qualifying trust. Custodial funds take everything else.
 
 | Fund Type | Purpose | Examples |
 |---|---|---|
@@ -48,7 +48,7 @@ Fiduciary funds are **never** included in the government-wide financial statemen
 
 ## Required Financial Statements
 
-Fiduciary funds present exactly **two** statements, with a column for each fiduciary fund type:
+Fiduciary funds present exactly **two** statements, with a column for each fiduciary fund type. Any **fiduciary component units**, such as a legally separate pension plan that is a component unit of the government, are reported in these statements together with the primary government's own fiduciary funds (see [Financial Reporting Entity](financial-reporting-entity.md)).
 
 | Statement | What It Shows |
 |---|---|

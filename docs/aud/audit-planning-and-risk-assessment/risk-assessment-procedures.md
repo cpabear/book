@@ -9,7 +9,7 @@ The modern audit is **risk-based**. Instead of testing everything equally, the a
 **Risk assessment procedures** are the procedures the auditor performs to understand the entity and its environment, the applicable financial reporting framework, and its system of internal control, and to identify and assess the risks of material misstatement. They are required in every audit and consist of:
 
 - **Inquiries** of management, those charged with governance, internal audit, and others within the entity
-- **Analytical procedures**, usually on high-level data, to spot unusual amounts and relationships
+- **Analytical procedures**, usually on high-level data, to spot unusual amounts and relationships. Increasingly these are **audit data analytics** run over whole populations, whose reports and visualizations (such as a chart of sales by day that spikes in the last week of the year) point the auditor to the transactions with a higher risk of misstatement (see [Audit Data Analytics](../audit-evidence-and-procedures/audit-data-analytics.md))
 - **Observation and inspection**, such as touring facilities and reading minutes, business plans, and policy manuals
 
 The engagement team also **discusses** how the entity's financial statements could be materially misstated, including through fraud. Risk assessment procedures tell the auditor where to look. They do not, on their own, provide sufficient appropriate evidence for the opinion.
@@ -42,7 +42,7 @@ $$\text{RMM} = \text{Inherent Risk} \times \text{Control Risk}$$
 | **Uncertainty** | Amounts that cannot be measured precisely | Litigation outcomes, long-range forecasts, warranty reserves |
 | **Susceptibility to misstatement due to management bias or other fraud risk factors** | Pressure or opportunity to shade the numbers or misappropriate assets | Bonus targets tied to earnings, cash and easily sold inventory |
 
-Inherent risk is assessed on a **spectrum**, from lower to higher, by considering the **likelihood** of a misstatement and its potential **magnitude** together. A risk that is both quite likely and potentially large sits near the top of the spectrum.
+Inherent risk is assessed on a **spectrum**, from lower to higher, by considering the **likelihood** of a misstatement and its potential **magnitude** together. A risk that is both quite likely and potentially large sits near the top of the spectrum. Both do not have to be high, though: a misstatement that is fairly unlikely but would be very large if it occurred can also be assessed near the top.
 
 **Example:** Cub Entertainment produces feature films and must estimate the ultimate revenue from each film to amortize its capitalized costs. The estimate is highly subjective and uncertain, and management's bonuses depend on reported earnings. Three inherent risk factors point the same way, so inherent risk for the film cost asset is near the upper end of the spectrum.
 
@@ -60,21 +60,23 @@ Inherent risk is assessed on a **spectrum**, from lower to higher, by considerin
 
 The auditor identifies and assesses risks at two levels:
 
-- **Financial statement level** risks are **pervasive**: they affect many assertions at once. A weak control environment, doubts about management's integrity, and going concern problems are examples. They call for **overall responses**, such as assigning more experienced staff, increasing supervision, and building unpredictability into the procedures.
+- **Financial statement level** risks are **pervasive**: they affect many assertions at once. A weak control environment, doubts about management's integrity, and going concern problems are examples. They call for **overall responses**, such as emphasizing professional skepticism, assigning more experienced staff, increasing supervision, and building unpredictability into the procedures.
 - **Assertion level** risks relate to specific classes of transactions, account balances, and disclosures, such as the valuation of inventory. They call for **further audit procedures** aimed at those assertions.
 
-An assertion with an identified risk of material misstatement is a **relevant assertion**, and an account, class of transactions, or disclosure with at least one relevant assertion is **significant**.
+The auditor's view of the **control environment** shapes the overall response. When the control environment is weak, the auditor cannot place much confidence in the entity's own controls, so it typically performs more procedures at year-end rather than at an interim date, obtains more evidence from substantive procedures, and extends the work to more locations.
+
+A risk of material misstatement is **identified** when there is a reasonable possibility that a misstatement will occur and, if it does, a reasonable possibility that it will be material. An assertion with an identified risk of material misstatement is a **relevant assertion**, and an account, class of transactions, or disclosure with at least one relevant assertion is **significant**.
 
 ---
 
 ## Significant Risks
 
-A **significant risk** is an identified risk of material misstatement for which the assessed inherent risk is **close to the upper end of the spectrum**, or one that another standard says must be treated as significant. The risks that must always be treated as significant include the **fraud risks** (the presumed risk in revenue recognition and the risk of management override) and significant related party transactions outside the normal course of business.
+A **significant risk** is an identified risk of material misstatement for which the assessed inherent risk is **close to the upper end of the spectrum**, or one that another standard says must be treated as significant. The risks that must always be treated as significant include the **fraud risks** (the presumed risk in revenue recognition and the risk of management override, covered in [Fraud Risk](./fraud-risk.md)) and significant related party transactions outside the normal course of business (covered in [Auditing Related Parties](../auditing-specific-accounts-and-transactions/auditing-related-parties.md)). PCAOB AS 2110 defines a significant risk more briefly, as a risk of material misstatement that requires special audit consideration, and also treats every fraud risk as significant.
 
 Significant risks carry extra requirements:
 
 - The auditor evaluates the **design and implementation** of the controls that address them.
-- The auditor performs substantive procedures that respond **specifically** to each one. If the response is substantive procedures only, it must include **tests of details**.
+- The auditor performs substantive procedures that respond **specifically** to each one. If the response is substantive procedures only, it must include **tests of details**. In an issuer audit, AS 2301 requires tests of details for every significant risk, even when the auditor also tests controls.
 - If the auditor relies on controls over a significant risk, those controls must be tested in the **current period**.
 
 ---
@@ -125,6 +127,6 @@ Once procedures are performed, the misstatements found are classified as factual
 | **Inherent risk factors** | Complexity, subjectivity, change, uncertainty, and susceptibility to management bias or other fraud risk factors |
 | **Spectrum of inherent risk** | Likelihood and magnitude assessed together |
 | **Control risk** | Assessed separately; maximum unless controls will be tested, so RMM then equals inherent risk |
-| **Significant risks** | Near the upper end of the spectrum, plus fraud risks; specific responses and tests of details if substantive only |
+| **Significant risks** | Near the upper end of the spectrum, plus fraud risks; specific responses; tests of details if substantive only (AICPA) or always (PCAOB) |
 | **Stand-back** | Re-evaluate material items not identified as significant |
 | **Detection risk** | Set by the auditor; inversely related to RMM; never zero |

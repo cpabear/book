@@ -4,7 +4,7 @@
 
 Two people who share a household or a business can set prices between themselves at whatever level suits their tax returns. The Code responds with related party rules that look through the deal. A loss on a sale to a relative or a controlled company is disallowed. Gain on depreciable property sold to a controlled company becomes ordinary income. An interest-free loan is treated as if it carried interest. And an installment sale or like-kind exchange can be unwound if the related buyer resells too soon.
 
-TCP asks you to identify related parties, compute direct and constructive ownership, work out the result when property bought from a related party is later sold to an outsider, and calculate imputed interest. This chapter takes those tasks in that order and closes with planning points.
+REG's [Gains and Losses](../../reg/property-transactions/gains-and-losses.md) chapter introduces the related party loss rule. TCP asks you to identify related parties, compute direct and constructive ownership, work out the result when property bought from a related party is later sold to an outsider, and calculate imputed interest. This chapter takes those tasks in that order and closes with planning points.
 
 ---
 
@@ -193,7 +193,7 @@ Control is measured with the §267(c) attribution rules (other than the partner 
 
 > **Example:** Quinn owns 100% of Salmon Entertainment and sells it a building for \$500,000. Quinn's adjusted basis is \$350,000, and Salmon Entertainment will depreciate the building in its business. Without §1239, much of the \$150,000 gain could have been §1231 gain taxed at capital gain rates. Because the buyer is Quinn's controlled entity and the building is depreciable in its hands, the entire **\$150,000 gain is ordinary income**.
 
-> **Example:** Ellis sells a business computer (adjusted basis \$2,000) to Ellis's sibling, Lee, for \$5,000, and Lee uses it in a sole proprietorship. Siblings are related under §267 but **not** under §1239, because no entity is involved. The \$3,000 gain keeps its normal character, which here is ordinary income anyway under §1245 recapture.
+> **Example:** Ellis sells a business computer (cost \$6,000, adjusted basis \$2,000) to Ellis's sibling, Lee, for \$5,000, and Lee uses it in a sole proprietorship. Siblings are related under §267 but **not** under §1239, because no entity is involved. The \$3,000 gain keeps its normal character, which here is ordinary income anyway under §1245, because it is less than the \$4,000 of depreciation taken.
 
 ---
 
@@ -233,7 +233,7 @@ $$
 \text{Imputed Interest} = \text{Loan Principal} \times (\text{AFR} - \text{Stated Rate})
 $$
 
-For a **term loan** (with a fixed repayment date), the lender is treated as transferring, on the date of the loan, the excess of the amount loaned over the **present value** of the required payments, discounted at the AFR.
+For a **term loan** (with a fixed repayment date) that is not a gift loan, the lender is treated as transferring, on the date of the loan, the excess of the amount loaned over the **present value** of the required payments, discounted at the AFR. That excess is then treated as original issue discount, interest that accrues over the term of the loan. A gift term loan is taxed like a demand loan for income tax purposes, but for gift tax purposes the gift is that same up-front excess.
 
 > **Example:** On January 1, Pat lends \$200,000 to Pat's adult child Jamie as a demand loan at 1% interest. The short-term AFR is 5%.
 >

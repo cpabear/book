@@ -1,6 +1,6 @@
 # Audit Sampling Concepts
 
-No auditor examines every invoice, paycheck, and receivable. Instead, the auditor tests part of a population and uses the results to reach a conclusion about the whole. That shortcut is what makes an audit affordable, but it carries a cost: the part tested may not look like the whole. This chapter explains what counts as audit sampling, how the auditor matches the sampling method to the procedure, and the risks that come with drawing conclusions from a sample. The next two chapters apply these ideas to tests of controls and to tests of details.
+No auditor examines every invoice, paycheck, and receivable. Instead, the auditor tests part of a population and uses the results to reach a conclusion about the whole. That shortcut is what makes an audit affordable, but it carries a cost: the part tested may not look like the whole. This chapter explains what counts as audit sampling, how the auditor matches the sampling method to the procedure, how to choose the population to sample, and the risks that come with drawing conclusions from a sample. The next two chapters apply these ideas to tests of controls and to tests of details.
 
 ---
 
@@ -24,6 +24,18 @@ The 2027 blueprint frames the choice in two pairs: the sampling method (attribut
 | **Test of details** | **Variables sampling** (classical variables sampling or probability-proportional-to-size sampling) | The dollar amount of misstatement | Is the account balance or class of transactions materially misstated? |
 
 Attribute sampling counts how often something happens. Each purchase order either carries the required approval or it does not. Variables sampling measures how much: each receivable is overstated by some number of dollars, or it is not misstated at all. A single sample can serve both purposes (a **dual-purpose test**), such as examining an invoice for approval and for the correct amount, but the auditor evaluates the deviation rate and the dollar misstatements separately.
+
+---
+
+## Choosing the Population
+
+A sample can only tell the auditor about the population it was drawn from, so the population has to fit the objective of the procedure. Two questions settle the choice.
+
+**Does the population point in the right direction?** To test whether recorded items are real (existence or occurrence), the auditor samples from the recorded items, such as Bear Co.'s aged list of receivables, and looks for support. To test whether anything was left out (completeness), sampling the recorded items is useless, because an omitted item is not on the list. The auditor instead samples from a population that would contain the omitted items, such as receiving reports or cash disbursements made after year-end, and traces them into the records.
+
+**Is the population complete?** Before selecting the sample, the auditor obtains evidence that the listing to be sampled is complete, for example by footing Bear Co.'s receivables listing and agreeing its total to the general ledger. Auditing standards require this whenever the auditor samples from information the entity produced. A sample drawn from a listing that leaves out one branch office says nothing about that branch.
+
+The auditor also defines the **sampling unit**, the individual item selected (a customer balance, an invoice, one day's reconciliation, or, in probability-proportional-to-size sampling, a single dollar), and decides what counts as a deviation or a misstatement before testing begins.
 
 ---
 
@@ -76,10 +88,10 @@ The risks that threaten the opinion are the ones that make things look **better*
 
 ### Confidence Level
 
-The **confidence level** (also called the reliability level) is the complement of sampling risk:
+The **confidence level** (also called the reliability level) is the complement of the effectiveness risk the auditor is willing to accept: the risk of assessing control risk too low in a test of controls, or the risk of incorrect acceptance in a test of details.
 
 $$
-\text{Confidence Level} + \text{Sampling Risk} = 100\%
+\text{Confidence Level} + \text{Acceptable Sampling Risk} = 100\%
 $$
 
 If the auditor will accept only a 5% risk of incorrect acceptance when testing Bear Co.'s accounts receivable, the auditor is working at a 95% confidence level. Moving to 90% confidence (10% risk) allows a smaller sample, and moving to 99% confidence requires a larger one.

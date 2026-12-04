@@ -99,7 +99,9 @@ An agent who signs a contract without any authority, actual or apparent, is pers
 
 ### Torts
 
-A principal is liable for the **torts** of an **employee** committed within the **scope of employment** under the doctrine of **respondeat superior** (vicarious liability). Courts look at whether the act was the kind the employee was hired to do, whether it happened substantially within working hours and places, and whether it was meant, at least in part, to serve the employer. The employee remains personally liable too. An employer is generally not liable for an employee's crimes unless it authorized or took part in them.
+A principal is liable for the **torts** of an **employee** committed within the **scope of employment** under the doctrine of **respondeat superior** (vicarious liability). Courts look at whether the act was the kind the employee was hired to do, whether it happened substantially within working hours and places, and whether it was meant, at least in part, to serve the employer. A minor side trip on the job (a **detour**) stays within the scope of employment, but a substantial departure for purely personal reasons (a **frolic**) does not. The employer is liable even if it told the employee not to act that way. The employee remains personally liable too. An employer is generally not liable for an employee's crimes unless it authorized or took part in them.
+
+> **Example:** A Bear Co. delivery driver stops for coffee on the route and rear-ends another car. The stop is a detour, so Bear Co. is liable. If the driver instead takes the van on a weekend trip to visit family and causes the same accident, the trip is a frolic, and only the driver is liable.
 
 ---
 
@@ -162,6 +164,6 @@ When a fact pattern says the principal "revoked" an agent's authority, check whe
 | Agent's duties | Loyalty, obedience, care, accounting, notification |
 | Disclosed principal | Principal liable; agent generally not |
 | Undisclosed principal | Principal and agent both liable; third party elects one |
-| Respondeat superior | Employer liable for employee torts within the scope of employment |
+| Respondeat superior | Employer liable for employee torts within the scope of employment (a detour is within it, a frolic is not) |
 | Independent contractors | Generally no vicarious liability, except for inherently dangerous or nondelegable work |
 | Termination | By the parties (notice needed) or by operation of law (immediate); an agency coupled with an interest is irrevocable |

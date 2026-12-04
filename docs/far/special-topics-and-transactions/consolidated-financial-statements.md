@@ -51,6 +51,8 @@ Dr. Accounts payable (Polar)[l]    50,000
 
 None of these eliminations changes consolidated net income. Each removes equal amounts from both sides.
 
+Dividends the subsidiary pays to the parent are intercompany too: the group is only moving cash from one pocket to another. If Polar declares \$20,000 of dividends and Bear owns 80%, the \$16,000 Bear received is eliminated against Polar's dividends. (Under the cost method, Bear recorded the \$16,000 as dividend income, so the elimination debits dividend income. Under the equity method, Bear recorded it as a reduction of its investment account, so it is eliminated along with that account.) The other \$4,000, paid to the noncontrolling shareholders, reduces the NCI balance.
+
 ---
 
 ## Intercompany Inventory Transactions
@@ -172,7 +174,9 @@ If consolidated net income is \$500,000, the consolidated income statement ends:
 | Less: Net income attributable to the noncontrolling interest | (16,800) |
 | **Net income attributable to Bear Co.** | **\$483,200** |
 
-The NCI balance in equity grows by the NCI's share of income and shrinks by dividends paid to the noncontrolling shareholders. Starting from \$160,000 at acquisition, it would be \$176,800 at year-end if Polar paid no dividends.
+The NCI balance in equity grows by the NCI's share of income and shrinks by dividends paid to the noncontrolling shareholders. Starting from \$160,000 at acquisition, it would be \$176,800 at year-end if Polar paid no dividends. Losses are attributed the same way, even if they drive the NCI balance below zero.
+
+If Bear later buys or sells some Polar shares but keeps control, the change is a transaction between owners, not a sale of a business. No gain or loss is recognized: the NCI balance is adjusted for the change in ownership, and any difference between the price and that adjustment goes to Bear's additional paid-in capital. Losing control is different: the subsidiary is deconsolidated and a gain or loss is recognized, as the BAR chapter on [consolidated financial statements](../../bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements.md#control-is-lost-deconsolidation) shows.
 
 ---
 
@@ -186,7 +190,7 @@ The NCI balance in equity grows by the NCI's share of income and shrinks by divi
 
 **Statement of changes in equity.** Show the parent's equity accounts (common stock, additional paid-in capital, retained earnings, and accumulated other comprehensive income) and, in a separate column, the NCI balance and its changes.
 
-**Statement of cash flows.** Cash paid for an acquisition is an **investing** outflow, reported net of the subsidiary's cash acquired. Only the subsidiary's post-acquisition cash flows are included, and intercompany cash flows are eliminated. If Bear Co. pays \$640,000 cash for 80% of Polar Co. and Polar holds \$40,000 of cash at acquisition, Bear reports an investing outflow of \$600,000 (\$640,000 - \$40,000).
+**Statement of cash flows.** Cash paid for an acquisition is an **investing** outflow, reported net of the subsidiary's cash acquired. Only the subsidiary's post-acquisition cash flows are included, and intercompany cash flows are eliminated. If Bear Co. pays \$640,000 cash for 80% of Polar Co. and Polar holds \$40,000 of cash at acquisition, Bear reports an investing outflow of \$600,000 (\$640,000 - \$40,000). Dividends the subsidiary pays to noncontrolling shareholders leave the group, so they are a **financing** outflow; dividends paid to the parent are eliminated.
 
 ---
 

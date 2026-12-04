@@ -69,9 +69,9 @@ A vendor the client buys from every month that shows a zero balance at year-end 
 | Search for unrecorded liabilities; confirm vendors with small or zero balances | Completeness |
 | Vouch recorded payables to purchase orders, receiving reports, and invoices | Existence |
 | Test purchases cutoff using receiving reports near year-end | Cutoff |
-| Recalculate accruals such as wages, interest, and utilities | Accuracy and valuation |
+| Recalculate accruals such as wages, interest, and utilities | Accuracy, valuation, and allocation |
 | Review expense accounts for items that belong elsewhere (for example, capital expenditures charged to repairs) | Classification |
-| Review notes for purchase commitments and other obligations | Presentation and disclosure |
+| Review notes for purchase commitments and other obligations | Presentation |
 
 Purchases cutoff works exactly as described in [Auditing Inventory and Cost of Sales](./auditing-inventory-and-cost-of-sales.md): goods received before year-end should be recorded as purchases and payables, and goods received after year-end should not.
 

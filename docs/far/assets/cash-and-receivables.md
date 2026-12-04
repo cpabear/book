@@ -18,6 +18,8 @@ The "original maturity" test trips up many candidates. Bear Co. buys a Treasury 
 | Postage stamps | Prepaid expense |
 | Compensating balances legally restricted under a loan agreement | Restricted cash |
 
+At December 31, Bear Co. holds a \$40,000 checking balance, \$500 of petty cash, a \$10,000 Treasury bill bought with two months to maturity, a \$20,000 six-month certificate of deposit, a \$1,000 post-dated check from a customer, and \$200 of postage stamps. Bear reports cash and cash equivalents of \$50,500 (\$40,000 + \$500 + \$10,000). The certificate of deposit is a short-term investment, the check is a receivable, and the stamps are a prepaid expense.
+
 ### Restricted Cash and Overdrafts
 
 **Restricted cash** is set aside for a stated purpose, such as debt service, collateral, or plant expansion. If the restriction is material, report it separately from unrestricted cash, as a current or noncurrent asset depending on when the cash will be used. In the statement of cash flows, however, restricted cash is included with cash and cash equivalents in the beginning and ending balances.
@@ -67,7 +69,7 @@ Dr. Bank service charge expense[x] 50
     Cr. Accounts payable[l] 90
 ```
 
-If the two adjusted balances do not agree, something is unreconciled. Investigate before booking a plug: the difference is usually an unrecorded book-side item or an error on one side, and only a book-side item calls for an adjustment to the general ledger.
+If the two adjusted balances do not agree, something is unreconciled. Investigate before booking a plug: the difference is usually an unrecorded book-side item or an error on one side, and only a book-side item calls for an adjustment to the general ledger. [Exercise 1 in Reconciliations and Rollforwards](../accounting-basics/reconciliations-and-rollforwards.md#exercise-1-bear-co-bank-reconciliation) works a reconciliation that does not balance, from the bank statement to the adjusting entry.
 
 ## Trade Receivables
 
@@ -79,7 +81,7 @@ $$
 \text{Net receivables} = \text{Gross receivables} - \text{Allowance for credit losses}
 $$
 
-Expected sales returns are also estimated at the time of sale. Under ASC 606 that estimate reduces revenue and is recorded as a refund liability (with an asset for the right to recover the goods), not as part of the credit loss allowance. See the revenue recognition chapter.
+Expected sales returns are also estimated at the time of sale. Under ASC 606 that estimate reduces revenue and is recorded as a refund liability (with an asset for the right to recover the goods), not as part of the credit loss allowance. The [revenue recognition chapter](../special-topics-and-transactions/revenue-recognition.md#customer-right-of-return) works an example.
 
 ## The Allowance for Credit Losses (CECL)
 
@@ -155,25 +157,25 @@ A **rollforward** explains how a balance moved from the beginning of the period 
 
 If the cash collected were unknown, you could solve for it as the amount that makes the column foot to \$200,000.
 
-The same logic applies to the **accounts receivable subledger**, which lists each customer's balance. The subledger total should equal the general ledger control account. When it does not, look for postings recorded in one but not the other (for example, a credit memo entered in the subledger but not posted to the ledger), cutoff errors at period-end, and transposed amounts. Adjust the general ledger only for errors in the ledger itself.
+The same logic applies to the **accounts receivable subledger**, which lists each customer's balance. The subledger total should equal the general ledger control account. When it does not, trace each difference to its source, such as a credit memo entered in the subledger but not posted to the ledger. Adjust the general ledger only for errors in the ledger itself, and correct subledger errors in the subledger. [Exercise 2 in Reconciliations and Rollforwards](../accounting-basics/reconciliations-and-rollforwards.md#exercise-2-polar-co-trade-receivables) carries Polar Co. into the next year: it builds the rollforward from the sales journal, cash receipts, credit memos, write-offs, and recoveries, reconciles the subledger to the ledger, and recomputes the allowance on the corrected aging.
 
 ## Notes Receivable
 
 An **interest-bearing note** is recorded at its face amount, and interest income is accrued over its life. A **non-interest-bearing note**, or one with an unreasonably low stated rate, is recorded at the **present value** of its future cash receipts, discounted at the market rate of interest. The difference between face value and present value is a **discount**, amortized to interest income over the life of the note.
 
-Sloth Security sells merchandise and accepts a \$50,000 note due in one year. The note states no interest, and the market rate is 8%:
+Sloth Security sells merchandise and accepts a \$50,000 note due in two years. The note states no interest, and the market rate is 8%:
 
 $$
-\text{Present value} = \frac{\$50{,}000}{1.08} \approx \$46{,}296
+\text{Present value} = \frac{\$50{,}000}{1.08^2} \approx \$42{,}867
 $$
 
 ```journal
 Dr. Notes receivable[a] 50,000
-    Cr. Sales revenue[r] 46,296
-    Cr. Discount on notes receivable[ca] 3,704
+    Cr. Sales revenue[r] 42,867
+    Cr. Discount on notes receivable[ca] 7,133
 ```
 
-The \$3,704 discount is recognized as interest income over the year until the note matures. Recording the full \$50,000 as revenue would overstate sales and understate interest income.
+The \$7,133 discount becomes interest income under the effective interest method: \$3,429 in the first year (\$42,867 × 8%) and \$3,704 in the second (\$46,296 × 8%), which brings the carrying amount to \$50,000 at maturity. Recording the full \$50,000 as revenue would overstate sales and understate interest income. When payment is due within one year of the sale, ASC 606 lets the seller skip this discounting as a practical expedient.
 
 ### Discounting a Note at a Bank
 

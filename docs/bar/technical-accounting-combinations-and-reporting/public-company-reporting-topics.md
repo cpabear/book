@@ -29,6 +29,8 @@ In an annual filing, a company generally presents:
 
 A smaller reporting company, under Article 8, may present two years of each of these statements instead of three.
 
+Several related SEC topics are tested in FAR rather than here: the purpose and contents of Forms 10-K, 10-Q, and 8-K, filer categories and deadlines, interim reporting under ASC 270 (including ASU 2025-11, eligible for testing January 1, 2028), and earnings per share. See the FAR [Public Company Reporting (SEC, EPS)](../../far/specialized-reporting/public-company-reporting.md) chapter.
+
 ---
 
 ## Regulation S-K: Everything Around the Financial Statements
@@ -49,6 +51,8 @@ A smaller reporting company, under Article 8, may present two years of each of t
 | 407 | Corporate governance | Director independence, board committees, and the audit committee financial expert |
 
 Two recent changes are worth knowing. Item 106, adopted in 2023, added annual cybersecurity disclosures to Form 10-K, together with a new Form 8-K Item 1.05 for material cybersecurity incidents. And the SEC's 2020 amendments **eliminated** Item 301 (selected financial data), so older materials that list a five-year selected data table are out of date.
+
+Some SEC rules you may read about are not in force, and proposals are not tested. The climate disclosure rules adopted in March 2024 (Regulation S-K Subpart 1500 and Regulation S-X Article 14) were stayed during litigation and never took effect; the SEC stopped defending them in 2025 and proposed rescinding them in May 2026. Also in May 2026, the SEC proposed letting companies file semiannual reports on a new Form 10-S instead of quarterly 10-Qs, and simplifying filer status categories. As of late 2026 none of these proposals has been adopted, so learn the current rules.
 
 ### MD&A (Item 303)
 
@@ -121,7 +125,7 @@ An operating segment is a **reportable segment**, and must be reported separatel
 | **Profit or loss** | Profit or loss, in absolute amount | The greater, in absolute amount, of (a) the combined profit of all segments that reported a profit, or (b) the combined loss of all segments that reported a loss |
 | **Assets** | Assets | The combined assets of all operating segments |
 
-Then a second check applies: the reportable segments together must account for at least **75% of consolidated external revenue**. If they do not, the company adds more operating segments as reportable, even ones that fail every 10% test, until the 75% level is reached. Operating segments that are not reportable are combined and shown as **"all other."** As a practical matter, once a company has more than about 10 reportable segments, it should consider whether the information has become too detailed.
+Then a second check applies: the **external** revenue of the reportable segments must total at least **75% of consolidated revenue**. If it does not, the company adds more operating segments as reportable, even ones that fail every 10% test, until the 75% level is reached. Intersegment sales count in the 10% revenue test but not in this one. Operating segments that are not reportable are combined and shown as **"all other."** As a practical matter, once a company has more than about 10 reportable segments, it should consider whether the information has become too detailed.
 
 ```mermaid
 flowchart TD
@@ -132,7 +136,7 @@ flowchart TD
     C -- No --> D{"Assets at least 10%<br/>of combined<br/>segment assets?"}
     D -- Yes --> F
     D -- No --> E["Not reportable on its own;<br/>include in all other"]
-    F --> G{"Reportable segments at<br/>least 75% of consolidated<br/>external revenue?"}
+    F --> G{"Reportable segments' external<br/>revenue at least 75% of<br/>consolidated revenue?"}
     G -- Yes --> H["Done"]
     G -- No --> I["Add segments until<br/>75% is reached"]
 ```
@@ -218,6 +222,6 @@ The **major customer** disclosure applies when revenue from a single external cu
 | Operating segment | Earns revenues and incurs expenses, reviewed regularly by the CODM, with discrete information |
 | Aggregation | Similar economics and similar in all five qualitative areas |
 | 10% tests | Revenue, absolute profit or loss (against the greater of total profits or total losses), and assets; meeting any one makes a segment reportable |
-| 75% test | Reportable segments must cover at least 75% of consolidated external revenue |
+| 75% test | Reportable segments' external revenue must be at least 75% of consolidated revenue |
 | ASU 2023-07 | Significant segment expenses, other segment items, interim disclosures, CODM title, and full disclosures for single-segment entities |
 | Major customer | 10% or more of revenue; disclose the amount and segment, not the name |

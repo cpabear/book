@@ -2,7 +2,7 @@
 
 Choosing a business entity is one of the most consequential decisions a CPA helps a client make, because the choice decides how income is taxed every year and what it costs to get out. REG teaches each entity on its own. TCP asks you to put them side by side: identify the entity a set of legal characteristics describes, compute the tax cost of forming each type with noncash property, and compare the tax cost of liquidating each type. This chapter starts with the comparison framework, then works through formation and liquidation for C corporations, S corporations, and partnerships, and ends with conversions between them.
 
-Two results of the One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) shape the comparison. The 21% corporate rate is unchanged, and the 20% qualified business income (QBI) deduction for owners of pass-through businesses is now permanent for tax years beginning after December 31, 2025, a change eligible for TCP testing since July 1, 2026.
+Two results of the One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) shape the comparison. The 21% corporate rate is unchanged, and the 20% qualified business income (QBI) deduction for owners of pass-through businesses is now permanent for tax years beginning after December 31, 2025, a change eligible for TCP testing since July 1, 2026. OBBBA's changes to the SALT cap, Section 1202 stock, and bonus depreciation also move the comparison, as explained below.
 
 ---
 
@@ -10,7 +10,7 @@ Two results of the One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4
 
 ### Legal Characteristics
 
-The exam may describe an entity and ask what it is, or describe a client and ask which entity fits. Start with these differences:
+The exam may describe an entity and ask what it is, or describe a client and ask which entity fits. Start with these tax differences. For the state-law side (how each entity is formed, who manages it, and who is personally liable), including limited liability partnerships, see the comparison table in [Business Structures](../../reg/business-law/business-structures.md#comparison-of-business-structures).
 
 | Characteristic | C corporation | S corporation | Partnership (general, limited, or LLC) |
 |---|---|---|---|
@@ -18,7 +18,7 @@ The exam may describe an entity and ask what it is, or describe a client and ask
 | **Number of owners** | Unlimited | No more than 100 | At least 2 (a single-member LLC is disregarded unless it elects to be taxed as a corporation) |
 | **Eligible owners** | Anyone | Individuals who are U.S. citizens or residents, estates, certain trusts, and certain exempt organizations | Anyone |
 | **Classes of ownership** | Multiple classes of stock | **One class of stock** (voting differences allowed) | Flexible; special allocations allowed |
-| **Entity-level income tax** | Yes, at 21%, and again on dividends | Generally no (exceptions: built-in gains tax and excess passive income tax) | No |
+| **Entity-level income tax** | Yes, at 21%; shareholders are taxed again on dividends | Generally no (exceptions: built-in gains tax and excess passive income tax) | No |
 | **Losses** | Stay in the corporation | Pass through, limited by stock and debt basis, at-risk, and passive rules | Pass through, limited by outside basis, at-risk, and passive rules |
 | **Basis from entity debt** | Not applicable | Only from **direct shareholder loans** | Yes, recourse and nonrecourse debt |
 | **Payroll and self-employment tax** | Salary subject to FICA; dividends are not | Reasonable salary subject to FICA; distributions are not | General partners and active LLC members pay self-employment tax on their distributive share |
@@ -35,9 +35,19 @@ The heart of the decision is a schedule that compares the total tax on the same 
 > | C corporation, all profits retained | \$21,000 | None until distributed or the stock is sold | **\$21,000** for now |
 > | S corporation or partnership | None | 37% × (\$100,000 - \$20,000 QBI deduction) = \$29,600 | **\$29,600** |
 >
-> The pass-through wins if profits come out each year. The C corporation can come out ahead only if the business reinvests its profits for a long time, deferring the second tax.
+> The pass-through wins if profits come out each year. The C corporation can come out ahead only if the business reinvests its profits for a long time, deferring the second tax. (Earnings kept beyond the reasonable needs of the business can draw the 20% accumulated earnings tax, so the retained profits need a business purpose.)
 
 Above an indexed income threshold, the QBI deduction can be limited by the business's W-2 wages and property and can disappear for a specified service business, so the comparison depends on the client's facts.
+
+### How OBBBA Changed the Comparison
+
+Beyond making the QBI deduction permanent, OBBBA changed three rules that favor one entity over another. Each has been eligible for TCP testing since July 1, 2026.
+
+| Change | Effect on the choice of entity |
+|---|---|
+| **SALT cap raised, with a phase-down** | A C corporation deducts state income tax in full. An individual owner deducts the state tax on pass-through income only as an itemized deduction under the SALT cap, which OBBBA raised but phases back down to \$10,000 at high incomes. Most states let a partnership or S corporation elect a **pass-through entity tax (PTET)**, which the entity deducts, and OBBBA left those elections alone. With a PTET election, the cap largely drops out of the comparison (see [Tax Planning for C Corporations](./tax-planning-for-c-corporations.md#pass-through-entity-taxes)) |
+| **Section 1202 expanded** | For qualified small business stock acquired after July 4, 2025, a noncorporate shareholder can exclude 50% of the gain after 3 years, 75% after 4, and 100% after 5, and the per-company gain cap and the gross assets limit are higher. Only stock issued by a C corporation qualifies, so founders who expect to sell for a large gain may accept the second tax on dividends to get the exclusion. Stock issued while a corporation is an S corporation never qualifies. An LLC that incorporates later can issue qualifying stock, but only gain that arises after the conversion can be excluded (see [Gains and Losses on Asset Disposition](../property-transactions/gains-and-losses-on-asset-disposition.md#section-1202-qualified-small-business-stock)) |
+| **100% bonus depreciation made permanent** | For property acquired after January 19, 2025, a capital-intensive business can deduct the full cost of most equipment at once. In a partnership or S corporation, the deduction flows to the owners, subject to basis, at-risk, passive activity, and excess business loss limits. In a C corporation, a deduction larger than the year's income becomes an NOL that can offset only 80% of a later year's taxable income |
 
 ### Decision Factors
 
@@ -68,6 +78,8 @@ A transfer of property for stock is tax-free under **§351** if the transferors 
 | **Liability assumed with no business purpose** | The entire liability is boot (§357(b)) |
 
 > **Example:** Sam transfers land (FMV \$300,000, adjusted basis \$100,000, subject to a \$130,000 mortgage) to newly formed Bear Co., a C corporation, for all of its stock. The \$130,000 liability exceeds Sam's \$100,000 basis by \$30,000, so Sam recognizes **\$30,000** of gain under §357(c). His stock basis is \$100,000 - \$130,000 + \$30,000 = **\$0**, and Bear Co.'s basis in the land is \$100,000 + \$30,000 = **\$130,000**.
+>
+> Change one fact: the land is free of debt, and Bear Co. gives Sam stock worth \$260,000 plus \$40,000 cash. Sam's realized gain is \$200,000, but he recognizes only the **\$40,000** of boot. His stock basis is \$100,000 - \$40,000 + \$40,000 = **\$100,000**, and Bear Co.'s basis in the land is \$100,000 + \$40,000 = **\$140,000**.
 
 ### S Corporation
 
@@ -102,7 +114,7 @@ A contribution of property for a partnership interest is tax-free under **§721*
 | **Control requirement** | 80% of vote and of each other class | 80% of vote and of each other class | **None** |
 | **Boot** | Gain to the extent of boot | Gain to the extent of boot | Cash received soon after may be a disguised sale |
 | **Liabilities** | Gain if liabilities exceed basis | Gain if liabilities exceed basis | Gain if net liability relief exceeds basis |
-| **Owner's basis** | Substituted basis, reduced by liabilities assumed | Substituted basis, reduced by liabilities assumed | Contributed basis, adjusted for liabilities, including a share of entity debt |
+| **Owner's basis** | Substituted basis, reduced by boot and liabilities assumed, increased by gain recognized | Same as a C corporation; entity debt never adds to basis | Contributed basis, adjusted for liabilities, including a share of entity debt |
 | **Entity's basis** | Carryover plus gain recognized | Carryover plus gain recognized | Carryover |
 | **Equity for services** | Ordinary income to the service provider at FMV; stock received only for services does not count toward control; the corporation deducts or capitalizes the cost | Same as a C corporation | A capital interest is ordinary income at FMV; a profits interest generally is not taxed on receipt |
 
@@ -111,6 +123,20 @@ A contribution of property for a partnership interest is tax-free under **§721*
 The control requirement is the biggest formation difference. A §351 exchange fails if the transferors end up with less than 80%, which can happen when a new investor contributes only services or when transferors who contribute at different times are not part of one plan. A partnership formation has no ownership threshold at all.
 
 :::
+
+Liabilities are the second big difference, and a schedule that runs the same contribution through each entity shows why.
+
+> **Example:** Return to Sam's land (FMV \$300,000, adjusted basis \$100,000, subject to a \$130,000 mortgage). This time Pat joins him, contributing \$170,000 cash for half of the business, which matches Sam's \$170,000 of equity in the land. The mortgage is recourse, and the owners share losses equally, so in a partnership each owner's share of it is \$65,000.
+>
+> | | Corporation (C or S) under §351 | Partnership under §721 |
+> |---|---|---|
+> | Liability relief that counts against Sam | \$130,000 (all of it) | \$65,000 (\$130,000 - his \$65,000 share) |
+> | Gain Sam recognizes | **\$30,000** (\$130,000 - \$100,000 basis) | **None** (\$65,000 is less than his \$100,000 basis) |
+> | Sam's basis in his stock or interest | \$100,000 - \$130,000 + \$30,000 = **\$0** | \$100,000 - \$130,000 + \$65,000 = **\$35,000** |
+> | Entity's basis in the land | \$130,000 | \$100,000 |
+> | Pat's basis | \$170,000 | \$170,000 + \$65,000 share of the mortgage = \$235,000 |
+>
+> Pat's cash makes the two of them a control group, so the §351 result for Sam is the same as when he formed Bear Co. alone. Only the partnership lets Sam keep part of the debt in his basis, which is why mortgaged property is usually easier to contribute to a partnership.
 
 ---
 
@@ -136,7 +162,7 @@ An S corporation also recognizes gain and loss on its assets as if it sold them,
 
 A partnership recognizes **no gain or loss** when it distributes property in liquidation. The partner recognizes gain only if cash received exceeds outside basis, and loss only if the partner receives nothing but cash, unrealized receivables, and inventory with a total basis below outside basis. Otherwise, the partner's remaining outside basis becomes the basis of the property received, so any gain is deferred until the partner sells it.
 
-> **Example:** Kodiak Partners distributes \$50,000 cash and land (inside basis \$80,000, FMV \$120,000) to Alex in liquidation of his interest. Alex's outside basis is \$140,000. The cash reduces it to \$90,000, and Alex takes a **\$90,000** basis in the land. No one recognizes gain or loss.
+> **Example:** Kodiak Partners, which by now has repaid its debt, distributes \$50,000 cash and land (inside basis \$80,000, FMV \$120,000) to Dana in liquidation of her interest. Dana's outside basis is \$140,000. The cash reduces it to \$90,000, and Dana takes a **\$90,000** basis in the land. No one recognizes gain or loss. (Because Dana contributed only cash, the 7-year rules that tax a contributing partner's precontribution gain, covered in [Tax Planning for Partnerships](./tax-planning-for-partnerships.md#nonliquidating-distributions), do not apply.)
 
 ### Comparing Liquidations
 
@@ -146,7 +172,19 @@ A partnership recognizes **no gain or loss** when it distributes property in liq
 | **Owner-level gain or loss** | Capital gain or loss: FMV - stock basis | Capital gain or loss: FMV - stock basis after the pass-through | Gain only if cash exceeds outside basis; loss only with cash, receivables, and inventory alone |
 | **Levels of tax** | **Two** | **One** | **One**, often deferred |
 | **Owner's basis in property received** | FMV | FMV | Remaining outside basis |
-| **Special rule** | §332 for an 80% subsidiary | Built-in gains tax if within 5 years of conversion | None |
+| **Special rule** | §332 for an 80% subsidiary | Built-in gains tax if within 5 years of conversion | A partner who contributed appreciated property within 7 years can be taxed on the precontribution gain (§704(c)(1)(B) and §737) |
+
+> **Example:** Run Panda Industries' liquidation through all three entities. The entity holds land (FMV \$500,000, basis \$200,000) and \$63,000 of cash, the owner's basis in the stock or interest is \$150,000, and every gain the owner reports is taxed at 23.8%. As an S corporation, Panda has never been a C corporation; as a partnership, it has no liabilities.
+>
+> | | C corporation | S corporation | Partnership |
+> |---|---|---|---|
+> | Entity-level tax | \$63,000 (21% × \$300,000) | None; the \$300,000 gain passes through and raises stock basis to \$450,000 | None |
+> | Owner receives | Land worth \$500,000 | Land worth \$500,000 and \$63,000 cash | Land and \$63,000 cash |
+> | Owner's gain | \$500,000 - \$150,000 = \$350,000 | \$563,000 - \$450,000 = \$113,000 | None |
+> | Tax now | \$63,000 + \$83,300 = **\$146,300** | 23.8% × (\$300,000 + \$113,000) = **\$98,294** | **\$0** |
+> | Owner's basis in the land | \$500,000 | \$500,000 | \$150,000 - \$63,000 = **\$87,000** |
+>
+> The S corporation taxes the same \$413,000 of total appreciation once instead of twice. The partnership taxes none of it now; the \$413,000 is deferred in the land's \$87,000 basis until the owner sells it.
 
 ---
 
@@ -163,13 +201,14 @@ A partnership recognizes **no gain or loss** when it distributes property in liq
 | Business that expects to distribute appreciated property | Partnership | No entity-level gain on distributions |
 | Business needing more than one class of equity | Partnership or C corporation | An S corporation is limited to one class of stock |
 | Business planning an initial public offering | C corporation | The standard structure for public companies |
+| Founders expecting to sell their stock at a large gain after 3 to 5 years | C corporation | Only C corporation stock can qualify for the §1202 exclusion |
 
 ### Converting Between Entities
 
 | Conversion | Tax result |
 |---|---|
-| **C corporation to S corporation** | No immediate tax, but the built-in gains tax applies to appreciation that existed at conversion and is recognized within 5 years |
-| **S corporation to C corporation** | No immediate tax; shareholders can withdraw remaining AAA tax-free during the post-termination transition period; the corporation generally cannot re-elect S status for 5 years |
+| **C corporation to S corporation** | No immediate tax (except that a corporation using LIFO must include its LIFO reserve in income for its last C year, §1363(d)), but the built-in gains tax applies to appreciation that existed at conversion and is recognized within 5 years |
+| **S corporation to C corporation** | No immediate tax; shareholders can take cash distributions of remaining AAA tax-free during the post-termination transition period; the corporation generally cannot re-elect S status for 5 years |
 | **Partnership to corporation** | Tax-free under §351 if the 80% control test is met; gain if liabilities exceed basis |
 | **C corporation to partnership or LLC** | Treated as a **liquidation** of the corporation followed by a contribution to the partnership, so it triggers both corporate and shareholder tax on all appreciation |
 
@@ -187,6 +226,7 @@ Moving a C corporation's business into a partnership or LLC is the most expensiv
 |---|---|
 | Entity characteristics | C corporations: two levels of tax, unlimited owners and classes; S corporations: 100 eligible shareholders, one class of stock; partnerships: the most flexibility |
 | Annual comparison | 21% corporate tax plus 23.8% on dividends (about 39.8% combined) versus 37% on 80% of income with the permanent QBI deduction (29.6%) |
+| Other OBBBA effects | PTET elections keep the SALT cap from penalizing pass-throughs; the expanded §1202 exclusion favors a C corporation for founders planning a sale; permanent 100% bonus depreciation creates early deductions that pass through to owners or become NOLs in a C corporation |
 | C or S formation (§351) | Tax-free with 80% control; gain to the extent of boot or liabilities over basis; no loss |
 | Partnership formation (§721) | Tax-free with no control test; gain only if net liability relief exceeds basis |
 | C liquidation | Corporate gain or loss plus shareholder capital gain or loss: two levels of tax; §332 for subsidiaries |

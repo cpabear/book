@@ -27,6 +27,8 @@ graph TD
 
 Interest income on all three categories is recognized using the effective interest method, so any premium or discount is amortized over the life of the security.
 
+Any of these securities may instead be measured at fair value with all changes in net income under the **fair value option** (ASC 825). The election is made instrument by instrument, generally when the investment is first recognized, and it cannot be reversed. It is also available for investments that would otherwise use the equity method. The [Fair Value Measurement](../special-topics-and-transactions/fair-value-measurement.md) chapter covers the election.
+
 ### Trading Securities
 
 Trading securities are bought to profit from short-term price changes, so the balance sheet shows them at **fair value** and every change in fair value goes to **net income**. Bear Co. buys bonds for its trading portfolio:
@@ -61,9 +63,11 @@ Dr. Unrealized loss on AFS (OCI)[oci]  3,000
     Cr. Investment in AFS securities[a]     3,000
 ```
 
-The investment is now reported at its \$92,000 fair value: \$100,000 of amortized cost, less the \$5,000 allowance and the \$3,000 valuation adjustment. If the credit outlook later improves, the allowance is reduced and the recovery goes to net income.
+The investment is now reported at its \$92,000 fair value: \$100,000 of amortized cost, less the \$5,000 allowance and the \$3,000 noncredit decline recorded through OCI. If the credit outlook later improves, the allowance is reduced and the recovery goes to net income.
 
 One case skips the allowance. If Polar **intends to sell** the security, or **more likely than not will be required to sell** it before its amortized cost is recovered, the entire \$8,000 excess of amortized cost over fair value is recognized in net income, and the amortized cost basis is written down to \$92,000.
+
+When an AFS security is sold, the realized gain or loss (proceeds minus amortized cost) goes to net income. The unrealized gain or loss already recorded in OCI for that security is removed with a **reclassification adjustment**, so it is not counted twice in comprehensive income. The [Statement of Comprehensive Income](../financial-statement-presentation/comprehensive-income.md) chapter works through the entries.
 
 ### Held-to-Maturity Securities
 
@@ -174,6 +178,7 @@ An investor usually pays more than its share of the investee's **book value**, b
 | Item | Treatment |
 |------|-----------|
 | Depreciable assets (fair value above book value) | Amortize the excess over the remaining useful life, reducing equity method income |
+| Inventory (fair value above book value) | Expense the excess as the investee sells the inventory, usually in the first year |
 | Land (fair value above book value) | **Not amortized** |
 | Goodwill | **Not amortized** and not tested separately for impairment; the investment as a whole is evaluated for an other-than-temporary decline in value |
 

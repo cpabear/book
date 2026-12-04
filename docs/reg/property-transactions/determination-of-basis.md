@@ -23,7 +23,7 @@ Over time, basis changes. Capital improvements increase it, and depreciation, am
 
 $$\text{Adjusted Basis} = \text{Cost} + \text{Capital Improvements} - \text{Depreciation and Other Recoveries}$$
 
-> **Example:** Bear Co. buys a delivery truck for \$40,000 and pays \$2,000 of sales tax and delivery charges. Its cost basis is \$42,000. After 3 years, Bear Co. has claimed \$18,000 of MACRS depreciation, so its adjusted basis is \$42,000 - \$18,000 = **\$24,000**.
+> **Example:** Bear Co. buys a delivery truck for \$48,000 and pays \$2,000 of sales tax and delivery charges. Its cost basis is \$50,000. Bear Co. elects out of bonus depreciation and depreciates the truck as 5-year MACRS property. After two years it has claimed \$26,000 of depreciation (20% + 32% of \$50,000), so its adjusted basis is \$50,000 - \$26,000 = **\$24,000**.
 
 ### Holding Period
 
@@ -64,7 +64,11 @@ Property received as a gift generally keeps the donor's basis, but a special rul
 
 ### When FMV Is at Least the Donor's Basis
 
-If the property's **fair market value (FMV)** at the date of the gift equals or exceeds the donor's adjusted basis, the donee simply takes the **donor's adjusted basis** (a **carryover basis**). The donor's holding period **tacks on** to the donee's. If the donor paid gift tax, the donee's basis is increased by the part of the gift tax attributable to the property's appreciation while the donor held it.
+If the property's **fair market value (FMV)** at the date of the gift equals or exceeds the donor's adjusted basis, the donee simply takes the **donor's adjusted basis** (a **carryover basis**). The donor's holding period **tacks on** to the donee's. If the donor paid gift tax, the donee's basis is increased by the part of the gift tax attributable to the property's appreciation while the donor held it:
+
+$$\text{Basis Increase} = \text{Gift Tax Paid} \times \frac{\text{FMV} - \text{Donor's Basis}}{\text{Taxable Gift}}$$
+
+The taxable gift is the FMV minus the annual exclusion. For example, a donor gives land with a basis of \$40,000 and an FMV of \$100,000. Assume the taxable gift is \$80,000 and the donor pays \$16,000 of gift tax. The increase is \$16,000 × \$60,000 ÷ \$80,000 = \$12,000, so the donee's basis is \$40,000 + \$12,000 = **\$52,000**.
 
 ### When FMV Is Below the Donor's Basis: The Dual Basis Rule
 
@@ -150,7 +154,7 @@ If the sale price falls between the two figures, there is no gain or loss.
 
 > **Example:** Marcus bought a home for \$300,000 (all figures here are for the building only). He converts it to a rental when its FMV is \$250,000.
 >
-> - **Depreciation basis:** the lesser of \$300,000 or \$250,000, which is **\$250,000**.
+> - **Depreciation basis:** the lesser of \$300,000 or \$250,000, which is **\$250,000**. A rental home is 27.5-year residential rental property, so a full year's depreciation is \$250,000 ÷ 27.5 = \$9,091. If he converts it on July 1, the mid-month convention allows 5.5 months in the first year: \$9,091 × 5.5/12 = **\$4,167**.
 > - If he later sells for \$350,000 after claiming \$30,000 of depreciation, his gain basis is \$300,000 - \$30,000 = \$270,000, and his gain is \$350,000 - \$270,000 = **\$80,000**.
 > - If he instead sells for \$200,000, his loss basis is \$250,000 - \$30,000 = \$220,000, and his loss is \$200,000 - \$220,000 = **(\$20,000)**.
 > - A sale for any price between \$220,000 and \$270,000 produces no gain or loss.

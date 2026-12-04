@@ -61,9 +61,12 @@ Only the **General Fund** reports a **positive** unassigned fund balance. Anothe
 
 ## Spending Order
 
-When an expenditure qualifies for more than one classification, which resources are used first? GASB 54 sets a default: **restricted** amounts are spent first, then, among unrestricted amounts, **committed**, then **assigned**, then **unassigned**. The most constrained money goes first.
+When an expenditure qualifies for more than one classification, which resources are used first? The answer comes in two steps.
 
-A government may adopt a different policy, for example spending unassigned before assigned. If an exam question states a policy, follow it; if it does not, use the default. Either way, the policy is disclosed in the notes.
+- **Restricted or unrestricted first?** GASB 54 leaves this to the government's own policy. Most governments spend restricted amounts first, so that money with outside strings attached is used for its purpose before general resources.
+- **Within unrestricted amounts**, GASB 54 sets a default that applies when the government has no policy: **committed** amounts are spent first, then **assigned**, then **unassigned**. The more constrained money goes first.
+
+A government may adopt a different policy, for example spending unassigned before assigned. If an exam question states a policy, follow it; if it does not, assume restricted first and then the GASB 54 default. Either way, the policy is disclosed in the notes.
 
 ---
 

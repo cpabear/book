@@ -23,7 +23,7 @@ Most transactions affect one or two columns, and knowing which ones is most of t
 | Purchase of treasury stock | Treasury stock (a deduction) | Decrease |
 | Reissuance of treasury stock | Treasury stock; APIC (or retained earnings for a shortfall) | Increase |
 | Cash or property dividends declared | Retained earnings | Decrease |
-| Stock dividend declared | Retained earnings down; common stock and APIC up (APIC only for a small stock dividend) | None |
+| Stock dividend declared | Retained earnings down; common stock up (and APIC too for a small stock dividend, which is recorded at fair value) | None |
 | Stock split | No dollar change; only par value per share and the number of shares | None |
 | Prior period adjustment (error correction) | Beginning retained earnings, restated | Increase or decrease |
 

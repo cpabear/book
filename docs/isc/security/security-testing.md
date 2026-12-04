@@ -2,7 +2,7 @@
 
 A security policy on paper proves little. The question for a CPA is whether the controls it describes are suitably designed and actually work. **Security testing**, in the blueprint's sense, is the work a CPA does to answer that question: understanding how an entity builds security awareness, walking through its security procedures, documenting what testing finds, and detecting deficiencies against the Trust Services Criteria in a SOC 2® engagement.
 
-This chapter takes those tasks in turn: evaluating a security awareness training program, writing up findings for a security assessment report, performing walkthroughs of IT security procedures, and evaluating security controls in a SOC 2® engagement. The tasks are tested at the Application and Analysis levels, so expect scenarios that ask what procedure to perform or how to classify a finding.
+This chapter takes those tasks in turn: evaluating a security awareness training program, writing up findings for a security assessment report, and performing walkthroughs of IT security procedures. It then shows how a CPA uses the entity's own vulnerability scans and penetration tests as evidence, and ends with evaluating security controls in a SOC 2® engagement. The tasks are tested at the Application and Analysis levels, so expect scenarios that ask what procedure to perform or how to classify a finding.
 
 ---
 
@@ -107,6 +107,22 @@ A walkthrough shows how a procedure works and whether a control has been impleme
 
 ---
 
+## Using Vulnerability Scans and Penetration Tests
+
+The entity's own technical testing is evidence too. As the [Mitigation](./mitigation.md) chapter explains, a **vulnerability scan** is an automated, frequent check for known weaknesses, and a **penetration test** is a periodic attempt by skilled testers to exploit weaknesses the way a real attacker would. Penetration tests are described by how much the testers know at the start:
+
+| Type | What the Testers Know | What It Simulates |
+|---|---|---|
+| **Black-box** | Nothing beyond what is public | An outside attacker starting from scratch |
+| **Gray-box** | Some information, such as a user account or a network diagram | An attacker with a foothold, or an insider with limited access |
+| **White-box** | Full information, including system designs and source code | A thorough review of the design and code |
+
+The Trust Services Criteria point to both kinds of testing. A point of focus for CC7.1 has the entity run vulnerability scans periodically and after significant changes and fix what they find on a timely basis, and a point of focus for CC4.1 names penetration testing as one kind of separate evaluation. A CPA usually does not run these tests. Instead, the CPA inspects the scan and test reports and asks four questions. Did the tests cover the systems within the scope of the engagement? Were they performed as often as policy requires? Were the testers qualified and, for penetration tests, independent of the people who run the systems? Were the findings tracked and fixed, or formally accepted as a risk, within the deadlines the policy sets?
+
+**Example:** **Polar Inc.**'s policy requires monthly vulnerability scans and remediation of critical findings within 15 days. The service auditor inspects the scan reports and finds that two monthly scans were skipped during a tool migration and that one critical finding stayed open for 60 days with no documented risk acceptance. Both are operating deviations: the policy is suitably designed, but it did not operate as described.
+
+---
+
 ## Evaluating Security Controls in a SOC 2® Engagement
 
 In a SOC 2® engagement, the service auditor evaluates whether the service organization's controls achieve its **service commitments and system requirements** related to security, using the **Trust Services Criteria**. The criteria for security are the **common criteria**, numbered CC1 through CC9, which apply in every SOC 2® engagement whatever other categories are included.
@@ -127,30 +143,7 @@ CC1 through CC5 restate COSO's 17 internal control principles. CC6 through CC9 a
 
 ### Design Deficiencies and Operating Deviations
 
-The auditor evaluates two things. **Suitability of design** asks whether the control, if it operated as described, would meet the criterion. **Operating effectiveness** (in a Type 2 engagement) asks whether it did operate as described throughout the period.
-
-| Problem | Definition | Example |
-|---|---|---|
-| **Design deficiency** | A needed control is missing, or the control would not meet the criterion even if performed perfectly | The password policy allows 4-character passwords; enforcing it perfectly would still leave accounts easy to crack |
-| **Operating deviation** | A suitably designed control was not performed, or not performed as designed, during the period | Quarterly access reviews are required, but one quarter was skipped during staff turnover |
-
-:::tip[Exam Tip]
-
-Ask: "If this control worked perfectly every time, would it address the risk?" If **no**, it is a **design deficiency**. If **yes**, but it did not always work during the period, it is an **operating deviation**.
-
-:::
-
-Here are typical findings mapped to the criteria they relate to:
-
-| Criterion | Finding | Classification |
-|---|---|---|
-| **CC6.2** (removing access) | No process exists to remove access when employees leave | Design deficiency |
-| **CC6.2** (removing access) | A removal process exists, but 4 of 20 departed employees kept access for more than 48 hours | Operating deviation |
-| **CC7.2** (monitoring for anomalies) | The security monitoring tool was offline for three weeks during a migration, with nothing in its place | Operating deviation |
-| **CC8.1** (change management) | No test environment exists, so changes go to production untested | Design deficiency |
-| **CC2.2** (internal communication) | Policy requires new hires to receive the security policies at onboarding, but a sample shows several did not | Operating deviation |
-
-**Example:** **Illini Security** provides managed security services and undergoes a SOC 2® Type 2 examination. Its service commitment says every security alert is investigated within 4 hours. Testing finds that 8 of 30 sampled alerts were investigated late. The control (a 4-hour investigation procedure with assigned analysts) is suitably designed, but it did not operate as designed for those alerts, so this is an **operating deviation**.
+Each finding against these criteria is either a **design deficiency**, where a needed control is missing or would not meet the criterion even if performed perfectly (a password policy that allows 4-character passwords, or no test environment, so changes reach production untested under CC8.1), or an **operating deviation**, where a suitably designed control was not performed as designed during the period (a quarterly access review skipped during staff turnover, or a monitoring tool left offline for three weeks under CC7.2). [Evaluating SOC 2® Controls](../soc-engagements/evaluating-soc-2-controls.md) explains how to tell them apart, how a deviation is investigated, and how the result reaches the report, and its [security case](../soc-engagements/evaluating-soc-2-controls.md#case-3-security) follows late removals of access under CC6.2 from the sample to a qualified opinion.
 
 ---
 
@@ -161,7 +154,8 @@ Here are typical findings mapped to the criteria they relate to:
 | Security awareness training | Evaluate content, frequency, role-specific coverage, tracking, simulations, and metrics |
 | Security assessment reports | Write each finding as condition, criteria, cause, effect, and recommendation, with a risk rating |
 | Walkthroughs | Compare observed practice with documented policy; a walkthrough alone does not prove operating effectiveness |
-| SOC 2® security | Common criteria CC1-CC9; distinguish design deficiencies from operating deviations |
+| Scans and penetration tests | Inspect the entity's reports for scope, frequency, tester qualifications and independence, and timely remediation of findings |
+| SOC 2® security | Common criteria CC1-CC9; classify each finding as a design deficiency or an operating deviation (see [Evaluating SOC 2® Controls](../soc-engagements/evaluating-soc-2-controls.md)) |
 
 ---
 

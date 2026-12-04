@@ -50,7 +50,7 @@ These are resources subject to **donor-imposed** stipulations of two kinds:
 - **Purpose or time restrictions**: the donor specifies how or when the funds may be used (for example, "use for scholarships next year").
 - **Perpetual restrictions**: the donor requires that the principal be maintained permanently, as in an endowment. Only the investment return may be spent, subject to any further restrictions.
 
-Notes to the statement of financial position describe the amounts and purposes of donor restrictions and board designations. NFPs also disclose information about **liquidity**: qualitative information on how they manage liquid resources to meet cash needs for general expenditures within one year, and quantitative information on the financial assets available for those expenditures within one year of the balance sheet date.
+Notes to the statement of financial position describe the amounts and purposes of donor restrictions and board designations. NFPs also disclose information about **liquidity**: qualitative information on how they manage liquid resources to meet cash needs for general expenditures within one year, and quantitative information on the financial assets available for those expenditures within one year of the balance sheet date. [Worked Example: NFP Statement of Financial Position](./nfp-statement-of-financial-position.md) builds a complete statement and its liquidity note from a trial balance and supporting documents.
 
 ---
 
@@ -101,7 +101,7 @@ NFPs follow the same **ASC 230** rules as businesses and classify cash flows as 
 |---|---|
 | **Operating** | Cash from service recipients, contributions without donor restrictions, contributions restricted for current operations, interest and dividends received |
 | **Investing** | Purchases and sales of investments, purchases of equipment |
-| **Financing** | Proceeds from borrowing, contributions **restricted by donors for long-term purposes** (acquiring long-lived assets or adding to endowments) |
+| **Financing** | Proceeds from borrowing, contributions (and investment income) **restricted by donors for long-term purposes** (acquiring long-lived assets or adding to endowments) |
 
 :::tip[Exam rule]
 
@@ -109,7 +109,7 @@ Contributions that donors restrict for the **acquisition of long-lived assets** 
 
 :::
 
-Polar University receives a \$500,000 unrestricted donation, and the board votes to set it aside for a new library wing. The \$500,000 is an operating cash inflow, because the restriction is internal, not donor-imposed. Likewise, under ASU 2023-08, crypto assets received as a contribution and converted into cash nearly immediately produce an operating cash inflow.
+Polar University receives a \$500,000 unrestricted donation, and the board votes to set it aside for a new library wing. The \$500,000 is an operating cash inflow, because the restriction is internal, not donor-imposed. Likewise, under ASU 2023-08, crypto assets received as a contribution and converted into cash nearly immediately produce an operating cash inflow, unless the donor restricted them for a long-term purpose (then the cash is a financing inflow).
 
 ### Indirect Method
 
@@ -149,7 +149,7 @@ graph TD
 
 In an exchange transaction, each party receives and gives up approximately **equal value**. Tuition, patient fees, and membership dues that provide substantial benefits to members are examples. Exchange transactions follow ASC 606, the same revenue rules businesses use: revenue is recognized when (or as) the NFP satisfies a performance obligation. Exchange revenue is classified as **without donor restrictions**.
 
-Receivables from exchange transactions are measured like any business's receivables, using the current expected credit loss (CECL) model. ASU 2025-12, eligible for testing January 1, 2027, makes that explicit for NFPs. And under ASU 2025-05, an NFP, like any entity that is not a public business entity, may elect a practical expedient for current receivables that assumes conditions at the balance sheet date do not change, and may also consider collections after the balance sheet date.
+Receivables from exchange transactions are measured like any business's receivables, using the current expected credit loss (CECL) model. ASU 2025-12, eligible for testing January 1, 2027, makes that explicit for NFPs. Under ASU 2025-05, any entity may elect a practical expedient for current receivables that assumes conditions at the balance sheet date do not change. An entity that elects it and is not a public business entity, which includes every NFP, may also consider collections after the balance sheet date. Pledges (promises to give) are outside CECL's scope; Topic 958 measures them, as shown below.
 
 ### Contributions: General Rules
 
@@ -164,7 +164,7 @@ A **contribution** is an unconditional, voluntary, nonreciprocal transfer of ass
 
 A promise is **conditional** only if it contains both a **barrier** (something the NFP must achieve, or that must happen, before it is entitled to the assets) and a **right of return** of assets transferred or a **right of release** from the promise if the barrier is not overcome. A restriction on how the money may be used is **not** a condition. A gift "for scholarships" is unconditional and restricted; a gift "if you raise a matching \$500,000" is conditional.
 
-Grants to NFPs from governments follow these same contribution rules. ASU 2025-10, which creates a separate model for government grants, applies only to business entities and excludes NFPs.
+Grants to NFPs from governments are judged by these same rules. A benefit to the general public is not value received by the government, so most such grants are contributions, often conditional ones. ASU 2025-10, which creates a separate model for government grants, applies only to business entities and excludes NFPs.
 
 ### Unconditional Promises to Give (Pledges)
 
@@ -243,7 +243,7 @@ When an NFP holds a fundraising event that gives donors something of value in re
 |---|---|
 | Fair value of the benefit the donor receives | **Exchange (special event) revenue** |
 | Payment in excess of that fair value | **Contribution revenue** |
-| Cost of the benefit provided | **Expense** (reported as fundraising or as costs of direct benefits to donors) |
+| Cost of the benefit provided | **Expense**, reported as **costs of direct benefits to donors**, not as fundraising |
 
 Grizzly Wildlife Fund, an NFP, holds a gala dinner. Tickets cost \$500 each, and the fair value of the dinner is \$120. For each ticket sold, contribution revenue is \$380 (\$500 - \$120) and special event revenue is \$120:
 
@@ -253,10 +253,10 @@ Dr. Cash[a] 500
     Cr. Special event revenue[r] 120
 ```
 
-The cost of the dinner, \$80 per plate, is recorded as an expense:
+The cost of the dinner, \$80 per plate, is recorded as an expense. It is the cost of what the donor bought, not a cost of raising contributions; the costs of promoting the gala, such as printed invitations, are fundraising expenses.
 
 ```journal
-Dr. Fundraising expense[x] 80
+Dr. Costs of direct benefits to donors[x] 80
     Cr. Cash[a] 80
 ```
 
@@ -329,7 +329,7 @@ Bear Valley Hospital has gross charges of \$5,000,000, contractual adjustments o
 | Less: implicit price concessions | (\$150,000) |
 | Net patient service revenue | \$3,650,000 |
 
-The \$300,000 of charity care is excluded from revenue entirely and disclosed at cost.
+The charity care is excluded from revenue entirely. The notes disclose it at the hospital's cost of providing the care, not at the \$300,000 of standard charges.
 
 ---
 
@@ -362,3 +362,15 @@ Bruin Community Foundation reports the following activity for the year ended Dec
 | **Change in net assets** | **\$200,000** | **\$50,000** | **\$250,000** |
 
 Notice the pattern that makes NFP statements balance: all expenses sit in the without donor restrictions column, the release of restrictions moves resources into that column to cover the scholarships, and the two columns together explain the \$250,000 change in total net assets.
+
+The statement of activities shows expenses by function only, so Bruin must also analyze the same \$765,000 by nature. It presents the analysis in its notes (it could instead use a separate statement of functional expenses or the face of the statement of activities):
+
+| Natural classification | Program services | Management and general | Fundraising | Total |
+|---|--:|--:|--:|--:|
+| Salaries and benefits | \$380,000 | \$70,000 | \$35,000 | \$485,000 |
+| Scholarships | 120,000 | 0 | 0 | 120,000 |
+| Occupancy | 60,000 | 25,000 | 10,000 | 95,000 |
+| Depreciation | 40,000 | 15,000 | 10,000 | 65,000 |
+| **Total expenses** | **\$600,000** | **\$110,000** | **\$55,000** | **\$765,000** |
+
+The column totals must agree with the functional expenses on the statement of activities, which makes this table a quick check on both.

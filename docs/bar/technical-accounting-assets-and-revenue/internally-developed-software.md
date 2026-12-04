@@ -8,7 +8,7 @@ Companies build software for two very different reasons: to run their own operat
 
 ### Scope
 
-ASC 350-40 applies when software is developed or obtained **solely to meet the entity's internal needs** and there is **no substantive plan** to market it externally. Typical examples are an ERP system, an internal accounting platform, and a company intranet. If a plan to sell the software exists, the project falls under ASC 985-20 instead.
+ASC 350-40 applies when software is developed or obtained **solely to meet the entity's internal needs** and there is **no substantive plan** to market it externally. Typical examples are an ERP system, an internal accounting platform, and a company intranet. If a plan to sell the software exists, the project falls under ASC 985-20 instead. Software bought from a vendor, and the implementation costs of a cloud computing arrangement, also follow ASC 350-40; FAR covers both in [Intangible Assets](../../far/assets/intangible-assets.md#cloud-computing-arrangements).
 
 ### The Three Stages
 
@@ -76,7 +76,7 @@ Cr. Cash[a] 820,000
 
 ### Amortization
 
-Amortization begins when the software is ready for its intended use, whether or not it has actually been placed in service. Internal-use software is amortized on a **straight-line basis** over its estimated useful life.
+Amortization begins when the software is ready for its intended use, whether or not it has actually been placed in service. Internal-use software is amortized on a **straight-line basis** over its estimated useful life, unless another systematic and rational basis better reflects how the software is used.
 
 Bear Co.'s ERP system (\$680,000) is ready for use on January 1, Year 1. Its estimated useful life is 5 years with no residual value, so annual amortization is \$680,000 / 5 = \$136,000.
 
@@ -111,7 +111,7 @@ Cr. Software (Internal Use)[a] 250,000
 
 :::note[Coming change: ASU 2025-06]
 
-ASU 2025-06 (issued September 2025) removes the project stages from ASC 350-40. Under the new model, capitalization starts when management has authorized and committed to funding the project and it is probable the project will be completed and the software will perform its intended function. That threshold is not met while significant development uncertainty remains, such as unresolved novel features. The ASU is effective for annual periods beginning after December 15, 2027, and is eligible for testing starting January 1, 2028. Through December 31, 2027, the three-stage model in this chapter is the tested rule.
+ASU 2025-06 (issued September 2025) removes the project stages from ASC 350-40. Under the new model, capitalization starts when management has authorized and committed to funding the project and it is probable the project will be completed and the software will perform its intended function. That threshold is not met while significant development uncertainty remains: novel or unproven features that coding and testing have not yet resolved, or performance requirements that have not been identified or are still being substantially revised. The ASU also moves the website development guidance of ASC 350-50 into ASC 350-40. It is effective for annual periods beginning after December 15, 2027, and is eligible for testing starting January 1, 2028. Through December 31, 2027, the three-stage model in this chapter is the tested rule.
 
 :::
 
@@ -121,7 +121,7 @@ ASU 2025-06 (issued September 2025) removes the project stages from ASC 350-40. 
 
 ### Scope and Technological Feasibility
 
-ASC 985-20 applies to software a company develops (or buys and modifies) with the intent to **sell, lease, or otherwise market** it. The central milestone is **technological feasibility**: the point at which the company has shown that the product can be built to meet its design specifications. Every cost incurred before that point is research and development under ASC 730 and is expensed.
+ASC 985-20 applies to software a company develops (or buys and modifies) with the intent to **sell, lease, or otherwise market** it. The central milestone is **technological feasibility**: the point at which the company has shown that the product can be built to meet its design specifications. All costs incurred to establish technological feasibility are research and development under ASC 730 and are expensed.
 
 Technological feasibility is established when the company has completed either:
 
@@ -157,7 +157,7 @@ Bear Co. develops a tax preparation product and incurs these costs:
 
 | Cost | Amount | Timing |
 | --- | --: | --- |
-| Market research and concept design | \$100,000 | Before technological feasibility |
+| Product planning and concept design | \$100,000 | Before technological feasibility |
 | Coding and testing of an early prototype | \$300,000 | Before technological feasibility |
 | *Working model completed (technological feasibility)* | | *Milestone* |
 | Coding and testing after the working model | \$200,000 | Before general release |

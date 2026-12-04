@@ -4,7 +4,7 @@
 
 A business that buys an asset lasting more than a year generally cannot deduct the cost right away. It recovers the cost over time through **depreciation** (for tangible property) or **amortization** (for intangibles). For most tangible property, the rules come from the **Modified Accelerated Cost Recovery System (MACRS)**. Two provisions let a business deduct much more in the first year: **bonus depreciation** and the **Section 179** election. Both were expanded by the One Big Beautiful Bill Act (OBBBA) in 2025, so they matter more on the exam than ever.
 
-This chapter covers MACRS recovery periods, methods, and conventions; then bonus depreciation and Section 179 and how they fit together; then listed property, amortization of intangibles, and research expenditures. It ends with how to review a depreciation schedule, which the blueprint tests directly.
+This chapter covers MACRS recovery periods, methods, and conventions; then bonus depreciation and Section 179 and how they fit together; then listed property, amortization of intangibles, and research expenditures. The blueprint also tests reviewing a depreciation schedule against its source data, which has its own chapter, [Review Exercise: Depreciation Schedule](./reviewing-a-depreciation-schedule.md).
 
 ---
 
@@ -37,11 +37,11 @@ Land is never depreciable.
 | 15- and 20-year property | **150% declining balance**, switching to straight-line |
 | 27.5- and 39-year real property | **Straight-line** |
 
-On the exam, you will usually be given a MACRS percentage table. The first-year rate for 5-year property under the half-year convention, for example, is 20%.
+On the exam, you will usually be given a MACRS percentage table. The first-year rate for 5-year property under the half-year convention, for example, is 20%: the 200% declining balance rate of 2 ÷ 5 = 40%, for half a year.
 
 ### The Alternative Depreciation System
 
-**ADS** uses the **straight-line method** over longer recovery periods. It is **required** for listed property used 50% or less for business, property used mainly outside the United States, and property financed with tax-exempt bonds, and a taxpayer may elect it for any class of property. ADS is also used to compute earnings and profits.
+**ADS** uses the **straight-line method** over longer recovery periods. It is **required** for listed property used 50% or less for business, property used mainly outside the United States, property financed with tax-exempt bonds, and the buildings and QIP of a real property business that elects out of the business interest limit. A taxpayer may also elect it for any class of property. ADS is also used to compute earnings and profits.
 
 | Property | ADS Recovery Period |
 |---|---|
@@ -66,12 +66,14 @@ The default for personal property. Every asset placed in service or disposed of 
 The mid-quarter convention replaces the half-year convention for **all** personal property placed in service during the year if **more than 40%** of the year's depreciable basis in that property was placed in service in the **last quarter**. Each asset is then treated as placed in service at the midpoint of its quarter, so an asset placed in service in the first quarter gets 10.5 months of depreciation, and one placed in service in the fourth quarter gets only 1.5 months. Property expensed under Section 179 is left out of the 40% test.
 
 > **Example:** Kodiak Inc. places \$30,000 of equipment in service in March and \$50,000 in November. Because \$50,000 ÷ \$80,000 = 62.5% of the year's basis was placed in service in the fourth quarter, more than 40%, the mid-quarter convention applies to **both** purchases.
+>
+> If Kodiak elects out of bonus depreciation and the equipment is 7-year property (a 200% declining balance rate of 2 ÷ 7), the March purchase gets 10.5 months and the November purchase 1.5 months: \$30,000 × 2/7 × 10.5/12 = \$7,500, plus \$50,000 × 2/7 × 1.5/12 = \$1,786, for a total of **\$9,286**. The half-year convention would have allowed \$80,000 × 2/7 × 6/12 = \$11,429.
 
 ### Mid-Month Convention
 
 Real property (27.5-year and 39-year) uses the **mid-month** convention: the property is treated as placed in service, or disposed of, in the middle of the month.
 
-> **Example:** Panda Industries places a commercial building in service on March 8. Under the mid-month convention, depreciation begins in mid-March, so the first year includes 9.5 months (half of March plus April through December).
+> **Example:** Panda Industries places a commercial building in service on March 8. Under the mid-month convention, depreciation begins in mid-March, so the first year includes 9.5 months (half of March plus April through December). If the building cost \$390,000 (not counting the land), a full year's depreciation is \$390,000 ÷ 39 = \$10,000, and the first year's is \$10,000 × 9.5/12 = **\$7,917**.
 
 ---
 
@@ -79,9 +81,9 @@ Real property (27.5-year and 39-year) uses the **mid-month** convention: the pro
 
 ### The Rule
 
-**Bonus depreciation** (§168(k)), also called the special depreciation allowance, lets a business deduct a percentage of an eligible asset's cost in the year it is placed in service, before regular MACRS depreciation. OBBBA restored a **permanent 100%** rate for property **acquired after January 19, 2025**. Property counts as acquired before that date if a written binding contract for it existed before January 20, 2025.
+**Bonus depreciation** (§168(k)), also called the special depreciation allowance, lets a business deduct a percentage of an eligible asset's cost in the year it is placed in service, before regular MACRS depreciation. OBBBA restored a **permanent 100%** rate for property **acquired after January 19, 2025**. Property counts as acquired before that date if a written binding contract for it was entered into before January 20, 2025.
 
-Property acquired **before** January 20, 2025 stays on the old phase-down schedule: 40% if placed in service in 2025, 20% in 2026, and nothing after that. For the first tax year ending after January 19, 2025, a taxpayer may also elect a reduced 40% rate on new property.
+Property acquired **before** January 20, 2025 stays on the old phase-down schedule: 40% if placed in service in 2025, 20% in 2026, and nothing after that. For the first tax year ending after January 19, 2025, a taxpayer may also elect a reduced 40% rate on property acquired after January 19, 2025.
 
 Bonus depreciation applies automatically. A taxpayer that does not want it must **elect out** for an entire class of property for the year (for example, all 5-year property).
 
@@ -92,7 +94,7 @@ Bonus depreciation applies automatically. A taxpayer that does not want it must 
 - Off-the-shelf computer software
 - **Used** property, if the taxpayer did not use it before and did not buy it from a related party
 
-Buildings themselves (27.5-year and 39-year property) are not eligible. OBBBA added a separate, elective 100% allowance for **qualified production property**: the part of a new nonresidential building used directly in manufacturing, production, or refining, if construction begins after January 19, 2025 and before 2029. Offices and other non-production space in the building do not qualify, and the deduction is recaptured if the use changes within 10 years.
+Buildings themselves (27.5-year and 39-year property) are not eligible. OBBBA added a separate, elective 100% allowance for **qualified production property**: the part of a new nonresidential building used as an integral part of manufacturing, production, or refining, if construction begins after January 19, 2025 and before 2029 and the building is placed in service before 2031. Offices and other non-production space in the building do not qualify, and the deduction is recaptured if the use changes within 10 years. Qualified production property is also treated as §1245 property, so on a sale the deduction is recaptured as ordinary income, not just the excess over straight-line.
 
 Bonus depreciation has **no dollar limit** and **no taxable income limit**, so it can create or increase a net operating loss.
 
@@ -115,7 +117,7 @@ Because Section 179 covers these building improvements, which bonus depreciation
 
 ### The Limits
 
-1. **Dollar limit with phase-out.** The deduction is capped at a maximum amount, and the cap is reduced **dollar for dollar** by the cost of Section 179 property placed in service during the year above an investment threshold. OBBBA set the cap at **\$2,500,000** and the threshold at **\$4,000,000** for 2025; both are indexed after 2025 (\$2,560,000 and \$4,090,000 for 2026).
+1. **Dollar limit with phase-out.** The deduction is capped at a maximum amount, and the cap is reduced **dollar for dollar** by the cost of Section 179 property placed in service during the year above an investment threshold. OBBBA set the cap at **\$2,500,000** and the threshold at **\$4,000,000** for 2025; both are indexed after 2025 (\$2,560,000 and \$4,090,000 for 2026; \$2,640,000 and \$4,230,000 for 2027).
 2. **Business income limit.** The deduction cannot exceed the taxpayer's taxable income from all active trades or businesses. Any amount disallowed by this limit carries forward indefinitely.
 
 > **Example:** In 2025, Grizzly Partners places \$4,050,000 of equipment in service. The cost exceeds the \$4,000,000 threshold by \$50,000, so the maximum Section 179 deduction is \$2,500,000 - \$50,000 = **\$2,450,000**. If the partnership's business income is only \$1,000,000, the deduction is limited to \$1,000,000, and \$1,450,000 carries forward.
@@ -130,7 +132,7 @@ When a taxpayer uses more than one provision on the same asset, they apply in th
 2. **Bonus depreciation** on the remaining basis
 3. **Regular MACRS** on whatever basis is left
 
-> **Example:** In 2026, Salmon Entertainment places in service \$200,000 of 5-year studio equipment it bought that year, and it elects to expense \$50,000 under Section 179.
+> **Example:** In June 2026, Salmon Entertainment places in service \$200,000 of 5-year studio equipment it bought that year (its only purchase of the year, so the half-year convention applies), and it elects to expense \$50,000 under Section 179.
 >
 > - **With 100% bonus depreciation**, bonus covers the remaining \$150,000. The first-year deduction is \$50,000 + \$150,000 = **\$200,000**, the entire cost.
 > - **If Salmon elects out of bonus depreciation** for 5-year property, the remaining \$150,000 is depreciated under MACRS at the first-year rate of 20%, or \$30,000. The first-year deduction is \$50,000 + \$30,000 = **\$80,000**.
@@ -144,7 +146,7 @@ When a taxpayer uses more than one provision on the same asset, they apply in th
 1. If business use is **50% or less**, the taxpayer must use **ADS straight-line** depreciation and may not claim Section 179 or bonus depreciation. If business use later drops to 50% or less, excess depreciation claimed in earlier years is recaptured as income.
 2. **Passenger automobiles** are subject to annual dollar caps on depreciation (often called the luxury auto limits), including a higher first-year cap when bonus depreciation is claimed. The caps are indexed each year, so an exam question will give them.
 
-A sport utility vehicle with a gross vehicle weight rating of more than **6,000 pounds** is not a passenger automobile, so the annual caps do not apply. Its Section 179 deduction, however, is limited to a separate indexed amount (\$32,000 for 2026).
+A sport utility vehicle with a gross vehicle weight rating of more than **6,000 pounds** is not a passenger automobile, so the annual caps do not apply. Its Section 179 deduction, however, is limited to a separate indexed amount (\$32,000 for 2026, \$33,100 for 2027).
 
 > **Example:** Honey Security buys a \$55,000 sedan used 100% for business. Assume the first-year cap for a passenger automobile with bonus depreciation is \$20,000. Honey Security's first-year depreciation is limited to **\$20,000**, even though the full cost would otherwise qualify for bonus depreciation. The unrecovered cost is deducted in later years, subject to the caps for those years.
 
@@ -177,20 +179,7 @@ Starting with tax years beginning after 2024, **domestic** research and experime
 
 ## Reviewing a Depreciation Schedule
 
-The blueprint asks candidates to review a depreciation and amortization schedule against its source data and to resolve discrepancies flagged by diagnostic software. A careful review checks:
-
-- **Additions:** each new asset's cost, placed-in-service date, and class match the invoices, and land is not being depreciated.
-- **Conventions:** the mid-quarter test was performed, and real property uses the mid-month convention.
-- **Elections:** bonus depreciation was applied (or elected out of) consistently by class, the acquisition date supports the bonus rate used, and Section 179 stays within both the dollar limit and the business income limit.
-- **Listed property:** business-use percentages are documented, and vehicles stay within the annual caps.
-- **Disposals:** sold or retired assets are removed, with depreciation in the year of disposal computed under the right convention.
-- **Intangibles:** each Section 197 intangible is amortized over 180 months from the month acquired.
-
-:::tip[Exam Tip]
-
-Diagnostic flags in a simulation often point to one of a few errors: depreciating land, using the half-year convention when the mid-quarter test was met, claiming bonus depreciation on a building, or taking Section 179 above the business income limit. Check those first.
-
-:::
+The blueprint asks candidates to review a depreciation and amortization schedule against its source data and to resolve the discrepancies that tax software flags. A reviewer ties each addition to its invoice and placed-in-service date, checks every class, convention, and election against the rules in this chapter, and agrees the schedule to Form 4562 and the return. [Review Exercise: Depreciation Schedule](./reviewing-a-depreciation-schedule.md) walks through that review and a full exercise with planted errors, software messages, and a worked solution.
 
 ---
 

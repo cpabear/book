@@ -21,7 +21,7 @@ Capital assets are tangible and intangible assets used in operations with initia
 | **Lease assets** (lessee) | Leased office space, leased equipment | Yes, amortized |
 | **Other intangible assets** | Software, easements with finite terms, water rights | Yes if finite-lived |
 
-Governments are encouraged, but not required, to capitalize **works of art and historical treasures**. They may skip capitalization for a collection that is held for public exhibition or research rather than financial gain, is protected and preserved, and is subject to a policy that proceeds from any sale be used to buy other collection items.
+**Works of art and historical treasures** are capital assets too, and they are generally capitalized. The exception is a collection that is held for public exhibition or research rather than financial gain, is protected and preserved, and is subject to a policy that proceeds from any sale be used to buy other collection items. A government is encouraged, but not required, to capitalize a collection that meets all three conditions. Capitalized items that are inexhaustible, such as a famous painting, are not depreciated.
 
 ---
 
@@ -150,6 +150,8 @@ Cr. Accumulated Amortization (Lease Asset)[ca] 84,000
 
 If the lease is paid from a governmental fund, the fund records the lease at commencement as an expenditure (capital outlay) and an other financing source, each equal to the initial lease liability, just as it would for a bond-financed purchase. **Subscription-based IT arrangements** (GASB 96), such as cloud software subscriptions, follow the same pattern with a subscription asset and subscription liability.
 
+**Public-private and public-public partnerships** (GASB 94), such as a contract that lets a private company run a city's parking garage and keep the fees, work differently. The government that hands over the right to operate the facility generally keeps reporting it as a capital asset. A government on the operator side reports an intangible right-to-use asset, which is amortized and, like lease assets, disclosed separately in the capital asset note.
+
 ---
 
 ## Calculating Net Capital Assets
@@ -163,7 +165,7 @@ $$
 **Kodiak County governmental activities capital assets, June 30, 20X5:**
 
 | Category | Cost | Accumulated depreciation or amortization | Net |
-|---|--:|---|--:|
+|---|--:|--:|--:|
 | Land | \$4,500,000 | N/A | \$4,500,000 |
 | Buildings | 28,000,000 | (\$8,400,000) | 19,600,000 |
 | Improvements other than buildings | 6,200,000 | (2,480,000) | 3,720,000 |
@@ -222,13 +224,13 @@ Dr. Impairment Loss (Public Works)[lo] 1,600,000
 Cr. Accumulated Depreciation (Infrastructure)[ca] 1,600,000
 ```
 
-Any insurance recovery is netted against the loss if received in the same year; otherwise it is reported as revenue when realized.
+Any insurance recovery is netted against the loss if it is recognized in the same year; otherwise it is reported as revenue when it is realized or realizable.
 
 ---
 
 ## Note Disclosures
 
-The capital asset note presents a rollforward (beginning balance, increases, decreases, ending balance) by major class, for governmental and business-type activities separately, with depreciation expense charged to each function. Under **GASB 104** (testable since July 1, 2025), the note must show lease assets, partnership right-to-use assets, subscription assets, and other intangible assets separately from owned assets, and it must disclose **capital assets held for sale** (those the government has decided to sell and expects to sell within one year). The details are in [Notes to Financial Statements](../governmental-financial-statements/notes-to-financial-statements.md).
+The capital asset note presents a rollforward (beginning balance, increases, decreases, ending balance) by major class, for governmental and business-type activities separately, with depreciation expense charged to each function. Under **GASB 104** (testable since July 1, 2025), the note must show lease assets (GASB 87), the intangible right-to-use assets an operator recognizes in a partnership (GASB 94), subscription assets (GASB 96), and other intangible assets separately from owned assets. It must also disclose **capital assets held for sale**: those the government has decided to pursue the sale of, when the sale is probable within one year of the statement date. For them, the note gives historical cost and accumulated depreciation by major class and the carrying amount of any debt they secure. The details are in [Notes to Financial Statements](../governmental-financial-statements/notes-to-financial-statements.md).
 
 ---
 

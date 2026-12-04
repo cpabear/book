@@ -281,7 +281,7 @@ One more deferral provision works differently from the two above. A taxpayer who
 | Rule | Gains Invested Before 2027 | Gains Invested After December 31, 2026 |
 |---|---|---|
 | **When deferred gain is taxed** | The earlier of a sale of the QOF investment or **December 31, 2026** | The earlier of a sale or **5 years** after the investment |
-| **Basis increase** | No further increases available | 10% of the deferred gain after 5 years (30% for a qualified rural opportunity fund) |
+| **Basis increase** | 10% of the deferred gain after 5 years (15% after 7), counting only time held before December 31, 2026 | 10% of the deferred gain after 5 years (30% for a qualified rural opportunity fund) |
 | **Holding for 10 years** | Appreciation on the QOF investment is tax-free | Same |
 
 For example, if Morgan invests a \$100,000 gain in a QOF in 2027 and holds the investment for five years, Morgan reports the deferred gain in 2032, reduced by the 10% basis increase, so \$90,000 is taxed. Under the AICPA's six-month rule, the new deferral rules for gains invested after December 31, 2026 should not be eligible for testing before July 1, 2027.
@@ -297,6 +297,8 @@ When you review a disposition, ask three questions in order:
 1. **Was the property involuntarily converted** (casualty, theft, condemnation, or sale under threat of condemnation)? If so, gain is deferred to the extent the proceeds were reinvested in qualifying property within the replacement period and the owner elected §1033. Otherwise, it is taxable.
 2. **If not, was business or investment real property exchanged for other like-kind real property**, directly or through a qualified intermediary within the 45-day and 180-day deadlines? If so, gain is recognized only to the extent of net boot received.
 3. **If neither applies**, the disposition is a taxable sale, unless the client reinvested a capital gain in a qualified opportunity fund.
+
+A sale of the client's **principal residence** is the other common case of untaxed gain: the §121 exclusion, covered in REG's [Gains and Losses](../../reg/property-transactions/gains-and-losses.md) chapter, shelters up to \$250,000 of gain (\$500,000 on a joint return). It interacts with this chapter's rules in two ways. A home that is destroyed or condemned is treated as sold, so §121 applies first, and for §1033 the proceeds are reduced by the excluded gain; only the rest must be reinvested to defer the remaining gain. And a home acquired in a §1031 exchange, such as a rental the client later moves into, qualifies for the exclusion only if it is sold more than 5 years after the exchange.
 
 ### Documentation to Review
 
@@ -324,7 +326,7 @@ When you review a disposition, ask three questions in order:
 | **Basis of new property** | Cost | Old basis - boot received + boot given + gain recognized | Cost - deferred gain |
 | **Holding period** | Starts new | **Tacks** | **Tacks** when gain is deferred |
 
-Personal casualty losses are deductible only for losses from federally declared disasters (and, starting in 2026, state-declared disasters), after a \$100 floor and 10% of AGI.
+Personal casualty losses are deductible only for losses from federally declared disasters (and, starting in 2026, state-declared disasters), generally after a \$100 floor and 10% of AGI. REG's [Adjustments and Deductions](../../reg/taxation-of-individuals/adjustments-and-deductions.md#casualty-and-theft-losses) chapter covers the details, including the more generous rules for qualified disaster losses.
 
 :::danger
 

@@ -101,9 +101,14 @@
   margin: 0 0 0.95em;
 }
 
-.paper ul {
+.paper ul,
+.paper ol {
   margin: 0 0 0.95em;
   padding-left: 1.6em;
+}
+
+.paper li > ol {
+  margin: 0.35em 0 0;
 }
 
 .paper li {
@@ -204,6 +209,71 @@
   color: var(--report-ink);
 }
 
+/* Letters: date line, inside address, closing, and signatures */
+.paper .letterDate {
+  margin-bottom: 1.4rem;
+}
+
+.recipient {
+  display: flex;
+  flex-direction: column;
+  margin: 0 0 1.6rem;
+  font-style: normal;
+}
+
+.letterSignature {
+  margin: 1.6rem 0 1.4rem;
+}
+
+.letterSignature p,
+.signatureGroup p {
+  margin: 0;
+}
+
+.paper .closing {
+  margin-bottom: 0.1rem;
+}
+
+.signatureGroup {
+  margin: 1.6rem 0 1.4rem;
+}
+
+.signatureRow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13em, 1fr));
+  gap: 0.75rem 2rem;
+}
+
+.signatureRow .letterSignature {
+  margin: 0;
+}
+
+/* Reply forms, such as the response part of a confirmation request */
+.replyForm {
+  margin: 2rem 0 0;
+  padding-top: 1.4rem;
+  border-top: 1px dashed var(--report-ink-soft);
+}
+
+.fillIn {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6em;
+  margin: 0.55em 0;
+}
+
+.fillIn > span:first-child {
+  flex: none;
+  min-width: 4.5em;
+}
+
+.fillInLine {
+  flex: 1;
+  max-width: 20em;
+  border-bottom: 1px solid var(--report-ink-soft);
+  transform: translateY(-0.2em);
+}
+
 /* Changed wording. Spacing stays the same when highlighting is off, so the
    text does not shift when the reader toggles it. */
 .changed {
@@ -260,9 +330,14 @@
     font-size: 0.94em;
   }
 
-  .signatureBlock {
+  .signatureBlock,
+  .letterBody {
     padding-bottom: 1.5rem;
     border-bottom: 1px solid var(--report-rule);
+  }
+
+  .letterBody > :last-child {
+    margin-bottom: 0;
   }
 
   .changedBlock {

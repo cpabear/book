@@ -110,10 +110,12 @@ The auditor understands the **applicable financial reporting framework** (U.S. G
 The auditor obtains an understanding of the entity's **system of internal control**, organized around the five COSO components (covered in detail in the [COSO Framework](../internal-control/coso-framework.md) chapter). SAS 145 distinguishes what the auditor does for each:
 
 - **Control environment, the entity's risk assessment process, and its process for monitoring controls**: the auditor understands them and evaluates whether they are appropriate for the entity's circumstances. Weaknesses here are often financial statement level risks.
-- **Information system and communication**: the auditor understands how significant transactions are initiated, recorded, processed, and reported, including the IT involved, and how the entity communicates responsibilities.
-- **Control activities**: the auditor identifies the controls that address risks at the assertion level (including controls over significant risks, controls over journal entries, and controls the auditor plans to test), then **evaluates their design** and **determines whether they have been implemented**.
+- **Information system and communication**: the auditor understands how significant transactions are initiated, recorded, processed, and reported, including the IT involved, and how the entity communicates responsibilities, then evaluates whether the system appropriately supports the preparation of the financial statements.
+- **Control activities**: the auditor identifies the controls that address risks at the assertion level: controls over significant risks, controls over journal entries, controls the auditor plans to test, and any others the auditor judges appropriate. (Before SAS 145, these were called "controls relevant to the audit.") For each one, the auditor **evaluates its design** and **determines whether it has been implemented**.
 
-The auditor also understands the **IT environment**: the IT applications that produce financial information, the supporting infrastructure (including cloud and hosted systems), and the IT processes for managing access, program changes, and operations. From that, the auditor identifies the **risks arising from the use of IT** and the **IT general controls** that address them.
+Controls that operate across the whole organization rather than within one process are often called **entity-level controls**. Examples are the tone at the top and code of conduct, audit committee oversight, the risk assessment process, controls over management override, the period-end financial reporting process, and monitoring by internal audit. Most entity-level controls work indirectly, by making the process-level controls more reliable, so a weakness in them tends to affect many assertions at once. A few, such as a detailed monthly review of results by location, can be precise enough to catch a misstatement in a specific account.
+
+The auditor also understands the **IT environment**: the IT applications that produce financial information, the supporting infrastructure (including cloud and hosted systems), and the IT processes for managing access, program changes, and operations. From that, the auditor identifies the **risks arising from the use of IT** and the **IT general controls** that address them, and evaluates the design and implementation of those IT general controls as well.
 
 :::caution
 
@@ -125,9 +127,7 @@ Understanding internal control is required in **every** audit. **Testing** contr
 
 ## Business Processes and Walkthroughs
 
-The auditor learns how each significant class of transactions is **initiated**, **authorized**, **recorded**, **processed**, **corrected**, and **reported**, and documents that flow with **flowcharts**, **process diagrams**, or **narratives**. A **walkthrough** follows a single transaction through the whole process to confirm the understanding and identify the controls along the way.
-
-**Example:** The auditor walks one Bear Co. sale from the customer's purchase order through credit approval, shipment, invoicing, recording in the sales journal, and posting to the general ledger. At each step the auditor notes who acts, what system is used, and what control is applied, such as the credit check before shipment.
+The auditor learns how each significant class of transactions is **initiated**, **authorized**, **recorded**, **processed**, **corrected**, and **reported**, and documents that flow with **flowcharts**, **process diagrams**, or **narratives**. A **walkthrough** follows a single transaction, such as one Bear Co. sale, from the customer's purchase order to the general ledger and the financial statements, using the entity's own documents and systems, to confirm the understanding and to evaluate the design and implementation of the controls along the way. [Business Processes and Walkthroughs](../internal-control/business-processes-and-walkthroughs.md) covers identifying significant processes and data flows, performing and documenting a walkthrough, and concluding whether transaction-level controls are effectively designed and placed in operation.
 
 ---
 
@@ -150,5 +150,5 @@ The auditor documents the key elements of the understanding, the sources used, t
 | **Economic concepts** | Supply and demand, elasticity, marginal revenue equals marginal cost, business cycle phases, leading, coincident, and lagging indicators |
 | **Internal factors** | Operations, ownership and governance, investments and financing, accounting policies, strategies, technology and AI |
 | **SOX governance** | Audit committee (301), certifications (302), executive loans (402), internal control reporting (404), code of ethics (406), financial expert (407) |
-| **Internal control** | Understand all components; evaluate design and implementation of identified controls; understand the IT environment and ITGCs |
-| **Walkthroughs** | Follow one transaction from initiation to reporting to confirm the understanding |
+| **Internal control** | Understand all components, including entity-level controls; evaluate design and implementation of identified controls and the related ITGCs |
+| **Business processes and walkthroughs** | Follow one transaction from initiation to reporting to confirm the understanding and evaluate the controls; see [Business Processes and Walkthroughs](../internal-control/business-processes-and-walkthroughs.md) |

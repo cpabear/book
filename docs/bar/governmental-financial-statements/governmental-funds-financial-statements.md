@@ -8,7 +8,7 @@ The BAR section tests the concepts behind these statements and asks you to prepa
 
 ## The Five Governmental Fund Types
 
-Governmental funds account for activities financed mainly by taxes, grants, and other nonexchange revenues. There are five types:
+Governmental funds account for activities financed mainly by taxes, grants, and other nonexchange revenues. FAR's [Governmental Accounting](../../far/specialized-reporting/governmental-accounting.md) chapter covers the fund types and how to choose among them; this summary is a reminder. There are five types:
 
 | Fund | Purpose | When Used |
 |---|---|---|
@@ -110,7 +110,7 @@ GASB 54 classifies fund balance by how tightly its use is constrained:
 | **Nonspendable** | Not in spendable form (inventories, prepaid items) or legally or contractually required to stay intact (permanent fund principal) |
 | **Restricted** | Constrained by external parties (creditors, grantors, contributors, other governments' laws) or by the government's constitution or enabling legislation |
 | **Committed** | Constrained by formal action of the government's highest decision-making authority, such as an ordinance; only the same kind of action can remove the constraint |
-| **Assigned** | Intended for a specific purpose by the governing body or an official it has delegated that authority to |
+| **Assigned** | Intended for a specific purpose by the governing body or an official it has delegated that authority to. In governmental funds other than the general fund, any remaining positive balance that is not restricted or committed is assigned |
 | **Unassigned** | The residual. Only the general fund reports a positive unassigned balance; another governmental fund reports negative unassigned fund balance if it has a deficit |
 
 ### Example: Bear City Governmental Funds Balance Sheet

@@ -21,7 +21,7 @@ Three principles run through all four steps. First, the acquisition method is th
 
 ASC 805 applies only when the acquired set of assets and activities is a **business**. If it is not, the transaction is an **asset acquisition**, and the accounting changes in important ways.
 
-The analysis starts with an optional **screen test**. If **substantially all** of the fair value of the gross assets acquired is concentrated in a **single identifiable asset or a group of similar identifiable assets** (one building, or a portfolio of similar leases), the set is not a business. If the screen is not met, the set is a business only if it includes, at a minimum, an **input and a substantive process** that together significantly contribute to the ability to create outputs.
+The analysis starts with a required **screen test**. If **substantially all** of the fair value of the gross assets acquired is concentrated in a **single identifiable asset or a group of similar identifiable assets** (one building, or a portfolio of similar leases), the set is not a business. If the screen is not met, the set is a business only if it includes, at a minimum, an **input and a substantive process** that together significantly contribute to the ability to create outputs.
 
 ```mermaid
 graph TD
@@ -47,7 +47,7 @@ graph TD
 
 The **acquirer** is the entity that obtains control. When the deal is paid for in cash or other assets, or by taking on liabilities, the entity that pays is usually the acquirer. When the deal is done mainly by exchanging shares, the acquirer is usually the entity that issues them, but not always. The acquirer weighs factors such as which group of former owners holds the larger share of the combined entity's voting rights, which group controls the board and senior management, which entity is significantly larger, and which entity paid a premium. If the entity that issues shares turns out not to be the acquirer, the deal is a **reverse acquisition**: the legal acquiree is the acquirer for accounting purposes.
 
-**Change for 2027 (ASU 2025-03).** Until now, when the legal acquiree was a variable interest entity (VIE), its primary beneficiary was always treated as the acquirer. Under ASU 2025-03, when the deal is done mainly by exchanging equity interests and the legal acquiree is a VIE that meets the definition of a business, the entity applies the same acquirer factors described above. More of these deals will therefore be accounted for as reverse acquisitions, just as with entities consolidated under the voting interest model. ASU 2025-03 is effective for annual periods beginning after December 15, 2026, and is eligible for testing starting January 1, 2027.
+**Change for 2027 (ASU 2025-03).** Before ASU 2025-03, when the legal acquiree was a variable interest entity (VIE), its primary beneficiary was always treated as the acquirer. Under ASU 2025-03, when the deal is done mainly by exchanging equity interests and the legal acquiree is a VIE that meets the definition of a business, the entity applies the same acquirer factors described above. More of these deals will therefore be accounted for as reverse acquisitions, just as with entities consolidated under the voting interest model. ASU 2025-03 is effective for annual periods beginning after December 15, 2026, applies prospectively to acquisitions after adoption, and is eligible for testing starting January 1, 2027.
 
 The **acquisition date** is the date the acquirer obtains control, usually the closing date. It is the measurement date for every fair value in the entry.
 
@@ -55,7 +55,7 @@ The **acquisition date** is the date the acquirer obtains control, usually the c
 
 ## Recognizing Identifiable Assets and Liabilities
 
-On the acquisition date, the acquirer recognizes all identifiable assets acquired and liabilities assumed, generally at fair value, even items the acquiree never recorded. A few items, such as income taxes, employee benefits, and leases, follow their own standards instead of fair value.
+On the acquisition date, the acquirer recognizes all identifiable assets acquired and liabilities assumed, generally at fair value, even items the acquiree never recorded. A few items, such as income taxes, employee benefits, and leases, follow their own standards instead of fair value. Contract assets and contract liabilities from the acquiree's revenue contracts are one such exception: the acquirer measures them under ASC 606 as if it had originated the contracts itself (ASU 2021-08).
 
 The most common examples of previously unrecorded assets are intangibles. An intangible asset is recognized **separately from goodwill** if it meets either of two criteria:
 
@@ -105,10 +105,12 @@ Cr. Cash[a] 45,000
 **Goodwill** is the residual. It is what the acquirer paid for the business as a whole beyond the identifiable net assets, reflecting expected synergies, the assembled workforce, and other benefits that cannot be recognized separately.
 
 $$
-\text{Goodwill} = \text{Consideration transferred} + \text{Fair value of NCI} - \text{Fair value of identifiable net assets}
+\text{Goodwill} = \text{Consideration transferred} + \text{FV of NCI} + \text{FV of previously held interest} - \text{FV of identifiable net assets}
 $$
 
-Goodwill arises only in a business combination; internally generated goodwill is never recorded. Public business entities do not amortize goodwill and test it for impairment at least annually at the reporting unit level. Private companies may elect to amortize it over 10 years or less.
+When the acquirer buys 100% in one transaction, the middle two terms are zero. The NCI term is covered below, and the previously held interest term in the section on business combinations achieved in stages.
+
+Goodwill arises only in a business combination; internally generated goodwill is never recorded. Goodwill is not amortized. Instead, it is tested for impairment at least annually at the reporting unit level. Private companies and not-for-profit entities may elect an alternative that amortizes goodwill over 10 years or less.
 
 Continuing the example, Cub Entertainment's identifiable assets have a fair value of \$1,250,000 and its liabilities \$200,000, so its identifiable net assets are \$1,050,000. With no noncontrolling interest, goodwill is \$1,180,000 - \$1,050,000 = \$130,000. Bear Co.'s shares are recorded at \$20,000 of par value plus \$580,000 of APIC.
 
@@ -127,7 +129,7 @@ Cr. Contingent Consideration Liability[l] 80,000
 
 ## Bargain Purchase
 
-A **bargain purchase** occurs when the fair value of the identifiable net assets exceeds the consideration transferred plus the fair value of any NCI. It can happen in a forced or distressed sale, but it can also signal a mistake in the valuation. So before recognizing a gain, the acquirer must **reassess** whether it has identified every asset and liability and must review the procedures it used to measure them. If an excess remains after that review, it is recognized as a **gain in earnings** on the acquisition date and attributed to the acquirer.
+A **bargain purchase** occurs when the fair value of the identifiable net assets exceeds the consideration transferred plus the fair value of any NCI (and of any previously held interest). It can happen in a forced or distressed sale, but it can also signal a mistake in the valuation. So before recognizing a gain, the acquirer must **reassess** whether it has identified every asset and liability and must review the procedures it used to measure them. If an excess remains after that review, it is recognized as a **gain in earnings** on the acquisition date and attributed to the acquirer.
 
 ### Example: Bear Co. Acquires Sloth Security
 
@@ -167,6 +169,44 @@ Cr. Noncontrolling Interest[e] 175,000
 ```
 
 Of the \$45,000 of goodwill, \$40,000 belongs to Bear Co. (\$720,000 - 80% × \$850,000) and \$5,000 to the NCI (\$175,000 - 20% × \$850,000). IFRS also permits measuring NCI at its proportionate share of identifiable net assets, which records only the parent's goodwill, but U.S. GAAP does not allow that method.
+
+---
+
+## Business Combinations Achieved in Stages
+
+Sometimes the acquirer already owns part of the acquiree, often as an equity method investment, before it buys enough to gain control. This is a **business combination achieved in stages** (a step acquisition). On the date control is obtained, the acquirer **remeasures its previously held interest to fair value** and recognizes the difference from its carrying amount as a **gain or loss in earnings**, as if it had sold the old interest and bought it back. Any amounts it had recognized in OCI for that interest are reclassified the same way. The previously held interest then enters the goodwill calculation at fair value, alongside the consideration transferred and the NCI.
+
+### Example: Bear Co. Gains Control of Sun Bear Sporting
+
+Bear Co. owns 30% of Sun Bear Sporting, accounted for by the equity method at a carrying amount of \$260,000. On July 1, it pays \$560,000 in cash for another 50%, bringing its stake to 80%. On that date, the 30% interest has a fair value of \$330,000, the 20% NCI has a fair value of \$220,000, and Sun Bear's identifiable assets and liabilities have fair values of \$1,250,000 and \$300,000, for identifiable net assets of \$950,000.
+
+First, Bear Co. remeasures the old interest, and the \$70,000 increase (\$330,000 - \$260,000) is a gain:
+
+```journal
+Jul 1
+Dr. Investment in Sun Bear Sporting[a] 70,000
+Cr. Gain on Previously Held Interest[g] 70,000
+```
+
+Goodwill then uses the fair values of all three pieces: the new consideration, the NCI, and the old interest.
+
+$$
+\text{Goodwill} = \$560{,}000 + \$220{,}000 + \$330{,}000 - \$950{,}000 = \$160{,}000
+$$
+
+In consolidation, Bear Co. records Sun Bear's identifiable net assets, the goodwill, and the NCI, and the remeasured investment is eliminated:
+
+```journal
+Jul 1
+Dr. Identifiable Assets[a] 1,250,000
+Dr. Goodwill[a] 160,000
+Cr. Liabilities Assumed[l] 300,000
+Cr. Cash[a] 560,000
+Cr. Investment in Sun Bear Sporting[a] 330,000
+Cr. Noncontrolling Interest[e] 220,000
+```
+
+The trap is to plug the old interest in at its \$260,000 carrying amount. That would understate goodwill by \$70,000 and leave out the gain.
 
 ---
 
@@ -320,9 +360,10 @@ A newly formed **joint venture** is not a business combination, because no party
 | Business or asset acquisition | Screen test first; a business needs at least an input and a substantive process. Asset acquisitions have no goodwill or gain and capitalize transaction costs |
 | Acquirer | The entity that obtains control; in a share exchange, weigh voting rights, board, management, and size (now including VIE acquirees under ASU 2025-03) |
 | Consideration transferred | Cash plus fair value of shares, other assets, liabilities to former owners, and contingent consideration; transaction costs excluded |
-| Goodwill | Consideration + fair value of NCI - fair value of identifiable net assets |
+| Goodwill | Consideration + fair value of NCI + fair value of any previously held interest - fair value of identifiable net assets |
 | Bargain purchase | Reassess, then recognize the remaining excess as a gain in earnings |
 | Noncontrolling interest | Measured at fair value (U.S. GAAP); presented in equity |
+| Achieved in stages | Remeasure the previously held interest to fair value, with the gain or loss in earnings |
 | Contingent consideration | Fair value at acquisition; liability-classified remeasured through earnings, equity-classified not remeasured |
 | Measurement period | Up to one year; acquisition-date facts only; adjust goodwill in the current period, no restatement |
 | Transaction costs | Expensed, except share and debt issuance costs |

@@ -14,6 +14,8 @@ Under AU-C 706, an **emphasis-of-matter paragraph** refers to a matter that is *
 - Clearly **refers to the matter** and to the note where it is disclosed
 - States that the auditor's **opinion is not modified** with respect to the matter
 
+The auditor uses an emphasis-of-matter paragraph only for a matter that does not require a modified opinion. If the auditor is reporting key audit matters and the matter is one of them, it is described in the key audit matters section instead.
+
 ### When an Emphasis-of-Matter Paragraph Is Required
 
 Other AU-C sections require an emphasis-of-matter paragraph in specific situations:
@@ -53,8 +55,8 @@ An **other-matter paragraph** refers to a matter **other than** those presented 
 
 | Situation | What the paragraph says |
 |---|---|
-| The prior period was audited by a **predecessor** whose report is not reissued | The prior period was audited by other auditors, with the date and type of their opinion (and the reasons, if it was modified) |
-| The prior period was **reviewed or compiled** rather than audited | The level of service, the date of that report, and that it is substantially less than an audit |
+| The prior period was audited by a **predecessor** whose report is not reissued | The prior period was audited by other auditors, with the date and type of their opinion (and the reasons, if it was modified) and the nature of any emphasis-of-matter or other-matter paragraph in their report |
+| The prior period was **reviewed or compiled** rather than audited | The level of service, the date of that report, and that the service was substantially less in scope than an audit and provides no basis for an opinion |
 | The auditor's **updated opinion on a prior period differs** from the one originally issued | The date and type of the earlier opinion, the reasons for it, and that the updated opinion differs |
 | **Supplementary information** accompanies the statements and the auditor reports on it in the auditor's report | Whether the information is fairly stated in relation to the financial statements as a whole |
 | **Required supplementary information** (such as a government's MD&A) accompanies the statements | That the auditor applied limited procedures and does not express an opinion on it |

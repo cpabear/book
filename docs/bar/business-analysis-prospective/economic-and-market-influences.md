@@ -18,6 +18,19 @@ The **law of demand** says that, all else equal, buyers want less of a product a
 | **Surplus** | Quantity supplied exceeds quantity demanded (price is above equilibrium) |
 | **Shortage** | Quantity demanded exceeds quantity supplied (price is below equilibrium) |
 
+### Shifts in Supply and Demand
+
+A change in a product's own price moves buyers along the demand curve: it changes the **quantity demanded**. A change in anything else shifts the whole curve: it changes **demand**. Demand shifts with buyers' incomes, the prices of substitutes and complements, tastes, expectations, and the number of buyers. Supply shifts with input costs, technology, the number of sellers, and taxes or subsidies.
+
+| Change | Equilibrium Price | Equilibrium Quantity |
+|---|---|---|
+| Demand increases | Rises | Rises |
+| Demand decreases | Falls | Falls |
+| Supply increases | Falls | Rises |
+| Supply decreases | Rises | Falls |
+
+**Example (Bear Co.):** If the cost of paper rises, Bear Co. and its competitors are willing to supply fewer notebooks at every price. Supply decreases, so the market price of notebooks rises and the quantity sold falls. How much of the cost increase Bear Co. can pass on to customers depends on how sensitive they are to price, which is the subject of elasticity.
+
 ### Price Elasticity of Demand
 
 Knowing that demand falls when price rises is not enough to set a price. A company needs to know **how much** it falls. Price elasticity of demand (PED) measures that sensitivity:
@@ -41,6 +54,8 @@ $$
 $$
 
 The absolute value, 1.5, is greater than 1, so demand is **elastic**. Total revenue falls from \$200,000 (10,000 × \$20) to \$168,000 (7,000 × \$24). The price increase hurt revenue. Companies whose customers have few alternatives, such as utilities or makers of essential medicines, face inelastic demand and have more pricing power.
+
+Some questions use the **midpoint (arc) method**, which divides each change by the average of the starting and ending values, so the answer is the same whether the price rises or falls. For Bear Co., the quantity change is -3,000 ÷ 8,500 = -35.3% and the price change is \$4 ÷ \$22 = 18.2%, so PED is about -1.94. Demand is still elastic. Use whichever method the question specifies.
 
 ### Cross-Price and Income Elasticity
 
@@ -112,6 +127,8 @@ $$
 \text{Approximate Price Change} = -\text{Duration} \times \Delta \text{Interest Rate} \times \text{Bond Price}
 $$
 
+Strictly, this formula uses **modified duration**, which is that weighted-average time divided by one plus the bond's yield, but exam questions usually give a single duration figure to use.
+
 **Example (Kodiak Partners):** Kodiak Partners holds a bond portfolio worth \$2,000,000 with an average duration of 6 years. If interest rates rise by 0.5%:
 
 $$
@@ -143,7 +160,7 @@ A **forward contract** fixes an exchange rate today for an exchange on a future 
 
 The forward protects \$20,000 in this scenario. The trade-off is that if the euro had strengthened, Grizzly would have given up the gain. A hedge buys certainty, not profit.
 
-For translation exposure, the accounting matters as well. When a foreign subsidiary's functional currency is its local currency, its statements are translated into dollars under ASC 830 using the **current rate method**: assets and liabilities at the current (balance sheet) rate, revenues and expenses at the rates when they occurred (a weighted-average rate in practice), and equity at historical rates. The resulting **translation adjustment** goes to other comprehensive income, not net income. The chapter on [Consolidated Financial Statements](../technical-accounting-combinations-and-reporting/consolidated-financial-statements.md) covers translation and remeasurement in full.
+For translation exposure, the accounting matters as well. When a foreign subsidiary's functional currency is its local currency, its statements are translated into dollars under ASC 830 using the **current rate method**: assets and liabilities at the current (balance sheet) rate, revenues and expenses at the rates when they occurred (a weighted-average rate in practice), and equity at historical rates. The resulting **translation adjustment** goes to other comprehensive income, not net income. The chapter on [Foreign Currency Translation and Remeasurement](../technical-accounting-combinations-and-reporting/foreign-currency-translation.md) covers translation and remeasurement in full.
 
 ---
 

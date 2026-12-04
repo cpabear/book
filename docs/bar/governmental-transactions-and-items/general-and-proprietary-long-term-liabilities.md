@@ -18,6 +18,8 @@ The BAR blueprint asks you to identify both kinds, recall the recognition and me
 
 A governmental fund uses the current financial resources measurement focus, so it reports a long-term obligation only when an amount **matures**, that is, becomes due and payable. A bond installment due today, or vacation pay owed to an employee who retired last month, is a fund liability. Everything else is a general long-term liability.
 
+What decides the category is which activity will repay the debt, not how it is secured. If a city issues general obligation bonds to expand its water utility and expects to repay them from water charges, the bonds are a liability of the water enterprise fund (and of business-type activities), even though the city's full faith and credit backs them.
+
 ---
 
 ## Types of Long-Term Liabilities
@@ -42,7 +44,7 @@ Two short-term notes deserve a word. **Tax anticipation notes** (borrowing again
 
 At the government-wide level, bonds are recorded as liabilities, and interest is accrued as it is incurred. Premiums and discounts are reported with the bonds and amortized as adjustments to interest expense. GASB requires the effective interest method, but straight-line amortization is allowed when the results are not materially different, and exam problems often use it. Bond issuance costs (other than prepaid insurance) are expensed when incurred.
 
-Bear City issues \$5,000,000 of 6% general obligation bonds on January 1. Interest is paid semiannually.
+Bear City issues \$5,000,000 of 6%, 10-year general obligation bonds on January 1. Interest is paid semiannually.
 
 **At par:**
 
@@ -116,7 +118,7 @@ Cr. Other Financing Sources (Premium on Bonds)[ofs] 100,000
 
 Bear City's fiscal year ends December 31. On July 1, Year 1, it issues \$10,000,000 of 5%, 10-year general obligation serial bonds at 103, for proceeds of \$10,300,000. Interest is paid each January 1 and July 1. The \$300,000 premium is amortized straight-line over 20 periods (\$15,000 each). The first \$1,000,000 principal installment is due July 1, Year 2.
 
-Semiannual interest is \$10,000,000 × 5% × ½ = \$250,000. Net of \$15,000 of premium amortization, interest expense is \$235,000 per period.
+Semiannual interest is \$10,000,000 × 5% × ½ = \$250,000 while all the bonds are outstanding. Net of \$15,000 of premium amortization, interest expense is \$235,000 for each of the first two periods. (After the first principal payment, interest is figured on the \$9,000,000 still outstanding.)
 
 ### Government-Wide Entries
 
@@ -181,13 +183,13 @@ Dr. Expenditures (Debt Service, Interest)[xp] 250,000
 Cr. Cash[a] 1,250,000
 ```
 
-On December 31, Year 2, after three periods of amortization (December 31, Year 1; July 1, Year 2; and December 31, Year 2), the **net general long-term debt** for this issue is \$9,000,000 of bonds plus \$255,000 of unamortized premium (\$300,000 less 3 × \$15,000), or \$9,255,000. Each reconciling difference between the two sets of entries (the proceeds, the principal payment, the accrued interest, and the premium amortization) becomes an item in the reconciliation described in [Deriving Government-Wide Financial Statements](deriving-government-wide-financial-statements.md).
+On December 31, Year 2, after three periods of amortization (December 31, Year 1; July 1, Year 2; and December 31, Year 2), the **net general long-term debt** for this issue is \$9,000,000 of bonds plus \$255,000 of unamortized premium (\$300,000 less 3 × \$15,000), or \$9,255,000. (Older questions and the statistical section's debt ratios sometimes use "net" in a different sense: general bonded debt less the resources already set aside in debt service funds to repay it. Read the question for which meaning it intends.) Each reconciling difference between the two sets of entries (the proceeds, the principal payment, the accrued interest, and the premium amortization) becomes an item in the reconciliation described in [Deriving Government-Wide Financial Statements](deriving-government-wide-financial-statements.md).
 
 ---
 
 ## Calculating Total Indebtedness
 
-Total indebtedness in the government-wide statement of net position includes every long-term liability of both governmental and business-type activities, with bonds at their **carrying amount**: face value plus unamortized premium, or less unamortized discount.
+Total indebtedness in the government-wide statement of net position includes every long-term liability of both governmental and business-type activities, with bonds at their **carrying amount**: face value plus unamortized premium, or less unamortized discount. On the face of the statement, long-term liabilities are split between the amount **due within one year** and the amount **due in more than one year**; the long-term liability note gives the detail by type.
 
 **Grizzly County total indebtedness:**
 
@@ -217,7 +219,7 @@ $$
 \text{Net Pension Liability} = \text{Total Pension Liability} - \text{Plan Fiduciary Net Position}
 $$
 
-The **total pension liability (TPL)** is the actuarial present value of projected benefit payments attributed to employees' past service. The **plan fiduciary net position** is the plan's net assets, measured mostly at fair value. If the plan's assets exceed the TPL, the employer reports a net pension asset instead. An employer in a **cost-sharing** plan reports its **proportionate share** of the plan's collective NPL, based on its share of contributions.
+The **total pension liability (TPL)** is the actuarial present value of projected benefit payments attributed to employees' past service. The **plan fiduciary net position** is the plan's net assets, measured mostly at fair value. If the plan's assets exceed the TPL, the employer reports a net pension asset instead. An employer in a **cost-sharing** plan reports its **proportionate share** of the plan's collective NPL, usually based on its share of contributions. A qualifying trust meets the same three criteria described for OPEB below. The few pension plans not administered through such a trust fall under **GASB 73**: the employer reports the **total pension liability**, discounted at the municipal bond rate, with no plan assets to subtract, just as for the non-trust OPEB plans below.
 
 In the **governmental funds**, only the portion that has matured (for example, contributions due to the plan but unpaid at year-end) is a fund liability. Pension expenditures equal the amounts paid plus the change in matured, unpaid amounts.
 
@@ -270,11 +272,11 @@ Employer contributions made **after the measurement date** but before year-end a
 
 **Other postemployment benefits (OPEB)** are benefits other than pensions that retirees receive, mainly health care, along with life insurance and similar benefits provided separately from a pension plan. GASB 75 uses the same framework as GASB 68, with one key fork: whether the OPEB plan is **administered through a trust** that meets three criteria:
 
-1. Contributions to the trust are **irrevocable**.
+1. Contributions to the trust (and the earnings on them) are **irrevocable**.
 2. Trust assets are **dedicated** to providing OPEB under the plan's terms.
-3. Trust assets are **legally protected** from the creditors of the employer, the plan administrator, and the plan members.
+3. Trust assets are **legally protected** from the creditors of the employers, any nonemployer contributing entities, the plan administrator, and the plan members.
 
-Many governments do not have such a trust. They pay retiree health premiums from the General Fund as the bills come due ("pay-as-you-go"). The 2027 blueprint covers both cases.
+Many governments do not have such a trust. They pay retiree health premiums from the General Fund as the bills come due ("pay-as-you-go"). The 2027 blueprint covers both cases. Money a government has merely set aside for retiree health care, in its own reserve or in a trust that fails any of the three criteria, does not count as plan assets: it does not reduce the liability, and the plan is accounted for as one not administered through a trust.
 
 | | Plan administered through a qualifying trust | Plan **not** administered through a qualifying trust |
 |---|---|---|
@@ -286,7 +288,7 @@ Many governments do not have such a trust. They pay retiree health premiums from
 | **Payments after the measurement date** | Contributions are deferred outflows | Benefit payments are deferred outflows |
 | **Governmental funds** | Liability and expenditures only for matured amounts | Liability only for benefit payments that are due and payable; expenditures equal the benefits paid plus the change in matured amounts |
 
-In both cases, experience differences and assumption changes are deferred and recognized over the average expected remaining service lives of all employees in the plan.
+In both cases, changes of benefit terms go straight into OPEB expense, while experience differences and assumption changes are deferred and recognized over the average expected remaining service lives of all employees in the plan. The practical difference shows up in the discount rate: a pay-as-you-go plan uses the municipal bond rate, which is lower than a typical expected return on investments and changes every year, so its liability tends to be larger and to swing with bond yields. A small employer whose plan has fewer than 100 members (active and inactive) may use a simplified **alternative measurement method** in place of a full actuarial valuation.
 
 ### Example: OPEB Plan Not Administered Through a Trust
 
@@ -332,7 +334,7 @@ A liability is recognized for:
 
 A government judges "more likely than not" from its leave policies and its history of how leave is actually used or paid. Leave that is more likely than not to be converted into defined benefit postemployment benefits (for example, unused sick leave credited toward a pension) is excluded, because it is part of the pension or OPEB liability instead.
 
-Some leave is recognized only when it begins. **Parental leave, military leave, and jury duty leave** are not recognized until the leave **commences**, because each depends on a sporadic event that affects only a few employees in any period.
+Some leave is recognized only when it begins. **Parental leave, military leave, and jury duty leave** are not recognized until the leave **commences**, because each depends on a sporadic event that affects only a few employees in any period. Two other types are recognized only when **used**: **unlimited leave** and **holiday leave taken on a specific date**, such as July 4. Floating holidays that employees schedule themselves follow the general model.
 
 ### Measurement
 
@@ -372,5 +374,5 @@ The whole \$1,937,700 is reported in the government-wide statements. If \$120,00
 | Bond carrying amount | Face plus unamortized premium, or less unamortized discount |
 | Net pension liability | Total pension liability less plan fiduciary net position; entry age method; blended discount rate |
 | OPEB, trust plan | Net OPEB liability; blended discount rate |
-| OPEB, non-trust plan | Total OPEB liability; 20-year AA/Aa municipal bond rate; benefit payments reduce the liability |
-| Compensated absences | Liability for leave attributable to past service that accumulates and is more likely than not to be used or paid (GASB 101); parental, military, and jury duty leave recognized when it begins |
+| OPEB, non-trust plan | Total OPEB liability; 20-year AA/Aa municipal bond rate; benefit payments reduce the liability; assets set aside outside a qualifying trust do not offset it |
+| Compensated absences | Liability for leave attributable to past service that accumulates and is more likely than not to be used or paid (GASB 101); parental, military, and jury duty leave recognized when it begins; unlimited and fixed-date holiday leave when used |

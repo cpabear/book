@@ -21,6 +21,8 @@ The IRS uses several methods to choose returns for examination:
 | **Related examinations** | A return may be selected because a related party, such as a business partner, is already under audit |
 | **Random selection** | The National Research Program examines randomly chosen returns to measure compliance |
 
+Information matching catches only income that a payer reports, and OBBBA cut the number of forms. A business files Form 1099-NEC or 1099-MISC only for payments to a payee of at least \$2,000 in 2026 (up from \$600, and indexed for inflation after 2026; \$2,100 in 2027), and a payment platform files Form 1099-K only for a payee with more than \$20,000 of payments and more than 200 transactions. Income below those thresholds is still taxable, so the taxpayer's own records must capture it.
+
 ### Types of Audits
 
 | Audit Type | Description |
@@ -33,7 +35,7 @@ The IRS uses several methods to choose returns for examination:
 
 ### Math Error Notices
 
-Not every IRS adjustment is an audit. For a **mathematical or clerical error**, the IRS may assess the corrected tax directly and send a math error notice. The taxpayer then has 60 days to ask the IRS to abate the assessment, and if the taxpayer does, the IRS must follow the normal deficiency procedures described below. OBBBA expanded this authority: a missing or incorrect Social Security number on a claim for the new senior, tips, and overtime deductions, the child tax credit, or the education credits is treated as a math error. A 2025 law, P.L. 119-39, also requires each math error notice to explain the error in plain language and state the abatement deadline; it is expected to be eligible for testing starting July 1, 2027.
+Not every IRS adjustment is an audit. For a **mathematical or clerical error**, the IRS may assess the corrected tax directly and send a math error notice. The taxpayer then has 60 days to ask the IRS to abate the assessment, and if the taxpayer does, the IRS must follow the normal deficiency procedures described below. OBBBA expanded this authority: a missing or incorrect Social Security number on a claim for the new senior, tips, and overtime deductions, the child tax credit, or the education credits is treated as a math error. A 2025 law, P.L. 119-39, also requires each math error notice to explain the error in plain language and state the abatement deadline. It applies to notices sent after November 25, 2026, so it becomes eligible for testing in the third quarter of 2027.
 
 ---
 
@@ -108,7 +110,7 @@ A **refund claim** must be filed within **3 years** of the date the return was f
 
 > **Example:** Bear Co. files its calendar-year 2025 return on March 1, 2026, before its April 15, 2026 due date. The return is treated as filed on April 15, 2026, so the IRS generally has until April 15, 2029 to assess more tax. If Bear Co. left out more than 25% of its gross income, the period runs to April 15, 2032.
 
-When a federally declared disaster strikes, the IRS may **postpone** filing and payment deadlines for affected taxpayers, and it may now do the same for qualifying disasters declared by a state.
+When a federally declared disaster strikes, the IRS may **postpone** filing and payment deadlines for affected taxpayers by up to one year. Under a 2025 law (P.L. 119-29), it may now do the same, at a governor's request, for a qualifying disaster declared by a state.
 
 ---
 
@@ -131,6 +133,8 @@ Substantial authority is an **objective** test. It asks whether the weight of th
 
 A taxpayer discloses an uncertain position on **Form 8275**, or on **Form 8275-R** if the position is contrary to a Treasury regulation. Disclosure lowers the standard the position must meet from substantial authority to reasonable basis. It does **not** protect a position with no reasonable basis, a tax shelter position, or an item the taxpayer failed to substantiate or keep records for.
 
+Some disclosure is required whatever the position's strength. A taxpayer who participates in a **reportable transaction**, such as a listed transaction the IRS has identified as a tax avoidance scheme, must disclose it on **Form 8886**, and failing to do so draws a separate penalty under §6707A.
+
 ### Substantiation
 
 The taxpayer bears the burden of proving the income, deductions, and credits on a return, so adequate records are essential. Some items carry specific requirements:
@@ -146,7 +150,7 @@ The taxpayer bears the burden of proving the income, deductions, and credits on 
 
 ### Reasonable Cause and Good Faith
 
-A taxpayer can avoid the accuracy-related penalty (but **not** the fraud penalty) by showing **reasonable cause** for the underpayment **and** that the taxpayer acted in **good faith**. The IRS looks at the taxpayer's efforts to find the correct tax, the complexity of the issue, and whether the taxpayer reasonably relied on advice from a competent tax professional.
+A taxpayer can avoid the accuracy-related penalty by showing **reasonable cause** for the underpayment **and** that the taxpayer acted in **good faith**. The defense does **not** save a taxpayer from the fraud penalty in practice, because fraud is the opposite of good faith. The IRS looks at the taxpayer's efforts to find the correct tax, the complexity of the issue, and whether the taxpayer reasonably relied on advice from a competent tax professional.
 
 ---
 
@@ -156,7 +160,7 @@ A taxpayer can avoid the accuracy-related penalty (but **not** the fraud penalty
 
 | Penalty | Rate | Details |
 |---|---|---|
-| **Failure to file** | **5% per month** or partial month of the unpaid tax, up to **25%** | A return more than 60 days late owes at least the lesser of an indexed minimum (\$525 for returns due in 2026) or 100% of the tax due |
+| **Failure to file** | **5% per month** or partial month of the unpaid tax, up to **25%** | A return more than 60 days late owes at least the lesser of an indexed minimum (\$535 for returns due in 2027 and \$555 for returns due in 2028) or 100% of the tax due |
 | **Failure to pay** | **0.5% per month** or partial month of the unpaid tax, up to **25%** | Rises to 1% per month after the IRS issues a notice of intent to levy; drops to 0.25% for an individual paying under an installment agreement on a timely filed return |
 
 When both penalties apply in the same month, the failure-to-file penalty is reduced by the failure-to-pay penalty. The combined rate for that month is therefore 5%, not 5.5%.
@@ -170,8 +174,9 @@ The accuracy-related penalty is **20% of the underpayment** attributable to any 
 | Ground | Trigger |
 |---|---|
 | **Negligence or disregard of rules** | Failure to make a reasonable attempt to comply, including failure to keep adequate books and records |
-| **Substantial understatement** | For individuals, the understatement exceeds the greater of 10% of the correct tax or \$5,000. For most C corporations, it exceeds the lesser of (1) 10% of the correct tax (or \$10,000, if greater) or (2) \$10,000,000 |
+| **Substantial understatement** | For individuals, the understatement exceeds the greater of 10% of the correct tax or \$5,000 (5% instead of 10% for a taxpayer who claims the QBI deduction). For most C corporations, it exceeds the lesser of (1) 10% of the correct tax (or \$10,000, if greater) or (2) \$10,000,000 |
 | **Substantial valuation misstatement** | The value or adjusted basis claimed for property is **150% or more** of the correct amount. The rate doubles to **40%** for a **gross** valuation misstatement (200% or more) |
+| **Overstated charitable deduction for non-itemizers** | Any overstatement of the deduction for cash gifts by a taxpayer who takes the standard deduction (§170(p), available from 2026). The rate is **50%** |
 
 ### Fraud
 

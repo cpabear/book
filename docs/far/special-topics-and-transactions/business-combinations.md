@@ -11,6 +11,8 @@ Under Accounting Standards Codification (ASC) 805, every business combination is
 3. Recognizes and measures the **identifiable assets acquired**, the **liabilities assumed**, and any **noncontrolling interest (NCI)**
 4. Recognizes and measures **goodwill** or a **gain from a bargain purchase**
 
+In most FAR questions the acquirer is obvious: it is the company that pays for and gains control of the other. Harder cases, such as share exchanges in which the legal acquirer is not the accounting acquirer, and the ASU 2025-03 change for acquisitions of variable interest entities that takes effect in 2027, are BAR topics.
+
 The guiding idea is that the acquirer has bought the acquiree's assets and liabilities at current prices. Identifiable assets acquired and liabilities assumed are therefore measured at **fair value (FV)** on the acquisition date, with limited exceptions such as deferred taxes and employee benefits, which follow their own standards. The acquiree's old book values do not carry over.
 
 ---

@@ -33,6 +33,8 @@ A limited partner's share of losses is generally **passive**, because a limited 
 
 A limited partner's distributive share of ordinary business income is generally **not** self-employment income (§1402(a)(13)). Guaranteed payments to a limited partner for services actually performed **are** self-employment income. A general partner's distributive share is self-employment income.
 
+The exception is for a partner who is a limited partner in substance, not just in name. The Tax Court and the Fifth Circuit have both held that a partner with state-law limited liability who plays a significant role in running the business is not a "limited partner" for this purpose, so that partner's distributive share can be self-employment income. On the exam, treat a limited partner as a passive investor unless the facts say otherwise.
+
 ## Distributions
 
 Current and liquidating distributions follow the general partnership rules: no gain unless cash (including a deemed distribution from a drop in the partner's share of liabilities) exceeds outside basis, and basis shifts from the partnership interest to the property distributed.

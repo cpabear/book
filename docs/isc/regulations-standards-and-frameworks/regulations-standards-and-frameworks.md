@@ -1,8 +1,14 @@
-# Regulations, Standards, and Frameworks
+# HIPAA, GDPR, and PCI DSS
 
-A hospital system that takes credit card payments and treats patients from Europe may be bound by HIPAA, the GDPR, and PCI DSS all at once, and it may also choose the NIST Cybersecurity Framework and the CIS Controls to organize its security program. CPAs who advise on or test that program need to know what each source requires and who it applies to. These sources also supply the vocabulary for the rest of Area II: when a later chapter talks about least privilege, breach notification, or a Target Profile, it is drawing on the material here.
+A hospital system that takes credit card payments and offers telehealth visits to patients in Europe can be bound by HIPAA, the GDPR, and PCI DSS all at once. Two of these are laws and the third is an industry standard enforced by contract, and each one reaches a different kind of data: health information, the personal data of people in the EU, and payment card data. CPAs who advise on or test a security program need to know what each source requires and who it applies to. These sources also supply the vocabulary for the rest of Area II: when a later chapter talks about breach notification, a business associate, or data minimization, it is drawing on the material here.
 
-The exam tests this chapter at the Remembering and Understanding level, and only from the sections of each source listed in the blueprint References. The chapter covers two laws (HIPAA and the GDPR), one industry standard (PCI DSS), and five frameworks: the NIST Cybersecurity Framework, the NIST Privacy Framework, NIST SP 800-53, the CIS Controls, and COBIT 2019.
+Area II of the blueprint begins with eight regulations, standards, and frameworks. All eight are tested at the Remembering and Understanding level, and only from the sections of each source listed in the blueprint References. This chapter covers the two laws and the industry standard, and it serves three blueprint tasks, each at the **Remembering and Understanding** level:
+
+- "Recall the covered entities and permitted uses and disclosures of the HIPAA Security and Privacy Rules."
+- "Recall the scope of the GDPR and the six principles and key concepts for personal data."
+- "Recall the requirements of the PCI DSS."
+
+The other five sources are frameworks that an organization uses to organize its security and privacy program: the NIST Cybersecurity Framework, the NIST Privacy Framework, NIST SP 800-53, the CIS Controls, and COBIT 2019. They are in the next chapter, [NIST, CIS, and COBIT Frameworks](./nist-cis-and-cobit.md). The table below sets all eight side by side.
 
 | Source | Type | Applies To | Mandatory? |
 |---|---|---|---|
@@ -14,6 +20,8 @@ The exam tests this chapter at the Remembering and Understanding level, and only
 | **NIST SP 800-53** | Control catalog | Federal information systems; any organization may adopt it | Yes for federal systems |
 | **CIS Controls** | Prioritized set of security controls | Any organization | No (voluntary) |
 | **COBIT 2019** | Governance framework | Any enterprise | No (voluntary) |
+
+This chapter takes HIPAA, the GDPR, and PCI DSS in turn, then follows one organization that is subject to all three through a data breach, and closes with a summary and practice questions.
 
 ---
 
@@ -44,7 +52,7 @@ The **Privacy Rule** starts from a simple position: a covered entity may not use
 5. **For public interest and benefit activities**, such as uses required by law, public health activities, reporting abuse, judicial proceedings, law enforcement, and preventing a serious threat to health or safety.
 6. **As a limited data set** (PHI with direct identifiers removed) for research, public health, or health care operations, under a data use agreement.
 
-Most other uses, such as marketing, require the individual's written authorization. When PHI is used or disclosed, the **minimum necessary** standard generally limits it to the least information needed for the purpose; the standard does not apply to disclosures for treatment or to the individual.
+Most other uses, such as marketing, require the individual's written authorization. When PHI is used or disclosed, the **minimum necessary** standard generally limits it to the least information needed for the purpose. The standard has exceptions, including disclosures to a health care provider for treatment, disclosures to the individual, and uses or disclosures the individual has authorized.
 
 :::tip[Exam Tip]
 
@@ -70,7 +78,7 @@ The Security Rule is flexible and risk-based: each covered entity chooses safegu
 | **Physical** | Facility access controls, workstation use and security, device and media controls |
 | **Technical** | Access controls, audit controls, integrity controls, authentication, transmission security |
 
-HHS proposed a major overhaul of the Security Rule in January 2025. It is not final, and the exam tests the rule as currently in force.
+HHS proposed a major overhaul of the Security Rule in January 2025. It is still not final (HHS's regulatory agenda now projects final action in July 2027), and the exam tests the rule as currently in force. In November 2026 HHS did finalize narrower changes to the Privacy Rule, such as cutting the time a covered entity has to act on an individual's request for access to his or her PHI from 30 days to 15. Those changes take effect in January 2027. Under the AICPA's policy, a change in federal law becomes eligible for testing in the calendar quarter that begins six months after its effective date, so they are not tested before October 2027.
 
 ---
 
@@ -115,7 +123,7 @@ Processing is lawful only on one of six bases in Article 6: the data subject's c
 | **Processor** | An organization that processes personal data on the controller's behalf |
 | **Consent** | Freely given, specific, informed, and unambiguous agreement, as easy to withdraw as to give |
 | **Pseudonymization** | Processing data so it cannot be linked to a person without separately held additional information; pseudonymized data is still personal data |
-| **Data subject rights** | Rights of access, rectification, erasure ("right to be forgotten"), restriction of processing, data portability, and objection |
+| **Data subject rights** | Rights of access, rectification, erasure ("right to be forgotten"), restriction of processing, data portability, and objection, plus the right not to be subject to a decision based solely on automated processing that significantly affects the person |
 | **Data protection by design and by default** | Building data protection into systems from the start, and processing only the data needed by default |
 | **Breach notification** | The controller notifies the supervisory authority within **72 hours** of becoming aware of a breach, unless the breach is unlikely to result in a risk to individuals; it notifies affected individuals without undue delay when the risk is high; a processor notifies the controller without undue delay |
 
@@ -124,6 +132,8 @@ Processing is lawful only on one of six bases in Article 6: the data subject's c
 **Data minimization** is tested often. It does not mean collecting no data. It means collecting only what is adequate, relevant, and limited to what the stated purpose needs.
 
 :::
+
+In November 2025 the European Commission proposed amendments to the GDPR as part of its "Digital Omnibus" package, including a longer, 96-hour deadline for notifying the supervisory authority of a breach. As of late 2026 they are still working through the EU legislative process and are not law, so the exam tests the GDPR as currently in force, with the 72-hour deadline.
 
 ---
 
@@ -163,194 +173,30 @@ How an entity proves compliance is set by the card brands and acquiring banks, n
 
 ---
 
-## NIST Cybersecurity Framework (CSF)
+## One Organization Under All Three
 
-The **NIST Cybersecurity Framework (CSF)**, published by the National Institute of Standards and Technology, is a voluntary, risk-based framework for managing cybersecurity risk. The current version, **CSF 2.0**, was released in February 2024. It broadened the framework's audience from critical infrastructure to organizations of every size and sector, and it added a sixth function, Govern. The framework has three parts:
+The three sources come from different places (a U.S. statute, an EU regulation, and a contract with the card brands), but they often land on the same organization. **Grizzly Health** is a U.S. hospital system based in Illinois. It bills insurers electronically, so it is a covered health care provider under HIPAA. Its telehealth service offers second-opinion consultations to patients in Ireland, marketed there and priced in euros, so the GDPR applies to those patients' data even though Grizzly Health has no office in the EU. It accepts credit cards for copays and telehealth fees, so its acquiring bank requires PCI DSS compliance. Its patient portal and payment page are hosted by **Ursa Cloud**.
 
-| Part | What It Is |
-|---|---|
-| **CSF Core** | A taxonomy of cybersecurity outcomes, organized into Functions, then Categories, then Subcategories |
-| **CSF Tiers** | Four levels describing how rigorous an organization's cybersecurity risk governance and management practices are |
-| **CSF Organizational Profiles** | Descriptions of an organization's current or target cybersecurity posture in terms of Core outcomes |
-
-### The Core: Six Functions
-
-| Function | Outcome | Example Categories |
-|---|---|---|
-| **Govern (GV)** | The organization's cybersecurity risk management strategy, expectations, and policy are established, communicated, and monitored | Organizational context, risk management strategy, roles and responsibilities, policy, oversight, supply chain risk management |
-| **Identify (ID)** | The organization's current cybersecurity risks are understood | Asset management, risk assessment, improvement |
-| **Protect (PR)** | Safeguards to manage cybersecurity risks are used | Identity management, authentication, and access control; awareness and training; data security; platform security; infrastructure resilience |
-| **Detect (DE)** | Possible attacks and compromises are found and analyzed | Continuous monitoring, adverse event analysis |
-| **Respond (RS)** | Actions regarding a detected incident are taken | Incident management, analysis, reporting and communication, mitigation |
-| **Recover (RC)** | Assets and operations affected by an incident are restored | Recovery plan execution, recovery communication |
-
-The functions are meant to operate at the same time and continuously, not in sequence. Govern sits at the center, informing how the organization carries out the other five.
-
-:::tip[Exam Tip]
-
-**Govern** is new in CSF 2.0; earlier versions had five functions. A simple way to remember the six is **G-I-P-D-R-R**: Govern, Identify, Protect, Detect, Respond, Recover.
-
-:::
-
-### Tiers
-
-| Tier | Name | Characteristics |
-|---|---|---|
-| **1** | Partial | Ad hoc and reactive; limited awareness of cybersecurity risk |
-| **2** | Risk Informed | Practices are approved by management but may not be set as organization-wide policy |
-| **3** | Repeatable | Practices are formally approved, expressed as policy, and updated regularly |
-| **4** | Adaptive | Practices adapt based on lessons learned and predictive indicators; continuous improvement |
-
-Tiers describe the maturity of the organization's approach, not a score to maximize; an organization picks the Tier that fits its risks and resources.
-
-### Organizational Profiles
-
-A **Current Profile** describes the Core outcomes an organization is achieving now. A **Target Profile** describes the outcomes it wants to achieve. The gap between them becomes the action plan. CSF 2.0 also describes **Community Profiles**, shared baselines that a sector or other group develops for organizations with similar needs.
-
----
-
-## NIST Privacy Framework
-
-The **NIST Privacy Framework** is a voluntary tool for managing privacy risk as part of enterprise risk management. Version 1.0, issued in January 2020, is the current final version; a draft version 1.1 released for comment in April 2025 is not final.
-
-The framework's starting point is the overlap between privacy and cybersecurity. Cybersecurity risk comes from threats to the confidentiality, integrity, or availability of systems and data. Privacy risk comes from **data processing** that causes problems for individuals, such as surveillance, discrimination, or loss of trust. The two overlap in **cybersecurity-related privacy events**, such as a breach exposing personal data. But privacy risk can arise without any security failure: data processed exactly as designed can still harm the people it describes.
-
-The framework mirrors the CSF's structure with three parts:
-
-| Part | What It Is |
-|---|---|
-| **Framework Core** | Privacy activities and outcomes organized into Functions, Categories, and Subcategories |
-| **Framework Profiles** | An organization's current or target privacy activities, selected from the Core |
-| **Framework Implementation Tiers** | Four levels (Partial, Risk Informed, Repeatable, Adaptive) describing how mature the organization's privacy risk management is |
-
-The Core has five functions:
-
-| Function | Purpose |
-|---|---|
-| **Identify-P** | Understand the privacy risks to individuals that arise from data processing |
-| **Govern-P** | Build the governance structure for ongoing privacy risk management |
-| **Control-P** | Manage data with enough granularity to manage privacy risks |
-| **Communicate-P** | Give organizations and individuals a reliable understanding of how data is processed and the related privacy risks |
-| **Protect-P** | Put data processing safeguards in place to prevent cybersecurity-related privacy events |
-
-Protect-P covers the security safeguards that protect privacy. For detecting, responding to, and recovering from cybersecurity-related privacy events, the Privacy Framework points organizations to the CSF's Detect, Respond, and Recover functions, which is one reason the two frameworks are designed to be used together.
-
----
-
-## NIST SP 800-53
-
-**NIST Special Publication 800-53, Revision 5**, *Security and Privacy Controls for Information Systems and Organizations*, is a catalog of security and privacy controls. The References limit the exam to its first two chapters, which explain the catalog's purpose, audience, and structure, so focus on those rather than on individual controls. (NIST has issued minor updates to the catalog itself since Rev. 5, most recently release 5.2.0 in August 2025, but those changes fall outside the tested chapters.)
-
-**Purpose.** The catalog gives organizations controls to protect their operations and assets, individuals, other organizations, and the nation from a wide range of threats and risks, including hostile attacks, human errors, natural disasters, structural failures, foreign intelligence entities, and privacy risks.
-
-**Applicability.** The controls are required for U.S. federal information systems under the Federal Information Security Modernization Act (FISMA) and related federal standards. Revision 5 wrote the controls as outcomes, without naming who must implement them, so that any organization (state and local governments, private companies, and others) can use them voluntarily.
-
-**Target audience.** The publication is written for people with responsibilities across the system life cycle: system owners, developers, and security and privacy engineers; those who manage and oversee security and privacy, such as authorizing officials, chief information officers, and senior privacy officials; those who implement and operate controls; and those who assess and monitor them, such as auditors and assessors.
-
-**Organizational responsibilities.** Each organization decides which controls it needs. It manages risk through a defined process (NIST's Risk Management Framework, SP 800-37), selects and tailors controls to its systems and risk tolerance, implements them, assesses whether they work, and monitors them over time.
-
-### How the Catalog Is Organized
-
-The controls fall into **20 families**:
-
-| ID | Family | ID | Family |
+| Question | HIPAA | GDPR | PCI DSS |
 |---|---|---|---|
-| AC | Access Control | PE | Physical and Environmental Protection |
-| AT | Awareness and Training | PL | Planning |
-| AU | Audit and Accountability | PM | Program Management |
-| CA | Assessment, Authorization, and Monitoring | PS | Personnel Security |
-| CM | Configuration Management | PT | PII Processing and Transparency |
-| CP | Contingency Planning | RA | Risk Assessment |
-| IA | Identification and Authentication | SA | System and Services Acquisition |
-| IR | Incident Response | SC | System and Communications Protection |
-| MA | Maintenance | SI | System and Information Integrity |
-| MP | Media Protection | SR | Supply Chain Risk Management |
+| **Why it applies** | A health care provider that bills electronically | Offers services to people in the EU | Accepts payment cards |
+| **Grizzly Health is a** | Covered entity | Controller | Merchant |
+| **Ursa Cloud is a** | Business associate | Processor | Service provider |
+| **Required agreement** | Business associate agreement | Contract under Article 28 | Written agreement under Requirement 12.8 |
+| **Data protected** | PHI | Personal data, with health data as a special category | Account data |
+| **Enforced by** | HHS | EU supervisory authorities | Card brands and the acquiring bank, by contract |
 
-Each control has a base statement, optional **control enhancements** that strengthen it, a discussion, and a list of related controls. Controls can be implemented as **common controls** (provided once and inherited by many systems, such as a data center's physical security), **system-specific controls**, or **hybrid controls** that are partly each. Revision 5 also integrated privacy controls into the catalog and moved the control baselines to a separate publication (SP 800-53B).
+One vendor carries three labels, each with its own required contract. An exam question may describe a cloud host or billing company and ask what it is called under one of the three sources.
 
----
+**The breach.** On Monday, March 1, 2027, at 10:00 a.m., Grizzly Health confirms that an attacker could read the unencrypted portal records of 2,600 patients (2,100 Illinois residents, 380 Indiana residents, and 120 telehealth patients in Ireland) and had planted a script on the payment page that copied card numbers as patients typed them. Each source starts its own clock.
 
-## CIS Controls v8.1
+**HIPAA.** This is a breach of unsecured PHI. Grizzly Health must notify each affected patient without unreasonable delay and no later than 60 days after discovery, which is Friday, April 30, 2027. Because 500 or more individuals are affected, it notifies HHS at the same time. More than 500 Illinois residents are affected, so it also notifies prominent media outlets in Illinois; the 380 Indiana residents fall below that threshold.
 
-The **CIS Controls**, published by the Center for Internet Security, are a prioritized set of security actions that defend against the most common attacks. Version 8.1, released in 2024, kept the 18 Controls of version 8 and added a **Govern** security function to align with NIST CSF 2.0. Each Control contains specific actions called safeguards. The References cover each Control's overview and its "Why is this Control critical?" explanation.
+**GDPR.** For the 120 patients in Ireland, Grizzly Health is the controller. It must notify the supervisory authority, Ireland's Data Protection Commission, within 72 hours of becoming aware of the breach: by 10:00 a.m. on Thursday, March 4, 2027. Because exposed health records put the patients at high risk, it must also tell them without undue delay.
 
-| # | Control | Overview |
-|---|---|---|
-| 1 | **Inventory and Control of Enterprise Assets** | Know every device connected to the environment, so unmanaged ones can be found and removed |
-| 2 | **Inventory and Control of Software Assets** | Know all software, so only authorized software is installed and runs |
-| 3 | **Data Protection** | Identify, classify, securely handle, retain, and dispose of data |
-| 4 | **Secure Configuration of Enterprise Assets and Software** | Set and maintain secure configurations for devices and software |
-| 5 | **Account Management** | Manage the life cycle of user, administrator, and service accounts |
-| 6 | **Access Control Management** | Create, assign, manage, and revoke access rights and privileges |
-| 7 | **Continuous Vulnerability Management** | Continuously assess and remediate vulnerabilities |
-| 8 | **Audit Log Management** | Collect, review, and retain logs that help detect and recover from attacks |
-| 9 | **Email and Web Browser Protections** | Defend the email and web channels attackers use most |
-| 10 | **Malware Defenses** | Prevent or control the installation and execution of malicious software |
-| 11 | **Data Recovery** | Maintain backup and recovery practices to restore assets to a trusted state |
-| 12 | **Network Infrastructure Management** | Securely manage network devices |
-| 13 | **Network Monitoring and Defense** | Monitor and defend the network against threats |
-| 14 | **Security Awareness and Skills Training** | Train the workforce to reduce human-driven risk |
-| 15 | **Service Provider Management** | Evaluate service providers that hold sensitive data or run critical platforms |
-| 16 | **Application Software Security** | Manage the security of software developed, hosted, or acquired |
-| 17 | **Incident Response Management** | Build and maintain the capability to prepare for, detect, and respond to attacks |
-| 18 | **Penetration Testing** | Test defenses by simulating an attacker's methods to find and exploit weaknesses |
+**PCI DSS.** PCI DSS sets no deadline for telling cardholders. Requirement 12.10.1 instead requires an incident response plan that includes notifying the payment brands and the acquirer, so Grizzly Health activates its plan and reports to its acquiring bank. The planted script also points to a gap under Requirement 6, which in v4.0.1 includes managing the scripts that run on payment pages.
 
-The safeguards are grouped into three **Implementation Groups (IGs)** so an organization can start with what matters most:
-
-| Group | Typical Organization | What It Includes |
-|---|---|---|
-| **IG1** | Small organizations with limited IT and security expertise | Essential cyber hygiene: the minimum every organization should do |
-| **IG2** | Organizations with more complex IT and more sensitive data | IG1 plus safeguards for greater risk exposure |
-| **IG3** | Organizations with security specialists and data subject to regulatory oversight | IG1 and IG2 plus advanced safeguards |
-
-Each group builds on the one before it, so think of IG1 as essential hygiene, IG2 as intermediate, and IG3 as advanced.
-
----
-
-## COBIT 2019
-
-**COBIT 2019** is ISACA's framework for the governance and management of enterprise information and technology (I&T). The References cover *COBIT 2019 Framework: Introduction and Methodology*, Chapters 1 through 5. COBIT's starting point is that **governance** and **management** are different activities. Governance, usually the board's job, **evaluates** stakeholder needs, **directs** the enterprise by setting priorities, and **monitors** performance. Management **plans, builds, runs, and monitors** activities in line with that direction. COBIT organizes its 40 governance and management objectives into five domains on that basis: Evaluate, Direct and Monitor (EDM) for governance, and Align, Plan and Organize (APO); Build, Acquire and Implement (BAI); Deliver, Service and Support (DSS); and Monitor, Evaluate and Assess (MEA) for management.
-
-### Governance System Principles (Six)
-
-| # | Principle | Meaning |
-|---|---|---|
-| 1 | **Provide stakeholder value** | The governance system satisfies stakeholder needs and creates value from I&T |
-| 2 | **Holistic approach** | The system is built from components of different types that work together |
-| 3 | **Dynamic governance system** | The system adapts when design factors, such as strategy or technology, change |
-| 4 | **Governance distinct from management** | Governance and management are separate activities with separate structures |
-| 5 | **Tailored to enterprise needs** | The system is customized to the enterprise using design factors |
-| 6 | **End-to-end governance system** | The system covers all of the enterprise's technology and information, not just the IT function |
-
-### Governance Framework Principles (Three)
-
-These describe the COBIT framework itself, rather than the governance system an enterprise builds with it:
-
-| # | Principle | Meaning |
-|---|---|---|
-| 1 | **Based on a conceptual model** | The framework rests on a consistent model of key components and relationships |
-| 2 | **Open and flexible** | The framework can take in new content and adapt to new issues |
-| 3 | **Aligned to major standards** | The framework aligns with related standards, frameworks, and regulations |
-
-### Components of a Governance System (Seven)
-
-| Component | Description |
-|---|---|
-| **Processes** | Organized practices and activities that achieve objectives and produce outputs |
-| **Organizational structures** | The key decision-making bodies, such as the board and its committees |
-| **Principles, policies, and procedures** | Guidance that turns desired behavior into practical day-to-day rules |
-| **Information** | The information the enterprise produces and uses, including governance information such as reports and plans |
-| **Culture, ethics, and behavior** | The behavior of individuals and of the enterprise, which is often underestimated as a success factor |
-| **People, skills, and competencies** | The human capabilities needed to make good decisions and carry them out |
-| **Services, infrastructure, and applications** | The technology and services that support governance and management |
-
-:::warning
-
-Do not confuse COBIT's **six governance system principles**, which describe what an enterprise's governance system should be, with its **three governance framework principles**, which describe how the COBIT framework itself is built.
-
-:::
-
-ISACA announced COBIT 7 for October 2026. The 2027 Blueprint still cites COBIT 2019, and new versions are tested only once the References list them, so study COBIT 2019.
+Each source sets its own scope and its own clock, but one good control can count under more than one. Had the records been encrypted, with the key out of the attacker's reach, they would not have been "unsecured" PHI, so HIPAA's breach notices would not apply. Article 34 of the GDPR would not require notice to the patients either, though Grizzly Health would still document the breach and judge whether the authority must be told. PCI DSS takes the same view of stored card numbers, which Requirement 3 says must be rendered unreadable.
 
 ---
 
@@ -360,12 +206,10 @@ ISACA announced COBIT 7 for October 2026. The 2027 Blueprint still cites COBIT 2
 |---|---|
 | HIPAA | Covered entities and business associates; TPO uses need no authorization; administrative, physical, and technical safeguards; breach notice within 60 days |
 | GDPR | Reaches non-EU organizations that offer goods or services to, or monitor, people in the EU; six principles plus accountability; 72-hour breach notification |
-| PCI DSS | v4.0.1; 12 requirements under 6 goals; protects cardholder data and sensitive authentication data |
-| NIST CSF 2.0 | Core (six functions, G-I-P-D-R-R), Tiers (1-4), and Organizational Profiles (current and target) |
-| NIST Privacy Framework | Core (Identify-P, Govern-P, Control-P, Communicate-P, Protect-P), Profiles, and Implementation Tiers |
-| NIST SP 800-53 Rev. 5 | Control catalog; required for federal systems, usable by anyone; 20 families |
-| CIS Controls v8.1 | 18 prioritized Controls; Implementation Groups IG1, IG2, and IG3 |
-| COBIT 2019 | Governance distinct from management; 6 system principles, 3 framework principles, 7 components |
+| PCI DSS | v4.0.1; 12 requirements under 6 goals; protects cardholder data and sensitive authentication data; enforced by contract, not law |
+| All three | One organization can be subject to all three, and one vendor can be a business associate, a processor, and a service provider at once |
+
+The five frameworks in the blueprint (the NIST CSF and Privacy Framework, NIST SP 800-53, the CIS Controls, and COBIT 2019) are covered in [NIST, CIS, and COBIT Frameworks](./nist-cis-and-cobit.md).
 
 ---
 
@@ -375,7 +219,15 @@ ISACA announced COBIT 7 for October 2026. The 2027 Blueprint still cites COBIT 2
 
 2. **Kingfisher Industries**, a U.S. manufacturer with no European offices, sells products through its website to customers in France and Germany. It stores customer data with **Sloth Security**, a U.S. hosting company. Kingfisher's CEO says the GDPR cannot apply because the company has no presence in Europe. Is the CEO right? Which company is the controller and which is the processor? Which principle would stop Kingfisher from requiring customers' dates of birth to complete a purchase?
 
-3. **Polar Inc.** has completed a Current Profile under the NIST CSF, and its CISO recommends building a Target Profile. A board member asks how a Profile differs from a Tier. How should the CISO answer?
+3. **Panda Medical Group**, a physician practice that bills insurers electronically, receives four requests for patient information: (a) a specialist asks for a patient's records to treat the patient; (b) a drug maker offers to pay for a list of patients with diabetes so it can market a new drug to them; (c) the state health department asks for the reports of a communicable disease that state law requires; (d) the practice's billing company needs claim data to bill insurers. Which of these needs the patient's written authorization? Does the minimum necessary standard apply to (a)? Separately, **Cub Fitness** sells an app that records its users' heart rates for Cub Fitness's own service. Does HIPAA apply to Cub Fitness?
+
+4. **Bear Co.**'s HIPAA compliance officer lists five Security Rule measures: (a) an annual risk analysis; (b) badge readers on the server room door; (c) automatic logoff on workstations that display ePHI; (d) security training for all staff; (e) encryption of ePHI sent over the internet. Classify each as an administrative, physical, or technical safeguard.
+
+5. **Sun Bear Analytics**, based in Dublin, replaces customer names in its data with random codes and keeps the key that links codes to names in a separate system. (a) Is the coded data still personal data under the GDPR? (b) A customer asks for her data in a structured, machine-readable format so she can move it to a competitor. Which right is she using? (c) Another customer asks Sun Bear to delete his data because it is no longer needed for the purpose it was collected for. Which right is he using?
+
+6. **Kodiak Outfitters**, an online and in-store retailer, receives five findings from its PCI DSS assessor: (a) the database keeps each customer's card verification code, encrypted, to speed up repeat purchases; (b) the store's point-of-sale terminals still use the vendor's default passwords; (c) cashiers share one administrator account; (d) no one keeps or reviews logs of access to cardholder data; (e) no penetration test has been run in two years. Which of the 12 requirements does each finding relate to? Is (a) acceptable because the codes are encrypted? Kodiak's CFO adds that PCI DSS cannot be enforced because it is not a law. Is the CFO right?
+
+7. For each organization, state which of HIPAA, the GDPR, and PCI DSS apply: (a) a U.S. dental practice that bills insurers electronically, has no patients outside the United States, and accepts only cash and checks; (b) a U.S. online bookstore that accepts credit cards and does not sell to or monitor anyone in the EU; (c) a retailer established in Germany that accepts credit cards; (d) a U.S. company that hosts electronic health records for U.S. hospitals and has no EU customers or card payments.
 
 :::tip[Answers]
 
@@ -383,6 +235,14 @@ ISACA announced COBIT 7 for October 2026. The 2027 Blueprint still cites COBIT 2
 
 2. The CEO is **wrong**. The GDPR applies to an organization outside the EU that offers goods or services to people in the EU, which Kingfisher does through its website. Kingfisher decides why and how the customer data is processed, so it is the **controller**; Sloth Security processes the data on Kingfisher's behalf, so it is a **processor**. The **data minimization** principle limits Kingfisher to data that is adequate, relevant, and necessary for the purpose. A shipping address is needed to deliver a product; a date of birth usually is not.
 
-3. **Tiers** (Partial, Risk Informed, Repeatable, Adaptive) describe how rigorous and mature the organization's cybersecurity risk governance and management **practices** are. **Profiles** describe the specific cybersecurity **outcomes** from the CSF Core that the organization achieves now (Current Profile) or wants to achieve (Target Profile). An organization at Tier 2 might have a Current Profile that is strong in Protect but weak in Respond and Recover. The Tier speaks to how the organization manages risk; the Profile speaks to what it accomplishes.
+3. Only **(b)** needs written authorization: marketing, and especially marketing a third party pays for, is not a permitted use without it. Request (a) is **treatment**, (c) is a public health activity required by law, one of the **public interest and benefit** disclosures, and (d) is **payment**, made to a business associate under a business associate agreement. The minimum necessary standard does **not** apply to (a), because disclosures to a health care provider for treatment are an exception. HIPAA does **not** apply to Cub Fitness: it is not a health plan, a clearinghouse, or a provider that conducts standard electronic transactions, and it is not acting for one, so it is neither a covered entity nor a business associate. Other laws may still apply to the data it holds.
+
+4. (a) **Administrative**: risk analysis is part of the security management process. (b) **Physical**: a facility access control. (c) **Technical**: automatic logoff is an access control on the system itself, even though it runs on a workstation. (d) **Administrative**: workforce training. (e) **Technical**: transmission security.
+
+5. (a) **Yes.** Pseudonymized data is still personal data, because Sun Bear holds the additional information that links each code to a person. Pseudonymization reduces risk but does not take data outside the GDPR. (b) The right to **data portability**. (c) The right to **erasure**, often called the right to be forgotten. Sun Bear is established in the EU, so the GDPR applies to its processing wherever the processing takes place.
+
+6. (a) **Requirement 3**, protect stored account data. It is **not** acceptable: the card verification code is sensitive authentication data, which may not be stored after the transaction is authorized, even encrypted. (b) **Requirement 2**, apply secure configurations to all system components. (c) **Requirement 8**, identify users and authenticate access, because a shared account means no one can tell which cashier did what. (d) **Requirement 10**, log and monitor all access to system components and cardholder data. (e) **Requirement 11**, test security of systems and networks regularly. The CFO is right that PCI DSS is not a law but **wrong** that it cannot be enforced: the card brands and the acquiring bank make compliance a condition of accepting cards, so it is enforced by contract.
+
+7. (a) **HIPAA only**: the practice is a covered health care provider, but it has no EU patients and takes no cards. (b) **PCI DSS only**: it accepts cards, it is not a covered entity, and it neither offers goods or services to nor monitors people in the EU. (c) **The GDPR and PCI DSS**: it is established in the EU and accepts cards, and HIPAA does not reach a retailer. (d) **HIPAA**, as a **business associate**: it handles PHI on behalf of covered entities, so it must sign business associate agreements and is directly subject to parts of the HIPAA rules.
 
 :::

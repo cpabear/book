@@ -35,7 +35,7 @@ Every retirement account answers the same three questions: are contributions mad
 
 | Feature | Detail |
 |---|---|
-| **Contribution limit** | Elective deferral limit is higher than the IRA limit and indexed, with a catch-up at age 50 |
+| **Contribution limit** | Elective deferral limit is higher than the IRA limit and indexed, with a catch-up at age 50 and a larger catch-up at ages 60 through 63 |
 | **Employer contributions** | Matching and profit-sharing contributions, often subject to a vesting schedule |
 | **Traditional 401(k)** | Pretax deferrals; distributions are ordinary income |
 | **Roth 401(k)** | After-tax deferrals; qualified distributions are tax-free; since 2024, no RMDs during the owner's lifetime, the same as a Roth IRA |
@@ -145,7 +145,7 @@ The blueprint covers four ways to pay for postsecondary education: qualified tui
 
 | Feature | Detail |
 |---|---|
-| **Contributions** | Not deductible for federal tax (many states allow a deduction). Each contribution is a completed gift that qualifies for the annual exclusion, and a donor can elect to spread a large gift over 5 years (5 × \$19,000 = \$95,000 for 2026). |
+| **Contributions** | Not deductible for federal tax (many states allow a deduction). Each contribution is a completed gift that qualifies for the annual exclusion, and a donor can elect to spread a large gift over 5 years (5 × \$19,000 = \$95,000 for 2026, or 5 × \$20,000 = \$100,000 for 2027). |
 | **Growth** | Tax-deferred, and tax-free if used for qualified expenses |
 | **Qualified higher education expenses** | Tuition, fees, books, supplies, equipment, computers, and room and board for students enrolled at least half-time. Since July 2025, recognized postsecondary credential programs also qualify. |
 | **K-12 expenses** | Up to \$20,000 a year starting in 2026 (was \$10,000). Since July 2025, these cover more than tuition: books, curriculum, online materials, tutoring, test fees, dual enrollment, and educational therapies. |
@@ -160,7 +160,7 @@ OBBBA created a new savings account for children, the **Trump account** (§530A)
 |---|---|
 | **Annual contribution limit** | \$5,000 per child (indexed after 2027); not deductible |
 | **Contributions outside the limit** | Rollovers, qualified general contributions from governments or charities, and the \$1,000 pilot deposit from Treasury for each U.S.-citizen child with an SSN born in 2025 through 2028 |
-| **Employer contributions** | Up to \$2,500 per employee a year excluded from the employee's income under §128 |
+| **Employer contributions** | Up to \$2,500 per employee a year excluded from the employee's income under §128; these count toward the \$5,000 limit |
 | **Investments** | Until the year the child turns 18, only unleveraged funds that track a broad U.S. stock index and charge fees of 0.1% or less |
 | **Distributions** | None before the year the child turns 18; after that, the account generally follows the traditional IRA rules |
 | **Basis** | Only after-tax contributions (such as a parent's) are basis; the pilot deposit, general contributions, and excluded employer contributions are not |
@@ -177,7 +177,7 @@ The same expenses cannot support both a tax-free 529 distribution and an educati
 | **Eligible students** | First 4 years of postsecondary education, enrolled at least half-time | Any postsecondary course, including courses to improve job skills |
 | **Refundable** | 40%, up to \$1,000 | No |
 | **MAGI phase-out** | \$80,000 to \$90,000 (\$160,000 to \$180,000 MFJ), not indexed | Same |
-| **Identification (starting 2026)** | Taxpayer's and student's SSNs and the institution's EIN on the return | Taxpayer's and student's SSNs on the return |
+| **Identification** | Valid SSNs for the taxpayer (one spouse is enough on a joint return) and the student, required starting in 2026, plus the institution's EIN on the return | The same SSN rule; no EIN requirement |
 
 A missing SSN or EIN is treated as a math error, so the IRS can deny the credit without an audit.
 
@@ -185,7 +185,7 @@ A missing SSN or EIN is treated as a math error, so the IRS can deny the credit 
 
 Interest on qualified student loans is deductible above the line, up to \$2,500 a year, and phased out at higher MAGI (indexed). The deduction is not available to married taxpayers filing separately or to someone claimed as a dependent.
 
-Employers can pay up to \$5,250 a year of an employee's student loan principal or interest tax-free through an educational assistance program (§127). OBBBA made this permanent, with the \$5,250 indexed after 2026. Loans discharged because of the student's death or total and permanent disability are permanently excluded from income. The broader exclusion for other student loan discharges in 2021 through 2025 has expired, so most other forgiven student debt is taxable unless another exclusion applies, such as insolvency or public service loan forgiveness.
+Employers can pay up to \$5,250 a year of an employee's student loan principal or interest tax-free through an educational assistance program (§127). OBBBA made this permanent, with the \$5,250 indexed after 2026 (\$5,400 for 2027). Loans discharged because of the student's death or total and permanent disability are permanently excluded from income. The broader exclusion for other student loan discharges in 2021 through 2025 has expired, so most other forgiven student debt is taxable unless another exclusion applies, such as insolvency or public service loan forgiveness.
 
 ### Grants and Scholarships
 
@@ -212,7 +212,7 @@ Insurance planning questions focus on what each type of policy is for and how it
 | **Whole (permanent) life** | Lifetime coverage; higher premiums; builds cash value that grows tax-deferred |
 | **Death benefit** | Generally received **income tax-free** by the beneficiary under §101(a) |
 | **Cash value** | Withdrawals are tax-free up to the owner's basis (premiums paid); policy loans are not taxable unless the policy lapses with a loan outstanding |
-| **Estate tax** | Proceeds are included in the insured's gross estate if the insured held any incidents of ownership or the estate is the beneficiary |
+| **Estate tax** | Proceeds are included in the insured's gross estate if the insured held any incidents of ownership (such as the right to change the beneficiary or borrow against the policy) or the estate is the beneficiary |
 
 Who owns the policy matters. Transferring a policy to an irrevocable life insurance trust keeps the proceeds out of the insured's estate, provided the insured survives the transfer by three years. Business owners also need to watch their buy-sell agreements. In *Connelly v. United States* (2024), the Supreme Court held that when a corporation owns life insurance to fund the redemption of a deceased shareholder's stock, the proceeds increase the corporation's value for estate tax, and the obligation to redeem the shares does not offset them. A cross-purchase agreement, in which the owners insure each other, keeps the proceeds out of the corporation's value.
 
@@ -236,7 +236,7 @@ Who owns the policy matters. Transferring a policy to an irrevocable life insura
 
 ## Legal Ownership of Assets and Beneficiary Designations
 
-How an asset is titled decides three things at death: who receives it, whether it goes through probate, and how much of it is included in the gross estate (and therefore gets a new basis). For 2026, the basic exclusion amount is \$15,000,000 per person, fixed by OBBBA for 2026 and indexed after that, and portability lets a surviving spouse use the deceased spouse's unused exclusion. With exclusions that large, most clients owe no estate tax, so ownership planning usually turns on income tax basis, probate, and making sure assets reach the intended people. The estate and gift tax system itself is covered in [Gift Taxation](/tcp/gift-taxation).
+How an asset is titled decides three things at death: who receives it, whether it goes through probate, and how much of it is included in the gross estate (and therefore gets a new basis). For 2026, the basic exclusion amount is \$15,000,000 per person, fixed by OBBBA for 2026 and indexed after that (\$15,480,000 for 2027), and portability lets a surviving spouse use the deceased spouse's unused exclusion. With exclusions that large, most clients owe no estate tax, so ownership planning usually turns on income tax basis, probate, and making sure assets reach the intended people. The estate and gift tax system itself is covered in [Gift Taxation](/tcp/gift-taxation).
 
 ### Forms of Ownership
 
@@ -280,7 +280,7 @@ A common planning mistake is failing to update beneficiary designations after ma
 
 | Topic | Key Concept |
 |---|---|
-| Traditional IRA | Deductible contributions if eligible; ordinary income on distribution; RMDs from age 73 |
+| Traditional IRA | Deductible contributions if eligible; ordinary income on distribution; RMDs from age 73 (75 if born in 1960 or later) |
 | Roth IRA | After-tax contributions; tax-free qualified distributions; no lifetime RMDs |
 | 401(k) | Higher limits than IRAs; employer match; traditional and Roth options, with no lifetime RMDs for Roth 401(k)s |
 | Annuities | Tax-deferred growth; earnings first on withdrawals; exclusion ratio on annuity payments |

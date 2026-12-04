@@ -2,7 +2,7 @@
 
 A sale at a modern company does not get typed into a journal. Someone enters an order, and the system takes it from there: it checks credit, reserves inventory, triggers shipping, creates an invoice, and posts revenue, receivables, and cost of goods sold to the general ledger. The systems that do this work are **enterprise resource planning (ERP) systems** and **accounting information systems (AIS)**. Because so much of the accounting happens inside them, a CPA has to understand how they are built, what other systems feed them, and which controls keep their processing complete and accurate.
 
-This chapter describes ERP systems and the business processes an AIS supports, then the other systems that exchange data with them, including electronic data interchange and blockchain. It then covers controls over processing integrity, how to reconcile an actual process to its documentation, and ways to improve an AIS. The exam tests this topic at every skill level, up to detecting processing integrity deficiencies in a SOC 2® engagement.
+This chapter describes ERP systems and the business processes an AIS supports, then the other systems that exchange data with them, including electronic data interchange and blockchain. It then covers controls over processing integrity, summarizes how an actual process is reconciled to its documentation (taught in full in [Business Process Models](../data-management/business-process-models.md)), and describes ways to improve an AIS. The exam tests this topic at all three skill levels ISC uses, from summarizing what these systems do up to detecting processing integrity deficiencies in a SOC 2® engagement.
 
 ---
 
@@ -62,9 +62,9 @@ Every one of these connections is an **interface**, and interfaces are control p
 
 ### Electronic Data Interchange (EDI)
 
-**Electronic data interchange (EDI)** is the computer-to-computer exchange of business documents, such as purchase orders, invoices, shipping notices, and payment remittances, between trading partners in a standard format. Because the format is standard, the receiving system can process the document without anyone re-entering it. Partners connect directly over the internet or through a third-party network provider.
+**Electronic data interchange (EDI)** is the computer-to-computer exchange of business documents, such as purchase orders, invoices, shipping notices, and payment remittances, between trading partners in a standard format. Because the format is standard, the receiving system can process the document without anyone re-entering it. Partners connect directly over the internet or through a third-party network provider called a **value-added network (VAN)**, which receives, stores, and forwards each partner's documents.
 
-EDI speeds up the order-to-cash and purchase-to-pay cycles and removes keying errors. It also removes the paper trail and lets transactions flow with little human review, so the risks are unauthorized or fictitious transactions, transmission errors, and duplicate processing. Common controls are a **trading partner agreement** that sets out each party's responsibilities, authentication of each partner, encryption in transit, acknowledgments confirming each transmission was received, edit checks on incoming documents, and logs of all transactions sent and received.
+EDI speeds up the order-to-cash (selling and collecting) and purchase-to-pay (buying and paying) cycles and removes keying errors. It also removes the paper trail and lets transactions flow with little human review, so the risks are unauthorized or fictitious transactions, transmission errors, and duplicate processing. Common controls are a **trading partner agreement** that sets out each party's responsibilities, authentication of each partner, encryption in transit, acknowledgments confirming each transmission was received, edit checks on incoming documents, and logs of all transactions sent and received.
 
 **Example:** **Polar Inc.** sends purchase orders to **Bear Co.** by EDI, and each order automatically becomes a sales order in Bear Co.'s ERP system. Bear Co.'s system checks every incoming order against its customer master file and approved price list, sends Polar Inc. an acknowledgment, and compares the day's count of orders received with the count Polar Inc. reports sending.
 
@@ -74,9 +74,9 @@ A **blockchain** is a ledger that is shared across a network of participants (ca
 
 For the exam, see blockchain as one more system that exchanges data with the ERP and accounting systems. A company might track inventory across its supply chain on a shared blockchain, settle payments on one, or hold digital assets recorded on one. The ERP system receives data from the blockchain, or sends data to it, through an interface. The blockchain does not replace the company's own books. The entity still records its transactions in its general ledger, and the same interface questions apply: is the data coming from the blockchain complete and accurate, does it reconcile to the ledger, and who controls the private keys that authorize transactions?
 
-:::note[Testing before January 1, 2027?]
+:::note[Removed for 2027]
 
-The 2026 Blueprint also asked candidates to explain how the COSO internal control framework can be used to evaluate blockchain risks in financial reporting, based on COSO's *Blockchain and Internal Control: The COSO Perspective*. The 2027 Blueprint removed that task. If you test in 2026, be ready to apply the five COSO components to blockchain risks such as smart contract errors, private key management, and reconciling on-chain records to the general ledger.
+The 2026 Blueprint also asked candidates to explain how the COSO internal control framework can be used to evaluate blockchain risks in financial reporting, based on COSO's *Blockchain and Internal Control: The COSO Perspective*. The 2027 Blueprint removed both that task and the publication, and the last ISC window under the 2026 Blueprint closed on October 31, 2026. If older review materials walk you through applying the five COSO components to blockchain, you can skip that material. What remains is recognizing blockchain as a system that exchanges data with the ERP system, and the interface questions above.
 
 :::
 
@@ -105,6 +105,8 @@ Input validation deserves special attention because errors are cheapest to stop 
 | **Batch totals** | Compares control totals (record counts, dollar totals, hash totals) before and after processing | The total of invoices entered must equal the batch control total |
 | **Duplicate check** | Rejects a transaction already entered | The system refuses a second payment of the same invoice number |
 
+A **hash total** is the sum of a field that has no meaning as a total, such as vendor or employee numbers. Nobody uses the figure itself; it exists only so that a record added, dropped, or altered between two points changes the total and shows up.
+
 ### Processing Integrity in a SOC 2® Engagement
 
 In a SOC 2® engagement that includes processing integrity, the service auditor evaluates the service organization's controls against five additional criteria, on top of the common criteria that apply to every SOC 2® engagement:
@@ -117,29 +119,13 @@ In a SOC 2® engagement that includes processing integrity, the service auditor 
 | **PI1.4** | Output is delivered completely, accurately, and on time, in line with specifications |
 | **PI1.5** | Inputs, items in processing, and outputs are stored completely and accurately |
 
-The service auditor looks for two kinds of problems. A **design deficiency** exists when a needed control is missing, or when the control would not meet the criterion even if performed exactly as designed. An **operating deviation** exists when a well-designed control was not performed, or was performed incorrectly, during the period. The test is simple: if the control worked perfectly every time, would it address the risk? If not, the design is deficient. If it would, but it did not always work, the operation deviated.
-
-**Example:** **Sloth Security** runs a billing platform for its customers and has a SOC 2® report that covers processing integrity. Its documented procedure says that any batch of usage records that fails to reconcile to the source system is held until an analyst resolves the difference. The service auditor finds that the platform has no reconciliation at all for one data feed added during the year (a design deficiency for that feed), and that in 3 of 25 sampled batches from the other feeds, an unreconciled batch was released without review (an operating deviation).
+The input, processing, and output controls above are the controls a service auditor maps to these criteria. Each finding is either a **design deficiency** (a needed control is missing, or would not meet the criterion even if performed perfectly, such as a data feed with no reconciliation at all) or an **operating deviation** (a suitably designed control that was not performed as designed, such as an unreconciled batch released without review). [Evaluating SOC 2® Controls](../soc-engagements/evaluating-soc-2-controls.md) explains how to tell the two apart and how a finding reaches the report, and its [processing integrity case](../soc-engagements/evaluating-soc-2-controls.md#case-1-processing-integrity) follows a bank feed import check that could not detect files that never arrived.
 
 ---
 
 ## Reconciling Actual Processes to Documented Procedures
 
-Organizations document their processes in three common forms: **flowcharts**, which show the steps, decision points, and document flows; **business process diagrams**, often drawn in the standard Business Process Model and Notation (BPMN); and **narratives**, which describe the steps, controls, and people in words. The blueprint asks you to reconcile what actually happens in a key process to what the documentation says should happen.
-
-The tool for this is a **walkthrough**. The auditor typically:
-
-1. Selects one transaction from the process.
-2. Traces it from initiation through processing, recording, and reporting.
-3. Asks the people who perform each step what they do and which controls they apply, and inspects the evidence.
-4. Compares each observed step, document, and tool with the documented procedure.
-5. Notes where they differ.
-
-Differences come in three kinds. The process may skip or alter a documented control (a deviation). The documentation may lack a control the process needs (a design gap). Or the process may have changed without approval, so the documentation is simply out of date.
-
-**Example:** During a walkthrough of **Bear Co.**'s purchasing process, the auditor watches a purchasing agent approve a \$7,500 order on her own authority, even though the flowchart requires a manager's approval for orders over \$5,000. That is a deviation from a documented control. The auditor also notices that neither the flowchart nor the actual process compares vendor invoices with receiving reports before payment, so Bear Co. could pay for goods it never received. That is a design gap.
-
-A walkthrough shows how a process works and whether a control has been implemented. It does not, by itself, show that the control operated throughout a period; that takes testing a sample over the period. The [Data Management](../data-management/data-management.md) chapter covers how to read a business process model to find improvements.
+Organizations document their processes as **flowcharts**, **business process diagrams** (often in the standard Business Process Model and Notation, BPMN), and **narratives** that describe the steps, controls, and people in words, and the blueprint asks you to reconcile what actually happens in a key process to what that documentation says. The tool is a **walkthrough**: trace a transaction from initiation through processing, recording, and reporting, and compare each observed step, document, person, and tool with the documentation. Each difference is then sorted as out-of-date documentation, an inefficient step, a control missing from the design, or a documented control that was not performed (a deviation), and a walkthrough shows only that a control is implemented, not that it operated throughout a period. The [Business Process Models](../data-management/business-process-models.md#reconciling-the-observed-process-to-the-documented-process) chapter explains the method and works a full purchase-to-pay case.
 
 ---
 
@@ -149,9 +135,13 @@ The blueprint also asks you to determine changes that would improve how an AIS p
 
 **Robotic process automation (RPA)** uses software "bots" to perform repetitive, rule-based tasks that people used to do by hand: matching invoices to purchase orders and receiving reports, comparing bank transactions to the ledger, posting recurring journal entries, or compiling standard reports. Bots work quickly, around the clock, and consistently, and they log what they do. The catch is that a bot automates whatever process it is given, flaws included. Bots also break when the systems they read from change, and each bot needs its own credentials, which should carry only the access the task requires. So RPA needs controls of its own: change management over the bot's logic, monitoring of its output, and least-privilege access.
 
+**Example:** **Grizzly Inc.**'s accounts payable clerks match 2,000 vendor invoices a month to purchase orders and receiving reports by hand, at about 6 minutes each, or 200 hours a month. The work follows fixed rules and draws on stable systems, so it suits RPA. A bot matches the invoices that agree and routes the rest to a clerk. If 90% match automatically, the clerks review only 200 exceptions a month, about 20 hours of work. Grizzly Inc. should also add the bot's own controls: approval and testing of its matching rules, a clerk who works the exception queue every day, and a bot account that can match invoices but cannot approve payments.
+
 **Outsourcing** moves a process, such as payroll or IT hosting, to a service organization. It can lower costs and bring in specialized skills, but the entity keeps responsibility for the process. It will need the provider's SOC report to understand the provider's controls, and it must perform the complementary user entity controls the report assumes.
 
 **System changes** such as upgrading or replacing an AIS can improve integration and automate controls. They also bring conversion risk, which the [Change Management](./change-management.md) chapter covers.
+
+Often the cheapest improvement is none of these: removing a step that adds nothing, or turning on features the ERP system already has, such as automatic matching and workflow approval. The [Polar Inc. case](../data-management/business-process-models.md#case-polar-inc-purchase-to-pay) in Business Process Models compares RPA, ERP configuration, and outsourcing for an accounts payable process, with their costs and the controls each needs.
 
 ---
 
@@ -163,8 +153,8 @@ The blueprint also asks you to determine changes that would improve how an AIS p
 | AIS business processes | Sales, collections, purchasing, disbursements, payroll, production, treasury, fixed assets, and reporting |
 | Interacting systems | EDI, blockchain, banks, e-commerce, and other systems connect through interfaces that need completeness and accuracy controls |
 | Processing integrity | Input, processing, and output controls; in SOC 2®, criteria PI1.1-PI1.5 |
-| Design vs. operation | A design deficiency fails even if performed perfectly; an operating deviation is a good control not performed as designed |
-| Walkthroughs | Trace one transaction and compare each step with the documentation |
+| Design vs. operation | A design deficiency fails even if performed perfectly; an operating deviation is a good control not performed as designed; see [Evaluating SOC 2® Controls](../soc-engagements/evaluating-soc-2-controls.md) |
+| Walkthroughs | Trace a transaction, compare each step with the documentation, and classify the differences; see [Business Process Models](../data-management/business-process-models.md) |
 | Improving an AIS | RPA, outsourcing, and system changes, each with its own control needs |
 
 ---

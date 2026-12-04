@@ -29,6 +29,7 @@ In establishing the strategy, the auditor considers:
 - **Significant factors**: materiality, areas of higher risk, and significant changes in the entity, its industry, or its reporting
 - **Preliminary activities and prior knowledge**: the results of the preliminary engagement activities and knowledge from other work for the entity
 - **Resources**: which team members and specialists to assign, when the work will be done, how much time each area needs, and how the team will be directed, supervised, and reviewed
+- **Work of others**: whether the team will use the work of the internal audit function, an auditor's specialist, or other audit firms, which affects the staffing, timing, and budget (see [Using the Work of Others](../audit-evidence-and-procedures/using-the-work-of-others.md))
 
 ### Audit Plan
 
@@ -156,7 +157,7 @@ Questions often ask you to match a procedure to the assertion it addresses. Conf
 | Topic | Key Takeaway |
 |---|---|
 | **Preliminary activities** | Acceptance or continuance, ethics and independence, terms of the engagement |
-| **Overall audit strategy** | Scope, reporting objectives, significant factors, and resources |
+| **Overall audit strategy** | Scope, reporting objectives, significant factors, resources, and the work of others |
 | **Audit plan** | Nature, timing, and extent of risk assessment and further procedures |
 | **Planning materials** | Update the prior-year plan for changes; client assistance request list; time budget |
 | **Engagement partner** | Overall responsibility for managing and achieving quality (SAS 146; AS 1000) |

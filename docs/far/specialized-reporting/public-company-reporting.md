@@ -4,13 +4,13 @@ A company whose securities trade publicly in the United States takes on a contin
 
 ## The SEC's Role
 
-The SEC has statutory authority to set accounting standards for public companies, but it has long relied on the Financial Accounting Standards Board (FASB) to set them. What the SEC does set is **reporting and disclosure** requirements. **Regulation S-X** governs the form and content of the financial statements in SEC filings, and **Regulation S-K** governs the other disclosures, such as the description of the business, risk factors, and management's discussion and analysis.
+The SEC has statutory authority to set accounting standards for public companies, but it has long relied on the Financial Accounting Standards Board (FASB) to set them. What the SEC does set is **reporting and disclosure** requirements. **Regulation S-X** governs the form and content of the financial statements in SEC filings, and **Regulation S-K** governs the other disclosures, such as the description of the business, risk factors, and management's discussion and analysis. The detailed requirements of the two regulations, XBRL tagging, and segment reporting are tested in BAR; see the BAR [Public Company Reporting Topics](../../bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics.md) chapter.
 
 ---
 
 ## Filer Categories
 
-The SEC classifies registrants into three filer categories based on **public float**, the market value of voting and nonvoting common equity held by nonaffiliates. The category determines filing deadlines and whether the auditor must attest to internal control.
+The SEC classifies registrants into three filer categories based on **public float**, the market value of voting and nonvoting common equity held by nonaffiliates, measured on the last business day of the company's second fiscal quarter. The category determines filing deadlines and whether the auditor must attest to internal control.
 
 | Filer Type | Public Float |
 |---|---|
@@ -18,21 +18,23 @@ The SEC classifies registrants into three filer categories based on **public flo
 | **Accelerated Filer** | ≥ \$75 million but < \$700 million |
 | **Non-Accelerated Filer** | < \$75 million |
 
-A **smaller reporting company (SRC)** has public float below \$250 million, or annual revenue below \$100 million with public float below \$700 million. SRC status is separate from filer category and allows scaled-down disclosures.
+A **smaller reporting company (SRC)** has public float below \$250 million, or annual revenue below \$100 million with public float below \$700 million. SRC status is separate from filer category and allows scaled-down disclosures. The two overlap in one way: a company that qualifies as an SRC under the revenue test (annual revenue below \$100 million) is a non-accelerated filer even if its public float is \$75 million or more.
+
+Two SEC proposals from May 2026 would change this picture. One would collapse the filer categories into two (large accelerated filers, with a \$2 billion public float threshold, and non-accelerated filers), and the other would let companies file a semiannual report on a new Form 10-S instead of quarterly 10-Qs. As of late 2026 neither has been adopted, and proposals are not tested, so learn the current rules in this chapter.
 
 ---
 
 ## Form 10-K (Annual Report)
 
-The **Form 10-K** is the annual report filed with the SEC. It gives a complete picture of the company for the fiscal year, including its business and risk factors, its audited financial statements, and management's report on internal control over financial reporting (ICFR). Management's ICFR report is required of all filers. The auditor's attestation on ICFR is required only for accelerated and large accelerated filers. The 10-K also includes a cybersecurity section describing the company's processes for managing cybersecurity risk and the roles of the board and management in overseeing it.
+The **Form 10-K** is the annual report filed with the SEC. It gives a complete picture of the company for the fiscal year, including its business and risk factors, its audited financial statements, and management's report on internal control over financial reporting (ICFR). Management's ICFR report is required of all filers (a newly public company is exempt in its first 10-K). The auditor's attestation on ICFR is required only for accelerated and large accelerated filers, and emerging growth companies are exempt. The 10-K also includes a cybersecurity section describing the company's processes for managing cybersecurity risk and the roles of the board and management in overseeing it.
 
 FAR focuses on three items in **Part II** of the 10-K:
 
 | Item | Title | What It Contains |
 |---|---|---|
 | **Item 7** | Management's Discussion and Analysis of Financial Condition and Results of Operations (MD&A) | Management's explanation of the results of operations, liquidity, and capital resources, including known trends, uncertainties, and critical accounting estimates |
-| **Item 7A** | Quantitative and Qualitative Disclosures About Market Risk | The company's exposure to market risks such as interest rates, foreign currency exchange rates, commodity prices, and equity prices, and how it manages them |
-| **Item 8** | Financial Statements and Supplementary Data | The audited financial statements and notes (balance sheet, income statement, statement of comprehensive income, statement of cash flows, and statement of stockholders' equity) and the independent auditor's report |
+| **Item 7A** | Quantitative and Qualitative Disclosures About Market Risk | The company's exposure to market risks such as interest rates, foreign currency exchange rates, commodity prices, and equity prices, and how it manages them (smaller reporting companies may omit this item) |
+| **Item 8** | Financial Statements and Supplementary Data | The audited financial statements and notes (balance sheet, income statement, statement of comprehensive income, statement of cash flows, and statement of stockholders' equity) and the independent auditor's report. Balance sheets are presented for two years and the other statements generally for three (two for smaller reporting companies) |
 
 The SEC eliminated the former requirement for a five-year table of selected financial data in 2021.
 
@@ -54,7 +56,7 @@ FAR focuses on the first three items in **Part I** of the 10-Q:
 
 | Item | Title | What It Contains |
 |---|---|---|
-| **Item 1** | Financial Statements | Condensed interim financial statements: balance sheet, income statement, statement of cash flows, and an analysis of changes in stockholders' equity, with comparative periods and notes |
+| **Item 1** | Financial Statements | Condensed interim financial statements: balance sheet, income statement, statement of comprehensive income, statement of cash flows, and an analysis of changes in stockholders' equity, with comparative periods and notes |
 | **Item 2** | Management's Discussion and Analysis of Financial Condition and Results of Operations | Interim MD&A, focused on material changes since the last annual report |
 | **Item 3** | Quantitative and Qualitative Disclosures About Market Risk | Material changes in market risk since the last 10-K |
 
@@ -65,6 +67,8 @@ Part II of the 10-Q covers other information, such as legal proceedings and mate
 | Large Accelerated Filer | **40 days**                |
 | Accelerated Filer       | **40 days**                |
 | Non-Accelerated Filer   | **45 days**                |
+
+The interim statements in Item 1 follow ASC 270, which treats each quarter as an **integral part of the year** rather than a stand-alone period. Most revenues and expenses are recognized just as they would be in the annual statements, but costs that benefit the whole year, such as annual property taxes, may be spread across the quarters, and each quarter's income tax expense applies the **estimated annual effective tax rate** to year-to-date pretax income.
 
 Coming change: ASU 2025-11, eligible for testing January 1, 2028, gives a complete list of the disclosures required in interim financial statements and adds a principle that interim reports disclose events since the last annual period that have a material effect on the entity.
 
@@ -114,7 +118,7 @@ Start with **net income** and subtract the dividends that belong to preferred sh
 | **Cumulative preferred** | Subtract the **current year's dividend** whether or not it was declared (prior-year dividends in arrears are not subtracted again) |
 | **Noncumulative preferred** | Subtract dividends **only if declared** |
 
-The cumulative rule is the most commonly tested nuance. A cumulative preferred dividend that the board skipped is still owed to preferred shareholders before common shareholders get anything, so it reduces income available to common shareholders this year.
+The cumulative rule is the most commonly tested nuance. A cumulative preferred dividend that the board skipped is still owed to preferred shareholders before common shareholders get anything, so it reduces income available to common shareholders this year. Dividends paid in additional preferred shares (paid-in-kind, or PIK, dividends) are subtracted the same way; under ASU 2026-01, effective in 2027, they are measured at the stated PIK rate times the liquidation preference.
 
 ### Denominator: Weighted Average Shares Outstanding
 
@@ -212,7 +216,7 @@ $$
 \text{Incremental EPS} = \frac{\text{Increase in Numerator}}{\text{Increase in Denominator}}
 $$
 
-If an entity reports a **loss from continuing operations**, every potential common share is antidilutive, so diluted EPS equals basic EPS.
+The test always uses **income from continuing operations** (after preferred dividends) as the benchmark, called the control number, even when the entity also reports discontinued operations. So if an entity reports a **loss from continuing operations**, every potential common share is antidilutive and diluted EPS equals basic EPS on every line, even if a gain on discontinued operations makes net income positive.
 
 Sloth Security has income available to common shareholders of \$400,000 and 100,000 weighted average shares, so basic EPS is \$4.00. It has three potentially dilutive securities:
 

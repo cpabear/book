@@ -31,10 +31,9 @@ A **recognized** (Type I, or adjusting) subsequent event provides **additional e
 
 | Event | Why It Is Type I |
 |---|---|
-| Settlement of a lawsuit filed before year-end | The obligation existed at the balance sheet date |
+| Settlement of a lawsuit over an event that occurred before year-end | The obligation existed at the balance sheet date |
 | Customer bankruptcy caused by financial difficulty that existed at year-end | The receivable was already impaired |
 | Sale of inventory below cost, confirming a net realizable value (NRV) write-down | The decline in value existed at year-end |
-| Resolution of a tax dispute about a prior-year position | The tax position existed at year-end |
 
 Bear Co.'s fiscal year ends December 31. On February 10, before the financial statements are issued, a court rules that Bear Co. must pay \$250,000 to settle a lawsuit filed in October. Bear Co. had accrued \$150,000 at year-end.
 
@@ -44,6 +43,8 @@ Because the lawsuit existed at December 31, this is a **Type I event**. Bear Co.
 Dr. Loss from litigation[lo]  100,000
     Cr. Estimated liability[l]        100,000
 ```
+
+What matters is when the event behind the claim happened, not when the suit was filed. A December accident that leads to a suit filed in January is still a Type I event.
 
 ---
 
@@ -57,8 +58,12 @@ A **nonrecognized** (Type II, or nonadjusting) subsequent event provides evidenc
 | Issuance of debt or equity after year-end | New financing activity |
 | Loss from a fire or natural disaster after year-end | New event, not a condition at year-end |
 | Customer bankruptcy caused by an event after year-end (for example, a fire) | New condition arising after the balance sheet date |
+| Lawsuit over an accident that occurred after year-end | The event behind the claim arose after the balance sheet date |
 | Decline in the market value of investments after year-end | New market conditions |
 | Stock split or stock dividend declared after year-end | New corporate action |
+| Settlement of an uncertain tax position, or a change in tax law enacted after year-end | Income taxes follow a special rule (see below) |
+
+Income taxes are the trap in this list. A tax dispute about a prior-year position existed at year-end, so it looks like a Type I event. But ASC 740 measures tax positions and deferred taxes using the facts and the tax law in effect at the balance sheet date, and it records later changes in the period they occur. A settlement with the tax authority after year-end, or a new tax rate enacted after year-end, is therefore not recognized in the year-end statements; it is disclosed if significant.
 
 On January 25, a fire destroys Polar Co.'s main warehouse, an uninsured loss of \$2,000,000. Polar Co.'s fiscal year ends December 31, and the financial statements have not yet been issued. The fire did not relate to conditions at December 31, so this is a **Type II event**. Polar Co. does **not** adjust its statements, but it **discloses** the event:
 

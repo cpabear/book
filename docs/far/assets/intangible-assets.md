@@ -161,7 +161,7 @@ Two categories of cost look like they create long-term benefits but are expensed
 
 ## Crypto Assets
 
-A **crypto asset** (such as bitcoin or ether) is a digital asset recorded on a blockchain. Because it is not cash, a financial instrument, or tangible property, it is an **intangible asset**. Under ASC 350-60, a crypto asset is measured at **fair value**, with changes recognized in **net income**, when it meets **all** of the following conditions:
+A **crypto asset** (such as bitcoin or ether) is a digital asset recorded on a blockchain. Because it is not cash, a financial instrument, or tangible property, it is an **intangible asset**. Under ASC 350-60, added by ASU 2023-08 and eligible for testing since January 1, 2025, a crypto asset is measured at **fair value**, with changes recognized in **net income**, when it meets **all** of the following conditions:
 
 1. It meets the definition of an intangible asset.
 2. It does **not** give the holder enforceable rights to underlying goods, services, or other assets.

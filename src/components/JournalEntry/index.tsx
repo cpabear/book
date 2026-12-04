@@ -23,6 +23,7 @@ const ACCOUNT_TYPES = {
   oci: "Other comprehensive income",
   // Temporary accounts that collect amounts and are then closed out
   clr: "Clearing account",
+  var: "Variance account",
   // State and local governments (GASB)
   do: "Deferred outflow of resources",
   di: "Deferred inflow of resources",

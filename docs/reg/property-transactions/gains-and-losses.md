@@ -47,7 +47,7 @@ A **capital asset** is defined by exclusion: every asset a taxpayer holds is a c
 | Inventory and property held for sale to customers | Merchandise in a store |
 | Accounts and notes receivable from sales or services | Amounts customers owe |
 | Depreciable property and real property used in a trade or business | Equipment and buildings (these are **§1231 assets**) |
-| Copyrights and artistic works held by the person who created them | A novel held by its author |
+| Copyrights, artistic works, and (since 2018) patents and inventions held by the person who created them | A novel held by its author |
 | Supplies used in a trade or business | Office supplies |
 
 Business property used for more than a year (§1231 property) is not a capital asset, but a net §1231 gain for the year is taxed as a long-term capital gain, while a net §1231 loss is fully deductible as an ordinary loss.
@@ -85,7 +85,7 @@ A **digital asset** is a digital representation of value recorded on a cryptogra
 
 Buying a digital asset with dollars, simply holding it, and moving it between one's own wallets or accounts are **not** taxable events. Exchanges of digital assets do not qualify for like-kind treatment, because §1031 applies only to real property. Digital assets received as **payment** for services or as mining or staking rewards are ordinary income at their FMV when received; that amount becomes their basis.
 
-**Reporting.** Brokers, such as custodial trading platforms, report sales of digital assets on **Form 1099-DA**. They report **gross proceeds** for sales on or after January 1, 2025, and also report **basis** for sales on or after January 1, 2026 of assets acquired in the account on or after that date. The taxpayer reports each sale on **Form 8949**, which has separate boxes for transactions reported on Form 1099-DA, and carries the totals to **Schedule D**. Form 1040 also asks every filer whether they received or disposed of any digital asset during the year.
+**Reporting.** Brokers, such as custodial trading platforms, report sales of digital assets on **Form 1099-DA**. They report **gross proceeds** for sales on or after January 1, 2025, and also report **basis** for sales on or after January 1, 2026 of assets acquired in the account on or after that date. The taxpayer reports each sale on **Form 8949**, which has separate boxes for digital asset transactions (whether or not a Form 1099-DA was received), and carries the totals to **Schedule D**. Form 1040 also asks every filer whether they received or disposed of any digital asset during the year.
 
 > **Example:** In March 2025, Derek buys 2 units of a cryptocurrency for \$8,000, including fees, so each unit has a \$4,000 basis. In June 2026, he exchanges 1 unit for an NFT worth \$6,500. The exchange is a taxable disposition. Derek has a **long-term** capital gain of \$6,500 - \$4,000 = **\$2,500**, because he held the unit for more than a year. His basis in the NFT is \$6,500, and its holding period starts the day after the exchange.
 
@@ -107,7 +107,7 @@ Short-term capital gains are taxed at **ordinary income rates**. Long-term capit
 
 Higher-income taxpayers may also owe the **3.8% net investment income tax** on capital gains and other investment income.
 
-Gain on **qualified small business stock** held by an individual may be partly or fully excluded under §1202. For stock acquired after July 4, 2025, the exclusion is 50% after 3 years, 75% after 4 years, and 100% after 5 years.
+Gain on **qualified small business stock** held by an individual may be partly or fully excluded under §1202. For stock acquired after July 4, 2025, the exclusion is 50% after 3 years, 75% after 4 years, and 100% after 5 years, and the taxable part of a partial exclusion is taxed at up to 28%. Stock acquired after September 27, 2010 and before July 5, 2025 qualifies only if held more than 5 years, and then its gain is fully excluded. Either way, the exclusion is capped per issuing corporation.
 
 ### Netting Gains and Losses
 
@@ -190,6 +190,8 @@ The buyer takes a cost basis. If the buyer later sells to an unrelated party at 
 >
 > - If Priya later sells the land to an unrelated buyer for \$90,000, her realized gain is \$30,000. She offsets it with Marcus's \$20,000 disallowed loss and reports a **\$10,000 gain**.
 > - If she sells for \$65,000 instead, her \$5,000 gain is offset by \$5,000 of the disallowed loss, so she reports **no gain**. The other \$15,000 is lost permanently.
+
+TCP tests related-party transactions in more depth, including constructive ownership and imputed interest. See [Related Party Transactions](../../tcp/property-transactions/related-party-transactions.md).
 
 ### Personal-Use Property
 

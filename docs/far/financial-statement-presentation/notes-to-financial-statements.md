@@ -22,7 +22,7 @@ The policies note tells readers how the numbers were prepared. Under ASC 235, it
 | ---------------------------- | ----------------------------------------------------------------------------------- |
 | **Basis of presentation**    | Consolidation principles, fiscal year-end                                           |
 | **Revenue recognition**      | Performance obligations, timing of satisfaction, variable consideration             |
-| **Inventory**                | Cost flow method (first-in, first-out, last-in, first-out, or weighted average) and the measurement rule |
+| **Inventory**                | Cost flow method (FIFO, LIFO, or weighted average) and the measurement rule |
 | **Depreciation**             | Methods and useful lives                                                            |
 | **Income taxes**             | Deferred tax approach, uncertain tax positions                                      |
 | **Financial instruments**    | Classification, measurement, credit loss approach                                   |
@@ -78,6 +78,10 @@ The PP&E note shows balances by major class, accumulated depreciation, depreciat
 >
 > Depreciation expense was \$155,000 for the year ended December 31.
 
+### Long-Term Debt and Leases
+
+The debt note describes each significant borrowing (its interest rate, maturity, collateral, and covenants) and shows the combined **maturities of long-term debt for each of the five years** after the balance sheet date (ASC 470). If Polar Inc. owes \$500,000 on a note payable in five equal annual installments, its note shows \$100,000 maturing in each of the next five years, and the balance sheet should show \$100,000 as current. A lessee gives a similar **maturity analysis** of its lease liabilities (ASC 842): the undiscounted payments for each of the next five years and a total for the years after that, reconciled to the discounted lease liability on the balance sheet. The difference between the two totals is the interest still to be recognized.
+
 ### Fair Value Measurements
 
 For assets and liabilities measured at fair value, ASC 820 requires disclosure of where each measurement falls in the **fair value hierarchy**: Level 1 (unadjusted quoted prices in active markets for identical items), Level 2 (other observable inputs, such as quoted prices for similar items or yield curves), or Level 3 (unobservable inputs based on the entity's own assumptions).
@@ -86,7 +90,7 @@ For assets and liabilities measured at fair value, ASC 820 requires disclosure o
 > | ------------------------------------ | --------: | --------: | -------: | --------: |
 > | Trading securities                   | \$150,000 |           |          | \$150,000 |
 > | Available-for-sale (AFS) debt securities |       | \$200,000 |          | \$200,000 |
-> | Contingent consideration             |           |           | \$45,000 |  \$45,000 |
+> | Contingent consideration (liability) |           |           | \$45,000 |  \$45,000 |
 
 Level 3 measurements carry the most extra disclosure. For recurring Level 3 measurements, entities disclose the changes in the balance during the period (a full rollforward, for public entities), including transfers into and out of Level 3, and quantitative information about the significant unobservable inputs. The fair value measurement chapter covers the hierarchy in depth.
 
@@ -96,8 +100,8 @@ A **contingency** is an existing condition involving uncertainty about a possibl
 
 | Likelihood | Loss Contingency | Gain Contingency |
 |---|---|---|
-| **Probable** | Accrue if reasonably estimable, and disclose | Do not accrue; disclose, with care not to imply it will be realized |
-| **Reasonably possible** | Disclose only | Generally not disclosed |
+| **Probable** | Accrue if reasonably estimable, and disclose | Do not accrue; may disclose, with care not to imply it will be realized |
+| **Reasonably possible** | Disclose only | Do not accrue; may disclose, with the same care |
 | **Remote** | No disclosure required (except guarantees) | Not disclosed |
 
 Panda Industries is being sued for \$500,000, and its counsel believes an unfavorable outcome is reasonably possible but not probable. Panda records nothing and discloses the claim:
@@ -113,11 +117,11 @@ Dr. Loss from litigation[lo]     350,000
     Cr. Estimated liability from litigation[l]  350,000
 ```
 
-The current liabilities and contingencies chapter covers the recognition rules in full.
+[Contingencies and Commitments](../liabilities/contingencies-and-commitments.md) covers the recognition rules in full.
 
 ### Income Taxes (ASU 2023-09)
 
-The income tax note explains the gap between the statutory rate and the rate the company actually paid, and where the cash went. ASU 2023-09 expanded it substantially. It has been eligible for testing since January 1, 2025.
+The income tax note explains the gap between the statutory rate and the company's **effective tax rate** (income tax expense divided by pretax income), and where the cash paid for taxes went. ASU 2023-09 expanded it substantially. It has been eligible for testing since January 1, 2025.
 
 **All entities** must disclose, each year:
 
@@ -125,7 +129,7 @@ The income tax note explains the gap between the statutory rate and the rate the
 - Income (or loss) from continuing operations before tax, split between **domestic and foreign**
 - Income tax expense from continuing operations, split among **federal, state, and foreign**
 
-**Public business entities** must also present a tabular **rate reconciliation**, in both percentages and dollar amounts, from the tax computed at the statutory rate to reported income tax expense. It uses eight required categories: state and local income tax (net of the federal effect), foreign tax effects, the effect of changes in tax laws or rates enacted in the current period, the effect of cross-border tax laws, tax credits, changes in valuation allowances, nontaxable or nondeductible items, and changes in unrecognized tax benefits. Within those categories, any reconciling item equal to at least **5% of pretax income times the statutory rate** must be shown separately. Other entities describe the significant reconciling items qualitatively instead of in a table.
+**Public business entities** must also present a tabular **rate reconciliation**, in both percentages and dollar amounts, from the tax computed at the statutory rate to reported income tax expense. It uses eight required categories: state and local income tax (net of the federal effect), foreign tax effects, the effect of changes in tax laws or rates enacted in the current period, the effect of cross-border tax laws, tax credits, changes in valuation allowances, nontaxable or nondeductible items, and changes in unrecognized tax benefits. Any reconciling item equal to at least **5% of pretax income times the statutory rate** must be shown separately by its nature, including an item that falls outside the eight categories; smaller items outside the categories are grouped as other adjustments. Other entities describe the significant reconciling items qualitatively instead of in a table.
 
 Bear Co., a public business entity, has pretax income of \$1,000,000 and a 21% federal statutory rate, so the 5% threshold is \$10,500 (5% × \$210,000):
 
@@ -144,11 +148,11 @@ ASU 2023-09 also removed two older disclosures: the estimated range of reasonabl
 
 ### Expense Disaggregation (ASU 2024-03)
 
-Starting with annual periods beginning after December 15, 2026, a **public business entity** must add a tabular note that breaks each relevant income statement expense caption into purchases of inventory, employee compensation, depreciation, intangible asset amortization, and depletion, with a qualitative description of what remains, plus total selling expenses and the entity's definition of them. The face of the income statement does not change. ASU 2024-03 is eligible for testing starting January 1, 2027; the income statement chapter shows an example.
+Starting with annual periods beginning after December 15, 2026, a **public business entity** must add a tabular note that breaks each relevant income statement expense caption into purchases of inventory, employee compensation, depreciation, intangible asset amortization, and depletion, with a qualitative description of what remains, plus total selling expenses and the entity's definition of them. The face of the income statement does not change. ASU 2024-03 is eligible for testing starting January 1, 2027; the [income statement](./income-statement.md) chapter shows an example.
 
 ### Segments
 
-Public entities report information about their **operating segments** under ASC 280: components whose operating results are regularly reviewed by the chief operating decision maker (CODM). Since ASU 2023-07, each reportable segment's note includes the **significant segment expenses** regularly provided to the CODM, along with segment revenue, profit or loss, and assets. Segment reporting is tested mainly in BAR.
+Public entities report information about their **operating segments** under ASC 280: components whose operating results are regularly reviewed by the chief operating decision maker (CODM). Since ASU 2023-07, each reportable segment's note includes the **significant segment expenses** regularly provided to the CODM, along with segment revenue, profit or loss, and assets. The FAR blueprint does not list segment reporting; it is tested in BAR, and the BAR [Public Company Reporting Topics](../../bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics.md) chapter covers it.
 
 ### Related Parties
 
@@ -176,7 +180,7 @@ ASC 275 requires four kinds of disclosure that help readers judge how exposed th
 
 ## Subsequent Events (ASC 855)
 
-Subsequent events occur **after the balance sheet date** but **before the financial statements are issued** (or available to be issued), and the notes disclose the date through which they were evaluated. The key question is whether the condition **existed at the balance sheet date**:
+Subsequent events occur **after the balance sheet date** but **before the financial statements are issued** (or available to be issued). An entity that is not an SEC filer also discloses the date through which it evaluated them. The key question is whether the condition **existed at the balance sheet date**:
 
 | Type | Description | Treatment |
 | --- | --- | --- |
@@ -191,7 +195,7 @@ If Grizzly Inc.'s main warehouse burns down on January 25, an estimated \$2,000,
 
 Because the notes and the statements describe the same facts, they must agree, and a common simulation asks you to find where they do not. Work through the notes with the statements beside you:
 
-- **Tie the numbers.** Totals in the notes (inventory components, PP&E by class, debt maturities, the fair value table) should equal the related balance sheet lines. Depreciation expense in the PP&E note should match the expense in the income statement and the add-back in the statement of cash flows.
+- **Tie the numbers.** Totals in the notes (inventory components, PP&E by class, debt maturities, the fair value table) should equal the related balance sheet lines, and next year's debt maturities should equal the current portion of long-term debt. Depreciation expense in the PP&E note should match the expense in the income statement and the add-back in the statement of cash flows.
 - **Check the policies against the accounting.** If Note 1 says inventory is costed on FIFO, the inventory amounts should reflect FIFO. If it says an expedient was elected, the numbers should reflect that election.
 - **Look for omissions.** A probable, estimable loss that is disclosed but not accrued, a missing use-of-estimates statement, or a known concentration that is not disclosed are all errors to correct.
 - **Check classification language.** A note that describes debt as callable because of a covenant violation is inconsistent with a balance sheet that shows the debt as noncurrent, unless a qualifying waiver is also described.

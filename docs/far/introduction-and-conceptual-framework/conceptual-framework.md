@@ -16,7 +16,7 @@ The framework is set out in **Statements of Financial Accounting Concepts (SFACs
 
 Two further chapters address presentation (Chapter 7) and notes to financial statements (Chapter 8).
 
-Concepts Statements are **not** authoritative GAAP (generally accepted accounting principles). The FASB has also removed references to them from the Codification itself (ASU 2024-02), which underlines that they guide standard setting rather than govern individual transactions.
+Concepts Statements are **not** authoritative GAAP (generally accepted accounting principles). The FASB has also removed references to them from the Codification itself (ASU 2024-02), which underlines that they guide standard setting rather than govern individual transactions. They are still testable: the FAR blueprint lists the FASB Concepts Statements among its references.
 
 ---
 
@@ -58,7 +58,7 @@ graph LR
 
 Information is **relevant** if it can make a difference in a user's decision. It does so by having **predictive value** (it helps users form expectations about future outcomes), **confirmatory value** (it gives feedback on earlier evaluations), or both.
 
-**Materiality** is an entity-specific aspect of relevance. Information is material if omitting or misstating it could influence users' decisions. Because materiality depends on the entity's own circumstances, there is no universal dollar threshold: an amount that is material for a small company like Kodiak Partners may be immaterial for a large public company.
+**Materiality** is discussed alongside relevance, because both turn on what makes a difference to a decision maker, but the two can be distinguished: relevance is about what type of information is useful, while materiality is entity specific. Under Chapter 3 as amended in 2018, an omission or misstatement is material if, in light of the surrounding circumstances, its size makes it probable that the judgment of a reasonable person relying on the report would have been changed or influenced by including or correcting it. Because materiality depends on the entity's own circumstances, there is no universal dollar threshold: an amount that is material for a small company like Kodiak Partners may be immaterial for a large public company.
 
 ### Faithful Representation
 
@@ -99,12 +99,12 @@ These definitions replaced the SFAC No. 6 versions, which described assets and l
 
 | Element      | Definition |
 | ------------ | ---------- |
-| **Revenues** | Inflows or enhancements of assets (or settlements of liabilities) from delivering goods, rendering services, or other activities that constitute the entity's ongoing major or central operations |
-| **Expenses** | Outflows or using up of assets (or incurrences of liabilities) from delivering goods, rendering services, or carrying out other activities that constitute the entity's ongoing major or central operations |
-| **Gains**    | Increases in equity from peripheral or incidental transactions (not from revenues or investments by owners) |
-| **Losses**   | Decreases in equity from peripheral or incidental transactions (not from expenses or distributions to owners) |
+| **Revenues** | Inflows or other enhancements of assets (or settlements of liabilities) from delivering or producing goods, rendering services, or carrying out other activities |
+| **Expenses** | Outflows or other using up of assets (or incurrences of liabilities) from delivering or producing goods, rendering services, or carrying out other activities |
+| **Gains**    | Increases in equity from transactions and other events and circumstances, except those that result from revenues or investments by owners |
+| **Losses**   | Decreases in equity from transactions and other events and circumstances, except those that result from expenses or distributions to owners |
 
-The difference between revenue and a gain is the nature of the activity, not the effect on net assets. For Bear Co., a retailer, selling merchandise produces **revenue**, while selling a delivery truck at a profit produces a **gain**.
+Chapter 4 dropped two phrases from the SFAC No. 6 definitions: "ongoing major or central operations" for revenues and expenses, and "peripheral or incidental" for gains and losses. Gains and losses are now defined by what they are not. The older phrases still appear in many study materials, and the Codification's definition of revenue in ASC 606 still refers to an entity's ongoing major or central operations, so the familiar distinction holds. The difference between revenue and a gain is the nature of the activity, not the effect on net assets. For Bear Co., a retailer, selling merchandise produces **revenue**, while selling a delivery truck at a profit produces a **gain**.
 
 ### Other Elements
 

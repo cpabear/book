@@ -33,7 +33,9 @@ Dr. Depreciation expense[x]    18,000
     Cr. Accumulated depreciation[ca]    18,000
 ```
 
-A **change in depreciation method** (for example, from double-declining balance to straight-line) is a special case. It is a change in principle, but the reason for it is a new view of how the asset's benefits are consumed, which is an estimate. ASC 250 calls it a **change in estimate effected by a change in principle** and applies it **prospectively**, just like a change in estimate: the remaining book value is depreciated under the new method over the remaining life.
+A **change in depreciation method** (for example, from double-declining balance to straight-line) is a special case. It is a change in principle, but the reason for it is a new view of how the asset's benefits are consumed, which is an estimate. ASC 250 calls it a **change in estimate effected by a change in principle** and applies it **prospectively**, just like a change in estimate: the remaining book value is depreciated under the new method over the remaining life. Because it is also a change in principle, the new method must be preferable.
+
+Panda Industries bought a machine for \$100,000 (5-year life, no salvage value) and depreciated it by double-declining balance, at 40% a year. After 2 years, depreciation of \$40,000 and \$24,000 leaves a book value of \$36,000. Panda then switches to straight-line. Nothing is restated; the \$36,000 is spread over the 3 remaining years, so depreciation is \$12,000 a year from Year 3 on.
 
 For a change in estimate that affects several future periods, such as a change in useful life, the entity discloses its effect on income from continuing operations, net income, and per-share amounts for the current period. Routine estimates made every period, such as credit loss allowances, need no disclosure unless the effect of the change is material.
 
@@ -143,4 +145,6 @@ Each type of change carries its own disclosures:
 |---|---|
 | Change in principle | Nature of and reason for the change, including why the new principle is preferable; the method of applying it; the effect on income from continuing operations, net income, other affected line items, and per-share amounts for each period presented; the cumulative effect on retained earnings at the beginning of the earliest period presented |
 | Change in estimate | Effect on income from continuing operations, net income, and per-share amounts for the current period, when the change affects several future periods or is material |
+| Change in estimate effected by a change in principle | The change-in-estimate disclosures, plus the nature of and reason for the change, including why the new method is preferable |
+| Change in reporting entity | Nature of and reason for the change; the effect on income from continuing operations, net income, other comprehensive income, and per-share amounts for each period presented |
 | Error correction | That previously issued statements have been restated and the nature of the error; the effect on each line item and per-share amount for each prior period presented; the cumulative effect on retained earnings at the beginning of the earliest period presented |

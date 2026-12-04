@@ -53,7 +53,7 @@ Check the expiration year of every capital loss carryforward (5 years after the 
 
 ### Apportionment
 
-A corporation that does business in several states divides its income among them by an **apportionment formula**. The traditional formula weights sales, payroll, and property equally. Most states now use a **single sales factor**, which apportions income only by where customers are.
+A corporation that does business in several states divides its income among them by an **apportionment formula**. The traditional formula weights sales, payroll, and property equally. Most states now use a **single sales factor**, which apportions income only by where customers are. REG covers nexus and the apportionment computation in [State and Local Taxation](../../reg/taxation-of-entities/state-and-local-taxation.md); this section is about using those rules in planning.
 
 | Factor | Traditional weight | Common today |
 |---|---|---|
@@ -68,11 +68,18 @@ A corporation that does business in several states divides its income among them
 | **Watch throwback and throwout rules** | Some states treat sales shipped into a state that cannot tax the seller as sales in the state of origin ("throwback") or drop them from the formula ("throwout") |
 | **Price intercompany transactions at arm's length** | Transfer prices between affiliates shift income among states, but combined-reporting states and auditors look closely |
 
-> **Example:** Cub Entertainment does business in State A (10% income tax, single sales factor) and State B (no income tax). Moving \$500,000 of payroll from State A to State B does not change Cub's State A apportionment, because State A looks only at sales. If State A used an equally weighted three-factor formula, the same move would lower the payroll factor, reduce the State A apportionment percentage, and save State A tax.
+> **Example:** Cub Entertainment does business in State A (10% income tax) and State B (no income tax) and has \$2,000,000 of apportionable business income. State A has 30% of Cub's sales, 60% of its property, and \$600,000 of its \$1,000,000 payroll. Cub is considering moving \$300,000 of that payroll to State B.
+>
+> | State A's formula | State A share before the move | State A share after the move | State A tax saved |
+> |---|---|---|---|
+> | Single sales factor | 30% | 30% | None |
+> | Equally weighted three factors | (30% + 60% + 60%) ÷ 3 = 50% | (30% + 30% + 60%) ÷ 3 = 40% | 10% × \$2,000,000 × 10% = **\$20,000** |
+>
+> Under a single sales factor, where Cub's employees work does not matter, only where its customers are. Under a three-factor formula, moving payroll or property out of State A lowers its share.
 
 ### Pass-Through Entity Taxes
 
-A C corporation deducts its state income taxes in full. Individual owners of pass-through entities are limited by the **SALT cap** on itemized deductions for state and local taxes. Under OBBBA, the cap is \$40,000 for 2025 and rises 1% a year through 2029, but it is reduced (to no less than \$10,000) once modified AGI exceeds \$500,000 for 2025 (\$505,000 for 2026), and it returns to \$10,000 in 2030. Many states let partnerships and S corporations elect a **pass-through entity tax (PTET)**: the entity pays the state tax and deducts it federally, so the owners' share of the tax never runs into the cap. OBBBA did not restrict these elections, so they remain valuable, especially for owners whose income phases them down to the \$10,000 floor.
+A C corporation deducts its state income taxes in full. Individual owners of pass-through entities are limited by the **SALT cap** on itemized deductions for state and local taxes. Under OBBBA, the cap is \$40,400 for 2026 and rises 1% a year through 2029, but it is reduced by 30% of modified AGI above \$505,000 for 2026 (a threshold that also rises 1% a year), to no less than \$10,000, and it returns to \$10,000 in 2030. Many states let partnerships and S corporations elect a **pass-through entity tax (PTET)**: the entity pays the state tax and deducts it federally, so the owners' share of the tax never runs into the cap. OBBBA did not restrict these elections, so they remain valuable, especially for owners whose income phases them down to the \$10,000 floor.
 
 ---
 
@@ -96,8 +103,9 @@ Timing must stay within the corporation's accounting method. An accrual-method c
 | Tool | How it shifts income or deductions |
 |---|---|
 | **Bonus depreciation** | OBBBA made 100% bonus depreciation permanent for property acquired after January 19, 2025. A corporation can elect out, class by class, to spread the deductions over later years |
-| **§179 expensing** | Expenses qualifying property up to an annual limit (\$2,500,000 for 2025, indexed after that), reduced once purchases exceed a threshold, and limited to business taxable income |
+| **§179 expensing** | Expenses qualifying property up to an annual limit (\$2,560,000 for 2026; \$2,640,000 for 2027), reduced once purchases exceed a threshold, and limited to business taxable income |
 | **Domestic research costs (§174A)** | Domestic research and experimental costs paid in tax years beginning after 2024 are deductible right away, or the corporation can elect to capitalize them and amortize them over at least 60 months; foreign research is still amortized over 15 years |
+| **Business interest (§163(j))** | For tax years beginning after 2024, adjusted taxable income is again computed before depreciation and amortization, so accelerating depreciation no longer shrinks the 30% interest limit; disallowed interest carries forward indefinitely |
 | **Year-end bonuses** | An accrual-method corporation can deduct bonuses to unrelated employees in the year accrued if they are paid within two and a half months after year-end; a bonus owed to a more-than-50% shareholder-employee is deductible only when paid (§267) |
 | **Charitable contributions** | Deductible only above a 1% floor and up to a 10% cap of taxable income (below), so bunching gifts into one year can increase the total deduction |
 
@@ -195,12 +203,12 @@ When a corporation buys back its own stock, the shareholder gets **exchange** tr
 | Test | Requirement |
 |---|---|
 | **Substantially disproportionate (§302(b)(2))** | After the redemption, the shareholder owns less than 50% of the voting power and less than 80% of the percentage owned before |
-| **Complete termination (§302(b)(3))** | The shareholder's entire interest is redeemed; family attribution can be waived if the shareholder keeps no interest for 10 years |
+| **Complete termination (§302(b)(3))** | The shareholder's entire interest is redeemed; family attribution can be waived if the shareholder keeps no interest in the corporation, not even as an officer, director, or employee, acquires none for 10 years, and files an agreement with the IRS |
 | **Not essentially equivalent to a dividend (§302(b)(1))** | A meaningful reduction in the shareholder's interest, based on the facts |
 
-Ownership is measured after the **constructive ownership** rules of §318, which attribute stock owned by a spouse, children, grandchildren, and parents, and by related entities, to the shareholder.
+Ownership is measured after the **constructive ownership** rules of §318, which attribute stock owned by a spouse, children, grandchildren, and parents (but not siblings or grandparents), and by related entities, to the shareholder.
 
-> **Example:** Alex owns 60 of Bear Co.'s 100 shares, and an unrelated investor owns the other 40. Bear Co. redeems 30 of Alex's shares. Afterward Alex owns 30 of 70 shares, or 42.9%. That is less than 50%, and less than 80% of his former 60% (48%), so the redemption is substantially disproportionate and Alex has a capital gain or loss. If the other 40 shares belonged to Alex's daughter, Alex would be treated as owning all 70 remaining shares, and the redemption would be a dividend.
+> **Example:** Alex owns 60 of Bear Co.'s 100 shares, and an unrelated investor owns the other 40. Bear Co. redeems 30 of Alex's shares. Afterward Alex owns 30 of 70 shares, or 42.9%. That is less than 50%, and less than 80% of his former 60% (48%), so the redemption is substantially disproportionate and Alex has a capital gain or loss. If the other 40 shares belonged to Alex's daughter, Alex would be treated as owning all 70 remaining shares, and the redemption would be a dividend to the extent of Bear Co.'s E&P.
 
 Two more points matter for planning. A publicly traded corporation pays a **1% excise tax** on the value of stock it repurchases (§4501). And in a closely held corporation, a **buy-sell agreement** funded with corporate-owned life insurance has an estate tax cost: in *Connelly v. United States* (2024), the Supreme Court held that the insurance proceeds increase the value of the corporation's stock and are not offset by the corporation's obligation to redeem the deceased owner's shares. A cross-purchase agreement, in which the owners insure each other, avoids that result.
 
@@ -224,7 +232,7 @@ Two more points matter for planning. A publicly traded corporation pays a **1% e
 | Capital loss carryovers | 3 years back, 5 forward; harvest capital or §1231 gains before the carryforward expires |
 | SALT | Single sales factor states tax by customer location; PTET elections let owners avoid the individual SALT cap |
 | Rate changes | Accelerate income and defer deductions when rates are rising; reverse when falling |
-| Timing tools | 100% bonus depreciation (elect out to defer), §179, §174A domestic research expensing, the two-and-a-half-month bonus rule |
+| Timing tools | 100% bonus depreciation (elect out to defer), §179, §174A domestic research expensing, the two-and-a-half-month bonus rule; §163(j) again uses an EBITDA-based limit |
 | Charitable floor | Deductible only between 1% and 10% of taxable income (2026 and later); bunching gifts reduces the floor's cost |
 | Estimated taxes | Lesser of 100% of current or prior-year tax; large corporations use prior year only for the first installment; annualization helps seasonal businesses |
 | Contributions | §351 defers gain and loss; sell loss property to an unrelated party to deduct the loss |

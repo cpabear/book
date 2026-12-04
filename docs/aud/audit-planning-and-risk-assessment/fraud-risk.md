@@ -6,7 +6,7 @@ Fraud is what separates a misstatement that someone intended from one that happe
 
 ## What Fraud Is
 
-**Fraud** is an intentional act by one or more individuals among management, those charged with governance, employees, or third parties, involving deception to obtain an unjust or illegal advantage. **Intent** is what distinguishes fraud from **error**. The auditor does not make legal determinations of whether fraud occurred; the auditor's concern is fraud that causes a material misstatement.
+**Fraud** is an intentional act by one or more individuals among management, those charged with governance, employees, or third parties, involving the use of deception that results in a misstatement in the financial statements being audited. **Intent** is what distinguishes fraud from **error**. The auditor does not make legal determinations of whether fraud occurred; the auditor's concern is fraud that causes a material misstatement.
 
 Fraud is harder to detect than error because it is concealed, sometimes through forged documents or collusion among several people. Fraud by management is harder to detect than fraud by employees, because management can override controls and direct others. That is why even a well-planned audit carries a higher risk of missing a material fraud than a material error, and why the standards require a specific, skeptical approach.
 
@@ -82,11 +82,11 @@ Responses work at two levels:
 
 ### 6. Evaluate the Evidence
 
-The auditor considers whether analytical procedures performed near the end of the audit indicate a previously unrecognized fraud risk. When a misstatement is found, the auditor considers whether it may be **intentional**. If it may be, the auditor evaluates the implications, especially for management's integrity and the reliability of its representations, because a fraud is unlikely to be an isolated event.
+The auditor considers whether analytical procedures performed near the end of the audit indicate a previously unrecognized fraud risk. When a misstatement is found, the auditor considers whether it may be **intentional**. If it may be, the auditor evaluates the implications, especially for management's integrity and the reliability of its representations, because a fraud is unlikely to be an isolated event. If a fraud or suspected fraud raises doubts about whether the auditor can continue the audit (for example, because management will not take appropriate action), the auditor considers its legal and professional responsibilities, including whether to withdraw from the engagement.
 
 ### 7. Communicate
 
-If the auditor has identified fraud, or has information indicating that fraud may exist, the auditor brings it to the attention of the **appropriate level of management** on a timely basis. Fraud involving senior management, employees with significant roles in internal control, or anyone else when the fraud causes a material misstatement is communicated to **those charged with governance**. Reporting outside the entity is ordinarily prevented by confidentiality, unless a legal or regulatory requirement, a subpoena, a successor auditor's inquiries, or government audit requirements call for it.
+If the auditor has identified fraud, or has information indicating that fraud may exist, the auditor brings it to the attention of the **appropriate level of management** on a timely basis. Fraud involving management, employees with significant roles in internal control, or anyone else when the fraud causes a material misstatement is communicated to **those charged with governance**. Reporting outside the entity is ordinarily prevented by confidentiality, unless a legal or regulatory requirement, a subpoena, a successor auditor's inquiries, or government audit requirements call for it.
 
 ---
 
@@ -132,6 +132,8 @@ Management can override controls that otherwise appear effective. Because that r
 1. **Test the appropriateness of journal entries** recorded in the general ledger and other adjustments made in preparing the statements, with a focus on entries made at the end of the period
 2. **Review accounting estimates for bias**, including a retrospective review of the prior year's significant estimates to see how they turned out
 3. **Evaluate the business rationale** for significant transactions that are outside the normal course of business or otherwise unusual
+
+For journal entries, the auditor first understands the entity's financial reporting process and its controls over entries, then selects entries with the characteristics of fraud: entries to unusual or seldom-used accounts, entries by people who do not normally make entries, entries at the end of the period or after closing with little or no explanation, and entries in round numbers. The [Limitations of Controls and Management Override](../internal-control/limitations-of-controls-and-management-override.md) chapter walks through all three procedures with examples.
 
 :::danger[Common Exam Trap]
 

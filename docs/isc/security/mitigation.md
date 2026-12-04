@@ -2,7 +2,7 @@
 
 The previous chapter described who attacks and how. This one describes the defenses. No single control stops every attack, so organizations combine people, processes, and technology in layers, each designed to **prevent, detect, or correct** a security event. A CPA evaluating a security program needs to know what each control does, which threat it answers, and whether it fits the situation.
 
-The chapter starts with protecting networks and remote access, then vulnerability management, layered security, and the core access principles (least privilege, zero trust, allowlisting, and need to know). It covers acceptable use policies and how COSO's frameworks apply to cyber risk, then classifies controls as preventive, detective, or corrective. It ends with identification, authentication, and authorization. Many exam questions here are Application-level: given a scenario, choose the right control, authentication method, or authorization model.
+The chapter starts with protecting networks and remote access, then vulnerability management, layered security, and the core access principles (least privilege, zero trust, allowlisting, and need to know). It covers acceptable use policies and how COSO's frameworks apply to cyber risk, then classifies controls as preventive, detective, or corrective. It ends with identification, authentication, authorization, and managing access over time. Encryption, which appears in many of these layers, is explained in the [Confidentiality and Privacy](../confidentiality-privacy-and-incident-response/confidentiality-and-privacy.md) chapter. Many exam questions here are Application-level: given a scenario, choose the right control, authentication method, or authorization model.
 
 ---
 
@@ -143,6 +143,8 @@ These principles govern who gets access to what:
 
 Least privilege and need to know are close cousins. Least privilege limits the **level** of access (read, change, approve); need to know limits **which information** a person can see.
 
+Allowlisting is the opposite of a **denylist** (blacklist), which blocks known-bad items and lets everything else through. A denylist cannot stop malware it has never seen; an allowlist can, because anything not on the approved list is blocked by default.
+
 ### Zero Trust
 
 Traditional security drew a hard perimeter and trusted everyone inside it, sometimes called the "castle and moat" approach. Once an attacker crossed the moat, they could move freely. **Zero trust** drops the idea of a trusted inside. It rests on three ideas:
@@ -186,7 +188,7 @@ The blueprint asks specifically about mobile technology and **bring your own dev
 
 ## COSO Frameworks for Cyber Risk
 
-The blueprint asks how the COSO frameworks can be used to assess cyber risks and controls. The References limit this to COSO's *Managing Cyber Risk in a Digital Age*, which applies the five components of COSO's enterprise risk management (ERM) framework to cyber risk. The point is that cyber risk is a business risk, managed with the same discipline as any other, and not just an IT problem.
+The blueprint asks how the COSO frameworks can be used to assess cyber risks and controls. The References limit any COSO task to the two COSO guides they list. The one written for this task is *Managing Cyber Risk in a Digital Age* (2019), which applies the five components of COSO's 2017 enterprise risk management (ERM) framework to cyber risk; the other, *Enterprise Risk Management for Cloud Computing*, is covered in the [IT Infrastructure](../information-systems/it-infrastructure.md) chapter. The point is that cyber risk is a business risk, managed with the same discipline as any other, and not just an IT problem.
 
 | ERM Component | Applied to Cyber Risk |
 |---|---|
@@ -196,7 +198,7 @@ The blueprint asks how the COSO frameworks can be used to assess cyber risks and
 | **Review and revision** | The organization watches for changes, such as new technology or new threats, that alter its cyber risk, and improves its approach |
 | **Information, communication, and reporting** | Cyber risk information reaches the right people, including regular reporting to the board |
 
-COSO's *Internal Control - Integrated Framework* (2013) is the other lens. Its five components (control environment, risk assessment, control activities, information and communication, and monitoring activities) apply to cybersecurity controls just as they apply to financial reporting controls, and one of its 17 principles specifically calls for general controls over technology. Using COSO lets management and auditors evaluate cyber risk with a structure they already know.
+You will also meet COSO's *Internal Control - Integrated Framework* (2013) on this exam, by way of the Trust Services Criteria: their common criteria restate its 17 principles, grouped under its five components (control environment, risk assessment, control activities, information and communication, and monitoring activities). Those components apply to cybersecurity controls just as they apply to financial reporting controls, and one of the principles specifically calls for general controls over technology. Using COSO lets management and auditors evaluate cyber risk with a structure they already know.
 
 ---
 
@@ -292,6 +294,8 @@ DAC is the most flexible but the least controlled, because each owner can grant 
 
 **Example:** **Polar Inc.** uses RBAC in its accounting system. The Staff Accountant role can enter journal entries but not approve them; the Controller role can approve entries but cannot change the chart of accounts. The roles themselves enforce segregation of duties.
 
+Choosing a model is only the start. **Identity and access management (IAM)** keeps access right over time: access is **provisioned** only on an approved request, **reviewed** periodically by managers or system owners to confirm it is still needed, changed when people move jobs, and **removed** promptly when they leave. Administrator and other **privileged accounts** get tighter treatment: separate accounts used only for administrative work, MFA, logging of what they do, and access granted only for the time it is needed. These lifecycle steps are the access controls a service auditor most often tests, as the [Security Testing](./security-testing.md) chapter shows.
+
 ---
 
 ## Summary
@@ -303,10 +307,10 @@ DAC is the most flexible but the least controlled, because each owner can grant 
 | Defense in depth | Layers of different physical, technical, and administrative controls, so one failure is not fatal |
 | Access principles | Least privilege limits the level of access, need to know limits the information, zero trust verifies every request, allowlisting denies by default |
 | Acceptable use | Sets the rules for technology use, including BYOD |
-| COSO and cyber risk | Managing Cyber Risk in a Digital Age applies the five ERM components to cyber risk |
+| COSO and cyber risk | *Managing Cyber Risk in a Digital Age* applies the five ERM components to cyber risk |
 | Control timing | Preventive stops, detective finds, corrective repairs |
 | Authentication | MFA needs factors from different categories; match the technique to the scenario |
-| Authorization | DAC (owners decide), RBAC (roles decide), MAC (labels decide) |
+| Authorization | DAC (owners decide), RBAC (roles decide), MAC (labels decide); IAM keeps access current through provisioning, review, and prompt removal |
 
 ---
 

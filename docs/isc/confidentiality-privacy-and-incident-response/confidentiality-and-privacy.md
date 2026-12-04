@@ -152,7 +152,9 @@ Controls start with **data classification**, because the organization cannot pro
 | **Confidential** | Significant | Unreleased financial statements |
 | **Restricted** | Severe | Personal data, health information, trade secrets |
 
-Deletion deserves care, because ordinary deletion usually leaves the data recoverable. NIST's guidance on media sanitization (SP 800-88) describes three levels: **clear** (overwriting data so ordinary tools cannot recover it), **purge** (techniques such as cryptographic erase or degaussing that defeat even laboratory recovery), and **destroy** (shredding, disintegrating, or incinerating the media). **Crypto-shredding**, destroying the encryption keys for data that was always stored encrypted, makes the data unreadable without touching the media. **Degaussing** erases magnetic media with a strong magnetic field. Whatever the method, the organization should document the destruction.
+A **retention schedule** sets how long each class of data is kept: long enough to meet legal, regulatory, contractual, and business needs, and no longer. Data kept past its purpose adds cost and risk without adding value, since every extra record is one more that can be breached. Privacy rules make the point directly: the GDPR's storage limitation principle and privacy criterion P4 both require personal information to be kept only as long as needed, and the confidentiality criteria expect confidential information to be protected from erasure during its retention period (C1.1) and destroyed when that period ends (C1.2).
+
+Deletion deserves care, because ordinary deletion usually leaves the data recoverable. NIST's guidance on media sanitization (SP 800-88, revised in 2025) describes three levels: **clear** (overwriting data so ordinary tools cannot recover it), **purge** (techniques such as cryptographic erase or degaussing that defeat even laboratory recovery), and **destroy** (shredding, disintegrating, or incinerating the media). **Crypto-shredding**, destroying the encryption keys for data that was always stored encrypted, makes the data unreadable without touching the media. **Degaussing** erases magnetic media with a strong magnetic field; it does nothing to solid-state drives or flash memory, which store data electronically. Whatever the method, the organization should document the destruction.
 
 ---
 
@@ -164,8 +166,8 @@ In a SOC 2® engagement that includes these categories, the service auditor eval
 
 | Criterion | Focus |
 |---|---|
-| **C1.1** | The entity identifies and maintains confidential information to meet its confidentiality objectives |
-| **C1.2** | The entity disposes of confidential information to meet its confidentiality objectives |
+| **C1.1** | The entity identifies and maintains confidential information to meet its confidentiality objectives, including setting how long it is retained and protecting it until then |
+| **C1.2** | The entity disposes of confidential information to meet its confidentiality objectives, once its retention period ends |
 
 ### Privacy (P1-P8)
 
@@ -180,7 +182,7 @@ In a SOC 2® engagement that includes these categories, the service auditor eval
 | **P7** | Quality | Personal information is kept accurate, complete, and relevant |
 | **P8** | Monitoring and enforcement | The entity monitors compliance and handles privacy inquiries and complaints |
 
-The same two kinds of findings apply here as in every SOC 2® category. A **design deficiency** means a control is missing or would not meet the criterion even if performed perfectly: **Bear Co.** has no requirement at all to encrypt confidential client data at rest. An **operating deviation** means a suitably designed control was not performed as designed: Bear Co. requires encryption, but an administrator turned it off for three months during a system migration. The [Security Testing](../security/security-testing.md) chapter covers this distinction in more detail.
+The controls over classification, retention, and disposal described above are the ones a service auditor maps to these criteria. As in every SOC 2® category, a finding is either a **design deficiency** (**Bear Co.** has no requirement at all to encrypt confidential client data at rest) or an **operating deviation** (Bear Co. requires encryption, but an administrator turned it off for three months during a system migration). [Evaluating SOC 2® Controls](../soc-engagements/evaluating-soc-2-controls.md) explains the distinction and how a finding reaches the report, and its [confidentiality and privacy case](../soc-engagements/evaluating-soc-2-controls.md#case-4-confidentiality-and-privacy) tests the deletion of customer data under C1.2 and P4.3.
 
 ---
 

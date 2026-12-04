@@ -12,11 +12,11 @@ This chapter covers them in that order: **self-employment tax**, the **additiona
 
 | Component | Rate | Applies To |
 |---|---|---|
-| Social Security (OASDI) | 12.4% | Earnings up to the wage base (indexed; \$184,500 for 2026) |
+| Social Security (OASDI) | 12.4% | Earnings up to the wage base (indexed; \$184,500 for 2026, \$192,300 for 2027) |
 | Medicare (HI) | 2.9% | All earnings, with no cap |
 | **Total** | **15.3%** | |
 
-SE tax is computed on **92.35%** of net earnings from self-employment (for a sole proprietor, Schedule C net profit). The 92.35% factor stands in for the deduction an employer would get for its half of FICA. If the taxpayer also has W-2 wages, those wages use up part of the Social Security wage base first, so less SE income is exposed to the 12.4% portion. The 2.9% Medicare portion always applies in full.
+SE tax is computed on **92.35%** of net earnings from self-employment (for a sole proprietor, Schedule C net profit). The 92.35% factor stands in for the deduction an employer would get for its half of FICA. If the taxpayer also has W-2 wages, those wages use up part of the Social Security wage base first, so less SE income is exposed to the 12.4% portion. The 2.9% Medicare portion always applies in full. No SE tax is due if net earnings from self-employment (after the 92.35% factor) are less than \$400, a statutory amount that is not indexed.
 
 The taxpayer then deducts **half of the SE tax** as an adjustment to income on Schedule 1. That deduction lowers AGI but does not lower the earnings subject to SE tax.
 
@@ -74,7 +74,7 @@ The kiddie tax applies to a child who has unearned income (interest, dividends, 
 - age 18, with earned income not more than half of his or her own support, or
 - a full-time student age 19 through 23, with earned income not more than half of his or her own support.
 
-The threshold works in layers, using an indexed base amount (\$1,350 for 2026):
+The threshold works in layers, using an indexed base amount (\$1,350 for 2026 and \$1,400 for 2027). The table uses the 2026 amount:
 
 | Unearned Income | Treatment |
 |---|---|
@@ -82,7 +82,7 @@ The threshold works in layers, using an indexed base amount (\$1,350 for 2026):
 | Next \$1,350 | Taxed at the child's own rate |
 | Above \$2,700 | Taxed at the parent's rate |
 
-A dependent child's standard deduction is the greater of the base amount or earned income plus \$450, so a child with earned income can shelter more of his or her own income. Earned income itself, such as wages from a summer job, is always taxed at the child's own rate.
+A dependent child's standard deduction is the greater of the base amount or earned income plus \$450 (\$500 for 2027), so a child with earned income can shelter more of his or her own income. That larger deduction does not move the \$2,700 line, though: unearned income above it is still taxed at the parent's rate. Earned income itself, such as wages from a summer job, is always taxed at the child's own rate.
 
 > **Example:** Derek, age 16, is claimed as a dependent by his parents. In 2026 he has no earned income and \$5,700 of interest and dividends. The first \$1,350 is tax free, the next \$1,350 is taxed at Derek's 10% rate, and the remaining \$3,000 is taxed at his parents' rate. If his parents are in the 32% bracket, that \$3,000 is taxed at 32% instead of 10%.
 

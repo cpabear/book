@@ -2,7 +2,7 @@
 
 Historical analysis asks what happened. Planning asks what will happen, and what the entity should do about it. Three related tools turn strategy into numbers. A **budget** sets targets for a future period. A **forecast** estimates future outcomes from historical data and statistical methods. A **projection** models results under one or more hypothetical ("what-if") assumptions.
 
-The BAR section tests whether you can prepare a budget from supportable assumptions, use forecasting techniques to model revenue, costs, and profit, run planning analyses such as sensitivity and breakeven, and judge a forecast's reasonableness with ratios and outside indices. This chapter starts with the data a plan is built on, then walks through the master budget, forecasting methods, planning techniques, and the analysis of the results.
+The BAR section tests whether you can prepare a budget from supportable assumptions, use forecasting techniques to model revenue, costs, and profit, run planning analyses such as sensitivity and breakeven, and judge a forecast's reasonableness with ratios and outside indices. This chapter starts with the data a plan is built on, then walks through the master budget, forecasting methods, and pro forma projections, and ends with the analysis of the results. The techniques that test a plan (cost-benefit analysis, breakeven analysis, sensitivity analysis, what-if scenarios, and predictive analytics) have a chapter of their own, [Planning Techniques](./planning-techniques.md).
 
 ---
 
@@ -24,7 +24,7 @@ The old rule "garbage in, garbage out" applies. A budget built on duplicate tran
 
 ## Budgeting Overview
 
-A budget does four jobs at once. It forces **planning**, because management must put numbers on its goals. It aids **coordination**, because the sales plan drives the production plan, which drives purchasing and hiring. It supports **control**, because actual results can be measured against it. And it allows **performance evaluation**, through the variance analysis covered in [Managerial and Cost Accounting](../business-analysis-historical/managerial-and-cost-accounting.md).
+A budget does four jobs at once. It forces **planning**, because management must put numbers on its goals. It aids **coordination**, because the sales plan drives the production plan, which drives purchasing and hiring. It supports **control**, because actual results can be measured against it. And it allows **performance evaluation**, through the variance analysis covered in [Variance Analysis](../business-analysis-historical/variance-analysis.md).
 
 Budgets fall into three broad types:
 
@@ -60,6 +60,8 @@ The **sales budget** is the starting point: expected unit sales times the expect
 $$
 \text{Required Production} = \text{Budgeted Sales (units)} + \text{Desired Ending Inventory} - \text{Beginning Inventory}
 $$
+
+For example, if Bear Co. expects to sell 10,000 units in April, wants 2,000 units on hand at the end of April, and starts the month with 1,500, it must produce 10,000 + 2,000 - 1,500 = 10,500 units.
 
 The **direct materials budget** applies the same logic to raw materials, and the **direct labor budget** prices the hours needed:
 
@@ -163,7 +165,11 @@ $$
 Y = a + bX
 $$
 
-$Y$ is the predicted value, $a$ is the intercept (the fixed component), $b$ is the slope (the variable rate), and $X$ is the activity level. Unlike the high-low method, regression uses every observation. Two statistics describe the fit. The **correlation coefficient** ($r$, from -1 to +1) shows the strength and direction of the relationship. The **coefficient of determination** ($R^2$, from 0 to 1) shows the share of the variation in $Y$ that $X$ explains. Regression assumes a linear relationship, so look at a scatter plot first. If the data curves, a straight line will mislead.
+$Y$ is the predicted value, $a$ is the intercept (the fixed component), $b$ is the slope (the variable rate), and $X$ is the activity level. Unlike the [high-low method](../business-analysis-historical/managerial-and-cost-accounting.md#separating-mixed-costs-the-high-low-method), regression uses every observation. Two statistics describe the fit. The **correlation coefficient** ($r$, from -1 to +1) shows the strength and direction of the relationship. The **coefficient of determination** ($R^2$, from 0 to 1) shows the share of the variation in $Y$ that $X$ explains. Regression assumes a linear relationship, so look at a scatter plot first. If the data curves, a straight line will mislead.
+
+**Example (Panda Industries):** Panda Industries regresses monthly maintenance cost on machine hours for the past 36 months, which ranged from 3,000 to 7,000 hours. The output shows an intercept of \$12,000, a slope (the coefficient on machine hours) of \$4.50, and an $R^2$ of 0.81. The cost formula is Maintenance Cost = \$12,000 + \$4.50 × Machine Hours, so a month with 5,000 machine hours should cost about \$12,000 + \$22,500 = \$34,500. The $R^2$ of 0.81 means machine hours explain 81% of the variation in monthly maintenance cost; the other 19% comes from factors the model leaves out. The correlation coefficient is the square root, $r = 0.90$, positive because cost rises with hours. Output tables also report a t-statistic for the slope; a value above about 2 (or a p-value below 0.05) suggests the relationship is not just chance.
+
+Two cautions apply to any regression forecast. A strong correlation shows that two things move together, not that one causes the other. And the formula is reliable only within the range of the data (the relevant range): Panda's model says little about a month with 12,000 machine hours. [Planning Techniques](./planning-techniques.md#reading-regression-output) reads a full multiple regression output, with standard errors and p-values, the way an exam exhibit presents it.
 
 ---
 
@@ -182,51 +188,7 @@ Every assumption should be traceable to historical data, a contract, or a docume
 
 ## Planning Techniques
 
-Once a base plan exists, management tests it. Each technique below asks a different question about the same numbers.
-
-### Cost-Benefit Analysis
-
-Cost-benefit analysis compares the expected costs of a decision with its expected benefits. A proposal is worth pursuing when the net benefit is positive.
-
-$$
-\text{Net Benefit} = \text{Total Benefits} - \text{Total Costs}
-$$
-
-**Example:** Polar Inc. is considering a new inventory management system that costs \$150,000 to implement and is expected to cut carrying costs by \$45,000 a year for five years. Total benefits are \$45,000 × 5 = \$225,000, so the net benefit is \$225,000 - \$150,000 = \$75,000. The project is justified on an undiscounted basis. A full analysis would discount the savings, as shown in [Investment Alternatives](investment-alternatives.md).
-
-### Sensitivity Analysis
-
-Sensitivity analysis changes **one input at a time** to see how much the output moves. It answers questions like "how much does profit depend on the selling price?"
-
-**Example:** Bear Co. budgets 10,000 units at \$50 each, variable costs of \$30 per unit, and fixed costs of \$100,000. Budgeted operating income is 10,000 × (\$50 - \$30) - \$100,000 = \$100,000. If the selling price falls 10% to \$45:
-
-$$
-\text{Revised Operating Income} = 10{,}000 \times (\$45 - \$30) - \$100{,}000 = \$50{,}000
-$$
-
-A 10% drop in price cuts operating income by **50%**. Profit is highly sensitive to price because the whole \$5 price cut comes straight out of the \$20 contribution margin.
-
-### What-If Scenarios
-
-What-if analysis changes **several inputs together**. Management often models a best case, a most likely case, and a worst case.
-
-| Scenario | Units Sold | Price | Variable Cost | Fixed Cost | Operating Income |
-|---|--:|--:|--:|--:|--:|
-| **Best case** | 12,000 | \$52 | \$29 | \$100,000 | \$176,000 |
-| **Most likely** | 10,000 | \$50 | \$30 | \$100,000 | \$100,000 |
-| **Worst case** | 8,000 | \$47 | \$32 | \$105,000 | \$15,000 |
-
-Even the worst case is profitable, but only barely. That tells management how much room for error the plan has.
-
-### Breakeven Analysis
-
-Breakeven analysis finds the volume at which contribution margin exactly covers fixed costs, so profit is zero. The formulas and the related margin of safety are covered in detail in the cost-volume-profit section of [Managerial and Cost Accounting](../business-analysis-historical/managerial-and-cost-accounting.md). As a planning tool, breakeven shows how far sales can fall before the plan produces a loss.
-
-**Example:** In Bear Co.'s base plan, the contribution margin is \$20 per unit, so breakeven is \$100,000 ÷ \$20 = 5,000 units. Budgeted sales of 10,000 units give a margin of safety of 5,000 units, or 50%. After the 10% price cut, the contribution margin falls to \$15 and breakeven rises to \$100,000 ÷ \$15 = 6,667 units.
-
-### Predictive Analytics
-
-Predictive analytics applies statistical and machine-learning techniques to historical data to predict outcomes. Typical uses include predicting which customers are likely to leave (churn), forecasting revenue from economic indicators with multiple regression, and scoring the credit risk of receivables. Models are judged on **accuracy** (how often the prediction is right) and **precision** (of the cases the model flags, how many are real). Their output still needs professional judgment before it drives a decision.
+Once a base plan exists, management tests it before committing to it. Cost-benefit analysis asks whether a proposal is worth what it costs, breakeven analysis asks how far sales can fall before the plan loses money, sensitivity and what-if analysis ask which assumptions matter and what happens when several change together, and predictive analytics uses statistical models to forecast the inputs and flag risks. [Planning Techniques](./planning-techniques.md) prepares and interprets each of them, running one decision at Bear Co. through them all.
 
 ---
 
@@ -256,7 +218,6 @@ A projection that departs sharply from the indices needs an explanation. If Kodi
 - **Using a static budget to evaluate performance.** It mixes volume effects with efficiency effects. Use a flexible budget.
 - **Ignoring the collection lag.** Sales recognized in one month may be collected over the next one or two months, and uncollectible amounts are never collected.
 - **Including noncash items.** Depreciation is an expense but not a cash payment. Leave it out of cash disbursements.
-- **Using the wrong margin for breakeven.** Breakeven uses **contribution margin**, not gross margin. Gross margin can include fixed manufacturing overhead under absorption costing.
 - **Accepting unsupported assumptions.** Every growth rate and cost estimate should trace to evidence.
 
 :::

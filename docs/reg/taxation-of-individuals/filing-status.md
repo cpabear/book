@@ -42,6 +42,7 @@ QSS lets a surviving spouse keep the MFJ brackets and standard deduction for the
 2. The taxpayer has not remarried by the end of the current year.
 3. The taxpayer's home is the main home, for the entire year, of a **dependent child or stepchild**.
 4. The taxpayer paid more than half the cost of keeping up that home.
+5. The taxpayer could have filed a joint return with the spouse for the year of death, whether or not one was actually filed.
 
 > **Example:** Maria's spouse died in March 2025. Maria files a joint return for 2025. For 2026 and 2027, she files as a qualifying surviving spouse if she keeps a home for her dependent son and does not remarry. In 2028 she becomes HOH or single.
 
@@ -83,7 +84,7 @@ Single is the status for an unmarried taxpayer who does not qualify as HOH or QS
 Either spouse may choose MFS. It has the narrowest brackets, and it gives up a long list of benefits:
 
 - The standard deduction is half of the MFJ amount, and if one spouse itemizes, the other must itemize too.
-- The earned income credit is not available unless the spouses are separated, and education credits, the student loan interest deduction, and (in most cases) the child and dependent care credit and adoption credit are not available at all.
+- Education credits and the student loan interest deduction are not available. The earned income credit, the child and dependent care credit, and the adoption credit are available only to a spouse who is legally separated or has lived apart from the other spouse for the last six months of the year.
 - A married taxpayer must file jointly to claim the senior deduction or the deductions for qualified tips or qualified overtime.
 - The SALT cap, the capital loss limit (\$1,500), and many phase-out thresholds are cut in half.
 - If the spouses lived together at any time during the year, up to 85% of Social Security benefits are taxable regardless of income.
@@ -138,7 +139,7 @@ For divorced or separated parents, the **custodial parent** (the one the child l
 |---|---|
 | Not a qualifying child | The person is not the qualifying child of the taxpayer or of anyone else |
 | Relationship or household | A relative listed in §152(d)(2) (children and descendants, siblings, parents and ancestors, stepparents, nieces, nephews, aunts, uncles, and in-laws), **or** any person who lives with the taxpayer all year as a member of the household |
-| Gross income | Less than the exemption amount, which still exists for this test even though the deduction is zero (indexed; \$5,300 for 2026) |
+| Gross income | Less than the exemption amount, which still exists for this test even though the deduction is zero (indexed; \$5,300 for 2026, \$5,500 for 2027) |
 | Support | The taxpayer provides more than half of the person's total support |
 
 When no single person provides more than half of a relative's support, a **multiple support agreement** (Form 2120) lets one member of the group claim the relative. The claimant must provide more than 10% of the support, and the group together must provide more than half.

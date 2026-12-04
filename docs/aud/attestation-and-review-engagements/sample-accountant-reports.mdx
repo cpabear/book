@@ -1,0 +1,270 @@
+import AuditReport, { ReportHeading, Changed } from "@site/src/components/AuditReport";
+
+# Sample Accountant's Reports
+
+Audit reports get most of the attention, but CPAs sign many more reports on engagements that are not audits. A small company's banker may want **reviewed** financial statements, a family business may need **compiled** statements for its insurer, and a company that publishes a greenhouse gas schedule may hire a CPA to **examine** it. Each engagement has its own report, and the wording tells the reader exactly how much assurance the CPA is giving: an opinion, a conclusion, a list of findings, or none at all.
+
+This chapter shows complete samples of the reports the exam expects you to recognize, in order of increasing assurance for the financial statement engagements under the SSARSs, then the attestation engagements under the SSAEs. The background for each is in [Accounting and Review Services](./accounting-and-review-services.md) and [Attestation Engagements](./attestation-engagements.md).
+
+:::tip[Listen for the key sentence]
+
+Every one of these reports turns on one sentence that states the level of assurance. A compilation report says the accountant does not "express an opinion, a conclusion, nor provide any assurance." A review report says the accountant is "not aware of any material modifications." An examination report says "in our opinion." An agreed-upon procedures report lists "the procedures and the associated findings" and expresses no opinion or conclusion. When a question quotes a report, find that sentence first.
+
+:::
+
+The compilation and review reports are issued by a small firm, **Birch & Burrow CPAs**, to its private company clients. The attestation reports come from **Honeycomb & Hollow LLP**, the firm from [Sample Audit Reports](../completing-the-audit-and-reporting/sample-audit-reports.mdx). All wording follows the illustrations in AR-C 80, AR-C 90, AT-C 205, and AT-C 215, adapted to the facts below.
+
+---
+
+## Compilation Report
+
+**Panda Industries** makes bamboo furniture. Its owners need annual financial statements for their bank, but the bank does not require any assurance, so Panda Industries engages Birch & Burrow to compile its December 31, 20X2 statements under AR-C 80. The accountant reads the statements for obvious material misstatements and finds none.
+
+<AuditReport
+  standard="aicpa"
+  title=""
+  date="February 10, 20X3"
+  firm="Birch & Burrow CPAs"
+  city="Portland, Oregon"
+  source="Adapted from AR-C 80, Exhibit B, Illustration 1"
+>
+
+Management is responsible for the accompanying financial statements of Panda Industries, which comprise the balance sheet as of December 31, 20X2, and the related statements of income, changes in stockholders' equity, and cash flows for the year then ended, and the related notes to the financial statements in accordance with accounting principles generally accepted in the United States of America. We have performed a compilation engagement in accordance with Statements on Standards for Accounting and Review Services promulgated by the Accounting and Review Services Committee of the AICPA. We did not audit or review the financial statements nor were we required to perform any procedures to verify the accuracy or completeness of the information provided by management. We do not express an opinion, a conclusion, nor provide any assurance on these financial statements.
+
+</AuditReport>
+
+The whole report is one paragraph. Notice what it lacks compared with an audit or review report: there is **no title** and **no addressee**, because AR-C 80 requires neither, and there are no section headings. It is dated as of the date the accountant **completed the compilation**. Nothing in it describes procedures, because the accountant was not required to perform any.
+
+### Omitted Disclosures and Lack of Independence
+
+Now suppose Panda Industries asks Birch & Burrow to leave out the notes, which the bank accepts, and that the engagement partner's spouse bought shares in Panda Industries during the year. Management may omit substantially all disclosures as long as the omission is not meant to mislead, and an accountant who is not independent may still compile the statements. The report must say both things:
+
+<AuditReport
+  standard="aicpa"
+  title=""
+  date="February 10, 20X3"
+  firm="Birch & Burrow CPAs"
+  city="Portland, Oregon"
+  source="Adapted from AR-C 80, Exhibit B, Illustrations 3 and 4"
+  highlightable
+>
+
+Management is responsible for the accompanying financial statements of Panda Industries, which comprise the balance sheet as of December 31, 20X2, and the related statements of income, changes in stockholders' equity, and cash flows for the year then ended in accordance with accounting principles generally accepted in the United States of America. We have performed a compilation engagement in accordance with Statements on Standards for Accounting and Review Services promulgated by the Accounting and Review Services Committee of the AICPA. We did not audit or review the financial statements nor were we required to perform any procedures to verify the accuracy or completeness of the information provided by management. We do not express an opinion, a conclusion, nor provide any assurance on these financial statements.
+
+<Changed block>
+
+Management has elected to omit substantially all the disclosures required by accounting principles generally accepted in the United States of America. If the omitted disclosures were included in the financial statements, they might influence the user's conclusions about the company's financial position, results of operations, and cash flows. Accordingly, the financial statements are not designed for those who are not informed about such matters.
+
+</Changed>
+
+<Changed block>
+
+We are not independent with respect to Panda Industries.
+
+</Changed>
+
+</AuditReport>
+
+Three things changed. The first paragraph no longer mentions "the related notes," because there are none. A new paragraph warns that the statements are not designed for users who are not informed about the omitted matters. And a last paragraph states that the accountant is **not independent**. The accountant may give the reason, as in "because a member of the engagement team's immediate family had a direct financial interest in Panda Industries," but does not have to. If the accountant gives reasons, **all** of them must be described.
+
+:::warning[Common Trap]
+
+A lack of independence does not bar a compilation, but it **does** bar a review and an audit. An accountant who is not independent and is asked to review the statements must decline the review; a compilation, with the independence statement in the report, is still possible.
+
+:::
+
+A **preparation engagement** under AR-C 70 is one step below a compilation and has **no report at all**. Instead, each page of the financial statements carries a legend such as "No CPA provides any assurance on these financial statements." If the accountant cannot include that legend, the accountant must issue a disclaimer that makes the same point, perform a compilation instead, or withdraw.
+
+---
+
+## Review Report
+
+**Polar Inc.**, a distributor of cold-weather clothing, has a bank loan whose covenants require reviewed financial statements. Birch & Burrow is independent of Polar Inc. and performs a review under AR-C 90, made up mainly of **inquiry** and **analytical procedures**. Nothing comes to the accountant's attention that suggests the statements need material changes.
+
+<AuditReport
+  standard="aicpa"
+  title="Independent Accountant's Review Report"
+  addressee="To the Board of Directors and Stockholders of Polar Inc."
+  date="March 14, 20X3"
+  firm="Birch & Burrow CPAs"
+  city="Portland, Oregon"
+  source="Adapted from AR-C 90, Exhibit C, Illustration 2"
+>
+
+We have reviewed the accompanying financial statements of Polar Inc., which comprise the balance sheet as of December 31, 20X2, and the related statements of income, changes in stockholders' equity, and cash flows for the year then ended, and the related notes to the financial statements. A review includes primarily applying analytical procedures to management's financial data and making inquiries of company management. A review is substantially less in scope than an audit, the objective of which is the expression of an opinion regarding the financial statements as a whole. Accordingly, we do not express such an opinion.
+
+<ReportHeading>Management's Responsibility for the Financial Statements</ReportHeading>
+
+Management is responsible for the preparation and fair presentation of these financial statements in accordance with accounting principles generally accepted in the United States of America; this includes the design, implementation, and maintenance of internal control relevant to the preparation and fair presentation of financial statements that are free from material misstatement whether due to fraud or error.
+
+<ReportHeading>Accountant's Responsibility</ReportHeading>
+
+Our responsibility is to conduct the review engagement in accordance with Statements on Standards for Accounting and Review Services promulgated by the Accounting and Review Services Committee of the AICPA. Those standards require us to perform procedures to obtain limited assurance as a basis for reporting whether we are aware of any material modifications that should be made to the financial statements for them to be in accordance with accounting principles generally accepted in the United States of America. We believe that the results of our procedures provide a reasonable basis for our conclusion.
+
+We are required to be independent of Polar Inc. and to meet our other ethical responsibilities, in accordance with the relevant ethical requirements related to our review.
+
+<ReportHeading>Accountant's Conclusion</ReportHeading>
+
+Based on our review, we are not aware of any material modifications that should be made to the accompanying financial statements in order for them to be in accordance with accounting principles generally accepted in the United States of America.
+
+</AuditReport>
+
+A review report looks like a shortened audit report, with three important differences. It describes the work as **"primarily applying analytical procedures ... and making inquiries,"** and says plainly that a review is substantially less in scope than an audit. It gives **limited assurance**, so the conclusion is stated in the negative: the accountant is **"not aware of any material modifications."** And unlike an audit report, which now starts with the opinion, the conclusion comes **last**. The report is dated no earlier than the date the accountant obtained sufficient appropriate review evidence.
+
+### Qualified Conclusion
+
+Suppose instead that Polar Inc. values its inventory at material and labor cost only, leaving out overhead. GAAP requires overhead to be included, management will not change the figures, and the accountant decides the misstatement is material but not pervasive. The review report then carries a **qualified conclusion**:
+
+<AuditReport
+  standard="aicpa"
+  title="Independent Accountant's Review Report"
+  addressee="To the Board of Directors and Stockholders of Polar Inc."
+  date="March 14, 20X3"
+  firm="Birch & Burrow CPAs"
+  city="Portland, Oregon"
+  source="Adapted from AR-C 90, Exhibit C, Illustration 5"
+  highlightable
+>
+
+We have reviewed the accompanying financial statements of Polar Inc., which comprise the balance sheet as of December 31, 20X2, and the related statements of income, changes in stockholders' equity, and cash flows for the year then ended, and the related notes to the financial statements. A review includes primarily applying analytical procedures to management's financial data and making inquiries of company management. A review is substantially less in scope than an audit, the objective of which is the expression of an opinion regarding the financial statements as a whole. Accordingly, we do not express such an opinion.
+
+<ReportHeading>Management's Responsibility for the Financial Statements</ReportHeading>
+
+Management is responsible for the preparation and fair presentation of these financial statements in accordance with accounting principles generally accepted in the United States of America; this includes the design, implementation, and maintenance of internal control relevant to the preparation and fair presentation of financial statements that are free from material misstatement whether due to fraud or error.
+
+<ReportHeading>Accountant's Responsibility</ReportHeading>
+
+Our responsibility is to conduct the review engagement in accordance with Statements on Standards for Accounting and Review Services promulgated by the Accounting and Review Services Committee of the AICPA. Those standards require us to perform procedures to obtain limited assurance as a basis for reporting whether we are aware of any material modifications that should be made to the financial statements for them to be in accordance with accounting principles generally accepted in the United States of America. We believe that the results of our procedures provide a reasonable basis for our conclusion.
+
+We are required to be independent of Polar Inc. and to meet our other ethical responsibilities, in accordance with the relevant ethical requirements related to our review.
+
+<Changed block>
+
+<ReportHeading>Basis for Qualified Conclusion</ReportHeading>
+
+As disclosed in Note 4 to these financial statements, accounting principles generally accepted in the United States of America require that inventory cost consist of material, labor, and overhead. Management has informed us that the inventory of finished goods and work in process is stated in the accompanying financial statements at material and labor cost only, and that the effects of this departure from accounting principles generally accepted in the United States of America on financial position, results of operations, and cash flows have not been determined.
+
+</Changed>
+
+<ReportHeading><Changed>Qualified Conclusion</Changed></ReportHeading>
+
+Based on our review, <Changed>except for the effect of the matter described in the Basis for Qualified Conclusion paragraph,</Changed> we are not aware of any material modifications that should be made to the accompanying financial statements in order for them to be in accordance with accounting principles generally accepted in the United States of America.
+
+</AuditReport>
+
+The pattern matches a qualified audit opinion: a **Basis for Qualified Conclusion** section describes the departure, and the conclusion adds **"except for the effect of the matter described."** If the misstatement were both material and **pervasive**, the accountant would issue an **adverse conclusion** stating that the financial statements are **not** in accordance with GAAP.
+
+:::note[No disclaimer in a review]
+
+A review has no equivalent of a qualified opinion or a disclaimer for a scope limitation. If the accountant cannot perform the inquiries and analytical procedures the review needs, or management does not provide the representation letter, the review is **incomplete**, and an incomplete review does not provide an adequate basis for issuing a review report. The AICPA's sample engagement letter puts it plainly: "If, for any reason, we are unable to complete the review of your financial statements, we will not issue a report on such statements as a result of this engagement."
+
+:::
+
+---
+
+## Examination Report
+
+**Bear Co.** publishes a schedule of its greenhouse gas emissions on its website, and its board wants an independent opinion on it. Honeycomb & Hollow, Bear Co.'s auditor, performs an **examination** under AT-C 205 and reports directly on the schedule. An examination gives **reasonable assurance**, the same level as an audit.
+
+<AuditReport
+  standard="aicpa"
+  title="Independent Accountant's Report"
+  addressee="To the Board of Directors of Bear Co."
+  date="April 24, 20X3"
+  source="Adapted from AT-C 205, Exhibit, Example 1"
+>
+
+We have examined the accompanying schedule of greenhouse gas emissions of Bear Co. for the year ended December 31, 20X2. Bear Co.'s management is responsible for presenting the schedule of greenhouse gas emissions in accordance with the criteria set forth in Note 1. Our responsibility is to express an opinion on the schedule of greenhouse gas emissions based on our examination.
+
+Our examination was conducted in accordance with attestation standards established by the AICPA. Those standards require that we plan and perform the examination to obtain reasonable assurance about whether the schedule of greenhouse gas emissions is in accordance with the criteria, in all material respects. An examination involves performing procedures to obtain evidence about the schedule of greenhouse gas emissions. The nature, timing, and extent of the procedures selected depend on our judgment, including an assessment of the risks of material misstatement of the schedule of greenhouse gas emissions, whether due to fraud or error. We believe that the evidence we obtained is sufficient and appropriate to provide a reasonable basis for our opinion.
+
+We are required to be independent and to meet our other ethical responsibilities in accordance with relevant ethical requirements relating to the engagement.
+
+As described in Note 2, emissions data are subject to measurement uncertainty, because the scientific knowledge used to determine emissions factors is incomplete and different acceptable measurement methods can produce materially different amounts.
+
+In our opinion, the schedule of greenhouse gas emissions of Bear Co. for the year ended December 31, 20X2, is presented in accordance with the criteria set forth in Note 1, in all material respects.
+
+</AuditReport>
+
+Every attestation report is built from the same three pieces: the **subject matter** (the emissions schedule), the **criteria** it is measured against (Note 1), and the **responsible party** (Bear Co.'s management). The report names all three in its first paragraph. The fourth paragraph shows an optional element: a description of **significant inherent limitations** in measuring the subject matter, which the practitioner includes when they exist.
+
+The practitioner can also report on **management's assertion** instead of the subject matter itself. The opinion then reads "In our opinion, management's assertion that the schedule ... is presented in accordance with the criteria ... is **fairly stated**, in all material respects." Either form is acceptable when management has provided a written assertion. If the practitioner finds a material misstatement, the report is qualified or adverse, and an assertion-based report must then report directly on the subject matter rather than on the assertion.
+
+A **review** of the same schedule under AT-C 210 would use the review report's negative wording ("we are not aware of any material modifications that should be made to the schedule"), state that a review is substantially less in extent than an examination, and describe the work performed as the basis for the conclusion.
+
+:::tip[Exam Tip]
+
+The criteria decide who may use the report. When the criteria are **suitable and available** to all users, as here, the report is for general use. When the criteria are available only to specified parties, or the report is on agreed-upon procedures that a user has agreed to, the report may carry an **alert restricting its use** to those parties.
+
+:::
+
+---
+
+## Agreed-Upon Procedures Report
+
+**First Den Bank** is considering a line of credit for **Sun Bear Sporting Goods**, a retailer, and wants a CPA to check specific facts about Sun Bear's cash and receivables before it decides. The bank and Honeycomb & Hollow agree on the procedures, and the bank acknowledges that the procedures are appropriate for its purpose. The CPA performs them under AT-C 215 and reports what it found. An agreed-upon procedures engagement gives **no assurance**: the report presents findings, and users draw their own conclusions.
+
+<AuditReport
+  standard="aicpa"
+  title="Independent Accountant's Report"
+  addressee="To the Credit Committee of First Den Bank"
+  date="May 8, 20X3"
+  source="Adapted from AT-C 215, Exhibit B, Example 2"
+>
+
+We have performed the procedures enumerated below on the cash and accounts receivable of Sun Bear Sporting Goods as of March 31, 20X3, included in the accompanying information provided to us by management of Sun Bear Sporting Goods. Sun Bear Sporting Goods is responsible for its cash and accounts receivable.
+
+First Den Bank has agreed to and acknowledged that the procedures performed are appropriate to meet the intended purpose of assisting users in understanding the cash and accounts receivable of Sun Bear Sporting Goods as of March 31, 20X3, included in the accompanying information provided to us by management of Sun Bear Sporting Goods. This report may not be suitable for any other purpose. The procedures performed may not address all the items of interest to a user of this report and may not meet the needs of all users of this report and, as such, users are responsible for determining whether the procedures performed are appropriate for their purposes.
+
+The procedures and the associated findings are as follows:
+
+<ReportHeading>Cash</ReportHeading>
+
+1. We obtained a confirmation directly from each of the two banks listed below of the cash on deposit as of March 31, 20X3, and compared each confirmed balance to the bank reconciliation prepared by Sun Bear Sporting Goods. We mathematically recomputed each bank reconciliation and compared the cash balance per books shown on it to the respective general ledger account balance.
+
+| Bank | Cash balance per books |
+|---|---:|
+| Timberline Savings Bank, general ledger account 101 | \$62,400 |
+| Bamboo Valley Credit Union, general ledger account 102 | 18,250 |
+| Total | \$80,650 |
+
+We found no exceptions as a result of the procedures.
+
+<ReportHeading>Accounts Receivable</ReportHeading>
+
+2. We obtained the accounts receivable aged trial balance as of March 31, 20X3, from Sun Bear Sporting Goods, mathematically checked that the customer balances agreed to its total, and compared that total to general ledger account 120.
+
+   We found no exceptions as a result of the procedures.
+
+3. We selected 25 customer balances from the aged trial balance by starting at the 4th item and selecting every 12th item thereafter. For each, we obtained the corresponding invoices from Sun Bear Sporting Goods and traced the invoice dates and amounts to the aging categories shown in the aged trial balance.
+
+   We found two exceptions. Invoice 3318, dated December 19, 20X2, for \$4,300, was shown in the 1-30 days category instead of the 91-120 days category. Invoice 3402, dated January 27, 20X3, for \$1,150, was shown in the 1-30 days category instead of the 61-90 days category.
+
+We were engaged by First Den Bank to perform this agreed-upon procedures engagement and conducted our engagement in accordance with attestation standards established by the AICPA. We were not engaged to and did not conduct an examination or review engagement, the objective of which would be the expression of an opinion or conclusion, respectively, on the cash and accounts receivable of Sun Bear Sporting Goods as of March 31, 20X3. Accordingly, we do not express such an opinion or conclusion. Had we performed additional procedures, other matters might have come to our attention that would have been reported to you.
+
+We are required to be independent of Sun Bear Sporting Goods and to meet our other ethical responsibilities, in accordance with the relevant ethical requirements related to our agreed-upon procedures engagement.
+
+</AuditReport>
+
+Look at how the findings are written. Each one states a **fact** that another CPA would reach by doing the same procedure: "We found no exceptions" or a specific description of each exception. The report never says the receivables are "fairly stated" or "accurate," and it avoids vague words such as "nothing came to our attention" or "we noted the amounts were reasonable," because those would imply assurance the engagement does not give.
+
+Notice also who is who. The **engaging party** (First Den Bank) hired the CPA and agreed to the procedures, while the **responsible party** (Sun Bear Sporting Goods) is responsible for the subject matter. The two can be the same company, but here they are not. The practitioner must be **independent** of the responsible party, as in every attestation engagement. Under the current standard, the report does **not** have to be restricted to the parties that agreed to the procedures; the practitioner may add a restriction, for example when the procedures are designed for one user's needs.
+
+---
+
+## Comparing the Reports
+
+| Engagement | Standard | Assurance | Key wording | Title | Independence |
+|---|---|---|---|---|---|
+| Preparation | AR-C 70 | None | Legend on each page: "No CPA provides any assurance" | No report | Not required |
+| Compilation | AR-C 80 | None | "We do not express an opinion, a conclusion, nor provide any assurance" | Not required | Not required; disclose its absence |
+| Review of financial statements | AR-C 90 | Limited | "We are not aware of any material modifications" | Independent Accountant's Review Report | Required |
+| Examination | AT-C 205 | Reasonable | "In our opinion ... in all material respects" | Independent Accountant's Report | Required |
+| Review of subject matter | AT-C 210 | Limited | "We are not aware of any material modifications" | Independent Accountant's Report | Required |
+| Agreed-upon procedures | AT-C 215 | None | "The procedures and the associated findings are as follows" | Independent Accountant's Report | Required |
+
+:::tip[Exam Tip]
+
+Two quick checks catch most errors in these reports. First, match the **assurance word** to the engagement: an opinion belongs only to an examination (or an audit), a negative conclusion only to a review, and findings only to agreed-upon procedures. Second, check **independence**: only a preparation or a compilation can be performed by an accountant who is not independent, and only the compilation report must say so.
+
+:::

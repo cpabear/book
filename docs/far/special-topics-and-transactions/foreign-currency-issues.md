@@ -4,7 +4,7 @@ When a U.S. company sells to a customer in London and agrees to be paid in pound
 
 ## What Counts as a Foreign Currency Transaction
 
-Every entity has a **functional currency**, the currency of the primary economic environment in which it operates. For a U.S. company, that is usually the U.S. dollar (USD). A **foreign currency transaction** is a transaction **denominated** (to be settled) in a currency other than the functional currency, such as a sale invoiced in pounds or a purchase payable in yen.
+Every entity has a **functional currency**, the currency of the primary economic environment in which it operates. For a U.S. company, that is usually the U.S. dollar (USD). A **foreign currency transaction** is a transaction **denominated** (to be settled) in a currency other than the functional currency, such as a sale invoiced in pounds or a purchase payable in yen. What matters is the currency of settlement, not where the customer is: a sale to a British customer invoiced in dollars is not a foreign currency transaction for a U.S. company, because its receivable is fixed in dollars and the customer bears the exchange risk.
 
 The accounting follows three dates:
 
@@ -126,4 +126,4 @@ Foreign currency **transaction** gains and losses are reported in **net income**
 | Its local (foreign) currency | **Translation** (current rate method) | Other comprehensive income, as the cumulative translation adjustment (CTA) |
 | The U.S. dollar | **Remeasurement** (temporal method) | Net income |
 
-A subsidiary in a highly inflationary economy (cumulative inflation of about 100% or more over three years) is remeasured as if its functional currency were the dollar. Both methods are worked through in the BAR [Consolidated Financial Statements](../../bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements.md) chapter.
+A subsidiary in a highly inflationary economy (cumulative inflation of about 100% or more over three years) is remeasured as if its functional currency were the dollar. Both methods are worked through in the BAR [Foreign Currency Translation and Remeasurement](../../bar/technical-accounting-combinations-and-reporting/foreign-currency-translation.md) chapter.

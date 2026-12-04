@@ -1,6 +1,6 @@
 # Expenditures and Expenses
 
-Governments report two different measures of what they spend. Governmental funds report **expenditures**: decreases in current financial resources, recognized on the modified accrual basis. The government-wide statements and proprietary funds report **expenses**: the cost of economic resources used up, recognized on the accrual basis. Buying a \$500,000 fire truck is a \$500,000 expenditure this year but only \$50,000 of expense per year over its life.
+Governments report two different measures of what they spend. Governmental funds report **expenditures**: decreases in current financial resources, recognized on the modified accrual basis. The government-wide statements and proprietary funds report **expenses**: the cost of economic resources used up, recognized on the accrual basis. Buying a \$500,000 fire truck with a 10-year life and no salvage value is a \$500,000 expenditure this year but only \$50,000 of expense per year over its life.
 
 The BAR blueprint asks you to calculate both, with journal entries: expenditures paid from available fund resources under modified accrual, and expenses under accrual. This chapter explains the recognition rule for each, works through the items that differ most (supplies, debt service, and employee-related liabilities), and ends with a conversion from fund expenditures to government-wide expenses.
 
@@ -45,7 +45,7 @@ A government may account for supplies inventory and prepaid items under either o
 | **Purchase method** | Debit Expenditures | No entry | Significant inventory is reported as an asset, offset by nonspendable fund balance |
 | **Consumption method** | Debit Inventory | Debit Expenditures, credit Inventory | Inventory is an asset; an equal amount of fund balance is nonspendable |
 
-Bear City buys \$60,000 of supplies during the year and has \$8,000 on hand at year-end.
+Bear City starts the year with no supplies on hand, buys \$60,000 of supplies during the year, and has \$8,000 on hand at year-end.
 
 Under the **purchase method**, the whole \$60,000 is an expenditure when bought:
 

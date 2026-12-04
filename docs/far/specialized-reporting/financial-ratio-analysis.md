@@ -72,7 +72,7 @@ Grizzly Inc. generates \$0.90 of operating cash for every \$1.00 of current liab
 
 ## Activity (Efficiency) Ratios
 
-These "turnover" ratios measure how quickly a company converts assets into cash or sales.
+These "turnover" ratios measure how quickly a company converts assets into cash or sales. The FAR blueprint lists accounts receivable turnover, inventory turnover, and days payables outstanding among the **liquidity** ratios, because they show how fast working capital turns into cash, so expect either label on the exam.
 
 ### Accounts Receivable Turnover
 
@@ -146,7 +146,7 @@ $$
 \text{DPO} = \frac{\text{Ending Accounts Payable}}{\text{COGS} / 365}
 $$
 
-A higher DPO means the company holds onto cash longer, but a very high DPO may signal strained supplier relationships.
+A higher DPO means the company holds onto cash longer, but a very high DPO may signal strained supplier relationships. Some texts use average accounts payable, or purchases instead of COGS; if a question gives those amounts, use them.
 
 **Example (Kodiak Partners):** Ending accounts payable (A/P) \$95,000; COGS \$730,000.
 

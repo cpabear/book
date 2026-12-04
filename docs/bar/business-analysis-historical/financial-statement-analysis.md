@@ -1,6 +1,6 @@
 # Financial Statement Analysis
 
-Preparing financial statements is only half the job. A CPA is also expected to read them: to see what changed, explain why, and judge what the change means for the entity's performance and risk. The BAR section tests exactly that skill. You will compare current results with prior periods and budgets, compute and interpret ratios, trace a transaction through the statements and notes, and use the outputs of data analytics to explain results.
+Preparing financial statements is only half the job. A CPA is also expected to read them: to see what changed, explain why, and judge what the change means for the entity's performance and risk. The BAR section tests exactly that skill in Area I, Group A, Topic 1 of the blueprint (financial statement analysis). You will compare current results with prior periods and budgets, compute and interpret ratios, trace a transaction through the statements and notes, and use the outputs of data analytics to explain results.
 
 This chapter starts with the two basic ways to arrange the numbers (horizontal and vertical analysis), moves to the main families of ratios and the DuPont model, and then covers budget comparisons, transaction analysis, and the data an analyst needs.
 
@@ -58,6 +58,8 @@ Because every line is a percentage, common-size statements let you compare compa
 ## Key Financial Ratios
 
 A ratio condenses two numbers into one that is easy to compare across periods and entities. The exam groups ratios into four families: **liquidity, profitability, solvency, and activity (efficiency)**.
+
+FAR tests whether you can calculate these ratios, and the FAR chapter on [Financial Ratio Analysis](../../far/specialized-reporting/financial-ratio-analysis.md) covers each one in detail, along with market measures such as earnings per share and the price-earnings ratio. BAR builds on that base. Expect to be asked what a ratio, or a change in it, says about the entity, and what probably caused it.
 
 ### Liquidity Ratios
 
@@ -290,6 +292,12 @@ Dr. Discount on Bonds Payable[cl] 15,000
 
 The ratios move as well. Debt-to-equity and debt-to-assets rise because liabilities increase with no change in equity. The current ratio improves because cash rises while the bonds are a long-term liability. Over the bond term, the higher interest expense lowers net income and times interest earned.
 
+:::tip[Exam Tip]
+
+A transaction that changes current assets and current liabilities by the **same amount** leaves working capital unchanged but still moves the current ratio, unless the ratio is exactly 1.0. Suppose Polar Inc. (current ratio 1.60, from \$240,000 ÷ \$150,000) pays \$50,000 of accounts payable in cash. The ratio rises to \$190,000 ÷ \$100,000 = 1.90, while working capital stays at \$90,000. When the current ratio is below 1.0, the same payment lowers it. The [Risk Management](../business-analysis-prospective/risk-management.md) chapter applies this approach to proposed transactions.
+
+:::
+
 ---
 
 ## Data Analytics in Financial Statement Analysis
@@ -306,7 +314,7 @@ Before you analyze anything, decide what data you need and check that it is comp
 | **Format** | Data types and encoding (numeric, text, date) | Currency values in USD, dates in YYYY-MM-DD |
 | **Source** | Where the data comes from (ERP system, general ledger, external feeds) | General ledger trial balance export |
 
-The financial statements and notes are themselves a key source. Segment disclosures break results down by operating segment, and for public business entities a new note on expense disaggregation (ASU 2024-03) will show how much of each expense caption is inventory purchases, employee compensation, depreciation, and intangible asset amortization. That note first applies to annual periods beginning after December 15, 2026, and is eligible for testing starting January 1, 2027.
+The financial statements and notes are themselves a key source. Segment disclosures break results down by reportable segment, including the significant segment expenses that public entities have disclosed since ASU 2023-07 (see [Public Company Reporting Topics](../technical-accounting-combinations-and-reporting/public-company-reporting-topics.md)). For public business entities, a new note on expense disaggregation (ASU 2024-03) will show how much of each relevant expense caption is inventory purchases, employee compensation, depreciation, and intangible asset amortization, and will disclose total selling expenses. That note first applies to annual periods beginning after December 15, 2026, and is eligible for testing starting January 1, 2027.
 
 ### Analytical Outputs
 
@@ -318,7 +326,7 @@ Analytic tools produce three broad kinds of output:
 | **Visualizations** | Trend line charts, scatter plots | Trends over time; correlations between two variables |
 | **Statistical models** | Regression analysis, anomaly detection | How a cost or revenue responds to a driver; unusual transactions |
 
-Analytics supports judgment; it does not replace it. A trend chart may show that revenue spikes every December. The analyst still has to decide whether that is normal seasonality, channel stuffing (pushing extra goods to distributors before year-end), or a one-time event. Likewise, a scatter plot showing that sales rise with advertising spending shows a correlation, not proof that one causes the other.
+Analytics supports judgment; it does not replace it. A trend chart may show that revenue spikes every December. The analyst still has to decide whether that is normal seasonality, channel stuffing (pushing extra goods to distributors before year-end), or a one-time event. Likewise, a scatter plot showing that sales rise with advertising spending shows a correlation, not proof that one causes the other. The statistics that measure how strong a relationship is (the correlation coefficient and $R^2$) are explained with regression in [Budgeting, Forecasting, and Projection](../business-analysis-prospective/budgeting-forecasting-and-projection.md).
 
 ---
 
@@ -330,6 +338,7 @@ Analytics supports judgment; it does not replace it. A trend chart may show that
 - **Forgetting to average.** ROA, ROE, and turnover ratios use average balances when beginning and ending amounts are both given.
 - **Ignoring leverage.** A rising ROE may come from more debt rather than better operations. Decompose it with DuPont before you call it an improvement.
 - **Mislabeling variances.** Favorable means favorable to *income*. Higher revenue is favorable; higher expense is unfavorable.
+- **Comparing ratios built on different accounting.** A LIFO company's inventory turnover and current ratio are not directly comparable with a FIFO company's, and year-end window dressing (such as paying down payables just before the balance sheet date) can flatter liquidity ratios.
 - **Stopping at the face of the statements.** Transaction questions often ask about the notes or about a ratio, not only the balance sheet and income statement.
 - **Skipping the reasonableness check.** If a current ratio comes out at 15.0, recheck the inputs before you move on.
 

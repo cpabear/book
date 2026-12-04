@@ -84,14 +84,14 @@ When the plans depend on forecasts, the auditor evaluates the significant assump
 
 The opinion is **not modified**. The auditor adds language that draws attention to the uncertainty and must use the terms **"substantial doubt"** and **"going concern."** The auditor should not use conditional language, such as saying the entity "may" be unable to continue if financing is not obtained.
 
-- **Nonissuers (AU-C 570):** the report includes a **separate section** with the heading "Substantial Doubt About the Entity's Ability to Continue as a Going Concern." It refers to the note that describes the conditions and management's plans and states that the opinion is not modified.
-- **Issuers (AS 2415):** the report includes an **explanatory paragraph** describing the substantial doubt.
+- **Nonissuers (AU-C 570):** the report includes a **separate section** with the heading "Substantial Doubt About the Entity's Ability to Continue as a Going Concern" (the AICPA illustration says "Company's" in place of "Entity's"). In the AICPA illustrations it follows the Basis for Opinion section. It refers to the note that describes the conditions and management's plans and states that the opinion is not modified.
+- **Issuers (AS 2415):** the report includes an **explanatory paragraph**, with an appropriate title, immediately following the opinion paragraph. The PCAOB's example says the conditions "raise substantial doubt about its ability to continue as a going concern" and, unlike the AICPA version, has no closing sentence saying the opinion is not modified.
 
-**Example language** (paraphrased from the AICPA illustration):
+**Example language** for Sloth Security, a nonissuer (adapted from the AICPA illustration):
 
 > *Substantial Doubt About the Company's Ability to Continue as a Going Concern*
 >
-> *The accompanying financial statements have been prepared assuming that Sloth Security will continue as a going concern. As discussed in Note 12 to the financial statements, the Company has suffered recurring losses from operations and has a net capital deficiency, and management has stated that these conditions raise substantial doubt about the Company's ability to continue as a going concern. Management's evaluation of the events and conditions and its plans regarding these matters are also described in Note 12. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. Our opinion is not modified with respect to this matter.*
+> *The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 12 to the financial statements, the Company has suffered recurring losses from operations, has a net capital deficiency, and has stated that substantial doubt exists about the Company's ability to continue as a going concern. Management's evaluation of the events and conditions and management's plans regarding these matters are also described in Note 12. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. Our opinion is not modified with respect to this matter.*
 
 ### Other Outcomes
 
@@ -99,15 +99,16 @@ The opinion is **not modified**. The auditor adds language that draws attention 
 |---|---|
 | Substantial doubt remains; disclosure adequate | Unmodified opinion with a going concern section (nonissuer) or explanatory paragraph (issuer) |
 | Substantial doubt remains; disclosure **inadequate** | Qualified or adverse opinion, because the inadequate disclosure is a departure from GAAP |
-| Substantial doubt **alleviated** by management's plans | No going concern section or paragraph, but the auditor still evaluates the disclosure GAAP requires about the conditions and the plans |
+| Substantial doubt **alleviated** by management's plans | No going concern section or paragraph, but the auditor still evaluates the disclosure GAAP requires about the conditions and the plans, and may add an emphasis-of-matter paragraph about them |
+| Statements use the going concern basis, but the auditor judges that basis **inappropriate** | Adverse opinion |
 | Auditor cannot obtain enough evidence to evaluate going concern | Scope limitation: qualified opinion or disclaimer |
-| Several significant uncertainties together (rare) | The auditor may disclaim an opinion instead of adding a going concern section |
+| Several significant uncertainties together (rare) | The auditor may disclaim an opinion instead of adding a going concern section (both AU-C 570 and AS 2415 allow this) |
 | Liquidation is imminent and the statements use the **liquidation basis** | Going concern language does not apply; the auditor reports on the liquidation basis statements, typically with an emphasis-of-matter paragraph about the basis |
 
 One more rule appears on the exam. If substantial doubt existed last year and has been removed this year, the going concern section in last year's report is **not repeated** when the prior-year statements are presented with the current year's.
 
 :::warning[Common Trap]
 
-A going concern section or paragraph does **not** turn an unmodified opinion into a qualified one. The opinion is modified only if the disclosure is inadequate (qualified or adverse) or the auditor cannot obtain enough evidence (qualified or disclaimer).
+A going concern section or paragraph does **not** turn an unmodified opinion into a qualified one. The opinion is modified only if the disclosure is inadequate (qualified or adverse), the going concern basis itself is inappropriate (adverse), or the auditor cannot obtain enough evidence (qualified or disclaimer).
 
 :::

@@ -56,7 +56,7 @@ A practitioner may not willfully, recklessly, or through gross incompetence sign
 
 When a practitioner gives **written advice** on a federal tax matter, the advice must rest on reasonable factual and legal assumptions, consider all relevant facts the practitioner knows or should know, and relate the law to those facts. The practitioner may not take into account the chance that a return will not be audited or that an issue will not be raised.
 
-AICPA members also follow the AICPA's Statements on Standards for Tax Services, revised effective January 1, 2024. The REG blueprint's reference list names Circular 230 and the Code rather than those statements, so this chapter focuses on the federal rules.
+AICPA members also follow the AICPA's **Statements on Standards for Tax Services (SSTSs)**, revised effective January 1, 2024. The REG blueprint's reference list names Circular 230 and the Code rather than those statements, so this chapter focuses on the federal rules, but the SSTSs point the same way. A member follows the taxing authority's standards for return positions, which for a federal return are the ones in this chapter, and at a minimum needs a good-faith belief that a position has a realistic possibility of being sustained on its merits (or a reasonable basis, if the position is disclosed). A member who learns of an error in a client's return should promptly tell the client, explain the consequences, and recommend corrective action. The member may not tell the taxing authority without the client's permission unless the law requires it, and should consider withdrawing if the client will not correct the error.
 
 ### Fees, Records, and Advertising
 
@@ -68,7 +68,7 @@ AICPA members also follow the AICPA's Statements on Standards for Tax Services, 
 
 Separately, a practitioner may not charge an **unconscionable** fee for any IRS matter.
 
-**Client records.** At the client's request, a practitioner must promptly return the client's records needed to comply with federal tax obligations, even during a fee dispute. The practitioner may keep copies. What the practitioner may hold back while unpaid is its own work product, such as a return it prepared but has not yet delivered.
+**Client records.** At the client's request, a practitioner must promptly return the client's records needed to comply with federal tax obligations, even during a fee dispute. The practitioner may keep copies. What the practitioner may hold back while unpaid is its own work product, such as a return it prepared but has not yet delivered. If state law lets a practitioner keep a client's records during a fee dispute, Circular 230 requires the practitioner to return only the records the client must attach to its return, while giving the client reasonable access to review and copy the rest.
 
 **Advertising and solicitation.** Practitioners may advertise, but not with false, fraudulent, coercive, or misleading statements. They may publish fee information such as hourly rates and fixed fees. An enrolled agent may describe the credential as "enrolled to represent taxpayers before the Internal Revenue Service" but may not use the word "certified" or imply employment by the IRS.
 
@@ -87,6 +87,8 @@ The IRS **Office of Professional Responsibility (OPR)** enforces Circular 230. F
 | **Disbarment** | Loss of the right to practice; the practitioner may ask for reinstatement after 5 years |
 | **Monetary penalty** | Up to the gross income derived from the conduct; may be imposed on the practitioner, the firm, or both, alone or in addition to another sanction |
 
+Circular 230 §10.51 gives examples of **disreputable conduct**, including a conviction for a federal tax crime or a crime involving dishonesty, giving false or misleading information to the IRS, misappropriating money a client gave the practitioner to pay its taxes, willfully failing to file one's own return, being suspended or disbarred as a CPA or attorney, and giving a false opinion knowingly, recklessly, or through gross incompetence.
+
 ---
 
 ## Tax Return Preparers
@@ -96,7 +98,7 @@ The IRS **Office of Professional Responsibility (OPR)** enforces Circular 230. F
 Under IRC §7701(a)(36), a **tax return preparer** is any person who prepares for compensation, or who employs others to prepare for compensation, all or a substantial portion of a tax return or claim for refund. Every paid preparer must have a **Preparer Tax Identification Number (PTIN)**. Three parts of the definition drive most exam questions:
 
 - **Compensation is required.** Someone who prepares a return for a friend or relative for free is not a tax return preparer.
-- **A substantial portion is enough.** A person who prepares a schedule, or gives advice on an entry, that is a substantial portion of the return is a preparer even without preparing the whole return.
+- **A substantial portion is enough.** A person who prepares a schedule, or gives advice on an entry, that is a substantial portion of the return is a preparer even without preparing the whole return. For a nonsigning preparer, a portion is not substantial if it involves less than \$10,000, or less than \$400,000 and also less than 20% of the gross income shown on the return.
 - **Some helpers are excluded.** A person is not a preparer if they provide only typing, data entry, or other mechanical help, prepare a return for their regular employer, or prepare a return as a fiduciary (such as an executor).
 
 ### Signing and Nonsigning Preparers
@@ -132,7 +134,7 @@ A preparer is penalized when an understatement on a return results from a positi
 
 The penalty is the **greater of \$1,000 or 50%** of the income the preparer derived (or will derive) from the return. It does not apply if the preparer shows reasonable cause and good faith.
 
-> **Example:** Marcus, a CPA, prepares a client's return and claims an aggressive deduction without disclosing it. The position lacks substantial authority. Marcus earned a \$3,000 fee. His penalty is the greater of \$1,000 or 50% × \$3,000 = \$1,500, so the penalty is **\$1,500**.
+> **Example:** Marcus, a CPA, prepares a client's return and claims an aggressive deduction without disclosing it. The position lacks substantial authority, and Marcus should have known that. Marcus earned a \$3,000 fee. His penalty is the greater of \$1,000 or 50% × \$3,000 = \$1,500, so the penalty is **\$1,500**.
 
 ### Willful or Reckless Conduct: §6694(b)
 
@@ -154,7 +156,7 @@ Section 6695 penalizes routine compliance failures, whether or not any tax is un
 | Endorsing or negotiating a client's refund check | §6695(f) | Per check |
 | Failing due diligence for the earned income credit, child tax credit, American Opportunity credit, or head of household status | §6695(g) | Per failure |
 
-The dollar amounts are indexed for inflation. For returns filed in 2026, the penalty is \$65 per failure (capped at \$32,500 a year) for subsections (a) through (e), and \$650 per check or per due-diligence failure.
+The dollar amounts are indexed for inflation. For returns filed in 2027 (mostly 2026 returns), the penalty is \$65 per failure (capped at \$33,000 a year) for subsections (a) through (e), and \$665 per check or per due-diligence failure. For returns filed in 2028, the amounts are \$65 (capped at \$34,500) and \$690.
 
 > **Example:** Jamie files 600 returns during the 2026 filing season and leaves the PTIN off 10 of them. Using the 2026 amount, the penalty is 10 × \$65 = **\$650**.
 

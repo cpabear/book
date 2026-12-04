@@ -6,13 +6,15 @@ title: BAR
 
 # Business Analysis and Reporting (BAR)
 
-**Business Analysis and Reporting** is one of the three discipline sections of the CPA exam, alongside Information Systems and Controls (ISC) and Tax Compliance and Planning (TCP). Every candidate takes the three core sections (AUD, FAR, and REG) and chooses one discipline. BAR is the natural choice if your career runs toward financial reporting, financial analysis, or technical accounting, because it goes past FAR in two directions: it asks you to **analyze** results rather than just record them, and it covers advanced topics such as business combinations, derivatives, and governmental reporting in more depth.
+**Business Analysis and Reporting** is one of the three Discipline sections of the CPA exam, alongside Information Systems and Controls (ISC) and Tax Compliance and Planning (TCP). Every candidate takes the three Core sections (AUD, FAR, and REG) and chooses one Discipline. BAR is the natural choice if your career runs toward financial reporting, financial analysis, or technical accounting, because it goes past FAR in two directions: it asks you to **analyze** results rather than just record them, and it covers advanced topics such as business combinations, derivatives, and governmental reporting in more depth.
 
 This section of the CPA Bear Book follows the 2027 BAR blueprint. Whether you are computing the net present value of a capital project for **Panda Industries**, judging when **Cub Entertainment** should recognize revenue on a multi-element contract, or reconciling a city's fund statements to its government-wide statements, the chapters ahead walk you through the ideas, the rules, and worked examples.
 
 :::info[Exam Structure]
 
-The BAR exam is **4 hours** long, with **50 multiple-choice questions** and **7 task-based simulations**. The two parts are weighted equally (50% each). The questions come in five testlets: two of multiple-choice questions, then three of simulations.
+The BAR exam is **4 hours** long, with **50 multiple-choice questions** and **7 task-based simulations**. The two parts are weighted equally (50% each). The questions come in five testlets: two of 25 multiple-choice questions each, then three of simulations (2, 3, and 2).
+
+Unlike the Core sections, which can be taken year-round, BAR and the other Discipline sections are offered only in the first month of each calendar quarter, and scores for each testing window are released together on one target date. In 2027 the exam moves to a new delivery platform: no exams are given July 1-11, 2027, and the third-quarter Discipline window runs July 12 to August 12, 2027. The switch changes the interface, not what is tested. The target score release dates for 2027 are March 16 (January window), June 9 (April window), September 28 (July 12 to August 12 window), and December 17 (October window). Check the AICPA's score release page before you schedule, because these target dates can change.
 
 :::
 
@@ -30,9 +32,9 @@ The 2027 blueprint, effective January 1, 2027, organizes BAR into three areas. T
 
 BAR leans toward higher-order skills. Analysis questions make up 30-40% of the exam, application 45-55%, and remembering and understanding 10-20%. Evaluation is not tested. The AICPA publishes the blueprints at aicpa-cima.com; check there for any later revision before you finalize a study plan.
 
-:::note[Testing before January 1, 2027?]
+:::note[Started with 2026 materials?]
 
-This book still applies. The only 2027 change to BAR clarifies that the OPEB liability task covers plans administered through a trust and plans that are not, and both cases were already part of the standards. A few new FASB standards (ASUs 2025-03, 2025-04, 2025-07, and 2025-09) become testable on January 1, 2027; the chapters that cover them say so.
+They still apply. The last BAR window under the 2026 Blueprint ran October 1-31, 2026, so every BAR sitting from here on uses the 2027 Blueprint. The only 2027 change to BAR clarifies that the OPEB liability task covers plans administered through a trust and plans that are not, and both cases were already part of the standards. A few new FASB standards (ASUs 2025-03, 2025-04, 2025-07, and 2025-09) become testable on January 1, 2027; the chapters that cover them say so.
 
 :::
 
@@ -48,16 +50,17 @@ This is the largest area and the one that makes BAR different from FAR. Instead 
 
 - **Financial statement analysis**: comparing results with prior periods and budgets, explaining variances, interpreting ratios, and using data analytics outputs to explain results. If **Bear Co.** reports a falling current ratio while revenue grows, you should be able to say what that signals about working capital.
 - **Non-financial and non-GAAP measures**: benchmarking, the balanced scorecard, and measures such as EBITDA, free cash flow, and customer retention.
-- **Managerial and cost accounting**: fixed, variable, and mixed costs; absorption, variable, activity-based, process, and job order costing; variance analysis; and price, volume, and mix analysis of sales.
-- **Budgeting, forecasting, and projection**: preparing data for analysis, building budgets on supportable assumptions, forecasting techniques, and planning tools such as sensitivity, what-if, and breakeven analysis.
+- **Managerial and cost accounting**, in three chapters: fixed, variable, and mixed costs with CVP analysis; [Costing Methods](./business-analysis-historical/costing-methods.md) (job order, process, activity-based, absorption, and variable costing); and [Variance Analysis](./business-analysis-historical/variance-analysis.md) (standard cost and flexible budget variances, and price, volume, and mix analysis of sales).
+- **Budgeting, forecasting, and projection**: preparing data for analysis, building budgets on supportable assumptions, and forecasting techniques, with a separate chapter on [Planning Techniques](./business-analysis-prospective/planning-techniques.md) (cost-benefit, breakeven, sensitivity, and what-if analysis, and predictive analytics).
 - **Capital structure**: cost of capital, leverage, liquidity, loan covenants, and financing strategies. You might need to show how a new loan would affect **Polar Inc.**'s covenants.
 - **Investment decision models**: present value and NPV, IRR, payback, economic value added, and how changes in assumptions (for example, in the Black-Scholes model) change a valuation. These tools tell you whether **Kodiak Partners** should accept a proposed investment.
-- **Risk management**: the COSO Enterprise Risk Management framework, including its application to ESG risks, strategies for mitigating financial risks, working capital management, and SWOT analysis.
+- **Risk management**: the COSO Enterprise Risk Management framework, including its application to ESG risks, strategies for mitigating financial risks, and SWOT analysis.
+- **Working capital management**: conservative, matching, and aggressive strategies, the cash conversion cycle, managing cash, receivables, inventory, and payables, and comparing short-term financing sources by effective annual rate.
 - **Economic and market influences**: supply, demand, and elasticity; inflation; opportunity cost; and how market conditions shape strategy and acquisition decisions.
 
 ### Area II: Technical Accounting and Reporting (35-45%)
 
-These topics build on FAR but are tested at greater depth, often through contracts and agreements you must interpret.
+Some of these topics also appear in FAR, such as revenue recognition and leases, and BAR tests them at greater depth, often through contracts and agreements you must interpret. Others are tested only in BAR: the acquisition method, goodwill and other indefinite-lived intangibles, variable interest entities, foreign currency translation and remeasurement, stock compensation, lessor accounting, derivatives and hedging, and employee benefit plan statements. FAR keeps consolidation procedures (the eliminations and adjustments themselves), foreign currency transactions, and the core of lessee accounting.
 
 - **Indefinite-lived intangible assets and goodwill**: initial measurement, impairment indicators, and impairment testing, including the private company alternative.
 - **Internally developed software**: capitalization of software for internal use and software to be sold. The project-stage model for internal-use software remains the tested rule through 2027; ASU 2025-06 replaces it for testing starting January 1, 2028.
@@ -65,7 +68,8 @@ These topics build on FAR but are tested at greater depth, often through contrac
 - **Stock compensation**: grant date, vesting conditions, valuation inputs and models, and journal entries for equity-classified and liability-classified awards.
 - **Research and development costs**: identifying R&D and calculating the amount expensed.
 - **Business combinations**: the acquisition method, goodwill or a bargain purchase gain, noncontrolling interests, contingent consideration, and measurement period adjustments.
-- **Consolidated financial statements**: variable interest entities, noncontrolling interests, functional currency, and foreign currency translation adjustments.
+- **Consolidated financial statements**: variable interest entities, noncontrolling interests, and changes in the parent's ownership interest.
+- **Foreign currency translation and remeasurement**: functional currency indicators, translating and remeasuring a foreign subsidiary's statements, and presenting translation adjustments in the consolidated statement of comprehensive income.
 - **Derivatives and hedge accounting**: identifying derivatives, hedge accounting criteria, presentation of gains and losses, and journal entries for interest rate swaps in fair value and cash flow hedges.
 - **Leases**: lessor classification and accounting, seller-lessee accounting for sale and leaseback transactions, and interpreting lease agreements to check a lessee's accounting.
 - **Public company reporting**: Regulation S-X and Regulation S-K, XBRL, and segment reporting under ASC 280.
@@ -81,7 +85,7 @@ This area covers governmental accounting and reporting under GASB standards. It 
 - **Deriving the government-wide statements**: converting governmental fund amounts to governmental activities and preparing the required reconciliations.
 - **Specific transactions**: net position and fund balance components, capital assets, long-term liabilities (including pensions, OPEB, and compensated absences), interfund activity, nonexchange revenues, expenditures and expenses, and budgetary accounting with encumbrances.
 
-Several recent GASB statements are now tested, most notably **GASB 103** (financial reporting model improvements), which changed MD&A, budgetary comparisons, and the proprietary fund operating statement, and **GASB 101** (compensated absences). The chapters in this area teach the current rules.
+Several recent GASB statements are now tested, most notably **GASB 103** (financial reporting model improvements), which changed MD&A, the reporting of unusual or infrequent items, the proprietary fund operating statement, major component unit presentation, and budgetary comparisons; **GASB 101** (compensated absences); and **GASB 104** (separate disclosure of certain capital assets). The chapters in this area teach the current rules.
 
 ---
 
@@ -91,7 +95,7 @@ Several recent GASB statements are now tested, most notably **GASB 103** (financ
 |---|---|
 | **FASB Accounting Standards Codification** | The single source of authoritative U.S. GAAP for nongovernmental entities |
 | **SEC Regulation S-X** | Form and content of financial statements filed with the SEC |
-| **SEC Regulation S-K** | Non-financial disclosures in SEC filings |
+| **SEC Regulation S-K** | Disclosures outside the financial statements in SEC filings, such as MD&A and the rules for non-GAAP measures (Item 10(e)) |
 | **Securities Exchange Act of 1934** | The law governing periodic reporting by public companies |
 | **GASB Codification, Statements, Interpretations, Technical Bulletins, and Concepts Statements** | Authoritative standards for state and local governments |
 | **NCGA Statements and Interpretations** | Older governmental standards that remain in effect where GASB has not superseded them |
@@ -103,7 +107,7 @@ Several recent GASB statements are now tested, most notably **GASB 103** (financ
 
 1. **Start with Area I.** It carries the most weight and builds the analytical habits the rest of the exam rewards. Begin with financial statement analysis and cost accounting, then move to budgeting, capital structure, and valuation.
 2. **Layer in Area II.** If you passed FAR recently, use that base, but focus on the parts that need judgment: revenue contracts, consolidation, and hedges.
-3. **Finish with Area III.** Governmental accounting is self-contained. Learn the fund structure and measurement focuses first, then the transactions and reconciliations.
+3. **Finish with Area III.** Governmental accounting is self-contained. Learn the fund structure and measurement focuses first (FAR's [governmental accounting](../far/specialized-reporting/governmental-accounting.md) chapter covers them), then the transactions and reconciliations.
 4. **Practice scenarios, not just formulas.** Analysis and application together make up most of the exam. Work problems where, for example, **Sloth Security** must decide whether to lease or buy equipment, or **Panda Industries** must decide whether an acquisition's goodwill is impaired.
 5. **Build a formula sheet.** Ratios, WACC, NPV, and the variance formulas come up constantly in Area I.
 6. **Connect the areas.** One simulation might ask you to record **Bear Co.**'s acquisition of a subsidiary (Area II), test the goodwill for impairment (Area II), and analyze the effect on its ratios (Area I).

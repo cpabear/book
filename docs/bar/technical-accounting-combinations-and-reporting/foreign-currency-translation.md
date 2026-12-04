@@ -1,0 +1,408 @@
+# Foreign Currency Translation and Remeasurement
+
+When Bear Co. owns a subsidiary in London, the subsidiary keeps its books in pounds. Bear Co. reports in dollars, so before the subsidiary can be consolidated, every amount in its statements has to be restated in dollars. ASC 830, _Foreign Currency Matters_, says how. The method depends on which currency really drives the subsidiary's business, and that judgment decides whether the effect of exchange rate changes lands in net income or in other comprehensive income (OCI). For a company with large foreign operations, it can move reported earnings by millions with no change in how the business performs.
+
+The BAR blueprint tests this topic with two tasks at the **Application** level: "Calculate foreign currency translation adjustments (local currency to functional currency and/or functional currency to reporting currency) to prepare consolidated financial statements." and "Determine the appropriate presentation of foreign currency translation adjustments in the consolidated statement of comprehensive income." Both rest on a third task, at the **Remembering and Understanding** level: "Recall the basic functional currency concepts including the indicators to be considered when determining a subsidiary's functional currency."
+
+The chapter starts with the functional currency. It then works through translation under the current rate method with one running example, Bear Co.'s U.K. subsidiary Grizzly Ltd., and uses the same numbers to show how the translation adjustment is presented in comprehensive income, how a noncontrolling interest shares in it, and when it is released into net income. It then covers remeasurement under the temporal method, highly inflationary economies, the two-step case in which both methods apply, and where these steps fit in the consolidation process, and closes with a summary, common traps, and practice questions. Foreign currency **transactions** (receivables and payables in a foreign currency, and their transaction gains and losses) are FAR material, covered in [Foreign Currency Issues](../../far/special-topics-and-transactions/foreign-currency-issues.md). When a parent must consolidate at all is covered in [Consolidated Financial Statements](./consolidated-financial-statements.md).
+
+---
+
+## Functional Currency
+
+Three currencies can be involved. The **local currency** is the one the subsidiary keeps its books in, usually the currency of the country where it operates. The **functional currency** is the currency of the primary economic environment in which the subsidiary operates: the currency in which it mainly generates and spends cash. The **reporting currency** is the one the consolidated statements are presented in, which for a U.S. parent is the U.S. dollar. The local and functional currencies are usually the same, but not always.
+
+The functional currency decides the method. ASC 830 lists economic indicators that point one way or the other:
+
+| Indicator | Points to the local currency | Points to the parent's currency |
+| --- | --- | --- |
+| **Cash flows** | Mainly in local currency; do not directly affect the parent's cash flows | Directly affect the parent's cash flows and are readily available for remittance |
+| **Sales prices** | Set by local competition and regulation; not responsive to short-term exchange rate changes | Set by worldwide markets; responsive to short-term exchange rate changes |
+| **Sales market** | Active local market | Mainly in the parent's country, or priced in the parent's currency |
+| **Expenses** | Mainly local labor, materials, and costs | Mainly components obtained from the parent's country |
+| **Financing** | Mainly in local currency, serviced by local operations | Mainly from the parent or in the parent's currency, or needs the parent's cash to service |
+| **Intercompany transactions** | Few, with little interrelationship with the parent | Many, with extensive interrelationship with the parent |
+
+No single indicator decides the question. When the indicators are mixed, management uses judgment to pick the currency that best reflects the subsidiary's economic results. A subsidiary that is essentially a local business has a local functional currency. One that is an extension of the parent, selling the parent's products and funded by the parent, has the parent's currency as its functional currency. Once chosen, the functional currency is used consistently unless the economic facts change significantly.
+
+There is one override. If the subsidiary operates in a **highly inflationary economy**, its statements are remeasured as if the **reporting currency** were its functional currency, whatever the indicators say. That rule has its own section [below](#highly-inflationary-economies).
+
+The functional currency decision determines which method applies:
+
+```mermaid
+graph TD
+    A["What is the subsidiary's<br/>functional currency?"] -->|"Its local currency"| C["Translate<br/>current rate method"]
+    A -->|"Parent's currency,<br/>or highly inflationary"| D["Remeasure<br/>temporal method"]
+    A -->|"A third currency"| E["Remeasure into it,<br/>then translate"]
+    C --> G["Translation adjustment<br/>to OCI"]
+    D --> H["Remeasurement gain<br/>or loss to net income"]
+    E --> I["Gain or loss to net income,<br/>then adjustment to OCI"]
+    style C fill:#cfe2f3,stroke:#333
+    style D fill:#fff2cc,stroke:#333
+    style E fill:#fff2cc,stroke:#333
+    style G fill:#d9ead3,stroke:#333
+    style H fill:#f4cccc,stroke:#333
+    style I fill:#d9ead3,stroke:#333
+```
+
+---
+
+## Translation: The Current Rate Method
+
+**Translation** applies when the subsidiary's functional currency is its local currency. The goal is to express the subsidiary's results in dollars while keeping its financial relationships (its margins and ratios) intact, so nearly everything is translated at current or average rates.
+
+| Item | Rate |
+| --- | --- |
+| All assets and liabilities | Current rate at the balance sheet date |
+| Common stock and APIC | Historical rate when issued |
+| Retained earnings | Carried forward: beginning balance in dollars, plus translated net income, minus translated dividends |
+| Revenues and expenses | Rates when recognized; a weighted-average rate in practice |
+| Dividends | Rate on the declaration date |
+
+Because net assets are translated at the current rate while equity is carried at historical rates, the translated balance sheet does not balance on its own. The difference is the **translation adjustment**. It is reported in **other comprehensive income (OCI)** each period and accumulates in **accumulated other comprehensive income (AOCI)**, where it is often called the **cumulative translation adjustment (CTA)**. It does not go to net income while the subsidiary is held, because it is an unrealized effect of rate changes on a long-term investment that will not be turned into cash any time soon.
+
+The direction of the adjustment is intuitive: when the foreign currency weakens against the dollar, the parent's investment in the subsidiary's net assets is worth fewer dollars, and the adjustment is a debit (a loss in OCI). When the foreign currency strengthens, the adjustment is a credit.
+
+### Example: Bear Co. Translates Grizzly Ltd.
+
+Bear Co. owns 100% of Grizzly Ltd., a U.K. subsidiary whose functional currency is the British pound. Rates for Year 2, in U.S. dollars per pound:
+
+| Rate | Dollars per pound |
+| --- | --: |
+| January 1, Year 2 | \$1.25 |
+| December 31, Year 2 | \$1.20 |
+| Weighted average, Year 2 | \$1.22 |
+| When common stock was issued | \$1.50 |
+| When dividends were declared | \$1.23 |
+
+Grizzly's Year 2 figures in pounds: total assets £960,000, total liabilities £400,000, common stock £200,000, beginning retained earnings £300,000, revenues £500,000, expenses £420,000, and dividends declared £20,000. From last year's translation, beginning retained earnings were \$380,000 and beginning AOCI was a debit of \$55,000.
+
+**Step 1: Income statement at the average rate.** Revenues are £500,000 × \$1.22 = \$610,000, and expenses are £420,000 × \$1.22 = \$512,400, so net income is **\$97,600**.
+
+**Step 2: Dividends at the declaration-date rate.** £20,000 × \$1.23 = **\$24,600**.
+
+**Step 3: Retained earnings.** \$380,000 + \$97,600 - \$24,600 = **\$453,000**.
+
+**Step 4: Balance sheet.**
+
+| Account | Pounds | Rate | Dollars |
+| --- | --: | --- | --: |
+| Total assets | £960,000 | \$1.20 current | \$1,152,000 |
+| Total liabilities | £400,000 | \$1.20 current | \$480,000 |
+| Common stock | £200,000 | \$1.50 historical | \$300,000 |
+| Retained earnings | | From Step 3 | \$453,000 |
+
+**Step 5: Cumulative translation adjustment (the plug).** Net assets in dollars are \$1,152,000 - \$480,000 = \$672,000. Common stock and retained earnings total \$753,000. The AOCI balance must therefore be \$672,000 - \$753,000 = a **debit of \$81,000**.
+
+**Step 6: Translation adjustment for Year 2.** AOCI moved from a \$55,000 debit to an \$81,000 debit, so the Year 2 adjustment in OCI is a **\$26,000 loss**. You can confirm it directly by applying each rate change to the items it affected. Grizzly began the year with net assets of £500,000 (£200,000 of stock plus £300,000 of retained earnings):
+
+| Source | Calculation | Effect |
+| --- | --- | --: |
+| Beginning net assets | £500,000 × (\$1.20 - \$1.25) | (\$25,000) |
+| Net income | £80,000 × (\$1.20 - \$1.22) | (\$1,600) |
+| Dividends | -£20,000 × (\$1.20 - \$1.23) | \$600 |
+| **Translation adjustment** | | **(\$26,000)** |
+
+The loss makes sense: the pound weakened during the year, so Grizzly's net assets are worth fewer dollars. The dividend line is a small gain because the pounds paid out left the company at \$1.23, before the pound fell to \$1.20.
+
+---
+
+## Presenting the Translation Adjustment
+
+The year's translation adjustment is a component of OCI, and the cumulative amount sits in AOCI within equity. For Grizzly, the Year 2 amounts that flow into Bear Co.'s consolidated statements are:
+
+| Grizzly's contribution to comprehensive income, Year 2 | Amount |
+| --- | --: |
+| Net income | \$97,600 |
+| Other comprehensive loss: foreign currency translation adjustment | (\$26,000) |
+| **Comprehensive income** | **\$71,600** |
+
+| Equity attributable to Grizzly in consolidation | Amount |
+| --- | --: |
+| Common stock | \$300,000 |
+| Retained earnings | \$453,000 |
+| AOCI (translation adjustment) | (\$81,000) |
+| **Total** | **\$672,000** |
+
+The general OCI rules in the FAR [Statement of Comprehensive Income](../../far/financial-statement-presentation/comprehensive-income.md#presenting-comprehensive-income) chapter apply. The adjustment appears in a single continuous statement of comprehensive income or in a separate statement right after the income statement, never only in the statement of changes in equity, and it is shown net of tax or before tax with the tax effect on its own line. Often there is no tax effect, because a parent that intends to reinvest the subsidiary's earnings indefinitely records no deferred taxes on its investment. The notes roll the CTA forward from its beginning to its ending balance, showing the period's adjustment, the taxes allocated to it, and any amounts reclassified into net income. Gains and losses on a hedge of a net investment in a foreign operation join the CTA and are released with it (see [Derivatives and Hedge Accounting](./derivatives-and-hedge-accounting.md#three-kinds-of-hedges)).
+
+### When the Subsidiary Is Not Wholly Owned
+
+When a noncontrolling interest (NCI) owns part of a foreign subsidiary, it bears its share of the exchange rate effect, so its share of the translation adjustment is attributed to it, just like its share of net income (ASC 830-30-45-17). The consolidated statement of comprehensive income shows, on its face, net income and comprehensive income each split between the parent and the NCI.
+
+Suppose Bear Co. owns 80% of Grizzly instead of 100%, its own operations earn \$500,000 (excluding anything from Grizzly), and there are no intercompany items, goodwill, or fair value adjustments. The NCI's share of Grizzly's net income is 20% × \$97,600 = \$19,520, and its share of the translation loss is 20% × \$26,000 = \$5,200.
+
+| Bear Co. consolidated, Year 2 | Amount |
+| --- | --: |
+| Net income | \$597,600 |
+| Other comprehensive loss: foreign currency translation adjustment | (26,000) |
+| **Comprehensive income** | **\$571,600** |
+| Net income attributable to Bear Co. | \$578,080 |
+| Net income attributable to the NCI | 19,520 |
+| Comprehensive income attributable to Bear Co. | \$557,280 |
+| Comprehensive income attributable to the NCI | 14,320 |
+
+The NCI's comprehensive income is \$19,520 - \$5,200 = \$14,320, which is 20% of Grizzly's \$71,600. Bear Co.'s is \$578,080 - \$20,800 = \$557,280. Note that the full \$26,000 appears in consolidated OCI; the split happens only in the attribution lines below comprehensive income.
+
+On the balance sheet, the AOCI line in Bear Co.'s equity holds only Bear Co.'s 80% of the CTA: a debit of \$44,000 at the start of the year, plus its \$20,800 share of the year's loss, for \$64,800 at year-end. The NCI's 20% (a \$16,200 debit) is not in that line. It is part of the NCI balance, which is 20% × \$672,000 = \$134,400.
+
+---
+
+## Releasing the Cumulative Translation Adjustment
+
+The CTA stays in AOCI for as long as the parent holds the foreign entity, because until then the exchange rate effect is unrealized. ASC 830-30-40-1 releases it when the investment is **sold** or the foreign entity is **completely or substantially completely liquidated**. The amount attributable to that entity is removed from AOCI and reported in net income as part of the gain or loss on the sale or liquidation, in the same period.
+
+Return to the 100%-owned case. On January 1, Year 3, while the rate is still \$1.20, Bear Co. sells Grizzly for \$700,000 in cash. In consolidation, Grizzly's net assets are carried at \$672,000 and its CTA is the \$81,000 debit. The price exceeds the carrying amount by \$28,000, but the \$81,000 of accumulated translation losses must now be recognized, so the net result is a **loss of \$53,000**:
+
+```journal
+Jan 1, Year 3
+Dr. Cash[a] 700,000
+Dr. Loss on Sale of Grizzly Ltd.[lo] 53,000
+Cr. Net Assets of Grizzly Ltd.[a] 672,000
+Cr. AOCI (Translation Adjustment)[e] 81,000
+```
+
+In Year 3 OCI, the release appears as a **reclassification adjustment** of \$81,000, a positive item that offsets the \$81,000 of translation losses now inside the loss on sale. Without it, the same exchange loss would be counted twice in comprehensive income: once in OCI in the years it arose and again in net income now. The sale's net effect on Year 3 comprehensive income is the \$53,000 loss in net income plus the \$81,000 reclassification, or \$28,000, the excess of the price over the carrying amount.
+
+The exam point is which events release the CTA:
+
+| Event | CTA released into net income |
+| --- | --- |
+| Sale of the entire investment | All of it |
+| Complete or substantially complete liquidation | All of it |
+| Loss of control, even if the parent keeps an interest | All of it |
+| Partial sale of a subsidiary, control kept | None; a pro rata share moves to the NCI |
+| Partial sale of an equity method investment in a foreign entity | A pro rata share |
+| Sale of a business or assets within a foreign entity, short of liquidating it | None |
+| Dividends from the subsidiary | None |
+
+The rows on control follow the consolidation rules in [Changes in the Parent's Ownership Interest](./consolidated-financial-statements.md#changes-in-the-parents-ownership-interest). If Bear Co. sold only 20% of Grizzly and kept control, the sale would be an equity transaction with no gain or loss in net income, and none of the CTA would be released. Instead, 20% of the \$81,000 debit, or \$16,200, would be reattributed from Bear Co.'s AOCI to the NCI, with the offset in additional paid-in capital. If Bear Co. sold 60% and kept 40%, it would lose control and deconsolidate Grizzly, and the **entire** \$81,000 would be released into the gain or loss, even though Bear Co. keeps an equity method investment.
+
+---
+
+## Remeasurement: The Temporal Method
+
+**Remeasurement** applies when the subsidiary's functional currency is the parent's reporting currency (or the economy is highly inflationary). The aim is to produce the same dollar amounts that would have resulted if the subsidiary had recorded its transactions in dollars from the start. So items carried at historical cost keep their historical rates, and only monetary items (cash and amounts to be received or paid in a fixed number of currency units) move with the current rate.
+
+| Item | Rate |
+| --- | --- |
+| Monetary assets and liabilities (cash, receivables, payables, debt) | Current rate |
+| Nonmonetary assets and liabilities (inventory at cost, fixed assets, intangibles, prepaid expenses, deferred revenue) | Historical rates |
+| Common stock and APIC | Historical rate |
+| Revenues and most expenses | Average rate |
+| Cost of goods sold, depreciation, and amortization | Historical rates of the related assets |
+
+The balancing figure is a **remeasurement gain or loss**, and it is reported in **net income**, not OCI, because a subsidiary whose functional currency is the dollar is in substance part of the parent's dollar business, and its local currency balances behave like the parent's own foreign currency receivables and payables. A subsidiary with more monetary liabilities than monetary assets gains when the local currency weakens (it owes fewer dollars) and loses when the currency strengthens.
+
+| Feature | Translation (current rate) | Remeasurement (temporal) |
+| --- | --- | --- |
+| When used | Functional currency is the local currency | Functional currency is the reporting currency, or highly inflationary economy |
+| Assets and liabilities | All at current rate | Monetary at current, nonmonetary at historical |
+| Revenues and expenses | Average rate | Average rate, except historical for COGS and depreciation |
+| Resulting adjustment | Translation adjustment in **OCI** | Remeasurement gain or loss in **net income** |
+
+:::tip[Memory Aid]
+
+**C**urrent rate method produces the **C**TA, which goes to O**C**I. **T**emporal method goes **T**o income.
+
+:::
+
+### Example: Bear Co. Remeasures Panda Industries
+
+Bear Co. owns 100% of Panda Industries, a subsidiary in Mexico that keeps its books in pesos (MXN). Panda sells mainly to U.S. customers and is financed in dollars by Bear Co., so its functional currency is the U.S. dollar.
+
+| Rate | Dollars per peso |
+| --- | --: |
+| Current (December 31) | \$0.055 |
+| When fixed assets were bought | \$0.065 |
+| When inventory was bought (both the goods sold and ending inventory) | \$0.060 |
+| When common stock was issued | \$0.070 |
+| Weighted average for the year | \$0.058 |
+
+| Balance sheet | Pesos | Rate | Dollars |
+| --- | --: | --- | --: |
+| Cash | MXN 2,000,000 | \$0.055 current | \$110,000 |
+| Accounts receivable | MXN 3,000,000 | \$0.055 current | \$165,000 |
+| Inventory at cost | MXN 4,000,000 | \$0.060 historical | \$240,000 |
+| Fixed assets, net | MXN 10,000,000 | \$0.065 historical | \$650,000 |
+| **Total assets** | **MXN 19,000,000** | | **\$1,165,000** |
+| Accounts payable | MXN 2,500,000 | \$0.055 current | \$137,500 |
+| Long-term debt | MXN 5,000,000 | \$0.055 current | \$275,000 |
+| **Total liabilities** | **MXN 7,500,000** | | **\$412,500** |
+| Common stock | MXN 5,000,000 | \$0.070 historical | \$350,000 |
+| Beginning retained earnings | | From last year | \$297,500 |
+
+| Income statement | Pesos | Rate | Dollars |
+| --- | --: | --- | --: |
+| Revenues | MXN 12,000,000 | \$0.058 average | \$696,000 |
+| Cost of goods sold | MXN 7,000,000 | \$0.060 historical | (\$420,000) |
+| Depreciation | MXN 1,000,000 | \$0.065 historical | (\$65,000) |
+| Other expenses | MXN 2,000,000 | \$0.058 average | (\$116,000) |
+| **Income before remeasurement gain or loss** | | | **\$95,000** |
+
+Equity must equal remeasured net assets: \$1,165,000 - \$412,500 = \$752,500. Before the remeasurement item, equity is \$350,000 + \$297,500 + \$95,000 = \$742,500. The \$10,000 difference is a **remeasurement gain**, reported in net income:
+
+$$
+\text{Net income} = \$95{,}000 + \$10{,}000 = \$105{,}000
+$$
+
+Ending retained earnings are \$297,500 + \$105,000 = \$402,500, and total equity is \$350,000 + \$402,500 = \$752,500. The gain makes sense: Panda owes more pesos (MXN 7,500,000 of monetary liabilities) than it holds (MXN 5,000,000 of monetary assets), and the peso weakened (the year-end rate of \$0.055 is below the average of \$0.058), so its net peso debt now costs fewer dollars.
+
+---
+
+## Highly Inflationary Economies
+
+Translation at current rates works only when the functional currency holds its value reasonably well. Suppose a subsidiary bought a building for 10,000,000 local currency units (LCU) when one LCU was worth \$0.10, so the building cost \$1,000,000. After three years of high inflation, the LCU is worth \$0.04. Translated at the current rate, the building would appear at \$400,000, eroded by the currency alone (the "disappearing plant" problem).
+
+So ASC 830 overrides the indicators. The statements of a foreign entity in a **highly inflationary economy** are remeasured as if the functional currency were the reporting currency, using the temporal method, with the remeasurement gain or loss in net income. A highly inflationary economy is one with **cumulative inflation of approximately 100% or more over a three-year period**. The test is cumulative, so compound the annual rates: inflation of 30%, 25%, and 35% adds up to only 90%, but it compounds to 1.30 × 1.25 × 1.35 - 1 = 119%, which is highly inflationary. The 100% figure is a guide rather than a bright line, and the trend matters too. Under remeasurement, the building stays at \$1,000,000, less depreciation at the same historical rate.
+
+An economy's status can change, and the change is applied prospectively. When an economy becomes highly inflationary, the translated dollar amounts of nonmonetary assets and liabilities at the end of the prior period become their historical basis going forward, and the CTA already in AOCI stays there until a sale or liquidation; the change of method does not release it. When an economy stops being highly inflationary, the dollar amounts of nonmonetary items are converted back into the local currency at the current rate on the date of the change, and those amounts become the new local currency basis for translation.
+
+---
+
+## Two Steps: Local to Functional to Reporting Currency
+
+Occasionally a subsidiary keeps its books in a local currency that is neither its functional currency nor the parent's reporting currency. Then both methods apply, in order:
+
+| Step | Method | Adjustment goes to |
+| --- | --- | --- |
+| 1. Local currency to functional currency | Remeasure (temporal) | Net income |
+| 2. Functional currency to reporting currency | Translate (current rate) | OCI |
+
+Always remeasure first, then translate: the first step produces the statements the subsidiary would have kept in its functional currency, and the second translates them like any others.
+
+### Example: Cub Entertainment
+
+Cub Entertainment operates in Hong Kong and keeps its books in Hong Kong dollars (HK\$), but its business is tied to the Japanese market, so its functional currency is the yen. Its parent, Bear Co., reports in U.S. dollars. Cub began operations on January 1, Year 1, when it issued common stock for HK\$1,000,000 and bought equipment for HK\$600,000 in cash. During the year it earned cash revenues of HK\$800,000, paid cash expenses of HK\$500,000, and recorded depreciation of HK\$60,000. At December 31 it has cash of HK\$700,000, equipment, net, of HK\$540,000, no liabilities, and retained earnings of HK\$240,000.
+
+| Rate | Yen per HK\$ | U.S. dollars per yen |
+| --- | --: | --: |
+| January 1 (stock issued, equipment bought) | ¥16.0 | \$0.0080 |
+| Weighted average for the year | ¥17.0 | \$0.0075 |
+| December 31 | ¥18.0 | \$0.0070 |
+
+**Step 1: Remeasure into yen.** Cash is monetary and gets the current rate. Equipment, depreciation, and common stock get the January 1 rate. Revenues and cash expenses get the average rate.
+
+| Item | HK\$ | Rate | Yen |
+| --- | --: | --- | --: |
+| Cash | 700,000 | ¥18.0 current | 12,600,000 |
+| Equipment, net | 540,000 | ¥16.0 historical | 8,640,000 |
+| **Net assets** | **1,240,000** | | **21,240,000** |
+| Common stock | 1,000,000 | ¥16.0 historical | 16,000,000 |
+| Revenues | 800,000 | ¥17.0 average | 13,600,000 |
+| Expenses | (500,000) | ¥17.0 average | (8,500,000) |
+| Depreciation | (60,000) | ¥16.0 historical | (960,000) |
+| **Income before remeasurement gain** | **240,000** | | **4,140,000** |
+
+Equity before the remeasurement item is ¥16,000,000 + ¥4,140,000 = ¥20,140,000, which is ¥1,100,000 less than net assets. The difference is a **remeasurement gain of ¥1,100,000** in net income, so Cub's net income in yen is ¥5,240,000. The gain arises because Cub held Hong Kong dollars while they rose against the yen: its HK\$400,000 of cash on January 1 gained ¥2 per HK\$ (¥800,000), and the HK\$300,000 of net cash it added during the year gained ¥1 per HK\$ over the average rate (¥300,000).
+
+**Step 2: Translate into U.S. dollars.** The yen statements are now translated as in the Grizzly example: all assets at the current rate, common stock at the historical rate, and net income, including the remeasurement gain, at the average rate.
+
+| Item | Yen | Rate | U.S. dollars |
+| --- | --: | --- | --: |
+| Net assets | 21,240,000 | \$0.0070 current | \$148,680 |
+| Common stock | 16,000,000 | \$0.0080 historical | \$128,000 |
+| Retained earnings (Year 1 net income) | 5,240,000 | \$0.0075 average | 39,300 |
+| AOCI: translation adjustment | | Plug | (18,620) |
+| **Total equity** | **21,240,000** | | **\$148,680** |
+
+Common stock and net income total \$167,300, which is \$18,620 more than net assets, so the translation adjustment is an **\$18,620 loss** in OCI. As a check, the yen fell \$0.0010 against the dollar on the opening net assets of ¥16,000,000 (\$16,000) and \$0.0005 below the average rate on the year's income of ¥5,240,000 (\$2,620).
+
+Cub therefore adds \$39,300 to consolidated net income, including the remeasurement gain of ¥1,100,000 × \$0.0075 = \$8,250, and an \$18,620 loss to OCI, for comprehensive income of \$20,680. The same year's rate movements land in two places: the Hong Kong dollar's rise against the functional currency in net income, and the functional currency's fall against the dollar in OCI.
+
+---
+
+## Translation in the Consolidation Process
+
+Translation is not a separate report. It is one step in preparing the consolidated statements, and it comes before the eliminations. For each foreign subsidiary, the order is:
+
+1. **Conform** the subsidiary's statements to U.S. GAAP in its own currency, including the acquisition-date fair value adjustments and goodwill.
+2. **Remeasure** into the functional currency if the books are kept in another currency, with the gain or loss in net income.
+3. **Translate** from the functional currency into the reporting currency if they differ, with the adjustment in OCI.
+4. **Combine and eliminate** in dollars: intercompany balances, intercompany sales and profits, and the parent's investment against the subsidiary's equity.
+5. **Attribute** net income and OCI between the parent and the NCI.
+
+The eliminations themselves are FAR material (see the FAR [Consolidated Financial Statements](../../far/special-topics-and-transactions/consolidated-financial-statements.md#intercompany-balances-and-transactions) chapter); BAR adds that they work on translated dollar amounts. Suppose Bear Co. carries its 100% investment in Grizzly by the equity method in its own books. In Year 2 it records Grizzly's translated net income (\$97,600), the dividend (\$24,600), and the translation adjustment (a \$26,000 debit to its own OCI), so the investment ends the year at \$672,000, matching Grizzly's translated equity. Shown after closing for simplicity, the elimination removes Grizzly's equity, including its AOCI, against the investment:
+
+```journal
+Dec 31, Year 2
+Dr. Common Stock (Grizzly)[e] 300,000
+Dr. Retained Earnings (Grizzly)[e] 453,000
+Cr. AOCI (Grizzly)[e] 81,000
+Cr. Investment in Grizzly Ltd.[a] 672,000
+```
+
+The CTA survives in consolidated equity once, through Bear Co.'s own AOCI. Two other points matter:
+
+- **Goodwill and fair value adjustments** from acquiring a foreign entity are assets and liabilities of that entity. They are kept in its functional currency and translated at the current rate, so they change with the rate. Suppose goodwill of £100,000 arose when Bear Co. bought Grizzly, when the pound was worth \$1.40. It was first reported at \$140,000; at the end of Year 2 it is reported at £100,000 × \$1.20 = \$120,000. The \$20,000 decline has gone through OCI as part of the translation adjustments since the acquisition (\$5,000 of it in Year 2, as the pound fell from \$1.25 to \$1.20). It is not an impairment loss.
+- **Intercompany balances** must agree in dollars before they can be eliminated. A balance denominated in one party's currency is a foreign currency transaction for the other, which records a transaction gain or loss in net income (see the FAR [Foreign Currency Issues](../../far/special-topics-and-transactions/foreign-currency-issues.md) chapter). That gain or loss is not eliminated, because the group really is exposed to the rate. The exception is an intercompany balance of a **long-term investment nature**, one whose settlement is not planned or anticipated in the foreseeable future: its exchange gains and losses go to OCI with the translation adjustment.
+
+---
+
+## Summary
+
+| Topic | Key rule |
+| --- | --- |
+| Functional currency | The currency of the primary economic environment, judged from cash flows, sales prices, sales market, expenses, financing, and intercompany transactions |
+| Translation (current rate) | Functional currency is the local currency. Assets and liabilities at the current rate, income at the average rate, stock at the historical rate, retained earnings carried forward |
+| Translation adjustment | The plug; reported in OCI each period and accumulated in AOCI as the CTA |
+| Presentation | Comprehensive income and its attribution to the parent and the NCI on the face; net of tax, or before tax with the tax shown |
+| Noncontrolling interest | Its share of the translation adjustment is attributed to it and carried in the NCI balance |
+| Release of the CTA | Into net income as part of the gain or loss on a sale, loss of control, or complete or substantially complete liquidation; shown in OCI as a reclassification adjustment |
+| Partial sale, control kept | No release; a pro rata share of the CTA moves to the NCI |
+| Remeasurement (temporal) | Functional currency is the reporting currency. Monetary items at the current rate, nonmonetary at historical; gain or loss to net income |
+| Highly inflationary economy | Cumulative inflation of about 100% or more over three years, compounded; remeasure into the reporting currency |
+| Two steps | Remeasure the books into the functional currency (net income), then translate into the reporting currency (OCI) |
+| Consolidation order | Conform to GAAP, remeasure, translate, then eliminate and attribute |
+| Goodwill of a foreign subsidiary | Translated at the current rate; the change goes to the CTA, not to impairment |
+
+---
+
+## Common Traps
+
+- **Three kinds of exchange effects, two homes.** Transaction gains and losses and remeasurement gains and losses go to net income. Only translation adjustments go to OCI.
+- **Equity rates.** Common stock stays at the historical rate, retained earnings are carried forward, and dividends use the declaration-date rate. Translating all of equity at the current rate makes the CTA disappear, a sure sign of an error.
+- **Temporal method rates.** Cost of goods sold and depreciation follow the historical rates of the inventory and fixed assets, not the average rate.
+- **NCI.** The full translation adjustment appears in consolidated OCI, but the NCI's share is attributed to it and kept out of the parent's AOCI.
+- **Release of the CTA.** Nothing is released on a partial sale that keeps control; everything is released on a loss of control, even if an equity method interest remains.
+- **Compounding and order.** Test highly inflationary status on compounded inflation, not the sum of the annual rates. In the two-step case, remeasure first, then translate.
+
+---
+
+## Practice Questions
+
+1. Sloth SARL, a French subsidiary of Bear Co., buys nearly all of its inventory from Bear Co., sells mainly to U.S. customers at dollar prices that follow world markets, and is financed by Bear Co. It keeps its books in euros. Which method converts its statements into dollars, and where does the resulting adjustment go?
+
+2. Sun Bear GmbH's functional currency is the euro. It began the year with net assets of €400,000, earned net income of €50,000, and paid no dividends. The rate was \$1.10 per euro on January 1, \$1.12 on average, and \$1.15 on December 31. Compute the translated net income and the year's translation adjustment, and say where each is reported.
+
+3. Panda Industries' functional currency is the U.S. dollar. At which rate is each of these remeasured: (a) equipment, (b) accounts payable, (c) depreciation expense, (d) sales, (e) prepaid insurance?
+
+4. Bear Co. owns 75% of Kodiak SA, whose functional currency is the euro. This year Kodiak's translated net income is \$200,000 and its translation adjustment is a \$40,000 loss. Bear Co.'s own operations earn \$600,000, and there are no intercompany items. Present consolidated net income, comprehensive income, and the amounts attributable to Bear Co. and to the NCI.
+
+5. Bear Co. sells all of Polar GmbH, a wholly owned German subsidiary, for \$480,000. In consolidation, Polar's net assets are carried at \$500,000, and its CTA is a \$30,000 credit. What gain or loss does Bear Co. report, and what appears in OCI for the year of the sale?
+
+6. Using the facts in question 5, how much of the CTA is recognized in net income if, instead of selling all of Polar, Bear Co. (a) sells 30% and keeps control, or (b) sells 60% and keeps a 40% interest that gives it significant influence?
+
+7. A subsidiary's functional currency, judged from the indicators, is its local currency. Inflation in its country was 20%, 25%, and 40% in the last three years. How are its statements converted into dollars, and where does the adjustment go?
+
+8. A staff accountant converting the statements of a subsidiary whose functional currency is the euro translated inventory and equipment at historical rates, cash and payables at the current rate, and reported the balancing figure as a gain in net income. What went wrong?
+
+:::tip[Answers]
+
+1. **Remeasurement** under the temporal method, with the gain or loss in **net income**. The indicators (sales market and prices, expenses, financing, and heavy intercompany activity) all point to the U.S. dollar as the functional currency, so the euro books are remeasured as if they had been kept in dollars.
+
+2. Translated net income is €50,000 × \$1.12 = **\$56,000**, in net income. The translation adjustment is a **\$21,500 gain** in OCI: €400,000 × (\$1.15 - \$1.10) = \$20,000 on opening net assets, plus €50,000 × (\$1.15 - \$1.12) = \$1,500 on the year's income. As a check, ending net assets of €450,000 × \$1.15 = \$517,500, less opening net assets of €400,000 × \$1.10 = \$440,000, less net income of \$56,000, leaves \$21,500. The euro strengthened, so the adjustment is a gain.
+
+3. (a) Historical rate when the equipment was bought. (b) Current rate, because payables are monetary. (c) The historical rate of the related equipment. (d) Average rate. (e) Historical rate when the premium was paid, because a prepaid expense is nonmonetary.
+
+4. Consolidated net income is \$600,000 + \$200,000 = **\$800,000**, OCI is a **(\$40,000)** translation loss, and comprehensive income is **\$760,000**. The NCI's share of net income is 25% × \$200,000 = \$50,000, so net income attributable to Bear Co. is \$750,000. The NCI's comprehensive income is \$50,000 - \$10,000 = **\$40,000**, and Bear Co.'s is \$750,000 - \$30,000 = **\$720,000**.
+
+5. A **gain of \$10,000**: the price is \$20,000 less than the carrying amount, but the \$30,000 CTA credit is released into the result (\$480,000 - \$500,000 + \$30,000). OCI for the year includes a **(\$30,000)** reclassification adjustment, so the accumulated gain is not counted twice in comprehensive income.
+
+6. (a) **None.** Selling shares while keeping control is an equity transaction. 30% of the credit, \$9,000, is reattributed from Bear Co.'s AOCI to the NCI, with the offset in APIC. (b) **All \$30,000.** Bear Co. loses control and deconsolidates Polar, so the entire CTA is released into the gain or loss, even though it keeps an equity method investment.
+
+7. Cumulative inflation is 1.20 × 1.25 × 1.40 - 1 = **110%**, so the economy is highly inflationary (the simple sum, 85%, would wrongly suggest otherwise). The statements are **remeasured** as if the dollar were the functional currency, and the remeasurement gain or loss goes to **net income**, whatever the indicators say.
+
+8. The accountant applied the temporal method, which is for a subsidiary whose functional currency is the dollar. With the euro as the functional currency, the statements must be **translated**: all assets and liabilities, including inventory and equipment, at the current rate, income at the average rate, and stock at the historical rate. The balancing figure is a translation adjustment reported in **OCI**, not a gain in net income.
+
+:::

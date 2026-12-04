@@ -18,7 +18,7 @@ They are **necessary but not sufficient** evidence. They never replace procedure
 
 ## Who Provides the Representations
 
-The auditor requests written representations from **members of management with appropriate responsibilities for the financial statements and knowledge of the matters concerned**, normally the **chief executive officer and chief financial officer** or people in equivalent roles. When appropriate, the auditor may also request representations from those charged with governance. A representation letter comes from the entity's management; the separate letter from the entity's legal counsel about litigation is a different piece of evidence.
+The auditor requests written representations from **members of management with appropriate responsibilities for the financial statements and knowledge of the matters concerned**, normally the **chief executive officer and chief financial officer** or people in equivalent roles. When appropriate, the auditor may also request representations from those charged with governance. The letter is addressed to the auditor. A representation letter comes from the entity's management; the separate letter from the entity's legal counsel about litigation is a different piece of evidence.
 
 ---
 
@@ -50,13 +50,15 @@ Some representations are required on every audit. They fall into a few groups.
 
 The auditor requests additional representations when they are needed to support other evidence, such as representations about management's plans when there is substantial doubt about going concern, or about management's intent and ability to carry out a planned course of action.
 
+**Materiality.** Many representations may be limited to matters that are material, individually or collectively, provided management and the auditor have reached an understanding of what material means for this purpose; representation letters often include a paragraph defining it. Materiality does not limit representations that are not tied to amounts in the financial statements, such as management's acknowledgment of its responsibilities or the availability of all records. Nor does it limit representations about fraud involving management or employees with significant roles in internal control, because any such fraud matters to the audit regardless of its size (AS 2805 states this explicitly).
+
 **Example:** During the audit of Kodiak Partners, the auditor learns that a significant customer filed for bankruptcy in January, after the December 31 year-end. After evaluating the customer's condition at year-end and the adjustment to the allowance, the auditor obtains the standard representation on subsequent events and confirms that the letter does not contradict what the auditor found.
 
 ---
 
 ## Date and Periods Covered
 
-The representation letter is dated **as of the date of the auditor's report**. That is the date through which the auditor is responsible for subsequent events, so management's representations need to cover the same period. A letter dated earlier leaves a gap, and the auditor would need an updated letter.
+The representation letter is dated **as of the date of the auditor's report**, not the balance sheet date. That is the date through which the auditor is responsible for subsequent events, so management's representations need to cover the same period. A letter dated earlier leaves a gap, and the auditor would need an updated letter.
 
 The representations cover **all the financial statements and periods referred to in the auditor's report**. If the report covers two years, the letter covers both years, even if current management was not in place for the earlier one. When the auditor dual dates the report for a later event, the auditor may need an additional representation about that event as of the later date.
 
@@ -72,7 +74,7 @@ If the auditor has concerns about the competence, integrity, or ethical values o
 
 If management does not provide one or more requested representations, the auditor discusses the matter with management, reevaluates management's integrity and the effect on the reliability of other representations and evidence, and determines the effect on the opinion.
 
-The consequences depend on which representations are involved. If management will not provide the representations about **its responsibilities** (preparing the financial statements, providing information and access, and recording all transactions), or if the auditor concludes that those representations are unreliable because of serious doubts about management's integrity, the auditor **disclaims an opinion or withdraws** from the engagement. Without those representations, the foundation of the audit is missing. If management refuses some other representation, the auditor evaluates its importance; the result may be a qualified opinion or a disclaimer. AS 2805 reaches a similar result for issuers: a refusal is a scope limitation that precludes an unqualified opinion and is ordinarily sufficient to cause the auditor to disclaim or withdraw.
+The consequences depend on which representations are involved. If management will not provide the representations about **its responsibilities** (preparing the financial statements, providing information and access, and recording all transactions), or if the auditor concludes that those representations are unreliable because of serious doubts about management's integrity, the auditor **disclaims an opinion or withdraws** from the engagement. Without those representations, the foundation of the audit is missing. If management refuses some other representation, the auditor evaluates its importance; the result may be a qualified opinion or a disclaimer. AS 2805 reaches a similar result for issuers: a refusal is a scope limitation that precludes an unqualified opinion and is ordinarily sufficient to cause the auditor to disclaim or withdraw, although, depending on the representation and the circumstances, the auditor may conclude that a qualified opinion is appropriate.
 
 **Example:** Honey Entertainment's CEO signs the representation letter, but the CFO, who is responsible for the financial statements, refuses, citing personal legal concerns. Without the CFO's representations about management's responsibilities, the auditor cannot obtain the required representations from management with appropriate responsibility. After discussing the matter with the audit committee and reevaluating management's integrity, the auditor disclaims an opinion.
 
@@ -86,7 +88,7 @@ A refusal to provide the representations about management's responsibilities lea
 
 ## Other Engagements
 
-Written representations are not limited to audits. Accountants obtain them in **reviews** of financial statements under the SSARSs and in **reviews of interim financial information**, and practitioners obtain them from the responsible party in **attestation engagements**. The content follows the same logic: management takes responsibility for the subject matter and confirms that it has provided all relevant information.
+Written representations are not limited to audits. Accountants obtain them in **reviews** of financial statements under the SSARSs and in **reviews of interim financial information**, and practitioners obtain them from the responsible party in attestation **examinations and reviews**. The content follows the same logic: management takes responsibility for the subject matter and confirms that it has provided all relevant information. Compilations and preparation engagements, which provide no assurance, do not require a representation letter.
 
 ---
 
@@ -97,6 +99,7 @@ Written representations are not limited to audits. Accountants obtain them in **
 | **Purpose** | Confirm management's responsibilities and support other evidence; necessary but not sufficient |
 | **Who signs** | Management with appropriate responsibility and knowledge, normally the CEO and CFO |
 | **Required topics** | Management's responsibilities; fraud and noncompliance; uncorrected misstatements; litigation; estimates; related parties; subsequent events |
+| **Materiality** | May limit many representations, but not those unrelated to amounts or those about fraud by management or employees with significant roles in internal control |
 | **Date** | As of the date of the auditor's report |
 | **Periods** | All financial statements and periods referred to in the report |
 | **Inconsistent representations** | Investigate; reconsider management's integrity and the reliability of other evidence |

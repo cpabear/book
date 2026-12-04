@@ -25,7 +25,7 @@ Each class has its own trigger for recognizing the asset (usually a receivable) 
 |---|---|---|
 | **Derived tax revenues** | When the underlying exchange occurs or cash is received, whichever is first | When the underlying exchange occurs (net of estimated refunds) |
 | **Imposed nonexchange revenues** | When an enforceable legal claim arises or cash is received, whichever is first | Property taxes: in the period **for which they are levied**. Other imposed revenues, such as fines: when the claim becomes enforceable, unless a time requirement applies |
-| **Government-mandated and voluntary** | When **all eligibility requirements** are met | When **all eligibility requirements** are met |
+| **Government-mandated and voluntary** | When **all eligibility requirements** are met or cash is received, whichever is first | When **all eligibility requirements** are met |
 
 For the last two classes, the key is the **eligibility requirements**:
 
@@ -91,6 +91,10 @@ Dec 31, 20X4
 Dr. Sales Tax Receivable[a] 300,000
 Cr. Deferred Inflows of Resources (Unavailable Revenue)[di] 300,000
 ```
+
+### Shared Revenues
+
+Often the state imposes the sales tax and shares part of it with its cities. To the state, the tax is derived tax revenue. To a city receiving a share, it is a government-mandated or voluntary nonexchange transaction, but **GASB 36** makes the timing match the state's: the city recognizes its share in the period the underlying sales occur, estimating the amount if the state has not yet reported it. In the city's governmental funds, the share must also be available. So if Panda City, whose fiscal year ends December 31, is owed a \$90,000 share of December sales taxes and the state remits it in February, within the city's 60-day availability period, the city reports the \$90,000 as revenue of the year just ended on both bases.
 
 ---
 

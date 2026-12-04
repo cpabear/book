@@ -30,35 +30,35 @@ Performance audits have no counterpart in the AICPA standards. Their reports des
 
 ### Ethics and Independence
 
-GAGAS sets out ethical principles (public interest, integrity, objectivity, proper use of government information, and professional behavior) and an **independence conceptual framework**: the auditor identifies threats to independence, evaluates their significance, and applies safeguards to eliminate them or reduce them to an acceptable level. If safeguards cannot do that, the auditor declines or withdraws.
+GAGAS sets out five ethical principles (the public interest; integrity; objectivity; proper use of government information, resources, and positions; and professional behavior) and an **independence conceptual framework**: the auditor identifies threats to independence, evaluates their significance, and applies safeguards to eliminate them or reduce them to an acceptable level. If safeguards cannot do that, the auditor declines or withdraws.
 
 GAGAS is stricter than the AICPA Code in places, particularly for **nonaudit services**. An auditor may never assume management responsibilities for the audited entity. Before providing any nonaudit service, the auditor must determine that management has designated an individual with suitable skill, knowledge, or experience to oversee the service and accept responsibility for its results.
 
 ### Competence and Continuing Professional Education
 
-Auditors who plan, direct, perform, or report on GAGAS engagements must complete **80 hours of CPE every two years**. At least **24 of those hours** must relate directly to government auditing, the government environment, or the specific environment in which the audited entity operates.
+Auditors who plan, direct, perform, or report on GAGAS engagements must complete **80 hours of CPE every two years**, with at least **20 hours in each year**. At least **24 of the 80 hours** must relate directly to government auditing, the government environment, or the specific environment in which the audited entity operates; the other 56 hours may cover any subject that directly enhances the auditor's professional expertise.
 
 ### Quality Management and Peer Review
 
-The 2024 revision replaced the Yellow Book's system of quality control with a **system of quality management**, modeled on the AICPA's quality management standards. Audit organizations had to design and implement the system by December 15, 2025, and must complete their first evaluation of it by December 15, 2026. Each audit organization must also obtain an **external peer review at least once every three years**.
+The 2024 revision replaced the Yellow Book's system of quality control with a **system of quality management**, built around a quality risk assessment like the one in the AICPA's quality management standards. Audit organizations had to design and implement the system by December 15, 2025, and must complete their first evaluation of it by December 15, 2026. A CPA firm that already follows the quality management standards of the AICPA, the IAASB, or the PCAOB does not need a second system: it complies with those standards plus a few GAGAS-specific requirements. Each audit organization must also obtain an **external peer review at least once every three years**.
 
 ---
 
 ## Additional Reporting in a GAGAS Financial Audit
 
-The defining feature of a GAGAS financial audit is the extra reporting. Besides the opinion on the financial statements, the auditor reports on **internal control over financial reporting** and on **compliance with provisions of laws, regulations, contracts, and grant agreements**. In practice this is usually one report, issued separately from the opinion and titled along the lines of "Report on Internal Control Over Financial Reporting and on Compliance and Other Matters Based on an Audit of Financial Statements Performed in Accordance With Government Auditing Standards." When the report is separate, the opinion on the financial statements refers to it.
+The defining feature of a GAGAS financial audit is the extra reporting. The auditor's report states that the audit was conducted in accordance with GAGAS (in practice, the opinion cites both GAAS and *Government Auditing Standards*, issued by the Comptroller General of the United States). Besides the opinion on the financial statements, the auditor reports on **internal control over financial reporting** and on **compliance with provisions of laws, regulations, contracts, and grant agreements**. In practice this is usually one report, issued separately from the opinion and titled along the lines of "Report on Internal Control Over Financial Reporting and on Compliance and Other Matters Based on an Audit of Financial Statements Performed in Accordance With Government Auditing Standards." When the report is separate, the opinion on the financial statements refers to it and states that it is an integral part of a GAGAS audit.
 
 The report:
 
 - Describes the **scope** of the auditor's testing of internal control and compliance
 - States whether that testing provided an opinion on internal control or compliance (it does not; the tests were performed as part of the financial statement audit)
 - Reports **significant deficiencies** and **material weaknesses** in internal control
-- Reports instances of **fraud** and **noncompliance** that have a material effect on the financial statements
+- Reports identified or suspected **fraud** and **noncompliance** that are material to the financial statements
 - Includes the views of responsible officials on the findings
 
 Two points are tested often. First, the report is issued **even when nothing is found**; the auditor simply states that no material weaknesses or reportable noncompliance were identified. Second, it gives **no opinion** on internal control or on compliance. Noncompliance and fraud that are less than material but still warrant the attention of those charged with governance are communicated in writing to officials of the audited entity.
 
-Each finding is developed using the **elements of a finding**: the **criteria** (what should be), the **condition** (what is), the **cause** (why it happened), and the **effect** (the consequence), usually followed by a recommendation.
+Each finding is developed using the **elements of a finding**: the **criteria** (what should be), the **condition** (what is), the **cause** (why it happened), and the **effect or potential effect** (the consequence of the gap between condition and criteria), usually followed by a recommendation.
 
 **Example:** Polar Foundation, a nonprofit that receives state and federal grants, has a GAGAS audit. The auditor issues an unmodified opinion on the financial statements. The separate report on internal control and compliance describes the scope of testing, reports one significant deficiency in how grant expenditures are tracked, and states that the tests disclosed no instances of noncompliance required to be reported.
 
@@ -79,7 +79,7 @@ A single audit is a GAGAS financial audit plus a **compliance audit** of the ent
 | **Yellow Book (GAGAS)** | Issued by the Comptroller General through the GAO; builds on GAAS for financial audits |
 | **Engagement types** | Financial audits; attestation engagements and reviews of financial statements; performance audits |
 | **Independence** | Conceptual framework; stricter limits on nonaudit services; never assume management responsibilities |
-| **CPE** | 80 hours every two years, including 24 hours directly related to government |
+| **CPE** | 80 hours every two years (at least 20 each year), including 24 hours directly related to government |
 | **Quality** | System of quality management (2024 revision); external peer review at least every three years |
 | **Extra GAGAS reports** | Internal control over financial reporting and compliance; issued even with no findings; no opinion |
 | **Single audit** | Required at \$1,000,000 or more of federal awards expended (fiscal years beginning on or after October 1, 2024) |

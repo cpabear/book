@@ -1,6 +1,6 @@
 # Partnership Accounting
 
-A **partnership** is an association of two or more persons who carry on a business as co-owners for profit. Instead of common stock and retained earnings, a partnership tracks each owner's stake in a separate **capital account**, and most of partnership accounting is about moving amounts into, out of, and between those accounts. FAR tests this capital account activity: forming a partnership, admitting a new partner, dividing profits, a partner's withdrawal, and liquidation. This chapter takes the events in the order a partnership lives through them.
+A **partnership** is an association of two or more persons who carry on a business as co-owners for profit. Instead of common stock and retained earnings, a partnership tracks each owner's stake in a separate **capital account**, and most of partnership accounting is about moving amounts into, out of, and between those accounts. The FAR blueprint lists capital account activity in pass-through entities among the equity transactions you should be able to journalize. For a partnership, that activity is forming the partnership, dividing profits and recording drawings, admitting a new partner, a partner's withdrawal, and liquidation. Limited liability companies (LLCs) taxed as partnerships keep a capital account for each member and use the same entries. This chapter takes the events in the order a partnership lives through them.
 
 ## Capital Accounts and Taxation
 
@@ -14,7 +14,7 @@ Partnerships are **not separate taxable entities**. Income and losses pass throu
 |---|---|---|
 | **Taxation** | Pass-through (no entity-level tax) | Taxed at entity level (C corporation) or pass-through (S corporation) |
 | **Ownership tracking** | Capital accounts | Stockholders' equity (stock, additional paid-in capital, retained earnings) |
-| **Life** | Limited (a partner's withdrawal or death ends the old partnership) | Perpetual |
+| **Life** | Limited; a partner's withdrawal or death can end it, though under the Revised Uniform Partnership Act the business often buys out the departing partner and continues | Perpetual |
 | **Liability** | General partners have unlimited liability | Shareholders have limited liability |
 
 ---
@@ -42,7 +42,7 @@ After formation, total partnership capital is \$180,000 (Bear \$80,000 + Polar \
 
 ## Dividing Profits and Losses
 
-Partners share profits and losses according to their **partnership agreement**. If the agreement is **silent**, partners share them **equally**, regardless of capital balances or time devoted to the business. Agreements commonly combine three steps:
+Partners share profits and losses according to their **partnership agreement**. If the agreement is **silent**, partners share them **equally**, regardless of capital balances or time devoted to the business. If it states a ratio for profits but not for losses, losses are shared in the profit ratio. Agreements commonly combine three steps:
 
 - **Salary allowances**: fixed amounts that compensate partners for services
 - **Interest on capital balances**: a return on invested capital
@@ -67,6 +67,18 @@ Dr. Income Summary[clr] 170,000
 ```
 
 Salary and interest allowances are **not expenses** of the partnership. They are only steps in dividing profit, and they are allocated in full even if net income is less than the total allowances. In that case, the remainder is **negative** and is allocated to the partners as a loss in the residual ratio. If Kodiak had earned only \$115,000, the remainder would be a \$20,000 loss, and Bear's share would be \$52,000 (\$60,000 - 40% × \$20,000).
+
+### Drawings
+
+Partners often withdraw cash during the year in anticipation of their share of profit. Each withdrawal is debited to the partner's **drawing account**, a temporary account that is closed to the capital account at year-end. Drawings are distributions to owners, not expenses, so they do not affect net income or its division. If Bear withdrew \$50,000 during the year, the closing entry is:
+
+```journal
+Dec 31
+Dr. Bear, Capital[e] 50,000
+    Cr. Bear, Drawing[ce] 50,000
+```
+
+Bear's ending capital is \$224,000: beginning capital of \$200,000, plus the \$74,000 share of income, less \$50,000 of drawings.
 
 ---
 
@@ -131,6 +143,8 @@ Dr. Goodwill[a] 20,000
 ```
 
 After this entry, capital is Bear \$120,000 + Polar \$80,000 + Sloth \$50,000 = \$250,000, and Sloth's share is 20%.
+
+The goodwill method records goodwill that was never purchased in a business combination, which GAAP otherwise does not allow, so many accountants prefer the bonus method. On the exam, use whichever method the question specifies.
 
 :::tip[Which partner does the bonus or goodwill go to?]
 

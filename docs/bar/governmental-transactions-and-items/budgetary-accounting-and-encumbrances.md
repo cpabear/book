@@ -81,7 +81,7 @@ Dr. Budgetary Fund Balance[bud] 50,000
 Cr. Appropriations[bud] 200,000
 ```
 
-The **final budget** is the original budget plus all amendments: here, estimated revenues of \$5,150,000, appropriations of \$5,000,000, and a planned surplus of \$150,000. Both the original and final amounts appear in the budgetary comparison schedule, along with the variance between them (see [Required Supplementary Information](../governmental-financial-statements/required-supplementary-information.md)).
+The **final budget** is the original budget plus all amendments: here, estimated revenues of \$5,150,000, appropriations of \$5,000,000, and a planned surplus of \$150,000. Under GASB 103, both the original and final amounts appear in the budgetary comparison schedule, which is presented as required supplementary information, along with two variances: original to final budget, and final budget to actual (see [Budgetary Comparison Reporting](../governmental-financial-statements/budgetary-comparison-reporting.md)).
 
 :::tip[Exam Tip]
 
@@ -240,11 +240,16 @@ Dr. Budgetary Fund Balance[bud] 150,000
 Cr. Estimated Revenues[bud] 10,000,000
 ```
 
-**Step 7: Next year, re-establish the encumbrance.** When the new budget includes appropriations for the open order, the county records the encumbrance again. The \$45,000 assignment of fund balance is reversed back to unassigned at the same time.
+**Step 7: Next year, re-establish the encumbrance.** When the new budget includes appropriations for the open order, the county records the encumbrance again and reverses the \$45,000 assignment of fund balance back to unassigned.
 
 ```journal
 Dr. Encumbrances[bud] 45,000
 Cr. Budgetary Fund Balance (Reserve for Encumbrances)[bud] 45,000
+```
+
+```journal
+Dr. Fund Balance (Assigned)[e] 45,000
+Cr. Fund Balance (Unassigned)[e] 45,000
 ```
 
 ---
@@ -261,6 +266,6 @@ Cr. Budgetary Fund Balance (Reserve for Encumbrances)[bud] 45,000
 | Receive goods: record expenditure (actual) | Expenditures | Vouchers Payable |
 | Close open encumbrance at year-end | Reserve for Encumbrances | Encumbrances |
 | Show open encumbrance in fund balance | Fund Balance (Unassigned) | Fund Balance (Assigned) |
-| Close budgetary accounts | Appropriations; Budgetary Fund Balance (if a surplus) | Estimated Revenues |
+| Close budgetary accounts | Appropriations; Budgetary Fund Balance (if a surplus) | Estimated Revenues; Budgetary Fund Balance (if a deficit) |
 
 When you work a budget or encumbrance problem, ask three questions. Is this a budgetary entry or an actual one? Is the amount the estimate (encumbrances) or the actual cost (expenditures)? And do appropriations lapse, which decides the year-end treatment?
