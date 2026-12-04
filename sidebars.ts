@@ -293,6 +293,7 @@ const sidebars: SidebarsConfig = {
       label: "Business Analysis: Prospective Analysis",
       items: [
         "bar/business-analysis-prospective/budgeting-forecasting-and-projection",
+        "bar/business-analysis-prospective/planning-techniques",
         "bar/business-analysis-prospective/capital-structure",
         "bar/business-analysis-prospective/investment-alternatives",
         "bar/business-analysis-prospective/risk-management",
