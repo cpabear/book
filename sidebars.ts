@@ -362,7 +362,10 @@ const sidebars: SidebarsConfig = {
     {
       type: "category",
       label: "Data Management",
-      items: ["isc/data-management/data-management"],
+      items: [
+        "isc/data-management/data-management",
+        "isc/data-management/sql-queries",
+      ],
     },
     {
       type: "category",

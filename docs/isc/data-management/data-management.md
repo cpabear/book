@@ -2,7 +2,7 @@
 
 Almost every audit procedure and management decision now starts with a data set: a trial balance exported from the ledger, a list of journal entries pulled with a query, or sales figures combined from three regional systems. If the extraction misses records, or the query filters out the wrong ones, every conclusion built on that data inherits the error. That is why the ISC exam asks CPAs to understand how data is extracted, stored, structured, queried, and combined.
 
-This chapter follows data through its life: how it is extracted, where it is stored, how databases are structured, how the data life cycle is controlled, how SQL queries retrieve it, and how data from different sources is integrated. It finishes with business process models. The application tasks here are practical: you may be shown a database design or a SQL query and asked whether the result is reliable.
+This chapter follows data through its life: how it is extracted, where it is stored, how databases are structured, how the data life cycle is controlled, how SQL queries retrieve it (the subject of its own chapter, [SQL Queries](./sql-queries.md)), and how data from different sources is integrated. It finishes with business process models. The application tasks here are practical: you may be shown a database design or a SQL query and asked whether the result is reliable.
 
 ---
 
@@ -125,87 +125,9 @@ A **data dictionary** is a central record of the metadata about a database: the 
 
 ## Structured Query Language (SQL)
 
-**Structured Query Language (SQL)** is the standard language for working with relational databases. The blueprint asks you to examine a standard query (its commands, clauses, operators, aggregate functions, and string functions) and decide whether the data it retrieves is **relevant and complete**. You will read SQL on the exam, not write it from scratch.
+**Structured Query Language (SQL)** is the standard language for working with relational databases, and the usual way data is extracted from them. A query names the columns to return (`SELECT`), the tables to read (`FROM`, with `JOIN` to combine tables), the rows to keep (`WHERE`), how to group and total them (`GROUP BY` and `HAVING`, with aggregate functions such as `SUM` and `COUNT`), and how to sort the result (`ORDER BY`). String functions such as `UPPER` and `TRIM` clean text so values can be compared.
 
-### Commands
-
-| Command | Purpose | Example |
-|---|---|---|
-| `SELECT` | Retrieves data | `SELECT CustomerName, Balance FROM Customers` |
-| `INSERT` | Adds rows | `INSERT INTO Customers (CustomerID, CustomerName) VALUES (101, 'Bear Co.')` |
-| `UPDATE` | Changes existing rows | `UPDATE Customers SET Balance = 15000 WHERE CustomerID = 101` |
-| `DELETE` | Removes rows | `DELETE FROM Customers WHERE CustomerID = 101` |
-
-### Clauses
-
-| Clause | Purpose | Example |
-|---|---|---|
-| `FROM` | Names the table or tables to read | `FROM Customers` |
-| `WHERE` | Keeps only rows that meet a condition | `WHERE Balance > 10000` |
-| `JOIN ... ON` | Combines rows from two tables on a related column | `JOIN Orders ON Customers.CustomerID = Orders.CustomerID` |
-| `GROUP BY` | Groups rows that share a value so aggregates can be calculated per group | `GROUP BY DepartmentID` |
-| `HAVING` | Keeps only groups that meet a condition (applied after grouping) | `HAVING SUM(Amount) > 50000` |
-| `ORDER BY` | Sorts the results | `ORDER BY Balance DESC` |
-
-Two joins matter most. An `INNER JOIN` (or plain `JOIN`) returns only rows that have a match in both tables. A `LEFT JOIN` returns every row from the first (left) table, with blanks (nulls) where the second table has no match.
-
-### Operators
-
-| Operator | Purpose | Example |
-|---|---|---|
-| `=`, `<>`, `>`, `<`, `>=`, `<=` | Compare values | `WHERE Status <> 'Closed'` |
-| `AND`, `OR`, `NOT` | Combine or negate conditions | `WHERE Status = 'Active' AND Balance > 0` |
-| `IN` | Matches any value in a list | `WHERE State IN ('IL', 'NY', 'CA')` |
-| `BETWEEN` | Matches a range, including both endpoints | `WHERE Amount BETWEEN 1000 AND 5000` |
-| `LIKE` | Matches a pattern; `%` stands for any number of characters (including none), `_` for exactly one | `WHERE CustomerName LIKE 'Bear%'` |
-| `IS NULL` | Finds missing values | `WHERE ApprovalDate IS NULL` |
-
-### Aggregate and String Functions
-
-| Function | Purpose | Example |
-|---|---|---|
-| `COUNT()` | Counts rows | `SELECT COUNT(*) FROM Transactions` |
-| `SUM()` | Adds a numeric column | `SELECT SUM(Amount) FROM Transactions` |
-| `AVG()` | Averages a numeric column | `SELECT AVG(Amount) FROM Transactions` |
-| `MAX()` / `MIN()` | Returns the largest or smallest value | `SELECT MAX(Amount) FROM Transactions` |
-| `UPPER()` / `LOWER()` | Converts text to upper or lower case | `SELECT UPPER(CustomerName) FROM Customers` |
-| `TRIM()` | Removes leading and trailing spaces | `SELECT TRIM(CustomerName) FROM Customers` |
-| `SUBSTRING()` | Extracts part of a string | `SELECT SUBSTRING(AccountCode, 1, 3) FROM Accounts` |
-| `CONCAT()` | Joins strings together | `SELECT CONCAT(FirstName, ' ', LastName) FROM Employees` |
-| `LENGTH()` / `LEN()` | Returns the number of characters | `SELECT LENGTH(CustomerName) FROM Customers` |
-
-Here is how the pieces fit together. This query lists vendors paid more than \$100,000 in 2025:
-
-```sql
-SELECT VendorID, COUNT(*) AS InvoiceCount, SUM(Amount) AS TotalPaid
-FROM Invoices
-WHERE PaymentDate >= '2025-01-01' AND PaymentDate < '2026-01-01'
-GROUP BY VendorID
-HAVING SUM(Amount) > 100000
-ORDER BY TotalPaid DESC
-```
-
-`WHERE` filters individual invoices **before** grouping, `GROUP BY` collects the remaining invoices by vendor, `HAVING` filters the vendor totals **after** grouping, and `ORDER BY` lists the largest first.
-
-### Examining a Query for Relevance and Completeness
-
-When a question shows you a query, check three things:
-
-- **Relevance.** Does the query select the right columns from the right tables, and does its `WHERE` clause define the population the procedure needs?
-- **Completeness.** Could a condition exclude records that belong in the population? Could an `INNER JOIN` drop records with no match in the other table? Does a date range capture the whole period?
-- **Accuracy of summaries.** Are the aggregate functions the right ones, and does `GROUP BY` group at the right level?
-
-**Example:** An auditor at **Bear Co.** needs every 2025 journal entry line posted to revenue accounts. The proposed query is:
-
-```sql
-SELECT JournalID, PostDate, AccountCode, Amount
-FROM JournalEntries
-WHERE AccountCode LIKE '4%'
-  AND PostDate BETWEEN '2025-01-01' AND '2025-12-31'
-  AND Amount > 0
-```
-
-Suppose Bear Co.'s system stores debits as positive amounts and credits as negative amounts. Revenue is recorded with credits, so `Amount > 0` keeps only the **debits** to revenue (returns, reversals, and corrections) and drops the entries that record revenue itself. The data set is badly incomplete, and the condition should be removed. Two more checks are worth making. `LIKE '4%'` is relevant only if every revenue account, and nothing but revenue accounts, begins with 4, which the chart of accounts will confirm. And if PostDate stores a time as well as a date, `BETWEEN ... '2025-12-31'` stops at midnight at the start of December 31 and misses that day's postings; `PostDate < '2026-01-01'` avoids the problem.
+The blueprint asks you to examine a standard query and decide whether the data it retrieves is **relevant and complete**. That task has enough traps (inner joins that silently drop unmatched rows, `WHERE` conditions that skip missing values, date ranges that lose the last day of the period) that it has its own chapter, [SQL Queries](./sql-queries.md), which works through a sample database with the results of every query.
 
 ---
 
@@ -252,7 +174,7 @@ When reading a model, look for **redundant steps** that add no value, **manual s
 | Schemas | Star schemas are denormalized and fast; snowflake schemas are normalized and use less storage |
 | Data life cycle | Creation, storage, use, archival, and disposition, each with its own controls, set through data governance and assigned to data owners |
 | Relational databases | Entity, referential, and domain integrity; a data dictionary; normalization to 3NF |
-| SQL | Read queries for relevance and completeness; watch `WHERE` conditions, join types, and date ranges |
+| SQL | Read queries for relevance and completeness; see [SQL Queries](./sql-queries.md) |
 | Data integration | Resolve format, duplicate, quality, timing, and meaning differences, then reconcile to sources |
 | Business process models | Flowcharts, DFDs, and BPMN diagrams; look for redundancy, missing controls, and bottlenecks |
 
@@ -262,17 +184,7 @@ When reading a model, look for **redundant steps** that add no value, **manual s
 
 1. **Bear Co.** loads its data warehouse nightly from its ERP system through an ETL process. The finance team finds the same customer listed twice under slightly different names ("Bear Co." and "Bear Company"). At which ETL step should this be fixed?
 
-2. An auditor reviews this query, which **Polar Inc.** uses to list large unpaid invoices:
-
-   ```sql
-   SELECT InvoiceID, VendorName, Amount
-   FROM Invoices
-   INNER JOIN Vendors ON Invoices.VendorID = Vendors.VendorID
-   WHERE Amount > 50000
-     AND PaymentDate IS NULL
-   ```
-
-   Some invoices carry a VendorID that was deleted from the Vendors table. Will those invoices appear in the results? What does their existence say about the database?
+2. **Polar Inc.**'s Orders table has the columns OrderID (the primary key), CustomerID, CustomerName, CustomerCity, and OrderTotal. Which normal form does the table violate, what problem can that cause, and how would you fix it?
 
 3. **Bear Co.** is considering a data lake alongside its data warehouse. What is the main difference between the two, and when is each more appropriate?
 
@@ -280,7 +192,7 @@ When reading a model, look for **redundant steps** that add no value, **manual s
 
 1. The **Transform** step. Transformation is where data is cleaned, standardized, and deduplicated, including matching records that refer to the same customer under different spellings.
 
-2. **No.** An `INNER JOIN` returns only invoices with a matching vendor, so invoices whose VendorID no longer exists in the Vendors table are silently dropped, and the list of large unpaid invoices is incomplete. Using a `LEFT JOIN` would keep them (with a blank vendor name). Their existence also shows that the database is not enforcing **referential integrity**: a vendor was deleted while invoices still referred to it.
+2. It violates **third normal form (3NF)**. CustomerName and CustomerCity depend on CustomerID, a non-key column, rather than on OrderID (a transitive dependency). Every order repeats the customer's details, so when a customer moves, every one of its order rows must be updated, and missing one leaves the data inconsistent. Move CustomerName and CustomerCity to a Customers table keyed by CustomerID, and keep CustomerID in Orders as a foreign key, with **referential integrity** enforced so that no order can point to a customer who does not exist.
 
 3. A **data warehouse** holds structured data that has been cleaned and integrated before loading, which suits consistent, reliable financial reporting. A **data lake** holds raw data of any type in its native format and imposes structure only when the data is read, which suits storing large, varied data for exploratory analysis or machine learning.
 

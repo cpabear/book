@@ -1,0 +1,610 @@
+# SQL Queries
+
+Most audit data sets start life as a query. A list of journal entries to test, an aged receivables report, a file of vendor payments to scan for duplicates: someone wrote a few lines of **Structured Query Language (SQL)** to pull each one from a database. If the query asks for the wrong rows, the data set is wrong, and every procedure performed on it inherits the error without anyone noticing. A query that silently drops 3% of the population looks exactly like one that does not.
+
+That is why the ISC blueprint includes this task at the **Application** skill level: "Examine a standard SQL query (common commands, clauses, operators, aggregate functions and string functions) to determine whether the retrieved data set is relevant and complete." You will not be asked to write a program. You will be shown a query, often with a small table of data, and asked what it returns, whether that is the population the procedure needs, and what it leaves out.
+
+This chapter teaches you to read a query the way a reviewer does. It starts with a small sample database that every example uses, so you can check each result yourself. It then works through the parts of a query in the order they matter: selecting and sorting, filtering with `WHERE`, summarizing with aggregate functions, combining tables with joins, and cleaning text with string functions. It covers the commands that change data or structure, which matter for controls, and closes with a checklist for relevance and completeness, three audit-style worked examples, and practice questions. The database concepts behind it (tables, keys, and integrity rules) are in [Data Management](./data-management.md#relational-database-structure).
+
+---
+
+## The Sample Database
+
+**Bear Co.** keeps its customers and sales invoices in two related tables. Every example in this chapter runs against these rows, and every result shown is what the query returns.
+
+**Customers**
+
+| CustomerID | CustomerName | State | CreditLimit |
+|---:|---|---|---:|
+| 101 | Polar Inc. | IL | 50000 |
+| 102 | Grizzly Inc. | NY | 60000 |
+| 103 | Panda Industries | CA | 30000 |
+| 104 | Kodiak Partners | IL | 20000 |
+| 105 | Sun Bear Sporting | TX | NULL |
+
+**Invoices**
+
+| InvoiceID | CustomerID | InvoiceDate | Amount | Status |
+|---:|---:|---|---:|---|
+| 5001 | 101 | 2026-11-03 | 12000 | Paid |
+| 5002 | 102 | 2026-11-15 | 45000 | Open |
+| 5003 | 101 | 2026-12-02 | 18000 | Open |
+| 5004 | 103 | 2026-12-10 | 9500 | Disputed |
+| 5005 | 102 | 2026-12-18 | 30000 | Open |
+| 5006 | 104 | 2026-12-31 | 7000 | Open |
+| 5007 | 199 | 2026-12-20 | 4000 | Open |
+| 5008 | 103 | 2027-01-04 | 6000 | Open |
+
+CustomerID is the **primary key** of Customers: it identifies each customer. In Invoices, CustomerID is a **foreign key**: it points to the customer who was billed. Two rows are planted to show how queries go wrong, as real data often does:
+
+- **Invoice 5007** points to customer 199, who does not exist. The database is not enforcing referential integrity.
+- **Sun Bear Sporting** has no credit limit on file. Its CreditLimit is **NULL**, which means unknown or missing, not zero.
+
+---
+
+## Reading a SELECT Query
+
+### The Basic Shape
+
+`SELECT` retrieves data. Almost every query you will see on the exam is a `SELECT`, built from the same clauses in the same order:
+
+```sql
+SELECT CustomerName, CreditLimit   -- which columns to return
+FROM Customers                     -- which table to read
+WHERE State = 'IL'                 -- which rows to keep
+ORDER BY CreditLimit DESC          -- how to sort the result
+```
+
+| CustomerName | CreditLimit |
+|---|---:|
+| Polar Inc. | 50000 |
+| Kodiak Partners | 20000 |
+
+A few conventions help you read any query:
+
+- `SELECT *` returns every column. Listing columns returns only those.
+- Text values go in single quotes (`'IL'`); numbers do not. Text after two hyphens (`--`) is a comment that the database ignores.
+- `AS` gives a column or table a short **alias**: `SUM(Amount) AS Total` names a computed column, and `FROM Invoices AS i` lets the query write `i.Amount` instead of `Invoices.Amount`.
+- `ORDER BY` sorts ascending (`ASC`) unless `DESC` is stated. Sorting never adds or removes rows, so it never affects completeness.
+- `SELECT DISTINCT Status FROM Invoices` returns each value once: Paid, Open, and Disputed. `DISTINCT` is useful for seeing what values a column actually holds before you filter on it.
+- SQL keywords are not case-sensitive, and line breaks do not matter. Writing keywords in capitals is only a convention.
+
+### The Order a Query Runs In
+
+A query is written in one order but processed in another. Knowing the processing order explains most of the rules in this chapter, such as why `WHERE` cannot filter on a total and `HAVING` can.
+
+| Step | Clause | What happens |
+|---:|---|---|
+| 1 | `FROM` and `JOIN` | The tables are read and combined |
+| 2 | `WHERE` | Individual rows are kept or discarded |
+| 3 | `GROUP BY` | The remaining rows are collected into groups |
+| 4 | `HAVING` | Whole groups are kept or discarded |
+| 5 | `SELECT` | The output columns, including totals, are computed |
+| 6 | `DISTINCT` | Duplicate output rows are removed |
+| 7 | `ORDER BY` | The result is sorted |
+
+When you examine a query for completeness, the rows are lost in steps 1 to 4. Read those clauses most carefully.
+
+---
+
+## Filtering Rows with WHERE
+
+The `WHERE` clause defines the population. It is where relevance and completeness are usually won or lost.
+
+### Comparison and Logical Operators
+
+| Operator | Meaning | Example |
+|---|---|---|
+| `=` and `<>` | Equal, not equal (some databases also accept `!=`) | `Status <> 'Paid'` |
+| `>`, `<`, `>=`, `<=` | Greater or less than | `Amount >= 10000` |
+| `AND` | Both conditions must be true | `State = 'IL' AND Amount > 0` |
+| `OR` | Either condition may be true | `Status = 'Open' OR Status = 'Disputed'` |
+| `NOT` | Reverses a condition | `NOT State = 'IL'` |
+
+The trap is the order in which SQL evaluates them: **`AND` is applied before `OR`**, just as multiplication comes before addition. Suppose an analyst wants open or disputed invoices over \$10,000 and writes:
+
+```sql
+SELECT InvoiceID, Status, Amount
+FROM Invoices
+WHERE Status = 'Open' OR Status = 'Disputed' AND Amount > 10000
+```
+
+SQL reads the condition as `Status = 'Open' OR (Status = 'Disputed' AND Amount > 10000)`, so every open invoice comes back, whatever its amount:
+
+| InvoiceID | Status | Amount |
+|---:|---|---:|
+| 5002 | Open | 45000 |
+| 5003 | Open | 18000 |
+| 5005 | Open | 30000 |
+| 5006 | Open | 7000 |
+| 5007 | Open | 4000 |
+| 5008 | Open | 6000 |
+
+Parentheses fix it. `WHERE (Status = 'Open' OR Status = 'Disputed') AND Amount > 10000` returns only invoices 5002, 5003, and 5005. Whenever a `WHERE` clause mixes `AND` and `OR` without parentheses, work out what it really says before you trust the result.
+
+### IN, BETWEEN, and LIKE
+
+| Operator | Meaning | Example |
+|---|---|---|
+| `IN (...)` | Matches any value in a list; a shorter way to write several `OR` conditions | `Status IN ('Open', 'Disputed')` |
+| `BETWEEN x AND y` | Matches a range, **including both endpoints** | `Amount BETWEEN 1000 AND 5000` |
+| `LIKE` | Matches a text pattern: `%` stands for any number of characters (including none) and `_` for exactly one | `CustomerName LIKE 'P%'` |
+
+`CustomerName LIKE 'P%'` returns Polar Inc. and Panda Industries, the names that begin with P. `CustomerName LIKE '%Inc.'` returns Polar Inc. and Grizzly Inc., the names that end in "Inc.". `AccountCode LIKE '4_0'` would match 400, 410, and 4X0, but not 4000. Whether `LIKE` treats capital and small letters as the same depends on the database's settings, so a pattern test on names should not assume it.
+
+Date ranges deserve special care. This query asks for December 2026 invoices:
+
+```sql
+SELECT InvoiceID, InvoiceDate, Amount
+FROM Invoices
+WHERE InvoiceDate BETWEEN '2026-12-01' AND '2026-12-31'
+```
+
+| InvoiceID | InvoiceDate | Amount |
+|---:|---|---:|
+| 5003 | 2026-12-02 | 18000 |
+| 5004 | 2026-12-10 | 9500 |
+| 5005 | 2026-12-18 | 30000 |
+| 5006 | 2026-12-31 | 7000 |
+| 5007 | 2026-12-20 | 4000 |
+
+That is right here, because InvoiceDate holds dates only. But many systems store a time with the date. If invoice 5006 were stamped 2026-12-31 14:30, the same query would drop it: `'2026-12-31'` means the first instant of December 31, and 2:30 p.m. is later than that. Invoices recorded on the last day of the period are exactly the ones a cutoff test cares about. The safe form works whether or not a time is stored:
+
+```sql
+WHERE InvoiceDate >= '2026-12-01' AND InvoiceDate < '2027-01-01'
+```
+
+### Missing Values: NULL
+
+**NULL** marks a value that is missing or unknown. It is not zero and not blank text, and it does not behave like an ordinary value. Any comparison with NULL, even `= NULL`, is neither true nor false but unknown, and `WHERE` keeps only rows whose condition is true. Three consequences follow:
+
+- `WHERE CreditLimit < 25000` returns only Kodiak Partners. Sun Bear Sporting, whose limit is unknown, is not returned, even though a missing credit limit is a bigger control concern than a low one.
+- `WHERE CreditLimit = NULL` returns **nothing**. A control test written this way to find customers without a credit limit would report no exceptions and look clean.
+- `WHERE CreditLimit IS NULL` is the correct test; it returns Sun Bear Sporting. Its opposite is `IS NOT NULL`.
+
+The same logic catches `<>`. If some invoices had no Status recorded, `WHERE Status <> 'Paid'` would skip them, because NULL is not known to be different from 'Paid'. When a column can be empty, ask what the query does with the empty rows.
+
+---
+
+## Summarizing with Aggregate Functions
+
+### COUNT, SUM, AVG, MIN, and MAX
+
+An **aggregate function** turns many rows into one value. Every function except `COUNT(*)` **ignores NULLs**, which is usually what you want and occasionally a trap.
+
+```sql
+SELECT COUNT(*)           AS AllRows,
+       COUNT(CreditLimit) AS WithLimit,
+       SUM(CreditLimit)   AS Total,
+       AVG(CreditLimit)   AS Average,
+       MIN(CreditLimit)   AS Smallest,
+       MAX(CreditLimit)   AS Largest
+FROM Customers
+```
+
+| AllRows | WithLimit | Total | Average | Smallest | Largest |
+|---:|---:|---:|---:|---:|---:|
+| 5 | 4 | 160000 | 40000 | 20000 | 60000 |
+
+`COUNT(*)` counts rows, so it finds all 5 customers. `COUNT(CreditLimit)` counts only rows where that column has a value, so it finds 4. The gap between the two is a quick way to measure missing data. `AVG` divides the \$160,000 total by the 4 customers that have a limit, giving \$40,000, not by all 5 (which would give \$32,000). `COUNT(DISTINCT CustomerID)` counts different values: run against Invoices it returns 5, because customer 199 counts too.
+
+### GROUP BY and HAVING
+
+`GROUP BY` produces one result row per group instead of one for the whole table. Every column in the `SELECT` list must either be in the `GROUP BY` or sit inside an aggregate function.
+
+```sql
+SELECT CustomerID, COUNT(*) AS InvoiceCount, SUM(Amount) AS Total
+FROM Invoices
+GROUP BY CustomerID
+```
+
+| CustomerID | InvoiceCount | Total |
+|---:|---:|---:|
+| 101 | 2 | 30000 |
+| 102 | 2 | 75000 |
+| 103 | 2 | 15500 |
+| 104 | 1 | 7000 |
+| 199 | 1 | 4000 |
+
+`HAVING` filters the groups after they are totaled. Adding `HAVING SUM(Amount) > 20000` keeps only customers 101 (\$30,000) and 102 (\$75,000). `WHERE` could not do this, because when `WHERE` runs (step 2) no totals exist yet.
+
+The two filters are often used together, and the difference between them changes the answer:
+
+```sql
+SELECT CustomerID, COUNT(*) AS InvoiceCount, SUM(Amount) AS Total
+FROM Invoices
+WHERE Status = 'Open'
+GROUP BY CustomerID
+HAVING SUM(Amount) > 20000
+```
+
+| CustomerID | InvoiceCount | Total |
+|---:|---:|---:|
+| 102 | 2 | 75000 |
+
+`WHERE` first removes the paid and disputed invoices, so customer 101's total drops to the \$18,000 still open, and `HAVING` then drops customer 101. The rule of thumb: **`WHERE` filters rows, `HAVING` filters totals.**
+
+---
+
+## Combining Tables with Joins
+
+Accounting data is spread across tables on purpose (that is what normalization does), so most useful queries join them. A **join** matches rows in two tables on a related column, usually a foreign key to a primary key. The join type decides what happens to rows that have no match, and that is a completeness question every time.
+
+### Inner Joins
+
+An **inner join** (written `INNER JOIN` or just `JOIN`) returns only rows that have a match in **both** tables. This query lists open invoices with customer names:
+
+```sql
+SELECT i.InvoiceID, c.CustomerName, i.Amount
+FROM Invoices AS i
+INNER JOIN Customers AS c ON i.CustomerID = c.CustomerID
+WHERE i.Status = 'Open'
+```
+
+| InvoiceID | CustomerName | Amount |
+|---:|---|---:|
+| 5002 | Grizzly Inc. | 45000 |
+| 5003 | Polar Inc. | 18000 |
+| 5005 | Grizzly Inc. | 30000 |
+| 5006 | Kodiak Partners | 7000 |
+| 5008 | Panda Industries | 6000 |
+
+There are six open invoices, but only five come back. Invoice 5007 points to customer 199, who has no row in Customers, so the inner join drops it without any warning. The result totals \$106,000. The Invoices table alone shows \$110,000 open. A reviewer who **reconciles the record count and control total** of the result to the source table finds the \$4,000 gap at once; a reviewer who only reads the result never will. And the missing invoice is exactly the one most worth investigating: a receivable from a customer the system does not know.
+
+### Left Joins and Finding Unmatched Records
+
+A **left join** (`LEFT JOIN`, also called a left outer join) returns **every** row from the first (left) table, matched where possible, with NULLs where the second table has no match. Changing the join type in the query above returns all six open invoices, with invoice 5007 showing a NULL customer name.
+
+A left join followed by a test for NULL is the standard way to find unmatched records, one of the most useful queries in auditing:
+
+```sql
+-- Invoices whose customer does not exist
+SELECT i.InvoiceID, i.CustomerID, i.Amount
+FROM Invoices AS i
+LEFT JOIN Customers AS c ON i.CustomerID = c.CustomerID
+WHERE c.CustomerID IS NULL
+```
+
+This returns invoice 5007 (customer 199, \$4,000). Reversing the tables finds customers with no invoices: `FROM Customers AS c LEFT JOIN Invoices AS i ON c.CustomerID = i.CustomerID WHERE i.InvoiceID IS NULL` returns Sun Bear Sporting. The same pattern finds payments to vendors not on the approved vendor list, payroll checks for people not in the employee master file, and shipments with no invoice.
+
+Left joins also matter for summaries. This query totals sales for every customer, including those with none:
+
+```sql
+SELECT c.CustomerName, COUNT(i.InvoiceID) AS InvoiceCount, SUM(i.Amount) AS Total
+FROM Customers AS c
+LEFT JOIN Invoices AS i ON c.CustomerID = i.CustomerID
+GROUP BY c.CustomerName
+ORDER BY Total DESC
+```
+
+| CustomerName | InvoiceCount | Total |
+|---|---:|---:|
+| Grizzly Inc. | 2 | 75000 |
+| Polar Inc. | 2 | 30000 |
+| Panda Industries | 2 | 15500 |
+| Kodiak Partners | 1 | 7000 |
+| Sun Bear Sporting | 0 | NULL |
+
+Sun Bear Sporting appears with a count of 0 because the query counts `i.InvoiceID`, which is NULL for it. `COUNT(*)` would have counted the row itself and shown 1. Notice also what this query does **not** show: invoice 5007, because it starts from Customers. The left table decides which rows are guaranteed to appear.
+
+### Right and Full Outer Joins
+
+A **right join** keeps every row of the second table instead of the first; any right join can be rewritten as a left join by swapping the tables. A **full outer join** keeps every row from both tables, matched where possible, which suits a two-way comparison such as reconciling a subledger to a bank file: unmatched items on either side appear with NULLs on the other.
+
+| Join | Rows returned | Typical use |
+|---|---|---|
+| `INNER JOIN` | Only rows that match in both tables | Combining records that must exist on both sides |
+| `LEFT JOIN` | All rows from the left table, plus matches | Keeping the whole population; finding unmatched records |
+| `RIGHT JOIN` | All rows from the right table, plus matches | Same as a left join with the tables swapped |
+| `FULL OUTER JOIN` | All rows from both tables | Two-way reconciliations |
+
+### Subqueries
+
+A **subquery** is a query inside another query, usually in the `WHERE` clause. This one returns invoices billed to Illinois customers (5001, 5003, and 5006):
+
+```sql
+SELECT InvoiceID, Amount
+FROM Invoices
+WHERE CustomerID IN (SELECT CustomerID FROM Customers WHERE State = 'IL')
+```
+
+`NOT IN` with a subquery carries the NULL trap in its strongest form. A query to find journal entries posted by users who are not on the authorized list, `WHERE PostedBy NOT IN (SELECT UserID FROM AuthorizedUsers)`, returns **no rows at all** if even one UserID in the list is NULL, because every comparison with that NULL is unknown. Adding `WHERE UserID IS NOT NULL` inside the subquery, or rewriting the test as a left join, fixes it.
+
+---
+
+## String Functions
+
+Text fields are where data from different people and systems disagrees: extra spaces, inconsistent capitals, dashes in some ID numbers and not others. **String functions** clean or take apart text so that values that mean the same thing compare as equal.
+
+| Function | Purpose | Example | Result |
+|---|---|---|---|
+| `UPPER()`, `LOWER()` | Change text to capitals or small letters | `UPPER('Panda Industries')` | PANDA INDUSTRIES |
+| `TRIM()` | Remove spaces at the start and end (`LTRIM` and `RTRIM` remove one side) | `TRIM(' 12 Oak St ')` | 12 Oak St |
+| `LENGTH()` | Count characters (`LEN()` in some databases) | `LENGTH('Panda Industries')` | 16 |
+| `SUBSTRING()` | Take part of a string: start position, then number of characters | `SUBSTRING('Panda Industries', 1, 5)` | Panda |
+| `LEFT()`, `RIGHT()` | Take characters from one end | `LEFT('40100', 1)` | 4 |
+| `CONCAT()` | Join strings together | `CONCAT('CA', '-', 103)` | CA-103 |
+| `REPLACE()` | Replace every occurrence of some text | `REPLACE('12-3456789', '-', '')` | 123456789 |
+
+String functions most often appear in a join condition or a `WHERE` clause, where they decide whether a match is found. Consider a common fraud test: matching Bear Co.'s vendor addresses to its employee addresses, which can reveal an employee billing the company through a fictitious vendor.
+
+**Vendors**
+
+| VendorID | VendorName | Address | TaxID |
+|---:|---|---|---|
+| 301 | Honey Supply LLC | 400 Main St | 12-3456789 |
+| 302 | Den Builders | `12 Oak St ` | 98-7654321 |
+| 303 | Salmon Logistics | 77 River Rd | 4455 |
+| 304 | Cub Consulting | 9 Pine Ave | NULL |
+
+**Employees**
+
+| EmployeeID | EmployeeName | Address |
+|---:|---|---|
+| 11 | Morgan Lee | 12 OAK ST |
+| 12 | Avery Kim | 85 Elm St |
+| 13 | Riley Diaz | 9 pine ave |
+
+Joining on `v.Address = e.Address` finds **no matches**, and the test appears to pass. The addresses differ only in capitals and a trailing space (Den Builders' address was keyed with a space at the end), so cleaning both sides first changes the answer:
+
+```sql
+SELECT v.VendorName, e.EmployeeName
+FROM Vendors AS v
+INNER JOIN Employees AS e
+  ON UPPER(TRIM(v.Address)) = UPPER(TRIM(e.Address))
+```
+
+| VendorName | EmployeeName |
+|---|---|
+| Den Builders | Morgan Lee |
+| Cub Consulting | Riley Diaz |
+
+Both matches need follow-up. Even the cleaned query would miss "12 Oak Street" written out in full, which is why real tests also standardize abbreviations or use fuzzy matching. The lesson for the exam: an exact text comparison on data entered by people is a completeness risk.
+
+String functions also test data quality directly. A U.S. taxpayer identification number has nine digits, so this query finds vendors whose number is malformed or missing:
+
+```sql
+SELECT VendorName, TaxID
+FROM Vendors
+WHERE LENGTH(REPLACE(TaxID, '-', '')) <> 9
+   OR TaxID IS NULL
+```
+
+It returns Salmon Logistics (4455) and Cub Consulting (NULL). Without the `OR TaxID IS NULL` line, Cub Consulting would slip through: the length of a NULL is NULL, and NULL is not known to differ from 9.
+
+---
+
+## Commands That Change Data or Structure
+
+`SELECT` only reads. The other SQL commands change data, change the database's structure, or change who may do either, which makes them a controls topic as much as a syntax topic.
+
+| Category | Commands | What they do | Control concern |
+|---|---|---|---|
+| **Data query** | `SELECT` | Reads data | Confidentiality: who can read what |
+| **Data manipulation (DML)** | `INSERT`, `UPDATE`, `DELETE` | Add, change, or remove rows | Direct changes to production data bypass the application's edit checks and approvals, so they should be restricted, approved, and logged |
+| **Data definition (DDL)** | `CREATE`, `ALTER`, `DROP` | Create, change, or remove tables, columns, and constraints | Structural changes belong in [change management](../information-systems/change-management.md) |
+| **Data control (DCL)** | `GRANT`, `REVOKE` | Give or remove access rights | Logical access and segregation of duties |
+
+`UPDATE` and `DELETE` act on every row their `WHERE` clause selects, so the `WHERE` clause is the whole control:
+
+```sql
+UPDATE Customers SET CreditLimit = 75000 WHERE CustomerID = 102;  -- changes Grizzly Inc. only
+UPDATE Customers SET CreditLimit = 75000;                         -- changes every customer
+```
+
+The second statement differs only by a missing clause, and it raises every customer's credit limit. That is one reason only database administrators, working under change control, should be able to run data changes directly in production, and why the database log should record who did.
+
+`CREATE TABLE` is where the integrity rules described in [Data Management](./data-management.md#data-integrity-rules) are switched on. Had Bear Co. defined its Invoices table like this, invoice 5007 could never have been saved:
+
+```sql
+CREATE TABLE Invoices (
+  InvoiceID   INTEGER PRIMARY KEY,                                   -- entity integrity
+  CustomerID  INTEGER NOT NULL REFERENCES Customers (CustomerID),   -- referential integrity
+  InvoiceDate DATE NOT NULL,
+  Amount      DECIMAL(12, 2) CHECK (Amount > 0),                     -- domain integrity
+  Status      VARCHAR(10) CHECK (Status IN ('Open', 'Paid', 'Disputed'))
+);
+```
+
+`PRIMARY KEY` enforces entity integrity (unique, non-null IDs), `REFERENCES` enforces referential integrity (every CustomerID must exist in Customers), and `NOT NULL` and `CHECK` enforce domain integrity. When you examine a database's structure, these constraints are the evidence that the rules are applied rather than merely intended.
+
+Access is granted and removed the same way: `GRANT SELECT ON Invoices TO audit_team` lets the audit team read invoices without changing them, and `REVOKE UPDATE ON Customers FROM sales_clerk` removes a clerk's ability to change customer records. Finally, an application that builds SQL statements by pasting in whatever a user types is open to **SQL injection**, an attack covered in [Threats and Attacks](../security/threats-and-attacks.md#cyber-attack-techniques).
+
+---
+
+## Examining a Query for Relevance and Completeness
+
+A data set is **relevant** if it is the population the procedure needs: the right table, the right columns, the right period, and the right kind of transaction. It is **complete** if nothing that belongs in that population was left out. Work through a query in processing order:
+
+1. **Start from the objective.** Write down the population in words before reading the SQL, for example "every 2026 sales invoice, of any status."
+2. **Check the source.** Is the `FROM` table the authoritative source for that population, as the data dictionary describes it, or a copy, an extract, or an archive?
+3. **Check each join.** Could an inner join drop rows that have no match? Is the table that must be complete on the left side of a left join?
+4. **Check each `WHERE` condition.** Does it match the objective exactly? Look for `AND` and `OR` without parentheses, `BETWEEN` on a date that may carry a time, `LIKE` patterns that rely on a coding convention, comparisons that skip NULLs, and sign conventions for debits and credits.
+5. **Check the summaries.** Is each aggregate the right one, at the right `GROUP BY` level, with `HAVING` used for totals and `WHERE` for rows?
+6. **Reconcile the output.** Compare the record count and control total (such as the sum of Amount) to an independent source: the general ledger, a system report, or a count from the source table. This is the step that catches what the reading missed.
+
+The three examples below apply the checklist.
+
+### Example: Revenue Journal Entries
+
+An auditor at **Bear Co.** needs every 2026 journal entry line posted to revenue accounts. The proposed query is:
+
+```sql
+SELECT JournalID, PostDate, AccountCode, Amount
+FROM JournalEntries
+WHERE AccountCode LIKE '4%'
+  AND PostDate BETWEEN '2026-01-01' AND '2026-12-31'
+  AND Amount > 0
+```
+
+Bear Co.'s system stores debits as positive amounts and credits as negative amounts. Revenue is recorded with credits, so `Amount > 0` keeps only the **debits** to revenue (returns, reversals, and corrections) and drops the entries that record revenue itself. The data set is badly incomplete, and that condition should be removed. Two more checks are worth making. `LIKE '4%'` is relevant only if every revenue account, and nothing but revenue accounts, begins with 4, which the chart of accounts will confirm. And if PostDate stores a time, `BETWEEN ... '2026-12-31'` misses the postings made on December 31 after midnight, which are the ones a cutoff test most needs; `PostDate < '2027-01-01'` avoids the problem. Finally, the total of the corrected result should agree with the activity in the revenue accounts in the general ledger.
+
+### Example: Duplicate Payments
+
+Bear Co.'s internal auditor wants to find vendor invoices paid twice. Its payments table holds six payments to the vendors listed in the string functions section:
+
+| PaymentID | VendorID | InvoiceNumber | PaymentDate | Amount |
+|---:|---:|---|---|---:|
+| 9001 | 301 | H-1001 | 2026-10-05 | 8200 |
+| 9002 | 302 | 552 | 2026-10-12 | 15000 |
+| 9003 | 301 | H-1002 | 2026-10-19 | 3100 |
+| 9004 | 302 | 552 | 2026-11-02 | 15000 |
+| 9005 | 303 | SL-77 | 2026-11-09 | 2400 |
+| 9006 | 301 | `h-1001 ` | 2026-11-23 | 8200 |
+
+The proposed query groups payments by vendor, invoice number, and amount and keeps the groups paid more than once:
+
+```sql
+SELECT VendorID, InvoiceNumber, Amount, COUNT(*) AS TimesPaid
+FROM Payments
+GROUP BY VendorID, InvoiceNumber, Amount
+HAVING COUNT(*) > 1
+```
+
+| VendorID | InvoiceNumber | Amount | TimesPaid |
+|---:|---|---:|---:|
+| 302 | 552 | 15000 | 2 |
+
+The logic is sound, but the comparison is exact, so payment 9006 does not group with payment 9001. The clerk keyed the same invoice number in small letters with a trailing space, which is how duplicates usually get past the payables system's own duplicate check. Grouping on the cleaned value finds both:
+
+```sql
+SELECT VendorID, UPPER(TRIM(InvoiceNumber)) AS InvoiceKey, Amount, COUNT(*) AS TimesPaid
+FROM Payments
+GROUP BY VendorID, UPPER(TRIM(InvoiceNumber)), Amount
+HAVING COUNT(*) > 1
+```
+
+| VendorID | InvoiceKey | Amount | TimesPaid |
+|---:|---|---:|---:|
+| 301 | H-1001 | 8200 | 2 |
+| 302 | 552 | 15000 | 2 |
+
+Even the improved query has limits worth stating in the workpapers: it misses a duplicate keyed as "H1001" without the dash, or paid to a second vendor record for the same supplier. A fuller test would also look for the same vendor and amount paid within a few days under any invoice number.
+
+### Example: Customers Over Their Credit Limit
+
+Bear Co.'s credit manager uses this query to list customers whose unpaid balance exceeds their credit limit:
+
+```sql
+SELECT c.CustomerName, c.CreditLimit, SUM(i.Amount) AS OpenBalance
+FROM Customers AS c
+INNER JOIN Invoices AS i ON c.CustomerID = i.CustomerID
+WHERE i.Status IN ('Open', 'Disputed')
+GROUP BY c.CustomerName, c.CreditLimit
+HAVING SUM(i.Amount) > c.CreditLimit
+```
+
+| CustomerName | CreditLimit | OpenBalance |
+|---|---:|---:|
+| Grizzly Inc. | 60000 | 75000 |
+
+The result is accurate as far as it goes: Grizzly Inc. owes \$75,000 against a \$60,000 limit. Treating disputed invoices as unpaid is relevant, and `HAVING` is the right place to compare a total with the limit. But the checklist finds two gaps in completeness. The inner join drops invoice 5007, a \$4,000 receivable from a customer with no master record, and therefore no credit limit at all. And a customer whose CreditLimit is NULL, like Sun Bear Sporting, could never be reported, because a total compared with NULL is never true. A complete exception report would add the orphaned invoices (a left join from Invoices) and the customers with no limit on file (`CreditLimit IS NULL`), the two groups the credit control most needs to see.
+
+---
+
+## Dialect Differences
+
+Every database product speaks a slightly different version of SQL. Exam questions use standard forms, but you may see these variations, and none of them changes the logic of a query:
+
+| Task | Common standard form | Variations |
+|---|---|---|
+| Return only the first rows | `FETCH FIRST 10 ROWS ONLY`, or `LIMIT 10` | `SELECT TOP 10 ...` (Microsoft SQL Server) |
+| Length of a string | `LENGTH()` or `CHAR_LENGTH()` | `LEN()` (SQL Server) |
+| Part of a string | `SUBSTRING()` | `SUBSTR()` (Oracle, SQLite) |
+| Join strings | `CONCAT()` | A plus sign in SQL Server, or two vertical bars in Oracle and PostgreSQL |
+| Not equal | `<>` | `!=` |
+| Date values | `'2026-12-31'` or `DATE '2026-12-31'` | Other formats depend on the database's settings |
+
+---
+
+## Summary
+
+| Topic | Key Point |
+|---|---|
+| The task | Read a query and decide whether the data it returns is relevant (the right population) and complete (nothing missing) |
+| Processing order | `FROM` and `JOIN`, `WHERE`, `GROUP BY`, `HAVING`, `SELECT`, `DISTINCT`, `ORDER BY`; rows are lost in the first four |
+| `AND` and `OR` | `AND` is evaluated first; check for missing parentheses |
+| `BETWEEN` | Includes both endpoints; on dates that carry a time, the last day can be lost, so prefer `< next day` |
+| `LIKE` | `%` matches any number of characters, `_` exactly one; relies on coding conventions |
+| NULL | Comparisons with NULL are never true; use `IS NULL`; aggregates other than `COUNT(*)` ignore NULLs |
+| `WHERE` vs. `HAVING` | `WHERE` filters rows before grouping; `HAVING` filters totals after grouping |
+| Inner join | Drops rows with no match in the other table, silently |
+| Left join | Keeps every row of the left table; with `IS NULL`, finds unmatched records |
+| String functions | `UPPER`, `TRIM`, `SUBSTRING`, `REPLACE`, and others make messy text comparable |
+| `UPDATE` and `DELETE` | Act on every row the `WHERE` clause selects; restrict, approve, and log them |
+| Constraints | `PRIMARY KEY`, `REFERENCES`, `NOT NULL`, and `CHECK` enforce integrity in the database itself |
+| Reconcile | Compare the result's record count and control total to an independent source |
+
+---
+
+## Practice Questions
+
+Questions 1, 2, and 8 use the sample Customers and Invoices tables. Question 4 uses the Vendors table from the string functions section and the Payments table from the duplicate payments example.
+
+1. What does this query return?
+
+   ```sql
+   SELECT CustomerID, SUM(Amount) AS OpenTotal
+   FROM Invoices
+   WHERE Status = 'Open'
+   GROUP BY CustomerID
+   HAVING SUM(Amount) > 10000
+   ```
+
+2. An auditor wants every 2026 invoice that has not been paid. The query uses `WHERE Status = 'Open' AND InvoiceDate BETWEEN '2026-01-01' AND '2026-12-31'`. Is the data set relevant and complete?
+
+3. `SELECT COUNT(*) FROM JournalEntries` returns 1,000, and `SELECT COUNT(ApprovedBy) FROM JournalEntries` returns 940. What do the 60 missing entries represent, and how would you list them?
+
+4. Compare these two queries. How many rows does each return, and which one belongs in a report of total payments by vendor?
+
+   ```sql
+   SELECT v.VendorName, SUM(p.Amount) AS TotalPaid
+   FROM Vendors AS v
+   LEFT JOIN Payments AS p ON v.VendorID = p.VendorID
+   GROUP BY v.VendorName
+   ```
+
+   The second query is identical except that it uses `INNER JOIN`.
+
+5. Which vendor names match `VendorName LIKE '_e%'`?
+
+6. To find terminated employees who were still paid, an analyst writes:
+
+   ```sql
+   SELECT p.CheckNumber, p.EmployeeID, p.Amount
+   FROM Payroll AS p
+   INNER JOIN Employees AS e ON p.EmployeeID = e.EmployeeID
+   WHERE e.TerminationDate < p.PayDate
+   ```
+
+   What kind of improper payment can this query never find, and how would you find it?
+
+7. A developer at **Panda Industries** runs `DELETE FROM Invoices WHERE Status = 'Paid'` directly in the production database to "clean up old records." What control weaknesses does this reveal?
+
+8. What does this query return, and what did its author probably intend?
+
+   ```sql
+   SELECT CustomerName, State, CreditLimit
+   FROM Customers
+   WHERE State = 'IL' OR State = 'NY' AND CreditLimit > 40000
+   ```
+
+:::tip[Answers]
+
+1. Customer 101 with \$18,000 and customer 102 with \$75,000. `WHERE` keeps the six open invoices; grouping gives 101: \$18,000, 102: \$75,000, 103: \$6,000, 104: \$7,000, and 199: \$4,000; `HAVING` keeps the two totals over \$10,000.
+
+2. **Not complete.** A disputed invoice has not been paid, but `Status = 'Open'` excludes it, so invoice 5004 (\$9,500) is missing. Use `Status IN ('Open', 'Disputed')`, or `Status <> 'Paid'` if no status is ever blank. If InvoiceDate stores a time, also replace the `BETWEEN` with `InvoiceDate < '2027-01-01'` so that December 31 is captured in full.
+
+3. They are entries with no approver recorded: `COUNT(ApprovedBy)` skips NULLs, while `COUNT(*)` counts every row. List them with `SELECT * FROM JournalEntries WHERE ApprovedBy IS NULL`, then find out whether they were posted without approval or the approval was not captured.
+
+4. The left join returns **4 rows**: Den Builders \$30,000, Honey Supply LLC \$19,500, Salmon Logistics \$2,400, and Cub Consulting with NULL, because it has no payments. The inner join returns **3 rows** and leaves Cub Consulting out. For a report of payments by vendor, either is accurate, but only the left join shows the whole vendor master file, which matters if the report is also used to spot inactive vendors that should be removed.
+
+5. **Den Builders** only. `_` matches exactly one character (the D) and the next character must be e. The second letters of the other names are o, a, and u.
+
+6. It can never find a payment to someone who is **not in the Employees table at all**, such as a fictitious "ghost" employee or a person deleted from the master file, because the inner join drops payroll rows with no matching employee. Find them with a left join from Payroll and `WHERE e.EmployeeID IS NULL`. Note also that if TerminationDate is NULL for current employees, they are correctly excluded, but so is anyone whose termination was never recorded.
+
+7. The developer has **update and delete rights in production**, which breaks segregation of duties between development and operations. The change bypassed **change management** (no request, approval, or testing), and deleting paid invoices destroys records the company must keep under its **data retention** policy and the audit trail behind its revenue and receivables. Rights should be limited with `REVOKE`, data changes should run through approved procedures, and database logs should be reviewed.
+
+8. Because `AND` is evaluated first, the condition means `State = 'IL' OR (State = 'NY' AND CreditLimit > 40000)`, so it returns Polar Inc. (IL, \$50,000), Grizzly Inc. (NY, \$60,000), and **Kodiak Partners** (IL, \$20,000). The author probably wanted Illinois or New York customers with limits over \$40,000, which is `WHERE State IN ('IL', 'NY') AND CreditLimit > 40000` and returns only Polar Inc. and Grizzly Inc.
+
+:::
