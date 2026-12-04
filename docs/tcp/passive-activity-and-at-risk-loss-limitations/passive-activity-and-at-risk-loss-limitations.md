@@ -2,7 +2,7 @@
 
 ## Introduction
 
-A loss on a tax return is not always a deduction. When an individual is allocated a loss from a partnership, an S corporation, or a rental property, the loss must clear a series of hurdles before it can offset wages or investment income. Each hurdle asks a different question: does the owner have enough basis, is the owner's money truly at risk, did the owner participate in the activity, and is the year's total business loss too large? This chapter takes the hurdles in the order the Code applies them, then shows how to review a client's schedules to confirm that each dollar of loss landed in the right place.
+A loss on a tax return is not always a deduction. When an individual is allocated a loss from a partnership, an S corporation, or a rental property, the loss must clear a series of hurdles before it can offset wages or investment income. Each hurdle asks a different question: does the owner have enough basis, is the owner's money truly at risk, did the owner participate in the activity, and is the year's total business loss too large? This chapter takes the hurdles in the order the Code applies them, then covers the release of suspended losses when an activity is sold. [Review Exercise: Basis Schedules](../entity-tax-compliance/reviewing-basis-schedules.md) shows how to review a client's schedules to confirm that each dollar of loss landed in the right place.
 
 TCP tests these rules more deeply than REG, mostly through calculations and schedule reviews; REG's [Loss Limitations](../../reg/taxation-of-individuals/loss-limitations.md) chapter covers the basics. The blueprint excludes tax credit implications from this topic, so the chapter covers losses only.
 
@@ -152,35 +152,7 @@ Suspended passive losses are not lost. When a taxpayer makes a **fully taxable d
 
 ## Reviewing Basis Schedules and Supporting Documentation
 
-The blueprint asks you to review an owner's basis schedules and the source documents behind them, and to confirm how a loss was split among the amounts suspended under the at-risk rules, the amounts suspended under the passive rules, and the amount allowed.
-
-| Item | What to Check |
-|---|---|
-| **Beginning balances** | Beginning basis and amount at risk agree with the prior year's ending balances |
-| **Schedule K-1** | Income, loss, and separately stated items match the entity's return |
-| **Contributions and distributions** | Cash and property transactions are recorded at the correct amounts |
-| **Debt** | For partners, the share of recourse, nonrecourse, and qualified nonrecourse debt; for S corporation shareholders, only loans the shareholder made directly to the corporation |
-| **At-risk computation** | Only cash, property basis, recourse debt, and qualified nonrecourse financing are counted |
-| **Passive worksheets** | Material participation is supported, and passive losses offset only passive income |
-| **Carryforwards** | Each suspended amount is tracked under the limit that suspended it |
-
-> **Example:** Riley is a limited partner in Grizzly Partners. Before this year's loss, Riley has contributed \$50,000 of cash, and Riley's share of partnership debt is \$30,000 of nonrecourse debt that is not qualified nonrecourse financing. Riley's K-1 shows a \$90,000 loss. Riley also has \$15,000 of passive income from another passive activity.
->
-> | Step | Limit | Loss Allowed Through | Loss Suspended |
-> |---|---|---|---|
-> | 1. Basis | \$50,000 + \$30,000 = \$80,000 | \$80,000 | \$10,000 (§704(d)) |
-> | 2. At risk | \$50,000 (cash only) | \$50,000 | \$30,000 (§465) |
-> | 3. Passive | \$15,000 of passive income | \$15,000 | \$35,000 (§469) |
-> | 4. Excess business loss | Well under the threshold | \$15,000 | \$0 |
-> | **Deductible this year** | | **\$15,000** | **\$75,000** |
->
-> The four amounts add back to the \$90,000 loss. Each suspended amount is released under its own rule: the \$10,000 when Riley's basis increases, the \$30,000 when Riley's amount at risk increases, and the \$35,000 when Riley has more passive income or sells the interest. Riley's basis and amount at risk both fall to \$0, because each is reduced by the loss that cleared it, even though only \$15,000 was deducted.
-
-:::tip[Exam Tip]
-
-Simulations often present a completed schedule with errors planted in it. Common ones: counting nonrecourse debt as at risk, giving an S corporation shareholder basis for corporate debt the shareholder merely guaranteed, failing to reduce basis or the amount at risk for distributions, and netting passive losses against portfolio income. Work the hurdles in order and the errors show up.
-
-:::
+The blueprint asks you to review an owner's basis schedules and the source documents behind them, and to confirm how a loss was split among the amounts suspended under the at-risk rules, the amounts suspended under the passive rules, and the amount allowed. Work the hurdles in the order above, carry each suspended amount under the limit that suspended it, and remember that basis and the amount at risk fall by the loss that cleared them even when a later limit suspends it. [Review Exercise: Basis Schedules](../entity-tax-compliance/reviewing-basis-schedules.md) works through a full allocation for an S corporation owner who is also a limited partner, with errors planted in the draft.
 
 ---
 

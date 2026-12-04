@@ -413,6 +413,7 @@ const sidebars: SidebarsConfig = {
       label: "Individual Compliance and Tax Planning",
       items: [
         "tcp/individual-compliance-and-tax-planning/individual-compliance-and-tax-planning",
+        "tcp/individual-compliance-and-tax-planning/year-end-tax-planning",
       ],
     },
     {
@@ -439,6 +440,7 @@ const sidebars: SidebarsConfig = {
         "tcp/entity-tax-compliance/c-corporations",
         "tcp/entity-tax-compliance/s-corporations",
         "tcp/entity-tax-compliance/partnerships",
+        "tcp/entity-tax-compliance/reviewing-basis-schedules",
         "tcp/entity-tax-compliance/trusts",
         "tcp/entity-tax-compliance/tax-exempt-organizations",
       ],

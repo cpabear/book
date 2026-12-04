@@ -72,14 +72,15 @@ The blueprint adds three assumptions that shape how questions are written:
 
 This is the largest area. It covers nonroutine individual compliance and the planning advice a CPA gives while reviewing a return.
 
-- **[Individual Compliance and Tax Planning](/tcp/individual-compliance-and-tax-planning)**: equity compensation, the alternative minimum tax (AMT), the kiddie tax, imputed interest, income earned abroad, FSAs and HSAs, itemizing versus the standard deduction, the temporary deductions for tips, overtime, car loan interest, and seniors, estimated taxes, charitable gifts of noncash property, and year-end planning around changing law.
+- **[Individual Compliance and Tax Planning](/tcp/individual-compliance-and-tax-planning)**: equity compensation, the alternative minimum tax (AMT), the kiddie tax, imputed interest, income earned abroad, FSAs and HSAs, itemizing versus the standard deduction, the temporary deductions for tips, overtime, car loan interest, and seniors, estimated taxes, and charitable gifts of noncash property.
+- **[Year-End Tax Planning](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning)**: building a year-end projection, effective marginal rates, timing income and deductions under changing law, bunching with donor-advised funds and gifts of appreciated stock, loss and gain harvesting, retirement and health accounts, and the fourth-quarter estimate, with a full planning case.
 - **[Passive Activity and At-Risk Loss Limitations](/tcp/passive-activity-and-at-risk-loss-limitations)**: the basis, at-risk, passive activity, and excess business loss limits, and the release of suspended losses when an activity is sold.
 - **[Gift Taxation](/tcp/gift-taxation)**: the annual exclusion, the marital deduction, the unified credit, and choosing which property to give.
 - **[Personal Financial Planning](/tcp/personal-financial-planning)**: retirement plans, investment risk and after-tax returns, education funding, insurance, and how ownership and beneficiary designations affect an estate.
 
 ### Area II: Entity Tax Compliance (30-40%)
 
-Area II covers transactions between entities and their owners: contributions and distributions of noncash property, basis, and loans. It also covers C corporation NOLs, consolidated returns, and international sourcing; partnership elections and ownership changes; trust accounting income and distributable net income; and tax-exempt status and unrelated business income. Start with [C Corporations](/tcp/entity-tax-compliance/c-corporations).
+Area II covers transactions between entities and their owners: contributions and distributions of noncash property, basis, and loans. It also covers C corporation NOLs, consolidated returns, and international sourcing; partnership elections and ownership changes; trust accounting income and distributable net income; and tax-exempt status and unrelated business income. Start with [C Corporations](/tcp/entity-tax-compliance/c-corporations). [Review Exercise: Basis Schedules](/tcp/entity-tax-compliance/reviewing-basis-schedules) applies the basis rules to S corporation and partner basis schedules and a loss run through all four limits, each with a draft containing planted errors.
 
 ### Area III: Entity Tax Planning (10-20%)
 

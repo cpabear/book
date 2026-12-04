@@ -68,16 +68,7 @@ When a partner lends money to the partnership, the partnership has a liability t
 
 ### Reviewing a Basis Schedule
 
-The blueprint asks you to review a partner's basis schedule against the K-1 and other source documents. Work through the schedule in order and check each line:
-
-| Item | What to check |
-|---|---|
-| Beginning basis | Agrees with last year's ending basis |
-| Income and loss | Agrees with the K-1, including separately stated items |
-| Tax-exempt income and nondeductible expenses | Included (they adjust basis even though they are not taxable or deductible) |
-| Liabilities | Recourse debt only to partners with the risk of loss; nonrecourse debt by profit shares; partner loans to the lender |
-| Contributions and distributions | Property at adjusted basis, not FMV; a decrease in liabilities shown as a distribution |
-| Ending basis | Not below zero; any excess loss shown as suspended |
+The blueprint asks you to review a partner's basis schedule against the K-1 and other source documents. Check the share of liabilities against item K1 and the deemed distributions in box 19, code D; contributions against the partner's records of adjusted basis and liabilities assumed; and the order, with distributions before losses and basis never below zero. [Review Exercise: Basis Schedules](./reviewing-basis-schedules.md) works through a general partner's schedule with errors planted in it.
 
 ---
 

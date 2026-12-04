@@ -1,6 +1,6 @@
 # S Corporations
 
-An S corporation is a corporation that has elected under Subchapter S to be taxed much like a partnership. It files Form 1120-S, generally pays no income tax itself, and passes its income, losses, deductions, and credits through to its shareholders on Schedule K-1. Because the shareholders pay the tax, each one's **basis** decides how much loss can be deducted and whether a distribution is taxable. TCP tests that basis in detail: stock basis and debt basis, the effect of property contributions and distributions, liquidations, and the split of a year's income when a shareholder sells. This chapter follows that order and ends with the errors to look for when reviewing a basis schedule.
+An S corporation is a corporation that has elected under Subchapter S to be taxed much like a partnership. It files Form 1120-S, generally pays no income tax itself, and passes its income, losses, deductions, and credits through to its shareholders on Schedule K-1. Because the shareholders pay the tax, each one's **basis** decides how much loss can be deducted and whether a distribution is taxable. TCP tests that basis in detail: stock basis and debt basis, the effect of property contributions and distributions, liquidations, and the split of a year's income when a shareholder sells. This chapter follows that order. [Review Exercise: Basis Schedules](./reviewing-basis-schedules.md) then applies these rules to a shareholder's stock and debt basis schedule with errors planted in it.
 
 The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) made no substantive changes to the S corporation rules on eligibility, basis, distributions, or built-in gains.
 
@@ -120,17 +120,7 @@ When a shareholder sells stock during the year, the corporation's items are allo
 
 ## Reviewing Stock and Debt Basis Schedules
 
-The blueprint asks you to review a shareholder's basis schedules and the source documents behind them. Most errors are one of these:
-
-| Common error | Correct rule |
-|---|---|
-| Corporate bank debt added to basis | Only direct shareholder loans create debt basis |
-| Guaranteed loan added to debt basis | A guarantee counts only when the shareholder pays |
-| Losses applied before distributions | Order is income, distributions, nondeductible expenses, then losses |
-| Tax-exempt income or nondeductible expenses omitted | Both adjust stock basis |
-| Later income added to stock basis while debt basis is still reduced | Net income restores debt basis first |
-| Loan repayment treated as tax-free when debt basis was reduced | A repayment is gain in proportion to the unrestored reduction in debt basis |
-| Distribution in excess of stock basis not reported | The excess is capital gain |
+The blueprint also asks you to review a shareholder's stock and debt basis schedules (Form 7203) against the K-1 and the documents behind them: loan notes, contribution records, and the statement of property distributed. Most errors break one of the rules above, such as losses taken before distributions, a guaranteed bank loan counted as debt basis, a property distribution at the corporation's basis instead of FMV, or a beginning debt basis that ignores last year's reduction. [Review Exercise: Basis Schedules](./reviewing-basis-schedules.md) works through a full review, with the corrected Form 7203.
 
 ---
 

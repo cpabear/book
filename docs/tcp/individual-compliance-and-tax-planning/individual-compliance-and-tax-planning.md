@@ -2,7 +2,7 @@
 
 ## Introduction
 
-REG teaches the everyday parts of an individual return: filing status, dependents, gross income, and deductions. This chapter picks up the items that make a return nonroutine, the ones TCP expects you to handle when you prepare or review a return and when a client asks what to do before year end. We start with income items (equity compensation, the alternative minimum tax, the kiddie tax, imputed interest, and income earned abroad), then turn to the planning tools (benefit accounts, deductions, estimated taxes, and gifts of property), and finish with year-end planning.
+REG teaches the everyday parts of an individual return: filing status, dependents, gross income, and deductions. This chapter picks up the items that make a return nonroutine, the ones TCP expects you to handle when you prepare or review a return and when a client asks what to do before year end. We start with income items (equity compensation, the alternative minimum tax, the kiddie tax, imputed interest, and income earned abroad), then turn to the planning tools (benefit accounts, deductions, estimated taxes, and gifts of property). The year-end review that puts these tools to work, including the effect of changing tax law on timing, has its own chapter, [Year-End Tax Planning](./year-end-tax-planning.md).
 
 Throughout, the chapter teaches the law as amended by the **One Big Beautiful Bill Act** (OBBBA, P.L. 119-21), enacted July 4, 2025. The provisions discussed here have been eligible for testing since July 1, 2026, unless the text says otherwise.
 
@@ -243,6 +243,8 @@ Most taxpayers take the standard deduction, so the planning question is whether 
 >
 > Bunching adds \$3,400 of deductions over two years. A donor-advised fund lets Alex take the bunched deduction in Year 1 while the fund makes grants to charities over both years.
 
+[Year-End Tax Planning](./year-end-tax-planning.md#deductions-itemize-or-take-the-standard-deduction) shows how to combine bunching with a donor-advised fund and gifts of appreciated stock in a full planning case.
+
 ---
 
 ## Estimated Tax Payments
@@ -265,6 +267,8 @@ Each installment is 25% of the required annual payment, due April 15, June 15, S
 > Morgan needs \$14,000 beyond withholding, or \$3,500 per quarter. Paying under the prior-year safe harbor avoids the penalty even though Morgan will still owe \$16,000 with the return.
 
 Two tools help clients with uneven income. Withholding is treated as paid evenly through the year no matter when it was withheld, so increasing withholding in December can cure underpaid earlier installments. And the **annualized income installment method** lets a taxpayer whose income arrives late in the year (for example, a large gain in November) base each installment on the income actually earned through that quarter.
+
+For a year-end case that sizes the fourth-quarter payment and cures earlier shortfalls with December withholding, see [Year-End Tax Planning](./year-end-tax-planning.md#the-fourth-quarter-estimate).
 
 ---
 
@@ -305,44 +309,7 @@ The blueprint asks you to pick the property that minimizes the current year's ta
 
 ## Year-End Tax Planning
 
-Year-end planning is where the pieces of this chapter come together. In a typical scenario you review a client's projected income and deductions in the fall and recommend moves before December 31. The basic principle is to recognize income in the year it will be taxed at the lower rate and to take deductions in the year they save the most.
-
-| Move | When It Helps |
-|---|---|
-| **Defer income** (delay a bonus, use an installment sale, postpone a sale of appreciated property) | The client expects a lower rate next year, or deferral keeps MAGI below a phase-out |
-| **Accelerate income** (exercise options, sell appreciated property, convert to a Roth IRA) | The client expects a higher rate next year, or this year has unusually large deductions or losses |
-| **Accelerate deductions** (prepay deductible expenses, bunch charitable gifts) | This year's rate is higher, or a deduction is scheduled to shrink |
-| **Defer deductions** | Next year's rate will be higher |
-
-### Phase-Outs and Interacting Limits
-
-Many benefits shrink as MAGI rises, so a dollar of extra income can cost more than the marginal rate suggests. The statutory thresholds that come up most often:
-
-- **Child tax credit** (\$2,200 per child for 2026 and \$2,300 for 2027, indexed): reduced by \$50 for each \$1,000 of MAGI above \$200,000 (\$400,000 MFJ)
-- **Tips and overtime deductions:** phase-out starts at \$150,000 (\$300,000 MFJ)
-- **Senior deduction:** phase-out starts at \$75,000 (\$150,000 MFJ)
-- **SALT cap:** phase-down starts at \$505,000 for 2026, rising 1% a year
-- **\$25,000 rental real estate loss allowance:** phased out between \$100,000 and \$150,000 of MAGI
-
-> **Example:** Jamie (single) expects 2027 MAGI of \$165,000, including \$10,000 of qualified overtime premium. The overtime deduction is reduced by \$100 for each \$1,000 of MAGI over \$150,000: 15 × \$100 = \$1,500, leaving \$8,500. If Jamie makes an additional \$10,000 pretax 401(k) contribution, MAGI falls to \$155,000, the reduction falls to \$500, and the deduction rises to \$9,500. The contribution removes \$10,000 from taxable income directly and restores \$1,000 of overtime deduction, so it shelters \$11,000 of income in all.
-
-### Changing Tax Law
-
-The blueprint also asks how changing rates and legislation affect timing. The biggest recent change removed a deadline. Before OBBBA, the TCJA's individual rules were set to expire after 2025, and planners pulled income into 2025 to beat expected rate increases. OBBBA made those rules permanent, so that cliff is gone. The scheduled changes still in the law are narrower:
-
-- The four temporary deductions (tips, overtime, car loan interest, and the senior deduction) end after 2028.
-- The SALT cap keeps rising 1% a year through 2029 and then falls to \$10,000 in 2030. A deduction that will shrink is worth more while the higher limit applies, to the extent the payment is deductible when made.
-- The individual clean energy credits are gone: no credit for energy-efficient home improvements or residential clean energy property after 2025 (§25C and §25D), and none for clean vehicles acquired after September 30, 2025.
-
-A few provisions take effect after 2026 and, under the AICPA's six-month rule, are tested later. For example, the new credit of up to \$1,700 for contributions to scholarship granting organizations applies to tax years ending after December 31, 2026, so it should not be eligible for testing before July 1, 2027 (in practice July 12, 2027, after the testing pause).
-
-Laws enacted after OBBBA follow the same six-month rule. P.L. 119-108, signed in September 2026, lets a taxpayer deduct a **qualified disaster loss** (from a major disaster whose incident period began between December 28, 2019 and December 31, 2026) without itemizing, after a \$500 floor per event and with no 10%-of-AGI floor. It should become eligible for testing on April 1, 2027. See [Adjustments and Deductions](/reg/taxation-of-individuals/adjustments-and-deductions) in REG.
-
-:::warning
-
-Year-end planning questions often involve several moving parts at once: income timing, deduction timing, estimated payments, and MAGI-based phase-outs. Read the scenario carefully and identify which variable the question asks you to optimize.
-
-:::
+Year-end planning is where the pieces of this chapter come together: before December 31, you review a client's projected income and deductions and recommend moves such as deferring income, bunching charitable gifts, harvesting losses, and topping up retirement and health accounts. The principle is to recognize income in the year it is taxed at the lower effective rate, after phase-outs, and to take deductions in the year they save the most, while making sure the estimated tax safe harbors are met. [Year-End Tax Planning](./year-end-tax-planning.md) works through the projection, the timing rules and scheduled changes in the law, and a full case.
 
 ---
 
@@ -361,4 +328,4 @@ Year-end planning questions often involve several moving parts at once: income t
 | Deductions | Permanent larger standard deduction; four temporary deductions for 2025-2028; SALT cap with phase-down; 0.5% charitable floor and 2/37 limit from 2026 |
 | Estimated taxes | Lesser of 90% of current-year tax or 100% (110%) of prior-year tax |
 | Noncash charitable gifts | Give appreciated long-term property; sell loss property and give the cash |
-| Year-end planning | Income in the lower-rate year, deductions in the higher-rate year; watch phase-outs and scheduled changes |
+| Year-end planning | Income in the lower-rate year, deductions in the higher-rate year; covered in [Year-End Tax Planning](./year-end-tax-planning.md) |
