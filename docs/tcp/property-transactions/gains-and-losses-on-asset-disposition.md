@@ -4,7 +4,7 @@
 
 Selling a business asset raises two questions: how much gain or loss, and what kind. The amount is the familiar amount realized minus adjusted basis, as in REG's [Gains and Losses](../../reg/property-transactions/gains-and-losses.md) chapter. The character is where TCP goes beyond REG. Gain on depreciable property can be partly ordinary income (depreciation recapture), partly gain taxed at a maximum 25% rate, and partly long-term capital gain, while losses on the same kind of property can be fully ordinary.
 
-This chapter builds the character analysis in the order you apply it: Section 1231, recapture under Sections 1245 and 1250, unrecaptured Section 1250 gain, and then the netting and lookback steps that finish the job. It then covers small business stock under Sections 1244 and 1202, installment sales, and how to review a client's schedule of asset dispositions.
+This chapter builds the character analysis in the order you apply it: Section 1231, recapture under Sections 1245 and 1250, unrecaptured Section 1250 gain, and then the netting and lookback steps that finish the job. It then covers small business stock under Sections 1244 and 1202 and installment sales, and it closes with a pointer to the review exercise that applies these rules to a client's schedule of asset dispositions.
 
 ---
 
@@ -394,41 +394,7 @@ OBBBA added a separate election for sales of qualified farmland to a qualified f
 
 ## Reviewing Asset Disposition Schedules
 
-The blueprint asks you to review a client's schedule of asset dispositions and the source data behind it, and to resolve discrepancies flagged by automated diagnostic checks. The goal is to confirm both the **amount** and the **character** of every gain and loss.
-
-| Review Item | What to Check |
-|---|---|
-| **Cost and date placed in service** | Purchase invoices, closing statements, and the fixed asset ledger |
-| **Accumulated depreciation** | Agrees with the tax depreciation schedule, including bonus depreciation and §179 expensing |
-| **Sale price and date** | Sales agreements, closing statements, and Forms 1099-S, 1099-B, and 1099-DA |
-| **Selling expenses** | Commissions, legal fees, and transfer costs reduce the amount realized |
-| **Holding period** | More than one year for §1231 and long-term treatment |
-| **Asset classification** | §1245, §1250, capital asset, or ordinary asset |
-| **Recapture** | Computed from the depreciation records, and recognized in the year of sale even for installment sales |
-| **Prior §1231 losses** | Five-year lookback history |
-| **Stock losses and gains** | §1244 requirements for ordinary loss treatment; §1202 holding period and acquisition date for exclusions |
-
-### Common Discrepancies
-
-| Discrepancy | Resolution |
-|---|---|
-| Depreciation on the disposition schedule does not match the tax depreciation schedule | Reconcile, then recompute adjusted basis and gain |
-| Equipment classified as §1250 property | Reclassify as §1245 and recapture all depreciation, not just excess |
-| Gain treated entirely as §1231 gain | Apply recapture first |
-| Short-term business property treated as §1231 property | If held one year or less, the gain or loss is ordinary |
-| Installment sale defers the recapture | Recognize all recapture in the year of sale |
-| Lookback rule not applied | Review the prior 5 years and recharacterize as needed |
-| §1244 loss claimed on shares bought from another shareholder | Disallow ordinary treatment; the loss is capital |
-| Form 1099-DA shows proceeds but no basis | The asset is noncovered; the taxpayer must supply basis from their own records for that wallet or account |
-| A Form 1099-S, 1099-B, or 1099-DA has no matching line on the schedule | Find the disposition and report it; a sale reported on a Form 1099 belongs on the return even when its gain is excluded or deferred |
-| No depreciation was claimed on a business asset that was sold | Basis is still reduced by the depreciation allowable; recompute the gain and the recapture, and consider an accounting method change to claim the missed deductions |
-| Gain on property sold to the seller's more-than-50%-owned entity, which will depreciate it, reported as §1231 gain | Reclassify the entire gain as ordinary income under §1239 |
-
-:::tip[Exam Tip]
-
-In a review scenario, ask four questions of every line: Is the amount right? Is the character right? Was recapture applied before §1231 netting? Was the lookback rule considered? Those four checks catch most planted errors.
-
-:::
+The blueprint also asks you to review a client's schedule of asset dispositions and the source data behind it, to confirm the amount and character of every gain and loss and to resolve the discrepancies tax software flags. The review applies this chapter's rules in order: find every disposition, confirm the amount realized and the tax basis, then apply the related party rules, recapture, §1231 netting, and the lookback. [Review Exercise: Asset Disposition Schedules](./reviewing-asset-disposition-schedules.md) shows how to work the review, maps each kind of disposition to Form 4797 and Schedule D, and works two full exercises with planted errors.
 
 ---
 

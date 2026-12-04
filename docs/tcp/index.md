@@ -92,6 +92,7 @@ Area IV covers what happens when property leaves the taxpayer's hands.
 
 - **[Nontaxable Disposition of Assets](/tcp/property-transactions/nontaxable-disposition-of-assets)**: like-kind exchanges, involuntary conversions, and opportunity zone deferral.
 - **[Gains and Losses on Asset Disposition](/tcp/property-transactions/gains-and-losses-on-asset-disposition)**: Section 1231 netting, Section 1245 and 1250 recapture, unrecaptured Section 1250 gain, Section 1244 and 1202 stock, and installment sales.
+- **[Review Exercise: Asset Disposition Schedules](/tcp/property-transactions/reviewing-asset-disposition-schedules)**: reviewing a client's schedule of dispositions for completeness, amount, and character, with a map of where each disposition goes on Form 4797 and Schedule D, and two exercises (an individual and a C corporation) with planted errors and software messages.
 - **[Related Party Transactions](/tcp/property-transactions/related-party-transactions)**: who is related, constructive ownership, disallowed losses, and imputed interest.
 
 These topics also appear in REG, but TCP tests them in longer, multistep scenarios.

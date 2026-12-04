@@ -466,6 +466,7 @@ const sidebars: SidebarsConfig = {
       items: [
         "tcp/property-transactions/nontaxable-disposition-of-assets",
         "tcp/property-transactions/gains-and-losses-on-asset-disposition",
+        "tcp/property-transactions/reviewing-asset-disposition-schedules",
         "tcp/property-transactions/related-party-transactions",
       ],
     },
