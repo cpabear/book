@@ -161,6 +161,29 @@
     visibility 120ms ease;
 }
 
+/* A line that names several accounts lists each with its type, names in a
+   quieter gray */
+.accountTypeList {
+  display: grid;
+  grid-template-columns: auto auto;
+  column-gap: 0.9em;
+  row-gap: 0.1em;
+  padding: 0.3em 0.6em;
+}
+
+.accountTypeName {
+  color: color-mix(in srgb, var(--ifm-font-color-base) 62%, transparent);
+}
+
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 .account:focus-visible .accountType,
 .account[data-open] .accountType {
   opacity: 1;

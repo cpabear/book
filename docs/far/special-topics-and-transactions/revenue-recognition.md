@@ -163,7 +163,7 @@ Dr. Contract asset[a]         800,000
 
 ```journal
 Dr. Construction expense[x]   600,000
-    Cr. Cash (or Materials, Payables)[a/l]  600,000
+    Cr. Cash (or Materials, Payables)[Cash=a, Materials=a, Payables=l]  600,000
 ```
 
 Year 1 gross profit is \$200,000 (\$800,000 - \$600,000).

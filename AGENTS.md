@@ -189,7 +189,7 @@ The code in brackets after an account name gives the account's type. Readers see
 | `add` | Addition | Contributions and investment income of a fiduciary fund |
 | `ded` | Deduction | Benefit payments and refunds of a fiduciary fund |
 
-When one line covers accounts of more than one type, join the codes with a slash: `Cr. Cash (or Materials, Payables)[a/l] 600,000` shows "Asset or liability". Use this only when the entry itself mixes them; if the amounts are known, write separate lines.
+When one line names more than one account, give each named account its own code, separated by commas: `Cr. Cash (or Materials, Payables)[Cash=a, Materials=a, Payables=l] 600,000`. The label then lists every account with its type, one per row, so the reader can see which account is which. Each name must appear in the line's account name, or the build fails. Use this only when the entry itself names several accounts; if the amounts are known, write separate lines.
 
 **Policy: tag every line.** The code is optional in the syntax: a line without one still renders, with no label. In this book, though, every line of every journal entry must have a code, including journals in `src/pages`. When you add or edit a journal entry, tag each line, and check the existing tags on the lines you touch.
 
@@ -199,7 +199,7 @@ When one line covers accounts of more than one type, join the codes with a slash
 - **Unknown codes fail the build,** so a typo cannot reach the page. A missing code does not. This command lists any line without one and should print nothing:
 
   ```bash
-  grep -rnE '^\s*(Dr|Cr)\. ' docs | grep -vE '\[[a-z]+(/[a-z]+)*\]\s+[$0-9.,]+\s*$'
+  grep -rnE '^\s*(Dr|Cr)\. ' docs | grep -vE '\[[^][]+\]\s+[$0-9.,]+\s*$'
   ```
 
 The codes and labels live in `ACCOUNT_TYPES` in `src/components/JournalEntry/index.tsx`. Keep that table and this one in sync.

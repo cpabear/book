@@ -137,7 +137,7 @@ Cr. Construction Revenue[r] 900,000
 ```journal
 Year 1
 Dr. Construction Costs[x] 720,000
-Cr. Cash, Materials, and Payables[a/l] 720,000
+Cr. Cash, Materials, and Payables[Cash=a, Materials=a, Payables=l] 720,000
 ```
 
 If revised estimates show that a construction-type or production-type contract will lose money overall, the **entire expected loss** is recognized immediately (ASC 605-35), not spread over the remaining work.

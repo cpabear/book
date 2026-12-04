@@ -211,7 +211,7 @@ On March 1, Bear Co. declares a \$2.00 per share cash dividend on 50,000 shares 
 
 ```journal
 Mar 1
-Dr. Retained Earnings (or Dividends Declared)[e/ce]  100,000
+Dr. Retained Earnings (or Dividends Declared)[Retained Earnings=e, Dividends Declared=ce]  100,000
     Cr. Dividends Payable[l]                       100,000
 ```
 

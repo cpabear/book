@@ -41,36 +41,63 @@ type AccountTypeCode = keyof typeof ACCOUNT_TYPES;
 const isAccountTypeCode = (code: string): code is AccountTypeCode =>
   Object.prototype.hasOwnProperty.call(ACCOUNT_TYPES, code);
 
+// The type of the line's account, or of one named account on a line that
+// names several, such as "Cash (or Materials, Payables)"
+interface AccountType {
+  account?: string;
+  label: string;
+}
+
 // One line item in the journal
 interface Entry {
   account: string;
   amount: number;
   isDebitRow: boolean;
   isCreditRow: boolean;
-  // For example "Asset", or "Asset or liability" for `[a/l]`
-  accountType?: string;
+  accountTypes?: AccountType[];
 }
 
 interface JournalEntryProps {
   code: string;
 }
 
-// Turns the codes in `[a]` or `[a/l]` into a label. An unknown code stops
-// the build, so a typo cannot reach the page.
-const accountTypeLabel = (codes: string, line: string): string =>
-  codes
-    .split("/")
-    .map((code, index) => {
-      if (!isAccountTypeCode(code)) {
-        throw new Error(
-          `Unknown account type code "${code}" in journal line "${line}". ` +
-            `Known codes: ${Object.keys(ACCOUNT_TYPES).join(", ")}.`
-        );
-      }
-      const label: string = ACCOUNT_TYPES[code];
-      return index === 0 ? label : label[0].toLowerCase() + label.slice(1);
-    })
-    .join(" or ");
+const typeLabel = (code: string, line: string): string => {
+  if (!isAccountTypeCode(code)) {
+    throw new Error(
+      `Unknown account type code "${code}" in journal line "${line}". ` +
+        `Known codes: ${Object.keys(ACCOUNT_TYPES).join(", ")}.`
+    );
+  }
+  return ACCOUNT_TYPES[code];
+};
+
+// `[a]` gives the line's account one type. A line that names more than one
+// account gives each its own type, `[Cash=a, Materials=a, Payables=l]`, and
+// each name must appear in the line's account name. A mistake in either
+// form stops the build, so it cannot reach the page.
+const parseAccountTypes = (
+  spec: string,
+  account: string,
+  line: string
+): AccountType[] => {
+  if (!spec.includes("=")) return [{ label: typeLabel(spec.trim(), line) }];
+
+  return spec.split(",").map((part) => {
+    const [name, code, ...rest] = part.split("=").map((s) => s.trim());
+    if (!name || !code || rest.length > 0) {
+      throw new Error(
+        `Malformed account type "${part.trim()}" in journal line "${line}". ` +
+          `Write [Account=code, Account=code].`
+      );
+    }
+    if (!account.toLowerCase().includes(name.toLowerCase())) {
+      throw new Error(
+        `"${name}" is not part of the account name in journal line "${line}".`
+      );
+    }
+    return { account: name, label: typeLabel(code, line) };
+  });
+};
 
 const parseJournalEntry = (
   code: string
@@ -109,18 +136,18 @@ const parseJournalEntry = (
 
     const amount = parseFloat(amountMatch[1].replace(/[$,]/g, ""));
 
-    // The rest is the account name, with an optional type code in brackets
+    // The rest is the account name, with optional account types in brackets
     let account = content.substring(0, amountMatch.index).trim();
-    let accountType: string | undefined;
+    let accountTypes: AccountType[] | undefined;
 
-    const typeMatch = account.match(/^(.*?)\[([a-z]+(?:\/[a-z]+)*)\]$/);
+    const typeMatch = account.match(/^(.*?)\[([^[\]]+)\]$/);
     if (typeMatch) {
       account = typeMatch[1].trim();
-      accountType = accountTypeLabel(typeMatch[2], trimmedLine);
+      accountTypes = parseAccountTypes(typeMatch[2], account, trimmedLine);
     }
 
     if (account && !isNaN(amount)) {
-      entries.push({ account, amount, isDebitRow, isCreditRow, accountType });
+      entries.push({ account, amount, isDebitRow, isCreditRow, accountTypes });
     }
   }
 
@@ -240,7 +267,7 @@ export default function JournalEntry({
           return (
             <React.Fragment key={index}>
               <div className={accountCellClasses} style={{ gridRow: rowIndex }}>
-                {entry.accountType ? (
+                {entry.accountTypes ? (
                   <span
                     className={styles.account}
                     tabIndex={0}
@@ -266,10 +293,31 @@ export default function JournalEntry({
                     <span
                       id={typeId}
                       role="tooltip"
-                      className={styles.accountType}
+                      className={clsx(
+                        styles.accountType,
+                        entry.accountTypes.length > 1 && styles.accountTypeList
+                      )}
                       data-pagefind-ignore
                     >
-                      {entry.accountType}
+                      {entry.accountTypes.map(({ account, label }) =>
+                        account ? (
+                          // One row per named account. The hidden
+                          // punctuation keeps screen readers from running
+                          // the rows together.
+                          <React.Fragment key={account}>
+                            <span className={styles.accountTypeName}>
+                              {account}
+                              <span className={styles.visuallyHidden}>: </span>
+                            </span>
+                            <span>
+                              {label}
+                              <span className={styles.visuallyHidden}>. </span>
+                            </span>
+                          </React.Fragment>
+                        ) : (
+                          label
+                        )
+                      )}
                     </span>
                   </span>
                 ) : (
