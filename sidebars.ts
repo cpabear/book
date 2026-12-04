@@ -296,6 +296,7 @@ const sidebars: SidebarsConfig = {
         "bar/business-analysis-prospective/capital-structure",
         "bar/business-analysis-prospective/investment-alternatives",
         "bar/business-analysis-prospective/risk-management",
+        "bar/business-analysis-prospective/working-capital-management",
         "bar/business-analysis-prospective/economic-and-market-influences",
       ],
     },

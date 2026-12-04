@@ -54,7 +54,8 @@ This is the largest area and the one that makes BAR different from FAR. Instead 
 - **Budgeting, forecasting, and projection**: preparing data for analysis, building budgets on supportable assumptions, forecasting techniques, and planning tools such as sensitivity, what-if, and breakeven analysis.
 - **Capital structure**: cost of capital, leverage, liquidity, loan covenants, and financing strategies. You might need to show how a new loan would affect **Polar Inc.**'s covenants.
 - **Investment decision models**: present value and NPV, IRR, payback, economic value added, and how changes in assumptions (for example, in the Black-Scholes model) change a valuation. These tools tell you whether **Kodiak Partners** should accept a proposed investment.
-- **Risk management**: the COSO Enterprise Risk Management framework, including its application to ESG risks, strategies for mitigating financial risks, working capital management, and SWOT analysis.
+- **Risk management**: the COSO Enterprise Risk Management framework, including its application to ESG risks, strategies for mitigating financial risks, and SWOT analysis.
+- **Working capital management**: conservative, matching, and aggressive strategies, the cash conversion cycle, managing cash, receivables, inventory, and payables, and comparing short-term financing sources by effective annual rate.
 - **Economic and market influences**: supply, demand, and elasticity; inflation; opportunity cost; and how market conditions shape strategy and acquisition decisions.
 
 ### Area II: Technical Accounting and Reporting (35-45%)
