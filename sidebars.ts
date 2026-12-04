@@ -315,6 +315,7 @@ const sidebars: SidebarsConfig = {
       items: [
         "bar/technical-accounting-combinations-and-reporting/business-combinations",
         "bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements",
+        "bar/technical-accounting-combinations-and-reporting/foreign-currency-translation",
         "bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting",
         "bar/technical-accounting-combinations-and-reporting/leases",
         "bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics",

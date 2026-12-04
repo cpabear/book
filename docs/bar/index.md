@@ -67,7 +67,8 @@ Some of these topics also appear in FAR, such as revenue recognition and leases,
 - **Stock compensation**: grant date, vesting conditions, valuation inputs and models, and journal entries for equity-classified and liability-classified awards.
 - **Research and development costs**: identifying R&D and calculating the amount expensed.
 - **Business combinations**: the acquisition method, goodwill or a bargain purchase gain, noncontrolling interests, contingent consideration, and measurement period adjustments.
-- **Consolidated financial statements**: variable interest entities, noncontrolling interests, functional currency, and foreign currency translation adjustments.
+- **Consolidated financial statements**: variable interest entities, noncontrolling interests, and changes in the parent's ownership interest.
+- **Foreign currency translation and remeasurement**: functional currency indicators, translating and remeasuring a foreign subsidiary's statements, and presenting translation adjustments in the consolidated statement of comprehensive income.
 - **Derivatives and hedge accounting**: identifying derivatives, hedge accounting criteria, presentation of gains and losses, and journal entries for interest rate swaps in fair value and cash flow hedges.
 - **Leases**: lessor classification and accounting, seller-lessee accounting for sale and leaseback transactions, and interpreting lease agreements to check a lessee's accounting.
 - **Public company reporting**: Regulation S-X and Regulation S-K, XBRL, and segment reporting under ASC 280.

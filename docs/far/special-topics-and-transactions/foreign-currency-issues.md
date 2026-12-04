@@ -126,4 +126,4 @@ Foreign currency **transaction** gains and losses are reported in **net income**
 | Its local (foreign) currency | **Translation** (current rate method) | Other comprehensive income, as the cumulative translation adjustment (CTA) |
 | The U.S. dollar | **Remeasurement** (temporal method) | Net income |
 
-A subsidiary in a highly inflationary economy (cumulative inflation of about 100% or more over three years) is remeasured as if its functional currency were the dollar. Both methods are worked through in the BAR [Consolidated Financial Statements](../../bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements.md) chapter.
+A subsidiary in a highly inflationary economy (cumulative inflation of about 100% or more over three years) is remeasured as if its functional currency were the dollar. Both methods are worked through in the BAR [Foreign Currency Translation and Remeasurement](../../bar/technical-accounting-combinations-and-reporting/foreign-currency-translation.md) chapter.
