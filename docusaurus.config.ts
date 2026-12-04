@@ -48,7 +48,7 @@ const config: Config = {
           sidebarPath: "./sidebars.ts",
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
-          // editUrl: "https://github.com/subwaymatch/cpabear-book/",
+          // editUrl: "https://github.com/cpabear/book/",
           remarkPlugins: [remarkMath],
           rehypePlugins: [rehypeKatex],
         },
@@ -167,7 +167,7 @@ const config: Config = {
           label: "TCP",
         },
         {
-          href: "https://github.com/subwaymatch/cpabear-book",
+          href: "https://github.com/cpabear/book",
           label: "GitHub",
           position: "right",
         },
@@ -217,7 +217,7 @@ const config: Config = {
             },
             {
               label: "GitHub Repository",
-              href: "https://github.com/subwaymatch/cpabear-book",
+              href: "https://github.com/cpabear/book",
             },
           ],
         },

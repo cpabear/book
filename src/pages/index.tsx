@@ -327,7 +327,7 @@ export default function Home(): React.JSX.Element {
               </p>
               <div className={styles.openActions}>
                 <a
-                  href="https://github.com/subwaymatch/cpabear-book"
+                  href="https://github.com/cpabear/book"
                   className={styles.btnInk}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -335,7 +335,7 @@ export default function Home(): React.JSX.Element {
                   <GitPullRequest size={18} aria-hidden="true" /> View on GitHub
                 </a>
                 <a
-                  href="https://github.com/subwaymatch/cpabear-book/issues"
+                  href="https://github.com/cpabear/book/issues"
                   className={styles.textLink}
                   target="_blank"
                   rel="noopener noreferrer"
