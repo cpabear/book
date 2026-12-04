@@ -180,6 +180,7 @@ const sidebars: SidebarsConfig = {
         "aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting",
         "aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions",
         "aud/completing-the-audit-and-reporting/sample-audit-reports",
+        "aud/completing-the-audit-and-reporting/sample-audit-letters",
         "aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs",
         "aud/completing-the-audit-and-reporting/supplementary-information",
         "aud/completing-the-audit-and-reporting/reporting-on-internal-control",
@@ -197,6 +198,7 @@ const sidebars: SidebarsConfig = {
       items: [
         "aud/attestation-and-review-engagements/attestation-engagements",
         "aud/attestation-and-review-engagements/accounting-and-review-services",
+        "aud/attestation-and-review-engagements/sample-accountant-reports",
         "aud/attestation-and-review-engagements/governmental-auditing",
         "aud/attestation-and-review-engagements/uniform-guidance-for-single-audits",
         "aud/attestation-and-review-engagements/reporting-on-compliance",
