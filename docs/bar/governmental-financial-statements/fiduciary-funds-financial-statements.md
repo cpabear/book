@@ -157,7 +157,7 @@ Benefits, refunds, and administrative expenses were paid in cash except for the 
 ```journal
 Dr. Benefit Payments[ded] 2,900,000
 Dr. Refunds to Terminated Employees[ded] 200,000
-Dr. Administrative Expenses[x] 300,000
+Dr. Administrative Expenses[ded] 300,000
     Cr. Cash[a] 2,850,000
     Cr. Benefits Payable[l] 430,000
     Cr. Accounts Payable[l] 120,000

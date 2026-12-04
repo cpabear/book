@@ -193,7 +193,7 @@ When one line covers accounts of more than one type, join the codes with a slash
 
 **Policy: tag every line.** The code is optional in the syntax: a line without one still renders, with no label. In this book, though, every line of every journal entry must have a code, including journals in `src/pages`. When you add or edit a journal entry, tag each line, and check the existing tags on the lines you touch.
 
-- **Classify the account as this entry uses it,** not by its name alone. An interest rate swap is an asset when its fair value is positive and a liability when it is negative. A transfer in is an other financing source in a governmental fund but a transfer in an enterprise fund.
+- **Classify the account as this entry uses it,** not by its name alone. An interest rate swap is an asset when its fair value is positive and a liability when it is negative. A transfer in is an other financing source in a governmental fund but a transfer in an enterprise fund. In a pension trust fund, Administrative Expenses is a deduction (`ded`), not an expense, because fiduciary funds report additions and deductions.
 - **Use the most specific type.** Revenues, expenses, gains, and losses close to equity, but tag them `r`, `x`, `g`, and `lo`, not `e`. Tag OCI items `oci` and the accumulated balance (AOCI) `e`.
 - **Follow the chapter.** When the text states a classification, the code matches it. For example, the stockholders' equity chapter reports stock subscriptions receivable as contra-equity, so it is `ce`.
 - **Unknown codes fail the build,** so a typo cannot reach the page. A missing code does not. This command lists any line without one and should print nothing:

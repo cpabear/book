@@ -82,7 +82,7 @@ NFPs report investments in debt securities, and in equity securities with readil
 
 ```journal
 Dr. Investments[a] 60,000
-    Cr. Investment return[r] 60,000
+    Cr. Investment return[g] 60,000
 ```
 
 ### 3. Contributed Land

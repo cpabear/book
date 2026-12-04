@@ -83,7 +83,7 @@ With no unguaranteed residual, revenue is \$86,590, cost of goods sold is \$72,0
 Jan 1
 Dr. Net Investment in Lease[a] 86,590
 Cr. Machinery Inventory[a] 72,000
-Cr. Selling Profit on Lease[g] 14,590
+Cr. Selling Profit on Lease[r] 14,590
 ```
 
 Afterward, the lessor earns **interest income** on the net investment using the effective interest method. Each payment covers the interest and reduces the net investment by the rest:
