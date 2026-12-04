@@ -81,7 +81,7 @@ The revenue belongs to 20X4 because the sales happened in December. Because the 
 ```journal
 Dec 31, 20X4
 Dr. Sales Tax Receivable[a] 300,000
-Cr. Sales Tax Revenue 300,000
+Cr. Sales Tax Revenue[r] 300,000
 ```
 
 If the tax would not be collected within 60 days, the government-wide entry would be unchanged, but the General Fund would record:
@@ -89,7 +89,7 @@ If the tax would not be collected within 60 days, the government-wide entry woul
 ```journal
 Dec 31, 20X4
 Dr. Sales Tax Receivable[a] 300,000
-Cr. Deferred Inflows of Resources (Unavailable Revenue) 300,000
+Cr. Deferred Inflows of Resources (Unavailable Revenue)[di] 300,000
 ```
 
 ---
@@ -119,7 +119,7 @@ Bear City levies \$10,000,000 of property taxes for fiscal year 20X5 (July 1, 20
 Levy date
 Dr. Property Taxes Receivable[a] 10,000,000
 Cr. Allowance for Uncollectible Taxes[ca] 200,000
-Cr. Property Tax Revenue 9,800,000
+Cr. Property Tax Revenue[r] 9,800,000
 ```
 
 ```journal
@@ -134,8 +134,8 @@ The \$600,000 collected after year-end simply reduces the receivable; no further
 
 ```journal
 Jun 30, 20X5
-Dr. Property Tax Revenue 100,000
-Cr. Deferred Inflows of Resources (Unavailable Revenue) 100,000
+Dr. Property Tax Revenue[r] 100,000
+Cr. Deferred Inflows of Resources (Unavailable Revenue)[di] 100,000
 ```
 
 | Component | Amount | Modified accrual treatment |
@@ -156,8 +156,8 @@ Cr. Property Taxes Receivable[a] 100,000
 
 ```journal
 FY 20X6
-Dr. Deferred Inflows of Resources (Unavailable Revenue) 100,000
-Cr. Property Tax Revenue 100,000
+Dr. Deferred Inflows of Resources (Unavailable Revenue)[di] 100,000
+Cr. Property Tax Revenue[r] 100,000
 ```
 
 A shortcut for the modified accrual amount: levy, less estimated uncollectible, less the amount collected after the availability period. Here, \$10,000,000 - \$200,000 - \$100,000 = \$9,700,000.
@@ -188,7 +188,7 @@ Cr. Unearned Revenue (Grant Advance)[l] 500,000
 FY 20X6
 Dr. Unearned Revenue (Grant Advance)[l] 500,000
 Dr. Intergovernmental Receivable[a] 700,000
-Cr. Grant Revenue 1,200,000
+Cr. Grant Revenue[r] 1,200,000
 ```
 
 The governmental fund records the same entry if the \$700,000 will be received within the county's availability period for grants. If it would not be, the fund credits \$700,000 to deferred inflows (unavailable revenue) instead of revenue until it becomes available.
@@ -208,7 +208,7 @@ In June 20X5, Bear City receives \$300,000 from the state that may be spent only
 ```journal
 Jun 20X5
 Dr. Cash[a] 300,000
-Cr. Deferred Inflows of Resources 300,000
+Cr. Deferred Inflows of Resources[di] 300,000
 ```
 
 ---

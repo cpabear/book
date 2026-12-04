@@ -48,9 +48,9 @@ A positive result is a planned surplus and is credited. A negative result is a p
 Bear City adopts a General Fund budget with estimated revenues of \$5,000,000 and appropriations of \$4,800,000. The planned surplus of \$200,000 is credited to Budgetary Fund Balance.
 
 ```journal
-Dr. Estimated Revenues 5,000,000
-Cr. Appropriations 4,800,000
-Cr. Budgetary Fund Balance 200,000
+Dr. Estimated Revenues[bud] 5,000,000
+Cr. Appropriations[bud] 4,800,000
+Cr. Budgetary Fund Balance[bud] 200,000
 ```
 
 None of these accounts records a real transaction. Estimated Revenues is a plan, not cash collected, and Appropriations is authority to spend, not spending. Actual revenues and expenditures are recorded separately as they occur.
@@ -60,11 +60,11 @@ None of these accounts records a real transaction. Estimated Revenues is a plan,
 Polar Township adopts a budget with estimated revenues of \$3,200,000, an expected transfer in from another fund of \$150,000, appropriations of \$3,500,000, and an authorized transfer out of \$100,000. Inflows of \$3,350,000 fall short of outflows of \$3,600,000 by \$250,000, so Budgetary Fund Balance is debited.
 
 ```journal
-Dr. Estimated Revenues 3,200,000
-Dr. Estimated Other Financing Sources 150,000
-Dr. Budgetary Fund Balance 250,000
-Cr. Appropriations 3,500,000
-Cr. Estimated Other Financing Uses 100,000
+Dr. Estimated Revenues[bud] 3,200,000
+Dr. Estimated Other Financing Sources[bud] 150,000
+Dr. Budgetary Fund Balance[bud] 250,000
+Cr. Appropriations[bud] 3,500,000
+Cr. Estimated Other Financing Uses[bud] 100,000
 ```
 
 ---
@@ -76,9 +76,9 @@ During the year the legislative body may amend the budget. Each amendment is rec
 Midway through the year, Bear City's council raises estimated revenues by \$150,000 (to \$5,150,000) and appropriations by \$200,000 (to \$5,000,000). Appropriations grew \$50,000 more than revenues, so the planned surplus shrinks from \$200,000 to \$150,000 and Budgetary Fund Balance is debited \$50,000.
 
 ```journal
-Dr. Estimated Revenues 150,000
-Dr. Budgetary Fund Balance 50,000
-Cr. Appropriations 200,000
+Dr. Estimated Revenues[bud] 150,000
+Dr. Budgetary Fund Balance[bud] 50,000
+Cr. Appropriations[bud] 200,000
 ```
 
 The **final budget** is the original budget plus all amendments: here, estimated revenues of \$5,150,000, appropriations of \$5,000,000, and a planned surplus of \$150,000. Both the original and final amounts appear in the budgetary comparison schedule, along with the variance between them (see [Required Supplementary Information](../governmental-financial-statements/required-supplementary-information.md)).
@@ -116,19 +116,19 @@ Textbooks name the credit account differently: Budgetary Fund Balance Reserved f
 Bear City issues a purchase order for \$75,000 of supplies.
 
 ```journal
-Dr. Encumbrances 75,000
-Cr. Budgetary Fund Balance (Reserve for Encumbrances) 75,000
+Dr. Encumbrances[bud] 75,000
+Cr. Budgetary Fund Balance (Reserve for Encumbrances)[bud] 75,000
 ```
 
 The supplies arrive with an invoice for exactly \$75,000. First reverse the encumbrance, then record the expenditure.
 
 ```journal
-Dr. Budgetary Fund Balance (Reserve for Encumbrances) 75,000
-Cr. Encumbrances 75,000
+Dr. Budgetary Fund Balance (Reserve for Encumbrances)[bud] 75,000
+Cr. Encumbrances[bud] 75,000
 ```
 
 ```journal
-Dr. Expenditures 75,000
+Dr. Expenditures[xp] 75,000
 Cr. Vouchers Payable[l] 75,000
 ```
 
@@ -137,12 +137,12 @@ Cr. Vouchers Payable[l] 75,000
 Bear City ordered office furniture estimated at \$40,000. The invoice is \$42,500. The encumbrance is reversed at the **estimated** amount, because that is the amount it was recorded at. The expenditure is recorded at the **actual** amount.
 
 ```journal
-Dr. Budgetary Fund Balance (Reserve for Encumbrances) 40,000
-Cr. Encumbrances 40,000
+Dr. Budgetary Fund Balance (Reserve for Encumbrances)[bud] 40,000
+Cr. Encumbrances[bud] 40,000
 ```
 
 ```journal
-Dr. Expenditures 42,500
+Dr. Expenditures[xp] 42,500
 Cr. Vouchers Payable[l] 42,500
 ```
 
@@ -157,9 +157,9 @@ No other entry is needed for the \$2,500 difference. It simply uses \$2,500 more
 At year-end the budgetary accounts are closed by reversing the original budget and all amendments. For Bear City after its amendment:
 
 ```journal
-Dr. Appropriations 5,000,000
-Dr. Budgetary Fund Balance 150,000
-Cr. Estimated Revenues 5,150,000
+Dr. Appropriations[bud] 5,000,000
+Dr. Budgetary Fund Balance[bud] 150,000
+Cr. Estimated Revenues[bud] 5,150,000
 ```
 
 Actual revenues and expenditures are closed separately to fund balance, as in any fund.
@@ -189,42 +189,42 @@ Outstanding encumbrances do not appear as expenditures in the GAAP-basis stateme
 **Step 1: Record the original budget.** Estimated revenues are \$10,000,000 and appropriations are \$9,600,000.
 
 ```journal
-Dr. Estimated Revenues 10,000,000
-Cr. Appropriations 9,600,000
-Cr. Budgetary Fund Balance 400,000
+Dr. Estimated Revenues[bud] 10,000,000
+Cr. Appropriations[bud] 9,600,000
+Cr. Budgetary Fund Balance[bud] 400,000
 ```
 
 **Step 2: Record an amendment.** Midyear, the county increases appropriations by \$250,000 with no change in estimated revenues. The final budget is estimated revenues of \$10,000,000, appropriations of \$9,850,000, and a planned surplus of \$150,000.
 
 ```journal
-Dr. Budgetary Fund Balance 250,000
-Cr. Appropriations 250,000
+Dr. Budgetary Fund Balance[bud] 250,000
+Cr. Appropriations[bud] 250,000
 ```
 
 **Step 3: Issue a purchase order.** The county orders a vehicle fleet estimated at \$320,000.
 
 ```journal
-Dr. Encumbrances 320,000
-Cr. Budgetary Fund Balance (Reserve for Encumbrances) 320,000
+Dr. Encumbrances[bud] 320,000
+Cr. Budgetary Fund Balance (Reserve for Encumbrances)[bud] 320,000
 ```
 
 **Step 4: Receive the vehicles.** The invoice is \$318,500. Reverse the encumbrance at \$320,000 and record the expenditure at \$318,500.
 
 ```journal
-Dr. Budgetary Fund Balance (Reserve for Encumbrances) 320,000
-Cr. Encumbrances 320,000
+Dr. Budgetary Fund Balance (Reserve for Encumbrances)[bud] 320,000
+Cr. Encumbrances[bud] 320,000
 ```
 
 ```journal
-Dr. Expenditures 318,500
+Dr. Expenditures[xp] 318,500
 Cr. Vouchers Payable[l] 318,500
 ```
 
 **Step 5: Deal with the open order at year-end.** A \$45,000 order for computer equipment has not been filled. Close the encumbrance, then show the amount as assigned fund balance.
 
 ```journal
-Dr. Budgetary Fund Balance (Reserve for Encumbrances) 45,000
-Cr. Encumbrances 45,000
+Dr. Budgetary Fund Balance (Reserve for Encumbrances)[bud] 45,000
+Cr. Encumbrances[bud] 45,000
 ```
 
 ```journal
@@ -235,16 +235,16 @@ Cr. Fund Balance (Assigned)[e] 45,000
 **Step 6: Close the budgetary accounts.**
 
 ```journal
-Dr. Appropriations 9,850,000
-Dr. Budgetary Fund Balance 150,000
-Cr. Estimated Revenues 10,000,000
+Dr. Appropriations[bud] 9,850,000
+Dr. Budgetary Fund Balance[bud] 150,000
+Cr. Estimated Revenues[bud] 10,000,000
 ```
 
 **Step 7: Next year, re-establish the encumbrance.** When the new budget includes appropriations for the open order, the county records the encumbrance again. The \$45,000 assignment of fund balance is reversed back to unassigned at the same time.
 
 ```journal
-Dr. Encumbrances 45,000
-Cr. Budgetary Fund Balance (Reserve for Encumbrances) 45,000
+Dr. Encumbrances[bud] 45,000
+Cr. Budgetary Fund Balance (Reserve for Encumbrances)[bud] 45,000
 ```
 
 ---

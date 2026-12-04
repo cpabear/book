@@ -1,38 +1,76 @@
-import React from "react";
+import React, { useEffect, useId, useRef, useState } from "react";
 import styles from "./styles.module.css";
 import clsx from "clsx";
 
-// Define the structure for a single line item in the journal
+// Account types, keyed by the code an author appends to an account name in
+// brackets, such as `Cash[a]`. The label appears when a reader hovers over,
+// focuses, or taps the account name. Keep this table in sync with AGENTS.md.
+const ACCOUNT_TYPES = {
+  // Balance sheet
+  a: "Asset",
+  ca: "Contra-asset",
+  l: "Liability",
+  cl: "Contra-liability",
+  e: "Equity",
+  ce: "Contra-equity",
+  // Income statement and comprehensive income
+  r: "Revenue",
+  cr: "Contra-revenue",
+  x: "Expense",
+  cx: "Contra-expense",
+  g: "Gain",
+  lo: "Loss",
+  oci: "Other comprehensive income",
+  // Temporary accounts that collect amounts and are then closed out
+  clr: "Clearing account",
+  // State and local governments (GASB)
+  do: "Deferred outflow of resources",
+  di: "Deferred inflow of resources",
+  xp: "Expenditure",
+  ofs: "Other financing source",
+  ofu: "Other financing use",
+  tr: "Transfer",
+  bud: "Budgetary account",
+  add: "Addition",
+  ded: "Deduction",
+} as const;
+
+type AccountTypeCode = keyof typeof ACCOUNT_TYPES;
+
+const isAccountTypeCode = (code: string): code is AccountTypeCode =>
+  Object.prototype.hasOwnProperty.call(ACCOUNT_TYPES, code);
+
+// One line item in the journal
 interface Entry {
   account: string;
   amount: number;
   isDebitRow: boolean;
   isCreditRow: boolean;
-  accountType?:
-    | "Asset"
-    | "Liability"
-    | "Equity"
-    | "Contra-asset"
-    | "Contra-liability"
-    | "Contra-equity";
+  // For example "Asset", or "Asset or liability" for `[a/l]`
+  accountType?: string;
 }
 
-// Define the props for our component
 interface JournalEntryProps {
   code: string;
 }
 
-// Mapping for account type codes
-const accountTypeMap = {
-  a: "Asset",
-  l: "Liability",
-  e: "Equity",
-  ca: "Contra-asset",
-  cl: "Contra-liability",
-  ce: "Contra-equity",
-};
+// Turns the codes in `[a]` or `[a/l]` into a label. An unknown code stops
+// the build, so a typo cannot reach the page.
+const accountTypeLabel = (codes: string, line: string): string =>
+  codes
+    .split("/")
+    .map((code, index) => {
+      if (!isAccountTypeCode(code)) {
+        throw new Error(
+          `Unknown account type code "${code}" in journal line "${line}". ` +
+            `Known codes: ${Object.keys(ACCOUNT_TYPES).join(", ")}.`
+        );
+      }
+      const label: string = ACCOUNT_TYPES[code];
+      return index === 0 ? label : label[0].toLowerCase() + label.slice(1);
+    })
+    .join(" or ");
 
-// A more robust parser for the journal entry format
 const parseJournalEntry = (
   code: string
 ): { date?: string; entries: Entry[] } => {
@@ -42,7 +80,7 @@ const parseJournalEntry = (
     .filter((line) => line.trim() !== "");
   let date: string | undefined = undefined;
 
-  // 1. Check for an optional date in the first line
+  // An optional date on the first line
   const firstLineTrimmed = lines[0]?.trim();
   if (
     firstLineTrimmed &&
@@ -55,7 +93,6 @@ const parseJournalEntry = (
   const entries: Entry[] = [];
 
   for (const line of lines) {
-    // 2. Trim leading whitespaces for each entry
     const trimmedLine = line.trim();
     if (!trimmedLine) continue;
 
@@ -63,36 +100,28 @@ const parseJournalEntry = (
     const isCreditRow = trimmedLine.startsWith("Cr.");
 
     // Remove the 'Dr.' or 'Cr.' prefix
-    let content = trimmedLine.replace(/^(Dr\.|Cr\.)\s*/, "");
+    const content = trimmedLine.replace(/^(Dr\.|Cr\.)\s*/, "");
 
-    // 3. Extract the amount from the end of the line
+    // The amount is at the end of the line
     const amountMatch = content.match(/\s+([$.,\d]+)$/);
     if (!amountMatch) continue;
 
-    const amountStr = amountMatch[1].replace(/[$,]/g, ""); // Remove '$' and ','
-    const amount = parseFloat(amountStr);
+    const amount = parseFloat(amountMatch[1].replace(/[$,]/g, ""));
 
-    // The rest of the string is the account part
-    let accountPart = content.substring(0, amountMatch.index).trim();
+    // The rest is the account name, with an optional type code in brackets
+    let account = content.substring(0, amountMatch.index).trim();
+    let accountType: string | undefined;
 
-    // 4. Extract the account type, if present
-    let account = accountPart;
-    let accountType: Entry["accountType"];
-
-    const typeMatch = accountPart.match(/^(.*?)\[(a|l|e|ca|cl|ce)\]$/);
+    const typeMatch = account.match(/^(.*?)\[([a-z]+(?:\/[a-z]+)*)\]$/);
     if (typeMatch) {
       account = typeMatch[1].trim();
-      const typeCode = typeMatch[2] as keyof typeof accountTypeMap;
-      accountType = accountTypeMap[typeCode] as Entry["accountType"];
+      accountType = accountTypeLabel(typeMatch[2], trimmedLine);
     }
 
     if (account && !isNaN(amount)) {
       entries.push({ account, amount, isDebitRow, isCreditRow, accountType });
     }
   }
-
-  // You can access the stored account type later, for example:
-  // console.log(entries.map(e => ({ acc: e.account, type: e.accountType })));
 
   return { date, entries };
 };
@@ -101,6 +130,35 @@ export default function JournalEntry({
   code,
 }: JournalEntryProps): React.JSX.Element | null {
   const { date, entries } = parseJournalEntry(code);
+  const baseId = useId();
+
+  // Mouse users see an account's type on hover and keyboard users on focus,
+  // both in CSS. A tap toggles it, since touch screens have no hover, and
+  // Escape hides it until the pointer or focus leaves.
+  const [tappedIndex, setTappedIndex] = useState<number | null>(null);
+  const [dismissedIndex, setDismissedIndex] = useState<number | null>(null);
+  const pointerType = useRef<string>("mouse");
+  const gridRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (tappedIndex === null) return;
+    const close = (event: PointerEvent) => {
+      const target = event.target as Element | null;
+      const tapped = gridRef.current?.querySelector(
+        `[data-index="${tappedIndex}"]`
+      );
+      if (!tapped?.contains(target)) setTappedIndex(null);
+    };
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setTappedIndex(null);
+    };
+    document.addEventListener("pointerdown", close);
+    document.addEventListener("keydown", closeOnEscape);
+    return () => {
+      document.removeEventListener("pointerdown", close);
+      document.removeEventListener("keydown", closeOnEscape);
+    };
+  }, [tappedIndex]);
 
   if (entries.length === 0) {
     return null;
@@ -114,6 +172,7 @@ export default function JournalEntry({
   return (
     <div className={styles.journalContainer}>
       <div
+        ref={gridRef}
         className={clsx(
           styles.journalGrid,
           hasDate ? styles.withDate : styles.withoutDate
@@ -175,10 +234,46 @@ export default function JournalEntry({
             [styles.isDebitRow]: entry.isDebitRow,
           });
 
+          const typeId = `${baseId}-type-${index}`;
+
           return (
             <React.Fragment key={index}>
               <div className={accountCellClasses} style={{ gridRow: rowIndex }}>
-                {entry.account}
+                {entry.accountType ? (
+                  <span
+                    className={styles.account}
+                    tabIndex={0}
+                    aria-describedby={typeId}
+                    data-index={index}
+                    data-open={tappedIndex === index || undefined}
+                    data-dismissed={dismissedIndex === index || undefined}
+                    onPointerDown={(event) => {
+                      pointerType.current = event.pointerType;
+                    }}
+                    onClick={() => {
+                      if (pointerType.current === "mouse") return;
+                      setDismissedIndex(null);
+                      setTappedIndex(tappedIndex === index ? null : index);
+                    }}
+                    onKeyDown={(event) => {
+                      if (event.key === "Escape") setDismissedIndex(index);
+                    }}
+                    onBlur={() => setDismissedIndex(null)}
+                    onPointerLeave={() => setDismissedIndex(null)}
+                  >
+                    {entry.account}
+                    <span
+                      id={typeId}
+                      role="tooltip"
+                      className={styles.accountType}
+                      data-pagefind-ignore
+                    >
+                      {entry.accountType}
+                    </span>
+                  </span>
+                ) : (
+                  entry.account
+                )}
               </div>
               <div
                 className={clsx([amountCellClasses, styles.debit])}

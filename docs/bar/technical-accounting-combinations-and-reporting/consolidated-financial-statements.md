@@ -234,7 +234,7 @@ The year's translation adjustment appears in OCI, and the cumulative amount appe
 If the subsidiary were not wholly owned, the NCI's share of the translation adjustment would be attributed to the NCI. The CTA stays in AOCI until the parent sells the subsidiary or it is completely or substantially liquidated. At that point, the accumulated amount is **reclassified** out of AOCI into net income as part of the gain or loss on the sale. If Bear Co. sold Grizzly with the \$81,000 debit balance in AOCI, it would record:
 
 ```journal
-Dr. Loss on Sale of Subsidiary 81,000
+Dr. Loss on Sale of Subsidiary[lo] 81,000
 Cr. AOCI (Translation Adjustment)[e] 81,000
 ```
 

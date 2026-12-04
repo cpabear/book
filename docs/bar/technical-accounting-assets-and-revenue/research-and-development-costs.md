@@ -101,7 +101,7 @@ Depreciation on the multi-use equipment is \$300,000 / 5 = \$60,000. Total R&D e
 The \$300,000 of multi-use equipment was recorded as equipment when purchased. The R&D entry for the year is:
 
 ```journal
-Dr. Research and Development Expense 975,000
+Dr. Research and Development Expense[x] 975,000
 Cr. Cash[a] 915,000
 Cr. Accumulated Depreciation (Equipment)[ca] 60,000
 ```
@@ -135,13 +135,13 @@ In Year 2, Bear Co. runs two of its own projects and performs one project for a 
 R&D expense includes only Alpha and Beta: \$375,000 + \$250,000 = \$625,000. The \$155,000 for the client is cost of contract services, matched against the \$200,000 of contract revenue.
 
 ```journal
-Dr. Research and Development Expense 625,000
+Dr. Research and Development Expense[x] 625,000
 Cr. Cash[a] 575,000
 Cr. Accumulated Depreciation (Equipment)[ca] 50,000
 ```
 
 ```journal
-Dr. Cost of Contract Services 155,000
+Dr. Cost of Contract Services[x] 155,000
 Cr. Cash[a] 145,000
 Cr. Accumulated Depreciation (Equipment)[ca] 10,000
 ```
@@ -190,14 +190,14 @@ Cr. Cash[a] 8,000,000
 If the drug is later approved and has a 10-year useful life, Polar Inc. begins amortizing \$1,200,000 / 10 = \$120,000 per year:
 
 ```journal
-Dr. Amortization Expense 120,000
+Dr. Amortization Expense[x] 120,000
 Cr. Accumulated Amortization (Patent and Technology)[ca] 120,000
 ```
 
 If instead the project is abandoned, the whole carrying amount is written off:
 
 ```journal
-Dr. Impairment Loss (IPR&D) 1,200,000
+Dr. Impairment Loss (IPR&D)[lo] 1,200,000
 Cr. In-Process R&D[a] 1,200,000
 ```
 

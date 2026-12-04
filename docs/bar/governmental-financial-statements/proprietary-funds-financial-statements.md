@@ -255,14 +255,14 @@ The water utility bills customers \$680,000 for December usage.
 ```journal
 Dec 31
 Dr. Accounts Receivable[a] 680,000
-Cr. Charges for Services 680,000
+Cr. Charges for Services[r] 680,000
 ```
 
 The utility records a year of depreciation on its plant and equipment.
 
 ```journal
 Dec 31
-Dr. Depreciation Expense 1,400,000
+Dr. Depreciation Expense[x] 1,400,000
 Cr. Accumulated Depreciation[ca] 1,400,000
 ```
 
@@ -277,7 +277,7 @@ Bear City's motor pool (an internal service fund) bills the police department, w
 
 ```journal
 Dr. Due from General Fund[a] 45,000
-Cr. Charges for Services 45,000
+Cr. Charges for Services[r] 45,000
 ```
 
 ---

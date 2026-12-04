@@ -41,13 +41,13 @@ Bear Co. holds AFS debt securities with an amortized cost of \$200,000 and a yea
 
 ```journal
 Dr. Fair value adjustment (AFS)[a]           15,000
-    Cr. OCI (unrealized gain on AFS securities)   15,000
+    Cr. OCI (unrealized gain on AFS securities)[oci]   15,000
 ```
 
 OCI items have tax effects, just like items in net income. At a 25% rate, Bear also records deferred tax of \$3,750 (\$15,000 × 25%) against OCI, so the gain adds \$11,250 to equity net of tax:
 
 ```journal
-Dr. OCI (tax effect)               3,750
+Dr. OCI (tax effect)[oci]          3,750
     Cr. Deferred tax liability[l]      3,750
 ```
 
@@ -110,13 +110,13 @@ Kodiak Partners holds AFS debt securities with an amortized cost of \$100,000. I
 ```journal
 Dr. Cash[a]                               110,000
     Cr. AFS debt securities[a]                100,000
-    Cr. Realized gain on sale of securities    10,000
+    Cr. Realized gain on sale of securities[g]    10,000
 ```
 
 The reclassification adjustment removes the gain from OCI and eliminates the fair value adjustment:
 
 ```journal
-Dr. OCI (reclassification adjustment)     10,000
+Dr. OCI (reclassification adjustment)[oci]     10,000
     Cr. Fair value adjustment (AFS)[a]        10,000
 ```
 

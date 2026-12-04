@@ -55,7 +55,7 @@ A business that **receives** a donated asset records it at **fair value** on the
 
 ```journal
 Dr. Building[a]                   500,000
-    Cr. Contribution revenue          500,000
+    Cr. Contribution revenue[r]       500,000
 ```
 
 Not-for-profit entities follow the same principle under Accounting Standards Codification (ASC) Topic 958. Grants from governments to business entities will get their own model under ASU 2025-10 (Topic 832), which is not eligible for testing until January 1, 2029.
@@ -89,7 +89,7 @@ Actual interest incurred is \$105,000 (\$25,000 on the construction loan plus \$
 
 ```journal
 Dr. Building under construction[a] 35,000
-Dr. Interest expense               70,000
+Dr. Interest expense[x]            70,000
     Cr. Interest payable[l]           105,000
 ```
 
@@ -100,7 +100,7 @@ Once an asset is in service, the question for each new cost is whether it merely
 Grizzly Inc. spends \$2,500 on routine servicing of a machine (expensed) and \$15,000 on an overhaul that extends the machine's life by three years (capitalized):
 
 ```journal
-Dr. Repairs and maintenance expense   2,500
+Dr. Repairs and maintenance expense[x]   2,500
     Cr. Cash[a]                           2,500
 ```
 
@@ -210,7 +210,7 @@ In **Step 1**, compare the asset's carrying amount with the sum of its **undisco
 Cub Entertainment owns a theme park ride with a carrying amount of \$800,000. Because attendance has declined, it estimates undiscounted future cash flows of \$600,000 and a fair value of \$500,000. The ride fails the recoverability test (\$600,000 is less than \$800,000), so Cub recognizes a loss of \$300,000 (\$800,000 - \$500,000):
 
 ```journal
-Dr. Impairment loss              300,000
+Dr. Impairment loss[lo]          300,000
     Cr. Accumulated depreciation[ca] 300,000
 ```
 
@@ -241,7 +241,7 @@ Sloth Security commits to selling an office building and meets all six criteria 
 
 ```journal
 Jun 30
-Dr. Loss on write-down of asset held for sale 35,000
+Dr. Loss on write-down of asset held for sale[lo] 35,000
     Cr. Building held for sale[a]                35,000
 ```
 
@@ -257,7 +257,7 @@ Sloth Security sells equipment with a cost of \$50,000 and accumulated depreciat
 Dr. Cash[a]                       20,000
 Dr. Accumulated depreciation[ca]  35,000
     Cr. Equipment[a]                  50,000
-    Cr. Gain on sale of equipment      5,000
+    Cr. Gain on sale of equipment[g]   5,000
 ```
 
 A fully depreciated asset that is scrapped with no proceeds produces no gain or loss; the entry simply removes the cost and the accumulated depreciation.
@@ -268,7 +268,7 @@ An **involuntary conversion**, such as the destruction of an asset by fire, is t
 Dr. Cash (insurance proceeds)[a]   60,000
 Dr. Accumulated depreciation[ca]   35,000
     Cr. Equipment[a]                   50,000
-    Cr. Gain on involuntary conversion  45,000
+    Cr. Gain on involuntary conversion[g]  45,000
 ```
 
 ## Rollforwards and Subledger Reconciliations

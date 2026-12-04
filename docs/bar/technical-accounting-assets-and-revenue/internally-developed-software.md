@@ -70,7 +70,7 @@ Everything else (\$50,000 + \$60,000 + \$30,000 = \$140,000) is expensed.
 
 ```journal
 Dr. Software (Internal Use)[a] 680,000
-Dr. Software Development Expense 140,000
+Dr. Software Development Expense[x] 140,000
 Cr. Cash[a] 820,000
 ```
 
@@ -82,7 +82,7 @@ Bear Co.'s ERP system (\$680,000) is ready for use on January 1, Year 1. Its est
 
 ```journal
 Dec 31, Year 1
-Dr. Amortization Expense 136,000
+Dr. Amortization Expense[x] 136,000
 Cr. Accumulated Amortization (Software)[ca] 136,000
 ```
 
@@ -96,7 +96,7 @@ Internal-use software is a finite-lived asset, so it is tested for impairment un
 Suppose Bear Co. later changes strategy. The ERP system has a carrying amount of \$420,000, expected undiscounted cash flows of \$350,000, and a fair value of \$300,000. Because \$420,000 exceeds \$350,000, the asset fails the recoverability test, and the loss is \$420,000 - \$300,000 = \$120,000.
 
 ```journal
-Dr. Impairment Loss 120,000
+Dr. Impairment Loss[lo] 120,000
 Cr. Accumulated Amortization (Software)[ca] 120,000
 ```
 
@@ -105,7 +105,7 @@ The \$300,000 becomes the new cost basis and is amortized over the remaining use
 If a project is **abandoned** before the software is ready for use, the capitalized costs are written off, because uncompleted software is presumed to have no fair value. Polar Inc., for example, had capitalized \$250,000 on a project it abandons:
 
 ```journal
-Dr. Loss on Abandoned Software 250,000
+Dr. Loss on Abandoned Software[lo] 250,000
 Cr. Software (Internal Use)[a] 250,000
 ```
 
@@ -169,10 +169,10 @@ Bear Co. develops a tax preparation product and incurs these costs:
 The two costs before the working model (\$400,000) are R&D expense. The two costs between the milestones (\$240,000) are capitalized. Duplication and packaging (\$25,000) go to inventory, and customer support (\$50,000) is expensed.
 
 ```journal
-Dr. Research and Development Expense 400,000
+Dr. Research and Development Expense[x] 400,000
 Dr. Capitalized Software Costs[a] 240,000
 Dr. Inventory[a] 25,000
-Dr. Customer Support Expense 50,000
+Dr. Customer Support Expense[x] 50,000
 Cr. Cash[a] 715,000
 ```
 
@@ -204,7 +204,7 @@ In Year 2 the denominator is the \$720,000 of revenue still expected at the star
 
 ```journal
 Dec 31, Year 1
-Dr. Amortization Expense 96,000
+Dr. Amortization Expense[x] 96,000
 Cr. Accumulated Amortization (Software)[ca] 96,000
 ```
 
@@ -215,7 +215,7 @@ At **each balance sheet date**, the company compares the unamortized capitalized
 Polar Inc. has a software product with unamortized capitalized cost of \$180,000. After a competitor releases a better product, Polar Inc. expects \$200,000 of remaining revenue and \$90,000 of remaining costs. NRV is \$200,000 - \$90,000 = \$110,000, so the write-down is \$180,000 - \$110,000 = \$70,000.
 
 ```journal
-Dr. Loss on Software Write-Down 70,000
+Dr. Loss on Software Write-Down[lo] 70,000
 Cr. Capitalized Software Costs[a] 70,000
 ```
 

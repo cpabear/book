@@ -81,7 +81,7 @@ $$
 Because NRV is below cost, Bear writes the inventory down by \$6,500:
 
 ```journal
-Dr. Loss on inventory write-down    6,500
+Dr. Loss on inventory write-down[lo]    6,500
     Cr. Inventory[a]                   6,500
 ```
 
@@ -106,7 +106,7 @@ A company may sign a noncancelable contract to buy inventory at a fixed price in
 Polar Co. commits to buy materials for \$90,000. Before delivery, the market value drops to \$74,000:
 
 ```journal
-Dr. Estimated loss on purchase commitment    16,000
+Dr. Estimated loss on purchase commitment[lo]    16,000
     Cr. Estimated liability on purchase commitment[l]   16,000
 ```
 
@@ -175,7 +175,7 @@ A simulation may give you any three of the amounts and ask for the fourth, or gi
 Under a perpetual system, the general ledger balance should agree with the inventory subledger, and both should agree with the physical count. Differences point to specific problems: goods received but not yet recorded, cutoff errors at year-end (often involving FOB terms or consigned goods), pricing errors, or **shrinkage** from theft, breakage, or spoilage. Correct recording errors where they occurred. Shrinkage that is confirmed by the count is written off, usually to cost of goods sold. If Kodiak Partners' perpetual records show \$52,000 of inventory but the count supports only \$50,500, and the difference is shrinkage, Kodiak records:
 
 ```journal
-Dr. Cost of goods sold    1,500
+Dr. Cost of goods sold[x]    1,500
     Cr. Inventory[a]         1,500
 ```
 

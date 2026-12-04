@@ -30,9 +30,9 @@ If the formula produces a negative number, the acquirer has made a **bargain pur
 Grizzly Inc. acquires 100% of Sloth Security for \$400,000. After the required reassessment, Sloth's identifiable net assets have a fair value of \$450,000, so Grizzly recognizes a \$50,000 bargain purchase gain:
 
 ```journal
-Dr. Net identifiable assets    450,000
-    Cr. Cash                           400,000
-    Cr. Gain on bargain purchase        50,000
+Dr. Net identifiable assets[a]    450,000
+    Cr. Cash[a]                        400,000
+    Cr. Gain on bargain purchase[g]     50,000
 ```
 
 ---
@@ -73,14 +73,14 @@ In the consolidation workpapers, the parent's investment account is replaced wit
 | **G** | Record **Goodwill** | Debit |
 
 ```journal
-Dr. Common stock (Polar)       100,000
-Dr. APIC (Polar)               150,000
-Dr. Retained earnings (Polar)  250,000
-Dr. Equipment step-up          100,000
-Dr. Customer relationships      50,000
-Dr. Goodwill                   150,000
-    Cr. Investment in Polar            640,000
-    Cr. Noncontrolling interest        160,000
+Dr. Common stock (Polar)[e]    100,000
+Dr. APIC (Polar)[e]            150,000
+Dr. Retained earnings (Polar)[e]  250,000
+Dr. Equipment step-up[a]       100,000
+Dr. Customer relationships[a]   50,000
+Dr. Goodwill[a]                150,000
+    Cr. Investment in Polar[a]         640,000
+    Cr. Noncontrolling interest[e]     160,000
 ```
 
 The debits total \$800,000, the **full (100%) fair value** of Polar: the parent's \$640,000 plus the NCI's \$160,000. That is also the fair value of the identifiable net assets (\$650,000) plus goodwill (\$150,000), a quick way to check your entry.
@@ -113,8 +113,8 @@ Costs incurred to complete the acquisition, such as finder's fees, advisory, leg
 Bear Co. pays \$25,000 of legal and advisory fees related to the acquisition:
 
 ```journal
-Dr. Acquisition expense         25,000
-    Cr. Cash                            25,000
+Dr. Acquisition expense[x]      25,000
+    Cr. Cash[a]                         25,000
 ```
 
 The one exception is the cost of issuing the debt or equity securities used to pay for the acquisition. Those costs follow the related standard: debt issue costs reduce the carrying amount of the debt, and stock issue costs reduce APIC.

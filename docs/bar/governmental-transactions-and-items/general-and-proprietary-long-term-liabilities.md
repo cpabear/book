@@ -74,7 +74,7 @@ Cr. Bonds Payable[l] 5,000,000
 
 ```journal
 Jul 1
-Dr. Interest Expense 145,000
+Dr. Interest Expense[x] 145,000
 Dr. Premium on Bonds Payable[l] 5,000
 Cr. Cash[a] 150,000
 ```
@@ -83,7 +83,7 @@ If they were sold at 98, the discount amortization adds \$5,000 to interest expe
 
 ```journal
 Jul 1
-Dr. Interest Expense 155,000
+Dr. Interest Expense[x] 155,000
 Cr. Discount on Bonds Payable[cl] 5,000
 Cr. Cash[a] 150,000
 ```
@@ -106,8 +106,8 @@ Bear City's capital projects fund records the \$5,100,000 issue:
 ```journal
 Jan 1
 Dr. Cash[a] 5,100,000
-Cr. Other Financing Sources (Bond Proceeds) 5,000,000
-Cr. Other Financing Sources (Premium on Bonds) 100,000
+Cr. Other Financing Sources (Bond Proceeds)[ofs] 5,000,000
+Cr. Other Financing Sources (Premium on Bonds)[ofs] 100,000
 ```
 
 ---
@@ -131,7 +131,7 @@ At year-end, six months of interest has accrued but is not due until January 1:
 
 ```journal
 Dec 31, Year 1
-Dr. Interest Expense 235,000
+Dr. Interest Expense[x] 235,000
 Dr. Premium on Bonds Payable[l] 15,000
 Cr. Interest Payable[l] 250,000
 ```
@@ -144,7 +144,7 @@ Cr. Cash[a] 250,000
 
 ```journal
 Jul 1, Year 2
-Dr. Interest Expense 235,000
+Dr. Interest Expense[x] 235,000
 Dr. Premium on Bonds Payable[l] 15,000
 Cr. Cash[a] 250,000
 ```
@@ -162,22 +162,22 @@ The capital projects fund receives the proceeds:
 ```journal
 Jul 1, Year 1
 Dr. Cash[a] 10,300,000
-Cr. Other Financing Sources (Bond Proceeds) 10,000,000
-Cr. Other Financing Sources (Premium on Bonds) 300,000
+Cr. Other Financing Sources (Bond Proceeds)[ofs] 10,000,000
+Cr. Other Financing Sources (Premium on Bonds)[ofs] 300,000
 ```
 
 No entry is made on December 31, because the interest is not yet due. The debt service fund records the payments when due:
 
 ```journal
 Jan 1, Year 2
-Dr. Expenditures (Debt Service, Interest) 250,000
+Dr. Expenditures (Debt Service, Interest)[xp] 250,000
 Cr. Cash[a] 250,000
 ```
 
 ```journal
 Jul 1, Year 2
-Dr. Expenditures (Debt Service, Principal) 1,000,000
-Dr. Expenditures (Debt Service, Interest) 250,000
+Dr. Expenditures (Debt Service, Principal)[xp] 1,000,000
+Dr. Expenditures (Debt Service, Interest)[xp] 250,000
 Cr. Cash[a] 1,250,000
 ```
 
@@ -306,8 +306,8 @@ The assumption change is deferred and recognized over the six-year average remai
 The government-wide entry for the year:
 
 ```journal
-Dr. OPEB Expense 950,000
-Dr. Deferred Outflows of Resources (OPEB) 500,000
+Dr. OPEB Expense[x] 950,000
+Dr. Deferred Outflows of Resources (OPEB)[do] 500,000
 Cr. Total OPEB Liability[l] 1,050,000
 Cr. Cash[a] 400,000
 ```

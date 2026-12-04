@@ -105,7 +105,7 @@ If Job 301 uses 120 direct labor hours, applied overhead is \$15 × 120 = **\$1,
 
 ```journal
 Dr. Work-in-Process Inventory[a] 1,800
-    Cr. Manufacturing Overhead 1,800
+    Cr. Manufacturing Overhead[clr] 1,800
 ```
 
 Actual overhead is debited to the same Manufacturing Overhead account as it is incurred. At year-end, a credit balance means overhead was **overapplied** and a debit balance means it was **underapplied**. An immaterial difference is closed to Cost of Goods Sold. A material one is prorated among Work in Process, Finished Goods, and Cost of Goods Sold.

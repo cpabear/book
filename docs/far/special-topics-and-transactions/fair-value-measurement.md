@@ -155,8 +155,8 @@ $$
 $$
 
 ```journal
-Dr. Notes payable                         20,000
-    Cr. Unrealized gain (fair value option)       20,000
+Dr. Notes payable[l]                      20,000
+    Cr. Unrealized gain (fair value option)[g]    20,000
 ```
 
 For a liability measured under the fair value option, the part of the change in fair value caused by **instrument-specific credit risk** (the entity's own credit standing) is reported in **other comprehensive income (OCI)**, not net income. Without that rule, a company whose credit was deteriorating would report a gain in earnings.

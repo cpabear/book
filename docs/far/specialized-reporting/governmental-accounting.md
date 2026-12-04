@@ -41,22 +41,22 @@ Under the modified accrual basis, **revenues** are recognized when they are **me
 Bear City levies \$5,000,000 of property taxes for the current year. It expects \$4,800,000 to be collected during the year or within 60 days after year-end, \$150,000 to be collected 61 to 120 days after year-end, and \$50,000 to be uncollectible. In the General Fund:
 
 ```journal
-Dr. Property taxes receivable       5,000,000
-    Cr. Allowance for uncollectible taxes       50,000
-    Cr. Property tax revenue                 4,800,000
-    Cr. Deferred inflows of resources          150,000
+Dr. Property taxes receivable[a]    5,000,000
+    Cr. Allowance for uncollectible taxes[ca]   50,000
+    Cr. Property tax revenue[r]              4,800,000
+    Cr. Deferred inflows of resources[di]      150,000
 ```
 
 The \$150,000 is not available at year-end, so it is reported as a **deferred inflow of resources**, not revenue. In the following year, when the taxes are collected and become available, Bear City recognizes them as revenue of that year:
 
 ```journal
-Dr. Cash                              150,000
-    Cr. Property taxes receivable              150,000
+Dr. Cash[a]                           150,000
+    Cr. Property taxes receivable[a]           150,000
 ```
 
 ```journal
-Dr. Deferred inflows of resources      150,000
-    Cr. Property tax revenue                   150,000
+Dr. Deferred inflows of resources[di]  150,000
+    Cr. Property tax revenue[r]                150,000
 ```
 
 The government-wide statements use accrual accounting, which has no availability test. There, Bear City reports all \$4,950,000 of collectible taxes levied for the year (\$5,000,000 - \$50,000) as revenue of the current year.
@@ -70,20 +70,20 @@ Proprietary funds operate like businesses within the government, and fiduciary f
 Polar Valley Water Utility, an enterprise fund of Grizzly County, bills customers \$3,000,000 for water services and buys a new water treatment facility for \$8,000,000:
 
 ```journal
-Dr. Accounts receivable             3,000,000
-    Cr. Charges for services (operating revenue)   3,000,000
+Dr. Accounts receivable[a]          3,000,000
+    Cr. Charges for services (operating revenue)[r]   3,000,000
 ```
 
 ```journal
-Dr. Capital assets (water treatment facility)  8,000,000
-    Cr. Cash                                     8,000,000
+Dr. Capital assets (water treatment facility)[a]  8,000,000
+    Cr. Cash[a]                                  8,000,000
 ```
 
 At year-end, the utility records depreciation of \$400,000:
 
 ```journal
-Dr. Depreciation expense               400,000
-    Cr. Accumulated depreciation                   400,000
+Dr. Depreciation expense[x]            400,000
+    Cr. Accumulated depreciation[ca]               400,000
 ```
 
 Compare a governmental fund. If Grizzly County built a new courthouse through a capital projects fund, the fund would report the \$8,000,000 as an **expenditure**, report no capital asset, and record no depreciation. The courthouse would appear, and be depreciated, only in the government-wide statements.

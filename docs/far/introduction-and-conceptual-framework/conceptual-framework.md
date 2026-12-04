@@ -187,8 +187,8 @@ Assets and liabilities are initially recorded at their **original transaction pr
 Grizzly Inc. buys equipment for \$80,000. It records the equipment at \$80,000, regardless of its appraised value:
 
 ```journal
-Dr. Equipment                  80,000
-    Cr. Cash                       80,000
+Dr. Equipment[a]               80,000
+    Cr. Cash[a]                    80,000
 ```
 
 ### Revenue Recognition (ASC 606)
@@ -205,16 +205,16 @@ Cub Entertainment sells a \$120 annual streaming subscription on July 1 and coll
 
 ```journal
 July 1
-Dr. Cash                       120
-    Cr. Unearned Revenue           120
+Dr. Cash[a]                    120
+    Cr. Unearned Revenue[l]        120
 ```
 
 It recognizes \$10 of revenue each month as it delivers the service:
 
 ```journal
 July 31
-Dr. Unearned Revenue           10
-    Cr. Service Revenue            10
+Dr. Unearned Revenue[l]        10
+    Cr. Service Revenue[r]         10
 ```
 
 ### Expense Recognition (Matching)

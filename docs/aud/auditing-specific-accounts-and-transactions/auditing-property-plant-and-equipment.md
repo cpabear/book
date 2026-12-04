@@ -44,7 +44,7 @@ The harder problem is the disposal nobody recorded. Assets that were scrapped, a
 Dr. Cash[a] 30,000
 Dr. Accumulated Depreciation[ca] 100,000
 Cr. Equipment[a] 120,000
-Cr. Gain on Disposal of Equipment 10,000
+Cr. Gain on Disposal of Equipment[g] 10,000
 ```
 
 ---
@@ -66,7 +66,7 @@ One of the most productive PP&E procedures looks outside PP&E entirely. The audi
 ```journal
 December 31
 Dr. Building Improvements[a] 75,000
-Cr. Repairs and Maintenance Expense 75,000
+Cr. Repairs and Maintenance Expense[x] 75,000
 ```
 
 The auditor would also consider the depreciation on the improvement from the date it was placed in service.

@@ -46,7 +46,7 @@ $$
 $$
 
 ```journal
-Dr. Amortization expense             15,625
+Dr. Amortization expense[x]          15,625
     Cr. Accumulated amortization (patent)[ca]  15,625
 ```
 
@@ -59,7 +59,7 @@ Finite-lived intangibles follow the **same two-step test** as property, plant, a
 Grizzly Inc. holds a patent with a carrying amount of \$80,000. After a competitor's breakthrough, expected undiscounted future cash flows are \$60,000 and fair value is \$45,000. The patent fails the recoverability test (\$60,000 is less than \$80,000), so the loss is \$35,000 (\$80,000 - \$45,000):
 
 ```journal
-Dr. Impairment loss                   35,000
+Dr. Impairment loss[lo]               35,000
     Cr. Accumulated amortization (patent)[ca]  35,000
 ```
 
@@ -87,7 +87,7 @@ Polar Co. buys a perpetual license for warehouse software for \$60,000. It pays 
 
 ```journal
 Dr. Software[a]                       75,000
-Dr. Training and data conversion expense  8,000
+Dr. Training and data conversion expense[x]  8,000
     Cr. Cash[a]                           83,000
 ```
 
@@ -122,7 +122,7 @@ Dr. Prepaid hosting implementation costs[a] 36,000
 Each year it amortizes \$12,000 (\$36,000 ÷ 3) to the same expense line as its hosting fees:
 
 ```journal
-Dr. Hosting service expense             12,000
+Dr. Hosting service expense[x]          12,000
     Cr. Prepaid hosting implementation costs[a] 12,000
 ```
 
@@ -175,7 +175,7 @@ Bear Co. holds 5 bitcoin purchased at \$30,000 each. At year-end, the fair value
 ```journal
 Dec 31
 Dr. Crypto assets[a] 25,000
-    Cr. Unrealized gain on crypto assets 25,000
+    Cr. Unrealized gain on crypto assets[g] 25,000
 ```
 
 Crypto assets measured at fair value are presented separately from other intangibles on the balance sheet, and their remeasurement gains and losses are presented separately from changes in other intangibles in the income statement. A crypto asset that does **not** meet all six conditions, such as a non-fungible token (NFT), follows the general intangible asset guidance: it is carried at cost less impairment.

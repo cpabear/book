@@ -49,7 +49,7 @@ Dr. Inventory[a] 50,000
 ```journal
 Dr. Accounts payable[l] 50,000
     Cr. Cash[a] 49,000
-    Cr. Purchase discounts 1,000
+    Cr. Purchase discounts[ca] 1,000
 ```
 
 **If paid after 10 days (discount lapsed):**
@@ -84,7 +84,7 @@ Dr. Accounts payable[l] 49,000
 
 ```journal
 Dr. Accounts payable[l] 49,000
-Dr. Purchase discounts lost 1,000
+Dr. Purchase discounts lost[x] 1,000
     Cr. Cash[a] 50,000
 ```
 
@@ -121,7 +121,7 @@ $$
 
 ```journal
 Dec 31
-Dr. Interest expense 1,800
+Dr. Interest expense[x] 1,800
     Cr. Interest payable[l] 1,800
 ```
 
@@ -131,7 +131,7 @@ At maturity (April 1), Polar Co. pays the note plus 6 months of interest (\$3,60
 Apr 1
 Dr. Notes payable[l] 80,000
 Dr. Interest payable[l] 1,800
-Dr. Interest expense 1,800
+Dr. Interest expense[x] 1,800
     Cr. Cash[a] 83,600
 ```
 
@@ -160,7 +160,7 @@ $$
 
 ```journal
 Dec 31
-Dr. Wages expense 98,000
+Dr. Wages expense[x] 98,000
     Cr. Wages payable[l] 98,000
 ```
 
@@ -169,7 +169,7 @@ When the payroll is paid on January 3, the remaining three days (\$42,000) are e
 ```journal
 Jan 3
 Dr. Wages payable[l] 98,000
-Dr. Wages expense 42,000
+Dr. Wages expense[x] 42,000
     Cr. Cash[a] 140,000
 ```
 
@@ -187,7 +187,7 @@ Property taxes are accrued **ratably over the fiscal year** to which they relate
 
 ```journal
 Jan 31
-Dr. Property tax expense 2,000
+Dr. Property tax expense[x] 2,000
     Cr. Property taxes payable[l] 2,000
 ```
 
@@ -197,7 +197,7 @@ Sales taxes collected from customers are held **in trust** for the government. T
 
 ```journal
 Dr. Cash[a] 5,300
-    Cr. Sales revenue 5,000
+    Cr. Sales revenue[r] 5,000
     Cr. Sales taxes payable[l] 300
 ```
 
@@ -207,7 +207,7 @@ Current income taxes payable are based on taxable income, which is pretax financ
 
 ```journal
 Dec 31
-Dr. Income tax expense 75,000
+Dr. Income tax expense[x] 75,000
     Cr. Income taxes payable[l] 75,000
 ```
 
@@ -235,7 +235,7 @@ Sloth Security has monthly gross payroll of \$200,000. Assume all wages are subj
 **Record gross payroll and employee withholdings:**
 
 ```journal
-Dr. Wages expense 200,000
+Dr. Wages expense[x] 200,000
     Cr. FICA taxes payable[l] 15,300
     Cr. Federal income taxes withheld[l] 30,000
     Cr. State income taxes withheld[l] 8,000
@@ -245,7 +245,7 @@ Dr. Wages expense 200,000
 **Record employer payroll taxes:**
 
 ```journal
-Dr. Payroll tax expense 20,500
+Dr. Payroll tax expense[x] 20,500
     Cr. FICA taxes payable[l] 15,300
     Cr. FUTA taxes payable[l] 1,200
     Cr. SUTA taxes payable[l] 4,000
@@ -274,7 +274,7 @@ $$
 
 ```journal
 Dec 31
-Dr. Vacation expense 120,000
+Dr. Vacation expense[x] 120,000
     Cr. Vacation liability[l] 120,000
 ```
 
@@ -290,7 +290,7 @@ Sloth Security self-insures its employees' medical costs. At December 31, employ
 
 ```journal
 Dec 31
-Dr. Employee medical claims expense 55,000
+Dr. Employee medical claims expense[x] 55,000
     Cr. Self-insurance liability[l] 55,000
 ```
 
@@ -318,7 +318,7 @@ Grizzly Inc. announces a plant closure on November 15 and communicates a one-tim
 
 ```journal
 Nov 15
-Dr. Restructuring expense 500,000
+Dr. Restructuring expense[x] 500,000
     Cr. Restructuring liability[l] 500,000
 ```
 
@@ -364,7 +364,7 @@ $$
 
 ```journal
 Dec 31, Year 1
-Dr. Accretion expense 93,541
+Dr. Accretion expense[x] 93,541
     Cr. Asset retirement obligation[l] 93,541
 ```
 
@@ -376,7 +376,7 @@ $$
 
 ```journal
 Dec 31, Year 1
-Dr. Depreciation expense 77,951
+Dr. Depreciation expense[x] 77,951
     Cr. Accumulated depreciation (oil platform)[ca] 77,951
 ```
 
@@ -421,7 +421,7 @@ Kodiak Partners is the defendant in a lawsuit at December 31, Year 1. Legal coun
 
 ```journal
 Dec 31, Year 1
-Dr. Litigation loss 200,000
+Dr. Litigation loss[lo] 200,000
     Cr. Litigation liability[l] 200,000
 ```
 
@@ -476,7 +476,7 @@ $$
 
 ```journal
 Dec 31, Year 1
-Dr. Warranty expense 3,000
+Dr. Warranty expense[x] 3,000
     Cr. Warranty liability[l] 3,000
 ```
 
@@ -507,14 +507,14 @@ Revenue recognized at the end of Year 1:
 ```journal
 Dec 31, Year 1
 Dr. Unearned warranty revenue[l] 300
-    Cr. Warranty revenue 300
+    Cr. Warranty revenue[r] 300
 ```
 
 Actual warranty costs incurred in Year 1 are expensed as incurred:
 
 ```journal
 Year 1
-Dr. Warranty expense 180
+Dr. Warranty expense[x] 180
     Cr. Cash[a] 180
 ```
 
@@ -547,7 +547,7 @@ Dr. Premiums inventory[a] 30,000
 **Premiums distributed (8,000 toys × \$2):**
 
 ```journal
-Dr. Premium expense 16,000
+Dr. Premium expense[x] 16,000
     Cr. Premiums inventory[a] 16,000
 ```
 
@@ -555,7 +555,7 @@ Dr. Premium expense 16,000
 
 ```journal
 Dec 31
-Dr. Premium expense 8,000
+Dr. Premium expense[x] 8,000
     Cr. Estimated premium liability[l] 8,000
 ```
 

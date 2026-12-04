@@ -13,8 +13,8 @@ Every adjustment is either an accrual or a deferral. **Accruals** record revenue
 Revenue has been earned, but cash has not been received and the customer may not yet have been billed. Kodiak Partners earns \$8,000 of consulting revenue in December and bills the client in January. On December 31, it records:
 
 ```journal
-Dr. Accounts receivable          8,000
-    Cr. Consulting revenue           8,000
+Dr. Accounts receivable[a]       8,000
+    Cr. Consulting revenue[r]        8,000
 ```
 
 ### Accrued Expense
@@ -22,8 +22,8 @@ Dr. Accounts receivable          8,000
 An expense has been incurred, but cash has not yet been paid. Panda Industries owes employees \$12,000 for the last week of the year and will pay them in January. On December 31, it records:
 
 ```journal
-Dr. Wages expense               12,000
-    Cr. Wages payable               12,000
+Dr. Wages expense[x]            12,000
+    Cr. Wages payable[l]            12,000
 ```
 
 ### Deferred Revenue
@@ -32,16 +32,16 @@ Cash has already been received, but the revenue has not yet been earned. The rec
 
 ```journal
 Oct 1
-Dr. Cash                        36,000
-    Cr. Unearned revenue            36,000
+Dr. Cash[a]                     36,000
+    Cr. Unearned revenue[l]         36,000
 ```
 
 By December 31, three months have been earned (\$36,000 × 3/12):
 
 ```journal
 Dec 31
-Dr. Unearned revenue             9,000
-    Cr. Subscription revenue         9,000
+Dr. Unearned revenue[l]          9,000
+    Cr. Subscription revenue[r]      9,000
 ```
 
 ### Deferred Expense
@@ -50,16 +50,16 @@ Cash has already been paid, but part of what was bought is still unused at year-
 
 ```journal
 Jul 1
-Dr. Prepaid insurance           24,000
-    Cr. Cash                        24,000
+Dr. Prepaid insurance[a]        24,000
+    Cr. Cash[a]                     24,000
 ```
 
 By December 31, six months of coverage have expired (\$24,000 × 6/12):
 
 ```journal
 Dec 31
-Dr. Insurance expense           12,000
-    Cr. Prepaid insurance           12,000
+Dr. Insurance expense[x]        12,000
+    Cr. Prepaid insurance[a]        12,000
 ```
 
 ### Summary of Effects

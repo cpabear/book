@@ -86,9 +86,9 @@ The **International Accounting Standards Board (IASB)** issues IFRS. The FAR blu
 **Master journal entries.** FAR is built on the accounting equation, Assets = Liabilities + Equity, and nearly every topic comes back to a journal entry. Practice writing them by hand. For example, if Bear Co. issues 10,000 shares of \$1 par common stock at \$15 per share:
 
 ```journal
-Dr. Cash                      150,000
-    Cr. Common Stock              10,000
-    Cr. Additional Paid-in Capital 140,000
+Dr. Cash[a]                   150,000
+    Cr. Common Stock[e]           10,000
+    Cr. Additional Paid-in Capital[e] 140,000
 ```
 
 **Use active recall.** Passive reading is not enough. After studying a topic, close the book and write down everything you remember, revisit the topic a few days later, and use flashcards for key definitions and formulas.

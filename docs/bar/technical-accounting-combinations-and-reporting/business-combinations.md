@@ -94,7 +94,7 @@ The \$45,000 fee is excluded and expensed:
 
 ```journal
 Jul 1
-Dr. Acquisition Expense 45,000
+Dr. Acquisition Expense[x] 45,000
 Cr. Cash[a] 45,000
 ```
 
@@ -138,7 +138,7 @@ Jul 1
 Dr. Identifiable Assets[a] 560,000
 Cr. Liabilities Assumed[l] 100,000
 Cr. Cash[a] 400,000
-Cr. Gain on Bargain Purchase 60,000
+Cr. Gain on Bargain Purchase[g] 60,000
 ```
 
 ---
@@ -200,7 +200,7 @@ By December 31, the targets look more achievable and the earn-out's fair value r
 
 ```journal
 Dec 31, Year 1
-Dr. Loss on Contingent Consideration 15,000
+Dr. Loss on Contingent Consideration[lo] 15,000
 Cr. Contingent Consideration Liability[l] 15,000
 ```
 
@@ -209,7 +209,7 @@ In Year 2, Panda meets the targets and Bear Co. pays the full \$75,000, recogniz
 ```journal
 Year 2
 Dr. Contingent Consideration Liability[l] 65,000
-Dr. Loss on Contingent Consideration 10,000
+Dr. Loss on Contingent Consideration[lo] 10,000
 Cr. Cash[a] 75,000
 ```
 
@@ -266,7 +266,7 @@ $$
 
 ```journal
 Apr 1
-Dr. Acquisition Expense 30,000
+Dr. Acquisition Expense[x] 30,000
 Cr. Cash[a] 30,000
 ```
 
@@ -301,7 +301,7 @@ Cr. Goodwill[a] 40,000
 
 ```journal
 Dec 31
-Dr. Loss on Contingent Consideration 12,000
+Dr. Loss on Contingent Consideration[lo] 12,000
 Cr. Contingent Consideration Liability[l] 12,000
 ```
 

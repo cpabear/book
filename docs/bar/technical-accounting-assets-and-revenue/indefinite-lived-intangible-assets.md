@@ -125,7 +125,7 @@ $$
 $$
 
 ```journal
-Dr. Impairment Loss 180,000
+Dr. Impairment Loss[lo] 180,000
 Cr. Trademark[a] 180,000
 ```
 
@@ -177,7 +177,7 @@ Bear Co. tests a reporting unit with these amounts:
 The shortfall is \$4,700,000 - \$4,100,000 = \$600,000. That is less than the \$1,200,000 of goodwill, so the full \$600,000 is recognized, leaving goodwill of \$600,000.
 
 ```journal
-Dr. Goodwill Impairment Loss 600,000
+Dr. Goodwill Impairment Loss[lo] 600,000
 Cr. Goodwill[a] 600,000
 ```
 
@@ -186,7 +186,7 @@ Cr. Goodwill[a] 600,000
 Polar Inc.'s consulting reporting unit has identifiable net assets of \$2,000,000, goodwill of \$300,000 (a total carrying amount of \$2,300,000), and a fair value of \$1,800,000. The shortfall is \$500,000, but the loss is capped at the \$300,000 of goodwill.
 
 ```journal
-Dr. Goodwill Impairment Loss 300,000
+Dr. Goodwill Impairment Loss[lo] 300,000
 Cr. Goodwill[a] 300,000
 ```
 
@@ -218,7 +218,7 @@ A private company (and, by a later extension, a not-for-profit entity) may elect
 Grizzly Inc., a private company that elects the alternative, records \$1,000,000 of goodwill in an acquisition and amortizes it over 10 years:
 
 ```journal
-Dr. Amortization Expense (Goodwill) 100,000
+Dr. Amortization Expense (Goodwill)[x] 100,000
 Cr. Goodwill[a] 100,000
 ```
 
@@ -238,14 +238,14 @@ Polar Inc. owns a second trademark, carried at \$500,000 as indefinite-lived. A 
 The impairment test comes first:
 
 ```journal
-Dr. Impairment Loss 20,000
+Dr. Impairment Loss[lo] 20,000
 Cr. Trademark[a] 20,000
 ```
 
 Then amortization begins on the new carrying amount of \$480,000, at \$48,000 per year:
 
 ```journal
-Dr. Amortization Expense 48,000
+Dr. Amortization Expense[x] 48,000
 Cr. Accumulated Amortization (Trademark)[ca] 48,000
 ```
 
@@ -265,7 +265,7 @@ Bear Co. has a reporting unit with \$600,000 of goodwill. It sells a business re
 Dr. Cash[a] 1,500,000
 Cr. Net Assets of Business Sold[a] 1,100,000
 Cr. Goodwill[a] 240,000
-Cr. Gain on Disposal 160,000
+Cr. Gain on Disposal[g] 160,000
 ```
 
 The \$360,000 of goodwill that remains with the reporting unit is then tested for impairment.

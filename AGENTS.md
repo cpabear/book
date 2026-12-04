@@ -80,7 +80,7 @@ book/
 ├── src/
 │   ├── components/
 │   │   ├── AuditReport/      # Sample auditor's report styled as a signed report on letterhead
-│   │   ├── JournalEntry/     # Custom component to render accounting journal entries
+│   │   ├── JournalEntry/     # Journal entries from `journal` fences, with account type labels
 │   │   └── TextSize/         # "Aa" reader text size control in the navbar
 │   ├── clientModules/
 │   │   └── tableLayout.ts    # Centers wide chapter tables and indents narrow ones
@@ -143,21 +143,10 @@ Use the custom `journal` language fence in MDX to render a formatted accounting 
 ````
 ```journal
 [Optional Date]
-Dr. Account Name[accountType] amount
-Cr. Account Name[accountType] amount
+Dr. Account Name[code] amount
+Cr. Account Name[code] amount
 ```
 ````
-
-**Account type codes** (optional, appended in `[brackets]`):
-
-| Code | Type |
-|------|------|
-| `a` | Asset |
-| `l` | Liability |
-| `e` | Equity |
-| `ca` | Contra-asset |
-| `cl` | Contra-liability |
-| `ce` | Contra-equity |
 
 **Example:**
 
@@ -168,6 +157,51 @@ Dr. Cash[a] 10,000
 Cr. Common Stock[e] 10,000
 ```
 ````
+
+#### Account Types
+
+The code in brackets after an account name gives the account's type. Readers see it as a small label above the account name when they hover over the name, focus it with the keyboard, or tap it on a phone, so they can check the classification while they study. Names that have a type get a faint dotted underline as the cue.
+
+| Code | Type | Examples |
+|------|------|------|
+| `a` | Asset | Cash, Inventory, Goodwill, Investment in Polar, Right-of-use asset |
+| `ca` | Contra-asset | Accumulated depreciation, Allowance for credit losses, Valuation allowance |
+| `l` | Liability | Accounts payable, Unearned revenue, Lease liability |
+| `cl` | Contra-liability | Discount on bonds payable, Debt issue costs |
+| `e` | Equity | Common stock, APIC, Retained earnings, Noncontrolling interest, partner capital, AOCI, NFP net assets, Fund balance |
+| `ce` | Contra-equity | Treasury stock, Stock subscriptions receivable |
+| `r` | Revenue | Sales revenue, Interest income, Contribution revenue, Equity in earnings of investee |
+| `cr` | Contra-revenue | Sales returns and allowances, consideration payable to a customer |
+| `x` | Expense | Cost of goods sold, Wages expense, Income tax expense |
+| `cx` | Contra-expense | Income tax benefit, Purchase returns under a periodic system |
+| `g` | Gain | Gain on sale of equipment, Gain on bargain purchase |
+| `lo` | Loss | Impairment loss, Loss on extinguishment, Loss from litigation |
+| `oci` | Other comprehensive income | Unrealized gains and losses on AFS debt securities, OCI tax effects and reclassifications |
+| `clr` | Clearing account | Income summary, Manufacturing overhead |
+| `do` | Deferred outflow of resources | Deferred outflows for pensions and OPEB |
+| `di` | Deferred inflow of resources | Unavailable revenue, Deferred inflows for pensions and OPEB |
+| `xp` | Expenditure | Expenditures in governmental funds |
+| `ofs` | Other financing source | Bond proceeds, Transfer in to a governmental fund |
+| `ofu` | Other financing use | Transfer out of a governmental fund |
+| `tr` | Transfer | Transfer in to or out of a proprietary fund |
+| `bud` | Budgetary account | Estimated revenues, Appropriations, Encumbrances, Budgetary fund balance |
+| `add` | Addition | Contributions and investment income of a fiduciary fund |
+| `ded` | Deduction | Benefit payments and refunds of a fiduciary fund |
+
+When one line covers accounts of more than one type, join the codes with a slash: `Cr. Cash (or Materials, Payables)[a/l] 600,000` shows "Asset or liability". Use this only when the entry itself mixes them; if the amounts are known, write separate lines.
+
+**Policy: tag every line.** The code is optional in the syntax: a line without one still renders, with no label. In this book, though, every line of every journal entry must have a code, including journals in `src/pages`. When you add or edit a journal entry, tag each line, and check the existing tags on the lines you touch.
+
+- **Classify the account as this entry uses it,** not by its name alone. An interest rate swap is an asset when its fair value is positive and a liability when it is negative. A transfer in is an other financing source in a governmental fund but a transfer in an enterprise fund.
+- **Use the most specific type.** Revenues, expenses, gains, and losses close to equity, but tag them `r`, `x`, `g`, and `lo`, not `e`. Tag OCI items `oci` and the accumulated balance (AOCI) `e`.
+- **Follow the chapter.** When the text states a classification, the code matches it. For example, the stockholders' equity chapter reports stock subscriptions receivable as contra-equity, so it is `ce`.
+- **Unknown codes fail the build,** so a typo cannot reach the page. A missing code does not. This command lists any line without one and should print nothing:
+
+  ```bash
+  grep -rnE '^\s*(Dr|Cr)\. ' docs | grep -vE '\[[a-z]+(/[a-z]+)*\]\s+[$0-9.,]+\s*$'
+  ```
+
+The codes and labels live in `ACCOUNT_TYPES` in `src/components/JournalEntry/index.tsx`. Keep that table and this one in sync.
 
 ### Sample Auditor's Reports
 
@@ -206,7 +240,7 @@ These rules apply to every page and component, including the home page, the blue
 - **Font weight.** Do not use weights above 600 unless it is strictly necessary. Headings, `<strong>`, `<b>`, and table headers are 600 in both fonts; `custom.css` sets `--ifm-font-weight-bold` to 600, which Infima also uses for heading weight. Sidebar and mobile drawer menu items (`.menu__link`) use 450. The desktop sidebar is 14px with 0.35rem vertical item padding; the mobile drawer keeps Infima's 16px and wider spacing for tapping.
 - **Sidebar and breadcrumbs.** No backgrounds, on hover or for the current page: the current page is marked by the link color only. Other sidebar items and ancestor breadcrumbs rest in the menu gray and move to the full text color on hover (white in dark mode), a quiet cue that does not look like the current page. On desktop the sidebar has no rule along its right edge, and its scrollbar is a thin rounded thumb in a quiet gray on a clear track, with no arrow buttons, that widens and darkens while hovered or dragged. Infima's `thin-scrollbar` sets `scrollbar-width: thin`, which makes Chromium ignore `::-webkit-scrollbar` styles (and draw arrow buttons on Windows), so `custom.css` resets it where those styles are supported and uses the standard properties in Firefox. The desktop sidebar's list ends with 4rem of padding, so its last item can scroll up off the bottom edge. Sidebar category chevrons are lucide's chevron-down, drawn as a CSS mask at the menu text size (`--cpab-chevron` in `custom.css`). Breadcrumbs start with a lucide book icon (the home link) and the page's exam section (FAR, AUD, REG, BAR, ISC, TCP), both from `src/theme/DocBreadcrumbs/Items/Home`.
 - **Chapter tables.** No fills or stripes. Rules are 1px in the text color between rows and columns, including under the header, with no rule on the outer left and right edges (outer cells keep their padding). Tables take their natural width and are centered; tables no wider than half the text column sit at the list indent instead (`src/clientModules/tableLayout.ts` marks them with `data-narrow`). Header cells are Inter and sit on the header rule; body cells align to the top. Body cells use equal-width digits, so right-align amount columns in Markdown (`|---:|`) to line amounts up. That marker right-aligns the column's header too, so the label sits over its numbers; other headers are left-aligned. Set in `custom.css`.
-- **Journal entries.** No fill, with the same 1px rules in the text color as chapter tables, except that the empty header corner over the date and account columns is open: the top rule runs only over Debit and Credit, and Debit keeps the line on its left. Every journal shares a preferred width (`--journal-width`, 38em, which fits 86% of the book's journals) and grows past it only when an account name or amount would otherwise wrap, up to the full text column; journals are centered. On screens up to 768px, amount columns shrink toward their numbers and cells tighten so account names keep whole words. Set in `src/components/JournalEntry/styles.module.css`.
+- **Journal entries.** No fill, with the same 1px rules in the text color as chapter tables, except that the empty header corner over the date and account columns is open: the top rule runs only over Debit and Credit, and Debit keeps the line on its left. Every journal shares a preferred width (`--journal-width`, 38em, which fits 86% of the book's journals) and grows past it only when an account name or amount would otherwise wrap, up to the full text column; journals are centered. On screens up to 768px, amount columns shrink toward their numbers and cells tighten so account names keep whole words. Account names with a type have a faint dotted underline; the type label sits just above the name, in Inter on the surface color with a 1px rule in the text color, and appears on hover (mouse), focus (keyboard), or tap (touch). It is hidden otherwise, so it stays out of copied text, and Pagefind skips it. Set in `src/components/JournalEntry/styles.module.css`.
 - **Previous and Next links.** The links at the bottom of each page have no box, padding, or hover background. The "Previous" and "Next" labels are Inter at 15px and weight 450 in a quiet gray (Infima's gray-700 in light mode, gray-600 in dark), with lucide chevrons before "Previous" and after "Next" (`src/theme/PaginatorNavLink`) in place of Infima's `«` and `»`. Page names are Source Serif 4 at the body text size (`--cpab-text-base`: 16px, or 17px below 996px) and weight 500 in the link color, underlined on hover. They are navigation, so they do not follow the reader's text size. Set in `custom.css`.
 - **Section breaks.** A `---` in a chapter renders as three small centered dots in the text color, with 3.5rem of space above and below. Set in `custom.css`.
 - **Letter spacing.** Body text uses `-0.01em` (`--ifm-letter-spacing-base`) and chapter headings `-0.02em` (`--ifm-letter-spacing-headings`), both in `custom.css`. Display headings on the home and blueprint pages set their own, slightly tighter values for their larger sizes.

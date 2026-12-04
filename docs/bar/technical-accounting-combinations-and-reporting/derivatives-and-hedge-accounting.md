@@ -119,7 +119,7 @@ On January 1, Year 1, Bear Co. issues a \$1,000,000, 3-year note payable at 5% f
 
 ```journal
 Dec 31, Year 1
-Dr. Interest Expense 50,000
+Dr. Interest Expense[x] 50,000
 Cr. Cash[a] 50,000
 ```
 
@@ -127,14 +127,14 @@ On the same date, SOFR resets to **6%** for Year 2. Bear Co. now expects to pay 
 
 ```journal
 Dec 31, Year 1
-Dr. Loss on Interest Rate Swap 18,000
+Dr. Loss on Interest Rate Swap[lo] 18,000
 Cr. Interest Rate Swap[l] 18,000
 ```
 
 ```journal
 Dec 31, Year 1
 Dr. Note Payable[l] 18,000
-Cr. Gain on Hedged Note Payable 18,000
+Cr. Gain on Hedged Note Payable[g] 18,000
 ```
 
 The note's carrying amount is now \$982,000. In Year 2, Bear Co. will pay \$50,000 of interest on the note plus a net swap settlement of (6% - 5%) × \$1,000,000 = \$10,000, for a total interest cost of \$60,000, or 6%. That is the point of the hedge: Bear Co.'s fixed-rate debt now behaves like variable-rate debt.
@@ -163,7 +163,7 @@ On January 1, Year 1, Polar Inc. borrows \$2,000,000 for 2 years at a variable r
 
 ```journal
 Dec 31, Year 1
-Dr. Interest Expense 80,000
+Dr. Interest Expense[x] 80,000
 Cr. Cash[a] 80,000
 ```
 
@@ -172,14 +172,14 @@ At year-end, SOFR resets to **5%** for Year 2. Polar Inc. will now receive 1% mo
 ```journal
 Dec 31, Year 1
 Dr. Interest Rate Swap[a] 19,000
-Cr. Other Comprehensive Income 19,000
+Cr. Other Comprehensive Income[oci] 19,000
 ```
 
 **Year 2.** Interest on the loan is \$2,000,000 × 5% = \$100,000:
 
 ```journal
 Dec 31, Year 2
-Dr. Interest Expense 100,000
+Dr. Interest Expense[x] 100,000
 Cr. Cash[a] 100,000
 ```
 
@@ -188,7 +188,7 @@ Just before settlement, the swap is worth the full \$20,000 Polar Inc. is about 
 ```journal
 Dec 31, Year 2
 Dr. Interest Rate Swap[a] 1,000
-Cr. Other Comprehensive Income 1,000
+Cr. Other Comprehensive Income[oci] 1,000
 ```
 
 The counterparty pays the net settlement of (5% - 4%) × \$2,000,000 = \$20,000, which settles the swap asset:
@@ -203,8 +203,8 @@ Finally, because the hedged interest payment has now affected earnings, the \$20
 
 ```journal
 Dec 31, Year 2
-Dr. Other Comprehensive Income 20,000
-Cr. Interest Expense 20,000
+Dr. Other Comprehensive Income[oci] 20,000
+Cr. Interest Expense[x] 20,000
 ```
 
 | | Year 1 | Year 2 |

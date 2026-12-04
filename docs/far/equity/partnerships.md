@@ -60,7 +60,7 @@ Bear, Polar, and Panda are partners in Kodiak Partners. Their agreement provides
 
 ```journal
 Dec 31
-Dr. Income Summary 170,000
+Dr. Income Summary[clr] 170,000
     Cr. Bear, Capital[e] 74,000
     Cr. Polar, Capital[e] 57,250
     Cr. Panda, Capital[e] 38,750

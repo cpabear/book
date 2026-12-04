@@ -109,7 +109,7 @@ Panda Industries is being sued for \$500,000, and its counsel believes an unfavo
 If the loss were probable and estimable at \$350,000, Panda would accrue it and still disclose the nature of the claim:
 
 ```journal
-Dr. Loss from litigation         350,000
+Dr. Loss from litigation[lo]     350,000
     Cr. Estimated liability from litigation[l]  350,000
 ```
 
@@ -221,7 +221,7 @@ Cub Entertainment has the following situations at its December 31 year-end (fina
 1. **Accrue \$180,000 and disclose.** The loss is probable, and the best estimate within the range is \$180,000. If no amount in the range were a better estimate than any other, accrue the **minimum** of the range (\$100,000) and disclose the range.
 
    ```journal
-   Dr. Loss from litigation         180,000
+   Dr. Loss from litigation[lo]     180,000
        Cr. Estimated liability from litigation[l]  180,000
    ```
 
@@ -230,7 +230,7 @@ Cub Entertainment has the following situations at its December 31 year-end (fina
 4. **Adjust (recognized subsequent event).** The customer's financial difficulties existed at year-end; the bankruptcy confirms the receivable was uncollectible at December 31. Cub increases its allowance (or writes off the account if the allowance already covers it):
 
    ```journal
-   Dr. Credit loss expense             75,000
+   Dr. Credit loss expense[x]          75,000
        Cr. Allowance for credit losses[ca] 75,000
    ```
 
