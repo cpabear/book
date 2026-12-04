@@ -39,6 +39,7 @@ The two kinds of differences are treated very differently, so the first job in a
 | Estimated warranty liability | Book expense now, tax deduction when paid | **DTA** |
 | Rent collected in advance (unearned rent) | Taxable when received, book income when earned | **DTA** |
 | Inventory costs capitalized for tax but expensed for books (uniform capitalization rules) | Book expense now, tax deduction when the inventory is sold | **DTA** |
+| Inventory obsolescence reserve | Book write-down now, tax deduction when the goods are sold or scrapped | **DTA** |
 
 ---
 
@@ -55,6 +56,8 @@ $$
 $$
 \text{Current Tax Expense} = \text{Taxable Income} \times \text{Enacted Tax Rate}
 $$
+
+Current tax expense is not always what the company still owes at year-end. Companies make estimated tax payments during the year, so **income taxes payable** is the current tax expense less those payments. If the payments exceed the current tax, the difference is an **income tax receivable**. A company with current tax expense of \$90,000 that made \$100,000 of estimated payments reports a \$10,000 receivable.
 
 **Deferred tax expense** is the change in the deferred tax balances during the year. ASC 740 uses a balance sheet approach: compute the deferred tax balances that should exist at year-end (each temporary difference times the **enacted** rate expected to apply when it reverses), then compare them with the beginning balances.
 
@@ -218,7 +221,7 @@ Dr. Income tax expense         18,480
     Cr. Deferred tax asset             18,480
 ```
 
-The remaining DTA is \$2,520 (\$12,000 × 21%).
+The remaining DTA is \$2,520 (\$12,000 × 21%). Sloth also records current tax expense on the \$22,000 of taxable income that the NOL could not shelter (\$22,000 × 21% = \$4,620), so its total 2025 tax expense is \$18,480 + \$4,620 = \$23,100, the same as \$110,000 × 21%.
 
 ---
 
@@ -244,13 +247,13 @@ Dr. Income tax expense          6,000
     Cr. Liability for unrecognized tax benefits[l] 6,000
 ```
 
-If the position had failed step 1, Polar would recognize no benefit at all and the liability would be the full \$21,000. Interest and penalties on unrecognized tax benefits are accrued. The company elects, as a policy applied consistently, whether to classify them as income tax expense or as interest and other expense.
+If the position had failed step 1, Polar would recognize no benefit at all and the liability would be the full \$21,000. Both steps use the information available at the balance sheet date. A settlement with the tax authority or other new information that arrives after year-end, even before the statements are issued, is recorded in the period it occurs, not in the year-end statements (see [Subsequent Events](./subsequent-events.md)). Interest and penalties on unrecognized tax benefits are accrued. The company elects, as a policy applied consistently, whether to classify them as income tax expense or as interest and other expense.
 
 ---
 
 ## Balance Sheet Presentation
 
-All deferred tax assets and liabilities are classified as **noncurrent**. Within each tax-paying component and tax jurisdiction, DTAs and DTLs are netted and presented as a single noncurrent amount. Income taxes payable for the current year are a current liability.
+All deferred tax assets and liabilities are classified as **noncurrent**. Within each tax-paying component (an entity or group of entities that files one tax return) and tax jurisdiction, DTAs and DTLs are netted and presented as a single noncurrent amount. Income taxes payable for the current year are a current liability.
 
 ---
 
@@ -268,7 +271,7 @@ This simplified formula ignores any dividends-received deduction (DRD). If a DRD
 
 ## Income Tax Disclosures (ASU 2023-09)
 
-ASU 2023-09 rewrote the income tax footnote to give investors more detail about where a company pays tax and why its effective rate differs from the statutory rate.
+ASU 2023-09 rewrote the income tax footnote to give investors more detail about where a company pays tax and why its effective rate differs from the statutory rate. It took effect for public business entities for annual periods beginning after December 15, 2024, and for all other entities a year later, so these are the disclosures the exam tests.
 
 **All entities** disclose:
 
@@ -289,7 +292,7 @@ ASU 2023-09 rewrote the income tax footnote to give investors more detail about 
 
 Within these categories, any reconciling item equal to at least **5%** of the amount computed by multiplying pretax income by the statutory rate must be shown separately. Entities that are not public business entities instead describe the nature and effect of their significant reconciling items in words.
 
-For Panda Industries in the comprehensive example, the only reconciling item is the nontaxable municipal bond interest:
+If Panda Industries in the comprehensive example is a public business entity, its rate reconciliation has one reconciling item, the nontaxable municipal bond interest:
 
 | | Amount | Percent |
 |---|--:|---|
