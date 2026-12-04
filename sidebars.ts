@@ -378,6 +378,7 @@ const sidebars: SidebarsConfig = {
       label: "Regulations, Standards, and Frameworks",
       items: [
         "isc/regulations-standards-and-frameworks/regulations-standards-and-frameworks",
+        "isc/regulations-standards-and-frameworks/nist-cis-and-cobit",
       ],
     },
     {
