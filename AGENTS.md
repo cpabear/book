@@ -68,7 +68,7 @@ CPA Bear Book is an open-source, Docusaurus-based textbook for CPA exam candidat
 ## Repository Structure
 
 ```
-cpabear-book/
+book/
 ├── content/                  # Raw source material (outlines, Q&A CSV, topic checklists)
 ├── docs/                     # All site documentation (MDX files)
 │   ├── far/                  # Financial Accounting and Reporting pages
