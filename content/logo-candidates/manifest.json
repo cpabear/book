@@ -1,0 +1,782 @@
+[
+  {
+    "file": "logo-01-flat-geometric.png",
+    "model": "gpt-image-2.6-flare",
+    "prompt": "Flat geometric logo of a bear head facing forward, built from a large circle for the head, two small circles for the ears, and a rounded triangle for the muzzle, crisp edges. Deep navy and warm amber, solid fills, no outlines, no gradients, no star shapes or other symbols. The subject is a bear only: no books, no props, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Transparent background: no background color and no backdrop square, circle, or frame behind the mark. Centered with even padding, clean shapes that read well at small sizes.",
+    "response": {
+      "created": 1796378337,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 139,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 139
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 963
+      }
+    }
+  },
+  {
+    "file": "logo-02-monoline.png",
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Minimal monoline logo: one continuous line of even weight drawing a bear walking in profile, rounded line caps, charcoal gray stroke only, no fills. The subject is a bear only: no books, no props, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Transparent background: no background color and no backdrop square, circle, or frame behind the mark. Centered with even padding, clean shapes that read well at small sizes.",
+    "response": {
+      "created": 1796378184,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 110,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 110
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 934
+      }
+    }
+  },
+  {
+    "file": "logo-03-negative-space-paw.png",
+    "model": "gpt-image-2.6-flare",
+    "prompt": "Negative space logo: a bold bear paw print in dark brown whose large palm pad contains a small walking bear silhouette cut out as negative space. The subject is a bear only: no books, no props, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Transparent background: no background color and no backdrop square, circle, or frame behind the mark. Centered with even padding, clean shapes that read well at small sizes.",
+    "response": {
+      "created": 1796378174,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 108,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 108
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 932
+      }
+    }
+  },
+  {
+    "file": "logo-04-low-poly.png",
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Low-poly faceted logo of a bear head in three-quarter view, made of flat triangles in five shades of brown and honey gold, sharp geometric facets. The subject is a bear only: no books, no props, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Transparent background: no background color and no backdrop square, circle, or frame behind the mark. Centered with even padding, clean shapes that read well at small sizes.",
+    "response": {
+      "created": 1796378189,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 111,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 111
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 935
+      }
+    }
+  },
+  {
+    "file": "logo-05-swiss-silhouette.png",
+    "model": "gpt-image-2.6-flare",
+    "prompt": "Swiss minimalist logo: solid black silhouette of a bear standing on all fours in side profile, smooth simplified curves, perfectly balanced proportions. The subject is a bear only: no books, no props, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Transparent background: no background color and no backdrop square, circle, or frame behind the mark. Centered with even padding, clean shapes that read well at small sizes.",
+    "response": {
+      "created": 1796378174,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 106,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 106
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 930
+      }
+    }
+  },
+  {
+    "file": "logo-06-friendly-mascot.png",
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Friendly mascot logo: a smiling cartoon bear head with rounded ears and a light muzzle, flat cel-shaded style, warm brown and cream, clean dark brown outline. The subject is a bear only: no books, no props, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Transparent background: no background color and no backdrop square, circle, or frame behind the mark. Centered with even padding, clean shapes that read well at small sizes.",
+    "response": {
+      "created": 1796378183,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 113,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 113
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 937
+      }
+    }
+  },
+  {
+    "file": "logo-07-paw-print.png",
+    "model": "gpt-image-2.6-flare",
+    "prompt": "Simple bold logo of a single bear paw print with five toe pads and short curved claws, warm cinnamon brown, flat fill, symmetrical and iconic. The subject is a bear only: no books, no props, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Transparent background: no background color and no backdrop square, circle, or frame behind the mark. Centered with even padding, clean shapes that read well at small sizes.",
+    "response": {
+      "created": 1796378179,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 109,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 109
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 933
+      }
+    }
+  },
+  {
+    "file": "logo-08-line-icon.png",
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Line icon logo: outline of a bear head drawn with rounded strokes of even weight in dark slate, with only the nose filled in honey yellow. No other fills. The subject is a bear only: no books, no props, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Transparent background: no background color and no backdrop square, circle, or frame behind the mark. Centered with even padding, clean shapes that read well at small sizes.",
+    "response": {
+      "created": 1796378189,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 113,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 113
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 937
+      }
+    }
+  },
+  {
+    "file": "logo-09-origami.png",
+    "model": "gpt-image-2.6-flare",
+    "prompt": "Origami logo: a folded paper bear head with angular facets and visible fold planes, cream, sand, and terracotta flat shading, crisp paper edges. The subject is a bear only: no books, no props, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Transparent background: no background color and no backdrop square, circle, or frame behind the mark. Centered with even padding, clean shapes that read well at small sizes.",
+    "response": {
+      "created": 1796378182,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 111,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 111
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 935
+      }
+    }
+  },
+  {
+    "file": "logo-10-kamon-crest.png",
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Japanese kamon family crest style logo: a stylized bear curled up inside a perfect circle, strictly symmetrical, one vermilion color with clean negative-space cut lines. The circle is the outline of the mark itself; nothing behind it. The subject is a bear only: no books, no props, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Transparent background: no background color and no backdrop square, circle, or frame behind the mark. Centered with even padding, clean shapes that read well at small sizes.",
+    "response": {
+      "created": 1796378194,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 128,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 128
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 952
+      }
+    }
+  },
+  {
+    "file": "logo-11-art-deco.png",
+    "model": "gpt-image-2.6-flare",
+    "prompt": "Art deco logo: symmetrical geometric bear head made of stepped parallel lines and fan shapes, metallic gold and black, elegant 1920s style. The subject is a bear only: no books, no props, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Transparent background: no background color and no backdrop square, circle, or frame behind the mark. Centered with even padding, clean shapes that read well at small sizes.",
+    "response": {
+      "created": 1796378188,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 109,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 109
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 933
+      }
+    }
+  },
+  {
+    "file": "logo-12-bauhaus.png",
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Bauhaus style logo: a bear head composed of primary geometric shapes, a red circle face, blue quarter-circle ears, a yellow semicircle muzzle, and black dot eyes, flat and modernist. The subject is a bear only: no books, no props, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Transparent background: no background color and no backdrop square, circle, or frame behind the mark. Centered with even padding, clean shapes that read well at small sizes.",
+    "response": {
+      "created": 1796378196,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 121,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 121
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 945
+      }
+    }
+  },
+  {
+    "file": "logo-13-retro-70s.png",
+    "model": "gpt-image-2.6-flare",
+    "prompt": "Retro 1970s logo: a rounded bear head silhouette filled with curved parallel stripes in burnt orange, mustard yellow, and chocolate brown, groovy and warm. The subject is a bear only: no books, no props, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Transparent background: no background color and no backdrop square, circle, or frame behind the mark. Centered with even padding, clean shapes that read well at small sizes.",
+    "response": {
+      "created": 1796378191,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 113,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 113
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 937
+      }
+    }
+  },
+  {
+    "file": "logo-14-gradient-modern.png",
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Modern tech logo: a smooth rounded bear head silhouette with a vibrant violet-to-blue gradient and one soft highlight, glossy and clean, no container shape behind it. The subject is a bear only: no books, no props, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Transparent background: no background color and no backdrop square, circle, or frame behind the mark. Centered with even padding, clean shapes that read well at small sizes.",
+    "response": {
+      "created": 1796378203,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 112,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 112
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 936
+      }
+    }
+  },
+  {
+    "file": "logo-15-linocut.png",
+    "model": "gpt-image-2.6-flare",
+    "prompt": "Linocut woodcut style logo: a bear standing tall on its hind legs, carved texture lines in the fur, one dark red ink color, bold and handmade. The subject is a bear only: no books, no props, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Transparent background: no background color and no backdrop square, circle, or frame behind the mark. Centered with even padding, clean shapes that read well at small sizes.",
+    "response": {
+      "created": 1796378194,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 114,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 114
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 938
+      }
+    }
+  },
+  {
+    "file": "logo-16-constellation.png",
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Constellation logo: small golden four-point stars joined by thin navy lines that clearly trace the outline of a walking bear in profile. The subject is a bear only: no books, no props, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Transparent background: no background color and no backdrop square, circle, or frame behind the mark. Centered with even padding, clean shapes that read well at small sizes.",
+    "response": {
+      "created": 1796378207,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 106,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 106
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 930
+      }
+    }
+  },
+  {
+    "file": "logo-17-voxel.png",
+    "model": "gpt-image-2.6-flare",
+    "prompt": "Isometric voxel logo: a bear built from small 3D cubes, seen from an isometric angle, three shades of brown with simple flat lighting on the cube faces. The subject is a bear only: no books, no props, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Transparent background: no background color and no backdrop square, circle, or frame behind the mark. Centered with even padding, clean shapes that read well at small sizes.",
+    "response": {
+      "created": 1796378198,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 115,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 115
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 939
+      }
+    }
+  },
+  {
+    "file": "logo-18-pixel-art.png",
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Pixel art logo: a cute bear head drawn on a 16 by 16 grid of square pixels, limited palette of four browns and black, crisp square pixels. The subject is a bear only: no books, no props, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Transparent background: no background color and no backdrop square, circle, or frame behind the mark. Centered with even padding, clean shapes that read well at small sizes.",
+    "response": {
+      "created": 1796378214,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 114,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 114
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 938
+      }
+    }
+  },
+  {
+    "file": "logo-19-sumi-e-brush.png",
+    "model": "gpt-image-2.6-flare",
+    "prompt": "Ink brush sumi-e logo: a walking bear in profile painted with a few expressive black brush strokes, dry-brush edges, minimal and calm, clearly recognizable as a bear. The subject is a bear only: no books, no props, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Transparent background: no background color and no backdrop square, circle, or frame behind the mark. Centered with even padding, clean shapes that read well at small sizes.",
+    "response": {
+      "created": 1796378200,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 115,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 115
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 939
+      }
+    }
+  },
+  {
+    "file": "logo-20-heraldic-shield.png",
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Heraldic emblem logo: a shield-shaped crest with a rampant bear standing on its hind legs, navy and gold, symmetrical. The shield is the outline of the mark itself; nothing behind it. The subject is a bear only: no books, no props, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Transparent background: no background color and no backdrop square, circle, or frame behind the mark. Centered with even padding, clean shapes that read well at small sizes.",
+    "response": {
+      "created": 1796378213,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 120,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 120
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 944
+      }
+    }
+  },
+  {
+    "file": "logo-21-mountain-ridge.png",
+    "model": "gpt-image-2.6-flare",
+    "prompt": "Flat landscape logo: the curved back of a walking bear silhouette forms a mountain ridge line, with a small rising sun behind the shoulder, two-tone pine green and pale gold. The subject is a bear only: no books, no props, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Transparent background: no background color and no backdrop square, circle, or frame behind the mark. Centered with even padding, clean shapes that read well at small sizes.",
+    "response": {
+      "created": 1796378204,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 115,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 115
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 939
+      }
+    }
+  },
+  {
+    "file": "logo-22-polar-bear.png",
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Geometric logo: a polar bear head in three-quarter view, white fur shaded with icy blue and slate gray so it stands out on any surface, flat and clean. The subject is a bear only: no books, no props, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Transparent background: no background color and no backdrop square, circle, or frame behind the mark. Centered with even padding, clean shapes that read well at small sizes.",
+    "response": {
+      "created": 1796378218,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 114,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 114
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 938
+      }
+    }
+  },
+  {
+    "file": "logo-23-sleeping-bear.png",
+    "model": "gpt-image-2.6-flare",
+    "prompt": "Minimal logo: a bear curled up asleep in a compact rounded shape, nose tucked into its paws, soft charcoal and warm gray, calm and simple. The subject is a bear only: no books, no props, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Transparent background: no background color and no backdrop square, circle, or frame behind the mark. Centered with even padding, clean shapes that read well at small sizes.",
+    "response": {
+      "created": 1796378210,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 110,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 110
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 934
+      }
+    }
+  },
+  {
+    "file": "logo-24-sports-mascot.png",
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Sports team mascot logo: a fierce grizzly bear head roaring, facing forward, bold thick black outlines, brown, tan, and crimson, dynamic and strong. The subject is a bear only: no books, no props, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Transparent background: no background color and no backdrop square, circle, or frame behind the mark. Centered with even padding, clean shapes that read well at small sizes.",
+    "response": {
+      "created": 1796378222,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 112,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 112
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 936
+      }
+    }
+  },
+  {
+    "file": "logo-25-kawaii-cub.png",
+    "model": "gpt-image-2.6-flare",
+    "prompt": "Kawaii logo: a tiny chubby bear cub sitting and smiling, oversized head, rosy cheeks, pastel brown and pink, soft rounded shapes. The subject is a bear only: no books, no props, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Transparent background: no background color and no backdrop square, circle, or frame behind the mark. Centered with even padding, clean shapes that read well at small sizes.",
+    "response": {
+      "created": 1796378212,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 109,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 109
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 933
+      }
+    }
+  },
+  {
+    "file": "logo-26-panda.png",
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Geometric logo: a panda head built from simple circles and ovals, black and white with one soft gray accent, symmetrical and friendly. The subject is a bear only: no books, no props, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Transparent background: no background color and no backdrop square, circle, or frame behind the mark. Centered with even padding, clean shapes that read well at small sizes.",
+    "response": {
+      "created": 1796378223,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 108,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 108
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 932
+      }
+    }
+  },
+  {
+    "file": "logo-27-sticker-cub.png",
+    "model": "gpt-image-2.6-flare",
+    "prompt": "Die-cut sticker style logo: a cheerful bear cub waving one paw, thick white sticker border with a thin gray outline around the whole figure, pastel colors. The subject is a bear only: no books, no props, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Transparent background: no background color and no backdrop square, circle, or frame behind the mark. Centered with even padding, clean shapes that read well at small sizes.",
+    "response": {
+      "created": 1796378218,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 111,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 111
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 935
+      }
+    }
+  },
+  {
+    "file": "logo-28-translucent-layers.png",
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Layered logo: overlapping translucent flat circles and ellipses combine into a bear head, with color mixing where shapes overlap, warm coral, amber, and plum. The subject is a bear only: no books, no props, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Transparent background: no background color and no backdrop square, circle, or frame behind the mark. Centered with even padding, clean shapes that read well at small sizes.",
+    "response": {
+      "created": 1796378229,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 113,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 113
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 937
+      }
+    }
+  },
+  {
+    "file": "logo-29-split-duotone.png",
+    "model": "gpt-image-2.6-flare",
+    "prompt": "Duotone logo: a bear head in profile facing right, its left half drawn as a black outline and its right half as a solid gold fill, split cleanly down the middle. The subject is a bear only: no books, no props, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Transparent background: no background color and no backdrop square, circle, or frame behind the mark. Centered with even padding, clean shapes that read well at small sizes.",
+    "response": {
+      "created": 1796378220,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 118,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 118
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 942
+      }
+    }
+  },
+  {
+    "file": "logo-30-tangram.png",
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Tangram logo: a standing bear assembled from the seven classic tangram pieces with thin gaps between them, each piece a different muted color. The subject is a bear only: no books, no props, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Transparent background: no background color and no backdrop square, circle, or frame behind the mark. Centered with even padding, clean shapes that read well at small sizes.",
+    "response": {
+      "created": 1796378235,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 108,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 108
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 932
+      }
+    }
+  }
+]
