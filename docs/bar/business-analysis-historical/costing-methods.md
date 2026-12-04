@@ -15,12 +15,12 @@ A manufacturer's costs fall into two groups. **Product costs** are the costs of 
 Product costs move through three inventory accounts on their way to cost of goods sold:
 
 ```mermaid
-flowchart LR
-  RM[Raw Materials] -->|direct materials| WIP[Work in Process]
-  LAB[Factory labor] -->|direct labor| WIP
-  MOH[Manufacturing Overhead] -->|applied overhead| WIP
-  RM -->|indirect materials| MOH
-  LAB -->|indirect labor| MOH
+flowchart TB
+  RM[Raw Materials] -->|direct<br/>materials| WIP[Work in Process]
+  LAB[Factory labor] -->|direct<br/>labor| WIP
+  RM -->|indirect<br/>materials| MOH[Manufacturing<br/>Overhead]
+  LAB -->|indirect<br/>labor| MOH
+  MOH -->|applied<br/>overhead| WIP
   WIP -->|goods finished| FG[Finished Goods]
   FG -->|goods sold| COGS[Cost of Goods Sold]
 ```
