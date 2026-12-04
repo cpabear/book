@@ -182,7 +182,7 @@ In a SOC 2® engagement that includes these categories, the service auditor eval
 | **P7** | Quality | Personal information is kept accurate, complete, and relevant |
 | **P8** | Monitoring and enforcement | The entity monitors compliance and handles privacy inquiries and complaints |
 
-The same two kinds of findings apply here as in every SOC 2® category. A **design deficiency** means a control is missing or would not meet the criterion even if performed perfectly: **Bear Co.** has no requirement at all to encrypt confidential client data at rest. An **operating deviation** means a suitably designed control was not performed as designed: Bear Co. requires encryption, but an administrator turned it off for three months during a system migration. The [Security Testing](../security/security-testing.md) chapter covers this distinction in more detail.
+The controls over classification, retention, and disposal described above are the ones a service auditor maps to these criteria. As in every SOC 2® category, a finding is either a **design deficiency** (**Bear Co.** has no requirement at all to encrypt confidential client data at rest) or an **operating deviation** (Bear Co. requires encryption, but an administrator turned it off for three months during a system migration). [Evaluating SOC 2® Controls](../soc-engagements/evaluating-soc-2-controls.md) explains the distinction and how a finding reaches the report, and its [confidentiality and privacy case](../soc-engagements/evaluating-soc-2-controls.md#case-4-confidentiality-and-privacy) tests the deletion of customer data under C1.2 and P4.3.
 
 ---
 

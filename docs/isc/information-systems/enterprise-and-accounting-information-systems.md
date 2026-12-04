@@ -119,9 +119,7 @@ In a SOC 2® engagement that includes processing integrity, the service auditor 
 | **PI1.4** | Output is delivered completely, accurately, and on time, in line with specifications |
 | **PI1.5** | Inputs, items in processing, and outputs are stored completely and accurately |
 
-The service auditor looks for two kinds of problems. A **design deficiency** exists when a needed control is missing, or when the control would not meet the criterion even if performed exactly as designed. An **operating deviation** exists when a well-designed control was not performed, or was performed incorrectly, during the period. The test is simple: if the control worked perfectly every time, would it address the risk? If not, the design is deficient. If it would, but it did not always work, the operation deviated.
-
-**Example:** **Sloth Security** runs a billing platform for its customers and has a SOC 2® report that covers processing integrity. Its documented procedure says that any batch of usage records that fails to reconcile to the source system is held until an analyst resolves the difference. The service auditor finds that the platform has no reconciliation at all for one data feed added during the year (a design deficiency for that feed), and that in 3 of 25 sampled batches from the other feeds, an unreconciled batch was released without review (an operating deviation).
+The input, processing, and output controls above are the controls a service auditor maps to these criteria. Each finding is either a **design deficiency** (a needed control is missing, or would not meet the criterion even if performed perfectly, such as a data feed with no reconciliation at all) or an **operating deviation** (a suitably designed control that was not performed as designed, such as an unreconciled batch released without review). [Evaluating SOC 2® Controls](../soc-engagements/evaluating-soc-2-controls.md) explains how to tell the two apart and how a finding reaches the report, and its [processing integrity case](../soc-engagements/evaluating-soc-2-controls.md#case-1-processing-integrity) follows a bank feed import check that could not detect files that never arrived.
 
 ---
 
@@ -155,7 +153,7 @@ Often the cheapest improvement is none of these: removing a step that adds nothi
 | AIS business processes | Sales, collections, purchasing, disbursements, payroll, production, treasury, fixed assets, and reporting |
 | Interacting systems | EDI, blockchain, banks, e-commerce, and other systems connect through interfaces that need completeness and accuracy controls |
 | Processing integrity | Input, processing, and output controls; in SOC 2®, criteria PI1.1-PI1.5 |
-| Design vs. operation | A design deficiency fails even if performed perfectly; an operating deviation is a good control not performed as designed |
+| Design vs. operation | A design deficiency fails even if performed perfectly; an operating deviation is a good control not performed as designed; see [Evaluating SOC 2® Controls](../soc-engagements/evaluating-soc-2-controls.md) |
 | Walkthroughs | Trace a transaction, compare each step with the documentation, and classify the differences; see [Business Process Models](../data-management/business-process-models.md) |
 | Improving an AIS | RPA, outsourcing, and system changes, each with its own control needs |
 

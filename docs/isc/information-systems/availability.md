@@ -146,14 +146,7 @@ When a SOC 2® engagement includes the availability category, the service audito
 | **A1.2** | The entity puts in place and maintains environmental protections, software, data backup processes, and recovery infrastructure, including offsite backups and alternate processing sites |
 | **A1.3** | The entity tests its recovery plan procedures, including whether backup data is complete and can be restored |
 
-As elsewhere in SOC 2®, the auditor distinguishes design deficiencies from operating deviations:
-
-| Finding | Classification |
-|---|---|
-| The DRP does not address the failure of the organization's primary cloud provider | Design deficiency |
-| Backups are stored in the same physical location as the production systems | Design deficiency |
-| The DRP requires a recovery test every quarter, but no test was performed in the last 12 months | Operating deviation |
-| Policy requires every availability incident to be investigated within one day, but several outages during the period were never investigated | Operating deviation |
+Most of the controls in this chapter map to A1.2 (backups, replication, and recovery sites) and A1.3 (recovery testing); A1.1 adds the monitoring of capacity. As in every SOC 2® category, a DRP that ignores the failure of the primary cloud provider, or backups kept in the same location as production, is a **design deficiency**, while a required quarterly recovery test that was not performed is an **operating deviation**. [Evaluating SOC 2® Controls](../soc-engagements/evaluating-soc-2-controls.md) explains the distinction and how a finding reaches the report, and its [availability case](../soc-engagements/evaluating-soc-2-controls.md#case-2-availability) works through a skipped restore test.
 
 ---
 

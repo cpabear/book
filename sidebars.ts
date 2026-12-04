@@ -409,6 +409,8 @@ const sidebars: SidebarsConfig = {
       label: "System and Organization Controls (SOC) Engagements",
       items: [
         "isc/soc-engagements/planning-and-performing-soc-engagements",
+        "isc/soc-engagements/the-system-description",
+        "isc/soc-engagements/evaluating-soc-2-controls",
         "isc/soc-engagements/reporting-on-soc-engagements",
       ],
     },

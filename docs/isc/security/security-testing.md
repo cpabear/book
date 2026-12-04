@@ -143,30 +143,7 @@ CC1 through CC5 restate COSO's 17 internal control principles. CC6 through CC9 a
 
 ### Design Deficiencies and Operating Deviations
 
-The auditor evaluates two things. **Suitability of design** asks whether the control, if it operated as described, would meet the criterion. **Operating effectiveness** (in a Type 2 engagement) asks whether it did operate as described throughout the period.
-
-| Problem | Definition | Example |
-|---|---|---|
-| **Design deficiency** | A needed control is missing, or the control would not meet the criterion even if performed perfectly | The password policy allows 4-character passwords; enforcing it perfectly would still leave accounts easy to crack |
-| **Operating deviation** | A suitably designed control was not performed, or not performed as designed, during the period | Quarterly access reviews are required, but one quarter was skipped during staff turnover |
-
-:::tip[Exam Tip]
-
-Ask: "If this control worked perfectly every time, would it address the risk?" If **no**, it is a **design deficiency**. If **yes**, but it did not always work during the period, it is an **operating deviation**.
-
-:::
-
-Here are typical findings mapped to the criteria they relate to:
-
-| Criterion | Finding | Classification |
-|---|---|---|
-| **CC6.2** (removing access) | No process exists to remove access when employees leave | Design deficiency |
-| **CC6.2** (removing access) | A removal process exists, but 4 of 20 departed employees kept access for more than 48 hours | Operating deviation |
-| **CC7.2** (monitoring for anomalies) | The security monitoring tool was offline for three weeks during a migration, with nothing in its place | Operating deviation |
-| **CC8.1** (change management) | No test environment exists, so changes go to production untested | Design deficiency |
-| **CC2.2** (internal communication) | Policy requires new hires to receive the security policies at onboarding, but a sample shows several did not | Operating deviation |
-
-**Example:** **Illini Security** provides managed security services and undergoes a SOC 2® Type 2 examination. Its service commitment says every security alert is investigated within 4 hours. Testing finds that 8 of 30 sampled alerts were investigated late. The control (a 4-hour investigation procedure with assigned analysts) is suitably designed, but it did not operate as designed for those alerts, so this is an **operating deviation**.
+Each finding against these criteria is either a **design deficiency**, where a needed control is missing or would not meet the criterion even if performed perfectly (a password policy that allows 4-character passwords, or no test environment, so changes reach production untested under CC8.1), or an **operating deviation**, where a suitably designed control was not performed as designed during the period (a quarterly access review skipped during staff turnover, or a monitoring tool left offline for three weeks under CC7.2). [Evaluating SOC 2® Controls](../soc-engagements/evaluating-soc-2-controls.md) explains how to tell them apart, how a deviation is investigated, and how the result reaches the report, and its [security case](../soc-engagements/evaluating-soc-2-controls.md#case-3-security) follows late removals of access under CC6.2 from the sample to a qualified opinion.
 
 ---
 
@@ -178,7 +155,7 @@ Here are typical findings mapped to the criteria they relate to:
 | Security assessment reports | Write each finding as condition, criteria, cause, effect, and recommendation, with a risk rating |
 | Walkthroughs | Compare observed practice with documented policy; a walkthrough alone does not prove operating effectiveness |
 | Scans and penetration tests | Inspect the entity's reports for scope, frequency, tester qualifications and independence, and timely remediation of findings |
-| SOC 2® security | Common criteria CC1-CC9; distinguish design deficiencies from operating deviations |
+| SOC 2® security | Common criteria CC1-CC9; classify each finding as a design deficiency or an operating deviation (see [Evaluating SOC 2® Controls](../soc-engagements/evaluating-soc-2-controls.md)) |
 
 ---
 
