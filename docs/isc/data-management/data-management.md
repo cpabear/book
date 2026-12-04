@@ -2,7 +2,7 @@
 
 Almost every audit procedure and management decision now starts with a data set: a trial balance exported from the ledger, a list of journal entries pulled with a query, or sales figures combined from three regional systems. If the extraction misses records, or the query filters out the wrong ones, every conclusion built on that data inherits the error. That is why the ISC exam asks CPAs to understand how data is extracted, stored, structured, queried, and combined.
 
-This chapter follows data through its life: how it is extracted, where it is stored, how databases are structured, how the data life cycle is controlled, how SQL queries retrieve it (the subject of its own chapter, [SQL Queries](./sql-queries.md)), and how data from different sources is integrated. It finishes with a short note on business process models, which also have their own chapter, [Business Process Models](./business-process-models.md). The application tasks here are practical: you may be shown a database design or a SQL query and asked whether the result is reliable.
+This chapter follows data through its life: how it is extracted, where it is stored, how the data life cycle is controlled, how relational databases are structured, how SQL queries retrieve it, and how data from different sources is integrated. Relational databases and SQL queries each have their own chapter, [Relational Databases](./relational-databases.md) and [SQL Queries](./sql-queries.md), so this chapter gives an overview of each. It finishes with a short note on business process models, which also have their own chapter, [Business Process Models](./business-process-models.md). The application tasks here are practical: you may be shown a database design or a SQL query and asked whether the result is reliable.
 
 ---
 
@@ -93,33 +93,7 @@ Disposition is the stage most often neglected. Deleting a file usually removes o
 
 ## Relational Database Structure
 
-A **relational database** stores data in **tables** (also called relations). Each table has **rows** (records) and **columns** (fields), and tables are linked through shared key values. The blueprint asks you to examine a database to see whether it applies integrity rules, uses a data dictionary, and normalizes its data.
-
-### Data Integrity Rules
-
-| Integrity Type | Rule | Example |
-|---|---|---|
-| **Entity integrity** | Every table has a **primary key** (the column that uniquely identifies each row), and no primary key value may be null (empty) or duplicated | Every row in the Customers table has a unique, non-null CustomerID |
-| **Referential integrity** | Every **foreign key** value must match a primary key value in the related table (or be null, if allowed) | Every CustomerID in the Orders table must exist in the Customers table |
-| **Domain integrity** | Values in a column must fit the column's data type, format, and allowed values | An InvoiceDate column holds only valid dates; a State column holds only valid two-letter codes |
-
-Referential integrity is the one that most often matters in an audit. Without it, an order can point to a customer who does not exist, and a query that joins the two tables may silently drop that order.
-
-### Data Dictionary
-
-A **data dictionary** is a central record of the metadata about a database: the tables and what they hold, each column's name, data type, and constraints, the primary and foreign key relationships, valid values and business rules, and who owns each data element. For an auditor it is the map of the database: it shows what each field means, which is essential before writing or reviewing a query.
-
-### Normalization
-
-**Normalization** organizes a database to reduce redundancy and protect integrity, by splitting tables so each fact is stored in one place:
-
-| Normal Form | Rule | What It Eliminates |
-|---|---|---|
-| **First normal form (1NF)** | Each column holds a single (atomic) value; no repeating groups | Repeating groups |
-| **Second normal form (2NF)** | 1NF, and every non-key column depends on the **whole** primary key | Partial dependencies |
-| **Third normal form (3NF)** | 2NF, and every non-key column depends **only** on the primary key, not on another non-key column | Transitive dependencies |
-
-**Example:** **Bear Co.**'s Employees table has the columns EmployeeID, EmployeeName, DepartmentID, and DepartmentName. DepartmentName depends on DepartmentID, not on EmployeeID, so the table is not in 3NF. If the Marketing department is renamed, every Marketing employee's row must be updated, and missing one leaves the data inconsistent. Moving DepartmentName to a separate Departments table, linked by DepartmentID, fixes the problem.
+A **relational database** stores data in **tables** of records (rows) and fields (columns), linked through **primary and foreign keys**. The blueprint asks you to examine a database's structure to see whether it applies data integrity rules (entity, referential, and domain integrity, enforced by constraints), uses a data dictionary that agrees with the schema and the data, and normalizes its data so that each fact is stored in one place. The [Relational Databases](./relational-databases.md) chapter teaches all three on a sample Bear Co. database, then works through the examination of a purchasing database with six planted problems.
 
 ---
 
@@ -163,7 +137,7 @@ A **business process model** is a diagram of the steps, decisions, documents, da
 | Storage types | Warehouses hold structured, integrated data; lakes hold raw data; marts are departmental subsets |
 | Schemas | Star schemas are denormalized and fast; snowflake schemas are normalized and use less storage |
 | Data life cycle | Creation, storage, use, archival, and disposition, each with its own controls, set through data governance and assigned to data owners |
-| Relational databases | Entity, referential, and domain integrity; a data dictionary; normalization to 3NF |
+| Relational databases | Entity, referential, and domain integrity; a data dictionary; normalization to 3NF; see [Relational Databases](./relational-databases.md) |
 | SQL | Read queries for relevance and completeness; see [SQL Queries](./sql-queries.md) |
 | Data integration | Resolve format, duplicate, quality, timing, and meaning differences, then reconcile to sources |
 | Business process models | Flowcharts, DFDs, and BPMN diagrams; look for redundancy, missing controls, and bottlenecks; see [Business Process Models](./business-process-models.md) |
@@ -174,7 +148,7 @@ A **business process model** is a diagram of the steps, decisions, documents, da
 
 1. **Bear Co.** loads its data warehouse nightly from its ERP system through an ETL process. The finance team finds the same customer listed twice under slightly different names ("Bear Co." and "Bear Company"). At which ETL step should this be fixed?
 
-2. **Polar Inc.**'s Orders table has the columns OrderID (the primary key), CustomerID, CustomerName, CustomerCity, and OrderTotal. Which normal form does the table violate, what problem can that cause, and how would you fix it?
+2. **Polar Inc.** extracts journal entries from its ERP system each night, pulling only the entries whose LastModified timestamp is later than the previous run. A batch of corrections was made by a script that did not update LastModified. What happens to those corrections, and what check would catch the problem?
 
 3. **Bear Co.** is considering a data lake alongside its data warehouse. What is the main difference between the two, and when is each more appropriate?
 
@@ -182,7 +156,7 @@ A **business process model** is a diagram of the steps, decisions, documents, da
 
 1. The **Transform** step. Transformation is where data is cleaned, standardized, and deduplicated, including matching records that refer to the same customer under different spellings.
 
-2. It violates **third normal form (3NF)**. CustomerName and CustomerCity depend on CustomerID, a non-key column, rather than on OrderID (a transitive dependency). Every order repeats the customer's details, so when a customer moves, every one of its order rows must be updated, and missing one leaves the data inconsistent. Move CustomerName and CustomerCity to a Customers table keyed by CustomerID, and keep CustomerID in Orders as a foreign key, with **referential integrity** enforced so that no order can point to a customer who does not exist.
+2. The incremental extraction **misses the corrections**, because it recognizes changed records only by their timestamp, so the warehouse keeps the uncorrected entries. A periodic **full extraction**, or a comparison of record counts and control totals (such as total debits and credits by period) between the source and the extracted data, would reveal the difference. Change data capture, which reads the database's own log of changes, would have picked the corrections up.
 
 3. A **data warehouse** holds structured data that has been cleaned and integrated before loading, which suits consistent, reliable financial reporting. A **data lake** holds raw data of any type in its native format and imposes structure only when the data is read, which suits storing large, varied data for exploratory analysis or machine learning.
 

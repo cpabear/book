@@ -46,6 +46,8 @@ Most accounting data lives in **relational databases**, which organize data into
 
 **Example:** Grizzly Inc.'s sales orders, shipments, and invoices sit in three tables linked by the order number. The auditor writes a query that joins the shipping table to the invoice table and lists shipments with no matching invoice. Each one is a possible unbilled, unrecorded sale, so the query tests the **completeness** of revenue.
 
+The ISC chapter [Relational Databases](../../isc/data-management/relational-databases.md) covers keys, integrity rules, and normalization in more depth, with an example of examining a database's structure.
+
 ### Measurement Scales
 
 The type of data determines which analyses make sense:

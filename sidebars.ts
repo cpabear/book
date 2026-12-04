@@ -373,6 +373,7 @@ const sidebars: SidebarsConfig = {
       label: "Data Management",
       items: [
         "isc/data-management/data-management",
+        "isc/data-management/relational-databases",
         "isc/data-management/sql-queries",
         "isc/data-management/business-process-models",
       ],

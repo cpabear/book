@@ -4,7 +4,7 @@ Most audit data sets start life as a query. A list of journal entries to test, a
 
 That is why the ISC blueprint includes this task at the **Application** skill level: "Examine a standard SQL query (common commands, clauses, operators, aggregate functions and string functions) to determine whether the retrieved data set is relevant and complete." You will not be asked to write a program. You will be shown a query, often with a small table of data, and asked what it returns, whether that is the population the procedure needs, and what it leaves out.
 
-This chapter teaches you to read a query the way a reviewer does. It starts with a small sample database that every example uses, so you can check each result yourself. It then works through the parts of a query in the order they matter: selecting and sorting, filtering with `WHERE`, summarizing with aggregate functions, combining tables with joins, and cleaning text with string functions. It covers the commands that change data or structure, which matter for controls, and closes with a checklist for relevance and completeness, three audit-style worked examples, and practice questions. The database concepts behind it (tables, keys, and integrity rules) are in [Data Management](./data-management.md#relational-database-structure).
+This chapter teaches you to read a query the way a reviewer does. It starts with a small sample database that every example uses, so you can check each result yourself. It then works through the parts of a query in the order they matter: selecting and sorting, filtering with `WHERE`, summarizing with aggregate functions, combining tables with joins, and cleaning text with string functions. It covers the commands that change data or structure, which matter for controls, and closes with a checklist for relevance and completeness, three audit-style worked examples, and practice questions. The database concepts behind it (tables, keys, integrity rules, and normalization) are taught in [Relational Databases](./relational-databases.md), which builds this same sample database and explains its structure; read that chapter first if primary and foreign keys are new to you.
 
 ---
 
@@ -394,7 +394,7 @@ UPDATE Customers SET CreditLimit = 75000;                         -- changes eve
 
 The second statement differs only by a missing clause, and it raises every customer's credit limit. That is one reason only database administrators, working under change control, should be able to run data changes directly in production, and why the database log should record who did.
 
-`CREATE TABLE` is where the integrity rules described in [Data Management](./data-management.md#data-integrity-rules) are switched on. Had Bear Co. defined its Invoices table like this, invoice 5007 could never have been saved:
+`CREATE TABLE` is where the integrity rules described in [Relational Databases](./relational-databases.md#data-integrity-rules) are switched on. Had Bear Co. defined its Invoices table like this, invoice 5007 could never have been saved:
 
 ```sql
 CREATE TABLE Invoices (
