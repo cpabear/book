@@ -105,6 +105,7 @@ Individual taxation follows Form 1040 from gross income to the final tax:
 - **Gross income:** wages, interest, dividends, business income, capital gains, retirement income, and the main exclusions (municipal bond interest, life insurance proceeds, gifts, and inheritances)
 - **Adjustments and deductions:** above-the-line deductions, the standard deduction, itemized deductions (including the state and local tax cap, which OBBBA raised to \$40,000 for 2025 and \$40,400 for 2026, with a phase-down at higher incomes), the charitable changes that start in 2026 (a 0.5%-of-AGI floor for itemizers and a deduction for non-itemizers), the QBI deduction, and the temporary 2025-2028 deductions for qualified tips, qualified overtime, car loan interest, and seniors
 - **Loss limitations, filing status, tax, and credits:** capital loss limits, basis limits for pass-through losses, filing status and dependents, refundable and nonrefundable credits, the net investment income tax, and estimated tax safe harbors
+- **[Review Exercise: Form 1040](./taxation-of-individuals/reviewing-form-1040.md):** two prepared 2026 returns with the software's diagnostic and validation messages, worked through to corrected gross income, AGI, taxable income, and losses, the review tasks the blueprint tests at the Analysis level
 
 ### Federal Taxation of Entities
 

@@ -2,7 +2,7 @@
 
 Deductions are where much of the planning, and much of the exam's arithmetic, happens on an individual return. They come in two layers. **Adjustments** (also called above-the-line deductions) are subtracted from gross income to reach **adjusted gross income (AGI)**, the figure that drives most floors and phase-outs later on the return. **Deductions from AGI** are then subtracted to reach taxable income: the larger of the standard deduction or itemized deductions, plus a group of deductions allowed whether or not the taxpayer itemizes, led by the qualified business income (QBI) deduction.
 
-This chapter follows that order. It reflects the One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025); its provisions with 2024 or 2025 effective dates have been eligible for REG testing since July 1, 2026. Many limits below are indexed for inflation, and the exam does not test indexed amounts, so where one helps it appears once, labeled with its year.
+This chapter follows that order. It reflects the One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025); its provisions with 2024 or 2025 effective dates have been eligible for REG testing since July 1, 2026. Many limits below are indexed for inflation, and the exam does not test indexed amounts, so where one helps it appears once, labeled with its year. [Review Exercise: Form 1040](./reviewing-form-1040.md) applies these rules to a prepared return's AGI and taxable income.
 
 ---
 

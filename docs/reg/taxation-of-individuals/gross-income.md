@@ -2,7 +2,7 @@
 
 Gross income is where every individual return begins. IRC §61 defines it as "all income from whatever source derived," so the working rule is simple: an increase in wealth is taxable unless a specific provision excludes it. That is why the exam's gross income questions are mostly about the exceptions.
 
-This chapter starts with who must file, then works through the inclusions the exam tests most, the rules for capital gains (including digital assets), the major exclusions, the doctrines that decide whose income it is and when, and the final return in the year of death. It reflects the One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025), whose provisions with 2024 or 2025 effective dates have been eligible for REG testing since July 1, 2026. Filing status and the dependency tests are covered in the next chapter, [Filing Status and Dependency](./filing-status.md).
+This chapter starts with who must file, then works through the inclusions the exam tests most, the rules for capital gains (including digital assets), the major exclusions, the doctrines that decide whose income it is and when, and the final return in the year of death. It reflects the One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025), whose provisions with 2024 or 2025 effective dates have been eligible for REG testing since July 1, 2026. Filing status and the dependency tests are covered in the next chapter, [Filing Status and Dependency](./filing-status.md). [Review Exercise: Form 1040](./reviewing-form-1040.md) applies these rules to a prepared return and its source documents.
 
 ---
 

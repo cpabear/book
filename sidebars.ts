@@ -251,6 +251,7 @@ const sidebars: SidebarsConfig = {
         "reg/taxation-of-individuals/loss-limitations",
         "reg/taxation-of-individuals/tax-computation-and-credits",
         "reg/taxation-of-individuals/other-individual-taxes",
+        "reg/taxation-of-individuals/reviewing-form-1040",
       ],
     },
     {
