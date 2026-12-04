@@ -369,6 +369,7 @@ const sidebars: SidebarsConfig = {
       items: [
         "isc/data-management/data-management",
         "isc/data-management/sql-queries",
+        "isc/data-management/business-process-models",
       ],
     },
     {

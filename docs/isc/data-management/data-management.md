@@ -2,7 +2,7 @@
 
 Almost every audit procedure and management decision now starts with a data set: a trial balance exported from the ledger, a list of journal entries pulled with a query, or sales figures combined from three regional systems. If the extraction misses records, or the query filters out the wrong ones, every conclusion built on that data inherits the error. That is why the ISC exam asks CPAs to understand how data is extracted, stored, structured, queried, and combined.
 
-This chapter follows data through its life: how it is extracted, where it is stored, how databases are structured, how the data life cycle is controlled, how SQL queries retrieve it (the subject of its own chapter, [SQL Queries](./sql-queries.md)), and how data from different sources is integrated. It finishes with business process models. The application tasks here are practical: you may be shown a database design or a SQL query and asked whether the result is reliable.
+This chapter follows data through its life: how it is extracted, where it is stored, how databases are structured, how the data life cycle is controlled, how SQL queries retrieve it (the subject of its own chapter, [SQL Queries](./sql-queries.md)), and how data from different sources is integrated. It finishes with a short note on business process models, which also have their own chapter, [Business Process Models](./business-process-models.md). The application tasks here are practical: you may be shown a database design or a SQL query and asked whether the result is reliable.
 
 ---
 
@@ -151,17 +151,7 @@ Integration can be done by **ETL** into a central repository (the most common ap
 
 ## Business Process Models
 
-A **business process model** is a diagram of the steps, decisions, data flows, and people in a process. The blueprint asks you to investigate one and identify improvements.
-
-| Model Type | What It Shows | Typical Use |
-|---|---|---|
-| **Flowchart** | The sequence of steps, decision points, and document flows | Documenting transaction processing and control points |
-| **Data flow diagram (DFD)** | How data moves among sources, processes, data stores, and destinations | Understanding inputs, outputs, and transformations |
-| **BPMN diagram** | A process in Business Process Model and Notation, a standard notation of events, activities, gateways, and flows | Detailed modeling in a widely shared standard |
-
-When reading a model, look for **redundant steps** that add no value, **manual steps** that could be automated, **missing controls** where an approval, validation, or reconciliation should occur, **bottlenecks** where work queues up, and **unnecessary handoffs** between people or systems, each of which adds delay and a chance for error.
-
-**Example:** **Illini Entertainment**'s accounts payable model shows a clerk typing each vendor invoice into a spreadsheet, and a second clerk re-entering it from the spreadsheet into the ERP system. The double entry adds cost and error without adding control. Entering invoices directly in the ERP system, or capturing them with automated invoice processing, removes the redundant step.
+A **business process model** is a diagram of the steps, decisions, documents, data, and people in a process. The blueprint names three notations: flowcharts, which show the sequence of steps and decisions; data flow diagrams (DFDs), which show how data moves among sources, processes, and data stores; and diagrams in Business Process Model and Notation (BPMN), which show the work of each role in its own lane. It asks you to investigate a model for improvements, such as redundant or re-keyed steps, missing controls, bottlenecks, and duties that should be separated. The [Business Process Models](./business-process-models.md) chapter explains each notation, gives a checklist for reading a model, and works a purchase-to-pay case from the documented process through a walkthrough to an improved design.
 
 ---
 
@@ -176,7 +166,7 @@ When reading a model, look for **redundant steps** that add no value, **manual s
 | Relational databases | Entity, referential, and domain integrity; a data dictionary; normalization to 3NF |
 | SQL | Read queries for relevance and completeness; see [SQL Queries](./sql-queries.md) |
 | Data integration | Resolve format, duplicate, quality, timing, and meaning differences, then reconcile to sources |
-| Business process models | Flowcharts, DFDs, and BPMN diagrams; look for redundancy, missing controls, and bottlenecks |
+| Business process models | Flowcharts, DFDs, and BPMN diagrams; look for redundancy, missing controls, and bottlenecks; see [Business Process Models](./business-process-models.md) |
 
 ---
 

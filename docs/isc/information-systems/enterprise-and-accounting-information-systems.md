@@ -2,7 +2,7 @@
 
 A sale at a modern company does not get typed into a journal. Someone enters an order, and the system takes it from there: it checks credit, reserves inventory, triggers shipping, creates an invoice, and posts revenue, receivables, and cost of goods sold to the general ledger. The systems that do this work are **enterprise resource planning (ERP) systems** and **accounting information systems (AIS)**. Because so much of the accounting happens inside them, a CPA has to understand how they are built, what other systems feed them, and which controls keep their processing complete and accurate.
 
-This chapter describes ERP systems and the business processes an AIS supports, then the other systems that exchange data with them, including electronic data interchange and blockchain. It then covers controls over processing integrity, how to reconcile an actual process to its documentation, and ways to improve an AIS. The exam tests this topic at all three skill levels ISC uses, from summarizing what these systems do up to detecting processing integrity deficiencies in a SOC 2® engagement.
+This chapter describes ERP systems and the business processes an AIS supports, then the other systems that exchange data with them, including electronic data interchange and blockchain. It then covers controls over processing integrity, summarizes how an actual process is reconciled to its documentation (taught in full in [Business Process Models](../data-management/business-process-models.md)), and describes ways to improve an AIS. The exam tests this topic at all three skill levels ISC uses, from summarizing what these systems do up to detecting processing integrity deficiencies in a SOC 2® engagement.
 
 ---
 
@@ -127,21 +127,7 @@ The service auditor looks for two kinds of problems. A **design deficiency** exi
 
 ## Reconciling Actual Processes to Documented Procedures
 
-Organizations document their processes in three common forms: **flowcharts**, which show the steps, decision points, and document flows; **business process diagrams**, often drawn in the standard Business Process Model and Notation (BPMN); and **narratives**, which describe the steps, controls, and people in words. The blueprint asks you to reconcile what actually happens in a key process to what the documentation says should happen.
-
-The tool for this is a **walkthrough**. The auditor typically:
-
-1. Selects one transaction from the process.
-2. Traces it from initiation through processing, recording, and reporting.
-3. Asks the people who perform each step what they do and which controls they apply, and inspects the evidence.
-4. Compares each observed step, document, and tool with the documented procedure.
-5. Notes where they differ.
-
-Differences come in three kinds. The process may skip or alter a documented control (a deviation). The documentation may lack a control the process needs (a design gap). Or the process may have changed without approval, so the documentation is simply out of date.
-
-**Example:** During a walkthrough of **Bear Co.**'s purchasing process, the auditor watches a purchasing agent approve a \$7,500 order on her own authority, even though the flowchart requires a manager's approval for orders over \$5,000. That is a deviation from a documented control. The auditor also notices that neither the flowchart nor the actual process compares vendor invoices with receiving reports before payment, so Bear Co. could pay for goods it never received. That is a design gap.
-
-A walkthrough shows how a process works and whether a control has been implemented. It does not, by itself, show that the control operated throughout a period; that takes testing a sample over the period. The [Data Management](../data-management/data-management.md) chapter covers how to read a business process model to find improvements.
+Organizations document their processes as **flowcharts**, **business process diagrams** (often in the standard Business Process Model and Notation, BPMN), and **narratives** that describe the steps, controls, and people in words, and the blueprint asks you to reconcile what actually happens in a key process to what that documentation says. The tool is a **walkthrough**: trace a transaction from initiation through processing, recording, and reporting, and compare each observed step, document, person, and tool with the documentation. Each difference is then sorted as out-of-date documentation, an inefficient step, a control missing from the design, or a documented control that was not performed (a deviation), and a walkthrough shows only that a control is implemented, not that it operated throughout a period. The [Business Process Models](../data-management/business-process-models.md#reconciling-the-observed-process-to-the-documented-process) chapter explains the method and works a full purchase-to-pay case.
 
 ---
 
@@ -157,6 +143,8 @@ The blueprint also asks you to determine changes that would improve how an AIS p
 
 **System changes** such as upgrading or replacing an AIS can improve integration and automate controls. They also bring conversion risk, which the [Change Management](./change-management.md) chapter covers.
 
+Often the cheapest improvement is none of these: removing a step that adds nothing, or turning on features the ERP system already has, such as automatic matching and workflow approval. The [Polar Inc. case](../data-management/business-process-models.md#case-polar-inc-purchase-to-pay) in Business Process Models compares RPA, ERP configuration, and outsourcing for an accounts payable process, with their costs and the controls each needs.
+
 ---
 
 ## Summary
@@ -168,7 +156,7 @@ The blueprint also asks you to determine changes that would improve how an AIS p
 | Interacting systems | EDI, blockchain, banks, e-commerce, and other systems connect through interfaces that need completeness and accuracy controls |
 | Processing integrity | Input, processing, and output controls; in SOC 2®, criteria PI1.1-PI1.5 |
 | Design vs. operation | A design deficiency fails even if performed perfectly; an operating deviation is a good control not performed as designed |
-| Walkthroughs | Trace one transaction and compare each step with the documentation |
+| Walkthroughs | Trace a transaction, compare each step with the documentation, and classify the differences; see [Business Process Models](../data-management/business-process-models.md) |
 | Improving an AIS | RPA, outsourcing, and system changes, each with its own control needs |
 
 ---
