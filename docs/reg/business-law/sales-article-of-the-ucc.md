@@ -8,19 +8,22 @@ When a contract mixes goods and services, courts apply the **predominant purpose
 
 > **Example:** Panda Industries hires a contractor to supply and install a custom HVAC system. If the unit is the main thing Panda is paying for and installation is incidental, the UCC applies. If the job is mostly skilled labor with a modest amount of equipment, common law applies.
 
+The **2022 amendments** to the UCC, now adopted by most states, soften the all-or-nothing result for these **hybrid transactions**. If the goods predominate, Article 2 still governs the whole contract. If the services predominate, the Article 2 rules that relate mainly to the goods still apply to the goods part of the deal. In the HVAC example, the UCC warranties would cover the unit itself even if the installation work predominates.
+
 ### Merchants
 
 A **merchant** is a party who deals in goods of the kind sold or who holds itself out as having special knowledge or skill about them. Several Article 2 rules apply only to merchants:
 
 | Rule | Merchant | Non-Merchant |
 |---|---|---|
-| **Good faith** | Honesty in fact **and** reasonable commercial standards of fair dealing | Honesty in fact |
 | **Firm offer** | A signed written offer can be irrevocable without consideration | Does not apply |
 | **Additional terms in an acceptance** | Become part of the contract between merchants, unless an exception applies | Are only proposals |
 | **Written confirmation** | Can satisfy the Statute of Frauds against a merchant who receives it and does not object | Does not apply |
 | **Implied warranty of merchantability** | Given by a merchant seller | Not given |
 
 Bear Co., a dealer in office furniture, is a merchant when it sells desks. When it sells its old delivery van, it is likely not a merchant for that sale, because it does not deal in vehicles.
+
+Every party to a sales contract, merchant or not, must act in **good faith**, which the current UCC defines as honesty in fact and the observance of reasonable commercial standards of fair dealing. (Older versions applied the fair-dealing part only to merchants, and a few states still do.)
 
 ---
 
@@ -128,6 +131,7 @@ Unless the parties agree otherwise, the seller's basic duty is to make the goods
 |---|---|
 | **Shipment contract** | The seller delivers the goods to the **carrier** |
 | **Destination contract** | The goods are **tendered at the destination** |
+| **Goods held by a bailee**, such as a warehouse, to be picked up without being moved | The buyer receives a **negotiable document of title** covering the goods, or the bailee **acknowledges** the buyer's right to them |
 | **No carrier, merchant seller** | The buyer **receives** the goods |
 | **No carrier, non-merchant seller** | The seller **tenders** delivery (makes the goods available) |
 
@@ -231,6 +235,8 @@ When the **seller** breaches or repudiates, the buyer may:
 | **Recover damages for accepted goods** | For accepted goods that are defective, the loss resulting in the ordinary course from the breach, such as the difference in value |
 | **Specific performance or replevin** | Specific performance when the goods are **unique**; replevin of identified goods when the buyer cannot cover |
 
+> **Example:** Grizzly Inc. contracts to buy 1,000 units from Panda Industries at \$10 each (\$10,000). Panda fails to deliver, and Grizzly promptly buys the same units elsewhere for \$12 each (\$12,000), paying \$300 in extra shipping. Grizzly's cover damages are \$2,000 (\$12,000 minus \$10,000) plus \$300 of incidental damages, or \$2,300. Grizzly can also recover consequential damages, such as profits lost on resales, that Panda had reason to know about and that Grizzly could not reasonably have avoided.
+
 The perfect tender rule is softened by the seller's **right to cure**. If the buyer rejects nonconforming goods before the time for performance has expired, the seller may notify the buyer and deliver conforming goods within the contract period.
 
 :::note[Perfect Tender Versus Substantial Performance]
@@ -266,7 +272,7 @@ The rule protects only a buyer in the ordinary course. A buyer who knows the mer
 
 | Topic | Key Rule |
 |---|---|
-| Scope | Sales of goods; predominant purpose test for mixed contracts |
+| Scope | Sales of goods; predominant purpose test for mixed contracts, with goods-related rules still applying to the goods part under the 2022 amendments |
 | Merchant rules | Firm offers, additional terms, written confirmations, merchantability |
 | Open terms | Contract can form without price or delivery terms; quantity is generally required |
 | Firm offer | Merchant, signed writing, assurance; at most 3 months |
@@ -274,7 +280,7 @@ The rule protects only a buyer in the ordinary course. A buyer who knows the mer
 | Modification | No new consideration needed if made in good faith |
 | Statute of Frauds | \$500 or more; SWAP exceptions |
 | Statute of limitations | 4 years from breach; may be shortened to 1 year |
-| Risk of loss | Shipment: at carrier; destination: on tender there; no carrier: merchant on receipt, non-merchant on tender |
+| Risk of loss | Shipment: at carrier; destination: on tender there; bailee: on the document or acknowledgment; no carrier: merchant on receipt, non-merchant on tender |
 | Warranties | Express, title, merchantability (merchants), fitness (any seller) |
 | Perfect tender | Buyer may reject for any nonconformity, subject to the seller's right to cure |
 | Entrusting | Buyer in the ordinary course takes the entruster's title |

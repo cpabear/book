@@ -2,7 +2,7 @@
 
 ## Introduction
 
-A creditor who lends money wants two kinds of protection: someone else to pay if the debtor does not, and property it can take if the debt goes unpaid. The first comes from **sureties and guarantors**, and the second from a **security interest** under Article 9 of the Uniform Commercial Code (UCC). When a debtor cannot pay its creditors at all, **federal bankruptcy law** decides how its property is divided and which debts survive. This chapter covers those three areas in that order: the rights and duties of sureties, attaching and perfecting a security interest, and how bankruptcy works.
+A creditor who lends money wants two kinds of protection: someone else to pay if the debtor does not, and property it can take if the debt goes unpaid. The first comes from **sureties and guarantors**, and the second from a **security interest** under Article 9 of the Uniform Commercial Code (UCC). When a debtor cannot pay its creditors at all, **federal bankruptcy law** decides how its property is divided and which debts survive. This chapter covers those three areas in that order: the rights and duties of sureties, attaching, perfecting, and enforcing a security interest, and how bankruptcy works.
 
 ---
 
@@ -67,7 +67,7 @@ A security interest **attaches**, meaning it becomes enforceable against the deb
 
 1. The secured party has given **value** (for example, made the loan).
 2. The debtor has **rights in the collateral**.
-3. The debtor has authenticated (signed) a **security agreement** that describes the collateral, or the secured party has **possession** or **control** of the collateral.
+3. The debtor has **signed** a **security agreement** that describes the collateral, or the secured party has **possession** or **control** of the collateral. An electronic signature on an electronic record counts.
 
 ### Perfection
 
@@ -77,8 +77,10 @@ A security interest **attaches**, meaning it becomes enforceable against the deb
 |---|---|
 | **Filing a financing statement** | The most common method; works for most collateral, including inventory, equipment, and accounts receivable |
 | **Possession** | Available for tangible collateral such as goods and instruments; the only method for money |
-| **Control** | The only method for deposit accounts as original collateral; also available for investment securities |
-| **Automatic perfection** | A PMSI in **consumer goods** is perfected as soon as it attaches, with no filing |
+| **Control** | The only method for deposit accounts as original collateral; also available for investment securities and for the digital assets described below |
+| **Automatic perfection** | A PMSI in **consumer goods** is perfected as soon as it attaches, with no filing (except for cars and other goods covered by a certificate of title, where the lien is noted on the title) |
+
+The **2022 amendments** to the UCC, now adopted by most states, bring certain digital assets into this framework. They replace the old term "authenticate" with "sign" throughout Article 9 and add **Article 12** for **controllable electronic records**, such as bitcoin and similar cryptocurrencies. These cannot be held physically, so **control** (the exclusive power to use and transfer the record) takes the place of possession. A security interest in a controllable electronic record can be perfected by filing or by control, and a secured party with control has priority over one that only filed.
 
 :::tip[Exam Tip]
 
@@ -95,8 +97,17 @@ When two or more creditors claim the same collateral, these rules decide who is 
 3. **Between two unperfected interests**, the first to **attach** wins.
 4. **PMSI exceptions:** a PMSI in **inventory** beats an earlier perfected interest if it is perfected when the debtor receives the goods and the PMSI holder notifies the earlier secured party. A PMSI in other goods, such as **equipment**, beats an earlier interest if it is perfected within **20 days** after the debtor receives the goods.
 5. **Buyers in the ordinary course of business** take goods free of a security interest created by the seller, even a perfected one.
+6. **Consumer-to-consumer buyers** take consumer goods free of a PMSI that was perfected automatically, if they buy for their own personal use without knowing of the security interest. The secured party can prevent this only by filing.
 
 > **Example:** Kodiak Inc. borrows from Bank A, which files a UCC-1 on January 1, and from Bank B, which files on March 1. Both loans are secured by the same equipment, and neither is a PMSI. Bank A has priority because it filed first.
+
+### Default
+
+When the debtor defaults, the secured party may take possession of the collateral, without going to court if it can do so **without a breach of the peace**. It may then sell or otherwise dispose of the collateral in a **commercially reasonable** manner after giving the debtor reasonable notice. The proceeds pay, in order, the costs of repossession and sale, the secured debt, and any junior security interests. The debtor gets any **surplus** and owes any **deficiency**. Until the collateral is sold, the debtor may **redeem** it by paying the entire debt plus the secured party's expenses.
+
+Instead of selling, the secured party may propose to keep the collateral in full or partial satisfaction of the debt (**strict foreclosure**). Keeping it in full satisfaction goes ahead unless the debtor objects within 20 days; keeping it in partial satisfaction requires the debtor's agreement. For consumer goods, a creditor that has been paid **60%** of the price or loan must sell the collateral within 90 days after taking possession rather than keep it.
+
+> **Example:** Grizzly Inc. defaults on a \$50,000 loan secured by equipment. The bank repossesses the equipment peacefully and sells it at a properly advertised auction for \$35,000, spending \$5,000 on repossession and sale. The bank applies \$30,000 to the loan, and Grizzly still owes a \$20,000 deficiency.
 
 ---
 
@@ -107,12 +118,12 @@ When two or more creditors claim the same collateral, these rules decide who is 
 | Type of Petition | Who Files | Requirements |
 |---|---|---|
 | **Voluntary** | The debtor | Available under Chapters 7, 11, and 13; the debtor need not be insolvent |
-| **Involuntary** | Creditors | Available only under Chapters 7 and 11; the debtor must generally be failing to pay its debts as they come due |
+| **Involuntary** | Creditors | Available only under Chapters 7 and 11, and not against a farmer or a nonprofit corporation; the debtor must generally be failing to pay its debts as they come due |
 
 For an **involuntary petition**:
 
 - If the debtor has **12 or more** creditors, at least **3** must join, holding unsecured claims that together total at least a minimum amount.
-- If the debtor has **fewer than 12** creditors, **1** creditor holding at least that minimum may file.
+- If the debtor has **fewer than 12** creditors, **1** or more creditors whose claims total at least that minimum may file.
 
 The minimum is adjusted every three years for inflation; for cases filed on or after April 1, 2025, it is \$21,050. Individual debtors must also complete **credit counseling** within the 180 days before filing.
 
@@ -122,11 +133,11 @@ Filing a petition creates an **automatic stay** that immediately halts most coll
 
 ### The Three Main Chapters
 
-**Chapter 7 (liquidation).** A **trustee** collects the debtor's nonexempt property, sells it, and distributes the proceeds to creditors in the order of priority below. An individual debtor keeps **exempt property** (such as a homestead exemption, household goods, and tools of the trade) and usually receives a **discharge** of most remaining debts. Under the **Bankruptcy Abuse Prevention and Consumer Protection Act of 2005 (BAPCPA)**, an individual whose income is above the state median must pass a **means test**. A debtor who can afford to repay a meaningful part of the debts is presumed to be abusing Chapter 7 and is generally steered to Chapter 13.
+**Chapter 7 (liquidation).** A **trustee** collects the debtor's nonexempt property, sells it, and distributes the proceeds to creditors in the order of priority below. An individual debtor keeps **exempt property** (such as a homestead exemption, household goods, and tools of the trade) and usually receives a **discharge** of most remaining debts. Under the **Bankruptcy Abuse Prevention and Consumer Protection Act of 2005 (BAPCPA)**, an individual with primarily consumer debts whose income is above the state median must pass a **means test**. A debtor who can afford to repay a meaningful part of the debts is presumed to be abusing Chapter 7 and is generally steered to Chapter 13.
 
 **Chapter 11 (reorganization).** Used mainly by businesses to restructure their debts while continuing to operate. The debtor usually stays in control as **debtor in possession**. A **plan of reorganization** must be proposed and confirmed by the court. Small businesses can use a simpler version under **Subchapter V**.
 
-**Chapter 13 (adjustment of debts of an individual).** Available only to **individuals with regular income** whose debts fall under limits that are adjusted every three years. The debtor keeps its property and pays creditors under a **3- to 5-year plan**.
+**Chapter 13 (adjustment of debts of an individual).** Available only to **individuals with regular income** whose debts fall under limits that are adjusted every three years. The debtor keeps their property and pays creditors from future income under a **3- to 5-year plan**.
 
 ### Distribution of the Debtor's Property
 
@@ -147,7 +158,7 @@ The wage cap, like other bankruptcy dollar amounts, is adjusted every three year
 
 ### Discharge
 
-A **discharge** releases the debtor from personal liability for most debts that arose before the case. Some debts are **not dischargeable**, including:
+A **discharge** releases the debtor from personal liability for most debts that arose before the case. In Chapter 7, only **individuals** receive a discharge; a corporation or partnership is liquidated and simply goes out of business with its unpaid debts. Some debts are **not dischargeable**, including:
 
 - **Domestic support obligations**
 - Most **student loans**, unless repaying them would impose an undue hardship
@@ -180,8 +191,9 @@ The trustee can recover certain transfers the debtor made before filing:
 | Attachment | Value, rights in the collateral, and a signed security agreement (or possession or control) |
 | Perfection | Filing, possession, control, or automatic (PMSI in consumer goods) |
 | Priority | Perfected beats unperfected; first to file or perfect; PMSI exceptions |
+| Default | Peaceful repossession; commercially reasonable sale; debtor gets the surplus and owes the deficiency |
 | Automatic stay | Halts most collection actions on filing |
-| Chapter 7 | Liquidation; means test for above-median individual debtors |
+| Chapter 7 | Liquidation; means test for above-median individual consumer debtors; discharge for individuals only |
 | Chapter 11 | Reorganization; debtor in possession |
 | Chapter 13 | Individuals with regular income; 3- to 5-year plan |
 | Nondischargeable debts | Support obligations, most student loans, recent taxes, fraud, willful injury |

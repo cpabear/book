@@ -8,7 +8,7 @@ REG tests S corporations from start to finish: who can be a shareholder, how the
 
 - **Owners:** Shareholders.
 - **Liability:** Shareholders generally have limited liability.
-- **Federal return:** **Form 1120-S**.
+- **Federal return:** **Form 1120-S**, due the 15th day of the 3rd month after year end (March 15 for a calendar-year corporation), with a six-month extension available.
 - **Tax character:** Pass-through, with items reported to shareholders on **Schedule K-1**.
 
 ---
@@ -100,7 +100,9 @@ The S corporation computes its income much like a partnership. Items that need n
 
 Each shareholder reports a **pro rata share** of each item, based on the percentage of stock owned and the number of days it was held during the year.
 
-> **Example:** Polar Co., an S corporation with two equal shareholders, has \$300,000 of ordinary business income and \$40,000 of long-term capital gain. Each shareholder reports \$150,000 of ordinary income and \$20,000 of long-term capital gain.
+> **Example:** Polar Co., an S corporation with two equal shareholders, has \$900,000 of sales, \$350,000 of cost of goods sold, \$200,000 of salaries (including reasonable compensation of \$60,000 paid to each shareholder), \$50,000 of depreciation, a \$40,000 long-term capital gain, \$10,000 of charitable contributions, and a \$2,000 penalty. Ordinary business income is \$900,000 - \$350,000 - \$200,000 - \$50,000 = **\$300,000**. The capital gain and the contributions are separately stated, and the penalty is nondeductible. Each shareholder reports \$150,000 of ordinary income, \$20,000 of long-term capital gain, and \$5,000 of charitable contributions on the K-1, plus \$60,000 of wages on a W-2. Each shareholder's \$1,000 share of the penalty reduces stock basis but is never deducted.
+
+When you review a draft Form 1120-S, look for three kinds of misclassification: an item with its own shareholder-level limit (a charitable contribution, a capital loss, §179 expense) netted into ordinary income; a nondeductible item (a penalty, the disallowed half of meals) deducted; and a distribution to shareholders deducted as if it were salary. Shareholder wages belong in ordinary income; distributions never do.
 
 An S corporation usually pays no federal income tax. The exceptions apply to former C corporations: a **built-in gains tax** on appreciation that existed at conversion and is recognized within five years, and a tax on **excess net passive income** when C corporation E&P remains.
 

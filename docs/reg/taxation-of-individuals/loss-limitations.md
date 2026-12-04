@@ -67,6 +67,8 @@ A loss that passes the basis test is next limited to the amount the taxpayer has
 
 Other **nonrecourse** debt does not count. That is the usual gap between basis and at risk: a partner's share of the partnership's nonrecourse debt adds to basis but not to the amount at risk.
 
+> **Example:** Nora contributes \$20,000 cash to Grizzly Partners, which buys equipment with a nonrecourse loan; Nora's share of the loan is \$30,000. Her basis is \$50,000, but she has only \$20,000 at risk. If the partnership allocates her a \$35,000 loss, all of it clears the basis hurdle, but the at-risk rule allows only **\$20,000**. The other \$15,000 is suspended until her amount at risk increases.
+
 ### Hurdle 3: Passive Activity Losses (§469)
 
 A **passive activity** is a trade or business in which the taxpayer does not **materially participate**, plus (generally) any rental activity. Losses from passive activities can offset only **passive income**. Unused passive losses are suspended and carried forward.
@@ -89,7 +91,7 @@ The 500-hour test is the one most often tested. A question that says the taxpaye
 
 #### The \$25,000 Rental Real Estate Allowance
 
-An individual who **actively participates** in a rental real estate activity (a lower bar than material participation, met by approving tenants and setting rents) may deduct up to **\$25,000** of rental losses against nonpassive income each year. The allowance shrinks by 50% of modified AGI over \$100,000 and is gone at \$150,000. These amounts are fixed by statute. An MFS filer who lived with his or her spouse at any time during the year gets no allowance.
+An individual who owns at least 10% of a rental real estate activity and **actively participates** in it (a lower bar than material participation, met by approving tenants and setting rents) may deduct up to **\$25,000** of rental losses against nonpassive income each year. The allowance shrinks by 50% of modified AGI over \$100,000 and is gone at \$150,000. These amounts are fixed by statute. An MFS filer who lived with his or her spouse at any time during the year gets no allowance.
 
 > **Example:** Sam actively participates in a rental property that produces a \$30,000 loss, and Sam's modified AGI is \$120,000. The allowance is reduced by 50% × (\$120,000 - \$100,000) = \$10,000, leaving \$15,000. Sam deducts **\$15,000** and suspends the other \$15,000.
 
@@ -99,7 +101,7 @@ When a taxpayer sells his or her **entire interest** in a passive activity to an
 
 ### Hurdle 4: Excess Business Loss (§461(l))
 
-After the first three hurdles, a noncorporate taxpayer's **net business losses** for the year (business deductions minus business income and gains, combined across all businesses) are deductible only up to an indexed threshold. The excess is disallowed for the year and carries forward as part of the taxpayer's **net operating loss**. The One Big Beautiful Bill Act (OBBBA, P.L. 119-21) made this limit permanent (it was already scheduled to run through 2028) and reset the threshold to a lower base starting in 2026. For 2026, the threshold is \$256,000 (\$512,000 MFJ).
+After the first three hurdles, a noncorporate taxpayer's **net business losses** for the year (business deductions minus business income and gains, combined across all businesses; wages do not count as business income) are deductible only up to an indexed threshold. The excess is disallowed for the year and carries forward as part of the taxpayer's **net operating loss**. The One Big Beautiful Bill Act (OBBBA, P.L. 119-21) made this limit permanent (it was already scheduled to run through 2028) and reset the threshold to a lower base starting in 2026. For 2026, the threshold is \$256,000 (\$512,000 MFJ).
 
 > **Example:** In 2026, Morgan and Casey file jointly. After the basis, at-risk, and passive limits, Morgan has an \$800,000 net loss from a partnership in which Morgan materially participates, and the couple has no other business income. The excess business loss is \$800,000 - \$512,000 = **\$288,000**. They deduct \$512,000 in 2026, and the \$288,000 becomes an NOL carryforward.
 
@@ -138,7 +140,7 @@ A **wash sale** occurs when a taxpayer sells stock or securities at a loss and a
 | Holding period | The holding period of the shares sold tacks on to the replacement shares |
 | Scope | Applies only to losses, not gains, and not to a dealer's sales in the ordinary course of business |
 
-> **Example:** On November 10, Jordan sells 100 shares of XYZ Corp. stock at a \$4,000 loss. On November 28, Jordan buys 100 shares of XYZ Corp. for \$6,000. The \$4,000 loss is disallowed, and Jordan's basis in the new shares is \$6,000 + \$4,000 = **\$10,000**.
+> **Example:** On November 10, Jordan sells 100 shares of Panda Industries stock at a \$4,000 loss. On November 28, Jordan buys 100 shares of Panda Industries for \$6,000. The \$4,000 loss is disallowed, and Jordan's basis in the new shares is \$6,000 + \$4,000 = **\$10,000**.
 
 The statute covers "stock or securities." Under current law, no statute or guidance extends it to digital assets such as bitcoin that are not securities, so a taxpayer may sell such an asset at a loss and buy it back right away and still deduct the loss.
 

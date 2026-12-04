@@ -37,11 +37,11 @@ Land is never depreciable.
 | 15- and 20-year property | **150% declining balance**, switching to straight-line |
 | 27.5- and 39-year real property | **Straight-line** |
 
-On the exam, you will usually be given a MACRS percentage table. The first-year rate for 5-year property under the half-year convention, for example, is 20%.
+On the exam, you will usually be given a MACRS percentage table. The first-year rate for 5-year property under the half-year convention, for example, is 20%: the 200% declining balance rate of 2 ÷ 5 = 40%, for half a year.
 
 ### The Alternative Depreciation System
 
-**ADS** uses the **straight-line method** over longer recovery periods. It is **required** for listed property used 50% or less for business, property used mainly outside the United States, and property financed with tax-exempt bonds, and a taxpayer may elect it for any class of property. ADS is also used to compute earnings and profits.
+**ADS** uses the **straight-line method** over longer recovery periods. It is **required** for listed property used 50% or less for business, property used mainly outside the United States, property financed with tax-exempt bonds, and the buildings and QIP of a real property business that elects out of the business interest limit. A taxpayer may also elect it for any class of property. ADS is also used to compute earnings and profits.
 
 | Property | ADS Recovery Period |
 |---|---|
@@ -66,12 +66,14 @@ The default for personal property. Every asset placed in service or disposed of 
 The mid-quarter convention replaces the half-year convention for **all** personal property placed in service during the year if **more than 40%** of the year's depreciable basis in that property was placed in service in the **last quarter**. Each asset is then treated as placed in service at the midpoint of its quarter, so an asset placed in service in the first quarter gets 10.5 months of depreciation, and one placed in service in the fourth quarter gets only 1.5 months. Property expensed under Section 179 is left out of the 40% test.
 
 > **Example:** Kodiak Inc. places \$30,000 of equipment in service in March and \$50,000 in November. Because \$50,000 ÷ \$80,000 = 62.5% of the year's basis was placed in service in the fourth quarter, more than 40%, the mid-quarter convention applies to **both** purchases.
+>
+> If Kodiak elects out of bonus depreciation and the equipment is 7-year property (a 200% declining balance rate of 2 ÷ 7), the March purchase gets 10.5 months and the November purchase 1.5 months: \$30,000 × 2/7 × 10.5/12 = \$7,500, plus \$50,000 × 2/7 × 1.5/12 = \$1,786, for a total of **\$9,286**. The half-year convention would have allowed \$80,000 × 2/7 × 6/12 = \$11,429.
 
 ### Mid-Month Convention
 
 Real property (27.5-year and 39-year) uses the **mid-month** convention: the property is treated as placed in service, or disposed of, in the middle of the month.
 
-> **Example:** Panda Industries places a commercial building in service on March 8. Under the mid-month convention, depreciation begins in mid-March, so the first year includes 9.5 months (half of March plus April through December).
+> **Example:** Panda Industries places a commercial building in service on March 8. Under the mid-month convention, depreciation begins in mid-March, so the first year includes 9.5 months (half of March plus April through December). If the building cost \$390,000 (not counting the land), a full year's depreciation is \$390,000 ÷ 39 = \$10,000, and the first year's is \$10,000 × 9.5/12 = **\$7,917**.
 
 ---
 
@@ -79,9 +81,9 @@ Real property (27.5-year and 39-year) uses the **mid-month** convention: the pro
 
 ### The Rule
 
-**Bonus depreciation** (§168(k)), also called the special depreciation allowance, lets a business deduct a percentage of an eligible asset's cost in the year it is placed in service, before regular MACRS depreciation. OBBBA restored a **permanent 100%** rate for property **acquired after January 19, 2025**. Property counts as acquired before that date if a written binding contract for it existed before January 20, 2025.
+**Bonus depreciation** (§168(k)), also called the special depreciation allowance, lets a business deduct a percentage of an eligible asset's cost in the year it is placed in service, before regular MACRS depreciation. OBBBA restored a **permanent 100%** rate for property **acquired after January 19, 2025**. Property counts as acquired before that date if a written binding contract for it was entered into before January 20, 2025.
 
-Property acquired **before** January 20, 2025 stays on the old phase-down schedule: 40% if placed in service in 2025, 20% in 2026, and nothing after that. For the first tax year ending after January 19, 2025, a taxpayer may also elect a reduced 40% rate on new property.
+Property acquired **before** January 20, 2025 stays on the old phase-down schedule: 40% if placed in service in 2025, 20% in 2026, and nothing after that. For the first tax year ending after January 19, 2025, a taxpayer may also elect a reduced 40% rate on property acquired after January 19, 2025.
 
 Bonus depreciation applies automatically. A taxpayer that does not want it must **elect out** for an entire class of property for the year (for example, all 5-year property).
 
@@ -92,7 +94,7 @@ Bonus depreciation applies automatically. A taxpayer that does not want it must 
 - Off-the-shelf computer software
 - **Used** property, if the taxpayer did not use it before and did not buy it from a related party
 
-Buildings themselves (27.5-year and 39-year property) are not eligible. OBBBA added a separate, elective 100% allowance for **qualified production property**: the part of a new nonresidential building used directly in manufacturing, production, or refining, if construction begins after January 19, 2025 and before 2029. Offices and other non-production space in the building do not qualify, and the deduction is recaptured if the use changes within 10 years.
+Buildings themselves (27.5-year and 39-year property) are not eligible. OBBBA added a separate, elective 100% allowance for **qualified production property**: the part of a new nonresidential building used as an integral part of manufacturing, production, or refining, if construction begins after January 19, 2025 and before 2029 and the building is placed in service before 2031. Offices and other non-production space in the building do not qualify, and the deduction is recaptured if the use changes within 10 years.
 
 Bonus depreciation has **no dollar limit** and **no taxable income limit**, so it can create or increase a net operating loss.
 
@@ -130,7 +132,7 @@ When a taxpayer uses more than one provision on the same asset, they apply in th
 2. **Bonus depreciation** on the remaining basis
 3. **Regular MACRS** on whatever basis is left
 
-> **Example:** In 2026, Salmon Entertainment places in service \$200,000 of 5-year studio equipment it bought that year, and it elects to expense \$50,000 under Section 179.
+> **Example:** In June 2026, Salmon Entertainment places in service \$200,000 of 5-year studio equipment it bought that year (its only purchase of the year, so the half-year convention applies), and it elects to expense \$50,000 under Section 179.
 >
 > - **With 100% bonus depreciation**, bonus covers the remaining \$150,000. The first-year deduction is \$50,000 + \$150,000 = **\$200,000**, the entire cost.
 > - **If Salmon elects out of bonus depreciation** for 5-year property, the remaining \$150,000 is depreciated under MACRS at the first-year rate of 20%, or \$30,000. The first-year deduction is \$50,000 + \$30,000 = **\$80,000**.

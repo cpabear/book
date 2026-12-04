@@ -67,7 +67,9 @@ Form 1065 is due by the **15th day of the 3rd month** after the end of the partn
 | Investment interest expense | Limited to the partner's net investment income |
 | Guaranteed payments and self-employment earnings | Used for the partner's SE tax |
 
-> **Example:** Grizzly Partners, a general partnership with two equal partners, Jamie and Sarah, has \$200,000 of ordinary business income, \$30,000 of long-term capital gain, and \$10,000 of charitable contributions. Each partner's K-1 shows \$100,000 of ordinary income, \$15,000 of long-term capital gain, and \$5,000 of charitable contributions. The contributions are separately stated because each partner's deduction depends on his or her own AGI.
+> **Example:** Grizzly Partners, a general partnership with two equal partners, Jamie and Sarah, has \$600,000 of sales, \$250,000 of cost of goods sold, \$70,000 of employee wages, a \$60,000 guaranteed payment to Jamie for managing the business, \$20,000 of depreciation, \$30,000 of long-term capital gain, and \$10,000 of charitable contributions. Ordinary business income is \$600,000 - \$250,000 - \$70,000 - \$60,000 - \$20,000 = **\$200,000**. Each partner's K-1 shows \$100,000 of ordinary income, \$15,000 of long-term capital gain, and \$5,000 of charitable contributions, and Jamie's also shows the \$60,000 guaranteed payment. The contributions are separately stated because each partner's deduction depends on his or her own AGI.
+
+When you review a draft Form 1065, check that nothing with its own partner-level limit or rate (capital gains and losses, charitable contributions, portfolio income, §179 expense) has been netted into ordinary business income, that nondeductible items have not been deducted, and that guaranteed payments are both deducted on page 1 and reported on the receiving partner's K-1. Distributions to partners are never deducted.
 
 ---
 
@@ -82,7 +84,7 @@ A **guaranteed payment** is a payment to a partner for services or for the use o
 | Self-employment tax | A payment for services is **subject to SE tax** |
 | Timing | Included in the partner's tax year in which the partnership's tax year ends |
 
-> **Example:** Marcus, a partner in Grizzly Partners, receives a \$60,000 guaranteed payment for management services. Grizzly Partners deducts the \$60,000. Marcus reports \$60,000 of ordinary income, and it is self-employment income to him, even if Grizzly Partners has a loss for the year.
+> **Example:** Jamie receives the \$60,000 guaranteed payment from Grizzly Partners for management services. Grizzly Partners deducts the \$60,000. Jamie reports \$60,000 of ordinary income, and it is self-employment income to her, even if Grizzly Partners has a loss for the year.
 
 :::tip[Guaranteed Payments vs. Distributions]
 
@@ -112,7 +114,7 @@ Partners may claim the **§199A QBI deduction** of up to **20%** of the qualifie
 
 For partners with taxable income above the threshold, the deduction can be limited by the W-2 wages the partnership paid, by the unadjusted basis of its qualified property, and by whether the business is a **specified service trade or business (SSTB)**. See [Adjustments and Deductions](../taxation-of-individuals/adjustments-and-deductions.md) for the full computation.
 
-> **Example:** Jamie's share of Grizzly Partners' qualified business income is \$100,000, and her taxable income is below the threshold. Her QBI deduction is 20% × \$100,000 = **\$20,000** (assuming 20% of her taxable income is at least that much), claimed on her own return.
+> **Example:** Jamie's share of Grizzly Partners' qualified business income is \$100,000 (her \$60,000 guaranteed payment is not QBI), and her taxable income is below the threshold. Her QBI deduction is 20% × \$100,000 = **\$20,000** (assuming 20% of her taxable income is at least that much), claimed on her own return.
 
 ---
 
@@ -166,6 +168,8 @@ A loss that passes the basis test must then clear the at-risk limit (§465), the
 ## Self-employment tax
 
 A general partner's distributive share of ordinary business income is **self-employment income**, and so is any guaranteed payment for services. A **limited partner's** distributive share is generally not self-employment income, although guaranteed payments for services still are.
+
+In the Grizzly Partners example, Jamie's self-employment income is her \$100,000 share of ordinary business income plus her \$60,000 guaranteed payment, or \$160,000, and Sarah's is her \$100,000 share. Their shares of the capital gain are not self-employment income.
 
 ---
 

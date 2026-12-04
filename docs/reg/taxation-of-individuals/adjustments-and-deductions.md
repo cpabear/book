@@ -1,6 +1,6 @@
 # Adjustments and Deductions
 
-Deductions are where much of the planning, and much of the exam's arithmetic, happens on an individual return. They come in two layers. **Adjustments** (also called above-the-line deductions) are subtracted from gross income to reach **adjusted gross income (AGI)**, the figure that drives most floors and phase-outs later on the return. **Deductions from AGI** are then subtracted to reach taxable income: the larger of the standard deduction or itemized deductions, plus a group of deductions that every taxpayer can claim, led by the qualified business income (QBI) deduction.
+Deductions are where much of the planning, and much of the exam's arithmetic, happens on an individual return. They come in two layers. **Adjustments** (also called above-the-line deductions) are subtracted from gross income to reach **adjusted gross income (AGI)**, the figure that drives most floors and phase-outs later on the return. **Deductions from AGI** are then subtracted to reach taxable income: the larger of the standard deduction or itemized deductions, plus a group of deductions allowed whether or not the taxpayer itemizes, led by the qualified business income (QBI) deduction.
 
 This chapter follows that order. It reflects the One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025); its provisions with 2024 or 2025 effective dates have been eligible for REG testing since July 1, 2026. Many limits below are indexed for inflation, and the exam does not test indexed amounts, so where one helps it appears once, labeled with its year.
 
@@ -29,7 +29,7 @@ Adjustments are available whether or not the taxpayer itemizes. Because they red
 
 An **eligible educator** is a K-12 teacher, instructor, counselor, principal, or aide who works at least 900 hours during the school year. An eligible educator may deduct unreimbursed classroom costs such as books, supplies, computer equipment, and supplementary materials, up to an indexed cap (\$300 for 2025 and \$350 for 2026). The cap applies per educator, so two eligible spouses filing jointly can each claim it.
 
-Starting in 2026, OBBBA adds a second layer. Unreimbursed educator expenses above the cap are deductible as an itemized deduction, with no dollar cap and no 2%-of-AGI floor.
+Starting in 2026, OBBBA adds a second layer. Unreimbursed educator expenses above the cap are deductible as an itemized deduction, with no dollar cap and no 2%-of-AGI floor. This itemized layer also covers interscholastic sports coaches and administrators, who do not qualify for the adjustment.
 
 > **Example:** Sarah teaches fifth grade and spends \$475 on classroom supplies in 2026. She deducts \$350 as an adjustment to income. If she itemizes, the remaining \$125 is an itemized deduction. If she takes the standard deduction, the \$125 gives her no benefit.
 
@@ -88,7 +88,7 @@ Under a pre-2019 instrument, a payment counts as deductible alimony only if it i
 
 ## IRA Contributions
 
-A taxpayer with earned income may contribute to an individual retirement account (IRA) up to an indexed annual limit (\$7,000 for 2025), plus a catch-up contribution at age 50 or older. The limit applies per person, not per account. On a joint return, a nonworking spouse may contribute to a spousal IRA based on the working spouse's earned income.
+A taxpayer with earned income may contribute to an individual retirement account (IRA) up to an indexed annual limit (\$7,500 for 2026), plus a catch-up contribution at age 50 or older. The limit applies per person, not per account. On a joint return, a nonworking spouse may contribute to a spousal IRA based on the working spouse's earned income.
 
 | Type | Contributions | Distributions |
 |---|---|---|
@@ -98,7 +98,7 @@ A taxpayer with earned income may contribute to an individual retirement account
 
 A traditional IRA contribution is fully deductible unless the taxpayer (or spouse) is an **active participant** in an employer retirement plan. If either one is, the deduction phases out over an indexed MAGI range. Roth contributions are never deductible, and the ability to make them phases out at higher MAGI levels.
 
-> **Example:** Priya (age 35) earns \$70,000 and participates in her employer's 401(k). She contributes \$7,000 to a traditional IRA for 2025. Because she is an active participant, her deduction depends on where her MAGI falls in the phase-out range. If her MAGI is below the range, the full \$7,000 is deductible.
+> **Example:** Priya (age 35) earns \$70,000 and participates in her employer's 401(k). She contributes \$7,500 to a traditional IRA for 2026. Because she is an active participant, her deduction depends on where her MAGI falls in the phase-out range. If her MAGI is below the range, the full \$7,500 is deductible.
 
 OBBBA also created **Trump accounts** (§530A), a type of traditional IRA for a child under 18. Contributions began July 4, 2026, are limited to \$5,000 a year, and are **not deductible**. An employer may contribute up to \$2,500 a year per employee without the contribution being taxable to the employee (see [Gross Income](./gross-income.md)), and Treasury deposits \$1,000 for each eligible U.S.-citizen child born in 2025 through 2028. No distributions are allowed before the year the child turns 18.
 
@@ -280,7 +280,7 @@ OBBBA permanently replaced the old "Pease" limitation with a simpler cap on the 
 
 ## Deductions Available With or Without Itemizing
 
-A few deductions are subtracted from AGI in addition to the standard or itemized deduction. They reduce taxable income but not AGI, so they do not help with AGI-based floors and phase-outs. The permanent one is the QBI deduction. OBBBA added four temporary ones for 2025 through 2028: the senior deduction and the deductions for qualified tips, qualified overtime, and car loan interest. All four are claimed on Schedule 1-A, use MAGI (AGI plus certain excluded foreign income) for their phase-outs, and have dollar amounts fixed by statute rather than indexed.
+A few deductions are subtracted from AGI in addition to the standard or itemized deduction. They reduce taxable income but not AGI, so they do not help with AGI-based floors and phase-outs. The permanent one is the QBI deduction. OBBBA added four temporary ones for 2025 through 2028: the senior deduction and the deductions for qualified tips, qualified overtime, and car loan interest. All four are claimed on Schedule 1-A, use MAGI (AGI plus certain excluded foreign income) for their phase-outs, and have dollar amounts fixed by statute rather than indexed. (The charitable deduction for non-itemizers, covered above, is different: it is allowed only with the standard deduction.)
 
 ### Qualified Business Income (QBI) Deduction
 
@@ -295,7 +295,7 @@ Section 199A lets owners of sole proprietorships, partnerships, S corporations, 
 1. **SSTB limit.** A **specified service trade or business (SSTB)** is one in health, law, accounting, actuarial science, performing arts, consulting, athletics, financial or brokerage services, investing and investment management, or any business whose principal asset is the reputation or skill of its owners or employees. Engineering and architecture are not SSTBs. Above the phase-in range, SSTB income produces no deduction.
 2. **W-2 wage and property limit.** For any other business, the deduction for that business cannot exceed the **greater** of 50% of the W-2 wages it paid, or 25% of those wages plus 2.5% of the unadjusted basis immediately after acquisition (UBIA) of its qualified property.
 
-Within the phase-in range, both limits apply only partly; an exam question in that range supplies the figures needed.
+**Inside the phase-in range**, both limits apply only partly, in proportion to how far taxable income has moved into the range. For a business that is not an SSTB, start with 20% of QBI and subtract the shortfall (20% of QBI minus the W-2 wage and property limit) times that fraction. For an SSTB, first count only the remaining fraction of its QBI, W-2 wages, and UBIA, then apply the same steps. Example 4 below works through both.
 
 **Minimum deduction.** Starting in 2026, a taxpayer with at least \$1,000 of QBI from businesses in which the taxpayer materially participates gets a deduction of at least **\$400**. Both amounts are indexed after 2026.
 
@@ -305,14 +305,17 @@ Within the phase-in range, both limits apply only partly; an exam question in th
 
 > **Example 3 (above the range):** In 2026, Alex and Jordan file jointly with taxable income of \$700,000, above the \$553,500 top of the joint phase-in range. Their manufacturing business (not an SSTB) has QBI of \$400,000, W-2 wages of \$60,000, and UBIA of \$2,000,000. The tentative deduction is 20% × \$400,000 = \$80,000. The wage and property limit is the greater of 50% × \$60,000 = \$30,000 or (25% × \$60,000) + (2.5% × \$2,000,000) = \$65,000. Their deduction is **\$65,000**, well under 20% of taxable income (\$140,000). If the business were an accounting practice, an SSTB, the deduction would be zero.
 
+> **Example 4 (inside the range):** In 2026, Ursa, who files single, has taxable income of \$231,750 before the QBI deduction. That is \$30,000 into the \$75,000 single phase-in range, or 40% of the way through. Her furniture business, Bear Woodworks (not an SSTB), has QBI of \$150,000, W-2 wages of \$40,000, and no qualified property. Twenty percent of QBI is \$30,000, and the wage limit is 50% × \$40,000 = \$20,000, a shortfall of \$10,000. Only 40% of the shortfall applies, so the deduction is \$30,000 - (40% × \$10,000) = **\$26,000**, well under 20% of taxable income (\$46,350). If the business were an SSTB, only the remaining 60% of its QBI and wages would count (\$90,000 and \$24,000), and the same steps would give \$18,000 - 40% × (\$18,000 - \$12,000) = **\$15,600**.
+
 :::tip[CPA Exam Strategy]
 
 Work a QBI question in this order:
 
 1. Is the income QBI from a qualified trade or business?
-2. Is taxable income at or below the threshold? If so, the deduction is 20% of QBI, limited to 20% of taxable income.
-3. Is the business an SSTB with taxable income above the phase-in range? If so, the deduction is zero.
-4. Otherwise, above the range, apply the W-2 wage and property limit to each business.
+2. Is taxable income at or below the threshold? If so, the deduction is 20% of QBI.
+3. Is taxable income above the phase-in range? If so, an SSTB produces no deduction, and any other business is held to its W-2 wage and property limit.
+4. Is taxable income inside the range? If so, phase the limits in proportionally, as in Example 4.
+5. In every case, limit the total to 20% of taxable income before the QBI deduction (minus net capital gain).
 
 :::
 

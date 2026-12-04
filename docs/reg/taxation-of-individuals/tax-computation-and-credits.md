@@ -80,6 +80,8 @@ A **nonrefundable** credit can reduce tax to zero but no further; any excess is 
 | Premium tax credit | The rest of the adoption credit (5-year carryforward) |
 | Excess Social Security withholding from two or more employers | Foreign tax credit |
 
+Most people receive the premium tax credit in advance, paid to their health insurer, and reconcile it on the return. Starting in 2026, OBBBA requires any excess advance payment to be repaid in full; the old income-based caps on repayment no longer apply.
+
 ### Child Tax Credit and Credit for Other Dependents
 
 | Feature | Rule |
@@ -116,7 +118,7 @@ The **earned income credit** is a **refundable** credit for low- and moderate-in
 | MAGI phase-out (MFJ) | \$160,000 to \$180,000 | \$160,000 to \$180,000 |
 | Felony drug conviction | Disqualifies | No effect |
 
-The phase-out ranges are fixed by statute. Books and supplies count for the AOTC even if they are not bought from the school. Starting in 2026, both credits require the taxpayer's SSN on the return (and the student's name and SSN, if the student is not the taxpayer or spouse), and the AOTC also requires the school's employer identification number. A missing number is treated as a math error.
+The phase-out ranges are fixed by statute. Books and supplies count for the AOTC even if they are not bought from the school. Starting in 2026, both credits require the taxpayer's SSN on the return (and the student's name and SSN, if the student is not the taxpayer or spouse). The AOTC has long required the school's employer identification number as well. A missing number is treated as a math error.
 
 ### Adoption Credit
 
@@ -124,7 +126,7 @@ The adoption credit covers qualified adoption expenses up to an indexed maximum 
 
 ### Energy Credits That Have Ended
 
-OBBBA ended the main individual energy credits early. The energy efficient home improvement credit (§25C) is not available for property placed in service after December 31, 2025, and the residential clean energy credit (§25D, for solar panels and similar systems) is not available for expenditures made after that date. An expenditure is "made" when installation is complete, so a 2025 payment for a system installed in 2026 gets no credit. The new and previously owned clean vehicle credits (§§30D and 25E) are not available for vehicles acquired after September 30, 2025.
+OBBBA ended the main individual energy credits early. The energy efficient home improvement credit (§25C) is not available for property placed in service after December 31, 2025, and the residential clean energy credit (§25D, for solar panels and similar systems) is not available for expenditures made after that date. An expenditure is "made" when installation is complete, so a 2025 payment for a system installed in 2026 gets no credit. The new and previously owned clean vehicle credits (§§30D and 25E) are not available for vehicles acquired after September 30, 2025, and the credit for alternative fuel vehicle refueling property (§30C), which covered home electric vehicle chargers, is not available for property placed in service after June 30, 2026.
 
 ### A Credit That Starts in 2027
 
@@ -146,7 +148,7 @@ For tax years ending after 2026, new §25F allows a credit of up to \$1,700 per 
 | Lifetime learning credit | \$2,000 per return; nonrefundable |
 | EIC | Fully refundable; indexed income and investment income limits |
 | Adoption credit | Up to \$5,000 refundable starting in 2025; rest carries forward 5 years |
-| Energy credits | §§25C and 25D ended after 2025; clean vehicle credits ended for vehicles acquired after September 30, 2025 |
+| Energy credits | §§25C and 25D ended after 2025; clean vehicle credits ended for vehicles acquired after September 30, 2025; §30C ended for property placed in service after June 30, 2026 |
 
 :::info
 

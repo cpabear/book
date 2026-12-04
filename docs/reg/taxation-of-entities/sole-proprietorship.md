@@ -19,7 +19,7 @@ All business income and deductible expenses go on **Schedule C (Profit or Loss F
 
 ### Income
 
-Gross receipts include sales (less returns and allowances), fees for services, the fair market value of goods or services received in barter, interest on business accounts, and recoveries of amounts deducted in earlier years. All of it is income whether or not a payor issues an information return. For payments made after 2025, the threshold for a business to file Form 1099-NEC or 1099-MISC rose from \$600 to \$2,000, and payment platforms file Form 1099-K only when a seller has more than \$20,000 of payments and more than 200 transactions. Fewer forms do not mean less income: a return preparer still reconciles gross receipts to the owner's own records.
+Gross receipts include sales (less returns and allowances), fees for services, the fair market value of goods or services received in barter, interest on business accounts, and recoveries of amounts deducted in earlier years. All of it is income whether or not a payor issues an information return. For payments made after 2025, the threshold for a business to file Form 1099-NEC or 1099-MISC rose from \$600 to \$2,000 (indexed for inflation after 2026), and payment platforms file Form 1099-K only when a seller has more than \$20,000 of payments and more than 200 transactions. Fewer forms do not mean less income: a return preparer still reconciles gross receipts to the owner's own records.
 
 ### Deductible business expenses
 

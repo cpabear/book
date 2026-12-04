@@ -20,7 +20,7 @@ The **Federal Insurance Contributions Act (FICA)** funds Social Security and Med
 | **Medicare** | **1.45%** | All wages, with no cap |
 | **Additional Medicare tax** | **0.9%**, employee only | Wages above \$200,000 (\$250,000 on a joint return); the employer withholds it once an employee's wages pass \$200,000 |
 
-The employer **withholds** the employee's share, along with federal income tax, and pays its own matching share. It reports these amounts quarterly on **Form 941** and gives each employee a **Form W-2** by January 31. The employer's share is a deductible business expense; the employee's share is not deductible by the employee. An employee who works for two employers can have too much Social Security tax withheld in total; the excess is claimed as a credit on the employee's income tax return.
+The employer **withholds** the employee's share, along with federal income tax, and pays its own matching share. It deposits these taxes electronically on a monthly or semiweekly schedule, depending on how much it owed during a prior lookback period; a liability of \$100,000 or more on any day must be deposited the next business day. It reports them quarterly on **Form 941** and gives each employee a **Form W-2** by January 31. The employer's share is a deductible business expense; the employee's share is not deductible by the employee. An employee who works for two employers can have too much Social Security tax withheld in total; the excess is claimed as a credit on the employee's income tax return.
 
 > **Example:** Bear Co. pays an employee a \$100,000 salary in 2026. Bear Co. withholds \$6,200 of Social Security tax (6.2%) and \$1,450 of Medicare tax (1.45%) from her pay, and pays a matching \$7,650 of its own. No additional Medicare tax applies because her wages do not exceed \$200,000.
 
@@ -28,7 +28,7 @@ The employer **withholds** the employee's share, along with federal income tax, 
 
 ### FUTA
 
-The **Federal Unemployment Tax Act (FUTA)** tax is paid **only by the employer**. The rate is **6.0%** on the first **\$7,000** of each employee's wages each year. Employers receive a credit of up to **5.4%** for state unemployment taxes paid, so the usual net rate is **0.6%**, or \$42 per employee. FUTA is reported annually on **Form 940**.
+The **Federal Unemployment Tax Act (FUTA)** tax is paid **only by the employer**, and it applies to an employer that paid \$1,500 or more in wages in any calendar quarter or had an employee in at least 20 weeks of the year. Nothing is withheld from employees. The rate is **6.0%** on the first **\$7,000** of each employee's wages each year. Employers receive a credit of up to **5.4%** for state unemployment taxes paid, so the usual net rate is **0.6%**, or \$42 per employee. FUTA is reported annually on **Form 940**.
 
 ### Self-Employment Tax
 
@@ -86,7 +86,7 @@ The **premium tax credit (§36B)** is a **refundable** credit that helps individ
 Several changes now apply:
 
 - **Income ceiling.** The temporary expansion that removed the 400% of poverty ceiling expired after 2025. For 2026, the credit is again generally limited to households with income up to 400% of the poverty line.
-- **Repayment.** Beginning in 2026, OBBBA removed the cap on repaying **excess advance payments**, so a taxpayer whose income turns out higher than estimated repays the full excess.
+- **Repayment.** Beginning in 2026, the One Big Beautiful Bill Act (OBBBA, enacted July 4, 2025) removed the cap on repaying **excess advance payments**, so a taxpayer whose income turns out higher than estimated repays the full excess.
 - **Eligibility.** Beginning in 2026, no credit is allowed for coverage bought through an income-based special enrollment period, or for certain lawfully present immigrants with income below the poverty line. Further OBBBA limits on which immigrants qualify begin in 2027 and are not expected to be eligible for testing until July 1, 2027.
 
 ### The Small Business Health Care Credit
@@ -135,7 +135,7 @@ On FCPA questions, ask what the payment was for. A payment to **obtain or keep b
 | Tips and overtime | Still subject to FICA; the new deductions affect income tax only |
 | Trust fund recovery penalty | 100% of unpaid withheld taxes, assessed against responsible persons |
 | Worker classification | Common law right-to-control test: behavioral, financial, relationship |
-| Form 1099-NEC threshold | \$2,000 for payments made after 2025 |
+| Form 1099-NEC threshold | \$2,000 for payments made after 2025, indexed for inflation after 2026 |
 | Employer mandate | ALEs (50 or more full-time employees) must offer affordable coverage or face §4980H payments |
 | Premium tax credit | Refundable; reconciled on Form 8962; no repayment cap from 2026 |
 | FCPA anti-bribery | No corrupt payments to foreign officials to obtain business; facilitating payment exception |
