@@ -10,7 +10,7 @@ Different users weigh these questions differently. Bear Co.'s bank may focus on 
 
 ## A Complete Set of Financial Statements
 
-A complete set of GAAP financial statements includes the five statements below, plus the notes:
+A complete set of GAAP financial statements includes the five statements below, plus the notes. (The income statement and the statement of comprehensive income may be combined into one continuous statement.)
 
 | Statement | Main question answered |
 | --- | --- |
@@ -20,7 +20,7 @@ A complete set of GAAP financial statements includes the five statements below, 
 | Statement of cash flows | Where did cash come from, and where did it go? |
 | Statement of changes in stockholders' equity | How did each equity account change during the period? |
 
-Each statement answers a different kind of exam question. Classification questions (current or noncurrent, asset or expense) usually come back to the balance sheet. Questions about revenues, expenses, gains, and losses belong to the income statement, while other comprehensive income (OCI) and accumulated other comprehensive income (AOCI) belong to the statement of comprehensive income. The statement of cash flows sorts activity into operating, investing, and financing, and the statement of changes in stockholders' equity tracks stock issuances, dividends, treasury stock, and the AOCI rollforward.
+Each statement answers a different kind of exam question. Classification questions (current or noncurrent, asset or expense) usually come back to the balance sheet. Questions about revenues, expenses, gains, and losses belong to the income statement, while other comprehensive income (OCI) for the period belongs to the statement of comprehensive income. The statement of cash flows sorts activity into operating, investing, and financing, and the statement of changes in stockholders' equity tracks stock issuances, dividends, treasury stock, and the rollforward of accumulated other comprehensive income (AOCI), the running total of OCI that sits in equity on the balance sheet.
 
 ## The Financial Statements Work Together
 

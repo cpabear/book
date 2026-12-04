@@ -97,6 +97,25 @@ Some buyers pay their suppliers through a **supplier finance program** (sometime
 
 ---
 
+### Reconciling Payables to the General Ledger
+
+The accounts payable subledger lists what the company owes each vendor, and its total should equal the accounts payable control account in the general ledger. When the two differ, trace each difference to its source and correct the record that is wrong. Common causes are invoices or vendor credit memos posted to one record but not the other, invoices posted twice, and payments recorded in the wrong period.
+
+Grizzly Inc.'s subledger totals \$412,000, but the ledger shows \$420,000. Two items explain the \$8,000 difference: a \$5,000 credit memo for inventory returned to a vendor was entered in the subledger but never posted to the ledger, and a \$3,000 utility invoice was posted to the ledger twice. Both errors are in the ledger, so Grizzly corrects the ledger:
+
+```journal
+Dec 31
+Dr. Accounts payable[l] 8,000
+    Cr. Inventory[a] 5,000
+    Cr. Utilities expense 3,000
+```
+
+Had the subledger been wrong instead, Grizzly would correct the subledger and leave the ledger alone.
+
+Agreement between the two records does not prove that payables are complete, because an invoice that has not arrived is in neither one. At year-end, look for **unrecorded liabilities**: goods received before year-end (shown on receiving reports) with no recorded invoice, and services received but not yet billed. Both are accrued. Accrued liability accounts are checked the same way, against supporting schedules such as a list of unused vacation by employee.
+
+---
+
 ### Notes Payable and Accrued Interest
 
 A **trade note payable** is a formal written promise to pay a specified amount on a definite date. Unlike accounts payable, notes usually carry an explicit **stated interest rate** and a defined maturity. Interest accrues with time, so at each reporting date the borrower accrues interest from the last payment date through the balance sheet date, even if the note pays interest only at maturity:
@@ -145,6 +164,12 @@ The part of a long-term obligation that is due within the next 12 months is clas
 |---|--:|
 | Current portion of long-term debt | \$60,000 |
 | Long-term debt (net of current portion) | \$240,000 |
+
+---
+
+### Dividends Payable
+
+A cash dividend becomes a liability on the **declaration date**, when the board's vote obligates the company to pay. If Bear Co. declares a \$2 per share dividend on 50,000 shares on December 15, payable January 10, it reports \$100,000 of dividends payable at December 31. Two things that look similar are not liabilities: a declared **stock dividend**, which is settled in the company's own shares and stays in equity, and **dividends in arrears** on cumulative preferred stock, which are disclosed but not recorded until declared. The [Stockholders' Equity](../equity/stockholders-equity.md) chapter shows the entries.
 
 ---
 
@@ -314,6 +339,8 @@ When a company closes a plant or exits a business line, it is tempting to book a
 
 The **minimum retention period** cannot exceed the legal notification period, or 60 days if there is no legal requirement. If employees must work beyond it to receive their termination benefits, the cost is measured at the communication date and recognized **ratably** over the future service period.
 
+ASC 420 covers only **one-time** benefits. Severance paid under an ongoing benefit plan or an established practice of paying severance is accounted for under ASC 712 instead: it is accrued when the payment is probable and the amount can be reasonably estimated, even before specific employees are notified.
+
 Grizzly Inc. announces a plant closure on November 15 and communicates a one-time termination package of \$500,000 to affected employees. They will be terminated on December 31, which is within the minimum retention period, so the full cost is recognized when the plan is communicated:
 
 ```journal
@@ -321,6 +348,8 @@ Nov 15
 Dr. Restructuring expense 500,000
     Cr. Restructuring liability[l] 500,000
 ```
+
+Change one fact: suppose the employees must keep working until March 15 of the next year, four months after the announcement and beyond the 60-day minimum retention period, to receive the package. Grizzly then recognizes the \$500,000 ratably over those four months, \$125,000 a month, so its December 31 liability is \$187,500 for the month and a half of service already rendered.
 
 Grizzly Inc. also has a non-cancelable maintenance contract for the plant with 24 months remaining at \$10,000 per month. After the plant closes on December 31 (the cease-use date), the contract provides no economic benefit. At that date Grizzly recognizes a liability at fair value (generally the present value of the remaining payments), reduced by any amounts it expects to recover:
 
@@ -382,6 +411,8 @@ Dr. Depreciation expense 77,951
 
 By the end of the asset's life, accretion has grown the liability to the full \$5,000,000 estimated removal cost, and the ARC is fully depreciated. When the platform is removed, any difference between the liability and the actual settlement cost is a **gain or loss on settlement**.
 
+Two more rules are worth remembering. Accretion is classified as an **operating expense**, not interest expense, so it is never capitalized as interest. And when the estimate of the future cost changes, the liability and the asset retirement cost are adjusted together: an increase is discounted at the **current** credit-adjusted risk-free rate, and a decrease at the **original** rate used when the obligation was first recognized.
+
 ---
 
 ## Module 2: Contingencies and Commitments
@@ -429,9 +460,11 @@ Kodiak Partners also **discloses** the nature of the lawsuit and the reasonably 
 
 Change the facts and the answer changes. If counsel instead advised that the loss was only **reasonably possible**, Kodiak would record no entry and would disclose the lawsuit and the \$200,000 to \$500,000 range. If counsel considered the loss **remote**, as with a frivolous claim, Kodiak would generally neither record nor disclose anything.
 
+In a simulation, the facts usually come from documents such as a letter from the company's lawyer, board minutes, or a contract. Read them for three things: the likelihood of loss, any estimate or range, and when the underlying event happened. A claim from an event before the balance sheet date can be accrued, and a settlement after year-end but before the statements are issued is evidence of the amount. A claim from an event after year-end is not accrued; at most it is disclosed. The [Subsequent Events](../special-topics-and-transactions/subsequent-events.md) chapter covers that timing.
+
 :::caution[Exception for remote contingencies]
 
-**Guarantees of the indebtedness of others** must be **disclosed** even when the likelihood of loss is remote. This includes loan guarantees and standby letters of credit.
+**Guarantees of the indebtedness of others** must be **disclosed** even when the likelihood of loss is remote. This includes loan guarantees and standby letters of credit. Separately, ASC 460 generally requires a guarantor to recognize a liability at the inception of a guarantee for the fair value of its obligation to stand ready to perform, even when a loss is remote. A parent's guarantee of its subsidiary's debt is a common exception: it is disclosed but not recognized.
 
 :::
 
@@ -560,6 +593,8 @@ Dr. Premium expense 8,000
 ```
 
 Total Year 1 premium expense is \$24,000 (\$16,000 + \$8,000), which equals the estimate.
+
+This cost-accrual approach is the traditional way to account for premiums, and older questions use it. Under ASC 606, a promise of free goods that a company's own customers earn by buying from it is often a **material right** instead: part of the sale price is deferred as a contract liability and recognized as revenue when the premiums are redeemed, as shown in [Customer Options and Gift Cards](../special-topics-and-transactions/revenue-recognition.md#customer-options-and-gift-cards). Follow the method the question describes.
 
 ---
 

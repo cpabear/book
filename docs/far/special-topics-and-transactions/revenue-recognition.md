@@ -22,7 +22,7 @@ A **contract** is an agreement that creates enforceable rights and obligations. 
 4. The contract has **commercial substance**
 5. Collection of substantially all of the consideration is **probable**
 
-If a contract does not meet all five criteria, any consideration received is recorded as a **liability** until the criteria are met or the contract is terminated and the consideration is nonrefundable.
+If a contract does not meet all five criteria, any consideration received is recorded as a **liability**. It becomes revenue only when the criteria are later met, or when the consideration received is nonrefundable and the entity's obligations have ended: for example, the contract has been terminated, or the entity has transferred everything it promised and collected substantially all of the consideration.
 
 ### Contract Combination
 
@@ -75,9 +75,9 @@ If the timing of payments gives the customer or the entity a significant financi
 
 ### Noncash Consideration
 
-Noncash consideration, such as goods, services, or shares received from the customer, is measured at **fair value**. If fair value cannot be reasonably estimated, it is measured by reference to the standalone selling price of the goods or services promised.
+Noncash consideration, such as goods, services, or shares received from the customer, is measured at **fair value at contract inception**. If fair value cannot be reasonably estimated, it is measured by reference to the standalone selling price of the goods or services promised. Later changes in fair value that come only from the form of the consideration, such as a change in a share price, do not change the transaction price.
 
-ASU 2025-07, eligible for testing January 1, 2027, addresses payment in equity instruments. When an entity receives shares or share options from a customer as payment, it applies this Topic 606 noncash consideration guidance, and not the derivatives guidance (ASC 815) or the equity securities guidance (ASC 321), until its right to receive or keep the instruments is unconditional. Only then does the entity account for them as an investment under that other guidance.
+ASU 2025-07, eligible for testing January 1, 2027, addresses payment in equity instruments. When an entity receives shares or share options from a customer as payment, it applies this Topic 606 noncash consideration guidance, and not the derivatives guidance (ASC 815) or the equity securities guidance (ASC 321), until its right to receive or keep the instruments is unconditional. Only then does the entity account for them as an investment under that other guidance. For example, Polar Co. agrees to provide a year of consulting in exchange for 1,000 shares of its customer's stock, worth \$20 per share at contract inception. The transaction price is \$20,000, recognized as Polar performs, and a rise or fall in the share price does not change it. Once Polar's right to the shares is unconditional, it accounts for them as an equity investment under ASC 321.
 
 ### Consideration Payable to a Customer
 
@@ -168,7 +168,7 @@ Dr. Construction expense      600,000
 
 Year 1 gross profit is \$200,000 (\$800,000 - \$600,000).
 
-:::warning[Loss Recognition on Long-Term Contracts]
+:::warning[Loss recognition on long-term contracts]
 
 For construction-type and production-type contracts, when a contract becomes unprofitable, the **entire estimated loss is recognized immediately**, whether revenue is recognized over time or at a point in time.
 
@@ -230,7 +230,7 @@ Dr. Contract liability          2,500
 2. The costs generate or enhance resources used to satisfy performance obligations in the future
 3. The costs are expected to be recovered
 
-Capitalized contract costs are **amortized** on a systematic basis consistent with the pattern of transfer of the related goods or services, and they are tested for impairment.
+Capitalized contract costs are **amortized** on a systematic basis consistent with the pattern of transfer of the related goods or services. That period can extend beyond the current contract to specific anticipated renewals, for example when a commission is paid on the first contract but not on renewals. The asset is also tested for **impairment**: a loss is recognized when its carrying amount exceeds the remaining consideration the entity expects to receive, less the costs of providing the related goods or services that have not yet been expensed. Under U.S. GAAP, an impairment loss on contract costs is never reversed.
 
 Bear Co. pays a salesperson a \$12,000 commission for signing a customer to a 3-year service contract. The commission would not have been paid without the contract, and Bear expects to recover it, so Bear capitalizes it:
 
@@ -252,7 +252,7 @@ Dr. Commission expense 4,000
 
 ## Principal vs. Agent
 
-When another party is involved in providing goods or services to a customer, the entity must decide whether it is a **principal** or an **agent**. The key test is whether the entity **controls** the specified good or service **before** it is transferred to the customer.
+When another party is involved in providing goods or services to a customer, the entity must decide whether it is a **principal** or an **agent**. The key test is whether the entity **controls** the specified good or service **before** it is transferred to the customer. Indicators of control are that the entity is **primarily responsible** for fulfilling the promise, bears **inventory risk**, and has **discretion to set the price**.
 
 | Role | Controls the Good or Service First? | Revenue Equals |
 |---|---|---|
@@ -321,6 +321,21 @@ Dr. Right of return asset       15,000
 ```
 
 Total cost is \$500,000 × 60% = \$300,000. The cost of the expected returns is \$25,000 × 60% = \$15,000, which becomes the right of return asset.
+
+### Customer Options and Gift Cards
+
+An option to buy more goods or services later, such as loyalty points or a discount voucher, is a separate performance obligation only if it gives the customer a **material right**: a benefit the customer would not get without entering into the contract, such as a discount larger than the one other customers receive. Part of the transaction price is allocated to the material right based on relative SSP, and that part is recognized when the customer uses the option or it expires.
+
+Bear Co. sells \$9,000 of goods and awards loyalty points. Taking into account the points it expects customers never to redeem, Bear estimates the SSP of the points at \$1,000. It allocates \$8,100 to the goods (\$9,000 × \$9,000 ÷ \$10,000), recognized now, and \$900 to the points, recorded as a contract liability. When customers have redeemed half of the points Bear expects to be redeemed, Bear recognizes \$450 of the \$900 as revenue.
+
+A **gift card** is a prepayment for future goods or services, so the cash received is a contract liability. Some cards are never redeemed, and the unredeemed amount is called **breakage**. If the entity expects to be entitled to breakage, it recognizes the expected breakage as revenue in proportion to the pattern of redemptions. If it does not, it recognizes breakage only when the chance of redemption becomes remote. Amounts the entity must remit to a state under unclaimed property laws are a liability, never revenue.
+
+Cub Entertainment sells \$10,000 of gift cards and expects \$1,000 (10%) never to be redeemed. During the year, customers redeem \$4,500 of cards, half of the \$9,000 Cub expects to be redeemed, so Cub also recognizes half of the expected breakage (\$500):
+
+```journal
+Dr. Contract liability          5,000
+    Cr. Revenue                        5,000
+```
 
 ---
 

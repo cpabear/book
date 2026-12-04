@@ -6,7 +6,7 @@ The **statement of cash flows** reports the cash that came into and went out of 
 
 ## What the Statement Explains
 
-The statement explains the change in **cash, cash equivalents, and restricted cash** together. Cash equivalents are short-term, highly liquid investments with an **original maturity of three months or less** from the date the entity buys them, such as Treasury bills, commercial paper, and money market funds (see the cash and receivables chapter for the details of the three-month rule). Restricted cash may be reported in a separate line on the balance sheet, but it is included in the beginning and ending totals of the statement of cash flows, so moving cash into or out of a restricted account is not a cash flow. When restricted cash is shown separately on the balance sheet, the entity reconciles the balance sheet lines to the statement's totals.
+The statement explains the change in **cash, cash equivalents, and restricted cash** together. Cash equivalents are short-term, highly liquid investments with an **original maturity of three months or less** from the date the entity buys them, such as Treasury bills, commercial paper, and money market funds (see the [cash and receivables](../assets/cash-and-receivables.md) chapter for the details of the three-month rule). Restricted cash may be reported in a separate line on the balance sheet, but it is included in the beginning and ending totals of the statement of cash flows, so moving cash into or out of a restricted account is not a cash flow. When restricted cash is shown separately on the balance sheet, the entity reconciles the balance sheet lines to the statement's totals.
 
 Because cash equivalents are already part of "cash," buying a 60-day Treasury bill with cash is not reported as an investing outflow. Buying a six-month certificate of deposit is.
 
@@ -44,8 +44,11 @@ A few classifications run against intuition, and they are tested constantly:
 | Distributions from an equity method investee | Operating (return on investment) or investing (return of investment) | Depends on whether the distribution represents earnings |
 | Debt prepayment or extinguishment costs | Financing | Part of retiring the debt |
 | Insurance proceeds | Based on the nature of the loss | Operating for an inventory loss; investing for destroyed PP&E |
+| Crypto assets received from customers as payment and sold nearly immediately | Operating | Under ASU 2023-08, the sale proceeds are in substance collections from customers |
 
 The cash side of a journal entry gives the amount, and the other account usually gives the classification. When Kodiak Partners debits Equipment and credits Cash for \$80,000, the \$80,000 is an investing outflow. When it debits Cash and credits Bonds Payable, the inflow is financing. When it collects \$25,000 of principal on a note receivable from another company, the inflow is investing; the interest it collects on the same note is operating.
+
+Not-for-profit entities use the same three sections, with one notable difference: cash contributions that donors restrict for long-term purposes, such as buying a building or adding to an endowment, are financing inflows. The [not-for-profit accounting](../specialized-reporting/not-for-profit-accounting.md) chapter covers their statement of cash flows.
 
 ---
 
@@ -163,7 +166,7 @@ Notice that the \$5,000 loss on the equipment is added back in operating activit
 
 ## Supplemental Disclosures
 
-Even under the indirect method, the entity must disclose **cash paid for interest** (net of amounts capitalized) and **cash paid for income taxes**, because the indirect method buries them inside net income. Under ASU 2023-09, the income tax note also breaks income taxes paid down by federal, state, and foreign jurisdictions; see the notes chapter.
+Even under the indirect method, the entity must disclose **cash paid for interest** (net of amounts capitalized) and **cash paid for income taxes**, because the indirect method buries them inside net income. Under ASU 2023-09, the income tax note also breaks income taxes paid down by federal, state, and foreign jurisdictions; see the [notes to financial statements](./notes-to-financial-statements.md) chapter. The entity also discloses its policy for deciding which investments are cash equivalents and, when restricted cash is reported separately, the nature of the restrictions.
 
 **Significant noncash investing and financing activities** are **excluded** from the statement itself because no cash changed hands, but they must be disclosed in a supplemental schedule or in the notes. Common examples are converting bonds or preferred stock into common stock, acquiring an asset with a finance lease, issuing stock for land or other assets, and exchanging one noncash asset for another.
 

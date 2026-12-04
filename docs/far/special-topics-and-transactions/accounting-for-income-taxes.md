@@ -290,12 +290,12 @@ ASU 2023-09 rewrote the income tax footnote to give investors more detail about 
 7. Nontaxable or nondeductible items
 8. Changes in unrecognized tax benefits
 
-Within these categories, any reconciling item equal to at least **5%** of the amount computed by multiplying pretax income by the statutory rate must be shown separately. Entities that are not public business entities instead describe the nature and effect of their significant reconciling items in words.
+Any reconciling item equal to at least **5%** of the amount computed by multiplying pretax income by the statutory rate must be shown separately by its nature, whether it falls within one of these categories or outside all of them; smaller items outside the categories are grouped as other adjustments. Entities that are not public business entities instead describe the nature and effect of their significant reconciling items in words.
 
 If Panda Industries in the comprehensive example is a public business entity, its rate reconciliation has one reconciling item, the nontaxable municipal bond interest:
 
 | | Amount | Percent |
-|---|--:|---|
+|---|--:|--:|
 | Tax at the U.S. federal statutory rate (\$500,000 × 21%) | \$105,000 | 21.00% |
 | Nontaxable or nondeductible items (municipal bond interest) | (4,200) | (0.84%) |
 | **Income tax expense and effective rate** | **\$100,800** | **20.16%** |

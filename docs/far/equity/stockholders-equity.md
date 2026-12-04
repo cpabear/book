@@ -1,6 +1,6 @@
 # Stockholders' Equity
 
-**Stockholders' equity** is the residual interest in a corporation's assets after deducting its liabilities: the owners' claim on the company's net assets. Unlike assets and liabilities, equity is not measured directly. Its balance is the cumulative result of transactions with owners (issuing stock, buying it back, paying dividends) and of the company's earnings. FAR tests those owner transactions in journal entry form, especially stock issuances, treasury stock, stock dividends, and stock splits. This chapter starts with the components of equity, then works through common and preferred stock, treasury stock, distributions to shareholders, and retained earnings, and ends with book value per share.
+**Stockholders' equity** is the residual interest in a corporation's assets after deducting its liabilities: the owners' claim on the company's net assets. Unlike assets and liabilities, equity is not measured directly. Its balance is the cumulative result of transactions with owners (issuing stock, buying it back, paying dividends) and of the company's earnings. FAR tests those owner transactions in journal entry form, especially stock issuances, treasury stock, stock dividends, and stock splits. This chapter starts with the components of equity, then works through common and preferred stock, treasury stock, distributions to shareholders, retained earnings, and book value per share, and closes with a short note on noncontrolling interest.
 
 ## Components of Equity
 
@@ -16,7 +16,7 @@ $$\text{Stockholders' equity} = \text{Capital stock} + \text{APIC} + \text{Retai
 | **Accumulated other comprehensive income (AOCI)** | Cumulative other comprehensive income (OCI) items, such as unrealized gains and losses on available-for-sale (AFS) debt securities, foreign currency translation adjustments, pension adjustments, and cash flow hedges |
 | **Treasury stock** | Cost (or par value) of the company's own shares that have been reacquired and not retired; a deduction |
 
-The first two components together are **contributed capital** (or paid-in capital): what owners have invested. Retained earnings is **earned capital**. Equity is also called shareholders' equity or, in general, net assets. Partnerships use partners' capital accounts instead, covered in the next chapter.
+The first two components together are **contributed capital** (or paid-in capital): what owners have invested. Retained earnings is **earned capital**. Equity is also called shareholders' equity or, in general, net assets. Partnerships use partners' capital accounts instead, covered in [Partnership Accounting](./partnerships.md).
 
 ---
 
@@ -48,7 +48,7 @@ Dr. Building[a]                 150,000
     Cr. Additional Paid-in Capital[e] 145,000
 ```
 
-Stock issued to **nonemployees** for goods or services is a share-based payment under ASC 718 and is measured at the **grant-date fair value of the equity instruments issued**. If Sloth Security issues 500 shares of \$1 par common stock (market price \$40 per share) to an attorney for legal services billed at \$19,000, it records legal expense of \$20,000 (500 × \$40), Common Stock of \$500, and APIC of \$19,500. Share-based payments in general are a BAR topic.
+Stock issued to **nonemployees** for goods or services is a share-based payment under ASC 718 and is measured at the **grant-date fair value of the equity instruments issued**. If Sloth Security issues 500 shares of \$1 par common stock (market price \$40 per share) to an attorney for legal services billed at \$19,000, it records legal expense of \$20,000 (500 × \$40), Common Stock of \$500, and APIC of \$19,500. Share-based payments in general, including employee stock options, are a BAR topic, covered in the BAR [Stock Compensation](../../bar/technical-accounting-assets-and-revenue/stock-compensation.md) chapter.
 
 ### Stock Rights and Subscriptions
 
@@ -124,7 +124,7 @@ Some preferred stock pays **paid-in-kind (PIK) dividends**: additional preferred
 
 ## Treasury Stock
 
-**Treasury stock** is a corporation's own stock that has been **issued and later reacquired** but not retired. Companies buy back shares to return cash to shareholders, to offset shares issued to employees, or to support the stock price. Treasury stock is not an asset, because a company cannot own itself. It is reported as a **deduction from total stockholders' equity**. Treasury shares are issued but not outstanding: they have no voting or dividend rights and are excluded from earnings per share (EPS). No gain or loss is ever recognized on treasury stock transactions, because they are transactions with owners.
+**Treasury stock** is a corporation's own stock that has been **issued and later reacquired** but not retired. Companies buy back shares to return cash to shareholders, to offset shares issued to employees, or to support the stock price. Treasury stock is not an asset, because a company cannot own itself. It is reported as a **deduction from total stockholders' equity**. Treasury shares are issued but not outstanding: they have no voting or dividend rights and are excluded from the share count in [earnings per share (EPS)](../specialized-reporting/public-company-reporting.md#earnings-per-share-eps). No gain or loss is ever recognized on treasury stock transactions, because they are transactions with owners.
 
 GAAP allows two methods. The **cost method** is far more common.
 
@@ -162,6 +162,8 @@ Dr. APIC (Common)[e]             4,000
 Dr. Retained Earnings[e]         2,000
     Cr. Treasury Stock[ce]           7,000
 ```
+
+This entry allocates the excess between APIC and retained earnings. GAAP also lets an entity charge the entire excess over par to retained earnings, and ASU 2025-12 (eligible for testing starting January 1, 2027) restores a third option: charging it entirely to APIC, as long as APIC does not become negative. Unless a question says otherwise, use the allocation shown above.
 
 If a shareholder **donates** shares back to the corporation, only a memo entry is made, because the corporation gives up nothing. When the shares are later resold, the proceeds are credited to APIC (Donated Capital).
 
@@ -273,7 +275,7 @@ If the par value is **not** changed, the transaction is a stock split effected i
 
 :::tip[Stock dividend or stock split?]
 
-A small stock dividend transfers fair value from retained earnings to paid-in capital. A large stock dividend transfers par value. A stock split changes the number of shares and the par value but transfers nothing. In all three cases, total stockholders' equity is unchanged.
+A small stock dividend transfers fair value from retained earnings to paid-in capital. A large stock dividend transfers par value. A stock split changes the number of shares and the par value but transfers nothing. In all three cases, total stockholders' equity is unchanged. For EPS, the new shares from any of them are treated as outstanding from the beginning of the earliest period presented (see [Stock Dividends and Stock Splits](../specialized-reporting/public-company-reporting.md#stock-dividends-and-stock-splits) in the EPS chapter).
 
 :::
 
@@ -299,7 +301,7 @@ Dr. Deferred Tax Liability[l]    7,500
     Cr. Accumulated Depreciation[ca] 30,000
 ```
 
-The retained earnings adjustment is the error net of tax: \$30,000 × (1 - 0.25) = \$22,500. If the depreciation had also been omitted from the tax return, the \$7,500 debit would go to Income Tax Refund Receivable instead. Error corrections are covered fully in the accounting changes chapter.
+The retained earnings adjustment is the error net of tax: \$30,000 × (1 - 0.25) = \$22,500. If the depreciation had also been omitted from the tax return, the \$7,500 debit would go to Income Tax Refund Receivable instead. Error corrections are covered fully in [Accounting Changes and Error Corrections](../special-topics-and-transactions/accounting-changes-and-error-corrections.md).
 
 ### Appropriations
 
@@ -321,9 +323,11 @@ $$\text{Preferred stock equity} = (1{,}000 \times \$105) + \$16{,}000 = \$121{,}
 
 $$\text{Book value per share} = \frac{\$1{,}200{,}000 - \$121{,}000}{50{,}000} = \$21.58$$
 
+---
+
 ## Noncontrolling Interest
 
-When a parent consolidates a subsidiary that it does not wholly own, the portion of the subsidiary's equity that belongs to outside shareholders is reported as **noncontrolling interest (NCI)**. NCI is presented **within equity** in the consolidated balance sheet, separately from the parent's equity, and it increases for the noncontrolling shareholders' share of the subsidiary's net income and decreases for their share of its dividends. The consolidated financial statements chapter covers the computations.
+When a parent consolidates a subsidiary that it does not wholly own, the portion of the subsidiary's equity that belongs to outside shareholders is reported as **noncontrolling interest (NCI)**. NCI is presented **within equity** in the consolidated balance sheet, separately from the parent's equity, and it increases for the noncontrolling shareholders' share of the subsidiary's net income and decreases for their share of its dividends. [Consolidated Financial Statements](../special-topics-and-transactions/consolidated-financial-statements.md) covers the computations.
 
 ---
 
