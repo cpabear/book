@@ -90,6 +90,7 @@ book/
 │   ├── pages/
 │   │   ├── index.tsx         # Home page
 │   │   ├── about.tsx         # About page
+│   │   ├── whats-new.md      # What's new: notable changes by month (/whats-new)
 │   │   └── blueprint/2027/   # CPA Exam Blueprints 2027 guide (/blueprint/2027)
 │   └── theme/
 │       ├── CodeBlock/        # Swizzled CodeBlock to intercept `journal` language fences
@@ -101,7 +102,10 @@ book/
 │       └── SearchBar/        # Pagefind search
 ├── i18n/en/code.json         # Overrides for theme labels (sentence-case admonition titles)
 ├── plugins/
-│   └── book-refs.ts          # Checks page uids and heading IDs; writes refs.json and /ref/ redirects
+│   ├── book-refs.ts          # Checks page uids and heading IDs; writes refs.json and /ref/ redirects
+│   └── book-version.ts       # The book version: the date of the commit being built
+├── scripts/
+│   └── fetch-git-history.mjs # Fetches full git history before a build, for page update dates
 ├── static/                   # Static assets (images, favicon, `_redirects`, `_headers`)
 │   └── img/illustrations/    # Home and blueprint page illustrations (WebP, transparent)
 ├── docusaurus.config.ts      # Site configuration (title, navbar, footer, plugins)
@@ -120,7 +124,7 @@ All commands are run from the repository root.
 |---------|---------|
 | `npm ci` | Install dependencies (use this, not `npm install`) |
 | `npm run start` | Start local dev server at `http://localhost:3030` |
-| `npm run build` | Production build (runs broken-link check) |
+| `npm run build` | Production build (runs the broken-link, broken-anchor, and stable reference checks) |
 | `npm run typecheck` | Run TypeScript type checking |
 | `npm run clear` | Clear Docusaurus cache |
 | `npm run serve` | Serve the production build locally |
@@ -268,6 +272,7 @@ These rules apply to every page and component, including the home page, the blue
 - **Sidebar and breadcrumbs.** No backgrounds, on hover or for the current page: the current page is marked by the link color only. Other sidebar items and ancestor breadcrumbs rest in the menu gray and move to the full text color on hover (white in dark mode), a quiet cue that does not look like the current page. On desktop the sidebar has no rule along its right edge, and its scrollbar is a thin rounded thumb in a quiet gray on a clear track, with no arrow buttons, that widens and darkens while hovered or dragged. Infima's `thin-scrollbar` sets `scrollbar-width: thin`, which makes Chromium ignore `::-webkit-scrollbar` styles (and draw arrow buttons on Windows), so `custom.css` resets it where those styles are supported and uses the standard properties in Firefox. The desktop sidebar's list ends with 4rem of padding, so its last item can scroll up off the bottom edge. The docs sidebars show the whole table of contents: `sidebarCollapsible: false` in `docusaurus.config.ts` keeps every category (a part of the book, such as Assets) open, with no chevrons. A part's label is a quiet heading, not a link: Inter at 600 in the text color, which it keeps on hover and when it holds the current page, with 1rem of space above and its chapters flush beneath it rather than indented. Keep parts one level deep. After each page change, `src/clientModules/sidebarScroll.ts` scrolls the desktop sidebar just enough to show the current page's link, a third of the way down, so readers of long sidebars such as AUD can see where they are; a link already in view does not move. The chevron styles (lucide's chevron-down drawn as a CSS mask, `--cpab-chevron` in `custom.css`) stay in place in case collapsible categories return. Each sidebar's first item is the section's index page, titled with the section's full name and its abbreviation in parentheses, such as "Financial Accounting and Reporting (FAR)". Breadcrumbs start with a lucide book icon (the home link) and the page's exam section (FAR, AUD, REG, BAR, ISC, TCP), both from `src/theme/DocBreadcrumbs/Items/Home`, which takes the section from that first sidebar item and shows only the abbreviation in parentheses.
 - **Chapter tables.** No fills or stripes. Rules are 1px in the text color between rows and columns, including under the header, with no rule on the outer left and right edges (outer cells keep their padding). Tables take their natural width and are centered; tables no wider than half the text column sit at the list indent instead (`src/clientModules/tableLayout.ts` marks them with `data-narrow`). Header cells are Inter and sit on the header rule; body cells align to the top. Body cells use equal-width digits, so right-align amount columns in Markdown (`|---:|`) to line amounts up. That marker right-aligns the column's header too, so the label sits over its numbers; other headers are left-aligned. Set in `custom.css`.
 - **Journal entries.** No fill, with the same 1px rules in the text color as chapter tables, except that the empty header corner over the date and account columns is open: the top rule runs only over Debit and Credit, and Debit keeps the line on its left. Every journal shares a preferred width (`--journal-width`, 38em, which fits 86% of the book's journals) and grows past it only when an account name or amount would otherwise wrap, up to the full text column; journals are centered. On screens up to 768px, amount columns shrink toward their numbers and cells tighten so account names keep whole words. Account names with a type have a faint dotted underline; the type label sits just above the name, in Inter on the surface color with a 1px rule in the text color, and appears on hover (mouse), focus (keyboard), or tap (touch). It is hidden otherwise, so it stays out of copied text, and Pagefind skips it. Set in `src/components/JournalEntry/styles.module.css`.
+- **Page dates and version.** "Last updated on ..." under each chapter is Inter at 14px and weight 450, upright, in the same quiet gray as the "Previous" and "Next" labels, with the date not bolded. The footer's version note links take the footer text color with an underline, because the link color is too dark on the dark footer. Set in `custom.css`.
 - **Previous and Next links.** The links at the bottom of each page have no box, padding, or hover background. The "Previous" and "Next" labels are Inter at 15px and weight 450 in a quiet gray (Infima's gray-700 in light mode, gray-600 in dark), with lucide chevrons before "Previous" and after "Next" (`src/theme/PaginatorNavLink`) in place of Infima's `«` and `»`. Page names are Source Serif 4 at the body text size (`--cpab-text-base`: 16px, or 17px below 996px) and weight 500 in the link color, underlined on hover. They are navigation, so they do not follow the reader's text size. Set in `custom.css`.
 - **Section breaks.** A `---` in a chapter renders as three small centered dots in the text color, with 3.5rem of space above and below. Set in `custom.css`.
 - **Letter spacing.** Body text uses `-0.01em` (`--ifm-letter-spacing-base`) and chapter headings `-0.02em` (`--ifm-letter-spacing-headings`), both in `custom.css`. Display headings on the home and blueprint pages set their own, slightly tighter values for their larger sizes.
@@ -276,6 +281,15 @@ These rules apply to every page and component, including the home page, the blue
 ## Sidebar Configuration
 
 Sidebars are defined in `sidebars.ts` and exported as `farSidebar`, `audSidebar`, `regSidebar`, `barSidebar`, `iscSidebar`, and `tcpSidebar`. Each sidebar entry references a doc by its ID (the file path relative to `docs/`, without the `.md` extension). Each sidebar starts with the section's index page (titled "Financial Accounting and Reporting (FAR)" and so on, in its front matter), followed by one category per part of the book; every category is always open (see the sidebar design rule above).
+
+## Versioning
+
+The book has one version, and it is a date: the date of the commit being built (`plugins/book-version.ts`). On `main` that is the latest merge, because GitHub stamps the merge, squash, or rebase commit with the time it lands, so every production deploy carries a new version with nothing to bump by hand. Workers Builds passes the commit as `WORKERS_CI_COMMIT_SHA`; local builds use `HEAD`. Dates are in UTC.
+
+- **Footer.** Every page's footer reads "Updated December 5, 2026 (e03d9e5)": the date links to What's new and the short SHA to the commit on GitHub. The same version (date, label, and full SHA) is in `customFields.bookVersion` and in `refs.json`.
+- **Page dates.** Each chapter shows "Last updated on ..." above the Previous and Next links, from the last commit that touched its file (`showLastUpdateTime`). This needs full git history, so `npm run build` first runs `scripts/fetch-git-history.mjs`, which fetches the rest of a shallow clone. If that fails, the build still succeeds, but the dates are left off rather than shown wrong. A commit that touches every chapter, such as a bulk find-and-replace, moves every page's date, so keep sweeping mechanical changes rare. The dev server shows placeholder dates.
+- **What's new.** `src/pages/whats-new.md` lists the changes readers should know about, grouped by month, newest first: new chapters, rewritten sections, corrected rules, and new features. Add an entry in the same pull request as the change. Skip typo and wording fixes.
+- **Announcement bar.** For a change every reader should see, update the announcement bar in `docusaurus.config.ts` and give it a new `id`. Docusaurus remembers who closed the bar by its `id`, so a new one shows it again to those readers.
 
 ## Deployment
 
@@ -292,4 +306,5 @@ When a page moves, add a 301 rule to `static/_redirects` (Cloudflare's `_redirec
 
 - The `tsconfig.json` extends `@docusaurus/tsconfig` and unsets its `baseUrl`, which TypeScript 7 no longer supports.
 - Run `npm run typecheck` to check types without building.
+- The local plugins in `plugins/` are TypeScript too; `docusaurus.config.ts` imports them directly. `scripts/fetch-git-history.mjs` is plain JavaScript because `npm run build` runs it with `node` before Docusaurus starts.
 - All source files in `src/` should be TypeScript (`.ts` / `.tsx`). Never commit compiled `.js` copies next to them (they are gitignored): webpack resolves `.js` before `.tsx`, so a stale copy silently replaces the real component, and duplicate pages cause "Duplicate routes found" warnings.

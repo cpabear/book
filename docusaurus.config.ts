@@ -4,8 +4,18 @@ import type * as Preset from "@docusaurus/preset-classic";
 import remarkMath from "remark-math";
 import rehypeKatex from "rehype-katex";
 import bookRefs from "./plugins/book-refs";
+import { getBookVersion, hasFullGitHistory } from "./plugins/book-version";
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
+
+// The book's version is the date of the commit being built, which on main is
+// the latest merge (see plugins/book-version.ts). It appears in the footer and
+// in refs.json.
+const bookVersion = getBookVersion();
+const repository = "https://github.com/cpabear/book";
+const versionNote = bookVersion.commit
+  ? `Updated <a href="/whats-new">${bookVersion.label}</a> (<a href="${repository}/commit/${bookVersion.commit}">${bookVersion.commit.slice(0, 7)}</a>).`
+  : `Updated <a href="/whats-new">${bookVersion.label}</a>.`;
 
 const config: Config = {
   title: "CPA Bear",
@@ -28,11 +38,14 @@ const config: Config = {
   // Production URL. The site is deployed to Cloudflare Workers (see wrangler.jsonc).
   url: "https://book.cpabear.com",
   baseUrl: "/",
+  customFields: {
+    bookVersion,
+  },
   trailingSlash: false, // Don't add a trailing slash to the end of URLs
 
   onBrokenLinks: "throw",
   // Links to a heading that does not exist fail the build too. Headings have
-  // fixed IDs (see "Stable references" in AGENTS.md).
+  // fixed IDs (see "Stable References" in AGENTS.md).
   onBrokenAnchors: "throw",
 
   // Even if you don't use internationalization, you can use this field to set
@@ -53,6 +66,10 @@ const config: Config = {
           // Show the whole table of contents: every part stays open, and its
           // label is a heading rather than a toggle (styled in custom.css).
           sidebarCollapsible: false,
+          // "Last updated on ..." under each chapter, from git history. Left
+          // off when the clone is shallow, where the dates would be wrong (see
+          // scripts/fetch-git-history.mjs).
+          showLastUpdateTime: hasFullGitHistory(),
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           // editUrl: "https://github.com/cpabear/book/",
@@ -204,6 +221,10 @@ const config: Config = {
               label: "About",
               to: "/about",
             },
+            {
+              label: "What's new",
+              to: "/whats-new",
+            },
           ],
         },
         {
@@ -237,7 +258,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} CPA Bear.`,
+      copyright: `Copyright © ${new Date().getFullYear()} CPA Bear. ${versionNote}`,
     },
     prism: {
       theme: prismThemes.github,

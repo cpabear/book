@@ -525,6 +525,39 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
   text-underline-offset: 0.15em;
 }
 
+/* "Last updated on ..." under each chapter, from git history: quiet
+   interface text like the Previous and Next labels below it, upright and
+   without Docusaurus's bold date. */
+.theme-doc-footer-edit-meta-row .col {
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.875rem;
+  font-style: normal;
+  font-weight: 450;
+  color: var(--ifm-color-gray-700);
+}
+
+[data-theme="dark"] .theme-doc-footer-edit-meta-row .col {
+  color: var(--ifm-color-gray-600);
+}
+
+.theme-last-updated b {
+  font-weight: inherit;
+}
+
+/* The footer's version note ("Updated December 5, 2026 (e03d9e5)") links to
+   What's new and to the commit. On the dark footer the link color is too dark
+   to read, so the links take the footer text color with an underline. */
+.footer__copyright a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+
+.footer__copyright a:hover {
+  color: var(--ifm-footer-link-hover-color);
+}
+
 /* Design tokens for the home page and the blueprint guide. Both pages wrap
    their content in `.landing` and read every color from these variables. */
 .landing {
