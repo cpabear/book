@@ -42,6 +42,32 @@ Restricted fund balance carries constraints that the government cannot remove on
 
 Committed fund balance is constrained by **formal action** (an ordinance or resolution) of the government's highest level of decision-making authority, typically the city council or county board. Only the same body, through the same type of action, can remove or change the commitment. The action must be taken **before year-end**, although the exact amount may be determined after year-end.
 
+<MultipleChoice>
+
+Bear City's council is its highest level of decision-making authority. At December 31, Year 2, the general fund's balance includes the following amounts:
+
+| Item | Amount |
+|---|--:|
+| Set aside by an ordinance adopted November 15, Year 2, for a new fire station | \$300,000 |
+| Set aside by an ordinance adopted December 10, Year 2, that commits the general fund's Year 2 excess of revenues over expenditures to park improvements; the amount was determined when the books were closed in February, Year 3 | 120,000 |
+| Earmarked by the finance director, under authority delegated by the council, for software upgrades | 80,000 |
+| Set aside by an ordinance adopted January 20, Year 3, for a library roof | 200,000 |
+
+What amount should Bear City report as committed fund balance in its December 31, Year 2, general fund balance sheet?
+
+- \$300,000
+  > This leaves out the park amount because its size was not known until February. The formal action must come before year-end, but the amount may be determined afterward, so the \$120,000 is committed.
+- [o] \$420,000
+  > The fire station (\$300,000) and the park improvements (\$120,000), both committed by ordinances the council adopted before year-end.
+- \$500,000
+  > This adds the finance director's \$80,000 earmark. An official's earmark expresses intent, so it is assigned; only formal action of the council creates a commitment.
+- \$620,000
+  > This adds the library roof. The council adopted that ordinance after year-end, so at December 31, Year 2, the \$200,000 is not yet committed.
+
+Committed fund balance is constrained by formal action of the highest level of decision-making authority, taken before year-end. The amount may be determined later, as long as the action itself comes first. Both the November and the December ordinances qualify: \$300,000 + \$120,000 = \$420,000. The finance director's earmark is assigned fund balance, and the library roof amount is still unassigned at December 31, Year 2, because the council acted after year-end.
+
+</MultipleChoice>
+
 ### Assigned {/* #assigned */}
 
 Assigned fund balance reflects the government's **intent** to use resources for a specific purpose, where the intent falls short of a restriction or commitment. The intent can be expressed by the governing body itself or by a body or official it has delegated authority to, such as a finance committee or the finance director. No formal ordinance is needed. Two common sources of assigned fund balance:
@@ -98,6 +124,31 @@ When an expenditure qualifies for more than one classification, which resources 
 - **Within unrestricted amounts**, GASB 54 sets a default that applies when the government has no policy: **committed** amounts are spent first, then **assigned**, then **unassigned**. The more constrained money goes first.
 
 A government may adopt a different policy, for example spending unassigned before assigned. If an exam question states a policy, follow it; if it does not, assume restricted first and then the GASB 54 default. Either way, the policy is disclosed in the notes.
+
+<MultipleChoice>
+
+At January 1, Year 2, Bear City's general fund holds the following amounts for park improvements, along with \$900,000 of unassigned fund balance:
+
+| Source | Amount |
+|---|--:|
+| Unspent state grant, restricted to park improvements | \$40,000 |
+| Committed to park improvements by council ordinance | 120,000 |
+| Assigned to park improvements by the finance director | 50,000 |
+
+The city's policy is to spend restricted amounts first when restricted and unrestricted resources are both available. It has no policy on the order in which unrestricted amounts are spent. During Year 2, the general fund spends \$190,000 on park improvements and has no other activity for that purpose. What amounts should Bear City report as assigned and committed fund balance for park improvements, respectively, at December 31, Year 2?
+
+- \$0; \$0
+  > This spends the committed and assigned amounts before the grant, which leaves part of the grant unspent. The city's policy is to use restricted resources first.
+- \$0; \$20,000
+  > This spends assigned amounts before committed ones. With no policy of its own, the city follows the GASB 54 default: committed first, then assigned, then unassigned.
+- [o] \$20,000; \$0
+  > The grant (\$40,000) goes first under the city's policy, then all \$120,000 of committed fund balance, then \$30,000 of the assigned amount, leaving \$20,000 assigned.
+- \$50,000; \$120,000
+  > This spends unassigned fund balance before the committed and assigned amounts. The GASB 54 default spends the more constrained unrestricted amounts first.
+
+The city's policy puts restricted resources first, so the \$40,000 grant is spent first. Because the city has no policy for unrestricted amounts, the GASB 54 default applies to them: committed, then assigned, then unassigned. The remaining \$150,000 uses all \$120,000 of committed fund balance and \$30,000 of the assigned amount. At year-end, \$20,000 remains assigned to park improvements, nothing remains committed, and unassigned fund balance is still \$900,000.
+
+</MultipleChoice>
 
 ---
 
@@ -220,3 +271,34 @@ Fund balance (governmental funds) and net position (government-wide) are differe
 | **Components** | Nonspendable, restricted, committed, assigned, unassigned | Net investment in capital assets, restricted, unrestricted |
 
 Committed and assigned fund balance have no counterpart in net position. Constraints imposed by the government's own governing body are not restrictions, so in the government-wide statements those amounts are part of **unrestricted** net position. See [Net Position and Components](net-position-and-components.md). The required reconciliation from total governmental fund balances to governmental activities net position is covered in [Deriving Government-Wide Financial Statements](deriving-government-wide-financial-statements.md).
+
+Nonspendable fund balance splits between the two. Inventory and prepaid items are nonspendable only because of their form; no outside party restricts them, so they are part of unrestricted net position. The principal of a permanent fund must be kept intact under the terms of a donor or a law, so it is restricted net position, reported as **nonexpendable**.
+
+<MultipleChoice>
+
+At December 31, Year 2, Bear City's governmental funds report the following fund balances:
+
+| Fund and classification | Amount |
+|---|--:|
+| General fund: nonspendable (supplies inventory) | \$50,000 |
+| General fund: restricted (unspent federal grant) | 200,000 |
+| General fund: committed by council ordinance | 300,000 |
+| General fund: assigned by the finance director | 100,000 |
+| General fund: unassigned | 600,000 |
+| Permanent fund: nonspendable (principal that must be kept intact) | 500,000 |
+| Permanent fund: restricted (earnings available for cemetery care) | 30,000 |
+
+Ignore capital assets, long-term liabilities, and other reconciling items. What amount of these resources should Bear City report as unrestricted net position of governmental activities in its December 31, Year 2, government-wide statement of net position?
+
+- \$600,000
+  > This counts only unassigned fund balance. The committed and assigned amounts and the supplies inventory carry no external restriction either, so they are unrestricted net position too.
+- \$750,000
+  > This treats the committed amount as restricted because the council acted by ordinance. A constraint the government imposes on itself, and can remove, is not a restriction of net position.
+- \$1,000,000
+  > This treats all nonspendable fund balance as restricted, including the inventory. Inventory is nonspendable only because of its form; only the permanent fund principal is restricted.
+- [o] \$1,050,000
+  > The inventory (\$50,000), committed (\$300,000), assigned (\$100,000), and unassigned (\$600,000) amounts carry no external restriction.
+
+Of the \$1,780,000 of total fund balance, restricted net position is the grant (\$200,000), the permanent fund principal (\$500,000, nonexpendable), and the permanent fund's earnings (\$30,000), or \$730,000. Everything else is unrestricted: \$1,780,000 - \$730,000 = \$1,050,000. Committed and assigned fund balance have no counterpart in net position, and nonspendable fund balance is restricted only when an outside party or a law requires the resources to be kept intact.
+
+</MultipleChoice>

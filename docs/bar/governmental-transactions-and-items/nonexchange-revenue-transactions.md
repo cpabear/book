@@ -42,6 +42,8 @@ For the last two classes, the key is the **eligibility requirements**:
 
 **Purpose restrictions are not eligibility requirements.** A grant that must be spent on road repairs is recognized as revenue as soon as the eligibility requirements are met, even if no road has been repaired yet. The purpose restriction shows up as restricted net position (or restricted fund balance), not as delayed revenue.
 
+The **provider** of a government-mandated or voluntary transaction, such as a state that gives grants to its cities, applies the same eligibility requirements from the other side. It recognizes an expense (and a liability, if it has not yet paid) when all eligibility requirements are met, which is the same point at which the recipient recognizes revenue.
+
 ### What to Record When Cash Arrives Early {/* #what-to-record-when-cash-arrives-early */}
 
 Cash sometimes arrives before the revenue can be recognized. What to record depends on **why** the revenue is not yet recognized:
@@ -58,6 +60,31 @@ An advance on a cost-reimbursement grant is a **liability**, not a deferred infl
 
 :::
 
+<MultipleChoice>
+
+During its fiscal Year 2, a state made the following payments to Bear City. Bear City meets the required recipient characteristics for each.
+
+| Payment | Amount |
+|---|--:|
+| Unrestricted aid, with all eligibility requirements met | \$1,000,000 |
+| Aid that may be used only in fiscal Year 3, with all other requirements met | 400,000 |
+| Advance on a cost-reimbursement grant, before Bear City incurred any allowable costs | 600,000 |
+
+What amount should the state report as grant expense in its fiscal Year 2 government-wide statement of activities?
+
+- [o] \$1,000,000
+  > Only the unrestricted aid met all eligibility requirements in fiscal Year 2, so only it is an expense of the state.
+- \$1,400,000
+  > This adds the aid that may be used only in fiscal Year 3. Until that time requirement is met, the state reports a deferred outflow of resources, the mirror of the city's deferred inflow.
+- \$1,600,000
+  > This adds the advance on the cost-reimbursement grant. Until Bear City incurs allowable costs, the state reports the payment as an advance, an asset, and the city reports a liability.
+- \$2,000,000
+  > This expenses every payment when it is made. A provider applies the same eligibility requirements as the recipient and recognizes expense only when all of them are met.
+
+Providers of government-mandated and voluntary nonexchange transactions recognize expense when all eligibility requirements are met, the same point at which the recipient recognizes revenue. A payment made before a time requirement is met is a deferred outflow of resources, and a payment made before another requirement is met, such as incurring allowable costs, is an asset (an advance). Grant expense is \$1,000,000.
+
+</MultipleChoice>
+
 ---
 
 ## Recognition on the Modified Accrual Basis {/* #recognition-on-the-modified-accrual-basis */}
@@ -73,6 +100,32 @@ Governmental funds apply the accrual rules above and then add one more test: the
 Each government sets and discloses its availability period. For **property taxes**, it generally may not exceed **60 days** after year-end. For other revenues, such as grants, governments often use longer periods.
 
 A receivable that meets the accrual criteria but will not be collected within the availability period is recorded in the fund with an offsetting **deferred inflow of resources (unavailable revenue)**. The revenue is recognized in the fund in the later period when the resources become available. Government-wide, it is revenue now.
+
+<MultipleChoice>
+
+Grizzly County's fiscal year ends December 31. Its availability periods are 60 days after year-end for property taxes and one year after year-end for reimbursement grants. For Year 2:
+
+| Item | Amount |
+|---|--:|
+| Year 2 property tax levy collected during Year 2 | \$4,000,000 |
+| Year 2 property tax levy collected February 15, Year 3 | 150,000 |
+| Year 2 property tax levy collected April 15, Year 3 | 100,000 |
+| Allowable costs incurred in Year 2 under a state cost-reimbursement grant; the state paid the county in May, Year 3 | 300,000 |
+
+The county expects to collect all of the levy. What total amount of property tax and grant revenue should Grizzly report in its Year 2 general fund statement of revenues, expenditures, and changes in fund balance?
+
+- \$4,000,000
+  > This counts only cash collected during Year 2. Under modified accrual, revenue that meets the accrual criteria and is collected within the availability period is also revenue of Year 2.
+- \$4,150,000
+  > This applies the 60-day property tax period to the grant. The 60-day limit is for property taxes; under the county's one-year period for reimbursement grants, the May payment is available.
+- \$4,300,000
+  > This leaves out the taxes collected February 15. They were collected within 60 days after year-end, so they are available and are revenue of Year 2.
+- [o] \$4,450,000
+  > Property taxes collected during the year or within 60 days after it (\$4,150,000), plus the grant, whose costs were incurred in Year 2 and whose payment came within the one-year grant period (\$300,000).
+
+Modified accrual applies the accrual rule first and then the availability test, using the period the government has set for each kind of revenue. Property taxes of \$4,000,000 + \$150,000 are available; the \$100,000 collected in April is a deferred inflow of resources (unavailable revenue) at year-end. The grant's eligibility requirement was met when the county incurred the allowable costs, and the May payment falls within the one-year availability period for grants. Revenue is \$4,150,000 + \$300,000 = \$4,450,000.
+
+</MultipleChoice>
 
 ---
 
@@ -95,6 +148,32 @@ Dec 31, 20X4
 Dr. Sales Tax Receivable[a] 300,000
 Cr. Deferred Inflows of Resources (Unavailable Revenue)[di] 300,000
 ```
+
+<MultipleChoice>
+
+Bear City imposes a sales tax, uses a 60-day availability period for sales taxes, and has a December 31 year-end. For Year 2:
+
+| Item | Amount |
+|---|--:|
+| Tax on Year 2 sales, remitted by retailers during Year 2 | \$2,400,000 |
+| Tax on December, Year 2, sales, remitted January 20, Year 3 | 250,000 |
+| Tax on fourth-quarter Year 2 sales by quarterly filers, remitted April 30, Year 3 | 80,000 |
+| Payment received from a retailer in December, Year 2, for tax on its January, Year 3, sales | 30,000 |
+
+What amount should Bear City report as sales tax revenue in its Year 2 government-wide statement of activities?
+
+- \$2,400,000
+  > This counts only cash received during Year 2. On the accrual basis, derived tax revenue is recognized when the underlying sales occur, whenever the tax is remitted.
+- \$2,650,000
+  > This applies the 60-day availability test, which is the general fund's amount. The government-wide statements use the accrual basis, with no availability test, so the April remittance counts too.
+- [o] \$2,730,000
+  > Tax on all Year 2 sales: \$2,400,000 + \$250,000 + \$80,000, whenever it is remitted.
+- \$2,760,000
+  > This adds the payment for January, Year 3, sales. Derived tax revenue is recognized when the underlying sale occurs; cash received before the sale is a liability.
+
+Sales tax is derived tax revenue. On the accrual basis, it belongs to the period of the underlying sales, net of estimated refunds: \$2,400,000 + \$250,000 + \$80,000 = \$2,730,000. The \$30,000 received for January sales is a liability. In the general fund, the \$80,000 remitted in April falls outside the 60-day availability period, so it is a deferred inflow of resources there, and fund revenue is \$2,650,000.
+
+</MultipleChoice>
 
 ### Shared Revenues {/* #shared-revenues */}
 

@@ -55,6 +55,23 @@ Bear Co. sells Panda Industries a software license, implementation services, and
 
 The contract has **two** performance obligations: the customized software (license plus implementation) and PCS. Implementation that a third party could perform still passes the first test, but significant customization makes it fail the second. If the implementation were routine setup instead, the contract would have three performance obligations.
 
+<MultipleChoice>
+
+Grizzly Inc. contracts with Panda Industries for \$9,000,000 to design and build a production line. Grizzly will supply six machines, install them, and write the control software that links them, and it is responsible for integrating all of them into a working line that meets Panda's output specifications. Grizzly sells each machine separately, and other firms offer installation. The contract also includes a standard training course for Panda's operators, which Grizzly sells separately and which does not change the line, and three years of remote monitoring once the line is running, which Grizzly also sells separately. How many performance obligations does the contract contain?
+
+- 1
+  > This combines everything in the contract because it has one price. The training and the monitoring are sold separately and are not inputs to the line, so each is a separate performance obligation.
+- 2
+  > This combines the training with the production line because the course is about the line. A standard course sold separately that does not modify the line is distinct.
+- [o] 3
+  > The machines, installation, and software are inputs to the integrated line Grizzly has promised, so they form one performance obligation. The training and the monitoring are each distinct.
+- 10
+  > This counts each machine, the installation, and the software separately. Each is capable of being distinct, but Grizzly's significant integration service makes them inputs to one combined output, so they are not separately identifiable.
+
+A promise is a separate performance obligation only if it is capable of being distinct and separately identifiable within the contract. The machines, installation, and software each pass the first test, but Grizzly's significant integration service combines them into one output, the working line, so together they are one performance obligation. The training and the monitoring are sold separately and do not modify or depend on the integration, so each is distinct. The monitoring is a series of similar services over three years and counts as one performance obligation. The total is three.
+
+</MultipleChoice>
+
 ---
 
 ## Variable and Noncash Consideration {/* #variable-and-noncash-consideration */}
@@ -72,6 +89,23 @@ Many contracts include consideration that depends on future events: discounts, r
 
 The estimate is then **constrained**: variable consideration is included in the transaction price only to the extent it is **probable that a significant reversal** of cumulative revenue will not occur once the uncertainty is resolved. The risk of a reversal is higher when the amount depends on factors outside the entity's influence (such as market prices or weather), when the uncertainty will last a long time, when the entity has limited experience with similar contracts, or when the range of possible outcomes is broad.
 
+<MultipleChoice>
+
+On January 1, Year 1, Kodiak Corp. agrees to manage an investment fund for Polar Inc. for two years. Kodiak receives a fixed base fee of \$250,000 a year, earned evenly as it provides the service, plus an incentive fee of 20% of the fund's return above a market benchmark, measured over the full two years and paid at the end of Year 2. The fund's return depends on market prices, which are highly volatile. If the incentive fee were measured on December 31, Year 1, it would be \$400,000. Kodiak estimates a 50% chance that it will earn about that amount and a 50% chance that it will earn nothing. What amount of revenue should Kodiak recognize from the contract for Year 1?
+
+- [o] \$250,000
+  > The base fee for Year 1. The incentive fee depends on market prices outside Kodiak's influence, and the uncertainty lasts another year, so the constraint keeps it out of the transaction price.
+- \$350,000
+  > This includes the expected value of the incentive fee (\$200,000) in the transaction price and recognizes half of the total: (\$500,000 + \$200,000) × 50%. The constraint excludes the incentive fee.
+- \$450,000
+  > This includes the incentive fee as measured at the end of Year 1 (\$400,000) and recognizes half of the total: (\$500,000 + \$400,000) × 50%. The fee can still fall to zero, so it is excluded.
+- \$650,000
+  > This treats the incentive fee measured at the end of Year 1 as earned. The fee is not known until the end of Year 2, and until then it is variable consideration subject to the constraint.
+
+Variable consideration goes into the transaction price only to the extent it is probable that a significant reversal of cumulative revenue will not occur. An incentive fee based on a fund's market return is the standard case that fails that test: the amount depends on market prices outside Kodiak's influence, the uncertainty lasts until the end of Year 2, and the possible outcomes range from \$0 to well above \$400,000. Kodiak's transaction price is the \$500,000 base fee, and it recognizes \$250,000 in Year 1. It adds the incentive fee when the uncertainty resolves.
+
+</MultipleChoice>
+
 ### Example: Bear Co. Performance Bonus {/* #example-bear-co-performance-bonus */}
 
 Bear Co. agrees to a consulting engagement with Polar Inc. for a base fee of \$200,000, plus a \$50,000 bonus if the project is finished by March 31. Bear Co. estimates a 90% chance of finishing on time, based on a strong record on similar projects.
@@ -80,12 +114,29 @@ The expected value would be \$50,000 × 90% = \$45,000, but that amount cannot a
 
 ### Noncash Consideration and Consideration Payable to a Customer {/* #noncash-consideration-and-consideration-payable-to-a-customer */}
 
-**Noncash consideration**, such as goods, services, or shares received from the customer, is measured at fair value at contract inception. **Consideration payable to a customer**, such as a coupon, a slotting fee, or equity instruments the seller grants to the customer, reduces the transaction price unless it pays for a distinct good or service the customer provides to the seller.
+**Noncash consideration**, such as goods, services, or shares received from the customer, is measured at fair value at contract inception. **Consideration payable to a customer**, such as a coupon, a slotting fee, or equity instruments the seller grants to the customer, reduces the transaction price unless it pays for a distinct good or service the customer provides to the seller. Even then, only the fair value of that good or service is a purchase; any payment above fair value reduces the transaction price, and if the seller cannot estimate the fair value, the whole payment does.
 
 Two ASUs refine how these rules apply to shares and options. Both are effective for annual periods beginning after December 15, 2026, and are eligible for testing starting January 1, 2027.
 
 - **Shares or options granted to a customer (ASU 2025-04).** If the award vests based on the customer's purchases (including purchases by the customer's own customers), the vesting condition is a **performance condition** under Topic 718, so the award reduces revenue only if it is probable that the customer will meet the purchase target. Topic 718 alone decides that probability: the Topic 606 constraint on variable consideration does not apply to the award. The seller must also estimate forfeitures; it cannot elect to account for them as they occur. Awards to employees and other nonemployees are unchanged.
 - **Shares or options received from a customer (ASU 2025-07).** These are accounted for as noncash consideration under Topic 606, not as a derivative (Topic 815) or an equity investment (Topic 321), until the seller's right to receive or keep them is unconditional.
+
+<MultipleChoice>
+
+In Year 1, Bear Co. sells \$1,000,000 of products to Polar Inc., a retailer, and control of all of them passes to Polar during the year. Bear pays Polar a \$30,000 slotting fee to place the products on its shelves. Bear also pays Polar \$60,000 to feature the products in Polar's weekly advertising. The advertising is a distinct service that Bear could buy from others, and its fair value is \$40,000. What amount of revenue should Bear recognize from Polar for Year 1?
+
+- \$910,000
+  > This deducts the whole advertising payment. The advertising is a distinct service, so its \$40,000 fair value is a selling expense, and only the \$20,000 paid above fair value reduces revenue.
+- [o] \$950,000
+  > The slotting fee (\$30,000) and the advertising payment in excess of fair value (\$20,000) reduce the transaction price: \$1,000,000 - \$30,000 - \$20,000.
+- \$970,000
+  > This deducts the slotting fee but treats the whole advertising payment as an expense. Only the service's \$40,000 fair value is a purchase; the \$20,000 above it reduces revenue.
+- \$1,000,000
+  > This expenses both payments. A slotting fee buys no distinct good or service from the customer, so it reduces the transaction price, as does the advertising payment above fair value.
+
+Consideration payable to a customer reduces the transaction price unless it pays for a distinct good or service, and then only up to that good or service's fair value. Shelf space bought with a slotting fee is not a distinct service separate from the sale, so the \$30,000 reduces revenue. Of the \$60,000 advertising payment, \$40,000 buys a distinct service and is selling expense, and the \$20,000 excess reduces revenue. Revenue is \$1,000,000 - \$30,000 - \$20,000 = \$950,000.
+
+</MultipleChoice>
 
 ---
 
@@ -144,7 +195,32 @@ Dr. Construction Costs[x] 720,000
 Cr. Cash, Materials, and Payables[Cash=a, Materials=a, Payables=l] 720,000
 ```
 
-If revised estimates show that a construction-type or production-type contract will lose money overall, the **entire expected loss** is recognized immediately (ASC 605-35), not spread over the remaining work.
+If revised estimates show that a construction-type or production-type contract will lose money overall, the **entire expected loss** is recognized immediately (ASC 605-35), not spread over the remaining work. In the year the loss first appears, the gross loss recognized is the total expected loss plus any gross profit recognized on the contract in earlier years, which must be reversed.
+
+<MultipleChoice>
+
+Polar Inc. contracts to build an office building on Grizzly Inc.'s land for a fixed price of \$5,000,000 and recognizes revenue over time using cost-to-cost. The contract and Polar's costs are:
+
+| | Year 1 | Year 2 |
+|---|--:|--:|
+| Cumulative costs incurred | \$1,600,000 | \$3,900,000 |
+| Estimated total costs | 4,000,000 | 5,200,000 |
+| Billings to date | 1,800,000 | 3,600,000 |
+
+What amount of gross profit or loss should Polar recognize on the contract for Year 2?
+
+- [o] (\$600,000)
+  > The entire expected loss of \$200,000 (\$5,000,000 - \$5,200,000) plus the reversal of the \$400,000 of gross profit recognized in Year 1.
+- (\$550,000)
+  > This recognizes only the loss on the work done so far: cumulative revenue of 75% × \$5,000,000 = \$3,750,000, less costs of \$3,900,000, less Year 1's \$400,000. The entire expected loss is recognized as soon as it appears.
+- (\$200,000)
+  > This recognizes the total expected loss but leaves Year 1's \$400,000 of gross profit in place. By the end of Year 2, cumulative results must show the whole \$200,000 loss, so the Year 1 profit is reversed.
+- \$575,000
+  > This keeps the original estimate of total costs (\$4,000,000), giving 97.5% complete and cumulative gross profit of \$975,000. The revised estimate must be used, and it shows a loss.
+
+In Year 1, Polar was 40% complete (\$1,600,000 ÷ \$4,000,000) and recognized gross profit of 40% × (\$5,000,000 - \$4,000,000) = \$400,000. In Year 2, the revised total cost of \$5,200,000 means the contract will lose \$200,000. The entire expected loss is recognized at once, so cumulative gross profit at the end of Year 2 must be a \$200,000 loss. Year 2 gross loss is \$200,000 + \$400,000 = \$600,000. Billings do not affect the amount.
+
+</MultipleChoice>
 
 ---
 
@@ -162,6 +238,23 @@ Bear Co. sells three products together for \$180,000. Their standalone selling p
 | **Total** | **\$200,000** | **100%** | **\$180,000** |
 
 The discount may be allocated to only some of the obligations if observable evidence shows it belongs to them, for example because Bear Co. regularly sells those items as a discounted bundle on their own.
+
+<MultipleChoice>
+
+Bear Co. sells products A, B, and C to Polar Inc. for \$112,000. Bear regularly sells each product separately at its standalone selling price: A at \$40,000, B at \$60,000, and C at \$40,000. Bear also regularly sells B and C together for \$72,000, and it regularly sells A alone at its full standalone selling price. Each product is a separate performance obligation. What amount of the transaction price should Bear allocate to product B?
+
+- \$32,000
+  > This puts the whole \$28,000 discount on product B. The evidence ties the discount to B and C together, so it is shared between them in proportion to their standalone selling prices.
+- \$36,000
+  > This splits the \$72,000 for B and C equally. The discount is shared between them in proportion to their standalone selling prices, and B's is the larger.
+- [o] \$43,200
+  > The \$28,000 discount matches the discount Bear regularly gives on B and C together, so A gets \$40,000 and the \$72,000 for B and C is split by standalone selling price: \$72,000 × 60%.
+- \$48,000
+  > This spreads the discount over all three products: \$112,000 × (\$60,000 ÷ \$140,000). Observable evidence shows the whole discount belongs to B and C.
+
+The standalone selling prices total \$140,000, so the contract carries a \$28,000 discount. Bear regularly sells B and C together for \$72,000, a \$28,000 discount from their \$100,000 of standalone selling prices, and sells A at full price. That is observable evidence that the whole discount belongs to B and C. A is allocated \$40,000, and the remaining \$72,000 is split between B and C by standalone selling price: B gets \$72,000 × (\$60,000 ÷ \$100,000) = \$43,200 and C gets \$28,800.
+
+</MultipleChoice>
 
 ### Contract Modifications {/* #contract-modifications */}
 
@@ -244,6 +337,30 @@ Polar Inc. runs an online store. In one product line, Polar Inc. buys goods from
 
 Brief physical possession, such as goods passing through a warehouse for a day, does not by itself establish control. Look for who bears the responsibility, the risk, and the pricing decision.
 
+<MultipleChoice>
+
+Polar Inc. runs an online store with two product lines. In Year 1:
+
+| Product line | Terms | Year 1 results |
+|---|---|---|
+| Outdoor gear | Polar buys the goods, holds them in its warehouse, sets the prices, and accepts returns | Sales to customers \$2,000,000; cost of the goods \$1,500,000 |
+| Home goods | Suppliers set the prices, ship directly to customers, and handle returns; Polar keeps a 15% fee | Customers paid \$3,000,000 |
+
+What amount of revenue should Polar report for Year 1?
+
+- \$950,000
+  > This reports both lines net. Polar controls the outdoor gear before it passes to customers, so it is the principal for that line and reports the full \$2,000,000.
+- [o] \$2,450,000
+  > Polar is the principal for the outdoor gear (\$2,000,000 gross) and an agent for the home goods (15% × \$3,000,000 = \$450,000).
+- \$3,500,000
+  > This reverses the two lines, reporting the outdoor gear net (\$500,000) and the home goods gross. Polar controls the outdoor gear but only arranges the home goods sales.
+- \$5,000,000
+  > This reports both lines gross. For the home goods, the suppliers have the inventory risk, set the price, and fulfill the order, so Polar is an agent and reports only its fee.
+
+A principal controls the goods before they pass to the customer and reports revenue gross; an agent arranges for another party to provide them and reports its fee. For the outdoor gear, Polar has the inventory risk, sets the price, and is responsible for the goods, so it reports \$2,000,000 of revenue and \$1,500,000 of cost of sales. For the home goods, the suppliers do all three, so Polar reports its \$450,000 fee. Revenue is \$2,000,000 + \$450,000 = \$2,450,000.
+
+</MultipleChoice>
+
 ---
 
 ## Using Data Analytics to Detect Revenue Errors {/* #using-data-analytics-to-detect-revenue-errors */}
@@ -265,6 +382,23 @@ $$
 $$
 
 For a year, multiply by 365; for a quarter, use the quarter's revenue and about 91 days.
+
+<MultipleChoice>
+
+Grizzly Inc.'s Year 2 revenue dashboard shows revenue of \$7,665,000, accounts receivable of \$1,365,000 at December 31, and days sales outstanding (DSO) of 65 days, up from 48 days in Year 1. Investigating the rise, Grizzly's controller finds a \$365,000 sale that was billed and recorded as revenue on December 30, Year 2, but shipped on January 4, Year 3. Under the contract, control passes to the customer on shipment, and the customer does not have to pay until the goods are delivered. Based on a 365-day year, what is Grizzly's Year 2 DSO after the error is corrected?
+
+- 47.6 days
+  > This removes the sale from receivables but not from revenue: \$1,000,000 ÷ \$7,665,000 × 365. The correction reduces both.
+- [o] 50.0 days
+  > Corrected receivables of \$1,000,000 divided by corrected revenue of \$7,300,000, times 365.
+- 65.0 days
+  > This is the DSO before the correction. Removing the cutoff error changes both receivables and revenue.
+- 68.3 days
+  > This removes the sale from revenue but not from receivables: \$1,365,000 ÷ \$7,300,000 × 365. The billing is reversed too, because the customer has no obligation to pay until delivery.
+
+Control passed on January 4, Year 3, so the sale belongs in Year 3, and the correction removes \$365,000 from both revenue and receivables. Corrected DSO is \$1,000,000 ÷ \$7,300,000 × 365 = 50.0 days. The cutoff error explains 15 of the 17 days added since Year 1, because a sale billed at year-end sits entirely in receivables.
+
+</MultipleChoice>
 
 ### Example: Reading Bear Co.'s Revenue Dashboard {/* #example-reading-bear-cos-revenue-dashboard */}
 

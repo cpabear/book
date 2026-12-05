@@ -27,6 +27,23 @@ Only a few R&D-related items ever appear on the balance sheet:
 
 Activities unique to the extractive industries (such as oil and gas exploration) are outside ASC 730.
 
+<MultipleChoice>
+
+Panda Industries incurs each of the following costs in Year 1. Which one should Panda capitalize rather than charge to research and development expense as incurred?
+
+- Building and testing a preproduction prototype of a new kitchen appliance
+  > A preproduction prototype comes before commercial production, so designing, building, and testing it is R&D, expensed as incurred.
+- [o] Coding software for sale after technological feasibility, before release
+  > Costs of producing the product masters of software to be sold, from technological feasibility to general release, are capitalized under ASC 985-20. Only the costs before feasibility are R&D.
+- Materials consumed in a pilot plant too small for economical commercial production
+  > A pilot plant that is not of a scale economically feasible for commercial production is an R&D activity, and the materials it consumes are R&D expense.
+- Equipment built for one experiment, with no alternative future use
+  > Equipment with no alternative future use is R&D expense in full when acquired, even if it will physically last for years.
+
+ASC 730 expenses R&D as incurred, and only a few related costs reach the balance sheet: items with an alternative future use, in-process R&D acquired in a business combination, and software costs capitalized under the software standards. Coding software to be sold after technological feasibility is the only cost listed that falls in one of those groups. Prototypes, pilot plants, and single-use equipment are classic R&D.
+
+</MultipleChoice>
+
 ---
 
 ## Costs Included in R&D {/* #costs-included-in-rd */}
@@ -55,6 +72,34 @@ R&D expense also includes:
 - **Salaries, wages, and benefits** of employees engaged in R&D.
 - **Contract services**, meaning the cost of work that outside parties (contract labs, universities) perform for the entity's own R&D.
 - A **reasonable allocation of indirect costs** clearly related to R&D. General and administrative costs that are not clearly related to R&D are excluded.
+
+<MultipleChoice>
+
+Grizzly Inc. incurred the following costs in Year 1 on a project to develop a new water filter:
+
+| Cost | Amount |
+|---|--:|
+| Salaries of employees working on the project | \$260,000 |
+| Benefits of those employees | 40,000 |
+| Fees paid to a university laboratory for tests on the project | 90,000 |
+| Patent bought for use on this project only, with no alternative future use (10-year remaining legal life) | 200,000 |
+| Materials bought for research (\$110,000 consumed in Year 1; the rest is on hand for future research projects) | 150,000 |
+| General and administrative costs not clearly related to research | 70,000 |
+
+What amount should Grizzly report as research and development expense for Year 1?
+
+- \$520,000
+  > This capitalizes the patent and amortizes it over 10 years (\$20,000). A purchased intangible with no alternative future use is R&D expense in full when acquired.
+- \$610,000
+  > This leaves out the university laboratory's fees. Contract services that outside parties perform for the entity's own R&D are R&D expense.
+- [o] \$700,000
+  > Salaries, benefits, the university laboratory's fees, the patent, and the materials consumed: \$260,000 + \$40,000 + \$90,000 + \$200,000 + \$110,000.
+- \$740,000
+  > This expenses all the materials bought. Materials on hand for future research projects have an alternative future use, so only the \$110,000 consumed is R&D expense.
+
+R&D expense includes the salaries and benefits of the people doing the work, contract services performed for the entity's own R&D, intangibles and materials with no alternative future use, and materials consumed: \$260,000 + \$40,000 + \$90,000 + \$200,000 + \$110,000 = \$700,000. The \$40,000 of materials still on hand stays an asset until used. General and administrative costs that are not clearly related to R&D are excluded; Grizzly expenses them as general and administrative expense.
+
+</MultipleChoice>
 
 ---
 
@@ -180,6 +225,31 @@ Dr. Cost of Contract Services[x] 155,000
 Cr. Cash[a] 145,000
 Cr. Accumulated Depreciation (Equipment)[ca] 10,000
 ```
+
+<MultipleChoice>
+
+Polar Inc. worked on three research projects in Year 2. Investors provided money for two of them:
+
+| Project | Funding terms | Polar's Year 2 costs |
+|---|---|--:|
+| Own project | No outside funding | \$400,000 |
+| Project Gamma | Investors provided \$350,000, which Polar must repay with interest whether or not the project succeeds | 500,000 |
+| Project Delta | Investors provided \$400,000, which Polar repays only if the project succeeds | 300,000 |
+
+What amount should Polar report as research and development expense for Year 2?
+
+- \$400,000
+  > This treats both funded projects as R&D performed for others. Polar must repay Gamma's funding whatever the outcome, so Polar bears the risk, the funding is a borrowing, and Gamma's costs are Polar's own R&D.
+- \$550,000
+  > This nets Gamma's \$350,000 of funding against its \$500,000 of costs. Funding that must be repaid is a liability, not a reduction of R&D expense.
+- \$700,000
+  > This reverses the risk test. Gamma's investors are repaid regardless of outcome, so Gamma is Polar's own R&D; Delta's investors bear the risk, so Delta is R&D performed for others.
+- [o] \$900,000
+  > Polar's own project (\$400,000) plus Project Gamma (\$500,000), whose funding is a borrowing because Polar must repay it regardless of the outcome.
+
+Under ASC 730-20, the question is who bears the risk that the project fails. Polar must repay Gamma's investors whatever happens, so the \$350,000 is a liability and Gamma's costs are R&D expense. Delta's investors are repaid only if the project succeeds, so they bear the risk; Polar is performing R&D for them and accounts for Delta as a contract to perform services, not as R&D expense. R&D expense is \$400,000 + \$500,000 = \$900,000.
+
+</MultipleChoice>
 
 ---
 

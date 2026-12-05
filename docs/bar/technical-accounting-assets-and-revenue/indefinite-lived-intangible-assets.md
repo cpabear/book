@@ -77,6 +77,23 @@ The trade name and the goodwill are both indefinite-lived and will be tested for
 
 If the price paid is **less** than the fair value of the identifiable net assets, the acquirer first rechecks that every asset and liability was identified and measured correctly. Any remaining excess is a **bargain purchase gain** in earnings, not negative goodwill.
 
+<MultipleChoice>
+
+Bear Co. has held 25% of the voting stock of Kodiak Corp. for several years and accounts for it by the equity method; the investment's carrying amount is \$800,000. On July 1, Year 2, Bear buys another 60% of Kodiak for \$2,700,000 in cash and obtains control. On that date, the fair value of Bear's original 25% interest is \$1,000,000, the fair value of the 15% noncontrolling interest is \$600,000, and the fair value of Kodiak's identifiable net assets is \$3,600,000. What amount of goodwill should Bear recognize?
+
+- \$100,000
+  > This leaves out the noncontrolling interest. Goodwill is measured for all of Kodiak, so the \$600,000 fair value of the noncontrolling interest is added to the consideration.
+- \$500,000
+  > This uses the \$800,000 carrying amount of the original 25% interest. In a business combination achieved in stages, the previously held interest is remeasured to its \$1,000,000 fair value.
+- \$640,000
+  > This measures the noncontrolling interest at its \$540,000 share of the identifiable net assets, an option under IFRS. U.S. GAAP measures the noncontrolling interest at fair value, \$600,000.
+- [o] \$700,000
+  > \$2,700,000 paid, plus \$600,000 for the noncontrolling interest and \$1,000,000 for the previously held interest, less the \$3,600,000 of identifiable net assets.
+
+Goodwill is the consideration transferred, plus the fair value of the noncontrolling interest, plus the fair value of any previously held interest, less the fair value of the identifiable net assets: \$2,700,000 + \$600,000 + \$1,000,000 - \$3,600,000 = \$700,000. Remeasuring the original interest from \$800,000 to \$1,000,000 also gives Bear a \$200,000 gain in earnings.
+
+</MultipleChoice>
+
 ### Other Indefinite-Lived Intangibles {/* #other-indefinite-lived-intangibles */}
 
 An indefinite-lived intangible acquired in a business combination, like Cub's trade name, is recorded at **fair value**. One purchased on its own is recorded at **cost**, including costs such as legal fees needed to acquire it.
@@ -140,6 +157,23 @@ The trademark's new carrying amount is \$580,000, and that is the basis for futu
 The indefinite-lived test is **one step**: fair value against carrying amount. Do not apply the two-step test for finite-lived long-lived assets under ASC 360, which first asks whether undiscounted cash flows recover the carrying amount.
 
 :::
+
+<MultipleChoice>
+
+Kodiak Corp. carries a trademark it bought several years ago at its \$1,000,000 cost. The registration must be renewed every 10 years, which Kodiak can do at negligible cost, and Kodiak expects to use the trademark indefinitely. At December 31, Year 1, after a competitor's product launch, the trademark's fair value is \$820,000, and the undiscounted cash flows Kodiak expects from it total \$1,100,000. By December 31, Year 2, the trademark's fair value has recovered to \$950,000. What amounts should Kodiak report as impairment loss for Year 1 and as the trademark's carrying amount at December 31, Year 2, respectively?
+
+- \$0; \$1,000,000
+  > This applies the ASC 360 recoverability test, which the trademark would pass because its undiscounted cash flows exceed its carrying amount. An indefinite-lived intangible is tested in one step: carrying amount against fair value.
+- \$180,000; \$738,000
+  > This starts amortizing the trademark over 10 years after the write-down. An impairment does not make the trademark finite-lived; it is not amortized as long as its life is indefinite.
+- [o] \$180,000; \$820,000
+  > The Year 1 loss is \$1,000,000 - \$820,000, and \$820,000 becomes the new carrying amount, which the later recovery does not change.
+- \$180,000; \$950,000
+  > This writes the trademark back up when its fair value recovers. An impairment loss on an indefinite-lived intangible is never reversed.
+
+The impairment test for an indefinite-lived intangible other than goodwill compares the asset's carrying amount with its fair value, with no recoverability step. Year 1's loss is \$1,000,000 - \$820,000 = \$180,000. The \$820,000 is the new basis: the trademark is not amortized, because renewal at negligible cost keeps its life indefinite, and the Year 2 recovery is not recognized.
+
+</MultipleChoice>
 
 ---
 
@@ -261,6 +295,23 @@ Cr. Goodwill[a] 100,000
 
 A private company that elects the goodwill alternative may also elect not to recognize certain intangibles separately in a business combination, subsuming them into goodwill instead: customer-related intangibles that cannot be sold or licensed apart from the business, and noncompetition agreements. The link runs one way. A company that makes this intangibles election must also amortize goodwill, but a company that amortizes goodwill need not make the intangibles election.
 
+<MultipleChoice>
+
+Grizzly Inc., a private company, elected the accounting alternative for goodwill, with impairment testing at the entity level. On January 1, Year 1, it recognized \$1,200,000 of goodwill in an acquisition, which it amortizes on a straight-line basis over 10 years. On December 31, Year 3, the loss of a major customer is a triggering event. After recording Year 3 amortization, the carrying amount of Grizzly's net assets other than goodwill is \$5,000,000, and the fair value of the entity as a whole is \$5,600,000. What amount of goodwill impairment loss should Grizzly recognize for Year 3?
+
+- \$0
+  > This compares fair value with the carrying amount of the net assets other than goodwill. The test compares fair value with the carrying amount including goodwill.
+- [o] \$240,000
+  > After three years of amortization, goodwill is \$840,000, so the entity's carrying amount is \$5,840,000. That exceeds the \$5,600,000 fair value by \$240,000, which is less than the goodwill balance.
+- \$600,000
+  > This tests the unamortized \$1,200,000 of goodwill, as a public business entity would. Under the alternative, goodwill has already been reduced by \$360,000 of amortization.
+- \$840,000
+  > This writes off all of the remaining goodwill because a triggering event occurred. The loss is the excess of carrying amount over fair value, capped at goodwill.
+
+Under the private company alternative, goodwill is amortized and is tested for impairment only when a triggering event occurs, here at the entity level. After amortization, goodwill is \$1,200,000 - (3 × \$120,000) = \$840,000, so the entity's carrying amount is \$5,840,000. The loss is \$5,840,000 - \$5,600,000 = \$240,000, leaving goodwill of \$600,000 to amortize over the remaining seven years.
+
+</MultipleChoice>
+
 ---
 
 ## Reclassification From Indefinite to Finite Life {/* #reclassification-from-indefinite-to-finite-life */}
@@ -323,6 +374,23 @@ Cr. Gain on Disposal[g] 160,000
 ```
 
 The \$360,000 of goodwill that remains with the reporting unit is then tested for impairment.
+
+<MultipleChoice>
+
+Polar Inc. has a reporting unit with \$900,000 of goodwill. Polar sells a business within the unit for \$1,800,000, equal to its fair value. The business's identifiable net assets have a carrying amount of \$1,300,000. The part of the reporting unit that Polar keeps has a fair value of \$4,200,000 and identifiable net assets with a carrying amount of \$2,700,000. What amount of gain (loss) should Polar recognize on the sale?
+
+- (\$400,000)
+  > This writes off all of the unit's goodwill. Only the share of goodwill that relates to the business sold goes with it, based on relative fair values.
+- \$207,500
+  > This allocates goodwill using relative carrying amounts (\$1,300,000 of \$4,000,000, or 32.5%). Goodwill is allocated using the relative fair values of the business sold and the part kept.
+- [o] \$230,000
+  > The business is 30% of the unit's fair value (\$1,800,000 of \$6,000,000), so \$270,000 of goodwill goes with it: \$1,800,000 - \$1,300,000 - \$270,000.
+- \$500,000
+  > This leaves goodwill out of the carrying amount disposed of. When a business within a reporting unit is sold, part of the unit's goodwill is included in the business's carrying amount.
+
+Goodwill is allocated to the business sold based on relative fair values: \$900,000 × \$1,800,000 ÷ (\$1,800,000 + \$4,200,000) = \$270,000. The carrying amount disposed of is \$1,300,000 + \$270,000 = \$1,570,000, so the gain is \$1,800,000 - \$1,570,000 = \$230,000. The \$630,000 of goodwill left with the reporting unit is then tested for impairment.
+
+</MultipleChoice>
 
 ---
 

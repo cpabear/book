@@ -58,6 +58,34 @@ $$
 | Unamortized premiums and discounts on that debt | Debt issued for capital assets the government does not own (for example, county debt that built schools owned by a separate school district) |
 | | The portion attributable to unspent proceeds |
 
+<MultipleChoice>
+
+Grizzly County reports the following for its governmental activities at December 31, Year 2:
+
+| Item | Amount |
+|---|--:|
+| Capital assets, net of accumulated depreciation, including right-to-use lease assets | \$45,000,000 |
+| General obligation bonds issued to build county roads; all proceeds spent | 20,000,000 |
+| Lease liabilities for office space | 3,000,000 |
+| General obligation bonds issued to build schools owned by Grizzly School District, a separate government | 8,000,000 |
+| Notes issued to cover an operating deficit | 1,000,000 |
+| Deferred inflow of resources: gain on refunding of the road bonds | 200,000 |
+
+What amount should Grizzly report as net investment in capital assets in its December 31, Year 2, statement of net position?
+
+- [o] \$21,800,000
+  > \$45,000,000 less the road bonds (\$20,000,000), the lease liabilities (\$3,000,000), and the deferred gain on refunding the road bonds (\$200,000).
+- \$22,000,000
+  > This leaves out the deferred gain on refunding. Deferred inflows attributable to capital-related debt are part of net investment in capital assets, and a deferred inflow reduces it.
+- \$22,200,000
+  > This adds the deferred gain on refunding. A deferred inflow of resources reduces net position, so it is subtracted, the opposite of a deferred loss on refunding.
+- \$24,800,000
+  > This leaves out the lease liabilities. Lease liabilities finance the right-to-use assets included in capital assets, so they are capital-related debt.
+
+Net investment in capital assets is capital assets, net, less capital-related debt, plus or minus related deferrals: \$45,000,000 - \$20,000,000 - \$3,000,000 - \$200,000 = \$21,800,000. The school bonds financed assets the county does not own, and the deficit notes financed operations, so neither is capital-related; both reduce unrestricted net position.
+
+</MultipleChoice>
+
 ### Example: Calculating NICA {/* #example-calculating-nica */}
 
 Bear City reports:
@@ -188,6 +216,36 @@ It can be positive or negative. Many governments report a **negative** unrestric
 
 A government can have a negative unrestricted net position and still have healthy fund balances in its governmental funds, because the funds do not report these long-term liabilities. Governments also have taxing power and ongoing revenues to meet obligations over time.
 
+<MultipleChoice>
+
+Bear City's water utility, an enterprise fund, reports the following at December 31, Year 2:
+
+| Item | Amount |
+|---|--:|
+| Capital assets, net of accumulated depreciation | \$40,000,000 |
+| Cash that the revenue bond covenant restricts to debt service | 1,500,000 |
+| Other current assets | 6,000,000 |
+| Deferred outflows of resources related to pensions | 800,000 |
+| Revenue bonds payable, issued to build the utility's plant; all proceeds spent | 25,000,000 |
+| Current liabilities, none payable from the restricted cash | 2,000,000 |
+| Net pension liability | 3,000,000 |
+| Deferred inflows of resources related to pensions | 300,000 |
+
+What amount should the water utility report as unrestricted net position in its December 31, Year 2, statement of net position?
+
+- (\$100,000)
+  > This subtracts the deferred outflows instead of adding them. Deferred outflows of resources increase net position, as assets do.
+- [o] \$1,500,000
+  > Total net position of \$18,000,000, less net investment in capital assets of \$15,000,000 and restricted net position of \$1,500,000.
+- \$1,800,000
+  > This leaves out the deferred inflows. Deferred inflows of resources reduce net position, as liabilities do.
+- \$3,000,000
+  > This includes the cash restricted by the bond covenant. A constraint imposed by creditors makes that amount restricted net position.
+
+Total net position is \$40,000,000 + \$1,500,000 + \$6,000,000 + \$800,000 - \$25,000,000 - \$2,000,000 - \$3,000,000 - \$300,000 = \$18,000,000. Net investment in capital assets is \$40,000,000 - \$25,000,000 = \$15,000,000, and the restricted cash, with no liabilities payable from it, is \$1,500,000 of restricted net position. Unrestricted net position is the residual: \$18,000,000 - \$15,000,000 - \$1,500,000 = \$1,500,000. The net pension liability, which has no related asset, is what keeps it small.
+
+</MultipleChoice>
+
 ---
 
 ## Journal Entries and Their Effect on the Components {/* #journal-entries-and-their-effect-on-the-components */}
@@ -254,6 +312,32 @@ Cr. Cash[a] 500,000
 
 Net investment in capital assets **rises** by \$500,000 (less debt against the assets) and unrestricted net position **falls** by \$500,000 (less cash). Total net position does not change.
 
+<MultipleChoice>
+
+During Year 2, Grizzly County's governmental activities had the following transactions, among others:
+
+| Transaction | Amount |
+|---|--:|
+| Paid principal on bonds issued to build the county jail, from unrestricted cash | \$400,000 |
+| Bought equipment with unrestricted cash | 250,000 |
+| Paid principal on pension obligation bonds, from unrestricted cash | 300,000 |
+| Recorded depreciation on capital assets | 600,000 |
+
+By what net amount do these transactions increase (decrease) Grizzly's net investment in capital assets?
+
+- (\$600,000)
+  > This counts only depreciation, as if paying cash for an asset or for capital debt left the components unchanged. Each of those moves an amount from unrestricted net position into net investment in capital assets.
+- (\$350,000)
+  > This leaves out the jail bond payment. Paying down capital-related debt reduces the debt against the assets, so net investment in capital assets rises by \$400,000.
+- (\$200,000)
+  > This leaves out the equipment purchase. Buying a capital asset with unrestricted cash adds \$250,000 of capital assets with no related debt.
+- [o] \$50,000
+  > The jail bond payment (\$400,000) and the equipment purchase (\$250,000) increase it, and depreciation (\$600,000) decreases it. The pension obligation bonds are not capital-related.
+
+Paying capital-related debt and buying capital assets with unrestricted cash each move resources from unrestricted net position into net investment in capital assets without changing total net position. Depreciation reduces both net investment in capital assets and total net position. The net effect is \$400,000 + \$250,000 - \$600,000 = \$50,000. Paying the pension obligation bonds reduces cash and a liability that both belong to unrestricted net position, so it changes no component.
+
+</MultipleChoice>
+
 ---
 
 ## Restating Beginning Net Position (GASB 100) {/* #restating-beginning-net-position-gasb-100 */}
@@ -261,6 +345,23 @@ Net investment in capital assets **rises** by \$500,000 (less debt against the a
 Sometimes a government must restate the net position it reported last year. Under **GASB 100** (testable since July 1, 2023), **changes in accounting principle** and **error corrections** are reported **retroactively**: beginning net position (or fund balance) is restated for the cumulative effect. A **change to or within the financial reporting entity** (for example, adding a component unit) adjusts beginning balances of the current period. A **change in accounting estimate** is reported **prospectively**, in the current and future periods, with no restatement.
 
 The restatement appears as an adjustment to beginning net position, displayed for each reporting unit affected (for example, governmental activities, business-type activities, and each major fund). The notes include a **tabular reconciliation** of each beginning balance as previously reported, the adjustments, and the balance as restated.
+
+<MultipleChoice>
+
+Bear City's governmental activities reported net position of \$10,000,000 at December 31, Year 1. In Year 2, the city discovered that its Year 1 depreciation had been understated by \$300,000. It also adopted a new GASB standard whose cumulative effect on prior periods decreases net position by \$500,000. Finally, it lengthened the estimated useful lives of its buildings; had the new lives always been used, prior depreciation would have been \$400,000 lower. Bear City presents financial statements for Year 2 only. What amount should Bear City report as beginning net position of governmental activities for Year 2, as restated?
+
+- [o] \$9,200,000
+  > The error correction (\$300,000) and the change in accounting principle (\$500,000) are both reported retroactively, so both reduce beginning net position.
+- \$9,500,000
+  > This corrects the depreciation error prospectively, through Year 2 expense. Under GASB 100, error corrections are reported retroactively by restating beginning net position.
+- \$9,600,000
+  > This also applies the change in useful lives retroactively. A change in accounting estimate is reported prospectively, in the current and future periods.
+- \$9,700,000
+  > This applies the new standard prospectively. GASB 100 reports changes in accounting principle retroactively, so the \$500,000 cumulative effect restates beginning net position.
+
+GASB 100 reports changes in accounting principle and error corrections retroactively, and changes in accounting estimate prospectively. Beginning net position is restated to \$10,000,000 - \$300,000 - \$500,000 = \$9,200,000, and the notes reconcile the \$10,000,000 previously reported to the restated amount. The longer useful lives simply lower depreciation in Year 2 and later years.
+
+</MultipleChoice>
 
 ---
 
