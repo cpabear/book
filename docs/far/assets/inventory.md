@@ -103,6 +103,31 @@ Dr. Loss on inventory write-down[lo]    6,500
 
 The written-down amount becomes the new cost basis. GAAP does not allow the write-down to be reversed if prices later recover (other than a recovery within the same fiscal year in interim reports).
 
+<MultipleChoice>
+
+Panda Industries uses FIFO and applies the lower of cost and net realizable value to each product separately. At December 31, Year 2, its inventory consisted of the following:
+
+| Product | Cost | Estimated selling price | Costs to complete and sell | Normal profit margin |
+|---|---:|---:|---:|---:|
+| Tents | \$40,000 | \$46,000 | \$4,000 | \$5,000 |
+| Sleeping bags | 30,000 | 32,000 | 5,000 | 3,000 |
+| Stoves | 25,000 | 24,000 | 2,000 | 2,500 |
+
+What amount should Panda report as inventory in its December 31, Year 2, balance sheet?
+
+- \$80,500
+  > This subtracts the normal profit margin from each NRV. That is the floor in the lower of cost or market rule, which applies only to inventory measured under LIFO or the retail method. Lower of cost and NRV has no floor.
+- [o] \$89,000
+  > Each product is carried at the lower of its cost and its NRV: Tents at cost of \$40,000 (NRV \$42,000), Sleeping bags at NRV of \$27,000, and Stoves at NRV of \$22,000.
+- \$91,000
+  > This compares total cost (\$95,000) with total NRV (\$91,000). Panda applies the test to each product, so the gain on Tents cannot offset the losses on the other two.
+- \$95,000
+  > This is total cost, with no write-down. Sleeping bags and Stoves both have an NRV below cost.
+
+NRV is the estimated selling price less the costs to complete and sell: \$42,000 for Tents, \$27,000 for Sleeping bags, and \$22,000 for Stoves. Comparing each product's NRV with its cost gives \$40,000 + \$27,000 + \$22,000 = \$89,000. The normal profit margin is a distractor: it matters only under lower of cost or market.
+
+</MultipleChoice>
+
 ### Lower of Cost or Market {/* #lower-of-cost-or-market */}
 
 Inventory measured using LIFO or the retail inventory method is carried at the **lower of cost or market (LCM)**. Here "market" means replacement cost, limited by a ceiling and a floor:

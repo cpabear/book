@@ -220,6 +220,33 @@ Dr. Impairment loss[lo]          300,000
 
 The \$500,000 carrying amount becomes the asset's new cost basis, and depreciation continues over the remaining useful life. For assets held for use, impairment losses are **never reversed** under U.S. GAAP, even if fair value later recovers.
 
+<MultipleChoice>
+
+Demand for a product made on one of Grizzly Inc.'s machines falls sharply in Year 2, so Grizzly tests the machine for impairment at December 31, Year 2. Grizzly plans to keep using the machine. The following information relates to the machine at that date:
+
+| Item | Amount |
+|---|---:|
+| Cost | \$800,000 |
+| Accumulated depreciation | 300,000 |
+| Expected undiscounted future net cash flows | 430,000 |
+| Fair value | 360,000 |
+| Costs to sell | 10,000 |
+
+What amount should Grizzly report as an impairment loss for Year 2?
+
+- \$70,000
+  > This is the shortfall of undiscounted cash flows (\$430,000) below the carrying amount (\$500,000). That comparison only shows that an impairment exists; the loss is measured with fair value.
+- [o] \$140,000
+  > The carrying amount of \$500,000 is not recoverable from \$430,000 of undiscounted cash flows, so the machine is written down to its fair value of \$360,000.
+- \$150,000
+  > This writes the machine down to fair value less costs to sell (\$350,000). Costs to sell enter the measurement only for assets held for sale, and Grizzly plans to keep using this one.
+- \$440,000
+  > This compares fair value with the machine's original cost. The test uses the carrying amount, which is cost less accumulated depreciation.
+
+The machine's carrying amount is \$500,000 (\$800,000 - \$300,000). It fails the recoverability test because its undiscounted future cash flows of \$430,000 are less than \$500,000. The loss is the carrying amount minus fair value: \$500,000 - \$360,000 = \$140,000. The \$360,000 becomes the machine's new cost basis, and the loss is never reversed, even if fair value recovers.
+
+</MultipleChoice>
+
 ## Assets Held for Sale {/* #assets-held-for-sale */}
 
 An asset (or group of assets) that a company plans to sell is classified as **held for sale** when **all** of the following criteria are met:

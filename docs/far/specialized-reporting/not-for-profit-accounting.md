@@ -212,6 +212,23 @@ Dr. Accounting expense[x] 10,000
 
 By contrast, fifteen volunteers who spend 200 hours sorting donations at Bruin Community Foundation's warehouse provide valuable help, but the work requires no specialized skills and does not enhance a nonfinancial asset. **No entry** is recorded. The same is true of general volunteers at a soup kitchen or gift shop.
 
+<MultipleChoice>
+
+Bear Haven, a not-for-profit animal shelter, relies on volunteers. Which of the following donated services should Bear Haven recognize as contribution revenue?
+
+- Local high school students who walk and feed the animals on weekends
+  > This work needs no specialized skills and creates no nonfinancial asset, so it is not recognized, however valuable it is to the shelter.
+- A practicing attorney who spends Saturdays answering the shelter's phones
+  > The attorney has specialized skills, but answering phones does not require them. The test looks at the service provided, not at who provides it.
+- Board members who attend monthly meetings and approve the annual budget
+  > Governance by volunteer board members is not a specialized service the shelter would otherwise purchase, and it creates no nonfinancial asset.
+- [o] A licensed electrician who rewires the kennel building at no charge
+  > The rewiring enhances a nonfinancial asset, the building. It would also qualify under the second test: it requires specialized skills, the electrician has them, and the shelter would otherwise pay for the work.
+
+An NFP recognizes contributed services, at fair value, only if they create or enhance a nonfinancial asset, or if they require specialized skills, are provided by people who have those skills, and would typically be purchased if not donated. The electrician's work meets both tests. The other three, though useful, meet neither, so Bear Haven records no entry for them and may describe them in the notes.
+
+</MultipleChoice>
+
 ### Contributed Collection Items {/* #contributed-collection-items */}
 
 Works of art, historical treasures, and similar items **need not be capitalized** if all three conditions are met:

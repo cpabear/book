@@ -70,6 +70,7 @@ CPA Bear Book is an open-source, Docusaurus-based textbook for CPA exam candidat
 ```
 book/
 ├── content/                  # Raw source material (outlines, Q&A CSV, topic checklists)
+│   └── research/             # Research notes for agents, such as how CPA exam questions are written
 ├── docs/                     # All site documentation (MDX files)
 │   ├── far/                  # Financial Accounting and Reporting pages
 │   ├── aud/                  # Auditing and Attestation pages
@@ -81,6 +82,7 @@ book/
 │   ├── components/
 │   │   ├── AuditReport/      # Sample reports and letters styled as signed documents on letterhead
 │   │   ├── JournalEntry/     # Journal entries from `journal` fences, with account type labels
+│   │   ├── MultipleChoice/   # In-chapter practice questions (Dataslope's multiple-choice card)
 │   │   └── TextSize/         # "Aa" reader text size control in the navbar
 │   ├── clientModules/
 │   │   ├── tableLayout.ts    # Centers wide chapter tables and indents narrow ones
@@ -96,6 +98,7 @@ book/
 │       ├── CodeBlock/        # Swizzled CodeBlock to intercept `journal` language fences
 │       ├── Admonition/Icon/  # Lucide icons for admonitions (Note, Tip, Info, Warning, Danger)
 │       ├── Mermaid/          # Swizzled Mermaid: serial rendering and click-to-enlarge viewer
+│       ├── MDXComponents.tsx # Makes <MultipleChoice> available on every page without an import
 │       ├── DocBreadcrumbs/   # Book icon home crumb plus the exam section crumb (FAR, AUD, ...)
 │       ├── NavbarItem/       # Registers custom navbar item types (custom-textSize)
 │       ├── PaginatorNavLink/ # Previous and Next links with lucide chevrons
@@ -103,7 +106,8 @@ book/
 ├── i18n/en/code.json         # Overrides for theme labels (sentence-case admonition titles)
 ├── plugins/
 │   ├── book-refs.ts          # Checks page uids and heading IDs; writes refs.json and /ref/ redirects
-│   └── book-version.ts       # The book version: the date of the commit being built
+│   ├── book-version.ts       # The book version: the date of the commit being built
+│   └── remark-multiple-choice.ts # Splits and checks <MultipleChoice> questions at build time
 ├── scripts/
 │   └── fetch-git-history.mjs # Fetches full git history before a build, for page update dates
 ├── static/                   # Static assets (images, favicon, `_redirects`, `_headers`)
@@ -238,6 +242,45 @@ The same file exports `SampleLetter` for sample letters, used on `sample-audit-l
 
 Base report and letter wording on the current illustrations in the AU-C, AR-C, and AT-C sections and the PCAOB standards, adapted to the book's companies, and escape dollar signs as in the rest of the book.
 
+### Practice Questions
+
+Chapters can end a section with a practice question for the reader to answer on the spot. The `MultipleChoice` component in `src/components/MultipleChoice` is a copy of the multiple-choice card from Dataslope (github.com/dataslope/dataslope, `app/_components/multipleChoice`), which shares its author with this book. `src/theme/MDXComponents.tsx` registers it for every page, so a chapter uses it without an import. Write the question as the tag's children:
+
+````md
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. ... What amount should Bear report as ... in its December 31, Year 1, balance sheet?
+
+- \$10,000
+  > What this choice gets wrong: the mistake that leads to it.
+- [o] \$12,000
+  > Why this is the answer, in a sentence or two.
+- \$14,000
+  > What this choice gets wrong.
+- \$16,000
+  > What this choice gets wrong.
+
+The overall explanation: the full solution, worked from the facts in the question.
+
+</MultipleChoice>
+````
+
+- **Parts.** Everything before the list of choices is the question (the stem), and it may hold several paragraphs and a table. The list is the choices. Everything after the list is the overall explanation. Leave a blank line after the opening tag and before the closing tag.
+- **The answer.** Mark exactly one choice with `[o]` right after its dash.
+- **An explanation for every choice and for the question.** Every choice gets its own explanation: a `>` line indented two spaces under the choice's `-` line (without the indent, the list ends there). Every question also gets an overall explanation after the choices. This is a firm rule: readers see every explanation after they answer, so each wrong choice must say what mistake leads to it, and the answer must say why it is right.
+- **No cheering.** Because every reader sees every explanation, none may open with "Correct", "Right", "Exactly", "Yes", or similar. State the reason instead.
+- **Build checks.** `plugins/remark-multiple-choice.ts` splits the question into its parts at build time and fails the build when a question has no stem, fewer than two choices, no choice or more than one marked `[o]`, a choice without an explanation, an explanation that opens with one of those words, or no overall explanation.
+- **Formatting.** Every part goes through the book's own Markdown pipeline, so escape dollar signs (`\$`), and use tables, math, links, and `journal` fences as in the rest of the chapter, with a type code on every journal line.
+- **Search.** Questions are marked `data-pagefind-ignore`, so a search lands on the text that teaches the idea rather than on a question about it.
+
+Questions should read like the ones on the CPA exam. `content/research/cpa-exam-mcq-format.md` describes how the AICPA writes them, with sources; read it before writing questions. In short:
+
+- **Four choices, one best answer.** No "all of the above", "none of the above", or combinations of other choices.
+- **A short scenario and a direct question.** Use the book's company names and relative years (Year 1, Year 2) rather than calendar years, give only the facts the question needs plus the kind of distractor a real question includes (a normal profit margin in a lower of cost and NRV question, say), and end with a direct question such as "What amount should Bear report as interest expense for Year 2?" Prefer positive questions; if a question must ask which choice is not true, put the word in bold.
+- **Choices.** List amounts in ascending order. Keep text choices parallel in grammar and similar in length, and do not let the answer be the longest. Vary the answer's position from question to question.
+- **Distractors from real mistakes.** Each wrong choice should be what a candidate gets by making one specific, common mistake: the wrong method or base, a missed step, or a rule from a neighboring topic. Its explanation names that mistake.
+- **Placement.** Put a question right after the section it tests, before the next heading, and test what that section teaches. A few questions per chapter is plenty.
+
 ### Writing Style
 
 The site should read like a readable book, not a rulebook or a dry textbook. Write for a smart candidate studying alone.
@@ -272,6 +315,7 @@ These rules apply to every page and component, including the home page, the blue
 - **Sidebar and breadcrumbs.** No backgrounds, on hover or for the current page: the current page is marked by the link color only. Other sidebar items and ancestor breadcrumbs rest in the menu gray and move to the full text color on hover (white in dark mode), a quiet cue that does not look like the current page. On desktop the sidebar has no rule along its right edge, and its scrollbar is a thin rounded thumb in a quiet gray on a clear track, with no arrow buttons, that widens and darkens while hovered or dragged. Infima's `thin-scrollbar` sets `scrollbar-width: thin`, which makes Chromium ignore `::-webkit-scrollbar` styles (and draw arrow buttons on Windows), so `custom.css` resets it where those styles are supported and uses the standard properties in Firefox. The desktop sidebar's list ends with 4rem of padding, so its last item can scroll up off the bottom edge. The docs sidebars show the whole table of contents: `sidebarCollapsible: false` in `docusaurus.config.ts` keeps every category (a part of the book, such as Assets) open, with no chevrons. A part's label is a quiet heading, not a link: Inter at 600 in the text color, which it keeps on hover and when it holds the current page, with 1rem of space above and its chapters flush beneath it rather than indented. Keep parts one level deep. After each page change, `src/clientModules/sidebarScroll.ts` scrolls the desktop sidebar just enough to show the current page's link, a third of the way down, so readers of long sidebars such as AUD can see where they are; a link already in view does not move. The chevron styles (lucide's chevron-down drawn as a CSS mask, `--cpab-chevron` in `custom.css`) stay in place in case collapsible categories return. Each sidebar's first item is the section's index page, titled with the section's full name and its abbreviation in parentheses, such as "Financial Accounting and Reporting (FAR)". Breadcrumbs start with a lucide book icon (the home link) and the page's exam section (FAR, AUD, REG, BAR, ISC, TCP), both from `src/theme/DocBreadcrumbs/Items/Home`, which takes the section from that first sidebar item and shows only the abbreviation in parentheses.
 - **Chapter tables.** No fills or stripes. Rules are 1px in the text color between rows and columns, including under the header, with no rule on the outer left and right edges (outer cells keep their padding). Tables take their natural width and are centered; tables no wider than half the text column sit at the list indent instead (`src/clientModules/tableLayout.ts` marks them with `data-narrow`). Header cells are Inter and sit on the header rule; body cells align to the top. Body cells use equal-width digits, so right-align amount columns in Markdown (`|---:|`) to line amounts up. That marker right-aligns the column's header too, so the label sits over its numbers; other headers are left-aligned. Set in `custom.css`.
 - **Journal entries.** No fill, with the same 1px rules in the text color as chapter tables, except that the empty header corner over the date and account columns is open: the top rule runs only over Debit and Credit, and Debit keeps the line on its left. Every journal shares a preferred width (`--journal-width`, 38em, which fits 86% of the book's journals) and grows past it only when an account name or amount would otherwise wrap, up to the full text column; journals are centered. On screens up to 768px, amount columns shrink toward their numbers and cells tighten so account names keep whole words. Account names with a type have a faint dotted underline; the type label sits just above the name, in Inter on the surface color with a 1px rule in the text color, and appears on hover (mouse), focus (keyboard), or tap (touch). It is hidden otherwise, so it stays out of copied text, and Pagefind skips it. Set in `src/components/JournalEntry/styles.module.css`.
+- **Practice questions.** The `MultipleChoice` card keeps Dataslope's design; keep it in step with Dataslope's component rather than restyling it to match chapter tables or admonitions. The card is white (the page background in dark mode) with a 1px gray border and 8px corners. It is raised by a hard-offset shadow, not a box shadow: a layer of 45-degree hatching inside its own 1px border, 6px below and to the right of the card. The header has a blue "Question" badge with lucide's scroll-text icon and a quiet gray "Select one" with mouse-pointer-click. Choices have a quiet radio dot; once the reader picks one, the picked and correct choices turn red or green with x and check marks, every choice's explanation appears, a full-width green or red banner gives the verdict, and the overall explanation and a "Try again" button (rotate-ccw) follow. It uses Dataslope's colors (the `--ds-*` palette defined in the stylesheet) and Inter throughout, with sizes in em so it follows the reader's text size. Set in `src/components/MultipleChoice/styles.module.css`.
 - **Page dates and version.** "Last updated on ..." under each chapter is Inter at 14px and weight 450, upright, in the same quiet gray as the "Previous" and "Next" labels, with the date not bolded. The footer's version note links take the footer text color with an underline, because the link color is too dark on the dark footer. Set in `custom.css`.
 - **Previous and Next links.** The links at the bottom of each page have no box, padding, or hover background. The "Previous" and "Next" labels are Inter at 15px and weight 450 in a quiet gray (Infima's gray-700 in light mode, gray-600 in dark), with lucide chevrons before "Previous" and after "Next" (`src/theme/PaginatorNavLink`) in place of Infima's `«` and `»`. Page names are Source Serif 4 at the body text size (`--cpab-text-base`: 16px, or 17px below 996px) and weight 500 in the link color, underlined on hover. They are navigation, so they do not follow the reader's text size. Set in `custom.css`.
 - **Section breaks.** A `---` in a chapter renders as three small centered dots in the text color, with 3.5rem of space above and below. Set in `custom.css`.

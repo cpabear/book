@@ -196,6 +196,31 @@ Dr. Cost of goods sold[x]      50,000
     Cr. Inventory[a]                   50,000
 ```
 
+<MultipleChoice>
+
+On October 1, Year 1, Panda Industries contracts to sell a customer a packaging machine, install it, and maintain it for the two years beginning October 1, Year 1, for a total price of \$90,000, which the customer pays that day. Panda delivers and installs the machine on October 1, Year 1. The machine, the installation, and the maintenance are separate performance obligations, and Panda sells each one separately at the following standalone selling prices:
+
+| Performance obligation | Standalone selling price |
+|---|---:|
+| Machine | \$80,000 |
+| Installation | 10,000 |
+| Two years of maintenance | 10,000 |
+
+Panda has no evidence that the discount relates to any one of the obligations, and it provides the maintenance evenly over the two years. What amount of revenue should Panda recognize from this contract for the year ended December 31, Year 1?
+
+- \$81,000
+  > This recognizes the machine and the installation but defers all of the maintenance. Panda has provided three of the 24 months of maintenance by December 31, so \$1,125 of that obligation's \$9,000 is earned.
+- \$81,250
+  > This charges the whole \$10,000 discount to the machine. Without evidence that the discount relates to one obligation, Panda spreads it across all three in proportion to their standalone selling prices.
+- [o] \$82,125
+  > The \$90,000 price is 90% of the \$100,000 total standalone selling price, so the machine gets \$72,000, the installation \$9,000, and the maintenance \$9,000, of which three months, or \$1,125, is earned in Year 1.
+- \$91,250
+  > This uses the standalone selling prices without allocating the discount: \$80,000 + \$10,000 + \$1,250. Total revenue from the contract can never exceed its \$90,000 transaction price.
+
+Allocate the \$90,000 transaction price in proportion to standalone selling prices: each obligation gets 90% of its price (\$90,000 / \$100,000). The machine and the installation are satisfied at a point in time on October 1, so their \$72,000 and \$9,000 are recognized in Year 1. The maintenance is satisfied over time, so its \$9,000 is earned at \$375 a month (\$9,000 / 24), and three months fall in Year 1. Revenue for Year 1 is \$72,000 + \$9,000 + \$1,125 = \$82,125, and the remaining \$7,875 is a contract liability at December 31.
+
+</MultipleChoice>
+
 ---
 
 ## Contract Assets and Contract Liabilities {/* #contract-assets-and-contract-liabilities */}

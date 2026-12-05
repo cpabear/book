@@ -165,6 +165,32 @@ The carrying value keeps rising until it reaches the \$500,000 face value at mat
 
 The **straight-line method**, which allocates the same amount of discount or premium to each period, is permitted only if the results are **not materially different** from the effective interest method. For Grizzly Inc., straight-line amortization would be \$38,609 ÷ 10 = \$3,861 per period, giving interest expense of \$23,861 every period.
 
+<MultipleChoice>
+
+On January 1, Year 1, Polar Inc. issued \$1,000,000 of five-year, 8% bonds for \$924,184, a price that yields 10%. Interest is payable each December 31. Polar amortizes the discount using the effective interest method. What amount should Polar report as interest expense on the bonds for Year 2?
+
+- [o] \$93,660
+  > Year 1 amortization of \$12,418 (\$92,418 - \$80,000) raises the carrying amount to \$936,602, and 10% of that is \$93,660.
+- \$95,026
+  > This applies 10% to the carrying amount at the end of Year 2 (\$950,262). Interest for a year accrues on the balance outstanding during it, which is the carrying amount at the start of the year.
+- \$95,163
+  > This is straight-line amortization: \$80,000 of cash interest plus one-fifth of the \$75,816 discount. Straight-line is allowed only when it is not materially different from the effective interest method, and Polar uses the effective interest method.
+- \$100,000
+  > This applies the 10% market rate to the \$1,000,000 face amount. The effective interest method applies the market rate to the carrying amount, which is below face while a discount remains.
+
+Under the effective interest method, interest expense is the carrying amount at the start of the period times the market rate. Year 1 expense is \$92,418 (\$924,184 × 10%), of which \$80,000 is paid in cash and \$12,418 amortizes the discount, so the carrying amount at December 31, Year 1, is \$936,602. Year 2 expense is \$936,602 × 10% = \$93,660:
+
+```journal
+Dec 31, Year 2
+Dr. Interest expense[x]        93,660
+    Cr. Discount on bonds payable[cl]   13,660
+    Cr. Cash[a]                        80,000
+```
+
+Because the carrying amount of a discount bond rises each year, so does its interest expense.
+
+</MultipleChoice>
+
 ---
 
 ## Bonds Issued Between Interest Dates {/* #bonds-issued-between-interest-dates */}
