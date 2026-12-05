@@ -22,6 +22,23 @@ When the auditor relies on an exception, the reason is documented. The AICPA sta
 
 **SAS 150**, issued in July 2026, amends AU-C 505 and AU-C 330. Among other changes, it adds a requirement to confirm cash held by third parties, sets new conditions for negative confirmations, and recognizes direct access to information held by a knowledgeable external source. It is effective for periods ending on or after December 15, 2028, so under the AICPA's policy for new pronouncements it would not be eligible for testing before January 1, 2029. Until then, the exam tests the current AICPA rules described here.
 
+<MultipleChoice>
+
+The auditor of Bear Co., a nonissuer, is deciding whether to confirm Bear's accounts receivable, which are material to the financial statements. Under current AICPA standards, in which of the following situations may the auditor omit confirmation of the receivables?
+
+- Bear's management asks that its customers not be contacted
+  > A management request is not one of the exceptions. The auditor asks why and evaluates the reason, and the presumption to confirm still applies.
+- The assessed risk is moderate, and analytical procedures are planned
+  > The low-risk exception requires a low assessed risk of material misstatement and other planned substantive procedures that address it. A moderate risk does not qualify.
+- [o] Bear's customers are known not to answer confirmation requests
+  > When confirmation procedures would be ineffective, for example because customers are known not to respond, the auditor may omit them and documents why.
+- The balances are small and the customers are numerous and similar
+  > Many small, similar balances are one of the conditions for using negative confirmations, not a reason to skip confirmation altogether.
+
+AU-C 330 presumes that the auditor will confirm accounts receivable. The auditor may omit confirmation only when the overall balance is immaterial, when confirmation procedures would be ineffective, or when the assessed risk of material misstatement is low and other planned substantive procedures address it, and the auditor documents which exception applies. Customers with a known practice of not answering make confirmation ineffective. A management request triggers the separate procedures for a refusal, and small, homogeneous balances bear on the form of the request, not on whether to confirm.
+
+</MultipleChoice>
+
 ### Issuers: PCAOB AS 2310 {/* #issuers-pcaob-as-2310 */}
 
 The PCAOB replaced AS 2310 with a new standard for audits of fiscal years ending on or after June 15, 2025. It requires the auditor to:
@@ -98,6 +115,23 @@ Letters to the entity's lawyers about litigation are a related form of external 
 
 **Example:** Bear Co., a nonissuer, has three banks and 365 customers. The auditor sends positive confirmations to all three banks, positive confirmations to the 25 largest customers (78% of receivables), and negative confirmations to the other 340 customers, whose balances are all under \$5,000. The negative requests are acceptable as the only substantive procedure for those small balances because all four conditions are met: the auditor assessed the risk as low and tested controls over billing and cash receipts, the balances are small and similar, few exceptions are expected, and nothing suggests customers would ignore the requests. If Bear Co. were an issuer, the negative requests would have to be combined with other substantive procedures.
 
+<MultipleChoice>
+
+The auditor of Panda Industries is concerned that Panda understated its accounts payable at year-end to improve its current ratio before a loan renewal. The auditor decides to send confirmation requests to vendors. Which vendors should the auditor select?
+
+- [o] Major suppliers during the year, even those with zero recorded balances
+  > A vendor that sold a lot to Panda but shows a small or zero balance is where an unrecorded liability would hide, so selecting by volume of business tests completeness.
+- Vendors with the largest balances on Panda's year-end accounts payable listing
+  > Selecting from the largest recorded balances tests existence. A liability that was never recorded cannot be selected from the listing.
+- A random sample of vendors drawn from Panda's year-end accounts payable listing
+  > Any sample drawn from the listing starts with recorded amounts, so it cannot reveal liabilities that are missing from it.
+- Vendors whose recorded balances already agree with their monthly statements
+  > Balances that already agree with vendor statements add little evidence, and the selection still starts from recorded amounts rather than from Panda's suppliers.
+
+The risk is understatement, so the relevant assertion is completeness, and the sample must come from a source that includes liabilities missing from the records. For payables that source is the list of vendors Panda does business with, so the auditor confirms major suppliers, including those with small or zero recorded balances. The requests usually ask the vendor to state the balance (a blank form) rather than agree to Panda's figure. The auditor also searches for unrecorded liabilities by examining payments after year-end.
+
+</MultipleChoice>
+
 ---
 
 ## Maintaining Control Over the Process {/* #maintaining-control-over-the-process */}
@@ -131,6 +165,23 @@ Sometimes management asks the auditor not to confirm a particular balance. The a
 If the refusal is **unreasonable**, or alternative procedures cannot provide sufficient evidence, the auditor communicates the matter to those charged with governance and considers the effect on the audit and the opinion. Usually that means a **scope limitation**, which leads to a qualified opinion or a disclaimer.
 
 **Example:** Grizzly Inc.'s management refuses to let the auditor confirm balances with its five largest customers, saying the customers would take their business elsewhere if they received audit confirmations. The auditor finds the explanation unreasonable, because confirmations are routine business practice, and tells the audit committee. Alternative procedures (subsequent cash receipts, shipping documents, contracts) do not provide enough evidence for these material balances, so the auditor issues a qualified opinion because of the scope limitation.
+
+<MultipleChoice>
+
+The auditor of Grizzly Inc., a nonissuer, selects a \$350,000 receivable from Kodiak Corp. for confirmation. Grizzly's management asks the auditor not to send the request, explaining that Grizzly is suing Kodiak over the invoices that make up the balance and that Grizzly's lawyers have asked that all contact with Kodiak go through counsel. What should the auditor do?
+
+- Express a qualified opinion because of the scope limitation
+  > A refusal leads to a scope limitation only if it is unreasonable or alternative procedures cannot provide sufficient evidence. Neither has been established yet.
+- [o] Seek evidence about the reason, then perform alternative procedures
+  > The auditor asks why, seeks evidence that the reason is valid (for example, by inspecting the court filings), evaluates the effect on assessed risks, including fraud risk, and performs alternative procedures.
+- Send the request anyway, since the auditor controls the confirmation process
+  > Controlling the process means the auditor sends and receives the requests itself. It does not mean overriding management's request without evaluating it.
+- Withdraw from the engagement, since management has limited the audit's scope
+  > Withdrawal is far too severe a response to a refusal with a plausible, verifiable reason. The auditor evaluates the reason and seeks other evidence first.
+
+When management refuses to let the auditor confirm a balance, AU-C 505 requires the auditor to inquire about the reasons and seek evidence about their validity and reasonableness, evaluate the implications for the assessed risks of material misstatement (including fraud) and for other procedures, and perform alternative procedures. Pending litigation is a common, reasonable reason, and court filings can corroborate it. Only if the refusal is unreasonable or alternative procedures fail does the auditor communicate with those charged with governance and consider a scope limitation. The dispute also raises a valuation question, which the auditor addresses through the legal letter and an evaluation of collectibility.
+
+</MultipleChoice>
 
 ---
 

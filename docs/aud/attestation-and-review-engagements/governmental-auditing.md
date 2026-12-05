@@ -38,9 +38,43 @@ GAGAS sets out five ethical principles (the public interest; integrity; objectiv
 
 GAGAS is stricter than the AICPA Code in places, particularly for **nonaudit services**. An auditor may never assume management responsibilities for the audited entity. Before providing any nonaudit service, the auditor must determine that management has designated an individual with suitable skill, knowledge, or experience to oversee the service and accept responsibility for its results.
 
+<MultipleChoice>
+
+Bear City, a city, asks Honeycomb & Hollow LLP, which audits its financial statements under Government Auditing Standards, to calculate depreciation on the city's capital assets for use in those statements. Under Government Auditing Standards, which of the following must the auditor determine before agreeing to provide this service?
+
+- That the city's audit committee has preapproved the service
+  > Audit committee preapproval of services is an SEC and PCAOB requirement for issuer audits. GAGAS looks instead at who in the audited entity will oversee the service.
+- That the GAO has approved the service in writing
+  > The GAO issues the Yellow Book but does not approve individual engagements or services. The auditor applies the independence framework and the nonaudit service requirements itself.
+- That staff who are not on the audit engagement team will perform the service
+  > Using separate staff can be a safeguard, but GAGAS does not require it. The required condition concerns management's oversight of the service.
+- [o] That a city official with suitable skill will oversee the service
+  > Before providing any nonaudit service, the auditor determines that management has designated an individual with suitable skill, knowledge, or experience to oversee the service and accept responsibility for its results.
+
+GAGAS applies a conceptual framework to independence and is stricter than the AICPA Code for nonaudit services. The auditor may never assume management responsibilities. Before providing a nonaudit service such as calculating depreciation, the auditor determines that management has designated an individual with suitable skill, knowledge, or experience who understands the service well enough to oversee it and who accepts responsibility for the results. The auditor also evaluates the threats the service creates and applies safeguards where needed; if the threats cannot be reduced to an acceptable level, the auditor declines the service.
+
+</MultipleChoice>
+
 ### Competence and Continuing Professional Education {/* #competence-and-continuing-professional-education */}
 
 Auditors who plan, direct, perform, or report on GAGAS engagements must complete **80 hours of CPE every two years**, with at least **20 hours in each year**. At least **24 of the 80 hours** must relate directly to government auditing, the government environment, or the specific environment in which the audited entity operates; the other 56 hours may cover any subject that directly enhances the auditor's professional expertise.
+
+<MultipleChoice>
+
+A senior at Honeycomb & Hollow LLP plans and performs audits under Government Auditing Standards. In Year 1, the first year of her two-year CPE period, she completed 30 hours of CPE, 8 of which related directly to government auditing. What is the minimum number of CPE hours she must complete in Year 2 to meet the GAGAS requirement?
+
+- 16 hours
+  > This covers only the government-related shortfall (24 - 8 = 16). She also needs 80 hours in total over the two years, so Year 2 requires more.
+- 20 hours
+  > Twenty hours is the minimum for each year of the period, but 30 + 20 = 50 hours falls short of the 80 hours required over the two years.
+- [o] 50 hours
+  > She needs 80 hours over the two years, so 80 - 30 = 50 in Year 2. If at least 16 of those 50 relate directly to government, the 24-hour requirement is met as well.
+- 66 hours
+  > This adds the 16 government-related hours on top of the 50. Government-related hours count toward the 80-hour total, so they are part of the 50, not extra.
+
+GAGAS requires 80 hours of CPE every two years, at least 20 hours in each year, and at least 24 of the 80 hours directly related to government auditing, the government environment, or the audited entity's specific environment. After 30 hours in Year 1, she needs 80 - 30 = 50 hours in Year 2, which also satisfies the 20-hour annual minimum. She still needs 24 - 8 = 16 government-related hours, and those can be part of the 50.
+
+</MultipleChoice>
 
 ### Quality Management and Peer Review {/* #quality-management-and-peer-review */}
 

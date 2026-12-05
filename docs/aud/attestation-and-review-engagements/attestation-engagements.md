@@ -25,6 +25,23 @@ The **responsible party** is the party responsible for the subject matter, usual
 
 **Example:** Bear Co. engages a CPA to examine its cybersecurity risk management program. The subject matter is management's description of the program and the effectiveness of its controls. The criteria are the description criteria and trust services criteria the AICPA publishes for cybersecurity examinations. Because those criteria are suitable and publicly available, the engagement can proceed.
 
+<MultipleChoice>
+
+Bear Co. pays royalties to Grizzly Inc. under a license agreement. Bear engages a CPA to examine its schedule of royalties payable to Grizzly for Year 2, measured against the royalty terms of the agreement, and Bear's management provides a written assertion about the schedule. The agreement is confidential, so its terms are available only to Bear and Grizzly. The CPA concludes that the terms are relevant, objective, measurable, and complete. How does the limited availability of the criteria affect the engagement?
+
+- The CPA must decline, because suitable criteria must be publicly available
+  > Criteria must be available to the intended users, not necessarily to the public. Criteria available only to specified parties are acceptable when the report's use is restricted to those parties.
+- The CPA may perform agreed-upon procedures, but not an examination
+  > Nothing about the criteria rules out an examination. Limited availability affects who may use the report, not which engagement is possible.
+- [o] The CPA may examine it, but the report must restrict its use
+  > When suitable criteria are available only to specified parties, the examination report includes an alert restricting its use to those parties, here Bear and Grizzly.
+- The CPA may examine it and issue a report for general use
+  > A general-use report would reach readers who cannot see the criteria the schedule was measured against, so the report must be restricted to the parties that have them.
+
+Suitable criteria are relevant, objective, measurable, and complete, and they must also be available to the intended users. The license terms meet the first test, and they are available to Bear and Grizzly, so the CPA can examine the schedule. Because the criteria are available only to those specified parties, the examination report includes an alert restricting its use to them. The same alert is needed when criteria suit only a limited group of users, such as the parties that helped develop them.
+
+</MultipleChoice>
+
 ---
 
 ## Three Types of Attestation Engagements {/* #three-types-of-attestation-engagements */}
@@ -122,6 +139,23 @@ The AUP report includes:
 
 **Example:** Panda Industries is applying for a loan. The bank wants to know whether Panda's receivables aging schedule foots and whether selected customer balances agree to invoices. Panda engages a CPA to perform exactly those procedures. The CPA reports the procedures and the findings (for example, "The schedule footed without exception; two of 25 balances differed from the invoices by a total of \$3,400"). The CPA does not say whether the receivables are fairly stated.
 
+<MultipleChoice>
+
+A bank engages a CPA to perform agreed-upon procedures on the accounts receivable of Panda Industries, which has applied for a loan. Midway through the engagement, the bank asks the CPA to add a procedure: compare the invoice dates of 20 selected receivables with the aging categories in Panda's aged trial balance. The CPA helped the bank word the new procedure. Which of the following must the CPA obtain before issuing the report?
+
+- A written assertion from Panda's management about its receivables
+  > Since SSAE 19, the responsible party does not have to provide a written assertion in an agreed-upon procedures engagement.
+- [o] The bank's acknowledgment that the procedures suit its purpose
+  > The engaging party must agree to the procedures and acknowledge that they are appropriate for its purpose. A procedure added during the engagement is fine, as long as that acknowledgment covers it before the report is issued.
+- Evidence sufficient to give negative assurance on the receivables
+  > An agreed-upon procedures report presents findings only, with no opinion or conclusion, so the CPA does not gather evidence to support negative assurance.
+- A statement from the bank that the CPA did not develop the new procedure
+  > Under SSAE 19 the practitioner may help develop the procedures. What matters is that the engaging party takes responsibility for their appropriateness.
+
+AT-C 215, as revised by SSAE 19, makes the engaging party (the bank) responsible for the procedures: it agrees to them and acknowledges that they are appropriate for its intended purpose. The practitioner may help develop the procedures, and procedures may be added or changed during the engagement, as long as the engaging party acknowledges their appropriateness before the report is issued. The responsible party (Panda) need not give a written assertion, and the report presents procedures and findings without an opinion or a conclusion. The CPA must still be independent of Panda.
+
+</MultipleChoice>
+
 ---
 
 ## Prospective Financial Statements {/* #prospective-financial-statements */}
@@ -136,6 +170,23 @@ The AUP report includes:
 A practitioner may **examine**, **compile**, or perform **agreed-upon procedures** on prospective financial statements, but may **not review** them. An examination of prospective financial information follows **AT-C 305**. In an examination, the practitioner reports on whether the statements are presented in conformity with AICPA presentation guidelines and whether the assumptions provide a reasonable basis for the forecast (or, for a projection, given the hypothetical assumptions).
 
 **Example:** Grizzly Inc. prepares a three-year forecast assuming 8% annual revenue growth under current market conditions and asks its CPA to examine it. The CPA evaluates whether the assumptions are reasonable and the presentation follows AICPA guidelines, then issues an examination opinion. The report also warns that actual results will usually differ from the forecast.
+
+<MultipleChoice>
+
+Grizzly Inc. prepares financial statements for the next three years based on the hypothetical assumption that it builds a second plant, and it engages its CPA to examine them. Grizzly's historical statements are audited, and the CPA finds the assumptions reasonable. To which of the following may Grizzly appropriately give the statements and the CPA's examination report?
+
+- [o] A bank negotiating directly with Grizzly for a loan
+  > Statements built on a hypothetical assumption are a projection, which is for limited use: the responsible party and third parties negotiating directly with it, such as this bank.
+- Investors buying Grizzly's bonds in a public offering
+  > Public investors are not negotiating directly with Grizzly. Only a forecast, which rests on the conditions Grizzly expects, is suitable for general use such as an offering.
+- Any shareholder who asks for a copy at the annual meeting
+  > Shareholders who simply request a copy are not negotiating directly with Grizzly, so a projection is not appropriate for them.
+- Trade creditors who download it from Grizzly's website
+  > Posting statements on a website is general distribution, which suits a forecast but not statements built on a hypothetical assumption.
+
+Building a second plant is a hypothetical assumption ("what if we build it?"), so these prospective statements are a projection, not a forecast. A projection is for limited use: the responsible party and third parties negotiating directly with it, who can ask about the assumptions. The examination report on a projection includes an alert restricting its use to those parties. A forecast, based on the conditions the responsible party expects to exist and the course of action it expects to take, is suitable for general use. The audited historical statements do not change the answer.
+
+</MultipleChoice>
 
 ---
 

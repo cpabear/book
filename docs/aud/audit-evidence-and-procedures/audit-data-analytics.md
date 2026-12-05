@@ -52,6 +52,23 @@ Most accounting data lives in **relational databases**, which organize data into
 
 The ISC chapter [Relational Databases](../../isc/data-management/relational-databases.md) covers keys, integrity rules, and normalization in more depth, with an example of examining a database's structure.
 
+<MultipleChoice>
+
+Bear Co.'s invoices table and shipments table are linked by order number, a foreign key in the invoices table. The shipments table holds every shipment from the start of Year 2 through February, Year 3. The auditor writes a query that lists each invoice recorded as Year 2 revenue whose order number has no matching record in the shipments table. Which assertion about Year 2 revenue does this query most directly test?
+
+- Completeness
+  > Completeness is tested in the other direction: listing shipments with no matching invoice, which points to sales that were never billed or recorded.
+- Cutoff
+  > Cutoff concerns sales recorded in the wrong period. It would be tested by comparing the invoice dates of matched records with their shipment dates, such as December invoices shipped in January.
+- [o] Occurrence
+  > An invoice with no shipment at all, even two months after year-end, may record a sale that never happened. Starting from recorded invoices and looking for support tests occurrence.
+- Classification
+  > Classification asks whether transactions were recorded in the proper accounts. Matching invoices to shipments says nothing about the accounts used.
+
+A query that joins two tables and lists the records in one table with no match in the other works like a test of direction. Starting from recorded invoices and looking for the shipments that support them is the database version of vouching, so it tests occurrence. Starting from shipments and looking for invoices is tracing, which tests completeness, as in the Grizzly Inc. example above. Because the shipments table runs two months past year-end, an unmatched Year 2 invoice is not merely a late shipment; it has no shipment at all.
+
+</MultipleChoice>
+
 ### Measurement Scales {/* #measurement-scales */}
 
 The type of data determines which analyses make sense:
@@ -85,6 +102,23 @@ Nominal data are labels (account numbers), ordinal data are ordered categories (
 ### Requesting Data {/* #requesting-data */}
 
 A good **data extraction request** is specific. It identifies the source system and tables, the fields (attributes) needed and their data types, the period covered, the file format, and the control totals (record counts and dollar totals) that should accompany the file so the auditor can check that the extraction is complete. A data dictionary describing each field helps the auditor interpret the data correctly.
+
+<MultipleChoice>
+
+The auditor of Polar Inc. sends Polar's IT department a request for the year's sales transactions from its ERP system. The request names the source tables and fields, covers January 1 through December 31, Year 2, asks for a delimited text file, and includes a data dictionary template for Polar to fill in. Which additional item in the request would best let the auditor confirm that the file received contains every transaction?
+
+- The data type and maximum length of each field in the file
+  > Data types help the auditor load and interpret the data correctly, but they say nothing about whether records are missing.
+- The name of the Polar employee who runs the extraction
+  > Knowing who ran the extraction may matter for authenticity, but it does not show whether the file includes every transaction.
+- A list of the Polar users who can post sales transactions
+  > A list of users with posting access relates to controls over the ERP system, not to whether this extraction captured the full population.
+- [o] Record counts and dollar totals from the ERP system
+  > Control totals let the auditor compare the number of records and the dollar total in the file with what the system holds, revealing records dropped or added in the extraction.
+
+A specific data request identifies the source system and tables, the fields and their data types, the period, the file format, and the control totals that should accompany the file. The control totals (record counts and dollar totals) are what let the auditor check that the extraction is complete. After transforming the data, the auditor confirms that the prepared file still reconciles to those totals, because cleaning can silently drop records. Agreement with the source system shows that the file is complete relative to the system, though not that the system itself captured every sale.
+
+</MultipleChoice>
 
 ### Transforming Data {/* #transforming-data */}
 
@@ -169,6 +203,23 @@ ADAs sharpen analytical procedures: a regression of Polar Inc.'s monthly revenue
 | **Histogram** | Frequency distributions | Vendor payment amounts at Bear Co., including leading-digit patterns |
 
 A scatter plot is the natural choice for spotting outliers, and a line chart for trends over time.
+
+<MultipleChoice>
+
+The auditor of Grizzly Inc. wants to find customer invoices that took unusually long to collect for their size, because slow payment of an otherwise ordinary invoice may point to a dispute or a fictitious sale. The data include each invoice's amount, customer, invoice date, and number of days until payment. Which visualization best suits this objective?
+
+- [o] A scatter plot of amount against days to pay
+  > Plotting each invoice by its amount and its days to payment shows the relationship between the two, so invoices that fall far from the pattern stand out.
+- A line chart of total collections by month
+  > A line chart shows trends over time, such as seasonal collections, but it hides individual invoices and their size.
+- A bar chart of total receivables by customer
+  > A bar chart compares categories, such as customers, but totals hide the relationship between an invoice's size and how long it took to collect.
+- A histogram of days to payment for every invoice
+  > A histogram shows how one variable is distributed. It can show that some invoices were slow, but not whether an invoice was slow for its size.
+
+Match the chart to the question. Bar charts compare categories, line charts show trends over time, histograms show the distribution of one variable, heat maps show concentrations of activity, and scatter plots show the relationship between two variables and the outliers from it. Here the objective is an outlier from a relationship (collection time for a given invoice size), so a scatter plot of amount against days to pay is the right tool. The auditor then investigates the outliers, for example by reading correspondence with those customers.
+
+</MultipleChoice>
 
 ### Interpretation Techniques {/* #interpretation-techniques */}
 

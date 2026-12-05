@@ -60,6 +60,23 @@ An **exception** in a test of details is a difference between what was recorded 
 
 **Example:** The auditor vouches recorded sales of \$500,000 at Polar Inc., drawn from a population of \$5,000,000, and finds two invoices billed above the contract price, overstating sales by \$4,000. The projected misstatement is \$4,000 ÷ \$500,000 = 0.8%, times \$5,000,000 = \$40,000. Investigating the cause, the auditor learns that a price reduction for one customer was never entered in the price file. Because the error is systematic, the auditor asks Polar to identify every sale to that customer after the price change, so the full amount can be measured rather than estimated, and evaluates the failure to update the price file as a possible control deficiency.
 
+<MultipleChoice>
+
+The auditor confirms a sample of Bear Co.'s accounts receivable with a recorded amount of \$400,000, drawn from a population of \$3,200,000 at December 31, Year 2. The replies reveal three differences: two pricing errors that overstate the sample by a total of \$4,000, and a \$6,000 payment that a customer mailed on December 30, Year 2, which Bear received and recorded on January 3, Year 3. Using the ratio approach, what is the projected misstatement of the population?
+
+- \$4,000
+  > This is the misstatement found in the sample, before projection. The sample's misstatement rate must be applied to the whole population.
+- [o] \$32,000
+  > The two pricing errors (\$4,000) are 1% of the \$400,000 sample, and 1% × \$3,200,000 = \$32,000. The payment in transit is a timing difference, not a misstatement.
+- \$36,000
+  > This adds the \$4,000 found in the sample to the \$32,000 projection. The projection already covers the sample items, so this counts them twice.
+- \$80,000
+  > This treats the \$6,000 payment in transit as a misstatement: \$10,000 ÷ \$400,000 = 2.5%, times \$3,200,000. Bear had not received the cash at year-end, so its receivable was correctly recorded.
+
+Each exception is evaluated before it is projected. The \$6,000 payment was in transit at December 31 and was recorded when Bear received it in January, so the receivable was correctly stated at year-end and the difference is a timing difference, not a misstatement. The two pricing errors are misstatements: \$4,000 ÷ \$400,000 = 1% of the sample, and 1% × \$3,200,000 = \$32,000 projected for the population, which includes the \$4,000 already found. The auditor also asks why the prices were wrong, because a systematic cause may call for measuring the full amount rather than estimating it.
+
+</MultipleChoice>
+
 ### Substantive Analytical Procedures {/* #substantive-analytical-procedures */}
 
 **Substantive analytical procedures** develop an independent **expectation** of a recorded amount and compare it with the amount recorded. If the difference is larger than the auditor can accept, the auditor investigates.
@@ -93,6 +110,23 @@ The auditor tailors substantive procedures to the **assessed risk of material mi
 | **Assessed risk** | Lower | Higher |
 | **Internal controls** | Effective over the remaining period | Weak or untested |
 | **Nature of the account** | Predictable, stable balances | Volatile or judgmental balances |
+
+<MultipleChoice>
+
+The auditor of Polar Inc., a nonissuer with a December 31 year-end, confirms accounts receivable as of October 31, Year 2, because the assessed risk of material misstatement for receivables is low. The confirmations reveal no exceptions. What must the auditor do to extend this work to the December 31, Year 2, balance?
+
+- Nothing more, since the October confirmations found no exceptions
+  > Clean results at October 31 say nothing about the transactions recorded in November and December. The auditor must cover the remaining period.
+- Confirm every customer's balance again as of December 31, Year 2
+  > Reconfirming everything at year-end would make the interim work pointless. The standards require covering the remaining period, not repeating the test.
+- Test controls over receivables for November and December, with no further substantive work
+  > Tests of controls alone cannot extend substantive conclusions. The remaining period needs substantive procedures, either alone or combined with tests of controls.
+- [o] Perform substantive procedures covering November 1 through December 31
+  > When substantive procedures are performed at an interim date, the auditor covers the remaining period with further substantive procedures, alone or combined with tests of controls, so the interim conclusions extend to year-end.
+
+Testing at an interim date is acceptable when the assessed risk is low, as it is for Polar's receivables, but the interim results speak only to October 31. To extend them to year-end, the auditor covers the remaining period from November 1 to December 31 with substantive procedures, such as comparing the year-end balances with the October balances and examining unusual activity, either alone or together with tests of controls over the intervening period. Tests of controls alone are not enough, and repeating the whole test at year-end is not required.
+
+</MultipleChoice>
 
 ---
 

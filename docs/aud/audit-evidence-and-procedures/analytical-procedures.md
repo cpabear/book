@@ -37,6 +37,23 @@ Analytical procedures are **required** in risk assessment and in the overall rev
 
 :::
 
+<MultipleChoice>
+
+Panda Industries' accounts consist mostly of a few large transactions with unpredictable relationships, so its auditor plans to obtain all substantive evidence from tests of details. The audit senior concludes that the audit therefore needs no analytical procedures at all. Which of the following best evaluates the senior's conclusion?
+
+- The conclusion is appropriate, since analytical procedures are optional in every phase
+  > Analytical procedures are optional only as substantive procedures. They are required in risk assessment and in the overall review near the end of the audit.
+- [o] Analytical procedures are still required in planning and near the end of the audit
+  > Choosing tests of details affects only the substantive phase. Analytical procedures are still required as risk assessment procedures and in the overall review near the end of the audit.
+- Analytical procedures are still required as substantive procedures for revenue
+  > Substantive analytical procedures are never required. Analytical procedures related to revenue are required in risk assessment, to spot unusual relationships that may point to fraud, not as substantive evidence.
+- Analytical procedures are required in planning, but the final review is optional
+  > The overall review near the end of the audit is also required. It helps the auditor conclude whether the statements are consistent with the auditor's understanding of the entity.
+
+Analytical procedures have three uses, and only one is optional. They are required as risk assessment procedures, to identify unusual amounts, ratios, and trends that point to risks of material misstatement, and in the overall review near the end of the audit, to form an overall conclusion about whether the statements are consistent with the auditor's understanding of the entity. As substantive procedures they are optional, and for accounts made up of a few large items with unpredictable relationships, tests of details are usually the better choice. The senior's plan for substantive evidence is reasonable; the conclusion that no analytical procedures are needed is not.
+
+</MultipleChoice>
+
 ### Analytical Procedures in Risk Assessment {/* #analytical-procedures-in-risk-assessment */}
 
 At the planning stage, the auditor usually works with high-level data, such as annual or quarterly totals, so these procedures are not precise. Their job is to point the auditor toward areas that need attention.
@@ -72,6 +89,23 @@ The auditor forms an independent expectation of the recorded amount. Precision d
 - **Predictability** of the relationship
 - **Reliability** of the data
 - **Type** of procedure (a reasonableness test or regression is more precise than a simple trend)
+
+<MultipleChoice>
+
+Kodiak Corp. operates 12 hotels and reports room revenue of \$60,000,000. As a substantive analytical procedure, the auditor wants an expectation of room revenue precise enough to detect a misstatement of \$300,000. The auditor has tested the controls over Kodiak's reservation system, which records occupied room-nights and room rates. Which expectation would most likely be precise enough?
+
+- Total room revenue for the current year compared with the prior year's total
+  > A trend in annual totals is the least precise kind of expectation. It cannot detect a misstatement of half of one percent of revenue.
+- Room revenue as a percentage of total revenue compared with the industry average
+  > Industry averages may not fit Kodiak's hotels and markets, and a ratio of annual totals is too coarse to detect a small misstatement.
+- Annual room revenue compared with the budget prepared by Kodiak's sales staff
+  > A budget prepared by the sales staff may be a stretch goal rather than a prediction, and an annual comparison is not disaggregated.
+- [o] Occupied room-nights times the average room rate, by hotel and by month
+  > A reasonableness test built from tested operating data and broken down by hotel and month gives the most precise expectation of the four.
+
+Precision depends on disaggregation, the predictability of the relationship, the reliability of the data, and the type of procedure. Multiplying occupied room-nights by the average rate is a reasonableness test, which is more precise than a trend or a ratio. Computing it for each of the 12 hotels for each month (144 expectations) catches differences that annual totals would average away, and the data come from a system whose controls the auditor tested. A trend, an industry ratio, or a sales budget could not reliably detect a \$300,000 misstatement in \$60,000,000 of revenue.
+
+</MultipleChoice>
 
 ### Step 4: Set the Threshold and Compare {/* #step-4-set-the-threshold-and-compare */}
 
@@ -125,6 +159,23 @@ Expected interest expense is \$300,000 + \$120,000 = \$420,000, built from data 
 Near the end of the audit, the auditor steps back and reads the financial statements as a whole. Do the amounts and relationships make sense given everything learned about the entity, its industry, and the economy? This review often uses the same comparisons as planning (trends, ratios, the current year against expectations) but with audited figures.
 
 If the review reveals a previously unrecognized risk of material misstatement, for example an unexplained jump in a ratio that no audit work addressed, the auditor revises the risk assessment and performs additional procedures before issuing the report. The auditor specifically considers whether the results point to a previously unrecognized risk of material misstatement **due to fraud** (AU-C 240), such as revenue that rose sharply in the last month of the year while cash collections did not.
+
+<MultipleChoice>
+
+During the overall review near the end of the audit of Grizzly Inc., the auditor notices that December revenue was 30% of the year's revenue, compared with about 10% in each of the prior three years, and that year-end receivables nearly doubled. None of the audit procedures performed addressed December sales. The report is due to the bank in five days. What should the auditor do?
+
+- [o] Revise the risk assessment and perform additional audit procedures
+  > A previously unrecognized risk found in the overall review leads the auditor to revise the risk assessment and perform further procedures before issuing the report, including considering whether the pattern points to fraud.
+- Document the pattern, since the overall review provides no substantive evidence
+  > The overall review is not a substantive test, but the auditor cannot ignore what it reveals. A pattern that no audit work addressed calls for more procedures.
+- Report the pattern to the audit committee as a significant deficiency
+  > A spike in sales is not itself a control deficiency. The auditor first needs evidence about whether December revenue is misstated.
+- Issue the report and plan to address December sales in next year's audit
+  > The risk concerns the current year's financial statements, so it must be resolved before the auditor issues the report, whatever the deadline.
+
+The overall review near the end of the audit asks whether the statements, read as a whole, are consistent with what the auditor learned. If it reveals a previously unrecognized risk of material misstatement, the auditor revises the risk assessment and performs additional procedures before issuing the report. Revenue that spikes in the last month while receivables pile up is a classic sign of improper revenue recognition, so the auditor also considers whether it points to a risk of fraud, for example by testing December sales for cutoff and occurrence.
+
+</MultipleChoice>
 
 ---
 

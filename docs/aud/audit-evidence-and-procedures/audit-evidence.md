@@ -54,6 +54,23 @@ When the audit team uses its own technology, the auditor remains fully responsib
 
 **Sufficiency** is the quantity of evidence. More evidence is needed when the **assessed risk of material misstatement is higher** and when the **quality of the evidence is lower**. Quantity cannot rescue poor quality, though: a stack of unreliable or irrelevant documents is still unreliable or irrelevant.
 
+<MultipleChoice>
+
+In planning the Year 2 audit of Panda Industries, the auditor considers several changes from the Year 1 audit. Which of the following would most likely require the auditor to obtain more audit evidence about inventory?
+
+- [o] A higher assessed risk of material misstatement for inventory valuation
+  > The higher the assessed risk, the more evidence the auditor needs, and the more persuasive that evidence must be.
+- A plan to obtain more of the inventory evidence from independent outside sources
+  > Evidence from independent sources is of higher quality, and better evidence reduces the quantity needed.
+- Tests showing that inventory controls operated effectively throughout the year
+  > Effective controls support a lower assessed risk of material misstatement, which reduces the substantive evidence needed.
+- An increase in the performance materiality the auditor sets for inventory
+  > A higher performance materiality tolerates larger misstatements, so it reduces, rather than increases, the extent of testing.
+
+Sufficiency is the quantity of evidence, and two things drive it: the assessed risk of material misstatement (more risk, more evidence) and the quality of the evidence (lower quality, more evidence). Raising the assessed risk for inventory valuation therefore increases the evidence needed. Each of the other changes points the other way: better-quality external evidence, effective controls, and a higher performance materiality all reduce the amount of evidence needed. More evidence cannot make up for poor quality, though.
+
+</MultipleChoice>
+
 ### Appropriateness: Relevance and Reliability {/* #appropriateness-relevance-and-reliability */}
 
 **Appropriateness** is the quality of evidence, and it has two parts: **relevance** and **reliability**.
@@ -112,6 +129,23 @@ The standards describe seven types of audit procedures. Each can be used as a ri
 | **Reperformance** | Independently executes a procedure or control the entity performed | Redoing Sloth Security's month-end bank reconciliation |
 | **Analytical procedures** | Evaluates financial information by studying plausible relationships among data | Comparing interest expense with average debt times the average rate |
 | **Inquiry** | Seeks information from knowledgeable people inside or outside the entity | Asking Sloth Security's IT manager how access to the billing system is granted |
+
+<MultipleChoice>
+
+The auditor of Sloth Security obtains the June bank statement and the general ledger cash account and independently prepares a bank reconciliation. The auditor then compares it with the reconciliation that Sloth's accountant prepared and the controller approved, and finds that the two agree. Which type of audit procedure has the auditor performed?
+
+- Inspection
+  > Inspection examines records, documents, or assets. Reading the accountant's reconciliation would be inspection, but the auditor redid the reconciliation.
+- Recalculation
+  > Recalculation checks the mathematical accuracy of a document, such as footing the accountant's reconciliation. The auditor went further and carried out the procedure itself.
+- [o] Reperformance
+  > Reperformance is the auditor's independent execution of a procedure or control the entity performed, such as preparing the bank reconciliation from the same records.
+- Observation
+  > Observation is watching others perform a process, such as watching the accountant prepare the reconciliation.
+
+The seven types of audit procedures are inspection, observation, external confirmation, recalculation, reperformance, analytical procedures, and inquiry. Recalculation and reperformance are easy to confuse: recalculation checks the arithmetic of something the entity produced, while reperformance redoes the entity's procedure or control independently. Preparing the reconciliation from the bank statement and the ledger is reperformance. Depending on its purpose, the same procedure could serve as a test of the reconciliation control or as a substantive test of the cash balance.
+
+</MultipleChoice>
 
 ### Inquiry and Interviews {/* #inquiry-and-interviews */}
 

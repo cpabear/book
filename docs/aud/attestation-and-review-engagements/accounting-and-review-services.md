@@ -59,6 +59,23 @@ Accountants who provide client advisory services often produce financial stateme
 
 In a **compilation engagement**, the accountant applies accounting and financial reporting expertise to help management present financial statements, and then issues a **compilation report**. The work is still not designed to find errors. The accountant must understand the applicable financial reporting framework and the entity's significant accounting policies, then **read the financial statements** to consider whether they are appropriate in form and free from obvious material misstatement. The accountant is not required to make inquiries, perform analytical procedures, or verify anything. If the accountant learns that information supplied by management is incorrect or incomplete, the accountant asks for corrected information.
 
+<MultipleChoice>
+
+Kodiak Corp., a nonissuer, engages a CPA to compile its Year 2 financial statements under AR-C 80. While reading the statements, the CPA notices that they report no depreciation expense, although the balance sheet shows \$2,400,000 of equipment that Kodiak used all year. Kodiak's controller provided all of the amounts, and Kodiak's bank will receive the statements. What should the CPA do?
+
+- Issue the compilation report, because a compilation does not involve verifying information
+  > A compilation does not require verification, but the CPA may not ignore an obvious material misstatement noticed while reading the statements.
+- Perform analytical procedures on equipment to estimate the missing depreciation expense
+  > Analytical procedures belong to a review. A compilation does not call for them; the CPA asks management for corrected information instead.
+- Express a qualified conclusion in the compilation report because of the missing depreciation
+  > A compilation report expresses no conclusion of any kind, so there is nothing to qualify. If management will not correct a departure, the report discloses it in a separate paragraph.
+- [o] Bring the matter to management's attention and request corrected information
+  > When information management supplied appears incorrect or incomplete, AR-C 80 has the CPA bring it to management and ask for additional or corrected information.
+
+A compilation does not require the accountant to verify information or perform review procedures, but the accountant must read the statements for obvious material misstatement. Equipment used all year must be depreciated, so statements that show none contain an obvious departure from GAAP. The CPA brings the matter to management and requests corrected information. If management will not correct the statements, the CPA discloses the departure in a separate paragraph of the compilation report, or withdraws if disclosure would not adequately communicate the problem.
+
+</MultipleChoice>
+
 ### The Compilation Report {/* #the-compilation-report */}
 
 The compilation report is short. It must include:
@@ -96,6 +113,23 @@ Three requirements set a review apart from a compilation: the accountant must be
 - Knowledge of any fraud or suspected fraud
 
 **Analytical procedures** compare recorded amounts with expectations the accountant develops, for example current-year amounts against the prior year or budget, or gross margin trends against the industry. Unexpected differences are investigated, usually through further inquiry. The accountant also obtains evidence that the financial statements agree or reconcile with the accounting records.
+
+<MultipleChoice>
+
+During a review of the Year 2 financial statements of Grizzly Inc., a nonissuer, the accountant's analytical procedures show that accounts receivable rose 40% from Year 1 while sales rose only 5%. Grizzly's credit terms and customer base did not change. Which of the following procedures would the accountant most likely perform next?
+
+- [o] Inquire of management about the reasons for the increase in receivables
+  > A review investigates unexpected differences mainly by inquiring of management responsible for financial and accounting matters, then considering whether the answers fit the other evidence.
+- Confirm the receivable balances directly with Grizzly's largest customers
+  > Confirmation is an audit procedure. A review does not involve obtaining evidence from outside parties to verify balances.
+- Test the operating effectiveness of Grizzly's controls over credit approval
+  > A review does not involve obtaining an understanding of internal control or testing controls.
+- Assess the risk of fraud in revenue recognition and design responses to it
+  > Assessing fraud risks and designing responses is part of an audit. A review rests on inquiry and analytical procedures, with other procedures only when needed.
+
+AR-C 90 builds limited assurance mainly from inquiry and analytical procedures, focused on the areas where misstatements are most likely. When an analytical procedure shows a fluctuation that differs significantly from expectations, the accountant investigates, usually by asking management for an explanation, and performs other procedures if needed. Receivables growing eight times as fast as sales could point to overstated sales or uncollectible accounts, so the accountant asks why. Confirmations, tests of controls, and fraud risk assessment are audit procedures that a review does not require.
+
+</MultipleChoice>
 
 ### The Review Report {/* #the-review-report */}
 
@@ -160,6 +194,23 @@ Sometimes the accountant learns, after the report date, of facts that existed at
 2. Determine whether the financial statements need **revision**
 3. If they do, consider whether management is taking **appropriate action** to inform users who are likely to rely on the statements
 4. If management does not act, notify management and those charged with governance that the accountant will seek to prevent further use of the report, and consider whether to obtain legal advice
+
+<MultipleChoice>
+
+Birch & Burrow CPAs issued its review report on the Year 2 financial statements of Polar Inc., a nonissuer, on March 14, Year 3. In May, Year 3, the accountant learns that \$600,000 of inventory included in Polar's December 31, Year 2, balance sheet had been destroyed by a flood in late December, Year 2. Polar's bank relies on the reviewed statements. What should the accountant do first?
+
+- Notify Polar's bank that the review report should no longer be relied on
+  > Steps to prevent further use of the report come only if management does not take appropriate action, and they begin with notifying management and those charged with governance.
+- [o] Discuss the matter with Polar's management
+  > The first step is to discuss the matter with management and, where appropriate, those charged with governance, and then determine whether the statements need revision.
+- Take no action, because the review engagement has been completed
+  > The duty applies after the report date, even though the engagement is over, because users may still rely on a report based on misstated financial statements.
+- Reissue the review report right away with a qualified conclusion
+  > The accountant does not jump to a new report. Management revises the statements and informs users; the accountant first discusses the matter and determines whether revision is needed.
+
+The flood destroyed the inventory before the balance sheet date, so this is a fact that existed at the report date and might have changed the report. AR-C 80 and AR-C 90 call for the accountant to discuss the matter with management (and those charged with governance, if appropriate), determine whether the statements need revision, and, if they do, consider whether management is taking appropriate action to inform users who are likely to rely on them. Only if management fails to act does the accountant notify management and those charged with governance that it will seek to prevent further use of the report, and consider legal advice.
+
+</MultipleChoice>
 
 ---
 

@@ -106,6 +106,23 @@ A Type A program can be **low risk** only if it was audited as a major program i
 
 Even when those tests are met, the auditor uses judgment: findings, weak oversight by the federal agency, or changes in personnel or systems can make a program high risk.
 
+<MultipleChoice>
+
+The auditor of Polar University, a state university, is identifying low-risk Type A programs for the current year's single audit. None of the Type A programs below had a material weakness in internal control over compliance last year, and the auditor knows of no other reason to treat any of them as high risk. Which program meets the Uniform Guidance criteria to be considered low risk?
+
+- Audited as a major program last year, when it received a qualified compliance opinion
+  > A modified opinion on the program in the most recent audit period keeps it from being low risk.
+- Audited as a major program last year, when likely questioned costs were 7% of its expenditures
+  > Known or likely questioned costs above 5% of the program's expenditures in the most recent audit period keep it from being low risk.
+- Not audited as a major program in either of the two most recent audit periods
+  > A Type A program must have been audited as a major program in at least one of the two most recent audit periods before it can be low risk.
+- [o] Audited as a major program last year, with a significant deficiency and 3% questioned costs
+  > The program was recently audited as a major program, a significant deficiency is not a material weakness, and 3% questioned costs are within the 5% limit.
+
+A Type A program can be low risk only if it was audited as a major program in at least one of the two most recent audit periods and, in the most recent period, had no material weakness in internal control over compliance, no modified opinion, and no known or likely questioned costs above 5% of its expenditures. A significant deficiency is a less severe finding than a material weakness, so it does not by itself disqualify the program. Even a program that meets every test can be judged high risk if the auditor's judgment, based on findings, oversight, or changes in personnel or systems, points that way.
+
+</MultipleChoice>
+
 ### Step 3: Identify High-Risk Type B Programs {/* #step-3-identify-high-risk-type-b-programs */}
 
 The auditor assesses risk only for Type B programs that exceed **25% of the Type A threshold**; smaller programs are not risk-assessed. The auditor is not required to identify more high-risk Type B programs than **one-fourth of the number of low-risk Type A programs**.
@@ -146,6 +163,23 @@ Grizzly Foundation expends \$20 million of federal awards across 10 programs, an
 
 The auditor therefore audits four major programs.
 
+<MultipleChoice>
+
+Bear County, a county, expends \$24,000,000 of federal awards across 15 programs in the current year and qualifies as a low-risk auditee. After the first three steps, the auditor has identified two major programs: a new Type A program that expended \$2,500,000 and is not low risk because it has never been audited as a major program, and a high-risk Type B program that expended \$600,000. All other Type A programs are low risk. Under the percentage-of-coverage rule, what is the minimum amount of additional federal expenditures the auditor must include in major programs?
+
+- [o] \$1,700,000
+  > A low-risk auditee needs coverage of 20% × \$24,000,000 = \$4,800,000. The two major programs already cover \$3,100,000, leaving \$1,700,000.
+- \$4,800,000
+  > This is the whole 20% requirement. The \$3,100,000 already covered by the two major programs counts toward it.
+- \$6,500,000
+  > This applies the 40% rate (\$9,600,000) and subtracts the \$3,100,000 already covered. A low-risk auditee needs only 20% coverage.
+- \$9,600,000
+  > This is 40% of total expenditures with nothing subtracted. Bear County is a low-risk auditee, and its existing major programs count toward coverage.
+
+Step 4 makes the major programs every Type A program that is not low risk, plus the high-risk Type B programs, and then adds programs until coverage reaches 40% of total federal awards expended, or 20% for a low-risk auditee. Here the required coverage is 20% × \$24,000,000 = \$4,800,000. The new Type A program and the high-risk Type B program cover \$2,500,000 + \$600,000 = \$3,100,000, so the auditor adds programs, usually low-risk Type A programs, totaling at least \$4,800,000 - \$3,100,000 = \$1,700,000. The number of programs does not affect the computation.
+
+</MultipleChoice>
+
 ### Low-Risk Auditees {/* #low-risk-auditees */}
 
 An auditee qualifies as **low risk**, and so needs only 20% coverage, if it meets all of these conditions for **each of the two preceding audit periods**:
@@ -181,6 +215,23 @@ Not every requirement applies to every program. The Compliance Supplement identi
 
 **Example:** Kodiak Partners, a nonprofit, operates a \$1.2 million federal workforce development program that is a major program. The auditor tests **eligibility** by agreeing a sample of participant files to the program's income limits, **activities allowed** by comparing training costs to the grant agreement, **reporting** by agreeing quarterly reports to the accounting records and checking filing dates, and **period of performance** by confirming that no costs fell outside the grant period.
 
+<MultipleChoice>
+
+For a federal research grant that is a major program at Polar University, a state university, the auditor compares the dates on which Polar drew down federal funds with the dates on which it paid the related costs. The auditor finds that Polar often held the federal cash for several weeks before paying. Which type of compliance requirement does this procedure test?
+
+- Allowable costs/cost principles
+  > Allowable costs concern whether the costs charged meet the federal cost principles. This procedure looks at the timing of drawdowns, not at the costs themselves.
+- [o] Cash management
+  > Cash management requires drawing down federal funds so as to minimize the time between receiving and spending them, which is what comparing drawdown and payment dates tests.
+- Period of performance
+  > Period of performance is tested by comparing the dates costs were incurred with the start and end dates of the award, not with the dates of drawdowns.
+- Reporting
+  > Reporting is tested by agreeing required financial and performance reports to the records and checking that they were filed on time.
+
+The OMB Compliance Supplement groups federal program requirements into 12 types, and each audit procedure is aimed at one of them. Comparing drawdown dates with disbursement dates tests cash management: an entity that draws federal cash weeks before it pays the related costs holds federal money longer than necessary, which is noncompliance to evaluate and, if material to the program, report. Allowable costs, period of performance, and reporting each call for different procedures.
+
+</MultipleChoice>
+
 ---
 
 ## Internal Control Over Compliance {/* #internal-control-over-compliance */}
@@ -197,6 +248,23 @@ This is stricter than a financial statement audit, where testing controls is opt
 Internal control over compliance is a separate subject from internal control over financial reporting. An entity can keep excellent accounting records and still have weak controls over who qualifies for its program.
 
 **Example:** Cub Arts Council runs a federal arts education program. Its controls over compliance include an eligibility checklist reviewed before each participant enrolls, supervisory review of quarterly reports before they are filed, and a system control that blocks charges dated outside the grant period. The auditor tests each control, finds them operating effectively, and reports no deficiencies in internal control over compliance.
+
+<MultipleChoice>
+
+Grizzly Foundation, a nongovernmental, not-for-profit entity, runs a federal job training program that is a major program. Early in the single audit, the auditor learns that the employee who reviewed applicants' eligibility left in March and was never replaced, so for the rest of the year no one checked eligibility before enrollment. The auditor concludes that internal control over the eligibility requirement is likely to be ineffective. What does the Uniform Guidance require for this requirement?
+
+- Plan and perform tests of the eligibility controls to support a low control risk
+  > This is the normal requirement, but it does not apply when the controls over a compliance requirement are likely to be ineffective.
+- Drop eligibility from the compliance tests, since its controls will not be relied on
+  > Ineffective controls call for more compliance testing, not less. Eligibility remains a direct and material requirement for the program.
+- [o] Report a deficiency, assess control risk at the maximum, and weigh more testing
+  > When controls are likely to be ineffective, the auditor need not test them but reports a significant deficiency or material weakness, assesses control risk at the maximum, and considers whether more compliance testing is needed.
+- Disclaim an opinion on the program's compliance, since the controls cannot be tested
+  > A control weakness is not a scope limitation. The auditor can still test compliance directly, for example by agreeing participant files to the program's eligibility rules.
+
+For each major program, the Uniform Guidance normally requires the auditor to plan and perform tests of internal control over compliance to support a low assessed level of control risk. The exception is a requirement whose controls are likely to be ineffective: testing them would only confirm what the auditor already knows. Instead, the auditor reports the matter as a significant deficiency or material weakness in internal control over compliance, assesses control risk at the maximum, and considers whether additional compliance tests are needed, such as examining more participant files for eligibility.
+
+</MultipleChoice>
 
 ---
 
@@ -228,6 +296,23 @@ The auditor also prepares the **schedule of findings and questioned costs**, whi
 ### The Auditee's Documents {/* #the-auditees-documents */}
 
 The auditee, not the auditor, prepares the **summary schedule of prior audit findings** (the status of findings from earlier audits) and a **corrective action plan** for each current-year finding. The auditor follows up on prior findings, and if the summary schedule materially misrepresents the status of a prior finding, the auditor reports that as a current-year finding. The full reporting package (financial statements, SEFA, auditor's reports, schedule of findings and questioned costs, summary schedule of prior audit findings, and corrective action plan) is submitted electronically to the **Federal Audit Clearinghouse**, together with the **data collection form (Form SF-SAC)**, which summarizes the audit results. The auditee and the auditor each complete and sign their parts of the form.
+
+<MultipleChoice>
+
+Grizzly County, a county, is assembling the reporting package for its single audit to submit to the Federal Audit Clearinghouse. Its auditor issued an unmodified opinion on the financial statements and identified two findings in a major program. Which of the following documents in the package does the auditor prepare, rather than the county?
+
+- The schedule of expenditures of federal awards
+  > The auditee prepares the SEFA, and the auditor reports on whether it is fairly stated in relation to the financial statements as a whole.
+- The summary schedule of prior audit findings
+  > The auditee prepares this schedule. The auditor follows up on it and reports a current-year finding if it materially misrepresents the status of a prior finding.
+- The corrective action plan for current-year findings
+  > Management is responsible for fixing the problems the audit found, so the auditee prepares a corrective action plan for each finding.
+- [o] The schedule of findings and questioned costs
+  > The auditor prepares this schedule: the summary of the auditor's results, the financial statement findings, and the federal award findings and questioned costs.
+
+The single audit reporting package mixes the auditee's documents with the auditor's. Grizzly County prepares the financial statements, the SEFA, the summary schedule of prior audit findings, and a corrective action plan for each current-year finding. The auditor prepares its reports (the opinion on the financial statements with the in-relation-to opinion on the SEFA, the GAGAS report, and the report on compliance and internal control over compliance for major programs) and the schedule of findings and questioned costs. Both complete and sign their parts of the data collection form.
+
+</MultipleChoice>
 
 ### Submission Deadline {/* #submission-deadline */}
 

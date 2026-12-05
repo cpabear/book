@@ -18,6 +18,23 @@ Lenders, regulators, and grantors often care less about whether the financial st
 
 The key distinction is whether compliance is **incidental** or **principal**. In an AU-C 806 report, compliance is incidental: the auditor relies on the evidence already gathered in the financial statement audit and plans no separate compliance procedures. In AT-C 315 and AU-C 935 engagements, compliance is a principal objective, and the CPA plans and performs procedures aimed directly at it.
 
+<MultipleChoice>
+
+Kodiak Corp., a nonissuer that receives no government awards, is regulated by a state insurance department. The department requires Kodiak to engage a CPA to express an opinion on whether Kodiak complied with the department's claims-handling rules during Year 2. Kodiak's financial statements are audited by another firm. Under which standard should the CPA perform the engagement?
+
+- [o] AT-C 315, as an examination of Kodiak's compliance
+  > Compliance is the principal objective and the department wants an opinion, so the CPA examines compliance with specified requirements under AT-C 315.
+- AU-C 806, as a report in connection with a financial statement audit
+  > AU-C 806 gives negative assurance on accounting-related terms as a by-product of the auditor's own financial statement audit. This CPA is not Kodiak's auditor, and claims handling is not an accounting matter.
+- AU-C 935, as a compliance audit of government programs
+  > AU-C 935 applies to compliance audits under a governmental audit requirement, such as a single audit, performed with GAAS and GAGAS. Kodiak administers no government programs.
+- AT-C 210, as a review of compliance with the rules
+  > The SSAEs do not permit a review of compliance, and a review would give limited assurance, not the opinion the department requires.
+
+The setting decides the standard. AU-C 806 applies when a financial statement auditor gives negative assurance on accounting-related covenants or regulatory terms, with compliance incidental to the audit. AU-C 935 applies to compliance audits required by a governmental audit requirement, such as the Uniform Guidance, together with GAAS and GAGAS. When compliance with specified requirements is the principal objective outside those settings, AT-C 315 applies: the practitioner may examine compliance and express an opinion, or perform agreed-upon procedures, but may not review it.
+
+</MultipleChoice>
+
 ---
 
 ## Reports in Connection With an Audit (AU-C 806) {/* #reports-in-connection-with-an-audit-au-c-806 */}
@@ -99,6 +116,23 @@ Do not confuse this with the GAGAS report on compliance that accompanies every Y
 | **Single audit report on compliance for each major program** | Requirements that could have a direct and material effect on each major program | Yes, one opinion per major program |
 
 **Example:** Grizzly Foundation, a nonprofit, spends \$3 million of federal awards and has a single audit with two major programs. For a workforce training grant, the auditor issues an unmodified compliance opinion. For a research grant, Grizzly did not meet the cost-sharing (matching) requirement, producing \$180,000 of questioned costs that are material to that program. The auditor issues a **qualified opinion** on compliance for the research grant only. Each major program is evaluated on its own.
+
+<MultipleChoice>
+
+Bruin Community Foundation, a nongovernmental, not-for-profit entity, has a single audit for Year 2 with two major programs: a housing program that expended \$4,000,000 and a food assistance program that expended \$600,000. The auditor finds \$45,000 of costs charged to the food assistance program that its grant does not allow. The auditor judges this noncompliance material, but not pervasive, to the food assistance program, and immaterial to total federal awards expended and to the financial statements. How should the auditor report on compliance for the major programs?
+
+- Unmodified opinions on both, since \$45,000 is immaterial to total federal awards
+  > Materiality in a compliance audit is judged for each major program separately, not against total federal awards or the financial statements.
+- [o] A qualified opinion on the food program and an unmodified opinion on housing
+  > The noncompliance is material to the food assistance program but not pervasive, so that program's opinion is qualified. The housing program is evaluated on its own and gets an unmodified opinion.
+- A qualified opinion covering both programs, since one opinion covers all programs
+  > A compliance audit produces a separate opinion for each major program. Noncompliance in one program does not modify the opinion on another.
+- An adverse opinion on the food program and an unmodified opinion on housing
+  > An adverse opinion is for noncompliance that is material and pervasive. The auditor judged this noncompliance material but not pervasive.
+
+Under AU-C 935, the auditor sets materiality for each major program and expresses a separate opinion on compliance for each one. The \$45,000 of unallowable costs is judged against the \$600,000 food assistance program, where it is material but not pervasive, so the opinion on that program is qualified. The housing program has no reportable noncompliance and receives an unmodified opinion. The noncompliance and the questioned costs are also reported as a finding in the schedule of findings and questioned costs.
+
+</MultipleChoice>
 
 ---
 

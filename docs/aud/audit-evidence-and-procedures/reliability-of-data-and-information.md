@@ -21,6 +21,23 @@ The 2027 blueprint task reads: perform procedures to validate the reliability (c
 
 Management bias is often the hardest attribute to evaluate because it can be subtle. Suppose management gives the auditor an extract of "active" customer accounts. The auditor cannot assume the filter did not also drop accounts with disputed balances. The question to ask is whether management had both the **opportunity and the incentive** to shape the data.
 
+<MultipleChoice>
+
+To test the warranty liability of Kodiak Corp., the auditor asks for a list of open warranty claims. Kodiak's controller provides a list of "significant" claims, choosing which claims to include based on her own judgment. The controller's bonus depends on Kodiak meeting an earnings target. Which procedure best addresses the reliability concern this list raises?
+
+- [o] Extract all open claims from the system and apply the auditor's own criteria
+  > The concern is management bias: the controller had the opportunity (she chose the claims) and an incentive (the bonus). Taking the full population from the system and selecting with the auditor's own criteria removes her influence.
+- Agree each claim on the controller's list to the customer's claim form
+  > This tests the accuracy and authenticity of the claims on the list, but it cannot reveal claims she left off.
+- Recompute the total of the list and agree it to the warranty liability
+  > Recomputing the list tests its arithmetic. The list is a subset the controller chose, so its total says nothing about the claims she excluded.
+- Obtain the controller's written representation that no significant claims were omitted
+  > A representation from the person whose judgment is in question is weak evidence and cannot replace testing the full population.
+
+The four attributes of reliable data are completeness, accuracy, authenticity, and susceptibility to management bias. A list whose contents a person with an incentive selected by judgment raises bias, and the omissions it could hide raise completeness. Testing the items on the list cannot address either problem. The auditor obtains the full population of open claims directly from the claims system (validating that extract in turn) and applies its own selection criteria.
+
+</MultipleChoice>
+
 ---
 
 ## Internal vs. External Sources {/* #internal-vs-external-sources */}
@@ -37,6 +54,23 @@ The source of data strongly affects how much testing it needs.
 **Example:** To evaluate Bear Co.'s allowance for doubtful accounts, the auditor needs the receivables aging report. Management exports it from the ERP system. The auditor reconciles its total to the general ledger, agrees a sample of invoices to sales orders and shipping documents (including the aging buckets), and relies on tested IT general controls over the billing module. A credit report on Bear Co.'s largest customer, obtained by the auditor directly from a credit agency, needs much less testing because management did not produce it.
 
 External information that **reaches the auditor through the company** is a middle case. A price file or bank data that the company downloads and hands over could have been altered along the way. PCAOB amendments to AS 1105, effective for fiscal years beginning on or after December 15, 2025, specify the auditor's responsibilities here: the auditor understands where the information came from and how the company received, maintained, and processed it, and then either tests the company's controls over that information or tests the information to determine whether the company modified it, for example by comparing it with the same information obtained directly from the source.
+
+<MultipleChoice>
+
+Polar Inc., an issuer, values its investments in traded debt securities using year-end prices that its treasury staff download from a pricing service and store in Polar's investment system. Polar gives the auditor a file of those prices. The auditor has decided not to test Polar's controls over the price data. Under PCAOB AS 1105, as amended, which procedure would best determine whether Polar modified the prices?
+
+- Agree the prices in the file to those recorded in Polar's investment subledger
+  > Agreeing the file to Polar's own records shows that the two are consistent, but both could carry the same altered price.
+- Recompute each investment's fair value by multiplying the prices by quantities held
+  > Recomputation tests the arithmetic of the valuation and takes the prices as given. It cannot show whether they were changed.
+- Obtain management's written representation that the price file was not altered
+  > A representation from the party whose information is being tested does not determine whether the information was modified.
+- [o] Compare a selection of prices with prices obtained directly from the service
+  > Comparing the company's prices with the same information the auditor obtains directly from the source tests whether the company modified them.
+
+External information that reaches the auditor through the company sits between internal and external evidence: it started with an independent source but passed through the company's hands. Under the amended AS 1105, the auditor understands where the information came from and how the company received, maintained, and processed it, and then either tests the company's controls over it or tests the information itself for modification. Because the auditor chose not to test controls, it compares a selection of Polar's prices with the same prices obtained directly from the pricing service.
+
+</MultipleChoice>
 
 ---
 
@@ -58,6 +92,23 @@ When data comes from a query, report, or filter, the auditor must make sure the 
 | **Look for exclusions** | Determine whether any filter could leave out relevant transactions |
 
 **Example:** For journal entry testing, the Bear Co. audit team requests all journal entries over \$50,000 posted during the year. Reviewing the query, the auditor finds it pulled entries only from the "Operating" ledger and skipped the "Adjusting" and "Closing" ledgers. The revised extract adds 23 entries totaling \$1.8 million. Those entries, made at period end and outside routine processing, are exactly the kind most at risk of management override.
+
+<MultipleChoice>
+
+For journal entry testing at Grizzly Inc., the auditor receives a report, produced by Grizzly's IT staff, of all manual journal entries over \$25,000 posted during the year. The auditor learns that Grizzly's accountants also post some manual entries through a spreadsheet upload tool, which the system tags as "Interface" rather than "Manual." Which procedure would most likely reveal whether the report left out relevant entries?
+
+- Agree a sample of the listed entries to their supporting documentation
+  > Vouching listed entries tests whether they are supported. An entry the report left out never appears on it, so it cannot be selected.
+- [o] Review the report's filters to see which entry sources it captured
+  > Examining the query logic shows whether the report selected only entries tagged "Manual" and so excluded manual entries uploaded through the spreadsheet tool.
+- Recompute the report's column totals and its footings for each month
+  > Footing the report tests its arithmetic. It says nothing about entries that were never included.
+- Ask the IT staff member who ran the report whether it is complete
+  > Inquiry of the person who ran the report is weak evidence and would not reveal a filter problem that person did not notice.
+
+When data come from a query or report, the auditor validates the criteria that produced them: reviewing the query logic, testing boundary conditions such as date ranges and account codes, reperforming the extraction, and looking for filters that could exclude relevant items. Here the risk is a filter on entry source that treats uploaded manual entries as automated. Manual entries posted outside routine processing carry a high risk of management override, so a report that misses them would undermine the journal entry testing.
+
+</MultipleChoice>
 
 ### Reconciling to Control Totals {/* #reconciling-to-control-totals */}
 
@@ -111,6 +162,23 @@ The reliability of electronic data depends on the **IT general controls (ITGCs)*
 **Example:** Sloth Security generates monthly invoices from a custom billing system. The auditor finds that billing access is limited to authorized clerks, every system change is tested and approved, and the IT manager reviews nightly batch logs each morning. Effective ITGCs give the auditor more confidence in billing data drawn from the system.
 
 If ITGCs are **deficient**, the auditor cannot rely on the affected data to the same degree. The options are to test the data more extensively, obtain it from another source, or rely less on data-dependent procedures and do more of other substantive work.
+
+<MultipleChoice>
+
+The auditor of Sloth Security planned to use invoice data from Sloth's billing system in a substantive analytical procedure for revenue. Testing of IT general controls shows that programmers can change the billing program in production without testing or approval, and that several did so during the year. Which response is most appropriate?
+
+- Use the data as planned, since the extract's total agrees to the ledger
+  > The ledger is fed by the same billing system, so agreement between the two cannot show that the program changes left the data intact.
+- Use the data as planned, and report the deficiency to those charged with governance
+  > The deficiency may need to be communicated, but reporting it does not fix the reliability problem. The auditor cannot rely on the data to the same degree.
+- [o] Test the billing data more directly, such as agreeing more invoices to contracts
+  > With deficient change controls, the auditor tests the data more extensively, obtains it from another source, or relies less on procedures that depend on the data.
+- Express a qualified opinion, since the billing data cannot be relied on
+  > A deficiency in IT general controls is not a scope limitation. The auditor can still obtain sufficient evidence through other procedures.
+
+The reliability of system-generated data depends on the IT general controls over the system that produces it. Uncontrolled program changes mean the billing logic could have been altered in ways that corrupt the data, so the auditor cannot rely on it as planned. The auditor responds by testing the data more extensively (for example, agreeing more invoices to contracts and shipping evidence), obtaining it from another source, or shifting to substantive procedures that do not depend on the data. The deficiency is also evaluated for communication, but that does not replace the extra testing.
+
+</MultipleChoice>
 
 ---
 
