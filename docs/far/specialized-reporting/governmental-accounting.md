@@ -34,6 +34,23 @@ Two terms describe how any set of governmental statements is prepared. The **mea
 
 The current financial resources focus answers a narrow question: what resources does the fund have available to spend in the near term, and what near-term claims are there against them? That is why a governmental fund reports no buildings and no bonds payable. The economic resources focus answers the business-style question: what does the government own and owe, and what did its services cost this year?
 
+<MultipleChoice>
+
+Grizzly County's motor pool rents vehicles to the county's police, public works, and parks departments and charges each department enough to recover the pool's costs. The county reports the motor pool in an internal service fund. What measurement focus and basis of accounting should Grizzly County use for the motor pool in its fund financial statements, respectively?
+
+- [o] Economic resources; accrual
+  > An internal service fund is a proprietary fund, and proprietary funds use the economic resources measurement focus and the accrual basis, as a business does.
+- Current financial resources; modified accrual
+  > This treats the motor pool as a governmental fund because its customers are governmental departments. Who the customers are does not change the fund's category: it is a proprietary fund.
+- Economic resources; modified accrual
+  > Modified accrual goes with the current financial resources focus of governmental funds. A fund that measures all economic resources recognizes them on the accrual basis.
+- Current financial resources; accrual
+  > The current financial resources focus is paired with the modified accrual basis in governmental funds. Proprietary funds measure all economic resources, including capital assets and long-term debt.
+
+Proprietary funds, internal service funds as well as enterprise funds, report on the economic resources measurement focus and the accrual basis, so the motor pool capitalizes and depreciates its vehicles. Serving governmental departments matters only in the government-wide statements, where internal service fund activity is generally folded into governmental activities, which use the same focus and basis.
+
+</MultipleChoice>
+
 ---
 
 ## Modified Accrual in Practice {/* #modified-accrual-in-practice */}
@@ -116,6 +133,33 @@ Dr. Depreciation expense[x]            400,000
 
 Compare a governmental fund. If Grizzly County built a new courthouse through a capital projects fund, the fund would report the \$8,000,000 as an **expenditure**, report no capital asset, and record no depreciation. The courthouse would appear, and be depreciated, only in the government-wide statements.
 
+<MultipleChoice>
+
+Polar Valley Water Utility, an enterprise fund of Grizzly County, had the following transactions in Year 1:
+
+| Transaction | Amount |
+|---|---:|
+| Water bills sent to customers | \$3,000,000 |
+| Salaries, power, and chemicals, incurred and paid | 1,200,000 |
+| Equipment bought for cash on January 2 (six-year life, no salvage value, straight-line) | 600,000 |
+| Revenue bonds issued at par on July 1, 5% interest payable each January 1 and July 1 | 2,000,000 |
+| Repayment of an interest-free advance from the county's General Fund | 300,000 |
+
+What amount should the utility report as total expenses for Year 1 in its statement of revenues, expenses, and changes in fund net position?
+
+- \$1,300,000
+  > This leaves out the \$50,000 of interest accrued from July 1 to December 31. Recognizing interest on long-term debt when it is due is a governmental fund rule; an enterprise fund accrues it.
+- [o] \$1,350,000
+  > Operating costs of \$1,200,000, depreciation of \$100,000 (\$600,000 ÷ 6), and accrued interest of \$50,000 (\$2,000,000 × 5% × 6/12).
+- \$1,650,000
+  > This treats repaying the General Fund's advance as an expense. Repaying a liability reduces cash and the liability; it is not an expense.
+- \$1,850,000
+  > This expenses the \$600,000 cost of the equipment, much as a governmental fund reports a capital outlay expenditure. An enterprise fund capitalizes the equipment and depreciates it.
+
+An enterprise fund uses the economic resources measurement focus and the accrual basis, like a business. It capitalizes the equipment and records \$100,000 of depreciation, accrues six months of interest on the bonds, and treats the bond proceeds and the repayment of the advance as changes in liabilities, not as revenues or expenses: \$1,200,000 + \$100,000 + \$50,000 = \$1,350,000. The \$3,000,000 of water bills is operating revenue.
+
+</MultipleChoice>
+
 ---
 
 ## The Three Fund Categories {/* #the-three-fund-categories */}
@@ -156,6 +200,23 @@ Proprietary funds account for business-type activities financed mainly by user c
 | **Enterprise Fund** | Provides goods or services to the **general public** for a fee (for example, water, sewer, and electric utilities, airports, and toll roads) |
 
 An activity **must** be reported as an enterprise fund if any one of three criteria is met: it is financed with debt secured solely by a pledge of the net revenues from its fees and charges; laws or regulations require its costs, including capital costs, to be recovered through fees; or its pricing policies set fees to recover its costs, including capital costs.
+
+<MultipleChoice>
+
+Bear City charges fees for four activities. Which activity must Bear City report in an enterprise fund?
+
+- A golf course whose fees are set to cover only its operating costs
+  > Fees set to recover operating costs alone do not trigger the requirement; the pricing policy must aim to recover capital costs too. Bear City may still choose an enterprise fund, because the golf course charges the public.
+- A print shop that charges city departments for the cost of its work
+  > A print shop that serves other departments on a cost-reimbursement basis is reported in an internal service fund, not an enterprise fund.
+- [o] A parking garage financed by bonds secured only by its fees
+  > Debt secured solely by a pledge of the net revenues from an activity's fees and charges is one of the three criteria that require an enterprise fund.
+- A swimming pool whose admission fees cover half of its costs
+  > A pool that relies on taxes for half its costs meets none of the three criteria. Bear City may report it in the General Fund or, because it charges the public, choose an enterprise fund.
+
+An activity that charges external users for goods or services may be reported in an enterprise fund, and it must be if any one of three criteria is met: it is financed with debt secured solely by a pledge of the net revenues from its fees and charges; laws or regulations require its costs, including capital costs, to be recovered through fees; or its pricing policies set fees to recover its costs, including capital costs. Only the parking garage meets a criterion. The print shop sells to other departments, so it belongs in an internal service fund.
+
+</MultipleChoice>
 
 ### Fiduciary Funds (CIPPOE) {/* #fiduciary-funds-cippoe */}
 
@@ -218,6 +279,23 @@ The **government-wide statements** (the statement of net position and the statem
 The **fund financial statements** report each fund category using its own measurement focus: governmental funds on the current financial resources focus and modified accrual basis, and proprietary and fiduciary funds on the economic resources focus and accrual basis.
 
 Because governmental funds and governmental activities are measured differently, the government must **reconcile** them. The reconciling items come straight from the measurement focus table above: capital assets (expenditures in the funds, depreciated assets government-wide), long-term debt (an other financing source in the funds, a liability government-wide), accrued interest, and revenues deferred in the funds because they were not available.
+
+<MultipleChoice>
+
+In Year 1, Bear City's General Fund paid police salaries of \$2,000,000. On January 2, Year 1, it also paid \$600,000 for new police vehicles with a five-year useful life and no salvage value, which the city depreciates on the straight-line basis. What amounts should Bear City report for these items as expenditures in its General Fund and as expenses of governmental activities in its government-wide statement of activities, respectively?
+
+- \$2,000,000; \$2,120,000
+  > This leaves the vehicles out of the General Fund. A governmental fund reports a capital asset as an expenditure when it is bought; it never capitalizes or depreciates it.
+- \$2,120,000; \$2,120,000
+  > This puts the General Fund on the accrual basis too. Governmental funds use modified accrual, so the fund reports the vehicles' full cost as an expenditure rather than depreciation.
+- \$2,120,000; \$2,600,000
+  > This reverses the two statements. The General Fund reports the full cost of the vehicles, and the government-wide statements, on the accrual basis, report only depreciation.
+- [o] \$2,600,000; \$2,120,000
+  > The General Fund reports the salaries and the \$600,000 vehicle purchase as expenditures. Government-wide, the vehicles are capitalized, and only \$120,000 of depreciation joins the salaries as expense.
+
+A governmental fund uses the current financial resources focus and the modified accrual basis. Buying a capital asset uses current financial resources, so the \$600,000 is a capital outlay expenditure, and expenditures are \$2,000,000 + \$600,000 = \$2,600,000. The government-wide statements use the economic resources focus and the accrual basis: the vehicles are capital assets depreciated at \$600,000 ÷ 5 = \$120,000 a year, and expenses are \$2,000,000 + \$120,000 = \$2,120,000. The \$480,000 difference is one of the items that reconcile the two statements.
+
+</MultipleChoice>
 
 ---
 

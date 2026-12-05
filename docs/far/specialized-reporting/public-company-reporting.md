@@ -26,6 +26,23 @@ A **smaller reporting company (SRC)** has public float below \$250 million, or a
 
 Two SEC proposals from May 2026 would change this picture. One would collapse the filer categories into two (large accelerated filers, with a \$2 billion public float threshold, and non-accelerated filers), and the other would let companies file a semiannual report on a new Form 10-S instead of quarterly 10-Qs. As of late 2026 neither has been adopted, and proposals are not tested, so learn the current rules in this chapter.
 
+<MultipleChoice>
+
+Kodiak Corp. has filed annual reports with the SEC for several years. On the last business day of its second fiscal quarter of Year 2, the market value of its common stock held by nonaffiliates was \$500 million, and its officers and directors held shares worth another \$300 million. Kodiak's annual revenue for Year 1 was \$80 million. What is Kodiak's filer category for its Year 2 Form 10-K, and must that 10-K include an auditor's attestation report on internal control over financial reporting, respectively?
+
+- [o] Non-accelerated filer; no
+  > Revenue below \$100 million and public float below \$700 million make Kodiak a smaller reporting company under the revenue test, and therefore a non-accelerated filer. Non-accelerated filers need no auditor's attestation on internal control.
+- Non-accelerated filer; yes
+  > The filer category is right, but the auditor's attestation on internal control is required only of accelerated and large accelerated filers.
+- Accelerated filer; yes
+  > This applies only the public float test. A company that qualifies as a smaller reporting company under the revenue test is a non-accelerated filer even when its public float is \$75 million or more.
+- Large accelerated filer; yes
+  > This counts the shares held by officers and directors. Public float includes only common equity held by nonaffiliates, \$500 million here.
+
+Public float is measured on the last business day of the second fiscal quarter and leaves out shares held by affiliates such as officers and directors, so Kodiak's is \$500 million. That would make it an accelerated filer, except that a company with annual revenue below \$100 million and public float below \$700 million qualifies as a smaller reporting company under the revenue test and is a non-accelerated filer. A non-accelerated filer files its 10-K within 90 days and includes management's report on internal control, but no auditor's attestation on it.
+
+</MultipleChoice>
+
 ---
 
 ## Form 10-K (Annual Report) {/* #form-10-k-annual-report */}
@@ -49,6 +66,23 @@ The SEC eliminated the former requirement for a five-year table of selected fina
 | Non-Accelerated Filer   | **90 days**                    |
 
 Larger filers have the **shortest** deadlines, on the theory that they have the most resources to prepare their filings.
+
+<MultipleChoice>
+
+Cub Entertainment has been an SEC registrant for five years. It is a non-accelerated filer and qualifies as a smaller reporting company. Which of the following may Cub omit from its annual report on Form 10-K?
+
+- Management's report on internal control
+  > Management's report on internal control over financial reporting is required in every 10-K after a company's first. Only the auditor's attestation on it is limited to larger filers.
+- Management's discussion and analysis
+  > MD&A, Item 7, is required of every registrant. A smaller reporting company may scale it down, but it may not leave it out.
+- The audited statement of cash flows
+  > The statement of cash flows is part of the audited financial statements in Item 8. A smaller reporting company presents two years of it rather than three, but it must present it.
+- [o] Market risk disclosures in Item 7A
+  > Smaller reporting companies may omit Item 7A, Quantitative and Qualitative Disclosures About Market Risk.
+
+Smaller reporting companies get scaled disclosures. Of the items FAR focuses on, Item 7A is the one they may leave out entirely. They still include MD&A in Item 7 and the audited financial statements in Item 8, with two years of income statements and cash flows instead of three, as well as management's report on internal control. As a non-accelerated filer, Cub does not need an auditor's attestation on that report.
+
+</MultipleChoice>
 
 ---
 
@@ -111,6 +145,23 @@ The **Form 8-K** reports **material events** that occur between periodic filings
 
 Because the 8-K is event-driven, it does not contain a regular set of financial statements. The main exception is a significant business acquisition, which requires the acquired business's financial statements and pro forma financial information (these may be filed later by amendment).
 
+<MultipleChoice>
+
+On April 20, Year 2, Polar Co.'s information technology staff discovered a ransomware attack on its systems. Polar's management investigated without unreasonable delay and concluded on May 6, Year 2, that the incident was material. Polar's fiscal quarter ends June 30. When must Polar report the incident on Form 8-K?
+
+- Within four business days after April 20
+  > Discovery does not start the clock. Polar must first assess materiality, and the 8-K is due four business days after it concludes that the incident is material.
+- In the 10-Q for the quarter ending June 30
+  > A material cybersecurity incident is reported currently on Form 8-K. It does not wait for the next periodic report.
+- [o] Within four business days after May 6
+  > The four business days run from the date the company determines that the incident is material, a determination it must make without unreasonable delay after discovery.
+- In the cybersecurity item of its next 10-K
+  > The 10-K's cybersecurity item describes the company's risk management processes and governance. A material incident is reported on Form 8-K once it is found to be material.
+
+Item 1.05 of Form 8-K requires a company to disclose a material cybersecurity incident within four business days after it determines that the incident is material, and it must make that determination without unreasonable delay after discovering the incident. Polar concluded on May 6, Year 2, so its 8-K is due four business days later.
+
+</MultipleChoice>
+
 ---
 
 ## Earnings Per Share (EPS) {/* #earnings-per-share-eps */}
@@ -140,6 +191,30 @@ Start with **net income** and subtract the dividends that belong to preferred sh
 | **Noncumulative preferred** | Subtract dividends **only if declared** |
 
 The cumulative rule is the most commonly tested nuance. A cumulative preferred dividend that the board skipped is still owed to preferred shareholders before common shareholders get anything, so it reduces income available to common shareholders this year. Dividends paid in additional preferred shares (paid-in-kind, or PIK, dividends) are subtracted the same way; under ASU 2026-01, effective in 2027, they are measured at the stated PIK rate times the liquidation preference.
+
+<MultipleChoice>
+
+Panda Industries reported net income of \$500,000 for Year 2 and had 100,000 weighted average common shares outstanding. It also had two issues of nonconvertible preferred stock outstanding all year:
+
+| Preferred stock | Annual dividend |
+|---|---:|
+| 6% cumulative, \$100 par, 10,000 shares | \$60,000 |
+| 8% noncumulative, \$100 par, 5,000 shares | 40,000 |
+
+The board declared no preferred dividends in Year 1 or Year 2, so the cumulative preferred stock had \$120,000 of dividends in arrears at December 31, Year 2. What amount should Panda report as basic EPS for Year 2?
+
+- \$3.80
+  > This subtracts all \$120,000 in arrears. The Year 1 dividend reduced Year 1 income available to common shareholders, so only the current year's \$60,000 is subtracted in Year 2.
+- \$4.00
+  > This also subtracts the \$40,000 noncumulative dividend. A noncumulative dividend is subtracted only if it is declared, and none was.
+- [o] \$4.40
+  > Income available to common shareholders is \$500,000 less the current year's \$60,000 cumulative dividend, declared or not: \$440,000 ÷ 100,000 = \$4.40.
+- \$5.00
+  > This subtracts no preferred dividends because none was declared. The current year's cumulative dividend is subtracted whether or not it is declared.
+
+Basic EPS subtracts the dividends that belong to preferred shareholders for the period. For cumulative preferred stock, that is the current year's dividend whether or not it was declared (\$60,000); for noncumulative preferred stock, only dividends declared (none). (\$500,000 - \$60,000) ÷ 100,000 = \$4.40. The Year 1 dividend in arrears was already subtracted in computing Year 1 EPS and is not subtracted again.
+
+</MultipleChoice>
 
 ### Denominator: Weighted Average Shares Outstanding {/* #denominator-weighted-average-shares-outstanding */}
 
@@ -219,6 +294,23 @@ For **convertible preferred stock**, the numerator adds back the preferred divid
 - **Numerator adjustment:** +\$50,000 (10,000 × \$5 of preferred dividends added back)
 - **Denominator adjustment:** +40,000 shares (10,000 × 4)
 
+<MultipleChoice>
+
+Polar Co. reported net income of \$1,200,000 for Year 1 and had 400,000 weighted average common shares outstanding. On July 1, Year 1, it issued \$2,000,000 of 6% convertible bonds at face. The bonds are convertible into a total of 80,000 shares of common stock, and none were converted during Year 1. Polar's income tax rate is 25%. What amount should Polar report as diluted EPS for Year 1?
+
+- \$2.69
+  > This adds back a full year of interest and all 80,000 shares, as if the bonds had been outstanding all year. Conversion is assumed at the beginning of the year or the issue date, whichever is later: July 1.
+- [o] \$2.83
+  > (\$1,200,000 + \$45,000) ÷ (400,000 + 40,000) = \$2.83, with six months of after-tax interest added back and the conversion shares weighted for six months.
+- \$2.86
+  > This adds back the \$60,000 of interest before tax. Without the interest deduction, Polar would have paid more tax, so only the \$45,000 after-tax amount is added back.
+- \$3.00
+  > This is basic EPS, which leaves the bonds out. The bonds add \$1.125 per incremental share, less than \$3.00, so they are dilutive and included.
+
+Under the if-converted method, conversion is assumed at the beginning of the period or at the issue date, if later. Polar's bonds were outstanding for six months, so the numerator adds back six months of after-tax interest, \$2,000,000 × 6% × 6/12 × (1 - 0.25) = \$45,000, and the denominator adds 80,000 × 6/12 = 40,000 weighted shares. Diluted EPS is \$1,245,000 ÷ 440,000 = \$2.83, below basic EPS of \$3.00.
+
+</MultipleChoice>
+
 ### Treasury Stock Method (Options and Warrants) {/* #treasury-stock-method-options-and-warrants */}
 
 The **treasury stock method** is used for **stock options** and **warrants**. It assumes the options are exercised and the exercise proceeds are used to **buy back shares** at the average market price for the period:
@@ -239,6 +331,30 @@ $$
 $$
 
 The numerator does not change (options have no income effect), and the denominator increases by 6,000 shares. Options and warrants are dilutive **only when the exercise price is below the average market price** (in the money). If the exercise price is above the average market price, they are antidilutive and excluded.
+
+<MultipleChoice>
+
+Cub Entertainment had the following outstanding throughout Year 1:
+
+| Security | Number | Exercise price |
+|---|---:|---:|
+| Stock options | 10,000 | \$40 |
+| Warrants | 5,000 | 55 |
+
+Cub's common stock had an average market price of \$50 during Year 1 and closed the year at \$60. How many incremental shares should Cub add to the denominator of diluted EPS for Year 1?
+
+- 1,500
+  > This includes the warrants, which would reduce the total by 500 shares. Their exercise price is above the average market price, so they are antidilutive and left out.
+- [o] 2,000
+  > The options' \$400,000 of proceeds would buy back 8,000 shares at the \$50 average price, adding 2,000 net shares. The warrants are out of the money at the average price and are excluded.
+- 3,750
+  > This uses the \$60 year-end price for both securities, which also puts the warrants in the money. The treasury stock method uses the average market price for the period.
+- 15,000
+  > This adds every share that would be issued and assumes no buyback. The treasury stock method assumes the exercise proceeds buy back shares at the average market price.
+
+Under the treasury stock method, options and warrants are dilutive only when their exercise price is below the average market price for the period. The options add 10,000 - (10,000 × \$40 ÷ \$50) = 10,000 - 8,000 = 2,000 shares. The warrants' \$55 exercise price is above the \$50 average, so assumed exercise would buy back more shares than it issues. They are antidilutive and excluded, and Cub discloses them among the securities left out of diluted EPS.
+
+</MultipleChoice>
 
 ### Potentially Dilutive Securities {/* #potentially-dilutive-securities */}
 

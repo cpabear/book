@@ -27,6 +27,23 @@ Every NFP must also present an **analysis of expenses by both function and natur
 | **Functional** (what the money was spent for) | Program services, management and general, fundraising |
 | **Natural** (what kind of cost it was) | Salaries, rent, depreciation, supplies |
 
+<MultipleChoice>
+
+Bruin Community Foundation, a nongovernmental, not-for-profit entity, is not a voluntary health and welfare entity. It reports its expenses by function (program services, management and general, and fundraising) on the face of its statement of activities. What must Bruin also report about the natural classification of its expenses, such as salaries, rent, and depreciation?
+
+- Nothing, because only voluntary health and welfare entities report it
+  > This was the former rule, which the FASB replaced. Every NFP now presents an analysis of expenses by both function and nature.
+- A separate statement of functional expenses, which every NFP must present
+  > A separate statement is one place to present the analysis, but not the only one. The analysis may also be on the face of the statement of activities or in the notes.
+- Natural classes in place of the functional classes on its statement
+  > Reporting by nature does not replace reporting by function. Every NFP reports expenses by function and also analyzes them by nature.
+- [o] An analysis by function and nature, in a statement or the notes
+  > The analysis must show expenses by function and by nature in one location, which may be the face of the statement of activities, a separate statement, or the notes.
+
+Every NFP reports expenses by function and presents an analysis of expenses by both function and nature in one location: on the face of the statement of activities, in a separate statement of functional expenses, or in the notes. Bruin can meet the requirement with a table in its notes that splits each natural expense category among its functions.
+
+</MultipleChoice>
+
 ---
 
 ## Statement of Financial Position {/* #statement-of-financial-position */}
@@ -91,9 +108,26 @@ Expenses are reported by **function**:
 
 ### Joint Cost Allocation {/* #joint-cost-allocation */}
 
-Some activities serve both program and fundraising functions, such as a mailing that educates the public and also asks for donations. The **joint costs** of such an activity may be allocated between functions only if all three criteria are met: **purpose**, **audience**, and **content**. If any criterion is not met, all costs of the activity are reported as fundraising.
+Some activities serve both program and fundraising functions, such as a mailing that educates the public and also asks for donations. The **joint costs** of such an activity may be allocated between functions only if all three criteria are met: **purpose**, **audience**, and **content**. If any criterion is not met, all costs of the activity are reported as fundraising. The purpose and content criteria require the activity to call for a specific action that helps accomplish the mission, such as "read to your child every day," rather than only asking for money. The audience criterion fails if the audience was chosen mainly for its ability or likelihood to give, such as a list of past donors, unless it was also chosen because it needs or can act on the program message.
 
 Bruin Community Foundation mails 100,000 brochures about childhood literacy (a program purpose) that also include a donation envelope. Total cost is \$200,000. The foundation meets all three criteria and determines that 60% of the cost relates to the educational content, so it reports \$120,000 as program expense and \$80,000 as fundraising expense.
+
+<MultipleChoice>
+
+Bruin Community Foundation, a nongovernmental, not-for-profit entity, mailed 50,000 brochures that explain the benefits of reading aloud to young children, urge parents to read to their children for 20 minutes a day, and include a reply card asking for donations. The mailing cost \$90,000, and Bruin estimates that 40% of the content is educational. Bruin chose the recipients only because they had given to similar charities in the past, not because they have young children. What amount, if any, of the mailing's cost should Bruin report as program services expense?
+
+- [o] \$0
+  > The audience was chosen for its likelihood to give, not for its need for the reading message, so the audience criterion fails. All \$90,000 is fundraising expense.
+- \$36,000
+  > This allocates 40% of the cost to programs. Joint costs may be allocated only when the purpose, audience, and content criteria are all met, and the audience criterion fails here.
+- \$54,000
+  > This allocates 60% to programs, the share of the content that is not educational. Even the right percentage could not be used, because the audience criterion fails.
+- \$90,000
+  > This treats the whole mailing as a program activity. It asks for donations, and its audience was picked for its giving history, so it is a fundraising activity.
+
+Joint costs of an activity with both program and fundraising elements may be allocated between functions only if the activity meets all three criteria: purpose, audience, and content. The brochure's call to action (read to your children every day) can satisfy the purpose and content criteria, but the audience was selected only for its likelihood to contribute, so the audience criterion is not met. When any criterion fails, all costs of the activity, including those of the educational content, are reported as fundraising expense: \$90,000.
+
+</MultipleChoice>
 
 ---
 
@@ -195,7 +229,24 @@ A **contribution** is an unconditional, voluntary, nonreciprocal transfer of ass
 
 A promise is **conditional** only if it contains both a **barrier** (something the NFP must achieve, or that must happen, before it is entitled to the assets) and a **right of return** of assets transferred or a **right of release** from the promise if the barrier is not overcome. A restriction on how the money may be used is **not** a condition. A gift "for scholarships" is unconditional and restricted; a gift "if you raise a matching \$500,000" is conditional.
 
-Grants to NFPs from governments are judged by these same rules. A benefit to the general public is not value received by the government, so most such grants are contributions, often conditional ones. ASU 2025-10, which creates a separate model for government grants, applies only to business entities and excludes NFPs.
+Grants to NFPs from governments are judged by these same rules. A benefit to the general public is not value received by the government, so most such grants are contributions, often conditional ones. A common example is a cost-reimbursement grant, which pays the NFP only for the allowable costs it incurs, so the government owes nothing for amounts the NFP does not spend. Incurring the allowable costs is the barrier, so the NFP recognizes revenue as it incurs them, with a receivable for any reimbursement not yet received. ASU 2025-10, which creates a separate model for government grants, applies only to business entities and excludes NFPs.
+
+<MultipleChoice>
+
+On July 1, Year 1, a state agency awarded Bruin Community Foundation, a nongovernmental, not-for-profit entity, a \$300,000 grant to run a job-training program for local residents. The state reimburses allowable costs as Bruin incurs them, and it owes Bruin nothing for any part of the grant that Bruin does not spend on allowable costs. In Year 1, Bruin incurred \$120,000 of allowable costs. The state paid \$90,000 of them by December 31, Year 1, and the rest in January, Year 2. What amount should Bruin report as grant revenue for Year 1?
+
+- \$0
+  > This waits until the whole program is finished. Each allowable cost Bruin incurs overcomes part of the barrier, so revenue is recognized as the costs are incurred.
+- \$90,000
+  > This is the cash received. Bruin earned its right to reimbursement for all \$120,000 of costs incurred in Year 1; the \$30,000 not yet paid is a receivable.
+- [o] \$120,000
+  > The grant is a conditional contribution whose barrier is incurring allowable costs. Bruin overcame \$120,000 of it in Year 1.
+- \$300,000
+  > This recognizes the whole award when it is made. Bruin is entitled to the money only as it incurs allowable costs, so the other \$180,000 is not yet revenue.
+
+The state receives nothing of commensurate value in return, because the training benefits the public, so the grant is a contribution. It is conditional, because it has a barrier (incurring allowable costs) and releases the state from paying amounts Bruin does not spend. Revenue is recognized as the barrier is overcome: \$120,000 in Year 1, with a \$30,000 receivable at year-end. Bruin discloses the remaining \$180,000 as a conditional promise.
+
+</MultipleChoice>
 
 ### Unconditional Promises to Give (Pledges) {/* #unconditional-promises-to-give-pledges */}
 
@@ -276,6 +327,31 @@ Dr. Inventory (donated supplies)[a] 15,000
 ```
 
 Contributed nonfinancial assets (gifts in kind) are presented as a **separate line item** in the statement of activities, apart from contributions of cash and other financial assets, and the notes disaggregate them by category.
+
+<MultipleChoice>
+
+In Year 1, Polar University, a nongovernmental, not-for-profit entity, received the following gifts:
+
+| Gift | Fair value |
+|---|---:|
+| A painting added to the collection of its art museum | \$250,000 |
+| Laboratory supplies, used in Year 1 | 15,000 |
+| Time of volunteer museum guides, who need no special skills | 40,000 |
+
+The museum holds its collection for public exhibition, protects and preserves it, and must use any proceeds from selling collection items to buy other collection items. Polar's policy is not to capitalize collections. What amount should Polar report as contribution revenue from these gifts for Year 1?
+
+- [o] \$15,000
+  > Only the laboratory supplies are recognized, at fair value, as contribution revenue, with an equal expense because they were used in Year 1.
+- \$55,000
+  > This also recognizes the volunteer guides. Contributed services that need no specialized skills and do not create or enhance a nonfinancial asset are not recognized.
+- \$265,000
+  > This also recognizes the painting. The collection meets all three conditions, and Polar's policy is not to capitalize, so it records neither an asset nor revenue for collection items.
+- \$305,000
+  > This recognizes all three gifts. The painting falls under Polar's policy of not capitalizing collections, and the volunteers' services meet neither recognition test.
+
+Contributed materials are recognized at fair value: the supplies are \$15,000 of contribution revenue and, because they were used, \$15,000 of expense. A collection item need not be capitalized when it is held for public exhibition, education, or research, is protected and preserved, and its sale proceeds must go to other collection items or the direct care of the collection; with a policy of not capitalizing, Polar records no asset and no revenue for the painting. The guides' time is not recognized, because the work needs no specialized skills and creates no nonfinancial asset.
+
+</MultipleChoice>
 
 ### Timing of Restricted Contributions {/* #timing-of-restricted-contributions */}
 
@@ -387,6 +463,33 @@ A recipient that receives assets for a specified beneficiary reports a contribut
 
 NFPs report investments in **debt securities** and in **equity securities with readily determinable fair values** at **fair value**, with limited exceptions such as equity method investments. NFPs have no other comprehensive income, so both **realized and unrealized gains and losses** are reported in the **statement of activities**. Investment return is reported **net of external and direct internal investment expenses**, and it is classified as without donor restrictions unless a donor or the law restricts it.
 
+<MultipleChoice>
+
+Bruin Community Foundation, a nongovernmental, not-for-profit entity, holds investments that no donor has restricted. For Year 1, they produced the following:
+
+| Item | Amount |
+|---|---:|
+| Interest and dividends | \$40,000 |
+| Realized gains on securities sold | 15,000 |
+| Unrealized gains on securities held | 25,000 |
+| Fees paid to an outside investment adviser | 6,000 |
+| Salary of the staff member whose only job is managing the investments | 4,000 |
+
+What amount should Bruin report as investment return in its Year 1 statement of activities?
+
+- \$45,000
+  > This leaves out the \$25,000 of unrealized gains, as if they went to other comprehensive income. An NFP has no other comprehensive income, so unrealized gains are part of investment return.
+- [o] \$70,000
+  > Interest, dividends, and realized and unrealized gains total \$80,000. Subtracting the outside fees (\$6,000) and the direct internal cost of managing the investments (\$4,000) leaves \$70,000.
+- \$74,000
+  > This nets only the outside adviser's fees. Investment return is also net of direct internal investment expenses, such as the salary of staff who manage the investments.
+- \$80,000
+  > This reports investment return gross. An NFP reports investment return net of external and direct internal investment expenses.
+
+NFPs measure these investments at fair value and report realized and unrealized gains and losses in the statement of activities. Investment return is reported net of external and direct internal investment expenses: \$40,000 + \$15,000 + \$25,000 - \$6,000 - \$4,000 = \$70,000. It is without donor restrictions because no donor or law restricted it.
+
+</MultipleChoice>
+
 ### Underwater Endowments {/* #underwater-endowments */}
 
 An endowment is **underwater** when its fair value falls below the original gift amount or the amount the donor or law requires to be maintained.
@@ -399,6 +502,23 @@ Dr. Unrealized loss on endowment investments[lo] 80,000
 ```
 
 The \$80,000 loss is reported in **net assets with donor restrictions**, and the endowment stays in that class even though it is underwater. NFPs disclose the fair value of underwater endowment funds, the original gift amounts (or the amounts required to be maintained), the aggregate amount by which the funds are underwater, and the governing board's policy on spending from underwater endowments.
+
+<MultipleChoice>
+
+On January 2, Year 1, a donor gave Bruin Community Foundation, a nongovernmental, not-for-profit entity, \$1,000,000 to hold as a permanent endowment. The endowment's fair value was \$1,060,000 at December 31, Year 1, and none of the \$60,000 gain had been appropriated for spending. During Year 2, the fair value fell to \$950,000, and Bruin appropriated nothing. What amount, if any, of the Year 2 decline should Bruin report as a decrease in net assets without donor restrictions?
+
+- [o] \$0
+  > The whole \$110,000 decline is reported in net assets with donor restrictions, including the \$50,000 by which the endowment is now underwater.
+- \$50,000
+  > This charges the underwater amount to net assets without donor restrictions, as the FASB's former rule required. Losses on an underwater endowment now reduce net assets with donor restrictions.
+- \$60,000
+  > This treats the unappropriated Year 1 gain as without donor restrictions and reverses it there. Return on a donor-restricted endowment stays with donor restrictions until it is appropriated for spending.
+- \$110,000
+  > This charges the whole decline to net assets without donor restrictions. The endowment and its return are donor-restricted, so the loss stays in that class.
+
+The \$60,000 Year 1 gain was never appropriated, so it remained in net assets with donor restrictions. The Year 2 decline of \$1,060,000 - \$950,000 = \$110,000 first eliminates that gain and then puts the fund \$50,000 underwater, and all of it is reported in net assets with donor restrictions. Bruin discloses the fund's fair value of \$950,000, the original gift of \$1,000,000, the \$50,000 deficiency, and its policy on spending from underwater endowments.
+
+</MultipleChoice>
 
 ---
 
@@ -418,6 +538,33 @@ Bear Valley Hospital has gross charges of \$5,000,000, contractual adjustments o
 | Net patient service revenue | \$3,650,000 |
 
 The charity care is excluded from revenue entirely. The notes disclose it at the hospital's cost of providing the care, not at the \$300,000 of standard charges.
+
+<MultipleChoice>
+
+Bear Valley Hospital, a nongovernmental, not-for-profit entity, reports the following for Year 1:
+
+| Item | Amount |
+|---|---:|
+| Gross charges at standard rates, including charity care | \$8,000,000 |
+| Charges for charity care patients, included above | 400,000 |
+| Contractual adjustments with insurers | 1,500,000 |
+| Implicit price concessions to self-pay patients, estimated at the time of service | 200,000 |
+| Account written off after a patient lost a job following treatment | 50,000 |
+
+What amount should Bear Valley report as net patient service revenue for Year 1?
+
+- \$5,850,000
+  > This also subtracts the \$50,000 write-off. The patient was expected to pay when treated and later could not, so the loss is bad debt expense, not a reduction of revenue.
+- [o] \$5,900,000
+  > Gross charges of \$8,000,000, less \$400,000 of charity care, \$1,500,000 of contractual adjustments, and \$200,000 of implicit price concessions.
+- \$6,100,000
+  > This does not subtract the implicit price concessions. Amounts the hospital did not expect to collect when it provided the service reduce the transaction price, so they never become revenue.
+- \$6,300,000
+  > This leaves the charity care charges in revenue. Charity care is never recognized as revenue, because the hospital never expected to collect for it.
+
+Under ASC 606, patient service revenue is the amount the hospital expects to be entitled to: gross charges less contractual adjustments and implicit price concessions. Charity care is excluded from revenue entirely and disclosed at cost. A decline in a patient's ability to pay after the service is a credit loss, reported as bad debt expense. \$8,000,000 - \$400,000 - \$1,500,000 - \$200,000 = \$5,900,000.
+
+</MultipleChoice>
 
 ---
 
@@ -462,3 +609,34 @@ The statement of activities shows expenses by function only, so Bruin must also 
 | **Total expenses** | **\$600,000** | **\$110,000** | **\$55,000** | **\$765,000** |
 
 The column totals must agree with the functional expenses on the statement of activities, which makes this table a quick check on both.
+
+<MultipleChoice>
+
+Polar University, a nongovernmental, not-for-profit entity, reports the following for Year 1:
+
+| Item | Amount |
+|---|---:|
+| Contributions without donor restrictions | \$500,000 |
+| Contributions restricted by donors for scholarships | 150,000 |
+| Scholarships awarded from the restricted gifts, included in program services | 90,000 |
+| Investment return on investments without donor restrictions | 30,000 |
+| Unrealized gain on a permanent endowment, not appropriated | 20,000 |
+| Board designation of unrestricted cash for a future building | 100,000 |
+| Program services expense | 420,000 |
+| Management and general expense | 80,000 |
+| Fundraising expense | 40,000 |
+
+What amount should Polar report as the change in net assets without donor restrictions for Year 1?
+
+- (\$20,000)
+  > This also subtracts the \$100,000 board designation. A designation earmarks net assets within the without donor restrictions class; it is not an expense and does not move them to the other class.
+- (\$10,000)
+  > This leaves out the \$90,000 released from restriction when the scholarships were awarded. The scholarship expense sits in the without donor restrictions column, so the release must be added there to cover it.
+- [o] \$80,000
+  > Contributions of \$500,000, investment return of \$30,000, and \$90,000 released from restrictions, less total expenses of \$540,000.
+- \$100,000
+  > This adds the \$20,000 endowment gain. Unappropriated return on a donor-restricted endowment stays in net assets with donor restrictions.
+
+All expenses are reported in the without donor restrictions column, so the release of restrictions for the scholarships is added there: \$500,000 + \$30,000 + \$90,000 - \$420,000 - \$80,000 - \$40,000 = \$80,000. Net assets with donor restrictions change by \$150,000 + \$20,000 - \$90,000 = \$80,000, so total net assets increase by \$160,000. The board designation changes neither figure.
+
+</MultipleChoice>

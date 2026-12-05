@@ -17,6 +17,23 @@ The statement of financial position (ASC 958-210, as amended by ASU 2016-14) giv
 
 Liquidity shows up in two places. The statement or its notes show how near each asset is to cash and each liability to payment: most NFPs sequence assets and liabilities in that order, and some classify them as current and noncurrent instead. Cash and other assets that donors have limited to long-term purposes, such as an endowment gift, are kept apart from cash available for current use. Then every NFP discloses, in the notes (ASC 958-210-50), qualitative information on how it manages its liquid resources and quantitative information on the financial assets available to meet cash needs for general expenditures within one year of the balance sheet date.
 
+<MultipleChoice>
+
+Polar University is a nongovernmental, not-for-profit entity. Which of the following must Polar report on the face of its statement of financial position, rather than in the notes?
+
+- [o] The amount of each class of net assets and of total net assets
+  > The statement focuses on the organization as a whole and must show total assets, total liabilities, and total net assets, with amounts for net assets with and without donor restrictions.
+- A classification of its assets and liabilities as current and noncurrent
+  > Classification is optional. Polar may instead sequence assets by nearness to cash and liabilities by nearness to payment, or give the liquidity information in the notes.
+- The amounts of net assets its board has designated for specific uses
+  > Board designations may be shown on the face of the statement or disclosed in the notes. Either way, they remain part of net assets without donor restrictions.
+- The nature and amount of each type of donor restriction on net assets
+  > The nature and amounts of donor restrictions may be presented on the face of the statement or in the notes.
+
+ASC 958-210 requires the statement of financial position to report total assets, total liabilities, and total net assets, and to split net assets into the two classes, with and without donor restrictions. Several other items must be reported but may go either on the face or in the notes: the nature and amounts of donor restrictions, the amounts and purposes of board designations, and information about liquidity, which can come from sequencing, from a current and noncurrent classification, or from the notes.
+
+</MultipleChoice>
+
 ---
 
 ## The Facts {/* #the-facts */}
@@ -122,6 +139,28 @@ Dr. Land[a] 180,000
     Cr. Contributions of nonfinancial assets[r] 180,000
 ```
 
+<MultipleChoice>
+
+In Year 1, a rancher gave Bruin Community Foundation, a nongovernmental, not-for-profit entity, a parcel of land with no conditions and no restrictions on its use or sale. Bruin's board plans to build a reading center on it. The rancher bought the land for \$60,000 many years ago, the county assesses it at \$150,000 for property taxes, and an independent appraiser values it at \$180,000. What amount should Bruin report as contribution revenue from the gift, and in which class of net assets, respectively?
+
+- \$60,000; without donor restrictions
+  > The donor's cost is not the measure. A contributed nonfinancial asset is recognized at its fair value on the date of the gift.
+- \$150,000; without donor restrictions
+  > An assessed value for property taxes is set for a different purpose and is not fair value. The independent appraisal is the best evidence of fair value here.
+- \$180,000; with donor restrictions
+  > The board's plan to build on the land is an internal decision, and the donor imposed no restriction. A gift of a long-lived asset is without donor restrictions unless the donor says how long it must be used.
+- [o] \$180,000; without donor restrictions
+  > The land is recognized at its \$180,000 fair value. With no donor restriction on its use or sale, the gift is without donor restrictions, whatever the board plans.
+
+A contributed nonfinancial asset is recognized at fair value on the date of the gift and presented in the statement of activities on its own line, apart from gifts of cash and other financial assets. A long-lived asset given with no donor stipulation about how long it must be used is a contribution without donor restrictions; only a donor can impose a restriction.
+
+```journal
+Dr. Land[a] 180,000
+    Cr. Contributions of nonfinancial assets[r] 180,000
+```
+
+</MultipleChoice>
+
 ### 4. Conditional Grant Received in Advance {/* #4-conditional-grant-received-in-advance */}
 
 Kodiak's promise contains both a **barrier** (accreditation by a set date) and a **right of return** of the money advanced, so it is a conditional contribution (ASC 958-605-25). Nothing is revenue until Grizzly overcomes the barrier, and cash received before then is a **refundable advance**, a liability. The unpaid \$60,000 is not recorded at all; Grizzly discloses it in the notes as a conditional promise.
@@ -169,6 +208,23 @@ Dr. Membership dues[r] 36,000
     Cr. Dues received in advance[l] 36,000
 ```
 
+<MultipleChoice>
+
+On October 1, Year 1, 400 people joined Grizzly Wildlife Fund, a nongovernmental, not-for-profit entity, each paying \$150 for a 12-month membership. Members receive free admission, a magazine, and gift shop discounts worth about what they pay. What amounts should Grizzly report as membership dues revenue for Year 1 and as dues received in advance at December 31, Year 1, respectively?
+
+- \$0; \$60,000
+  > This waits until the membership year ends. Grizzly provides the benefits evenly over the 12 months, so it has earned a quarter of the dues by December 31.
+- [o] \$15,000; \$45,000
+  > The \$60,000 of dues (400 × \$150) is earned over 12 months. Three months have passed, so \$15,000 is revenue and \$45,000 is still owed to members in benefits.
+- \$45,000; \$15,000
+  > This reverses the two amounts. Only three of the 12 months, October through December, have passed by year-end.
+- \$60,000; \$0
+  > This treats the dues as a contribution, recognized when received. Members receive benefits worth about what they pay, so the dues are an exchange transaction earned over the membership year.
+
+Dues that buy benefits of roughly equal value are an exchange transaction under ASC 606, earned as Grizzly provides the benefits over the membership year. By December 31, Year 1, three months have passed: \$60,000 × 3/12 = \$15,000 of revenue, and the other \$45,000 is a contract liability, dues received in advance. Had the dues been well above the value of the benefits, the excess would have been a contribution.
+
+</MultipleChoice>
+
 ### 6. Perpetual Endowment {/* #6-perpetual-endowment */}
 
 A gift that the donor requires to be held in perpetuity is a contribution with donor restrictions in the year it is received, however the cash is later invested (ASC 958-605 and ASC 958-205). Two entries fix the error. The first moves the revenue to the right class. The second separates the cash, because cash that a donor has limited to a long-term purpose may not be reported with cash available for current use (ASC 958-210-45).
@@ -185,6 +241,23 @@ Dr. Cash restricted for endowment[a] 200,000
 
 Once the money is invested, its return will also stay in net assets with donor restrictions until the board appropriates it for spending, as state law allows.
 
+<MultipleChoice>
+
+On January 2, Year 1, a donor gave Bruin Community Foundation, a nongovernmental, not-for-profit entity, \$500,000 to be held as a permanent endowment, with the investment return to be spent only on scholarships. During Year 1, the endowment earned \$15,000 of dividends and \$25,000 of net appreciation. The board appropriated \$20,000 of the return for spending, and Bruin awarded \$20,000 of scholarships from it in Year 1. The board also set aside \$100,000 of unrestricted cash as a quasi-endowment. What amount should Bruin report as net assets with donor restrictions for the endowment gift at December 31, Year 1?
+
+- \$495,000
+  > This leaves out the \$25,000 of appreciation, as if it went to other comprehensive income. An NFP has no other comprehensive income; appreciation is investment return in the statement of activities.
+- \$500,000
+  > This counts only the gift. The return on a donor-restricted endowment stays with donor restrictions until it is appropriated and spent for its purpose, here scholarships.
+- [o] \$520,000
+  > The \$500,000 gift, plus the \$40,000 return, less the \$20,000 appropriated and spent on scholarships, which is released from restriction.
+- \$540,000
+  > This keeps the \$20,000 spent on scholarships in the restricted class. Spending it for the donor's purpose satisfies the restriction, so it is released to net assets without donor restrictions.
+
+The gift is a contribution with donor restrictions that must be held in perpetuity. Its return is also restricted, both by the donor's scholarship purpose and because endowment return stays with donor restrictions until the board appropriates it. Once the board appropriated \$20,000 and Bruin spent it on scholarships, that amount was released: \$500,000 + \$15,000 + \$25,000 - \$20,000 = \$520,000. The quasi-endowment is a board designation and stays in net assets without donor restrictions.
+
+</MultipleChoice>
+
 ### 7. Release for the X-Ray Unit {/* #7-release-for-the-x-ray-unit */}
 
 A purpose restriction on a gift for buying a long-lived asset expires when the asset is placed in service, unless the donor says how long it must be used (ASC 958-205-45). Grizzly placed the unit in service in September, so the \$50,000 restriction has been met. The release is limited to the restricted gift: the other \$8,000 of cost came from unrestricted resources, and there is no restriction on it to release.
@@ -193,6 +266,23 @@ A purpose restriction on a gift for buying a long-lived asset expires when the a
 Dr. Net assets with donor restrictions[e] 50,000
     Cr. Net assets without donor restrictions[e] 50,000
 ```
+
+<MultipleChoice>
+
+At January 1, Year 2, Bruin Community Foundation, a nongovernmental, not-for-profit entity, held two gifts received in Year 1 in net assets with donor restrictions: \$80,000 restricted to buying a van for its mobile library and \$30,000 restricted to its summer reading program. In Year 2, Bruin spent \$15,000 on the summer program. On October 1, Year 2, it bought a van for \$90,000 and placed it in service. The van has a five-year useful life, and the donor did not say how long it must be used. What amount should Bruin report as net assets released from restrictions in Year 2?
+
+- \$19,000
+  > This releases the van gift as the van is depreciated, \$80,000 ÷ 5 × 3/12 = \$4,000, plus the \$15,000 program release. Unless the donor says how long the asset must be used, the restriction expires when the van is placed in service.
+- \$80,000
+  > This releases the van gift but not the \$15,000 spent on the summer program. Spending restricted money for its purpose releases that much of the restriction.
+- [o] \$95,000
+  > The \$80,000 van gift is released when the van is placed in service, and \$15,000 of the program gift is released as it is spent.
+- \$105,000
+  > This releases the van's full \$90,000 cost. Only the \$80,000 the donor restricted can be released; the other \$10,000 came from resources without donor restrictions.
+
+A purpose restriction expires when the NFP spends the money for the purpose. For a gift restricted to buying a long-lived asset, that happens when the asset is placed in service, unless the donor says how long it must be used, so the whole \$80,000 is released on October 1, Year 2. The summer program gift is released as it is spent: \$15,000 in Year 2, with the other \$15,000 still restricted. Total releases are \$95,000.
+
+</MultipleChoice>
 
 ### 8. Board Designation {/* #8-board-designation */}
 
@@ -225,6 +315,23 @@ Before building the statement, find each class's ending balance. A statement bui
 | **Adjusted balances** | **\$2,128,000** | **\$518,704** | **\$2,646,704** |
 
 The total column is a useful check. Only adjustments that change an asset or a liability can change total net assets; the last three only move resources between classes, so their totals are zero. Closing the adjusted trial balance gives the same answer from the other direction: \$2,210,000 + \$1,198,000 of revenue and gains - \$1,280,000 of expenses = \$2,128,000 without donor restrictions, and \$20,000 + \$498,704 = \$518,704 with donor restrictions.
+
+<MultipleChoice>
+
+A bookkeeper for Bruin Community Foundation, a nongovernmental, not-for-profit entity, made four errors in Year 1. Correcting which error changes Bruin's total net assets?
+
+- Recording a board-designated reserve as donor-restricted
+  > The correction moves net assets from one class to the other. Total net assets stay the same, because no asset or liability changes.
+- Recording a perpetual endowment gift as unrestricted
+  > The gift belongs in net assets with donor restrictions, but moving it there leaves total net assets unchanged.
+- Omitting the release of a purpose restriction that was met
+  > Recording the release shifts net assets from with donor restrictions to without donor restrictions. The total does not change.
+- [o] Crediting a conditional grant advance to revenue
+  > The advance is a refundable advance, a liability, until Bruin overcomes the barrier. Moving it from revenue to a liability lowers total net assets.
+
+Total net assets equal total assets minus total liabilities, so only a correction that changes an asset or a liability can change them. Moving the conditional advance from contribution revenue to a refundable advance adds a liability and reduces net assets without donor restrictions. The other three corrections only reclassify resources between the two classes of net assets, so their effect on the total is zero, as in the total column of Grizzly's table above.
+
+</MultipleChoice>
 
 ---
 
@@ -343,3 +450,26 @@ Dec 31, 2027
 Dr. Discount on pledges receivable[ca] 12,935
     Cr. Contributions with donor restrictions[r] 12,935
 ```
+
+<MultipleChoice>
+
+On December 31, Year 1, Polar Co. made an unconditional promise to give Grizzly Wildlife Fund, a nongovernmental, not-for-profit entity, \$100,000 on each December 31 of Years 2, 3, and 4 for Grizzly's education program. Grizzly expects to collect the full \$300,000 and recorded the pledge at its present value at 6%, \$267,301 (\$100,000 × 2.673012). What amount should Grizzly recognize in Year 2 for accretion of the discount, and how should it report the accretion, respectively?
+
+- \$10,900; contribution revenue with donor restrictions
+  > This spreads the \$32,699 discount evenly over three years. The discount is accreted with the interest method: 6% of the pledge's carrying amount.
+- \$16,038; investment return without donor restrictions
+  > The amount is right, but accretion on a pledge is not interest or investment income. It is reported as contribution revenue in the class of the original pledge.
+- [o] \$16,038; contribution revenue with donor restrictions
+  > Accretion is 6% of the \$267,301 carrying amount for Year 2. It is contribution revenue, with donor restrictions like the education pledge itself.
+- \$18,000; contribution revenue with donor restrictions
+  > This applies 6% to the \$300,000 face amount. Accretion is based on the pledge's present value, the amount Grizzly has recognized so far.
+
+The discount on a multi-year pledge unwinds as the payment dates approach. Grizzly accretes it with the interest method, \$267,301 × 6% = \$16,038 for Year 2, and reports the increase as contribution revenue, not interest income, in the pledge's original class: with donor restrictions, because the gift is for the education program.
+
+```journal
+Dec 31, Year 2
+Dr. Discount on pledges receivable[ca] 16,038
+    Cr. Contributions with donor restrictions[r] 16,038
+```
+
+</MultipleChoice>

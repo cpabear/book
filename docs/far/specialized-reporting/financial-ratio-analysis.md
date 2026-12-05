@@ -73,6 +73,36 @@ $$
 
 Polar Co.'s quick ratio of 0.75 suggests potential short-term liquidity pressure.
 
+<MultipleChoice>
+
+Grizzly Inc. reported the following at December 31, Year 2:
+
+| Item | Amount |
+|---|---:|
+| Cash | \$60,000 |
+| Marketable securities | 40,000 |
+| Accounts receivable | 130,000 |
+| Allowance for credit losses | 10,000 |
+| Inventory | 180,000 |
+| Prepaid expenses | 20,000 |
+| Long-term investments | 50,000 |
+| Current liabilities | 250,000 |
+
+What was Grizzly's quick ratio at December 31, Year 2?
+
+- [o] 0.88
+  > Quick assets are cash (\$60,000), marketable securities (\$40,000), and receivables net of the allowance (\$120,000), \$220,000 in all, and \$220,000 ÷ \$250,000 = 0.88.
+- 0.92
+  > This uses gross receivables of \$130,000. The quick ratio counts net accounts receivable, the amount Grizzly expects to collect, so the allowance is subtracted.
+- 0.96
+  > This counts the prepaid expenses. Prepaids will be used up rather than turned into cash, so the quick ratio leaves them out along with inventory.
+- 1.68
+  > This is the current ratio, which includes inventory and prepaid expenses. The quick ratio keeps only cash, marketable securities, and net receivables.
+
+The quick ratio measures whether the most liquid assets cover current liabilities: (\$60,000 + \$40,000 + \$130,000 - \$10,000) ÷ \$250,000 = \$220,000 ÷ \$250,000 = 0.88. Inventory and prepaid expenses are left out, and the long-term investments are not current assets at all. A quick ratio below 1.0 means Grizzly could not pay all its current liabilities from its quick assets alone.
+
+</MultipleChoice>
+
 ### Operating Cash Flow Ratio {/* #operating-cash-flow-ratio */}
 
 Shows whether operating cash flows alone can cover current liabilities.
@@ -210,6 +240,33 @@ $$
 90.0 + 30.0 - 47.5 = 72.5 \text{ days}
 $$
 
+<MultipleChoice>
+
+Kodiak Partners reported the following for Year 2:
+
+| Item | Amount |
+|---|---:|
+| Net sales | \$1,460,000 |
+| Cost of goods sold | 1,095,000 |
+| Inventory, January 1, Year 2 | 140,000 |
+| Inventory, December 31, Year 2 | 160,000 |
+| Accounts payable, December 31, Year 2 | 90,000 |
+
+Kodiak's days sales outstanding for Year 2 were 36.0 days. Using a 365-day year, what was Kodiak's cash conversion cycle for Year 2?
+
+- 51.0 days
+  > This divides inventory and payables by net sales per day (\$4,000) instead of cost of goods sold per day (\$3,000). Both balances are carried at cost, so they are compared with cost of goods sold.
+- [o] 56.0 days
+  > Days in inventory are \$150,000 ÷ \$3,000 = 50.0 and DPO is \$90,000 ÷ \$3,000 = 30.0, so the cycle is 50.0 + 36.0 - 30.0 = 56.0 days.
+- 59.3 days
+  > This uses ending inventory of \$160,000, which gives 53.3 days in inventory. Days in inventory compare cost of goods sold with the average inventory held during the year, \$150,000.
+- 86.0 days
+  > This is days in inventory plus DSO, the operating cycle. The cash conversion cycle also subtracts DPO, because Kodiak does not pay for its inventory until its suppliers' terms run out.
+
+Cost of goods sold per day is \$1,095,000 ÷ 365 = \$3,000. Days in inventory are average inventory of \$150,000 ÷ \$3,000 = 50.0 days, and DPO is ending payables of \$90,000 ÷ \$3,000 = 30.0 days. The cash conversion cycle is 50.0 + 36.0 - 30.0 = 56.0 days: Kodiak's cash is tied up for 56 days between paying its suppliers and collecting from its customers.
+
+</MultipleChoice>
+
 ### Total Asset Turnover {/* #total-asset-turnover */}
 
 Measures how efficiently a company uses **all** of its assets to generate sales.
@@ -277,6 +334,23 @@ A ratio of 1.0 means debt and equity are equal. Higher values indicate greater f
 $$
 \frac{\$600{,}000}{\$400{,}000} = 1.50
 $$
+
+<MultipleChoice>
+
+At December 31, Year 2, Cub Entertainment had total assets of \$2,000,000 and total liabilities of \$1,200,000. On that date it issued common stock for \$200,000 in cash and used the cash to retire \$200,000 of long-term notes payable. What was Cub's debt-to-equity ratio immediately after the two transactions?
+
+- [o] 1.00
+  > Liabilities fall to \$1,000,000 and equity rises to \$1,000,000, so the ratio is \$1,000,000 ÷ \$1,000,000 = 1.00.
+- 1.25
+  > This reduces liabilities to \$1,000,000 but leaves equity at \$800,000. Issuing the stock raised equity by \$200,000, so both parts of the ratio change.
+- 1.50
+  > This is the ratio before the transactions (\$1,200,000 ÷ \$800,000). Total assets end where they started, but the financing shifts from debt to equity.
+- 2.00
+  > This divides total assets by equity (\$2,000,000 ÷ \$1,000,000), which is the equity multiplier. The debt-to-equity ratio divides total liabilities by equity.
+
+Before the transactions, equity was \$2,000,000 - \$1,200,000 = \$800,000, and the debt-to-equity ratio was 1.50. Issuing the stock adds \$200,000 to cash and equity, and retiring the notes takes \$200,000 out of cash and liabilities. Total assets end at \$2,000,000, liabilities at \$1,000,000, and equity at \$1,000,000, so the ratio falls to 1.00. Exchanging debt for equity lowers leverage without changing the size of the company.
+
+</MultipleChoice>
 
 ### Equity Multiplier {/* #equity-multiplier */}
 
@@ -385,6 +459,23 @@ $$
 $$
 \frac{\$90{,}000}{\$600{,}000} = 15\%
 $$
+
+<MultipleChoice>
+
+Polar Co. reported net income of \$108,000 for Year 2, after interest expense of \$20,000. Its total assets were \$560,000 at January 1, Year 2, and \$640,000 at December 31, Year 2, and its average total equity for Year 2 was \$360,000. What was Polar's return on assets for Year 2?
+
+- 16.9%
+  > This uses ending total assets of \$640,000. Net income is earned over the whole year, so it is compared with the average assets used during the year.
+- [o] 18.0%
+  > Average total assets are (\$560,000 + \$640,000) ÷ 2 = \$600,000, and \$108,000 ÷ \$600,000 = 18.0%.
+- 19.3%
+  > This uses beginning total assets of \$560,000. The assets Polar added during the year also helped produce its income, so the ratio uses the average of the beginning and ending balances.
+- 30.0%
+  > This divides net income by average equity, which gives return on equity. Return on assets measures income against all the assets the company used, however they were financed.
+
+Return on assets is net income divided by average total assets: \$108,000 ÷ ((\$560,000 + \$640,000) ÷ 2) = \$108,000 ÷ \$600,000 = 18.0%. Polar's average assets are 1.67 times its average equity, so its return on equity is higher, 30.0%. The interest expense is not needed: it has already been deducted in arriving at net income.
+
+</MultipleChoice>
 
 ### Return on Equity (ROE) {/* #return-on-equity-roe */}
 
@@ -495,6 +586,23 @@ $$
 **Example (Grizzly Inc.):** Grizzly pays common dividends of \$1.20 per share. Payout = \$1.20 ÷ \$4.00 = **30%**, so 70% of earnings available to common shareholders is retained.
 
 Asset turnover is often listed as a performance metric as well; it is covered with the activity ratios above.
+
+<MultipleChoice>
+
+Grizzly Inc. reported net income of \$650,000 for Year 2. It declared and paid \$50,000 of dividends on its nonconvertible preferred stock and \$1.20 per share of dividends on its 200,000 shares of common stock, which were outstanding all year. Its common stock closed the year at \$45 per share. What was Grizzly's dividend payout ratio for Year 2?
+
+- 2.7%
+  > This divides the dividend per share by the \$45 market price, which gives the dividend yield. The payout ratio compares dividends with earnings, not with the price of the stock.
+- 36.9%
+  > This uses EPS of \$3.25, net income divided by common shares. EPS measures the earnings available to common shareholders, so preferred dividends are subtracted first.
+- [o] 40.0%
+  > EPS is (\$650,000 - \$50,000) ÷ 200,000 = \$3.00, and \$1.20 ÷ \$3.00 = 40.0%.
+- 44.6%
+  > This divides all dividends, preferred included, by net income: \$290,000 ÷ \$650,000. The payout ratio measures the share of common earnings paid to common shareholders.
+
+The dividend payout ratio is dividends per common share divided by EPS. Basic EPS subtracts the preferred dividends: (\$650,000 - \$50,000) ÷ 200,000 = \$3.00. Grizzly paid out \$1.20 ÷ \$3.00 = 40.0% of its earnings available to common shareholders and kept the other 60%. The market price is used in the price-to-earnings ratio (\$45 ÷ \$3.00 = 15.0), not in the payout ratio.
+
+</MultipleChoice>
 
 ---
 
@@ -607,6 +715,23 @@ The DuPont ROE matches the direct ROE calculation, which makes it a useful self-
 
 :::
 
+<MultipleChoice>
+
+At December 31, Year 2, Bear Co. had a current ratio of 1.8 and a quick ratio of 0.9. Which of the following transactions would increase Bear's quick ratio without changing its current ratio?
+
+- Collecting accounts receivable in cash
+  > Cash and receivables are both quick assets, so collecting a receivable changes neither total. Both ratios stay where they are.
+- Paying accounts payable with cash
+  > Cash and current liabilities fall by the same amount. That raises the current ratio, which is above 1.0, and lowers the quick ratio, which is below 1.0.
+- Purchasing inventory on credit
+  > Inventory and payables rise by the same amount. The current ratio falls toward 1.0, and the quick ratio falls because current liabilities grow while quick assets do not.
+- [o] Selling inventory at cost for cash
+  > Inventory turns into the same amount of cash, so current assets do not change. Quick assets rise, because cash counts in the quick ratio and inventory does not.
+
+A transaction that swaps one current asset for another leaves the current ratio unchanged. It moves the quick ratio only when value passes between a quick asset and inventory or prepaids. Suppose Bear has current assets of \$180,000, quick assets of \$90,000, and current liabilities of \$100,000. Selling \$10,000 of inventory at cost leaves the current ratio at 1.8 and raises the quick ratio to \$100,000 ÷ \$100,000 = 1.0. Selling above cost would raise both ratios.
+
+</MultipleChoice>
+
 ---
 
 ## Variance Analysis (Actual vs. Plan) {/* #variance-analysis-actual-vs-plan */}
@@ -631,6 +756,31 @@ Panda Industries compared its quarterly budget with actual results:
 | **Operating income** | **\$80,000** | **\$65,000** | **(\$15,000)** | **U** |
 
 COGS came in \$20,000 below plan, a favorable variance. The \$25,000 revenue shortfall and the \$10,000 operating expense overrun more than offset it, producing a \$15,000 unfavorable variance in operating income.
+
+<MultipleChoice>
+
+Bear Co. prepared the following budget for Year 2 and reported the following actual results:
+
+| Line item | Budget | Actual |
+|---|---:|---:|
+| Sales revenue | \$800,000 | \$840,000 |
+| Cost of goods sold | 480,000 | 520,000 |
+| Operating expenses | 200,000 | 190,000 |
+
+What were Bear's cost of goods sold variance and its operating income variance for Year 2, respectively?
+
+- \$40,000 favorable; \$10,000 favorable
+  > The operating income variance is right, but a cost that runs above budget lowers income, so the cost of goods sold variance is unfavorable.
+- \$40,000 favorable; \$90,000 favorable
+  > This reads the cost overrun as favorable and adds it to the \$40,000 sales variance and the \$10,000 operating expense variance. A cost variance is favorable only when actual cost is below budget.
+- \$40,000 unfavorable; \$10,000 unfavorable
+  > This treats the \$10,000 of operating expenses below budget as unfavorable. Spending less than planned raises income, so that variance is favorable, and the three variances net to \$10,000 favorable.
+- [o] \$40,000 unfavorable; \$10,000 favorable
+  > Cost of goods sold ran \$40,000 over budget, which lowers income. Operating income was \$130,000 against a budget of \$120,000, \$10,000 better than planned.
+
+Budgeted operating income is \$800,000 - \$480,000 - \$200,000 = \$120,000, and actual operating income is \$840,000 - \$520,000 - \$190,000 = \$130,000, a \$10,000 favorable variance. It combines a \$40,000 favorable sales variance, a \$40,000 unfavorable cost of goods sold variance, and a \$10,000 favorable operating expense variance. Much of the cost overrun may simply come with the higher sales, which is why a variance tells you where to look rather than what went wrong.
+
+</MultipleChoice>
 
 ### Reading Variances with Care {/* #reading-variances-with-care */}
 

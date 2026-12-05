@@ -27,6 +27,23 @@ Financial statements are **available to be issued** when they are complete in a 
 
 State and local governments follow a similar rule under GASB Statement No. 105 (eligible for testing since July 1, 2026): they evaluate events through the date the statements are available to be issued and disclose that date.
 
+<MultipleChoice>
+
+Cub Entertainment is a privately held company that is not an SEC filer. Its financial statements for the year ended December 31, Year 1, were complete, in a form that complies with GAAP, and approved by its board on March 3, Year 2. Cub sent the statements to its bank on March 17, Year 2. Through what date should Cub evaluate subsequent events, and must it disclose that date in its financial statements, respectively?
+
+- March 3, Year 2; no
+  > The date is right, but the disclosure rule is the one for SEC filers. An entity that is not an SEC filer discloses the date through which it evaluated subsequent events and states that it is the date the statements were available to be issued.
+- March 17, Year 2; no
+  > This applies the SEC filer rule in full: evaluate through the date the statements are issued and do not disclose that date. Cub is not an SEC filer, so it uses the available-to-be-issued date and discloses it.
+- March 17, Year 2; yes
+  > The disclosure is right, but March 17 is the date the statements were issued to the bank. An entity that is not an SEC filer evaluates through the earlier date on which the statements were available to be issued.
+- [o] March 3, Year 2; yes
+  > On March 3 the statements were complete, complied with GAAP, and had every approval needed for issuance, so they were available to be issued. Cub evaluates events through that date and discloses it.
+
+Under ASC 855, an SEC filer evaluates subsequent events through the date its financial statements are issued and need not disclose that date. Every other entity evaluates them through the date the statements are available to be issued, when they are complete in a form that complies with GAAP and all approvals for issuance have been obtained. It then discloses that date and whether it is the date the statements were issued or the date they were available to be issued. Cub's statements were available to be issued on March 3, Year 2, so its evaluation period ends on that date, and events after it fall outside these statements.
+
+</MultipleChoice>
+
 ---
 
 ## Type I: Recognized Subsequent Events {/* #type-i-recognized-subsequent-events */}
@@ -49,6 +66,41 @@ Dr. Loss from litigation[lo]  100,000
 ```
 
 What matters is when the event behind the claim happened, not when the suit was filed. A December accident that leads to a suit filed in January is still a Type I event.
+
+<MultipleChoice>
+
+Panda Industries' financial statements for the year ended December 31, Year 1, will be issued on March 1, Year 2. Its draft Year 1 statements include a \$50,000 accrued liability for a lawsuit over a customer's injury in October, Year 1. In January and February, Year 2, these events occurred:
+
+| Event | Amount |
+|---|---:|
+| The lawsuit is settled; Panda agrees to pay | \$90,000 |
+| Inventory carried at its year-end cost of \$70,000 is sold, confirming that its net realizable value had fallen below cost by year-end; proceeds net of selling costs | 52,000 |
+| A fire destroys an uninsured warehouse in February; carrying amount | 120,000 |
+
+By what amount should Panda reduce the pretax income in its draft Year 1 income statement?
+
+- \$40,000
+  > This adjusts for the lawsuit but not the inventory. The January sale is evidence that the inventory's net realizable value had already fallen to \$52,000 at year-end, so the \$18,000 write-down belongs in Year 1.
+- [o] \$58,000
+  > The lawsuit needs \$40,000 more than the \$50,000 already accrued, and the inventory needs an \$18,000 write-down to net realizable value. The fire arose after year-end and is only disclosed.
+- \$108,000
+  > This records the whole \$90,000 settlement as a new loss. The draft statements already include the \$50,000 accrual, so only the \$40,000 increase is added.
+- \$178,000
+  > This also records the \$120,000 fire loss. The fire is a condition that arose after the balance sheet date, so it is a nonrecognized event: Panda discloses it but does not adjust Year 1.
+
+The injury and the decline in the inventory's value both existed at December 31, Year 1, so the settlement and the sale are recognized subsequent events that improve the year-end estimates: \$90,000 - \$50,000 = \$40,000 more litigation loss, and \$70,000 - \$52,000 = \$18,000 of inventory write-down, \$58,000 in all. The warehouse fire is a new condition that arose in Year 2, so Panda discloses its nature and estimated effect if it is material.
+
+```journal
+Dr. Loss from litigation[lo] 40,000
+    Cr. Estimated liability[l] 40,000
+```
+
+```journal
+Dr. Cost of goods sold[x] 18,000
+    Cr. Inventory[a] 18,000
+```
+
+</MultipleChoice>
 
 ---
 
@@ -78,6 +130,23 @@ On January 25, a fire destroys Polar Co.'s main warehouse, an uninsured loss of 
 Two customer bankruptcies after year-end can be treated differently. Ask **why** the customer failed. If the cause (a deteriorating financial condition) existed at year-end, adjust the allowance. If the cause arose afterward (a fire in January), disclose only.
 
 :::
+
+<MultipleChoice>
+
+At December 31, Year 1, Bear Co. had a \$400,000 taxable temporary difference from depreciation that will reverse by \$100,000 in each of Years 2 through 5. At that date, the enacted income tax rate was 25% for Year 2 and 20% for Year 3 and later years. On February 10, Year 2, before Bear issued its Year 1 financial statements on March 15, Year 2, the legislature enacted a 30% rate for Year 3 and later years. Bear's taxable income for Year 1 was \$600,000. What amount should Bear report as its deferred tax liability in its December 31, Year 1, balance sheet?
+
+- [o] \$85,000
+  > The difference is measured at the rates enacted at December 31, Year 1, for the years in which it reverses: \$100,000 × 25% + \$300,000 × 20% = \$85,000.
+- \$100,000
+  > This applies the 25% rate to the whole difference. Deferred taxes use the enacted rate for each year in which the difference reverses, and the rate enacted at year-end for Year 3 and later was 20%.
+- \$115,000
+  > This applies the rate enacted in February, Year 2, to the reversals in Years 3 through 5. A change in tax law is recognized in the period that includes its enactment date, so the new rate affects Year 2, not Year 1.
+- \$120,000
+  > This applies the new 30% rate to the whole difference. The law was enacted after the balance sheet date, and even under the new law the Year 2 reversal is taxed at 25%.
+
+Income taxes follow a special subsequent events rule. ASC 740 measures deferred taxes using the tax law enacted at the balance sheet date and recognizes the effect of a new law in the period that includes its enactment date. So the February rate change is a nonrecognized subsequent event: Bear measures the liability at the rates enacted at December 31, Year 1 (\$25,000 + \$60,000 = \$85,000) and discloses the change if it is significant. The effect of the new rate, \$300,000 × 10% = \$30,000, will be part of Bear's Year 2 income tax expense. Bear's taxable income determines its current tax, not its deferred tax liability.
+
+</MultipleChoice>
 
 ---
 
