@@ -84,6 +84,23 @@ Recovery objectives drive the backup and recovery design. With an RPO of 1 hour,
 
 :::
 
+<MultipleChoice>
+
+Polar Inc.'s business impact analysis sets a recovery time objective (RTO) of 8 hours and a maximum tolerable downtime of 72 hours for its order processing system. Its disaster recovery plan relies on a leased facility that has servers and network connections in place, but Polar's staff must install its applications there and restore its latest backups, which takes about two days. What type of recovery site is this, and does it meet the RTO, respectively?
+
+- Hot site; yes
+  > A hot site is ready to take over with current systems and data. This facility has hardware but needs about two days of loading and restoring, so it is not a hot site.
+- Cold site; no
+  > A cold site has only space, power, and cooling, and equipment must be delivered and installed. This facility already has servers and network connections.
+- Warm site; yes
+  > The site type is right, but about two days of recovery is far longer than the 8-hour RTO. Finishing within the 72-hour maximum tolerable downtime does not meet the RTO.
+- [o] Warm site; no
+  > Hardware and connections are in place, but systems and data must be loaded, which makes it a warm site. About two days of recovery cannot meet an 8-hour RTO.
+
+A hot site has current systems and data and takes over in minutes to hours; a warm site has hardware and connections, but systems and data must be loaded, which takes hours to days; a cold site has only space, power, and cooling, and takes days to weeks. Polar's facility is a warm site. The RTO set in the business impact analysis is the longest acceptable time to restore the function, and the recovery design must meet it, not merely the maximum tolerable downtime. Recovery in about two days misses the 8-hour RTO, a design deficiency in the plan. Polar needs a hot site or cloud-based recovery that can bring the system back within hours.
+
+</MultipleChoice>
+
 ---
 
 ## Measures of System Availability {/* #measures-of-system-availability */}
@@ -101,7 +118,26 @@ $$
 
 **Example:** **Bear Co.**'s SLA with its cloud provider promises 99.9% availability, around the clock. A 30-day month has 720 hours, so the provider may be down for no more than 720 × 0.1% = 0.72 hours, about 43 minutes. If the system is down for 2 hours during month-end close, the provider has missed its commitment: actual availability is (720 - 2) ÷ 720 = 99.72%.
 
+Only time inside the agreed service time counts. If an SLA covers business hours only, an outage at 2 a.m. or maintenance scheduled for a Sunday is not downtime under it, and the denominator is the business hours, not every hour of the month.
+
 Two related measures describe reliability. **Mean time between failures (MTBF)** is the average time a system runs between failures (higher is better). **Mean time to repair (MTTR)** is the average time to restore it after a failure (lower is better).
+
+<MultipleChoice>
+
+Grizzly Inc.'s service level agreement with its payroll software provider sets the agreed service time as 8 a.m. to 6 p.m., Monday through Friday. During a four-week period with 20 business days, the system was unavailable for a total of 5 hours, in two outages, during those hours. It was also unavailable for 15 hours on a Sunday for scheduled maintenance. What was the system's availability for the period?
+
+- 90.00%
+  > This counts the 15 hours of Sunday maintenance as downtime: (200 - 20) ÷ 200. Sunday is outside the agreed service time, so those hours are not downtime under the SLA.
+- 97.02%
+  > This measures against every hour of the four weeks (672 hours) and counts all 20 hours of outage. The SLA promises availability only during business hours, so the agreed service time is 200 hours.
+- [o] 97.50%
+  > Agreed service time is 10 hours × 20 days = 200 hours, and downtime within it is 5 hours, so availability is (200 - 5) ÷ 200 = 97.50%.
+- 99.26%
+  > This divides by all 672 hours of the four weeks: (672 - 5) ÷ 672. The agreed service time is only the 200 business hours, so the denominator is too large.
+
+Availability is (agreed service time - downtime) ÷ agreed service time. The SLA sets the agreed service time at 10 hours a day for 20 business days, or 200 hours. Downtime is the time the system is unavailable during the agreed service time, so the 5 hours of weekday outages count and the Sunday maintenance does not: (200 - 5) ÷ 200 = 97.50%. The two outages averaging 2.5 hours each describe the mean time to repair, a reliability measure, not the availability percentage.
+
+</MultipleChoice>
 
 ---
 
@@ -125,6 +161,23 @@ The difference is easiest to see over a week. Suppose **Polar Inc.** takes a ful
 | Wednesday | Changes since Tuesday | Changes since Sunday |
 
 If the system fails on Thursday morning, the incremental approach requires restoring Sunday's full backup and then Monday's, Tuesday's, and Wednesday's incrementals, in order. The differential approach requires only Sunday's full backup and Wednesday's differential.
+
+<MultipleChoice>
+
+Bear Co. takes a full backup of its general ledger database every Saturday night and an incremental backup every other night. The database is corrupted on Wednesday afternoon. Which backups must Bear restore to recover the data as of Tuesday night?
+
+- [o] Saturday's full backup and all three incrementals, in order
+  > Each incremental holds only the changes since the previous backup of any type, so Bear needs the full backup and then the Sunday, Monday, and Tuesday incrementals, applied in order.
+- Saturday's full backup and only Tuesday's incremental
+  > The full backup plus only the latest partial backup works for differential backups, which hold every change since the last full backup. Tuesday's incremental holds only Tuesday's changes.
+- The Sunday, Monday, and Tuesday incrementals, without Saturday's full backup
+  > Incrementals hold only changes. Without the full backup underneath them, all the data that did not change during the week would be missing.
+- Saturday's full backup alone
+  > Restoring only the full backup loses every change made from Sunday through Tuesday, which the incrementals hold.
+
+An incremental backup copies only what changed since the last backup of any type, so it is the fastest to take and uses the least storage, but the restore is the slowest: the last full backup, then every incremental since, in order. Bear restores Saturday's full backup and then the Sunday, Monday, and Tuesday incrementals. Under a differential scheme it would need only Saturday's full backup and Tuesday's differential. Either way, the work entered on Wednesday before the corruption is lost unless Bear also backs up during the day, which is why the backup frequency must meet the recovery point objective.
+
+</MultipleChoice>
 
 ### Recovery Considerations {/* #recovery-considerations */}
 

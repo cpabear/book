@@ -76,6 +76,23 @@ If a scenario says developers have direct access to production, that is a **segr
 
 :::
 
+<MultipleChoice>
+
+At Kodiak Corp., every change to the billing system starts with a ticket that records the request, the approvals, and the test results. Programmers write each change in the development environment, and the quality assurance team tests it in staging. After the IT manager approves the change, the programmer who wrote it copies it into production. Which weakness does this process show?
+
+- Inadequate authorization of changes
+  > The IT manager approves every change before it reaches production. The weakness lies in who moves the change, not in whether it was approved.
+- [o] Inadequate segregation of duties
+  > The programmer who wrote the change also deploys it, so programmers must have access to production and could deploy code other than the version that was tested and approved.
+- Inadequate testing of changes
+  > Each change is tested by an independent quality assurance team in staging, the environment meant to mirror production.
+- Inadequate change documentation
+  > Each ticket records the request, the approvals, and the test results, so the change is documented.
+
+A controlled process separates writing a change from approving it and from moving it into production. Kodiak authorizes, tests, and documents its changes, but the programmer who wrote each change also promotes it, which means programmers can reach the production environment. Nothing then stops a programmer from promoting untested code or changing production directly. The fix is to remove programmers' access to production and have a release manager or operations team, independent of the programmers, promote approved changes.
+
+</MultipleChoice>
+
 ---
 
 ## Types of Testing {/* #types-of-testing */}
@@ -91,6 +108,23 @@ Before a change reaches production, it is tested at increasing levels of scope:
 
 **Regression testing** reruns earlier tests after a change to confirm that the change did not break something that used to work.
 
+<MultipleChoice>
+
+Polar Inc. changes the sales tax calculation in its billing system. Before the change is released, the quality assurance team reruns the full set of billing test cases the system passed last quarter, including invoice numbering, discounts, and credit memos, to confirm that features unrelated to the tax change still work. Which type of testing is this?
+
+- Unit testing
+  > Unit testing checks one component on its own, such as the new tax calculation. Rerunning the whole set of earlier test cases goes well beyond one unit.
+- Acceptance testing
+  > Acceptance testing confirms that the system meets users' business requirements, usually as the last step before deployment. Its purpose is not to look for features the change broke.
+- [o] Regression testing
+  > Regression testing reruns earlier tests after a change to confirm that the change did not break something that used to work.
+- Integration testing
+  > Integration testing checks that components work correctly when combined. The purpose here is to confirm that existing features still work after a change.
+
+Testing moves from unit to integration to system to acceptance testing as its scope widens. Regression testing is different in kind: it can be run at any of those levels, and it reruns tests the system has already passed to confirm that a change did not break existing features. Rerunning the full billing test set after a tax change is regression testing. Test libraries keep these test cases so they can be rerun after every change.
+
+</MultipleChoice>
+
 ---
 
 ## System Conversion Approaches {/* #system-conversion-approaches */}
@@ -105,6 +139,23 @@ When an organization replaces a system, it must decide how to move from the old 
 | **Phased** | The new system is introduced in stages, such as one module at a time | **Moderate**: each stage limits exposure | Moderate |
 
 **Example:** **Kingfisher Industries** is replacing its legacy accounting system with a new ERP platform. Because the financial statements depend on it, management runs the two systems in **parallel** for three months, comparing outputs, before retiring the old system.
+
+<MultipleChoice>
+
+Panda Industries is replacing the inventory system at its five plants. It installs the new system, with all of its modules, at one plant, where the old system is shut down, and runs it there for two months. Once the problems found there are fixed, Panda rolls the new system out to the other four plants and retires the old one. Which conversion approach is Panda using?
+
+- Direct cutover
+  > A direct cutover switches every location from the old system to the new one at once. Panda limited the first rollout to one plant.
+- Parallel conversion
+  > In a parallel conversion, the old and new systems run side by side on the same work and their results are compared. At the first plant, Panda shut the old system down.
+- Phased conversion
+  > A phased conversion introduces the new system in stages by function, such as one module at a time. Panda installed every module at once, at one location.
+- [o] Pilot conversion
+  > A pilot conversion puts the new system into use for one group or location first, then everywhere. The first plant was Panda's pilot.
+
+The four approaches differ in how much is exposed at once. A direct cutover switches everything at once, the riskiest approach. A parallel conversion runs both systems side by side, the safest and most expensive. A phased conversion introduces the system in stages, such as one module at a time, and a pilot conversion introduces it for one group or location first. Panda's approach is a pilot: problems surface at one plant, where they can be fixed before the other four depend on the system. The distinction to remember is that a pilot limits where the new system goes live, and a phased conversion limits which parts of it go live.
+
+</MultipleChoice>
 
 ---
 
@@ -131,6 +182,23 @@ Some changes cannot wait for the normal cycle: a production failure in the middl
 To test the design, the auditor inspects the emergency change policy for these elements. To test operation, the auditor obtains the list of emergency changes for the period and, for a sample, inspects the after-the-fact approval, testing, and review, and compares the emergency account's activity log with the change tickets. A high share of changes labeled "emergency" is a warning sign in itself.
 
 **Example:** At **Panda Industries**, 30 of the year's 120 production changes were logged as emergencies. For 8 of the 30, no one approved the change after the fact, and the emergency account was used for work that had no ticket at all. Its policy contains all of these elements, but it was not followed: these are operating deviations, and the 25% emergency rate suggests the emergency process is being used to skip normal review.
+
+<MultipleChoice>
+
+Bear Co.'s emergency change policy lets an on-call manager approve an urgent production fix by phone, gives the developer a temporary, logged emergency account, and requires documented testing and formal approval of each emergency change by the next business day. An IT auditor wants to test whether the policy operated during the year. Which procedure provides the best evidence?
+
+- [o] Inspect next-day testing and approval for a sample of the year's emergency changes
+  > Selecting from the population of emergency changes and inspecting the after-the-fact testing and approval for each shows whether the policy was followed over the period.
+- Inspect the policy to confirm that it contains every element a sound emergency policy needs
+  > Inspecting the policy tests its design. It shows what should happen, not whether anyone followed it during the year.
+- Ask the on-call managers how they decide whether a change qualifies as an emergency
+  > Inquiry alone does not show what actually happened, because people describe a process the way it is supposed to work.
+- Inspect approvals before deployment for a sample of the year's normal change tickets
+  > Normal changes follow a different process. Testing them says nothing about whether emergency changes received their after-the-fact testing and approval.
+
+Testing design asks whether the policy, if followed, would control emergency changes; testing operation asks whether it was followed. For operation, the auditor obtains the complete list of emergency changes for the period, selects a sample, and inspects the testing, approval, and review performed after each one, and compares the emergency account's activity log with the change tickets to find emergency work with no ticket at all. Inspecting the policy tests only design, inquiry alone is not enough evidence, and a sample of normal changes comes from the wrong population.
+
+</MultipleChoice>
 
 ---
 

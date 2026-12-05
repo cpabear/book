@@ -75,6 +75,23 @@ In a **snowflake schema**, the dimension tables are themselves normalized into s
 | Query speed | Faster (fewer joins) | Slower (more joins) |
 | Storage and redundancy | More redundancy | Less redundancy, more efficient storage |
 
+<MultipleChoice>
+
+Polar Inc.'s data warehouse has a sales fact table joined directly to four dimension tables: date, customer, store, and product. The product dimension is a single table that repeats the category name and category manager on every product row. Which schema does the warehouse use, and what is its main advantage over the other common warehouse design, respectively?
+
+- Snowflake schema; less redundant storage
+  > Less redundancy is the snowflake schema's advantage, but Polar's product dimension is one denormalized table, so the design is a star schema. A snowflake schema would move the category into a table of its own.
+- [o] Star schema; faster queries with fewer joins
+  > Each dimension is a single table joined directly to the fact table, and repeating the category on each product row is denormalization. Fewer tables mean fewer joins, so queries run faster.
+- Snowflake schema; faster queries with fewer joins
+  > A snowflake schema normalizes dimensions into sub-tables, which adds joins and slows queries. Polar's dimensions are not normalized.
+- Star schema; less redundant storage
+  > The design is a star schema, but repeating the category on every product row adds redundancy rather than reducing it.
+
+Both designs are built around a fact table of measurements and dimension tables that describe them. A star schema keeps each dimension in one denormalized table joined directly to the fact table, so queries need fewer joins and run faster, at the cost of some repeated data. A snowflake schema normalizes the dimensions into sub-tables, such as a separate category table, which reduces redundancy and storage but adds joins. Polar's product dimension repeats the category on every row, so the warehouse uses a star schema. The repetition is acceptable because a controlled ETL process loads the table and users do not edit it.
+
+</MultipleChoice>
+
 ---
 
 ## The Data Life Cycle {/* #the-data-life-cycle */}
@@ -92,6 +109,23 @@ The blueprint defines the **data life cycle** as the span of the use of informat
 Someone has to decide what these controls are and see that they run. That is the job of **data governance**: the policies, roles, and standards that set how data is defined, classified, kept accurate, retained, and destroyed. Each important data set has a **data owner**, usually a business manager accountable for it (the controller for general ledger data, for example), who approves who may access it and how long it is kept. A **data steward** often looks after its definitions and quality day to day. When nobody owns a data set, its life-cycle controls tend to slip.
 
 Disposition is the stage most often neglected. Deleting a file usually removes only the pointer to it, so the data can often be recovered until it is overwritten or the media is destroyed. The [Confidentiality and Privacy](../confidentiality-privacy-and-incident-response/confidentiality-and-privacy.md) chapter covers secure destruction methods.
+
+<MultipleChoice>
+
+Grizzly Inc. is setting up data governance for its general ledger data. Under the new policy, one person will be accountable for that data set, including approving who may access it and how long it is kept. Who should fill this role?
+
+- The data steward who maintains the field definitions and quality rules
+  > A data steward looks after definitions and data quality day to day, but is not the person accountable for access and retention decisions.
+- The database administrator who manages the ledger database
+  > The database administrator runs the technology and carries out approved access changes, but the decision about who may see financial data belongs to the business.
+- [o] The controller, as the data owner of the general ledger data
+  > A data owner is the business manager accountable for a data set, who approves access to it and how long it is kept. For general ledger data, that is usually the controller.
+- The internal auditor who tests the access and retention controls
+  > Internal audit evaluates the controls independently. Owning the data would put the auditor in the position of auditing its own decisions.
+
+Data governance sets the policies, roles, and standards for how data is defined, classified, kept accurate, retained, and destroyed. Each important data set has a data owner, usually a business manager, who is accountable for it and approves who may access it and how long it is kept; for general ledger data that is usually the controller. A data steward handles definitions and quality day to day, IT staff such as the database administrator carry out the owner's decisions, and internal audit evaluates the controls. When nobody owns a data set, its life-cycle controls tend to slip.
+
+</MultipleChoice>
 
 ---
 
@@ -124,6 +158,23 @@ The blueprint asks you to examine a standard query and decide whether the data i
 Integration can be done by **ETL** into a central repository (the most common approach), by **data virtualization** (leaving the data in place and presenting a combined view), by **API integration** (systems exchanging data in real time), or by **manual consolidation** in spreadsheets, which carries the highest risk of error. Whatever the method, reconcile the integrated result back to the sources, for example by comparing record counts and control totals.
 
 **Example:** **Panda Industries** wants 2025 gross margin by customer. Its online store system holds \$3,000,000 of 2025 sales and its ERP system holds \$7,000,000 of wholesale sales, for \$10,000,000 in total, which agrees with revenue in the general ledger. The two systems use different customer IDs and date formats, and 40 customers buy through both. The analyst converts the store's dates to the ERP format, builds a mapping table that links each store customer ID to its ERP customer number so that each of the 40 shared customers appears once, and then combines the data with product costs from the ERP system. Before anyone uses the margins, the analyst checks that the combined data set still totals \$10,000,000. If it showed \$9,800,000, the missing \$200,000 (perhaps sales to customers left out of the mapping table and dropped by an inner join) would have to be found first.
+
+<MultipleChoice>
+
+Bear Co. combines sales from its online store system and its ERP system to analyze margin by customer. Both extracts were taken after the books for Year 2 were closed, and the general ledger shows Year 2 sales of \$8,000,000. The analyst converts the store's dates to the ERP format, links each store customer ID to an ERP customer number through a mapping table, and combines the data with inner joins. The combined data set totals \$7,850,000. Which is the most likely cause of the difference?
+
+- Customer names are spelled differently in the two systems
+  > The data is linked through customer IDs and the mapping table, not through names. Spelling differences can create duplicate customer records, but they do not remove sales from the total.
+- Sales to customers who buy through both channels were included twice in the data
+  > Counting sales twice would make the combined total larger than the ledger's \$8,000,000, not smaller.
+- The two systems update their data on different schedules
+  > Timing differences matter when data is pulled during a period, but both extracts were taken after Year 2 was closed.
+- [o] The inner join dropped store customers missing from the mapping table
+  > An inner join keeps only rows with a match in both tables, so sales to any store customer missing from the mapping table fall out without warning, reducing the total.
+
+Integrating data means resolving differences in format, duplicates, quality, timing, and meaning, and then reconciling the result to the sources. A combined total \$150,000 below the ledger means sales were lost, and the usual cause is an inner join through an incomplete mapping table. The analyst should list the store customers with no match (a left join from the store data to the mapping table, keeping the rows with no ERP customer number), add them to the mapping table, and rerun the integration until the total agrees with the ledger's \$8,000,000.
+
+</MultipleChoice>
 
 ---
 

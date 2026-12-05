@@ -46,6 +46,23 @@ A **server** is a computer, or a program, that provides data or services to othe
 
 You will not be asked to configure any of these, but you should know what each one does for control purposes. A firewall, for example, is a key preventive control: if **Polar Inc.**'s firewall is misconfigured, outsiders may reach its financial systems directly.
 
+<MultipleChoice>
+
+Bear Co.'s customer ordering portal runs on a single web server, which slows to a crawl every holiday season. Bear adds two identical web servers and wants incoming customer requests shared among all three, so that no one server is overwhelmed. Which network component should Bear add?
+
+- Firewall
+  > A firewall allows or blocks traffic according to predefined rules. It decides whether a request may pass, not which server should handle it.
+- Router
+  > A router directs traffic between networks, such as between the internet and Bear's internal network. It does not spread requests across several servers that do the same job.
+- Network switch
+  > A switch connects devices within the same network so they can communicate. It does not decide how requests are shared among servers.
+- [o] Load balancer
+  > A load balancer spreads incoming traffic across several servers so that none is overwhelmed, which is the problem Bear needs to solve.
+
+Each piece of network infrastructure has one main job: routers move traffic between networks, switches connect devices within a network, firewalls filter traffic by rule, wireless access points connect wireless devices, and load balancers distribute traffic across servers. Bear's problem is the capacity of one server, so it needs a load balancer in front of the three web servers. The load balancer also helps availability: if one server fails, the other two keep taking orders.
+
+</MultipleChoice>
+
 ### End-User Devices {/* #end-user-devices */}
 
 **End-user devices** are the desktops, laptops, tablets, and phones that employees use to reach the organization's systems. They are a frequent **entry point** for attacks (a phishing email opened on a laptop) and a frequent **exit point** for data (a lost phone, files copied to a personal account). Typical controls include device encryption, mobile device management (MDM) software, endpoint detection and response (EDR) tools, automatic screen locking, remote wipe, and an acceptable use policy. The [Mitigation](../security/mitigation.md) chapter covers these controls in more depth.
@@ -102,6 +119,23 @@ When an organization moves to the cloud, responsibility for controls is divided 
 
 Two lessons follow. First, moving to the cloud never transfers all of the responsibility: even under SaaS, the customer decides who gets access and how its data is classified. Second, the customer still needs assurance over the controls the provider runs. It usually gets that assurance from the provider's **SOC reports**: a SOC 1® report for controls relevant to financial reporting, or a SOC 2® report for security, availability, and the other Trust Services categories. Those reports list **complementary user entity controls (CUECs)**, which are controls the provider assumes the customer will perform. When evaluating **Kingfisher Industries**' cloud environment, you would read the provider's SOC report and confirm that Kingfisher actually performs the CUECs and every other control that remains its responsibility.
 
+<MultipleChoice>
+
+Grizzly Inc. rents virtual servers, storage, and networking from a cloud service provider. Grizzly installs its own operating system, database software, and general ledger application on the virtual servers, and it decides which employees may sign in to the application. Which cloud service model is Grizzly using, and who is responsible for patching the operating system, respectively?
+
+- [o] IaaS; Grizzly
+  > The provider supplies only virtualized servers, storage, and networking, which is IaaS. Under IaaS the customer installs and runs the operating system, so patching it is Grizzly's job.
+- IaaS; the provider
+  > The model is right, but under IaaS the provider's responsibility stops at the virtualization layer. The operating system Grizzly installed is Grizzly's to patch.
+- PaaS; Grizzly
+  > Under PaaS the provider supplies the operating system and middleware. Grizzly installed its own operating system, so this is not PaaS.
+- PaaS; the provider
+  > The provider would patch the operating system under PaaS, but Grizzly installs its own operating system and database software, which marks the model as IaaS.
+
+Ask who manages what. Grizzly rents only infrastructure (virtual servers, storage, and networking) and installs everything above it, so the model is infrastructure as a service. Under the shared responsibility model the provider secures the facilities, hardware, and virtualization layer, and under IaaS the customer is responsible for everything above that: the operating system, middleware, applications, data, and access. Grizzly therefore patches the operating system. Under PaaS the provider would patch it, and under SaaS the provider would also run the application, but even then Grizzly would still decide who has access.
+
+</MultipleChoice>
+
 ### Role and Responsibilities of the Cloud Service Provider {/* #role-and-responsibilities-of-the-cloud-service-provider */}
 
 The CSP's role is to deliver the service it sells, on the terms set out in its contract and service level agreement (SLA). Whatever the model, its responsibilities usually include:
@@ -128,6 +162,23 @@ In practice, cloud governance asks a handful of questions:
 - **Ongoing monitoring.** Does management review SOC reports and service-level performance, and reassess cloud risks as the business and the provider change?
 
 COSO's guidance organizes questions like these by the five components of the ERM framework: governance and culture (board oversight of cloud use), strategy and objective-setting (aligning cloud adoption with strategy and appetite), performance (identifying, assessing, and responding to cloud risks), review and revision (monitoring changes), and information, communication, and reporting (keeping decision makers informed). The [Mitigation](../security/mitigation.md) chapter applies the same framework to cyber risk.
+
+<MultipleChoice>
+
+Polar Inc. is moving its financial reporting systems to a public cloud provider that will run the hardware, operating systems, and database software. Polar's board asks how COSO's *Enterprise Risk Management for Cloud Computing* treats the decision. Which of the following statements is consistent with that guidance?
+
+- Accountability for risks in the layers the provider runs passes to the provider
+  > This is the misconception the guidance corrects. Outsourcing the technology does not outsource accountability, so Polar remains responsible for the risks of its cloud use.
+- The guidance applies the 17 principles of COSO's internal control framework
+  > The guidance applies COSO's enterprise risk management framework, with its five components and 20 principles, not the 17 principles of the internal control framework.
+- [o] Polar's board and management stay accountable for governing its cloud use
+  > COSO's central message is that the board and management remain responsible for governing the entity's use of the cloud, even though the provider operates it.
+- A SOC 2® report from the provider ends Polar's need to monitor cloud risks
+  > A SOC report is one source of information for monitoring, not a substitute for it. Management still reviews the reports and service levels and reassesses cloud risks as the business and the provider change.
+
+COSO's *Enterprise Risk Management for Cloud Computing* applies the ERM framework, *Enterprise Risk Management: Integrating with Strategy and Performance*, to the decision to use cloud services and to their ongoing oversight. Its central message is that an entity can outsource the technology but not the accountability. Polar's board and management must still decide whether cloud use fits the strategy and risk appetite, oversee provider and concentration risk, data location, and contract terms, and keep monitoring the provider through its SOC reports and service levels.
+
+</MultipleChoice>
 
 ---
 

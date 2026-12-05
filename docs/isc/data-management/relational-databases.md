@@ -82,6 +82,23 @@ A relational table differs from a spreadsheet in two ways: every record has the 
 
 Each field has a **data type**: `INTEGER` for whole numbers such as InvoiceID; `DECIMAL(12, 2)` for exact amounts of up to 12 digits, 2 of them after the decimal point; `VARCHAR(60)` for text of up to 60 characters; and `DATE` for dates. The type is the first integrity rule, because a value of the wrong type behaves wrongly. Stored as text, Bear Co.'s amounts would be compared character by character, so the largest invoice would appear to be \$9,500 ("9" comes after "4"), and a list sorted from largest to smallest would run 9500, 7000, 6000, 45000. Dates stored as text in the form 12/31/2025 sort by month, which puts December 2025 after January 2026. Money also belongs in an exact decimal type rather than a floating-point type (`FLOAT` or `REAL`), which stores many fractions only approximately.
 
+<MultipleChoice>
+
+Kodiak Corp.'s Payments table stores each payment's Amount in a `VARCHAR` field. An analyst sorts the payments on Amount in descending order to list the largest first, and the first row is a payment of \$900, though the table also holds payments of \$4,500 and \$12,000. What most likely explains the result?
+
+- [o] Amount is stored as text, so values are compared character by character
+  > As text, "900" sorts above "4500" and "12000" because its first character, 9, comes after 4 and 1. Amounts need a numeric type to sort by value.
+- Amount has no `CHECK` constraint, so values outside the allowed range were saved
+  > A `CHECK` constraint limits which values may be saved. It does not change how saved values are compared or sorted.
+- The table has no primary key, so the rows came back in no particular order
+  > `ORDER BY` decides the order of the result whatever the keys. A missing primary key allows duplicate or missing identifiers, not a missorted list.
+- `DESC` is ignored on text fields, so the rows were sorted in ascending order
+  > `DESC` works on text as it does on numbers. An ascending sort of these text values would put "12000" first, not "900".
+
+The data type is the first integrity rule. Text is compared one character at a time from the left, so in descending order "900" comes first, then "4500", then "12000". Stored as a number, \$12,000 would come first. Every report built on the field inherits the problem, such as a list of the largest payments or a filter for payments over a threshold. Amounts belong in an exact decimal type such as `DECIMAL(12, 2)`, not text and not a floating-point type.
+
+</MultipleChoice>
+
 ---
 
 ## Keys {/* #keys */}
@@ -116,6 +133,23 @@ Surrogate keys have one weakness an auditor should know: they do not stop duplic
 | Natural key | A key with meaning outside the system | A vendor's TIN |
 | Surrogate key | A system-assigned number with no other meaning | CustomerID 101 |
 
+<MultipleChoice>
+
+Grizzly Inc.'s Vendors table uses VendorID, a number the system assigns, as its primary key, and also stores each vendor's name, address, and taxpayer identification number (TIN). An internal auditor finds that one supplier was set up twice, as VendorIDs 4410 and 4527, and that one of its invoices was paid once under each record. Which constraint would have prevented the duplicate record?
+
+- A `NOT NULL` constraint on the vendor name field
+  > `NOT NULL` requires a name, and both records had one. It does nothing to stop the same supplier from being entered twice.
+- [o] A `UNIQUE` constraint on the TIN field
+  > The TIN is a natural key that identifies the supplier itself. Declared `UNIQUE`, it would make the database refuse a second record with the same TIN.
+- A `CHECK` constraint requiring VendorID to exceed 0
+  > Both VendorIDs are valid positive numbers. A system-assigned key is unique by design, so no test on it can reveal that two records describe one supplier.
+- A foreign key from the Payments table to Vendors
+  > A foreign key ensures that each payment points to a vendor that exists. Both duplicate records exist, so both payments pass.
+
+A surrogate key identifies a record, not the supplier behind it: enter the supplier twice and the system assigns two valid IDs, so entity integrity holds while the duplicate slips through. The control is a `UNIQUE` constraint on a natural key, here the TIN, alongside the surrogate primary key (with `NOT NULL` too, if every vendor must have a TIN). Duplicate vendor records are a classic route to duplicate payments, so the auditor would also have the records merged and look for other invoices paid under both.
+
+</MultipleChoice>
+
 ---
 
 ## Relationships and Cardinality {/* #relationships-and-cardinality */}
@@ -137,6 +171,23 @@ flowchart TB
 ```
 
 Entity-relationship (ER) diagrams draw the same links with symbols at the ends of each line. In the common crow's foot notation, the "many" end splits into three prongs, and a bar or a circle beside each end shows whether the link is required or optional. That minimum is a business rule too: every invoice must have a customer, so Invoices.CustomerID is `NOT NULL`, but a customer need not have invoices, as Sun Bear Sporting shows.
+
+<MultipleChoice>
+
+Panda Industries is designing a database to track time charged to projects. Each employee works on many projects, and each project has many employees. For each pairing, Panda wants to record the hours worked. How should the relationship between the Employees and Projects tables be implemented?
+
+- Add a ProjectID foreign key to the Employees table
+  > A single foreign key in Employees lets each employee belong to only one project. That is a one-to-many relationship, not many-to-many.
+- Add Project1, Project2, and Project3 fields to the Employees table
+  > Numbered columns are a repeating group, which breaks first normal form. An employee on a fourth project has nowhere to go, and there is no place for the hours.
+- [o] Add a table whose key is the pair EmployeeID and ProjectID
+  > This junction table turns the many-to-many relationship into two one-to-many relationships. Its composite key identifies each pairing, and it holds the facts about the pairing, such as the hours.
+- Add an EmployeeID foreign key to the Projects table
+  > A single foreign key in Projects lets each project have only one employee, a one-to-many relationship in the other direction.
+
+A foreign key field holds one value, so a foreign key in either table could link each of its records to only one record in the other. A junction table solves it: EmployeeProjects, with the composite primary key (EmployeeID, ProjectID), each field a foreign key to its parent table, and a HoursWorked field. Each row is one employee on one project, so the hours, which depend on both, have a home. The design turns one many-to-many relationship into two one-to-many relationships, just as InvoiceLines does for invoices and products.
+
+</MultipleChoice>
 
 ---
 
@@ -175,11 +226,45 @@ Referential integrity can also be broken from the parent's side. The foreign key
 
 For financial records, `RESTRICT` is the safe rule: customers, vendors, and accounts that have transactions should be deactivated, never deleted. `CASCADE` from Customers to Invoices would let one delete erase \$30,000 of sales, including the \$18,000 still owed on invoice 5003, and the audit trail with them. `SET NULL` leaves receivables with no customer, and it fails anyway when CustomerID is `NOT NULL`. Cascading has its proper place between a document and its own parts: deleting a draft invoice should delete its lines. Updates offer the same choices, and `ON UPDATE CASCADE` is the usual one: if customer 104 were renumbered 404, invoice 5006 would follow it automatically.
 
+<MultipleChoice>
+
+Bear Co.'s developers propose `ON DELETE CASCADE` for several foreign keys in its sales and purchasing database. For which foreign key are cascading deletes appropriate?
+
+- Invoices.CustomerID, which refers to Customers
+  > Cascading from Customers would let one delete erase a customer's invoices, including unpaid receivables, and their audit trail. Customers with history should be deactivated, with `RESTRICT` on the key.
+- Payments.VendorID, which refers to Vendors
+  > Deleting a vendor would erase its payment history, the evidence behind the company's disbursements. A key from a transaction to a master file calls for `RESTRICT`.
+- InvoiceLines.ProductID, which refers to Products
+  > Deleting a product would erase every invoice line on which it was sold, changing past invoices. Products that have sold should be deactivated, not deleted.
+- [o] InvoiceLines.InvoiceID, which refers to Invoices
+  > Invoice lines are parts of their invoice and mean nothing without it, so deleting a draft invoice should delete its lines. Cascading belongs between a document and its own parts.
+
+The referential action decides what happens to child records when a parent is deleted. Between a master file and the transactions that refer to it (customers and invoices, vendors and payments, products and invoice lines), `RESTRICT` is the safe rule: the delete is refused, the master record is deactivated instead, and the audit trail survives. `CASCADE` fits only where the child is part of the parent, such as an invoice's lines: deleting a draft invoice should take its lines with it.
+
+</MultipleChoice>
+
 ### Domain Integrity {/* #domain-integrity */}
 
 Every value must belong to its field's **domain**: the values that make sense for it, defined by data type, size, format, allowed values or range, and whether it may be empty. Beyond the data type, two constraints apply the rule. `NOT NULL` requires a value; an invoice with no date cannot be assigned to a period and escapes every cutoff test. `CHECK` tests each value against a condition, such as `CHECK (Amount > 0)` or `CHECK (Status IN ('Open', 'Paid', 'Disputed'))`. Without the status check, a clerk can type "Pd," and the invoice drops out of every report that filters on the recognized statuses.
 
 A `CHECK` rejects a value only when its condition is false. For a NULL the condition is unknown, so the value passes: `CHECK (CreditLimit >= 0)` stops a negative credit limit but lets Sun Bear Sporting's NULL through. Only `NOT NULL` stops a missing value.
+
+<MultipleChoice>
+
+Polar Inc.'s data dictionary says every vendor must have a payment term, stated as a number of days from 0 to 90. The Vendors table declares the field as `PaymentDays INTEGER CHECK (PaymentDays BETWEEN 0 AND 90)`, with no other constraint on it. Which new vendor record would the database accept even though it breaks the dictionary's rule?
+
+- A vendor with payment terms of 120 days
+  > 120 is outside the range, so the `CHECK` condition is false and the database rejects the record.
+- [o] A vendor with no payment terms entered
+  > A missing value is NULL, and a `CHECK` condition on NULL is unknown rather than false, so the record passes. Only a `NOT NULL` constraint would stop it.
+- A vendor with payment terms of 0 days
+  > Zero is within the range and meets the dictionary's rule, so the record is accepted and breaks nothing.
+- A vendor with payment terms of 90 days
+  > `BETWEEN` includes both endpoints, so 90 meets the condition and the dictionary's rule.
+
+A `CHECK` constraint applies domain integrity by rejecting a value only when its condition is false. A NULL makes the condition unknown, so it passes. The dictionary says the payment term is required, so the schema should also declare it `NOT NULL`: `PaymentDays INTEGER NOT NULL CHECK (PaymentDays BETWEEN 0 AND 90)`. Until it does, vendors can be saved with no payment term, and anything that schedules payments from the term has nothing to work with.
+
+</MultipleChoice>
 
 ### Constraints in the Schema {/* #constraints-in-the-schema */}
 
@@ -251,6 +336,32 @@ WHERE c.CustomerID IS NULL;
 
 Against Bear Co.'s data it returns invoice 5007 (customer 199, \$4,000), which proves that, whatever the schema says, the rule was not applied when that invoice was saved. Similar short queries test the other rules: `GROUP BY` the key with `HAVING COUNT(*) > 1` for duplicate keys, `IS NULL` for missing required values, and `SELECT DISTINCT` on a coded field to compare its values with the allowed list.
 
+<MultipleChoice>
+
+Panda Industries' schema declares `CustomerID INTEGER NOT NULL REFERENCES Customers (CustomerID) ON DELETE RESTRICT` in its Invoices table. An auditor runs this query against the live data:
+
+```sql
+SELECT i.InvoiceID, i.CustomerID, i.Amount
+FROM Invoices AS i
+LEFT JOIN Customers AS c ON i.CustomerID = c.CustomerID
+WHERE c.CustomerID IS NULL;
+```
+
+It returns three invoices. What is the most likely explanation?
+
+- The query lists customers with no invoices, which the design allows
+  > The query starts from Invoices and keeps the invoices with no matching customer. Finding customers with no invoices would need the tables the other way around.
+- [o] Foreign key enforcement was off when those invoices were saved
+  > Orphans behind a declared foreign key mean the rule was not applied when the rows were saved, for example because enforcement was switched off for a bulk load or never turned on.
+- The three invoices have no CustomerID, which the left join reports as unmatched
+  > CustomerID is declared `NOT NULL`, so an invoice with no CustomerID would have been refused. These invoices carry a CustomerID that has no match in Customers.
+- Deleting the customers cascaded, leaving their invoices without a parent
+  > The key uses `RESTRICT`, which refuses to delete a customer that has invoices. Even a cascade would have deleted the invoices with the customers, leaving no orphans.
+
+A left join from Invoices to Customers, keeping the rows where the customer side is NULL, lists orphans: invoices whose CustomerID matches no customer. A declared foreign key shows what the designer intended; orphans in the data show that the rule was not applied when those rows were saved. Typical causes are enforcement switched off for a migration or bulk load, a constraint added without checking the rows already in the table, or, in SQLite, foreign key enforcement never turned on. The auditor would investigate the three invoices (are the customers real?), have enforcement turned on, and run the orphan check on every relationship.
+
+</MultipleChoice>
+
 ---
 
 ## The Data Dictionary {/* #the-data-dictionary */}
@@ -272,6 +383,23 @@ A **data dictionary** is a catalog of **metadata**, or data about the data: for 
 Many dictionaries also record a default value, a sensitivity classification, a retention period, and the data steward.
 
 The technical half of this (names, types, keys, and constraints) is kept by the database itself in its **system catalog**, which updates automatically whenever the structure changes and in many databases can be queried through views such as `INFORMATION_SCHEMA.COLUMNS`. A dictionary built on the catalog is called **active**. The business half (meaning, source, and owner) usually sits in a separately maintained document or tool, a **passive** dictionary, which drifts from the schema whenever someone changes a field without updating it. Updating the dictionary should be a required step in [change management](../information-systems/change-management.md).
+
+<MultipleChoice>
+
+Kodiak Corp. documents the meaning, source, and owner of each database field in a spreadsheet that the IT department updates by hand. A developer adds a DiscountCode field to the Invoices table, and six months later the spreadsheet still does not mention it. Which statement best describes the situation?
+
+- [o] The spreadsheet is a passive dictionary, so updating it should be part of change management
+  > A dictionary kept apart from the database does not change when the schema does, so it drifts unless every structural change includes updating it.
+- The spreadsheet is an active dictionary, so the database should have updated it automatically
+  > An active dictionary is built on the database's own system catalog, which updates itself. A spreadsheet kept by hand is a passive dictionary.
+- The system catalog records each field's business meaning, so the spreadsheet is not needed
+  > The system catalog records technical metadata such as names, types, keys, and constraints. The business meaning, source, and owner still have to be written down elsewhere.
+- The new field breaks referential integrity, so the database should have refused to add it
+  > Referential integrity governs foreign key values, not new fields. The database accepts the field; the problem is that nobody documented it.
+
+A data dictionary holds the metadata for every field. The technical half (names, types, keys, and constraints) is in the database's system catalog, which updates itself, so a dictionary built on it is active. The business half (meaning, source, and owner) usually sits in a separately maintained document or tool, a passive dictionary, which drifts whenever the structure changes without it. The control is to make updating the dictionary a required step of change management and to compare the dictionary with the schema from time to time. Until then, no one has written down what DiscountCode means or who owns it.
+
+</MultipleChoice>
 
 ### A Sample Dictionary {/* #a-sample-dictionary */}
 
@@ -321,6 +449,23 @@ Storing everything in one table invites three kinds of **anomaly**:
 - **Update anomaly.** A fact stored on several rows must be changed on all of them. Polar Inc.'s credit limit was raised from \$40,000 to \$50,000, and only the newer row shows it, so the file now gives two answers.
 - **Insert anomaly.** A fact cannot be recorded until an unrelated fact exists. Sun Bear Sporting, an approved customer with no invoices yet, has no row to hold its credit limit.
 - **Delete anomaly.** Deleting one fact destroys another. Delete invoice 5006, Kodiak Partners' only invoice, because it was voided, and the file no longer knows that Kodiak exists.
+
+<MultipleChoice>
+
+Before moving to a relational database, Grizzly Inc. kept its consulting billings in a single table with one row per billing, and each row repeated the client's name, address, and payment terms. A new client's only billing was canceled, and when a clerk deleted the row, Grizzly also lost the client's address and payment terms. Which problem does this illustrate?
+
+- An update anomaly
+  > An update anomaly arises when a fact stored on several rows is changed on some of them but not all. Here a fact was lost through a deletion.
+- An insert anomaly
+  > An insert anomaly arises when a fact cannot be recorded until an unrelated fact exists, such as a client with no billings yet. Here the client's details were recorded and then lost.
+- [o] A delete anomaly
+  > Deleting one fact, the billing, also destroyed other facts, the client's details, because the client had no record of its own apart from its billings.
+- An orphan record
+  > An orphan is a child record whose foreign key points to a parent that does not exist. Nothing here is left pointing to a missing parent; the client's details are simply gone.
+
+Storing facts about different things in one table invites three anomalies: update (a fact repeated on several rows changed in only some), insert (a fact that cannot be recorded until an unrelated one exists), and delete (removing one fact destroys another). Grizzly's table holds facts about clients and facts about billings, so deleting the client's only billing deleted the client too. Normalizing fixes it: the client's details move to a Clients table keyed by a client ID, which stays in the billings table as a foreign key, and canceling a billing leaves the client in Clients.
+
+</MultipleChoice>
 
 ### First Normal Form {/* #first-normal-form */}
 
@@ -381,6 +526,23 @@ The fix moves the customer fields to a Customers table keyed by CustomerID and l
 | InvoiceLines | InvoiceID, ProductID | Quantity, UnitPrice | 8 |
 
 These are the sample database's tables; the live versions also carry the fields left out above (state, date, status, and list price). Polar Inc.'s credit limit is now stored once instead of four times, customers and products can exist before they have sales, and voiding Kodiak's invoice leaves Kodiak in Customers. Nothing was lost: joining the four tables on their keys rebuilds all eight rows of the 1NF table, which makes the split **lossless**. Higher normal forms exist (Boyce-Codd, fourth, and fifth normal form deal with rarer dependencies), but 3NF is the usual target for a transaction system and for exam questions.
+
+<MultipleChoice>
+
+Kodiak Corp.'s Employees table has the primary key EmployeeID and the fields EmployeeName, HireDate, DepartmentID, and DepartmentName. Every field holds a single value. Which normal form, if any, does the table violate?
+
+- None, because DepartmentName is a foreign key and may repeat
+  > Only DepartmentID is a foreign key. DepartmentName describes the department, not the employee, so storing it on every employee row is redundancy.
+- First normal form, because DepartmentName repeats on many rows
+  > First normal form requires single values and no repeating groups within a row. Every field here holds one value, so the table is in 1NF; repetition across rows is a question for the higher forms.
+- Second normal form, because DepartmentName depends on part of the key
+  > A partial dependency needs a composite key. With the single-field key EmployeeID, the table is in 2NF as soon as it is in 1NF.
+- [o] Third normal form, because DepartmentName depends on DepartmentID
+  > EmployeeID determines DepartmentID, and DepartmentID determines DepartmentName, so DepartmentName depends on a non-key field. That transitive dependency breaks 3NF.
+
+Work up the forms. The table is in 1NF, since every field holds one value and the key identifies each row. It is in 2NF, because a partial dependency needs a composite key and EmployeeID is a single field. It fails 3NF, because DepartmentName depends on DepartmentID, another non-key field: a transitive dependency. Renaming a department would mean changing every one of its employees' rows. The fix moves DepartmentName to a Departments table keyed by DepartmentID and keeps DepartmentID in Employees as a foreign key.
+
+</MultipleChoice>
 
 ### When Denormalization Is Deliberate {/* #when-denormalization-is-deliberate */}
 

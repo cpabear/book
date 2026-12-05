@@ -126,6 +126,31 @@ SQL reads the condition as `Status = 'Open' OR (Status = 'Disputed' AND Amount >
 
 Parentheses fix it. `WHERE (Status = 'Open' OR Status = 'Disputed') AND Amount > 10000` returns only invoices 5002, 5003, and 5005. Whenever a `WHERE` clause mixes `AND` and `OR` without parentheses, work out what it really says before you trust the result.
 
+<MultipleChoice>
+
+An analyst wants the total of the open invoices billed to Polar Inc. (customer 101) and Panda Industries (customer 103) in Bear Co.'s sample Invoices table, and writes:
+
+```sql
+SELECT SUM(Amount) AS Total
+FROM Invoices
+WHERE CustomerID = 101 OR CustomerID = 103 AND Status = 'Open'
+```
+
+What total does the query return?
+
+- \$24,000
+  > This is the total the analyst wanted, invoices 5003 and 5008. It applies the status test to both customers, as if the two customer conditions were in parentheses.
+- \$33,500
+  > This applies the status test only to customer 101 and keeps every invoice of customer 103, reading the condition from left to right. SQL evaluates `AND` first, so the status test binds to customer 103.
+- [o] \$36,000
+  > `AND` is evaluated before `OR`, so the condition means customer 101 with any status, or customer 103 with a status of Open: \$12,000 + \$18,000 + \$6,000.
+- \$45,500
+  > This totals every invoice of both customers, ignoring the status test altogether.
+
+SQL reads the condition as `CustomerID = 101 OR (CustomerID = 103 AND Status = 'Open')`. Every invoice of customer 101 qualifies, paid invoice 5001 (\$12,000) and open invoice 5003 (\$18,000), and of customer 103's two invoices only open invoice 5008 (\$6,000) does, for \$36,000. Paid invoice 5001 has slipped into a total of open invoices. The fix is `WHERE CustomerID IN (101, 103) AND Status = 'Open'`, or parentheses around the two customer conditions, which returns the \$24,000 the analyst wanted.
+
+</MultipleChoice>
+
 ### IN, BETWEEN, and LIKE {/* #in-between-and-like */}
 
 | Operator | Meaning | Example |
@@ -157,6 +182,31 @@ That is right here, because InvoiceDate holds dates only. But many systems store
 ```sql
 WHERE InvoiceDate >= '2026-12-01' AND InvoiceDate < '2027-01-01'
 ```
+
+<MultipleChoice>
+
+An auditor at Bear Co. wants the invoices in the sample Invoices table with amounts from \$7,000 to \$18,000, and runs:
+
+```sql
+SELECT COUNT(*) AS Invoices, SUM(Amount) AS Total
+FROM Invoices
+WHERE Amount BETWEEN 7000 AND 18000
+```
+
+What total does the query return?
+
+- \$21,500
+  > This leaves out both endpoints, as if `BETWEEN` meant greater than 7000 and less than 18000. `BETWEEN` includes both, so invoices 5006 (\$7,000) and 5003 (\$18,000) belong.
+- \$28,500
+  > This includes \$7,000 but excludes \$18,000, treating `BETWEEN` like the half-open form `>= 7000 AND < 18000` that suits date ranges. `BETWEEN` includes the upper endpoint too.
+- \$39,500
+  > This includes \$18,000 but excludes \$7,000. `BETWEEN` includes the lower endpoint as well.
+- [o] \$46,500
+  > `BETWEEN` includes both endpoints, so four invoices qualify: 5001 (\$12,000), 5003 (\$18,000), 5004 (\$9,500), and 5006 (\$7,000).
+
+`BETWEEN x AND y` means greater than or equal to x and less than or equal to y. Four invoices fall in the range: \$12,000 + \$18,000 + \$9,500 + \$7,000 = \$46,500. The query has no status condition, so paid invoice 5001 is included. On amounts, the inclusive endpoints are what the auditor wants. On dates that may carry a time, the same inclusiveness is the trap: the upper endpoint is the first instant of the last day, which is why the half-open form is safer for date ranges.
+
+</MultipleChoice>
 
 ### Missing Values: NULL {/* #missing-values-null */}
 
@@ -191,6 +241,39 @@ FROM Customers
 | 5 | 4 | 160000 | 40000 | 20000 | 60000 |
 
 `COUNT(*)` counts rows, so it finds all 5 customers. `COUNT(CreditLimit)` counts only rows where that column has a value, so it finds 4. The gap between the two is a quick way to measure missing data. `AVG` divides the \$160,000 total by the 4 customers that have a limit, giving \$40,000, not by all 5 (which would give \$32,000). `COUNT(DISTINCT CustomerID)` counts different values: run against Invoices it returns 5, because customer 199 counts too.
+
+<MultipleChoice>
+
+Kodiak Corp.'s Bonuses table holds these rows. A NULL bonus means the employee's bonus has not been set yet.
+
+| EmployeeID | Department | Bonus |
+|---:|---|---:|
+| 21 | Sales | 4500 |
+| 22 | Sales | NULL |
+| 23 | Sales | 1500 |
+| 24 | Sales | 0 |
+| 25 | Finance | 3000 |
+
+What does this query return?
+
+```sql
+SELECT AVG(Bonus) AS AverageBonus
+FROM Bonuses
+WHERE Department = 'Sales'
+```
+
+- \$1,500
+  > This treats the NULL as zero and divides \$6,000 by all four Sales rows. `AVG` ignores NULLs, so the missing bonus is left out of the count.
+- [o] \$2,000
+  > `AVG` ignores the NULL but counts the zero, which is a real value: (\$4,500 + \$1,500 + \$0) ÷ 3 = \$2,000.
+- \$2,250
+  > This averages the four bonuses in the whole table, \$9,000 ÷ 4, ignoring the `WHERE` clause that limits the query to the Sales department.
+- \$3,000
+  > This leaves out the zero as well as the NULL, dividing \$6,000 by 2. A zero is a known value, not a missing one, so `AVG` counts it.
+
+`WHERE` keeps the four Sales rows. Aggregate functions other than `COUNT(*)` ignore NULLs, so `AVG` skips employee 22 and averages the other three, including employee 24's zero: \$6,000 ÷ 3 = \$2,000. A NULL means unknown; a zero is a known amount. For the same rows, `COUNT(*)` would return 4 and `COUNT(Bonus)` 3, and that gap is a quick measure of missing data.
+
+</MultipleChoice>
 
 ### GROUP BY and HAVING {/* #group-by-and-having */}
 
@@ -227,6 +310,31 @@ HAVING SUM(Amount) > 20000
 | 102 | 2 | 75000 |
 
 `WHERE` first removes the paid and disputed invoices, so customer 101's total drops to the \$18,000 still open, and `HAVING` then drops customer 101. The rule of thumb: **`WHERE` filters rows, `HAVING` filters totals.**
+
+<MultipleChoice>
+
+Using Bear Co.'s sample Invoices table, what does this query return?
+
+```sql
+SELECT CustomerID, COUNT(*) AS OpenInvoices, SUM(Amount) AS Total
+FROM Invoices
+WHERE Status = 'Open'
+GROUP BY CustomerID
+HAVING COUNT(*) > 1
+```
+
+- [o] One row: customer 102
+  > `WHERE` keeps the six open invoices, grouping gives customer 102 two of them and every other customer one, and `HAVING` keeps only customer 102, with \$75,000.
+- Two rows: customers 102 and 103
+  > This counts Panda's disputed invoice 5004 as open. `WHERE` keeps only invoices whose status is Open, so customer 103 has one open invoice, 5008.
+- Three rows: customers 101, 102, and 103
+  > These three customers each have two invoices in the whole table. `WHERE` removes the paid and disputed invoices before the groups are counted, so 101 and 103 have one open invoice each.
+- Five rows: customers 101, 102, 103, 104, and 199
+  > This lists every customer with an open invoice, ignoring `HAVING`, which drops the groups that have only one row.
+
+The clauses run in order: `WHERE` filters rows, `GROUP BY` forms groups from the rows that remain, and `HAVING` filters the groups. The six open invoices are 5002 and 5005 (customer 102), 5003 (101), 5006 (104), 5007 (199), and 5008 (103). Only customer 102 has more than one, so the result is one row: customer 102, 2 invoices, \$75,000.
+
+</MultipleChoice>
 
 ---
 
@@ -290,6 +398,29 @@ ORDER BY Total DESC
 | Sun Bear Sporting | 0 | NULL |
 
 Sun Bear Sporting appears with a count of 0 because the query counts `i.InvoiceID`, which is NULL for it. `COUNT(*)` would have counted the row itself and shown 1. Notice also what this query does **not** show: invoice 5007, because it starts from Customers. The left table decides which rows are guaranteed to appear.
+
+<MultipleChoice>
+
+Using Bear Co.'s sample Customers and Invoices tables, what number does this query return?
+
+```sql
+SELECT COUNT(*) AS RowsReturned
+FROM Customers AS c
+LEFT JOIN Invoices AS i ON c.CustomerID = i.CustomerID
+```
+
+- 5
+  > This assumes a left join returns one row per customer. A customer with several invoices appears once for each, so Polar, Grizzly, and Panda each produce two rows.
+- 7
+  > This is the inner join's count: the seven invoices that match a customer. A left join also keeps Sun Bear Sporting, which has no invoices, as one row with NULLs on the invoice side.
+- [o] 8
+  > The seven invoices that match a customer give seven rows, and Sun Bear Sporting, with no invoices, adds one row with NULLs: 2 + 2 + 2 + 1 + 1 = 8.
+- 9
+  > This also counts invoice 5007, which points to customer 199. A left join from Customers keeps every customer, not every invoice, so the orphan is dropped. Only a full outer join would keep both.
+
+The left table decides which rows are guaranteed to appear. Polar Inc. has two invoices, Grizzly Inc. two, Panda Industries two, and Kodiak Partners one, which gives seven matched rows; Sun Bear Sporting has none and appears once with NULLs, for 8. Orphan invoice 5007 is not in the result, because no customer matches it. Notice that 8 is also the number of rows in Invoices, so a reviewer who reconciled record counts alone would wrongly conclude that every invoice is present. The control total exposes the gap: the result's amounts total \$127,500, against \$131,500 in Invoices.
+
+</MultipleChoice>
 
 ### Right and Full Outer Joins {/* #right-and-full-outer-joins */}
 
@@ -376,6 +507,41 @@ WHERE LENGTH(REPLACE(TaxID, '-', '')) <> 9
 
 It returns Salmon Logistics (4455) and Cub Consulting (NULL). Without the `OR TaxID IS NULL` line, Cub Consulting would slip through: the length of a NULL is NULL, and NULL is not known to differ from 9.
 
+<MultipleChoice>
+
+Bear Co.'s Payments table holds these payments to vendor 305. The invoice number on payment 9203 was keyed with a space at the end.
+
+| PaymentID | VendorID | InvoiceNumber | Amount |
+|---:|---:|---|---:|
+| 9201 | 305 | K-200 | 2500 |
+| 9202 | 305 | k-200 | 2500 |
+| 9203 | 305 | `K-200 ` | 2500 |
+| 9204 | 305 | K200 | 2500 |
+| 9205 | 305 | K-201 | 1800 |
+
+To count the different invoices paid, an auditor runs:
+
+```sql
+SELECT COUNT(DISTINCT UPPER(TRIM(InvoiceNumber))) AS InvoicesPaid
+FROM Payments
+WHERE VendorID = 305
+```
+
+What number does the query return?
+
+- 2
+  > This assumes the functions also remove the dash, so that K200 matches K-200. `UPPER` and `TRIM` change only capitals and outer spaces; removing the dash would take `REPLACE`.
+- [o] 3
+  > After cleaning, the five numbers read K-200, K-200, K-200, K200, and K-201, which are three different values.
+- 4
+  > This leaves the trailing space on payment 9203, as if `TRIM` removed only leading spaces. `TRIM` removes spaces at both ends, so that number matches K-200.
+- 5
+  > This is the count with no cleaning at all, where the small letter and the trailing space make each K-200 variant look different. `UPPER` and `TRIM` remove those differences.
+
+`UPPER` turns k-200 into K-200, and `TRIM` removes the trailing space from payment 9203's number, so three payments now read K-200. K200, keyed without the dash, still differs, and K-201 is a different invoice: three distinct values. The result should prompt follow-up rather than comfort. Four payments of \$2,500 under variants of one invoice number look like one invoice paid four times, and grouping on `REPLACE(UPPER(TRIM(InvoiceNumber)), '-', '')` would show all four together.
+
+</MultipleChoice>
+
 ---
 
 ## Commands That Change Data or Structure {/* #commands-that-change-data-or-structure */}
@@ -413,6 +579,29 @@ CREATE TABLE Invoices (
 `PRIMARY KEY` enforces entity integrity (unique, non-null IDs), `REFERENCES` enforces referential integrity (every CustomerID must exist in Customers), and `NOT NULL` and `CHECK` enforce domain integrity. When you examine a database's structure, these constraints are the evidence that the rules are applied rather than merely intended.
 
 Access is granted and removed the same way: `GRANT SELECT ON Invoices TO audit_team` lets the audit team read invoices without changing them, and `REVOKE UPDATE ON Customers FROM sales_clerk` removes a clerk's ability to change customer records. Finally, an application that builds SQL statements by pasting in whatever a user types is open to **SQL injection**, an attack covered in [Threats and Attacks](../security/threats-and-attacks.md#cyber-attack-techniques).
+
+<MultipleChoice>
+
+Bear Co.'s database administrator runs this statement:
+
+```sql
+REVOKE UPDATE ON Customers FROM sales_clerk;
+```
+
+Which category of SQL command is this, and which control does it support, respectively?
+
+- Data definition; change management over the database structure
+  > Data definition commands (`CREATE`, `ALTER`, and `DROP`) change tables, columns, and constraints. `REVOKE` changes who may act on a table, not the table itself.
+- Data manipulation; approval of direct changes to production data
+  > Data manipulation commands (`INSERT`, `UPDATE`, and `DELETE`) change rows. This statement names `UPDATE` only as the right being removed, and it changes no data.
+- Data query; confidentiality of the data users can read
+  > `SELECT` is the data query command. This statement removes a right to change data, not a right to read it.
+- [o] Data control; logical access and segregation of duties
+  > `GRANT` and `REVOKE` are data control commands. Removing the sales clerk's right to change customer records limits the clerk's access to what the job needs.
+
+SQL commands fall into four groups: data query (`SELECT`), data manipulation (`INSERT`, `UPDATE`, `DELETE`), data definition (`CREATE`, `ALTER`, `DROP`), and data control (`GRANT`, `REVOKE`). This statement takes away the sales clerk's right to update the Customers table, so it is data control, a logical access control. It also supports segregation of duties: a clerk who records sales should not be able to change customer records such as credit limits, which another function approves.
+
+</MultipleChoice>
 
 ---
 
