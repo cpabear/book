@@ -24,6 +24,23 @@ Without these, an unauthorized change can slip in malicious code or errors, an u
 
 Change management carries on the discipline of the **system development life cycle (SDLC)**, the sequence of phases through which a new system is planned, analyzed (requirements gathered), designed, developed or acquired, tested, implemented, and then maintained. Once a system is in production, each change to it makes a small trip through the same phases: someone requests and justifies it, it is designed and built, it is tested, it is approved, and it is deployed. In a SOC 2® engagement, these controls are evaluated against common criterion **CC8.1**, under which the entity "authorizes, designs, develops or acquires, configures, documents, tests, approves, and implements changes to infrastructure, data, software, and procedures to meet its objectives."
 
+<MultipleChoice>
+
+Bear Co.'s change management policy covers the systems that support financial reporting and requires each change to be requested in a ticket, approved, tested, and documented. Last month a network administrator changed a rule on the firewall that protects the accounting servers, with no ticket. Asked about it, he said that the policy is meant for program code and that a firewall rule is a network setting, not a system change. Which statement about the firewall change is correct?
+
+- It falls outside change management, because it changed no program code
+  > This is the administrator's mistake. Change management covers changes to infrastructure, data, software, and procedures, and a firewall rule can open the accounting servers to outsiders as surely as bad code can corrupt them.
+- It needed approval but no testing, because no software was modified
+  > A firewall change can block legitimate traffic or let the wrong traffic through, so it needs to be tested or validated like any other change, not just approved.
+- [o] It needed to go through the same change process as a code change
+  > Change management applies to hardware, network, and configuration changes as much as to code: each needs a request, approval, testing, documentation, and a way to roll it back.
+- It needed only to be logged, because network staff are independent of developers
+  > Independence from developers does not authorize or test a change. Logging records the change after the fact but does not replace approval and testing.
+
+A sound process makes every change authorized, tested, documented, segregated, and reversible, and the risks it addresses apply to infrastructure as much as to software. SOC 2® criterion CC8.1 says the same thing in its scope: changes "to infrastructure, data, software, and procedures." A firewall rule changed with no ticket is an unauthorized, untested, undocumented change to a control that protects the financial systems, whoever made it.
+
+</MultipleChoice>
+
 ---
 
 ## Tools and Documentation {/* #tools-and-documentation */}
@@ -47,6 +64,25 @@ It also names the documentation that keeps the process accountable:
 | **Change requests** | Formal requests describing a proposed change, its reason, its risk, and the approvals needed |
 | **Ticketing records** | The history of each change from request through approval, testing, deployment, and closure |
 | **Rollback procedures** | The steps for reversing a change that causes problems after deployment |
+
+These records are also the auditor's evidence, and the direction of a test matters. Ticketing records show the changes someone asked for; version control history and the production system's own change logs show the changes that were actually made. Selecting tickets and tracing each one to production shows whether ticketed changes were approved and tested, but it can never find a change that skipped the ticketing system. To find those, start from the system's record of changes and trace each one back to an approved ticket.
+
+<MultipleChoice>
+
+An IT auditor at Kodiak Corp. suspects that some changes to the general ledger application reach production without going through Kodiak's ticketing system. Kodiak keeps its source code in a version control system, and the production server logs every change deployed to it. Which procedure would best detect changes that bypassed the ticketing system?
+
+- [o] Trace changes in the production change log back to approved tickets
+  > A change that skipped the ticketing system still shows up in the production server's own log. Starting there and looking for a matching approved ticket is the direction that can find it.
+- Trace a sample of approved tickets forward to changes in production
+  > Starting from tickets tests whether ticketed changes were deployed as approved. A change with no ticket can never be selected, so this direction cannot find one.
+- Inspect the rollback procedures documented for each ticketed change
+  > Rollback procedures matter when a change fails. Reviewing them for ticketed changes says nothing about changes that never had a ticket.
+- Ask the developers whether any change has been deployed without a ticket
+  > Inquiry alone is weak evidence, and a developer who bypassed the process has little reason to say so.
+
+The population a test starts from decides what it can find. Tickets list the changes that went through the process, so tracing tickets to production tests the authorization and testing of those changes. The production log lists every change that was actually made, so tracing it back to tickets tests completeness: any change with no approved ticket is an exception. To detect changes that bypassed the process, the auditor starts from the production log or the version control history.
+
+</MultipleChoice>
 
 ---
 
@@ -173,6 +209,23 @@ The four approaches differ in how much is exposed at once. A direct cutover swit
 
 A critical vulnerability that attackers are already exploiting may justify the emergency change process described next, which shortens testing. Even then, the change should be documented and reviewed after deployment.
 
+<MultipleChoice>
+
+Grizzly Inc.'s patch procedure requires IT to watch vendor advisories, rank each patch by the severity of the vulnerability and the importance of the systems affected, test it in staging, schedule a deployment window, deploy it to the production servers, and close the ticket. Three weeks after IT deployed a critical security patch to all 40 production servers and closed the ticket, a vulnerability scan shows that the patch failed to install on 6 of them. Which step is missing from Grizzly's procedure?
+
+- Monitoring vendor releases and security advisories
+  > Grizzly watches vendor advisories, which is how it found the patch. The failure came after deployment.
+- Prioritizing the patch by severity and system importance
+  > Grizzly ranks each patch, and it treated this one as critical and deployed it to every production server.
+- Testing the patch in a non-production environment
+  > Testing in staging checks that a patch does not break anything before it is deployed. It cannot show that the patch later failed to install on 6 servers.
+- [o] Validating the installation after deployment
+  > Validation confirms that the patch installed correctly and the system works. Closing the ticket with no such check left 6 servers exposed for three weeks.
+
+Patch management runs from monitoring and prioritizing through testing, scheduling, deploying, validating, and documenting. Grizzly's procedure stops at deployment, so nothing confirmed that the patch actually installed. A check after deployment, such as a scan or a report from the patching tool showing the patch level of each server, would have found the 6 failures at once, and documenting what was patched, where, and with what result would have shown that the job was not finished.
+
+</MultipleChoice>
+
 ---
 
 ## Emergency Changes {/* #emergency-changes */}
@@ -210,6 +263,23 @@ The blueprint asks you to test controls over how these parameters are **selected
 
 **Example:** **Bear Co.**'s ERP system is supposed to block payment of any invoice that differs from its purchase order by more than 2%. The auditor finds the tolerance set at 20%, changed six months ago by an administrator with no change ticket. The control over configuration parameters failed, and every payment since then went through a much weaker match than management intended.
 
+<MultipleChoice>
+
+Polar Inc.'s ERP system blocks payment of any invoice that differs from its purchase order by more than 2%. Management records that tolerance in a baseline configuration, allows only two system administrators to change parameters, and requires an approved change request for every parameter change. Polar's controller wants a control that would detect it if the tolerance were changed without approval. Which control best meets that need?
+
+- Requiring an approved change request before any parameter is changed
+  > This requirement is preventive and already in place. An administrator who changes the tolerance without a request leaves nothing for it to catch.
+- [o] Comparing the live settings with the approved baseline every week
+  > A periodic comparison with the baseline is detective: any change to the tolerance, approved or not, shows up as a difference to investigate.
+- Limiting the ability to change parameters to two system administrators
+  > Restricting access is preventive and already in place. It narrows who could make the change, but it would not reveal one of the two administrators making it.
+- Documenting the approved tolerance in a baseline configuration
+  > The baseline is the reference point a detective comparison needs, but writing it down does not by itself reveal a change to the live setting.
+
+Controls over configuration parameters combine prevention and detection. Restricting who can change parameters and requiring an approved change request make an unauthorized change less likely, but they cannot reveal one that happens anyway. Comparing the live settings with the documented baseline, often with an automated tool, catches any difference, and tracing each difference to an approved change request separates authorized changes from unauthorized ones.
+
+</MultipleChoice>
+
 ---
 
 ## Testing Change Control Policies {/* #testing-change-control-policies */}
@@ -226,6 +296,23 @@ The blueprint asks you to test the design and implementation of change control p
 | **Segregation of duties** | Is the person who writes a change different from the person who approves and deploys it? |
 | **Access restrictions** | Is the ability to change production limited to authorized people? |
 
+<MultipleChoice>
+
+Bear Co.'s change control policy requires the application owner to approve each change to the billing application before it is deployed to production. An IT auditor selects 25 changes made during the year. Every ticket carries the owner's approval, and every change passed its tests in staging. For 6 of the 25, however, the approval is dated two to five days after the change was deployed. None of the 6 was logged as an emergency change. How should the auditor evaluate the 6 changes?
+
+- No exceptions, because every sampled change was approved and tested
+  > The policy requires approval before deployment. An approval signed after the change is already live did not authorize it; it only acknowledged it.
+- No exceptions, because after-the-fact approval is allowed for urgent fixes
+  > After-the-fact approval is acceptable only for genuine emergencies under the emergency change process. None of the 6 changes was logged as an emergency.
+- Exceptions in testing, because the changes were tested before approval
+  > Testing a change before it is approved is the normal order. Each change passed its tests, so testing is not where these changes failed.
+- [o] Exceptions in authorization, because approval must precede deployment
+  > For 6 changes the approval came after deployment, so they reached production without authorization. Each is an exception in the authorization control.
+
+The authorization policy asks whether each change was approved by an appropriate person before deployment. Comparing the approval date with the deployment date is part of testing that control: an approval dated after deployment means the change went live unauthorized, even though someone signed off later. Only a genuine emergency change, handled under the emergency policy, may be approved after the fact.
+
+</MultipleChoice>
+
 ### Continuous Integration and Continuous Deployment (CI/CD) {/* #continuous-integration-and-continuous-deployment-cicd */}
 
 Many organizations now use **continuous integration (CI)**, in which developers merge code into a shared repository frequently and each merge triggers automated builds and tests, and **continuous deployment (CD)**, in which code that passes the automated tests is released to production automatically. Changes may go live many times a day with no person pressing a button.
@@ -238,6 +325,23 @@ The control objectives do not change, but the controls move into the pipeline:
 - **The trail is complete.** The pipeline should log every build, test result, approval, and deployment.
 
 **Example:** **Illini Security** runs automated unit and integration tests on every commit and deploys automatically when they pass. That design can be acceptable. The deficiency the auditor finds is that developers can merge their own code into the main branch without anyone else's review, so no independent person authorizes any change before it reaches production.
+
+<MultipleChoice>
+
+Kodiak Corp. deploys its billing application through a CI/CD pipeline. A change cannot be merged into the main branch until a developer other than its author approves it, and the pipeline deploys a change to production only if it passes the automated unit, integration, and regression tests. Deployments happen several times a day. The auditor learns that all 30 developers can edit the pipeline's configuration file and that edits to the file need no review. Which risk does this create most directly?
+
+- [o] A developer could disable a gate and deploy an unreviewed change
+  > Whoever can edit the pipeline's configuration can remove its review or test gates. With no review of those edits, any developer could switch off the controls and push code straight to production.
+- Changes are approved by other developers rather than by an IT manager
+  > Review and approval by someone other than the author is the independent authorization CI/CD relies on. It need not come from a manager.
+- Changes reach production with no manual release step by operations staff
+  > Automatic deployment of changes that pass the gates is an acceptable design. The controls move into the pipeline rather than a person pressing a button.
+- Changes are deployed many times a day, too often to be tested
+  > Every change is tested automatically before it can deploy, so frequent deployment is not itself a weakness.
+
+In a CI/CD pipeline the control objectives stay the same, but the controls are built into the pipeline: independent review before merge and automated tests as gates that cannot be skipped. That makes the pipeline's own configuration a control point. If anyone can edit it without review, the gates can be removed, so changes to the pipeline need the same independent review as changes to code.
+
+</MultipleChoice>
 
 ### Walking Through the Change Management Process {/* #walking-through-the-change-management-process */}
 
@@ -253,6 +357,25 @@ A walkthrough selects one change and follows it through the whole process to see
 8. **Compare** what you observed with the documented policy.
 
 Any difference between the observed procedure and the documented policy is a deviation to report.
+
+Know what a walkthrough can and cannot show. Following one change through the process shows that the controls are implemented as documented. It does not show that they operated throughout the period, which takes a sample of changes drawn from across the period, or that no change bypassed the process, which takes a population drawn from the production system's own log of changes (see [Tools and Documentation](#tools-and-documentation)).
+
+<MultipleChoice>
+
+An IT auditor at Polar Inc. selects one change to the payroll application from the change tracking system. She follows it from the request through the application owner's approval, testing in staging, deployment by the release manager, and monitoring after deployment. Every step agrees with Polar's documented change control policy. What does this walkthrough allow the auditor to conclude?
+
+- Polar's change controls operated effectively throughout the year
+  > One change cannot show how the controls operated over a period. That takes a sample of changes drawn from across the year.
+- [o] Polar's change controls have been implemented as documented
+  > Following one change through every step and finding that each agrees with the policy shows that the documented controls are in place.
+- No change reached production during the year without a ticket
+  > The change was selected from the tracking system, so the walkthrough looked only at a change that went through it. Finding changes that bypassed the process takes the production system's own log.
+- The developer who wrote the change has no access to production
+  > Seeing the release manager deploy this change shows who deployed it, not who could. The auditor would need to inspect the access settings for the production environment.
+
+A walkthrough traces one transaction, here one change, through the process and compares what happens with the documentation. It is the usual way to confirm that controls are implemented, and it helps the auditor understand the process and spot design gaps. It is not a test of operating effectiveness, which needs a sample from the whole period, and it says nothing about changes that never entered the tracking system or about who else could reach production.
+
+</MultipleChoice>
 
 ---
 

@@ -22,6 +22,23 @@ The operating system matters to an auditor because so many controls live there. 
 
 **Example:** **Bear Co.** runs its accounting software on a Windows server. In evaluating that environment, the auditor would ask whether the server is patched, whether user accounts follow least privilege, and whether audit logging is turned on.
 
+<MultipleChoice>
+
+Polar Inc.'s general ledger application requires 14-character passwords, limits each user to the screens his or her job needs, and logs every journal entry posted through those screens. The auditor finds that the Windows server the application runs on still has the vendor's default administrator password and that audit logging at the operating system level is turned off. Why does the server finding matter to the integrity of the general ledger?
+
+- The operating system performs the application's posting calculations
+  > The application, not the operating system, posts journal entries and computes balances. The operating system manages the hardware and the files the application uses.
+- [o] Access at the operating system level can bypass the application's controls
+  > Someone who signs in to the server as administrator can read or change the ledger's files directly, outside the application's screens, so its password rules and entry log never see the change.
+- Operating system weaknesses threaten only the server's availability
+  > A weak administrator password and missing logs threaten confidentiality and integrity as well, because they let someone change data without being traced.
+- The application's strong password rules also protect the server's accounts
+  > Application passwords protect the application only. The server's own accounts have their own settings, and here the administrator password is the vendor default.
+
+The operating system sits beneath every application on the server. It authenticates users, enforces file permissions, and produces the logs that show who did what. If it can be entered with a default password and keeps no logs, the application's controls can be bypassed by going around the application, and the change leaves no trace. That is why an auditor evaluates the operating system's settings, not just the application's.
+
+</MultipleChoice>
+
 ### Servers {/* #servers */}
 
 A **server** is a computer, or a program, that provides data or services to other computers (clients) over a network. A server can be a physical machine in the company's own data center or a **virtual machine**: software that behaves like a separate computer, many of which can run on one physical host under a layer of software called a **hypervisor**.
@@ -33,6 +50,25 @@ A **server** is a computer, or a program, that provides data or services to othe
 | **Web server** | Delivers web pages and web applications to users | Hosts the customer-facing ordering portal |
 | **File server** | Provides central storage for documents | Stores financial reports and workpapers |
 | **Mail server** | Sends, receives, and stores email | Handles company email, including sensitive correspondence |
+
+Virtualization saves hardware and makes new servers quick to create, but it concentrates risk. A failure or compromise of the physical host or the hypervisor reaches every virtual machine on it, so the host and the hypervisor need tight access control and patching of their own. Each virtual machine still runs its own operating system, which must be patched, hardened, and logged like the operating system of a physical server.
+
+<MultipleChoice>
+
+Bear Co. moves its database server, which holds the general ledger, and its public web server from two physical machines onto one physical host in its own data center. Each now runs as a virtual machine under a hypervisor, and Bear's IT staff run the host, the hypervisor, and both virtual machines. Which statement about the new arrangement is correct?
+
+- The virtual servers no longer need operating system patches of their own
+  > Each virtual machine runs its own operating system, which must still be patched and hardened like a physical server's.
+- Responsibility for the servers' security passes to the hypervisor's vendor
+  > Bear runs the host, the hypervisor, and the virtual machines in its own data center. Buying hypervisor software does not move responsibility to the vendor, as it might in some cloud arrangements.
+- [o] A compromise of the host or hypervisor could reach both servers at once
+  > Both virtual machines depend on the same host and hypervisor, so an attacker or failure there affects the web server and the general ledger database together.
+- Access controls on each server can be dropped because the hypervisor isolates them
+  > The hypervisor separates the virtual machines from each other, but each server still needs its own access controls against users and attackers who reach it.
+
+Virtualization runs several virtual servers on one physical host under a hypervisor. It saves hardware, but it concentrates risk: whoever controls, compromises, or crashes the host or the hypervisor reaches every virtual machine on it. Here that puts the internet-facing web server and the general ledger database on the same foundation, so Bear needs strong access control and patching for the host and hypervisor, while still patching, hardening, and logging each virtual server.
+
+</MultipleChoice>
 
 ### Network Infrastructure {/* #network-infrastructure */}
 
@@ -67,13 +103,55 @@ Each piece of network infrastructure has one main job: routers move traffic betw
 
 **End-user devices** are the desktops, laptops, tablets, and phones that employees use to reach the organization's systems. They are a frequent **entry point** for attacks (a phishing email opened on a laptop) and a frequent **exit point** for data (a lost phone, files copied to a personal account). Typical controls include device encryption, mobile device management (MDM) software, endpoint detection and response (EDR) tools, automatic screen locking, remote wipe, and an acceptable use policy. The [Mitigation](../security/mitigation.md) chapter covers these controls in more depth.
 
+<MultipleChoice>
+
+A Kodiak Corp. sales manager's laptop, which holds spreadsheets of customer names and credit limits, is stolen from her car. Kodiak is reviewing which control would best keep a thief from reading the files on a stolen laptop, whether or not the thief ever connects it to a network. Which control should Kodiak rely on most?
+
+- [o] Encrypting the laptop's entire drive
+  > Full-disk encryption leaves the files unreadable without the key, even if the thief keeps the laptop offline or removes the drive and reads it on another computer.
+- Remote wipe through mobile device management
+  > A remote wipe works only when the laptop connects to a network and receives the command. A thief who keeps it offline can read the files.
+- Automatic screen locking after 5 minutes idle
+  > A screen lock protects a running session, but a thief can restart the laptop or remove the drive and read an unencrypted disk directly.
+- Endpoint detection and response software
+  > EDR software detects and responds to malicious activity on a running device. It does not stop someone who has the device from reading the data stored on it.
+
+End-user devices are a frequent exit point for data, and a lost or stolen laptop is the classic case. Several controls help: mobile device management can wipe the device remotely, screen locking protects an unattended session, and EDR tools catch malware. Only encryption protects the data itself when the thief has full physical control of the device and never lets it reach the network, which is why full-disk encryption is the first control for laptops that hold sensitive data.
+
+</MultipleChoice>
+
 ---
 
 ## Cloud Computing {/* #cloud-computing */}
 
 **Cloud computing** delivers computing resources (processing power, storage, databases, networking, and software) over the internet, on demand, with the customer typically paying for what it uses. Instead of buying and running its own data center, an organization rents these resources from a **cloud service provider (CSP)** such as Amazon Web Services, Microsoft Azure, or Google Cloud. Resources are pooled across many customers and can be scaled up or down quickly. NIST's widely used definition sums these features up as five essential characteristics: on-demand self-service, broad network access, resource pooling, rapid elasticity, and measured service (pay for what you use).
 
+| Characteristic | What It Means |
+|---|---|
+| **On-demand self-service** | The customer sets up computing resources itself, as needed, without asking anyone at the provider |
+| **Broad network access** | The service is reached over the network from many kinds of devices, such as laptops, tablets, and phones |
+| **Resource pooling** | The provider serves many customers from a shared pool of resources, assigning and reassigning them as demand changes |
+| **Rapid elasticity** | Capacity scales out and back in quickly, often automatically, to match demand |
+| **Measured service** | Use is metered, so it can be monitored, controlled, reported, and billed |
+
 For a CPA, the key consequence is that some controls move from the organization to the provider. Which controls move depends on the service model the organization buys.
+
+<MultipleChoice>
+
+Polar Inc.'s online ordering system runs on a public cloud. Polar's IT staff set it up through the provider's web portal without contacting anyone at the provider. During the holiday season, the provider's platform adds virtual servers automatically as order traffic rises and removes them when traffic falls in January, and Polar's monthly invoice charges only for the server hours it actually used. Which NIST essential characteristics do the automatic adding and removing of servers and the billing for hours used show, respectively?
+
+- On-demand self-service; measured service
+  > On-demand self-service describes Polar's staff setting up the system through the portal without the provider's help. Capacity that grows and shrinks with demand is rapid elasticity.
+- Resource pooling; measured service
+  > Resource pooling means the provider serves many customers from a shared pool. The capacity serving Polar growing and shrinking with Polar's traffic is rapid elasticity.
+- Rapid elasticity; resource pooling
+  > The servers scaling with demand is rapid elasticity, but billing for the hours used comes from metering, which is measured service, not resource pooling.
+- [o] Rapid elasticity; measured service
+  > Capacity that scales out and back in automatically with demand is rapid elasticity, and metering use so that Polar pays only for what it used is measured service.
+
+NIST describes cloud computing by five essential characteristics: on-demand self-service, broad network access, resource pooling, rapid elasticity, and measured service. Scaling out for the holidays and back in afterward is rapid elasticity. Paying only for the server hours used depends on the provider metering use, which is measured service. Setting the system up through the portal is on-demand self-service, a fact the question does not ask about, and the shared infrastructure behind the public cloud is resource pooling.
+
+</MultipleChoice>
 
 ### Cloud Service Models {/* #cloud-service-models */}
 
@@ -103,6 +181,23 @@ The **deployment model** describes who shares the cloud environment:
 | **Hybrid cloud** | A combination of public and private clouds, with data and applications moving between them | Sensitive data kept private, other workloads in the public cloud |
 
 **Example:** **Bear Co.** runs its CRM system in the public cloud but keeps its core financial reporting database in a private cloud because the database is subject to stricter regulatory requirements. This hybrid approach balances cost against control.
+
+<MultipleChoice>
+
+Grizzly County and three neighboring counties must all protect their criminal justice records under the same state security policy. Together they contract with a provider to run a cloud environment that only local governments subject to that policy may use, and they share its cost. None of the counties moves any of its other systems to the cloud. Which deployment model is this?
+
+- Public cloud
+  > A public cloud is shared by many unrelated customers. This environment is open only to governments subject to one security policy.
+- [o] Community cloud
+  > A community cloud is shared by organizations with common requirements, such as a shared security policy, and is closed to everyone else.
+- Private cloud hosted by a third party
+  > A private cloud is dedicated to a single organization, even when a third party hosts it. Four separate counties share this one.
+- Hybrid cloud
+  > A hybrid cloud combines public and private clouds, with data and applications moving between them. The counties use one cloud and have moved nothing else.
+
+The deployment model describes who shares the cloud. A public cloud is open to many unrelated customers, a private cloud serves one organization, a community cloud serves a group of organizations with common concerns such as security requirements or compliance, and a hybrid cloud combines public and private clouds. The four counties share a cloud limited to governments bound by the same state policy, which is a community cloud.
+
+</MultipleChoice>
 
 ### The Shared Responsibility Model {/* #the-shared-responsibility-model */}
 
@@ -147,6 +242,23 @@ The CSP's role is to deliver the service it sells, on the terms set out in its c
 - **Giving customers assurance** over its controls, usually through SOC reports and other certifications.
 
 The customer's job is to confirm that the contract assigns these duties clearly and to monitor that the provider meets them.
+
+<MultipleChoice>
+
+Bear Co. subscribes to a SaaS accounting application under a contract and service level agreement that follow common practice. Bear's controller is listing who is responsible for each control duty under the shared responsibility model. Which of the following duties belongs to the cloud service provider rather than to Bear?
+
+- Deciding which Bear employees get administrator rights
+  > Identity and access management stays with the customer even under SaaS. Bear decides who needs administrator rights and sets them up.
+- Classifying Bear's data by its sensitivity
+  > Data classification and protection always remain the customer's job, whatever the service model.
+- [o] Notifying Bear promptly of a security incident affecting its data
+  > The provider runs the application and the layers beneath it, so it is the one that detects incidents there and must tell the customers affected.
+- Performing the complementary user entity controls in the provider's SOC report
+  > Complementary user entity controls are, by definition, the controls the provider assumes its customers will perform.
+
+Under SaaS the provider operates almost the whole stack: facilities, hardware, network, virtualization, operating system, and application. Its responsibilities include securing those layers, keeping the service available as the SLA promises, notifying customers promptly of incidents and outages, handling data lawfully and returning or deleting it when the contract ends, and providing assurance through SOC reports. The customer keeps its data classification, its users' access, its configuration, and the user entity controls the SOC report assumes.
+
+</MultipleChoice>
 
 ## COSO Guidance on Cloud Computing Governance {/* #coso-guidance-on-cloud-computing-governance */}
 
