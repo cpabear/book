@@ -27,6 +27,23 @@ Unmodified titles such as "balance sheet," "income statement," and "statement of
 | Income tax basis | Statement of assets, liabilities, and equity (income tax basis) | Statement of revenues and expenses (income tax basis) |
 | Regulatory basis (for example, an insurance company) | Statement of admitted assets, liabilities, and surplus (statutory basis) | Statement of income (statutory basis) |
 
+<MultipleChoice>
+
+Kodiak Partners prepares its annual financial statements on the modified cash basis for its partners and its bank. Which of the following must the financial statements include?
+
+- A statement of cash flows
+  > A statement of cash flows is not required. The statements must include the equivalents of a balance sheet and an income statement, and changes in equity are explained in a statement or in the notes.
+- Statement titles that match the titles of GAAP statements
+  > The titles must do the opposite: they must distinguish the statements from GAAP statements, usually by naming the basis, as in "Statement of revenues and expenses (modified cash basis)."
+- A note quantifying the effect of each difference from GAAP
+  > The notes describe how the basis differs from GAAP, but the effects of the differences need not be quantified.
+- [o] A note describing how the basis differs from GAAP
+  > Special purpose framework statements must describe the basis of accounting and how it differs from GAAP, and give disclosures similar to GAAP's for items similar to GAAP items.
+
+Special purpose framework statements must not look like GAAP statements. Their titles name the basis, and their notes describe the basis and its main differences from GAAP without quantifying them. The required statements are the equivalents of a balance sheet and an income statement, with an explanation of changes in equity; a statement of cash flows is not required.
+
+</MultipleChoice>
+
 ---
 
 ## Cash Basis and Modified Cash Basis {/* #cash-basis-and-modified-cash-basis */}
@@ -109,6 +126,30 @@ $$
 $$
 
 On the accrual basis, Kodiak would also accrue interest on the note. If the note carries 6% interest, six months of interest (\$50,000 × 6% × 6/12 = \$1,500) would be added to expenses, with a matching interest payable.
+
+<MultipleChoice>
+
+Polar Co. keeps its books on the cash basis. In Year 2 it collected \$480,000 from clients for consulting services and paid \$310,000 for salaries and rent. Its balances were:
+
+| Account | January 1, Year 2 | December 31, Year 2 |
+|---|---:|---:|
+| Accounts receivable | \$40,000 | \$55,000 |
+| Unearned consulting fees | 12,000 | 20,000 |
+
+What amount should Polar report as consulting revenue for Year 2 on the accrual basis?
+
+- \$457,000
+  > This subtracts the \$15,000 increase in receivables. Receivables grew because Polar earned revenue it has not yet collected, so the increase is added to cash collected.
+- [o] \$487,000
+  > Cash collected of \$480,000, plus the \$15,000 increase in receivables, less the \$8,000 increase in unearned fees.
+- \$495,000
+  > This adjusts for receivables but not for unearned fees. The \$8,000 increase in unearned fees is cash collected in Year 2 for work Polar has not yet done, so it comes out of revenue.
+- \$503,000
+  > This adds the increase in unearned fees. Cash collected in advance increases a liability, not revenue, so the increase is subtracted.
+
+Accrual revenue = cash collected + ending receivables - beginning receivables + beginning unearned revenue - ending unearned revenue = \$480,000 + \$55,000 - \$40,000 + \$12,000 - \$20,000 = \$487,000. The \$310,000 paid for salaries and rent affects expenses, not revenue.
+
+</MultipleChoice>
 
 ---
 

@@ -132,6 +132,33 @@ Polar University reports a \$900,000 increase in total net assets. That change i
 
 The \$400,000 appears instead in financing activities as "proceeds from contributions restricted for the acquisition of long-lived assets."
 
+<MultipleChoice>
+
+Bruin Community Foundation, a nongovernmental, not-for-profit entity, prepares its statement of cash flows using the indirect method. For Year 1 it reports:
+
+| Item | Amount |
+|---|---:|
+| Increase in total net assets | \$600,000 |
+| Depreciation expense | 80,000 |
+| Increase in accounts payable | 15,000 |
+| Cash gift the donor restricted to a permanent endowment | 250,000 |
+| Unrestricted cash gifts the board designated for a new building | 100,000 |
+
+Both gifts were received in cash during Year 1 and are included in the increase in net assets. What amount should Bruin report as net cash provided by operating activities for Year 1?
+
+- \$345,000
+  > This also subtracts the board-designated gifts. A board designation is an internal decision, not a donor restriction, so those gifts remain operating cash inflows.
+- \$415,000
+  > This subtracts the increase in accounts payable. A larger payables balance means some expenses were not yet paid in cash, so the increase is added back.
+- [o] \$445,000
+  > Start with the \$600,000 change in net assets, add back depreciation (\$80,000) and the increase in payables (\$15,000), and subtract the endowment gift (\$250,000), which belongs in financing activities.
+- \$695,000
+  > This leaves the endowment gift in operating activities. Contributions that donors restrict to endowment or to buying long-lived assets are financing inflows, so the indirect method subtracts them.
+
+\$600,000 + \$80,000 + \$15,000 - \$250,000 = \$445,000. The \$250,000 appears in financing activities as proceeds from contributions restricted for endowment. The \$100,000 the board set aside for a building stays in operating activities, because only a donor's restriction to a long-term purpose moves a contribution to financing.
+
+</MultipleChoice>
+
 ---
 
 ## Revenue Recognition for NFPs {/* #revenue-recognition-for-nfps */}
@@ -281,6 +308,29 @@ Dr. Costs of direct benefits to donors[x] 80
     Cr. Cash[a] 80
 ```
 
+<MultipleChoice>
+
+Bruin Community Foundation, a nongovernmental, not-for-profit entity, held a benefit concert in Year 1 and sold 400 tickets at \$250 each. The fair value of the concert and reception each ticket holder received was \$90, and Bruin's cost to provide them was \$60 per ticket. What amount should Bruin report as contribution revenue from the ticket sales?
+
+- \$36,000
+  > This is the exchange part of the payments, 400 × \$90, which Bruin reports as special event revenue. The contribution is what donors paid above the value they received.
+- [o] \$64,000
+  > Each ticket holder paid \$160 more than the \$90 fair value of the benefits, so contribution revenue is 400 × \$160.
+- \$76,000
+  > This subtracts Bruin's \$60 cost instead of the \$90 fair value. The split depends on the value of what the donor receives; Bruin's cost is reported separately as costs of direct benefits to donors.
+- \$100,000
+  > This treats the whole ticket price as a contribution. Part of each payment buys the concert and reception, an exchange transaction.
+
+A payment for a special event is part exchange and part contribution. The exchange part is the fair value of the benefits the donor receives; the rest is a contribution: 400 × (\$250 - \$90) = \$64,000. Bruin's \$24,000 cost of the concert (400 × \$60) is an expense, reported as costs of direct benefits to donors, not as a reduction of revenue.
+
+```journal
+Dr. Cash[a] 100,000
+    Cr. Contribution revenue[r] 64,000
+    Cr. Special event revenue[r] 36,000
+```
+
+</MultipleChoice>
+
 ---
 
 ## Transfers Through Intermediaries {/* #transfers-through-intermediaries */}
@@ -313,6 +363,23 @@ Panda Industries donates \$300,000 to Bruin Community Foundation, specifying Bea
 In the last case the foundation is only an agent or intermediary, so the transfer is **not** its contribution.
 
 The specified beneficiary, Bear Valley Hospital, recognizes its **right to the assets** held by the recipient **unless** the donor explicitly granted the recipient variance power. If the two entities are financially interrelated, the hospital reports an **interest in the net assets** of the foundation. Otherwise, it reports a receivable (or a beneficial interest) and contribution revenue.
+
+<MultipleChoice>
+
+Kodiak Corp. gives \$150,000 in cash to Bruin Community Foundation, a nongovernmental, not-for-profit entity, and instructs the foundation to pass it to Polar University for scholarships. Kodiak did not give the foundation the power to redirect the gift, and the foundation and the university are not financially interrelated. How should the foundation report the \$150,000 it receives?
+
+- [o] As a liability to Polar University
+  > With no variance power and no financial interrelationship, the foundation is only an agent. It records the cash it holds and an equal liability to the university.
+- As contribution revenue with donor restrictions
+  > A recipient reports contribution revenue only if it has variance power or is financially interrelated with the beneficiary. The foundation has neither, so the gift is not its contribution, restricted or not.
+- As contribution revenue without donor restrictions
+  > This treats the cash as the foundation's to spend as it chooses. The foundation must pass the money to the university and has no power to keep or redirect it.
+- In the notes only, with no amounts recognized
+  > The foundation holds the cash, so it must record it, along with its obligation to pass it on. Recording nothing would leave an asset and a liability off its statement of financial position.
+
+A recipient that receives assets for a specified beneficiary reports a contribution only if the donor granted it variance power or the two entities are financially interrelated. Otherwise it is an agent: Bruin debits cash and credits a liability to Polar University for \$150,000, and the liability is settled when the foundation pays the university. Polar University, as the specified beneficiary, recognizes its right to the assets and contribution revenue.
+
+</MultipleChoice>
 
 ---
 

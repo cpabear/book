@@ -65,6 +65,30 @@ Dr. Deferred inflows of resources[di]  150,000
 
 The government-wide statements use accrual accounting, which has no availability test. There, Bear City reports all \$4,950,000 of collectible taxes levied for the year (\$5,000,000 - \$50,000) as revenue of the current year.
 
+<MultipleChoice>
+
+Grizzly County levied \$8,000,000 of property taxes for its fiscal year ended December 31, Year 1. By year-end it had collected \$7,300,000. It expects to collect \$300,000 within the first 60 days of Year 2 and \$250,000 between March and June, Year 2, and it does not expect to collect the remaining \$150,000. What amount should Grizzly County report as property tax revenue in its General Fund for Year 1?
+
+- \$7,300,000
+  > This counts only the taxes collected by year-end, as the cash basis would. Under modified accrual, taxes collected within 60 days after year-end are also available.
+- [o] \$7,600,000
+  > The taxes collected during the year (\$7,300,000) and those expected within 60 days after year-end (\$300,000) are measurable and available.
+- \$7,850,000
+  > This is all the collectible taxes, the revenue the government-wide statements report on the accrual basis. In the General Fund, the \$250,000 collected after 60 days is not available and is a deferred inflow of resources.
+- \$8,000,000
+  > This is the gross levy. The \$150,000 the county does not expect to collect goes to an allowance for uncollectible taxes and is never revenue.
+
+Under modified accrual, property tax revenue is recognized in the year for which the taxes are levied, to the extent it is measurable and available, which for property taxes means collected within the year or no more than 60 days after it: \$7,300,000 + \$300,000 = \$7,600,000. The \$250,000 expected later in Year 2 is a deferred inflow until it becomes available.
+
+```journal
+Dr. Property taxes receivable[a] 8,000,000
+    Cr. Allowance for uncollectible taxes[ca] 150,000
+    Cr. Property tax revenue[r] 7,600,000
+    Cr. Deferred inflows of resources[di] 250,000
+```
+
+</MultipleChoice>
+
 ---
 
 ## Accrual Accounting in Proprietary and Fiduciary Funds {/* #accrual-accounting-in-proprietary-and-fiduciary-funds */}
@@ -165,6 +189,23 @@ A government should use the **General Fund** unless a law, contract, GASB standa
 | A trust whose income pays scholarships to local students | Private-Purpose Trust Fund |
 
 Two contrasts trip up candidates. A **permanent fund** benefits the government's own programs, while a **private-purpose trust fund** benefits outsiders. An **internal service fund** sells to other departments, while an **enterprise fund** sells to the public.
+
+<MultipleChoice>
+
+A resident gives Bear City \$1,500,000 of investments. The gift agreement requires the city to keep the principal intact and to spend the investment earnings only on books for the city's public library. In which fund should Bear City report the gift?
+
+- General fund
+  > The general fund reports resources that are not required to be reported in another fund. Resources legally restricted so that only their earnings may be spent belong in a permanent fund.
+- Private-purpose trust fund
+  > A private-purpose trust fund holds trust resources that benefit individuals, private organizations, or other governments. The library is the city's own program, so the gift is not held for others.
+- Special revenue fund
+  > A special revenue fund holds restricted resources that will be spent for the specified purpose. Here the principal may never be spent; only its earnings may.
+- [o] Permanent fund
+  > The principal must be kept intact, and only the earnings may be spent, on a program of the city itself. That is what a permanent fund reports.
+
+Two questions sort out the fund: may the principal be spent, and who benefits? When only the earnings may be spent, the resources go in a permanent fund if they support the government's own programs, such as its library, or in a private-purpose trust fund if they benefit outsiders, such as scholarships for individual students.
+
+</MultipleChoice>
 
 ---
 

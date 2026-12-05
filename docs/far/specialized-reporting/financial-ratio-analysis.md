@@ -36,6 +36,25 @@ $$
 
 Bear Co. has \$1.60 of current assets for every \$1.00 of current liabilities.
 
+A transaction that changes current assets and current liabilities by the same amount leaves **working capital** (current assets minus current liabilities) unchanged, but it does move the ratio. Paying a current liability with cash raises a current ratio that is above 1.0 and lowers one that is below 1.0; borrowing short-term cash does the reverse. If Bear Co. pays \$60,000 of its accounts payable, its current ratio rises to \$420,000 ÷ \$240,000 = 1.75, while its working capital stays at \$180,000.
+
+<MultipleChoice>
+
+Panda Industries has current assets of \$750,000 and current liabilities of \$500,000. It then pays \$100,000 of accounts payable in cash. What is the effect of the payment on Panda's current ratio and its working capital, respectively?
+
+- Decrease; decrease
+  > Cash falls, but accounts payable fall by the same \$100,000. Working capital is the difference between the two, so it does not change, and the ratio rises rather than falls.
+- Decrease; no effect
+  > This looks only at the drop in current assets. Current liabilities fall by the same amount, and because the ratio starts above 1.0, the smaller denominator matters more: \$650,000 ÷ \$400,000 = 1.625.
+- No effect; no effect
+  > Equal changes leave a difference unchanged, but not a ratio. With current assets larger than current liabilities, subtracting the same amount from both raises the ratio.
+- [o] Increase; no effect
+  > The current ratio rises from 1.50 (\$750,000 ÷ \$500,000) to 1.625 (\$650,000 ÷ \$400,000), and working capital stays at \$250,000.
+
+Working capital is a difference, so equal changes to both sides leave it alone: \$750,000 - \$500,000 = \$650,000 - \$400,000 = \$250,000. The current ratio is a quotient, and paying a liability with cash raises any ratio above 1.0. A company near a current ratio covenant can use this to improve the ratio at year-end, which is one reason analysts look at working capital and cash flows as well.
+
+</MultipleChoice>
+
 ### Quick Ratio (Acid-Test Ratio) {/* #quick-ratio-acid-test-ratio */}
 
 Measures the ability to meet short-term obligations with the **most liquid** assets. Inventory and prepaid expenses are excluded.
@@ -109,6 +128,23 @@ A lower number is better because cash is collected more quickly.
 $$
 \frac{365}{12.0} \approx 30.4 \text{ days}
 $$
+
+<MultipleChoice>
+
+Grizzly Inc. reported net sales of \$2,400,000 for Year 2, of which \$1,825,000 were on credit. Its net accounts receivable were \$140,000 at January 1, Year 2, and \$160,000 at December 31, Year 2. Using a 365-day year, what were Grizzly's days sales outstanding for Year 2?
+
+- 22.8 days
+  > This uses total net sales of \$2,400,000. Cash sales never create receivables, so receivable turnover uses net credit sales.
+- 28.0 days
+  > This uses beginning receivables of \$140,000. Turnover compares a year's sales with the average balance during that year.
+- [o] 30.0 days
+  > Average receivables are \$150,000, so turnover is \$1,825,000 ÷ \$150,000 = 12.17 times, and 365 ÷ 12.17 = 30.0 days.
+- 32.0 days
+  > This uses ending receivables of \$160,000. Turnover compares a year's sales with the average balance during that year, not the balance at one date.
+
+Receivable turnover is net credit sales divided by average net receivables: \$1,825,000 ÷ ((\$140,000 + \$160,000) ÷ 2) = 12.17 times. Days sales outstanding is 365 ÷ 12.17 = 30.0 days, which can also be computed directly as \$150,000 ÷ (\$1,825,000 ÷ 365) = \$150,000 ÷ \$5,000 a day.
+
+</MultipleChoice>
 
 ### Inventory Turnover {/* #inventory-turnover */}
 
@@ -256,7 +292,7 @@ $$
 \frac{\$1{,}000{,}000}{\$400{,}000} = 2.50
 $$
 
-An equity multiplier of 2.50 means the company holds \$2.50 of assets for every \$1.00 of equity. Debt finances the other \$1.50.
+An equity multiplier of 2.50 means the company holds \$2.50 of assets for every \$1.00 of equity. Debt finances the other \$1.50. Because total assets equal total liabilities plus total equity, the equity multiplier is always 1 plus the debt-to-equity ratio: 1 + 1.50 = 2.50 for Cub Entertainment.
 
 ### Times Interest Earned (TIE) Ratio {/* #times-interest-earned-tie-ratio */}
 
@@ -275,6 +311,32 @@ $$
 $$
 
 Lenders often write ratios like TIE, debt-to-equity, and the current ratio into loan agreements as covenants. The [Long-Term Liabilities and Bonds](../liabilities/long-term-liabilities-and-bonds.md) chapter shows a covenant compliance check.
+
+<MultipleChoice>
+
+Sloth Security reported the following for Year 1:
+
+| Item | Amount |
+|---|---:|
+| Net income | \$210,000 |
+| Income tax expense | 70,000 |
+| Interest expense | 40,000 |
+| Depreciation expense | 30,000 |
+
+What was Sloth's times interest earned ratio for Year 1?
+
+- 5.25 times
+  > This divides net income by interest expense. TIE uses EBIT, so interest and income taxes are added back to net income first.
+- 7.00 times
+  > This adds back income taxes but not interest, which gives income before taxes. EBIT is earnings before interest as well as taxes.
+- [o] 8.00 times
+  > EBIT is \$210,000 + \$70,000 + \$40,000 = \$320,000, and \$320,000 ÷ \$40,000 = 8.00 times.
+- 8.75 times
+  > This also adds back depreciation, which gives EBITDA. TIE uses EBIT, so depreciation stays deducted.
+
+Times interest earned is EBIT divided by interest expense. Starting from net income, add back income tax expense and interest expense: \$210,000 + \$70,000 + \$40,000 = \$320,000, and \$320,000 ÷ \$40,000 = 8.00 times. Depreciation is an operating expense, so it stays in EBIT; adding it back gives EBITDA, a different measure.
+
+</MultipleChoice>
 
 ---
 
@@ -376,6 +438,23 @@ The three levers are profitability (margin), asset efficiency (turnover), and le
 | **ROE** | 10.0% × 1.50 × 2.00 | **30.0%** |
 
 The result matches the direct ROE calculation above (\$90,000 ÷ \$300,000 = 30%). Now suppose Polar borrowed to buy back some of its shares. Ignoring the added interest, its margin and turnover would not change, but lower equity would raise the equity multiplier and therefore ROE. DuPont analysis shows that the higher ROE came from leverage, not from better operations.
+
+<MultipleChoice>
+
+For Year 2, Kodiak Corp. had a net profit margin of 8% and a total asset turnover of 1.5 times. Its average total liabilities were 1.5 times its average total equity. What was Kodiak's return on equity for Year 2?
+
+- 12.0%
+  > This is margin times turnover, which is return on assets. ROE also multiplies by the equity multiplier to capture leverage.
+- 18.0%
+  > This uses the debt-to-equity ratio of 1.5 as the equity multiplier. The multiplier is assets divided by equity, which is 1 plus the debt-to-equity ratio, or 2.5.
+- 20.0%
+  > This multiplies margin by the equity multiplier and leaves out total asset turnover.
+- [o] 30.0%
+  > Net profit margin × total asset turnover × equity multiplier = 8% × 1.5 × 2.5 = 30%.
+
+Because assets equal liabilities plus equity, assets are 2.5 times equity when liabilities are 1.5 times equity, so the equity multiplier is 2.5. DuPont analysis then gives ROE = 8% × 1.5 × 2.5 = 30%. Return on assets is 8% × 1.5 = 12%, and leverage multiplies it to the return on equity.
+
+</MultipleChoice>
 
 ---
 

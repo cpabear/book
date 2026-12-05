@@ -75,6 +75,23 @@ Dr. Insurance expense[x]        12,000
 | Collected before earned | Liability decreases (unearned revenue) | Revenue increases |
 | Paid before incurred | Asset decreases (prepaid) | Expense increases |
 
+<MultipleChoice>
+
+Kodiak Partners reports unadjusted pretax income of \$150,000 for Year 1 and has made no adjusting entries. At December 31, Year 1, interest of \$2,000 has accrued on a note receivable, and employees have earned \$7,000 of wages that Kodiak will pay on January 6, Year 2. On October 1, Year 1, Kodiak paid \$18,000 for one year of insurance and debited prepaid insurance. On December 1, Year 1, a client paid \$12,000 in advance for four months of services beginning that day, and Kodiak credited unearned revenue. What amount should Kodiak report as pretax income for Year 1?
+
+- [o] \$143,500
+  > \$150,000 + \$2,000 of interest - \$7,000 of wages - \$4,500 of expired insurance + \$3,000 of earned revenue.
+- \$145,000
+  > This records the two accruals but skips the deferrals. The insurance payment and the advance were recorded in balance sheet accounts, so the expired and earned parts must still be moved to the income statement.
+- \$148,500
+  > This records the two deferrals but skips the accruals, perhaps because no cash has moved. That is exactly why accruals are needed: the interest was earned and the wages incurred in Year 1.
+- \$150,500
+  > This leaves out the accrued wages. The employees earned them in Year 1, so they are a Year 1 expense even though Kodiak pays them in January.
+
+Each adjustment touches one income statement account and one balance sheet account. Accrued interest adds \$2,000 of revenue; accrued wages add \$7,000 of expense; three months of insurance have expired (\$18,000 × 3/12 = \$4,500 of expense); and one month of the advance has been earned (\$12,000 × 1/4 = \$3,000 of revenue). \$150,000 + \$2,000 - \$7,000 - \$4,500 + \$3,000 = \$143,500.
+
+</MultipleChoice>
+
 ## Why Adjusting Entries Matter {/* #why-adjusting-entries-matter */}
 
 Because each adjustment touches both statements, a missing adjusting entry misstates both. Return to Bear Co., which paid \$24,000 for annual insurance on July 1. If Bear Co. makes no adjusting entry on December 31, prepaid insurance is overstated by \$12,000 and insurance expense is understated by \$12,000, so pretax income is overstated by \$12,000.

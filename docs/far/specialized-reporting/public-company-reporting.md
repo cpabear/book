@@ -76,6 +76,23 @@ The interim statements in Item 1 follow ASC 270, which treats each quarter as an
 
 Coming change: ASU 2025-11, eligible for testing January 1, 2028, gives a complete list of the disclosures required in interim financial statements and adds a principle that interim reports disclose events since the last annual period that have a material effect on the entity.
 
+<MultipleChoice>
+
+Polar Co. is an accelerated filer with a December 31 fiscal year-end. What is the deadline for filing its Form 10-Q for the quarter ended March 31, Year 2, and what involvement by its independent auditor do the quarter's financial statements require, respectively?
+
+- [o] 40 days after quarter-end; a review
+  > Accelerated and large accelerated filers have 40 days to file a 10-Q, and the interim financial statements are reviewed, not audited, by the independent auditor.
+- 40 days after quarter-end; an audit
+  > The deadline is right, but 10-Q financial statements are unaudited. Only the annual statements in the 10-K are audited; the quarterly statements are reviewed.
+- 45 days after quarter-end; a review
+  > 45 days is the 10-Q deadline for a non-accelerated filer. Polar is an accelerated filer, so it has 40 days.
+- 75 days after quarter-end; a review
+  > 75 days is an accelerated filer's deadline for its annual report on Form 10-K, not for a quarterly report.
+
+Large accelerated and accelerated filers file each 10-Q within 40 days after the quarter ends, and non-accelerated filers within 45 days. The 10-Q is filed for the first three quarters only, and its condensed interim statements are reviewed by the independent auditor rather than audited.
+
+</MultipleChoice>
+
 ---
 
 ## Form 8-K (Current Report) {/* #form-8-k-current-report */}
@@ -153,6 +170,32 @@ $$
 ### Stock Dividends and Stock Splits {/* #stock-dividends-and-stock-splits */}
 
 A stock dividend or split changes the number of shares without bringing in any resources, so it is treated as if it had occurred at the **beginning of the earliest period presented**. The shares are **retroactively adjusted** for all periods presented, and the new shares are **not** weighted by their issue date. The same treatment applies to a split or stock dividend that occurs **after year-end but before the statements are issued**. If Bear Co. declared a 2-for-1 stock split on July 1, the weighted average computation would use post-split share counts for the **entire year**, and prior-year EPS would be restated.
+
+<MultipleChoice>
+
+Grizzly Inc. had 90,000 shares of common stock outstanding on January 1, Year 1. During Year 1, it issued 30,000 shares for cash on April 1, distributed a 10% stock dividend on July 1, and bought 12,000 shares of its own stock as treasury stock on October 1. What weighted average number of common shares should Grizzly use to compute basic EPS for Year 1?
+
+- 115,500
+  > This weights the 12,000 dividend shares from July 1. A stock dividend brings in no resources, so it is applied retroactively to the shares outstanding before it, as if it had occurred on January 1.
+- 120,000
+  > This is the number of shares outstanding at year-end (132,000 - 12,000). Basic EPS uses a weighted average, so the April shares count for nine months and the treasury shares are removed only for the last three.
+- [o] 120,750
+  > The 90,000 original shares, restated for the dividend, count as 99,000 for the full year; the 33,000 restated April shares count for nine months (24,750); and the treasury shares reduce the total by 12,000 × 3/12 (3,000).
+- 123,750
+  > This ignores the treasury stock purchase. Reacquired shares are no longer outstanding, so they reduce the weighted average from October 1.
+
+Restate every share outstanding before the stock dividend by 110%, and weight each block by the months it was outstanding:
+
+| Block | Shares after the dividend | Months | Weighted |
+|---|---:|---:|---:|
+| Original shares | 99,000 | 12 | 99,000 |
+| Issued April 1 | 33,000 | 9 | 24,750 |
+| Treasury stock, October 1 | (12,000) | 3 | (3,000) |
+| **Weighted average** | | | **120,750** |
+
+The treasury shares were bought after the dividend, so they need no restatement.
+
+</MultipleChoice>
 
 ## Diluted EPS {/* #diluted-eps */}
 
@@ -272,6 +315,23 @@ Options (treasury stock method): 15,000 - (15,000 × \$25 ÷ \$50) = 15,000 - 7,
 2. Add bonds: (\$800,000 + \$30,000) / (207,500 + 20,000) = \$830,000 / 227,500 = **\$3.65** (dilutive)
 
 **Diluted EPS = \$3.65**
+
+<MultipleChoice>
+
+Bear Co. reported net income of \$750,000 for Year 1 and had 300,000 weighted average common shares outstanding. It declared and paid \$30,000 of dividends on nonconvertible preferred stock. All year, Bear also had 20,000 stock options outstanding with an exercise price of \$30 and \$1,000,000 of 5% bonds, issued at face in an earlier year and convertible into 40,000 shares of common stock. Bear's common stock had an average market price of \$40 for Year 1 and closed the year at \$48. Bear's income tax rate is 25%. What amount should Bear report as diluted EPS for Year 1?
+
+- \$2.09
+  > This adds the 40,000 conversion shares but not the \$37,500 of after-tax interest that conversion would have saved. The if-converted method adjusts both the numerator and the denominator.
+- \$2.10
+  > This adds all 20,000 option shares. The treasury stock method assumes the \$600,000 of exercise proceeds buy back 15,000 shares at the average price, so only 5,000 net shares are added.
+- \$2.18
+  > This buys back shares at the \$48 year-end price instead of the \$40 average price, which adds 7,500 net shares instead of 5,000. The treasury stock method uses the average market price for the period.
+- [o] \$2.20
+  > (\$750,000 - \$30,000 + \$37,500) ÷ (300,000 + 5,000 + 40,000) = \$757,500 ÷ 345,000 = \$2.20.
+
+Basic EPS is (\$750,000 - \$30,000) ÷ 300,000 = \$2.40. The options add 5,000 net shares and nothing to income, and the bonds add \$37,500 of after-tax interest (\$1,000,000 × 5% × 0.75) and 40,000 shares, an incremental \$0.94 per share. Both are below \$2.40, so both are dilutive: \$757,500 ÷ 345,000 = \$2.196, which rounds to \$2.20.
+
+</MultipleChoice>
 
 ## EPS Disclosure Requirements {/* #eps-disclosure-requirements */}
 

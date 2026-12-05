@@ -80,6 +80,30 @@ Dr. Contributions with donor restrictions[r] 41,296
     Cr. Discount on pledges receivable[ca] 26,296
 ```
 
+<MultipleChoice>
+
+On December 31, Year 1, Kodiak Corp. made an unconditional promise to give Grizzly Wildlife Fund, a nongovernmental, not-for-profit entity, \$240,000 for a new visitor center, payable in three installments of \$80,000 each on December 31 of Years 2, 3, and 4. Grizzly expects to collect 95% of each installment and discounts pledges at 6%. Present value factors at 6% for three periods are:
+
+| Factor | Value |
+|---|---:|
+| Present value of an ordinary annuity of \$1 | 2.673012 |
+| Present value of an annuity due of \$1 | 2.833393 |
+
+What amount should Grizzly report as pledges receivable, net, in its December 31, Year 1, statement of financial position?
+
+- \$201,841
+  > This discounts the full installments (\$213,841) and then subtracts an undiscounted 5% allowance of \$12,000. The pledge is measured at the present value of the cash Grizzly expects to collect, so the 5% comes out before discounting.
+- [o] \$203,149
+  > Grizzly expects to collect \$76,000 (95% of \$80,000) at the end of each of the next three years: \$76,000 × 2.673012 = \$203,149.
+- \$213,841
+  > This discounts all \$240,000 of installments and ignores the 5% that Grizzly does not expect to collect.
+- \$215,338
+  > This uses the annuity due factor, as if the first installment were due at once. The first installment is due a year after the promise, so the ordinary annuity factor applies.
+
+An unconditional promise collected over several years is measured at the present value of the cash the NFP expects to receive. Grizzly expects \$228,000 in all (95% of \$240,000), worth \$203,149 today. On the face of the statement, Grizzly can show the \$240,000 face amount less an allowance of \$12,000 and a discount of \$24,851 (\$228,000 - \$203,149). The revenue is with donor restrictions, both for the visitor center and because the cash arrives in later years.
+
+</MultipleChoice>
+
 ### 2. Investments at Fair Value {/* #2-investments-at-fair-value */}
 
 NFPs report investments in debt securities, and in equity securities with readily determinable fair values, at fair value (ASC 958-320 and ASC 958-321). An NFP has no other comprehensive income, so the \$60,000 unrealized gain goes to investment return in the statement of activities. It is without donor restrictions because no donor restricted these investments.
@@ -106,6 +130,35 @@ Kodiak's promise contains both a **barrier** (accreditation by a set date) and a
 Dr. Contributions without donor restrictions[r] 60,000
     Cr. Refundable advance[l] 60,000
 ```
+
+<MultipleChoice>
+
+In Year 1, Bruin Community Foundation, a nongovernmental, not-for-profit entity, received two promises. Kodiak Corp. unconditionally promised \$50,000 for Bruin's literacy program, payable in March, Year 2, and Bruin expects to collect it in full. Panda Industries promised \$90,000 for general operations, payable only if Bruin opens a second reading center by June 30, Year 2, and any amount advanced must be returned if Bruin does not. Panda advanced \$30,000 in November, Year 1. At December 31, Year 1, the center was on schedule to open in May.
+
+What amount should Bruin report as contribution revenue from the two promises in its Year 1 statement of activities?
+
+- \$0
+  > This treats Kodiak's restricted pledge as if it were conditional. A restriction limits how the money may be used, but it does not delay recognition: an unconditional promise is revenue, with donor restrictions, when it is made.
+- \$30,000
+  > This records the cash Panda advanced and ignores Kodiak's pledge. The advance is a refundable advance, a liability, until the barrier is overcome, while Kodiak's pledge is revenue now even though the cash arrives in Year 2.
+- [o] \$50,000
+  > Kodiak's promise is unconditional, so it is revenue with donor restrictions in Year 1. Panda's promise has a barrier and a right of return, so none of it is revenue yet.
+- \$80,000
+  > This adds Panda's \$30,000 advance. Until Bruin opens the center, the advance is a liability, however likely it is that Bruin will succeed.
+
+Conditional and restricted are different things. Kodiak's pledge is unconditional and restricted: Bruin recognizes \$50,000 of contributions with donor restrictions now and releases them when it spends the money on the literacy program. Panda's promise is conditional: Bruin records the \$30,000 it received as a refundable advance, discloses Panda's conditional promise in the notes, and recognizes revenue only when the center opens.
+
+```journal
+Dr. Pledges receivable[a] 50,000
+    Cr. Contributions with donor restrictions[r] 50,000
+```
+
+```journal
+Dr. Cash[a] 30,000
+    Cr. Refundable advance[l] 30,000
+```
+
+</MultipleChoice>
 
 ### 5. Membership Dues Received in Advance {/* #5-membership-dues-received-in-advance */}
 
@@ -222,7 +275,7 @@ The notes describe the donor restrictions behind the \$518,704:
 
 ## Liquidity and Availability Note {/* #liquidity-and-availability-note */}
 
-The quantitative part of the note starts with **financial assets**, not total assets, so prepaid expenses and property never enter it. It then subtracts the financial assets that donors or the board have put out of reach for general expenditures within the next year.
+The quantitative part of the note starts with **financial assets**, not total assets, so prepaid expenses and property never enter it. It then subtracts the financial assets that are not available for general expenditures within the next year: those that donors or the board have put out of reach, and those that will not turn into cash within the year, such as a pledge installment due in a later year, whatever class of net assets they belong to. A board designation is subtracted even though it leaves the net assets without donor restrictions, because it is an internal limit on spending.
 
 | Financial assets at December 31, 2026 | Amount |
 |---|---:|
@@ -239,6 +292,35 @@ The quantitative part of the note starts with **financial assets**, not total as
 | **Financial assets available for general expenditures within one year** | **\$1,194,000** |
 
 The qualitative part explains the policy behind the numbers. Grizzly aims to keep financial assets available equal to at least six months of expenses, about \$640,000 (half of \$1,280,000), and it invests any excess in liquid securities. The note also says that the board could release its \$150,000 land reserve by a vote if Grizzly needed the money, which is why that amount is labeled a designation, not a restriction.
+
+<MultipleChoice>
+
+Bruin Community Foundation, a nongovernmental, not-for-profit entity, reports the following assets at December 31, Year 1:
+
+| Asset | Amount |
+|---|---:|
+| Cash and cash equivalents | \$180,000 |
+| Accounts receivable, due within 30 days | 40,000 |
+| Pledge receivable, due in Year 3 | 60,000 |
+| Investments of a donor's perpetual endowment | 500,000 |
+| Other marketable investments | 320,000 |
+| Prepaid expenses | 15,000 |
+| Land, buildings, and equipment, net | 900,000 |
+
+The board has designated \$100,000 of the other investments as a quasi-endowment. No endowment return has been appropriated for spending in Year 2. What amount should Bruin disclose as financial assets available to meet cash needs for general expenditures within one year of the balance sheet date?
+
+- [o] \$440,000
+  > Financial assets total \$1,100,000. Subtract the perpetual endowment (\$500,000), the pledge due in Year 3 (\$60,000), and the board's quasi-endowment (\$100,000).
+- \$455,000
+  > This adds the prepaid expenses. They are not financial assets: they will be used up, not turned into cash.
+- \$500,000
+  > This keeps the pledge due in Year 3. Bruin will not collect it within one year, so it cannot meet cash needs in that period.
+- \$540,000
+  > This keeps the board-designated investments. The designation leaves them in net assets without donor restrictions, but it is an internal limit, so the note subtracts them and may explain that the board could undo it.
+
+The note starts from financial assets: cash, receivables, pledges, and investments, \$1,100,000 in all. Prepaid expenses and property never enter it. It subtracts what donors or the board have put out of reach and what will not become cash within a year: \$1,100,000 - \$500,000 - \$60,000 - \$100,000 = \$440,000.
+
+</MultipleChoice>
 
 ---
 

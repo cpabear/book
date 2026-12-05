@@ -31,7 +31,7 @@ A **contra-asset** account has a credit balance, the opposite of an asset, and r
 
 ### Contra-Liabilities {/* #contra-liabilities */}
 
-A **contra-liability** account is less common. It has a debit balance and reduces the carrying amount of a related liability. The usual example is **Discount on Bonds Payable**, which arises when a company issues bonds for less than their face value. A discount on a note payable works the same way.
+A **contra-liability** account is less common. It has a debit balance and reduces the carrying amount of a related liability. The usual example is **Discount on Bonds Payable**, which arises when a company issues bonds for less than their face value. A discount on a note payable works the same way. A **Premium on Bonds Payable**, which arises when bonds are issued for more than their face value, is not a contra account: it has a credit balance and adds to the liability, so it is sometimes called an adjunct account.
 
 ### Equity {/* #equity */}
 
@@ -83,3 +83,20 @@ Each account type has a **normal balance**: the side (debit or credit) that incr
 :::
 
 This classification is the foundation for the rest of FAR. Once you know the type of every account in an entry, you know how each one increases and decreases and where it appears in the financial statements. That lets you reason through journal entries instead of memorizing them.
+
+<MultipleChoice>
+
+Which of the following accounts in Bear Co.'s trial balance is a contra account with a normal debit balance?
+
+- Accumulated depreciation
+  > Accumulated depreciation is a contra-asset. It reduces equipment and other assets, which have debit balances, so its own normal balance is a credit.
+- [o] Discount on bonds payable
+  > The discount is a contra-liability. It reduces bonds payable, which has a credit balance, so its own normal balance is a debit.
+- Allowance for credit losses
+  > The allowance is a contra-asset. It reduces accounts receivable, which has a debit balance, so its own normal balance is a credit.
+- Premium on bonds payable
+  > A premium adds to bonds payable rather than reducing it. It is an adjunct account with a credit balance, like the liability it belongs to.
+
+A contra account carries the opposite balance of the account it reduces. Contra-assets, such as accumulated depreciation and the allowance for credit losses, have credit balances. Contra-liabilities, such as a discount on bonds payable, and contra-equity accounts, such as treasury stock, have debit balances.
+
+</MultipleChoice>

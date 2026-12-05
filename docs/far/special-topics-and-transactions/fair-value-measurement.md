@@ -44,6 +44,31 @@ $$
 \text{Fair Value} = \$103 - \$1 \text{ (transport)} = \$102
 $$
 
+<MultipleChoice>
+
+Polar Co. holds 1,000 units of a commodity that trades in two active markets. Market X has the greatest volume and level of activity for the commodity, so it is Polar's principal market. Per unit, the two markets show:
+
+| | Market X | Market Y |
+|---|---:|---:|
+| Quoted price | \$50 | \$56 |
+| Transaction costs | 3 | 4 |
+| Transport costs | 2 | 1 |
+
+What is the fair value of Polar's 1,000 units at the measurement date?
+
+- \$45,000
+  > This deducts transaction costs as well as transport costs. Transaction costs belong to the sale, not to the commodity, so they are never deducted in measuring fair value.
+- \$47,000
+  > This deducts the \$3 transaction cost instead of the \$2 transport cost. It is the other way around: transport cost is deducted because location is a characteristic of the asset.
+- [o] \$48,000
+  > Fair value is the principal market's \$50 price less the \$2 cost to transport the commodity there, times 1,000 units.
+- \$55,000
+  > This uses Market Y, which would leave Polar more after all costs (\$51 a unit against \$45). But when a principal market exists, its price is used even if a better price is available elsewhere.
+
+Polar has a principal market, so it measures fair value there without looking for a better price: (\$50 - \$2) × 1,000 = \$48,000. The most advantageous market, chosen by comparing net proceeds after transaction and transport costs, matters only when there is no principal market. Even then, the fair value reported is that market's price less transport costs alone.
+
+</MultipleChoice>
+
 ---
 
 ## Highest and Best Use {/* #highest-and-best-use */}
@@ -145,6 +170,23 @@ Fair value disclosures tell users how much judgment sits behind the numbers. For
 Some measurements that look like fair value are outside ASC 820. Share-based payment awards (ASC 718) and lease classification and measurement (ASC 842) follow their own standards, and measurements such as net realizable value for inventory resemble fair value but are not fair value.
 
 For investments in certain funds without readily determinable fair values, such as hedge funds and private equity funds, an entity may use the fund's **net asset value (NAV) per share** as a practical expedient. Investments measured this way are **not** classified within the fair value hierarchy.
+
+<MultipleChoice>
+
+Kodiak Corp. measures the following investments at fair value at December 31, Year 1. Which measurement should Kodiak classify within Level 2 of the fair value hierarchy?
+
+- [o] A corporate bond that rarely trades, priced from yields on similar bonds
+  > The bond has no active market of its own, so it is priced from observable inputs other than a quoted price for the identical item: the yields of similar bonds that do trade. Those inputs are Level 2.
+- Listed common stock, at its unadjusted closing price on the exchange
+  > An unadjusted quoted price for the identical security in an active market that Kodiak can access is a Level 1 input.
+- Shares of a private company, valued with Kodiak's own cash flow forecasts
+  > Kodiak's forecasts are unobservable inputs, and they are significant to the measurement, so the whole measurement is Level 3.
+- An interest in a hedge fund, at the fund's net asset value per share
+  > An investment measured at NAV per share as a practical expedient is not classified within the hierarchy at all.
+
+The inputs, not the valuation technique, decide the level, and the whole measurement takes the level of the lowest-level input that is significant to it. A quoted price for the identical item in an active market is Level 1; observable inputs such as prices of similar items or market yields are Level 2; the entity's own assumptions are Level 3. Pricing the bond from similar bonds' yields (matrix pricing) uses only observable market data, so it is Level 2.
+
+</MultipleChoice>
 
 ---
 

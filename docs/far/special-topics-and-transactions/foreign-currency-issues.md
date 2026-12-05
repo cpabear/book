@@ -117,6 +117,38 @@ Foreign currency **transaction** gains and losses are reported in **net income**
 
 :::
 
+<MultipleChoice>
+
+On November 15, Year 1, Bear Co., whose functional currency is the U.S. dollar, bought equipment from a supplier in Germany for €200,000, payable on February 15, Year 2. Bear depreciates the equipment straight-line over 10 years. The spot rates for the euro were:
+
+| Date | Dollars per euro |
+|---|---:|
+| November 15, Year 1 | \$1.10 |
+| December 31, Year 1 | 1.14 |
+| February 15, Year 2 | 1.08 |
+
+Bear paid the supplier on February 15, Year 2. What amount should Bear report as a foreign currency transaction gain or loss in its Year 2 income statement?
+
+- \$4,000 gain
+  > This compares the payment with the \$220,000 recorded on November 15, which is the net effect over the payable's whole life. Bear already remeasured the payable to \$228,000 at December 31, Year 1, so the Year 2 effect is measured from that amount.
+- \$8,000 loss
+  > This is the Year 1 effect: the euro strengthened from \$1.10 to \$1.14 by year-end, so the payable rose by \$8,000 and Bear reported a loss in Year 1. The question asks about Year 2.
+- \$12,000 loss
+  > This gets the direction backward. The euro weakened during Year 2, so Bear needed fewer dollars to settle its euro debt. A weaker foreign currency means a gain on a payable and a loss only on a receivable.
+- [o] \$12,000 gain
+  > Bear carried the payable at \$228,000 (€200,000 × \$1.14) at December 31, Year 1, and settled it for \$216,000 (€200,000 × \$1.08), a \$12,000 gain.
+
+The equipment is a nonmonetary item: it is recorded once, at \$220,000 (€200,000 × \$1.10), and stays at that cost, and its depreciation does not affect the answer. Only the payable is exposed to rate changes. At December 31, Year 1, Bear remeasures it to \$228,000 and reports an \$8,000 loss in Year 1. In Year 2, the gain runs from the last balance sheet rate to the settlement rate: €200,000 × (\$1.14 - \$1.08) = \$12,000, reported in net income.
+
+```journal
+Feb 15, Year 2
+Dr. Accounts payable[l] 228,000
+    Cr. Cash[a] 216,000
+    Cr. Foreign currency gain[g] 12,000
+```
+
+</MultipleChoice>
+
 ---
 
 ## Looking Ahead to BAR: Hedging and Translation {/* #looking-ahead-to-bar-hedging-and-translation */}

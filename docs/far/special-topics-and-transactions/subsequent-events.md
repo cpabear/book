@@ -93,6 +93,23 @@ Two customer bankruptcies after year-end can be treated differently. Ask **why**
 
 The stock dividend is the one Type II event that changes a number in the statements. EPS for all periods presented is computed using the new share count, because a stock dividend or split changes the number of shares without changing the company's resources.
 
+<MultipleChoice>
+
+Grizzly Inc.'s financial statements for the year ended December 31, Year 1, were issued on March 5, Year 2. Which of the following events in February, Year 2, should Grizzly recognize in its Year 1 financial statements?
+
+- The issuance of bonds to finance a new production line
+  > Issuing debt after year-end is a new financing transaction. It tells Grizzly nothing about conditions at December 31, Year 1, so it is disclosed if material and not recognized.
+- [o] The settlement of a lawsuit over a Year 1 product injury
+  > The injury happened before year-end, so the obligation existed at the balance sheet date. The settlement is better evidence of its amount, and Grizzly adjusts its Year 1 accrual to the settlement.
+- A decline in the fair value of its equity investments
+  > The decline reflects market conditions after year-end. The investments stay at their December 31, Year 1, fair value, and Grizzly discloses a significant decline.
+- A customer's bankruptcy caused by a February warehouse fire
+  > The customer could pay at year-end; it failed because of a fire after the balance sheet date. Grizzly discloses the loss if it is material but does not adjust its Year 1 receivables.
+
+A subsequent event is recognized when it gives more evidence about a condition that existed at the balance sheet date. It is not recognized, though it is disclosed if leaving it out would make the statements misleading, when the condition arose after that date. Ask when the cause arose: the product injury in Year 1 is the only one of the four that existed at December 31, Year 1. The bond issue, the market decline, and the fire are new developments of Year 2.
+
+</MultipleChoice>
+
 ---
 
 ## Reissued and Revised Financial Statements {/* #reissued-and-revised-financial-statements */}

@@ -40,6 +40,23 @@ What makes a rollforward evidence rather than arithmetic is where each part come
 
 Two cautions. First, a journal total is not always a rollforward line. The cash receipts journal includes cash sales, loan proceeds, and proceeds from selling assets along with collections from customers, and only the collections reduce receivables. Second, solving for a missing amount, such as cash collected as the figure that makes the column foot, is a way to answer an exam question when a fact is withheld. It is not a review procedure. A rollforward that solves for one of its lines agrees with the ledger by construction, so it proves nothing about that line.
 
+<MultipleChoice>
+
+Grizzly Inc.'s accounts payable were \$60,000 at January 1, Year 2. For Year 2, the purchases journal shows \$400,000 of purchases on account, and the debit memo register shows \$5,000 of goods returned to vendors. The cash disbursements journal totals \$450,000: \$380,000 paid to vendors on account, \$50,000 of payroll, and \$20,000 paid to a dealer for equipment bought for cash. What balance of accounts payable at December 31, Year 2, do these sources support?
+
+- \$5,000
+  > This subtracts the whole cash disbursements journal. Payroll and the cash purchase of equipment never passed through accounts payable, so only the \$380,000 paid on account reduces it.
+- \$55,000
+  > This takes payroll out of the disbursements but still subtracts the \$20,000 equipment payment. The equipment was bought for cash, with no payable, so its payment is not a rollforward line.
+- [o] \$75,000
+  > \$60,000 + \$400,000 of purchases on account - \$380,000 of payments on account - \$5,000 of returns.
+- \$80,000
+  > This leaves out the returns. A debit memo for goods sent back reduces what Grizzly owes its vendors.
+
+Each rollforward line comes from its own source, and a journal total is split into the parts that touch the account: \$60,000 + \$400,000 - \$380,000 - \$5,000 = \$75,000. Grizzly then compares the \$75,000 with the ledger. If the two differ, the difference is where the investigation starts, not a figure to plug.
+
+</MultipleChoice>
+
 ### Reconciling a Subledger to the General Ledger {/* #reconciling-a-subledger-to-the-general-ledger */}
 
 A **subledger** holds the detail behind a **control account** in the general ledger: one balance per customer, inventory item, asset, or vendor. In an integrated system the same transaction posts to both, so differences come from a short list of places: a manual journal entry posted directly to the control account, a transaction in the subledger that never reached the ledger (a void, a failed interface batch), a posting to the wrong ledger account, or two reports run as of different dates.
@@ -49,6 +66,31 @@ Prepare the reconciliation in two halves, the way a bank reconciliation is prepa
 Cub Co.'s receivables subledger totals \$50,000, and its general ledger shows \$51,000. A \$1,500 credit memo was entered in the subledger but never posted to the ledger, and a \$500 invoice was keyed into the subledger twice. The corrected ledger is \$49,500 (\$51,000 - \$1,500), and so is the corrected subledger (\$50,000 - \$500). Only the credit memo needs a journal entry; the duplicate invoice is deleted from the subledger.
 
 Agreement is not proof. If a transaction is missing from both records, or both put it in the wrong period, the two agree and are both wrong. That is why each reconciliation is paired with evidence from outside the books: the bank statement, the physical count, vendor statements, shipping and receiving records around year-end, and, for payables, a search for unrecorded liabilities.
+
+<MultipleChoice>
+
+At December 31, Year 2, Panda Industries' receivables control account shows \$87,600, and its customer subledger totals \$84,900. A review traces the difference to three items:
+
+| Item | Amount |
+|---|---:|
+| Customer payment applied in the subledger but credited to sales revenue in the ledger | \$2,100 |
+| Approved credit memo entered in the subledger; its posting to the ledger failed | 1,500 |
+| Invoice entered twice in the subledger and once in the ledger | 900 |
+
+What amount should Panda report as accounts receivable, before the allowance for credit losses, in its December 31, Year 2, balance sheet?
+
+- \$83,100
+  > This also takes the duplicate invoice out of the ledger. The ledger recorded that invoice once, correctly, so the duplicate is deleted from the subledger, with no ledger entry.
+- [o] \$84,000
+  > The ledger falls by the misposted payment and the unposted credit memo (\$87,600 - \$2,100 - \$1,500), and the subledger by the duplicate invoice (\$84,900 - \$900). Both reach \$84,000.
+- \$84,900
+  > This accepts the subledger as it stands. It still counts the duplicated invoice, an error on the subledger's side.
+- \$85,500
+  > This reverses the credit memo in the subledger to make the records agree, instead of posting it to the ledger. Both records would then show \$85,500, and both would be wrong, because the customer is entitled to the credit.
+
+Correct each half for its own errors. The ledger is wrong on the payment and the credit memo, so it needs entries: debit sales revenue \$2,100 and sales returns and allowances \$1,500, and credit accounts receivable \$3,600, which brings it to \$84,000. The subledger is wrong on the duplicate, which is deleted there, bringing it to \$84,000 too.
+
+</MultipleChoice>
 
 ### Classifying a Difference {/* #classifying-a-difference */}
 
@@ -63,6 +105,23 @@ Once a reconciling item is traced to its source, it falls into one of four kinds
 | No explanation yet | Unexplained difference | Investigate until it fits another row; weigh materiality and what it says about controls | Not until explained |
 
 One refinement matters for fixed assets and other accounts where the ledger takes amounts from the subledger. If depreciation is computed in the fixed asset register and posted to the ledger, an error in the register's cost flows into the ledger's depreciation. Correct the subledger first, then check what the ledger took from it.
+
+<MultipleChoice>
+
+During its December 31, Year 2, reconciliations, Polar Co. traces four differences to their sources. Which of them requires an entry in Polar's general ledger?
+
+- A deposit made December 31 that the bank credited January 2
+  > This is a deposit in transit. Polar's books and the bank are both right, caught up at different times, so Polar lists it and confirms that it clears, with no entry.
+- An invoice keyed twice in the subledger but once in the ledger
+  > This is a subledger error. The ledger is right, so Polar deletes the duplicate from the subledger, with no ledger entry.
+- A customer's confirmation omitting Polar's December 30 credit memo
+  > The customer has not yet recorded a valid credit memo that Polar recorded correctly. The difference is in an outside record and clears when the customer catches up; Polar's books need nothing.
+- [o] A December 31 sale, FOB shipping point, recorded in January
+  > Control passed to the customer when the goods shipped on December 31, so the sale and the receivable belong in Year 2. The ledger has them in the wrong period, so Polar records them at December 31, with the cost of goods sold.
+
+Classify each difference before deciding on a response. Errors in the general ledger, and timing differences where the ledger's cutoff is wrong, need ledger entries. Errors in the subledger or in an outside record, and timing differences where both records are right, do not.
+
+</MultipleChoice>
 
 ### Investigating an Unexplained Difference {/* #investigating-an-unexplained-difference */}
 
@@ -151,6 +210,43 @@ Dr. Accounts payable[l] 540
 ```
 
 The ledger now shows \$50,000, the adjusted cash balance. The debit to receivables must post to Panda's account in the subledger too, or next month's receivables reconciliation will be off by \$1,850. Had the staff entry been booked instead, cash would have been understated by \$1,900, the stale check and the bank error, and December's reconciliation would not have balanced when the bank reversed the \$700.
+
+<MultipleChoice>
+
+Panda Industries' bank statement shows a balance of \$41,200 at December 31, Year 1, and its general ledger shows \$38,950. Panda has recorded none of the bank's charges or collections. The reconciliation turns up the following:
+
+| Item | Amount |
+|---|---:|
+| Deposit recorded December 31, credited by the bank January 2 | \$3,600 |
+| Checks written in December that have not cleared | 5,300 |
+| Check 501, carried on November's outstanding check list, which cleared in December | 1,100 |
+| Another bank customer's check charged to Panda's account in error | 400 |
+| Note receivable collected by the bank for Panda | 2,000 |
+| Customer's check returned for insufficient funds | 1,015 |
+| Bank service charge | 35 |
+
+What amount should Panda report as cash in its December 31, Year 1, balance sheet?
+
+- \$38,800
+  > This subtracts check 501 as if it were still outstanding. It cleared in December, so the bank balance already reflects it, and subtracting it again counts it twice.
+- \$39,500
+  > This ignores the bank's error. The \$400 charge belongs to another customer, so it is added back to the balance per bank, and Panda asks the bank to reverse it.
+- [o] \$39,900
+  > Bank side: \$41,200 + \$3,600 - \$5,300 + \$400 = \$39,900. Book side: \$38,950 + \$2,000 - \$1,015 - \$35 = \$39,900.
+- \$40,915
+  > This leaves out the returned check. The customer's payment was never collected, so the \$1,015 comes out of cash and goes back to accounts receivable.
+
+Both sides reach \$39,900. Only the book-side items are recorded; the deposit in transit, the outstanding checks, and the bank error are fixed on the bank side or clear on their own.
+
+```journal
+Dec 31, Year 1
+Dr. Cash[a] 950
+Dr. Accounts receivable[a] 1,015
+Dr. Bank service charge expense[x] 35
+    Cr. Note receivable[a] 2,000
+```
+
+</MultipleChoice>
 
 ---
 
@@ -279,6 +375,29 @@ Dr. Credit loss expense[x] 9,100
 
 Polar reports receivables of \$227,000 less an allowance of \$8,100, or \$218,900 net. The staff's proposals would have charged \$18,400 to credit loss expense (\$8,800 plus the \$9,600 write-off), left the \$600 unsupported revenue in place, and missed the December 31 sale.
 
+<MultipleChoice>
+
+Polar Co.'s allowance for credit losses had a credit balance of \$9,000 at January 1, Year 2. During Year 2, Polar wrote off \$12,000 of accounts, and it reinstated and collected a \$2,000 account that it had written off in Year 1. At December 31, Year 2, the staff's aging, as run, calls for an allowance of \$12,500. A review finds that the aging lists a \$5,000 invoice more than 90 days past due twice; Polar's expected loss rate for that bucket is 30%. What amount should Polar report as credit loss expense for Year 2?
+
+- [o] \$12,000
+  > The corrected aging requires \$11,000 (\$12,500 - 30% of \$5,000). Before adjustment, the allowance has a \$1,000 debit balance (\$9,000 - \$12,000 + \$2,000), so the expense is \$12,000.
+- \$13,500
+  > This uses the aging as run. The duplicate invoice adds \$1,500 (30% of \$5,000) to the required allowance, so the allowance must be computed on the corrected aging.
+- \$14,000
+  > This leaves out the recovery. Reinstating the account credits the allowance by \$2,000, which reduces the expense needed to reach the required balance.
+- \$16,000
+  > This subtracts the recovery as if it were another write-off. Reinstating a written-off account debits receivables and credits the allowance, so it increases the allowance.
+
+Roll the allowance forward first: \$9,000 - \$12,000 of write-offs + \$2,000 reinstated = a \$1,000 debit balance before adjustment. The required balance comes from the corrected aging, \$12,500 - \$1,500 = \$11,000. Reaching an \$11,000 credit from a \$1,000 debit takes \$12,000 of expense.
+
+```journal
+Dec 31, Year 2
+Dr. Credit loss expense[x] 12,000
+    Cr. Allowance for credit losses[ca] 12,000
+```
+
+</MultipleChoice>
+
 ---
 
 ## Exercise 3: Kodiak Partners (Inventory) {/* #exercise-3-kodiak-partners-inventory */}
@@ -383,6 +502,35 @@ Dr. Cost of goods sold[x] 1,800
 ```
 
 Total cost of goods sold is \$1,420,500. The staff's entry would have overstated it by \$14,500, understated inventory by \$11,000, and left liabilities overstated by a net \$3,500: \$7,000 too much in payables for the return and the lanterns, and \$3,500 too little for the backpacks.
+
+<MultipleChoice>
+
+Kodiak Partners counted its warehouse on December 31, Year 2, and priced the count, as tagged, at \$180,000. The count included \$6,000 of goods Kodiak holds on consignment for a supplier. It did not include \$9,000 of Kodiak's goods out on consignment at a retailer or \$4,000 of goods Kodiak bought FOB shipping point that were in transit at year-end. Kodiak's perpetual records, which agree with the ledger and include the goods in transit, show \$191,300. They are correct except that a \$2,500 return of defective goods to a vendor on December 20 was never recorded. What amount should Kodiak record as inventory shrinkage for Year 2?
+
+- [o] \$1,800
+  > Owned goods are \$187,000 (\$180,000 - \$6,000 + \$9,000 + \$4,000), and the corrected records are \$188,800 (\$191,300 - \$2,500). The \$1,800 left over is shrinkage.
+- \$4,300
+  > This adjusts the count but not the records. The unrecorded return is a recording error with its own entry against the vendor's payable, not goods that went missing.
+- \$5,800
+  > This leaves out the goods in transit. Kodiak bought them FOB shipping point, so it owned them from the moment they shipped.
+- \$10,800
+  > This leaves out the goods at the retailer. A consignor keeps ownership of consigned goods until the consignee sells them.
+
+First adjust the count to the goods Kodiak owns: remove the supplier's consigned goods and add Kodiak's goods at the retailer and in transit, for \$187,000. Then correct the records for their own error, the unrecorded return, for \$188,800. Only the residual, \$1,800, is shrinkage.
+
+```journal
+Dec 31, Year 2
+Dr. Accounts payable[l] 2,500
+    Cr. Inventory[a] 2,500
+```
+
+```journal
+Dec 31, Year 2
+Dr. Cost of goods sold[x] 1,800
+    Cr. Inventory[a] 1,800
+```
+
+</MultipleChoice>
 
 ---
 
@@ -507,6 +655,29 @@ Dr. Depreciation expense[x] 250
 
 The staff's plan to update the register to agree with the ledger would have put the scrapped forklift back into the register and forced the other differences onto assets without knowing which ones they belong to. A subledger is corrected item by item from source documents, never forced to a total.
 
+<MultipleChoice>
+
+On April 30, Year 2, Grizzly Inc. sold a machine for \$9,000 cash. The machine cost \$48,000, and its accumulated depreciation was \$36,000 at January 1, Year 2. Grizzly depreciates it straight-line at \$6,000 a year, from the month an asset is placed in service through the month it is sold, and depreciation for January through April was posted to the ledger. The disposal entry removed \$36,000 of accumulated depreciation and recorded a \$3,000 loss. What amount, if any, should Grizzly report as a loss on the sale in its Year 2 income statement?
+
+- \$0
+  > This takes a half year of depreciation (\$3,000), as a half-year convention would. Grizzly depreciates through the month of sale, so the machine gets four months, or \$2,000.
+- [o] \$1,000
+  > Accumulated depreciation at the sale date is \$38,000 (\$36,000 + \$6,000 × 4/12), so the book value is \$10,000, and selling for \$9,000 produces a \$1,000 loss.
+- \$1,500
+  > This stops depreciation at the end of March. Grizzly's policy includes the month of sale, so April's \$500 belongs in accumulated depreciation too.
+- \$3,000
+  > This is the loss the ledger recorded. The disposal entry removed only the January 1 balance of accumulated depreciation, though \$2,000 more had been posted for January through April.
+
+At the sale date the machine's accumulated depreciation is \$38,000 and its book value \$10,000, so the loss is \$1,000. The ledger's disposal entry left \$2,000 in accumulated depreciation for a machine Grizzly no longer owns and overstated the loss by the same amount. One entry fixes both:
+
+```journal
+Dec 31, Year 2
+Dr. Accumulated depreciation[ca] 2,000
+    Cr. Loss on sale of equipment[lo] 2,000
+```
+
+</MultipleChoice>
+
 ---
 
 ## Exercise 5: Grizzly Inc. (Payables and Accrued Liabilities) {/* #exercise-5-grizzly-inc-payables-and-accrued-liabilities */}
@@ -623,6 +794,40 @@ Dr. Legal fees expense[x] 9,500
 ```
 
 The staff's version would have left total liabilities understated by only \$5,200 (\$551,100 against \$556,300), a small net figure built from errors of \$2,400 to \$9,500 running in both directions. As with fixed assets, the net is not the test; each item is.
+
+<MultipleChoice>
+
+Bear Co.'s search for unrecorded liabilities at December 31, Year 1, turns up the following items. None was recorded in Year 1 unless its description says so.
+
+| Item | Amount |
+|---|---:|
+| Goods shipped FOB destination December 29 and received January 3 | \$7,000 |
+| Electricity used in December, billed January 8 | 1,800 |
+| Supplies received December 30; the invoice was posted in December to another vendor's account | 4,200 |
+| Inventory received December 31, with no invoice yet | 5,500 |
+| Consulting services performed January 2 to 9, billed January 10 | 3,000 |
+
+What total amount should Bear add to its liabilities at December 31, Year 1?
+
+- [o] \$7,300
+  > The December electricity (\$1,800) and the inventory received on December 31 (\$5,500) are Year 1 obligations that are missing from the books.
+- \$10,300
+  > This adds the January consulting. The services were performed in Year 2, so they are a Year 2 expense, even though the bill arrived while the search was under way.
+- \$11,500
+  > This adds the \$4,200 supplies invoice, which is already recorded, though in the wrong vendor's account. That is a subledger error, fixed by moving the invoice; recording it again would count it twice.
+- \$14,300
+  > This adds the goods shipped FOB destination. Title passed when they arrived on January 3, so they are a Year 2 purchase.
+
+A liability belongs in Year 1 when Bear received the goods or services, or took title to them, by December 31, whenever the invoice arrives. That covers the electricity and the inventory received on December 31, a goods-received-not-invoiced accrual: \$1,800 + \$5,500 = \$7,300.
+
+```journal
+Dec 31, Year 1
+Dr. Utilities expense[x] 1,800
+Dr. Inventory[a] 5,500
+    Cr. Accrued liabilities[l] 7,300
+```
+
+</MultipleChoice>
 
 ---
 
