@@ -23,6 +23,23 @@ A **gift** is any transfer of property, including money, for less than adequate 
 
 A donor must file Form 709 for any year in which gifts to any one donee (other than a U.S. citizen spouse) exceed the annual exclusion, the donor gives any **future interest**, or the donor and spouse elect to split gifts.
 
+<MultipleChoice>
+
+In 2026, Morgan sells land worth \$200,000 to her son for \$120,000. She also transfers \$100,000 to a revocable trust for her daughter, and she opens a joint bank account with her nephew, depositing \$50,000 of her own money; during 2026 the nephew withdraws \$15,000 for his own use. Morgan makes no other transfers. The annual exclusion for 2026 is \$19,000. What amount of taxable gifts does Morgan make in 2026?
+
+- [o] \$61,000
+  > The land sale is a gift of the \$80,000 by which the land's value exceeds the price, and \$61,000 of it is taxable after the \$19,000 exclusion. The trust transfer is not yet complete, and the nephew's withdrawal is covered by his exclusion.
+- \$92,000
+  > This treats the whole \$50,000 deposit as a gift to the nephew. A deposit to a joint account is a gift only when the other owner withdraws funds for his own use, here \$15,000.
+- \$142,000
+  > This counts the transfer to the revocable trust. A gift is complete only when the donor gives up dominion and control, and Morgan can still revoke the trust.
+- \$181,000
+  > This treats the land's full \$200,000 value as a gift. Morgan received \$120,000 for it, so only the \$80,000 difference is a gift.
+
+A bargain sale is part sale and part gift: the gift to the son is \$200,000 - \$120,000 = \$80,000, and after the \$19,000 annual exclusion, \$61,000 is taxable. The revocable trust is not a completed gift, because Morgan keeps the power to take the money back; it becomes a gift when she gives up that power or the trust distributes to her daughter. The joint account produces a gift only as the nephew withdraws money for himself, and his \$15,000 is within his own \$19,000 exclusion.
+
+</MultipleChoice>
+
 ---
 
 ## Exclusions {/* #exclusions */}
@@ -32,6 +49,23 @@ A donor must file Form 709 for any year in which gifts to any one donee (other t
 The **annual exclusion** lets a donor give a set amount to **each** donee every year without using any of the lifetime exclusion or filing a return. It is **\$19,000 for 2026** (the same as 2025) and **\$20,000 for 2027**, and it is indexed for inflation. There is no limit on the number of donees.
 
 The exclusion is available only for gifts of a **present interest**, meaning the donee has an immediate right to use, possess, or enjoy the property. A **future interest**, such as a remainder interest in a trust, gets no annual exclusion. A gift in trust can be made a present interest by giving the beneficiary a temporary right to withdraw each contribution (a "Crummey" power). Contributions to a 529 education savings plan qualify, and a donor can elect to spread a large 529 contribution over 5 years, using 5 years of annual exclusions at once.
+
+<MultipleChoice>
+
+In 2026, Dana contributes \$95,000 to a 529 plan for her grandson and elects to treat the contribution as made ratably over 5 years. Also in 2026, she gives the grandson \$10,000 of cash for his birthday and transfers \$50,000 to an irrevocable trust that will accumulate its income for 10 years and then distribute everything to her niece. The niece has no right to withdraw anything before then. The annual exclusion for 2026 is \$19,000. What amount of taxable gifts does Dana make in 2026?
+
+- \$41,000
+  > This gives the trust gift an annual exclusion. The niece cannot use or enjoy the property for 10 years, so the gift is a future interest, which gets no exclusion.
+- \$50,000
+  > This lets the birthday gift escape tax, as if it had an exclusion of its own. The 529 election already uses the grandson's \$19,000 exclusion for 2026, so the \$10,000 is fully taxable.
+- [o] \$60,000
+  > The election treats \$19,000 of the 529 contribution as given in each of 5 years, and the 2026 exclusion covers it. The \$10,000 birthday gift and the \$50,000 future-interest gift are fully taxable.
+- \$136,000
+  > This ignores the 5-year election and treats all \$95,000 as a 2026 gift to the grandson: \$105,000 less one \$19,000 exclusion, plus the \$50,000 trust gift.
+
+The 5-year election spreads the \$95,000 contribution evenly over 2026 through 2030, so \$19,000 is a gift to the grandson in each year. In 2026 that uses his entire annual exclusion, leaving the \$10,000 birthday gift taxable. The trust gift is a future interest because the niece has no present right to use the property, so it gets no exclusion; a Crummey withdrawal power would have changed that. Taxable gifts are \$10,000 + \$50,000 = \$60,000.
+
+</MultipleChoice>
 
 ### Gift Splitting {/* #gift-splitting */}
 
@@ -51,6 +85,23 @@ The tuition and medical exclusions require **direct payment** to the school or p
 
 Contributions to a political organization are also not subject to gift tax.
 
+<MultipleChoice>
+
+In 2026, Sam pays these amounts for his grandson: \$40,000 of tuition paid directly to the grandson's university, \$30,000 for room and board also paid directly to the university, and \$30,000 paid directly to a hospital for the grandson's surgery. Sam also writes the grandson a \$25,000 check, which the grandson uses to buy textbooks and a laptop for school. Sam is not married and makes no other gifts. The annual exclusion for 2026 is \$19,000. What amount of taxable gifts does Sam make in 2026?
+
+- \$0
+  > This excludes every payment. Only tuition paid to the school and medical care paid to the provider are excluded; the room and board and the check are gifts.
+- \$6,000
+  > This excludes the room and board as if it were tuition. The tuition exclusion covers tuition only, not room, board, or books.
+- \$11,000
+  > This excludes the check because the grandson spent it on school costs. The exclusion requires payment directly to the school, and only for tuition.
+- [o] \$36,000
+  > The room and board (\$30,000) and the check (\$25,000) are gifts totaling \$55,000, and one \$19,000 annual exclusion leaves \$36,000 taxable.
+
+The \$40,000 of tuition and the \$30,000 hospital bill are not gifts, because Sam paid them directly to the university and the provider. Room and board is not tuition, even when paid to the school, and the check is a gift to the grandson whatever he buys with it. Those two total \$55,000, and the grandson's \$19,000 annual exclusion leaves \$36,000 of taxable gifts. The planning lesson is to pay tuition and medical bills directly to the school or provider and to keep other support within the annual exclusion.
+
+</MultipleChoice>
+
 ---
 
 ## Deductions {/* #deductions */}
@@ -63,6 +114,23 @@ Gifts to a spouse who is a **U.S. citizen** qualify for an **unlimited marital d
 |---|---|
 | **U.S. citizen** | Unlimited marital deduction |
 | **Not a U.S. citizen** | No marital deduction, but a much larger annual exclusion (\$194,000 for 2026 and \$201,000 for 2027, indexed) |
+
+<MultipleChoice>
+
+In 2026, Sam gives \$250,000 of cash to his wife, Kim, who is not a U.S. citizen, and \$30,000 of cash to his mother. He makes no other gifts. For 2026, the annual exclusion is \$19,000, and the annual exclusion for gifts to a spouse who is not a U.S. citizen is \$194,000. What amount of taxable gifts does Sam make in 2026?
+
+- \$11,000
+  > This gives the gift to Kim the unlimited marital deduction. A spouse who is not a U.S. citizen gets a larger annual exclusion instead of the marital deduction.
+- [o] \$67,000
+  > The gift to Kim is taxable to the extent it exceeds \$194,000 (\$56,000), and the gift to the mother to the extent it exceeds \$19,000 (\$11,000).
+- \$86,000
+  > This gives the mother's gift no exclusion, as if the gift to Kim had used up Sam's exclusion. The annual exclusion is allowed separately for each donee.
+- \$242,000
+  > This applies the regular \$19,000 exclusion to the gift to Kim. A gift to a spouse who is not a U.S. citizen gets the larger \$194,000 exclusion.
+
+The marital deduction is allowed only for a spouse who is a U.S. citizen, because property given to a noncitizen spouse could leave the U.S. transfer tax system. In its place, gifts to a noncitizen spouse get an annual exclusion of \$194,000 for 2026, so \$250,000 - \$194,000 = \$56,000 is taxable. The gift to Sam's mother gets the ordinary \$19,000 exclusion, leaving \$11,000. Taxable gifts total \$67,000. Spreading the gifts to Kim over two years would have kept them within the exclusion.
+
+</MultipleChoice>
 
 ### Charitable Deduction {/* #charitable-deduction */}
 
@@ -94,7 +162,26 @@ flowchart TD
 | **Adjusted taxable gifts** | Taxable gifts made after 1976, added to the taxable estate to compute the estate tax |
 | **Portability** | An estate can elect on a timely estate tax return to pass the deceased spouse's unused exclusion (DSUE) to the surviving spouse, who can use it for gifts or at death |
 
+**How portability works.** The deceased spousal unused exclusion (DSUE) amount is the lesser of the basic exclusion amount in effect at the first spouse's death or the part of that spouse's exclusion that the taxable estate and adjusted taxable gifts did not use. It is fixed at that death and is not indexed afterward. The surviving spouse adds it to the survivor's own basic exclusion amount and uses it first, for lifetime gifts or at death. Only the DSUE amount of the most recently deceased spouse counts.
+
 The generation-skipping transfer (GST) tax, a separate 40% tax on transfers to grandchildren and more remote descendants, has its own exemption, equal to the basic exclusion amount (\$15,000,000 for 2026 and \$15,480,000 for 2027).
+
+<MultipleChoice>
+
+Pat's husband died in 2025, when the basic exclusion amount was \$13,990,000. His taxable estate and adjusted taxable gifts totaled \$5,990,000, and his executor elected portability on a timely estate tax return. Pat has not remarried and made no taxable gifts before 2026. In 2026, she makes \$25,000,000 of taxable gifts. Her basic exclusion amount for 2026 is \$15,000,000, and the gift tax rate on cumulative transfers above \$1,000,000 is 40%. What amount of gift tax does Pat owe for 2026?
+
+- \$0
+  > This adds her husband's full \$13,990,000 exclusion to her own. Only the part he did not use, the \$8,000,000 DSUE amount, carries over to Pat.
+- \$396,000
+  > This measures the DSUE amount with the 2026 exclusion (\$15,000,000 - \$5,990,000). The DSUE amount is fixed at the husband's death, using the \$13,990,000 exclusion then in effect.
+- [o] \$800,000
+  > Pat's exclusion is her own \$15,000,000 plus the \$8,000,000 DSUE amount, and the \$2,000,000 by which her gifts exceed \$23,000,000 is taxed at 40%.
+- \$4,000,000
+  > This ignores the DSUE amount. Because the executor elected portability, Pat adds her husband's unused exclusion to her own.
+
+The husband's DSUE amount is \$13,990,000 - \$5,990,000 = \$8,000,000, fixed at his death. Pat's applicable exclusion for 2026 is \$15,000,000 + \$8,000,000 = \$23,000,000, which shelters all but \$2,000,000 of her \$25,000,000 of gifts. Because her cumulative gifts are far above \$1,000,000, the excess is taxed at 40%: \$800,000. Without the portability election, the \$8,000,000 of unused exclusion would have been lost, costing Pat \$3,200,000 more in gift tax.
+
+</MultipleChoice>
 
 ---
 
@@ -185,12 +272,29 @@ The tentative tax on all \$16,000,000 of taxable gifts is \$6,345,800, and on th
 
 ### Giving Appreciated Property {/* #giving-appreciated-property */}
 
-A donee's basis in gifted property is generally the donor's **carryover basis**, increased by the part of any gift tax paid that is attributable to the appreciation. A gift therefore moves the property's **future growth** out of the donor's estate, but the built-in gain moves with it. Property held until death gets a different result: the heir's basis becomes FMV at death, and the built-in gain is never taxed.
+A donee's basis in gifted property is generally the donor's **carryover basis**, increased by the part of any gift tax paid that is attributable to the appreciation: gift tax paid × net appreciation (FMV less the donor's basis) ÷ the amount of the gift (its FMV less the annual exclusion and any marital or charitable deduction). A gift therefore moves the property's **future growth** out of the donor's estate, but the built-in gain moves with it. Property held until death gets a different result: the heir's basis becomes FMV at death, and the built-in gain is never taxed.
 
 That trade-off drives the planning:
 
 - If the donor's estate is likely to exceed the exclusion, a gift of appreciating property can save estate tax at 40% on all future growth.
 - If the donor's estate will stay under the basic exclusion amount, there is no estate tax to save, and holding low-basis property until death usually saves more, because the heirs get a stepped-up basis.
+
+<MultipleChoice>
+
+In 2026, Morgan gives her daughter stock with an FMV of \$1,000,000 and an adjusted basis of \$400,000. Morgan used her entire basic exclusion amount on earlier gifts, so after the \$19,000 annual exclusion she pays gift tax of \$392,400 on this gift (40% of \$981,000). What is the daughter's basis in the stock?
+
+- \$400,000
+  > This uses only Morgan's carryover basis. Basis is increased by the part of the gift tax attributable to the stock's appreciation.
+- \$635,440
+  > This divides the \$600,000 of appreciation by the stock's \$1,000,000 value. The fraction uses the amount of the gift after the annual exclusion, \$981,000.
+- [o] \$640,000
+  > The gift tax attributable to the appreciation is \$392,400 × \$600,000 ÷ \$981,000 = \$240,000, which is added to Morgan's \$400,000 basis.
+- \$792,400
+  > This adds all of the gift tax to basis. Only the part attributable to the net appreciation increases it.
+
+The daughter takes Morgan's \$400,000 basis, increased by the gift tax on the appreciation. Net appreciation is \$1,000,000 - \$400,000 = \$600,000, and the amount of the gift is \$1,000,000 - \$19,000 = \$981,000, so the increase is \$392,400 × \$600,000 ÷ \$981,000 = \$240,000, for a basis of \$640,000. Even with the increase, the daughter has \$360,000 of built-in gain that a step-up at Morgan's death would have erased, the trade-off this section describes.
+
+</MultipleChoice>
 
 ### Giving Property With a Loss {/* #giving-property-with-a-loss */}
 

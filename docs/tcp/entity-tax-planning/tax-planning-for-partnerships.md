@@ -36,6 +36,25 @@ The built-in gain also affects depreciation. A partnership keeps two sets of num
 
 > **Example:** Suppose instead that Jordan had contributed equipment (FMV \$100,000, basis \$40,000) with 5 years of recovery left, and Dana had contributed \$100,000 cash. Book depreciation is \$20,000 a year, \$10,000 for each partner. Tax depreciation is only \$8,000 a year. Under the traditional method, Dana gets all \$8,000 of tax depreciation and Jordan gets none. The ceiling rule leaves Dana \$2,000 short of her \$10,000 book share each year. A curative allocation would shift \$2,000 of other tax deductions (or income) to fix the gap; the remedial method would give Dana \$2,000 of notional depreciation and Jordan \$2,000 of notional income.
 
+The ceiling rule also applies when the partnership sells contributed property that has lost value since the contribution. The tax gain is then smaller than the built-in gain, and there is a book loss to share. Under the traditional method, the contributor is allocated only the tax gain that actually exists, and the other partners get no tax loss to match their share of the book loss. The remedial method fixes this with notional items: a tax loss for the noncontributing partners and an equal amount of extra gain for the contributor.
+
+<MultipleChoice>
+
+Jordan contributes land (FMV \$210,000, adjusted basis \$90,000) to Kodiak Partners for a one-third interest, and Dana and Sam each contribute \$210,000 of cash for one-third interests. Two years later, Kodiak sells the land to an unrelated buyer for \$180,000. Kodiak uses the traditional method under §704(c) and has no other gains or losses that year. What amount of gain on the sale is allocated to Jordan?
+
+- \$30,000
+  > This splits the \$90,000 tax gain equally among the three partners. Section 704(c) allocates gain on contributed property to the partner who contributed the built-in gain.
+- [o] \$90,000
+  > The whole \$90,000 tax gain goes to Jordan. Dana and Sam each have a \$10,000 book loss, but there is no tax loss to give them, and the traditional method cannot create one.
+- \$110,000
+  > This is Jordan's gain under the remedial method: the \$120,000 built-in gain less his \$10,000 share of the later decline, achieved with notional items. The traditional method allocates only the tax gain that exists.
+- \$120,000
+  > This allocates the full built-in gain at contribution. The land lost \$30,000 of value afterward, so Kodiak's tax gain is only \$90,000, and the ceiling rule caps the allocation there.
+
+Kodiak's tax gain is \$180,000 - \$90,000 = \$90,000, and its book loss is \$210,000 - \$180,000 = \$30,000, or \$10,000 for each partner. Ideally Jordan would bear his \$120,000 built-in gain less his \$10,000 share of the book loss, and Dana and Sam would each get a \$10,000 tax loss. The traditional method can allocate only real tax items, so all \$90,000 of tax gain goes to Jordan and Dana and Sam get no tax loss (the ceiling rule). The \$20,000 shortfall shifts tax away from Jordan until Dana and Sam sell their interests or the partnership liquidates.
+
+</MultipleChoice>
+
 ### Depreciated Property {/* #depreciated-property */}
 
 A contribution of property worth less than its basis is also tax-free, and the built-in loss is likewise reserved for the contributor. Under **§704(c)(1)(C)**, the built-in loss can be taken into account **only by the contributing partner**. For allocations to the other partners, the property's basis is treated as its FMV at contribution, so no one else can deduct a loss that arose before the contribution.
@@ -76,6 +95,23 @@ Kodiak's tax loss is \$100,000 - \$150,000 = \$50,000. Under §704(c)(1)(C), the
 | **Watch liabilities** | If the net debt relief on mortgaged property exceeds the contributor's basis, the excess is taxed now; paying down the debt first avoids that |
 | **Choose the §704(c) method deliberately** | The traditional method can favor the contributor through the ceiling rule; the remedial method protects the other partners |
 
+<MultipleChoice>
+
+Jordan contributes a building (FMV \$400,000, adjusted basis \$60,000) subject to a \$100,000 recourse mortgage to Grizzly Partners for a 25% interest in capital and profits. Grizzly assumes the mortgage and has no other liabilities, and Jordan's share of partnership liabilities is 25%. What amount of gain does Jordan recognize on the contribution?
+
+- \$0
+  > This treats a contribution as tax-free in every case under §721. Relief from a liability is treated as a distribution of money, and money in excess of the partner's basis is gain.
+- [o] \$15,000
+  > Jordan's net debt relief is \$75,000 (\$100,000 less his 25% share, \$25,000), which exceeds his \$60,000 basis in the building by \$15,000.
+- \$40,000
+  > This compares the whole \$100,000 mortgage with Jordan's basis. Jordan keeps a 25% share of the debt as a partner, so his net relief is only \$75,000.
+- \$75,000
+  > This is the net debt relief itself. Only the part of the deemed distribution that exceeds Jordan's \$60,000 basis is gain.
+
+Jordan's outside basis starts at his \$60,000 basis in the building, increases by his \$25,000 share of the partnership's new liability, and decreases by the \$100,000 of his debt that the partnership assumed. The net decrease of \$75,000 is a deemed cash distribution; it exceeds his \$60,000 basis by \$15,000, which he recognizes as gain, and his outside basis is zero. Paying the mortgage down by at least \$20,000 before the contribution would have avoided the gain, because each dollar paid down reduces his net relief by 75 cents.
+
+</MultipleChoice>
+
 ---
 
 ## Payments to Partners {/* #payments-to-partners */}
@@ -105,6 +141,23 @@ A **guaranteed payment** is a payment to a partner for services or for the use o
 Distinguish a guaranteed payment from a §707(a) payment. A guaranteed payment is for services the partner performs **as a partner**. A §707(a) payment is for services the partner performs as an outsider would, and it is taxed exactly as if paid to a nonpartner, including when it is reported. Whether a §707(a) payment is subject to self-employment tax depends on the partner's own business, not on the partnership.
 
 :::
+
+<MultipleChoice>
+
+Pat is a 40% partner in Sun Bear Partners and receives a \$90,000 guaranteed payment for managing the business in 2026. Before the guaranteed payment, Sun Bear has \$50,000 of ordinary income for 2026 and no other items. Pat's outside basis is large enough to absorb any loss. What net amount of ordinary income does Pat report from Sun Bear for 2026?
+
+- [o] \$74,000
+  > The guaranteed payment turns Sun Bear's \$50,000 of income into a \$40,000 loss. Pat's 40% share of that loss, \$16,000, offsets part of her \$90,000 guaranteed payment.
+- \$90,000
+  > This counts only the guaranteed payment. Sun Bear deducts the payment, which leaves a \$40,000 ordinary loss, and Pat takes 40% of it.
+- \$106,000
+  > This adds Pat's \$16,000 share of the loss to the guaranteed payment instead of subtracting it.
+- \$110,000
+  > This adds 40% of the \$50,000 of income before the guaranteed payment. The partnership deducts the guaranteed payment first and divides what is left.
+
+A guaranteed payment is fixed without regard to partnership income, so Pat reports all \$90,000 even though Sun Bear earned less than that. Sun Bear deducts the payment, turning \$50,000 of income into a \$40,000 ordinary loss, which is allocated 40% (\$16,000) to Pat and 60% (\$24,000) to the other partners. Pat's net ordinary income is \$90,000 - \$16,000 = \$74,000. Like a salary, the guaranteed payment gives Pat a priority claim on the partnership's income, and here it shifts part of the partnership's loss to the other partners.
+
+</MultipleChoice>
 
 ### Nonliquidating Distributions {/* #nonliquidating-distributions */}
 
@@ -148,6 +201,23 @@ The \$15,000 of cash is less than Alex's \$40,000 outside basis, so he recognize
 
 A working partner usually prefers a guaranteed payment for its certainty, and the other partners benefit from the partnership's deduction. A distribution costs the partnership nothing in deductions but is tax-free to the recipient only to the extent of basis.
 
+<MultipleChoice>
+
+At the start of 2026, Morgan's outside basis in Kodiak Partners is \$50,000. For 2026, Morgan receives a \$40,000 guaranteed payment for services and \$30,000 of cash draws against her distributive share. Her distributive share of Kodiak's ordinary income, after the partnership deducts all guaranteed payments, is \$60,000, and her share of Kodiak's liabilities increases by \$10,000 during the year. What is Morgan's outside basis at the end of 2026?
+
+- \$30,000
+  > This leaves out Morgan's \$60,000 distributive share. Her share of partnership income increases her basis before the draws reduce it.
+- \$50,000
+  > This treats the guaranteed payment as a distribution that reduces basis. A guaranteed payment is taxed like a salary and does not change outside basis directly.
+- \$80,000
+  > This leaves out the \$10,000 increase in Morgan's share of partnership liabilities, which is treated as a contribution of money and increases her basis.
+- [o] \$90,000
+  > Morgan's basis is \$50,000 plus her \$60,000 distributive share and the \$10,000 increase in her share of liabilities, less the \$30,000 of draws.
+
+Outside basis increases for the partner's distributive share of income and any increase in her share of partnership liabilities, and decreases for distributions, including draws: \$50,000 + \$60,000 + \$10,000 - \$30,000 = \$90,000. The \$40,000 guaranteed payment is ordinary income to Morgan, but it is not part of her distributive share and is not a distribution, so it does not enter the basis computation. Morgan reports \$100,000 of ordinary income from Kodiak (\$40,000 + \$60,000); the draws are not income because they are less than her basis.
+
+</MultipleChoice>
+
 ---
 
 ## Selling a Partnership Interest {/* #selling-a-partnership-interest */}
@@ -186,6 +256,32 @@ The part of the gain attributable to the partnership's **hot assets** is ordinar
 A sale of a partnership interest is not automatically all capital gain. Service partnerships often hold large receivables, and equipment-heavy partnerships hold large recapture. Always look through to the hot assets before stating the character of the gain.
 
 :::
+
+<MultipleChoice>
+
+Morgan sells her 20% interest in Grizzly Partners to an unrelated buyer for \$150,000 of cash. Grizzly uses the cash method and has no liabilities, and Morgan's outside basis is \$120,000. Morgan's 20% share of Grizzly's assets is:
+
+| Asset | FMV | Basis |
+|---|---:|---:|
+| Cash | \$24,000 | \$24,000 |
+| Accounts receivable | 20,000 | 0 |
+| Inventory | 66,000 | 60,000 |
+| Land held for investment | 40,000 | 36,000 |
+
+What amount of ordinary income does Morgan report on the sale?
+
+- \$0
+  > This treats the whole gain as capital gain. Section 751 makes the part of the gain attributable to receivables and inventory ordinary income.
+- \$6,000
+  > This leaves out the receivables. A cash-method partnership has not yet taxed its receivables, so they are unrealized receivables carrying \$20,000 of ordinary income.
+- \$20,000
+  > This leaves out the inventory because it is worth only 110% of its basis. The "substantially appreciated" test applies only to certain distributions; in a sale of an interest, all inventory items are hot assets.
+- [o] \$26,000
+  > Both the receivables (\$20,000 of gain) and the inventory (\$6,000 of gain) are hot assets, so \$26,000 of Morgan's \$30,000 gain is ordinary income.
+
+Morgan's gain is \$150,000 - \$120,000 = \$30,000. Section 751 looks through to what Morgan's share of the hot assets would produce if Grizzly sold them at FMV: \$20,000 of ordinary income from the cash-method receivables and \$6,000 from the inventory, whether or not the inventory is substantially appreciated. That \$26,000 is ordinary income, and the remaining \$4,000, attributable to the land, is capital gain.
+
+</MultipleChoice>
 
 ### Planning a Sale {/* #planning-a-sale */}
 
@@ -228,6 +324,25 @@ Relief from Riley's share of partnership liabilities is part of her amount reali
 | **Liquidating distribution** | Gain if cash exceeds basis; loss only with cash, receivables, and inventory alone | Capital | Remaining outside basis goes to the property |
 | **Sale of the interest** | Amount realized - outside basis | Capital plus §751 ordinary income | Interest disposed of |
 | **Guaranteed payment** | Fully taxable | Ordinary | Indirect, through the distributive share |
+
+In a liquidating distribution, the order matters. Cash reduces the partner's outside basis first. Unrealized receivables and inventory then take the partnership's basis in them, never more. Any outside basis left goes to other property, such as land or equipment, even if that gives the property a basis above the partnership's. If the partner receives no other property, the leftover basis cannot go anywhere, and the partner recognizes it as a capital loss.
+
+<MultipleChoice>
+
+Kodiak Partners liquidates Alex's entire interest by distributing \$30,000 of cash and inventory with an inside basis of \$20,000 and an FMV of \$25,000. Alex's outside basis just before the distribution is \$80,000, Kodiak has no liabilities, and §751(b) does not apply. What amount of loss does Alex recognize?
+
+- \$0
+  > This gives the inventory the rest of Alex's outside basis, as for other property in a liquidating distribution. Inventory and receivables cannot take more than the partnership's basis.
+- \$25,000
+  > This subtracts the inventory's \$25,000 FMV. Alex takes Kodiak's \$20,000 basis in the inventory, and that is what reduces his outside basis.
+- [o] \$30,000
+  > Alex's \$80,000 basis less the \$30,000 of cash and the \$20,000 carryover basis of the inventory leaves \$30,000 that no property can absorb, so it is a capital loss.
+- \$50,000
+  > This subtracts only the cash. The inventory takes a \$20,000 basis, which uses up part of Alex's outside basis.
+
+A partner recognizes a loss on a liquidating distribution only when the distribution consists solely of cash, unrealized receivables, and inventory. Here the cash reduces Alex's \$80,000 basis to \$50,000, the inventory takes Kodiak's \$20,000 basis, and the remaining \$30,000 is a capital loss. Had Kodiak also distributed a parcel of land, the land would have absorbed the \$30,000 of basis and Alex would have recognized no loss. Because the inventory keeps its \$20,000 basis, Alex will have \$5,000 of ordinary income if he sells it for \$25,000.
+
+</MultipleChoice>
 
 ### Disguised Sales (§707(a)(2)(B)) {/* #disguised-sales-707a2b */}
 
@@ -274,6 +389,23 @@ In a partnership where **capital is not a material income-producing factor** (ty
 | **The agreement provides for payment for goodwill** | Goodwill payments are §736(b): capital gain to the retiring partner |
 | **The agreement is silent on goodwill** | Goodwill payments are §736(a): ordinary income to the retiring partner, but they reduce the remaining partners' taxable income |
 | **The negotiation** | The retiring partner prefers §736(b); the continuing partners prefer §736(a) |
+
+<MultipleChoice>
+
+Sun Bear Partners is a cash-method service partnership in which capital is not a material income-producing factor. Morgan, a general partner, retires in 2026 and receives \$250,000 from the partnership in complete liquidation of her interest: \$100,000 for her share of the partnership's cash, \$60,000 for her share of its unrealized receivables, which have a basis of \$0, and \$90,000 for her share of goodwill. The partnership agreement does not provide for a payment for goodwill. Morgan's outside basis is \$100,000, and the partnership has no liabilities. What amount of ordinary income does Morgan report?
+
+- \$0
+  > This treats every payment as a §736(b) payment for partnership property. In a service partnership, payments to a retiring general partner for unrealized receivables, and for goodwill the agreement does not provide for, are §736(a) payments.
+- \$60,000
+  > This treats the goodwill payment as a §736(b) payment. That would be right if the partnership agreement provided for a payment for goodwill, but it is silent.
+- [o] \$150,000
+  > The receivables (\$60,000) and the goodwill not provided for in the agreement (\$90,000) are §736(a) payments, ordinary income to Morgan.
+- \$250,000
+  > This treats the whole buyout as a guaranteed payment. The \$100,000 for Morgan's share of the cash is a §736(b) distribution, which her outside basis absorbs.
+
+Because Sun Bear is a service partnership and Morgan is a general partner, the payments for unrealized receivables and for goodwill (the agreement being silent) fall under §736(a): \$150,000 of ordinary income to Morgan, which reduces the remaining partners' income as a guaranteed payment would. The \$100,000 for her share of the cash is a §736(b) distribution against her \$100,000 outside basis, so it produces no gain or loss. Had the agreement provided for the goodwill payment, \$90,000 would have shifted to §736(b) and Morgan would have reported a \$90,000 capital gain instead of ordinary income.
+
+</MultipleChoice>
 
 ---
 
