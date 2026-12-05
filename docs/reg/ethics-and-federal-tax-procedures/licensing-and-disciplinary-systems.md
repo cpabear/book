@@ -88,6 +88,23 @@ Discipline usually begins with a **complaint** from a client, another CPA, a gov
 
 Only the board that issued a license can suspend or revoke it. The AICPA can expel a member, but expulsion does not affect the license, although it may lead the board to open its own investigation.
 
+<MultipleChoice>
+
+Jamie is a CPA licensed only in State X and a member of the AICPA. After an investigation, the AICPA expels Jamie from membership for violating its Code of Professional Conduct. Which of the following is correct about Jamie's CPA license?
+
+- The expulsion revokes the license automatically.
+  > The AICPA is a voluntary professional association. Its discipline reaches membership, not a license that a state issued under its own law.
+- [o] It stays valid unless the State X board suspends or revokes it.
+  > Only the board that issued a license can suspend or revoke it. The expulsion may prompt the State X board to investigate, but the board must act on its own.
+- It is suspended until the AICPA readmits Jamie as a member.
+  > AICPA membership is not a condition of holding a license. Many licensed CPAs do not belong to the AICPA at all.
+- It must be surrendered to NASBA, which oversees state licenses.
+  > NASBA is an association of the boards. It helps them work together but does not issue, suspend, or revoke licenses.
+
+A CPA license is granted under state law by a board of accountancy, and only that board can suspend or revoke it. The AICPA's Code binds only its members, and its strongest sanction is expulsion from membership. Expulsion leaves Jamie's license in force, although the State X board may open its own investigation and, after notice and a hearing, impose its own sanction.
+
+</MultipleChoice>
+
 ---
 
 ## Practicing in Other States {/* #practicing-in-other-states */}
@@ -95,6 +112,23 @@ Only the board that issued a license can suspend or revoke it. The AICPA can exp
 **Mobility**, also called the **practice privilege**, lets a CPA licensed in one state serve clients in another state without getting a second license. Under the UAA approach most states follow, a CPA who holds a license in good standing can practice across state lines without notice or fees, as long as the CPA's qualifications meet the model's standards. The 2025 model legislation that added the newer licensure pathway also moves mobility to an **individual-based** test, so the privilege depends on the individual CPA's qualifications. A safe harbor keeps the privilege for CPAs who were licensed by December 31, 2024 under different education, experience, or exam requirements.
 
 The privilege comes with a condition: by practicing in a state, the CPA **consents to the jurisdiction** of that state's board. The CPA therefore answers to both the home state board and the board of any state where the CPA practices. A firm that performs attest work for clients based in a state generally needs a permit from that state as well.
+
+<MultipleChoice>
+
+Priya holds a CPA license in good standing in State A. Using the mobility practice privilege, she prepares tax returns for a client located in State B without getting a State B license. The client later complains that her work was grossly negligent. Which board or boards may discipline Priya?
+
+- Only the State A board, because it issued her license
+  > State A's board can discipline her, but it is not the only one. Practicing in State B under the privilege also subjects her to State B's board.
+- Only the State B board, because the services were performed there
+  > State B's board can act, but State A's board keeps its authority over its own licensee, wherever the misconduct took place.
+- Neither board, because the AICPA handles complaints about CPAs
+  > The AICPA can act only on membership in the AICPA. State boards discipline licensees under state law, whether or not they belong to the AICPA.
+- [o] Both the State A board and the State B board
+  > A CPA who practices in another state under the privilege consents to that state's board's jurisdiction, and her home board keeps its authority over her license.
+
+Mobility lets a CPA licensed in good standing in one state serve clients in another without a second license, but the privilege comes with consent to the host state board's jurisdiction. Priya therefore answers to State B's board for her work there, and State A's board can also discipline her for gross negligence, and for any discipline State B imposes. Only State A can suspend or revoke the license itself; State B can act on her privilege to practice in State B.
+
+</MultipleChoice>
 
 ---
 

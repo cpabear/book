@@ -50,6 +50,23 @@ When several sureties guarantee the same debt, each bears a share in proportion 
 
 > **Example:** Polar Co. borrows \$120,000. Three co-sureties guarantee the loan for up to \$120,000, \$80,000, and \$40,000. Their total exposure is \$240,000, so their shares are 50%, 33⅓%, and 16⅔%. If Surety A pays the entire \$120,000, A's share is only \$60,000, and A may recover \$40,000 from Surety B and \$20,000 from Surety C.
 
+<MultipleChoice>
+
+Polar Co. borrows \$200,000 from a bank. Three co-sureties guarantee the loan: Surety A for up to \$200,000, Surety B for up to \$100,000, and Surety C for up to \$100,000. After repaying \$80,000, Polar defaults on the remaining \$120,000, and the bank collects the full \$120,000 from Surety A. What amount can Surety A recover from Surety B?
+
+- [o] \$30,000
+  > Surety B guaranteed \$100,000 of the \$400,000 total, a 25% share, and 25% of the \$120,000 that Surety A paid is \$30,000.
+- \$40,000
+  > This splits the \$120,000 equally among the three sureties. Co-sureties share in proportion to the maximum each agreed to guarantee, not equally.
+- \$50,000
+  > This is 25% of the original \$200,000 loan. Contribution is based on the amount actually paid on the default, \$120,000.
+- \$60,000
+  > This is everything Surety A paid beyond its own 50% share, which it recovers from Surety B and Surety C together. Surety B owes only its own 25%.
+
+Each co-surety bears a share in proportion to the maximum it guaranteed. The maximums total \$200,000 + \$100,000 + \$100,000 = \$400,000, so the shares are 50%, 25%, and 25%. Of the \$120,000 paid, Surety A's own share is \$60,000. Through contribution it recovers the excess: \$30,000 from Surety B and \$30,000 from Surety C. It may also pursue Polar for reimbursement of the full \$120,000.
+
+</MultipleChoice>
+
 ---
 
 ## Secured Transactions Under UCC Article 9 {/* #secured-transactions-under-ucc-article-9 */}
@@ -104,6 +121,23 @@ When two or more creditors claim the same collateral, these rules decide who is 
 6. **Consumer-to-consumer buyers** take consumer goods free of a PMSI that was perfected automatically, if they buy for their own personal use without knowing of the security interest. The secured party can prevent this only by filing.
 
 > **Example:** Kodiak Inc. borrows from Bank A, which files a UCC-1 on January 1, and from Bank B, which files on March 1. Both loans are secured by the same equipment, and neither is a PMSI. Bank A has priority because it filed first.
+
+<MultipleChoice>
+
+On February 1, Panda Industries gave Polar Bank a security interest in all of its present and after-acquired equipment, and Polar Bank filed a financing statement that day. On May 1, Panda bought a machine for its factory from Kodiak Inc. on credit, and Kodiak kept a security interest in the machine to secure the price. Panda received the machine on May 1. Kodiak filed a financing statement on May 15 and never notified Polar Bank. Panda later defaults on both debts. Which creditor has priority in the machine?
+
+- Polar Bank, because it filed its financing statement first
+  > First to file usually wins, but a purchase money security interest in equipment is an exception when it is perfected within 20 days after the debtor receives the goods.
+- Polar Bank, because Kodiak did not notify it of the PMSI
+  > Notice to earlier secured parties is required for a PMSI in inventory. The machine is equipment, for which no notice is required.
+- [o] Kodiak, because it perfected its PMSI within 20 days
+  > Kodiak's interest secures the price of the machine, so it is a PMSI, and Kodiak filed 14 days after Panda received the machine. That beats Polar Bank's earlier filing.
+- Kodiak, because a PMSI is perfected automatically on attachment
+  > Automatic perfection applies only to a PMSI in consumer goods. A machine used in a factory is equipment, so Kodiak had to file.
+
+Polar Bank's interest attached to the machine when Panda acquired it, because its security agreement covers after-acquired equipment, and its February 1 filing perfected that interest. Ordinarily the first to file wins. But a purchase money security interest in equipment has priority over an earlier perfected interest if it is perfected within 20 days after the debtor receives the goods. Kodiak filed on May 15, 14 days after delivery, so Kodiak has priority in the machine, and Polar Bank is junior to it.
+
+</MultipleChoice>
 
 ### Default {/* #default */}
 
@@ -182,6 +216,25 @@ The trustee can recover certain transfers the debtor made before filing:
 - A **fraudulent transfer** is a transfer made within **2 years** before filing either with intent to hinder, delay, or defraud creditors, or for less than reasonably equivalent value while the debtor was insolvent.
 
 > **Example:** Salmon Entertainment repays a \$50,000 unsecured loan from its majority shareholder 10 months before filing for bankruptcy, while it is insolvent. The shareholder is an **insider**, and the payment falls within the 1-year look-back, so the trustee can recover it as a **preference**. The same payment to an unrelated lender would be safe, because it falls outside the 90-day window.
+
+Two kinds of payments within the window are not preferences. A payment to a **fully secured** creditor gives it no more than it would receive from its collateral in a Chapter 7 case. A **contemporaneous exchange**, such as paying cash for supplies when they are delivered, is not a payment on an existing debt.
+
+<MultipleChoice>
+
+Polar Co. files a Chapter 7 petition on December 1. It was insolvent throughout the year. Which of the following transfers can the trustee most likely recover as a preference?
+
+- A March 1 repayment of an unsecured loan from an unrelated bank
+  > The payment was made 9 months before filing. For a creditor that is not an insider, the look-back period is only 90 days.
+- A November 1 loan payment to a lender fully secured by equipment
+  > A fully secured creditor would be paid in full from its collateral in a Chapter 7 case, so the payment gives it nothing more than it would otherwise receive.
+- A November 15 purchase of supplies, paid in cash on delivery
+  > Paying cash on delivery is an exchange for new value, not a payment on an existing debt, so it does not prefer one creditor over the others.
+- [o] A June 1 repayment of an unsecured loan from Polar's president
+  > An officer is an insider, so the look-back period is 1 year. The payment, made 6 months before filing on an existing unsecured debt, gave the president more than a Chapter 7 distribution would.
+
+A preference is a transfer to a creditor on an existing debt, made while the debtor was insolvent, within 90 days before filing (1 year for an insider), that gives the creditor more than it would receive in a Chapter 7 liquidation. Only the repayment to the president meets every element: an officer is an insider, the June 1 payment falls within the 1-year window, the loan was an existing unsecured debt, and repaying it in full gave the president more than unsecured creditors will receive. The trustee can recover it and add it to the estate.
+
+</MultipleChoice>
 
 ---
 

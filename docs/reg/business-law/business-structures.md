@@ -28,12 +28,37 @@ Unless the partners agree otherwise, RUPA supplies these default rules:
 
 | Topic | Default Rule |
 |---|---|
-| **Profits and losses** | Shared **equally**, regardless of capital contributed; losses are shared the same way as profits |
+| **Profits and losses** | Shared **equally**, regardless of capital contributed. If the agreement sets a ratio for profits but says nothing about losses, losses are shared in the profit ratio |
 | **Management** | Each partner has an **equal** vote. Ordinary matters are decided by a **majority**; matters outside the ordinary course and amendments to the agreement need **unanimous** consent |
 | **Compensation** | No salary for partners, except for winding up the business |
 | **Authority** | Each partner is an **agent** of the partnership and can bind it in the ordinary course of business |
 | **Information** | Each partner may inspect the books and records |
 | **Transfer of interest** | A partner may transfer the right to receive distributions (the **transferable interest**), but the transferee does not become a partner or gain management rights without the consent of all partners |
+
+<MultipleChoice>
+
+Grizzly Partners is a general partnership with three partners. Its partnership agreement sets each partner's share of profits as shown below but says nothing about losses.
+
+| Partner | Capital contributed | Share of profits |
+|---|---:|---:|
+| Ava | \$150,000 | 30% |
+| Ben | 90,000 | 50% |
+| Cal | 60,000 | 20% |
+
+Grizzly has a \$90,000 loss for the year. What is Ben's share of the loss?
+
+- \$27,000
+  > This shares the loss in proportion to capital (30% for Ben). Capital contributions do not set the sharing ratio unless the agreement says so.
+- \$30,000
+  > This applies the equal-sharing default. Equal shares apply only when the agreement is silent about both profits and losses.
+- [o] \$45,000
+  > When the agreement sets a profit ratio but is silent on losses, losses follow the profit ratio: 50% × \$90,000.
+- \$90,000
+  > This confuses how partners share a loss among themselves with their joint and several liability to the partnership's creditors.
+
+Under RUPA, partners share profits equally unless they agree otherwise, and they share losses the same way they share profits. Grizzly's agreement sets a profit ratio, so the \$90,000 loss is divided 30%, 50%, and 20%: Ava \$27,000, Ben \$45,000, and Cal \$18,000. The capital contributions are not used.
+
+</MultipleChoice>
 
 ### Liability {/* #liability */}
 
@@ -103,6 +128,23 @@ The corporation exists once the articles are filed. The board then adopts **byla
 
 People often sign contracts for a corporation before it exists. A **promoter** who does so is personally liable on those contracts. The corporation becomes liable only if it **adopts** the contract after it is formed, and the promoter remains liable unless the other party agrees to a **novation** releasing the promoter.
 
+<MultipleChoice>
+
+Before Polar Co. was incorporated, its promoter signed a two-year lease for office space in the name of the corporation to be formed. After Polar was incorporated, its board adopted the lease, and Polar paid rent for three months before defaulting. The landlord never agreed to release the promoter. Who is liable to the landlord for the unpaid rent?
+
+- [o] Both Polar Co. and the promoter
+  > Polar became liable when its board adopted the lease, and the promoter remains liable because the landlord never agreed to a novation.
+- Polar Co. only, because its board adopted the lease
+  > Adoption makes the corporation liable, but it does not release the promoter. Only a novation, which needs the landlord's agreement, does that.
+- The promoter only, because Polar did not exist when the lease was signed
+  > A corporation is not bound by a promoter's contract when it is formed, but it becomes bound once it adopts the contract, as Polar's board did.
+- Neither, because a corporation cannot be bound by a contract signed before it existed
+  > The promoter is personally liable on contracts signed before incorporation, and the corporation can become liable by adopting them.
+
+A promoter who signs a contract for a corporation that does not yet exist is personally liable on it. The corporation becomes liable only if it adopts the contract after it is formed, expressly or by accepting its benefits, as Polar did. Adoption adds the corporation as a liable party but does not release the promoter; that takes a novation, in which the other party agrees to substitute the corporation. Without one, the landlord can recover from either Polar or the promoter.
+
+</MultipleChoice>
+
 ### Owners and Managers {/* #owners-and-managers */}
 
 | Role | Rights and Responsibilities |
@@ -162,6 +204,23 @@ The **business judgment rule** protects directors and officers from liability fo
 When a question asks whether a director is liable for a decision that lost money, apply the business judgment rule first. Liability usually requires a conflict of interest, bad faith, or an uninformed decision, not just a bad outcome.
 
 :::
+
+<MultipleChoice>
+
+The directors of Panda Industries, none of whom had a personal interest in the deal, approved the purchase of a competitor after three meetings, a review of reports from outside financial and legal advisers, and a discussion of the risks. Within a year, the acquired business failed, and Panda lost most of its investment. A shareholder sues the directors. Which of the following is correct?
+
+- The directors are liable for breaching the duty of care, because the purchase lost money.
+  > A bad outcome does not show a breach of the duty of care. The directors made an informed decision after meetings, expert reports, and a discussion of the risks.
+- The directors are liable for breaching the duty of loyalty to the shareholders.
+  > The duty of loyalty is breached by self-dealing or a conflict of interest, and none of the directors had a personal interest in the deal.
+- The directors are liable, because they relied on outside advisers' reports.
+  > Relying in good faith on reports from qualified advisers is part of making an informed decision, not a breach of duty.
+- [o] The directors are not liable, because the business judgment rule applies.
+  > The decision was made in good faith, on an informed basis, and without a conflict of interest, so the business judgment rule protects it even though it lost money.
+
+The business judgment rule protects directors from liability for decisions made in good faith, on an informed basis, and in the honest belief that they serve the corporation's best interest, even when the decisions turn out badly. Panda's directors had no conflict of interest, studied the deal, relied on qualified advisers, and weighed the risks. The shareholder's suit fails, because liability requires something more than a loss, such as a conflict of interest, bad faith, or an uninformed decision.
+
+</MultipleChoice>
 
 ---
 

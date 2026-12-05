@@ -89,6 +89,23 @@ The **Tax Court** is the only forum where the taxpayer does **not** have to pay 
 
 :::
 
+<MultipleChoice>
+
+Panda Industries receives a statutory notice of deficiency proposing \$80,000 of additional income tax for the current year. Panda believes the IRS is wrong and wants a jury to decide the dispute. In which forum can Panda have its case heard by a jury?
+
+- [o] U.S. District Court, after paying the tax and suing for a refund
+  > The district court is the only tax forum with a jury. It hears tax cases as refund suits, so Panda must pay the deficiency first.
+- U.S. Tax Court, without paying the deficiency first
+  > Panda could litigate in the Tax Court without prepaying, but Tax Court judges decide cases without a jury.
+- U.S. Court of Federal Claims, after paying the tax and suing for a refund
+  > The Court of Federal Claims is also a refund forum that requires prepayment, but it has no jury.
+- U.S. Tax Court, under its small tax case procedure
+  > The small tax case procedure is limited to disputes of \$50,000 or less for a year, and like every Tax Court case, it is decided without a jury.
+
+Of the three trial courts, only the U.S. District Court offers a jury trial. Like the Court of Federal Claims, it hears tax disputes only as refund suits, so Panda must pay the \$80,000, file a claim for refund with the IRS, and then sue for the refund. The Tax Court is the one forum that does not require prepayment, but it has no jury.
+
+</MultipleChoice>
+
 ### Appellate Courts {/* #appellate-courts */}
 
 Appeals from the Tax Court and the district courts go to the **U.S. Court of Appeals** for the taxpayer's circuit. Appeals from the Court of Federal Claims go to the Court of Appeals for the **Federal Circuit**. The **U.S. Supreme Court** hears tax cases only when it grants a **writ of certiorari**, which it does for very few tax cases each term.
@@ -115,6 +132,23 @@ A **refund claim** must be filed within **3 years** of the date the return was f
 > **Example:** Bear Co. files its calendar-year 2025 return on March 1, 2026, before its April 15, 2026 due date. The return is treated as filed on April 15, 2026, so the IRS generally has until April 15, 2029 to assess more tax. If Bear Co. left out more than 25% of its gross income, the period runs to April 15, 2032.
 
 When a federally declared disaster strikes, the IRS may **postpone** filing and payment deadlines for affected taxpayers by up to one year. Under a 2025 law (P.L. 119-29), it may now do the same, at a governor's request, for a qualifying disaster declared by a state.
+
+<MultipleChoice>
+
+Polar Co., a calendar-year C corporation, filed its 2026 income tax return on March 10, 2027, before the April 15, 2027, due date. The return reported gross income of \$800,000 but left out another \$240,000 of gross income. The omission was not fraudulent, and Polar did not agree to extend the assessment period. By what date must the IRS assess any additional tax for 2026?
+
+- March 10, 2030
+  > This counts 3 years from the day Polar filed. An early return is treated as filed on its due date, and the size of the omission brings in the 6-year period.
+- April 15, 2030
+  > This is the general 3-year period, correctly measured from the due date. But the omitted \$240,000 is 30% of the \$800,000 reported, more than 25%, so the period is 6 years.
+- March 10, 2033
+  > This applies the 6-year period but counts it from the actual filing date. A return filed early is treated as filed on the due date.
+- [o] April 15, 2033
+  > The omission exceeds 25% of the gross income reported, so the IRS has 6 years, measured from April 15, 2027, because a return filed early is treated as filed on its due date.
+
+The general assessment period is 3 years after the later of the due date or the filing date, and a return filed early is treated as filed on the due date. When a return omits more than 25% of the gross income stated on it, the period is 6 years. Polar omitted \$240,000 ÷ \$800,000 = 30%, so the IRS has until April 15, 2033. The period would have no limit only if the return were fraudulent or no return were filed.
+
+</MultipleChoice>
 
 ---
 
@@ -170,6 +204,23 @@ A taxpayer can avoid the accuracy-related penalty by showing **reasonable cause*
 When both penalties apply in the same month, the failure-to-file penalty is reduced by the failure-to-pay penalty. The combined rate for that month is therefore 5%, not 5.5%.
 
 > **Example:** Bear Co. files its return 3 months late without paying the \$100,000 tax due. The failure-to-pay penalty is 0.5% × 3 × \$100,000 = \$1,500. The failure-to-file penalty is (5% - 0.5%) × 3 × \$100,000 = \$13,500. The total is **\$15,000**, not \$16,500.
+
+<MultipleChoice>
+
+Priya, a calendar-year individual, did not request an extension and filed her current-year return 3 months and 10 days after its due date. The return showed total tax of \$50,000, of which \$10,000 had been withheld from her wages, and she paid the \$40,000 balance when she filed. Her late filing was not due to reasonable cause. What is the total of Priya's failure-to-file and failure-to-pay penalties?
+
+- \$6,000
+  > This counts only 3 months (5% × 3 × \$40,000). A partial month counts as a full month, so both penalties run for 4 months.
+- [o] \$8,000
+  > The failure-to-pay penalty is 0.5% × 4 × \$40,000 = \$800, and the failure-to-file penalty, reduced by it, is 4.5% × 4 × \$40,000 = \$7,200.
+- \$8,800
+  > This adds the full 5% failure-to-file rate to the 0.5% failure-to-pay rate. In a month when both apply, the failure-to-file penalty is reduced by the failure-to-pay penalty.
+- \$10,000
+  > This applies the penalties to the \$50,000 total tax. Withheld tax counts as paid by the due date, so the penalties apply only to the \$40,000 that was unpaid.
+
+Both penalties are based on the tax not paid by the due date, \$40,000, and both run for 4 months, because the partial fourth month counts in full. The failure-to-pay penalty is 0.5% × 4 × \$40,000 = \$800. The failure-to-file penalty is 5% a month, reduced by the failure-to-pay penalty for the same months: (5% - 0.5%) × 4 × \$40,000 = \$7,200. The total is \$8,000, or a combined 5% a month. The minimum penalty for a return more than 60 days late does not matter here, because the computed penalty is far larger.
+
+</MultipleChoice>
 
 ### Accuracy-Related Penalties (§6662) {/* #accuracy-related-penalties-6662 */}
 
@@ -242,3 +293,20 @@ The FBAR is separate from **Form 8938**, which certain taxpayers attach to their
 The FBAR is frequently tested. Remember two points: the threshold is based on the **aggregate** of all foreign accounts, and the report goes to **FinCEN**, not to the IRS with the return.
 
 :::
+
+<MultipleChoice>
+
+Derek, a U.S. citizen, has two savings accounts at banks in Canada. During the current year, the highest balance in one account was \$7,000 and in the other \$6,000. At December 31, the balances were \$3,000 and \$4,000. Which of the following statements about Derek's FBAR obligation is correct?
+
+- He need not file, because neither account exceeded \$10,000.
+  > The threshold applies to the total of all foreign accounts, not to each account. Together the accounts reached \$13,000.
+- He need not file, because his year-end total was under \$10,000.
+  > The test is whether the aggregate value exceeded \$10,000 at any time during the year, not the balance at year-end.
+- [o] He must file FinCEN Form 114 electronically with FinCEN.
+  > The maximum values of his foreign accounts total \$13,000, more than \$10,000, so he must file the FBAR, which goes electronically to FinCEN.
+- He must file FinCEN Form 114 with his Form 1040.
+  > The FBAR is filed separately with FinCEN, not with the income tax return. Form 8938 is the form attached to the return.
+
+A U.S. person with a financial interest in foreign financial accounts must file an FBAR when the aggregate value of those accounts exceeds \$10,000 at any time during the calendar year. Derek adds the maximum value of each account, \$7,000 + \$6,000 = \$13,000, so he must file, even though no single account and neither year-end balance exceeded \$10,000. He files FinCEN Form 114 electronically with FinCEN by April 15, with an automatic extension to October 15.
+
+</MultipleChoice>

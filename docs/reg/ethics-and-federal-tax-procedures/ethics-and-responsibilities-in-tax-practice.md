@@ -44,6 +44,23 @@ A practitioner may generally rely in good faith on information the client provid
 
 > **Example:** Grizzly Inc. gives its CPA a list of deductible business expenses totaling \$500,000. Several items look personal, such as family vacations and clothing. Due diligence requires the CPA to ask about those items rather than accept the client's labels.
 
+<MultipleChoice>
+
+While preparing Grizzly Inc.'s current-year return, its CPA learns that Grizzly's prior-year return, prepared by another firm, left out \$40,000 of taxable income. Grizzly has not asked the CPA to do anything about the prior year. Under Circular 230, what must the CPA do?
+
+- Report the omission to the IRS within 30 days of discovering it
+  > Circular 230 imposes no duty to tell the IRS. The duty runs to the client, and disclosing the client's return information without consent could itself violate the disclosure rules.
+- Prepare and file an amended prior-year return for Grizzly
+  > Whether to amend is the client's decision. The CPA may recommend an amended return but cannot file one on its own.
+- [o] Promptly advise Grizzly of the omission and its consequences
+  > Circular 230 requires a practitioner who learns of a client's error or omission to tell the client promptly and explain the consequences under the Code, whoever prepared the return.
+- Withdraw from the engagement before preparing the current return
+  > Circular 230 does not require withdrawal. The CPA can keep the engagement, as long as the omission is not repeated on the current-year return.
+
+Under Circular 230 §10.21, a practitioner who knows that a client has not complied with the tax law, or has made an error in or omission from a return, must promptly advise the client of the problem and of its consequences. The rule applies even though another firm prepared the prior-year return. The practitioner has no duty to notify the IRS, and the decision to amend belongs to Grizzly. The CPA must still make sure the omission does not carry into the current-year return it is preparing.
+
+</MultipleChoice>
+
 ### Conflicts of Interest {/* #conflicts-of-interest */}
 
 A **conflict of interest** exists when representing one client is directly adverse to another client, or when there is a significant risk that the representation will be materially limited by the practitioner's own interests or duties to someone else. A practitioner may still go ahead if all three conditions are met:
@@ -122,6 +139,23 @@ Several people often work on one return, so the regulations divide preparers int
 >
 > Alex is **not** a preparer, because the work was mechanical. Taylor **is** a preparer, a nonsigning one, because Taylor prepared a substantial portion for pay. Morgan has primary responsibility for the return's overall accuracy and is the **signing preparer**.
 
+<MultipleChoice>
+
+Kodiak Inc. pays an outside consultant to compute the depreciation and the passive activity loss limits for the individual return of Kodiak's owner. Those computations are a substantial portion of the return. The consultant sends them to the owner's CPA, who reviews them, has primary responsibility for the overall accuracy of the return, and signs it. How is the consultant classified under the tax return preparer rules?
+
+- Not a tax return preparer, because the consultant did not sign the return
+  > A preparer need not sign. Anyone who prepares all or a substantial portion of a return for compensation is a preparer, and only one of them signs.
+- [o] A nonsigning tax return preparer
+  > The consultant prepared a substantial portion of the return for pay but does not have primary responsibility for the whole return, which makes the consultant a nonsigning preparer.
+- A signing tax return preparer, along with the CPA
+  > A return has one signing preparer: the individual with primary responsibility for its overall substantive accuracy. Here that is the CPA, not the consultant.
+- Not a tax return preparer, because the work was mechanical
+  > Mechanical help means typing, data entry, and similar clerical work. Computing depreciation and passive activity loss limits takes tax judgment.
+
+Under §7701(a)(36), a tax return preparer is anyone who prepares all or a substantial portion of a return, or gives advice on it, for compensation. The regulations name one signing preparer, the individual with primary responsibility for the return's overall substantive accuracy, and treat every other paid preparer of a substantial portion as a nonsigning preparer. The consultant was paid and prepared a substantial portion, but the CPA holds primary responsibility, so the consultant is a nonsigning preparer and is subject to the preparer penalties.
+
+</MultipleChoice>
+
 ---
 
 ## Penalties on Tax Return Preparers {/* #penalties-on-tax-return-preparers */}
@@ -139,6 +173,23 @@ A preparer is penalized when an understatement on a return results from a positi
 The penalty is the **greater of \$1,000 or 50%** of the income the preparer derived (or will derive) from the return. It does not apply if the preparer shows reasonable cause and good faith.
 
 > **Example:** Marcus, a CPA, prepares a client's return and claims an aggressive deduction without disclosing it. The position lacks substantial authority, and Marcus should have known that. Marcus earned a \$3,000 fee. His penalty is the greater of \$1,000 or 50% × \$3,000 = \$1,500, so the penalty is **\$1,500**.
+
+<MultipleChoice>
+
+Taylor, a CPA, signs Panda Industries' current-year income tax return as its paid preparer and charges a \$6,000 fee. The return claims a deduction for which Taylor reasonably concludes there is a reasonable basis but not substantial authority. Taylor discloses the position on Form 8275, and it is not a tax shelter or a reportable transaction. The IRS later disallows the deduction, producing an understatement of tax. What amount, if any, is Taylor's penalty under §6694(a)?
+
+- [o] \$0
+  > A disclosed position needs only a reasonable basis, and this one has it. The position is therefore not unreasonable, and no §6694(a) penalty applies, even though the IRS disallowed the deduction.
+- \$1,000
+  > This applies the \$1,000 minimum as if the penalty followed automatically from any disallowed position. The penalty applies only when the position was unreasonable.
+- \$3,000
+  > This is 50% of the \$6,000 fee, treating substantial authority as the standard for every position. Substantial authority is required only when a position is not disclosed.
+- \$4,500
+  > This is 75% of the fee, the §6694(b) rate for willful or reckless conduct. Nothing suggests Taylor tried to understate the tax, and Taylor disclosed the position.
+
+Section 6694(a) penalizes a preparer for an understatement caused by a position the preparer knew or should have known was unreasonable. An undisclosed position must have substantial authority, but a position disclosed on Form 8275 needs only a reasonable basis (tax shelters and reportable transactions need a reasonable belief that the position is more likely than not to be sustained, disclosed or not). Taylor's position was disclosed and has a reasonable basis, so the penalty is \$0. Had Taylor not disclosed it, the penalty would have been the greater of \$1,000 or 50% × \$6,000, which is \$3,000.
+
+</MultipleChoice>
 
 ### Willful or Reckless Conduct: §6694(b) {/* #willful-or-reckless-conduct-6694b */}
 
@@ -162,7 +213,7 @@ Section 6695 penalizes routine compliance failures, whether or not any tax is un
 
 The dollar amounts are indexed for inflation. For returns filed in 2027 (mostly 2026 returns), the penalty is \$65 per failure (capped at \$33,000 a year) for subsections (a) through (e), and \$665 per check or per due-diligence failure. For returns filed in 2028, the amounts are \$65 (capped at \$34,500) and \$690.
 
-> **Example:** Jamie files 600 returns during the 2026 filing season and leaves the PTIN off 10 of them. Using the 2026 amount, the penalty is 10 × \$65 = **\$650**.
+> **Example:** Jamie files 600 returns during the 2027 filing season and leaves the PTIN off 10 of them. Using the amount for returns filed in 2027, the penalty is 10 × \$65 = **\$650**.
 
 A preparer must never endorse or cash a client's refund check, even to deposit it into a client trust account. The refund should go directly to the client, for example by direct deposit to the client's own account.
 

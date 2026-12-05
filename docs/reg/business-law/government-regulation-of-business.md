@@ -34,6 +34,23 @@ The employer **withholds** the employee's share, along with federal income tax, 
 
 The **Federal Unemployment Tax Act (FUTA)** tax is paid **only by the employer**, and it applies to an employer that paid \$1,500 or more in wages in any calendar quarter or had an employee in at least 20 weeks of the year. Nothing is withheld from employees. The rate is **6.0%** on the first **\$7,000** of each employee's wages each year. Employers receive a credit of up to **5.4%** for state unemployment taxes paid, so the usual net rate is **0.6%**, or \$42 per employee. FUTA is reported annually on **Form 940**.
 
+<MultipleChoice>
+
+In 2026, Bear Co. pays one of its employees wages of \$210,000. The Social Security wage base for 2026 is \$184,500. Bear pays its state unemployment tax on time and receives the full credit against FUTA. What is Bear's 2026 payroll tax expense for this employee for FICA and FUTA?
+
+- \$14,484
+  > This is Bear's share of FICA (\$11,439 + \$3,045) but leaves out FUTA. The employer also owes the net 0.6% FUTA tax on the first \$7,000 of wages, or \$42.
+- [o] \$14,526
+  > Bear pays 6.2% of the \$184,500 wage base (\$11,439), 1.45% of all \$210,000 of wages (\$3,045), and \$42 of FUTA.
+- \$14,616
+  > This adds the 0.9% additional Medicare tax on the \$10,000 of wages above \$200,000 (\$90). That tax is paid only by the employee; Bear withholds it but has no matching share.
+- \$16,107
+  > This applies the 6.2% Social Security rate to all \$210,000 of wages. Social Security tax stops at the wage base; only Medicare applies to every dollar.
+
+The employer's share of FICA matches the employee's regular FICA: Social Security of 6.2% on wages up to the \$184,500 wage base, or \$11,439, and Medicare of 1.45% on all wages, or \$3,045. The 0.9% additional Medicare tax is the employee's alone. FUTA is 6.0% of the first \$7,000 of wages, less the 5.4% credit for state unemployment tax, or 0.6% × \$7,000 = \$42. Bear's total is \$11,439 + \$3,045 + \$42 = \$14,526.
+
+</MultipleChoice>
+
 ### Self-Employment Tax {/* #self-employment-tax */}
 
 Self-employed people pay both halves of Social Security and Medicare themselves, as **self-employment tax** of 15.3% on 92.35% of net self-employment earnings. They deduct half of it in computing AGI. The full computation is in [Other Individual Taxes](../taxation-of-individuals/other-individual-taxes.md).
@@ -65,6 +82,23 @@ No single factor decides the question, and a contract that calls the worker an "
 > **Example:** Kodiak Partners hires a bookkeeper who sets her own hours, uses her own computer and software, works for several other clients, and bills a flat fee each month. Kodiak tells her what reports it needs but not how to prepare them. The evidence points to an **independent contractor**. If Kodiak instead set her hours, gave her a desk and company software, and paid her an hourly wage with benefits, she would likely be an **employee**.
 
 For minimum wage and overtime purposes, the **Fair Labor Standards Act (FLSA)** uses a separate "economic reality" test, and the Department of Labor's rule interpreting it has been revised several times in recent years. The IRS common law test for employment taxes has not changed. Agency law draws the same employee and contractor line for tort liability, as described in [Agency](./agency.md#employees-and-independent-contractors).
+
+<MultipleChoice>
+
+Polar Co. engages a web designer to redesign its online store. Which of the following facts most strongly indicates that the designer is Polar's employee for employment tax purposes?
+
+- [o] Polar sets her hours and trains her in its design methods
+  > This is behavioral control: Polar decides when she works and how she does the job, which is the heart of the common law test for an employee.
+- Her written contract describes her as an independent contractor
+  > A label in a contract does not decide the question when the facts show otherwise, and in any case this one points toward contractor status.
+- She uses her own computer and design software for the work
+  > Investing in her own tools is financial independence, which points toward an independent contractor.
+- She is paid a flat fee for each completed project
+  > Payment by the job, rather than regular wages, points toward an independent contractor.
+
+For employment taxes, the IRS asks whether the business has the right to control what work is done and how it is done. Evidence falls into behavioral control, financial control, and the relationship of the parties. Setting a worker's hours and training her in the company's methods is strong evidence of behavioral control and points to an employee. Her own equipment and a flat fee per project point the other way, and the contract's label does not control.
+
+</MultipleChoice>
 
 ---
 
@@ -126,6 +160,23 @@ Violations can bring criminal fines, civil penalties, and imprisonment for indiv
 On FCPA questions, ask what the payment was for. A payment to **obtain or keep business** or to win preferential treatment is prohibited, no matter how small. A payment only to speed up a **routine, nondiscretionary** action the official must perform anyway is a facilitating payment.
 
 :::
+
+<MultipleChoice>
+
+Panda Industries, a U.S. company, makes the following payments in a foreign country. Which of them is a permitted facilitating payment under the Foreign Corrupt Practices Act?
+
+- A \$5,000 payment to a customs official to reduce the import duty Panda owes
+  > Lowering a duty Panda owes is preferential treatment from a foreign government, not a routine action, so the payment is a bribe.
+- A \$20,000 consulting fee, knowing most of it will go to the minister awarding a contract
+  > Paying through an intermediary does not help when the payer knows the money will be passed on to win business. This is a bribe.
+- A vacation for the procurement officer who is evaluating Panda's bid
+  > The FCPA covers anything of value, including travel, and this gift is meant to help win a contract.
+- [o] A \$40 payment to a clerk to process a routine permit application on time
+  > A small payment that only speeds up a routine, nondiscretionary action the official must take anyway is a facilitating payment.
+
+The FCPA bars corruptly paying, offering, or promising anything of value to a foreign official to obtain or keep business or to win preferential treatment. The narrow exception is a facilitating payment to speed up a routine governmental action, such as processing a permit, that the official has no discretion to refuse. Reducing a duty, steering a contract through a consultant, and a vacation for the officer judging a bid all seek a favorable decision, so each is prohibited whatever its size.
+
+</MultipleChoice>
 
 ---
 

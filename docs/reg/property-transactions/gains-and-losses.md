@@ -146,6 +146,32 @@ If losses exceed gains after netting, an individual may deduct up to **\$3,000**
 
 > **Example:** Jamie has \$2,000 of short-term capital gain and \$12,000 of long-term capital loss. Her net capital loss is \$10,000, all long-term. She deducts \$3,000 against ordinary income this year and carries forward a \$7,000 long-term capital loss.
 
+<MultipleChoice>
+
+Alex and Morgan file a joint return for the current year. Their other taxable income is \$140,000, and they have the following capital gains and losses:
+
+| Item | Amount |
+|---|---:|
+| Short-term capital gain | \$4,000 |
+| Short-term capital loss | 1,000 |
+| Long-term capital gain | 2,000 |
+| Long-term capital loss | 15,000 |
+
+What amount of net capital loss may Alex and Morgan deduct against ordinary income for the current year?
+
+- [o] \$3,000
+  > Their net capital loss is \$10,000 (a \$3,000 net short-term gain against a \$13,000 net long-term loss), and a joint return may deduct \$3,000 of it.
+- \$6,000
+  > This doubles the limit for a married couple. The \$3,000 limit applies per return, including a joint return; spouses filing separately get \$1,500 each.
+- \$10,000
+  > This is the full net capital loss. An individual may deduct only \$3,000 of it against ordinary income; the rest carries forward.
+- \$13,000
+  > This is the net long-term loss before netting. The \$3,000 net short-term gain must first absorb part of it.
+
+Within each group, the short-term items net to a \$3,000 gain (\$4,000 - \$1,000) and the long-term items to a \$13,000 loss (\$2,000 - \$15,000). Across groups, the short-term gain offsets the long-term loss, leaving a \$10,000 net capital loss. Alex and Morgan deduct \$3,000 against ordinary income and carry forward the other \$7,000 as a long-term capital loss, with no expiration.
+
+</MultipleChoice>
+
 ### C Corporations {/* #c-corporations */}
 
 C corporations follow different rules: their capital gains get no preferential rate, their capital losses can offset only capital gains, and an unused net capital loss is carried back 3 years and forward 5 years as a short-term loss. See [C Corporation](../taxation-of-entities/c-corporation.md#capital-gains-and-losses).
@@ -163,6 +189,23 @@ A taxpayer who fails the 2-year tests because of a **change in place of employme
 $$\text{Partial Exclusion} = \text{Maximum Exclusion} \times \frac{\text{Months of Qualifying Ownership and Use}}{24}$$
 
 The exclusion applies only to gains. A loss on selling a personal residence is not deductible, because the home is personal-use property.
+
+<MultipleChoice>
+
+Taylor, who is single, bought a home for \$300,000 and lived in it as her principal residence for 15 months. Her employer then transferred her to an office 400 miles away, and she sold the home for \$500,000, with no selling costs. She has never excluded gain on the sale of another home. What amount of gain must Taylor recognize on the sale?
+
+- \$0
+  > The full \$250,000 exclusion requires 2 years of ownership and use. A move for a new job allows only a partial exclusion, here less than the \$200,000 gain.
+- [o] \$43,750
+  > The partial exclusion is \$250,000 × 15/24 = \$156,250, so \$200,000 - \$156,250 of the gain is taxed.
+- \$75,000
+  > This applies the 15/24 fraction to the gain instead of to the \$250,000 maximum exclusion. The fraction scales the exclusion, not the gain.
+- \$200,000
+  > This allows no exclusion because Taylor failed the 2-year tests. A sale forced by a change in place of employment qualifies for a partial exclusion.
+
+Taylor's realized gain is \$500,000 - \$300,000 = \$200,000. She owned and used the home for only 15 months, so she misses the 2-year tests, but the move for her job qualifies her for a partial exclusion: the \$250,000 maximum for a single filer times 15/24, or \$156,250. She recognizes \$200,000 - \$156,250 = \$43,750, a long-term capital gain because she owned the home for more than a year.
+
+</MultipleChoice>
 
 ---
 
@@ -196,6 +239,23 @@ The buyer takes a cost basis. If the buyer later sells to an unrelated party at 
 > - If she sells for \$65,000 instead, her \$5,000 gain is offset by \$5,000 of the disallowed loss, so she reports **no gain**. The other \$15,000 is lost permanently.
 
 TCP tests related-party transactions in more depth, including constructive ownership and imputed interest. See [Related Party Transactions](../../tcp/property-transactions/related-party-transactions.md).
+
+<MultipleChoice>
+
+During the current year, Marcus sells shares of four different stocks at a loss, each at its fair market value. Which of the following sales produces a deductible loss?
+
+- A sale to his sister
+  > A sister is a family member under §267, so the loss is disallowed. The buyer may use it later only to reduce a gain on her own sale.
+- A sale to a corporation in which he owns 60% of the stock
+  > A corporation in which Marcus owns more than 50% of the stock is a related party, so the loss is disallowed.
+- [o] A sale to his wife's brother
+  > In-laws are not related parties under §267, so a sale at fair market value to a brother-in-law produces a deductible capital loss.
+- A sale on an exchange, with identical shares bought back 20 days later
+  > Buying substantially identical shares within 30 days makes this a wash sale. The loss is disallowed and added to the basis of the new shares.
+
+Section 267 disallows losses on sales between related parties: family members (spouse, siblings, ancestors, and lineal descendants) and an individual and a corporation more than 50% owned by that individual, among others. In-laws are not on the list, so the sale to Marcus's brother-in-law produces a deductible loss. The wash sale rule separately disallows the loss on shares bought back within 30 days, deferring it through the basis of the new shares.
+
+</MultipleChoice>
 
 ### Personal-Use Property {/* #personal-use-property */}
 

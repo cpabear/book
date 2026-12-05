@@ -92,6 +92,23 @@ If the FMV at the date of the gift is **less than** the donor's adjusted basis, 
 
 The holding period follows the basis used. When the donor's basis is used, the donor's holding period tacks on. When the FMV at the gift date is used to compute a loss, the holding period starts on the date of the gift.
 
+<MultipleChoice>
+
+Marcus received shares of Polar Co. stock as a gift from his father. His father's adjusted basis in the shares was \$25,000, and their fair market value on the date of the gift was \$18,000. No gift tax was paid. Two years later, Marcus sold the shares to an unrelated buyer for \$14,000. What amount of loss does Marcus recognize on the sale?
+
+- \$0
+  > The no-gain, no-loss result applies only when the price falls between the fair market value at the gift date and the donor's basis. Marcus sold for less than both.
+- [o] \$4,000
+  > Because the shares were worth less than the donor's basis at the gift date and Marcus sold at a loss, his basis is the \$18,000 fair market value: \$14,000 - \$18,000.
+- \$7,000
+  > This is the decline in value while his father held the shares (\$25,000 - \$18,000). The dual basis rule keeps that loss from passing to the donee at all.
+- \$11,000
+  > This uses the donor's \$25,000 basis. For a loss on gifted property worth less than the donor's basis at the gift date, the basis is that lower fair market value.
+
+When gifted property is worth less than the donor's basis at the date of the gift, the donee's basis depends on the sale price. A sale below the fair market value at the gift date uses that value as basis, so Marcus recognizes a loss of \$18,000 - \$14,000 = \$4,000. Because the loss is computed with the gift-date value, his holding period starts on the date of the gift; he held the shares two years, so the loss is long-term.
+
+</MultipleChoice>
+
 ---
 
 ## Inherited Property {/* #inherited-property */}
@@ -108,6 +125,23 @@ The basis of property acquired from a decedent is generally its **FMV at the dat
 The executor may elect the **alternative valuation date** for the estate, but only if the election reduces **both** the value of the gross estate **and** the estate tax. The election applies to all of the estate's property. Each asset is then valued at the earlier of **6 months after death** or the date it is distributed or sold.
 
 > **Example:** An asset is worth \$100,000 at the date of death and \$90,000 six months later, and it is still in the estate. If the executor validly elects the alternative valuation date, the heir's basis is **\$90,000**.
+
+<MultipleChoice>
+
+When Jamie's aunt died, she owned stock she had bought for \$40,000. The stock was worth \$100,000 at her death. The executor distributed the stock to Jamie 4 months after the date of death, when it was worth \$92,000. Six months after the date of death, it was worth \$85,000. The executor validly elected the alternative valuation date for the estate. What is Jamie's basis in the stock?
+
+- \$40,000
+  > This is the aunt's cost, the carryover basis that applies to gifts. Property acquired from a decedent takes a basis equal to its value for estate tax purposes.
+- \$85,000
+  > This is the value 6 months after death. That date applies only to property the estate still holds then; this stock was distributed earlier.
+- [o] \$92,000
+  > With the alternative valuation date elected, property distributed within 6 months after death is valued on the date of distribution.
+- \$100,000
+  > This is the value at the date of death, which would be Jamie's basis without the election. The executor elected the alternative valuation date.
+
+Inherited property generally takes a basis equal to its fair market value at the date of death. When the executor elects the alternative valuation date, every asset in the estate is valued instead at the earlier of 6 months after death or the date it is distributed or sold. Jamie received the stock 4 months after death, when it was worth \$92,000, so that is her basis. The aunt's \$40,000 cost does not matter, and Jamie's holding period is long-term.
+
+</MultipleChoice>
 
 ### Holding Period {/* #holding-period-1 */}
 
@@ -194,6 +228,23 @@ Costs of issuing or selling stock or partnership interests, such as underwriting
 > - **Start-up costs:** deduct \$5,000 now and amortize the remaining \$37,000 over 180 months (\$205.56 a month).
 >
 > The two categories are never combined: each gets its own \$5,000 deduction and its own \$50,000 phase-out.
+
+<MultipleChoice>
+
+Cub Bakery LLC, a calendar-year taxpayer, began business on September 1, 2026. Before opening, it incurred \$53,600 of start-up costs, such as market research and employee training, and \$3,000 of legal fees to organize the LLC. What is Cub Bakery's total deduction for start-up costs for 2026?
+
+- \$1,400
+  > This is only the reduced first-year deduction. The remaining \$52,200 is amortized starting in September, adding 4 months of amortization in 2026.
+- [o] \$2,560
+  > The \$5,000 deduction is reduced by the \$3,600 of costs above \$50,000, to \$1,400. The remaining \$52,200 amortizes at \$290 a month for 4 months, or \$1,160.
+- \$4,880
+  > This takes 12 months of amortization. Amortization begins with the month the business begins, so 2026 has only 4 months.
+- \$6,080
+  > This takes the full \$5,000 deduction. Start-up costs over \$50,000 reduce the \$5,000 dollar for dollar.
+
+Start-up costs total \$53,600, which is \$3,600 over \$50,000, so the immediate deduction falls from \$5,000 to \$1,400. The other \$53,600 - \$1,400 = \$52,200 is amortized over 180 months, or \$290 a month, starting with September: 4 × \$290 = \$1,160. The 2026 deduction is \$1,400 + \$1,160 = \$2,560. The \$3,000 of legal fees are organizational costs, a separate category with its own \$5,000 deduction, so they do not affect this computation.
+
+</MultipleChoice>
 
 ### Loan Costs {/* #loan-costs */}
 

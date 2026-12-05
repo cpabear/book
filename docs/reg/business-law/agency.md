@@ -101,6 +101,23 @@ An agent who signs a contract without any authority, actual or apparent, is pers
 
 > **Example:** Honey Security authorizes an agent to lease office space without revealing that Honey Security is the real tenant. The landlord believes the agent is leasing for himself. Honey Security is an **undisclosed principal**, so both Honey Security and the agent are liable on the lease, and the landlord may elect which one to pursue.
 
+<MultipleChoice>
+
+Grizzly Partners authorizes an agent to buy a used forklift for up to \$30,000. The agent tells the seller, Polar Co., that she is buying for a client who wants to remain anonymous, and she signs a \$28,000 purchase contract as "agent for a client." Grizzly later refuses to pay. Who is liable to Polar Co. on the contract?
+
+- Grizzly Partners only
+  > This is the rule for a disclosed principal. Polar knew there was a principal but not who it was, so the agent is liable too.
+- The agent only
+  > The agent acted within her actual authority (a \$28,000 purchase under a \$30,000 limit), so the principal is bound as well.
+- [o] Both Grizzly Partners and the agent
+  > Grizzly is a partially disclosed principal bound by its agent's authorized contract, and the agent is liable because Polar could not look to a principal it could identify.
+- Neither, because Polar never learned who the principal was
+  > Not knowing the principal's identity does not void the contract. It is the reason the agent becomes liable alongside the principal.
+
+Grizzly is a partially disclosed principal: Polar knew the agent was acting for someone but not for whom. A principal is liable on a contract its agent makes with authority, and the agent had express authority to buy for up to \$30,000. Because Polar could not identify the principal, it relied on the agent's credit as well, so the agent is also liable. Polar can sue either one, though it can collect the \$28,000 only once.
+
+</MultipleChoice>
+
 ### Torts {/* #torts */}
 
 A principal is liable for the **torts** of an **employee** committed within the **scope of employment** under the doctrine of **respondeat superior** (vicarious liability). Courts look at whether the act was the kind the employee was hired to do, whether it happened substantially within working hours and places, and whether it was meant, at least in part, to serve the employer. A minor side trip on the job (a **detour**) stays within the scope of employment, but a substantial departure for purely personal reasons (a **frolic**) does not. The employer is liable even if it told the employee not to act that way. The employee remains personally liable too. An employer is generally not liable for an employee's crimes unless it authorized or took part in them.
@@ -154,6 +171,23 @@ When an agency ends by operation of law, such as the principal's death, authorit
 When a fact pattern says the principal "revoked" an agent's authority, check whether the third party was told. Without notice, apparent authority survives and the principal is still bound.
 
 :::
+
+<MultipleChoice>
+
+For several years, Bear Co.'s purchasing agent has bought supplies on credit from Kodiak Inc. in Bear's name. Bear fires the agent and publishes a notice of the termination in a trade journal, but it does not notify Kodiak directly, and Kodiak does not see the notice. The former agent then orders \$12,000 of supplies from Kodiak in Bear's name and disappears with them. Which of the following is correct?
+
+- Bear is not liable, because firing the agent ended all of the agent's authority.
+  > Firing the agent ended actual authority, but apparent authority continues as to third parties who have not been told of the termination.
+- Bear is not liable, because it published notice of the termination.
+  > Published, or constructive, notice is enough only for third parties who knew of the agency but had not dealt with the agent. Kodiak had dealt with the agent for years.
+- Bear is not liable, because the agent took the supplies for himself.
+  > What the agent planned to do with the goods does not matter to Kodiak's claim. Kodiak reasonably relied on authority that Bear had held out and never withdrew as to Kodiak.
+- [o] Bear is liable, because Kodiak was entitled to actual notice.
+  > Kodiak had dealt with the agent, so the agent's apparent authority continued until Kodiak received actual notice of the termination. It never did.
+
+When a principal ends an agency, the agent's actual authority ends at once, but apparent authority continues until third parties learn of the termination. A third party who dealt with the agent must receive actual notice; a published notice reaches only those who knew of the agency without having dealt with the agent. Kodiak had a long course of dealing with the agent and was never told, so Bear is bound to pay for the \$12,000 order. Bear's remedy is against the former agent.
+
+</MultipleChoice>
 
 ---
 

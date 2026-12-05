@@ -70,6 +70,23 @@ The **Restatement (foreseen users)** approach is the majority rule and the one m
 
 :::
 
+<MultipleChoice>
+
+Panda Industries tells its CPA that it will give its tax returns to Polar Bank to support a loan application. After the returns are finished, Panda also gives copies to a vendor that is deciding whether to extend trade credit; the CPA never knew about the vendor. The returns contain a negligent error, and both Polar Bank and the vendor rely on them and lose money. In a state that follows the Restatement (Second) of Torts approach, which of them can recover from the CPA for negligence?
+
+- Neither Polar Bank nor the vendor
+  > This is too narrow. The CPA knew Panda would give the returns to Polar Bank for the loan, which makes the bank a foreseen user. The bank would likely recover even under the narrower Ultramares approach.
+- The vendor only
+  > This reverses the result. The vendor is the user the CPA never knew about, and Polar Bank is the one the CPA knew would rely.
+- Both Polar Bank and the vendor
+  > This is the result under the foreseeable users approach, which few states follow. The Restatement limits recovery to the persons or limited group the CPA knew would rely on the work.
+- [o] Polar Bank only
+  > The CPA knew the returns would go to Polar Bank to support the loan, so the bank is a foreseen user. The vendor was not a user the CPA knew about.
+
+Under the majority Restatement approach, a CPA is liable for negligence to the client and to the persons or limited group the CPA knew would receive and rely on the work. Panda told the CPA about Polar Bank before the work was done, so the bank can recover, and it would likely recover even under Ultramares, because the CPA knew both the bank's identity and its purpose. The vendor was unknown to the CPA, so it could recover only in a state following the foreseeable users approach, or if the CPA had committed fraud.
+
+</MultipleChoice>
+
 ---
 
 ## Confidentiality and Privacy {/* #confidentiality-and-privacy */}
@@ -91,6 +108,23 @@ A **privilege** lets a client refuse to disclose a communication, even in litiga
 - **State privileges.** Many states have an accountant-client privilege, but it generally does not apply in federal tax matters.
 
 > **Example:** Cub Entertainment asks its CPA how to treat a disputed deduction, and the CPA answers in a memo. In a later IRS examination, the memo is protected under §7525. The worksheets the CPA used to prepare the return are not, and if the IRS opens a criminal investigation, the §7525 privilege does not apply at all.
+
+<MultipleChoice>
+
+Grizzly Inc. asks its CPA whether a planned sale of one of its divisions can be structured to defer the gain, and the CPA answers in a letter of tax advice. The CPA later prepares Grizzly's federal return reporting the sale. Which of the following is most likely protected by the federally authorized tax practitioner privilege under §7525?
+
+- [o] The CPA's letter, requested by the IRS in a civil examination
+  > Tax advice from a CPA is protected in a noncriminal tax matter before the IRS to the same extent as advice from an attorney.
+- The CPA's letter, requested by prosecutors in a criminal tax case
+  > The §7525 privilege applies only in noncriminal matters. It gives no protection once the matter is a criminal prosecution.
+- The CPA's letter, requested by a state revenue department in a state audit
+  > Section 7525 covers federal tax matters before the IRS and noncriminal federal tax proceedings. Any protection in a state audit would come from state law.
+- The CPA's return preparation workpapers, requested by the IRS in a civil examination
+  > The privilege covers tax advice, not return preparation. Information gathered to prepare a return is meant to be reported to the IRS.
+
+Federal law has no general accountant-client privilege. Section 7525 protects tax advice from a federally authorized tax practitioner, such as a CPA, to the same extent as if it came from an attorney, but only in noncriminal tax matters before the IRS and noncriminal federal tax proceedings in federal court. It does not reach return preparation, criminal cases, or written communications promoting a tax shelter. Only the advice letter, sought in a civil IRS examination, is protected.
+
+</MultipleChoice>
 
 ### Working Papers {/* #working-papers */}
 

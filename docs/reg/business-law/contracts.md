@@ -53,6 +53,23 @@ Under the **mailbox rule**, an acceptance sent by an authorized means is effecti
 
 > **Example:** On May 1, Grizzly Inc. mails an acceptance of Panda Industries' offer. On May 2, before the letter arrives, Panda phones to revoke the offer. A contract was formed on May 1, because the acceptance took effect when it was mailed and the revocation came too late.
 
+<MultipleChoice>
+
+On June 1, Polar Co. mailed Kodiak Inc. an offer to provide consulting services for \$50,000. On June 5, Polar mailed a letter revoking the offer. On June 6, Kodiak, which had not yet received the revocation, mailed an acceptance. The revocation reached Kodiak on June 7, and the acceptance reached Polar on June 9. Which of the following is correct?
+
+- No contract was formed, because Polar revoked the offer on June 5.
+  > Mailing a revocation does not end the offer. A revocation is effective only when the offeree receives it, which was June 7, after Kodiak had accepted.
+- [o] A contract was formed on June 6, when Kodiak mailed its acceptance.
+  > Under the mailbox rule, an acceptance sent by an authorized means is effective when dispatched. On June 6 the offer was still open, because the revocation had not yet arrived.
+- No contract was formed, because the revocation arrived before the acceptance.
+  > This compares the two arrival dates. The acceptance took effect when it was mailed on June 6, so the revocation's arrival on June 7 came too late.
+- A contract was formed on June 9, when Polar received the acceptance.
+  > A contract was formed, but earlier. Acceptances are the one communication effective on dispatch rather than on receipt.
+
+This is a contract for services, so the common law applies. An acceptance sent by an authorized means is effective when it is dispatched; offers, revocations, rejections, and counteroffers are effective only when received. Polar's offer came by mail, so mail was an authorized means of acceptance. When Kodiak mailed its acceptance on June 6, the revocation had not yet reached it, so a contract was formed on June 6.
+
+</MultipleChoice>
+
 ### Consideration {/* #consideration */}
 
 **Consideration** is something of legal value bargained for in exchange: a legal detriment to the promisee or a legal benefit to the promisor. Courts do not ask whether the exchange was fair, only whether there was one. Two things are **not** consideration:
@@ -100,6 +117,23 @@ Most contracts may be oral. The **Statute of Frauds** lists the exceptions: cont
 The one-year rule applies only if performance within one year is **impossible** under the contract's terms. If the contract could possibly be completed within a year, it falls outside the rule.
 
 > **Example:** Grizzly Partners hires an employee "for life." The contract need not be in writing, because the employee could die within a year, which would complete performance.
+
+<MultipleChoice>
+
+Panda Industries makes four oral agreements. Which of them is unenforceable under the Statute of Frauds?
+
+- An agreement to have its offices painted for \$40,000 within 6 months
+  > A contract for services that can be performed within a year needs no writing, whatever the price. The \$500 rule applies only to sales of goods.
+- An agreement to sell 9 used office chairs to an employee for \$450
+  > This is a sale of goods, but for less than \$500, so the UCC's writing requirement does not apply.
+- An agreement to employ a consultant until a project ends, expected in 2 years
+  > The project could possibly end within a year, even though it is expected to take two, so the one-year rule does not apply.
+- [o] An agreement to employ a plant manager for 18 months, starting next week
+  > By its own terms this agreement cannot be fully performed within one year of the day it was made, so it falls within the one-year rule and needs a signed writing.
+
+The one-year category of the Statute of Frauds covers only contracts that cannot possibly be performed within one year from the date they are made. An 18-month employment term starting next week ends more than a year after the agreement, so it must be evidenced by a writing signed by the party against whom enforcement is sought. A project of uncertain length could end sooner, services such as painting are not goods, and a \$450 sale of goods is below the UCC's \$500 threshold, so the other three agreements are enforceable without a writing.
+
+</MultipleChoice>
 
 ---
 
@@ -177,6 +211,23 @@ The injured party has a **duty to mitigate**: it must take reasonable steps to l
 In remedy questions, check two limits before computing damages: was the loss **foreseeable** when the contract was made, and could the injured party have **mitigated** it? Losses that fail either test are not recoverable.
 
 :::
+
+<MultipleChoice>
+
+Panda Industries hires Cub Roofing to replace the roof of its warehouse for \$60,000. Before starting, Cub repudiates the contract. Panda promptly gets bids of \$68,000 and \$75,000 from equally qualified roofers and, for no particular reason, hires the \$75,000 roofer. Because the roof was finished later than Cub had promised, a tenant's move-in was delayed and Panda lost \$10,000 of rent. When the contract was made, Cub did not know, and had no reason to know, about the tenant. What amount of damages can Panda recover from Cub?
+
+- [o] \$8,000
+  > Panda recovers the extra cost of the cheapest reasonable substitute, \$68,000 - \$60,000. The rest of its loss was either avoidable or unforeseeable.
+- \$15,000
+  > This uses the \$75,000 Panda actually paid. The duty to mitigate means Panda cannot recover the extra \$7,000 it could have avoided by taking the equally good \$68,000 bid.
+- \$18,000
+  > This adds the \$10,000 of lost rent to the \$8,000. Consequential damages are recoverable only if they were reasonably foreseeable when the contract was made, and Cub had no reason to know about the tenant.
+- \$25,000
+  > This ignores both limits: it uses the \$75,000 price Panda chose to pay and adds the unforeseeable lost rent.
+
+Compensatory damages put Panda where it would have been if Cub had performed, which is the extra cost of getting the same roof: \$68,000 - \$60,000 = \$8,000. Panda had a duty to mitigate, so the additional \$7,000 it paid by choosing the higher bid without a reason is not recoverable. The \$10,000 of lost rent is a consequential loss that Cub could not have foreseen when the contract was made, so it is not recoverable either.
+
+</MultipleChoice>
 
 ---
 

@@ -49,6 +49,23 @@ At common law, an offer can be revoked at any time before acceptance unless the 
 
 > **Example:** Polar Co., a merchant, sends Bear Co. a signed letter promising to hold its offer open for 6 months. The offer is firm for only **3 months**. After that, Polar Co. may revoke it at any time before Bear Co. accepts.
 
+<MultipleChoice>
+
+On February 1, Polar Co., an office furniture dealer, sent Bear Co. a signed letter offering to sell 500 desks at \$300 each and promising to keep the offer open until September 1. Bear gave nothing in exchange for the promise. On June 10, Polar notified Bear that it was revoking the offer, and on June 20, Bear tried to accept it. Which of the following is correct?
+
+- [o] No contract was formed, because the offer was firm for only 3 months.
+  > A merchant's signed firm offer cannot stay irrevocable for more than 3 months, so Polar was free to revoke after May 1. The June 10 revocation ended the offer before Bear accepted.
+- No contract was formed, because Bear paid nothing to keep the offer open.
+  > A merchant's firm offer needs no consideration. Had Polar tried to revoke on April 10, the offer would still have been open, so the lack of payment is not why the contract failed.
+- A contract was formed, because the offer was firm until September 1.
+  > The UCC caps the irrevocable period at 3 months, whatever period the offer states. After May 1, the offer could be revoked like any other.
+- A contract was formed, because a merchant's signed offer cannot be revoked.
+  > A firm offer is irrevocable only for the time stated or a reasonable time, and never for more than 3 months. After that it can be revoked.
+
+Polar is a merchant, its offer was a signed writing, and it gave assurance that the offer would be held open, so it was a firm offer that needed no consideration. But the irrevocable period cannot exceed 3 months, so the offer was firm only through May 1. After that, it remained open but could be revoked at any time before acceptance. Polar's June 10 revocation was effective when Bear received it, so Bear's June 20 acceptance came too late.
+
+</MultipleChoice>
+
 ### Acceptance and the Battle of the Forms {/* #acceptance-and-the-battle-of-the-forms */}
 
 The UCC rejects the common law mirror image rule. Under **UCC §2-207**, a definite and timely expression of acceptance is an acceptance **even if it adds or changes terms**, unless it is expressly conditioned on the offeror's agreement to those terms. What happens to the additional terms depends on who the parties are:
@@ -90,6 +107,23 @@ Four exceptions, remembered as **SWAP**, make an oral contract enforceable:
 | **P**erformance | Goods that have been **received and accepted**, or for which **payment** has been made and accepted, but only for that quantity |
 
 > **Example:** Honey Security, a merchant, orally agrees to buy \$5,000 of surveillance cameras from Polar Co., also a merchant. Polar Co. sends a signed written confirmation. If Honey Security does not object in writing within **10 days**, the contract is enforceable against it, even though Honey Security signed nothing.
+
+<MultipleChoice>
+
+Polar Co. and Bear Co., both merchants, orally agree that Polar will sell Bear 1,000 standard storage bins at \$10 each. Later that day, Bear's purchasing manager sends Polar a signed email: "Confirming our order of 600 storage bins at \$10 each." Polar signs nothing. Polar delivers 400 bins, which Bear accepts, and Bear then refuses to take any more, arguing that the Statute of Frauds bars enforcement. What is the largest amount of the contract that Polar can enforce against Bear?
+
+- \$0
+  > The writing must be signed by the party against whom enforcement is sought. That is Bear, which signed the email, so Polar's own lack of a signature does not matter.
+- \$4,000
+  > This enforces the contract only for the 400 bins Bear received and accepted. Bear's signed email is also a writing, and it supports enforcement up to 600 bins.
+- [o] \$6,000
+  > Bear's signed email is a writing sufficient against Bear, and it makes the contract enforceable up to the quantity it states: 600 bins × \$10.
+- \$10,000
+  > This is the full oral deal. A writing makes a contract enforceable only up to the quantity shown in it, which is 600 bins, not 1,000.
+
+A contract for the sale of goods for \$500 or more is enforceable only if a writing signed by the party against whom enforcement is sought shows that a contract was made, and only up to the quantity the writing states. Bear's signed email confirms an order of 600 bins, so the contract is enforceable against Bear up to 600 × \$10 = \$6,000. The 400 bins Bear received and accepted are within that amount; the performance exception alone would have covered only \$4,000.
+
+</MultipleChoice>
 
 ### Other Defenses {/* #other-defenses */}
 
@@ -147,6 +181,23 @@ A party that **breaches** may bear the risk of loss even when it would otherwise
 - If the **buyer** breaches (for example, by repudiating) after conforming goods have been identified, the buyer bears the risk for a commercially reasonable time, to the extent the seller's insurance does not cover the loss.
 
 > **Example:** Kodiak Inc. ships nonconforming goods to Grizzly Inc. under a shipment contract, and the goods are damaged in transit. Risk would normally pass to Grizzly at the carrier, but because Kodiak's shipment was nonconforming, Kodiak bears the loss.
+
+<MultipleChoice>
+
+Kodiak Inc. contracts to sell 200 security cameras to Bear Co. for \$40,000, "CIF Bear's city." As the term requires, Kodiak pays the freight and buys insurance for the shipment. Kodiak delivers conforming cameras to a carrier, and they are destroyed in a highway accident on the way, through no fault of either party. Who bears the risk of loss?
+
+- Kodiak, because it paid the freight and insurance to Bear's city
+  > CIF means the price includes cost, insurance, and freight, but it is still a shipment contract. The insurance Kodiak bought protects Bear, which bears the risk in transit.
+- [o] Bear, because risk passed when the goods went to the carrier
+  > A CIF contract is a shipment contract, so the risk of loss passed to Bear when Kodiak delivered conforming goods to the carrier.
+- Kodiak, because Bear never received the goods
+  > Receipt decides the question only when no carrier is involved and the seller is a merchant. Here the goods were shipped by carrier.
+- Kodiak, because title had not yet passed to Bear
+  > In a shipment contract, title also passes when the goods are delivered to the carrier. In any case, risk of loss under the UCC does not depend on who holds title.
+
+Unless the parties agree otherwise, a contract that requires the seller to ship goods by carrier is a shipment contract, and FOB shipping point, FAS, and CIF terms all create one. In a shipment contract, risk passes to the buyer when the seller delivers conforming goods to the carrier. The goods were lost after that point, so Bear bears the loss and must still pay the \$40,000; it can claim on the insurance Kodiak bought for the shipment.
+
+</MultipleChoice>
 
 ### Sale on Approval and Sale or Return {/* #sale-on-approval-and-sale-or-return */}
 
@@ -248,6 +299,23 @@ The perfect tender rule is softened by the seller's **right to cure**. If the bu
 Under common law, substantial performance satisfies a contract. Under the UCC, a buyer may reject goods that fail to conform in **any** respect, subject to the seller's right to cure. This contrast is a favorite exam question.
 
 :::
+
+<MultipleChoice>
+
+Bear Co. contracts to buy 2,000 units of a part from Kodiak Inc. at \$15 each. Before delivery, Kodiak repudiates. Bear promptly buys 2,000 similar units elsewhere, in good faith, at \$17.50 each and pays \$400 of extra shipping charges to get them. The market price when Bear learned of the repudiation was \$16.50 a unit. Bear also lost \$1,500 of profit on a resale contract that Kodiak had no reason to know about when the contract was made. What amount of damages can Bear recover from Kodiak?
+
+- \$3,400
+  > This uses the \$16.50 market price, the measure for a buyer that does not cover. Bear did cover, so its damages are based on the \$17.50 it actually paid.
+- \$5,000
+  > This is the cover price less the contract price but leaves out the \$400 of extra shipping, which is recoverable as incidental damages.
+- [o] \$5,400
+  > Bear recovers the cover price less the contract price, (\$17.50 - \$15.00) × 2,000 = \$5,000, plus \$400 of incidental damages.
+- \$6,900
+  > This adds the \$1,500 of lost resale profit. Consequential damages are recoverable only if the seller had reason to know of them when the contract was made.
+
+A buyer that covers in good faith and without unreasonable delay recovers the cover price minus the contract price, plus incidental damages and any consequential damages the seller had reason to know about. Cover cost \$35,000 against a contract price of \$30,000, a \$5,000 difference, and the extra shipping adds \$400 of incidental damages, for \$5,400. The market price is used only when the buyer does not cover, and the lost resale profit fails the foreseeability test.
+
+</MultipleChoice>
 
 ### Limits on Damages {/* #limits-on-damages */}
 
