@@ -14,7 +14,7 @@ The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) did not
 
 ### How the Tax Works {/* #how-the-tax-works */}
 
-A C corporation that elects S status could otherwise sell its appreciated assets after the election and escape the corporate-level tax. The **built-in gains (BIG) tax** of §1374 prevents that. It taxes built-in gain that the corporation recognizes during the **recognition period**, the **5 years** beginning on the first day of its first S year. The total subject to tax is capped at the **net unrealized built-in gain (NUBIG)**: the excess of the FMV of all the corporation's assets over their total basis on that first day.
+A C corporation that elects S status could otherwise sell its appreciated assets after the election and escape the corporate-level tax. The **built-in gains (BIG) tax** of §1374 prevents that. It taxes built-in gain that the corporation recognizes during the **recognition period**, the **5 years** beginning on the first day of its first S year. The total subject to tax is capped at the **net unrealized built-in gain (NUBIG)**: the excess of the FMV of all the corporation's assets over their total basis on that first day. Because NUBIG nets every asset, an asset worth less than its basis on that day reduces it.
 
 | Element | Rule |
 |---|---|
@@ -56,6 +56,31 @@ The built-in gain on any one sale is limited to that asset's built-in gain at co
 
 :::
 
+<MultipleChoice>
+
+Kodiak Corp., a calendar-year C corporation, elected S corporation status effective January 1, 2024. On that date, it had a \$40,000 net operating loss carryforward from its C corporation years and held these assets:
+
+| Asset | FMV | Adjusted basis |
+|---|---:|---:|
+| Land | \$230,000 | \$100,000 |
+| Equipment | 50,000 | 80,000 |
+| Cash | 60,000 | 60,000 |
+
+Kodiak recognized no built-in gain or loss in 2024, 2025, or 2026. In March 2027, it sells the land for \$260,000. Its 2027 taxable income, computed as if it were a C corporation, is \$250,000. What is Kodiak's built-in gains tax for 2027?
+
+- [o] \$12,600
+  > NUBIG is \$340,000 - \$240,000 = \$100,000, which caps the land's \$130,000 of built-in gain. The NOL carryforward reduces the \$100,000 to \$60,000, and 21% × \$60,000 = \$12,600.
+- \$18,900
+  > This taxes the land's full \$130,000 built-in gain, less the NOL. The equipment's \$30,000 built-in loss reduces NUBIG to \$100,000, and total recognized built-in gain cannot exceed NUBIG.
+- \$21,000
+  > This leaves out the NOL carryforward. A net operating loss from C corporation years reduces the net recognized built-in gain that is taxed.
+- \$25,200
+  > This treats the whole \$160,000 gain on the land as built-in gain. The \$30,000 of appreciation after January 1, 2024, is not built-in gain, and the total taxed cannot exceed NUBIG in any case.
+
+The sale falls within the recognition period, which runs from January 1, 2024, through December 31, 2028. Three limits apply in turn. The land's recognized built-in gain is the lesser of its \$160,000 gain or its \$130,000 built-in gain at conversion. Net recognized built-in gain cannot exceed NUBIG of \$100,000, because the equipment's built-in loss offsets part of the land's built-in gain; the \$250,000 of taxable income does not limit it further. Finally, the \$40,000 C year NOL reduces the gain taxed: (\$100,000 - \$40,000) × 21% = \$12,600. The shareholders report the full \$160,000 gain and a \$12,600 loss for the tax.
+
+</MultipleChoice>
+
 ---
 
 ## Terminating the S Election {/* #terminating-the-s-election */}
@@ -69,6 +94,23 @@ The built-in gain on any one sale is limited to that asset's built-in gain at co
 | **Excess passive investment income**: passive investment income above 25% of gross receipts for 3 consecutive years while the corporation has accumulated E&P at the end of each year | The first day of the fourth year |
 
 The passive income rule applies only to a corporation with **accumulated E&P** from C years. Before it ends the election, it costs money: in each year passive investment income exceeds 25% of gross receipts, the corporation pays a 21% tax on its excess net passive income (§1375).
+
+<MultipleChoice>
+
+Grizzly Inc., a calendar-year S corporation, has 1,000 shares of stock outstanding: Alex owns 400 shares, Dana owns 200, and Sam owns 400. On March 10, 2027, Grizzly files a revocation of its S election, with the consent of Alex and Dana. Sam does not consent. The revocation does not specify an effective date. On what date, if any, does Grizzly's S election terminate?
+
+- [o] January 1, 2027
+  > Shareholders owning more than 50% of the shares (Alex and Dana, 60%) consented, and a revocation made by the 15th day of the third month of the tax year (March 15) takes effect on the first day of that year.
+- March 10, 2027
+  > This treats the revocation like an event that disqualifies the corporation, such as a transfer to an ineligible shareholder, which ends the election the day it occurs. A revocation with no specified date takes effect at the start of a tax year.
+- January 1, 2028
+  > A revocation takes effect at the start of the next tax year only when it is made after the 15th day of the third month. Grizzly revoked before March 15.
+- None, because Sam did not consent
+  > Revoking the election needs the consent of shareholders owning more than half of the shares, not all of them. Unanimous consent is needed to make an S election, not to revoke one.
+
+A voluntary revocation needs the consent of shareholders holding more than 50% of the outstanding shares, and Alex and Dana hold 600 of 1,000. A revocation made on or before the 15th day of the third month of the tax year takes effect on the first day of that year, unless it specifies a later date. Grizzly revoked on March 10, so its election ends on January 1, 2027, and it is a C corporation for all of 2027. Grizzly generally cannot elect S status again for 5 years without IRS consent.
+
+</MultipleChoice>
 
 ### What Termination Means {/* #what-termination-means */}
 
@@ -126,6 +168,23 @@ When an S corporation with AE&P has passive investment income near or above 25% 
 
 :::
 
+<MultipleChoice>
+
+Polar Inc., an S corporation that was a C corporation until 2019, has one shareholder, Jordan, whose stock basis is \$400,000. At the end of 2027, before distributions, Polar's accumulated adjustments account (AAA) is \$150,000 and its accumulated earnings and profits (AE&P) are \$60,000. Polar distributes \$180,000 of cash to Jordan in 2027 and, with Jordan's consent, makes the §1368(e)(3) election to distribute AE&P first. What amount of dividend income does Jordan report for 2027?
+
+- \$0
+  > This treats the whole distribution as a tax-free return of stock basis, the rule for an S corporation with no AE&P. Polar has AE&P from its C corporation years, and the election sends the distribution through it first.
+- \$30,000
+  > This is the result without the election: \$150,000 from AAA first, then \$30,000 from AE&P. The election reverses that order.
+- [o] \$60,000
+  > With the election, the first \$60,000 comes out of AE&P as a dividend, and the remaining \$120,000 comes out of AAA, tax-free because Jordan's stock basis is ample.
+- \$180,000
+  > This taxes the whole distribution as a dividend, as if Polar were a C corporation. Only the part that comes from AE&P is a dividend.
+
+The election, which needs the consent of every shareholder who receives a distribution during the year, makes distributions come from AE&P before AAA. Jordan reports \$60,000 of dividend income, and the other \$120,000 reduces AAA and his stock basis tax-free. The cost is \$30,000 more dividend income than the default order would produce. The benefit is that Polar has no AE&P left, so its passive investment income can no longer trigger the §1375 tax or end its election.
+
+</MultipleChoice>
+
 ### Loans and Debt Basis {/* #loans-and-debt-basis */}
 
 A shareholder can deduct S corporation losses only up to stock basis plus **debt basis**, and debt basis comes only from loans the shareholder makes **directly** to the corporation.
@@ -145,6 +204,23 @@ A back-to-back loan must have substance: the shareholder must be personally liab
 If losses have reduced debt basis, repaying the loan produces gain. A full repayment produces gain equal to the repayment minus the reduced debt basis, and a partial repayment produces gain in the same proportion (see [S Corporation](../../reg/taxation-of-entities/s-corporation.md#repayment-of-a-shareholder-loan-with-reduced-basis) in REG). The gain is capital if the loan is evidenced by a note and ordinary if it is an open account. Net income restores debt basis before stock basis, and income for the year of a repayment restores it before the repayment is measured, so the timing of a repayment matters.
 
 > **Example:** Dana lent \$50,000 to Panda Industries, an S corporation, and losses have reduced her debt basis to \$15,000. If Panda repays the full loan now, Dana recognizes a **\$35,000 gain** (\$50,000 - \$15,000), capital if the loan is evidenced by a note. If Panda first allocates \$35,000 of net income to her, that income restores her debt basis to \$50,000, and the repayment is then tax-free.
+
+<MultipleChoice>
+
+In 2024, Jordan lent \$60,000 to Polar Inc., an S corporation he owns entirely, in exchange for a written note. Polar's losses in 2024 through 2026 reduced Jordan's stock basis to zero and his debt basis to \$24,000. For 2027, Polar allocates \$10,000 of ordinary income to Jordan and makes no distributions, and during 2027 it repays \$30,000 of the note's principal. What amount of gain does Jordan recognize on the 2027 repayment?
+
+- \$0
+  > This compares the \$30,000 repayment with the restored \$34,000 debt basis, as if all of the basis covered a partial repayment. Each dollar repaid carries only its proportionate share of the basis.
+- [o] \$13,000
+  > The \$10,000 of income first restores debt basis to \$34,000. Half the loan is repaid, so half the basis (\$17,000) is recovered, and the other \$13,000 of the repayment is gain.
+- \$18,000
+  > This measures the repayment against the \$24,000 debt basis before the year's income. Income for the year of a repayment restores debt basis before the repayment is measured.
+- \$26,000
+  > This recognizes all of the loan's unrecovered basis (\$60,000 - \$34,000), though only half the loan was repaid. A partial repayment produces gain only in proportion.
+
+Net income restores debt basis before stock basis, and income for the year of a repayment counts before the repayment is measured, so Jordan's debt basis is \$24,000 + \$10,000 = \$34,000. A partial repayment is part return of basis and part gain, in the ratio of debt basis to the loan's face amount: \$30,000 × \$34,000 ÷ \$60,000 = \$17,000 of basis, leaving \$30,000 - \$17,000 = \$13,000 of gain. The loan is evidenced by a note held more than a year, so the gain is long-term capital gain. The \$30,000 of principal still owed carries the other \$17,000 of debt basis.
+
+</MultipleChoice>
 
 ### Reasonable Compensation {/* #reasonable-compensation */}
 

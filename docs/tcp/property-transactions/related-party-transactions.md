@@ -108,6 +108,33 @@ When a question gives a chain of ownership percentages, **multiply through** the
 
 :::
 
+<MultipleChoice>
+
+Polar Inc. has 1,000 shares of stock outstanding, owned as follows:
+
+| Owner | Shares |
+|---|---:|
+| Alex | 200 |
+| Blake, Alex's brother | 150 |
+| Alex's uncle | 100 |
+| Kodiak Partners, in which Alex has a 40% capital and profits interest | 300 |
+| Unrelated individuals | 250 |
+
+None of Alex's partners in Kodiak owns Polar stock directly. Under the §267 constructive ownership rules, what percentage of Polar's stock does Alex own?
+
+- 32%
+  > This leaves out Blake's shares, as the §318 family rules would. Section 267 counts brothers and sisters as family.
+- [o] 47%
+  > Alex owns 20% directly, 15% through his brother, and 12% (40% × 30%) through Kodiak Partners. His uncle's shares are not attributed to him.
+- 57%
+  > This attributes the uncle's 10% to Alex. Aunts, uncles, nieces, nephews, and cousins are not family under §267.
+- 65%
+  > This attributes all of Kodiak's 30% to Alex. Entity attribution is proportionate, so Alex is treated as owning 40% of Kodiak's shares.
+
+Alex owns 20% directly. Family attribution adds all of his brother's 15%, and entity attribution adds his proportionate share of the partnership's stock, 40% × 30% = 12%, for a total of 47%. The uncle is not a family member under §267. Because 47% is not more than 50%, Alex and Polar are not related parties, and §267 would not disallow a loss on a sale between them.
+
+</MultipleChoice>
+
 ---
 
 ## Loss Disallowance (IRC §267(a)(1)) {/* #loss-disallowance-irc-267a1 */}
@@ -164,6 +191,23 @@ Think of the disallowed loss as a coupon the buyer holds. It can **reduce a gain
 > - **Jordan's loss:** \$55,000 - \$80,000 = (\$25,000), disallowed. Ursa Security's basis is \$55,000.
 > - **Ursa Security's later sale:** \$72,000 - \$55,000 = \$17,000 of realized gain. That is less than the \$25,000 disallowed loss, so Ursa Security recognizes \$0. The remaining \$8,000 of disallowed loss is gone for good.
 
+<MultipleChoice>
+
+Riley owns 45% of the stock of Bear Co., and Riley's grandfather owns 10%; unrelated investors own the rest. In 2025, Riley sold investment land with an adjusted basis of \$140,000 to Bear Co. for its \$110,000 FMV. In 2027, Bear Co. sells the land to an unrelated buyer for \$165,000. What amount of loss can Riley deduct for 2025, and what amount of gain does Bear Co. recognize in 2027, respectively?
+
+- [o] \$0; \$25,000
+  > Riley is related to Bear Co. (55% with the grandfather's shares), so the \$30,000 loss is disallowed. Bear's \$55,000 gain is reduced by the disallowed loss to \$25,000.
+- \$0; \$55,000
+  > This disallows Riley's loss but forgets that the buyer can use it. The disallowed loss reduces Bear's gain on a later sale to an unrelated party.
+- \$30,000; \$25,000
+  > This lets Riley deduct the loss and also lets Bear use it, counting it twice. A loss disallowed to the seller is available only to reduce the buyer's later gain.
+- \$30,000; \$55,000
+  > This treats Riley and Bear as unrelated. A grandparent is an ancestor, so the grandfather's 10% is attributed to Riley, for 55% in all.
+
+Riley owns 45% directly and 10% through family attribution from an ancestor, 55% in all, so Riley and Bear Co. are related under §267, and Riley's \$30,000 loss (\$110,000 - \$140,000) is disallowed. Bear Co.'s basis is its \$110,000 cost, so its realized gain in 2027 is \$165,000 - \$110,000 = \$55,000. Because the gain exceeds the disallowed loss, Bear recognizes \$55,000 - \$30,000 = \$25,000.
+
+</MultipleChoice>
+
 ---
 
 ## Gain Recharacterization: Capital to Ordinary (IRC §1239) {/* #gain-recharacterization-capital-to-ordinary-irc-1239 */}
@@ -198,6 +242,23 @@ Control is measured with the §267(c) attribution rules (other than the partner 
 > **Example:** Quinn owns 100% of Salmon Entertainment and sells it a building for \$500,000. Quinn's adjusted basis is \$350,000, and Salmon Entertainment will depreciate the building in its business. Without §1239, much of the \$150,000 gain could have been §1231 gain taxed at capital gain rates. Because the buyer is Quinn's controlled entity and the building is depreciable in its hands, the entire **\$150,000 gain is ordinary income**.
 
 > **Example:** Ellis sells a business computer (cost \$6,000, adjusted basis \$2,000) to Ellis's sibling, Lee, for \$5,000, and Lee uses it in a sole proprietorship. Siblings are related under §267 but **not** under §1239, because no entity is involved. The \$3,000 gain keeps its normal character, which here is ordinary income anyway under §1245, because it is less than the \$4,000 of depreciation taken.
+
+<MultipleChoice>
+
+Harper owns 20% of the stock of Kodiak Corp., and Harper's son owns 35%; unrelated investors own the rest. Harper sells Kodiak a building and its land that she had used in her sole proprietorship, and Kodiak will use the building in its business. The price allocates \$330,000 to the building, whose adjusted basis is \$210,000 after \$90,000 of straight-line depreciation, and \$70,000 to the land, which equals its basis. What amount of ordinary income does Harper recognize on the sale?
+
+- \$0
+  > This treats Kodiak as unrelated, so the gain is §1231 gain with no §1250 recapture. Harper's son's shares are attributed to her, giving her 55% of Kodiak.
+- \$18,000
+  > This applies §291, which makes 20% of the depreciation ordinary only when a corporation sells real property. Harper is an individual, and §1239 applies in any case.
+- \$90,000
+  > This treats the part of the gain that reflects depreciation as ordinary. For an individual that part is unrecaptured §1250 gain, still capital, but here §1239 makes the whole gain ordinary.
+- [o] \$120,000
+  > Harper owns 55% of Kodiak counting her son's shares, so Kodiak is her controlled entity, and §1239 makes the entire \$120,000 gain on the depreciable building ordinary.
+
+Section 1239 measures control with the §267(c) attribution rules: Harper owns 20% directly and 35% through her son, 55% in all, so Kodiak is her controlled entity. The building is depreciable in Kodiak's hands, so all of Harper's \$330,000 - \$210,000 = \$120,000 gain on it is ordinary income, not §1231 gain. The land produces no gain or loss, and §1239 would not reach it anyway, because land is not depreciable.
+
+</MultipleChoice>
 
 ---
 
@@ -263,6 +324,23 @@ For a **term loan** (with a fixed repayment date) that is not a gift loan, the l
 
 > **Example:** Harper lends \$60,000 interest-free to her daughter Reese, whose net investment income for the year is \$750. The loan exceeds \$10,000 but not \$100,000, so imputed interest is capped at Reese's net investment income. Because that income is \$1,000 or less, it is treated as \$0, and no interest is imputed this year.
 
+<MultipleChoice>
+
+On January 1, 2027, Pat lends \$90,000 to Pat's daughter, Jamie, as a demand loan at 1% interest, and Jamie pays the \$900 of interest on December 31. Jamie uses the money toward a home. The short-term AFR is 5% for all of 2027; ignore compounding. Jamie's net investment income for 2027 is \$1,800, and the loan has no tax avoidance purpose. What amount of interest income does Pat report for 2027?
+
+- \$900
+  > This reports only the interest Jamie paid. The loan exceeds \$10,000, so interest at the AFR is imputed, limited by Jamie's net investment income.
+- \$1,800
+  > This is the imputed interest alone. Pat also reports the \$900 of interest Jamie actually paid.
+- [o] \$2,700
+  > Pat reports the \$900 actually paid plus \$1,800 of imputed interest: the \$3,600 of forgone interest, capped at Jamie's \$1,800 of net investment income.
+- \$4,500
+  > This imputes the full \$3,600 of forgone interest. For a gift loan of \$100,000 or less, imputed interest is limited to the borrower's net investment income.
+
+Forgone interest is \$90,000 × (5% - 1%) = \$3,600. Because this gift loan between individuals is more than \$10,000 but not more than \$100,000, the imputed interest is limited to Jamie's net investment income of \$1,800, which is more than \$1,000, so the limit does not reduce it to zero. Pat is treated as giving Jamie \$1,800, which Jamie pays back as interest, so Pat's interest income is \$900 + \$1,800 = \$2,700.
+
+</MultipleChoice>
+
 ### Seller-Financed Sales and Original Issue Discount (IRC §1274) {/* #seller-financed-sales-and-original-issue-discount-irc-1274 */}
 
 When a seller finances a sale with a note that carries too little interest, §1274 recasts part of the stated price as interest, called **original issue discount (OID)**.
@@ -297,6 +375,31 @@ When a seller finances a sale with a note that carries too little interest, §12
 Do not confuse the **\$10,000** de minimis rule for loans under §7872 with the **\$250,000** line between §483 and §1274 for seller-financed sales. They apply to different transactions.
 
 :::
+
+<MultipleChoice>
+
+On January 1, 2027, Morgan sells investment land with an adjusted basis of \$150,000 to Bear Co., which Morgan owns entirely, for \$400,000. Bear Co. gives a note with no stated interest, payable in a single \$400,000 payment on December 31, 2029. The applicable federal rates, compounded annually for simplicity, and the present value of \$1 for three periods at each rate are:
+
+| AFR | Rate | Present value of \$1, three periods |
+|---|---:|---:|
+| Short-term | 4% | 0.888996 |
+| Mid-term | 5% | 0.863838 |
+| Long-term | 6% | 0.839619 |
+
+What amount of gain does Morgan realize on the sale?
+
+- \$185,848
+  > This discounts at the long-term AFR, which applies to notes of more than 9 years.
+- \$195,535
+  > This discounts at the mid-term AFR, which applies to notes of more than 3 years. A 3-year note takes the short-term rate.
+- [o] \$205,598
+  > The price is reduced to the note's present value at the short-term AFR, \$400,000 × 0.888996 = \$355,598, less the \$150,000 basis.
+- \$250,000
+  > This uses the stated price. Because the note carries no interest and the price exceeds \$250,000, §1274 recasts part of the price as interest.
+
+The note's term is 3 years, so the short-term AFR applies. Its present value is \$400,000 × 0.888996 = \$355,598, which becomes the selling price, so Morgan realizes a \$205,598 capital gain. The other \$44,402 is original issue discount: interest income to Morgan and an interest deduction for Bear Co. as it accrues over the 3 years. Bear Co.'s basis in the land is \$355,598.
+
+</MultipleChoice>
 
 ### Other Related Party Rules on Dispositions {/* #other-related-party-rules-on-dispositions */}
 

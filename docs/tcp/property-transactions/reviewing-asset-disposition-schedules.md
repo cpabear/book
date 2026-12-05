@@ -27,6 +27,23 @@ A disposition schedule is usually built from the book fixed-asset system's dispo
 - **Abandonments and scrapping.** Equipment junked during the year produces an ordinary loss of its remaining basis.
 - **Related-party transfers.** Read minutes, leases, and purchase agreements for sales to owners, family members, and commonly controlled entities. These rarely come with a Form 1099 and often carry the largest adjustments.
 
+<MultipleChoice>
+
+In March 2026, Bear Co. traded in a delivery van for a new van priced at \$62,000. The old van cost \$50,000, and its tax depreciation totals \$44,000. The dealer allowed \$21,000 for the old van, and Bear paid \$41,000 in cash. The draft disposition schedule omits the trade-in, and the software recorded the new van at \$47,000, the old van's basis plus the cash paid. What gain should Bear report on the trade-in, and what is its basis in the new van, respectively?
+
+- \$0; \$47,000
+  > This is the draft's like-kind treatment. Since 2018, §1031 covers only real property, so trading in a van is a sale.
+- \$15,000; \$47,000
+  > This recognizes the gain but keeps the draft's carryover basis. Once the trade-in is treated as a sale, the new van is a purchase at its full \$62,000 price.
+- [o] \$15,000; \$62,000
+  > The old van is sold for the \$21,000 allowance against its \$6,000 adjusted basis, and the new van's basis is its cost: \$41,000 of cash plus the \$21,000 allowance.
+- \$21,000; \$62,000
+  > This treats the whole trade-in allowance as gain. The gain is the allowance less the old van's \$6,000 adjusted basis.
+
+The trade-in is a disposition that belongs on the schedule. Bear sells the old van to the dealer for the \$21,000 allowance, and the van's adjusted basis is \$50,000 - \$44,000 = \$6,000, so the gain is \$15,000. The gain is less than the \$44,000 of depreciation, so all of it is §1245 ordinary income. The new van's basis is its full \$62,000 cost, which Bear depreciates as a new purchase. The two corrections go together: fixing the missing sale also fixes the new van's basis.
+
+</MultipleChoice>
+
 ### Accuracy: Amount Realized and Adjusted Basis {/* #accuracy-amount-realized-and-adjusted-basis */}
 
 Gain is [amount realized minus adjusted basis](../../reg/property-transactions/gains-and-losses.md#computing-gain-or-loss), and each side has a classic error.
@@ -36,6 +53,23 @@ The **amount realized** is cash, the FMV of property received, and any liability
 The **adjusted basis** must come from the tax fixed-asset records, not the books. Book depreciation is usually straight-line over a useful life; tax depreciation includes [bonus depreciation](../../reg/property-transactions/cost-recovery-depreciation-and-amortization.md#bonus-depreciation), §179 expensing, and MACRS. With 100% bonus depreciation for property acquired after January 19, 2025, and for most property placed in service from late 2017 through 2022, tax basis is often zero while book value is most of the cost.
 
 Basis is reduced by depreciation **allowed or allowable** (§1016(a)(2)), which is why Form 4797 asks for "depreciation allowed or allowable." If the client failed to claim depreciation it was entitled to, basis still drops by the amount it could have claimed. Missed depreciation can often be recovered: when it was missed on two or more consecutive returns, the client can generally claim it with an automatic accounting method change on Form 3115 filed for the year of sale. Finally, real property sold with its land must be split between building and land, using the contract allocation or an appraisal, because they go in different parts of Form 4797.
+
+<MultipleChoice>
+
+In 2026, Kodiak Corp. sold land it had used as a parking lot for ten years (adjusted basis \$140,000) to an unrelated buyer. The closing statement shows a contract price of \$400,000, commissions and closing costs of \$24,000, payoff of Kodiak's \$180,000 mortgage from the proceeds, and \$196,000 of cash to seller. Form 1099-S reports gross proceeds of \$400,000. The draft schedule reports a sales price of \$196,000. What gain should Kodiak report on the sale?
+
+- \$56,000
+  > This is the draft's figure, based on cash to seller. Paying off Kodiak's own mortgage from the proceeds does not reduce the amount realized.
+- \$80,000
+  > This subtracts the mortgage payoff from the price and leaves out the selling costs. The payoff does not reduce the amount realized, and the costs do reduce the gain.
+- \$212,000
+  > This subtracts the \$24,000 of selling costs twice, once from the price and again as part of basis. They count once.
+- [o] \$236,000
+  > The gross price of \$400,000, less \$24,000 of selling costs and the \$140,000 basis, gives a \$236,000 gain.
+
+The amount realized starts from the gross contract price, which is what Form 1099-S reports. The mortgage payoff is Kodiak's own debt repaid from the proceeds, so it does not reduce what Kodiak realized. Commissions and closing costs are expenses of sale, added to basis on Form 4797. The gain is \$400,000 - (\$140,000 + \$24,000) = \$236,000, a §1231 gain on land used in the business.
+
+</MultipleChoice>
 
 ### Character: Apply the Rules in Order {/* #character-apply-the-rules-in-order */}
 
@@ -50,11 +84,45 @@ Character follows the [order of operations](./gains-and-losses-on-asset-disposit
 
 Stock sales have their own checks. A loss on [§1244 stock](./gains-and-losses-on-asset-disposition.md#section-1244-small-business-stock) is ordinary up to \$50,000 a year (\$100,000 on a joint return) only for an original holder of stock issued for money or property by a corporation capitalized at \$1,000,000 or less. A §1202 exclusion depends on the acquisition date and holding period.
 
+<MultipleChoice>
+
+Avery, who is single, sold two business assets to unrelated buyers in 2026, both held more than one year. An office building placed in service in 2015 and depreciated straight-line, with \$120,000 of depreciation, was sold at a gain of \$200,000. A parcel of land used for parking was sold at a loss of \$30,000. Avery's 2023 return reported a net §1231 loss of \$25,000, and he had no other §1231 transactions from 2021 through 2025. What amount of Avery's 2026 gain is unrecaptured §1250 gain, taxed at a maximum rate of 25%?
+
+- \$65,000
+  > This subtracts both the land loss and the lookback from the \$120,000. The land loss reduces the 25% gain only when the net §1231 gain is smaller than the unrecaptured §1250 gain.
+- [o] \$95,000
+  > The \$120,000 of depreciation is less than the \$170,000 net §1231 gain, and the \$25,000 lookback comes out of the 25% gain first.
+- \$120,000
+  > This stops at the depreciation taken. The lookback recapture of the 2023 loss comes out of the unrecaptured §1250 gain first.
+- \$145,000
+  > This is the whole long-term capital gain after the lookback. The 25% rate applies only to the part that reflects depreciation; the rest is taxed at 0%, 15%, or 20%.
+
+The building has no §1250 recapture, because it was depreciated straight-line, so its \$200,000 gain is §1231 gain, of which \$120,000 (the lesser of the gain or the depreciation) is unrecaptured §1250 gain. Netting with the land's \$30,000 loss leaves a \$170,000 net §1231 gain. The lookback makes \$25,000 of it ordinary income, and that amount comes out of the 25% layer first: \$120,000 - \$25,000 = \$95,000 is taxed at up to 25%, and the other \$50,000 at 0%, 15%, or 20%.
+
+</MultipleChoice>
+
 ### Validation Checks and Diagnostics {/* #validation-checks-and-diagnostics */}
 
 Tax software raises two kinds of messages. **Validation checks** test whether the forms agree with each other and with information returns: Form 4797, line 1a against the Forms 1099-S and 1099-B on file, the depreciation in Part III against the tax fixed-asset ledger, Form 6252's recapture line against Part III, and the lookback line against last year's file. **Diagnostics** flag inputs that look wrong: a building in Part I with depreciation, a corporation's building with no §291 amount, or an asset retired in the fixed-asset ledger with no disposition.
 
 Work every message the same way. Trace it to the source document, apply the rule, correct the input (the sales price, asset type, depreciation, or buyer) and recompute. If the item is right as reported, leave it and write a workpaper note explaining why. Never override a computed amount to clear a message. And expect errors that raise no message, because software cannot read a purchase agreement to see who the buyer is, or know about a §1231 loss on a return prepared in another program.
+
+<MultipleChoice>
+
+Tax software raises the following messages on the draft 2026 Form 4797 of Polar Inc., a C corporation, and the reviewer traces each one to the source documents. Which message should the reviewer clear with a workpaper note rather than by changing an input?
+
+- Basis for a machine differs from the tax ledger, which shows 100% bonus depreciation
+  > Basis must come from the tax fixed-asset records, not the books. With 100% bonus depreciation, the machine's tax basis is likely zero, so the input must change.
+- A building sold at a gain after straight-line depreciation shows no section 291 amount
+  > A corporation's building sold at a gain needs a §291 amount: 20% of the lesser of the gain or the depreciation is ordinary income. The input must change.
+- A truck retired in the tax ledger as a trade-in has no matching disposition
+  > Since 2018, a trade-in of a vehicle is a sale, not a like-kind exchange, so the missing disposition must be added.
+- [o] Gross sales price exceeds cash at closing because the buyer assumed Polar's mortgage
+  > A mortgage the buyer assumes is part of the amount realized, so a gross price above the cash received is correct. The reviewer cites the closing statement in a note.
+
+Every message leads back to a source document, and the fix is to the input, never an override of a computed amount. Three of these messages reveal input errors: book basis in place of tax basis, a missing §291 computation, and an unreported trade-in. The fourth reflects a correct entry: the buyer's assumption of Polar's mortgage belongs in the gross sales price, so the reviewer leaves the price as reported and documents why.
+
+</MultipleChoice>
 
 ---
 
@@ -79,6 +147,23 @@ Line numbers follow the IRS's draft 2026 Form 4797. It adds lines for livestock 
 Part II totals on line 19. A corporation carries it to Form 1120, line 9; an individual carries line 20b to Schedule 1 (Form 1040), line 4. A casualty gain on depreciable property passes through Part III first, and only the gain above recapture returns to Form 4684 for the casualty netting. Form 4797 has no line labeled for §1239; report that gain as ordinary gain in Part II, line 11, so none of it reaches the §1231 netting.
 
 An individual's unrecaptured §1250 gain is figured on a worksheet in the Schedule D instructions and entered on Schedule D, line 19. The worksheet starts from the lesser of the depreciation (line 24) or the gain (line 26) for each building in Part III, less any §1250 recapture (line 28g), limits the total to the net §1231 gain on line 8, and then subtracts the lookback on line 9.
+
+<MultipleChoice>
+
+Bear Co., a C corporation, had the following dispositions in 2026, all to unrelated buyers. Which one should Bear enter directly in Part II of Form 4797, Ordinary Gains and Losses?
+
+- [o] A loss on a machine used in the business for eight months
+  > Business property held one year or less is not §1231 property, so its gain or loss is ordinary and goes straight to Part II.
+- A gain on land used as a parking lot for six years
+  > Land used in a business for more than one year is §1231 property, reported in Part I.
+- A gain on equipment held three years, less than its depreciation
+  > Depreciable property held more than one year and sold at a gain goes in Part III, which computes the recapture. Only the recapture total then carries to Part II.
+- A loss on stock of another company held as an investment for two years
+  > Stock held as an investment is a capital asset, reported on Form 8949 and Schedule D, not Form 4797.
+
+Form 4797 sorts dispositions by holding period and character. Part I takes §1231 property held more than one year: land, and depreciable property sold at a loss. Part III takes depreciable property held more than one year and sold at a gain, so the recapture can be computed. Part II takes ordinary gains and losses entered directly, such as property held one year or less, an individual's §1244 loss, and §1239 gain, plus the recapture and lookback amounts carried from the other parts.
+
+</MultipleChoice>
 
 ---
 
@@ -162,6 +247,23 @@ In Part III the building shows a gross sales price of \$800,000, cost plus expen
 
 The recapture on line 14 is the truck's \$31,051 plus the skid steer's \$45,000. Logan's \$342,500 net long-term capital gain is \$162,500 taxed at up to 25% and \$180,000 taxed at 0%, 15%, or 20%; the \$20,000 capital loss offsets the lower-rate gain, not the 25% gain. Recognized gain rose by \$401,051 in all: \$340,000 on the building and land (\$310,000 from the mortgage payoff and \$30,000 from allowable depreciation), \$31,051 from the trade-in, and \$30,000 of recapture pulled into 2026 from the installment years.
 
+<MultipleChoice>
+
+In 2026, Riley sold a small office building to an unrelated buyer. The part of the price allocated to the building, apart from the land, is \$420,000, and there were no selling expenses. The building cost \$390,000 and is depreciated straight-line, and the depreciation allowable through the sale totals \$80,000. Riley's returns claimed only \$60,000, because none was claimed for 2021 and 2022, when the building stood vacant while listed for rent. Riley had no other §1231 transactions in 2026 and no §1231 losses in earlier years. What amount of the gain on the building is unrecaptured §1250 gain?
+
+- \$0
+  > This confuses §1250 recapture, which is zero for straight-line depreciation, with unrecaptured §1250 gain, the part of the §1231 gain that reflects depreciation.
+- \$30,000
+  > This is the gain above the building's original cost, which is taxed at 0%, 15%, or 20%. The 25% layer is the part of the gain that reflects depreciation.
+- \$60,000
+  > This uses the depreciation Riley claimed. Basis falls by depreciation allowed or allowable, so the gain and the 25% layer both reflect the full \$80,000.
+- [o] \$80,000
+  > Basis is reduced by the \$80,000 allowable, so the gain is \$110,000, and the lesser of the gain or the depreciation, \$80,000, is unrecaptured §1250 gain.
+
+Basis is reduced by depreciation allowed or allowable, so the building's adjusted basis is \$390,000 - \$80,000 = \$310,000, not \$330,000, and the gain is \$110,000. With straight-line depreciation there is no §1250 recapture, so all of it is §1231 gain. Unrecaptured §1250 gain is the lesser of the gain or the depreciation, \$80,000, taxed at up to 25%; the other \$30,000 is taxed at 0%, 15%, or 20%. Because the depreciation was missed on two consecutive returns, Riley can generally claim the missing \$20,000 by filing Form 3115 with the 2026 return.
+
+</MultipleChoice>
+
 ---
 
 ## Exercise 2: Panda Industries Inc. {/* #exercise-2-panda-industries-inc */}
@@ -232,6 +334,23 @@ Basis includes the expense of sale, as Form 4797 does. Line 8 is a \$550,000 net
 | Capital loss carryover to 2027 | \$0 | \$52,000 |
 
 The recapture on line 14 is the router's \$330,000, the §291 amount of \$72,000, and the forklift's \$28,000. Panda's gains in taxable income rise from \$50,000 to \$540,000, an increase of \$490,000, or \$102,900 of tax at 21%. Only \$438,000 of that is new gain: \$340,000 on the router, \$28,000 on the forklift, and \$70,000 from the land loss that can no longer offset the building's gain. The other \$52,000 comes from character. A corporation pays one rate on all its income, but only capital gains, including a net §1231 gain, can absorb a capital loss carryover. The net §1231 gain fell from \$550,000 to \$448,000, so \$52,000 of the carryover goes unused and carries to 2027 (it expires after 2029).
+
+<MultipleChoice>
+
+Jordan owns 30% of the stock of Grizzly Inc., a C corporation, and Jordan's daughter owns 40%; unrelated investors own the rest. In 2026, Grizzly sells Jordan an office building and its land for their appraised value of \$500,000, and Jordan will lease the building to tenants. The building, on which Grizzly has claimed \$150,000 of straight-line depreciation, sells for \$380,000 against an adjusted basis of \$300,000. The land sells for \$120,000 against a basis of \$160,000. What amounts of ordinary income and deductible loss should Grizzly report on the sale, respectively?
+
+- \$16,000; \$40,000
+  > This treats the sale as one to an unrelated buyer: a §291 amount on the building and a deductible land loss. Counting his daughter's shares, Jordan owns 70% of Grizzly, so the related party rules apply.
+- \$40,000; \$0
+  > This nets the land loss against the building's gain. Each asset is computed separately, and the disallowed land loss cannot reduce the building's gain.
+- [o] \$80,000; \$0
+  > Section 1239 makes the whole \$80,000 gain on the building ordinary, because the building is depreciable by Grizzly's controlling shareholder, and §267 disallows the \$40,000 land loss.
+- \$80,000; \$40,000
+  > This applies §1239 to the building but deducts the land loss. Section 267 disallows a loss on a sale between a corporation and a more-than-50% shareholder.
+
+Jordan owns 30% directly and 40% through family attribution from his daughter, 70% in all, so he and Grizzly are related under §267, and Grizzly is his controlled entity under §1239. Computed asset by asset, the building's \$80,000 gain is all ordinary income under §1239, which makes the §291 computation unnecessary, and the land's \$40,000 loss is disallowed. Jordan's basis in the land is his \$120,000 cost; if he later sells it at a gain, the \$40,000 disallowed loss reduces that gain.
+
+</MultipleChoice>
 
 ---
 

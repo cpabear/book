@@ -74,6 +74,33 @@ The lookback rule is easy to overlook. Before you call a net §1231 gain capital
 
 :::
 
+<MultipleChoice>
+
+Polar Inc. had no §1231 transactions before 2022. Its net §1231 results since then are:
+
+| Year | Net §1231 gain (loss) |
+|---|---:|
+| 2022 | (\$30,000) |
+| 2023 | 0 |
+| 2024 | 12,000 |
+| 2025 | (7,000) |
+| 2026 | 0 |
+
+In 2027, Polar has a net §1231 gain of \$45,000. What amount of the 2027 gain is ordinary income?
+
+- \$0
+  > This treats the whole net §1231 gain as long-term capital gain. The lookback rule makes it ordinary to the extent of nonrecaptured §1231 losses from the prior 5 years.
+- \$7,000
+  > This looks back only to the most recent loss. The lookback covers all 5 prior years, 2022 through 2026.
+- [o] \$25,000
+  > The nonrecaptured losses are the \$30,000 and \$7,000 losses less the \$12,000 already recaptured in 2024. That much of the 2027 gain is ordinary, and the other \$20,000 is long-term capital gain.
+- \$37,000
+  > This counts both losses but forgets that the 2024 gain already recaptured \$12,000 of the 2022 loss.
+
+The lookback period for 2027 is 2022 through 2026. Polar deducted \$37,000 of net §1231 losses as ordinary in those years, and \$12,000 of them was recaptured when the 2024 gain was treated as ordinary income. The remaining \$25,000 makes \$25,000 of the 2027 gain ordinary income, and the other \$20,000 is long-term capital gain. After 2027, no nonrecaptured losses remain.
+
+</MultipleChoice>
+
 ---
 
 ## Section 1245 Depreciation Recapture {/* #section-1245-depreciation-recapture */}
@@ -103,6 +130,23 @@ Any gain **above** total depreciation is §1231 gain and joins the §1231 nettin
 > | \$140,000 | \$65,000 | \$45,000 (limited to depreciation) | \$20,000 |
 
 Recapture applies to **all** depreciation, whatever the method, and that includes **bonus depreciation** and **§179 expensing**. With 100% bonus depreciation now permanent for property acquired after January 19, 2025, this matters often. If Polar Inc. expenses an \$80,000 machine in full and later sells it for \$50,000, the entire \$50,000 gain is ordinary income.
+
+<MultipleChoice>
+
+In 2024, Panda Industries bought a machine for \$150,000 and placed it in service. Its tax depreciation through the date of sale totals \$125,000: a \$50,000 §179 deduction, \$60,000 of bonus depreciation, and \$15,000 of regular MACRS depreciation. Because the market price of the machine has risen, Panda sells it in 2027 for \$165,000. What amount of the gain is §1231 gain?
+
+- [o] \$15,000
+  > The \$140,000 gain is ordinary income up to all \$125,000 of depreciation, §179 and bonus included. Only the \$15,000 above the machine's original cost is §1231 gain.
+- \$65,000
+  > This leaves the \$50,000 §179 deduction out of recapture. For §1245, a §179 deduction is treated as depreciation.
+- \$125,000
+  > This recaptures only the regular MACRS depreciation. Section 1245 recaptures all depreciation and amortization, including §179 and bonus depreciation.
+- \$140,000
+  > This treats the whole gain as §1231 gain. Gain on §1245 property is ordinary income to the extent of the depreciation taken.
+
+The machine's adjusted basis is \$150,000 - \$125,000 = \$25,000, so the gain is \$165,000 - \$25,000 = \$140,000. Section 1245 makes the gain ordinary income up to the total depreciation, \$125,000, whatever the method. The remaining \$15,000, the excess of the sale price over original cost, is §1231 gain that joins the year's §1231 netting.
+
+</MultipleChoice>
 
 ### Sale at a Loss {/* #sale-at-a-loss */}
 
@@ -144,6 +188,23 @@ Recapture on real property is not only a pre-1987 issue. **Qualified improvement
 ### Corporations: The §291 Add-On {/* #corporations-the-291-add-on */}
 
 C corporations get no capital gain rate preference, so the 25% rate discussed next does not apply to them. Instead, **§291** makes a corporation treat **20%** of the depreciation-related gain on real property as ordinary income: 20% of the lesser of the gain or the straight-line depreciation (more precisely, of the excess of what §1245 would have recaptured over the §1250 recapture). The rest is §1231 gain.
+
+<MultipleChoice>
+
+Grizzly Inc., a C corporation, placed a warehouse in service in 2012 at a cost of \$600,000 for the building, excluding land, and has claimed \$200,000 of straight-line depreciation on it. In 2027, Grizzly sells the building to an unrelated buyer for \$700,000. What amount of the gain on the building is §1231 gain?
+
+- \$100,000
+  > This recaptures all \$200,000 of depreciation, as if the building were §1245 property. A straight-line building is §1250 property, and §291 makes only 20% of the depreciation ordinary.
+- \$240,000
+  > This applies the 20% to the whole \$300,000 gain. Section 291 takes 20% of the lesser of the gain or the depreciation, here \$200,000.
+- [o] \$260,000
+  > Section 291 makes 20% of the \$200,000 of depreciation (\$40,000) ordinary income, and the rest of the \$300,000 gain is §1231 gain.
+- \$300,000
+  > This treats the whole gain as §1231 gain, which is right for an individual's straight-line building but not for a C corporation, which must apply §291.
+
+The building's adjusted basis is \$600,000 - \$200,000 = \$400,000, so the gain is \$300,000. There is no §1250 recapture, because the depreciation was straight-line. Section 291 makes a corporation treat as ordinary income 20% of the excess of what §1245 would have recaptured (the lesser of the \$300,000 gain or the \$200,000 of depreciation) over the §1250 recapture (\$0): 20% × \$200,000 = \$40,000. The other \$260,000 is §1231 gain.
+
+</MultipleChoice>
 
 ---
 
@@ -263,6 +324,23 @@ Watch for facts that knock out §1244: stock received for **services**, a corpor
 
 :::
 
+<MultipleChoice>
+
+Sam and Priya file a joint return for 2027. In 2021, Sam paid \$90,000 for 900 shares issued to him by Cub Outfitters Inc., a domestic operating company that had received \$800,000 in total for its stock. In 2027, the Cub shares became worthless. Also in 2027, Priya sold for \$5,000 shares of Sloth Security Inc. that she had bought in 2022 for \$40,000 from one of its founders. Sloth otherwise meets every §1244 requirement. What amount of ordinary loss can Sam and Priya deduct for 2027 under §1244?
+
+- \$50,000
+  > This applies the \$50,000 limit for single filers. On a joint return, the limit is \$100,000.
+- [o] \$90,000
+  > Sam's \$90,000 loss on stock issued to him by a qualifying corporation is ordinary and within the \$100,000 joint limit. Priya's loss is capital, because she did not buy her shares from the corporation.
+- \$100,000
+  > This adds Priya's \$35,000 loss to Sam's and caps the total at the joint limit. Only an original holder of §1244 stock gets an ordinary loss.
+- \$125,000
+  > This treats both losses as ordinary, with no annual limit. Priya's shares do not qualify, and the joint limit is \$100,000.
+
+Sam acquired his shares directly from Cub for money, and Cub's capitalization was within \$1,000,000, so his \$90,000 loss qualifies. Worthless stock is treated as sold on the last day of the year. The \$90,000 is within the \$100,000 annual limit for a joint return, so all of it is ordinary. Priya bought her Sloth shares from a founder, not from Sloth, so her \$35,000 loss is a long-term capital loss, deductible against capital gains and then up to \$3,000 of ordinary income.
+
+</MultipleChoice>
+
 ---
 
 ## Section 1202 Qualified Small Business Stock {/* #section-1202-qualified-small-business-stock */}
@@ -280,6 +358,23 @@ OBBBA expanded the exclusion for stock acquired after July 4, 2025. These change
 The excluded gain on the newer stock is not an AMT preference. When a partial exclusion applies, the part of the gain left taxable is taxed at a maximum 28% rate.
 
 > **Example:** Casey buys newly issued QSBS from Grizzly Inc., a manufacturer, in September 2025 for \$1,000,000 and sells it in October 2029, more than 4 years but less than 5 years later, for \$5,000,000. The \$4,000,000 gain is well under the per-issuer cap. Of the gain, 75% (\$3,000,000) is excluded, and the remaining \$1,000,000 is taxed at a maximum 28%. Had Casey held the stock for at least 5 years, the entire gain would have been excluded.
+
+<MultipleChoice>
+
+In September 2025, Riley paid \$500,000 for newly issued common stock of Panda Industries Inc., a domestic C corporation that manufactures furniture. Panda's gross assets were \$30 million when the stock was issued, and it meets the active business requirement. Riley plans to sell all of the shares in November 2029 for \$2,500,000. What amount of the gain will Riley exclude from gross income under §1202?
+
+- \$0
+  > This applies the older rule, which requires a holding period of more than 5 years. Stock acquired after July 4, 2025, earns a partial exclusion after 3 years.
+- \$500,000
+  > This is the 25% of the gain that remains taxable, not the 75% that is excluded.
+- \$1,000,000
+  > This uses the 50% exclusion for stock held at least 3 years. Riley will have held the stock more than 4 years, which raises the exclusion to 75%.
+- [o] \$1,500,000
+  > Riley will have held the stock at least 4 years but less than 5, so 75% of the \$2,000,000 gain is excluded.
+
+Riley's gain will be \$2,500,000 - \$500,000 = \$2,000,000, well under the per-issuer cap. For stock acquired after July 4, 2025, the exclusion is 50% after 3 years, 75% after 4, and 100% after 5. A sale in November 2029, about 4 years and 2 months after the purchase, excludes \$1,500,000, and the other \$500,000 is taxed at a maximum 28% rate. Holding the shares until September 2030, 5 years after the purchase, would exclude the entire gain.
+
+</MultipleChoice>
 
 ---
 
@@ -362,6 +457,23 @@ All §1245 and §1250 recapture is recognized **in the year of sale**, even if n
 > | Year 2 | \$100,000 | \$26,667 | \$0 | \$26,667 |
 > | Year 3 | \$100,000 | \$26,667 | \$0 | \$26,667 |
 > | **Total** | **\$300,000** | **\$80,000** (after rounding) | **\$120,000** | **\$200,000** |
+
+<MultipleChoice>
+
+In 2027, Avery sells business equipment (§1245 property) to an unrelated buyer for \$200,000. The equipment cost \$180,000, and Avery has claimed \$100,000 of depreciation, so its adjusted basis is \$80,000. The buyer pays \$50,000 at closing in 2027 and \$50,000 in each of 2028, 2029, and 2030, with adequate stated interest. What amount of gain does Avery recognize in 2027?
+
+- \$30,000
+  > This applies the installment method to the whole \$120,000 gain (60% of the \$50,000 payment). Depreciation recapture cannot be deferred.
+- \$100,000
+  > This reports the recapture but leaves out the installment gain on the \$50,000 received in 2027.
+- [o] \$105,000
+  > All \$100,000 of recapture is recognized in 2027, plus 10% of the \$50,000 payment for the remaining \$20,000 of gain.
+- \$120,000
+  > This recognizes the whole gain in the year of sale. Only the recapture is accelerated; the \$20,000 above it is reported as the payments arrive.
+
+Avery's gain is \$200,000 - \$80,000 = \$120,000. The first \$100,000, equal to the depreciation taken, is §1245 recapture, all ordinary income in 2027. The recapture is added to basis in computing gross profit, so the gross profit percentage is (\$200,000 - \$80,000 - \$100,000) ÷ \$200,000 = 10%. Each \$50,000 payment brings \$5,000 of §1231 gain, so Avery recognizes \$100,000 + \$5,000 = \$105,000 in 2027 and \$5,000 in each later year.
+
+</MultipleChoice>
 
 ### When the Installment Method Is Not Available {/* #when-the-installment-method-is-not-available */}
 

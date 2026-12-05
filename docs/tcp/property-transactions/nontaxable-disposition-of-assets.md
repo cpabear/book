@@ -34,6 +34,23 @@ For real property, "like kind" is very broad. Any real property held for busines
 
 :::
 
+<MultipleChoice>
+
+Which of the following exchanges by Bear Co. qualifies for nonrecognition as a like-kind exchange under §1031? In each, Bear gives up the first property and receives the second.
+
+- [o] A rental apartment building, for vacant land held for investment
+  > Both are real property held for business or investment, and improved and unimproved real property are like kind to each other.
+- Delivery trucks used in its business, for newer delivery trucks
+  > Since 2018, §1031 applies only to real property. Trading in trucks is a taxable sale of the old trucks.
+- Lots it holds for sale to customers, for farmland held for investment
+  > Property held primarily for sale is excluded, even when it is real property. The lots are inventory in Bear's hands.
+- A warehouse in Ohio, for a warehouse in Mexico
+  > U.S. real property and foreign real property are not like kind, even when the buildings are used the same way.
+
+For real property, "like kind" refers to the nature of the property, not its grade or quality, so any U.S. real property held for business or investment can be exchanged for any other. What disqualifies an exchange is the kind of property (personal property, stocks, or partnership interests), how it is held (inventory or personal use), or its location (U.S. real property for foreign real property).
+
+</MultipleChoice>
+
 ### Boot {/* #boot */}
 
 A like-kind exchange is rarely an even swap. When values differ, one party adds **boot**: cash, other property, or relief from a liability.
@@ -133,6 +150,23 @@ Check: \$550,000 FMV - \$150,000 deferred gain = \$400,000.
 
 Check: \$500,000 FMV - \$250,000 deferred gain = \$250,000. Priya, who has net liabilities assumed, gave boot and recognizes no gain.
 
+<MultipleChoice>
+
+Polar Inc. exchanges an office building (adjusted basis \$250,000, FMV \$600,000, subject to a \$100,000 mortgage) for Grizzly Inc.'s warehouse (FMV \$650,000, subject to a \$180,000 mortgage). Each company assumes the other's mortgage, and Grizzly also pays Polar \$30,000 of cash. Both properties are held for use in a business. What amount of gain does Polar recognize?
+
+- \$0
+  > This offsets the \$30,000 of cash Polar received against the net \$80,000 of liabilities it assumed. Liabilities assumed offset liabilities relieved, but never cash received.
+- [o] \$30,000
+  > Polar assumed more debt than it was relieved of, so it has no net liability relief. The cash is boot received, and the \$350,000 realized gain is recognized to that extent.
+- \$110,000
+  > This treats the net \$80,000 of liabilities Polar assumed as boot received. Assuming the other party's mortgage is boot given, which never triggers gain.
+- \$130,000
+  > This counts the full \$100,000 of mortgage relief as boot without netting the \$180,000 mortgage Polar assumed.
+
+Polar's amount realized is \$650,000 + \$30,000 + \$100,000 - \$180,000 = \$600,000, so its realized gain is \$600,000 - \$250,000 = \$350,000. The liabilities are netted: Polar was relieved of \$100,000 and assumed \$180,000, so it has no net liability relief. The \$30,000 of cash it received is not offset by the liabilities it assumed, so its recognized gain is the lesser of \$30,000 or \$350,000. Polar's basis in the warehouse is \$250,000 - \$130,000 + \$180,000 + \$30,000 = \$330,000, which is its \$650,000 FMV less the \$320,000 deferred gain.
+
+</MultipleChoice>
+
 ### Related Party Exchanges {/* #related-party-exchanges */}
 
 If the parties to a like-kind exchange are **related** (under the §267(b) or §707(b)(1) definitions: family members, controlled entities, and so on), both must keep the property they received for at least **2 years**. If either one disposes of it sooner, the exchange is disqualified, and the gain that was deferred becomes taxable in the year of the later disposition. The rule stops related parties from swapping a high-basis property and a low-basis property so that the one with high basis can sell for cash with little gain. Exceptions apply for dispositions after the death of either party, for involuntary conversions, and when tax avoidance was not a principal purpose.
@@ -180,6 +214,23 @@ If the taxpayer has **actual or constructive receipt** of the proceeds, for exam
 
 Check: \$950,000 FMV - \$400,000 deferred gain = \$550,000. Because Ursa Security reinvested all of the proceeds and more, it received no boot and defers the entire gain.
 
+<MultipleChoice>
+
+On October 20, 2026, Bear Co., a calendar-year corporation, transfers a warehouse to a buyer, and a qualified intermediary holds the \$800,000 of proceeds. On November 20, 2026, Bear identifies a replacement office building in writing. Bear's 2026 return is due April 15, 2027, and Bear does not extend it. What is the latest date on which Bear can receive the office building for the exchange to qualify under §1031?
+
+- December 4, 2026
+  > This is the end of the 45-day identification period. Bear met that deadline on November 20, and receiving the property has its own, later deadline.
+- [o] April 15, 2027
+  > The exchange period ends 180 days after the transfer (April 18, 2027) or on the due date of the return for the year of the transfer, whichever is earlier. Without an extension, the return is due April 15.
+- April 18, 2027
+  > This is 180 days after the transfer, but the exchange period ends sooner if the return's due date comes first. Bear did not extend, so April 15 comes first.
+- October 15, 2027
+  > This is the due date of an extended return. Bear did not extend, and even with an extension the exchange period could not run past 180 days.
+
+The exchange period ends on the earlier of 180 days after the transfer of the relinquished property or the due date, including extensions, of the transferor's return for the year of the transfer. One hundred eighty days after October 20, 2026, is April 18, 2027, but Bear's unextended return is due April 15, 2027. Had Bear extended its return, it would have had the full 180 days, so a taxpayer who transfers property late in the year and still needs time should extend.
+
+</MultipleChoice>
+
 ---
 
 ## Involuntary Conversions (IRC §1033) {/* #involuntary-conversions-irc-1033 */}
@@ -215,6 +266,23 @@ An **involuntary conversion** occurs when property is destroyed, stolen, condemn
 The replacement standard for **condemned business or investment real property** is the broad like-kind standard, while other conversions use the narrower functional-use test. This distinction is frequently tested.
 
 :::
+
+<MultipleChoice>
+
+On August 14, 2026, the state condemned an office building that Grizzly Inc., a calendar-year corporation, held for rental to tenants. The state paid Grizzly an award that day, and Grizzly realized a gain. Grizzly elects §1033 and plans to buy a warehouse to lease to tenants. What is the last day on which Grizzly can buy the replacement property and defer all of the gain?
+
+- February 10, 2027
+  > This is 180 days after the condemnation, the deadline for receiving property in a deferred §1031 exchange. Section 1033 has its own, longer replacement periods.
+- December 31, 2028
+  > This applies the general 2-year period for destroyed or stolen property. Condemned real property held for business or investment gets 3 years.
+- August 14, 2029
+  > This counts 3 years from the condemnation. The period runs from the end of the tax year in which the gain is first realized.
+- [o] December 31, 2029
+  > For condemned real property held for business or investment, the replacement period ends 3 years after the close of the tax year in which gain is first realized, here 2026.
+
+Because the building was condemned real property held for business use, two special rules apply. The replacement period ends 3 years after the close of the first tax year in which any part of the gain is realized, December 31, 2029. And the replacement only has to be like-kind real property, the broader §1031 standard, so a rental warehouse qualifies. Grizzly recognizes gain only to the extent the award exceeds the cost of the replacement property.
+
+</MultipleChoice>
 
 ### Gain Recognition and Basis {/* #gain-recognition-and-basis */}
 
@@ -353,6 +421,23 @@ A sale under **threat of condemnation** is treated as a condemnation, so §1033 
 | **Basis of replacement lot** | \$185,000 - \$65,000 | **\$120,000** |
 
 The threat must be real: the owner must have been notified or have reasonable grounds to believe condemnation is imminent. A rumor is not enough.
+
+<MultipleChoice>
+
+Kodiak Partners receives written notice that the state will condemn its warehouse (adjusted basis \$260,000) to widen a highway. Before the condemnation, Kodiak sells the warehouse to the state for \$500,000. Eighteen months later, it buys a replacement warehouse for \$440,000 and elects §1033. What are Kodiak's recognized gain and its basis in the replacement warehouse, respectively?
+
+- \$0; \$200,000
+  > This defers the whole \$240,000 gain. Gain is recognized to the extent the \$500,000 of proceeds exceeds the \$440,000 reinvested.
+- [o] \$60,000; \$260,000
+  > The \$60,000 not reinvested is recognized, and the \$180,000 deferred gain reduces the warehouse's \$440,000 cost to \$260,000.
+- \$60,000; \$440,000
+  > This recognizes the right gain but gives the warehouse a cost basis. The \$180,000 deferred gain reduces the replacement's basis.
+- \$240,000; \$440,000
+  > This treats the sale as a voluntary, taxable sale. A sale under threat of condemnation is treated as a condemnation, so §1033 applies.
+
+A sale to the government after written notice of a coming condemnation is treated as an involuntary conversion. The realized gain is \$500,000 - \$260,000 = \$240,000, and Kodiak recognizes the lesser of that gain or the \$60,000 of proceeds it did not reinvest. The other \$180,000 is deferred, so the replacement's basis is \$440,000 - \$180,000 = \$260,000. Eighteen months is well within the 3-year period for condemned business real property, and a warehouse replacing a warehouse meets either replacement standard.
+
+</MultipleChoice>
 
 ### Example 10: A Transaction That Does Not Qualify {/* #example-10-a-transaction-that-does-not-qualify */}
 

@@ -50,6 +50,23 @@ A contribution of property worth less than its basis is also tax-free, and the b
 > | **Alex's loss** | **\$45,000** |
 > | **Sam's loss** | **\$5,000** |
 
+<MultipleChoice>
+
+Jordan contributes land held for investment (FMV \$120,000, adjusted basis \$150,000) to Kodiak Partners for a 40% interest in capital and profits. The other partners contribute \$180,000 of cash for the remaining 60%. Three years later, Kodiak sells the land to an unrelated buyer for \$100,000. What amount of the loss on the sale is allocated to Jordan?
+
+- \$8,000
+  > This is only Jordan's 40% share of the \$20,000 decline after the contribution. The \$30,000 built-in loss is not lost; it is reserved for Jordan.
+- \$20,000
+  > This splits the whole \$50,000 tax loss 40/60 under the partnership agreement. The \$30,000 of loss that arose before the contribution goes only to Jordan.
+- \$30,000
+  > This allocates the built-in loss to Jordan but leaves out his 40% share of the \$20,000 decline in value after the contribution.
+- [o] \$38,000
+  > Jordan takes the \$30,000 built-in loss plus 40% of the \$20,000 loss that arose after the contribution (\$8,000).
+
+Kodiak's tax loss is \$100,000 - \$150,000 = \$50,000. Under §704(c)(1)(C), the \$30,000 built-in loss (\$150,000 basis - \$120,000 FMV at contribution) can be taken into account only by Jordan. For the other partners, the land's basis is treated as its \$120,000 FMV, so they share only the \$20,000 decline after the contribution: \$12,000 for them and \$8,000 for Jordan. Jordan's total is \$30,000 + \$8,000 = \$38,000. Had Jordan sold the land to an unrelated buyer and contributed cash instead, he could have deducted the \$30,000 loss at once.
+
+</MultipleChoice>
+
 ### Planning Points for Contributions {/* #planning-points-for-contributions */}
 
 | Strategy | Description |
@@ -98,9 +115,28 @@ Distinguish a guaranteed payment from a §707(a) payment. A guaranteed payment i
 | **Property** | No gain or loss; the partner takes the lesser of inside basis or remaining outside basis | A partner with low outside basis takes a reduced basis in the property |
 | **Contributed property to another partner within 7 years** | The contributing partner recognizes the remaining built-in gain or loss (§704(c)(1)(B)) | Wait 7 years, or distribute the property back to its contributor |
 
+When a partner receives cash and property in the same distribution, the cash comes first. It reduces outside basis, and the property then takes the lesser of its inside basis or the outside basis that is left. For example, if Sam's outside basis is \$30,000 and he receives \$10,000 of cash and equipment with an inside basis of \$25,000, the cash reduces his basis to \$20,000, and the equipment takes a \$20,000 basis. Sam recognizes no gain, and his outside basis falls to zero; the lower basis in the equipment means more gain when he sells it.
+
 The 7-year rule closes an obvious loophole. Without it, a partner could contribute appreciated property, let the partnership hand it to another partner, and escape the built-in gain. A companion rule (§737) taxes the contributor if, within the same 7 years, the contributor receives **other** property while the partnership still holds the appreciated property the contributor put in.
 
 > **Example:** Go back to Jordan's land, with its \$200,000 built-in gain, before Kodiak Partners sells it. Suppose Jordan contributed it in 2024, and in 2027, when the land is worth \$350,000, Kodiak distributes it to Dana. Because this is within 7 years, Jordan recognizes the **\$200,000** of precontribution gain (but not the later appreciation), even though he receives nothing. His outside basis and Kodiak's basis in the land each increase by \$200,000, so Dana takes the land with a \$300,000 basis (assuming her outside basis is at least that much).
+
+<MultipleChoice>
+
+Alex's outside basis in Grizzly Partners is \$40,000. In a nonliquidating distribution, Grizzly distributes to Alex \$15,000 of cash and a parcel of land with an inside basis of \$45,000 and an FMV of \$55,000. Grizzly bought the land years ago, Alex has contributed only cash to Grizzly, and Grizzly has no hot assets. What is Alex's basis in the land?
+
+- [o] \$25,000
+  > The cash first reduces Alex's outside basis to \$25,000, and the land takes the lesser of its \$45,000 inside basis or that \$25,000.
+- \$40,000
+  > This applies the outside basis limit before subtracting the cash. The cash is distributed first, so only \$25,000 of outside basis is left for the land.
+- \$45,000
+  > This carries over the partnership's inside basis without the limit. In a nonliquidating distribution, property cannot take more basis than the partner's remaining outside basis.
+- \$55,000
+  > This is the land's FMV, the basis a shareholder takes in property distributed by a corporation. A partner takes a carryover basis, limited by outside basis.
+
+The \$15,000 of cash is less than Alex's \$40,000 outside basis, so he recognizes no gain, and his basis drops to \$25,000. The land then takes the lesser of Grizzly's \$45,000 inside basis or Alex's \$25,000 remaining outside basis, and his outside basis falls to zero. The lower basis defers gain rather than forgiving it: if Alex later sells the land for \$55,000, he recognizes \$30,000 of gain.
+
+</MultipleChoice>
 
 ### Comparing Payment Types {/* #comparing-payment-types */}
 
@@ -131,7 +167,7 @@ The part of the gain attributable to the partnership's **hot assets** is ordinar
 | Hot asset | Examples |
 |---|---|
 | **Unrealized receivables** | A cash-method partnership's accounts receivable, and depreciation recapture on §1245 and §1250 property |
-| **Inventory items** | Any inventory that has appreciated (the "substantially appreciated" test applies only to certain distributions, not to sales of interests) |
+| **Inventory items** | All inventory items, whether or not they have appreciated (the "substantially appreciated" test applies only to certain distributions, not to sales of interests) |
 
 > **Example:** Morgan sells a 25% interest in Sun Bear Partners for \$200,000. Morgan's outside basis is \$120,000, and the partnership has no liabilities. Morgan's 25% share of the partnership's assets is:
 >
@@ -161,6 +197,23 @@ A sale of a partnership interest is not automatically all capital gain. Service 
 | **Do not expect to convert hot asset income** | Collecting receivables or selling inventory before the sale does not help: the seller's share of that ordinary income arrives through the K-1 instead of through §751 |
 | **Compare a sale with a retirement** | A retiring partner whose interest is liquidated by the partnership is taxed under §736 (below), which can produce different character and deductions |
 
+<MultipleChoice>
+
+Riley sells her 30% interest in Grizzly Partners to an unrelated buyer for \$170,000 of cash, and the buyer takes over her \$40,000 share of the partnership's liabilities. Riley's outside basis on the date of sale, including her share of the liabilities, is \$110,000. Grizzly uses the cash method. Riley's share of its assets includes accounts receivable with a basis of \$0 and an FMV of \$30,000, and equipment with \$15,000 of potential §1245 recapture. Grizzly's other assets are cash and land held for investment. What amount of capital gain does Riley report on the sale?
+
+- [o] \$55,000
+  > The amount realized is \$170,000 + \$40,000 = \$210,000, for a \$100,000 gain. The \$45,000 attributable to the receivables and the recapture is ordinary income under §751, which leaves \$55,000 of capital gain.
+- \$70,000
+  > This treats the \$15,000 of §1245 recapture as capital gain. For §751, depreciation recapture is an unrealized receivable, so it produces ordinary income.
+- \$85,000
+  > This treats the \$30,000 of receivables as capital gain. A cash-method partnership's receivables are unrealized receivables, a hot asset.
+- \$100,000
+  > This treats the whole gain as capital gain. Under §751, the part of the gain attributable to hot assets is ordinary income.
+
+Relief from Riley's share of partnership liabilities is part of her amount realized: \$170,000 + \$40,000 = \$210,000. Her gain is \$210,000 - \$110,000 = \$100,000. Section 751 looks through to the hot assets: if Grizzly sold them at FMV, Riley would have \$30,000 of ordinary income from the receivables and \$15,000 from the recapture. So \$45,000 of her gain is ordinary income, and the other \$55,000 is capital gain.
+
+</MultipleChoice>
+
 ---
 
 ## Comparing the Alternatives {/* #comparing-the-alternatives */}
@@ -187,6 +240,23 @@ If a partner contributes property and receives a related distribution of money o
 Signs of a disguised sale include a short time between contribution and distribution, a distribution that approximates the contributed property's value, and a partner who bore little risk from the partnership's business in the meantime.
 
 :::
+
+<MultipleChoice>
+
+Sam contributes land (FMV \$500,000, adjusted basis \$200,000) to Grizzly Partners. Eighteen months later, Grizzly distributes \$150,000 of cash to Sam. The distribution is not a guaranteed payment or a normal operating cash flow distribution, and no facts rebut the presumption that applies. Sam's outside basis just before the distribution is \$200,000. What amount of gain does Sam recognize on the transaction?
+
+- \$0
+  > This treats the cash as an ordinary distribution, tax-free because it is less than Sam's outside basis. A distribution within 2 years of a contribution is presumed to be part of a sale.
+- [o] \$90,000
+  > Sam is treated as selling 30% of the land (\$150,000 ÷ \$500,000), so 30% of its basis (\$60,000) offsets the \$150,000 amount realized.
+- \$150,000
+  > This treats the whole distribution as gain, without allocating any basis to the part of the land sold.
+- \$300,000
+  > This treats the whole parcel as sold. Only the part paid for by the distribution is sold; Sam contributed the other 70%.
+
+A contribution and a related distribution within 2 years are presumed to be a disguised sale under §707(a)(2)(B). When the cash is less than the property's value, the partner sells only part of it: \$150,000 ÷ \$500,000 = 30%. Sam's amount realized is \$150,000 and his basis in the part sold is 30% × \$200,000 = \$60,000, so he recognizes \$90,000 of gain. The other 70% of the land is a tax-free contribution with a carryover basis of \$140,000.
+
+</MultipleChoice>
 
 ### Payments to a Retiring or Deceased Partner (§736) {/* #payments-to-a-retiring-or-deceased-partner-736 */}
 
