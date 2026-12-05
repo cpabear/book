@@ -19,7 +19,24 @@ On the exam, this shows up as a translation task: given a **Schedule K-1** or a 
 | **Partnership** (including a multi-member LLC) | Form 1065 (information return) | Schedule K-1 (Form 1065) | Schedule E and other schedules by item |
 | **S corporation** | Form 1120-S (information return) | Schedule K-1 (Form 1120-S) | Schedule E and other schedules by item |
 
-A **disregarded entity** is a single-member LLC that has not elected to be taxed as a corporation (Reg. §301.7701-3). It files no income tax return of its own, and all of its income and expenses appear on the owner's return.
+A **disregarded entity** is a single-member LLC that has not elected to be taxed as a corporation (Reg. §301.7701-3). It files no income tax return of its own, and all of its income and expenses appear on the owner's return. Each activity goes where it would go if the owner ran it directly: a business on Schedule C, subject to self-employment tax, and rental real estate on Schedule E, which is not self-employment income.
+
+<MultipleChoice>
+
+Ursa owns Polar Rentals LLC, a single-member LLC that has not elected to be taxed as a corporation. The LLC owns an apartment building, and in 2026 it has \$40,000 of net rental income. Ursa approves tenants and sets the rents, but she is not a real estate dealer and the LLC provides no hotel-type services. How should Ursa report the net rental income?
+
+- On Schedule C, subject to self-employment tax
+  > A single-member LLC reports a business on Schedule C, but ordinary rental real estate goes on Schedule E, and its income is not self-employment income.
+- On Form 1065, with a Schedule K-1 issued to Ursa as the owner
+  > A partnership return is required only when an LLC has two or more members. A single-member LLC is disregarded unless it elects corporate status.
+- On Form 1120, taxed at the 21% corporate rate
+  > The LLC would file Form 1120 only if it elected to be taxed as a corporation, which Polar Rentals has not done.
+- [o] On Schedule E, not subject to self-employment tax
+  > A disregarded LLC's rental real estate is reported as if Ursa owned the building directly, on Schedule E, and rental income from real estate is excluded from self-employment income.
+
+A single-member LLC that does not elect corporate status is a disregarded entity: it files no return, and its activities appear on the owner's return as if the owner carried them on directly. Rental real estate goes on Schedule E, Part I, and rents from real estate are excluded from net earnings from self-employment unless the owner is a dealer or provides substantial services, as a hotel does. Ursa's \$40,000 is subject to income tax (and possibly the net investment income tax) but not self-employment tax.
+
+</MultipleChoice>
 
 ---
 
@@ -29,7 +46,24 @@ The K-1 is the bridge between the entity's return and the owner's Form 1040. It 
 
 > **Example:** Grizzly Partners earns \$200,000 of ordinary business income and \$30,000 of long-term capital gain. The capital gain is separately stated, because each partner taxes it at preferential rates and nets it against his or her own capital losses.
 
-Common separately stated items include rental real estate income, interest, dividends, capital gains and losses, §1231 gains and losses, charitable contributions, the §179 deduction, tax-exempt income, foreign taxes paid, and (for partnerships) guaranteed payments and self-employment earnings. Distributions also appear on the K-1, but they are not income; they reduce the owner's basis. The owner is taxed on his or her share of the entity's income whether or not any cash is distributed. That share follows the partnership agreement for a partner, and is strictly pro rata by shares owned and days held for an S corporation shareholder.
+Common separately stated items include rental real estate income, interest, dividends, capital gains and losses, §1231 gains and losses, charitable contributions, the §179 deduction, tax-exempt income, foreign taxes paid, and (for partnerships) guaranteed payments and self-employment earnings. Distributions also appear on the K-1, but they are not income; they reduce the owner's basis. The owner is taxed on his or her share of the entity's income whether or not any cash is distributed. That share follows the partnership agreement for a partner, and is strictly pro rata by shares owned and days held for an S corporation shareholder. When a shareholder sells his or her entire interest during the year, the S corporation spreads the year's items evenly over every day of the year, and the seller counts the day of the sale. The only alternative is to close the books on the date of the sale and allocate the items actually earned before and after it, which requires the agreement of the corporation and every affected shareholder (the seller and the buyers).
+
+<MultipleChoice>
+
+Kodiak Inc., a calendar-year S corporation, has \$365,000 of ordinary business income for 2026, of which \$100,000 was earned from January 1 through May 26. Lee owned 40% of Kodiak's stock from January 1 until May 26, when he sold all of it to Mia, so Lee is treated as holding the shares for 146 days. Before the sale, Kodiak distributed \$30,000 to Lee. The corporation and its shareholders do not elect to close the books. What amount of Kodiak's ordinary business income should Lee report for 2026?
+
+- \$30,000
+  > This reports the cash Lee received. Distributions are not income to the shareholder; he is taxed on his share of the corporation's income whether or not it is distributed.
+- \$40,000
+  > This is 40% of the income actually earned before the sale, the result of closing the books. Without that election, income is allocated evenly to each day of the year.
+- [o] \$58,400
+  > Lee's share is 40% of \$365,000, allocated to the 146 days he held the stock: \$365,000 × 40% × 146/365.
+- \$146,000
+  > This gives Lee 40% of the full year's income. He reports only the part allocated to the days he owned the shares; Mia reports the rest.
+
+S corporation items are allocated per share, per day. Kodiak's \$365,000 of ordinary income works out to \$1,000 a day, and Lee's 40% share for 146 days is \$1,000 × 40% × 146 = \$58,400. Closing the books would have given him 40% of the \$100,000 actually earned through May 26, but that method requires the agreement of the corporation and both Lee and Mia. The \$30,000 distribution reduces Lee's stock basis; it is not income.
+
+</MultipleChoice>
 
 ---
 
@@ -59,7 +93,34 @@ Common separately stated items include rental real estate income, interest, divi
 
 :::
 
-The QBI deduction is figured on the owner's return, not the entity's. The K-1 supplies each business's QBI, W-2 wages, and UBIA so the owner can apply the limits described in [Adjustments and Deductions](./adjustments-and-deductions.md). Guaranteed payments to a partner and reasonable compensation paid to an S corporation shareholder are not QBI.
+The QBI deduction is figured on the owner's return, not the entity's. The K-1 supplies each business's QBI, W-2 wages, and UBIA so the owner can apply the limits described in [Adjustments and Deductions](./adjustments-and-deductions.md). Guaranteed payments to a partner and reasonable compensation paid to an S corporation shareholder are not QBI. Neither are investment items that pass through on the K-1, such as interest, dividends, and capital gains, and distributions are never income at all.
+
+<MultipleChoice>
+
+Rene is a general partner in Grizzly Partners, a manufacturing business that is not a specified service trade or business. Rene's 2026 Schedule K-1 reports the following:
+
+| Item | Amount |
+|---|---:|
+| Ordinary business income | \$80,000 |
+| Guaranteed payments for services | 30,000 |
+| Interest income | 2,000 |
+| Net long-term capital gain | 5,000 |
+| Cash distributions | 40,000 |
+
+What amount of qualified business income from Grizzly should Rene use in computing the QBI deduction?
+
+- [o] \$80,000
+  > Only the ordinary business income is QBI. Guaranteed payments, investment income such as interest and capital gains, and distributions are all excluded.
+- \$82,000
+  > This adds the interest income. Interest that is not properly allocable to the business is investment income, not QBI.
+- \$110,000
+  > This adds the guaranteed payments. Guaranteed payments for services are excluded from QBI, much as an S corporation shareholder's salary is.
+- \$120,000
+  > This adds the cash distributions. A distribution is a withdrawal that reduces basis; it is not income, let alone QBI.
+
+QBI is the net income from a qualified trade or business, which for a partner is the share of ordinary business income: \$80,000. Guaranteed payments are excluded by statute, and so are investment items such as interest not allocable to the business and capital gains. Distributions are not income. Because Grizzly is not an SSTB, the \$80,000 is QBI however high Rene's taxable income is, although the W-2 wage and property limit can still cap the deduction at higher incomes.
+
+</MultipleChoice>
 
 ---
 
@@ -75,6 +136,25 @@ Under §707(c), a **guaranteed payment** is a payment to a partner for services 
 > **Example:** Jordan, a general partner in Grizzly Partners, receives a \$60,000 guaranteed payment for managing the business, and the partnership also allocates Jordan \$40,000 of ordinary income. Jordan reports \$100,000 on Schedule E, and all \$100,000 is self-employment income on Schedule SE (where the 92.35% factor then applies).
 
 Guaranteed payments for services are self-employment income for every partner, including a limited partner, regardless of how much the partner participates. Students often forget this.
+
+Because the partnership deducts a guaranteed payment before it figures ordinary business income, a large guaranteed payment can turn a profit into a loss. The partner who receives the payment then reports the full guaranteed payment as income and also his or her share of the partnership's loss.
+
+<MultipleChoice>
+
+Ravi is a general partner with a 40% interest in the profits and losses of Kodiak Partners, and he works full time in its business. In 2026, Kodiak pays Ravi a guaranteed payment of \$50,000 for his services. Kodiak's ordinary business income before deducting the guaranteed payment is \$30,000, and it has no other items. Ravi has enough basis and amount at risk to deduct any loss. What net amount of ordinary income from Kodiak should Ravi report for 2026?
+
+- \$12,000
+  > This treats the guaranteed payment as a distribution of profits. It is income to Ravi and a deduction to the partnership, so Ravi's share is figured after it.
+- [o] \$42,000
+  > Ravi reports the \$50,000 guaranteed payment and his 40% share of the partnership's \$20,000 loss after deducting it: \$50,000 - \$8,000.
+- \$50,000
+  > This reports the guaranteed payment but not Ravi's share of the loss that the payment creates. Kodiak's ordinary loss is \$20,000, and 40% of it is Ravi's.
+- \$62,000
+  > This adds 40% of the \$30,000 of income before the guaranteed payment. The partnership deducts the payment, so it has a \$20,000 loss, not \$30,000 of income.
+
+Kodiak deducts the \$50,000 guaranteed payment in figuring ordinary business income, so it has an ordinary loss of \$50,000 - \$30,000 = \$20,000, and Ravi's 40% share is an \$8,000 loss. Ravi reports the guaranteed payment of \$50,000 as ordinary income whether or not the partnership has income, and his share of the loss offsets it: \$42,000 net, all of it self-employment income for a general partner. The other partners report the remaining \$12,000 of the loss.
+
+</MultipleChoice>
 
 ---
 

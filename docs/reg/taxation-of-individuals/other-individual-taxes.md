@@ -34,6 +34,23 @@ The taxpayer then deducts **half of the SE tax** as an adjustment to income on S
 
 Tips and overtime are earnings like any other for these taxes. The income tax deductions for qualified tips and qualified overtime do not reduce FICA or SE tax.
 
+<MultipleChoice>
+
+In 2026, Ivy earns \$160,000 of W-2 wages as an employee of Polar Co. and has \$50,000 of net profit on Schedule C from a consulting business she runs on the side. For 2026, the Social Security wage base is \$184,500. What is Ivy's self-employment tax for 2026?
+
+- [o] \$4,377
+  > SE earnings are \$46,175. The 12.4% tax applies only to the \$24,500 of wage base her wages leave, or \$3,038, and the 2.9% tax to all \$46,175, or \$1,339.
+- \$4,433
+  > This adds the 0.9% additional Medicare tax on Ivy's combined earnings above \$200,000. That tax is computed separately on Form 8959, not as part of SE tax.
+- \$4,488
+  > This skips the 92.35% factor and applies the rates to the full \$50,000 of net profit. SE tax is computed on 92.35% of net earnings from self-employment.
+- \$7,065
+  > This ignores Ivy's wages. Wages use up the Social Security wage base first, so only \$24,500 of SE earnings bears the 12.4% tax.
+
+Net earnings from self-employment are \$50,000 × 92.35% = \$46,175. Ivy's \$160,000 of wages leave \$184,500 - \$160,000 = \$24,500 of the Social Security wage base, so the 12.4% portion is \$24,500 × 12.4% = \$3,038. The 2.9% Medicare portion has no cap: \$46,175 × 2.9% = \$1,339. Her SE tax is \$4,377, and half of it, \$2,189, is an adjustment to income on Schedule 1.
+
+</MultipleChoice>
+
 ---
 
 ## Additional Medicare Tax {/* #additional-medicare-tax */}
@@ -46,9 +63,26 @@ An **additional 0.9% Medicare tax** applies to wages and self-employment income 
 | Married filing separately | \$125,000 |
 | All others (single, HOH, QSS) | \$200,000 |
 
-An employer must withhold the extra 0.9% on an employee's wages above \$200,000, whatever the employee's filing status, and the employee settles any difference on Form 8959. There is **no employer match** for this tax. A self-employed person combines wages and SE income in applying the threshold.
+An employer must withhold the extra 0.9% on an employee's wages above \$200,000, whatever the employee's filing status, and the employee settles any difference on Form 8959. There is **no employer match** for this tax. A self-employed person combines wages and SE income in applying the threshold. On a joint return, the \$250,000 threshold applies to the spouses' combined wages and SE income, so a couple can owe the tax even though neither spouse's employer withheld it, or owe more than was withheld.
 
 > **Example:** Sarah, who files single, earns \$280,000 of W-2 wages. Her additional Medicare tax is (\$280,000 - \$200,000) × 0.9% = **\$720**, which her employer withholds during the year.
+
+<MultipleChoice>
+
+Owen and Mae file a joint return for 2026. Owen earns \$220,000 of wages from Grizzly Inc., which withholds \$180 of additional Medicare tax, and Mae earns \$90,000 of wages from Panda Industries. Neither has self-employment income. What is Owen and Mae's additional Medicare tax for 2026?
+
+- \$0
+  > This compares each spouse's wages with the \$250,000 joint threshold separately. On a joint return, the threshold applies to the couple's combined wages.
+- \$180
+  > This is the amount Grizzly withheld on Owen's wages above \$200,000. Withholding ignores filing status and the spouse's wages, so it does not measure the tax.
+- \$360
+  > This is the balance still due with the return after the \$180 withheld, not the total additional Medicare tax.
+- [o] \$540
+  > Combined wages of \$310,000 exceed the \$250,000 joint threshold by \$60,000, and 0.9% × \$60,000 = \$540.
+
+The 0.9% additional Medicare tax applies to wages and SE income above \$250,000 for a joint return, measured on the couple's combined earnings: (\$220,000 + \$90,000 - \$250,000) × 0.9% = \$540. Grizzly had to withhold only on Owen's wages above \$200,000, or \$180, so the couple reports the full \$540 on Form 8959, claims the \$180 as a payment, and owes the other \$360. There is no employer match for this tax.
+
+</MultipleChoice>
 
 ---
 
@@ -117,6 +151,23 @@ The threshold works in layers, using an indexed base amount (\$1,350 for 2026 an
 A dependent child's standard deduction is the greater of the base amount or earned income plus \$450 (\$500 for 2027), so a child with earned income can shelter more of his or her own income. That larger deduction does not move the \$2,700 line, though: unearned income above it is still taxed at the parent's rate. Earned income itself, such as wages from a summer job, is always taxed at the child's own rate.
 
 > **Example:** Derek, age 16, is claimed as a dependent by his parents. In 2026 he has no earned income and \$5,700 of interest and dividends. The first \$1,350 is tax free, the next \$1,350 is taxed at Derek's 10% rate, and the remaining \$3,000 is taxed at his parents' rate. If his parents are in the 32% bracket, that \$3,000 is taxed at 32% instead of 10%.
+
+<MultipleChoice>
+
+Nell, age 15, is claimed as a dependent by her parents, who file jointly. In 2026, she earns \$3,000 of wages at a summer job and receives \$6,000 of interest and dividends from investments her grandparents gave her. For 2026, the kiddie tax base amount is \$1,350, and a dependent's standard deduction is the greater of \$1,350 or earned income plus \$450. What amount of Nell's income is taxed at her parents' rate?
+
+- \$1,200
+  > This lets Nell's larger standard deduction (\$3,450) shelter unearned income before the \$1,350 taxed at her own rate. The larger deduction does not move the \$2,700 line.
+- [o] \$3,300
+  > Unearned income above \$2,700 (two times the \$1,350 base amount) is taxed at the parents' rate: \$6,000 - \$2,700 = \$3,300.
+- \$4,650
+  > This subtracts only the first \$1,350. The next \$1,350 of unearned income is taxed at Nell's own rate, so the parents' rate starts above \$2,700.
+- \$6,000
+  > This taxes all of the unearned income at the parents' rate. The first \$2,700 is sheltered by the standard deduction or taxed at Nell's own rate.
+
+Nell is under 18 and has unearned income above \$2,700, so the kiddie tax applies. Her net unearned income is \$6,000 - (2 × \$1,350) = \$3,300, taxed at her parents' marginal rate. Her wages are always taxed at her own rate, and her standard deduction of \$3,000 + \$450 = \$3,450 shelters more of her income, but the extra deduction reduces the income taxed at her own rate, not the \$3,300 taxed at her parents' rate.
+
+</MultipleChoice>
 
 ---
 

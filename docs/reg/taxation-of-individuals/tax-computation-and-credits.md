@@ -80,7 +80,26 @@ OBBBA made the larger exemptions permanent (indexed; \$90,100 single and \$140,2
 | Exercise of an incentive stock option | The bargain element (FMV minus exercise price) is added at exercise |
 | 200% declining balance MACRS on personal property | Recomputed using 150% declining balance (no adjustment for bonus depreciation or straight-line property) |
 
+Not everything changes. Home mortgage interest on debt used to buy, build, or improve the home and charitable contributions are deductible for the AMT as well, and interest on a state's or city's general obligation bonds stays tax-exempt; only private activity bond interest is a preference. The incentive stock option adjustment applies only if the taxpayer still holds the shares at the end of the year of exercise.
+
 > **Example:** Taylor, who files single, has 2026 AMTI of \$600,000. The exemption is \$90,100 - 50% × (\$600,000 - \$500,000) = \$40,100, leaving \$559,900 subject to AMT. The TMT is 26% × \$244,500 + 28% × (\$559,900 - \$244,500) = \$63,570 + \$88,312 = \$151,882. If Taylor's regular tax is \$145,000, the AMT is **\$6,882**.
+
+<MultipleChoice>
+
+In 2026, Iris, who files single, has regular taxable income of \$420,000. Her itemized deductions include \$25,000 of state and local taxes and \$20,000 of interest on the mortgage she used to buy her home. During the year she received \$15,000 of interest on private activity bonds and \$5,000 of interest on her city's general obligation bonds. She also exercised incentive stock options with a bargain element of \$60,000 and still holds the shares at year-end. For 2026, the AMT exemption for a single filer is \$90,100, and its phase-out begins at AMTI of \$500,000. What is Iris's AMT exemption for 2026?
+
+- \$70,100
+  > This also adds back the mortgage interest. Interest on debt used to buy the home remains deductible for the AMT, so it is not an adjustment.
+- \$77,600
+  > This also adds the general obligation bond interest. Only interest on private activity bonds is an AMT preference.
+- [o] \$80,100
+  > AMTI is \$420,000 + \$25,000 + \$15,000 + \$60,000 = \$520,000, and the exemption shrinks by 50% of the \$20,000 excess over \$500,000.
+- \$85,100
+  > This uses the old phase-out rate of 25 cents per dollar. Starting in 2026, the exemption shrinks by 50 cents for each dollar of AMTI above the threshold.
+
+AMTI starts with regular taxable income and adds back the state and local tax deduction (\$25,000), the private activity bond interest (\$15,000), and the incentive stock option bargain element (\$60,000), for \$520,000. The mortgage interest and the general obligation bond interest need no adjustment. AMTI exceeds the \$500,000 phase-out threshold by \$20,000, so the exemption is \$90,100 - 50% × \$20,000 = \$80,100.
+
+</MultipleChoice>
 
 ---
 
@@ -102,6 +121,25 @@ A **nonrefundable** credit can reduce tax to zero but no further; any excess is 
 | Excess Social Security withholding from two or more employers | Foreign tax credit |
 
 Most people receive the premium tax credit in advance, paid to their health insurer, and reconcile it on the return. Starting in 2026, OBBBA requires any excess advance payment to be repaid in full; the old income-based caps on repayment no longer apply.
+
+Order matters when a taxpayer has both kinds. Nonrefundable credits are subtracted from the tax first, and any part that exceeds the tax is lost (or carried forward, if the credit allows it). Refundable credits are then treated like tax payments, alongside withholding, so whatever exceeds the remaining tax is refunded. A credit that is partly refundable, such as the AOTC, is split first: 40% is refundable and 60% is nonrefundable.
+
+<MultipleChoice>
+
+In 2026, Vic, who is 30 and single, enrolls full time in a degree program for his first year of college and pays \$4,000 of tuition. His AGI is \$25,000, his tax before credits is \$890, and his employer withheld \$1,100 of federal income tax. Vic qualifies for the full American opportunity credit, and he has no other credits. What is Vic's refund for 2026?
+
+- \$1,100
+  > This treats the whole AOTC as nonrefundable, so it only wipes out the tax. Forty percent of the AOTC is refundable.
+- \$1,210
+  > This applies the refundable \$1,000 against the tax first, which leaves the nonrefundable \$1,500 nothing to offset. Nonrefundable credits come off the tax before refundable credits and payments.
+- [o] \$2,100
+  > The \$1,500 nonrefundable part of the \$2,500 credit eliminates the \$890 tax, and the \$1,000 refundable part is paid out with the \$1,100 withheld.
+- \$2,710
+  > This treats the whole \$2,500 AOTC as refundable. Only 40% of it, \$1,000, is refundable; the \$610 of the nonrefundable part above the tax is lost.
+
+The AOTC is 100% of the first \$2,000 of expenses plus 25% of the next \$2,000, or \$2,500, and Vic's AGI is far below the phase-out range. Forty percent (\$1,000) is refundable and the other \$1,500 is nonrefundable. The nonrefundable part reduces the \$890 tax to zero, and the unused \$610 is lost. The refundable \$1,000 and the \$1,100 of withholding are then treated as payments against a tax of zero, so Vic's refund is \$2,100.
+
+</MultipleChoice>
 
 ### Child Tax Credit and Credit for Other Dependents {/* #child-tax-credit-and-credit-for-other-dependents */}
 
@@ -161,6 +199,23 @@ Eligible expenses are capped at \$6,000 for two or more qualifying children, and
 
 The **earned income credit** is a **refundable** credit for low- and moderate-income workers. Its amount depends on earned income, AGI, filing status, and the number of qualifying children, and every phase-in and phase-out amount is indexed. A taxpayer loses the credit entirely if investment income exceeds an indexed limit. A worker with no qualifying child must be at least 25 and under 65. An MFS filer can claim the credit only if separated from his or her spouse.
 
+<MultipleChoice>
+
+Assume each of the following taxpayers meets the 2026 earned income and AGI limits for the earned income credit and has a valid SSN. Which of them may claim the credit for 2026?
+
+- Ava, age 23, single, with wages and no qualifying child
+  > A worker with no qualifying child must be at least 25 and under 65 at the end of the year, and Ava is 23.
+- Ben, age 40, married filing separately, who lived with his spouse all year
+  > A married taxpayer filing separately can claim the credit only if separated from his or her spouse, and Ben lived with his spouse all year.
+- Cleo, age 35, head of household, with investment income above the limit
+  > A taxpayer whose investment income exceeds the indexed limit loses the credit entirely, whatever his or her earned income.
+- [o] Dev, age 45, single, with wages and no qualifying child
+  > A worker with no qualifying child may claim the credit from age 25 through 64, and Dev meets the income limits.
+
+The earned income credit is available to a worker with no qualifying child, but only one who is at least 25 and under 65 at the end of the year, which rules out Ava and allows Dev. Even with qualifying children, a taxpayer loses the credit if investment income exceeds the indexed limit (Cleo) or if he or she files separately while living with a spouse (Ben).
+
+</MultipleChoice>
+
 ### Education Credits {/* #education-credits */}
 
 | Feature | American Opportunity (AOTC) | Lifetime Learning (LLC) |
@@ -175,9 +230,43 @@ The **earned income credit** is a **refundable** credit for low- and moderate-in
 
 The phase-out ranges are fixed by statute. Books and supplies count for the AOTC even if they are not bought from the school. Starting in 2026, both credits require the taxpayer's SSN on the return (and the student's name and SSN, if the student is not the taxpayer or spouse). The AOTC has long required the school's employer identification number as well. A missing number is treated as a math error.
 
+<MultipleChoice>
+
+In 2026, Rhea, a 35-year-old accountant who finished her bachelor's degree 12 years ago, pays \$3,000 of tuition for two evening courses at a community college to improve her job skills. She is not enrolled in a degree program. Rhea files single, her MAGI is \$70,000, and no one else claims her. What amount of education credit may Rhea claim for 2026?
+
+- \$0
+  > This applies the AOTC's enrollment rules to both credits. The lifetime learning credit covers courses taken to improve job skills, with no degree program or course load required.
+- [o] \$600
+  > Rhea qualifies only for the lifetime learning credit, which is 20% of her \$3,000 of tuition. Her MAGI is below the phase-out range.
+- \$2,000
+  > This is the most the lifetime learning credit can be for a return. The credit is 20% of up to \$10,000 of expenses, and Rhea paid only \$3,000.
+- \$2,250
+  > This computes the AOTC (\$2,000 plus 25% of the next \$1,000). The AOTC is limited to the first four years of postsecondary education, in a degree program at least half time.
+
+Rhea fails the AOTC twice over: she has already completed four years of postsecondary education, and she is not enrolled at least half time in a degree program. The lifetime learning credit has no such limits and covers courses taken to acquire or improve job skills. It is 20% of up to \$10,000 of qualified expenses per return: 20% × \$3,000 = \$600, with no reduction because her MAGI is below the \$80,000 start of the single phase-out range.
+
+</MultipleChoice>
+
 ### Adoption Credit {/* #adoption-credit */}
 
-The adoption credit covers qualified adoption expenses up to an indexed maximum per child (\$17,670 for 2026, \$18,250 for 2027), and it phases out over an indexed MAGI range. For a child with special needs, the full credit is allowed whatever the actual expenses. Starting in 2025, up to \$5,000 of the credit is **refundable** (indexed after 2025; \$5,120 for 2026 and \$5,280 for 2027). The rest is nonrefundable and carries forward up to 5 years.
+The adoption credit covers qualified adoption expenses up to an indexed maximum per child (\$17,670 for 2026, \$18,250 for 2027), and it phases out over an indexed MAGI range. For a child with special needs, the full credit is allowed whatever the actual expenses. Starting in 2025, up to \$5,000 of the credit is **refundable** (indexed after 2025; \$5,120 for 2026 and \$5,280 for 2027). The rest is nonrefundable and carries forward up to 5 years. The refundable part comes first: it is paid out whether or not the taxpayer owes tax, and only the nonrefundable part is applied against the tax and carried forward.
+
+<MultipleChoice>
+
+In 2026, Sam and Kay, who file jointly, finalize their adoption of a U.S. child whom the state has determined to have special needs. They paid \$4,000 of qualified adoption expenses. For 2026, the maximum adoption credit is \$17,670, of which up to \$5,120 is refundable, and their MAGI is below the phase-out range. Their tax before credits is \$6,000, and they have no other credits. What amount of the adoption credit carries forward to 2027?
+
+- \$0
+  > This limits the credit to the \$4,000 of expenses actually paid, all of which would be refundable. For a child with special needs, the full credit is allowed whatever the expenses.
+- [o] \$6,550
+  > The \$17,670 credit splits into \$5,120 refundable and \$12,550 nonrefundable. The nonrefundable part offsets the \$6,000 tax, and \$6,550 carries forward.
+- \$11,670
+  > This applies the whole credit against the tax and carries forward the rest. The first \$5,120 is refundable and paid out in 2026, so it does not carry forward.
+- \$12,550
+  > This is the whole nonrefundable part. It first reduces the couple's \$6,000 tax to zero, and only the remainder carries forward.
+
+Because the child has special needs, the couple's credit is the full \$17,670 regardless of their \$4,000 of actual expenses. The first \$5,120 is refundable and is treated like a tax payment. The remaining \$12,550 is nonrefundable: it reduces their \$6,000 tax to zero, so the refundable \$5,120 comes back to them in full, and the other \$6,550 of the nonrefundable part carries forward for up to five years.
+
+</MultipleChoice>
 
 ### Energy Credits That Have Ended {/* #energy-credits-that-have-ended */}
 
