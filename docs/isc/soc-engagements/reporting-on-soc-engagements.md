@@ -39,6 +39,23 @@ CUECs appear in three places: the description lists them, the service auditor's 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Grizzly Inc.'s auditor plans to rely on Bear Co.'s SOC 1® Type 2 report, which contains an unmodified opinion, to reduce control risk for Grizzly's payroll expense. The report lists a CUEC: user entities reconcile payroll registers to their general ledger each pay period. The auditor learns that Grizzly stopped performing the reconciliation in March. What should the auditor conclude?
+
+- Grizzly's auditor can rely on the report, since its opinion is unmodified
+  > The opinion is conditioned on user entities applying the CUECs. An unmodified opinion says nothing about whether Grizzly performs them.
+- Bear Co.'s service auditor should modify its opinion for the unperformed CUEC
+  > The service auditor did not evaluate CUECs and has no reason to modify its opinion. Grizzly's failure affects Grizzly's auditor, not Bear Co.'s report.
+- Bear Co.'s controls over payroll registers have a deficiency to report
+  > The gap is at Grizzly, the user entity. Bear Co.'s controls may operate as described; they were designed on the assumption that user entities reconcile.
+- [o] The report alone cannot support reducing control risk for payroll
+  > The controls achieve the related control objective only if user entities perform the CUEC. Grizzly does not, so its auditor cannot use the report as planned and must obtain other evidence.
+
+A SOC 1® opinion is conditioned on user entities applying the complementary controls assumed in the system's design. A user auditor relying on the report must therefore obtain evidence that its client performs the CUECs relevant to the audit. Grizzly stopped reconciling payroll registers in March, so Bear Co.'s controls alone do not achieve the related control objective for Grizzly, and its auditor cannot use the report to reduce control risk for payroll as planned. The auditor plans other procedures instead, such as more extensive substantive tests of payroll expense. Bear Co.'s report and opinion are unaffected.
+
+</MultipleChoice>
+
 ---
 
 ## Reporting Under the Carve-Out and Inclusive Methods {/* #reporting-under-the-carve-out-and-inclusive-methods */}
@@ -118,6 +135,23 @@ The type of modified opinion depends on the cause and on pervasiveness. Controls
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+In Polar Inc.'s SOC 2® Type 2 examination for Year 1, a database failure destroyed Polar's records of change approvals for March through May, and no other evidence shows whether the changes made in those months were approved. The service auditor concludes that the possible effects on criterion CC8.1 are material but confined to that criterion. Every other test is complete, with no exceptions. What opinion on operating effectiveness should the service auditor express?
+
+- An unmodified opinion, with the missing records described in the results
+  > The service auditor could not obtain sufficient evidence for CC8.1 for three months, and the possible effects are material. That calls for a modified opinion, not just a note in the results.
+- [o] A qualified opinion, for the possible effects of the missing records
+  > A scope limitation whose possible effects are material but confined to one criterion leads to a qualified opinion: except for the possible effects of the matter, the controls operated effectively.
+- An adverse opinion, since CC8.1 was not met for three months
+  > An adverse opinion rests on evidence that controls failed, with pervasive effects. Here the service auditor does not know whether the changes were approved, and the matter is confined to one criterion.
+- A disclaimer of opinion, since evidence could not be obtained
+  > A disclaimer is for a scope limitation whose possible effects are pervasive. This one is confined to CC8.1.
+
+The cause and its pervasiveness decide the modification. A scope limitation, an inability to obtain sufficient appropriate evidence, leads to a qualified opinion when its possible effects are material but confined, as here to CC8.1, and to a disclaimer when they are pervasive. Controls that the evidence shows did not operate effectively lead instead to a qualified or adverse opinion. A paragraph before the opinion explains that the approval records for March through May were destroyed, and the opinion reads "except for the possible effects of the matter."
+
+</MultipleChoice>
+
 ---
 
 ## Preparing Test Results for a SOC 2® Report {/* #preparing-test-results-for-a-soc-2-report */}
@@ -144,6 +178,23 @@ The tests themselves are the familiar ones:
 
 Inquiry alone is never enough to conclude that a control operated effectively. It is always combined with observation, inspection, or reperformance.
 
+<MultipleChoice>
+
+Polar Inc.'s security manager must review and sign off on a report of privileged account activity every week. In Polar's SOC 2® Type 2 report, the result for this control reads "No exceptions noted." Which entry in the test performed column describes a test that supports that result?
+
+- Inquired of the security manager about how the weekly review is performed
+  > Inquiry alone never supports a conclusion that a control operated effectively. It must be combined with inspection, observation, or reperformance.
+- Inspected the security policy that requires a weekly review and sign-off
+  > The policy shows how the control was designed. It gives no evidence that reviews actually took place during the period.
+- [o] Inquired of the manager and inspected sign-offs for 10 of the 52 weeks
+  > Inquiry combined with inspection of evidence for a sample drawn from the period supports a conclusion on operating effectiveness, and the entry states both the nature of the tests and their extent.
+- Obtained management's written representation that every review was done
+  > A representation is management's statement, not a test of the control. The results must rest on the service auditor's own procedures.
+
+Each entry in the description of tests gives the criterion, the control, the test performed, and the results. The test performed states the nature of the test (inquiry, observation, inspection, or reperformance) and its extent, such as the number of items tested. Inquiry alone never supports a conclusion that a control operated effectively, a policy shows only the design, and a representation is not a test, so only the inquiry combined with inspection of a sample from across the year supports "No exceptions noted."
+
+</MultipleChoice>
+
 ### Results With and Without Exceptions {/* #results-with-and-without-exceptions */}
 
 | Criterion | Control | Test Performed | Results |
@@ -157,6 +208,23 @@ When an exception is found, the results should state **how many items were teste
 **Management's responses** to exceptions, such as "we installed automated termination triggers on September 1," are management's statements, not the service auditor's findings. They do not belong in the service auditor's test results. If management wants to include them, they usually go in a separate section of other information provided by the service organization, which the service auditor reads for material inconsistencies but does not cover in the opinion.
 
 **Example:** The service auditor for **Illini Security**, a managed security provider, finds that 2 of 25 sampled terminations had access removed 25 to 48 hours after termination, against a 24-hour requirement. The results column reads: "Exception noted: For 2 of the 25 terminations sampled, access was removed between 25 and 48 hours after termination." The exception alone does not modify the opinion; the service auditor evaluates whether CC6.2 was still met.
+
+<MultipleChoice>
+
+Polar Inc.'s operations team must review backup job results every business day. In Polar's SOC 2® Type 2 examination, the service auditor first inspected evidence of review for 30 days and found 1 day with none: the reviewer was on leave and no backup reviewer had been assigned. It then inspected 20 more days, found no further deviations, and concluded that the criterion was met. Which entry should appear in the results column?
+
+- [o] Exception noted. For 1 of the 50 days sampled, there was no evidence of review.
+  > The entry states the extent of testing, every day inspected including the extension, and the number and nature of the deviation, in factual terms.
+- Exception noted. For 1 of the 30 days first sampled, there was no evidence of review.
+  > This gives the extent of the first sample only. The number of items tested includes the 20 days added when the sample was extended.
+- No exceptions noted. The 20 days added to the sample showed no further deviations.
+  > Every deviation is reported, even when the service auditor extends its testing and concludes that the criterion was met.
+- Exception noted. For 1 day, the review was skipped, which was within the tolerable rate.
+  > The entry omits the number of items tested, and "within the tolerable rate" is the service auditor's conclusion, which does not belong in the factual results.
+
+When a test finds deviations, the results state the extent of the testing, including the number of items tested, and the number and nature of the deviations, even when the service auditor concludes that the criterion was met. When the service auditor extends a sample after finding a deviation, the extent covers every item tested: 30 days plus 20 days, or 50 days. The cause, a reviewer on leave with no backup assigned, may be added to help users, but conclusions about whether the deviation matters belong in the service auditor's evaluation and opinion, not in the results.
+
+</MultipleChoice>
 
 ---
 
@@ -174,6 +242,25 @@ SOC reports are commonly organized in the sections below. The numbering is conve
 | **IV** | Control Objectives, Controls, and Tests | The control objectives and related controls; in a Type 2 report, the tests of controls and results |
 | **V** | Other Information (optional) | Information from management not covered by the opinion, such as responses to exceptions |
 
+The service auditor's report in Section I ends by restricting its use to the specified parties: management of the service organization, user entities of the system (as of the date, in a Type 1 report, or during some or all of the period, in a Type 2 report), and the auditors who audit those user entities' financial statements. These parties are expected to understand the system well enough to consider the report, together with information about the user entities' own controls, in assessing the risks of material misstatement. Prospective customers are not among them, unlike in a SOC 2® report, whose specified parties may include prospective user entities.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is issuing its report on Bear Co.'s SOC 1® Type 2 examination for the year ended September 30, Year 2. Bear Co. hopes to show the report to employers it is courting as new clients. To whom should the report restrict its use?
+
+- Bear Co.'s management and its board of directors only
+  > The report exists for user entities and their auditors, so restricting it to Bear Co.'s own management and board would exclude its main users.
+- Bear Co.'s management, user entities, their auditors, and prospective user entities
+  > Prospective user entities may be specified parties of a SOC 2® report, but a SOC 1® report is for user entities of the system during the period and their auditors.
+- Any party Bear Co. chooses, since the opinion is unmodified
+  > The opinion does not change a SOC 1® report's restricted use. General-use reports, such as a SOC 3® report, address other subject matter.
+- [o] Bear Co.'s management, its user entities during the period, and their auditors
+  > A SOC 1® Type 2 report is restricted to the service organization's management, user entities during some or all of the period, and their auditors, who use it in assessing the risks of material misstatement.
+
+A SOC 1® report is a restricted-use report. The service auditor's report closes with a paragraph limiting its use to management of the service organization, user entities of the system during some or all of the period (or as of the date, in a Type 1 report), and their auditors, who have enough understanding to consider it, along with information about the user entities' own controls, in assessing the risks of material misstatement in user entities' financial statements. The employers Bear Co. hopes to sign are not user entities yet, so they are not among the specified parties.
+
+</MultipleChoice>
+
 ### SOC 2® Report {/* #soc-2-report */}
 
 | Section | Title | Contents |
@@ -183,6 +270,25 @@ SOC reports are commonly organized in the sections below. The numbering is conve
 | **III** | Description of the System | Services, principal service commitments and system requirements, the five system components, relevant system incidents, the applicable criteria and related controls, CUECs, subservice organizations and CSOCs, and (Type 2) significant changes |
 | **IV** | Criteria, Controls, Tests, and Results | The applicable criteria mapped to the related controls; in a Type 2 report, the tests and results |
 | **V** | Other Information (optional) | Management's additional information, not covered by the opinion |
+
+Section V is where management may put information that is not part of the description of the system during the period, such as its responses to exceptions or plans for future changes. The service auditor reads it for material inconsistencies with the description and the test results and asks management to correct any, but the opinion does not cover it, and the service auditor's report says that it expresses no opinion on that information.
+
+<MultipleChoice>
+
+After the service auditor found late removals of access in Polar Inc.'s SOC 2® Type 2 examination for Year 1, Polar installed automated termination triggers in February, Year 2. Management wants the report to explain that fix and to describe a move to a new data center it plans for Year 3. Where in the report should this information appear?
+
+- In the description of the system, covered by the opinion on the description
+  > The description presents the system during Year 1. A Year 2 fix and Year 3 plans are not part of that system, and placing them there would invite users to read them as covered by the opinion.
+- In the results column, after each exception it addresses
+  > The results are the service auditor's factual findings. Management's responses are management's statements and do not belong there.
+- [o] In a separate section of other information that the opinion does not cover
+  > Management's responses and plans go in a separate section of other information provided by the service organization. The service auditor reads it for material inconsistencies but expresses no opinion on it.
+- Nowhere, since a SOC 2® report may contain no information from management
+  > Management's assertion and the description are both management's information. The report may also include other information, set apart from what the opinion covers.
+
+A SOC 2® opinion covers the description of the system during the period and the controls stated in it. Information that management adds beyond that, such as responses to exceptions and plans for the future, goes in a separate section of other information provided by the service organization, usually the fifth. The service auditor reads it for material inconsistencies with the description and the test results, asks management to correct any, and states in its report that it expresses no opinion on that information.
+
+</MultipleChoice>
 
 ### The Service Auditor's Report {/* #the-service-auditors-report */}
 
@@ -218,6 +324,23 @@ A SOC 3® report covers the same system and criteria as a SOC 2® report but is 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+In September, Year 2, Grizzly Inc. reads Polar Inc.'s SOC 2® Type 2 report for the year ended December 31, Year 1, which contains unmodified opinions. Grizzly's controller concludes that Polar's controls must be operating effectively now. Which part of the service auditor's report warns against that conclusion?
+
+- The restricted use paragraph naming the specified parties
+  > The restricted use paragraph limits who may use the report. It says nothing about relying on the conclusions for later periods.
+- [o] The section on the inherent limitations of controls
+  > The inherent limitations section notes the limits of any system of internal control, such as human error and circumvention, and warns that projecting conclusions to future periods is risky, because controls may become inadequate or compliance with them may deteriorate.
+- The statement of the service organization's responsibilities
+  > That section sets out management's responsibility for the description, the assertion, the controls, and the commitments. It does not address later periods.
+- The description of the tests of controls and their results
+  > The tests show what the service auditor did during Year 1 and what it found. They do not warn about relying on the results for later periods.
+
+Every SOC 2® service auditor's report includes a section on inherent limitations. It notes that the description serves the common needs of a broad range of users, that any system of internal control has inherent limitations, including the possibility of human error and the circumvention of controls, and that projecting any conclusions about the controls to future periods is subject to the risk that controls may become inadequate because of changes in conditions or that the degree of compliance with policies or procedures may deteriorate. Polar's Type 2 opinion covers Year 1 only; Grizzly needs other evidence about Polar's controls since then.
+
+</MultipleChoice>
+
 ### SOC 1® and SOC 2® Compared {/* #soc-1-and-soc-2-compared */}
 
 | Dimension | SOC 1® | SOC 2® |
@@ -229,6 +352,23 @@ A SOC 3® report covers the same system and criteria as a SOC 2® report but is 
 | **Supports a financial statement audit?** | Yes, directly | Not designed to; it addresses operational and compliance concerns |
 
 **Example:** **Kingfisher Industries** runs its accounting on a cloud ERP application and receives two reports from the provider. Its external auditor uses the **SOC 1®** report to evaluate controls relevant to financial reporting, such as controls over automated calculations, interfaces, and changes to the application. Kingfisher's IT governance team uses the **SOC 2®** report to evaluate the provider's security, availability, and confidentiality controls.
+
+<MultipleChoice>
+
+Kingfisher Industries receives two reports on the cloud ERP application it uses for its accounting: a SOC 1® Type 2 report and a SOC 2® Type 2 report. Against what are the provider's controls evaluated in the SOC 1® report and in the SOC 2® report, respectively?
+
+- [o] Control objectives specified by management; the Trust Services Criteria
+  > A SOC 1® report measures controls against control objectives that service organization management specifies, relevant to user entities' financial reporting. A SOC 2® report measures them against the Trust Services Criteria.
+- The Trust Services Criteria; control objectives specified by management
+  > This reverses the two. Management writes its own control objectives in SOC 1®; the AICPA's Trust Services Criteria are the criteria for SOC 2®.
+- Control objectives specified by management; the description criteria in DC section 200
+  > The description criteria are the criteria for the SOC 2® description of the system. The controls themselves are evaluated against the Trust Services Criteria.
+- The 17 principles of the COSO framework; the Trust Services Criteria
+  > COSO's principles are restated within the SOC 2® common criteria, but a SOC 1® report does not evaluate controls against them. It uses the control objectives that management specifies.
+
+The two kinds of examination differ first in their criteria. A SOC 1® engagement, under AT-C section 320, evaluates controls against control objectives that management specifies, which must be reasonable given the services that affect user entities' financial reporting. A SOC 2® engagement evaluates controls against the Trust Services Criteria for security and any other categories in scope, and evaluates the description against the description criteria in DC section 200. That is why Kingfisher's external auditor uses the SOC 1® report and its IT governance team the SOC 2® report.
+
+</MultipleChoice>
 
 ---
 
