@@ -2,7 +2,7 @@
 uid: bar
 id: index
 slug: /bar
-title: BAR
+title: Business Analysis and Reporting (BAR)
 ---
 
 # Business Analysis and Reporting (BAR)

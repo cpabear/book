@@ -2,7 +2,7 @@
 uid: aud
 id: index
 slug: /aud
-title: AUD
+title: Auditing and Attestation (AUD)
 ---
 
 # Auditing and Attestation (AUD)

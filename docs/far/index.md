@@ -2,7 +2,7 @@
 uid: far
 id: index
 slug: /far
-title: FAR
+title: Financial Accounting and Reporting (FAR)
 ---
 
 # Introduction to FAR

@@ -2,7 +2,7 @@
 uid: reg
 id: index
 slug: /reg
-title: REG
+title: Regulation (REG)
 ---
 
 # Regulation (REG)

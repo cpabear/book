@@ -2,7 +2,7 @@
 uid: isc
 id: index
 slug: /isc
-title: ISC
+title: Information Systems and Controls (ISC)
 ---
 
 # Information Systems and Controls (ISC)
