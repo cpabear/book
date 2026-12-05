@@ -183,6 +183,23 @@ If the lease is paid from a governmental fund, the fund records the lease at com
 
 **Public-private and public-public partnerships** (GASB 94), such as a contract that lets a private company run a city's parking garage and keep the fees, work differently. The government that hands over the right to operate the facility generally keeps reporting it as a capital asset. A government on the operator side reports an intangible right-to-use asset, which is amortized and, like lease assets, disclosed separately in the capital asset note.
 
+<MultipleChoice>
+
+On January 1, Year 2, Bear City began a four-year lease of road maintenance equipment that has a useful life of eight years. The lease has no purchase option. At commencement, Bear City paid the first annual installment of \$80,000, paid \$6,000 of initial direct costs needed to place the equipment into service, and received a \$10,000 lease incentive from the lessor. The present value of the remaining lease payments is \$300,000. What amount of amortization expense should Bear City report for the lease asset in its Year 2 government-wide statements?
+
+- \$47,000
+  > This amortizes the lease asset over the equipment's eight-year useful life. A lease asset is amortized over the shorter of the lease term or the useful life, here four years.
+- \$75,000
+  > This amortizes only the \$300,000 lease liability. The lease asset also includes the payment made at commencement and the initial direct costs, less the incentive received.
+- [o] \$94,000
+  > The lease asset is \$300,000 + \$80,000 + \$6,000 - \$10,000 = \$376,000, amortized over the four-year lease term.
+- \$99,000
+  > This adds the \$10,000 lease incentive to the lease asset. Incentives received from the lessor at or before commencement reduce the lease asset.
+
+Under GASB 87, the lease asset equals the initial lease liability (\$300,000), plus payments made at or before commencement (\$80,000) and initial direct costs needed to place the asset into service (\$6,000), less lease incentives received (\$10,000), or \$376,000. With no purchase option, it is amortized over the shorter of the lease term (four years) or the useful life (eight years): \$376,000 ÷ 4 = \$94,000.
+
+</MultipleChoice>
+
 ---
 
 ## Calculating Net Capital Assets {/* #calculating-net-capital-assets */}
@@ -258,6 +275,31 @@ To use the modified approach, the government must:
 
 If the requirements stop being met, the government begins depreciating the network **prospectively**, as a change in accounting estimate. The condition assessments and the estimated versus actual preservation costs are presented as RSI (see [Required Supplementary Information](../governmental-financial-statements/required-supplementary-information.md)).
 
+<MultipleChoice>
+
+Grizzly County uses the modified approach for its road network and has documented that the roads are preserved at the condition level it established. During Year 2, the county spent:
+
+| Cost | Amount |
+|---|--:|
+| Resurfacing roads to maintain their condition | \$1,800,000 |
+| Pothole and crack repairs | 300,000 |
+| Adding a lane to a highway to increase its capacity | 2,500,000 |
+
+Straight-line depreciation on the road network would have been \$1,200,000. What amount should Grizzly report as expense for the road network in its Year 2 government-wide statement of activities?
+
+- \$1,200,000
+  > This is the depreciation the county would record without the modified approach. Under the modified approach, no depreciation is recorded; preservation costs are expensed instead.
+- [o] \$2,100,000
+  > Resurfacing (\$1,800,000) and repairs (\$300,000) preserve the roads, so they are expensed. The new lane adds capacity and is capitalized.
+- \$3,300,000
+  > This records depreciation on top of the preservation costs. The modified approach replaces depreciation; a government using it does not depreciate the network.
+- \$4,600,000
+  > This also expenses the new lane. Additions and improvements that increase capacity or efficiency are capitalized, even under the modified approach.
+
+Under the modified approach, an eligible infrastructure network is not depreciated. Costs to preserve it, such as resurfacing and repairs, are expensed as incurred, and costs of additions and improvements that increase its capacity or efficiency are capitalized. Grizzly's expense is \$1,800,000 + \$300,000 = \$2,100,000, and the \$2,500,000 lane is added to infrastructure.
+
+</MultipleChoice>
+
 ---
 
 ## Impairment {/* #impairment */}
@@ -283,6 +325,23 @@ Cr. Accumulated Depreciation (Infrastructure)[ca] 1,600,000
 ```
 
 Any insurance recovery is netted against the loss if it is recognized in the same year; otherwise it is reported as revenue when it is realized or realizable.
+
+<MultipleChoice>
+
+In Year 2, a fire damaged Polar County's community center. The decline in the building's service utility is significant and unexpected. Before the fire, the building had a carrying amount of \$6,000,000. Restoring it would cost \$1,500,000 today, and replacing it would cost \$10,000,000. Polar received a \$400,000 insurance recovery for the damage in Year 2. What amount should Polar report as the impairment loss, net of the insurance recovery, in its Year 2 government-wide statements?
+
+- [o] \$500,000
+  > The impairment loss is 15% of the \$6,000,000 carrying amount, or \$900,000, less the \$400,000 insurance recovery received in the same year.
+- \$900,000
+  > This is the impairment loss before the insurance recovery. A recovery realized in the same year as the loss is netted against it.
+- \$1,100,000
+  > This uses the \$1,500,000 restoration cost, less the recovery, as the loss. The restoration cost approach converts restoration cost to historical-cost terms by its ratio to current replacement cost.
+- \$1,500,000
+  > This treats the current restoration cost as the loss and ignores the insurance recovery. The loss is measured in historical-cost terms and netted with a same-year recovery.
+
+Physical damage is measured with the restoration cost approach. Restoration cost is 15% of replacement cost (\$1,500,000 ÷ \$10,000,000), so the impairment loss is 15% of the \$6,000,000 carrying amount, or \$900,000. Because the \$400,000 insurance recovery was received in the same year, it is netted against the loss, leaving \$500,000.
+
+</MultipleChoice>
 
 ---
 

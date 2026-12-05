@@ -95,6 +95,23 @@ flowchart TD
     Q4 -->|No| DP["Discretely presented"]
 ```
 
+<MultipleChoice>
+
+Each of the following legally separate organizations is a component unit of Bear City. Which of them should Bear City report as a blended component unit?
+
+- A housing authority that serves the public and repays its bonds from rents
+  > The housing authority serves the public and repays its own debt from its own revenues. It meets no blending criterion, so it is discretely presented.
+- [o] A nonprofit corporation of which Bear City is the sole corporate member
+  > GASB 80 added this blending criterion: a component unit organized as a not-for-profit corporation in which the primary government is the sole corporate member is blended.
+- A transit authority whose board the mayor appoints and whose deficits the city funds
+  > Appointing the board and funding deficits make the authority a component unit, but neither is a blending criterion. Its board is not the city council, and it serves the public rather than the city.
+- A hospital governed by the city council but run by its own managers, with no financial benefit or burden
+  > A governing body that is substantively the same as the city council leads to blending only when there is also a financial benefit or burden relationship or city management has operational responsibility. Neither is present, so the hospital is discretely presented.
+
+A component unit is blended only when it is, in substance, part of the primary government: its governing body is substantively the same as the primary government's and there is a financial benefit or burden relationship or operational responsibility; it serves or benefits the primary government almost exclusively; its debt is expected to be repaid almost entirely with the primary government's resources; or it is a not-for-profit corporation in which the primary government is the sole corporate member. Only the nonprofit corporation meets one of these criteria. The other three are discretely presented: shown in the government-wide statements apart from the primary government, and left out of the fund statements.
+
+</MultipleChoice>
+
 ---
 
 ## Discretely Presented Component Units {/* #discretely-presented-component-units */}
@@ -160,6 +177,23 @@ Not every organization with ties to the government is a component unit:
 
 Related organizations are a favorite distractor. The primary government appoints the board, so the organization looks like a component unit, but the government can neither impose its will nor faces a financial benefit or burden. It is disclosed, not included.
 
+<MultipleChoice>
+
+Bear City and Grizzly County created the Bear Valley Water Authority, a legally separate organization. Each government appoints three of the authority's six board members, and neither can control the authority's decisions alone. Each government must fund half of any operating deficit, and each is entitled to half of the authority's net resources if it is dissolved. How should Bear City report the authority?
+
+- [o] As a joint venture, reporting its equity interest as an investment
+  > The authority is jointly controlled, and each participant keeps an ongoing financial responsibility (funding deficits) and an equity interest (a share of the net resources). Bear City reports its equity interest as an asset and describes the joint venture in the notes.
+- As a discretely presented component unit, because the city funds deficits
+  > A financial burden makes an organization a component unit only together with the appointment of a voting majority or fiscal dependency. Bear City appoints half of the board, not a majority, and shares control with the county.
+- As a jointly governed organization, with note disclosure only
+  > A jointly governed organization is jointly controlled, but its participants keep no ongoing financial interest or responsibility. Here each government must fund deficits and shares in the net resources.
+- As a related organization, with note disclosure only
+  > A related organization is one whose board majority the primary government appoints without being financially accountable for it. Bear City appoints only half of the board.
+
+A joint venture is a legally separate organization that two or more participants jointly control, in which each participant keeps an ongoing financial interest or an ongoing financial responsibility. Each government here appoints half of the board, so neither has a voting majority and the authority is not a component unit of either. Because each must cover half of any deficit and shares half of the net resources, the authority is a joint venture rather than a jointly governed organization. Bear City reports its equity interest in the authority as an investment in its government-wide statements and discloses the joint venture in the notes.
+
+</MultipleChoice>
+
 ---
 
 ## Development of the Standards {/* #development-of-the-standards */}
@@ -198,3 +232,20 @@ Bear City has relationships with four organizations:
 Work through component unit questions in order: (1) Is the organization legally separate? (2) Is the primary government financially accountable, or would exclusion be misleading? (3) If it is a component unit, does it meet any blending criterion? If not, it is discretely presented.
 
 :::
+
+<MultipleChoice>
+
+The Bear City Parks Foundation is a legally separate, tax-exempt organization. Its board is elected by the foundation's own members; Bear City appoints none of them and is not financially accountable for the foundation. The foundation's resources are used almost entirely to improve Bear City's parks, Bear City can access most of those resources, and they are significant to the city. How should Bear City report the foundation?
+
+- Not at all, because Bear City appoints none of its board
+  > Appointment is one route to component unit status, but not the only one. A foundation can be a component unit because leaving it out would be misleading, even when the government appoints none of its board.
+- As a related organization, with note disclosure only
+  > A related organization is one whose board majority the primary government appoints without being financially accountable for it. Bear City appoints no board members, and the foundation meets the GASB 39 criteria for inclusion.
+- As a blended component unit, because it exclusively benefits the city
+  > GASB 39 requires a legally separate, tax-exempt organization that meets its criteria to be discretely presented, even though it exists to benefit the primary government.
+- [o] As a discretely presented component unit
+  > The foundation's resources are almost entirely for the direct benefit of Bear City, the city can access a majority of them, and they are significant to the city. Under GASB 39, such an organization is a discretely presented component unit.
+
+GASB 39 applies the "misleading to exclude" test to legally separate, tax-exempt organizations such as foundations. Such an organization is a discretely presented component unit when all three criteria are met: its resources are entirely or almost entirely for the direct benefit of the primary government, its component units, or its constituents; the primary government or its component units are entitled to, or can otherwise access, a majority of those resources; and those resources are significant to the primary government. The parks foundation meets all three, even though Bear City appoints none of its board. Compare the Bear City Arts Foundation in the table above: the city cannot access its resources, so it is only a related organization.
+
+</MultipleChoice>

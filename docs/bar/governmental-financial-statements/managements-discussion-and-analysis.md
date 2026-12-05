@@ -27,6 +27,23 @@ MD&A lets the government's financial managers, who know the transactions, the fi
 
 MD&A is **required**, but it is RSI, not part of the basic financial statements. That matters for the audit: the auditor applies **limited procedures** to RSI and does not express an opinion on it.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Grizzly County's basic financial statements. The county's annual comprehensive financial report also includes MD&A, a letter of transmittal, and combining statements for nonmajor funds. Which of the following describes the auditor's responsibility for the MD&A?
+
+- Audit it as part of the basic financial statements covered by the opinion
+  > MD&A is required supplementary information, not part of the basic financial statements, so the audit opinion does not cover it.
+- Express an opinion on it in relation to the basic statements as a whole
+  > An "in relation to" opinion is given on supplementary information such as combining statements for nonmajor funds. MD&A is RSI, on which no opinion is expressed.
+- Read it only to identify material inconsistencies with the statements
+  > Reading for material inconsistencies is the auditor's responsibility for other information, such as the letter of transmittal. RSI receives more: inquiries of management and comparisons with the statements.
+- [o] Apply limited procedures, such as inquiries, and express no opinion
+  > MD&A is RSI. The auditor inquires of management about how it was prepared, compares it with the basic statements and with what was learned in the audit, and reports on it in a separate RSI section without an opinion.
+
+GASB requires MD&A, but it is required supplementary information, not part of the basic financial statements. The auditor applies limited procedures to it: inquiring of management about the methods used to prepare it; comparing it for consistency with management's answers, the basic financial statements, and other knowledge obtained in the audit; and obtaining written representations. The auditor's report describes these procedures in a separate section and expresses no opinion on MD&A. Combining statements, by contrast, are supplementary information that may receive an "in relation to" opinion, and the letter of transmittal is other information that the auditor reads.
+
+</MultipleChoice>
+
 ---
 
 ## Where MD&A Fits in the ACFR {/* #where-mda-fits-in-the-acfr */}
@@ -56,7 +73,7 @@ flowchart TD
 
 :::warning[Common Misconception]
 
-Do not confuse MD&A with the **letter of transmittal**. The letter is in the introductory section, is not RSI, and receives no audit procedures. MD&A is in the financial section, is RSI, and receives limited procedures. GASB encourages governments not to repeat MD&A information in the transmittal letter.
+Do not confuse MD&A with the **letter of transmittal**. The letter is in the introductory section, is not RSI, and is not audited: the auditor only reads it, as other information, for material inconsistencies with the financial statements. MD&A is in the financial section, is RSI, and receives limited procedures. GASB encourages governments not to repeat MD&A information in the transmittal letter.
 
 :::
 
@@ -129,6 +146,23 @@ The financial summary presents **condensed information from the government-wide 
 | Net position, beginning | 55,000,000 | 54,850,000 | 20,600,000 | 19,520,000 |
 | **Net position, ending** | **\$56,000,000** | **\$55,000,000** | **\$22,100,000** | **\$20,600,000** |
 
+<MultipleChoice>
+
+Panda City is drafting the financial summary section of its MD&A under GASB 103. Which of the following should the financial summary present?
+
+- [o] Condensed government-wide data for this year and last year
+  > The financial summary presents condensed information from the government-wide statements, comparing the current year with the prior year for governmental and business-type activities.
+- Condensed balance sheets and operating statements for each major fund
+  > Major funds are covered in the detailed analyses, which explain why each major fund's balance and results changed. The financial summary is drawn from the government-wide statements.
+- Government-wide net position for each of the last ten years
+  > Ten-year trend information belongs in the statistical section of the annual report. The financial summary compares only the current and prior years.
+- Projected government-wide revenues and expenses for next year
+  > MD&A is based on currently known facts, decisions, or conditions. Projections of next year's results are forecasts, which do not belong in MD&A.
+
+Under GASB 103, the financial summary presents condensed information derived from the government-wide statements, with the current year beside the prior year, for governmental and business-type activities: assets, deferred outflows, liabilities, deferred inflows, and net position by component from the statement of net position, and revenues, expenses, transfers, and the change in net position from the statement of activities. Fund-level explanations come later, in the detailed analyses, and longer trends belong in the statistical section.
+
+</MultipleChoice>
+
 ### Section 3: Detailed Analyses {/* #section-3-detailed-analyses */}
 
 The numbers in the financial summary are only the starting point. GASB 103 stresses that the analysis should explain **why** balances and results changed, and how much, not merely restate the amounts or percentages. It has two parts.
@@ -145,6 +179,23 @@ The numbers in the financial summary are only the starting point. GASB 103 stres
 | **Major special revenue funds** | Changes in the restricted revenue source; significant grant activity |
 | **Major capital projects funds** | Project progress; bond proceeds received and spent |
 | **Major enterprise funds** | Changes in operating income; rate changes; capital investment |
+
+<MultipleChoice>
+
+During the current year, the net position of Panda City's governmental activities increased from \$55,000,000 to \$56,000,000. Property tax revenue rose \$500,000 because new construction added to the tax base. Which of the following sentences best meets GASB 103's requirements for the government-wide analysis in Panda City's MD&A?
+
+- Net position of governmental activities increased \$1,000,000, or 1.8%, over the prior year.
+  > This only restates the change shown in the financial summary. The analysis must explain why net position changed, not just by how much.
+- The City's careful stewardship produced another outstanding year for all of its residents.
+  > This is promotional and gives no facts. MD&A must be objective and explain the reasons for the changes.
+- Net position should increase again next year as the local economy continues to expand.
+  > This is a forecast. MD&A is based on currently known facts, decisions, or conditions, not on predictions of future results.
+- [o] Net position rose \$1,000,000, mainly because new construction raised property tax revenue.
+  > This states the change and explains its main cause with a fact the reader may not know, which is what the government-wide analysis calls for.
+
+GASB 103's detailed analyses must explain why the government's financial position and results changed, not merely restate amounts or percentages from the financial summary. A good analysis names the causes, such as growth in the tax base, new tax rates, or new labor contracts, and stays objective. Promotional language and forecasts do not belong in MD&A.
+
+</MultipleChoice>
 
 ### Section 4: Significant Capital Asset and Long-Term Financing Activity {/* #section-4-significant-capital-asset-and-long-term-financing-activity */}
 
@@ -195,6 +246,23 @@ The final section looks ahead, but only on the basis of what management **curren
 - Actions other parties have taken that will affect the government, such as new legislation or regulations imposed on it.
 
 These items may or may not also be subsequent events. A tax rate increase approved this year but effective next year is not a subsequent event, yet it belongs in this section.
+
+<MultipleChoice>
+
+Panda City is preparing its MD&A for Year 2 under GASB 103. Which of the following belongs in the section on currently known facts, decisions, or conditions?
+
+- A description of how the government-wide and fund statements differ
+  > This belongs in the overview of the financial statements, which explains what each set of statements shows and how they differ.
+- Program expenses of each function for Year 2 and Year 1
+  > Condensed government-wide amounts for the current and prior years belong in the financial summary.
+- [o] A sales tax increase adopted in Year 2 that takes effect in Year 3
+  > A tax rate change that will make next year's results differ from this year's is a currently known decision. It belongs in this section even though it is not a subsequent event.
+- The reasons property tax revenue increased during Year 2
+  > Explanations of why this year's results changed belong in the detailed analyses.
+
+Each item in MD&A belongs in one of GASB 103's five sections. The section on currently known facts, decisions, or conditions describes what management knows when the statements are issued that is expected to significantly affect financial position or to make future results differ from this year's, such as the factors used in next year's budget. A sales tax increase adopted in Year 2 but effective in Year 3 is such a decision. The description of the statements belongs in the overview, the program expenses in the financial summary, and the reasons for this year's change in property tax revenue in the detailed analyses.
+
+</MultipleChoice>
 
 ---
 

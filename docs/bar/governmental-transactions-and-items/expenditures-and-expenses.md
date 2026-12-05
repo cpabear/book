@@ -167,6 +167,34 @@ Dr. Operating Expenses (Wages)[x] 150,000
 Cr. Accrued Wages Payable[l] 150,000
 ```
 
+<MultipleChoice>
+
+Bear City's general fund uses the purchase method for supplies. For Year 2:
+
+| Item | Amount |
+|---|--:|
+| Supplies purchased | \$80,000 |
+| Supplies used | 65,000 |
+| Vacation leave earned by employees, all of it expected to be used | 120,000 |
+| Vacation leave used and paid during the year | 90,000 |
+| Required pension contribution, paid in full | 800,000 |
+| Pension expense measured under GASB 68 | 1,050,000 |
+
+What total amounts should Bear City report for these items as general fund expenditures and as governmental activities expenses, respectively?
+
+- \$955,000; \$1,235,000
+  > The expenditure amount charges only the \$65,000 of supplies used, as the consumption method would. Under the purchase method, the whole \$80,000 bought is an expenditure.
+- \$970,000; \$985,000
+  > The expense amount uses the \$800,000 contribution as the pension cost. Government-wide, pension expense is measured under GASB 68, here \$1,050,000.
+- \$970,000; \$1,205,000
+  > The expense amount uses only the \$90,000 of leave paid. Under accrual, the expense is the full \$120,000 of leave employees earned during the year.
+- [o] \$970,000; \$1,235,000
+  > Expenditures: supplies bought \$80,000 + leave paid \$90,000 + contribution \$800,000. Expenses: supplies used \$65,000 + leave earned \$120,000 + pension expense \$1,050,000.
+
+The general fund recognizes expenditures on the modified accrual basis: supplies when bought (purchase method), leave only as it matures and is paid, and pension cost equal to the contribution paid or due for the year. That is \$80,000 + \$90,000 + \$800,000 = \$970,000. The government-wide statements use accrual: supplies as used, leave as earned, and pension expense as measured under GASB 68, or \$65,000 + \$120,000 + \$1,050,000 = \$1,235,000.
+
+</MultipleChoice>
+
 ---
 
 ## Converting Fund Expenditures to Government-Wide Expenses {/* #converting-fund-expenditures-to-government-wide-expenses */}
@@ -202,7 +230,36 @@ Additional information:
 | Add the increase in compensated absences | 60,000 |
 | **Government-wide expenses** | **\$2,640,000** |
 
-The supplies adjustment works because the purchase method expensed everything bought (\$300,000), while accrual expenses only what was used. Purchases of \$300,000 less the \$15,000 that went into inventory is \$285,000 used.
+The supplies adjustment works because the purchase method expensed everything bought (\$300,000), while accrual expenses only what was used. Purchases of \$300,000 less the \$15,000 that went into inventory is \$285,000 used. If inventory had decreased instead, the city would have used more than it bought, and the decrease would be added.
+
+A lease paid from a governmental fund needs two more adjustments. At commencement the fund records a capital outlay expenditure and an equal other financing source for the initial lease liability, and each later payment is a debt service expenditure for principal and interest. Government-wide, the capital outlay becomes a lease asset that is amortized, and the principal payments reduce the lease liability, so only the amortization and the interest are expenses.
+
+<MultipleChoice>
+
+Bear City's general fund reports the following expenditures for Year 2:
+
+| Item | Expenditure |
+|---|--:|
+| Salaries | \$2,500,000 |
+| Supplies (purchase method) | 300,000 |
+| Capital outlay: five-year lease of office equipment, recorded at commencement on January 1 | 240,000 |
+| Debt service: lease principal | 40,000 |
+| Debt service: lease interest | 12,000 |
+
+Supplies on hand decreased from \$45,000 to \$30,000 during the year. The lease asset is amortized straight-line over the five-year lease term, and each annual lease payment is due and paid on December 31. What amount should Bear City report as expenses for these items in its Year 2 government-wide statement of activities?
+
+- \$2,845,000
+  > This subtracts the \$15,000 decrease in supplies. A decrease means the city used more than it bought (\$300,000 + \$15,000 = \$315,000), so the adjustment is added.
+- [o] \$2,875,000
+  > Salaries \$2,500,000 + supplies used \$315,000 + lease amortization \$48,000 + lease interest \$12,000.
+- \$2,915,000
+  > This leaves the \$40,000 of lease principal in expenses. Government-wide, principal payments reduce the lease liability; only the interest is an expense.
+- \$3,067,000
+  > This keeps the \$240,000 capital outlay as an expense and records no amortization. Government-wide, the lease is a capital asset, amortized at \$240,000 ÷ 5 = \$48,000 a year.
+
+Start from the fund's expenditures of \$3,092,000. Remove the \$240,000 capital outlay and the \$40,000 of principal, which are an asset and a reduction of the liability government-wide. Add amortization of \$48,000 (\$240,000 ÷ 5) and the \$15,000 decrease in supplies inventory, because the city used \$315,000 of supplies while buying \$300,000. \$3,092,000 - \$240,000 - \$40,000 + \$48,000 + \$15,000 = \$2,875,000. The interest is an expense on both bases because it was due and paid at year-end.
+
+</MultipleChoice>
 
 ---
 

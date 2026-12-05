@@ -54,6 +54,23 @@ A total column for the entire reporting entity (primary government plus componen
 
 **Fiduciary activities** (pension trust, investment trust, private-purpose trust, and custodial funds, plus any fiduciary component units) are **never** included. Those resources belong to others and cannot be used for the government's own programs.
 
+<MultipleChoice>
+
+Bear City's fleet maintenance fund, an internal service fund, bills the city's water and sewer enterprise funds for about 80% of its services and general fund departments for the rest. How should Bear City report the fleet fund's assets and liabilities in its government-wide statement of net position?
+
+- [o] In the business-type activities column
+  > An internal service fund goes with the activities it mainly serves. Enterprise funds are the predominant participants here, so the fund's assets and liabilities are reported with business-type activities.
+- In the governmental activities column
+  > Most internal service funds are reported with governmental activities because they mainly serve governmental departments. This one mainly serves enterprise funds.
+- Split between the two columns in proportion to billings
+  > The fund's assets and liabilities go in one column, the one for the activities it predominantly serves. Billings matter for allocating its profit or loss back to the functions it charged, not for splitting its balances.
+- In neither column, because internal service funds are eliminated
+  > Only the internal billings are eliminated. The fund's own assets and liabilities, such as its vehicles and garage, are resources and obligations of the primary government and are reported.
+
+Internal service funds are proprietary funds, but in the government-wide statements they are folded into the activities they mainly serve. When governmental departments are the main customers, which is the usual case, the fund's assets and liabilities go to governmental activities. When enterprise funds are the predominant participants, as here, they go to business-type activities. Fiduciary funds, not internal service funds, are the ones left out of the government-wide statements.
+
+</MultipleChoice>
+
 ---
 
 ## Measurement Focus and Basis of Accounting {/* #measurement-focus-and-basis-of-accounting */}
@@ -144,7 +161,32 @@ Net investment in capital assets is capital assets net of accumulated depreciati
 | Unrestricted | 7,000,000 | 3,100,000 | 10,100,000 |
 | **Total net position** | **\$55,000,000** | **\$21,100,000** | **\$76,100,000** |
 
-Notice the **internal balances** line. Amounts owed between governmental and business-type activities appear as an asset in one column and a liability in the other, and they offset to zero in the total column. Balances between two funds of the same activity type (for example, two governmental funds) are eliminated entirely and do not appear at all.
+Notice the **internal balances** line. Amounts owed between governmental and business-type activities appear as an asset in one column and a liability in the other, and they offset to zero in the total column. Only the net amount owed between the two activity types is reported, so amounts that business-type activities owe governmental activities are netted against amounts owed the other way. Balances between two funds of the same activity type (for example, two governmental funds) are eliminated entirely and do not appear at all.
+
+<MultipleChoice>
+
+At December 31, Year 2, Bear City's funds report the following interfund balances:
+
+| Balance | Amount |
+|---|---:|
+| Owed by the general fund to the water utility, an enterprise fund, for water service | \$300,000 |
+| Owed by the water utility to the general fund for a short-term loan | 80,000 |
+| Owed by a special revenue fund to the general fund for a short-term loan | 200,000 |
+
+What amount should Bear City report as internal balances for business-type activities in its December 31, Year 2, government-wide statement of net position?
+
+- \$0
+  > This eliminates every interfund balance. Only balances between funds of the same activity type are eliminated; the net amount owed between governmental and business-type activities is reported as internal balances.
+- [o] \$220,000
+  > The water utility is owed \$300,000 by the general fund and owes it \$80,000, so business-type activities report a net internal balance of \$220,000 as an asset.
+- \$300,000
+  > This reports the utility's receivable without netting the \$80,000 it owes the general fund. Internal balances are the net amount owed between the two activity types.
+- \$380,000
+  > This adds the \$80,000 the utility owes to the \$300,000 it is owed. A payable to governmental activities reduces the business-type activities' internal balance.
+
+The government-wide statements eliminate interfund balances within each activity type and report only the net amount owed between governmental and business-type activities, as internal balances. The \$200,000 that the special revenue fund owes the general fund is inside governmental activities, so it is eliminated. Between the two activity types, the general fund owes the water utility \$300,000 and the utility owes the general fund \$80,000, a net \$220,000 owed to business-type activities. Business-type activities report internal balances of \$220,000, governmental activities report (\$220,000), and the total column shows zero.
+
+</MultipleChoice>
 
 ---
 
@@ -228,6 +270,23 @@ The statement of activities subtracts each function's program revenues (charges 
 
 The ending net position ties to the statement of net position. Read the net (expense) revenue column as the burden each function places on general revenues. Negative amounts are functions supported by taxes, which is typical of governmental activities. Positive amounts are self-supporting, which is typical of business-type activities. Bear City had no unusual or infrequent items this year; if it had, they would appear after transfers.
 
+<MultipleChoice>
+
+In Year 2, a tornado, the first in Grizzly County's history, damaged several county buildings. The county incurred \$4,000,000 of cleanup costs and received a \$1,500,000 state disaster grant to help pay them. Under GASB 103, how should Grizzly County report these amounts in its Year 2 government-wide statement of activities?
+
+- As an extraordinary item of \$2,500,000, net of the grant, after transfers
+  > Extraordinary items no longer exist. GASB 103 replaced them, and special items, with unusual or infrequent items, and it does not allow the grant to be netted against the costs.
+- As function expenses and an operating grant, within net (expense) revenue
+  > An event that is unusual in nature or infrequent in occurrence is reported separately, as the last flow before the change in net position, not mixed into the functions' ordinary results.
+- As an unusual or infrequent item of \$2,500,000, net of the grant, before transfers
+  > This uses the right category but nets the grant against the costs and places the item too early. Each item's inflows and outflows are shown separately, after transfers.
+- [o] As an unusual or infrequent item, costs and grant shown gross, after transfers
+  > The first tornado in the county's history is infrequent in occurrence. The \$4,000,000 of costs and the \$1,500,000 grant appear on separate lines as the last flows before the change in net position.
+
+GASB 103 replaced extraordinary items and special items with one category: transactions and events that are unusual in nature or infrequent in occurrence. A tornado that has never struck the county before is infrequent in occurrence. Each such item is reported separately as the last flow before the change in net position, after transfers, and its inflows and outflows are not netted. So Grizzly County shows the \$4,000,000 of cleanup costs and the \$1,500,000 state grant as two lines at the bottom of the statement of activities.
+
+</MultipleChoice>
+
 ### Interfund Eliminations {/* #interfund-eliminations */}
 
 | Transaction Type | Treatment in the Government-Wide Statements |
@@ -238,6 +297,23 @@ The ending net position ties to the statement of net position. Read the net (exp
 | Transfers between activity types | Reported on one line, "Transfers," netting to zero in the total column |
 | Interfund services provided and used (for example, the general fund buying water from the utility) | Not eliminated; reported as revenue and expense |
 | Internal service fund activity | Folded into the activity it mainly serves, usually governmental activities |
+
+<MultipleChoice>
+
+During Year 2, Bear City's general fund paid the city's water utility, an enterprise fund, \$150,000 for water used in city buildings, billed at the rates charged to other customers. The general fund also transferred \$400,000 to a capital projects fund to help pay for a new library. How should Bear City report the water purchase and the transfer, respectively, in its Year 2 government-wide statement of activities?
+
+- Eliminated; eliminated
+  > Interfund services provided and used are not eliminated. The water was a real service sold at regular rates, so it stays as an expense of governmental activities and revenue of business-type activities.
+- Eliminated; reported as transfers
+  > This reverses the two treatments. The water purchase is a service, so it is not eliminated, and the transfer between two governmental funds is eliminated because both funds are within governmental activities.
+- [o] Expense and charges for services; eliminated
+  > The water purchase is an interfund service provided and used: an expense of the function that used the water and charges for services of the water utility. The transfer is between two governmental funds, so it is eliminated.
+- Expense and charges for services; reported as transfers
+  > The transfers line reports only transfers between governmental and business-type activities. A transfer between two governmental funds stays inside governmental activities and is eliminated.
+
+The government-wide statements eliminate activity inside each column but keep transactions that are real exchanges. Interfund services provided and used, such as a city department buying water from the city's utility at its regular rates, are not eliminated: the governmental function reports an expense and the water utility reports charges for services, just as if an outside customer had bought the water. Transfers are eliminated when both funds are in the same activity type, as the general fund and the capital projects fund are. Only transfers between governmental and business-type activities appear on the transfers line.
+
+</MultipleChoice>
 
 ---
 

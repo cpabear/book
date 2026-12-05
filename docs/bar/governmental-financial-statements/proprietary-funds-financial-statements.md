@@ -112,6 +112,33 @@ It is split into the same three components used government-wide: **net investmen
 
 Net investment in capital assets is the \$18,600,000 of net capital assets less the \$8,000,000 of revenue bonds (\$500,000 current plus \$7,500,000 noncurrent) that financed them.
 
+<MultipleChoice>
+
+At December 31, Year 2, Grizzly County's airport fund, an enterprise fund, reports the following liabilities:
+
+| Liability | Amount |
+|---|--:|
+| Accounts payable | \$520,000 |
+| Accrued salaries | 80,000 |
+| Interest accrued on revenue bonds, payable February 1, Year 3 | 150,000 |
+| Revenue bonds payable, including \$600,000 due June 30, Year 3 | 9,000,000 |
+| Net pension liability | 1,400,000 |
+
+What amount should the airport fund report as total current liabilities in its statement of net position?
+
+- \$750,000
+  > This leaves out the \$600,000 of revenue bonds due within one year. A classified statement reports the current portion of long-term debt as a current liability.
+- \$1,200,000
+  > This leaves out the accrued interest, as a governmental fund would. A proprietary fund uses the accrual basis, so interest owed at year-end is a liability, and it is payable within a year.
+- [o] \$1,350,000
+  > Accounts payable \$520,000 + accrued salaries \$80,000 + accrued interest \$150,000 + the current portion of the revenue bonds \$600,000.
+- \$2,750,000
+  > This adds the net pension liability. It is a long-term liability with no portion due within one year, so it is noncurrent.
+
+A proprietary fund's statement of net position must be classified, separating current from noncurrent assets and liabilities. Current liabilities are those due within one year: accounts payable, accrued salaries, accrued interest, and the \$600,000 of revenue bonds due June 30, Year 3. \$520,000 + \$80,000 + \$150,000 + \$600,000 = \$1,350,000. The other \$8,400,000 of revenue bonds and the \$1,400,000 net pension liability are noncurrent.
+
+</MultipleChoice>
+
 ---
 
 ## Statement of Revenues, Expenses, and Changes in Fund Net Position {/* #statement-of-revenues-expenses-and-changes-in-fund-net-position */}
@@ -133,6 +160,34 @@ GASB 103 defines **nonoperating** revenues and expenses as a closed list of five
 There is one exception. An item that would normally be nonoperating is operating if it is part of the fund's **principal ongoing operations**. Interest earned by a fund that makes home loans to first-time buyers is operating revenue for that fund, because lending is its business.
 
 **Subsidies** get special attention. A subsidy is (a) resources received from another party or fund that does not get goods or services in return, and that keep the fund's fees lower than they would otherwise be; (b) resources the fund provides to another party or fund that does not provide goods or services in return, and that the fund recovers through its pricing; or (c) **all other transfers**. Subsidies for operations are reported as **noncapital subsidies**, followed by a new required subtotal: **operating income (loss) and noncapital subsidies**. Capital contributions (such as capital grants and developer contributions) and transfers restricted for capital assets are reported with the other nonoperating revenues and expenses.
+
+<MultipleChoice>
+
+Bear City's housing loan fund, an enterprise fund, makes low-interest home loans to first-time buyers. For Year 2, it reports:
+
+| Item | Amount |
+|---|--:|
+| Interest earned on home loans | \$900,000 |
+| Loan servicing fees | 100,000 |
+| Investment income on idle cash invested in Treasury securities | 60,000 |
+| Salaries and administrative expenses | 400,000 |
+| Depreciation of office equipment | 50,000 |
+| Gain on the sale of a vehicle | 20,000 |
+
+Under GASB 103, what amount should the fund report as operating income (loss) for Year 2?
+
+- (\$350,000)
+  > This treats the loan interest as nonoperating investment income. Lending is the fund's principal ongoing operation, so interest on its loans is operating revenue.
+- [o] \$550,000
+  > Loan interest \$900,000 + servicing fees \$100,000 - salaries and administration \$400,000 - depreciation \$50,000.
+- \$570,000
+  > This includes the gain on the vehicle. Resources from the disposal of capital assets are one of GASB 103's nonoperating categories.
+- \$610,000
+  > This includes the investment income on idle cash. Investing idle cash is not the fund's lending business, so that income stays nonoperating.
+
+GASB 103 lists the nonoperating categories (subsidies, contributions to endowments, financing items, disposals of capital assets and inventory, and investment income and expenses), and everything else is operating. An item in a nonoperating category is operating when it comes from the fund's principal ongoing operations. Interest on home loans is the housing loan fund's business, so it is operating revenue, while interest on idle cash in Treasury securities is ordinary investment income and stays nonoperating, as does the gain on the vehicle. Operating income is \$900,000 + \$100,000 - \$400,000 - \$50,000 = \$550,000.
+
+</MultipleChoice>
 
 ### The Required Format {/* #the-required-format */}
 
@@ -325,6 +380,36 @@ Even though the body uses the direct method, GASB also requires a reconciliation
 
 The direct-method lines come from the same changes. Customers paid \$8,540,000 of revenue less the \$220,000 increase in receivables, or \$8,320,000. Employees were paid \$2,800,000 of personnel cost less the \$40,000 increase in accrued salaries, or \$2,760,000. Suppliers were paid the \$2,960,000 of purchased water, utilities, supplies, and repairs, less the \$30,000 drawn from inventory and the \$40,000 increase in payables, or \$2,890,000.
 
+<MultipleChoice>
+
+Grizzly County's parking fund, an enterprise fund, reports the following for Year 2:
+
+| Item | Amount |
+|---|--:|
+| Operating income | \$500,000 |
+| Depreciation expense | 300,000 |
+| Increase in accounts receivable | 40,000 |
+| Decrease in accounts payable to suppliers | 25,000 |
+| Increase in accrued salaries | 10,000 |
+| Interest expense on revenue bonds issued to build the garage, all paid in cash | 140,000 |
+| Investment income, all received in cash | 30,000 |
+| Increase in fund net position | 390,000 |
+
+What amount should the parking fund report as net cash provided by operating activities?
+
+- \$605,000
+  > This subtracts the \$140,000 of interest paid, as FASB would in operating activities. Interest paid on capital-related debt is a capital and related financing cash flow in a proprietary fund.
+- \$635,000
+  > This starts from the \$390,000 increase in fund net position. The reconciliation starts from operating income, which leaves out the interest and investment income that belong in other categories.
+- [o] \$745,000
+  > Operating income \$500,000 + depreciation \$300,000 - increase in receivables \$40,000 - decrease in payables \$25,000 + increase in accrued salaries \$10,000.
+- \$795,000
+  > This adds the decrease in accounts payable. Paying down payables uses cash, so a decrease is subtracted.
+
+A proprietary fund reconciles operating income, not the change in net position, to net cash from operating activities. Add back depreciation, a noncash expense, then adjust for changes in operating assets and liabilities: the increase in receivables and the decrease in payables used cash, and the increase in accrued salaries saved cash. \$500,000 + \$300,000 - \$40,000 - \$25,000 + \$10,000 = \$745,000. The interest paid is a capital and related financing outflow, and the investment income is an investing inflow.
+
+</MultipleChoice>
+
 ---
 
 ## Journal Entries {/* #journal-entries */}
@@ -360,6 +445,23 @@ Bear City's motor pool (an internal service fund) bills the police department, w
 Dr. Due from General Fund[a] 45,000
 Cr. Charges for Services[r] 45,000
 ```
+
+<MultipleChoice>
+
+On January 1, Year 2, Bear City's water utility fund bought a pump for \$500,000 cash. The pump has a 10-year useful life and no salvage value and is depreciated on the straight-line method. During Year 2, the fund also paid \$200,000 of principal and \$80,000 of interest on its revenue bonds; no interest was accrued at the beginning or end of the year. What total amount of expenses should the water utility fund report for these items in Year 2?
+
+- [o] \$130,000
+  > Depreciation of \$50,000 (\$500,000 ÷ 10) plus interest expense of \$80,000.
+- \$280,000
+  > This treats the bond principal as an expense. In a proprietary fund, the bonds are a liability, and paying principal reduces it.
+- \$580,000
+  > This expenses the pump's full cost. A proprietary fund capitalizes the pump and depreciates it over its useful life.
+- \$780,000
+  > This treats every payment as an outflow of the year, as a governmental fund would in recording expenditures. A proprietary fund records expenses on the accrual basis.
+
+Proprietary funds use the economic resources measurement focus and the accrual basis, so they record expenses, not expenditures. The pump is capitalized and depreciated: \$500,000 ÷ 10 = \$50,000 for Year 2. The principal payment reduces revenue bonds payable. Only the interest is an expense, so total expenses are \$50,000 + \$80,000 = \$130,000. A governmental fund would instead have reported \$780,000 of expenditures.
+
+</MultipleChoice>
 
 ---
 

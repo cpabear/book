@@ -22,6 +22,23 @@ If a question asks whether an item is part of the basic financial statements, th
 
 GASB does not prescribe the order of the notes, but the **summary of significant accounting policies** comes first in practice. Most governments then follow with cash and investments, receivables, capital assets, long-term liabilities, pensions and OPEB, interfund balances and transfers, and commitments and contingencies.
 
+<MultipleChoice>
+
+Grizzly County's annual comprehensive financial report for Year 2 includes the following items. Which of them is part of the county's basic financial statements?
+
+- The budgetary comparison schedule for the general fund
+  > Under GASB 103, budgetary comparisons are always RSI. The option to present one as a basic financial statement was removed.
+- The combining statements for nonmajor governmental funds
+  > Combining statements are supplementary information, presented after the RSI. They are not part of the basic financial statements.
+- The schedule of changes in the net pension liability
+  > The 10-year pension schedules are RSI, presented after the notes. RSI is required, but it is not part of the basic financial statements.
+- [o] The note describing the county's pension plan
+  > The notes are part of the basic financial statements, along with the government-wide and fund statements, so they are covered by the audit opinion.
+
+The basic financial statements are the government-wide statements, the fund statements, and the notes. RSI (MD&A, the budgetary comparison schedules, and the pension, OPEB, and modified approach schedules) is required but sits outside them, and combining statements are supplementary information. The pension note and the pension schedules describe the same plan, but only the note is part of the basic financial statements.
+
+</MultipleChoice>
+
 ---
 
 ## Summary of Significant Accounting Policies {/* #summary-of-significant-accounting-policies */}
@@ -85,6 +102,34 @@ Here is a condensed rollforward for governmental activities. The lease asset row
 | **Capital assets, net** | **\$98,500,000** | **\$6,100,000** | **(\$2,200,000)** | **\$102,400,000** |
 
 Notice that the \$1,800,000 decrease in construction in progress matches the \$1,800,000 increase in buildings: a finished project moves from one class to another.
+
+<MultipleChoice>
+
+Bear City's governmental activities report the following capital asset activity for Year 2:
+
+| Item | Amount |
+|---|--:|
+| Construction in progress, January 1 | \$4,000,000 |
+| Construction costs incurred during Year 2 | 2,500,000 |
+| Cost of a fire station completed and placed in service during Year 2 | 3,200,000 |
+| Buildings, at cost, January 1 | 40,000,000 |
+| Cost of a building sold during Year 2 | 1,000,000 |
+| Cost of a building the city has decided to sell, with the sale probable within one year | 1,500,000 |
+
+What amounts should Bear City report as the ending balances of construction in progress and buildings (at cost), respectively, in its Year 2 capital asset note?
+
+- \$3,300,000; \$39,000,000
+  > This removes the fire station from construction in progress but never adds it to buildings. A completed project moves from one class to the other.
+- \$3,300,000; \$40,700,000
+  > This removes the building held for sale. Under GASB 104, a capital asset held for sale stays in its major class; the note discloses its cost and accumulated depreciation separately.
+- [o] \$3,300,000; \$42,200,000
+  > Construction in progress: \$4,000,000 + \$2,500,000 - \$3,200,000. Buildings: \$40,000,000 + \$3,200,000 - \$1,000,000.
+- \$6,500,000; \$39,000,000
+  > This leaves the finished fire station in construction in progress. Once a project is placed in service, its cost is reclassified to the asset class it belongs to.
+
+The capital asset note rolls each class forward: beginning balance, increases, decreases, and ending balance. When the fire station was finished, \$3,200,000 moved out of construction in progress and into buildings, so construction in progress ends at \$4,000,000 + \$2,500,000 - \$3,200,000 = \$3,300,000 and buildings at \$40,000,000 + \$3,200,000 - \$1,000,000 = \$42,200,000. The building the city plans to sell stays in buildings. GASB 104 adds a disclosure of the historical cost and accumulated depreciation of capital assets held for sale, by major class, without moving them out of their class.
+
+</MultipleChoice>
 
 ### The Modified Approach {/* #the-modified-approach */}
 
@@ -182,6 +227,40 @@ Four recent GASB statements added disclosures that a 2027 candidate should know:
 - **GASB 105, Subsequent Events** (testable since July 1, 2026). Subsequent events are those that occur after the statement date but before the statements are **available to be issued**, meaning they are complete under GAAP and every approval needed for issuance has been obtained. The notes must disclose the date through which subsequent events were evaluated. An event that gives evidence about conditions at the statement date (a **recognized event**, such as a major customer's bankruptcy that shows a receivable was already doubtful) adjusts the estimates in the statements. A significant event that does not (a **nonrecognized event**, such as a new bond issue, a government combination, or a change in the entities that make up the reporting entity) is not recorded; instead the notes describe it and estimate its effect, or explain why no estimate can be made.
 
 Finally, under GASB 103 the notes are no longer an option for major component unit information. Each major component unit is shown in its own column on the government-wide statements or, if that would make them hard to read, in combining statements after the fund financial statements.
+
+<MultipleChoice>
+
+While preparing its Year 2 financial statements, Bear City discovered that a formula error had understated Year 1 depreciation on the buildings used in its governmental activities by \$300,000. How should Bear City report the correction?
+
+- Add \$300,000 to Year 2 depreciation expense and disclose the reason
+  > Applying the amount in the current and later years is the treatment for a change in accounting estimate. An error in prior-year statements is corrected retroactively.
+- Report a \$300,000 unusual or infrequent item in the Year 2 government-wide statement of activities
+  > Correcting an error is not a transaction or event of the current year. GASB 100 requires a restatement of beginning balances, not a current-year flow.
+- Restate the beginning fund balance of the general fund, with a reconciliation in the notes
+  > Depreciation is never recorded in the governmental funds, so the error did not affect any fund balance. Only the net position of governmental activities was misstated.
+- [o] Restate governmental activities' beginning net position, with a reconciliation in the notes
+  > Under GASB 100, an error correction is reported retroactively by restating beginning net position, and the notes include a table reconciling beginning balances as previously reported to the restated amounts.
+
+GASB 100 requires error corrections, like changes in accounting principle, to be reported retroactively. Bear City reduces the beginning net position of governmental activities for Year 2 by \$300,000, the depreciation that Year 1 should have included. The notes describe the error and present, in a table by reporting unit, the beginning balances as previously reported, the adjustment, and the balances as restated. Changes in accounting estimates, by contrast, are applied prospectively. Because depreciation appears only in the accrual-based statements, the governmental funds are unaffected.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly County is applying GASB 102 to its Year 2 financial statements. Sales taxes provide half of the county's general revenues. Which of the following situations requires the county to disclose a concentration or constraint?
+
+- [o] One shopping mall yields 45% of sales tax revenue, and its owner has announced it will close in six months
+  > This is a concentration in a significant revenue source, the mall's closing would have a substantial impact, and the event is more likely than not to begin within 12 months of the date the statements are issued.
+- A state cap limits property tax rates, but the county's rates are far below the cap and are expected to stay there
+  > The cap is a constraint, but no event that could cause a substantial impact has occurred or is likely to begin within 12 months, so no disclosure is required.
+- The county buys all of its electricity from one utility, which has signed a ten-year contract at fixed prices
+  > Reliance on one supplier is a concentration, but nothing has happened, and nothing is expected within 12 months, that could cause a substantial impact.
+- An employer that provides 2% of the county's property tax base has announced it will close its plant next year
+  > The closing is an event, but an employer that provides 2% of the tax base is not a concentration, and losing it would not have a substantial impact on the county.
+
+GASB 102 requires disclosure of a concentration (a lack of diversity in a significant inflow or outflow of resources) or a constraint (a limit imposed by an outside party or by the government's highest decision-making authority) when three conditions are met: the government knows of it before the statements are issued, it makes the government vulnerable to the risk of a substantial impact, and an event associated with it that could cause that impact has occurred, has begun, or is more likely than not to begin within 12 months of the date the statements are issued. Only the mall meets all three. The notes would describe the concentration, the mall's closing, and the actions the county has taken to reduce the risk.
+
+</MultipleChoice>
 
 ---
 

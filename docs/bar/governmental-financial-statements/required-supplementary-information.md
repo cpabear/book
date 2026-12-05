@@ -25,6 +25,23 @@ MD&A is the only RSI that comes before the basic financial statements. Everythin
 
 The auditor's role explains why the distinction matters. The basic financial statements receive an audit opinion. For RSI, the auditor only inquires of management about how it was prepared, compares it with the statements and with what was learned in the audit, and reports in a separate RSI section of the auditor's report. No opinion is expressed on RSI. If RSI is omitted or departs from GASB requirements, the auditor says so in that section, but the opinion on the basic financial statements is **not** modified.
 
+<MultipleChoice>
+
+Grizzly County's annual report omits the 10-year schedule of changes in the net pension liability that GASB requires. Honeycomb & Hollow LLP has concluded that the county's basic financial statements are otherwise presented fairly in all material respects. How does the omission affect the auditor's report?
+
+- [o] An unmodified opinion, with the omission described in the RSI section
+  > Omitted RSI is reported in the separate RSI section of the auditor's report, which states that the omission does not affect the opinion on the basic financial statements.
+- A qualified opinion, because GASB requires the omitted schedule
+  > GASB requires RSI, but RSI is not part of the basic financial statements, so omitting it does not modify the opinion on them.
+- An unmodified opinion, with no mention of the omitted schedule
+  > Although RSI is not audited, the auditor's report has a separate RSI section, and that section must say that required information was omitted.
+- An adverse opinion, because the report omits information that GAAP requires
+  > An adverse opinion responds to pervasive misstatements in the basic financial statements. Omitted RSI does not affect the opinion on them at all.
+
+RSI is required by GASB, but it sits outside the basic financial statements, and the auditor applies only limited procedures to it and expresses no opinion on it. When RSI is omitted, the opinion on the basic financial statements stays unmodified, and the RSI section of the auditor's report states that management has omitted information that GAAP requires and that the omission does not affect the opinion.
+
+</MultipleChoice>
+
 ---
 
 ## Budgetary Comparison Schedules {/* #budgetary-comparison-schedules */}
@@ -117,6 +134,38 @@ Ten years of data are not required on day one. A government builds the schedules
 
 Benefit payments appear twice because they reduce both the liability and the plan's assets. The Year 2 assumption change added \$800,000 to the liability, which is largely why the funded ratio fell that year even though plan assets grew.
 
+<MultipleChoice>
+
+Bear City is a single employer. Its pension plan reports the following for Year 4:
+
+| Item | Amount |
+|---|--:|
+| Total pension liability, beginning of year | \$50,000,000 |
+| Service cost | 2,500,000 |
+| Interest on the total pension liability | 3,700,000 |
+| Benefit payments | 3,000,000 |
+| Plan fiduciary net position, beginning of year | 36,000,000 |
+| Employer contributions | 2,100,000 |
+| Employee contributions | 900,000 |
+| Net investment income | 2,600,000 |
+| Administrative expense | 100,000 |
+| Covered payroll | 16,000,000 |
+
+What amount should Bear City report as the net pension liability at the end of Year 4 in its schedule of changes in the net pension liability and related ratios?
+
+- \$11,700,000
+  > This subtracts benefit payments from the total pension liability but not from plan fiduciary net position. The plan pays benefits out of its assets, so the payments reduce both.
+- \$14,000,000
+  > This is the net pension liability at the beginning of Year 4 (\$50,000,000 - \$36,000,000). The schedule rolls it forward for the year's changes to the ending balance.
+- [o] \$14,700,000
+  > The total pension liability of \$53,200,000 less plan fiduciary net position of \$38,500,000.
+- \$17,700,000
+  > This subtracts benefit payments from plan fiduciary net position but not from the total pension liability. Paying benefits settles part of the liability as well as using plan assets.
+
+The total pension liability rises by service cost and interest and falls by benefit payments: \$50,000,000 + \$2,500,000 + \$3,700,000 - \$3,000,000 = \$53,200,000. Plan fiduciary net position rises by contributions and investment income and falls by benefit payments and administrative expense: \$36,000,000 + \$2,100,000 + \$900,000 + \$2,600,000 - \$3,000,000 - \$100,000 = \$38,500,000. The net pension liability is \$53,200,000 - \$38,500,000 = \$14,700,000. Covered payroll is used only in the related ratio: the net pension liability is about 91.9% of covered payroll.
+
+</MultipleChoice>
+
 ---
 
 ## OPEB Schedules (GASB 74 and 75) {/* #opeb-schedules-gasb-74-and-75 */}
@@ -169,6 +218,23 @@ The schedules are accompanied by disclosures of the basis for the condition meas
 The numbers to remember are **three** and **five**: the three most recent condition assessments, and five years of estimated versus actual spending. If the government stops meeting the modified approach requirements, for example because the assets are no longer being preserved at the established level, it begins depreciating that network **prospectively**, as a change in accounting estimate.
 
 :::
+
+<MultipleChoice>
+
+Bear City elected the modified approach for its street network in Year 1 and has completed condition assessments in Year 1, Year 3, and Year 5. Which of the following should Bear City present as RSI for the street network in its Year 6 annual report?
+
+- The Year 5 assessment, and estimated and actual preservation costs for Year 6
+  > The schedules show trends, not a single year: the three most recent complete condition assessments and five years of estimated and actual preservation costs.
+- The Year 3 and Year 5 assessments, and depreciation that would have been recorded
+  > The modified approach replaces depreciation, so no depreciation amount is presented. The RSI shows the three most recent assessments and five years of preservation costs.
+- The Year 1, 3, and 5 assessments, and estimated and actual costs for Years 4 to 6
+  > The assessments are right, but the cost comparison covers each of the past five reporting periods, Years 2 through 6, not three.
+- [o] The Year 1, 3, and 5 assessments, and estimated and actual costs for Years 2 to 6
+  > The RSI shows the three most recent complete condition assessments, with their dates, and estimated versus actual preservation costs for each of the past five reporting periods.
+
+A government that uses the modified approach presents two schedules as RSI for each network or subsystem: the results of the three most recent complete condition assessments, with their dates (here Years 1, 3, and 5), and the estimated amount needed to preserve the network at the established condition level compared with the amount actually expensed, for each of the past five reporting periods (Years 2 through 6). No depreciation is recorded under the modified approach, so none is presented.
+
+</MultipleChoice>
 
 ---
 

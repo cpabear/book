@@ -39,6 +39,23 @@ Every adjustment falls into one of four groups.
 
 The worksheet also eliminates amounts due between governmental funds and transfers between them, because both sides sit inside governmental activities (see [Interfund Activity and Transfers](interfund-activity-and-transfers.md)). Each elimination removes equal amounts on both sides, so it changes the line items but not total net position, and it never appears as a line in the reconciliations below.
 
+<MultipleChoice>
+
+Polar County's governmental funds report a net change in fund balances of \$2,000,000 for Year 2. That amount includes \$120,000 of proceeds, reported as an other financing source, from selling equipment used in governmental activities. The equipment had cost \$500,000 and had accumulated depreciation of \$320,000 when it was sold. Capital outlay expenditures for Year 2 were \$700,000, and depreciation expense was \$400,000. There are no other reconciling items. What amount should Polar report as the change in net position of governmental activities for Year 2?
+
+- \$1,800,000
+  > This subtracts the equipment's \$500,000 cost. Only its \$180,000 book value leaves net position; the \$320,000 of accumulated depreciation was already charged to expense in earlier years.
+- [o] \$2,120,000
+  > \$2,000,000 + \$700,000 capital outlay - \$400,000 depreciation - \$180,000 book value of the equipment sold (the \$120,000 of proceeds removed and a \$60,000 loss recognized).
+- \$2,180,000
+  > This removes the \$120,000 of proceeds but does not recognize the \$60,000 loss. Government-wide, the sale gives up equipment with a book value of \$180,000, more than the cash received.
+- \$2,240,000
+  > This recognizes the \$60,000 loss but leaves the \$120,000 of proceeds in. The proceeds are not revenue: government-wide, cash goes up and equipment goes down, and only the loss changes net position.
+
+The funds report the \$120,000 of proceeds as an other financing source. Government-wide, the sale exchanges equipment with a book value of \$500,000 - \$320,000 = \$180,000 for \$120,000 of cash, a \$60,000 loss. The reconciling item for the sale is therefore -\$180,000: remove the \$120,000 of proceeds and record the \$60,000 loss. With the usual adjustments for capital outlay and depreciation, \$2,000,000 + \$700,000 - \$400,000 - \$180,000 = \$2,120,000.
+
+</MultipleChoice>
+
 ---
 
 ## Reconciling Fund Balance to Net Position {/* #reconciling-fund-balance-to-net-position */}
@@ -240,6 +257,23 @@ Internal service funds are proprietary funds, but because they mainly serve gove
 
 1. **Add** the internal service fund's assets and liabilities (its net position) to governmental activities.
 2. **Eliminate** the internal billings. The departments that were billed recorded the charges as expenditures, and the internal service fund recorded them as revenue; government-wide, both are removed so expenses are not counted twice.
-3. **Allocate** the internal service fund's net income or loss back to the functions it billed. A profit means the departments were overcharged, so their expenses are reduced; a loss means they were undercharged, so their expenses are increased. This is often called the look-back adjustment.
+3. **Allocate** the internal service fund's net income or loss back to the functions it billed, in proportion to what it charged each one. A profit means the departments were overcharged, so their expenses are reduced; a loss means they were undercharged, so their expenses are increased. This is often called the look-back adjustment.
 
 After these steps, the expenses in the statement of activities reflect what the services actually cost: the internal service fund's own salaries, depreciation, and supplies, charged to the functions that used them.
+
+<MultipleChoice>
+
+Grizzly County's fleet fund, an internal service fund, serves only governmental departments. In Year 2 it billed the public safety function \$600,000 and the public works function \$400,000, and its own costs of providing those services were \$900,000. Before any internal service fund adjustments, public works expenses, including the \$400,000 billed by the fleet fund, total \$5,000,000. What amount should Grizzly report as public works expenses in its Year 2 government-wide statement of activities?
+
+- \$4,600,000
+  > This removes the \$400,000 billing without charging public works any of the fleet fund's actual costs. The look-back adjustment leaves the function's share of those costs in its expenses.
+- \$4,900,000
+  > This assigns the fleet fund's whole \$100,000 profit to public works. The profit is allocated back in proportion to the billings, and public works received 40% of them.
+- [o] \$4,960,000
+  > The fleet fund made a \$100,000 profit on \$1,000,000 of billings. Public works' 40% share, \$40,000, reduces its expenses: \$5,000,000 - \$40,000.
+- \$5,000,000
+  > This leaves the billing as charged. Because the fleet fund's charges exceeded its costs, public works was overcharged, and the look-back adjustment reduces its expenses.
+
+Government-wide, the fleet fund's internal billings are eliminated and its profit or loss is allocated back to the functions it served, so each function's expenses reflect the actual cost of the services it used. The fund billed \$1,000,000 and spent \$900,000, a \$100,000 profit, which means the departments were overcharged. Allocated in proportion to the billings, public works' share is \$100,000 × 40% = \$40,000, so its expenses are \$5,000,000 - \$40,000 = \$4,960,000. Public safety's expenses fall by the other \$60,000.
+
+</MultipleChoice>
