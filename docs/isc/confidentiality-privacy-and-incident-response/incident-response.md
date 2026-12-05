@@ -34,6 +34,23 @@ Organizations decide whether to escalate an event using defined criteria: its ac
 
 **Example:** **Bear Co.**'s security information and event management (SIEM) system collects about 10,000 events a day and uses correlation rules to find the few that matter. One morning it links a burst of failed logins on the CFO's account, a successful login from an unfamiliar country, and a large download from the finance file share. The combination is escalated automatically as a **high-severity incident**.
 
+<MultipleChoice>
+
+Bear Co.'s security information and event management (SIEM) system logged the following occurrences on the same day. Which of them is a security incident rather than only a security event?
+
+- A firewall blocked a port scan from an outside address
+  > The firewall did what it was designed to do, and nothing was compromised. A blocked scan is an event worth logging, not an incident.
+- [o] Malware on a laptop began sending files to an outside server
+  > Malware sending files out of the network is an actual compromise of confidentiality, so this event has become an incident that calls for a response.
+- An administrator signed in at night to apply a scheduled patch
+  > Authorized activity at an unusual hour is still authorized. Without signs of misuse, a scheduled administrator sign-in is an ordinary event.
+- An employee mistyped a password once and then signed in
+  > A single failed login followed by a successful one is a routine event. Thousands of failures followed by a success from an unknown address would be a different matter.
+
+A security event is any observable occurrence that may be relevant to security. A security incident is an event, or series of events, that actually or imminently jeopardizes the confidentiality, integrity, or availability of information or systems. The blocked scan, the scheduled sign-in, and the single mistyped password threaten nothing. Malware sending files to an outside server is an actual compromise, so Bear should escalate it under its severity criteria. In the Trust Services Criteria's words, it is a security event that requires action to protect information assets.
+
+</MultipleChoice>
+
 ---
 
 ## Cyber Insurance {/* #cyber-insurance */}
@@ -55,6 +72,23 @@ Insurance and incident response are tied together in several ways:
 - **Limits.** Policies have overall limits and smaller sub-limits for particular costs, which may be far less than an actual incident costs.
 
 **Example:** **Polar Inc.** carries a cyber policy with a \$5 million limit. After ransomware encrypts its accounting systems, the insurer pays for the forensic investigation (\$250,000), business interruption losses (\$800,000), and notification costs (\$150,000). It denies the data recovery claim, however, because Polar Inc. had not kept the offline backups the policy required. Insurance supplements a security program; it does not replace one.
+
+<MultipleChoice>
+
+Kingfisher Industries buys a cyber insurance policy with first-party and third-party coverage. As a condition of coverage, the policy requires multi-factor authentication on all remote access to Kingfisher's network. Which of the following best describes how the policy addresses Kingfisher's cybersecurity risk?
+
+- [o] It transfers part of the financial cost of a covered incident to the insurer
+  > Insurance is a risk transfer: the insurer pays some of the costs of a covered incident, such as forensics, notification, business interruption, and lawsuits, up to the policy's limits. That mitigates the financial impact of an incident that does occur.
+- It lowers the likelihood that an attacker breaches Kingfisher's network
+  > A policy pays for consequences; it does not stop attacks. The multi-factor authentication it requires lowers the likelihood, but that is a control Kingfisher must operate, not something the insurance does.
+- It pays for a covered incident whether or not Kingfisher keeps multi-factor authentication
+  > Required controls are conditions of coverage. If Kingfisher lets multi-factor authentication lapse, the insurer may deny a claim, and paying premiums on time does not waive the requirement.
+- It satisfies Kingfisher's legal duty to notify people whose data is exposed
+  > The policy may pay the cost of sending notices, but the legal duty to notify regulators and affected people on time stays with Kingfisher.
+
+Cyber insurance does not prevent incidents. As a risk response, it transfers part of an incident's financial impact to the insurer: first-party coverage pays Kingfisher's own costs, such as forensics, notification, and business interruption, and third-party coverage pays claims by others, such as customer lawsuits. Coverage is capped by limits and sub-limits and conditioned on required controls such as multi-factor authentication, and the insured keeps its legal duties, including notification. That is why the incident response plan should build in the policy's control and notice requirements.
+
+</MultipleChoice>
 
 ---
 
@@ -122,6 +156,23 @@ These SEC rules are not in the ISC References, so treat them as background, but 
 
 :::
 
+<MultipleChoice>
+
+On March 3, a health plan that is a covered entity under HIPAA discovers a breach of unsecured protected health information affecting 300 individuals, all residents of one state. Under the HIPAA Breach Notification Rule, by when must the health plan notify the Secretary of Health and Human Services (HHS)?
+
+- Within 72 hours after discovering the breach
+  > This is the GDPR's deadline for notifying the supervisory authority. The HIPAA Breach Notification Rule has no 72-hour deadline.
+- Within 30 days after discovering the breach
+  > Thirty days is the deadline under the FTC Safeguards Rule and SEC Regulation S-P, which apply to certain financial institutions, not to a HIPAA covered entity.
+- Within 60 days after discovering the breach
+  > Sixty days from discovery is the outer limit for notifying the affected individuals, and for notifying HHS only when 500 or more people are affected. This breach involves 300.
+- [o] Within 60 days after the calendar year ends
+  > For a breach affecting fewer than 500 people, the covered entity logs the breach and reports it to HHS no later than 60 days after the end of the calendar year in which it was discovered.
+
+HIPAA's deadlines depend on the size of the breach. The affected individuals must be notified without unreasonable delay and within 60 days of discovery, whatever the size, so the health plan must notify the 300 individuals by May 2 at the latest. When 500 or more people are affected, HHS is notified at the same time as the individuals, and when more than 500 residents of one state are affected, prominent media outlets there are notified too. Smaller breaches, like this one, are logged and reported to HHS within 60 days after the end of the calendar year.
+
+</MultipleChoice>
+
 ---
 
 ## Phases of Incident Response {/* #phases-of-incident-response */}
@@ -175,6 +226,23 @@ Common findings, and why they matter:
 | Team members unaware of their roles | The plan exists on paper only |
 
 **Example:** **Bear Co.**'s plan requires containment within 2 hours after a critical incident is declared. The CPA selects all three critical incidents from the year and traces each one. In one, containment took 8 hours because the on-call analyst could not be reached and the plan named no backup. The CPA reports two things: an **operating deviation** (the 2-hour target was missed for that incident) and a **design deficiency** (the escalation procedure has no backup contact, so the same failure can recur).
+
+<MultipleChoice>
+
+Bear Co.'s incident response plan requires the incident commander to notify Bear's cyber insurer within 24 hours after a critical incident is declared. A CPA is testing whether Bear followed its plan for the four critical incidents of Year 2. Which procedure provides the most persuasive evidence that the insurer was notified on time?
+
+- Inquire of the incident commander about when the insurer was told
+  > Inquiry is a useful start, but on its own it is the least persuasive evidence. The CPA needs records that show when notice was actually given.
+- Inspect the plan to confirm it assigns insurer notice to a named role
+  > This shows the plan gives the task a clear owner, a design question. It says nothing about whether notice was actually given within 24 hours for these four incidents.
+- [o] Compare each declaration time with the dated notice to the insurer
+  > Matching the time each incident was declared with the dated notice to the insurer tests the actual response against the plan's 24-hour timeline, incident by incident.
+- Read the policy to confirm that its notice deadline matches the plan's
+  > This checks that the plan's timeline reflects the policy, another design question. It does not show that Bear met the timeline for any incident.
+
+Testing whether an entity followed its plan means selecting actual incidents and comparing what happened with what the plan required. For a timeline, the evidence is timestamps: when each incident was detected and declared, and when each required step was taken. Inspecting the plan and the policy addresses design, and inquiry alone is weak. Comparing the declaration times in the incident tickets with the dated correspondence to the insurer, for all four incidents, shows whether each notice met the 24-hour requirement. A late notice would be an operating deviation, and a serious one, since late notice can jeopardize coverage.
+
+</MultipleChoice>
 
 ---
 

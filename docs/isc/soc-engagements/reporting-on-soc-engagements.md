@@ -22,6 +22,23 @@ The existence of CUECs does not cause a modified opinion; nearly every SOC repor
 
 **Example:** **Grizzly Inc.** outsources payroll to **Bear Co.** Bear Co.'s SOC 1® report lists a CUEC: "User entities reconcile payroll registers to their general ledger each pay period." Before relying on Bear Co.'s controls, Grizzly Inc.'s auditor needs evidence that Grizzly Inc. actually performs that reconciliation. If it does not, the controls described in Bear Co.'s report do not, by themselves, achieve the related control objective for Grizzly Inc.
 
+<MultipleChoice>
+
+Polar Inc.'s SOC 2® Type 2 description lists a complementary user entity control (CUEC): user entities remove access to Polar Ledger for their own employees who leave. How does this CUEC affect Honeycomb & Hollow LLP's report?
+
+- The opinion is qualified, because the CUEC was not tested
+  > The existence of CUECs never modifies the opinion; nearly every SOC report has them. The service auditor is not expected to test controls that operate at user entities.
+- [o] The opinion is conditioned on user entities applying the CUEC
+  > The report explains that the description includes CUECs that were not evaluated, and the opinion states that the controls meet the criteria only if user entities apply the complementary controls assumed in the design.
+- The results include tests of the CUEC at a sample of user entities
+  > CUECs operate at user entities, outside the scope of the examination, so the service auditor does not test them.
+- The CUEC has no effect, since it operates outside Polar Inc.
+  > The CUEC is listed in the description and referred to in the scope section and the opinion, so it shapes how users must read the report.
+
+CUECs appear in three places: the description lists them, the service auditor's report explains that they were not evaluated and that the criteria can be met only if user entities perform them, and the opinion is conditioned on their being applied. They do not modify the opinion. Their effect falls on users: each user entity, and any user auditor relying on the report, must consider whether the user entity actually performs the CUECs. A Polar customer that never removes departed employees' access has a gap that the report does not cover.
+
+</MultipleChoice>
+
 ---
 
 ## Reporting Under the Carve-Out and Inclusive Methods {/* #reporting-under-the-carve-out-and-inclusive-methods */}
@@ -38,6 +55,23 @@ The previous chapter explained how management chooses between the two methods fo
 | **What users must do** | Obtain separate assurance over the subservice organization, usually its own SOC report | Rely on one report for the whole chain |
 
 CSOCs work like CUECs, one level over: they are controls the service organization assumes its **subservice organization** performs, disclosed but not tested. The carve-out method is the more common in practice, because many subservice organizations, especially large cloud providers, will not take part in their customers' examinations. The inclusive method is most practical when the two organizations are closely related, such as members of the same corporate group, and the subservice organization agrees to participate.
+
+<MultipleChoice>
+
+Bear Co. presents Kingfisher Industries, the subservice organization that hosts its payroll servers, using the inclusive method in its SOC 2® Type 2 report. Which of the following will the report include?
+
+- A list of CSOCs Bear Co. assumes Kingfisher performs, without tests of them
+  > Listing complementary subservice organization controls without testing them is the carve-out method. Under the inclusive method, Kingfisher's controls are described and tested.
+- A statement that Kingfisher's controls were excluded from the examination
+  > Excluding the subservice organization's controls is the carve-out method's scope statement. Under the inclusive method they are included.
+- [o] A written assertion from Kingfisher's management as well as Bear Co.'s
+  > Under the inclusive method, the subservice organization's controls are part of the subject matter, so its management provides an assertion too.
+- A statement that users must obtain separate assurance about Kingfisher
+  > Users of a carve-out report look to Kingfisher's own SOC report. An inclusive report covers the whole chain in one report.
+
+Under the inclusive method, the subservice organization's relevant services, components, and controls are described, the service auditor tests its controls along with the service organization's, and subservice organization management provides its own written assertion, so the opinion covers both. The carve-out method is the mirror image: the subservice organization is identified and its services described, the CSOCs are listed but not tested, the scope section states that its controls were excluded, the opinion is conditioned on the CSOCs, and users look to the subservice organization's own report. The inclusive method needs the subservice organization's cooperation, which is why it is the less common choice.
+
+</MultipleChoice>
 
 ---
 
@@ -61,9 +95,28 @@ The causes of modification and their usual results:
 | Deviations show that controls did not operate effectively enough to achieve an objective or meet a criterion (Type 2 only) | Qualified or adverse |
 | A scope limitation prevents the service auditor from obtaining sufficient evidence | Qualified or disclaimer, depending on pervasiveness |
 
+Keep the two pervasive outcomes apart. An **adverse** opinion means the service auditor obtained the evidence, and it shows that the description or the controls fail to meet the criteria with pervasive effects; a **disclaimer** means the service auditor could not obtain enough evidence to form an opinion at all. Pervasive control failures that the evidence documents call for an adverse opinion, not a disclaimer.
+
 A deviation in test results does **not** automatically modify the opinion. The question is whether, considering all the evidence (including other controls that address the same objective or criterion), the control objective was still achieved or the criterion still met. A Type 2 report often contains exceptions alongside an unmodified opinion.
 
 When the opinion is modified, a paragraph before the opinion describes all the reasons for the modification, and the opinion is phrased to fit. A qualified opinion in a SOC 2® Type 2 report might read: "In our opinion, except for the effects of the matter giving rise to the modification described in the preceding paragraph, in all material respects... the controls stated in the description operated effectively throughout the period..." The opinion is expressed **directly on the subject matter** (the description and the controls). AT-C 205 requires a qualified or adverse opinion caused by a misstatement to be expressed that way, even if management revises its assertion to acknowledge the problem. A disclaimer, by contrast, does not describe the procedures the service auditor performed, because doing so might overshadow the disclaimer, but it still identifies any deficiencies the service auditor found.
+
+<MultipleChoice>
+
+In Polar Inc.'s SOC 2® Type 2 examination covering security, the service auditor finds that controls over logical access, change management, and security monitoring all failed to operate effectively for most of the period. The failures leave most of the criteria in scope unmet, and the service auditor concludes that their effects are both material and pervasive. The service auditor obtained all the evidence it needed. What opinion on operating effectiveness should it express?
+
+- An unmodified opinion, with every exception listed in the results
+  > Exceptions alone do not modify an opinion, but these deviations leave criteria unmet. Listing them under an unmodified opinion would mislead users.
+- A qualified opinion, since each failure is in a specific control
+  > A qualified opinion fits a material problem confined to one or a few criteria. These failures reach most of the criteria in scope.
+- A disclaimer of opinion, since the problems are pervasive
+  > A disclaimer is for a pervasive inability to obtain sufficient evidence. The service auditor obtained the evidence, and it shows that the controls failed.
+- [o] An adverse opinion, since the effects are material and pervasive
+  > When controls fail to meet the criteria and the effects are both material and pervasive, the opinion on operating effectiveness is adverse.
+
+The type of modified opinion depends on the cause and on pervasiveness. Controls that fail to meet the criteria, through design deficiencies or operating deviations, lead to a qualified opinion when the problem is confined to one or a few criteria and an adverse opinion when it is material and pervasive. A disclaimer is reserved for scope limitations whose possible effects are pervasive. Polar's failures span access, change management, and monitoring and leave most of the criteria unmet, so the opinion on operating effectiveness is adverse, with a paragraph before the opinion describing the reasons.
+
+</MultipleChoice>
 
 ---
 
@@ -147,6 +200,23 @@ Deciding the appropriate form and content of the report comes down to including 
 10. The firm's **signature**, its **city and state**, and the **report date**.
 
 A Type 1 report omits the operating effectiveness opinion and the tests of operating effectiveness. A SOC 3® report is much shorter: a general-use report with the service auditor's opinion, management's assertion, and a brief description of the system and its boundaries, without a detailed description or test results.
+
+<MultipleChoice>
+
+Polar Inc. receives both a SOC 2® Type 2 report and a SOC 3® report from Honeycomb & Hollow LLP on the same system for the same period. Which of the following appears in the SOC 2® Type 2 report but not in the SOC 3® report?
+
+- Management's written assertion about the controls
+  > Both reports include management's assertion. In a SOC 3® report it is a single statement that the controls were effective throughout the period.
+- The service auditor's opinion on the controls
+  > Both reports contain an opinion. The SOC 3® opinion addresses whether the controls were effective, without the detail of a SOC 2® report.
+- A description of the boundaries of the system
+  > A SOC 3® report includes a brief description of the system and its boundaries, although not the detailed description of a SOC 2® report.
+- [o] The tests of controls and their results
+  > A SOC 2® Type 2 report describes each test of controls and its results, including any exceptions. A SOC 3® report, written for general use, leaves them out.
+
+A SOC 3® report covers the same system and criteria as a SOC 2® report but is written for general use, so it can be posted on a website. It contains the service auditor's opinion, management's assertion, and a brief description of the system and its boundaries. It leaves out what makes a SOC 2® report a restricted-use document: the detailed description of the system, including CUECs and subservice organization details, and the service auditor's description of the tests of controls and their results.
+
+</MultipleChoice>
 
 ### SOC 1® and SOC 2® Compared {/* #soc-1-and-soc-2-compared */}
 

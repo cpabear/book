@@ -49,6 +49,23 @@ A Type 1 report says nothing about whether controls **operated** effectively. A 
 
 :::
 
+<MultipleChoice>
+
+Illini Entertainment outsources its payroll processing to Bear Co. Illini Entertainment's auditor plans to rely on Bear Co.'s controls over payroll processing to reduce control risk in the audit of Illini Entertainment's financial statements for the year ended December 31, Year 2. Which report from Bear Co.'s service auditor would best support that plan?
+
+- [o] A SOC 1® Type 2 report for the year ended December 31, Year 2
+  > A SOC 1® report addresses controls relevant to user entities' internal control over financial reporting, and a Type 2 report gives an opinion on operating effectiveness throughout a period, here one that matches the year under audit.
+- A SOC 1® Type 1 report as of December 31, Year 2
+  > A Type 1 report covers only the description and the suitability of design at a point in time. It gives no evidence that the controls operated during the year, which reliance requires.
+- A SOC 2® Type 2 report for the year ended December 31, Year 2
+  > A SOC 2® report addresses security, availability, and the other Trust Services categories, not controls over financial reporting. It is not designed to support a financial statement audit.
+- A SOC 3® report for the year ended December 31, Year 2
+  > A SOC 3® report is a short general-use report with no detailed description and no tests of controls, so it gives a user auditor too little to assess control risk.
+
+A user auditor who wants to rely on a service organization's controls needs evidence that the controls relevant to the audit operated effectively during the period under audit. A SOC 1® Type 2 report provides it: an opinion on the description, the design, and the operating effectiveness of controls over the services that affect user entities' financial reporting, for a period that overlaps the user entity's fiscal year. A Type 1 report stops at design, and SOC 2® and SOC 3® reports address the Trust Services categories rather than financial reporting. The auditor would also check that Illini Entertainment performs any complementary user entity controls the report lists.
+
+</MultipleChoice>
+
 ---
 
 ## The Trust Services Criteria {/* #the-trust-services-criteria */}
@@ -97,6 +114,23 @@ In late 2026 the AICPA exposed proposed revisions to both the Trust Services Cri
 
 :::
 
+<MultipleChoice>
+
+Polar Inc.'s customers care mainly about whether its cloud accounting platform stays up, so Polar's management engages Honeycomb & Hollow LLP for a SOC 2® examination addressing the availability category. Management sees no need for the examination to address security. Which Trust Services Criteria apply?
+
+- Criteria A1.1 to A1.3, without the common criteria
+  > The availability criteria are additional specific criteria that build on the common criteria. They are never used alone.
+- The common criteria, without criteria A1.1 to A1.3
+  > The common criteria apply in every SOC 2® examination, but once availability is in scope, its additional criteria (capacity, environmental protections, backups and recovery infrastructure, and recovery testing) apply as well.
+- [o] The common criteria together with criteria A1.1 to A1.3
+  > A complete set of criteria for availability is all of the common criteria plus the availability criteria. Because the common criteria are the criteria for security, security is covered whether or not management wanted it.
+- All of the criteria in the five Trust Services categories
+  > The processing integrity, confidentiality, and privacy criteria apply only when those categories are in scope. Polar chose availability.
+
+The Trust Services Criteria have two layers. The common criteria (CC1 through CC9) are the complete criteria for security and apply in every SOC 2® examination. The additional specific criteria apply only for the categories in scope: A1.1 to A1.3 for availability, PI1.1 to PI1.5 for processing integrity, C1.1 and C1.2 for confidentiality, and P1 through P8 for privacy. Polar's examination therefore uses the common criteria plus A1.1 to A1.3. Security cannot be left out, because the common criteria are both the security criteria and the foundation of every other category.
+
+</MultipleChoice>
+
 ---
 
 ## Management's Assertions {/* #managements-assertions */}
@@ -112,6 +146,23 @@ Service organization management prepares the system description and gives the se
 | **SOC 3®** | The controls within the system were effective **throughout the period** to provide reasonable assurance that the service commitments and system requirements were achieved based on the applicable Trust Services Criteria |
 
 Notice the pattern. A SOC 1® description must **fairly present** the system; a SOC 2® description must be **presented in accordance with the description criteria**. Type 1 assertions stop at design; Type 2 assertions add operating effectiveness. A SOC 3® report has no detailed description, so its assertion is a single statement about the effectiveness of controls over a period.
+
+<MultipleChoice>
+
+Bear Co.'s management gives its service auditor a written assertion stating that (a) the description presents Bear Co.'s system as designed and implemented as of June 30, Year 2, in accordance with the description criteria, and (b) the controls stated in the description were suitably designed as of that date to provide reasonable assurance that Bear Co.'s service commitments and system requirements would be achieved based on the applicable trust services criteria. For which engagement is this assertion written?
+
+- A SOC 1® Type 1 examination
+  > A SOC 1® assertion says that the description fairly presents the system and that controls were suitably designed to achieve the control objectives. It does not refer to description criteria or trust services criteria.
+- [o] A SOC 2® Type 1 examination
+  > The references to the description criteria and the trust services criteria mark a SOC 2® assertion, and an assertion limited to design as of a single date marks Type 1.
+- A SOC 2® Type 2 examination
+  > A Type 2 assertion covers a period rather than a date and adds a third part: that the controls operated effectively throughout the period.
+- A SOC 3® examination
+  > A SOC 3® assertion is a single statement that controls were effective throughout a period. A SOC 3® report has no detailed description presented in accordance with the description criteria.
+
+Two features identify an assertion. The wording identifies the kind of report: a SOC 1® description "fairly presents" the system and the controls achieve "control objectives," while a SOC 2® description is "presented in accordance with the description criteria" and the controls are measured against the trust services criteria. The time frame identifies the type: "as of" a date, with design only, is Type 1; "throughout the period," with operating effectiveness added, is Type 2. Bear Co.'s assertion uses the SOC 2® wording and stops at design as of June 30, Year 2.
+
+</MultipleChoice>
 
 ---
 
@@ -129,6 +180,23 @@ The usual threats to independence apply:
 | **Familiarity** | Long, close relationships between the engagement team and service organization management |
 
 **Example:** **Sloth Security** designed and set up **Polar Inc.**'s user access controls last year, and Polar Inc. now asks Sloth Security to perform its SOC 2® examination. Sloth Security would be examining its own work (a self-review threat), and designing an attest client's controls is a management responsibility. Sloth Security should not accept the examination.
+
+<MultipleChoice>
+
+Last year, Honeycomb & Hollow LLP designed and implemented the physical access controls at Kingfisher Industries' data center in a consulting engagement for Kingfisher. Bear Co., whose payroll servers Kingfisher hosts, now asks Honeycomb & Hollow to perform Bear Co.'s SOC 2® Type 2 examination. Kingfisher is a subservice organization of Bear Co., and Honeycomb & Hollow is independent of Bear Co. Under which approach could Honeycomb & Hollow accept the engagement?
+
+- [o] If Bear Co. presents Kingfisher using the carve-out method
+  > Under the carve-out method, Kingfisher's controls are excluded from the examination and not tested, so Honeycomb & Hollow would not evaluate its own work, and independence from Kingfisher is not required.
+- If Bear Co. presents Kingfisher using the inclusive method
+  > Under the inclusive method, Kingfisher's controls are part of the subject matter and are tested, so Honeycomb & Hollow should be independent of Kingfisher. Testing physical access controls it designed would be a self-review threat.
+- Under either method, since Bear Co. is its only attest client
+  > This overlooks the inclusive method, which brings the subservice organization's controls into the examination and calls for independence from it as well.
+- Under neither method, since Kingfisher's controls are needed
+  > Kingfisher's controls being necessary is what makes it a subservice organization, but independence from it matters only when its controls are included in the examination.
+
+The service auditor must be independent of the service organization, here Bear Co. Independence from a subservice organization depends on how it is presented. Under the inclusive method, its controls are part of what the service auditor examines and reports on, and its management provides an assertion, so the service auditor should be independent of it; testing controls the firm itself designed would mean reviewing its own work. Under the carve-out method, those controls are excluded and listed as complementary subservice organization controls, so independence from Kingfisher is not required. Honeycomb & Hollow can accept only if Kingfisher is carved out.
+
+</MultipleChoice>
 
 ---
 
@@ -171,6 +239,23 @@ A **subservice organization** is a vendor used by the service organization whose
 If the service organization's own controls over the vendor's work, such as reviewing every output the vendor produces, are enough to achieve the objectives by themselves, the vendor is not a subservice organization.
 
 **Example:** **Bear Co.** processes payroll for hundreds of small businesses. All of its payroll data is stored and processed on servers in **Kingfisher Industries**' data center, and Kingfisher's physical access and environmental controls are needed to protect that data. Kingfisher is a subservice organization. Bear Co.'s office cleaning company is not, because nothing it does is part of the payroll system.
+
+<MultipleChoice>
+
+Bear Co., a payroll processor, is preparing for a SOC 1® Type 2 examination of its payroll system. Which of the following vendors is most likely a subservice organization?
+
+- A cleaning company that services Bear Co.'s offices each night
+  > Nothing the cleaning company does is part of the payroll system provided to user entities, so it fails the first condition.
+- A law firm that drafts the service agreements Bear Co. signs with clients
+  > Drafting contracts supports Bear Co.'s business but is not part of the payroll services it provides to user entities, and no control objective depends on the law firm's controls.
+- [o] A data center operator that hosts and secures the payroll servers
+  > Hosting is part of the payroll system, and the operator's physical access and environmental controls are needed, together with Bear Co.'s own controls, to protect the system and its data. Both conditions are met.
+- A data entry firm whose every batch Bear Co. reconciles to client control totals
+  > The firm's work is part of the system, but Bear Co.'s own reconciliation of every batch achieves the input objectives without relying on the firm's controls, so the firm is not a subservice organization.
+
+A vendor is a subservice organization only when both conditions are met: it performs services that are part of the system the service organization provides to user entities, and its controls are necessary, together with the service organization's, to achieve the control objectives (SOC 1®) or the service commitments and system requirements (SOC 2®). The cleaning company and the law firm fail the first condition. The data entry firm meets the first but fails the second, because Bear Co.'s own controls over its output are enough. The data center operator meets both, so Bear Co.'s description must present it by the inclusive or the carve-out method.
+
+</MultipleChoice>
 
 ### Inclusive and Carve-Out Methods {/* #inclusive-and-carve-out-methods */}
 
@@ -275,6 +360,23 @@ Under the inclusive method, the service auditor obtains the same representations
 
 If management refuses to provide requested representations, the service auditor discusses the matter with management, reconsiders management's integrity and the reliability of other evidence, and takes appropriate action. The refusal is a **scope limitation**. It usually rules out an unmodified opinion, and depending on which representations are missing, it can lead to a qualified opinion, a **disclaimer**, or **withdrawal** from the engagement.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is performing Polar Inc.'s SOC 2® Type 2 examination for the year ended December 31, Year 1. Polar's management delivered its description and assertion on February 10, Year 2; the engagement team finished its testing on February 20, Year 2; and the service auditor's report is dated March 3, Year 2. As of what date should management's written representations be made?
+
+- December 31, Year 1, the end of the period
+  > The representations address the period, but they must speak as of the end of the service auditor's work, which runs well past the period end. Events up to the report date matter too.
+- February 10, Year 2, when management delivered its assertion
+  > Management reaffirms its assertion in the representations, but dating them when the assertion was delivered would leave the weeks before the report date uncovered.
+- February 20, Year 2, when testing was completed
+  > The service auditor's inquiries about subsequent events continue up to the report date, so representations dated when testing ended would leave nearly two weeks uncovered.
+- [o] March 3, Year 2, the date of the service auditor's report
+  > Written representations are dated as of the date of the service auditor's report, so they cover what management knows up to the day the service auditor's work ends, including events after the period.
+
+In every SOC 1® and SOC 2® engagement, the service auditor obtains written representations from management, usually in a letter. Among other things, management reaffirms its assertion, confirms that it has provided all relevant information and access, and states that it has disclosed known deviations, system incidents, and events after the period that could significantly affect its assertion. Because those representations must reach right up to the end of the service auditor's work, the letter is dated as of the date of the service auditor's report, here March 3, Year 2.
+
+</MultipleChoice>
+
 ---
 
 ## Subsequent Events and Subsequently Discovered Facts {/* #subsequent-events-and-subsequently-discovered-facts */}
@@ -291,6 +393,23 @@ Two time windows follow the end of the period (or the as-of date of a Type 1 rep
 **Subsequently discovered facts** become known to the service auditor **after the report date**: facts that, had they been known at that date, might have caused the auditor to revise the report. The service auditor has no duty to look for them, but if they come to light, the auditor discusses them with management, determines whether the report would have been affected, and, if so, works with management to inform users who may rely on the report. If management will not cooperate, the service auditor takes action (often with legal advice) to keep users from continuing to rely on the report.
 
 **Example:** **Polar Inc.**'s SOC 2® Type 2 report covers calendar year 2025, and the report is dated February 27, 2026. On January 15, 2026, Polar Inc. discovers that a privileged account was compromised in November 2025. This **subsequent event provides evidence about a condition during the period**, so the service auditor evaluates its effect on the description (a system incident under DC4) and on the opinion on access controls. If Polar Inc. instead moved to a new data center on January 20, 2026, that would be a **condition arising after the period**: it does not affect the opinion on 2025, but it may need to be disclosed.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is performing Bear Co.'s SOC 2® Type 2 examination for the year ended December 31, Year 1, and plans to date its report March 6, Year 2. On February 10, Year 2, Bear Co. moves its payroll system to a new hosting provider. The service auditor concludes that users would be misled if they did not know of the move, but Bear Co.'s management declines to mention it in the description. What should the service auditor do?
+
+- [o] Disclose the move in the service auditor's report
+  > When management does not disclose a subsequent event that users need to know about to avoid being misled, the service auditor discloses it in its own report.
+- Qualify the opinion on operating effectiveness for Year 1
+  > The move happened after the period, so it says nothing about how controls operated during Year 1. A condition arising after the period does not affect the opinion on that period.
+- Take no action, since the move occurred after the period
+  > A condition arising after the period does not change the opinion, but one significant enough that users would be misled without knowing of it must still be disclosed.
+- Test the new provider's controls before dating the report
+  > The examination covers Year 1, when the new provider played no part in the system. Its controls are outside the period and the subject matter.
+
+Subsequent events occur between the end of the period and the date of the service auditor's report, and they come in two kinds. Evidence about conditions that existed during the period, such as a breach discovered in January that began in November, can change the description or the opinion. Conditions that arise after the period, such as this move, do not affect the opinion on Year 1, but if users would be misled without knowing of them, they must be disclosed. Management normally discloses such an event in its description; when it declines, the service auditor discloses the event in its report.
+
+</MultipleChoice>
 
 ---
 
