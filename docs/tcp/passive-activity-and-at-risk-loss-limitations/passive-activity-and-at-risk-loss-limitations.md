@@ -74,6 +74,23 @@ Casey's basis is \$30,000 + \$10,000 + \$25,000 = \$65,000, so the whole \$60,00
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+In 2026, Riley became a limited partner in Kodiak Partners by contributing \$40,000 of cash. Kodiak allocated Riley a \$55,000 ordinary loss for 2026, and Riley's share of Kodiak's liabilities was \$20,000 of nonrecourse debt that is not qualified nonrecourse financing. Of the loss, \$40,000 cleared the at-risk limit and \$15,000 was suspended under §465. For 2027, Kodiak allocates Riley \$10,000 of ordinary income and distributes \$4,000 of cash to Riley, and Riley's share of the nonrecourse debt does not change. What amount of the suspended loss clears the at-risk limit in 2027?
+
+- [o] \$6,000
+  > Riley's amount at risk was zero at the end of 2026. The \$10,000 of income raises it and the \$4,000 distribution lowers it, leaving \$6,000 at the end of 2027.
+- \$10,000
+  > This counts the income allocation but not the \$4,000 cash distribution, which reduces the amount at risk.
+- \$11,000
+  > This is Riley's basis at the end of 2027 (\$5,000 + \$10,000 - \$4,000), which includes the \$20,000 share of nonrecourse debt. That debt is not at risk.
+- \$15,000
+  > This releases the whole carryforward. A loss suspended under §465 is allowed only as the amount at risk increases.
+
+Riley's amount at risk was \$40,000 of cash less the \$40,000 of loss that cleared it, or \$0 at the end of 2026. In 2027 it rises by the \$10,000 of income and falls by the \$4,000 distribution, to \$6,000 at year end, so \$6,000 of the \$15,000 carryforward clears the at-risk limit and \$9,000 stays suspended. Basis does not bind: it was \$60,000 - \$55,000 = \$5,000 at the end of 2026 and is \$11,000 at the end of 2027. The \$6,000 then moves to the passive activity rules, where the \$10,000 of passive income from the same partnership absorbs it.
+
+</MultipleChoice>
+
 ---
 
 ## Passive Activity Loss Rules (IRC §469) {/* #passive-activity-loss-rules-irc-469 */}
@@ -106,11 +123,47 @@ A few arrangements that look like rentals are not "rental activities" under the 
 
 A limited partner can generally qualify only under tests 1, 5, or 6.
 
+<MultipleChoice>
+
+Each of the following individuals owns an interest in a trade or business that is neither a rental activity nor a personal service activity. Except as stated, none of them worked in the business before 2026. Which of them materially participates in the business for 2026?
+
+- A limited partner who works 400 hours in his first year in the partnership
+  > A limited partner can qualify only under tests 1, 5, and 6. He has no prior years of participation, and 400 hours is not more than 500.
+- An investor who spends 90 hours reviewing reports while employees run the business
+  > Reviewing financial reports as an investor does not count as participation unless the owner is involved in day-to-day management, and 90 hours is too few for any of the hours tests.
+- An owner who works exactly 100 hours, as does the business's only employee
+  > The 100-hour tests require more than 100 hours, and half of all the work is not substantially all of it.
+- [o] A retired owner who worked there full time from 2018 until retiring in 2024
+  > Test 5 looks back 10 years. The owner materially participated in seven of the years 2016 through 2025, more than the five the test requires, even with no hours in 2026.
+
+A taxpayer materially participates by meeting any one of the seven tests. The retired owner meets test 5, material participation in any 5 of the 10 preceding years, so the business stays nonpassive for several years after retirement. The limited partner is held to tests 1, 5, and 6 and meets none. The investor's 90 hours fall short of the 100-hour tests, and investor-type work does not count anyway. The owner with exactly 100 hours fails test 3, which requires more than 100 hours, and test 2, because the employee did as much work. For the other three, income or loss from the business is passive.
+
+</MultipleChoice>
+
 ### Netting Passive Gains and Losses {/* #netting-passive-gains-and-losses */}
 
 Passive income and losses from all of a taxpayer's passive activities are netted each year. A net passive gain is taxed normally. A net passive loss is **suspended** and carried forward indefinitely. The suspended loss is allocated among the activities that produced losses, so it can be released later when a specific activity is sold.
 
 > **Example:** Pat has three passive activities: Activity A produced a \$25,000 gain, Activity B a \$40,000 loss, and Activity C a \$10,000 gain. Net passive result: \$25,000 + \$10,000 - \$40,000 = (\$5,000). The \$5,000 net passive loss is suspended and assigned to Activity B, the only loss activity. Pat cannot deduct it against wages or portfolio income.
+
+When more than one activity has a loss, the suspended loss is split among the loss activities in proportion to their losses for the year (Reg. §1.469-1T(f)(2)). Activities with net income get none of it, even though their income absorbed part of the losses. If Activity B had lost \$60,000 and Activity C \$20,000, B would carry three-quarters of the suspended loss and C one-quarter, and each share would be released when that activity is sold.
+
+<MultipleChoice>
+
+In 2026, Kerry has three passive activities and no other passive income or loss. Activity A produces \$20,000 of net income, Activity B a \$45,000 net loss, and Activity C a \$15,000 net loss. What amount of Kerry's suspended passive loss for 2026 is allocated to Activity B?
+
+- \$25,000
+  > This nets all of Activity A's income against Activity B's loss. The suspended loss is shared by both loss activities in proportion to their losses.
+- [o] \$30,000
+  > The \$40,000 net passive loss is allocated by each activity's share of the \$60,000 of losses: \$40,000 × \$45,000 / \$60,000.
+- \$40,000
+  > This assigns the whole net loss to the activity with the larger loss. Activity C's loss carries its proportionate share.
+- \$45,000
+  > This is Activity B's entire loss. Activity A's income absorbed part of the losses, so only the \$40,000 net loss is suspended.
+
+The net passive loss is \$20,000 - \$45,000 - \$15,000 = (\$40,000), and Kerry cannot deduct it against nonpassive income. It is allocated among the loss activities in proportion to their losses: \$30,000 to Activity B (45/60) and \$10,000 to Activity C (15/60). If Kerry later sells her entire interest in Activity B to an unrelated buyer in a fully taxable sale, B's \$30,000 is released, while C's \$10,000 stays suspended until Kerry has passive income or disposes of C.
+
+</MultipleChoice>
 
 ### Rental Real Estate: Two Exceptions {/* #rental-real-estate-two-exceptions */}
 
@@ -144,6 +197,23 @@ Sam, who is single, owns a rental house. Sam approves tenants, sets the rent, an
   > This ignores the phase-out. The allowance shrinks once MAGI exceeds \$100,000.
 
 Sam actively participates, so up to \$25,000 of rental loss can offset nonpassive income, reduced by 50% of MAGI above \$100,000: \$25,000 - \$5,000 = \$20,000. Sam deducts \$20,000, and the other \$8,000 is suspended until Sam has passive income or sells the house. Using a property manager does not prevent active participation, because Sam still makes the management decisions.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Dana is married, files a separate return for 2026, and lived apart from her spouse for all of 2026. Dana owns a rental house and actively participates in managing it. Her rental loss for 2026 is \$16,000, her MAGI is \$60,000, and she has no passive income. What amount of the rental loss can Dana deduct against nonpassive income in 2026?
+
+- \$0
+  > A married taxpayer filing separately gets no allowance only if she lived with her spouse at some time during the year. Dana lived apart all year.
+- \$2,500
+  > This reduces the \$12,500 allowance by the full \$10,000 of MAGI above \$50,000. The reduction is 50% of the excess.
+- [o] \$7,500
+  > A separate filer who lived apart all year gets half the allowance and half the thresholds: \$12,500 - 50% × (\$60,000 - \$50,000).
+- \$12,500
+  > This halves the allowance but not the threshold. For a separate filer who lived apart, the phase-out starts at \$50,000 of MAGI, so Dana's allowance is already reduced.
+
+A married taxpayer filing separately who lived apart from the spouse for the whole year gets a \$12,500 allowance, reduced by 50% of MAGI above \$50,000 and gone at \$75,000. Dana's allowance is \$12,500 - \$5,000 = \$7,500, so she deducts \$7,500 of the \$16,000 loss and \$8,500 is suspended. Had Dana lived with her spouse at any time in 2026, the allowance would have been zero.
 
 </MultipleChoice>
 
@@ -187,6 +257,25 @@ OBBBA made this limit permanent (it had been scheduled to end after 2028) and re
 
 > **Example:** Sam and Robin file jointly for 2026. Sam's sole proprietorship, in which Sam materially participates, has a \$700,000 loss that clears the at-risk and passive hurdles. They have no other business income, and Robin earns \$900,000 of wages. Only \$512,000 of the loss offsets the wages. The \$188,000 excess business loss becomes an NOL carryforward to 2027.
 
+Because the limit comes last, it sees only losses that the earlier hurdles allowed: a passive loss suspended under §469 stays out of the computation until a later year in which it is allowed. On a joint return, both spouses' business income and losses are combined. Interest, dividends, and other portfolio income are not business income, any more than wages are.
+
+<MultipleChoice>
+
+Kai and Lee file jointly for 2026. Kai's sole proprietorship, in which Kai materially participates, has a \$750,000 loss that clears the basis and at-risk limits. Lee is a limited partner in Kodiak Partners, which allocates Lee a \$60,000 loss, and because the couple has no passive income, that loss is suspended under the passive activity rules. Lee earns \$600,000 of wages, and the couple has \$50,000 of interest income. The excess business loss threshold for joint filers is \$512,000 for 2026. What is the couple's excess business loss for 2026?
+
+- \$0
+  > This lets the wages absorb the loss. Wages are not business income for §461(l), so they cannot reduce the excess business loss.
+- \$188,000
+  > This treats the \$50,000 of interest as business income. Interest is portfolio income, not income from a trade or business.
+- [o] \$238,000
+  > Kai's \$750,000 loss exceeds the \$512,000 threshold by \$238,000. Lee's passive loss is suspended under §469 before the limit applies.
+- \$298,000
+  > This adds Lee's \$60,000 passive loss. The excess business loss limit applies after the passive activity rules, and that loss is still suspended.
+
+The excess business loss limit is the last hurdle, so it counts only business losses that cleared the basis, at-risk, and passive activity limits. Kai's \$750,000 loss qualifies, Lee's suspended \$60,000 does not, and the couple has no business income: wages and interest do not count. The excess over the \$512,000 threshold, \$238,000, becomes part of their NOL carryforward to 2027, and \$512,000 of the loss offsets their wages and interest in 2026.
+
+</MultipleChoice>
+
 ---
 
 ## Disposition of a Passive Activity {/* #disposition-of-a-passive-activity */}
@@ -220,11 +309,45 @@ A fully taxable sale of the entire interest to an unrelated party releases all \
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Morgan dies in 2026 owning a limited partnership interest in Panda Industries LP, with \$50,000 of suspended passive losses from the partnership. Morgan's adjusted basis in the interest is \$150,000, and its fair market value at Morgan's death is \$180,000. Morgan had no passive income in 2026. What amount of the suspended losses is deductible on Morgan's final income tax return?
+
+- \$0
+  > This treats death like a gift, where the suspended losses are added to basis and never deducted. At death, losses in excess of the basis step-up are deductible.
+- [o] \$20,000
+  > The suspended losses are deductible to the extent they exceed the \$30,000 step-up in basis (\$180,000 - \$150,000): \$50,000 - \$30,000.
+- \$30,000
+  > This is the step-up in basis, the part of the losses that is lost. The deductible part is the excess of the losses over the step-up.
+- \$50,000
+  > This treats death as a fully taxable sale that releases every suspended loss. The heir's stepped-up basis replaces part of them.
+
+When a passive activity passes at death, the heir's basis steps up to the \$180,000 fair market value, \$30,000 more than Morgan's basis. That \$30,000 of suspended losses is never deducted, because the step-up already gives its benefit to the heir. The other \$20,000 is deductible on Morgan's final return against any type of income.
+
+</MultipleChoice>
+
 ---
 
 ## Reviewing Basis Schedules and Supporting Documentation {/* #reviewing-basis-schedules-and-supporting-documentation */}
 
 The blueprint asks you to review an owner's basis schedules and the source documents behind them, and to confirm how a loss was split among the amounts suspended under the at-risk rules, the amounts suspended under the passive rules, and the amount allowed. Work the hurdles in the order above, carry each suspended amount under the limit that suspended it, and remember that basis and the amount at risk fall by the loss that cleared them even when a later limit suspends it. [Review Exercise: Basis Schedules](../entity-tax-compliance/reviewing-basis-schedules.md) works through a full allocation for an S corporation owner who is also a limited partner, with errors planted in the draft.
+
+<MultipleChoice>
+
+Harper is a limited partner in Kodiak Partners and does not materially participate. At the end of 2026, before the year's loss, Harper's outside basis is \$50,000: \$20,000 of cash contributed and a \$30,000 share of nonrecourse debt that is not qualified nonrecourse financing. Harper's amount at risk is \$20,000. Kodiak allocates Harper a \$65,000 ordinary loss for 2026, and Harper has \$8,000 of net income from another passive activity. What amounts of the loss are suspended under the at-risk rules and under the passive activity rules, respectively?
+
+- \$0; \$42,000
+  > This counts the nonrecourse debt as at risk, so all \$50,000 that cleared basis would clear the at-risk limit. Nonrecourse debt that is not qualified nonrecourse financing is not at risk.
+- \$15,000; \$12,000
+  > This reports the \$15,000 suspended under the basis limit as the at-risk suspension. Of the \$50,000 that cleared basis, \$30,000 is suspended under §465.
+- \$30,000; \$20,000
+  > This ignores Harper's \$8,000 of income from another passive activity, which the passive loss offsets.
+- [o] \$30,000; \$12,000
+  > Basis allows \$50,000, the amount at risk allows \$20,000, and the passive rules allow \$8,000 against passive income, so \$30,000 and \$12,000 are suspended.
+
+Work the hurdles in order. The basis limit allows \$50,000 of the \$65,000 loss and suspends \$15,000 under §704(d). The at-risk limit allows \$20,000 of that \$50,000 and suspends \$30,000 under §465. The passive activity rules let the \$20,000 offset the \$8,000 of passive income and suspend \$12,000 under §469. Harper deducts \$8,000. Basis and the amount at risk both end the year at zero, because each falls by the loss that cleared it, even though the passive rules suspended part of that loss.
+
+</MultipleChoice>
 
 ---
 

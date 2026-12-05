@@ -33,6 +33,23 @@ Project the **next year** too, at least roughly. Most moves shift income or dedu
 
 The last two lines feed the decision in [Paying Enough During the Year](#paying-enough-during-the-year).
 
+<MultipleChoice>
+
+In December 2026, Lee and Robin, both age 62, project their joint returns for 2026 and 2027. Robin retires at the end of 2026 and needs \$15,000 from a traditional IRA, which Robin can take either in December 2026 or in January 2027. Without the distribution, their taxable income is projected at \$205,000 for 2026 and \$90,000 for 2027, all ordinary income, and they have no investment income. For joint filers, the 24% bracket starts at taxable income of \$211,400 for 2026, and for 2027 the 12% bracket ends at \$104,050, where the 22% bracket begins. By how much would taking the distribution in January 2027 rather than December 2026 reduce their total federal income tax for the two years?
+
+- [o] \$1,577
+  > In 2026 the distribution would cost \$3,472 (\$6,400 at 22% and \$8,600 at 24%); in 2027 it costs \$1,895 (\$14,050 at 12% and \$950 at 22%).
+- \$1,672
+  > This taxes all of the 2027 distribution at 12%. Taxable income of \$105,000 passes the end of the 12% bracket, so \$950 is taxed at 22%.
+- \$1,800
+  > This prices the whole distribution at 24% in 2026 and 12% in 2027. Only the \$8,600 above \$211,400 would reach the 24% bracket.
+- \$3,472
+  > This is the 2026 tax that waiting avoids. The distribution is still taxed in 2027, so the saving is the difference between the two years' tax on it.
+
+A move between years is worth the difference between the tax it adds in one year and the tax it saves in the other, so both years must be projected. Taken in 2026, the \$15,000 would fill the 22% bracket from \$205,000 to \$211,400 (\$1,408) and put \$8,600 in the 24% bracket (\$2,064), a total of \$3,472. Taken in 2027, it fills the 12% bracket from \$90,000 to \$104,050 (\$1,686) and puts \$950 in the 22% bracket (\$209), a total of \$1,895. Waiting saves \$3,472 - \$1,895 = \$1,577. Because Robin is over 59½, there is no additional tax in either year.
+
+</MultipleChoice>
+
 ---
 
 ## The Marginal Rate That Matters {/* #the-marginal-rate-that-matters */}
@@ -85,6 +102,23 @@ Before the conversion, the SALT cap is \$40,400 - 30% × \$15,000 = \$35,900, an
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+In 2026, Dana, who files as single and takes the \$16,100 standard deduction, owns a rental house and actively participates in managing it. The rental produces a \$30,000 loss, and Dana has no passive income. Dana's MAGI before the rental loss is projected at \$95,000. Dana's employer offers a \$10,000 bonus payable in December 2026. For 2026, the 22% bracket for single filers runs from taxable income of \$50,400 to \$105,700. How much federal income tax would the bonus add for 2026?
+
+- \$2,200
+  > This prices the bonus at the 22% bracket rate alone. The bonus also shrinks the rental loss allowance, which adds to taxable income.
+- [o] \$2,750
+  > The bonus lifts MAGI to \$105,000, so the \$25,000 allowance falls by 50% × \$5,000 = \$2,500. Taxable income rises by \$12,500, all at 22%.
+- \$3,300
+  > This reduces the allowance by 50% of the whole bonus. The phase-out starts at \$100,000 of MAGI, so only the \$5,000 above that point counts.
+- \$4,400
+  > This cuts the allowance by a full dollar for each dollar of bonus. The allowance falls by 50 cents per dollar, and only for MAGI above \$100,000.
+
+Before the bonus, Dana's MAGI is under \$100,000, so the full \$25,000 allowance applies: taxable income is \$95,000 - \$25,000 - \$16,100 = \$53,900, and \$5,000 of the loss is suspended. With the bonus, MAGI is \$105,000, the allowance is \$25,000 - \$2,500 = \$22,500, and taxable income is \$105,000 - \$22,500 - \$16,100 = \$66,400. Taxable income rises by \$12,500, all in the 22% bracket, so tax rises by \$2,750: an effective rate of 27.5% on the bonus. The extra \$2,500 of suspended loss is not lost, but it waits for passive income or a sale of the house.
+
+</MultipleChoice>
+
 ---
 
 ## Timing Income and Deductions {/* #timing-income-and-deductions */}
@@ -121,6 +155,23 @@ A cash-method sole proprietor reports income when it is actually or constructive
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+In 2026, Kai, who files as single, pays \$3,000 of interest on a loan taken out in 2025 to buy a new car, and the interest qualifies for the car loan interest deduction. Kai's projected 2026 MAGI is \$101,200, including a \$1,500 short-term gain from a sale of stock that Kai plans to make in December. The deduction is reduced by \$200 for each \$1,000, or part of \$1,000, of MAGI over \$100,000. By how much would postponing the sale until January 2027 reduce Kai's 2026 taxable income?
+
+- \$1,500
+  > This counts only the gain that moves to 2027. Postponing the sale also brings MAGI under \$100,000 and restores the \$400 of car loan interest deduction that the phase-out would take.
+- \$1,700
+  > This rounds the \$1,200 of MAGI over \$100,000 down to one \$1,000 step. The reduction applies for each \$1,000 or part of \$1,000, so the \$200 left over is a second step.
+- \$1,740
+  > This reduces the deduction in proportion, 20% of \$1,200. The reduction comes in whole \$200 steps, one for each \$1,000 or part of \$1,000.
+- [o] \$1,900
+  > With the sale, MAGI exceeds \$100,000 by \$1,200, two steps, so the deduction falls by \$400. Postponing removes the \$1,500 gain and restores the \$400.
+
+With the December sale, Kai's MAGI is \$1,200 over the threshold. That is one full \$1,000 and part of another, so the deduction falls by 2 × \$200 = \$400, to \$2,600. Without the sale, MAGI is \$99,700 and the full \$3,000 is deductible. Postponing the sale lowers 2026 taxable income by the \$1,500 gain plus the \$400 of restored deduction, \$1,900. Because the phase-out falls in steps, the first dollar of each \$1,000 band costs a whole \$200 of deduction, and a small deferral can save far more than its own tax.
+
+</MultipleChoice>
+
 ### Changing Tax Law {/* #changing-tax-law */}
 
 The biggest recent change removed a deadline. Before OBBBA, the individual provisions of the Tax Cuts and Jobs Act (TCJA) were set to expire after 2025, and planners pulled income into 2025 to beat expected rate increases. OBBBA made the brackets, the larger standard deduction, and the larger AMT exemption permanent, so that cliff is gone. The scheduled changes still in the law are narrower:
@@ -147,6 +198,23 @@ Taylor, a nurse who earns qualified overtime pay, itemizes every year, pays abou
   > The SALT cap stays above \$40,000 through 2029 and falls back to \$10,000 in 2030. A payment made in December 2029 is deductible in 2029, when Taylor's \$25,000 of taxes fits under the cap.
 
 Under current law, the SALT cap rises 1% a year from \$40,000 in 2025 through 2029, then falls back to \$10,000 for 2030 and later. Taylor's taxes fit under the cap through 2029, but after that only \$10,000 a year is deductible, so a state tax payment is worth more in 2029 than in 2030. A cash-method taxpayer deducts a fourth-quarter state estimate paid in December if the tax is reasonably expected to be owed. The 0.5% floor and the 2/37 limit are permanent, and the end of the overtime deduction after 2028 favors receiving overtime pay before 2029, not after.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kim, who files as single and itemizes every year, is in the 24% bracket for 2026. Because of a large bonus, Kim's 2027 taxable income will be far into the 37% bracket, and Kim's 2027 taxable income plus itemized deductions will exceed the start of that bracket by more than Kim's itemized deductions, even with the gift. Kim's other gifts exceed the 0.5% floor in both years, the percentage-of-AGI limits do not bind, and Kim is not subject to the AMT. Kim plans an additional \$10,000 cash gift to a public charity. By how much would making the gift in January 2027 instead of December 2026 reduce Kim's total federal income tax for the two years?
+
+- [o] \$1,100
+  > In 2027 the 2/37 limit trims the deduction to \$9,459, which saves \$3,500 at 37%; in 2026 the gift would save \$2,400 at 24%.
+- \$1,230
+  > This applies the 2/37 limit in 2026 as well. The limit applies only to taxpayers in the 37% bracket, so in 2026 the gift would save the full \$2,400.
+- \$1,300
+  > This prices the 2027 gift at the full 37%. The 2/37 limit reduces each dollar of itemized deductions so that it saves about 35 cents.
+- \$3,500
+  > This counts only the 2027 saving. Giving in 2026 would have saved \$2,400, so waiting gains only the difference.
+
+Kim's rate rises sharply in 2027, so the gift is worth more then, but less than the 37% rate suggests. Because Kim's itemized deductions are the smaller of the two amounts in the 2/37 formula, the extra \$10,000 increases the reduction by 2/37 × \$10,000 = \$541. The net \$9,459 of deduction saves 37% × \$9,459 = \$3,500, which is 35% of the gift. In 2026 the gift would save 24% × \$10,000 = \$2,400. Waiting saves \$3,500 - \$2,400 = \$1,100 over the two years.
 
 </MultipleChoice>
 
@@ -181,6 +249,30 @@ Non-itemizers can deduct up to \$2,000 on a joint return (\$1,000 otherwise) for
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+In 2026, Blake, who files as single and itemizes, plans to give \$20,000 to a public charity and to sell \$20,000 of stock to raise cash. Blake owns two lots of Grizzly Inc. stock, each worth \$20,000:
+
+| Lot | Held | Basis |
+|---|---|---:|
+| A | 3 years | \$8,000 |
+| B | 5 months | 15,000 |
+
+Blake is in the 24% bracket, pays 15% on long-term capital gains, and is not subject to the NIIT. The percentage-of-AGI limits do not bind. Ignore the 0.5% floor on charitable deductions. By how much is Blake's 2026 federal income tax lower if Blake gives Lot A and sells Lot B than if Blake gives Lot B and sells Lot A?
+
+- \$600
+  > This compares only the tax on the two sales (\$1,800 versus \$1,200). Lot B, held five months, is deductible only at its \$15,000 basis, so giving it also costs \$5,000 of deduction.
+- \$1,200
+  > This compares only the deductions (\$5,000 × 24%). Selling Lot A also costs more tax than selling Lot B: \$1,800 against \$1,200.
+- [o] \$1,800
+  > Giving Lot A and selling Lot B nets a \$3,600 saving (\$4,800 - \$1,200); giving Lot B and selling Lot A nets \$1,800 (\$3,600 - \$1,800).
+- \$2,250
+  > This taxes Lot B's \$5,000 short-term gain at 15%. A short-term gain is taxed at ordinary rates, 24% for Blake.
+
+Giving Lot A, long-term property, earns a deduction at its \$20,000 value (\$4,800 at 24%), and selling Lot B produces a \$5,000 short-term gain taxed at 24% (\$1,200), a net saving of \$3,600. Giving Lot B, held one year or less, earns a deduction only at its \$15,000 basis (\$3,600), and selling Lot A produces a \$12,000 long-term gain taxed at 15% (\$1,800), a net saving of \$1,800. Giving the appreciated long-term lot is better by \$1,800: it is deductible at full value, and its larger gain is never taxed.
+
+</MultipleChoice>
+
 ---
 
 ## Investments: Losses, Gains, and the NIIT {/* #investments-losses-gains-and-the-niit */}
@@ -208,6 +300,29 @@ Ordinary income fills the brackets first, and long-term gains and qualified divi
 
 </MultipleChoice>
 
+### Which Loss to Harvest {/* #which-loss-to-harvest */}
+
+When a client holds more than one losing position, the holding period of each loss decides what it offsets, and so what it saves. Short-term losses net first against short-term gains, and long-term losses against long-term gains; only a net loss left in one group crosses over to the other (see [Netting Gains and Losses](../../reg/property-transactions/gains-and-losses.md#netting-gains-and-losses)). A short-term loss is therefore worth the ordinary rate as long as short-term gains remain to absorb it, while a long-term loss is worth only the capital gain rate as long as long-term gains remain.
+
+> **Example:** A client in the 35% bracket pays 15% on long-term gains and is not subject to the NIIT. The client has realized a \$15,000 short-term gain and a \$40,000 long-term gain this year. Harvesting a \$15,000 long-term loss saves \$2,250 (15% × \$15,000), because it nets against the long-term gain. Harvesting a \$15,000 short-term loss instead saves \$5,250 (35% × \$15,000), because it nets against the short-term gain. If the client will sell only one losing position before year end, the short-term loss saves more.
+
+<MultipleChoice>
+
+In December 2026, Alex, who files as single, has realized a \$10,000 short-term capital gain and a \$20,000 long-term capital gain. Alex's ordinary income is taxed at 32% and long-term gains at 15%, and Alex's MAGI exceeds \$200,000 by much more than Alex's net investment income, so the 3.8% NIIT applies to all of that income. Alex owns two funds, each with a \$12,000 unrealized loss: Fund X, bought 8 months ago, and Fund Y, bought 3 years ago. How much federal income tax and NIIT would Alex save for 2026 by selling Fund X and not buying it back?
+
+- \$2,256
+  > This is what selling Fund Y would save. A long-term loss nets against the long-term gain at 15% plus 3.8%, but Fund X's loss is short-term.
+- \$3,580
+  > This stops after the short-term gain. The \$2,000 net short-term loss left over offsets the long-term gain, saving another \$376.
+- \$3,840
+  > This prices the whole loss at 32% and leaves out the NIIT. Only \$10,000 of the loss offsets income taxed at 32%, and the NIIT applies to every dollar.
+- [o] \$3,956
+  > The short-term loss first offsets the \$10,000 short-term gain (35.8%, \$3,580), then \$2,000 of the long-term gain (18.8%, \$376).
+
+Fund X's \$12,000 loss is short-term, so it nets first against the \$10,000 short-term gain, which would have been taxed at 32% plus 3.8% NIIT: a saving of \$3,580. The \$2,000 net short-term loss left over then offsets \$2,000 of the long-term gain, taxed at 15% plus 3.8%: another \$376. The total is \$3,956. Selling Fund Y instead would save only \$12,000 × 18.8% = \$2,256, because its long-term loss nets against the long-term gain first.
+
+</MultipleChoice>
+
 ---
 
 ## Retirement and Health Accounts {/* #retirement-and-health-accounts */}
@@ -227,7 +342,7 @@ An employee below the **401(k)** limit can often raise the deferral for the last
 
 > **Example:** Jamie (single) expects 2026 MAGI of \$165,000, including \$10,000 of qualified overtime premium. The overtime deduction is reduced by \$100 for each \$1,000 of MAGI over \$150,000: 15 × \$100 = \$1,500, leaving \$8,500. An additional \$10,000 pretax 401(k) contribution cuts MAGI to \$155,000 and the reduction to \$500, so the deduction rises to \$9,500. The contribution shelters \$11,000 of income in all.
 
-A **health FSA** runs through payroll, so each dollar used saves income tax and FICA. For an employee in the 24% bracket with wages below the Social Security wage base, a fully used \$3,400 election (the 2026 limit; \$3,500 for 2027) saves 31.65%, or \$1,076. Unspent amounts are forfeited unless the plan offers a grace period of up to two and a half months or a carryover (up to \$680 from 2026), so in December check the balance and spend it on eligible costs. An **HSA** contribution for 2026 can be made until April 15, 2027, by anyone who had HDHP coverage and no disqualifying coverage; a payroll contribution also escapes FICA. Employer contributions, including salary reductions through a cafeteria plan, count toward the same annual limit, so the room left at year end is the limit minus everything already contributed. Eligibility ends when Medicare begins, so the year before a client enrolls is the last full year to contribute, including the \$1,000 catch-up at 55 or older. The rules for both are in [Flexible Spending Accounts (FSAs) and Health Savings Accounts (HSAs)](./individual-compliance-and-tax-planning.md#flexible-spending-accounts-fsas-and-health-savings-accounts-hsas).
+A **health FSA** runs through payroll, so each dollar used saves income tax and FICA. For an employee in the 24% bracket with wages below the Social Security wage base, a fully used \$3,400 election (the 2026 limit; \$3,500 for 2027) saves 31.65%, or \$1,076. Once wages exceed the wage base (\$184,500 for 2026) even after the reduction, the Social Security saving disappears: a payroll reduction then saves only the 1.45% Medicare tax, plus the 0.9% Additional Medicare Tax if wages are over its threshold (\$200,000 for a single filer). Unspent amounts are forfeited unless the plan offers a grace period of up to two and a half months or a carryover (up to \$680 from 2026), so in December check the balance and spend it on eligible costs. An **HSA** contribution for 2026 can be made until April 15, 2027, by anyone who had HDHP coverage and no disqualifying coverage; a payroll contribution also escapes FICA. Employer contributions, including salary reductions through a cafeteria plan, count toward the same annual limit, so the room left at year end is the limit minus everything already contributed. Eligibility ends when Medicare begins, so the year before a client enrolls is the last full year to contribute, including the \$1,000 catch-up at 55 or older. The rules for both are in [Flexible Spending Accounts (FSAs) and Health Savings Accounts (HSAs)](./individual-compliance-and-tax-planning.md#flexible-spending-accounts-fsas-and-health-savings-accounts-hsas).
 
 A **Roth conversion** belongs in a low-income year, such as the years between retirement and required minimum distributions. The converted amount is ordinary income, and a conversion can no longer be undone, so size it from a careful projection to fill a low bracket without crossing into the hidden rates above. IRA income is not investment income for the NIIT, but it raises MAGI, so it can still increase the NIIT, trim the senior deduction, or push dividends out of the 0% band. See [Roth IRA](../personal-financial-planning/personal-financial-planning.md#roth-ira).
 
@@ -245,6 +360,23 @@ Riley, age 57, has family coverage under a high-deductible health plan for all o
   > This does not count the employer's \$2,500. Employer contributions, including those made through a cafeteria plan, count toward the same annual limit.
 
 Riley's 2027 limit is the \$9,000 family limit plus the \$1,000 catch-up, or \$10,000. Contributions already made total \$6,500 (\$2,500 from the employer and \$4,000 by salary reduction), leaving \$3,500. Riley can contribute it directly until April 15, 2028, and deduct it for AGI. A contribution through payroll would also escape FICA, so if Riley's employer still allows it, a December payroll contribution saves a little more.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+For 2026, Parker, who files as single, earns a salary of \$195,000 and puts \$2,000 into the employer's health FSA by salary reduction, all of which Parker spends on eligible costs. Parker is in the 24% bracket. For 2026, Social Security tax is 6.2% of wages up to \$184,500, Medicare tax is 1.45% of all wages, and the Additional Medicare Tax is 0.9% of a single filer's wages over \$200,000. How much federal income tax and employee payroll tax does the FSA save Parker for 2026?
+
+- \$480
+  > This counts only the income tax. A salary reduction for a health FSA also escapes the Medicare tax.
+- [o] \$509
+  > The \$2,000 saves 24% income tax and 1.45% Medicare tax. Parker's wages stay above the Social Security wage base and below the Additional Medicare Tax threshold.
+- \$527
+  > This adds the 0.9% Additional Medicare Tax. It applies only to a single filer's wages over \$200,000, and Parker earns \$195,000.
+- \$633
+  > This adds the 6.2% Social Security tax. Even after the reduction, Parker's wages of \$193,000 exceed the \$184,500 wage base, so Social Security tax is the same either way.
+
+The FSA salary reduction is excluded from Parker's income and FICA wages. Income tax falls by 24% × \$2,000 = \$480 and Medicare tax by 1.45% × \$2,000 = \$29, a total of \$509, or 25.45%. Social Security tax does not change, because it stops at the \$184,500 wage base, which Parker exceeds with or without the reduction. Below the wage base, the same election would save 31.65%, or \$633.
 
 </MultipleChoice>
 
@@ -270,6 +402,23 @@ On December 1, 2026, Avery projects 2026 total tax of \$70,000. Avery's 2025 tax
   > This withholds the full 2026 tax. The safe harbors require less, and Avery can pay the rest with the return without a penalty.
 
 The required annual payment is the lesser of 90% of the current year's tax (\$63,000) or 100% of the prior year's tax (\$48,000), because Avery's 2025 AGI did not exceed \$150,000. Avery's withholding falls \$12,000 short. Extra withholding in December is treated as paid evenly through the year, so it brings each installment to \$12,000 and cures the earlier shortfalls. A \$12,000 estimated payment on January 15 would leave the first three installments underpaid until then, and the penalty would run on them in the meantime. Avery still owes \$22,000 with the return.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Reese, a sole proprietor who files as single, projects 2026 regular income tax of \$36,000, self-employment tax of \$14,000, and net investment income tax of \$1,000, with no credits. Reese's 2025 total tax was \$43,000 on AGI of \$210,000. Reese has no withholding. What is Reese's required annual payment of estimated tax for 2026?
+
+- \$32,400
+  > This takes 90% of the regular income tax alone. The tax for the safe harbors also includes self-employment tax and the NIIT.
+- \$43,000
+  > This uses 100% of the 2025 tax. Reese's 2025 AGI exceeded \$150,000, so the prior-year test is 110%, or \$47,300.
+- \$45,000
+  > This leaves out the NIIT. The \$1,000 of net investment income tax is part of the tax the 90% test measures.
+- [o] \$45,900
+  > The required payment is the lesser of 90% of the 2026 tax of \$51,000, or \$45,900, and 110% of the 2025 tax, or \$47,300.
+
+Reese's 2026 tax for the estimated tax rules is \$36,000 + \$14,000 + \$1,000 = \$51,000, and 90% of it is \$45,900. Because Reese's 2025 AGI exceeded \$150,000, the prior-year safe harbor is 110% × \$43,000 = \$47,300. The required annual payment is the lesser, \$45,900, or \$11,475 per installment. Leaving self-employment tax out of the 90% test is a common error that would understate every installment.
 
 </MultipleChoice>
 
@@ -320,9 +469,26 @@ The Bruins also own Grizzly Inc. shares worth \$24,000 (basis \$6,000, held nine
 
 In 2026 the Bruins itemize \$39,653: \$20,000 of state and local taxes (under the \$40,400 cap), \$9,000 of mortgage interest, and \$12,000 of gifts less the 0.5% floor of \$1,347. In 2027 itemized deductions would be only \$34,775, so they take the \$34,900 standard deduction (\$33,200 plus \$1,700 because Drew is 65), the \$2,000 non-itemizer deduction, and Drew's \$6,000 senior deduction. The QBI deduction is 20% of the profit less the deductible part of self-employment tax. Neither year has AMT.
 
+<MultipleChoice>
+
+In 2027, Pat, age 66, and Chris, age 63, file jointly with AGI and MAGI of \$140,000. They pay \$15,000 of state and local taxes and \$9,000 of mortgage interest, and they give \$12,000 in cash to their church, a public charity. For 2027, the standard deduction for a joint return is \$33,200, plus \$1,700 for each spouse age 65 or older. Neither has tips, overtime, car loan interest, or business income. What is the largest total of deductions they can subtract from AGI for 2027?
+
+- \$36,900
+  > This leaves out Pat's \$6,000 senior deduction, which is allowed whether or not the couple itemizes. Their MAGI is below the \$150,000 point where it starts to shrink.
+- \$40,900
+  > This leaves out the \$2,000 non-itemizer deduction. A couple who takes the standard deduction can also deduct up to \$2,000 of cash gifts to public charities.
+- \$41,300
+  > This itemizes because \$35,300 beats the \$34,900 standard deduction. Itemizing gives up the \$2,000 non-itemizer deduction, so the standard deduction wins.
+- [o] \$42,900
+  > The standard deduction of \$34,900, the \$2,000 non-itemizer charitable deduction, and Pat's \$6,000 senior deduction total \$42,900.
+
+Itemized deductions would be \$15,000 + \$9,000 + (\$12,000 - 0.5% × \$140,000) = \$35,300. The standard deduction is \$33,200 + \$1,700 for Pat = \$34,900, and a couple who does not itemize also deducts up to \$2,000 of cash given to public charities, for \$36,900. Pat's \$6,000 senior deduction applies either way, so the comparison is \$35,300 against \$36,900, and the couple should not itemize. Total deductions are \$36,900 + \$6,000 = \$42,900. Chris, at 63, gets neither the additional standard deduction nor a senior deduction.
+
+</MultipleChoice>
+
 ### Where the Next Dollar Lands {/* #where-the-next-dollar-lands */}
 
-In 2026, each extra \$1,000 of Kelly's profit adds about \$200 of income tax and NIIT. The bracket is 22%, but the QBI deduction and the deductible half of self-employment tax shrink the taxable part, and because the Bruins' MAGI exceeds \$250,000 by only \$19,435, less than their \$47,000 of investment income, any added income raises the NIIT. In 2027, the same \$1,000 adds only \$89, at 12%. Self-employment tax adds \$141 in either year, because Kelly stays below the Social Security wage base (\$184,500 for 2026, \$192,300 for 2027), so timing does not change it.
+In 2026, each extra \$1,000 of Kelly's profit adds about \$200 of income tax and NIIT. The bracket is 22%, but the QBI deduction and the deductible half of self-employment tax shrink the taxable part, and because the Bruins' MAGI exceeds \$250,000 by only \$19,435, less than their \$47,000 of investment income, any added income raises the NIIT. In 2027, the same \$1,000 adds only \$89, at 12%. Self-employment tax adds \$141 in either year, because Kelly stays below the Social Security wage base (\$184,500 for 2026, \$192,300 for 2027), so timing does not change it. That would not hold for a client whose earnings cross the wage base in only one of the years: above the base, net earnings bear only the 2.9% Medicare part, so moving them into a year below the base adds the 12.4% Social Security tax.
 
 Deferral can capture that gap, but only while the income stays in 2027's cheap territory: taxable income of \$83,448 sits below the end of the 12% bracket (\$104,050) and of the 0% capital gain band (\$102,100), and MAGI is below the \$150,000 point where Drew's senior deduction starts to shrink.
 
@@ -340,6 +506,23 @@ In 2026, Dana and Jordan file jointly. Their MAGI is \$262,000, which includes \
   > This is 3.8% of the \$30,000 of investment income. The NIIT applies to the smaller of investment income or MAGI over the threshold, which was \$12,000.
 
 The NIIT is 3.8% of the lesser of net investment income (\$30,000) or MAGI above \$250,000 (\$12,000), so it is \$456 before the deferral. Deferring \$20,000 of business income cuts MAGI to \$242,000, below the threshold, and the NIIT disappears. When MAGI above the threshold is the smaller amount, anything that lowers MAGI lowers the NIIT, even income that is not investment income. The deferral also moves the income tax and self-employment tax on the \$20,000 into 2027.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Rowan, a cash-method sole proprietor, files jointly with a spouse who has no earned income. Rowan's net earnings from self-employment are projected at \$240,000 for 2026 and \$80,000 for 2027. By sending invoices in January, Rowan can move \$20,000 of net earnings from self-employment from 2026 to 2027. Self-employment tax is 12.4% of net earnings up to the Social Security wage base (\$184,500 for 2026 and \$192,300 for 2027) plus 2.9% of all net earnings, and the couple is below the Additional Medicare Tax threshold in both years. By how much would the move increase Rowan's total self-employment tax for 2026 and 2027?
+
+- \$0
+  > This assumes self-employment tax only moves between years. That is true when earnings stay below the wage base in both years, but Rowan's 2026 earnings are above it.
+- \$1,240
+  > This uses 6.2%, the employee's share of Social Security tax. Self-employment tax includes both halves, 12.4%.
+- [o] \$2,480
+  > In 2026 the \$20,000 bears only the 2.9% Medicare part (\$580); in 2027 it bears the full 15.3% (\$3,060). The difference is 12.4% × \$20,000.
+- \$3,060
+  > This counts the 2027 tax on the \$20,000 but not the \$580 of Medicare tax the move saves in 2026.
+
+In 2026, Rowan's net earnings exceed the \$184,500 wage base even after the move, so the \$20,000 would bear only the 2.9% Medicare tax, \$580. In 2027, Rowan's earnings of \$100,000 stay below the wage base, so the same \$20,000 bears 12.4% plus 2.9%, \$3,060. The move raises self-employment tax by \$2,480. It may still pay if the income tax saved is larger, but the comparison must include the self-employment tax.
 
 </MultipleChoice>
 
@@ -367,6 +550,40 @@ Tax below is regular tax, self-employment tax, and NIIT; the last row is the pla
 
 **Option C** saves \$7,238, again a little less than A plus B.
 
+<MultipleChoice>
+
+In 2026, Ellis and Kerry file jointly. Their MAGI is \$265,000, which includes \$30,000 of long-term capital gains and \$10,000 of interest; the rest is wages and pension income. Their ordinary income is taxed at 22% and their long-term gains at 15%, and neither rate would change under the moves below. They are considering two moves: harvesting a \$20,000 long-term loss on a bond fund, and waiting until January 2027 to take a \$20,000 traditional IRA distribution that Kerry, age 62, had planned to take in December. The NIIT is 3.8% of the lesser of net investment income or MAGI above \$250,000. How much would making both moves reduce their 2026 federal income tax and NIIT?
+
+- \$7,400
+  > This counts only the income tax (\$3,000 on the gains and \$4,400 on the distribution). Both moves also lower MAGI, which eliminates the \$570 NIIT.
+- [o] \$7,970
+  > Income tax falls by \$7,400, and MAGI drops to \$225,000, which eliminates the \$570 NIIT (3.8% of the \$15,000 by which MAGI exceeded \$250,000).
+- \$8,540
+  > This adds the savings of the two moves figured separately. Each move alone eliminates the same \$570 of NIIT, so the sum counts it twice.
+- \$8,920
+  > This takes 3.8% of the full \$40,000 reduction. The NIIT was only 3.8% of the \$15,000 by which MAGI exceeded the threshold, \$570.
+
+Before either move, the NIIT is 3.8% of the lesser of \$40,000 of net investment income or \$15,000 of MAGI over \$250,000, or \$570. The harvest saves 15% × \$20,000 = \$3,000 of income tax and the deferral 22% × \$20,000 = \$4,400. Either move alone brings MAGI to \$245,000 and eliminates the NIIT, so the harvest alone saves \$3,570 and the deferral alone \$4,970, but together they save \$7,970, not \$8,540. Combined savings rarely add up; price the combination, not the parts.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On December 10, 2026, Morgan sells all of Morgan's shares of Kodiak Growth Fund, an actively managed mutual fund, at a \$9,000 loss. Which of the following purchases would cause the loss to be disallowed under the wash sale rule?
+
+- [o] Morgan buys Kodiak Growth Fund shares in Morgan's IRA on December 28, 2026
+  > The purchase falls within 30 days after the sale, and a purchase in the seller's own IRA counts. Because the shares are in an IRA, the loss is not added to any basis and is lost for good.
+- Morgan buys a growth index fund from a different sponsor on December 10, 2026
+  > A fund that tracks an index is not substantially identical to an actively managed fund, so buying it keeps Morgan invested without a wash sale.
+- Morgan's adult son buys Kodiak Growth Fund shares on December 15, 2026
+  > The rule reaches purchases by the seller, the seller's spouse, and a corporation the seller controls, but not purchases by an adult child.
+- Morgan buys Kodiak Growth Fund shares in a taxable account on January 12, 2027
+  > This purchase is 33 days after the sale. The 30-day window after a December 10 sale ends on January 9, 2027.
+
+The wash sale rule disallows a loss when the seller buys substantially identical securities within 30 days before or after the sale. The window covers purchases by the seller's spouse and in the seller's own IRA, which is why buying back in the IRA is the costly mistake: a loss disallowed by an IRA purchase is never recovered (Rev. Rul. 2008-5). Morgan can stay invested by buying a similar but not substantially identical fund, or can wait until after January 9, 2027, to buy Kodiak Growth Fund again.
+
+</MultipleChoice>
+
 ### Refining the Plan {/* #refining-the-plan */}
 
 The deferral in B overshoots. Measured from the baseline, the first \$20,000 deferred saves \$3,998 of 2026 income tax and NIIT and adds \$1,882 in 2027, a net \$2,116. The second \$20,000 saves \$3,324 but adds \$3,425, a loss of \$101: it pushes 2027 taxable income past the 12% bracket and the 0% band, which moves the Bruins' \$8,000 of dividends to 15%, and it cuts further into Drew's senior deduction. So the team recommended A, the harvest, and a \$20,000 deferral: Kelly invoices half the work now and half on January 2. The plan's 2027 taxable income is \$101,129, just under both breakpoints, and the two-year saving is \$7,570.
@@ -381,13 +598,64 @@ Two smaller items complete the plan. Drew's HDHP covers him for all of 2026, his
 
 A 2026 conversion costs 22% plus the NIIT, since IRA income raises MAGI. In 2027 it is cheap only if the low-bracket room is still free, and the recommended deferral uses most of it; the room can be used only once. With several low-income years ahead before Drew's required minimum distributions, the team gave 2027's room to the one-time deferral and scheduled conversions for later years.
 
+<MultipleChoice>
+
+Logan and Shay, both under 65, file jointly. Their projected 2027 taxable income is \$92,000: \$84,000 of ordinary income and \$8,000 of qualified dividends. They are considering converting \$15,000 of a traditional IRA to a Roth IRA in 2027. For 2027 joint returns, the 12% bracket ends at taxable income of \$104,050, and the 0% rate on qualified dividends and long-term gains applies to taxable income up to \$102,100, with 15% above that. How much federal income tax would the conversion add for 2027?
+
+- \$735
+  > This counts only the dividends pushed into the 15% band. The \$15,000 converted is itself ordinary income taxed at 12%, \$1,800.
+- \$1,800
+  > This prices the conversion at 12% alone. Dividends sit on top of ordinary income, so the conversion pushes \$4,900 of them above \$102,100, where they are taxed at 15%.
+- [o] \$2,535
+  > The conversion adds \$1,800 at 12% and moves \$4,900 of dividends from 0% to 15%, adding \$735.
+- \$3,000
+  > This taxes all \$8,000 of dividends at 15%. Only the dividends above \$102,100 of taxable income, \$4,900, move out of the 0% band.
+
+The conversion raises ordinary income from \$84,000 to \$99,000, all within the 12% bracket, so it adds 12% × \$15,000 = \$1,800. The dividends now occupy taxable income from \$99,000 to \$107,000: the first \$3,100 stays in the 0% band, and \$4,900 is taxed at 15%, adding \$735. The total is \$2,535, an effective rate of 16.9% on the conversion. A conversion of \$10,100 or less would have left every dividend at 0%.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, Toby and Ash file jointly. Their MAGI is \$240,000, and their taxable income of \$207,800 includes \$30,000 of qualified dividends and long-term capital gains, their only investment income. Their ordinary income is taxed at 22% and would stay in that bracket. Toby is considering converting \$20,000 of a traditional IRA to a Roth IRA in December 2026. The NIIT is 3.8% of the lesser of net investment income or MAGI above \$250,000. How much federal income tax and NIIT would the conversion add for 2026?
+
+- \$4,400
+  > This leaves out the NIIT. IRA income is not investment income, but it raises MAGI above \$250,000, which exposes \$10,000 of the dividends and gains to the 3.8% tax.
+- [o] \$4,780
+  > The conversion adds \$4,400 of income tax at 22% and, by lifting MAGI to \$260,000, \$380 of NIIT on \$10,000.
+- \$5,160
+  > This charges the NIIT on the whole \$20,000 conversion. The NIIT base is the lesser of net investment income or MAGI over the threshold, which becomes \$10,000.
+- \$5,540
+  > This charges the NIIT on all \$30,000 of investment income. MAGI exceeds the threshold by only \$10,000, the smaller amount.
+
+The conversion is ordinary income, taxed at 22%: \$4,400. It is not net investment income, but it raises MAGI from \$240,000 to \$260,000. The NIIT is then 3.8% of the lesser of \$30,000 of investment income or \$10,000 of MAGI over the threshold, or \$380. In all, the conversion costs \$4,780, an effective rate of 23.9%.
+
+</MultipleChoice>
+
 ### The Fourth-Quarter Estimate {/* #the-fourth-quarter-estimate */}
 
 Under the baseline, the required annual payment is the lesser of 90% of the 2026 tax (\$42,971) or 110% of the 2025 tax (\$41,800), because 2025 AGI exceeded \$150,000. Each installment must be \$10,450. Drew's withholding counts as \$5,000 per quarter, so with Kelly's \$5,000 estimates the April, June, and September installments were each \$10,000, or \$450 short.
 
 The fix is withholding. If Drew has Polar Inc. withhold an extra \$1,800 from his December paychecks, his \$21,800 of withholding counts as \$5,450 per quarter, every installment reaches \$10,450, and Kelly's usual \$5,000 estimate on January 15, 2027 brings the total to \$41,800. A single \$6,800 payment on January 15 would reach the same total but leave the first three installments short. Either way, the Bruins would owe \$5,945 with the return; the safe harbor avoids the penalty, not the tax.
 
-The recommended plan changes the answer. Its 2026 tax of \$35,227 makes the 90% figure \$31,704, below \$41,800, and the \$10,000 already paid for each of the first three installments exceeds the \$7,926 required. The Bruins will have paid \$35,000 by December 31, so if the plan is carried out and the projection holds, no January payment is needed. The team advised taking the extra \$1,800 of withholding anyway, which protects the first three installments under the prior-year test if the plan falls through, and deciding on the January payment once the year's figures are final.
+The recommended plan changes the answer. Its 2026 tax of \$35,227 makes the 90% figure \$31,704, below \$41,800, and the \$10,000 already paid for each of the first three installments exceeds the \$7,926 required. A payment above an installment's required amount carries forward to the next installment, so the excess from the first three counts toward the fourth. The Bruins will have paid \$35,000 by December 31, so if the plan is carried out and the projection holds, no January payment is needed. The team advised taking the extra \$1,800 of withholding anyway, which protects the first three installments under the prior-year test if the plan falls through, and deciding on the January payment once the year's figures are final.
+
+<MultipleChoice>
+
+Jesse projects 2026 total tax of \$30,000, and the projection proves accurate. Jesse's 2025 tax was \$38,000 on AGI of \$231,000. Jesse has no withholding and made estimated tax payments of \$8,000 each on April 15, June 15, and September 15, 2026. What is the smallest payment on January 15, 2027, that avoids an underpayment penalty on every 2026 installment?
+
+- [o] \$3,000
+  > Each installment requires \$6,750, a quarter of \$27,000. The first three payments exceed that by \$3,750 in all, which carries forward to the fourth.
+- \$6,750
+  > This pays the full fourth installment. The \$1,250 by which each of the first three payments exceeded its installment carries forward and counts toward the fourth.
+- \$14,000
+  > This aims for 100% of the 2025 tax. Jesse's 2025 AGI exceeded \$150,000, so that test is 110%, and 90% of the 2026 tax is lower than either.
+- \$17,800
+  > This aims for 110% of the 2025 tax, \$41,800. The required annual payment is the lesser of that and 90% of the 2026 tax, \$27,000.
+
+The required annual payment is the lesser of 90% × \$30,000 = \$27,000 or 110% × \$38,000 = \$41,800, so each installment is \$6,750. Jesse paid \$8,000 for each of the first three, \$1,250 more than required each time, and the \$3,750 of excess carries forward to the January installment. A \$3,000 payment completes it and brings total payments to \$27,000. Jesse still owes \$3,000 with the return, without a penalty.
+
+</MultipleChoice>
 
 ---
 
@@ -402,6 +670,23 @@ The recommended plan changes the answer. Its 2026 tax of \$35,227 makes the 90% 
 7. Weigh cash timing and nontax risks.
 8. Recompute the required estimated payments under the chosen plan, and fix shortfalls with withholding before December 31.
 9. Calendar the deadlines: December 31 for deferrals, gifts, sales, and conversions; April 15 for IRA and HSA contributions.
+
+<MultipleChoice>
+
+Harper, who files as single, had self-only HDHP coverage and no other health coverage for all of 2026, and Harper's 2026 HSA contributions are below the annual limit. On February 1, 2027, Harper's CPA reviews Harper's 2026 tax projection. Which of the following steps, taken on February 1, 2027, can still reduce Harper's 2026 taxable income?
+
+- [o] A contribution to Harper's HSA for 2026
+  > HSA contributions for a year can be made until the return's due date, April 15, 2027, without extensions, and are deductible for AGI for 2026.
+- An extra pretax deferral from Harper's February 401(k) paycheck
+  > A 401(k) deferral reduces wages in the year the pay is earned and paid. A February 2027 deferral reduces 2027 wages, not 2026.
+- A sale of Polar Inc. shares that Harper holds at a loss
+  > A loss is recognized in the year of the sale. A February 2027 sale produces a 2027 loss, which cannot offset 2026 gains.
+- A gift of appreciated shares to a donor-advised fund
+  > A charitable contribution is deductible in the year it is made. A gift in February 2027 is a 2027 deduction.
+
+Most year-end moves must be completed by December 31: 401(k) deferrals, sales to harvest losses, charitable gifts, and Roth conversions. A few contributions can still be made for the prior year until the return's due date (not counting extensions): traditional IRA and HSA contributions, if the client was eligible. Harper had HDHP coverage and no disqualifying coverage all year and has room under the limit, so a direct contribution by April 15, 2027, designated for 2026, is deductible for AGI on the 2026 return.
+
+</MultipleChoice>
 
 ---
 
