@@ -13,6 +13,7 @@
     "serve": "docusaurus serve",
     "write-translations": "docusaurus write-translations",
     "write-heading-ids": "docusaurus write-heading-ids --syntax mdx-comment",
+    "check-questions": "node --no-warnings scripts/check-questions.mjs",
     "typecheck": "tsc"
   },
   "dependencies": {

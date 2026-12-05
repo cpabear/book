@@ -109,7 +109,8 @@ book/
 │   ├── book-version.ts       # The book version: the date of the commit being built
 │   └── remark-multiple-choice.ts # Splits and checks <MultipleChoice> questions at build time
 ├── scripts/
-│   └── fetch-git-history.mjs # Fetches full git history before a build, for page update dates
+│   ├── fetch-git-history.mjs # Fetches full git history before a build, for page update dates
+│   └── check-questions.mjs   # Lints practice questions and heading IDs (npm run check-questions)
 ├── static/                   # Static assets (images, favicon, `_redirects`, `_headers`)
 │   └── img/illustrations/    # Home and blueprint page illustrations (WebP, transparent)
 ├── docusaurus.config.ts      # Site configuration (title, navbar, footer, plugins)
@@ -130,6 +131,7 @@ All commands are run from the repository root.
 | `npm run start` | Start local dev server at `http://localhost:3030` |
 | `npm run build` | Production build (runs the broken-link, broken-anchor, and stable reference checks) |
 | `npm run typecheck` | Run TypeScript type checking |
+| `npm run check-questions` | Lint practice questions and heading IDs (pass files or folders to check only those) |
 | `npm run clear` | Clear Docusaurus cache |
 | `npm run serve` | Serve the production build locally |
 
@@ -270,6 +272,7 @@ The overall explanation: the full solution, worked from the facts in the questio
 - **An explanation for every choice and for the question.** Every choice gets its own explanation: a `>` line indented two spaces under the choice's `-` line (without the indent, the list ends there). Every question also gets an overall explanation after the choices. This is a firm rule: readers see every explanation after they answer, so each wrong choice must say what mistake leads to it, and the answer must say why it is right.
 - **No cheering.** Because every reader sees every explanation, none may open with "Correct", "Right", "Exactly", "Yes", or similar. State the reason instead.
 - **Build checks.** `plugins/remark-multiple-choice.ts` splits the question into its parts at build time and fails the build when a question has no stem, fewer than two choices, no choice or more than one marked `[o]`, a choice without an explanation, an explanation that opens with one of those words, or no overall explanation.
+- **Lint.** `npm run check-questions` (or `npm run check-questions -- docs/far/assets` for one folder) compiles each chapter with the same plugins, so it catches what the build would, without a full build. It also flags the conventions below that a machine can check: four choices, amounts in ascending order, the answer as the longest text choice, calendar years outside REG and TCP, unescaped dollar signs, untagged journal lines, "choice A", missing heading IDs, and banned characters. It prints each chapter's question count and how the answers are spread over the four positions. Run it before committing questions; it should report no problems.
 - **Formatting.** Every part goes through the book's own Markdown pipeline, so escape dollar signs (`\$`), and use tables, math, links, and `journal` fences as in the rest of the chapter, with a type code on every journal line.
 - **Search.** Questions are marked `data-pagefind-ignore`, so a search lands on the text that teaches the idea rather than on a question about it.
 
@@ -283,7 +286,7 @@ Questions should read like the ones on the CPA exam. `content/research/cpa-exam-
 - **Positive stems.** Prefer them. If a question must ask which choice is not true, write the word in lowercase and bold (**not**, **except**).
 - **Choices.** List amounts in ascending order, with \$0 first when it is a choice. Keep text choices parallel in grammar and similar in length, and do not let the answer be the longest. Vary the answer's position from question to question. The card shows no letters, so explanations refer to a choice by its amount or wording, never "choice A".
 - **Distractors from real mistakes.** Each wrong choice should be what a candidate gets by making one specific, common mistake: the wrong period, gross instead of net of tax, a missed step, the wrong base or factor, an item from another category, or a rule from a neighboring topic. Its explanation names that mistake.
-- **Placement.** Put a question right after the section it tests, before the next heading, and test what that section teaches. A few questions per chapter is plenty. Topics the blueprint moved to BAR (goodwill impairment, business combinations, derivatives, lessor accounting, and so on) are background in FAR chapters; a question there should test the FAR task or be left out.
+- **Placement and number.** Put a question at the end of the section it tests, before the next heading, and test what that section teaches. Do not stack two questions back to back or put one inside a list, admonition, table, or component. Each exam section has about 100 questions, spread over its chapters roughly in proportion to their length, so most chapters have two to five; add new ones where a tested section has none. Topics the blueprint moved to BAR (goodwill impairment, business combinations, derivatives, lessor accounting, and so on) are background in FAR chapters; a question there should test the FAR task or be left out.
 
 ### Writing Style
 
