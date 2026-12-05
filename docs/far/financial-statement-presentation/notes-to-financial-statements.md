@@ -103,6 +103,31 @@ The PP&E note shows balances by major class, accumulated depreciation, depreciat
 
 The debt note describes each significant borrowing (its interest rate, maturity, collateral, and covenants) and shows the combined **maturities of long-term debt for each of the five years** after the balance sheet date (ASC 470). If Polar Inc. owes \$500,000 on a note payable in five equal annual installments, its note shows \$100,000 maturing in each of the next five years, and the balance sheet should show \$100,000 as current. A lessee gives a similar **maturity analysis** of its lease liabilities (ASC 842): the undiscounted payments for each of the next five years and a total for the years after that, reconciled to the discounted lease liability on the balance sheet. The difference between the two totals is the interest still to be recognized.
 
+<MultipleChoice>
+
+At December 31, Year 2, Bear Co.'s long-term debt consists of the following:
+
+| Debt | Carrying amount |
+|---|---:|
+| Note payable in six equal annual installments of \$100,000, beginning December 31, Year 3 | \$600,000 |
+| Bonds payable due in full on June 30, Year 5, net of a \$10,000 unamortized discount | 240,000 |
+| Mortgage note due in full on December 31, Year 10 | 400,000 |
+
+What total amount of long-term debt maturities should Bear disclose for the five years following December 31, Year 2?
+
+- \$650,000
+  > This leaves out the \$100,000 due in Year 3. The disclosure covers each of the next five years, including the current portion of long-term debt.
+- \$740,000
+  > This uses the bonds' carrying amount. Maturities are the principal amounts Bear must repay, so the bonds count at their \$250,000 face amount.
+- [o] \$750,000
+  > Five installments of \$100,000 fall due in Years 3 through 7, and the bonds' \$250,000 face amount is due in Year 5. The mortgage falls due after the five-year window.
+- \$850,000
+  > This includes all six installments. The sixth is due in Year 8, after the five years following the balance sheet date.
+
+Bear discloses maturities of \$100,000 in Year 3, \$100,000 in Year 4, \$350,000 in Year 5, \$100,000 in Year 6, and \$100,000 in Year 7, a total of \$750,000. The \$100,000 due in Year 3 should also match the current portion of long-term debt on the balance sheet, and the remaining \$100,000 installment and the \$400,000 mortgage are due later.
+
+</MultipleChoice>
+
 ### Fair Value Measurements {/* #fair-value-measurements */}
 
 For assets and liabilities measured at fair value, ASC 820 requires disclosure of where each measurement falls in the **fair value hierarchy**: Level 1 (unadjusted quoted prices in active markets for identical items), Level 2 (other observable inputs, such as quoted prices for similar items or yield curves), or Level 3 (unobservable inputs based on the entity's own assumptions).
@@ -114,6 +139,23 @@ For assets and liabilities measured at fair value, ASC 820 requires disclosure o
 > | Contingent consideration (liability) |           |           | \$45,000 |  \$45,000 |
 
 Level 3 measurements carry the most extra disclosure. For recurring Level 3 measurements, entities disclose the changes in the balance during the period (a full rollforward, for public entities), including transfers into and out of Level 3, and quantitative information about the significant unobservable inputs. The fair value measurement chapter covers the hierarchy in depth.
+
+<MultipleChoice>
+
+Polar Co. measures each of the following at fair value on a recurring basis. Which measurement should Polar classify as Level 2 in its fair value disclosures?
+
+- [o] Corporate bonds, valued using quoted prices for similar bonds
+  > Quoted prices for similar, not identical, assets are observable inputs other than Level 1 prices, which makes the measurement Level 2.
+- Shares of a listed company, valued at their closing exchange price
+  > An unadjusted quoted price in an active market for the identical asset is a Level 1 input.
+- Private company shares, valued using Polar's cash flow forecasts
+  > Polar's own forecasts are unobservable inputs. A measurement that relies on significant unobservable inputs is Level 3.
+- Contingent consideration, valued using management's probability estimates
+  > Management's probability estimates are unobservable inputs, so the measurement is Level 3, which carries the most extensive disclosures.
+
+Level 1 inputs are unadjusted quoted prices in active markets for identical items. Level 2 inputs are other observable inputs, such as quoted prices for similar items or observable yield curves. Level 3 inputs are unobservable and reflect the entity's own assumptions. The corporate bonds are valued from prices of similar bonds, so they are Level 2.
+
+</MultipleChoice>
 
 ### Contingencies {/* #contingencies */}
 
@@ -139,6 +181,23 @@ Dr. Loss from litigation[lo]     350,000
 ```
 
 [Contingencies and Commitments](../liabilities/contingencies-and-commitments.md) covers the recognition rules in full.
+
+<MultipleChoice>
+
+At December 31, Year 2, Panda Industries is a defendant in two lawsuits. In the first, counsel believes a loss is probable and estimates it at \$200,000 to \$500,000, with no amount in the range a better estimate than any other. In the second, counsel believes a \$250,000 loss is reasonably possible but not probable. Panda is also the plaintiff in a suit against a supplier, and counsel believes it is probable that Panda will be awarded \$150,000. What amount should Panda accrue as a liability for loss contingencies at December 31, Year 2?
+
+- \$50,000
+  > This offsets the expected award against the loss. A gain contingency is not recognized until it is realized, and it never reduces an accrued loss.
+- [o] \$200,000
+  > The probable loss is accrued at the minimum of the range because no amount in it is a better estimate. The reasonably possible loss is disclosed, not accrued.
+- \$350,000
+  > This accrues the midpoint of the range, the IFRS approach when every point in a range is equally likely. U.S. GAAP accrues the minimum when no amount in the range is a better estimate.
+- \$450,000
+  > This also accrues the reasonably possible loss. A loss that is reasonably possible but not probable is disclosed in the notes, not accrued.
+
+A loss contingency is accrued when it is probable and reasonably estimable. When the estimate is a range and no amount within it is better than any other, the minimum is accrued and the range is disclosed: Panda accrues \$200,000 and discloses that the loss could be as much as \$500,000. The second lawsuit is disclosed only, and the probable award is not recognized.
+
+</MultipleChoice>
 
 ### Income Taxes (ASU 2023-09) {/* #income-taxes-asu-2023-09 */}
 
@@ -196,6 +255,23 @@ Public entities report information about their **operating segments** under ASC 
 
 Transactions with related parties, such as affiliates, principal owners, management, and their immediate families, may not be at arm's length. ASC 850 requires disclosure of the nature of each relationship, a description of the transactions, their dollar amounts, and amounts due to or from related parties at the balance sheet date. A statement that a transaction was on terms equivalent to an arm's-length transaction may be made only if it can be supported.
 
+<MultipleChoice>
+
+Grizzly Inc. leases its headquarters building from the spouse of its chief executive officer. Grizzly paid \$90,000 of rent in Year 2, about half the market rent for similar space, and owed \$15,000 of rent at December 31, Year 2. Which of the following should Grizzly disclose in the notes to its Year 2 financial statements?
+
+- [o] The relationship, a description of the lease, and the rent paid and owed
+  > ASC 850 requires the nature of the relationship, a description of the transactions, their dollar amounts, and the amounts due to or from the related party at the balance sheet date.
+- Nothing, because the chief executive officer is not a party to the lease
+  > The immediate families of management are related parties, and a spouse is immediate family. The lease is a related party transaction even though the officer is not the landlord.
+- A statement that the lease terms are equal to those of an arm's-length lease
+  > A rent of about half the market rate is not on arm's-length terms, and that claim may be made only when it can be substantiated.
+- The rent paid and owed, without identifying the related party relationship
+  > The amounts alone do not tell readers why the terms may differ from market terms. The nature of the relationship must be disclosed along with the transactions.
+
+Related parties include management and the members of their immediate families, because transactions with them may not be at arm's length. Grizzly discloses that it leases its headquarters from the CEO's spouse, describes the lease, and gives the \$90,000 of rent for Year 2 and the \$15,000 owed at year-end.
+
+</MultipleChoice>
+
 ---
 
 ## Risks and Uncertainties (ASC 275) {/* #risks-and-uncertainties-asc-275 */}
@@ -213,6 +289,23 @@ ASC 275 requires four kinds of disclosure that help readers judge how exposed th
 > **Note 11: Concentrations**
 >
 > Approximately 35% of the Company's revenue for the year ended December 31 was derived from a single customer. As of December 31, the accounts receivable balance due from this customer was \$420,000. The loss of this customer would have a material adverse effect on the Company's operations.
+
+<MultipleChoice>
+
+Kodiak Corp. is preparing the risks and uncertainties disclosures for its Year 2 financial statements. Which of the following situations most likely requires Kodiak to disclose a concentration?
+
+- Its key component comes from one supplier, but many others offer it at similar prices
+  > A single supplier makes Kodiak vulnerable only if it cannot readily be replaced. With other suppliers offering the part at similar prices, a severe near-term impact is not reasonably possible.
+- Its customers number in the thousands, and none provides more than 1% of revenue
+  > Revenue spread over thousands of customers is the opposite of a concentration. Losing any one of them would not cause a severe impact.
+- It sells in 40 countries, and no country provides more than 5% of revenue
+  > Sales spread over 40 countries, none above 5%, do not make Kodiak vulnerable to a severe impact from events in any one market.
+- [o] It buys a key chemical from the only supplier licensed to make it
+  > With no other source, losing this supplier could severely disrupt operations in the near term, so the concentration makes Kodiak vulnerable and is disclosed.
+
+ASC 275 requires disclosure of a concentration that exists at the balance sheet date, makes the entity vulnerable to the risk of a near-term severe impact, and makes it at least reasonably possible that events causing that impact will occur in the near term. A sole source of a key material is a classic example; a source that is easy to replace, or business spread over many customers or markets, is not.
+
+</MultipleChoice>
 
 ---
 
@@ -269,6 +362,23 @@ Because the notes and the statements describe the same facts, they must agree, a
 Gain contingencies are never accrued before realization. Remote loss contingencies generally need no disclosure, except guarantees. The use-of-estimates disclosure is required in every set of GAAP statements. And a subsequent event is recognized only if the underlying condition existed at the balance sheet date.
 
 :::
+
+<MultipleChoice>
+
+An accountant is reviewing the draft notes to Bear Co.'s December 31, Year 2, financial statements against the statements themselves. Which of the following is an inconsistency that Bear must correct?
+
+- A reasonably possible loss on a lawsuit is disclosed in a note but not accrued
+  > A reasonably possible loss is disclosed but not accrued, so the note and the statements agree.
+- A probable award in Bear's suit against a supplier is disclosed but not recorded
+  > Gain contingencies are not recognized before they are realized. Disclosing a probable gain, with care not to imply it will be realized, is consistent with recording nothing.
+- A remote loss on a pending claim is neither accrued nor disclosed in the notes
+  > A remote loss contingency generally needs no disclosure, except for guarantees, so leaving it out is not an error.
+- [o] The debt note shows \$150,000 due in Year 3; the current portion is \$100,000
+  > Next year's maturities in the debt note should equal the current portion of long-term debt. Either the note or the balance sheet is wrong, and \$50,000 may be misclassified as noncurrent.
+
+When the notes and the statements describe the same facts, they must agree. The debt maturity schedule ties to the current portion of long-term debt, so a \$50,000 difference must be traced and corrected. The other three items follow the contingency rules: reasonably possible losses are disclosed only, gain contingencies are not recorded, and remote losses usually need no disclosure.
+
+</MultipleChoice>
 
 ---
 

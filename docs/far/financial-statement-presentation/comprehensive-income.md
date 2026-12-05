@@ -85,6 +85,41 @@ Each period's OCI flows into **accumulated other comprehensive income (AOCI)**, 
 | Translation adjustments | 18,000 | (6,000) | 0 | 12,000 |
 | **Total AOCI** | **\$5,000** | **(\$8,000)** | **\$2,000** | **(\$1,000)** |
 
+<MultipleChoice>
+
+Bear Co.'s accumulated other comprehensive income was a \$60,000 credit balance, net of tax, at January 1, Year 2. During Year 2, Bear had the following items, all before income taxes:
+
+| Item | Amount |
+|---|---:|
+| Unrealized holding gain on available-for-sale debt securities | \$24,000 |
+| Unrealized holding gain on equity securities with readily determinable fair values | 10,000 |
+| Reclassification adjustment for a gain realized on the sale of available-for-sale debt securities | 8,000 |
+| Net actuarial loss on the defined benefit pension plan, not yet recognized in pension expense | 20,000 |
+
+Bear's income tax rate is 25%. What amount should Bear report as accumulated other comprehensive income in its December 31, Year 2, balance sheet?
+
+- [o] \$57,000
+  > OCI for Year 2 is a \$4,000 loss before tax (\$24,000 - \$8,000 - \$20,000), or \$3,000 after tax, which reduces AOCI from \$60,000.
+- \$63,000
+  > This leaves out the reclassification adjustment. The \$8,000 realized gain moved into net income, so it comes out of AOCI.
+- \$64,500
+  > This includes the gain on equity securities. Equity securities with readily determinable fair values are measured at fair value through net income, so their gains never enter OCI.
+- \$72,000
+  > This treats the actuarial loss as part of pension expense. Net actuarial gains and losses are recognized first in OCI and amortized into pension expense later.
+
+| Year 2 other comprehensive income | Amount |
+|---|---:|
+| Unrealized holding gain on AFS debt securities | \$24,000 |
+| Reclassification adjustment | (8,000) |
+| Net actuarial loss | (20,000) |
+| OCI before tax | (4,000) |
+| Income tax effect (25%) | 1,000 |
+| **OCI, net of tax** | **(\$3,000)** |
+
+AOCI at December 31, Year 2, is \$60,000 - \$3,000 = \$57,000. The \$10,000 gain on equity securities is in net income, so it reaches retained earnings, not AOCI.
+
+</MultipleChoice>
+
 ---
 
 ## Presenting Comprehensive Income {/* #presenting-comprehensive-income */}
@@ -119,6 +154,23 @@ Either way, each OCI component can be shown **net of tax**, as above, or **befor
 | **Total OCI, net of tax** | **\$3,000** |
 
 When a company has a noncontrolling interest, comprehensive income is also split between the amount attributable to the parent and the amount attributable to the noncontrolling interest.
+
+<MultipleChoice>
+
+Cub Entertainment, a for-profit company, had unrealized gains on available-for-sale debt securities and foreign currency translation adjustments in Year 2. Which of the following ways of presenting its other comprehensive income (OCI) is permitted under U.S. GAAP?
+
+- OCI shown only in the statement of changes in stockholders' equity
+  > OCI may not be presented only in the statement of changes in equity. It must appear in a statement of comprehensive income, either a single continuous statement or two consecutive statements.
+- OCI shown only in the notes, with the AOCI balance reported in the balance sheet
+  > Disclosure in the notes does not replace presentation. The OCI items must appear in a statement of comprehensive income, and AOCI is then a component of equity.
+- OCI listed with other gains in the income statement, before net income
+  > OCI items are excluded from net income. In a single continuous statement they come after net income, and the total is comprehensive income.
+- [o] A statement of comprehensive income immediately after the income statement
+  > Two separate but consecutive statements are one of the two permitted formats. The income statement ends with net income, and the next statement starts there and adds the OCI items.
+
+GAAP allows OCI to be presented in a single continuous statement of comprehensive income, or in two separate but consecutive statements: an income statement followed immediately by a statement of comprehensive income. Either way, OCI must appear in a statement of comprehensive income, below net income, and the tax effect of each component is shown on the face of the statement or in the notes.
+
+</MultipleChoice>
 
 ---
 
@@ -208,3 +260,29 @@ Grizzly Inc. reports the following for the year ended December 31:
 Other comprehensive income is a net loss of \$17,500, so comprehensive income is lower than net income.
 
 </details>
+
+<MultipleChoice>
+
+Panda Industries reported net income of \$300,000 for Year 2, which includes a \$15,000 unrealized gain on equity securities with readily determinable fair values. Panda also had the following Year 2 items:
+
+| Item | Amount |
+|---|---:|
+| Unrealized gain on available-for-sale debt securities, before tax | \$40,000 |
+| Foreign currency translation loss on a foreign subsidiary, before tax | 12,000 |
+| Correction of a Year 1 error, credited to beginning retained earnings, net of tax | 30,000 |
+| Cash dividends declared | 50,000 |
+
+Panda's income tax rate is 25%, and it applies to both the available-for-sale gain and the translation loss. What amount should Panda report as comprehensive income for Year 2?
+
+- \$271,000
+  > This subtracts the dividends. Dividends are distributions to owners, which reduce retained earnings but are not part of comprehensive income.
+- [o] \$321,000
+  > Net income of \$300,000 plus OCI of \$21,000: the \$28,000 net of the AFS gain and the translation loss, less 25% tax.
+- \$328,000
+  > This adds OCI before tax. Each OCI item is reported net of its tax effect, which reduces the \$28,000 to \$21,000.
+- \$351,000
+  > This adds the error correction. A prior period adjustment goes directly to beginning retained earnings; it is not part of the current period's net income or comprehensive income.
+
+OCI is (\$40,000 - \$12,000) × 75% = \$21,000, so comprehensive income is \$300,000 + \$21,000 = \$321,000. The \$15,000 gain on equity securities is already in net income and is not added again, and neither the dividends nor the error correction is part of comprehensive income.
+
+</MultipleChoice>

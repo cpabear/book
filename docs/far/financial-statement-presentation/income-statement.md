@@ -40,7 +40,7 @@ A **single-step** statement groups all revenues and gains together, then subtrac
 | **Revenues and Gains**         |               |
 | Sales revenue                  |     \$500,000 |
 | Interest revenue               |        10,000 |
-| Gain on sale of equipment      |         5,000 |
+| Gain on sale of investments    |         5,000 |
 | **Total revenues and gains**   | **\$515,000** |
 | **Expenses and Losses**        |               |
 | Cost of goods sold             |     (300,000) |
@@ -66,7 +66,7 @@ A **multiple-step** statement separates operating from nonoperating activities a
 | **Operating income**                  | **\$110,000** |
 | Other revenues and gains:             |               |
 | &emsp;Interest revenue                |        10,000 |
-| &emsp;Gain on sale of equipment       |         5,000 |
+| &emsp;Gain on sale of investments     |         5,000 |
 | Other expenses and losses:            |               |
 | &emsp;Interest expense                |      (15,000) |
 | &emsp;Loss on lawsuit                 |       (8,000) |
@@ -76,9 +76,55 @@ A **multiple-step** statement separates operating from nonoperating activities a
 
 Net income is the same under both formats; only the subtotals differ. (With no discontinued operations, income from continuing operations is net income.) The multiple-step format is tested more often, so know its order: sales, cost of goods sold, gross profit, operating expenses, operating income, other revenues, gains, expenses, and losses, income tax expense, income from continuing operations, discontinued operations (net of tax), and net income.
 
+Not every gain or loss is nonoperating, though. A gain or loss on the sale of property, plant, and equipment, and an impairment loss on an asset held for use, must be included in operating income whenever the statement presents that subtotal (ASC 360-10-45-4 and 45-5). The usual other revenues, gains, expenses, and losses are interest, dividends, and gains and losses on investments.
+
+<MultipleChoice>
+
+Kodiak Corp. reports the following for Year 2:
+
+| Item | Amount |
+|---|---:|
+| Sales | \$950,000 |
+| Sales returns and allowances | 30,000 |
+| Cost of goods sold | 540,000 |
+| Selling expenses | 110,000 |
+| General and administrative expenses | 85,000 |
+| Interest expense | 20,000 |
+| Interest and dividend revenue | 14,000 |
+| Loss on sale of available-for-sale debt securities | 9,000 |
+| Income tax expense | 42,500 |
+
+What amount should Kodiak report as operating income in its Year 2 multiple-step income statement?
+
+- \$165,000
+  > This deducts interest expense as an operating expense. Interest is a cost of financing, reported with other expenses below operating income.
+- \$170,000
+  > This is income before income taxes, which also includes the interest expense, the interest and dividend revenue, and the loss on securities. Operating income comes before those items.
+- \$176,000
+  > This deducts the loss on the sale of securities. For a company that does not invest as its main business, gains and losses on investments are reported below operating income.
+- [o] \$185,000
+  > Net sales of \$920,000, less cost of goods sold of \$540,000 and selling, general, and administrative expenses of \$195,000.
+
+| Kodiak Corp. | Year 2 |
+|---|---:|
+| Net sales (\$950,000 - \$30,000) | \$920,000 |
+| Cost of goods sold | (540,000) |
+| **Gross profit** | **380,000** |
+| Selling expenses | (110,000) |
+| General and administrative expenses | (85,000) |
+| **Operating income** | **185,000** |
+| Interest expense | (20,000) |
+| Interest and dividend revenue | 14,000 |
+| Loss on sale of available-for-sale debt securities | (9,000) |
+| **Income before income taxes** | **170,000** |
+| Income tax expense | (42,500) |
+| **Net income** | **\$127,500** |
+
+</MultipleChoice>
+
 ### Income from Continuing Operations {/* #income-from-continuing-operations */}
 
-**Income from continuing operations** is the result of the entity's ongoing activities after income tax but before any discontinued operations. It includes operating revenues and expenses, nonoperating items such as interest and gains or losses on asset disposals, and the income tax expense on those items.
+**Income from continuing operations** is the result of the entity's ongoing activities after income tax but before any discontinued operations. It includes operating revenues and expenses, nonoperating items such as interest and gains or losses on investments, and the income tax expense on those items.
 
 Items that are **unusual in nature or infrequent in occurrence**, such as a large loss from an earthquake, stay inside income from continuing operations. They may be shown as a separate line item or disclosed in the notes, but they are reported **before tax**, not net of tax. GAAP no longer has a separate "extraordinary items" category, so discontinued operations are the only income statement section reported net of tax.
 
@@ -108,6 +154,23 @@ Discontinued operations are reported **separately**, **net of tax**, **below** i
 ### What Qualifies {/* #what-qualifies */}
 
 A disposal of a **component** of an entity (operations and cash flows that can be clearly distinguished from the rest of the entity) is reported as a discontinued operation when it represents a **strategic shift** that has, or will have, a major effect on the entity's operations and financial results. Examples include the disposal of a major line of business, a major geographical area, or a major equity method investment. The component must either have been disposed of (by sale or otherwise) or be classified as **held for sale**, using the same six criteria that apply to long-lived assets (see the property, plant, and equipment chapter). Closing one store in a chain of hundreds is usually not a strategic shift.
+
+<MultipleChoice>
+
+Polar Co. sells household products through 300 stores in North America and through a separate European business. During Year 2, Polar's board approved each of the following actions, and each was either completed or met the held-for-sale criteria by year-end. Which should Polar report as a discontinued operation?
+
+- Selling its headquarters building and leasing it back
+  > A single building is an asset, not a component with operations and cash flows of its own, and selling it is not a strategic shift.
+- [o] Selling its European business, which provides 35% of revenue
+  > Disposing of a major geographical area that is a component of the entity is a strategic shift with a major effect on Polar's operations and financial results.
+- Closing 4 of its 300 stores in markets it will continue to serve
+  > Closing a few stores in a large chain, in markets Polar stays in, is not a strategic shift with a major effect on its operations.
+- Moving a product line's production to a lower-cost plant
+  > Polar keeps making and selling the product, so nothing is disposed of; the move changes how a continuing operation is run.
+
+A disposal is reported as a discontinued operation when it involves a component of the entity, its operations and cash flows can be clearly distinguished from the rest of the entity, and it represents a strategic shift with a major effect on operations and financial results. Selling a business that provides a third of revenue in a major geographical area meets that test; the other actions are ordinary changes within continuing operations.
+
+</MultipleChoice>
 
 ### Measuring and Presenting the Results {/* #measuring-and-presenting-the-results */}
 
@@ -186,6 +249,23 @@ The same table must include certain expense amounts that GAAP already requires t
 For example, if Grizzly Inc., a public company, reports "Cost of sales" of \$600,000 on its income statement, its note might show that the caption includes \$380,000 of inventory purchases, \$150,000 of employee compensation, and \$40,000 of depreciation, with the remaining \$30,000 described as freight and other costs.
 
 ASU 2024-03 applies to annual reporting periods beginning after December 15, 2026, and to interim periods within annual reporting periods beginning after December 15, 2027. ASU 2025-01 clarified that wording, so that every public business entity, including one whose fiscal year does not end in December, first applies the disclosures in an annual period. A calendar-year company first includes them in its 2027 annual financial statements and in its quarterly reports in 2028. Under the AICPA's policy on new pronouncements, ASU 2024-03 is eligible for testing starting January 1, 2027, the first calendar quarter after its earliest mandatory effective date. It does not apply to private companies or not-for-profit entities.
+
+<MultipleChoice>
+
+Grizzly Inc., a public business entity, presents its expenses by function on the face of its income statement, in captions for cost of sales and for selling, general, and administrative expenses. Which of the following must Grizzly disclose under the expense disaggregation requirements once they apply to it?
+
+- Expenses classified by nature on the face of the income statement
+  > The expense disaggregation standard leaves the face of the income statement unchanged. The breakdown by nature is disclosed in a tabular note.
+- Total general and administrative expenses and how Grizzly defines them
+  > The standard requires total selling expenses and, in annual periods, the definition of selling expenses. It does not require a separate total for general and administrative expenses.
+- Purchases of property and equipment included in each expense caption
+  > The required categories include purchases of inventory, not of property and equipment, which are capitalized rather than expensed. Depreciation of those assets is a required category.
+- [o] Employee compensation included in each relevant expense caption
+  > Employee compensation is one of the five categories that a public business entity breaks out of each relevant expense caption in a tabular note.
+
+In a tabular note, a public business entity discloses the purchases of inventory, employee compensation, depreciation, intangible asset amortization, and depletion included in each relevant expense caption, with a qualitative description of the rest. It also discloses its total selling expenses and, annually, how it defines them. The face of the income statement does not change.
+
+</MultipleChoice>
 
 ---
 
@@ -300,3 +380,32 @@ Panda Industries reports the following for the year ended December 31:
 The two common errors are reporting the discontinued items before tax and netting the gain on sale of investments against operating expenses. The gain is a nonoperating item, reported net, below operating income.
 
 </details>
+
+<MultipleChoice>
+
+Kodiak Corp. reports the following for Year 2, all before income taxes:
+
+| Item | Amount |
+|---|---:|
+| Revenues | \$2,000,000 |
+| Cost of goods sold | 1,200,000 |
+| Operating expenses | 400,000 |
+| Interest expense | 50,000 |
+| Uninsured earthquake loss, unusual in nature and infrequent in occurrence | 100,000 |
+| Loss from operations of a discontinued component | 80,000 |
+| Unrealized gain on available-for-sale debt securities | 40,000 |
+
+Kodiak's income tax rate is 25% on all items. What amount should Kodiak report as income from continuing operations for Year 2?
+
+- [o] \$187,500
+  > Pretax income from continuing operations is \$250,000, after the earthquake loss, and 75% of it remains after tax.
+- \$217,500
+  > This includes the unrealized gain on available-for-sale securities. That gain is other comprehensive income, not part of net income.
+- \$250,000
+  > This is income from continuing operations before income taxes. Income from continuing operations is reported after its \$62,500 of income tax expense.
+- \$262,500
+  > This reports the earthquake loss net of tax below income from continuing operations, like an extraordinary item. Unusual and infrequent items stay in continuing operations, before tax.
+
+Pretax income from continuing operations is \$2,000,000 - \$1,200,000 - \$400,000 - \$50,000 - \$100,000 = \$250,000, and income tax expense on it is \$62,500, leaving \$187,500. The discontinued component's loss is reported below that, net of tax, at \$60,000, so net income is \$127,500. The \$30,000 AFS gain, net of tax, is other comprehensive income.
+
+</MultipleChoice>

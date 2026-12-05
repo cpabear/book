@@ -42,6 +42,43 @@ Direct costs of issuing stock, such as underwriting and legal fees, reduce the p
 
 Some states allow **no-par stock**. If no-par stock has a **stated value**, the stated value is treated like par value. If there is no stated value, the entire proceeds are credited to Common Stock. When Grizzly Inc. issues 1,000 shares of no-par stock with no stated value at \$40 per share, it credits Common Stock for the full \$40,000.
 
+A corporation sometimes issues two classes of stock together for a single price. The proceeds are then allocated between the classes in proportion to their fair values, the **proportional method**. If only one class has a known fair value, that class is credited with its fair value and the other class receives the remainder, the **incremental method**. Bear Co. issues 1,000 shares of \$50 par preferred stock and 4,000 shares of \$2 par common stock together for \$180,000, when the preferred trades at \$60 a share and the common at \$35. The fair values total \$200,000 (\$60,000 + \$140,000), so the preferred receives 30% of the proceeds (\$54,000) and the common 70% (\$126,000):
+
+```journal
+Dr. Cash[a]                          180,000
+    Cr. Preferred Stock[e]               50,000
+    Cr. APIC (Preferred)[e]               4,000
+    Cr. Common Stock[e]                   8,000
+    Cr. APIC (Common)[e]                118,000
+```
+
+If the common stock had no market price, the preferred would be credited with its \$60,000 fair value and the common with the remaining \$120,000.
+
+<MultipleChoice>
+
+Grizzly Inc. issued 2,000 shares of its \$100 par preferred stock and 12,000 shares of its \$5 par common stock together for a single price of \$540,000. On that date, the preferred stock traded at \$120 per share and the common stock at \$30 per share. What amount should Grizzly credit to additional paid-in capital on common stock?
+
+- \$240,000
+  > This uses the incremental method, crediting the preferred stock with its full \$240,000 fair value and the common stock with the rest. That method applies only when one class has no known fair value, and here both do.
+- [o] \$264,000
+  > The common stock receives \$324,000, its 60% share of the \$540,000 price based on relative fair values, and \$60,000 of that is par.
+- \$300,000
+  > This credits the common stock with its full \$360,000 fair value, less par. The two classes were issued for less than their combined fair value, so each receives its proportionate share of the \$540,000.
+- \$324,000
+  > This is the total amount allocated to the common stock. The \$60,000 par value (12,000 × \$5) is credited to common stock, and only the excess goes to APIC.
+
+The fair values total \$600,000: \$240,000 for the preferred (2,000 × \$120) and \$360,000 for the common (12,000 × \$30). The common receives \$360,000 ÷ \$600,000 × \$540,000 = \$324,000, and the preferred \$216,000:
+
+```journal
+Dr. Cash[a] 540,000
+    Cr. Preferred Stock[e] 200,000
+    Cr. APIC (Preferred)[e] 16,000
+    Cr. Common Stock[e] 60,000
+    Cr. APIC (Common)[e] 264,000
+```
+
+</MultipleChoice>
+
 ### Issuing Stock for Noncash Consideration {/* #issuing-stock-for-noncash-consideration */}
 
 Stock issued for property or services is recorded at the **fair value of the consideration received** or the **fair value of the stock issued**, whichever is more readily determinable. Polar Co. issues 5,000 shares of \$1 par common stock, which trades at \$30 per share, in exchange for a building with an appraised value of \$140,000. A quoted market price is more reliable than an appraisal, so Polar uses the stock's fair value of \$150,000 (5,000 × \$30):
@@ -95,6 +132,36 @@ Dr. Cash[a]                           22,000
 ```
 
 When the subscriber pays the remaining \$22,000, Panda records the cash, then issues the shares by debiting Common Stock Subscribed and crediting Common Stock for \$10,000. Until then, Stock Subscriptions Receivable is generally reported as a **deduction from stockholders' equity**, not as an asset. It may be shown as an asset only when there is substantial evidence that the subscriber will pay within a reasonably short period, and Securities and Exchange Commission (SEC) registrants generally must report it as contra-equity.
+
+<MultipleChoice>
+
+On November 1, Year 2, Panda Industries received subscriptions for 5,000 shares of its \$10 par common stock at \$32 per share and collected a down payment of 40% of the subscription price. The rest is due on June 30, Year 4, and the shares will be issued when they are fully paid. Panda has no evidence that the subscribers will pay sooner. By what amount, if any, did the subscriptions increase Panda's total stockholders' equity at December 31, Year 2?
+
+- \$0
+  > This waits for the shares to be issued. A subscription is recorded when it is received, with credits to common stock subscribed and APIC, even though the shares are issued only when fully paid.
+- \$50,000
+  > This counts only the par value credited to common stock subscribed. APIC is also credited for the excess of the subscription price over par, and only the unpaid balance is deducted.
+- [o] \$64,000
+  > Contributed capital rises by the \$160,000 subscription price, but the \$96,000 still receivable is deducted from equity, so equity grows by the cash collected.
+- \$160,000
+  > This reports the unpaid \$96,000 as an asset. With payment not due for well over a year, the subscription receivable is a deduction from stockholders' equity.
+
+Panda records the subscriptions and the down payment:
+
+```journal
+Dr. Stock Subscriptions Receivable[ce] 160,000
+    Cr. Common Stock Subscribed[e] 50,000
+    Cr. APIC (Common)[e] 110,000
+```
+
+```journal
+Dr. Cash[a] 64,000
+    Cr. Stock Subscriptions Receivable[ce] 64,000
+```
+
+Equity increases by \$50,000 + \$110,000 - \$96,000 = \$64,000. Each later collection increases equity by the cash received.
+
+</MultipleChoice>
 
 ---
 
@@ -163,6 +230,30 @@ Polar Co. has 10,000 shares of \$100 par, 6% cumulative preferred stock and 200,
 | **Total** | **\$180,000** | **\$20,000** |
 
 Some preferred stock pays **paid-in-kind (PIK) dividends**: additional preferred shares instead of cash. Under ASU 2026-01, a PIK dividend on equity-classified preferred stock is initially measured using the PIK rate in the preferred stock agreement, for example the PIK rate times the liquidation value of the preferred shares outstanding. If Polar's preferred stock instead paid a 6% PIK dividend on a \$1,000,000 liquidation value, the dividend would be measured at \$60,000. ASU 2026-01 is eligible for testing starting January 1, 2027; before that, GAAP had no specific guidance and practice varied.
+
+<MultipleChoice>
+
+Polar Co. has outstanding 5,000 shares of \$100 par, 6% cumulative preferred stock, 10,000 shares of \$50 par, 5% noncumulative preferred stock, and 200,000 shares of \$1 par common stock. Polar declared no dividends in Year 1 or Year 2. In Year 3, its board declared dividends totaling \$200,000. What amount of the Year 3 dividends should the common stockholders receive?
+
+- \$35,000
+  > This also pays two years of arrears on the noncumulative preferred stock. Dividends skipped on noncumulative stock are lost; only the current year's \$25,000 is owed.
+- [o] \$85,000
+  > The cumulative preferred receives \$90,000 (three years of \$30,000), and the noncumulative preferred receives \$25,000 for the current year, leaving \$85,000.
+- \$110,000
+  > This gives the noncumulative preferred nothing because its earlier dividends were skipped. It loses only the skipped years and keeps its preference for the current year's dividend.
+- \$145,000
+  > This treats the cumulative preferred like noncumulative stock, paying it only for Year 3. Its \$60,000 of dividends in arrears must be paid before the common stockholders receive anything.
+
+Preferred dividends come first, including arrears on the cumulative class:
+
+| Class | Arrears | Current year | Total |
+|---|---:|---:|---:|
+| 6% cumulative preferred (5,000 × \$100 × 6% = \$30,000 a year) | \$60,000 | \$30,000 | \$90,000 |
+| 5% noncumulative preferred (10,000 × \$50 × 5% = \$25,000 a year) | 0 | 25,000 | 25,000 |
+| Common stock (remainder) | | | 85,000 |
+| **Total declared** | | | **\$200,000** |
+
+</MultipleChoice>
 
 ---
 
@@ -307,6 +398,37 @@ Dr. Retained Earnings[e]        75,000
 
 On the payment date, Cub debits Property Dividends Payable and credits Investments for \$75,000.
 
+<MultipleChoice>
+
+On November 1, Year 2, Kodiak Corp.'s board declared a property dividend of land that Kodiak held as an investment, to be distributed on January 15, Year 3. On November 1, the land had a carrying amount of \$140,000 and a fair value of \$200,000. What amount should Kodiak report as a gain in its Year 2 income statement, and what amount should it debit to retained earnings for the dividend, respectively?
+
+- \$0; \$140,000
+  > This records the dividend at the land's carrying amount. A property dividend is measured at the fair value of the asset distributed, so the land is first remeasured to fair value.
+- \$0; \$200,000
+  > This records the dividend at fair value but leaves the \$60,000 increase out of income, as if it were part of a transaction with owners. The remeasurement gain on the land is reported in income.
+- \$60,000; \$140,000
+  > This recognizes the gain but records the dividend at the old carrying amount. Once the land is remeasured, the dividend is recorded at its \$200,000 fair value.
+- [o] \$60,000; \$200,000
+  > The land is remeasured to its \$200,000 fair value on the declaration date, with a \$60,000 gain in income, and the dividend is recorded at that fair value.
+
+On the declaration date, Kodiak remeasures the land and records the dividend at fair value:
+
+```journal
+Nov 1, Year 2
+Dr. Land[a] 60,000
+    Cr. Gain on Appreciation of Land[g] 60,000
+```
+
+```journal
+Nov 1, Year 2
+Dr. Retained Earnings[e] 200,000
+    Cr. Property Dividends Payable[l] 200,000
+```
+
+Retained earnings fall by a net \$140,000, the land's original carrying amount, but the gain and the dividend are reported separately. On January 15, Year 3, Kodiak debits Property Dividends Payable and credits Land for \$200,000.
+
+</MultipleChoice>
+
 ### Stock Dividends {/* #stock-dividends */}
 
 A **stock dividend** distributes additional shares to existing shareholders. No assets leave the corporation, and each shareholder's percentage ownership is unchanged; the dividend simply moves an amount from retained earnings to contributed capital. How much it moves depends on the size of the dividend.
@@ -372,6 +494,23 @@ A small stock dividend transfers fair value from retained earnings to paid-in ca
 
 :::
 
+<MultipleChoice>
+
+Grizzly Inc. has 100,000 shares of \$10 par common stock outstanding, and the stock trades well above par. Grizzly also holds treasury shares that it bought under the cost method. Which of the following transactions would decrease Grizzly's total stockholders' equity?
+
+- [o] Declaring a cash dividend payable next month
+  > Declaration creates a liability and reduces retained earnings, so equity falls on the declaration date, not when the cash is paid.
+- Declaring a 15% stock dividend on common stock
+  > A stock dividend moves an amount from retained earnings to paid-in capital. No assets leave and no liability arises, so total equity is unchanged.
+- Declaring a 2-for-1 split that halves par value
+  > A split changes the number of shares and the par value per share but transfers nothing between accounts, so total equity is unchanged.
+- Reissuing treasury stock at a price below its cost
+  > Reissuing treasury stock brings in cash and removes part of the deduction for treasury stock, so equity rises by the proceeds. The shortfall below cost only shifts amounts within equity.
+
+Total stockholders' equity falls only when the corporation gives up assets or takes on a liability to its owners, or reports a loss. Declaring a cash dividend creates a liability (Dividends Payable) and reduces retained earnings. Stock dividends and splits rearrange equity without changing the total, and reissuing treasury shares increases equity by the cash received, whatever the price.
+
+</MultipleChoice>
+
 ---
 
 ## Retained Earnings {/* #retained-earnings */}
@@ -400,6 +539,32 @@ The retained earnings adjustment is the error net of tax: \$30,000 × (1 - 0.25)
 
 The board of directors may **appropriate** (restrict) part of retained earnings for a specific purpose, such as plant expansion or to signal a loan covenant restriction. Appropriated retained earnings are still part of total retained earnings, and the appropriation sets aside no cash or other asset. It is simply a reclassification within equity that tells readers those earnings are not available for dividends.
 
+<MultipleChoice>
+
+Kodiak Corp.'s retained earnings at December 31, Year 2, were \$500,000 as originally reported. During Year 3, Kodiak discovered that it had recorded Year 2 depreciation on one machine twice, overstating Year 2 depreciation expense by \$20,000. Kodiak made the same error on its Year 2 income tax return, and its income tax rate is 25%. Kodiak's Year 3 net income, correctly computed, was \$120,000. During Year 3, Kodiak declared cash dividends of \$30,000, and its board appropriated \$50,000 of retained earnings for a plant expansion. What amount should Kodiak report as total retained earnings at December 31, Year 3?
+
+- \$555,000
+  > This subtracts the \$50,000 appropriation. An appropriation restricts part of retained earnings but leaves the total unchanged.
+- \$590,000
+  > This omits the prior period adjustment. Correcting the overstated Year 2 depreciation increases beginning retained earnings, net of the extra tax owed.
+- [o] \$605,000
+  > The \$500,000 opening balance, plus the \$15,000 correction (\$20,000 less 25% tax), plus \$120,000 of net income, less \$30,000 of dividends.
+- \$610,000
+  > This adds the correction before tax. Correcting the same error on the tax return creates \$5,000 of additional Year 2 tax, so retained earnings increase by \$15,000.
+
+| Kodiak Corp. retained earnings, Year 3 | Amount |
+|---|---:|
+| Balance, January 1, as originally reported | \$500,000 |
+| Correction of Year 2 depreciation error, net of \$5,000 tax | 15,000 |
+| Balance, January 1, as adjusted | 515,000 |
+| Net income | 120,000 |
+| Cash dividends declared | (30,000) |
+| **Balance, December 31** | **\$605,000** |
+
+Of the \$605,000, \$50,000 is appropriated for the plant expansion and \$555,000 is unappropriated.
+
+</MultipleChoice>
+
 ---
 
 ## Book Value Per Share {/* #book-value-per-share */}
@@ -415,6 +580,23 @@ Cub Entertainment reports total stockholders' equity of \$1,200,000 and 50,000 c
 $$\text{Preferred stock equity} = (1{,}000 \times \$105) + \$16{,}000 = \$121{,}000$$
 
 $$\text{Book value per share} = \frac{\$1{,}200{,}000 - \$121{,}000}{50{,}000} = \$21.58$$
+
+<MultipleChoice>
+
+At December 31, Year 2, Bear Co. reports total stockholders' equity of \$2,400,000. Its equity includes 5,000 shares of \$100 par, 6% cumulative preferred stock with a liquidation value of \$104 per share, on which one year of dividends is in arrears. Bear has issued 120,000 shares of common stock, of which 20,000 are held in treasury. What is Bear's book value per common share at December 31, Year 2?
+
+- \$15.42
+  > This divides by the 120,000 shares issued. Treasury shares are not outstanding, so the denominator is 100,000 shares.
+- [o] \$18.50
+  > Preferred stock equity is \$550,000 (5,000 × \$104 liquidation value, plus \$30,000 of dividends in arrears), which leaves \$1,850,000 for 100,000 common shares outstanding.
+- \$18.70
+  > This measures the preferred stock at par. Preferred stock equity is what the preferred stockholders would receive, here the \$104 liquidation value per share.
+- \$18.80
+  > This leaves out the dividends in arrears. Cumulative preferred stockholders must receive their arrears before common stockholders receive anything, so the arrears belong to preferred stock equity.
+
+Preferred stock equity is \$520,000 (5,000 × \$104) plus one year of arrears, \$30,000 (5,000 × \$100 × 6%), or \$550,000. Book value per common share is (\$2,400,000 - \$550,000) ÷ 100,000 = \$18.50.
+
+</MultipleChoice>
 
 ---
 

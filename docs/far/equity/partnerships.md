@@ -42,6 +42,31 @@ Dr. Equipment[a] 120,000
 
 After formation, total partnership capital is \$180,000 (Bear \$80,000 + Polar \$100,000). Polar's original cost for the equipment does not matter for the partnership's books.
 
+<MultipleChoice>
+
+Grizzly and Panda form Kodiak Partners. Grizzly contributes land with a fair value of \$250,000, which Grizzly bought years ago for \$140,000. The land is subject to a \$90,000 mortgage, which the partnership assumes. Panda contributes \$60,000 of cash and inventory with a fair value of \$45,000. What amount should the partnership credit to Grizzly's capital account?
+
+- \$50,000
+  > This uses Grizzly's \$140,000 cost for the land. Contributed assets are recorded at fair value at the date of contribution; what the partner paid for them does not matter on the partnership's books.
+- \$140,000
+  > This is Grizzly's original cost for the land, with no deduction for the mortgage. The land goes on the books at fair value, and the mortgage the partnership assumes reduces Grizzly's net contribution.
+- [o] \$160,000
+  > The land's \$250,000 fair value, less the \$90,000 mortgage the partnership assumes, is Grizzly's net contribution.
+- \$250,000
+  > This credits Grizzly with the land's full fair value. The partnership also takes on the \$90,000 mortgage, so Grizzly's capital is credited for the net amount.
+
+Each partner's contribution is recorded at fair value, and a liability the partnership assumes reduces the contributing partner's capital:
+
+```journal
+Dr. Land[a] 250,000
+    Cr. Mortgage Payable[l] 90,000
+    Cr. Grizzly, Capital[e] 160,000
+```
+
+Panda's capital is \$105,000 (\$60,000 + \$45,000), so total partnership capital after formation is \$265,000.
+
+</MultipleChoice>
+
 ---
 
 ## Dividing Profits and Losses {/* #dividing-profits-and-losses */}
@@ -71,6 +96,23 @@ Dr. Income Summary[clr] 170,000
 ```
 
 Salary and interest allowances are **not expenses** of the partnership. They are only steps in dividing profit, and they are allocated in full even if net income is less than the total allowances. In that case, the remainder is **negative** and is allocated to the partners as a loss in the residual ratio. If Kodiak had earned only \$115,000, the remainder would be a \$20,000 loss, and Bear's share would be \$52,000 (\$60,000 - 40% × \$20,000).
+
+<MultipleChoice>
+
+Bear and Polar are partners in Kodiak Partners. Their partnership agreement provides that profits are divided 60% to Bear and 40% to Polar, and it says nothing about losses. At the start of Year 2, Bear's capital balance was \$100,000 and Polar's was \$150,000. Polar works full-time in the business, and Bear works half-time. Kodiak reported a net loss of \$60,000 for Year 2. What amount of the loss should be allocated to Polar?
+
+- [o] \$24,000
+  > The agreement's 40% profit share applies to losses too, because the agreement states a ratio for profits and none for losses.
+- \$30,000
+  > This splits the loss equally, the rule when an agreement is silent on both profits and losses. Kodiak's agreement states a profit ratio, which also governs losses.
+- \$36,000
+  > This uses Polar's 60% share of beginning capital. Capital balances affect the division only when the agreement says so, for example through interest on capital.
+- \$40,000
+  > This divides the loss by time worked, giving Polar two-thirds. Time devoted to the business affects the division only when the agreement provides for it, for example through salary allowances.
+
+When a partnership agreement states how profits are divided but is silent on losses, losses are shared in the profit ratio. Polar absorbs 40% × \$60,000 = \$24,000, and Bear absorbs \$36,000.
+
+</MultipleChoice>
 
 ### Drawings {/* #drawings */}
 
@@ -126,6 +168,30 @@ Dr. Bear, Capital[e] 60,000
 **Contributing assets to the partnership.** Total assets and capital increase. The accounting depends on how the contribution compares with the book value of the ownership share the new partner receives. If they are equal, the entry is simple. Kodiak Partners has total capital of \$200,000. Panda contributes \$100,000 for a one-third interest. Total capital after admission is \$300,000, and one-third of it is \$100,000, exactly what Panda paid, so Panda's capital account is credited for \$100,000 and no adjustment is needed.
 
 When the contribution and the share differ, the partnership agreement specifies one of two methods. The **bonus method** keeps total capital equal to prior capital plus the contribution and reallocates capital among the partners. The **goodwill method** records goodwill so that each partner's capital reflects the implied value of the business. The examples below all start from the same partnership: Kodiak Partners has total capital of \$200,000 (Bear \$120,000, Polar \$80,000), and Bear and Polar share profits equally.
+
+<MultipleChoice>
+
+Kodiak Partners has total capital of \$200,000: Bear \$120,000 and Polar \$80,000. Bear and Polar share profits and losses equally. With Bear's consent, Cub pays Polar \$70,000 of Cub's own money for one-half of Polar's capital interest. What are Cub's capital balance and Kodiak's total capital immediately after the purchase, respectively?
+
+- [o] \$40,000; \$200,000
+  > The partnership transfers half of Polar's \$80,000 capital to Cub. Its assets and total capital do not change, because Cub paid Polar personally.
+- \$54,000; \$270,000
+  > This treats the \$70,000 as a contribution to the partnership under the bonus method, giving Cub 20% of \$270,000. Cub paid Polar, not the partnership, so no assets came in.
+- \$70,000; \$270,000
+  > This credits Cub with the price paid and adds it to partnership capital. The price is a private matter between Cub and Polar; the partnership records only a transfer at book value.
+- \$70,000; \$350,000
+  > This applies the goodwill method, as if Cub's payment set a value for the whole partnership. A purchase from an existing partner brings in no partnership assets, so no goodwill is recorded.
+
+When a new partner buys an interest from an existing partner, the payment goes to the seller, so the partnership records only a transfer between capital accounts:
+
+```journal
+Dr. Polar, Capital[e] 40,000
+    Cr. Cub, Capital[e] 40,000
+```
+
+Polar's \$30,000 profit on the sale (\$70,000 - \$40,000) is Polar's own and does not appear on the partnership's books.
+
+</MultipleChoice>
 
 ### Bonus Method {/* #bonus-method */}
 
@@ -208,6 +274,31 @@ Compare the contribution with the book value of the share received. If the new p
 
 :::
 
+<MultipleChoice>
+
+Kodiak Partners has capital balances of Bear \$80,000 and Polar \$120,000, and Bear and Polar share profits and losses equally. Grizzly is admitted with a cash contribution of \$160,000 for a one-third interest in capital and profits. The partners use the goodwill method. What is Bear's capital balance immediately after Grizzly's admission?
+
+- \$100,000
+  > This applies the bonus method: Grizzly's one-third of \$360,000 is \$120,000, and the \$40,000 bonus is split equally. The partners use the goodwill method, which records the value of the business implied by Grizzly's price.
+- \$128,000
+  > This credits the goodwill in the ratio of the capital balances, 40% to Bear. Goodwill, like any gain, is shared in the profit-and-loss ratio, which is equal.
+- [o] \$140,000
+  > Grizzly's \$160,000 for one-third implies a \$480,000 partnership. Recorded capital after the contribution is \$360,000, so goodwill of \$120,000 is credited equally to Bear and Polar.
+- \$220,000
+  > This measures goodwill as the \$480,000 implied value less capital before Grizzly's contribution. The \$160,000 Grizzly contributes is recorded too, so goodwill is \$480,000 - \$360,000.
+
+Grizzly paid more than one-third of recorded capital, so the goodwill goes to the existing partners. The implied value of the partnership is \$160,000 ÷ 1/3 = \$480,000, and recorded capital after the contribution is \$200,000 + \$160,000 = \$360,000, so goodwill is \$120,000:
+
+```journal
+Dr. Goodwill[a] 120,000
+    Cr. Bear, Capital[e] 60,000
+    Cr. Polar, Capital[e] 60,000
+```
+
+Capital is then Bear \$140,000, Polar \$180,000, and Grizzly \$160,000, a total of \$480,000, of which Grizzly holds one-third.
+
+</MultipleChoice>
+
 ---
 
 ## Withdrawal of a Partner {/* #withdrawal-of-a-partner */}
@@ -237,6 +328,32 @@ Dr. Goodwill[a] 45,000
 ```
 
 Grizzly's capital is now \$85,000, and the partnership pays it out by debiting Grizzly, Capital and crediting Cash.
+
+<MultipleChoice>
+
+Bear, Polar, and Grizzly share the profits and losses of Kodiak Partners 50:30:20, and their capital balances are \$150,000, \$100,000, and \$50,000. Grizzly withdraws, and the partnership pays Grizzly \$70,000 for its interest. The partners use the goodwill method and record the total goodwill implied by the payment. What is Bear's capital balance after Grizzly's withdrawal?
+
+- \$137,500
+  > This applies the bonus method, charging Bear five-eighths of the \$20,000 paid above Grizzly's capital. Under the goodwill method, the premium is recorded as goodwill, which increases the remaining partners' capital.
+- \$150,000
+  > This records only Grizzly's \$20,000 share of goodwill, so Bear's capital does not change. The partners record the total goodwill implied by the payment, which is credited to all three partners.
+- \$170,000
+  > This treats the \$20,000 premium as one-third of total goodwill, as if the partners shared equally. Grizzly's share is 20%, so implied goodwill is \$100,000.
+- [o] \$200,000
+  > The \$20,000 premium is Grizzly's 20% share of implied goodwill of \$100,000, and Bear is credited with 50% of that goodwill.
+
+Grizzly is paid \$20,000 more than its \$50,000 capital balance. Because Grizzly's profit-and-loss share is 20%, the premium implies total goodwill of \$20,000 ÷ 20% = \$100,000, credited 50:30:20:
+
+```journal
+Dr. Goodwill[a] 100,000
+    Cr. Bear, Capital[e] 50,000
+    Cr. Polar, Capital[e] 30,000
+    Cr. Grizzly, Capital[e] 20,000
+```
+
+Grizzly's capital is now \$70,000, which the partnership pays out. Bear's capital is \$200,000 and Polar's \$130,000.
+
+</MultipleChoice>
 
 ---
 
