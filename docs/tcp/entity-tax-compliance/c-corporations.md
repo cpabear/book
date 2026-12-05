@@ -50,9 +50,26 @@ For NOLs arising in tax years beginning after 2017, three rules apply:
 | **Carryforward** | Indefinite |
 | **Annual limit** | The NOL deduction cannot exceed **80%** of taxable income computed before the NOL deduction |
 
-NOLs from tax years beginning before 2018 follow the old rules: a 2-year carryback, a 20-year carryforward, and no 80% limit. That is why TCP questions about NOLs always give real dates.
+NOLs from tax years beginning before 2018 follow the old rules: a 2-year carryback, a 20-year carryforward, and no 80% limit. That is why TCP questions about NOLs always give real dates. A corporation that carries both kinds into a year deducts its pre-2018 NOLs first, in full; the 80% limit then applies to the post-2017 NOLs, measured on taxable income after the pre-2018 deduction (§172(a)).
 
 > **Example:** Sloth Security carries a \$500,000 NOL from 2025 into 2026, when its taxable income before the NOL deduction is \$400,000. The deduction is limited to 80% × \$400,000 = **\$320,000**. Sloth Security pays tax on \$80,000 (\$16,800 at 21%) and carries the remaining \$180,000 forward to 2027.
+
+<MultipleChoice>
+
+Sloth Security, a calendar-year corporation, carries two NOLs into 2026: \$100,000 from 2017 and \$600,000 from 2022. Its 2026 taxable income before any NOL deduction is \$500,000. What is Sloth Security's 2026 taxable income?
+
+- \$0
+  > This deducts the 2017 NOL in full and then 80% of the whole \$500,000 for the 2022 NOL. The 80% limit is measured on taxable income after the pre-2018 NOL deduction, \$400,000.
+- [o] \$80,000
+  > The 2017 NOL is deducted in full, leaving \$400,000, and the 2022 NOL is limited to 80% of that, \$320,000: \$500,000 - \$100,000 - \$320,000.
+- \$100,000
+  > This applies the 80% limit to both NOLs together, deducting \$400,000 in all. NOLs from tax years beginning before 2018 are not subject to the 80% limit.
+- \$320,000
+  > This is the deduction for the 2022 NOL, not taxable income. Taxable income is what remains after both NOL deductions.
+
+The 2017 NOL arose in a tax year beginning before 2018, so it has a 20-year carryforward and no 80% limit: Sloth Security deducts all \$100,000. The 2022 NOL is limited to 80% of taxable income after that deduction, 80% × (\$500,000 - \$100,000) = \$320,000. Taxable income is \$500,000 - \$100,000 - \$320,000 = \$80,000, and \$280,000 of the 2022 NOL carries forward to 2027.
+
+</MultipleChoice>
 
 ### Section 382: NOLs After an Ownership Change {/* #section-382-nols-after-an-ownership-change */}
 
@@ -63,6 +80,23 @@ $$\S 382 \text{ limitation} = \text{Value of the loss corporation's stock just b
 The IRS publishes the long-term tax-exempt rate monthly, and an exam question will give it. Any unused limitation carries forward and increases the next year's limit. If the new owners do not continue the old business (or use a significant part of its assets) for 2 years, the limitation drops to zero.
 
 > **Example:** Polar Inc. has a \$3,000,000 NOL. At the end of 2026, an investor buys 60% of its stock, an ownership change. Polar's stock is worth \$4,000,000 immediately before the change, and the long-term tax-exempt rate is 3.5%. The annual §382 limitation is \$4,000,000 × 3.5% = **\$140,000**. In 2027, Polar earns \$500,000 before the NOL deduction. The 80% limit would allow \$400,000, but §382 caps the pre-change NOL at **\$140,000**, so Polar's taxable income is \$360,000.
+
+<MultipleChoice>
+
+Panda Industries has a \$2,000,000 NOL from 2023. At the close of December 31, 2026, an investor buys 70% of its stock, an ownership change. Panda's stock is worth \$5,000,000 immediately before the change, the long-term tax-exempt rate is 3.4%, and Panda continues its business. Its taxable income before any NOL deduction is \$100,000 in 2027 and \$600,000 in 2028. What is Panda's NOL deduction for 2028?
+
+- \$170,000
+  > This is the annual §382 limitation alone. The part of the 2027 limitation that Panda could not use carries forward and increases the 2028 limit.
+- \$240,000
+  > This measures the unused 2027 limitation against taxable income before the 80% limit (\$170,000 - \$100,000). Only \$80,000 of pre-change NOL was actually deducted in 2027, so \$90,000 carries forward.
+- [o] \$260,000
+  > The 2027 deduction is limited to 80% × \$100,000 = \$80,000, so \$90,000 of the \$170,000 limitation is unused and raises the 2028 limit to \$260,000, which is below 80% × \$600,000.
+- \$480,000
+  > This applies only the 80% limit. After an ownership change, §382 also caps the use of pre-change NOLs.
+
+The annual §382 limitation is \$5,000,000 × 3.4% = \$170,000. In 2027, the 80% limit allows only \$80,000, so \$90,000 of the limitation goes unused and carries forward, making the 2028 limitation \$170,000 + \$90,000 = \$260,000. In 2028, the 80% limit is \$480,000, so §382 is the tighter limit, and Panda deducts \$260,000.
+
+</MultipleChoice>
 
 ---
 
@@ -118,6 +152,8 @@ If the shareholder also receives **boot** (cash or other property), gain is reco
 
 **Liabilities.** A corporation's assumption of the shareholder's debt is not boot, with two exceptions. Under **§357(c)**, if the total liabilities assumed exceed the total basis of the property transferred, the excess is gain. Under **§357(b)**, if the assumption has no business purpose or is aimed at avoiding tax, the **entire** liability is treated as boot. Either way, the liabilities reduce the shareholder's stock basis.
 
+**Services.** Services are not property. A person who receives stock for services has ordinary income equal to the stock's FMV, and stock issued for services does not count toward control. So if a person who contributes only services ends up with more than 20% of the stock, the property transferors are left without control: §351 does not apply to anyone, and they recognize their entire realized gains or losses.
+
 <MultipleChoice>
 
 Casey transfers land to Grizzly Inc. in exchange for all of its stock, worth \$40,000, and \$10,000 in cash. The land has an adjusted basis of \$50,000 and a fair market value of \$120,000, and Grizzly assumes the \$70,000 mortgage on it for a valid business purpose. What is Grizzly's basis in the land?
@@ -132,6 +168,23 @@ Casey transfers land to Grizzly Inc. in exchange for all of its stock, worth \$4
   > Casey's \$50,000 basis plus the \$30,000 of gain Casey recognizes: \$10,000 for the cash boot and \$20,000 because the liability exceeds the land's basis.
 
 Casey realizes \$70,000 of gain (\$40,000 of stock + \$10,000 of cash + \$70,000 of debt relief - \$50,000 basis) and is in control afterward, so §351 applies. Casey recognizes gain for the \$10,000 of cash boot and, under §357(c), for the \$20,000 by which the \$70,000 liability exceeds the \$50,000 basis, \$30,000 in all. Grizzly's basis in the land is Casey's \$50,000 basis plus that \$30,000, or \$80,000. Casey's stock basis is \$50,000 - \$10,000 - \$70,000 + \$30,000 = \$0.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Alex and Blake form Grizzly Inc. Alex transfers land with an adjusted basis of \$60,000 and an FMV of \$140,000 for 70 shares of Grizzly stock. Blake receives the other 30 shares, worth \$60,000, for services he performed in organizing the business, and contributes no property. What amounts of gain to Alex and ordinary income to Blake result from the exchange, respectively?
+
+- \$0; \$0
+  > This treats the whole formation as tax-free. Stock received for services is always ordinary income, and here Alex fails the control test as well.
+- \$0; \$60,000
+  > This counts Blake's shares toward control. Stock issued for services does not count, so Alex, the only transferor of property, holds 70%, short of 80%.
+- \$80,000; \$0
+  > This taxes Alex but treats Blake's stock as a tax-free part of the formation. Stock received for services is ordinary income equal to its FMV.
+- [o] \$80,000; \$60,000
+  > Alex alone transfers property and owns only 70%, so §351 does not apply and he recognizes his \$80,000 realized gain. Blake has \$60,000 of ordinary income for his services.
+
+Control requires the transferors of property to own at least 80% afterward. Blake contributed only services, so he is not a transferor, and Alex's 70% falls short. Alex recognizes his full realized gain, \$140,000 - \$60,000 = \$80,000, and takes a \$140,000 basis in his stock. Blake has \$60,000 of ordinary income, the FMV of the stock he received for services, whether or not §351 applies.
 
 </MultipleChoice>
 
@@ -197,6 +250,23 @@ Current E&P starts with taxable income and moves it toward what Bear Co. could a
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co., a calendar-year corporation, has \$20,000 of accumulated E&P on January 1, 2026, and \$60,000 of current E&P for 2026. Dana owns all of its stock until July 1, 2026, when she sells all of it to Jordan. Bear Co. distributes \$100,000 to Dana on March 31 and \$100,000 to Jordan on September 30. What amounts of dividend income do Dana and Jordan have, respectively?
+
+- \$30,000; \$30,000
+  > This allocates current E&P correctly but leaves out accumulated E&P. The \$20,000 of accumulated E&P is also a source of dividends, applied to distributions in date order.
+- \$40,000; \$40,000
+  > This prorates accumulated E&P between the distributions as well. Only current E&P is prorated; accumulated E&P goes to the earliest distribution first.
+- [o] \$50,000; \$30,000
+  > Current E&P is split equally, \$30,000 each. All \$20,000 of accumulated E&P goes to Dana's earlier distribution, leaving none for Jordan's.
+- \$80,000; \$0
+  > This applies current E&P in date order, so Dana's distribution uses it all. Current E&P is allocated pro rata to all of the year's distributions.
+
+Current E&P is allocated to the year's distributions in proportion to their size: \$60,000 × \$100,000 / \$200,000 = \$30,000 to each. Accumulated E&P is then applied in date order. Dana's distribution, the earlier one, still has \$70,000 not covered, so it takes all \$20,000, and her dividend is \$50,000. Nothing is left for Jordan, whose dividend is the \$30,000 of current E&P. The rest of each distribution is a return of basis and then capital gain.
+
+</MultipleChoice>
+
 ### Liquidating Distributions {/* #liquidating-distributions */}
 
 In a complete liquidation, the corporation distributes everything it owns and goes out of existence. Both sides are treated as if a sale took place:
@@ -207,11 +277,28 @@ In a complete liquidation, the corporation distributes everything it owns and go
 | **Shareholder (§331)** | Treats the distribution as payment for the stock: **capital gain or loss** equal to the FMV received minus stock basis |
 | **Shareholder's basis in property received** | **FMV** |
 
-Losses are limited in two situations. No loss is allowed on a distribution to a **related shareholder** (one owning more than 50%) if the distribution is not pro rata or the property was acquired in a §351 transfer or capital contribution during the previous 5 years. And built-in loss on property contributed to the corporation to generate a loss on liquidation is disallowed.
+Losses are limited in two situations. No loss is allowed on a distribution to a **related shareholder** (one owning more than 50%) if the distribution is not pro rata or the property was acquired in a §351 transfer or capital contribution during the previous 5 years; in that second case the whole loss is disallowed, even the part from a decline in value after the corporation acquired the property. And built-in loss on property contributed to the corporation to generate a loss on liquidation is disallowed. Losses on distributions to other shareholders are recognized as usual.
 
 > **Example:** Bear Co. liquidates. It distributes land (FMV \$200,000, basis \$120,000) and equipment it bought years ago (FMV \$50,000, basis \$70,000) to its sole shareholder, Dana, whose stock basis is \$100,000. Bear Co. recognizes an \$80,000 gain on the land and a \$20,000 loss on the equipment (the distribution is pro rata, and the equipment was not recently contributed). Dana recognizes a capital gain of \$250,000 - \$100,000 = **\$150,000** and takes FMV bases of \$200,000 and \$50,000.
 
 **Liquidating a subsidiary (§332).** When a parent corporation owns at least 80% of a subsidiary's voting power and value, the liquidation is tax-free to both. The parent recognizes no gain or loss on its stock, the subsidiary recognizes none on the distributions to the parent (§337), and the parent takes a **carryover basis** in the assets along with the subsidiary's tax attributes, such as its NOLs and E&P.
+
+<MultipleChoice>
+
+Panda Industries adopts a plan of complete liquidation and distributes all of its assets to its two shareholders, who are not related to each other. Dana, who owns 60% of the stock, receives \$120,000 of cash and equipment (FMV \$60,000, adjusted basis \$100,000) that she contributed to Panda in a §351 transfer three years ago, when its value exceeded its basis. Jordan, who owns 40%, receives land (FMV \$100,000, adjusted basis \$30,000) and marketable securities that Panda bought years ago (FMV \$20,000, adjusted basis \$35,000). What net gain does Panda recognize on the distributions?
+
+- \$0
+  > This treats the liquidation as tax-free to the corporation. Nonrecognition applies only to distributions to an 80% corporate parent under §332 and §337; Panda's shareholders are individuals.
+- \$15,000
+  > This allows the \$40,000 loss on the equipment. Dana owns more than 50%, and the equipment came to Panda in a §351 transfer within 5 years, so the loss is disallowed.
+- [o] \$55,000
+  > Panda recognizes the \$70,000 gain on the land and the \$15,000 loss on the securities distributed to Jordan. The \$40,000 loss on the equipment distributed to Dana is disallowed.
+- \$70,000
+  > This recognizes no loss at all, the rule for nonliquidating distributions. In a liquidation, losses are recognized unless a limit applies, and none applies to the securities distributed to Jordan.
+
+In a complete liquidation, Panda recognizes gain and loss as if it sold each asset at FMV. The land produces a \$70,000 gain and the securities a \$15,000 loss, which is allowed because Jordan is not a related shareholder. The equipment's \$40,000 loss is disallowed: Dana owns more than 50%, and the equipment is property Panda acquired in a §351 transfer during the 5 years before the distribution. The whole loss is disallowed even though the equipment lost its value after Dana contributed it. Panda's net gain is \$70,000 - \$15,000 = \$55,000.
+
+</MultipleChoice>
 
 ### Loans Between a Corporation and Its Shareholders {/* #loans-between-a-corporation-and-its-shareholders */}
 
@@ -222,6 +309,23 @@ A loan between a corporation and its shareholder is respected only if it looks l
 > **Example:** Bear Co. lends its shareholder Dana \$200,000 interest-free, payable on demand. The AFR is 4%, so the forgone interest for the year is \$8,000. Bear Co. reports \$8,000 of interest income and is treated as paying Dana an \$8,000 dividend, which it cannot deduct. Dana reports an \$8,000 dividend (to the extent of E&P) and is treated as paying \$8,000 of interest, deductible only if it qualifies under the normal rules (for example, as investment interest).
 
 **Debt or equity?** When a shareholder lends to the corporation, the IRS may treat the "loan" as a capital contribution. Interest payments then become nondeductible dividends, and repayments become distributions. Facts that support real debt include a written note with a fixed maturity date, a reasonable stated interest rate, a repayment schedule that is followed, terms an outside lender would accept, and a debt-to-equity ratio that is not excessive (a corporation with very little equity is called **thinly capitalized**).
+
+<MultipleChoice>
+
+Bear Co. lends \$250,000 to Dana, who owns 40% of its stock and is not an employee, on an interest-free demand loan. Dana uses the money for personal living expenses. The forgone interest for 2026, computed at the applicable federal rate, is \$10,000, and Bear Co. has ample E&P. By what amounts does the loan increase Bear Co.'s taxable income and Dana's taxable income for 2026, respectively?
+
+- \$0; \$0
+  > This treats the loan as outside §7872. The \$10,000 exemption covers only loans totaling \$10,000 or less, and this loan is \$250,000.
+- \$0; \$10,000
+  > This treats the deemed payment to Dana as deductible compensation. Dana is not an employee, so the deemed payment is a dividend, which Bear Co. cannot deduct.
+- \$10,000; \$0
+  > This lets Dana's deemed interest payment offset her deemed dividend. She used the money for personal expenses, so the interest is nondeductible personal interest.
+- [o] \$10,000; \$10,000
+  > Bear Co. has \$10,000 of interest income and no deduction for the deemed dividend. Dana has a \$10,000 dividend and cannot deduct the deemed interest, which is personal.
+
+Under §7872, the \$10,000 of forgone interest is treated as transferred from Bear Co. to Dana and then paid back as interest. Because Dana is a shareholder and not an employee, the transfer is a dividend: Bear Co. reports \$10,000 of interest income with no offsetting deduction, and Dana reports a \$10,000 dividend. Her deemed interest payment would be deductible only if it qualified under the normal rules, such as investment interest; spent on living expenses, it is personal interest.
+
+</MultipleChoice>
 
 ---
 
@@ -275,7 +379,26 @@ A foreign corporation pays U.S. tax on two kinds of U.S. income, and in differen
 | **Effectively connected income (ECI)**, from a U.S. trade or business | Net basis at the regular **21%** rate, plus a **30% branch profits tax** on earnings the U.S. branch does not reinvest (a treaty may reduce it) |
 | **Fixed, determinable, annual, or periodic (FDAP) income** that is not ECI, such as dividends, interest, rents, and royalties | **30%** of the gross amount, collected through withholding by the U.S. payer (a treaty may reduce the rate) |
 
+The branch profits tax approximates the dividend withholding tax a U.S. subsidiary's foreign parent would pay. Its base is the branch's **dividend equivalent amount**: its effectively connected earnings and profits for the year, after U.S. income tax, reduced by any increase in its **U.S. net equity** (earnings reinvested in U.S. branch assets) or increased by any decrease.
+
 Under most treaties, a foreign corporation's business profits are taxable in the United States only if they are attributable to a **permanent establishment (PE)**. A PE is a fixed place of business through which the enterprise carries on business, such as an office, branch, factory, or workshop. A construction site that lasts longer than a period set by the treaty, or a dependent agent who habitually concludes contracts in the corporation's name, also creates one. Activities that are only preparatory or auxiliary, such as storing goods, displaying them, or purchasing, generally do not.
+
+<MultipleChoice>
+
+Kodiak AG, a foreign corporation resident in a country that has no income tax treaty with the United States, operates a U.S. branch. In 2026, the branch has \$500,000 of taxable income effectively connected with its U.S. trade or business. Its effectively connected E&P for the year, after U.S. income tax, is \$395,000, and its U.S. net equity increases by \$195,000 because it reinvests part of its earnings in new U.S. equipment. Kodiak AG also receives \$100,000 of dividends from a U.S. corporation, unconnected with the branch. What is Kodiak AG's total U.S. tax for 2026?
+
+- \$135,000
+  > This leaves out the branch profits tax. The \$200,000 of branch earnings that were not reinvested is taxed at 30%, adding \$60,000.
+- \$165,000
+  > This leaves out the tax on the dividends. Dividends not connected with the branch are FDAP income, taxed at 30% of the gross amount through withholding.
+- [o] \$195,000
+  > \$105,000 of regular tax (21% × \$500,000), plus a \$60,000 branch profits tax (30% × \$200,000), plus \$30,000 withheld on the dividends (30% × \$100,000).
+- \$253,500
+  > This applies the branch profits tax to all \$395,000 of effectively connected E&P. Earnings reinvested in the branch's U.S. net equity are not part of the dividend equivalent amount.
+
+Kodiak AG pays three taxes. Its effectively connected income is taxed on a net basis at 21%: \$105,000. The branch profits tax applies to the dividend equivalent amount, \$395,000 - \$195,000 = \$200,000, at 30% with no treaty to reduce it: \$60,000. The dividends are FDAP income not connected with the branch, so the U.S. payer withholds 30% of the gross \$100,000: \$30,000. The total is \$195,000.
+
+</MultipleChoice>
 
 ### A U.S. Corporation With Foreign Operations: Branch or Subsidiary {/* #a-us-corporation-with-foreign-operations-branch-or-subsidiary */}
 
@@ -291,6 +414,25 @@ A U.S. corporation can operate abroad through a **branch** (an unincorporated of
 
 > **Example:** Cub Entertainment operates in Country X through a branch that earns \$1,000,000 and pays \$150,000 of Country X tax. Cub includes the \$1,000,000 on its U.S. return and claims a foreign tax credit for the \$150,000, subject to the limitation below. If Cub had used a subsidiary instead, the \$1,000,000 would not appear on Cub's return as earned. Cub would include only its share of any Subpart F income and net CFC tested income, and a later dividend would generally qualify for the 100% DRD.
 
+The §245A deduction has conditions. The recipient must be a domestic C corporation that owns at least 10% of the foreign corporation's vote or value, whether or not the foreign corporation is a CFC, and it must hold the stock for **more than 365 days** during the 731-day period that begins 365 days before the ex-dividend date. The deduction covers only the foreign-source portion of the dividend. A foreign-source dividend from a foreign corporation that fails these tests gets no DRD at all: the 50% and 65% DRDs apply to dividends from domestic corporations, not to a foreign corporation's foreign earnings.
+
+<MultipleChoice>
+
+In 2026, Bear Co., a domestic C corporation, receives three dividends, each paid entirely out of the payer's earnings from operations outside the United States. Polar SA, a foreign corporation (not a CFC) in which Bear Co. has owned 40% of the stock for six years, pays it \$300,000. Grizzly AG, a foreign corporation, pays it \$50,000 on stock representing 30% of Grizzly AG that Bear Co. bought two months before the dividend and sold one month after it. Panda Ltd., a foreign corporation in which Bear Co. has owned 5% of the stock for many years, pays it \$20,000. What is Bear Co.'s dividends-received deduction for these dividends?
+
+- [o] \$300,000
+  > Only the Polar SA dividend qualifies for the 100% §245A deduction. Bear Co. held the Grizzly AG stock for only three months, and its 5% stake in Panda Ltd. is below 10%.
+- \$310,000
+  > This gives the Panda Ltd. dividend the 50% DRD for a less-than-20%-owned payer. That DRD applies to dividends from domestic corporations, not to a foreign corporation's foreign earnings.
+- \$320,000
+  > This allows §245A on the Panda Ltd. dividend. The deduction requires the domestic corporation to own at least 10% of the foreign corporation.
+- \$350,000
+  > This allows §245A on the Grizzly AG dividend. Bear Co. must hold the stock more than 365 days in the 731-day period around the ex-dividend date, and it held it about three months.
+
+Section 245A allows a 100% DRD for the foreign-source portion of a dividend that a domestic C corporation receives from a foreign corporation it owns at least 10% of, if it meets the holding period. The Polar SA dividend qualifies; a CFC is not required. The Grizzly AG stock was held about three months in all, far short of 365 days, and the Panda Ltd. stake is only 5%, so those dividends are fully taxable. Bear Co.'s DRD is \$300,000.
+
+</MultipleChoice>
+
 ### Controlled Foreign Corporations {/* #controlled-foreign-corporations */}
 
 A **controlled foreign corporation (CFC)** is a foreign corporation in which **U.S. shareholders** together own more than **50%** of the vote or value. A U.S. shareholder is a U.S. person owning at least **10%** of the vote or value. Two regimes make a U.S. shareholder include a CFC's income currently, whether or not the CFC pays a dividend:
@@ -301,6 +443,23 @@ A **controlled foreign corporation (CFC)** is a foreign corporation in which **U
 > **Example:** Bear Co. owns 100% of Bear GmbH, a CFC that earns \$1,000,000 of tested income and, to keep things simple, pays no foreign tax. Bear Co. includes \$1,000,000 of NCTI, deducts 40% (\$400,000), and pays 21% × \$600,000 = **\$126,000**, an effective rate of 12.6%. When Bear GmbH later distributes those earnings, they are previously taxed and are not taxed again. If Bear GmbH had paid foreign tax, Bear Co. would also include the tax as a §78 gross-up and claim a credit for 90% of it.
 
 OBBBA also renamed the related deduction for export income. A domestic C corporation that sells property or services to foreign customers deducts 33.34% of its **foreign-derived deduction eligible income (FDDEI)**, formerly called foreign-derived intangible income (FDII), for an effective rate of about 14%.
+
+<MultipleChoice>
+
+Each of the foreign corporations below has one class of stock. The shareholders named are U.S. persons who are not related to one another, and the rest of each corporation's stock is owned by foreign persons. Which of these corporations is a controlled foreign corporation?
+
+- [o] Bear Co. owns 30%, and a U.S. citizen owns 25%
+  > Both owners are U.S. shareholders because each owns at least 10%, and together they own 55%, more than half.
+- Bear Co. owns 50%, and foreign persons own the rest
+  > A CFC needs U.S. shareholders owning more than 50%. Exactly half is not enough.
+- Bear Co. owns 44%, and two U.S. citizens own 8% each
+  > The citizens each own less than 10%, so they are not U.S. shareholders and do not count. Only Bear Co.'s 44% counts.
+- Six U.S. citizens own 9% each
+  > U.S. persons own 54%, but none owns 10%, so none is a U.S. shareholder, and the corporation has no U.S. shareholders to count.
+
+A foreign corporation is a CFC when U.S. shareholders together own more than 50% of its vote or value, and only a U.S. person owning at least 10% is a U.S. shareholder. Count only the 10% owners, then test whether their total exceeds 50%. Bear Co.'s 30% and the citizen's 25% make 55%. In the other three, the qualifying owners hold 50%, 44%, and 0%.
+
+</MultipleChoice>
 
 ### The Foreign Tax Credit Limitation {/* #the-foreign-tax-credit-limitation */}
 
@@ -318,6 +477,23 @@ The limitation is computed separately for each category (basket) of income, such
 > - FTC limitation: \$210,000 × \$450,000 / \$1,000,000 = **\$94,500**
 >
 > Bear Co. paid \$120,000 of foreign tax, so it credits \$94,500 and carries the other \$25,500 back 1 year or forward 10. Its net U.S. tax of \$115,500 equals 21% of its U.S.-source income, which is the limitation working as intended.
+
+<MultipleChoice>
+
+Bear Co. has \$2,000,000 of worldwide taxable income and \$420,000 of U.S. tax before credits. Its foreign-source taxable income is \$600,000 in the general category, on which it paid \$180,000 of foreign income tax, and \$100,000 in the passive category, on which it paid \$10,000. Bear Co. has no foreign tax credit carryovers. What is Bear Co.'s foreign tax credit for the year?
+
+- \$126,000
+  > This is the general category credit alone. The \$10,000 of passive category tax is under that category's own \$21,000 limitation, so it is credited too.
+- [o] \$136,000
+  > The general category credit is limited to \$420,000 × \$600,000 / \$2,000,000 = \$126,000, and the passive category's \$10,000 is under its \$21,000 limitation.
+- \$147,000
+  > This uses one limitation for all foreign income, \$420,000 × \$700,000 / \$2,000,000. The limitation is computed separately for each category, so the passive category's unused room cannot absorb general category tax.
+- \$190,000
+  > This credits all of the foreign tax. The credit in each category cannot exceed the U.S. tax on that category's foreign-source income.
+
+Compute the limitation separately for each category. General: \$420,000 × \$600,000 / \$2,000,000 = \$126,000, less than the \$180,000 paid, so \$126,000 is credited and \$54,000 carries back 1 year and forward 10. Passive: \$420,000 × \$100,000 / \$2,000,000 = \$21,000, more than the \$10,000 paid, so all \$10,000 is credited. The credit is \$136,000. Because the categories are kept apart, the low-taxed passive income cannot shelter the high-taxed general income.
+
+</MultipleChoice>
 
 ---
 

@@ -25,6 +25,23 @@ Two kinds of basis run through every partnership question. **Outside basis** is 
 
 Apply the increases first, then distributions, then losses. Basis can never go below zero. A loss that exceeds basis is suspended and carried forward until the partner has basis again.
 
+<MultipleChoice>
+
+At the start of 2026, Jamie's outside basis in Grizzly Partners LP is \$40,000. For 2026, Jamie's distributive share includes a \$60,000 ordinary loss and \$5,000 of tax-exempt interest. Grizzly distributes \$10,000 of cash to Jamie during the year, and Jamie's share of Grizzly's liabilities decreases by \$10,000. What amount of the ordinary loss can Jamie deduct for 2026, before the at-risk and passive activity limits?
+
+- [o] \$25,000
+  > Basis is \$40,000 + \$5,000 of tax-exempt income - \$10,000 of cash - \$10,000 deemed distribution from the lower liability share, leaving \$25,000 for the loss.
+- \$35,000
+  > This leaves out the \$10,000 decrease in Jamie's share of liabilities. A decrease is treated as a cash distribution and reduces basis.
+- \$45,000
+  > This deducts the loss before the distributions. Distributions reduce basis before losses, so the loss is limited to the basis left after them.
+- \$60,000
+  > This deducts the whole loss. A partner's loss is limited to outside basis; the \$35,000 excess is suspended until Jamie has basis again.
+
+Start with the increases: \$40,000 + \$5,000 of tax-exempt interest = \$45,000. Then subtract the distributions, the \$10,000 of cash and the \$10,000 decrease in Jamie's share of liabilities, which is treated as cash: \$25,000. The loss comes last and is limited to that basis, so Jamie deducts \$25,000, Jamie's basis falls to zero, and \$35,000 of the loss is suspended.
+
+</MultipleChoice>
+
 ### Contributions of Property (§721) {/* #contributions-of-property-721 */}
 
 Contributing property to a partnership in exchange for an interest is generally tax-free to the partner and the partnership. Unlike a corporate formation, there is no control requirement.
@@ -49,6 +66,25 @@ Contributing mortgaged property has two effects at once. The partner is relieved
 >
 > Jordan's net relief of \$45,000 is less than his \$120,000 basis, so he recognizes no gain. Kodiak's basis in the land is \$120,000. If Jordan's basis in the land had been only \$30,000 instead, his net relief of \$45,000 would exceed that basis by \$15,000: he would recognize \$15,000 of gain (treated as gain from selling a partnership interest), and his outside basis would be zero.
 
+The other partners' bases move too. The contributed debt is now a partnership liability, and each other partner's share of it increases that partner's outside basis as if the partner had contributed that much cash.
+
+<MultipleChoice>
+
+Alex and Blake form Kodiak Partners as equal partners. Alex contributes land with an adjusted basis of \$50,000 and an FMV of \$250,000, subject to a \$150,000 recourse mortgage that the partnership assumes. Blake contributes \$100,000 of cash. Alex and Blake bear the economic risk of loss on the mortgage equally. What gain does Alex recognize, and what is Blake's outside basis, respectively?
+
+- \$0; \$100,000
+  > This ignores the mortgage on both sides. Alex's net relief of \$75,000 exceeds his \$50,000 basis, and Blake's \$75,000 share of the mortgage increases his basis.
+- \$0; \$175,000
+  > This treats a §721 contribution as always tax-free. Gain results when the net relief from liabilities exceeds the contributing partner's basis.
+- \$25,000; \$100,000
+  > This gets Alex's gain right but leaves out Blake's \$75,000 share of the assumed mortgage, which is treated as a cash contribution by Blake.
+- [o] \$25,000; \$175,000
+  > Alex's net relief of \$150,000 - \$75,000 = \$75,000 exceeds his \$50,000 basis by \$25,000. Blake's basis is his \$100,000 cash plus his \$75,000 share of the mortgage.
+
+Alex is relieved of the \$150,000 mortgage but takes on a \$75,000 share of it as a partnership liability, a net deemed distribution of \$75,000. That exceeds his \$50,000 basis in the land, so he recognizes \$25,000 of gain and his outside basis is zero. Blake's share of the mortgage, \$75,000, is a deemed cash contribution, so his outside basis is \$100,000 + \$75,000 = \$175,000.
+
+</MultipleChoice>
+
 ### Partnership Liabilities and Partner Loans {/* #partnership-liabilities-and-partner-loans */}
 
 A partner's outside basis includes a share of the partnership's debts. This is the main reason partners can often deduct more loss than S corporation shareholders. How a debt is shared depends on who bears the risk of repaying it:
@@ -69,6 +105,23 @@ When a partner lends money to the partnership, the partnership has a liability t
 > | Nonrecourse mortgage (50% each) | \$100,000 | \$100,000 |
 > | Loan from Sarah | \$0 | \$40,000 |
 > | **Increase in outside basis** | **\$200,000** | **\$140,000** |
+
+<MultipleChoice>
+
+Sarah is a limited partner with a 40% share of the profits and losses of Grizzly Partners LP; Jamie, the general partner, has the other 60%. During the year, Grizzly takes on three liabilities: a \$100,000 recourse bank loan, for which Jamie alone bears the economic risk of loss; a \$50,000 nonrecourse note to the seller of equipment, which is not qualified nonrecourse financing; and a \$200,000 nonrecourse bank mortgage on its office building, which is qualified nonrecourse financing. By what amounts do these liabilities increase Sarah's outside basis and her amount at risk, respectively?
+
+- \$80,000; \$80,000
+  > This leaves the seller note out of basis. Every nonrecourse liability is shared by profit ratios for basis; only the at-risk amount excludes the seller note.
+- [o] \$100,000; \$80,000
+  > Sarah's basis includes 40% of both nonrecourse liabilities, \$100,000. Only her share of the qualified nonrecourse financing, \$80,000, also increases her amount at risk.
+- \$100,000; \$100,000
+  > This treats all nonrecourse debt as at risk. Only qualified nonrecourse financing on real estate increases a partner's amount at risk.
+- \$140,000; \$80,000
+  > This gives Sarah 40% of the recourse loan. A recourse liability goes to the partner who bears the economic risk of loss, here Jamie alone.
+
+The recourse loan is allocated entirely to Jamie, who bears its risk of loss. The two nonrecourse liabilities are shared by profit ratios, so Sarah's outside basis increases by 40% × (\$50,000 + \$200,000) = \$100,000. For the at-risk rules, nonrecourse debt counts only if it is qualified nonrecourse financing, so her amount at risk increases by 40% × \$200,000 = \$80,000.
+
+</MultipleChoice>
 
 ### Reviewing a Basis Schedule {/* #reviewing-a-basis-schedule */}
 
@@ -92,6 +145,32 @@ A partnership cannot simply pick its tax year. It must use the first of these th
 
 A partnership can use a different year only if it shows a business purpose (such as a natural business year, where at least 25% of gross receipts fall in the last 2 months) or makes a **§444 election**. A §444 election allows a year with no more than 3 months of deferral, and the partnership must make a required payment that roughly offsets the deferral benefit.
 
+<MultipleChoice>
+
+Kodiak Partners' partners and their tax years are shown below. Each partner's share of profits equals its share of capital.
+
+| Partner | Share of profits and capital | Tax year ends |
+|---|---:|---|
+| Polar Inc. | 25% | June 30 |
+| Panda Industries | 25% | June 30 |
+| Sloth Security Inc. | 4% | September 30 |
+| 46 individuals, 1% each | 46% | December 31 |
+
+Kodiak has no business purpose for a different year and makes no §444 election. Which tax year must Kodiak use, and under which test?
+
+- December 31, under the majority interest test
+  > The individuals own only 46%, not more than 50%. That most partners by number use the calendar year does not matter; the tests look at interests.
+- June 30, under the majority interest test
+  > Polar and Panda together own exactly 50%. The majority interest test needs more than 50%, so it does not apply.
+- December 31, under the least aggregate deferral test
+  > Least aggregate deferral applies only when the first two tests fail. Here the principal partners test sets the year.
+- [o] June 30, under the principal partners test
+  > No group with the same year owns more than 50%, so the next test applies. The only 5% partners, Polar and Panda, both use June 30.
+
+The tests apply in order. Majority interest: no group of partners with the same tax year owns more than 50% of profits and capital (June 30 partners own 50%, calendar-year partners 46%). Principal partners: the partners owning 5% or more are Polar and Panda, and both use June 30, so Kodiak must use a June 30 year. Least aggregate deferral is never reached.
+
+</MultipleChoice>
+
 ### Optional Basis Adjustment (§754) {/* #optional-basis-adjustment-754 */}
 
 When a partnership interest changes hands, the buyer's outside basis reflects the price paid, but the partnership's inside basis does not change. Without an adjustment, the buyer can be taxed on gain that the buyer effectively paid for. A **§754 election** fixes this mismatch:
@@ -102,6 +181,23 @@ When a partnership interest changes hands, the buyer's outside basis reflects th
 | **Distribution of property** | **§734(b)** | Inside basis of the partnership's **remaining** property is adjusted |
 
 Once made, the election applies to all later transfers and distributions until the IRS consents to revoke it. Even without an election, the adjustment is **mandatory** when the partnership has a **substantial built-in loss** at the time of a transfer (inside basis exceeds the FMV of its property by more than \$250,000) or a **substantial basis reduction** on a distribution. The §743(b) calculation appears under Ownership Changes below.
+
+<MultipleChoice>
+
+Kodiak Partners has no §754 election in effect and no liabilities. Its assets have a total inside basis of \$1,500,000 and a total FMV of \$1,100,000. Pat buys a 25% interest from an existing partner for \$275,000 of cash. What is Pat's §743(b) basis adjustment?
+
+- (\$400,000)
+  > This is the partnership's whole built-in loss. The adjustment reflects only Pat's share: his outside basis less his share of inside basis.
+- [o] (\$100,000)
+  > Inside basis exceeds FMV by \$400,000, more than \$250,000, so the adjustment is mandatory: \$275,000 - 25% × \$1,500,000.
+- \$0
+  > This assumes no adjustment without a §754 election. A substantial built-in loss, more than \$250,000 here, makes the adjustment mandatory.
+- \$100,000
+  > This gets the direction backward. Pat's outside basis is less than his share of inside basis, so the adjustment reduces his basis in the assets.
+
+Without a §754 election, a §743(b) adjustment is still required when the partnership has a substantial built-in loss at the time of the transfer, meaning its inside basis exceeds the FMV of its property by more than \$250,000. Kodiak's is \$400,000. Pat's adjustment is his \$275,000 outside basis minus his 25% share of inside basis, \$375,000, or a \$100,000 decrease. The rule keeps Pat from deducting a loss that arose before he bought in.
+
+</MultipleChoice>
 
 ### Other Elections {/* #other-elections */}
 
@@ -160,6 +256,23 @@ Contributed property often has a built-in gain or loss: a difference between its
 
 The planning side of §704(c), including the 7-year anti-mixing-bowl rules, is in [Tax Planning for Partnerships](../entity-tax-planning/tax-planning-for-partnerships.md).
 
+<MultipleChoice>
+
+Alex, a real estate dealer, and Blake form Kodiak Partners as equal partners. Alex contributes lots he held for sale to customers (basis \$40,000, FMV \$100,000), and Blake contributes \$100,000 of cash. Kodiak holds the lots as an investment and, three years later, sells them to an unrelated buyer for \$120,000. Kodiak uses the traditional method under §704(c). What amount of gain is allocated to Alex, and what is its character?
+
+- \$40,000 of ordinary income
+  > This splits the whole \$80,000 gain equally. Under §704(c), the \$60,000 built-in gain at contribution goes to Alex first; only the later \$20,000 is shared.
+- \$70,000 of capital gain
+  > This uses Kodiak's investment purpose for character. The lots were inventory in Alex's hands, so gain on a sale within 5 years of the contribution is ordinary under §724.
+- [o] \$70,000 of ordinary income
+  > Alex is allocated the \$60,000 built-in gain plus half of the \$20,000 of later appreciation, and §724 keeps the gain ordinary because the sale is within 5 years.
+- \$80,000 of ordinary income
+  > This gives Alex the entire gain. Only the built-in gain at contribution must go to him; the \$20,000 of appreciation while Kodiak held the lots is shared equally.
+
+Kodiak's gain is \$120,000 - \$40,000 = \$80,000. Section 704(c) allocates the \$60,000 of built-in gain at contribution (\$100,000 - \$40,000) to Alex, and the remaining \$20,000 is split equally, so Alex is allocated \$70,000 and Blake \$10,000. Because the lots were inventory in Alex's hands and Kodiak sold them within 5 years of the contribution, §724 makes all of the gain ordinary income, Blake's share included.
+
+</MultipleChoice>
+
 ### Nonliquidating Distributions {/* #nonliquidating-distributions */}
 
 A distribution that does not end the partner's interest is almost always tax-free, because the partner simply reduces outside basis.
@@ -172,6 +285,23 @@ A distribution that does not end the partner's interest is almost always tax-fre
 The partnership recognizes no gain or loss. If the partner's remaining outside basis is too small to cover several distributed properties, it is assigned first to unrealized receivables and inventory, then to other property.
 
 > **Example:** Sarah's outside basis in Grizzly Partners LP is \$50,000. The partnership distributes \$20,000 cash and equipment with an inside basis of \$40,000 (FMV \$55,000). The cash reduces her basis to \$30,000. Her basis in the equipment is the lesser of \$40,000 or \$30,000, so it is **\$30,000**, and her outside basis falls to **zero**. She recognizes no gain.
+
+<MultipleChoice>
+
+Sarah's outside basis in Grizzly Partners LP is \$40,000. In a nonliquidating distribution, Grizzly distributes to her \$25,000 of cash and land with an inside basis of \$30,000 and an FMV of \$50,000. On the same day, Grizzly uses other cash to pay off a \$50,000 nonrecourse bank loan, which reduces Sarah's share of its liabilities by \$20,000. Grizzly has no income, gain, loss, or deduction for the year. What gain does Sarah recognize, and what is her basis in the land, respectively?
+
+- \$0; \$0
+  > This assigns the land the right basis but treats the excess cash as tax-free. Cash, including a decrease in liabilities, in excess of outside basis is gain.
+- \$0; \$15,000
+  > This leaves out the \$20,000 decrease in Sarah's share of liabilities, which is treated as a cash distribution.
+- \$5,000; \$30,000
+  > This carries over Grizzly's inside basis in the land. A partner's basis in distributed property cannot exceed her outside basis remaining after cash, here zero.
+- [o] \$5,000; \$0
+  > The \$25,000 of cash and \$20,000 deemed cash distribution exceed her \$40,000 basis by \$5,000, which is gain, and no basis remains for the land.
+
+The decrease in Sarah's share of Grizzly's liabilities is treated as a distribution of \$20,000 of cash, so she receives \$45,000 of cash in all against a \$40,000 basis. The \$5,000 excess is gain. Cash comes out of basis before property, so her outside basis is zero when the land is distributed, and the land takes the lesser of Grizzly's \$30,000 basis or her remaining \$0. Her basis in the land is \$0.
+
+</MultipleChoice>
 
 ### Liquidating Distributions {/* #liquidating-distributions */}
 
@@ -215,6 +345,25 @@ A partner might try to sell property to the partnership tax-free by "contributin
 When a partner sells an interest during the year, the year's income must be split between the seller and the buyer. The default is the **interim closing of the books** method, which allocates actual results before and after the sale. The partners may agree to use the **proration** method instead, which spreads the full year's results evenly by day.
 
 > **Example:** Sam sells his 25% interest in Kodiak Partners to Pat on September 30. Kodiak earns \$80,000 in the first 9 months and \$40,000 in the last 3 months. Under an interim closing, Sam is allocated 25% × \$80,000 = **\$20,000** and Pat is allocated 25% × \$40,000 = **\$10,000**. Under proration, the \$30,000 annual share would be split by days: about \$22,438 to Sam (273 days) and \$7,562 to Pat (92 days).
+
+The partnership's tax year closes for the seller on the date of the sale, and the income allocated to the seller for the part of the year before the sale increases the seller's outside basis before the gain on the sale is figured. The buyer's outside basis starts at the price paid plus the buyer's share of partnership liabilities, and the buyer's share of income after the sale increases it.
+
+<MultipleChoice>
+
+On June 30, 2026, Sam sells his 25% interest in Kodiak Partners to Pat for \$80,000 of cash. Sam's outside basis on January 1, 2026, was \$50,000, and he received no distributions in 2026. Kodiak has no liabilities and no unrealized receivables or inventory. It earns \$60,000 of ordinary income from January 1 through June 30 and \$40,000 from July 1 through December 31, and the partners do not agree to use the proration method. What gain does Sam recognize on the sale?
+
+- \$5,000
+  > This adds Sam's 25% share of the full year's \$100,000 of income to his basis. Under an interim closing, he is allocated only the income earned through June 30.
+- [o] \$15,000
+  > Sam's basis rises by 25% × \$60,000 = \$15,000 of income through June 30, to \$65,000, and \$80,000 - \$65,000 = \$15,000.
+- \$20,000
+  > This allocates Sam the income from July through December. Under an interim closing, the seller gets the results before the sale and the buyer the results after it.
+- \$30,000
+  > This uses Sam's January 1 basis. The income allocated to him for the part of the year before the sale increases his basis first.
+
+With no agreement to prorate, the interim closing method applies. Sam is allocated 25% × \$60,000 = \$15,000 of ordinary income for January through June, and that income raises his outside basis from \$50,000 to \$65,000. His capital gain on the sale is \$80,000 - \$65,000 = \$15,000; with no hot assets, none of it is ordinary under §751. Pat is allocated 25% × \$40,000 = \$10,000 for the rest of the year.
+
+</MultipleChoice>
 
 ### The Seller's Gain or Loss {/* #the-sellers-gain-or-loss */}
 
