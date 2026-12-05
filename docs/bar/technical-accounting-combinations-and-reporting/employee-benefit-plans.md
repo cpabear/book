@@ -39,6 +39,23 @@ Items 3 and 4 may be presented as separate statements, combined with the net ass
 
 A defined contribution plan has no benefit obligation to report, because the benefit is simply whatever is in each participant's account.
 
+<MultipleChoice>
+
+Bear Co. sponsors a defined benefit pension plan, and Polar Inc. sponsors a 401(k) plan, which is a defined contribution plan. Which of the following must the Bear Co. plan's financial statements present, as a statement or in the notes, that the Polar Inc. plan's statements do not?
+
+- A statement of net assets available for benefits
+  > Both kinds of plan present a statement of net assets available for benefits, along with a statement of changes in net assets available for benefits.
+- The sponsor's net periodic pension cost for the year
+  > Net periodic pension cost belongs in the sponsor's own financial statements under ASC 715. The plan's statements report on the plan as a separate entity.
+- [o] The actuarial present value of accumulated plan benefits
+  > A defined benefit plan promises a future benefit, so it reports the actuarial present value of accumulated plan benefits and the factors that changed it during the year.
+- A schedule of each participant's individual account balance
+  > Neither plan's statements list individual account balances. In a defined contribution plan, each participant's benefit is simply the account balance, so there is no separate obligation to report.
+
+Both kinds of plan present a statement of net assets available for benefits and a statement of changes in net assets available for benefits. A defined benefit plan also reports its obligation: the actuarial present value of accumulated plan benefits at the beginning or end of the year, and the significant effects of the factors that changed it, presented as separate statements, combined with the other statements, or in the notes. A defined contribution plan has no such obligation, because each participant is entitled only to the balance in his or her account.
+
+</MultipleChoice>
+
 ---
 
 ## Measuring Plan Assets {/* #measuring-plan-assets */}
@@ -116,6 +133,35 @@ This statement explains why net assets changed during the year. It groups activi
 | **Net assets available for benefits, end of year** | **\$17,850,000** |
 
 The ending balance agrees with the statement of net assets: \$16,800,000 + \$4,060,000 - \$3,010,000 = \$17,850,000.
+
+<MultipleChoice>
+
+The Kodiak Corp. Pension Plan, a defined benefit plan, reports the following for Year 2:
+
+| Item | Amount |
+|---|---:|
+| Net assets available for benefits, January 1 | \$30,000,000 |
+| Interest and dividends | 1,200,000 |
+| Net appreciation in fair value of investments (\$1,400,000 of it unrealized) | 2,000,000 |
+| Employer contributions (\$400,000 of it receivable at December 31) | 2,500,000 |
+| Benefits paid to participants | 3,800,000 |
+| Administrative expenses | 300,000 |
+| Increase in the actuarial present value of accumulated plan benefits attributable to benefits accumulated | 1,700,000 |
+
+What amount should the plan report as net assets available for benefits at December 31, Year 2?
+
+- \$29,900,000
+  > This also deducts the \$1,700,000 of benefits accumulated. That increase belongs to the plan's obligation, reported with accumulated plan benefits, not to its net assets.
+- \$30,200,000
+  > This leaves out the \$1,400,000 of unrealized appreciation. Plan investments are reported at fair value, and net appreciation includes unrealized as well as realized gains.
+- \$31,200,000
+  > This leaves out the \$400,000 of employer contributions receivable. Contributions owed to the plan at year-end are plan assets and additions for the year.
+- [o] \$31,600,000
+  > Additions of \$5,700,000 (interest and dividends, net appreciation, and employer contributions) less deductions of \$4,100,000 (benefits and administrative expenses), added to the \$30,000,000 opening balance.
+
+Additions are \$1,200,000 + \$2,000,000 + \$2,500,000 = \$5,700,000, and deductions are \$3,800,000 + \$300,000 = \$4,100,000, so net assets increase by \$1,600,000, to \$31,600,000. The benefits accumulated during the year increase the actuarial present value of accumulated plan benefits, which is reported separately. Comparing the two amounts shows the plan's funded status, but the obligation never reduces net assets available for benefits.
+
+</MultipleChoice>
 
 ---
 

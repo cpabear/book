@@ -136,6 +136,31 @@ Cr. Machinery Inventory[a] 72,000
 
 Interest income then accrues on the whole \$94,425 net investment, so the residual asset grows to \$10,000 by the end of the lease.
 
+<MultipleChoice>
+
+On January 1, Year 1, Grizzly Inc., a dealer, leases equipment to Polar Inc. for four years. The equipment cost Grizzly \$140,000, has a fair value of \$189,097, and has an economic life of six years. Polar pays \$50,000 at the end of each year and returns the equipment at the end of the lease. Grizzly expects the equipment to be worth \$20,000 then, and no one guarantees that amount. Collection is probable, the rate implicit in the lease is 6%, and the lease qualifies as a sales-type lease. Present value factors at 6% for four periods are:
+
+| Factor | Value |
+|---|---:|
+| Present value of \$1 | 0.792094 |
+| Present value of an ordinary annuity of \$1 | 3.465106 |
+| Present value of an annuity due of \$1 | 3.673012 |
+
+What amount should Grizzly report as its net investment in the lease on January 1, Year 1?
+
+- \$173,255
+  > This is only the lease receivable, \$50,000 × 3.465106. The net investment also includes the unguaranteed residual asset, the present value of the \$20,000 Grizzly expects to get back.
+- [o] \$189,097
+  > The lease receivable of \$50,000 × 3.465106 = \$173,255 plus the unguaranteed residual asset of \$20,000 × 0.792094 = \$15,842.
+- \$193,255
+  > This adds the \$20,000 residual at its undiscounted amount. Grizzly gets the equipment back in four years, so the residual is included at its present value, \$15,842.
+- \$200,000
+  > This is the undiscounted total of the four payments. The lease receivable is measured at present value, using the rate implicit in the lease.
+
+The net investment in a sales-type lease is the lease receivable (the present value of the lease payments, including any guaranteed residual) plus the unguaranteed residual asset (the present value of the residual that no one guarantees): \$173,255 + \$15,842 = \$189,097. It equals fair value here because the implicit rate is the rate that discounts the payments and the residual to the equipment's fair value. The \$140,000 cost does not affect the net investment, but it sets the selling profit: revenue of \$173,255 less cost of goods sold of \$140,000 - \$15,842 = \$124,158, or \$49,097.
+
+</MultipleChoice>
+
 ---
 
 ## Direct Financing Leases {/* #direct-financing-leases */}
@@ -300,6 +325,31 @@ If the sale price or the lease payments are not at market, the seller-lessee adj
 
 Always compare the sale price with fair value before computing the gain.
 
+<MultipleChoice>
+
+On January 1, Year 1, Panda Industries sells a warehouse with a carrying amount of \$700,000 to Kodiak Partners for \$1,100,000 and leases it back for five years at \$70,000 a year. The warehouse's fair value is \$1,000,000, and its remaining useful life is 25 years. Kodiak obtains title, Panda has no option to repurchase the warehouse, and the leaseback is an operating lease. What amount of gain on the sale should Panda recognize in Year 1?
+
+- \$0
+  > No gain is recognized only in a failed sale, which arises when the leaseback is a finance lease or the seller-lessee has a disqualifying repurchase option. Neither applies here, so the transfer is a sale.
+- \$80,000
+  > This defers the \$400,000 gain and recognizes one-fifth of it in each year of the leaseback, as the superseded lease standard did. Under ASC 842, the gain on a qualifying sale is recognized in full at the sale, measured from fair value.
+- [o] \$300,000
+  > The gain is measured from the warehouse's \$1,000,000 fair value: \$1,000,000 - \$700,000. The \$100,000 Panda received above fair value is additional financing from Kodiak.
+- \$400,000
+  > This uses the \$1,100,000 sale price. Because the price is \$100,000 above fair value, the excess is financing from Kodiak, recorded as a financial liability, not as part of the gain.
+
+The transfer is a sale: title passes, Panda has no repurchase option, and the leaseback is an operating lease rather than a finance lease. Because the price exceeds fair value, Panda adjusts so that the gain reflects fair value. The gain is \$1,000,000 - \$700,000 = \$300,000, and the \$100,000 excess is recorded as a financial liability:
+
+```journal
+Jan 1, Year 1
+Dr. Cash[a] 1,100,000
+Cr. Warehouse[a] 700,000
+Cr. Financial Liability[l] 100,000
+Cr. Gain on Sale of Warehouse[g] 300,000
+```
+
+</MultipleChoice>
+
 ### When the Transfer Is Not a Sale {/* #when-the-transfer-is-not-a-sale */}
 
 In a **failed sale and leaseback**, neither party records a sale or purchase. The seller-lessee keeps the asset on its books, keeps depreciating it, and records the cash received as a **financial liability**:
@@ -375,6 +425,29 @@ Cr. Right-of-Use Asset[a] 67,426
 ```
 
 Renewal and termination options are where agreements most often change the answer. Measured over the 7-year noncancelable term alone, this lease would cover only 58% of the machine's life; including the renewal that Bear Co. is reasonably certain to exercise turns it into a finance lease.
+
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. leases a packaging machine, identified by serial number, from Grizzly Inc. The noncancelable term is five years, and Bear can renew for two more years at the same payments; Bear is reasonably certain to renew. Bear pays \$60,000 at the end of each year, of which \$10,000 is for maintenance services that Grizzly provides, plus 1% of the sales of products made on the machine. For this class of equipment, Bear has elected to account for each lease component and its related nonlease components as a single lease component. The machine's economic life is 10 years, the rate implicit in the lease is not readily determinable, and Bear's incremental borrowing rate is 8%. Present value factors at 8% are:
+
+| Factor | 5 periods | 7 periods |
+|---|---:|---:|
+| Present value of an ordinary annuity of \$1 | 3.992710 | 5.206370 |
+
+What amount should Bear report as its lease liability on January 1, Year 1?
+
+- \$199,636
+  > This leaves out both the renewal period and the maintenance. The renewal Bear is reasonably certain to exercise is part of the lease term, and Bear's election makes the maintenance part of the lease payments.
+- \$239,563
+  > This measures the lease over the five-year noncancelable term only. Periods covered by a renewal option the lessee is reasonably certain to exercise are part of the lease term, so the term is seven years.
+- \$260,319
+  > This separates out the \$10,000 of maintenance. Bear elected to combine lease and nonlease components for this class of asset, so the whole \$60,000 fixed payment is a lease payment.
+- [o] \$312,382
+  > The \$60,000 fixed payment, including maintenance under Bear's election, discounted over the seven-year lease term: \$60,000 × 5.206370.
+
+The lease term is the five-year noncancelable period plus the two-year renewal Bear is reasonably certain to exercise, or seven years. Because Bear elected to combine lease and nonlease components, the lease payments are the full \$60,000 a year. The 1% of sales is a variable payment based on performance, not on an index or rate, so it is left out of the liability and expensed as incurred. The liability is \$60,000 × 5.206370 = \$312,382, discounted at the incremental borrowing rate because the implicit rate is not readily determinable. Without the election, the lease payments would be \$50,000 and the liability \$260,319.
+
+</MultipleChoice>
 
 ---
 

@@ -78,6 +78,8 @@ graph LR
 
 Only one party can be the primary beneficiary. Ownership percentages do not decide it, and a small equity holder can be required to consolidate.
 
+The primary beneficiary consolidates all of the VIE's assets and liabilities, not a percentage of them, and presents the other parties' equity in the VIE as a noncontrolling interest. A party that holds a variable interest but is not the primary beneficiary does not consolidate; it discloses the nature of its involvement with the VIE and its maximum exposure to loss.
+
 When the primary beneficiary first consolidates a VIE that is a business, it applies the acquisition method described in [Business Combinations](./business-combinations.md). If the VIE is not a business, the primary beneficiary still measures the VIE's identifiable assets and liabilities and the NCI at fair value, but it recognizes **no goodwill**: any difference is a gain or loss.
 
 Private companies may elect not to apply the VIE guidance to a legal entity when both it and the private company are under common control and certain other conditions are met. Not-for-profit entities and employee benefit plans are outside the VIE guidance altogether.
@@ -101,6 +103,23 @@ Bear Co. consolidates Kodiak even though it owns only 30% of the equity. On the 
 Under ASU 2025-03 (eligible for testing starting January 1, 2027), when a VIE that is a business is acquired mainly by exchanging equity interests, the primary beneficiary is no longer automatically the accounting acquirer. The parties weigh the general factors for identifying the acquirer, so some of these deals become reverse acquisitions. See [Business Combinations](./business-combinations.md).
 
 :::
+
+<MultipleChoice>
+
+Cub Leasing LLC buys equipment and leases it to customers. Its equity at risk is only 4% of its total assets, too little to finance its activities without additional subordinated financial support, so Cub is a variable interest entity. Polar Co. owns 25% of Cub's equity, has made a subordinated loan to Cub equal to 40% of Cub's total assets, and, under a management agreement, decides which equipment Cub buys and to whom it leases it. An unrelated investor owns the other 75% of the equity and has no say over those decisions. How should Polar account for its interest in Cub?
+
+- [o] Consolidate Cub as its primary beneficiary
+  > Polar has the power to direct the activities that most affect Cub's performance (buying and leasing equipment) and is exposed to potentially significant losses through its equity and its subordinated loan. Having both makes it the primary beneficiary.
+- Apply the equity method to its 25% interest
+  > This applies the voting interest model, under which 25% would usually mean significant influence. For a VIE, the VIE model applies instead, and ownership percentages do not decide who consolidates.
+- Disclose its involvement with Cub but not consolidate
+  > Disclosure without consolidation is for a party that holds a variable interest but is not the primary beneficiary. Polar has both the power and the economic exposure, so it consolidates.
+- Consolidate 25% of Cub's assets and liabilities
+  > Consolidation is never proportionate. The primary beneficiary consolidates all of Cub's assets and liabilities and presents the other investor's 75% as a noncontrolling interest.
+
+Because Cub's equity at risk is insufficient, Cub is a VIE, and the VIE model applies rather than the voting interest model. The primary beneficiary is the one party with both the power to direct the activities that most significantly affect the VIE's economic performance and the obligation to absorb losses, or the right to receive benefits, that could be significant to it. Polar directs Cub's purchasing and leasing and is exposed to potentially significant losses through its equity and its subordinated loan, while the 75% investor has no power. Polar therefore consolidates 100% of Cub and reports the other investor's 75% as a noncontrolling interest, even though Polar owns only a quarter of the equity.
+
+</MultipleChoice>
 
 ---
 
@@ -167,6 +186,32 @@ Cr. Gain on Deconsolidation[g] 400,000
 ```
 
 The gain has two parts: \$300,000 on the shares sold (\$900,000 - 60% × \$1,000,000) and \$100,000 from remeasuring the retained 20% (\$300,000 - 20% × \$1,000,000). The contrast with the first example is the exam point: selling shares while keeping control never produces a gain or loss in net income, but losing control is treated as a sale, with the gain or loss in net income.
+
+<MultipleChoice>
+
+Polar Co. owns 75% of Kodiak Corp. On July 1, Year 3, Kodiak's net assets, including goodwill, are carried at \$2,000,000 in Polar's consolidated statements, and the noncontrolling interest is carried at \$500,000. On that date, Polar sells 45% of Kodiak's shares to outside investors for \$1,170,000 in cash. It keeps 30%, which gives it significant influence but not control, and the retained 30% has a fair value of \$780,000. Kodiak has no accumulated other comprehensive income. What amount of gain should Polar report in its Year 3 net income on the transaction?
+
+- \$0
+  > This treats the sale as a transaction between owners, recorded in additional paid-in capital. That treatment applies only when the parent keeps control, and Polar's remaining 30% gives it significant influence, not control.
+- \$180,000
+  > This is only the gain from remeasuring the retained 30% to fair value (\$780,000 - 30% × \$2,000,000). It leaves out the gain on the shares sold.
+- \$270,000
+  > This is only the gain on the shares sold (\$1,170,000 - 45% × \$2,000,000). On a loss of control, the retained investment is remeasured to fair value, and that gain is part of the result too.
+- [o] \$450,000
+  > The cash received, the fair value of the retained 30%, and the carrying amount of the NCI total \$2,450,000, which exceeds Kodiak's \$2,000,000 carrying amount by \$450,000.
+
+Selling 45% takes Polar from 75% to 30%, so it loses control and deconsolidates Kodiak. The gain is (\$1,170,000 + \$780,000 + \$500,000) - \$2,000,000 = \$450,000, reported in net income: \$270,000 on the shares sold and \$180,000 from remeasuring the retained interest. The \$780,000 fair value becomes the starting carrying amount of Polar's equity method investment.
+
+```journal
+Jul 1, Year 3
+Dr. Cash[a] 1,170,000
+Dr. Investment in Kodiak Corp.[a] 780,000
+Dr. Noncontrolling Interest[e] 500,000
+Cr. Net Assets of Kodiak Corp.[a] 2,000,000
+Cr. Gain on Deconsolidation[g] 450,000
+```
+
+</MultipleChoice>
 
 ---
 

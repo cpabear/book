@@ -37,6 +37,23 @@ An **internal service fund** is never required. Management chooses to use one wh
 
 Enterprise funds are subject to the **major fund** test. A fund is major if its assets plus deferred outflows, liabilities plus deferred inflows, revenues, or expenses are at least 10 percent of the enterprise fund total for that element **and** at least 5 percent of the combined governmental and enterprise fund total for the same element. A government may also present any fund it considers particularly important as major. Internal service funds are never major funds.
 
+<MultipleChoice>
+
+Bear City is deciding how to account for four activities. Which of the following must Bear City report in an enterprise fund?
+
+- [o] A parking garage financed by bonds payable solely from its parking fees
+  > Debt secured solely by a pledge of the net revenues from the activity's own fees is one of the three conditions that make an enterprise fund mandatory.
+- A motor pool that bills city departments for the vehicles they use
+  > A motor pool that serves the government's own departments on a cost-reimbursement basis fits an internal service fund, which is never required.
+- A golf course whose fees are set to cover only half of its costs
+  > A golf course charges external users, so it may use an enterprise fund, but fees set to recover only half its costs do not meet the pricing-policy condition, and nothing else here calls for one.
+- A pool financed by general obligation bonds, with fees covering only operating costs
+  > General obligation bonds are backed by the city's full faith and credit, not solely by the pool's fees, and fees that recover only operating costs do not meet the pricing condition, which includes capital costs.
+
+An enterprise fund may be used for any activity that charges fees to external users, and it must be used when (1) the activity's debt is secured solely by its net revenues from fees and charges, (2) laws or regulations require its costs, including capital costs, to be recovered through fees, or (3) its pricing policies set fees to recover its costs, including capital costs. Only the parking garage meets one of these conditions. The motor pool, which serves the city's own departments, would be accounted for in an internal service fund if the city chose to use one.
+
+</MultipleChoice>
+
 ---
 
 ## Measurement Focus and the Three Statements {/* #measurement-focus-and-the-three-statements */}
@@ -178,6 +195,35 @@ During 20X5 the water utility transferred \$150,000 to the General Fund (a payme
 
 Two classifications are worth a second look. **Interest expense** on the revenue bonds is nonoperating because it is a financing expense, even though the bonds paid for the utility's core plant. **Connection fees** that only recover the cost of hooking up a new customer are operating revenue; fees that also help pay for system capacity (often called system development or capital recovery fees) are capital contributions.
 
+<MultipleChoice>
+
+Bear City's airport fund, an enterprise fund, reports the following for Year 2:
+
+| Item | Amount |
+|---|---:|
+| Charges for services | \$6,000,000 |
+| Operating expenses, including \$1,200,000 of depreciation | 5,300,000 |
+| State grant received to keep landing fees lower than they would otherwise be | 400,000 |
+| Transfer in from the General Fund, not restricted for capital | 300,000 |
+| Investment income | 90,000 |
+| Interest expense on revenue bonds | 450,000 |
+| Federal capital grant for a new runway | 1,000,000 |
+
+Under GASB 103, what amount should the airport fund report as operating income (loss) and noncapital subsidies for Year 2?
+
+- \$700,000
+  > This is operating income only (\$6,000,000 - \$5,300,000). The required subtotal adds the noncapital subsidies reported right below operating income.
+- \$1,040,000
+  > This also includes the investment income and interest expense. Investment and financing items are other nonoperating revenues and expenses, reported after this subtotal.
+- \$1,100,000
+  > This adds the state grant but not the transfer in. Under GASB 103, all transfers not restricted for capital are noncapital subsidies, so the transfer belongs in this subtotal too.
+- [o] \$1,400,000
+  > Operating income of \$700,000 plus noncapital subsidies of \$700,000: the state grant (\$400,000) and the transfer in (\$300,000).
+
+Operating income is charges for services less operating expenses, including depreciation: \$6,000,000 - \$5,300,000 = \$700,000. The state grant is a subsidy because the airport gives nothing in return and the grant keeps its fees lower, and the transfer in is a subsidy because GASB 103 treats all other transfers as subsidies. Neither is for capital, so the subtotal is \$700,000 + \$400,000 + \$300,000 = \$1,400,000. Investment income, interest expense, and the capital grant follow as other nonoperating revenues and expenses, for an increase in fund net position of \$2,040,000.
+
+</MultipleChoice>
+
 ---
 
 ## Statement of Cash Flows {/* #statement-of-cash-flows */}
@@ -230,6 +276,37 @@ The four categories move several items to different places than FASB uses. Most 
 | **Cash and cash equivalents, end of year** | **\$2,450,000** |
 
 The ending cash ties to the statement of net position. Significant noncash investing, capital, and financing activities, such as capital assets contributed by developers or acquired through a lease, are disclosed in a separate schedule rather than in the body of the statement.
+
+<MultipleChoice>
+
+Grizzly County's transit fund, an enterprise fund, had the following cash flows in Year 2:
+
+| Cash flow | Amount |
+|---|---:|
+| Proceeds from revenue bonds issued to buy buses | \$3,000,000 |
+| Purchase of buses | (4,200,000) |
+| Federal capital grant received for the buses | 1,500,000 |
+| Principal paid on the revenue bonds | (800,000) |
+| Interest paid on the revenue bonds | (350,000) |
+| Proceeds from the sale of old buses | 50,000 |
+| State operating grant received | 600,000 |
+| Transfer in from the General Fund for operations | 400,000 |
+| Interest received on investments | 120,000 |
+
+What amount should the transit fund report as net cash used by capital and related financing activities?
+
+- \$450,000
+  > This leaves out the \$350,000 of interest paid on the revenue bonds, as FASB's operating classification would. In a proprietary fund, interest on capital-related debt is a capital and related financing cash flow.
+- [o] \$800,000
+  > Bond proceeds (\$3,000,000), the capital grant (\$1,500,000), and the sale proceeds (\$50,000), less the bus purchases (\$4,200,000), principal (\$800,000), and interest (\$350,000).
+- \$850,000
+  > This leaves out the \$50,000 from selling old buses, as if it were an investing inflow under FASB. In a proprietary fund, selling capital assets is a capital and related financing activity.
+- \$2,300,000
+  > This leaves out the \$1,500,000 capital grant. Grants for capital purposes are capital and related financing inflows; only operating grants go to noncapital financing.
+
+GASB's four-category statement puts the cash flows tied to capital assets in capital and related financing activities: debt issued for them, their purchase and sale, capital grants, and the principal and interest paid on the related debt. \$3,000,000 + \$1,500,000 + \$50,000 - \$4,200,000 - \$800,000 - \$350,000 = -\$800,000, so net cash used is \$800,000. The operating grant and the transfer in for operations (\$1,000,000 in total) are noncapital financing inflows, and the interest received (\$120,000) is an investing inflow.
+
+</MultipleChoice>
 
 ### Reconciliation of Operating Income to Operating Cash Flows {/* #reconciliation-of-operating-income-to-operating-cash-flows */}
 

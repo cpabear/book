@@ -49,6 +49,23 @@ graph TD
     style I fill:#d9ead3,stroke:#333
 ```
 
+<MultipleChoice>
+
+Sun Bear GmbH, a German subsidiary of Bear Co., keeps its books in euros. Which of the following facts points to the euro, rather than the U.S. dollar, as Sun Bear's functional currency?
+
+- Its sales prices move with short-term changes in exchange rates
+  > Sales prices that respond to short-term exchange rate changes, as in a worldwide market, point to the parent's currency. A local functional currency goes with prices set by local competition and regulation.
+- It buys most of its components from Bear Co. in the United States
+  > Expenses that are mainly for components from the parent's country point to the parent's currency, and the heavy intercompany activity points the same way.
+- [o] Its labor and material costs are incurred mainly in Germany
+  > Expenses that are mainly local labor, materials, and other local costs point to the local currency, the euro, as the functional currency.
+- Its borrowings come from Bear Co. and are repaid with Bear Co.'s cash
+  > Financing that comes from the parent and needs the parent's cash to service points to the parent's currency as the functional currency.
+
+The functional currency is the currency of the primary economic environment in which the subsidiary operates, judged from indicators about its cash flows, sales prices, sales market, expenses, financing, and intercompany transactions. Local costs are the one fact here that marks Sun Bear as a self-contained local business; the other three tie it to Bear Co. and the dollar. No single indicator decides the question, so management weighs them together.
+
+</MultipleChoice>
+
 ---
 
 ## Translation: The Current Rate Method {/* #translation-the-current-rate-method */}
@@ -109,6 +126,32 @@ Grizzly's Year 2 figures in pounds: total assets £960,000, total liabilities £
 
 The loss makes sense: the pound weakened during the year, so Grizzly's net assets are worth fewer dollars. The dividend line is a small gain because the pounds paid out left the company at \$1.23, before the pound fell to \$1.20.
 
+<MultipleChoice>
+
+Bear Co. owns 100% of Kodiak SA, whose functional currency is the euro. Kodiak began Year 2 with net assets of €600,000, earned net income of €90,000 evenly during the year, and declared and paid dividends of €30,000. Its common stock was issued when the euro was worth \$1.30. Exchange rates for Year 2, in U.S. dollars per euro, were:
+
+| Rate | Dollars per euro |
+|---|---:|
+| January 1, Year 2 | \$1.20 |
+| Weighted average, Year 2 | 1.15 |
+| Dividend declaration and payment date | 1.14 |
+| December 31, Year 2 | 1.10 |
+
+What amount should Bear Co. report as the foreign currency translation loss in other comprehensive income for Year 2?
+
+- \$60,000
+  > This is only the loss on Kodiak's opening net assets, €600,000 × (\$1.10 - \$1.20). The year's income and dividends were also translated at rates that differ from the year-end rate.
+- [o] \$63,300
+  > The \$60,000 loss on opening net assets, plus the loss on income translated at the average rate (€90,000 × \$0.05 = \$4,500), less the gain on dividends paid out at \$1.14 before the euro fell further (€30,000 × \$0.04 = \$1,200).
+- \$64,500
+  > This leaves out the dividends. The €30,000 left Kodiak at \$1.14, above the year-end rate of \$1.10, which reduces the loss by \$1,200.
+- \$66,000
+  > This applies the full year's rate change to ending net assets of €660,000. Only the opening net assets were exposed for the whole year; the income came in at the average rate, and the dividends went out at \$1.14.
+
+Under the current rate method, net assets are translated at the year-end rate, income at the average rate, and dividends at the declaration-date rate, and the translation adjustment is the balancing figure, reported in OCI. Ending net assets are €660,000 × \$1.10 = \$726,000, and opening net assets were €600,000 × \$1.20 = \$720,000. The \$6,000 increase equals net income of €90,000 × \$1.15 = \$103,500, less dividends of €30,000 × \$1.14 = \$34,200, plus the translation adjustment, so the adjustment is \$6,000 - \$103,500 + \$34,200 = a \$63,300 loss. The euro weakened during the year, so a loss is what you should expect. The \$1.30 historical rate for common stock does not change the year's adjustment.
+
+</MultipleChoice>
+
 ---
 
 ## Presenting the Translation Adjustment {/* #presenting-the-translation-adjustment */}
@@ -149,6 +192,23 @@ Suppose Bear Co. owns 80% of Grizzly instead of 100%, its own operations earn \$
 The NCI's comprehensive income is \$19,520 - \$5,200 = \$14,320, which is 20% of Grizzly's \$71,600. Bear Co.'s is \$578,080 - \$20,800 = \$557,280. Note that the full \$26,000 appears in consolidated OCI; the split happens only in the attribution lines below comprehensive income.
 
 On the balance sheet, the AOCI line in Bear Co.'s equity holds only Bear Co.'s 80% of the CTA: a debit of \$44,000 at the start of the year, plus its \$20,800 share of the year's loss, for \$64,800 at year-end. The NCI's 20% (a \$16,200 debit) is not in that line. It is part of the NCI balance, which is 20% × \$672,000 = \$134,400.
+
+<MultipleChoice>
+
+Bear Co. owns 80% of Cub Outfitters Ltd., a U.K. subsidiary whose functional currency is the British pound. For Year 3, Cub's net income translated into dollars is \$250,000, and its translation adjustment is a \$40,000 gain. Bear Co.'s own operations earn net income of \$900,000, excluding anything from Cub. There are no intercompany transactions, goodwill, fair value adjustments, or tax effects. What amount should Bear Co. report as consolidated comprehensive income for Year 3?
+
+- \$1,132,000
+  > This is comprehensive income attributable to Bear Co.: \$1,100,000 of net income plus 80% of the \$40,000 gain. Consolidated comprehensive income also includes the NCI's 20% share of Cub's net income and translation gain.
+- \$1,150,000
+  > This is consolidated net income. Comprehensive income adds other comprehensive income, which includes the translation gain.
+- \$1,182,000
+  > This includes only Bear Co.'s 80% of the translation gain. The full \$40,000 appears in consolidated OCI; the NCI's \$8,000 share is split off only in the attribution lines below comprehensive income.
+- [o] \$1,190,000
+  > Consolidated net income of \$1,150,000 (\$900,000 + \$250,000) plus the full \$40,000 translation gain in OCI.
+
+Consolidated statements combine 100% of the subsidiary, so consolidated net income is \$900,000 + \$250,000 = \$1,150,000, and consolidated OCI includes the whole \$40,000 translation gain, for comprehensive income of \$1,190,000. The attribution lines then split it: the NCI gets 20% × (\$250,000 + \$40,000) = \$58,000, and Bear Co. gets \$1,190,000 - \$58,000 = \$1,132,000.
+
+</MultipleChoice>
 
 ---
 
@@ -251,6 +311,32 @@ $$
 $$
 
 Ending retained earnings are \$297,500 + \$105,000 = \$402,500, and total equity is \$350,000 + \$402,500 = \$752,500. The gain makes sense: Panda owes more pesos (MXN 7,500,000 of monetary liabilities) than it holds (MXN 5,000,000 of monetary assets), and the peso weakened (the year-end rate of \$0.055 is below the average of \$0.058), so its net peso debt now costs fewer dollars.
+
+<MultipleChoice>
+
+Sloth SARL, a French subsidiary of Bear Co., keeps its books in euros, but its functional currency is the U.S. dollar. At December 31, Year 2, Sloth reports the following assets, along with accounts payable of €120,000:
+
+| Asset | Euros | Rate when acquired |
+|---|---:|---:|
+| Cash | €100,000 | |
+| Accounts receivable | 200,000 | |
+| Inventory, at cost | 150,000 | \$1.15 |
+| Equipment, net | 500,000 | 1.05 |
+
+The exchange rate is \$1.20 per euro at December 31, Year 2, and the weighted average for Year 2 is \$1.18. What amount should Sloth report as total assets in its statements remeasured into dollars?
+
+- [o] \$1,057,500
+  > Cash and receivables are monetary, so they take the current rate (€300,000 × \$1.20 = \$360,000); inventory (\$172,500) and equipment (\$525,000) keep their historical rates.
+- \$1,065,000
+  > This remeasures inventory at the current rate, as if it were monetary. Inventory carried at cost is nonmonetary, so it keeps the \$1.15 rate from when it was bought.
+- \$1,121,000
+  > This uses the weighted-average rate for every asset. The average rate is for revenues and most expenses, not for balance sheet items.
+- \$1,140,000
+  > This translates every asset at the current rate, which is the current rate method for a subsidiary whose functional currency is the euro. Sloth's functional currency is the dollar, so its statements are remeasured under the temporal method.
+
+The temporal method produces the dollar amounts Sloth would have reported had it kept its books in dollars. Monetary items take the current rate: (€100,000 + €200,000) × \$1.20 = \$360,000. Nonmonetary items keep their historical rates: inventory of €150,000 × \$1.15 = \$172,500 and equipment of €500,000 × \$1.05 = \$525,000. Total assets are \$1,057,500. The accounts payable do not affect total assets, and the remeasurement gain or loss that balances the statements goes to net income.
+
+</MultipleChoice>
 
 ---
 

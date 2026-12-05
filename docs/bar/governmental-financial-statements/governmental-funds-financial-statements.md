@@ -53,6 +53,25 @@ Under modified accrual, revenues are recognized when they are both **measurable*
 
 Amounts that are receivable but not yet available are reported as **deferred inflows of resources (unavailable revenue)**. They become revenue in the period they become available.
 
+For example, Bear City levies \$4,000,000 of property taxes for Year 2 and expects \$80,000 of them to be uncollectible. It collects \$3,500,000 during Year 2 and \$250,000 in the first 60 days of Year 3, and it expects to collect the other \$170,000 it considers collectible later in Year 3. Its general fund reports Year 2 property tax revenue of \$3,750,000, the amount collected during the year or within 60 days after it. That \$170,000 is a receivable offset by a deferred inflow of resources, and it becomes revenue in Year 3, when it becomes available. The government-wide statements, on the full accrual basis, report the whole levy net of the allowance, \$3,920,000, as Year 2 revenue.
+
+<MultipleChoice>
+
+Grizzly County levies property taxes of \$10,000,000 for its fiscal year ended December 31, Year 2, and expects \$200,000 of the levy to be uncollectible. It collects \$8,500,000 during Year 2 and \$700,000 in the first 60 days of Year 3, and it expects to collect the other \$600,000 it considers collectible later in Year 3. What amount should Grizzly County report as property tax revenue for Year 2 in its general fund?
+
+- \$8,500,000
+  > This is the cash collected during Year 2. Modified accrual also recognizes the year's taxes collected soon enough after year-end, within 60 days, to pay the year's liabilities.
+- [o] \$9,200,000
+  > Property taxes levied for Year 2 and collected during the year (\$8,500,000) or within 60 days after it (\$700,000) are available, so they are Year 2 revenue.
+- \$9,800,000
+  > This is the levy net of the allowance, the full accrual amount reported in the government-wide statements. In the general fund, the \$600,000 expected after the 60-day period is not available, so it is a deferred inflow of resources.
+- \$10,000,000
+  > This is the gross levy. Even on the full accrual basis, the \$200,000 expected to be uncollectible is not revenue.
+
+Under modified accrual, revenue must be measurable and available. For property taxes, available means collected during the year or within 60 days after it. Year 2 revenue is \$8,500,000 + \$700,000 = \$9,200,000. The \$600,000 expected later in Year 3 is reported as a receivable offset by a deferred inflow of resources (unavailable revenue), and it becomes revenue in the period it becomes available.
+
+</MultipleChoice>
+
 ### Expenditure Recognition {/* #expenditure-recognition */}
 
 Expenditures are generally recognized when the fund liability is incurred. The important exceptions involve long-term obligations, which are recognized only as they come due for payment from current resources:
@@ -116,6 +135,32 @@ GASB 54 classifies fund balance by how tightly its use is constrained:
 | **Committed** | Constrained by formal action of the government's highest decision-making authority, such as an ordinance; only the same kind of action can remove the constraint |
 | **Assigned** | Intended for a specific purpose by the governing body or an official it has delegated that authority to. In governmental funds other than the general fund, any remaining positive balance that is not restricted or committed is assigned |
 | **Unassigned** | The residual. Only the general fund reports a positive unassigned balance; another governmental fund reports negative unassigned fund balance if it has a deficit |
+
+<MultipleChoice>
+
+At December 31, Year 2, Bear City's general fund reports total fund balance of \$5,000,000, which includes the following:
+
+| Item | Amount |
+|---|---:|
+| Supplies inventories | \$200,000 |
+| Unspent state grant that the grantor restricted to public safety | 600,000 |
+| Amount the city council, its highest decision-making authority, set aside by ordinance for a new park | 900,000 |
+| Amount the finance director, under authority delegated by the council, intends to spend on computer upgrades | 300,000 |
+
+What amount should Bear City report as unassigned fund balance in its general fund?
+
+- [o] \$3,000,000
+  > Total fund balance of \$5,000,000 less the nonspendable inventories (\$200,000), the restricted grant (\$600,000), the committed park amount (\$900,000), and the assigned computer amount (\$300,000).
+- \$3,200,000
+  > This leaves the inventories in unassigned. Inventories are not in spendable form, so that part of fund balance is nonspendable.
+- \$3,300,000
+  > This leaves the finance director's amount in unassigned. An official to whom the governing body has delegated the authority can assign fund balance to a purpose without formal action by the council.
+- \$3,900,000
+  > This leaves the park amount in unassigned. An ordinance of the highest decision-making authority commits fund balance, and only another ordinance can remove the constraint.
+
+The general fund classifies fund balance from most to least constrained: nonspendable (\$200,000 of inventories), restricted by an external grantor (\$600,000), committed by ordinance (\$900,000), and assigned by a delegated official (\$300,000). The residual, \$5,000,000 - \$2,000,000 = \$3,000,000, is unassigned. Only the general fund reports a positive unassigned balance.
+
+</MultipleChoice>
 
 ### Example: Bear City Governmental Funds Balance Sheet {/* #example-bear-city-governmental-funds-balance-sheet */}
 
@@ -242,6 +287,32 @@ flowchart TD
 ```
 
 Nonmajor funds appear in a **single aggregated column**, usually labeled "Other Governmental Funds" or "Nonmajor Governmental Funds." Detail for each nonmajor fund is presented in **combining statements**, which are supplementary information, not part of the basic financial statements.
+
+<MultipleChoice>
+
+Bear City's Library Fund is a special revenue fund. For Year 2, the Library Fund and Bear City's fund totals are:
+
+| Element | Library Fund | All governmental funds | All governmental and enterprise funds |
+|---|---:|---:|---:|
+| Revenues | \$4,400,000 | \$40,000,000 | \$100,000,000 |
+| Expenditures or expenses | 3,500,000 | 38,000,000 | 94,000,000 |
+| Assets and deferred outflows | 3,000,000 | 35,000,000 | 55,000,000 |
+| Liabilities and deferred inflows | 400,000 | 9,000,000 | 30,000,000 |
+
+Management has not chosen to report the Library Fund as major because of its importance to users. How should Bear City report the Library Fund in its governmental fund financial statements?
+
+- In its own column, because its revenues exceed 10% of governmental fund revenues
+  > Revenues of 11% pass the 10% test, but the same element must also be at least 5% of governmental and enterprise fund revenues, and 4.4% is not.
+- In its own column, because its revenues pass the 10% test and its assets the 5% test
+  > Both tests must be met by the same element. Revenues pass only the 10% test, and assets pass only the 5% test (5.5% of the combined total, but 8.6% of governmental fund assets).
+- [o] In the nonmajor column, because no single element passes both size tests
+  > Revenues pass only the 10% test, assets pass only the 5% test, and expenditures and liabilities pass neither, so the Library Fund is nonmajor.
+- In the nonmajor column, because only the general fund can be a major fund
+  > The general fund is always major, but any other governmental fund is major when one element passes both size tests or when management chooses to report it as major.
+
+A governmental fund other than the general fund is major when the same element (assets and deferred outflows, liabilities and deferred inflows, revenues, or expenditures) is at least 10% of the total for all governmental funds and at least 5% of the total for all governmental and enterprise funds. The Library Fund's revenues are 11% and 4.4% of those totals, its expenditures 9.2% and 3.7%, its assets 8.6% and 5.5%, and its liabilities 4.4% and 1.3%. No element passes both tests, so the fund goes in the nonmajor column, with its own detail in the combining statements.
+
+</MultipleChoice>
 
 ---
 

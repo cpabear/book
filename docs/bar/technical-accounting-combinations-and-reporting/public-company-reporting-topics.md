@@ -35,6 +35,23 @@ A smaller reporting company, under Article 8, may present two years of each of t
 
 Several related SEC topics are tested in FAR rather than here: the purpose and contents of Forms 10-K, 10-Q, and 8-K, filer categories and deadlines, interim reporting under ASC 270 (including ASU 2025-11, eligible for testing January 1, 2028), and earnings per share. See the FAR [Public Company Reporting (SEC, EPS)](../../far/specialized-reporting/public-company-reporting.md) chapter.
 
+<MultipleChoice>
+
+Bear Co., a large accelerated filer that is not a smaller reporting company, files its annual report on Form 10-K for the fiscal year ended December 31, Year 3. Under Regulation S-X, which of the following financial statements must the filing include?
+
+- [o] Balance sheets at two year-ends; income statements for three years
+  > Regulation S-X requires balance sheets as of the end of the two most recent fiscal years and statements of income, comprehensive income, cash flows, and changes in equity for each of the three most recent fiscal years.
+- Balance sheets at three year-ends; income statements for three years
+  > This gives the balance sheets the same three-year span as the other statements. Regulation S-X requires balance sheets for only the two most recent year-ends.
+- Balance sheets at two year-ends; income statements for two years
+  > Two years of each statement is the relief Article 8 gives a smaller reporting company. Bear is not one, so it presents three years of income statements.
+- Balance sheets at three year-ends; income statements for five years
+  > Five years echoes the selected financial data table that Regulation S-K Item 301 once required. The SEC eliminated that item, and it never set the periods of the financial statements.
+
+A company that is not a smaller reporting company includes in its annual filing balance sheets as of the end of Years 2 and 3 and statements of income, comprehensive income, cash flows, and changes in stockholders' equity for Years 1, 2, and 3. Its status as a large accelerated filer affects its filing deadline, not the periods presented.
+
+</MultipleChoice>
+
 ---
 
 ## Regulation S-K: Everything Around the Financial Statements {/* #regulation-s-k-everything-around-the-financial-statements */}
@@ -175,6 +192,34 @@ The three thresholds are:
 Segments A through D are reportable, and E goes in "all other." The 75% check is met: the four reportable segments have \$950,000 of the \$1,000,000 of external revenue, or 95%.
 
 The most common mistake on this test is to compare each segment with 10% of **net** profit. The comparison base is the larger of total profits or total losses, each taken separately.
+
+<MultipleChoice>
+
+Polar Inc. has six operating segments. Their profit or loss for Year 2, as reported to the chief operating decision maker, is:
+
+| Segment | Profit (loss) |
+|---|---:|
+| Software | \$400,000 |
+| Hardware | 200,000 |
+| Services | (500,000) |
+| Cloud | 80,000 |
+| Training | (60,000) |
+| Licensing | 20,000 |
+
+Under the profit or loss test, a segment is reportable if the absolute amount of its profit or loss is at least what amount?
+
+- \$14,000
+  > This is 10% of the net combined result of \$140,000. The test never uses the net amount; it uses the greater of total profits or total losses, each taken separately.
+- \$56,000
+  > This is 10% of the combined losses of \$560,000. The base is the greater of combined profits and combined losses, and the profits, \$700,000, are greater.
+- [o] \$70,000
+  > The profitable segments earned \$700,000 in total, and the loss segments lost \$560,000. The greater is \$700,000, and 10% of it is \$70,000.
+- \$126,000
+  > This is 10% of the sum of all six absolute amounts, \$1,260,000. The test uses the greater of total profits or total losses, not their sum.
+
+The profit or loss test compares the absolute amount of each segment's result with 10% of the greater, in absolute amount, of the combined profit of all segments that reported a profit or the combined loss of all segments that reported a loss. Combined profits are \$400,000 + \$200,000 + \$80,000 + \$20,000 = \$700,000, and combined losses are \$500,000 + \$60,000 = \$560,000, so the threshold is \$70,000. Software, Hardware, Services, and Cloud meet it. Training and Licensing do not, though either could still be reportable under the revenue or assets test.
+
+</MultipleChoice>
 
 ---
 

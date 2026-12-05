@@ -102,6 +102,23 @@ $$
 
 If bond proceeds have not yet been spent on capital assets, the debt related to them does not reduce net investment in capital assets. Only debt whose proceeds have been spent on capital assets does.
 
+<MultipleChoice>
+
+At December 31, Year 2, the governmental activities of Grizzly County report capital assets of \$50,000,000, with accumulated depreciation of \$18,000,000. General obligation bonds of \$20,000,000 were issued to build capital assets, and \$4,000,000 of their proceeds is still unspent. Governmental activities also report compensated absences of \$1,500,000 and a net pension liability of \$9,000,000. What amount should Grizzly County report as net investment in capital assets for governmental activities?
+
+- \$12,000,000
+  > This subtracts all \$20,000,000 of bonds. Debt whose proceeds are still unspent has not yet been invested in capital assets, so it is left out of this component.
+- [o] \$16,000,000
+  > Net capital assets of \$32,000,000 less the \$16,000,000 of bonds whose proceeds have been spent on capital assets.
+- \$20,000,000
+  > This subtracts only the \$16,000,000 of debt whose proceeds were spent and then also adds the \$4,000,000 of unspent proceeds, counting the unspent amount twice.
+- \$34,000,000
+  > This starts from capital assets at cost and ignores accumulated depreciation. The component uses capital assets net of depreciation.
+
+Net investment in capital assets is capital assets net of accumulated depreciation, less the outstanding debt used to acquire or build them. Debt whose proceeds are unspent is left out, because those proceeds are not yet in capital assets: \$50,000,000 - \$18,000,000 - (\$20,000,000 - \$4,000,000) = \$16,000,000. Compensated absences and the net pension liability are not capital-related debt, so they reduce unrestricted net position instead.
+
+</MultipleChoice>
+
 ### Example: Bear City Statement of Net Position {/* #example-bear-city-statement-of-net-position */}
 
 | | Governmental Activities | Business-Type Activities | Total |
@@ -151,6 +168,33 @@ The statement of activities has a format found nowhere else in accounting. For e
 :::
 
 Below the general revenues, the statement reports, in this order: contributions to term and permanent endowments and to permanent fund principal, **transfers** between governmental and business-type activities, and **unusual or infrequent items**. GASB 103 replaced the old categories of special items and extraordinary items with a single category: transactions and events that are **unusual in nature or infrequent in occurrence**. Each such item is shown separately, as the last flow before the change in net position, and its inflows and outflows are not netted. A flood that brings \$2,500,000 of state cleanup grants and \$10,000,000 of cleanup costs, for example, shows both amounts.
+
+<MultipleChoice>
+
+Bear City's public works function reports the following for Year 2:
+
+| Item | Amount |
+|---|---:|
+| Expenses, including \$2,000,000 of depreciation | \$9,000,000 |
+| Charges for permits and inspections | 600,000 |
+| State grant restricted to road maintenance | 1,500,000 |
+| Federal grant restricted to bridge construction | 2,000,000 |
+| Gasoline tax that state law dedicates to road maintenance | 1,800,000 |
+
+What amount should Bear City report as the net expense of the public works function in its Year 2 statement of activities?
+
+- \$2,900,000
+  > This leaves out the \$2,000,000 of depreciation. The statement of activities is on the full accrual basis, so depreciation is part of the function's expenses.
+- \$3,100,000
+  > This treats the gasoline tax as program revenue. All taxes are general revenues, even a tax dedicated to one program.
+- [o] \$4,900,000
+  > Expenses of \$9,000,000 less program revenues of \$4,100,000: charges for services (\$600,000), the operating grant (\$1,500,000), and the capital grant (\$2,000,000).
+- \$6,900,000
+  > This leaves out the federal bridge grant. A capital grant restricted to a function is program revenue of that function, reported in its own column.
+
+The statement of activities subtracts each function's program revenues (charges for services, operating grants and contributions, and capital grants and contributions) from its expenses. Public works has expenses of \$9,000,000 and program revenues of \$600,000 + \$1,500,000 + \$2,000,000 = \$4,100,000, so its net expense is \$4,900,000. The gasoline tax is reported with the other taxes as a general revenue, below the net (expense) revenue of the functions.
+
+</MultipleChoice>
 
 ### Example: Bear City Statement of Activities {/* #example-bear-city-statement-of-activities */}
 

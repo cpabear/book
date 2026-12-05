@@ -37,6 +37,23 @@ ASU 2025-07 (eligible for testing starting January 1, 2027) adds a scope excepti
 | **Option** | The **right, but not the obligation**, to buy (call) or sell (put) at a strike price, for a premium | Protecting against an adverse move while keeping the upside |
 | **Interest rate swap** | An agreement to exchange fixed-rate and variable-rate interest payments on a notional principal | Converting variable-rate debt to fixed, or fixed to variable |
 
+<MultipleChoice>
+
+Which of the following must Bear Co. account for as a derivative, measured at fair value, under ASC 815?
+
+- [o] A 90-day forward contract to sell euros at a fixed exchange rate
+  > A currency forward has an underlying (the exchange rate) and a notional amount, costs nothing at inception, and can be settled net or by delivering a currency that is readily convertible to cash. It has all three characteristics of a derivative.
+- A note receivable whose interest resets each quarter to SOFR
+  > Lending the principal is a full initial investment, so the note is not a derivative. Its variable interest rate is clearly and closely related to the debt host, so no embedded derivative is separated from it either.
+- A purchase of 10,000 shares of Polar Co. common stock for cash
+  > Buying shares outright means paying their full price, which fails the test of no or little initial net investment, even though the shares' value moves with a price.
+- A contract to buy an office building at a fixed price in six months
+  > The contract cannot be settled net, and a building is not readily convertible to cash, so it fails the net settlement test.
+
+A contract is a derivative only if it has an underlying and a notional amount (or a payment provision), requires no or little initial net investment, and can be settled net. The forward has all three. The note and the shares require a full initial investment, and the building contract cannot be settled net. Because Bear has not designated the forward as a hedge, every change in its fair value goes to earnings.
+
+</MultipleChoice>
+
 ---
 
 ## Freestanding and Embedded Derivatives {/* #freestanding-and-embedded-derivatives */}
@@ -220,6 +237,31 @@ Cr. Interest Expense[x] 20,000
 | AOCI at year-end | \$19,000 credit | \$0 |
 
 Polar Inc.'s interest cost is \$80,000, or 4%, in both years: it has locked in the fixed rate. Many textbooks shorten Year 2 by crediting the \$20,000 cash receipt directly to interest expense; the result is the same.
+
+<MultipleChoice>
+
+On January 1, Year 1, Kodiak Corp. borrows \$3,000,000 for two years at a variable rate equal to SOFR, reset at the start of each year, with interest paid each December 31. SOFR is 6% on January 1, Year 1. Kodiak also enters a two-year interest rate swap with a notional amount of \$3,000,000, under which it pays 6% fixed and receives SOFR, settled each December 31, and designates the swap as a cash flow hedge of its interest payments. On December 31, Year 1, SOFR resets to 5% for Year 2, and the swap's fair value is a liability of \$28,571. What amount should Kodiak report as interest expense for Year 2?
+
+- \$120,000
+  > This subtracts the \$30,000 swap payment from the loan interest. Kodiak pays the net settlement because SOFR fell below the 6% fixed rate, so the amount reclassified from AOCI adds to interest expense.
+- \$150,000
+  > This is only the interest on the loan at 5%. The \$30,000 net swap payment is reclassified from AOCI into interest expense when the hedged interest payment affects earnings.
+- \$151,429
+  > This is the result without hedge accounting: the loan interest plus the swap's \$1,429 fair value loss for Year 2 (its Year 1 loss would have hit Year 1 earnings). As a designated cash flow hedge, the swap's fair value changes go to OCI instead.
+- [o] \$180,000
+  > Interest on the loan of \$3,000,000 × 5% = \$150,000, plus the \$30,000 net swap payment reclassified from AOCI, which locks in the 6% fixed rate.
+
+The swap's fair value changes go to OCI: a \$28,571 loss in Year 1 and a further \$1,429 loss in Year 2, as the swap's value moves to the full \$30,000 that Kodiak is about to pay. Kodiak pays the net settlement of (6% - 5%) × \$3,000,000 = \$30,000, which settles the swap liability. Because the hedged interest payment now affects earnings, the \$30,000 in AOCI is reclassified to interest expense:
+
+```journal
+Dec 31, Year 2
+Dr. Interest Expense[x] 30,000
+Cr. Other Comprehensive Income[oci] 30,000
+```
+
+Interest expense is \$150,000 + \$30,000 = \$180,000, the 6% fixed rate Kodiak locked in.
+
+</MultipleChoice>
 
 ### Comparing the Two Interest Rate Swap Hedges {/* #comparing-the-two-interest-rate-swap-hedges */}
 

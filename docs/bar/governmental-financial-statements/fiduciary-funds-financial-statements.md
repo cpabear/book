@@ -36,6 +36,23 @@ Fiduciary activities are reported in four fund types, which FAR's [Governmental 
 
 Custodial funds replaced the old **agency funds** when GASB 84 took effect (fiscal years beginning after December 15, 2019). The change in name came with a change in reporting. Agency funds reported only assets and offsetting liabilities, with no net position and no operating statement. Custodial funds report net position and a statement of changes in fiduciary net position, like the trust funds.
 
+<MultipleChoice>
+
+Grizzly County's treasurer invests cash for the county and for several independent school districts in a single investment pool. The pool is administered through a trust agreement that dedicates each participant's share to that participant and protects it from the county's creditors. In which fund should Grizzly County report the school districts' share of the pool?
+
+- Custodial fund
+  > A custodial fund reports fiduciary activities that are not held in a qualifying trust. This pool's external portion is held in a trust, so it goes in a trust fund.
+- [o] Investment trust fund
+  > The external portion of an investment pool that the government operates, held in a qualifying trust, is reported in an investment trust fund.
+- Private-purpose trust fund
+  > Private-purpose trust funds report other trust arrangements that benefit individuals, organizations, or other governments. The external portion of an investment pool has its own fund type.
+- General fund
+  > The county's own share of the pool stays in its own funds, such as the general fund, but the school districts' share belongs to them and is reported in a fiduciary fund.
+
+The county controls the pooled assets, and the school districts' share is held for them, so the external portion is a fiduciary activity. Because it is the external portion of an investment pool held in a qualifying trust, it is reported in an investment trust fund; without such a trust, it would go in a custodial fund. The county's own share is not fiduciary and stays in its governmental or proprietary funds.
+
+</MultipleChoice>
+
 ---
 
 ## Measurement Focus and Basis of Accounting {/* #measurement-focus-and-basis-of-accounting */}
@@ -135,6 +152,36 @@ To prepare the statements, sort the accounts: the asset and liability accounts g
 | **Net position restricted for pensions, ending** | **\$51,100,000** |
 
 The two statements tie: \$44,900,000 + \$6,200,000 = \$51,100,000, which equals total assets of \$51,650,000 less total liabilities of \$550,000. Checking that tie is the fastest way to catch an error on an exam simulation.
+
+<MultipleChoice>
+
+Grizzly County's employees' pension trust fund reports the following for its fiscal year ended June 30, Year 2:
+
+| Item | Amount |
+|---|---:|
+| Employer contributions (\$600,000 of it legally due but not yet received at June 30) | \$5,000,000 |
+| Member contributions | 2,400,000 |
+| Interest and dividends | 1,800,000 |
+| Net increase in the fair value of investments | 2,700,000 |
+| Benefit payments | 4,100,000 |
+| Refunds of contributions to terminated members | 300,000 |
+| Administrative expenses | 250,000 |
+| Grizzly County's net pension liability, as employer, at June 30 | 12,000,000 |
+
+What amount should the pension trust fund report as the net increase in fiduciary net position for the year?
+
+- \$4,550,000
+  > This leaves out the \$2,700,000 increase in fair value. Investments are reported at fair value, and the change is part of net investment income, an addition.
+- \$6,650,000
+  > This leaves out the \$600,000 of employer contributions still receivable. Fiduciary funds use the accrual basis, so contributions legally due by year-end are additions even before they are received.
+- [o] \$7,250,000
+  > Additions of \$11,900,000 (contributions of \$7,400,000 and net investment income of \$4,500,000) less deductions of \$4,650,000 (benefits, refunds, and administrative expenses).
+- \$7,500,000
+  > This leaves out the \$250,000 of administrative expenses. Administrative costs paid from the plan are deductions, like benefits and refunds.
+
+Additions are \$5,000,000 + \$2,400,000 + \$1,800,000 + \$2,700,000 = \$11,900,000, and deductions are \$4,100,000 + \$300,000 + \$250,000 = \$4,650,000, so fiduciary net position increases by \$7,250,000. The county's \$12,000,000 net pension liability is its obligation as employer, reported in its own government-wide statements, not in the pension trust fund.
+
+</MultipleChoice>
 
 ### Summary Journal Entries {/* #summary-journal-entries */}
 
