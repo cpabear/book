@@ -49,6 +49,23 @@ An emphasis-of-matter paragraph always does two things: it refers to a disclosur
 
 :::
 
+<MultipleChoice>
+
+Kodiak Corp., a nonissuer, is the defendant in a patent lawsuit seeking damages equal to about 30% of its equity. Kodiak's attorneys cannot predict the outcome, so management accrues no loss and describes the lawsuit and the uncertainty in Note 9, as GAAP requires. Honeycomb & Hollow LLP obtains sufficient appropriate evidence about the lawsuit, concludes that the disclosure is adequate, and believes the matter is fundamental to users' understanding of the financial statements. The engagement does not include communicating key audit matters. How should Honeycomb & Hollow report on the lawsuit?
+
+- A qualified opinion, with a basis paragraph that describes the lawsuit
+  > A qualified opinion answers a material misstatement or a scope limitation. The lawsuit is properly accounted for and disclosed, and the auditor has the evidence it needs, so an uncertainty about the future does not modify the opinion.
+- An unmodified opinion, with an other-matter paragraph on the lawsuit
+  > An other-matter paragraph covers matters that are not presented or disclosed in the financial statements, such as a predecessor auditor's report. The lawsuit is disclosed in Note 9, so the paragraph that points to it is an emphasis-of-matter paragraph.
+- [o] An unmodified opinion, with an emphasis-of-matter paragraph citing Note 9
+  > The matter is appropriately disclosed and, in the auditor's judgment, fundamental to users' understanding, so the auditor draws attention to Note 9 in an emphasis-of-matter paragraph that states the opinion is not modified.
+- A disclaimer of opinion, because the lawsuit's outcome cannot be predicted
+  > A disclaimer answers an inability to obtain sufficient appropriate evidence. Here the evidence is sufficient; the outcome is uncertain, and that uncertainty is the subject of the disclosure, not a gap in the audit.
+
+An uncertainty that is properly accounted for and disclosed is neither a misstatement nor a scope limitation, so the opinion stays unmodified. When the auditor considers a disclosed matter fundamental to users' understanding, AU-C 706 calls for an emphasis-of-matter paragraph in its own section, with a heading that includes "Emphasis of Matter," that refers to the matter and the note that discloses it and states that the opinion is not modified with respect to it. Unusually important litigation is one of the matters for which the paragraph is the auditor's choice. Had the engagement included key audit matters and the lawsuit been one of them, the auditor would have described it in the key audit matters section instead.
+
+</MultipleChoice>
+
 ---
 
 ## Other-Matter Paragraphs (Nonissuers) {/* #other-matter-paragraphs-nonissuers */}

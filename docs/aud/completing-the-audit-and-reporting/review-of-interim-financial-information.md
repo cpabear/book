@@ -88,6 +88,23 @@ If the interim information is materially affected by a **departure from the appl
 
 A review is not modified for a scope limitation the way an audit opinion is. If the auditor cannot complete the review, for example because management will not answer key inquiries or provide written representations, the review is incomplete and the auditor **does not issue a review report**. The auditor communicates the reasons to management and those charged with governance.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits the annual financial statements of Grizzly Industries, a nonissuer, and is engaged to review Grizzly's interim financial information for the quarter ended June 30, Year 2, under AU-C 930. The analytical procedures and inquiries have not identified any material modifications that should be made. Grizzly's CFO, however, refuses to sign the written representations the auditor requested. What should the auditor do?
+
+- Express a qualified conclusion that describes the scope limitation
+  > A review report is modified for a departure from the applicable framework, not for a scope limitation. Management's refusal makes the review incomplete.
+- [o] Issue no review report, because the review cannot be completed
+  > Written representations are a required part of the review. Without them the review is incomplete, and an incomplete review is not an adequate basis for any review report.
+- Issue an unmodified review report, because no modifications were identified
+  > Clean results from analytical procedures and inquiries are not enough. The representations are required, and a review without them is incomplete.
+- Replace the representations with confirmations and other audit procedures
+  > Audit procedures cannot stand in for management's written representations, which are required in their own right, and they would not make the review complete.
+
+Under AU-C 930, a review consists mainly of analytical procedures and inquiries, supported by written representations from management. When the auditor cannot perform the procedures it considers necessary, or management will not provide the representations, the review is incomplete. The auditor issues no review report, communicates the reasons to management and those charged with governance, and considers what the refusal means for the annual audit, including management's other representations. A review report has no qualified conclusion or disclaimer for a scope limitation.
+
+</MultipleChoice>
+
 ### Going Concern and Other Emphasis Paragraphs {/* #going-concern-and-other-emphasis-paragraphs */}
 
 If there is substantial doubt about the entity's ability to continue as a going concern (for example, because the prior year's audit report included a going concern paragraph and the conditions continue), the auditor considers whether the interim information adequately discloses it. If the disclosure is adequate, the auditor may add an **emphasis-of-matter paragraph** to the review report, but is not required to. If it is not adequate, that is a departure from the framework and the report is modified. The auditor may also add emphasis-of-matter or other-matter paragraphs for other matters, such as a significant subsequent event.

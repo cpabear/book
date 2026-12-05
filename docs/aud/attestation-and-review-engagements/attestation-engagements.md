@@ -52,6 +52,23 @@ When the subject matter is **materially misstated**, the practitioner expresses 
 
 **Example:** Kodiak Partners, a service organization, engages a CPA firm to examine its description of its system and the design and operating effectiveness of its controls, measured against the AICPA's trust services criteria. This is a SOC 2 engagement, an assertion-based examination, and the firm issues an opinion. A SOC 1 engagement, which covers controls relevant to user entities' financial reporting, is also an examination, performed under AT-C 320; the [SOC Reports](../internal-control/soc-reports.md) chapter compares the two.
 
+<MultipleChoice>
+
+Grizzly Inc. engages a CPA to examine its schedule of water usage for Year 2, measured against criteria described in the notes to the schedule. Management provides a written assertion that the schedule is presented in accordance with the criteria. The CPA finds that usage at one of Grizzly's six plants is understated by an amount that is material but not pervasive, and management will not revise the schedule. How should the CPA report?
+
+- [o] A qualified opinion directly on the schedule of water usage
+  > A material misstatement that is not pervasive calls for a qualified opinion, and when the subject matter is materially misstated, the practitioner reports directly on it rather than on management's assertion.
+- A qualified opinion on management's assertion about the schedule
+  > Management's assertion that the schedule follows the criteria is itself wrong. When the subject matter is materially misstated, the opinion is expressed directly on the subject matter, not on the assertion.
+- An adverse opinion directly on the schedule of water usage
+  > An adverse opinion is for a misstatement that is both material and pervasive. This one is confined to one plant of six.
+- An unmodified opinion, with a paragraph emphasizing the understatement
+  > An emphasis paragraph cannot cure a misstatement. When the subject matter is materially misstated and not corrected, the opinion must be modified.
+
+In an assertion-based examination under AT-C 205, the practitioner may usually report either on the subject matter or on the responsible party's assertion about it. Once the practitioner finds a material misstatement that is not corrected, the opinion is modified and is stated directly on the subject matter. The kind of modification follows the same logic as an audit: a qualified opinion when the misstatement is material but not pervasive, and an adverse opinion when it is also pervasive. The report also describes the matter that gives rise to the modification, here the understatement at the one plant.
+
+</MultipleChoice>
+
 ---
 
 ## Review Engagements {/* #review-engagements */}
@@ -65,6 +82,23 @@ The review report follows the examination report's structure, with two differenc
 The SSAEs do **not** permit a review of **prospective financial information**, **internal control**, or **compliance** with specified requirements. For those subject matters, the choices are an examination or an agreed-upon procedures engagement (and, for prospective statements, a compilation). The exam tests this restriction often.
 
 :::
+
+<MultipleChoice>
+
+Panda Industries wants a CPA who is independent of it to provide limited assurance, at less cost than an examination, on one of several subject matters. Panda's historical financial statements are audited each year. On which of the following may the CPA perform a review engagement under the SSAEs?
+
+- Panda's financial forecast for the next two years
+  > Prospective financial information may be examined, compiled, or subjected to agreed-upon procedures, but the SSAEs do not permit a review of it.
+- The effectiveness of Panda's internal control over payroll processing
+  > The SSAEs do not permit a review of internal control. The practitioner can examine it or perform agreed-upon procedures.
+- Panda's compliance with the covenants of its loan agreement
+  > Compliance with specified requirements cannot be reviewed. Under AT-C 315, the practitioner can examine it or perform agreed-upon procedures.
+- [o] Pro forma financial information reflecting a completed acquisition
+  > AT-C 310 permits a review of pro forma financial information. Panda's historical statements are audited, so even an examination would be possible.
+
+AT-C 210 allows a review of most subject matters, but not of prospective financial information, internal control, or compliance with specified requirements. For those, the practitioner may perform an examination or an agreed-upon procedures engagement (and, for prospective statements, a compilation). Pro forma financial information may be examined or reviewed under AT-C 310, as long as the assurance does not exceed the assurance on the historical statements it is built on. Panda's audited statements support either engagement, so a review gives the limited assurance Panda wants.
+
+</MultipleChoice>
 
 ---
 
@@ -107,7 +141,7 @@ A practitioner may **examine**, **compile**, or perform **agreed-upon procedures
 
 ## Pro Forma Financial Information {/* #pro-forma-financial-information */}
 
-**Pro forma financial information** shows the effects of a transaction, such as an acquisition or divestiture, on historical financial statements as if the transaction had occurred at an earlier date. Under AT-C 310, a practitioner may **examine** or **review** pro forma information. The historical statements it is built on must have been **audited or reviewed**, and the assurance on the pro forma information cannot exceed the assurance on the historical statements: an examination of pro forma information requires audited historical statements. An accountant can also compile pro forma information, but that is an SSARS engagement (AR-C 120), not an attestation engagement.
+**Pro forma financial information** shows the effects of a transaction, such as an acquisition or divestiture, on historical financial statements as if the transaction had occurred at an earlier date. Under AT-C 310, a practitioner may **examine** or **review** pro forma information. The historical statements it is built on must have been **audited or reviewed**, and the assurance on the pro forma information cannot exceed the assurance on the historical statements: an examination of pro forma information requires audited historical statements. For a business combination, the test applies to each significant constituent part, and the lowest level of assurance among them sets the limit: if the acquirer's statements were audited but a significant acquired company's were only reviewed, the pro forma information can be reviewed but not examined. An accountant can also compile pro forma information, but that is an SSARS engagement (AR-C 120), not an attestation engagement.
 
 **Example:** Cub Entertainment acquires a smaller media company and prepares pro forma statements showing combined operations as if the acquisition had occurred at the beginning of the year. Because Cub's historical statements were reviewed, not audited, the CPA can review the pro forma information but cannot examine it.
 

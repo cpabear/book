@@ -66,6 +66,23 @@ Each finding is developed using the **elements of a finding**: the **criteria** 
 
 **Example:** Polar Foundation, a nonprofit that receives state and federal grants, has a GAGAS audit. The auditor issues an unmodified opinion on the financial statements. The separate report on internal control and compliance describes the scope of testing, reports one significant deficiency in how grant expenditures are tracked, and states that the tests disclosed no instances of noncompliance required to be reported.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits the financial statements of Bear City, a city, in accordance with GAAS and Government Auditing Standards. Bear City expended \$600,000 of federal awards during the year, so no single audit is required. The auditor's tests of internal control and compliance identified no significant deficiencies, no material weaknesses, and no noncompliance that must be reported. What should the auditor do about the report on internal control over financial reporting and on compliance?
+
+- Omit the report, because it is required only when there are findings
+  > The report is part of every GAGAS financial audit. When the testing finds nothing to report, the report says so.
+- [o] Issue the report, describing the scope of testing and its results
+  > GAGAS requires the report whether or not there are findings. It describes the scope of the testing of internal control and compliance and states that no material weaknesses or reportable noncompliance were identified.
+- Issue the report with unmodified opinions on internal control and compliance
+  > The report gives no opinion on internal control or on compliance, because the testing was done only as part of the financial statement audit.
+- Omit the report, because Bear City is below the single audit threshold
+  > The single audit threshold decides whether a compliance audit of major federal programs is needed, not whether the GAGAS report is issued. That report comes with every GAGAS financial audit.
+
+A GAGAS financial audit adds a report on internal control over financial reporting and on compliance with provisions of laws, regulations, contracts, and grant agreements. It describes the scope of the testing, states that the testing was not designed to provide an opinion on internal control or compliance, and reports significant deficiencies, material weaknesses, and material fraud and noncompliance. It is issued even when there is nothing to report, and it never gives an opinion. Bear City's \$600,000 of federal expenditures is below the \$1,000,000 single audit threshold, so there is no compliance audit of major programs, but the GAGAS report is still required.
+
+</MultipleChoice>
+
 ---
 
 ## Single Audits in Brief {/* #single-audits-in-brief */}

@@ -56,6 +56,23 @@ If the auditor obtains the other information **after** the report date and finds
 
 The auditor is not expected to be an expert in everything the other information covers. When a statement falls outside the auditor's knowledge, such as a scientific claim about a product, discussing it with management, and asking whether management has consulted a qualified party such as legal counsel, is usually enough.
 
+<MultipleChoice>
+
+Bear Co., a nonissuer, includes its audited financial statements in an annual report. The letter to shareholders says that operating income rose 25% over the prior year, but the audited income statement, which is correct, shows an increase of 9%. Management refuses to revise the letter, and those charged with governance, after hearing from the auditor, do not require a correction. The auditor decides not to withdraw from the engagement. What should the auditor do?
+
+- Take no further action, since the opinion does not cover the other information
+  > The opinion does not cover the other information, but the auditor must still respond to an uncorrected material misstatement of it rather than leave readers to rely on a figure the auditor knows is wrong.
+- Express a qualified opinion on the financial statements because of the inconsistency
+  > The financial statements are correct; the letter is wrong. A misstatement of the other information is not a misstatement of the financial statements, so the opinion is not modified.
+- Add an emphasis-of-matter paragraph that refers readers to the letter to shareholders
+  > An emphasis-of-matter paragraph points to a matter appropriately presented or disclosed in the financial statements. The letter is not part of the statements, and it is not appropriately presented.
+- [o] Describe the uncorrected misstatement in the report's Other Information section
+  > When the other information remains materially misstated after the auditor has gone to management and to those charged with governance, AU-C 720 calls for the auditor to describe the misstatement in the Other Information section.
+
+The auditor reads the other information and considers whether it is materially inconsistent with the financial statements. Here the statements are right and the letter is wrong, so the other information is materially misstated. The auditor asks management to correct it and, when management refuses, communicates with those charged with governance. If it is still uncorrected, the auditor takes appropriate action: usually describing the uncorrected material misstatement in the Other Information section of the report, or, in more serious cases, withholding the report or withdrawing. The opinion on the financial statements is not modified, because they are not misstated.
+
+</MultipleChoice>
+
 ---
 
 ## Reporting on Other Information {/* #reporting-on-other-information */}

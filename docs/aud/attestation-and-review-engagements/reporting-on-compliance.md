@@ -33,6 +33,23 @@ The report states that nothing came to the auditor's attention that caused the a
 
 **Example:** Bear Co.'s loan agreement requires a minimum net worth of \$5 million. The audited financial statements show net worth of \$6.2 million. After issuing an unmodified opinion, the auditor issues a separate report stating that nothing came to its attention indicating that Bear Co. failed to comply with the net worth covenant. The report's use is restricted to Bear Co. and its lender.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP has issued an unmodified opinion on the Year 2 financial statements of Polar Inc., a nonissuer. Polar's bank asks the auditor for a report, under AU-C 806, on Polar's compliance with the covenants in its loan agreement. On which of the following covenants may the auditor give negative assurance?
+
+- Maintain casualty insurance on all inventory and equipment
+  > Insurance coverage is not an accounting matter subjected to audit procedures, so the auditor cannot comment on it in an AU-C 806 report.
+- Keep the chief executive officer in office for the loan term
+  > Keeping a particular officer is a nonaccounting covenant. AU-C 806 negative assurance covers only accounting matters tested in the audit.
+- Hold valid environmental permits for each of its plants
+  > Permits are outside the accounting records. Reporting on them would take an engagement aimed at compliance, such as an AT-C 315 examination.
+- [o] Keep its ratio of total debt to equity at 2.0 or less
+  > The ratio is computed from audited balance sheet amounts, so the covenant relates to accounting matters subjected to audit procedures.
+
+AU-C 806 lets an auditor that has expressed an unmodified or qualified opinion give negative assurance on compliance with contractual or regulatory terms that relate to accounting matters subjected to audit procedures. The report states that nothing came to the auditor's attention that caused it to believe the entity failed to comply, notes that the audit was not directed primarily toward obtaining knowledge of compliance, and restricts its use to Polar, its bank, and those charged with governance. A debt-to-equity ratio is measured from the audited statements; insurance, management continuity, and permits are not accounting matters.
+
+</MultipleChoice>
+
 ---
 
 ## Compliance Attestation (AT-C 315) {/* #compliance-attestation-at-c-315 */}

@@ -56,6 +56,23 @@ Some situations are **indicators of a material weakness**: fraud of any size by 
 
 **Example:** During Polar Inc.'s integrated audit, the auditor finds that the accounts payable clerk who processes cash disbursements also prepares the bank reconciliation, and no one reviews it. No compensating control exists, and the cash balance is material. Because there is a reasonable possibility that a material misstatement of cash would not be prevented or detected, the deficiency is a **material weakness**.
 
+<MultipleChoice>
+
+During an integrated audit of Grizzly Industries, an issuer, the auditor is evaluating the severity of the control deficiencies it has identified. Which of the following findings is an indicator of a material weakness in internal control over financial reporting?
+
+- Retrospective adjustment of prior years for a voluntary change in accounting principle
+  > Applying a new principle retrospectively is not the correction of an error. The indicator is a restatement of previously issued statements to correct a material misstatement.
+- An immaterial misstatement that the company's own controls detected and corrected
+  > A misstatement that the company's controls caught is evidence that the controls work. The indicator is a material misstatement found by the auditor that the company's controls would not have caught.
+- A deficiency in a control over an account with only a remote chance of misstatement
+  > A material weakness requires at least a reasonable possibility, meaning more than remote, of a material misstatement. A deficiency with only a remote chance does not meet that test.
+- [o] Fraud, of any amount, committed by a member of senior management
+  > Fraud by senior management is an indicator whatever its size, because it calls the control environment and the tone at the top into question.
+
+AS 2201 lists four indicators of a material weakness: fraud of any magnitude on the part of senior management; a restatement of previously issued financial statements to correct a material misstatement; a material misstatement in the current period, found by the auditor, that the company's controls would not have detected; and ineffective oversight of financial reporting and ICFR by the audit committee. An indicator points strongly toward a material weakness, and the auditor then evaluates the deficiency's severity. The other three findings involve no error correction, a misstatement the controls caught, and a risk that is only remote.
+
+</MultipleChoice>
+
 ---
 
 ## Communicating Deficiencies {/* #communicating-deficiencies */}
@@ -114,6 +131,23 @@ The two opinions are related but separate. A material weakness means the control
 If a question asks whether an adverse opinion on ICFR requires a modified opinion on the financial statements, the answer is no. The auditor responds to the material weakness with more substantive testing, and the financial statement opinion depends on whether the statements themselves are fairly presented.
 
 :::
+
+<MultipleChoice>
+
+Panda Industries, an issuer and an accelerated filer, has an integrated audit for the year ended December 31, Year 2. The auditor finds that Panda's revenue cutoff controls did not operate in the fourth quarter and that, as a result, revenue was materially overstated. Panda's controls did not detect the overstatement; management corrected it after the auditor reported it. The auditor concludes that a material weakness existed at December 31, Year 2. After expanding its substantive procedures, the auditor concludes that the corrected financial statements are fairly presented. What opinions should the auditor express on the financial statements and on internal control over financial reporting, respectively?
+
+- [o] Unmodified; adverse
+  > The corrected statements are fairly presented, so the financial statement opinion is unmodified. A material weakness at year-end means ICFR was not effective, so the ICFR opinion is adverse.
+- Unmodified; qualified
+  > There is no qualified opinion on ICFR. ICFR is either effective or it is not, and a single material weakness at year-end makes it ineffective.
+- Unmodified; unqualified
+  > Correcting the misstatement fixes the financial statements, not the control. The cutoff control still failed, and the material weakness existed at year-end, so the ICFR opinion is adverse.
+- Qualified; adverse
+  > This assumes a material weakness forces a modified opinion on the financial statements. Management corrected the overstatement, and the expanded procedures support the statements, so they are fairly presented.
+
+The two opinions answer different questions. The financial statement opinion asks whether the statements, as finally presented, are fairly stated: management corrected the overstatement and the expanded substantive procedures support the rest, so that opinion is unmodified. The ICFR opinion asks whether controls were effective as of year-end: a material misstatement that the company's controls did not catch is an indicator of a material weakness, and the auditor concluded one existed at December 31, Year 2, so that opinion is adverse. An unmodified opinion on the statements together with an adverse opinion on ICFR is a common combination.
+
+</MultipleChoice>
 
 ---
 

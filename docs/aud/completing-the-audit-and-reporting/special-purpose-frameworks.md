@@ -93,6 +93,23 @@ For two of the frameworks, the auditor's report must also include an **alert tha
 
 The auditor is not responsible for controlling who actually receives a restricted-use report. The alert tells readers who the report was written for.
 
+<MultipleChoice>
+
+Kodiak Partners, a nonissuer, prepares its financial statements on the income tax basis of accounting, describes the basis and how it differs from GAAP in Note 1, and gives the statements to its partners and its bank. Honeycomb & Hollow LLP audits the statements and finds them fairly presented in accordance with the income tax basis. Which of the following should the auditor's report include?
+
+- An opinion on whether the statements are fairly presented in accordance with GAAP
+  > The opinion addresses the special-purpose framework, the income tax basis described in Note 1, and never GAAP. An opinion on GAAP is added only for regulatory-basis statements intended for general use.
+- An alert restricting the report's use to Kodiak's partners and its bank
+  > A restricted-use alert is required for contractual-basis statements and for regulatory-basis statements not intended for general use. Tax-basis statements may be used generally.
+- [o] An emphasis-of-matter paragraph stating that the basis is not GAAP
+  > Every report on special-purpose financial statements includes an emphasis-of-matter paragraph, usually headed Basis of Accounting, that refers to Note 1 and states that the basis is a basis of accounting other than GAAP.
+- A paragraph quantifying how the tax-basis amounts differ from GAAP amounts
+  > The statements must describe how the basis differs from GAAP, but the effects of the differences need not be quantified, and the report does not quantify them either.
+
+Under AU-C 800, the auditor's report on tax-basis financial statements expresses an opinion on whether they are presented fairly, in all material respects, in accordance with the income tax basis of accounting described in Note 1. It includes an emphasis-of-matter paragraph that draws attention to the note describing the basis and states that the basis is not GAAP. Because the income tax basis is not a contractual or regulatory basis, the report carries no alert restricting its use, and neither the statements nor the report needs to quantify the differences from GAAP.
+
+</MultipleChoice>
+
 ### Regulatory-Basis Statements Intended for General Use {/* #regulatory-basis-statements-intended-for-general-use */}
 
 Sometimes statements prepared on a regulatory basis are meant for general use, for example when they are filed publicly and distributed beyond the regulator. Then the alert is not appropriate, and the auditor reports differently: the report includes an opinion on whether the statements are presented fairly **in accordance with GAAP** (which will usually be an adverse opinion, because the regulatory basis differs from GAAP), together with a separate opinion on whether they are presented in accordance with the **regulatory basis**.

@@ -51,6 +51,23 @@ An omission of, or departure in, RSI is reported in the other-matter paragraph. 
 
 :::
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits the basic financial statements of Grizzly County, a county government, in accordance with GAAS. The county does not present the management's discussion and analysis that GASB standards require as required supplementary information, and it declines to add it. The auditor has obtained sufficient appropriate evidence on the basic financial statements and found no misstatements in them. How should the omission affect the auditor's report?
+
+- No effect, because the auditor does not audit required supplementary information
+  > The auditor does not audit RSI, but it does report on it. A nonissuer's report always includes a paragraph on RSI, and an omission must be described there.
+- [o] An unmodified opinion, with an other-matter paragraph describing the omission
+  > The RSI paragraph is expanded to say that management has omitted the MD&A that GASB requires. Because RSI is not part of the basic financial statements, the opinion on them is not affected.
+- A qualified opinion, because GASB requires the omitted information
+  > This treats RSI as part of the basic financial statements. An omission of RSI is reported in the other-matter paragraph and is never a reason to qualify the opinion on the statements.
+- An unmodified opinion, with an emphasis-of-matter paragraph on the omission
+  > An emphasis-of-matter paragraph points to a matter appropriately presented or disclosed in the financial statements. The MD&A is not part of the statements, and here it is not presented at all.
+
+Required supplementary information is required by the GASB but is not part of the basic financial statements. The auditor applies limited procedures to it (inquiry, comparison, and written representations) and gives no opinion or assurance on it. In a nonissuer's report, the other-matter paragraph on RSI is always present, and it is expanded when RSI is omitted, departs materially from the prescribed guidelines, could not be subjected to the limited procedures, or leaves the auditor with unresolved doubts. Here it states that management has omitted the MD&A that the GASB requires and that the opinion on the basic financial statements is not affected by the missing information.
+
+</MultipleChoice>
+
 ---
 
 ## Supplementary Information in Relation to the Financial Statements as a Whole {/* #supplementary-information-in-relation-to-the-financial-statements-as-a-whole */}

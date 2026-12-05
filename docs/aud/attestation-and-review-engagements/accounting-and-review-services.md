@@ -32,6 +32,23 @@ Independence is not required, and because there is no report, a lack of independ
 
 **Example:** Bear Co.'s management wants monthly financial statements for internal decision-making. Its CPA prepares a balance sheet and income statement, omits the notes, and puts this legend on each page: "No assurance is provided on these financial statements. Substantially all disclosures required by accounting principles generally accepted in the United States of America are not included."
 
+<MultipleChoice>
+
+Polar Inc.'s owner engages a CPA to prepare monthly financial statements from Polar's records for use in running the business. The CPA owns 5% of Polar's common stock, and the owner wants the notes left out. Which of the following must the CPA do?
+
+- Disclose in the statements that the CPA is not independent of Polar
+  > Independence is not required for a preparation engagement, and because there is no report, a lack of independence is not disclosed anywhere.
+- [o] Include a statement on each page that no assurance is provided
+  > A preparation engagement has no report, so each page of the statements must carry a statement such as "No assurance is provided on these financial statements."
+- Issue a brief report disclaiming any opinion or assurance on the statements
+  > A preparation engagement has no report; the legend on each page takes its place. A disclaimer is used only when the legend cannot be included on each page.
+- Decline the engagement, because the notes will be omitted
+  > Statements prepared under AR-C 70 may omit substantially all disclosures, as long as the omission is clearly indicated and is not intended to mislead.
+
+AR-C 70 governs preparation engagements. The accountant prepares the statements but does not verify the information, issue a report, or provide assurance, so the legend on each page is what tells users that no assurance is provided. Independence is not required and its absence is never disclosed, which is why the CPA's 5% ownership does not matter here. The CPA may omit substantially all disclosures if the omission is clearly indicated, for example by adding a sentence to the legend. A compilation by the same CPA would require a statement in the report that the CPA is not independent, and a review would not be possible.
+
+</MultipleChoice>
+
 ### Statements Prepared During a Consulting Engagement (SSARS 27) {/* #statements-prepared-during-a-consulting-engagement-ssars-27 */}
 
 Accountants who provide client advisory services often produce financial statements along the way. **SSARS 27**, issued in April 2025, clarifies that AR-C 70 does not apply to financial statements prepared as part of a consulting engagement performed under the AICPA's consulting standards (CS 100) when preparing the statements is not the primary objective of that engagement. A CPA who is hired to build a cash flow model and produces monthly statements as a by-product is performing a consulting service, not a preparation engagement. If preparing the statements is the primary objective, AR-C 70 still applies, whatever the engagement is called. SSARS 27 is effective for periods ending on or after December 15, 2026, and is eligible for testing starting January 1, 2027.
@@ -115,6 +132,23 @@ If the accountant becomes aware during a compilation or review that the statemen
 - In either engagement, if modifying the report would not adequately communicate the problem, the accountant **withdraws**.
 
 A review has no disclaimer. If the accountant cannot complete the review procedures (for example, because management will not answer key inquiries or refuses to sign the representation letter), the review is incomplete and **no review report is issued**.
+
+<MultipleChoice>
+
+During a review of the Year 2 financial statements of Panda Industries, a nonissuer, the accountant finds that Panda expensed \$400,000 of equipment costs that GAAP requires it to capitalize. The accountant concludes that the effect is material but not pervasive. Management declines to correct the statements. How should the accountant report?
+
+- Disclose the departure in a separate paragraph, with an unmodified conclusion
+  > This is the approach for a compilation report, which has no conclusion to modify. In a review, a material departure that management will not correct modifies the conclusion.
+- Disclaim a conclusion, with a paragraph describing the departure
+  > A review has no disclaimer. A disclaimer answers a lack of evidence, and here the accountant knows exactly what is wrong.
+- [o] Express a qualified conclusion, with a paragraph describing the departure
+  > A material departure from GAAP that is not pervasive leads to a qualified conclusion, with a Basis for Qualified Conclusion paragraph and "except for the effect of the matter described" in the conclusion.
+- Express an adverse conclusion, with a paragraph describing the departure
+  > An adverse conclusion is for a departure that is both material and pervasive. This one is confined to the equipment and expense accounts.
+
+AR-C 90 handles a known departure the way an audit does: describe it and modify the conclusion. A departure that is material but not pervasive leads to a qualified conclusion; one that is material and pervasive leads to an adverse conclusion. A compilation report has no conclusion, so a compilation discloses the departure in a separate paragraph instead. A review has no disclaimer: when the accountant cannot complete the procedures, no report is issued. If modifying the report would not adequately communicate the problem, the accountant withdraws.
+
+</MultipleChoice>
 
 ---
 

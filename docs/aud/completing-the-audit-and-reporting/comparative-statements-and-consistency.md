@@ -45,6 +45,23 @@ How long the paragraph stays depends on how the change was applied. For a change
 
 The opinion itself is modified only if something is wrong with the change: the new principle is not generally accepted, the method of accounting for the change is inappropriate, management cannot justify a voluntary change as preferable, or the disclosure is inadequate. If the effect is material, those problems lead to a qualified or adverse opinion.
 
+<MultipleChoice>
+
+Kodiak Partners, a nonissuer, presents comparative financial statements for Year 1 and Year 2. Each of the following matters arose in Year 2, has a material effect, and is properly accounted for and disclosed. Which matter requires Kodiak's auditor to include an emphasis-of-matter paragraph in its report on the Year 2 statements?
+
+- [o] A change from units-of-production to straight-line depreciation
+  > A change in depreciation method is a change in estimate effected by a change in principle. ASC 250 applies it prospectively, but the auditor's consistency evaluation treats it as a change in accounting principle, which calls for the paragraph.
+- A change in the estimated useful lives of delivery trucks from 5 to 8 years
+  > A change in accounting estimate is accounted for prospectively and is not a consistency matter, so the report needs no paragraph about it.
+- A reclassification of freight costs to cost of sales in both years presented
+  > A reclassification applied to both years leaves them comparable, so it generally is not a consistency matter. The auditor evaluates only whether it is appropriate and disclosed.
+- A Year 2 inventory error that the auditor found and Kodiak corrected before issuance
+  > Correcting a current-year misstatement before the statements are issued is an ordinary audit adjustment. Only the correction of a material misstatement in previously issued statements is a consistency matter.
+
+Under AU-C 708, two kinds of matters affect consistency and require an emphasis-of-matter paragraph when material: a change in accounting principle and the correction of a material misstatement in previously issued financial statements. A change in depreciation method counts as a change in principle for this purpose even though it is accounted for prospectively, and because it is not applied retrospectively, the paragraph appears in later reports too until every period presented uses straight-line depreciation. Changes in estimates, reclassifications applied to all periods, and corrections of current-year errors before issuance do not affect consistency.
+
+</MultipleChoice>
+
 ---
 
 ## Reporting on Prior Periods {/* #reporting-on-prior-periods */}

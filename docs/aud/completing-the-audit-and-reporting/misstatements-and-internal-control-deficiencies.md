@@ -66,6 +66,33 @@ The \$180,000 misclassification in item 4 does not enter the income total, becau
 
 The working paper usually also lists the misstatements management **corrected**, in a separate section with the same columns. They no longer affect the financial statements, but they show where the entity's controls failed, and auditors of issuers communicate those that might not have been detected except through the audit to the audit committee.
 
+<MultipleChoice>
+
+Materiality for the audit of Bear Co., a nonissuer, is \$400,000 of pretax income, and the clearly trivial threshold is \$15,000. At the end of fieldwork, the auditor's list of misstatements shows:
+
+| Misstatement | Amount | Status |
+|---|---:|---|
+| Inventory overstated by pricing errors (overstates pretax income) | \$70,000 | Not corrected |
+| Accrued liabilities understated (overstates pretax income) | 40,000 | Not corrected |
+| Receivables and revenue overstated, projected from a sample | 55,000 | Not corrected |
+| Revenue recorded in December for goods shipped in January | 90,000 | Corrected by management |
+| Freight-out recorded in cost of sales instead of selling expenses | 150,000 | Not corrected |
+
+In evaluating whether the uncorrected misstatements are material in the aggregate, what total overstatement of pretax income should the auditor compare with materiality?
+
+- \$110,000
+  > This leaves out the projected misstatement. A projected misstatement is the auditor's best estimate of the misstatement in the receivables population, and it is accumulated and evaluated like the others.
+- [o] \$165,000
+  > The three uncorrected misstatements that change income: \$70,000 + \$40,000 + \$55,000. The corrected cutoff error and the misclassification do not affect pretax income.
+- \$255,000
+  > This adds the \$90,000 cutoff error that management corrected. A corrected misstatement no longer affects the financial statements, although the auditor keeps it on record because it may reveal a control deficiency.
+- \$315,000
+  > This adds the \$150,000 freight misclassification. Moving a cost between two expense lines does not change pretax income, so it is evaluated against the lines it affects rather than added to the income total.
+
+Only uncorrected misstatements remain in the financial statements: \$70,000 + \$40,000 + \$55,000 = \$165,000 of overstated pretax income, about 41% of materiality. The projected misstatement counts in full, and because it carries sampling risk, the true amount could be larger. The \$15,000 clearly trivial threshold does not remove any item here, since every misstatement exceeds it. Quantitatively the total is well below materiality, so the auditor turns to qualitative factors, such as a covenant or a bonus target that the misstatements help Bear meet, before concluding that the uncorrected misstatements are immaterial.
+
+</MultipleChoice>
+
 ### Qualitative Factors {/* #qualitative-factors */}
 
 A misstatement below materiality can still be material because of its nature or circumstances. The most commonly tested examples:
@@ -120,9 +147,26 @@ Control deficiencies change the nature, timing, and extent of the remaining work
 
 ## Communicating Deficiencies {/* #communicating-deficiencies */}
 
-**Nonissuers (AU-C 265).** The auditor communicates **significant deficiencies and material weaknesses in writing** to those charged with governance, including matters reported in earlier years that remain uncorrected. The auditor also communicates them in writing to management, unless that would be inappropriate (for example, when management is involved in the problem), and communicates other deficiencies that merit management's attention either orally or in writing. The written communication is best made by the report release date and must be made **no later than 60 days after** it. It includes the definitions of the terms used, a description of each deficiency and its potential effects, a statement that the audit was not designed to express an opinion on internal control, and an alert restricting its use to management, those charged with governance, and others within the organization (plus any regulator that requires it). The auditor may **not** issue a written statement that no significant deficiencies were identified, because readers could mistake it for assurance on internal control. A communication stating that no **material weaknesses** were identified is permitted, for example when a regulator asks for one.
+**Nonissuers (AU-C 265).** The auditor communicates **significant deficiencies and material weaknesses in writing** to those charged with governance, including matters reported in earlier years that remain uncorrected. The auditor also communicates them in writing to management, unless that would be inappropriate (for example, when management is involved in the problem), and communicates other deficiencies that merit management's attention either orally or in writing. The written communication is best made by the report release date (the date the auditor grants the entity permission to use the report, which is often a few days after the report date) and must be made **no later than 60 days after** it. It includes the definitions of the terms used, a description of each deficiency and its potential effects, a statement that the audit was not designed to express an opinion on internal control, and an alert restricting its use to management, those charged with governance, and others within the organization (plus any regulator that requires it). The auditor may **not** issue a written statement that no significant deficiencies were identified, because readers could mistake it for assurance on internal control. A communication stating that no **material weaknesses** were identified is permitted, for example when a regulator asks for one.
 
 **Issuers (PCAOB).** The auditor communicates significant deficiencies and material weaknesses **in writing** to management and the audit committee **before the auditor's report is issued**. In an integrated audit, the auditor also communicates to management, in writing, all other deficiencies it identified, and tells the audit committee that it has done so. Material weaknesses are also described in the auditor's adverse report on internal control.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits the December 31, Year 1, financial statements of Polar Inc., a nonissuer, and identifies a material weakness in Polar's controls over inventory. The auditor's report is dated March 1, Year 2, and Honeycomb & Hollow grants Polar permission to use the report on March 15, Year 2. What is the latest date by which Honeycomb & Hollow must communicate the material weakness in writing to those charged with governance?
+
+- March 1, Year 2
+  > This is the report date. AU-C 265 measures the deadline from the report release date, and it allows the written communication to follow the report.
+- March 15, Year 2
+  > This is the report release date, by which the communication is best made. It is the latest date only for an issuer, whose auditor must communicate before the report is issued.
+- April 30, Year 2
+  > This counts 60 days from the report date of March 1. The 60 days run from the report release date, when Polar was granted permission to use the report.
+- [o] May 14, Year 2
+  > The written communication is due no later than 60 days after the report release date of March 15, Year 2: 16 days to the end of March, 30 in April, and 14 in May.
+
+Under AU-C 265, the auditor communicates significant deficiencies and material weaknesses in writing to those charged with governance, and generally to management as well. The communication is best made by the report release date but must be made no later than 60 days after it. The report release date is the date the auditor grants the entity permission to use the report, here March 15, Year 2, so the deadline is May 14, Year 2. The auditor of an issuer has a stricter deadline: before the auditor's report is issued.
+
+</MultipleChoice>
 
 ---
 

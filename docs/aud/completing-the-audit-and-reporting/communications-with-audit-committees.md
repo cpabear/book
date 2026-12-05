@@ -38,6 +38,23 @@ This is the heart of the communication. The auditor discusses:
 
 Fraud and internal control deficiencies have their own communication requirements. Fraud involving management or employees with significant roles in internal control, and any other fraud that causes a material misstatement, is communicated to those charged with governance. Significant deficiencies and material weaknesses must be communicated **in writing** (see [Misstatements and Internal Control Deficiencies](./misstatements-and-internal-control-deficiencies.md)).
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Kodiak Partners, a nonissuer whose board has an audit committee. Which of the following matters should the auditor communicate to the audit committee?
+
+- The specific warehouses chosen for this year's unannounced inventory counts
+  > Naming the sites for surprise counts would make the counts predictable. The auditor describes the planned scope and timing in terms general enough not to undermine the audit.
+- Uncorrected misstatements that the auditor judged to be clearly trivial
+  > The auditor accumulates, and reports to those charged with governance, misstatements other than those that are clearly trivial. Clearly trivial amounts fall below that cutoff.
+- [o] A disagreement over revenue recognition, resolved in the auditor's favor
+  > Disagreements with management about accounting, the scope of the audit, or the report are significant findings whether or not they were resolved, because they show how management approaches its financial reporting.
+- A written affirmation of independence as required by PCAOB Rule 3526
+  > Rule 3526 applies to auditors of issuers. AU-C 260 has no comparable requirement for a nonissuer, although the auditor may discuss independence matters with the committee.
+
+Under AU-C 260, the significant findings the auditor communicates to those charged with governance include disagreements with management, whether or not they were satisfactorily resolved. A disagreement that ended with management adopting the auditor's view still tells the committee how management approaches its reporting. The other three are not required: the overview of planned scope and timing stays general so that procedures such as surprise counts remain unpredictable, misstatements below the clearly trivial threshold are not accumulated or communicated, and the written independence communication under Rule 3526 is an issuer requirement.
+
+</MultipleChoice>
+
 ### Additional Communications for Issuers {/* #additional-communications-for-issuers */}
 
 AS 1301 requires a longer list for issuers. Among other items, the auditor communicates the company's **critical accounting policies and practices** and **critical accounting estimates**, its evaluation of the company's related party transactions and significant unusual transactions, difficult or contentious matters on which the auditor consulted outside the engagement team, and any consultations management had with other accountants. The auditor also provides the audit committee with a **draft of the auditor's report**, including the critical audit matters, and discusses it.

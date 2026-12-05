@@ -29,6 +29,23 @@ Federal awards include awards received directly from a federal agency and awards
 
 **Example:** Panda Community Clinic, a nonprofit, is awarded a \$2 million federal grant but spends only \$820,000 of it during its fiscal year. Because expenditures are below \$1,000,000, no single audit is required, even though the award is larger. The next year the clinic spends \$1.1 million of federal awards, and a single audit is required for that year.
 
+<MultipleChoice>
+
+Under the current Uniform Guidance, which of the following entities must have a single audit for the current fiscal year?
+
+- [o] A nonprofit that expended \$1,200,000 of federal awards passed through by a state
+  > Awards received as a subrecipient through a pass-through entity are federal awards, and \$1,200,000 of expenditures meets the \$1,000,000 threshold.
+- A city that was awarded a \$3,000,000 federal grant and expended \$900,000 of it
+  > The test is federal awards expended, not awarded. The city's \$900,000 of expenditures is below the \$1,000,000 threshold.
+- A for-profit company that expended \$5,000,000 under federal research contracts
+  > Subpart F applies to non-federal entities such as governments, tribes, universities, and nonprofits, not to for-profit companies.
+- A nonprofit that expended \$700,000 of federal grants and earned \$500,000 as a vendor
+  > Payments earned as a contractor selling goods or services are not federal awards to the vendor. Only the \$700,000 counts, which is below the threshold.
+
+A non-federal entity (a state, local government, Indian tribe, institution of higher education, or nonprofit) that expends \$1,000,000 or more of federal awards in its fiscal year must have a single audit, or in limited cases a program-specific audit. Federal awards include those received directly from a federal agency and those received through a pass-through entity, but not payments a vendor earns under someone else's award. The test is expenditures during the year, not the size of the award. Only the nonprofit with \$1,200,000 of pass-through awards expended meets it.
+
+</MultipleChoice>
+
 ---
 
 ## Layers of Standards {/* #layers-of-standards */}
@@ -77,6 +94,8 @@ The auditor does not test compliance for every program. Instead, the Uniform Gui
 | Over \$10 billion to \$20 billion | \$30 million |
 | Over \$20 billion | Total expenditures × 0.15% |
 
+The 2024 revision raised the first tier. Before it, the minimum Type A threshold was \$750,000 and the 3% rate began above \$25 million, so older study materials show those figures.
+
 ### Step 2: Identify Low-Risk Type A Programs {/* #step-2-identify-low-risk-type-a-programs */}
 
 A Type A program can be **low risk** only if it was audited as a major program in at least one of the two most recent audit periods and, in the most recent audit period, it had none of the following:
@@ -90,6 +109,23 @@ Even when those tests are met, the auditor uses judgment: findings, weak oversig
 ### Step 3: Identify High-Risk Type B Programs {/* #step-3-identify-high-risk-type-b-programs */}
 
 The auditor assesses risk only for Type B programs that exceed **25% of the Type A threshold**; smaller programs are not risk-assessed. The auditor is not required to identify more high-risk Type B programs than **one-fourth of the number of low-risk Type A programs**.
+
+<MultipleChoice>
+
+Polar University, a state university, expends \$30 million of federal awards across 22 programs during the current fiscal year. Its largest program expends \$9 million, and Polar qualifies as a low-risk auditee. Under the current Uniform Guidance, the auditor must perform a risk assessment on each Type B program whose expenditures exceed what amount?
+
+- \$187,500
+  > This is 25% of \$750,000, the minimum Type A threshold before the current table. For total expenditures of \$30 million, the current threshold is \$1,000,000.
+- \$225,000
+  > This applies the 3% rate: 3% of \$30 million is \$900,000, and 25% of that is \$225,000. The 3% rate applies only when total expenditures exceed \$34 million.
+- [o] \$250,000
+  > Total expenditures of \$30 million fall in the \$1,000,000 to \$34 million tier, so the Type A threshold is \$1,000,000, and Type B programs above 25% of it are risk-assessed.
+- \$1,000,000
+  > This is the Type A threshold itself, and every Type B program is at or below it. The auditor risk-assesses the Type B programs that exceed 25% of the threshold.
+
+Step 1 sets the Type A threshold: total federal awards expended of \$30 million fall between \$1,000,000 and \$34 million, so the threshold is \$1,000,000. In Step 3, the auditor performs risk assessments only on Type B programs that exceed 25% of the Type A threshold: 25% × \$1,000,000 = \$250,000. Smaller Type B programs are not risk-assessed. Polar's status as a low-risk auditee lowers the coverage requirement in Step 4 to 20%, but it does not change either threshold, and neither does the size of the largest program.
+
+</MultipleChoice>
 
 ### Step 4: Determine the Major Programs and Check Coverage {/* #step-4-determine-the-major-programs-and-check-coverage */}
 
