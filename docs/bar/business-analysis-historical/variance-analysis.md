@@ -1,3 +1,7 @@
+---
+uid: bar-variance-analysis
+---
+
 # Variance Analysis
 
 A budget is a plan, and a variance is the gap between the plan and what happened. Variance analysis turns that gap into an explanation: how much came from selling fewer units, how much from paying more for materials, and how much from a crew that took longer than it should have. The explanation matters more than the number, because it tells managers where to look and who can fix the problem.
@@ -8,7 +12,7 @@ The chapter starts with the framework that every variance fits into: the static 
 
 ---
 
-## The Variance Framework
+## The Variance Framework {/* #the-variance-framework */}
 
 Every variance compares an actual amount with a benchmark, and the skill lies in choosing the benchmark. A **static budget** is set for the volume planned at the start of the period. A **flexible budget** restates revenues and costs for the volume actually achieved, using the budgeted prices and cost behavior (see [Budgeting, Forecasting, and Projection](../business-analysis-prospective/budgeting-forecasting-and-projection.md#budget-approaches)). Comparing actual results with the static budget mixes two different things: the effect of selling a different number of units, and the effect of how well the entity priced and spent. The flexible budget pulls them apart:
 
@@ -17,7 +21,7 @@ Every variance compares an actual amount with a benchmark, and the skill lies in
 
 A variance is **favorable (F)** if it makes operating income higher than the benchmark and **unfavorable (U)** if it makes operating income lower. More revenue is favorable; more cost is unfavorable.
 
-### Worked Example: Polar Inc.
+### Worked Example: Polar Inc. {/* #worked-example-polar-inc */}
 
 **Polar Inc.** budgeted to sell 10,000 units at \$50, with variable costs of \$30 per unit and fixed costs of \$160,000. It actually sold 9,000 units at \$52 each, with variable costs of \$31 per unit and fixed costs of \$165,000.
 
@@ -31,7 +35,7 @@ A variance is **favorable (F)** if it makes operating income higher than the ben
 
 Polar missed its static budget by \$16,000, and the flexible budget shows why. Selling 1,000 fewer units than planned cost \$20,000 of contribution margin (1,000 × \$20). Given the units it did sell, Polar did \$4,000 better than the flexible budget: the \$2 higher price added \$18,000, which more than covered \$9,000 of extra variable cost and \$5,000 of extra fixed cost. Compared with the static budget, variable costs look \$21,000 favorable, but only because Polar made fewer units. Against the flexible budget they ran \$9,000 over, and the materials, labor, and variable overhead variances described below would show where.
 
-### The Variance Map
+### The Variance Map {/* #the-variance-map */}
 
 Every variance in this chapter is a branch of the static budget variance. Read the map from left to right as a series of questions. Did operating income miss the plan because of volume, or because of performance at the volume achieved? If volume, was it the total number of units or the mix? If performance, was it the prices charged, the prices paid for inputs, or the quantity of inputs used?
 
@@ -52,13 +56,13 @@ One variance is missing from the map on purpose: the fixed overhead **production
 
 ---
 
-## Standard Costs
+## Standard Costs {/* #standard-costs */}
 
 A **standard cost** is a predetermined cost for one unit of output: how much of each input it should use, and what each input should cost. Comparing actual costs with the standard costs allowed for the actual output produces **variances**, which point management to the cost drivers that need attention. Standards are usually set at **attainable** (practical) levels that allow for normal waste, breaks, and machine downtime, rather than **ideal** levels that only perfect conditions could achieve. Ideal standards produce unfavorable variances every period, and managers soon learn to ignore them.
 
 Each input cost splits into a **price effect** (paying more or less per unit of input than standard) and a **quantity effect** (using more or less input than standard for the output achieved). In every cost variance formula below, a positive result is **unfavorable** (actual exceeded standard) and a negative result is **favorable**.
 
-### The Standard Cost Card: Panda Industries
+### The Standard Cost Card: Panda Industries {/* #the-standard-cost-card-panda-industries */}
 
 **Panda Industries** makes bamboo storage crates. Its standard cost card for one crate is:
 
@@ -80,7 +84,7 @@ In March, Panda made 2,000 crates. Its actual results were:
 
 The standard cost of 2,000 crates is 2,000 × \$43 = \$86,000. Each quantity variance compares actual inputs with the **standard quantity allowed for the actual output**: 6,000 lbs of material (2,000 × 3) and 1,000 labor hours (2,000 × 0.5). That is the flexible budget idea applied to inputs: Panda is judged against what 2,000 crates should have used, not against the 2,200 it planned to make.
 
-### Direct Materials Variances
+### Direct Materials Variances {/* #direct-materials-variances */}
 
 $$
 \text{Materials Price Variance (MPV)} = \text{AQ} \times (\text{AP} - \text{SP})
@@ -114,7 +118,7 @@ Cr. Raw Materials[a] 31,500
 
 The choice matters for two reasons. Measuring at purchase is the more common method and the better control, because it reports the variance when the purchasing manager acts, not weeks later when production happens to draw the materials, and it lets all raw materials be carried at standard. Measuring at use matches the variance to production, so the materials variances add up exactly to the difference between the actual cost of materials used and their standard cost. The \$40 difference between the two is the price variance on the 200 lbs still in the storeroom (200 × \$0.20). When purchases equal usage, the two methods give the same answer. Exam questions often give both quantities, so read whether the price variance is to be measured at purchase or at use.
 
-### Direct Labor Variances
+### Direct Labor Variances {/* #direct-labor-variances */}
 
 $$
 \text{Labor Rate Variance (LRV)} = \text{AH} \times (\text{AR} - \text{SR})
@@ -131,7 +135,7 @@ AH is actual hours, AR the actual rate, SR the standard rate, and SH the standar
 
 The two labor variances may be linked. Panda may have used less experienced workers at a lower rate, who then took longer to do the work.
 
-### Variable Overhead Variances
+### Variable Overhead Variances {/* #variable-overhead-variances */}
 
 Variable overhead is applied on labor hours, so its variances mirror the labor variances:
 
@@ -147,7 +151,7 @@ For Panda, the spending variance is \$8,820 - (1,050 × \$8) = \$8,820 - \$8,400
 
 Despite its name, the efficiency variance says nothing about using overhead efficiently. It measures the extra overhead that the 50 extra labor hours are assumed to have driven, so it moves with the labor efficiency variance whenever both use the same base. The spending variance captures everything else: paying more for supplies and power, or using more of them per labor hour (Panda spent \$8.40 per actual hour against a standard of \$8.00).
 
-### Fixed Overhead Variances
+### Fixed Overhead Variances {/* #fixed-overhead-variances */}
 
 Fixed overhead is a budgeted lump sum, so there is no quantity of it to use efficiently. Its two variances answer different questions:
 
@@ -166,7 +170,7 @@ The volume variance can also be written as (Denominator Hours - SH Allowed) × F
 
 The spending variance is a control measure: Panda spent \$1,000 more on fixed costs than it budgeted. The production volume variance is not about spending at all. Panda budgeted \$33,000 of fixed costs to support 2,200 crates and applied \$15 of them to each crate it made. It made only 2,000, so 200 crates' worth of fixed cost (\$3,000) was never applied to production. That is the cost of capacity left unused. An unfavorable volume variance signals output below the denominator level, and a favorable one signals output above it. Neither changes the fixed costs actually incurred.
 
-### Two-Way, Three-Way, and Four-Way Analysis
+### Two-Way, Three-Way, and Four-Way Analysis {/* #two-way-three-way-and-four-way-analysis */}
 
 Panda's actual overhead was \$42,820 (\$8,820 + \$34,000), and it applied 1,000 standard hours × \$38 (\$8 + \$30) = \$38,000, so overhead was **\$4,820 underapplied**. Exam questions combine the four overhead variances in different ways:
 
@@ -178,7 +182,7 @@ Panda's actual overhead was \$42,820 (\$8,820 + \$34,000), and it applied 1,000 
 
 The three-way **spending variance** is actual overhead minus the flexible budget for actual hours: \$42,820 - (\$33,000 + 1,050 × \$8) = **\$1,420 U**. The two-way **budget (controllable) variance** is actual overhead minus the flexible budget for standard hours allowed: \$42,820 - (\$33,000 + 1,000 × \$8) = **\$1,820 U**. Every version ends with the same volume variance, and every version adds up to the \$4,820 underapplied.
 
-### Reconciling the Month
+### Reconciling the Month {/* #reconciling-the-month */}
 
 Every variance is a step between actual cost and standard cost, so together they must account for the whole difference. With the materials price variance measured at use:
 
@@ -210,7 +214,7 @@ Read the list as a manager would. The largest item, the \$3,000 volume variance,
 
 ---
 
-## Materials Mix and Yield Variances
+## Materials Mix and Yield Variances {/* #materials-mix-and-yield-variances */}
 
 When a product blends inputs that can substitute for one another, such as grains in a cereal, chemicals in a compound, or senior and junior staff on an engagement, the materials quantity variance can be split further. The **mix variance** measures the cost of using the inputs in a different proportion than the standard recipe. The **yield variance** measures the cost of using more or less total input than the standard allows for the output achieved. The blueprint does not name these variances, and they appear less often than the basic ones, so learn the idea and one example.
 
@@ -236,7 +240,7 @@ Sun Bear saved \$2,625 by using less honey than the recipe calls for, but it too
 
 ---
 
-## Sales Variances: Price, Volume, Mix, and Quantity
+## Sales Variances: Price, Volume, Mix, and Quantity {/* #sales-variances-price-volume-mix-and-quantity */}
 
 When revenue or contribution margin differs from the budget, management wants to know **why**. Sales variances split the difference into three drivers: the prices charged, the number of units sold, and the mix of products sold. The flexible budget comparison above has already isolated the first two for Polar Inc.: an \$18,000 favorable sales price variance and a \$20,000 unfavorable sales volume variance.
 
@@ -264,7 +268,7 @@ $$
 
 In all of these, a positive result is favorable. Some questions measure the volume variance in revenue terms, multiplying by the budgeted price instead of the budgeted CM. Read the requirement to see which one is asked for. When industry data is available, the quantity variance can be split once more, into a **market size variance** (the whole market grew or shrank) and a **market share variance** (the company won or lost share of it).
 
-### Worked Example: Bear Co. Multi-Product Sales
+### Worked Example: Bear Co. Multi-Product Sales {/* #worked-example-bear-co-multi-product-sales */}
 
 **Bear Co.** sells two products. Actual variable cost per unit equaled budget.
 
@@ -295,11 +299,11 @@ A favorable mix variance means the mix shifted toward products with **higher con
 
 ---
 
-## Interpreting Variances
+## Interpreting Variances {/* #interpreting-variances */}
 
 A variance is a signal, not a verdict. Before acting on one, ask who could have controlled it, what else it is connected to, and whether it is worth investigating.
 
-### Who Is Responsible
+### Who Is Responsible {/* #who-is-responsible */}
 
 Responsibility follows control. A variance should be charged to the manager who could have influenced it, which is not always the department where it shows up.
 
@@ -316,13 +320,13 @@ Responsibility follows control. A variance should be charged to the manager who 
 
 If production demands a rush order that forces purchasing to pay express prices, the unfavorable price variance belongs to production's scheduling, not to purchasing.
 
-### Interrelated Variances
+### Interrelated Variances {/* #interrelated-variances */}
 
 Variances often have one cause that shows up in several places. Panda's labor variances are a small example. The \$525 favorable rate variance suggests a crew paid less than standard, perhaps a less experienced one. The same crew took 50 hours longer than standard, which cost \$900 of labor efficiency and, because overhead is applied on labor hours, \$400 of variable overhead efficiency. Judged together, the cheaper crew cost Panda \$775 (\$900 + \$400 - \$525).
 
 The classic chain starts in purchasing. Cheap, lower-grade materials produce a favorable price variance, then an unfavorable quantity variance as more material is scrapped, and an unfavorable labor efficiency variance as workers struggle with it or rework it. A purchasing manager judged only on the price variance is rewarded for a decision that cost the company money. Evaluate linked variances together, and judge the decision that caused them.
 
-### Favorable Variances That Are Bad News
+### Favorable Variances That Are Bad News {/* #favorable-variances-that-are-bad-news */}
 
 Favorable is an arithmetic label. Some favorable variances signal problems:
 
@@ -332,13 +336,13 @@ Favorable is an arithmetic label. Some favorable variances signal problems:
 - A favorable labor efficiency variance from rushing work, followed by returns and warranty claims.
 - A favorable sales price variance that comes with a larger unfavorable sales volume variance, because the price increase drove customers away.
 
-### When to Investigate
+### When to Investigate {/* #when-to-investigate */}
 
 Investigating every variance costs more than it saves, so managers use **management by exception**. A variance is worth investigating when it is material (beyond a threshold set both as a percentage of the standard and as a dollar amount), when it recurs or trends in one direction even if each month is small, when it is controllable so that the investigation can lead to action, and when the likely benefit of correcting the cause exceeds the cost of investigating. Some companies set statistical control limits from a variance's normal fluctuation and investigate only what falls outside them. Large favorable variances deserve a look too: they may reveal a standard that is out of date, or a saving that other departments could copy.
 
 ---
 
-## Choosing the Right Variance: Scenario Cases
+## Choosing the Right Variance: Scenario Cases {/* #choosing-the-right-variance-scenario-cases */}
 
 The Analysis task asks you to work backward from a business question to the variance that answers it. Name the cost driver the question is about, then choose the variance that isolates that driver and holds everything else at standard or budget.
 
@@ -353,13 +357,13 @@ The Analysis task asks you to work backward from a business question to the vari
 | Selling a different number of units | Sales volume variance, split into quantity and mix |
 | Performance at the volume actually achieved | Flexible budget variance |
 
-### Case 1: A Supplier Raises Its Price
+### Case 1: A Supplier Raises Its Price {/* #case-1-a-supplier-raises-its-price */}
 
 **Grizzly Inc.** makes steel shelving and sets a standard price of \$2.40 per pound of steel. In March its main supplier raised the price to \$2.55. Grizzly bought 40,000 lbs and used 38,000 lbs, and the standard quantity allowed for March output was 37,500 lbs. The controller asks how much the price increase cost Grizzly this month, and whether the production manager should answer for it.
 
 The question is about the price paid, so the answer is the materials price variance, measured at purchase because that is when the higher price was paid: 40,000 × (\$2.55 - \$2.40) = **\$6,000 U**. It belongs to purchasing, or, if the increase is market-wide and lasting, to the standard itself, which should be updated. The production manager answers only for the quantity variance, (38,000 - 37,500) × \$2.40 = **\$1,200 U**, which is priced at standard so that the supplier's increase cannot leak into it. If the controller wanted only the price effect on the steel used, the variance at use would be 38,000 × \$0.15 = \$5,700 U.
 
-### Case 2: A New, Untrained Crew
+### Case 2: A New, Untrained Crew {/* #case-2-a-new-untrained-crew */}
 
 **Cub Co.** assembles bunk beds with a standard of 2 labor hours per bed at \$24 per hour, and applies variable overhead at \$10 per labor hour. To meet a large contract, it hired a new crew at \$22 per hour. In May the crew assembled 1,500 beds in 3,300 hours. The plant manager points out that labor cost \$72,600, only \$600 more than the \$72,000 standard (3,000 hours × \$24), and says the cheaper crew paid off. Did it?
 
@@ -374,7 +378,7 @@ The question is whether the crew's lower wage was worth its slower pace, so spli
 
 The favorable rate variance is real, but the 300 extra hours cost more than it saved. Counting the overhead driven by labor hours, the crew cost \$3,600 more than standard, not \$600. If training brings the crew up to standard within a few months, the decision may still pay off, and that is the question to ask next.
 
-### Case 3: Volume Drops and Fixed Overhead Is Underapplied
+### Case 3: Volume Drops and Fixed Overhead Is Underapplied {/* #case-3-volume-drops-and-fixed-overhead-is-underapplied */}
 
 **Kodiak Inc.** budgets fixed manufacturing overhead of \$240,000 a quarter and applies it at \$20 per machine hour, based on a denominator of 12,000 machine hours. In the third quarter demand fell. The output Kodiak made allowed 10,500 standard machine hours, and actual fixed overhead was \$241,500. Kodiak applied 10,500 × \$20 = \$210,000, leaving \$31,500 of fixed overhead underapplied. The CFO asks whether the plant manager overspent.
 
@@ -385,7 +389,7 @@ Split the underapplied amount into its two drivers:
 
 The answer is no: almost all of the underapplied overhead is a volume effect. The volume variance does not mean Kodiak spent \$30,000 more than planned; its fixed costs were close to budget. It means there were fewer units to absorb them.
 
-### Case 4: Sales Shift Toward a Lower-Margin Product
+### Case 4: Sales Shift Toward a Lower-Margin Product {/* #case-4-sales-shift-toward-a-lower-margin-product */}
 
 **Black Bear Outfitters** budgeted sales of 8,000 Standard coolers, with a budgeted contribution margin of \$20 each, and 2,000 Deluxe coolers at \$50 each, for a budgeted contribution margin of \$260,000. It sold exactly 10,000 coolers, as planned, at budgeted prices and costs, but 8,700 were Standard and 1,300 Deluxe. Contribution margin fell to \$239,000. The sales team says it hit its unit target. What went wrong?
 
@@ -401,7 +405,7 @@ The whole \$21,000 shortfall is mix. The budgeted mix earned an average contribu
 
 ---
 
-## Summary of Key Formulas
+## Summary of Key Formulas {/* #summary-of-key-formulas */}
 
 For cost variances, a positive result is unfavorable. For sales variances, a positive result is favorable.
 
@@ -429,7 +433,7 @@ For cost variances, a positive result is unfavorable. For sales variances, a pos
 
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 1. A component has a standard price of \$3.00 per lb. **Sun Bear Co.** bought 10,000 lbs at \$3.10 and used 9,200 lbs, and the standard quantity allowed for actual output was 9,000 lbs. Compute the materials price variance at purchase and at use, and the materials quantity variance.
 

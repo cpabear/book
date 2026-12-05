@@ -1,3 +1,7 @@
+---
+uid: bar-expenditures-and-expenses
+---
+
 # Expenditures and Expenses
 
 Governments report two different measures of what they spend. Governmental funds report **expenditures**: decreases in current financial resources, recognized on the modified accrual basis. The government-wide statements and proprietary funds report **expenses**: the cost of economic resources used up, recognized on the accrual basis. Buying a \$500,000 fire truck with a 10-year life and no salvage value is a \$500,000 expenditure this year but only \$50,000 of expense per year over its life.
@@ -6,7 +10,7 @@ The BAR blueprint asks you to calculate both, with journal entries: expenditures
 
 ---
 
-## The Two Measures Side by Side
+## The Two Measures Side by Side {/* #the-two-measures-side-by-side */}
 
 | | Expenditures | Expenses |
 |---|---|---|
@@ -21,7 +25,7 @@ If a question says "General Fund" or "governmental fund," think expenditures. If
 
 ---
 
-## Expenditures Under Modified Accrual
+## Expenditures Under Modified Accrual {/* #expenditures-under-modified-accrual */}
 
 The general rule is that an expenditure is recognized when the related **fund liability is incurred**: when the goods are received or the services are performed. Most expenditures (salaries, utilities, supplies under the purchase method) follow this rule, just as they would under accrual.
 
@@ -36,7 +40,7 @@ The unmatured portion of each of these is a general long-term liability, reporte
 
 Governmental fund expenditures are classified by **character** and by **function**. Character tells the reader what kind of spending it was: **current** (salaries, supplies, services), **intergovernmental** (payments to other governments), **capital outlay** (acquiring capital assets), and **debt service** (principal and interest). Function tells the reader what it was for: general government, public safety, public works, health and welfare, culture and recreation, and so on.
 
-### Supplies and Prepaid Items: Purchase vs. Consumption Method
+### Supplies and Prepaid Items: Purchase vs. Consumption Method {/* #supplies-and-prepaid-items-purchase-vs-consumption-method */}
 
 A government may account for supplies inventory and prepaid items under either of two methods.
 
@@ -77,7 +81,7 @@ Cr. Inventory of Supplies[a] 52,000
 
 The balance sheet looks the same under both methods. The difference is **when** the expenditure appears: \$60,000 this year under the purchase method, \$52,000 under the consumption method. The government-wide statements always use consumption, so the expense is \$52,000.
 
-### Debt Service
+### Debt Service {/* #debt-service */}
 
 Principal and interest on general long-term debt are expenditures, usually of the **debt service fund**, when they are **due**. Interest is not accrued between payment dates.
 
@@ -91,17 +95,17 @@ Cr. Cash[a] 575,000
 
 There is one optional exception. If the government has already provided resources to the debt service fund for principal and interest that fall due **early in the next year** (no more than one month after year-end), it may accrue the expenditure and the liability at year-end.
 
-### Compensated Absences
+### Compensated Absences {/* #compensated-absences */}
 
 Under **GASB 101** (testable since January 1, 2024), a governmental fund recognizes compensated absences expenditures for the amount that would normally be **liquidated with expendable available financial resources**. In practice, that is leave that has matured: for example, accumulated vacation owed to employees who resigned or retired before year-end but have not yet been paid, plus leave that has been used but not yet paid. The rest of the compensated absences liability is reported only in the government-wide statements. The recognition rules for that full liability are covered in [General and Proprietary Long-Term Liabilities](general-and-proprietary-long-term-liabilities.md).
 
-### Pensions, OPEB, and Claims
+### Pensions, OPEB, and Claims {/* #pensions-opeb-and-claims */}
 
 The same pattern applies to other long-term obligations. A governmental fund's pension or OPEB expenditure equals the amounts paid plus the change in amounts that have matured and remain unpaid (for example, contributions due to the plan at year-end). Claims and judgments are expenditures to the extent the settlement is due and payable at year-end.
 
 ---
 
-## Expenses Under Accrual
+## Expenses Under Accrual {/* #expenses-under-accrual */}
 
 Under the accrual basis, an expense is recognized when the resources are used up, whenever the cash is paid. The contrast with modified accrual is sharpest for these items:
 
@@ -136,7 +140,7 @@ Cr. Accrued Wages Payable[l] 150,000
 
 ---
 
-## Converting Fund Expenditures to Government-Wide Expenses
+## Converting Fund Expenditures to Government-Wide Expenses {/* #converting-fund-expenditures-to-government-wide-expenses */}
 
 When the government-wide statements are prepared, governmental fund expenditures are converted to expenses. The full set of conversion adjustments is covered in [Deriving Government-Wide Financial Statements](deriving-government-wide-financial-statements.md); here is the expenditure side for one fund.
 
@@ -173,7 +177,7 @@ The supplies adjustment works because the purchase method expensed everything bo
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Transaction | Governmental fund (modified accrual) | Government-wide (accrual) |
 |---|---|---|

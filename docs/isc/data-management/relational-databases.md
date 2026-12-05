@@ -1,3 +1,7 @@
+---
+uid: isc-relational-databases
+---
+
 # Relational Databases
 
 Every ledger, subledger, and master file an auditor relies on sits in a database, and the database's design decides how far its data can be trusted. A well-designed relational database refuses an invoice for a customer who does not exist, will not let two invoices share a number, and keeps each customer's credit limit in one place. A poorly designed one accepts those errors quietly, and every report built on it inherits them.
@@ -8,7 +12,7 @@ This chapter builds the vocabulary on a small Bear Co. sales database, the same 
 
 ---
 
-## The Sample Database
+## The Sample Database {/* #the-sample-database */}
 
 **Bear Co.**, a wholesaler of camping gear, records its sales in four related tables. Customers and Invoices are the tables used throughout [SQL Queries](./sql-queries.md#the-sample-database), with the same rows.
 
@@ -62,7 +66,7 @@ The lines agree with the invoices: invoice 5001, for example, is 20 tents at \$4
 
 ---
 
-## Tables, Records, and Fields
+## Tables, Records, and Fields {/* #tables-records-and-fields */}
 
 A relational database stores data in **tables**, each about one kind of thing. Each row is a **record** (one customer, one invoice), and each column is a **field**, also called an **attribute** (the customer's name, the invoice date). The exam may use any of these terms:
 
@@ -74,29 +78,29 @@ A relational database stores data in **tables**, each about one kind of thing. E
 
 A relational table differs from a spreadsheet in two ways: every record has the same fields, and every field holds one value of one kind. A cell holding "20 tents and 50 stoves" is fine in a spreadsheet and wrong in a table, for reasons the section on normalization explains.
 
-### Data Types
+### Data Types {/* #data-types */}
 
 Each field has a **data type**: `INTEGER` for whole numbers such as InvoiceID; `DECIMAL(12, 2)` for exact amounts of up to 12 digits, 2 of them after the decimal point; `VARCHAR(60)` for text of up to 60 characters; and `DATE` for dates. The type is the first integrity rule, because a value of the wrong type behaves wrongly. Stored as text, Bear Co.'s amounts would be compared character by character, so the largest invoice would appear to be \$9,500 ("9" comes after "4"), and a list sorted from largest to smallest would run 9500, 7000, 6000, 45000. Dates stored as text in the form 12/31/2025 sort by month, which puts December 2025 after January 2026. Money also belongs in an exact decimal type rather than a floating-point type (`FLOAT` or `REAL`), which stores many fractions only approximately.
 
 ---
 
-## Keys
+## Keys {/* #keys */}
 
-### Primary and Candidate Keys
+### Primary and Candidate Keys {/* #primary-and-candidate-keys */}
 
 A **primary key** is the field, or set of fields, whose value identifies exactly one record: CustomerID in Customers, InvoiceID in Invoices, ProductID in Products. It must be unique, and it must never be NULL, because a record with no identifier cannot be referred to.
 
 When more than one field could do that job, each is a **candidate key**. In Products, ProductID and ProductName are both unique; for vendors, the vendor number and the taxpayer identification number (TIN) are another pair. The designer picks one candidate as the primary key. The others are **alternate keys**, and they should be declared `UNIQUE` so the database keeps them unique too.
 
-### Foreign Keys
+### Foreign Keys {/* #foreign-keys */}
 
 A **foreign key** is a field that holds the primary key of a record in another table, and it is how tables are linked. Invoices.CustomerID is a foreign key to Customers; InvoiceLines has two, InvoiceID and ProductID. The table that holds the primary key is the **parent**, and the table that holds the foreign key is the **child**. A foreign key need not be unique: Polar Inc.'s ID, 101, appears on two invoices.
 
-### Composite Keys
+### Composite Keys {/* #composite-keys */}
 
 A **composite key** is a primary key made of two or more fields that identify a record only together. No single field in InvoiceLines is unique (invoice 5001 has two lines, and product 201 appears on three invoices), but the pair (InvoiceID, ProductID) is, so it is the table's primary key.
 
-### Natural and Surrogate Keys
+### Natural and Surrogate Keys {/* #natural-and-surrogate-keys */}
 
 A **natural key** means something outside the system: a TIN, a Social Security number, a catalog code. A **surrogate key** is a number the system assigns that means nothing except "this record," such as CustomerID 101. Natural keys make poor primary keys. They can change (a vendor reorganizes and gets a new TIN), and changing a primary key means changing every foreign key that points to it. They can be missing when the record is created, such as a new vendor whose Form W-9 has not arrived. And some are confidential: an SSN used as the employee key is copied into every payroll and benefits table that refers to an employee. That is why most accounting systems use surrogate keys.
 
@@ -114,7 +118,7 @@ Surrogate keys have one weakness an auditor should know: they do not stop duplic
 
 ---
 
-## Relationships and Cardinality
+## Relationships and Cardinality {/* #relationships-and-cardinality */}
 
 A **relationship** links two tables through a foreign key, and its **cardinality** says how many records on each side can be linked to one record on the other. The sample database has all three kinds.
 
@@ -136,11 +140,11 @@ Entity-relationship (ER) diagrams draw the same links with symbols at the ends o
 
 ---
 
-## Data Integrity Rules
+## Data Integrity Rules {/* #data-integrity-rules */}
 
 **Data integrity rules** keep the data a database accepts complete, valid, and consistent. The blueprint asks whether the database *applies* them: whether each rule is written into the schema as a **constraint** that the database enforces on every insert and update, or is merely intended and left to users and programs.
 
-### Entity Integrity
+### Entity Integrity {/* #entity-integrity */}
 
 Every table has a primary key, and no primary key value is NULL or duplicated, so every record can be identified without ambiguity. Without it, two invoices could both be numbered 5003: a payment applied to "invoice 5003" could clear the wrong one, a sales total could count one of them twice, and an auditor selecting 5003 for testing would not know which document to ask for. With the key declared, the database rejects the second one. (This is SQLite's message; other products word it differently.)
 
@@ -149,7 +153,7 @@ INSERT INTO Invoices VALUES (5003, 102, '2026-12-05', 5000, 'Open');
 -- Error: UNIQUE constraint failed: Invoices.InvoiceID
 ```
 
-### Referential Integrity
+### Referential Integrity {/* #referential-integrity */}
 
 Every foreign key value must match an existing record in the parent table, or be NULL where the design allows a missing link. Invoice 5007 shows what happens without it: a \$4,000 receivable from customer 199, whom the system does not know, with no credit limit to check and no address to send a statement to. It also vanishes from any report that joins invoices to customers, as the [SQL Queries](./sql-queries.md#inner-joins) chapter shows. A child record with no parent is called an **orphan**. An enforced foreign key refuses it:
 
@@ -158,7 +162,7 @@ INSERT INTO Invoices VALUES (5007, 199, '2026-12-20', 4000, 'Open');
 -- Error: FOREIGN KEY constraint failed
 ```
 
-### What Happens When a Parent Record Changes
+### What Happens When a Parent Record Changes {/* #what-happens-when-a-parent-record-changes */}
 
 Referential integrity can also be broken from the parent's side. The foreign key's **referential action** decides what happens when someone deletes a parent record that children still point to. Suppose the record being deleted is Polar Inc., which has two invoices totaling \$30,000:
 
@@ -171,13 +175,13 @@ Referential integrity can also be broken from the parent's side. The foreign key
 
 For financial records, `RESTRICT` is the safe rule: customers, vendors, and accounts that have transactions should be deactivated, never deleted. `CASCADE` from Customers to Invoices would let one delete erase \$30,000 of sales, including the \$18,000 still owed on invoice 5003, and the audit trail with them. `SET NULL` leaves receivables with no customer, and it fails anyway when CustomerID is `NOT NULL`. Cascading has its proper place between a document and its own parts: deleting a draft invoice should delete its lines. Updates offer the same choices, and `ON UPDATE CASCADE` is the usual one: if customer 104 were renumbered 404, invoice 5006 would follow it automatically.
 
-### Domain Integrity
+### Domain Integrity {/* #domain-integrity */}
 
 Every value must belong to its field's **domain**: the values that make sense for it, defined by data type, size, format, allowed values or range, and whether it may be empty. Beyond the data type, two constraints apply the rule. `NOT NULL` requires a value; an invoice with no date cannot be assigned to a period and escapes every cutoff test. `CHECK` tests each value against a condition, such as `CHECK (Amount > 0)` or `CHECK (Status IN ('Open', 'Paid', 'Disputed'))`. Without the status check, a clerk can type "Pd," and the invoice drops out of every report that filters on the recognized statuses.
 
 A `CHECK` rejects a value only when its condition is false. For a NULL the condition is unknown, so the value passes: `CHECK (CreditLimit >= 0)` stops a negative credit limit but lets Sun Bear Sporting's NULL through. Only `NOT NULL` stops a missing value.
 
-### Constraints in the Schema
+### Constraints in the Schema {/* #constraints-in-the-schema */}
 
 Each rule becomes one or more constraints in the table definitions, with `UNIQUE` doing for alternate keys what the primary key does for the main one:
 
@@ -232,7 +236,7 @@ CREATE TABLE CustomerTax (
 
 With foreign key enforcement on, this design refuses invoice 5007, a duplicate invoice number, a missing date, a negative amount, a status of "Pd," a second product named Trail Tent, and a line with a quantity of zero. It accepts Sun Bear Sporting's NULL credit limit, for the reason just given.
 
-### Declared Is Not the Same as Enforced
+### Declared Is Not the Same as Enforced {/* #declared-is-not-the-same-as-enforced */}
 
 Reading the table definitions is not enough, because a declared rule may not be applied. Administrators can disable foreign key and check constraints, usually to speed up a bulk load or a migration, and some databases let a constraint be added or re-enabled without checking the rows already in the table. SQLite, the database built into many applications, does not enforce foreign keys at all unless each connection turns enforcement on (`PRAGMA foreign_keys = ON`); with it off, Bear Co.'s Invoices table accepts invoice 5007 despite its `REFERENCES` clause. Other systems enforce rules only in the application: the order entry screen checks that the customer exists, but an import, an interface, or a direct `INSERT` by an administrator never passes through that screen.
 
@@ -249,11 +253,11 @@ Against Bear Co.'s data it returns invoice 5007 (customer 199, \$4,000), which p
 
 ---
 
-## The Data Dictionary
+## The Data Dictionary {/* #the-data-dictionary */}
 
 A **data dictionary** is a catalog of **metadata**, or data about the data: for every table and field, what it means, how it is stored, what values it may hold, and who is responsible for it. It lets someone who did not design the database read it correctly. For an examiner it is also the standard: it states what the database is *supposed* to enforce, so both the schema and the data are tested against it.
 
-### What a Data Dictionary Records
+### What a Data Dictionary Records {/* #what-a-data-dictionary-records */}
 
 | Element | What it records | Example: Invoices.Amount |
 |---|---|---|
@@ -269,7 +273,7 @@ Many dictionaries also record a default value, a sensitivity classification, a r
 
 The technical half of this (names, types, keys, and constraints) is kept by the database itself in its **system catalog**, which updates automatically whenever the structure changes and in many databases can be queried through views such as `INFORMATION_SCHEMA.COLUMNS`. A dictionary built on the catalog is called **active**. The business half (meaning, source, and owner) usually sits in a separately maintained document or tool, a **passive** dictionary, which drifts from the schema whenever someone changes a field without updating it. Updating the dictionary should be a required step in [change management](../information-systems/change-management.md).
 
-### A Sample Dictionary
+### A Sample Dictionary {/* #a-sample-dictionary */}
 
 These are Bear Co.'s entries for the Invoices table, which the controller owns:
 
@@ -283,7 +287,7 @@ These are Bear Co.'s entries for the Invoices table, which the controller owns:
 
 The InvoiceDate entry does real work. It says the date is the shipping date, which tells an auditor that this is the field to use in a revenue cutoff test.
 
-### How an Examiner Uses the Dictionary
+### How an Examiner Uses the Dictionary {/* #how-an-examiner-uses-the-dictionary */}
 
 The examiner reads the dictionary against the schema and against the data, and each comparison finds a different kind of problem.
 
@@ -297,11 +301,11 @@ The dictionary is also the auditor's guide before any query: which date drives c
 
 ---
 
-## Normalization
+## Normalization {/* #normalization */}
 
 **Normalization** organizes fields into tables so that each fact is stored in exactly one place. It works by finding fields that describe something other than the record they sit in and moving them to a table of their own. Each **normal form** removes one kind of misplaced field, and the test to remember is the old one: every non-key field must depend on *the key, the whole key, and nothing but the key*.
 
-### Anomalies: Why Normalize
+### Anomalies: Why Normalize {/* #anomalies-why-normalize */}
 
 Before its current system, Bear Co. tracked sales in a spreadsheet with one row per invoice. These are the rows for four invoices (the dates and statuses are left out to save space):
 
@@ -318,7 +322,7 @@ Storing everything in one table invites three kinds of **anomaly**:
 - **Insert anomaly.** A fact cannot be recorded until an unrelated fact exists. Sun Bear Sporting, an approved customer with no invoices yet, has no row to hold its credit limit.
 - **Delete anomaly.** Deleting one fact destroys another. Delete invoice 5006, Kodiak Partners' only invoice, because it was voided, and the file no longer knows that Kodiak exists.
 
-### First Normal Form
+### First Normal Form {/* #first-normal-form */}
 
 A table is in **first normal form (1NF)** when every field holds a single, atomic value, there are no repeating groups, and each row is identified by a key. The Items column holds several products in one cell. Numbered columns such as Product1, Qty1, Product2, Qty2 are the same problem in another shape: the third product has nowhere to go. The fix is one row per invoice line, identified by the composite key (InvoiceID, ProductID):
 
@@ -335,7 +339,7 @@ A table is in **first normal form (1NF)** when every field holds a single, atomi
 
 The table can now be queried, but the redundancy is worse: Polar Inc.'s name and credit limit appear on four rows, and Trail Tent on three.
 
-### Second Normal Form
+### Second Normal Form {/* #second-normal-form */}
 
 A table is in **second normal form (2NF)** when it is in 1NF and every non-key field depends on the *whole* primary key. A field that depends on only part of a composite key is a **partial dependency**. A table with a single-field key cannot have one, so it is in 2NF as soon as it is in 1NF. To test each field, ask what you need to know to determine it:
 
@@ -356,7 +360,7 @@ Each partial dependency moves to a table keyed by the part it depends on, so the
 
 Products now stores each name once, and it can hold a product before the product sells. UnitPrice stays in InvoiceLines, even though it looks like a copy of the product's price, because it is a different fact: the price charged on this invoice. If the tent's list price rises to \$420 next year, invoices 5001 to 5003 must still show the \$400 that was billed.
 
-### Third Normal Form
+### Third Normal Form {/* #third-normal-form */}
 
 A table is in **third normal form (3NF)** when it is in 2NF and no non-key field depends on another non-key field. A chain such as InvoiceID determining CustomerID, and CustomerID determining CustomerName and CreditLimit, is a **transitive dependency**, and the 2NF Invoices table still has one:
 
@@ -378,7 +382,7 @@ The fix moves the customer fields to a Customers table keyed by CustomerID and l
 
 These are the sample database's tables; the live versions also carry the fields left out above (state, date, status, and list price). Polar Inc.'s credit limit is now stored once instead of four times, customers and products can exist before they have sales, and voiding Kodiak's invoice leaves Kodiak in Customers. Nothing was lost: joining the four tables on their keys rebuilds all eight rows of the 1NF table, which makes the split **lossless**. Higher normal forms exist (Boyce-Codd, fourth, and fifth normal form deal with rarer dependencies), but 3NF is the usual target for a transaction system and for exam questions.
 
-### When Denormalization Is Deliberate
+### When Denormalization Is Deliberate {/* #when-denormalization-is-deliberate */}
 
 **Denormalization** stores some data redundantly on purpose, usually to make reading faster. A data warehouse's star schema keeps each dimension in one wide table so that reports need fewer joins (the [Database Schemas](./data-management.md#database-schemas) section of Data Management compares star and snowflake designs). Because those tables are loaded by a controlled ETL process and are not edited by users, the anomalies that come from changing one fact in several places do not arise.
 
@@ -396,7 +400,7 @@ For the four invoices with lines, it returns no rows. (It uses an inner join, so
 
 ---
 
-## Examining a Database's Structure
+## Examining a Database's Structure {/* #examining-a-databases-structure */}
 
 The blueprint task combines the three tests. Work through them in this order:
 
@@ -410,11 +414,11 @@ The blueprint task combines the three tests. Work through them in this order:
 
 ---
 
-## Example: Examining Polar Inc.'s Purchasing Database
+## Example: Examining Polar Inc.'s Purchasing Database {/* #example-examining-polar-incs-purchasing-database */}
 
 **Polar Inc.** moved its purchasing system to a new database during the year, and its internal auditor examines the structure before relying on the system's reports. Polar's policy requires the purchasing manager's approval for any purchase order (PO) of \$15,000 or more; below that, the buyer's own approval is enough. The auditor receives the schema, an excerpt from the data dictionary, and sample rows. Six problems are planted in them. Try to find them before reading the solution.
 
-### The Schema
+### The Schema {/* #the-schema */}
 
 ```sql
 CREATE TABLE Vendors (
@@ -443,7 +447,7 @@ CREATE TABLE POLines (
 );
 ```
 
-### The Data Dictionary (Excerpt)
+### The Data Dictionary (Excerpt) {/* #the-data-dictionary-excerpt */}
 
 | Field | Type | Key | Required | Rule |
 |---|---|---|---|---|
@@ -457,7 +461,7 @@ CREATE TABLE POLines (
 | POLines.Quantity | Integer | None | Yes | Whole number greater than 0 |
 | POLines.UnitCost | Decimal(12, 2) | None | Yes | Agreed price per unit |
 
-### Sample Rows
+### Sample Rows {/* #sample-rows */}
 
 **Vendors**
 
@@ -490,7 +494,7 @@ CREATE TABLE POLines (
 | 7005 | 1 | BOXES | 4000 | 4.00 |
 | 7005 | 2 | BOXES | -300 | 4.00 |
 
-### Solution
+### Solution {/* #solution */}
 
 Each query below was run against these rows in SQLite, with foreign key enforcement off, as the auditor found the database.
 
@@ -588,7 +592,7 @@ With enforcement on, this design refuses a second vendor with TIN 36-5550001, a 
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Point |
 |---|---|
@@ -607,7 +611,7 @@ With enforcement on, this design refuses a second vendor with TIN 36-5550001, a 
 
 ---
 
-## Common Traps
+## Common Traps {/* #common-traps */}
 
 - **Repeated values are not always redundancy.** A foreign key repeats by design, and a price copied onto an invoice line records what was charged. Ask whether the field describes the record it sits in.
 - **2NF is only about composite keys.** A 1NF table with a single-field key is already in 2NF; a field that depends on another non-key field is a 3NF problem.
@@ -619,7 +623,7 @@ With enforcement on, this design refuses a second vendor with TIN 36-5550001, a 
 
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 1. **Grizzly Inc.**'s Employees table has the fields EmployeeID (a number the payroll system assigns), SSN, EmployeeName, and DepartmentID. Which fields are candidate keys, which makes the better primary key, and what constraint should the other have?
 

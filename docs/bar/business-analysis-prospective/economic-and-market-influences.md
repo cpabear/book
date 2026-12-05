@@ -1,3 +1,7 @@
+---
+uid: bar-economic-and-market-influences
+---
+
 # Economic and Market Influences on Business
 
 No business operates in isolation. Demand for its products rises and falls, inflation changes what its inputs cost and what its debts are worth, and interest rates and exchange rates move the value of its investments and foreign sales. The BAR section expects you to **quantify** these effects (elasticity, real prices, rate and currency sensitivity, opportunity cost) and to **interpret** how market forces shape strategy, up to decisions to acquire or sell a business.
@@ -6,7 +10,7 @@ This chapter starts with supply, demand, and elasticity, then covers inflation, 
 
 ---
 
-## Supply and Demand
+## Supply and Demand {/* #supply-and-demand */}
 
 The **law of demand** says that, all else equal, buyers want less of a product as its price rises. The **law of supply** says that, all else equal, producers offer more as the price rises. The **equilibrium price** is where the two meet: the quantity supplied equals the quantity demanded.
 
@@ -18,7 +22,7 @@ The **law of demand** says that, all else equal, buyers want less of a product a
 | **Surplus** | Quantity supplied exceeds quantity demanded (price is above equilibrium) |
 | **Shortage** | Quantity demanded exceeds quantity supplied (price is below equilibrium) |
 
-### Shifts in Supply and Demand
+### Shifts in Supply and Demand {/* #shifts-in-supply-and-demand */}
 
 A change in a product's own price moves buyers along the demand curve: it changes the **quantity demanded**. A change in anything else shifts the whole curve: it changes **demand**. Demand shifts with buyers' incomes, the prices of substitutes and complements, tastes, expectations, and the number of buyers. Supply shifts with input costs, technology, the number of sellers, and taxes or subsidies.
 
@@ -31,7 +35,7 @@ A change in a product's own price moves buyers along the demand curve: it change
 
 **Example (Bear Co.):** If the cost of paper rises, Bear Co. and its competitors are willing to supply fewer notebooks at every price. Supply decreases, so the market price of notebooks rises and the quantity sold falls. How much of the cost increase Bear Co. can pass on to customers depends on how sensitive they are to price, which is the subject of elasticity.
 
-### Price Elasticity of Demand
+### Price Elasticity of Demand {/* #price-elasticity-of-demand */}
 
 Knowing that demand falls when price rises is not enough to set a price. A company needs to know **how much** it falls. Price elasticity of demand (PED) measures that sensitivity:
 
@@ -57,7 +61,7 @@ The absolute value, 1.5, is greater than 1, so demand is **elastic**. Total reve
 
 Some questions use the **midpoint (arc) method**, which divides each change by the average of the starting and ending values, so the answer is the same whether the price rises or falls. For Bear Co., the quantity change is -3,000 ÷ 8,500 = -35.3% and the price change is \$4 ÷ \$22 = 18.2%, so PED is about -1.94. Demand is still elastic. Use whichever method the question specifies.
 
-### Cross-Price and Income Elasticity
+### Cross-Price and Income Elasticity {/* #cross-price-and-income-elasticity */}
 
 Two related measures look at other influences on demand. **Cross-price elasticity** measures how demand for one good responds to a change in the price of another:
 
@@ -71,7 +75,7 @@ A **positive** value means the goods are **substitutes** (for example, competing
 
 ---
 
-## Inflation
+## Inflation {/* #inflation */}
 
 **Inflation** is a sustained rise in the general price level. It is usually measured with one of three indices:
 
@@ -81,7 +85,7 @@ A **positive** value means the goods are **substitutes** (for example, competing
 | **Producer Price Index (PPI)** | Price changes at the producer (wholesale) level |
 | **GDP Deflator** | The broadest measure; covers all goods and services produced in the economy |
 
-### Real and Nominal Values
+### Real and Nominal Values {/* #real-and-nominal-values */}
 
 A **nominal** amount is stated in current dollars. A **real** amount removes the effect of inflation so it reflects purchasing power. To find a product's real price, divide the nominal price by the price index (with the base year at 1.00). A product that cost \$100 in the base year and \$110 today, when the price index stands at 1.10, has the same real price as before.
 
@@ -99,7 +103,7 @@ $$
 
 **Example (Bear Co.):** Bear Co. holds a bond yielding 7% nominal, and inflation is 3%. The approximate real rate is 7% - 3% = 4%. The exact real rate is (1.07 ÷ 1.03) - 1 = 3.88%.
 
-### Effects on Investments, Debt, and Future Expenses
+### Effects on Investments, Debt, and Future Expenses {/* #effects-on-investments-debt-and-future-expenses */}
 
 | Area | Effect of Inflation |
 |---|---|
@@ -117,7 +121,7 @@ To project a future expense, grow today's cost at the expected inflation rate. A
 
 ---
 
-## Interest Rate Risk
+## Interest Rate Risk {/* #interest-rate-risk */}
 
 Interest rates touch almost every financial decision. When rates rise, borrowing costs more, the present value of future cash flows falls, and bond prices fall. When rates fall, the reverse happens.
 
@@ -139,7 +143,7 @@ The portfolio would lose about \$60,000 of value. The longer the duration, the g
 
 ---
 
-## Currency Exchange Risk
+## Currency Exchange Risk {/* #currency-exchange-risk */}
 
 An entity that buys, sells, or operates abroad is exposed to changes in exchange rates in three ways:
 
@@ -149,7 +153,7 @@ An entity that buys, sells, or operates abroad is exposed to changes in exchange
 | **Translation** | A foreign subsidiary's statements change in dollar terms when they are translated for consolidation | A subsidiary's yen balance sheet is worth fewer dollars after the yen falls |
 | **Economic** | Exchange rates change the entity's competitive position and long-run cash flows | A strong dollar makes U.S. exports more expensive abroad |
 
-### Hedging with Forward Contracts
+### Hedging with Forward Contracts {/* #hedging-with-forward-contracts */}
 
 A **forward contract** fixes an exchange rate today for an exchange on a future date, which removes transaction exposure.
 
@@ -164,7 +168,7 @@ For translation exposure, the accounting matters as well. When a foreign subsidi
 
 ---
 
-## Opportunity Cost
+## Opportunity Cost {/* #opportunity-cost */}
 
 **Opportunity cost** is the benefit given up by choosing one alternative over the next best one. It never appears in the accounting records, but every decision has one, and ignoring it leads to poor choices.
 
@@ -185,7 +189,7 @@ The same idea runs through many exam questions: keeping an asset versus selling 
 
 ---
 
-## Market Influences on Business Strategy
+## Market Influences on Business Strategy {/* #market-influences-on-business-strategy */}
 
 Market forces shape where a company buys its inputs, what it sells, where it sells, and how lean it must run. The blueprint names four kinds of response.
 
@@ -197,7 +201,7 @@ Market forces shape where a company buys its inputs, what it sells, where it sel
 
 **Productivity and cost-cutting initiatives.** When competition or rising costs squeeze margins, companies turn to automation, lean manufacturing to eliminate waste, outsourcing of non-core functions, and economies of scale from higher volume.
 
-### Porter's Five Forces
+### Porter's Five Forces {/* #porters-five-forces */}
 
 Michael Porter's framework explains why some industries are more profitable than others. Profitability depends on five forces:
 
@@ -213,11 +217,11 @@ Industries with high barriers to entry and weak buyer power, such as pharmaceuti
 
 ---
 
-## Acquisitions and Divestitures
+## Acquisitions and Divestitures {/* #acquisitions-and-divestitures */}
 
 Companies acquire other businesses to capture **synergies** (cost savings or added revenue from combining operations), gain **market share** and distribution channels, **diversify** away from a single product or market, or obtain **capabilities** such as technology, talent, or intellectual property.
 
-### Valuing an Acquisition Target
+### Valuing an Acquisition Target {/* #valuing-an-acquisition-target */}
 
 Two valuation approaches are common. **Comparable multiples** value the target by applying the ratios at which similar companies trade:
 
@@ -243,7 +247,7 @@ $$
 \text{Equity Value} = \$32{,}000{,}000 - \$5{,}000{,}000 + \$1{,}000{,}000 = \$28{,}000{,}000
 $$
 
-### Divestitures
+### Divestitures {/* #divestitures */}
 
 A **divestiture** (selling a business unit) makes sense when the unit no longer fits the strategy, is underperforming and absorbing resources, must be separated for regulatory reasons, or is worth more to the company as cash that can be redeployed at a higher return.
 
@@ -262,7 +266,7 @@ Acquisition **synergies are often overestimated**. When comparing opportunities,
 
 ---
 
-## Quantifying Economic and Market Risks
+## Quantifying Economic and Market Risks {/* #quantifying-economic-and-market-risks */}
 
 The measures in this chapter can be collected by type of risk:
 

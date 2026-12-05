@@ -1,10 +1,14 @@
+---
+uid: aud-substantive-procedures
+---
+
 # Substantive Procedures
 
 Tests of controls ask whether the client's safeguards work. **Substantive procedures** go straight to the numbers: they are designed to **detect material misstatements at the assertion level** in classes of transactions, account balances, and disclosures. Every audit includes them, however good the controls are. This chapter explains why they are always required, describes the two kinds (tests of details, including how to evaluate the exceptions they find, and substantive analytical procedures), shows how the assessed risk shapes their nature, timing, and extent, and ends with examples by account.
 
 ---
 
-## Why Substantive Procedures Are Always Required
+## Why Substantive Procedures Are Always Required {/* #why-substantive-procedures-are-always-required */}
 
 Whatever the assessed risk of material misstatement, the auditor must design and perform substantive procedures for the relevant assertions of each **material** class of transactions, account balance, and disclosure. (PCAOB standards state the same rule for each relevant assertion of each **significant** account and disclosure.) The reason is that the risk assessment is a judgment that could be wrong, and internal control has inherent limitations, including the possibility that management overrides it. Effective controls can **reduce** substantive testing, but they can never **eliminate** it.
 
@@ -15,9 +19,9 @@ Two further requirements apply in every audit:
 
 ---
 
-## Two Kinds of Substantive Procedures
+## Two Kinds of Substantive Procedures {/* #two-kinds-of-substantive-procedures */}
 
-### Tests of Details
+### Tests of Details {/* #tests-of-details */}
 
 **Tests of details** examine individual transactions, balances, or disclosure items to determine whether they are correctly stated. They provide direct evidence about specific assertions:
 
@@ -33,13 +37,13 @@ Tests of details are the natural choice when the risk is high, when an account c
 
 Technology has blurred the lines between procedures. An auditor can now analyze every transaction in an account and flag items for follow-up, which looks partly like an analytical procedure and partly like a test of details. **PCAOB amendments to AS 1105 and AS 2301**, effective for fiscal years beginning on or after December 15, 2025, address this. They clarify what makes a procedure a test of details, require the auditor to investigate the items such a test identifies for follow-up and determine whether they indicate misstatements or control deficiencies, and provide that when one procedure is designed to serve more than one purpose (for example, both risk assessment and a test of details), the auditor must achieve the objective of each purpose. They also close a gap: when the auditor tests only the items an analysis flagged, the auditor must consider whether the **items not selected** could still contain a material misstatement and, if so, perform substantive procedures on them.
 
-### Evaluating Exceptions in Tests of Details
+### Evaluating Exceptions in Tests of Details {/* #evaluating-exceptions-in-tests-of-details */}
 
 An **exception** in a test of details is a difference between what was recorded and what the evidence supports. The auditor determines its **cause** (a one-time error, a systematic problem, or possible fraud), whether it is truly a **misstatement** rather than, say, a timing difference that reverses correctly, and its **amount**. Misstatements found in a sample are **projected** to the population (see [Sampling for Substantive Tests](../audit-sampling/sampling-for-substantive-tests.md)), and every misstatement is accumulated for the evaluation described in [Misstatements and Internal Control Deficiencies](../completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies.md). The auditor also asks what the exception says about the controls and about the original risk assessment.
 
 **Example:** The auditor vouches recorded sales of \$500,000 at Polar Inc., drawn from a population of \$5,000,000, and finds two invoices billed above the contract price, overstating sales by \$4,000. The projected misstatement is \$4,000 ÷ \$500,000 = 0.8%, times \$5,000,000 = \$40,000. Investigating the cause, the auditor learns that a price reduction for one customer was never entered in the price file. Because the error is systematic, the auditor asks Polar to identify every sale to that customer after the price change, so the full amount can be measured rather than estimated, and evaluates the failure to update the price file as a possible control deficiency.
 
-### Substantive Analytical Procedures
+### Substantive Analytical Procedures {/* #substantive-analytical-procedures */}
 
 **Substantive analytical procedures** develop an independent **expectation** of a recorded amount and compare it with the amount recorded. If the difference is larger than the auditor can accept, the auditor investigates.
 
@@ -49,7 +53,7 @@ Substantive analytical procedures work best when the relationships among the dat
 
 ---
 
-## Nature, Timing, and Extent
+## Nature, Timing, and Extent {/* #nature-timing-and-extent */}
 
 The auditor tailors substantive procedures to the **assessed risk of material misstatement**. The higher the risk, the more **persuasive** the evidence must be, and persuasiveness comes from all three dimensions, not just from testing more items.
 
@@ -75,7 +79,7 @@ The auditor tailors substantive procedures to the **assessed risk of material mi
 
 ---
 
-## Examples by Account
+## Examples by Account {/* #examples-by-account */}
 
 | Account | Test of Details | Substantive Analytical Procedure |
 |---|---|---|

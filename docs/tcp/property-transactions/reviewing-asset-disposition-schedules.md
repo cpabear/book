@@ -1,3 +1,7 @@
+---
+uid: tcp-reviewing-asset-disposition-schedules
+---
+
 # Review Exercise: Asset Disposition Schedules
 
 A schedule of asset dispositions lists everything a business sold, traded, scrapped, or lost during the year, with the gain or loss on each. Tax software turns it into Form 4797, Form 6252, Form 4684, and Schedule D, and it computes recapture and netting without arithmetic errors, but only for the dispositions it is told about, at the amounts and asset types it is given. The errors that survive are input errors: a trade-in nobody entered, a sales price copied from the wrong line of a closing statement, book basis where tax basis belongs, a buyer who is the owner's own company.
@@ -8,11 +12,11 @@ This chapter starts with how to work the review in three passes (completeness, a
 
 ---
 
-## How to Review an Asset Disposition Schedule
+## How to Review an Asset Disposition Schedule {/* #how-to-review-an-asset-disposition-schedule */}
 
 Work the schedule in three passes, in this order. There is no point characterizing a gain whose amount is wrong, or checking amounts on a list that is missing a sale.
 
-### Completeness: Find Every Disposition
+### Completeness: Find Every Disposition {/* #completeness-find-every-disposition */}
 
 A disposition schedule is usually built from the book fixed-asset system's disposal report, and assets leave a business in ways that never reach that report. So test completeness from the other side: start with every document that could show a disposition and find each one on the schedule.
 
@@ -23,7 +27,7 @@ A disposition schedule is usually built from the book fixed-asset system's dispo
 - **Abandonments and scrapping.** Equipment junked during the year produces an ordinary loss of its remaining basis.
 - **Related-party transfers.** Read minutes, leases, and purchase agreements for sales to owners, family members, and commonly controlled entities. These rarely come with a Form 1099 and often carry the largest adjustments.
 
-### Accuracy: Amount Realized and Adjusted Basis
+### Accuracy: Amount Realized and Adjusted Basis {/* #accuracy-amount-realized-and-adjusted-basis */}
 
 Gain is [amount realized minus adjusted basis](../../reg/property-transactions/gains-and-losses.md#computing-gain-or-loss), and each side has a classic error.
 
@@ -33,7 +37,7 @@ The **adjusted basis** must come from the tax fixed-asset records, not the books
 
 Basis is reduced by depreciation **allowed or allowable** (§1016(a)(2)), which is why Form 4797 asks for "depreciation allowed or allowable." If the client failed to claim depreciation it was entitled to, basis still drops by the amount it could have claimed. Missed depreciation can often be recovered: when it was missed on two or more consecutive returns, the client can generally claim it with an automatic accounting method change on Form 3115 filed for the year of sale. Finally, real property sold with its land must be split between building and land, using the contract allocation or an appraisal, because they go in different parts of Form 4797.
 
-### Character: Apply the Rules in Order
+### Character: Apply the Rules in Order {/* #character-apply-the-rules-in-order */}
 
 Character follows the [order of operations](./gains-and-losses-on-asset-disposition.md#putting-it-together-the-order-of-operations) taught in the main chapter, with the related party rules added. Ask these questions asset by asset, then for the year:
 
@@ -46,7 +50,7 @@ Character follows the [order of operations](./gains-and-losses-on-asset-disposit
 
 Stock sales have their own checks. A loss on [§1244 stock](./gains-and-losses-on-asset-disposition.md#section-1244-small-business-stock) is ordinary up to \$50,000 a year (\$100,000 on a joint return) only for an original holder of stock issued for money or property by a corporation capitalized at \$1,000,000 or less. A §1202 exclusion depends on the acquisition date and holding period.
 
-### Validation Checks and Diagnostics
+### Validation Checks and Diagnostics {/* #validation-checks-and-diagnostics */}
 
 Tax software raises two kinds of messages. **Validation checks** test whether the forms agree with each other and with information returns: Form 4797, line 1a against the Forms 1099-S and 1099-B on file, the depreciation in Part III against the tax fixed-asset ledger, Form 6252's recapture line against Part III, and the lookback line against last year's file. **Diagnostics** flag inputs that look wrong: a building in Part I with depreciation, a corporation's building with no §291 amount, or an asset retired in the fixed-asset ledger with no disposition.
 
@@ -54,7 +58,7 @@ Work every message the same way. Trace it to the source document, apply the rule
 
 ---
 
-## Reference: Where Each Disposition Goes
+## Reference: Where Each Disposition Goes {/* #reference-where-each-disposition-goes */}
 
 Line numbers follow the IRS's draft 2026 Form 4797. It adds lines for livestock (lines 7 and 18) and a checkbox for qualified production property (line 27), so most lines moved: Part II now starts at line 11 and Part III at line 21 (lines 10 and 19 on the 2025 form). On the exam, use the form excerpt you are given.
 
@@ -78,11 +82,11 @@ An individual's unrecaptured §1250 gain is figured on a worksheet in the Schedu
 
 ---
 
-## Exercise 1: Logan
+## Exercise 1: Logan {/* #exercise-1-logan */}
 
 Logan, who is single, runs Brown Bear Landscaping as a sole proprietorship and owned a small office building that he leased to tenants. A staff accountant prepared his 2026 disposition schedule in tax software the firm adopted this year, converting its client files from another program. You are the reviewer.
 
-### Source Data
+### Source Data {/* #source-data */}
 
 1. **Office building.** Logan bought the building in January 2014 for \$750,000: \$585,000 for the building and \$165,000 for the land. It is nonresidential real property depreciated straight-line over 39 years, \$15,000 a year. The depreciation schedule shows \$157,500 claimed through the sale, including \$8,125 for 2026. The 2021 and 2022 returns claimed none, because the building stood vacant for those two years while listed for rent with a broker.
 2. **Building sale.** On July 15, 2026, Logan sold the building and land to an unrelated buyer. The closing statement shows a contract price of \$1,000,000, allocated by appraisal \$800,000 to the building and \$200,000 to the land; \$50,000 of commissions and closing costs; payoff of Logan's \$310,000 mortgage; and \$640,000 of cash to seller. Form 1099-S reports gross proceeds of \$1,000,000.
@@ -91,7 +95,7 @@ Logan, who is single, runs Brown Bear Landscaping as a sole proprietorship and o
 5. **Stock.** In 2021 Logan paid \$70,000 for shares issued to him directly by Moon Bear Compost Inc., a domestic corporation that raised \$600,000 in total for its stock and ran a composting business. It dissolved in 2026 with nothing left for shareholders.
 6. **Prior §1231 results.** Logan's 2023 return reported a net §1231 loss of \$40,000, deducted as ordinary. His 2024 return reported a net §1231 gain of \$15,000, all of it treated as ordinary under the lookback. He had no §1231 transactions in 2021, 2022, or 2025, and he has no capital loss carryover.
 
-### Draft Schedule
+### Draft Schedule {/* #draft-schedule */}
 
 | No. | Property | Sales price | Basis | Depreciation | Gain (loss) |
 |---:|---|---:|---:|---:|---:|
@@ -101,7 +105,7 @@ Logan, who is single, runs Brown Bear Landscaping as a sole proprietorship and o
 
 The building and land are on one line in Form 4797, Part I. For the skid steer, the draft Form 6252 uses a gross profit percentage of 100%, so \$15,000 of gain is reported in 2026 on Form 4797, line 4, and \$15,000 in each of 2027 and 2028. Form 4797, line 8 is a \$62,500 net §1231 gain, carried to Schedule D, line 11. The stock is a \$70,000 long-term capital loss on Form 8949, so Schedule D shows a \$7,500 net capital loss: \$3,000 deducted and \$4,500 carried to 2027. The software treated the truck trade as a like-kind exchange and put the new truck on the depreciation schedule at \$43,949, the old truck's basis plus the cash paid.
 
-### Messages Raised by the Software
+### Messages Raised by the Software {/* #messages-raised-by-the-software */}
 
 | No. | Message |
 |---:|---|
@@ -112,7 +116,7 @@ The building and land are on one line in Form 4797, Part I. For the skid steer, 
 
 Before reading the solution, work each message against the source data, then read every line of the draft against the notes. Three errors raised no message.
 
-### Solution
+### Solution {/* #solution */}
 
 **Message 1: the sales price.** The draft used cash to seller, the price after commissions and after the mortgage payoff. Paying off Logan's own mortgage out of the proceeds does not reduce what he realized, and commissions belong in basis as an expense of sale. The gross sales price is the \$1,000,000 on Form 1099-S, split by the appraisal: \$800,000 for the building and \$200,000 for the land, with the \$50,000 of costs split the same way (\$40,000 and \$10,000). The building goes in Part III. The land goes in Part I, line 2, with a gain of \$200,000 - \$165,000 - \$10,000 = **\$25,000**.
 
@@ -160,11 +164,11 @@ The recapture on line 14 is the truck's \$31,051 plus the skid steer's \$45,000.
 
 ---
 
-## Exercise 2: Panda Industries Inc.
+## Exercise 2: Panda Industries Inc. {/* #exercise-2-panda-industries-inc */}
 
 Panda Industries Inc. is a calendar-year C corporation that makes outdoor furniture. Kai owns 80% of its stock, and unrelated investors own the rest. In 2026 Panda moved into a new plant and sold or lost several assets. A staff accountant built the disposition schedule from the book fixed-asset disposal report and entered every item on Form 4797, Part I.
 
-### Source Data
+### Source Data {/* #source-data-1 */}
 
 1. **CNC router.** Panda bought it and placed it in service in March 2025 for \$400,000. The 2025 tax depreciation schedule shows a \$400,000 special depreciation allowance. For books, Panda depreciates it straight-line over 10 years: \$60,000 through its sale. In September 2026 Panda sold it to an unrelated used-equipment dealer for \$330,000.
 2. **Warehouse.** Panda bought the warehouse in 2008: \$780,000 for the building and \$200,000 for the land. Straight-line tax depreciation through the June 2026 sale was \$360,000. The closing statement shows a price of \$1,200,000 (\$900,000 for the building and \$300,000 for the land, per the contract), paid as \$700,000 in cash and the unrelated buyer's assumption of Panda's \$500,000 mortgage, and \$60,000 of commissions and closing costs.
@@ -172,7 +176,7 @@ Panda Industries Inc. is a calendar-year C corporation that makes outdoor furnit
 4. **Headquarters.** Bought in 2012: \$500,000 for the building and \$250,000 for the land. Straight-line tax depreciation through the sale was \$190,000. In December 2026 Panda sold the property to Kai for \$600,000 in cash, its appraised value (\$420,000 for the building and \$180,000 for the land), and Kai leased it back to Panda.
 5. **History.** Panda had no §1231 losses in 2021 through 2025. It has a \$500,000 capital loss carryover from 2024, when it sold its stake in a failed supplier.
 
-### Draft Schedule
+### Draft Schedule {/* #draft-schedule-1 */}
 
 | No. | Property | Sales price | Basis | Depreciation | Gain (loss) |
 |---:|---|---:|---:|---:|---:|
@@ -184,7 +188,7 @@ Panda Industries Inc. is a calendar-year C corporation that makes outdoor furnit
 
 Basis includes the expense of sale, as Form 4797 does. Line 8 is a \$550,000 net §1231 gain, carried to Schedule D (Form 1120), line 11, where it absorbs the whole \$500,000 capital loss carryover and leaves \$50,000 of capital gain net income. Part II is blank.
 
-### Messages Raised by the Software
+### Messages Raised by the Software {/* #messages-raised-by-the-software-1 */}
 
 | No. | Message |
 |---:|---|
@@ -193,7 +197,7 @@ Basis includes the expense of sale, as Form 4797 does. Line 8 is a \$550,000 net
 | 3 | The tax fixed-asset ledger shows asset 11 (forklift) retired on 5/14/2026, reason "casualty." No matching entry on Form 4684 or Form 4797. |
 | 4 | Assets 2 and 3 (warehouse): gross sales price (\$1,200,000) exceeds the cash received at closing (\$640,000). |
 
-### Solution
+### Solution {/* #solution-1 */}
 
 **Message 1: book basis.** Panda acquired the router after January 19, 2025, so it claimed 100% bonus depreciation in 2025, and its tax basis is zero. The gain is **\$330,000**, less than the \$400,000 of depreciation, so all of it is §1245 ordinary income in Part III. The draft's \$10,000 §1231 loss was a book number. Had Panda bought the router under a binding contract signed before January 20, 2025, its 2025 bonus rate would have been 40%, and its basis would be higher; either way the tax ledger, not the reviewer's assumption, supplies the figure.
 
@@ -231,7 +235,7 @@ The recapture on line 14 is the router's \$330,000, the §291 amount of \$72,000
 
 ---
 
-## Review Checklist
+## Review Checklist {/* #review-checklist */}
 
 - **Completeness.** Every asset retired from the tax depreciation schedule, every Form 1099-S, 1099-B, and 1099-DA, every insurance settlement and condemnation award, every trade-in on a purchase invoice, and every abandonment is on the schedule.
 - **Amount realized.** The gross contract price, including liabilities assumed by the buyer or paid off at closing, agrees with the closing statement and Form 1099-S, and selling expenses are added to basis.
@@ -250,7 +254,7 @@ Simulations plant a familiar set of errors: a sales price copied from cash to se
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Check | Rule applied in the exercises |
 |---|---|

@@ -1,10 +1,14 @@
+---
+uid: aud-misstatements-and-internal-control-deficiencies
+---
+
 # Misstatements and Internal Control Deficiencies
 
 By the end of fieldwork the auditor has a list of everything that went wrong: amounts that were misstated and controls that did not work. Before forming an opinion, the auditor has to decide what that list adds up to. Do the uncorrected misstatements make the financial statements materially misstated? How serious are the control failures, and who must be told about them? This chapter covers the types of misstatements, how the auditor accumulates them and prepares a summary, how uncorrected misstatements are evaluated, and how control deficiencies are classified and communicated. It follows AU-C 450 and AU-C 265 for nonissuers, with the PCAOB differences noted.
 
 ---
 
-## Types of Misstatements
+## Types of Misstatements {/* #types-of-misstatements */}
 
 A **misstatement** is a difference between the amount, classification, presentation, or disclosure of an item as reported and what the financial reporting framework requires. Misstatements come in three types:
 
@@ -18,7 +22,7 @@ The distinction matters in the evaluation. A factual misstatement is certain. A 
 
 ---
 
-## Accumulating Misstatements
+## Accumulating Misstatements {/* #accumulating-misstatements */}
 
 The auditor accumulates every misstatement identified during the audit except those that are **clearly trivial**: amounts so small that they would be inconsequential individually or in the aggregate, judged by size, nature, or circumstances. Firms commonly set the clearly trivial threshold at a small percentage of materiality, often 5% or less. "Clearly trivial" is a much lower bar than "not material." A misstatement that is not clearly trivial must be accumulated and evaluated even if it looks immaterial on its own.
 
@@ -34,19 +38,19 @@ The auditor also watches the running total. If the accumulated misstatements app
 
 ---
 
-## Evaluating Uncorrected Misstatements
+## Evaluating Uncorrected Misstatements {/* #evaluating-uncorrected-misstatements */}
 
-### First, Reassess Materiality
+### First, Reassess Materiality {/* #first-reassess-materiality */}
 
 Materiality was set at the planning stage, often using estimated or interim results. Before evaluating the uncorrected misstatements, the auditor reassesses whether materiality is still appropriate in light of the entity's **actual** results, and revises it if necessary.
 
-### Then Evaluate Individually and in the Aggregate
+### Then Evaluate Individually and in the Aggregate {/* #then-evaluate-individually-and-in-the-aggregate */}
 
 The auditor considers whether the uncorrected misstatements are material **individually or in the aggregate**, considering their size and nature in relation to particular accounts, classes of transactions, and disclosures, and to the financial statements as a whole. The aggregate includes the effect of uncorrected misstatements from **prior periods** that carry into the current year.
 
 Two rules of thumb help. First, a misstatement that is material on its own is unlikely to be offset by other misstatements. Second, misstatements affect different totals. A misclassification between two income statement line items changes those lines but not net income, so it is evaluated against the lines it affects rather than added to misstatements that change income.
 
-### Example: Summary of Uncorrected Misstatements
+### Example: Summary of Uncorrected Misstatements {/* #example-summary-of-uncorrected-misstatements */}
 
 Materiality for Honey Entertainment is \$500,000 of pretax income. The auditor's summary of uncorrected misstatements shows:
 
@@ -62,7 +66,7 @@ The \$180,000 misclassification in item 4 does not enter the income total, becau
 
 The working paper usually also lists the misstatements management **corrected**, in a separate section with the same columns. They no longer affect the financial statements, but they show where the entity's controls failed, and auditors of issuers communicate those that might not have been detected except through the audit to the audit committee.
 
-### Qualitative Factors
+### Qualitative Factors {/* #qualitative-factors */}
 
 A misstatement below materiality can still be material because of its nature or circumstances. The most commonly tested examples:
 
@@ -80,15 +84,15 @@ Exam questions often give a misstatement below materiality and then add one fact
 
 :::
 
-### The Effect on the Opinion
+### The Effect on the Opinion {/* #the-effect-on-the-opinion */}
 
 If uncorrected misstatements are material, individually or in the aggregate, and management will not correct them, the financial statements are materially misstated and the auditor modifies the opinion. For example, Kodiak Partners has \$180,000 of uncorrected misstatements against materiality of \$200,000, and they include an overstatement of revenue that lets Kodiak meet a loan covenant. The auditor concludes they are material in the aggregate. Because their effect is confined to a few accounts, the auditor issues a **qualified opinion**; if the effect were pervasive, the opinion would be adverse.
 
 ---
 
-## Internal Control Deficiencies
+## Internal Control Deficiencies {/* #internal-control-deficiencies */}
 
-### Definitions
+### Definitions {/* #definitions */}
 
 | Classification | Definition |
 |---|---|
@@ -96,7 +100,7 @@ If uncorrected misstatements are material, individually or in the aggregate, and
 | **Significant deficiency** | A deficiency, or combination of deficiencies, that is less severe than a material weakness yet important enough to merit the attention of those charged with governance |
 | **Material weakness** | A deficiency, or combination of deficiencies, such that there is a **reasonable possibility** that a **material** misstatement of the financial statements will not be prevented, or detected and corrected, on a timely basis |
 
-### Evaluating Severity
+### Evaluating Severity {/* #evaluating-severity */}
 
 Severity depends on two questions: **how likely** is it that the deficiency could result in a misstatement, and **how large** could that misstatement be? A material weakness requires both a reasonable possibility (more than remote) and a potential misstatement that is material. If either is missing, the deficiency may still be a significant deficiency, a judgment about whether it deserves governance's attention. Severity depends on what **could** happen, not on whether a misstatement actually occurred, and the auditor considers compensating controls that would reduce the risk.
 
@@ -106,7 +110,7 @@ Certain findings are **indicators of a material weakness**: fraud of any size by
 
 **Example.** Polar Inc. occasionally fails to get a second signature on purchase orders over \$10,000, but a supervisor reviews every purchase on a monthly report and would catch an unauthorized order. The compensating review makes a material misstatement unlikely, so this is a **deficiency**, and at most a significant deficiency.
 
-### Effect on the Audit
+### Effect on the Audit {/* #effect-on-the-audit */}
 
 Control deficiencies change the nature, timing, and extent of the remaining work. When a control the auditor planned to rely on does not work, the auditor assesses control risk higher for the related assertions and responds with more persuasive substantive evidence: larger samples, more testing at year-end rather than at an interim date, and more reliable types of evidence. In an integrated audit of an issuer, a material weakness also requires an **adverse opinion on internal control over financial reporting**, even if the financial statements themselves are fairly stated.
 
@@ -114,7 +118,7 @@ Control deficiencies change the nature, timing, and extent of the remaining work
 
 ---
 
-## Communicating Deficiencies
+## Communicating Deficiencies {/* #communicating-deficiencies */}
 
 **Nonissuers (AU-C 265).** The auditor communicates **significant deficiencies and material weaknesses in writing** to those charged with governance, including matters reported in earlier years that remain uncorrected. The auditor also communicates them in writing to management, unless that would be inappropriate (for example, when management is involved in the problem), and communicates other deficiencies that merit management's attention either orally or in writing. The written communication is best made by the report release date and must be made **no later than 60 days after** it. It includes the definitions of the terms used, a description of each deficiency and its potential effects, a statement that the audit was not designed to express an opinion on internal control, and an alert restricting its use to management, those charged with governance, and others within the organization (plus any regulator that requires it). The auditor may **not** issue a written statement that no significant deficiencies were identified, because readers could mistake it for assurance on internal control. A communication stating that no **material weaknesses** were identified is permitted, for example when a regulator asks for one.
 
@@ -122,7 +126,7 @@ Control deficiencies change the nature, timing, and extent of the remaining work
 
 ---
 
-## Putting It Together
+## Putting It Together {/* #putting-it-together */}
 
 Near the end of the audit, the auditor:
 

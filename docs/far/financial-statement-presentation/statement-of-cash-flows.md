@@ -1,10 +1,14 @@
+---
+uid: far-statement-of-cash-flows
+---
+
 # Statement of Cash Flows
 
 The **statement of cash flows** reports the cash that came into and went out of an entity during a period, sorted into **operating**, **investing**, and **financing** activities. It reconciles the beginning and ending cash balances and answers one question: where did cash come from, and where did it go? The question matters because accrual accounting and cash can tell different stories. A company can report strong net income and still run out of cash, or report a net loss while generating cash. FAR tests this statement heavily, mostly through the indirect method: preparing the operating section from net income, classifying individual transactions, and spotting errors. This chapter covers what counts as cash, the three sections, both methods for the operating section, a complete statement, and the required supplemental disclosures.
 
 ---
 
-## What the Statement Explains
+## What the Statement Explains {/* #what-the-statement-explains */}
 
 The statement explains the change in **cash, cash equivalents, and restricted cash** together. Cash equivalents are short-term, highly liquid investments with an **original maturity of three months or less** from the date the entity buys them, such as Treasury bills, commercial paper, and money market funds (see the [cash and receivables](../assets/cash-and-receivables.md) chapter for the details of the three-month rule). Restricted cash may be reported in a separate line on the balance sheet, but it is included in the beginning and ending totals of the statement of cash flows, so moving cash into or out of a restricted account is not a cash flow. When restricted cash is shown separately on the balance sheet, the entity reconciles the balance sheet lines to the statement's totals.
 
@@ -12,23 +16,23 @@ Because cash equivalents are already part of "cash," buying a 60-day Treasury bi
 
 ---
 
-## The Three Sections
+## The Three Sections {/* #the-three-sections */}
 
-### Operating Activities
+### Operating Activities {/* #operating-activities */}
 
 **Cash flows from operating activities** come from the entity's principal revenue-producing activities. They generally involve the items that make up net income and the changes in current assets and current liabilities. Inflows include cash received from customers and interest and dividends received. Outflows include cash paid to suppliers and employees, interest, income taxes, and other operating expenses.
 
 Operating is also the default category: a cash flow that is not an investing or financing activity is operating.
 
-### Investing Activities
+### Investing Activities {/* #investing-activities */}
 
 **Cash flows from investing activities** come from acquiring and disposing of long-term assets and of investments that are not cash equivalents. Inflows include proceeds from selling property, plant, and equipment (PP&E), selling debt and equity securities of other entities, collecting the principal of loans made to others, and selling a business. Outflows are the reverse: buying PP&E, buying investments, making loans, and acquiring a business.
 
-### Financing Activities
+### Financing Activities {/* #financing-activities */}
 
 **Cash flows from financing activities** come from obtaining resources from **owners** and **creditors**, returning resources to owners, and repaying amounts borrowed. Inflows include proceeds from issuing stock, bonds, and notes, and from bank borrowings. Outflows include repurchasing stock (treasury stock), paying dividends, repaying debt principal, and paying the principal portion of finance lease payments.
 
-### Classifications That Are Easy to Get Wrong
+### Classifications That Are Easy to Get Wrong {/* #classifications-that-are-easy-to-get-wrong */}
 
 A few classifications run against intuition, and they are tested constantly:
 
@@ -52,7 +56,7 @@ Not-for-profit entities use the same three sections, with one notable difference
 
 ---
 
-## The Indirect Method
+## The Indirect Method {/* #the-indirect-method */}
 
 The **indirect method** starts with **net income** and adjusts it to cash from operations. It is the method used by almost all companies in practice and the one most often tested. The adjustments fall into three groups:
 
@@ -96,7 +100,7 @@ Depreciation is not a source of cash. It is added back only because it was subtr
 
 ---
 
-## The Direct Method
+## The Direct Method {/* #the-direct-method */}
 
 The **direct method** reports the actual cash receipts and payments from operating activities. It is more informative but rarely used in practice:
 
@@ -127,7 +131,7 @@ Net cash from operations is the same under both methods. An entity that uses the
 
 ---
 
-## A Complete Statement
+## A Complete Statement {/* #a-complete-statement */}
 
 **Polar Co.: Statement of Cash Flows (Year Ended December 31)**
 
@@ -164,7 +168,7 @@ Notice that the \$5,000 loss on the equipment is added back in operating activit
 
 ---
 
-## Supplemental Disclosures
+## Supplemental Disclosures {/* #supplemental-disclosures */}
 
 Even under the indirect method, the entity must disclose **cash paid for interest** (net of amounts capitalized) and **cash paid for income taxes**, because the indirect method buries them inside net income. Under ASU 2023-09, the income tax note also breaks income taxes paid down by federal, state, and foreign jurisdictions; see the [notes to financial statements](./notes-to-financial-statements.md) chapter. The entity also discloses its policy for deciding which investments are cash equivalents and, when restricted cash is reported separately, the nature of the restrictions.
 
@@ -188,7 +192,7 @@ Dividends paid are financing, and interest paid is operating. Gains on sales of 
 
 ---
 
-## Practice Problem
+## Practice Problem {/* #practice-problem */}
 
 Cub Entertainment provides the following data for the year:
 

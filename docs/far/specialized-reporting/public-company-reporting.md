@@ -1,14 +1,18 @@
+---
+uid: far-public-company-reporting
+---
+
 # Public Company Reporting (SEC, EPS)
 
 A company whose securities trade publicly in the United States takes on a continuing duty to report to investors. The **Securities Exchange Act of 1934** requires registered companies to file periodic reports with the **Securities and Exchange Commission (SEC)**, and the SEC's rules say what those reports contain and when they are due. Public companies must also report **earnings per share (EPS)**, the most widely quoted measure of a company's performance. FAR tests both halves of this chapter: the purpose of Forms 10-K, 10-Q, and 8-K and the main items in the 10-K and 10-Q, and the calculation of basic and diluted EPS.
 
-## The SEC's Role
+## The SEC's Role {/* #the-secs-role */}
 
 The SEC has statutory authority to set accounting standards for public companies, but it has long relied on the Financial Accounting Standards Board (FASB) to set them. What the SEC does set is **reporting and disclosure** requirements. **Regulation S-X** governs the form and content of the financial statements in SEC filings, and **Regulation S-K** governs the other disclosures, such as the description of the business, risk factors, and management's discussion and analysis. The detailed requirements of the two regulations, XBRL tagging, and segment reporting are tested in BAR; see the BAR [Public Company Reporting Topics](../../bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics.md) chapter.
 
 ---
 
-## Filer Categories
+## Filer Categories {/* #filer-categories */}
 
 The SEC classifies registrants into three filer categories based on **public float**, the market value of voting and nonvoting common equity held by nonaffiliates, measured on the last business day of the company's second fiscal quarter. The category determines filing deadlines and whether the auditor must attest to internal control.
 
@@ -24,7 +28,7 @@ Two SEC proposals from May 2026 would change this picture. One would collapse th
 
 ---
 
-## Form 10-K (Annual Report)
+## Form 10-K (Annual Report) {/* #form-10-k-annual-report */}
 
 The **Form 10-K** is the annual report filed with the SEC. It gives a complete picture of the company for the fiscal year, including its business and risk factors, its audited financial statements, and management's report on internal control over financial reporting (ICFR). Management's ICFR report is required of all filers (a newly public company is exempt in its first 10-K). The auditor's attestation on ICFR is required only for accelerated and large accelerated filers, and emerging growth companies are exempt. The 10-K also includes a cybersecurity section describing the company's processes for managing cybersecurity risk and the roles of the board and management in overseeing it.
 
@@ -48,7 +52,7 @@ Larger filers have the **shortest** deadlines, on the theory that they have the 
 
 ---
 
-## Form 10-Q (Quarterly Report)
+## Form 10-Q (Quarterly Report) {/* #form-10-q-quarterly-report */}
 
 The **Form 10-Q** is the quarterly report, filed for each of the **first three fiscal quarters**. The 10-K covers the fourth quarter, so there is no fourth-quarter 10-Q. The 10-Q keeps investors informed between annual reports. Its financial statements are **unaudited** but are **reviewed** by the independent auditor.
 
@@ -74,7 +78,7 @@ Coming change: ASU 2025-11, eligible for testing January 1, 2028, gives a comple
 
 ---
 
-## Form 8-K (Current Report)
+## Form 8-K (Current Report) {/* #form-8-k-current-report */}
 
 The **Form 8-K** reports **material events** that occur between periodic filings, so investors do not have to wait for the next 10-Q or 10-K. It must generally be filed within **4 business days** of the triggering event. Common triggering events include:
 
@@ -92,7 +96,7 @@ Because the 8-K is event-driven, it does not contain a regular set of financial 
 
 ---
 
-## Earnings Per Share (EPS)
+## Earnings Per Share (EPS) {/* #earnings-per-share-eps */}
 
 EPS is governed by **ASC 260**, *Earnings Per Share*. Public entities report EPS on the **face of the income statement**, for both **income from continuing operations** and **net income**.
 
@@ -103,13 +107,13 @@ EPS is governed by **ASC 260**, *Earnings Per Share*. Public entities report EPS
 
 With a complex capital structure, basic and diluted EPS are presented with **equal prominence**. Basic EPS measures performance using the shares actually outstanding. Diluted EPS shows what EPS would have been if every dilutive security had become common stock.
 
-## Basic EPS
+## Basic EPS {/* #basic-eps */}
 
 $$
 \text{Basic EPS} = \frac{\text{Income Available to Common Shareholders}}{\text{Weighted Average Common Shares Outstanding}}
 $$
 
-### Numerator: Income Available to Common Shareholders
+### Numerator: Income Available to Common Shareholders {/* #numerator-income-available-to-common-shareholders */}
 
 Start with **net income** and subtract the dividends that belong to preferred shareholders for the period:
 
@@ -120,7 +124,7 @@ Start with **net income** and subtract the dividends that belong to preferred sh
 
 The cumulative rule is the most commonly tested nuance. A cumulative preferred dividend that the board skipped is still owed to preferred shareholders before common shareholders get anything, so it reduces income available to common shareholders this year. Dividends paid in additional preferred shares (paid-in-kind, or PIK, dividends) are subtracted the same way; under ASU 2026-01, effective in 2027, they are measured at the stated PIK rate times the liquidation preference.
 
-### Denominator: Weighted Average Shares Outstanding
+### Denominator: Weighted Average Shares Outstanding {/* #denominator-weighted-average-shares-outstanding */}
 
 Shares are weighted by the **fraction of the year** they were outstanding. Bear Co. has the following common stock activity during the year:
 
@@ -146,11 +150,11 @@ $$
 \text{Basic EPS} = \frac{\$450{,}000 - \$50{,}000}{112{,}500} = \frac{\$400{,}000}{112{,}500} = \$3.56
 $$
 
-### Stock Dividends and Stock Splits
+### Stock Dividends and Stock Splits {/* #stock-dividends-and-stock-splits */}
 
 A stock dividend or split changes the number of shares without bringing in any resources, so it is treated as if it had occurred at the **beginning of the earliest period presented**. The shares are **retroactively adjusted** for all periods presented, and the new shares are **not** weighted by their issue date. The same treatment applies to a split or stock dividend that occurs **after year-end but before the statements are issued**. If Bear Co. declared a 2-for-1 stock split on July 1, the weighted average computation would use post-split share counts for the **entire year**, and prior-year EPS would be restated.
 
-## Diluted EPS
+## Diluted EPS {/* #diluted-eps */}
 
 Diluted EPS assumes that all **dilutive** potential common shares were converted or exercised. It shows the maximum potential dilution of earnings.
 
@@ -158,7 +162,7 @@ $$
 \text{Diluted EPS} = \frac{\text{Adjusted Income}}{\text{Adjusted Weighted Average Shares}}
 $$
 
-### If-Converted Method (Convertible Securities)
+### If-Converted Method (Convertible Securities) {/* #if-converted-method-convertible-securities */}
 
 The **if-converted method** is used for **convertible bonds** and **convertible preferred stock**. It assumes conversion at the **beginning of the period** (or at the date of issuance, if later), so it removes the cost of the security from the numerator and adds the shares to the denominator. Convertible instruments that the issuer may settle in cash or shares are presumed to be settled in shares for this purpose.
 
@@ -172,7 +176,7 @@ For **convertible preferred stock**, the numerator adds back the preferred divid
 - **Numerator adjustment:** +\$50,000 (10,000 × \$5 of preferred dividends added back)
 - **Denominator adjustment:** +40,000 shares (10,000 × 4)
 
-### Treasury Stock Method (Options and Warrants)
+### Treasury Stock Method (Options and Warrants) {/* #treasury-stock-method-options-and-warrants */}
 
 The **treasury stock method** is used for **stock options** and **warrants**. It assumes the options are exercised and the exercise proceeds are used to **buy back shares** at the average market price for the period:
 
@@ -193,7 +197,7 @@ $$
 
 The numerator does not change (options have no income effect), and the denominator increases by 6,000 shares. Options and warrants are dilutive **only when the exercise price is below the average market price** (in the money). If the exercise price is above the average market price, they are antidilutive and excluded.
 
-### Potentially Dilutive Securities
+### Potentially Dilutive Securities {/* #potentially-dilutive-securities */}
 
 | Security | Method | Dilutive When |
 |---|---|---|
@@ -202,7 +206,7 @@ The numerator does not change (options have no income effect), and the denominat
 | Convertible preferred | If-converted | Incremental EPS < EPS before including it |
 | Contingently issuable shares | Include if the conditions are met | Conditions are satisfied as of period-end |
 
-### Antidilution
+### Antidilution {/* #antidilution */}
 
 :::danger[Critical Rule]
 
@@ -234,7 +238,7 @@ Rank by incremental EPS: options (\$0.00), bonds (\$3.00), preferred (\$5.33).
 
 **Diluted EPS = \$3.74**. The convertible preferred is excluded.
 
-## Comprehensive Example
+## Comprehensive Example {/* #comprehensive-example */}
 
 Panda Industries reports the following for the year ended December 31:
 
@@ -269,6 +273,6 @@ Options (treasury stock method): 15,000 - (15,000 × \$25 ÷ \$50) = 15,000 - 7,
 
 **Diluted EPS = \$3.65**
 
-## EPS Disclosure Requirements
+## EPS Disclosure Requirements {/* #eps-disclosure-requirements */}
 
 ASC 260 requires basic and diluted EPS on the face of the income statement for income from continuing operations and net income; EPS for discontinued operations, on the face of the income statement or in the notes; a **reconciliation** of the numerators and denominators of basic and diluted EPS; and a description of potentially dilutive securities that were excluded because they were antidilutive.

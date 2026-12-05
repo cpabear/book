@@ -1,10 +1,14 @@
+---
+uid: aud-audit-sampling-concepts
+---
+
 # Audit Sampling Concepts
 
 No auditor examines every invoice, paycheck, and receivable. Instead, the auditor tests part of a population and uses the results to reach a conclusion about the whole. That shortcut is what makes an audit affordable, but it carries a cost: the part tested may not look like the whole. This chapter explains what counts as audit sampling, how the auditor matches the sampling method to the procedure, how to choose the population to sample, and the risks that come with drawing conclusions from a sample. The next two chapters apply these ideas to tests of controls and to tests of details.
 
 ---
 
-## What Counts as Audit Sampling
+## What Counts as Audit Sampling {/* #what-counts-as-audit-sampling */}
 
 **Audit sampling** is applying an audit procedure to less than 100% of the items in a population so that the items selected are expected to be representative, and then using the results to reach a conclusion about the entire population. The key word is *representative*: the auditor projects what the sample shows onto the items that were never looked at.
 
@@ -14,7 +18,7 @@ Technology has made this distinction more practical. With audit data analytics, 
 
 ---
 
-## Matching the Method to the Procedure
+## Matching the Method to the Procedure {/* #matching-the-method-to-the-procedure */}
 
 The 2027 blueprint frames the choice in two pairs: the sampling method (attributes or variables) must fit the objective of the procedure (a test of controls or a test of details).
 
@@ -27,7 +31,7 @@ Attribute sampling counts how often something happens. Each purchase order eithe
 
 ---
 
-## Choosing the Population
+## Choosing the Population {/* #choosing-the-population */}
 
 A sample can only tell the auditor about the population it was drawn from, so the population has to fit the objective of the procedure. Two questions settle the choice.
 
@@ -39,7 +43,7 @@ The auditor also defines the **sampling unit**, the individual item selected (a 
 
 ---
 
-## Statistical and Nonstatistical Sampling
+## Statistical and Nonstatistical Sampling {/* #statistical-and-nonstatistical-sampling */}
 
 Either attribute or variables sampling can be statistical or nonstatistical. Both are acceptable under AICPA and PCAOB standards, and both can provide sufficient appropriate evidence when properly applied.
 
@@ -51,7 +55,7 @@ Either attribute or variables sampling can be statistical or nonstatistical. Bot
 
 The difference lies in how sampling risk is handled, not in the quality of the evidence. A nonstatistical sample should usually be about as large as a well-designed statistical sample for the same objective. Professional judgment runs through both approaches: the auditor still defines the population, sets the acceptable risk and tolerable error, and decides what the results mean.
 
-### Selection Methods
+### Selection Methods {/* #selection-methods */}
 
 | Method | How it works | Use |
 |---|---|---|
@@ -63,13 +67,13 @@ The difference lies in how sampling risk is handled, not in the quality of the e
 
 ---
 
-## Sampling Risk and Nonsampling Risk
+## Sampling Risk and Nonsampling Risk {/* #sampling-risk-and-nonsampling-risk */}
 
 **Sampling risk** is the risk that the auditor's conclusion from a sample differs from the conclusion the auditor would reach if the entire population were tested. It exists only because the auditor looked at a sample. Larger samples reduce it, and testing 100% of the items eliminates it.
 
 **Nonsampling risk** is the risk of a wrong conclusion for any other reason: choosing a procedure that cannot detect the problem (vouching recorded payables will never find an unrecorded one), misreading the evidence, or failing to recognize a deviation. A larger sample does nothing for nonsampling risk. Adequate planning, supervision, and the firm's quality management reduce it.
 
-### The Four Sampling Risks
+### The Four Sampling Risks {/* #the-four-sampling-risks */}
 
 Sampling risk can push the auditor in either direction, and the consequences are not equal.
 
@@ -86,7 +90,7 @@ The risks that threaten the opinion are the ones that make things look **better*
 
 :::
 
-### Confidence Level
+### Confidence Level {/* #confidence-level */}
 
 The **confidence level** (also called the reliability level) is the complement of the effectiveness risk the auditor is willing to accept: the risk of assessing control risk too low in a test of controls, or the risk of incorrect acceptance in a test of details.
 
@@ -98,6 +102,6 @@ If the auditor will accept only a 5% risk of incorrect acceptance when testing B
 
 ---
 
-## How the Next Two Chapters Fit
+## How the Next Two Chapters Fit {/* #how-the-next-two-chapters-fit */}
 
 The chapter on tests of controls covers attribute sampling in detail: defining a deviation, setting the tolerable deviation rate, sizing the sample, and comparing the upper deviation rate to the tolerable rate. The chapter on substantive tests covers variables sampling: probability-proportional-to-size sampling, the classical methods (mean-per-unit, ratio, and difference estimation), stratification, and how to project the misstatements found in a sample onto the whole population.

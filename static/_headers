@@ -1,0 +1,3 @@
+# Let the test bank, or any other site, fetch refs.json (see plugins/book-refs.ts).
+/refs.json
+  Access-Control-Allow-Origin: *

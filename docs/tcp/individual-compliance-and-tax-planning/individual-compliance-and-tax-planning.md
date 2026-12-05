@@ -1,6 +1,10 @@
+---
+uid: tcp-individual-compliance-and-tax-planning
+---
+
 # Individual Compliance and Tax Planning
 
-## Introduction
+## Introduction {/* #introduction */}
 
 REG teaches the everyday parts of an individual return: filing status, dependents, gross income, and deductions. This chapter picks up the items that make a return nonroutine, the ones TCP expects you to handle when you prepare or review a return and when a client asks what to do before year end. We start with income items (equity compensation, the alternative minimum tax, the kiddie tax, imputed interest, and income earned abroad), then turn to the planning tools (benefit accounts, deductions, estimated taxes, and gifts of property). The year-end review that puts these tools to work, including the effect of changing tax law on timing, has its own chapter, [Year-End Tax Planning](./year-end-tax-planning.md).
 
@@ -8,11 +12,11 @@ Throughout, the chapter teaches the law as amended by the **One Big Beautiful Bi
 
 ---
 
-## Equity Compensation Awards
+## Equity Compensation Awards {/* #equity-compensation-awards */}
 
 Employers often pay key people in stock or in rights to buy stock. For each kind of award, three questions decide the tax result: when the employee has income, whether that income is ordinary or capital, and whether the alternative minimum tax (AMT) is affected.
 
-### Incentive Stock Options (ISOs)
+### Incentive Stock Options (ISOs) {/* #incentive-stock-options-isos */}
 
 An **incentive stock option** under IRC §422 gives an employee the right to buy company stock at a fixed exercise price. ISOs get the most favorable treatment in the Code: there is no regular tax when the option is granted or exercised. If the employee then holds the shares more than 2 years after the grant date and more than 1 year after the exercise date, the entire gain over the exercise price is long-term capital gain when the shares are sold.
 
@@ -31,13 +35,13 @@ The catch is the AMT. The **bargain element** at exercise (FMV minus exercise pr
 > - **Qualifying sale:** Riley sells 18 months after exercise for \$70 per share. The \$50,000 gain ((\$70 - \$20) × 1,000) is long-term capital gain. For AMT, Riley's basis is \$50,000, so AMT gain is only \$20,000, a \$30,000 negative adjustment in the year of sale.
 > - **Disqualifying sale instead:** Riley sells later in the year of exercise for \$70 per share. The \$30,000 bargain element is ordinary compensation income, and the remaining \$20,000 is short-term capital gain. Because the sale is in the same year as the exercise, there is no AMT adjustment.
 
-### Nonqualified Stock Options (NQSOs)
+### Nonqualified Stock Options (NQSOs) {/* #nonqualified-stock-options-nqsos */}
 
 Any option that does not meet the ISO rules is a **nonqualified stock option**. NQSOs are simpler and less generous. When the option has no readily ascertainable value at grant (the usual case), nothing happens at grant. At exercise, the bargain element is ordinary compensation income, reported as wages and subject to withholding and FICA, and the employer deducts the same amount. The employee's basis in the shares is their FMV at exercise, and the holding period starts then, so any later gain or loss is capital.
 
 If Riley's options above had been NQSOs, Riley would report \$30,000 of wages at exercise. A later sale at \$70 per share would produce \$20,000 of capital gain, long-term if Riley held the shares more than 1 year after exercise.
 
-### Restricted Stock and Restricted Stock Units (RSUs)
+### Restricted Stock and Restricted Stock Units (RSUs) {/* #restricted-stock-and-restricted-stock-units-rsus */}
 
 **Restricted stock** is stock the employee receives now but can forfeit until a vesting condition is met, such as staying with the company for three years. Under §83, the employee has ordinary income when the stock vests, equal to its FMV at vesting minus anything the employee paid. A **restricted stock unit (RSU)** is only a promise to deliver shares later, so the employee has ordinary income when the shares are delivered.
 
@@ -57,11 +61,11 @@ The **§83(b) election** lets a holder of restricted stock (not RSUs) recognize 
 
 ---
 
-## Alternative Minimum Tax (AMT)
+## Alternative Minimum Tax (AMT) {/* #alternative-minimum-tax-amt */}
 
 The AMT is a second tax computation that runs alongside the regular one. It starts from regular taxable income, adds back certain deductions and exclusions, subtracts a large exemption, and applies a two-rate schedule. If the resulting **tentative minimum tax** is higher than the regular tax, the difference is owed as AMT. TCP expects you to recall which items enter **alternative minimum taxable income (AMTI)** and to follow the computation.
 
-### The Computation
+### The Computation {/* #the-computation */}
 
 | Step | Amount |
 |---|---|
@@ -77,7 +81,7 @@ The AMT is a second tax computation that runs alongside the regular one. It star
 
 OBBBA made the larger TCJA exemption permanent but made it disappear faster at high incomes. Starting in 2026, the exemption is reduced by 50 cents (previously 25 cents) for each dollar of AMTI above the phase-out threshold, and the threshold was reset to \$500,000 (\$1,000,000 for joint filers) for 2026, indexed starting in 2027 (\$515,950 and \$1,031,900 for 2027). The exemption amounts are indexed (for 2026, \$90,100 single and \$140,200 joint; for 2027, \$93,000 and \$144,700). The faster phase-out means a large ISO exercise is more likely to trigger AMT than it was in 2025.
 
-### Common Adjustments and Preferences
+### Common Adjustments and Preferences {/* #common-adjustments-and-preferences */}
 
 | Item | AMT Treatment |
 |---|---|
@@ -98,7 +102,7 @@ The ISO bargain element is the most commonly tested AMT adjustment. When a quest
 
 ---
 
-## Tax on a Child's Unearned Income (Kiddie Tax)
+## Tax on a Child's Unearned Income (Kiddie Tax) {/* #tax-on-a-childs-unearned-income-kiddie-tax */}
 
 Parents in high brackets have an obvious incentive to move investment assets to their children, whose income would otherwise be taxed at the lowest rates. The **kiddie tax** under §1(g) blocks most of that benefit by taxing a child's net unearned income at the parent's marginal rate.
 
@@ -119,7 +123,7 @@ Because the kiddie tax reaches only current income, gifts to children work bette
 
 ---
 
-## Imputed Interest on Below-Market Loans
+## Imputed Interest on Below-Market Loans {/* #imputed-interest-on-below-market-loans */}
 
 When a lender charges less than market interest, the borrower receives something of value: the use of money at a discount. **Section 7872** makes that benefit visible. It treats the lender as charging interest at the **applicable federal rate (AFR)** and treats the forgone interest as transferred from the lender to the borrower and then paid back as interest. What the first transfer is called depends on the relationship:
 
@@ -135,7 +139,7 @@ Small loans are exempt, and gift loans of \$100,000 or less get relief tied to t
 
 ---
 
-## Income Earned Outside the U.S.
+## Income Earned Outside the U.S. {/* #income-earned-outside-the-us */}
 
 U.S. citizens and resident aliens are taxed on **worldwide income**, so wages earned in another country belong on the U.S. return. Two provisions prevent double taxation: the **foreign tax credit** and the **foreign earned income exclusion (FEIE)** under §911. A taxpayer cannot claim a credit for foreign taxes on income that has been excluded.
 
@@ -152,11 +156,11 @@ Two rules surprise people. First, the exclusion does not remove income from the 
 
 ---
 
-## Flexible Spending Accounts (FSAs) and Health Savings Accounts (HSAs)
+## Flexible Spending Accounts (FSAs) and Health Savings Accounts (HSAs) {/* #flexible-spending-accounts-fsas-and-health-savings-accounts-hsas */}
 
 Both accounts let a client pay medical costs with pretax dollars. When contributions go through an employer's cafeteria plan, they escape both income tax and FICA. The differences lie in what happens to unspent money, who can open an account, and whether the balance can be invested. The blueprint asks you to project the tax savings from using them.
 
-### Flexible Spending Accounts
+### Flexible Spending Accounts {/* #flexible-spending-accounts */}
 
 A **health FSA** is funded by salary reduction up to an indexed limit (\$3,400 for 2026 and \$3,500 for 2027). The full annual election is available from the first day of the plan year. Unspent amounts are generally forfeited at year end, although a plan may allow a limited carryover or a grace period of up to two and a half months.
 
@@ -171,7 +175,7 @@ Dollars excluded through a dependent care FSA reduce the expenses that qualify f
 >
 > The FSA saves more. For most middle- and higher-income families, the exclusion beats the 20% credit.
 
-### Health Savings Accounts
+### Health Savings Accounts {/* #health-savings-accounts */}
 
 An **HSA** is a savings account the individual owns, paired with a **high-deductible health plan (HDHP)**. It is the only account with a triple tax advantage: contributions are deductible for AGI (or excluded from wages and FICA when made through payroll), earnings grow tax-free, and distributions for qualified medical expenses are tax-free. Nonqualified distributions are taxable and, before age 65, also subject to a 20% penalty.
 
@@ -190,11 +194,11 @@ Both accounts save income tax and, when funded through payroll, FICA. The HSA's 
 
 ---
 
-## Deductions After OBBBA
+## Deductions After OBBBA {/* #deductions-after-obbba */}
 
 Every individual deducts the larger of the standard deduction or itemized deductions. OBBBA made the larger standard deduction permanent (\$16,100 single and \$32,200 joint for 2026, and \$16,600 and \$33,200 for 2027, indexed) and reworked several itemized deductions. It also created four temporary deductions for 2025 through 2028 that are claimed whether or not the taxpayer itemizes. Because those four are available either way, they do not change the itemize-or-not decision, but their income phase-outs matter for planning.
 
-### Temporary Deductions for 2025-2028
+### Temporary Deductions for 2025-2028 {/* #temporary-deductions-for-2025-2028 */}
 
 These deductions are taken after AGI, so they reduce taxable income but not AGI. Their dollar limits and phase-out thresholds are fixed in the statute and not indexed, which means they can be tested. Each phase-out is based on modified AGI (MAGI), which here means AGI plus excluded foreign and possessions income.
 
@@ -207,7 +211,7 @@ These deductions are taken after AGI, so they reduce taxable income but not AGI.
 
 For the tips, overtime, and senior deductions, the taxpayer's Social Security number must be on the return, and married taxpayers must file jointly. Tips and overtime remain subject to FICA; only income tax is affected. Recall the blueprint assumption as well: a question's reference to wages does not include tips or overtime unless it says so.
 
-### Itemized Deductions
+### Itemized Deductions {/* #itemized-deductions */}
 
 | Deduction | Current Rule |
 |---|---|
@@ -229,7 +233,7 @@ Owners of partnerships and S corporations can often do better through a **pass-t
 
 > **Example:** In 2026, a married couple filing jointly has taxable income of \$900,000 before this rule and \$100,000 of itemized deductions. Taxable income plus itemized deductions is \$1,000,000, which is \$231,300 above the start of the 37% bracket (\$768,700 for 2026). The lesser amount is the \$100,000 of deductions, so the reduction is 2/37 × \$100,000 = \$5,405.
 
-### Standard Deduction or Itemize: Bunching
+### Standard Deduction or Itemize: Bunching {/* #standard-deduction-or-itemize-bunching */}
 
 Most taxpayers take the standard deduction, so the planning question is whether shifting deductible payments can push one year over the line. **Bunching** concentrates two or more years of discretionary deductions, usually charitable gifts, into one year so the taxpayer itemizes that year and takes the standard deduction in the others. Two OBBBA changes affect the math. The 0.5% floor trims the charitable deduction in each itemizing year, and starting in 2026 non-itemizers can deduct up to **\$1,000 (\$2,000 MFJ)** of cash gifts to public charities (not donor-advised funds) on top of the standard deduction.
 
@@ -247,7 +251,7 @@ Most taxpayers take the standard deduction, so the planning question is whether 
 
 ---
 
-## Estimated Tax Payments
+## Estimated Tax Payments {/* #estimated-tax-payments */}
 
 Wages come with withholding; investment income, self-employment income, and gains usually do not. An individual whose withholding falls short must make quarterly estimated payments or owe an **underpayment penalty** under §6654, which works like interest on each late installment.
 
@@ -272,7 +276,7 @@ For a year-end case that sizes the fourth-quarter payment and cures earlier shor
 
 ---
 
-## Charitable Contributions of Noncash Property
+## Charitable Contributions of Noncash Property {/* #charitable-contributions-of-noncash-property */}
 
 When a client wants to give, the choice of what to give can matter as much as how much. The deduction depends on the type of property and the type of charity, and the AGI limit is lower when the deduction is measured at fair market value. For gifts to public charities:
 
@@ -307,13 +311,13 @@ The blueprint asks you to pick the property that minimizes the current year's ta
 
 ---
 
-## Year-End Tax Planning
+## Year-End Tax Planning {/* #year-end-tax-planning */}
 
 Year-end planning is where the pieces of this chapter come together: before December 31, you review a client's projected income and deductions and recommend moves such as deferring income, bunching charitable gifts, harvesting losses, and topping up retirement and health accounts. The principle is to recognize income in the year it is taxed at the lower effective rate, after phase-outs, and to take deductions in the year they save the most, while making sure the estimated tax safe harbors are met. [Year-End Tax Planning](./year-end-tax-planning.md) works through the projection, the timing rules and scheduled changes in the law, and a full case.
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Concept |
 |---|---|

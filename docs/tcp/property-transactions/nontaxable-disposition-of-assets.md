@@ -1,6 +1,10 @@
+---
+uid: tcp-nontaxable-disposition-of-assets
+---
+
 # Nontaxable Disposition of Assets
 
-## Introduction
+## Introduction {/* #introduction */}
 
 Selling property for cash ends an investment, and the tax law taxes the gain. But when a taxpayer swaps one building for another, or loses property to a fire or a condemnation and replaces it, the investment has not really ended. It has changed form. For these cases the Code lets the taxpayer defer the gain. TCP tests the two main nonrecognition rules, **like-kind exchanges** under IRC §1031 and **involuntary conversions** under IRC §1033, by asking you to compute realized, recognized, and deferred gain and the basis of the replacement property. It also asks you to review transactions and decide whether they qualify at all.
 
@@ -8,9 +12,9 @@ Four terms run through the whole chapter. **Realized gain** is the economic gain
 
 ---
 
-## Like-Kind Exchanges (IRC §1031)
+## Like-Kind Exchanges (IRC §1031) {/* #like-kind-exchanges-irc-1031 */}
 
-### Qualifying Property
+### Qualifying Property {/* #qualifying-property */}
 
 A **like-kind exchange** lets a taxpayer exchange real property held for productive use in a trade or business or for investment for other such real property and defer the gain (or loss). Since the Tax Cuts and Jobs Act of 2017, §1031 applies **only to real property**. Exchanges of equipment, vehicles, artwork, and other personal property are taxable.
 
@@ -30,7 +34,7 @@ For real property, "like kind" is very broad. Any real property held for busines
 
 :::
 
-### Boot
+### Boot {/* #boot */}
 
 A like-kind exchange is rarely an even swap. When values differ, one party adds **boot**: cash, other property, or relief from a liability.
 
@@ -45,7 +49,7 @@ Giving boot never triggers gain on the like-kind property. (If the taxpayer give
 
 When liabilities move in both directions, they are **netted**. Liabilities the taxpayer is relieved of are offset by liabilities the taxpayer assumes and by cash the taxpayer pays, and only net liability relief counts as boot received. Cash the taxpayer *receives* is never offset by liabilities the taxpayer assumes.
 
-### Gain Recognition, Deferral, and Basis
+### Gain Recognition, Deferral, and Basis {/* #gain-recognition-deferral-and-basis */}
 
 $$
 \text{Realized Gain} = \text{FMV of Property Received} + \text{Boot Received} - \text{Adjusted Basis of Property Given} - \text{Boot Given}
@@ -69,7 +73,7 @@ A quick check: the basis of the new like-kind property should equal its FMV minu
 
 The holding period of the relinquished property **tacks onto** the replacement property. If the taxpayer held the old property for 3 years, the new property is treated as already held for 3 years. Boot property received starts a new holding period.
 
-### Example 1: No Boot
+### Example 1: No Boot {/* #example-1-no-boot */}
 
 > **Example:** Bear Co. exchanges a warehouse (adjusted basis \$200,000, FMV \$350,000) used in its business for an office building (FMV \$350,000) owned by Grizzly Inc.
 
@@ -84,7 +88,7 @@ The holding period of the relinquished property **tacks onto** the replacement p
 
 Check: \$350,000 FMV - \$150,000 deferred gain = \$200,000.
 
-### Example 2: Cash Boot Received
+### Example 2: Cash Boot Received {/* #example-2-cash-boot-received */}
 
 > **Example:** Jordan exchanges an apartment building held for investment (adjusted basis \$300,000, FMV \$500,000) with Alex for retail space (FMV \$440,000) plus \$60,000 of cash.
 
@@ -99,7 +103,7 @@ Check: \$350,000 FMV - \$150,000 deferred gain = \$200,000.
 
 Check: \$440,000 FMV - \$140,000 deferred gain = \$300,000.
 
-### Example 3: Liability Relief as Boot
+### Example 3: Liability Relief as Boot {/* #example-3-liability-relief-as-boot */}
 
 > **Example:** Polar Inc. owns a factory (adjusted basis \$400,000, FMV \$700,000) subject to a \$150,000 mortgage. It exchanges the factory for Dana's distribution center (FMV \$550,000), and Dana assumes the mortgage. For Polar Inc., the mortgage relief is boot received.
 
@@ -114,7 +118,7 @@ Check: \$440,000 FMV - \$140,000 deferred gain = \$300,000.
 
 Check: \$550,000 FMV - \$150,000 deferred gain = \$400,000.
 
-### Example 4: Liabilities on Both Sides
+### Example 4: Liabilities on Both Sides {/* #example-4-liabilities-on-both-sides */}
 
 > **Example:** Sam owns a rental property (adjusted basis \$250,000, FMV \$600,000) subject to a \$200,000 mortgage. Sam exchanges it for Priya's office building (FMV \$500,000), which is subject to a \$100,000 mortgage, and each party assumes the other's mortgage. Sam is relieved of \$200,000 and assumes \$100,000, so Sam has **\$100,000 of net boot received**.
 
@@ -129,7 +133,7 @@ Check: \$550,000 FMV - \$150,000 deferred gain = \$400,000.
 
 Check: \$500,000 FMV - \$250,000 deferred gain = \$250,000. Priya, who has net liabilities assumed, gave boot and recognizes no gain.
 
-### Related Party Exchanges
+### Related Party Exchanges {/* #related-party-exchanges */}
 
 If the parties to a like-kind exchange are **related** (under the §267(b) or §707(b)(1) definitions: family members, controlled entities, and so on), both must keep the property they received for at least **2 years**. If either one disposes of it sooner, the exchange is disqualified, and the gain that was deferred becomes taxable in the year of the later disposition. The rule stops related parties from swapping a high-basis property and a low-basis property so that the one with high basis can sell for cash with little gain. Exceptions apply for dispositions after the death of either party, for involuntary conversions, and when tax avoidance was not a principal purpose.
 
@@ -137,7 +141,7 @@ If the parties to a like-kind exchange are **related** (under the §267(b) or §
 
 The [Related Party Transactions](/tcp/property-transactions/related-party-transactions) chapter explains who is related and how constructive ownership is counted.
 
-### Deferred (Starker) Exchanges
+### Deferred (Starker) Exchanges {/* #deferred-starker-exchanges */}
 
 Most exchanges are not simultaneous. In a **deferred exchange** (also called a Starker exchange), the taxpayer transfers the relinquished property first and receives the replacement property later. A **qualified intermediary (QI)** holds the sale proceeds in between, so the taxpayer never touches the cash.
 
@@ -178,9 +182,9 @@ Check: \$950,000 FMV - \$400,000 deferred gain = \$550,000. Because Ursa Securit
 
 ---
 
-## Involuntary Conversions (IRC §1033)
+## Involuntary Conversions (IRC §1033) {/* #involuntary-conversions-irc-1033 */}
 
-### The Rule
+### The Rule {/* #the-rule */}
 
 An **involuntary conversion** occurs when property is destroyed, stolen, condemned, or sold under threat of condemnation, and the owner receives insurance proceeds, a condemnation award, or other compensation. The owner did not choose to sell, so §1033 lets the owner **elect** to defer the gain by reinvesting the proceeds in qualifying replacement property within the replacement period. Unlike §1031, which is mandatory when its requirements are met, §1033 deferral of gain on proceeds is **elective**. It applies only to gains; losses are handled under the ordinary loss rules.
 
@@ -191,14 +195,14 @@ An **involuntary conversion** occurs when property is destroyed, stolen, condemn
 | **Condemnation** | The government takes the property through eminent domain |
 | **Threat of condemnation** | The owner sells after learning that condemnation is imminent |
 
-### Direct Conversion versus Proceeds Received
+### Direct Conversion versus Proceeds Received {/* #direct-conversion-versus-proceeds-received */}
 
 | Conversion Type | Rule |
 |---|---|
 | **Direct conversion** (the owner receives replacement property instead of cash) | No gain recognized (mandatory); the replacement property takes the old property's basis |
 | **Proceeds received** (insurance or a condemnation award) | If the owner elects, gain is recognized only to the extent the proceeds exceed the cost of the replacement property |
 
-### Replacement Property Requirements
+### Replacement Property Requirements {/* #replacement-property-requirements */}
 
 | Situation | Replacement Standard | Replacement Period |
 |---|---|---|
@@ -212,7 +216,7 @@ The replacement standard for **condemned business or investment real property** 
 
 :::
 
-### Gain Recognition and Basis
+### Gain Recognition and Basis {/* #gain-recognition-and-basis */}
 
 $$
 \text{Realized Gain} = \text{Proceeds} - \text{Adjusted Basis of Converted Property}
@@ -228,7 +232,7 @@ $$
 
 When the election is made, the holding period of the converted property tacks onto the replacement property.
 
-### Example 5: Full Reinvestment
+### Example 5: Full Reinvestment {/* #example-5-full-reinvestment */}
 
 > **Example:** Bear Co.'s warehouse (adjusted basis \$300,000) is destroyed by fire. Bear Co. receives \$500,000 of insurance proceeds and spends all of it on a new warehouse within 2 years.
 
@@ -242,7 +246,7 @@ When the election is made, the holding period of the converted property tacks on
 
 The deferred gain lives on in the lower basis of the new warehouse.
 
-### Example 6: Partial Reinvestment
+### Example 6: Partial Reinvestment {/* #example-6-partial-reinvestment */}
 
 > **Example:** The city condemns investment land owned by Kodiak Partners (adjusted basis \$150,000) for a highway and pays a \$400,000 award. Kodiak Partners elects §1033 and buys replacement investment land for \$350,000 within 3 years (condemned investment real property, so the 3-year period applies).
 
@@ -254,7 +258,7 @@ The deferred gain lives on in the lower basis of the new warehouse.
 | **Deferred gain** | \$250,000 - \$50,000 | **\$200,000** |
 | **Basis of replacement land** | \$350,000 - \$200,000 | **\$150,000** |
 
-### Example 7: Unreinvested Proceeds Exceed the Gain
+### Example 7: Unreinvested Proceeds Exceed the Gain {/* #example-7-unreinvested-proceeds-exceed-the-gain */}
 
 > **Example:** Morgan's rental property (adjusted basis \$180,000) is destroyed by a storm. Morgan receives \$280,000 of insurance but spends only \$170,000 on replacement rental property within the replacement period.
 
@@ -268,13 +272,13 @@ The deferred gain lives on in the lower basis of the new warehouse.
 
 Recognized gain can **never exceed** realized gain. Here the unreinvested proceeds are larger than the gain, so all of the gain is recognized, and the replacement property's basis is simply its cost.
 
-### Example 8: Direct Conversion
+### Example 8: Direct Conversion {/* #example-8-direct-conversion */}
 
 > **Example:** The city condemns Bear Co.'s commercial building (adjusted basis \$450,000) and gives Bear Co. a replacement building worth \$600,000 instead of cash. No gain is recognized, and the replacement building's basis is \$450,000, carried over from the old building. Because Bear Co. never received cash, there was nothing to cash out.
 
 ---
 
-## Qualified Opportunity Fund Deferral
+## Qualified Opportunity Fund Deferral {/* #qualified-opportunity-fund-deferral */}
 
 One more deferral provision works differently from the two above. A taxpayer who sells **any** property at a capital gain can defer that gain by investing an amount equal to the gain (not the whole proceeds) in a **qualified opportunity fund (QOF)**, which invests in designated low-income communities, generally within 180 days of the sale. The replacement does not need to be like-kind. OBBBA made the program permanent, with new zone designations every 10 years, and changed the deferral rules:
 
@@ -288,9 +292,9 @@ For example, if Morgan invests a \$100,000 gain in a QOF in 2027 and holds the i
 
 ---
 
-## Determining Taxable versus Nontaxable Transactions
+## Determining Taxable versus Nontaxable Transactions {/* #determining-taxable-versus-nontaxable-transactions */}
 
-### A Framework for Reviewing Transactions
+### A Framework for Reviewing Transactions {/* #a-framework-for-reviewing-transactions */}
 
 When you review a disposition, ask three questions in order:
 
@@ -300,7 +304,7 @@ When you review a disposition, ask three questions in order:
 
 A sale of the client's **principal residence** is the other common case of untaxed gain: the §121 exclusion, covered in REG's [Gains and Losses](../../reg/property-transactions/gains-and-losses.md) chapter, shelters up to \$250,000 of gain (\$500,000 on a joint return). It interacts with this chapter's rules in two ways. A home that is destroyed or condemned is treated as sold, so §121 applies first, and for §1033 the proceeds are reduced by the excluded gain; only the rest must be reinvested to defer the remaining gain. And a home acquired in a §1031 exchange, such as a rental the client later moves into, qualifies for the exclusion only if it is sold more than 5 years after the exchange.
 
-### Documentation to Review
+### Documentation to Review {/* #documentation-to-review */}
 
 | Document or Fact | What It Shows |
 |---|---|
@@ -313,7 +317,7 @@ A sale of the client's **principal residence** is the other common case of untax
 | **Appraisals** | FMV of the properties, especially in related party exchanges |
 | **Use and holding records** | The property was held for business or investment, not personal use or inventory |
 
-### Comparing the Three Outcomes
+### Comparing the Three Outcomes {/* #comparing-the-three-outcomes */}
 
 | Feature | Taxable Sale | §1031 Like-Kind Exchange | §1033 Involuntary Conversion |
 |---|---|---|---|
@@ -334,7 +338,7 @@ A common trap: §1031 **defers losses**. If a question presents a like-kind exch
 
 :::
 
-### Example 9: Sale Under Threat of Condemnation
+### Example 9: Sale Under Threat of Condemnation {/* #example-9-sale-under-threat-of-condemnation */}
 
 > **Example:** Honey Entertainment receives a letter from the county saying it intends to take Honey's parking lot (adjusted basis \$120,000) for a public park. Honey sells the lot to the county for \$200,000 and spends \$185,000 on a replacement parking lot within 2 years.
 
@@ -350,7 +354,7 @@ A sale under **threat of condemnation** is treated as a condemnation, so §1033 
 
 The threat must be real: the owner must have been notified or have reasonable grounds to believe condemnation is imminent. A rumor is not enough.
 
-### Example 10: A Transaction That Does Not Qualify
+### Example 10: A Transaction That Does Not Qualify {/* #example-10-a-transaction-that-does-not-qualify */}
 
 > **Example:** Reese owns investment land (adjusted basis \$90,000, FMV \$160,000). Reese sells it to an unrelated buyer for \$160,000 cash and three months later uses the cash to buy other investment land for \$160,000.
 
@@ -358,7 +362,7 @@ This is a **taxable sale**. It is not a §1031 exchange, because Reese received 
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Concept | Key Rule |
 |---|---|

@@ -1,6 +1,10 @@
+---
+uid: reg-sales-article-of-the-ucc
+---
+
 # Sales Article of the UCC
 
-## Overview
+## Overview {/* #overview */}
 
 **Article 2 of the Uniform Commercial Code (UCC)**, the Sales Article, governs contracts for the sale of **goods**: tangible, movable personal property. It does not cover services, real estate, or intangibles such as stocks, which remain under common law or other statutes. Article 2 was written to make trade easier, so it fills gaps and relaxes several strict common law rules, especially for **merchants**. This chapter follows a sale from formation through performance: forming the contract, the defenses that can block enforcement, delivery and risk of loss, warranties, remedies for breach, and the rule that protects buyers from merchants. The general contract rules it modifies are in [Contracts](./contracts.md).
 
@@ -10,7 +14,7 @@ When a contract mixes goods and services, courts apply the **predominant purpose
 
 The **2022 amendments** to the UCC, now adopted by most states, soften the all-or-nothing result for these **hybrid transactions**. If the goods predominate, Article 2 still governs the whole contract. If the services predominate, the Article 2 rules that relate mainly to the goods still apply to the goods part of the deal. In the HVAC example, the UCC warranties would cover the unit itself even if the installation work predominates.
 
-### Merchants
+### Merchants {/* #merchants */}
 
 A **merchant** is a party who deals in goods of the kind sold or who holds itself out as having special knowledge or skill about them. Several Article 2 rules apply only to merchants:
 
@@ -27,11 +31,11 @@ Every party to a sales contract, merchant or not, must act in **good faith**, wh
 
 ---
 
-## Forming the Contract
+## Forming the Contract {/* #forming-the-contract */}
 
 The UCC lets a contract form whenever the parties show they intended one, even if some terms are missing.
 
-### Open Terms
+### Open Terms {/* #open-terms */}
 
 A contract for the sale of goods does not fail for indefiniteness if the parties intended to contract and there is a reasonably certain basis for a remedy. The UCC supplies missing terms:
 
@@ -39,13 +43,13 @@ A contract for the sale of goods does not fail for indefiniteness if the parties
 - Open **delivery**, **place**, and **payment** terms are filled by UCC gap-fillers (for example, payment is due at the time and place the buyer receives the goods).
 - **Quantity** is the one term that generally must be stated. **Output** and **requirements** contracts are the exception: the quantity is whatever the seller produces or the buyer needs, in good faith.
 
-### Merchant's Firm Offer
+### Merchant's Firm Offer {/* #merchants-firm-offer */}
 
 At common law, an offer can be revoked at any time before acceptance unless the offeree paid to keep it open. Under the UCC, an offer is **irrevocable without consideration** if it is made by a **merchant**, in a **signed writing**, that **assures** the offer will be held open. It stays open for the time stated, or a reasonable time if none is stated, but never more than **3 months**.
 
 > **Example:** Polar Co., a merchant, sends Bear Co. a signed letter promising to hold its offer open for 6 months. The offer is firm for only **3 months**. After that, Polar Co. may revoke it at any time before Bear Co. accepts.
 
-### Acceptance and the Battle of the Forms
+### Acceptance and the Battle of the Forms {/* #acceptance-and-the-battle-of-the-forms */}
 
 The UCC rejects the common law mirror image rule. Under **UCC §2-207**, a definite and timely expression of acceptance is an acceptance **even if it adds or changes terms**, unless it is expressly conditioned on the offeror's agreement to those terms. What happens to the additional terms depends on who the parties are:
 
@@ -54,25 +58,25 @@ The UCC rejects the common law mirror image rule. Under **UCC §2-207**, a defin
 
 > **Example:** Kodiak Inc. offers to sell 500 units of inventory to Salmon Entertainment at \$20 each. Salmon replies, "We accept; delivery to our loading dock by 8 a.m." Both are merchants, and the delivery-time term does not materially alter the deal, so it becomes part of the contract unless Kodiak objects within a reasonable time. A new term requiring arbitration of all disputes is more likely to be a material alteration that does not become part of the contract without Kodiak's agreement.
 
-### Acceptance by Shipment
+### Acceptance by Shipment {/* #acceptance-by-shipment */}
 
 Unless the offer requires a particular method, a seller may accept an offer to buy goods for prompt shipment by **promising to ship** or by **promptly shipping**. Shipping **nonconforming goods** is both an acceptance and a breach, unless the seller notifies the buyer that the shipment is only an **accommodation**. In that case the shipment is a counteroffer, which the buyer may accept or reject.
 
-### Modifications
+### Modifications {/* #modifications */}
 
 A good-faith agreement to **modify** a contract for the sale of goods needs **no new consideration**, unlike at common law.
 
 > **Example:** Grizzly Inc. agrees to buy 1,000 widgets from Panda Industries at \$10 each. A shortage of raw materials raises Panda's costs, and the parties agree to raise the price to \$12. The modification is enforceable without new consideration because it was made in good faith. (If the modified contract is for \$500 or more, it must also satisfy the Statute of Frauds.)
 
-### Auctions
+### Auctions {/* #auctions */}
 
 An auction is **with reserve** unless announced otherwise, meaning the auctioneer may withdraw the goods at any time before the hammer falls. In an auction **without reserve**, the goods cannot be withdrawn once bidding starts. Each bid is an offer, the fall of the hammer is the acceptance, and a bidder may retract a bid before the hammer falls.
 
 ---
 
-## Defenses to Enforcement
+## Defenses to Enforcement {/* #defenses-to-enforcement */}
 
-### Statute of Frauds
+### Statute of Frauds {/* #statute-of-frauds */}
 
 A contract for the sale of goods for **\$500 or more** is enforceable only if there is a **writing** sufficient to show that a contract was made, **signed** by the party against whom enforcement is sought. The writing must state the **quantity**, and the contract is enforceable only up to that quantity. Other terms may be missing.
 
@@ -87,14 +91,14 @@ Four exceptions, remembered as **SWAP**, make an oral contract enforceable:
 
 > **Example:** Honey Security, a merchant, orally agrees to buy \$5,000 of surveillance cameras from Polar Co., also a merchant. Polar Co. sends a signed written confirmation. If Honey Security does not object in writing within **10 days**, the contract is enforceable against it, even though Honey Security signed nothing.
 
-### Other Defenses
+### Other Defenses {/* #other-defenses */}
 
 The general contract defenses, such as **fraud**, **duress**, and **mistake**, apply to sales of goods as well. Two rules are specific to Article 2:
 
 - **Unconscionability.** A court may refuse to enforce a contract or clause that was grossly unfair when the contract was made.
 - **Statute of limitations.** A suit for breach of a sales contract must be brought within **4 years** after the breach occurs, which for a breach of warranty is usually when the goods are delivered, whether or not the buyer knows of the breach. The parties may shorten the period to as little as **1 year** but may not lengthen it.
 
-### Commercial Impracticability
+### Commercial Impracticability {/* #commercial-impracticability */}
 
 A seller is excused from delivering if performance becomes **commercially impracticable** because of an event whose nonoccurrence was a basic assumption of the contract. The defense is narrow. An increase in cost alone, even a large one, is usually not enough, because sellers are expected to bear ordinary market risk.
 
@@ -104,9 +108,9 @@ If an agreed method of delivery becomes unavailable, a **commercially reasonable
 
 ---
 
-## Delivery, Risk of Loss, and Title
+## Delivery, Risk of Loss, and Title {/* #delivery-risk-of-loss-and-title */}
 
-### Delivery Terms
+### Delivery Terms {/* #delivery-terms */}
 
 Unless the parties agree otherwise, the seller's basic duty is to make the goods available at the **seller's place of business** and notify the buyer. When a carrier is involved, the contract is either a shipment contract or a destination contract, and a **shipment contract is presumed**.
 
@@ -119,11 +123,11 @@ Unless the parties agree otherwise, the seller's basic duty is to make the goods
 | **FAS (free alongside ship)** | A shipment contract: the seller delivers the goods alongside the named vessel |
 | **CIF (cost, insurance, and freight)** | A shipment contract, even though the seller pays the freight and insurance to the destination |
 
-### Identification
+### Identification {/* #identification */}
 
 **Identification** occurs when specific goods are designated as the goods the contract covers. It gives the buyer an **insurable interest** in them. Existing goods are identified when the contract is made, unless the parties agree otherwise. Future goods are identified when the seller ships, marks, or otherwise designates them, and crops and unborn animals when they are planted or conceived.
 
-### Risk of Loss
+### Risk of Loss {/* #risk-of-loss */}
 
 **Risk of loss** is the question of who bears the loss if the goods are damaged or destroyed without anyone's fault. The parties can allocate it by agreement. If they do not, these rules apply:
 
@@ -144,7 +148,7 @@ A party that **breaches** may bear the risk of loss even when it would otherwise
 
 > **Example:** Kodiak Inc. ships nonconforming goods to Grizzly Inc. under a shipment contract, and the goods are damaged in transit. Risk would normally pass to Grizzly at the carrier, but because Kodiak's shipment was nonconforming, Kodiak bears the loss.
 
-### Sale on Approval and Sale or Return
+### Sale on Approval and Sale or Return {/* #sale-on-approval-and-sale-or-return */}
 
 | Feature | Sale on Approval | Sale or Return |
 |---|---|---|
@@ -153,39 +157,39 @@ A party that **breaches** may bear the risk of loss even when it would otherwise
 | **Buyer's creditors** | Cannot reach the goods before approval | Can reach the goods while the buyer holds them |
 | **Return** | At the seller's risk and expense | At the buyer's risk and expense |
 
-### Passage of Title
+### Passage of Title {/* #passage-of-title */}
 
 Unless the parties agree otherwise, title passes when the seller **completes physical delivery**: at the carrier in a shipment contract, and at the destination in a destination contract. If the goods are not to be moved, title passes when the seller delivers a document of title or, if there is none, when the contract is made, provided the goods are identified.
 
 ---
 
-## Warranties
+## Warranties {/* #warranties */}
 
-### Express Warranties
+### Express Warranties {/* #express-warranties */}
 
 An **express warranty** arises from an **affirmation of fact or promise** about the goods, a **description** of them, or a **sample or model**, if it is part of the **basis of the bargain**. The buyer does not have to prove reliance, and the seller need not use the words "warrant" or "guarantee." Statements of opinion or sales talk (**puffery**), such as "the best product on the market," do not create a warranty.
 
 > **Example:** Salmon Entertainment's sales brochure says a sound system "produces 500 watts of power." That is an express warranty, and fine print stating "no warranties, express or implied" does not remove it.
 
-### Implied Warranty of Title
+### Implied Warranty of Title {/* #implied-warranty-of-title */}
 
 In every sale, the seller warrants that it has **good title**, that the transfer is **rightful**, and that the goods are free of **liens or claims** the buyer does not know about. A **merchant** seller also warrants that the goods do not **infringe** a third party's patent, trademark, or copyright. This warranty can be disclaimed only by **specific language** or by circumstances that tell the buyer the seller does not claim full title, such as a sheriff's sale.
 
 > **Example:** Bear Co. buys equipment from Polar Co. and later learns that a bank holds a security interest in it that Polar Co. never disclosed. Polar Co. has breached the warranty of title.
 
-### Implied Warranty of Merchantability
+### Implied Warranty of Merchantability {/* #implied-warranty-of-merchantability */}
 
 Every sale by a **merchant** who deals in goods of the kind includes a warranty that the goods are **merchantable**. Merchantable goods are fit for the **ordinary purposes** for which such goods are used, are of **fair average quality** for goods of that description, would **pass without objection in the trade**, are adequately **packaged and labeled**, and conform to any statements on the label.
 
 > **Example:** Panda Industries, a pump manufacturer, sells a pump that fails in normal use within weeks of delivery. Panda has breached the implied warranty of merchantability.
 
-### Implied Warranty of Fitness for a Particular Purpose
+### Implied Warranty of Fitness for a Particular Purpose {/* #implied-warranty-of-fitness-for-a-particular-purpose */}
 
 This warranty arises when the seller has reason to know the buyer's **particular purpose**, the seller has reason to know the buyer is **relying on the seller's skill or judgment** to choose suitable goods, and the buyer does rely on it. **Any seller**, merchant or not, can give this warranty.
 
 > **Example:** Honey Security tells Kodiak Inc., a chemical supplier, that it needs a solution that removes adhesive residue from camera lenses without harming their coatings, and Kodiak recommends Product X. If Product X damages the coatings, Kodiak has breached the warranty of fitness for a particular purpose, even if Product X works well for ordinary cleaning.
 
-### Disclaimers
+### Disclaimers {/* #disclaimers */}
 
 | Warranty | How to Disclaim It |
 |---|---|
@@ -199,9 +203,9 @@ An "as is" sale does **not** disclaim express warranties or the warranty of titl
 
 ---
 
-## Remedies
+## Remedies {/* #remedies */}
 
-### Anticipatory Repudiation and Adequate Assurance
+### Anticipatory Repudiation and Adequate Assurance {/* #anticipatory-repudiation-and-adequate-assurance */}
 
 If a party clearly indicates **before performance is due** that it will not perform, the other party may wait a commercially reasonable time for performance, or treat the contract as breached and pursue any remedy, and in either case may suspend its own performance. The repudiating party may **retract** the repudiation until its performance is due, unless the other party has canceled, materially changed its position, or said it considers the repudiation final.
 
@@ -209,7 +213,7 @@ When **reasonable grounds for insecurity** arise about the other party's perform
 
 > **Example:** Grizzly Inc. has contracted to buy \$100,000 of inventory from Polar Co., then learns that Polar Co. has defaulted on payments to several suppliers. Grizzly may demand written assurance that Polar Co. will perform. If Polar Co. gives none within 30 days, Grizzly may treat the contract as repudiated.
 
-### Seller's Remedies
+### Seller's Remedies {/* #sellers-remedies */}
 
 When the **buyer** breaches or repudiates, the seller may:
 
@@ -222,7 +226,7 @@ When the **buyer** breaches or repudiates, the seller may:
 | **Recover damages for nonacceptance** | The contract price minus the market price at the time and place of tender, plus incidental damages, minus expenses saved |
 | **Recover the price** | Available only if the buyer accepted the goods, if conforming goods were lost or damaged after the risk passed to the buyer, or if the seller cannot resell identified goods at a reasonable price |
 
-### Buyer's Remedies
+### Buyer's Remedies {/* #buyers-remedies */}
 
 When the **seller** breaches or repudiates, the buyer may:
 
@@ -245,13 +249,13 @@ Under common law, substantial performance satisfies a contract. Under the UCC, a
 
 :::
 
-### Limits on Damages
+### Limits on Damages {/* #limits-on-damages */}
 
 Both parties must take reasonable steps to **mitigate** their losses. The parties may agree in advance to **liquidated damages** in an amount that is reasonable in light of the anticipated or actual harm; an unreasonably large amount is void as a penalty. The UCC remedies are **compensatory**: they aim to put the injured party in the position it would have been in had the contract been performed, and **punitive damages** are not available for breach alone.
 
 ---
 
-## Entrusting
+## Entrusting {/* #entrusting */}
 
 **Entrusting** means handing goods to a **merchant who deals in goods of that kind**, for any reason, such as repair. Under **UCC §2-403**, the merchant then has the power to transfer **all of the entruster's rights** to a **buyer in the ordinary course of business**, even though the merchant had no right to sell.
 
@@ -268,7 +272,7 @@ The rule protects only a buyer in the ordinary course. A buyer who knows the mer
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Rule |
 |---|---|

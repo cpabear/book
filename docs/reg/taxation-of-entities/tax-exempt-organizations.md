@@ -1,3 +1,7 @@
+---
+uid: reg-tax-exempt-organizations
+---
+
 # Tax-Exempt Organizations
 
 The Internal Revenue Code exempts many kinds of organizations from federal income tax, most of them under one of the 29 paragraphs of §501(c). The exemption usually covers income related to the organization's exempt purpose; income from an unrelated business can still be taxed. What separates the types, for exam purposes, is what each one does, what restrictions come with its exemption, and whether a donor can deduct a contribution to it.
@@ -12,13 +16,13 @@ Exempt status does not mean exempt from **every** tax. An exempt organization ow
 
 ---
 
-## Section 501(c)(3) Organizations
+## Section 501(c)(3) Organizations {/* #section-501c3-organizations */}
 
-### Exempt purposes
+### Exempt purposes {/* #exempt-purposes */}
 
 A §501(c)(3) organization must be organized and operated **exclusively** for one or more of these purposes: religious, charitable, scientific, testing for public safety, literary, educational, fostering national or international amateur sports competition, or preventing cruelty to children or animals.
 
-### Key characteristics
+### Key characteristics {/* #key-characteristics */}
 
 | Feature | Rule |
 |---------|------|
@@ -30,13 +34,13 @@ A §501(c)(3) organization must be organized and operated **exclusively** for on
 
 Every §501(c)(3) organization is either a **public charity** or a **private foundation**. Private foundation status is the default; an organization must show that it qualifies as a public charity to avoid it.
 
-### Public charities
+### Public charities {/* #public-charities */}
 
 A **public charity** either receives broad support from the public or government, or directly carries on charitable activity. Churches, schools, hospitals and medical research organizations, organizations that support government units, and organizations that receive a substantial part of their support from the general public all qualify.
 
 Compared with a private foundation, a public charity is **not** subject to the excise tax on net investment income, the minimum distribution requirement, or the strict self-dealing rules, and its donors get **higher deduction limits**.
 
-### Private foundations
+### Private foundations {/* #private-foundations */}
 
 A **private foundation** is a §501(c)(3) organization that is not a public charity. It is typically funded by one individual, family, or company, and its main activity is **making grants** to other organizations rather than running programs itself. Because a small group controls it, the Code surrounds it with excise taxes that police how it uses its money:
 
@@ -53,7 +57,7 @@ Donors to a private nonoperating foundation face **lower deduction limits**: gen
 
 > **Example:** Marcus gives \$500,000 of cash to the Bear Family Foundation, a private foundation he created to make grants to local schools, in a year when his AGI is \$1,000,000. Under the AGI limits alone, his deduction is limited to 30% of AGI, or \$300,000, and the \$200,000 excess carries forward 5 years. Had he given the same cash to Ursa University, a public charity, the 60% limit (\$600,000) would have let him deduct all \$500,000 that year. Starting in 2026, each result is also reduced by the floor on itemized charitable deductions, 0.5% of AGI or \$5,000 here: Marcus would deduct \$295,000 and carry forward \$205,000 from the foundation gift (the floor amount carries forward because the 30% limit was exceeded), or deduct \$495,000 from the university gift and lose the \$5,000. See [Adjustments and Deductions](../taxation-of-individuals/adjustments-and-deductions.md#charitable-contributions).
 
-### Excise taxes on large organizations
+### Excise taxes on large organizations {/* #excise-taxes-on-large-organizations */}
 
 Two excise taxes changed under the One Big Beautiful Bill Act (OBBBA, P.L. 119-21) starting in 2026:
 
@@ -62,7 +66,7 @@ Two excise taxes changed under the One Big Beautiful Bill Act (OBBBA, P.L. 119-2
 
 ---
 
-## Other Section 501(c) Organizations
+## Other Section 501(c) Organizations {/* #other-section-501c-organizations */}
 
 | Code Section | Organization Type | Examples |
 |---|---|---|
@@ -86,7 +90,7 @@ Contributions to §501(c)(4), (5), (6), and (7) organizations are generally **no
 
 ---
 
-## Section 527 Political Organizations
+## Section 527 Political Organizations {/* #section-527-political-organizations */}
 
 A **§527 political organization** is a party, committee, fund, or similar group operated primarily to influence the selection, nomination, election, or appointment of individuals to public office.
 
@@ -98,7 +102,7 @@ A **§527 political organization** is a party, committee, fund, or similar group
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Organization Type | Exempt From Income Tax? | Contributions Deductible by Donor? |
 |---|---|---|

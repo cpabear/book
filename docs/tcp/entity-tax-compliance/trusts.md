@@ -1,3 +1,7 @@
+---
+uid: tcp-trusts
+---
+
 # Trusts
 
 A trust is an arrangement in which a **grantor** transfers property to a **trustee**, who holds and manages it for one or more **beneficiaries**. For income tax purposes, most trusts are partial pass-through entities: income the trust distributes is taxed to the beneficiaries, and income it keeps is taxed to the trust. The tool that splits the income between them is **distributable net income (DNI)**. TCP tests the vocabulary (simple, complex, grantor, and revocable trusts, and the roles of the parties) and the computations: trust accounting income, DNI, the income distribution deduction, and the trust's taxable income. This chapter covers the types of trusts first, then works through one set of numbers from accounting income to taxable income, and ends with the filing rules for Form 1041.
@@ -6,7 +10,7 @@ The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) did not
 
 ---
 
-## The Parties and the Corpus
+## The Parties and the Corpus {/* #the-parties-and-the-corpus */}
 
 | Role | Description |
 |---|---|
@@ -19,9 +23,9 @@ Beneficiaries who receive the current income are **income beneficiaries**. Those
 
 ---
 
-## Types of Trusts
+## Types of Trusts {/* #types-of-trusts */}
 
-### Simple and Complex Trusts
+### Simple and Complex Trusts {/* #simple-and-complex-trusts */}
 
 A **simple trust** meets three conditions for the year: the trust instrument requires it to distribute all of its accounting income currently, it makes no charitable contributions, and it distributes no corpus. Any trust that is not simple is a **complex trust**. The test is applied each year, so a simple trust that distributes corpus in a given year is complex for that year.
 
@@ -34,7 +38,7 @@ A **simple trust** meets three conditions for the year: the trust instrument req
 
 The exemptions are fixed in the Code and are not indexed. (A decedent's estate, which is taxed under the same rules, gets \$600.)
 
-### Grantor Trusts
+### Grantor Trusts {/* #grantor-trusts */}
 
 A **grantor trust** is one in which the grantor keeps enough control or benefit that the Code ignores the trust for income tax purposes. All of its income, deductions, and credits are taxed to the **grantor**, not to the trust or the beneficiaries. The trust reports the items to the grantor, either through a Form 1041 that serves as an information return or through an optional reporting method. Powers or interests that create grantor trust status include:
 
@@ -46,7 +50,7 @@ A **grantor trust** is one in which the grantor keeps enough control or benefit 
 | Power to **revoke** the trust | §676 |
 | Income that is or may be paid to, or accumulated for, the **grantor or the grantor's spouse** | §677 |
 
-### Revocable Trusts
+### Revocable Trusts {/* #revocable-trusts */}
 
 A **revocable trust** (often called a living trust) is the most common grantor trust. The grantor can amend or revoke it at any time.
 
@@ -56,7 +60,7 @@ A **revocable trust** (often called a living trust) is the most common grantor t
 | **At the grantor's death** | Becomes **irrevocable** and a separate taxpayer (simple or complex under its terms); because the assets are included in the grantor's estate, they get a basis equal to FMV at death |
 | **Planning effect** | Avoids probate, but does **not** remove the assets from the gross estate |
 
-### The Trust as a Conduit
+### The Trust as a Conduit {/* #the-trust-as-a-conduit */}
 
 A non-grantor trust is taxed only on income it keeps. It deducts what it distributes, and the beneficiaries report that income on their own returns from Schedule K-1 (Form 1041).
 
@@ -72,9 +76,9 @@ Keeping income in the trust is expensive. The trust brackets use four of the ind
 
 ---
 
-## Income and Deductions
+## Income and Deductions {/* #income-and-deductions */}
 
-### Trust Accounting Income
+### Trust Accounting Income {/* #trust-accounting-income */}
 
 **Trust accounting income** (also called fiduciary accounting income) is the amount available to the income beneficiaries. It is set by the **trust instrument** first and by **state law** (usually a version of the Uniform Principal and Income Act) where the instrument is silent. It is not the same as taxable income. Typical allocations are:
 
@@ -88,7 +92,7 @@ Keeping income in the trust is expensive. The trust brackets use four of the ind
 
 > **Example:** The Bear Family Trust receives \$60,000 of taxable interest, \$20,000 of dividends, and a \$35,000 long-term capital gain. The trust instrument allocates capital gains to corpus and requires all income to be paid currently to the beneficiary, Dana, so it is a simple trust. Its accounting income is \$60,000 + \$20,000 = **\$80,000**. The \$35,000 gain stays in corpus.
 
-### Distributable Net Income
+### Distributable Net Income {/* #distributable-net-income */}
 
 **DNI** does three jobs:
 
@@ -125,7 +129,7 @@ Deductible expenses reduce DNI whether the trustee charges them to income or to 
 > | Subtract: capital gain allocated to corpus | (\$25,000) |
 > | **DNI** | **\$80,000** |
 
-### Income Distribution Deduction
+### Income Distribution Deduction {/* #income-distribution-deduction */}
 
 The **income distribution deduction** is how the trust avoids being taxed on income the beneficiaries report.
 
@@ -147,7 +151,7 @@ $$\text{Trust taxable income} = \text{Gross income} - \text{Deductions} - \text{
 >
 > Dana reports \$60,000 of interest and \$20,000 of dividends. For a simple trust that distributes all of its income, the trust's taxable income is usually just its corpus capital gains less the exemption.
 
-### Character of Distributions
+### Character of Distributions {/* #character-of-distributions */}
 
 Distributions carry out each class of income in DNI in proportion to its share of DNI, so a beneficiary who receives a distribution of a trust's tax-exempt interest keeps the exemption.
 
@@ -166,7 +170,7 @@ Distributions carry out each class of income in DNI in proportion to its share o
 
 > **Example:** Suppose instead that the Kodiak Family Trust must pay Dana \$50,000 of income each year, and this year it also makes a \$60,000 discretionary distribution to Sam. Dana's first-tier \$50,000 carries out \$50,000 of the \$80,000 of DNI. Only \$30,000 of DNI is left for the second tier, so Sam's \$60,000 carries out \$30,000 of DNI, and the other \$30,000 reaches him tax-free.
 
-### Other Deduction Rules
+### Other Deduction Rules {/* #other-deduction-rules */}
 
 | Deduction | Rule |
 |---|---|
@@ -176,7 +180,7 @@ Distributions carry out each class of income in DNI in proportion to its share o
 
 ---
 
-## Filing Form 1041
+## Filing Form 1041 {/* #filing-form-1041 */}
 
 A non-grantor trust reports its income, deductions, and income distribution deduction on **Form 1041**, and gives each beneficiary a Schedule K-1 showing the share of each class of income carried out.
 
@@ -189,7 +193,7 @@ A non-grantor trust reports its income, deductions, and income distribution dedu
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key rule |
 |---|---|

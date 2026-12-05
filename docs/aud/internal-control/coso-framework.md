@@ -1,10 +1,14 @@
+---
+uid: aud-coso-framework
+---
+
 # COSO Framework
 
 When auditors, regulators, and managers talk about internal control in the United States, they almost always mean the framework published by the **Committee of Sponsoring Organizations of the Treadway Commission (COSO)**. Its *Internal Control: Integrated Framework* (updated in 2013) gives everyone a shared vocabulary: what internal control is, what it is for, and how to tell whether it works. It is the framework management uses to assess internal control over financial reporting, the one the auditor uses to evaluate it, and the only internal control framework in the AUD References. This chapter defines internal control, then walks through the framework's structure and its five components and seventeen principles, and ends with why the auditor needs to understand internal control on every audit.
 
 ---
 
-## What Internal Control Is
+## What Internal Control Is {/* #what-internal-control-is */}
 
 COSO defines **internal control** as a process, effected by an entity's board of directors, management, and other personnel, designed to provide **reasonable assurance** regarding the achievement of objectives relating to operations, reporting, and compliance. Each part of that definition does work. Internal control is a *process*, not a policy manual. It is carried out by *people* at every level. And it provides *reasonable*, not absolute, assurance.
 
@@ -20,13 +24,13 @@ The framework groups objectives into three categories:
 
 A financial statement auditor cares mainly about the reporting objective, specifically internal control over financial reporting. Some operations and compliance controls matter too, when they affect the financial statements. A control that restricts access to the warehouse is an operations control that also protects the existence of inventory.
 
-### Why Assurance Is Only Reasonable
+### Why Assurance Is Only Reasonable {/* #why-assurance-is-only-reasonable */}
 
 No system of internal control can provide absolute assurance. People make mistakes and use poor judgment, two or more people can collude to get around a control, management can override controls, and an entity will not spend more on a control than the risk it addresses is worth. These **inherent limitations**, and the risk of management override in particular, are the subject of the next chapter, [Limitations of Controls and Management Override](/aud/internal-control/limitations-of-controls-and-management-override).
 
 ---
 
-## How the Framework Is Built
+## How the Framework Is Built {/* #how-the-framework-is-built */}
 
 The framework has three layers. There are **five components** of internal control. Each component is supported by **principles**, seventeen in total, that describe what the component requires. Each principle comes with **points of focus**, which are characteristics that help management judge whether the principle is present and functioning; they are guidance, not a checklist.
 
@@ -38,7 +42,7 @@ COSO often draws the framework as a cube. One face shows the three objective cat
 
 ---
 
-## Control Environment
+## Control Environment {/* #control-environment */}
 
 The **control environment** is the set of standards, processes, and structures that provide the basis for carrying out internal control across the organization. It is often called the **tone at the top**, and it is the foundation for every other component. A strong set of control activities will not last long under leaders who ignore them.
 
@@ -54,7 +58,7 @@ The **control environment** is the set of standards, processes, and structures t
 
 ---
 
-## Risk Assessment
+## Risk Assessment {/* #risk-assessment */}
 
 **Risk assessment** is the entity's process for identifying and analyzing risks to achieving its objectives, as a basis for deciding how to manage them. Because conditions change, the process must be ongoing.
 
@@ -69,7 +73,7 @@ The **control environment** is the set of standards, processes, and structures t
 
 ---
 
-## Control Activities
+## Control Activities {/* #control-activities */}
 
 **Control activities** are the actions, established through policies and procedures, that help ensure management's directives to mitigate risks are carried out. They are what most people picture when they hear the words "internal control."
 
@@ -93,7 +97,7 @@ Control activities can be **preventive** (stopping an error before it is recorde
 
 **Physical** controls protect tangible assets and locations: locks, badge readers, cameras, safes. **Logical access** controls protect systems and data: user authentication, role-based permissions, encryption. Both matter, but because most financial data now lives in systems, weak logical access can undo strong physical security. A locked office does not help if anyone can log into the accounting system from home. The [Information Technology Controls](/aud/internal-control/information-technology-controls) chapter covers IT controls in detail.
 
-### Segregation of Duties
+### Segregation of Duties {/* #segregation-of-duties */}
 
 **Segregation of duties** keeps any one person from being able to both commit and conceal an error or fraud. Three functions should be separated: **authorization** of transactions, **recordkeeping**, and **custody** of the related assets (sometimes remembered as **ARC**).
 
@@ -103,7 +107,7 @@ When an entity is too small to separate these duties fully, it relies on **compe
 
 ---
 
-## Information and Communication
+## Information and Communication {/* #information-and-communication */}
 
 **Information** is needed for people to carry out their internal control responsibilities, and **communication** is how it reaches them. This component covers the systems that capture and process transactions as well as the channels that share expectations and problems, inside and outside the entity.
 
@@ -117,7 +121,7 @@ When an entity is too small to separate these duties fully, it relies on **compe
 
 ---
 
-## Monitoring Activities
+## Monitoring Activities {/* #monitoring-activities */}
 
 **Monitoring activities** determine whether each of the five components, and the principles within them, is present and functioning. Monitoring can be **ongoing**, built into normal operations, or **separate**, performed periodically by people outside the process.
 
@@ -130,7 +134,7 @@ When an entity is too small to separate these duties fully, it relies on **compe
 
 ---
 
-## Why the Auditor Obtains an Understanding of Internal Control
+## Why the Auditor Obtains an Understanding of Internal Control {/* #why-the-auditor-obtains-an-understanding-of-internal-control */}
 
 On every audit, under both AU-C 315 and PCAOB AS 2110, the auditor must obtain an understanding of the entity's system of internal control. The auditor does not do this to grade the client's controls. The purpose is to identify and assess the **risks of material misstatement** and to design further audit procedures that respond to them. Knowing where controls are strong or weak tells the auditor where misstatements are most likely and what kind of evidence will be needed.
 
@@ -149,7 +153,7 @@ For issuers subject to SOX Section 404(b) (accelerated and large accelerated fil
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key takeaway |
 |---|---|

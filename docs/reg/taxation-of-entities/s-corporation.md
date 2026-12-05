@@ -1,10 +1,14 @@
+---
+uid: reg-s-corporation
+---
+
 # S Corporation
 
 An **S corporation** is a corporation that has elected to be taxed under **Subchapter S** of the Code. It is a corporation under state law, with limited liability for its shareholders, but for federal income tax it is generally a pass-through: its income, deductions, and credits flow to the shareholders, who pay the tax. In exchange, it must meet strict eligibility rules.
 
 REG tests S corporations from start to finish: who can be a shareholder, how the election is made and lost, how ordinary income and separately stated items are computed, how the accumulated adjustments account works, and how stock and debt basis change each year. This chapter follows that order.
 
-## Core legal and tax profile
+## Core legal and tax profile {/* #core-legal-and-tax-profile */}
 
 - **Owners:** Shareholders.
 - **Liability:** Shareholders generally have limited liability.
@@ -13,7 +17,7 @@ REG tests S corporations from start to finish: who can be a shareholder, how the
 
 ---
 
-## Eligibility requirements
+## Eligibility requirements {/* #eligibility-requirements */}
 
 A corporation must meet **all** of these requirements, and keep meeting them, to be an S corporation:
 
@@ -33,9 +37,9 @@ An S corporation may have voting and nonvoting common stock, because the economi
 
 ---
 
-## Election process
+## Election process {/* #election-process */}
 
-### Filing Form 2553
+### Filing Form 2553 {/* #filing-form-2553 */}
 
 The election is made on **Form 2553** (Election by a Small Business Corporation).
 
@@ -45,7 +49,7 @@ The election is made on **Form 2553** (Election by a Small Business Corporation)
 | **New corporation** | The tax year starts on the earliest of the date it first has shareholders, acquires assets, or begins business, so the 2-month-and-15-day window runs from that date |
 | **Late election** | Takes effect for the **following** tax year, unless the IRS grants relief for reasonable cause |
 
-### Shareholder consent
+### Shareholder consent {/* #shareholder-consent */}
 
 **Every shareholder** who owns stock when the election is filed must consent. For an election filed during the year it is to take effect, anyone who owned stock earlier in that year and has since sold it must also consent; if any of them does not, or if the corporation was not eligible for the whole pre-election part of the year, the election starts the next year.
 
@@ -53,11 +57,11 @@ The election is made on **Form 2553** (Election by a Small Business Corporation)
 
 ---
 
-## Termination of the election
+## Termination of the election {/* #termination-of-the-election */}
 
 An S election ends in one of three ways.
 
-### 1. Voluntary revocation
+### 1. Voluntary revocation {/* #1-voluntary-revocation */}
 
 Shareholders holding **more than 50%** of the shares (voting and nonvoting) consent to revoke.
 
@@ -67,21 +71,21 @@ Shareholders holding **more than 50%** of the shares (voting and nonvoting) cons
 | After that date | Beginning of the **following** tax year |
 | With a **specific future date** designated | The designated date |
 
-### 2. Ceasing to be eligible
+### 2. Ceasing to be eligible {/* #2-ceasing-to-be-eligible */}
 
 If the corporation fails **any** eligibility requirement (for example, a nonresident alien or a partnership buys stock, or a 101st shareholder appears), the election ends on the **date of the disqualifying event**. The S corporation year ends the day before, and a C corporation year begins that day.
 
-### 3. Excess passive investment income (former C corporations only)
+### 3. Excess passive investment income (former C corporations only) {/* #3-excess-passive-investment-income-former-c-corporations-only */}
 
 If an S corporation has **accumulated earnings and profits (E&P)** from years when it was a C corporation, and its **passive investment income** (interest, dividends, rents, royalties, and similar income) exceeds **25%** of gross receipts for **three consecutive tax years**, the election ends at the start of the **fourth** year. A corporation that has always been an S corporation has no C corporation E&P and cannot lose its election this way.
 
-### Short years and the 5-year wait
+### Short years and the 5-year wait {/* #short-years-and-the-5-year-wait */}
 
 When an election ends mid-year, the year's income is split between the short S year and the short C year either **pro rata by day** (the default) or by an **actual closing of the books**, which requires the consent of every affected shareholder. After a termination or revocation, the corporation generally **cannot re-elect** S status for **five tax years** without IRS consent. The IRS can waive a termination that was inadvertent and promptly corrected.
 
 ---
 
-## Ordinary business income and separately stated items
+## Ordinary business income and separately stated items {/* #ordinary-business-income-and-separately-stated-items */}
 
 The S corporation computes its income much like a partnership. Items that need no special treatment at the shareholder level, such as sales, cost of goods sold, salaries (including shareholders' wages), and regular depreciation, are netted into **ordinary business income (loss)**. Items that can affect shareholders differently are **separately stated**:
 
@@ -106,21 +110,21 @@ When you review a draft Form 1120-S, look for three kinds of misclassification: 
 
 An S corporation usually pays no federal income tax. The exceptions apply to former C corporations: a **built-in gains tax** on appreciation that existed at conversion and is recognized within five years, and a tax on **excess net passive income** when C corporation E&P remains.
 
-### QBI deduction
+### QBI deduction {/* #qbi-deduction */}
 
 Shareholders may claim the **§199A QBI deduction** of up to **20%** of the qualified business income that passes through, computed on their own returns. The One Big Beautiful Bill Act (OBBBA, P.L. 119-21) made the deduction permanent. **Reasonable compensation** paid to a shareholder-employee is wages, not QBI. See [Adjustments and Deductions](../taxation-of-individuals/adjustments-and-deductions.md) for the computation.
 
-### Fringe benefits for more-than-2% shareholders
+### Fringe benefits for more-than-2% shareholders {/* #fringe-benefits-for-more-than-2-shareholders */}
 
 A shareholder who owns **more than 2%** of the stock is treated like a **partner** for fringe benefit purposes. Health insurance premiums the corporation pays for that shareholder are included in the shareholder's W-2 wages (and the shareholder may then deduct them as self-employed health insurance), and benefits such as group-term life insurance and on-premises meals and lodging are not tax free to that shareholder.
 
 ---
 
-## Accumulated adjustments account (AAA)
+## Accumulated adjustments account (AAA) {/* #accumulated-adjustments-account-aaa */}
 
 The **accumulated adjustments account (AAA)** is a corporate-level account that tracks income the shareholders have already been taxed on but that the corporation has not yet distributed. It matters most when the corporation also has **accumulated E&P** from C corporation years, because it decides whether a distribution is tax free or a dividend.
 
-### Computing AAA for the year
+### Computing AAA for the year {/* #computing-aaa-for-the-year */}
 
 AAA starts at zero on the first day of the S election and is adjusted each year much like stock basis, with two key differences:
 
@@ -134,7 +138,7 @@ AAA starts at zero on the first day of the S election and is adjusted each year 
 
 > **Example:** Panda Industries, an S corporation that was once a C corporation, begins the year with AAA of \$40,000. During the year it has \$60,000 of ordinary income, \$5,000 of tax-exempt interest, and \$2,000 of nondeductible penalties, and it distributes \$30,000. Ending AAA is \$40,000 + \$60,000 - \$2,000 - \$30,000 = **\$68,000**. The tax-exempt interest increases the shareholders' stock basis but not AAA.
 
-### Distribution ordering when accumulated E&P exists
+### Distribution ordering when accumulated E&P exists {/* #distribution-ordering-when-accumulated-ep-exists */}
 
 | Priority | Source | Tax Treatment |
 |----------|--------|--------------|
@@ -155,11 +159,11 @@ An S corporation with **no** accumulated E&P (one that has always been an S corp
 
 ---
 
-## Shareholder basis
+## Shareholder basis {/* #shareholder-basis */}
 
 A shareholder's **stock basis** and **debt basis** decide whether distributions are taxable and how much loss the shareholder can deduct.
 
-### Stock basis ordering
+### Stock basis ordering {/* #stock-basis-ordering */}
 
 Stock basis starts with the amount paid for the stock (or the basis of property contributed for it) and is adjusted each year in this order:
 
@@ -184,7 +188,7 @@ Because distributions come off **before** losses, a large distribution can use u
 | - Charitable contributions | (\$8,000) |
 | **Ending stock basis** | **\$95,000** |
 
-### Debt basis
+### Debt basis {/* #debt-basis */}
 
 An S corporation shareholder gets **debt basis** only from **loans the shareholder makes directly to the corporation**. Debt the corporation owes to a bank or other third party never creates basis for a shareholder, **even if the shareholder guarantees it**.
 
@@ -200,13 +204,13 @@ This is one of the most tested distinctions in REG. A **partner's** share of par
 
 :::
 
-### Losses limited to stock and debt basis
+### Losses limited to stock and debt basis {/* #losses-limited-to-stock-and-debt-basis */}
 
 A shareholder can deduct passed-through losses only up to **stock basis plus debt basis**. Losses first reduce stock basis to zero and then reduce debt basis. Any excess is **suspended** and carries forward indefinitely, to be used when basis is restored. When debt basis has been reduced, later net income restores **debt basis first**, before it increases stock basis.
 
 > **Example:** Marcus owns 100% of Cub Entertainment, an S corporation. His stock basis is \$10,000, and he has lent the corporation \$15,000, so his debt basis is \$15,000. Cub Entertainment passes through a \$35,000 ordinary loss. Marcus deducts **\$25,000** (his total basis), stock and debt basis both fall to zero, and the remaining **\$10,000** is suspended.
 
-### Repayment of a shareholder loan with reduced basis
+### Repayment of a shareholder loan with reduced basis {/* #repayment-of-a-shareholder-loan-with-reduced-basis */}
 
 If the corporation repays a shareholder loan whose debt basis was reduced by losses, part of each repayment is **gain**. The gain is the repayment times the ratio of the gain built into the loan (face amount minus debt basis) to the face amount. The gain is capital if the loan is evidenced by a written note, and ordinary if it is an open account.
 
@@ -214,15 +218,15 @@ If the corporation repays a shareholder loan whose debt basis was reduced by los
 
 ---
 
-## Compensation issues
+## Compensation issues {/* #compensation-issues */}
 
 A shareholder who works for the S corporation must be paid **reasonable compensation** as W-2 wages before taking distributions. Wages are subject to payroll taxes, while distributions and flow-through income are not, so the IRS watches for owners who pay themselves too little. If it challenges a low salary successfully, it recharacterizes distributions as wages.
 
-## When businesses choose an S corporation
+## When businesses choose an S corporation {/* #when-businesses-choose-an-s-corporation */}
 
 An S corporation suits a closely held business that wants liability protection, pass-through taxation, and the payroll tax advantage over a sole proprietorship or partnership (only wages, not all income, bear employment taxes). It is a poor fit for owners who need more than one class of stock, more than 100 shareholders, or investors such as partnerships, corporations, or nonresident aliens.
 
-## Advantages and disadvantages
+## Advantages and disadvantages {/* #advantages-and-disadvantages */}
 
 | Topic | S Corporation |
 | --- | --- |
@@ -232,7 +236,7 @@ An S corporation suits a closely held business that wants liability protection, 
 | Capital raising | More limited than a C corporation |
 | Exam focus | Eligibility, AAA, basis, distributions, and reasonable compensation |
 
-## REG quick hits
+## REG quick hits {/* #reg-quick-hits */}
 
 - File Form 1120-S; generally no entity-level income tax.
 - Eligibility: domestic corporation, no more than 100 eligible shareholders, one class of stock.
@@ -247,6 +251,6 @@ An S corporation suits a closely held business that wants liability protection, 
 - Repayment of a loan with reduced debt basis produces gain.
 - Shareholders claim the QBI deduction on their own returns; reasonable compensation is not QBI.
 
-## Bottom line
+## Bottom line {/* #bottom-line */}
 
 An S corporation gives owners corporate liability protection without corporate-level income tax, but the election comes with strict eligibility limits. On REG, know the qualification and election rules, the termination triggers, the AAA computation and distribution ordering, the stock and debt basis rules (especially the direct-loan-only rule for debt basis), and the line between wages and distributions.

@@ -1,3 +1,7 @@
+---
+uid: bar-risk-management
+---
+
 # Risk Management
 
 Every strategy carries risk. A new product may not sell, a key supplier may fail, interest rates may jump, or a customer may never pay. **Risk management** is the discipline of identifying such events, judging how likely and how serious they are, and deciding what to do about them. The goal is not to eliminate risk, which would mean doing nothing, but to keep it within limits the organization has chosen so it can pursue its strategy with confidence.
@@ -6,7 +10,7 @@ The BAR section tests the COSO Enterprise Risk Management (ERM) framework, inclu
 
 ---
 
-## Basic Risk Concepts
+## Basic Risk Concepts {/* #basic-risk-concepts */}
 
 COSO defines **risk** as the possibility that events will occur and affect the achievement of strategy and business objectives. That effect can be negative or positive: the same uncertainty that creates a threat can also create an opportunity. Managing risk follows a continuous cycle:
 
@@ -34,13 +38,13 @@ Risk appetite and tolerance work at different levels. The board sets the **risk 
 
 ---
 
-## The COSO ERM Framework (2017)
+## The COSO ERM Framework (2017) {/* #the-coso-erm-framework-2017 */}
 
 The Committee of Sponsoring Organizations of the Treadway Commission (COSO) published *Enterprise Risk Management: Integrating with Strategy and Performance* in 2017. Its central message is in the title. Risk is managed as part of setting and carrying out strategy, not as a separate compliance exercise. The framework's purpose is to help an organization create, preserve, and realize value by considering risk when it chooses a strategy and when it measures performance. COSO accordingly defines ERM as "the culture, capabilities, and practices, integrated with strategy-setting and its performance, that organizations rely on to manage risk in creating, preserving, and realizing value." ERM is not a department or a checklist; it is how the whole organization makes decisions. (COSO's separate *Internal Control* framework addresses the narrower subject of internal control over operations, reporting, and compliance.)
 
 COSO lists the benefits an organization can expect: a wider range of opportunities, risks identified and managed entity-wide, more positive outcomes with fewer negative surprises, less variability in performance, better deployment of resources, and greater resilience (the ability to anticipate and respond to change).
 
-### Five Components and Twenty Principles
+### Five Components and Twenty Principles {/* #five-components-and-twenty-principles */}
 
 The framework has five interrelated components, supported by 20 principles. You do not need to memorize the principles word for word, but you should know which component each group belongs to.
 
@@ -52,7 +56,7 @@ The framework has five interrelated components, supported by 20 principles. You 
 | **Review and Revision** | Whether the approach is still working | 15-17: assessing substantial change, reviewing risk and performance, pursuing improvement in ERM |
 | **Information, Communication, and Reporting** | Whether the right people get the right risk information | 18-20: leveraging information and technology, communicating risk information, reporting on risk, culture, and performance |
 
-### Identifying and Assessing Risks
+### Identifying and Assessing Risks {/* #identifying-and-assessing-risks */}
 
 Within the Performance component, management first identifies the events that could affect its objectives, using techniques such as brainstorming, scenario analysis, process flow analysis, and industry benchmarking. It then assesses each risk's severity on two dimensions: **likelihood** (how probable the event is) and **impact** (how much it would matter). A **heat map** plots the two to show where attention is needed most:
 
@@ -64,7 +68,7 @@ Within the Performance component, management first identifies the events that co
 
 The framework also asks for a **portfolio view**: looking at risks together, because several moderate risks that move together can add up to more than the entity's appetite.
 
-### Risk Responses
+### Risk Responses {/* #risk-responses */}
 
 For each significant risk, management chooses a response. COSO 2017 lists five:
 
@@ -80,7 +84,7 @@ Sharing usually means insurance, hedging, or outsourcing. The risk does not disa
 
 ---
 
-## ESG Risk Management
+## ESG Risk Management {/* #esg-risk-management */}
 
 In 2018, COSO and the World Business Council for Sustainable Development (WBCSD) issued *Enterprise Risk Management: Applying Enterprise Risk Management to Environmental, Social and Governance-related Risks*. Its message is that ESG risks belong in the same ERM process as every other risk, not in a separate silo.
 
@@ -102,17 +106,17 @@ ESG regulation keeps changing, so the exam focuses on applying the COSO framewor
 
 ---
 
-## Mitigating Financial Risks
+## Mitigating Financial Risks {/* #mitigating-financial-risks */}
 
 Financial risks come from movements in market prices, interest rates, and exchange rates, and from the possibility of running short of cash. As with other risks, the aim is to bring exposure within the entity's appetite, not to remove it entirely.
 
-### Market (Price) Risk
+### Market (Price) Risk {/* #market-price-risk */}
 
 Market risk is the risk of loss from changes in market prices, such as commodity or equity prices. Derivatives are the usual hedge.
 
 **Example (Grizzly Industries):** Grizzly Industries uses 50,000 barrels of crude oil a quarter. To protect against rising prices, it buys futures contracts at \$75 a barrel. If the spot price rises to \$85, the hedge saves \$10 a barrel, or \$500,000. If the price falls to \$70, Grizzly effectively pays \$5 a barrel more than the market price. Either way, it has locked in a cost of \$75.
 
-### Interest Rate Risk
+### Interest Rate Risk {/* #interest-rate-risk */}
 
 Interest rate risk is the risk that rate changes will raise borrowing costs (on variable-rate debt) or change the fair value of fixed-rate instruments.
 
@@ -133,7 +137,7 @@ Interest rate risk is the risk that rate changes will raise borrowing costs (on 
 
 The swap converts variable-rate debt into synthetic fixed-rate debt. Accounting for swaps as hedges is covered in [Derivatives and Hedge Accounting](../technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting.md).
 
-### Currency Risk
+### Currency Risk {/* #currency-risk */}
 
 Currency risk arises when an entity has assets, liabilities, or expected cash flows in a foreign currency.
 
@@ -145,19 +149,19 @@ Currency risk arises when an entity has assets, liabilities, or expected cash fl
 
 **Example (Polar Inc.):** Polar Inc. expects to receive €2,000,000 from a European customer in 90 days. The spot rate is \$1.10 per euro. Polar enters a 90-day forward contract at \$1.09, locking in proceeds of \$2,180,000 regardless of how the rate moves.
 
-### Liquidity Risk
+### Liquidity Risk {/* #liquidity-risk */}
 
 Liquidity risk is the risk that an entity cannot meet its obligations as they come due. The common defenses are a cash reserve, a **revolving credit facility** (pre-arranged borrowing capacity), careful cash flow forecasting, and holding assets that can be sold quickly without significant loss. When a question describes a company under liquidity pressure, look for whether it can draw on a credit line, speed up collections, or renegotiate payables.
 
 ---
 
-## Working Capital Management
+## Working Capital Management {/* #working-capital-management */}
 
 Managing working capital is liquidity risk management in daily practice: deciding how much to hold in cash, receivables, and inventory, how quickly to pay suppliers, and how to finance the difference. The blueprint asks you to compare strategies for doing it, and the [Working Capital Management](./working-capital-management.md) chapter does so with one company's numbers, covering conservative, matching, and aggressive strategies, the cash conversion cycle, credit policy, factoring and bank lines, inventory models, and the cost of skipping a trade discount.
 
 ---
 
-## SWOT Analysis
+## SWOT Analysis {/* #swot-analysis */}
 
 A **SWOT analysis** looks at an entity's **Strengths, Weaknesses, Opportunities, and Threats** to help it choose a strategy. Strengths and weaknesses are **internal**: they describe the entity itself. Opportunities and threats are **external**: they describe its environment.
 
@@ -168,7 +172,7 @@ A **SWOT analysis** looks at an entity's **Strengths, Weaknesses, Opportunities,
 | **Opportunities** | External | Favorable | Growing market, favorable regulation, emerging technology |
 | **Threats** | External | Unfavorable | New competitors, economic downturn, changing customer preferences |
 
-### Worked Example: Sloth Security
+### Worked Example: Sloth Security {/* #worked-example-sloth-security */}
 
 Sloth Security is a mid-size cybersecurity firm deciding whether to expand into government contracts.
 
@@ -181,7 +185,7 @@ Sloth Security is a mid-size cybersecurity firm deciding whether to expand into 
 
 ---
 
-## Impact of Transactions on Key Performance Measures
+## Impact of Transactions on Key Performance Measures {/* #impact-of-transactions-on-key-performance-measures */}
 
 A common exam task gives you a proposed transaction and asks how it would change key performance measures, such as the current ratio, debt-to-equity, return on assets (ROA), return on equity (ROE), or earnings per share. A five-step approach works every time:
 
@@ -191,7 +195,7 @@ A common exam task gives you a proposed transaction and asks how it would change
 4. **Recompute** the measures.
 5. **Interpret** the change.
 
-### Worked Example: Bear Co. Borrows to Buy Back Stock
+### Worked Example: Bear Co. Borrows to Buy Back Stock {/* #worked-example-bear-co-borrows-to-buy-back-stock */}
 
 Bear Co. has total assets of \$5,000,000, total liabilities of \$2,000,000, total equity of \$3,000,000, and net income of \$450,000. It proposes to issue \$1,000,000 of long-term bonds at par at 6% and use the proceeds to repurchase common stock. Its tax rate is 25%.
 

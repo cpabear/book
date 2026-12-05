@@ -1,10 +1,14 @@
+---
+uid: aud-materiality
+---
+
 # Materiality
 
 Materiality is the auditor's measure of what matters. An audit is designed to find misstatements that could change a user's decisions, not every error in the books, so the auditor needs a way to say how large a misstatement must be before it counts. That judgment shapes nearly everything else: which accounts get attention, how many items are tested, and whether the opinion must be modified. This chapter defines materiality, shows how the auditor sets it for the financial statements as a whole and for particular items, explains performance materiality and tolerable misstatement, and covers revising materiality as the audit proceeds. The AICPA standard is AU-C 320; the PCAOB standard is AS 2105.
 
 ---
 
-## What Materiality Means
+## What Materiality Means {/* #what-materiality-means */}
 
 Misstatements, including omissions, are **material** if there is a **substantial likelihood** that, individually or in the aggregate, they would **influence the judgment** made by a reasonable user based on the financial statements. PCAOB standards express the same idea in the language of the U.S. securities laws: a fact is material if there is a substantial likelihood that a reasonable investor would view it as significantly altering the total mix of information available.
 
@@ -15,7 +19,7 @@ A few features of the concept matter for the exam:
 - Materiality is set in the context of the **financial statements as a whole**.
 - Setting materiality is a matter of **professional judgment**, not a formula.
 
-### Qualitative Materiality
+### Qualitative Materiality {/* #qualitative-materiality */}
 
 A small misstatement can be material because of what it does. Examples include a misstatement that:
 
@@ -29,7 +33,7 @@ A small misstatement can be material because of what it does. Examples include a
 
 ---
 
-## Materiality for the Financial Statements as a Whole
+## Materiality for the Financial Statements as a Whole {/* #materiality-for-the-financial-statements-as-a-whole */}
 
 The auditor sets overall materiality during **planning**, usually by applying a percentage to a **benchmark** that reflects what users care about most. Audit firms publish guidelines such as these, but the standards do not prescribe any percentages:
 
@@ -45,7 +49,7 @@ The auditor chooses the benchmark and percentage with the **primary users** in m
 
 **Example:** Polar Foundation, a not-for-profit with total expenses of \$10 million, uses total expenses as its benchmark. Applying 1% gives overall materiality of \$100,000.
 
-### Materiality for Particular Items
+### Materiality for Particular Items {/* #materiality-for-particular-items */}
 
 Sometimes users care about certain amounts or disclosures at a level **below** overall materiality, such as related party transactions, executive compensation, or a key disclosure in a regulated industry. The auditor then sets a lower **materiality level for those particular classes of transactions, account balances, or disclosures**, and a performance materiality for each that is lower still. PCAOB AS 2105 has the same requirement for issuers: the auditor sets a separate, lower materiality level for any account or disclosure where smaller misstatements would influence a reasonable investor.
 
@@ -53,7 +57,7 @@ Sometimes users care about certain amounts or disclosures at a level **below** o
 
 ---
 
-## Performance Materiality
+## Performance Materiality {/* #performance-materiality */}
 
 If every procedure were designed only to catch misstatements as large as overall materiality, several smaller misstatements, each just under that amount, could slip through and add up to a material total. **Performance materiality** prevents this. It is the amount (or amounts) set **below** overall materiality to reduce to an appropriately low level the probability that **uncorrected and undetected misstatements, in total,** exceed materiality.
 
@@ -69,7 +73,7 @@ Performance materiality is used to **plan and perform** procedures. Overall mate
 
 ---
 
-## Tolerable Misstatement
+## Tolerable Misstatement {/* #tolerable-misstatement */}
 
 **Tolerable misstatement** is the application of performance materiality to a particular **sampling procedure**: the amount of misstatement in a population that the auditor can accept and still conclude that the population is fairly stated. It may equal performance materiality or be set lower.
 
@@ -88,7 +92,7 @@ At the other end of the scale, the auditor also sets an amount below which misst
 
 ---
 
-## Revising Materiality During the Audit
+## Revising Materiality During the Audit {/* #revising-materiality-during-the-audit */}
 
 Materiality is set early, often from estimated or interim figures, so it may need to change. The auditor revises materiality whenever information comes to light that would have led to a **different amount** had it been known at the start. Common reasons are:
 
@@ -108,7 +112,7 @@ If a question asks when the auditor should revise materiality, the answer is whe
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Concept | Key Point |
 |---|---|

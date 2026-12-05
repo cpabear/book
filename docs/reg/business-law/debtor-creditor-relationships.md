@@ -1,14 +1,18 @@
+---
+uid: reg-debtor-creditor-relationships
+---
+
 # Debtor-Creditor Relationships
 
-## Introduction
+## Introduction {/* #introduction */}
 
 A creditor who lends money wants two kinds of protection: someone else to pay if the debtor does not, and property it can take if the debt goes unpaid. The first comes from **sureties and guarantors**, and the second from a **security interest** under Article 9 of the Uniform Commercial Code (UCC). When a debtor cannot pay its creditors at all, **federal bankruptcy law** decides how its property is divided and which debts survive. This chapter covers those three areas in that order: the rights and duties of sureties, attaching, perfecting, and enforcing a security interest, and how bankruptcy works.
 
 ---
 
-## Sureties and Guarantors
+## Sureties and Guarantors {/* #sureties-and-guarantors */}
 
-### Definitions
+### Definitions {/* #definitions */}
 
 A **surety** (or co-maker) is **primarily liable** on the debtor's obligation. The creditor may demand payment from the surety as soon as the debtor defaults, without first trying to collect from the debtor or even notifying the surety of the default.
 
@@ -19,7 +23,7 @@ A **guarantor** promises to pay if the debtor does not, and the terms of the gua
 
 A promise to answer for another person's debt must be **in writing** under the Statute of Frauds, unless the promisor's main purpose is to benefit itself (the **main purpose rule**).
 
-### The Surety's Rights
+### The Surety's Rights {/* #the-suretys-rights */}
 
 | Right | Description |
 |---|---|
@@ -28,7 +32,7 @@ A promise to answer for another person's debt must be **in writing** under the S
 | **Subrogation** | After paying, step into the creditor's shoes, including its rights in any collateral |
 | **Contribution** | After paying more than its share, recover the excess from co-sureties |
 
-### The Surety's Defenses
+### The Surety's Defenses {/* #the-suretys-defenses */}
 
 A surety can use most defenses the debtor could raise on the underlying contract, plus defenses of its own. It cannot use defenses that are personal to the debtor.
 
@@ -40,7 +44,7 @@ A surety can use most defenses the debtor could raise on the underlying contract
 | Fraud or duress by the creditor on the surety | The debtor's fraud that induced the surety to sign, unless the creditor knew of it |
 | The creditor's release of the debtor without reserving its rights against the surety | |
 
-### Co-Sureties
+### Co-Sureties {/* #co-sureties */}
 
 When several sureties guarantee the same debt, each bears a share in proportion to the maximum amount it agreed to guarantee. A co-surety that pays more than its share can recover the excess from the others (**contribution**).
 
@@ -48,9 +52,9 @@ When several sureties guarantee the same debt, each bears a share in proportion 
 
 ---
 
-## Secured Transactions Under UCC Article 9
+## Secured Transactions Under UCC Article 9 {/* #secured-transactions-under-ucc-article-9 */}
 
-### Key Terms
+### Key Terms {/* #key-terms */}
 
 | Term | Definition |
 |---|---|
@@ -61,7 +65,7 @@ When several sureties guarantee the same debt, each bears a share in proportion 
 | **Financing statement (UCC-1)** | The document filed with the state to give public notice of the security interest |
 | **Purchase money security interest (PMSI)** | A security interest held by a seller or lender whose credit enabled the debtor to buy the collateral |
 
-### Attachment
+### Attachment {/* #attachment */}
 
 A security interest **attaches**, meaning it becomes enforceable against the debtor, when three things are true:
 
@@ -69,7 +73,7 @@ A security interest **attaches**, meaning it becomes enforceable against the deb
 2. The debtor has **rights in the collateral**.
 3. The debtor has **signed** a **security agreement** that describes the collateral, or the secured party has **possession** or **control** of the collateral. An electronic signature on an electronic record counts.
 
-### Perfection
+### Perfection {/* #perfection */}
 
 **Perfection** makes the security interest effective against third parties, such as other creditors and a bankruptcy trustee. The methods are:
 
@@ -88,7 +92,7 @@ A **PMSI in consumer goods** is perfected automatically. A PMSI in inventory or 
 
 :::
 
-### Priority
+### Priority {/* #priority */}
 
 When two or more creditors claim the same collateral, these rules decide who is paid first:
 
@@ -101,7 +105,7 @@ When two or more creditors claim the same collateral, these rules decide who is 
 
 > **Example:** Kodiak Inc. borrows from Bank A, which files a UCC-1 on January 1, and from Bank B, which files on March 1. Both loans are secured by the same equipment, and neither is a PMSI. Bank A has priority because it filed first.
 
-### Default
+### Default {/* #default */}
 
 When the debtor defaults, the secured party may take possession of the collateral, without going to court if it can do so **without a breach of the peace**. It may then sell or otherwise dispose of the collateral in a **commercially reasonable** manner after giving the debtor reasonable notice. The proceeds pay, in order, the costs of repossession and sale, the secured debt, and any junior security interests. The debtor gets any **surplus** and owes any **deficiency**. Until the collateral is sold, the debtor may **redeem** it by paying the entire debt plus the secured party's expenses.
 
@@ -111,9 +115,9 @@ Instead of selling, the secured party may propose to keep the collateral in full
 
 ---
 
-## Bankruptcy
+## Bankruptcy {/* #bankruptcy */}
 
-### Starting a Case
+### Starting a Case {/* #starting-a-case */}
 
 | Type of Petition | Who Files | Requirements |
 |---|---|---|
@@ -127,11 +131,11 @@ For an **involuntary petition**:
 
 The minimum is adjusted every three years for inflation; for cases filed on or after April 1, 2025, it is \$21,050. Individual debtors must also complete **credit counseling** within the 180 days before filing.
 
-### The Automatic Stay
+### The Automatic Stay {/* #the-automatic-stay */}
 
 Filing a petition creates an **automatic stay** that immediately halts most collection efforts against the debtor and its property, including lawsuits, foreclosures, repossessions, wage garnishments, and collection calls and letters. The stay does **not** stop criminal proceedings or the collection of domestic support obligations (alimony and child support).
 
-### The Three Main Chapters
+### The Three Main Chapters {/* #the-three-main-chapters */}
 
 **Chapter 7 (liquidation).** A **trustee** collects the debtor's nonexempt property, sells it, and distributes the proceeds to creditors in the order of priority below. An individual debtor keeps **exempt property** (such as a homestead exemption, household goods, and tools of the trade) and usually receives a **discharge** of most remaining debts. Under the **Bankruptcy Abuse Prevention and Consumer Protection Act of 2005 (BAPCPA)**, an individual with primarily consumer debts whose income is above the state median must pass a **means test**. A debtor who can afford to repay a meaningful part of the debts is presumed to be abusing Chapter 7 and is generally steered to Chapter 13.
 
@@ -139,7 +143,7 @@ Filing a petition creates an **automatic stay** that immediately halts most coll
 
 **Chapter 13 (adjustment of debts of an individual).** Available only to **individuals with regular income** whose debts fall under limits that are adjusted every three years. The debtor keeps their property and pays creditors from future income under a **3- to 5-year plan**.
 
-### Distribution of the Debtor's Property
+### Distribution of the Debtor's Property {/* #distribution-of-the-debtors-property */}
 
 **Secured creditors** are paid first from their collateral, up to its value. Any shortfall becomes an unsecured claim. Unsecured claims are then paid in a statutory order, and each class is paid in full before the next receives anything:
 
@@ -156,7 +160,7 @@ Filing a petition creates an **automatic stay** that immediately halts most coll
 
 The wage cap, like other bankruptcy dollar amounts, is adjusted every three years; for cases filed on or after April 1, 2025, it is \$17,150 per person.
 
-### Discharge
+### Discharge {/* #discharge */}
 
 A **discharge** releases the debtor from personal liability for most debts that arose before the case. In Chapter 7, only **individuals** receive a discharge; a corporation or partnership is liquidated and simply goes out of business with its unpaid debts. Some debts are **not dischargeable**, including:
 
@@ -170,7 +174,7 @@ A **discharge** releases the debtor from personal liability for most debts that 
 
 A court may also **deny** a discharge entirely, for example if the debtor concealed or destroyed property, made fraudulent transfers, failed to explain a loss of assets, or received a Chapter 7 discharge within the prior **8 years**.
 
-### Preferences and Fraudulent Transfers
+### Preferences and Fraudulent Transfers {/* #preferences-and-fraudulent-transfers */}
 
 The trustee can recover certain transfers the debtor made before filing:
 
@@ -181,7 +185,7 @@ The trustee can recover certain transfers the debtor made before filing:
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Rule |
 |---|---|

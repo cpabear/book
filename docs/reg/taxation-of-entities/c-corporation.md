@@ -1,8 +1,12 @@
+---
+uid: reg-c-corporation
+---
+
 # C Corporation
 
 A **C corporation** is a separate legal and taxable entity. It pays tax on its own income at a flat 21% rate, and its shareholders are taxed again when profits are distributed as dividends. For REG, the core skill is computing a C corporation's taxable income: the deductions with special limits, the treatment of capital losses and NOLs, the dividends-received deduction, and the credits that reduce the tax. This chapter covers those computations first, then the tax, credits, and estimated payments, and closes with a brief look at distributions and other corporate topics that are tested mainly in TCP.
 
-## Core legal and tax profile
+## Core legal and tax profile {/* #core-legal-and-tax-profile */}
 
 - **Owners:** Shareholders, with no limit on number or type.
 - **Liability:** Shareholders generally have limited liability.
@@ -11,9 +15,9 @@ A **C corporation** is a separate legal and taxable entity. It pays tax on its o
 
 ---
 
-## Computing taxable income
+## Computing taxable income {/* #computing-taxable-income */}
 
-### The basic formula
+### The basic formula {/* #the-basic-formula */}
 
 A corporation's taxable income follows the same broad pattern as an individual's, but with corporate rules for many items:
 
@@ -29,7 +33,7 @@ A corporation's taxable income follows the same broad pattern as an individual's
 
 A C corporation must use the **accrual method** unless it meets the small business **gross receipts test**: average annual gross receipts for the prior three years at or below a threshold that is indexed for inflation (\$32 million for 2026, \$33 million for 2027). Inventory may be valued using FIFO, LIFO, average cost, or specific identification. A corporation that uses LIFO for tax must also use it in its financial statements (the **LIFO conformity rule**).
 
-### Compensation
+### Compensation {/* #compensation */}
 
 Compensation is deductible if it is **reasonable** in amount and paid for services actually performed. Three limits are commonly tested:
 
@@ -39,13 +43,13 @@ Compensation is deductible if it is **reasonable** in amount and paid for servic
 
 Compensation that the IRS finds **unreasonably high** for a shareholder-employee is recharacterized as a nondeductible **dividend**.
 
-### Bad debts
+### Bad debts {/* #bad-debts */}
 
 For tax purposes, a corporation deducts a bad debt only when a specific receivable becomes **wholly or partially worthless** (the direct write-off method). The GAAP allowance method is not allowed for tax, which makes bad debts one of the most common book-tax differences.
 
 > **Example:** Polar Co. has \$200,000 of accounts receivable at year end and records a \$12,000 allowance for doubtful accounts on its books. For tax, it may deduct only the \$3,500 receivable from Den Corp. that it determined was uncollectible during the year.
 
-### Business interest expense limitation
+### Business interest expense limitation {/* #business-interest-expense-limitation */}
 
 Under **Section 163(j)**, a corporation's deduction for business interest expense is limited to:
 
@@ -57,7 +61,7 @@ $$
 
 > **Example:** Panda Industries has \$500,000 of business interest expense, \$20,000 of business interest income, and ATI of \$1,200,000, computed before \$300,000 of depreciation. The limit is \$20,000 + (30% × \$1,200,000) = **\$380,000**, and the remaining \$120,000 carries forward. Because ATI is computed before depreciation, the \$300,000 of depreciation does not reduce the limit.
 
-### Charitable contributions
+### Charitable contributions {/* #charitable-contributions */}
 
 A corporation may deduct charitable contributions up to **10%** of its taxable income computed **before** the charitable deduction, the dividends-received deduction, and any NOL or capital loss carryback. Beginning in 2026, the One Big Beautiful Bill Act (OBBBA, P.L. 119-21) adds a **1% floor**: contributions are deductible only to the extent they exceed 1% of that same taxable income.
 
@@ -71,7 +75,7 @@ A corporation may deduct charitable contributions up to **10%** of its taxable i
 
 > **Example:** In 2026, Kodiak Inc. has modified taxable income of \$800,000 and gives \$50,000 to charity. The floor is 1% × \$800,000 = \$8,000, and the cap is 10% × \$800,000 = \$80,000. Kodiak deducts \$50,000 - \$8,000 = **\$42,000**. Because its contributions did not exceed the cap, the \$8,000 below the floor does not carry forward; it is a permanent book-tax difference.
 
-### Capital gains and losses
+### Capital gains and losses {/* #capital-gains-and-losses */}
 
 | Rule | C Corporation Treatment |
 |------|------------------------|
@@ -85,7 +89,7 @@ The carryback is mandatory: a corporation cannot elect to skip it, and the loss 
 
 > **Example:** Bear Co. has \$600,000 of ordinary income and a \$45,000 net capital loss in 2026. It cannot deduct any of the capital loss this year. It carries the loss back to offset capital gains in 2023, 2024, and 2025, in that order, and carries any loss still unused forward to offset capital gains through 2031.
 
-### Dividends-received deduction
+### Dividends-received deduction {/* #dividends-received-deduction */}
 
 A corporation that receives dividends from a domestic corporation may deduct part of them, which keeps corporate profits from being taxed three or more times as they move between corporations. The percentage depends on the recipient's ownership:
 
@@ -109,21 +113,21 @@ A corporation that receives dividends from a domestic corporation may deduct par
 >
 > If Polar Co.'s taxable income before the DRD were only \$80,000, the limit would be 65% × \$80,000 = \$52,000. A full \$65,000 DRD would still leave \$15,000 of taxable income, so the limit applies and the DRD is **\$52,000**. If its taxable income before the DRD were \$60,000 instead, a full \$65,000 DRD would create a \$5,000 NOL. The limit then does not apply, and Polar Co. deducts the full **\$65,000**.
 
-### Organizational and start-up costs
+### Organizational and start-up costs {/* #organizational-and-start-up-costs */}
 
 A corporation may deduct up to **\$5,000** of organizational expenditures and, separately, up to **\$5,000** of start-up costs in the year it begins business. Each \$5,000 is reduced by the amount by which that category exceeds \$50,000, and the rest is amortized over **180 months**. The full rules are in [Determination of Basis](../property-transactions/determination-of-basis.md#organizational-and-start-up-costs). Costs of issuing stock, such as underwriting commissions, are neither: they reduce paid-in capital and are never deductible.
 
 > **Example:** Salmon Entertainment Inc. incurs \$4,200 of organizational expenditures and \$48,000 of start-up costs before it opens. It deducts all \$4,200 of organizational expenditures in its first year. For start-up costs, it deducts \$5,000 and amortizes the remaining \$43,000 over 180 months.
 
-### Business casualty losses
+### Business casualty losses {/* #business-casualty-losses */}
 
 A corporation deducts casualty and theft losses on business property as ordinary losses, without the \$100 floor or the 10%-of-AGI limit that apply to an individual's personal losses. If insurance proceeds exceed the property's adjusted basis, the resulting gain may be deferred by buying replacement property under the involuntary conversion rules.
 
-### Research and experimental expenditures
+### Research and experimental expenditures {/* #research-and-experimental-expenditures */}
 
 For tax years beginning after 2024, a corporation may again deduct **domestic** research and experimental expenditures in the year it pays or incurs them (§174A, added by OBBBA), or elect to amortize them over at least 60 months. **Foreign** research costs must still be amortized over 15 years. The details, including the transition rules for costs capitalized in 2022 through 2024, are in [Cost Recovery, Depreciation, and Amortization](../property-transactions/cost-recovery-depreciation-and-amortization.md#research-and-experimental-expenditures).
 
-### Net operating losses
+### Net operating losses {/* #net-operating-losses */}
 
 | Feature | NOLs Arising Before 2018 | NOLs Arising After 2017 |
 |---------|--------------|----------------|
@@ -137,7 +141,7 @@ The 80% limit means a corporation using post-2017 NOLs still pays some tax in a 
 
 A corporation's current-year NOL is its negative taxable income, with three points to keep in mind. The DRD is allowed in full, because its taxable income limit does not apply when the DRD creates or increases an NOL. A net capital loss never offsets ordinary income, so it does not add to the NOL; it carries back and forward under the capital loss rules. Charitable contributions cannot create an NOL either: the cap is 10% of taxable income before the charitable deduction and the DRD, so if that amount is zero or negative, nothing is deductible and the contributions carry forward.
 
-### Putting it together
+### Putting it together {/* #putting-it-together */}
 
 The limits interact, so apply them in order: compute taxable income before the charitable deduction and the DRD, then apply the charitable floor and cap, then compute the DRD, testing its limit against taxable income **after** the charitable deduction. An NOL carryforward, if any, is deducted last.
 
@@ -157,15 +161,15 @@ The limits interact, so apply them in order: compute taxable income before the c
 >
 > Bear Co. carries forward \$14,000 of contributions: the \$10,000 above the cap, plus the \$4,000 below the floor, which carries forward because the cap was exceeded this year.
 
-### Book-to-tax differences
+### Book-to-tax differences {/* #book-to-tax-differences */}
 
 Because GAAP and the tax law differ, a corporation reconciles book income to taxable income on Schedule M-1 or M-3. Permanent and temporary differences, the reconciliation formats, and trial balance review are covered in [Book-Tax Differences](./book-tax-differences.md).
 
 ---
 
-## Tax computation
+## Tax computation {/* #tax-computation */}
 
-### The 21% flat rate
+### The 21% flat rate {/* #the-21-flat-rate */}
 
 C corporations pay a **flat 21%** federal income tax on taxable income, with no graduated brackets. The rate was set by the Tax Cuts and Jobs Act and was not changed by OBBBA.
 
@@ -177,7 +181,7 @@ $$
 
 Only the largest corporations, those with average annual financial statement income above \$1 billion, also face the 15% **corporate alternative minimum tax** enacted in 2022. Questions about an ordinary corporation can ignore it.
 
-### Tax credits
+### Tax credits {/* #tax-credits */}
 
 Credits reduce the tax dollar for dollar:
 
@@ -191,7 +195,7 @@ The general business credit for a year cannot exceed the corporation's net incom
 
 > **Example:** Panda Industries' \$420,000 tax allows up to \$420,000 - 25% × (\$420,000 - \$25,000) = \$420,000 - \$98,750 = **\$321,250** of general business credits this year. Any excess carries back 1 year and forward 20.
 
-### Estimated tax payments
+### Estimated tax payments {/* #estimated-tax-payments */}
 
 A corporation that expects to owe **\$500 or more** of tax must pay estimated tax in four installments, due on the 15th day of the **4th, 6th, 9th, and 12th months** of the tax year (April 15, June 15, September 15, and December 15 for a calendar-year corporation).
 
@@ -204,9 +208,9 @@ A **large corporation**, one with taxable income of \$1 million or more in any o
 
 ---
 
-## Other corporate topics
+## Other corporate topics {/* #other-corporate-topics */}
 
-### Distributions
+### Distributions {/* #distributions */}
 
 A nonliquidating distribution to shareholders is taxed in three tiers:
 
@@ -216,21 +220,21 @@ A nonliquidating distribution to shareholders is taxed in three tiers:
 
 Dividends are not deductible by the corporation, which is the source of double taxation. A corporation that distributes appreciated property also recognizes gain as if it had sold the property. Property distributions, E&P computations, liquidations, and reorganizations are tested in TCP: distributions and E&P in [C Corporations](../../tcp/entity-tax-compliance/c-corporations.md#nonliquidating-distributions), and liquidations and reorganizations in [Formation and Liquidation](../../tcp/entity-tax-planning/formation-and-liquidation.md).
 
-### Formation
+### Formation {/* #formation */}
 
 When one or more persons transfer property to a corporation for its stock and together **control** it (own at least 80%) immediately afterward, no gain or loss is generally recognized under **Section 351**. The shareholders take a basis in their stock equal to the basis of the property transferred, adjusted for any boot, and the corporation takes a carryover basis in the property.
 
-### Penalty taxes
+### Penalty taxes {/* #penalty-taxes */}
 
 Two corporate penalty taxes exist mainly to stop shareholders from using a corporation to avoid dividend tax: the **accumulated earnings tax**, a 20% tax on earnings kept beyond the reasonable needs of the business, and the **personal holding company tax**, a 20% tax on the undistributed passive income of a closely held corporation. Neither is named in the 2027 REG blueprint, so recognizing what each targets is enough.
 
-### Choosing a C corporation
+### Choosing a C corporation {/* #choosing-a-c-corporation */}
 
 Businesses often choose a C corporation when they need several classes of stock, plan to raise money from institutional or venture investors, want to reinvest earnings at the 21% rate, or want shareholders to qualify for the exclusion of gain on **qualified small business stock** (see [Gains and Losses](../property-transactions/gains-and-losses.md#rates)). The cost is the second layer of tax on distributed profits, and losses stay inside the corporation rather than passing through to the owners.
 
 ---
 
-## REG quick hits
+## REG quick hits {/* #reg-quick-hits */}
 
 - C corporations file Form 1120 and pay a flat **21%** tax.
 - The 163(j) limit is business interest income plus **30% of ATI**, and ATI is computed before depreciation, amortization, and depletion.
@@ -243,6 +247,6 @@ Businesses often choose a C corporation when they need several classes of stock,
 - Large corporations may use the prior-year estimated tax safe harbor only for the first installment.
 - Book-to-tax differences are reconciled on Schedule M-1 (smaller corporations) or M-3 (assets of \$10 million or more).
 
-## Bottom line
+## Bottom line {/* #bottom-line */}
 
 A C corporation offers strong liability protection and the most flexible way to raise capital, but its profits are taxed at the corporate level and again when distributed. On REG, expect to compute taxable income with its special limits (interest, charitable contributions, capital losses, NOLs, and the DRD), apply credits and the 21% rate, and reconcile book income to taxable income.

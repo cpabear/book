@@ -1,22 +1,26 @@
+---
+uid: reg-legal-duties-and-responsibilities
+---
+
 # Legal Duties and Responsibilities
 
-## Introduction
+## Introduction {/* #introduction */}
 
 When a CPA agrees to prepare a return or give tax advice, the engagement creates legal duties beyond the tax rules themselves. A client who is harmed by poor work can sue under **contract** or **tort** law, and in some states so can third parties who relied on the work. Separate rules protect what the client tells the CPA: confidentiality duties, privacy laws, and a limited privilege for tax advice. The REG blueprint frames these topics from the tax return preparer's point of view, and so does this chapter. (Liability under the federal securities laws is not in the REG blueprint, so it is not covered here.)
 
 ---
 
-## Liability to Clients
+## Liability to Clients {/* #liability-to-clients */}
 
 A client can base a claim on three theories. They differ in what the client must prove and in the damages available.
 
-### Breach of Contract
+### Breach of Contract {/* #breach-of-contract */}
 
 The engagement letter defines what the CPA promised to do. A client may sue if the CPA fails to do it, for example by missing a filing deadline or failing to perform agreed services. The client must prove the contract, the CPA's breach, and resulting **damages**.
 
 > **Example:** Polar Co. engages a CPA firm to file its corporate return by the April 15 due date. The firm misses the deadline, and Polar Co. owes \$25,000 of late-filing penalties. Polar Co. can recover the penalties as damages. It generally cannot recover the tax itself, which it owed anyway.
 
-### Negligence
+### Negligence {/* #negligence */}
 
 Negligence is the most common claim against tax preparers. The client must prove four elements:
 
@@ -29,13 +33,13 @@ The standard is reasonable competence, not perfection. Evidence that the CPA ign
 
 > **Example:** Kodiak Partners' CPA fails to make a time-sensitive election that the facts clearly called for. As a result, the partners lose deductions and pay \$12,000 more tax than they would have. The CPA may be liable in negligence for that extra tax, because the partners would not have owed it if the work had been done properly.
 
-### Fraud and Constructive Fraud
+### Fraud and Constructive Fraud {/* #fraud-and-constructive-fraud */}
 
 **Fraud** requires proof that the CPA made a **material misrepresentation** of fact, **knowing it was false** (scienter) or with reckless disregard for the truth, with **intent** that the client rely on it, that the client **justifiably relied**, and that the client suffered **damages**. **Constructive fraud** replaces knowledge with **gross negligence**: a reckless disregard of professional duties that is treated like fraud even though there was no intent to deceive.
 
 Fraud carries two consequences that ordinary negligence does not. The client may recover **punitive damages**, and contract terms that limit the CPA's liability generally do not protect against fraud.
 
-### Defenses
+### Defenses {/* #defenses */}
 
 A CPA sued by a client typically argues one or more of the following:
 
@@ -46,7 +50,7 @@ A CPA sued by a client typically argues one or more of the following:
 
 ---
 
-## Liability to Third Parties
+## Liability to Third Parties {/* #liability-to-third-parties */}
 
 A lender, investor, or buyer who relies on a CPA's work may also suffer a loss. Because the third party has no contract with the CPA, courts limit who can sue for **negligence**. Three approaches have developed:
 
@@ -68,9 +72,9 @@ The **Restatement (foreseen users)** approach is the majority rule and the one m
 
 ---
 
-## Confidentiality and Privacy
+## Confidentiality and Privacy {/* #confidentiality-and-privacy */}
 
-### Duties to Protect Client Information
+### Duties to Protect Client Information {/* #duties-to-protect-client-information */}
 
 Tax return information is protected by statute. A preparer may not disclose or use a client's return information without the client's **written consent**, except in situations the regulations allow, such as filing the return, responding to a court order, or sharing it with others in the firm who work on the return. Unauthorized disclosure brings a civil penalty under §6713 and can be a crime under §7216 (see [preparer penalties](./ethics-and-responsibilities-in-tax-practice.md#other-penalties)).
 
@@ -78,7 +82,7 @@ Federal privacy law adds an obligation to **safeguard** client data. Tax prepare
 
 The AICPA Code of Professional Conduct also bars members from disclosing confidential client information without consent. Its exceptions let a CPA comply with a valid subpoena or summons, respond to an ethics investigation, take part in a peer review, and comply with applicable laws and professional standards.
 
-### Privileged Communications
+### Privileged Communications {/* #privileged-communications */}
 
 A **privilege** lets a client refuse to disclose a communication, even in litigation. Federal law recognizes **no general accountant-client privilege**. What exists is narrower:
 
@@ -88,13 +92,13 @@ A **privilege** lets a client refuse to disclose a communication, even in litiga
 
 > **Example:** Cub Entertainment asks its CPA how to treat a disputed deduction, and the CPA answers in a memo. In a later IRS examination, the memo is protected under §7525. The worksheets the CPA used to prepare the return are not, and if the IRS opens a criminal investigation, the §7525 privilege does not apply at all.
 
-### Working Papers
+### Working Papers {/* #working-papers */}
 
 **Working papers** the CPA prepares during an engagement belong to the **CPA**, not the client. The CPA must still keep them confidential and may not release them to others without the client's consent, except as the law requires. The client's own **records**, such as ledgers, source documents, and returns already filed, must be returned on request even if fees are unpaid.
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Rule |
 |---|---|

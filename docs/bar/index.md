@@ -1,7 +1,8 @@
 ---
+uid: bar
 id: index
 slug: /bar
-title: BAR
+title: Business Analysis and Reporting (BAR)
 ---
 
 # Business Analysis and Reporting (BAR)
@@ -20,7 +21,7 @@ Unlike the Core sections, which can be taken year-round, BAR and the other Disci
 
 ---
 
-## Content Areas and Weights
+## Content Areas and Weights {/* #content-areas-and-weights */}
 
 The 2027 blueprint, effective January 1, 2027, organizes BAR into three areas. The weights are unchanged from 2026.
 
@@ -42,9 +43,9 @@ For a section-by-section summary, see the [2027 blueprint guide](/blueprint/2027
 
 ---
 
-## What This Section Covers
+## What This Section Covers {/* #what-this-section-covers */}
 
-### Area I: Business Analysis (40-50%)
+### Area I: Business Analysis (40-50%) {/* #area-i-business-analysis-40-50 */}
 
 This is the largest area and the one that makes BAR different from FAR. Instead of recording transactions, you interpret them.
 
@@ -58,7 +59,7 @@ This is the largest area and the one that makes BAR different from FAR. Instead 
 - **Working capital management**: conservative, matching, and aggressive strategies, the cash conversion cycle, managing cash, receivables, inventory, and payables, and comparing short-term financing sources by effective annual rate.
 - **Economic and market influences**: supply, demand, and elasticity; inflation; opportunity cost; and how market conditions shape strategy and acquisition decisions.
 
-### Area II: Technical Accounting and Reporting (35-45%)
+### Area II: Technical Accounting and Reporting (35-45%) {/* #area-ii-technical-accounting-and-reporting-35-45 */}
 
 Some of these topics also appear in FAR, such as revenue recognition and leases, and BAR tests them at greater depth, often through contracts and agreements you must interpret. Others are tested only in BAR: the acquisition method, goodwill and other indefinite-lived intangibles, variable interest entities, foreign currency translation and remeasurement, stock compensation, lessor accounting, derivatives and hedging, and employee benefit plan statements. FAR keeps consolidation procedures (the eliminations and adjustments themselves), foreign currency transactions, and the core of lessee accounting.
 
@@ -77,7 +78,7 @@ Some of these topics also appear in FAR, such as revenue recognition and leases,
 
 FAR may ask you to compute a lessee's lease liability. BAR is more likely to hand you the lease agreement and ask whether the lessor has a sales-type or operating lease, or whether the lessee recorded it correctly. Plan to review each topic with that kind of analysis in mind.
 
-### Area III: State and Local Governments (10-20%)
+### Area III: State and Local Governments (10-20%) {/* #area-iii-state-and-local-governments-10-20 */}
 
 This area covers governmental accounting and reporting under GASB standards. It carries the smallest weight, but the terminology, measurement focuses, and statements are unlike anything in business accounting, so allow extra time if the material is new to you.
 
@@ -89,7 +90,7 @@ Several recent GASB statements are now tested, most notably **GASB 103** (financ
 
 ---
 
-## Key Frameworks and References
+## Key Frameworks and References {/* #key-frameworks-and-references */}
 
 | Source | What it is |
 |---|---|
@@ -103,7 +104,7 @@ Several recent GASB statements are now tested, most notably **GASB 103** (financ
 
 ---
 
-## How to Approach BAR
+## How to Approach BAR {/* #how-to-approach-bar */}
 
 1. **Start with Area I.** It carries the most weight and builds the analytical habits the rest of the exam rewards. Begin with financial statement analysis and cost accounting, then move to budgeting, capital structure, and valuation.
 2. **Layer in Area II.** If you passed FAR recently, use that base, but focus on the parts that need judgment: revenue contracts, consolidation, and hedges.
@@ -120,6 +121,6 @@ Many candidates treat BAR as "more FAR." It is not. Memorizing rules is not enou
 
 ---
 
-## Let's Get Started
+## Let's Get Started {/* #lets-get-started */}
 
 Pick a topic from the sidebar, or begin with the first chapter, **[Financial Statement Analysis](/bar/business-analysis-historical/financial-statement-analysis)**.

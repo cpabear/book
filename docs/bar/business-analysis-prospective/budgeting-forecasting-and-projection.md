@@ -1,3 +1,7 @@
+---
+uid: bar-budgeting-forecasting-and-projection
+---
+
 # Budgeting, Forecasting, and Projection
 
 Historical analysis asks what happened. Planning asks what will happen, and what the entity should do about it. Three related tools turn strategy into numbers. A **budget** sets targets for a future period. A **forecast** estimates future outcomes from historical data and statistical methods. A **projection** models results under one or more hypothetical ("what-if") assumptions.
@@ -6,7 +10,7 @@ The BAR section tests whether you can prepare a budget from supportable assumpti
 
 ---
 
-## Data Transformation for Budgeting
+## Data Transformation for Budgeting {/* #data-transformation-for-budgeting */}
 
 A budget is only as good as its data. Organizations hold **structured data** (general ledger balances, ERP tables, sales databases) and **unstructured data** (emails, contracts, customer feedback). Before modeling, the raw data has to be transformed into something reliable and usable:
 
@@ -22,7 +26,7 @@ The old rule "garbage in, garbage out" applies. A budget built on duplicate tran
 
 ---
 
-## Budgeting Overview
+## Budgeting Overview {/* #budgeting-overview */}
 
 A budget does four jobs at once. It forces **planning**, because management must put numbers on its goals. It aids **coordination**, because the sales plan drives the production plan, which drives purchasing and hiring. It supports **control**, because actual results can be measured against it. And it allows **performance evaluation**, through the variance analysis covered in [Variance Analysis](../business-analysis-historical/variance-analysis.md).
 
@@ -36,7 +40,7 @@ Budgets fall into three broad types:
 
 ---
 
-## The Master Budget
+## The Master Budget {/* #the-master-budget */}
 
 The master budget is the organization's complete financial plan. Its parts are linked in sequence: everything starts with the sales forecast and ends with pro forma (projected) financial statements.
 
@@ -75,7 +79,7 @@ $$
 
 The **manufacturing overhead** and **selling and administrative** budgets separate fixed and variable costs, so that a flexible budget can be prepared later. All of these feed the **cash budget**, which projects cash receipts and payments month by month and shows whether the entity will need to borrow. It is the main tool for short-term cash management.
 
-### Worked Example: Bear Co. Cash Budget
+### Worked Example: Bear Co. Cash Budget {/* #worked-example-bear-co-cash-budget */}
 
 Bear Co. is preparing a cash budget for the second quarter (April through June) using these assumptions:
 
@@ -114,7 +118,7 @@ Bear Co. stays above its \$20,000 minimum every month, so it does not need to bo
 
 ---
 
-## Budget Approaches
+## Budget Approaches {/* #budget-approaches */}
 
 Organizations budget in different ways, and the exam expects you to recognize and compare them.
 
@@ -137,7 +141,7 @@ When a question describes a budget that "adjusts for the actual number of units 
 
 ---
 
-## Forecasting Techniques
+## Forecasting Techniques {/* #forecasting-techniques */}
 
 Forecasting turns historical data into estimates of future revenue, cost, and profit. The techniques range from simple extrapolation to statistical models.
 
@@ -173,7 +177,7 @@ Two cautions apply to any regression forecast. A strong correlation shows that t
 
 ---
 
-## Projection Techniques: Pro Forma Financial Statements
+## Projection Techniques: Pro Forma Financial Statements {/* #projection-techniques-pro-forma-financial-statements */}
 
 Pro forma statements show what the financial statements will look like if a given set of assumptions holds. A typical build follows four steps:
 
@@ -186,13 +190,13 @@ Every assumption should be traceable to historical data, a contract, or a docume
 
 ---
 
-## Planning Techniques
+## Planning Techniques {/* #planning-techniques */}
 
 Once a base plan exists, management tests it before committing to it. Cost-benefit analysis asks whether a proposal is worth what it costs, breakeven analysis asks how far sales can fall before the plan loses money, sensitivity and what-if analysis ask which assumptions matter and what happens when several change together, and predictive analytics uses statistical models to forecast the inputs and flag risks. [Planning Techniques](./planning-techniques.md) prepares and interprets each of them, running one decision at Bear Co. through them all.
 
 ---
 
-## Analyzing Forecasts and Projections
+## Analyzing Forecasts and Projections {/* #analyzing-forecasts-and-projections */}
 
 A finished forecast still has to pass a reasonableness test. Two tools help.
 
@@ -211,7 +215,7 @@ A projection that departs sharply from the indices needs an explanation. If Kodi
 
 ---
 
-## Common Pitfalls
+## Common Pitfalls {/* #common-pitfalls */}
 
 :::caution[Common Pitfalls]
 

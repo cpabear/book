@@ -1,10 +1,14 @@
+---
+uid: aud-auditing-property-plant-and-equipment
+---
+
 # Auditing Property, Plant, and Equipment
 
 Property, plant, and equipment (PP&E) changes slowly. Most of the buildings and machines on this year's balance sheet were there last year and were audited then. So instead of re-auditing the whole balance every year, the auditor starts from the prior year's audited balance and concentrates on what changed: **additions**, **disposals**, and **depreciation**. This chapter follows that rollforward, then covers the search for capital items hidden in repair expense, impairment, and disclosure.
 
 ---
 
-## Starting with the Rollforward
+## Starting with the Rollforward {/* #starting-with-the-rollforward */}
 
 The auditor obtains a schedule from the client that rolls each asset class forward:
 
@@ -16,7 +20,7 @@ The auditor agrees the beginning balances to the prior year's audited figures, a
 
 ---
 
-## Vouching Additions
+## Vouching Additions {/* #vouching-additions */}
 
 For significant additions, the auditor examines:
 
@@ -32,7 +36,7 @@ Physical inspection works in two directions, just as test counts do for inventor
 
 ---
 
-## Reviewing Disposals
+## Reviewing Disposals {/* #reviewing-disposals */}
 
 When assets are sold, scrapped, or retired, the cost and accumulated depreciation must come off the books and any gain or loss must be measured correctly. The auditor reviews the schedule of disposals and the authorization for each one, recalculates the gain or loss, and makes sure depreciation was recorded up to the date of disposal. Skipping the current year's depreciation before removing the asset overstates the carrying amount and misstates the gain or loss.
 
@@ -49,7 +53,7 @@ Cr. Gain on Disposal of Equipment[g] 10,000
 
 ---
 
-## Testing Depreciation
+## Testing Depreciation {/* #testing-depreciation */}
 
 The auditor tests depreciation expense by recalculation for a sample of assets, often supplemented by an analytical procedure: dividing each class's depreciation expense by its average depreciable cost gives an implied rate that should be consistent with the useful lives in the entity's policy. The auditor also checks that methods and lives are applied consistently from year to year and still make sense given how the assets are actually used.
 
@@ -57,7 +61,7 @@ The auditor tests depreciation expense by recalculation for a sample of assets, 
 
 ---
 
-## Searching Repairs Expense for Capital Items
+## Searching Repairs Expense for Capital Items {/* #searching-repairs-expense-for-capital-items */}
 
 One of the most productive PP&E procedures looks outside PP&E entirely. The auditor scans **repairs and maintenance expense** for large or unusual charges and examines the invoices for any that extend an asset's life, increase its capacity, or improve its efficiency, since those costs should be capitalized. Data analytics makes it easy to list every repair invoice over a threshold for review.
 
@@ -73,7 +77,7 @@ The auditor would also consider the depreciation on the improvement from the dat
 
 ---
 
-## Impairment, Cutoff, and Disclosure
+## Impairment, Cutoff, and Disclosure {/* #impairment-cutoff-and-disclosure */}
 
 The auditor considers whether **impairment indicators** exist, such as idle plants, a significant drop in an asset's market value, or operating losses tied to a group of assets. If they do, the auditor evaluates management's impairment test as an accounting estimate. **Cutoff** for PP&E follows the same idea as for inventory: assets received and disposals completed before year-end belong in the current year.
 

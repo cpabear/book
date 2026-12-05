@@ -1,3 +1,7 @@
+---
+uid: bar-managements-discussion-and-analysis
+---
+
 # Management's Discussion and Analysis
 
 A government's financial statements are long and technical, and most of their readers are not accountants. **Management's discussion and analysis (MD&A)** is management's plain-language guide to them. It comes just before the basic financial statements in the annual comprehensive financial report (ACFR) and gives an objective, easily readable analysis of the government's financial activities, based on currently known facts, decisions, or conditions, comparing the current year with the prior year.
@@ -6,7 +10,7 @@ The BAR section tests the objectives and components of MD&A. Those components ch
 
 ---
 
-## Purpose and Nature of MD&A
+## Purpose and Nature of MD&A {/* #purpose-and-nature-of-mda */}
 
 MD&A lets the government's financial managers, who know the transactions, the fiscal policies, and the conditions behind the numbers, explain them to readers who may have no detailed knowledge of governmental accounting. It should help a reader judge whether the government's financial position improved or worsened during the year, and **why**.
 
@@ -25,7 +29,7 @@ MD&A is **required**, but it is RSI, not part of the basic financial statements.
 
 ---
 
-## Where MD&A Fits in the ACFR
+## Where MD&A Fits in the ACFR {/* #where-mda-fits-in-the-acfr */}
 
 The ACFR has three sections. MD&A sits at the front of the financial section and is the only RSI that comes **before** the basic financial statements.
 
@@ -58,7 +62,7 @@ Do not confuse MD&A with the **letter of transmittal**. The letter is in the int
 
 ---
 
-## The Five Required Sections
+## The Five Required Sections {/* #the-five-required-sections */}
 
 Under GASB 103, MD&A is limited to the topics in five sections:
 
@@ -72,11 +76,11 @@ Under GASB 103, MD&A is limited to the topics in five sections:
 
 Two topics that GASB 34 placed in MD&A were moved out. The analysis of **budget variances** now appears in the notes to RSI, next to the budgetary comparison schedules. The discussion of infrastructure reported under the **modified approach** also moved to the notes to RSI. Older study materials that list eight MD&A topics, including those two, describe the superseded GASB 34 rules.
 
-### Section 1: Overview of the Financial Statements
+### Section 1: Overview of the Financial Statements {/* #section-1-overview-of-the-financial-statements */}
 
 This section orients the reader. It explains what the government-wide statements, the fund statements, and the notes each show, and how they differ: for example, that the government-wide statements use full accrual accounting and report capital assets and long-term debt, while the governmental fund statements focus on current financial resources.
 
-### Section 2: Financial Summary
+### Section 2: Financial Summary {/* #section-2-financial-summary */}
 
 The financial summary presents **condensed information from the government-wide statements**, comparing the current year with the prior year for both governmental and business-type activities. GASB 103 lists the elements to include where applicable. From the statement of net position: total assets (separating capital assets from other assets), deferred outflows, total liabilities (separating long-term liabilities from other liabilities), deferred inflows, and net position by component. From the statement of activities: program revenues by major source, general revenues by major source, total revenues, program expenses at least by function, total expenses, contributions to endowments, transfers, unusual or infrequent items, and beginning net position, change in net position, and ending net position.
 
@@ -125,7 +129,7 @@ The financial summary presents **condensed information from the government-wide 
 | Net position, beginning | 55,000,000 | 54,850,000 | 20,600,000 | 19,520,000 |
 | **Net position, ending** | **\$56,000,000** | **\$55,000,000** | **\$22,100,000** | **\$20,600,000** |
 
-### Section 3: Detailed Analyses
+### Section 3: Detailed Analyses {/* #section-3-detailed-analyses */}
 
 The numbers in the financial summary are only the starting point. GASB 103 stresses that the analysis should explain **why** balances and results changed, and how much, not merely restate the amounts or percentages. It has two parts.
 
@@ -142,7 +146,7 @@ The numbers in the financial summary are only the starting point. GASB 103 stres
 | **Major capital projects funds** | Project progress; bond proceeds received and spent |
 | **Major enterprise funds** | Changes in operating income; rate changes; capital investment |
 
-### Section 4: Significant Capital Asset and Long-Term Financing Activity
+### Section 4: Significant Capital Asset and Long-Term Financing Activity {/* #section-4-significant-capital-asset-and-long-term-financing-activity */}
 
 This section describes the year's significant **capital asset activity** (additions, disposals, and changes in commitments to acquire capital assets, including intangible right-to-use assets) and significant **long-term financing activity** (new debt, leases, PPPs, and SBITAs, changes in credit ratings, and changes in debt limits that could affect planned facilities or services). It may summarize the capital asset and long-term liability notes and refer readers to them for detail.
 
@@ -163,7 +167,7 @@ This section describes the year's significant **capital asset activity** (additi
 
 A short narrative would then explain the main items, for example that the \$5,000,000 of new governmental debt was a bond issue for the Main Street bridge, and whether the city's credit rating changed.
 
-### Section 5: Currently Known Facts, Decisions, or Conditions
+### Section 5: Currently Known Facts, Decisions, or Conditions {/* #section-5-currently-known-facts-decisions-or-conditions */}
 
 The final section looks ahead, but only on the basis of what management **currently knows** when the statements are issued. It is not a forecast. It describes facts, decisions, or conditions expected to significantly affect financial position or to make future results differ significantly from this year's. GASB 103's examples include:
 
@@ -177,7 +181,7 @@ These items may or may not also be subsequent events. A tax rate increase approv
 
 ---
 
-## Limits on MD&A Content
+## Limits on MD&A Content {/* #limits-on-mda-content */}
 
 MD&A has firm boundaries. Information must relate to the topics in the five sections. A government may add detail about those topics, but information that does not relate to them belongs elsewhere, such as in the letter of transmittal or in other supplementary information.
 

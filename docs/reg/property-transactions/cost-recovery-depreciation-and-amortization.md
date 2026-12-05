@@ -1,6 +1,10 @@
+---
+uid: reg-cost-recovery-depreciation-and-amortization
+---
+
 # Cost Recovery, Depreciation, and Amortization
 
-## Introduction
+## Introduction {/* #introduction */}
 
 A business that buys an asset lasting more than a year generally cannot deduct the cost right away. It recovers the cost over time through **depreciation** (for tangible property) or **amortization** (for intangibles). For most tangible property, the rules come from the **Modified Accelerated Cost Recovery System (MACRS)**. Two provisions let a business deduct much more in the first year: **bonus depreciation** and the **Section 179** election. Both were expanded by the One Big Beautiful Bill Act (OBBBA) in 2025, so they matter more on the exam than ever.
 
@@ -8,9 +12,9 @@ This chapter covers MACRS recovery periods, methods, and conventions; then bonus
 
 ---
 
-## MACRS Depreciation
+## MACRS Depreciation {/* #macrs-depreciation */}
 
-### Recovery Periods
+### Recovery Periods {/* #recovery-periods */}
 
 MACRS assigns each asset a **recovery period** based on its class. The **General Depreciation System (GDS)** applies unless the taxpayer must or chooses to use the Alternative Depreciation System (ADS) described below.
 
@@ -29,7 +33,7 @@ Land is never depreciable.
 
 > **Example:** Polar Co. buys office furniture for \$70,000 and a warehouse for \$500,000. The furniture is 7-year property, and the warehouse is 39-year property.
 
-### Methods
+### Methods {/* #methods */}
 
 | Property | Method |
 |---|---|
@@ -39,7 +43,7 @@ Land is never depreciable.
 
 On the exam, you will usually be given a MACRS percentage table. The first-year rate for 5-year property under the half-year convention, for example, is 20%: the 200% declining balance rate of 2 ÷ 5 = 40%, for half a year.
 
-### The Alternative Depreciation System
+### The Alternative Depreciation System {/* #the-alternative-depreciation-system */}
 
 **ADS** uses the **straight-line method** over longer recovery periods. It is **required** for listed property used 50% or less for business, property used mainly outside the United States, property financed with tax-exempt bonds, and the buildings and QIP of a real property business that elects out of the business interest limit. A taxpayer may also elect it for any class of property. ADS is also used to compute earnings and profits.
 
@@ -53,15 +57,15 @@ On the exam, you will usually be given a MACRS percentage table. The first-year 
 
 ---
 
-## Conventions
+## Conventions {/* #conventions */}
 
 A **convention** sets how much depreciation is allowed in the year an asset is placed in service and the year it is disposed of.
 
-### Half-Year Convention
+### Half-Year Convention {/* #half-year-convention */}
 
 The default for personal property. Every asset placed in service or disposed of during the year is treated as if it happened at the **midpoint of the year**, so the first year gets half a year of depreciation.
 
-### Mid-Quarter Convention
+### Mid-Quarter Convention {/* #mid-quarter-convention */}
 
 The mid-quarter convention replaces the half-year convention for **all** personal property placed in service during the year if **more than 40%** of the year's depreciable basis in that property was placed in service in the **last quarter**. Each asset is then treated as placed in service at the midpoint of its quarter, so an asset placed in service in the first quarter gets 10.5 months of depreciation, and one placed in service in the fourth quarter gets only 1.5 months. Property expensed under Section 179 is left out of the 40% test.
 
@@ -69,7 +73,7 @@ The mid-quarter convention replaces the half-year convention for **all** persona
 >
 > If Kodiak elects out of bonus depreciation and the equipment is 7-year property (a 200% declining balance rate of 2 ÷ 7), the March purchase gets 10.5 months and the November purchase 1.5 months: \$30,000 × 2/7 × 10.5/12 = \$7,500, plus \$50,000 × 2/7 × 1.5/12 = \$1,786, for a total of **\$9,286**. The half-year convention would have allowed \$80,000 × 2/7 × 6/12 = \$11,429.
 
-### Mid-Month Convention
+### Mid-Month Convention {/* #mid-month-convention */}
 
 Real property (27.5-year and 39-year) uses the **mid-month** convention: the property is treated as placed in service, or disposed of, in the middle of the month.
 
@@ -77,9 +81,9 @@ Real property (27.5-year and 39-year) uses the **mid-month** convention: the pro
 
 ---
 
-## Bonus Depreciation
+## Bonus Depreciation {/* #bonus-depreciation */}
 
-### The Rule
+### The Rule {/* #the-rule */}
 
 **Bonus depreciation** (§168(k)), also called the special depreciation allowance, lets a business deduct a percentage of an eligible asset's cost in the year it is placed in service, before regular MACRS depreciation. OBBBA restored a **permanent 100%** rate for property **acquired after January 19, 2025**. Property counts as acquired before that date if a written binding contract for it was entered into before January 20, 2025.
 
@@ -87,7 +91,7 @@ Property acquired **before** January 20, 2025 stays on the old phase-down schedu
 
 Bonus depreciation applies automatically. A taxpayer that does not want it must **elect out** for an entire class of property for the year (for example, all 5-year property).
 
-### Eligible Property
+### Eligible Property {/* #eligible-property */}
 
 - MACRS property with a recovery period of **20 years or less**, such as equipment, vehicles, furniture, and land improvements
 - **Qualified improvement property**
@@ -100,9 +104,9 @@ Bonus depreciation has **no dollar limit** and **no taxable income limit**, so i
 
 ---
 
-## Section 179 Expensing
+## Section 179 Expensing {/* #section-179-expensing */}
 
-### The Election
+### The Election {/* #the-election */}
 
 **Section 179** lets a taxpayer elect to **expense** the cost of eligible property in the year it is placed in service instead of depreciating it. Unlike bonus depreciation, it is chosen asset by asset, and it is subject to two limits.
 
@@ -115,7 +119,7 @@ Eligible property includes:
 
 Because Section 179 covers these building improvements, which bonus depreciation does not (except for QIP), it remains useful even with 100% bonus depreciation.
 
-### The Limits
+### The Limits {/* #the-limits */}
 
 1. **Dollar limit with phase-out.** The deduction is capped at a maximum amount, and the cap is reduced **dollar for dollar** by the cost of Section 179 property placed in service during the year above an investment threshold. OBBBA set the cap at **\$2,500,000** and the threshold at **\$4,000,000** for 2025; both are indexed after 2025 (\$2,560,000 and \$4,090,000 for 2026; \$2,640,000 and \$4,230,000 for 2027).
 2. **Business income limit.** The deduction cannot exceed the taxpayer's taxable income from all active trades or businesses. Any amount disallowed by this limit carries forward indefinitely.
@@ -124,7 +128,7 @@ Because Section 179 covers these building improvements, which bonus depreciation
 
 A taxpayer may revoke a Section 179 election for any property on an amended return, but a revocation cannot later be undone.
 
-### Combining Section 179, Bonus, and MACRS
+### Combining Section 179, Bonus, and MACRS {/* #combining-section-179-bonus-and-macrs */}
 
 When a taxpayer uses more than one provision on the same asset, they apply in this order:
 
@@ -139,7 +143,7 @@ When a taxpayer uses more than one provision on the same asset, they apply in th
 
 ---
 
-## Listed Property and Vehicles
+## Listed Property and Vehicles {/* #listed-property-and-vehicles */}
 
 **Listed property** is property that lends itself to personal use, mainly **passenger automobiles** and other vehicles. Two rules apply:
 
@@ -152,9 +156,9 @@ A sport utility vehicle with a gross vehicle weight rating of more than **6,000 
 
 ---
 
-## Amortization of Intangibles
+## Amortization of Intangibles {/* #amortization-of-intangibles */}
 
-### Section 197 Intangibles
+### Section 197 Intangibles {/* #section-197-intangibles */}
 
 Most intangibles acquired in the purchase of a business are **Section 197 intangibles**, amortized **straight-line over 15 years** (180 months) beginning in the month of acquisition. They include:
 
@@ -171,19 +175,19 @@ Most intangibles acquired in the purchase of a business are **Section 197 intang
 
 Organizational costs, start-up costs, and loan costs have their own amortization rules, covered in [Determination of Basis](./determination-of-basis.md#organizational-and-start-up-costs).
 
-### Research and Experimental Expenditures
+### Research and Experimental Expenditures {/* #research-and-experimental-expenditures */}
 
 Starting with tax years beginning after 2024, **domestic** research and experimental expenditures, including software development costs, can again be **deducted currently** under new §174A. A taxpayer may instead elect to capitalize them and amortize them over at least 60 months. **Foreign** research costs must still be amortized over **15 years**. A taxpayer that capitalized domestic research costs in 2022 through 2024, as the law then required, may deduct the unamortized balance in its first tax year beginning after 2024 or spread it over two years. A business that claims the research credit must coordinate it with the deduction.
 
 ---
 
-## Reviewing a Depreciation Schedule
+## Reviewing a Depreciation Schedule {/* #reviewing-a-depreciation-schedule */}
 
 The blueprint asks candidates to review a depreciation and amortization schedule against its source data and to resolve the discrepancies that tax software flags. A reviewer ties each addition to its invoice and placed-in-service date, checks every class, convention, and election against the rules in this chapter, and agrees the schedule to Form 4562 and the return. [Review Exercise: Depreciation Schedule](./reviewing-a-depreciation-schedule.md) walks through that review and a full exercise with planted errors, software messages, and a worked solution.
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Rule |
 |---|---|

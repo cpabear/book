@@ -1,3 +1,7 @@
+---
+uid: bar-governmental-funds-financial-statements
+---
+
 # Governmental Funds Financial Statements
 
 The government-wide statements show the government's long-run financial health. The governmental fund statements answer a shorter-term question that taxpayers and legislators care about just as much: did the government raise enough this year to pay for what it spent this year? To answer it, these statements report only **current financial resources**, measured on the **modified accrual** basis. That focus on **fiscal accountability** makes them the main way a government shows it has complied with its budget and legal limits.
@@ -6,7 +10,7 @@ The BAR section tests the concepts behind these statements and asks you to prepa
 
 ---
 
-## The Five Governmental Fund Types
+## The Five Governmental Fund Types {/* #the-five-governmental-fund-types */}
 
 Governmental funds account for activities financed mainly by taxes, grants, and other nonexchange revenues. FAR's [Governmental Accounting](../../far/specialized-reporting/governmental-accounting.md) chapter covers the fund types and how to choose among them; this summary is a reminder. There are five types:
 
@@ -22,7 +26,7 @@ The general fund is always reported as a **major fund** and is the only fund eve
 
 ---
 
-## Measurement Focus and Basis of Accounting
+## Measurement Focus and Basis of Accounting {/* #measurement-focus-and-basis-of-accounting */}
 
 Governmental funds combine a measurement focus and a basis of accounting found nowhere else:
 
@@ -36,7 +40,7 @@ Governmental funds combine a measurement focus and a basis of accounting found n
 
 Under the **current financial resources** focus, the balance sheet reports only assets that will become cash soon and liabilities that will be paid from those resources. Capital assets are not reported, so purchases are expenditures. Long-term debt is not reported, so borrowing shows up as an other financing source. What is left over is **fund balance**, not net position.
 
-### Revenue Recognition
+### Revenue Recognition {/* #revenue-recognition */}
 
 Under modified accrual, revenues are recognized when they are both **measurable** (the amount can be reasonably estimated) and **available** (collectible within the period or soon enough after it to pay the period's liabilities). For property taxes, "soon enough" means within **60 days** after year-end, and many governments apply a similar period to other revenues.
 
@@ -49,7 +53,7 @@ Under modified accrual, revenues are recognized when they are both **measurable*
 
 Amounts that are receivable but not yet available are reported as **deferred inflows of resources (unavailable revenue)**. They become revenue in the period they become available.
 
-### Expenditure Recognition
+### Expenditure Recognition {/* #expenditure-recognition */}
 
 Expenditures are generally recognized when the fund liability is incurred. The important exceptions involve long-term obligations, which are recognized only as they come due for payment from current resources:
 
@@ -69,7 +73,7 @@ Debt service principal and interest are expenditures when they are **due**, not 
 
 ---
 
-## Required Financial Statements
+## Required Financial Statements {/* #required-financial-statements */}
 
 Governmental funds present two statements, each with a column for every **major** fund and one aggregated column for all **nonmajor** funds:
 
@@ -82,7 +86,7 @@ Each statement must also be reconciled to the government-wide statements, as dis
 
 ---
 
-## Balance Sheet: Format and Components
+## Balance Sheet: Format and Components {/* #balance-sheet-format-and-components */}
 
 The balance sheet uses a balance sheet format:
 
@@ -101,7 +105,7 @@ $$
 
 Because of the current financial resources focus, several large items are **not** on this balance sheet: capital assets, bonds and notes payable, the net pension and OPEB liabilities, and interest accrued on long-term debt that is not yet due. All of them appear only on the government-wide statement of net position.
 
-### Fund Balance Classifications
+### Fund Balance Classifications {/* #fund-balance-classifications */}
 
 GASB 54 classifies fund balance by how tightly its use is constrained:
 
@@ -113,7 +117,7 @@ GASB 54 classifies fund balance by how tightly its use is constrained:
 | **Assigned** | Intended for a specific purpose by the governing body or an official it has delegated that authority to. In governmental funds other than the general fund, any remaining positive balance that is not restricted or committed is assigned |
 | **Unassigned** | The residual. Only the general fund reports a positive unassigned balance; another governmental fund reports negative unassigned fund balance if it has a deficit |
 
-### Example: Bear City Governmental Funds Balance Sheet
+### Example: Bear City Governmental Funds Balance Sheet {/* #example-bear-city-governmental-funds-balance-sheet */}
 
 | | General Fund | Debt Service Fund | Capital Projects Fund | Nonmajor Funds | Total |
 |---|---:|---:|---:|---:|---:|
@@ -141,7 +145,7 @@ GASB 54 classifies fund balance by how tightly its use is constrained:
 
 ---
 
-## Statement of Revenues, Expenditures, and Changes in Fund Balances
+## Statement of Revenues, Expenditures, and Changes in Fund Balances {/* #statement-of-revenues-expenditures-and-changes-in-fund-balances */}
 
 The operating statement for governmental funds follows a fixed order:
 
@@ -180,7 +184,7 @@ The operating statement for governmental funds follows a fixed order:
 
 **Unusual or infrequent items.** GASB 103 replaced the old special and extraordinary items with one category: transactions and events that are unusual in nature **or** infrequent in occurrence. In the governmental fund operating statement, each such item is reported **after** other financing sources and uses, as the last flow before the net change in fund balances. Its inflows and outflows are shown separately, not netted. For example, flood cleanup costs of \$10,000,000 and the \$2,500,000 state grant received to help pay them would appear as two lines. Debt refundings are never unusual or infrequent items in governmental funds, because they are already reported as other financing sources and uses.
 
-### Example: Bear City Statement of Revenues, Expenditures, and Changes in Fund Balances
+### Example: Bear City Statement of Revenues, Expenditures, and Changes in Fund Balances {/* #example-bear-city-statement-of-revenues-expenditures-and-changes-in-fund-balances */}
 
 | | General Fund | Debt Service Fund | Capital Projects Fund | Nonmajor Funds | Total |
 |---|---:|---:|---:|---:|---:|
@@ -217,7 +221,7 @@ The ending fund balances tie to the balance sheet. Transfers in and out offset t
 
 ---
 
-## Major Fund Reporting
+## Major Fund Reporting {/* #major-fund-reporting */}
 
 Each **major** fund gets its own column; all other governmental funds are combined in one nonmajor column. A fund is major if:
 
@@ -241,11 +245,11 @@ Nonmajor funds appear in a **single aggregated column**, usually labeled "Other 
 
 ---
 
-## Reconciliation to the Government-Wide Statements
+## Reconciliation to the Government-Wide Statements {/* #reconciliation-to-the-government-wide-statements */}
 
 Because the two sets of statements measure different things, the governmental fund statements must be reconciled to the governmental activities column of the government-wide statements. The reconciliation appears at the bottom of each fund statement or in an accompanying schedule.
 
-### Fund Balance to Net Position
+### Fund Balance to Net Position {/* #fund-balance-to-net-position */}
 
 | Reconciling Item | Effect |
 |---|---|
@@ -273,7 +277,7 @@ Because the two sets of statements measure different things, the governmental fu
 | Accrued interest payable | (450,000) |
 | **Net position of governmental activities** | **\$23,550,000** |
 
-### Net Change in Fund Balances to Change in Net Position
+### Net Change in Fund Balances to Change in Net Position {/* #net-change-in-fund-balances-to-change-in-net-position */}
 
 | Reconciling Item | Effect |
 |---|---|
@@ -290,7 +294,7 @@ The chapter on [Deriving Government-Wide Financial Statements](../governmental-t
 
 ---
 
-## Worked Example: Grizzly County General Fund
+## Worked Example: Grizzly County General Fund {/* #worked-example-grizzly-county-general-fund */}
 
 Grizzly County's general fund reports the following adjusted trial balance at September 30, 20X7, before closing:
 
@@ -317,7 +321,7 @@ Grizzly County's general fund reports the following adjusted trial balance at Se
 | Transfer out to capital projects fund | 550,000 | |
 | **Totals** | **\$14,410,000** | **\$14,410,000** |
 
-### Step 1: Statement of Revenues, Expenditures, and Changes in Fund Balance
+### Step 1: Statement of Revenues, Expenditures, and Changes in Fund Balance {/* #step-1-statement-of-revenues-expenditures-and-changes-in-fund-balance */}
 
 Start with the operating statement, because its result updates fund balance.
 
@@ -362,7 +366,7 @@ Dr. Charges for Services[r] 620,000
     Cr. Fund Balance[e] 720,000
 ```
 
-### Step 2: Balance Sheet
+### Step 2: Balance Sheet {/* #step-2-balance-sheet */}
 
 | Assets | Amount |
 |---|---:|

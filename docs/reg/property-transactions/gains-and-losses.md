@@ -1,10 +1,14 @@
+---
+uid: reg-gains-and-losses
+---
+
 # Gains and Losses
 
 When a taxpayer sells or exchanges property, three questions decide the tax result: **how much** gain or loss there is, what **character** it has (capital or ordinary), and, for capital assets, whether it is **short-term or long-term**. The answers determine the rate on a gain and how much of a loss can be deducted. This chapter takes the questions in that order, applies them to digital assets, and then covers the netting rules for individuals, the exclusion for selling a home, and the losses the Code disallows. Dispositions of business property under Sections 1231, 1245, and 1250, like-kind exchanges, and installment sales are tested in TCP and covered in [Gains and Losses on Asset Disposition](../../tcp/property-transactions/gains-and-losses-on-asset-disposition.md).
 
 ---
 
-## Computing Gain or Loss
+## Computing Gain or Loss {/* #computing-gain-or-loss */}
 
 The basic formula is:
 
@@ -29,9 +33,9 @@ A **realized** gain or loss is usually also **recognized**, meaning it is report
 
 ---
 
-## Character: Capital or Ordinary
+## Character: Capital or Ordinary {/* #character-capital-or-ordinary */}
 
-### Capital Assets
+### Capital Assets {/* #capital-assets */}
 
 A **capital asset** is defined by exclusion: every asset a taxpayer holds is a capital asset unless §1221 excludes it. Common capital assets include:
 
@@ -40,7 +44,7 @@ A **capital asset** is defined by exclusion: every asset a taxpayer holds is a c
 - Personal-use property, such as a home, car, or furniture
 - Land held for investment
 
-### Assets That Are Not Capital
+### Assets That Are Not Capital {/* #assets-that-are-not-capital */}
 
 | Excluded Asset | Example |
 |---|---|
@@ -54,7 +58,7 @@ Business property used for more than a year (§1231 property) is not a capital a
 
 ---
 
-## Holding Period
+## Holding Period {/* #holding-period */}
 
 The holding period decides whether a capital gain or loss is **short-term** or **long-term**:
 
@@ -71,7 +75,7 @@ The holding period begins the **day after** the property is acquired and include
 
 ---
 
-## Digital Assets
+## Digital Assets {/* #digital-assets */}
 
 A **digital asset** is a digital representation of value recorded on a cryptographically secured ledger, such as a blockchain. The term covers cryptocurrency, stablecoins, and non-fungible tokens (NFTs). The 2027 REG blueprint names digital assets, alongside stocks and bonds, as investments whose sale you may need to report.
 
@@ -93,9 +97,9 @@ Under current law, the **wash sale rule** applies only to stock and securities. 
 
 ---
 
-## Capital Gains and Losses of Individuals
+## Capital Gains and Losses of Individuals {/* #capital-gains-and-losses-of-individuals */}
 
-### Rates
+### Rates {/* #rates */}
 
 Short-term capital gains are taxed at **ordinary income rates**. Long-term capital gains are taxed at preferential maximum rates that depend on the kind of gain:
 
@@ -109,7 +113,7 @@ Higher-income taxpayers may also owe the **3.8% net investment income tax** on c
 
 Gain on **qualified small business stock** held by an individual may be partly or fully excluded under §1202. For stock acquired after July 4, 2025, the exclusion is 50% after 3 years, 75% after 4 years, and 100% after 5 years, and the taxable part of a partial exclusion is taxed at up to 28%. Stock acquired after September 27, 2010 and before July 5, 2025 qualifies only if held more than 5 years, and then its gain is fully excluded. Either way, the exclusion is capped per issuing corporation.
 
-### Netting Gains and Losses
+### Netting Gains and Losses {/* #netting-gains-and-losses */}
 
 Because long-term gains are taxed at different rates, an individual cannot simply add up all gains and losses. Instead, the gains and losses are sorted into groups and netted in a set order.
 
@@ -136,19 +140,19 @@ Do not apply the \$3,000 loss deduction until all netting is finished, and do no
 
 :::
 
-### The \$3,000 Loss Limit and Carryforwards
+### The \$3,000 Loss Limit and Carryforwards {/* #the-3000-loss-limit-and-carryforwards */}
 
 If losses exceed gains after netting, an individual may deduct up to **\$3,000** of the net capital loss against ordinary income each year (**\$1,500** if married filing separately). This amount is fixed by statute. Any unused loss carries forward **indefinitely** and keeps its character as short-term or long-term.
 
 > **Example:** Jamie has \$2,000 of short-term capital gain and \$12,000 of long-term capital loss. Her net capital loss is \$10,000, all long-term. She deducts \$3,000 against ordinary income this year and carries forward a \$7,000 long-term capital loss.
 
-### C Corporations
+### C Corporations {/* #c-corporations */}
 
 C corporations follow different rules: their capital gains get no preferential rate, their capital losses can offset only capital gains, and an unused net capital loss is carried back 3 years and forward 5 years as a short-term loss. See [C Corporation](../taxation-of-entities/c-corporation.md#capital-gains-and-losses).
 
 ---
 
-## Sale of a Principal Residence (§121)
+## Sale of a Principal Residence (§121) {/* #sale-of-a-principal-residence-121 */}
 
 An individual who sells a **principal residence** may exclude up to **\$250,000** of gain (**\$500,000** on a joint return) if the taxpayer **owned** the home and **used** it as a principal residence for at least **2 of the 5 years** before the sale. The two years of ownership and use need not be the same years or consecutive. For the \$500,000 joint exclusion, either spouse may meet the ownership test, but both must meet the use test. The exclusion is available only once every **2 years**.
 
@@ -162,11 +166,11 @@ The exclusion applies only to gains. A loss on selling a personal residence is n
 
 ---
 
-## Disallowed Losses
+## Disallowed Losses {/* #disallowed-losses */}
 
 Several losses are disallowed, either permanently or for now. A helpful mnemonic is **WRaP**: **W**ash sales, **R**elated parties, and **P**ersonal-use property.
 
-### Wash Sales
+### Wash Sales {/* #wash-sales */}
 
 A **wash sale** occurs when a taxpayer sells stock or securities at a loss and buys **substantially identical** stock or securities within **30 days before or after** the sale, a 61-day window. The loss is **disallowed**, but it is added to the basis of the replacement shares, so the taxpayer recovers it when those shares are sold. The rule applies only to losses, and only to stock and securities (including options to buy them).
 
@@ -176,7 +180,7 @@ A **wash sale** occurs when a taxpayer sells stock or securities at a loss and b
 > - Her basis in the new shares is \$4,500 + \$3,000 = **\$7,500**.
 > - Her holding period for the new shares includes the time she held the old ones.
 
-### Related Party Losses (§267)
+### Related Party Losses (§267) {/* #related-party-losses-267 */}
 
 A loss on a sale or exchange between **related parties** is disallowed. Related parties include:
 
@@ -193,7 +197,7 @@ The buyer takes a cost basis. If the buyer later sells to an unrelated party at 
 
 TCP tests related-party transactions in more depth, including constructive ownership and imputed interest. See [Related Party Transactions](../../tcp/property-transactions/related-party-transactions.md).
 
-### Personal-Use Property
+### Personal-Use Property {/* #personal-use-property */}
 
 A loss on selling **personal-use property**, such as a personal residence, car, furniture, or jewelry, is not deductible. A **gain** on the same property is taxable as a capital gain. This asymmetry appears often on the exam.
 

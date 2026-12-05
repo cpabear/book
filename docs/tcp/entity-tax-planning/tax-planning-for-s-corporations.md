@@ -1,3 +1,7 @@
+---
+uid: tcp-tax-planning-for-s-corporations
+---
+
 # Tax Planning for S Corporations
 
 S corporation planning is about keeping the benefits of pass-through treatment while working inside the rules that come with it. Most of the traps come from a corporation's C corporation past: the built-in gains tax on appreciation from before the election, and accumulated earnings and profits that can turn distributions into dividends or even end the election. The TCP blueprint asks you to project the built-in gains tax on a proposed sale, identify what happens when an election terminates, work out the tax result of contributions, distributions, and loans between the corporation and its shareholders, and evaluate the election to distribute accumulated earnings and profits before the accumulated adjustments account. This chapter builds on [S Corporations](../entity-tax-compliance/s-corporations.md) and takes those topics in turn, adding the one planning question every owner-employee faces: how much salary to take.
@@ -6,9 +10,9 @@ The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) did not
 
 ---
 
-## Built-In Gains Tax Planning
+## Built-In Gains Tax Planning {/* #built-in-gains-tax-planning */}
 
-### How the Tax Works
+### How the Tax Works {/* #how-the-tax-works */}
 
 A C corporation that elects S status could otherwise sell its appreciated assets after the election and escape the corporate-level tax. The **built-in gains (BIG) tax** of §1374 prevents that. It taxes built-in gain that the corporation recognizes during the **recognition period**, the **5 years** beginning on the first day of its first S year. The total subject to tax is capped at the **net unrealized built-in gain (NUBIG)**: the excess of the FMV of all the corporation's assets over their total basis on that first day.
 
@@ -32,7 +36,7 @@ A C corporation that elects S status could otherwise sell its appreciated assets
 >
 > On June 15, 2026, within the recognition period (2023 through 2027), Bear Co. sells the land for \$450,000, a \$200,000 gain with no change in basis since conversion. The recognized built-in gain is the lesser of the \$200,000 gain or the land's \$150,000 built-in gain: **\$150,000**. Assuming taxable income does not limit it, the BIG tax is 21% × \$150,000 = **\$31,500**. The other \$50,000 is post-conversion appreciation and is not subject to the tax. The shareholders report the full \$200,000 gain and a \$31,500 loss for the BIG tax.
 
-### Minimizing the Tax
+### Minimizing the Tax {/* #minimizing-the-tax */}
 
 | Strategy | Description |
 |---|---|
@@ -54,9 +58,9 @@ The built-in gain on any one sale is limited to that asset's built-in gain at co
 
 ---
 
-## Terminating the S Election
+## Terminating the S Election {/* #terminating-the-s-election */}
 
-### How an Election Ends
+### How an Election Ends {/* #how-an-election-ends */}
 
 | Event | When the termination takes effect |
 |---|---|
@@ -66,13 +70,13 @@ The built-in gain on any one sale is limited to that asset's built-in gain at co
 
 The passive income rule applies only to a corporation with **accumulated E&P** from C years. Before it ends the election, it costs money: in each year passive investment income exceeds 25% of gross receipts, the corporation pays a 21% tax on its excess net passive income (§1375).
 
-### What Termination Means
+### What Termination Means {/* #what-termination-means */}
 
 When an election ends partway through a year, the year splits into an **S short year** and a **C short year**. Income is allocated between them per day, unless all shareholders consent to close the books on the termination date. The corporation files Form 1120-S for the S period and Form 1120 for the C period. It generally **cannot re-elect S status for 5 years** without IRS consent.
 
 An **inadvertent termination**, such as stock passing to an ineligible trust without anyone noticing, can be forgiven under §1362(f) if the corporation and its shareholders fix the problem promptly once it is discovered and the IRS agrees the termination was inadvertent.
 
-### Planning Around Termination
+### Planning Around Termination {/* #planning-around-termination */}
 
 | Strategy | Description |
 |---|---|
@@ -83,9 +87,9 @@ An **inadvertent termination**, such as stock passing to an ineligible trust wit
 
 ---
 
-## Shareholder Transactions
+## Shareholder Transactions {/* #shareholder-transactions */}
 
-### Contributing Property
+### Contributing Property {/* #contributing-property */}
 
 A contribution of property to an S corporation follows §351, exactly as for a C corporation: no gain or loss if the contributing shareholders have 80% control, except to the extent of boot or liabilities in excess of basis.
 
@@ -97,11 +101,11 @@ A contribution of property to an S corporation follows §351, exactly as for a C
 
 The first row is the important difference from a partnership. A partnership allocates built-in gain on contributed property back to the contributing partner under §704(c). An S corporation has no such rule: every item passes through in proportion to stock ownership. If one shareholder contributes appreciated property and the corporation sells it, all shareholders share the gain, so the owners should account for the built-in gain when they set the number of shares issued, or use a sale instead of a contribution.
 
-### Distributing Property
+### Distributing Property {/* #distributing-property */}
 
 A distribution of property is taxed as if the S corporation sold it. Gain on appreciated property is recognized and passes through to the shareholders. A loss on property worth less than its basis is never recognized, and the shareholder takes an FMV basis, so the loss disappears. [S Corporations](../entity-tax-compliance/s-corporations.md#distributions-of-noncash-property) shows how the gain and the distribution adjust stock basis. Two planning points follow. Sell loss property and distribute the cash, so the shareholders get the deduction. And within the recognition period, distributing an asset that had built-in gain at conversion triggers the BIG tax just as selling it would.
 
-### Distributions From AAA and AE&P
+### Distributions From AAA and AE&P {/* #distributions-from-aaa-and-aep */}
 
 A corporation with accumulated E&P distributes first from the **accumulated adjustments account (AAA)**, tax-free to the extent of stock basis, then from **AE&P** as a taxable dividend, then from any remaining basis, and finally as capital gain.
 
@@ -122,7 +126,7 @@ When an S corporation with AE&P has passive investment income near or above 25% 
 
 :::
 
-### Loans and Debt Basis
+### Loans and Debt Basis {/* #loans-and-debt-basis */}
 
 A shareholder can deduct S corporation losses only up to stock basis plus **debt basis**, and debt basis comes only from loans the shareholder makes **directly** to the corporation.
 
@@ -136,13 +140,13 @@ A shareholder can deduct S corporation losses only up to stock basis plus **debt
 
 A back-to-back loan must have substance: the shareholder must be personally liable to the bank, and the corporation must owe the shareholder. Having the bank lend to the corporation with the shareholder's guarantee does not create debt basis, however the paperwork describes it.
 
-### Repaying a Shareholder Loan
+### Repaying a Shareholder Loan {/* #repaying-a-shareholder-loan */}
 
 If losses have reduced debt basis, repaying the loan produces gain. A full repayment produces gain equal to the repayment minus the reduced debt basis, and a partial repayment produces gain in the same proportion (see [S Corporation](../../reg/taxation-of-entities/s-corporation.md#repayment-of-a-shareholder-loan-with-reduced-basis) in REG). The gain is capital if the loan is evidenced by a note and ordinary if it is an open account. Net income restores debt basis before stock basis, and income for the year of a repayment restores it before the repayment is measured, so the timing of a repayment matters.
 
 > **Example:** Dana lent \$50,000 to Panda Industries, an S corporation, and losses have reduced her debt basis to \$15,000. If Panda repays the full loan now, Dana recognizes a **\$35,000 gain** (\$50,000 - \$15,000), capital if the loan is evidenced by a note. If Panda first allocates \$35,000 of net income to her, that income restores her debt basis to \$50,000, and the repayment is then tax-free.
 
-### Reasonable Compensation
+### Reasonable Compensation {/* #reasonable-compensation */}
 
 A shareholder who works in the business must be paid a **reasonable salary** before taking distributions (see [S Corporation](../../reg/taxation-of-entities/s-corporation.md#compensation-issues) in REG). The salary is wages: the corporation deducts it, and the corporation and the shareholder each pay FICA, 15.3% in total below the Social Security wage base. Distributions and the rest of the pass-through income bear no payroll or self-employment tax. That gap is the S corporation's main payroll tax advantage over a partnership or sole proprietorship, and it is why the IRS treats distributions as wages when an owner-employee takes too little salary.
 
@@ -152,7 +156,7 @@ The QBI deduction pulls the other way, but only partly. Wages paid to a sharehol
 
 ---
 
-## The Post-Termination Transition Period
+## The Post-Termination Transition Period {/* #the-post-termination-transition-period */}
 
 After an S election ends, the former shareholders get a limited window, the **post-termination transition period (PTTP)**, to finish S corporation business. It generally runs for 1 year after the last day of the last S year (or until the due date of the last S return, including extensions, if later).
 
@@ -166,7 +170,7 @@ Because the window is short, plan the AAA distributions and any contributions ne
 
 ---
 
-## Comprehensive Planning Example
+## Comprehensive Planning Example {/* #comprehensive-planning-example */}
 
 > **Example:** The owners of Grizzly Inc., a C corporation, are considering an S election. Grizzly's assets are worth \$2,000,000 and have a total basis of \$1,200,000, so NUBIG is \$800,000. Grizzly also has \$300,000 of accumulated E&P and a \$150,000 NOL carryforward. The owners plan to sell the business in about 6 years.
 >
@@ -179,7 +183,7 @@ Because the window is short, plan the AAA distributions and any contributions ne
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key rule |
 |---|---|

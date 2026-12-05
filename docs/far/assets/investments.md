@@ -1,12 +1,16 @@
+---
+uid: far-investments
+---
+
 # Investments
 
 Companies invest surplus cash in other entities' bonds and stock, and some buy large enough stakes to influence how the other company is run. The accounting for these investments turns on one idea: **classification drives measurement**. The category an investment falls into determines whether it is carried at fair value or amortized cost, and whether changes in its value hit net income, other comprehensive income, or neither. This chapter covers debt securities first, then equity securities, then the equity method for investments that give the investor significant influence.
 
-## Financial Instruments
+## Financial Instruments {/* #financial-instruments */}
 
 A **financial instrument** is cash, an ownership interest in an entity, or a contract that creates a financial asset for one party and a financial liability (or equity instrument) for the other. Receivables, debt securities, and equity securities are financial assets; accounts payable, notes payable, and bonds payable are financial liabilities. This chapter is about the investor's side: debt and equity securities held as assets.
 
-## Debt Securities
+## Debt Securities {/* #debt-securities */}
 
 A **debt security** represents a creditor relationship, such as a government bond, a corporate bond, or commercial paper. Under Accounting Standards Codification (ASC) 320, a debt security is classified when it is acquired into one of three categories, based on management's intent and ability:
 
@@ -29,7 +33,7 @@ Interest income on all three categories is recognized using the effective intere
 
 Any of these securities may instead be measured at fair value with all changes in net income under the **fair value option** (ASC 825). The election is made instrument by instrument, generally when the investment is first recognized, and it cannot be reversed. It is also available for investments that would otherwise use the equity method. The [Fair Value Measurement](../special-topics-and-transactions/fair-value-measurement.md) chapter covers the election.
 
-### Trading Securities
+### Trading Securities {/* #trading-securities */}
 
 Trading securities are bought to profit from short-term price changes, so the balance sheet shows them at **fair value** and every change in fair value goes to **net income**. Bear Co. buys bonds for its trading portfolio:
 
@@ -45,7 +49,7 @@ Dr. Investment in trading securities[a]    3,000
     Cr. Unrealized holding gain (net income)[g]    3,000
 ```
 
-### Available-for-Sale Securities
+### Available-for-Sale Securities {/* #available-for-sale-securities */}
 
 AFS securities are also reported at **fair value**, but the unrealized gains and losses go to **OCI** and accumulate in equity as accumulated other comprehensive income (AOCI). The exception is a decline caused by **credit losses**: that portion is recognized in net income through an allowance (ASC 326-30). The allowance cannot exceed the amount by which fair value is below amortized cost, because an investor could always sell the security at fair value.
 
@@ -69,7 +73,7 @@ One case skips the allowance. If Polar **intends to sell** the security, or **mo
 
 When an AFS security is sold, the realized gain or loss (proceeds minus amortized cost) goes to net income. The unrealized gain or loss already recorded in OCI for that security is removed with a **reclassification adjustment**, so it is not counted twice in comprehensive income. The [Statement of Comprehensive Income](../financial-statement-presentation/comprehensive-income.md) chapter works through the entries.
 
-### Held-to-Maturity Securities
+### Held-to-Maturity Securities {/* #held-to-maturity-securities */}
 
 HTM securities are those the investor has the positive intent and ability to hold until they mature. Because the investor does not plan to sell, interim changes in fair value are not relevant to it, and the securities are reported at **amortized cost**.
 
@@ -105,7 +109,7 @@ The bond is then reported at \$95,413, its amortized cost of \$96,613 less the a
 
 Because the HTM category depends on intent, selling or transferring an HTM security before maturity is a serious matter. Outside narrow exceptions (such as a significant deterioration in the issuer's credit), a sale calls into question the entity's intent to hold its other HTM securities, which can "taint" the entire portfolio and force it into AFS.
 
-## Equity Securities
+## Equity Securities {/* #equity-securities */}
 
 Under ASC 321, investments in stock that do **not** give the investor significant influence or control are measured at **fair value through net income (FVTNI)**. There is no AFS category for equity securities. Dividends received are dividend income.
 
@@ -124,7 +128,7 @@ Dr. Cash[a]                           37,000
     Cr. Gain on sale of investments[g]      3,000
 ```
 
-### The Measurement Alternative
+### The Measurement Alternative {/* #the-measurement-alternative */}
 
 Some equity securities, such as shares of a private company, do **not** have a readily determinable fair value. For these, an entity may elect, investment by investment, to measure the security at cost, adjusted for observable price changes in orderly transactions for the identical or a similar security of the same issuer, less impairment:
 
@@ -134,13 +138,13 @@ $$
 
 At each reporting date, the entity makes a qualitative assessment of whether the security is impaired. If it is, the security is written down to fair value, and the loss goes to net income.
 
-## Equity Method Investments
+## Equity Method Investments {/* #equity-method-investments */}
 
 When an investor holds enough voting stock to have **significant influence** over the investee's operating and financial policies, but not control, fair value no longer tells the whole story. The investor applies the **equity method** under ASC 323.
 
 Ownership of **20% to 50%** of the voting stock creates a **rebuttable presumption** of significant influence. The presumption can be overcome by evidence such as the investee's successful opposition to the investor's influence, and significant influence can exist below 20%. Indicators include representation on the board of directors, participation in policy-making, material transactions between the two companies, interchange of managerial personnel, and technological dependency. An investor that qualifies for the equity method may instead elect the fair value option.
 
-### Core Mechanics
+### Core Mechanics {/* #core-mechanics */}
 
 The equity method treats the investor's share of the investee's results as if the investor had earned it directly:
 
@@ -171,7 +175,7 @@ Dr. Cash[a]                           15,000
 
 The ending carrying amount is \$645,000 (\$600,000 + \$60,000 - \$15,000). If the investee reports losses, the investor records its share until the investment reaches zero and then generally stops, unless it has guaranteed the investee's obligations or committed to provide more support.
 
-### Excess of Cost Over Book Value
+### Excess of Cost Over Book Value {/* #excess-of-cost-over-book-value */}
 
 An investor usually pays more than its share of the investee's **book value**, because the investee's assets are worth more than their carrying amounts and because of goodwill. The excess is allocated first to identifiable assets whose fair value exceeds book value, with any remainder treated as goodwill. The investor does not record these amounts separately; they are part of the single investment account, but they affect the income it recognizes:
 
@@ -201,7 +205,7 @@ Dr. Equity in earnings of investee[r]  6,000
 
 Combined with the basic entries above, Panda's equity method income for the year is \$54,000, and its year-end carrying amount is \$639,000 (\$645,000 less \$6,000).
 
-### Moving to the Equity Method
+### Moving to the Equity Method {/* #moving-to-the-equity-method */}
 
 When an investor's ownership **increases** to the point of significant influence, for example from 15% to 25%, the equity method is applied **prospectively** from that date. Prior periods are not restated. The investor adds the cost of the new shares to the carrying amount of the shares it already holds. Because the earlier shares were measured at fair value through net income under ASC 321, their past fair value changes are already in earnings, and nothing needs to be reclassified.
 
@@ -215,7 +219,7 @@ Dr. Investment in investee (equity method)[a]   500,000
 
 From this point forward, Bear records its share of the investee's earnings and reduces the investment for dividends. Fair value adjustments stop.
 
-### Comparing Fair Value and the Equity Method
+### Comparing Fair Value and the Equity Method {/* #comparing-fair-value-and-the-equity-method */}
 
 | Feature            | Fair Value (FVTNI)           | Equity Method                           |
 | ------------------ | ---------------------------- | --------------------------------------- |
@@ -231,11 +235,11 @@ When a question asks about dividends received, check the method first. Under fai
 
 :::
 
-## Disclosures
+## Disclosures {/* #disclosures */}
 
 Investment notes describe each category's amortized cost and fair value, the methods and assumptions used to measure fair value, unrealized gains and losses on AFS securities, the allowance for credit losses, and the significant terms of the instruments. Entities must also disclose **concentrations of credit risk**, including the maximum exposure to loss, even if no loss has occurred. The potential for loss is enough to require the disclosure.
 
-## Summary
+## Summary {/* #summary */}
 
 | Investment Type            | Measurement                              | Income Effect                                     |
 | -------------------------- | ---------------------------------------- | ------------------------------------------------- |

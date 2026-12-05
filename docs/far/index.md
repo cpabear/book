@@ -1,7 +1,8 @@
 ---
+uid: far
 id: index
 slug: /far
-title: FAR
+title: Financial Accounting and Reporting (FAR)
 ---
 
 # Introduction to FAR
@@ -20,7 +21,7 @@ Core sections can be scheduled year-round. In 2027 the exam moves to a new deliv
 
 ---
 
-## What the 2027 Blueprint Covers
+## What the 2027 Blueprint Covers {/* #what-the-2027-blueprint-covers */}
 
 The American Institute of CPAs (AICPA) publishes a blueprint for each section. The **2027 CPA Exam Blueprints** take effect on January 1, 2027, and organize FAR into three content areas:
 
@@ -51,11 +52,11 @@ For a section-by-section summary, see the [2027 blueprint guide](/blueprint/2027
 
 ---
 
-## Where the Rules Come From
+## Where the Rules Come From {/* #where-the-rules-come-from */}
 
 The FAR blueprint lists the sources its questions are drawn from: the FASB Accounting Standards Codification and the FASB Concepts Statements; the Securities Exchange Act of 1934 and the SEC's Regulations S-X and S-K; AU-C Section 800, which describes special purpose frameworks; the GASB Codification, GASB Statements, and NCGA Statements and Interpretations; and current accounting textbooks. The sections below explain how these fit together.
 
-### U.S. GAAP and the FASB
+### U.S. GAAP and the FASB {/* #us-gaap-and-the-fasb */}
 
 U.S. GAAP is the body of authoritative standards for financial reporting by nongovernmental entities in the United States. The **Financial Accounting Standards Board (FASB)** sets these standards and publishes them in the **Accounting Standards Codification (ASC)**, a single source that organizes all authoritative GAAP by topic. You will see ASC topic numbers throughout this book, such as ASC 606 (Revenue from Contracts with Customers), ASC 842 (Leases), ASC 820 (Fair Value Measurement), and ASC 450 (Contingencies).
 
@@ -63,7 +64,7 @@ ASC 105 recognizes only two levels of GAAP. **Authoritative** GAAP is the ASC, p
 
 On the exam, apply the ASC unless the question tells you to use another framework, such as the cash basis or the income tax basis. These special purpose frameworks are described in AU-C Section 800 and covered in the chapter on the modified cash basis and other special purpose frameworks.
 
-### The SEC
+### The SEC {/* #the-sec */}
 
 The **SEC** has legal authority over financial reporting by publicly traded companies. Under the Securities Exchange Act of 1934, registrants file annual reports on Form 10-K, quarterly reports on Form 10-Q, and current reports on Form 8-K, which the public company reporting chapter covers. The SEC generally relies on the FASB to set accounting standards, but it issues its own rules and guidance:
 
@@ -71,17 +72,17 @@ The **SEC** has legal authority over financial reporting by publicly traded comp
 - **Regulation S-K**: disclosures outside the financial statements
 - **Staff Accounting Bulletins (SABs)**: interpretive guidance from the SEC staff
 
-### The GASB
+### The GASB {/* #the-gasb */}
 
 The **Governmental Accounting Standards Board (GASB)** sets GAAP for state and local governments. FAR tests only the foundations: the measurement focus and basis of accounting used in fund and government-wide statements, and which fund a government should use to record an activity. The detailed governmental reporting rules are BAR topics.
 
-### IFRS
+### IFRS {/* #ifrs */}
 
 The **International Accounting Standards Board (IASB)** issues IFRS. The FAR blueprint does not list IFRS among its references, so FAR questions are answered under U.S. GAAP.
 
 ---
 
-## How to Study FAR
+## How to Study FAR {/* #how-to-study-far */}
 
 **Build the foundation first.** Start with the conceptual framework and the financial statement elements before moving to topics such as leases or income taxes. Knowing why a rule exists makes it much easier to remember.
 
@@ -101,7 +102,7 @@ Dr. Cash[a]                   150,000
 
 ---
 
-## How This Textbook Is Organized
+## How This Textbook Is Organized {/* #how-this-textbook-is-organized */}
 
 The FAR chapters build from foundations to specialized topics. The sidebar groups them as follows:
 
@@ -118,7 +119,7 @@ The FAR chapters build from foundations to specialized topics. The sidebar group
 
 If your debits and credits are rusty, read the first two Accounting Basics chapters first. The third, [Reconciliations and Rollforwards](./accounting-basics/reconciliations-and-rollforwards.md), works bank, receivables, inventory, PP&E, and payables reconciliations from source data to the adjusting entries, the Analysis-level work of Area II; it draws on the asset and liability chapters, so read it after them.
 
-### Conventions
+### Conventions {/* #conventions */}
 
 - **Journal entries** appear as formatted tables, with debits listed first and credits indented.
 - **Dollar amounts** use the \$ symbol (for example, \$50,000).
@@ -128,7 +129,7 @@ If your debits and credits are rusty, read the first two Accounting Basics chapt
 
 ---
 
-## Getting Started
+## Getting Started {/* #getting-started */}
 
 Many candidates underestimate FAR because they already know accounting. The exam tests the specific rules, exceptions, and edge cases that go beyond introductory coursework, so read each chapter with fresh eyes.
 

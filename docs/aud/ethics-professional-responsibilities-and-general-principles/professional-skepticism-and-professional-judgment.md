@@ -1,3 +1,7 @@
+---
+uid: aud-professional-skepticism-and-professional-judgment
+---
+
 # Professional Skepticism and Professional Judgment
 
 Two auditors can perform the same procedures on the same account and reach different conclusions. The difference is usually not technique. It is whether the auditor questioned what the evidence showed and made a sound decision about what to do next. Those two qualities, **professional skepticism** and **professional judgment**, run through every stage of an audit, and the blueprint tests both the concepts and the things that get in their way: unconscious biases, threats, incentives, and mental shortcuts. This chapter defines each concept, shows how they work together, and then looks at the impediments.
@@ -6,7 +10,7 @@ Both sets of standards require them. For nonissuers, AU-C 200 requires the audit
 
 ---
 
-## Professional Skepticism
+## Professional Skepticism {/* #professional-skepticism */}
 
 **Professional skepticism** is an attitude that includes a questioning mind, alertness to conditions that may indicate misstatement due to error or fraud, and a critical assessment of audit evidence. A skeptical auditor does not assume management is dishonest, but also does not assume management is unquestionably honest. The auditor lets the evidence decide.
 
@@ -24,7 +28,7 @@ Watch for answer choices that overstate or understate skepticism. "The auditor s
 
 ---
 
-## Professional Judgment
+## Professional Judgment {/* #professional-judgment */}
 
 **Professional judgment** is the application of relevant training, knowledge, and experience, within the context of auditing, accounting, and ethical standards, in making informed decisions about the appropriate course of action in the circumstances of the engagement.
 
@@ -45,7 +49,7 @@ The areas that call for the most judgment are the ones that shape the whole audi
 
 ---
 
-## How Skepticism and Judgment Work Together
+## How Skepticism and Judgment Work Together {/* #how-skepticism-and-judgment-work-together */}
 
 Skepticism is the mindset; judgment is the decision-making. One without the other fails. A skeptical auditor with poor judgment raises questions but cannot resolve them, and an auditor with good judgment but no skepticism resolves the wrong questions efficiently. On an engagement they work in a cycle:
 
@@ -58,11 +62,11 @@ Skepticism is the mindset; judgment is the decision-making. One without the othe
 
 ---
 
-## What Gets in the Way
+## What Gets in the Way {/* #what-gets-in-the-way */}
 
 The blueprint lists four kinds of impediments to skepticism and judgment: unconscious biases, threats, incentives, and judgment-making shortcuts.
 
-### Unconscious Biases
+### Unconscious Biases {/* #unconscious-biases */}
 
 Biases are systematic errors in thinking that the auditor usually does not notice. Five come up most often:
 
@@ -76,21 +80,21 @@ Biases are systematic errors in thinking that the auditor usually does not notic
 
 Because these biases are unconscious, telling auditors to "be less biased" does not work. Structure does: brainstorming sessions that invite alternative explanations, assigning someone to argue the opposite view, explicit criteria for decisions, consultation on difficult matters, and review by someone outside the team, such as an engagement quality reviewer.
 
-### Threats
+### Threats {/* #threats */}
 
 The threats described in the [Code of Professional Conduct](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct) erode skepticism as well as independence. A **self-interest threat**, such as heavy fee dependence on Grizzly Industries, makes the team reluctant to raise contentious issues. A **familiarity threat**, such as a long friendship with the CFO, makes management's explanations easier to accept. An **undue influence threat** (other frameworks call it intimidation), such as Ursa Security's CEO hinting that the firm will be replaced, pressures the auditor to back down. A **self-review threat** arises when the firm audits its own earlier work, because people rarely look hard for their own mistakes.
 
-### Incentives and Pressures
+### Incentives and Pressures {/* #incentives-and-pressures */}
 
 Some impediments come from the way audits are run. **Fee pressure** and tight budgets can encourage cutting procedures. **Deadline pressure** can lead to hurried conclusions. The desire to **keep a profitable client** can discourage taking a hard position. None of these is an excuse; the standards require sufficient appropriate evidence regardless of budget.
 
-### Judgment-Making Shortcuts
+### Judgment-Making Shortcuts {/* #judgment-making-shortcuts */}
 
 Under time or cognitive pressure, auditors fall back on mental shortcuts: accepting management's first explanation without corroboration, rolling forward last year's workpapers without asking whether conditions have changed, or assuming this engagement is "just like" another one. The standards push back in a specific way: if the auditor identifies information that is inconsistent with the auditor's final conclusion on a significant matter, the auditor must document how the inconsistency was addressed. That requirement forces the auditor to confront contrary evidence instead of setting it aside.
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key takeaway |
 |---|---|

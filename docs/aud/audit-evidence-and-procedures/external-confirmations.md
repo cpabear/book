@@ -1,12 +1,16 @@
+---
+uid: aud-external-confirmations
+---
+
 # External Confirmations
 
 An **external confirmation** is audit evidence obtained as a direct written response to the auditor from a third party (the **confirming party**), on paper or by electronic or other means. Confirmations are persuasive for two reasons: the information comes from outside the entity, and it travels directly to the auditor, so management has no chance to change it. This chapter covers when confirmations are required (an area where AICPA and PCAOB standards now differ), the forms of confirmation requests, how the auditor keeps control of the process, what to do when management refuses, and how to evaluate exceptions, nonresponses, and incomplete responses. The AICPA standards are AU-C 505 and AU-C 330; the PCAOB standard is AS 2310, *The Auditor's Use of Confirmation*.
 
 ---
 
-## When Confirmations Are Required
+## When Confirmations Are Required {/* #when-confirmations-are-required */}
 
-### Nonissuers: AICPA Standards
+### Nonissuers: AICPA Standards {/* #nonissuers-aicpa-standards */}
 
 The AICPA standards ask the auditor to consider whether to use external confirmations as substantive procedures, and they create a **presumption for accounts receivable**. Under AU-C 330, the auditor should confirm accounts receivable unless one of these exceptions applies:
 
@@ -18,7 +22,7 @@ When the auditor relies on an exception, the reason is documented. The AICPA sta
 
 **SAS 150**, issued in July 2026, amends AU-C 505 and AU-C 330. Among other changes, it adds a requirement to confirm cash held by third parties, sets new conditions for negative confirmations, and recognizes direct access to information held by a knowledgeable external source. It is effective for periods ending on or after December 15, 2028, so under the AICPA's policy for new pronouncements it would not be eligible for testing before January 1, 2029. Until then, the exam tests the current AICPA rules described here.
 
-### Issuers: PCAOB AS 2310
+### Issuers: PCAOB AS 2310 {/* #issuers-pcaob-as-2310 */}
 
 The PCAOB replaced AS 2310 with a new standard for audits of fiscal years ending on or after June 15, 2025. It requires the auditor to:
 
@@ -31,16 +35,16 @@ If the auditor responds to a significant risk involving cash or receivables with
 
 ---
 
-## Forms of Confirmation Requests
+## Forms of Confirmation Requests {/* #forms-of-confirmation-requests */}
 
-### Positive Confirmations
+### Positive Confirmations {/* #positive-confirmations */}
 
 A **positive confirmation** asks the confirming party to respond **in every case**, whether or not it agrees.
 
 - A **blank (open) form** gives no amount and asks the respondent to fill in the balance. It is **more reliable**, because the respondent cannot simply sign next to the auditor's number, but it usually gets **fewer responses** because it takes more effort.
 - A **formatted (closed) form** shows the recorded balance and asks the respondent to agree or describe any difference. It gets more responses, but a busy respondent may sign without checking.
 
-### Negative Confirmations
+### Negative Confirmations {/* #negative-confirmations */}
 
 A **negative confirmation** asks the confirming party to respond **only if it disagrees**. Silence is treated as agreement, which is the weakness: the auditor cannot tell whether a recipient checked the balance and agreed, or never opened the request.
 
@@ -62,7 +66,7 @@ Under PCAOB standards, negative confirmations are never enough on their own.
 
 ---
 
-## What Auditors Commonly Confirm
+## What Auditors Commonly Confirm {/* #what-auditors-commonly-confirm */}
 
 | Account | Confirmed With | Typical Information |
 |---|---|---|
@@ -79,7 +83,7 @@ Letters to the entity's lawyers about litigation are a related form of external 
 
 ---
 
-## Maintaining Control Over the Process
+## Maintaining Control Over the Process {/* #maintaining-control-over-the-process */}
 
 The value of a confirmation depends on management having no opportunity to intercept, alter, or fabricate it. The auditor must therefore **control the process from start to finish**:
 
@@ -89,17 +93,17 @@ The value of a confirmation depends on management having no opportunity to inter
 
 A client who insists on mailing the requests, or a response that arrives at the client's office, undermines the evidence.
 
-### Electronic Confirmations and Intermediaries
+### Electronic Confirmations and Intermediaries {/* #electronic-confirmations-and-intermediaries */}
 
 Most bank confirmations, and many receivable confirmations, now go through **secure electronic platforms** operated by **intermediaries**. These are fast, leave a complete audit trail, and reduce the risk of interception. They do not remove the auditor's responsibility. The auditor evaluates the intermediary's controls over the process (often using its SOC report), how it authenticates respondents, and whether it has any relationship with the entity that could compromise the responses.
 
-### Paper Confirmations
+### Paper Confirmations {/* #paper-confirmations */}
 
 Paper confirmations are still used when respondents are not on an electronic platform. The auditor mails them directly, with return envelopes addressed to the auditor, and is alert to signs that a response was altered or did not come from the expected party.
 
 ---
 
-## When Management Refuses to Allow a Confirmation
+## When Management Refuses to Allow a Confirmation {/* #when-management-refuses-to-allow-a-confirmation */}
 
 Sometimes management asks the auditor not to confirm a particular balance. The auditor must:
 
@@ -113,13 +117,13 @@ If the refusal is **unreasonable**, or alternative procedures cannot provide suf
 
 ---
 
-## Evaluating Responses
+## Evaluating Responses {/* #evaluating-responses */}
 
-### Is the Response Reliable?
+### Is the Response Reliable? {/* #is-the-response-reliable */}
 
 Before relying on a response, the auditor considers whether it really came from the confirming party and reached the auditor directly. A response from an unexpected email address, a reply routed through the client, or signs of alteration call for follow-up, such as contacting the confirming party directly. An **oral** response is not an external confirmation. Restrictive language or a disclaimer in a response may also limit how much the auditor can rely on it.
 
-### Exceptions
+### Exceptions {/* #exceptions */}
 
 An **exception** is a response that differs from the entity's records. Not every exception is a misstatement.
 
@@ -132,7 +136,7 @@ An **exception** is a response that differs from the entity's records. Not every
 
 **Example:** Bear Co.'s auditor sends positive confirmations to 30 customers. Twenty-five agree without exception. Three report payments mailed before year-end that arrived in January, which the auditor verifies in the January cash receipts records. One customer disputes a \$12,000 invoice for goods it returned as defective in November; receiving records show the return arrived but was never recorded, so the auditor proposes a \$12,000 reduction of receivables. The last customer reports owing nothing on a recorded \$45,000 balance, and investigation shows that a sales manager recorded a fictitious sale. That finding triggers expanded fraud procedures.
 
-### Nonresponses
+### Nonresponses {/* #nonresponses */}
 
 When a positive confirmation is not returned, the auditor sends a second request and may contact the respondent. If there is still no response, the auditor performs **alternative procedures**. For receivables, these include:
 
@@ -142,13 +146,13 @@ When a positive confirmation is not returned, the auditor sends a second request
 
 One exception matters. If the auditor has decided that a response to a positive confirmation is **necessary** to obtain sufficient evidence (for example, to confirm the terms of a large, unusual sale), alternative procedures will not provide that evidence. Without the response, the auditor must consider the effect on the audit and the opinion.
 
-### Incomplete Responses
+### Incomplete Responses {/* #incomplete-responses */}
 
 A response that confirms only part of the information, such as some invoices but not others, is followed up with the respondent, and alternative procedures are performed for the unconfirmed portion.
 
 ---
 
-## AICPA and PCAOB Requirements Compared
+## AICPA and PCAOB Requirements Compared {/* #aicpa-and-pcaob-requirements-compared */}
 
 | Topic | PCAOB (AS 2310, issuers) | AICPA (AU-C 505 and AU-C 330, nonissuers) |
 |---|---|---|
@@ -161,7 +165,7 @@ A response that confirms only part of the information, such as some invoices but
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Takeaway |
 |---|---|

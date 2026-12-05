@@ -1,3 +1,7 @@
+---
+uid: tcp-s-corporations
+---
+
 # S Corporations
 
 An S corporation is a corporation that has elected under Subchapter S to be taxed much like a partnership. It files Form 1120-S, generally pays no income tax itself, and passes its income, losses, deductions, and credits through to its shareholders on Schedule K-1. Because the shareholders pay the tax, each one's **basis** decides how much loss can be deducted and whether a distribution is taxable. TCP tests that basis in detail: stock basis and debt basis, the effect of property contributions and distributions, liquidations, and the split of a year's income when a shareholder sells. This chapter follows that order. [Review Exercise: Basis Schedules](./reviewing-basis-schedules.md) then applies these rules to a shareholder's stock and debt basis schedule with errors planted in it.
@@ -6,15 +10,15 @@ The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) made no
 
 ---
 
-## Eligibility in Brief
+## Eligibility in Brief {/* #eligibility-in-brief */}
 
 REG covers the requirements in depth; TCP assumes you know them. A corporation can elect and keep S status only if it is a **domestic** corporation with no more than **100 shareholders** (family members can count as one), only **eligible shareholders** (individuals who are U.S. citizens or residents, estates, certain trusts, and certain tax-exempt organizations, but not partnerships, corporations, or nonresident aliens), and **one class of stock** (differences in voting rights alone are allowed). An S corporation generally must use a calendar year unless it has a business purpose for a fiscal year or makes a §444 election.
 
 ---
 
-## Stock Basis
+## Stock Basis {/* #stock-basis */}
 
-### Adjustments and Their Order
+### Adjustments and Their Order {/* #adjustments-and-their-order */}
 
 A shareholder starts with the stock's cost (or the basis carried over from a §351 contribution) and then adjusts it every year for the shareholder's pro rata share of the corporation's items. The order matters, because basis cannot go below zero:
 
@@ -37,7 +41,7 @@ Putting income before distributions lets current-year income be distributed tax-
 > | Less: charitable contribution (a separately stated deduction) | (\$5,000) |
 > | **Ending stock basis** | **\$82,000** |
 
-### Contributions of Noncash Property
+### Contributions of Noncash Property {/* #contributions-of-noncash-property */}
 
 A shareholder who contributes property to an S corporation follows the same **§351** rules as for a C corporation. If the contributing shareholders have at least 80% control immediately afterward, no gain or loss is recognized, except to the extent of boot.
 
@@ -53,7 +57,7 @@ The corporation's assumption of a liability on the property is treated as money 
 
 ---
 
-## Debt Basis
+## Debt Basis {/* #debt-basis */}
 
 Here S corporations differ sharply from partnerships. A partner's basis includes a share of the partnership's debts. An S corporation shareholder gets **no** basis from the corporation's debts, even debts the shareholder guarantees. The only debt that counts is **debt basis** from loans the shareholder makes **directly** to the corporation.
 
@@ -63,11 +67,11 @@ Here S corporations differ sharply from partnerships. A partner's basis includes
 | **Shareholder lends directly to the corporation** | Creates debt basis equal to the loan |
 | **Shareholder pays on a guarantee** | Creates debt basis only when, and to the extent, the shareholder actually pays |
 
-### Using Debt Basis to Deduct Losses
+### Using Debt Basis to Deduct Losses {/* #using-debt-basis-to-deduct-losses */}
 
 Losses reduce stock basis first. Once stock basis reaches zero, further losses reduce debt basis. Losses beyond both are suspended until basis is restored. (Deductible losses must then also clear the at-risk and passive activity limits.)
 
-### Restoring Debt Basis and Repayments
+### Restoring Debt Basis and Repayments {/* #restoring-debt-basis-and-repayments */}
 
 In a later year, net income restores **debt basis first**, up to its original amount, before increasing stock basis. If the loan is repaid during a year, that year's net income restores debt basis effective immediately before the repayment. If the corporation repays the loan in full while debt basis is still reduced, the shareholder recognizes gain equal to the repayment minus the reduced debt basis. A partial repayment is gain in proportion: each dollar repaid carries the same fraction of gain as the loan as a whole (see REG's [S Corporation](../../reg/taxation-of-entities/s-corporation.md#repayment-of-a-shareholder-loan-with-reduced-basis) chapter). The gain is capital if the loan is evidenced by a note, and ordinary if it is an open account advance.
 
@@ -81,9 +85,9 @@ A guarantee is not an economic outlay. Candidates often add a guaranteed bank lo
 
 ---
 
-## Distributions
+## Distributions {/* #distributions */}
 
-### Cash Distributions
+### Cash Distributions {/* #cash-distributions */}
 
 For most S corporations, distributions are simple: they are tax-free to the extent of stock basis, and any excess is capital gain. The complication arises only when the corporation was once a C corporation and still has **accumulated earnings and profits (AE&P)** from those years. Then distributions come out in this order:
 
@@ -96,13 +100,13 @@ For most S corporations, distributions are simple: they are tax-free to the exte
 
 The order makes sense once you see what each layer represents. AAA is income the shareholders were already taxed on, so it comes out first and tax-free. AE&P was never taxed to the shareholders, so it is a dividend. The corporation can elect to reverse the first two layers; that planning choice is covered in [Tax Planning for S Corporations](../entity-tax-planning/tax-planning-for-s-corporations.md).
 
-### Distributions of Noncash Property
+### Distributions of Noncash Property {/* #distributions-of-noncash-property */}
 
 An S corporation that distributes appreciated property recognizes **gain** as if it sold the property at FMV, just as a C corporation would. The difference is that the gain passes through to the shareholders and increases their stock basis before the distribution reduces it. Loss on depreciated property is **not** recognized. The shareholder's basis in the property is its **FMV**.
 
 > **Example:** Bear Co., an S corporation owned entirely by Jordan, distributes equipment (FMV \$45,000, adjusted basis \$20,000). Jordan's stock basis before the distribution is \$30,000. Bear Co. recognizes a \$25,000 gain (ordinary §1245 recapture, because the drop in basis came from depreciation), which passes through and raises Jordan's basis to \$55,000. The \$45,000 distribution then reduces it to **\$10,000**. Jordan's basis in the equipment is **\$45,000**.
 
-### Liquidating Distributions
+### Liquidating Distributions {/* #liquidating-distributions */}
 
 In a complete liquidation, the S corporation recognizes gain and loss on its assets as if it sold them at FMV (§336). That gain or loss passes through and adjusts stock basis first. Then each shareholder treats the distribution as payment for the stock and recognizes **capital gain or loss** equal to the FMV received minus the adjusted stock basis (§331). The shareholder's basis in the property received is FMV. If the corporation converted from C status within the last 5 years, the built-in gains tax may also apply at the entity level (see [Tax Planning for S Corporations](../entity-tax-planning/tax-planning-for-s-corporations.md)).
 
@@ -110,7 +114,7 @@ In a complete liquidation, the S corporation recognizes gain and loss on its ass
 
 ---
 
-## Allocating Income After a Shareholder Sells
+## Allocating Income After a Shareholder Sells {/* #allocating-income-after-a-shareholder-sells */}
 
 When a shareholder sells stock during the year, the corporation's items are allocated **per share, per day**. The selling shareholder is treated as owning the stock on the day of the sale. If the seller's entire interest ends, the corporation and all affected shareholders can instead elect to **close the books** as of the sale date and allocate actual results to each period.
 
@@ -118,13 +122,13 @@ When a shareholder sells stock during the year, the corporation's items are allo
 
 ---
 
-## Reviewing Stock and Debt Basis Schedules
+## Reviewing Stock and Debt Basis Schedules {/* #reviewing-stock-and-debt-basis-schedules */}
 
 The blueprint also asks you to review a shareholder's stock and debt basis schedules (Form 7203) against the K-1 and the documents behind them: loan notes, contribution records, and the statement of property distributed. Most errors break one of the rules above, such as losses taken before distributions, a guaranteed bank loan counted as debt basis, a property distribution at the corporation's basis instead of FMV, or a beginning debt basis that ignores last year's reduction. [Review Exercise: Basis Schedules](./reviewing-basis-schedules.md) works through a full review, with the corrected Form 7203.
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key rule |
 |---|---|

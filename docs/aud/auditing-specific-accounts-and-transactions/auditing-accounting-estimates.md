@@ -1,10 +1,14 @@
+---
+uid: aud-auditing-accounting-estimates
+---
+
 # Auditing Accounting Estimates
 
 Many amounts in a set of financial statements cannot be measured precisely. Management has to estimate them: the allowance for credit losses, warranty reserves, depreciation, inventory obsolescence, and the fair value of hard-to-price investments. Because an estimate rests on judgment and forecasts, it is a natural place for honest error and for management bias, and the exam expects you to recognize which estimates are risky and how the auditor tests them. This chapter follows the AICPA standard (AU-C 540, as revised by SAS 143) and notes where the PCAOB standard for issuers (AS 2501) takes the same approach. It covers why estimates carry risk, the three ways the auditor responds, how to handle contradictory evidence and specialists, and the signs of management bias.
 
 ---
 
-## Why Estimates Carry Risk
+## Why Estimates Carry Risk {/* #why-estimates-carry-risk */}
 
 AU-C 540 directs the auditor to look at three **inherent risk factors** when assessing an estimate:
 
@@ -25,7 +29,7 @@ Before responding, the auditor learns how management makes each estimate: the me
 
 ---
 
-## Three Ways to Respond
+## Three Ways to Respond {/* #three-ways-to-respond */}
 
 The auditor's further procedures for an estimate use one or more of three approaches. For a high-risk estimate, the auditor often combines them to obtain more persuasive evidence. PCAOB AS 2501 lists the same three for issuers, in its own words: testing the company's process, developing an independent expectation, and evaluating evidence from events or transactions after the measurement date.
 
@@ -35,17 +39,17 @@ The auditor's further procedures for an estimate use one or more of three approa
 
 **3. Develop an auditor's point estimate or range.** The auditor builds an independent estimate and compares it to management's amount. A range must include only amounts that the evidence supports and that the auditor has evaluated as reasonable; a range so wide that it would accept almost any answer is not useful.
 
-### Example: Bear Co.'s Warranty Reserve
+### Example: Bear Co.'s Warranty Reserve {/* #example-bear-cos-warranty-reserve */}
 
 Bear Co. records a warranty reserve of \$500,000. The auditor tests how management made it by tracing the claim rate (2% of units sold) to three years of claim records and recalculating the reserve. Using the same history and industry data, the auditor develops a range of \$480,000 to \$530,000. The auditor also reviews claims paid in January and February, which run at the expected pace. Management's \$500,000 falls inside the auditor's range and is supported by subsequent events, so the auditor concludes the estimate is reasonable.
 
-### When Management's Amount Falls Outside the Range
+### When Management's Amount Falls Outside the Range {/* #when-managements-amount-falls-outside-the-range */}
 
 If management's estimate lies outside the auditor's range, the misstatement is at least the difference between management's amount and the **nearest end** of the range. Suppose Grizzly Industries records an allowance for credit losses of \$400,000 and the auditor's supported range is \$450,000 to \$520,000. The allowance is understated by at least \$50,000 (\$450,000 minus \$400,000), and that amount goes on the summary of misstatements as a judgmental misstatement.
 
 ---
 
-## Contradictory Evidence and Specialists
+## Contradictory Evidence and Specialists {/* #contradictory-evidence-and-specialists */}
 
 The auditor evaluates all the evidence, not just the evidence that supports management. If Polar Inc.'s impairment model assumes 10% annual sales growth, but the board minutes discuss losing the company's largest customer, the minutes contradict a significant assumption. The auditor must resolve that conflict before accepting the estimate, often by asking management to revise the model and then testing the revision.
 
@@ -53,7 +57,7 @@ Complex estimates often involve specialists. When **management** uses a speciali
 
 ---
 
-## Indicators of Management Bias
+## Indicators of Management Bias {/* #indicators-of-management-bias */}
 
 **Management bias** is a lack of neutrality in preparing information. It can exist in an estimate that still falls within a reasonable range, so the auditor looks for patterns across estimates and across years rather than judging each number alone. Common indicators include:
 
@@ -72,7 +76,7 @@ Each estimate can look reasonable on its own while the pattern tells a different
 
 ---
 
-## Concluding on Estimates
+## Concluding on Estimates {/* #concluding-on-estimates */}
 
 At the end, the auditor decides whether each significant estimate and its related disclosures are **reasonable** in the context of the framework or are **misstated**. Disclosures matter as much as the amount: when estimation uncertainty is high, the framework often requires disclosure of the assumptions used and how sensitive the amount is to them. For estimates with lower risk and complexity, less evidence is needed to reach this conclusion, but the auditor still needs enough to support it. The auditor also obtains **written representations** from management that the methods, significant assumptions, and data used in making the estimates are appropriate.
 

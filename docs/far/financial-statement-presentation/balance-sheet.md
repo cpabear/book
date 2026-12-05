@@ -1,3 +1,7 @@
+---
+uid: far-balance-sheet
+---
+
 # Balance Sheet / Statement of Financial Position
 
 The **balance sheet** (also called the **statement of financial position**) reports an entity's **assets**, **liabilities**, and **stockholders' equity** at a specific **point in time**. It is the only primary financial statement that shows a snapshot rather than activity over a period, and it answers a simple question: what does the company own, what does it owe, and what is left for the owners right now?
@@ -10,7 +14,7 @@ Lenders and investors read the balance sheet mainly to judge liquidity and solve
 
 ---
 
-## Classified and Unclassified Balance Sheets
+## Classified and Unclassified Balance Sheets {/* #classified-and-unclassified-balance-sheets */}
 
 A **classified** balance sheet separates assets and liabilities into **current** and **noncurrent** groups. Most commercial and industrial companies use it, and it is the format the exam tests almost exclusively. An **unclassified** balance sheet lists assets and liabilities without that split, usually in order of liquidity. Banks and other financial institutions often use it, because for them the current/noncurrent line is less meaningful.
 
@@ -18,11 +22,11 @@ The dividing line is **one year from the balance sheet date or the operating cyc
 
 ---
 
-## Assets
+## Assets {/* #assets */}
 
 An asset is "a present right of an entity to an economic benefit" (Concepts Statement No. 8, Chapter 4).
 
-### Current Assets
+### Current Assets {/* #current-assets */}
 
 Current assets are expected to be **converted to cash, sold, or consumed within one year** (or the operating cycle, if longer). They are presented in order of **liquidity**:
 
@@ -48,7 +52,7 @@ Bear Co.'s current assets section looks like this:
 
 Cash that is restricted for a long-term purpose is **not** a current asset. A **sinking fund** set aside to retire bonds in five years is a noncurrent investment, even though it holds cash.
 
-### Noncurrent Assets
+### Noncurrent Assets {/* #noncurrent-assets */}
 
 **Investments and funds** include equity method investments, held-to-maturity debt securities, AFS debt securities not expected to be sold within one year, sinking funds, and the cash surrender value of life insurance. Whether an AFS debt security is current depends on when management expects to turn it into cash, by selling it or collecting it at maturity, not on its original term. A 10-year bond that management plans to sell next quarter is current.
 
@@ -67,11 +71,11 @@ Cash that is restricted for a long-term purpose is **not** a current asset. A **
 
 ---
 
-## Liabilities
+## Liabilities {/* #liabilities */}
 
 A liability is "a present obligation of an entity to transfer an economic benefit" (Concepts Statement No. 8, Chapter 4).
 
-### Current Liabilities
+### Current Liabilities {/* #current-liabilities */}
 
 Current liabilities are obligations expected to be settled within **one year** (or the operating cycle, if longer), usually with current assets:
 
@@ -92,7 +96,7 @@ Two classification rules for debt come up often.
 
 **Debt covenant violations.** Long-term debt becomes **current** if the borrower has violated a covenant at the balance sheet date and the violation makes the debt callable by the lender. It stays noncurrent only if the lender waives the right to demand repayment for more than one year from the balance sheet date, or if the agreement gives a grace period and it is probable that the violation will be cured within it.
 
-### Noncurrent Liabilities
+### Noncurrent Liabilities {/* #noncurrent-liabilities */}
 
 Noncurrent liabilities are obligations not due within the next year (or operating cycle, if longer):
 
@@ -107,7 +111,7 @@ The portion of long-term debt or a lease liability that is due within the next y
 
 ---
 
-## Stockholders' Equity
+## Stockholders' Equity {/* #stockholders-equity */}
 
 Stockholders' equity is the residual interest in assets after deducting liabilities. The equity section typically includes:
 
@@ -135,7 +139,7 @@ Treasury stock is subtracted, not added, and the number of shares authorized, is
 
 ---
 
-## Working Capital and the Current Ratio
+## Working Capital and the Current Ratio {/* #working-capital-and-the-current-ratio */}
 
 **Working capital** is current assets minus current liabilities, and the **current ratio** expresses the same relationship as a ratio. Both measure short-term liquidity, which is why classification errors on the balance sheet matter: moving a liability from noncurrent to current lowers both measures and can push a borrower out of compliance with a loan covenant.
 
@@ -147,7 +151,7 @@ Bear Co. has current assets of \$548,000 and current liabilities of \$310,000. I
 
 ---
 
-## Format and Disclosures
+## Format and Disclosures {/* #format-and-disclosures */}
 
 In the **account format**, assets appear on the left and liabilities and equity on the right, mirroring the accounting equation. In the **report format**, the most common in practice, assets come first, followed by liabilities and then equity, from top to bottom.
 
@@ -161,7 +165,7 @@ When a simulation asks you to agree a balance sheet to a trial balance and suppo
 
 ---
 
-## Practice Problem
+## Practice Problem {/* #practice-problem */}
 
 Sloth Security reports the following balances at December 31:
 

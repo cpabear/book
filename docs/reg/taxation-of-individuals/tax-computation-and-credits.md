@@ -1,3 +1,7 @@
+---
+uid: reg-tax-computation-and-credits
+---
+
 # Tax Computation and Credits
 
 Once taxable income is known, two steps remain: compute the tax, then subtract credits. The tax comes from the rate schedule, with lower rates for long-term capital gains and qualified dividends, and with the alternative minimum tax as a backstop. Credits then reduce the tax dollar for dollar, and some of them can produce a refund even when no tax is owed.
@@ -6,9 +10,9 @@ This chapter covers the rate structure, the AMT, and the individual credits the 
 
 ---
 
-## Regular Tax
+## Regular Tax {/* #regular-tax */}
 
-### Ordinary Income Rates
+### Ordinary Income Rates {/* #ordinary-income-rates */}
 
 Ordinary income is taxed under a progressive schedule of seven rates: **10%, 12%, 22%, 24%, 32%, 35%, and 37%**. OBBBA made these rates permanent. The bracket thresholds differ by filing status and are indexed every year, so an exam question supplies the schedule; what you need is the mechanics.
 
@@ -22,7 +26,7 @@ Each rate applies only to the income that falls within its bracket. The **margin
 >
 > The marginal rate is 12%, and the average rate is \$5,152 ÷ \$45,000 = 11.4%.
 
-### Net Capital Gain and Qualified Dividends
+### Net Capital Gain and Qualified Dividends {/* #net-capital-gain-and-qualified-dividends */}
 
 **Net capital gain** (net long-term capital gain minus any net short-term capital loss) and **qualified dividends** are taxed at lower rates. They are stacked on top of ordinary income, so ordinary income fills the lower brackets first.
 
@@ -39,7 +43,7 @@ The 0%, 15%, and 20% rates are statutory, but the breakpoints are indexed. For 2
 
 ---
 
-## Alternative Minimum Tax (AMT)
+## Alternative Minimum Tax (AMT) {/* #alternative-minimum-tax-amt */}
 
 The **alternative minimum tax** is a parallel tax system that keeps taxpayers with large preferences and deductions from paying too little. The taxpayer computes the regular tax and a **tentative minimum tax (TMT)**, and pays the AMT only if the TMT is higher:
 
@@ -63,11 +67,11 @@ OBBBA made the larger exemptions permanent (indexed; \$90,100 single and \$140,2
 
 ---
 
-## Tax Credits
+## Tax Credits {/* #tax-credits */}
 
 A **credit** reduces tax dollar for dollar, so a \$1,000 credit is worth \$1,000 to anyone, while a \$1,000 deduction is worth only \$1,000 times the taxpayer's marginal rate.
 
-### Refundable and Nonrefundable Credits
+### Refundable and Nonrefundable Credits {/* #refundable-and-nonrefundable-credits */}
 
 A **nonrefundable** credit can reduce tax to zero but no further; any excess is lost unless the credit has its own carryforward. A **refundable** credit is paid out even when it exceeds the tax, so it can produce a refund for someone who owes nothing.
 
@@ -82,7 +86,7 @@ A **nonrefundable** credit can reduce tax to zero but no further; any excess is 
 
 Most people receive the premium tax credit in advance, paid to their health insurer, and reconcile it on the return. Starting in 2026, OBBBA requires any excess advance payment to be repaid in full; the old income-based caps on repayment no longer apply.
 
-### Child Tax Credit and Credit for Other Dependents
+### Child Tax Credit and Credit for Other Dependents {/* #child-tax-credit-and-credit-for-other-dependents */}
 
 | Feature | Rule |
 |---|---|
@@ -94,7 +98,7 @@ Most people receive the premium tax credit in advance, paid to their health insu
 
 > **Example:** Jordan and Alex file jointly with MAGI of \$410,000. They have two children under 17 and a dependent 18-year-old in college. Their tentative credit is 2 × \$2,200 + \$500 = \$4,900. MAGI exceeds \$400,000 by \$10,000, so the credit is reduced by 10 × \$50 = \$500. They claim **\$4,400**.
 
-### Child and Dependent Care Credit
+### Child and Dependent Care Credit {/* #child-and-dependent-care-credit */}
 
 This nonrefundable credit covers care for a child under 13, or a disabled spouse or dependent, so that the taxpayer (and spouse) can work or look for work. Eligible expenses are capped at **\$3,000** for one qualifying individual or **\$6,000** for two or more, cannot exceed the earned income of the lower-earning spouse, and are reduced by any excluded employer-provided dependent care assistance.
 
@@ -102,11 +106,11 @@ Starting in 2026, OBBBA raised the credit rate. The rate is **50%** for AGI of \
 
 > **Example:** In 2026, Ellen and Raj file jointly with AGI of \$130,000 and pay \$8,000 for day care for their two young children. Eligible expenses are capped at \$6,000, and their AGI is in the 35% range, so the credit is \$6,000 × 35% = **\$2,100**. If their AGI were \$250,000, the rate would fall to the 20% floor and the credit would be \$1,200.
 
-### Earned Income Credit (EIC)
+### Earned Income Credit (EIC) {/* #earned-income-credit-eic */}
 
 The **earned income credit** is a **refundable** credit for low- and moderate-income workers. Its amount depends on earned income, AGI, filing status, and the number of qualifying children, and every phase-in and phase-out amount is indexed. A taxpayer loses the credit entirely if investment income exceeds an indexed limit. A worker with no qualifying child must be at least 25 and under 65. An MFS filer can claim the credit only if separated from his or her spouse.
 
-### Education Credits
+### Education Credits {/* #education-credits */}
 
 | Feature | American Opportunity (AOTC) | Lifetime Learning (LLC) |
 |---|---|---|
@@ -120,21 +124,21 @@ The **earned income credit** is a **refundable** credit for low- and moderate-in
 
 The phase-out ranges are fixed by statute. Books and supplies count for the AOTC even if they are not bought from the school. Starting in 2026, both credits require the taxpayer's SSN on the return (and the student's name and SSN, if the student is not the taxpayer or spouse). The AOTC has long required the school's employer identification number as well. A missing number is treated as a math error.
 
-### Adoption Credit
+### Adoption Credit {/* #adoption-credit */}
 
 The adoption credit covers qualified adoption expenses up to an indexed maximum per child (\$17,670 for 2026, \$18,250 for 2027), and it phases out over an indexed MAGI range. For a child with special needs, the full credit is allowed whatever the actual expenses. Starting in 2025, up to \$5,000 of the credit is **refundable** (indexed after 2025; \$5,120 for 2026 and \$5,280 for 2027). The rest is nonrefundable and carries forward up to 5 years.
 
-### Energy Credits That Have Ended
+### Energy Credits That Have Ended {/* #energy-credits-that-have-ended */}
 
 OBBBA ended the main individual energy credits early. The energy efficient home improvement credit (§25C) is not available for property placed in service after December 31, 2025, and the residential clean energy credit (§25D, for solar panels and similar systems) is not available for expenditures made after that date. An expenditure is "made" when installation is complete, so a 2025 payment for a system installed in 2026 gets no credit. The new and previously owned clean vehicle credits (§§30D and 25E) are not available for vehicles acquired after September 30, 2025, and the credit for alternative fuel vehicle refueling property (§30C), which covered home electric vehicle chargers, is not available for property placed in service after June 30, 2026.
 
-### A Credit That Starts in 2027
+### A Credit That Starts in 2027 {/* #a-credit-that-starts-in-2027 */}
 
 For tax years ending after 2026, new §25F allows a credit of up to \$1,700 per taxpayer for cash contributions to scholarship granting organizations in states that choose to participate. Under the AICPA's six-month rule, it should become eligible for testing on July 1, 2027.
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Rule |
 |---|---|

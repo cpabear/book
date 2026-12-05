@@ -1,10 +1,14 @@
+---
+uid: aud-litigation-claims-and-assessments
+---
+
 # Litigation, Claims, and Assessments
 
 A pending lawsuit can turn into a large liability or vanish when the case is dismissed, and management is often the party least eager to talk about it. The auditor's task is to find out what litigation, claims, and assessments exist, to evaluate their likely outcome, and to decide whether the financial statements account for and disclose them properly. The governing standards are AU-C 501 for nonissuers and PCAOB AS 2505 for issuers, and they work the same way in substance. This chapter starts with the accounting the auditor is evaluating, then covers the procedures that detect legal matters, the letter of inquiry to the client's lawyers, and the effect on the auditor's report.
 
 ---
 
-## What the Auditor Is Evaluating
+## What the Auditor Is Evaluating {/* #what-the-auditor-is-evaluating */}
 
 Litigation creates a **loss contingency** under ASC 450-20, and the accounting depends on how likely an unfavorable outcome is:
 
@@ -20,7 +24,7 @@ To evaluate this accounting, the auditor needs evidence about three things for e
 
 ---
 
-## Procedures to Detect Litigation
+## Procedures to Detect Litigation {/* #procedures-to-detect-litigation */}
 
 Because management may not volunteer unfavorable legal matters, the auditor combines several procedures:
 
@@ -32,11 +36,11 @@ Because management may not volunteer unfavorable legal matters, the auditor comb
 
 ---
 
-## The Letter of Audit Inquiry
+## The Letter of Audit Inquiry {/* #the-letter-of-audit-inquiry */}
 
 The **letter of audit inquiry** (often called the attorney letter or legal letter) is the auditor's primary means of corroborating management's information. Unless the other procedures show that no actual or potential legal matters exist, the auditor seeks direct communication with each external lawyer the entity consulted about litigation, claims, or assessments. **Management prepares** the letter, on its own letterhead, because the attorney-client relationship belongs to the client. Under AU-C 501 the auditor then sends it; under AS 2505 the auditor asks management to send it. Either way, the letter asks the lawyer to reply **directly to the auditor**, so the response does not pass through management's hands.
 
-### What the Letter Contains
+### What the Letter Contains {/* #what-the-letter-contains */}
 
 A typical inquiry letter includes:
 
@@ -46,19 +50,19 @@ A typical inquiry letter includes:
 - **A request to explain any limitation** on the lawyer's response.
 - **The date as of which the response is effective**, which should be close to the date of the auditor's report. If significant time passes before the report is dated, the auditor obtains an update.
 
-### Limits on the Lawyer's Response
+### Limits on the Lawyer's Response {/* #limits-on-the-lawyers-response */}
 
 Lawyers may limit their responses for legitimate reasons, and not every limit is a problem. A lawyer may respond only about matters to which the lawyer has given substantive attention. The lawyer and auditor may agree on a materiality threshold, so that only matters above a stated amount are covered. A lawyer may also say that a matter's outcome is too uncertain to evaluate. That last case is an **inherent uncertainty**, not a limitation on the audit; the auditor evaluates whether the financial statements disclose it adequately.
 
 When in-house counsel is responsible for the entity's legal matters, the auditor also sends a similar letter of inquiry to in-house counsel. That evidence helps, but it does not replace direct communication with outside counsel. If the auditor learns that the entity has changed law firms or that its lawyer has resigned, the auditor considers asking why, since a lawyer may be required to resign when the client disregards the lawyer's advice on accounting for or disclosing a legal matter. When a matter is complex or management and the lawyer disagree, the auditor may meet with the lawyer, with management's permission and usually with a member of management present.
 
-### Example: Grizzly Industries
+### Example: Grizzly Industries {/* #example-grizzly-industries */}
 
 Grizzly Industries is defending two lawsuits: a patent infringement claim seeking \$2,000,000 and a personal injury claim seeking \$150,000. The lawyer's response assesses the patent claim as **reasonably possible**, with a possible loss of \$500,000 to \$2,000,000, and the injury claim as **probable**, with an estimated loss of \$120,000. The auditor checks that Grizzly has **accrued** \$120,000 for the injury claim and **disclosed** the patent claim and its range in the notes, without an accrual.
 
 ---
 
-## Management's Written Representations
+## Management's Written Representations {/* #managements-written-representations */}
 
 The management representation letter states that management has disclosed all known actual or possible litigation and claims whose effects should be considered in preparing the financial statements, and that they have been accounted for and disclosed in accordance with the framework. The representations **supplement** the lawyer's response; they do not replace it. Management's word and the lawyer's independent corroboration serve different purposes, and the auditor needs both.
 
@@ -66,7 +70,7 @@ The management representation letter states that management has disclosed all kn
 
 ---
 
-## Effect on the Auditor's Report
+## Effect on the Auditor's Report {/* #effect-on-the-auditors-report */}
 
 | Situation | Effect on the report |
 |---|---|
@@ -79,6 +83,6 @@ A significant lawsuit that is properly accounted for and disclosed does not chan
 
 **Example.** Polar Inc. is the subject of a \$50,000,000 government fraud investigation, and its outside counsel refuses to respond to the inquiry letter about it. The auditor cannot obtain sufficient appropriate evidence about the potential liability by other means. Because the possible effect is both material and pervasive, the auditor issues a **disclaimer of opinion**. A smaller matter with a material but not pervasive effect would lead to a qualified opinion instead.
 
-### Issuers
+### Issuers {/* #issuers */}
 
 For issuers, the procedures under AS 2505 are the same, and an integrated audit adds a controls dimension: the auditor tests the company's controls over identifying, evaluating, accruing, and disclosing legal matters, and evaluates whether any deficiency in them is a significant deficiency or material weakness. A large, judgmental litigation reserve is also a common **critical audit matter** in an issuer's report.

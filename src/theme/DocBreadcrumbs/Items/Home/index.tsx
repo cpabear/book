@@ -13,8 +13,16 @@ import styles from "./styles.module.css";
 // default house, and adds the exam section (FAR, AUD, REG, BAR, ISC, TCP) as a
 // second crumb, so a chapter reads "FAR > Special Topics and Transactions >
 // Revenue Recognition (ASC 606)". The section comes from the first item of the
-// page's sidebar, which is the section's index page in sidebars.ts. Docusaurus
-// renders the rest of the breadcrumbs as usual.
+// page's sidebar, which is the section's index page in sidebars.ts. That
+// page's sidebar label spells out the name, as in "Financial Accounting and
+// Reporting (FAR)", so the crumb shows only the abbreviation in parentheses.
+// Docusaurus renders the rest of the breadcrumbs as usual.
+
+// "Financial Accounting and Reporting (FAR)" becomes "FAR". A label without a
+// trailing abbreviation is shown as it is.
+function shortLabel(label: string): string {
+  return /\(([^()]+)\)\s*$/.exec(label)?.[1] ?? label;
+}
 
 function useSectionCrumb(): { label: string; href: string } | null {
   const sidebar = useDocsSidebar();
@@ -23,7 +31,7 @@ function useSectionCrumb(): { label: string; href: string } | null {
   if (!first || first.type !== "link") return null;
   // On the section's own index page, the section is already the current crumb.
   if (breadcrumbs?.[0]?.href === first.href) return null;
-  return { label: first.label, href: first.href };
+  return { label: shortLabel(first.label), href: first.href };
 }
 
 export default function HomeBreadcrumbItem(): React.JSX.Element {

@@ -1,12 +1,16 @@
+---
+uid: reg-determination-of-basis
+---
+
 # Determination of Basis
 
 **Basis** is the taxpayer's investment in an asset for tax purposes. It is the starting point for depreciation while the taxpayer owns the asset and for gain or loss when the taxpayer sells it, so an error in basis carries through every later computation. How basis is determined depends on how the taxpayer acquired the property. This chapter starts with property bought for cash, then covers property received as a gift or inheritance, stock acquired in a wash sale, property converted from personal to business use, and intangible assets such as start-up costs. Along the way it explains the related rule for when a cost must be capitalized into basis rather than deducted.
 
 ---
 
-## Purchased Property
+## Purchased Property {/* #purchased-property */}
 
-### Cost Basis
+### Cost Basis {/* #cost-basis */}
 
 When a taxpayer buys property, basis is its **cost**: the purchase price plus the amounts paid to acquire the asset and get it ready for use. Cost includes:
 
@@ -17,7 +21,7 @@ When a taxpayer buys property, basis is its **cost**: the purchase price plus th
 
 When a taxpayer buys land and a building together, the cost must be **allocated** between them in proportion to their fair market values, because the building can be depreciated and the land cannot.
 
-### Adjusted Basis
+### Adjusted Basis {/* #adjusted-basis */}
 
 Over time, basis changes. Capital improvements increase it, and depreciation, amortization, casualty losses, and Section 179 expensing decrease it:
 
@@ -25,11 +29,11 @@ $$\text{Adjusted Basis} = \text{Cost} + \text{Capital Improvements} - \text{Depr
 
 > **Example:** Bear Co. buys a delivery truck for \$48,000 and pays \$2,000 of sales tax and delivery charges. Its cost basis is \$50,000. Bear Co. elects out of bonus depreciation and depreciates the truck as 5-year MACRS property. After two years it has claimed \$26,000 of depreciation (20% + 32% of \$50,000), so its adjusted basis is \$50,000 - \$26,000 = **\$24,000**.
 
-### Holding Period
+### Holding Period {/* #holding-period */}
 
 For purchased property, the holding period starts the **day after** the acquisition date and includes the day of sale. If Jamie buys stock on March 1, her holding period begins on March 2. The holding period decides whether a later gain or loss is short-term or long-term, as explained in [Gains and Losses](./gains-and-losses.md#holding-period).
 
-### Digital Assets
+### Digital Assets {/* #digital-assets */}
 
 The same cost rule applies to **digital assets** such as cryptocurrency, stablecoins, and NFTs. Basis is generally the amount paid in U.S. dollars, plus fees and commissions. A digital asset received as **income**, such as payment for services or a staking reward, takes a basis equal to the fair market value that was included in income.
 
@@ -39,7 +43,7 @@ When a taxpayer holds units of the same asset bought at different prices, basis 
 
 ---
 
-## Capitalize or Expense?
+## Capitalize or Expense? {/* #capitalize-or-expense */}
 
 A cost that creates or improves an asset is **capitalized**: added to basis and recovered through depreciation or amortization. A cost that only keeps property in its ordinary operating condition is **expensed**: deducted in the current year.
 
@@ -58,11 +62,11 @@ Two simplifying rules let taxpayers deduct small items:
 
 ---
 
-## Gifted Property
+## Gifted Property {/* #gifted-property */}
 
 Property received as a gift generally keeps the donor's basis, but a special rule prevents a donor from passing a built-in **loss** to the donee.
 
-### When FMV Is at Least the Donor's Basis
+### When FMV Is at Least the Donor's Basis {/* #when-fmv-is-at-least-the-donors-basis */}
 
 If the property's **fair market value (FMV)** at the date of the gift equals or exceeds the donor's adjusted basis, the donee simply takes the **donor's adjusted basis** (a **carryover basis**). The donor's holding period **tacks on** to the donee's. If the donor paid gift tax, the donee's basis is increased by the part of the gift tax attributable to the property's appreciation while the donor held it:
 
@@ -70,7 +74,7 @@ $$\text{Basis Increase} = \text{Gift Tax Paid} \times \frac{\text{FMV} - \text{D
 
 The taxable gift is the FMV minus the annual exclusion. For example, a donor gives land with a basis of \$40,000 and an FMV of \$100,000. Assume the taxable gift is \$80,000 and the donor pays \$16,000 of gift tax. The increase is \$16,000 × \$60,000 ÷ \$80,000 = \$12,000, so the donee's basis is \$40,000 + \$12,000 = **\$52,000**.
 
-### When FMV Is Below the Donor's Basis: The Dual Basis Rule
+### When FMV Is Below the Donor's Basis: The Dual Basis Rule {/* #when-fmv-is-below-the-donors-basis-the-dual-basis-rule */}
 
 If the FMV at the date of the gift is **less than** the donor's adjusted basis, the donee's basis depends on the price at which the donee later sells:
 
@@ -90,26 +94,26 @@ The holding period follows the basis used. When the donor's basis is used, the d
 
 ---
 
-## Inherited Property
+## Inherited Property {/* #inherited-property */}
 
-### Basis Is FMV at Death
+### Basis Is FMV at Death {/* #basis-is-fmv-at-death */}
 
 The basis of property acquired from a decedent is generally its **FMV at the date of death**. This differs sharply from the carryover rule for gifts.
 
 - **Step-up:** if the decedent bought property for \$10,000 and it was worth \$50,000 at death, the heir's basis is \$50,000. The \$40,000 of appreciation is never taxed as income.
 - **Step-down:** if the property was worth only \$8,000 at death, the heir's basis is \$8,000. The \$2,000 decline is never deductible by anyone.
 
-### Alternative Valuation Date
+### Alternative Valuation Date {/* #alternative-valuation-date */}
 
 The executor may elect the **alternative valuation date** for the estate, but only if the election reduces **both** the value of the gross estate **and** the estate tax. The election applies to all of the estate's property. Each asset is then valued at the earlier of **6 months after death** or the date it is distributed or sold.
 
 > **Example:** An asset is worth \$100,000 at the date of death and \$90,000 six months later, and it is still in the estate. If the executor validly elects the alternative valuation date, the heir's basis is **\$90,000**.
 
-### Holding Period
+### Holding Period {/* #holding-period-1 */}
 
 Property acquired from a decedent is **always long-term**, however briefly the decedent or the heir held it.
 
-### Income in Respect of a Decedent
+### Income in Respect of a Decedent {/* #income-in-respect-of-a-decedent */}
 
 The FMV rule does not apply to **income in respect of a decedent (IRD)**: amounts the decedent earned or was entitled to but had not yet included in income, such as traditional IRA and 401(k) balances, unpaid wages, and installment sale receivables. The heir takes the decedent's basis (often zero for pre-tax retirement accounts) and reports the income as it is received, with the same character it would have had for the decedent. If the IRD also bore estate tax, the heir may deduct the estate tax attributable to it.
 
@@ -127,7 +131,7 @@ Do not mix up the gift and inheritance rules. A **gift** carries over the donor'
 
 ---
 
-## Stock Acquired in a Wash Sale
+## Stock Acquired in a Wash Sale {/* #stock-acquired-in-a-wash-sale */}
 
 A **wash sale** occurs when a taxpayer sells stock or securities at a loss and buys substantially identical stock or securities within 30 days before or after the sale. The loss is disallowed, but it is not lost: it is **added to the basis** of the replacement shares, and the holding period of the old shares **tacks on** to the new ones. The disallowance rule itself is covered in [Gains and Losses](./gains-and-losses.md#wash-sales).
 
@@ -137,7 +141,7 @@ $$\text{Basis of Replacement Shares} = \text{Cost of Replacement Shares} + \text
 
 ---
 
-## Property Converted from Personal to Business Use
+## Property Converted from Personal to Business Use {/* #property-converted-from-personal-to-business-use */}
 
 When a taxpayer converts personal-use property, such as a home, to business or rental use, the basis rules keep the taxpayer from deducting a decline in value that occurred during personal use. Only the building is depreciable; any land must be separated out.
 
@@ -161,13 +165,13 @@ If the sale price falls between the two figures, there is no gain or loss.
 
 ---
 
-## Intangible Assets
+## Intangible Assets {/* #intangible-assets */}
 
-### Purchased Intangibles
+### Purchased Intangibles {/* #purchased-intangibles */}
 
 A purchased intangible, such as a patent, trademark, customer list, or goodwill, has a basis equal to its **cost**. When intangibles are acquired as part of a business, the purchase price is allocated among the assets acquired, and the amount allocated to each intangible becomes its basis. Most intangibles acquired with a business are **Section 197 intangibles**, amortized over **15 years**, as described in [Cost Recovery](./cost-recovery-depreciation-and-amortization.md#amortization-of-intangibles).
 
-### Organizational and Start-Up Costs
+### Organizational and Start-Up Costs {/* #organizational-and-start-up-costs */}
 
 A new business incurs two kinds of costs before it starts operating. **Organizational costs** are the costs of creating the legal entity. **Start-up costs** are the costs of investigating or getting ready to operate the business before it opens.
 
@@ -191,7 +195,7 @@ Costs of issuing or selling stock or partnership interests, such as underwriting
 >
 > The two categories are never combined: each gets its own \$5,000 deduction and its own \$50,000 phase-out.
 
-### Loan Costs
+### Loan Costs {/* #loan-costs */}
 
 Fees a business pays to obtain a loan, such as points, commitment fees, and legal fees for the loan documents, are capitalized and **amortized over the term of the loan**. If the loan is paid off early, any unamortized balance is deducted then.
 

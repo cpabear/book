@@ -1,22 +1,26 @@
+---
+uid: aud-auditing-debt-and-equity
+---
+
 # Auditing Debt and Equity
 
 Debt and equity transactions are usually few in number but large in amount, and almost all of them are governed by documents: loan agreements, bond indentures, the articles of incorporation, and board resolutions. That makes this part of the audit document-heavy and well suited to confirmation and recalculation. The bigger risks are an unrecorded borrowing, a covenant violation that changes how debt must be classified, and an equity transaction that was never authorized. This chapter covers debt, then equity, and ends with the payroll cycle, which is audited with similar tools.
 
 ---
 
-## Debt
+## Debt {/* #debt */}
 
-### Confirmation and Documents
+### Confirmation and Documents {/* #confirmation-and-documents */}
 
 The auditor confirms debt directly with lenders, bond trustees, and other creditors, asking for the principal outstanding, interest rate, maturity dates, collateral, and any unused lines of credit. Requests go to every lender the client did business with during the year, including those with no recorded balance, because a confirmation from a lender the client "forgot" is one of the few ways to find an **unrecorded borrowing**. The bank confirmation used for cash also reports direct loans.
 
 The auditor reads the loan agreements and bond indentures and traces their key terms to the financial statements: the interest rate, the maturity schedule, the collateral, and the **restrictive covenants**. The board minutes should show authorization for new borrowings, refinancings, and early repayments.
 
-### Recalculation and Cutoff
+### Recalculation and Cutoff {/* #recalculation-and-cutoff */}
 
 Interest expense and the related accrual are tested by recalculation. Bear Co. has a \$2,000,000 term loan at 6%, with interest paid monthly in arrears. The auditor recalculates annual interest expense of \$2,000,000 × 6% = \$120,000 and a year-end accrual of one month's interest, \$120,000 ÷ 12 = \$10,000. For bonds issued at a premium or discount, the auditor recalculates the amortization under the effective interest method and confirms the carrying amount at year-end. Cutoff testing makes sure borrowings and repayments near year-end, and interest through the balance sheet date, are recorded in the right period.
 
-### Covenants and Classification
+### Covenants and Classification {/* #covenants-and-classification */}
 
 A covenant violation can change the balance sheet. When a borrower violates a covenant and the lender can demand repayment, long-term debt generally must be reclassified as **current** unless the lender has waived its right to demand repayment for more than a year from the balance sheet date, or the agreement allows a grace period and it is probable the violation will be cured within it. A violation can also signal liquidity problems that bear on the going concern evaluation (see [Going Concern](../completing-the-audit-and-reporting/going-concern.md)). The auditor recalculates each covenant ratio from the audited figures rather than relying on management's computation.
 
@@ -24,15 +28,15 @@ A covenant violation can change the balance sheet. When a borrower violates a co
 
 ---
 
-## Equity
+## Equity {/* #equity */}
 
-### Authorization and Documents
+### Authorization and Documents {/* #authorization-and-documents */}
 
 Equity transactions require approval by the board or the shareholders, so **board minutes** are a primary source of evidence. They should show the authorization of stock issuances and repurchases, the declaration of dividends, and stock splits. The **articles of incorporation** show the classes of stock, the number of shares authorized, par or stated value, and the rights of each class.
 
 The auditor vouches stock issuances and treasury stock purchases to the board authorization and the cash receipt or payment. If the company uses an independent **transfer agent and registrar**, the auditor confirms the shares authorized, issued, and outstanding (and dividends paid) directly with the agent. That confirmation is strong evidence from an independent party, and it largely replaces detailed testing of the company's own stock records.
 
-### Retained Earnings and Restrictions
+### Retained Earnings and Restrictions {/* #retained-earnings-and-restrictions */}
 
 The auditor analyzes the change in retained earnings: net income or loss, dividends declared, prior period adjustments, and any other direct entries (such as the cumulative effect of adopting a new accounting standard). Any entry other than net income and dividends deserves a close look, because it bypasses the income statement. The auditor also looks for restrictions on retained earnings, such as a loan covenant that limits dividends, and makes sure they are disclosed.
 
@@ -48,7 +52,7 @@ The auditor also reads Cub's loan agreement, which prohibits dividends if retain
 
 ---
 
-## The Payroll Cycle
+## The Payroll Cycle {/* #the-payroll-cycle */}
 
 Payroll is a recurring, high-volume cash disbursement, so it depends on segregation of duties more than on transaction-by-transaction review.
 

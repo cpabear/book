@@ -1,3 +1,7 @@
+---
+uid: bar-government-wide-financial-statements
+---
+
 # Government-Wide Financial Statements
 
 Fund statements tell readers whether a government lived within this year's resources. They do not show whether the government as a whole is better or worse off: they leave out its roads and buildings, its long-term debt, and its pension liability. The **government-wide financial statements**, required by GASB Statement No. 34, fill that gap. They report the whole government, other than its fiduciary activities, on the **economic resources measurement focus** and the **full accrual basis of accounting**, much as a business would.
@@ -6,7 +10,7 @@ The BAR section tests the concepts behind these statements and asks you to prepa
 
 ---
 
-## Overview and Purpose
+## Overview and Purpose {/* #overview-and-purpose */}
 
 | Feature | Government-Wide Statements | Governmental Fund Statements |
 |---|---|---|
@@ -33,7 +37,7 @@ flowchart TD
 
 ---
 
-## Activities Reported
+## Activities Reported {/* #activities-reported */}
 
 The government-wide statements are organized in **columns** by type of activity:
 
@@ -52,7 +56,7 @@ A total column for the entire reporting entity (primary government plus componen
 
 ---
 
-## Measurement Focus and Basis of Accounting
+## Measurement Focus and Basis of Accounting {/* #measurement-focus-and-basis-of-accounting */}
 
 FAR's [Governmental Accounting](../../far/specialized-reporting/governmental-accounting.md) chapter introduces the two measurement focuses and bases of accounting; this section shows what they mean for the government-wide statements. Under the economic resources measurement focus, the statements report all assets and liabilities, current and long-term. Under the full accrual basis, revenues are recognized when earned (or, for nonexchange revenues, when the recognition requirements are met) and expenses when incurred, regardless of when cash changes hands. The differences from the governmental funds are easiest to see transaction by transaction:
 
@@ -72,9 +76,9 @@ The most common exam trap is mixing up modified accrual (fund level) and full ac
 
 ---
 
-## Statement of Net Position
+## Statement of Net Position {/* #statement-of-net-position */}
 
-### Format
+### Format {/* #format */}
 
 GASB encourages the **net position format**:
 
@@ -84,7 +88,7 @@ $$
 
 A balance sheet format (assets plus deferred outflows equal liabilities plus deferred inflows plus net position) is also allowed. Assets and liabilities may be listed in order of liquidity or classified as current and noncurrent. Long-term liabilities show separately the amounts due within one year and the amounts due later.
 
-### Components of Net Position
+### Components of Net Position {/* #components-of-net-position */}
 
 | Component | Definition | Example |
 |---|---|---|
@@ -98,7 +102,7 @@ $$
 
 If bond proceeds have not yet been spent on capital assets, the debt related to them does not reduce net investment in capital assets. Only debt whose proceeds have been spent on capital assets does.
 
-### Example: Bear City Statement of Net Position
+### Example: Bear City Statement of Net Position {/* #example-bear-city-statement-of-net-position */}
 
 | | Governmental Activities | Business-Type Activities | Total |
 |---|---:|---:|---:|
@@ -127,9 +131,9 @@ Notice the **internal balances** line. Amounts owed between governmental and bus
 
 ---
 
-## Statement of Activities
+## Statement of Activities {/* #statement-of-activities */}
 
-### Net (Expense) Revenue Format
+### Net (Expense) Revenue Format {/* #net-expense-revenue-format */}
 
 The statement of activities has a format found nowhere else in accounting. For each function or program, it subtracts the **program revenues** that the function generates from the function's **expenses**, giving its **net (expense) revenue**: the amount that must be covered by taxes and other general revenues. General revenues are then added at the bottom to reach the change in net position.
 
@@ -148,7 +152,7 @@ The statement of activities has a format found nowhere else in accounting. For e
 
 Below the general revenues, the statement reports, in this order: contributions to term and permanent endowments and to permanent fund principal, **transfers** between governmental and business-type activities, and **unusual or infrequent items**. GASB 103 replaced the old categories of special items and extraordinary items with a single category: transactions and events that are **unusual in nature or infrequent in occurrence**. Each such item is shown separately, as the last flow before the change in net position, and its inflows and outflows are not netted. A flood that brings \$2,500,000 of state cleanup grants and \$10,000,000 of cleanup costs, for example, shows both amounts.
 
-### Example: Bear City Statement of Activities
+### Example: Bear City Statement of Activities {/* #example-bear-city-statement-of-activities */}
 
 | Functions/Programs | Expenses | Charges for Services | Operating Grants | Capital Grants | Net (Expense) Revenue |
 |---|---:|---:|---:|---:|---:|
@@ -180,7 +184,7 @@ Below the general revenues, the statement reports, in this order: contributions 
 
 The ending net position ties to the statement of net position. Read the net (expense) revenue column as the burden each function places on general revenues. Negative amounts are functions supported by taxes, which is typical of governmental activities. Positive amounts are self-supporting, which is typical of business-type activities. Bear City had no unusual or infrequent items this year; if it had, they would appear after transfers.
 
-### Interfund Eliminations
+### Interfund Eliminations {/* #interfund-eliminations */}
 
 | Transaction Type | Treatment in the Government-Wide Statements |
 |---|---|
@@ -193,7 +197,7 @@ The ending net position ties to the statement of net position. Read the net (exp
 
 ---
 
-## Example: Preparing Government-Wide Statements from Trial Balances
+## Example: Preparing Government-Wide Statements from Trial Balances {/* #example-preparing-government-wide-statements-from-trial-balances */}
 
 Bear County has the following year-end trial balance for its governmental funds (combined):
 
@@ -221,7 +225,7 @@ Additional information:
 - Accrued interest payable at year-end is \$150,000 (none at the beginning of the year).
 - Property tax revenue is the same on both bases.
 
-### Step 1: Convert to Full Accrual
+### Step 1: Convert to Full Accrual {/* #step-1-convert-to-full-accrual */}
 
 Each adjustment below is a worksheet entry, not an entry in the fund ledgers.
 
@@ -260,7 +264,7 @@ Dr. Interest Expense[x] 150,000
     Cr. Accrued Interest Payable[l] 150,000
 ```
 
-### Step 2: Statement of Activities
+### Step 2: Statement of Activities {/* #step-2-statement-of-activities */}
 
 | Function | Fund Expenditures | Depreciation | Interest Accrual | Expense |
 |---|---:|---:|---:|---:|
@@ -284,7 +288,7 @@ The \$8,000,000 of capital outlay and the \$2,000,000 of principal are gone enti
 
 Beginning net position is the beginning fund balance plus the full accrual items the funds leave out: \$2,800,000 + \$40,000,000 of capital assets - \$20,000,000 of bonds = \$22,800,000.
 
-### Step 3: Statement of Net Position
+### Step 3: Statement of Net Position {/* #step-3-statement-of-net-position */}
 
 | Governmental Activities | Amount |
 |---|---:|

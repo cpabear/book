@@ -1,3 +1,7 @@
+---
+uid: isc-enterprise-and-accounting-information-systems
+---
+
 # Enterprise and Accounting Information Systems
 
 A sale at a modern company does not get typed into a journal. Someone enters an order, and the system takes it from there: it checks credit, reserves inventory, triggers shipping, creates an invoice, and posts revenue, receivables, and cost of goods sold to the general ledger. The systems that do this work are **enterprise resource planning (ERP) systems** and **accounting information systems (AIS)**. Because so much of the accounting happens inside them, a CPA has to understand how they are built, what other systems feed them, and which controls keep their processing complete and accurate.
@@ -6,7 +10,7 @@ This chapter describes ERP systems and the business processes an AIS supports, t
 
 ---
 
-## Enterprise Resource Planning (ERP) Systems
+## Enterprise Resource Planning (ERP) Systems {/* #enterprise-resource-planning-erp-systems */}
 
 An **ERP system** is an integrated software platform that runs an organization's core business processes from one shared database. Instead of separate programs for finance, purchasing, sales, and human resources, each with its own copy of the data, the ERP system's modules all read from and write to the same records.
 
@@ -36,7 +40,7 @@ Integration cuts both ways, though. If the sales module lets a clerk override pr
 
 ---
 
-## Accounting Information Systems (AIS)
+## Accounting Information Systems (AIS) {/* #accounting-information-systems-ais */}
 
 An **accounting information system (AIS)** is the part of an organization's information system that collects, records, stores, and processes financial data to produce information for decision makers. An AIS may be a set of modules within an ERP system or a standalone application. The blueprint lists the key business processes an AIS supports:
 
@@ -54,13 +58,13 @@ An **accounting information system (AIS)** is the part of an organization's info
 
 ---
 
-## Systems That Interact with ERP and AIS
+## Systems That Interact with ERP and AIS {/* #systems-that-interact-with-erp-and-ais */}
 
 An ERP system rarely works alone. It receives orders from e-commerce sites, sends payment files to banks, exchanges documents with customers and suppliers, sends data to payroll providers and data warehouses, and in some industries reads from or writes to a blockchain. The blueprint asks you to **recognize** these other systems, and it names two: electronic data interchange and blockchain.
 
 Every one of these connections is an **interface**, and interfaces are control points. Data must arrive complete, accurate, and authorized, and it must not be duplicated or lost on the way. Typical interface controls include record counts and control totals compared on both sides, edit checks on incoming data, error queues that someone reviews, and reconciliations between the two systems.
 
-### Electronic Data Interchange (EDI)
+### Electronic Data Interchange (EDI) {/* #electronic-data-interchange-edi */}
 
 **Electronic data interchange (EDI)** is the computer-to-computer exchange of business documents, such as purchase orders, invoices, shipping notices, and payment remittances, between trading partners in a standard format. Because the format is standard, the receiving system can process the document without anyone re-entering it. Partners connect directly over the internet or through a third-party network provider called a **value-added network (VAN)**, which receives, stores, and forwards each partner's documents.
 
@@ -68,7 +72,7 @@ EDI speeds up the order-to-cash (selling and collecting) and purchase-to-pay (bu
 
 **Example:** **Polar Inc.** sends purchase orders to **Bear Co.** by EDI, and each order automatically becomes a sales order in Bear Co.'s ERP system. Bear Co.'s system checks every incoming order against its customer master file and approved price list, sends Polar Inc. an acknowledgment, and compares the day's count of orders received with the count Polar Inc. reports sending.
 
-### Blockchain
+### Blockchain {/* #blockchain */}
 
 A **blockchain** is a ledger that is shared across a network of participants (called nodes) instead of being held by one party. New transactions are grouped into blocks. Each block carries a cryptographic hash (a digital fingerprint) of the block before it, so changing an old record would break the chain and be obvious to everyone. The participants follow a **consensus mechanism**, a set of rules for agreeing which new blocks are valid. Public blockchains let anyone participate; private or permissioned blockchains limit participation to approved members. Many blockchains also run **smart contracts**, programs that execute automatically when specified conditions are met, such as releasing a payment when a shipment is recorded.
 
@@ -82,7 +86,7 @@ The 2026 Blueprint also asked candidates to explain how the COSO internal contro
 
 ---
 
-## Controls Over Processing Integrity
+## Controls Over Processing Integrity {/* #controls-over-processing-integrity */}
 
 **Processing integrity** means that system processing is complete, valid, accurate, timely, and authorized to meet the entity's objectives. It is one of the five Trust Services categories, so it can be the subject of a SOC 2® engagement as well as an everyday control concern.
 
@@ -107,7 +111,7 @@ Input validation deserves special attention because errors are cheapest to stop 
 
 A **hash total** is the sum of a field that has no meaning as a total, such as vendor or employee numbers. Nobody uses the figure itself; it exists only so that a record added, dropped, or altered between two points changes the total and shows up.
 
-### Processing Integrity in a SOC 2® Engagement
+### Processing Integrity in a SOC 2® Engagement {/* #processing-integrity-in-a-soc-2-engagement */}
 
 In a SOC 2® engagement that includes processing integrity, the service auditor evaluates the service organization's controls against five additional criteria, on top of the common criteria that apply to every SOC 2® engagement:
 
@@ -123,13 +127,13 @@ The input, processing, and output controls above are the controls a service audi
 
 ---
 
-## Reconciling Actual Processes to Documented Procedures
+## Reconciling Actual Processes to Documented Procedures {/* #reconciling-actual-processes-to-documented-procedures */}
 
 Organizations document their processes as **flowcharts**, **business process diagrams** (often in the standard Business Process Model and Notation, BPMN), and **narratives** that describe the steps, controls, and people in words, and the blueprint asks you to reconcile what actually happens in a key process to what that documentation says. The tool is a **walkthrough**: trace a transaction from initiation through processing, recording, and reporting, and compare each observed step, document, person, and tool with the documentation. Each difference is then sorted as out-of-date documentation, an inefficient step, a control missing from the design, or a documented control that was not performed (a deviation), and a walkthrough shows only that a control is implemented, not that it operated throughout a period. The [Business Process Models](../data-management/business-process-models.md#reconciling-the-observed-process-to-the-documented-process) chapter explains the method and works a full purchase-to-pay case.
 
 ---
 
-## Improving the Performance of an AIS
+## Improving the Performance of an AIS {/* #improving-the-performance-of-an-ais */}
 
 The blueprint also asks you to determine changes that would improve how an AIS performs. Three are named.
 
@@ -145,7 +149,7 @@ Often the cheapest improvement is none of these: removing a step that adds nothi
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Takeaway |
 |---|---|
@@ -159,7 +163,7 @@ Often the cheapest improvement is none of these: removing a step that adds nothi
 
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 1. **Bear Co.**'s ERP system accepted a sales order for a product that had been discontinued and removed from the product master file. What input control is missing?
 

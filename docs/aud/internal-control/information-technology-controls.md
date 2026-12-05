@@ -1,3 +1,7 @@
+---
+uid: aud-information-technology-controls
+---
+
 # Information Technology Controls
 
 Almost every transaction an auditor tests today was initiated, recorded, or processed by a computer system. That is good news for consistency (a system performs the same calculation the same way every time) and a source of risk (a single unauthorized change can corrupt thousands of transactions without anyone noticing). The auditor therefore has to understand the entity's **IT environment** and the **controls** over it, both to assess risk and to decide whether the system's output can be trusted. This chapter explains the IT environment, the difference between general IT controls and application controls, the main categories of each, automated and manual controls, spreadsheets and other end-user tools, artificial intelligence, cybersecurity, and how all of this shapes the audit approach.
@@ -6,7 +10,7 @@ For nonissuers, AU-C 315 (as revised by **SAS 145**) sets the requirements; for 
 
 ---
 
-## The IT Environment
+## The IT Environment {/* #the-it-environment */}
 
 The **IT environment** consists of the entity's IT applications and the supporting IT infrastructure, together with the IT processes and personnel involved in managing them. In practice that includes:
 
@@ -22,7 +26,7 @@ When an application or its infrastructure is run by an outside provider, such as
 
 ---
 
-## General IT Controls and Application Controls
+## General IT Controls and Application Controls {/* #general-it-controls-and-application-controls */}
 
 IT controls fall into two broad categories. General IT controls are also called **IT general controls (ITGCs)**, the term the blueprint uses; the two names mean the same thing.
 
@@ -37,23 +41,23 @@ GITCs are the foundation for application controls. An automated control can be t
 
 ---
 
-## General IT Controls
+## General IT Controls {/* #general-it-controls */}
 
 GITCs are organized around the three IT processes.
 
-### Managing Access
+### Managing Access {/* #managing-access */}
 
 Access controls restrict who can use systems and data and what they can do. **Logical access** controls protect software and data through user authentication (passwords, multi-factor authentication), role-based permissions, and restrictions on direct access to databases. **Physical access** controls protect the hardware through locked server rooms, badge readers, and cameras.
 
 Effective access management rests on a few principles: **least privilege** (users receive only the access their job requires), **segregation of incompatible access** (the same user cannot, for example, both create vendors and approve payments), careful control of **privileged** or administrator access, prompt **removal of access** when employees leave or change jobs, and **periodic reviews** in which managers confirm that each user's access is still appropriate.
 
-### Managing Program and Other Changes
+### Managing Program and Other Changes {/* #managing-program-and-other-changes */}
 
 Change management controls make sure that changes to applications, databases, and infrastructure are authorized, tested, approved, and documented before they reach the live (production) environment. Key elements are formal change requests, testing in a separate environment, approval by both IT and the business owner, separation of the development, testing, and production environments, and a rule that the person who wrote a change is not the person who moves it into production. The same discipline applies to developing or acquiring a new system and to converting data from an old system to a new one.
 
 **Example:** Grizzly Industries requires every change to its revenue module to go through a written change request, testing in a separate environment, sign-off by the IT manager and the controller, and migration to production by a different IT staff member, with each step recorded in a change log.
 
-### Managing IT Operations
+### Managing IT Operations {/* #managing-it-operations */}
 
 IT operations controls keep systems running as intended day to day: **job scheduling** so that batch processes run on time and in the right order, **monitoring** that alerts staff to failures, **backup and recovery** procedures that are periodically tested, and **incident management** for identifying and resolving problems.
 
@@ -61,7 +65,7 @@ IT operations controls keep systems running as intended day to day: **job schedu
 
 ---
 
-## Application Controls
+## Application Controls {/* #application-controls */}
 
 Application controls operate at the transaction level and are usually grouped by the stage of processing they address.
 
@@ -83,7 +87,7 @@ Application controls operate at the transaction level and are usually grouped by
 
 ---
 
-## Automated and Manual Controls
+## Automated and Manual Controls {/* #automated-and-manual-controls */}
 
 | Characteristic | Automated controls | Manual controls |
 |---|---|---|
@@ -99,7 +103,7 @@ Manual controls depend on IT more often than they seem to. A manager who reviews
 
 ---
 
-## Spreadsheets and Other End-User Computing
+## Spreadsheets and Other End-User Computing {/* #spreadsheets-and-other-end-user-computing */}
 
 **End-user computing** refers to spreadsheets, small databases, scripts, and similar tools that business users build and maintain outside the formal IT environment. They are common in exactly the places auditors care about, such as calculating reserves, allocations, and fair values. Because they usually sit outside IT's change management and access controls, they carry familiar risks: formulas changed without review, files on shared drives that anyone can edit, several versions in circulation, logic that was never tested, and no record of who changed what.
 
@@ -107,7 +111,7 @@ Manual controls depend on IT more often than they seem to. A manager who reviews
 
 ---
 
-## Artificial Intelligence and Other Emerging Technologies
+## Artificial Intelligence and Other Emerging Technologies {/* #artificial-intelligence-and-other-emerging-technologies */}
 
 The blueprint lists an entity's **adoption and use of technologies, including artificial intelligence**, among the factors that affect the risk of material misstatement. An entity might use AI to code vendor invoices to accounts, match customer payments to open invoices, flag unusual transactions, or help develop estimates. For the auditor, an AI tool is another IT application, and the same questions apply: What does it do in the financial reporting process? What could go wrong? Which controls address it?
 
@@ -115,7 +119,7 @@ The risks have some distinctive features. Outputs depend on the **quality and co
 
 ---
 
-## Cybersecurity
+## Cybersecurity {/* #cybersecurity */}
 
 Cyber incidents such as data breaches, ransomware, and unauthorized access can affect the financial statements directly. Financial data can be lost or corrupted, unauthorized transactions can be processed, operations can be disrupted (affecting the completeness of recorded transactions), and the entity may face losses, contingent liabilities, and disclosure obligations. The auditor considers whether the entity has assessed its cybersecurity risks, how its access and network controls protect financial systems, whether any significant incidents occurred during the period, and how they were reflected in the financial statements.
 
@@ -123,7 +127,7 @@ Cyber incidents such as data breaches, ransomware, and unauthorized access can a
 
 ---
 
-## How IT Controls Affect the Audit
+## How IT Controls Affect the Audit {/* #how-it-controls-affect-the-audit */}
 
 | IT control environment | Effect on the audit |
 |---|---|

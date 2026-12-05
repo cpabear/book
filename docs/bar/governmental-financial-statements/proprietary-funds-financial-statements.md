@@ -1,3 +1,7 @@
+---
+uid: bar-proprietary-funds-financial-statements
+---
+
 # Proprietary Funds Financial Statements
 
 Some government activities run like businesses. A water utility bills customers for what they use, a parking garage charges by the hour, and a central motor pool bills other departments for vehicles. Governments account for these activities in **proprietary funds**, which use the same **economic resources measurement focus** and **accrual basis** as a commercial enterprise. Proprietary fund statements therefore report capital assets, depreciation, and long-term debt directly, with no conversion needed. (FAR's [Governmental Accounting](../../far/specialized-reporting/governmental-accounting.md) chapter introduces the fund types and measurement focuses that this chapter builds on.)
@@ -6,7 +10,7 @@ The BAR blueprint expects you to recall the basic concepts of proprietary funds 
 
 ---
 
-## Enterprise Funds and Internal Service Funds
+## Enterprise Funds and Internal Service Funds {/* #enterprise-funds-and-internal-service-funds */}
 
 The two proprietary fund types differ in who the customer is.
 
@@ -35,7 +39,7 @@ Enterprise funds are subject to the **major fund** test. A fund is major if its 
 
 ---
 
-## Measurement Focus and the Three Statements
+## Measurement Focus and the Three Statements {/* #measurement-focus-and-the-three-statements */}
 
 Because proprietary funds use the economic resources focus and accrual basis, they record **expenses**, not expenditures. A proprietary fund records depreciation, capitalizes the equipment it buys, and reports the bonds it issues as liabilities. If you see "expenditures" on a proprietary fund statement, something is wrong.
 
@@ -49,7 +53,7 @@ The rest of this chapter prepares all three for the **Bear City Water Utility Fu
 
 ---
 
-## Statement of Net Position
+## Statement of Net Position {/* #statement-of-net-position */}
 
 The statement of net position must use a **classified** format, separating current from noncurrent assets and liabilities. (The government-wide statement of net position may instead list them in order of liquidity, but proprietary funds do not have that choice.) Net position is the residual:
 
@@ -93,11 +97,11 @@ Net investment in capital assets is the \$18,600,000 of net capital assets less 
 
 ---
 
-## Statement of Revenues, Expenses, and Changes in Fund Net Position
+## Statement of Revenues, Expenses, and Changes in Fund Net Position {/* #statement-of-revenues-expenses-and-changes-in-fund-net-position */}
 
 This statement separates the fund's day-to-day business from everything else. Before GASB 103, each government wrote its own policy for what counted as "operating," so similar utilities classified items differently. GASB 103 replaced those policies with a definition.
 
-### Operating and Nonoperating Items Under GASB 103
+### Operating and Nonoperating Items Under GASB 103 {/* #operating-and-nonoperating-items-under-gasb-103 */}
 
 GASB 103 defines **nonoperating** revenues and expenses as a closed list of five categories:
 
@@ -113,7 +117,7 @@ There is one exception. An item that would normally be nonoperating is operating
 
 **Subsidies** get special attention. A subsidy is (a) resources received from another party or fund that does not get goods or services in return, and that keep the fund's fees lower than they would otherwise be; (b) resources the fund provides to another party or fund that does not provide goods or services in return, and that the fund recovers through its pricing; or (c) **all other transfers**. Subsidies for operations are reported as **noncapital subsidies**, followed by a new required subtotal: **operating income (loss) and noncapital subsidies**. Capital contributions (such as capital grants and developer contributions) and transfers restricted for capital assets are reported with the other nonoperating revenues and expenses.
 
-### The Required Format
+### The Required Format {/* #the-required-format */}
 
 GASB 103 prescribes this order:
 
@@ -138,7 +142,7 @@ Older materials show "income before contributions, transfers, and special and ex
 
 :::
 
-### Example
+### Example {/* #example */}
 
 During 20X5 the water utility transferred \$150,000 to the General Fund (a payment in lieu of taxes) and received \$600,000 of capital grants for a new main.
 
@@ -176,7 +180,7 @@ Two classifications are worth a second look. **Interest expense** on the revenue
 
 ---
 
-## Statement of Cash Flows
+## Statement of Cash Flows {/* #statement-of-cash-flows */}
 
 Proprietary funds are the only funds that present a statement of cash flows. It differs from a FASB statement of cash flows in two ways: the **direct method** is required, and cash flows are sorted into **four** categories instead of three.
 
@@ -197,7 +201,7 @@ The four categories move several items to different places than FASB uses. Most 
 | Purchase of capital assets | Capital and related financing | Investing |
 | Operating grants received | Noncapital financing | Generally operating |
 
-### Example
+### Example {/* #example-1 */}
 
 **Bear City Water Utility Fund: Statement of Cash Flows, Year Ended December 31, 20X5**
 
@@ -227,7 +231,7 @@ The four categories move several items to different places than FASB uses. Most 
 
 The ending cash ties to the statement of net position. Significant noncash investing, capital, and financing activities, such as capital assets contributed by developers or acquired through a lease, are disclosed in a separate schedule rather than in the body of the statement.
 
-### Reconciliation of Operating Income to Operating Cash Flows
+### Reconciliation of Operating Income to Operating Cash Flows {/* #reconciliation-of-operating-income-to-operating-cash-flows */}
 
 Even though the body uses the direct method, GASB also requires a reconciliation of **operating income** to net cash from operating activities. In effect you prepare both methods: direct in the statement, indirect in the schedule. Note that the reconciliation starts from operating income, not from the change in net position.
 
@@ -246,7 +250,7 @@ The direct-method lines come from the same changes. Customers paid \$8,540,000 o
 
 ---
 
-## Journal Entries
+## Journal Entries {/* #journal-entries */}
 
 Proprietary fund entries look like business entries. A few typical ones for Bear City:
 
@@ -282,7 +286,7 @@ Cr. Charges for Services[r] 45,000
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Proprietary funds | Governmental funds |
 |---|---|---|
@@ -295,7 +299,7 @@ Cr. Charges for Services[r] 45,000
 
 ---
 
-## Practice Checkpoint
+## Practice Checkpoint {/* #practice-checkpoint */}
 
 1. What three criteria make an enterprise fund mandatory?
 2. Under GASB 103, what are the five categories of nonoperating revenues and expenses?

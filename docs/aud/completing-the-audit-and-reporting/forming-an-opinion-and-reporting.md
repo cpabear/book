@@ -1,10 +1,14 @@
+---
+uid: aud-forming-an-opinion-and-reporting
+---
+
 # Forming an Opinion and Reporting
 
 Everything in the audit, from planning to the last confirmation reply, leads to one decision: do the financial statements present fairly, in all material respects, in accordance with the applicable financial reporting framework? This chapter explains how the auditor makes that decision. It covers the two sets of standards, what an audit can and cannot promise, the general requirements that apply to every audit, the factors the auditor weighs in forming the opinion, and two reporting situations that call for special care: different opinions on different statements, and group audits that involve other auditors. The wording of the report itself is covered in [Audit Reports: Unmodified and Modified Opinions](./audit-reports-unmodified-and-modified-opinions.md).
 
 ---
 
-## Two Sets of Standards
+## Two Sets of Standards {/* #two-sets-of-standards */}
 
 | Client | Standard setter | Standards |
 |---|---|---|
@@ -17,7 +21,7 @@ The SASs are largely converged with the International Standards on Auditing. The
 
 ---
 
-## Purpose and Limits of an Audit
+## Purpose and Limits of an Audit {/* #purpose-and-limits-of-an-audit */}
 
 The purpose of an audit is to **increase the confidence** that intended users can place in the financial statements, by expressing an opinion on whether they are fairly presented. The opinion addresses fair presentation, not perfect accuracy. It does not promise that the entity will survive or that management is running the business well.
 
@@ -31,7 +35,7 @@ Because of these limitations, an audit performed properly can still miss a mater
 
 ---
 
-## General Requirements of Every Audit
+## General Requirements of Every Audit {/* #general-requirements-of-every-audit */}
 
 AU-C 200 sets out requirements that apply throughout every GAAS audit. The PCAOB's general standard, AS 1000, sets similar requirements for issuer audits. A convenient memory aid is **SEJEC**:
 
@@ -47,7 +51,7 @@ The [professional skepticism and judgment](../ethics-professional-responsibiliti
 
 ---
 
-## Factors the Auditor Considers in Forming the Opinion
+## Factors the Auditor Considers in Forming the Opinion {/* #factors-the-auditor-considers-in-forming-the-opinion */}
 
 Near the end of the audit, the auditor steps back and asks whether the work done supports a conclusion. The main factors are:
 
@@ -63,7 +67,7 @@ If the auditor concludes that the statements are fairly presented and the eviden
 
 ---
 
-## Different Opinions on Different Statements
+## Different Opinions on Different Statements {/* #different-opinions-on-different-statements */}
 
 The auditor's report covers each statement presented, and the opinion need not be the same for all of them. The most common case arises in a first-year audit. If the auditor cannot obtain sufficient evidence about **opening inventory**, the ending balance sheet may still be fully supported, but cost of sales, net income, and cash flows from operations depend on the unverified opening amount. The auditor may then issue an unmodified opinion on the balance sheet and a qualified opinion or disclaimer on the statements of income, retained earnings, and cash flows.
 
@@ -71,7 +75,7 @@ What is not allowed is a **piecemeal opinion**. When the auditor expresses an ad
 
 ---
 
-## Group Audits and Other Auditors
+## Group Audits and Other Auditors {/* #group-audits-and-other-auditors */}
 
 Many entities prepare **group financial statements** that combine a parent with subsidiaries, divisions, or other **components**, and some components are audited by other firms. The standards for nonissuers changed with SAS 149, which revised AU-C 600 for audits of group financial statements for periods ending on or after December 15, 2026.
 
@@ -81,7 +85,7 @@ SAS 149 is eligible for testing starting January 1, 2027. Candidates testing in 
 
 :::
 
-### Nonissuers Under SAS 149
+### Nonissuers Under SAS 149 {/* #nonissuers-under-sas-149 */}
 
 The **group engagement partner** is responsible for the group audit and for the auditor's report on the group financial statements. SAS 149 takes a **risk-based approach**: instead of classifying components as "significant," the group auditor identifies and assesses the risks of material misstatement of the group financial statements and decides where audit work is needed to respond to them. To address **aggregation risk** (small misstatements at several components adding up to a material amount for the group), the group auditor sets **component performance materiality** lower than group performance materiality.
 
@@ -93,12 +97,12 @@ The group auditor then decides how to treat the work of another firm's auditors.
 
 **Example.** Grizzly Industries owns Sloth Security, which another firm audits. If the group auditor involves Sloth's auditors in the group audit, directing their work, setting component performance materiality, and reviewing their documentation, the group report makes no mention of them. If the group auditor instead relies on the other firm's separate audit report on Sloth, the group report refers to that audit and states the share of consolidated total assets and revenues that Sloth represents.
 
-### Issuers
+### Issuers {/* #issuers */}
 
 For issuer audits, PCAOB AS 1201 governs how the **lead auditor** plans and supervises the work of other auditors whose work it uses without making reference. AS 1206, effective for fiscal years ending on or after December 15, 2024, governs **dividing responsibility** with a referred-to auditor: the lead auditor's report states the division of responsibility and the magnitude of the portion audited by the referred-to auditor.
 
 ---
 
-## Related Reporting Topics
+## Related Reporting Topics {/* #related-reporting-topics */}
 
 Several reporting situations have their own chapters. Comparative financial statements, changes in auditors, and reports by predecessor auditors are covered in [Comparative Statements and Consistency](./comparative-statements-and-consistency.md). Emphasis-of-matter and other-matter paragraphs are covered in [Emphasis of Matter and Other Matter Paragraphs](./emphasis-of-matter-and-other-matter-paragraphs.md). Reports on cash, tax, regulatory, and contractual basis financial statements are covered in [Special-Purpose Frameworks](./special-purpose-frameworks.md).

@@ -1,3 +1,7 @@
+---
+uid: bar-capital-assets-and-infrastructure
+---
+
 # Capital Assets and Infrastructure Assets
 
 A city's largest resources are usually things it cannot easily sell: roads, bridges, water mains, fire stations, and the land under them. These are its **capital assets**, and **infrastructure** (long-lived assets that are stationary and can be preserved far longer than most assets, such as roads and sewer systems) is often the biggest share. How a government reports them depends on which statements you are looking at. The government-wide and proprietary fund statements capitalize and depreciate them, while the governmental funds treat their purchase as spending.
@@ -6,7 +10,7 @@ The BAR blueprint asks you to identify the capital assets reported in the govern
 
 ---
 
-## What Counts as a Capital Asset
+## What Counts as a Capital Asset {/* #what-counts-as-a-capital-asset */}
 
 Capital assets are tangible and intangible assets used in operations with initial useful lives extending beyond one reporting period. Each government sets a **capitalization threshold** (for example, \$5,000 per item) below which purchases are simply expensed.
 
@@ -25,7 +29,7 @@ Capital assets are tangible and intangible assets used in operations with initia
 
 ---
 
-## Where Capital Assets Are Reported
+## Where Capital Assets Are Reported {/* #where-capital-assets-are-reported */}
 
 | Reporting level | Capital assets reported? | Depreciation reported? |
 |---|---|---|
@@ -38,7 +42,7 @@ When a governmental fund (the General Fund or a capital projects fund) buys a ca
 
 ---
 
-## Initial Measurement
+## Initial Measurement {/* #initial-measurement */}
 
 Capital assets are recorded at **historical cost**, including the charges needed to place the asset into its intended location and condition, such as freight, site preparation, and professional fees. Donated capital assets, and assets received in a service concession arrangement, are recorded at **acquisition value**: the price that would be paid to acquire an asset with equivalent service potential on the acquisition date (an entry price, not fair value).
 
@@ -48,7 +52,7 @@ Under **GASB 89**, interest incurred during construction is **not** capitalized.
 
 :::
 
-### Example: Purchase of Equipment
+### Example: Purchase of Equipment {/* #example-purchase-of-equipment */}
 
 Bear City buys a fire truck for \$650,000 cash, paid from the General Fund. In the General Fund, the purchase is an expenditure:
 
@@ -64,7 +68,7 @@ Dr. Machinery and Equipment[a] 650,000
 Cr. Cash[a] 650,000
 ```
 
-### Example: Donated Land
+### Example: Donated Land {/* #example-donated-land */}
 
 A developer donates land for a city park. The land's acquisition value is \$1,200,000. In the government-wide statements, the donation is program revenue (capital grants and contributions) of the culture and recreation function:
 
@@ -77,7 +81,7 @@ No entry is made in the governmental funds, because no financial resources were 
 
 ---
 
-## Depreciation
+## Depreciation {/* #depreciation */}
 
 Capital assets with finite useful lives are depreciated, and intangible assets (including lease assets) are amortized, in the government-wide and proprietary fund statements. Any systematic and rational method may be used; straight-line is the most common.
 
@@ -100,7 +104,7 @@ In the statement of activities, depreciation is charged to the **function** that
 
 ---
 
-## Construction in Progress
+## Construction in Progress {/* #construction-in-progress */}
 
 Costs of a project that is not finished accumulate in **construction in progress (CIP)**, which is not depreciated. When the project is placed in service, CIP is reclassified to the proper asset class and depreciation begins.
 
@@ -126,7 +130,7 @@ Cr. Construction in Progress[a] 6,000,000
 
 ---
 
-## Leases (GASB 87)
+## Leases (GASB 87) {/* #leases-gasb-87 */}
 
 A government that leases an asset as lessee recognizes a **lease liability** and an intangible right-to-use **lease asset** at the start of the lease. GASB uses the term "lease asset" rather than FASB's "right-of-use asset," and it has a single lessee model: there is no operating and finance lease split. Short-term leases (a maximum possible term of 12 months or less) are exempt.
 
@@ -154,7 +158,7 @@ If the lease is paid from a governmental fund, the fund records the lease at com
 
 ---
 
-## Calculating Net Capital Assets
+## Calculating Net Capital Assets {/* #calculating-net-capital-assets */}
 
 Net capital assets are historical cost less accumulated depreciation and amortization:
 
@@ -183,7 +187,7 @@ When computing net capital assets, include every class: land and CIP (which have
 
 ---
 
-## Infrastructure and the Modified Approach
+## Infrastructure and the Modified Approach {/* #infrastructure-and-the-modified-approach */}
 
 GASB 34 offers an alternative to depreciation for **eligible infrastructure assets** that are part of a network or subsystem. Under the **modified approach**, the government does not depreciate the network. It expenses the costs of preserving it instead, on the theory that a road kept in the same condition year after year has not been "used up."
 
@@ -202,7 +206,7 @@ If the requirements stop being met, the government begins depreciating the netwo
 
 ---
 
-## Impairment
+## Impairment {/* #impairment */}
 
 GASB 42 requires a government to evaluate capital assets for **impairment** when events or changes in circumstances suggest that an asset's **service utility** has declined significantly and unexpectedly. Indicators include physical damage, changes in laws or environmental factors, technological obsolescence, a change in the manner or expected duration of use, and construction stoppage. An impairment loss is recognized only if the decline is large and outside the normal life cycle of the asset.
 
@@ -228,13 +232,13 @@ Any insurance recovery is netted against the loss if it is recognized in the sam
 
 ---
 
-## Note Disclosures
+## Note Disclosures {/* #note-disclosures */}
 
 The capital asset note presents a rollforward (beginning balance, increases, decreases, ending balance) by major class, for governmental and business-type activities separately, with depreciation expense charged to each function. Under **GASB 104** (testable since July 1, 2025), the note must show lease assets (GASB 87), the intangible right-to-use assets an operator recognizes in a partnership (GASB 94), subscription assets (GASB 96), and other intangible assets separately from owned assets. It must also disclose **capital assets held for sale**: those the government has decided to pursue the sale of, when the sale is probable within one year of the statement date. For them, the note gives historical cost and accumulated depreciation by major class and the carrying amount of any debt they secure. The details are in [Notes to Financial Statements](../governmental-financial-statements/notes-to-financial-statements.md).
 
 ---
 
-## Summary of Journal Entries (Government-Wide)
+## Summary of Journal Entries (Government-Wide) {/* #summary-of-journal-entries-government-wide */}
 
 | Transaction | Debit | Credit |
 |---|---|---|

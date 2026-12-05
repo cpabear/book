@@ -1,6 +1,10 @@
+---
+uid: tcp-related-party-transactions
+---
+
 # Related Party Transactions
 
-## Introduction
+## Introduction {/* #introduction */}
 
 Two people who share a household or a business can set prices between themselves at whatever level suits their tax returns. The Code responds with related party rules that look through the deal. A loss on a sale to a relative or a controlled company is disallowed. Gain on depreciable property sold to a controlled company becomes ordinary income. An interest-free loan is treated as if it carried interest. And an installment sale or like-kind exchange can be unwound if the related buyer resells too soon.
 
@@ -8,9 +12,9 @@ REG's [Gains and Losses](../../reg/property-transactions/gains-and-losses.md) ch
 
 ---
 
-## Who Is Related
+## Who Is Related {/* #who-is-related */}
 
-### IRC §267(b)
+### IRC §267(b) {/* #irc-267b */}
 
 Section 267 is the main definition. Its list of related parties drives the loss disallowance rule and several other rules in this chapter.
 
@@ -32,11 +36,11 @@ Aunts, uncles, nieces, nephews, cousins, and in-laws are **not** related parties
 
 Section 267 also has a **matching rule** for expenses. When an accrual-method payer owes a deductible amount, such as salary or interest, to a related cash-method payee, the payer cannot deduct it until the payee includes it in income.
 
-### IRC §707(b): Partnerships
+### IRC §707(b): Partnerships {/* #irc-707b-partnerships */}
 
 Section 707(b) applies the same idea to partnerships. A loss on a sale between a partnership and a partner who owns **more than 50%** of its capital or profits (directly or constructively) is disallowed, and so is a loss between two partnerships in which the same persons own more than 50%. Gain on a sale between those parties is ordinary income if the property is not a capital asset in the buyer's hands.
 
-### Constructive Ownership Under §267(c)
+### Constructive Ownership Under §267(c) {/* #constructive-ownership-under-267c */}
 
 The more-than-50% tests count shares a taxpayer owns **directly** and shares the taxpayer is treated as owning **constructively** through family members and entities.
 
@@ -51,11 +55,11 @@ The stock redemption rules use a different set of attribution rules, §318, cove
 
 ---
 
-## Direct and Indirect Ownership Calculations
+## Direct and Indirect Ownership Calculations {/* #direct-and-indirect-ownership-calculations */}
 
 **Direct ownership** is simply the shares held in the taxpayer's own name. If Kai owns 300 of the 1,000 outstanding shares of Panda Industries, Kai's direct ownership is 30%. To test whether a taxpayer is related to a corporation, add constructive ownership to that figure and compare the total with 50%.
 
-### Family Attribution
+### Family Attribution {/* #family-attribution */}
 
 > **Example:** Alex owns 25% of Polar Inc. Alex's spouse, Dana, owns 30%.
 >
@@ -71,7 +75,7 @@ Family attribution includes siblings under §267, and the no-double-attribution 
 
 > **Example:** Taylor owns 30% of Honey Entertainment, and Taylor's brother Drew owns 25%. Taylor is treated as owning Drew's shares, for a total of 55%, so Taylor and Honey Entertainment are related. Taylor's spouse is treated as owning Taylor's 30%, but not Drew's 25%: those shares reached Taylor through family attribution and cannot be passed along again, and a brother-in-law is not family.
 
-### Entity Attribution
+### Entity Attribution {/* #entity-attribution */}
 
 > **Example:** Priya owns a 60% capital and profits interest in Kodiak Partners. Kodiak Partners owns 400 of the 1,000 outstanding shares of Grizzly Inc. (40%), and Priya owns another 30% of Grizzly Inc. directly.
 >
@@ -83,7 +87,7 @@ Family attribution includes siblings under §267, and the no-double-attribution 
 >
 > Priya and Grizzly Inc. are related parties (54% > 50%).
 
-### Chains of Ownership
+### Chains of Ownership {/* #chains-of-ownership */}
 
 > **Example:** Sam owns 80% of Cub Entertainment, which owns 70% of Sloth Security. Sam's spouse, Robin, owns another 10% of Sloth Security.
 >
@@ -106,15 +110,15 @@ When a question gives a chain of ownership percentages, **multiply through** the
 
 ---
 
-## Loss Disallowance (IRC §267(a)(1))
+## Loss Disallowance (IRC §267(a)(1)) {/* #loss-disallowance-irc-267a1 */}
 
-### The Basic Rule
+### The Basic Rule {/* #the-basic-rule */}
 
 When a taxpayer sells or exchanges property **at a loss** to a related party, the loss is **disallowed**. The seller cannot deduct it now, later, or as a carryforward. The rule applies even when the sale is at fair market value and has a good business reason.
 
 The **buyer** gets a limited benefit. The buyer's basis is what it paid, but if the buyer later sells the property to an **unrelated** party at a gain, the seller's disallowed loss can reduce that gain.
 
-### Three Possible Outcomes on a Later Sale
+### Three Possible Outcomes on a Later Sale {/* #three-possible-outcomes-on-a-later-sale */}
 
 | Buyer's Later Sale | Tax Treatment |
 |---|---|
@@ -124,7 +128,7 @@ The **buyer** gets a limited benefit. The buyer's basis is what it paid, but if 
 
 The rule applies to any property. The wash sale rule (§1091), by contrast, applies only to stock and securities, and under current law it does not reach digital assets, such as bitcoin, that are not securities. Selling cryptocurrency at a loss on an exchange and buying it back is not a wash sale, but selling it at a loss directly to a related party produces a disallowed §267 loss.
 
-### Scenario 1: Gain Exceeds the Disallowed Loss
+### Scenario 1: Gain Exceeds the Disallowed Loss {/* #scenario-1-gain-exceeds-the-disallowed-loss */}
 
 > **Example:** Derek owns 100% of Bear Co. He sells land with a basis of \$100,000 to Bear Co. for \$70,000. Derek's \$30,000 loss is disallowed, and Bear Co.'s basis in the land is its \$70,000 cost.
 >
@@ -138,11 +142,11 @@ The rule applies to any property. The wash sale rule (§1091), by contrast, appl
 > | Less: Derek's disallowed loss | (\$30,000) |
 > | **Recognized gain** | **\$20,000** |
 
-### Scenario 2: Gain Is Less Than the Disallowed Loss
+### Scenario 2: Gain Is Less Than the Disallowed Loss {/* #scenario-2-gain-is-less-than-the-disallowed-loss */}
 
 > **Example:** Same facts, but Bear Co. sells the land for \$90,000. Its \$20,000 realized gain is fully offset by \$20,000 of the disallowed loss, so Bear Co. recognizes **no gain and no loss**. The remaining \$10,000 of the disallowed loss is permanently lost.
 
-### Scenario 3: Loss on the Later Sale
+### Scenario 3: Loss on the Later Sale {/* #scenario-3-loss-on-the-later-sale */}
 
 > **Example:** Same facts, but Bear Co. sells the land for \$60,000. Bear Co. recognizes its own \$10,000 loss (\$60,000 - \$70,000). Derek's \$30,000 disallowed loss provides no benefit, because it can only reduce a gain, never create or increase a loss.
 
@@ -152,7 +156,7 @@ Think of the disallowed loss as a coupon the buyer holds. It can **reduce a gain
 
 :::
 
-### Putting the Steps Together
+### Putting the Steps Together {/* #putting-the-steps-together */}
 
 > **Example:** Jordan owns 40% of Ursa Security, and Jordan's mother owns another 20%. Jordan sells investment land with a basis of \$80,000 to Ursa Security for \$55,000. Two years later, Ursa Security sells the land to an unrelated buyer for \$72,000.
 >
@@ -162,9 +166,9 @@ Think of the disallowed loss as a coupon the buyer holds. It can **reduce a gain
 
 ---
 
-## Gain Recharacterization: Capital to Ordinary (IRC §1239)
+## Gain Recharacterization: Capital to Ordinary (IRC §1239) {/* #gain-recharacterization-capital-to-ordinary-irc-1239 */}
 
-### The Rule
+### The Rule {/* #the-rule */}
 
 Without a special rule, an owner could sell an appreciated building to his own corporation, pay tax on a capital gain, and let the corporation depreciate the stepped-up basis against ordinary income. **Section 1239** stops that: when property is sold between related persons and is **depreciable in the buyer's hands**, all of the seller's gain is **ordinary income**.
 
@@ -174,7 +178,7 @@ Without a special rule, an owner could sell an appreciated building to his own c
 | **Depreciable property** | The property is depreciable **by the buyer** |
 | **Related persons** | Under §1239's own definition, below |
 
-### Related Persons Under §1239
+### Related Persons Under §1239 {/* #related-persons-under-1239 */}
 
 | Relationship | §1239 Applies? |
 |---|---|
@@ -197,13 +201,13 @@ Control is measured with the §267(c) attribution rules (other than the partner 
 
 ---
 
-## Imputed Interest (IRC §7872 and §1274)
+## Imputed Interest (IRC §7872 and §1274) {/* #imputed-interest-irc-7872-and-1274 */}
 
-### Overview
+### Overview {/* #overview */}
 
 When related parties make a loan or a seller-financed sale at a **below-market** interest rate, or with no interest at all, the Code **imputes** interest at the **applicable federal rate (AFR)**. Without this rule, a parent could make a large interest-free loan instead of a taxable gift, and a seller could raise the price and drop the interest, converting ordinary interest into capital gain.
 
-### Applicable Federal Rates
+### Applicable Federal Rates {/* #applicable-federal-rates */}
 
 The IRS publishes AFRs monthly in three categories:
 
@@ -215,7 +219,7 @@ The IRS publishes AFRs monthly in three categories:
 
 A question will give you the rate. You need to know which category applies and how to compute the imputed interest.
 
-### Below-Market Loans (IRC §7872)
+### Below-Market Loans (IRC §7872) {/* #below-market-loans-irc-7872 */}
 
 Section 7872 treats the lender as if it charged the AFR and then transferred the forgone interest to the borrower, who paid it back as interest. What that deemed transfer is called depends on the relationship:
 
@@ -247,7 +251,7 @@ For a **term loan** (with a fixed repayment date) that is not a gift loan, the l
 > - Jamie is treated as paying **\$8,000 of interest** to Pat, deductible only if it qualifies (for example, as investment interest or home mortgage interest).
 > - Pat reports **\$10,000 of interest income**: the \$2,000 actually received plus the \$8,000 imputed.
 
-### De Minimis Exceptions
+### De Minimis Exceptions {/* #de-minimis-exceptions */}
 
 | Exception | Threshold | Condition |
 |---|---|---|
@@ -259,7 +263,7 @@ For a **term loan** (with a fixed repayment date) that is not a gift loan, the l
 
 > **Example:** Harper lends \$60,000 interest-free to her daughter Reese, whose net investment income for the year is \$750. The loan exceeds \$10,000 but not \$100,000, so imputed interest is capped at Reese's net investment income. Because that income is \$1,000 or less, it is treated as \$0, and no interest is imputed this year.
 
-### Seller-Financed Sales and Original Issue Discount (IRC §1274)
+### Seller-Financed Sales and Original Issue Discount (IRC §1274) {/* #seller-financed-sales-and-original-issue-discount-irc-1274 */}
 
 When a seller finances a sale with a note that carries too little interest, §1274 recasts part of the stated price as interest, called **original issue discount (OID)**.
 
@@ -294,7 +298,7 @@ Do not confuse the **\$10,000** de minimis rule for loans under §7872 with the 
 
 :::
 
-### Other Related Party Rules on Dispositions
+### Other Related Party Rules on Dispositions {/* #other-related-party-rules-on-dispositions */}
 
 Two more related party rules appear in the property transactions chapters:
 
@@ -303,7 +307,7 @@ Two more related party rules appear in the property transactions chapters:
 
 ---
 
-## Planning Considerations
+## Planning Considerations {/* #planning-considerations */}
 
 Most related party problems can be avoided with planning before the deal. A client who wants to deduct a loss should sell the property to an unrelated buyer on the open market, not to a family member or a controlled company. If the family wants to keep the property, the related buyer can purchase a similar asset separately. Ownership just above 50% can sometimes be reduced below the line, but constructive ownership must be counted before concluding that two parties are no longer related.
 
@@ -311,7 +315,7 @@ For loans and seller financing, the simplest protection is to charge at least th
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Concept | Key Rule |
 |---|---|

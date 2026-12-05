@@ -1,16 +1,20 @@
+---
+uid: reg-government-regulation-of-business
+---
+
 # Government Regulation of Business
 
-## Introduction
+## Introduction {/* #introduction */}
 
 Federal law touches almost every business, but the REG blueprint limits this topic to five areas: **employment taxes**, **worker classification**, **qualified health plans** under the Affordable Care Act, **bankruptcy**, and **anti-bribery** rules under the Foreign Corrupt Practices Act. These are the federal rules a CPA meets most often when advising a business client or preparing its returns. This chapter covers employment taxes first, then the closely related question of who counts as an employee, then the Affordable Care Act and the FCPA. Bankruptcy is covered in [Debtor-Creditor Relationships](./debtor-creditor-relationships.md#bankruptcy).
 
 ---
 
-## Employment Taxes
+## Employment Taxes {/* #employment-taxes */}
 
 An employer has three jobs with respect to its employees' pay: withhold taxes from each paycheck, pay its own share of payroll taxes, and report and deposit everything on time.
 
-### FICA
+### FICA {/* #fica */}
 
 The **Federal Insurance Contributions Act (FICA)** funds Social Security and Medicare. The employee and the employer each pay the same amount:
 
@@ -26,27 +30,27 @@ The employer **withholds** the employee's share, along with federal income tax, 
 
 **Tips and overtime** remain fully subject to FICA and to income tax withholding. The new deductions for qualified tips and qualified overtime that took effect in 2025 reduce only the employee's **income tax**. Starting with 2026 wages, employers report qualified tips and qualified overtime separately on Form W-2. Employees must report tips of \$20 or more a month to their employer, and employers in food and beverage service, and now beauty services, can claim a business credit for their share of FICA on certain tips.
 
-### FUTA
+### FUTA {/* #futa */}
 
 The **Federal Unemployment Tax Act (FUTA)** tax is paid **only by the employer**, and it applies to an employer that paid \$1,500 or more in wages in any calendar quarter or had an employee in at least 20 weeks of the year. Nothing is withheld from employees. The rate is **6.0%** on the first **\$7,000** of each employee's wages each year. Employers receive a credit of up to **5.4%** for state unemployment taxes paid, so the usual net rate is **0.6%**, or \$42 per employee. FUTA is reported annually on **Form 940**.
 
-### Self-Employment Tax
+### Self-Employment Tax {/* #self-employment-tax */}
 
 Self-employed people pay both halves of Social Security and Medicare themselves, as **self-employment tax** of 15.3% on 92.35% of net self-employment earnings. They deduct half of it in computing AGI. The full computation is in [Other Individual Taxes](../taxation-of-individuals/other-individual-taxes.md).
 
-### The Trust Fund Recovery Penalty
+### The Trust Fund Recovery Penalty {/* #the-trust-fund-recovery-penalty */}
 
 The income tax and employee FICA an employer withholds are held **in trust** for the government. If they are not paid over, the IRS can assess a penalty equal to **100%** of the unpaid trust fund taxes against any **responsible person** (such as an owner, officer, or bookkeeper with authority over payments) who **willfully** failed to pay them. The penalty is personal, so it can be collected from the individual even if the business has failed.
 
 ---
 
-## Worker Classification
+## Worker Classification {/* #worker-classification */}
 
-### Why It Matters
+### Why It Matters {/* #why-it-matters */}
 
 For an **employee**, the business must withhold income tax and FICA, pay the employer's share of FICA and FUTA, and issue a Form W-2. For an **independent contractor**, it does none of these. It simply reports the payments on **Form 1099-NEC** once they reach the reporting threshold, which rose from \$600 to **\$2,000** for payments made after 2025 (and is indexed after 2026, to \$2,100 for payments made in 2027). The contractor pays self-employment tax. Misclassifying an employee as a contractor can leave the business owing the employment taxes it should have withheld and paid, plus penalties and interest.
 
-### The Common Law Control Test
+### The Common Law Control Test {/* #the-common-law-control-test */}
 
 For employment taxes, the IRS asks whether the business has the **right to control** what work is done **and how** it is done. A business that controls only the result is dealing with an independent contractor. The IRS groups the evidence into three categories:
 
@@ -64,11 +68,11 @@ For minimum wage and overtime purposes, the **Fair Labor Standards Act (FLSA)** 
 
 ---
 
-## The Affordable Care Act
+## The Affordable Care Act {/* #the-affordable-care-act */}
 
 The **Patient Protection and Affordable Care Act (ACA)** shapes health coverage through employer requirements, individual tax credits, and a small-employer credit.
 
-### The Employer Mandate
+### The Employer Mandate {/* #the-employer-mandate */}
 
 An **applicable large employer (ALE)**, one with **50 or more** full-time employees (including full-time equivalents) in the prior year, must offer health coverage to its full-time employees (those averaging **30 or more** hours a week) or risk a payment under the employer shared responsibility rules (§4980H). The payment is triggered only when at least one full-time employee buys coverage on an exchange and receives a premium tax credit. There are two versions:
 
@@ -79,7 +83,7 @@ The dollar amounts are indexed each year. ALEs report their offers of coverage t
 
 Individuals no longer face a federal penalty for going without coverage. The individual shared responsibility payment was reduced to zero beginning in 2019.
 
-### The Premium Tax Credit
+### The Premium Tax Credit {/* #the-premium-tax-credit */}
 
 The **premium tax credit (§36B)** is a **refundable** credit that helps individuals and families with household income of at least 100% of the federal poverty line pay for coverage bought on an exchange. A person who is offered affordable employer coverage that provides minimum value is not eligible. Most people receive the credit in advance, paid directly to the insurer, and reconcile it on **Form 8962** when they file.
 
@@ -89,17 +93,17 @@ Several changes now apply:
 - **Repayment.** Beginning in 2026, the One Big Beautiful Bill Act (OBBBA, enacted July 4, 2025) removed the cap on repaying **excess advance payments**, so a taxpayer whose income turns out higher than estimated repays the full excess.
 - **Eligibility.** Beginning in 2026, no credit is allowed for coverage bought through an income-based special enrollment period, or for certain lawfully present immigrants with income below the poverty line. Further OBBBA limits on which immigrants qualify begin in 2027 and are not expected to be eligible for testing until July 1, 2027.
 
-### The Small Business Health Care Credit
+### The Small Business Health Care Credit {/* #the-small-business-health-care-credit */}
 
 A small employer with **fewer than 25** full-time equivalent employees and low average wages that pays at least half of its employees' premiums for coverage bought through the Small Business Health Options Program (SHOP) can claim a credit of up to **50%** of its premium contributions (35% for tax-exempt employers). The credit is available for two consecutive years.
 
 ---
 
-## Foreign Corrupt Practices Act
+## Foreign Corrupt Practices Act {/* #foreign-corrupt-practices-act */}
 
 The **Foreign Corrupt Practices Act of 1977 (FCPA)** has two parts.
 
-### Anti-Bribery Provisions
+### Anti-Bribery Provisions {/* #anti-bribery-provisions */}
 
 U.S. companies, their officers, employees, and agents, and anyone acting in the United States may not **corruptly** pay, offer, or promise **anything of value** to a **foreign official**, a foreign political party, or a candidate for foreign office to obtain or keep business or to win **preferential treatment** from a foreign government. The prohibition covers cash, gifts, travel, and entertainment, and it reaches payments made through intermediaries when the payer knows some of the money will be passed on as a bribe.
 
@@ -109,7 +113,7 @@ There is one narrow exception and two defenses:
 - It is a defense that the payment was **lawful under the written laws** of the foreign country.
 - It is a defense that the payment was a **reasonable and bona fide expenditure**, such as travel and lodging, directly related to promoting products or performing a contract.
 
-### Accounting Provisions
+### Accounting Provisions {/* #accounting-provisions */}
 
 Companies with securities registered with the SEC (**issuers**) must keep **books and records** that accurately and fairly reflect their transactions in reasonable detail, and must maintain a system of **internal accounting controls** that provides reasonable assurance that transactions are authorized and properly recorded. These provisions apply to every issuer, whether or not it does business abroad.
 
@@ -125,7 +129,7 @@ On FCPA questions, ask what the payment was for. A payment to **obtain or keep b
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Rule |
 |---|---|

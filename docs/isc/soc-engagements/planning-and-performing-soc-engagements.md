@@ -1,3 +1,7 @@
+---
+uid: isc-planning-and-performing-soc-engagements
+---
+
 # Planning and Performing SOC Engagements
 
 Companies hand more and more of their work to outside providers: payroll to a payroll processor, servers to a cloud host, claims to a third-party administrator. Each customer, and each customer's auditor, needs to know whether the provider's controls work, but hundreds of customers cannot all inspect the same provider. A **System and Organization Controls (SOC) report** solves the problem: one independent CPA examines the provider's system and controls, and the report serves all of its customers.
@@ -6,7 +10,7 @@ This chapter covers the work before and during a SOC examination. It starts with
 
 ---
 
-## The Parties
+## The Parties {/* #the-parties */}
 
 | Party | Role | Example |
 |---|---|---|
@@ -18,7 +22,7 @@ This chapter covers the work before and during a SOC examination. It starts with
 
 ---
 
-## Types of SOC Reports
+## Types of SOC Reports {/* #types-of-soc-reports */}
 
 The blueprint asks you to recall the purpose and intended users of four kinds of report:
 
@@ -47,13 +51,13 @@ A Type 1 report says nothing about whether controls **operated** effectively. A 
 
 ---
 
-## The Trust Services Criteria
+## The Trust Services Criteria {/* #the-trust-services-criteria */}
 
 The **Trust Services Criteria (TSC)** are criteria issued by the AICPA's Assurance Services Executive Committee for evaluating controls over **security, availability, processing integrity, confidentiality, and privacy**. They are the measuring stick in SOC 2® and SOC 3® engagements, and they can serve as control criteria in SOC for Cybersecurity.
 
 The criteria are not limited to service organizations. A practitioner can be engaged to report, using the TSC, on controls within a service organization's system, on an entity's cybersecurity risk management program, on a system that produces or distributes products, or on controls at any level of an entity: the whole entity, a division or unit, a single function, or a particular type of information.
 
-### How the Criteria Are Organized
+### How the Criteria Are Organized {/* #how-the-criteria-are-organized */}
 
 ```mermaid
 graph LR
@@ -95,7 +99,7 @@ In late 2026 the AICPA exposed proposed revisions to both the Trust Services Cri
 
 ---
 
-## Management's Assertions
+## Management's Assertions {/* #managements-assertions */}
 
 Service organization management prepares the system description and gives the service auditor a **written assertion** about it and about its controls. The assertion is a precondition of the engagement: if management refuses to provide one, the service auditor withdraws from the engagement where law or regulation permits. The service auditor's opinion addresses the same matters as the assertion. The assertions differ by report type:
 
@@ -111,7 +115,7 @@ Notice the pattern. A SOC 1® description must **fairly present** the system; a 
 
 ---
 
-## Independence
+## Independence {/* #independence */}
 
 The service auditor must be **independent of the service organization**, under the AICPA Code of Professional Conduct. The service auditor does not need to be independent of each user entity. For subservice organizations, the answer depends on the reporting method: under the **inclusive method**, the subservice organization's controls are part of what the service auditor reports on, so the service auditor should be independent of it as well; under the **carve-out method**, its controls are excluded and independence from it is not required.
 
@@ -128,7 +132,7 @@ The usual threats to independence apply:
 
 ---
 
-## Materiality
+## Materiality {/* #materiality */}
 
 In a SOC engagement, materiality relates to the **subject matter**, meaning the system description and the controls, not to the financial statements of any user entity. The service auditor asks whether a misstatement or omission in the description, or a control deficiency or deviation, would matter to the decisions of the report's users. Because much of a SOC subject matter cannot be measured in dollars, **qualitative** factors carry great weight; the AICPA's guidance on materiality for subject matters that cannot be quantitatively measured is part of the exam References.
 
@@ -143,7 +147,7 @@ Qualitative judgment can make a small number decisive. A single instance of an a
 
 ---
 
-## Risk Assessment
+## Risk Assessment {/* #risk-assessment */}
 
 **The service organization's risk assessment.** Management must identify the risks that threaten its objectives (the control objectives in SOC 1®, or the service commitments and system requirements in SOC 2®) and design controls to address them. In SOC 1®, management's identification of those risks is one of the criteria for deciding whether controls are suitably designed. In SOC 2®, the risk assessment is itself evaluated under the common criteria (CC3): specifying objectives, identifying and analyzing risks, considering fraud, and assessing significant changes.
 
@@ -157,7 +161,7 @@ Qualitative judgment can make a small number decisive. A single instance of an a
 
 ---
 
-## Subservice Organizations
+## Subservice Organizations {/* #subservice-organizations */}
 
 A **subservice organization** is a vendor used by the service organization whose controls are necessary, together with the service organization's own controls, to achieve the control objectives (SOC 1®) or the service commitments and system requirements (SOC 2®). Not every vendor qualifies. A vendor is a subservice organization when:
 
@@ -168,7 +172,7 @@ If the service organization's own controls over the vendor's work, such as revie
 
 **Example:** **Bear Co.** processes payroll for hundreds of small businesses. All of its payroll data is stored and processed on servers in **Kingfisher Industries**' data center, and Kingfisher's physical access and environmental controls are needed to protect that data. Kingfisher is a subservice organization. Bear Co.'s office cleaning company is not, because nothing it does is part of the payroll system.
 
-### Inclusive and Carve-Out Methods
+### Inclusive and Carve-Out Methods {/* #inclusive-and-carve-out-methods */}
 
 Management chooses one of two ways to present each subservice organization:
 
@@ -192,7 +196,7 @@ The inclusive method gives users one report that covers the whole chain, but it 
 
 ---
 
-## Service Commitments and System Requirements
+## Service Commitments and System Requirements {/* #service-commitments-and-system-requirements */}
 
 In a SOC 2® engagement, the service organization's objectives are expressed as its **service commitments and system requirements**:
 
@@ -205,13 +209,13 @@ The Trust Services Criteria refer throughout to the "entity's objectives." In a 
 
 ---
 
-## The System Description
+## The System Description {/* #the-system-description */}
 
 The **system description** is management's account of the system: the services, the infrastructure, software, people, procedures, and data that provide them, and the controls over them. Management prepares it, and the service auditor evaluates whether it is fairly presented (SOC 1®, against criteria that must include the elements listed in AT-C section 320) or presented in accordance with the description criteria (SOC 2®, criteria DC1-DC9 in DC section 200). [The System Description](./the-system-description.md) covers its purpose and common sections, each criterion, how the service auditor understands the system and its boundaries, and a worked comparison of a draft description with the criteria.
 
 ---
 
-## Complementary User Entity Controls (CUECs)
+## Complementary User Entity Controls (CUECs) {/* #complementary-user-entity-controls-cuecs */}
 
 **Complementary user entity controls (CUECs)** are controls that management, in designing the service organization's system, assumed **user entities** would implement, and that are necessary, along with the service organization's controls, to achieve the objectives. The service organization lists them in its system description so users know what is expected of them.
 
@@ -229,7 +233,7 @@ Typical CUECs include managing the user entity's own user accounts in the servic
 
 ---
 
-## Reporting Mechanisms for Failures, Incidents, Concerns, and Complaints
+## Reporting Mechanisms for Failures, Incidents, Concerns, and Complaints {/* #reporting-mechanisms-for-failures-incidents-concerns-and-complaints */}
 
 The common criteria on communication (CC2.2 for internal communication and CC2.3 for external communication) expect the service organization to tell its personnel and its external users how to report **system failures, incidents, concerns, and other complaints**. The blueprint asks you to perform procedures to understand how it does so: inspecting policies, training materials, customer contracts, and the service organization's website; asking personnel and examining how reports are received and tracked; and tracing a sample of reported issues to see that they reached the right people and were resolved.
 
@@ -243,7 +247,7 @@ The common criteria on communication (CC2.2 for internal communication and CC2.3
 
 ---
 
-## Testing Operating Effectiveness
+## Testing Operating Effectiveness {/* #testing-operating-effectiveness */}
 
 In a Type 2 engagement the service auditor has to show that each control in the description operated as designed **throughout the period**, not just on the day of a walkthrough. The exam does not test how a service auditor tests controls over financial reporting in a SOC 1® engagement, but the same approach produces the SOC 2® test results you may be asked to prepare or evaluate.
 
@@ -257,7 +261,7 @@ A **deviation** is an instance in which a control did not operate as designed. T
 
 ---
 
-## Management's Written Representations
+## Management's Written Representations {/* #managements-written-representations */}
 
 The service auditor must obtain **written representations** from service organization management in every SOC 1® and SOC 2® engagement, usually in a representation letter. They are dated as of the **date of the service auditor's report**. Typical representations confirm that management:
 
@@ -273,7 +277,7 @@ If management refuses to provide requested representations, the service auditor 
 
 ---
 
-## Subsequent Events and Subsequently Discovered Facts
+## Subsequent Events and Subsequently Discovered Facts {/* #subsequent-events-and-subsequently-discovered-facts */}
 
 Two time windows follow the end of the period (or the as-of date of a Type 1 report), and the blueprint tests both.
 
@@ -290,7 +294,7 @@ Two time windows follow the end of the period (or the as-of date of a Type 1 rep
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Takeaway |
 |---|---|
@@ -310,7 +314,7 @@ Two time windows follow the end of the period (or the as-of date of a Type 1 rep
 
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 1. **Bear Co.**, a payroll processor, is having a SOC 2® Type 2 examination for calendar year 2025. Its servers are hosted by **Kingfisher Industries**, and Bear Co. uses the carve-out method. The service auditor notes that Kingfisher's physical access controls are essential to meeting the security criteria. How should the report handle this, and what does it mean for Bear Co.'s customers?
 

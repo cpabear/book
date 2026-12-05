@@ -1,8 +1,12 @@
+---
+uid: far-consolidated-financial-statements
+---
+
 # Consolidated Financial Statements
 
 When a parent controls a subsidiary, the two companies keep separate books, but investors in the parent care about the group as a whole. **Consolidated financial statements** present the parent and its subsidiaries as a **single economic entity**: their assets, liabilities, revenues, and expenses are combined, and every transaction between members of the group is removed. On FAR you will prepare consolidation adjustments and eliminations, report the noncontrolling interest, and find errors in consolidated amounts. This chapter explains when consolidation is required, walks through the common intercompany eliminations, and then shows how each consolidated statement is presented.
 
-## When Consolidation Is Required
+## When Consolidation Is Required {/* #when-consolidation-is-required */}
 
 A parent must consolidate an entity in which it holds a **controlling financial interest**. Under the **voting interest model** in Accounting Standards Codification (ASC) 810, control is presumed when the parent owns **more than 50%** of the outstanding voting stock. Ownership levels below that call for other methods:
 
@@ -18,7 +22,7 @@ The portion of a subsidiary's equity not owned by the parent is the **noncontrol
 
 ---
 
-## The Consolidation Worksheet
+## The Consolidation Worksheet {/* #the-consolidation-worksheet */}
 
 Consolidation happens in a worksheet, not in either company's books. Start with the parent's and the subsidiary's trial balances, add them line by line, and post **elimination entries** so that the totals show what the group would report if it were one company. Three kinds of eliminations come up:
 
@@ -30,7 +34,7 @@ Intercompany items are eliminated **at 100%**, regardless of the parent's owners
 
 ---
 
-## Intercompany Balances and Transactions
+## Intercompany Balances and Transactions {/* #intercompany-balances-and-transactions */}
 
 Bear Co. (parent) has lent Polar Co. (subsidiary) \$100,000 and charged \$3,000 of interest on the loan during the year. Bear also has a \$50,000 trade receivable from Polar. Each pair of matching accounts is eliminated:
 
@@ -55,13 +59,13 @@ Dividends the subsidiary pays to the parent are intercompany too: the group is o
 
 ---
 
-## Intercompany Inventory Transactions
+## Intercompany Inventory Transactions {/* #intercompany-inventory-transactions */}
 
 When one affiliate sells inventory to another, consolidation eliminates the **intercompany sale**, the related **cost of goods sold (COGS)**, and any **unrealized profit** left in ending inventory. From the group's point of view, the profit is earned only when the goods are sold to an outside customer.
 
 The direction of the sale matters for the NCI. In a **downstream** sale (parent to subsidiary), the profit was recorded by the parent, so the entire elimination reduces the parent's share of income. In an **upstream** sale (subsidiary to parent), the profit was recorded by the subsidiary, so the elimination is shared between the parent and the NCI in proportion to their ownership.
 
-### Downstream Sale (Parent to Subsidiary)
+### Downstream Sale (Parent to Subsidiary) {/* #downstream-sale-parent-to-subsidiary */}
 
 Bear Co. sells inventory costing \$60,000 to Polar Co. for \$80,000. At year-end, Polar Co. still holds 25% of this inventory.
 
@@ -79,7 +83,7 @@ Dr. Cost of goods sold[x]       5,000
     Cr. Inventory (Polar)[a]            5,000
 ```
 
-### Upstream Sale (Subsidiary to Parent)
+### Upstream Sale (Subsidiary to Parent) {/* #upstream-sale-subsidiary-to-parent */}
 
 Polar Co. (an 80%-owned subsidiary) sells inventory costing \$40,000 to Bear Co. for \$55,000. Bear Co. still holds 40% of it at year-end.
 
@@ -101,7 +105,7 @@ Because the sale was upstream, the \$6,000 reduction in consolidated income is s
 
 ---
 
-## Intercompany Land and Depreciable Assets
+## Intercompany Land and Depreciable Assets {/* #intercompany-land-and-depreciable-assets */}
 
 When one affiliate sells land to another, the **unrealized gain or loss** is eliminated until the land is sold to an outside party. Bear Co. sells land with a book value of \$100,000 to Polar Co. for \$130,000:
 
@@ -137,7 +141,7 @@ At the end of Year 1, Cub carries the equipment at \$56,000 (\$70,000 - \$14,000
 
 ---
 
-## Intercompany Bonds
+## Intercompany Bonds {/* #intercompany-bonds */}
 
 When one affiliate buys the bonds of another from outside investors, the debt is effectively **retired** from the group's point of view: the group now owes the money to itself. The difference between the bonds' carrying amount and the price paid is a **constructive gain or loss** on retirement, reported in consolidated income even though neither company recorded it.
 
@@ -152,7 +156,7 @@ Dr. Bonds payable (Grizzly)[l]         200,000
 
 ---
 
-## Noncontrolling Interest in Net Income
+## Noncontrolling Interest in Net Income {/* #noncontrolling-interest-in-net-income */}
 
 Consolidated net income belongs to two groups of owners, so the income statement divides it. The **NCI's share** is the NCI percentage times the subsidiary's net income, after adjusting that income for amortization or depreciation of the acquisition-date fair value adjustments and for unrealized profits on **upstream** sales.
 
@@ -180,7 +184,7 @@ If Bear later buys or sells some Polar shares but keeps control, the change is a
 
 ---
 
-## Presenting the Consolidated Statements
+## Presenting the Consolidated Statements {/* #presenting-the-consolidated-statements */}
 
 **Balance sheet.** Combine the parent's and subsidiary's assets and liabilities, then eliminate the subsidiary's stockholders' equity and the parent's investment account, add the remaining acquisition-date fair value adjustments, and report goodwill as an asset. The NCI is presented **within equity**, separately from the parent's equity. It is not a liability.
 
@@ -194,7 +198,7 @@ If Bear later buys or sells some Polar shares but keeps control, the change is a
 
 ---
 
-## Pushdown Accounting
+## Pushdown Accounting {/* #pushdown-accounting */}
 
 Normally the acquirer's new basis in the subsidiary's assets exists only in the consolidation worksheet. **Pushdown accounting** is an optional election that lets the acquired company reflect that new basis in its **own standalone financial statements**. The subsidiary may elect it each time an acquirer obtains control, in the period of the change in control or later (a later election is a change in accounting principle). Once made, the election is irrevocable.
 

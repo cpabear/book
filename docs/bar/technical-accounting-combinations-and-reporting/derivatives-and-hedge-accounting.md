@@ -1,10 +1,14 @@
+---
+uid: bar-derivatives-and-hedge-accounting
+---
+
 # Derivatives and Hedge Accounting
 
 A **derivative** is a contract whose value comes from something else: an interest rate, a commodity price, an exchange rate, or a share price. Companies use derivatives mainly to manage risk, such as locking in the interest rate on a loan or the price of fuel. **ASC 815** requires every derivative to be recognized on the balance sheet at **fair value**, and it offers optional **hedge accounting** so that a derivative's gains and losses can be matched with the risk it is hedging. The 2027 BAR blueprint (Area II, Group H) asks you to identify freestanding and embedded derivatives, identify the criteria for hedge accounting, recall where gains and losses on swaps, options, and forwards are presented, and prepare the entries for an interest rate swap designated as a fair value hedge or a cash flow hedge. This chapter builds up in that order, from the definition to the two swap hedges.
 
 ---
 
-## What Is a Derivative?
+## What Is a Derivative? {/* #what-is-a-derivative */}
 
 A contract is a derivative under ASC 815 only if it has **all three** of these characteristics:
 
@@ -24,7 +28,7 @@ ASU 2025-07 (eligible for testing starting January 1, 2027) adds a scope excepti
 
 :::
 
-### Common Derivatives
+### Common Derivatives {/* #common-derivatives */}
 
 | Instrument | What it is | Typical use |
 | --- | --- | --- |
@@ -35,7 +39,7 @@ ASU 2025-07 (eligible for testing starting January 1, 2027) adds a scope excepti
 
 ---
 
-## Freestanding and Embedded Derivatives
+## Freestanding and Embedded Derivatives {/* #freestanding-and-embedded-derivatives */}
 
 A **freestanding derivative** is a separate contract, such as a purchased option, a commodity forward, or a swap. It is recognized at fair value.
 
@@ -62,7 +66,7 @@ The second condition is a common trap. If the whole hybrid is already carried at
 
 ---
 
-## Derivatives Without Hedge Accounting
+## Derivatives Without Hedge Accounting {/* #derivatives-without-hedge-accounting */}
 
 The default is simple. A derivative that is not designated as a hedge is carried at fair value, and **every change in fair value goes to earnings** in the period it occurs. An increase is recorded as a debit to the derivative asset and a credit to a gain; a decrease is a debit to a loss and a credit to the derivative (or a derivative liability).
 
@@ -70,7 +74,7 @@ The problem with the default is mismatched timing. Suppose a company uses a swap
 
 ---
 
-## Qualifying for Hedge Accounting
+## Qualifying for Hedge Accounting {/* #qualifying-for-hedge-accounting */}
 
 Hedge accounting is **elective**, and it must be earned. The entity must meet all of these requirements:
 
@@ -87,7 +91,7 @@ ASU 2025-09 (effective for public business entities for annual periods beginning
 
 ---
 
-## Three Kinds of Hedges
+## Three Kinds of Hedges {/* #three-kinds-of-hedges */}
 
 | Hedge | What is hedged | Change in the derivative's fair value | Hedged item |
 | --- | --- | --- | --- |
@@ -99,7 +103,7 @@ The rest of the chapter works through the two interest rate swap hedges the blue
 
 ---
 
-## Fair Value Hedges
+## Fair Value Hedges {/* #fair-value-hedges */}
 
 A fixed-rate borrower has a fair value exposure: if market rates fall, its fixed-rate debt becomes more expensive relative to the market, and the debt's fair value rises. A **receive-fixed, pay-variable** swap converts the debt to variable rate, so the borrower's interest cost floats with the market, and changes in the debt's fair value are offset by opposite changes in the swap's fair value.
 
@@ -109,7 +113,7 @@ In a fair value hedge:
 2. The **hedged item's** carrying amount is adjusted for the change in its fair value caused by the hedged risk, also through **earnings**.
 3. The two changes largely **offset**, and both are presented in the same income statement line as the hedged item's earnings effect (here, interest expense).
 
-### Example: Bear Co. Hedges Fixed-Rate Debt
+### Example: Bear Co. Hedges Fixed-Rate Debt {/* #example-bear-co-hedges-fixed-rate-debt */}
 
 On January 1, Year 1, Bear Co. issues a \$1,000,000, 3-year note payable at 5% fixed, with interest paid each December 31. It also enters a 3-year interest rate swap with a notional amount of \$1,000,000: Bear Co. **receives 5% fixed and pays SOFR**. SOFR is 5% on January 1, Year 1. Bear Co. designates the swap as a fair value hedge of the note's benchmark interest rate risk.
 
@@ -143,7 +147,7 @@ The giveaway for a fair value hedge on the exam is that the **carrying amount of
 
 ---
 
-## Cash Flow Hedges
+## Cash Flow Hedges {/* #cash-flow-hedges */}
 
 A variable-rate borrower has the opposite exposure: its interest payments rise if rates rise. A **pay-fixed, receive-variable** swap locks in the interest cost.
 
@@ -155,7 +159,7 @@ In a cash flow hedge:
 
 Before ASU 2017-12, the "ineffective portion" of a cash flow hedge was measured and recorded in earnings separately. That is no longer done: the entire change in the fair value of the hedging instrument (other than any components excluded from the effectiveness assessment) goes to OCI.
 
-### Example: Polar Inc. Hedges Variable-Rate Debt
+### Example: Polar Inc. Hedges Variable-Rate Debt {/* #example-polar-inc-hedges-variable-rate-debt */}
 
 On January 1, Year 1, Polar Inc. borrows \$2,000,000 for 2 years at a variable rate equal to SOFR, set at the start of each year, with interest paid each December 31. SOFR is 4% on January 1, Year 1. Polar Inc. enters a 2-year swap with a notional amount of \$2,000,000: it **pays 4% fixed and receives SOFR**. It designates the swap as a cash flow hedge of its variable interest payments.
 
@@ -217,7 +221,7 @@ Cr. Interest Expense[x] 20,000
 
 Polar Inc.'s interest cost is \$80,000, or 4%, in both years: it has locked in the fixed rate. Many textbooks shorten Year 2 by crediting the \$20,000 cash receipt directly to interest expense; the result is the same.
 
-### Comparing the Two Interest Rate Swap Hedges
+### Comparing the Two Interest Rate Swap Hedges {/* #comparing-the-two-interest-rate-swap-hedges */}
 
 | Feature | Fair value hedge | Cash flow hedge |
 | --- | --- | --- |
@@ -230,7 +234,7 @@ Polar Inc.'s interest cost is \$80,000, or 4%, in both years: it has locked in t
 
 ---
 
-## Where Gains and Losses Go
+## Where Gains and Losses Go {/* #where-gains-and-losses-go */}
 
 | Situation | Presentation of the derivative's gains and losses |
 | --- | --- |
@@ -242,7 +246,7 @@ Polar Inc.'s interest cost is \$80,000, or 4%, in both years: it has locked in t
 
 ---
 
-## Discontinuing Hedge Accounting
+## Discontinuing Hedge Accounting {/* #discontinuing-hedge-accounting */}
 
 Hedge accounting stops **prospectively** when the derivative expires or is sold or terminated, when the hedge is no longer highly effective, or when the entity removes the designation. What happens to amounts already recorded depends on the type of hedge:
 

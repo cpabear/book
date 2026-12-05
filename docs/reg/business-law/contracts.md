@@ -1,6 +1,10 @@
+---
+uid: reg-contracts
+---
+
 # Contracts
 
-## Introduction
+## Introduction {/* #introduction */}
 
 A **contract** is a promise, or set of promises, that the law will enforce. Contracts are the backbone of business law, and on the exam they come up in two forms: a scenario that asks whether a valid contract was ever formed, and a scenario that asks whether a party performed, was excused, or owes a remedy. This chapter follows the life of a contract in that order: formation, defenses, the Statute of Frauds and the parol evidence rule, third-party rights, performance and discharge, and remedies for breach.
 
@@ -8,7 +12,7 @@ Two bodies of law govern contracts. **Common law** (judge-made law) governs cont
 
 ---
 
-## Types of Contracts
+## Types of Contracts {/* #types-of-contracts */}
 
 | Type | Description |
 |---|---|
@@ -24,11 +28,11 @@ Finally, contracts are described by how far performance has gone. An **executory
 
 ---
 
-## Formation
+## Formation {/* #formation */}
 
 A valid contract requires **mutual assent** (an offer and an acceptance), **consideration**, **capacity**, and **legality**.
 
-### Offer
+### Offer {/* #offer */}
 
 An offer must be made with **intent to be bound** (judged objectively), must be **definite** in its terms, and must be **communicated** to the offeree. Advertisements, price lists, and catalogs are generally invitations to negotiate, not offers.
 
@@ -41,7 +45,7 @@ An offer ends in any of these ways:
 - **Lapse** of the time stated in the offer, or of a reasonable time if none is stated
 - **Death or incapacity** of either party, or destruction of the subject matter, before acceptance
 
-### Acceptance
+### Acceptance {/* #acceptance */}
 
 Under the common law **mirror image rule**, an acceptance must match the offer exactly. A response that changes the terms is a **counteroffer**, which rejects the original offer. (The UCC relaxes this rule for sales of goods.)
 
@@ -49,7 +53,7 @@ Under the **mailbox rule**, an acceptance sent by an authorized means is effecti
 
 > **Example:** On May 1, Grizzly Inc. mails an acceptance of Panda Industries' offer. On May 2, before the letter arrives, Panda phones to revoke the offer. A contract was formed on May 1, because the acceptance took effect when it was mailed and the revocation came too late.
 
-### Consideration
+### Consideration {/* #consideration */}
 
 **Consideration** is something of legal value bargained for in exchange: a legal detriment to the promisee or a legal benefit to the promisor. Courts do not ask whether the exchange was fair, only whether there was one. Two things are **not** consideration:
 
@@ -58,13 +62,13 @@ Under the **mailbox rule**, an acceptance sent by an authorized means is effecti
 
 A promise can be enforced without consideration under **promissory estoppel**, when the promisor should expect the promisee to rely on it, the promisee does rely on it to their detriment, and injustice can be avoided only by enforcing it.
 
-### Capacity and Legality
+### Capacity and Legality {/* #capacity-and-legality */}
 
 **Minors** may disaffirm (cancel) most contracts until shortly after they reach the age of majority; the contract is voidable at the minor's option. Minors remain liable for the reasonable value of **necessaries**, such as food and shelter. People who are **mentally incompetent** or **intoxicated** when they contract may also be able to avoid the contract. A contract whose purpose is **illegal** is void.
 
 ---
 
-## Defenses Based on Defective Assent
+## Defenses Based on Defective Assent {/* #defenses-based-on-defective-assent */}
 
 Even when an offer was accepted, a party may be able to avoid the contract if the agreement was not genuine.
 
@@ -80,7 +84,7 @@ Even when an offer was accepted, a party may be able to avoid the contract if th
 
 ---
 
-## The Statute of Frauds
+## The Statute of Frauds {/* #the-statute-of-frauds */}
 
 Most contracts may be oral. The **Statute of Frauds** lists the exceptions: contracts that are unenforceable unless evidenced by a **writing signed by the party against whom enforcement is sought**. A common mnemonic is **MY LEGS**:
 
@@ -99,7 +103,7 @@ The one-year rule applies only if performance within one year is **impossible** 
 
 ---
 
-## The Parol Evidence Rule
+## The Parol Evidence Rule {/* #the-parol-evidence-rule */}
 
 When the parties sign a writing intended as their **final and complete agreement** (an integrated contract), the **parol evidence rule** bars evidence of earlier or contemporaneous agreements, oral or written, that contradict or add to it. Evidence is still admissible to show:
 
@@ -112,9 +116,9 @@ The rule does not apply to agreements made **after** the writing, so a later mod
 
 ---
 
-## Third-Party Rights
+## Third-Party Rights {/* #third-party-rights */}
 
-### Third-Party Beneficiaries
+### Third-Party Beneficiaries {/* #third-party-beneficiaries */}
 
 | Type | Description | Can Enforce the Contract? |
 |---|---|---|
@@ -123,15 +127,15 @@ The rule does not apply to agreements made **after** the writing, so a later mod
 
 > **Example:** Panda Industries hires a builder to construct a warehouse, and the contract requires the builder to pay Cub Supply, a materials vendor, directly. Cub Supply is an **intended beneficiary** and can sue the builder if it is not paid.
 
-### Assignment and Delegation
+### Assignment and Delegation {/* #assignment-and-delegation */}
 
 An **assignment** transfers contract **rights** to a third party. Most rights can be assigned, unless the contract prohibits it, the assignment would materially change the other party's duties or risk, or the rights are personal in nature. A **delegation** transfers contract **duties**. Duties requiring personal skill cannot be delegated, and the delegating party stays liable if the delegate fails to perform, unless all parties agree to a **novation** that substitutes the new party and releases the original one.
 
 ---
 
-## Performance and Discharge
+## Performance and Discharge {/* #performance-and-discharge */}
 
-### Conditions and the Standard of Performance
+### Conditions and the Standard of Performance {/* #conditions-and-the-standard-of-performance */}
 
 Many duties depend on **conditions**. A **condition precedent** must occur before a duty arises (for example, a buyer's duty to close only if financing is approved). A **condition subsequent** ends an existing duty if it occurs. **Concurrent conditions** require both parties to perform at the same time, as when a buyer pays and a seller delivers at closing.
 
@@ -139,7 +143,7 @@ Under common law, a party who has **substantially performed** in good faith has 
 
 An **anticipatory repudiation**, a clear statement before performance is due that a party will not perform, lets the other party treat the contract as breached and sue immediately.
 
-### Ways a Contract Is Discharged
+### Ways a Contract Is Discharged {/* #ways-a-contract-is-discharged */}
 
 | Method | Description |
 |---|---|
@@ -154,7 +158,7 @@ An **anticipatory repudiation**, a clear statement before performance is due tha
 
 ---
 
-## Remedies for Breach
+## Remedies for Breach {/* #remedies-for-breach */}
 
 | Remedy | Description |
 |---|---|
@@ -176,7 +180,7 @@ In remedy questions, check two limits before computing damages: was the loss **f
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Rule |
 |---|---|

@@ -1,3 +1,7 @@
+---
+uid: bar-budgetary-comparison-reporting
+---
+
 # Budgetary Comparison Reporting
 
 For a government, the budget is more than a plan. Once the legislative body adopts it, the budget is law: appropriations set the legal limit on what the government may spend. Readers of a government's annual report therefore want to know whether the government raised and spent money as the budget allowed. **Budgetary comparison reporting** answers that question by setting the original budget, the final budget, and actual results side by side for the government's main operating funds.
@@ -6,7 +10,7 @@ This chapter explains what the comparison is for, which funds need one, how the 
 
 ---
 
-## Purpose and Objectives
+## Purpose and Objectives {/* #purpose-and-objectives */}
 
 Budgetary comparisons serve several purposes at once:
 
@@ -21,7 +25,7 @@ The first objective drives the design. To show compliance with the budget, the a
 
 ---
 
-## Which Funds Require a Comparison
+## Which Funds Require a Comparison {/* #which-funds-require-a-comparison */}
 
 Budgetary comparison schedules are required for the **general fund** and for each **major special revenue fund** that has a **legally adopted annual budget**.
 
@@ -42,7 +46,7 @@ A major special revenue fund **without** a legally adopted annual budget does no
 
 ---
 
-## Presentation Under GASB 103
+## Presentation Under GASB 103 {/* #presentation-under-gasb-103 */}
 
 GASB Statement No. 103, *Financial Reporting Model Improvements*, effective for fiscal years beginning after June 15, 2025, changed how the comparison is presented. Under the older GASB 34 rules, a government could present it either as a basic financial statement or as required supplementary information (RSI), and the variance columns were optional. GASB 103 removed both choices.
 
@@ -62,7 +66,7 @@ Because the schedule is RSI, it sits after the notes to the basic financial stat
 
 ---
 
-## Example Budgetary Comparison Schedule
+## Example Budgetary Comparison Schedule {/* #example-budgetary-comparison-schedule */}
 
 **Bear City, General Fund, Budgetary Comparison Schedule (RSI)**
 **For the Fiscal Year Ended June 30, 20X7**
@@ -91,7 +95,7 @@ For the final-to-actual column, a revenue variance is favorable when actual reve
 
 ---
 
-## Budgetary Basis and GAAP Basis
+## Budgetary Basis and GAAP Basis {/* #budgetary-basis-and-gaap-basis */}
 
 Many governments budget on a basis that differs from GAAP. The most common difference involves **encumbrances**, the commitments a government records when it orders goods or services it has not yet received, such as an open purchase order ([Budgetary Accounting and Encumbrances](../governmental-transactions-and-items/budgetary-accounting-and-encumbrances.md) covers the entries). Common differences include:
 
@@ -105,7 +109,7 @@ Many governments budget on a basis that differs from GAAP. The most common diffe
 
 When the two bases differ, the budgetary schedule must be accompanied by a **reconciliation** of the budgetary amounts to the GAAP amounts in the governmental fund statements. The reconciliation can be a separate schedule or part of the notes to RSI.
 
-### Example Reconciliation
+### Example Reconciliation {/* #example-reconciliation */}
 
 | Item | Amount |
 |---|--:|
@@ -119,7 +123,7 @@ The reconciliation is a schedule, not a set of journal entries. Nothing is poste
 
 ---
 
-## Decision Flow
+## Decision Flow {/* #decision-flow */}
 
 ```mermaid
 flowchart TD
@@ -134,7 +138,7 @@ flowchart TD
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Concept | Key Point |
 |---|---|

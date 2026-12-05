@@ -1,7 +1,8 @@
 ---
+uid: isc
 id: index
 slug: /isc
-title: ISC
+title: Information Systems and Controls (ISC)
 ---
 
 # Information Systems and Controls (ISC)
@@ -20,7 +21,7 @@ Discipline sections can be taken only in the first month of each calendar quarte
 
 ---
 
-## The 2027 ISC Blueprint
+## The 2027 ISC Blueprint {/* #the-2027-isc-blueprint */}
 
 This book follows the **2027 ISC Blueprint**, which the AICPA Board of Examiners approved on September 16, 2026 and which is effective January 1, 2027. The 2027 revisions are small. The weights, question counts, and skill levels are unchanged, and so is every reference source except one. The only change narrows how blockchain is tested:
 
@@ -52,25 +53,25 @@ For a section-by-section summary, see the [2027 blueprint guide](/blueprint/2027
 
 ---
 
-## What This Section Covers
+## What This Section Covers {/* #what-this-section-covers */}
 
-### Area I: Information Systems and Data Management (35-45%)
+### Area I: Information Systems and Data Management (35-45%) {/* #area-i-information-systems-and-data-management-35-45 */}
 
 Area I treats information systems in a modern, largely cloud-based setting. [IT Infrastructure](./information-systems/it-infrastructure.md) introduces the parts of an IT environment, the cloud service and deployment models, and the shared responsibility between a cloud provider and its customer. [Enterprise and Accounting Information Systems](./information-systems/enterprise-and-accounting-information-systems.md) covers ERP systems, the business processes they run, the systems they exchange data with, and controls over processing integrity. [Availability](./information-systems/availability.md) covers continuity and recovery planning, backups, and availability measures, and [Change Management](./information-systems/change-management.md) covers how changes to systems are approved, tested, and moved into production. [Data Management](./data-management/data-management.md) covers storage types, the data life cycle, and data integration. [Relational Databases](./data-management/relational-databases.md) explains tables, keys, and relationships, then shows how to examine a database's structure for data integrity rules, a data dictionary, and normalization, and [SQL Queries](./data-management/sql-queries.md) teaches you to read a query and judge whether the data it returns is relevant and complete. [Business Process Models](./data-management/business-process-models.md) closes the area: reading flowcharts, data flow diagrams, and BPMN diagrams for improvements, reconciling a walkthrough to the documented process, and choosing among RPA, system changes, and outsourcing.
 
 The higher-order tasks in this area ask you to trace a real process against its documentation and to spot where a control is missing or was not performed. Learn the vocabulary, but practice applying it to scenarios.
 
-### Area II: Security, Confidentiality and Privacy (35-45%)
+### Area II: Security, Confidentiality and Privacy (35-45%) {/* #area-ii-security-confidentiality-and-privacy-35-45 */}
 
 Area II starts with two chapters on the sources the rest of the area draws on, all tested at the Remembering and Understanding level: [HIPAA, GDPR, and PCI DSS](./regulations-standards-and-frameworks/regulations-standards-and-frameworks.md) covers the two laws and the industry standard, and [NIST, CIS, and COBIT Frameworks](./regulations-standards-and-frameworks/nist-cis-and-cobit.md) covers the NIST Cybersecurity Framework and Privacy Framework, NIST SP 800-53, the CIS Controls, and COBIT 2019. Together they supply the vocabulary for the rest of the area. [Threats and Attacks](./security/threats-and-attacks.md) describes who attacks and how, [Mitigation](./security/mitigation.md) covers the controls that prevent, detect, and correct those attacks, and [Security Testing](./security/security-testing.md) shows how a CPA tests those controls. [Confidentiality and Privacy](./confidentiality-privacy-and-incident-response/confidentiality-and-privacy.md) and [Incident Response](./confidentiality-privacy-and-incident-response/incident-response.md) finish the area.
 
-### Area III: Considerations for SOC Engagements (15-25%)
+### Area III: Considerations for SOC Engagements (15-25%) {/* #area-iii-considerations-for-soc-engagements-15-25 */}
 
 Area III applies the first two areas to SOC engagements. [Planning and Performing SOC Engagements](./soc-engagements/planning-and-performing-soc-engagements.md) covers the Trust Services Criteria, the SOC report types and their users, management's assertions, materiality, subservice organizations, and complementary user entity controls. [The System Description](./soc-engagements/the-system-description.md) explains the purpose and common sections of SOC 1® and SOC 2® descriptions and the description criteria, how to understand a system and its boundaries, and how to compare a draft description with the criteria. [Evaluating SOC 2® Controls](./soc-engagements/evaluating-soc-2-controls.md) teaches you to tell design deficiencies from operating deviations, investigate deviations, and write test results, with one case each for processing integrity, availability, security, and confidentiality and privacy. [Reporting on SOC Engagements](./soc-engagements/reporting-on-soc-engagements.md) covers opinions, report modifications, the presentation of test results and exceptions, and the form and content of SOC 1® and SOC 2® reports. The exam's SOC 1® coverage includes planning, certain procedures, and reporting, but not the testing of controls over financial reporting itself.
 
 ---
 
-## Key References
+## Key References {/* #key-references */}
 
 The ISC References limit what can be tested: a task that names a framework is tested only from the sections the References list, and not from material those sources point to. The main sources are:
 
@@ -93,7 +94,7 @@ Several of these sources are being revised. The AICPA exposed proposed 2027 Trus
 
 ---
 
-## How to Study ISC
+## How to Study ISC {/* #how-to-study-isc */}
 
 Start with Area I. It carries as much weight as Area II and gives you the technical base for everything else. Then work through Area II, beginning with the two chapters on regulations, standards, and frameworks so that the controls in later chapters have a "why" behind them. Finish with Area III, which assumes you already know the controls and asks how a service auditor examines and reports on them.
 

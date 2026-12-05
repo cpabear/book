@@ -1,3 +1,7 @@
+---
+uid: isc-the-system-description
+---
+
 # The System Description
 
 Every SOC 1® and SOC 2® report contains a long section written by the service organization, not the service auditor: the **description of the system**. It is the part of the report most users read. It tells a customer what the service is, what the provider promises, who can reach the data, which vendors take part, and which controls the customer must perform itself. It also sets the scope of the engagement, because the opinion on controls covers the controls the description states. A description that leaves out a vendor or a component quietly shrinks what the report covers, so the description is itself a subject of the opinion, and the service auditor compares it with its criteria one criterion at a time.
@@ -12,7 +16,7 @@ This chapter covers what the description is and who relies on it, its common sec
 
 ---
 
-## What the Description Is and Who Relies on It
+## What the Description Is and Who Relies on It {/* #what-the-description-is-and-who-relies-on-it */}
 
 The description is management's account of the system: the services, the infrastructure, software, people, procedures, and data that provide them, and the controls over them. **Service organization management** prepares it as the responsible party, and the **service auditor** evaluates it. The service auditor may answer management's questions, such as whether a vendor is a subservice organization, but should not draft the description: that would mean assuming a management responsibility and then evaluating its own work, which threatens independence.
 
@@ -29,7 +33,7 @@ The 2022 revision of DC section 200 changed only the implementation guidance, no
 
 ---
 
-## Common Sections of a Description
+## Common Sections of a Description {/* #common-sections-of-a-description */}
 
 No format is prescribed. Management may organize the description by the components of internal control, by the components of the system, or by a framework, as long as every required disclosure appears somewhere. In practice it is Section III of the report (see [Form and Content of SOC 1® and SOC 2® Reports](./reporting-on-soc-engagements.md#form-and-content-of-soc-1-and-soc-2-reports)) and follows a familiar order:
 
@@ -51,7 +55,7 @@ The controls are often listed in a table in Section IV, beside the service audit
 
 ---
 
-## The SOC 1® Criteria in AT-C Section 320
+## The SOC 1® Criteria in AT-C Section 320 {/* #the-soc-1-criteria-in-at-c-section-320 */}
 
 In SOC 1® management chooses the criteria for its description and states them in its assertion, but AT-C 320.15 sets a floor. The criteria are suitable only if they include, at a minimum, whether the description presents how the system was designed and implemented, including, if applicable:
 
@@ -70,17 +74,17 @@ In evaluating fair presentation, AT-C 320.25 points the service auditor to four 
 
 ---
 
-## The SOC 2® Description Criteria, One by One
+## The SOC 2® Description Criteria, One by One {/* #the-soc-2-description-criteria-one-by-one */}
 
 Under DC section 200, a description is ordinarily presented in accordance with the description criteria when it (a) describes the system actually implemented, (b) includes information about each criterion, to the extent relevant, and (c) does not inadvertently or intentionally omit or distort information likely to be relevant to users' decisions. It is **not** in accordance if it states or implies that IT components exist when they do not, states or implies that processes and controls have been implemented when they are not being performed, or contains statements that cannot be objectively evaluated, such as advertising claims. The nine criteria follow, grouped where they work together.
 
-### DC1 and DC2: Services, Commitments, and Requirements
+### DC1 and DC2: Services, Commitments, and Requirements {/* #dc1-and-dc2-services-commitments-and-requirements */}
 
 **DC1** asks for the types of services, clearly enough that a reader knows which services the examination covers. When privacy is in scope, it includes whether the service organization acts as a data processor, a data controller, or both.
 
 **DC2** asks for the **principal** service commitments and system requirements, those that help a broad range of users understand the service and the controls. A 99.95% availability commitment made to every customer is principal; a special promise in one customer's contract is not. The commitments must actually be stated: referring readers to the contracts does not meet DC2. Both terms are defined in [Service Commitments and System Requirements](./planning-and-performing-soc-engagements.md#service-commitments-and-system-requirements).
 
-### DC3: System Components and Boundaries
+### DC3: System Components and Boundaries {/* #dc3-system-components-and-boundaries */}
 
 | Component | Description | Examples |
 |---|---|---|
@@ -92,7 +96,7 @@ Under DC section 200, a description is ordinarily presented in accordance with t
 
 The components also mark the system's **boundaries**: in DC section 200's words, the specific aspects of the infrastructure, software, people, procedures, and data necessary to provide the services. When users might be confused about whether a function belongs to the system, the description must say clearly that it does not. The criteria's own examples of functions that may lie outside are invoicing user entities, converting new customers when a separate system does that, and receiving data in ready-to-process form. Tools that help operate controls, such as firewalls and security information and event management (SIEM) tools, are likely inside. When confidentiality or privacy is in scope, the boundaries cover the information's whole life cycle.
 
-### DC4: System Incidents
+### DC4: System Incidents {/* #dc4-system-incidents */}
 
 DC section 200 defines a **system event** as an occurrence that could disrupt operations and lead to a failure to achieve the commitments or requirements, and a **system incident** as an event that requires action by management to prevent or reduce that impact. ([Incident Response](../confidentiality-privacy-and-incident-response/incident-response.md#security-events-and-security-incidents) compares these terms with the usual security vocabulary.)
 
@@ -100,17 +104,17 @@ DC section 200 defines a **system event** as an occurrence that could disrupt op
 
 Disclosing an incident makes the description right but does not cure the control failure behind it. The service auditor still evaluates whether the related criteria were met, and a disclosed incident often leads to a modified opinion on design or operating effectiveness.
 
-### DC5 and DC6: Controls and CUECs
+### DC5 and DC6: Controls and CUECs {/* #dc5-and-dc6-controls-and-cuecs */}
 
 **DC5** asks for the applicable Trust Services Criteria (the common criteria plus the criteria for any other category in scope) and the controls designed to meet them. Only controls actually implemented belong in the description, each described well enough to show **who** performs it, **what** it is applied to, **how** it works, and **when**.
 
 **DC6** asks for the **CUECs**: controls management assumed, in designing the system, that user entities would implement, and that are necessary with the service organization's controls to meet the commitments and requirements. DC6 is met if the CUECs are complete, accurately described, and relevant. CUECs are narrower than **user entity responsibilities**, such as supplying accurate data, which are usually communicated in contracts and manuals; the description ordinarily says only how they are communicated. [Complementary User Entity Controls](./planning-and-performing-soc-engagements.md#complementary-user-entity-controls-cuecs) gives typical examples.
 
-### DC7: Subservice Organizations
+### DC7: Subservice Organizations {/* #dc7-subservice-organizations */}
 
 **DC7** applies when a subservice organization's controls are necessary, with the service organization's, to meet the commitments and requirements. Under the **inclusive method**, the description gives the nature of the subservice organization's services, its relevant controls, the relevant aspects of its infrastructure, software, people, procedures, and data, and the portions of the system attributable to it, separately identified. Under the **carve-out method**, it gives the nature of the services, each applicable criterion intended to be met by controls at the subservice organization, and the types of controls assumed to operate there (the CSOCs), but not its detailed processing or controls. Either way, the description covers the service organization's own **monitoring** of the subservice organization, such as reviewing its SOC 2® report (see [Inclusive and Carve-Out Methods](./planning-and-performing-soc-engagements.md#inclusive-and-carve-out-methods)).
 
-### DC8 and DC9: Criteria Not Relevant and Significant Changes
+### DC8 and DC9: Criteria Not Relevant and Significant Changes {/* #dc8-and-dc9-criteria-not-relevant-and-significant-changes */}
 
 **DC8** asks the description to identify any applicable criterion that is not relevant to the system, and why. If user entities, not the service organization, collect personal information and give individuals their choices, the privacy criterion on choice and consent (P2.1) may not be relevant. Two reasons do **not** make a criterion irrelevant. Outsourcing does not: if a cloud provider wipes retired storage devices, criterion CC6.5 still applies, met through CSOCs. And a policy forbidding an activity does not: a service organization whose policy prohibits disclosing personal information to third parties must still describe the controls that prevent or detect such disclosures.
 
@@ -118,7 +122,7 @@ Disclosing an incident makes the description right but does not cure the control
 
 ---
 
-## Understanding the System and Its Boundaries
+## Understanding the System and Its Boundaries {/* #understanding-the-system-and-its-boundaries */}
 
 Before judging a description, the service auditor builds its own understanding of the system: the services, the components that provide them, how the system connects to other systems, where its boundaries lie, and how management prepared the description. That understanding is the yardstick: if the vendor list shows a provider the system depends on, the service auditor expects DC7 disclosures; if the change log shows a new platform, it expects DC9 disclosures.
 
@@ -132,7 +136,7 @@ Before judging a description, the service auditor builds its own understanding o
 
 A **walkthrough** follows one transaction or event from origination to final disposition through the same people, systems, and documents the staff use, asking at each step what happens and inspecting the evidence. The technique is the one in [Business Process Models](../data-management/business-process-models.md#the-walkthrough), with the same limit: it shows that a control exists, not that it operated all period (see [What a Walkthrough Does Not Show](../data-management/business-process-models.md#what-a-walkthrough-does-not-show)).
 
-### Worked Example: Bear Co.'s Payroll System
+### Worked Example: Bear Co.'s Payroll System {/* #worked-example-bear-cos-payroll-system */}
 
 **Bear Co.** processes payroll for 640 small businesses and is having a SOC 2® Type 2 examination of its payroll system for 2026, covering security and availability. Employers upload hours through a client portal. The payroll application, on servers in **Kingfisher Industries**' data center (carved out), calculates pay, sends a direct deposit file to Bear Co.'s bank, and posts payroll registers to the portal. From inquiries, the network diagram, the vendor list, and a walkthrough of one client's payroll run, the service auditor tests management's proposed boundaries:
 
@@ -153,7 +157,7 @@ One question decides each item: is it needed to provide the payroll service or t
 
 ---
 
-## Comparing the Description to the Criteria
+## Comparing the Description to the Criteria {/* #comparing-the-description-to-the-criteria */}
 
 The comparison is a worksheet with one row for each criterion: DC1 to DC9 for SOC 2®, or the AT-C 320.15 elements and .25 matters for SOC 1®. Work it in this order:
 
@@ -173,7 +177,7 @@ A **description misstatement** is a difference between the description and the c
 | **Change without reasonable justification** | Switching a subservice organization from the inclusive to the carve-out method partway through the engagement without good reason |
 | **Misstatement of fact** | A control described that has not been implemented |
 
-### Materiality and the Effect on the Report
+### Materiality and the Effect on the Report {/* #materiality-and-the-effect-on-the-report */}
 
 Because the description is mostly narrative, materiality is mostly qualitative: is there a substantial likelihood that a misstatement, alone or with others, would influence the judgments of the report's specified parties? Factors include the importance of the disclosure, whether the wording omits or distorts, whether deficiencies found in the controls contradict the description, whether laws are involved, and whether the misstatement was intentional. The SOC 2® guide's examples show the range: omitting the CSOCs for a carved-out vendor that runs the back office is material, while omitting physical controls over a site storing encrypted backup tapes is not, because the encryption protects the data. ([Materiality](./planning-and-performing-soc-engagements.md#materiality) covers the controls.)
 
@@ -190,11 +194,11 @@ The opinion on the description is separate from the opinions on design and opera
 
 ---
 
-## Case: Polar Inc.'s Draft SOC 2® Description
+## Case: Polar Inc.'s Draft SOC 2® Description {/* #case-polar-incs-draft-soc-2-description */}
 
 **Polar Inc.** sells Polar Ledger, a cloud accounting platform used by 1,850 small and midsize businesses, **Illini Entertainment** among them. **Honeycomb & Hollow LLP** is performing Polar's SOC 2® Type 2 examination of Polar Ledger for January 1 to December 31, 2026, covering security and availability. Polar's systems run in two data centers operated by **Kingfisher Industries**, presented by the carve-out method. In January 2027 the engagement team compares management's draft description with the criteria. Try the comparison before reading the solution.
 
-### Excerpts From the Draft
+### Excerpts From the Draft {/* #excerpts-from-the-draft */}
 
 > 1. **Services (Section III.A).** Polar Inc. provides Polar Ledger, a cloud accounting platform that small and midsize businesses use to keep their general ledger, bill their customers, and pay their vendors.
 > 2. **Commitments and requirements (III.B).** Polar commits to (a) make Polar Ledger available at least 99.95% of each calendar month, excluding maintenance announced 72 hours in advance; (b) encrypt customer data in transit and at rest and restrict access to it to authorized users; and (c) notify customers within 72 hours of a security breach affecting their data. To meet these commitments, Polar requires redundant data centers with automatic failover and round-the-clock monitoring of security and system health alerts.
@@ -208,7 +212,7 @@ The opinion on the description is separate from the opinions on design and opera
 > 10. **Criteria not relevant (III.J).** Criterion CC6.4 is not relevant because Polar operates no data centers of its own.
 > 11. **Changes (III.K).** There were no significant changes to the system during the period.
 
-### What the Engagement Team Found
+### What the Engagement Team Found {/* #what-the-engagement-team-found */}
 
 1. **Monitoring.** Since 2024 **Sun Bear Security**, a managed security provider, has monitored Polar's alerts outside business hours. Polar's team covers weekdays from 8 a.m. to 6 p.m., 50 of the 168 hours in a week; Sun Bear covers the other 118 (70.2%), triaging alerts and escalating incidents to Polar's on-call engineer within 30 minutes. Polar reviews Sun Bear's SOC 2® report each year and a monthly escalation report.
 2. **Incidents.** The help desk portal logged 214 security and availability events in 2026; Polar classified 9 as incidents, and the team's reevaluation found eight of them minor. The ninth began at 2:10 a.m. on Tuesday, March 10, 2026, when a failed database update took Polar Ledger down. Sun Bear escalated at 2:25 a.m. Failover to the second data center did not work, because its configuration had not been updated after a February database upgrade, and service returned at 11:10 a.m., 9 hours later. No maintenance was scheduled in March. Polar paid service credits and, since April, tests failover after every database change. Management says the outage "was not a security incident."
@@ -219,7 +223,7 @@ The opinion on the description is separate from the opinions on design and opera
 7. **Physical access.** Kingfisher's SOC 2® report covers physical access to both data centers.
 8. **Services and commitments.** Excerpts 1 and 2 agree with the subscription agreement, the published service level agreement, and the website.
 
-### The Comparison Worksheet
+### The Comparison Worksheet {/* #the-comparison-worksheet */}
 
 | Criterion | The Draft Says | The Team Found | Conclusion |
 |---|---|---|---|
@@ -234,7 +238,7 @@ The opinion on the description is separate from the opinions on design and opera
 | **DC9** | No changes (11) | CAB replaced on July 1 (3) | Not met |
 | **Overall** | "Industry-leading, bank-grade" (3) | Cannot be evaluated | Misstatement |
 
-### Solution
+### Solution {/* #solution */}
 
 **DC1 and DC2: met.** The services and commitments agree with what customers actually receive. The March outage shows the availability commitment was missed, but DC2 asks only that it be disclosed.
 
@@ -254,7 +258,7 @@ The opinion on the description is separate from the opinions on design and opera
 
 **Overall: puffery.** "Industry-leading, bank-grade security" cannot be measured against any criterion and should be removed.
 
-### Conclusions and Report Effect
+### Conclusions and Report Effect {/* #conclusions-and-report-effect */}
 
 Polar's management accepts every change but one. It adds Sun Bear with its CSOCs, corrects the monitoring description, adds the two CUECs, discloses the March incident, describes the CAB and the July 1 change, deletes the firewall review and the advertising claim, and replaces excerpt 10. It refuses to bring the support console and help desk portal inside the boundaries, saying support "is not part of the product."
 
@@ -273,7 +277,7 @@ The opinions on design and operating effectiveness rest on separate evaluations 
 
 ---
 
-## A Shorter SOC 1® Comparison: Bear Co.
+## A Shorter SOC 1® Comparison: Bear Co. {/* #a-shorter-soc-1-comparison-bear-co */}
 
 **Bear Co.** is having a SOC 1® Type 2 examination for October 1, 2025 to September 30, 2026. Besides processing payroll for 640 clients, it calculates, deposits, and files payroll taxes for 544 of them (85.0%). Its draft description states six control objectives (client input, master file changes, payroll calculation, direct deposits and output reports, logical access, and program changes), carves out Kingfisher Industries with CSOCs, and lists one CUEC: user entities reconcile payroll registers to their general ledger each pay period. The service auditor finds that Bear Co. reviews Kingfisher's SOC report each year and that the change log shows no significant changes.
 
@@ -289,7 +293,7 @@ The tax service is the serious finding: it produces amounts in most clients' fin
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Point |
 |---|---|
@@ -305,7 +309,7 @@ The tax service is the serious finding: it produces amounts in most clients' fin
 
 ---
 
-## Common Traps
+## Common Traps {/* #common-traps */}
 
 - **DC4 is not only about breaches.** An outage that causes a significant failure to meet an availability commitment is a system incident.
 - **Carved out does not mean not relevant.** A criterion met through a subservice organization's controls is still relevant; the description points to the CSOCs.
@@ -317,7 +321,7 @@ The tax service is the serious finding: it produces amounts in most clients' fin
 
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 1. Which SOC 2® description criterion does a Type 1 description never address, and which three SOC 2® criteria have no counterpart in the minimum SOC 1® criteria of AT-C 320.15?
 

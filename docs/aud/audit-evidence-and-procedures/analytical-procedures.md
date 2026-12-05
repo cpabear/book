@@ -1,3 +1,7 @@
+---
+uid: aud-analytical-procedures
+---
+
 # Analytical Procedures
 
 **Analytical procedures** evaluate financial information by studying **plausible relationships** among financial and nonfinancial data. The auditor builds an expectation of what an amount or ratio should be and compares it with what was recorded; a large unexplained difference points to a possible misstatement. Few tools are as versatile. Analytical procedures are required when planning the audit, optional as substantive evidence, and required again at the end. This chapter covers the types of analytical procedures, when each use is required, the step-by-step process for a substantive analytical procedure with a worked example, and the final overall review.
@@ -6,7 +10,7 @@ The AICPA standards are AU-C 315 (risk assessment) and AU-C 520 (substantive and
 
 ---
 
-## Types of Analytical Procedures
+## Types of Analytical Procedures {/* #types-of-analytical-procedures */}
 
 | Type | What the Auditor Does | Typical Precision |
 |---|---|---|
@@ -19,7 +23,7 @@ Precision is how close the expectation is likely to be to the correct amount. A 
 
 ---
 
-## When Analytical Procedures Are Required
+## When Analytical Procedures Are Required {/* #when-analytical-procedures-are-required */}
 
 | Audit Phase | Required? | Purpose |
 |---|---|---|
@@ -33,7 +37,7 @@ Analytical procedures are **required** in risk assessment and in the overall rev
 
 :::
 
-### Analytical Procedures in Risk Assessment
+### Analytical Procedures in Risk Assessment {/* #analytical-procedures-in-risk-assessment */}
 
 At the planning stage, the auditor usually works with high-level data, such as annual or quarterly totals, so these procedures are not precise. Their job is to point the auditor toward areas that need attention.
 
@@ -41,17 +45,17 @@ At the planning stage, the auditor usually works with high-level data, such as a
 
 ---
 
-## Substantive Analytical Procedures
+## Substantive Analytical Procedures {/* #substantive-analytical-procedures */}
 
 When an analytical procedure is used as **substantive evidence**, it must be designed with more care. The auditor works through five steps.
 
-### Step 1: Determine Suitability
+### Step 1: Determine Suitability {/* #step-1-determine-suitability */}
 
 The auditor decides whether an analytical procedure suits the assertion and the assessed risk. Analytical procedures work best for large volumes of transactions whose relationships are **plausible and predictable** over time. That is why they often suit **income statement accounts** (interest expense, payroll, rental revenue) better than balance sheet accounts, which are snapshots that can be affected by a few unusual transactions.
 
 Analytical procedures alone are rarely enough for a **significant risk**. When the auditor responds to a significant risk only with substantive procedures, those procedures must include tests of details, and PCAOB standards require tests of details for every significant risk.
 
-### Step 2: Evaluate the Reliability of the Data
+### Step 2: Evaluate the Reliability of the Data {/* #step-2-evaluate-the-reliability-of-the-data */}
 
 The expectation is only as good as the data it is built on. The auditor considers:
 
@@ -60,7 +64,7 @@ The expectation is only as good as the data it is built on. The auditor consider
 - The **nature and relevance** of the data (budgets prepared to be achievable, or prepared as stretch goals)
 - The **controls** over preparing the data, and whether the data were themselves audited or tested
 
-### Step 3: Develop an Expectation
+### Step 3: Develop an Expectation {/* #step-3-develop-an-expectation */}
 
 The auditor forms an independent expectation of the recorded amount. Precision depends on:
 
@@ -69,11 +73,11 @@ The auditor forms an independent expectation of the recorded amount. Precision d
 - **Reliability** of the data
 - **Type** of procedure (a reasonableness test or regression is more precise than a simple trend)
 
-### Step 4: Set the Threshold and Compare
+### Step 4: Set the Threshold and Compare {/* #step-4-set-the-threshold-and-compare */}
 
 Before comparing, the auditor decides how large a difference can be accepted **without further investigation**. The threshold is based on materiality (usually performance materiality) and the assurance the auditor wants from the procedure. The auditor then compares the expectation with the recorded amount.
 
-### Step 5: Investigate Significant Differences
+### Step 5: Investigate Significant Differences {/* #step-5-investigate-significant-differences */}
 
 The auditor investigates any difference above the threshold. AU-C 520 also requires investigating fluctuations or relationships that are **inconsistent with other relevant information**, even when the recorded amount is close to expectations. The absence of an expected change is a warning sign too: if Bear Co. doubled its sales force but recorded flat commission expense, the auditor wants to know why. For each such difference, the auditor:
 
@@ -85,7 +89,7 @@ A difference that cannot be explained and corroborated means the procedure has n
 
 For every substantive analytical procedure, AU-C 520 requires the auditor to document the expectation and the factors considered in developing it, the results of the comparison, and any additional procedures performed on significant differences and their results. PCAOB AS 2305 requires the same documentation when a substantive analytical procedure is the principal procedure for a significant assertion.
 
-### Worked Example
+### Worked Example {/* #worked-example */}
 
 Sloth Security sells alarm monitoring under monthly contracts. The auditor plans a substantive analytical procedure for revenue.
 
@@ -99,7 +103,7 @@ Notice that management's explanation did not end the work. The auditor corrobora
 
 ---
 
-## The Overall Review Near the End of the Audit
+## The Overall Review Near the End of the Audit {/* #the-overall-review-near-the-end-of-the-audit */}
 
 Near the end of the audit, the auditor steps back and reads the financial statements as a whole. Do the amounts and relationships make sense given everything learned about the entity, its industry, and the economy? This review often uses the same comparisons as planning (trends, ratios, the current year against expectations) but with audited figures.
 
@@ -107,13 +111,13 @@ If the review reveals a previously unrecognized risk of material misstatement, f
 
 ---
 
-## Analytics and Technology
+## Analytics and Technology {/* #analytics-and-technology */}
 
 Data analytics software has made analytical procedures far more powerful. Auditors can build expectations from disaggregated data, run regressions on thousands of data points, and visualize trends across every location. The underlying logic is unchanged: reliable data, a precise expectation, a defined threshold, and corroborated explanations. The [Audit Data Analytics](./audit-data-analytics.md) chapter covers the tools, data preparation, and visualizations.
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Point |
 |---|---|

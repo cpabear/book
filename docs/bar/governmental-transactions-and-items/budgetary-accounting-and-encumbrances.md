@@ -1,3 +1,7 @@
+---
+uid: bar-budgetary-accounting-and-encumbrances
+---
+
 # Budgetary Accounting and Encumbrances
 
 In a business, a budget is a management plan. In a government, the budget is law. When a city council adopts the General Fund budget, its **appropriations** become the legal limit on what each department may spend, and spending beyond that limit can be illegal. Governments therefore build the budget into the accounting records themselves, a practice called **budgetary integration**, and they track purchase orders as **encumbrances** so that no department commits more than it has been given.
@@ -6,7 +10,7 @@ The BAR blueprint asks you to recall the types of budgets governments use and to
 
 ---
 
-## Types of Budgets
+## Types of Budgets {/* #types-of-budgets */}
 
 Governments use several kinds of budgets, and they can be described along a few dimensions.
 
@@ -23,7 +27,7 @@ The level at which spending cannot exceed appropriations without legislative app
 
 ---
 
-## Budgetary Accounts and the Budget Entry
+## Budgetary Accounts and the Budget Entry {/* #budgetary-accounts-and-the-budget-entry */}
 
 Budgetary accounts are recorded alongside the actual accounts but with different names, so that planned and actual amounts never mix.
 
@@ -43,7 +47,7 @@ $$
 
 A positive result is a planned surplus and is credited. A negative result is a planned deficit and is debited.
 
-### Example: Original Budget With a Surplus
+### Example: Original Budget With a Surplus {/* #example-original-budget-with-a-surplus */}
 
 Bear City adopts a General Fund budget with estimated revenues of \$5,000,000 and appropriations of \$4,800,000. The planned surplus of \$200,000 is credited to Budgetary Fund Balance.
 
@@ -55,7 +59,7 @@ Cr. Budgetary Fund Balance[bud] 200,000
 
 None of these accounts records a real transaction. Estimated Revenues is a plan, not cash collected, and Appropriations is authority to spend, not spending. Actual revenues and expenditures are recorded separately as they occur.
 
-### Example: Original Budget With a Deficit and Transfers
+### Example: Original Budget With a Deficit and Transfers {/* #example-original-budget-with-a-deficit-and-transfers */}
 
 Polar Township adopts a budget with estimated revenues of \$3,200,000, an expected transfer in from another fund of \$150,000, appropriations of \$3,500,000, and an authorized transfer out of \$100,000. Inflows of \$3,350,000 fall short of outflows of \$3,600,000 by \$250,000, so Budgetary Fund Balance is debited.
 
@@ -69,7 +73,7 @@ Cr. Estimated Other Financing Uses[bud] 100,000
 
 ---
 
-## Budget Amendments and the Final Budget
+## Budget Amendments and the Final Budget {/* #budget-amendments-and-the-final-budget */}
 
 During the year the legislative body may amend the budget. Each amendment is recorded as its own entry for the **net change** only.
 
@@ -91,7 +95,7 @@ If a question asks for the entry to "record the final budget," check whether it 
 
 ---
 
-## Encumbrances
+## Encumbrances {/* #encumbrances */}
 
 An **encumbrance** is a commitment, such as a purchase order or a signed contract, for goods or services not yet received. Recording it sets aside part of the appropriation so the same money cannot be committed twice. The available appropriation at any moment is:
 
@@ -111,7 +115,7 @@ The life of an encumbrance has three steps:
 
 Textbooks name the credit account differently: Budgetary Fund Balance Reserved for Encumbrances, Encumbrances Outstanding, or Reserve for Encumbrances. Whatever the name, it is a budgetary account. It is not one of the five fund balance classifications of GASB 54.
 
-### Example: Goods Received at the Estimated Cost
+### Example: Goods Received at the Estimated Cost {/* #example-goods-received-at-the-estimated-cost */}
 
 Bear City issues a purchase order for \$75,000 of supplies.
 
@@ -132,7 +136,7 @@ Dr. Expenditures[xp] 75,000
 Cr. Vouchers Payable[l] 75,000
 ```
 
-### Example: Goods Received at a Different Cost
+### Example: Goods Received at a Different Cost {/* #example-goods-received-at-a-different-cost */}
 
 Bear City ordered office furniture estimated at \$40,000. The invoice is \$42,500. The encumbrance is reversed at the **estimated** amount, because that is the amount it was recorded at. The expenditure is recorded at the **actual** amount.
 
@@ -150,9 +154,9 @@ No other entry is needed for the \$2,500 difference. It simply uses \$2,500 more
 
 ---
 
-## Year-End
+## Year-End {/* #year-end */}
 
-### Closing the Budgetary Accounts
+### Closing the Budgetary Accounts {/* #closing-the-budgetary-accounts */}
 
 At year-end the budgetary accounts are closed by reversing the original budget and all amendments. For Bear City after its amendment:
 
@@ -164,7 +168,7 @@ Cr. Estimated Revenues[bud] 5,150,000
 
 Actual revenues and expenditures are closed separately to fund balance, as in any fund.
 
-### Outstanding Encumbrances
+### Outstanding Encumbrances {/* #outstanding-encumbrances */}
 
 Some purchase orders are still open at year-end. What happens to them depends on whether the government's appropriations **lapse** at year-end.
 
@@ -182,7 +186,7 @@ Outstanding encumbrances do not appear as expenditures in the GAAP-basis stateme
 
 ---
 
-## Complete Worked Example
+## Complete Worked Example {/* #complete-worked-example */}
 
 **Grizzly County General Fund, fiscal year 20X5.** Appropriations lapse at year-end, and the county intends to honor open purchase orders.
 
@@ -254,7 +258,7 @@ Cr. Fund Balance (Unassigned)[e] 45,000
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Event | Debit | Credit |
 |---|---|---|

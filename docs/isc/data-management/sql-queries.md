@@ -1,3 +1,7 @@
+---
+uid: isc-sql-queries
+---
+
 # SQL Queries
 
 Most audit data sets start life as a query. A list of journal entries to test, an aged receivables report, a file of vendor payments to scan for duplicates: someone wrote a few lines of **Structured Query Language (SQL)** to pull each one from a database. If the query asks for the wrong rows, the data set is wrong, and every procedure performed on it inherits the error without anyone noticing. A query that silently drops 3% of the population looks exactly like one that does not.
@@ -8,7 +12,7 @@ This chapter teaches you to read a query the way a reviewer does. It starts with
 
 ---
 
-## The Sample Database
+## The Sample Database {/* #the-sample-database */}
 
 **Bear Co.** keeps its customers and sales invoices in two related tables. Every example in this chapter runs against these rows, and every result shown is what the query returns.
 
@@ -42,9 +46,9 @@ CustomerID is the **primary key** of Customers: it identifies each customer. In 
 
 ---
 
-## Reading a SELECT Query
+## Reading a SELECT Query {/* #reading-a-select-query */}
 
-### The Basic Shape
+### The Basic Shape {/* #the-basic-shape */}
 
 `SELECT` retrieves data. Almost every query you will see on the exam is a `SELECT`, built from the same clauses in the same order:
 
@@ -69,7 +73,7 @@ A few conventions help you read any query:
 - `SELECT DISTINCT Status FROM Invoices` returns each value once: Paid, Open, and Disputed. `DISTINCT` is useful for seeing what values a column actually holds before you filter on it.
 - SQL keywords are not case-sensitive, and line breaks do not matter. Writing keywords in capitals is only a convention.
 
-### The Order a Query Runs In
+### The Order a Query Runs In {/* #the-order-a-query-runs-in */}
 
 A query is written in one order but processed in another. Knowing the processing order explains most of the rules in this chapter, such as why `WHERE` cannot filter on a total and `HAVING` can.
 
@@ -87,11 +91,11 @@ When you examine a query for completeness, the rows are lost in steps 1 to 4. Re
 
 ---
 
-## Filtering Rows with WHERE
+## Filtering Rows with WHERE {/* #filtering-rows-with-where */}
 
 The `WHERE` clause defines the population. It is where relevance and completeness are usually won or lost.
 
-### Comparison and Logical Operators
+### Comparison and Logical Operators {/* #comparison-and-logical-operators */}
 
 | Operator | Meaning | Example |
 |---|---|---|
@@ -122,7 +126,7 @@ SQL reads the condition as `Status = 'Open' OR (Status = 'Disputed' AND Amount >
 
 Parentheses fix it. `WHERE (Status = 'Open' OR Status = 'Disputed') AND Amount > 10000` returns only invoices 5002, 5003, and 5005. Whenever a `WHERE` clause mixes `AND` and `OR` without parentheses, work out what it really says before you trust the result.
 
-### IN, BETWEEN, and LIKE
+### IN, BETWEEN, and LIKE {/* #in-between-and-like */}
 
 | Operator | Meaning | Example |
 |---|---|---|
@@ -154,7 +158,7 @@ That is right here, because InvoiceDate holds dates only. But many systems store
 WHERE InvoiceDate >= '2026-12-01' AND InvoiceDate < '2027-01-01'
 ```
 
-### Missing Values: NULL
+### Missing Values: NULL {/* #missing-values-null */}
 
 **NULL** marks a value that is missing or unknown. It is not zero and not blank text, and it does not behave like an ordinary value. Any comparison with NULL, even `= NULL`, is neither true nor false but unknown, and `WHERE` keeps only rows whose condition is true. Three consequences follow:
 
@@ -166,9 +170,9 @@ The same logic catches `<>`. If some invoices had no Status recorded, `WHERE Sta
 
 ---
 
-## Summarizing with Aggregate Functions
+## Summarizing with Aggregate Functions {/* #summarizing-with-aggregate-functions */}
 
-### COUNT, SUM, AVG, MIN, and MAX
+### COUNT, SUM, AVG, MIN, and MAX {/* #count-sum-avg-min-and-max */}
 
 An **aggregate function** turns many rows into one value. Every function except `COUNT(*)` **ignores NULLs**, which is usually what you want and occasionally a trap.
 
@@ -188,7 +192,7 @@ FROM Customers
 
 `COUNT(*)` counts rows, so it finds all 5 customers. `COUNT(CreditLimit)` counts only rows where that column has a value, so it finds 4. The gap between the two is a quick way to measure missing data. `AVG` divides the \$160,000 total by the 4 customers that have a limit, giving \$40,000, not by all 5 (which would give \$32,000). `COUNT(DISTINCT CustomerID)` counts different values: run against Invoices it returns 5, because customer 199 counts too.
 
-### GROUP BY and HAVING
+### GROUP BY and HAVING {/* #group-by-and-having */}
 
 `GROUP BY` produces one result row per group instead of one for the whole table. Every column in the `SELECT` list must either be in the `GROUP BY` or sit inside an aggregate function.
 
@@ -226,11 +230,11 @@ HAVING SUM(Amount) > 20000
 
 ---
 
-## Combining Tables with Joins
+## Combining Tables with Joins {/* #combining-tables-with-joins */}
 
 Accounting data is spread across tables on purpose (that is what normalization does), so most useful queries join them. A **join** matches rows in two tables on a related column, usually a foreign key to a primary key. The join type decides what happens to rows that have no match, and that is a completeness question every time.
 
-### Inner Joins
+### Inner Joins {/* #inner-joins */}
 
 An **inner join** (written `INNER JOIN` or just `JOIN`) returns only rows that have a match in **both** tables. This query lists open invoices with customer names:
 
@@ -251,7 +255,7 @@ WHERE i.Status = 'Open'
 
 There are six open invoices, but only five come back. Invoice 5007 points to customer 199, who has no row in Customers, so the inner join drops it without any warning. The result totals \$106,000. The Invoices table alone shows \$110,000 open. A reviewer who **reconciles the record count and control total** of the result to the source table finds the \$4,000 gap at once; a reviewer who only reads the result never will. And the missing invoice is exactly the one most worth investigating: a receivable from a customer the system does not know.
 
-### Left Joins and Finding Unmatched Records
+### Left Joins and Finding Unmatched Records {/* #left-joins-and-finding-unmatched-records */}
 
 A **left join** (`LEFT JOIN`, also called a left outer join) returns **every** row from the first (left) table, matched where possible, with NULLs where the second table has no match. Changing the join type in the query above returns all six open invoices, with invoice 5007 showing a NULL customer name.
 
@@ -287,7 +291,7 @@ ORDER BY Total DESC
 
 Sun Bear Sporting appears with a count of 0 because the query counts `i.InvoiceID`, which is NULL for it. `COUNT(*)` would have counted the row itself and shown 1. Notice also what this query does **not** show: invoice 5007, because it starts from Customers. The left table decides which rows are guaranteed to appear.
 
-### Right and Full Outer Joins
+### Right and Full Outer Joins {/* #right-and-full-outer-joins */}
 
 A **right join** keeps every row of the second table instead of the first; any right join can be rewritten as a left join by swapping the tables. A **full outer join** keeps every row from both tables, matched where possible, which suits a two-way comparison such as reconciling a subledger to a bank file: unmatched items on either side appear with NULLs on the other.
 
@@ -298,7 +302,7 @@ A **right join** keeps every row of the second table instead of the first; any r
 | `RIGHT JOIN` | All rows from the right table, plus matches | Same as a left join with the tables swapped |
 | `FULL OUTER JOIN` | All rows from both tables | Two-way reconciliations |
 
-### Subqueries
+### Subqueries {/* #subqueries */}
 
 A **subquery** is a query inside another query, usually in the `WHERE` clause. This one returns invoices billed to Illinois customers (5001, 5003, and 5006):
 
@@ -312,7 +316,7 @@ WHERE CustomerID IN (SELECT CustomerID FROM Customers WHERE State = 'IL')
 
 ---
 
-## String Functions
+## String Functions {/* #string-functions */}
 
 Text fields are where data from different people and systems disagrees: extra spaces, inconsistent capitals, dashes in some ID numbers and not others. **String functions** clean or take apart text so that values that mean the same thing compare as equal.
 
@@ -374,7 +378,7 @@ It returns Salmon Logistics (4455) and Cub Consulting (NULL). Without the `OR Ta
 
 ---
 
-## Commands That Change Data or Structure
+## Commands That Change Data or Structure {/* #commands-that-change-data-or-structure */}
 
 `SELECT` only reads. The other SQL commands change data, change the database's structure, or change who may do either, which makes them a controls topic as much as a syntax topic.
 
@@ -412,7 +416,7 @@ Access is granted and removed the same way: `GRANT SELECT ON Invoices TO audit_t
 
 ---
 
-## Examining a Query for Relevance and Completeness
+## Examining a Query for Relevance and Completeness {/* #examining-a-query-for-relevance-and-completeness */}
 
 A data set is **relevant** if it is the population the procedure needs: the right table, the right columns, the right period, and the right kind of transaction. It is **complete** if nothing that belongs in that population was left out. Work through a query in processing order:
 
@@ -425,7 +429,7 @@ A data set is **relevant** if it is the population the procedure needs: the righ
 
 The three examples below apply the checklist.
 
-### Example: Revenue Journal Entries
+### Example: Revenue Journal Entries {/* #example-revenue-journal-entries */}
 
 An auditor at **Bear Co.** needs every 2026 journal entry line posted to revenue accounts. The proposed query is:
 
@@ -439,7 +443,7 @@ WHERE AccountCode LIKE '4%'
 
 Bear Co.'s system stores debits as positive amounts and credits as negative amounts. Revenue is recorded with credits, so `Amount > 0` keeps only the **debits** to revenue (returns, reversals, and corrections) and drops the entries that record revenue itself. The data set is badly incomplete, and that condition should be removed. Two more checks are worth making. `LIKE '4%'` is relevant only if every revenue account, and nothing but revenue accounts, begins with 4, which the chart of accounts will confirm. And if PostDate stores a time, `BETWEEN ... '2026-12-31'` misses the postings made on December 31 after midnight, which are the ones a cutoff test most needs; `PostDate < '2027-01-01'` avoids the problem. Finally, the total of the corrected result should agree with the activity in the revenue accounts in the general ledger.
 
-### Example: Duplicate Payments
+### Example: Duplicate Payments {/* #example-duplicate-payments */}
 
 Bear Co.'s internal auditor wants to find vendor invoices paid twice. Its payments table holds six payments to the vendors listed in the string functions section:
 
@@ -481,7 +485,7 @@ HAVING COUNT(*) > 1
 
 Even the improved query has limits worth stating in the workpapers: it misses a duplicate keyed as "H1001" without the dash, or paid to a second vendor record for the same supplier. A fuller test would also look for the same vendor and amount paid within a few days under any invoice number.
 
-### Example: Customers Over Their Credit Limit
+### Example: Customers Over Their Credit Limit {/* #example-customers-over-their-credit-limit */}
 
 Bear Co.'s credit manager uses this query to list customers whose unpaid balance exceeds their credit limit:
 
@@ -502,7 +506,7 @@ The result is accurate as far as it goes: Grizzly Inc. owes \$75,000 against a \
 
 ---
 
-## Dialect Differences
+## Dialect Differences {/* #dialect-differences */}
 
 Every database product speaks a slightly different version of SQL. Exam questions use standard forms, but you may see these variations, and none of them changes the logic of a query:
 
@@ -517,7 +521,7 @@ Every database product speaks a slightly different version of SQL. Exam question
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Point |
 |---|---|
@@ -537,7 +541,7 @@ Every database product speaks a slightly different version of SQL. Exam question
 
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 Questions 1, 2, and 8 use the sample Customers and Invoices tables. Question 4 uses the Vendors table from the string functions section and the Payments table from the duplicate payments example.
 

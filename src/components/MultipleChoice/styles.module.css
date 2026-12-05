@@ -1,0 +1,726 @@
+/* Multiple-choice question card, copied from Dataslope's
+   MultipleChoiceQuestion.module.css (github.com/dataslope/dataslope, MIT).
+   The rules and colors are Dataslope's; three things are adapted to the book:
+
+   - Dataslope's brand palette (--ds-*, from its app/brand.css) is defined
+     here on the shell, since the book does not load it.
+   - Fonts come from the book (Inter through --ifm-font-family-base), and the
+     dark card takes the page background (--ifm-background-color).
+   - Font sizes are in em, so the card follows the reader's text size (the
+     "Aa" control). The card is 14px at the default size, as in Dataslope;
+     each size below is the original px value divided by its parent's. */
+
+.cardShell {
+  --ds-white: #ffffff;
+  --ds-black: #000000;
+  --ds-gray-50: #f9fafb;
+  --ds-gray-100: #f3f4f6;
+  --ds-gray-200: #e5e7eb;
+  --ds-gray-300: #d1d5db;
+  --ds-gray-400: #9ca3af;
+  --ds-gray-700: #374151;
+  --ds-gray-900: #111827;
+  --ds-green: var(--ds-green-500);
+  --ds-green-50: #e8f9e6;
+  --ds-green-100: #d4f3d1;
+  --ds-green-200: #b4eaaf;
+  --ds-green-300: #93e08e;
+  --ds-green-500: #20c621;
+  --ds-green-600: #0aa80f;
+  --ds-green-700: #008b03;
+  --ds-red: var(--ds-red-500);
+  --ds-red-50: #ffedec;
+  --ds-red-100: #ffdcda;
+  --ds-red-200: #ffc2bf;
+  --ds-red-300: #ffa6a3;
+  --ds-red-500: #ff4f59;
+  --ds-red-600: #dc3f49;
+  --ds-red-700: #ba303a;
+  --ds-blue-500: #148cff;
+  --ds-blue-600: #0878dd;
+}
+
+.card {
+  /* Semantic aliases, mirroring Dataslope's challenge card naming. */
+  --mc-bg: var(--ds-white);
+  --mc-bg-subtle: var(--ds-gray-50);
+  --mc-bg-hover: var(--ds-gray-100);
+  --mc-border: var(--ds-gray-200);
+  --mc-border-light: var(--ds-gray-100);
+  --mc-text: var(--ds-gray-900);
+  --mc-text-muted: var(--ds-gray-400);
+  --mc-accent: var(--ds-blue-600);
+
+  --mc-font-ui: var(--ifm-font-family-base);
+  --mc-font-mono: var(--ifm-font-family-monospace);
+  --mc-radius: 8px;
+
+  background: var(--mc-bg);
+  border: 1px solid var(--mc-border);
+  border-radius: var(--mc-radius);
+  /* Elevation comes from the striped `.cardShell::after` (below), not a
+     box-shadow. `overflow: hidden` clips the card's rounded-corner content,
+     so the offset stripe layer lives on the shell to escape that clip. */
+  overflow: hidden;
+  font-family: var(--mc-font-ui);
+  color: var(--mc-text);
+  font-size: 0.875em; /* 14px */
+  line-height: 1.5;
+  letter-spacing: normal;
+  position: relative;
+}
+
+/* Striped hard-offset elevation */
+.cardShell {
+  position: relative;
+  isolation: isolate;
+  /* The striped elevation is absolutely positioned, so it hangs past the
+     bottom edge without taking up layout; the larger bottom margin keeps
+     room for it. */
+  margin: 1rem 0 2rem;
+  --mc-shadow-offset: 6px;
+  --mc-shadow-color: color-mix(in srgb, var(--ds-black) 6%, transparent);
+  --mc-shadow-stripe: 1px;
+  --mc-shadow-period: 4px;
+  --mc-shadow-border-color: var(--ds-gray-200); /* matches --mc-border */
+}
+
+.cardShell::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: var(--mc-shadow-offset) calc(-1 * var(--mc-shadow-offset))
+    calc(-1 * var(--mc-shadow-offset)) var(--mc-shadow-offset);
+  border: 1px solid var(--mc-shadow-border-color);
+  border-radius: 8px; /* matches --mc-radius */
+  background: repeating-linear-gradient(
+    45deg,
+    var(--mc-shadow-color) 0,
+    var(--mc-shadow-color) var(--mc-shadow-stripe),
+    transparent var(--mc-shadow-stripe),
+    transparent var(--mc-shadow-period)
+  );
+  pointer-events: none;
+}
+
+/* Header */
+
+.header {
+  padding: 16px 20px 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.9286em; /* 13px */
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--ds-blue-500);
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+/* The icon sits at the em box of the label rather than under it. */
+.badge svg {
+  width: 1em; /* 13px */
+  height: 1em;
+  flex-shrink: 0;
+}
+
+.modeLabel {
+  font-size: 0.8571em; /* 12px */
+  color: var(--mc-text-muted);
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-left: auto;
+}
+
+.modeLabel svg {
+  width: 1.0833em; /* 13px */
+  height: 1.0833em;
+}
+
+/* Question body */
+
+.body {
+  padding: 10px 20px 14px;
+}
+
+.bodyMd {
+  font-size: 1.0714em; /* 15px */
+  line-height: 1.65;
+  color: var(--mc-text);
+}
+
+.bodyMd p {
+  margin: 0 0 10px;
+}
+
+.bodyMd p:last-child {
+  margin-bottom: 0;
+}
+
+.bodyMd strong {
+  color: var(--mc-text);
+  font-weight: 600;
+}
+
+.bodyMd em {
+  font-style: italic;
+}
+
+.bodyMd code {
+  font-family: var(--mc-font-mono);
+  font-size: 0.9em; /* 13.5px */
+  background: var(--ds-gray-100);
+  border: none;
+  border-radius: 4px;
+  padding: 1px 5px;
+  color: var(--ds-gray-900);
+}
+
+.bodyMd ul,
+.bodyMd ol {
+  padding-left: 22px;
+  margin: 8px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.bodyMd li + li {
+  margin-top: 0;
+}
+
+.bodyMd a {
+  color: var(--mc-accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.bodyMd pre {
+  margin: 8px 0;
+  padding: 12px 14px;
+  background: var(--mc-bg-subtle);
+  border-radius: 5px;
+  font-family: var(--mc-font-mono);
+  font-size: 0.9em; /* 13.5px */
+  overflow-x: auto;
+}
+
+.bodyMd pre code {
+  background: transparent;
+  border: none;
+  padding: 0;
+  font-size: inherit;
+}
+
+/* Choices */
+
+.choiceList {
+  margin: 0;
+  padding: 14px 20px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.choiceItem {
+  margin: 4px 0;
+}
+
+.choice {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 12px;
+  border-radius: 6px;
+  background: var(--mc-bg);
+  cursor: pointer;
+  transition:
+    background 0.12s,
+    border-color 0.12s,
+    box-shadow 0.12s;
+  position: relative;
+}
+
+.choice:not([data-locked="true"]):hover {
+  background: var(--ds-gray-50);
+}
+
+.choice[data-locked="true"] {
+  cursor: default;
+}
+
+/* Post-submit verdicts. */
+.choice[data-verdict="correct-selected"],
+.choice[data-verdict="correct-missed"] {
+  background: var(--ds-green-50);
+  box-shadow: none;
+}
+
+.choice[data-verdict="wrong-selected"] {
+  background: var(--ds-red-50);
+  box-shadow: none;
+}
+
+/* A native radio input restyled as a quiet dot, so the browser's focus ring
+   still works. */
+.choiceInput {
+  -webkit-appearance: none;
+  appearance: none;
+  font-size: inherit;
+  width: 1em; /* 14px */
+  height: 1em;
+  flex-shrink: 0;
+  margin: 0.2143em 0 0; /* 3px */
+  cursor: inherit;
+  background: var(--ds-gray-100);
+  border-radius: 50%;
+  box-shadow: none;
+  transition:
+    box-shadow 0.12s,
+    background 0.12s;
+}
+
+.choiceInput:checked {
+  background: radial-gradient(circle, #fff 30%, var(--ds-gray-900) 31%);
+  box-shadow: none;
+}
+
+.choiceLabel {
+  flex: 1;
+  min-width: 0;
+  color: var(--mc-text);
+  font-size: 1.0357em; /* 14.5px */
+  line-height: 1.55;
+}
+
+.choiceLabel p {
+  margin: 0;
+}
+
+.choiceLabel p + p {
+  margin-top: 8px;
+}
+
+.choiceLabel code {
+  font-family: var(--mc-font-mono);
+  font-size: 0.931em; /* 13.5px */
+  background: var(--ds-gray-100);
+  border: none;
+  border-radius: 4px;
+  padding: 1px 5px;
+  color: var(--ds-gray-900);
+}
+
+/* Code blocks inside choice labels (multi-line answers). */
+.choiceLabel pre {
+  margin: 8px 0 0;
+  padding: 12px 14px;
+  background: var(--mc-bg-subtle);
+  border-radius: 5px;
+  font-family: var(--mc-font-mono);
+  font-size: 0.931em; /* 13.5px */
+  overflow-x: auto;
+}
+
+/* No space above a block that opens the label. */
+.choiceLabel > :first-child {
+  margin-top: 0;
+}
+
+.choiceLabel > :last-child {
+  margin-bottom: 0;
+}
+
+.choiceLabel pre code {
+  background: transparent;
+  border: none;
+  padding: 0;
+  font-size: inherit;
+}
+
+.choiceMark {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.4286em; /* 20px */
+  height: 1.4286em;
+  border-radius: 50%;
+  margin-top: 1px;
+}
+
+.choiceMark svg {
+  width: 0.9286em; /* 13px */
+  height: 0.9286em;
+}
+
+.choice[data-verdict="correct-selected"] .choiceMark,
+.choice[data-verdict="correct-missed"] .choiceMark {
+  background: var(--ds-green-100);
+  color: var(--ds-green-700);
+}
+
+.choice[data-verdict="wrong-selected"] .choiceMark {
+  background: var(--ds-red-100);
+  color: var(--ds-red-700);
+}
+
+.choiceExplanation {
+  margin-top: 8px;
+  padding: 8px 10px;
+  border-left: 3px solid var(--mc-border);
+  background: var(--mc-bg-subtle);
+  border-radius: 4px;
+  font-size: 0.9643em; /* 13.5px */
+  line-height: 1.6;
+  color: var(--ds-gray-700);
+}
+
+.choiceExplanation p {
+  margin: 0 0 6px;
+}
+
+.choiceExplanation p:last-child {
+  margin-bottom: 0;
+}
+
+/* Inline code inside a neutral (unselected) explanation. The verdict
+   variants below override the colors on green and red rows. */
+.choiceExplanation code {
+  font-family: var(--mc-font-mono);
+  font-size: 0.9259em; /* 12.5px */
+  background: var(--ds-gray-100);
+  border: none;
+  border-radius: 4px;
+  padding: 1px 5px;
+  color: var(--ds-gray-700);
+}
+
+.choice[data-verdict="correct-selected"] .choiceExplanation,
+.choice[data-verdict="correct-missed"] .choiceExplanation {
+  border-left-color: var(--ds-green-500);
+  background: var(--ds-white);
+}
+
+.choice[data-verdict="wrong-selected"] .choiceExplanation {
+  border-left-color: var(--ds-red-600);
+  background: var(--ds-white);
+}
+
+/* In light mode, code inside green and red choice rows gets a tinted
+   background so it does not look out of place on the colored surface. */
+.choice[data-verdict="correct-selected"] .choiceLabel code,
+.choice[data-verdict="correct-missed"] .choiceLabel code {
+  background: var(--ds-green-200);
+  color: var(--ds-green-700);
+}
+
+.choice[data-verdict="wrong-selected"] .choiceLabel code {
+  background: var(--ds-red-200);
+  color: var(--ds-red-700);
+}
+
+.choice[data-verdict="correct-selected"] .choiceExplanation code,
+.choice[data-verdict="correct-missed"] .choiceExplanation code {
+  background: var(--ds-green-100);
+  color: var(--ds-green-700);
+}
+
+.choice[data-verdict="wrong-selected"] .choiceExplanation code {
+  background: var(--ds-red-100);
+  color: var(--ds-red-700);
+}
+
+/* The explanation sits inside the choice body, after the label, so it
+   always lines up below a multi-line label. */
+.choiceContent {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Action bar */
+
+.actionBar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border-top: 1px solid var(--mc-border-light);
+  background: var(--mc-bg-subtle);
+}
+
+.retryBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--ds-white);
+  color: var(--mc-text);
+  border: 1px solid var(--mc-border);
+  border-radius: 6px;
+  padding: 7px 12px;
+  font-family: var(--mc-font-ui);
+  font-size: 0.9643em; /* 13.5px */
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    background 0.12s,
+    border-color 0.12s,
+    color 0.12s;
+}
+
+.retryBtn svg {
+  width: 0.963em; /* 13px */
+  height: 0.963em;
+}
+
+.retryBtn:hover {
+  background: var(--mc-bg-hover);
+  border-color: var(--ds-gray-300);
+  color: var(--mc-text);
+}
+
+/* Status banner: a solid green or red band with white text, using the 500
+   shades in light mode and the 600 shades in dark mode (below). */
+.banner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  font-size: 1em; /* 14px */
+  font-weight: 500;
+  color: #fff;
+}
+
+.banner[data-state="pass"] {
+  background: var(--ds-green-500);
+}
+
+.banner[data-state="fail"] {
+  background: var(--ds-red-500);
+}
+
+.bannerIcon {
+  width: 1.5714em; /* 22px */
+  height: 1.5714em;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  /* A lighter well of the band color, so the white mark reads. */
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.bannerIcon svg {
+  width: 1em; /* 14px */
+  height: 1em;
+}
+
+/* Overall explanation */
+
+.overall {
+  padding: 14px 20px 16px;
+  background: var(--mc-bg);
+}
+
+.overallLabel {
+  font-size: 0.9286em; /* 13px */
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--mc-text-muted);
+  margin-bottom: 8px;
+}
+
+.overallBody {
+  font-size: 1em; /* 14px */
+  line-height: 1.7;
+  color: var(--ds-gray-700);
+}
+
+.overallBody p {
+  margin: 0 0 8px;
+}
+
+.overallBody p:last-child {
+  margin-bottom: 0;
+}
+
+.overallBody code {
+  font-family: var(--mc-font-mono);
+  font-size: 0.9643em; /* 13.5px */
+  background: var(--ds-gray-100);
+  border: none;
+  border-radius: 4px;
+  padding: 1px 5px;
+  color: var(--ds-gray-900);
+}
+
+/* Dark mode: re-bind the semantic --mc-* tokens to darker values and leave
+   the structural rules above untouched. */
+:global([data-theme="dark"]) .card {
+  /* The page background, so the card blends with the surrounding page. All
+     surface tokens mix with black so they stay neutral. */
+  --mc-bg: var(--ifm-background-color);
+  --mc-bg-subtle: color-mix(in srgb, var(--ifm-background-color) 85%, #000000);
+  --mc-bg-hover: #222222;
+  --mc-border: #2e2e2e;
+  --mc-border-light: #232323;
+  --mc-text: #e0e0e0;
+  --mc-text-muted: #808080;
+}
+
+/* Dark-mode stripe tint (set on the shell, which owns the elevation). */
+:global([data-theme="dark"]) .cardShell {
+  --mc-shadow-color: color-mix(in srgb, var(--ds-white) 10%, transparent);
+  --mc-shadow-border-color: #2e2e2e; /* matches dark --mc-border */
+}
+
+:global([data-theme="dark"]) .choice[data-verdict="correct-selected"],
+:global([data-theme="dark"]) .choice[data-verdict="correct-missed"] {
+  background: color-mix(in srgb, var(--ds-green) 15%, transparent);
+}
+
+:global([data-theme="dark"]) .choice[data-verdict="wrong-selected"] {
+  background: color-mix(in srgb, var(--ds-red) 15%, transparent);
+}
+
+/* Verdict banner: the 600 shades on dark surfaces. */
+:global([data-theme="dark"]) .banner[data-state="pass"] {
+  background: var(--ds-green-600);
+}
+
+:global([data-theme="dark"]) .banner[data-state="fail"] {
+  background: var(--ds-red-600);
+}
+
+:global([data-theme="dark"]) .choiceLabel code,
+:global([data-theme="dark"]) .choiceExplanation code,
+:global([data-theme="dark"]) .bodyMd code,
+:global([data-theme="dark"]) .overallBody code {
+  background: #252525;
+  color: var(--mc-text);
+}
+
+:global([data-theme="dark"]) .bodyMd pre,
+:global([data-theme="dark"]) .choiceLabel pre {
+  background: #1a1a1a;
+}
+
+/* Code inside pre stays transparent, so it does not show the lighter inline
+   code background on top of the pre's. */
+:global([data-theme="dark"]) .bodyMd pre code,
+:global([data-theme="dark"]) .choiceLabel pre code {
+  background: transparent;
+}
+
+/* Unselected radio: no ring, a subtle fill close to the page background. */
+:global([data-theme="dark"]) .choiceInput:not(:checked) {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* Explanation boxes in verdict rows use white in light mode; in dark mode
+   they take a translucent tint of the row color. */
+:global([data-theme="dark"])
+  .choice[data-verdict="correct-selected"]
+  .choiceExplanation,
+:global([data-theme="dark"])
+  .choice[data-verdict="correct-missed"]
+  .choiceExplanation {
+  background: color-mix(in srgb, var(--ds-green) 8%, transparent);
+}
+
+:global([data-theme="dark"])
+  .choice[data-verdict="wrong-selected"]
+  .choiceExplanation {
+  background: color-mix(in srgb, var(--ds-red) 8%, transparent);
+}
+
+/* Choice marks: translucent dark tints instead of the light fills. */
+:global([data-theme="dark"]) .choice[data-verdict="correct-selected"] .choiceMark,
+:global([data-theme="dark"]) .choice[data-verdict="correct-missed"] .choiceMark {
+  background: color-mix(in srgb, var(--ds-green) 20%, transparent);
+  color: var(--ds-green-300);
+}
+
+:global([data-theme="dark"]) .choice[data-verdict="wrong-selected"] .choiceMark {
+  background: color-mix(in srgb, var(--ds-red) 20%, transparent);
+  color: var(--ds-red-300);
+}
+
+/* The retry button is white in light mode. */
+:global([data-theme="dark"]) .retryBtn {
+  background: var(--mc-bg-subtle);
+  border-color: var(--mc-border);
+  color: var(--mc-text);
+}
+
+:global([data-theme="dark"]) .retryBtn:hover {
+  background: var(--mc-bg-hover);
+  border-color: #3a3a3a;
+}
+
+/* Choice hover in dark mode uses the dark hover token instead of the light
+   gray-50 that the base rule names directly. */
+:global([data-theme="dark"]) .choice:not([data-locked="true"]):hover {
+  background: var(--mc-bg-hover);
+}
+
+/* Explanation text is white in dark mode so it stays legible on every
+   surface: the neutral background of the choices the reader did not pick,
+   and the tinted green and red verdict rows. */
+:global([data-theme="dark"]) .choiceExplanation {
+  color: #ffffff;
+}
+
+/* Neutral checked state for the radio input in dark mode. */
+:global([data-theme="dark"]) .choiceInput:checked {
+  background: radial-gradient(circle, white 30%, #fff6 31%);
+  box-shadow: none;
+}
+
+/* Inline code inside verdict explanations: a tint that blends with the dark
+   green or red surface instead of gray. */
+:global([data-theme="dark"])
+  .choice[data-verdict="correct-selected"]
+  .choiceExplanation
+  code,
+:global([data-theme="dark"])
+  .choice[data-verdict="correct-missed"]
+  .choiceExplanation
+  code {
+  background: color-mix(in srgb, var(--ds-green) 30%, transparent);
+  color: var(--ds-green-200);
+}
+
+:global([data-theme="dark"])
+  .choice[data-verdict="wrong-selected"]
+  .choiceExplanation
+  code {
+  background: color-mix(in srgb, var(--ds-red) 30%, transparent);
+  color: var(--ds-red-200);
+}
+
+/* Overall explanation text is white in dark mode. */
+:global([data-theme="dark"]) .overallBody {
+  color: #ffffff;
+}
+
+/* A slightly thinner hard shadow, so the offset does not dominate on narrow
+   screens. */
+@media (max-width: 640px) {
+  .cardShell {
+    --mc-shadow-offset: 5px;
+  }
+}

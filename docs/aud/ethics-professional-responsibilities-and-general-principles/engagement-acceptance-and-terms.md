@@ -1,3 +1,7 @@
+---
+uid: aud-engagement-acceptance-and-terms
+---
+
 # Engagement Acceptance and Terms
 
 The most effective way for an audit firm to avoid a bad audit is to avoid a bad client. Before any planning begins, the auditor decides whether to accept (or continue) the engagement and then agrees with the client, in writing, on exactly what the engagement involves. This step protects the firm, but it also protects users: an auditor who accepts an engagement without the right conditions in place may end up unable to form an opinion at all. This chapter covers the preconditions for an audit, the other factors in the acceptance decision (including communication with a predecessor auditor), the engagement letter, recurring engagements, and requests to change the engagement after it has started.
@@ -6,7 +10,7 @@ For nonissuers, the governing standard is AU-C 210. For issuers, AS 2101 treats 
 
 ---
 
-## Preconditions for an Audit
+## Preconditions for an Audit {/* #preconditions-for-an-audit */}
 
 Before accepting an audit, the auditor must establish that two **preconditions** are present.
 
@@ -22,7 +26,7 @@ Management also agrees to provide written representations at the end of the audi
 
 ---
 
-## Deciding Whether to Accept the Client
+## Deciding Whether to Accept the Client {/* #deciding-whether-to-accept-the-client */}
 
 Meeting the preconditions is necessary but not enough. The firm also considers:
 
@@ -30,7 +34,7 @@ Meeting the preconditions is necessary but not enough. The firm also considers:
 - **Competence and resources.** Whether the firm has the people, expertise, and time to do the work properly.
 - **Independence and ethics.** Whether the firm can meet all applicable independence requirements.
 
-### Communicating With the Predecessor Auditor
+### Communicating With the Predecessor Auditor {/* #communicating-with-the-predecessor-auditor */}
 
 When an entity changes auditors, the **successor auditor** must communicate with the **predecessor auditor** before accepting the engagement. The successor first asks management to authorize the predecessor to respond fully, then asks the predecessor about matters that will help in the acceptance decision:
 
@@ -55,7 +59,7 @@ The **successor** initiates the communication, and the **client** must give perm
 
 ---
 
-## The Engagement Letter
+## The Engagement Letter {/* #the-engagement-letter */}
 
 The auditor and management (or those charged with governance, as appropriate) must agree on the terms of the engagement, and the agreed terms must be documented in an **engagement letter** or other suitable written agreement. The letter prevents misunderstandings about what the auditor will and will not do.
 
@@ -76,7 +80,7 @@ Letters commonly include other terms as well, such as fees and billing, the timi
 
 ---
 
-## Recurring Engagements
+## Recurring Engagements {/* #recurring-engagements */}
 
 For a continuing client, the auditor does not have to issue a new engagement letter every year. Each year, however, the auditor must assess whether circumstances require revising the terms and whether the entity needs to be reminded of the existing terms. A new or revised letter is usually appropriate when there is:
 
@@ -91,7 +95,7 @@ Issuer audits work differently. Under AS 1301, the auditor establishes the terms
 
 ---
 
-## Changes in the Terms of the Engagement
+## Changes in the Terms of the Engagement {/* #changes-in-the-terms-of-the-engagement */}
 
 Sometimes, after an audit has begun, management asks to change it, most often to a lower level of service such as a review or a compilation. The auditor should agree only if there is **reasonable justification** for the change. Legitimate reasons include:
 
@@ -106,7 +110,7 @@ If the auditor agrees to a justified change, the auditor and management agree on
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key takeaway |
 |---|---|

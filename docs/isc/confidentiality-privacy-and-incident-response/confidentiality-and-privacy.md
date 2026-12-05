@@ -1,3 +1,7 @@
+---
+uid: isc-confidentiality-and-privacy
+---
+
 # Confidentiality and Privacy
 
 Every organization holds information it must not let out: merger plans, pricing, source code, and personal data about customers and employees. **Confidentiality** is about keeping sensitive information away from people who should not see it. **Privacy** is about respecting the rights of the people the information describes. The two overlap heavily, and both are Trust Services categories, which is why they sit together in the blueprint and in many SOC 2® reports.
@@ -6,11 +10,11 @@ This chapter begins with encryption, the main technical tool for keeping data co
 
 ---
 
-## Encryption Fundamentals
+## Encryption Fundamentals {/* #encryption-fundamentals */}
 
 **Encryption** turns readable data (**plaintext**) into unreadable data (**ciphertext**) using an algorithm and a **key**. Only someone with the right key can turn it back (**decryption**). The strength of encryption depends on the algorithm and on keeping the keys secret, so key management is as important as the encryption itself.
 
-### Symmetric and Asymmetric Encryption
+### Symmetric and Asymmetric Encryption {/* #symmetric-and-asymmetric-encryption */}
 
 | Feature | Symmetric Encryption | Asymmetric Encryption |
 |---|---|---|
@@ -28,7 +32,7 @@ With asymmetric encryption, the direction matters. To send someone a confidentia
 
 :::
 
-### Hashing
+### Hashing {/* #hashing */}
 
 **Hashing** is a one-way function: it turns any input into a fixed-length output (a **hash** or digest), and the input cannot be recovered from the hash. Changing even one character of the input produces a completely different hash. Hashing therefore checks **integrity** (has the data changed?) rather than providing confidentiality.
 
@@ -39,11 +43,11 @@ With asymmetric encryption, the direction matters. To send someone a confidentia
 | **SHA-256** (part of SHA-2) | 256 bits | Current standard |
 | **SHA-3** | 224 to 512 bits | Newer standard, built on a different design |
 
-### Public Key Infrastructure (PKI)
+### Public Key Infrastructure (PKI) {/* #public-key-infrastructure-pki */}
 
 Asymmetric encryption only works if you can trust that a public key really belongs to the person or website it claims to. **Public key infrastructure (PKI)** provides that trust through **digital certificates**, electronic documents that bind a public key to an identity. A **certificate authority (CA)** verifies the identity and signs the certificate, sometimes relying on a **registration authority (RA)** to do the verification. Certificates that are compromised or no longer valid are revoked and listed on a **certificate revocation list (CRL)**.
 
-### Data at Rest and Data in Transit
+### Data at Rest and Data in Transit {/* #data-at-rest-and-data-in-transit */}
 
 | State | Description | Common Controls |
 |---|---|---|
@@ -54,7 +58,7 @@ Asymmetric encryption only works if you can trust that a public key really belon
 
 ---
 
-## Confidentiality and Privacy Compared
+## Confidentiality and Privacy Compared {/* #confidentiality-and-privacy-compared */}
 
 | Dimension | Confidentiality | Privacy |
 |---|---|---|
@@ -68,7 +72,7 @@ Privacy depends on confidentiality, since personal data that leaks has obviously
 
 ---
 
-## Protecting Confidential Data in Applications
+## Protecting Confidential Data in Applications {/* #protecting-confidential-data-in-applications */}
 
 The blueprint asks how confidential data is protected during the design, development, testing, and implementation of applications that use it. The main concern is that developers and testers need realistic data, but they should not see real Social Security numbers or card numbers. Several techniques help:
 
@@ -95,7 +99,7 @@ Each stage of the development life cycle has its own job:
 
 ---
 
-## Data Loss Prevention (DLP)
+## Data Loss Prevention (DLP) {/* #data-loss-prevention-dlp */}
 
 **Data loss prevention (DLP)** is the set of tools, policies, and processes that detect and stop sensitive data from leaving the organization without authorization.
 
@@ -113,7 +117,7 @@ DLP is only as good as its rules. It can protect only the kinds of data it has b
 
 ---
 
-## Financial and Operational Implications of a Data Breach
+## Financial and Operational Implications of a Data Breach {/* #financial-and-operational-implications-of-a-data-breach */}
 
 A data breach costs far more than the immediate cleanup:
 
@@ -131,7 +135,7 @@ Industry studies put the average total cost of a breach in the millions of dolla
 
 ---
 
-## Controls Over Confidential and Personal Data
+## Controls Over Confidential and Personal Data {/* #controls-over-confidential-and-personal-data */}
 
 The blueprint asks you to determine controls and data management practices to securely **collect, process, store, transmit, and delete** confidential data or data subject to privacy rules. Those five verbs map onto the data life cycle described in the [Data Management](../data-management/data-management.md) chapter:
 
@@ -158,18 +162,18 @@ Deletion deserves care, because ordinary deletion usually leaves the data recove
 
 ---
 
-## SOC 2® Confidentiality and Privacy Criteria
+## SOC 2® Confidentiality and Privacy Criteria {/* #soc-2-confidentiality-and-privacy-criteria */}
 
 In a SOC 2® engagement that includes these categories, the service auditor evaluates the service organization's controls against additional criteria, on top of the common criteria.
 
-### Confidentiality (C1)
+### Confidentiality (C1) {/* #confidentiality-c1 */}
 
 | Criterion | Focus |
 |---|---|
 | **C1.1** | The entity identifies and maintains confidential information to meet its confidentiality objectives, including setting how long it is retained and protecting it until then |
 | **C1.2** | The entity disposes of confidential information to meet its confidentiality objectives, once its retention period ends |
 
-### Privacy (P1-P8)
+### Privacy (P1-P8) {/* #privacy-p1-p8 */}
 
 | Criteria | Topic | Focus |
 |---|---|---|
@@ -186,7 +190,7 @@ The controls over classification, retention, and disposal described above are th
 
 ---
 
-## Walkthroughs of Confidentiality and Privacy Procedures
+## Walkthroughs of Confidentiality and Privacy Procedures {/* #walkthroughs-of-confidentiality-and-privacy-procedures */}
 
 The blueprint asks you to walk through an organization's procedures relevant to confidentiality and privacy and compare what you observe with the documented policy. The method is the same as for security walkthroughs (see [Security Testing](../security/security-testing.md)): select a procedure, read the policy, trace an instance through the process, ask the people involved, and compare. For confidentiality and privacy, good procedures to choose include how personal data is collected and consent recorded, how access to confidential data is granted and removed, how data is disposed of, and how breaches are escalated and reported.
 
@@ -202,7 +206,7 @@ The blueprint asks you to walk through an organization's procedures relevant to 
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Takeaway |
 |---|---|
@@ -217,7 +221,7 @@ The blueprint asks you to walk through an organization's procedures relevant to 
 
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 1. **Bear Co.** stores customer payment data in a cloud database encrypted with AES-256 and sends it to its payment processor over TLS 1.3. A new developer proposes adding MD5 hashes to check that files are not altered in transfer. Should the security team approve?
 

@@ -1,10 +1,14 @@
+---
+uid: aud-quality-management
+---
+
 # Quality Management
 
 Good audits do not happen by accident. They depend on a firm that hires and trains the right people, accepts only engagements it can handle, supervises the work, and checks afterward whether it got things right. The standards call this **quality management**, and they address it at two levels: the firm's system as a whole and each individual engagement. Recent years brought the biggest change in this area in decades. AICPA firms moved from a checklist-style system of quality control to a risk-based system of quality management on December 15, 2025, and the PCAOB's new standard for issuer audit firms, **QC 1000**, takes effect December 15, 2026. This chapter covers the AICPA firm-level standard (SQMS 1), engagement quality reviews, quality management on each engagement (AU-C 220), the PCAOB's QC 1000, and monitoring and remediation.
 
 ---
 
-## The Firm's System of Quality Management
+## The Firm's System of Quality Management {/* #the-firms-system-of-quality-management */}
 
 **SQMS No. 1**, *A Firm's System of Quality Management*, applies to every firm that performs engagements under the SASs, SSARSs, or SSAEs. Firms had to design and implement their systems by **December 15, 2025**. The system's objective is to provide the firm with **reasonable assurance** that:
 
@@ -13,7 +17,7 @@ Good audits do not happen by accident. They depend on a firm that hires and trai
 
 Reasonable assurance is high but not absolute; no system can guarantee that every engagement is flawless.
 
-### Eight Components
+### Eight Components {/* #eight-components */}
 
 The system has eight components. Two are **processes** that run through everything else: the firm's risk assessment process and its monitoring and remediation process. The other six cover the areas in which the firm sets quality objectives.
 
@@ -28,7 +32,7 @@ The system has eight components. Two are **processes** that run through everythi
 | **Information and communication** | Getting quality-related information to the people who need it, inside and outside the firm |
 | **The monitoring and remediation process** | Checking whether the system works and fixing what does not |
 
-### A Risk-Based Approach
+### A Risk-Based Approach {/* #a-risk-based-approach */}
 
 The old quality control standards told firms which policies to have. SQMS 1 instead asks each firm to manage the risks it actually faces. Through its risk assessment process, the firm establishes **quality objectives** for each component, identifies and assesses **quality risks** (risks with a reasonable possibility of occurring that could, alone or together, adversely affect achieving an objective), and designs and implements **responses** to those risks. A small firm that only performs compilations will end up with a much simpler system than a large firm that audits banks.
 
@@ -40,19 +44,19 @@ Responsibility is assigned to people. The firm's managing partner (or equivalent
 
 ---
 
-## Engagement Quality Reviews
+## Engagement Quality Reviews {/* #engagement-quality-reviews */}
 
 An **engagement quality review** is an objective evaluation of the significant judgments made by the engagement team and the conclusions reached, performed by an **engagement quality reviewer** who is not part of the team and completed before the report is dated. The AICPA standard is **SQMS No. 2**; the PCAOB standard is **AS 1220**.
 
-### Which Engagements Need One
+### Which Engagements Need One {/* #which-engagements-need-one */}
 
 Under SQMS 1, a firm's policies must require an engagement quality review when law or regulation requires one, and for any other engagement for which the firm decides a review is an appropriate response to its quality risks. Common triggers include significant public interest (for example, an entity with many outside lenders or investors), unusual circumstances or new industries, significant going concern doubt, and complex estimates. Under AS 1220, every **audit of an issuer**, and every review of an issuer's interim financial information, requires an engagement quality review.
 
-### Who Can Serve
+### Who Can Serve {/* #who-can-serve */}
 
 The reviewer must have the competence, capability, time, and authority to perform the review, and must comply with ethical requirements, including objectivity and independence. Because objectivity is hard to maintain when reviewing your own past decisions, both standards impose a cooling-off period: a person who served as engagement partner cannot become the engagement quality reviewer on that engagement for **two years**.
 
-### What the Reviewer Does
+### What the Reviewer Does {/* #what-the-reviewer-does */}
 
 The review is an evaluation, not a second audit. The reviewer discusses significant matters and judgments with the engagement partner and team, reviews selected workpapers related to those judgments, considers whether difficult or contentious matters were properly consulted on, evaluates the basis for the team's conclusions on independence, and reads the financial statements and the proposed report. The reviewer is not expected to reperform audit procedures.
 
@@ -71,7 +75,7 @@ The SEC's partner rotation rules use the older name **concurring partner** for t
 
 ---
 
-## Quality Management on the Engagement
+## Quality Management on the Engagement {/* #quality-management-on-the-engagement */}
 
 The firm's system creates the environment; the engagement partner applies it to a specific engagement. **SAS 146** rewrote AU-C 220, *Quality Management for an Engagement Conducted in Accordance With GAAS*, for engagements for periods beginning on or after December 15, 2025.
 
@@ -92,7 +96,7 @@ For issuer audits, the PCAOB's **AS 1000** describes the engagement partner's re
 
 ---
 
-## The PCAOB's QC 1000
+## The PCAOB's QC 1000 {/* #the-pcaobs-qc-1000 */}
 
 For firms registered with the PCAOB, **QC 1000**, *A Firm's System of Quality Control*, replaces the PCAOB's interim quality control standards. The PCAOB adopted it in May 2024 and the SEC approved it in September 2024. Its effective date was postponed from December 15, 2025 to **December 15, 2026**.
 
@@ -108,7 +112,7 @@ The AICPA Board of Examiners has announced that the provisions of QC 1000 not af
 
 ---
 
-## Monitoring and Remediation
+## Monitoring and Remediation {/* #monitoring-and-remediation */}
 
 A system of quality management is only as good as the firm's ability to tell whether it works. Under SQMS 1, the firm designs **monitoring activities**, which combine ongoing monitoring built into the firm's work (such as reviewing how policies are applied) with periodic activities, most importantly **inspections of completed engagements**, selected so that each engagement partner is inspected on a cycle.
 
@@ -125,7 +129,7 @@ Information from outside the firm feeds the same process. AICPA members' firms t
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key takeaway |
 |---|---|

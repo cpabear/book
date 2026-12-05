@@ -1,3 +1,7 @@
+---
+uid: reg-filing-status
+---
+
 # Filing Status and Dependency
 
 Filing status is the first decision on an individual return, and it shapes almost everything after it: the rate brackets, the standard deduction, which credits are available, and where phase-outs begin. There are five statuses. Two of them, head of household and qualifying surviving spouse, depend on whether a qualifying person lives in the taxpayer's home, so the dependency tests and the filing status rules have to be learned together.
@@ -6,7 +10,7 @@ This chapter starts with how marital status is determined, walks through the fiv
 
 ---
 
-## Determining Marital Status: The December 31 Rule
+## Determining Marital Status: The December 31 Rule {/* #determining-marital-status-the-december-31-rule */}
 
 Marital status is determined on the **last day of the tax year** (December 31 for a calendar-year taxpayer).
 
@@ -22,11 +26,11 @@ An **interlocutory decree** (a divorce that is not yet final) does not make the 
 
 ---
 
-## The Five Filing Statuses
+## The Five Filing Statuses {/* #the-five-filing-statuses */}
 
 From most to least favorable, the statuses rank this way: married filing jointly (MFJ) and qualifying surviving spouse (QSS) share the widest brackets and the largest standard deduction; head of household (HOH) comes next; then single; then married filing separately (MFS), whose brackets and standard deduction are half of MFJ's. The dollar amounts are indexed each year and are not tested, but the ranking is.
 
-### 1. Married Filing Jointly (MFJ)
+### 1. Married Filing Jointly (MFJ) {/* #1-married-filing-jointly-mfj */}
 
 Spouses filing jointly report all of their income and deductions on one return. To file jointly, the taxpayers must be married on December 31 (or one spouse must have died during the year), both must agree and sign, and neither may be a nonresident alien at any time during the year unless the couple elects to treat that spouse as a resident.
 
@@ -34,7 +38,7 @@ Both spouses are **jointly and severally liable** for the tax on a joint return,
 
 > **Example:** Jordan marries Alex on December 30, 2026. Although they were married for only two days, they may file a joint return for all of 2026.
 
-### 2. Qualifying Surviving Spouse (QSS)
+### 2. Qualifying Surviving Spouse (QSS) {/* #2-qualifying-surviving-spouse-qss */}
 
 QSS lets a surviving spouse keep the MFJ brackets and standard deduction for the **two years after** the year of the spouse's death. In the year of death itself, the survivor files MFJ. The requirements are:
 
@@ -46,7 +50,7 @@ QSS lets a surviving spouse keep the MFJ brackets and standard deduction for the
 
 > **Example:** Maria's spouse died in March 2025. Maria files a joint return for 2025. For 2026 and 2027, she files as a qualifying surviving spouse if she keeps a home for her dependent son and does not remarry. In 2028 she becomes HOH or single.
 
-### 3. Head of Household (HOH)
+### 3. Head of Household (HOH) {/* #3-head-of-household-hoh */}
 
 HOH gives wider brackets and a larger standard deduction than single. The taxpayer must meet three requirements:
 
@@ -75,11 +79,11 @@ A qualifying person must be **related** to the taxpayer. A boyfriend or girlfrie
 
 > **Example:** Robin is married but has lived apart from Casey since March 1. Robin keeps up the family home for their daughter all year and pays all of its costs. Because Casey was gone for the last six months of the year, Robin is considered unmarried and files as HOH.
 
-### 4. Single
+### 4. Single {/* #4-single */}
 
 Single is the status for an unmarried taxpayer who does not qualify as HOH or QSS.
 
-### 5. Married Filing Separately (MFS)
+### 5. Married Filing Separately (MFS) {/* #5-married-filing-separately-mfs */}
 
 Either spouse may choose MFS. It has the narrowest brackets, and it gives up a long list of benefits:
 
@@ -93,7 +97,7 @@ MFS can still make sense when one spouse has large medical expenses (the 7.5%-of
 
 ---
 
-## Filing Status Selection Flowchart
+## Filing Status Selection Flowchart {/* #filing-status-selection-flowchart */}
 
 This chart follows the order in which the statuses are tested. "Married" includes a taxpayer whose spouse died during the year.
 
@@ -113,13 +117,13 @@ flowchart TD
 
 ---
 
-## Dependents
+## Dependents {/* #dependents */}
 
 The personal exemption deduction is permanently zero under the One Big Beautiful Bill Act (OBBBA, P.L. 119-21), so claiming a dependent no longer produces a deduction by itself. Dependency still matters because it unlocks HOH and QSS status and several credits: the child tax credit, the \$500 credit for other dependents, the child and dependent care credit, and (through the qualifying child rules) the earned income credit.
 
 A person can be a dependent in one of two ways: as a **qualifying child** or as a **qualifying relative**. A few rules apply to both. The dependent generally cannot file a joint return (except one filed only to claim a refund), must be a U.S. citizen, national, or resident (or a resident of Canada or Mexico), and a taxpayer who is someone else's dependent cannot claim dependents of his or her own.
 
-### Qualifying Child: The CARES Test
+### Qualifying Child: The CARES Test {/* #qualifying-child-the-cares-test */}
 
 | Test | Requirement |
 |---|---|
@@ -133,7 +137,7 @@ When two taxpayers could claim the same child, **tiebreaker rules** decide: a pa
 
 For divorced or separated parents, the **custodial parent** (the one the child lived with for more nights) may release the dependency claim to the noncustodial parent on Form 8332. The noncustodial parent then claims the child tax credit, but the custodial parent **keeps** HOH status, the earned income credit, and the child and dependent care credit.
 
-### Qualifying Relative
+### Qualifying Relative {/* #qualifying-relative */}
 
 | Test | Requirement |
 |---|---|
@@ -146,7 +150,7 @@ When no single person provides more than half of a relative's support, a **multi
 
 ---
 
-## How Filing Status Affects the Rest of the Return
+## How Filing Status Affects the Rest of the Return {/* #how-filing-status-affects-the-rest-of-the-return */}
 
 | Provision | How Filing Status Matters |
 |---|---|
@@ -161,7 +165,7 @@ When no single person provides more than half of a relative's support, a **multi
 
 ---
 
-## Common Exam Scenarios and Traps
+## Common Exam Scenarios and Traps {/* #common-exam-scenarios-and-traps */}
 
 > **Scenario 1:** Pat is unmarried and supports her 70-year-old mother, who lives in her own apartment. Pat pays all of her mother's rent and living expenses. **Filing status: HOH**, because a dependent parent does not have to live with the taxpayer.
 
@@ -173,7 +177,7 @@ When no single person provides more than half of a relative's support, a **multi
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Filing Status | Marital Requirement | Qualifying Person Requirement | Key Advantage |
 |---|---|---|---|

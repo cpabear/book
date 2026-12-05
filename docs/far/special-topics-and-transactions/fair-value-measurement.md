@@ -1,8 +1,12 @@
+---
+uid: far-fair-value-measurement
+---
+
 # Fair Value Measurement
 
 Fair value appears all over the financial statements: investments in securities, assets and liabilities acquired in a business combination, impaired long-lived assets, and items measured under the fair value option. Accounting Standards Codification (ASC) 820 gives one definition of fair value and one framework for measuring it, used wherever another standard calls for fair value. FAR asks you to identify the valuation techniques, apply the key assumptions (market participants, highest and best use, and unit of account), and classify a measurement within the fair value hierarchy. This chapter follows that order: the definition, the assumptions, the approaches, and the hierarchy.
 
-## What Fair Value Means
+## What Fair Value Means {/* #what-fair-value-means */}
 
 ASC 820 defines **fair value** as:
 
@@ -18,7 +22,7 @@ Three features of the definition drive almost every exam question.
 
 ---
 
-## Principal Market vs. Most Advantageous Market
+## Principal Market vs. Most Advantageous Market {/* #principal-market-vs-most-advantageous-market */}
 
 Fair value is measured using the price in one market:
 
@@ -42,7 +46,7 @@ $$
 
 ---
 
-## Highest and Best Use
+## Highest and Best Use {/* #highest-and-best-use */}
 
 For a **nonfinancial asset**, such as land, a building, or equipment, fair value assumes the asset is put to its **highest and best use** by market participants. That is the use that is physically possible, legally permissible, and financially feasible, and that produces the highest value. The highest and best use may be to use the asset on its own or in combination with other assets. An entity's current use is presumed to be the highest and best use unless market or other factors suggest a different use would be worth more.
 
@@ -52,7 +56,7 @@ The highest and best use concept does not apply to financial assets or to liabil
 
 ---
 
-## Unit of Account
+## Unit of Account {/* #unit-of-account */}
 
 The **unit of account** is the level at which an asset or liability is aggregated or disaggregated for measurement: a single share, a block of shares, a single machine, or a group of assets. Other standards set the unit of account; ASC 820 then measures the fair value of that unit.
 
@@ -64,11 +68,11 @@ Polar Co. holds 1,000,000 shares of a listed stock that closes at \$45 per share
 
 ---
 
-## Valuation Approaches
+## Valuation Approaches {/* #valuation-approaches */}
 
 ASC 820 describes three approaches for measuring fair value. The entity uses whichever technique is appropriate and for which sufficient data are available, and it maximizes the use of observable inputs.
 
-### Market Approach
+### Market Approach {/* #market-approach */}
 
 The market approach uses prices and other information from **market transactions** involving identical or comparable assets or liabilities.
 
@@ -80,7 +84,7 @@ The market approach uses prices and other information from **market transactions
 
 The lock-up example above used the market approach: a quoted price times the number of shares.
 
-### Cost Approach
+### Cost Approach {/* #cost-approach */}
 
 The cost approach reflects the amount required today to **replace** the service capacity of an asset (its **current replacement cost**), adjusted for obsolescence. It is often used for specialized tangible assets.
 
@@ -90,7 +94,7 @@ $$
 
 Grizzly Inc. owns a specialized machine. A new equivalent machine costs \$200,000, and the existing machine has 40% of its useful life remaining, so fair value is approximately \$200,000 × 40% = \$80,000.
 
-### Income Approach
+### Income Approach {/* #income-approach */}
 
 The income approach converts **future amounts** (cash flows or earnings) to a **single present value**. Techniques include discounted cash flow (DCF) models, option pricing models such as Black-Scholes and binomial models, and the multi-period excess earnings method used for intangible assets.
 
@@ -102,7 +106,7 @@ $$
 
 ---
 
-## Fair Value Hierarchy
+## Fair Value Hierarchy {/* #fair-value-hierarchy */}
 
 Not all fair values are equally reliable. A quoted price for the identical asset in an active market leaves little room for judgment; a model built on management's own forecasts leaves a lot. ASC 820 ranks the **inputs** to a measurement in three levels:
 
@@ -130,13 +134,13 @@ The level depends on the **inputs**, not on the valuation approach. A DCF model 
 
 ---
 
-## Disclosures
+## Disclosures {/* #disclosures */}
 
 Fair value disclosures tell users how much judgment sits behind the numbers. For each class of assets and liabilities measured at fair value, an entity discloses the fair value and its level in the hierarchy. For Level 2 and Level 3 measurements, it describes the valuation techniques and inputs used, and any change in technique. Level 3 measurements get the most disclosure: entities give quantitative information about the significant unobservable inputs, and for recurring Level 3 measurements, public entities also provide a reconciliation of beginning to ending balances (purchases, sales, gains and losses, and transfers into or out of Level 3). For a nonrecurring measurement, such as an impaired asset written down to fair value, the entity also discloses the reason for the measurement.
 
 ---
 
-## Scope Exceptions and the NAV Practical Expedient
+## Scope Exceptions and the NAV Practical Expedient {/* #scope-exceptions-and-the-nav-practical-expedient */}
 
 Some measurements that look like fair value are outside ASC 820. Share-based payment awards (ASC 718) and lease classification and measurement (ASC 842) follow their own standards, and measurements such as net realizable value for inventory resemble fair value but are not fair value.
 
@@ -144,7 +148,7 @@ For investments in certain funds without readily determinable fair values, such 
 
 ---
 
-## Fair Value Option
+## Fair Value Option {/* #fair-value-option */}
 
 Under ASC 825, an entity may **elect** to measure many financial assets and financial liabilities at fair value, with changes in fair value reported in earnings. The election is made instrument by instrument, generally when the instrument is first recognized, and it is **irrevocable**.
 

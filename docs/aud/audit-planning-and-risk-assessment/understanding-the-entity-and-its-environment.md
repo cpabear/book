@@ -1,10 +1,14 @@
+---
+uid: aud-understanding-the-entity-and-its-environment
+---
+
 # Understanding the Entity and Its Environment
 
 An auditor cannot judge what might be wrong in the financial statements without first knowing how the business makes money, what pressures it faces, and how its numbers are produced. AU-C 315 (as revised by SAS 145) and PCAOB AS 2110 require that understanding in every audit as the basis for identifying and assessing the risks of material misstatement. This chapter works from the outside in. It starts with the external factors that affect the entity, including the basic economic concepts the blueprint tests, then turns to internal factors such as ownership, governance under the Sarbanes-Oxley Act, strategy, and the use of technology. It closes with accounting policies, internal control and the IT environment, business processes, and the sources the auditor draws on.
 
 ---
 
-## Why the Understanding Matters
+## Why the Understanding Matters {/* #why-the-understanding-matters */}
 
 The understanding of the entity is the auditor's frame of reference for the whole audit. It is used to:
 
@@ -18,7 +22,7 @@ The understanding of the entity is the auditor's frame of reference for the whol
 
 ---
 
-## External Factors
+## External Factors {/* #external-factors */}
 
 The auditor considers the factors outside the entity that could affect its operations or the inherent risk of misstatement. The blueprint lists economic, environmental, financial reporting framework, government policy, industry, regulatory, supply chain, and technology factors. In practice these include:
 
@@ -35,7 +39,7 @@ Questions often ask which external factor is most relevant to a specific risk. A
 
 :::
 
-### Economic Concepts the Exam Tests
+### Economic Concepts the Exam Tests {/* #economic-concepts-the-exam-tests */}
 
 The blueprint expects candidates to understand a few basic economic ideas and to connect them to audit risk.
 
@@ -63,7 +67,7 @@ Demand is **elastic** when the absolute value is greater than 1 (buyers respond 
 
 ---
 
-## Internal Factors
+## Internal Factors {/* #internal-factors */}
 
 Next the auditor looks at the entity itself. The blueprint groups the internal factors that define the nature of an entity as its operations, ownership and governance structure, investment and financing plans, selection of accounting policies, objectives and strategies, and adoption and use of technologies, including artificial intelligence.
 
@@ -75,7 +79,7 @@ Next the auditor looks at the entity itself. The blueprint groups the internal f
 
 **Example:** Kodiak Partners is a private equity fund organized as a limited partnership. The auditor's understanding includes its investment strategy, the valuation methods used for portfolio companies (which involve significant estimation), the management fee and carried interest arrangements, and the division of authority between the general partner and the limited partners.
 
-### Corporate Governance Under the Sarbanes-Oxley Act
+### Corporate Governance Under the Sarbanes-Oxley Act {/* #corporate-governance-under-the-sarbanes-oxley-act */}
 
 For issuers, part of the understanding is the entity's responsibilities under the corporate governance provisions of the **Sarbanes-Oxley Act of 2002** (SOX). The key provisions are:
 
@@ -92,7 +96,7 @@ The provisions that govern auditors themselves, such as the prohibited nonaudit 
 
 ---
 
-## Accounting Policies and the Financial Reporting Framework
+## Accounting Policies and the Financial Reporting Framework {/* #accounting-policies-and-the-financial-reporting-framework */}
 
 The auditor understands the **applicable financial reporting framework** (U.S. GAAP, IFRS, or a special-purpose framework) and how the entity selects and applies its accounting policies: revenue recognition, inventory costing, depreciation, significant estimates and their assumptions, changes in policies, and new standards adopted.
 
@@ -105,7 +109,7 @@ The auditor understands the **applicable financial reporting framework** (U.S. G
 
 ---
 
-## Internal Control and the IT Environment
+## Internal Control and the IT Environment {/* #internal-control-and-the-it-environment */}
 
 The auditor obtains an understanding of the entity's **system of internal control**, organized around the five COSO components (covered in detail in the [COSO Framework](../internal-control/coso-framework.md) chapter). SAS 145 distinguishes what the auditor does for each:
 
@@ -125,13 +129,13 @@ Understanding internal control is required in **every** audit. **Testing** contr
 
 ---
 
-## Business Processes and Walkthroughs
+## Business Processes and Walkthroughs {/* #business-processes-and-walkthroughs */}
 
 The auditor learns how each significant class of transactions is **initiated**, **authorized**, **recorded**, **processed**, **corrected**, and **reported**, and documents that flow with **flowcharts**, **process diagrams**, or **narratives**. A **walkthrough** follows a single transaction, such as one Bear Co. sale, from the customer's purchase order to the general ledger and the financial statements, using the entity's own documents and systems, to confirm the understanding and to evaluate the design and implementation of the controls along the way. [Business Processes and Walkthroughs](../internal-control/business-processes-and-walkthroughs.md) covers identifying significant processes and data flows, performing and documenting a walkthrough, and concluding whether transaction-level controls are effectively designed and placed in operation.
 
 ---
 
-## Sources of Information and Documentation
+## Sources of Information and Documentation {/* #sources-of-information-and-documentation */}
 
 The understanding comes from many sources: inquiries of management, accounting staff, internal audit, and legal counsel; prior-year audit documentation; board minutes, budgets, and strategic plans; industry publications and AICPA audit guides; regulatory filings; credit reports and economic data; and observation of operations. The engagement team's discussion of how the statements could be misstated (described in [Risk Assessment Procedures](./risk-assessment-procedures.md)) pulls these together.
 
@@ -141,7 +145,7 @@ The auditor documents the key elements of the understanding, the sources used, t
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Point |
 |---|---|

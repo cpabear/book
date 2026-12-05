@@ -1,10 +1,14 @@
+---
+uid: far-governmental-accounting
+---
+
 # Governmental Accounting
 
 State and local governments, such as cities, counties, school districts, and special-purpose districts like water authorities, follow standards set by the **Governmental Accounting Standards Board (GASB)**, not the Financial Accounting Standards Board (FASB). Government-owned hospitals and public universities follow GASB too. Governments report for a different reason than businesses do. Instead of measuring profit, governmental reporting demonstrates **accountability**: it shows that public money was raised and spent in line with laws, budgets, and donor or grantor restrictions. FAR tests two foundational ideas, the **measurement focus and basis of accounting** used in each kind of statement and the choice of the right **fund** for an activity, and this chapter covers both. Budgetary accounting, encumbrances, fund balance classifications, and the full reporting model are tested in BAR.
 
 The FAR references for this topic are the GASB Codification, the GASB Statements, and, starting with the 2027 blueprint, the Statements and Interpretations of the National Council on Governmental Accounting (NCGA). The NCGA was GASB's predecessor, and its pronouncements remain in effect unless GASB has superseded them. NCGA Statement 1, for example, set out the basic principles of fund accounting, and NCGA Interpretation 3 is the source of the 60-day rule for property tax revenue discussed below.
 
-## Fund Accounting
+## Fund Accounting {/* #fund-accounting */}
 
 A government runs many activities with money that comes with strings attached: a gas tax that may be spent only on roads, a bond issue that must pay for a new school, a trust held for retired employees. To show that each pool of money was used as required, governments use **fund accounting**. A **fund** is a fiscal and accounting entity with a **self-balancing set of accounts** that tracks the resources dedicated to a particular activity or objective. Fund accounting serves three purposes:
 
@@ -14,7 +18,7 @@ A government runs many activities with money that comes with strings attached: a
 
 ---
 
-## Measurement Focus and Basis of Accounting
+## Measurement Focus and Basis of Accounting {/* #measurement-focus-and-basis-of-accounting */}
 
 Two terms describe how any set of governmental statements is prepared. The **measurement focus** is *what* is being measured: which resources the statement reports. The **basis of accounting** is *when* transactions are recognized. Governments use two combinations:
 
@@ -32,7 +36,7 @@ The current financial resources focus answers a narrow question: what resources 
 
 ---
 
-## Modified Accrual in Practice
+## Modified Accrual in Practice {/* #modified-accrual-in-practice */}
 
 Under the modified accrual basis, **revenues** are recognized when they are **measurable and available**. *Available* means collectible within the current period or soon enough afterward to pay liabilities of the current period. For property taxes, "soon enough" means no more than **60 days** after year-end. For other revenues, each government sets and discloses its own availability period.
 
@@ -63,7 +67,7 @@ The government-wide statements use accrual accounting, which has no availability
 
 ---
 
-## Accrual Accounting in Proprietary and Fiduciary Funds
+## Accrual Accounting in Proprietary and Fiduciary Funds {/* #accrual-accounting-in-proprietary-and-fiduciary-funds */}
 
 Proprietary funds operate like businesses within the government, and fiduciary funds hold resources for others. Both use the **economic resources** measurement focus and the **accrual** basis, so their accounting looks much like a company's.
 
@@ -90,7 +94,7 @@ Compare a governmental fund. If Grizzly County built a new courthouse through a 
 
 ---
 
-## The Three Fund Categories
+## The Three Fund Categories {/* #the-three-fund-categories */}
 
 Governments group their funds into three categories, each with its own fund types:
 
@@ -106,7 +110,7 @@ graph TD
 
 The mnemonics **GRaSPP** (governmental), **SE** (proprietary), and **CIPPOE** (fiduciary) are a quick way to remember the fund types. GASB treats pension and other employee benefit trust funds as a single fund type, so its official count is eleven: five governmental, two proprietary, and four fiduciary.
 
-### Governmental Funds (GRaSPP)
+### Governmental Funds (GRaSPP) {/* #governmental-funds-graspp */}
 
 Governmental funds account for the government's general activities, which are financed mainly by taxes and grants.
 
@@ -118,7 +122,7 @@ Governmental funds account for the government's general activities, which are fi
 | **Capital Projects Fund** | Resources restricted, committed, or assigned to capital outlays, such as acquiring or constructing capital facilities and other capital assets (other than those of proprietary or trust funds) |
 | **Permanent Fund** | Resources legally restricted so that only earnings, not principal, may be used to support the government's own programs (for example, a cemetery perpetual-care endowment) |
 
-### Proprietary Funds (SE)
+### Proprietary Funds (SE) {/* #proprietary-funds-se */}
 
 Proprietary funds account for business-type activities financed mainly by user charges.
 
@@ -129,7 +133,7 @@ Proprietary funds account for business-type activities financed mainly by user c
 
 An activity **must** be reported as an enterprise fund if any one of three criteria is met: it is financed with debt secured solely by a pledge of the net revenues from its fees and charges; laws or regulations require its costs, including capital costs, to be recovered through fees; or its pricing policies set fees to recover its costs, including capital costs.
 
-### Fiduciary Funds (CIPPOE)
+### Fiduciary Funds (CIPPOE) {/* #fiduciary-funds-cippoe */}
 
 Fiduciary funds account for resources the government holds **in a trust or custodial capacity** for others. Because the resources belong to others, fiduciary funds are **excluded** from the government-wide statements.
 
@@ -143,7 +147,7 @@ Fiduciary funds account for resources the government holds **in a trust or custo
 
 ---
 
-## Choosing the Right Fund
+## Choosing the Right Fund {/* #choosing-the-right-fund */}
 
 A government should use the **General Fund** unless a law, contract, GASB standard, or sound financial administration calls for a separate fund. NCGA Statement 1 adds that it should establish only the minimum number of funds consistent with its legal and operating requirements. The exam often describes an activity and asks which fund records it:
 
@@ -164,7 +168,7 @@ Two contrasts trip up candidates. A **permanent fund** benefits the government's
 
 ---
 
-## Government-Wide and Fund Financial Statements
+## Government-Wide and Fund Financial Statements {/* #government-wide-and-fund-financial-statements */}
 
 A government's basic financial statements present two views of the same government.
 
@@ -176,6 +180,6 @@ Because governmental funds and governmental activities are measured differently,
 
 ---
 
-## Looking Ahead to BAR
+## Looking Ahead to BAR {/* #looking-ahead-to-bar */}
 
 The BAR section builds on this foundation with budgetary accounting and encumbrances, fund balance classifications (nonspendable, restricted, committed, assigned, and unassigned), interfund activity, and the full financial reporting model, including the changes made by GASB Statement No. 103. Start with [Budgetary Accounting and Encumbrances](../../bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances.md) and [Deriving Government-Wide Financial Statements](../../bar/governmental-transactions-and-items/deriving-government-wide-financial-statements.md).

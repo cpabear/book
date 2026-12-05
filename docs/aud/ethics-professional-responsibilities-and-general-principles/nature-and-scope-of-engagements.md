@@ -1,10 +1,14 @@
+---
+uid: aud-nature-and-scope-of-engagements
+---
+
 # Nature and Scope of Engagements
 
 A CPA firm can be hired to do many different things with a set of financial statements: audit them, review them, compile them, simply prepare them, or perform specific procedures someone has asked for. Each engagement has its own objective, its own level of assurance, and its own set of standards, and the report must match what was actually done. The exam regularly describes a client's situation and asks which engagement fits, which standards apply, or what the report can say. This chapter starts with who sets the standards, then explains what an audit is and what it cannot do, the general requirements of GAAS, the different kinds of audits, and finally the attestation and accounting and review services engagements.
 
 ---
 
-## Who Sets the Standards
+## Who Sets the Standards {/* #who-sets-the-standards */}
 
 The applicable standards depend on two things: what kind of entity the client is, and what kind of engagement it wants.
 
@@ -22,7 +26,7 @@ An **issuer** is, broadly, an entity whose securities are registered with the SE
 
 ---
 
-## What an Audit Is
+## What an Audit Is {/* #what-an-audit-is */}
 
 The purpose of an audit is to **enhance the degree of confidence** that intended users can place in the financial statements. The auditor does this by expressing an opinion on whether the financial statements are presented fairly, in all material respects, in accordance with the applicable financial reporting framework, such as U.S. GAAP.
 
@@ -30,7 +34,7 @@ The opinion rests on **reasonable assurance**: a high, but not absolute, level o
 
 **Example:** Polar Inc.'s auditor assesses risks, tests controls over revenue and cash, performs substantive procedures on significant accounts, and concludes that the financial statements are presented fairly. The opinion gives Polar Inc.'s lenders good reason to rely on the statements. It does not certify that every number is exactly right.
 
-### Why Assurance Is Reasonable, Not Absolute
+### Why Assurance Is Reasonable, Not Absolute {/* #why-assurance-is-reasonable-not-absolute */}
 
 Several **inherent limitations** keep an audit from providing absolute assurance. Financial reporting involves judgment, and many amounts are estimates that cannot be known precisely. Audit procedures have limits: the auditor tests samples rather than every transaction, management may withhold information, and fraud can be concealed through collusion, forgery, or management override of controls. Finally, an audit must be completed in a reasonable time and at a reasonable cost. That last point is not an excuse to skip a necessary procedure, but it explains why the auditor focuses on the areas where misstatement is most likely.
 
@@ -38,7 +42,7 @@ The practical consequence is that an auditor is not a guarantor. A properly plan
 
 ---
 
-## The General Requirements of GAAS
+## The General Requirements of GAAS {/* #the-general-requirements-of-gaas */}
 
 AU-C 200 sets out the overall requirements that apply to every audit of a nonissuer. The auditor must:
 
@@ -54,7 +58,7 @@ The standards also use two levels of obligation. An **unconditional requirement*
 
 ---
 
-## Types of Audit Engagements
+## Types of Audit Engagements {/* #types-of-audit-engagements */}
 
 The blueprint asks you to distinguish the kinds of audits performed for issuers and nonissuers. They share the same foundation but have different objectives.
 
@@ -66,7 +70,7 @@ The blueprint asks you to distinguish the kinds of audits performed for issuers 
 
 ---
 
-## Other Engagements: Attestation and Accounting and Review Services
+## Other Engagements: Attestation and Accounting and Review Services {/* #other-engagements-attestation-and-accounting-and-review-services */}
 
 Not every engagement is an audit. The table below compares the main alternatives with an audit.
 

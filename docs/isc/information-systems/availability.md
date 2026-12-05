@@ -1,3 +1,7 @@
+---
+uid: isc-availability
+---
+
 # Availability
 
 A system that is accurate and secure but down during month-end close is not much use. **Availability** is the ability of an information system to be up and usable when it is needed. For a company that bills customers, pays suppliers, and closes its books through its systems, even a few hours of downtime can mean lost revenue, missed deadlines, and broken promises to customers.
@@ -6,7 +10,7 @@ This chapter covers how organizations plan for disruptions (business resiliency,
 
 ---
 
-## Business Resiliency, Continuity, and Disaster Recovery
+## Business Resiliency, Continuity, and Disaster Recovery {/* #business-resiliency-continuity-and-disaster-recovery */}
 
 **Business resiliency** is an organization's ability to anticipate, absorb, respond to, and recover from disruptions, whether the cause is a cyberattack, a storm, an equipment failure, or a pandemic. It is the broad goal. Two plans put it into practice:
 
@@ -19,7 +23,7 @@ The DRP is usually a component of the BCP: the continuity plan says which busine
 
 When evaluating either plan, ask whether it covers all critical functions and systems, assigns specific people to specific recovery tasks, includes a communication protocol for employees, customers, and regulators, and is updated when systems or personnel change. Above all, ask whether it has been **tested**. Tests range from a tabletop exercise (walking through a scenario in a meeting) to a simulation, to a parallel test (bringing up the recovery site while production keeps running), to a full interruption test (actually switching over). A plan that has never been tested gives false comfort, and exam scenarios often feature a well-written plan that fails the first time it is used.
 
-### Alternate Processing Sites
+### Alternate Processing Sites {/* #alternate-processing-sites */}
 
 A DRP also says **where** processing will resume if the primary site is lost. The choice of recovery site is a trade-off between cost and recovery speed:
 
@@ -34,7 +38,7 @@ The site must match the recovery objectives set in the business impact analysis,
 
 ---
 
-## Mirroring and Replication
+## Mirroring and Replication {/* #mirroring-and-replication */}
 
 **Mirroring** and **replication** keep extra copies of data or systems so that operations can continue, or resume quickly, if the primary fails.
 
@@ -52,7 +56,7 @@ Mirroring and replication are not substitutes for backups. They copy everything,
 
 ---
 
-## Business Impact Analysis (BIA)
+## Business Impact Analysis (BIA) {/* #business-impact-analysis-bia */}
 
 A **business impact analysis (BIA)** identifies an organization's critical business functions and estimates what a disruption to each would cost. The BIA drives the rest of availability planning: what to protect, how fast it must come back, and how much to spend.
 
@@ -82,7 +86,7 @@ Recovery objectives drive the backup and recovery design. With an RPO of 1 hour,
 
 ---
 
-## Measures of System Availability
+## Measures of System Availability {/* #measures-of-system-availability */}
 
 Availability is usually measured against a **service level agreement (SLA)** between the organization and its IT provider, internal or external. Two measures named in the blueprint are the building blocks:
 
@@ -101,7 +105,7 @@ Two related measures describe reliability. **Mean time between failures (MTBF)**
 
 ---
 
-## Data Backup Types
+## Data Backup Types {/* #data-backup-types */}
 
 A **backup** is a copy of data kept so it can be restored after loss or corruption. The type of backup determines how long the backup takes, how much storage it uses, and how long a restore takes.
 
@@ -122,7 +126,7 @@ The difference is easiest to see over a week. Suppose **Polar Inc.** takes a ful
 
 If the system fails on Thursday morning, the incremental approach requires restoring Sunday's full backup and then Monday's, Tuesday's, and Wednesday's incrementals, in order. The differential approach requires only Sunday's full backup and Wednesday's differential.
 
-### Recovery Considerations
+### Recovery Considerations {/* #recovery-considerations */}
 
 Choosing a backup type is only part of the design. When evaluating a backup strategy, ask:
 
@@ -136,7 +140,7 @@ Choosing a backup type is only part of the design. When evaluating a backup stra
 
 ---
 
-## Availability Controls in a SOC 2® Engagement
+## Availability Controls in a SOC 2® Engagement {/* #availability-controls-in-a-soc-2-engagement */}
 
 When a SOC 2® engagement includes the availability category, the service auditor evaluates the service organization's controls over its **availability service commitments and system requirements**: in the Trust Services Criteria's words, whether information and systems are available for operation and use to meet the entity's objectives. Three criteria apply in addition to the common criteria:
 
@@ -150,7 +154,7 @@ Most of the controls in this chapter map to A1.2 (backups, replication, and reco
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Takeaway |
 |---|---|
@@ -163,7 +167,7 @@ Most of the controls in this chapter map to A1.2 (backups, replication, and reco
 
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 1. **Bear Co.** takes a full backup every Sunday and differential backups Monday through Saturday. The system crashes on Friday morning. Which backups are needed to restore it?
 

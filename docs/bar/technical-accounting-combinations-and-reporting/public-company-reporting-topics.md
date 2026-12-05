@@ -1,10 +1,14 @@
+---
+uid: bar-public-company-reporting-topics
+---
+
 # Public Company Reporting Topics
 
 A company whose securities trade publicly reports not only under GAAP but also under the rules of the Securities and Exchange Commission (SEC). Those rules decide what goes into an annual report, how the financial statements are formatted, how the data are tagged for computers to read, and how a company breaks its results into segments. The 2027 BAR blueprint (Area II, Group J) asks you to recall the requirements of **Regulation S-X** and **Regulation S-K**, the purpose and key characteristics of **XBRL**, the criteria for identifying **reportable segments**, and the required **segment disclosures**. All four are "recall" tasks, so this chapter focuses on the rules and the reasoning behind them, with one worked example of the segment tests.
 
 ---
 
-## Regulation S-X: The Financial Statements
+## Regulation S-X: The Financial Statements {/* #regulation-s-x-the-financial-statements */}
 
 **Regulation S-X** sets the **form and content of the financial statements** a company files with the SEC, including those in registration statements and in the annual report on Form 10-K. One way to remember the split between the two regulations: S-X governs the numbers (the financial statements, their notes, and the periods presented), and S-K governs the words around them.
 
@@ -33,7 +37,7 @@ Several related SEC topics are tested in FAR rather than here: the purpose and c
 
 ---
 
-## Regulation S-K: Everything Around the Financial Statements
+## Regulation S-K: Everything Around the Financial Statements {/* #regulation-s-k-everything-around-the-financial-statements */}
 
 **Regulation S-K** sets the requirements for the **nonfinancial-statement** parts of SEC filings: the business description, risk factors, management's discussion and analysis, executive compensation, governance, and similar items. These disclosures give context to the numbers.
 
@@ -54,7 +58,7 @@ Two recent changes are worth knowing. Item 106, adopted in 2023, added annual cy
 
 Some SEC rules you may read about are not in force, and proposals are not tested. The climate disclosure rules adopted in March 2024 (Regulation S-K Subpart 1500 and Regulation S-X Article 14) were stayed during litigation and never took effect; the SEC stopped defending them in 2025 and proposed rescinding them in May 2026. Also in May 2026, the SEC proposed letting companies file semiannual reports on a new Form 10-S instead of quarterly 10-Qs, and simplifying filer status categories. As of late 2026 none of these proposals has been adopted, so learn the current rules.
 
-### MD&A (Item 303)
+### MD&A (Item 303) {/* #mda-item-303 */}
 
 **MD&A** is management's explanation of the financial statements, written so that investors can see the company "through the eyes of management." Its objective is to give the information needed to understand the company's financial condition, changes in it, and results of operations, with emphasis on known trends, events, and uncertainties that are reasonably likely to affect the future. MD&A covers:
 
@@ -66,7 +70,7 @@ Do not confuse SEC MD&A with the MD&A that GASB requires state and local governm
 
 ---
 
-## XBRL
+## XBRL {/* #xbrl */}
 
 **XBRL (eXtensible Business Reporting Language)** is an open, XML-based standard for tagging business and financial data so software can read it. The SEC requires public companies to tag the financial statements, notes, and cover page of their filings, which makes data easier to find, compare across companies, and analyze, and reduces the rekeying of numbers by hand.
 
@@ -87,11 +91,11 @@ When no standard element fits a concept, a company may create an **extension ele
 
 ---
 
-## Segment Reporting (ASC 280)
+## Segment Reporting (ASC 280) {/* #segment-reporting-asc-280 */}
 
 Investors in a diversified company want to know how each of its businesses is doing. **ASC 280** requires public entities to report information about their **operating segments**, in annual and interim statements, so readers can see the company the way its management sees it.
 
-### The Management Approach
+### The Management Approach {/* #the-management-approach */}
 
 ASC 280 uses the **management approach**: segments follow the way the **chief operating decision maker (CODM)**, the person or group that allocates resources and assesses performance (often the CEO or an executive committee), organizes the business internally.
 
@@ -103,7 +107,7 @@ An **operating segment** is a component of a public entity that has all three of
 
 A corporate headquarters or a functional department that earns no revenue, or earns only incidental revenue, is not an operating segment.
 
-### Aggregation
+### Aggregation {/* #aggregation */}
 
 Before applying the quantitative tests, two or more operating segments **may be aggregated** into one if aggregation is consistent with the objective of ASC 280, the segments have **similar economic characteristics** (such as similar long-term gross margins), and they are similar in **each** of the following:
 
@@ -115,7 +119,7 @@ Before applying the quantitative tests, two or more operating segments **may be 
 
 For example, if Bear Co.'s East Region and West Region both sell commercial insurance to mid-sized businesses through independent agents, under the same regulations and with similar margins, Bear Co. may report them as one "Commercial Insurance" segment.
 
-### The Quantitative Tests
+### The Quantitative Tests {/* #the-quantitative-tests */}
 
 An operating segment is a **reportable segment**, and must be reported separately, if it meets **any one** of three 10% tests:
 
@@ -141,7 +145,7 @@ flowchart TD
     G -- No --> I["Add segments until<br/>75% is reached"]
 ```
 
-### Example: Bear Co.'s Five Segments
+### Example: Bear Co.'s Five Segments {/* #example-bear-cos-five-segments */}
 
 Bear Co. has five operating segments. All revenue is from external customers.
 
@@ -174,9 +178,9 @@ The most common mistake on this test is to compare each segment with 10% of **ne
 
 ---
 
-## Required Segment Disclosures
+## Required Segment Disclosures {/* #required-segment-disclosures */}
 
-### Updated Requirements (ASU 2023-07)
+### Updated Requirements (ASU 2023-07) {/* #updated-requirements-asu-2023-07 */}
 
 ASU 2023-07, eligible for testing since July 1, 2024, expanded segment disclosures, mainly so that investors can see each segment's major expenses. The 10% tests, the 75% test, and the aggregation criteria did not change. The main additions:
 
@@ -197,7 +201,7 @@ For example, Polar Inc.'s CODM, its chief executive officer, receives monthly re
 | Less: other segment items (rent, travel, and other operating costs) | (50,000) |
 | **Segment operating income** | **\$300,000** |
 
-### The Full Set of Disclosures
+### The Full Set of Disclosures {/* #the-full-set-of-disclosures */}
 
 | Category | What is disclosed |
 | --- | --- |
@@ -211,7 +215,7 @@ The **major customer** disclosure applies when revenue from a single external cu
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key point |
 | --- | --- |

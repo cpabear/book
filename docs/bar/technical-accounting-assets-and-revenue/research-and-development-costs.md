@@ -1,10 +1,14 @@
+---
+uid: bar-research-and-development-costs
+---
+
 # Research and Development Costs
 
 Companies spend heavily on **research and development (R&D)**, but the future benefit of any single project is uncertain and hard to measure. GAAP responds with a blunt rule in ASC 730: R&D costs are **expensed as incurred**. The interesting questions are at the edges, which costs count as R&D, which assets escape the rule because they have another use, and how R&D performed for others or acquired from others is treated. The 2027 BAR blueprint (Area II, Group E) asks you to identify R&D costs, classify them as expense, and calculate the R&D expense for a period. This chapter covers the general rule, the costs included and excluded, contract and funded R&D, and acquired in-process R&D.
 
 ---
 
-## The General Rule
+## The General Rule {/* #the-general-rule */}
 
 ASC 730 defines the two activities this way:
 
@@ -25,9 +29,9 @@ Activities unique to the extractive industries (such as oil and gas exploration)
 
 ---
 
-## Costs Included in R&D
+## Costs Included in R&D {/* #costs-included-in-rd */}
 
-### Materials, Equipment, Facilities, and Purchased Intangibles
+### Materials, Equipment, Facilities, and Purchased Intangibles {/* #materials-equipment-facilities-and-purchased-intangibles */}
 
 The **alternative future use** test is the most heavily tested idea in ASC 730. An item bought for R&D has an alternative future use if the entity can use it in other R&D projects or in its regular operations. If it can, the item is capitalized, and only the depreciation or amortization for the period is R&D expense. If it cannot (for example, equipment built for one experiment), its **full cost** is R&D expense when acquired, even if the equipment will physically last for years.
 
@@ -44,7 +48,7 @@ graph TD
 
 The same test applies to materials and supplies (consumed materials are expensed) and to intangibles purchased from others, such as a patent or license bought for use in R&D.
 
-### Personnel, Contract Services, and Indirect Costs
+### Personnel, Contract Services, and Indirect Costs {/* #personnel-contract-services-and-indirect-costs */}
 
 R&D expense also includes:
 
@@ -54,7 +58,7 @@ R&D expense also includes:
 
 ---
 
-## Costs That Are Not R&D
+## Costs That Are Not R&D {/* #costs-that-are-not-rd */}
 
 Many activities around a new product look like R&D but are part of commercial production, marketing, or legal work. ASC 730 excludes them, and they are expensed (or capitalized) under other GAAP.
 
@@ -74,7 +78,7 @@ Engineering follow-through and adaptation for a customer are common distractors.
 
 ---
 
-## Example: Bear Co. Computes R&D Expense
+## Example: Bear Co. Computes R&D Expense {/* #example-bear-co-computes-rd-expense */}
 
 Bear Co. incurs these costs in Year 1 while developing a new product.
 
@@ -113,7 +117,7 @@ The two pieces of equipment show why the alternative future use test matters: th
 
 ---
 
-## R&D Performed for Others and Funded R&D
+## R&D Performed for Others and Funded R&D {/* #rd-performed-for-others-and-funded-rd */}
 
 When a company performs R&D **under contract for someone else**, and the other party owns the results, the work is not the company's own R&D. Its costs are contract costs (cost of services) matched with the contract revenue under the revenue guidance, and they are not reported as R&D expense.
 
@@ -122,7 +126,7 @@ A related case is an **R&D funding arrangement** (ASC 730-20), in which outside 
 - If the company is **obligated to repay** the funds regardless of the outcome, the funding is in substance a **borrowing**. The company records a liability for the amount it must repay, and it still charges its R&D costs to **R&D expense** as incurred.
 - If the company **does not have to repay** unless the project succeeds (the funders bear the risk), the company is in substance performing R&D **for others**, and it accounts for its obligation as a contract to perform services.
 
-### Example: Contract R&D Alongside the Company's Own Projects
+### Example: Contract R&D Alongside the Company's Own Projects {/* #example-contract-rd-alongside-the-companys-own-projects */}
 
 In Year 2, Bear Co. runs two of its own projects and performs one project for a client that owns the results and pays a fixed \$200,000.
 
@@ -151,7 +155,7 @@ Cr. Accumulated Depreciation (Equipment)[ca] 10,000
 
 ---
 
-## Acquired In-Process R&D
+## Acquired In-Process R&D {/* #acquired-in-process-rd */}
 
 **In-process R&D (IPR&D)** is a research project that is under way but not finished when it is acquired. Its treatment depends on how it is acquired, so the first question is whether the buyer acquired a **business** (a business combination under ASC 805) or only a group of assets (an asset acquisition). That test, including the screen for deals in which substantially all of the value sits in one asset, is covered in [Business Combinations](../technical-accounting-combinations-and-reporting/business-combinations.md).
 
@@ -169,7 +173,7 @@ IPR&D acquired in a **business combination** is capitalized even if it has no al
 
 :::
 
-### Example: Polar Inc. Acquires a Biotech Company
+### Example: Polar Inc. Acquires a Biotech Company {/* #example-polar-inc-acquires-a-biotech-company */}
 
 Polar Inc. acquires 100% of Kodiak Biotech in a business combination for \$8,000,000 cash. The acquisition-date fair values of the identifiable net assets are:
 
@@ -213,7 +217,7 @@ Cr. Cash[a] 1,200,000
 
 ---
 
-## Presentation and Summary
+## Presentation and Summary {/* #presentation-and-summary */}
 
 Total R&D expense is shown on the face of the income statement or disclosed in the notes for each period. Equipment with an alternative future use is reported in property, plant, and equipment, and acquired IPR&D is a separate intangible asset until the project is completed or abandoned.
 

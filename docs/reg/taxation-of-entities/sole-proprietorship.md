@@ -1,10 +1,14 @@
+---
+uid: reg-sole-proprietorship
+---
+
 # Sole Proprietorship
 
 A **sole proprietorship** is the default form for a business with one individual owner who has not formed a separate legal entity. Legally and for federal income tax, the owner and the business are the same person: there is no separate return, and the business's income and expenses go straight onto the owner's Form 1040.
 
 That simplicity makes the sole proprietorship the baseline against which the exam compares partnerships, LLCs, and corporations. This chapter covers Schedule C reporting, the deductions that are limited or disallowed, self-employment tax, the business interest limit, and how losses and hobby rules apply. A single-member LLC that has not elected corporate treatment is taxed exactly the same way.
 
-## Core legal and tax profile
+## Core legal and tax profile {/* #core-legal-and-tax-profile */}
 
 - **Owner:** One individual.
 - **Liability:** Unlimited personal liability for business debts and lawsuits.
@@ -13,15 +17,15 @@ That simplicity makes the sole proprietorship the baseline against which the exa
 
 ---
 
-## Schedule C reporting
+## Schedule C reporting {/* #schedule-c-reporting */}
 
 All business income and deductible expenses go on **Schedule C (Profit or Loss From Business)**. Net profit flows to Schedule 1 of Form 1040 and is also the starting point for self-employment tax on **Schedule SE**.
 
-### Income
+### Income {/* #income */}
 
 Gross receipts include sales (less returns and allowances), fees for services, the fair market value of goods or services received in barter, interest on business accounts, and recoveries of amounts deducted in earlier years. All of it is income whether or not a payor issues an information return. For payments made after 2025, the threshold for a business to file Form 1099-NEC or 1099-MISC rose from \$600 to \$2,000 (indexed for inflation after 2026, to \$2,100 for payments made in 2027), and payment platforms file Form 1099-K only when a seller has more than \$20,000 of payments and more than 200 transactions. Fewer forms do not mean less income: a return preparer still reconciles gross receipts to the owner's own records.
 
-### Deductible business expenses
+### Deductible business expenses {/* #deductible-business-expenses */}
 
 Expenses that are **ordinary and necessary** for the business are deductible on Schedule C:
 
@@ -35,7 +39,7 @@ Expenses that are **ordinary and necessary** for the business are deductible on 
 | Vehicle expenses | Actual costs or the standard mileage rate |
 | Health insurance for the owner | Not on Schedule C; deducted as an adjustment to income instead |
 
-### Business meals and entertainment
+### Business meals and entertainment {/* #business-meals-and-entertainment */}
 
 Business meals are **50% deductible** when the meal has a clear business purpose, is not lavish, and the owner or an employee is present.
 
@@ -54,7 +58,7 @@ Starting in 2026, meals an employer provides for its own convenience or through 
 
 ---
 
-## Bad debts
+## Bad debts {/* #bad-debts */}
 
 A business bad debt is an **ordinary deduction** when a specific receivable becomes wholly or partly worthless. Only an **accrual-method** taxpayer can deduct a bad debt from an uncollected sale or fee, because only an accrual-method taxpayer has already included the revenue in income.
 
@@ -67,7 +71,7 @@ A business bad debt is an **ordinary deduction** when a specific receivable beco
 
 ---
 
-## Business interest expense limitation
+## Business interest expense limitation {/* #business-interest-expense-limitation */}
 
 **Section 163(j)** limits the deduction for business interest expense to:
 
@@ -81,7 +85,7 @@ Most sole proprietorships are exempt. A business whose average annual gross rece
 
 ---
 
-## Nondeductible expenses
+## Nondeductible expenses {/* #nondeductible-expenses */}
 
 Some expenses are never deductible on Schedule C:
 
@@ -98,7 +102,7 @@ Some expenses are never deductible on Schedule C:
 
 ---
 
-## Self-employment tax
+## Self-employment tax {/* #self-employment-tax */}
 
 Net earnings from the business are subject to **self-employment (SE) tax** in addition to income tax. SE tax is the owner's version of both the employer and employee halves of Social Security and Medicare.
 
@@ -119,13 +123,13 @@ Self-employment tax is one of the biggest differences between a sole proprietors
 
 ---
 
-## QBI deduction
+## QBI deduction {/* #qbi-deduction */}
 
 Schedule C net profit from a qualified trade or business is **qualified business income**, so a sole proprietor may claim the §199A deduction of up to 20% of it on the same return. The deduction does not reduce net profit for SE tax purposes. See [Adjustments and Deductions](../taxation-of-individuals/adjustments-and-deductions.md).
 
 ---
 
-## Losses and hobby activities
+## Losses and hobby activities {/* #losses-and-hobby-activities */}
 
 A Schedule C loss can offset the owner's other income, subject to the at-risk limit, the passive activity rules (if the owner does not materially participate), and the **excess business loss** limit, which the One Big Beautiful Bill Act (OBBBA, P.L. 119-21) made permanent. Any excess business loss becomes an NOL carryforward. See [Loss Limitations](../taxation-of-individuals/loss-limitations.md).
 
@@ -133,11 +137,11 @@ If the activity is not engaged in for profit, it is a **hobby** under §183. Hob
 
 ---
 
-## Basis and sale of the business
+## Basis and sale of the business {/* #basis-and-sale-of-the-business */}
 
 There is no ownership interest separate from the business assets, so the owner tracks the **basis of each asset**. A sale of the business is treated as a sale of its individual assets, which can produce a mix of ordinary income (for example, on inventory and depreciation recapture), §1231 gain, and capital gain.
 
-## Advantages and disadvantages
+## Advantages and disadvantages {/* #advantages-and-disadvantages */}
 
 | Topic | Sole Proprietorship |
 | --- | --- |
@@ -147,7 +151,7 @@ There is no ownership interest separate from the business assets, so the owner t
 | Raising capital | Limited; there is no ownership interest to sell |
 | Continuity | Tied closely to the owner |
 
-## REG quick hits
+## REG quick hits {/* #reg-quick-hits */}
 
 - No separate tax return; report on **Schedule C**.
 - SE tax: multiply net profit by 92.35%, then apply 15.3%; deduct half as an adjustment.
@@ -158,6 +162,6 @@ There is no ownership interest separate from the business assets, so the owner t
 - Hobby income is taxable; hobby expenses are not deductible.
 - Selling the business is a sale of its assets, not of an ownership interest.
 
-## Bottom line
+## Bottom line {/* #bottom-line */}
 
 A sole proprietorship is easy to start and easy to report, but it offers no liability protection and no way to bring in investors. On the REG exam, expect Schedule C deductions, the meals rules, SE tax, the hobby rules, and the line between deductible and nondeductible expenses.

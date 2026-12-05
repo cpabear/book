@@ -1,3 +1,7 @@
+---
+uid: bar-financial-statement-analysis
+---
+
 # Financial Statement Analysis
 
 Preparing financial statements is only half the job. A CPA is also expected to read them: to see what changed, explain why, and judge what the change means for the entity's performance and risk. The BAR section tests exactly that skill in Area I, Group A, Topic 1 of the blueprint (financial statement analysis). You will compare current results with prior periods and budgets, compute and interpret ratios, trace a transaction through the statements and notes, and use the outputs of data analytics to explain results.
@@ -6,11 +10,11 @@ This chapter starts with the two basic ways to arrange the numbers (horizontal a
 
 ---
 
-## Analytical Methods
+## Analytical Methods {/* #analytical-methods */}
 
 Every analysis starts by putting numbers side by side. Horizontal analysis lines up the same item across periods to show the trend over time. Vertical analysis lines up the items within one period to show the composition of a statement. Ratio analysis, covered in the next section, relates one account to another.
 
-### Horizontal Analysis (Trend Analysis)
+### Horizontal Analysis (Trend Analysis) {/* #horizontal-analysis-trend-analysis */}
 
 Horizontal analysis compares each line item **across periods**. It answers the question "how have results changed over time?"
 
@@ -32,7 +36,7 @@ $$
 
 Bear Co.'s revenue grew each year, but the rate of growth slowed from 15% to 10%. The numbers alone cannot say why. An analyst would look for a cause, such as market saturation, pricing pressure, or a deliberate change in strategy.
 
-### Vertical Analysis (Common-Size Statements)
+### Vertical Analysis (Common-Size Statements) {/* #vertical-analysis-common-size-statements */}
 
 Vertical analysis expresses every line item as a **percentage of a base amount** in the same period. On the income statement the base is net revenue. On the balance sheet the base is total assets.
 
@@ -55,13 +59,13 @@ Because every line is a percentage, common-size statements let you compare compa
 
 ---
 
-## Key Financial Ratios
+## Key Financial Ratios {/* #key-financial-ratios */}
 
 A ratio condenses two numbers into one that is easy to compare across periods and entities. The exam groups ratios into four families: **liquidity, profitability, solvency, and activity (efficiency)**.
 
 FAR tests whether you can calculate these ratios, and the FAR chapter on [Financial Ratio Analysis](../../far/specialized-reporting/financial-ratio-analysis.md) covers each one in detail, along with market measures such as earnings per share and the price-earnings ratio. BAR builds on that base. Expect to be asked what a ratio, or a change in it, says about the entity, and what probably caused it.
 
-### Liquidity Ratios
+### Liquidity Ratios {/* #liquidity-ratios */}
 
 Liquidity ratios measure the ability to pay **short-term obligations** as they come due. Each one is stricter than the last about which assets count.
 
@@ -93,7 +97,7 @@ A current ratio above 1.0 does **not** guarantee that the entity can pay its bil
 
 :::
 
-### Profitability Ratios
+### Profitability Ratios {/* #profitability-ratios */}
 
 Profitability ratios show how well the company turns revenue, assets, or equity into earnings.
 
@@ -121,7 +125,7 @@ $$
 \text{ROE} = \frac{101{,}200}{520{,}000} = 19.5\%
 $$
 
-### Solvency Ratios
+### Solvency Ratios {/* #solvency-ratios */}
 
 Solvency ratios look further out. They measure the ability to meet **long-term obligations** and describe how the company is financed.
 
@@ -149,7 +153,7 @@ $$
 
 Grizzly earns four dollars of operating income for every dollar of interest. That is a comfortable cushion, but lenders often write a minimum coverage ratio into loan covenants, so the analyst should compare 4.0x with any covenant in the debt agreement.
 
-### Activity and Efficiency Ratios
+### Activity and Efficiency Ratios {/* #activity-and-efficiency-ratios */}
 
 Activity ratios measure how quickly the company turns its assets into sales and cash.
 
@@ -187,11 +191,11 @@ Cub collects its receivables in about a month and holds inventory for about two 
 
 ---
 
-## DuPont Analysis
+## DuPont Analysis {/* #dupont-analysis */}
 
 ROE tells you how much the owners earned. It does not tell you how. DuPont analysis splits **return on equity** into its drivers, so you can see whether a change came from margins, from asset efficiency, or from leverage.
 
-### Three-Component DuPont Model
+### Three-Component DuPont Model {/* #three-component-dupont-model */}
 
 $$
 \text{ROE} = \underbrace{\frac{\text{Net Income}}{\text{Revenue}}}_{\text{Net Profit Margin}} \times \underbrace{\frac{\text{Revenue}}{\text{Avg Total Assets}}}_{\text{Asset Turnover}} \times \underbrace{\frac{\text{Avg Total Assets}}{\text{Avg Equity}}}_{\text{Equity Multiplier}}
@@ -209,7 +213,7 @@ graph LR
 
 Revenue and average assets cancel out when the three terms are multiplied, leaving net income over average equity. The equity multiplier is the leverage term: the more of the assets financed with debt, the higher it is.
 
-### Five-Component DuPont Model
+### Five-Component DuPont Model {/* #five-component-dupont-model */}
 
 The five-component model splits the net profit margin further, into the **tax burden**, the **interest burden**, and the **operating margin**:
 
@@ -238,7 +242,7 @@ Kodiak Partners' ROE rose from 19.2% to 22.0%. The improvement came from higher 
 
 ---
 
-## Comparing Actual Results to Budget
+## Comparing Actual Results to Budget {/* #comparing-actual-results-to-budget */}
 
 A core BAR task is to compare current results with **prior periods** or with the **budget** and explain the differences.
 
@@ -264,7 +268,7 @@ A good variance explanation always gives both the direction of the change and a 
 
 ---
 
-## Impact of Transactions on Financial Statements
+## Impact of Transactions on Financial Statements {/* #impact-of-transactions-on-financial-statements */}
 
 The exam often describes a transaction and asks how it affects the statements, the notes, or a ratio. A simple routine works for any transaction:
 
@@ -300,11 +304,11 @@ A transaction that changes current assets and current liabilities by the **same 
 
 ---
 
-## Data Analytics in Financial Statement Analysis
+## Data Analytics in Financial Statement Analysis {/* #data-analytics-in-financial-statement-analysis */}
 
 Analysts now work with far more data than a set of statements. The BAR blueprint expects you to know what data an analysis needs, where it comes from, and how to read the outputs of analytic tools.
 
-### Data Attributes and Sources
+### Data Attributes and Sources {/* #data-attributes-and-sources */}
 
 Before you analyze anything, decide what data you need and check that it is complete and accurate. Three attributes describe the data:
 
@@ -316,7 +320,7 @@ Before you analyze anything, decide what data you need and check that it is comp
 
 The financial statements and notes are themselves a key source. Segment disclosures break results down by reportable segment, including the significant segment expenses that public entities have disclosed since ASU 2023-07 (see [Public Company Reporting Topics](../technical-accounting-combinations-and-reporting/public-company-reporting-topics.md)). For public business entities, a new note on expense disaggregation (ASU 2024-03) will show how much of each relevant expense caption is inventory purchases, employee compensation, depreciation, and intangible asset amortization, and will disclose total selling expenses. That note first applies to annual periods beginning after December 15, 2026, and is eligible for testing starting January 1, 2027.
 
-### Analytical Outputs
+### Analytical Outputs {/* #analytical-outputs */}
 
 Analytic tools produce three broad kinds of output:
 
@@ -330,7 +334,7 @@ Analytics supports judgment; it does not replace it. A trend chart may show that
 
 ---
 
-## Common Pitfalls
+## Common Pitfalls {/* #common-pitfalls */}
 
 :::caution[Common Pitfalls]
 

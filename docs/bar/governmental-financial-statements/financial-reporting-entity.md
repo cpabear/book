@@ -1,3 +1,7 @@
+---
+uid: bar-financial-reporting-entity
+---
+
 # Financial Reporting Entity
 
 A city government rarely acts alone. It may have a transit authority, a housing authority, a building authority that issues its bonds, and a foundation that raises money for its parks. Each is a legally separate organization, yet a reader of the city's annual report would be misled if the report ignored the ones the city effectively controls or stands behind. The **financial reporting entity** solves this problem: it is the **primary government** plus its **component units**, the legally separate organizations for which the primary government is financially accountable or whose exclusion would be misleading.
@@ -6,7 +10,7 @@ The BAR section tests two decisions: whether an organization is a component unit
 
 ---
 
-## The Primary Government
+## The Primary Government {/* #the-primary-government */}
 
 A **primary government** is a state government, a general-purpose local government (such as a city, county, town, or village), or a special-purpose government (such as a school district) that meets **all three** of these criteria:
 
@@ -20,7 +24,7 @@ A special-purpose government that fails one of these tests, for example a school
 
 ---
 
-## Component Unit Criteria
+## Component Unit Criteria {/* #component-unit-criteria */}
 
 A legally separate organization is a **component unit** of a primary government if any of the following three conditions applies.
 
@@ -46,7 +50,7 @@ flowchart TD
 
 ---
 
-## Blended Component Units
+## Blended Component Units {/* #blended-component-units */}
 
 Most component units are presented discretely, apart from the primary government. A component unit is **blended**, reported as though it were part of the primary government, only when it is so closely tied to the primary government that it is, in substance, part of it. That is the case when **any one** of these criteria is met:
 
@@ -76,7 +80,7 @@ flowchart TD
 
 ---
 
-## Discretely Presented Component Units
+## Discretely Presented Component Units {/* #discretely-presented-component-units */}
 
 A component unit that meets none of the blending criteria is **discretely presented**: reported in the government-wide statements, but separately from the primary government, so readers can tell the two apart. Discretely presented component units do **not** appear in the fund financial statements.
 
@@ -110,7 +114,7 @@ Discretely presented component units appear **only** in the government-wide stat
 
 ---
 
-## Related Organizations, Joint Ventures, and Jointly Governed Organizations
+## Related Organizations, Joint Ventures, and Jointly Governed Organizations {/* #related-organizations-joint-ventures-and-jointly-governed-organizations */}
 
 Not every organization with ties to the government is a component unit:
 
@@ -124,7 +128,7 @@ Related organizations are a favorite distractor. The primary government appoints
 
 ---
 
-## Development of the Standards
+## Development of the Standards {/* #development-of-the-standards */}
 
 | GASB Statement | Key Provision |
 |---|---|
@@ -137,7 +141,7 @@ Related organizations are a favorite distractor. The primary government appoints
 
 ---
 
-## Example: Bear City
+## Example: Bear City {/* #example-bear-city */}
 
 Bear City has relationships with four organizations:
 

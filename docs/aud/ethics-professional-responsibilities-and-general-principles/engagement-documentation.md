@@ -1,3 +1,7 @@
+---
+uid: aud-engagement-documentation
+---
+
 # Engagement Documentation
 
 If it is not documented, it was not done. That old saying is close to how the standards treat **engagement documentation** (the audit file, or workpapers). Documentation is the record of the procedures performed, the evidence obtained, and the conclusions reached, and it is the main support for the auditor's report. It is also what reviewers, inspectors, and courts look at later to decide whether the audit met the standards. This chapter explains what sufficient documentation looks like, the rules for assembling and retaining the file, what may change after the file is closed, and the differences between AICPA and PCAOB requirements, which the exam tests often.
@@ -6,7 +10,7 @@ For nonissuers, the standard is **AU-C 230**. For issuers, it is **AS 1215**. Do
 
 ---
 
-## The Experienced Auditor Standard
+## The Experienced Auditor Standard {/* #the-experienced-auditor-standard */}
 
 The test for documentation is whether it would enable an **experienced auditor, having no previous connection with the engagement**, to understand:
 
@@ -20,7 +24,7 @@ Beyond supporting the opinion, documentation helps the team plan and supervise t
 
 ---
 
-## What Documentation Must Show
+## What Documentation Must Show {/* #what-documentation-must-show */}
 
 Documentation takes many forms: audit programs, planning and conclusion memos, lead schedules and reconciliations, confirmation responses, copies or abstracts of key contracts and minutes, checklists, emails, data analytics outputs, and screenshots from the client's systems. Whatever the form, the auditor records:
 
@@ -33,7 +37,7 @@ The auditor also documents discussions of significant findings or issues with ma
 
 **Example:** For Bear Co.'s accounts receivable, the team confirms 40 customer balances. The file shows how the sample was selected, lists each customer and balance, includes the confirmations sent and received, describes the alternative procedures for nonresponses, and concludes on whether receivables are materially misstated. The staff accountant who did the work and the senior who reviewed it each sign off with the date.
 
-### Significant Matters and Judgments
+### Significant Matters and Judgments {/* #significant-matters-and-judgments */}
 
 The most important part of the file is the record of the hard calls. Significant findings and issues include matters involving significant risks, results indicating that the financial statements could be materially misstated or that the risk assessment needs revision, circumstances that caused significant difficulty in applying procedures, and findings that could lead to a modified report. For each, the auditor documents the basis for the conclusion, the alternatives considered, and any consultation with others.
 
@@ -41,7 +45,7 @@ The most important part of the file is the record of the hard calls. Significant
 
 ---
 
-## Assembly and Retention
+## Assembly and Retention {/* #assembly-and-retention */}
 
 After the auditor's report is released, the team has a limited window to assemble the final audit file. The **report release date** is the date the auditor grants the entity permission to use the report. The deadline for completing the final file is the **documentation completion date**.
 
@@ -66,7 +70,7 @@ Watch the entity type. Nonissuer: **60 days and 5 years**. Issuer: **14 days and
 
 ---
 
-## Changes After the Documentation Completion Date
+## Changes After the Documentation Completion Date {/* #changes-after-the-documentation-completion-date */}
 
 Once the documentation completion date passes, the file is locked. The auditor **must not delete or discard** any documentation before the end of the retention period. If the auditor later needs to add to or modify the file, the addition must show **when** it was made, **who** made and reviewed it, and the **specific reasons** for it. The original documentation stays in the file.
 
@@ -76,7 +80,7 @@ Additions typically arise when the auditor learns of a fact that existed at the 
 
 ---
 
-## PCAOB Requirements Beyond AU-C 230
+## PCAOB Requirements Beyond AU-C 230 {/* #pcaob-requirements-beyond-au-c-230 */}
 
 The two standards share the experienced auditor test and most of the content requirements. The PCAOB adds several features worth knowing:
 
@@ -89,7 +93,7 @@ The two standards share the experienced auditor test and most of the content req
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key takeaway |
 |---|---|

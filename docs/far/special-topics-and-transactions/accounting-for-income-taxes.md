@@ -1,8 +1,12 @@
+---
+uid: far-accounting-for-income-taxes
+---
+
 # Accounting for Income Taxes
 
 A company keeps two sets of rules in mind when it reports income: generally accepted accounting principles (GAAP) for its financial statements and the Internal Revenue Code (IRC) for its tax return. The two often recognize the same revenue or expense in different years, and sometimes one recognizes an item the other never does. Accounting Standards Codification (ASC) 740 reconciles them. The result is income tax expense that has two parts: the tax actually owed for the year, and the future tax effects of differences that will reverse later. FAR tests this topic through calculation: current and deferred tax, the journal entry for the provision, valuation allowances, and uncertain tax positions. The chapter closes with the income tax disclosures introduced by ASU 2023-09.
 
-## Why Book Income and Taxable Income Differ
+## Why Book Income and Taxable Income Differ {/* #why-book-income-and-taxable-income-differ */}
 
 **Pretax financial income** (book income) is computed under GAAP. **Taxable income** is computed under the IRC. The bridge between them is:
 
@@ -14,9 +18,9 @@ The two kinds of differences are treated very differently, so the first job in a
 
 ---
 
-## Permanent vs. Temporary Differences
+## Permanent vs. Temporary Differences {/* #permanent-vs-temporary-differences */}
 
-### Permanent Differences
+### Permanent Differences {/* #permanent-differences */}
 
 **Permanent differences** never reverse. They affect book income or taxable income, but not both, so they never create deferred taxes. They do change the effective tax rate.
 
@@ -27,7 +31,7 @@ The two kinds of differences are treated very differently, so the first job in a
 | Fines and penalties | Book expense; never deductible |
 | Life insurance proceeds (company is the beneficiary) | Included in book income; never taxable |
 
-### Temporary Differences
+### Temporary Differences {/* #temporary-differences */}
 
 **Temporary differences** arise when the book basis of an asset or liability differs from its tax basis. They reverse in future periods, and they create **deferred tax assets (DTAs)** or **deferred tax liabilities (DTLs)**. To classify one, ask what it will do when it reverses. If it will **increase** future taxable income (a future taxable amount), it creates a **DTL**. If it will **decrease** future taxable income (a future deductible amount), it creates a **DTA**.
 
@@ -43,7 +47,7 @@ The two kinds of differences are treated very differently, so the first job in a
 
 ---
 
-## Computing Tax Expense
+## Computing Tax Expense {/* #computing-tax-expense */}
 
 Total income tax expense has two components:
 
@@ -69,9 +73,9 @@ An increase in a DTL adds to tax expense. An increase in a DTA reduces it.
 
 ---
 
-## DTL and DTA Calculations
+## DTL and DTA Calculations {/* #dtl-and-dta-calculations */}
 
-### Deferred Tax Liability
+### Deferred Tax Liability {/* #deferred-tax-liability */}
 
 Bear Co. buys equipment for \$100,000. Book depreciation is straight-line over 5 years (\$20,000 per year). Tax depreciation in Year 1 is \$33,000. The enacted tax rate is 21%.
 
@@ -90,7 +94,7 @@ Dr. Income tax expense[x]       2,730
     Cr. Deferred tax liability[l]       2,730
 ```
 
-### Deferred Tax Asset
+### Deferred Tax Asset {/* #deferred-tax-asset */}
 
 Grizzly Inc. records credit loss expense of \$30,000, building its allowance for credit losses to \$30,000. For tax purposes, bad debts are deductible only when specific accounts are written off, and none were written off this year. The \$30,000 will be deductible in the future:
 
@@ -107,7 +111,7 @@ An accrued warranty liability works the same way: the expense is recorded for bo
 
 ---
 
-## Comprehensive Example
+## Comprehensive Example {/* #comprehensive-example */}
 
 Panda Industries has pretax financial income of \$500,000 and a 21% tax rate. The following differences arose this year:
 
@@ -156,7 +160,7 @@ Dr. Deferred tax asset[a]       3,150
 
 ---
 
-## Valuation Allowance
+## Valuation Allowance {/* #valuation-allowance */}
 
 A DTA is worth something only if the company will have enough taxable income in the future to use the deductions. A **valuation allowance** reduces a DTA to the amount that is **more likely than not** (a likelihood of more than 50%) to be realized. If it is more likely than not that some or all of the DTA will **not** be realized, an allowance is required for that portion.
 
@@ -180,7 +184,7 @@ The DTA is presented net: \$60,000 - \$20,000 = \$40,000. The allowance is reass
 
 ---
 
-## Enacted Tax Rate Changes
+## Enacted Tax Rate Changes {/* #enacted-tax-rate-changes */}
 
 Deferred taxes are measured using **enacted** rates, never rates that are only proposed. When a new rate is enacted, the deferred tax balances are remeasured, and the entire effect goes to income tax expense from continuing operations in the **period of enactment**.
 
@@ -201,7 +205,7 @@ Dr. Deferred tax liability[l]  28,000
 
 ---
 
-## Net Operating Losses
+## Net Operating Losses {/* #net-operating-losses */}
 
 A **net operating loss (NOL)** occurs when allowable tax deductions exceed gross income. Under current federal law, an NOL arising in a tax year beginning after 2020 cannot be carried back (apart from narrow exceptions such as farming losses). It is carried forward indefinitely, but the NOL deduction in any year is limited to **80% of taxable income** computed before the deduction. Older losses followed different rules, such as a 2-year carryback and 20-year carryforward for losses arising before 2018.
 
@@ -225,7 +229,7 @@ The remaining DTA is \$2,520 (\$12,000 × 21%). Sloth also records current tax e
 
 ---
 
-## Uncertain Tax Positions
+## Uncertain Tax Positions {/* #uncertain-tax-positions */}
 
 A company sometimes takes a position on its return that the tax authority might challenge, such as an aggressive deduction. ASC 740-10 lets the company recognize the benefit of the position in its financial statements only to the extent the benefit is likely to survive an examination. It uses a **two-step approach**:
 
@@ -251,13 +255,13 @@ If the position had failed step 1, Polar would recognize no benefit at all and t
 
 ---
 
-## Balance Sheet Presentation
+## Balance Sheet Presentation {/* #balance-sheet-presentation */}
 
 All deferred tax assets and liabilities are classified as **noncurrent**. Within each tax-paying component (an entity or group of entities that files one tax return) and tax jurisdiction, DTAs and DTLs are netted and presented as a single noncurrent amount. Income taxes payable for the current year are a current liability.
 
 ---
 
-## Investee Undistributed Earnings
+## Investee Undistributed Earnings {/* #investee-undistributed-earnings */}
 
 Under the equity method, the investor's share of investee earnings is book income, but only dividends are taxable. The undistributed earnings are therefore a temporary difference that creates a DTL:
 
@@ -269,7 +273,7 @@ This simplified formula ignores any dividends-received deduction (DRD). If a DRD
 
 ---
 
-## Income Tax Disclosures (ASU 2023-09)
+## Income Tax Disclosures (ASU 2023-09) {/* #income-tax-disclosures-asu-2023-09 */}
 
 ASU 2023-09 rewrote the income tax footnote to give investors more detail about where a company pays tax and why its effective rate differs from the statutory rate. It took effect for public business entities for annual periods beginning after December 15, 2024, and for all other entities a year later, so these are the disclosures the exam tests.
 

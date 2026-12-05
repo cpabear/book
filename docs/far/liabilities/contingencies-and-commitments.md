@@ -1,3 +1,7 @@
+---
+uid: far-contingencies-and-commitments
+---
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -11,13 +15,13 @@ This chapter starts with the rules: the three likelihood categories, loss contin
 
 ---
 
-## Contingencies Defined
+## Contingencies Defined {/* #contingencies-defined */}
 
 A **contingency** is an existing condition, situation, or set of circumstances involving uncertainty about a possible **gain** or **loss**. The uncertainty is resolved when one or more future events occur or fail to occur (ASC 450). The key point is that the **condition already exists** at the balance sheet date. A lawsuit has been filed, a product has been sold with a warranty, a loan has been guaranteed. Only the **outcome** is uncertain.
 
 ---
 
-## Three Likelihood Categories
+## Three Likelihood Categories {/* #three-likelihood-categories */}
 
 The accounting depends on how likely the future event is:
 
@@ -31,7 +35,7 @@ The two columns are deliberately asymmetric. A probable, estimable loss is recor
 
 ---
 
-## Loss Contingencies
+## Loss Contingencies {/* #loss-contingencies */}
 
 A loss contingency is **accrued** (recognized as a liability and an expense) when **both** conditions are met:
 
@@ -40,7 +44,7 @@ A loss contingency is **accrued** (recognized as a liability and an expense) whe
 
 If a loss is probable but cannot be reasonably estimated, or if it is only reasonably possible, the contingency is **disclosed** in the notes but not accrued. The disclosure describes the nature of the contingency and gives an estimate of the possible loss or range of loss, or states that an estimate cannot be made.
 
-### Measuring a Range of Loss
+### Measuring a Range of Loss {/* #measuring-a-range-of-loss */}
 
 Often the best that legal counsel can offer is a range. If one amount within the range is a better estimate than any other, accrue that **best estimate**. If no amount is better than any other, accrue the **minimum** of the range and disclose the possible additional loss. Never accrue the midpoint just because it is in the middle. The accrual is normally not discounted, because the amount and timing of payment are rarely fixed or reliably determinable.
 
@@ -56,13 +60,13 @@ Kodiak Partners also **discloses** the nature of the lawsuit and the reasonably 
 
 Change the facts and the answer changes. If counsel instead advised that the loss was only **reasonably possible**, Kodiak would record no entry and would disclose the lawsuit and the \$200,000 to \$500,000 range. If counsel considered the loss **remote**, as with a frivolous claim, Kodiak would generally neither record nor disclose anything.
 
-### What the Notes Disclose
+### What the Notes Disclose {/* #what-the-notes-disclose */}
 
 For an accrued loss, the note describes the nature of the accrual and, when needed to keep the statements from being misleading, the amount accrued. Use a descriptive name such as "estimated litigation liability," not "reserve." If it is reasonably possible that the loss will exceed the accrual, the note also gives the nature of the contingency and an estimate of the additional loss or range, or says that an estimate cannot be made. An unaccrued loss that is reasonably possible, or probable but not estimable, gets the same disclosure.
 
 **General or unspecified business risks** are not contingencies. A possible recession, a tariff increase, or the chance of a future fire creates no present obligation, so it is neither accrued nor disclosed under ASC 450. A board that wants to signal such a risk may **appropriate retained earnings**, but the appropriation stays in equity, and no cost or loss may ever be charged against it.
 
-### Unasserted Claims
+### Unasserted Claims {/* #unasserted-claims */}
 
 An **unasserted claim** is one that no one has made yet, although the event behind it has already happened: a defect the company has found but customers have not, or an injury the victim has not yet reported. Two questions are asked in order. First, is it **probable that a claim will be asserted**? If not, the matter is neither accrued nor disclosed, even if a claim would probably succeed. If assertion is probable, apply the usual test to the outcome: accrue a probable, estimable loss, and disclose a reasonably possible one.
 
@@ -70,13 +74,13 @@ In December, Polar Co. discovers that 400 space heaters it sold in the fall have
 
 Because a lawyer who volunteered a client's unasserted claims could invite them, the auditor's letter to counsel handles them differently: management lists the ones it considers probable of assertion, and the lawyer confirms an understanding instead of listing them. The [sample letter](../../aud/completing-the-audit-and-reporting/sample-audit-letters.mdx#audit-inquiry-letter-to-legal-counsel) in AUD includes one, which is disclosed but not accrued because an unfavorable outcome is only reasonably possible.
 
-### Insurance and Other Recoveries
+### Insurance and Other Recoveries {/* #insurance-and-other-recoveries */}
 
 An insurance policy, an indemnity from a supplier, or another party's share of a cleanup can make a loss less painful, but it does not make the liability smaller. The liability is measured on its own. The recovery is a separate **asset**, recognized only when it is **probable**, and only up to the amount of the loss recognized; any recovery expected above that amount is a gain contingency. On the balance sheet the two are reported **gross**. The company owes the plaintiff and the insurer owes the company, so the conditions for offsetting, which require amounts owed between the same two parties, are almost never met. In the income statement, the recovery may reduce the related loss.
 
 Suppose Kodiak's policy covers the lawsuit above a \$75,000 deductible and the insurer has accepted the claim. Kodiak reports the \$200,000 liability and a \$125,000 insurance receivable separately, and its net expense is \$75,000. Netting them into a \$75,000 liability would understate both assets and liabilities by \$125,000.
 
-### Events After the Balance Sheet Date
+### Events After the Balance Sheet Date {/* #events-after-the-balance-sheet-date */}
 
 The likelihood test is applied as of the balance sheet date, but evidence keeps arriving until the statements are issued (or, for an entity that is not an SEC filer, available to be issued). Information in that window about a condition that **existed at year-end** is used to decide whether to accrue and how much. If Kodiak settles its lawsuit on February 10 for \$260,000, before its statements are issued, the settlement is the best evidence of the year-end loss: Kodiak accrues \$260,000, an increase of \$60,000 over the \$200,000 minimum. A loss from an event **after** year-end, such as a lawsuit over a January accident, is never accrued in the year-end statements. It is disclosed if leaving it out would make the statements misleading.
 
@@ -84,7 +88,7 @@ In a simulation, the facts usually come from documents such as a letter from the
 
 ---
 
-## Guarantees
+## Guarantees {/* #guarantees */}
 
 A guarantee is a promise to pay someone else's obligation if that party does not. When Bear Co. guarantees another company's bank loan, it takes on two obligations at once: it must **stand ready** to pay for the whole term (the noncontingent part), and it must **actually pay** if the borrower defaults (the contingent part). The default may be remote, but the stand-ready obligation is real from the first day.
 
@@ -106,7 +110,7 @@ Each year Bear Co. reduces the liability by \$9,000 (debit guarantee liability, 
 
 ---
 
-## Gain Contingencies
+## Gain Contingencies {/* #gain-contingencies */}
 
 Gain contingencies are never accrued. A probable or reasonably possible gain may be disclosed, with care not to mislead readers about how likely it is to be realized. Polar Co. files a patent infringement lawsuit against a competitor, and legal counsel considers a favorable outcome **probable**. Polar Co. may only disclose the expected gain in the notes:
 
@@ -116,11 +120,11 @@ The gain is recognized only when **realized**, typically when a court judgment i
 
 ---
 
-## Commitments
+## Commitments {/* #commitments */}
 
 A **commitment** is a promise to act in the future, such as a contract to buy inventory, a non-cancelable purchase obligation, or a signed construction contract. Because neither party has performed yet, an unexecuted commitment is generally **not recorded**. Significant commitments, such as contracts to acquire plant and equipment, unconditional purchase obligations, and long-term supply contracts, are **disclosed** in the notes. Disclose what remains to be paid, not the original contract price: amounts already paid are on the books.
 
-### Unconditional Purchase Obligations
+### Unconditional Purchase Obligations {/* #unconditional-purchase-obligations */}
 
 Under a **take-or-pay** or **throughput** contract, the buyer must pay for a minimum quantity whether or not it takes delivery. Suppliers often use such contracts to finance the plant that will make the goods. ASC 440 requires disclosure of an unrecorded unconditional purchase obligation that has three features:
 
@@ -130,17 +134,17 @@ Under a **take-or-pay** or **throughput** contract, the buyer must pay for a min
 
 The note gives the nature and term of the obligation, the **fixed and determinable portion** at the balance sheet date in total and for each of the next five years, the nature of any variable components, and the amounts purchased under the obligation in each year for which an income statement is presented.
 
-### Losses on Firm Purchase Commitments
+### Losses on Firm Purchase Commitments {/* #losses-on-firm-purchase-commitments */}
 
 There is one important exception to not recording commitments. When the market price of goods covered by a firm, non-cancelable purchase commitment falls below the contract price, and the loss will not be recovered through firm sales contracts, the buyer recognizes the expected loss and a liability in the current period, measured the way inventory losses are. In the [Inventory](../assets/inventory.md#firm-purchase-commitments) chapter's example, Polar Co. has committed to pay \$90,000 for materials now worth \$74,000, so it recognizes a \$16,000 loss and liability before delivery and records the materials at \$74,000 when they arrive. A commitment priced below market produces no gain.
 
 ---
 
-## Premiums and Warranties
+## Premiums and Warranties {/* #premiums-and-warranties */}
 
 Product warranties and premium offers create estimated liabilities that are accrued much like loss contingencies. The obligation arises from a past event (the sale), a future cost is probable, and the amount can be reasonably estimated from experience.
 
-### Warranties
+### Warranties {/* #warranties */}
 
 Revenue recognition (ASC 606) sorts warranties into two kinds. An **assurance-type warranty** promises only that the product works as intended, so its expected cost is accrued as an expense at the time of sale. A **service-type warranty** is sold separately or provides a service beyond that assurance. It is a separate performance obligation, so part of the price is deferred and recognized as revenue over the coverage period. The [Revenue Recognition](../special-topics-and-transactions/revenue-recognition.md) chapter lists the indicators that separate the two.
 
@@ -206,7 +210,7 @@ Dr. Warranty expense[x] 180
 
 The notes describe the company's warranty accounting and reconcile the warranty liability for the period: the beginning balance, accruals for warranties issued, payments, any change in estimates for earlier warranties, and the ending balance.
 
-### Premium Offers
+### Premium Offers {/* #premium-offers */}
 
 Premium offers (for example, "send in 5 box tops and receive a free toy") create a liability similar to a warranty. The company estimates how many premiums will be redeemed and accrues the cost in the period of the sale.
 
@@ -250,7 +254,7 @@ This cost-accrual approach is the traditional way to account for premiums, and o
 
 ---
 
-## Decision Framework for Loss Contingencies
+## Decision Framework for Loss Contingencies {/* #decision-framework-for-loss-contingencies */}
 
 ```mermaid
 graph TD
@@ -267,7 +271,7 @@ graph TD
 
 ---
 
-## Reviewing Supporting Documentation
+## Reviewing Supporting Documentation {/* #reviewing-supporting-documentation */}
 
 Contingencies arrive as documents, not as labeled facts. A lawyer's letter never says "accrue \$400,000"; it says a loss is probable and gives a range. Board minutes mention a guarantee in passing, and a supply contract hides a take-or-pay clause in its fine print. The Analysis task asks you to read the documents and decide. Work each item the same way:
 
@@ -294,11 +298,11 @@ The auditor's side of this work, including how the letter of audit inquiry is pr
 
 ---
 
-## Exercise: Grizzly Inc.
+## Exercise: Grizzly Inc. {/* #exercise-grizzly-inc */}
 
 Grizzly Inc. is a calendar-year private company that makes e-bikes and scooters. Its 2026 financial statements will be available to be issued on March 12, 2027, and Honeycomb & Hollow LLP is its auditor. A staff accountant drafted the year-end entries for contingencies and commitments and the commitments and contingencies note. You are the controller reviewing them. Pretax income in the draft is \$4,000,000.
 
-### Supporting Documents
+### Supporting Documents {/* #supporting-documents */}
 
 1. **Lawyer's response letter.** Burrow & Briar LLP, Grizzly's outside counsel, replied directly to the auditor, with an effective date of March 5, 2027:
    - *Hollis v. Grizzly Inc.* The plaintiff was injured on June 14, 2026, when the folding latch on a Grizzly scooter failed, and sued in September 2026 for \$2,000,000. Counsel: "An unfavorable outcome is probable. We estimate the loss at \$400,000 to \$1,000,000, and no amount within that range is a better estimate than any other."
@@ -312,7 +316,7 @@ Grizzly Inc. is a calendar-year private company that makes e-bikes and scooters.
 7. **Insurance policy.** Grizzly's product liability policy with Den Mutual Insurance Co. covers bodily injury and property damage caused by its products, with a \$250,000 deductible per occurrence and a \$5,000,000 limit. It excludes patent and other intellectual property claims and pollution. On February 2, 2027, Den Mutual accepted coverage of the Hollis claim in writing.
 8. **Gain contingency.** Grizzly sued Spectacled Frame Co. over defective frames delivered in 2025. On December 8, 2026, a jury awarded Grizzly \$500,000. Spectacled appealed on January 6, 2027, and Burrow & Briar believes the award is likely to be upheld.
 
-### Draft Accrual List
+### Draft Accrual List {/* #draft-accrual-list */}
 
 The staff accountant's year-end list shows each item, its entry, and what the draft commitments and contingencies note says about it:
 
@@ -330,7 +334,7 @@ The staff accountant's year-end list shows each item, its entry, and what the dr
 
 Before reading the solution, decide for each document whether Grizzly should accrue, disclose only, or do neither, compute any amount, and write the entry. Then compare your answers with the draft.
 
-### Solution
+### Solution {/* #solution */}
 
 **1. Hollis suit and the insurance policy (documents 1 and 7): accrue \$400,000, recognize a \$150,000 recovery, and report both.** The accident happened in June 2026, so the condition existed at year-end. Counsel calls the loss probable and gives a range with no best estimate, so Grizzly accrues the minimum, \$400,000, and discloses a reasonably possible additional loss of up to \$600,000. The insurer's written acceptance makes a recovery probable. The recovery is limited to the loss recognized less the deductible: \$400,000 - \$250,000 = \$150,000. The draft netted the two and accrued only the \$250,000 deductible. Pretax income was right, but liabilities and assets were each understated by \$150,000, and the note said nothing about the range. The correcting entry:
 
@@ -399,7 +403,7 @@ Dr. Gain on litigation[g] 500,000
     Cr. Litigation receivable[a] 500,000
 ```
 
-### Corrected Accruals and Note
+### Corrected Accruals and Note {/* #corrected-accruals-and-note */}
 
 The corrections change the statements as follows (increases are positive):
 
@@ -439,7 +443,7 @@ The tariff paragraph is gone: a general business risk does not belong in this no
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Situation | Recognize? | Disclose? |
 |---|---|---|
@@ -458,7 +462,7 @@ The tariff paragraph is gone: a general business risk does not belong in this no
 
 ---
 
-## Common Traps
+## Common Traps {/* #common-traps */}
 
 - **Netting a recovery.** The liability is reported in full and the insurance receivable separately. Netting leaves income unchanged but understates both sides of the balance sheet.
 - **Accruing the midpoint.** With no best estimate, accrue the low end of the range and disclose the rest.
@@ -471,7 +475,7 @@ The tariff paragraph is gone: a general business risk does not belong in this no
 
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 1. Bear Co.'s counsel says a loss on a breach-of-contract claim is probable and estimates it at \$150,000 to \$450,000, with no amount in the range more likely than any other. What does Bear Co. record and disclose? What changes if counsel names \$250,000 as the most likely amount?
 

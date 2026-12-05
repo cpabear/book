@@ -1,3 +1,7 @@
+---
+uid: aud-reliability-of-data-and-information
+---
+
 # Reliability of Data and Information
 
 Most audit evidence today begins life as data in a client's system: an aging report, a payroll register, a query result, a reconciliation produced by automation software. An elegant regression model or a full-population match still leads to the wrong conclusion if the data underneath it is incomplete, inaccurate, or manipulated. So before relying on data or information, the auditor performs procedures to validate it. This chapter covers the four attributes of reliable data, how the source affects reliability, the specific validation procedures the blueprint names (agreeing information to original sources and validating query criteria), the role of IT general controls, and information generated using technologies such as artificial intelligence.
@@ -6,7 +10,7 @@ The 2027 blueprint task reads: perform procedures to validate the reliability (c
 
 ---
 
-## Attributes of Reliable Data
+## Attributes of Reliable Data {/* #attributes-of-reliable-data */}
 
 | Attribute | Meaning | What the Auditor Asks |
 |---|---|---|
@@ -19,7 +23,7 @@ Management bias is often the hardest attribute to evaluate because it can be sub
 
 ---
 
-## Internal vs. External Sources
+## Internal vs. External Sources {/* #internal-vs-external-sources */}
 
 The source of data strongly affects how much testing it needs.
 
@@ -36,13 +40,13 @@ External information that **reaches the auditor through the company** is a middl
 
 ---
 
-## Procedures to Validate Reliability
+## Procedures to Validate Reliability {/* #procedures-to-validate-reliability */}
 
-### Agreeing Information to Original Sources
+### Agreeing Information to Original Sources {/* #agreeing-information-to-original-sources */}
 
 The most direct procedure is to select items from the data and agree them to the **original source documents**: invoices, contracts, purchase orders, or receipts. Comparing the key fields (date, amount, customer or vendor, description) tests **accuracy**, and finding legitimate support tests **authenticity**. Selections should cover different periods, transaction types, and dollar ranges, plus any large or unusual items, so that the test reaches the parts of the data that matter most.
 
-### Validating Search or Query Criteria
+### Validating Search or Query Criteria {/* #validating-search-or-query-criteria */}
 
 When data comes from a query, report, or filter, the auditor must make sure the **criteria used to produce it** captured the right population.
 
@@ -55,13 +59,13 @@ When data comes from a query, report, or filter, the auditor must make sure the 
 
 **Example:** For journal entry testing, the Bear Co. audit team requests all journal entries over \$50,000 posted during the year. Reviewing the query, the auditor finds it pulled entries only from the "Operating" ledger and skipped the "Adjusting" and "Closing" ledgers. The revised extract adds 23 entries totaling \$1.8 million. Those entries, made at period end and outside routine processing, are exactly the kind most at risk of management override.
 
-### Reconciling to Control Totals
+### Reconciling to Control Totals {/* #reconciling-to-control-totals */}
 
 Reconciling an extract to **control totals** in the source system shows that the extraction did not drop or add records. The auditor compares the extract's **dollar total** to the general ledger or trial balance and its **record count** to the source system's count, and investigates any difference, however small.
 
 **Example:** The auditor extracts Polar Inc.'s 14,800 payroll transactions for the year. Gross pay in the extract totals \$28.4 million, which agrees to payroll expense in the general ledger, and the record count agrees to the payroll system's report. That is evidence the extract is complete and accurate in total, though not yet at the level of individual records.
 
-### Testing Completeness in More Detail
+### Testing Completeness in More Detail {/* #testing-completeness-in-more-detail */}
 
 Totals can agree even when individual records are missing and offset by others, so the auditor also tests completeness more finely:
 
@@ -76,7 +80,7 @@ Totals can agree even when individual records are missing and offset by others, 
 
 ---
 
-## IT General Controls Over Data-Generating Systems
+## IT General Controls Over Data-Generating Systems {/* #it-general-controls-over-data-generating-systems */}
 
 The reliability of electronic data depends on the **IT general controls (ITGCs)** over the systems that produce it.
 
@@ -93,7 +97,7 @@ If ITGCs are **deficient**, the auditor cannot rely on the affected data to the 
 
 ---
 
-## Information Generated Using Technology and AI
+## Information Generated Using Technology and AI {/* #information-generated-using-technology-and-ai */}
 
 Entities increasingly use artificial intelligence, robotic process automation, and machine learning to produce analyses, schedules, and reconciliations, and even estimates. The output looks authoritative, but its reliability depends on the same things as any other data, plus a few new risks.
 
@@ -116,7 +120,7 @@ Typical procedures for technology-generated information are:
 5. **Compare outputs**: agree the output to independent expectations or other sources
 6. **Involve specialists**: for complex models, consider an IT audit specialist or data scientist
 
-### Applying the Four Attributes to an AI-Generated Schedule
+### Applying the Four Attributes to an AI-Generated Schedule {/* #applying-the-four-attributes-to-an-ai-generated-schedule */}
 
 **Example:** Polar Inc. uses a generative AI tool to read its 240 lease contracts and produce a lease schedule (commencement date, term, monthly payment, renewal options) that feeds its lease liability calculation. The auditor wants to use the schedule as evidence and asks the same four questions as for any other schedule, plus one about the tool itself.
 
@@ -134,7 +138,7 @@ The same thinking applies to the audit team's own tools: evidence produced by th
 
 ---
 
-## Relationship to Audit Data Analytics
+## Relationship to Audit Data Analytics {/* #relationship-to-audit-data-analytics */}
 
 Validating data is a **prerequisite** to any audit data analytic. If the auditor skips it, even a sophisticated analysis is undermined: unreliable data can create false exceptions or hide real misstatements. When an analysis produces odd results, the auditor should also consider whether a data problem, rather than a misstatement, is the cause. The [Audit Data Analytics](./audit-data-analytics.md) chapter shows where these procedures fit in the analytics process.
 
@@ -146,7 +150,7 @@ On the exam, when an answer choice validates the data **before** the analysis is
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Takeaway |
 |---|---|

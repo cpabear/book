@@ -1,3 +1,7 @@
+---
+uid: aud-tests-of-controls
+---
+
 # Tests of Controls
 
 Once the auditor understands an entity's internal control and has identified the controls that address the risks of material misstatement, the next decision is whether to **test** them. A test of controls asks a simple question: did this control actually work, consistently, throughout the period? The answer drives the auditor's assessment of **control risk** and therefore how much substantive testing is needed. This chapter covers when tests of controls are required, the procedures used, how deviations are evaluated, timing and the use of evidence from prior audits, and dual-purpose tests. The AICPA standard is AU-C 330; the PCAOB standards are AS 2301 and, in an integrated audit, AS 2201.
@@ -6,7 +10,7 @@ Testing controls is different from understanding them. During risk assessment, t
 
 ---
 
-## When Tests of Controls Are Required
+## When Tests of Controls Are Required {/* #when-tests-of-controls-are-required */}
 
 | Situation | Why Testing Is Required |
 |---|---|
@@ -20,27 +24,27 @@ Otherwise, testing controls is a choice. The auditor may decide that a **substan
 
 ---
 
-## Procedures Used to Test Controls
+## Procedures Used to Test Controls {/* #procedures-used-to-test-controls */}
 
-### Inquiry
+### Inquiry {/* #inquiry */}
 
 **Inquiry** means asking the people who perform or oversee a control how it works, how consistently it is applied, and what happens when exceptions occur. It is a useful starting point, but **inquiry alone is never sufficient** to test operating effectiveness.
 
 **Example:** Grizzly Inc.'s accounts payable clerk explains in detail how she matches each invoice to the purchase order and receiving report before approving payment. The explanation is helpful but is not evidence that she actually does it.
 
-### Observation
+### Observation {/* #observation */}
 
 **Observation** means watching the control being performed. It is good evidence for the moment observed and weak evidence for any other time, because people tend to follow procedures more carefully when the auditor is watching.
 
 **Example:** The auditor watches Polar Inc.'s warehouse supervisor count an incoming shipment and compare it to the packing slip before signing the receiving report. That shows the control operated on the day of the visit.
 
-### Inspection
+### Inspection {/* #inspection */}
 
 **Inspection** means examining documents or records for evidence that the control was performed, such as signatures, initials, or electronic approvals. It is the most practical test for controls that leave a **documentary trail**.
 
 **Example:** The auditor selects journal entries at Kodiak Partners and inspects each for evidence of supervisory approval in the accounting system.
 
-### Reperformance
+### Reperformance {/* #reperformance */}
 
 **Reperformance** means the auditor independently executes the control to see whether it produces the right result. It provides the **strongest evidence** of operating effectiveness.
 
@@ -57,7 +61,7 @@ Otherwise, testing controls is a choice. The auditor may decide that a **substan
 
 ---
 
-## Evaluating Operating Effectiveness and Deviations
+## Evaluating Operating Effectiveness and Deviations {/* #evaluating-operating-effectiveness-and-deviations */}
 
 The auditor evaluates how the control was applied at relevant times during the period, how **consistently** it was applied, **by whom**, and **by what means**. For a control that operates on every transaction (an approval), the auditor tests a sample of transactions. For a periodic control (a monthly reconciliation), the auditor tests a sample of the periods.
 
@@ -74,15 +78,15 @@ The statistics behind sample sizes and deviation rates (attribute sampling) are 
 
 ---
 
-## Timing of Tests of Controls
+## Timing of Tests of Controls {/* #timing-of-tests-of-controls */}
 
-### Testing at an Interim Date
+### Testing at an Interim Date {/* #testing-at-an-interim-date */}
 
 The auditor may test controls at an **interim date**. Because the auditor usually relies on a control for the whole year, the interim results must be **rolled forward** to year-end. AU-C 330 requires two steps: obtain evidence about any **significant changes** to the controls after the interim date, and determine what **additional evidence** is needed for the **remaining period**. The factors include the significance of the assessed risks, the controls tested and the results, the length of the remaining period, the planned reduction in substantive procedures, and the control environment.
 
 **Example:** The auditor tests Bear Co.'s credit approval control on a sample of sales from January through September and finds no deviations. During year-end fieldwork, the auditor asks the credit manager whether the approval process, the people, or the credit limits in the system changed during October through December, inspects the change log for the credit module, and tests a small additional sample of fourth-quarter sales. Together, these procedures extend the conclusion to year-end.
 
-### Using Evidence From Prior Audits
+### Using Evidence From Prior Audits {/* #using-evidence-from-prior-audits */}
 
 The AICPA and PCAOB standards differ here, and the exam tests the difference.
 
@@ -92,7 +96,7 @@ Under **PCAOB standards**, there is no three-year rotation. The auditor obtains 
 
 ---
 
-## Using the Results: Control Risk and Substantive Testing
+## Using the Results: Control Risk and Substantive Testing {/* #using-the-results-control-risk-and-substantive-testing */}
 
 Under SAS 145, the auditor assesses inherent risk and control risk **separately**. The results of tests of controls set control risk, and control risk and the needed amount of substantive testing move in the same direction: the more effective the controls, the lower the control risk and the less substantive work is needed.
 
@@ -108,7 +112,7 @@ Even with excellent controls, substantive procedures can be reduced but never el
 
 ---
 
-## Dual-Purpose Tests
+## Dual-Purpose Tests {/* #dual-purpose-tests */}
 
 A **dual-purpose test** uses the same sample of transactions for a test of controls and a substantive test of details at the same time. It is efficient, and it is common in practice.
 
@@ -121,7 +125,7 @@ Two rules apply. The sample must be large enough for **both** objectives. And th
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Point |
 |---|---|

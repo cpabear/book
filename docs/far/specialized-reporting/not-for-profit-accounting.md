@@ -1,10 +1,14 @@
+---
+uid: far-not-for-profit-accounting
+---
+
 # Not-for-Profit Accounting
 
 Private colleges, museums, charities, and nongovernmental hospitals have no owners and no profit motive, but they still need financial statements. Their readers, mainly donors, grantors, creditors, and members, want to know what resources the organization has, what restrictions donors have placed on them, and how much of its spending goes to its mission. Nongovernmental not-for-profit entities (NFPs) follow generally accepted accounting principles (GAAP) set by the Financial Accounting Standards Board (FASB), mainly Topic 958 of the Accounting Standards Codification (ASC), and they use the **full accrual basis**. FAR tests the NFP financial statements, how contributions are recognized and classified, contributed services, and transfers through intermediaries. This chapter starts with the three statements, then covers contributions and the other revenue streams, and ends with a worked statement of activities.
 
 ---
 
-## Financial Statements Overview
+## Financial Statements Overview {/* #financial-statements-overview */}
 
 NFPs prepare three financial statements, where a business prepares four:
 
@@ -25,7 +29,7 @@ Every NFP must also present an **analysis of expenses by both function and natur
 
 ---
 
-## Statement of Financial Position
+## Statement of Financial Position {/* #statement-of-financial-position */}
 
 The statement of financial position reports assets, liabilities, and net assets. Its purpose is to give donors, creditors, and others information about the NFP's **liquidity**, its **financial flexibility**, and the relationship between its assets and liabilities. Assets are presented in order of liquidity or classified as current and noncurrent. Net assets are divided into two classes:
 
@@ -39,11 +43,11 @@ graph LR
     C --> G["Perpetual<br/>(endowment)"]
 ```
 
-### Net Assets Without Donor Restrictions
+### Net Assets Without Donor Restrictions {/* #net-assets-without-donor-restrictions */}
 
 These are resources with **no donor-imposed restrictions**. The governing board may set some of them aside for a purpose, creating **board-designated** funds (a board-designated endowment is sometimes called a **quasi-endowment**). Board-designated funds stay in the **without donor restrictions** class, because the board can reverse its own designation at any time. They may be shown separately within that class or disclosed in the notes.
 
-### Net Assets With Donor Restrictions
+### Net Assets With Donor Restrictions {/* #net-assets-with-donor-restrictions */}
 
 These are resources subject to **donor-imposed** stipulations of two kinds:
 
@@ -54,7 +58,7 @@ Notes to the statement of financial position describe the amounts and purposes o
 
 ---
 
-## Statement of Activities
+## Statement of Activities {/* #statement-of-activities */}
 
 The statement of activities reports revenues, expenses, gains, and losses, and the change in each class of net assets and in total net assets.
 
@@ -75,7 +79,7 @@ This reclassification appears in the statement of activities as **net assets rel
 
 If a contribution is received and its restriction is satisfied in the **same reporting period**, the NFP may elect to report it directly as without donor restrictions. The election is an accounting policy that must be applied consistently and disclosed.
 
-### Program Services vs. Supporting Services
+### Program Services vs. Supporting Services {/* #program-services-vs-supporting-services */}
 
 Expenses are reported by **function**:
 
@@ -85,7 +89,7 @@ Expenses are reported by **function**:
 | **Supporting services: management and general** | Accounting, human resources, the executive office |
 | **Supporting services: fundraising** | Donor solicitation, special events, grant writing |
 
-### Joint Cost Allocation
+### Joint Cost Allocation {/* #joint-cost-allocation */}
 
 Some activities serve both program and fundraising functions, such as a mailing that educates the public and also asks for donations. The **joint costs** of such an activity may be allocated between functions only if all three criteria are met: **purpose**, **audience**, and **content**. If any criterion is not met, all costs of the activity are reported as fundraising.
 
@@ -93,7 +97,7 @@ Bruin Community Foundation mails 100,000 brochures about childhood literacy (a p
 
 ---
 
-## Statement of Cash Flows
+## Statement of Cash Flows {/* #statement-of-cash-flows */}
 
 NFPs follow the same **ASC 230** rules as businesses and classify cash flows as operating, investing, or financing. Either the direct or the indirect method may be used.
 
@@ -111,7 +115,7 @@ Contributions that donors restrict for the **acquisition of long-lived assets** 
 
 Polar University receives a \$500,000 unrestricted donation, and the board votes to set it aside for a new library wing. The \$500,000 is an operating cash inflow, because the restriction is internal, not donor-imposed. Likewise, under ASU 2023-08, crypto assets received as a contribution and converted into cash nearly immediately produce an operating cash inflow, unless the donor restricted them for a long-term purpose (then the cash is a financing inflow).
 
-### Indirect Method
+### Indirect Method {/* #indirect-method */}
 
 Under the indirect method, an NFP reconciles the **change in total net assets** (its counterpart to net income) to net cash from operating activities. The reconciliation adds back noncash expenses, adjusts for changes in operating assets and liabilities, and **subtracts contributions restricted for long-term purposes**, because those cash receipts belong in financing activities.
 
@@ -130,7 +134,7 @@ The \$400,000 appears instead in financing activities as "proceeds from contribu
 
 ---
 
-## Revenue Recognition for NFPs
+## Revenue Recognition for NFPs {/* #revenue-recognition-for-nfps */}
 
 NFP revenue falls into two broad groups: **exchange transactions** and **contributions**.
 
@@ -145,13 +149,13 @@ graph TD
     F -->|Yes, conditional| H[Recognize when condition is met]
 ```
 
-### Exchange Transactions
+### Exchange Transactions {/* #exchange-transactions */}
 
 In an exchange transaction, each party receives and gives up approximately **equal value**. Tuition, patient fees, and membership dues that provide substantial benefits to members are examples. Exchange transactions follow ASC 606, the same revenue rules businesses use: revenue is recognized when (or as) the NFP satisfies a performance obligation. Exchange revenue is classified as **without donor restrictions**.
 
 Receivables from exchange transactions are measured like any business's receivables, using the current expected credit loss (CECL) model. ASU 2025-12, eligible for testing January 1, 2027, makes that explicit for NFPs. Under ASU 2025-05, any entity may elect a practical expedient for current receivables that assumes conditions at the balance sheet date do not change. An entity that elects it and is not a public business entity, which includes every NFP, may also consider collections after the balance sheet date. Pledges (promises to give) are outside CECL's scope; Topic 958 measures them, as shown below.
 
-### Contributions: General Rules
+### Contributions: General Rules {/* #contributions-general-rules */}
 
 A **contribution** is an unconditional, voluntary, nonreciprocal transfer of assets (or settlement of liabilities) in which the resource provider does not receive equal value in return.
 
@@ -166,7 +170,7 @@ A promise is **conditional** only if it contains both a **barrier** (something t
 
 Grants to NFPs from governments are judged by these same rules. A benefit to the general public is not value received by the government, so most such grants are contributions, often conditional ones. ASU 2025-10, which creates a separate model for government grants, applies only to business entities and excludes NFPs.
 
-### Unconditional Promises to Give (Pledges)
+### Unconditional Promises to Give (Pledges) {/* #unconditional-promises-to-give-pledges */}
 
 When a donor makes an unconditional pledge, the NFP records a receivable and revenue immediately, even though the cash comes later.
 
@@ -181,7 +185,7 @@ Dr. Pledges receivable[a] 100,000
 
 Pledges due in more than one year are recorded at the **present value** of the estimated future cash flows. The discount is later accreted as additional **contribution revenue**, not interest income.
 
-### Conditional Promises
+### Conditional Promises {/* #conditional-promises */}
 
 A conditional promise is **not** recognized as revenue or a receivable until the condition is met. Kodiak Partners pledges \$200,000 to Bear Valley Hospital on the condition that the hospital raises \$500,000 in matching funds by December 31. Until the hospital reaches the \$500,000 threshold, it records nothing. Once the condition is met:
 
@@ -190,7 +194,7 @@ Dr. Pledges receivable[a] 200,000
     Cr. Contribution revenue[r] 200,000
 ```
 
-### Contributed Services
+### Contributed Services {/* #contributed-services */}
 
 Volunteers give NFPs enormous amounts of time, but most of it is not recorded. Contributed services are recognized as contribution revenue only if **either** of these criteria is met:
 
@@ -208,7 +212,24 @@ Dr. Accounting expense[x] 10,000
 
 By contrast, fifteen volunteers who spend 200 hours sorting donations at Bruin Community Foundation's warehouse provide valuable help, but the work requires no specialized skills and does not enhance a nonfinancial asset. **No entry** is recorded. The same is true of general volunteers at a soup kitchen or gift shop.
 
-### Contributed Collection Items
+<MultipleChoice>
+
+Bear Haven, a nongovernmental, not-for-profit animal shelter, relies on volunteers. Which of the following donated services should Bear Haven recognize as contribution revenue?
+
+- Local high school students who walk and feed the animals on weekends
+  > This work needs no specialized skills and creates no nonfinancial asset, so it is not recognized, however valuable it is to the shelter.
+- A practicing attorney who spends Saturdays answering the shelter's phones
+  > The attorney has specialized skills, but answering phones does not require them. The test looks at the service provided, not at who provides it.
+- Board members who attend monthly meetings and approve the annual budget
+  > Governance by volunteer board members is not a specialized service the shelter would otherwise purchase, and it creates no nonfinancial asset.
+- [o] A licensed electrician who rewires the kennel building at no charge
+  > The rewiring enhances a nonfinancial asset, the building. It would also qualify under the second test: it requires specialized skills, the electrician has them, and the shelter would otherwise pay for the work.
+
+An NFP recognizes contributed services, at fair value, only if they create or enhance a nonfinancial asset, or if they require specialized skills, are provided by people who have those skills, and would typically be purchased if not donated. The electrician's work meets both tests. The other three, though useful, meet neither, so Bear Haven records no entry for them and may describe them in the notes.
+
+</MultipleChoice>
+
+### Contributed Collection Items {/* #contributed-collection-items */}
 
 Works of art, historical treasures, and similar items **need not be capitalized** if all three conditions are met:
 
@@ -218,7 +239,7 @@ Works of art, historical treasures, and similar items **need not be capitalized*
 
 If the NFP elects not to capitalize, it records neither an asset nor revenue. The policy must be applied consistently and disclosed.
 
-### Contributed Materials and Supplies
+### Contributed Materials and Supplies {/* #contributed-materials-and-supplies */}
 
 Significant contributed materials are recognized at **fair value** as both an asset (or an expense, if used immediately) and contribution revenue:
 
@@ -229,13 +250,13 @@ Dr. Inventory (donated supplies)[a] 15,000
 
 Contributed nonfinancial assets (gifts in kind) are presented as a **separate line item** in the statement of activities, apart from contributions of cash and other financial assets, and the notes disaggregate them by category.
 
-### Timing of Restricted Contributions
+### Timing of Restricted Contributions {/* #timing-of-restricted-contributions */}
 
 A restriction affects **classification**, not **timing**. Contributions with donor restrictions are recognized as revenue with donor restrictions in the period they are received or unconditionally pledged. They are not deferred until the restriction is met. When the restriction is later satisfied, the release moves the amount to without donor restrictions.
 
 ---
 
-## Fundraising Events
+## Fundraising Events {/* #fundraising-events */}
 
 When an NFP holds a fundraising event that gives donors something of value in return, such as a dinner or concert, the donor's payment is part exchange and part contribution:
 
@@ -262,7 +283,7 @@ Dr. Costs of direct benefits to donors[x] 80
 
 ---
 
-## Transfers Through Intermediaries
+## Transfers Through Intermediaries {/* #transfers-through-intermediaries */}
 
 Sometimes a donor gives assets to one organization (the **recipient**, such as a community foundation) for the benefit of another (the **specified beneficiary**). Whether the recipient has received a contribution or is simply acting as an agent depends on two factors:
 
@@ -295,11 +316,11 @@ The specified beneficiary, Bear Valley Hospital, recognizes its **right to the a
 
 ---
 
-## Investments
+## Investments {/* #investments */}
 
 NFPs report investments in **debt securities** and in **equity securities with readily determinable fair values** at **fair value**, with limited exceptions such as equity method investments. NFPs have no other comprehensive income, so both **realized and unrealized gains and losses** are reported in the **statement of activities**. Investment return is reported **net of external and direct internal investment expenses**, and it is classified as without donor restrictions unless a donor or the law restricts it.
 
-### Underwater Endowments
+### Underwater Endowments {/* #underwater-endowments */}
 
 An endowment is **underwater** when its fair value falls below the original gift amount or the amount the donor or law requires to be maintained.
 
@@ -314,7 +335,7 @@ The \$80,000 loss is reported in **net assets with donor restrictions**, and the
 
 ---
 
-## Industry Notes: Colleges and Health Care
+## Industry Notes: Colleges and Health Care {/* #industry-notes-colleges-and-health-care */}
 
 **Colleges and universities.** Tuition revenue is reported net of scholarships that require no service from the student, which are shown as a **scholarship allowance** (a reduction of gross tuition). Payments to students who perform services, such as teaching assistantships, are **expenses**. If Polar University bills \$10,000,000 of tuition, awards \$1,500,000 of merit scholarships, and pays \$400,000 of assistantship stipends, it reports net tuition revenue of \$8,500,000 and \$400,000 of compensation expense.
 
@@ -333,7 +354,7 @@ The charity care is excluded from revenue entirely. The notes disclose it at the
 
 ---
 
-## Putting It Together: Statement of Activities
+## Putting It Together: Statement of Activities {/* #putting-it-together-statement-of-activities */}
 
 Bruin Community Foundation reports the following activity for the year ended December 31:
 

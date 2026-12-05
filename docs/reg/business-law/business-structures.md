@@ -1,12 +1,16 @@
+---
+uid: reg-business-structures
+---
+
 # Business Structures
 
-## Introduction
+## Introduction {/* #introduction */}
 
 The legal form of a business decides who is liable for its debts, who runs it, how ownership can change hands, how the business ends, and how it is taxed. The REG blueprint asks you to summarize how each common form is formed, operated, and terminated, and to identify the rights, duties, and authority of owners and managers in a given scenario. This chapter moves from the simplest form to the most formal: sole proprietorships, general partnerships, limited partnerships, LLCs and LLPs, and corporations. It ends with the fiduciary duties of managers and a side-by-side comparison. The tax rules for each entity are covered in the Taxation of Entities chapters.
 
 ---
 
-## Sole Proprietorship
+## Sole Proprietorship {/* #sole-proprietorship */}
 
 A **sole proprietorship** is one individual doing business without forming a separate legal entity. Nothing needs to be filed to create one, although a business that uses a name other than the owner's may need to register an assumed name ("doing business as"). The owner makes every decision, keeps every dollar of profit, and has **unlimited personal liability** for every business debt. Profits are reported on the owner's Form 1040 (Schedule C) and are subject to self-employment tax. The business ends when the owner stops it or dies.
 
@@ -14,9 +18,9 @@ A **sole proprietorship** is one individual doing business without forming a sep
 
 ---
 
-## General Partnership
+## General Partnership {/* #general-partnership */}
 
-### Formation and Operation
+### Formation and Operation {/* #formation-and-operation */}
 
 A **general partnership** is an association of two or more persons carrying on a business as co-owners for profit. It is governed by the partnership agreement and, where the agreement is silent, by the state's partnership act, usually based on the **Revised Uniform Partnership Act (RUPA)**. No filing is required: a partnership can be formed by written or oral agreement, or simply by conduct, such as sharing the profits of a business.
 
@@ -31,13 +35,13 @@ Unless the partners agree otherwise, RUPA supplies these default rules:
 | **Information** | Each partner may inspect the books and records |
 | **Transfer of interest** | A partner may transfer the right to receive distributions (the **transferable interest**), but the transferee does not become a partner or gain management rights without the consent of all partners |
 
-### Liability
+### Liability {/* #liability */}
 
 All partners are **jointly and severally liable** for partnership obligations, with **unlimited personal liability**. Under RUPA, a creditor generally must first pursue the partnership's assets before going after a partner's personal assets. A person who joins an existing partnership is not personally liable for debts incurred before joining, although the new partner's capital contribution is at risk.
 
 > **Example:** Grizzly Partners has three partners who share profits equally. One partner, acting in the ordinary course of business, signs a lease for the partnership. The partnership is bound, and if its assets are not enough, all three partners are personally liable for the lease, even though two of them never approved it.
 
-### Dissociation and Dissolution
+### Dissociation and Dissolution {/* #dissociation-and-dissolution */}
 
 A partner **dissociates** by withdrawing, dying, being expelled, or going bankrupt. Under RUPA, dissociation does not automatically end the partnership. In many cases the partnership simply buys out the departing partner's interest and continues.
 
@@ -45,7 +49,7 @@ The partnership itself **dissolves** when, for example, a partner of an at-will 
 
 ---
 
-## Limited Partnership
+## Limited Partnership {/* #limited-partnership */}
 
 A **limited partnership (LP)** has at least one **general partner**, who manages the business and has unlimited liability, and at least one **limited partner**, who invests but does not manage. An LP exists only after it files a **certificate of limited partnership** with the state.
 
@@ -59,9 +63,9 @@ Under the **Revised Uniform Limited Partnership Act (RULPA)**, a limited partner
 
 ---
 
-## Limited Liability Company and Limited Liability Partnership
+## Limited Liability Company and Limited Liability Partnership {/* #limited-liability-company-and-limited-liability-partnership */}
 
-### LLC
+### LLC {/* #llc */}
 
 A **limited liability company (LLC)** combines the liability shield of a corporation with the flexibility of a partnership. It is formed by filing **articles of organization** (often called a certificate of formation) with the state. Its internal affairs are governed by an **operating agreement**.
 
@@ -76,7 +80,7 @@ A **limited liability company (LLC)** combines the liability shield of a corpora
 
 > **Example:** Three friends form Salmon Entertainment LLC, and their operating agreement names two of them as managers. All three have limited liability. Only the two managers can bind the LLC, and they owe the LLC fiduciary duties. Unless the LLC elects otherwise, it is taxed as a partnership and each member reports a share of income from Schedule K-1.
 
-### LLP
+### LLP {/* #llp */}
 
 A **limited liability partnership (LLP)** is a general partnership that has registered with the state as an LLP. It is popular with accounting and law firms. An LLP partner is **not** personally liable for the negligence or misconduct of **other** partners or of employees the partner does not supervise. Each partner remains liable for the partner's **own** negligence and for the work of those the partner directly supervises, and the firm's assets remain exposed. Under RUPA, and in most states, the LLP shield covers all partnership obligations, including contract debts such as the firm's lease, not just malpractice claims.
 
@@ -84,9 +88,9 @@ A **limited liability partnership (LLP)** is a general partnership that has regi
 
 ---
 
-## Corporations
+## Corporations {/* #corporations */}
 
-### Formation
+### Formation {/* #formation */}
 
 A corporation is formed by one or more **incorporators** who file **articles of incorporation** with the state. Under the **Revised Model Business Corporation Act (RMBCA)**, the articles must state:
 
@@ -99,7 +103,7 @@ The corporation exists once the articles are filed. The board then adopts **byla
 
 People often sign contracts for a corporation before it exists. A **promoter** who does so is personally liable on those contracts. The corporation becomes liable only if it **adopts** the contract after it is formed, and the promoter remains liable unless the other party agrees to a **novation** releasing the promoter.
 
-### Owners and Managers
+### Owners and Managers {/* #owners-and-managers */}
 
 | Role | Rights and Responsibilities |
 |---|---|
@@ -111,13 +115,13 @@ Shareholders have no right to a dividend until the board declares one, and the b
 
 A shareholder has a **preemptive right** to buy a share of new stock issues only if the articles provide one. A shareholder who dissents from a merger or similar fundamental change may have **appraisal rights**, the right to be paid the fair value of the shares in cash.
 
-### Limited Liability and Piercing the Veil
+### Limited Liability and Piercing the Veil {/* #limited-liability-and-piercing-the-veil */}
 
 Shareholders are generally liable only to the extent of their investment. A court may **pierce the corporate veil** and hold shareholders personally liable when the corporation is a mere **alter ego** of its owners, when corporate formalities are ignored and funds are commingled, when the corporation was **inadequately capitalized** from the start, or when the corporate form is used to commit **fraud**.
 
 > **Example:** The sole shareholder of Cub Records pays personal expenses from the corporate bank account, holds no board meetings, and keeps no minutes. A court may pierce the veil and hold the shareholder personally liable for Cub Records' debts.
 
-### C and S Corporations
+### C and S Corporations {/* #c-and-s-corporations */}
 
 Under state law, an S corporation is an ordinary corporation. The difference is a federal tax election.
 
@@ -129,7 +133,7 @@ Under state law, an S corporation is an ordinary corporation. The difference is 
 
 To become an S corporation, the corporation files **Form 2553**, and **all** shareholders must consent. The detailed rules are in the [S Corporation](../taxation-of-entities/s-corporation.md) chapter.
 
-### Dissolution
+### Dissolution {/* #dissolution */}
 
 A corporation can end in three ways:
 
@@ -141,7 +145,7 @@ After dissolution, the corporation **winds up**: it collects its assets, pays or
 
 ---
 
-## Fiduciary Duties of Managers
+## Fiduciary Duties of Managers {/* #fiduciary-duties-of-managers */}
 
 Directors, officers, general partners, and managers of an LLC owe fiduciary duties to the entity and its owners.
 
@@ -161,7 +165,7 @@ When a question asks whether a director is liable for a decision that lost money
 
 ---
 
-## Comparison of Business Structures
+## Comparison of Business Structures {/* #comparison-of-business-structures */}
 
 | Feature | Sole Proprietorship | General Partnership | Limited Partnership | LLC | LLP | C Corp | S Corp |
 |---|---|---|---|---|---|---|---|
@@ -174,7 +178,7 @@ When a question asks whether a director is liable for a decision that lost money
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Rule |
 |---|---|

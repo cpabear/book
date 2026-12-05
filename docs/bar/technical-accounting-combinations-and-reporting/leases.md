@@ -1,14 +1,18 @@
+---
+uid: bar-leases
+---
+
 # Leases
 
 FAR covers ASC 842 from the lessee's side: right-of-use assets, lease liabilities, and the split between finance and operating leases (see the FAR [Lease Accounting](../../far/special-topics-and-transactions/lease-accounting.md) chapter, which this chapter builds on). BAR turns the lease around and looks at it from the **lessor's** side, and it adds two kinds of judgment: accounting for a **sale and leaseback** and reading a **lease agreement** to decide how the lessee should account for it. The 2027 BAR blueprint (Area II, Group I) asks you to identify the lessor classification criteria, calculate lessor balances and lease income and prepare the lessor's entries, prepare the seller-lessee's entries in a sale and leaseback, and interpret an agreement to prepare the lessee's entries. This chapter takes those tasks in that order.
 
 ---
 
-## How a Lessor Classifies a Lease
+## How a Lessor Classifies a Lease {/* #how-a-lessor-classifies-a-lease */}
 
 A lessee has two lease categories; a lessor has three: **sales-type**, **direct financing**, and **operating**. The classification decides whether the lessor keeps the asset on its books or replaces it with a receivable, and whether it recognizes any profit at the start.
 
-### Step 1: The Five Sales-Type Criteria
+### Step 1: The Five Sales-Type Criteria {/* #step-1-the-five-sales-type-criteria */}
 
 The lessor first applies the same five criteria a lessee uses. If **any one** is met, the lease is a **sales-type lease**, because the lessee has effectively bought the asset.
 
@@ -22,7 +26,7 @@ The lessor first applies the same five criteria a lessee uses. If **any one** is
 
 Many textbooks remember these as **OWNES**: Ownership, Written purchase option, Ninety percent, Economic life, Specialized.
 
-### Step 2: The Direct Financing Test
+### Step 2: The Direct Financing Test {/* #step-2-the-direct-financing-test */}
 
 If none of the five is met, the lease is a **direct financing lease** if **both** of these are true:
 
@@ -31,7 +35,7 @@ If none of the five is met, the lease is a **direct financing lease** if **both*
 
 The difference from Step 1 is the third-party guarantee. A residual value guarantee from an insurance company, for example, counts in the direct financing test but not in the sales-type test. So a lease that fails the 90% test in Step 1 can still be a direct financing lease when a third party guarantees the residual.
 
-### Step 3: Otherwise, Operating
+### Step 3: Otherwise, Operating {/* #step-3-otherwise-operating */}
 
 A lease that is neither sales-type nor direct financing is an **operating lease**. One more rule applies here: if a lease has variable payments that do not depend on an index or rate, and classifying it as sales-type or direct financing would produce a selling loss at commencement, the lessor classifies it as an operating lease.
 
@@ -51,7 +55,7 @@ Because both parties apply the same five criteria, a lease that is a finance lea
 
 ---
 
-## Sales-Type Leases
+## Sales-Type Leases {/* #sales-type-leases */}
 
 A sales-type lease is treated much like a sale on credit. At commencement, the lessor **derecognizes** the asset, records a **net investment in the lease**, and recognizes any **selling profit or loss**.
 
@@ -67,7 +71,7 @@ The selling profit is revenue minus cost of goods sold, where:
 
 **Initial direct costs**, such as commissions, are expensed at commencement if the fair value differs from the carrying amount (that is, if there is a selling profit or loss). If fair value equals carrying amount, they are deferred and included in the net investment.
 
-### Example: Bear Co. Sales-Type Lease
+### Example: Bear Co. Sales-Type Lease {/* #example-bear-co-sales-type-lease */}
 
 Bear Co. manufactures a machine at a cost of \$72,000 and leases it to Polar Inc. on January 1. The machine's fair value is \$86,590, the lease term is 5 years (equal to its economic life), payments of \$20,000 are due at the end of each year, the rate implicit in the lease is 5%, and the expected residual value is zero.
 
@@ -106,7 +110,7 @@ Cr. Net Investment in Lease[a] 15,670
 
 Total interest income (\$13,410) is the total cash collected (\$100,000) minus the initial net investment (\$86,590). Over the lease, Bear Co. earns \$14,590 of selling profit plus \$13,410 of interest.
 
-### Variation: An Unguaranteed Residual
+### Variation: An Unguaranteed Residual {/* #variation-an-unguaranteed-residual */}
 
 Now suppose the machine has a 7-year economic life and a fair value of \$94,425, and Bear Co. expects it to be worth \$10,000 when Polar returns it after the 5-year lease. No one guarantees that \$10,000. The payments and the 5% implicit rate are unchanged. The lease term is only 71% of the economic life, but the present value of the payments (\$86,590) is 92% of fair value, so the lease is still sales-type.
 
@@ -134,11 +138,11 @@ Interest income then accrues on the whole \$94,425 net investment, so the residu
 
 ---
 
-## Direct Financing Leases
+## Direct Financing Leases {/* #direct-financing-leases */}
 
 A direct financing lease is accounted for like a sales-type lease, with one difference: the lessor **does not recognize a selling profit** at commencement. Any profit is deferred and included in the net investment, so it comes into income over the lease term through the interest rate. A selling **loss**, by contrast, is recognized at commencement. Initial direct costs are included in the net investment.
 
-### Example: Bear Co. Direct Financing Lease
+### Example: Bear Co. Direct Financing Lease {/* #example-bear-co-direct-financing-lease */}
 
 Bear Co. buys a delivery truck for \$50,000, its fair value, and leases it to Panda Industries on January 1 for 4 years. The truck's economic life is 8 years. Panda pays \$10,007 at the end of each year and returns the truck at the end of the lease. An insurance company unrelated to Bear Co. guarantees a residual value of \$16,000. The rate implicit in the lease is 4%.
 
@@ -186,11 +190,11 @@ If the truck were worth less than \$16,000, the insurer would pay Bear Co. the s
 
 ---
 
-## Operating Leases
+## Operating Leases {/* #operating-leases */}
 
 In an operating lease, the lessor has not given up the asset in substance, so it **keeps the asset** on its balance sheet, keeps **depreciating** it, and recognizes **lease income on a straight-line basis** over the lease term (even if the payments are uneven). Initial direct costs are deferred and expensed over the lease term. If collection of the payments is not probable, lease income is limited to the cash received.
 
-### Example: Polar Inc. Leases Office Space
+### Example: Polar Inc. Leases Office Space {/* #example-polar-inc-leases-office-space */}
 
 Polar Inc. owns an office building that cost \$500,000 (approximately its fair value), has a 25-year useful life, and has no salvage value. On January 1, it leases the building to Sloth Security for 5 years at \$45,000 a year, paid at year-end. The lease term is only 20% of the useful life, and the present value of the payments at 6% (\$45,000 × 4.21236 = \$189,556) is only 38% of fair value. No other criterion is met, so this is an operating lease.
 
@@ -210,7 +214,7 @@ Cr. Accumulated Depreciation (Building)[ca] 20,000
 
 ---
 
-## Comparing the Three Lessor Classifications
+## Comparing the Three Lessor Classifications {/* #comparing-the-three-lessor-classifications */}
 
 | Feature | Sales-type | Direct financing | Operating |
 | --- | --- | --- | --- |
@@ -221,7 +225,7 @@ Cr. Accumulated Depreciation (Building)[ca] 20,000
 | Income over the term | Interest income | Interest income, including deferred profit | Straight-line lease income, less depreciation |
 | Initial direct costs | Expensed if FV differs from carrying amount; otherwise deferred | Included in the net investment | Deferred and expensed over the term |
 
-### Practice: Classify Three Leases
+### Practice: Classify Three Leases {/* #practice-classify-three-leases */}
 
 Bear Co. leases three assets on January 1. None transfers ownership, has a purchase option, or is specialized.
 
@@ -233,7 +237,7 @@ Bear Co. leases three assets on January 1. None transfers ownership, has a purch
 
 ---
 
-## Sale and Leaseback Transactions
+## Sale and Leaseback Transactions {/* #sale-and-leaseback-transactions */}
 
 In a **sale and leaseback**, a company (the **seller-lessee**) sells an asset to another party (the **buyer-lessor**) and immediately leases it back. Companies do this to raise cash while keeping the use of the asset. The accounting turns on one question: did the buyer actually obtain **control** of the asset, so that the transfer is a **sale** under ASC 606?
 
@@ -251,14 +255,14 @@ graph TD
     style D fill:#f4cccc,stroke:#333
 ```
 
-### When the Transfer Is a Sale
+### When the Transfer Is a Sale {/* #when-the-transfer-is-a-sale */}
 
 If the transfer is a sale at fair value, the seller-lessee:
 
 1. **Derecognizes** the asset and recognizes the **full gain or loss** (sale price minus carrying amount).
 2. Accounts for the **leaseback** like any other lease, recording a right-of-use asset and a lease liability.
 
-### Example: Bear Co. Sells and Leases Back Its Building
+### Example: Bear Co. Sells and Leases Back Its Building {/* #example-bear-co-sells-and-leases-back-its-building */}
 
 On January 1, Bear Co. sells a building with a carrying amount of \$400,000 to Kodiak Partners for \$600,000, its fair value, and leases it back for 10 years at \$72,000 a year, paid at year-end. The building's remaining useful life is 30 years, and Bear Co.'s incremental borrowing rate is 6%. Kodiak obtains title, and Bear Co. has no repurchase option.
 
@@ -285,7 +289,7 @@ Dr. Lease Expense[x] 72,000
 Cr. Cash[a] 72,000
 ```
 
-### Off-Market Terms
+### Off-Market Terms {/* #off-market-terms */}
 
 If the sale price or the lease payments are not at market, the seller-lessee adjusts so that the gain reflects fair value:
 
@@ -296,7 +300,7 @@ If the sale price or the lease payments are not at market, the seller-lessee adj
 
 Always compare the sale price with fair value before computing the gain.
 
-### When the Transfer Is Not a Sale
+### When the Transfer Is Not a Sale {/* #when-the-transfer-is-not-a-sale */}
 
 In a **failed sale and leaseback**, neither party records a sale or purchase. The seller-lessee keeps the asset on its books, keeps depreciating it, and records the cash received as a **financial liability**:
 
@@ -310,7 +314,7 @@ Its "lease" payments are then split between interest expense and repayment of th
 
 ---
 
-## Interpreting a Lease Agreement (Lessee)
+## Interpreting a Lease Agreement (Lessee) {/* #interpreting-a-lease-agreement-lessee */}
 
 The final BAR task is to read an agreement and decide how the lessee should account for it. Five questions organize the analysis:
 
@@ -320,7 +324,7 @@ The final BAR task is to read an agreement and decide how the lessee should acco
 4. **What are the lease payments?** Fixed payments (less lease incentives), variable payments that depend on an **index or rate** (measured using the index or rate at commencement), the exercise price of a purchase option the lessee is reasonably certain to exercise, termination penalties if the term reflects termination, and amounts probable of being owed under a residual value guarantee. Variable payments based on **usage or performance**, such as a percentage of sales, are excluded and expensed as incurred.
 5. **How is it classified and measured?** Apply the five criteria (finance or operating for the lessee), then measure the lease liability at the present value of the lease payments, using the rate implicit in the lease if readily determinable or otherwise the incremental borrowing rate.
 
-### Example: Bear Co. Leases a Milling Machine
+### Example: Bear Co. Leases a Milling Machine {/* #example-bear-co-leases-a-milling-machine */}
 
 Bear Co. signs a contract with Grizzly Inc. for a CNC milling machine. The contract's key terms:
 
@@ -374,7 +378,7 @@ Renewal and termination options are where agreements most often change the answe
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Task | Key points |
 | --- | --- |

@@ -1,3 +1,7 @@
+---
+uid: aud-written-representations
+---
+
 # Written Representations
 
 Near the end of the audit, the auditor asks management to put in writing what it has said throughout the engagement: that it is responsible for the financial statements, that it has given the auditor everything relevant, that it knows of no fraud beyond what it has disclosed, and more. This **management representation letter** does not prove much on its own, but it puts management formally on record, and a refusal to sign it is one of the clearest warning signs an auditor can get. This chapter covers the purpose of written representations, who provides them, which ones are required, their date, and what happens when representations are doubtful or refused.
@@ -6,7 +10,7 @@ For nonissuers, the standard is **AU-C 580**; for issuers, **AS 2805**.
 
 ---
 
-## What Written Representations Are For
+## What Written Representations Are For {/* #what-written-representations-are-for */}
 
 Written representations do two things. They **confirm management's responsibilities** for the financial statements, and they **support other audit evidence** about specific matters, especially matters within management's knowledge that are hard to verify any other way, such as management's intentions.
 
@@ -16,13 +20,13 @@ They are **necessary but not sufficient** evidence. They never replace procedure
 
 ---
 
-## Who Provides the Representations
+## Who Provides the Representations {/* #who-provides-the-representations */}
 
 The auditor requests written representations from **members of management with appropriate responsibilities for the financial statements and knowledge of the matters concerned**, normally the **chief executive officer and chief financial officer** or people in equivalent roles. When appropriate, the auditor may also request representations from those charged with governance. The letter is addressed to the auditor. A representation letter comes from the entity's management; the separate letter from the entity's legal counsel about litigation is a different piece of evidence.
 
 ---
 
-## Representations the Auditor Must Request
+## Representations the Auditor Must Request {/* #representations-the-auditor-must-request */}
 
 Some representations are required on every audit. They fall into a few groups.
 
@@ -56,7 +60,7 @@ The auditor requests additional representations when they are needed to support 
 
 ---
 
-## Date and Periods Covered
+## Date and Periods Covered {/* #date-and-periods-covered */}
 
 The representation letter is dated **as of the date of the auditor's report**, not the balance sheet date. That is the date through which the auditor is responsible for subsequent events, so management's representations need to cover the same period. A letter dated earlier leaves a gap, and the auditor would need an updated letter.
 
@@ -64,13 +68,13 @@ The representations cover **all the financial statements and periods referred to
 
 ---
 
-## When Representations Are Doubtful or Refused
+## When Representations Are Doubtful or Refused {/* #when-representations-are-doubtful-or-refused */}
 
-### Doubts About Reliability
+### Doubts About Reliability {/* #doubts-about-reliability */}
 
 If the auditor has concerns about the competence, integrity, or ethical values of management, or if a written representation is **inconsistent with other evidence**, the auditor performs procedures to resolve the matter. If it remains unresolved, the auditor reconsiders the assessment of management's integrity and the effect on the reliability of all representations and other evidence, and determines the possible effect on the opinion.
 
-### Refusal to Provide Representations
+### Refusal to Provide Representations {/* #refusal-to-provide-representations */}
 
 If management does not provide one or more requested representations, the auditor discusses the matter with management, reevaluates management's integrity and the effect on the reliability of other representations and evidence, and determines the effect on the opinion.
 
@@ -86,13 +90,13 @@ A refusal to provide the representations about management's responsibilities lea
 
 ---
 
-## Other Engagements
+## Other Engagements {/* #other-engagements */}
 
 Written representations are not limited to audits. Accountants obtain them in **reviews** of financial statements under the SSARSs and in **reviews of interim financial information**, and practitioners obtain them from the responsible party in attestation **examinations and reviews**. The content follows the same logic: management takes responsibility for the subject matter and confirms that it has provided all relevant information. Compilations and preparation engagements, which provide no assurance, do not require a representation letter.
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key point |
 |---|---|

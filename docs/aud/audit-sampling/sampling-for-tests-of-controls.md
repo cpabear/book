@@ -1,10 +1,14 @@
+---
+uid: aud-sampling-for-tests-of-controls
+---
+
 # Sampling for Tests of Controls
 
 When the auditor plans to rely on a control to reduce substantive testing, the auditor needs evidence that the control actually worked throughout the period. Attribute sampling provides that evidence by estimating how often the control failed. This chapter walks through the process in the order the auditor performs it: defining what a deviation is and what population to sample, deciding how many items to test, evaluating the results, and responding when the control does not hold up. It ends with discovery sampling, a variation used when even one deviation matters.
 
 ---
 
-## How Attribute Sampling Works
+## How Attribute Sampling Works {/* #how-attribute-sampling-works */}
 
 Each item in an attribute sample is evaluated on a **yes/no basis**: either the control was performed as prescribed, or it was not. The auditor cares about the **rate** of deviations, not the dollar amount of any misstatement that resulted. That is why attribute sampling is the method for tests of controls, while variables sampling is the method for tests of details.
 
@@ -22,7 +26,7 @@ Sampling is not the right tool for every control. An automated control (such as 
 
 ---
 
-## Defining the Population and Sampling Unit
+## Defining the Population and Sampling Unit {/* #defining-the-population-and-sampling-unit */}
 
 The population must include **every item that was subject to the control** during the period the auditor intends to rely on it. If the auditor tests Polar Inc.'s purchase order approval control using only January through September purchase orders, the results say nothing about October through December. The auditor must either extend testing to the remaining months or perform other procedures to cover them.
 
@@ -38,13 +42,13 @@ A few practical rules follow from the definition of a deviation. If a selected d
 
 ---
 
-## Determining the Sample Size
+## Determining the Sample Size {/* #determining-the-sample-size */}
 
-### Tolerable Deviation Rate
+### Tolerable Deviation Rate {/* #tolerable-deviation-rate */}
 
 The **tolerable deviation rate** is the highest rate of deviation the auditor can accept and still rely on the control at the planned level. The auditor sets it before selecting the sample, based on how much reliance the auditor plans to place on the control. The more the auditor wants to rely on a control (and the more substantive testing that reliance will replace), the lower the tolerable rate and the larger the sample. If the auditor plans no reliance at all, the control is not tested.
 
-### Factors That Drive Sample Size
+### Factors That Drive Sample Size {/* #factors-that-drive-sample-size */}
 
 | Factor | Effect on sample size |
 |---|---|
@@ -59,9 +63,9 @@ To see the size of the effect, consider a sample planned at 95% confidence with 
 
 ---
 
-## Evaluating the Results
+## Evaluating the Results {/* #evaluating-the-results */}
 
-### Step 1: Compute the Sample Deviation Rate
+### Step 1: Compute the Sample Deviation Rate {/* #step-1-compute-the-sample-deviation-rate */}
 
 $$
 \text{Sample Deviation Rate} = \frac{\text{Number of Deviations Found}}{\text{Sample Size}}
@@ -69,7 +73,7 @@ $$
 
 If the auditor examines 50 of Bear Co.'s purchase orders and 2 lack the required approval, the sample deviation rate is 2 ÷ 50 = 4%.
 
-### Step 2: Determine the Upper Deviation Rate
+### Step 2: Determine the Upper Deviation Rate {/* #step-2-determine-the-upper-deviation-rate */}
 
 The sample rate is the auditor's best estimate of the population rate, but the true rate could be higher. Using statistical tables or software, the auditor finds the **upper deviation rate** (also called the upper limit or achieved upper precision limit): the highest rate the population could have at the chosen confidence level. The difference between the two is the **allowance for sampling risk**:
 
@@ -79,14 +83,14 @@ $$
 
 The upper deviation rate is always higher than the sample rate. Even a sample with zero deviations has an upper limit above zero.
 
-### Step 3: Compare to the Tolerable Deviation Rate
+### Step 3: Compare to the Tolerable Deviation Rate {/* #step-3-compare-to-the-tolerable-deviation-rate */}
 
 | Comparison | Conclusion | Action |
 |---|---|---|
 | Upper deviation rate ≤ tolerable rate | The control is operating effectively | Rely on the control as planned |
 | Upper deviation rate > tolerable rate | The control is **not** operating effectively enough to rely on | Assess control risk higher and expand substantive procedures |
 
-### Worked Example: Honey Entertainment
+### Worked Example: Honey Entertainment {/* #worked-example-honey-entertainment */}
 
 Honey Entertainment requires two approvals on every vendor invoice over \$1,000. The auditor sets a tolerable deviation rate of 6%, works at 95% confidence, and tests 100 invoices.
 
@@ -97,13 +101,13 @@ Honey Entertainment requires two approvals on every vendor invoice over \$1,000.
 
 The allowance for sampling risk is the gap between the two rates: 3.7 percentage points in the first row (4.7% - 1%) and 4.2 points in the second (6.2% - 2%). The second row is the classic exam trap. A 2% sample rate looks comfortably below the 6% tolerable rate, but once the allowance for sampling risk is added, the auditor cannot be 95% confident that the true rate is 6% or less. The decision always turns on the **upper** deviation rate, never the sample rate alone.
 
-### Step 4: Consider the Nature of the Deviations
+### Step 4: Consider the Nature of the Deviations {/* #step-4-consider-the-nature-of-the-deviations */}
 
 Numbers are not the whole story. Even when the upper deviation rate is acceptable, the auditor asks whether the deviations were intentional, whether they cluster in one period or with one employee, and whether they suggest management override or fraud. A single deviation that points to fraud calls for investigation far beyond what the deviation rate would suggest.
 
 ---
 
-## When the Control Fails
+## When the Control Fails {/* #when-the-control-fails */}
 
 If the upper deviation rate exceeds the tolerable rate, the auditor cannot rely on the control as planned. The auditor then:
 
@@ -122,7 +126,7 @@ An auditor whose initial sample fails may test more items, but the original and 
 
 ---
 
-## Discovery Sampling
+## Discovery Sampling {/* #discovery-sampling */}
 
 **Discovery sampling** is a form of attribute sampling designed to find **at least one** deviation if deviations exist at or above a very low rate. It is used when the expected deviation rate is near zero and a single deviation would be significant, such as testing whether any unauthorized wire transfers occurred at Grizzly Industries.
 

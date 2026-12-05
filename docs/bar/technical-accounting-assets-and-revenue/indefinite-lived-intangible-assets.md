@@ -1,3 +1,7 @@
+---
+uid: bar-indefinite-lived-intangible-assets
+---
+
 # Indefinite-Lived Intangible Assets and Goodwill
 
 Most intangible assets wear out on a schedule: a patent expires, a customer contract ends. A few have no foreseeable end. A well-known trade name that can be renewed indefinitely, a broadcast license renewed routinely by regulators, and the goodwill bought in an acquisition can all keep producing cash flows for as long as anyone can predict. Because there is no useful life to spread their cost over, these assets are **not amortized**. Instead, they are carried at cost and tested for **impairment** at least once a year.
@@ -6,7 +10,7 @@ The BAR blueprint asks you to recall the impairment indicators for goodwill and 
 
 ---
 
-## What Makes an Intangible Indefinite-Lived
+## What Makes an Intangible Indefinite-Lived {/* #what-makes-an-intangible-indefinite-lived */}
 
 An intangible asset has an **indefinite** useful life when no legal, regulatory, contractual, competitive, economic, or other factor limits the period over which it is expected to contribute to the entity's cash flows (ASC 350-30). "Indefinite" does not mean "infinite." It means management cannot see a limit.
 
@@ -27,7 +31,7 @@ Three rules apply to every indefinite-lived intangible, goodwill included:
 
 ---
 
-## Goodwill and Its Initial Measurement
+## Goodwill and Its Initial Measurement {/* #goodwill-and-its-initial-measurement */}
 
 **Goodwill** arises only in a **business combination** (ASC 805). It is the part of the price paid for a business that cannot be assigned to identifiable assets: an assembled workforce, expected synergies, going-concern value, and future customers not yet under contract. Internally generated goodwill is never recognized.
 
@@ -39,7 +43,7 @@ $$
 
 When the acquirer buys 100% in a single transaction, the middle two terms are zero, and goodwill is simply the price paid less the fair value of the identifiable net assets. Business combinations, including partial acquisitions, are covered in depth in [Business Combinations](../technical-accounting-combinations-and-reporting/business-combinations.md).
 
-### Example: Bear Co. Acquires Cub Entertainment
+### Example: Bear Co. Acquires Cub Entertainment {/* #example-bear-co-acquires-cub-entertainment */}
 
 Bear Co. pays \$5,000,000 in cash for 100% of Cub Entertainment. At the acquisition date, the fair values of Cub's identifiable assets and liabilities are:
 
@@ -73,7 +77,7 @@ The trade name and the goodwill are both indefinite-lived and will be tested for
 
 If the price paid is **less** than the fair value of the identifiable net assets, the acquirer first rechecks that every asset and liability was identified and measured correctly. Any remaining excess is a **bargain purchase gain** in earnings, not negative goodwill.
 
-### Other Indefinite-Lived Intangibles
+### Other Indefinite-Lived Intangibles {/* #other-indefinite-lived-intangibles */}
 
 An indefinite-lived intangible acquired in a business combination, like Cub's trade name, is recorded at **fair value**. One purchased on its own is recorded at **cost**, including costs such as legal fees needed to acquire it.
 
@@ -86,7 +90,7 @@ Cr. Cash[a] 760,000
 
 ---
 
-## Impairment Indicators
+## Impairment Indicators {/* #impairment-indicators */}
 
 An entity must watch for events and circumstances that suggest an asset may be impaired, both to decide whether to test between annual dates and as the inputs to the optional qualitative assessment.
 
@@ -108,7 +112,7 @@ An indicator does not mean the asset is impaired. It means the entity has to loo
 
 ---
 
-## Impairment of Other Indefinite-Lived Intangibles
+## Impairment of Other Indefinite-Lived Intangibles {/* #impairment-of-other-indefinite-lived-intangibles */}
 
 The test for an indefinite-lived intangible other than goodwill is a direct comparison at the **individual asset** level:
 
@@ -139,7 +143,7 @@ The indefinite-lived test is **one step**: fair value against carrying amount. D
 
 ---
 
-## Impairment of Goodwill
+## Impairment of Goodwill {/* #impairment-of-goodwill */}
 
 Goodwill cannot be sold or valued on its own, so it is tested at the level of a **reporting unit**: an operating segment or one level below it (a component). Goodwill is assigned to reporting units at the acquisition date.
 
@@ -163,7 +167,7 @@ $$
 
 This single-step test came from ASU 2017-04, which eliminated the old Step 2 (computing an "implied fair value" of goodwill). Under the current rule, a shortfall larger than goodwill is not pushed onto the unit's other assets; goodwill simply goes to zero. The annual test can be performed at any time of year, as long as it is the same time each year.
 
-### Example 1: Partial Impairment
+### Example 1: Partial Impairment {/* #example-1-partial-impairment */}
 
 Bear Co. tests a reporting unit with these amounts:
 
@@ -181,7 +185,7 @@ Dr. Goodwill Impairment Loss[lo] 600,000
 Cr. Goodwill[a] 600,000
 ```
 
-### Example 2: Shortfall Exceeds Goodwill
+### Example 2: Shortfall Exceeds Goodwill {/* #example-2-shortfall-exceeds-goodwill */}
 
 Polar Inc.'s consulting reporting unit has identifiable net assets of \$2,000,000, goodwill of \$300,000 (a total carrying amount of \$2,300,000), and a fair value of \$1,800,000. The shortfall is \$500,000, but the loss is capped at the \$300,000 of goodwill.
 
@@ -198,13 +202,13 @@ When the reporting unit's fair value is far below its carrying amount, always co
 
 :::
 
-### Example 3: No Impairment
+### Example 3: No Impairment {/* #example-3-no-impairment */}
 
 Bear Co.'s tax advisory reporting unit has identifiable net assets of \$6,000,000 and goodwill of \$2,500,000, a carrying amount of \$8,500,000. Its fair value is \$9,200,000. Fair value exceeds carrying amount, so there is no impairment and no entry.
 
 ---
 
-## The Private Company Alternative for Goodwill
+## The Private Company Alternative for Goodwill {/* #the-private-company-alternative-for-goodwill */}
 
 A private company (and, by a later extension, a not-for-profit entity) may elect a simpler model for goodwill. Public business entities may not.
 
@@ -226,7 +230,7 @@ A private company that elects the goodwill alternative may also elect not to rec
 
 ---
 
-## Reclassification From Indefinite to Finite Life
+## Reclassification From Indefinite to Finite Life {/* #reclassification-from-indefinite-to-finite-life */}
 
 The useful life of an indefinite-lived intangible must be reassessed each period. If an indefinite life is no longer supportable, the entity:
 
@@ -251,7 +255,7 @@ Cr. Accumulated Amortization (Trademark)[ca] 48,000
 
 ---
 
-## Disposal of Part of a Reporting Unit
+## Disposal of Part of a Reporting Unit {/* #disposal-of-part-of-a-reporting-unit */}
 
 When a business within a reporting unit is sold, part of the unit's goodwill goes with it. The amount is based on the **relative fair values** of the business sold and the part of the reporting unit that is kept.
 
@@ -272,7 +276,7 @@ The \$360,000 of goodwill that remains with the reporting unit is then tested fo
 
 ---
 
-## Presentation and Disclosure
+## Presentation and Disclosure {/* #presentation-and-disclosure */}
 
 | Item | Presentation |
 |---|---|
@@ -283,7 +287,7 @@ The \$360,000 of goodwill that remains with the reporting unit is then tested fo
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Feature | Goodwill | Other indefinite-lived intangibles |
 |---|---|---|

@@ -1,3 +1,7 @@
+---
+uid: aud-using-the-work-of-others
+---
+
 # Using the Work of Others
 
 Few audits are performed by the engagement team alone. Internal auditors know the business, specialists bring expertise in valuation or actuarial science, IT auditors test systems, and other audit firms may audit a subsidiary in another country. The standards let the auditor use all of this work, but only after evaluating it, and the auditor keeps **sole responsibility** for the opinion in every case except one: making reference to another auditor in a group audit. This chapter covers the internal audit function (including direct assistance), management's and the auditor's specialists, IT auditors, and group audits under SAS 149, then closes with the responsibility principle that ties them together.
@@ -11,7 +15,7 @@ Few audits are performed by the engagement team alone. Internal auditors know th
 
 ---
 
-## Using the Internal Audit Function
+## Using the Internal Audit Function {/* #using-the-internal-audit-function */}
 
 Internal auditors are employees or outsourced professionals who provide assurance and consulting services within an organization. The external auditor can use them in two ways:
 
@@ -20,7 +24,7 @@ Internal auditors are employees or outsourced professionals who provide assuranc
 | **Using the work of the internal audit function** | The external auditor uses work the internal auditors have already done for their own purposes, such as their tests of a process |
 | **Direct assistance** | Individual internal auditors perform audit procedures **under the direction, supervision, and review** of the external auditor |
 
-### Evaluating the Function
+### Evaluating the Function {/* #evaluating-the-function */}
 
 Under AU-C 610, the external auditor can use the function's work only after evaluating three things:
 
@@ -32,11 +36,11 @@ If objectivity is not adequately supported, competence is lacking, or the functi
 
 **Example:** Bear Co.'s internal audit department reports to the audit committee, has no operating duties, follows documented audit programs, and is led by a Certified Internal Auditor with fifteen years of experience. The external auditor concludes that the function's work can be used.
 
-### How Much to Use
+### How Much to Use {/* #how-much-to-use */}
 
 Even a strong internal audit function cannot take over the external auditor's judgments. The external auditor makes **all significant judgments** and does more of the work directly when the work involves more judgment, the assessed risk of material misstatement is higher, the function's objectivity is less strongly supported, or its competence is lower. Before using the function's work, the external auditor performs procedures on it, including reperforming some of it, to confirm it is adequate for the audit's purposes. The audit documentation records the evaluation of the function, the work used, and the procedures the external auditor performed on it.
 
-### Direct Assistance
+### Direct Assistance {/* #direct-assistance */}
 
 When internal auditors provide **direct assistance**, the external auditor directs, supervises, and reviews their work like that of any team member. AU-C 610 adds safeguards:
 
@@ -49,7 +53,7 @@ PCAOB standards also permit direct assistance. Under AS 2605, the auditor assess
 
 ---
 
-## Using the Work of Specialists
+## Using the Work of Specialists {/* #using-the-work-of-specialists */}
 
 A **specialist** is an individual or organization with expertise in a field **other than accounting or auditing**, such as valuation, actuarial science, engineering, or geology. Who engaged the specialist determines how the auditor treats the work.
 
@@ -67,7 +71,7 @@ The auditor does **not** refer to an auditor's specialist in a report containing
 
 ---
 
-## IT Auditors on the Engagement Team
+## IT Auditors on the Engagement Team {/* #it-auditors-on-the-engagement-team */}
 
 **IT auditors** are professionals with specialized knowledge of information technology who help the engagement team understand and test IT. They are typically involved when the entity's systems are complex, when IT general controls (access, program change, IT operations) must be evaluated, when automated application controls are tested, or when data integrity or cybersecurity is a concern.
 
@@ -77,20 +81,20 @@ IT auditors from the audit firm are **members of the engagement team**. Their wo
 
 ---
 
-## Group Audits
+## Group Audits {/* #group-audits */}
 
 A **group audit** is an audit of financial statements that include the financial information of more than one **component**, such as subsidiaries, divisions, or branches. The **group engagement partner** is responsible for the group audit and for the auditor's report on the group financial statements.
 
 **SAS 149** revised AU-C 600 for audits of group financial statements for periods ending on or after December 15, 2026. SAS 149 is eligible for testing starting January 1, 2027. A 2026 candidate was tested on the earlier AU-C 600, which built the audit around "significant components" and treated component auditors as outside the engagement team.
 
-### Key Ideas in SAS 149
+### Key Ideas in SAS 149 {/* #key-ideas-in-sas-149 */}
 
 - **Risk-based scoping.** The group auditor decides what work to perform, and where, based on the assessed risks of material misstatement of the group financial statements. The old concept of a "significant component" is gone.
 - **Component auditors are on the engagement team.** A component auditor performs audit work on a component for the group audit and is subject to the group engagement partner's **direction, supervision, and review**, like any other team member.
 - **Aggregation risk and component performance materiality.** Misstatements that are small in each component can add up to a material amount for the group. To address that **aggregation risk**, component performance materiality is set **lower than group performance materiality**.
 - **Two-way communication.** The group auditor tells component auditors what work is required and shares matters relevant to their work, such as related parties and events or conditions that may raise substantial doubt about going concern. Component auditors report back their findings, such as misstatements, control deficiencies, and fraud.
 
-### Two Ways to Work With Another Auditor
+### Two Ways to Work With Another Auditor {/* #two-ways-to-work-with-another-auditor */}
 
 | Approach | Who Is Involved | Effect on the Report |
 |---|---|---|
@@ -105,7 +109,7 @@ When the group engagement partner is involved in a component auditor's work, the
 
 ---
 
-## The Auditor's Responsibility Cannot Be Delegated
+## The Auditor's Responsibility Cannot Be Delegated {/* #the-auditors-responsibility-cannot-be-delegated */}
 
 Whatever work the auditor uses, the responsibility for the opinion stays with the auditor.
 
@@ -124,7 +128,7 @@ Using a specialist, internal auditor, or component auditor never lets the audito
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Takeaway |
 |---|---|

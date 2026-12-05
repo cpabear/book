@@ -1,10 +1,14 @@
+---
+uid: aud-auditing-related-parties
+---
+
 # Auditing Related Parties
 
 A related party transaction is a deal between an entity and someone who can influence it, such as an owner, an officer, or a company they control. Such deals are legal and often ordinary, but they may not be negotiated at arm's length, and they can be used to dress up results: a sale to a company owned by the CEO looks like revenue even if it will never be collected. The auditing difficulty is that management knows its related parties far better than the auditor does and may not volunteer them. This chapter follows AU-C 550 (nonissuers) and PCAOB AS 2410 (issuers). It covers who counts as a related party, how the auditor identifies relationships and transactions, how the auditor responds to the transactions found, and the reporting and representation issues that follow.
 
 ---
 
-## Who Is a Related Party
+## Who Is a Related Party {/* #who-is-a-related-party */}
 
 Under ASC 850, related parties include the entity's affiliates and equity method investees, trusts for the benefit of employees (such as pension plans managed by management), **principal owners** (owners of more than 10% of the voting interests) and their immediate families, **management** and their immediate families, and any other party that can significantly influence the entity's policies, or be significantly influenced by it, so that one party might be prevented from fully pursuing its own interests.
 
@@ -12,7 +16,7 @@ The financial statements must disclose material related party transactions: the 
 
 ---
 
-## Identifying Related Parties and Their Transactions
+## Identifying Related Parties and Their Transactions {/* #identifying-related-parties-and-their-transactions */}
 
 The auditor's work starts in risk assessment. The engagement team discusses how the entity could use related party transactions to misstate its financial statements or commit fraud. The auditor then asks management to identify its related parties, the nature of each relationship, and the transactions during the year, and obtains an understanding of the controls management uses to identify, authorize, approve, and record related party transactions.
 
@@ -36,7 +40,7 @@ Other warning signs include prices or terms far from market (a loan to an office
 
 ---
 
-## Responding to Related Party Transactions
+## Responding to Related Party Transactions {/* #responding-to-related-party-transactions */}
 
 For each significant related party transaction identified, the auditor:
 
@@ -55,7 +59,7 @@ The auditor generally cannot confirm that a related party transaction was on the
 
 ---
 
-## Representations and Communications
+## Representations and Communications {/* #representations-and-communications */}
 
 Management's written representations include a statement that management has disclosed to the auditor the identity of all related parties and all related party relationships and transactions of which it is aware, and that those relationships and transactions have been appropriately accounted for and disclosed.
 

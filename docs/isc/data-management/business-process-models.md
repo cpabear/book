@@ -1,3 +1,7 @@
+---
+uid: isc-business-process-models
+---
+
 # Business Process Models
 
 Every accounting process exists in two versions: the one in the documentation and the one people actually run. The flowchart says the accounts payable clerk matches every invoice to a purchase order and a receiving report; the clerk, short on time, matches only the large ones. A **business process model** is a picture of how a process is supposed to work: its steps, decisions, documents, data, and the people or systems that perform each step. Process owners read models to find waste, internal auditors and IT auditors to find missing controls, and external auditors to confirm their understanding of the processes that feed the financial statements.
@@ -12,17 +16,17 @@ This chapter follows one running case, the purchase-to-pay process at **Polar In
 
 ---
 
-## The Running Case
+## The Running Case {/* #the-running-case */}
 
 **Polar Inc.** runs its accounting in an ERP system. **Purchasing** sets up vendors in the vendor master file and issues purchase orders (POs), and **Receiving** records a receipt against the PO when goods arrive. **Accounts payable (AP)** records each vendor invoice and performs the **three-way match**, comparing the invoice with the PO and the receipt so that Polar pays only for goods it ordered and received, at the agreed price. AP handles about 1,500 invoices a month (18,000 a year), worth about \$7.8 million a month, and clerk time costs \$40 an hour. The next section draws one small piece of this process three ways: recording a vendor invoice and matching it before payment.
 
 ---
 
-## Three Ways to Draw a Process
+## Three Ways to Draw a Process {/* #three-ways-to-draw-a-process */}
 
 Each notation answers a different question, compared in a table at the end of this section. Mermaid, which draws this book's diagrams, has no BPMN and lacks a few flowchart symbols, so each key below says where a diagram approximates the standard.
 
-### Flowcharts
+### Flowcharts {/* #flowcharts */}
 
 A **flowchart** shows a process as steps connected by arrows, with the documents, records, and decisions along the way. A **document flowchart** follows documents as they move among departments, usually drawn with one column per department. A **system flowchart** shows inputs, computer processing, files, and outputs. Most flowcharts in audit files mix the two, as this one does.
 
@@ -56,7 +60,7 @@ flowchart TB
 
 The clerk keys each invoice (manual input), and the ERP system compares it with the PO and receipt data in its database (a process). Matched invoices go to the open payables file; mismatches print on an exception report, which the buyer resolves by hand before the invoice is matched again. Connector A continues on the cash disbursements flowchart. Every manual step is a chance for error and delay, and every arrow pointing back up the page is rework.
 
-### Data Flow Diagrams
+### Data Flow Diagrams {/* #data-flow-diagrams */}
 
 A **data flow diagram (DFD)** shows how data moves, not the order in which things happen. It has only four elements:
 
@@ -90,7 +94,7 @@ flowchart LR
 
 Every data flow starts or ends at a process, so data never moves directly between two entities, two data stores, or an entity and a data store. A process with inputs but no output is a **black hole**, and one with outputs but no inputs is a **miracle**; either is an error in the diagram or a sign of a pointless step. Because a DFD shows no sequence or decisions, it cannot show whether the match comes before payment or whether anyone approves anything. Use a flowchart or BPMN diagram for control questions, and a DFD to see what data each process uses and where it is kept.
 
-### BPMN Diagrams
+### BPMN Diagrams {/* #bpmn-diagrams */}
 
 **Business Process Model and Notation (BPMN)** is a standard maintained by the Object Management Group and also published as an ISO standard. Many process-mapping and workflow tools use it.
 
@@ -133,7 +137,7 @@ flowchart LR
 
 The vendor is its own pool, so its invoice arrives by a message flow that triggers the start event, and sequence flows carry the work between lanes to the end event. Lanes are what make BPMN useful to an auditor: each activity sits in the lane of the role that performs it, so who does what, and whether one role does too much, is visible at a glance. Because Mermaid has no BPMN, this diagram is an approximation: the pool and lanes are boxes Mermaid arranges as it likes rather than parallel bands, the message flow is dotted without its starting circle, and the gateway's question sits inside the diamond instead of beside an X.
 
-### Which Notation Answers Which Question
+### Which Notation Answers Which Question {/* #which-notation-answers-which-question */}
 
 | Question | Best notation |
 |---|---|
@@ -145,7 +149,7 @@ The vendor is its own pool, so its invoice arrives by a message flow that trigge
 
 ---
 
-## Reading a Model for Improvements
+## Reading a Model for Improvements {/* #reading-a-model-for-improvements */}
 
 To investigate a model, ask of each step whether it adds value, whether it is controlled, and whether it could be done faster, cheaper, or with less risk. The middle column of this checklist says how each problem shows on the page, because on the exam the diagram may be all you have.
 
@@ -166,11 +170,11 @@ The checklist already raises two questions about the diagrams above. The flowcha
 
 ---
 
-## Reconciling the Observed Process to the Documented Process
+## Reconciling the Observed Process to the Documented Process {/* #reconciling-the-observed-process-to-the-documented-process */}
 
 Documentation drifts: people leave, systems change, volume grows, and shortcuts become habits. The reconciliation task compares the process as it really runs (its steps, information, documents, tools, and technology) with the documented process, whether that is a flowchart, a business process diagram (often in BPMN), or a **narrative** that describes the steps, controls, and people in words.
 
-### The Walkthrough
+### The Walkthrough {/* #the-walkthrough */}
 
 The tool is a **walkthrough**, following a transaction through the process from start to finish. The reviewer:
 
@@ -183,7 +187,7 @@ Inquiry alone is not enough, because people describe a process the way it is sup
 
 Record each difference as a row of a **reconciliation table**: the documented step (with a reference), the observed step and the evidence seen, the difference, its cause (ask; do not guess), the risk it creates, its classification, and a recommendation with an owner. When the table gets too wide, keep cause, risk, and recommendation in notes numbered to match the rows, as the case below does.
 
-### Deciding What Each Difference Means
+### Deciding What Each Difference Means {/* #deciding-what-each-difference-means */}
 
 Not every difference is a problem, and problems differ in kind. Two questions sort them. Does the difference affect a control, a step that prevents or detects an error or fraud? If it does, would the control as documented address the risk if people performed it?
 
@@ -198,13 +202,13 @@ A control gap is a deficiency in **design** and a deviation a failure in **opera
 
 **Example:** Polar Inc.'s internal auditors walk through purchasing and find three differences. The flowchart requires a purchasing manager's approval for POs over \$20,000, but a buyer issued a \$24,000 PO on her own authority while the manager was on leave: a **deviation**. Neither the flowchart nor the buyers look for a large purchase split into several POs under \$20,000: a **control gap**, which a monthly report of same-day POs to one vendor would close. And the flowchart shows paper requisitions, but since 2025 requisitions have been approved in ERP workflow, a stronger control: a **documentation update**.
 
-### What a Walkthrough Does Not Show
+### What a Walkthrough Does Not Show {/* #what-a-walkthrough-does-not-show */}
 
 A walkthrough shows how a process works and whether a control has been implemented. It does not show that the control operated throughout a period: one invoice matched correctly in November says nothing about the other 17,999 that year. That takes testing a sample over the period, or testing an automated control along with the IT general controls that keep it from changing. A walkthrough that finds a deviation, though, already shows the control failed at least once; the next question is how often.
 
 ---
 
-## Choosing Improvements
+## Choosing Improvements {/* #choosing-improvements */}
 
 Once the problems are known, the Application task asks what to change. Consider the options roughly in this order:
 
@@ -222,7 +226,7 @@ Once the problems are known, the Application task asks what to change. Consider 
 | Outsource | Due diligence and service levels; a SOC 1® Type 2 report; the [complementary user entity controls](../soc-engagements/planning-and-performing-soc-engagements.md#complementary-user-entity-controls-cuecs) it assumes |
 | Change systems | Project governance, testing, controls over data conversion, review after go-live |
 
-### Comparing Costs and Benefits
+### Comparing Costs and Benefits {/* #comparing-costs-and-benefits */}
 
 Suppose Polar Inc. wants to cut the cost of entering and matching its 18,000 invoices a year. Done by hand as documented, entry takes 5 minutes an invoice and the match 6 more: 3,300 hours a year, or \$132,000 at \$40 an hour. Three options are on the table:
 
@@ -241,11 +245,11 @@ Annual cost is clerk hours at \$40 plus the option's fees; the 3-year net benefi
 
 ---
 
-## Case: Polar Inc. Purchase to Pay
+## Case: Polar Inc. Purchase to Pay {/* #case-polar-inc-purchase-to-pay */}
 
 In November 2026, Polar Inc.'s internal audit team, joined by an IT auditor, walks through accounts payable to reconcile the process to its documentation and recommend improvements. Try the reconciliation yourself before reading the solution.
 
-### The Documented Process
+### The Documented Process {/* #the-documented-process */}
 
 Polar Inc.'s narrative, last revised in February 2025, reads:
 
@@ -287,7 +291,7 @@ flowchart TB
     style MGT fill:transparent
 ```
 
-### The Walkthrough Notes
+### The Walkthrough Notes {/* #the-walkthrough-notes */}
 
 The team traced a \$14,600 invoice from Ursa Packaging LLC and a \$1,250 invoice from Kodiak Freight on November 17-19, 2026:
 
@@ -298,7 +302,7 @@ The team traced a \$14,600 invoice from Ursa Packaging LLC and a \$1,250 invoice
 5. Asked to observe check signing, the controller said Polar stopped writing checks in March 2026 and pays every vendor by ACH. Each Thursday a treasury analyst exports the ERP's payment file to a shared folder and uploads it to the bank portal, where the treasurer approves the batch (the bank requires a second user). The team observed the November 19 run. No one compares the portal's batch total with the ERP payment proposal.
 6. The October reconciliation of the AP subledger to the general ledger was prepared, reviewed, and agreed.
 
-### Solution: The Reconciliation
+### Solution: The Reconciliation {/* #solution-the-reconciliation */}
 
 | # | Documented | Observed | Classification |
 |---:|---|---|---|
@@ -321,7 +325,7 @@ The team traced a \$14,600 invoice from Ursa Packaging LLC and a \$1,250 invoice
 
 Difference 6 is a reminder to record what agrees as well as what does not.
 
-### The Improved Process
+### The Improved Process {/* #the-improved-process */}
 
 ```mermaid
 flowchart TB
@@ -365,7 +369,7 @@ The numbers support the change. The clerks now spend 230 hours a month on this w
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Point |
 |---|---|
@@ -382,7 +386,7 @@ The numbers support the change. The clerks now spend 230 hours a month on this w
 
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 1. **Bear Co.**'s level 0 payroll DFD shows "2 Calculate pay" reading from "D1 Employee master" and "D2 Approved timesheets" and writing to "D3 Payroll register." Can it show whether supervisors approve timesheets before pay is calculated?
 

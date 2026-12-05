@@ -1,3 +1,7 @@
+---
+uid: bar-net-position-and-components
+---
+
 # Net Position and Components
 
 **Net position** is what is left when a government's obligations are subtracted from its resources, measured on the economic resources measurement focus and accrual basis. It is the bottom line of the government-wide statement of net position and of each proprietary fund. Like fund balance, a single total says little on its own, so GASB requires it to be split into three components: **net investment in capital assets**, **restricted**, and **unrestricted**.
@@ -6,7 +10,7 @@ The BAR blueprint asks you to calculate all three and to prepare the related jou
 
 ---
 
-## Net Position vs. Fund Balance
+## Net Position vs. Fund Balance {/* #net-position-vs-fund-balance */}
 
 | | Net position | Fund balance |
 |---|---|---|
@@ -25,13 +29,13 @@ Deferred outflows of resources (a consumption of resources that applies to a fut
 
 ---
 
-## Net Investment in Capital Assets
+## Net Investment in Capital Assets {/* #net-investment-in-capital-assets */}
 
-### The Idea
+### The Idea {/* #the-idea */}
 
 This component shows how much of net position is tied up in capital assets after taking away what the government still owes on them. A city with \$40 million of roads and buildings (net of depreciation) and \$25 million of debt that paid for them has \$15 million invested in capital assets, net of the related debt.
 
-### The Rule
+### The Rule {/* #the-rule */}
 
 Net investment in capital assets is:
 
@@ -54,7 +58,7 @@ $$
 | Unamortized premiums and discounts on that debt | Debt issued for capital assets the government does not own (for example, county debt that built schools owned by a separate school district) |
 | | The portion attributable to unspent proceeds |
 
-### Example: Calculating NICA
+### Example: Calculating NICA {/* #example-calculating-nica */}
 
 Bear City reports:
 
@@ -83,7 +87,7 @@ The \$3,500,000 of debt that was left out goes to restricted net position, where
 
 ---
 
-## Restricted Net Position
+## Restricted Net Position {/* #restricted-net-position */}
 
 Net position is **restricted** when its use is constrained by:
 
@@ -110,7 +114,7 @@ When both restricted and unrestricted resources are available for the same expen
 
 ---
 
-## Unrestricted Net Position
+## Unrestricted Net Position {/* #unrestricted-net-position */}
 
 Unrestricted net position is the **residual**: total net position less net investment in capital assets and restricted net position.
 
@@ -130,9 +134,9 @@ A government can have a negative unrestricted net position and still have health
 
 ---
 
-## Journal Entries and Their Effect on the Components
+## Journal Entries and Their Effect on the Components {/* #journal-entries-and-their-effect-on-the-components */}
 
-### Borrowing and Building
+### Borrowing and Building {/* #borrowing-and-building */}
 
 Kodiak County issues \$5,000,000 of bonds to build a courthouse and spends \$4,200,000 by year-end. The bond covenant restricts the unspent proceeds to construction.
 
@@ -154,7 +158,7 @@ Cr. Cash[a] 4,200,000
 
 That is the right answer, because borrowing and spending the money on an asset does not change total net position at all.
 
-### A Restricted Grant
+### A Restricted Grant {/* #a-restricted-grant */}
 
 Grizzly County receives a \$1,200,000 state grant restricted to bridge repairs, with all eligibility requirements met.
 
@@ -172,7 +176,7 @@ Cr. Cash[a] 1,200,000
 
 The \$1,200,000 moves from restricted net position to net investment in capital assets. Total net position does not change.
 
-### Depreciation
+### Depreciation {/* #depreciation */}
 
 Bear City records \$2,500,000 of depreciation on governmental capital assets.
 
@@ -183,7 +187,7 @@ Cr. Accumulated Depreciation[ca] 2,500,000
 
 Net investment in capital assets and total net position both fall by \$2,500,000.
 
-### Paying Down Capital Debt
+### Paying Down Capital Debt {/* #paying-down-capital-debt */}
 
 Kodiak County pays \$500,000 of principal on the courthouse bonds from unrestricted cash.
 
@@ -196,7 +200,7 @@ Net investment in capital assets **rises** by \$500,000 (less debt against the a
 
 ---
 
-## Restating Beginning Net Position (GASB 100)
+## Restating Beginning Net Position (GASB 100) {/* #restating-beginning-net-position-gasb-100 */}
 
 Sometimes a government must restate the net position it reported last year. Under **GASB 100** (testable since July 1, 2023), **changes in accounting principle** and **error corrections** are reported **retroactively**: beginning net position (or fund balance) is restated for the cumulative effect. A **change to or within the financial reporting entity** (for example, adding a component unit) adjusts beginning balances of the current period. A **change in accounting estimate** is reported **prospectively**, in the current and future periods, with no restatement.
 
@@ -204,7 +208,7 @@ The restatement appears as an adjustment to beginning net position, displayed fo
 
 ---
 
-## Complete Worked Example
+## Complete Worked Example {/* #complete-worked-example */}
 
 **Bear City governmental activities, December 31, 20X4.**
 
@@ -223,7 +227,7 @@ The restatement appears as an adjustment to beginning net position, displayed fo
 
 Other assets include \$5,000,000 of unspent bond proceeds restricted for construction, \$2,100,000 of resources restricted by grantors, and \$900,000 restricted by enabling legislation. No liabilities are payable from the grant or enabling legislation resources.
 
-### Step 1: Total Net Position
+### Step 1: Total Net Position {/* #step-1-total-net-position */}
 
 | | Amount |
 |---|--:|
@@ -235,7 +239,7 @@ Other assets include \$5,000,000 of unspent bond proceeds restricted for constru
 | Deferred inflows | (2,800,000) |
 | **Total net position** | **\$3,950,000** |
 
-### Step 2: Net Investment in Capital Assets
+### Step 2: Net Investment in Capital Assets {/* #step-2-net-investment-in-capital-assets */}
 
 The debt attributable to capital assets excludes the \$5,000,000 attributable to unspent proceeds:
 
@@ -247,7 +251,7 @@ $$
 \text{NICA} = \$53{,}000{,}000 - \$34{,}100{,}000 + \$750{,}000 = \$19{,}650{,}000
 $$
 
-### Step 3: Restricted Net Position
+### Step 3: Restricted Net Position {/* #step-3-restricted-net-position */}
 
 The \$5,000,000 of unspent proceeds is restricted cash, but it is offset by the \$5,000,000 of debt excluded from NICA, so it adds nothing. The other restrictions have no related liabilities:
 
@@ -261,7 +265,7 @@ Do not count unspent bond proceeds as both a reduction of the debt in NICA and a
 
 :::
 
-### Step 4: Unrestricted Net Position
+### Step 4: Unrestricted Net Position {/* #step-4-unrestricted-net-position */}
 
 $$
 \text{Unrestricted} = \$3{,}950{,}000 - \$19{,}650{,}000 - \$3{,}000{,}000 = -\$18{,}700{,}000
@@ -278,7 +282,7 @@ The deficit in unrestricted net position comes mainly from the \$21,000,000 net 
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Rule | Detail |
 |---|---|

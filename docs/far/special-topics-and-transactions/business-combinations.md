@@ -1,8 +1,12 @@
+---
+uid: far-business-combinations
+---
+
 # Business Combinations
 
 A **business combination** occurs when one company, the **acquirer**, obtains control of a business. FAR tests consolidated financial statements, and every consolidation of an acquired subsidiary starts from numbers set on the acquisition date: the fair value of what was acquired, the noncontrolling interest, and goodwill. This chapter covers those foundations and the elimination entry they produce, which the [Consolidated Financial Statements](./consolidated-financial-statements.md) chapter then builds on. The topic as a whole, including business versus asset acquisitions, the consideration transferred, contingent consideration, and measurement period adjustments, is tested in the BAR section and covered in depth in the BAR [Business Combinations](../../bar/technical-accounting-combinations-and-reporting/business-combinations.md) chapter.
 
-## The Acquisition Method
+## The Acquisition Method {/* #the-acquisition-method */}
 
 Under Accounting Standards Codification (ASC) 805, every business combination is accounted for using the **acquisition method**. (The older pooling-of-interests method is no longer permitted.) The acquirer:
 
@@ -17,7 +21,7 @@ The guiding idea is that the acquirer has bought the acquiree's assets and liabi
 
 ---
 
-## Goodwill and Bargain Purchases
+## Goodwill and Bargain Purchases {/* #goodwill-and-bargain-purchases */}
 
 **Goodwill** is what the acquirer pays for that cannot be identified as a separate asset, such as an assembled workforce and expected synergies. It is measured as a residual:
 
@@ -39,7 +43,7 @@ Dr. Net identifiable assets[a]    450,000
 
 ---
 
-## Example: Acquisition with a Noncontrolling Interest
+## Example: Acquisition with a Noncontrolling Interest {/* #example-acquisition-with-a-noncontrolling-interest */}
 
 Bear Co. acquires 80% of Polar Co. on January 1 for **\$640,000** of consideration. The fair value of the 20% NCI is **\$160,000**. Polar Co.'s balances at acquisition are:
 
@@ -59,7 +63,7 @@ $$
 
 The assets must also be stepped up from book value to fair value: \$850,000 - \$700,000 = \$150,000. Assume \$50,000 of that step-up is a customer relationship intangible that Polar never recorded (internally developed intangibles are not on the acquiree's books), and \$100,000 relates to Polar's equipment.
 
-### The Elimination Entry
+### The Elimination Entry {/* #the-elimination-entry */}
 
 In the consolidation workpapers, the parent's investment account is replaced with the subsidiary's assets and liabilities at fair value. The entry is often remembered as **CAR IN BIG**:
 
@@ -89,7 +93,7 @@ The debits total \$800,000, the **full (100%) fair value** of Polar: the parent'
 
 ---
 
-## Identifiable Intangible Assets
+## Identifiable Intangible Assets {/* #identifiable-intangible-assets */}
 
 The acquirer recognizes an intangible asset **separately from goodwill** if it meets either of two criteria:
 
@@ -108,7 +112,7 @@ In-process research and development acquired in a business combination is also r
 
 ---
 
-## Acquisition-Related Costs
+## Acquisition-Related Costs {/* #acquisition-related-costs */}
 
 Costs incurred to complete the acquisition, such as finder's fees, advisory, legal, and accounting fees, and due diligence costs, are **expensed as incurred**. They are not part of the consideration transferred and never become part of goodwill.
 
@@ -123,7 +127,7 @@ The one exception is the cost of issuing the debt or equity securities used to p
 
 ---
 
-## Later Adjustments: A Preview of BAR
+## Later Adjustments: A Preview of BAR {/* #later-adjustments-a-preview-of-bar */}
 
 Two features of ASC 805 can change the acquisition-date numbers after the deal closes. They are covered fully in BAR, but the basic rules are short.
 

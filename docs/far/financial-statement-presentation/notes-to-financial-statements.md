@@ -1,10 +1,14 @@
+---
+uid: far-notes-to-financial-statements
+---
+
 # Notes to Financial Statements
 
 The **notes to financial statements** (also called footnotes or disclosures) are an integral part of a complete set of financial statements prepared under U.S. generally accepted accounting principles (GAAP). The face of the statements gives the numbers; the notes explain how those numbers were measured, break them into their parts, and report risks and events that the numbers alone cannot show. The auditor's opinion covers both. One rule frames everything that follows: **disclosure does not substitute for recognition**. If GAAP requires an item to be recognized on the face of the statements, describing it in a note does not fix the omission. FAR tests the notes by asking you to correct errors and omissions in them and to compare them with the statements to find inconsistencies. This chapter covers how the notes are organized, the policies note, the main disclosures for individual accounts (including the new income tax and expense disclosures), risks and uncertainties, subsequent events, and how to review a set of notes.
 
 ---
 
-## How the Notes Are Organized
+## How the Notes Are Organized {/* #how-the-notes-are-organized */}
 
 Notes are typically presented in this order:
 
@@ -14,7 +18,7 @@ Notes are typically presented in this order:
 4. Related party transactions
 5. Subsequent events
 
-## Note 1: Summary of Significant Accounting Policies
+## Note 1: Summary of Significant Accounting Policies {/* #note-1-summary-of-significant-accounting-policies */}
 
 The policies note tells readers how the numbers were prepared. Under ASC 235, it should preferably be the **first note**, or a separate summary just before the notes. Its main job is to disclose the **methods chosen when GAAP permits alternatives**, such as the inventory cost flow method or the depreciation method, along with unusual or industry-specific applications of GAAP. Entities often describe policies where GAAP allows no choice too, for readers' convenience. Common topics include:
 
@@ -41,11 +45,11 @@ A typical excerpt:
 
 ---
 
-## Notes for Individual Accounts
+## Notes for Individual Accounts {/* #notes-for-individual-accounts */}
 
 Each major account gets its own note. The notes below are the ones most often used in simulations.
 
-### Inventories
+### Inventories {/* #inventories */}
 
 The inventory note shows the composition of inventory (raw materials, work in process, finished goods), the costing method, any write-downs to net realizable value, and, for an entity using LIFO, the LIFO reserve.
 
@@ -62,7 +66,7 @@ The inventory note shows the composition of inventory (raw materials, work in pr
 >
 > During the year, the Company recognized a write-down of \$15,000 to reduce finished goods inventory to net realizable value, recorded in cost of goods sold.
 
-### Property, Plant, and Equipment
+### Property, Plant, and Equipment {/* #property-plant-and-equipment */}
 
 The PP&E note shows balances by major class, accumulated depreciation, depreciation methods and useful lives, and depreciation expense for the period.
 
@@ -78,11 +82,11 @@ The PP&E note shows balances by major class, accumulated depreciation, depreciat
 >
 > Depreciation expense was \$155,000 for the year ended December 31.
 
-### Long-Term Debt and Leases
+### Long-Term Debt and Leases {/* #long-term-debt-and-leases */}
 
 The debt note describes each significant borrowing (its interest rate, maturity, collateral, and covenants) and shows the combined **maturities of long-term debt for each of the five years** after the balance sheet date (ASC 470). If Polar Inc. owes \$500,000 on a note payable in five equal annual installments, its note shows \$100,000 maturing in each of the next five years, and the balance sheet should show \$100,000 as current. A lessee gives a similar **maturity analysis** of its lease liabilities (ASC 842): the undiscounted payments for each of the next five years and a total for the years after that, reconciled to the discounted lease liability on the balance sheet. The difference between the two totals is the interest still to be recognized.
 
-### Fair Value Measurements
+### Fair Value Measurements {/* #fair-value-measurements */}
 
 For assets and liabilities measured at fair value, ASC 820 requires disclosure of where each measurement falls in the **fair value hierarchy**: Level 1 (unadjusted quoted prices in active markets for identical items), Level 2 (other observable inputs, such as quoted prices for similar items or yield curves), or Level 3 (unobservable inputs based on the entity's own assumptions).
 
@@ -94,7 +98,7 @@ For assets and liabilities measured at fair value, ASC 820 requires disclosure o
 
 Level 3 measurements carry the most extra disclosure. For recurring Level 3 measurements, entities disclose the changes in the balance during the period (a full rollforward, for public entities), including transfers into and out of Level 3, and quantitative information about the significant unobservable inputs. The fair value measurement chapter covers the hierarchy in depth.
 
-### Contingencies
+### Contingencies {/* #contingencies */}
 
 A **contingency** is an existing condition involving uncertainty about a possible gain or loss that will be resolved by a future event. The treatment depends on how likely that future event is:
 
@@ -119,7 +123,7 @@ Dr. Loss from litigation[lo]     350,000
 
 [Contingencies and Commitments](../liabilities/contingencies-and-commitments.md) covers the recognition rules in full.
 
-### Income Taxes (ASU 2023-09)
+### Income Taxes (ASU 2023-09) {/* #income-taxes-asu-2023-09 */}
 
 The income tax note explains the gap between the statutory rate and the company's **effective tax rate** (income tax expense divided by pretax income), and where the cash paid for taxes went. ASU 2023-09 expanded it substantially. It has been eligible for testing since January 1, 2025.
 
@@ -146,21 +150,21 @@ The research credit and the nondeductible fines exceed \$10,500, so each is desc
 
 ASU 2023-09 also removed two older disclosures: the estimated range of reasonably possible changes in unrecognized tax benefits over the next 12 months, and the cumulative amount of temporary differences for which no deferred tax liability is recognized on investments in subsidiaries and joint ventures. If a practice question shows either one as required, it is testing the old rules.
 
-### Expense Disaggregation (ASU 2024-03)
+### Expense Disaggregation (ASU 2024-03) {/* #expense-disaggregation-asu-2024-03 */}
 
 Starting with annual periods beginning after December 15, 2026, a **public business entity** must add a tabular note that breaks each relevant income statement expense caption into purchases of inventory, employee compensation, depreciation, intangible asset amortization, and depletion, with a qualitative description of what remains, plus total selling expenses and the entity's definition of them. The face of the income statement does not change. ASU 2024-03 is eligible for testing starting January 1, 2027; the [income statement](./income-statement.md) chapter shows an example.
 
-### Segments
+### Segments {/* #segments */}
 
 Public entities report information about their **operating segments** under ASC 280: components whose operating results are regularly reviewed by the chief operating decision maker (CODM). Since ASU 2023-07, each reportable segment's note includes the **significant segment expenses** regularly provided to the CODM, along with segment revenue, profit or loss, and assets. The FAR blueprint does not list segment reporting; it is tested in BAR, and the BAR [Public Company Reporting Topics](../../bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics.md) chapter covers it.
 
-### Related Parties
+### Related Parties {/* #related-parties */}
 
 Transactions with related parties, such as affiliates, principal owners, management, and their immediate families, may not be at arm's length. ASC 850 requires disclosure of the nature of each relationship, a description of the transactions, their dollar amounts, and amounts due to or from related parties at the balance sheet date. A statement that a transaction was on terms equivalent to an arm's-length transaction may be made only if it can be supported.
 
 ---
 
-## Risks and Uncertainties (ASC 275)
+## Risks and Uncertainties (ASC 275) {/* #risks-and-uncertainties-asc-275 */}
 
 ASC 275 requires four kinds of disclosure that help readers judge how exposed the entity is to near-term surprises.
 
@@ -178,7 +182,7 @@ ASC 275 requires four kinds of disclosure that help readers judge how exposed th
 
 ---
 
-## Subsequent Events (ASC 855)
+## Subsequent Events (ASC 855) {/* #subsequent-events-asc-855 */}
 
 Subsequent events occur **after the balance sheet date** but **before the financial statements are issued** (or available to be issued). An entity that is not an SEC filer also discloses the date through which it evaluated them. The key question is whether the condition **existed at the balance sheet date**:
 
@@ -191,7 +195,7 @@ If Grizzly Inc.'s main warehouse burns down on January 25, an estimated \$2,000,
 
 ---
 
-## Reviewing the Notes Against the Statements
+## Reviewing the Notes Against the Statements {/* #reviewing-the-notes-against-the-statements */}
 
 Because the notes and the statements describe the same facts, they must agree, and a common simulation asks you to find where they do not. Work through the notes with the statements beside you:
 
@@ -208,7 +212,7 @@ Gain contingencies are never accrued before realization. Remote loss contingenci
 
 ---
 
-## Practice Problem
+## Practice Problem {/* #practice-problem */}
 
 Cub Entertainment has the following situations at its December 31 year-end (financial statements will be issued on March 15):
 

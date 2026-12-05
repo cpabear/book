@@ -1,3 +1,7 @@
+---
+uid: bar-working-capital-management
+---
+
 # Working Capital Management
 
 A company can be profitable and still run out of cash. Credit sales become receivables that customers have not paid yet, inventory waits in a warehouse to be sold, and suppliers expect to be paid on schedule. **Working capital management** is the day-to-day work of deciding how much to keep in cash, receivables, and inventory, how quickly to pay suppliers, and how to finance the difference. Every one of those choices trades liquidity against profitability. A large cushion of current assets makes the business safer but earns little, and a lean one earns more but leaves less room for error.
@@ -8,7 +12,7 @@ This chapter follows one company, **Panda Industries**, a distributor of outdoor
 
 ---
 
-## Working Capital and How It Is Measured
+## Working Capital and How It Is Measured {/* #working-capital-and-how-it-is-measured */}
 
 **Working capital** is current assets minus current liabilities: the liquid resources left over after providing for obligations due within a year. Some finance texts call current assets alone "gross working capital" and the difference "net working capital." On the exam, working capital without a qualifier means the difference.
 
@@ -42,9 +46,9 @@ Panda sells \$100,000 a day, and its cost of goods sold runs \$70,000 a day. Tho
 
 ---
 
-## Working Capital Strategies
+## Working Capital Strategies {/* #working-capital-strategies */}
 
-### Two Decisions: How Much to Hold and How to Finance It
+### Two Decisions: How Much to Hold and How to Finance It {/* #two-decisions-how-much-to-hold-and-how-to-finance-it */}
 
 Every working capital strategy answers two questions. The first is about **investment**: how much to hold in current assets for a given level of sales. A relaxed policy carries extra cash, generous safety stock, and liberal credit terms. A restricted policy runs lean. The second is about **financing**: how to pay for those assets, and in particular how much short-term debt to use.
 
@@ -58,7 +62,7 @@ The **matching (hedging) principle** says to finance each asset with money of si
 | **Matching (hedging)** | Moderate | Short-term debt, repaid after each peak | Long-term funds |
 | **Aggressive** | Lean | Short-term debt | Partly short-term debt, rolled over |
 
-### Comparing the Three Strategies at Panda Industries
+### Comparing the Three Strategies at Panda Industries {/* #comparing-the-three-strategies-at-panda-industries */}
 
 Here is how each strategy would look at Panda, with the same sales and operating income:
 
@@ -94,7 +98,7 @@ Using annual averages, the three strategies produce these results:
 
 The conservative plan pays \$800,000 of interest on \$10,000,000 of long-term debt and earns \$80,000 on an average \$2,000,000 of Treasury bills, for a net cost of \$720,000. The matching plan pays \$480,000 on long-term debt and \$120,000 on short-term debt. The aggressive plan pays \$80,000 and \$300,000.
 
-### Reading the Trade-Off
+### Reading the Trade-Off {/* #reading-the-trade-off */}
 
 Moving from conservative to aggressive raises return on equity by about 2.6 percentage points and cuts the current ratio from 3.50 to 1.11. It helps to see where the extra return comes from. Against matching, the aggressive plan saves \$220,000 of interest: \$160,000 because it holds \$2,000,000 less in current assets and so needs \$2,000,000 less long-term debt at 8%, and \$60,000 because it pays 6% rather than 8% on the \$3,000,000 of permanent assets it finances short term. The conservative plan costs \$120,000 more than matching: \$80,000 from borrowing at 8% to hold Treasury bills that earn 4%, and \$40,000 from paying long-term rates on the seasonal need.
 
@@ -115,7 +119,7 @@ Rankings are predictable: the aggressive strategy has the highest expected retur
 
 ---
 
-## The Cash Conversion Cycle
+## The Cash Conversion Cycle {/* #the-cash-conversion-cycle */}
 
 The **operating cycle** is the time from receiving inventory to collecting cash from the customer who buys it: DIO plus DSO. Suppliers finance part of that time, so the company's own money is tied up for a shorter period, the **cash conversion cycle (CCC)**:
 
@@ -142,7 +146,7 @@ graph LR
 
 Panda's own cash is out from day 40, when it pays the supplier, to day 135, when the customer pays: 95 days. Across the business, that is \$8,000,000 tied up in receivables and inventory, net of payables (\$4,500,000 + \$6,300,000 - \$2,800,000).
 
-### What Each Day Is Worth
+### What Each Day Is Worth {/* #what-each-day-is-worth */}
 
 The three days figures are not worth the same number of dollars. A day of DSO is worth a day of **sales**, \$100,000, because receivables are carried at selling price. A day of DIO or DPO is worth a day of **COGS**, \$70,000, because inventory and payables are carried at cost.
 
@@ -161,11 +165,11 @@ Each lever has a price. Collecting faster usually means offering a cash discount
 
 ---
 
-## Managing Cash
+## Managing Cash {/* #managing-cash */}
 
 Cash earns nothing, so the goal is to hold as little as the business can safely run on, to bring money in quickly, and to invest the rest. Companies hold cash to pay bills as they come due, as a precaution against surprises, and sometimes because a bank requires a compensating balance. The [cash budget](./budgeting-forecasting-and-projection.md#worked-example-bear-co-cash-budget) shows how much is needed month by month.
 
-### Float and Lockbox Systems
+### Float and Lockbox Systems {/* #float-and-lockbox-systems */}
 
 **Float** is the time between when a payment is sent and when the money is available to use. **Collection float** (mail time, processing time at the company, and bank clearing time) works against the company receiving the money. **Disbursement float** works in favor of the company paying. Electronic payments have shrunk float, but many business customers still pay by check.
 
@@ -179,23 +183,23 @@ Panda receives \$100,000 a day, as about 50 checks averaging \$2,000, and it tak
 
 A lockbox pays when days saved × daily receipts × the interest rate exceeds its cost. Here the break-even is about 1.9 days, so the bank's estimate has some room for error.
 
-### Concentration Banking and Zero-Balance Accounts
+### Concentration Banking and Zero-Balance Accounts {/* #concentration-banking-and-zero-balance-accounts */}
 
 **Concentration banking** gathers deposits from many local or regional accounts into one central account each day, by automated transfer. Panda deposits at four regional banks, each of which ends the day with about \$150,000 of idle balances. If daily sweeps let it run the four accounts with \$100,000 in total, it frees \$500,000, worth \$20,000 a year at a 4% Treasury bill rate. Pooling also gives the treasurer one balance to invest and one to borrow against.
 
 A **zero-balance account (ZBA)** works on the payment side. Panda's payroll and divisional disbursement accounts are kept at zero; each day the bank moves exactly enough from the master account to cover the checks presented. No idle balances sit in the many accounts, yet each purpose keeps its own records.
 
-### Cash Versus Short-Term Investments
+### Cash Versus Short-Term Investments {/* #cash-versus-short-term-investments */}
 
 Cash beyond the amount needed for operations should earn a return in **Treasury bills, commercial paper, money market funds, or negotiable certificates of deposit**. These are chosen for safety and liquidity first and yield second, because the money must be there when needed. If Panda keeps \$400,000 for daily needs and invests the other \$800,000 of its \$1,200,000 at 4%, it earns \$32,000 a year. The costs are the fees for buying and selling and the small risk of having to sell at a loss; the more often securities must be sold to pay bills, the smaller the gain. The conservative strategy above shows the other side of this trade-off: its Treasury bills earn 4% on money borrowed at 8%.
 
 ---
 
-## Managing Receivables
+## Managing Receivables {/* #managing-receivables */}
 
 **Credit policy** has four parts: credit standards (who gets credit), credit terms (how long, and whether there is a discount for paying early), credit limits, and collection policy (how hard to pursue late payers). Looser policy raises sales but also raises bad debts, collection costs, and the money tied up in receivables. Tighter policy does the reverse.
 
-### Analyzing a Change in Credit Policy
+### Analyzing a Change in Credit Policy {/* #analyzing-a-change-in-credit-policy */}
 
 A credit policy change is worth making only if the profit it adds exceeds the costs it adds. The analysis has up to five lines:
 
@@ -226,7 +230,7 @@ The supporting figures:
 
 Proposal A grows sales by \$3,650,000 and still loses money: the longer terms apply to every customer, so the carrying cost falls on all the receivables, and the new customers pay slowly and default more often. Counting only the contribution margin and the bad debts (\$292,000) would approve it, which is the classic error. Proposal B adds a little income and frees \$1,100,000 of cash, but its benefit rests on the bad debt estimate: without the \$73,000 saving, it would lose \$58,000. Skipping a 1/10, net 30 discount costs a customer about 18.4% a year (see [The Cost of Skipping a Trade Discount](#the-cost-of-skipping-a-trade-discount)), so customers who can borrow for less have reason to take it, which supports the 40% estimate. Watch for customers who take the discount and pay late anyway; enforcing the terms is part of the policy.
 
-### Financing with Receivables: Factoring Versus a Line of Credit
+### Financing with Receivables: Factoring Versus a Line of Credit {/* #financing-with-receivables-factoring-versus-a-line-of-credit */}
 
 Receivables can raise cash before customers pay. **Pledging** uses them as collateral for a loan; the company keeps the receivables and the credit risk. **Factoring** sells them to a factor, which collects from the customers. **Without recourse**, the factor bears the credit losses; **with recourse**, the seller does. A factor typically charges a fee on the receivables it buys, holds back a reserve against returns and disputes, and charges interest on the cash it advances before customers pay.
 
@@ -260,11 +264,11 @@ The line costs 6.67% against 9.57% for factoring, a difference of about \$117,50
 
 ---
 
-## Managing Inventory
+## Managing Inventory {/* #managing-inventory */}
 
 Inventory is often the largest and slowest current asset, as it is for Panda. Holding more avoids stockouts and lets the company order in efficient quantities; holding less frees cash and cuts storage, insurance, and obsolescence costs. Three tools manage that balance.
 
-### Economic Order Quantity
+### Economic Order Quantity {/* #economic-order-quantity */}
 
 The **economic order quantity (EOQ)** is the order size that minimizes the total of ordering costs and holding costs:
 
@@ -288,7 +292,7 @@ $$
 
 At the EOQ, ordering cost equals holding cost. The total cost curve is flat near the minimum, so doubling or halving the order size raises cost by only 25% here. The model assumes steady demand, a constant cost per order, and no quantity discounts; when a supplier offers a discount for larger orders, compare the price savings with the added holding cost.
 
-### Reorder Point and Safety Stock
+### Reorder Point and Safety Stock {/* #reorder-point-and-safety-stock */}
 
 The **reorder point** is the inventory level at which to place the next order:
 
@@ -306,7 +310,7 @@ Panda sells tents on 250 days a year, 160 a day, and the supplier takes 5 days t
 
 With no safety stock, Panda runs 200 short 20% of the time and 400 short 10% of the time, an expected 80 units per order (0.2 × 200 + 0.1 × 400). The best choice is 200 units, for a reorder point of 1,000. Going to 400 would cost \$1,000 more a year to hold and save only \$800 of rush shipping. The rule is marginal: add safety stock until the holding cost of the next block exceeds the stockout cost it saves. If a stockout meant a lost sale rather than a \$2 rush charge, the cost of running short would be several times higher and the full 400 units would pay.
 
-### Just-in-Time
+### Just-in-Time {/* #just-in-time */}
 
 **Just-in-time (JIT)** inventory aims to receive goods only as they are needed, so very little is held. It needs reliable suppliers, predictable demand, short lead times, and close information sharing, and it trades lower holding costs for higher ordering costs and more exposure to supply disruptions.
 
@@ -325,11 +329,11 @@ JIT pays if the estimates hold, and it releases \$2,100,000 of cash. Its main ri
 
 ---
 
-## Managing Payables
+## Managing Payables {/* #managing-payables */}
 
 Accounts payable is **spontaneous financing**: it grows with purchases without any negotiation. It is also free for a time. If a supplier's terms are 2/10, net 30, paying on day 10 costs nothing extra. After that, skipping the discount means paying 2% more in exchange for 20 more days of credit, which is an expensive loan.
 
-### The Cost of Skipping a Trade Discount
+### The Cost of Skipping a Trade Discount {/* #the-cost-of-skipping-a-trade-discount */}
 
 $$
 \text{Simple annual cost} = \frac{d}{1 - d} \times \frac{365}{N - D}
@@ -349,11 +353,11 @@ $$
 
 Panda buys \$7,300,000 a year, \$20,000 a day, from its main tent supplier on these terms and now pays on day 30. Taking the discount would save \$146,000 a year (2% × \$7,300,000). To pay on day 10, Panda must pay each day's \$19,600 net amount 20 days sooner, which keeps about \$392,000 more drawn on its bank line (20 × \$19,600). At the line's 6.67% effective rate, that costs \$26,133, so taking the discount adds \$119,867 a year. The rule gives the same answer more quickly: \$146,000 ÷ \$392,000 is the 37.24% cost of skipping the discount, far above the 6.67% cost of borrowing. **Borrow to take the discount whenever the borrowing rate is below the cost of skipping it.**
 
-### Stretching Payables
+### Stretching Payables {/* #stretching-payables */}
 
 **Stretching** means paying after the due date. If Panda skipped the discount and paid on day 60 instead of day 30, the simple cost would fall to 14.90% (15.89% compounded), because the 2% now buys 50 days instead of 20. That is still more than twice the cost of the bank line, and the formula leaves out the real costs of paying late: late fees, loss of the discount privilege, being moved to cash-in-advance terms, lower priority when goods are scarce, higher prices in future quotes, and a weaker trade credit record that raises the cost of other credit. Stretching that becomes policy also raises ethical questions about honoring agreed terms. Lengthening DPO by negotiating longer terms is legitimate; paying late is not a strategy.
 
-### Comparing Short-Term Financing Sources
+### Comparing Short-Term Financing Sources {/* #comparing-short-term-financing-sources */}
 
 Every source of short-term money can be reduced to one number, its effective annual rate: annual cost, net of any savings, divided by the money the company can actually use. Panda's choices, cheapest first:
 
@@ -371,7 +375,7 @@ Every source of short-term money can be reduced to one number, its effective ann
 
 ---
 
-## Integrated Case: Funding Panda's New Product Line
+## Integrated Case: Funding Panda's New Product Line {/* #integrated-case-funding-pandas-new-product-line */}
 
 Panda plans to add a line of portable stoves that will need \$2,000,000 of additional working capital, permanently, starting next year. The CFO lists six ways to fund it, drawing on the analyses above. Each cost is the annual cost of the source itself; for the internal sources, it excludes the cost of the money tied up, since that is what the comparison is measuring.
 
@@ -397,7 +401,7 @@ The JIT cost is the higher prices (\$127,750), added ordering (\$60,000), and ad
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key point |
 |---|---|
@@ -418,7 +422,7 @@ The JIT cost is the higher prices (\$127,750), added ordering (\$60,000), and ad
 
 ---
 
-## Common Traps
+## Common Traps {/* #common-traps */}
 
 - **Converting a change in the cash conversion cycle with one daily figure.** Convert DSO days at sales per day and DIO and DPO days at COGS per day, then add.
 - **Getting the trade discount formula wrong.** The cost per period is $d \div (1 - d)$, not $d$, and the period is the extra days of credit ($N - D$), not the full net period.
@@ -431,7 +435,7 @@ The JIT cost is the higher prices (\$127,750), added ordering (\$60,000), and ad
 
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 1. **Sun Bear Sporting** has sales of \$7,300,000 (all on credit), COGS of \$5,110,000, receivables of \$800,000, inventory of \$1,120,000, and payables of \$420,000. Compute its cash conversion cycle. How much cash would it free by cutting inventory by 20 days? By collecting 10 days faster?
 

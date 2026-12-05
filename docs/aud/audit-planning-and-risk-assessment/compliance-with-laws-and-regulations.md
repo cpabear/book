@@ -1,10 +1,14 @@
+---
+uid: aud-compliance-with-laws-and-regulations
+---
+
 # Compliance with Laws and Regulations
 
 Every entity operates under laws: tax codes, pension rules, environmental and workplace safety regulations, anti-bribery laws, licensing requirements. Some of these laws determine amounts in the financial statements directly. Others govern how the business operates and affect the statements only when they are broken, through fines, penalties, or lawsuits. The auditor is not a lawyer and cannot be expected to spot every violation, so the standards set a different level of responsibility for each kind of law. This chapter explains the two categories, the procedures the auditor performs, what happens when noncompliance is found or suspected (including the AICPA Code's NOCLAR requirements), the auditor's communication and reporting duties, and the effect on the auditor's report. The AICPA standard is AU-C 250; the PCAOB standard is AS 2405, *Illegal Acts by Clients*.
 
 ---
 
-## Two Categories of Laws and Regulations
+## Two Categories of Laws and Regulations {/* #two-categories-of-laws-and-regulations */}
 
 | Category | What It Covers | Examples | Auditor's Responsibility |
 |---|---|---|---|
@@ -19,7 +23,7 @@ PCAOB AS 2405 draws the same distinction between illegal acts with a direct and 
 
 ---
 
-## Procedures the Auditor Performs
+## Procedures the Auditor Performs {/* #procedures-the-auditor-performs */}
 
 As part of understanding the entity, the auditor obtains a general understanding of the legal and regulatory framework that applies to the entity and its industry, and of how the entity complies with it.
 
@@ -40,7 +44,7 @@ For **other laws**, the specified procedures are to **inquire** of management an
 
 ---
 
-## When Noncompliance Is Identified or Suspected
+## When Noncompliance Is Identified or Suspected {/* #when-noncompliance-is-identified-or-suspected */}
 
 When the auditor becomes aware of possible noncompliance, the auditor:
 
@@ -52,7 +56,7 @@ When the auditor becomes aware of possible noncompliance, the auditor:
 
 If management or those charged with governance appear to be **involved** in the noncompliance, the auditor must question the integrity of management and the reliability of every representation it has made, and consider whether to withdraw from the engagement.
 
-### The AICPA Code's NOCLAR Requirements
+### The AICPA Code's NOCLAR Requirements {/* #the-aicpa-codes-noclar-requirements */}
 
 Since June 30, 2023, the AICPA Code of Professional Conduct has included interpretations on **Responding to Noncompliance With Laws and Regulations (NOCLAR)**, under the Integrity and Objectivity Rule, for members in public practice and members in business. A member who encounters NOCLAR during an audit must obtain an understanding of the matter, discuss it with the appropriate level of management and, where appropriate, those charged with governance, and then consider whether further action is needed. Further action can include withdrawing from the engagement.
 
@@ -60,13 +64,13 @@ NOCLAR also affects new engagements. Under **SAS 147**, before accepting an enga
 
 ---
 
-## Communicating and Reporting Noncompliance
+## Communicating and Reporting Noncompliance {/* #communicating-and-reporting-noncompliance */}
 
-### Inside the Entity
+### Inside the Entity {/* #inside-the-entity */}
 
 The auditor communicates to **those charged with governance** all matters involving identified or suspected noncompliance that come to the auditor's attention, other than matters that are clearly inconsequential. Noncompliance that the auditor believes is **intentional and material** is communicated as soon as practicable. If the auditor suspects that management or those charged with governance are involved, the auditor goes to the **next higher level of authority**, such as the audit committee; if there is none, the auditor considers obtaining legal advice.
 
-### Outside the Entity
+### Outside the Entity {/* #outside-the-entity */}
 
 The auditor's duty of confidentiality ordinarily prevents reporting noncompliance to outside parties. Exceptions arise from law, regulation, or the type of engagement:
 
@@ -77,7 +81,7 @@ The auditor's duty of confidentiality ordinarily prevents reporting noncomplianc
 | **GAGAS and single audits** | Government auditing requirements may require reporting to the funding agency or other outside parties |
 | **Issuer audits (Section 10A)** | A specific escalation process under the Securities Exchange Act, described below |
 
-### Section 10A for Issuer Audits
+### Section 10A for Issuer Audits {/* #section-10a-for-issuer-audits */}
 
 Section 10A of the Securities Exchange Act of 1934 sets out a sequence for illegal acts found in an audit of an issuer:
 
@@ -90,7 +94,7 @@ Section 10A of the Securities Exchange Act of 1934 sets out a sequence for illeg
 
 ---
 
-## Effect on the Auditor's Report
+## Effect on the Auditor's Report {/* #effect-on-the-auditors-report */}
 
 | Situation | Effect on the Opinion |
 |---|---|
@@ -101,13 +105,13 @@ Section 10A of the Securities Exchange Act of 1934 sets out a sequence for illeg
 
 ---
 
-## Related Procedures
+## Related Procedures {/* #related-procedures */}
 
 Two other parts of the audit often surface noncompliance. The **letter of audit inquiry to the client's lawyers**, which the auditor sends and the lawyer answers directly to the auditor, corroborates management's information about litigation, claims, and assessments; it is covered in [Litigation, Claims, and Assessments](../auditing-specific-accounts-and-transactions/litigation-claims-and-assessments.md). And noncompliance can threaten an entity's survival. When Cub Entertainment's state liquor commission moves to revoke the license that its concert venues depend on, the auditor must evaluate whether there is substantial doubt about Cub's ability to continue as a going concern, as described in the [Going Concern](../completing-the-audit-and-reporting/going-concern.md) chapter.
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Takeaway |
 |---|---|

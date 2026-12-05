@@ -1,10 +1,14 @@
+---
+uid: aud-reporting-on-compliance
+---
+
 # Reporting on Compliance
 
 Lenders, regulators, and grantors often care less about whether the financial statements are fairly stated than about whether the entity followed the rules they set: the covenants in a loan agreement, the terms of a grant, or a regulator's reporting requirements. A CPA can report on compliance in three different settings, and the standard, the work, and the wording of the report all change with the setting. This chapter starts with that map, then works through each setting: a compliance report issued as a by-product of a financial statement audit, a compliance attestation engagement, and a compliance audit of government programs.
 
 ---
 
-## Three Settings for Compliance Reporting
+## Three Settings for Compliance Reporting {/* #three-settings-for-compliance-reporting */}
 
 | Setting | Standard | What the CPA Reports | Typical Example |
 |---|---|---|---|
@@ -16,7 +20,7 @@ The key distinction is whether compliance is **incidental** or **principal**. In
 
 ---
 
-## Reports in Connection With an Audit (AU-C 806)
+## Reports in Connection With an Audit (AU-C 806) {/* #reports-in-connection-with-an-audit-au-c-806 */}
 
 A lender often wants the auditor's comfort that the borrower complied with covenants that are measured from the financial statements, such as a minimum net worth or a maximum debt-to-equity ratio. AU-C 806 allows the auditor to give **negative assurance** on those matters, either in a separate report or in an other-matter paragraph of the auditor's report.
 
@@ -31,23 +35,23 @@ The report states that nothing came to the auditor's attention that caused the a
 
 ---
 
-## Compliance Attestation (AT-C 315)
+## Compliance Attestation (AT-C 315) {/* #compliance-attestation-at-c-315 */}
 
 When compliance is the principal objective, the engagement falls under **AT-C 315**. The practitioner may **examine** compliance with specified requirements, or perform **agreed-upon procedures** on compliance or on internal control over compliance. A review is not permitted. A practitioner can also be engaged to examine the effectiveness of internal control over compliance, but that engagement follows the general examination standard, AT-C 205, rather than AT-C 315.
 
 Before accepting a compliance engagement, the practitioner needs the responsible party to accept responsibility for the entity's compliance and for its internal control over compliance, and to evaluate whether the entity complied.
 
-### Examination of Compliance
+### Examination of Compliance {/* #examination-of-compliance */}
 
 In an examination, the practitioner obtains **reasonable assurance** about whether the entity complied, in all material respects, with the specified requirements and expresses an **opinion**. The practitioner requests a **written assertion** from the responsible party. The assertion acknowledges management's responsibility for compliance and states whether the entity complied, either as of a point in time or for a period. If the responsible party refuses to provide it, the practitioner ordinarily withdraws from the engagement.
 
 **Example:** Sloth Security holds a government contract that requires specific data handling and security protocols. Management asserts in writing: "Sloth Security complied, in all material respects, with the data security requirements of Contract No. 1234 during the year ended December 31, 20X4." The contracting agency requires an examination, so the CPA tests compliance and issues an opinion.
 
-### Agreed-Upon Procedures on Compliance
+### Agreed-Upon Procedures on Compliance {/* #agreed-upon-procedures-on-compliance */}
 
 In an AUP engagement, the practitioner performs only the procedures the engaging party has agreed to and reports the findings, with no opinion or conclusion. A grantor might, for example, ask the CPA to compare each reimbursement request to supporting invoices and report any differences.
 
-### Modified Opinions on Compliance
+### Modified Opinions on Compliance {/* #modified-opinions-on-compliance */}
 
 Compliance opinions follow the same logic as audit opinions:
 
@@ -64,7 +68,7 @@ When material noncompliance exists, the practitioner reports directly on complia
 
 ---
 
-## Compliance Audits of Government Programs (AU-C 935)
+## Compliance Audits of Government Programs (AU-C 935) {/* #compliance-audits-of-government-programs-au-c-935 */}
 
 When a governmental audit requirement, such as the Uniform Guidance, calls for an audit of compliance in addition to the financial statement audit, the auditor follows **AU-C 935**, together with GAGAS and the governmental requirement itself. The single audit is the main example. It is required for non-federal entities that expend **\$1,000,000 or more** of federal awards in a fiscal year beginning on or after October 1, 2024 (the threshold was \$750,000 for earlier years).
 
@@ -81,7 +85,7 @@ Do not confuse this with the GAGAS report on compliance that accompanies every Y
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Point |
 |---|---|

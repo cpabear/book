@@ -1,3 +1,7 @@
+---
+uid: aud-limitations-of-controls-and-management-override
+---
+
 # Limitations of Controls and Management Override
 
 Even an excellent system of internal control can fail. People make mistakes, employees can work together to get around a control, and the managers who designed the controls can simply decide not to follow them. That last limitation, **management override**, is serious enough that auditing standards treat it as a risk of material misstatement due to fraud on every audit, with specific procedures the auditor must always perform. This chapter explains the inherent limitations of internal control and how they affect the risk of material misstatement, then turns to management override: why it is always presumed, how it typically happens, the required audit procedures, and how it shapes the audit strategy and documentation.
@@ -6,7 +10,7 @@ The governing standards are **AU-C 240** for nonissuers and **AS 2401** for issu
 
 ---
 
-## Inherent Limitations of Internal Control
+## Inherent Limitations of Internal Control {/* #inherent-limitations-of-internal-control */}
 
 Internal control can provide only **reasonable assurance**, because every system has limitations that no amount of design can remove:
 
@@ -22,7 +26,7 @@ Two practical constraints make these limitations worse. **Small entities** often
 
 ---
 
-## Effect on the Risk of Material Misstatement
+## Effect on the Risk of Material Misstatement {/* #effect-on-the-risk-of-material-misstatement */}
 
 Limitations in internal control raise the **risk of material misstatement**, and the auditor considers that effect at two levels.
 
@@ -37,7 +41,7 @@ In assessing the effect, the auditor considers whether compensating controls exi
 
 ---
 
-## Management Override: A Risk in Every Audit
+## Management Override: A Risk in Every Audit {/* #management-override-a-risk-in-every-audit */}
 
 **Management override** is management's ability to manipulate accounting records and prepare fraudulent financial statements by overriding controls that otherwise appear to be operating effectively. It cannot be prevented by the control system, because management sits above the system.
 
@@ -49,17 +53,17 @@ Management override is different from a control deficiency. A deficiency means a
 
 ---
 
-## How Management Override Happens
+## How Management Override Happens {/* #how-management-override-happens */}
 
 The standards identify three common methods, and each corresponds to one of the required procedures described in the next section.
 
-### Inappropriate Journal Entries
+### Inappropriate Journal Entries {/* #inappropriate-journal-entries */}
 
 Management may record fictitious or unsupported journal entries, often near the end of a reporting period, to inflate revenue, capitalize costs that should be expenses, or understate liabilities. Such entries are often made outside the normal process, by people who do not usually make entries, or with little explanation.
 
 **Example:** At the CFO's direction, a Grizzly Industries accountant records a \$2.4 million entry on December 31, debiting accounts receivable and crediting revenue. The entry has no invoice, customer order, or shipping record behind it. Its only purpose is to reach the annual revenue target.
 
-### Biased Accounting Estimates
+### Biased Accounting Estimates {/* #biased-accounting-estimates */}
 
 Estimates require judgment, and judgment can be bent toward a desired result.
 
@@ -75,7 +79,7 @@ Bias often shows up as a pattern rather than in a single estimate. Each estimate
 
 **Example:** For three years, Polar Inc.'s controller has chosen useful lives at the top of the acceptable range for every new asset class. Each choice is defensible on its own, but the consistent direction, always toward lower expense, suggests possible management bias.
 
-### Significant Unusual Transactions
+### Significant Unusual Transactions {/* #significant-unusual-transactions */}
 
 Management may enter into transactions outside the normal course of business, or otherwise unusual, that achieve a reporting result or hide the substance of what happened. Warning signs include an overly complex structure, little discussion with the board, more attention to the accounting result than to the economics, and counterparties that are related parties or have little substance.
 
@@ -83,11 +87,11 @@ Management may enter into transactions outside the normal course of business, or
 
 ---
 
-## Required Audit Procedures
+## Required Audit Procedures {/* #required-audit-procedures */}
 
 Because the risk of management override exists on every audit, AU-C 240 and AS 2401 require the auditor to perform three procedures on every engagement, whatever the auditor's assessment of other fraud risks.
 
-### 1. Test the Appropriateness of Journal Entries and Other Adjustments
+### 1. Test the Appropriateness of Journal Entries and Other Adjustments {/* #1-test-the-appropriateness-of-journal-entries-and-other-adjustments */}
 
 The auditor:
 
@@ -106,13 +110,13 @@ Journal entry testing works best when management cannot predict it. Varying the 
 
 :::
 
-### 2. Review Accounting Estimates for Bias
+### 2. Review Accounting Estimates for Bias {/* #2-review-accounting-estimates-for-bias */}
 
 The auditor evaluates whether the judgments and decisions management made in developing significant estimates indicate possible bias, even if each estimate is individually reasonable. If they do, the auditor reevaluates the estimates taken as a whole. The auditor also performs a **retrospective review**, comparing the judgments and assumptions behind significant estimates in the prior year's financial statements with how things actually turned out.
 
 **Example:** Grizzly Industries' auditor reviews the warranty liability for the past four years. Actual warranty costs exceeded management's estimate every year, by an average of 18%. The consistent shortfall suggests a bias toward understating the liability and overstating income, so the auditor raises the assessed risk for the valuation of the warranty liability and expands substantive testing.
 
-### 3. Evaluate the Business Rationale for Significant Unusual Transactions
+### 3. Evaluate the Business Rationale for Significant Unusual Transactions {/* #3-evaluate-the-business-rationale-for-significant-unusual-transactions */}
 
 For significant transactions outside the normal course of business or that otherwise seem unusual, the auditor evaluates whether the business rationale (or its absence) suggests that the transactions were entered into to engage in fraudulent financial reporting or to conceal misappropriation of assets. The auditor considers whether the terms are consistent with arm's-length dealing and whether related parties or entities with little substance are involved.
 
@@ -126,7 +130,7 @@ These three procedures are **required on every audit**. The auditor cannot skip 
 
 ---
 
-## Effect on the Overall Audit Strategy
+## Effect on the Overall Audit Strategy {/* #effect-on-the-overall-audit-strategy */}
 
 The three required procedures are a floor, not a ceiling. When the risk of override is higher than usual, for example because of new management, intense pressure to meet targets, or weak oversight by the board, the auditor adjusts the **nature, timing, and extent** of procedures.
 
@@ -136,7 +140,7 @@ The auditor changes the **nature** of procedures by relying more on evidence fro
 
 ---
 
-## Documenting the Response
+## Documenting the Response {/* #documenting-the-response */}
 
 The auditor documents the fraud risk assessment and the response to it, including:
 
@@ -150,7 +154,7 @@ The auditor documents the fraud risk assessment and the response to it, includin
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key takeaway |
 |---|---|

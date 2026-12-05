@@ -1,3 +1,7 @@
+---
+uid: bar-nonexchange-revenue-transactions
+---
+
 # Nonexchange Revenue Transactions
 
 When a city sells water, the customer gets water and the city gets cash of about equal value. That is an **exchange transaction**. Most government revenue does not work that way. A property owner who pays \$5,000 of tax does not receive \$5,000 of services in return, and a federal agency that gives a city a grant receives nothing of equal value back. These are **nonexchange transactions**, and they make up most of the revenue of governmental funds. **GASB 33** groups them into four classes and sets out when each one produces an asset and when it produces revenue.
@@ -6,7 +10,7 @@ The BAR blueprint asks you to calculate nonexchange revenue, with journal entrie
 
 ---
 
-## The Four Classes
+## The Four Classes {/* #the-four-classes */}
 
 | Class | What it is | Examples |
 |---|---|---|
@@ -17,7 +21,7 @@ The BAR blueprint asks you to calculate nonexchange revenue, with journal entrie
 
 ---
 
-## Recognition on the Accrual Basis
+## Recognition on the Accrual Basis {/* #recognition-on-the-accrual-basis */}
 
 Each class has its own trigger for recognizing the asset (usually a receivable) and the revenue.
 
@@ -38,7 +42,7 @@ For the last two classes, the key is the **eligibility requirements**:
 
 **Purpose restrictions are not eligibility requirements.** A grant that must be spent on road repairs is recognized as revenue as soon as the eligibility requirements are met, even if no road has been repaired yet. The purpose restriction shows up as restricted net position (or restricted fund balance), not as delayed revenue.
 
-### What to Record When Cash Arrives Early
+### What to Record When Cash Arrives Early {/* #what-to-record-when-cash-arrives-early */}
 
 Cash sometimes arrives before the revenue can be recognized. What to record depends on **why** the revenue is not yet recognized:
 
@@ -56,7 +60,7 @@ An advance on a cost-reimbursement grant is a **liability**, not a deferred infl
 
 ---
 
-## Recognition on the Modified Accrual Basis
+## Recognition on the Modified Accrual Basis {/* #recognition-on-the-modified-accrual-basis */}
 
 Governmental funds apply the accrual rules above and then add one more test: the revenue must be **available**, meaning collected within the period or soon enough afterward to pay the period's liabilities.
 
@@ -72,7 +76,7 @@ A receivable that meets the accrual criteria but will not be collected within th
 
 ---
 
-## Derived Tax Revenue: Sales Tax
+## Derived Tax Revenue: Sales Tax {/* #derived-tax-revenue-sales-tax */}
 
 Bear City imposes a 2% sales tax. December 20X4 taxable sales are \$15,000,000, so retailers owe \$300,000, which they remit in January 20X5. Bear City's availability period for sales taxes is 60 days.
 
@@ -92,13 +96,13 @@ Dr. Sales Tax Receivable[a] 300,000
 Cr. Deferred Inflows of Resources (Unavailable Revenue)[di] 300,000
 ```
 
-### Shared Revenues
+### Shared Revenues {/* #shared-revenues */}
 
 Often the state imposes the sales tax and shares part of it with its cities. To the state, the tax is derived tax revenue. To a city receiving a share, it is a government-mandated or voluntary nonexchange transaction, but **GASB 36** makes the timing match the state's: the city recognizes its share in the period the underlying sales occur, estimating the amount if the state has not yet reported it. In the city's governmental funds, the share must also be available. So if Panda City, whose fiscal year ends December 31, is owed a \$90,000 share of December sales taxes and the state remits it in February, within the city's 60-day availability period, the city reports the \$90,000 as revenue of the year just ended on both bases.
 
 ---
 
-## Imposed Nonexchange Revenue: Property Taxes
+## Imposed Nonexchange Revenue: Property Taxes {/* #imposed-nonexchange-revenue-property-taxes */}
 
 Property taxes are the most heavily tested nonexchange revenue. The rule has two parts. Revenue belongs to the **period for which the taxes are levied** (a time requirement), and in the governmental funds it must also be **available**.
 
@@ -109,7 +113,7 @@ Property taxes are the most heavily tested nonexchange revenue. The rule has two
 | Collected before the year for which levied | Deferred inflow | Deferred inflow |
 | Estimated uncollectible | Allowance; revenue is reported net | Allowance; revenue is reported net |
 
-### Example
+### Example {/* #example */}
 
 Bear City levies \$10,000,000 of property taxes for fiscal year 20X5 (July 1, 20X4 to June 30, 20X5). It expects 2% (\$200,000) to be uncollectible. Collections are:
 
@@ -166,15 +170,15 @@ Cr. Property Tax Revenue[r] 100,000
 
 A shortcut for the modified accrual amount: levy, less estimated uncollectible, less the amount collected after the availability period. Here, \$10,000,000 - \$200,000 - \$100,000 = \$9,700,000.
 
-### Fines and Penalties
+### Fines and Penalties {/* #fines-and-penalties */}
 
 Fines are imposed nonexchange revenues. They are recognized when the government has an **enforceable legal claim** (for example, when a court imposes the fine), net of estimated uncollectible amounts. In the governmental funds, they must also be available.
 
 ---
 
-## Grants: Government-Mandated and Voluntary
+## Grants: Government-Mandated and Voluntary {/* #grants-government-mandated-and-voluntary */}
 
-### Example: A Cost-Reimbursement Grant
+### Example: A Cost-Reimbursement Grant {/* #example-a-cost-reimbursement-grant */}
 
 Kodiak County is awarded a \$2,000,000 federal grant to build low-income housing, a voluntary nonexchange transaction. The county already meets the required characteristics. The grant may be used only in fiscal 20X6 (a time requirement), and the county is reimbursed only for eligible costs it has incurred (a reimbursement requirement).
 
@@ -205,7 +209,7 @@ Dr. Cash[a] 700,000
 Cr. Intergovernmental Receivable[a] 700,000
 ```
 
-### Example: A Time Requirement Only
+### Example: A Time Requirement Only {/* #example-a-time-requirement-only */}
 
 In June 20X5, Bear City receives \$300,000 from the state that may be spent only in fiscal 20X6, with no other conditions. All requirements except time are met, so the city records a **deferred inflow** on both bases and recognizes the revenue in fiscal 20X6.
 
@@ -217,7 +221,7 @@ Cr. Deferred Inflows of Resources[di] 300,000
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Class | Revenue (accrual) | Revenue (modified accrual) | Early cash |
 |---|---|---|---|
@@ -226,7 +230,7 @@ Cr. Deferred Inflows of Resources[di] 300,000
 | **Government-mandated** | All eligibility requirements met | Same, and available | Liability, or deferred inflow if only time is missing |
 | **Voluntary** | All eligibility requirements met | Same, and available | Liability, or deferred inflow if only time is missing |
 
-### Common Exam Scenarios
+### Common Exam Scenarios {/* #common-exam-scenarios */}
 
 | Scenario | Modified accrual treatment |
 |---|---|
