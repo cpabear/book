@@ -16,6 +16,23 @@ The auditor confirms debt directly with lenders, bond trustees, and other credit
 
 The auditor reads the loan agreements and bond indentures and traces their key terms to the financial statements: the interest rate, the maturity schedule, the collateral, and the **restrictive covenants**. The board minutes should show authorization for new borrowings, refinancings, and early repayments.
 
+<MultipleChoice>
+
+During Year 1, Bear Co. had accounts at four banks and recorded loans from two of them. The auditor wants evidence that Bear has no unrecorded bank loans at December 31, Year 1. Which of the following procedures would most likely provide it?
+
+- Agreeing the schedule of notes payable to the general ledger
+  > The schedule and the ledger both contain only recorded loans, so agreeing them cannot reveal a loan that was never recorded.
+- Vouching recorded loan proceeds to the related bank deposit records
+  > Vouching starts with recorded loans and tests their existence. An unrecorded loan has no entry to vouch.
+- Recalculating discount amortization on the recorded bonds payable
+  > This tests the measurement of debt already on the books, not whether other debt exists.
+- [o] Confirming loans with every bank Bear used during the year
+  > The bank confirmation asks each bank to report the direct loans it has made to Bear, so confirming with all four banks, including the two with no recorded loan, can reveal a borrowing Bear left off its books.
+
+An unrecorded loan is a completeness problem, so the evidence has to come from outside Bear's debt records. The auditor sends confirmations to every bank and lender the client did business with during the year, including those with no recorded balance, and reads the board minutes for authorized borrowings. The other three procedures start from recorded debt and test its existence or measurement.
+
+</MultipleChoice>
+
 ### Recalculation and Cutoff {/* #recalculation-and-cutoff */}
 
 Interest expense and the related accrual are tested by recalculation. Bear Co. has a \$2,000,000 term loan at 6%, with interest paid monthly in arrears. The auditor recalculates annual interest expense of \$2,000,000 × 6% = \$120,000 and a year-end accrual of one month's interest, \$120,000 ÷ 12 = \$10,000. For bonds issued at a premium or discount, the auditor recalculates the amortization under the effective interest method and confirms the carrying amount at year-end. Cutoff testing makes sure borrowings and repayments near year-end, and interest through the balance sheet date, are recorded in the right period.

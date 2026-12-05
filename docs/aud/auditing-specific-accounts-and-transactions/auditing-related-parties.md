@@ -12,7 +12,26 @@ A related party transaction is a deal between an entity and someone who can infl
 
 Under ASC 850, related parties include the entity's affiliates and equity method investees, trusts for the benefit of employees (such as pension plans managed by management), **principal owners** (owners of more than 10% of the voting interests) and their immediate families, **management** and their immediate families, and any other party that can significantly influence the entity's policies, or be significantly influenced by it, so that one party might be prevented from fully pursuing its own interests.
 
+Importance alone does not make a party related. A customer that buys much of the entity's output, a bank that lends to it on ordinary terms, and a shareholder that owns 10% or less of the voting interests and has no other means of influence are not related parties unless they can significantly influence the entity's policies. Heavy dependence on one customer is a concentration that may call for disclosure under other guidance, not a related party relationship. A company that a member of management controls is different: that person's influence over both companies could keep them from dealing at arm's length, so the company is a related party.
+
 The financial statements must disclose material related party transactions: the nature of the relationship, a description of the transactions, the dollar amounts, and the balances owed at year-end. A disclosure may say that a transaction was made on terms equivalent to an arm's-length transaction only if management can substantiate that claim.
+
+<MultipleChoice>
+
+During the audit of Bear Co.'s Year 1 financial statements, the auditor identifies the following parties that did business with Bear during the year. Which of them is a related party of Bear Co.?
+
+- [o] A supplier wholly owned by Bear's chief financial officer
+  > Bear's CFO is part of management and controls the supplier, so the CFO's influence over both companies could keep them from dealing at arm's length. Material purchases from it are related party transactions.
+- A customer that buys 40% of Bear's output under annual contracts
+  > Economic dependence on a major customer does not make the customer a related party. It is a concentration that may need disclosure under other guidance.
+- An investor that holds 8% of Bear's voting stock and has no board seat
+  > A principal owner holds more than 10% of the voting interests. An 8% holder with no other means of influence is not a related party.
+- A bank that holds Bear's only long-term loan, made at market rates
+  > A lender dealing with Bear on ordinary terms is not a related party, however large the loan. The loan is disclosed in the debt note, not as a related party transaction.
+
+ASC 850 defines related parties by control and influence: affiliates, equity method investees, employee benefit trusts managed by management, principal owners (more than 10% of the voting interests), management and the immediate families of owners and management, and other parties that can significantly influence the entity or be significantly influenced by it. A supplier owned by Bear's CFO belongs in that group. The size or importance of a relationship does not by itself make a party related, so the major customer, the lender, and the 8% shareholder are not related parties.
+
+</MultipleChoice>
 
 ---
 

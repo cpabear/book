@@ -88,6 +88,23 @@ A refusal to provide the representations about management's responsibilities lea
 
 :::
 
+<MultipleChoice>
+
+Near the end of the audit of Kodiak Partners, a nonissuer, the auditor asks Kodiak's chief executive officer and chief financial officer to sign the management representation letter. They sign every representation except the one stating that they have provided the auditor with all relevant information and the access agreed in the terms of the engagement. The auditor's procedures found no material misstatements. What should the auditor do?
+
+- Express an unmodified opinion and add an emphasis-of-matter paragraph
+  > An emphasis-of-matter paragraph points readers to a matter that is properly presented in the financial statements. It cannot make up for a missing representation.
+- Express an unmodified opinion, because other evidence supports the amounts
+  > Written representations are not sufficient evidence on their own, but the ones about management's responsibilities are required on every audit. Other evidence cannot replace them.
+- Express a qualified opinion because of a limitation on the scope of the audit
+  > A qualified opinion may fit when management refuses some other representation. This one is about management's responsibilities, the foundation of the audit, so its refusal calls for a stronger response.
+- [o] Disclaim an opinion or withdraw from the engagement
+  > Refusing a representation about management's responsibilities, such as having provided all relevant information and access, requires the auditor to disclaim an opinion or withdraw.
+
+Under AU-C 580, the representations about management's responsibilities are the premise on which the audit is conducted: among them, that management has fulfilled its responsibility for preparing and fairly presenting the financial statements, that it has provided all relevant information and access as agreed, and that all transactions have been recorded. If management refuses any of them, or the auditor concludes they are unreliable, the auditor disclaims an opinion or withdraws. Clean results from other procedures do not change that, because the auditor cannot know what information was withheld. Refusal of other representations calls for judgment about the effect, which may be a qualified opinion or a disclaimer.
+
+</MultipleChoice>
+
 ---
 
 ## Other Engagements {/* #other-engagements */}

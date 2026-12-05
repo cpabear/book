@@ -60,9 +60,26 @@ Confirming payables is not required, and auditors use it less often than receiva
 | **Whom to ask** | Customers with large recorded balances | Major vendors, including those with **small or zero recorded balances** |
 | **Form** | Often states the balance | Usually asks the vendor to fill in the amount owed (a blank form) |
 
-A vendor the client buys from every month that shows a zero balance at year-end is exactly where an unrecorded invoice would hide. Payables confirmations are most useful when controls are weak, when vendor statements are not available, or when the auditor suspects the client is holding back invoices.
+A vendor the client buys from every month that shows a zero balance at year-end is exactly where an unrecorded invoice would hide, so the auditor selects vendors from a list of every vendor the client used during the year, such as the vendor master file or the cash disbursement records, not from the year-end payables listing, which leaves out every vendor with no recorded balance. Payables confirmations are most useful when controls are weak, when vendor statements are not available, or when the auditor suspects the client is holding back invoices.
 
 **Example.** Polar Inc. buys raw materials from the same five suppliers every month, but two of them show no balance at December 31. The auditor sends blank confirmation requests to all five. One of the two replies that Polar owes \$62,000 for December shipments, which Polar has not recorded.
+
+<MultipleChoice>
+
+The auditor of Bear Co. suspects that Bear held back vendor invoices at December 31, Year 1, to make its results look better, and plans to confirm accounts payable. Which vendors should the auditor select for confirmation?
+
+- Vendors with the largest recorded balances at year-end
+  > Selecting the largest recorded balances is the approach for receivables, where the risk is overstatement. Here the risk is understatement, and a held-back invoice can leave a large supplier with a small or zero balance.
+- [o] Regular vendors, including those with small or zero balances
+  > The concern is completeness, so the auditor selects the vendors Bear buys from regularly, whatever their recorded balance. A regular vendor with a zero balance is where an unrecorded invoice would hide.
+- Vendors whose year-end balances were paid in full in January
+  > These balances were recorded, and the January payments already support them. Confirming them adds little evidence about liabilities that were never recorded.
+- Vendors chosen at random from the year-end payables listing
+  > The listing includes only vendors with a recorded balance, so a vendor whose invoices were all held back is not on it. A sample from the recorded population cannot test completeness.
+
+For payables, the main risk is understatement, so confirmations address completeness. The auditor selects from a list of all vendors the client used during the year, such as the vendor master file or the cash disbursement records, and focuses on major and regular suppliers, including those with small or zero year-end balances. The requests usually leave the amount blank and ask the vendor to state what Bear owes. The size of a recorded balance is the selection criterion for receivables, not for payables.
+
+</MultipleChoice>
 
 ---
 

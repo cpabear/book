@@ -82,6 +82,23 @@ If the auditor determines there are no CAMs, the report says so. Communicating a
 
 **Example.** Polar Inc. has long-term contracts with several performance obligations, and allocating the transaction price required especially subjective auditor judgment and significant effort. The CAM section identifies revenue recognition on these contracts, explains why it was challenging, describes the procedures (such as testing management's estimates of standalone selling prices), and refers to the revenue note.
 
+<MultipleChoice>
+
+Polar Inc. is an issuer and not an emerging growth company. During the audit, the auditor communicated each of the following matters to Polar's audit committee. Which of them is a critical audit matter?
+
+- [o] Goodwill impairment for a material reporting unit, which required especially subjective judgment
+  > The matter was communicated to the audit committee, relates to a material account, and involved especially subjective auditor judgment. It meets every part of the definition.
+- Fair value of an immaterial private company investment, which required a complex valuation model
+  > The judgment was complex, but a CAM must relate to accounts or disclosures that are material to the financial statements.
+- Existence of material cash balances, which every bank confirmed without exception or difficulty
+  > Cash is material, but confirming it did not involve especially challenging, subjective, or complex auditor judgment.
+- The firm's independence from Polar, which the auditor confirmed to the audit committee in writing
+  > Communication with the audit committee is only the starting point. Independence does not relate to any account or disclosure in the financial statements, so it is not a CAM.
+
+A critical audit matter is a matter arising from the audit that was communicated or required to be communicated to the audit committee and that both (1) relates to accounts or disclosures that are material to the financial statements and (2) involved especially challenging, subjective, or complex auditor judgment. Many matters reach the audit committee; only those that meet both tests are CAMs. Goodwill impairment testing is a common CAM because it rests on forecasts and discount rates. For each CAM, the report identifies it, describes the principal considerations, describes how the auditor addressed it, and refers to the relevant accounts or disclosures.
+
+</MultipleChoice>
+
 ---
 
 ## Key Audit Matters (Nonissuers) {/* #key-audit-matters-nonissuers */}
@@ -120,6 +137,23 @@ A **qualified opinion** fits a limitation confined to specific areas. Grizzly In
 
 A **disclaimer of opinion** states that the auditor **does not express an opinion**. When Panda Industries' management will not allow the auditor to confirm receivables, observe inventory, or access a key subsidiary's records, too much of the financial statements is unverifiable, and the auditor disclaims. A disclaimer does not say the statements are wrong; it says the auditor could not find out.
 
+<MultipleChoice>
+
+Panda Industries, a nonissuer, consolidates a foreign subsidiary that accounts for 60% of consolidated total assets and revenue. A fire destroyed the subsidiary's accounting records, and the auditor cannot obtain sufficient appropriate evidence about the subsidiary's amounts by any other means. The auditor's procedures on the rest of the group found no misstatements. What type of opinion should the auditor express on Panda's consolidated financial statements?
+
+- An unmodified opinion with an emphasis-of-matter paragraph
+  > An emphasis-of-matter paragraph draws attention to a matter that is properly presented and supported. It cannot make up for evidence the auditor could not obtain.
+- A qualified opinion
+  > A qualified opinion fits a scope limitation whose possible effects are material but not pervasive. A subsidiary that makes up 60% of assets and revenue is a substantial portion of the statements, so the effects are pervasive.
+- An adverse opinion
+  > An adverse opinion says the statements are materially and pervasively misstated. The auditor has found no misstatement; it simply cannot tell, which is an evidence problem.
+- [o] A disclaimer of opinion
+  > The auditor could not obtain sufficient appropriate evidence, and the possible effects are material and pervasive because they reach a substantial portion of the financial statements.
+
+Two questions decide the opinion. The problem is evidence, not misstatement: the records were destroyed, so the auditor cannot tell whether the subsidiary's amounts are right. And the possible effects are pervasive: although they are confined to one subsidiary, that subsidiary is a substantial portion of the financial statements. An evidence problem whose possible effects are material and pervasive leads to a disclaimer. It does not matter that the limitation arose from a fire rather than from management; a scope limitation is judged by its possible effects.
+
+</MultipleChoice>
+
 ### How the Report Changes {/* #how-the-report-changes */}
 
 | Modification | Opinion section heading | Key opinion language | Section explaining the reason |
@@ -143,3 +177,20 @@ An uncertainty, such as pending litigation, does not by itself lead to a modifie
 When a question asks which opinion to issue, ask two questions in order. First, is this a **misstatement** problem or an **evidence** problem? Second, is the effect **material** or **material and pervasive**? The answers place you in one cell of the table above.
 
 :::
+
+<MultipleChoice>
+
+Cub Entertainment, a nonissuer, is the defendant in a lawsuit. Cub's lawyer and management agree that an unfavorable outcome is reasonably possible but not probable, with a possible loss of \$2,000,000 to \$3,000,000. Management has not accrued a loss and refuses to disclose the lawsuit in the notes. The auditor concludes that the omission is material but not pervasive. What type of opinion should the auditor express?
+
+- An unmodified opinion with no added paragraph
+  > Not accruing is correct for a reasonably possible loss, but U.S. GAAP still requires disclosure of the matter and the possible range. Omitting a required disclosure is a departure from the framework.
+- An unmodified opinion with an emphasis-of-matter paragraph
+  > An emphasis-of-matter paragraph can refer only to a matter that is appropriately presented or disclosed in the financial statements. It cannot substitute for a missing disclosure.
+- [o] A qualified opinion
+  > The omitted disclosure is a material departure from U.S. GAAP whose effect is not pervasive, so the opinion is qualified, and the basis section describes the omitted information.
+- A disclaimer of opinion
+  > A disclaimer is for an evidence problem. The auditor has the evidence it needs; the problem is that the statements leave out a required disclosure, which is a misstatement.
+
+An uncertainty such as pending litigation does not by itself change the opinion. What matters is whether the financial statements account for it and disclose it as the framework requires. For a reasonably possible loss, ASC 450 calls for disclosure of the nature of the contingency and an estimate of the possible loss or range, but no accrual. Cub's statements omit that disclosure, which is a misstatement. Because it is material but not pervasive, the auditor expresses a qualified opinion; if it were pervasive, the opinion would be adverse. Had management disclosed the lawsuit properly, the opinion would be unmodified, perhaps with an emphasis-of-matter paragraph pointing to the note.
+
+</MultipleChoice>

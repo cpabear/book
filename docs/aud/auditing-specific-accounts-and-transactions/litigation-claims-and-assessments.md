@@ -56,6 +56,23 @@ Lawyers may limit their responses for legitimate reasons, and not every limit is
 
 When in-house counsel is responsible for the entity's legal matters, the auditor also sends a similar letter of inquiry to in-house counsel. That evidence helps, but it does not replace direct communication with outside counsel. If the auditor learns that the entity has changed law firms or that its lawyer has resigned, the auditor considers asking why, since a lawyer may be required to resign when the client disregards the lawyer's advice on accounting for or disclosing a legal matter. When a matter is complex or management and the lawyer disagree, the auditor may meet with the lawyer, with management's permission and usually with a member of management present.
 
+<MultipleChoice>
+
+Grizzly Industries is a defendant in several lawsuits. Its outside counsel responds to the letter of audit inquiry, and the auditor cannot obtain the information in question by other means. Which of the following responses is a limitation on the scope of the audit sufficient to preclude an unmodified opinion?
+
+- The lawyer limits the response to matters above an amount agreed with the auditor
+  > A materiality threshold that the lawyer and the auditor have agreed on is a normal feature of a response, not a scope limitation.
+- The lawyer comments only on matters to which the lawyer has given substantive attention
+  > Lawyers routinely limit their responses this way, and the inquiry letter itself asks only about such matters. It is not a scope limitation.
+- [o] The lawyer declines to give any information about a pending lawsuit on management's list
+  > A lawyer's refusal to furnish the requested information, in writing or orally, is a scope limitation. With no other way to get the evidence, the auditor cannot issue an unmodified opinion.
+- The lawyer states that a pending lawsuit is at too early a stage to evaluate its outcome
+  > This is an inherent uncertainty about the case, not a limitation on the audit. The auditor evaluates whether the financial statements disclose the uncertainty adequately.
+
+Not every limit in a lawyer's response restricts the audit. Limits to matters given substantive attention and to amounts above an agreed threshold are normal, and a lawyer's inability to predict an outcome is an uncertainty to be disclosed, not a gap in the evidence. A refusal to provide the requested information is different: it takes away the corroboration the letter exists to provide. When other procedures cannot fill the gap, the auditor expresses a qualified opinion or disclaims an opinion, depending on how pervasive the possible effects are.
+
+</MultipleChoice>
+
 ### Example: Grizzly Industries {/* #example-grizzly-industries */}
 
 Grizzly Industries is defending two lawsuits: a patent infringement claim seeking \$2,000,000 and a personal injury claim seeking \$150,000. The lawyer's response assesses the patent claim as **reasonably possible**, with a possible loss of \$500,000 to \$2,000,000, and the injury claim as **probable**, with an estimated loss of \$120,000. The auditor checks that Grizzly has **accrued** \$120,000 for the injury claim and **disclosed** the patent claim and its range in the notes, without an accrual.

@@ -101,6 +101,23 @@ Do not confuse this situation with ordinary subsequent events. After the report 
 
 :::
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP dated its report on Panda Industries' Year 1 financial statements March 6, Year 2, and released it March 12. Panda is a nonissuer. In June, Year 2, the auditor learns that a \$900,000 receivable included in Panda's year-end balance sheet was fictitious. The fact existed at the report date, and the report would have been different had the auditor known of it. The auditor discusses the matter with management and the board of directors, but management refuses to revise the financial statements or to inform the bank and others who received them. What should the auditor do next?
+
+- Take no further action, because its responsibility ended on the date of its report
+  > The report date ends the auditor's duty to search for new information, not its duty to act. A fact that existed at the report date and has come to the auditor's attention must be dealt with.
+- Extend its subsequent events procedures from the report date to the current date
+  > After the report date, the auditor has no obligation to perform procedures on the financial statements. The problem is already known; what remains is how to respond to management's refusal.
+- Reissue its report with a qualified opinion and send it to known users
+  > Modifying the opinion is the response when management refuses to revise before the report is released. After release, the auditor responds to a refusal by acting to prevent reliance on the report it already issued.
+- [o] Tell management and the board that it will act to prevent reliance on its report
+  > When management will neither revise the statements nor inform users, the auditor notifies management and those charged with governance that it will seek to prevent future reliance on its report.
+
+For a fact discovered after the report is released, the auditor first discusses it with management and those charged with governance and determines whether the financial statements need revision. If management revises them, the auditor audits the revision and issues a new report that refers to the revision. If management will neither revise the statements nor inform the people relying on them, the auditor notifies management and those charged with governance (here, Panda's board) that it will seek to prevent future reliance on its report. If they still do not act, the auditor takes appropriate action, which may include notifying regulators and known users, usually after consulting legal counsel.
+
+</MultipleChoice>
+
 ---
 
 ## Dual Dating {/* #dual-dating */}
@@ -123,6 +140,23 @@ Suppose a subsequent event comes to the auditor's attention after the report dat
 Dual dating is usually preferred because it limits the auditor's added work and responsibility to one matter. Choosing a single later date is allowed, but it means extending all subsequent events procedures to the new date.
 
 :::
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP completed its audit of Bear Co.'s Year 1 financial statements and dated its report March 5, Year 2. On March 16, a flood destroyed one of Bear's warehouses. The auditor learned of the flood on March 19, before releasing the report, and Bear added Note 14 to disclose it. The auditor dated the report "March 5, Year 2, except for Note 14, as to which the date is March 19, Year 2," and released it on March 24. After March 5, for which subsequent events is the auditor responsible?
+
+- None, because the original report date ends the auditor's responsibility
+  > The later date in a dual-dated report extends the auditor's responsibility for the matter it covers. The auditor performed procedures on Note 14 through March 19 and is responsible for that disclosure.
+- [o] Only the flood described in Note 14, through March 19
+  > Dual dating limits the added responsibility to the revised matter and the later date attached to it. For every other event, the auditor's responsibility still ends on March 5.
+- All subsequent events through March 19
+  > That is the effect of redating the whole report March 19. A single later date would require extending all subsequent events procedures to that date.
+- All subsequent events through the date the report is released
+  > The release date, March 24, does not extend the auditor's responsibility. Responsibility runs to the report date or dates, not to the date the report is delivered.
+
+When the auditor learns of an event after the report date but before release and management revises the statements, the report can be dated in two ways. Dual dating keeps the original date for the report as a whole and gives the later date only to the note about the new matter, so the auditor's responsibility after March 5 covers only the flood, through March 19. Redating the entire report March 19 would extend responsibility for all subsequent events through that date. The flood is a nonrecognized subsequent event, so Bear discloses it rather than adjusting its Year 1 statements.
+
+</MultipleChoice>
 
 ---
 

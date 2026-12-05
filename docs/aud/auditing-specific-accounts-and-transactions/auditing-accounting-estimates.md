@@ -47,6 +47,23 @@ Bear Co. records a warranty reserve of \$500,000. The auditor tests how manageme
 
 If management's estimate lies outside the auditor's range, the misstatement is at least the difference between management's amount and the **nearest end** of the range. Suppose Grizzly Industries records an allowance for credit losses of \$400,000 and the auditor's supported range is \$450,000 to \$520,000. The allowance is understated by at least \$50,000 (\$450,000 minus \$400,000), and that amount goes on the summary of misstatements as a judgmental misstatement.
 
+<MultipleChoice>
+
+Panda Industries records a warranty reserve of \$620,000 at December 31, Year 1. Warranty claims paid during Year 1 were \$450,000. Using Panda's claim history and industry data, the auditor develops a range of reasonable amounts for the reserve from \$520,000 to \$580,000 and has no basis for treating any amount in the range as more likely than another. What amount, if any, should the auditor treat as a misstatement of the warranty reserve?
+
+- \$0
+  > This treats an overstated reserve as acceptable because it is conservative. An estimate outside the auditor's range is misstated whichever way it errs, and an overstated reserve can be released later to boost income.
+- [o] \$40,000
+  > Management's \$620,000 exceeds the top of the range, \$580,000, by \$40,000. That is the minimum misstatement the evidence supports.
+- \$70,000
+  > This measures from the midpoint of the range, \$550,000. Every amount in the range is reasonable, so the misstatement runs only to the nearest end.
+- \$100,000
+  > This measures from the far end of the range, \$520,000. Any amount from \$520,000 to \$580,000 is reasonable, so the auditor cannot claim an overstatement larger than the distance to \$580,000.
+
+When management's estimate falls outside the auditor's range, the misstatement is at least the difference between management's amount and the nearest end of the range: \$620,000 - \$580,000 = \$40,000. The auditor records it on the summary of misstatements as a judgmental misstatement, here an overstatement of the reserve and of warranty expense. Claims paid during the year do not enter the comparison. A reserve set above the range is also a possible indicator of management bias, which the auditor considers together with the entity's other estimates.
+
+</MultipleChoice>
+
 ---
 
 ## Contradictory Evidence and Specialists {/* #contradictory-evidence-and-specialists */}

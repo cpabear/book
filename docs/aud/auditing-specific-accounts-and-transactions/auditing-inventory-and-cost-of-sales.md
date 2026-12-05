@@ -32,6 +32,23 @@ Not every count happens on the balance sheet date. If the count takes place befo
 
 **Example.** Grizzly Industries manufactures electronic components. At the year-end count, the auditor confirms that shipping and receiving are shut down, observes two-person teams at work, and makes 40 test counts in both directions. The auditor notes a bin of circuit boards for a discontinued product line and later traces all 40 test counts to the final listing. The obsolete boards become a valuation question for later in the audit.
 
+<MultipleChoice>
+
+Kodiak Partners, a nonissuer, engages Honeycomb & Hollow LLP in March, Year 2, to audit its financial statements for the year ended December 31, Year 1. Inventory is material, Kodiak keeps perpetual inventory records, and Kodiak's employees counted the inventory on December 31, Year 1. Because the auditor was engaged after year-end, it could not attend that count. What should the auditor do?
+
+- Rely on management's written representation about year-end quantities
+  > Written representations support other evidence but never replace procedures the auditor can perform. A representation alone is not sufficient evidence that the inventory existed.
+- Vouch the cost of the year's purchases to vendor invoices
+  > Vendor invoices support the cost of inventory (valuation), not whether the goods on hand at year-end existed in the recorded quantities.
+- Express a qualified opinion because the count was not observed
+  > Missing the count does not by itself require a modified opinion. The auditor first performs alternative procedures and modifies the opinion only if they cannot provide sufficient appropriate evidence.
+- [o] Observe a current count and test the transactions back to year-end
+  > When attending the count is impracticable, the auditor performs alternative procedures. Observing a count now and testing the receipts and shipments in between can provide evidence about year-end quantities.
+
+An auditor engaged after year-end cannot attend the year-end count, so attendance is impracticable. AU-C 501 then requires alternative procedures that provide evidence about the existence and condition of the inventory, such as observing a current count and reconciling it back to the year-end quantities through the intervening transactions, or examining documentation of later sales of specific items that were on hand at year-end. Kodiak's perpetual records make the rollback practical. Only if no alternative procedure provides sufficient appropriate evidence does the auditor have a scope limitation, which leads to a qualified opinion or a disclaimer.
+
+</MultipleChoice>
+
 ---
 
 ## Inventory Held by Others {/* #inventory-held-by-others */}

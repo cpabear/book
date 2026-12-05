@@ -73,6 +73,23 @@ The auditor's report covers each statement presented, and the opinion need not b
 
 What is not allowed is a **piecemeal opinion**. When the auditor expresses an adverse opinion or disclaims an opinion on the financial statements as a whole, the same report may not include an unmodified opinion on a single statement or on specific elements, accounts, or items of the statements. Such an opinion would contradict, and appear to outweigh, the overall conclusion. The first-year example above is different: there the auditor issues separate opinions on separate statements, and no opinion covers the statements as a whole.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is engaged to audit the Year 2 financial statements of Panda Industries, a nonissuer that has never been audited before. The auditor observed the December 31, Year 2, inventory count and obtained sufficient appropriate evidence for every balance sheet amount. It could not obtain sufficient appropriate evidence about inventory at December 31, Year 1, which enters Year 2 cost of sales. The possible effects on the income statement are material but not pervasive. What opinions should the auditor express on the balance sheet and on the income statement, respectively?
+
+- Unmodified; unmodified
+  > Opening inventory enters cost of sales, so the unverified amount could misstate Year 2 net income. The income statement cannot receive a clean opinion.
+- [o] Unmodified; qualified
+  > The year-end balance sheet is fully supported, so its opinion is unmodified. The possible effect of opening inventory on cost of sales is material but not pervasive, so the opinion on the income statement is qualified.
+- Unmodified; disclaimer
+  > A disclaimer on the income statement would fit if the possible effects were pervasive. Here they are material but not pervasive, so a qualified opinion is the right response.
+- Qualified; qualified
+  > The limitation does not reach the balance sheet: the auditor observed ending inventory and supported every year-end amount. Different statements can receive different opinions.
+
+The auditor's report covers each statement presented, and the opinions need not match. In a first-year audit, an unverified opening inventory affects the statements of income, retained earnings, and cash flows (through cost of sales and net income) but not the ending balance sheet, because an error in opening inventory reverses through net income by year-end. So the auditor may express an unmodified opinion on the balance sheet and a modified opinion on the other statements: qualified when the possible effects are material but not pervasive, as here, and a disclaimer when they are pervasive. This is not a piecemeal opinion, because no opinion covers the statements as a whole.
+
+</MultipleChoice>
+
 ---
 
 ## Group Audits and Other Auditors {/* #group-audits-and-other-auditors */}
@@ -95,7 +112,24 @@ The group auditor then decides how to treat the work of another firm's auditors.
 
 **Making reference to a referred-to auditor.** Alternatively, the group auditor may rely on another firm's own audit report on a component and **make reference** to it in the group report. That firm is a **referred-to auditor** and is **not** part of the engagement team. The group report states that the component's financial statements were audited by other auditors and indicates the portion of the group they represent (for example, a percentage of total assets and revenues). The referred-to auditor is not named unless that firm agrees and its report is presented with the group auditor's. Making reference divides responsibility; it is **not** a modification of the opinion. Before making reference, the group auditor confirms that the referred-to auditor is independent and competent, that its report is not restricted as to use, and that its audit was performed under standards that permit reference, such as GAAS or PCAOB standards.
 
-**Example.** Grizzly Industries owns Sloth Security, which another firm audits. If the group auditor involves Sloth's auditors in the group audit, directing their work, setting component performance materiality, and reviewing their documentation, the group report makes no mention of them. If the group auditor instead relies on the other firm's separate audit report on Sloth, the group report refers to that audit and states the share of consolidated total assets and revenues that Sloth represents.
+**Example.** Bear Co. owns Sloth Security, which another firm audits. If the group auditor involves Sloth's auditors in the group audit, directing their work, setting component performance materiality, and reviewing their documentation, the group report makes no mention of them. If the group auditor instead relies on the other firm's separate audit report on Sloth, the group report refers to that audit and states the share of consolidated total assets and revenues that Sloth represents.
+
+<MultipleChoice>
+
+Kodiak Partners, a nonissuer, owns Cub Entertainment, whose financial statements another CPA firm audits under GAAS. In its audit of Kodiak's consolidated financial statements, Honeycomb & Hollow LLP decides to make reference to the other firm's audit report on Cub rather than involve that firm in the group audit. Which of the following statements is correct?
+
+- The other firm becomes a member of the group audit's engagement team
+  > A component auditor that the group auditor involves in the group audit is part of the engagement team. A referred-to auditor is not, because the group auditor relies on its separate report instead of directing its work.
+- The group opinion is qualified because responsibility for the audit is divided
+  > Making reference divides responsibility, but it is not a modification of the opinion. The opinion on Kodiak's statements can still be unmodified.
+- [o] The group report states the portion of the group the other firm audited
+  > When the group auditor makes reference, the report says that other auditors audited the component and indicates the magnitude of that portion, such as its share of total assets and revenues.
+- The group report names the other firm, whether or not it consents
+  > A referred-to auditor is not named unless it agrees and its report is presented together with the group auditor's report.
+
+A group auditor can either involve another firm in the group audit, directing and reviewing its work as part of the engagement team, or make reference to that firm's separate audit report. Making reference divides responsibility: the group report states that other auditors audited the component and gives the portion of the group they audited, usually as percentages of total assets and revenues. It does not name the other firm without its permission, and it is not a qualification of the opinion. Before making reference, the group auditor confirms that the other firm is independent and competent and that its audit followed standards that permit reference, such as GAAS.
+
+</MultipleChoice>
 
 ### Issuers {/* #issuers */}
 

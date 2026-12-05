@@ -51,6 +51,23 @@ Cr. Equipment[a] 120,000
 Cr. Gain on Disposal of Equipment[g] 10,000
 ```
 
+<MultipleChoice>
+
+During the audit of Grizzly Industries for Year 1, the auditor learns that the company replaced several production machines during the year. The auditor is concerned that some old machines were scrapped but never removed from the equipment accounts. Which procedure would most likely detect this?
+
+- [o] Reviewing miscellaneous income for proceeds from sales of scrap
+  > Scrapped machines are often sold for their scrap value, and the proceeds tend to land in miscellaneous income. A scrap sale with no recorded disposal points to an asset still on the books.
+- Vouching recorded equipment additions to vendor invoices
+  > This tests the cost and existence of the new machines. It says nothing about whether the old ones were removed.
+- Recalculating depreciation expense for a sample of equipment
+  > Recalculation checks the arithmetic for assets in the register. A scrapped machine still in the register would be depreciated correctly on paper, so the error would not show up.
+- Tracing equipment observed on the plant floor to the asset register
+  > This direction tests completeness: are the assets on hand recorded? A scrapped machine is no longer on the floor, so a test that starts there cannot find it.
+
+An unrecorded disposal overstates PP&E, which is an existence problem. Because the disposal was never recorded, the auditor looks for traces of it outside the PP&E accounts: proceeds from scrap sales in miscellaneous income, inquiries of plant personnel about retirements, and new assets that clearly replaced old ones still listed. Selecting items from the asset register and looking for them on the premises would also work, because that test starts with the recorded assets.
+
+</MultipleChoice>
+
 ---
 
 ## Testing Depreciation {/* #testing-depreciation */}

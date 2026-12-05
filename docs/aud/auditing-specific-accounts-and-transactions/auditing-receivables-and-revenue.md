@@ -49,6 +49,23 @@ Ask where the sample came from. A sample drawn from the **journal or ledger** ca
 
 :::
 
+<MultipleChoice>
+
+In auditing Panda Industries' revenue for Year 1, the auditor selects a sample of bills of lading from the shipping department's file for the year and traces each one to the related sales invoice and to an entry in the sales journal. Which assertion about sales does this procedure most directly test?
+
+- Classification
+  > Classification is about whether sales are recorded in the proper accounts. Tracing a shipment to the sales journal shows that it was recorded, not that the account was right.
+- [o] Completeness
+  > The sample starts with shipments, outside the accounting records, and looks for each one in the sales journal. A shipment that cannot be found there is an unrecorded sale.
+- Occurrence
+  > Occurrence is tested in the other direction: starting with recorded sales in the journal and vouching them back to shipping documents and customer orders.
+- Valuation
+  > Valuation concerns whether the resulting receivables are collectible and properly measured, which the auditor tests with the aging schedule and collections after year-end, not by tracing shipments.
+
+The direction of a test decides the assertion. Starting from source documents (here, bills of lading) and tracing forward into the records tests completeness: was every shipment recorded as a sale? Starting from the records and vouching back to source documents tests occurrence: did each recorded sale really happen? A sample drawn from the sales journal can never reveal a sale that was left out of it.
+
+</MultipleChoice>
+
 ---
 
 ## Cutoff {/* #cutoff */}

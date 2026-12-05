@@ -80,6 +80,23 @@ When the plans depend on forecasts, the auditor evaluates the significant assump
 
 **Example.** Grizzly Industries faces negative cash flows and a line of credit that matures in four months. Management's plan is to "explore strategic alternatives." No buyer, lender, or investor has been identified and no agreements exist, so it is not probable that the plan will be effectively implemented. The plan does not alleviate substantial doubt.
 
+<MultipleChoice>
+
+Cub Entertainment, a nonissuer, has had recurring operating losses and negative cash flows from operations. A \$3,000,000 bank loan matures in five months, and Cub cannot repay it from operations. The auditor concludes that these conditions raise substantial doubt about Cub's ability to continue as a going concern and evaluates management's plans. Which plan would most likely alleviate the substantial doubt?
+
+- Explore a sale of the company to buyers that management has not yet identified
+  > With no buyer identified and no agreement, it is not probable that the plan will be carried out within the look-ahead period, so it cannot alleviate the doubt.
+- Sell a warehouse that the bank holds as collateral and has barred Cub from selling
+  > An asset the entity is not free to sell cannot be counted on to raise cash. The restriction makes it improbable that the plan can be carried out.
+- [o] Refinance the loan under a signed five-year commitment whose conditions Cub meets
+  > A lender's signed commitment, with conditions Cub already satisfies, makes it probable both that the plan will be implemented and that it will remove the near-term maturity.
+- Issue new shares to investors whom management has not yet approached
+  > An equity offering with no identified or committed investors is still hypothetical. It is not probable that it will be implemented in time.
+
+Management's plans alleviate substantial doubt only if it is probable that they will be effectively implemented and probable that, once implemented, they will mitigate the conditions within the look-ahead period (for a nonissuer under U.S. GAAP, one year after the date the financial statements are issued or available to be issued). The auditor looks for commitments rather than intentions: a signed lending commitment whose conditions the entity meets, a buyer under contract, committed investors. Plans that depend on parties not yet found, or on assets the entity cannot sell, do not meet the test. Even when the plans alleviate the doubt, the auditor still evaluates the disclosures GAAP requires about the conditions and the plans.
+
+</MultipleChoice>
+
 ---
 
 ## Reporting {/* #reporting */}

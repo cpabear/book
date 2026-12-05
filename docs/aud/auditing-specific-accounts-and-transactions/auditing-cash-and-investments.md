@@ -56,6 +56,34 @@ The auditor's main tool is a **bank transfer schedule**, which lists every trans
 
 Transfer #2 is the warning sign. Bear Co. recorded the deposit in Bank B on December 31 but did not record the matching disbursement from Bank A until January 3, so the transferred amount is counted twice in year-end cash.
 
+The opposite pattern, a disbursement recorded in December and the matching receipt in January, leaves the transferred cash out of both accounts at year-end and understates cash. That is a cutoff error the auditor would ask the client to correct, but it is not the double counting that kiting relies on.
+
+<MultipleChoice>
+
+Panda Industries moves cash between its accounts at two banks. The auditor prepares the following schedule of transfers made near December 31, Year 1, Panda's year-end:
+
+| Transfer | Disbursement recorded in books | Check cleared paying bank | Receipt recorded in books | Deposit cleared receiving bank |
+|---|---|---|---|---|
+| 1 | Dec. 28 | Jan. 2 | Dec. 28 | Dec. 31 |
+| 2 | Dec. 31 | Jan. 4 | Jan. 2 | Jan. 3 |
+| 3 | Jan. 3 | Jan. 6 | Dec. 31 | Jan. 5 |
+| 4 | Jan. 2 | Jan. 5 | Jan. 2 | Jan. 4 |
+
+Which transfer most likely indicates kiting?
+
+- Transfer 1
+  > Both sides were recorded in December, so the books count the cash only once. The check was still outstanding at year-end, which is ordinary float that the bank reconciliation lists as an outstanding check.
+- Transfer 2
+  > The disbursement was recorded in December but the receipt not until January, so at year-end the cash is in neither account on the books. That cutoff error understates cash; kiting overstates it.
+- [o] Transfer 3
+  > The receipt was recorded on December 31 but the matching disbursement not until January 3, so the same cash appears in both accounts on the December 31 books.
+- Transfer 4
+  > Both sides were recorded in January, after year-end, so the transfer has no effect on year-end cash.
+
+At year-end, kiting overstates cash by recording a transfer's receipt before year-end and its disbursement after year-end, so the same cash is counted in both accounts. The bank transfer schedule exposes it by comparing the dates on which the two sides were recorded in the books. Only Transfer 3 has a December receipt and a January disbursement. Differences between book dates and clearing dates, as in Transfer 1, are normal reconciling items, and Transfer 2 has the opposite cutoff problem, which understates cash.
+
+</MultipleChoice>
+
 ---
 
 ## Investments in Securities {/* #investments-in-securities */}
@@ -91,6 +119,23 @@ For a **pricing service**, a firm that sells uniform prices to subscribers, reli
 A **broker quote** is most persuasive when it is timely (as of the measurement date), binding on the broker, free of disclaimers, and from an unaffiliated market maker that trades that type of security. An indicative, nonbinding quote is weaker, and the auditor often looks for another pricing source.
 
 Management sometimes **adjusts** an outside price, for example by applying a discount for lack of marketability or replacing a quote it considers stale. An adjustment is a significant assumption, so the auditor asks why it was made, obtains evidence that market participants would make it, and notices whether management's adjustments always move the value in the direction that helps reported results.
+
+<MultipleChoice>
+
+Bear Co. holds a thinly traded corporate bond that it measures at fair value. The bond has not traded for several months, so management supports its fair value at December 31, Year 1, with a quote from a broker or dealer. Which of the following quotes would provide the most persuasive evidence of the bond's fair value?
+
+- [o] A binding December 31 quote from an unaffiliated dealer that makes a market in such bonds
+  > This quote meets every test: it is as of the measurement date, it commits the dealer to trade at that price, and it comes from an independent market maker that trades this type of bond.
+- A nonbinding, indicative December 31 quote from an unaffiliated dealer that makes a market in such bonds
+  > An indicative quote is the dealer's view of value, not a price at which it will trade. It is weaker evidence, and the auditor would usually look for another pricing source.
+- A binding February 15 quote from an unaffiliated dealer that makes a market in such bonds
+  > Fair value is measured as of December 31. A February price reflects market conditions after year-end, so it is less relevant to the year-end measurement than an otherwise identical December 31 quote.
+- A binding December 31 quote from a broker-dealer owned by Bear's chief executive officer
+  > A broker owned by Bear's CEO is not independent of management, which may be able to influence the price. The relationship makes the quote less reliable.
+
+A broker quote is most persuasive when it is timely (as of the measurement date), binding on the broker, free of disclaimers, and from an unaffiliated market maker that trades that type of security. Each wrong choice fails one of those tests: an indicative quote is not binding, a February quote is not as of the measurement date, and a broker owned by an officer is not independent of the entity. When the only available quote is weak, the auditor looks for another pricing source or evaluates how the price was developed.
+
+</MultipleChoice>
 
 ### Example: Grizzly Industries' Portfolio {/* #example-grizzly-industries-portfolio */}
 
