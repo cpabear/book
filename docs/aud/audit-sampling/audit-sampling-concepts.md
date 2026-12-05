@@ -90,6 +90,23 @@ The risks that threaten the opinion are the ones that make things look **better*
 
 :::
 
+<MultipleChoice>
+
+The auditor of Kodiak Partners tests a sample of purchase orders for the required approval and concludes that the control is operating effectively. In fact, the deviation rate in the population is well above the auditor's tolerable rate. Which sampling risk did the auditor encounter, and does it threaten the audit's effectiveness or its efficiency, respectively?
+
+- Risk of overreliance; efficiency
+  > The risk is named correctly, but relying on a control that does not work can lead to too little substantive testing and an inappropriate opinion. That threatens effectiveness, not just efficiency.
+- Risk of underreliance; efficiency
+  > Underreliance is the opposite case: the sample suggests the control fails when it works. It costs extra work but does not threaten the opinion.
+- Risk of incorrect acceptance; effectiveness
+  > Incorrect acceptance is the matching risk in a test of details, where the auditor accepts a materially misstated balance. This was a test of controls.
+- [o] Risk of overreliance; effectiveness
+  > The sample made the control look better than it is, so control risk was assessed too low, and relying on the control can leave material misstatements undetected.
+
+In a test of controls, the risk of assessing control risk too low (overreliance) threatens effectiveness, and the risk of assessing it too high (underreliance) threatens efficiency. In a test of details, the matching risks are incorrect acceptance (effectiveness) and incorrect rejection (efficiency). The risks that make things look better than they are threaten the opinion, so sample size planning focuses on them.
+
+</MultipleChoice>
+
 ### Confidence Level {/* #confidence-level */}
 
 The **confidence level** (also called the reliability level) is the complement of the effectiveness risk the auditor is willing to accept: the risk of assessing control risk too low in a test of controls, or the risk of incorrect acceptance in a test of details.

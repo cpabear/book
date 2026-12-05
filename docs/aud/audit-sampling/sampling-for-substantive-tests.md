@@ -90,6 +90,31 @@ $$
 
 The upper misstatement limit is \$21,500 + \$150,000 + \$12,125 = \$183,625, which exceeds the \$150,000 tolerable misstatement. In fact, basic precision alone used up the entire tolerable misstatement, so any misstatement at all would have pushed the limit over. (Had the sample turned up no misstatements, the limit would have been exactly \$150,000, and the auditor could have accepted the balance.) The auditor cannot conclude that receivables are fairly stated at 95% confidence and would ask Polar Inc. to investigate and correct the population, perform additional testing, or propose an adjustment. Had the auditor expected some misstatement during planning, the sample would have been larger and left room for these findings.
 
+<MultipleChoice>
+
+Kodiak Partners' accounts receivable total \$3,600,000. The auditor uses PPS sampling at 95% confidence (a reliability factor of 3.00 for zero misstatements), with tolerable misstatement of \$120,000 and no misstatements expected, which gives a sample of 90 items and a sampling interval of \$40,000. The auditor finds three overstatements:
+
+| Customer | Recorded | Audited |
+|---|---:|---:|
+| A | \$64,000 | \$60,000 |
+| B | 8,000 | 6,000 |
+| C | 20,000 | 19,000 |
+
+What is the total projected misstatement?
+
+- \$7,000
+  > This is the misstatement actually found. In PPS sampling, a misstatement in an item smaller than the interval stands for the whole interval it was drawn from, so it is projected.
+- \$14,500
+  > This projects Customer A's misstatement too (6.25% × \$40,000 = \$2,500). A \$64,000 balance is larger than the interval, so every dollar of it was tested, and its \$4,000 misstatement is used as found.
+- [o] \$16,000
+  > Customer A's \$4,000 is used as found. Customer B's tainting of 25% and Customer C's of 5% are each multiplied by the \$40,000 interval, giving \$10,000 and \$2,000.
+- \$136,000
+  > This adds basic precision (3.00 × \$40,000 = \$120,000) to the projected misstatement. Basic precision is part of the allowance for sampling risk used to compute the upper misstatement limit, not part of the projection.
+
+For an item at least as large as the interval, the projected misstatement is the misstatement found: \$4,000 for Customer A. For a smaller item, it is the tainting percentage times the interval: \$2,000 ÷ \$8,000 = 25%, times \$40,000, is \$10,000 for Customer B, and \$1,000 ÷ \$20,000 = 5%, times \$40,000, is \$2,000 for Customer C. The total is \$16,000. Basic precision alone (\$120,000) brings the upper misstatement limit to \$136,000 before any incremental allowance, above the \$120,000 tolerable misstatement, so the auditor cannot accept the balance as recorded without further work.
+
+</MultipleChoice>
+
 ### Advantages and Disadvantages {/* #advantages-and-disadvantages */}
 
 PPS is popular because it is efficient when few misstatements are expected. It automatically emphasizes large items, so no separate stratification step is needed. Its sample size does not depend on the population's standard deviation, which the auditor would otherwise have to estimate. Sample selection can begin before the complete population is available, for example by applying the interval to transactions as they are processed.
@@ -146,6 +171,23 @@ Both ratio and difference estimation need the recorded value of each item, and b
 | Works best when misstatements are | Not applicable | Proportional to item size | Similar in dollar amount |
 | Relative sample size | Largest | Smaller | Smaller |
 | Usable when detailed records are unreliable? | Yes | No | No |
+
+<MultipleChoice>
+
+Panda Industries' perpetual inventory records list a recorded cost for each of its 6,000 items, and the auditor has tested the records and found them reliable. From prior years, the auditor expects to find many pricing errors, and those errors have been roughly proportional to each item's recorded cost: larger items have had larger errors. Which variables sampling method is most appropriate?
+
+- Difference estimation
+  > Difference estimation works best when misstatements are about the same dollar amount regardless of item size. Here they grow with the size of the item.
+- Mean-per-unit estimation
+  > Mean-per-unit ignores the recorded amounts, which makes it the choice when records are unreliable. With reliable records, it needs a larger sample than ratio estimation for the same precision.
+- Probability-proportional-to-size sampling
+  > PPS is efficient when few misstatements are expected. With many expected, its allowance for sampling risk grows quickly and the sample becomes large and conservative.
+- [o] Ratio estimation
+  > Ratio estimation applies the sample's ratio of audited to recorded value to the population's recorded total, which fits misstatements that are proportional to item size.
+
+The classical methods differ in what they assume about misstatements. Mean-per-unit uses only audited values and works even when records are unreliable. Ratio and difference estimation use each item's recorded value and need a reasonable number of misstatements in the sample: ratio estimation when misstatements are proportional to recorded amounts, difference estimation when they are similar in dollar amount. PPS suits populations in which few misstatements, mostly overstatements, are expected.
+
+</MultipleChoice>
 
 ### The Decision Rule {/* #the-decision-rule */}
 

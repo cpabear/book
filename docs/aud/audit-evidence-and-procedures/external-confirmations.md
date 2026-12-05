@@ -64,6 +64,23 @@ Under PCAOB standards, negative confirmations are never enough on their own.
 | **Best for** | High-risk, material balances | Most balances | Large populations of small, low-risk balances |
 | **Nonresponses** | Follow up; alternative procedures | Follow up; alternative procedures | No individual follow-up, but the overall lack of exceptions is less persuasive |
 
+<MultipleChoice>
+
+Polar Inc. is an issuer with 4,000 customer accounts, each under \$3,000 and similar in nature. Polar's auditor assessed the risk of material misstatement of receivables as low, tested the billing and cash receipts controls and found them operating effectively, expects very few exceptions, and knows of no reason customers would ignore a request. How may the auditor use negative confirmations for these accounts?
+
+- As the only substantive procedure, because all four conditions are met
+  > The four conditions come from the AICPA standards for nonissuers. AS 2310 never allows negative confirmations to be the only substantive procedure.
+- [o] Only together with other substantive procedures for the same accounts
+  > AS 2310 permits negative requests for an issuer but treats them as weak evidence, so they must be combined with other substantive procedures, such as examining subsequent cash receipts.
+- Not at all, because AS 2310 requires a positive request to every customer
+  > AS 2310 does not require a positive request to every customer or forbid negative requests. It limits how much the auditor can rely on them.
+- Only after telling the audit committee that positive requests were not used
+  > The audit committee communication in AS 2310 concerns a significant risk involving cash or receivables that was addressed without confirmation or direct access. It does not govern negative requests.
+
+AICPA standards let negative confirmations stand alone when four conditions are all met: a low assessed risk with evidence that the relevant controls operate effectively, a large number of small, homogeneous balances, a very low expected exception rate, and no reason to expect recipients to disregard the requests. PCAOB AS 2310 has no such exception. For an issuer, negative requests are always supplemented by other substantive procedures, because silence does not show that anyone checked the balance.
+
+</MultipleChoice>
+
 ---
 
 ## What Auditors Commonly Confirm {/* #what-auditors-commonly-confirm */}
@@ -145,6 +162,23 @@ When a positive confirmation is not returned, the auditor sends a second request
 - Reviewing **correspondence** with the customer
 
 One exception matters. If the auditor has decided that a response to a positive confirmation is **necessary** to obtain sufficient evidence (for example, to confirm the terms of a large, unusual sale), alternative procedures will not provide that evidence. Without the response, the auditor must consider the effect on the audit and the opinion.
+
+<MultipleChoice>
+
+Grizzly Inc.'s auditor sent a positive confirmation request to a customer whose \$48,000 balance at December 31, Year 1, is made up of three invoices. After a second request, the customer still has not replied, and the auditor had not judged a response necessary. Which alternative procedure would provide the best evidence that the receivable existed at year-end?
+
+- Agreeing the balance to the aged trial balance and the general ledger
+  > Agreeing the balance to Grizzly's own records shows that the records are consistent with each other, not that the customer owes the amount.
+- Asking Grizzly's credit manager to call the customer and confirm the balance
+  > The client would control the communication, and an oral response is not an external confirmation, so this evidence is weak.
+- Inspecting Grizzly's copies of the three sales invoices that make up the balance
+  > Grizzly prepares its invoices, so they are internal documents. They support the sale but are less persuasive than evidence from the customer.
+- [o] Examining January cash receipts that the customer applied to those invoices
+  > A payment after year-end that the customer applied to the specific year-end invoices is evidence from outside Grizzly that the receivable existed.
+
+When a positive request goes unanswered after follow-up, the auditor performs alternative procedures, unless a response was necessary to obtain sufficient evidence. For receivables, examining subsequent cash receipts, matched to the remittance advice and the specific invoices open at year-end, is the strongest alternative; shipping documents and correspondence help when the customer has not yet paid. A payment for a later sale says nothing about the year-end balance, which is why the match to specific invoices matters.
+
+</MultipleChoice>
 
 ### Incomplete Responses {/* #incomplete-responses */}
 

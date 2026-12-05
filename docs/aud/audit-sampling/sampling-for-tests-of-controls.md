@@ -101,6 +101,23 @@ Honey Entertainment requires two approvals on every vendor invoice over \$1,000.
 
 The allowance for sampling risk is the gap between the two rates: 3.7 percentage points in the first row (4.7% - 1%) and 4.2 points in the second (6.2% - 2%). The second row is the classic exam trap. A 2% sample rate looks comfortably below the 6% tolerable rate, but once the allowance for sampling risk is added, the auditor cannot be 95% confident that the true rate is 6% or less. The decision always turns on the **upper** deviation rate, never the sample rate alone.
 
+<MultipleChoice>
+
+The auditor of Bear Co. tests the required approval of credit memos using attribute sampling at 95% confidence, with a tolerable deviation rate of 7% and an expected deviation rate of 1%. The auditor examines 80 credit memos and finds 2 without the required approval. For these results, the statistical table gives an upper deviation rate of 7.7%. What should the auditor conclude?
+
+- [o] The control cannot be relied on as planned, because 7.7% exceeds the 7% tolerable rate
+  > The decision turns on the upper deviation rate. At 7.7%, the auditor cannot be 95% confident that the true rate is 7% or less, so control risk is assessed higher and substantive work expands.
+- The control can be relied on, because the 2.5% sample deviation rate is below the 7% tolerable rate
+  > Comparing the sample rate (2 ÷ 80 = 2.5%) with the tolerable rate ignores sampling risk. The true rate could be higher than the sample shows.
+- The control can be relied on, because the 5.2% allowance for sampling risk is below the 7% rate
+  > The allowance (7.7% - 2.5% = 5.2%) is not compared with the tolerable rate on its own. It is added to the sample rate, and that total is what is compared.
+- The auditor should test 40 more credit memos and evaluate only those additional items
+  > The auditor may extend the sample, but the original 80 items and their 2 deviations must be evaluated together with the new ones, not set aside.
+
+The sample deviation rate is 2 ÷ 80 = 2.5%. Adding the allowance for sampling risk gives the upper deviation rate of 7.7%, which exceeds the 7% tolerable rate, so the auditor cannot rely on the control as planned. The auditor assesses control risk higher, expands substantive procedures, looks for other controls that address the same risk, and evaluates the deviations as a control deficiency. The 1% expected deviation rate affected the planned sample size, not the evaluation.
+
+</MultipleChoice>
+
 ### Step 4: Consider the Nature of the Deviations {/* #step-4-consider-the-nature-of-the-deviations */}
 
 Numbers are not the whole story. Even when the upper deviation rate is acceptable, the auditor asks whether the deviations were intentional, whether they cluster in one period or with one employee, and whether they suggest management override or fraud. A single deviation that points to fraud calls for investigation far beyond what the deviation rate would suggest.

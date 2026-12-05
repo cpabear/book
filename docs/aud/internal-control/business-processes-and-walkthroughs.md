@@ -48,6 +48,23 @@ When part of a process runs at a service organization, such as a payroll provide
 
 The blueprint asks for the data flows that **directly or indirectly** affect the financial statements. A direct flow carries data that becomes an amount, such as an invoice posting to revenue. An indirect flow supplies data that other steps rely on: the price master file that sets every invoice price, the credit limits that drive the credit check, the aging used to estimate the allowance, or the sales-by-product report behind the revenue disaggregation note. Indirect flows are easy to miss because no journal entry comes from them, yet a wrong credit limit or a stale price file can misstate thousands of transactions. The auditor also maps the **hand-offs**, where data moves between people or systems (a nightly interface, a file upload, a spreadsheet re-keyed into the ledger), because that is where transactions get lost, duplicated, or changed.
 
+<MultipleChoice>
+
+Grizzly Inc.'s auditor is mapping the data flows in Grizzly's order-to-cash process. Which of the following is an indirect data flow?
+
+- The nightly posting of invoices to sales revenue and accounts receivable
+  > Invoice postings carry data that becomes recorded amounts, so this is a direct flow.
+- [o] The price master file that the ERP uses to price every sales order
+  > No entry comes from the price file itself, but it sets the price on every order and invoice. An error there would misstate thousands of sales, which makes it an indirect flow the auditor must map.
+- The application of lockbox receipts to customers' open invoices
+  > Applying cash to invoices changes recorded receivables, so it is a direct flow.
+- The month-end entry that records the estimated sales returns
+  > A journal entry becomes an amount in the statements, so it is a direct flow, even though the amount is an estimate.
+
+A direct data flow carries data that becomes an amount in the financial statements, such as an invoice posting or a journal entry. An indirect flow supplies data that other steps rely on: master files such as prices and credit limits, the aging used to estimate the allowance, or the report behind a disclosure. Indirect flows are easy to miss because no entry comes from them, yet an error in one can misstate every transaction that uses it.
+
+</MultipleChoice>
+
 ### The Financial Close and Journal Entry Process {/* #the-financial-close-and-journal-entry-process */}
 
 One process is significant in every audit: **financial close and reporting**, which covers how transaction totals reach the general ledger, how journal entries are initiated, authorized, recorded, and processed, and how the statements and disclosures are prepared. Under AU-C 315, controls over journal entries are always among the controls the auditor must identify and evaluate, because management override usually works through entries made outside the normal flow (see [Limitations of Controls and Management Override](./limitations-of-controls-and-management-override.md#1-test-the-appropriateness-of-journal-entries-and-other-adjustments)). In an integrated audit, AS 2201 requires the auditor to evaluate the period-end financial reporting process, including its inputs and outputs, the IT involved, who participates, and the types of adjusting and consolidating entries.
@@ -138,6 +155,23 @@ At each step, the auditor asks **what could go wrong** (WCGW) that would misstat
 
 Each WCGW also affects the **data** the entity produces, which is how the blueprint frames the Analysis task. If receipts can go unrecorded, the "received not invoiced" report that Grizzly uses to accrue payables is incomplete, and so is any search for unrecorded liabilities based on it. If anyone can change the vendor master file, every payment drawn from it is less reliable. This is the link to **information produced by the entity**: before the auditor uses a report as evidence, or relies on a control that uses one, it needs evidence that the report is complete and accurate, and the process controls that produce the data are part of that evidence (see [Reliability of Data and Information](../audit-evidence-and-procedures/reliability-of-data-and-information.md#procedures-to-validate-reliability)).
 
+<MultipleChoice>
+
+At Grizzly Inc.'s warehouse, dock workers sometimes accept deliveries when the receiving clerk is away. Those deliveries are not entered in the receiving system until the clerk returns, sometimes weeks later. At each month-end, Grizzly accrues goods received but not invoiced from a report of receipts in the receiving system. Which assertion about accounts payable is most directly at risk?
+
+- [o] Completeness
+  > Deliveries missing from the receiving system are missing from the report Grizzly uses to accrue payables, so liabilities for goods already received can go unrecorded at month-end and at year-end.
+- Existence
+  > Existence is at risk when recorded payables may not be real, such as an invoice paid for goods never received. Here the problem is real receipts that are not recorded.
+- Rights and obligations
+  > Grizzly owes the vendors for goods it accepted, so the liabilities are its obligations. The problem is that some of them are not recorded at all.
+- Accuracy, valuation, and allocation
+  > The amounts of the recorded payables are not in question. The weakness affects whether some liabilities are recorded at all.
+
+A what-could-go-wrong analysis ties a step in the process to an assertion. Receipts that never reach the receiving system make the received-not-invoiced report, and the accrual built from it, incomplete, so accounts payable and inventory are understated. The same weakness makes the report unreliable as audit evidence: a search for unrecorded liabilities based on it would miss exactly these items, so the auditor would rely instead on payments after year-end and vendor statements.
+
+</MultipleChoice>
+
 ---
 
 ## Automated and Manual Controls in the Flow {/* #automated-and-manual-controls-in-the-flow */}
@@ -157,6 +191,23 @@ With the WCGWs listed, the auditor looks for the control that addresses each one
 An **automated control**, such as the three-way match, works the same way every time, so seeing it work once shows how it works, provided nobody can change its program or configuration or get around it. That proviso is the job of the general IT controls over access and program changes, so an automated control is never more reliable than the ITGCs behind it ([Information Technology Controls](./information-technology-controls.md#general-it-controls-and-application-controls)). Settings matter too: a match that accepts price differences of up to 10% is far less precise than one set at 2%.
 
 A **manual control**, such as a reconciliation or a review, depends on a person doing it on time, with the competence and authority to act. Many manual controls are **IT-dependent**: the reviewer works from a system report, so the control is only as good as the report. The auditor needs evidence that the report is complete and accurate, for example by testing its logic and parameters and agreeing its totals to the ledger. A manager who carefully reviews an aging report that leaves out a tenth of the customers controls nothing about that tenth.
+
+<MultipleChoice>
+
+Each week, Cub Entertainment's credit manager reviews a system-generated report of every customer whose balance exceeds its credit limit, and she follows up on each customer listed. The auditor plans to rely on this review to reduce substantive testing of the valuation of receivables. Besides testing the credit manager's review itself, what evidence does the auditor most likely need?
+
+- No further evidence, because a manual review does not depend on IT
+  > The review is IT-dependent: the credit manager can follow up only on customers the report lists. Treating it as purely manual ignores the report it relies on.
+- An inquiry of the IT manager about how the report is produced
+  > Inquiry helps the auditor understand the report, but inquiry alone does not show that the report is complete and accurate.
+- A test of every weekly review, because manual controls cannot be sampled
+  > Manual controls are routinely tested by sampling occurrences across the period. Testing all 52 reviews is not required, and it would still not address the report.
+- [o] Evidence that the report it uses is complete and accurate
+  > A review is only as good as its report. If the report leaves out some over-limit customers, the review controls nothing about them, so the auditor tests the report's logic and parameters and the general IT controls behind it.
+
+Many manual controls are IT-dependent: the person performing them works from a system report. When the auditor relies on such a control, it needs evidence that the information the control uses is complete and accurate, for example by testing the report's logic and parameters, agreeing its totals to the ledger, and testing the general IT controls over the application that produces it.
+
+</MultipleChoice>
 
 ---
 
@@ -193,7 +244,7 @@ A control is effectively designed if, operated as prescribed by people with the 
 2. **Coverage.** Does it reach every customer, location, transaction type, and system, including unusual transactions?
 3. **Precision.** Would it catch a misstatement that matters? A review that investigates only variances over \$500,000 will not reliably find a \$300,000 error.
 4. **Timing.** Does it operate early and often enough for errors to be corrected before they reach the statements?
-5. **Performer.** Does the person have the authority, competence, and independence it needs? A control performed by someone with incompatible duties is not effectively designed.
+5. **Performer.** Is the control assigned to someone independent of the work it checks? A control performed by someone with incompatible duties is not effectively designed. (Whether the person who actually performs it has the necessary authority and competence is a question of operation, as described below.)
 6. **Information.** Is the information it uses complete and accurate? For an automated control, do ITGCs protect its logic and settings?
 7. **Follow-up.** Are exceptions investigated and resolved, with evidence that they were?
 
@@ -203,6 +254,23 @@ A "no" to any of these is a **design deficiency**: a necessary control is missin
 
 A control is implemented, or placed in operation, if it exists and the entity is using it. The auditor corroborates inquiry with at least one other procedure applied to a current transaction: inspecting the evidence of performance, observing the control, or reperforming it. Watch for the gap between paper and practice. A policy manual or job description shows that a control was designed, not that anyone performs it. Even signatures can mislead, because a reviewer who initials a reconciliation without reading it leaves the same mark as one who reads every line; probing questions about how the work is done expose the difference.
 
+<MultipleChoice>
+
+Polar Inc., a nonissuer, requires its controller to approve every manual journal entry over \$25,000 in the ERP system before it posts. Polar's policy manual describes the control, and the controller says she reviews the support for each entry before approving it. Which additional procedure would best allow Polar's auditor to conclude that the control has been implemented?
+
+- Asking the assistant controller whether the controller approves the entries
+  > This is more inquiry. Asking a second person does not corroborate the first, and inquiry alone never establishes that a control is implemented.
+- Obtaining management's written representation that the controller approved every entry
+  > A written representation is a form of inquiry, not corroborating evidence. Representations complement other evidence; they never substitute for it.
+- [o] Inspecting a recent entry over \$25,000 for the controller's approval before posting
+  > Inspecting evidence of performance on a current transaction corroborates the inquiry and shows that the control exists and is being used, which is what implementation means.
+- Rereading the policy manual to confirm that the \$25,000 threshold is appropriate
+  > The manual shows how the control was designed, not that anyone performs it. Judging the threshold is part of evaluating design, not implementation.
+
+AU-C 315 requires the auditor to determine whether each identified control has been implemented by performing procedures in addition to inquiry. One current transaction is usually enough: inspecting evidence that the control was performed, observing it, or reperforming it, as in a walkthrough. That shows the control is in place; it does not show that it operated effectively all year, which takes a test of controls across the period.
+
+</MultipleChoice>
+
 ### Documenting the Conclusion {/* #documenting-the-conclusion */}
 
 AU-C 315 requires the auditor to document its evaluation of design and its determination of implementation for each identified control. A good conclusion names the control and the risk and assertion it addresses, states the procedures and documents examined, gives the result and the conclusion on design and on implementation, and says what it means for the audit plan. For control C4 in the Bear Co. case below:
@@ -211,7 +279,7 @@ AU-C 315 requires the auditor to document its evaluation of design and its deter
 
 ### When the Answer Is No {/* #when-the-answer-is-no */}
 
-A design gap is a **deficiency in design**; a properly designed control that is not being performed is a **deficiency in operation**. Either way, the auditor:
+A design gap is a **deficiency in design**. A **deficiency in operation** is a properly designed control that does not operate as designed, or one performed by someone who lacks the authority or competence to perform it effectively (AU-C 265). Either way, the auditor:
 
 1. **Does not rely on or test the control.** Control risk for the affected assertions is at the maximum (see [Risk Assessment Procedures](../audit-planning-and-risk-assessment/risk-assessment-procedures.md#control-risk)).
 2. **Looks for other controls** that address the same risk, and evaluates their design and implementation.
@@ -220,6 +288,23 @@ A design gap is a **deficiency in design**; a properly designed control that is 
 5. **Evaluates severity**, alone and in combination with other deficiencies affecting the same assertions, and communicates significant deficiencies and material weaknesses in writing to those charged with governance ([Misstatements and Internal Control Deficiencies](../completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies.md#evaluating-severity)).
 
 In an integrated audit of an issuer, AS 2201 also requires tests of operating effectiveness for controls over all relevant assertions, and a material weakness that exists at year-end leads to an adverse opinion on internal control over financial reporting. A control that management fixes before year-end can support that opinion if it operates long enough to be tested, but the financial statement audit still has to deal with the months when it was missing ([Reporting on Internal Control](../completing-the-audit-and-reporting/reporting-on-internal-control.md#the-top-down-risk-based-approach)).
+
+<MultipleChoice>
+
+During walkthroughs at Sloth Security, the auditor makes the following findings. Which finding is a deficiency in design rather than a deficiency in operation?
+
+- The warehouse manager skipped the monthly comparison of counts to records in two months
+  > The comparison is properly designed; it was not performed as designed in two months. That is a deficiency in operation.
+- [o] The cash receipts clerk also reconciles the bank account, and no one reviews it
+  > Even performed perfectly, a reconciliation by the person who records the receipts is not independent: the clerk could hide a diversion of cash in it. The control would not meet its objective as designed.
+- The sales manager approves credit memos by initialing them without reading the support
+  > Approval of credit memos is a sound design. Signing without reviewing means the control is not operating as designed, a deficiency in operation.
+- The ERP's duplicate-invoice check was switched off for a week during a system upgrade
+  > The check is properly designed but did not operate for a week. That is a deficiency in operation, and the auditor would look at the invoices processed that week.
+
+A deficiency in design exists when a necessary control is missing or an existing control would not meet its objective even if it operated exactly as designed. A deficiency in operation exists when a properly designed control does not operate as designed, or when the person performing it lacks the authority or competence to do it effectively. Giving a reconciliation to someone with incompatible duties fails the design test, so the clerk's reconciliation is a design deficiency whatever the quality of the work.
+
+</MultipleChoice>
 
 ---
 

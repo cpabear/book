@@ -17,6 +17,23 @@ Two further requirements apply in every audit:
 - **The financial statement closing process.** The auditor agrees or reconciles the financial statements, including the disclosures, to the underlying accounting records, and examines material journal entries and other adjustments made in preparing the statements.
 - **Significant risks.** The auditor performs substantive procedures that respond specifically to each significant risk. If the response to a significant risk consists only of substantive procedures, it must include **tests of details**; substantive analytical procedures alone are not enough. PCAOB AS 2301 goes further: the response to every significant risk includes tests of details, even when the auditor also tests controls.
 
+<MultipleChoice>
+
+Grizzly Inc. is an issuer. Its auditor identified a significant risk of material misstatement related to the existence of inventory held at third-party warehouses. The auditor tested Grizzly's controls over that inventory and found them operating effectively. Which substantive procedures do PCAOB standards require for this risk?
+
+- None, because the controls over the risk operated effectively
+  > Substantive procedures are required for each relevant assertion of each significant account, however effective the controls. Effective controls reduce substantive work; they never eliminate it.
+- Substantive analytical procedures alone, since the controls were tested
+  > Under AICPA standards, tests of details are required for a significant risk only when the response consists solely of substantive procedures, so a nonissuer's auditor who tests controls has more latitude. AS 2301 has no such exception.
+- [o] Tests of details that respond specifically to the risk
+  > AS 2301 requires substantive procedures, including tests of details, that are specifically responsive to each significant risk, whether or not the auditor also tests controls.
+- Tests of details only if the control tests had found deviations
+  > Tests of details are not just a fallback for failed controls. For a significant risk, PCAOB standards require them even when the controls work.
+
+Both sets of standards require substantive procedures that respond specifically to each significant risk. AU-C 330 adds that if the response consists only of substantive procedures, those procedures must include tests of details. AS 2301 goes further: for an issuer, the response to every significant risk includes tests of details, even when the auditor relies on controls. For inventory at third-party warehouses, that could mean confirming quantities with the warehouses or observing counts there.
+
+</MultipleChoice>
+
 ---
 
 ## Two Kinds of Substantive Procedures {/* #two-kinds-of-substantive-procedures */}

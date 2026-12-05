@@ -101,6 +101,23 @@ Sloth Security sells alarm monitoring under monthly contracts. The auditor plans
 
 Notice that management's explanation did not end the work. The auditor corroborated it and then refined the expectation.
 
+<MultipleChoice>
+
+As a substantive analytical procedure, the auditor of Panda Industries develops an expectation of interest expense for Year 2. Panda had \$5,000,000 of 6% notes payable outstanding all year, and on April 1, Year 2, it borrowed another \$2,000,000 on an 8% note. No interest was capitalized. The auditor agreed both notes' principal amounts and rates to confirmations from the lenders. Recorded interest expense is \$436,000, and the auditor will investigate any difference over \$12,000. What is the auditor's expectation of interest expense for Year 2?
+
+- \$340,000
+  > This includes only three months of interest on the new note, as if it ran from January through March. The note was outstanding from April 1 to December 31, nine months.
+- \$390,000
+  > This applies the 6% rate to the new note. The new note bears 8%, and the lender confirmed that rate.
+- [o] \$420,000
+  > Interest on the original notes is \$5,000,000 × 6% = \$300,000, and on the new note \$2,000,000 × 8% × 9/12 = \$120,000.
+- \$460,000
+  > This charges a full year of interest on the new note. It was borrowed on April 1, so only nine months of interest accrued in Year 2.
+
+Expected interest expense is \$300,000 + \$120,000 = \$420,000, built from data the auditor has tested (the confirmed principal amounts and rates). Recorded interest expense of \$436,000 exceeds the expectation by \$16,000, more than the \$12,000 threshold, so the auditor asks management for an explanation, corroborates it with evidence such as the loan documents, and performs other procedures if it cannot be corroborated. A difference that remains unexplained is treated as a potential misstatement.
+
+</MultipleChoice>
+
 ---
 
 ## The Overall Review Near the End of the Audit {/* #the-overall-review-near-the-end-of-the-audit */}

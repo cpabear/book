@@ -74,6 +74,23 @@ Evidence is **reliable** when it can be trusted. SAS 142 directs the auditor to 
 
 The auditor is not expected to be an expert in authenticating documents and is not required to authenticate them. But if conditions suggest a document may not be authentic, or that its terms were modified without disclosure, the auditor must investigate further.
 
+<MultipleChoice>
+
+During the year, Kodiak Partners borrowed \$800,000 from a bank on a three-year note. Which of the following would ordinarily provide the most reliable evidence of the note's balance and terms at year-end?
+
+- A copy of the signed note agreement kept in Kodiak's legal files
+  > A signed agreement is useful evidence of the original terms, but it is a copy held by the entity and says nothing about payments or changes since signing.
+- The controller's oral explanation of the balance and the terms
+  > Oral evidence is less reliable than documentary evidence, and inquiry alone rarely provides sufficient appropriate evidence.
+- The amortization schedule prepared by Kodiak's treasury staff
+  > The schedule is generated inside the entity, so its reliability depends on Kodiak's controls and on the inputs the staff used.
+- [o] A confirmation sent by the bank directly to the auditor
+  > A confirmation comes from a source independent of Kodiak, is documentary, and reaches the auditor directly, so management has no chance to alter it.
+
+Evidence is generally more reliable when it comes from an independent source outside the entity, when the auditor obtains it directly, when it is documentary rather than oral, and when it is an original rather than a copy. The bank's confirmation has all four features. Each generalization has exceptions: information from an outside source is less reliable if the source is not knowledgeable or is not independent of the entity.
+
+</MultipleChoice>
+
 ### Evaluating Evidence With Skepticism {/* #evaluating-evidence-with-skepticism */}
 
 The auditor evaluates evidence **whether it corroborates or contradicts** management's assertions. It is easy to stop looking once evidence supports the expected answer; the standards require the auditor to consider contradictory evidence too. When evidence from one source is inconsistent with evidence from another, or the auditor doubts the reliability of information, the auditor determines what additional or modified procedures are needed to resolve the matter and considers the effect on the rest of the audit.
@@ -122,3 +139,20 @@ The direction in which the auditor tests determines which assertion the test add
 The sample must be drawn from the right population. To test **existence or occurrence**, select from the **recorded** items and vouch them to support. To test **completeness**, select from an independent source of **what actually happened** (shipping documents, receiving reports) and trace forward to the records. Selecting from the ledger can never reveal an item that is missing from the ledger.
 
 :::
+
+<MultipleChoice>
+
+The auditor of Bear Co. wants evidence that all goods Bear received in the last two weeks of the year were recorded as purchases and accounts payable. Which procedure would best achieve this objective?
+
+- [o] Select receiving reports from those weeks and trace them to the purchases journal
+  > Receiving reports record what actually arrived. Tracing them forward shows whether each receipt reached the records, which tests completeness.
+- Select purchases recorded in those weeks and vouch them to receiving reports
+  > Vouching starts from the records, so it tests whether recorded purchases occurred. A receipt that was never recorded cannot be selected this way.
+- Foot the purchases journal for those weeks and agree it to the general ledger
+  > Footing and agreeing tests the accuracy of totals and posting. It cannot reveal a purchase that is missing from the journal.
+- Recompute the extensions and totals on the vendor invoices recorded in those weeks
+  > Recomputing invoices tests the accuracy of recorded amounts, not whether all receipts were recorded.
+
+The direction of testing determines the assertion tested. To test completeness, the auditor starts from an independent record of what happened, such as receiving reports or shipping documents, and traces forward to the accounting records. To test existence or occurrence, the auditor starts from the recorded items and vouches back to support. Selecting from the journal can never reveal an item that is missing from it.
+
+</MultipleChoice>

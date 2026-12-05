@@ -47,9 +47,26 @@ When internal auditors provide **direct assistance**, the external auditor direc
 - The external auditor evaluates each internal auditor's objectivity and competence, and cannot use an internal auditor who faces significant threats to objectivity or lacks the competence for the work.
 
 - The entity must agree in writing that the internal auditors may follow the external auditor's instructions without interference, and the internal auditors must agree in writing to keep the audit matters confidential and to report any threat to their objectivity.
-- Internal auditors may **not** be used to perform procedures that involve significant judgments, that relate to higher assessed risks where more than limited judgment is required, that relate to work they were involved in, or that relate to the external auditor's decisions about using the internal audit function.
+- Internal auditors may **not** be used to perform procedures that involve significant judgments, that relate to higher assessed risks where more than limited judgment is required, that relate to work they were involved in and that the internal audit function has reported or will report to management or those charged with governance, or that relate to the external auditor's decisions about using the internal audit function.
 
 PCAOB standards also permit direct assistance. Under AS 2605, the auditor assesses the competence and objectivity of the internal auditors and supervises, reviews, evaluates, and tests their work.
+
+<MultipleChoice>
+
+Bear Co.'s internal auditors will provide direct assistance to Honeycomb & Hollow LLP in its audit of Bear Co., a nonissuer. Honeycomb has evaluated each internal auditor's objectivity and competence and obtained the required written agreements. Which task may Honeycomb assign to them?
+
+- [o] Vouching a sample of routine disbursements, selected by Honeycomb, to invoices
+  > Vouching routine items that Honeycomb selected involves little judgment and no higher-risk area, so it is the kind of work direct assistance is for, under Honeycomb's direction, supervision, and review.
+- Evaluating the reasonableness of the assumptions behind the warranty reserve
+  > Evaluating an estimate's key assumptions involves significant judgment, usually in a higher-risk area, which AU-C 610 keeps away from internal auditors providing direct assistance.
+- Testing purchasing controls that internal audit reviewed and reported on this year
+  > Internal auditors may not perform procedures on work they were involved in and that internal audit has reported, or will report, to management or those charged with governance.
+- Deciding which of the internal audit function's reports the audit can rely on
+  > Decisions about using the internal audit function's work belong to the external auditor, and AU-C 610 bars internal auditors from performing procedures related to them.
+
+Under AU-C 610, internal auditors providing direct assistance work under the external auditor's direction, supervision, and review. They may not perform procedures that involve significant judgments, that relate to higher assessed risks where more than limited judgment is required, that relate to work they were involved in and that internal audit has reported or will report, or that relate to the external auditor's decisions about using internal audit. Routine procedures on items the external auditor selects are what remains.
+
+</MultipleChoice>
 
 ---
 
@@ -106,6 +123,23 @@ When the group engagement partner is involved in a component auditor's work, the
 **Example:** Cub Entertainment's group audit includes a foreign subsidiary, Polar Studios. The group engagement partner uses a component auditor in that country, who becomes part of the engagement team. The partner evaluates the firm's competence and independence, sets component performance materiality below group performance materiality, sends written instructions, and reviews the component auditor's key workpapers. Cub's domestic distribution subsidiary is audited by a different firm, which issues its own audit report on the subsidiary. The partner confirms that the conditions for making reference are met and decides to make reference. That firm is a referred-to auditor: it is not on the engagement team, and the group report refers to its audit.
 
 **Issuer audits** follow PCAOB standards. AS 1201 governs the lead auditor's supervision of other auditors who participate in the audit, and AS 1206 permits **dividing responsibility** by making reference to the audit of another accounting firm. Both apply to audits of fiscal years ending on or after December 15, 2024.
+
+<MultipleChoice>
+
+The group financial statements of Panda Industries, a nonissuer, include a subsidiary in Canada. Panda's group engagement partner uses a Canadian firm as a component auditor to perform audit work on the subsidiary for the group audit. The partner evaluates the firm's competence and independence, sends it written instructions, and reviews its key workpapers. How should the auditor's report on Panda's group financial statements refer to the Canadian firm?
+
+- It states that another auditor audited the subsidiary and gives the subsidiary's share of the group
+  > That is making reference, which is available only for a referred-to auditor that has audited the component's financial statements and is not on the engagement team.
+- It names the Canadian firm, provided the firm gives its permission
+  > A firm is named only when the group auditor makes reference to its audit, with its permission, and its report is presented too. A component auditor on the engagement team is not named.
+- [o] It makes no reference to the Canadian firm or its work
+  > The component auditor is a member of the engagement team, directed, supervised, and reviewed by the group engagement partner, who takes full responsibility for the opinion.
+- It describes the Canadian firm's work in an other-matter paragraph
+  > An other-matter paragraph is not a way to credit or share responsibility with a member of the engagement team. The report says nothing about the component auditor.
+
+Under AU-C 600 as revised by SAS 149, a component auditor performs work on a component for the group audit and is part of the engagement team, so the report does not mention it and the group engagement partner is fully responsible. The only way to divide responsibility is to make reference to a referred-to auditor, a firm outside the engagement team that has issued its own audit report on the component's financial statements, and only when the conditions for making reference are met.
+
+</MultipleChoice>
 
 ---
 

@@ -94,6 +94,23 @@ Under **AICPA standards (AU-C 330)**, the auditor may use evidence about operati
 
 Under **PCAOB standards**, there is no three-year rotation. The auditor obtains evidence each year about the controls it relies on, although knowledge from prior audits can reduce the amount of testing needed.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Bear Co., a nonissuer. In the Year 2 audit, it tested four controls and found them operating effectively. In the Year 3 audit, it plans to rely on the same four controls, and inquiry combined with inspection shows that none of them has changed. The only significant risk identified in Year 3 is improper recognition of revenue on bill-and-hold sales. Which control must Honeycomb test in the Year 3 audit?
+
+- The approval of purchase orders over \$5,000 by a department manager
+  > This control has not changed, was tested in the prior audit, and does not address a significant risk, so Honeycomb may use the Year 2 evidence this year.
+- The monthly reconciliation of the payables subledger to the general ledger
+  > This control is unchanged, was tested last year, and does not address a significant risk, so the Year 2 evidence may be used.
+- The ERP's automated three-way match of orders, receipts, and invoices
+  > This control is unchanged and was tested last year, so the Year 2 evidence may be used, as for any other control that does not address a significant risk.
+- [o] The controller's review of each bill-and-hold sale before it is recorded
+  > This control addresses the significant risk. AU-C 330 does not allow reliance on prior-audit evidence for such a control, so Honeycomb must test it in the current audit.
+
+Under AU-C 330, the auditor may use evidence about operating effectiveness from a prior audit if inquiry combined with observation or inspection shows that the control has not changed. Unchanged controls must still be tested at least once in every third audit, and some controls should be tested in each audit. Controls that mitigate a significant risk must be tested in the current period. In an issuer audit, PCAOB standards have no rotation: the auditor obtains evidence each year about the controls it relies on.
+
+</MultipleChoice>
+
 ---
 
 ## Using the Results: Control Risk and Substantive Testing {/* #using-the-results-control-risk-and-substantive-testing */}

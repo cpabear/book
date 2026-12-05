@@ -78,6 +78,23 @@ Totals can agree even when individual records are missing and offset by others, 
 
 **Example:** Grizzly Inc. issues prenumbered invoices numbered 10001 through 10847. The extract should contain all 847. If invoices 10512 through 10519 are missing, the gap could mean unrecorded sales, voided invoices that were not documented, or an extraction error, and the auditor investigates.
 
+<MultipleChoice>
+
+Sloth Security's billing system issues prenumbered invoices. For a revenue analytic, the auditor obtains an extract of the year's 9,600 invoices, and the extract's dollar total agrees to sales revenue in the general ledger. The auditor is concerned that some invoices issued during the year are missing from both the extract and the ledger. Which procedure would best address this concern?
+
+- Agreeing a sample of invoices in the extract to shipping documents and contracts
+  > This tests the accuracy and occurrence of invoices that are in the extract. An invoice missing from the extract can never be selected.
+- [o] Scanning the invoice numbers in the extract for gaps and duplicates
+  > Prenumbered documents make omissions visible. A gap in the sequence points to an invoice that is missing, voided, or deleted, and the auditor investigates each one.
+- Reperforming the footing of the extract and agreeing it to the ledger again
+  > The totals already agree. When the same invoices are missing from both the extract and the ledger, the totals still agree, so repeating the comparison adds nothing.
+- Sorting the extract for invoices with unusual amounts, dates, or customers
+  > Looking for outliers can find suspicious recorded items, but it cannot reveal invoices that are not in the extract at all.
+
+Agreeing an extract's total to the general ledger shows that the extraction did not drop or add records relative to the ledger. It cannot show that the ledger itself is complete. Finer completeness tests look for items missing from both: sequence gap analysis of prenumbered documents, record counts compared with the source system's log, and cross-referencing to an independent population such as shipping records.
+
+</MultipleChoice>
+
 ---
 
 ## IT General Controls Over Data-Generating Systems {/* #it-general-controls-over-data-generating-systems */}
@@ -135,6 +152,23 @@ Typical procedures for technology-generated information are:
 If the auditor tests the controls over the tool and finds them effective, the auditor can test fewer contracts directly. If the auditor cannot get comfortable, for example because the tool's output cannot be explained or agreed to the contracts, the auditor does not rely on the schedule and instead obtains the evidence another way, such as testing the leases directly from the contracts.
 
 The same thinking applies to the audit team's own tools: evidence produced by the firm's software, including AI tools the firm has approved, is only as reliable as the data it used and the team's understanding of how it works. The team checks a tool's output against source documents before relying on it, just as it would review a staff member's work.
+
+<MultipleChoice>
+
+Cub Entertainment uses a generative AI tool to read its customer contracts and produce a schedule of contract terms that management uses to measure revenue. The auditor obtains the schedule directly from the tool's run log and compares it with the schedule management gave the audit team. Which attribute of reliability does this procedure mainly address?
+
+- Accuracy
+  > Accuracy asks whether the terms match the contracts. The auditor tests it by agreeing a sample of extracted terms to the signed contracts, which this comparison does not do.
+- Completeness
+  > Completeness asks whether every contract was processed. The auditor tests it by agreeing the number of contracts processed to the contract repository and the tool's error log.
+- [o] Authenticity
+  > Comparing management's copy with the output taken straight from the tool shows whether anyone changed the schedule after the tool produced it, that is, whether the data are what they claim to be.
+- Susceptibility to management bias
+  > Bias concerns how management shaped the output through prompts, settings, and overrides. The auditor addresses it by reading the prompts and settings and reviewing the overrides.
+
+Each attribute calls for its own procedure. For an AI-generated schedule, the auditor agrees a sample of terms to the contracts (accuracy), reconciles the contracts processed to the repository (completeness), compares the schedule received with the tool's own output and checks that the tool read executed contracts (authenticity), and reviews the prompts, settings, and overrides (susceptibility to management bias).
+
+</MultipleChoice>
 
 ---
 

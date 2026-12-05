@@ -79,11 +79,30 @@ Application controls operate at the transaction level and are usually grouped by
 | **Completeness check** | Requires all mandatory fields before a transaction is accepted |
 | **Batch totals** | Compare record counts, dollar totals, or hash totals of a batch before and after entry |
 
+The checks complement each other. A validity check accepts any value on the approved list, so it cannot catch a customer number keyed with two digits swapped if the result happens to be another customer's number. A check digit can: it is computed from the other digits and stored as part of each number, and a swap leaves digits that no longer fit the formula.
+
 **Processing controls** make sure transactions are processed completely and accurately once entered, for example through run-to-run totals, sequence checks that flag missing or duplicate document numbers, and automated calculations of amounts such as sales tax or discounts.
 
 **Output controls** make sure results are complete and accurate and reach only authorized people, for example by reconciling output totals to input totals, restricting the distribution of sensitive reports, and having management review exception reports.
 
 **Example:** Honey Entertainment's billing system accepts an invoice only if it has a valid customer number (validity check), an amount between \$1 and \$1,000,000 (range check), and a due date (completeness check). Rejected invoices go to an exception report that the billing supervisor reviews and clears daily.
+
+<MultipleChoice>
+
+A clerk at Bear Co. keyed an \$8,400 order for customer account 40271 as account 40217. Account 40217 belongs to another active customer, so the order was billed to the wrong customer's account. Which input control would most likely have prevented this error?
+
+- [o] Check digit
+  > A check digit is computed from the other digits and stored as part of each account number. Swapping two digits produces a number that no longer fits the formula, so the system would have rejected the entry even though 40217 is a real customer.
+- Completeness check
+  > A completeness check rejects a transaction with a required field left blank. The account number field was filled in, just with the wrong number.
+- Limit check
+  > A limit or range check rejects amounts outside set bounds. The error was in the account number, and an \$8,400 order is an ordinary amount.
+- Validity check
+  > A validity check accepts any number on the approved customer list. Account 40217 is on that list, so the transposed number passes.
+
+Transposition errors in identification numbers are what a check digit is designed to catch. A validity check is still useful, because it stops numbers that belong to no customer, but it cannot tell one valid number from another. That is why systems with large customer or vendor files often use both.
+
+</MultipleChoice>
 
 ---
 
@@ -143,3 +162,20 @@ When IT controls are effective, the auditor can use a **combined approach**: tes
 A weakness in a GITC is **pervasive** within the applications it covers. If program change controls over the ERP system are ineffective, every automated control and every system-generated report in that system is in question, not just one control.
 
 :::
+
+<MultipleChoice>
+
+During risk assessment for Polar Inc., a nonissuer, the auditor learns that programmers can move their own changes to the ERP system into production without testing or approval, and no one reviews the change log. Polar's access and IT operations controls are effectively designed and implemented. The auditor had planned to rely on two automated controls in the ERP system, the three-way match and an edit check that rejects duplicate vendor invoices, by testing each one once. What is the most likely effect on the audit?
+
+- Each automated control can still be tested once, because the access and operations controls are effective
+  > A single test of an automated control covers the whole period only if program change controls show that its logic stayed the same. Effective access and operations controls do not fill that gap.
+- Only programs that were changed during the year are affected, so extra work is limited to those changes
+  > With no review of the change log, the auditor cannot even rely on the log to show which programs changed. A program change weakness is pervasive within the application.
+- The auditor must modify the opinion, because the deficiency limits the scope of the audit
+  > A control deficiency is not a scope limitation. The auditor can still obtain sufficient evidence by testing more extensively or substantively, so the opinion is not modified for this reason.
+- [o] Neither automated control can be relied on from a single test, so more substantive work is likely
+  > Without effective program change controls, no one can be sure the matching logic and the edit check worked the same way all year, so one test no longer covers the period.
+
+Automated controls perform consistently only if their programs cannot be changed without authorization. A weakness in program change controls therefore undermines every automated control and system-generated report in the affected application, not just one. The auditor either obtains other evidence that the controls operated throughout the period or, more often, moves toward a substantive approach, and evaluates the weakness as a control deficiency.
+
+</MultipleChoice>

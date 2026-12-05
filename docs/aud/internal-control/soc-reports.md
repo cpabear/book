@@ -51,6 +51,23 @@ SOC 1 and SOC 2 reports come in two types.
 
 A **Type 1** report alone cannot support reliance on controls, because it says nothing about whether they operated. To rely on controls at the service organization, the user auditor needs a **Type 2** report covering an appropriate period, or must perform other tests of those controls.
 
+<MultipleChoice>
+
+Grizzly Inc., whose year ends December 31, outsources payroll processing to a service organization. Payroll is a significant class of transactions, and Grizzly's auditor plans to assess control risk for payroll below the maximum by relying on controls at the service organization. Which report would best support that assessment?
+
+- A SOC 1 Type 1 report on the controls as of September 30
+  > A Type 1 report covers the description and the suitability of the design at a point in time. With no tests of operating effectiveness, it cannot support reliance.
+- [o] A SOC 1 Type 2 report for January 1 through September 30
+  > A SOC 1 report addresses controls relevant to user entities' financial reporting, and a Type 2 report includes the service auditor's tests of operating effectiveness over a period. The auditor still covers October through December, for example with a bridge letter and procedures at Grizzly.
+- A SOC 2 Type 2 report on security and availability for the year
+  > A SOC 2 report addresses the Trust Services Criteria, not financial reporting assertions, so it cannot substitute for a SOC 1 report even though it includes tests.
+- A SOC 3 report on security posted on the provider's website
+  > A SOC 3 report is a short general-use report on the Trust Services Criteria, with no description of the tests and results.
+
+To rely on controls at a service organization, the user auditor needs evidence that they operated effectively. A SOC 1 Type 2 report provides that evidence for the controls and period it covers, provided the auditor is satisfied with the service auditor's competence and independence and the controls address Grizzly's relevant assertions. The auditor also tests any complementary user entity controls it relies on and obtains evidence about the months the report does not cover.
+
+</MultipleChoice>
+
 ---
 
 ## Using a SOC 1 Report {/* #using-a-soc-1-report */}
@@ -68,7 +85,7 @@ The user auditor also asks user entity management whether the service organizati
 
 If no suitable report is available, the user auditor can obtain evidence in other ways: by performing procedures at the service organization, by having another auditor perform them, or by performing more substantive procedures on the records the user entity keeps.
 
-**Example:** Polar Inc. uses a cloud-hosted accounting platform. The service organization provides a SOC 1 Type 2 report covering January 1 through September 30, 20X4, with no deviations in the controls relevant to Polar Inc. Because Polar Inc.'s year ends December 31, the auditor obtains a bridge letter from the service organization stating that there were no significant changes to its controls in the fourth quarter, tests Polar Inc.'s own reconciliations of the platform's output for those months, and then relies on the report for the controls it covers.
+**Example:** Polar Inc. uses a cloud-hosted accounting platform. The service organization provides a SOC 1 Type 2 report covering January 1 through September 30, Year 1, with no deviations in the controls relevant to Polar Inc. Because Polar Inc.'s year ends December 31, the auditor obtains a bridge letter from the service organization stating that there were no significant changes to its controls in the fourth quarter, tests Polar Inc.'s own reconciliations of the platform's output for those months, and then relies on the report for the controls it covers.
 
 The SOC report is evidence, not a substitute for judgment. The user auditor decides how much it supports and remains fully responsible for the conclusion.
 
@@ -100,6 +117,23 @@ A service organization may itself outsource part of its work to a **subservice o
 Under the carve-out method, the description also identifies **complementary subservice organization controls**: the controls the service organization assumes the subservice organization performs.
 
 **Example:** Honey Entertainment uses a benefits administrator that relies on a subservice organization to process health claims. The administrator's SOC 1 report uses the carve-out method. If the claims processing is significant to Honey Entertainment's financial statements, its auditor obtains the subservice organization's SOC 1 report or performs other procedures to address those controls.
+
+<MultipleChoice>
+
+Kodiak Partners uses a payroll processor whose SOC 1 Type 2 report covers its payroll calculation controls. The processor runs its system in a data center operated by another company, and its report uses the carve-out method for the data center. The data center's controls over access to the payroll system are relevant to Kodiak's audit. How should Kodiak's auditor obtain evidence about those controls?
+
+- From the processor's report, because its service auditor tested the data center's controls
+  > That describes the inclusive method. Under the carve-out method, the data center's controls are excluded from the description and from the service auditor's tests.
+- From testing the complementary user entity controls described in the processor's report
+  > Complementary user entity controls are controls Kodiak itself must perform. They complement the processor's controls but say nothing about the data center's.
+- [o] From another source, such as the data center's own SOC 1 report or other procedures
+  > The carve-out method leaves the subservice organization's controls outside the report, so the user auditor looks elsewhere for evidence about them when they are relevant.
+- From an inquiry of the processor's management about the data center's controls
+  > Inquiry of the processor's management alone does not show that controls at another company were designed and operated effectively.
+
+A service organization's report handles a subservice organization in one of two ways. The inclusive method brings the subservice organization's relevant controls into the description and the tests; the carve-out method leaves them out and lists the complementary subservice organization controls the service organization assumes. Under the carve-out method, the user auditor obtains evidence about relevant subservice controls from another source, such as the subservice organization's own SOC 1 report or procedures performed there.
+
+</MultipleChoice>
 
 ---
 

@@ -65,6 +65,23 @@ The type of data determines which analyses make sense:
 
 Data are also **discrete** or **continuous**. Discrete data take countable values, such as the number of invoices or employees. Continuous data can take any value in a range, such as weight or elapsed time. Averaging a nominal field such as vendor ID produces a number with no meaning, so matching the analysis to the scale matters.
 
+<MultipleChoice>
+
+The auditor of Polar Inc. imports Polar's customer master file into an analytics tool. Which of the following fields is measured on an ordinal scale?
+
+- Customer account number assigned by the ERP system
+  > An account number is a label. Its digits identify the customer but have no order or size that means anything, so it is nominal.
+- [o] Credit risk tier (low, medium, high)
+  > The tiers have a meaningful order, but the gaps between them are not equal or measurable, which is what defines an ordinal scale.
+- Date the customer's account was opened
+  > Dates are ordered with equal gaps, so the days between two dates are meaningful, but there is no true zero. That makes them interval data.
+- Balance owed in dollars at year-end
+  > Dollar amounts have equal gaps and a true zero, so ratios such as one balance being twice another are meaningful. That is a ratio scale.
+
+Nominal data are labels (account numbers), ordinal data are ordered categories (risk tiers, credit ratings), interval data have equal gaps but no true zero (calendar dates), and ratio data have a true zero (dollar amounts, quantities). The scale limits the analysis: the auditor can rank customers by risk tier or find the median tier, but averaging the tiers or the account numbers produces a meaningless number.
+
+</MultipleChoice>
+
 ### Requesting Data {/* #requesting-data */}
 
 A good **data extraction request** is specific. It identifies the source system and tables, the fields (attributes) needed and their data types, the period covered, the file format, and the control totals (record counts and dollar totals) that should accompany the file so the auditor can check that the extraction is complete. A data dictionary describing each field helps the auditor interpret the data correctly.
@@ -97,6 +114,23 @@ Most ADAs use **structured data**, which fits predefined rows and fields: genera
 | **Prescriptive** | What should we do about it? | Using risk scores by customer segment to decide where Kodiak Partners' revenue testing should concentrate |
 
 Most audit analytics in use today are descriptive or diagnostic. Be ready to classify a described procedure into the right category.
+
+<MultipleChoice>
+
+Grizzly Inc.'s gross margin fell from 38% to 32% this year. To find out why, the audit team breaks the decline down by product line, region, and month, and finds that it came almost entirely from one region, where a large customer began receiving volume rebates. Which category of data analytics did the team use?
+
+- [o] Diagnostic
+  > Drilling into the decline by product line, region, and month to find its cause answers "Why did it happen?", the question diagnostic analytics address.
+- Descriptive
+  > Descriptive analytics summarize what happened, such as reporting the drop from 38% to 32%. The team went further and found the cause.
+- Predictive
+  > Predictive analytics estimate what is likely to happen, such as forecasting next year's margin. The team analyzed a change that had already occurred.
+- Prescriptive
+  > Prescriptive analytics recommend what to do, such as where to concentrate testing. The team's work identified a cause, not a course of action.
+
+Descriptive analytics answer what happened, diagnostic analytics why it happened, predictive analytics what is likely to happen, and prescriptive analytics what to do about it. Here the team started from a known change and drilled into the data to explain it. The finding then shapes the audit: the team would test how the rebates were recorded and whether the liability for rebates owed at year-end is complete.
+
+</MultipleChoice>
 
 ---
 
