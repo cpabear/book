@@ -10,7 +10,8 @@
 // 3. Lints each question: four choices, amounts in ascending order, the
 //    answer not the longest text choice, no calendar years outside REG and
 //    TCP, no unescaped dollar signs, untagged journal lines, or references to
-//    "choice A". Also flags the characters the AI Agent Policy bans.
+//    "choice A". Also flags the characters the AI Agent Policy bans, and a
+//    question that does not close its section or makes a run of three.
 // 4. Prints each chapter's question count and where the answers sit (A-D).
 //
 // It needs a Node.js that runs TypeScript directly (22.18 or later), because
@@ -106,6 +107,7 @@ for (const file of files(args.length ? args : [join(ROOT, "docs")])) {
     });
 
   let count = 0;
+  let run = 0;
   for (let i = 0; i < lines.length; i++) {
     if (lines[i].trim() !== "<MultipleChoice>") continue;
     const start = i;
@@ -154,6 +156,20 @@ for (const file of files(args.length ? args : [join(ROOT, "docs")])) {
         report(file, n, "journal line without a type code");
       if (/\bchoice [A-D]\b/.test(line)) report(file, n, 'refers to "choice A-D"; the card shows no letters');
     });
+    // Placement: a question closes its section, so the next line is a
+    // heading, a section break, or the end of the chapter. A long section may
+    // end with two questions in a row, never three.
+    let prev = start - 1;
+    while (prev >= 0 && lines[prev].trim() === "") prev--;
+    if (prev >= 0 && /^#{2,6} /.test(lines[prev]))
+      report(file, at, "question directly under a heading: put it after the text it tests");
+    const inRun = prev >= 0 && lines[prev].trim() === "</MultipleChoice>";
+    run = inRun ? run + 1 : 1;
+    if (run > 2) report(file, at, "three questions in a row: at most two may close a section");
+    let next = end + 1;
+    while (next < lines.length && lines[next].trim() === "") next++;
+    if (next < lines.length && !/^#{2,6} /.test(lines[next]) && lines[next].trim() !== "---" && lines[next].trim() !== "<MultipleChoice>")
+      report(file, at, "question in the middle of a section: put it at the end, before the next heading");
     i = end;
   }
   console.log(`${short}: ${count} question${count === 1 ? "" : "s"}`);
