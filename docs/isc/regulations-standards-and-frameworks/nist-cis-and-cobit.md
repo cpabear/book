@@ -39,13 +39,30 @@ The **NIST Cybersecurity Framework (CSF)**, published by the National Institute 
 | **Respond (RS)** | Actions regarding a detected incident are taken | Incident management, analysis, reporting and communication, mitigation |
 | **Recover (RC)** | Assets and operations affected by an incident are restored | Recovery plan execution, recovery communication |
 
-The functions are meant to operate at the same time and continuously, not in sequence. Govern sits at the center, informing how the organization carries out the other five.
+The functions are meant to operate at the same time and continuously, not in sequence. Govern sits at the center, informing how the organization carries out the other five. Govern also took over activities that CSF 1.1 had placed under Identify, including risk management strategy and **cybersecurity supply chain risk management**: setting the cybersecurity requirements suppliers must meet, assessing suppliers before entering into a relationship, and monitoring them for as long as it lasts.
 
 :::tip[Exam Tip]
 
 **Govern** is new in CSF 2.0; earlier versions had five functions. A simple way to remember the six is **G-I-P-D-R-R**: Govern, Identify, Protect, Detect, Respond, Recover.
 
 :::
+
+<MultipleChoice>
+
+Polar Inc. uses NIST CSF 2.0. Its board sets the cybersecurity requirements that suppliers must meet, and management builds a program that assesses each supplier before Polar signs a contract and monitors the supplier's cybersecurity for as long as the contract lasts. Under CSF 2.0, which Function includes these cybersecurity supply chain risk management activities?
+
+- [o] Govern
+  > CSF 2.0 places cybersecurity supply chain risk management in Govern, alongside organizational context, risk management strategy, roles, policy, and oversight.
+- Identify
+  > CSF 1.1 put supply chain risk management under Identify. CSF 2.0 moved it to the new Govern Function, so this answer reflects the earlier version.
+- Protect
+  > Protect covers safeguards such as access control, awareness and training, and data security. Setting requirements for suppliers and overseeing their risk is a governance activity.
+- Detect
+  > Detect covers finding and analyzing possible attacks, as through continuous monitoring of networks and systems. Monitoring a supplier's cybersecurity over a contract is part of supply chain risk management, which sits in Govern.
+
+CSF 2.0 added Govern as a sixth Function and gathered into it the activities that set direction for the cybersecurity program: organizational context, risk management strategy, roles and responsibilities, policy, oversight, and cybersecurity supply chain risk management. Setting supplier requirements, assessing suppliers before contracting, and monitoring them over the relationship all belong to that last Category.
+
+</MultipleChoice>
 
 ### Tiers {/* #tiers */}
 
@@ -57,6 +74,23 @@ The functions are meant to operate at the same time and continuously, not in seq
 | **4** | Adaptive | Practices adapt based on lessons learned and predictive indicators; continuous improvement |
 
 Tiers describe the maturity of the organization's approach, not a score to maximize; an organization picks the Tier that fits its risks and resources.
+
+<MultipleChoice>
+
+Kodiak Partners' cybersecurity risk management practices are formally approved and expressed as organization-wide policy. Each year, Kodiak reviews and updates them to reflect changes in its business, the threats it faces, and its technology. Its board would like the company to reach the highest Tier within three years. Which NIST CSF 2.0 Tier best describes Kodiak's current practices?
+
+- Tier 1, Partial
+  > Tier 1 describes ad hoc, reactive practices with limited awareness of cybersecurity risk. Kodiak's practices are formal, approved policy.
+- Tier 2, Risk Informed
+  > At Tier 2, practices are approved by management but may not be established as organization-wide policy. Kodiak's practices are organization-wide policy.
+- [o] Tier 3, Repeatable
+  > At Tier 3, practices are formally approved, expressed as policy, and updated regularly as business needs, threats, and technology change, which matches Kodiak.
+- Tier 4, Adaptive
+  > Tier 4 is the board's goal, not the current state. It calls for practices that adapt continuously based on lessons learned and predictive indicators, not an annual update.
+
+The CSF Tiers describe how rigorous an organization's cybersecurity risk governance and management practices are. Formal approval, organization-wide policy, and regular updates mark Tier 3, Repeatable. Tier 4, Adaptive, goes further: the organization continuously improves its practices using lessons learned and predictive indicators. Tiers are not scores to maximize, so the board's goal says nothing about where Kodiak stands today.
+
+</MultipleChoice>
 
 ### Organizational Profiles {/* #organizational-profiles */}
 
@@ -84,11 +118,28 @@ The Core has five functions:
 |---|---|
 | **Identify-P** | Understand the privacy risks to individuals that arise from data processing |
 | **Govern-P** | Build the governance structure for ongoing privacy risk management |
-| **Control-P** | Manage data with enough granularity to manage privacy risks |
-| **Communicate-P** | Give organizations and individuals a reliable understanding of how data is processed and the related privacy risks |
+| **Control-P** | Manage data with enough granularity to manage privacy risks, such as honoring individuals' preferences, letting them view or delete their data, and destroying data under policy |
+| **Communicate-P** | Give organizations and individuals a reliable understanding of how data is processed and the related privacy risks, such as through privacy notices and ways for individuals to give feedback |
 | **Protect-P** | Put data processing safeguards in place to prevent cybersecurity-related privacy events |
 
 Protect-P covers the security safeguards that protect privacy. For detecting, responding to, and recovering from cybersecurity-related privacy events, the Privacy Framework points organizations to the CSF's Detect, Respond, and Recover functions, which is one reason the two frameworks are designed to be used together.
+
+<MultipleChoice>
+
+Polar Inc. is launching a loyalty app that records shoppers' locations while they are in its stores. Using the NIST Privacy Framework, its privacy officer has the app built so that each shopper can turn location tracking off and view or delete his or her location history, and so that all location history is destroyed automatically after 90 days. Polar also posts a notice explaining what the app collects. Which Function of the Privacy Framework Core do the settings and the automatic deletion support most directly?
+
+- Govern-P
+  > Govern-P builds the governance structure for privacy risk management, such as policies, roles, and the risk strategy. The settings and deletion work at the level of the data itself.
+- [o] Control-P
+  > Control-P covers managing data with enough granularity to manage privacy risk, including honoring individuals' preferences and requests and destroying data under policy.
+- Communicate-P
+  > Communicate-P covers telling individuals how data is processed, as Polar's notice does. Giving shoppers the means to stop and delete the processing is Control-P.
+- Protect-P
+  > Protect-P covers safeguards against cybersecurity-related privacy events, such as access controls and encryption. Turning tracking off and deleting history manage the processing itself, not its security.
+
+The Privacy Framework Core has five Functions. Control-P is about managing data with enough granularity to manage privacy risk: letting individuals choose what is processed, letting them see and delete their data, and disposing of data under policy. The location settings and the 90-day deletion are Control-P activities. The notice is a Communicate-P activity, and safeguards against breaches belong to Protect-P.
+
+</MultipleChoice>
 
 ---
 
@@ -103,6 +154,23 @@ Protect-P covers the security safeguards that protect privacy. For detecting, re
 **Target audience.** The publication is written for people with responsibilities across the system life cycle: system owners, developers, and security and privacy engineers; those who manage and oversee security and privacy, such as authorizing officials, chief information officers, and senior privacy officials; those who implement and operate controls; and those who assess and monitor them, such as auditors and assessors.
 
 **Organizational responsibilities.** Each organization decides which controls it needs. It manages risk through a defined process (NIST's Risk Management Framework, SP 800-37), selects and tailors controls to its systems and risk tolerance, implements them, assesses whether they work, and monitors them over time.
+
+<MultipleChoice>
+
+Kodiak Partners, a private company with no government contracts, is choosing a source for its security and privacy controls, and its consultant recommends NIST SP 800-53, Revision 5. Which of the following best describes the publication's applicability?
+
+- Voluntary for every organization, federal agencies included
+  > Federal agencies have no choice: the controls are required for federal information systems under FISMA and related federal standards.
+- Required for federal systems and closed to all other organizations
+  > Revision 5 wrote the controls as outcomes, without naming who must carry them out, precisely so that state and local governments, private companies, and others can use them.
+- Required for every organization that stores personal data about U.S. residents
+  > No law makes SP 800-53 mandatory for a private organization because of the data it holds. The catalog includes privacy controls, but outside federal systems adopting it is voluntary.
+- [o] Required for federal systems and open to voluntary use by others
+  > SP 800-53 is mandatory for U.S. federal information systems, and any other organization, such as Kodiak, may adopt and tailor its controls.
+
+NIST SP 800-53 is a catalog of security and privacy controls. Its controls are required for federal information systems under FISMA, and Revision 5 made them outcome-based so that any organization can use them. Kodiak may adopt the catalog voluntarily. As with any user, it decides which controls it needs by managing risk, then selects and tailors controls to its systems, implements them, assesses them, and monitors them.
+
+</MultipleChoice>
 
 ### How the Catalog Is Organized {/* #how-the-catalog-is-organized */}
 
@@ -160,6 +228,23 @@ The safeguards are grouped into three **Implementation Groups (IGs)** so an orga
 
 Each group builds on the one before it, so think of IG1 as essential hygiene, IG2 as intermediate, and IG3 as advanced.
 
+<MultipleChoice>
+
+Grizzly Inc.'s IT team finds that employees have installed unapproved file-sharing and screen-recording programs on their workstations, and no one can produce a list of the software running in the company. None of the programs contains malicious code. Which of the CIS Controls v8.1 most directly addresses this problem?
+
+- Control 1, Inventory and Control of Enterprise Assets
+  > Control 1 covers the devices connected to the environment, such as laptops and servers. The problem here is the software on those devices.
+- [o] Control 2, Inventory and Control of Software Assets
+  > Control 2 calls for an inventory of all software so that only authorized software is installed and runs, and unauthorized software is found and removed.
+- Control 10, Malware Defenses
+  > Malware defenses stop malicious software. These programs are unapproved but not malicious, and the missing software inventory is a separate gap.
+- Control 16, Application Software Security
+  > Control 16 manages the security of software the enterprise develops, hosts, or acquires, through practices such as secure coding and testing. It does not decide which programs employees may install.
+
+The CIS Controls begin with two inventories: Control 1 for enterprise assets (the devices) and Control 2 for software. Control 2 asks the enterprise to know all of its software so that only authorized software is installed and can run, which addresses both the unapproved programs and the missing list. Allowlisting authorized software is one of its safeguards.
+
+</MultipleChoice>
+
 ---
 
 ## COBIT 2019 {/* #cobit-2019 */}
@@ -186,6 +271,23 @@ These describe the COBIT framework itself, rather than the governance system an 
 | 1 | **Based on a conceptual model** | The framework rests on a consistent model of key components and relationships |
 | 2 | **Open and flexible** | The framework can take in new content and adapt to new issues |
 | 3 | **Aligned to major standards** | The framework aligns with related standards, frameworks, and regulations |
+
+<MultipleChoice>
+
+COBIT 2019 sets out six principles for an enterprise's governance system and three principles for the governance framework itself. Which of the following is one of the governance framework principles?
+
+- Dynamic governance system
+  > This is a governance system principle: the enterprise's governance system adapts when design factors, such as strategy or technology, change.
+- End-to-end governance system
+  > This is a governance system principle: the governance system covers all of the enterprise's information and technology, not only the IT function.
+- [o] Open and flexible
+  > This governance framework principle says the COBIT framework itself can take in new content and adapt to new issues.
+- Tailored to enterprise needs
+  > This is a governance system principle: the enterprise customizes its governance system using design factors.
+
+COBIT's governance system principles describe what an enterprise's governance system should be: provide stakeholder value, holistic approach, dynamic governance system, governance distinct from management, tailored to enterprise needs, and end-to-end governance system. Its governance framework principles describe how the framework itself is built: based on a conceptual model, open and flexible, and aligned to major standards. Only "open and flexible" belongs to the second group.
+
+</MultipleChoice>
 
 ### Components of a Governance System (Seven) {/* #components-of-a-governance-system-seven */}
 

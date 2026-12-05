@@ -36,6 +36,23 @@ When asked to classify a threat agent, answer two questions: is the actor **inte
 
 **Example:** **Bear Co.** discovers that a former contractor kept working VPN credentials after the engagement ended and used them to view financial data. Most security frameworks treat this as an **internal (insider) threat**, because the person's access came from an authorized relationship with Bear Co. The root cause is a failure to revoke access when the engagement ended.
 
+<MultipleChoice>
+
+A database administrator who works for the contractor that maintains Bear Co.'s ERP system uses the VPN access Bear gave the contractor to copy Bear's customer list, which he plans to sell to a criminal group. How should this threat agent be classified: internal or external, and nation-state sponsored or not, respectively?
+
+- External; nation-state sponsored
+  > Nothing suggests government backing; the administrator acts for his own gain. And his access came from an authorized relationship with Bear, which makes him an insider.
+- External; not nation-state sponsored
+  > The administrator is not a Bear employee, but he holds access that Bear authorized through its contractor. Internal threats include contractors and business partners with system access, not just employees.
+- Internal; nation-state sponsored
+  > The administrator is an insider, but he is acting for money, not for a government. Selling data to criminals is not state sponsorship.
+- [o] Internal; not nation-state sponsored
+  > A contractor's employee with authorized access to Bear's systems is an internal threat, and an individual stealing data to sell is not state-sponsored.
+
+Classify a threat agent by answering two questions. Internal threats come from people who have or had authorized access, including employees, contractors, temporary workers, and business partners with system access; external threats come from people with none. Nation-state sponsored actors work for or with the backing of a government. The administrator used access that Bear authorized and is acting for personal gain, so he is an internal threat that is not nation-state sponsored. The case also shows why vendor access should be limited to what the work requires and monitored.
+
+</MultipleChoice>
+
 ---
 
 ## Types of Attacks {/* #types-of-attacks */}
@@ -90,6 +107,23 @@ A **distributed denial of service (DDoS)** attack floods a server, application, 
 
 Social engineering is one of the most common ways attackers get in, and technical controls cannot fully stop it because it targets people. **Security awareness training**, together with procedures such as calling a vendor back at a known number before changing its bank details, is the key control.
 
+<MultipleChoice>
+
+A payroll clerk at Kingfisher Industries gets a telephone call from a man who says he works in the fraud department of Kingfisher's bank. He says a fraudulent transfer is under way and asks the clerk to read him the company's online banking password so that he can stop it. The caller does not work for the bank. Which type of social engineering attack is this?
+
+- Business email compromise
+  > Business email compromise uses email, often from a hijacked or spoofed executive or vendor account, to redirect payments. This attack came by phone.
+- Smishing
+  > Smishing is phishing by text message. This attacker used a voice call.
+- [o] Vishing
+  > Vishing is voice phishing: the attacker impersonates a trusted party, here the bank, over the phone to extract information.
+- Whaling
+  > Whaling is phishing aimed at senior executives. The target here is a payroll clerk, and the attack came by phone rather than email.
+
+Social engineering attacks are told apart mainly by their medium and their target. Phishing, spear phishing, whaling, and business email compromise arrive by email; smishing arrives by text message; vishing arrives by voice call. A caller who poses as the bank to get a password is vishing. The defense is training plus a procedure: hang up and call the bank back at a number already on file.
+
+</MultipleChoice>
+
 ### Web Application and Mobile Device Attacks {/* #web-application-and-mobile-device-attacks */}
 
 **Web application attacks** exploit weaknesses in web-based software. The main examples, SQL injection and cross-site scripting, are techniques covered in the next section. Two others are **cross-site request forgery**, which tricks a logged-in user's browser into performing an action the user did not intend, and **session hijacking**, which steals or predicts a session token to impersonate a logged-in user.
@@ -117,6 +151,23 @@ The blueprint lists specific **techniques** used to carry out cyber-attacks:
 
 Buffer overflows, SQL injection, and cross-site scripting all exploit software that trusts its input. **Input validation** and secure coding practices (such as parameterized database queries) prevent them. Other techniques need different defenses: timestamps and one-time tokens defeat replay attacks, and careful design of check-then-act logic prevents race conditions.
 
+<MultipleChoice>
+
+An attacker on Polar Inc.'s network records a user's encrypted login message as it crosses the network. Later, without ever decrypting the message or learning the password, the attacker sends the same message to the server, which accepts it and logs the attacker in as the user. Which technique did the attacker use, and which control would best defend against it, respectively?
+
+- [o] Replay attack; timestamps or one-time tokens in each login message
+  > The attacker resent captured authentication data, which is a replay attack. A timestamp or a one-time token makes each message valid only once, so the server rejects the resent copy as stale.
+- Replay attack; stronger encryption of the login message
+  > The technique is right, but the defense is not. The attacker never needed to read the message, only to resend it as captured, so stronger encryption does not stop the replay.
+- Race condition; timestamps or one-time tokens in each login message
+  > A race condition exploits the gap between when a system checks a condition and when it acts on it. This attacker resent a captured message instead.
+- Covert channel; stronger encryption of the login message
+  > A covert channel moves information out through a path not meant for communication, such as timing patterns. This attack gets in by resending a valid login.
+
+In a replay attack, the attacker captures valid authentication data or a valid message and sends it again later to impersonate the user. Because the attacker does not need to understand the message, encrypting it does not help on its own. The defense is to make each message usable only once, with a timestamp, a sequence number, or a one-time token that the server checks.
+
+</MultipleChoice>
+
 ---
 
 ## Stages of a Cyber-Attack {/* #stages-of-a-cyber-attack */}
@@ -135,6 +186,23 @@ A serious cyber-attack is not a single event. It unfolds in stages, and each sta
 You may also see the **Lockheed Martin Cyber Kill Chain**, an older model that describes the same progression in seven steps: reconnaissance, weaponization (building the malicious payload), delivery (sending it, for example by email), exploitation (the payload runs), installation (malware is installed to persist), **command and control** (the compromised system contacts the attacker for instructions), and actions on objectives (stealing, changing, or destroying data).
 
 Both models carry the same lesson: the earlier in the chain the defender detects and breaks the attack, the less damage it does. Reconnaissance is hard to detect, but an alert at the gaining-access or privilege-escalation stage can stop an attacker before any data leaves the building.
+
+<MultipleChoice>
+
+An attacker gets into Panda Industries' network with a phished employee's password and then exploits an unpatched flaw to obtain administrator rights. Next, the attacker creates a new administrator account with an ordinary-looking name and installs a hidden remote-access program. When Panda's help desk resets the phished employee's password the next day, the attacker can still get in. Which stage of a cyber-attack do the new account and the hidden program represent?
+
+- Gaining access
+  > The attacker gained access earlier, with the phished password. The new account and program are what the attacker set up afterward.
+- Escalation of privileges
+  > The attacker escalated privileges when the unpatched flaw gave the account administrator rights. Creating a second account and a backdoor with those rights serves a different purpose: keeping access.
+- [o] Maintaining access
+  > Backdoors, rootkits, and new accounts that let the access survive reboots and password changes are the maintaining access stage, and the password reset failed for exactly that reason.
+- Network exploitation
+  > Network exploitation is moving through the network to reach other systems and the data the attacker wants. The new account and program reach nothing new; they preserve the foothold.
+
+The blueprint's stages are reconnaissance, gaining access, escalation of privileges, maintaining access, network exploitation, and covering tracks. Here the phished password was gaining access, the unpatched flaw was escalation, and the new account and remote-access program are maintaining access. That is why resetting a compromised password is not enough after an intrusion: responders must also look for new accounts and other ways the attacker has kept a way in.
+
+</MultipleChoice>
 
 ---
 
@@ -200,11 +268,30 @@ Mobile devices carry corporate data outside the organization's physical perimete
 | **PASTA** | The Process for Attack Simulation and Threat Analysis, a seven-stage method that ties threats to business risk |
 | **Attack trees** | Diagrams with the attacker's goal at the root and the ways to reach it as branches |
 
+Each STRIDE category is the opposite of a security property, which makes the categories easier to tell apart. **Spoofing** (pretending to be another user or system) defeats authentication. **Tampering** (changing data or code without authorization) defeats integrity. **Repudiation** (denying an action when the system cannot prove otherwise) defeats non-repudiation, which audit logs tied to authenticated users and digital signatures provide. **Information disclosure** defeats confidentiality, **denial of service** defeats availability, and **elevation of privilege** (gaining rights that were never granted) defeats authorization.
+
 The **threat landscape** is the full set of threats facing an organization at a given time. It depends on the organization's industry, its locations and the laws that apply there, its technology and attack surface, its public profile, and current events and attack trends. Because the landscape keeps changing, organizations should reassess it regularly so their controls keep up.
 
 Artificial intelligence is the clearest recent change. Attackers use generative AI to write fluent, personalized phishing messages at scale, to clone voices and fake video for business email compromise and vishing, and to speed up reconnaissance and malware development. Organizations that adopt AI tools also add new targets, such as **prompt injection** (hiding instructions in the input an AI tool reads, so that it leaks data or takes an action it should not) and **data poisoning** (corrupting the data a model learns from). The defenses are mostly the familiar ones, applied with less trust in what looks authentic.
 
 **Example:** A treasury clerk at **Panda Industries** joins a video call with what appear to be the CFO and two colleagues and is told to wire \$2,000,000 to a new supplier that day. All three were AI-generated deepfakes. Training alone may not catch a convincing fake, so the control that works is procedural: any new payee or urgent wire needs a second approver and a call-back to a phone number already on file.
+
+<MultipleChoice>
+
+Bear Co.'s team uses STRIDE to model threats to a new payment approval system. It notes that a manager could approve a fraudulent payment and later deny having done so, because the system keeps no record of who approved each payment. In which STRIDE category does this threat belong?
+
+- Information disclosure
+  > Information disclosure is exposing data to people who should not see it. Nothing here exposes data; the problem is proving who acted.
+- [o] Repudiation
+  > Repudiation is denying an action when the system cannot prove otherwise. Without a record tying each approval to the person who made it, the manager can deny approving the payment.
+- Spoofing
+  > Spoofing is pretending to be someone else, such as by using another person's credentials. The manager acts under his own identity and then denies it.
+- Tampering
+  > Tampering is changing data or code without authorization. The approval is a real action by an authorized manager, not an altered record.
+
+STRIDE sorts threats by the security property they defeat. A repudiation threat exists when someone can deny performing an action and the system has no evidence to prove otherwise. It is answered by non-repudiation controls, such as audit logs that tie each approval to an authenticated user, or digital signatures.
+
+</MultipleChoice>
 
 ---
 

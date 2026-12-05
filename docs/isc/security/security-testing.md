@@ -36,6 +36,23 @@ To understand how the entity communicates security knowledge, and whether the pr
 4. **Interview personnel** to gauge what they actually know.
 5. **Observe behavior**, such as locked screens, badge use, and clean desks, to see whether practice matches training.
 
+<MultipleChoice>
+
+Illini Entertainment requires every employee to complete security awareness training each year and runs a phishing simulation every quarter. Management asks a CPA whether the program is actually changing how employees respond to phishing emails. Which procedure would provide the most relevant evidence?
+
+- Inspecting the training materials for coverage of current phishing tactics
+  > The materials show whether the content is relevant and current, which matters, but not whether employees act differently after taking the training.
+- Inspecting completion records for the most recent annual training cycle
+  > Completion records show participation. Employees can finish every module and still click on a phishing link.
+- [o] Analyzing the trend in simulation click rates and reporting rates
+  > The simulations measure what employees actually do with a phishing email. Click rates that fall and reporting rates that rise over successive quarters are direct evidence that behavior is changing.
+- Reading the security awareness policy and the annual training schedule
+  > The policy and schedule show how the program is designed to work. They say nothing about how employees behave.
+
+Each procedure answers a different question. Inspecting materials tests content, completion records test participation, and the policy shows design. Only the simulation results measure behavior, and the trend matters more than any single result: a program that works shows fewer clicks and more reports over time. A flat or rising click rate would point to stale content, missing role-specific training, or no follow-up with repeat clickers.
+
+</MultipleChoice>
+
 ### Common Deficiencies {/* #common-deficiencies */}
 
 | Deficiency | Why It Matters |
@@ -76,6 +93,23 @@ Organizations rate severity with their own scales. A typical scheme rates a find
 
 **Example:** Testing at **Polar Inc.** finds that its intrusion detection system has not received new threat signatures in six months. The write-up reads: *Condition:* IDS signatures are six months out of date. *Criteria:* Policy requires monthly signature updates. *Cause:* The administrator responsible left the company and the task was never reassigned. *Effect:* The IDS may miss attacks that use recently discovered techniques. *Rating:* High. *Recommendation:* Assign the task to a role rather than a person, and automate signature updates with alerts on failure.
 
+<MultipleChoice>
+
+A CPA testing Bear Co.'s access controls drafts a finding for a security assessment report. The finding states that 4 of 25 sampled employees who left Bear during the year kept access to its customer database for more than 30 days, that Bear's policy requires access to be removed within one business day, and that HR does not notify IT when employees leave. The next sentence reads: "Former employees could read or export customer data after they leave, increasing the risk of data theft." Which element of the finding does this sentence state?
+
+- Cause
+  > The cause explains why the problem happened. In this finding, that is HR's failure to notify IT when employees leave.
+- Condition
+  > The condition is what the CPA found: 4 of 25 former employees kept access for more than 30 days.
+- Criteria
+  > The criteria are what should have happened: policy requires access to be removed within one business day.
+- [o] Effect
+  > The sentence describes the risk that results from the condition, what could go wrong because access stayed open, so it states the effect.
+
+A finding in a security assessment report answers five questions: what was found (condition), what should have happened (criteria), why it happened (cause), what the risk is (effect), and what should be done (recommendation). The quoted sentence states the risk, so it is the effect. The finding would go on to a recommendation, such as an automated workflow that sends each departure from HR to IT, and a risk rating.
+
+</MultipleChoice>
+
 ---
 
 ## Walkthroughs of IT Security Procedures {/* #walkthroughs-of-it-security-procedures */}
@@ -109,6 +143,23 @@ A walkthrough shows how a procedure works and whether a control has been impleme
 
 :::
 
+<MultipleChoice>
+
+In a SOC 2® Type 2 examination covering January 1 through December 31, Year 1, the service auditor walks through Kingfisher Industries' procedure for removing the system access of employees who leave. For one employee who left in March, the auditor traces HR's notice to the IT ticket and confirms that access was removed the same day, as the policy requires. What additional evidence does the auditor need to conclude that the control operated effectively throughout Year 1?
+
+- [o] Tests of a sample of departures from across the year
+  > Operating effectiveness over a period requires evidence about instances spread across the period. A sample of departures from January through December supplies it.
+- A second walkthrough of the same March departure
+  > Tracing the same instance again adds nothing about how the control worked in the other eleven months.
+- A written representation from management that the control operated
+  > Management's representations support other evidence but cannot replace it. They do not show that the control actually operated.
+- Inquiry of the IT staff who remove access for employees who leave
+  > Inquiry alone is not enough to conclude on operating effectiveness. It has to be combined with procedures such as inspection of evidence across the period.
+
+A walkthrough confirms the auditor's understanding of a procedure, shows that the control has been implemented, and can reveal design problems. But it covers one instance. To conclude that a control operated effectively throughout a Type 2 period, the auditor tests a sample of instances drawn from across the whole period and evaluates any deviations it finds.
+
+</MultipleChoice>
+
 ---
 
 ## Using Vulnerability Scans and Penetration Tests {/* #using-vulnerability-scans-and-penetration-tests */}
@@ -124,6 +175,23 @@ The entity's own technical testing is evidence too. As the [Mitigation](./mitiga
 The Trust Services Criteria point to both kinds of testing. A point of focus for CC7.1 has the entity run vulnerability scans periodically and after significant changes and fix what they find on a timely basis, and a point of focus for CC4.1 names penetration testing as one kind of separate evaluation. A CPA usually does not run these tests. Instead, the CPA inspects the scan and test reports and asks four questions. Did the tests cover the systems within the scope of the engagement? Were they performed as often as policy requires? Were the testers qualified and, for penetration tests, independent of the people who run the systems? Were the findings tracked and fixed, or formally accepted as a risk, within the deadlines the policy sets?
 
 **Example:** **Polar Inc.**'s policy requires monthly vulnerability scans and remediation of critical findings within 15 days. The service auditor inspects the scan reports and finds that two monthly scans were skipped during a tool migration and that one critical finding stayed open for 60 days with no documented risk acceptance. Both are operating deviations: the policy is suitably designed, but it did not operate as described.
+
+<MultipleChoice>
+
+Polar Inc.'s policy requires an annual penetration test of the systems within the scope of its SOC 2® examination, with high-risk findings fixed within 30 days. The service auditor inspects the latest test report. Which of the following facts about the test should most concern the auditor?
+
+- [o] It was performed by the network engineers who administer the systems tested
+  > Penetration testers should be independent of the people who run the systems. Engineers testing their own work have a conflict of interest and the same blind spots that let weaknesses in, so the test is weak evidence.
+- It was performed by an outside firm that received a network diagram in advance
+  > Giving testers some information is a gray-box test, a legitimate approach that simulates an attacker with a foothold. It does not undermine the test.
+- It found two high-risk weaknesses, both fixed within the 30 days the policy allows
+  > Finding weaknesses is the point of a penetration test. Fixing them within the policy's deadline shows the remediation process working.
+- It was performed in November, eleven months after the prior year's test
+  > Eleven months after the prior test is within the annual frequency the policy requires.
+
+When a CPA uses an entity's penetration test as evidence, the CPA asks four questions: did the test cover the in-scope systems, was it performed as often as policy requires, were the testers qualified and independent of the people who run the systems, and were the findings tracked and fixed, or formally accepted, on time? Only the use of the systems' own engineers fails one of those questions.
+
+</MultipleChoice>
 
 ---
 

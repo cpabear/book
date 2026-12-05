@@ -32,6 +32,23 @@ With asymmetric encryption, the direction matters. To send someone a confidentia
 
 :::
 
+<MultipleChoice>
+
+Bear Co. wants to email a confidential price list to Polar Inc. so that only Polar can read it. Each company has its own public and private key pair, and each has the other's public key. Which key should Bear use to encrypt the price list?
+
+- Bear's private key
+  > Encrypting with the sender's private key creates a digital signature. Anyone with Bear's public key, which is public, could decrypt it, so it proves who sent the list but keeps it from no one.
+- Bear's public key
+  > Only Bear's private key could decrypt a message encrypted with Bear's public key, so Polar could not read the price list.
+- Polar's private key
+  > Bear does not have Polar's private key, and should never have it: a private key never leaves its owner.
+- [o] Polar's public key
+  > What Polar's public key encrypts, only Polar's private key can decrypt, and only Polar holds that key.
+
+In asymmetric encryption, what one key of a pair encrypts, only the other key of that pair can decrypt. To keep a message confidential to the recipient, the sender encrypts it with the recipient's public key, which anyone may have; only the recipient's private key can open it. The sender's private key is used for the opposite purpose: signing, which proves origin and integrity but not confidentiality.
+
+</MultipleChoice>
+
 ### Hashing {/* #hashing */}
 
 **Hashing** is a one-way function: it turns any input into a fixed-length output (a **hash** or digest), and the input cannot be recovered from the hash. Changing even one character of the input produces a completely different hash. Hashing therefore checks **integrity** (has the data changed?) rather than providing confidentiality.
@@ -97,6 +114,23 @@ Each stage of the development life cycle has its own job:
 
 **Example:** **Polar Inc.** is building a new payroll application. Developers and testers never see real employee Social Security numbers: the security team supplies test data in which every number has been replaced with a token, so the application's logic can be tested without exposing actual values.
 
+<MultipleChoice>
+
+Kingfisher Industries wants to give university researchers data about its customers' purchases. Its privacy officer requires that no one, including Kingfisher itself, be able to link the shared records back to individual customers. Which method should Kingfisher apply to the data before sharing it?
+
+- [o] Anonymization
+  > Anonymization removes identifying information permanently, so no one, Kingfisher included, can link the records back to customers.
+- Encryption
+  > Encryption is reversible by anyone with the key. Kingfisher holds the key, so it could still decrypt and identify the customers.
+- Pseudonymization
+  > Pseudonymization replaces identifiers with artificial ones but keeps the link back in a separate place. Whoever holds that information, here Kingfisher, can reidentify the customers.
+- Tokenization
+  > Tokenization replaces values with tokens while the real values stay in a token vault, where they can be retrieved. The link back still exists.
+
+The methods differ in whether the data can be traced back to a person. Encryption, tokenization, and pseudonymization are all reversible by whoever holds the key, the vault, or the separately kept link, which is why pseudonymized data is still personal data under the GDPR. Only anonymization removes identifying information permanently, which is what the privacy officer requires.
+
+</MultipleChoice>
+
 ---
 
 ## Data Loss Prevention (DLP) {/* #data-loss-prevention-dlp */}
@@ -158,7 +192,24 @@ Controls start with **data classification**, because the organization cannot pro
 
 A **retention schedule** sets how long each class of data is kept: long enough to meet legal, regulatory, contractual, and business needs, and no longer. Data kept past its purpose adds cost and risk without adding value, since every extra record is one more that can be breached. Privacy rules make the point directly: the GDPR's storage limitation principle and privacy criterion P4 both require personal information to be kept only as long as needed, and the confidentiality criteria expect confidential information to be protected from erasure during its retention period (C1.1) and destroyed when that period ends (C1.2).
 
-Deletion deserves care, because ordinary deletion usually leaves the data recoverable. NIST's guidance on media sanitization (SP 800-88, revised in 2025) describes three levels: **clear** (overwriting data so ordinary tools cannot recover it), **purge** (techniques such as cryptographic erase or degaussing that defeat even laboratory recovery), and **destroy** (shredding, disintegrating, or incinerating the media). **Crypto-shredding**, destroying the encryption keys for data that was always stored encrypted, makes the data unreadable without touching the media. **Degaussing** erases magnetic media with a strong magnetic field; it does nothing to solid-state drives or flash memory, which store data electronically. Whatever the method, the organization should document the destruction.
+Deletion deserves care, because ordinary deletion usually leaves the data recoverable. NIST's guidance on media sanitization (SP 800-88, revised in 2025) describes three levels: **clear** (overwriting data so ordinary tools cannot recover it), **purge** (techniques such as cryptographic erase or degaussing that defeat even laboratory recovery), and **destroy** (shredding, disintegrating, or incinerating the media). **Crypto-shredding**, destroying the encryption keys for data that was always stored encrypted, makes the data unreadable without touching the media. **Degaussing** erases magnetic media with a strong magnetic field; it does nothing to solid-state drives or flash memory, which store data electronically. Overwriting is also unreliable on solid-state drives, which spread data across spare memory blocks that ordinary overwriting cannot reach. Crypto-shredding is often the only practical method in the cloud, where the customer cannot reach the provider's drives and copies of its data may sit in replicas and backups; it works only if the data was encrypted from the start and the keys were kept apart from it. Whatever the method, the organization should document the destruction.
+
+<MultipleChoice>
+
+Polar Inc. keeps a client's data in a cloud database that encrypts everything it stores, using keys that Polar alone controls. When the contract ends, Polar must make the client's data unrecoverable. The data sits on the cloud provider's solid-state drives, which Polar cannot physically reach and which also hold other customers' data, and copies exist in the provider's backups. Which method should Polar use?
+
+- Clearing by overwriting the data
+  > Overwriting through the database reaches only the copy the database shows. It cannot reach the backups or the spare blocks of the solid-state drives, and clearing protects only against ordinary recovery tools.
+- [o] Crypto-shredding
+  > Destroying the keys makes every encrypted copy of the data unreadable, on the drives and in the backups alike, without touching the media.
+- Degaussing
+  > Degaussing erases magnetic media and does nothing to solid-state drives. Polar cannot reach the provider's drives in any case.
+- Physical destruction of the drives
+  > Destruction would work for media Polar owns, but Polar cannot reach the provider's drives, and destroying them would also destroy other customers' data.
+
+NIST's media sanitization guidance describes clearing, purging, and destroying media. Crypto-shredding, a form of cryptographic erase, makes data unreadable by destroying the keys rather than the media, so it reaches every copy wherever it is stored. It is the practical choice here because the data was always encrypted, Polar alone holds the keys, and the media are out of Polar's reach. Polar should document the destruction of the keys.
+
+</MultipleChoice>
 
 ---
 
@@ -187,6 +238,23 @@ In a SOC 2® engagement that includes these categories, the service auditor eval
 | **P8** | Monitoring and enforcement | The entity monitors compliance and handles privacy inquiries and complaints |
 
 The controls over classification, retention, and disposal described above are the ones a service auditor maps to these criteria. As in every SOC 2® category, a finding is either a **design deficiency** (**Bear Co.** has no requirement at all to encrypt confidential client data at rest) or an **operating deviation** (Bear Co. requires encryption, but an administrator turned it off for three months during a system migration). [Evaluating SOC 2® Controls](../soc-engagements/evaluating-soc-2-controls.md) explains the distinction and how a finding reaches the report, and its [confidentiality and privacy case](../soc-engagements/evaluating-soc-2-controls.md#case-4-confidentiality-and-privacy) tests the deletion of customer data under C1.2 and P4.3.
+
+<MultipleChoice>
+
+Bear Co.'s SOC 2® examination includes the confidentiality category. Bear's policy sets a retention period for each type of confidential client data, and the data is encrypted and protected throughout that period. But Bear has no procedure to identify or dispose of client data once its retention period ends, and files from engagements that closed years ago remain on its servers. Which confidentiality criterion does this finding relate to, and how should the finding be classified, respectively?
+
+- C1.1; design deficiency
+  > C1.1 covers identifying and maintaining confidential information, including setting its retention period and protecting it until then, which Bear does. The gap is disposal, which is C1.2.
+- C1.1; operating deviation
+  > Bear's retention periods and protection work, so C1.1 is not the problem. And no disposal control failed to operate; none exists.
+- [o] C1.2; design deficiency
+  > C1.2 covers disposing of confidential information once its retention period ends. Bear has no procedure for it, so a needed control is missing, which is a design deficiency.
+- C1.2; operating deviation
+  > The criterion is right, but an operating deviation is a suitably designed control that was not performed as designed. Here there is no disposal control to perform.
+
+The confidentiality category has two criteria: C1.1, identifying and maintaining confidential information, including its retention period and protection, and C1.2, disposing of it to meet the entity's objectives. Old client files that were never disposed of relate to C1.2. Because Bear has no disposal procedure at all, the finding is a design deficiency; had Bear's procedure existed but been skipped, it would be an operating deviation.
+
+</MultipleChoice>
 
 ---
 

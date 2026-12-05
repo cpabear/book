@@ -45,6 +45,23 @@ HIPAA applies to three kinds of **covered entities**:
 
 A **business associate** is a person or organization that performs services for a covered entity involving the use or disclosure of PHI, such as a cloud host, a billing company, or an IT consultant. The covered entity must have a **business associate agreement (BAA)** with each one, and business associates are directly subject to parts of the HIPAA rules.
 
+<MultipleChoice>
+
+Each of the following organizations holds health information about individuals in the United States. Which of them is a covered entity under HIPAA?
+
+- [o] A billing service that converts physicians' nonstandard claim data into standard formats
+  > This is a health care clearinghouse, one of the three kinds of covered entities, along with health plans and health care providers that conduct standard electronic transactions.
+- A cloud company that stores a hospital's patient records under a business associate agreement
+  > The cloud company performs a service for a covered entity that involves PHI, so it is a business associate. Business associates are directly subject to parts of the HIPAA rules, but they are not covered entities.
+- A fitness app maker that stores users' heart rates and sleep data for its own service
+  > The app maker is not a health plan, a clearinghouse, or a provider that bills electronically, and it is not working for one. HIPAA does not reach it, even though the data is about health.
+- A physician practice that is paid only in cash and bills no one electronically
+  > A health care provider is a covered entity only if it transmits health information electronically in a standard transaction, such as a claim. A practice that never does is outside HIPAA.
+
+HIPAA applies to three kinds of covered entities: health plans, health care clearinghouses, and health care providers that transmit health information electronically in standard transactions. A billing service that turns nonstandard data into standard claim formats is a clearinghouse. A vendor that handles PHI for a covered entity is a business associate, a separate category with its own obligations, and a company that collects health data for its own consumer service is neither.
+
+</MultipleChoice>
+
 ### Permitted Uses and Disclosures {/* #permitted-uses-and-disclosures */}
 
 The **Privacy Rule** starts from a simple position: a covered entity may not use or disclose PHI unless the rule permits or requires it, or the individual gives written **authorization**. Two disclosures are **required**: to the individual (when the individual asks for his or her own information) and to HHS (when it investigates compliance). The rule then **permits** use and disclosure without authorization in six situations:
@@ -56,13 +73,30 @@ The **Privacy Rule** starts from a simple position: a covered entity may not use
 5. **For public interest and benefit activities**, such as uses required by law, public health activities, reporting abuse, judicial proceedings, law enforcement, and preventing a serious threat to health or safety.
 6. **As a limited data set** (PHI with direct identifiers removed) for research, public health, or health care operations, under a data use agreement.
 
-Most other uses, such as marketing, require the individual's written authorization. When PHI is used or disclosed, the **minimum necessary** standard generally limits it to the least information needed for the purpose. The standard has exceptions, including disclosures to a health care provider for treatment, disclosures to the individual, and uses or disclosures the individual has authorized.
+Most other uses, such as marketing, require the individual's written authorization. When PHI is used or disclosed, the **minimum necessary** standard generally limits it to the least information needed for the purpose. The standard has exceptions, including disclosures to a health care provider for treatment, disclosures to the individual, uses or disclosures the individual has authorized, disclosures to HHS, and uses or disclosures required by law. It does apply to the routine uses and disclosures for payment and health care operations, including disclosures to business associates, so a physician practice sends its billing company only the data needed to bill a claim.
 
 :::tip[Exam Tip]
 
 Remember **TPO**: treatment, payment, and health care operations. These are the everyday uses that need no authorization. Note also the vocabulary: HIPAA speaks of an individual's "authorization," not "consent."
 
 :::
+
+<MultipleChoice>
+
+Panda Medical Group, a physician practice that bills insurers electronically, made the following disclosures of a patient's protected health information during one week. To which of these disclosures does HIPAA's minimum necessary standard apply?
+
+- Records sent to a cardiologist who has taken over the patient's treatment
+  > Disclosures to a health care provider for treatment are an exception to the standard, so the treating cardiologist can receive whatever the treatment calls for.
+- [o] Claim data sent to the billing company that bills its insurers
+  > This is a disclosure for payment, made to a business associate, and no exception covers it. The standard applies, so Panda should send only the data the billing company needs to bill the claim.
+- A copy of the patient's records given to the patient at her request
+  > Disclosures to the individual who is the subject of the information are an exception to the standard. The patient is entitled to her own records.
+- Records sent to a life insurer under an authorization the patient signed
+  > Uses and disclosures that the individual has authorized are an exception to the standard; the authorization itself defines what may be disclosed.
+
+The minimum necessary standard limits a use or disclosure of PHI to the least information needed for its purpose. It does not apply to disclosures to a health care provider for treatment, disclosures to the individual, or uses and disclosures under the individual's authorization, among a few other exceptions. It does apply to the routine disclosures for payment and health care operations, including those made to business associates, so the claim data sent to the billing company is the only disclosure here that it limits.
+
+</MultipleChoice>
 
 ### The Three HIPAA Rules {/* #the-three-hipaa-rules */}
 
@@ -84,6 +118,23 @@ The Security Rule is flexible and risk-based: each covered entity chooses safegu
 
 HHS proposed a major overhaul of the Security Rule in January 2025. It is still not final (HHS's regulatory agenda now projects final action in July 2027), and the exam tests the rule as currently in force. In November 2026 HHS did finalize narrower changes to the Privacy Rule, such as cutting the time a covered entity has to act on an individual's request for access to his or her PHI from 30 days to 15. Those changes take effect in January 2027. Under the AICPA's policy, a change in federal law becomes eligible for testing in the calendar quarter that begins six months after its effective date, so they are not tested before October 2027.
 
+<MultipleChoice>
+
+On June 10, Year 1, Bear Co., a health insurer, discovers a breach of unsecured protected health information that affects 350 of its members, all of whom live in one state. Under the HIPAA Breach Notification Rule, which of the following must Bear do?
+
+- Notify the members within 72 hours, and notify HHS at the same time
+  > The 72-hour deadline comes from the GDPR, which requires a controller to notify the supervisory authority within 72 hours. HIPAA gives a covered entity up to 60 days to notify individuals.
+- Notify the members within 60 days, and notify HHS at the same time
+  > Notice to HHS at the same time as the individuals is required only when a breach affects 500 or more people. This breach affects 350.
+- [o] Notify the members within 60 days, and report to HHS within 60 days after the year ends
+  > Individuals must be notified without unreasonable delay and within 60 days of discovery. A breach affecting fewer than 500 people may be logged and reported to HHS within 60 days after the end of the calendar year.
+- Notify the members, HHS, and prominent media outlets in the members' state within 60 days
+  > Media notice is required only when a breach affects more than 500 residents of a state or jurisdiction. Only 350 members are affected, so no media notice is needed, and HHS can wait for the annual report.
+
+Every breach of unsecured PHI requires notice to the affected individuals without unreasonable delay and no later than 60 days after discovery. What else is required depends on size. A breach affecting 500 or more individuals is reported to HHS at the same time, and one affecting more than 500 residents of a state also requires notice to prominent media outlets there. Smaller breaches, like this one, go in a log that the covered entity reports to HHS within 60 days after the end of the calendar year in which they were discovered.
+
+</MultipleChoice>
+
 ---
 
 ## GDPR {/* #gdpr */}
@@ -98,6 +149,25 @@ The GDPR applies to processing of personal data by:
 - An organization **outside the EU** that **offers goods or services** to people who are in the EU, or that **monitors their behavior** there.
 
 **Example:** **Cub Entertainment**, a U.S. streaming service with no European office, sells subscriptions priced in euros to people living in Spain. Because it offers services to people in the EU, the GDPR applies to its processing of those subscribers' data.
+
+Two points about this reach are often tested. First, for an organization outside the EU, what matters is where the people are when the organization offers them goods or services or monitors them, not their citizenship. A U.S. bank that serves French citizens living in Chicago is not brought under the GDPR by those customers, while a U.S. app that tracks users while they are in Italy is. Second, a website that people in the EU can visit does not by itself mean the organization offers goods or services to them. Signs that it does include prices in euros, a site in German or French with the option to order in that language, and delivery to EU addresses. **Monitoring** includes tracking people's behavior online, such as profiling them to target ads or predict their preferences.
+
+<MultipleChoice>
+
+Each of the following companies is established only in the United States and has no office, employees, or agents in the European Union. Which company's processing of personal data is subject to the GDPR?
+
+- A retailer whose English-language website can be viewed from the EU but that ships only to U.S. addresses
+  > Merely having a website that people in the EU can visit is not offering goods or services to them. Nothing here, such as an EU currency, language, or delivery address, shows that the retailer targets people in the EU.
+- A bank that holds checking accounts for French citizens who live and work in Chicago
+  > The GDPR's reach to organizations outside the EU turns on where the people are, not on their citizenship. These customers are in the United States, so serving them does not bring the bank under the GDPR.
+- A hospital that treats a German tourist who is injured while visiting Illinois
+  > The patient was in the United States when the hospital treated her, and the hospital does not offer its services to people in the EU or monitor them there. Her nationality does not change that.
+- [o] An app maker that tracks the browsing of users in Italy to build profiles for targeted ads
+  > Tracking people's behavior online and profiling them is monitoring their behavior. Because these users are in the EU, the GDPR applies to that processing even though the app maker has no presence there.
+
+The GDPR applies to an organization established in the EU wherever it processes data, and to an organization outside the EU that offers goods or services to people who are in the EU or monitors their behavior there. Online tracking and profiling of users in Italy is monitoring, so the app maker is covered. The other three companies neither target people in the EU nor monitor them: an accessible website is not enough, and the nationality of the customers and the patient does not matter.
+
+</MultipleChoice>
 
 ### Principles of Processing {/* #principles-of-processing */}
 
@@ -115,6 +185,23 @@ Article 5(1) sets out the six principles the blueprint refers to:
 Article 5(2) adds **accountability**: the controller is responsible for complying with these principles and must be able to demonstrate it. Some sources therefore count seven principles; the blueprint counts the six in Article 5(1).
 
 Processing is lawful only on one of six bases in Article 6: the data subject's consent, performance of a contract, a legal obligation, the vital interests of a person, a task in the public interest, or the legitimate interests of the controller or a third party (unless overridden by the data subject's rights).
+
+<MultipleChoice>
+
+Sun Bear Analytics, based in Dublin, collected its customers' names, email addresses, and purchase histories to fill their orders. It still keeps, with names attached, the records of customers who closed their accounts five years ago, although it has no further use for them and no law requires it to keep them. The records are encrypted. Which GDPR principle does this practice most directly violate?
+
+- Accuracy
+  > Accuracy requires keeping data correct and up to date. The problem is not that the records are wrong but that they are still kept at all.
+- Data minimization
+  > Data minimization limits how much data is collected and processed for a purpose. Sun Bear collected only what it needed to fill orders; the problem is how long it kept the data.
+- Purpose limitation
+  > Purpose limitation forbids using data in ways incompatible with the purpose it was collected for. Sun Bear is not using the old records for anything new.
+- [o] Storage limitation
+  > Storage limitation allows personal data to be kept in identifiable form only as long as the purpose needs. That purpose ended when the accounts closed.
+
+Storage limitation, one of the six principles in Article 5(1), requires a controller to keep personal data in a form that identifies people no longer than its purpose requires. Once the accounts closed and Sun Bear had no further use for the records, it should have deleted or anonymized them. Encryption serves the integrity and confidentiality principle, but it does not cure keeping data too long.
+
+</MultipleChoice>
 
 ### Key Concepts {/* #key-concepts */}
 
@@ -155,6 +242,23 @@ PCI DSS protects **account data**, which has two parts:
 - **Sensitive authentication data**: the full magnetic-stripe or chip data, the card verification code, and PINs. Sensitive authentication data may not be stored after a transaction is authorized, even in encrypted form.
 
 The standard applies to every entity that stores, processes, or transmits account data (merchants, processors, acquirers, issuers, and service providers) and to any system that could affect the security of that data.
+
+<MultipleChoice>
+
+Kodiak Outfitters, a retailer with stores and a website, wants to keep card data after each transaction is authorized so that repeat customers can check out faster. It will encrypt anything it keeps with strong cryptography and manage the keys securely. Under PCI DSS v4.0.1, which of the following may Kodiak keep after authorization?
+
+- The card verification code
+  > The card verification code is sensitive authentication data, which may not be stored after authorization, even encrypted.
+- The full magnetic-stripe or chip data
+  > Full track data from the stripe or chip is sensitive authentication data, which may not be kept after authorization, however well it is encrypted.
+- [o] The primary account number
+  > The PAN is cardholder data. Kodiak may store it after authorization if it protects it as Requirement 3 demands, which includes rendering it unreadable wherever it is stored, for example with strong cryptography.
+- The PIN entered at the store's terminal
+  > A PIN (or the encrypted PIN block) is sensitive authentication data, which may not be stored after authorization, even encrypted.
+
+PCI DSS divides account data into cardholder data (the PAN, the cardholder's name, the expiration date, and the service code) and sensitive authentication data (full track data, the card verification code, and PINs). Cardholder data may be stored when there is a business need and it is protected under Requirement 3. Sensitive authentication data may not be kept after authorization at all, and encryption does not change that. Of the four items, only the PAN may be kept.
+
+</MultipleChoice>
 
 ### The 12 Requirements, Grouped by Six Goals {/* #the-12-requirements-grouped-by-six-goals */}
 
