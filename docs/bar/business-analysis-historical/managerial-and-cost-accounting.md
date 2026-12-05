@@ -87,6 +87,33 @@ The cost formula is **Total Utility Cost = \$900 + \$0.60 per machine-hour**. Us
 
 The method is quick, but it uses only two data points, so one unusual month can distort the estimate. Regression analysis uses every observation and is more accurate (see the [worked regression example](../business-analysis-prospective/budgeting-forecasting-and-projection.md#forecasting-techniques)). The exam tests both, with high-low appearing most often in calculations.
 
+<MultipleChoice>
+
+Cub Co. recorded the following maintenance costs for the first five months of Year 2:
+
+| Month | Machine hours | Maintenance cost |
+|---|---:|---:|
+| January | 6,000 | \$25,200 |
+| February | 4,000 | 20,000 |
+| March | 8,000 | 33,500 |
+| April | 9,000 | 32,500 |
+| May | 4,500 | 19,500 |
+
+Using the high-low method, what amount should Cub budget for maintenance cost in a month with 7,000 machine hours?
+
+- \$17,500
+  > This is only the variable part, 7,000 hours × \$2.50. The high-low method also gives a fixed cost of \$10,000 a month, which belongs in the budget.
+- \$25,278
+  > This treats maintenance as entirely variable, at April's average of about \$3.61 per hour (\$32,500 ÷ 9,000). A mixed cost has a fixed part, so its average cost per hour changes with volume.
+- [o] \$27,500
+  > The variable rate is (\$32,500 - \$20,000) ÷ (9,000 - 4,000) = \$2.50 per hour, and fixed cost is \$32,500 - \$22,500 = \$10,000. The budget is \$10,000 + (\$2.50 × 7,000).
+- \$29,500
+  > This uses March and May, the months with the highest and lowest cost, which gives \$4.00 per hour and \$1,500 of fixed cost. The high-low method uses the months with the highest and lowest activity.
+
+The high and low points are chosen by activity: April (9,000 hours, \$32,500) and February (4,000 hours, \$20,000). The variable rate is \$12,500 ÷ 5,000 = \$2.50 per machine hour, and fixed cost is \$32,500 - (\$2.50 × 9,000) = \$10,000, which the low point confirms: \$20,000 - (\$2.50 × 4,000) = \$10,000. A month with 7,000 hours should cost \$10,000 + \$17,500 = \$27,500. March has the highest cost, perhaps because of a repair, but not the highest activity, which is why the method picks its points by hours rather than by cost.
+
+</MultipleChoice>
+
 ---
 
 ## Cost-Volume-Profit (CVP) Analysis {/* #cost-volume-profit-cvp-analysis */}

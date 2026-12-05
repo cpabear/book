@@ -116,6 +116,23 @@ Bear Co. is preparing a cash budget for the second quarter (April through June) 
 
 Bear Co. stays above its \$20,000 minimum every month, so it does not need to borrow. The growing balance suggests it will have excess cash by June to invest short term or use to repay debt. Notice two details that exam questions like to test: the 5% of sales that is never collected never appears as a receipt, and depreciation is excluded because it is not a cash payment.
 
+<MultipleChoice>
+
+Panda Industries budgets sales of 12,000 units at \$45 each for the third quarter of Year 2. It expects to have 2,000 finished units on hand at the start of the quarter and wants 3,000 at the end. Each unit uses 4 pounds of material costing \$2.50 a pound. Panda expects to have 9,000 pounds of material on hand at the start of the quarter and wants 10,000 pounds at the end. What amount should Panda budget for purchases of material in the third quarter?
+
+- \$122,500
+  > This bases material needs on the 12,000 units sold rather than the 13,000 units to be produced. Production must also build finished goods inventory by 1,000 units.
+- \$127,500
+  > This reverses the material inventory adjustment, subtracting the desired ending inventory and adding the beginning inventory. Panda must buy enough to raise its material inventory by 1,000 pounds.
+- \$130,000
+  > This is the cost of the 52,000 pounds used in production. It leaves out the 1,000 pounds Panda plans to add to its material inventory.
+- [o] \$132,500
+  > Production is 12,000 + 3,000 - 2,000 = 13,000 units, which need 52,000 pounds. Adding the 10,000 pounds of desired ending inventory and subtracting the 9,000 on hand gives 53,000 pounds × \$2.50.
+
+The production budget comes first: 12,000 units to sell + 3,000 desired ending finished units - 2,000 on hand = 13,000 units to make. Those need 13,000 × 4 = 52,000 pounds of material. Purchases are production needs + desired ending material - beginning material = 52,000 + 10,000 - 9,000 = 53,000 pounds, which cost 53,000 × \$2.50 = \$132,500. The \$45 selling price belongs in the sales budget and plays no part in purchases.
+
+</MultipleChoice>
+
 ---
 
 ## Budget Approaches {/* #budget-approaches */}
@@ -174,6 +191,23 @@ $Y$ is the predicted value, $a$ is the intercept (the fixed component), $b$ is t
 **Example (Panda Industries):** Panda Industries regresses monthly maintenance cost on machine hours for the past 36 months, which ranged from 3,000 to 7,000 hours. The output shows an intercept of \$12,000, a slope (the coefficient on machine hours) of \$4.50, and an $R^2$ of 0.81. The cost formula is Maintenance Cost = \$12,000 + \$4.50 × Machine Hours, so a month with 5,000 machine hours should cost about \$12,000 + \$22,500 = \$34,500. The $R^2$ of 0.81 means machine hours explain 81% of the variation in monthly maintenance cost; the other 19% comes from factors the model leaves out. The correlation coefficient is the square root, $r = 0.90$, positive because cost rises with hours. Output tables also report a t-statistic for the slope; a value above about 2 (or a p-value below 0.05) suggests the relationship is not just chance.
 
 Two cautions apply to any regression forecast. A strong correlation shows that two things move together, not that one causes the other. And the formula is reliable only within the range of the data (the relevant range): Panda's model says little about a month with 12,000 machine hours. [Planning Techniques](./planning-techniques.md#reading-regression-output) reads a full multiple regression output, with standard errors and p-values, the way an exam exhibit presents it.
+
+<MultipleChoice>
+
+Kodiak Partners regressed its monthly shipping cost on the number of orders shipped, using 24 months in which orders ranged from 2,000 to 5,000 a month. The output shows an intercept of \$6,000, a coefficient of \$4.20 on orders shipped, and an $R^2$ of 0.64. Which of the following conclusions does the output support?
+
+- [o] Orders shipped explain 64% of the variation in monthly shipping cost.
+  > $R^2$ is the share of the variation in the dependent variable that the independent variable explains. The other 36% comes from factors the model leaves out.
+- The correlation coefficient between orders and shipping cost is 0.64.
+  > This confuses $R^2$ with the correlation coefficient. The correlation coefficient is the square root of $R^2$, here 0.80, positive because cost rises with orders.
+- About 36% of monthly shipping cost is fixed and does not vary with orders.
+  > This reads the unexplained 36% of the variation as the fixed share of cost. The fixed component is the \$6,000 intercept, about 29% of the predicted cost at 3,500 orders; $R^2$ says nothing about how cost splits between fixed and variable.
+- A month with 9,000 orders should cost about \$43,800 to ship.
+  > The arithmetic follows the formula (\$6,000 + \$4.20 × 9,000), but 9,000 orders is far outside the 2,000 to 5,000 orders in the data. The cost formula is reliable only within that range.
+
+The cost formula is Shipping Cost = \$6,000 + \$4.20 × Orders, so a month with 4,000 orders should cost about \$6,000 + \$16,800 = \$22,800. The $R^2$ of 0.64 means orders explain 64% of the month-to-month variation in shipping cost, and the correlation coefficient is its square root, 0.80. Two cautions limit what the output supports: the formula should not be stretched beyond the 2,000 to 5,000 orders it was fitted on, and a strong fit shows that two things move together, not that one causes the other.
+
+</MultipleChoice>
 
 ---
 

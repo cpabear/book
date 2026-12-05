@@ -75,6 +75,36 @@ The catch is that management chooses what to exclude. An analyst should read the
 
 The definition matters for judging risk as well as performance. Lenders often write covenants in terms of **debt-to-EBITDA** (leverage) and **EBITDA-to-interest** (coverage). If Bear Co. has \$1,170,000 of debt, its leverage is \$1,170,000 ÷ \$390,000 = 3.0x on EBITDA but only about 2.5x (\$1,170,000 ÷ \$465,000) on Adjusted EBITDA, and its interest coverage is \$390,000 ÷ \$30,000 = 13.0x. Before deciding how close a company is to a covenant limit, check which definition the loan agreement uses.
 
+<MultipleChoice>
+
+Grizzly Industries' loan agreement limits its ratio of total debt to EBITDA to 3.25. The agreement defines EBITDA as net income plus interest, income taxes, depreciation, and amortization, with no other adjustments. For Year 2, Grizzly reported the following (net income is after all of the expenses listed):
+
+| Item | Amount |
+|---|---:|
+| Net income | \$500,000 |
+| Interest expense | 80,000 |
+| Income tax expense | 160,000 |
+| Depreciation | 120,000 |
+| Amortization | 40,000 |
+| Restructuring charges | 60,000 |
+| Stock-based compensation | 40,000 |
+| Total debt, December 31, Year 2 | 2,700,000 |
+
+What is Grizzly's ratio of total debt to EBITDA under the loan agreement?
+
+- 2.70x
+  > This divides by Adjusted EBITDA of \$1,000,000, which also adds back the restructuring charges and stock-based compensation. The loan agreement allows no adjustments beyond interest, taxes, depreciation, and amortization.
+- [o] 3.00x
+  > EBITDA is \$500,000 + \$80,000 + \$160,000 + \$120,000 + \$40,000 = \$900,000, and \$2,700,000 ÷ \$900,000 = 3.00x, inside the 3.25 limit.
+- 3.65x
+  > This divides by EBIT of \$740,000. It adds back interest and taxes but not depreciation and amortization, the "DA" in EBITDA.
+- 5.40x
+  > This divides debt by net income of \$500,000. EBITDA adds interest, taxes, depreciation, and amortization back to net income.
+
+EBITDA starts from net income and adds back interest, income taxes, depreciation, and amortization, which gives \$900,000. Debt of \$2,700,000 is 3.00 times that, so Grizzly meets the covenant with a little room. Management might also present Adjusted EBITDA of \$1,000,000, which excludes the restructuring charges and stock-based compensation, but a covenant is measured on the loan agreement's definition. On the adjusted figure the ratio would look like 2.70x and overstate how much room Grizzly has.
+
+</MultipleChoice>
+
 ### Free Cash Flow (FCF) {/* #free-cash-flow-fcf */}
 
 Free cash flow is the cash left for debt and equity holders after the entity has paid for the capital spending needed to maintain or expand its asset base.
@@ -185,6 +215,23 @@ $$
 $$
 
 Note that 9% turnover in one quarter would be roughly 36% for a full year, which would be high for most industries.
+
+<MultipleChoice>
+
+Sloth Security had 4,000 subscribers at the start of Year 2. During the year it signed 900 new subscribers, and it ended the year with 4,300. Its net promoter score rose from 32 to 41 over the same period. What was Sloth Security's customer retention rate for Year 2?
+
+- 15.0%
+  > This is the share of starting subscribers lost (600 ÷ 4,000), the churn rate. The retention rate is its complement.
+- 79.1%
+  > This divides the 3,400 retained subscribers by the 4,300 at year-end. Retention measures how many of the customers at the start of the period stayed, so the base is the 4,000 starting subscribers.
+- [o] 85.0%
+  > Of the 4,300 subscribers at year-end, 900 were new, so 3,400 of the 4,000 starting subscribers stayed: 3,400 ÷ 4,000 = 85%.
+- 107.5%
+  > This divides ending subscribers by starting subscribers. That measures growth in the subscriber base, and it counts the 900 new subscribers as if they had been retained.
+
+The retention rate is (ending customers - new customers) ÷ starting customers = (4,300 - 900) ÷ 4,000 = 85%. Put the other way, Sloth lost 600 subscribers (4,000 + 900 - 4,300), a churn rate of 15%. New subscribers are left out because they were not there at the start to be retained. The net promoter score is a separate customer measure and does not enter the calculation.
+
+</MultipleChoice>
 
 ---
 

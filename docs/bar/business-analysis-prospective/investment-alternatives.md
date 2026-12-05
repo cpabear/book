@@ -229,9 +229,37 @@ Make-or-buy and system replacement decisions use the same principle: only **diff
 
 An outside supplier offers the component for \$27.00 per unit. The \$7.00 of unavoidable fixed overhead stays whichever option Cub chooses, so it is excluded. The relevant cost to make is \$8 + \$12 + \$5 + \$3 = **\$28.00**, which exceeds the \$27.00 price. On the numbers alone, Cub should buy.
 
+An **opportunity cost** belongs in the comparison too. Suppose that buying would free factory space Cub could rent out for \$20,000 a year, and Cub uses 10,000 components a year. Making the component then also gives up \$2.00 of rent per unit, so the relevant cost to make rises to \$30.00. That is also the **highest price** Cub could pay a supplier without lowering its operating income: at \$30.00, buying and making leave Cub equally well off.
+
 The numbers are not the whole decision. Management should also ask whether the supplier can meet quality standards and deliver reliably, whether the freed capacity can be used for other profitable work (an opportunity cost that would strengthen the case for buying), whether outsourcing would expose proprietary processes, and how the change affects the workforce.
 
 A **system replacement** decision compares the incremental cash flows of the new system (its cost, operating savings, and any sale proceeds from the old system, all after tax) with those of keeping the old one. The book value of the old system is a sunk cost and does not matter, except for the tax effect of selling it.
+
+<MultipleChoice>
+
+Polar Inc. makes 20,000 units a year of a part used in its products, at these costs per unit:
+
+| Cost | Per unit |
+|---|---:|
+| Direct materials | \$6 |
+| Direct labor | 9 |
+| Variable overhead | 4 |
+| Fixed overhead | 8 |
+
+Of the fixed overhead, \$2 per unit is the salary of a supervisor who would be let go if Polar stopped making the part; the rest is allocated plant cost that would continue. A supplier has offered the part at \$22 per unit. If Polar buys, it can rent out the freed space for \$50,000 a year. What is the highest price per unit Polar could pay the supplier without lowering its operating income?
+
+- \$19.00
+  > This counts only the variable costs of making the part. The \$2 supervisor's salary is also avoidable, and buying frees space worth \$50,000 a year.
+- \$21.00
+  > This counts every avoidable cost of making the part but leaves out the \$50,000 of rent Polar gives up by making it, or \$2.50 per unit.
+- [o] \$23.50
+  > Buying avoids \$21 per unit of cost (\$6 + \$9 + \$4 + \$2) and earns \$2.50 per unit of rent (\$50,000 ÷ 20,000), so Polar is equally well off buying at \$23.50.
+- \$27.00
+  > This is the full cost to make, including \$6 per unit of allocated fixed overhead that continues whether Polar makes or buys the part.
+
+Making the part costs Polar \$420,000 a year that it could avoid (20,000 × \$21) plus the \$50,000 of rent it gives up, \$470,000 in all, or \$23.50 per unit. At any price below \$23.50, buying raises operating income. At the supplier's \$22 price, buying saves \$1.50 per unit, or \$30,000 a year, before qualitative factors such as quality and reliability of supply.
+
+</MultipleChoice>
 
 ---
 
@@ -272,6 +300,23 @@ The Black-Scholes model estimates the value of a European-style call option (one
 | Expected dividends | $q$ | Higher dividends lower value | Dividends reduce the stock price, and the option holder does not receive them |
 
 Volatility raises the value of both calls and puts. The risk-free rate moves them in opposite directions: a higher rate raises call values and lowers put values. The basic model assumes that stock prices follow a lognormal distribution, that the option can be exercised only at expiration, that volatility and the risk-free rate are constant, and that markets are frictionless. The same inputs drive the fair value of employee stock options, covered in [Stock Compensation](../technical-accounting-assets-and-revenue/stock-compensation.md).
+
+<MultipleChoice>
+
+Grizzly Industries is estimating the value of a European call option on its common stock with the Black-Scholes model. Holding all other inputs constant, which of the following changes would decrease the option's value?
+
+- [o] Higher expected dividends on the stock
+  > Dividends lower the stock price when they are paid, and the holder of a call does not receive them, so higher expected dividends lower the call's value.
+- Higher volatility of the stock's price
+  > Volatility raises the value of a call. Bigger price swings raise the chance of a large payoff, while the holder's loss is limited to the premium paid.
+- A higher risk-free interest rate
+  > A higher rate lowers the present value of the exercise price the holder will pay, which raises the value of a call. It lowers the value of a put.
+- A longer time until the option expires
+  > More time gives the stock price more chance to rise above the exercise price, which raises the value of a call.
+
+In the Black-Scholes model, a call option is worth more when the stock price, the time to expiration, the risk-free rate, or the volatility is higher, and less when the exercise price or the expected dividends are higher. Dividends work against the holder of a call because they move value out of the stock, through a lower share price, to the shareholders who receive them.
+
+</MultipleChoice>
 
 ---
 

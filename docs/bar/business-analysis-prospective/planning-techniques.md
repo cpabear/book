@@ -71,6 +71,30 @@ $$
 
 Here 3.79079 is the present value factor for a five-year ordinary annuity at 10%. The positive NPV means the savings repay the investment and the 10% return Bear Co. requires on it, with \$110,773 to spare. Related measures say the same thing in other units: the **benefit-cost ratio** (the profitability index) is \$710,773 ÷ \$600,000 = 1.18, the internal rate of return is about 17%, and the payback period is \$600,000 ÷ \$187,500 = 3.2 years.
 
+<MultipleChoice>
+
+Polar Inc. is considering a \$240,000 inventory system that would cut cash operating costs by \$100,000 a year, before tax, for four years. The system would be depreciated straight-line over four years with no salvage value. Polar has already paid a consultant \$15,000 to evaluate the system. Its income tax rate is 25%, and it requires an 8% return. The savings arrive at the end of each year. Present value factors at 8% for four periods are:
+
+| Factor | Value |
+|---|---:|
+| Present value of an ordinary annuity of \$1 | 3.312127 |
+| Present value of an annuity due of \$1 | 3.577097 |
+
+What is the net present value of the system?
+
+- (\$140,636)
+  > This discounts the \$30,000 a year of added net income, (\$100,000 - \$60,000) × 75%, as if it were the cash flow. Depreciation is not a cash cost, so the annual cash flow is \$90,000.
+- \$8,410
+  > This discounts only the after-tax savings of \$75,000 a year. Depreciation of \$60,000 a year also saves \$15,000 of tax, which belongs in the cash flow.
+- \$43,091
+  > This also subtracts the \$15,000 consultant's fee. That cost is sunk: Polar has paid it whether or not it buys the system.
+- [o] \$58,091
+  > The annual cash flow is \$75,000 of after-tax savings plus \$15,000 of tax saved by depreciation, or \$90,000. Its present value is \$90,000 × 3.312127 = \$298,091, less the \$240,000 cost.
+
+The relevant cash flows are the \$240,000 outlay now and, for four years, after-tax savings of \$100,000 × (1 - 25%) = \$75,000 plus the depreciation tax shield of \$60,000 × 25% = \$15,000. Discounting \$90,000 a year with the ordinary annuity factor gives \$298,091, so NPV = \$298,091 - \$240,000 = \$58,091 and the benefit-cost ratio is about 1.24. The annuity due factor does not apply, because the savings come at the end of each year; using it would overstate the NPV at \$81,939.
+
+</MultipleChoice>
+
 ### Intangible and Nonfinancial Factors {/* #intangible-and-nonfinancial-factors */}
 
 Some effects of automation are real but hard to price. On the benefit side, machines make more consistent coolers (perhaps fewer warranty returns) and reduce Bear Co.'s exposure to a tight labor market and to workplace injuries. On the cost side, the line is less flexible if designs change, Bear Co. will depend on one vendor for service, connected equipment brings cybersecurity risk, job cuts affect morale and the company's standing in its community, and installation will disrupt production for a while.
@@ -104,6 +128,23 @@ The **composite unit** method gives the same answer and is handy when the mix is
 For breakeven in sales dollars, use the **weighted-average CM ratio**, total contribution margin divided by total revenue at the planned mix. A bundle sells for 3 × \$120 + 2 × \$240 = \$840, so the ratio is \$300 ÷ \$840 = 35.71%, and breakeven sales are \$360,000 ÷ (\$300 ÷ \$840) = \$1,008,000. Shortcuts that skip the weighting go wrong in both directions. A simple average of the two products' margins (\$65) ignores that Bear Co. sells more of the cheaper cooler and understates breakeven at 5,538 coolers. A simple average of their CM ratios (35.42%) ignores that the Premium cooler, with the higher ratio, brings in more of the revenue, and overstates breakeven sales at about \$1,016,000.
 
 Under automation, the weighted-average CM is 0.60 × \$70 + 0.40 × \$120 = \$90, and breakeven is \$570,000 ÷ \$90 = 6,333 coolers (3,800 Standard and 2,533 Premium), or \$1,064,000 of sales. Breakeven rises because fixed costs rise 58% while contribution margin per cooler rises only 50%.
+
+<MultipleChoice>
+
+Panda Industries sells two lanterns in a constant mix of four Standard lanterns for every Deluxe lantern. The Standard sells for \$20 and has a variable cost of \$12. The Deluxe sells for \$50 and has a variable cost of \$20. Fixed costs are \$310,000 a year. What amount of total sales revenue does Panda need to break even?
+
+- \$620,000
+  > This uses a simple average of the two contribution margin ratios, (40% + 60%) ÷ 2 = 50%. The Standard lantern brings in most of the revenue, so the weighted ratio is lower.
+- [o] \$650,000
+  > A bundle of four Standard and one Deluxe earns \$62 of contribution margin on \$130 of revenue. Breakeven is \$310,000 ÷ \$62 = 5,000 bundles, or 5,000 × \$130 of revenue.
+- \$704,545
+  > This weights the CM ratios by units (80% × 40% + 20% × 60% = 44%). A CM ratio applies to sales dollars, so its weights must be shares of revenue: the Standard brings in \$80 of every \$130, about 62%.
+- \$875,000
+  > This multiplies the 25,000 lanterns sold at breakeven by a simple average price of \$35. At the four-to-one mix, the average price is \$26 (\$130 ÷ 5).
+
+A bundle of four Standard lanterns and one Deluxe has contribution margin of 4 × \$8 + \$30 = \$62 and revenue of 4 × \$20 + \$50 = \$130, so the weighted-average CM ratio is \$62 ÷ \$130, about 47.7%. Breakeven is \$310,000 ÷ \$62 = 5,000 bundles (20,000 Standard and 5,000 Deluxe lanterns), or \$310,000 ÷ (\$62 ÷ \$130) = \$650,000 of sales. Any shortcut that averages the two products without weighting them by the mix gets a different, wrong answer.
+
+</MultipleChoice>
 
 ### When the Mix Shifts {/* #when-the-mix-shifts */}
 
@@ -140,6 +181,23 @@ $$
 DOL is a multiplier. With a DOL of 2.73, a 10% drop in volume cuts the automated plant's operating income by 27.3%, from \$330,000 to \$240,000, while the current plant's falls 25%, from \$240,000 to \$180,000. It works upward too: a 10% rise lifts automated income to \$420,000. The last form of the formula shows that DOL and the margin of safety are two views of the same risk: the thinner the margin, the higher the leverage.
 
 DOL is not a constant. It climbs steeply as sales approach breakeven: at 7,000 coolers, the current plant's DOL is 7.0 and the automated plant's is 10.5. [Capital Structure](./capital-structure.md#operating-and-financial-leverage) pairs operating leverage with financial leverage.
+
+<MultipleChoice>
+
+Cub Entertainment's Year 2 budget shows sales of \$1,500,000, contribution margin of \$600,000, and fixed costs of \$450,000. What is Cub's budgeted margin of safety as a percentage of sales?
+
+- 10%
+  > This is operating income of \$150,000 as a percentage of sales, the operating margin. The margin of safety measures how far sales can fall before operating income reaches zero.
+- [o] 25%
+  > Breakeven sales are \$450,000 ÷ 40% = \$1,125,000, so sales can fall \$375,000, or 25% of \$1,500,000, before Cub breaks even.
+- 40%
+  > This is the contribution margin ratio (\$600,000 ÷ \$1,500,000). It is used to find breakeven sales, but it is not the margin of safety.
+- 75%
+  > This is breakeven sales as a percentage of budgeted sales (\$1,125,000 ÷ \$1,500,000). The margin of safety is the remaining 25%.
+
+The contribution margin ratio is \$600,000 ÷ \$1,500,000 = 40%, so breakeven sales are \$450,000 ÷ 40% = \$1,125,000. The margin of safety is \$1,500,000 - \$1,125,000 = \$375,000, or 25% of budgeted sales. The shortcut gives the same answer: operating income is \$150,000, so DOL is \$600,000 ÷ \$150,000 = 4.0, and the margin of safety percentage is 1 ÷ 4.0 = 25%.
+
+</MultipleChoice>
 
 ### Comparing Cost Structures: The Indifference Point {/* #comparing-cost-structures-the-indifference-point */}
 
@@ -222,6 +280,31 @@ $$
 | Discount rate | 10% | 17.0% | +7.0 points |
 
 The flip value for the discount rate is the project's IRR. The table turns an abstract NPV into a question management can judge: how confident are we that Bear Co. will sell at least 8,701 coolers a year for five years? Notice that 8,701 is well above the 7,000-cooler indifference point. At 7,000 coolers, automation only gets its \$600,000 back over five years; at 8,701, it also earns the 10% the money could earn elsewhere.
+
+<MultipleChoice>
+
+Grizzly Inc. is considering a \$400,000 machine with a five-year life and no salvage value, depreciated straight-line. The machine would save \$25 of direct labor per unit and add \$50,000 a year of cash fixed costs for a service contract. Grizzly budgets 8,000 units a year, its income tax rate is 25%, and it requires a 10% return. The present value of an ordinary annuity of \$1 for five periods at 10% is 3.790787. At approximately what annual volume would the machine's net present value be zero?
+
+- 5,200 units
+  > At this volume the machine adds no operating income: \$25 × 5,200 = \$130,000 just covers the \$50,000 contract and \$80,000 of depreciation. The cash flows then only return the \$400,000, with nothing earned on it, so the NPV at 10% is negative.
+- 6,221 units
+  > This ignores income taxes: it sets the pre-tax savings, less the \$50,000 contract, equal to the \$105,519 needed each year. The savings are taxed at 25%, and depreciation saves tax.
+- [o] 6,561 units
+  > The machine must return \$400,000 ÷ 3.790787 = \$105,519 a year after tax. Depreciation saves \$20,000 of tax, so after-tax savings must be \$85,519, or \$114,025 before tax, and (\$114,025 + \$50,000) ÷ \$25 = 6,561.
+- 7,628 units
+  > This leaves out the \$20,000 a year of tax saved by depreciation (\$80,000 × 25%), so it asks the after-tax savings, net of the contract, to cover all \$105,519.
+
+The NPV is zero when the annual after-tax cash flow equals \$400,000 ÷ 3.790787 = \$105,519:
+
+$$
+(\$25Q - \$50{,}000) \times 0.75 + \$80{,}000 \times 0.25 = \$105{,}519
+\qquad
+Q = 6{,}561 \text{ units}
+$$
+
+Volume could fall about 18% from the budgeted 8,000 units before the machine stops earning its 10% return. The 5,200-unit volume, where the machine's added operating income is zero, is lower because it ignores the time value of money.
+
+</MultipleChoice>
 
 ---
 
@@ -336,6 +419,23 @@ A classification model predicts a category. Bear Co.'s sales team uses one to sc
 | **Total** | **36** | **264** | **300** |
 
 **Accuracy**, the share of all predictions that were right, is (27 + 246) ÷ 300 = 91%. **Precision**, the share of flagged dealers that actually left, is 27 ÷ 45 = 60%. **Recall**, the share of departing dealers that the model caught, is 27 ÷ 36 = 75%. Accuracy alone flatters the model: because most dealers stay, a rule that predicts nobody will ever leave is right 264 ÷ 300 = 88% of the time and catches no one. Precision and recall show what the model is worth. If the sales team visits the 45 flagged dealers, 60% of the visits go to dealers who really are at risk, and the visits reach three of every four dealers who would otherwise leave.
+
+<MultipleChoice>
+
+Moon Bear Outdoors tested a model that flags dealers likely to stop carrying its products. Of its 500 dealers, the model flagged 60, and 36 of the flagged dealers left. In all, 48 dealers left. What is the model's precision?
+
+- [o] 60.0%
+  > Precision is the share of flagged dealers that actually left: 36 ÷ 60.
+- 75.0%
+  > This is recall, the share of departing dealers the model caught: 36 ÷ 48. Precision looks at the flagged dealers instead.
+- 90.4%
+  > This is the accuracy of a rule that predicts no dealer will leave: 452 ÷ 500. It is a benchmark for accuracy, not the model's precision.
+- 92.8%
+  > This is accuracy: the 36 departing dealers flagged plus the 428 staying dealers not flagged, 464 of 500. Accuracy counts every correct prediction, not only the flags.
+
+Of the 60 flagged dealers, 36 left and 24 stayed; of the 440 not flagged, 12 left and 428 stayed. Precision is 36 ÷ 60 = 60%, recall is 36 ÷ 48 = 75%, and accuracy is (36 + 428) ÷ 500 = 92.8%, only a little better than the 90.4% a rule predicting that nobody leaves would score. Precision tells the sales team that 60% of its visits to flagged dealers would go to dealers who really are at risk.
+
+</MultipleChoice>
 
 ---
 

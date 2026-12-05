@@ -184,6 +184,31 @@ Closing **underapplied** overhead to cost of goods sold **increases** cost of go
 
 :::
 
+<MultipleChoice>
+
+Kodiak Corp. builds custom trailers and applies manufacturing overhead to jobs using machine hours. At the start of Year 2, it estimated overhead of \$504,000 and 36,000 machine hours. During Year 2, its jobs used 34,000 machine hours, and actual overhead was \$487,000. Before any adjustment for overhead, cost of goods sold was \$1,250,000. Kodiak closes over- or underapplied overhead to cost of goods sold. What amount should Kodiak report as cost of goods sold for Year 2?
+
+- \$1,233,000
+  > This compares actual overhead with the \$504,000 estimate and treats the \$17,000 difference as overapplied. Over- or underapplied overhead compares actual overhead with the overhead applied to jobs, \$476,000.
+- \$1,239,000
+  > This finds the \$11,000 difference but treats it as overapplied. Actual overhead exceeded applied overhead, so the balance is underapplied and adds to cost of goods sold.
+- \$1,250,000
+  > This leaves the overhead balance open. Jobs were charged \$11,000 less overhead than Kodiak incurred, and closing that debit balance adds it to cost of goods sold.
+- [o] \$1,261,000
+  > Applied overhead is 34,000 hours × \$14 = \$476,000, so \$11,000 is underapplied, and closing it raises cost of goods sold from \$1,250,000.
+
+The predetermined rate is \$504,000 ÷ 36,000 = \$14 per machine hour, so jobs absorbed 34,000 × \$14 = \$476,000 of overhead. Actual overhead of \$487,000 exceeds that by \$11,000, a debit (underapplied) balance in Manufacturing Overhead, which is closed to cost of goods sold:
+
+```journal
+Dec 31, Year 2
+Dr. Cost of Goods Sold[x] 11,000
+Cr. Manufacturing Overhead[clr] 11,000
+```
+
+Cost of goods sold becomes \$1,261,000. Closing underapplied overhead increases cost of goods sold and lowers income; closing overapplied overhead does the opposite.
+
+</MultipleChoice>
+
 ---
 
 ## Process Costing {/* #process-costing */}
@@ -313,6 +338,23 @@ FIFO equivalent units equal weighted average equivalent units minus the work alr
 
 :::
 
+<MultipleChoice>
+
+Cub Co.'s Mixing Department makes paint. It adds all materials at the start of the process and conversion costs evenly. On July 1, Year 2, it had 5,000 gallons in process that were 60% complete as to conversion. It started 30,000 gallons in July, and on July 31 it had 8,000 gallons in process that were 25% complete as to conversion. Conversion costs added in July were \$520,000. Under the FIFO method, what are the department's equivalent units of conversion for July?
+
+- 24,000
+  > This counts the 22,000 gallons started and completed and the 2,000 equivalent units in ending work in process, but leaves out the work done in July to finish the beginning gallons.
+- [o] 26,000
+  > July's work is 2,000 equivalent units to finish the beginning gallons (5,000 × 40%), 22,000 gallons started and completed, and 2,000 in ending work in process (8,000 × 25%).
+- 27,000
+  > This counts the 60% of conversion done in June on the beginning gallons. FIFO counts the work done this period, which is the remaining 40%.
+- 29,000
+  > This is the weighted average count: 27,000 gallons completed plus 2,000 in ending work in process. It treats June's work on the beginning gallons as if it were done in July.
+
+The department completed 5,000 + 30,000 - 8,000 = 27,000 gallons: the 5,000 beginning gallons and 22,000 started and completed. FIFO equivalent units measure only July's work: (5,000 × 40%) + 22,000 + (8,000 × 25%) = 2,000 + 22,000 + 2,000 = 26,000. As a check, the weighted average count of 29,000 less the 3,000 equivalent units already in beginning work in process (5,000 × 60%) also gives 26,000. July's conversion cost per equivalent unit is \$520,000 ÷ 26,000 = \$20.
+
+</MultipleChoice>
+
 ---
 
 ## Activity-Based Costing (ABC) {/* #activity-based-costing-abc */}
@@ -371,6 +413,31 @@ A company that prices at cost plus a markup would, under the traditional system,
 ABC costs more to design and run than a single plantwide rate: someone has to define the activities, track the drivers, and update the rates. It earns that cost when overhead is a large share of total cost, when products differ in batch sizes, complexity, or the support they need (so they consume activities in proportions that differ from their volumes), and when the company makes pricing, product mix, or outsourcing decisions based on product cost. A telling symptom is a company that keeps losing its high-volume products to competitors while winning the specialty work no one else wants: its traditional costs overstate the first and understate the second. When a company makes one product, or several products that use every activity in proportion to volume, ABC and traditional allocation give about the same answer and ABC is not worth the effort.
 
 ABC is not limited to factories. Service firms use it to cost engagements and customers, and the same logic applies to selling and administrative costs: a customer who places many small rush orders consumes more order processing than one who places a few large ones. Use the results with care, though. An activity rate is still an average, and allocated facility-level and product-sustaining costs may not disappear if a product is dropped. For a keep-or-drop decision, the relevant costs are the ones that would actually change, as [Relevant Costs: Make, Buy, or Replace](../business-analysis-prospective/investment-alternatives.md#relevant-costs-make-buy-or-replace) explains.
+
+<MultipleChoice>
+
+Moon Bear Outdoors makes a Standard and a Deluxe camp stove. It applies overhead at a single plantwide rate per machine hour and is testing activity-based costing with these cost pools:
+
+| Activity pool | Cost | Cost driver | Total driver volume | Used by Deluxe |
+|---|---:|---|---:|---:|
+| Machine setups | \$240,000 | Setups | 400 | 60 |
+| Material handling | 90,000 | Material moves | 1,500 | 150 |
+| Machining | 360,000 | Machine hours | 18,000 | 1,200 |
+
+This year Moon Bear made 19,000 Standard stoves and 1,000 Deluxe stoves. Each Deluxe stove uses \$40 of direct materials and \$25 of direct labor. What is the cost of one Deluxe stove under activity-based costing?
+
+- \$69.00
+  > This is the overhead per stove under ABC (\$69,000 ÷ 1,000). The product cost also includes the \$65 of direct materials and direct labor.
+- \$99.50
+  > This spreads the \$690,000 of overhead evenly over all 20,000 stoves (\$34.50 each). Allocating by units ignores how many setups and moves each product needs.
+- \$111.00
+  > This uses the plantwide rate: \$690,000 ÷ 18,000 machine hours is about \$38.33 per hour, or \$46,000 for Deluxe's 1,200 hours and \$46 per stove. That is the current system, not ABC.
+- [o] \$134.00
+  > Deluxe uses 60 setups × \$600, 150 moves × \$60, and 1,200 machine hours × \$20, a total of \$69,000, or \$69 per stove, plus \$65 of direct materials and labor.
+
+The activity rates are \$240,000 ÷ 400 = \$600 per setup, \$90,000 ÷ 1,500 = \$60 per move, and \$360,000 ÷ 18,000 = \$20 per machine hour. Deluxe uses \$36,000 + \$9,000 + \$24,000 = \$69,000 of overhead, or \$69 per stove, so its cost is \$40 + \$25 + \$69 = \$134. The plantwide rate assigns it only \$46 of overhead per stove. Deluxe is a low-volume product that needs 15% of the setups and 10% of the moves but only about 7% of the machine hours, so a rate based on machine hours undercosts it.
+
+</MultipleChoice>
 
 ---
 
@@ -440,6 +507,32 @@ Absorption income rises when production rises, even if sales do not. A manager r
 | Production greater than sales | Increases | Absorption costing |
 | Production less than sales | Decreases | Variable costing |
 | Production equals sales | No change | Same under both |
+
+<MultipleChoice>
+
+Sun Bear Co. began operations in Year 1. It produced 25,000 units and sold 20,000 units at \$60 each. Its costs for the year were:
+
+| Cost | Amount |
+|---|---:|
+| Variable manufacturing cost per unit | \$24 |
+| Fixed manufacturing overhead | 300,000 |
+| Variable selling and administrative cost per unit sold | 3 |
+| Fixed selling and administrative cost | 150,000 |
+
+What amount should Sun Bear report as operating income for Year 1 under absorption costing?
+
+- \$150,000
+  > This subtracts the \$60,000 of fixed overhead in ending inventory from variable costing income instead of adding it. When production exceeds sales, absorption costing defers fixed overhead in inventory, so its income is higher.
+- \$210,000
+  > This is operating income under variable costing, which expenses all \$300,000 of fixed overhead. Absorption costing carries \$60,000 of it in the 5,000 unsold units.
+- [o] \$270,000
+  > Fixed overhead is \$12 per unit (\$300,000 ÷ 25,000), so each unit costs \$36. Sales of \$1,200,000 less cost of goods sold of \$720,000 and selling and administrative costs of \$210,000 leave \$270,000.
+- \$300,000
+  > This also treats the \$150,000 of fixed selling and administrative cost as a product cost (\$6 per unit) and defers \$30,000 of it in ending inventory. Selling and administrative costs are period costs under both methods.
+
+Under absorption costing, fixed manufacturing overhead is a product cost: \$300,000 ÷ 25,000 units = \$12 per unit, for a unit cost of \$24 + \$12 = \$36. Cost of goods sold is 20,000 × \$36 = \$720,000, so gross profit is \$480,000. Selling and administrative costs are period costs under both methods: (20,000 × \$3) + \$150,000 = \$210,000, which leaves operating income of \$270,000. Variable costing income is \$210,000, and the \$60,000 difference is the fixed overhead in the 5,000 units of ending inventory (5,000 × \$12).
+
+</MultipleChoice>
 
 ---
 

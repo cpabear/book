@@ -211,7 +211,7 @@ graph LR
     EM --> L["Leverage"]
 ```
 
-Revenue and average assets cancel out when the three terms are multiplied, leaving net income over average equity. The equity multiplier is the leverage term: the more of the assets financed with debt, the higher it is.
+Revenue and average assets cancel out when the three terms are multiplied, leaving net income over average equity. The equity multiplier is the leverage term: the more of the assets financed with debt, the higher it is. When a question gives the debt-to-equity ratio instead, convert it. Assets equal liabilities plus equity, so the equity multiplier is 1 + debt-to-equity: a company with a debt-to-equity ratio of 0.8 has an equity multiplier of 1.8.
 
 ### Five-Component DuPont Model {/* #five-component-dupont-model */}
 
@@ -239,6 +239,23 @@ $$
 | **ROE** | **19.2%** | **22.0%** |
 
 Kodiak Partners' ROE rose from 19.2% to 22.0%. The improvement came from higher profitability (margin up from 8% to 10%), which more than offset a small decline in asset efficiency (turnover down from 1.20x to 1.10x). Leverage did not change, so the higher ROE does not reflect added financial risk.
+
+<MultipleChoice>
+
+For Year 2, Polar Inc. reported a net profit margin of 6%, an operating margin of 10%, and a total asset turnover of 1.5 times, based on average total assets. Its average total liabilities were 1.5 times its average stockholders' equity. What was Polar's return on average stockholders' equity for Year 2?
+
+- 9.0%
+  > This is return on assets (6% × 1.5). It leaves out the equity multiplier, the leverage that turns a return on assets into a return on equity.
+- 13.5%
+  > This uses the debt-to-equity ratio of 1.5 as the equity multiplier. The multiplier is assets divided by equity, and assets include the equity itself, so it is 1 + 1.5 = 2.5.
+- 15.0%
+  > This multiplies the net profit margin by the equity multiplier (6% × 2.5) but leaves out asset turnover, the middle term of the DuPont model.
+- [o] 22.5%
+  > A net profit margin of 6% × asset turnover of 1.5 × an equity multiplier of 2.5 gives 22.5%. The multiplier is 1 plus the debt-to-equity ratio of 1.5.
+
+The three-component DuPont model multiplies net profit margin, asset turnover, and the equity multiplier. Because assets equal liabilities plus equity, average assets are 1.5 + 1 = 2.5 times average equity, so ROE = 6% × 1.5 × 2.5 = 22.5%. In dollars, if revenue were \$3,000,000, net income would be \$180,000, average assets \$2,000,000, and average equity \$800,000, and \$180,000 ÷ \$800,000 = 22.5%. The operating margin is not needed, because the three-component model starts from the net profit margin.
+
+</MultipleChoice>
 
 ---
 
@@ -301,6 +318,23 @@ The ratios move as well. Debt-to-equity and debt-to-assets rise because liabilit
 A transaction that changes current assets and current liabilities by the **same amount** leaves working capital unchanged but still moves the current ratio, unless the ratio is exactly 1.0. Suppose Polar Inc. (current ratio 1.60, from \$240,000 ÷ \$150,000) pays \$50,000 of accounts payable in cash. The ratio rises to \$190,000 ÷ \$100,000 = 1.90, while working capital stays at \$90,000. When the current ratio is below 1.0, the same payment lowers it. The [Risk Management](../business-analysis-prospective/risk-management.md) chapter applies this approach to proposed transactions.
 
 :::
+
+<MultipleChoice>
+
+Bear Co. has current assets of \$400,000, of which \$240,000 is cash, short-term investments, and net receivables, and current liabilities of \$200,000. Bear then buys \$50,000 of inventory on account. What is the effect of the purchase on Bear's current ratio and quick ratio, respectively?
+
+- [o] Decrease; decrease
+  > The current ratio falls from 2.0 to 1.8 (\$450,000 ÷ \$250,000), because adding the same amount to both sides pulls a ratio above 1.0 toward 1.0. The quick ratio falls from 1.2 to 0.96 (\$240,000 ÷ \$250,000), because the payable adds to the denominator while inventory stays out of the numerator.
+- Decrease; no effect
+  > The current ratio is right, but the quick ratio changes too. Inventory is left out of the quick ratio's numerator, yet the new account payable is a current liability and enlarges its denominator.
+- No effect; decrease
+  > Equal increases in current assets and current liabilities leave working capital unchanged, not the current ratio. A ratio stays the same only if it is exactly 1.0 to begin with.
+- Increase; no effect
+  > This counts the new inventory but not the account payable that came with it. Both sides of the current ratio rise by \$50,000, and the payable also lowers the quick ratio.
+
+Before the purchase, the current ratio is \$400,000 ÷ \$200,000 = 2.0 and the quick ratio is \$240,000 ÷ \$200,000 = 1.2. The purchase adds \$50,000 to inventory and to accounts payable, so the current ratio becomes \$450,000 ÷ \$250,000 = 1.8 and the quick ratio \$240,000 ÷ \$250,000 = 0.96. Working capital stays at \$200,000. When a ratio is above 1.0, an equal increase in its numerator and denominator lowers it, and any new current liability that brings no quick asset with it lowers the quick ratio.
+
+</MultipleChoice>
 
 ---
 
