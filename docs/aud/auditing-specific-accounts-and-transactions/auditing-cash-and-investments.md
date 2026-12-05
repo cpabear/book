@@ -30,7 +30,26 @@ The client's year-end bank reconciliation connects the balance the bank reports 
 
 The key evidence for steps 3 and 4 is a **cutoff bank statement**: a statement covering a short period after year-end (often 7 to 10 days) that the bank sends **directly to the auditor**. Because it never passes through the client's hands, the client cannot alter it to hide a problem.
 
+The cutoff bank statement also supports a test in the other direction. The auditor compares the checks dated on or before year-end that cleared on the cutoff statement with the list of outstanding checks. A check that cleared but is missing from the list means outstanding checks were understated, which inflates the adjusted bank balance. Leaving checks off the list is a classic way for an employee who prepares the reconciliation to hide a cash shortage, and tracing only the checks on the list will never find it.
+
 **Example.** Kodiak Partners' December 31 bank reconciliation shows a balance per bank of \$425,000, outstanding checks of \$42,000, and a deposit in transit of \$15,000. The auditor agrees \$425,000 to the bank confirmation and recalculates: \$425,000 - \$42,000 + \$15,000 = \$398,000, which agrees with the general ledger. Using the cutoff bank statement through January 10, the auditor confirms that the outstanding checks cleared and that the bank recorded the \$15,000 deposit on January 2.
+
+<MultipleChoice>
+
+Bear Co.'s cashier receives cash, records cash receipts, and prepares the monthly bank reconciliation. The auditor suspects that the cashier has taken cash and concealed the shortage by leaving some checks off the list of outstanding checks on the December 31, Year 1, reconciliation. The auditor has obtained a cutoff bank statement directly from the bank. Which procedure would most likely detect the concealment?
+
+- Tracing each check on the outstanding check list to the cutoff bank statement
+  > This starts from the listed checks and confirms that they were real and cleared. A check left off the list is never selected, so this direction cannot find it.
+- Agreeing the balance per bank on the reconciliation to the bank confirmation
+  > The balance per bank is correct; the concealment is in a reconciling item. Agreeing the bank balance does not reveal checks missing from the outstanding list.
+- Tracing the deposits in transit to deposits on the cutoff bank statement
+  > This tests whether the listed deposits were real and timely. The suspected scheme understates outstanding checks rather than inventing deposits.
+- [o] Comparing checks dated by year-end that cleared in January with the list
+  > Checks dated on or before December 31 that cleared in early January were outstanding at year-end. Any such check missing from the list reveals understated outstanding checks.
+
+Understating outstanding checks raises the adjusted bank balance so that it agrees with a book balance that includes cash the cashier has taken. To detect it, the auditor starts from evidence outside the reconciliation, the checks dated on or before year-end that cleared on the cutoff bank statement, and compares them with the list of outstanding checks. The cutoff statement comes directly from the bank, so the cashier cannot alter it. Tracing the listed checks tests the other direction and would not find the omitted ones.
+
+</MultipleChoice>
 
 ---
 
@@ -41,6 +60,23 @@ The key evidence for steps 3 and 4 is a **cutoff bank statement**: a statement c
 **Lapping** hides the theft of customer payments by applying later payments to the accounts of earlier customers. An employee at Panda Industries pockets a \$1,000 check from Customer A. When Customer B pays \$1,200, the employee credits \$1,000 of it to Customer A's account. When Customer C pays, part of that payment goes to Customer B, and so on. The shortage never disappears; it just moves from account to account, usually growing over time.
 
 Lapping requires an employee who handles cash receipts and can also post to customer accounts, so the best prevention is segregating those duties. To detect it, the auditor compares the names, dates, and amounts on the **detailed deposit slips** (or the remittance list prepared when mail is opened) with the postings to individual customer accounts. Lapping shows up as payments posted to the wrong customers or posted days after the cash arrived. **Confirming receivables** can also expose it, because customers whose payments were diverted report balances lower than the client's records show.
+
+<MultipleChoice>
+
+At Panda Industries, the same employee opens the mail, prepares the daily deposit, and posts customer payments to the accounts receivable subsidiary ledger. The auditor is concerned that the employee may be stealing customer payments and covering the shortage with later payments from other customers. Which procedure would most likely detect this scheme?
+
+- Preparing a schedule of transfers between Panda's bank accounts around year-end
+  > A bank transfer schedule is the tool for kiting, which exploits the float between banks. It says nothing about which customer accounts were credited for which payments.
+- [o] Comparing the details on deposit slips with the postings to customer accounts
+  > Lapping shows up as payments posted to the wrong customers or days after the cash arrived. Matching names, dates, and amounts on the deposit detail to the customer postings exposes it.
+- Tracing deposits in transit on the reconciliation to the cutoff bank statement
+  > This tests whether year-end deposits were real and recorded in the right period. Lapped payments are deposited; the problem is the account they are posted to.
+- Counting petty cash on a surprise basis on the last day of the year
+  > A surprise count tests the petty cash fund. The scheme involves customer remittances and receivables postings, not petty cash.
+
+The scheme described is lapping: stealing one customer's payment and applying later payments to that customer's account. Lapping requires one person to handle receipts and post to customer accounts, so segregating those duties prevents it. To detect it, the auditor compares the detail of deposit slips (or the remittance list) with the postings to individual customer accounts, looking for payments credited to the wrong customer or posted later than they were received. Confirming receivables can also reveal it.
+
+</MultipleChoice>
 
 ### Kiting {/* #kiting */}
 
@@ -109,6 +145,23 @@ Fair value is an accounting estimate, so AU-C 540 (as revised by SAS 143) and, f
 The auditor's responsibility is to evaluate fair value **as of the measurement date**, using conditions that existed at that date. The auditor is not responsible for predicting future market moves. A market decline in February does not make a December 31 fair value wrong, although a significant decline may call for a subsequent events disclosure.
 
 Disclosure is part of the measurement, not an afterthought. The auditor checks that the notes present the level of the hierarchy for each class of securities, the valuation techniques and significant inputs for Level 2 and Level 3 measurements, and (for Level 3) a reconciliation of the opening and closing balances.
+
+<MultipleChoice>
+
+Kodiak Corp. reports listed equity securities at their fair value of \$5,000,000 at December 31, Year 1, based on closing exchange prices, which the auditor has agreed to an independent source. Before the auditor's report date, a broad market decline in February, Year 2, reduces the securities' fair value to \$3,500,000. What should the auditor do?
+
+- Require Kodiak to remeasure the securities at their February fair value
+  > Fair value is measured as of the balance sheet date, using conditions that existed then. A decline in February reflects later conditions, so it is not recognized in the Year 1 statements.
+- Qualify the opinion because the year-end fair value is no longer reliable
+  > The year-end value was supported by closing prices at the measurement date. Later market moves do not make it unreliable, and nothing limits the auditor's evidence.
+- [o] Accept the year-end value and evaluate whether the decline must be disclosed
+  > The decline is a nonrecognized subsequent event. The year-end measurement stands, and the auditor evaluates whether the decline is significant enough that disclosure is needed to keep the statements from being misleading.
+- Take no action, because events after year-end are outside the scope of the audit
+  > The auditor's responsibility extends to subsequent events up to the report date. A significant decline may require disclosure, which the auditor must evaluate.
+
+The auditor evaluates fair value as of the measurement date, using conditions that existed at that date, and is not responsible for predicting later market moves. A market decline after year-end does not change the December 31 measurement, so no adjustment is made. Because the decline happened before the report date, the auditor considers whether it is significant enough to require disclosure as a nonrecognized subsequent event.
+
+</MultipleChoice>
 
 ### Pricing Services and Broker Quotes {/* #pricing-services-and-broker-quotes */}
 

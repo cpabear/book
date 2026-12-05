@@ -40,6 +40,23 @@ The **sampling unit** is the individual item the auditor selects and examines. I
 
 A few practical rules follow from the definition of a deviation. If a selected document has been properly voided, the auditor replaces it with another item, because a voided purchase order was never subject to the control. If a selected document cannot be found, the auditor treats it as a **deviation**, because there is no evidence the control was performed.
 
+<MultipleChoice>
+
+The auditor of Kodiak Partners tests the approval of disbursement vouchers using a random sample of 60 voucher numbers. Two of the selected vouchers were properly voided before they were used, and one selected voucher cannot be located. How should the auditor treat the two voided vouchers and the missing voucher, respectively?
+
+- Replace them with other vouchers; replace it with another voucher
+  > Replacing the voided vouchers is right, but a voucher that cannot be found is not simply swapped out. Without the document, there is no evidence the control was performed.
+- [o] Replace them with other vouchers; count it as a deviation
+  > A properly voided voucher was never subject to the approval control, so it is replaced. A missing voucher offers no evidence of approval, so it counts as a deviation.
+- Count them as deviations; replace it with another voucher
+  > This reverses the two rules. Properly voided vouchers did not fail the control, while a missing one is treated as a failure.
+- Count them as deviations; count it as a deviation
+  > A properly voided voucher was never processed or paid, so its lack of approval is not a control failure. Counting it overstates the deviation rate.
+
+The sample must come from items subject to the control. A properly voided document never was, so the auditor replaces it with another randomly selected item. A selected document that cannot be found is different: the auditor has no evidence that the control was performed, so it is treated as a deviation. Here the auditor replaces the two voided vouchers and counts one deviation.
+
+</MultipleChoice>
+
 ---
 
 ## Determining the Sample Size {/* #determining-the-sample-size */}
@@ -60,6 +77,23 @@ The **tolerable deviation rate** is the highest rate of deviation the auditor ca
 Confidence level and the expected deviation rate move in the **same direction** as sample size. The tolerable deviation rate moves in the **opposite direction**. If the auditor expects the deviation rate to be at or above the tolerable rate, the test cannot support reliance, so the auditor assesses control risk at the maximum and does not perform it.
 
 To see the size of the effect, consider a sample planned at 95% confidence with no deviations expected. A tolerable rate of 5% requires 59 items. Doubling the tolerable rate to 10% cuts the sample to 29 items. The expected rate pushes the other way: keeping the 5% tolerable rate, an expected rate of 1% raises the sample to 93 items, and an expected rate of 2% raises it to 181. These sizes come from published sampling tables, so you do not need to memorize them; what you need to know is which way each factor moves the sample size.
+
+<MultipleChoice>
+
+The auditor of Bear Co. is planning an attribute sample to test the approval of credit memos. Holding all other factors constant, which of the following changes would reduce the required sample size?
+
+- Raising the confidence level from 90% to 95%
+  > Higher confidence means a lower acceptable risk of assessing control risk too low, which requires a larger sample, not a smaller one.
+- Raising the expected deviation rate from 1% to 2%
+  > The more deviations the auditor expects, the larger the sample needed to conclude that the true rate does not exceed the tolerable rate.
+- Increasing the population from 5,000 to 50,000 credit memos
+  > Population size has little effect on sample size for large populations. If anything, a larger population increases the sample slightly.
+- [o] Raising the tolerable deviation rate from 5% to 8%
+  > The tolerable rate moves opposite to sample size. Accepting a higher rate of deviation, for example because the auditor plans less reliance on the control, allows a smaller sample.
+
+In attribute sampling, the confidence level and the expected deviation rate move in the same direction as sample size, and the tolerable deviation rate moves in the opposite direction. Population size matters little except for very small populations. Of the four changes, only a higher tolerable deviation rate reduces the sample.
+
+</MultipleChoice>
 
 ---
 
@@ -148,3 +182,20 @@ An auditor whose initial sample fails may test more items, but the original and 
 **Discovery sampling** is a form of attribute sampling designed to find **at least one** deviation if deviations exist at or above a very low rate. It is used when the expected deviation rate is near zero and a single deviation would be significant, such as testing whether any unauthorized wire transfers occurred at Grizzly Industries.
 
 The auditor sets the sample size so that, if the deviation rate in the population were at or above the critical rate, the sample would almost certainly contain at least one. If the sample turns up no deviations, the auditor concludes, at the planned confidence level, that the rate is below the critical rate. If even one deviation appears, that conclusion is no longer possible, and the auditor typically stops sampling and investigates the deviation directly.
+
+<MultipleChoice>
+
+The auditor of Polar Inc. is choosing a sampling approach for four procedures. For which procedure is discovery sampling most appropriate?
+
+- Estimating the rate of missing approvals on purchase orders
+  > Estimating a deviation rate for comparison with a tolerable rate is ordinary attribute sampling. Discovery sampling is for finding at least one occurrence of a critical deviation.
+- Estimating the dollar misstatement in the pricing of inventory
+  > Dollar amounts call for variables sampling, such as PPS or classical variables sampling, not an attribute method.
+- [o] Determining whether any wire transfers lacked authorization
+  > An unauthorized wire transfer is expected to be rare, and even one would be significant. Discovery sampling is designed to find at least one if they occur at or above a very low rate.
+- Testing a control whose expected deviation rate is about 4%
+  > Discovery sampling assumes an expected deviation rate near zero. A control expected to fail 4% of the time would produce deviations in almost any sample, so the method would add nothing.
+
+Discovery sampling is a form of attribute sampling used when the expected deviation rate is near zero and a single deviation would be significant, as with fraud or unauthorized transactions. The sample is sized so that, if the population rate were at or above a critical rate, at least one deviation would almost certainly appear. Finding none supports the conclusion that the rate is below the critical rate; finding one usually leads the auditor to investigate rather than continue sampling.
+
+</MultipleChoice>

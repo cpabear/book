@@ -88,6 +88,23 @@ The auditor's view of the **control environment** shapes the overall response. W
 
 A risk of material misstatement is **identified** when there is a reasonable possibility that a misstatement will occur and, if it does, a reasonable possibility that it will be material. An assertion with an identified risk of material misstatement is a **relevant assertion**, and an account, class of transactions, or disclosure with at least one relevant assertion is **significant**.
 
+<MultipleChoice>
+
+In planning the audit of Kodiak Corp., the auditor identifies the following four risks of material misstatement. Which of them is most likely a risk at the financial statement level, calling for an overall response?
+
+- Kodiak's Level 3 investments may be overvalued because the valuation model is complex
+  > Complexity raises inherent risk, but this risk concerns one assertion (valuation) for one account. It calls for further audit procedures aimed at that assertion.
+- Sales shipped in the last week of the year may be recorded in the wrong period
+  > A cutoff risk relates to a specific class of transactions and assertion. It is addressed with assertion-level procedures such as cutoff testing.
+- [o] Kodiak's CEO dominates the board and has overridden controls in the past
+  > Doubts about management's integrity and a weak control environment are pervasive. They could affect many assertions at once, so they are financial statement level risks that call for overall responses.
+- The warranty reserve for a newly launched product may be understated
+  > Uncertainty about a new product's claims affects the valuation and completeness of one liability. It is an assertion-level risk.
+
+Financial statement level risks are pervasive: they relate to the statements as a whole and could affect many assertions. Examples are a weak control environment, doubts about management's integrity, and going concern problems. They call for overall responses, such as emphasizing professional skepticism, assigning more experienced staff, increasing supervision, and building in unpredictability. Assertion-level risks relate to specific classes of transactions, account balances, and disclosures and call for further audit procedures aimed at them.
+
+</MultipleChoice>
+
 ---
 
 ## Significant Risks {/* #significant-risks */}
@@ -153,6 +170,23 @@ If a question describes higher inherent risk (complex estimates, fraud risk fact
 :::
 
 Once procedures are performed, the misstatements found are classified as factual, judgmental, or projected and evaluated against materiality, as described in [Misstatements and Internal Control Deficiencies](../completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies.md).
+
+<MultipleChoice>
+
+Last year, the auditor of Bear Co. assessed the risk of material misstatement for the existence of accounts receivable as low and confirmed a small sample of balances at October 31, two months before year-end. This year, Bear adopted a bonus plan based on each sales manager's December sales, and the auditor's walkthrough shows that billing clerks no longer check for a shipping document before issuing an invoice. The auditor raises the assessed risk to high. Which change to the substantive procedures for receivables is most appropriate?
+
+- Confirm the balances at September 30, to leave more time to follow up on exceptions
+  > Moving the work earlier increases the period the auditor must cover with other procedures. A higher assessed risk calls for testing at or near the balance sheet date, not further from it.
+- [o] Confirm the balances at year-end, and increase the number of accounts confirmed
+  > A higher risk of material misstatement leaves a lower acceptable detection risk. Moving the confirmations to year-end (timing) and confirming more accounts (extent) both lower detection risk.
+- Replace confirmations with a comparison of the receivables turnover to last year
+  > Analytical procedures are less persuasive than external confirmations. With a higher assessed risk, the auditor needs more persuasive evidence, not less.
+- Rely on the billing clerks' review of shipping documents so that fewer accounts are confirmed
+  > The walkthrough shows the control is no longer performed, so it cannot be relied on. Control risk is at the maximum, and substantive work cannot be reduced on the strength of that control.
+
+Detection risk moves opposite to the assessed risk of material misstatement. When the assessed risk rises, the auditor lowers detection risk by changing the nature (more reliable procedures, such as confirmations and tests of details), the timing (at or near year-end rather than an interim date), and the extent (larger samples) of substantive procedures. The December bonus gives an incentive to record fictitious sales, and the lapsed billing control gives the opportunity, so the confirmation work should move to year-end and expand.
+
+</MultipleChoice>
 
 ---
 

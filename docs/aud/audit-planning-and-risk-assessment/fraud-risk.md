@@ -101,6 +101,23 @@ Responses work at two levels:
 - **Overall responses**: assigning more experienced staff and closer supervision, evaluating whether management's choice of accounting policies (especially for subjective measurements and complex transactions) suggests fraudulent reporting, and building **unpredictability** into the audit (testing accounts or locations not normally tested, changing the timing, using different sampling methods)
 - **Assertion-level responses**: changing the nature, timing, and extent of procedures, for example confirming contract terms with customers in addition to balances, or counting inventory at year-end at locations chosen without notice
 
+<MultipleChoice>
+
+Panda Industries has twelve warehouses. In prior audits, the auditor observed inventory counts at the same four largest warehouses each year, always with several weeks' notice. In response to an assessed risk of fraud, the auditor wants to build an element of unpredictability into this year's audit. Which of the following responses would best achieve that?
+
+- Assigning staff with more inventory experience to the four large warehouses
+  > More experienced staff is an appropriate overall response to fraud risk, but sending them to the same sites with the same notice changes nothing that management could anticipate.
+- Doubling the number of test counts made at each of the four large warehouses
+  > More test counts increase the extent of a familiar procedure at familiar locations. Management would still know exactly where the auditor will be and when.
+- Scheduling the observations at the four large warehouses on the usual dates
+  > Repeating last year's locations and timing is the opposite of unpredictability. Anyone planning to conceal a shortage would know where to move inventory.
+- [o] Observing counts, without advance notice, at warehouses not visited before
+  > Testing locations not normally tested, without telling management in advance, is a textbook way to make the audit harder to anticipate and to defeat concealment.
+
+AU-C 240 requires the auditor to incorporate an element of unpredictability in selecting the nature, timing, and extent of procedures, because people who commit fraud often know what auditors usually do. Examples include testing accounts or locations not normally tested, changing the timing of procedures, using different sampling methods, and performing procedures without advance notice. Assigning more experienced staff and increasing test counts are useful responses, but neither makes the audit less predictable.
+
+</MultipleChoice>
+
 ### 6. Evaluate the Evidence {/* #6-evaluate-the-evidence */}
 
 The auditor considers whether analytical procedures performed near the end of the audit indicate a previously unrecognized fraud risk. When a misstatement is found, the auditor considers whether it may be **intentional**. If it may be, the auditor evaluates the implications, especially for management's integrity and the reliability of its representations, because a fraud is unlikely to be an isolated event. If a fraud or suspected fraud raises doubts about whether the auditor can continue the audit (for example, because management will not take appropriate action), the auditor considers its legal and professional responsibilities, including whether to withdraw from the engagement.
@@ -108,6 +125,23 @@ The auditor considers whether analytical procedures performed near the end of th
 ### 7. Communicate {/* #7-communicate */}
 
 If the auditor has identified fraud, or has information indicating that fraud may exist, the auditor brings it to the attention of the **appropriate level of management** on a timely basis. Fraud involving management, employees with significant roles in internal control, or anyone else when the fraud causes a material misstatement is communicated to **those charged with governance**. Reporting outside the entity is ordinarily prevented by confidentiality, unless a legal or regulatory requirement, a subpoena, a successor auditor's inquiries, or government audit requirements call for it.
+
+<MultipleChoice>
+
+During the audit of Polar Inc., a nonissuer, the auditor discovers that a warehouse clerk stole inventory costing \$3,000 and altered the perpetual records to hide it. The clerk has no significant role in Polar's internal control, and overall materiality is \$400,000. Which of the following is the auditor required to do?
+
+- [o] Communicate the theft on a timely basis to an appropriate level of management
+  > Any identified fraud, whatever its size, is brought to the attention of an appropriate level of management on a timely basis, so that those primarily responsible for preventing and detecting fraud can act.
+- Communicate the theft to those charged with governance, as for every fraud found
+  > Communication to those charged with governance is required for fraud involving management, employees with significant roles in internal control, or anyone else when the fraud causes a material misstatement. A clerk's immaterial theft meets none of these.
+- Report the theft to law enforcement, because the clerk committed a crime
+  > The auditor's duty of confidentiality ordinarily prevents reporting to outside parties, and deciding whether a crime occurred is a legal determination, not the auditor's.
+- Take no further action, because the theft is clearly immaterial to the statements
+  > Immaterial fraud still has to be communicated to management. It also says something about the controls over inventory, which the auditor considers in its evaluation.
+
+Under AU-C 240, when the auditor identifies fraud or has information indicating that fraud may exist, it communicates the matter on a timely basis to an appropriate level of management, usually at least one level above the people involved. Fraud involving management, employees with significant roles in internal control, or others when the fraud causes a material misstatement must also go to those charged with governance. The auditor may agree with those charged with governance to report smaller matters as well, but the standard does not require it here.
+
+</MultipleChoice>
 
 ---
 
@@ -178,6 +212,23 @@ For journal entries, the auditor first understands the entity's financial report
 Revenue recognition is a **rebuttable** presumption; management override is **not**. The three override procedures (journal entries, estimates, and unusual transactions) are required in every audit, regardless of the assessed risk.
 
 :::
+
+<MultipleChoice>
+
+In responding to the risk of management override at Grizzly Inc., the auditor reviews the journal entries recorded during the year to select entries for testing. Which of the following entries would the auditor most likely select?
+
+- The monthly depreciation entries generated automatically by the fixed asset system
+  > Automated, recurring entries produced by a system follow a set routine. They lack the characteristics of entries used to override controls, such as manual timing, unusual accounts, and missing support.
+- The biweekly payroll entries interfaced from the payroll system, net of withholdings
+  > Interfaced routine entries are processed by the system in the normal course of business. Payroll fraud is a misappropriation risk addressed elsewhere, not a sign of an override entry.
+- [o] A \$750,000 post-closing entry by the CFO to a seldom-used account, unexplained
+  > The entry has several fraud characteristics: it was made after closing, it is in round numbers, it uses a seldom-used account, it was made by someone who does not normally make entries, and it has no explanation.
+- The monthly utility accrual prepared by a staff accountant and reversed the next month
+  > A recurring accrual prepared by the person who normally makes it, and reversed on schedule, is a routine entry with little sign of manipulation.
+
+AU-C 240 requires the auditor to test the appropriateness of journal entries and other adjustments in every audit, focusing on the end of the period. Entries with fraud characteristics include entries to unrelated, unusual, or seldom-used accounts; entries made by people who do not normally make entries; entries recorded at the end of the period or after closing with little or no explanation; and entries in round numbers. Routine, system-generated entries carry the lowest risk of being used to override controls.
+
+</MultipleChoice>
 
 ---
 

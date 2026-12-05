@@ -82,6 +82,23 @@ Price elasticity of demand equals the percentage change in quantity demanded div
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Inc. sells lumber and other building products. Its going concern forecast assumes that demand will recover next year as the economy comes out of a recession. To evaluate that assumption, the auditor wants an economic indicator that tends to change before the economy as a whole does. Which indicator best meets that need?
+
+- [o] Building permits issued
+  > Building permits are a leading indicator: they rise or fall before construction and the wider economy do, and they bear directly on demand for Polar's products.
+- Gross domestic product
+  > GDP is a coincident indicator. It measures the economy's output as it happens, so it confirms a recovery rather than signaling one in advance.
+- The unemployment rate
+  > Unemployment is a lagging indicator. Employers tend to hire only after a recovery is under way, so the rate falls after the economy has already turned.
+- The consumer price index
+  > The CPI measures prices paid by consumers and tends to lag the business cycle. It says little about whether construction demand is about to recover.
+
+Economic indicators are grouped by when they move relative to the economy. Leading indicators, such as building permits, new orders, stock prices, and the gap between long-term and short-term interest rates, change first. Coincident indicators, such as GDP, industrial production, and payroll employment, move with it. Lagging indicators, such as the unemployment rate and consumer price inflation, change afterward. An auditor testing a forecast of recovery looks to leading indicators, preferably ones tied to the entity's own market.
+
+</MultipleChoice>
+
 ---
 
 ## Internal Factors {/* #internal-factors */}
@@ -110,6 +127,23 @@ For issuers, part of the understanding is the entity's responsibilities under th
 | **407** | The company discloses whether its audit committee includes at least one financial expert, and if not, why not |
 
 The provisions that govern auditors themselves, such as the prohibited nonaudit services, are covered in [SEC, PCAOB, and Other Independence Rules](../ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules.md).
+
+<MultipleChoice>
+
+Grizzly Inc. is an issuer. Its auditor is gaining an understanding of how the company meets its governance responsibilities under the Sarbanes-Oxley Act of 2002. Under the Act, which of the following is a responsibility of Grizzly's audit committee?
+
+- Certifying that each quarterly report fairly presents the company's financial position
+  > Section 302 places the certification of annual and quarterly reports on the CEO and CFO, not the audit committee.
+- Reporting annually on the effectiveness of internal control over financial reporting
+  > Section 404(a) requires management to assess and report on internal control over financial reporting. The audit committee oversees the process but does not issue the report.
+- Attesting to the effectiveness of internal control over financial reporting
+  > Under Section 404(b), the external auditor attests to internal control for larger public companies. That is the auditor's report, not the audit committee's.
+- [o] Appointing, compensating, and overseeing the work of the external auditor
+  > Section 301 makes the audit committee, made up of independent directors, directly responsible for appointing, compensating, and overseeing the auditor, and for procedures to handle complaints.
+
+The Sarbanes-Oxley Act divides governance responsibilities among several parties. The audit committee, made up of independent directors, appoints, compensates, and oversees the external auditor and sets up procedures for complaints, including confidential reports from employees (Section 301). The CEO and CFO certify each annual and quarterly report (Section 302). Management reports on internal control over financial reporting (Section 404(a)), and for larger public companies the auditor attests to it (Section 404(b)).
+
+</MultipleChoice>
 
 ---
 
@@ -166,6 +200,23 @@ Under AU-C 315, as revised by SAS 145, the auditor identifies the controls that 
 ## Business Processes and Walkthroughs {/* #business-processes-and-walkthroughs */}
 
 The auditor learns how each significant class of transactions is **initiated**, **authorized**, **recorded**, **processed**, **corrected**, and **reported**, and documents that flow with **flowcharts**, **process diagrams**, or **narratives**. A **walkthrough** follows a single transaction, such as one Bear Co. sale, from the customer's purchase order to the general ledger and the financial statements, using the entity's own documents and systems, to confirm the understanding and to evaluate the design and implementation of the controls along the way. [Business Processes and Walkthroughs](../internal-control/business-processes-and-walkthroughs.md) covers identifying significant processes and data flows, performing and documenting a walkthrough, and concluding whether transaction-level controls are effectively designed and placed in operation.
+
+<MultipleChoice>
+
+As part of obtaining an understanding of Bear Co.'s sales process, the auditor follows one credit sale from the customer's purchase order through shipping, billing, and posting to the general ledger, using Bear's own documents and systems and asking employees about the controls they perform at each step. What does this walkthrough primarily provide evidence about?
+
+- Whether the sales controls operated effectively throughout the year
+  > A single transaction shows how a control worked once. Evidence that a control operated effectively throughout the period requires tests of controls over a sample of transactions or periods.
+- [o] Whether the controls are suitably designed and implemented
+  > A walkthrough confirms the auditor's understanding of how transactions flow and lets it evaluate the design of the controls along the way and determine that they have been placed in operation.
+- Whether the sales recorded during the year actually occurred
+  > Occurrence of recorded sales is tested with substantive procedures, such as vouching a sample of recorded sales to shipping documents. One transaction says little about the whole class.
+- Whether the year-end receivables are stated at the right amount
+  > Valuation of receivables is addressed with substantive procedures, such as reviewing the aging and subsequent collections, not by following one sale through the process.
+
+A walkthrough follows a transaction from initiation to the financial statements, using the entity's documents and systems, to confirm the auditor's understanding of the process and to evaluate the design and implementation of the controls along the way. Evaluating design and implementation is required on every audit; testing operating effectiveness is a separate step that needs evidence across the period.
+
+</MultipleChoice>
 
 ---
 

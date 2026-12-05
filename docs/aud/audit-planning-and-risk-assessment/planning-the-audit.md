@@ -81,7 +81,24 @@ Two supporting documents keep the plan practical:
 
 **Example:** Polar Inc. replaced its accounting system in the middle of the year. The auditor adds IT audit work on the new system and the data conversion, increases the budgeted hours for cash and revenue, and adds to the client assistance request list a reconciliation of balances converted from the old system to the new one.
 
-The auditor also communicates an overview of the **planned scope and timing** of the audit, including the significant risks identified, to those charged with governance (see [Communication With Management and Governance](../ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance.md)).
+The auditor also communicates an overview of the **planned scope and timing** of the audit, including the significant risks identified, to those charged with governance (see [Communication With Management and Governance](../ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance.md)). The overview stays general. Describing the nature and timing of detailed procedures, such as which locations will get surprise inventory counts or which journal entries will be tested, could make those procedures predictable and less effective, especially when some of those charged with governance also manage the entity.
+
+<MultipleChoice>
+
+Before fieldwork begins, the auditor of Polar Inc., a nonissuer, meets with Polar's audit committee, two of whose members are also executives of the company, to communicate an overview of the planned scope and timing of the audit. Which of the following would the auditor most likely include in that communication?
+
+- [o] The significant risks the auditor has identified
+  > AU-C 260 requires the overview of the planned scope and timing to include the significant risks the auditor has identified.
+- The locations chosen for unannounced inventory counts
+  > Surprise counts work only if the entity does not know where they will happen. Disclosing the locations, especially to members who are also executives, would defeat their purpose.
+- The specific journal entries selected for fraud testing
+  > The entries chosen in response to the risk of management override should not be revealed in advance, because management could then avoid or prepare for them.
+- The customer accounts selected for confirmation
+  > Naming the accounts to be confirmed in advance could let someone alter those accounts or intercept the requests. Detailed procedures stay out of the overview.
+
+The auditor communicates an overview of the planned scope and timing of the audit to those charged with governance, including the significant risks identified. The overview stays general: communicating the nature and timing of detailed procedures could make them predictable and reduce their effectiveness, a particular concern when some of those charged with governance are also part of management.
+
+</MultipleChoice>
 
 ---
 
@@ -97,6 +114,23 @@ The partner's responsibilities include:
 - Being satisfied that **sufficient appropriate evidence** supports the conclusions and that the **auditor's report** is appropriate
 
 **Example:** Reviewing the inventory valuation work at Panda Industries, the engagement partner sees that the sample was too small for the assessed risk and directs the team to expand it. The partner, not the senior who chose the sample, is responsible for the evidence being sufficient.
+
+<MultipleChoice>
+
+On the audit of Grizzly Inc., a nonissuer, the engagement partner assigns a senior to design and perform the procedures on revenue and a manager to review the senior's work. An engagement quality reviewer also evaluates the team's significant judgments before the report is released. Under AU-C 220, as revised by SAS 146, who is responsible for being satisfied that sufficient appropriate evidence supports the conclusions on revenue?
+
+- The senior, who designed and performed the procedures
+  > Performing the work does not transfer responsibility for it. The senior is directed, supervised, and reviewed by others on the team.
+- The manager, who reviewed the senior's work
+  > The engagement partner may assign reviews to other team members, but assigning a task does not assign away the partner's responsibility.
+- The engagement quality reviewer, who evaluates the significant judgments
+  > The engagement quality reviewer evaluates the team's significant judgments and conclusions but is not a member of the engagement team and does not take on the partner's responsibility.
+- [o] The engagement partner, who assigned the work
+  > The engagement partner has overall responsibility for managing and achieving quality on the engagement, including being satisfied that sufficient appropriate evidence supports the conclusions and the report.
+
+Under AU-C 220, as revised by SAS 146, the engagement partner takes overall responsibility for managing and achieving quality on the engagement and must be sufficiently and appropriately involved throughout it. The partner may assign the design and performance of procedures, and reviews, to other team members, but remains responsible for being satisfied that the evidence is sufficient and the auditor's report appropriate. An engagement quality review is an objective evaluation, not a transfer of that responsibility.
+
+</MultipleChoice>
 
 ---
 
@@ -136,6 +170,23 @@ After the report is released, the auditor has a limited time to assemble the fin
 | **Retention** | At least **5 years** from the report release date | **7 years** from the report release date |
 
 The PCAOB's 14-day period came with **AS 1000**, which replaced the former 45-day period for audits of fiscal years beginning on or after December 15, 2024 (one year later for firms that issued audit reports for 100 or fewer issuers in 2024). Older study materials may still show 45 days. After the completion date, nothing may be deleted or discarded before the end of the retention period. The [Engagement Documentation](../ethics-professional-responsibilities-and-general-principles/engagement-documentation.md) chapter covers these rules in depth.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits the financial statements of Bear Co., a nonissuer, for the year ended December 31, Year 1. Its auditor's report is dated March 1, Year 2, and Honeycomb grants Bear permission to use the report on March 15, Year 2, the report release date. What is the latest date by which Honeycomb must assemble the final audit file?
+
+- March 29, Year 2
+  > This is 14 days after the report release date, the PCAOB's documentation completion period under AS 1000 for issuer audits. Bear is a nonissuer, so AICPA standards apply.
+- April 30, Year 2
+  > This counts 60 days from the report date (March 1). The period runs from the report release date, the date the auditor grants permission to use the report.
+- [o] May 14, Year 2
+  > AU-C 230 requires the final audit file to be assembled no later than 60 days after the report release date: 16 days left in March, 30 in April, and 14 in May.
+- March 15, Year 7
+  > This is the end of the 5-year minimum retention period for nonissuer documentation. Assembly must be completed much sooner, within 60 days of the report release date.
+
+For a nonissuer, AU-C 230 sets the documentation completion date no later than 60 days after the report release date, March 15 + 60 days = May 14, Year 2. After that date, nothing may be deleted or discarded before the end of the retention period, at least 5 years from the report release date. For an issuer, the PCAOB's AS 1000 requires assembly within 14 days of the report release date and retention for 7 years.
+
+</MultipleChoice>
 
 ---
 

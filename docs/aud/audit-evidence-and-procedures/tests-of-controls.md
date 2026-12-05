@@ -22,6 +22,23 @@ Otherwise, testing controls is a choice. The auditor may decide that a **substan
 
 **Example:** Bear Co. requires two authorized signatures on every disbursement over \$10,000, a control that addresses the **occurrence** of recorded expenses (that only authorized, legitimate payments are made). To test it, the auditor selects a sample of disbursements over \$10,000 and inspects them for both signatures.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is planning its audit of Panda Industries, a nonissuer. In which of the following situations must Honeycomb test the operating effectiveness of Panda's controls?
+
+- Panda has a few large equipment sales, and Honeycomb prefers a substantive approach
+  > With few, large transactions, a substantive approach is often more efficient. Choosing it means control risk is assessed at the maximum, and no tests of controls are required.
+- [o] Panda's online sales leave no evidence outside its systems for substantive testing
+  > When substantive procedures alone cannot provide sufficient appropriate evidence, as with a highly automated process that leaves no trail outside the system, the auditor must test the controls over it.
+- Panda's sales controls are well designed and have been implemented
+  > Evaluating design and implementation is part of risk assessment on every audit. It shows that a control exists, but it does not by itself require testing whether the control operated effectively.
+- Panda's revenue has a significant risk that Honeycomb will address with tests of details
+  > A significant risk requires an evaluation of the related controls' design and implementation and a specific substantive response. Its controls must be tested only if Honeycomb plans to rely on them.
+
+Under AU-C 330, tests of operating effectiveness are required in two situations: when the auditor's risk assessment assumes that controls operate effectively (the auditor plans to rely on them), and when substantive procedures alone cannot provide sufficient appropriate evidence at the assertion level. An integrated audit of an issuer adds a third. Otherwise testing controls is a choice, and a substantive approach with control risk at the maximum is acceptable.
+
+</MultipleChoice>
+
 ---
 
 ## Procedures Used to Test Controls {/* #procedures-used-to-test-controls */}
@@ -59,6 +76,23 @@ Otherwise, testing controls is a choice. The auditor may decide that a **substan
 
 **Automated controls** behave consistently unless the program changes. So if the IT general controls over program changes and access are effective, testing a single operation of an automated control can provide sufficient evidence for the whole period. If the ITGCs are deficient, that conclusion does not hold.
 
+<MultipleChoice>
+
+Grizzly Inc.'s billing system automatically computes the sales tax on every invoice from rates stored in a table. The auditor plans to rely on this automated control. Tests of the IT general controls over program changes and access found them effective throughout the year, and the change log shows no changes to the billing program or the rate table. Which approach to testing the automated control is most appropriate?
+
+- [o] Test the calculation on one or a few invoices and rely on the IT general controls
+  > An automated control performs the same way every time unless the program or its data change. With effective program change and access controls, testing a single operation can support reliance for the whole year.
+- Recalculate the sales tax on a statistical sample of 60 invoices from across the year
+  > Attribute sampling suits manual controls, which people can perform inconsistently. Effective IT general controls already support the consistency of an automated calculation, so a large sample adds little.
+- Ask the IT manager whether the calculation has changed during the year
+  > Inquiry alone is never sufficient evidence of operating effectiveness, and asking about changes does not show that the calculation produces the right result.
+- Observe the billing clerk entering invoices into the system on one day
+  > Watching the clerk enter data shows how invoices are input, not whether the system computes the tax correctly, and observation covers only the moment observed.
+
+Automated controls behave consistently, so the auditor can test one or a few operations, such as recomputing the tax on a handful of invoices or processing test transactions, and rely on effective IT general controls over program changes and access for the rest of the period. If the IT general controls were deficient, or the program or rate table had changed, that conclusion would not hold, and more testing would be needed.
+
+</MultipleChoice>
+
 ---
 
 ## Evaluating Operating Effectiveness and Deviations {/* #evaluating-operating-effectiveness-and-deviations */}
@@ -85,6 +119,23 @@ The statistics behind sample sizes and deviation rates (attribute sampling) are 
 The auditor may test controls at an **interim date**. Because the auditor usually relies on a control for the whole year, the interim results must be **rolled forward** to year-end. AU-C 330 requires two steps: obtain evidence about any **significant changes** to the controls after the interim date, and determine what **additional evidence** is needed for the **remaining period**. The factors include the significance of the assessed risks, the controls tested and the results, the length of the remaining period, the planned reduction in substantive procedures, and the control environment.
 
 **Example:** The auditor tests Bear Co.'s credit approval control on a sample of sales from January through September and finds no deviations. During year-end fieldwork, the auditor asks the credit manager whether the approval process, the people, or the credit limits in the system changed during October through December, inspects the change log for the credit module, and tests a small additional sample of fourth-quarter sales. Together, these procedures extend the conclusion to year-end.
+
+<MultipleChoice>
+
+The auditor of Polar Inc., a nonissuer, tests the approval of purchase orders on a sample drawn from January through September, Year 1, and finds no deviations. The auditor plans to rely on the control for all of Year 1. Under AU-C 330, what must the auditor do about the period from October through December?
+
+- Nothing more, because the interim tests found no deviations
+  > Interim results do not cover the rest of the year. If the auditor relies on the control for the whole year, it needs evidence that reaches year-end.
+- Repeat the full interim sample on purchase orders from the fourth quarter
+  > Testing more purchase orders may be part of the response, but the standard does not require repeating the full sample. How much more evidence is needed depends on factors such as the length of the remaining period and the planned reliance.
+- [o] Obtain evidence about significant changes and decide what more is needed
+  > AU-C 330 requires two steps when controls are tested at an interim date: obtain evidence about significant changes to the controls after that date, and determine what additional evidence is needed for the remaining period.
+- Obtain a written representation that the control did not change
+  > Written representations do not replace evidence about how a control operated. The auditor needs evidence such as inquiry combined with inspection of change logs, or further testing.
+
+When controls are tested at an interim date and relied on for the full period, AU-C 330 requires the auditor to obtain evidence about any significant changes to those controls after the interim date and to determine what additional evidence is needed for the remaining period. The factors include the significance of the assessed risks, the results of the interim tests, the length of the remaining period, the planned reduction in substantive procedures, and the control environment.
+
+</MultipleChoice>
 
 ### Using Evidence From Prior Audits {/* #using-evidence-from-prior-audits */}
 

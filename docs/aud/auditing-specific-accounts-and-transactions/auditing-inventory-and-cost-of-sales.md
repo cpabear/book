@@ -64,6 +64,23 @@ Confirmation is strongest when the third party is independent and reputable. If 
 
 Ownership runs the other way, too. Goods the entity has shipped **out** on consignment still belong to the entity and belong in its inventory. Goods it holds **for** a consignor do not.
 
+<MultipleChoice>
+
+Panda Industries, a nonissuer, stores finished goods equal to 35% of its total assets in a warehouse owned by a company that Panda's CEO controls. The warehouse returns a confirmation of the quantities it holds for Panda, and the quantities agree with Panda's records. What should the auditor do next?
+
+- Accept the confirmation as sufficient evidence that the inventory exists
+  > A confirmation is strongest when the custodian is independent. A warehouse controlled by Panda's CEO is not, and the inventory is a large part of total assets, so the reply alone is not enough.
+- [o] Perform added procedures, such as observing a count at the warehouse
+  > When the custodian is related to the entity or the inventory is a large share of total assets, the auditor goes beyond confirmation, for example by attending a count at the warehouse.
+- Obtain a written representation from the CEO about the quantities held
+  > A representation from the person who controls the custodian adds no independent evidence. Written representations support, but never replace, procedures the auditor can perform.
+- Modify the opinion because a related party holds the inventory
+  > Nothing prevents the auditor from obtaining evidence, so there is no scope limitation. The relationship calls for more procedures, not a modified opinion.
+
+When material inventory is held by a third party, the auditor obtains evidence about its existence and condition by confirmation, by inspection or other procedures, or both. Confirmation is most reliable when the custodian is independent and reputable. Here the custodian is controlled by Panda's CEO and the goods are 35% of total assets, so the auditor adds procedures such as observing a count at the warehouse or examining evidence of the goods' later sale. If the auditor could not obtain sufficient appropriate evidence, it would then face a scope limitation.
+
+</MultipleChoice>
+
 ---
 
 ## Valuation {/* #valuation */}
@@ -77,6 +94,23 @@ Obsolete and slow-moving goods are the classic valuation risk. Observation at th
 
 **Example.** Cub Entertainment holds an inventory of DVDs and other physical media. When the auditor asks about obsolescence, management acknowledges that sales of physical media have fallen sharply as customers moved to streaming. The aging report shows that 30% of the titles have not sold in over 18 months. The auditor evaluates management's obsolescence reserve against these facts and proposes a larger write-down to net realizable value.
 
+<MultipleChoice>
+
+Grizzly Industries carries its finished goods at FIFO cost and measures them at the lower of cost and net realizable value. During the count, the auditor noted circuit boards for a discontinued product line. Which procedure would provide the best evidence that the finished goods are not carried above net realizable value?
+
+- [o] Comparing carrying amounts with later selling prices, less costs to sell
+  > Net realizable value is the expected selling price less the costs to complete and sell. Prices actually obtained after year-end are direct evidence of it, and a sale below cost shows a write-down is needed.
+- Vouching the unit costs on the final inventory listing to vendor invoices
+  > Vouching unit costs supports the cost half of the measurement. It says nothing about whether the goods can be sold for at least that amount.
+- Tracing test counts from the count records to the final inventory listing
+  > Tracing test counts supports the quantities in the listing, which bears on existence and the accuracy of the listing, not on the goods' realizable value.
+- Confirming the quantities held at outside locations with the custodians
+  > Confirmation addresses the existence of goods held by others. It does not show what the goods are worth.
+
+Inventory is measured at the lower of cost and net realizable value, so the auditor tests both. Cost is tested by vouching unit costs and testing the costing method. Net realizable value is tested by comparing carrying amounts with selling prices after year-end, less the costs to complete and sell, supported by inquiries about obsolete, damaged, or excess goods and by aging and turnover reports. The discontinued circuit boards are exactly the kind of item that may need a write-down.
+
+</MultipleChoice>
+
 ---
 
 ## Cutoff and Ownership {/* #cutoff-and-ownership */}
@@ -89,6 +123,32 @@ Cutoff testing makes sure inventory transactions near year-end land in the right
 **Example.** Kodiak Partners' last receiving report before December 31 is #2945. The auditor confirms that the goods on #2945 were counted and that the related payable was recorded. Report #2946, dated January 2, covers goods that are properly excluded from both year-end inventory and accounts payable.
 
 An inventory cutoff error always has a partner: a purchase recorded in the wrong period also misstates payables, and a sale recorded in the wrong period also misstates revenue and receivables. The related procedures appear in [Auditing Payables and Expenses](./auditing-payables-and-expenses.md) and [Auditing Receivables and Revenue](./auditing-receivables-and-revenue.md).
+
+<MultipleChoice>
+
+At Bear Co.'s December 31, Year 1, inventory count, the auditor recorded that the last receiving report used before the count was number 3120. In testing purchases cutoff, the auditor examines four receiving reports and the related entries:
+
+| Receiving report | Date received | Terms and date shipped | Included in Dec. 31 inventory | Payable recorded in |
+|---|---|---|---|---|
+| 3118 | Dec. 30 | FOB shipping point, Dec. 26 | Yes | December |
+| 3120 | Dec. 31 | FOB destination, Dec. 29 | Yes | December |
+| 3121 | Jan. 2 | FOB shipping point, Dec. 29 | Yes | December |
+| 3122 | Jan. 3 | FOB destination, Dec. 30 | No | December |
+
+Which receiving report indicates a cutoff error?
+
+- Report 3118
+  > The goods were received and counted before year-end, with the payable recorded in December. Inventory and payables are both recorded in the same period, so the cutoff is proper.
+- Report 3120
+  > Goods shipped FOB destination belong to Bear once delivered, and these arrived on December 31. Including them in inventory with a December payable is proper.
+- Report 3121
+  > Under FOB shipping point, Bear owned the goods once they were shipped on December 29, so including them in year-end inventory with a December payable is proper even though they arrived in January.
+- [o] Report 3122
+  > Under FOB destination, the seller owned these goods until they arrived on January 3. Leaving them out of inventory is right, but recording the payable in December overstates accounts payable and purchases.
+
+Cutoff testing uses the last receiving report recorded at the count to check that purchases near year-end are recorded in the right period, and that inventory and the related payable are recorded together. Goods received by year-end, or shipped to Bear FOB shipping point by year-end, belong in inventory with a December payable. Goods still in transit under FOB destination at year-end belong to the seller, so neither the goods nor the payable belongs in Bear's December 31 balance sheet. Report 3122 records the payable without the goods, a cutoff error that overstates payables.
+
+</MultipleChoice>
 
 ---
 

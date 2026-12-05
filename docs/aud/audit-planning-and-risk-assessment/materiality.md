@@ -66,6 +66,32 @@ The auditor chooses the benchmark and percentage with the **primary users** in m
 
 **Example:** Polar Foundation, a not-for-profit with total expenses of \$10 million, uses total expenses as its benchmark. Applying 1% gives overall materiality of \$100,000.
 
+<MultipleChoice>
+
+Bruin Community Foundation is a nongovernmental, not-for-profit entity. Its donors and grantors focus mainly on how much it spends on its programs, and its change in net assets swings widely from year to year with investment returns. For the current year it reports the following:
+
+| Item | Amount |
+|---|---:|
+| Total revenue, gains, and other support | \$9,500,000 |
+| Total expenses | 8,000,000 |
+| Change in net assets | 1,500,000 |
+| Total assets | 20,000,000 |
+
+The auditor applies 1% to the benchmark that best reflects what the primary users focus on. What amount should the auditor use as overall materiality?
+
+- \$15,000
+  > This applies 1% to the change in net assets, the not-for-profit counterpart of income. It is volatile here and is not what Bruin's donors and grantors focus on.
+- [o] \$80,000
+  > Total expenses reflect what users of a not-for-profit's statements care about most, how much it spends on its programs, so 1% × \$8,000,000 = \$80,000.
+- \$95,000
+  > This applies 1% to total revenue, gains, and other support, a benchmark more suited to a business with volatile or near-zero earnings than to a foundation whose users focus on spending.
+- \$200,000
+  > This applies 1% to total assets, a benchmark for asset-based entities such as banks and investment funds, where users focus on the assets held.
+
+The auditor chooses the benchmark and percentage with the primary users in mind. For a not-for-profit whose donors and grantors focus on program spending, total expenses is the usual benchmark, and a volatile change in net assets is a poor one. Overall materiality is 1% × \$8,000,000 = \$80,000. The standards prescribe no benchmark or percentage; firm guidelines and professional judgment do.
+
+</MultipleChoice>
+
 ### Materiality for Particular Items {/* #materiality-for-particular-items */}
 
 Sometimes users care about certain amounts or disclosures at a level **below** overall materiality, such as related party transactions, executive compensation, or a key disclosure in a regulated industry. The auditor then sets a lower **materiality level for those particular classes of transactions, account balances, or disclosures**, and a performance materiality for each that is lower still. PCAOB AS 2105 has the same requirement for issuers: the auditor sets a separate, lower materiality level for any account or disclosure where smaller misstatements would influence a reasonable investor.
@@ -87,6 +113,23 @@ Performance materiality is a matter of judgment, often set at roughly 50% to 75%
 **Example:** Grizzly Inc.'s overall materiality is \$500,000. Several misstatements were found in last year's audit, so the auditor sets performance materiality at \$350,000 (70%). Procedures are designed around \$350,000, which leaves a \$150,000 cushion for misstatements the audit does not detect.
 
 Performance materiality is used to **plan and perform** procedures. Overall materiality is used at the end to **evaluate** whether the uncorrected misstatements, taken together, are material.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP sets overall materiality for each of four nonissuer clients and then sets performance materiality somewhere between 50% and 75% of that amount. For which client would Honeycomb most likely set performance materiality at the low end of that range?
+
+- Bear Co., whose prior audits found few misstatements and whose controls are effective
+  > Few misstatements in the past and effective controls mean little undetected misstatement is expected, which supports performance materiality at the high end of the range.
+- Polar Inc., whose overall materiality is based on revenue rather than pretax income
+  > The benchmark sets overall materiality. It does not tell the auditor how much undetected misstatement to expect, which is what the gap between the two amounts is for.
+- Grizzly Inc., for which Honeycomb plans to use statistical rather than nonstatistical sampling
+  > Statistical sampling measures sampling risk in a particular test. It does not change how much room the auditor needs for undetected misstatements across the whole audit.
+- [o] Panda Industries, a new client whose prior audits found many misstatements
+  > A first-year audit, with a limited understanding of the entity, and a history of many misstatements both raise the chance of undetected misstatements, so the auditor leaves a larger cushion.
+
+Performance materiality is set below overall materiality to reduce to an appropriately low level the probability that uncorrected and undetected misstatements, in total, exceed materiality. The more misstatement the auditor expects, the lower it sets performance materiality. It is set lower when prior audits found many misstatements, when more misstatements are expected, and when the auditor's understanding of the entity is limited, as in a first-year audit.
+
+</MultipleChoice>
 
 ---
 

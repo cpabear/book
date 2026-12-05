@@ -41,6 +41,23 @@ A sample can only tell the auditor about the population it was drawn from, so th
 
 The auditor also defines the **sampling unit**, the individual item selected (a customer balance, an invoice, one day's reconciliation, or, in probability-proportional-to-size sampling, a single dollar), and decides what counts as a deviation or a misstatement before testing begins.
 
+<MultipleChoice>
+
+The auditor of Polar Inc. plans a sample to test whether Polar's accounts payable at December 31, Year 1, are complete. From which population should the auditor select the sample?
+
+- Balances on the year-end accounts payable listing
+  > Sampling recorded balances tests whether they exist and are accurate. A liability Polar failed to record is not on the listing, so it can never be selected.
+- Vendor invoices recorded in the December purchases journal
+  > These invoices were already recorded. Vouching them supports the occurrence of recorded purchases but cannot reveal one that was left out.
+- [o] Cash disbursements made in January and February, Year 2
+  > Payments made after year-end include payments of liabilities that existed at December 31. Tracing them back to the year-end records can reveal a liability that was never recorded.
+- Cash disbursements made in December, Year 1
+  > December payments settled liabilities before year-end, so they were no longer payables at December 31. They come from the wrong period to reveal an unrecorded year-end liability.
+
+To test completeness, the auditor samples from a population that would contain the omitted items and traces them into the records. Unrecorded payables at year-end usually show up when they are paid, so cash disbursements after year-end (along with receiving reports and unmatched vendor invoices) are the natural population. Sampling the recorded payables points in the other direction and tests existence. Before sampling, the auditor also obtains evidence that the population listing is complete.
+
+</MultipleChoice>
+
 ---
 
 ## Statistical and Nonstatistical Sampling {/* #statistical-and-nonstatistical-sampling */}
@@ -72,6 +89,23 @@ The difference lies in how sampling risk is handled, not in the quality of the e
 **Sampling risk** is the risk that the auditor's conclusion from a sample differs from the conclusion the auditor would reach if the entire population were tested. It exists only because the auditor looked at a sample. Larger samples reduce it, and testing 100% of the items eliminates it.
 
 **Nonsampling risk** is the risk of a wrong conclusion for any other reason: choosing a procedure that cannot detect the problem (vouching recorded payables will never find an unrecorded one), misreading the evidence, or failing to recognize a deviation. A larger sample does nothing for nonsampling risk. Adequate planning, supervision, and the firm's quality management reduce it.
+
+<MultipleChoice>
+
+The auditor of Kodiak Partners tests a sample of 60 cash disbursements for evidence that each was approved before payment. Which of the following is an example of nonsampling risk?
+
+- [o] A staff auditor overlooks a missing approval on a sampled disbursement
+  > Failing to recognize a deviation in an item that was examined has nothing to do with which items were selected. A larger sample would not prevent it, so it is nonsampling risk.
+- The sample's deviation rate is lower than the deviation rate in the population
+  > A sample that happens to look better than the population is the definition of sampling risk: the conclusion would differ if every disbursement were tested.
+- The sample suggests the control fails, though it operates effectively
+  > This is the risk of assessing control risk too high, one of the four sampling risks. It arises because only part of the population was examined.
+- A different random sample of 60 would have produced a different conclusion
+  > Variation in results from one sample to another is sampling risk. It shrinks as the sample grows and disappears when every item is tested.
+
+Sampling risk is the risk that a conclusion based on a sample differs from the conclusion the auditor would reach by testing the entire population, and a larger sample reduces it. Nonsampling risk is the risk of a wrong conclusion for any other reason, such as choosing an inappropriate procedure, misreading evidence, or failing to recognize a deviation. Planning, supervision, and quality management reduce nonsampling risk; sample size does not.
+
+</MultipleChoice>
 
 ### The Four Sampling Risks {/* #the-four-sampling-risks */}
 

@@ -63,6 +63,23 @@ $$
 
 The auditor picks a random starting dollar between 1 and 66,667 and then selects every 66,667th dollar after it. Any customer balance of \$66,667 or more is certain to be selected, so PPS automatically tests every large item.
 
+<MultipleChoice>
+
+The auditor of Grizzly Industries plans a PPS sample of accounts receivable, which have a recorded balance of \$3,000,000. No misstatements are expected. Performance materiality for the engagement is \$120,000, and the auditor sets tolerable misstatement for this test at \$90,000. The auditor will accept a 10% risk of incorrect acceptance and a 5% risk of incorrect rejection. The reliability factors for zero misstatements are 3.00 at 95% confidence and 2.31 at 90% confidence. What sample size should the auditor use?
+
+- 34
+  > This divides the recorded balance by tolerable misstatement (\$3,000,000 ÷ \$90,000 = 33.3, rounded up) and leaves out the reliability factor, which reflects the confidence level.
+- 58
+  > This uses performance materiality instead of tolerable misstatement (\$3,000,000 × 2.31 ÷ \$120,000 = 57.75, rounded up). The sample is sized to the tolerable misstatement set for this test.
+- [o] 77
+  > A 10% risk of incorrect acceptance means 90% confidence, so the factor is 2.31: \$3,000,000 × 2.31 ÷ \$90,000 = 77.
+- 100
+  > This uses the 95% factor, taking the 5% risk of incorrect rejection as the confidence level. The reliability factor depends on the risk of incorrect acceptance.
+
+PPS sample size equals the recorded balance times the reliability factor, divided by tolerable misstatement, when no misstatements are expected. The reliability factor depends on the confidence level, which is 1 minus the risk of incorrect acceptance: 100% - 10% = 90%, a factor of 2.31. The sample size is \$3,000,000 × 2.31 ÷ \$90,000 = 77, and the sampling interval is \$3,000,000 ÷ 77, about \$38,961. The risk of incorrect rejection and performance materiality do not enter the formula.
+
+</MultipleChoice>
+
 ### Evaluating a PPS Sample {/* #evaluating-a-pps-sample */}
 
 For each misstatement found, the auditor computes a **projected misstatement**:
@@ -126,6 +143,23 @@ The weaknesses come from the same design. Items recorded at small amounts are un
 PPS is well suited to testing for **overstatement**, such as the existence of receivables, and poorly suited to testing for **understatement**, such as the completeness of payables. An unrecorded liability has no recorded dollars, so it has no chance of being selected.
 
 :::
+
+<MultipleChoice>
+
+The auditor of Bear Co. is deciding which of four substantive tests of details to perform with probability-proportional-to-size sampling. For which test would PPS sampling be **least** appropriate?
+
+- [o] Testing the completeness of Bear's accounts payable
+  > PPS selects recorded dollars, so a liability recorded at too small an amount is unlikely to be chosen and one not recorded at all cannot be. It is poorly suited to finding understatements.
+- Testing the existence of Bear's accounts receivable
+  > Existence is an overstatement concern, and PPS is well suited to it: every recorded dollar has a chance of selection, and large balances are certain to be tested.
+- Testing a population in which few misstatements are expected
+  > PPS is most efficient when few misstatements are expected. Many expected misstatements make its allowance for sampling risk grow quickly.
+- Testing inventory pricing where a few large items dominate the balance
+  > PPS automatically emphasizes large items, so it handles a population dominated by large balances without a separate stratification step.
+
+Because PPS treats each recorded dollar as a sampling unit, the chance that an item is selected is proportional to its recorded amount. That makes PPS well suited to testing for overstatement, such as the existence of receivables, and efficient when few misstatements are expected. Items recorded at small amounts are unlikely to be selected, and unrecorded items cannot be, so PPS is poorly suited to testing for understatement, such as the completeness of payables. Credit balances in a debit population need separate treatment.
+
+</MultipleChoice>
 
 ---
 
@@ -217,4 +251,23 @@ Whatever the method, the auditor must project the misstatements found in the sam
 
 Bear Co.'s accounts payable total \$2,000,000. The auditor tests items totaling \$400,000 and finds \$6,000 of misstatement, a rate of 1.5%. The projected misstatement is 1.5% × \$2,000,000 = \$30,000. (Difference projection works the same way, using the average misstatement per item instead.)
 
+When the auditor has also tested some items in full, such as every balance above a threshold, those items are not part of the sample. Their misstatements are added as found, not projected, and the sample's misstatement rate is applied only to the part of the population the sample was drawn from.
+
 The auditor then compares projected misstatement to tolerable misstatement. If projected misstatement exceeds tolerable misstatement, the sample does not support the recorded amount. If it is well below, as \$30,000 is below a tolerable misstatement of \$100,000, the auditor can usually conclude the account is not materially misstated. If it is close, a nonstatistical sample cannot measure the remaining sampling risk, so the auditor generally performs more testing or asks the client to investigate and correct the population. The projected misstatement, not just the \$6,000 actually found, goes onto the summary of misstatements described in [Misstatements and Internal Control Deficiencies](../completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies.md).
+
+<MultipleChoice>
+
+Panda Industries' accounts payable total \$3,000,000. The auditor tests all 10 balances over \$100,000, which total \$1,200,000, and finds overstatements of \$8,000. From the remaining \$1,800,000, the auditor selects a nonstatistical sample of balances with recorded amounts totaling \$360,000 and finds overstatements of \$4,500. Using the ratio of misstatement to dollars sampled, what is the total projected misstatement for accounts payable?
+
+- \$12,500
+  > This is only the misstatement actually found (\$8,000 + \$4,500). The \$4,500 found in the sample must be projected to the \$1,800,000 it was drawn from.
+- [o] \$30,500
+  > The sample's rate is \$4,500 ÷ \$360,000 = 1.25%, and 1.25% of the \$1,800,000 it was drawn from is \$22,500. The \$8,000 in the items tested in full is added as found.
+- \$37,500
+  > This applies the 1.25% rate to the whole \$3,000,000, including the balances tested in full. Those items were not part of the sample, so their actual misstatement is used instead of a projection.
+- \$45,500
+  > This applies the 1.25% rate to the whole \$3,000,000 and then adds the \$8,000 as well, counting the large balances twice.
+
+Items tested 100% are not sampled, so their misstatements are not projected: the \$8,000 is used as found. The sample was drawn from the remaining \$1,800,000, so its misstatement rate of \$4,500 ÷ \$360,000 = 1.25% is applied to that amount, giving \$22,500. Total projected misstatement is \$8,000 + \$22,500 = \$30,500, which the auditor compares with tolerable misstatement and carries to the summary of misstatements.
+
+</MultipleChoice>

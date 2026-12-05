@@ -37,7 +37,24 @@ The auditor's further procedures for an estimate use one or more of three approa
 
 **2. Test how management made the estimate.** The auditor evaluates whether the **method** is appropriate for the framework and applied consistently, whether the **significant assumptions** are reasonable and supported, and whether the **data** are relevant, complete, and accurate. In practice this means recalculating the estimate, reperforming management's model with the same inputs, and tracing the data back to source records.
 
-**3. Develop an auditor's point estimate or range.** The auditor builds an independent estimate and compares it to management's amount. A range must include only amounts that the evidence supports and that the auditor has evaluated as reasonable; a range so wide that it would accept almost any answer is not useful.
+**3. Develop an auditor's point estimate or range.** The auditor builds an independent estimate and compares it to management's amount. A range must include only amounts that the evidence supports and that the auditor has evaluated as reasonable; a range so wide that it would accept almost any answer is not useful. The auditor does not have to build a new model. It can use a different method from management's, or use management's model with assumptions or data that the auditor develops independently, such as a discount rate drawn from market data on comparable companies. Either way, the result is the auditor's own amount, which is then compared with management's.
+
+<MultipleChoice>
+
+Grizzly Industries measures a Level 3 investment in a private company at fair value, using a discounted cash flow model with a 12% discount rate. The auditor's valuation specialist takes management's model and cash flow projections, replaces the discount rate with a 14% rate she develops from market data on comparable companies, and computes her own value for the investment. The auditor then compares that value with management's amount. Which approach to auditing the estimate does this procedure represent?
+
+- Obtaining evidence from events occurring up to the date of the auditor's report
+  > This approach uses actual events after year-end, such as a sale of the investment, as evidence about the year-end amount. The specialist's work uses no later events.
+- Testing how management made the accounting estimate
+  > Testing management's process evaluates management's own method, assumptions, and data. Here the specialist substitutes her own assumption and produces a separate amount to compare.
+- [o] Developing an auditor's point estimate to evaluate management's
+  > An auditor's point estimate may use management's model with assumptions the auditor develops independently. The result is the auditor's own amount, compared with management's.
+- Performing a retrospective review of the prior year's estimate
+  > A retrospective review compares last year's estimate with how it turned out, to assess management's process and look for bias. It does not produce a current-year amount.
+
+Under AU-C 540, as revised by SAS 143, the auditor responds to the risks in an estimate by obtaining evidence from events up to the report date, testing how management made the estimate, developing an auditor's point estimate or range, or a combination. The auditor's point estimate can come from a different model or from management's model run with the auditor's own assumptions or data. Because the specialist substituted an independently developed discount rate and computed a separate value, the procedure develops a point estimate. The auditor remains responsible for the conclusion when a specialist does the work.
+
+</MultipleChoice>
 
 ### Example: Bear Co.'s Warranty Reserve {/* #example-bear-cos-warranty-reserve */}
 
@@ -90,6 +107,23 @@ Indicators of possible bias do not, by themselves, make an estimate misstated. T
 Each estimate can look reasonable on its own while the pattern tells a different story. If management picks the most favorable reasonable amount for the warranty reserve, the inventory reserve, and the credit loss allowance, the combined effect may be a material misstatement even though no single estimate falls outside its range.
 
 :::
+
+<MultipleChoice>
+
+The auditor of Panda Industries is evaluating Panda's significant accounting estimates for Year 2. Which of the following is most likely an indicator of possible management bias?
+
+- [o] A change in a key assumption, with no change in circumstances, that raises income
+  > Changing an assumption when nothing has changed, in a direction that helps reported results, is a classic sign that the estimate is being shaded rather than measured neutrally.
+- An estimate close to the midpoint of the auditor's range of reasonable amounts
+  > An amount near the middle of a range the auditor has evaluated as reasonable is consistent with a neutral estimate. It does not lean toward either end.
+- A Year 1 estimate that differed from the outcome because of an unforeseeable flood
+  > The retrospective review looks for patterns of bias, not for the effects of events management could not have known about when it made the estimate.
+- Management's use of an actuary to measure its pension benefit obligation
+  > Using a management's specialist for a complex estimate is common and appropriate. The auditor evaluates the specialist's work, but using one is not a sign of bias.
+
+Management bias is a lack of neutrality in preparing information. Indicators include changing a method or assumption when circumstances have not changed, choosing assumptions that consistently favor management's goals, assumptions that are inconsistent with each other or with market data, and estimates that smooth earnings or help meet a target. A difference between a prior estimate and its outcome is not bias when it results from information that was not available at the time. Indicators of bias do not by themselves make an estimate misstated, but they affect the auditor's risk assessment and the evaluation of the statements as a whole.
+
+</MultipleChoice>
 
 ---
 

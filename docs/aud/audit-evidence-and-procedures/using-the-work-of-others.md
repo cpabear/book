@@ -36,6 +36,23 @@ If objectivity is not adequately supported, competence is lacking, or the functi
 
 **Example:** Bear Co.'s internal audit department reports to the audit committee, has no operating duties, follows documented audit programs, and is led by a Certified Internal Auditor with fifteen years of experience. The external auditor concludes that the function's work can be used.
 
+<MultipleChoice>
+
+Grizzly Inc., a nonissuer, has an internal audit function staffed by experienced Certified Internal Auditors who follow documented audit programs. The function reports to the CFO, who also sets the internal auditors' pay, and the internal auditors help prepare the monthly account reconciliations. Grizzly's external auditor concludes that the function's organizational status and policies do not adequately support its objectivity. To what extent may the external auditor use the function's work in obtaining audit evidence?
+
+- In low-risk areas only, with more of its own testing
+  > Limiting use to low-risk areas is how the auditor responds to weaker, but still adequate, support for objectivity. When objectivity is not adequately supported, the function's work cannot be used at all.
+- In all areas, because the staff are highly competent
+  > Competence does not make up for a lack of objectivity. AU-C 610 requires both, plus a systematic and disciplined approach, before the function's work can be used.
+- In all areas, once the audit committee approves
+  > The decision to use internal audit's work belongs to the external auditor, and no approval can cure a function whose objectivity is not adequately supported.
+- [o] In no area of the audit
+  > Each of the three conditions is a threshold. Because the function's objectivity is not adequately supported, the external auditor cannot use its work.
+
+Under AU-C 610, the external auditor may use the internal audit function's work only if its organizational status and policies adequately support objectivity, its staff are competent, and it applies a systematic and disciplined approach, including quality control. Reporting to the CFO, who controls the internal auditors' pay, and performing operating duties such as preparing reconciliations undermine objectivity. Because one condition fails, the function's work cannot be used, however competent its staff.
+
+</MultipleChoice>
+
 ### How Much to Use {/* #how-much-to-use */}
 
 Even a strong internal audit function cannot take over the external auditor's judgments. The external auditor makes **all significant judgments** and does more of the work directly when the work involves more judgment, the assessed risk of material misstatement is higher, the function's objectivity is less strongly supported, or its competence is lower. Before using the function's work, the external auditor performs procedures on it, including reperforming some of it, to confirm it is adequate for the audit's purposes. The audit documentation records the evaluation of the function, the work used, and the procedures the external auditor performed on it.
@@ -86,6 +103,23 @@ Common examples include valuation experts (complex financial instruments, real e
 
 The auditor does **not** refer to an auditor's specialist in a report containing an **unmodified** opinion; readers might take the reference as a qualification or as a division of responsibility. A reference is allowed only in a **modified** report when it helps explain the modification, and the report must then say that the reference does not reduce the auditor's responsibility.
 
+<MultipleChoice>
+
+Polar Inc., a nonissuer, engages an independent actuarial firm to measure its pension obligation, and management records the actuary's amount in its financial statements. Polar's auditor has no actuarial expertise on the engagement team. In using the actuary's report as audit evidence, which of the following must the auditor do?
+
+- Agree with the actuary on the nature, scope, and objectives of the work
+  > Agreeing on the work to be performed is required for an auditor's specialist, whom the auditor engages. Polar's actuary works for management, so the auditor does not set its scope.
+- [o] Evaluate the actuary's competence, capabilities, and objectivity
+  > For a management's specialist, AU-C 500 requires the auditor to evaluate the specialist's competence, capabilities, and objectivity, understand the work, and evaluate whether it is appropriate evidence for the assertion.
+- Refer to the actuary's work in the auditor's report
+  > The auditor does not refer to a specialist in an unmodified report, because readers might take it as a qualification or a division of responsibility.
+- Direct, supervise, and review the actuary as a member of the team
+  > Direction, supervision, and review apply to engagement team members, such as the firm's IT auditors. A management's specialist works for the entity, not the auditor.
+
+The actuary is a management's specialist: an expert in a field other than accounting or auditing whose work the entity uses to prepare its statements. AU-C 500 requires the auditor to evaluate the specialist's competence, capabilities, and objectivity, obtain an understanding of the work, and evaluate whether it is appropriate evidence for the relevant assertion. Agreeing on the scope of work belongs to an auditor's specialist under AU-C 620. If the auditor needs actuarial expertise to evaluate the obligation, it may also engage an auditor's specialist, and either way it does not mention the specialist in an unmodified report.
+
+</MultipleChoice>
+
 ---
 
 ## IT Auditors on the Engagement Team {/* #it-auditors-on-the-engagement-team */}
@@ -110,6 +144,23 @@ A **group audit** is an audit of financial statements that include the financial
 - **Component auditors are on the engagement team.** A component auditor performs audit work on a component for the group audit and is subject to the group engagement partner's **direction, supervision, and review**, like any other team member.
 - **Aggregation risk and component performance materiality.** Misstatements that are small in each component can add up to a material amount for the group. To address that **aggregation risk**, component performance materiality is set **lower than group performance materiality**.
 - **Two-way communication.** The group auditor tells component auditors what work is required and shares matters relevant to their work, such as related parties and events or conditions that may raise substantial doubt about going concern. Component auditors report back their findings, such as misstatements, control deficiencies, and fraud.
+
+<MultipleChoice>
+
+Cub Entertainment, a nonissuer, has group pretax income of \$18,000,000. Its group engagement partner sets group materiality at \$900,000 and group performance materiality at \$675,000. A component auditor will audit Cub's largest subsidiary, which has pretax income of \$15,000,000, for the group audit. If the subsidiary were audited on its own, the component auditor would use 5% of its pretax income, \$750,000, as materiality. Under AU-C 600, as revised by SAS 149, which amount could the group auditor set as component performance materiality for the subsidiary?
+
+- [o] \$400,000
+  > This is below group performance materiality, which SAS 149 requires so that misstatements across components do not add up to a material amount for the group.
+- \$675,000
+  > This equals group performance materiality. Component performance materiality must be lower than group performance materiality, not equal to it, to address aggregation risk.
+- \$750,000
+  > This is materiality for a stand-alone audit of the subsidiary. For the group audit, the group auditor sets component performance materiality with the group in mind, below group performance materiality.
+- \$900,000
+  > This is group materiality for the financial statements as a whole. Using it for one component would leave no room for misstatements elsewhere in the group.
+
+Misstatements that are small in each component can add up to a material amount for the group. To address that aggregation risk, SAS 149 has the group auditor set component performance materiality lower than group performance materiality, here below \$675,000. Of the choices, only \$400,000 qualifies. The subsidiary's own pretax income would drive materiality in a separate audit of the subsidiary, but not in the group audit.
+
+</MultipleChoice>
 
 ### Two Ways to Work With Another Auditor {/* #two-ways-to-work-with-another-auditor */}
 
