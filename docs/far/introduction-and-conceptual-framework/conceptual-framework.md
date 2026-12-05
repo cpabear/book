@@ -20,7 +20,24 @@ The framework is set out in **Statements of Financial Accounting Concepts (SFACs
 
 Two further chapters address presentation (Chapter 7) and notes to financial statements (Chapter 8).
 
-Concepts Statements are **not** authoritative GAAP (generally accepted accounting principles). The FASB has also removed references to them from the Codification itself (ASU 2024-02), which underlines that they guide standard setting rather than govern individual transactions. They are still testable: the FAR blueprint lists the FASB Concepts Statements among its references.
+Concepts Statements are **not** authoritative GAAP (generally accepted accounting principles). The FASB has also removed references to them from the Codification itself (ASU 2024-02), which underlines that they guide standard setting rather than govern individual transactions. When no Codification topic addresses a transaction, an entity first looks for guidance on similar transactions within authoritative GAAP, and only then considers nonauthoritative sources such as the Concepts Statements, widely followed industry practice, and textbooks (ASC 105-10-05-2). Even then, a Concepts Statement helps the entity reason; it does not become GAAP. The Concepts Statements are still testable: the FAR blueprint lists the FASB Concepts Statements among its references.
+
+<MultipleChoice>
+
+Grizzly Inc. enters into a transaction that no topic in the FASB Accounting Standards Codification addresses, and the Codification has no guidance on similar transactions. Grizzly's controller turns to the FASB's Concepts Statements for help. Which of the following statements about the Concepts Statements is correct?
+
+- [o] They guide the FASB in setting standards but are not authoritative GAAP.
+  > The Concepts Statements set out the objectives and concepts the FASB uses to develop standards. Grizzly may consider them as nonauthoritative guidance, but they do not become GAAP.
+- They are authoritative GAAP and override any conflicting Codification topic.
+  > Apart from SEC rules for registrants, the Codification is the source of authoritative nongovernmental GAAP. A Concepts Statement never overrides it.
+- They become authoritative GAAP for transactions that no topic addresses.
+  > When the Codification is silent, an entity looks first to authoritative guidance on similar transactions and then to nonauthoritative sources, which include the Concepts Statements. They stay nonauthoritative.
+- They apply only to public business entities that file with the SEC.
+  > The framework underlies all of the FASB's standards, for public and private entities alike. Nothing in it limits it to SEC filers.
+
+The Concepts Statements are the FASB's tools for setting standards, and they are not authoritative GAAP in any situation. When no topic addresses a transaction, Grizzly first considers authoritative guidance for similar transactions, then nonauthoritative sources such as the Concepts Statements, which help it reason toward an answer without becoming GAAP themselves.
+
+</MultipleChoice>
 
 ---
 
@@ -64,6 +81,23 @@ Information is **relevant** if it can make a difference in a user's decision. It
 
 **Materiality** is discussed alongside relevance, because both turn on what makes a difference to a decision maker, but the two can be distinguished: relevance is about what type of information is useful, while materiality is entity specific. Under Chapter 3 as amended in 2018, an omission or misstatement is material if, in light of the surrounding circumstances, its size makes it probable that the judgment of a reasonable person relying on the report would have been changed or influenced by including or correcting it. Because materiality depends on the entity's own circumstances, there is no universal dollar threshold: an amount that is material for a small company like Kodiak Partners may be immaterial for a large public company.
 
+<MultipleChoice>
+
+Under the FASB's current conceptual framework (Concepts Statement No. 8, Chapter 3), which of the following statements about materiality is correct?
+
+- It is an enhancing qualitative characteristic, like comparability.
+  > The enhancing characteristics are comparability, verifiability, timeliness, and understandability. Materiality is discussed with relevance, a fundamental characteristic.
+- It applies to recognition decisions but not to disclosure decisions.
+  > Materiality applies to an omission or misstatement anywhere in the financial report, including the notes. Both recognition and disclosure are subject to it.
+- It is any amount equal to at least 5% of pretax income.
+  > Percentages like this are rules of thumb used in practice. The framework sets no percentage, because what is material depends on the entity's circumstances.
+- [o] It is entity specific, with no uniform quantitative threshold.
+  > Materiality depends on the nature and size of the item in light of the entity's own circumstances, so the framework cannot set a single threshold for everyone.
+
+An omission or misstatement is material if, in light of the surrounding circumstances, its size makes it probable that the judgment of a reasonable person relying on the report would have been changed or influenced. Relevance concerns what type of information is useful; materiality is specific to the entity, so the FASB does not prescribe a quantitative threshold.
+
+</MultipleChoice>
+
 ### Faithful Representation {/* #faithful-representation */}
 
 Information **faithfully represents** an economic phenomenon when it is **complete** (it includes everything a user needs to understand the phenomenon), **neutral** (it is free from bias in selection or presentation), and **free from error** (the description has no errors or omissions). Free from error does not mean perfectly precise. An estimate can be free from error if it is clearly described as an estimate and the process used to make it was applied without error.
@@ -95,6 +129,23 @@ Faithful representation has three components: complete, neutral, and free from e
 | **Verifiability** | Different knowledgeable and independent observers could reach consensus that the information is faithfully represented |
 | **Timeliness** | Information is available to decision makers before it loses its capacity to influence decisions |
 | **Understandability** | Information is classified, characterized, and presented clearly and concisely |
+
+<MultipleChoice>
+
+Grizzly Inc. estimates its liability for cleaning up a contaminated site at \$2,000,000, using an engineering model. Its auditor's specialist and an outside engineering firm, working independently from the same site data, each arrive at an estimate within 2% of Grizzly's. Under the FASB's conceptual framework, which qualitative characteristic do these results most directly demonstrate?
+
+- Comparability, an enhancing characteristic
+  > Comparability lets users identify similarities and differences between entities or periods. Nothing here compares Grizzly with another entity or another year.
+- Confirmatory value, a component of relevance
+  > Confirmatory value is feedback on earlier evaluations, such as actual results compared with a forecast. Here independent parties reproduce a current estimate.
+- [o] Verifiability, an enhancing characteristic
+  > Different knowledgeable and independent observers reached consensus, though not complete agreement, that the estimate faithfully represents the liability.
+- Neutrality, a component of faithful representation
+  > Neutrality is the absence of bias in selecting or presenting information. Independent observers agreeing on an amount shows that it can be verified, a separate quality.
+
+Verifiability means that different knowledgeable and independent observers could reach consensus that a depiction is faithful. It may be direct (observing or counting) or indirect (checking the inputs of a model and recalculating the outputs with the same method), as the specialist and the engineering firm did here. It is an enhancing characteristic: it makes information that is already relevant and faithfully represented more useful.
+
+</MultipleChoice>
 
 ### The Cost Constraint {/* #the-cost-constraint */}
 
@@ -134,6 +185,25 @@ Chapter 4 dropped two phrases from the SFAC No. 6 definitions: "ongoing major or
 | **Comprehensive Income** | The change in equity during a period from nonowner sources. It includes net income plus other comprehensive income (OCI) items, such as unrealized gains and losses on available-for-sale (AFS) debt securities, foreign currency translation adjustments, and pension adjustments |
 | **Investments by Owners** | Increases in equity from transfers of assets to the entity by owners |
 | **Distributions to Owners** | Decreases in equity from transfers of assets from the entity to owners (dividends) |
+
+Together these elements account for every change in equity. Equity changes either through transactions with owners (investments by owners and distributions to owners, such as dividends and purchases of treasury stock) or through comprehensive income, so comprehensive income can be found as the change in equity with the owner transactions taken out.
+
+<MultipleChoice>
+
+Kodiak Corp.'s total stockholders' equity was \$800,000 at January 1, Year 2, and \$950,000 at December 31, Year 2. During Year 2, Kodiak issued common stock for \$120,000 in cash, purchased treasury stock for \$30,000, and declared cash dividends of \$40,000, of which \$10,000 was unpaid at year-end. Kodiak's net income for Year 2 was \$85,000. What was Kodiak's comprehensive income for Year 2?
+
+- \$70,000
+  > This does not add back the treasury stock purchase. Paying cash to owners to buy back their shares is a distribution to owners, which reduced equity without being a loss.
+- \$85,000
+  > This is net income alone. Comprehensive income also includes other comprehensive income, which here is the \$15,000 of nonowner changes in equity beyond net income.
+- \$90,000
+  > This adds back only the \$30,000 of dividends paid. Equity falls when a dividend is declared, so all \$40,000 declared is a distribution to owners.
+- [o] \$100,000
+  > The \$150,000 increase in equity, less the \$120,000 invested by owners, plus the \$70,000 distributed to owners through treasury stock (\$30,000) and dividends (\$40,000).
+
+Comprehensive income is the change in equity from nonowner sources: \$950,000 - \$800,000 - \$120,000 + \$30,000 + \$40,000 = \$100,000. Of that, \$85,000 is net income, so other comprehensive income was \$15,000. Whether the dividends have been paid does not matter, because the declaration is what reduces equity.
+
+</MultipleChoice>
 
 ---
 
@@ -202,6 +272,31 @@ In the Codification, these systems appear as specific **measurement attributes**
 
 Fair value measurement (ASC 820) is covered in its own chapter. In brief, it ranks inputs in a three-level hierarchy: Level 1 (quoted prices in active markets for identical items), Level 2 (other observable inputs), and Level 3 (unobservable inputs). Level 3 requires the most judgment.
 
+<MultipleChoice>
+
+At December 31, Year 2, Bear Co. holds the following assets:
+
+| Asset | Cost | Other information |
+|---|---:|---|
+| Merchandise inventory, first-in, first-out (FIFO) | \$50,000 | Net realizable value \$46,000; replacement cost \$44,000 |
+| Equity securities with readily determinable fair values | 30,000 | Fair value \$34,000 |
+| Equipment bought two years ago | 100,000 | Accumulated depreciation \$40,000; appraised value \$70,000 |
+
+What total amount should Bear report for these three assets in its December 31, Year 2, balance sheet?
+
+- \$138,000
+  > This carries inventory at replacement cost. Replacement cost was "market" under the lower of cost or market rule, which now applies only to last-in, first-out (LIFO) and the retail inventory method; FIFO inventory uses net realizable value.
+- [o] \$140,000
+  > Inventory at net realizable value (\$46,000), the equity securities at fair value (\$34,000), and the equipment at cost less accumulated depreciation (\$60,000).
+- \$144,000
+  > This carries inventory at its \$50,000 cost. Net realizable value is below cost, so the inventory is written down to \$46,000.
+- \$150,000
+  > This carries the equipment at its appraised value. Equipment stays at historical cost less accumulated depreciation, an entry price system, and is not written up when its value rises.
+
+Each asset uses its own measurement attribute: FIFO inventory at the lower of cost and net realizable value, \$46,000; equity securities with readily determinable fair values at fair value, \$34,000 (an exit price system); and equipment at depreciated historical cost, \$100,000 - \$40,000 = \$60,000. The total is \$140,000.
+
+</MultipleChoice>
+
 ---
 
 ## Underlying Assumptions {/* #underlying-assumptions */}
@@ -215,6 +310,23 @@ Four assumptions underlie financial reporting under GAAP.
 **Monetary unit.** Financial statements are expressed in a stable monetary unit, such as U.S. dollars, and ignore changes in purchasing power. A \$100,000 building purchased in 2000 is still reported at its \$100,000 cost less accumulated depreciation.
 
 **Periodicity.** The life of a business can be divided into artificial time periods (months, quarters, years). This assumption makes interim and annual reporting possible.
+
+<MultipleChoice>
+
+At December 31, Year 1, Panda Industries' management identifies conditions that raise substantial doubt about Panda's ability to continue as a going concern. Management plans to sell a division and refinance its debt. The plans are probable of being effectively implemented and, once implemented, will alleviate the substantial doubt. What should Panda disclose in its Year 1 financial statements?
+
+- [o] The conditions, management's evaluation, and its plans
+  > When management's plans alleviate the doubt, the notes still describe the principal conditions, management's evaluation of their significance, and the plans that alleviate the doubt.
+- Nothing, because management's plans alleviate the substantial doubt
+  > Disclosure is required whenever conditions raise substantial doubt, whether or not the plans alleviate it. Only the content of the disclosure changes.
+- A statement that there is substantial doubt about Panda's ability to continue
+  > That explicit statement is required only when the plans do not alleviate the substantial doubt. Here they do.
+- The conditions alone, because plans are disclosed only if doubt remains
+  > Management's plans are part of the disclosure in both cases. When they alleviate the doubt, they are the reason no explicit statement of substantial doubt is needed.
+
+Under ASC 205-40, management evaluates whether conditions raise substantial doubt about the entity's ability to continue as a going concern within one year after the date the statements are issued (or available to be issued). If they do, disclosure is required either way. When management's plans alleviate the doubt, Panda discloses the principal conditions, management's evaluation of them, and the plans. Only if the plans do not alleviate the doubt must the notes also state that there is substantial doubt.
+
+</MultipleChoice>
 
 ## Principles of Financial Reporting {/* #principles-of-financial-reporting */}
 
@@ -264,6 +376,23 @@ Expenses are recognized in the **same period** as the revenues they help generat
 | **Direct association (cause and effect)** | A direct link exists between the cost and revenue | Cost of goods sold matched to sales revenue |
 | **Systematic and rational allocation** | The cost benefits multiple periods | Depreciation of equipment over its useful life |
 | **Immediate recognition** | The cost has no future benefit or cannot be reasonably allocated | Advertising expense, CEO salary |
+
+<MultipleChoice>
+
+Under the expense recognition (matching) principle, which of the following costs should Bear Co. recognize as expense through systematic and rational allocation?
+
+- Sales commissions on merchandise sold during the year
+  > Commissions vary directly with the sales that earn them, so they are matched to that revenue by direct association (cause and effect).
+- Salaries of the corporate accounting staff
+  > Administrative salaries have no direct link to particular revenue and no future benefit that can be allocated, so they are recognized immediately.
+- The cost of a television advertising campaign aired this year
+  > Advertising is expensed as incurred or when the advertising first takes place, because its future benefit cannot be reasonably measured or allocated.
+- [o] A premium paid in advance for a two-year insurance policy
+  > The policy provides coverage over two years, so the premium is recorded as prepaid insurance and allocated to expense over the coverage period.
+
+Costs that benefit several periods without a direct link to particular revenue, such as insurance, rent, and depreciation, are spread over those periods by systematic and rational allocation. Costs tied to specific revenue, such as cost of goods sold and sales commissions, are matched to that revenue. Costs with no measurable future benefit, such as advertising and administrative salaries, are expensed immediately.
+
+</MultipleChoice>
 
 ### Full Disclosure {/* #full-disclosure */}
 

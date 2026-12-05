@@ -14,6 +14,23 @@ Under U.S. generally accepted accounting principles (GAAP), when both a balance 
 
 The statement is usually presented in a **columnar format**: each equity component is a column, and each type of transaction is a row. The columns are the components covered in the stockholders' equity chapter: preferred stock, common stock, additional paid-in capital (APIC), retained earnings, AOCI, treasury stock, and, in consolidated statements, noncontrolling interest (NCI).
 
+<MultipleChoice>
+
+Bear Co. presents comparative balance sheets, statements of income and comprehensive income, and statements of cash flows, along with a statement of retained earnings. During Year 2, Bear issued common stock, bought treasury stock, and reported other comprehensive income. Which of the following statements about Bear's reporting of changes in equity is correct?
+
+- The statement of retained earnings is enough, because it reports net income and dividends.
+  > A statement of retained earnings covers only one component. It leaves out the stock issuance, the treasury stock, and the change in AOCI, all of which must also be shown.
+- [o] Bear must also disclose the changes in its other equity components and in shares outstanding.
+  > When both a balance sheet and an income statement are presented, the changes in each separate component of equity, and in the number of shares, must be disclosed.
+- Bear may omit the changes in AOCI, because the statement of comprehensive income reports them.
+  > The statement of comprehensive income reports the year's OCI, not the rollforward of AOCI, which is a separate component of equity and must be reconciled like the others.
+- Bear must present the changes in a separate statement, because note disclosure is not permitted.
+  > The changes may be disclosed in the notes. Most entities use a separate statement because it is clearer, not because the rule requires one.
+
+ASC 505-10-50-2 requires disclosure of the changes in each separate component of stockholders' equity, and in the number of shares outstanding, whenever both a balance sheet and an income statement are presented. Bear's statement of retained earnings covers one component, so Bear must add the changes in common stock, APIC, treasury stock, and AOCI, either in a statement of changes in stockholders' equity or in the notes.
+
+</MultipleChoice>
+
 ## What Changes Each Column {/* #what-changes-each-column */}
 
 Most transactions affect one or two columns, and knowing which ones is most of the work:
@@ -132,9 +149,59 @@ The AOCI column summarizes the period's OCI by type and shows any reclassificati
 | Reclassification to net income (net of tax) | (2,000) |
 | **Ending AOCI** | **\$14,000** |
 
+<MultipleChoice>
+
+Polar Co. reported accumulated other comprehensive income (AOCI) of \$50,000 at January 1, Year 2. Its net income for Year 2 was \$210,000, and it had the following other items in Year 2:
+
+| Item | Amount |
+|---|---:|
+| Unrealized holding gain arising during Year 2 on available-for-sale (AFS) debt securities, before tax | \$40,000 |
+| Gain on AFS debt securities sold in Year 2, previously included in OCI and reclassified to net income, before tax | 12,000 |
+| Foreign currency translation loss, net of tax | 9,000 |
+
+Polar's income tax rate is 25%. What amount should Polar report as AOCI in its December 31, Year 2, balance sheet?
+
+- \$12,000
+  > This is Polar's OCI for Year 2 alone. The balance sheet reports the accumulated balance, which starts from the \$50,000 at the beginning of the year.
+- \$32,000
+  > This leaves out the holding gain on the AFS securities, as if it went to net income. That is the treatment for trading securities; unrealized gains on AFS debt securities go to OCI.
+- \$59,000
+  > This subtracts the reclassification before tax while adding the holding gain net of tax. The reclassification also comes out net of tax: \$12,000 × 75% = \$9,000.
+- [o] \$62,000
+  > Beginning AOCI of \$50,000, plus the \$30,000 holding gain net of tax, less the \$9,000 reclassification net of tax and the \$9,000 translation loss.
+
+| AOCI Rollforward | Amount |
+|---|---:|
+| Beginning AOCI | \$50,000 |
+| Unrealized holding gain on AFS debt securities (\$40,000 × 75%) | 30,000 |
+| Reclassification of realized gain to net income (\$12,000 × 75%) | (9,000) |
+| Foreign currency translation loss, net of tax | (9,000) |
+| **Ending AOCI** | **\$62,000** |
+
+The reclassification adjustment removes a gain from AOCI in the year it is realized and counted in net income, so it is not counted twice in comprehensive income. Net income of \$210,000 goes to retained earnings, not to AOCI.
+
+</MultipleChoice>
+
 ### Noncontrolling Interest {/* #noncontrolling-interest */}
 
-In consolidated financial statements, NCI is presented within equity, separately from the parent's equity, in its own column. It increases for the noncontrolling shareholders' share of the subsidiary's net income and OCI, and decreases for dividends paid to them. A subsidiary's NCI that begins the year at \$45,000, is allocated \$12,000 of net income and \$2,000 of OCI, and receives \$5,000 of dividends ends the year at \$54,000.
+In consolidated financial statements, NCI is presented within equity, separately from the parent's equity, in its own column. It increases for the noncontrolling shareholders' share of the subsidiary's net income and OCI, and decreases for dividends paid to them. A subsidiary's NCI that begins the year at \$45,000, is allocated \$12,000 of net income and \$2,000 of OCI, and receives \$5,000 of dividends ends the year at \$54,000. Only the dividends paid to the noncontrolling shareholders reduce NCI; dividends the subsidiary pays to the parent are intercompany transfers and are eliminated in consolidation.
+
+<MultipleChoice>
+
+Polar Co. owns 80% of Cub Entertainment. On January 1, Year 2, the noncontrolling interest in Cub was \$60,000. For Year 2, Cub reported net income of \$100,000 and other comprehensive income of \$10,000, and it paid cash dividends of \$30,000. Polar's own net income for Year 2, excluding Cub, was \$400,000. There are no fair value adjustments to amortize and no intercompany sales. What amount should Polar report as noncontrolling interest in its December 31, Year 2, consolidated balance sheet?
+
+- \$52,000
+  > This subtracts all \$30,000 of Cub's dividends. Only the 20% paid to the noncontrolling shareholders (\$6,000) reduces NCI; the \$24,000 paid to Polar is eliminated in consolidation.
+- \$74,000
+  > This leaves out the noncontrolling shareholders' share of OCI. NCI is allocated its 20% share of both net income and other comprehensive income.
+- [o] \$76,000
+  > Beginning NCI of \$60,000, plus 20% of net income (\$20,000) and of OCI (\$2,000), less 20% of the dividends (\$6,000).
+- \$82,000
+  > This leaves out the dividends. Dividends paid to the noncontrolling shareholders return part of their interest to them and reduce NCI.
+
+The NCI column works like a small statement of its own: \$60,000 + \$20,000 + \$2,000 - \$6,000 = \$76,000. Polar's own \$400,000 of net income belongs entirely to the parent's retained earnings and does not affect NCI.
+
+</MultipleChoice>
 
 ---
 

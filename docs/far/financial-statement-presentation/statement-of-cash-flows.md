@@ -14,6 +14,33 @@ The statement explains the change in **cash, cash equivalents, and restricted ca
 
 Because cash equivalents are already part of "cash," buying a 60-day Treasury bill with cash is not reported as an investing outflow. Buying a six-month certificate of deposit is.
 
+<MultipleChoice>
+
+At December 31, Year 2, Polar Co. held the following:
+
+| Item | Amount |
+|---|---:|
+| Checking account balance | \$95,000 |
+| Treasury bill bought December 1, Year 2, maturing February 15, Year 3 | 30,000 |
+| Six-month certificate of deposit bought November 1, Year 2 | 40,000 |
+| Cash held in escrow under a loan agreement, reported as restricted cash | 50,000 |
+| Equity securities of another company held for trading | 20,000 |
+
+What amount should Polar report as cash, cash equivalents, and restricted cash at the end of Year 2 in its statement of cash flows?
+
+- \$125,000
+  > This leaves out the \$50,000 of restricted cash. Restricted cash may be shown on its own line in the balance sheet, but the statement of cash flows includes it in its beginning and ending totals.
+- [o] \$175,000
+  > The checking account (\$95,000), the Treasury bill (\$30,000), whose original maturity of two and a half months makes it a cash equivalent, and the restricted cash (\$50,000).
+- \$195,000
+  > This adds the trading securities. Shares of another company's stock have no maturity date, so they are not cash equivalents, and buying and selling them for trading are operating cash flows.
+- \$215,000
+  > This adds the certificate of deposit. Its original maturity is six months, more than three, so it is an investment, and buying it was an investing outflow.
+
+The statement explains the change in cash, cash equivalents, and restricted cash together, so its ending total is \$95,000 + \$30,000 + \$50,000 = \$175,000. A cash equivalent must have an original maturity of three months or less when the entity buys it, which the Treasury bill meets and the six-month certificate does not. Polar's balance sheet would show \$125,000 of cash and cash equivalents and \$50,000 of restricted cash, and Polar reconciles those two lines to the \$175,000 in the statement, on its face or in the notes.
+
+</MultipleChoice>
+
 ---
 
 ## The Three Sections {/* #the-three-sections */}
@@ -24,13 +51,66 @@ Because cash equivalents are already part of "cash," buying a 60-day Treasury bi
 
 Operating is also the default category: a cash flow that is not an investing or financing activity is operating.
 
+<MultipleChoice>
+
+Under U.S. GAAP, which of the following cash flows should Bear Co. report as an operating activity?
+
+- Cash paid for the principal portion of finance lease payments
+  > Repaying the principal of a finance lease liability is a financing outflow. Only the interest portion of the payment is operating, like other interest paid.
+- Cash paid to a lender as a penalty for prepaying a bank loan
+  > Debt prepayment and extinguishment costs are financing outflows, because they are part of the cost of retiring the debt.
+- Cash received from insurance for a delivery truck destroyed in a crash
+  > Insurance proceeds are classified by the nature of the loss. A truck is property, plant, and equipment, so the proceeds are an investing inflow.
+- [o] Cash received from selling debt securities held in a trading account
+  > Securities bought specifically for resale and carried in a trading account are treated much like inventory, so the cash from buying and selling them is operating.
+
+Operating activities are the entity's principal revenue-producing activities, and operating is also the default for cash flows that are not investing or financing. Trading securities are bought to be sold in the near term, so their purchases and sales are operating. The finance lease principal and the prepayment penalty relate to borrowing, so they are financing, and insurance on destroyed equipment follows the equipment into investing.
+
+</MultipleChoice>
+
 ### Investing Activities {/* #investing-activities */}
 
 **Cash flows from investing activities** come from acquiring and disposing of long-term assets and of investments that are not cash equivalents. Inflows include proceeds from selling property, plant, and equipment (PP&E), selling debt and equity securities of other entities, collecting the principal of loans made to others, and selling a business. Outflows are the reverse: buying PP&E, buying investments, making loans, and acquiring a business.
 
 ### Financing Activities {/* #financing-activities */}
 
-**Cash flows from financing activities** come from obtaining resources from **owners** and **creditors**, returning resources to owners, and repaying amounts borrowed. Inflows include proceeds from issuing stock, bonds, and notes, and from bank borrowings. Outflows include repurchasing stock (treasury stock), paying dividends, repaying debt principal, and paying the principal portion of finance lease payments.
+**Cash flows from financing activities** come from obtaining resources from **owners** and **creditors**, returning resources to owners, and repaying amounts borrowed. Inflows include proceeds from issuing stock, bonds, and notes, and from bank borrowings. Outflows include repurchasing stock (treasury stock), paying dividends, repaying debt principal, and paying the principal portion of finance lease payments. Two details trip people up. Dividends are reported when **paid**, so dividends declared are adjusted for the change in dividends payable. And a finance lease payment is split: the principal portion is financing, while the interest portion is operating, like other interest paid.
+
+<MultipleChoice>
+
+Kodiak Corp. had the following transactions related to its debt and equity during Year 2:
+
+| Transaction | Amount |
+|---|---:|
+| Face amount of bonds issued at 98 | \$500,000 |
+| Cash dividends declared | 80,000 |
+| Purchase of treasury stock | 40,000 |
+| Finance lease payments, including \$9,000 of interest | 60,000 |
+| Interest paid on the bonds | 20,000 |
+| 10% stock dividend distributed, at fair value | 90,000 |
+
+Dividends payable was \$15,000 at January 1, Year 2, and \$25,000 at December 31, Year 2. What amount should Kodiak report as net cash provided by financing activities for Year 2?
+
+- \$309,000
+  > This also subtracts the \$20,000 of interest paid on the bonds. Under U.S. GAAP, interest paid is an operating cash flow, even though the bonds themselves are financing.
+- \$319,000
+  > This subtracts the \$80,000 of dividends declared. Only the \$70,000 actually paid is a cash outflow; the \$10,000 increase in dividends payable was declared but not yet paid.
+- [o] \$329,000
+  > Bond proceeds of \$490,000, less dividends paid of \$70,000, treasury stock of \$40,000, and finance lease principal of \$51,000.
+- \$339,000
+  > This uses the bonds' \$500,000 face amount. Bonds issued at 98 bring in \$490,000, and the financing inflow is the cash received.
+
+| Kodiak Corp.: Financing Activities | Amount |
+|---|---:|
+| Proceeds from issuing bonds (\$500,000 × 98%) | \$490,000 |
+| Dividends paid (\$80,000 declared - \$10,000 increase in dividends payable) | (70,000) |
+| Purchase of treasury stock | (40,000) |
+| Principal payments on finance lease (\$60,000 - \$9,000) | (51,000) |
+| **Net cash provided by financing activities** | **\$329,000** |
+
+The \$20,000 of bond interest and the \$9,000 of lease interest are operating outflows. The stock dividend moves amounts within equity and uses no cash, so it is not reported at all.
+
+</MultipleChoice>
 
 ### Classifications That Are Easy to Get Wrong {/* #classifications-that-are-easy-to-get-wrong */}
 
@@ -198,6 +278,33 @@ $$
 
 Net cash from operations is the same under both methods. An entity that uses the direct method must also present a **reconciliation** of net income to cash from operations, which is essentially the indirect method, in a separate schedule.
 
+<MultipleChoice>
+
+Panda Industries reported the following for Year 2:
+
+| Item | Amount |
+|---|---:|
+| Sales | \$1,500,000 |
+| Cost of goods sold | 900,000 |
+| Increase in accounts receivable | 25,000 |
+| Increase in inventory | 40,000 |
+| Decrease in accounts payable to suppliers | 15,000 |
+
+What amount should Panda report as cash paid to suppliers for Year 2 under the direct method?
+
+- \$875,000
+  > This subtracts the increase in inventory. Buying more inventory than was sold takes more cash, so the \$40,000 increase is added to cost of goods sold.
+- \$925,000
+  > This subtracts the decrease in accounts payable. Paying suppliers more than the year's purchases reduces payables, so the \$15,000 decrease is added.
+- \$940,000
+  > This stops at purchases (\$900,000 + \$40,000) and leaves out the change in accounts payable. Cash paid also includes the \$15,000 by which Panda paid down its payables.
+- [o] \$955,000
+  > Cost of goods sold of \$900,000, plus the \$40,000 increase in inventory, gives purchases of \$940,000; adding the \$15,000 decrease in payables gives cash paid.
+
+Cash paid to suppliers = cost of goods sold + increase in inventory - increase in accounts payable = \$900,000 + \$40,000 - (-\$15,000) = \$955,000. Work it in two steps if that is easier: cost of goods sold adjusted for inventory gives purchases, and purchases adjusted for payables gives cash paid. The increase in accounts receivable belongs in cash received from customers, not here.
+
+</MultipleChoice>
+
 ---
 
 ## A Complete Statement {/* #a-complete-statement */}
@@ -239,7 +346,7 @@ Notice that the \$5,000 loss on the equipment is added back in operating activit
 
 ## Supplemental Disclosures {/* #supplemental-disclosures */}
 
-Even under the indirect method, the entity must disclose **cash paid for interest** (net of amounts capitalized) and **cash paid for income taxes**, because the indirect method buries them inside net income. Under ASU 2023-09, the income tax note also breaks income taxes paid down by federal, state, and foreign jurisdictions; see the [notes to financial statements](./notes-to-financial-statements.md) chapter. The entity also discloses its policy for deciding which investments are cash equivalents and, when restricted cash is reported separately, the nature of the restrictions.
+Even under the indirect method, the entity must disclose **cash paid for interest** (net of amounts capitalized) and **cash paid for income taxes**, because the indirect method buries them inside net income. To find cash paid for interest, start with interest expense, remove the noncash part (subtract amortization of a bond discount, add amortization of a premium), and adjust for the change in interest payable (subtract an increase, add a decrease). Interest that was capitalized into the cost of an asset is left out of the disclosure, because the cash paid for it is part of the asset's cost, an investing outflow. Under ASU 2023-09, the income tax note also breaks income taxes paid down by federal, state, and foreign jurisdictions; see the [notes to financial statements](./notes-to-financial-statements.md) chapter. The entity also discloses its policy for deciding which investments are cash equivalents and, when restricted cash is reported separately, the nature of the restrictions.
 
 **Significant noncash investing and financing activities** are **excluded** from the statement itself because no cash changed hands, but they must be disclosed in a supplemental schedule or in the notes. Common examples are converting bonds or preferred stock into common stock, acquiring an asset with a finance lease, issuing stock for land or other assets, and exchanging one noncash asset for another.
 
@@ -258,6 +365,23 @@ No cash moved, so nothing appears in investing or financing. Instead, Grizzly di
 Dividends paid are financing, and interest paid is operating. Gains on sales of assets must be removed from operating activities, because the cash is reported in investing. Noncash transactions belong in the supplemental disclosures, not in the statement. And an increase in a current asset is subtracted, while an increase in a current liability is added.
 
 :::
+
+<MultipleChoice>
+
+Grizzly Inc. uses the indirect method. For Year 2, it reported interest expense of \$50,000, after capitalizing \$5,000 of interest on a warehouse it was building. The \$50,000 includes \$4,000 of amortization of the discount on its bonds payable. Interest payable was \$6,000 at January 1, Year 2, and \$9,000 at December 31, Year 2. What amount should Grizzly disclose as cash paid for interest, net of amounts capitalized, for Year 2?
+
+- [o] \$43,000
+  > Interest expense of \$50,000, less the \$4,000 of discount amortization that used no cash, less the \$3,000 increase in interest payable, which is expense not yet paid.
+- \$46,000
+  > This ignores the \$3,000 increase in interest payable. Part of the year's interest expense was still owed at year-end, so less cash was paid than was expensed.
+- \$47,000
+  > This ignores the discount amortization. Amortizing a bond discount increases interest expense without any payment, so the \$4,000 is removed.
+- \$48,000
+  > This includes the \$5,000 of capitalized interest. The disclosure is net of amounts capitalized; cash paid for capitalized interest is part of the warehouse's cost, an investing outflow.
+
+Cash paid for interest, net of amounts capitalized, is \$50,000 - \$4,000 - (\$9,000 - \$6,000) = \$43,000. Under the indirect method, interest paid is buried in net income, so it is disclosed separately, along with income taxes paid. Start from interest expense, take out noncash amortization, and adjust for the change in interest payable.
+
+</MultipleChoice>
 
 ---
 
