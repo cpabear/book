@@ -1,3 +1,7 @@
+---
+uid: aud-communication-with-management-and-governance
+---
+
 # Communication With Management and Those Charged With Governance
 
 An audit is not performed in isolation. The auditor needs information from the client, and the client's board and audit committee need information from the auditor to do their oversight job. The standards make this a **two-way** relationship and specify what must be communicated, to whom, in what form, and by when. The blueprint focuses on two groups of matters: the **planned scope and timing** of the engagement, and **internal control deficiencies**, including significant deficiencies and material weaknesses. This chapter covers both, then summarizes timing and the differences between AICPA and PCAOB requirements.
@@ -8,7 +12,7 @@ The governing standards are **AU-C 260** (communication with those charged with 
 
 ---
 
-## Planned Scope and Timing
+## Planned Scope and Timing {/* #planned-scope-and-timing */}
 
 Early in the engagement, the auditor communicates an overview of the **planned scope and timing** of the audit to those charged with governance. The goal is coordination, not a detailed audit program. The communication typically covers:
 
@@ -28,13 +32,13 @@ The auditor also coordinates practical matters with **management**: the fieldwor
 
 **Example:** Before the audit of Bear Co. begins, the engagement partner meets with the audit committee. She explains that revenue recognition and inventory valuation are significant risks, that the firm will use a valuation specialist for the goodwill impairment test, and that inventory counts will be observed at three warehouses in late December. She asks the committee whether it is aware of any fraud or concerns about management. Separately, the audit senior sends Bear Co.'s controller a PBC list and schedules interim fieldwork for October.
 
-### Presentation Materials and Supporting Schedules
+### Presentation Materials and Supporting Schedules {/* #presentation-materials-and-supporting-schedules */}
 
 The blueprint expects candidates to be able to prepare the materials used in these communications. For an audit committee meeting, these usually include a summary of the engagement terms, a short presentation of the audit plan (key risks, approach, team, and timeline), a packet of the communications the standards require, and supporting schedules, such as a summary of corrected and uncorrected misstatements with their individual and aggregate effects. Significant findings must be communicated in writing when, in the auditor's judgment, oral communication would not be adequate. When the auditor communicates something orally, the auditor documents what was said, when, and to whom.
 
 ---
 
-## Internal Control Deficiencies
+## Internal Control Deficiencies {/* #internal-control-deficiencies */}
 
 During the audit, the auditor may find weaknesses in internal control, even though a financial statement audit is not designed to find them all. AU-C 265 and AS 1305 classify deficiencies by severity.
 
@@ -52,7 +56,7 @@ Two factors drive the classification: the **likelihood** that the deficiency cou
 
 ---
 
-## Communicating Deficiencies
+## Communicating Deficiencies {/* #communicating-deficiencies */}
 
 Under AU-C 265, the auditor must communicate **significant deficiencies and material weaknesses** identified during the audit **in writing** to those charged with governance, including those that management **remediated during the audit**. This is required even if the matters were discussed orally or were reported in a prior year and remain uncorrected. The auditor also communicates to **management**:
 
@@ -72,7 +76,7 @@ One thing the auditor may **not** do is issue a written communication stating th
 
 ---
 
-## Timing
+## Timing {/* #timing */}
 
 | Matter | Timing |
 |---|---|
@@ -88,7 +92,7 @@ The 60-day outer limit under AU-C 265 matches the 60-day documentation completio
 
 ---
 
-## AICPA and PCAOB Differences
+## AICPA and PCAOB Differences {/* #aicpa-and-pcaob-differences */}
 
 | Requirement | AICPA (AU-C 260 and 265) | PCAOB (AS 1301 and 1305) |
 |---|---|---|
@@ -103,7 +107,7 @@ In an integrated audit of an issuer, a material weakness is not only communicate
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key takeaway |
 |---|---|

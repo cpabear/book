@@ -1,10 +1,14 @@
+---
+uid: bar-revenue-recognition
+---
+
 # Revenue Recognition
 
 FAR tests whether you can apply the five-step revenue model in ASC 606. BAR assumes you can, and asks the harder practical question: given a real contract, or a report built from a company's revenue data, has revenue been recognized in the right amount and at the right time? The 2027 BAR blueprint (Area II, Group C) puts it in two tasks: interpret agreements and supporting documents to determine the amount and timing of revenue, and interpret data analytics output to detect, investigate, and resolve discrepancies such as errors, outliers, and unexpected contract terms. This chapter reviews the model briefly, works through the judgment calls that contracts force on you, and then turns to spotting revenue errors in data. For the full five-step model, contract costs, and arrangements such as warranties, rights of return, and bill-and-hold sales, see the FAR chapter [Revenue Recognition (ASC 606)](../../far/special-topics-and-transactions/revenue-recognition.md).
 
 ---
 
-## The Five-Step Model in Brief
+## The Five-Step Model in Brief {/* #the-five-step-model-in-brief */}
 
 ASC 606 applies one framework to every contract with a customer. The idea behind it is that revenue should reflect the transfer of promised goods or services to customers, in an amount that reflects what the entity expects to be entitled to in exchange.
 
@@ -20,7 +24,7 @@ The five contract criteria in Step 1 are that the parties have approved the cont
 
 ---
 
-## Counting Performance Obligations
+## Counting Performance Obligations {/* #counting-performance-obligations */}
 
 Reading a contract and deciding **how many performance obligations** it contains is the most heavily tested skill in this area, because every later step depends on it. A promised good or service is a separate performance obligation only if it is **distinct**, and it is distinct only if both of these are true:
 
@@ -39,7 +43,7 @@ graph TD
 
 The second test fails, and the promises are combined, when the seller provides a **significant integration service** that uses the items as inputs to one combined output, when one item **significantly modifies or customizes** another, or when the items are **highly interdependent** so that each significantly affects the other.
 
-### Example: Bear Co. Software Bundle
+### Example: Bear Co. Software Bundle {/* #example-bear-co-software-bundle */}
 
 Bear Co. sells Panda Industries a software license, implementation services, and two years of post-contract support (PCS) for \$500,000. The implementation significantly customizes the software to fit Panda's operations.
 
@@ -53,9 +57,9 @@ The contract has **two** performance obligations: the customized software (licen
 
 ---
 
-## Variable and Noncash Consideration
+## Variable and Noncash Consideration {/* #variable-and-noncash-consideration */}
 
-### Estimating Variable Consideration
+### Estimating Variable Consideration {/* #estimating-variable-consideration */}
 
 Many contracts include consideration that depends on future events: discounts, rebates, refunds, performance bonuses, penalties, and rights of return. The entity estimates the variable amount using whichever of two methods better predicts what it will receive:
 
@@ -64,17 +68,17 @@ Many contracts include consideration that depends on future events: discounts, r
 | **Expected value** | Probability-weighted sum of the possible amounts | There are many possible outcomes, often across many similar contracts |
 | **Most likely amount** | The single most likely amount | There are only two possible outcomes, such as a bonus that is earned or not |
 
-### The Constraint
+### The Constraint {/* #the-constraint */}
 
 The estimate is then **constrained**: variable consideration is included in the transaction price only to the extent it is **probable that a significant reversal** of cumulative revenue will not occur once the uncertainty is resolved. The risk of a reversal is higher when the amount depends on factors outside the entity's influence (such as market prices or weather), when the uncertainty will last a long time, when the entity has limited experience with similar contracts, or when the range of possible outcomes is broad.
 
-### Example: Bear Co. Performance Bonus
+### Example: Bear Co. Performance Bonus {/* #example-bear-co-performance-bonus */}
 
 Bear Co. agrees to a consulting engagement with Polar Inc. for a base fee of \$200,000, plus a \$50,000 bonus if the project is finished by March 31. Bear Co. estimates a 90% chance of finishing on time, based on a strong record on similar projects.
 
 The expected value would be \$50,000 × 90% = \$45,000, but that amount cannot actually occur: Bear Co. will receive either \$50,000 or nothing. Because the outcome is binary, the **most likely amount** (\$50,000) is the better estimate. Given its track record, Bear Co. concludes that it is probable a significant reversal will **not** occur, so the constraint does not limit the estimate. Note which way the test runs: the entity must judge that a reversal probably will not happen, a higher bar than judging that a reversal is merely not probable. The transaction price is \$200,000 + \$50,000 = \$250,000.
 
-### Noncash Consideration and Consideration Payable to a Customer
+### Noncash Consideration and Consideration Payable to a Customer {/* #noncash-consideration-and-consideration-payable-to-a-customer */}
 
 **Noncash consideration**, such as goods, services, or shares received from the customer, is measured at fair value at contract inception. **Consideration payable to a customer**, such as a coupon, a slotting fee, or equity instruments the seller grants to the customer, reduces the transaction price unless it pays for a distinct good or service the customer provides to the seller.
 
@@ -85,7 +89,7 @@ Two ASUs refine how these rules apply to shares and options. Both are effective 
 
 ---
 
-## Over Time or at a Point in Time
+## Over Time or at a Point in Time {/* #over-time-or-at-a-point-in-time */}
 
 When revenue is recognized depends on when the customer obtains **control** of the good or service. A performance obligation is satisfied **over time** if **any one** of three criteria is met. If none is met, it is satisfied at the **point in time** when control passes. Indicators that control has passed are that the seller has a present right to payment and the customer has legal title, physical possession, the significant risks and rewards of ownership, and has accepted the asset. No single indicator decides the question.
 
@@ -107,7 +111,7 @@ graph TD
     style PIT fill:#fff2cc,stroke:#333
 ```
 
-### Measuring Progress
+### Measuring Progress {/* #measuring-progress */}
 
 For an obligation satisfied over time, revenue follows a measure of progress toward complete satisfaction. **Input methods** measure the entity's efforts, most often costs incurred to date divided by total estimated costs (cost-to-cost). **Output methods** measure value transferred to the customer, such as units delivered, milestones reached, or surveys of work performed. Choose the method that best depicts the transfer of control; cost-to-cost works when costs track progress.
 
@@ -115,7 +119,7 @@ $$
 \text{Cumulative revenue} = \text{Transaction price} \times \frac{\text{Costs incurred to date}}{\text{Total estimated costs}}
 $$
 
-### Example: Polar Inc. Builds a Warehouse
+### Example: Polar Inc. Builds a Warehouse {/* #example-polar-inc-builds-a-warehouse */}
 
 Polar Inc. agrees to build a warehouse on Bear Co.'s land for a fixed price of \$3,000,000, with total estimated costs of \$2,400,000. Because Bear Co. controls the asset as it is built (the second criterion), Polar Inc. recognizes revenue over time using cost-to-cost.
 
@@ -144,9 +148,9 @@ If revised estimates show that a construction-type or production-type contract w
 
 ---
 
-## Common Contract Scenarios
+## Common Contract Scenarios {/* #common-contract-scenarios */}
 
-### Allocating a Bundle Discount
+### Allocating a Bundle Discount {/* #allocating-a-bundle-discount */}
 
 Bear Co. sells three products together for \$180,000. Their standalone selling prices (SSPs), the prices at which Bear Co. sells each one separately, total \$200,000, so the bundle carries a \$20,000 discount. Absent evidence otherwise, the discount is spread across all three in proportion to SSP:
 
@@ -159,7 +163,7 @@ Bear Co. sells three products together for \$180,000. Their standalone selling p
 
 The discount may be allocated to only some of the obligations if observable evidence shows it belongs to them, for example because Bear Co. regularly sells those items as a discounted bundle on their own.
 
-### Contract Modifications
+### Contract Modifications {/* #contract-modifications */}
 
 Bear Co. agrees to deliver 100 units to Polar Inc. at \$50 each. After 60 units are delivered, the parties add 40 more units at \$42 each. A modification is a **separate contract** only if it adds distinct goods **and** the added price reflects their standalone selling price.
 
@@ -167,7 +171,7 @@ Bear Co. agrees to deliver 100 units to Polar Inc. at \$50 each. After 60 units 
 - **If the SSP is \$50**, the \$42 price is a discount, so the modification is not a separate contract. Because the remaining units are distinct from those already delivered, Bear Co. treats the change as ending the old contract and starting a new one, prospectively. The remaining consideration is spread over the 80 remaining units: (40 × \$50 + 40 × \$42) / 80 = \$46 per unit.
 - **If the remaining goods or services are not distinct** from those already transferred (for example, part of one construction project), the modification is treated as part of the existing contract, with a **cumulative catch-up** adjustment to revenue on the modification date.
 
-### Licenses of Intellectual Property
+### Licenses of Intellectual Property {/* #licenses-of-intellectual-property */}
 
 A license is either a **right to access** the entity's intellectual property (IP) as it exists throughout the license period, recognized **over time**, or a **right to use** the IP as it exists when the license is granted, recognized at the **point in time** the customer can first use it. Under U.S. GAAP, the answer depends on the nature of the IP:
 
@@ -198,7 +202,7 @@ Two more license rules come up often. First, a license fee paid as a **sales-bas
 
 Second, the license must be **distinct** before these rules apply on their own. A license that is not distinct from other promises, such as a license the customer can use only together with the seller's online service, is combined with those promises, and the combined performance obligation follows the over-time or point-in-time criteria.
 
-### Principal or Agent
+### Principal or Agent {/* #principal-or-agent */}
 
 When another party is involved in providing goods to the customer, the seller must decide whether it is the **principal** (it controls the goods before they pass to the customer) or an **agent** (it arranges for another party to provide them). A principal reports revenue **gross**, at the full price the customer pays. An agent reports revenue **net**, at its fee or commission. Three indicators help decide control: primary responsibility for fulfilling the promise, inventory risk before and after transfer, and discretion in setting the price.
 
@@ -208,7 +212,7 @@ Brief physical possession, such as goods passing through a warehouse for a day, 
 
 ---
 
-## Using Data Analytics to Detect Revenue Errors
+## Using Data Analytics to Detect Revenue Errors {/* #using-data-analytics-to-detect-revenue-errors */}
 
 The second BAR task asks you to read **outputs from data analytic techniques** (reports, dashboards, and visualizations) and use them to find and resolve revenue errors. Each technique compares recorded revenue with something it should move with.
 
@@ -228,7 +232,7 @@ $$
 
 For a year, multiply by 365; for a quarter, use the quarter's revenue and about 91 days.
 
-### Example: Reading Bear Co.'s Revenue Dashboard
+### Example: Reading Bear Co.'s Revenue Dashboard {/* #example-reading-bear-cos-revenue-dashboard */}
 
 Bear Co.'s quarterly dashboard shows the following (dollar amounts in thousands):
 
@@ -257,7 +261,7 @@ graph TD
 
 ---
 
-## Putting It Together: A Multi-Element Contract
+## Putting It Together: A Multi-Element Contract {/* #putting-it-together-a-multi-element-contract */}
 
 Bear Co. signs a contract with Polar Inc. for a fixed price of \$620,000 that includes:
 
@@ -301,7 +305,7 @@ Cr. Service Revenue[r] 23,250
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Skill | What to do |
 | --- | --- |

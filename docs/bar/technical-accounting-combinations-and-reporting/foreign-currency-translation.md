@@ -1,3 +1,7 @@
+---
+uid: bar-foreign-currency-translation
+---
+
 # Foreign Currency Translation and Remeasurement
 
 When Bear Co. owns a subsidiary in London, the subsidiary keeps its books in pounds. Bear Co. reports in dollars, so before the subsidiary can be consolidated, every amount in its statements has to be restated in dollars. ASC 830, _Foreign Currency Matters_, says how. The method depends on which currency really drives the subsidiary's business, and that judgment decides whether the effect of exchange rate changes lands in net income or in other comprehensive income (OCI). For a company with large foreign operations, it can move reported earnings by millions with no change in how the business performs.
@@ -8,7 +12,7 @@ The chapter starts with the functional currency. It then works through translati
 
 ---
 
-## Functional Currency
+## Functional Currency {/* #functional-currency */}
 
 Three currencies can be involved. The **local currency** is the one the subsidiary keeps its books in, usually the currency of the country where it operates. The **functional currency** is the currency of the primary economic environment in which the subsidiary operates: the currency in which it mainly generates and spends cash. The **reporting currency** is the one the consolidated statements are presented in, which for a U.S. parent is the U.S. dollar. The local and functional currencies are usually the same, but not always.
 
@@ -47,7 +51,7 @@ graph TD
 
 ---
 
-## Translation: The Current Rate Method
+## Translation: The Current Rate Method {/* #translation-the-current-rate-method */}
 
 **Translation** applies when the subsidiary's functional currency is its local currency. The goal is to express the subsidiary's results in dollars while keeping its financial relationships (its margins and ratios) intact, so nearly everything is translated at current or average rates.
 
@@ -63,7 +67,7 @@ Because net assets are translated at the current rate while equity is carried at
 
 The direction of the adjustment is intuitive: when the foreign currency weakens against the dollar, the parent's investment in the subsidiary's net assets is worth fewer dollars, and the adjustment is a debit (a loss in OCI). When the foreign currency strengthens, the adjustment is a credit.
 
-### Example: Bear Co. Translates Grizzly Ltd.
+### Example: Bear Co. Translates Grizzly Ltd. {/* #example-bear-co-translates-grizzly-ltd */}
 
 Bear Co. owns 100% of Grizzly Ltd., a U.K. subsidiary whose functional currency is the British pound. Rates for Year 2, in U.S. dollars per pound:
 
@@ -107,7 +111,7 @@ The loss makes sense: the pound weakened during the year, so Grizzly's net asset
 
 ---
 
-## Presenting the Translation Adjustment
+## Presenting the Translation Adjustment {/* #presenting-the-translation-adjustment */}
 
 The year's translation adjustment is a component of OCI, and the cumulative amount sits in AOCI within equity. For Grizzly, the Year 2 amounts that flow into Bear Co.'s consolidated statements are:
 
@@ -126,7 +130,7 @@ The year's translation adjustment is a component of OCI, and the cumulative amou
 
 The general OCI rules in the FAR [Statement of Comprehensive Income](../../far/financial-statement-presentation/comprehensive-income.md#presenting-comprehensive-income) chapter apply. The adjustment appears in a single continuous statement of comprehensive income or in a separate statement right after the income statement, never only in the statement of changes in equity, and it is shown net of tax or before tax with the tax effect on its own line. Often there is no tax effect, because a parent that intends to reinvest the subsidiary's earnings indefinitely records no deferred taxes on its investment. The notes roll the CTA forward from its beginning to its ending balance, showing the period's adjustment, the taxes allocated to it, and any amounts reclassified into net income. Gains and losses on a hedge of a net investment in a foreign operation join the CTA and are released with it (see [Derivatives and Hedge Accounting](./derivatives-and-hedge-accounting.md#three-kinds-of-hedges)).
 
-### When the Subsidiary Is Not Wholly Owned
+### When the Subsidiary Is Not Wholly Owned {/* #when-the-subsidiary-is-not-wholly-owned */}
 
 When a noncontrolling interest (NCI) owns part of a foreign subsidiary, it bears its share of the exchange rate effect, so its share of the translation adjustment is attributed to it, just like its share of net income (ASC 830-30-45-17). The consolidated statement of comprehensive income shows, on its face, net income and comprehensive income each split between the parent and the NCI.
 
@@ -148,7 +152,7 @@ On the balance sheet, the AOCI line in Bear Co.'s equity holds only Bear Co.'s 8
 
 ---
 
-## Releasing the Cumulative Translation Adjustment
+## Releasing the Cumulative Translation Adjustment {/* #releasing-the-cumulative-translation-adjustment */}
 
 The CTA stays in AOCI for as long as the parent holds the foreign entity, because until then the exchange rate effect is unrealized. ASC 830-30-40-1 releases it when the investment is **sold** or the foreign entity is **completely or substantially completely liquidated**. The amount attributable to that entity is removed from AOCI and reported in net income as part of the gain or loss on the sale or liquidation, in the same period.
 
@@ -180,7 +184,7 @@ The rows on control follow the consolidation rules in [Changes in the Parent's O
 
 ---
 
-## Remeasurement: The Temporal Method
+## Remeasurement: The Temporal Method {/* #remeasurement-the-temporal-method */}
 
 **Remeasurement** applies when the subsidiary's functional currency is the parent's reporting currency (or the economy is highly inflationary). The aim is to produce the same dollar amounts that would have resulted if the subsidiary had recorded its transactions in dollars from the start. So items carried at historical cost keep their historical rates, and only monetary items (cash and amounts to be received or paid in a fixed number of currency units) move with the current rate.
 
@@ -207,7 +211,7 @@ The balancing figure is a **remeasurement gain or loss**, and it is reported in 
 
 :::
 
-### Example: Bear Co. Remeasures Panda Industries
+### Example: Bear Co. Remeasures Panda Industries {/* #example-bear-co-remeasures-panda-industries */}
 
 Bear Co. owns 100% of Panda Industries, a subsidiary in Mexico that keeps its books in pesos (MXN). Panda sells mainly to U.S. customers and is financed in dollars by Bear Co., so its functional currency is the U.S. dollar.
 
@@ -250,7 +254,7 @@ Ending retained earnings are \$297,500 + \$105,000 = \$402,500, and total equity
 
 ---
 
-## Highly Inflationary Economies
+## Highly Inflationary Economies {/* #highly-inflationary-economies */}
 
 Translation at current rates works only when the functional currency holds its value reasonably well. Suppose a subsidiary bought a building for 10,000,000 local currency units (LCU) when one LCU was worth \$0.10, so the building cost \$1,000,000. After three years of high inflation, the LCU is worth \$0.04. Translated at the current rate, the building would appear at \$400,000, eroded by the currency alone (the "disappearing plant" problem).
 
@@ -260,7 +264,7 @@ An economy's status can change, and the change is applied prospectively. When an
 
 ---
 
-## Two Steps: Local to Functional to Reporting Currency
+## Two Steps: Local to Functional to Reporting Currency {/* #two-steps-local-to-functional-to-reporting-currency */}
 
 Occasionally a subsidiary keeps its books in a local currency that is neither its functional currency nor the parent's reporting currency. Then both methods apply, in order:
 
@@ -271,7 +275,7 @@ Occasionally a subsidiary keeps its books in a local currency that is neither it
 
 Always remeasure first, then translate: the first step produces the statements the subsidiary would have kept in its functional currency, and the second translates them like any others.
 
-### Example: Cub Entertainment
+### Example: Cub Entertainment {/* #example-cub-entertainment */}
 
 Cub Entertainment operates in Hong Kong and keeps its books in Hong Kong dollars (HK\$), but its business is tied to the Japanese market, so its functional currency is the yen. Its parent, Bear Co., reports in U.S. dollars. Cub began operations on January 1, Year 1, when it issued common stock for HK\$1,000,000 and bought equipment for HK\$600,000 in cash. During the year it earned cash revenues of HK\$800,000, paid cash expenses of HK\$500,000, and recorded depreciation of HK\$60,000. At December 31 it has cash of HK\$700,000, equipment, net, of HK\$540,000, no liabilities, and retained earnings of HK\$240,000.
 
@@ -312,7 +316,7 @@ Cub therefore adds \$39,300 to consolidated net income, including the remeasurem
 
 ---
 
-## Translation in the Consolidation Process
+## Translation in the Consolidation Process {/* #translation-in-the-consolidation-process */}
 
 Translation is not a separate report. It is one step in preparing the consolidated statements, and it comes before the eliminations. For each foreign subsidiary, the order is:
 
@@ -339,7 +343,7 @@ The CTA survives in consolidated equity once, through Bear Co.'s own AOCI. Two o
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key rule |
 | --- | --- |
@@ -358,7 +362,7 @@ The CTA survives in consolidated equity once, through Bear Co.'s own AOCI. Two o
 
 ---
 
-## Common Traps
+## Common Traps {/* #common-traps */}
 
 - **Three kinds of exchange effects, two homes.** Transaction gains and losses and remeasurement gains and losses go to net income. Only translation adjustments go to OCI.
 - **Equity rates.** Common stock stays at the historical rate, retained earnings are carried forward, and dividends use the declaration-date rate. Translating all of equity at the current rate makes the CTA disappear, a sure sign of an error.
@@ -369,7 +373,7 @@ The CTA survives in consolidated equity once, through Bear Co.'s own AOCI. Two o
 
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 1. Sloth SARL, a French subsidiary of Bear Co., buys nearly all of its inventory from Bear Co., sells mainly to U.S. customers at dollar prices that follow world markets, and is financed by Bear Co. It keeps its books in euros. Which method converts its statements into dollars, and where does the resulting adjustment go?
 

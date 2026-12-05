@@ -1,8 +1,12 @@
+---
+uid: far-modified-cash-basis
+---
+
 # Modified Cash Basis and Other Special Purpose Frameworks
 
 Not every set of financial statements follows U.S. GAAP. A small business that answers to one bank and its owners may find full GAAP more expensive than it is worth, and a company whose lender only wants to see the numbers from its tax return can simply report on that basis. **Special purpose frameworks** are bases of accounting other than GAAP, described in AU-C Section 800 of the auditing standards: the **cash basis** (including the **modified cash basis**), the **income tax basis**, **regulatory** bases, **contractual** bases, and **other** bases that apply a definite set of logical, reasonable criteria to all material items. The cash, tax, regulatory, and other bases are often called by their older name, **other comprehensive bases of accounting (OCBOA)**. FAR tests four skills here: choosing the right statement titles, preparing cash and modified cash basis statements, converting cash basis amounts to the accrual basis, and preparing income tax basis statements. The chapter takes them in that order.
 
-## Presentation Rules and Statement Titles
+## Presentation Rules and Statement Titles {/* #presentation-rules-and-statement-titles */}
 
 Special purpose framework statements must not look like GAAP statements. Their titles make the basis clear, and the notes explain it.
 
@@ -25,7 +29,7 @@ Unmodified titles such as "balance sheet," "income statement," and "statement of
 
 ---
 
-## Cash Basis and Modified Cash Basis
+## Cash Basis and Modified Cash Basis {/* #cash-basis-and-modified-cash-basis */}
 
 Under the **pure cash basis**, revenue is recorded when cash is received and expenses when cash is paid. The statements are simple and objective, but they can badly distort performance. A company that buys a \$50,000 truck reports a \$50,000 expense that year and none in the four years it uses the truck.
 
@@ -39,7 +43,7 @@ The **modified cash basis** fixes the worst of those distortions. It starts with
 
 Entities do not all choose the same modifications. The framework is more flexible than GAAP, but each entity must apply its choices consistently and describe them in the notes.
 
-### Example: Preparing Modified Cash Basis Statements
+### Example: Preparing Modified Cash Basis Statements {/* #example-preparing-modified-cash-basis-statements */}
 
 Kodiak Partners, a consulting firm, prepares modified cash basis statements. It began the year with \$20,000 of cash and \$20,000 of partners' capital. During the year:
 
@@ -73,7 +77,7 @@ Under the pure cash basis, the \$30,000 equipment purchase would have been an ex
 
 ---
 
-## Converting Cash Basis to Accrual Basis
+## Converting Cash Basis to Accrual Basis {/* #converting-cash-basis-to-accrual-basis */}
 
 Exam questions often give cash receipts and payments plus beginning and ending balances, and ask for accrual-basis revenue or expense. The logic follows the T-accounts. Revenue earned this year is the cash collected, adjusted for the change in what customers owe and for the change in what was collected in advance. Expenses incurred are the cash paid, adjusted for the change in what is still owed and for the change in what was paid in advance.
 
@@ -108,7 +112,7 @@ On the accrual basis, Kodiak would also accrue interest on the note. If the note
 
 ---
 
-## Income Tax Basis
+## Income Tax Basis {/* #income-tax-basis */}
 
 **Income tax basis** statements use the same methods the entity uses to file its federal income tax return, either the **cash method** or the **accrual method** of tax accounting. Owners and lenders of closely held businesses often prefer them because they are cheap to prepare and tie directly to the return. Statements on the tax cash method look much like modified cash basis statements: revenue when collected and expenses when paid, except that equipment is capitalized and recovered through tax depreciation, as tax law requires. Statements on the tax accrual method look more like GAAP statements.
 

@@ -1,3 +1,7 @@
+---
+uid: bar-deriving-government-wide-financial-statements
+---
+
 # Deriving Government-Wide Financial Statements and Reconciliation
 
 Most governments do not keep a second set of books for the government-wide statements. They keep their governmental funds on the modified accrual basis all year, then convert those fund balances to accrual-basis amounts at year-end. The conversion adds what the funds leave out (capital assets, long-term debt, accrued interest, long-term obligations to employees) and removes what the funds include but an accrual statement would not (capital outlay and debt principal recorded as expenditures, bond proceeds recorded as financing sources).
@@ -6,7 +10,7 @@ The BAR blueprint asks you to prepare the conversion worksheet and the two requi
 
 ---
 
-## Why Conversion Is Needed
+## Why Conversion Is Needed {/* #why-conversion-is-needed */}
 
 The two sets of statements answer different questions. Governmental funds report the **current financial resources** available to spend in the near term, on the **modified accrual** basis. The government-wide statements report all **economic resources** and obligations, on the **accrual** basis. (FAR covers these measurement focuses and bases; see [Governmental Accounting](../../far/specialized-reporting/governmental-accounting.md) for a refresher.)
 
@@ -21,7 +25,7 @@ The two sets of statements answer different questions. Governmental funds report
 
 ---
 
-## The Conversion Adjustments
+## The Conversion Adjustments {/* #the-conversion-adjustments */}
 
 Every adjustment falls into one of four groups.
 
@@ -37,11 +41,11 @@ The worksheet also eliminates amounts due between governmental funds and transfe
 
 ---
 
-## Reconciling Fund Balance to Net Position
+## Reconciling Fund Balance to Net Position {/* #reconciling-fund-balance-to-net-position */}
 
 GASB 34 requires a reconciliation from **total governmental fund balances** to **net position of governmental activities**, presented on the face of the governmental funds balance sheet or in a schedule right after it.
 
-### Example: Balance Sheet Reconciliation
+### Example: Balance Sheet Reconciliation {/* #example-balance-sheet-reconciliation */}
 
 **Grizzly County: Reconciliation of the Governmental Funds Balance Sheet to the Statement of Net Position, June 30, 20X5**
 
@@ -66,11 +70,11 @@ Check the math: fund balances of \$12,400,000, plus \$57,190,000 of additions, l
 
 ---
 
-## Reconciling the Change in Fund Balances to the Change in Net Position
+## Reconciling the Change in Fund Balances to the Change in Net Position {/* #reconciling-the-change-in-fund-balances-to-the-change-in-net-position */}
 
 A parallel reconciliation converts the **net change in fund balances** for the year to the **change in net position** of governmental activities.
 
-### Example: Operating Statement Reconciliation
+### Example: Operating Statement Reconciliation {/* #example-operating-statement-reconciliation */}
 
 **Grizzly County: Reconciliation of the Statement of Revenues, Expenditures, and Changes in Fund Balances to the Statement of Activities, Year Ended June 30, 20X5**
 
@@ -100,7 +104,7 @@ Ask one question of every item: did it increase fund balance or net position mor
 
 ---
 
-## The Conversion Worksheet
+## The Conversion Worksheet {/* #the-conversion-worksheet */}
 
 Many governments, and many exam simulations, use a worksheet. It starts with the governmental fund amounts, posts adjustments in journal-entry form, and ends with government-wide amounts. A typical layout has columns for the fund amounts, the capital asset adjustments, the long-term debt adjustments, other accrual adjustments, internal service fund adjustments, and the government-wide totals.
 
@@ -174,7 +178,7 @@ The pension adjustment (\$620,000) and the internal service fund adjustment (\$1
 
 ---
 
-## Internal Service Fund Adjustments
+## Internal Service Fund Adjustments {/* #internal-service-fund-adjustments */}
 
 Internal service funds are proprietary funds, but because they mainly serve governmental departments, they are reported with **governmental activities** in the government-wide statements. Three adjustments are needed:
 

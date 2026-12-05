@@ -1,3 +1,7 @@
+---
+uid: tcp-tax-planning-for-c-corporations
+---
+
 # Tax Planning for C Corporations
 
 Planning for a C corporation means thinking about two taxpayers at once: the corporation, which pays 21% on its income, and its shareholders, who pay again when earnings come out. Good planning lowers the combined bill and gets the timing right. The TCP blueprint asks you to put dollar amounts on that planning: the tax saved by using loss carryovers, the state tax effect of where a business locates, the effect of rate and law changes on when to report income and expenses, the estimated payments needed to avoid a penalty, and the tax result of contributions and distributions after formation. This chapter builds on the compliance rules in [C Corporations](../entity-tax-compliance/c-corporations.md) and takes those topics in that order.
@@ -6,9 +10,9 @@ The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) left th
 
 ---
 
-## Getting the Most From Loss Carryovers
+## Getting the Most From Loss Carryovers {/* #getting-the-most-from-loss-carryovers */}
 
-### Net Operating Losses
+### Net Operating Losses {/* #net-operating-losses */}
 
 An NOL is worth the tax it saves: the NOL deduction times the 21% rate. Because post-2017 NOLs can offset only 80% of taxable income, at least 20% of each year's pre-NOL income stays taxable, so a large NOL takes several years to use.
 
@@ -16,7 +20,7 @@ An NOL is worth the tax it saves: the NOL deduction times the 21% rate. Because 
 
 Planning ideas include accelerating income into years when NOLs are available and slowing down discretionary deductions in those years, for example by electing out of bonus depreciation, so that more income is available for the NOL to absorb.
 
-### Section 382 Planning
+### Section 382 Planning {/* #section-382-planning */}
 
 After an ownership change, §382 limits the annual use of pre-change NOLs to the value of the loss corporation's stock times the long-term tax-exempt rate. A buyer should value a target's NOLs at the present value of the deductions it can actually take, not at face value.
 
@@ -29,7 +33,7 @@ After an ownership change, §382 limits the annual use of pre-change NOLs to the
 
 > **Example:** Polar Inc. has \$2,000,000 of NOLs and is about to be acquired in a transaction that will be an ownership change. Its stock is worth \$5,000,000, and the long-term tax-exempt rate is 4%. The annual §382 limitation is \$5,000,000 × 4% = **\$200,000**, which saves at most 21% × \$200,000 = **\$42,000** a year. The NOLs will take at least 10 years to use, so the buyer should value them at the present value of \$42,000 a year, far less than 21% of \$2,000,000.
 
-### Capital Loss Carryovers
+### Capital Loss Carryovers {/* #capital-loss-carryovers */}
 
 A C corporation's capital losses offset only capital gains and expire after a 3-year carryback and a 5-year carryforward. Planning is about making sure gains arrive before the losses expire.
 
@@ -49,9 +53,9 @@ Check the expiration year of every capital loss carryforward (5 years after the 
 
 ---
 
-## State and Local Tax Planning
+## State and Local Tax Planning {/* #state-and-local-tax-planning */}
 
-### Apportionment
+### Apportionment {/* #apportionment */}
 
 A corporation that does business in several states divides its income among them by an **apportionment formula**. The traditional formula weights sales, payroll, and property equally. Most states now use a **single sales factor**, which apportions income only by where customers are. REG covers nexus and the apportionment computation in [State and Local Taxation](../../reg/taxation-of-entities/state-and-local-taxation.md); this section is about using those rules in planning.
 
@@ -77,15 +81,15 @@ A corporation that does business in several states divides its income among them
 >
 > Under a single sales factor, where Cub's employees work does not matter, only where its customers are. Under a three-factor formula, moving payroll or property out of State A lowers its share.
 
-### Pass-Through Entity Taxes
+### Pass-Through Entity Taxes {/* #pass-through-entity-taxes */}
 
 A C corporation deducts its state income taxes in full. Individual owners of pass-through entities are limited by the **SALT cap** on itemized deductions for state and local taxes. Under OBBBA, the cap is \$40,400 for 2026 and rises 1% a year through 2029, but it is reduced by 30% of modified AGI above \$505,000 for 2026 (a threshold that also rises 1% a year), to no less than \$10,000, and it returns to \$10,000 in 2030. Many states let partnerships and S corporations elect a **pass-through entity tax (PTET)**: the entity pays the state tax and deducts it federally, so the owners' share of the tax never runs into the cap. OBBBA did not restrict these elections, so they remain valuable, especially for owners whose income phases them down to the \$10,000 floor.
 
 ---
 
-## Timing Income and Deductions Around Rate and Law Changes
+## Timing Income and Deductions Around Rate and Law Changes {/* #timing-income-and-deductions-around-rate-and-law-changes */}
 
-### The Basic Rule
+### The Basic Rule {/* #the-basic-rule */}
 
 When rates are expected to change, shift income into the lower-rate year and deductions into the higher-rate year.
 
@@ -98,7 +102,7 @@ When rates are expected to change, shift income into the lower-rate year and ded
 
 Timing must stay within the corporation's accounting method. An accrual-method corporation includes income when all events have occurred that fix the right to it and the amount can be determined with reasonable accuracy, whether or not it has been collected.
 
-### Timing Tools
+### Timing Tools {/* #timing-tools */}
 
 | Tool | How it shifts income or deductions |
 |---|---|
@@ -109,7 +113,7 @@ Timing must stay within the corporation's accounting method. An accrual-method c
 | **Year-end bonuses** | An accrual-method corporation can deduct bonuses to unrelated employees in the year accrued if they are paid within two and a half months after year-end; a bonus owed to a more-than-50% shareholder-employee is deductible only when paid (§267) |
 | **Charitable contributions** | Deductible only above a 1% floor and up to a 10% cap of taxable income (below), so bunching gifts into one year can increase the total deduction |
 
-### The Corporate Charitable Floor
+### The Corporate Charitable Floor {/* #the-corporate-charitable-floor */}
 
 For tax years beginning after December 31, 2025, OBBBA allows a corporation to deduct charitable contributions only to the extent they exceed **1%** of taxable income, and still not above **10%**. Contributions above the 10% cap carry forward 5 years. Contributions lost to the 1% floor carry forward only from a year in which the 10% cap was also exceeded; otherwise they are lost for good. The floor also creates a new book-tax difference.
 
@@ -117,9 +121,9 @@ For tax years beginning after December 31, 2025, OBBBA allows a corporation to d
 
 ---
 
-## Estimated Tax Payments
+## Estimated Tax Payments {/* #estimated-tax-payments */}
 
-### Required Installments
+### Required Installments {/* #required-installments */}
 
 A corporation that expects to owe \$500 or more must pay estimated tax in four installments. For a calendar-year corporation, they are due April 15, June 15, September 15, and December 15. Each installment is 25% of the **required annual payment**, which is the lesser of:
 
@@ -140,7 +144,7 @@ A **large corporation** (taxable income of \$1 million or more in any of the 3 p
 > | 4th | \$120,000 | 25% of \$480,000 |
 > | **Total** | **\$480,000** | |
 
-### Annualized Income Installment Method
+### Annualized Income Installment Method {/* #annualized-income-installment-method */}
 
 A corporation whose income comes late in the year can base each installment on the income actually earned so far, annualized. Under the standard periods, income is annualized and a cumulative percentage of the resulting tax is due by each installment:
 
@@ -164,15 +168,15 @@ A corporation may elect other periods instead (2, 4, 7, and 10 months, or 3, 5, 
 >
 > The method keeps cash in the business early in the year, when the income has not yet been earned.
 
-### The Underpayment Penalty
+### The Underpayment Penalty {/* #the-underpayment-penalty */}
 
 The penalty works like interest. It is computed on the amount by which each installment fell short, at the federal short-term rate plus 3 percentage points, from the installment's due date until the earlier of the date paid or the return's original due date.
 
 ---
 
-## Transactions After Formation
+## Transactions After Formation {/* #transactions-after-formation */}
 
-### Contributing Property
+### Contributing Property {/* #contributing-property */}
 
 A later contribution of property is tax-free under §351 only if the contributing shareholders have 80% control immediately afterward. A shareholder who already owns 80% or more meets the test alone.
 
@@ -188,7 +192,7 @@ A shareholder who wants a current deduction for a loss should sell the property 
 
 :::
 
-### Distributing Property
+### Distributing Property {/* #distributing-property */}
 
 A distribution of appreciated property is taxed twice: the corporation recognizes gain as if it sold the property, and the shareholder has a dividend equal to its FMV (to the extent of E&P).
 
@@ -196,7 +200,7 @@ A distribution of appreciated property is taxed twice: the corporation recognize
 
 A corporation recognizes **no loss** when it distributes property worth less than its basis, and the shareholder takes an FMV basis, so the loss disappears. The better plan is to sell the property to an unrelated buyer, deduct the loss, and distribute the cash.
 
-### Stock Redemptions
+### Stock Redemptions {/* #stock-redemptions */}
 
 When a corporation buys back its own stock, the shareholder gets **exchange** treatment (capital gain or loss) only if the redemption meets one of the §302(b) tests. Otherwise the whole amount is a **dividend** to the extent of E&P.
 
@@ -212,7 +216,7 @@ Ownership is measured after the **constructive ownership** rules of §318, which
 
 Two more points matter for planning. A publicly traded corporation pays a **1% excise tax** on the value of stock it repurchases (§4501). And in a closely held corporation, a **buy-sell agreement** funded with corporate-owned life insurance has an estate tax cost: in *Connelly v. United States* (2024), the Supreme Court held that the insurance proceeds increase the value of the corporation's stock and are not offset by the corporation's obligation to redeem the deceased owner's shares. A cross-purchase agreement, in which the owners insure each other, avoids that result.
 
-### Compensation Planning
+### Compensation Planning {/* #compensation-planning */}
 
 | Item | Rule |
 |---|---|
@@ -223,7 +227,7 @@ Two more points matter for planning. A publicly traded corporation pays a **1% e
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key rule |
 |---|---|

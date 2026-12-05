@@ -1,10 +1,14 @@
+---
+uid: aud-going-concern
+---
+
 # Going Concern
 
 Financial statements are normally prepared on the assumption that the entity will keep operating: it will sell its inventory in the ordinary course and pay its debts as they come due, rather than being forced to liquidate. When that assumption is in question, users need to know, and the auditor has to decide whether the doubt is real and whether the financial statements say enough about it. This chapter covers the look-ahead period (where the AICPA and PCAOB differ), the procedures that surface going concern problems, the conditions that raise doubt, the evaluation of management's plans, and the reporting that results. AU-C 570 governs nonissuers and PCAOB AS 2415 governs issuers.
 
 ---
 
-## Management's Evaluation and the Auditor's
+## Management's Evaluation and the Auditor's {/* #managements-evaluation-and-the-auditors */}
 
 Under U.S. GAAP (ASC 205-40), **management** must evaluate whether conditions and events, considered in the aggregate, raise **substantial doubt** about the entity's ability to continue as a going concern. Substantial doubt exists when it is **probable** that the entity will be unable to meet its obligations as they become due within the look-ahead period. Management must disclose when substantial doubt exists, and also when substantial doubt was raised but its plans alleviate it.
 
@@ -12,7 +16,7 @@ The **auditor** evaluates whether substantial doubt exists and whether the discl
 
 ---
 
-## The Look-Ahead Period
+## The Look-Ahead Period {/* #the-look-ahead-period */}
 
 The two standard setters look ahead from different starting points.
 
@@ -28,7 +32,7 @@ AU-C 570 looks to the period the financial reporting framework requires. If the 
 
 ---
 
-## Procedures That Surface Going Concern Problems
+## Procedures That Surface Going Concern Problems {/* #procedures-that-surface-going-concern-problems */}
 
 Going concern problems usually show up through work the auditor is already doing:
 
@@ -43,7 +47,7 @@ Going concern problems usually show up through work the auditor is already doing
 
 ---
 
-## Conditions and Events That May Raise Substantial Doubt
+## Conditions and Events That May Raise Substantial Doubt {/* #conditions-and-events-that-may-raise-substantial-doubt */}
 
 The blueprint asks candidates to identify the factors that may indicate substantial doubt. They fall into a few groups:
 
@@ -60,7 +64,7 @@ No single condition automatically means substantial doubt exists. The auditor co
 
 ---
 
-## Evaluating Management's Plans
+## Evaluating Management's Plans {/* #evaluating-managements-plans */}
 
 When conditions raise substantial doubt, the auditor evaluates management's plans to mitigate them. Under ASC 205-40 and AU-C 570, the plans **alleviate** substantial doubt only if it is probable that they will be effectively implemented **and** probable that, once implemented, they will mitigate the conditions within the look-ahead period.
 
@@ -78,9 +82,9 @@ When the plans depend on forecasts, the auditor evaluates the significant assump
 
 ---
 
-## Reporting
+## Reporting {/* #reporting */}
 
-### When Substantial Doubt Remains and Disclosure Is Adequate
+### When Substantial Doubt Remains and Disclosure Is Adequate {/* #when-substantial-doubt-remains-and-disclosure-is-adequate */}
 
 The opinion is **not modified**. The auditor adds language that draws attention to the uncertainty and must use the terms **"substantial doubt"** and **"going concern."** The auditor should not use conditional language, such as saying the entity "may" be unable to continue if financing is not obtained.
 
@@ -93,7 +97,7 @@ The opinion is **not modified**. The auditor adds language that draws attention 
 >
 > *The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 12 to the financial statements, the Company has suffered recurring losses from operations, has a net capital deficiency, and has stated that substantial doubt exists about the Company's ability to continue as a going concern. Management's evaluation of the events and conditions and management's plans regarding these matters are also described in Note 12. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. Our opinion is not modified with respect to this matter.*
 
-### Other Outcomes
+### Other Outcomes {/* #other-outcomes */}
 
 | Situation | Effect on the report |
 |---|---|

@@ -1,3 +1,7 @@
+---
+uid: reg-state-and-local-taxation
+---
+
 # State and Local Taxation
 
 A business that operates in more than one state faces two questions before it can compute any state's income tax. First, does the state have the power to tax it at all? That is the question of **nexus**. Second, if it does, how much of the business's income belongs to that state? That is the job of **allocation** and **apportionment**.
@@ -6,7 +10,7 @@ The REG blueprint tests both: the concepts and rationale of nexus, allocation, a
 
 ---
 
-## Nexus
+## Nexus {/* #nexus */}
 
 **Nexus** is the minimum connection between a taxpayer and a state that allows the state to impose its tax. Without nexus, a state cannot require a business to file a return or pay income tax. The rationale is fairness: a business that benefits from a state's markets, roads, courts, and workforce should help pay for them, and a business with no real connection to the state should not.
 
@@ -28,7 +32,7 @@ P.L. 86-272 is a federal statute that limits a state's power to impose a **net i
 
 ---
 
-## Allocation vs. Apportionment
+## Allocation vs. Apportionment {/* #allocation-vs-apportionment */}
 
 Once a state has nexus, the next step is deciding how much income it may tax. The answer depends on whether the income is **business income** or **nonbusiness income**, as UDITPA defines them.
 
@@ -48,9 +52,9 @@ Once a state has nexus, the next step is deciding how much income it may tax. Th
 
 ---
 
-## Apportionment
+## Apportionment {/* #apportionment */}
 
-### The traditional three-factor formula
+### The traditional three-factor formula {/* #the-traditional-three-factor-formula */}
 
 UDITPA's formula averages three factors, each a ratio of in-state activity to activity everywhere:
 
@@ -70,11 +74,11 @@ $$
 \text{State business income} = \text{Apportionment \%} \times \text{Total business income}
 $$
 
-### Weighted and single sales factor formulas
+### Weighted and single sales factor formulas {/* #weighted-and-single-sales-factor-formulas */}
 
 Most states have moved away from equal weighting. Some **double-weight the sales factor** (counting it twice and dividing by four), and many now use a **single sales factor**, which apportions income using only the sales ratio. A sales-heavy formula shifts tax toward the states where a company's customers are and away from the states where its factories and employees are, which is why states use it to attract in-state investment.
 
-### Comprehensive example
+### Comprehensive example {/* #comprehensive-example */}
 
 Polar Co. operates in several states and has \$2,000,000 of apportionable business income. It also has \$100,000 of nonbusiness interest income, allocable to its commercial domicile, which is State A. Its factors for State A are:
 
@@ -94,7 +98,7 @@ Under each formula, State A's share of business income is:
 
 If State A uses the equally weighted formula, Polar Co.'s State A taxable income is the \$733,333 of apportioned business income **plus** the \$100,000 of nonbusiness interest allocated to State A, or **\$833,333**, before any state-specific deductions or credits.
 
-### Computing state taxable income
+### Computing state taxable income {/* #computing-state-taxable-income */}
 
 On the exam, the steps are usually:
 
@@ -106,7 +110,7 @@ On the exam, the steps are usually:
 
 ---
 
-## Combined Reporting
+## Combined Reporting {/* #combined-reporting */}
 
 Some states require **combined reporting** for a group of related corporations engaged in a **unitary business**, meaning their operations are integrated, interdependent, or contribute to one another. Combined reporting keeps a group from moving income into an affiliate located in a low-tax or no-tax state.
 
@@ -121,7 +125,7 @@ Other states use **separate entity reporting**, in which each corporation files 
 
 ---
 
-## Pass-Through Entity Taxes
+## Pass-Through Entity Taxes {/* #pass-through-entity-taxes */}
 
 Most states tax partnerships and S corporations through their owners, just as the federal system does. Because individuals' federal deduction for state and local taxes is capped, many states also let a partnership or S corporation elect to pay the state income tax at the **entity level**, a **pass-through entity tax (PTET)**. The entity deducts that tax in computing its federal ordinary business income, so it is not limited by the owners' cap, and the owners usually receive a state credit or exclusion so the income is not taxed twice.
 
@@ -131,7 +135,7 @@ IRS Notice 2020-75 allows the entity-level deduction. The One Big Beautiful Bill
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Concept | Key Rule |
 |---------|----------|

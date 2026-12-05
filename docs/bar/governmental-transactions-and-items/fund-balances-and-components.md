@@ -1,3 +1,7 @@
+---
+uid: bar-fund-balances-and-components
+---
+
 # Fund Balances and Components
 
 A governmental fund's balance sheet ends with **fund balance**: the difference between its assets plus deferred outflows and its liabilities plus deferred inflows. A single number is not very useful to a reader, though. A General Fund balance of \$4 million might be free to spend on anything, or it might be tied up in inventory, promised to a grantor, or set aside by the council for a new fire station. **GASB 54** answers that question by splitting fund balance into five classifications, based on how strictly the government is bound to spend the resources for particular purposes.
@@ -6,7 +10,7 @@ The BAR blueprint asks you to calculate each of the five classifications (nonspe
 
 ---
 
-## The Five Classifications
+## The Five Classifications {/* #the-five-classifications */}
 
 The classifications run from the most constrained to the least constrained.
 
@@ -22,23 +26,23 @@ The first classification is about form; the other four, together called **spenda
 
 ---
 
-## The Classifications in Detail
+## The Classifications in Detail {/* #the-classifications-in-detail */}
 
-### Nonspendable
+### Nonspendable {/* #nonspendable */}
 
 Nonspendable fund balance includes amounts that are **not in spendable form**, such as inventory and prepaid items, and amounts that are **legally or contractually required to be maintained intact**, such as the principal of a permanent fund. Long-term receivables and property acquired for resale are also nonspendable, unless the proceeds when collected or sold are already restricted, committed, or assigned. In that case, they go in that classification instead.
 
 Nonspendable does not mean "never spent." It means not spendable now. When inventory is used or a prepaid item expires, the constraint goes away.
 
-### Restricted
+### Restricted {/* #restricted */}
 
 Restricted fund balance carries constraints that the government cannot remove on its own. They come from **outside parties** (creditors through debt covenants, grantors, contributors, or the laws of other governments) or from **constitutional provisions or enabling legislation**. Enabling legislation is a law the government itself passes that both authorizes a revenue (such as a tax) and legally requires it to be used for a specific purpose that outsiders can enforce.
 
-### Committed
+### Committed {/* #committed */}
 
 Committed fund balance is constrained by **formal action** (an ordinance or resolution) of the government's highest level of decision-making authority, typically the city council or county board. Only the same body, through the same type of action, can remove or change the commitment. The action must be taken **before year-end**, although the exact amount may be determined after year-end.
 
-### Assigned
+### Assigned {/* #assigned */}
 
 Assigned fund balance reflects the government's **intent** to use resources for a specific purpose, where the intent falls short of a restriction or commitment. The intent can be expressed by the governing body itself or by a body or official it has delegated authority to, such as a finance committee or the finance director. No formal ordinance is needed. Two common sources of assigned fund balance:
 
@@ -47,7 +51,7 @@ Assigned fund balance reflects the government's **intent** to use resources for 
 
 In governmental funds other than the General Fund, assigned also serves as the residual: whatever is not nonspendable, restricted, or committed is assigned to the purpose of that fund.
 
-### Unassigned
+### Unassigned {/* #unassigned */}
 
 Unassigned fund balance is the residual classification for the **General Fund**: everything not placed in another classification.
 
@@ -59,7 +63,7 @@ Only the **General Fund** reports a **positive** unassigned fund balance. Anothe
 
 ---
 
-## Spending Order
+## Spending Order {/* #spending-order */}
 
 When an expenditure qualifies for more than one classification, which resources are used first? The answer comes in two steps.
 
@@ -70,7 +74,7 @@ A government may adopt a different policy, for example spending unassigned befor
 
 ---
 
-## Fund Balance by Fund Type
+## Fund Balance by Fund Type {/* #fund-balance-by-fund-type */}
 
 | Fund type | Classifications typically used |
 |---|---|
@@ -82,7 +86,7 @@ A government may adopt a different policy, for example spending unassigned befor
 
 ---
 
-## Stabilization Arrangements
+## Stabilization Arrangements {/* #stabilization-arrangements */}
 
 Many governments keep a "rainy day" amount for emergencies or revenue shortfalls. GASB 54 classifies it by the source of the constraint, but it sets a high bar for anything other than unassigned.
 
@@ -96,7 +100,7 @@ The last row is the one candidates miss. A stabilization amount that is only inf
 
 ---
 
-## Journal Entries for Reclassifications
+## Journal Entries for Reclassifications {/* #journal-entries-for-reclassifications */}
 
 Reclassifying fund balance moves amounts between classifications. It never involves revenues or expenditures, and it never changes total fund balance.
 
@@ -130,7 +134,7 @@ Cr. Fund Balance (Nonspendable)[e] 75,000
 
 ---
 
-## Comprehensive Example
+## Comprehensive Example {/* #comprehensive-example */}
 
 **Panda Township General Fund, June 30, 20X5.** Total fund balance is \$4,200,000. The township has the following items:
 
@@ -161,7 +165,7 @@ A good method for any fund balance question: start with the total, pull out the 
 
 ---
 
-## Fund Balance vs. Net Position
+## Fund Balance vs. Net Position {/* #fund-balance-vs-net-position */}
 
 Fund balance (governmental funds) and net position (government-wide) are different measures.
 

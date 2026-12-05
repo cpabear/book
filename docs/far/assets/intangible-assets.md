@@ -1,8 +1,12 @@
+---
+uid: far-intangible-assets
+---
+
 # Intangible Assets
 
 Intangible assets are **long-lived assets without physical substance**: patents, copyrights, trademarks, franchises, software licenses, and goodwill. For many modern companies they are worth more than all the property and equipment on the balance sheet, yet many of the most valuable ones, such as a brand built over decades, never appear there at all. The accounting turns on two questions. Was the intangible **purchased** or **developed internally**? And is its useful life **finite** or **indefinite**? FAR focuses on finite-lived intangibles, purchased software, and cloud computing arrangements; goodwill impairment, other indefinite-lived intangibles, internally developed software, and research and development are covered in more depth in BAR. This chapter covers recognition, amortization, impairment, software and cloud computing, and a few special cases.
 
-## Recognizing Intangible Assets
+## Recognizing Intangible Assets {/* #recognizing-intangible-assets */}
 
 Common intangibles and their typical lives:
 
@@ -24,7 +28,7 @@ Whether an intangible is recognized depends mainly on how it was obtained:
 
 The logic for expensing internally developed intangibles is that their costs are hard to separate from the cost of running the business. Under ASC 350-30, costs of developing, maintaining, or restoring intangibles that are not specifically identifiable, that have indeterminate lives, or that are inherent in a continuing business are expensed as incurred. That is why internally generated **goodwill**, **brands**, and **customer lists** are never capitalized under U.S. generally accepted accounting principles (GAAP). The direct costs of obtaining legal protection for an internally developed intangible, such as the legal and registration fees for a patent, are capitalized. So are the legal costs of successfully defending a patent; if the defense fails, the costs are expensed and the patent is written off.
 
-## Finite-Lived Intangibles: Amortization
+## Finite-Lived Intangibles: Amortization {/* #finite-lived-intangibles-amortization */}
 
 A finite-lived intangible is amortized over the **shorter of** its economic life and its legal life. Use the **straight-line method** unless another pattern better reflects how the benefits are used up. Intangibles usually have no residual value, so the entire cost is generally amortized.
 
@@ -52,7 +56,7 @@ Dr. Amortization expense[x]          15,625
 
 Many companies credit the patent account directly instead of using accumulated amortization; either presentation is acceptable. If Bear later concludes the useful life is shorter or longer, it amortizes the remaining carrying amount over the revised remaining life. That is a change in estimate, applied prospectively.
 
-## Impairment of Finite-Lived Intangibles
+## Impairment of Finite-Lived Intangibles {/* #impairment-of-finite-lived-intangibles */}
 
 Finite-lived intangibles follow the **same two-step test** as property, plant, and equipment (PP&E) under Accounting Standards Codification (ASC) 360. When a triggering event suggests the carrying amount may not be recoverable, compare the carrying amount with the **undiscounted** future cash flows. If the cash flows are lower, write the asset down to **fair value**.
 
@@ -65,7 +69,7 @@ Dr. Impairment loss[lo]               35,000
 
 The \$45,000 becomes the new cost basis and is amortized over the remaining useful life. Under U.S. GAAP, impairment losses on intangibles held for use are **never reversed**.
 
-## Indefinite-Lived Intangibles and Goodwill
+## Indefinite-Lived Intangibles and Goodwill {/* #indefinite-lived-intangibles-and-goodwill */}
 
 An intangible has an **indefinite** life when no legal, regulatory, contractual, competitive, or economic factor limits the period over which it will generate cash flows. Examples include a trademark the entity intends and is able to renew indefinitely and a broadcast license that can be renewed at little cost. Indefinite-lived intangibles are **not amortized**. Instead, they are tested for impairment **at least annually**, and more often if a triggering event occurs, by comparing carrying amount with fair value (after an optional qualitative assessment). Each period the entity also reassesses whether the life is still indefinite; if it has become finite, amortization begins.
 
@@ -79,7 +83,7 @@ If Panda Industries pays \$2,000,000 for a business whose identifiable assets ha
 
 Goodwill is not amortized by public companies. It is tested for impairment at the reporting unit level at least annually, and any loss is limited to the goodwill balance and never reversed. Private companies may elect to amortize goodwill on a straight-line basis over 10 years or less. The details of goodwill and indefinite-lived intangible impairment testing are BAR topics; see [Indefinite-Lived Intangible Assets](../../bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets.md).
 
-## Purchased Software
+## Purchased Software {/* #purchased-software */}
 
 Software that a company buys or licenses from a vendor to run its own business is **internal-use software** (ASC 350-40), an intangible asset. Its cost includes the purchase or license price and the external costs of getting the software ready for use, such as installation, configuration, coding, and testing. Training and data conversion are expensed as incurred, because they prepare the company's people and records, not the software. The capitalized cost is amortized on a straight-line basis over the software's estimated useful life, starting when the software is ready for its intended use, and it is tested for impairment like other long-lived assets.
 
@@ -95,7 +99,7 @@ Over a five-year useful life, annual amortization is \$15,000 (\$75,000 ÷ 5).
 
 Software a company **develops** itself, whether for internal use or for sale to customers, follows separate capitalization rules (ASC 350-40 and ASC 985-20) that are tested in BAR; see [Internally Developed Software](../../bar/technical-accounting-assets-and-revenue/internally-developed-software.md).
 
-## Cloud Computing Arrangements
+## Cloud Computing Arrangements {/* #cloud-computing-arrangements */}
 
 Many companies no longer install software at all. They pay a vendor a subscription to use software hosted on the vendor's servers. The first question in a **cloud computing arrangement (CCA)** is whether the company has bought a software license or a service:
 
@@ -132,7 +136,7 @@ ASU 2025-06 removes the project stages from the internal-use software guidance, 
 
 :::
 
-## Franchises
+## Franchises {/* #franchises */}
 
 When a franchisee pays an initial franchise fee, it records an **intangible asset** at the **present value** of the payments and amortizes it over the period of expected benefit, usually the franchise term.
 
@@ -151,7 +155,7 @@ Dr. Discount on note payable[cl]       6,879
 
 Over a 20-year franchise term, annual amortization is \$2,156 (\$43,121 ÷ 20). The \$6,879 discount is recognized as interest expense over the four years of the note.
 
-## Costs That Are Always Expensed
+## Costs That Are Always Expensed {/* #costs-that-are-always-expensed */}
 
 Two categories of cost look like they create long-term benefits but are expensed as incurred.
 
@@ -159,7 +163,7 @@ Two categories of cost look like they create long-term benefits but are expensed
 
 **Research and development costs** (ASC 730) are expensed as incurred, including salaries, materials, contract research performed by others, and a reasonable allocation of indirect costs. Equipment and facilities bought for R&D are capitalized only if they have an **alternative future use**; the depreciation on them is then R&D expense. Items with no alternative future use are expensed when acquired. Intangible R&D acquired in a business combination is the main exception: it is recognized at fair value as an indefinite-lived intangible until the project is completed or abandoned. R&D is covered in depth in BAR; see [Research and Development Costs](../../bar/technical-accounting-assets-and-revenue/research-and-development-costs.md).
 
-## Crypto Assets
+## Crypto Assets {/* #crypto-assets */}
 
 A **crypto asset** (such as bitcoin or ether) is a digital asset recorded on a blockchain. Because it is not cash, a financial instrument, or tangible property, it is an **intangible asset**. Under ASC 350-60, added by ASU 2023-08 and eligible for testing since January 1, 2025, a crypto asset is measured at **fair value**, with changes recognized in **net income**, when it meets **all** of the following conditions:
 
@@ -182,7 +186,7 @@ Crypto assets measured at fair value are presented separately from other intangi
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Category                                    | Amortization                   | Impairment Test                            |
 | ------------------------------------------- | ------------------------------ | ------------------------------------------ |

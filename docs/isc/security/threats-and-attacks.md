@@ -1,3 +1,7 @@
+---
+uid: isc-threats-and-attacks
+---
+
 # Threats and Attacks
 
 A control makes sense only against a threat. A firewall answers outsiders probing the network, security training answers phishing, and segregation of duties answers the insider who might misuse access. Before a CPA can judge whether an organization's security controls are adequate, the CPA has to know who might attack, how they attack, and what they are after.
@@ -6,7 +10,7 @@ This chapter starts with the attackers themselves (threat agents), then the main
 
 ---
 
-## Types of Threat Agents
+## Types of Threat Agents {/* #types-of-threat-agents */}
 
 A **threat agent**, also called a **threat actor**, is any person, group, or organization that could harm an organization's information systems. The blueprint classifies threat agents two ways: by their relationship to the organization (internal or external) and by their backing (nation-state sponsored or not).
 
@@ -34,11 +38,11 @@ When asked to classify a threat agent, answer two questions: is the actor **inte
 
 ---
 
-## Types of Attacks
+## Types of Attacks {/* #types-of-attacks */}
 
 Attacks are grouped by the method used to compromise systems, data, or people. The blueprint names physical attacks, distributed denial of service, malware, social engineering, web application attacks, and mobile device attacks.
 
-### Physical Attacks
+### Physical Attacks {/* #physical-attacks */}
 
 Physical attacks exploit the physical environment rather than software:
 
@@ -50,11 +54,11 @@ Physical attacks exploit the physical environment rather than software:
 | **Device theft** | Stealing laptops, drives, or phones to get at the data on them |
 | **Sabotage** | Physically damaging equipment, cables, or facilities |
 
-### Distributed Denial of Service (DDoS)
+### Distributed Denial of Service (DDoS) {/* #distributed-denial-of-service-ddos */}
 
 A **distributed denial of service (DDoS)** attack floods a server, application, or network with traffic from many sources at once, so legitimate users cannot reach it. The traffic usually comes from a **botnet**, a network of compromised computers and devices controlled by the attacker. A DDoS attack targets **availability** rather than stealing data, though attackers sometimes use one as a distraction while they attempt something else.
 
-### Malware
+### Malware {/* #malware */}
 
 **Malware** (malicious software) is software designed to damage, disrupt, or gain unauthorized access to systems:
 
@@ -68,7 +72,7 @@ A **distributed denial of service (DDoS)** attack floods a server, application, 
 | **Rootkit** | Hides deep in the operating system to give the attacker persistent, hidden access | Installed after an initial compromise |
 | **Keylogger** | Records keystrokes to capture passwords and card numbers | Through a Trojan or physical access |
 
-### Social Engineering
+### Social Engineering {/* #social-engineering */}
 
 **Social engineering** manipulates people instead of exploiting technology:
 
@@ -86,7 +90,7 @@ A **distributed denial of service (DDoS)** attack floods a server, application, 
 
 Social engineering is one of the most common ways attackers get in, and technical controls cannot fully stop it because it targets people. **Security awareness training**, together with procedures such as calling a vendor back at a known number before changing its bank details, is the key control.
 
-### Web Application and Mobile Device Attacks
+### Web Application and Mobile Device Attacks {/* #web-application-and-mobile-device-attacks */}
 
 **Web application attacks** exploit weaknesses in web-based software. The main examples, SQL injection and cross-site scripting, are techniques covered in the next section. Two others are **cross-site request forgery**, which tricks a logged-in user's browser into performing an action the user did not intend, and **session hijacking**, which steals or predicts a session token to impersonate a logged-in user.
 
@@ -94,7 +98,7 @@ Social engineering is one of the most common ways attackers get in, and technica
 
 ---
 
-## Cyber-Attack Techniques
+## Cyber-Attack Techniques {/* #cyber-attack-techniques */}
 
 The blueprint lists specific **techniques** used to carry out cyber-attacks:
 
@@ -115,7 +119,7 @@ Buffer overflows, SQL injection, and cross-site scripting all exploit software t
 
 ---
 
-## Stages of a Cyber-Attack
+## Stages of a Cyber-Attack {/* #stages-of-a-cyber-attack */}
 
 A serious cyber-attack is not a single event. It unfolds in stages, and each stage is a chance for the defender to detect and stop it. The blueprint uses these stages:
 
@@ -134,9 +138,9 @@ Both models carry the same lesson: the earlier in the chain the defender detects
 
 ---
 
-## Cloud, IoT, and Mobile Risks
+## Cloud, IoT, and Mobile Risks {/* #cloud-iot-and-mobile-risks */}
 
-### Cloud Environments
+### Cloud Environments {/* #cloud-environments */}
 
 Cloud computing brings risks that are absent or smaller on premises:
 
@@ -152,7 +156,7 @@ Cloud computing brings risks that are absent or smaller on premises:
 
 **Example:** **Illini Security** moves an application to the public cloud and leaves the storage bucket holding customer records readable by anyone on the internet. That is a **misconfiguration**, and it is the customer's responsibility under the shared responsibility model, not the provider's.
 
-### Internet of Things (IoT)
+### Internet of Things (IoT) {/* #internet-of-things-iot */}
 
 The **Internet of Things (IoT)** is the network of physical devices, such as sensors, cameras, thermostats, and industrial equipment, that connect to the internet and exchange data. Each one widens the attack surface.
 
@@ -168,7 +172,7 @@ The **Internet of Things (IoT)** is the network of physical devices, such as sen
 
 The 2016 Mirai botnet showed the danger: it took over large numbers of cameras and routers that still used default passwords and used them to launch some of the largest DDoS attacks seen up to that time.
 
-### Mobile Technologies
+### Mobile Technologies {/* #mobile-technologies */}
 
 Mobile devices carry corporate data outside the organization's physical perimeter:
 
@@ -186,7 +190,7 @@ Mobile devices carry corporate data outside the organization's physical perimete
 
 ---
 
-## Threat Modeling and the Threat Landscape
+## Threat Modeling and the Threat Landscape {/* #threat-modeling-and-the-threat-landscape */}
 
 **Threat modeling** is a structured way to find and address the threats to a particular system, ideally while it is being designed. It answers four questions: What are we working on? What can go wrong? What are we going to do about it? Did we do a good enough job? Common methods include:
 
@@ -204,7 +208,7 @@ Artificial intelligence is the clearest recent change. Attackers use generative 
 
 ---
 
-## Determining the Threats to an Organization
+## Determining the Threats to an Organization {/* #determining-the-threats-to-an-organization */}
 
 At the Application level, the blueprint asks you to determine the specific threats an organization faces. Two angles help.
 
@@ -233,7 +237,7 @@ Always fit the analysis to the organization. A hospital's top threats (ransomwar
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Takeaway |
 |---|---|
@@ -247,7 +251,7 @@ Always fit the analysis to the organization. A hospital's top threats (ransomwar
 
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 1. **Bear Co.**, a manufacturer, finds that an attacker has been inside its network for six months, quietly copying files about a proprietary production process. The attacker uses custom malware that no public threat database recognizes and appears to be well funded. How should this threat agent be classified?
 

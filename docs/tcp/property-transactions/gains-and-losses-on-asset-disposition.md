@@ -1,6 +1,10 @@
+---
+uid: tcp-gains-and-losses-on-asset-disposition
+---
+
 # Gains and Losses on Asset Disposition
 
-## Introduction
+## Introduction {/* #introduction */}
 
 Selling a business asset raises two questions: how much gain or loss, and what kind. The amount is the familiar amount realized minus adjusted basis, as in REG's [Gains and Losses](../../reg/property-transactions/gains-and-losses.md) chapter. The character is where TCP goes beyond REG. Gain on depreciable property can be partly ordinary income (depreciation recapture), partly gain taxed at a maximum 25% rate, and partly long-term capital gain, while losses on the same kind of property can be fully ordinary.
 
@@ -8,7 +12,7 @@ This chapter builds the character analysis in the order you apply it: Section 12
 
 ---
 
-## Three Kinds of Property
+## Three Kinds of Property {/* #three-kinds-of-property */}
 
 Every asset falls into one of three groups, and the group sets the starting point for character:
 
@@ -22,9 +26,9 @@ Every asset falls into one of three groups, and the group sets the starting poin
 
 ---
 
-## Section 1231: Trade or Business Property
+## Section 1231: Trade or Business Property {/* #section-1231-trade-or-business-property */}
 
-### What Qualifies
+### What Qualifies {/* #what-qualifies */}
 
 **Section 1231 property** is depreciable property and real property used in a trade or business and held for **more than one year**. It also includes involuntary conversions of business property and of capital assets held in connection with a business.
 
@@ -36,7 +40,7 @@ Every asset falls into one of three groups, and the group sets the starting poin
 | Unharvested crops sold with the land | Business property held 1 year or less (ordinary) |
 | Livestock held for draft, breeding, dairy, or sporting purposes (with required holding periods) | Copyrights and artistic works held by their creator |
 
-### The §1231 Netting Process
+### The §1231 Netting Process {/* #the-1231-netting-process */}
 
 Section 1231 property is technically excluded from the definition of a capital asset, but it gets the better of both treatments. At year end, all §1231 gains and losses (after recapture) are netted:
 
@@ -47,7 +51,7 @@ Casualty and theft gains and losses on business property held more than a year a
 
 > **Example:** Avery, a sole proprietor, sells two business assets held more than one year: land used as a parking lot, at a \$200,000 gain, and a delivery truck for \$8,000, less than its \$25,000 adjusted basis, at a \$17,000 loss. (A sale at a loss has no depreciation recapture.) Avery's net §1231 gain is \$200,000 - \$17,000 = \$183,000, treated as long-term capital gain unless the lookback rule applies.
 
-### The §1231 Lookback Rule
+### The §1231 Lookback Rule {/* #the-1231-lookback-rule */}
 
 Without a limit, a taxpayer could sell loss assets in one year for ordinary losses and gain assets the next year for capital gains. The **lookback rule** closes that gap. A current net §1231 gain is **ordinary income** to the extent of **nonrecaptured net §1231 losses** from the **prior 5 years**, meaning losses deducted as ordinary in those years that have not already been recaptured.
 
@@ -72,9 +76,9 @@ The lookback rule is easy to overlook. Before you call a net §1231 gain capital
 
 ---
 
-## Section 1245 Depreciation Recapture
+## Section 1245 Depreciation Recapture {/* #section-1245-depreciation-recapture */}
 
-### The Rule
+### The Rule {/* #the-rule */}
 
 Depreciation reduces ordinary income while the asset is used. If the asset is then sold at a gain, that gain exists largely because of the depreciation. **Section 1245** prevents the taxpayer from converting ordinary deductions into capital gain: gain is ordinary income to the extent of **all** depreciation and amortization taken.
 
@@ -100,7 +104,7 @@ Any gain **above** total depreciation is §1231 gain and joins the §1231 nettin
 
 Recapture applies to **all** depreciation, whatever the method, and that includes **bonus depreciation** and **§179 expensing**. With 100% bonus depreciation now permanent for property acquired after January 19, 2025, this matters often. If Polar Inc. expenses an \$80,000 machine in full and later sells it for \$50,000, the entire \$50,000 gain is ordinary income.
 
-### Sale at a Loss
+### Sale at a Loss {/* #sale-at-a-loss */}
 
 Recapture can never create or increase a loss. If §1245 property is sold at a loss, there is nothing to recapture, and the loss is a §1231 loss.
 
@@ -108,9 +112,9 @@ Recapture can never create or increase a loss. If §1245 property is sold at a l
 
 ---
 
-## Section 1250 Depreciation Recapture (Real Property)
+## Section 1250 Depreciation Recapture (Real Property) {/* #section-1250-depreciation-recapture-real-property */}
 
-### The Rule
+### The Rule {/* #the-rule-1 */}
 
 **Section 1250** applies to depreciable real property: buildings and their structural components. It is gentler than §1245. It recaptures as ordinary income only **excess depreciation**, the amount by which accelerated depreciation exceeded what straight-line depreciation would have been.
 
@@ -131,21 +135,21 @@ Buildings placed in service after 1986 must be depreciated straight-line: reside
 > - Excess depreciation = \$320,000 - \$280,000 = **\$40,000**, which is §1250 ordinary income
 > - The remaining **\$180,000** is §1231 gain, all of it unrecaptured §1250 gain (explained below), because it is less than the \$280,000 of straight-line depreciation
 
-### Bonus Depreciation and §179 on Real Property
+### Bonus Depreciation and §179 on Real Property {/* #bonus-depreciation-and-179-on-real-property */}
 
 Recapture on real property is not only a pre-1987 issue. **Qualified improvement property (QIP)**, the 15-year interior improvements to a nonresidential building, is §1250 property that is eligible for bonus depreciation. The regulations treat bonus depreciation as **not** straight-line, so when the building is sold, the depreciation claimed on the QIP in excess of straight-line is §1250 ordinary income. Real property improvements expensed under **§179**, such as a new roof or HVAC system on a nonresidential building, go further: they are §1245 property to the extent of the §179 deduction, so that amount is recaptured in full.
 
 > **Example:** Avery adds \$100,000 of QIP to an office building and claims 100% bonus depreciation. Avery later sells the building, and \$100,000 of the gain is attributable to the improvements, whose basis is now zero. Straight-line depreciation on them through the date of sale would have been \$20,000. Of the \$100,000 gain, **\$80,000** (\$100,000 - \$20,000) is §1250 ordinary income, and **\$20,000** is unrecaptured §1250 gain.
 
-### Corporations: The §291 Add-On
+### Corporations: The §291 Add-On {/* #corporations-the-291-add-on */}
 
 C corporations get no capital gain rate preference, so the 25% rate discussed next does not apply to them. Instead, **§291** makes a corporation treat **20%** of the depreciation-related gain on real property as ordinary income: 20% of the lesser of the gain or the straight-line depreciation (more precisely, of the excess of what §1245 would have recaptured over the §1250 recapture). The rest is §1231 gain.
 
 ---
 
-## Unrecaptured Section 1250 Gain
+## Unrecaptured Section 1250 Gain {/* #unrecaptured-section-1250-gain */}
 
-### The Rule
+### The Rule {/* #the-rule-2 */}
 
 After any §1250 recapture, the rest of the gain on a building is §1231 gain. For individuals, and for partners and S corporation shareholders who receive their share of it, the part of that gain attributable to depreciation is **unrecaptured §1250 gain**, taxed at a **maximum rate of 25%** rather than 0%, 15%, or 20%.
 
@@ -181,7 +185,7 @@ For post-1986 buildings, §1250 recapture is almost always zero, so the real iss
 
 ---
 
-## Putting It Together: The Order of Operations
+## Putting It Together: The Order of Operations {/* #putting-it-together-the-order-of-operations */}
 
 When a taxpayer sells business property during the year, characterize the results in this order:
 
@@ -222,9 +226,9 @@ When a taxpayer sells business property during the year, characterize the result
 
 ---
 
-## Section 1244 Small Business Stock
+## Section 1244 Small Business Stock {/* #section-1244-small-business-stock */}
 
-### The Rule
+### The Rule {/* #the-rule-3 */}
 
 Investors in a small corporation that fails would normally have a capital loss, usable only against capital gains plus \$3,000 a year. **Section 1244** turns that loss into an **ordinary loss**, up to an annual limit, so it can offset salary and other ordinary income right away.
 
@@ -261,7 +265,7 @@ Watch for facts that knock out §1244: stock received for **services**, a corpor
 
 ---
 
-## Section 1202 Qualified Small Business Stock
+## Section 1202 Qualified Small Business Stock {/* #section-1202-qualified-small-business-stock */}
 
 Section 1244 helps when a small business fails. **Section 1202** helps when it succeeds. A noncorporate taxpayer who sells **qualified small business stock (QSBS)** can exclude some or all of the gain. QSBS is stock of a domestic C corporation acquired at original issuance for money, property, or services, where the corporation's gross assets did not exceed a limit when the stock was issued and at least 80% of its assets are used in an active qualified business. Most service businesses, such as health, law, accounting, and consulting, cannot qualify.
 
@@ -279,9 +283,9 @@ The excluded gain on the newer stock is not an AMT preference. When a partial ex
 
 ---
 
-## Installment Sales (IRC §453)
+## Installment Sales (IRC §453) {/* #installment-sales-irc-453 */}
 
-### The Rule
+### The Rule {/* #the-rule-4 */}
 
 An **installment sale** is a sale of property in which at least one payment is received after the year of sale. The installment method matches tax to cash: the seller recognizes gain **in proportion to the payments received**, rather than all in the year of sale. It applies automatically unless the seller elects out.
 
@@ -303,7 +307,7 @@ $$
 
 A mortgage the buyer assumes is not a payment, except for any part that exceeds the seller's basis (plus selling expenses). That excess is treated as a payment received in the year of sale.
 
-### Basic Installment Sale
+### Basic Installment Sale {/* #basic-installment-sale */}
 
 > **Example:** Taylor sells investment land with an adjusted basis of \$60,000 for \$200,000. The buyer pays \$40,000 at closing and \$40,000 a year for the next 4 years. There are no selling expenses.
 >
@@ -313,7 +317,7 @@ A mortgage the buyer assumes is not a payment, except for any part that exceeds 
 >
 > Taylor recognizes \$40,000 × 70% = **\$28,000** of gain in each of the 5 years, \$140,000 in total.
 
-### Installment Sale with a Mortgage
+### Installment Sale with a Mortgage {/* #installment-sale-with-a-mortgage */}
 
 > **Example:** Panda Industries sells a commercial building with an adjusted basis of \$200,000 for \$500,000. The buyer assumes Panda's \$150,000 mortgage, pays \$50,000 at closing, and pays the remaining \$300,000 at \$100,000 a year for 3 years.
 >
@@ -330,7 +334,7 @@ A mortgage the buyer assumes is not a payment, except for any part that exceeds 
 > | Year 4 | \$100,000 | \$85,714 |
 > | **Total** | **\$350,000** | **\$300,000** (after rounding) |
 
-### Mortgage Exceeding Basis
+### Mortgage Exceeding Basis {/* #mortgage-exceeding-basis */}
 
 > **Example:** Cub Entertainment sells property with an adjusted basis of \$180,000 for \$400,000, and the buyer assumes Cub's \$250,000 mortgage.
 >
@@ -341,7 +345,7 @@ A mortgage the buyer assumes is not a payment, except for any part that exceeds 
 >
 > Every dollar Cub receives, including the \$70,000 deemed payment, is gain.
 
-### Depreciation Recapture Is Never Deferred
+### Depreciation Recapture Is Never Deferred {/* #depreciation-recapture-is-never-deferred */}
 
 All §1245 and §1250 recapture is recognized **in the year of sale**, even if no cash is received that year. Only the gain above the recapture can be spread over the payments. The recapture is added to basis when computing the gross profit percentage, so it is not taxed twice. Unrecaptured §1250 gain is different: it is not recapture, so it is spread over the payments like other §1231 gain, and the regulations treat it as received first, ahead of gain taxed at 0%, 15%, or 20%.
 
@@ -359,7 +363,7 @@ All §1245 and §1250 recapture is recognized **in the year of sale**, even if n
 > | Year 3 | \$100,000 | \$26,667 | \$0 | \$26,667 |
 > | **Total** | **\$300,000** | **\$80,000** (after rounding) | **\$120,000** | **\$200,000** |
 
-### When the Installment Method Is Not Available
+### When the Installment Method Is Not Available {/* #when-the-installment-method-is-not-available */}
 
 | Transaction | Reason |
 |---|---|
@@ -369,7 +373,7 @@ All §1245 and §1250 recapture is recognized **in the year of sale**, even if n
 | The **recapture** part of the gain | Recognized in full in the year of sale |
 | **Depreciable property sold to a controlled entity** (a related person under §1239) | All payments are treated as received in the year of sale, unless tax avoidance was not a principal purpose |
 
-### Related Party Installment Sales
+### Related Party Installment Sales {/* #related-party-installment-sales */}
 
 Installment sales between family members invite a simple abuse: the seller defers gain while the related buyer resells the property for cash right away. Under the **second disposition rule** of §453(e), if a related buyer (as defined by the §267 and §318 attribution rules) resells the property within **2 years** of the first sale, the original seller is treated as receiving, at the time of the resale, the lesser of the resale price or the original contract price, minus the payments already received.
 
@@ -386,19 +390,19 @@ The second disposition rule is a common trap. The exceptions are narrow: a resal
 
 :::
 
-### Farmland Sold to Farmers (§1062)
+### Farmland Sold to Farmers (§1062) {/* #farmland-sold-to-farmers-1062 */}
 
 OBBBA added a separate election for sales of qualified farmland to a qualified farmer in tax years beginning after July 4, 2025. The seller may pay the net income tax on the gain in **four equal annual installments**. The land must have been farmed, or leased to a farmer, for substantially all of the 10 years before the sale, and it must carry a 10-year covenant restricting it to farming. The election defers payment of the tax, not recognition of the gain, so it is not the §453 installment method.
 
 ---
 
-## Reviewing Asset Disposition Schedules
+## Reviewing Asset Disposition Schedules {/* #reviewing-asset-disposition-schedules */}
 
 The blueprint also asks you to review a client's schedule of asset dispositions and the source data behind it, to confirm the amount and character of every gain and loss and to resolve the discrepancies tax software flags. The review applies this chapter's rules in order: find every disposition, confirm the amount realized and the tax basis, then apply the related party rules, recapture, §1231 netting, and the lookback. [Review Exercise: Asset Disposition Schedules](./reviewing-asset-disposition-schedules.md) shows how to work the review, maps each kind of disposition to Form 4797 and Schedule D, and works two full exercises with planted errors.
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Concept | Key Rule |
 |---|---|

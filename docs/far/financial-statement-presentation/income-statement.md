@@ -1,8 +1,12 @@
+---
+uid: far-income-statement
+---
+
 # Income Statement
 
 The **income statement** (also called the **statement of operations** or **profit and loss statement**) reports an entity's financial performance over a period of time. It answers one question: how much did the company earn, or lose, during the period? Investors read it to judge how well the business is doing and to predict how it will do next, which is why GAAP cares so much about separating ongoing results from one-time events. FAR asks you to prepare single-step and multiple-step statements, place items in the right section, report discontinued operations, and compute gains and losses on foreign currency transactions. This chapter covers each of these in turn, along with the new expense disaggregation disclosures for public companies.
 
-## Elements of the Income Statement
+## Elements of the Income Statement {/* #elements-of-the-income-statement */}
 
 The income statement is an accrual-basis statement: revenues are recognized when earned and expenses when incurred, regardless of when cash changes hands. It reports four elements, which come in two pairs.
 
@@ -25,7 +29,7 @@ It also helps to see expenses as **expired costs**. A cost that still has future
 
 ---
 
-## Single-Step and Multiple-Step Formats
+## Single-Step and Multiple-Step Formats {/* #single-step-and-multiple-step-formats */}
 
 GAAP does not prescribe a format, and two are common.
 
@@ -72,7 +76,7 @@ A **multiple-step** statement separates operating from nonoperating activities a
 
 Net income is the same under both formats; only the subtotals differ. (With no discontinued operations, income from continuing operations is net income.) The multiple-step format is tested more often, so know its order: sales, cost of goods sold, gross profit, operating expenses, operating income, other revenues, gains, expenses, and losses, income tax expense, income from continuing operations, discontinued operations (net of tax), and net income.
 
-### Income from Continuing Operations
+### Income from Continuing Operations {/* #income-from-continuing-operations */}
 
 **Income from continuing operations** is the result of the entity's ongoing activities after income tax but before any discontinued operations. It includes operating revenues and expenses, nonoperating items such as interest and gains or losses on asset disposals, and the income tax expense on those items.
 
@@ -80,15 +84,15 @@ Items that are **unusual in nature or infrequent in occurrence**, such as a larg
 
 ---
 
-## Discontinued Operations
+## Discontinued Operations {/* #discontinued-operations */}
 
 Discontinued operations are reported **separately**, **net of tax**, **below** income from continuing operations, so that readers can see what the continuing business earned. This is one of the most heavily tested income statement topics.
 
-### What Qualifies
+### What Qualifies {/* #what-qualifies */}
 
 A disposal of a **component** of an entity (operations and cash flows that can be clearly distinguished from the rest of the entity) is reported as a discontinued operation when it represents a **strategic shift** that has, or will have, a major effect on the entity's operations and financial results. Examples include the disposal of a major line of business, a major geographical area, or a major equity method investment. The component must either have been disposed of (by sale or otherwise) or be classified as **held for sale**, using the same six criteria that apply to long-lived assets (see the property, plant, and equipment chapter). Closing one store in a chain of hundreds is usually not a strategic shift.
 
-### Measuring and Presenting the Results
+### Measuring and Presenting the Results {/* #measuring-and-presenting-the-results */}
 
 The results of a discontinued operation have two parts, each reported net of tax:
 
@@ -131,7 +135,7 @@ Because of the limit, a component can never be written up above its carrying amo
 
 ---
 
-## Expense Disaggregation Disclosures (ASU 2024-03)
+## Expense Disaggregation Disclosures (ASU 2024-03) {/* #expense-disaggregation-disclosures-asu-2024-03 */}
 
 Most companies present expenses on the face of the income statement **by function**, in captions such as cost of sales and selling, general, and administrative expenses. Investors have long asked what is inside those captions. ASU 2024-03 answers that question in the notes, without changing the face of the statement.
 
@@ -151,7 +155,7 @@ ASU 2024-03 applies to annual reporting periods beginning after December 15, 202
 
 ---
 
-## Foreign Currency Transactions
+## Foreign Currency Transactions {/* #foreign-currency-transactions */}
 
 When a U.S. company buys or sells on credit in a **foreign currency**, the dollar amount it will pay or receive changes as exchange rates move. Those changes are **foreign currency transaction gains and losses**, and they are reported in net income.
 
@@ -191,7 +195,7 @@ A **weakening** U.S. dollar (more dollars per euro) means a foreign-currency **p
 
 ---
 
-## Practice Problem
+## Practice Problem {/* #practice-problem */}
 
 Panda Industries reports the following for the year ended December 31:
 

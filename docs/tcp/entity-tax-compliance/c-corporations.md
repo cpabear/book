@@ -1,3 +1,7 @@
+---
+uid: tcp-c-corporations
+---
+
 # C Corporations
 
 A C corporation is a separate taxpayer. It pays its own tax at a flat 21% rate, and its shareholders pay a second tax when earnings come out as dividends. REG introduces this double taxation; TCP asks what happens in the harder cases: a loss year, a capital loss the corporation cannot use, a shareholder who contributes or receives property instead of cash, a group of corporations filing one return, and income that crosses a border. Most questions here are calculations, so most rules below come with a worked example. The chapter moves from loss carryovers to shareholder transactions, then to a short introduction to consolidated returns (covered in full in [Consolidated Returns](./consolidated-returns.md)) and to international issues.
@@ -6,9 +10,9 @@ The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) left th
 
 ---
 
-## Net Operating Losses
+## Net Operating Losses {/* #net-operating-losses */}
 
-### Computing the NOL
+### Computing the NOL {/* #computing-the-nol */}
 
 A corporation has a **net operating loss (NOL)** when its deductions exceed its gross income. You compute the loss year on its own, so NOL carryovers from other years are left out. Two other items behave differently in a loss year:
 
@@ -19,7 +23,7 @@ A net capital loss never adds to an NOL; it follows the separate capital loss ru
 
 > **Example:** In 2026, Bear Co. has \$400,000 of gross income from operations, \$100,000 of dividends from a 30%-owned domestic corporation, and \$560,000 of operating expenses. Before the DRD, Bear Co. has a \$60,000 loss (\$500,000 - \$560,000). The 65% DRD adds \$65,000 of deductions, and because it increases an NOL, the taxable income limit does not cut it back. Bear Co.'s 2026 NOL is **\$125,000**.
 
-### Carryforward and the 80% Limit
+### Carryforward and the 80% Limit {/* #carryforward-and-the-80-limit */}
 
 For NOLs arising in tax years beginning after 2017, three rules apply:
 
@@ -33,7 +37,7 @@ NOLs from tax years beginning before 2018 follow the old rules: a 2-year carryba
 
 > **Example:** Sloth Security carries a \$500,000 NOL from 2025 into 2026, when its taxable income before the NOL deduction is \$400,000. The deduction is limited to 80% × \$400,000 = **\$320,000**. Sloth Security pays tax on \$80,000 (\$16,800 at 21%) and carries the remaining \$180,000 forward to 2027.
 
-### Section 382: NOLs After an Ownership Change
+### Section 382: NOLs After an Ownership Change {/* #section-382-nols-after-an-ownership-change */}
 
 Losses are valuable, so the Code stops a profitable buyer from acquiring a loss corporation just to use its NOLs. Under **§382**, an **ownership change** occurs when the stock ownership of one or more 5% shareholders increases by **more than 50 percentage points** over a **3-year testing period**. After the change, the corporation can use pre-change NOLs each year only up to the **§382 limitation**:
 
@@ -45,7 +49,7 @@ The IRS publishes the long-term tax-exempt rate monthly, and an exam question wi
 
 ---
 
-## Capital Losses
+## Capital Losses {/* #capital-losses */}
 
 A C corporation's capital losses can offset only capital gains. None of a net capital loss is deductible against ordinary income, but the loss can move to other years.
 
@@ -62,9 +66,9 @@ The loss goes to the earliest year first. A carryback cannot create or increase 
 
 ---
 
-## Transactions Between a Shareholder and the Corporation
+## Transactions Between a Shareholder and the Corporation {/* #transactions-between-a-shareholder-and-the-corporation */}
 
-### Contributions of Property (§351)
+### Contributions of Property (§351) {/* #contributions-of-property-351 */}
 
 Forming or adding to a corporation is not supposed to be a taxable event when the owners are simply changing the form of their investment. **Section 351** provides that no gain or loss is recognized when one or more persons transfer property to a corporation solely for its stock and the transferors are in **control** immediately afterward. Control means owning at least 80% of the total voting power and at least 80% of the shares of each other class of stock.
 
@@ -80,7 +84,7 @@ If the shareholder also receives **boot** (cash or other property), gain is reco
 
 **Liabilities.** A corporation's assumption of the shareholder's debt is not boot, with two exceptions. Under **§357(c)**, if the total liabilities assumed exceed the total basis of the property transferred, the excess is gain. Under **§357(b)**, if the assumption has no business purpose or is aimed at avoiding tax, the **entire** liability is treated as boot. Either way, the liabilities reduce the shareholder's stock basis.
 
-### Nonliquidating Distributions
+### Nonliquidating Distributions {/* #nonliquidating-distributions */}
 
 A distribution is a dividend only to the extent of the corporation's **earnings and profits (E&P)**, a tax concept that approximates the corporation's economic ability to pay dividends. Each distribution is tested in layers:
 
@@ -125,7 +129,7 @@ Because OBBBA made 100% bonus depreciation permanent for property acquired after
 
 > **Example:** Panda Industries distributes land (FMV \$80,000, adjusted basis \$30,000, subject to a \$10,000 mortgage that the shareholder assumes) to its shareholder, Alex. Panda recognizes a **\$50,000** gain, which increases its E&P, and its E&P then decreases by \$70,000 for the distribution. Alex receives a distribution of \$80,000 - \$10,000 = **\$70,000**, a dividend to the extent of Panda's E&P. Alex's basis in the land is **\$80,000**.
 
-### Liquidating Distributions
+### Liquidating Distributions {/* #liquidating-distributions */}
 
 In a complete liquidation, the corporation distributes everything it owns and goes out of existence. Both sides are treated as if a sale took place:
 
@@ -141,7 +145,7 @@ Losses are limited in two situations. No loss is allowed on a distribution to a 
 
 **Liquidating a subsidiary (§332).** When a parent corporation owns at least 80% of a subsidiary's voting power and value, the liquidation is tax-free to both. The parent recognizes no gain or loss on its stock, the subsidiary recognizes none on the distributions to the parent (§337), and the parent takes a **carryover basis** in the assets along with the subsidiary's tax attributes, such as its NOLs and E&P.
 
-### Loans Between a Corporation and Its Shareholders
+### Loans Between a Corporation and Its Shareholders {/* #loans-between-a-corporation-and-its-shareholders */}
 
 A loan between a corporation and its shareholder is respected only if it looks like real debt. The two issues on the exam are below-market interest and debt that is really equity.
 
@@ -153,17 +157,17 @@ A loan between a corporation and its shareholder is respected only if it looks l
 
 ---
 
-## Consolidated Tax Returns
+## Consolidated Tax Returns {/* #consolidated-tax-returns */}
 
 An **affiliated group** (a common parent corporation and the subsidiaries in which it and the other members own at least 80% of the vote and value) may elect to file one consolidated Form 1120 in place of separate returns. One member's losses then offset another member's income, and gains on sales between members are deferred until the group deals with an outsider. Who may file, the election, the computation of consolidated taxable income, the elimination of intercompany transactions, and consolidated NOLs are covered, with a full worked case, in [Consolidated Returns](./consolidated-returns.md).
 
 ---
 
-## International Tax Issues
+## International Tax Issues {/* #international-tax-issues */}
 
 The TCP blueprint tests general concepts of sourcing and allocating income, not specific foreign laws or treaties. Four ideas carry most questions: where income comes from, how a foreign corporation with U.S. income is taxed, how a U.S. corporation is taxed on a controlled foreign corporation, and how the foreign tax credit is limited.
 
-### Sourcing of Income
+### Sourcing of Income {/* #sourcing-of-income */}
 
 The **source** of income decides which country has the first claim to tax it. A U.S. corporation is taxed on its worldwide income, so for it sourcing matters mainly for the foreign tax credit limitation. For a foreign corporation, sourcing decides whether the United States can tax the income at all.
 
@@ -177,7 +181,7 @@ The **source** of income decides which country has the first claim to tax it. A 
 | **Inventory the seller produces** | Where the **production** takes place |
 | **Other personal property** | Generally the **residence** of the seller |
 
-### A Foreign Corporation With U.S. Operations
+### A Foreign Corporation With U.S. Operations {/* #a-foreign-corporation-with-us-operations */}
 
 A foreign corporation pays U.S. tax on two kinds of U.S. income, and in different ways:
 
@@ -188,7 +192,7 @@ A foreign corporation pays U.S. tax on two kinds of U.S. income, and in differen
 
 Under most treaties, a foreign corporation's business profits are taxable in the United States only if they are attributable to a **permanent establishment (PE)**. A PE is a fixed place of business through which the enterprise carries on business, such as an office, branch, factory, or workshop. A construction site that lasts longer than a period set by the treaty, or a dependent agent who habitually concludes contracts in the corporation's name, also creates one. Activities that are only preparatory or auxiliary, such as storing goods, displaying them, or purchasing, generally do not.
 
-### A U.S. Corporation With Foreign Operations: Branch or Subsidiary
+### A U.S. Corporation With Foreign Operations: Branch or Subsidiary {/* #a-us-corporation-with-foreign-operations-branch-or-subsidiary */}
 
 A U.S. corporation can operate abroad through a **branch** (an unincorporated office of the U.S. company) or a **subsidiary** (a foreign corporation it owns). The choice changes when the income is taxed in the United States.
 
@@ -202,7 +206,7 @@ A U.S. corporation can operate abroad through a **branch** (an unincorporated of
 
 > **Example:** Cub Entertainment operates in Country X through a branch that earns \$1,000,000 and pays \$150,000 of Country X tax. Cub includes the \$1,000,000 on its U.S. return and claims a foreign tax credit for the \$150,000, subject to the limitation below. If Cub had used a subsidiary instead, the \$1,000,000 would not appear on Cub's return as earned. Cub would include only its share of any Subpart F income and net CFC tested income, and a later dividend would generally qualify for the 100% DRD.
 
-### Controlled Foreign Corporations
+### Controlled Foreign Corporations {/* #controlled-foreign-corporations */}
 
 A **controlled foreign corporation (CFC)** is a foreign corporation in which **U.S. shareholders** together own more than **50%** of the vote or value. A U.S. shareholder is a U.S. person owning at least **10%** of the vote or value. Two regimes make a U.S. shareholder include a CFC's income currently, whether or not the CFC pays a dividend:
 
@@ -213,7 +217,7 @@ A **controlled foreign corporation (CFC)** is a foreign corporation in which **U
 
 OBBBA also renamed the related deduction for export income. A domestic C corporation that sells property or services to foreign customers deducts 33.34% of its **foreign-derived deduction eligible income (FDDEI)**, formerly called foreign-derived intangible income (FDII), for an effective rate of about 14%.
 
-### The Foreign Tax Credit Limitation
+### The Foreign Tax Credit Limitation {/* #the-foreign-tax-credit-limitation */}
 
 A U.S. corporation can credit foreign income taxes against its U.S. tax, but only up to the U.S. tax on its foreign-source income. Otherwise high foreign taxes would reduce U.S. tax on U.S. income.
 
@@ -232,7 +236,7 @@ The limitation is computed separately for each category (basket) of income, such
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key rule |
 |---|---|

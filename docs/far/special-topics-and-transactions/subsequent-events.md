@@ -1,3 +1,7 @@
+---
+uid: far-subsequent-events
+---
+
 # Subsequent Events
 
 Financial statements describe the company at the balance sheet date, but they are not finished until weeks or months later. Things happen in that gap: a lawsuit settles, a customer goes bankrupt, a warehouse burns down. Some of these events tell us more about conditions that already existed at year-end, and some are entirely new. Accounting Standards Codification (ASC) 855 sorts them into two types. The first type changes the numbers in the statements; the second is at most disclosed. FAR asks you to identify a subsequent event, classify it, and compute any adjustment or disclosure. This chapter covers the evaluation period, the two types with examples, and what happens when statements are reissued.
@@ -10,7 +14,7 @@ graph TD
     C -->|Conditions arose after balance sheet date| E[Type II: Nonrecognized]
 ```
 
-## The Evaluation Period
+## The Evaluation Period {/* #the-evaluation-period */}
 
 **Subsequent events** are events or transactions that occur **after the balance sheet date** but **before the financial statements are issued** or **available to be issued**. Which end date applies depends on the entity:
 
@@ -25,7 +29,7 @@ State and local governments follow a similar rule under GASB Statement No. 105 (
 
 ---
 
-## Type I: Recognized Subsequent Events
+## Type I: Recognized Subsequent Events {/* #type-i-recognized-subsequent-events */}
 
 A **recognized** (Type I, or adjusting) subsequent event provides **additional evidence** about conditions that **existed at the balance sheet date**. The financial statements are **adjusted** to reflect it, because the event improves the estimate of an amount that belongs in those statements.
 
@@ -48,7 +52,7 @@ What matters is when the event behind the claim happened, not when the suit was 
 
 ---
 
-## Type II: Nonrecognized Subsequent Events
+## Type II: Nonrecognized Subsequent Events {/* #type-ii-nonrecognized-subsequent-events */}
 
 A **nonrecognized** (Type II, or nonadjusting) subsequent event provides evidence about conditions that **arose after the balance sheet date**. The financial statements are **not adjusted**, because the event is a new development, not information about year-end. The event is **disclosed** if omitting it would make the financial statements misleading. The disclosure describes the nature of the event and an estimate of its financial effect, or states that an estimate cannot be made.
 
@@ -77,7 +81,7 @@ Two customer bankruptcies after year-end can be treated differently. Ask **why**
 
 ---
 
-## Classifying Events in Practice
+## Classifying Events in Practice {/* #classifying-events-in-practice */}
 
 | Scenario | Type | Action |
 |---|---|---|
@@ -91,7 +95,7 @@ The stock dividend is the one Type II event that changes a number in the stateme
 
 ---
 
-## Reissued and Revised Financial Statements
+## Reissued and Revised Financial Statements {/* #reissued-and-revised-financial-statements */}
 
 Financial statements are sometimes **reissued** after they were first issued, for example when they are included in a later filing or presented again as comparative statements. In reissued statements, the entity does **not** recognize events that occurred between the original issuance date (or available-to-be-issued date) and the reissuance date, unless GAAP or regulatory requirements call for the adjustment.
 

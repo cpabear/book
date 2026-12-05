@@ -1,10 +1,14 @@
+---
+uid: aud-sampling-for-substantive-tests
+---
+
 # Sampling for Substantive Tests
 
 Tests of controls ask how often a control failed. Tests of details ask a different question: how many dollars of misstatement does the account contain? **Variables sampling** answers that question by measuring misstatements in a sample and projecting them to the population. This chapter starts with the factors that drive sample size, then covers the two families of variables sampling the exam tests: probability-proportional-to-size (PPS) sampling and classical variables sampling. It closes with stratification and with projecting misstatements from a nonstatistical sample.
 
 ---
 
-## Tolerable Misstatement and Sample Size
+## Tolerable Misstatement and Sample Size {/* #tolerable-misstatement-and-sample-size */}
 
 **Tolerable misstatement** is the largest misstatement in an account or class of transactions that the auditor can accept and still conclude, at the planned confidence level, that the account is not materially misstated. It plays the same role in a test of details that the tolerable deviation rate plays in a test of controls. Tolerable misstatement is set at or below performance materiality, so that misstatements found in different accounts, plus misstatements nobody found, do not add up to a material amount.
 
@@ -24,11 +28,11 @@ For example, Grizzly Industries' inventory runs from \$0.50 parts to \$200,000 m
 
 ---
 
-## Probability-Proportional-to-Size (PPS) Sampling
+## Probability-Proportional-to-Size (PPS) Sampling {/* #probability-proportional-to-size-pps-sampling */}
 
 **PPS sampling**, also called **monetary unit sampling** or **dollar unit sampling**, treats each individual dollar in the population as a sampling unit. A \$40,000 receivable contains 40,000 dollars and is 40 times as likely to be selected as a \$1,000 receivable. When a dollar is selected, the auditor tests the whole item (the customer balance, invoice, or line item) that contains it. PPS borrows the mathematics of attribute sampling but expresses its conclusion in dollars, which is why it is used for tests of details.
 
-### Sample Size and Sampling Interval
+### Sample Size and Sampling Interval {/* #sample-size-and-sampling-interval */}
 
 When the auditor expects no misstatements, the formulas are simple:
 
@@ -59,7 +63,7 @@ $$
 
 The auditor picks a random starting dollar between 1 and 66,667 and then selects every 66,667th dollar after it. Any customer balance of \$66,667 or more is certain to be selected, so PPS automatically tests every large item.
 
-### Evaluating a PPS Sample
+### Evaluating a PPS Sample {/* #evaluating-a-pps-sample */}
 
 For each misstatement found, the auditor computes a **projected misstatement**:
 
@@ -86,7 +90,7 @@ $$
 
 The upper misstatement limit is \$21,500 + \$150,000 + \$12,125 = \$183,625, which exceeds the \$150,000 tolerable misstatement. In fact, basic precision alone used up the entire tolerable misstatement, so any misstatement at all would have pushed the limit over. (Had the sample turned up no misstatements, the limit would have been exactly \$150,000, and the auditor could have accepted the balance.) The auditor cannot conclude that receivables are fairly stated at 95% confidence and would ask Polar Inc. to investigate and correct the population, perform additional testing, or propose an adjustment. Had the auditor expected some misstatement during planning, the sample would have been larger and left room for these findings.
 
-### Advantages and Disadvantages
+### Advantages and Disadvantages {/* #advantages-and-disadvantages */}
 
 PPS is popular because it is efficient when few misstatements are expected. It automatically emphasizes large items, so no separate stratification step is needed. Its sample size does not depend on the population's standard deviation, which the auditor would otherwise have to estimate. Sample selection can begin before the complete population is available, for example by applying the interval to transactions as they are processed.
 
@@ -100,11 +104,11 @@ PPS is well suited to testing for **overstatement**, such as the existence of re
 
 ---
 
-## Classical Variables Sampling
+## Classical Variables Sampling {/* #classical-variables-sampling */}
 
 Classical variables sampling uses the normal distribution to estimate the population's audited value and build a confidence interval (precision range) around that estimate. There are three methods.
 
-### Mean-Per-Unit Estimation
+### Mean-Per-Unit Estimation {/* #mean-per-unit-estimation */}
 
 The auditor computes the average audited value of the sample items and multiplies it by the number of items in the population:
 
@@ -114,7 +118,7 @@ $$
 
 If the auditor tests 100 of Panda Industries' 5,000 inventory items and the average audited value is \$82, the estimated population value is \$82 × 5,000 = \$410,000. Mean-per-unit does not need the recorded value of each item, so it works even when the client's detailed records are unreliable. Because it ignores recorded values, it usually needs the largest sample of the three methods.
 
-### Ratio Estimation
+### Ratio Estimation {/* #ratio-estimation */}
 
 The auditor computes the ratio of audited value to recorded value in the sample and applies it to the population's recorded total:
 
@@ -124,7 +128,7 @@ $$
 
 If Bear Co.'s sampled receivables have a recorded value of \$150,000 and an audited value of \$147,000, the ratio is 0.98. Applied to a recorded population of \$3,000,000, the estimated value is \$2,940,000. Ratio estimation works best when misstatements are **proportional to the size** of the items.
 
-### Difference Estimation
+### Difference Estimation {/* #difference-estimation */}
 
 The auditor computes the average difference between audited and recorded values in the sample and projects it to the population:
 
@@ -143,13 +147,13 @@ Both ratio and difference estimation need the recorded value of each item, and b
 | Relative sample size | Largest | Smaller | Smaller |
 | Usable when detailed records are unreliable? | Yes | No | No |
 
-### The Decision Rule
+### The Decision Rule {/* #the-decision-rule */}
 
 The auditor compares the client's recorded amount to the confidence interval around the estimate. The width of that interval, called **precision** (the allowance for sampling risk in classical sampling), depends on the confidence level, the variability of the sample, and the sample size: a larger sample or a less variable population gives a tighter interval. Suppose the auditor estimates Kodiak Partners' receivables at \$4,850,000 with a precision of ±\$200,000, giving an interval of \$4,650,000 to \$5,050,000. The recorded balance of \$4,920,000 falls inside the interval, so the auditor concludes the balance is not materially misstated. A recorded amount outside the interval would mean the balance may be materially misstated, and the auditor would investigate further or propose an adjustment.
 
 ---
 
-## Stratification
+## Stratification {/* #stratification */}
 
 **Stratification** divides a population into groups (strata) of similar items, usually by dollar size, and samples each group separately. Because items within a stratum are more alike, variability falls, and a smaller total sample achieves the same precision. Stratification also guarantees attention to large items and lets the auditor apply different approaches to different strata.
 
@@ -165,7 +169,7 @@ Stratification matters most for classical variables sampling, where variability 
 
 ---
 
-## Projecting Misstatements from a Nonstatistical Sample
+## Projecting Misstatements from a Nonstatistical Sample {/* #projecting-misstatements-from-a-nonstatistical-sample */}
 
 Whatever the method, the auditor must project the misstatements found in the sample to the population. A sample's known misstatements are never the whole answer. In a nonstatistical sample, a common approach is the ratio of misstatement to the dollars sampled.
 

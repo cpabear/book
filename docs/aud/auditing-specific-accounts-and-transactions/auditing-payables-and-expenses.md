@@ -1,10 +1,14 @@
+---
+uid: aud-auditing-payables-and-expenses
+---
+
 # Auditing Payables and Expenses
 
 The expenditure cycle covers everything from a purchase request to the payment that settles it. For receivables, the auditor worries that management has recorded too much. For payables, the worry runs the other way: a company that wants to look healthier simply leaves bills unrecorded, which understates both liabilities and expenses. That is why the audit of payables centers on **completeness**. This chapter covers the controls in the cycle, the search for unrecorded liabilities, confirmations of payables, and the testing of expenses.
 
 ---
 
-## Controls in the Expenditure Cycle
+## Controls in the Expenditure Cycle {/* #controls-in-the-expenditure-cycle */}
 
 The basic control design separates the people who authorize purchases, receive the goods, record the liability, and pay the bill.
 
@@ -22,7 +26,7 @@ The central control is the **three-way match**. Before an invoice is approved fo
 
 ---
 
-## The Search for Unrecorded Liabilities
+## The Search for Unrecorded Liabilities {/* #the-search-for-unrecorded-liabilities */}
 
 The most important substantive procedure in the cycle is the **search for unrecorded liabilities**. Its logic is simple: an unrecorded liability is not in the accounting records, so the auditor cannot find it by sampling the records. Instead, the auditor starts with evidence **outside** the payables ledger and works back to see whether the liability was recorded at year-end.
 
@@ -45,7 +49,7 @@ Cr. Accounts Payable[l] 150,000
 
 ---
 
-## Confirming Accounts Payable
+## Confirming Accounts Payable {/* #confirming-accounts-payable */}
 
 Confirming payables is not required, and auditors use it less often than receivable confirmations, because the auditor can usually get reliable external evidence from vendor invoices and statements. When the auditor does confirm payables, the design is the mirror image of a receivables confirmation.
 
@@ -62,7 +66,7 @@ A vendor the client buys from every month that shows a zero balance at year-end 
 
 ---
 
-## Other Procedures for Payables and Expenses
+## Other Procedures for Payables and Expenses {/* #other-procedures-for-payables-and-expenses */}
 
 | Procedure | Assertion addressed |
 |---|---|
@@ -75,7 +79,7 @@ A vendor the client buys from every month that shows a zero balance at year-end 
 
 Purchases cutoff works exactly as described in [Auditing Inventory and Cost of Sales](./auditing-inventory-and-cost-of-sales.md): goods received before year-end should be recorded as purchases and payables, and goods received after year-end should not.
 
-### Testing Expenses
+### Testing Expenses {/* #testing-expenses */}
 
 Most expense accounts are tested with a mix of **analytical procedures** and **tests of details**. The auditor compares each expense by month and against the prior year and the budget, and investigates fluctuations that the auditor's understanding of the business does not explain. Expenses that can be predicted, such as rent under a lease or depreciation, are often tested by recalculation. The auditor also examines large or unusual entries, vouching them to invoices and approvals, and tests **prepaid expenses** and **accrued liabilities** together with the expense accounts they affect.
 

@@ -1,3 +1,7 @@
+---
+uid: aud-emphasis-of-matter-and-other-matter-paragraphs
+---
+
 # Emphasis of Matter and Other Matter Paragraphs
 
 Sometimes the auditor wants to say more than the standard report says, without changing the opinion. AICPA standards provide two tools for this. An **emphasis-of-matter paragraph** points readers to something already disclosed in the financial statements, and an **other-matter paragraph** tells readers something about the audit or the report that the statements do not contain. PCAOB standards use explanatory and emphasis paragraphs for the same purposes. This chapter explains each tool, when it is required, and how to tell them apart on the exam.
@@ -6,7 +10,7 @@ None of these paragraphs modifies the opinion. An unmodified opinion with an emp
 
 ---
 
-## Emphasis-of-Matter Paragraphs (Nonissuers)
+## Emphasis-of-Matter Paragraphs (Nonissuers) {/* #emphasis-of-matter-paragraphs-nonissuers */}
 
 Under AU-C 706, an **emphasis-of-matter paragraph** refers to a matter that is **appropriately presented or disclosed** in the financial statements and that, in the auditor's judgment, is fundamental to users' understanding of them. The paragraph:
 
@@ -16,7 +20,7 @@ Under AU-C 706, an **emphasis-of-matter paragraph** refers to a matter that is *
 
 The auditor uses an emphasis-of-matter paragraph only for a matter that does not require a modified opinion. If the auditor is reporting key audit matters and the matter is one of them, it is described in the key audit matters section instead.
 
-### When an Emphasis-of-Matter Paragraph Is Required
+### When an Emphasis-of-Matter Paragraph Is Required {/* #when-an-emphasis-of-matter-paragraph-is-required */}
 
 Other AU-C sections require an emphasis-of-matter paragraph in specific situations:
 
@@ -28,7 +32,7 @@ Other AU-C sections require an emphasis-of-matter paragraph in specific situatio
 
 Going concern used to appear on this list. Under current AICPA standards, substantial doubt about going concern is reported in its own section, headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern," rather than in an emphasis-of-matter paragraph (see [Going Concern](./going-concern.md)).
 
-### When It Is the Auditor's Choice
+### When It Is the Auditor's Choice {/* #when-it-is-the-auditors-choice */}
 
 The auditor may also add an emphasis-of-matter paragraph for other matters that are properly disclosed and important to users, such as:
 
@@ -47,11 +51,11 @@ An emphasis-of-matter paragraph always does two things: it refers to a disclosur
 
 ---
 
-## Other-Matter Paragraphs (Nonissuers)
+## Other-Matter Paragraphs (Nonissuers) {/* #other-matter-paragraphs-nonissuers */}
 
 An **other-matter paragraph** refers to a matter **other than** those presented or disclosed in the financial statements that is relevant to users' understanding of the audit, the auditor's responsibilities, or the auditor's report. It appears in a separate section with a heading that includes the term "Other Matter."
 
-### When an Other-Matter Paragraph Is Required
+### When an Other-Matter Paragraph Is Required {/* #when-an-other-matter-paragraph-is-required */}
 
 | Situation | What the paragraph says |
 |---|---|
@@ -68,7 +72,7 @@ Other information in an annual report, such as a letter to shareholders, is **no
 
 ---
 
-## Telling Them Apart
+## Telling Them Apart {/* #telling-them-apart */}
 
 | Feature | Emphasis of matter | Other matter |
 |---|---|---|
@@ -80,7 +84,7 @@ Other information in an annual report, such as a letter to shareholders, is **no
 
 ---
 
-## Explanatory and Emphasis Paragraphs (Issuers)
+## Explanatory and Emphasis Paragraphs (Issuers) {/* #explanatory-and-emphasis-paragraphs-issuers */}
 
 PCAOB standards do not use the terms "emphasis of matter" or "other matter." Instead, AS 3101 and related standards require **explanatory paragraphs** in specific situations and permit **emphasis paragraphs** at the auditor's discretion. Explanatory language is required, for example, when:
 

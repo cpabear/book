@@ -1,3 +1,7 @@
+---
+uid: bar-non-financial-and-non-gaap-measures
+---
+
 # Non-Financial and Non-GAAP Measures of Performance
 
 GAAP statements give a standardized view of an entity's results, but they do not capture everything that matters. Depreciation choices change reported income without changing cash. A one-time restructuring charge can make one year look worse than the next. And many of a company's real strengths, such as its brand, its people, and the quality of its processes, never appear on the balance sheet at all.
@@ -16,7 +20,7 @@ graph LR
 
 ---
 
-## Non-GAAP Financial Measures
+## Non-GAAP Financial Measures {/* #non-gaap-financial-measures */}
 
 A non-GAAP measure starts from a GAAP amount and adds or removes items to highlight what management considers recurring performance or cash-generating ability. These are the measures you are most likely to see:
 
@@ -29,7 +33,7 @@ A non-GAAP measure starts from a GAAP amount and adds or removes items to highli
 | Adjusted Net Income | Net income | Remove non-recurring items, net of tax |
 | Same-Store Sales | Revenue | Count only locations open in both periods |
 
-### EBITDA
+### EBITDA {/* #ebitda */}
 
 EBITDA (earnings before interest, taxes, depreciation, and amortization) removes the effects of financing decisions (interest), tax jurisdictions (taxes), and noncash cost allocations (depreciation and amortization). The result is a rough measure of operating earning power that is easier to compare across companies with different capital structures.
 
@@ -54,7 +58,7 @@ EBITDA is **not** a GAAP measure and is **not** a substitute for operating cash 
 
 :::
 
-### Adjusted EBITDA
+### Adjusted EBITDA {/* #adjusted-ebitda */}
 
 Management often goes a step further and presents "Adjusted EBITDA," which also removes items it considers unrepresentative of ongoing operations, such as restructuring charges, stock-based compensation, or acquisition costs.
 
@@ -71,7 +75,7 @@ The catch is that management chooses what to exclude. An analyst should read the
 
 The definition matters for judging risk as well as performance. Lenders often write covenants in terms of **debt-to-EBITDA** (leverage) and **EBITDA-to-interest** (coverage). If Bear Co. has \$1,170,000 of debt, its leverage is \$1,170,000 ÷ \$390,000 = 3.0x on EBITDA but only about 2.5x (\$1,170,000 ÷ \$465,000) on Adjusted EBITDA, and its interest coverage is \$390,000 ÷ \$30,000 = 13.0x. Before deciding how close a company is to a covenant limit, check which definition the loan agreement uses.
 
-### Free Cash Flow (FCF)
+### Free Cash Flow (FCF) {/* #free-cash-flow-fcf */}
 
 Free cash flow is the cash left for debt and equity holders after the entity has paid for the capital spending needed to maintain or expand its asset base.
 
@@ -89,7 +93,7 @@ $$
 
 FCF is a common input to discounted cash flow valuation and to judging whether a dividend can be sustained.
 
-### Core Earnings and Adjusted Net Income
+### Core Earnings and Adjusted Net Income {/* #core-earnings-and-adjusted-net-income */}
 
 Both measures try to show sustainable earning power. **Core earnings** remove gains and losses that are not expected to recur, such as gains on asset sales, impairment charges, and litigation settlements. **Adjusted net income** removes similar items on an **after-tax** basis, so the result is still a bottom-line figure.
 
@@ -102,7 +106,7 @@ Both measures try to show sustainable earning power. **Core earnings** remove ga
 | Add: Restructuring charge (after tax) | \$20,000 |
 | **Adjusted Net Income** | **\$155,000** |
 
-### Same-Store Sales (Comparable-Store Sales)
+### Same-Store Sales (Comparable-Store Sales) {/* #same-store-sales-comparable-store-sales */}
 
 Retailers and restaurant chains grow in two ways: by selling more at existing locations and by opening new ones. Same-store sales measure only the first. The calculation includes only locations open during **both** the current and prior periods, which isolates organic growth.
 
@@ -114,7 +118,7 @@ For example, Polar Inc.'s total sales rose from \$10.0 million to \$12.0 million
 
 Strictly, same-store sales is not a non-GAAP financial measure under the SEC's definition when the underlying sales are measured under GAAP. That definition leaves out measures calculated only from GAAP amounts and operating data, such as same-store sales and sales per square foot, so the SEC treats them as operating metrics or key performance indicators. Analysts use them alongside the non-GAAP measures above.
 
-### SEC Rules on Non-GAAP Measures
+### SEC Rules on Non-GAAP Measures {/* #sec-rules-on-non-gaap-measures */}
 
 The SEC does not prohibit non-GAAP measures. It requires transparency, so that investors can see the adjustments and judge them. **Regulation G** applies whenever a public company discloses a non-GAAP measure publicly. **Item 10(e) of Regulation S-K** adds requirements for measures that appear in SEC filings.
 
@@ -132,11 +136,11 @@ Earnings releases furnished to the SEC on Form 8-K (Item 2.02) are not filed, bu
 
 ---
 
-## Non-Financial Measures of Performance
+## Non-Financial Measures of Performance {/* #non-financial-measures-of-performance */}
 
 Non-financial measures track the customers, employees, and operations that produce financial results. Many are **leading indicators**: a falling retention rate or rising employee turnover usually shows up first in these measures and only later in lower revenue and higher hiring costs.
 
-### Common Non-Financial Measures
+### Common Non-Financial Measures {/* #common-non-financial-measures */}
 
 | Category | Measure | Formula or Description |
 |---|---|---|
@@ -147,7 +151,7 @@ Non-financial measures track the customers, employees, and operations that produ
 | **Service** | Ticket Response Time | Average time from a customer inquiry to the first response |
 | **Quality** | Defect Rate | $\text{Defective Units} \div \text{Total Units Produced} \times 100$ |
 
-### Worked Example: Grizzly Industries
+### Worked Example: Grizzly Industries {/* #worked-example-grizzly-industries */}
 
 Grizzly Industries tracks the following metrics for the first quarter:
 
@@ -184,7 +188,7 @@ Note that 9% turnover in one quarter would be roughly 36% for a full year, which
 
 ---
 
-## The Balanced Scorecard
+## The Balanced Scorecard {/* #the-balanced-scorecard */}
 
 The **balanced scorecard**, developed by Robert Kaplan and David Norton, translates strategy into objectives and measures from **four perspectives**. Its purpose is balance: it keeps management from watching financial results while ignoring the customer, process, and people drivers that produce them.
 
@@ -195,7 +199,7 @@ The **balanced scorecard**, developed by Robert Kaplan and David Norton, transla
 | **Internal Process** | What must we excel at? | Reduce defects; shorten cycle times | Defect rate, order fulfillment time, process cost |
 | **Learning and Growth** | Can we keep improving and creating value? | Develop talent; foster innovation | Training hours per employee, turnover rate, patents filed |
 
-### Balanced Scorecard Example: Cub Entertainment
+### Balanced Scorecard Example: Cub Entertainment {/* #balanced-scorecard-example-cub-entertainment */}
 
 Cub Entertainment set the following targets for the year:
 
@@ -216,7 +220,7 @@ When a question presents a balanced scorecard, look for **conflicting signals** 
 
 :::
 
-### Linking the Perspectives
+### Linking the Perspectives {/* #linking-the-perspectives */}
 
 The scorecard is most useful when the measures are linked in a cause-and-effect chain, running from learning and growth, through internal processes and customers, to financial results. For a security monitoring company such as Sloth Security, the chain might look like this:
 
@@ -240,7 +244,7 @@ Tracing the chain shows management which operational levers matter most and wher
 
 ---
 
-## Benchmarking
+## Benchmarking {/* #benchmarking */}
 
 Benchmarking compares an entity's measures with a reference point: its own results elsewhere in the business, its competitors, or the best performers at a particular task.
 
@@ -274,7 +278,7 @@ Bear Co. trails the industry on all four measures (pp means percentage points). 
 
 ---
 
-## Limitations of Non-GAAP Measures
+## Limitations of Non-GAAP Measures {/* #limitations-of-non-gaap-measures */}
 
 Non-GAAP measures are useful, but they carry risks that analysts and exam candidates must keep in mind.
 

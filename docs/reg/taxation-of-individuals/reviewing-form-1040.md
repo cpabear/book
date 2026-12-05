@@ -1,3 +1,7 @@
+---
+uid: reg-reviewing-form-1040
+---
+
 # Review Exercise: Form 1040
 
 The individual chapters teach you to compute gross income, adjusted gross income (AGI), taxable income, and the losses an individual may deduct. The REG blueprint then asks you to check someone else's computation. Under Area IV, Federal Taxation of Individuals, three topics end with the same pair of tasks, all at the **Analysis** skill level. For gross income they read:
@@ -10,7 +14,7 @@ The blueprint repeats the pair for "the accuracy of the adjusted gross income an
 
 This chapter starts with how to work a diagnostic message and a one-page reference to where each common item goes on the 2026 return. Then come two exercises for tax year 2026, each with source data, a draft return, the software's messages, and a worked solution: a married couple whose return tests gross income, AGI, and taxable income, and a single taxpayer whose return tests losses. A checklist and exam tips close the chapter. The rules themselves are taught in [Gross Income](./gross-income.md), [Adjustments and Deductions](./adjustments-and-deductions.md), [Pass-Through Entity Reporting](./pass-through-entity-reporting.md), and [Loss Limitations](./loss-limitations.md); this chapter applies them. Its companion for entity returns is [Review Exercise: Forms 1120-S and 1065](../taxation-of-entities/reviewing-forms-1120-s-and-1065.md).
 
-## How to Work a Diagnostic Message
+## How to Work a Diagnostic Message {/* #how-to-work-a-diagnostic-message */}
 
 A business return is built from a trial balance. Form 1040 is built mostly from **information returns** (Forms W-2, 1099, K-1, 1098, and 5498) plus a few client records, such as a settlement agreement or last year's return. Tax software checks that assembly in two ways.
 
@@ -27,7 +31,7 @@ Work every message the same way:
 
 On Form 1040, the order of the fixes matters. AGI drives the medical and charitable floors, the SALT cap phase-down, the IRA and Schedule 1-A phase-outs, and the overall limit for the 37% bracket, so fix gross income and the adjustments first and then review every deduction that depends on AGI. And never make a message go away without fixing its cause, by overriding a computed line, deleting an information return, or suppressing the message: an income item left off the return is still on the IRS's copy of the Form 1099.
 
-## Where Items Go on the 2026 Form 1040
+## Where Items Go on the 2026 Form 1040 {/* #where-items-go-on-the-2026-form-1040 */}
 
 The line numbers below follow the 2026 forms: the final Form 1040 and Schedules 1, 1-A, B, E, and SE, and the IRS's 2026 drafts of Schedules A and D and Form 8949. The IRS renumbers lines from time to time, so on the exam, use the form excerpt you are given.
 
@@ -58,11 +62,11 @@ The One Big Beautiful Bill Act (OBBBA) shows up on several forms. **Schedule 1-A
 
 ---
 
-## Exercise 1: Nina and Owen (Income and Deductions)
+## Exercise 1: Nina and Owen (Income and Deductions) {/* #exercise-1-nina-and-owen-income-and-deductions */}
 
 Nina and Owen are married, file jointly, and are both 45, with no dependents. Owen is the marketing director of Polar Inc. Nina is a partner in Honeycomb & Hollow LLP, a CPA firm. The couple had family coverage under a high-deductible health plan through Polar Inc. all year. A staff accountant prepared their 2026 return from the documents below.
 
-### Source Data
+### Source Data {/* #source-data */}
 
 | Information returns for 2026 | Amount |
 |---|---:|
@@ -96,7 +100,7 @@ Notes from the client file:
 6. The mortgage, originally \$600,000, was used to buy the couple's home in 2021. They paid \$14,000 of real estate taxes in 2026, and Nina paid \$25,000 of 2026 state estimated income tax during 2026.
 7. The couple gave \$15,000 of cash to public charities and has written acknowledgments. They paid \$8,000 of unreimbursed medical and dental expenses.
 
-### Draft Return
+### Draft Return {/* #draft-return */}
 
 | Draft Form 1040, income and AGI | Amount |
 |---|---:|
@@ -127,7 +131,7 @@ Notes from the client file:
 
 The draft also includes Schedule SE for Nina (line 2, \$260,000; self-employment tax, \$29,841) and Form 8606 reporting a \$7,500 nondeductible IRA contribution.
 
-### Messages Raised by the Software
+### Messages Raised by the Software {/* #messages-raised-by-the-software */}
 
 | No. | Message |
 |---|---|
@@ -141,7 +145,7 @@ The draft also includes Schedule SE for Nina (line 2, \$260,000; self-employment
 
 Before reading the solution, work each message: find its cause in the source data, decide where the item belongs, and compute the corrected AGI and taxable income.
 
-### Solution
+### Solution {/* #solution */}
 
 **Message 1: municipal bond interest reported as taxable.** Box 8 of Form 1099-INT reports interest on state and local bonds, which §103 excludes. Move the \$6,000 from Schedule B to line 2a, leaving \$3,000 on line 2b. Line 2a is not part of total income, but it is still reported, because it counts in provisional income for taxing Social Security benefits. Gross income **decreases \$6,000**.
 
@@ -184,11 +188,11 @@ Look at how little the totals moved. The draft included \$206,000 of excluded it
 
 ---
 
-## Exercise 2: Avery (Losses)
+## Exercise 2: Avery (Losses) {/* #exercise-2-avery-losses */}
 
 Avery is single and 40. She works full time as vice president of operations for Kodiak Outfitters Inc., an S corporation in which she owns 40% of the stock, and earned \$120,000 of W-2 wages in 2026. She takes the standard deduction.
 
-### Source Data
+### Source Data {/* #source-data-1 */}
 
 Form 1099-B from Sun Bear Securities (all covered securities, with basis reported to the IRS):
 
@@ -207,7 +211,7 @@ Notes from the client file:
 5. Avery's Schedule K-1 (Form 1120-S) from Kodiak Outfitters reports her 40% share of an ordinary business loss, \$50,000, in box 1, and no other items or distributions. She works about 2,000 hours a year in the business.
 6. Avery's stock basis at January 1, 2026 was \$20,000. In 2024 she lent the corporation \$10,000 under a written note, still outstanding. She has also personally guaranteed the corporation's \$200,000 bank line of credit.
 
-### Draft Return
+### Draft Return {/* #draft-return-1 */}
 
 | Draft Schedule D | Amount |
 |---|---:|
@@ -231,7 +235,7 @@ Notes from the client file:
 | Line 12e, standard deduction | \$16,100 |
 | **Line 15, taxable income** | **\$9,400** |
 
-### Messages Raised by the Software
+### Messages Raised by the Software {/* #messages-raised-by-the-software-1 */}
 
 | No. | Message |
 |---|---|
@@ -245,7 +249,7 @@ Notes from the client file:
 
 As before, work each message yourself before reading on.
 
-### Solution
+### Solution {/* #solution-1 */}
 
 Messages 1 to 4 all concern Schedule D, so fix them together and then look at the total.
 
@@ -304,7 +308,7 @@ The \$30,000 allowed loss also gives Avery no QBI deduction for 2026 and carries
 
 ---
 
-## Review Checklist
+## Review Checklist {/* #review-checklist */}
 
 - **Match every information return to its line.** Forms W-2 to line 1a; Form 1099-INT, box 1 to Schedule B and box 8 to line 2a; Forms 1099-DIV, 1099-MISC, and 1099-B (including box 1g); and every box of each Schedule K-1, especially guaranteed payments and self-employment earnings.
 - **Read the "other" lines against the source documents.** Excluded items (life insurance, gifts, physical injury damages, distributions) do not belong on Schedule 1, line 8z; taxable items with no line of their own (punitive damages, hobby income) do.
@@ -320,6 +324,6 @@ For each flagged item, ask two questions: which line is it on, and which line sh
 
 :::
 
-## Summary
+## Summary {/* #summary */}
 
 Reviewing Form 1040 means tracing every line to its source: each information return to the line it feeds, each excluded item off the return, each adjustment counted once. AGI comes first, because the floors, caps, and phase-outs below it all depend on it. For losses, apply each limit in order and treat the carryforwards (capital losses by character, suspended pass-through losses, and replacement basis) as part of the answer.

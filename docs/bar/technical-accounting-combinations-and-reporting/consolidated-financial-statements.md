@@ -1,10 +1,14 @@
+---
+uid: bar-consolidated-financial-statements
+---
+
 # Consolidated Financial Statements
 
 Consolidated statements present a parent and the entities it controls as if they were one company. FAR covers the mechanics of combining and eliminating (see the FAR [Consolidated Financial Statements](../../far/special-topics-and-transactions/consolidated-financial-statements.md) chapter). BAR asks the question that comes before them: **when** must an entity consolidate another, under the voting interest model or the variable interest entity model? The 2027 BAR blueprint (Area II, Group G) asks you to recall the basic consolidation terms (controlling interest, noncontrolling interest, primary beneficiary, and variable interest entity). This chapter covers ASC 810: the two routes to control, the noncontrolling interest, and how changes in the parent's ownership are accounted for, and it ends with a short note on foreign subsidiaries. The same blueprint group also tests the functional currency and foreign currency translation adjustments, which have their own chapter, [Foreign Currency Translation and Remeasurement](./foreign-currency-translation.md).
 
 ---
 
-## Two Ways to Have Control
+## Two Ways to Have Control {/* #two-ways-to-have-control */}
 
 ASC 810 requires a reporting entity to consolidate any entity in which it has a **controlling financial interest**. There are two routes to that conclusion. Most companies are controlled through votes, so the **voting interest model** asks who holds a majority of the voting shares. Some entities are designed so that votes do not tell you who is really in charge or who bears the risks, and for them the **variable interest entity (VIE) model** looks past the votes to power and economic exposure. The VIE analysis comes first: if the other entity is a VIE, the voting interest model does not apply to it.
 
@@ -28,7 +32,7 @@ A few terms recur throughout. The **parent** holds a controlling financial inter
 
 ---
 
-## The Voting Interest Model
+## The Voting Interest Model {/* #the-voting-interest-model */}
 
 Under the voting interest model, a parent consolidates an entity in which it owns **more than 50%** of the outstanding voting shares. Exactly 50% is not enough; a 50-50 joint venture is usually accounted for by the equity method. Below the consolidation threshold, the usual guide is that 20% to 50% gives significant influence (equity method) and less than 20% does not (fair value), although the facts can rebut either presumption. Even a majority owner does not consolidate if control does not actually rest with it, for example when the subsidiary is in legal reorganization or bankruptcy.
 
@@ -41,9 +45,9 @@ Consolidating means four things:
 
 ---
 
-## The Variable Interest Entity Model
+## The Variable Interest Entity Model {/* #the-variable-interest-entity-model */}
 
-### Variable Interests and VIEs
+### Variable Interests and VIEs {/* #variable-interests-and-vies */}
 
 A **variable interest** is a contractual, ownership, or other financial interest whose value changes as the entity's net assets change in value. Equity investments, loans and subordinated debt, guarantees of the entity's debt, residual value guarantees, and some fee arrangements can all be variable interests.
 
@@ -56,7 +60,7 @@ An entity is a **VIE** if any of the following is true:
 | **Equity holders lack economics** | The equity holders as a group do not absorb the entity's expected losses or receive its expected residual returns |
 | **Nonsubstantive voting rights** | Some investors' voting rights are out of proportion to their economic interests, and substantially all of the entity's activities involve or are conducted on behalf of an investor with disproportionately few votes |
 
-### The Primary Beneficiary
+### The Primary Beneficiary {/* #the-primary-beneficiary */}
 
 A VIE is consolidated by its **primary beneficiary**, the party that has **both**:
 
@@ -78,7 +82,7 @@ When the primary beneficiary first consolidates a VIE that is a business, it app
 
 Private companies may elect not to apply the VIE guidance to a legal entity when both it and the private company are under common control and certain other conditions are met. Not-for-profit entities and employee benefit plans are outside the VIE guidance altogether.
 
-### Example: Bear Co. and Kodiak Receivables
+### Example: Bear Co. and Kodiak Receivables {/* #example-bear-co-and-kodiak-receivables */}
 
 Kodiak Receivables LLC was formed to buy and collect a portfolio of receivables. Its equity is only 5% of its total assets, and the rest is borrowed. Bear Co. owns 30% of the equity, guarantees 80% of Kodiak's debt, and decides which receivables Kodiak buys and how they are collected.
 
@@ -100,7 +104,7 @@ Under ASU 2025-03 (eligible for testing starting January 1, 2027), when a VIE th
 
 ---
 
-## Noncontrolling Interest
+## Noncontrolling Interest {/* #noncontrolling-interest */}
 
 When a subsidiary is not wholly owned, the outside shareholders' stake is presented as follows:
 
@@ -112,7 +116,7 @@ When a subsidiary is not wholly owned, the outside shareholders' stake is presen
 
 Losses are attributed to the NCI even if that drives the NCI balance below zero.
 
-### Example: Attributing Net Income
+### Example: Attributing Net Income {/* #example-attributing-net-income */}
 
 Bear Co. owns 80% of Sloth Security. This year, Bear Co.'s own operations earn \$500,000 and Sloth earns \$200,000, with no intercompany items. The NCI's share is 20% × \$200,000 = \$40,000.
 
@@ -124,11 +128,11 @@ Bear Co. owns 80% of Sloth Security. This year, Bear Co.'s own operations earn \
 
 ---
 
-## Changes in the Parent's Ownership Interest
+## Changes in the Parent's Ownership Interest {/* #changes-in-the-parents-ownership-interest */}
 
 Once a parent controls a subsidiary, it may buy more shares from the noncontrolling owners or sell some of its own. The accounting turns on one question: does the parent still have control afterward?
 
-### Control Is Kept: An Equity Transaction
+### Control Is Kept: An Equity Transaction {/* #control-is-kept-an-equity-transaction */}
 
 If the parent keeps control, the purchase or sale is a transaction between the owners of the consolidated group, not a sale of a business. The parent adjusts the NCI's carrying amount for the change in ownership and records any difference between the price and that adjustment in **additional paid-in capital**. There is **no gain or loss**, and goodwill and the subsidiary's net assets do not change.
 
@@ -142,7 +146,7 @@ Cr. Additional Paid-In Capital[e] 30,000
 
 A purchase of shares from the NCI works the same way in reverse: debit the NCI for the carrying amount of the shares bought, and the difference from the price paid goes to APIC.
 
-### Control Is Lost: Deconsolidation
+### Control Is Lost: Deconsolidation {/* #control-is-lost-deconsolidation */}
 
 If the parent loses control, it **deconsolidates** the subsidiary: it removes the subsidiary's assets, liabilities (including goodwill), and NCI from the consolidated balance sheet and recognizes a **gain or loss in net income**:
 
@@ -166,13 +170,13 @@ The gain has two parts: \$300,000 on the shares sold (\$900,000 - 60% × \$1,000
 
 ---
 
-## Foreign Subsidiaries
+## Foreign Subsidiaries {/* #foreign-subsidiaries */}
 
 A foreign subsidiary's statements must be expressed in the parent's reporting currency before they can be consolidated. How depends on the subsidiary's **functional currency**, the currency of the primary economic environment in which it operates: if that is its local currency, the statements are **translated** at current rates and the translation adjustment goes to other comprehensive income, while if it is the parent's currency, or the economy is highly inflationary, they are **remeasured** and the gain or loss goes to net income. Translation comes before the intercompany eliminations, and the noncontrolling interest shares in the translation adjustment. [Foreign Currency Translation and Remeasurement](./foreign-currency-translation.md) covers the functional currency indicators, both methods, the presentation of the adjustment in comprehensive income, and its release into net income on a sale.
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key rule |
 | --- | --- |

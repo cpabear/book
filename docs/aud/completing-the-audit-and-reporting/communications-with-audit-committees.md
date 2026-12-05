@@ -1,3 +1,7 @@
+---
+uid: aud-communications-with-audit-committees
+---
+
 # Communications with Audit Committees
 
 The auditor works for the shareholders, but day to day the auditor deals with management, the very people whose financial statements are being audited. The audit committee closes that gap. It oversees the financial reporting process, and it can do so only if the auditor tells it what the audit found. This chapter covers what the auditor must communicate under AU-C 260 (nonissuers) and PCAOB AS 1301 (issuers), the special rules for uncorrected misstatements and independence, and the form and timing of the communications.
@@ -6,23 +10,23 @@ The auditor works for the shareholders, but day to day the auditor deals with ma
 
 ---
 
-## What the Auditor Communicates
+## What the Auditor Communicates {/* #what-the-auditor-communicates */}
 
 The required communications fall into four groups.
 
-### The Auditor's Responsibilities
+### The Auditor's Responsibilities {/* #the-auditors-responsibilities */}
 
 The auditor explains that it is responsible for forming and expressing an opinion on the financial statements, that the audit is designed to provide **reasonable, not absolute, assurance**, and that the audit does not relieve management or those charged with governance of their own responsibilities. The auditor also explains that it considers internal control to design its procedures, not to express an opinion on internal control (unless it is performing an integrated audit). These points are usually covered in the engagement letter, which can be shared with the committee.
 
 Setting expectations early matters. If a board member believes the auditor guarantees that the statements are accurate, the right answer is that the auditor provides reasonable assurance, and the communication should say so.
 
-### Planned Scope and Timing
+### Planned Scope and Timing {/* #planned-scope-and-timing */}
 
 The auditor gives an overview of the audit: how it plans to address the **significant risks** it has identified, including the risk of fraud; its approach to internal control; the timing of the work; and, where helpful, the materiality it is using and its use of specialists or other auditors. The auditor keeps this overview general enough that it does not undermine the audit. Telling the committee exactly which locations will receive surprise inventory counts, for example, would make the counts predictable.
 
 **Example.** Polar Inc.'s auditor tells the audit committee that it will take a fully substantive approach to accounts receivable this year, rather than relying on controls, because turnover in the billing department has raised the risk of error.
 
-### Significant Findings from the Audit
+### Significant Findings from the Audit {/* #significant-findings-from-the-audit */}
 
 This is the heart of the communication. The auditor discusses:
 
@@ -34,13 +38,13 @@ This is the heart of the communication. The auditor discusses:
 
 Fraud and internal control deficiencies have their own communication requirements. Fraud involving management or employees with significant roles in internal control, and any other fraud that causes a material misstatement, is communicated to those charged with governance. Significant deficiencies and material weaknesses must be communicated **in writing** (see [Misstatements and Internal Control Deficiencies](./misstatements-and-internal-control-deficiencies.md)).
 
-### Additional Communications for Issuers
+### Additional Communications for Issuers {/* #additional-communications-for-issuers */}
 
 AS 1301 requires a longer list for issuers. Among other items, the auditor communicates the company's **critical accounting policies and practices** and **critical accounting estimates**, its evaluation of the company's related party transactions and significant unusual transactions, difficult or contentious matters on which the auditor consulted outside the engagement team, and any consultations management had with other accountants. The auditor also provides the audit committee with a **draft of the auditor's report**, including the critical audit matters, and discusses it.
 
 ---
 
-## Uncorrected Misstatements
+## Uncorrected Misstatements {/* #uncorrected-misstatements */}
 
 The auditor accumulates every misstatement found during the audit other than those that are **clearly trivial**, and asks management to correct them. Those that management declines to correct are communicated to those charged with governance, along with:
 
@@ -60,7 +64,7 @@ The auditor communicates uncorrected misstatements whether or not they are mater
 
 ---
 
-## Independence Communications
+## Independence Communications {/* #independence-communications */}
 
 For **issuers**, PCAOB Rule 3526 requires the auditor, before accepting an initial engagement and at least annually after that, to:
 
@@ -76,7 +80,7 @@ For **nonissuers**, AU-C 260 contains no comparable requirement for a written in
 
 ---
 
-## Two-Way Communication
+## Two-Way Communication {/* #two-way-communication */}
 
 Communication runs both ways. Those charged with governance tell the auditor about matters relevant to the audit, such as their view of the entity's risks, any suspected fraud, and areas they want the auditor to focus on. The auditor evaluates whether this two-way communication has been **adequate**. If it has not, the auditor considers the effect on the risk assessment and on its ability to obtain sufficient evidence, and may need to take action, which can include modifying the opinion for a scope limitation or withdrawing from the engagement.
 
@@ -84,7 +88,7 @@ Communication runs both ways. Those charged with governance tell the auditor abo
 
 ---
 
-## Form and Timing
+## Form and Timing {/* #form-and-timing */}
 
 Under AICPA standards, significant findings must be communicated **in writing** when, in the auditor's judgment, oral communication would not be adequate. Significant deficiencies and material weaknesses are always communicated in writing. Other matters, such as the planned scope and timing, may be communicated orally, but the auditor documents what was said, to whom, and when. Under PCAOB standards, communications may be oral or written unless a rule requires writing (as Rule 3526 does for independence), and they must be made before the auditor's report is issued.
 

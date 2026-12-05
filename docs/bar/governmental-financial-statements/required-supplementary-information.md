@@ -1,3 +1,7 @@
+---
+uid: bar-required-supplementary-information
+---
+
 # Required Supplementary Information
 
 Some information is too important to leave out of a government's annual report but does not belong in the financial statements themselves. A ten-year history of the pension liability, a comparison of actual spending with the legal budget, and the measured condition of the road network all fall into this group. GASB calls it **required supplementary information (RSI)**. It is required, so leaving it out is a departure from GAAP, but it is not part of the basic financial statements, and the auditor applies only limited procedures to it.
@@ -6,7 +10,7 @@ The BAR blueprint asks you to recall the objectives and components of RSI other 
 
 ---
 
-## Where RSI Fits
+## Where RSI Fits {/* #where-rsi-fits */}
 
 The financial section of the ACFR is arranged in a fixed order:
 
@@ -23,7 +27,7 @@ The auditor's role explains why the distinction matters. The basic financial sta
 
 ---
 
-## Budgetary Comparison Schedules
+## Budgetary Comparison Schedules {/* #budgetary-comparison-schedules */}
 
 A government's budget is a legal document, so readers want to know whether the government lived within it. Budgetary comparison schedules answer that question. They are required for the **General Fund** and for each **major special revenue fund that has a legally adopted annual budget**.
 
@@ -55,7 +59,7 @@ The budget entries behind these schedules are covered in [Budgetary Accounting a
 
 ---
 
-## Pension Schedules (GASB 67 and 68)
+## Pension Schedules (GASB 67 and 68) {/* #pension-schedules-gasb-67-and-68 */}
 
 The net pension liability in the statement of net position is a single number at a single date. The pension RSI shows how it got there and where it is heading, using **10-year schedules**. A single or agent employer presents:
 
@@ -66,7 +70,7 @@ An employer in a **cost-sharing** plan reports its **proportionate share** of th
 
 Ten years of data are not required on day one. A government builds the schedules **prospectively**: it presents as many years as are available from when it first applied the standard until ten years have accumulated, and it does not restate earlier years for later changes in benefit terms or assumptions. Instead, the notes to RSI describe factors that significantly affect the trends, such as benefit changes or new assumptions.
 
-### Example: Schedule of Changes in Net Pension Liability (Three Years Accumulated)
+### Example: Schedule of Changes in Net Pension Liability (Three Years Accumulated) {/* #example-schedule-of-changes-in-net-pension-liability-three-years-accumulated */}
 
 | | Year 3 | Year 2 | Year 1 |
 |---|--:|--:|--:|
@@ -98,7 +102,7 @@ Benefit payments appear twice because they reduce both the liability and the pla
 
 ---
 
-## OPEB Schedules (GASB 74 and 75)
+## OPEB Schedules (GASB 74 and 75) {/* #opeb-schedules-gasb-74-and-75 */}
 
 Other postemployment benefits (OPEB), mainly retiree health care, follow the same framework as pensions, with one important fork: **is the plan administered through a trust?** A qualifying trust is one in which contributions are irrevocable, the assets are dedicated to paying benefits under the plan's terms, and the assets are legally protected from the creditors of the employer, the plan administrator, and the plan members. The 2027 BAR blueprint covers both cases.
 
@@ -115,7 +119,7 @@ Note disclosures, not RSI, carry the sensitivity analysis: the OPEB liability re
 
 ---
 
-## Modified Approach Schedules for Infrastructure
+## Modified Approach Schedules for Infrastructure {/* #modified-approach-schedules-for-infrastructure */}
 
 A government that elects the **modified approach** for an infrastructure network (roads or bridges, for example) does not depreciate those assets. In exchange, it must show readers that it is actually keeping them in the condition it promised. That evidence is RSI, and it is required **only** when the modified approach is used.
 
@@ -134,7 +138,7 @@ The numbers to remember are **three** and **five**: the three most recent condit
 
 ---
 
-## Key Takeaways for the Exam
+## Key Takeaways for the Exam {/* #key-takeaways-for-the-exam */}
 
 | Concept | Remember |
 |---------|----------|

@@ -1,3 +1,7 @@
+---
+uid: aud-business-processes-and-walkthroughs
+---
+
 # Business Processes and Walkthroughs
 
 Every number in the financial statements is the end of a process. A sale starts as a customer's order, passes through a credit check, a warehouse, a billing system, and the general ledger, and ends as a line called net sales and a note that breaks it down by product. Misstatements arise at specific points along that path, and controls are placed (or forgotten) at specific points too. To assess risk, the auditor has to see the path: which processes feed each significant account, how data moves between people and systems, what could go wrong at each step, and which controls are there to stop it.
@@ -16,7 +20,7 @@ This chapter follows the auditor's order of work: identifying significant proces
 
 ---
 
-## What a Business Process Is to the Auditor
+## What a Business Process Is to the Auditor {/* #what-a-business-process-is-to-the-auditor */}
 
 A **business process** is the set of activities that turns an economic event into recorded information. Every process has the same skeleton. A transaction is **initiated** (a customer places an order), **authorized** (credit is approved), **recorded** (a sales order and an invoice are entered), **processed** (the system prices, posts, and summarizes it, and errors are corrected), and **reported** (it reaches the general ledger, the financial statements, and the disclosures). AU-C 315 (as revised by SAS 145) requires the auditor to understand that flow, and the accounting records and IT that support it, for each significant class of transactions, account balance, and disclosure. PCAOB AS 2110 asks the same of an issuer's auditor.
 
@@ -24,9 +28,9 @@ The controls inside these flows are what the blueprint calls **transaction-level
 
 ---
 
-## Identifying Significant Processes and Data Flows
+## Identifying Significant Processes and Data Flows {/* #identifying-significant-processes-and-data-flows */}
 
-### From Significant Accounts to Processes
+### From Significant Accounts to Processes {/* #from-significant-accounts-to-processes */}
 
 The auditor does not document every process the entity runs. The work starts from the **significant** classes of transactions, account balances, and disclosures and their **relevant assertions** (see [Risk Assessment Procedures](../audit-planning-and-risk-assessment/risk-assessment-procedures.md#financial-statement-level-and-assertion-level)). For each one, the auditor asks which process creates the transactions and which IT applications capture, store, and process the data:
 
@@ -40,17 +44,17 @@ The auditor does not document every process the entity runs. The work starts fro
 
 When part of a process runs at a service organization, such as a payroll provider, the understanding includes the provider's controls and the user entity controls that complement them (see [SOC Reports](./soc-reports.md#complementary-user-entity-controls)).
 
-### Direct and Indirect Data Flows
+### Direct and Indirect Data Flows {/* #direct-and-indirect-data-flows */}
 
 The blueprint asks for the data flows that **directly or indirectly** affect the financial statements. A direct flow carries data that becomes an amount, such as an invoice posting to revenue. An indirect flow supplies data that other steps rely on: the price master file that sets every invoice price, the credit limits that drive the credit check, the aging used to estimate the allowance, or the sales-by-product report behind the revenue disaggregation note. Indirect flows are easy to miss because no journal entry comes from them, yet a wrong credit limit or a stale price file can misstate thousands of transactions. The auditor also maps the **hand-offs**, where data moves between people or systems (a nightly interface, a file upload, a spreadsheet re-keyed into the ledger), because that is where transactions get lost, duplicated, or changed.
 
-### The Financial Close and Journal Entry Process
+### The Financial Close and Journal Entry Process {/* #the-financial-close-and-journal-entry-process */}
 
 One process is significant in every audit: **financial close and reporting**, which covers how transaction totals reach the general ledger, how journal entries are initiated, authorized, recorded, and processed, and how the statements and disclosures are prepared. Under AU-C 315, controls over journal entries are always among the controls the auditor must identify and evaluate, because management override usually works through entries made outside the normal flow (see [Limitations of Controls and Management Override](./limitations-of-controls-and-management-override.md#1-test-the-appropriateness-of-journal-entries-and-other-adjustments)). In an integrated audit, AS 2201 requires the auditor to evaluate the period-end financial reporting process, including its inputs and outputs, the IT involved, who participates, and the types of adjusting and consolidating entries.
 
 ---
 
-## Documenting a Process
+## Documenting a Process {/* #documenting-a-process */}
 
 | Form | What it is | Best for |
 |---|---|---|
@@ -81,9 +85,9 @@ Even this small chart raises the right questions. What happens to goods that arr
 
 ---
 
-## Performing a Walkthrough
+## Performing a Walkthrough {/* #performing-a-walkthrough */}
 
-### What the Standards Require
+### What the Standards Require {/* #what-the-standards-require */}
 
 A **walkthrough** follows a transaction from origination through the entity's processes, including its information systems, until it is reflected in the financial records, using the same documents and IT that the entity's personnel use. Walkthrough procedures usually combine inquiry, observation, inspection of relevant documentation, and reperformance of controls. AU-C 315, AS 2110, and AS 2201 describe a walkthrough in almost the same words.
 
@@ -97,7 +101,7 @@ A **walkthrough** follows a transaction from origination through the entity's pr
 
 :::
 
-### Steps and Probing Questions
+### Steps and Probing Questions {/* #steps-and-probing-questions */}
 
 1. **Select a typical transaction** from the current year, such as one sale from the sales journal.
 2. **Start at origination**, with the source document (the customer's order), not the ledger.
@@ -108,7 +112,7 @@ A **walkthrough** follows a transaction from origination through the entity's pr
 
 At each point where important processing occurs, the standards direct the auditor to ask personnel what the prescribed procedures and controls require. These **probing questions** turn a walkthrough from a tour into an evaluation of design: "What do you do if the documents do not match?" "What happens when the nightly interface fails?" "Who does this review when you are on vacation?" "Can anyone change this field after approval?" "What other kinds of orders come through here?" The answers show where a necessary control is missing or poorly designed, and they reveal transaction types that one sample transaction cannot show.
 
-### What a Walkthrough Can and Cannot Show
+### What a Walkthrough Can and Cannot Show {/* #what-a-walkthrough-can-and-cannot-show */}
 
 A walkthrough can confirm the auditor's understanding of the flow, show what could go wrong and where, and support conclusions that controls are effectively designed and implemented. It cannot, on its own, show that a control operated effectively throughout the period: seeing a manual review performed on October 8 says nothing about March. The two sets of standards draw that line a little differently.
 
@@ -120,7 +124,7 @@ A walkthrough can confirm the auditor's understanding of the flow, show what cou
 
 ---
 
-## What Could Go Wrong
+## What Could Go Wrong {/* #what-could-go-wrong */}
 
 At each step, the auditor asks **what could go wrong** (WCGW) that would misstate the financial statements. The WCGW is the bridge between the process and the assertions ([Financial Statement Assertions](../audit-planning-and-risk-assessment/planning-the-audit.md#financial-statement-assertions)). A misstatement can arise only where data is created, changed, moved, or summarized, so those are the points to look for. In Grizzly's purchasing process:
 
@@ -136,7 +140,7 @@ Each WCGW also affects the **data** the entity produces, which is how the bluepr
 
 ---
 
-## Automated and Manual Controls in the Flow
+## Automated and Manual Controls in the Flow {/* #automated-and-manual-controls-in-the-flow */}
 
 With the WCGWs listed, the auditor looks for the control that addresses each one. The blueprint names five kinds of transaction-level controls, the same ones described in [COSO Framework](./coso-framework.md#control-activities):
 
@@ -156,7 +160,7 @@ A **manual control**, such as a reconciliation or a review, depends on a person 
 
 ---
 
-## The Risk and Control Matrix
+## The Risk and Control Matrix {/* #the-risk-and-control-matrix */}
 
 A **risk and control matrix (RCM)** pulls the work together. Each row links a WCGW and its assertion to the control that addresses it, and describes the control well enough to evaluate and test: who performs it, how often, whether it is automated or manual and preventive or detective, and what evidence it leaves. For Grizzly, one row would read: "Invoice paid for goods not received or at the wrong price; occurrence and accuracy; the ERP blocks payment until the PO, receiving report, and invoice agree within 2%; automated, preventive, every invoice; evidence in the system settings and block log." The conclusions on design and implementation, and later any tests of operating effectiveness, are recorded against each row. The Bear Co. case below shows a full matrix.
 
@@ -164,7 +168,7 @@ Two habits make a matrix useful. Every relevant assertion should have at least o
 
 ---
 
-## Design and Implementation Versus Operating Effectiveness
+## Design and Implementation Versus Operating Effectiveness {/* #design-and-implementation-versus-operating-effectiveness */}
 
 | | Design and implementation | Operating effectiveness |
 |---|---|---|
@@ -179,9 +183,9 @@ Design and implementation come first. As AU-C 315 puts it, there is little point
 
 ---
 
-## Concluding on Design and Implementation
+## Concluding on Design and Implementation {/* #concluding-on-design-and-implementation */}
 
-### Is the Control Effectively Designed?
+### Is the Control Effectively Designed? {/* #is-the-control-effectively-designed */}
 
 A control is effectively designed if, operated as prescribed by people with the necessary authority and competence, it can prevent, or detect and correct, a material misstatement in the assertion it addresses, alone or with other controls. Work through seven questions:
 
@@ -195,17 +199,17 @@ A control is effectively designed if, operated as prescribed by people with the 
 
 A "no" to any of these is a **design deficiency**: a necessary control is missing, or an existing control would not meet its objective even if it operated exactly as designed.
 
-### Has It Been Placed in Operation?
+### Has It Been Placed in Operation? {/* #has-it-been-placed-in-operation */}
 
 A control is implemented, or placed in operation, if it exists and the entity is using it. The auditor corroborates inquiry with at least one other procedure applied to a current transaction: inspecting the evidence of performance, observing the control, or reperforming it. Watch for the gap between paper and practice. A policy manual or job description shows that a control was designed, not that anyone performs it. Even signatures can mislead, because a reviewer who initials a reconciliation without reading it leaves the same mark as one who reads every line; probing questions about how the work is done expose the difference.
 
-### Documenting the Conclusion
+### Documenting the Conclusion {/* #documenting-the-conclusion */}
 
 AU-C 315 requires the auditor to document its evaluation of design and its determination of implementation for each identified control. A good conclusion names the control and the risk and assertion it addresses, states the procedures and documents examined, gives the result and the conclusion on design and on implementation, and says what it means for the audit plan. For control C4 in the Bear Co. case below:
 
 > C4. The ERP creates each invoice from a confirmed shipment, at shipped quantities and sales-order prices, dated with the ship date (occurrence, accuracy, cutoff). We inspected the invoicing configuration and agreed invoice INV-301562 to shipment SH-90417 and sales order SO-48213. Effectively designed and implemented. Automated; if the ERP general IT controls are tested and effective, this procedure also supports operating effectiveness for the year.
 
-### When the Answer Is No
+### When the Answer Is No {/* #when-the-answer-is-no */}
 
 A design gap is a **deficiency in design**; a properly designed control that is not being performed is a **deficiency in operation**. Either way, the auditor:
 
@@ -219,11 +223,11 @@ In an integrated audit of an issuer, AS 2201 also requires tests of operating ef
 
 ---
 
-## Case: Bear Co. Order to Cash
+## Case: Bear Co. Order to Cash {/* #case-bear-co-order-to-cash */}
 
 **Bear Co.**, an outdoor gear manufacturer, is a nonissuer audited by **Honeycomb & Hollow LLP** for the year ending December 31, 2026. It sells to about 600 retailers on credit. Revenue for January through October was \$66,000,000, and overall materiality is \$400,000. Revenue (occurrence, completeness, accuracy, cutoff) and receivables (existence, valuation) are significant, and revenue recognition is a presumed fraud risk ([Fraud Risk](../audit-planning-and-risk-assessment/fraud-risk.md#revenue-recognition-a-presumed-fraud-risk)). Bear Co. uses a packaged ERP system for orders, billing, receivables, and the general ledger, and a separate warehouse management system (WMS) for shipping.
 
-### The Client's Process Narrative
+### The Client's Process Narrative {/* #the-clients-process-narrative */}
 
 Bear Co.'s process documentation says, in summary:
 
@@ -252,7 +256,7 @@ flowchart TD
     K --> L(Financial statements<br/>and disclosures)
 ```
 
-### Walkthrough Notes: Sales Order SO-48213
+### Walkthrough Notes: Sales Order SO-48213 {/* #walkthrough-notes-sales-order-so-48213 */}
 
 On November 12, 2026, a senior on the engagement team walked one October sale through the process with the people who perform each step: an order from **Sun Bear Sporting**, a customer since 2019 in the "Established" credit class.
 
@@ -279,7 +283,7 @@ Cr. Sales Revenue[r] 34,360
 6. **Cash.** Inspected the lockbox file: Sun Bear paid \$34,360 on November 6, and the ERP matched it to INV-301562 automatically.
 7. **Close and reporting.** Inspected the October receivables reconciliation: no difference; prepared November 4, signed by the controller November 7. Inspected the three October manual entries to revenue; each shows the controller's approval before posting. Traced the revenue account to net sales in the financial statement mapping, and the invoice to the sales-by-product-line report behind the disaggregation note; the report's October total agreed to the general ledger.
 
-### Risk and Control Matrix
+### Risk and Control Matrix {/* #risk-and-control-matrix */}
 
 | Ref | What could go wrong | Assertions | Control as documented |
 |---|---|---|---|
@@ -303,7 +307,7 @@ Cr. Sales Revenue[r] 34,360
 
 Before reading on, decide for each control whether it is effectively designed and whether it is placed in operation.
 
-### Solution
+### Solution {/* #solution */}
 
 | Ref | Effectively designed? | Placed in operation? | Conclusion |
 |---|---|---|---|
@@ -329,7 +333,7 @@ Before reading on, decide for each control whether it is effectively designed an
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key point |
 |---|---|
@@ -346,7 +350,7 @@ Before reading on, decide for each control whether it is effectively designed an
 
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 1. **Panda Industries**' AP supervisor explains in detail how she investigates every invoice the three-way match rejects, and the auditor records her explanation in a narrative. Has the auditor determined that the control is implemented?
 

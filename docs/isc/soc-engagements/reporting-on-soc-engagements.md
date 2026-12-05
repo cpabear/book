@@ -1,3 +1,7 @@
+---
+uid: isc-reporting-on-soc-engagements
+---
+
 # Reporting on SOC Engagements
 
 All the planning and testing in a SOC engagement ends in a report, and the report is what users actually read. A user auditor deciding how much to rely on a payroll processor, or a customer deciding whether to trust a cloud provider with its data, will look first at the opinion, then at the system description, and then at the exceptions in the test results. The service auditor has to put each of those pieces together correctly.
@@ -6,7 +10,7 @@ This chapter covers how complementary user entity controls and subservice organi
 
 ---
 
-## The Effect of CUECs on the Report
+## The Effect of CUECs on the Report {/* #the-effect-of-cuecs-on-the-report */}
 
 **Complementary user entity controls (CUECs)** are controls that the service organization's system assumes user entities will perform, such as reconciling output reports or removing access for their own departed employees. They appear in three places in the report:
 
@@ -20,7 +24,7 @@ The existence of CUECs does not cause a modified opinion; nearly every SOC repor
 
 ---
 
-## Reporting Under the Carve-Out and Inclusive Methods
+## Reporting Under the Carve-Out and Inclusive Methods {/* #reporting-under-the-carve-out-and-inclusive-methods */}
 
 The previous chapter explained how management chooses between the two methods for presenting a **subservice organization**. The choice changes the report in specific ways:
 
@@ -37,7 +41,7 @@ CSOCs work like CUECs, one level over: they are controls the service organizatio
 
 ---
 
-## Types of Opinions and Report Modifications
+## Types of Opinions and Report Modifications {/* #types-of-opinions-and-report-modifications */}
 
 In a SOC 1® or SOC 2® report, the service auditor's opinion addresses the same matters as management's assertion: (1) the description (fairly presented in SOC 1®, or presented in accordance with the description criteria in SOC 2®), (2) the suitability of design of the controls, and, in a Type 2 report, (3) their operating effectiveness throughout the period.
 
@@ -63,11 +67,11 @@ When the opinion is modified, a paragraph before the opinion describes all the r
 
 ---
 
-## Preparing Test Results for a SOC 2® Report
+## Preparing Test Results for a SOC 2® Report {/* #preparing-test-results-for-a-soc-2-report */}
 
 A SOC 2® Type 2 report includes the service auditor's **description of the tests of controls and the results**, usually as a separate section. The blueprint asks you to prepare these results, including when a test found an exception.
 
-### What Each Entry Contains
+### What Each Entry Contains {/* #what-each-entry-contains */}
 
 | Column | Content |
 |---|---|
@@ -87,7 +91,7 @@ The tests themselves are the familiar ones:
 
 Inquiry alone is never enough to conclude that a control operated effectively. It is always combined with observation, inspection, or reperformance.
 
-### Results With and Without Exceptions
+### Results With and Without Exceptions {/* #results-with-and-without-exceptions */}
 
 | Criterion | Control | Test Performed | Results |
 |---|---|---|---|
@@ -103,11 +107,11 @@ When an exception is found, the results should state **how many items were teste
 
 ---
 
-## Form and Content of SOC 1® and SOC 2® Reports
+## Form and Content of SOC 1® and SOC 2® Reports {/* #form-and-content-of-soc-1-and-soc-2-reports */}
 
 SOC reports are commonly organized in the sections below. The numbering is convention, not a requirement, but the content is consistent.
 
-### SOC 1® Report
+### SOC 1® Report {/* #soc-1-report */}
 
 | Section | Title | Contents |
 |---|---|---|
@@ -117,7 +121,7 @@ SOC reports are commonly organized in the sections below. The numbering is conve
 | **IV** | Control Objectives, Controls, and Tests | The control objectives and related controls; in a Type 2 report, the tests of controls and results |
 | **V** | Other Information (optional) | Information from management not covered by the opinion, such as responses to exceptions |
 
-### SOC 2® Report
+### SOC 2® Report {/* #soc-2-report */}
 
 | Section | Title | Contents |
 |---|---|---|
@@ -127,7 +131,7 @@ SOC reports are commonly organized in the sections below. The numbering is conve
 | **IV** | Criteria, Controls, Tests, and Results | The applicable criteria mapped to the related controls; in a Type 2 report, the tests and results |
 | **V** | Other Information (optional) | Management's additional information, not covered by the opinion |
 
-### The Service Auditor's Report
+### The Service Auditor's Report {/* #the-service-auditors-report */}
 
 Deciding the appropriate form and content of the report comes down to including the right elements. A SOC 2® Type 2 report from the service auditor typically contains:
 
@@ -144,7 +148,7 @@ Deciding the appropriate form and content of the report comes down to including 
 
 A Type 1 report omits the operating effectiveness opinion and the tests of operating effectiveness. A SOC 3® report is much shorter: a general-use report with the service auditor's opinion, management's assertion, and a brief description of the system and its boundaries, without a detailed description or test results.
 
-### SOC 1® and SOC 2® Compared
+### SOC 1® and SOC 2® Compared {/* #soc-1-and-soc-2-compared */}
 
 | Dimension | SOC 1® | SOC 2® |
 |---|---|---|
@@ -158,7 +162,7 @@ A Type 1 report omits the operating effectiveness opinion and the tests of opera
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Takeaway |
 |---|---|
@@ -171,7 +175,7 @@ A Type 1 report omits the operating effectiveness opinion and the tests of opera
 
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 **1.** **Illini Entertainment** relies on a SOC 1® Type 2 report from its payroll provider. The report lists a CUEC requiring user entities to review and approve payroll exception reports weekly. What should Illini Entertainment's external auditor do?
 

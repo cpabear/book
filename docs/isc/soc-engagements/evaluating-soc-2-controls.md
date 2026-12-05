@@ -1,3 +1,7 @@
+---
+uid: isc-evaluating-soc-2-controls
+---
+
 # Evaluating SOC 2® Controls
 
 A SOC 2® report is only as good as the service auditor's judgment about each control in it. For every control the service auditor asks two questions: would the control, working as described, meet the Trust Services criterion it addresses, and did it actually work that way all period? A wrong answer misleads every customer who reads the report. Calling a missing control a "deviation" understates the problem, and treating one late ticket as a failed control overstates it.
@@ -15,7 +19,7 @@ This chapter sets out the framework once: design versus operation, investigating
 
 ---
 
-## The Engagement: Polar Inc.
+## The Engagement: Polar Inc. {/* #the-engagement-polar-inc */}
 
 **Polar Inc.** sells Polar Ledger, a cloud accounting platform that 1,850 small and midsize businesses use to keep their books, import bank activity, run payroll, and produce financial reports, so it holds confidential business data and personal information about its customers' employees. Its SOC 2® Type 2 report from **Honeycomb & Hollow LLP** for calendar year 2025 covered all five categories. The platform runs in two data centers operated by **Kingfisher Industries**, which Polar Inc. presents under the carve-out method. ([The System Description](./the-system-description.md#case-polar-incs-draft-soc-2-description) follows Polar Inc.'s next examination, for 2026, which covers only security and availability.)
 
@@ -32,25 +36,25 @@ What each criterion covers is explained with its category: [processing integrity
 
 ---
 
-## Design and Operation
+## Design and Operation {/* #design-and-operation */}
 
 Every control gets the same two questions, in order. The first is about the control as designed and built; the second is about what actually happened during the period.
 
-### Suitability of Design
+### Suitability of Design {/* #suitability-of-design */}
 
 Design asks: if the control were performed perfectly, by the right person or system, every time, would that be enough? Precisely, a control is suitably designed if, operating as described, it would provide **reasonable assurance that the service commitments and system requirements are achieved based on the applicable Trust Services Criteria**, assuming that the complementary user entity and subservice organization controls (CUECs and CSOCs) in the description are performed. The service auditor identifies the risks to each commitment, links them to the controls meant to address them, and asks whether those controls would prevent the failure, or detect and correct it, in time. The evidence is inquiry, inspection of policies and settings, and a walkthrough confirming that the control is in place.
 
 A **design deficiency** exists when a control needed to meet a criterion is missing, or when an existing control would not provide that assurance even if it operated exactly as described. If Polar Inc.'s only control over removing access were a monthly review of user lists, no amount of care could remove a departed employee's access within 24 hours: a design deficiency for CC6.2.
 
-### Operating Effectiveness
+### Operating Effectiveness {/* #operating-effectiveness */}
 
 Operation asks whether the control actually worked as described, for every instance, throughout the period. The service auditor tests how the control was applied, how consistently, and by whom or by what means, always combining inquiry with inspection, observation, or reperformance. An **operating deviation** (the standards simply say "deviation") is an instance in which a suitably designed control did not operate as designed: it was skipped, performed late or by someone without the required authority, or, for an automated control, turned off or changed. A control with no evidence that it was performed counts as a deviation. If Polar Inc.'s identity system, which disables accounts automatically within 24 hours of a termination, missed 3 accounts during the year, the design is fine and the 3 misses are deviations.
 
-### Type 1 and Type 2 Engagements
+### Type 1 and Type 2 Engagements {/* #type-1-and-type-2-engagements */}
 
 A **Type 1** report covers design and implementation **as of a date**. It has no tests of operation and so no operating deviations, but a design deficiency goes straight to the design opinion. A **Type 2** report covers a **period** and adds operating effectiveness. There, a design deficiency affects both parts of the opinion for its criterion, because a control that could not meet the criterion even when performed perfectly cannot have operated effectively to meet it.
 
-### Telling Them Apart
+### Telling Them Apart {/* #telling-them-apart */}
 
 :::tip[Exam Tip]
 
@@ -71,29 +75,29 @@ The cause of a finding can move it from one row to another. When several deviati
 
 ---
 
-## Investigating Deviations
+## Investigating Deviations {/* #investigating-deviations */}
 
 AT-C section 320 sets out the steps, and the SOC 2® guide applies the same approach. The service auditor investigates the **nature and cause** of every deviation and then decides whether the deviations are within the expected rate and acceptable (the control **operated effectively**), whether **more testing** of the control or of other controls is needed, or whether the control **did not operate effectively**. A deviation caused by fraud by service organization personnel also sends the service auditor back to reassess the risks that the description is misstated and that controls were not suitably designed or did not operate effectively. Four questions guide the investigation.
 
-### Nature and Cause
+### Nature and Cause {/* #nature-and-cause */}
 
 What exactly went wrong, and why? A review done two days late differs from one never done. The cause might be human error, an absence with no backup assigned, a system change, or deliberate circumvention. Management's explanation is itself evidence to corroborate: if a manager says a file was kept on purpose, the service auditor inspects the document that authorized it.
 
-### Isolated or Systematic
+### Isolated or Systematic {/* #isolated-or-systematic */}
 
 An **isolated** deviation has a one-time cause, such as a ticket closed by mistake; extending the sample and finding nothing more helps confirm it. A **systematic** deviation has a cause that affects every item it touches, such as a broken interface. More sampling adds little, so the service auditor identifies every affected item instead. Deviations that cluster in one month, location, or employee point to a systematic cause.
 
-### Other Controls That Address the Criterion
+### Other Controls That Address the Criterion {/* #other-controls-that-address-the-criterion */}
 
 A **redundant** control independently addresses the same risk; a **compensating** control makes up for a weakness in another. Either counts only if it is in the description, was tested and operated effectively, and addresses the risk **in time to meet the commitment**. A quarterly access review does not make up for a failure to remove access within 24 hours.
 
-### Is the Criterion Still Met?
+### Is the Criterion Still Met? {/* #is-the-criterion-still-met */}
 
 The conclusion that drives the opinion is reached for the criterion as a whole, considering every control that addresses it. The service auditor weighs the deviation rate against the tolerable rate along with qualitative factors: whether privileged access or sensitive data was involved, how long the failure lasted, whether it was intentional, and whether a commitment actually failed. Whether harm occurred is not the test.
 
 ---
 
-## Tolerable Deviations and Sample Sizes
+## Tolerable Deviations and Sample Sizes {/* #tolerable-deviations-and-sample-sizes */}
 
 The **tolerable rate of deviation** is the highest rate at which a control can fail and still be considered effective. The service auditor sets it, and the rate it expects (usually none), before testing; with how often the control operates, those choices set the sample size. A lower tolerable rate, a higher expected rate, or a more frequent control means a larger sample. Firms set sizes in their own methodologies. Honeycomb & Hollow's is typical:
 
@@ -111,11 +115,11 @@ In plain terms, these sizes are built around tolerating about 1 failure in 10. I
 
 ---
 
-## From Test Result to Report
+## From Test Result to Report {/* #from-test-result-to-report */}
 
 A Type 2 SOC 2® report usually presents the service auditor's tests of controls and results in its fourth section, next to the criteria and controls. [Reporting on SOC Engagements](./reporting-on-soc-engagements.md#preparing-test-results-for-a-soc-2-report) shows the layout.
 
-### Writing the Test Result
+### Writing the Test Result {/* #writing-the-test-result */}
 
 Each entry gives the criterion, the control as stated in the description, the test performed, and the results. The test description says what the service auditor did (inquiry, inspection, observation, or reperformance) and whether it covered all items or a selection, with the number tested. With no deviations, the result reads "No exceptions noted." With deviations, the result must state (AT-C 320 sets this out, and the SOC 2® guide applies it):
 
@@ -125,11 +129,11 @@ Each entry gives the criterion, the control as stated in the description, the te
 
 It also helps users to give the **cause**, where the service auditor has identified it. Write facts, in the service auditor's voice. "Minor exception noted" minimizes the deviation and gives no count, "isolated and not significant" puts a conclusion where only facts belong, and "management has since corrected the issue" is management's claim, which does not change what happened during the period. Case 2 shows a result written properly.
 
-### Management's Response
+### Management's Response {/* #managements-response */}
 
 Management's explanations and fixes are its own statements, so they do not go in the results. If included in the report, they go in a separate section of other information provided by the service organization, usually the fifth. The service auditor reads it for material inconsistencies with the description and results, and asks management to correct any, but does not cover it in the opinion.
 
-### When the Opinion Is Modified
+### When the Opinion Is Modified {/* #when-the-opinion-is-modified */}
 
 Many unmodified Type 2 reports list exceptions. The opinion is modified only when, considering all the controls that address it, a **criterion is not met**:
 
@@ -141,7 +145,7 @@ A paragraph before the opinion explains the modification, and the opinion reads 
 
 ---
 
-## Case 1: Processing Integrity
+## Case 1: Processing Integrity {/* #case-1-processing-integrity */}
 
 The bank feed import control addresses PI1.2, which covers the completeness and accuracy of system inputs.
 
@@ -161,7 +165,7 @@ The bank feed import control addresses PI1.2, which covers the completeness and 
 
 ---
 
-## Case 2: Availability
+## Case 2: Availability {/* #case-2-availability */}
 
 Two of Polar Inc.'s controls address A1.3, which requires the entity to test its recovery plan procedures: a quarterly restore test and an annual disaster recovery exercise.
 
@@ -190,7 +194,7 @@ The result gives the number tested (all 4 quarters), the number and nature of th
 
 ---
 
-## Case 3: Security
+## Case 3: Security {/* #case-3-security */}
 
 The requirement that departing users lose access within 24 hours is tested against CC6.2, which requires credentials to be removed when access is no longer authorized.
 
@@ -218,7 +222,7 @@ The opinion on operating effectiveness is qualified for CC6.2; the design opinio
 
 ---
 
-## Case 4: Confidentiality and Privacy
+## Case 4: Confidentiality and Privacy {/* #case-4-confidentiality-and-privacy */}
 
 Polar Inc.'s commitment to delete customer data after a contract ends is tested against two criteria at once: C1.2 (disposing of confidential information) and P4.3 (securely disposing of personal information).
 
@@ -244,7 +248,7 @@ The legal holds are not exceptions, and the test description already says hold n
 
 ---
 
-## Summary Decision Table
+## Summary Decision Table {/* #summary-decision-table */}
 
 | What the Evidence Shows | Classification | Criterion Met? | Report Effect |
 |---|---|---|---|
@@ -257,7 +261,7 @@ The legal holds are not exceptions, and the test description already says hold n
 
 ---
 
-## Common Traps
+## Common Traps {/* #common-traps */}
 
 - **"No exceptions noted" does not mean the criterion is met.** Testing the controls that exist cannot reveal one that does not, as Case 1 shows.
 - **Fixing a problem does not erase it.** A deviation during the period stays in the results even if fixed before the report date, and a design gap closed in October still leaves the months before it. Remediation belongs in management's response.
@@ -269,7 +273,7 @@ The legal holds are not exceptions, and the test description already says hold n
 
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 1. In Polar Inc.'s Type 2 examination, classify each finding as a design deficiency, an operating deviation, or neither. (a) Polar Inc. requires backups to be encrypted (CC6.1), but encryption was turned off for 6 weeks during a backup tool upgrade. (b) The vulnerability scanning procedure (CC7.1) covers Polar Inc.'s servers but not the container images the platform runs on. (c) A customer never removed its departed bookkeeper's access to the platform; the description lists removing customers' own users as a CUEC.
 

@@ -1,12 +1,16 @@
+---
+uid: reg-agency
+---
+
 # Agency
 
-## Introduction
+## Introduction {/* #introduction */}
 
 Businesses act through people. A corporation signs contracts through its officers, a partnership through its partners, and a sole proprietor through employees. **Agency** is the body of law that decides when one person's acts bind another. An agency relationship exists when one party, the **principal**, authorizes another, the **agent**, to act on the principal's behalf and subject to the principal's control. On the exam, agency questions usually ask whether an agent had authority, who is liable to a third party, or what duties the parties owe each other. This chapter takes those questions in order, then covers independent contractors and how an agency ends.
 
 ---
 
-## Formation of an Agency
+## Formation of an Agency {/* #formation-of-an-agency */}
 
 Most agencies are created by **agreement**, which may be oral or written. No consideration is required, so a friend who agrees to run an errand for free can be an agent. The principal must have legal capacity to enter the contracts the agent will make, but the agent need not: a minor can serve as an agent.
 
@@ -20,11 +24,11 @@ An agency agreement generally does not need to be in writing. The exception is t
 
 ---
 
-## Types of Authority
+## Types of Authority {/* #types-of-authority */}
 
 A principal is bound by an agent's contract only if the agent acted with authority. There are three kinds.
 
-### Actual Authority
+### Actual Authority {/* #actual-authority */}
 
 **Actual authority** is the authority the principal actually gives the agent.
 
@@ -33,13 +37,13 @@ A principal is bound by an agent's contract only if the agent acted with authori
 | **Express** | Stated in words, orally or in writing | Polar Co.'s board authorizes its CEO to sign contracts up to \$500,000 |
 | **Implied** | Reasonably necessary to carry out the express authority, based on custom or the agent's position | The CEO's authority to hire the staff needed to perform an authorized contract |
 
-### Apparent Authority
+### Apparent Authority {/* #apparent-authority */}
 
 **Apparent authority** arises when the principal's words or conduct lead a **reasonable third party** to believe the agent has authority, even though the agent has none. The belief must come from the principal. An agent's own claims of authority never create apparent authority.
 
 > **Example:** Kodiak Inc. has always let its sales manager sign contracts with vendors. It secretly revokes that authority but does not tell the vendors. When the sales manager signs a new contract, Kodiak Inc. is bound, because the vendor reasonably relied on the authority Kodiak Inc. appeared to give.
 
-### Ratification
+### Ratification {/* #ratification */}
 
 A principal can ratify an unauthorized act, which binds the principal as if the act had been authorized from the start. Ratification requires that:
 
@@ -52,9 +56,9 @@ Ratification may be express or implied from conduct, such as accepting the benef
 
 ---
 
-## Duties Between Principal and Agent
+## Duties Between Principal and Agent {/* #duties-between-principal-and-agent */}
 
-### The Agent's Duties
+### The Agent's Duties {/* #the-agents-duties */}
 
 An agent is a **fiduciary** of the principal and owes these duties:
 
@@ -68,7 +72,7 @@ An agent is a **fiduciary** of the principal and owes these duties:
 
 > **Example:** Grizzly Partners hires an agent to buy a commercial building. The agent learns that the seller will accept far less than the price Grizzly authorized. The duty of **notification** requires the agent to tell Grizzly, and the duty of **loyalty** forbids the agent from buying at the lower price and pocketing the difference.
 
-### The Principal's Duties
+### The Principal's Duties {/* #the-principals-duties */}
 
 | Duty | Description |
 |---|---|
@@ -79,9 +83,9 @@ An agent is a **fiduciary** of the principal and owes these duties:
 
 ---
 
-## Liability to Third Parties
+## Liability to Third Parties {/* #liability-to-third-parties */}
 
-### Contracts
+### Contracts {/* #contracts */}
 
 Who is liable on a contract the agent signs depends on what the third party knew about the principal.
 
@@ -97,7 +101,7 @@ An agent who signs a contract without any authority, actual or apparent, is pers
 
 > **Example:** Honey Security authorizes an agent to lease office space without revealing that Honey Security is the real tenant. The landlord believes the agent is leasing for himself. Honey Security is an **undisclosed principal**, so both Honey Security and the agent are liable on the lease, and the landlord may elect which one to pursue.
 
-### Torts
+### Torts {/* #torts */}
 
 A principal is liable for the **torts** of an **employee** committed within the **scope of employment** under the doctrine of **respondeat superior** (vicarious liability). Courts look at whether the act was the kind the employee was hired to do, whether it happened substantially within working hours and places, and whether it was meant, at least in part, to serve the employer. A minor side trip on the job (a **detour**) stays within the scope of employment, but a substantial departure for purely personal reasons (a **frolic**) does not. The employer is liable even if it told the employee not to act that way. The employee remains personally liable too. An employer is generally not liable for an employee's crimes unless it authorized or took part in them.
 
@@ -105,7 +109,7 @@ A principal is liable for the **torts** of an **employee** committed within the 
 
 ---
 
-## Employees and Independent Contractors
+## Employees and Independent Contractors {/* #employees-and-independent-contractors */}
 
 Respondeat superior generally applies only to employees, so the line between an **employee** and an **independent contractor** matters. The central question is **control**: an employer controls how an employee does the work, while a client controls only the result an independent contractor delivers.
 
@@ -124,19 +128,19 @@ A principal is generally **not** liable for an independent contractor's torts. T
 
 ---
 
-## Termination of an Agency
+## Termination of an Agency {/* #termination-of-an-agency */}
 
-### By the Parties
+### By the Parties {/* #by-the-parties */}
 
 An agency ends by **mutual agreement**, by **expiration** of its term, or when its **purpose is accomplished**. Either party may also end it unilaterally: the principal by **revocation**, or the agent by **renunciation**. A party always has the **power** to end the agency this way, but may not have the **right**. If ending it breaches a contract, the party who ended it owes damages.
 
-### By Operation of Law
+### By Operation of Law {/* #by-operation-of-law */}
 
 An agency ends automatically on the **death** or **incapacity** of either party, the **bankruptcy** of the principal, the **destruction** of the subject matter, or a change in law that makes the agency **illegal**.
 
 An **agency coupled with an interest**, in which the agent holds a property interest in the subject matter (for example, a lender authorized to sell the collateral), is the exception. The principal cannot revoke it, and it survives the principal's death or incapacity.
 
-### Notice to Third Parties
+### Notice to Third Parties {/* #notice-to-third-parties */}
 
 When an agency is ended by act of the parties, the agent's **apparent authority** continues until third parties learn of the termination. To cut it off, the principal must give:
 
@@ -153,7 +157,7 @@ When a fact pattern says the principal "revoked" an agent's authority, check whe
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Rule |
 |---|---|

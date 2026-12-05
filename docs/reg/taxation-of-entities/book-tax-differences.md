@@ -1,12 +1,16 @@
+---
+uid: reg-book-tax-differences
+---
+
 # Book-Tax Differences
 
-## Introduction
+## Introduction {/* #introduction */}
 
 A corporation keeps two sets of numbers. Its books follow **GAAP**, which aims to measure economic performance, while its tax return follows the **Internal Revenue Code**, which serves other goals, such as raising revenue and encouraging investment. The gap between **book income** and **taxable income** is reconciled on **Schedule M-1** or **Schedule M-3** of Form 1120. The REG blueprint asks you to classify each difference as **permanent** or **temporary**, compute the adjustments, and find them by reviewing a trial balance. This chapter explains the two kinds of differences, walks through the M-1 and M-3 formats, and finishes with a checklist for reviewing a trial balance and the traps the exam likes to set.
 
 ---
 
-## Schedule M-1 or Schedule M-3?
+## Schedule M-1 or Schedule M-3? {/* #schedule-m-1-or-schedule-m-3 */}
 
 | Schedule | Who Files It |
 |---|---|
@@ -17,7 +21,7 @@ A corporation with both total receipts and total assets under \$250,000 does not
 
 ---
 
-## Permanent Differences
+## Permanent Differences {/* #permanent-differences */}
 
 A **permanent difference** is an item that is counted for book purposes but never for tax purposes, or the reverse. It never reverses. Permanent differences change the corporation's effective tax rate, but they do **not** create deferred tax assets or liabilities.
 
@@ -41,7 +45,7 @@ The **dividends-received deduction** is also a permanent difference. Because it 
 
 ---
 
-## Temporary Differences
+## Temporary Differences {/* #temporary-differences */}
 
 A **temporary difference** arises when an item is recognized in **different years** for book and tax purposes. Over time, it reverses. Temporary differences create **deferred tax liabilities** (when taxable income is lower now and will be higher later) or **deferred tax assets** (when taxable income is higher now and will be lower later).
 
@@ -70,7 +74,7 @@ When tax depreciation runs **ahead** of book depreciation, taxable income is low
 
 ---
 
-## Schedule M-1 Format
+## Schedule M-1 Format {/* #schedule-m-1-format */}
 
 Schedule M-1 starts with net income per books and arrives at taxable income before the NOL deduction and special deductions:
 
@@ -84,7 +88,7 @@ $$\text{Taxable Income} = \text{Book Income} + \text{Additions} - \text{Subtract
 | **Subtract** | Income on the books **not taxable** | Tax-exempt interest, life insurance proceeds |
 | **Subtract** | Deductions on the return **not on the books** | Tax depreciation in excess of book depreciation |
 
-### Walkthrough Example
+### Walkthrough Example {/* #walkthrough-example */}
 
 > **Polar Co.** reports the following for 2026:
 >
@@ -117,7 +121,7 @@ Schedule M-1 starts with net income per books **after** federal income tax, so f
 
 ---
 
-## Schedule M-3 Format
+## Schedule M-3 Format {/* #schedule-m-3-format */}
 
 Schedule M-3 reconciles each line item using four columns:
 
@@ -134,7 +138,7 @@ Column (a) + Column (b) + Column (c) = Column (d).
 
 ---
 
-## Reviewing a Trial Balance for Book-Tax Differences
+## Reviewing a Trial Balance for Book-Tax Differences {/* #reviewing-a-trial-balance-for-book-tax-differences */}
 
 When you review an adjusted trial balance, certain accounts should prompt you to look for a difference:
 
@@ -158,7 +162,7 @@ When you review an adjusted trial balance, certain accounts should prompt you to
 
 ---
 
-## Common Exam Traps
+## Common Exam Traps {/* #common-exam-traps */}
 
 1. **Federal income tax expense** is always a permanent difference. Add it back when the starting point is after-tax book income.
 2. **State income tax** is deductible for federal purposes. It is not a book-tax difference (unlike federal income tax).
@@ -170,7 +174,7 @@ When you review an adjusted trial balance, certain accounts should prompt you to
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Concept | Key Rule |
 |---|---|

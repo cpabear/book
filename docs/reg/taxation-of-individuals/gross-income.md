@@ -1,3 +1,7 @@
+---
+uid: reg-gross-income
+---
+
 # Gross Income
 
 Gross income is where every individual return begins. IRC §61 defines it as "all income from whatever source derived," so the working rule is simple: an increase in wealth is taxable unless a specific provision excludes it. That is why the exam's gross income questions are mostly about the exceptions.
@@ -6,7 +10,7 @@ This chapter starts with who must file, then works through the inclusions the ex
 
 ---
 
-## Who Must File
+## Who Must File {/* #who-must-file */}
 
 An individual generally must file a return when gross income reaches the standard deduction for his or her filing status, including the additional amount for age 65 or older (but not the additional amount for blindness). Because the standard deduction is indexed, so are these thresholds. Three special cases are worth remembering:
 
@@ -18,9 +22,9 @@ A taxpayer below the threshold should still file to recover withheld tax or to c
 
 ---
 
-## Compensation for Services
+## Compensation for Services {/* #compensation-for-services */}
 
-### Wages, Salaries, Bonuses, and Tips
+### Wages, Salaries, Bonuses, and Tips {/* #wages-salaries-bonuses-and-tips */}
 
 All compensation for services is gross income, whether it is paid in cash, in property, or in digital assets (valued at fair market value). Tips are included, and an employee who receives \$20 or more of cash tips in a month must report them to the employer. Overtime pay is wages like any other pay.
 
@@ -28,7 +32,7 @@ The deductions for qualified tips and qualified overtime that apply for 2025 thr
 
 > **Example:** Polar Co. pays its controller a \$120,000 salary and also pays for a \$5,000 country club membership that the controller uses for personal recreation. The controller's gross income is \$125,000.
 
-### Fringe Benefits
+### Fringe Benefits {/* #fringe-benefits */}
 
 A fringe benefit is taxable compensation unless a specific section excludes it. The exclusions the exam uses most are:
 
@@ -45,23 +49,23 @@ A fringe benefit is taxable compensation unless a specific section excludes it. 
 
 OBBBA also permanently ended two exclusions. Bicycle commuting reimbursements are now taxable, and so are moving expense reimbursements, except for members of the Armed Forces and certain intelligence-community employees.
 
-### Guaranteed Payments From a Partnership
+### Guaranteed Payments From a Partnership {/* #guaranteed-payments-from-a-partnership */}
 
 A **guaranteed payment** is a partnership's payment to a partner for services or for the use of capital, fixed without regard to partnership income. It is ordinary income to the partner, reported on Schedule E, whether or not the partnership has income for the year, and a guaranteed payment for services is subject to self-employment tax. See [Pass-Through Entity Reporting](./pass-through-entity-reporting.md).
 
 ---
 
-## Investment Income
+## Investment Income {/* #investment-income */}
 
-### Interest
+### Interest {/* #interest */}
 
 Interest on bank accounts, certificates of deposit, corporate bonds, and U.S. Treasury obligations is taxable. Interest on **state and local (municipal) bonds** is excluded under §103, although interest on private activity bonds can be an AMT preference. Treasury interest runs the other way at the state level: it is taxable federally but exempt from state income tax.
 
-### Dividends
+### Dividends {/* #dividends */}
 
 **Qualified dividends** are taxed at the long-term capital gain rates of 0%, 15%, or 20%. To qualify, the dividend must come from a U.S. corporation (or a qualifying foreign corporation), and the shareholder must have held the stock for more than 60 days during the 121-day period that begins 60 days before the ex-dividend date. Other dividends are taxed at ordinary rates.
 
-### Rents
+### Rents {/* #rents */}
 
 Rental income is included in gross income and reduced by rental expenses such as mortgage interest, property taxes, insurance, repairs, and depreciation. A net rental loss is generally passive.
 
@@ -69,7 +73,7 @@ Rental income is included in gross income and reduced by rental expenses such as
 
 ---
 
-## Retirement Income and Social Security
+## Retirement Income and Social Security {/* #retirement-income-and-social-security */}
 
 Distributions from a traditional IRA, a 401(k), or a pension are ordinary income, except for any part that returns the taxpayer's after-tax contributions (basis). A **qualified Roth distribution** (the account has been open at least 5 years and the owner is 59½ or older, disabled, or deceased, or, for a Roth IRA, uses up to \$10,000 for a first-time home purchase) is entirely tax free. A distribution before age 59½ generally also carries a 10% additional tax, with exceptions for death, disability, and a series of substantially equal periodic payments, among others. A rollover completed within 60 days is not taxable.
 
@@ -85,7 +89,7 @@ An MFS filer who lived with his or her spouse at any time during the year has a 
 
 ---
 
-## Other Common Inclusions
+## Other Common Inclusions {/* #other-common-inclusions */}
 
 **Alimony** received under a divorce or separation instrument executed before 2019 is income; under a later instrument it is not. See [Adjustments and Deductions](./adjustments-and-deductions.md) for the full rules.
 
@@ -105,7 +109,7 @@ An MFS filer who lived with his or her spouse at any time during the year has a 
 
 ---
 
-## Digital Assets
+## Digital Assets {/* #digital-assets */}
 
 The 2027 REG blueprint names digital assets in its capital gain task. The IRS treats a **digital asset** (convertible virtual currency such as bitcoin, a stablecoin, or a non-fungible token) as **property**, not currency. That one rule explains most of the results.
 
@@ -119,7 +123,7 @@ The 2027 REG blueprint names digital assets in its capital gain task. The IRS tr
 
 ---
 
-## Capital Gains, Gifts, and Inherited Property
+## Capital Gains, Gifts, and Inherited Property {/* #capital-gains-gifts-and-inherited-property */}
 
 Gains from selling stocks, bonds, digital assets, and other investments are included in gross income. Each gain is classified as **long-term** if the asset was held more than one year and **short-term** otherwise, and the classification drives the netting process and the tax rate. How the taxpayer acquired the asset can change both basis and holding period:
 
@@ -132,7 +136,7 @@ See [Determination of Basis](../property-transactions/determination-of-basis.md)
 
 ---
 
-## Major Exclusions
+## Major Exclusions {/* #major-exclusions */}
 
 | Item | Rule |
 |---|---|
@@ -149,9 +153,9 @@ For **529 plans**, OBBBA broadened what counts as a qualified expense. Since Jul
 
 ---
 
-## Timing and Attribution Rules
+## Timing and Attribution Rules {/* #timing-and-attribution-rules */}
 
-### Constructive Receipt
+### Constructive Receipt {/* #constructive-receipt */}
 
 Income is taxable when it is credited to the taxpayer's account, set apart, or otherwise made available without substantial restriction, even if the taxpayer has not physically received it. A taxpayer cannot defer income by declining to pick it up.
 
@@ -161,17 +165,17 @@ A year-end bonus check that is available for pickup on December 30 is taxable th
 
 :::
 
-### Assignment of Income
+### Assignment of Income {/* #assignment-of-income */}
 
 Income is taxed to the person who **earns** it. In *Lucas v. Earl* (1930), the Supreme Court described this as taxing the fruit to the tree that grew it. A taxpayer cannot shift income by directing that it be paid to someone else.
 
 > **Example:** Salmon Entertainment's lead performer directs that \$50,000 of her concert fees be paid directly to her brother. She still includes the \$50,000 in her own gross income.
 
-### Community Property
+### Community Property {/* #community-property */}
 
 In the community property states (Arizona, California, Idaho, Louisiana, Nevada, New Mexico, Texas, Washington, and Wisconsin), income earned during the marriage generally belongs half to each spouse. Spouses who file separately each report half of the community income.
 
-### The Tax Benefit Rule
+### The Tax Benefit Rule {/* #the-tax-benefit-rule */}
 
 Under §111, recovering an amount that was deducted in an earlier year is income only to the extent the earlier deduction **reduced tax**. The exam usually tests this with a **state income tax refund**.
 
@@ -184,7 +188,7 @@ The SALT cap adds one more step. Tax paid above the cap was never deducted, so t
 
 ---
 
-## Income in the Year of Death
+## Income in the Year of Death {/* #income-in-the-year-of-death */}
 
 When a taxpayer dies, a **final Form 1040** covers the period from January 1 through the date of death. For a cash-method taxpayer, it includes only income actually or constructively received before death. Income the decedent had earned but not yet received, such as a final paycheck, accrued interest, or an IRA balance, is **income in respect of a decedent (IRD)**. IRD is taxed to whoever receives it (the estate or an heir), keeps the character it would have had to the decedent, and gets no step-up in basis. A surviving spouse may still file a joint return for the year of death.
 
@@ -192,7 +196,7 @@ When a taxpayer dies, a **final Form 1040** covers the period from January 1 thr
 
 ---
 
-## Income From Pass-Through Entities
+## Income From Pass-Through Entities {/* #income-from-pass-through-entities */}
 
 Owners of S corporations, partnerships, and LLCs taxed as partnerships report their share of the entity's income whether or not any cash is distributed, and each item keeps its character (ordinary income, capital gain, tax-exempt interest) on the owner's return.
 
@@ -202,7 +206,7 @@ See [Pass-Through Entity Reporting](./pass-through-entity-reporting.md) for how 
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Concept | Key Rule |
 |---|---|

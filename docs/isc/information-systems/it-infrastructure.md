@@ -1,3 +1,7 @@
+---
+uid: isc-it-infrastructure
+---
+
 # IT Infrastructure
 
 Every financial transaction a company records passes through hardware, software, and networks before it reaches the general ledger. That technology is the entity's **IT infrastructure**, and a CPA cannot judge a control without first knowing where it sits in that infrastructure. More and more of it now lives in the cloud, which changes who runs each layer and who is responsible for its controls.
@@ -6,11 +10,11 @@ This chapter starts with the basic building blocks of IT architecture, then turn
 
 ---
 
-## Key Components of IT Architecture
+## Key Components of IT Architecture {/* #key-components-of-it-architecture */}
 
 **IT architecture** is the overall design of an organization's technology environment: what components exist, how they connect, and how information moves among them. The blueprint highlights four components: operating systems, servers, network infrastructure, and end-user devices.
 
-### Operating Systems
+### Operating Systems {/* #operating-systems */}
 
 An **operating system (OS)** is the software that manages a computer's hardware and provides services to the applications running on it. Windows, macOS, and Linux run most desktops and servers; iOS and Android run most mobile devices.
 
@@ -18,7 +22,7 @@ The operating system matters to an auditor because so many controls live there. 
 
 **Example:** **Bear Co.** runs its accounting software on a Windows server. In evaluating that environment, the auditor would ask whether the server is patched, whether user accounts follow least privilege, and whether audit logging is turned on.
 
-### Servers
+### Servers {/* #servers */}
 
 A **server** is a computer, or a program, that provides data or services to other computers (clients) over a network. A server can be a physical machine in the company's own data center or a **virtual machine**: software that behaves like a separate computer, many of which can run on one physical host under a layer of software called a **hypervisor**.
 
@@ -30,7 +34,7 @@ A **server** is a computer, or a program, that provides data or services to othe
 | **File server** | Provides central storage for documents | Stores financial reports and workpapers |
 | **Mail server** | Sends, receives, and stores email | Handles company email, including sensitive correspondence |
 
-### Network Infrastructure
+### Network Infrastructure {/* #network-infrastructure */}
 
 **Network infrastructure** is the hardware and software that lets devices communicate. The main pieces are:
 
@@ -42,19 +46,19 @@ A **server** is a computer, or a program, that provides data or services to othe
 
 You will not be asked to configure any of these, but you should know what each one does for control purposes. A firewall, for example, is a key preventive control: if **Polar Inc.**'s firewall is misconfigured, outsiders may reach its financial systems directly.
 
-### End-User Devices
+### End-User Devices {/* #end-user-devices */}
 
 **End-user devices** are the desktops, laptops, tablets, and phones that employees use to reach the organization's systems. They are a frequent **entry point** for attacks (a phishing email opened on a laptop) and a frequent **exit point** for data (a lost phone, files copied to a personal account). Typical controls include device encryption, mobile device management (MDM) software, endpoint detection and response (EDR) tools, automatic screen locking, remote wipe, and an acceptable use policy. The [Mitigation](../security/mitigation.md) chapter covers these controls in more depth.
 
 ---
 
-## Cloud Computing
+## Cloud Computing {/* #cloud-computing */}
 
 **Cloud computing** delivers computing resources (processing power, storage, databases, networking, and software) over the internet, on demand, with the customer typically paying for what it uses. Instead of buying and running its own data center, an organization rents these resources from a **cloud service provider (CSP)** such as Amazon Web Services, Microsoft Azure, or Google Cloud. Resources are pooled across many customers and can be scaled up or down quickly. NIST's widely used definition sums these features up as five essential characteristics: on-demand self-service, broad network access, resource pooling, rapid elasticity, and measured service (pay for what you use).
 
 For a CPA, the key consequence is that some controls move from the organization to the provider. Which controls move depends on the service model the organization buys.
 
-### Cloud Service Models
+### Cloud Service Models {/* #cloud-service-models */}
 
 The three service models differ in how much of the technology stack the provider runs. Think of them as steps away from running everything yourself on premises:
 
@@ -70,7 +74,7 @@ Scenario questions often ask which model is being used. Ask **who manages what**
 
 :::
 
-### Cloud Deployment Models
+### Cloud Deployment Models {/* #cloud-deployment-models */}
 
 The **deployment model** describes who shares the cloud environment:
 
@@ -83,7 +87,7 @@ The **deployment model** describes who shares the cloud environment:
 
 **Example:** **Bear Co.** runs its CRM system in the public cloud but keeps its core financial reporting database in a private cloud because the database is subject to stricter regulatory requirements. This hybrid approach balances cost against control.
 
-### The Shared Responsibility Model
+### The Shared Responsibility Model {/* #the-shared-responsibility-model */}
 
 When an organization moves to the cloud, responsibility for controls is divided between the provider and the customer. A common shorthand is that the CSP is responsible for **security of the cloud** (facilities, hardware, and the virtualization layer), while the customer is responsible for **security in the cloud** (its data, its users' access, and how it configures the services it uses). The dividing line moves with the service model:
 
@@ -98,7 +102,7 @@ When an organization moves to the cloud, responsibility for controls is divided 
 
 Two lessons follow. First, moving to the cloud never transfers all of the responsibility: even under SaaS, the customer decides who gets access and how its data is classified. Second, the customer still needs assurance over the controls the provider runs. It usually gets that assurance from the provider's **SOC reports**: a SOC 1® report for controls relevant to financial reporting, or a SOC 2® report for security, availability, and the other Trust Services categories. Those reports list **complementary user entity controls (CUECs)**, which are controls the provider assumes the customer will perform. When evaluating **Kingfisher Industries**' cloud environment, you would read the provider's SOC report and confirm that Kingfisher actually performs the CUECs and every other control that remains its responsibility.
 
-### Role and Responsibilities of the Cloud Service Provider
+### Role and Responsibilities of the Cloud Service Provider {/* #role-and-responsibilities-of-the-cloud-service-provider */}
 
 The CSP's role is to deliver the service it sells, on the terms set out in its contract and service level agreement (SLA). Whatever the model, its responsibilities usually include:
 
@@ -110,7 +114,7 @@ The CSP's role is to deliver the service it sells, on the terms set out in its c
 
 The customer's job is to confirm that the contract assigns these duties clearly and to monitor that the provider meets them.
 
-## COSO Guidance on Cloud Computing Governance
+## COSO Guidance on Cloud Computing Governance {/* #coso-guidance-on-cloud-computing-governance */}
 
 The blueprint asks how the COSO frameworks address cloud computing governance, and the References limit that question to COSO's publication *Enterprise Risk Management for Cloud Computing* (2021). The guidance applies COSO's 2017 enterprise risk management (ERM) framework, *Enterprise Risk Management: Integrating with Strategy and Performance*, to the decision to use cloud services and to the ongoing oversight of those services, working through the framework's five components and 20 principles one by one. It also offers a roadmap for adopting cloud computing and describes the roles and responsibilities involved. Its central message is that outsourcing the technology does not outsource accountability: the board and management remain responsible for governing the entity's use of the cloud, even though the provider operates it.
 
@@ -127,7 +131,7 @@ COSO's guidance organizes questions like these by the five components of the ERM
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Takeaway |
 |---|---|
@@ -140,7 +144,7 @@ COSO's guidance organizes questions like these by the five components of the ERM
 
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 1. **Illini Security** plans to move its financial reporting system to a cloud environment in which the CSP provides the hardware, operating system, and middleware. Illini Security will build and deploy its own application on that platform. Which cloud service model is this?
 

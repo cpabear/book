@@ -1,10 +1,14 @@
+---
+uid: bar-employee-benefit-plans
+---
+
 # Financial Statements of Employee Benefit Plans
 
 A pension plan is a separate legal entity, usually a trust, that holds assets for employees and pays them benefits. It issues its own financial statements, separate from those of the employer that sponsors it. These plan-level statements answer a participant's basic question: are there enough assets to pay the benefits? **ASC 960** covers defined benefit pension plans and **ASC 962** covers defined contribution pension plans. The 2027 BAR blueprint (Area II, Group K) asks you to identify the required statements for each kind of plan, recall the note disclosures, and prepare the two core statements: the **statement of net assets available for benefits** and the **statement of changes in net assets available for benefits**. This chapter explains how the two kinds of plan differ, walks through each statement with an example, and then covers the disclosures.
 
 ---
 
-## Two Kinds of Pension Plan
+## Two Kinds of Pension Plan {/* #two-kinds-of-pension-plan */}
 
 The difference between the two plan types comes down to what is promised and who bears the investment risk.
 
@@ -19,7 +23,7 @@ Keep the plan-level statements separate in your mind from the sponsor's own pens
 
 ---
 
-## Required Financial Statements
+## Required Financial Statements {/* #required-financial-statements */}
 
 Both kinds of plan present two statements:
 
@@ -37,7 +41,7 @@ A defined contribution plan has no benefit obligation to report, because the ben
 
 ---
 
-## Measuring Plan Assets
+## Measuring Plan Assets {/* #measuring-plan-assets */}
 
 Plan investments are reported at **fair value**, and changes in fair value are part of the plan's activity for the year. Fair value measurement follows ASC 820: publicly traded stocks, Treasury securities, and mutual funds with published daily prices are Level 1; corporate bonds priced from observable market inputs are Level 2; real estate partnerships, private equity, and similar holdings valued with unobservable inputs are Level 3. Investments such as hedge funds or collective trusts may be measured at net asset value (NAV) as a practical expedient, and those are not categorized in the hierarchy.
 
@@ -50,11 +54,11 @@ Receivables for contributions owed to the plan at year-end (from the employer or
 
 ---
 
-## Statement of Net Assets Available for Benefits
+## Statement of Net Assets Available for Benefits {/* #statement-of-net-assets-available-for-benefits */}
 
 This statement lists the plan's assets (investments, receivables, and cash) and subtracts its liabilities (such as accrued expenses and amounts owed for investments purchased) to arrive at **net assets available for benefits**. Investments are shown by general type, such as government securities, corporate bonds, common stocks, and mutual funds. The benefit obligation itself is not a liability on this statement.
 
-### Example: Bear Co. Pension Plan (Defined Benefit)
+### Example: Bear Co. Pension Plan (Defined Benefit) {/* #example-bear-co-pension-plan-defined-benefit */}
 
 **Bear Co. Pension Plan: Statement of Net Assets Available for Benefits, December 31, Year 2**
 
@@ -79,7 +83,7 @@ This statement lists the plan's assets (investments, receivables, and cash) and 
 
 ---
 
-## Statement of Changes in Net Assets Available for Benefits
+## Statement of Changes in Net Assets Available for Benefits {/* #statement-of-changes-in-net-assets-available-for-benefits */}
 
 This statement explains why net assets changed during the year. It groups activity into **additions** and **deductions**:
 
@@ -88,7 +92,7 @@ This statement explains why net assets changed during the year. It groups activi
 
 **Net appreciation in fair value** combines the realized gains and losses on investments sold during the year with the unrealized gains and losses on investments still held, and plans generally report it as a single line. Ending net assets always equal beginning net assets plus additions minus deductions.
 
-### Example: Bear Co. Pension Plan (Defined Benefit)
+### Example: Bear Co. Pension Plan (Defined Benefit) {/* #example-bear-co-pension-plan-defined-benefit-1 */}
 
 **Bear Co. Pension Plan: Statement of Changes in Net Assets Available for Benefits, Year Ended December 31, Year 2**
 
@@ -115,11 +119,11 @@ The ending balance agrees with the statement of net assets: \$16,800,000 + \$4,0
 
 ---
 
-## Accumulated Plan Benefits (Defined Benefit Plans Only)
+## Accumulated Plan Benefits (Defined Benefit Plans Only) {/* #accumulated-plan-benefits-defined-benefit-plans-only */}
 
 **Accumulated plan benefits** are the future benefits attributable to employees' service to date, measured at their actuarial present value using assumptions about discount rates, mortality, retirement ages, and turnover. They are reported in three categories: vested benefits of participants currently receiving payments, other vested benefits, and nonvested benefits.
 
-### Example: Statement of Accumulated Plan Benefits
+### Example: Statement of Accumulated Plan Benefits {/* #example-statement-of-accumulated-plan-benefits */}
 
 **Bear Co. Pension Plan: Statement of Accumulated Plan Benefits, December 31, Year 2**
 
@@ -134,7 +138,7 @@ The ending balance agrees with the statement of net assets: \$16,800,000 + \$4,0
 
 Comparing the two amounts at the same date shows the plan's funded status: net assets of \$17,850,000 exceed accumulated plan benefits of \$16,500,000, so the plan is **overfunded** by \$1,350,000. If the obligation were larger, the plan would be underfunded.
 
-### Example: Statement of Changes in Accumulated Plan Benefits
+### Example: Statement of Changes in Accumulated Plan Benefits {/* #example-statement-of-changes-in-accumulated-plan-benefits */}
 
 This statement reconciles the obligation from the beginning of the year to the end. At a minimum, the effects of plan amendments, changes in the nature of the plan (such as a merger), and changes in actuarial assumptions must be shown when significant. The benefits paid here are the same \$2,850,000 shown as a deduction from net assets.
 
@@ -153,7 +157,7 @@ This statement reconciles the obligation from the beginning of the year to the e
 
 ---
 
-## Defined Contribution Plan Example
+## Defined Contribution Plan Example {/* #defined-contribution-plan-example */}
 
 A defined contribution plan presents only the two net asset statements. Its statements look much like a defined benefit plan's, with a few typical differences: participant contributions are often the largest addition, rollovers from other plans appear as an addition, and participant loans appear as notes receivable rather than investments.
 
@@ -199,7 +203,7 @@ A defined contribution plan presents only the two net asset statements. Its stat
 
 ---
 
-## Note Disclosures
+## Note Disclosures {/* #note-disclosures */}
 
 The notes explain the plan to participants and regulators. Most disclosures apply to both kinds of plan:
 
@@ -223,7 +227,7 @@ Two disclosures that older materials list are no longer required: individual inv
 
 ---
 
-## Practice Problem
+## Practice Problem {/* #practice-problem */}
 
 The Grizzly Inc. Pension Plan, a defined benefit plan, reports the following for Year 3. Prepare its statement of changes in net assets available for benefits.
 
@@ -259,7 +263,7 @@ The Grizzly Inc. Pension Plan, a defined benefit plan, reports the following for
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Item | Defined benefit (ASC 960) | Defined contribution (ASC 962) |
 | --- | --- | --- |

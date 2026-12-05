@@ -1,16 +1,20 @@
+---
+uid: aud-uniform-guidance-for-single-audits
+---
+
 # Uniform Guidance for Single Audits
 
 A university or a large nonprofit may receive dozens of federal awards from different agencies. If every agency sent its own auditor, the entity would face a stream of overlapping audits. The **Single Audit Act** solves that problem by requiring one audit of the whole entity that serves every federal agency at once. The audit requirements are set by the Office of Management and Budget (OMB) in the **Uniform Guidance**, 2 CFR Part 200, **Subpart F**. This chapter follows a single audit in the order the auditor works: deciding whether one is required, the layers of standards that apply, the schedule of federal expenditures, choosing major programs, testing compliance and internal control over compliance, and reporting. The blueprint tests when a single audit is required and how major programs are identified (Area II), the testing of federal award transactions (Area III), and the single audit reports (Area IV).
 
 ---
 
-## Legal Background
+## Legal Background {/* #legal-background */}
 
 The Single Audit Act was passed in 1984 and amended in 1996. The Uniform Guidance consolidated several older OMB circulars (including Circular A-133, the former audit circular) into one set of administrative, cost, and audit requirements. OMB revised the Uniform Guidance in 2024. The revised audit requirements in Subpart F apply to **auditee fiscal years beginning on or after October 1, 2024**. The two changes that matter most for the exam are the higher single audit threshold and the new Type A program table, both covered below.
 
 ---
 
-## When Is a Single Audit Required?
+## When Is a Single Audit Required? {/* #when-is-a-single-audit-required */}
 
 Subpart F applies to non-federal entities: states, local governments, Indian tribes, institutions of higher education, and nonprofit organizations. The trigger is the total amount of federal awards the entity **expends** during its fiscal year, not the amount it is awarded or receives, and not the number of programs.
 
@@ -27,7 +31,7 @@ Federal awards include awards received directly from a federal agency and awards
 
 ---
 
-## Layers of Standards
+## Layers of Standards {/* #layers-of-standards */}
 
 A single audit stacks three sets of requirements:
 
@@ -39,7 +43,7 @@ All three apply at the same time. GAAS is the foundation, the Yellow Book sits o
 
 ---
 
-## The Schedule of Expenditures of Federal Awards (SEFA)
+## The Schedule of Expenditures of Federal Awards (SEFA) {/* #the-schedule-of-expenditures-of-federal-awards-sefa */}
 
 The **SEFA** lists every federal award the auditee expended during the period. **The auditee prepares it**, and the auditor audits it. It shows:
 
@@ -56,11 +60,11 @@ The auditor reports on whether the SEFA is fairly stated, in all material respec
 
 ---
 
-## Identifying Major Programs
+## Identifying Major Programs {/* #identifying-major-programs */}
 
 The auditor does not test compliance for every program. Instead, the Uniform Guidance prescribes a **risk-based approach** for choosing the **major programs** that will be tested. It works in four steps.
 
-### Step 1: Classify Programs as Type A or Type B
+### Step 1: Classify Programs as Type A or Type B {/* #step-1-classify-programs-as-type-a-or-type-b */}
 
 **Type A programs** are those whose expenditures exceed the Type A threshold. All other programs are **Type B**. The threshold depends on the auditee's total federal awards expended:
 
@@ -73,7 +77,7 @@ The auditor does not test compliance for every program. Instead, the Uniform Gui
 | Over \$10 billion to \$20 billion | \$30 million |
 | Over \$20 billion | Total expenditures × 0.15% |
 
-### Step 2: Identify Low-Risk Type A Programs
+### Step 2: Identify Low-Risk Type A Programs {/* #step-2-identify-low-risk-type-a-programs */}
 
 A Type A program can be **low risk** only if it was audited as a major program in at least one of the two most recent audit periods and, in the most recent audit period, it had none of the following:
 
@@ -83,11 +87,11 @@ A Type A program can be **low risk** only if it was audited as a major program i
 
 Even when those tests are met, the auditor uses judgment: findings, weak oversight by the federal agency, or changes in personnel or systems can make a program high risk.
 
-### Step 3: Identify High-Risk Type B Programs
+### Step 3: Identify High-Risk Type B Programs {/* #step-3-identify-high-risk-type-b-programs */}
 
 The auditor assesses risk only for Type B programs that exceed **25% of the Type A threshold**; smaller programs are not risk-assessed. The auditor is not required to identify more high-risk Type B programs than **one-fourth of the number of low-risk Type A programs**.
 
-### Step 4: Determine the Major Programs and Check Coverage
+### Step 4: Determine the Major Programs and Check Coverage {/* #step-4-determine-the-major-programs-and-check-coverage */}
 
 At a minimum, the major programs are:
 
@@ -95,7 +99,7 @@ At a minimum, the major programs are:
 2. The high-risk Type B programs identified in Step 3
 3. Any additional programs needed to meet the **percentage-of-coverage rule**: the major programs must cover at least **40%** of total federal awards expended, or **20%** for a **low-risk auditee**
 
-### Worked Example
+### Worked Example {/* #worked-example */}
 
 Grizzly Foundation expends \$20 million of federal awards across 10 programs, and it had a material weakness in last year's single audit, so it is **not** a low-risk auditee.
 
@@ -106,7 +110,7 @@ Grizzly Foundation expends \$20 million of federal awards across 10 programs, an
 
 The auditor therefore audits four major programs.
 
-### Low-Risk Auditees
+### Low-Risk Auditees {/* #low-risk-auditees */}
 
 An auditee qualifies as **low risk**, and so needs only 20% coverage, if it meets all of these conditions for **each of the two preceding audit periods**:
 
@@ -118,7 +122,7 @@ An auditee qualifies as **low risk**, and so needs only 20% coverage, if it meet
 
 ---
 
-## Compliance Requirements and the Compliance Supplement
+## Compliance Requirements and the Compliance Supplement {/* #compliance-requirements-and-the-compliance-supplement */}
 
 For each major program, the auditor tests compliance with the requirements that could have a **direct and material effect** on the program. The **OMB Compliance Supplement**, updated each year, groups these into 12 types:
 
@@ -143,7 +147,7 @@ Not every requirement applies to every program. The Compliance Supplement identi
 
 ---
 
-## Internal Control Over Compliance
+## Internal Control Over Compliance {/* #internal-control-over-compliance */}
 
 Testing compliance is only half of the major program work. For each major program, the auditor must:
 
@@ -160,9 +164,9 @@ Internal control over compliance is a separate subject from internal control ove
 
 ---
 
-## Reporting
+## Reporting {/* #reporting */}
 
-### The Auditor's Reports
+### The Auditor's Reports {/* #the-auditors-reports */}
 
 A single audit produces these auditor's reports:
 
@@ -173,7 +177,7 @@ A single audit produces these auditor's reports:
 | **Report on compliance for each major program** | An opinion for each major program: unmodified, qualified, adverse, or disclaimer |
 | **Report on internal control over compliance** (usually combined with the major program report) | Scope of testing and any significant deficiencies or material weaknesses; no opinion |
 
-### Schedule of Findings and Questioned Costs
+### Schedule of Findings and Questioned Costs {/* #schedule-of-findings-and-questioned-costs */}
 
 The auditor also prepares the **schedule of findings and questioned costs**, which has three parts:
 
@@ -185,11 +189,11 @@ The auditor also prepares the **schedule of findings and questioned costs**, whi
 
 **Example:** Sloth County, a local government, receives a qualified compliance opinion on its federal transit grant because \$85,000 of travel costs were not allowable. The finding gives the program and Assistance Listing Number, the condition (unallowable travel charged to the grant), the criteria (the grant agreement and the federal cost principles), the cause and effect, the \$85,000 of questioned costs, and a recommendation.
 
-### The Auditee's Documents
+### The Auditee's Documents {/* #the-auditees-documents */}
 
 The auditee, not the auditor, prepares the **summary schedule of prior audit findings** (the status of findings from earlier audits) and a **corrective action plan** for each current-year finding. The auditor follows up on prior findings, and if the summary schedule materially misrepresents the status of a prior finding, the auditor reports that as a current-year finding. The full reporting package (financial statements, SEFA, auditor's reports, schedule of findings and questioned costs, summary schedule of prior audit findings, and corrective action plan) is submitted electronically to the **Federal Audit Clearinghouse**, together with the **data collection form (Form SF-SAC)**, which summarizes the audit results. The auditee and the auditor each complete and sign their parts of the form.
 
-### Submission Deadline
+### Submission Deadline {/* #submission-deadline */}
 
 The submission is due by the **earlier of**:
 
@@ -202,7 +206,7 @@ Late submission keeps an auditee from qualifying as low risk and can lead federa
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Point |
 |---|---|

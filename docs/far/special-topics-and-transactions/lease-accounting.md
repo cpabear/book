@@ -1,14 +1,18 @@
+---
+uid: far-lease-accounting
+---
+
 # Lease Accounting
 
 Before Accounting Standards Codification (ASC) 842, a lessee could keep most of its leases off the balance sheet. Today a lessee recognizes almost every lease as an asset and a liability, and the classification question (finance lease or operating lease) decides only how the cost shows up in the income statement. FAR tests lessee accounting: classifying the lease, measuring the lease liability and right-of-use asset, recording the entries, computing lease cost, and handling residual value guarantees, purchase options, and variable payments. Lessor accounting is a BAR topic, covered in the BAR [Leases](../../bar/technical-accounting-combinations-and-reporting/leases.md) chapter.
 
-## What Is a Lease?
+## What Is a Lease? {/* #what-is-a-lease */}
 
 A **lease** is a contract that conveys the right to control the use of an identified asset for a period of time in exchange for consideration. The key question is whether the customer has the **right to control the use** of the asset: it directs how and for what purpose the asset is used, and it obtains substantially all of the asset's economic benefits during the period of use. A contract to have a supplier deliver goods using whatever trucks it chooses is a service, not a lease of the trucks.
 
 ---
 
-## Lease and Non-Lease Components
+## Lease and Non-Lease Components {/* #lease-and-non-lease-components */}
 
 A contract may contain **lease components** (the right to use an asset) and **non-lease components** (services such as maintenance). Costs of the lessor such as property taxes and insurance are not separate components; payments for them are allocated to the lease and non-lease components.
 
@@ -18,7 +22,7 @@ Bear Co. leases office space for \$10,000 per month. The payment includes \$1,50
 
 ---
 
-## Classification: Finance vs. Operating Lease (OWNES)
+## Classification: Finance vs. Operating Lease (OWNES) {/* #classification-finance-vs-operating-lease-ownes */}
 
 A lessee classifies a lease as a **finance lease** if it meets **any one** of the five OWNES criteria. Each criterion asks, in a different way, whether the lessee has effectively bought the asset:
 
@@ -34,15 +38,15 @@ If **none** of the criteria are met, the lease is an **operating lease**. (ASC 8
 
 ---
 
-## Measuring the Lease Liability and ROU Asset
+## Measuring the Lease Liability and ROU Asset {/* #measuring-the-lease-liability-and-rou-asset */}
 
 At the commencement date, the lessee measures the **lease liability** at the present value of the lease payments not yet paid. Three inputs drive the calculation: the lease term, the lease payments, and the discount rate.
 
-### Lease Term
+### Lease Term {/* #lease-term */}
 
 The lease term is the **noncancelable period**, plus periods covered by an **option to extend** that the lessee is reasonably certain to exercise, plus periods covered by an **option to terminate** that the lessee is reasonably certain **not** to exercise.
 
-### Lease Payments
+### Lease Payments {/* #lease-payments */}
 
 Lease payments include:
 
@@ -60,11 +64,11 @@ Three items deserve a closer look, because the exam tests them by name.
 
 **Variable payments.** Payments that vary with an **index or rate**, such as rent adjusted annually for the consumer price index, are included using the index or rate at commencement. Later changes in the index are recognized in expense as they occur; the liability is not remeasured for them alone. Payments based on **usage or performance**, such as rent equal to a percentage of the lessee's sales, are **excluded** from the lease liability entirely and expensed as incurred.
 
-### Discount Rate
+### Discount Rate {/* #discount-rate */}
 
 The lessee uses the rate **implicit in the lease** if it is readily determinable. Otherwise, it uses its **incremental borrowing rate**. A lessee that is not a public business entity may elect, by class of underlying asset, to use a risk-free rate instead.
 
-### The ROU Asset
+### The ROU Asset {/* #the-rou-asset */}
 
 The **ROU asset** starts at the amount of the lease liability, adjusted for three items: add lease payments made at or before commencement and **initial direct costs** (incremental costs of obtaining the lease, such as commissions), and subtract **lease incentives** received.
 
@@ -72,13 +76,13 @@ The first adjustment matters whenever payments are due at the **start** of each 
 
 ---
 
-## Lessee Operating Lease Accounting
+## Lessee Operating Lease Accounting {/* #lessee-operating-lease-accounting */}
 
 Under an operating lease, the lessee recognizes a **single lease cost on a straight-line basis** over the lease term.
 
 Polar Co. leases equipment for 5 years beginning January 1. Annual payments of \$24,000 are due at the **end** of each year, and the incremental borrowing rate is 6%. The equipment has a fair value of \$150,000 and an economic life of 10 years. The lease term is only 50% of the economic life, the PV of the payments (computed below) is about 67% of fair value, and none of the other criteria applies, so this is an operating lease.
 
-### Initial Measurement
+### Initial Measurement {/* #initial-measurement */}
 
 $$
 \text{PV of Lease Payments} = \$24{,}000 \times \frac{1 - (1.06)^{-5}}{0.06} = \$24{,}000 \times 4.21236 = \$101{,}097
@@ -89,7 +93,7 @@ Dr. Right-of-use asset[a]     101,097
     Cr. Lease liability[l]            101,097
 ```
 
-### Year 1: Payment and Expense
+### Year 1: Payment and Expense {/* #year-1-payment-and-expense */}
 
 Straight-line lease expense is \$24,000 per year (\$120,000 total payments ÷ 5 years). Behind that single expense, the liability is still accounted for like a loan:
 
@@ -119,13 +123,13 @@ Initial direct costs and lease incentives change the straight-line amount, becau
 
 ---
 
-## Lessee Finance Lease Accounting
+## Lessee Finance Lease Accounting {/* #lessee-finance-lease-accounting */}
 
 Under a finance lease, the lessee recognizes **two separate expenses**: amortization of the ROU asset and interest on the lease liability. Because interest is highest when the liability is largest, total expense is higher in the early years (front-loaded).
 
 Grizzly Inc. enters a 4-year finance lease on January 1 for a machine with a fair value of \$80,000. Annual payments are \$22,000 at the end of each year. The rate implicit in the lease is 5%.
 
-### Initial Measurement
+### Initial Measurement {/* #initial-measurement-1 */}
 
 $$
 \text{PV} = \$22{,}000 \times \frac{1 - (1.05)^{-4}}{0.05} = \$22{,}000 \times 3.54595 = \$78{,}011
@@ -138,7 +142,7 @@ Dr. Right-of-use asset[a]      78,011
     Cr. Lease liability[l]             78,011
 ```
 
-### Year 1
+### Year 1 {/* #year-1 */}
 
 - **Interest expense:** \$78,011 × 5% = \$3,901
 - **Lease liability reduction:** \$22,000 - \$3,901 = \$18,099
@@ -162,7 +166,7 @@ Dr. Amortization expense[x]    19,503
 
 Total Year 1 expense is \$23,404 (\$3,901 + \$19,503), more than the \$22,000 cash payment. That is the front-loading effect.
 
-### Amortization Schedule
+### Amortization Schedule {/* #amortization-schedule */}
 
 | Year | Beg. Liability | Interest (5%) | Payment  | Principal | End Liability |
 | ---- | -------------: | ------------: | -------: | --------: | ------------: |
@@ -175,7 +179,7 @@ Year 4 interest is rounded so the liability ends at zero.
 
 ---
 
-## Comparison: Operating vs. Finance Lease
+## Comparison: Operating vs. Finance Lease {/* #comparison-operating-vs-finance-lease */}
 
 | Feature                 | Operating Lease                    | Finance Lease                                 |
 | ----------------------- | ---------------------------------- | --------------------------------------------- |
@@ -186,7 +190,7 @@ Year 4 interest is rounded so the liability ends at zero.
 
 ---
 
-## Short-Term Lease Exception
+## Short-Term Lease Exception {/* #short-term-lease-exception */}
 
 A lessee may elect **not** to recognize an ROU asset and lease liability for a lease with a term of **12 months or less** at commencement that has no purchase option the lessee is reasonably certain to exercise. The election is made by **class of underlying asset**, not lease by lease. Under this election, lease payments are recognized as expense on a **straight-line basis** over the lease term.
 
@@ -199,12 +203,12 @@ Dr. Lease expense[x]              500
 
 ---
 
-## Leasehold Improvements and Common Control Leases
+## Leasehold Improvements and Common Control Leases {/* #leasehold-improvements-and-common-control-leases */}
 
 Improvements a lessee makes to leased property, such as interior build-outs, are normally amortized over the **shorter** of their useful life and the remaining lease term. ASU 2023-01 created an exception for leases between entities under **common control** (for example, two companies owned by the same parent). In those leases, the lessee amortizes the improvements over their useful life to the common control group, regardless of the lease term, for as long as it controls the use of the leased asset. If the lessee later stops controlling the asset, the remaining improvements are accounted for as a transfer between entities under common control, through equity. The same ASU lets private companies (and not-for-profit entities that are not conduit bond obligors) use the written terms of a common control arrangement to decide whether a lease exists and how to classify it.
 
 ---
 
-## Disclosures
+## Disclosures {/* #disclosures */}
 
 Lessees disclose information about the nature of their leasing activities; finance and operating lease costs; a maturity analysis of lease liabilities (each of the next five years, then a total for the remaining years); the weighted-average remaining lease term and discount rate; and ROU assets obtained in exchange for new lease liabilities.

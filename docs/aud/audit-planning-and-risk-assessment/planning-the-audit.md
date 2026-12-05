@@ -1,10 +1,14 @@
+---
+uid: aud-planning-the-audit
+---
+
 # Planning the Audit
 
 A well-planned audit finds the material misstatements, puts experienced people on the hard areas, and finishes on time. Planning is not a phase that ends when fieldwork begins. It is **iterative**: the plan is revised whenever new information changes the auditor's view of the risks. This chapter follows the planning process in order: the preliminary engagement activities, the overall audit strategy and the detailed audit plan, the working materials that support the plan, the engagement partner's responsibilities, the factors that shape planning, the basics of audit documentation, and the financial statement assertions that link every procedure to the statements. The AICPA standard is AU-C 300; the PCAOB standard is AS 2101.
 
 ---
 
-## Preliminary Engagement Activities
+## Preliminary Engagement Activities {/* #preliminary-engagement-activities */}
 
 Before planning in earnest, the auditor performs three preliminary activities at the start of each engagement:
 
@@ -16,11 +20,11 @@ These steps make sure there are no issues, such as a threat to independence or d
 
 ---
 
-## Overall Audit Strategy and Audit Plan
+## Overall Audit Strategy and Audit Plan {/* #overall-audit-strategy-and-audit-plan */}
 
 The two terms are sometimes used loosely, but they describe different things. The **overall audit strategy** sets the scope, timing, and direction of the audit. The **audit plan** turns the strategy into specific procedures.
 
-### Overall Audit Strategy
+### Overall Audit Strategy {/* #overall-audit-strategy */}
 
 In establishing the strategy, the auditor considers:
 
@@ -31,7 +35,7 @@ In establishing the strategy, the auditor considers:
 - **Resources**: which team members and specialists to assign, when the work will be done, how much time each area needs, and how the team will be directed, supervised, and reviewed
 - **Work of others**: whether the team will use the work of the internal audit function, an auditor's specialist, or other audit firms, which affects the staffing, timing, and budget (see [Using the Work of Others](../audit-evidence-and-procedures/using-the-work-of-others.md))
 
-### Audit Plan
+### Audit Plan {/* #audit-plan */}
 
 The audit plan is more detailed. It describes:
 
@@ -49,7 +53,7 @@ Think of the strategy as the "what and why" and the plan as the "how." The strat
 
 ---
 
-## Planning Materials: Starting From Last Year
+## Planning Materials: Starting From Last Year {/* #planning-materials-starting-from-last-year */}
 
 Most audits are recurring engagements, so the starting point is usually the **prior-year audit plan** or the firm's template. The danger is simply rolling last year's work forward. The auditor updates the plan for what has changed: new accounting standards, new systems, acquisitions or disposals, changes in key personnel, and the misstatements and control deficiencies found last year.
 
@@ -64,7 +68,7 @@ The auditor also communicates an overview of the **planned scope and timing** of
 
 ---
 
-## Engagement Partner Responsibilities
+## Engagement Partner Responsibilities {/* #engagement-partner-responsibilities */}
 
 The **engagement partner** is responsible for the audit and its quality. Under AU-C 220, as revised by **SAS 146** for engagements for periods beginning on or after December 15, 2025, the engagement partner takes **overall responsibility for managing and achieving quality** on the engagement and must be sufficiently and appropriately involved throughout it. PCAOB AS 1000 sets out the engagement partner's responsibilities for issuer audits in similar terms. The partner may assign tasks to others but cannot assign away that responsibility.
 
@@ -79,7 +83,7 @@ The partner's responsibilities include:
 
 ---
 
-## Factors That Shape Planning
+## Factors That Shape Planning {/* #factors-that-shape-planning */}
 
 | Factor | Planning Implication |
 |---|---|
@@ -96,7 +100,7 @@ The partner's responsibilities include:
 
 ---
 
-## Audit Documentation Basics
+## Audit Documentation Basics {/* #audit-documentation-basics */}
 
 **Audit documentation** (working papers) is the record of the procedures performed, the evidence obtained, and the conclusions reached. It must be sufficient for an **experienced auditor** with no previous connection to the engagement to understand the nature, timing, and extent of the procedures, the results and evidence, the significant matters and conclusions, and who performed and reviewed the work and when.
 
@@ -118,7 +122,7 @@ The PCAOB's 14-day period came with **AS 1000**, which replaced the former 45-da
 
 ---
 
-## Financial Statement Assertions
+## Financial Statement Assertions {/* #financial-statement-assertions */}
 
 **Assertions** are the representations, explicit or implicit, that management makes when it presents financial statements. A balance sheet line reading "Accounts receivable, \$4 million" asserts that the receivables exist, that all of them are included, that the entity owns them, and that they are stated at the right amount. The auditor uses assertions to decide what could go wrong and to design procedures that address each risk.
 
@@ -152,7 +156,7 @@ Questions often ask you to match a procedure to the assertion it addresses. Conf
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Takeaway |
 |---|---|

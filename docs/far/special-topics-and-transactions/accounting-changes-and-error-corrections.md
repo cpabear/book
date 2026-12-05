@@ -1,8 +1,12 @@
+---
+uid: far-accounting-changes-and-error-corrections
+---
+
 # Accounting Changes and Error Corrections
 
 Financial statements are useful for comparison only if a company applies the same methods period after period. Sometimes, though, something has to change: new information makes an estimate out of date, management adopts a better accounting method, a new standard takes effect, or someone discovers that last year's statements were simply wrong. Accounting Standards Codification (ASC) 250 sorts these situations into four types and prescribes a treatment for each. On the exam you will classify the change, decide whether it is applied prospectively or retrospectively, compute the adjustment, and work out its effect on the statements and notes. This chapter takes the four types in turn, then shows how errors are found and corrected.
 
-## The Four Types at a Glance
+## The Four Types at a Glance {/* #the-four-types-at-a-glance */}
 
 | Type | Example | Treatment | Restate Prior Periods? |
 | ---- | ------- | --------- | ---------------------- |
@@ -16,7 +20,7 @@ The pattern is worth remembering. Changes in estimate are a normal part of accou
 
 ---
 
-## Changes in Accounting Estimate
+## Changes in Accounting Estimate {/* #changes-in-accounting-estimate */}
 
 Many amounts in financial statements are estimates: the useful life and salvage value of equipment, the allowance for credit losses, warranty obligations, inventory obsolescence. A **change in estimate** results from new information, more experience, or changed circumstances. Revising an estimate does not mean the old one was wrong, so prior periods are **not** adjusted. The change is applied **prospectively**, in the current period and future periods.
 
@@ -41,7 +45,7 @@ For a change in estimate that affects several future periods, such as a change i
 
 ---
 
-## Changes in Accounting Principle
+## Changes in Accounting Principle {/* #changes-in-accounting-principle */}
 
 A **change in principle** occurs when an entity switches from one generally accepted accounting principle to another, such as from first-in, first-out (FIFO) to weighted-average inventory. A company may change voluntarily only if the new principle is **preferable**. A change required by a new Financial Accounting Standards Board (FASB) standard follows the transition method in that standard.
 
@@ -72,13 +76,13 @@ A change **to** LIFO from another method is not applied retrospectively, because
 
 ---
 
-## Changes in Reporting Entity
+## Changes in Reporting Entity {/* #changes-in-reporting-entity */}
 
 A **change in reporting entity** occurs when the entity being reported on differs from the one reported in prior periods. Examples include presenting consolidated statements in place of individual company statements and changing which subsidiaries are included in the consolidated group. All prior-period statements presented are **restated** as if the new entity structure had always existed.
 
 ---
 
-## Error Corrections
+## Error Corrections {/* #error-corrections */}
 
 An **error** in previously issued financial statements can come from a mathematical mistake, a mistake in applying generally accepted accounting principles (GAAP), or oversight or misuse of facts that existed when the statements were prepared. A change from a non-GAAP method (such as the cash basis) to a GAAP method (such as the accrual basis) is also an **error correction**, not a change in principle.
 
@@ -105,7 +109,7 @@ The statement of retained earnings shows the correction as an adjustment to the 
 | Dividends | (\$30,000) |
 | **Ending retained earnings** | **\$558,400** |
 
-### Counterbalancing Errors
+### Counterbalancing Errors {/* #counterbalancing-errors */}
 
 Some errors correct themselves over two periods. Suppose Polar Co. understates its Year 1 ending inventory by \$10,000 (ignore income taxes). Year 1 cost of goods sold is overstated, so Year 1 net income is understated. But Year 1's ending inventory is Year 2's beginning inventory, so Year 2 cost of goods sold is understated and Year 2 net income is overstated by the same \$10,000. These are **counterbalancing errors**:
 
@@ -124,7 +128,7 @@ Dr. Inventory[a] 10,000
 
 If Polar discovers the error after the Year 2 books are closed, no entry is needed, because retained earnings has already corrected itself. The Year 1 and Year 2 statements are still restated if they are presented for comparison. Other common counterbalancing errors are failures to record accrued expenses, accrued revenue, and prepaid items. Errors such as unrecorded depreciation are **non-counterbalancing**: they do not reverse until the asset is disposed of, so they always require a correcting entry.
 
-### Correcting Entries
+### Correcting Entries {/* #correcting-entries */}
 
 A **correcting entry** fixes a mistake whenever it is found. If the mistake is discovered in the same period, before the books are closed, the entry simply moves amounts to the right accounts. Polar Co. debited Equipment for a \$5,000 repair that should have been expensed and finds the error before year-end:
 
@@ -137,7 +141,7 @@ Correcting entries are different from **adjusting entries**, which are routine e
 
 ---
 
-## Disclosures
+## Disclosures {/* #disclosures */}
 
 Each type of change carries its own disclosures:
 

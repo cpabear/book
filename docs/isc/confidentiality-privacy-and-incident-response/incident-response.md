@@ -1,3 +1,7 @@
+---
+uid: isc-incident-response
+---
+
 # Incident Response
 
 Sooner or later, every organization has a security incident. What separates a contained problem from a disaster is usually the response: how quickly the incident is recognized, who takes charge, what is shut down, who is told, and how fast normal operations resume. **Incident response** is the organized approach to detecting, containing, and recovering from security incidents, and an **incident response plan** is the document that sets that approach out in advance.
@@ -6,7 +10,7 @@ This chapter first distinguishes security events from incidents, then covers cyb
 
 ---
 
-## Security Events and Security Incidents
+## Security Events and Security Incidents {/* #security-events-and-security-incidents */}
 
 Security tools record millions of occurrences, and nearly all of them are harmless. The first job is to separate the few that matter.
 
@@ -32,7 +36,7 @@ Organizations decide whether to escalate an event using defined criteria: its ac
 
 ---
 
-## Cyber Insurance
+## Cyber Insurance {/* #cyber-insurance */}
 
 **Cyber insurance** pays for some of the financial consequences of security incidents and data breaches. It does not prevent incidents. As a risk response, it **transfers** part of the financial impact to the insurer, which mitigates the cost to the organization of an incident that does occur.
 
@@ -54,7 +58,7 @@ Insurance and incident response are tied together in several ways:
 
 ---
 
-## The Incident Response Plan
+## The Incident Response Plan {/* #the-incident-response-plan */}
 
 An **incident response plan (IRP)** documents how the organization will detect, respond to, contain, and recover from incidents. Senior management should approve it, and it should be tested (for example, through tabletop exercises) and updated after every significant incident. The blueprint lists roles, responsibilities, methods, steps, and timelines as typical contents:
 
@@ -70,7 +74,7 @@ An **incident response plan (IRP)** documents how the organization will detect, 
 | **Documentation and evidence** | What to record during the incident and how to preserve evidence |
 | **Post-incident review** | How lessons learned are captured and the plan is updated |
 
-### Roles and Responsibilities
+### Roles and Responsibilities {/* #roles-and-responsibilities */}
 
 | Role | Responsibilities |
 |---|---|
@@ -83,7 +87,7 @@ An **incident response plan (IRP)** documents how the organization will detect, 
 | **Human resources** | Joins when an insider is involved or discipline may follow |
 | **Outside specialists** | Forensic firms, outside counsel, and notification services, often arranged in advance |
 
-### Communication and Escalation
+### Communication and Escalation {/* #communication-and-escalation */}
 
 The communication protocol sets who is told what, and when. A simple version:
 
@@ -96,7 +100,7 @@ graph TD
     D --> F["External notices as required:<br/>regulators, affected people,<br/>customers"]
 ```
 
-### Notification Deadlines the Plan Must Track
+### Notification Deadlines the Plan Must Track {/* #notification-deadlines-the-plan-must-track */}
 
 Many incidents trigger legal duties to notify regulators or affected people within fixed periods, so the plan's timelines must reflect every regime that applies to the organization:
 
@@ -120,7 +124,7 @@ These SEC rules are not in the ISC References, so treat them as background, but 
 
 ---
 
-## Phases of Incident Response
+## Phases of Incident Response {/* #phases-of-incident-response */}
 
 The most widely taught model of the response itself comes from NIST's *Computer Security Incident Handling Guide* (SP 800-61, Revision 2), which describes four phases. In practice the phases loop: new findings during containment often send the team back to analysis.
 
@@ -146,7 +150,7 @@ The four-phase model remains the standard way textbooks describe the work, so ex
 
 ---
 
-## Testing Whether the Entity Followed Its Plan
+## Testing Whether the Entity Followed Its Plan {/* #testing-whether-the-entity-followed-its-plan */}
 
 The blueprint asks you to perform procedures to test whether an entity responded to cybersecurity incidents in accordance with its incident response plan. The approach is to select actual incidents from the period and compare the response with what the plan required.
 
@@ -174,7 +178,7 @@ Common findings, and why they matter:
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Takeaway |
 |---|---|
@@ -187,7 +191,7 @@ Common findings, and why they matter:
 
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 1. **Kingfisher Industries**' SIEM records 50,000 events a day. An analyst sees 3,000 failed logins to the payroll system within ten minutes, followed by a successful login from an IP address not associated with any employee. Is this an event or an incident, and why?
 

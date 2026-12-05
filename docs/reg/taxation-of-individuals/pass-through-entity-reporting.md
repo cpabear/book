@@ -1,3 +1,7 @@
+---
+uid: reg-pass-through-entity-reporting
+---
+
 # Pass-Through Entity Reporting for Individuals
 
 Much of the business income in the United States is never taxed at the entity level. A partnership or S corporation computes its income but generally pays no federal income tax; instead, its income, deductions, gains, losses, and credits **pass through** to the owners, who report them on their own returns. A sole proprietorship or single-member LLC goes further, with no separate return at all.
@@ -6,7 +10,7 @@ On the exam, this shows up as a translation task: given a **Schedule K-1** or a 
 
 ---
 
-## Types of Pass-Through Entities
+## Types of Pass-Through Entities {/* #types-of-pass-through-entities */}
 
 | Entity | Entity Return | What the Owner Receives | Where the Owner Reports |
 |---|---|---|---|
@@ -19,7 +23,7 @@ A **disregarded entity** is a single-member LLC that has not elected to be taxed
 
 ---
 
-## Why Items Are Separately Stated
+## Why Items Are Separately Stated {/* #why-items-are-separately-stated */}
 
 The K-1 is the bridge between the entity's return and the owner's Form 1040. It reports two kinds of figures. **Ordinary business income (loss)** is the net of everything that is treated the same way for every owner: sales, cost of goods sold, salaries, rent, and regular depreciation. **Separately stated items** are reported one by one because they can affect owners differently: a capital gain is taxed at a preferential rate, a charitable contribution depends on the owner's AGI, and a §179 deduction is subject to owner-level limits (§702(a) for partnerships and §1366(a) for S corporations).
 
@@ -29,7 +33,7 @@ Common separately stated items include rental real estate income, interest, divi
 
 ---
 
-## Where K-1 Items Go on Form 1040
+## Where K-1 Items Go on Form 1040 {/* #where-k-1-items-go-on-form-1040 */}
 
 | K-1 Item | Where It Is Reported |
 |---|---|
@@ -59,7 +63,7 @@ The QBI deduction is figured on the owner's return, not the entity's. The K-1 su
 
 ---
 
-## Guaranteed Payments
+## Guaranteed Payments {/* #guaranteed-payments */}
 
 Under §707(c), a **guaranteed payment** is a payment to a partner for services or for the use of capital that is determined without regard to partnership income.
 
@@ -74,7 +78,7 @@ Guaranteed payments for services are self-employment income for every partner, i
 
 ---
 
-## Self-Employment Tax by Entity
+## Self-Employment Tax by Entity {/* #self-employment-tax-by-entity */}
 
 | Owner | What Is Self-Employment Income |
 |---|---|
@@ -91,7 +95,7 @@ The IRS scrutinizes S corporation shareholder-employees who pay themselves an un
 
 ---
 
-## Disregarded Entities on Schedule C
+## Disregarded Entities on Schedule C {/* #disregarded-entities-on-schedule-c */}
 
 The owner of a single-member LLC (or a sole proprietor) reports the business directly:
 
@@ -107,7 +111,7 @@ The owner of a single-member LLC (or a sole proprietor) reports the business dir
 
 ---
 
-## Timing: Entity Year vs. Owner Year
+## Timing: Entity Year vs. Owner Year {/* #timing-entity-year-vs-owner-year */}
 
 Partners and S corporation shareholders report their share of entity items in the **owner's tax year in which the entity's tax year ends**.
 
@@ -120,7 +124,7 @@ An S corporation generally must use a calendar year. A partnership generally mus
 
 ---
 
-## Passive Activity Considerations
+## Passive Activity Considerations {/* #passive-activity-considerations */}
 
 Each pass-through item is also classified as **passive** or **nonpassive** on the owner's return under §469. Income or loss from a business is passive if the owner does not **materially participate**, and rental activities are generally passive regardless of participation (with an exception for real estate professionals). Passive losses can offset only passive income. See [Loss Limitations](./loss-limitations.md) for the material participation tests and the full ordering of the basis, at-risk, passive, and excess business loss rules.
 
@@ -128,7 +132,7 @@ Each pass-through item is also classified as **passive** or **nonpassive** on th
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Rule |
 |---|---|

@@ -1,3 +1,7 @@
+---
+uid: bar-planning-techniques
+---
+
 # Planning Techniques
 
 A budget is a single set of numbers, and every one of them is an estimate. Before management commits money to a plan, it needs to know whether the plan is worth doing, how much room for error it has, and which estimates could sink it. Cost-benefit analysis asks whether a proposal pays for itself. Breakeven analysis asks how far sales can fall before the plan loses money. Sensitivity analysis asks which assumption matters most, and what-if scenarios ask what happens when several change together. Predictive analytics uses statistical models to forecast the inputs that the other techniques depend on.
@@ -8,7 +12,7 @@ This chapter runs one decision through every technique, so that each builds on t
 
 ---
 
-## The Running Case: Bear Co. Considers Automation
+## The Running Case: Bear Co. Considers Automation {/* #the-running-case-bear-co-considers-automation */}
 
 **Bear Co.** makes two insulated coolers. Its 2027 budget, before any change to the plant, looks like this:
 
@@ -35,11 +39,11 @@ The automated plant's fixed costs are the current \$360,000 plus the \$90,000 co
 
 ---
 
-## Cost-Benefit Analysis
+## Cost-Benefit Analysis {/* #cost-benefit-analysis */}
 
 Cost-benefit analysis compares what a decision costs with what it returns. The work is in listing every cost and benefit that changes because of the decision, placing each in the year it happens, and allowing for the fact that costs usually come first and benefits later.
 
-### Identify and Time the Costs and Benefits
+### Identify and Time the Costs and Benefits {/* #identify-and-time-the-costs-and-benefits */}
 
 Only **incremental** amounts count: costs and benefits that differ between automating and not automating. The cost of the existing plant, or of an engineering study already paid for, is the same either way and stays out. For Bear Co., the relevant cash flows are:
 
@@ -55,7 +59,7 @@ Only **incremental** amounts count: costs and benefits that differ between autom
 
 Depreciation is not a cash cost, so it appears only through the \$30,000 of tax it saves each year. This is the after-tax cash flow method taught in [Investment Alternatives](./investment-alternatives.md#estimating-the-cash-flows).
 
-### Discount the Benefits
+### Discount the Benefits {/* #discount-the-benefits */}
 
 Added up without regard to timing, five years of savings (\$937,500) exceed the \$600,000 cost by \$337,500. That overstates the case, because the \$600,000 is spent now and the savings arrive over five years. Discounting the savings at Bear Co.'s 10% required return puts them in today's dollars:
 
@@ -67,23 +71,23 @@ $$
 
 Here 3.79079 is the present value factor for a five-year ordinary annuity at 10%. The positive NPV means the savings repay the investment and the 10% return Bear Co. requires on it, with \$110,773 to spare. Related measures say the same thing in other units: the **benefit-cost ratio** (the profitability index) is \$710,773 ÷ \$600,000 = 1.18, the internal rate of return is about 17%, and the payback period is \$600,000 ÷ \$187,500 = 3.2 years.
 
-### Intangible and Nonfinancial Factors
+### Intangible and Nonfinancial Factors {/* #intangible-and-nonfinancial-factors */}
 
 Some effects of automation are real but hard to price. On the benefit side, machines make more consistent coolers (perhaps fewer warranty returns) and reduce Bear Co.'s exposure to a tight labor market and to workplace injuries. On the cost side, the line is less flexible if designs change, Bear Co. will depend on one vendor for service, connected equipment brings cybersecurity risk, job cuts affect morale and the company's standing in its community, and installation will disrupt production for a while.
 
 Quantify what you reasonably can (warranty costs have a history) and describe the rest. To weigh the rest, turn the NPV into an annual amount: \$110,773 ÷ 3.79079 = \$29,222 a year after tax, or about \$38,962 before tax. The factors left out would have to cost Bear Co. more than about \$39,000 a year to reverse the decision, a threshold management can judge even when it cannot price each factor.
 
-### Reading the Result
+### Reading the Result {/* #reading-the-result */}
 
 A positive NPV says the project creates value **if the assumptions hold**. It says nothing about how likely they are to hold, and every number in the cash flow table is an estimate. The rest of the chapter asks how far each estimate can move before the answer changes. The same logic reaches beyond capital projects: a new internal control, for example, is worth adding when the expected losses it prevents exceed its cost.
 
 ---
 
-## Breakeven Analysis Beyond the Basics
+## Breakeven Analysis Beyond the Basics {/* #breakeven-analysis-beyond-the-basics */}
 
 Cost-benefit analysis looks at all five years. Breakeven analysis looks at one year's operating income and asks how automation changes the plan's room for error. Bear Co. sells two products, pays income tax, and is choosing between two cost structures, and each of those takes the single-product formulas a step further.
 
-### Several Products and the Sales Mix
+### Several Products and the Sales Mix {/* #several-products-and-the-sales-mix */}
 
 With more than one product, there is no single breakeven volume until you fix the **sales mix**, the proportion in which the products sell. Bear Co. plans a 60/40 mix of Standard and Premium. Weight each product's contribution margin by its share of units:
 
@@ -101,13 +105,13 @@ For breakeven in sales dollars, use the **weighted-average CM ratio**, total con
 
 Under automation, the weighted-average CM is 0.60 × \$70 + 0.40 × \$120 = \$90, and breakeven is \$570,000 ÷ \$90 = 6,333 coolers (3,800 Standard and 2,533 Premium), or \$1,064,000 of sales. Breakeven rises because fixed costs rise 58% while contribution margin per cooler rises only 50%.
 
-### When the Mix Shifts
+### When the Mix Shifts {/* #when-the-mix-shifts */}
 
 A breakeven point is only as good as the mix behind it. Suppose a recession pushes buyers toward the cheaper model and the mix becomes 70/30. Under the current plant, the weighted-average CM falls to 0.70 × \$40 + 0.30 × \$90 = \$55, so breakeven rises to \$360,000 ÷ \$55 = 6,545 coolers, and operating income at 10,000 coolers falls from \$240,000 to \$190,000. Under automation, the weighted-average CM falls from \$90 to \$85, breakeven rises to 6,706 coolers, and operating income at 10,000 coolers falls from \$330,000 to \$280,000.
 
 So when a company sells as many units as planned and still misses its profit target, look at the mix. Variance analysis measures the same effect after the fact as the [sales mix variance](../business-analysis-historical/variance-analysis.md#sales-variances-price-volume-mix-and-quantity).
 
-### Target Profit After Tax
+### Target Profit After Tax {/* #target-profit-after-tax */}
 
 Managers usually state goals as net income, but CVP formulas run on pre-tax income. Convert first:
 
@@ -117,7 +121,7 @@ $$
 
 Bear Co. wants net income of \$180,000, which requires \$180,000 ÷ 0.75 = \$240,000 before tax. The current plant needs (\$360,000 + \$240,000) ÷ \$60 = 10,000 coolers, exactly the budget. The automated plant needs (\$570,000 + \$240,000) ÷ \$90 = 9,000 coolers (5,400 Standard and 3,600 Premium). Adding the \$180,000 straight to fixed costs, without grossing it up, would understate the current plant's requirement at 9,000 coolers.
 
-### Margin of Safety and Operating Leverage
+### Margin of Safety and Operating Leverage {/* #margin-of-safety-and-operating-leverage */}
 
 The **margin of safety** is how far budgeted sales can fall before the company reaches breakeven. **Operating leverage** describes how sharply operating income responds to a change in sales, and the **degree of operating leverage** (DOL) measures it at a given level of sales:
 
@@ -137,7 +141,7 @@ DOL is a multiplier. With a DOL of 2.73, a 10% drop in volume cuts the automated
 
 DOL is not a constant. It climbs steeply as sales approach breakeven: at 7,000 coolers, the current plant's DOL is 7.0 and the automated plant's is 10.5. [Capital Structure](./capital-structure.md#operating-and-financial-leverage) pairs operating leverage with financial leverage.
 
-### Comparing Cost Structures: The Indifference Point
+### Comparing Cost Structures: The Indifference Point {/* #comparing-cost-structures-the-indifference-point */}
 
 When two alternatives have different cost structures, there is a volume, the **indifference point**, at which they earn the same operating income. Below it, the alternative with lower fixed costs earns more; above it, the one with the higher contribution margin does. Set the two profit equations equal and solve for volume, Q:
 
@@ -157,13 +161,13 @@ $$
 
 Each cooler above 7,000 adds \$30 more to the automated plant's income than to the current plant's, and each cooler below takes \$30 away. The indifference point compares operating income, which charges the investment as depreciation and ignores the time value of money, so it is not the volume at which automating stops paying. The sensitivity analysis below finds that volume, and it is higher.
 
-### The Assumptions Behind Breakeven
+### The Assumptions Behind Breakeven {/* #the-assumptions-behind-breakeven */}
 
 Every result above rests on CVP's simplifying assumptions, and an Analysis question may ask which one a scenario breaks. Revenue and costs are assumed linear within the **relevant range**, so the price does not fall to move more units and variable cost per unit does not change with volume. Costs split cleanly into fixed and variable, and fixed costs stay fixed (a second shift would add a step). The **sales mix is constant**. Volume is the only cost driver. And production equals sales, so no fixed overhead is deferred in inventory. When a fact pattern breaks one of these, recompute rather than adjust the old answer.
 
 ---
 
-## Sensitivity Analysis
+## Sensitivity Analysis {/* #sensitivity-analysis */}
 
 Sensitivity analysis changes **one assumption at a time**, holds the others at their base values, and watches the result. It answers three questions: how much does the result move, which assumption moves it most, and how far can an assumption move before the decision changes? For Bear Co., the result is the NPV of automating, and every assumption enters through one formula, where Q is annual volume:
 
@@ -171,7 +175,7 @@ $$
 \text{NPV} = \big[(\$30 \times Q - \$90{,}000) \times (1 - 0.25) + \$120{,}000 \times 0.25\big] \times 3.79079 - \$600{,}000
 $$
 
-### One Assumption at a Time
+### One Assumption at a Time {/* #one-assumption-at-a-time */}
 
 The simplest sensitivity table moves each assumption 10% in each direction:
 
@@ -185,7 +189,7 @@ The simplest sensitivity table moves each assumption 10% in each direction:
 
 Volume and savings per cooler tie for first because the labor benefit is their product: a 10% miss on either cuts the \$300,000 benefit by \$30,000. Each 1,000 coolers is worth \$85,293 of NPV (1,000 × \$30 × 0.75 × 3.79079). The NPV is **highly sensitive** to both: a 10% miss on either wipes out more than three-quarters of it.
 
-### Ranking the Assumptions: A Tornado Table
+### Ranking the Assumptions: A Tornado Table {/* #ranking-the-assumptions-a-tornado-table */}
 
 Equal percentage changes treat every assumption as equally uncertain, and they are not. Bear Co.'s engineers can measure labor time per cooler closely, but next year's volume depends on the economy and on dealers. A better ranking moves each assumption across its own plausible range, listed below from the unfavorable end to the favorable end, and sorts the results by the **swing** between the two ends. Drawn as a bar chart, the widest bar sits on top and the chart looks like a tornado, which gives the method its name.
 
@@ -199,7 +203,7 @@ Equal percentage changes treat every assumption as equally uncertain, and they a
 
 Read the table from the top. Volume's swing is three times the next one, and **volume is the only assumption whose plausible range crosses zero**. Any other assumption could land at its worst value and the project would still have a positive NPV. Management should check the volume forecast first, then the labor savings, and spend little effort on the service contract.
 
-### Where the Decision Flips
+### Where the Decision Flips {/* #where-the-decision-flips */}
 
 The most useful sensitivity result is often a breakeven of a different kind: the value of each assumption at which the NPV is exactly zero. For volume, the annual after-tax cash flow must reach \$600,000 ÷ 3.79079 = \$158,278, so:
 
@@ -221,11 +225,11 @@ The flip value for the discount rate is the project's IRR. The table turns an ab
 
 ---
 
-## What-If Scenarios
+## What-If Scenarios {/* #what-if-scenarios */}
 
 Sensitivity analysis moves one assumption and freezes the rest. Real outcomes rarely behave that way: a recession lowers volume, pushes buyers toward the cheaper model, and loosens the labor market all at once. **What-if scenario analysis** changes several assumptions together, each set built around a coherent story.
 
-### Base, Best, and Worst Cases
+### Base, Best, and Worst Cases {/* #base-best-and-worst-cases */}
 
 Bear Co.'s worst case is a recession: fewer coolers, a mix that shifts to 70/30, and softer wages that shrink the labor saving to \$28 a cooler. The best case is a strong economy with a tight labor market, which raises both volume and the saving. The service contract has a fixed price, so it stays at \$90,000 in all three.
 
@@ -244,7 +248,7 @@ Three readings stand out. The decision does not survive the worst case. Automati
 
 The worst case also shows why accounting profit is the wrong test for an investment. Both plants earn \$52,500, so automating adds nothing to operating income. The \$120,000 a year it adds to cash flow is just the depreciation coming back, which returns the \$600,000 over five years with nothing earned on it, a negative NPV at 10%.
 
-### Probability-Weighted Expected Value
+### Probability-Weighted Expected Value {/* #probability-weighted-expected-value */}
 
 When management can attach probabilities to the scenarios, the **expected value** combines them into one number:
 
@@ -254,7 +258,7 @@ $$
 
 For Bear Co., the expected NPV is 0.25 × (-\$145,106) + 0.50 × \$110,773 + 0.25 × \$304,103 = -\$36,276 + \$55,386 + \$76,026 = **\$95,136**. On average, automation creates value. But the average hides a one-in-four chance of an NPV of about -\$145,000, and whether Bear Co. can accept that is a judgment the numbers inform but do not make. The probabilities are estimates too, so an expected value is only as good as the judgment behind them.
 
-### Sensitivity Analysis Versus Scenario Analysis
+### Sensitivity Analysis Versus Scenario Analysis {/* #sensitivity-analysis-versus-scenario-analysis */}
 
 | Feature | Sensitivity analysis | Scenario (what-if) analysis |
 |---|---|---|
@@ -267,11 +271,11 @@ The two work best together. Sensitivity analysis tells Bear Co. that volume driv
 
 ---
 
-## Predictive Analytics
+## Predictive Analytics {/* #predictive-analytics */}
 
 Predictive analytics uses historical data and statistical or machine-learning models to predict an outcome that is not yet known. It follows **descriptive** analytics (what happened) and **diagnostic** analytics (why), and it comes before **prescriptive** analytics (what to do about it). The two models you will meet most often are **regression**, which predicts a number such as next year's unit sales, and **classification**, which predicts a category such as whether a dealer will leave. Simple regression (intercept, slope, correlation, and $R^2$) is introduced in [Budgeting, Forecasting, and Projection](./budgeting-forecasting-and-projection.md#forecasting-techniques). This section reads a full regression output and uses it to test the assumption the sensitivity analysis flagged: Bear Co.'s volume.
 
-### Reading Regression Output
+### Reading Regression Output {/* #reading-regression-output */}
 
 Bear Co. sells through dealers in 30 sales territories. To test the sales team's forecast of 10,000 coolers, an analyst regressed each territory's 2026 unit sales on three possible drivers: the number of dealers, the advertising budget in thousands of dollars, and the sales rep's years of experience. The territories had 6 to 15 dealers and \$6,000 to \$20,000 of advertising each, and together they sold 9,355 coolers through 300 dealers on \$376,000 of advertising. The output, as an exam exhibit would show it:
 
@@ -303,7 +307,7 @@ Read it in this order:
 
 Dropping rep experience leaves R Square almost unchanged (0.874) and raises adjusted R Square to 0.865, so the simpler model is the better one.
 
-### Using the Model to Predict
+### Using the Model to Predict {/* #using-the-model-to-predict */}
 
 The sales team's 2027 plan adds 10 dealers (to 310) and raises advertising by \$24,000 (to \$400,000), with the same reps. A regression with an intercept reproduces the total of the data it was fitted on, so the model's 2027 forecast is the 2026 total plus the predicted effect of the changes:
 
@@ -313,7 +317,7 @@ $$
 
 The model supports 9,673 coolers, about 3% below the sales team's 10,000 but above the 8,701-cooler flip point. The same equation predicts a single territory: one with 12 dealers, \$15,000 of advertising, and a rep with 5 years' experience should sell 57.13 + 235.68 + 75.90 - 2.85 = 366 coolers, with a rough 95% range of 327 to 404 (two standard errors either side).
 
-### Limits: Extrapolation, Causation, and Overfitting
+### Limits: Extrapolation, Causation, and Overfitting {/* #limits-extrapolation-causation-and-overfitting */}
 
 **Extrapolation.** A model is reliable only within the range of its data. Change the territory above to 25 dealers and the model returns 621 coolers, but nothing in data drawn from 6 to 15 dealers says the relationship stays linear that far out; dealers crowded into one territory may take sales from each other. The same caution applies across time: a model fitted on one year's territories says nothing about a recession that lowers sales everywhere at once.
 
@@ -321,7 +325,7 @@ The model supports 9,673 coolers, about 3% below the sales team's 10,000 but abo
 
 **Overfitting.** Adding a variable always raises R Square, even when the variable is noise, because the model bends to fit the quirks of the sample. A model with many variables and few observations can match the past closely and predict the future badly. The defenses are to prefer the simpler model when adjusted R Square supports it, drop variables that are not significant, and test the model on data it was not fitted on (a holdout sample) before relying on it.
 
-### Classification Models
+### Classification Models {/* #classification-models */}
 
 A classification model predicts a category. Bear Co.'s sales team uses one to score each dealer's risk of dropping the line, since lost dealers mean lost volume. Tested against what actually happened to its 300 dealers in 2026, the model's results were:
 
@@ -335,7 +339,7 @@ A classification model predicts a category. Bear Co.'s sales team uses one to sc
 
 ---
 
-## Reviewing a Planning Analysis
+## Reviewing a Planning Analysis {/* #reviewing-a-planning-analysis */}
 
 Whether you prepared an analysis or someone else did, work through it in this order before drawing a conclusion:
 
@@ -349,7 +353,7 @@ Whether you prepared an analysis or someone else did, work through it in this or
 
 ---
 
-## Integrated Case: Bear Co.'s Recommendation
+## Integrated Case: Bear Co.'s Recommendation {/* #integrated-case-bear-cos-recommendation */}
 
 Bear Co.'s controller must recommend whether to automate. She has every result above and one new fact: if Bear Co. prefers, the vendor will price the service contract at \$9 per cooler instead of \$90,000 a year. These are the questions the board will ask, with her analysis.
 
@@ -365,7 +369,7 @@ Bear Co.'s controller must recommend whether to automate. She has every result a
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Technique | Question it answers | Key output or formula |
 |---|---|---|
@@ -381,7 +385,7 @@ Bear Co.'s controller must recommend whether to automate. She has every result a
 
 ---
 
-## Common Traps
+## Common Traps {/* #common-traps */}
 
 :::caution[Common Traps]
 
@@ -400,7 +404,7 @@ Bear Co.'s controller must recommend whether to automate. She has every result a
 
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 1. **Grizzly Inc.** sells two products in a fixed ratio of 3 Trail units to 1 Summit unit. Trail sells for \$50 with a variable cost of \$30, and Summit sells for \$100 with a variable cost of \$55. Fixed costs are \$315,000, and the tax rate is 25%. (a) Compute breakeven in units of each product and in sales dollars. (b) How many units of each must Grizzly sell to earn net income of \$126,000? (c) If the mix became 1 to 1, would breakeven in total units rise or fall?
 

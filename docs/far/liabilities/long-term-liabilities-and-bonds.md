@@ -1,8 +1,12 @@
+---
+uid: far-long-term-liabilities-and-bonds
+---
+
 # Long-Term Liabilities and Bonds Payable
 
 A **long-term liability** is an obligation the entity does not expect to settle within one year or the operating cycle, whichever is longer. Notes and bonds payable are the main examples, and they are where FAR tests long-term debt most heavily: you will price a bond, build an amortization schedule, compute interest expense with discounts, premiums, and issue costs, check whether a borrower has met its debt covenants, and account for debt that is changed, restructured, or retired early. Everything rests on one idea, present value, so the chapter starts there and then moves from notes, to bonds, to what happens when the terms of debt change.
 
-## Time Value of Money Review
+## Time Value of Money Review {/* #time-value-of-money-review */}
 
 A dollar received today is worth more than a dollar received in the future, because today's dollar can earn a return. Debt is therefore recorded at the **present value (PV)** of the payments it requires, discounted at the market rate of interest on the date the debt is issued. Two formulas cover almost every case:
 
@@ -18,7 +22,7 @@ Here $FV$ is the future value, $PMT$ is the periodic payment, $r$ is the interes
 
 ---
 
-## Notes Payable at Present Value
+## Notes Payable at Present Value {/* #notes-payable-at-present-value */}
 
 Long-term notes payable are recorded at the **present value** of their future cash flows, discounted at the market rate at issuance. When the note's stated rate equals the market rate, the PV equals the face amount.
 
@@ -33,7 +37,7 @@ Dr. Cash[a]                   100,000
     Cr. Notes payable[l]              100,000
 ```
 
-### Noninterest-Bearing Notes
+### Noninterest-Bearing Notes {/* #noninterest-bearing-notes */}
 
 A **noninterest-bearing note** has no stated interest rate, but no lender actually lends for free. The interest is built into the face amount, so a market rate must be **imputed** to find the note's present value. The difference between face value and PV is recorded as a **discount** and amortized to interest expense over the note's life.
 
@@ -58,7 +62,7 @@ Dr. Interest expense[x]         4,132
 
 ---
 
-## Bonds Payable
+## Bonds Payable {/* #bonds-payable */}
 
 A **bond** is a formal debt instrument in which the issuer promises to pay the holder the **face (par) value** at maturity, typically \$1,000 per bond, plus periodic **interest payments** (coupons) at the **stated (coupon) rate**. Bonds come in several forms:
 
@@ -78,7 +82,7 @@ The stated rate fixes the cash interest. The **effective (market or yield) rate*
 | Coupon > Market | **Premium** | Above face value |
 | Coupon < Market | **Discount** | Below face value |
 
-### Bond Pricing
+### Bond Pricing {/* #bond-pricing */}
 
 A bond's issue price is the PV of its face value plus the PV of its interest payments, both discounted at the **market rate**.
 
@@ -108,7 +112,7 @@ Dr. Discount on bonds payable[cl]  38,609
     Cr. Bonds payable[l]              500,000
 ```
 
-### Carrying Value and Issue Costs
+### Carrying Value and Issue Costs {/* #carrying-value-and-issue-costs */}
 
 The bonds' **carrying value** is face value minus any unamortized discount, or plus any unamortized premium. It moves toward face value as the discount or premium is amortized, and it equals face value at maturity.
 
@@ -121,7 +125,7 @@ Dr. Debt issue costs[cl]       12,000
 
 The bonds' net carrying amount is then \$449,391 (\$461,391 - \$12,000). The effective rate becomes the rate that discounts the bond payments to that amount, about 5.33% per half-year instead of 5%, so first-period interest expense would be about \$23,960 (\$449,391 × 5.332%) rather than the \$23,070 computed below. To keep the numbers simple, the rest of the Grizzly example ignores issue costs.
 
-### Amortizing a Discount or Premium
+### Amortizing a Discount or Premium {/* #amortizing-a-discount-or-premium */}
 
 GAAP requires the **effective interest method**. It applies a constant rate (the market rate at issuance) to the carrying value each period, so interest expense always reflects the true cost of the borrowing:
 
@@ -163,7 +167,7 @@ The **straight-line method**, which allocates the same amount of discount or pre
 
 ---
 
-## Bonds Issued Between Interest Dates
+## Bonds Issued Between Interest Dates {/* #bonds-issued-between-interest-dates */}
 
 When bonds are issued between interest payment dates, the buyer pays the issuer **accrued interest** from the last interest date to the issue date. The issuer then pays a full interest payment on the next interest date, so the buyer gets its money back and ends up with interest only for the time it actually held the bond.
 
@@ -183,7 +187,7 @@ Dr. Interest expense[x]         4,000
     Cr. Cash[a]                         6,000
 ```
 
-## Year-End Accrual
+## Year-End Accrual {/* #year-end-accrual */}
 
 If the fiscal year-end falls between interest payment dates, accrue interest from the last payment date to year-end. Bear Co. has \$300,000 of 8% bonds (interest paid semiannually on April 1 and October 1) and a December 31 year-end. Accrued interest from October 1 to December 31 (3 months):
 
@@ -200,7 +204,7 @@ If the bonds were issued at a premium or discount, the issuer also records amort
 
 ---
 
-## Debt Covenants
+## Debt Covenants {/* #debt-covenants */}
 
 Lenders protect themselves with **covenants**, which are conditions written into the debt agreement. Some limit what the borrower may do (for example, pay dividends above a set amount). Others require the borrower to maintain financial ratios, such as a minimum current ratio or a maximum debt-to-equity ratio. Violating a covenant is a **technical default**, even if every payment has been made on time.
 
@@ -221,15 +225,15 @@ Bear Co. has violated the interest coverage covenant. A violation matters for cl
 
 ---
 
-## Changing the Terms of Debt
+## Changing the Terms of Debt {/* #changing-the-terms-of-debt */}
 
 Borrowers and lenders often renegotiate debt: a lower rate, a longer maturity, a smaller principal. The accounting depends on two questions, asked in order. First, is the change a **troubled debt restructuring**? If not, is it a **modification** or an **extinguishment**?
 
-### Troubled Debt Restructuring
+### Troubled Debt Restructuring {/* #troubled-debt-restructuring */}
 
 A **troubled debt restructuring (TDR)** occurs when the creditor, because of the debtor's **financial difficulty**, grants a **concession** it would not otherwise consider. Both elements are required. Signs of financial difficulty include a current or probable default, bankruptcy proceedings, substantial doubt about the debtor's ability to continue as a going concern, and an inability to obtain funds elsewhere at market rates. A concession exists when the debtor's effective borrowing rate on the restructured debt is **lower** than the effective rate on the old debt. The debtor accounts for a TDR under ASC 470-60, and the method depends on how the debt is settled or changed.
 
-#### Transfer of Assets
+#### Transfer of Assets {/* #transfer-of-assets */}
 
 The debtor first adjusts the transferred asset to fair value, recognizing an ordinary gain or loss on disposition. It then recognizes a **gain on restructuring** for the excess of the debt's carrying amount over the asset's fair value.
 
@@ -245,11 +249,11 @@ Dr. Notes payable[l]          500,000
     Cr. Gain on restructuring[g]      150,000
 ```
 
-#### Equity Transfer
+#### Equity Transfer {/* #equity-transfer */}
 
 If the debtor issues equity instead, it records the shares at fair value. The difference between the carrying amount of the debt and the fair value of the shares is a gain on restructuring.
 
-#### Modification of Terms
+#### Modification of Terms {/* #modification-of-terms */}
 
 When the terms are modified, the debtor compares the **total undiscounted future cash payments** under the new terms with the **carrying amount** of the debt (including accrued interest):
 
@@ -267,7 +271,7 @@ Dr. Interest payable[l]        50,000
 
 Creditors no longer apply separate TDR accounting. ASU 2022-02 eliminated the creditor TDR recognition and measurement guidance for entities that apply the current expected credit loss (CECL) model in ASC 326. A creditor now accounts for the change under the general loan modification guidance and measures credit losses under CECL. The rules above are for the **debtor**.
 
-### Modification or Extinguishment
+### Modification or Extinguishment {/* #modification-or-extinguishment */}
 
 If the change is not a TDR, ASC 470-50 asks whether the new terms are **substantially different** from the old ones. They are if the present value of the cash flows under the new terms differs by **at least 10%** from the present value of the remaining cash flows under the original terms, with both discounted at the **original effective interest rate**.
 
@@ -283,7 +287,7 @@ For example, if the remaining cash flows on Grizzly Inc.'s note have a present v
 
 ---
 
-## Extinguishment of Debt
+## Extinguishment of Debt {/* #extinguishment-of-debt */}
 
 When bonds are retired before maturity (called, or repurchased on the open market), the difference between the **reacquisition price** and the **net carrying amount** is a gain or loss. The net carrying amount is face value plus any unamortized premium, or minus any unamortized discount and issue costs.
 
@@ -308,7 +312,7 @@ The gain or loss is reported in **income from continuing operations**. The extra
 
 ---
 
-## Convertible Bonds and Induced Conversions
+## Convertible Bonds and Induced Conversions {/* #convertible-bonds-and-induced-conversions */}
 
 **Convertible bonds** let the holder exchange the bonds for a fixed number of the issuer's common shares. For most convertible debt, the issuer records the entire proceeds as a single liability, exactly like ordinary bonds. (The main exceptions are a conversion feature that must be separated as a derivative and debt issued at a substantial premium.) When holders convert under the original terms, the issuer moves the carrying amount of the debt, including any unamortized discount or premium, into equity. **No gain or loss** is recognized.
 

@@ -1,12 +1,16 @@
+---
+uid: far-property-plant-and-equipment
+---
+
 # Property, Plant, and Equipment (PP&E)
 
 Property, plant, and equipment (PP&E) are the **tangible, long-lived assets** a business uses to operate: its land, buildings, machinery, and vehicles. Under U.S. generally accepted accounting principles (GAAP), PP&E is carried at **historical cost** less accumulated depreciation and any impairment losses. The life of an asset gives this chapter its structure: what goes into the cost at acquisition, how that cost is spread over the asset's useful life, when the carrying amount must be written down, and what happens when the asset is held for sale or disposed of. The chapter ends with the rollforward that ties these pieces together, a common simulation format.
 
-## What Qualifies as PP&E
+## What Qualifies as PP&E {/* #what-qualifies-as-ppe */}
 
 An asset is PP&E when it is **used in operations** (not held for investment or resale), has **physical substance** (which distinguishes it from intangible assets), and has a **useful life longer than one year** or one operating cycle. Land that serves as a plant site is PP&E; land held as a speculative investment is not, and it is reported with investments. All PP&E except land is depreciated, because land has an unlimited useful life.
 
-## Initial Measurement: Historical Cost
+## Initial Measurement: Historical Cost {/* #initial-measurement-historical-cost */}
 
 PP&E is recorded at the **total cost to acquire the asset and prepare it for its intended use**. The test is whether a cost was necessary to get the asset ready. Costs that meet it are capitalized; costs that do not, such as repairing damage caused by careless installation, are expensed.
 
@@ -18,7 +22,7 @@ PP&E is recorded at the **total cost to acquire the asset and prepare it for its
 | Asset retirement obligations (AROs) | Present value (PV) of legally required future removal or restoration costs (debit the asset, credit a liability) |
 | Interest during construction | Capitalized for qualifying assets (see below) |
 
-### Land and Land Improvements
+### Land and Land Improvements {/* #land-and-land-improvements */}
 
 Land is recorded at all costs to acquire it and prepare it for use: the purchase price, closing costs (title search, legal fees, recording fees), any liens or back taxes the buyer assumes, permanent improvements such as grading and draining, and the cost of demolishing old structures, net of any salvage proceeds.
 
@@ -29,7 +33,7 @@ Dr. Land improvements[a]          80,000
     Cr. Cash[a]                       80,000
 ```
 
-### Basket (Lump-Sum) Purchases
+### Basket (Lump-Sum) Purchases {/* #basket-lump-sum-purchases */}
 
 When several assets are acquired for one price, the total cost is **allocated based on relative fair values**. The allocation matters because land is not depreciated and buildings and equipment are depreciated over different lives.
 
@@ -49,7 +53,7 @@ Dr. Equipment[a]                  90,000
     Cr. Cash[a]                      900,000
 ```
 
-### Donated Assets
+### Donated Assets {/* #donated-assets */}
 
 A business that **receives** a donated asset records it at **fair value** on the date of donation and recognizes contribution revenue (or a gain). If a private foundation gives Bear Co. a building worth \$500,000:
 
@@ -60,7 +64,7 @@ Dr. Building[a]                   500,000
 
 The rule comes from Accounting Standards Codification (ASC) 958-605, which covers contributions received by business entities as well as by not-for-profit entities. Grants from governments to business entities will get their own model under ASU 2025-10 (Topic 832), which is not eligible for testing until January 1, 2029.
 
-### Constructed Assets and Capitalized Interest
+### Constructed Assets and Capitalized Interest {/* #constructed-assets-and-capitalized-interest */}
 
 When a company builds an asset for its own use, or builds a discrete project for sale or lease (such as a ship or a real estate development), the interest it incurs during construction is part of the asset's cost. Such an asset is a **qualifying asset**. Interest is not capitalized on inventory that is routinely produced in large quantities, or on assets that are already in use or ready for use.
 
@@ -93,7 +97,7 @@ Dr. Interest expense[x]            70,000
     Cr. Interest payable[l]           105,000
 ```
 
-## Costs After Acquisition
+## Costs After Acquisition {/* #costs-after-acquisition */}
 
 Once an asset is in service, the question for each new cost is whether it merely keeps the asset working or makes it better. **Ordinary repairs and maintenance** keep the asset in normal operating condition and are expensed as incurred. **Improvements and extraordinary repairs** extend the useful life or increase capacity or efficiency, and they are capitalized.
 
@@ -111,7 +115,7 @@ Dr. Equipment[a]                      15,000
 
 Many textbooks debit accumulated depreciation instead of the asset when a cost extends useful life, on the theory that the overhaul restores past wear. Either way, book value rises by \$15,000.
 
-## Depreciation
+## Depreciation {/* #depreciation */}
 
 Depreciation **systematically allocates** the cost of a tangible asset, less its salvage value, over its useful life. It is a cost allocation process, not an attempt to track the asset's market value.
 
@@ -145,7 +149,7 @@ $$
 \text{Depreciation} = \frac{\text{Cost} - \text{Salvage value}}{\text{Total estimated units}} \times \text{Units produced}
 $$
 
-### Comparing the Methods
+### Comparing the Methods {/* #comparing-the-methods */}
 
 Panda Industries purchases equipment for \$100,000 with a \$10,000 salvage value and a five-year useful life:
 
@@ -160,7 +164,7 @@ Panda Industries purchases equipment for \$100,000 with a \$10,000 salvage value
 
 SYD uses a denominator of 15 (5 × 6 ÷ 2), so Year 1 is 5/15 of \$90,000. DDB uses a 40% rate (2 × 1/5) applied to beginning book value: \$100,000 in Year 1, \$60,000 in Year 2, and so on. Book value at the start of Year 5 is \$12,960, so Year 5 DDB depreciation is limited to \$2,960, which brings book value down to the \$10,000 salvage value and no lower. Every method depreciates the same \$90,000 in total; only the timing differs.
 
-### Component and Composite Depreciation
+### Component and Composite Depreciation {/* #component-and-composite-depreciation */}
 
 **Component depreciation** depreciates each significant part of an asset separately, such as an aircraft's engines and its airframe. U.S. GAAP permits it but does not require it.
 
@@ -172,7 +176,7 @@ $$
 
 Under composite depreciation, **no gain or loss** is recognized when an individual asset is retired. The asset's cost is removed, the proceeds are recorded, and the difference goes to accumulated depreciation.
 
-## Depletion of Natural Resources
+## Depletion of Natural Resources {/* #depletion-of-natural-resources */}
 
 Natural resources such as oil, gas, minerals, and timber are consumed as they are extracted, so their cost is allocated through **depletion**, using the units-of-production approach:
 
@@ -193,7 +197,7 @@ Dr. Inventory (ore)[a]           725,000
     Cr. Accumulated depletion[ca]    725,000
 ```
 
-## Impairment of Assets Held for Use
+## Impairment of Assets Held for Use {/* #impairment-of-assets-held-for-use */}
 
 An asset's carrying amount should not exceed what the company can recover from it. Under ASC 360, a long-lived asset held for use is tested for impairment whenever events or changes in circumstances (**triggering events**) indicate that its carrying amount may not be recoverable. Examples include a significant drop in the asset's market price, a major adverse change in how it is used, or a history of operating losses tied to it. The test has two steps:
 
@@ -216,7 +220,7 @@ Dr. Impairment loss[lo]          300,000
 
 The \$500,000 carrying amount becomes the asset's new cost basis, and depreciation continues over the remaining useful life. For assets held for use, impairment losses are **never reversed** under U.S. GAAP, even if fair value later recovers.
 
-## Assets Held for Sale
+## Assets Held for Sale {/* #assets-held-for-sale */}
 
 An asset (or group of assets) that a company plans to sell is classified as **held for sale** when **all** of the following criteria are met:
 
@@ -247,7 +251,7 @@ Dr. Loss on write-down of asset held for sale[lo] 35,000
 
 If fair value less costs to sell rises to \$395,000 at year-end, Sloth recognizes a \$20,000 gain. If it rose to \$420,000, the gain would be limited to \$35,000, the loss previously recognized, so the building would never be carried above its \$410,000 carrying amount at the date it was classified as held for sale.
 
-## Disposals
+## Disposals {/* #disposals */}
 
 To record a disposal, first record depreciation up to the disposal date. Then remove the asset's cost and accumulated depreciation, and recognize a gain or loss for the difference between any proceeds and book value.
 
@@ -271,7 +275,7 @@ Dr. Accumulated depreciation[ca]   35,000
     Cr. Gain on involuntary conversion[g]  45,000
 ```
 
-## Rollforwards and Subledger Reconciliations
+## Rollforwards and Subledger Reconciliations {/* #rollforwards-and-subledger-reconciliations */}
 
 A **PP&E rollforward** explains the change in gross cost and accumulated depreciation from the beginning of the year to the end. Each column follows the same pattern: beginning balance, plus additions, less disposals, equals ending balance. Net PP&E is gross cost less accumulated depreciation.
 
@@ -289,7 +293,7 @@ The disposal row removes the asset's full cost and its accumulated depreciation,
 
 The fixed asset subledger lists each asset with its cost, accumulated depreciation, and location, and its totals should agree with the general ledger. When they do not, common causes are an asset disposed of in the field but never removed from the records, a repair that was capitalized (or an improvement that was expensed), an addition recorded in the ledger but not the subledger, and depreciation computed on the wrong life or method. Each difference should be traced to its source before the general ledger is adjusted. [Exercise 4 in Reconciliations and Rollforwards](../accounting-basics/reconciliations-and-rollforwards.md#exercise-4-grizzly-inc-property-plant-and-equipment) rolls Grizzly's balances forward another year, with a transfer from construction in progress, a sale, a retirement, and an impairment, and reconciles a fixed asset register that disagrees with the general ledger.
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic                          | Key Rule                                        |
 | ------------------------------ | ----------------------------------------------- |

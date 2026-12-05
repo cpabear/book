@@ -1,10 +1,14 @@
+---
+uid: aud-risk-assessment-procedures
+---
+
 # Risk Assessment Procedures
 
 The modern audit is **risk-based**. Instead of testing everything equally, the auditor identifies where material misstatements are most likely and concentrates the work there. The previous chapter described what the auditor learns about the entity; this chapter explains how the auditor turns that understanding into an assessment of risk. It covers the risk assessment procedures themselves, the audit risk model, inherent risk and the inherent risk factors introduced by SAS 145, control risk, significant risks, the "stand-back" requirement, and how the assessed risk sets the level of detection risk and the substantive work that follows. The AICPA standard is AU-C 315, as revised by SAS 145; the PCAOB standard is AS 2110.
 
 ---
 
-## The Procedures
+## The Procedures {/* #the-procedures */}
 
 **Risk assessment procedures** are the procedures the auditor performs to understand the entity and its environment, the applicable financial reporting framework, and its system of internal control, and to identify and assess the risks of material misstatement. They are required in every audit and consist of:
 
@@ -16,7 +20,7 @@ The engagement team also **discusses** how the entity's financial statements cou
 
 ---
 
-## The Audit Risk Model
+## The Audit Risk Model {/* #the-audit-risk-model */}
 
 **Audit risk** is the risk that the auditor expresses an inappropriate opinion when the financial statements are materially misstated; in practice, the risk of giving a clean opinion on materially misstated statements. The auditor reduces audit risk to an acceptably low level.
 
@@ -30,7 +34,7 @@ $$\text{RMM} = \text{Inherent Risk} \times \text{Control Risk}$$
 
 ---
 
-## Inherent Risk and the Inherent Risk Factors
+## Inherent Risk and the Inherent Risk Factors {/* #inherent-risk-and-the-inherent-risk-factors */}
 
 **Inherent risk** is the susceptibility of an assertion to a misstatement that could be material, **before considering any related controls**. SAS 145 asks the auditor to assess inherent risk by considering the **inherent risk factors**, the characteristics of events or conditions that affect how likely an assertion is to be misstated:
 
@@ -48,7 +52,7 @@ Inherent risk is assessed on a **spectrum**, from lower to higher, by considerin
 
 ---
 
-## Control Risk
+## Control Risk {/* #control-risk */}
 
 **Control risk** is the risk that a material misstatement will **not be prevented, or detected and corrected, on a timely basis** by the entity's internal control. SAS 145 requires the auditor to assess control risk **separately** from inherent risk. Control risk can be assessed below the maximum only if the auditor plans to **test** the operating effectiveness of the related controls. If the auditor does not plan to test them, control risk is at the **maximum**, and the risk of material misstatement equals inherent risk. Even effective controls cannot reduce control risk to zero, because all controls have inherent limitations.
 
@@ -56,7 +60,7 @@ Inherent risk is assessed on a **spectrum**, from lower to higher, by considerin
 
 ---
 
-## Financial Statement Level and Assertion Level
+## Financial Statement Level and Assertion Level {/* #financial-statement-level-and-assertion-level */}
 
 The auditor identifies and assesses risks at two levels:
 
@@ -69,7 +73,7 @@ A risk of material misstatement is **identified** when there is a reasonable pos
 
 ---
 
-## Significant Risks
+## Significant Risks {/* #significant-risks */}
 
 A **significant risk** is an identified risk of material misstatement for which the assessed inherent risk is **close to the upper end of the spectrum**, or one that another standard says must be treated as significant. The risks that must always be treated as significant include the **fraud risks** (the presumed risk in revenue recognition and the risk of management override, covered in [Fraud Risk](./fraud-risk.md)) and significant related party transactions outside the normal course of business (covered in [Auditing Related Parties](../auditing-specific-accounts-and-transactions/auditing-related-parties.md)). PCAOB AS 2110 defines a significant risk more briefly, as a risk of material misstatement that requires special audit consideration, and also treats every fraud risk as significant.
 
@@ -81,13 +85,13 @@ Significant risks carry extra requirements:
 
 ---
 
-## The Stand-Back Requirement
+## The Stand-Back Requirement {/* #the-stand-back-requirement */}
 
 After identifying the significant classes of transactions, account balances, and disclosures, the auditor **stands back** and looks at the material items that were **not** identified as significant. For each one, the auditor evaluates whether that conclusion is still appropriate. This guards against an overlooked risk. Separately, the auditor must perform substantive procedures for every material class of transactions, account balance, and disclosure, whether or not it was assessed as significant.
 
 ---
 
-## Detection Risk and the Auditor's Response
+## Detection Risk and the Auditor's Response {/* #detection-risk-and-the-auditors-response */}
 
 Detection risk moves **opposite** to the risk of material misstatement. The higher the assessed RMM, the lower the detection risk the auditor can accept, and the more persuasive the substantive evidence must be.
 
@@ -118,7 +122,7 @@ Once procedures are performed, the misstatements found are classified as factual
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Concept | Key Point |
 |---|---|

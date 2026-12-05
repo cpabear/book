@@ -1,10 +1,14 @@
+---
+uid: aud-auditing-receivables-and-revenue
+---
+
 # Auditing Receivables and Revenue
 
 Revenue is usually the largest number on the income statement and the one management is most tempted to inflate, which is why auditing standards presume a risk of fraud in revenue recognition. Receivables travel with revenue: a fictitious sale leaves behind a fictitious receivable. This chapter starts with the controls in the revenue cycle, then explains the fraud presumption and the substantive procedures that respond to it: tests in both directions, cutoff, confirmation of receivables, and evaluation of the allowance for credit losses.
 
 ---
 
-## Controls in the Revenue Cycle
+## Controls in the Revenue Cycle {/* #controls-in-the-revenue-cycle */}
 
 A well-controlled revenue cycle splits the work so that no one person can both create a sale and hide its effects.
 
@@ -24,7 +28,7 @@ The same logic applies to write-offs. Writing off an uncollectible account shoul
 
 ---
 
-## Revenue Is a Presumed Fraud Risk
+## Revenue Is a Presumed Fraud Risk {/* #revenue-is-a-presumed-fraud-risk */}
 
 Under AU-C 240 (AICPA) and AS 2401 (PCAOB), the auditor presumes that there are **risks of material misstatement due to fraud in revenue recognition**. The auditor identifies which types of revenue, transactions, or assertions give rise to that risk. Common schemes include recording fictitious sales, recognizing revenue before control transfers to the customer, bill-and-hold arrangements that do not meet the criteria, and side agreements that give customers rights of return the contract does not show. The presumption can be overcome, for example when an entity has a single, simple type of revenue such as rent from one property, but the auditor must document the reasons.
 
@@ -32,7 +36,7 @@ The response typically combines several procedures: confirming contract terms (i
 
 ---
 
-## Testing in Both Directions
+## Testing in Both Directions {/* #testing-in-both-directions */}
 
 The direction of a test determines which assertion it addresses.
 
@@ -47,7 +51,7 @@ Ask where the sample came from. A sample drawn from the **journal or ledger** ca
 
 ---
 
-## Cutoff
+## Cutoff {/* #cutoff */}
 
 Cutoff testing checks that sales near year-end are recorded in the right period. Under ASC 606, revenue from selling goods is recognized when control passes to the customer, which for shipped goods often depends on the shipping terms: FOB shipping point usually transfers control at shipment, and FOB destination at delivery. The auditor examines shipping documents for the last few days before and the first few days after year-end and compares them to the dates and terms of the recorded sales. The auditor also reviews credit memos and returns recorded after year-end, since a large return in January may reveal a December sale that should not have been recorded.
 
@@ -55,11 +59,11 @@ If Cub Entertainment shipped goods FOB shipping point on January 2 but recorded 
 
 ---
 
-## Confirming Receivables
+## Confirming Receivables {/* #confirming-receivables */}
 
 Confirmation sends a request directly to the customer and asks the customer to respond directly to the auditor. It is strong evidence that a receivable **exists**, because it comes from an independent outside party. It is weaker evidence of **valuation**: a customer may confirm that it owes \$50,000 and still be unable to pay.
 
-### When Confirmation Is Expected
+### When Confirmation Is Expected {/* #when-confirmation-is-expected */}
 
 The two standard setters both expect receivables to be confirmed, but they frame the rule differently.
 
@@ -73,7 +77,7 @@ An auditor who does not confirm must document how the presumption was overcome.
 
 **Issuers (PCAOB).** AS 2310 requires the auditor to confirm receivables or to obtain the evidence by **directly accessing** information held by a knowledgeable external source. If neither is feasible, the auditor performs other substantive procedures, including tests of details that obtain external evidence indirectly, such as examining subsequent cash receipts. When a significant risk involves receivables and the auditor neither confirmed nor used direct access, the auditor must tell the audit committee.
 
-### Positive, Negative, and Blank Requests
+### Positive, Negative, and Blank Requests {/* #positive-negative-and-blank-requests */}
 
 | Type | What it asks | When it fits |
 |---|---|---|
@@ -89,7 +93,7 @@ Exceptions, nonresponses, and the alternative procedures that replace a missing 
 
 ---
 
-## The Allowance for Credit Losses
+## The Allowance for Credit Losses {/* #the-allowance-for-credit-losses */}
 
 The allowance is an accounting estimate, so the approaches in [Auditing Accounting Estimates](./auditing-accounting-estimates.md) apply. Typical procedures include:
 
@@ -101,6 +105,6 @@ The allowance is an accounting estimate, so the approaches in [Auditing Accounti
 
 ---
 
-## Presentation and Disclosure
+## Presentation and Disclosure {/* #presentation-and-disclosure */}
 
 The auditor also checks that the notes and the balance sheet tell users what they need to know: receivables that have been **pledged, factored, or sold** (which also bear on the rights assertion), receivables from related parties, concentrations of credit risk, the entity's revenue recognition policies, and the disaggregation of revenue and contract balances required by ASC 606.

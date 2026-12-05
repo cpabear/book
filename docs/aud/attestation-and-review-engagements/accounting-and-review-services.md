@@ -1,3 +1,7 @@
+---
+uid: aud-accounting-and-review-services
+---
+
 # Accounting and Review Services
 
 Many private companies need financial statements but do not need an audit. An owner may want monthly statements for running the business, and a bank may accept reviewed statements for a line of credit. The **Statements on Standards for Accounting and Review Services (SSARSs)**, issued by the AICPA's Accounting and Review Services Committee (ARSC), govern these engagements for **nonissuers**. This chapter climbs the ladder of service one step at a time: preparation (no report, no assurance), compilation (a report, but no assurance), and review (limited assurance). It then covers misstatements found along the way and facts discovered after the report date.
@@ -6,7 +10,7 @@ SSARSs never apply to issuers. Reviews of quarterly information are a separate t
 
 ---
 
-## Overview of Service Levels
+## Overview of Service Levels {/* #overview-of-service-levels */}
 
 | Engagement | Standard | Assurance | Report | Independence |
 |---|---|---|---|---|
@@ -20,7 +24,7 @@ All three also follow **AR-C 60**, the general principles section, which covers 
 
 ---
 
-## Preparation Engagements (AR-C 70)
+## Preparation Engagements (AR-C 70) {/* #preparation-engagements-ar-c-70 */}
 
 In a **preparation engagement**, the accountant is engaged to prepare financial statements from the entity's records. The accountant does not verify the information, does not issue a report, and provides no assurance. Because no report goes out, the standard protects users another way: **each page** of the financial statements must carry a statement such as "No assurance is provided on these financial statements." If the accountant cannot include that statement on each page, the accountant does one of three things: issues a disclaimer that makes clear no assurance is provided, performs a compilation instead, or withdraws from the engagement.
 
@@ -28,17 +32,17 @@ Independence is not required, and because there is no report, a lack of independ
 
 **Example:** Bear Co.'s management wants monthly financial statements for internal decision-making. Its CPA prepares a balance sheet and income statement, omits the notes, and puts this legend on each page: "No assurance is provided on these financial statements. Substantially all disclosures required by accounting principles generally accepted in the United States of America are not included."
 
-### Statements Prepared During a Consulting Engagement (SSARS 27)
+### Statements Prepared During a Consulting Engagement (SSARS 27) {/* #statements-prepared-during-a-consulting-engagement-ssars-27 */}
 
 Accountants who provide client advisory services often produce financial statements along the way. **SSARS 27**, issued in April 2025, clarifies that AR-C 70 does not apply to financial statements prepared as part of a consulting engagement performed under the AICPA's consulting standards (CS 100) when preparing the statements is not the primary objective of that engagement. A CPA who is hired to build a cash flow model and produces monthly statements as a by-product is performing a consulting service, not a preparation engagement. If preparing the statements is the primary objective, AR-C 70 still applies, whatever the engagement is called. SSARS 27 is effective for periods ending on or after December 15, 2026, and is eligible for testing starting January 1, 2027.
 
 ---
 
-## Compilation Engagements (AR-C 80)
+## Compilation Engagements (AR-C 80) {/* #compilation-engagements-ar-c-80 */}
 
 In a **compilation engagement**, the accountant applies accounting and financial reporting expertise to help management present financial statements, and then issues a **compilation report**. The work is still not designed to find errors. The accountant must understand the applicable financial reporting framework and the entity's significant accounting policies, then **read the financial statements** to consider whether they are appropriate in form and free from obvious material misstatement. The accountant is not required to make inquiries, perform analytical procedures, or verify anything. If the accountant learns that information supplied by management is incorrect or incomplete, the accountant asks for corrected information.
 
-### The Compilation Report
+### The Compilation Report {/* #the-compilation-report */}
 
 The compilation report is short. It must include:
 
@@ -50,7 +54,7 @@ The compilation report is short. It must include:
 
 A title is **not required**. If management elects to omit substantially all disclosures, the report adds a paragraph saying so.
 
-### Independence in a Compilation
+### Independence in a Compilation {/* #independence-in-a-compilation */}
 
 An accountant who is not independent may still perform a compilation but must add a statement to the report: "We are not independent with respect to Polar Inc." The accountant may, but need not, explain why. If the accountant chooses to give reasons, **all** of the reasons must be described.
 
@@ -58,13 +62,13 @@ An accountant who is not independent may still perform a compilation but must ad
 
 ---
 
-## Review Engagements (AR-C 90)
+## Review Engagements (AR-C 90) {/* #review-engagements-ar-c-90 */}
 
 A **review engagement** gives users **limited assurance**: the accountant reports whether he or she is aware of any material modifications that should be made for the statements to conform with the applicable framework. A review is much more than a compilation and much less than an audit. The accountant does not obtain an understanding of internal control, assess fraud risk, confirm balances, or observe inventory. The evidence comes mainly from **inquiry** and **analytical procedures**, focused on the areas where the accountant believes misstatements are most likely. The accountant also determines materiality for the financial statements as a whole and uses it to design the procedures and evaluate the results.
 
 Three requirements set a review apart from a compilation: the accountant must be **independent**, must perform procedures and accumulate review evidence, and must obtain a **management representation letter**.
 
-### Review Procedures
+### Review Procedures {/* #review-procedures */}
 
 **Inquiries** are directed to members of management who have responsibility for financial and accounting matters. Typical topics are:
 
@@ -76,7 +80,7 @@ Three requirements set a review apart from a compilation: the accountant must be
 
 **Analytical procedures** compare recorded amounts with expectations the accountant develops, for example current-year amounts against the prior year or budget, or gross margin trends against the industry. Unexpected differences are investigated, usually through further inquiry. The accountant also obtains evidence that the financial statements agree or reconcile with the accounting records.
 
-### The Review Report
+### The Review Report {/* #the-review-report */}
 
 The review report is titled with the word "independent" (for example, "Independent Accountant's Review Report"). It describes management's responsibility and the accountant's responsibility, states that a review is substantially less in scope than an audit and that no opinion is expressed, states that the accountant is required to be independent and to meet other ethical requirements, and gives the conclusion in negative-assurance form:
 
@@ -90,7 +94,7 @@ An accountant who is **not independent cannot perform a review** and must declin
 
 :::
 
-### Compilation and Review Compared
+### Compilation and Review Compared {/* #compilation-and-review-compared */}
 
 | Feature | Compilation (AR-C 80) | Review (AR-C 90) |
 |---|---|---|
@@ -102,7 +106,7 @@ An accountant who is **not independent cannot perform a review** and must declin
 
 ---
 
-## When the Statements Are Materially Misstated
+## When the Statements Are Materially Misstated {/* #when-the-statements-are-materially-misstated */}
 
 If the accountant becomes aware during a compilation or review that the statements contain a material departure from the framework (including inadequate disclosure), the first step is to ask management to correct it. If management refuses:
 
@@ -114,7 +118,7 @@ A review has no disclaimer. If the accountant cannot complete the review procedu
 
 ---
 
-## Subsequent Discovery of Facts
+## Subsequent Discovery of Facts {/* #subsequent-discovery-of-facts */}
 
 Sometimes the accountant learns, after the report date, of facts that existed at that date and might have changed the report. This applies to both compilations and reviews, even though the engagement is over. The accountant should:
 
@@ -125,7 +129,7 @@ Sometimes the accountant learns, after the report date, of facts that existed at
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Engagement | Standard | Assurance | Independence | Report | Key Procedures |
 |---|---|---|---|---|---|

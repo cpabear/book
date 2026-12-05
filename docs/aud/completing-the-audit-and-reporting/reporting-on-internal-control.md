@@ -1,3 +1,7 @@
+---
+uid: aud-reporting-on-internal-control
+---
+
 # Reporting on Internal Control
 
 In an ordinary financial statement audit, the auditor considers internal control only to plan the work and never says publicly whether the controls are effective. In an **integrated audit**, the auditor goes further and gives a separate opinion on the effectiveness of the entity's **internal control over financial reporting (ICFR)**. For larger public companies, SOX requires it. This chapter explains when an integrated audit is required, the top-down approach the auditor uses, how deficiencies are classified and communicated, the possible opinions and what the report contains, how the two opinions relate, and the choice between combined and separate reports.
@@ -6,7 +10,7 @@ The governing standard for issuers is **PCAOB AS 2201**, *An Audit of Internal C
 
 ---
 
-## When an Integrated Audit Is Required
+## When an Integrated Audit Is Required {/* #when-an-integrated-audit-is-required */}
 
 Under SOX Section 404(a), the management of every public company must assess and report on the effectiveness of ICFR each year, using a suitable framework (almost always COSO). Under Section 404(b), the company's auditor must also attest to ICFR, but only for **accelerated filers and large accelerated filers**. Smaller public companies (non-accelerated filers) and emerging growth companies provide management's assessment without an auditor's opinion on ICFR.
 
@@ -20,7 +24,7 @@ In an integrated audit, the auditor:
 
 ---
 
-## The Top-Down, Risk-Based Approach
+## The Top-Down, Risk-Based Approach {/* #the-top-down-risk-based-approach */}
 
 The auditor does not test every control. AS 2201 requires a **top-down approach** that focuses on the controls that matter most:
 
@@ -36,7 +40,7 @@ The amount of evidence the auditor needs for each control depends on the risk as
 
 ---
 
-## Classifying Control Deficiencies
+## Classifying Control Deficiencies {/* #classifying-control-deficiencies */}
 
 AS 2201 uses three levels of severity.
 
@@ -54,7 +58,7 @@ Some situations are **indicators of a material weakness**: fraud of any size by 
 
 ---
 
-## Communicating Deficiencies
+## Communicating Deficiencies {/* #communicating-deficiencies */}
 
 AS 2201 requires the auditor to communicate **in writing**:
 
@@ -68,7 +72,7 @@ If the auditor concludes that the audit committee's oversight of financial repor
 
 ---
 
-## The Opinion on Internal Control
+## The Opinion on Internal Control {/* #the-opinion-on-internal-control */}
 
 The auditor forms the opinion by evaluating evidence from all sources: its own tests of controls, the misstatements found in the financial statement audit, and every deficiency identified. It also evaluates whether management's annual report on ICFR contains the required elements and is properly presented. The opinion on ICFR has only three possible forms.
 
@@ -87,7 +91,7 @@ A financial statement opinion can be qualified; an ICFR opinion cannot. A materi
 
 :::
 
-### What the Report Contains
+### What the Report Contains {/* #what-the-report-contains */}
 
 The report on ICFR follows the same plan as the PCAOB report on the financial statements. The **Opinion on Internal Control over Financial Reporting** section states whether the company maintained, in all material respects, effective ICFR as of year-end, **based on** the criteria management used, usually the COSO 2013 framework. The **Basis for Opinion** section identifies management's report on ICFR, states that management is responsible for maintaining effective ICFR and for assessing it, gives the firm's PCAOB registration and independence, and describes the audit: obtaining an understanding of ICFR, assessing the risk that a material weakness exists, and testing and evaluating the design and operating effectiveness of controls based on that risk. A section titled **Definition and Limitations of Internal Control over Financial Reporting** defines ICFR and warns that, because of its inherent limitations, ICFR may not prevent or detect misstatements, and that controls judged effective today may become inadequate as conditions change.
 
@@ -95,7 +99,7 @@ A material weakness is not the only reason to change the report. AS 2201 also re
 
 ---
 
-## How the Two Opinions Relate
+## How the Two Opinions Relate {/* #how-the-two-opinions-relate */}
 
 The two opinions are related but separate. A material weakness means the controls could fail to prevent or detect a material misstatement, not that one actually occurred. The auditor responds to a material weakness by revisiting the nature, timing, and extent of substantive procedures in the financial statement audit. If the expanded procedures show that the financial statements are fairly presented, the auditor can give an **unmodified opinion on the financial statements** together with an **adverse opinion on ICFR**. That combination is common.
 
@@ -113,7 +117,7 @@ If a question asks whether an adverse opinion on ICFR requires a modified opinio
 
 ---
 
-## Combined or Separate Reports
+## Combined or Separate Reports {/* #combined-or-separate-reports */}
 
 The auditor may issue a **combined report** containing both opinions or **separate reports**. Either way, the reports must be **dated the same date**, because the two audits are performed together and end together.
 
@@ -123,7 +127,7 @@ When the reports are separate, each refers to the other. The report on the finan
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key point |
 |---|---|

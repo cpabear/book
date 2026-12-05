@@ -1,14 +1,18 @@
+---
+uid: far-inventory
+---
+
 # Inventory
 
 For most companies that sell goods, inventory is the largest current asset, and cost of goods sold is the largest expense. The two are linked: every dollar of cost that is not left in ending inventory ends up in cost of goods sold, so an inventory error is also an income error. FAR inventory questions usually combine three issues: who owns the goods, which cost flow assumption is used, and whether the carrying amount must be written down. This chapter takes them in that order, then covers purchase commitments, estimation methods, and the rollforward and count reconciliations that appear in simulations.
 
-## What Counts as Inventory
+## What Counts as Inventory {/* #what-counts-as-inventory */}
 
 Inventory includes goods held for sale in the ordinary course of business, goods in production, and materials that will be consumed in production. A manufacturer such as Panda Industries carries three kinds: **raw materials** (lumber waiting to be used), **work in process** (partially completed goods), and **finished goods** ready for sale. A retailer carries only merchandise inventory.
 
 The cost of inventory includes the purchase price and the costs of bringing the goods to a saleable condition and location, such as freight-in and, for a manufacturer, direct labor and allocated overhead. Purchase discounts reduce cost. Selling costs, freight-out, and abnormal amounts of waste or idle capacity are expensed as incurred rather than added to inventory.
 
-## Ownership of Goods
+## Ownership of Goods {/* #ownership-of-goods */}
 
 The first step in many inventory problems is deciding who owns the goods at year-end, because goods belong in the inventory of whoever holds title, wherever the goods happen to be.
 
@@ -21,7 +25,7 @@ For goods in transit, the shipping terms decide. Under free on board (FOB) terms
 
 In a **consignment**, the consignor ships goods to a consignee (often a retailer) who sells them on the consignor's behalf. The consignor keeps title until the consignee sells the goods to a third party. If Panda Industries sends goods costing \$18,000 to a retailer on consignment, Panda records no sale when it ships them and continues to report the \$18,000 as inventory, even though the goods sit on the retailer's shelves. The retailer never includes them in its own inventory.
 
-## Cost Flow Assumptions
+## Cost Flow Assumptions {/* #cost-flow-assumptions */}
 
 When identical units are bought at different prices, the company needs a rule for which costs go to cost of goods sold and which stay in ending inventory. U.S. generally accepted accounting principles (GAAP) permit several:
 
@@ -35,7 +39,7 @@ When identical units are bought at different prices, the company needs a rule fo
 
 A **periodic** system determines ending inventory by physical count and computes cost of goods sold at period-end. A **perpetual** system updates inventory with each purchase and sale and keeps a running balance. FIFO gives the same answer under either system. LIFO and the average methods can give different answers, because the perpetual versions apply the method at each sale date using only the units on hand at that point.
 
-### Comparing the Methods
+### Comparing the Methods {/* #comparing-the-methods */}
 
 Bear Co. purchases the following units during a period of rising prices:
 
@@ -55,7 +59,7 @@ Goods available for sale are 300 units costing \$3,600. Bear sells 220 units, so
 
 FIFO leaves the newest costs in ending inventory, and LIFO leaves the oldest. So when prices are rising, FIFO produces the highest ending inventory and the highest net income, LIFO produces the lowest of both, and weighted average falls in between. A simple memory aid: when prices rise, LIFO means lowest. The exam often asks which method gives the highest income or the highest ending inventory rather than for every journal entry.
 
-### LIFO Layers and Dollar-Value LIFO
+### LIFO Layers and Dollar-Value LIFO {/* #lifo-layers-and-dollar-value-lifo */}
 
 Under LIFO, each year in which a company buys more than it sells adds a new **layer** to inventory, priced at that year's costs, on top of the older layers. If the company later sells more than it buys, it dips into the old layers, a **LIFO liquidation**. When prices have been rising, those old, low costs flow into cost of goods sold and inflate income. A company that uses LIFO on its federal income tax return must also use it in its financial statements (the **LIFO conformity rule**), and LIFO companies commonly disclose the **LIFO reserve**, the difference between inventory at FIFO (or current cost) and at LIFO.
 
@@ -67,7 +71,7 @@ Tracking layers unit by unit is impractical for a company with thousands of prod
 
 Ending inventory under dollar-value LIFO is \$122,000. In a later year when inventory at base-year prices falls, no layer is added, and the decrease comes out of the most recent layer first, then older ones.
 
-## Subsequent Measurement
+## Subsequent Measurement {/* #subsequent-measurement */}
 
 Inventory is recorded at cost, but it may not stay there. ASC 330 requires a departure from cost when the goods' utility falls below their cost, through damage, obsolescence, or falling prices, because inventory should not be carried above what the company can recover by selling it. Which test applies depends on the cost flow method:
 
@@ -76,7 +80,7 @@ Inventory is recorded at cost, but it may not stay there. ASC 330 requires a dep
 | FIFO, average cost, and every other method except LIFO and the retail method | Lower of cost and net realizable value |
 | LIFO or the retail inventory method | Lower of cost or market |
 
-### Lower of Cost and Net Realizable Value
+### Lower of Cost and Net Realizable Value {/* #lower-of-cost-and-net-realizable-value */}
 
 **Net realizable value (NRV)** is the estimated selling price in the ordinary course of business, less reasonably predictable costs of completion, disposal, and transportation:
 
@@ -99,7 +103,7 @@ Dr. Loss on inventory write-down[lo]    6,500
 
 The written-down amount becomes the new cost basis. GAAP does not allow the write-down to be reversed if prices later recover (other than a recovery within the same fiscal year in interim reports).
 
-### Lower of Cost or Market
+### Lower of Cost or Market {/* #lower-of-cost-or-market */}
 
 Inventory measured using LIFO or the retail inventory method is carried at the **lower of cost or market (LCM)**. Here "market" means replacement cost, limited by a ceiling and a floor:
 
@@ -111,7 +115,7 @@ Then compare market with cost and report the lower amount.
 
 Grizzly Inc. uses LIFO. One item has a cost of \$100, a replacement cost of \$70, an expected selling price of \$110, costs to sell of \$20, and a normal profit margin of \$15. The ceiling is \$90 (\$110 - \$20) and the floor is \$75 (\$90 - \$15). Replacement cost of \$70 is below the floor, so market is \$75. Because market is below cost, the item is written down by \$25 to \$75.
 
-## Firm Purchase Commitments
+## Firm Purchase Commitments {/* #firm-purchase-commitments */}
 
 A company may sign a noncancelable contract to buy inventory at a fixed price in the future. If the market price falls below the contract price before delivery, the company has a loss on a contract it cannot escape, and it recognizes that loss in the period of the decline rather than waiting for the goods to arrive.
 
@@ -130,11 +134,11 @@ Dr. Estimated liability on purchase commitment[l]   16,000
     Cr. Cash[a]   90,000
 ```
 
-## Estimating Ending Inventory
+## Estimating Ending Inventory {/* #estimating-ending-inventory */}
 
 When a physical count is not practical, for example at an interim date or after a fire destroys the warehouse, companies estimate ending inventory from historical relationships. The gross profit method is only an estimate. The retail inventory method goes further: many retailers use it as their costing method in annual financial statements, applying it to a physical count taken at retail prices.
 
-### Gross Profit Method
+### Gross Profit Method {/* #gross-profit-method */}
 
 The gross profit method works backward from an assumed gross profit percentage:
 
@@ -156,7 +160,7 @@ Read carefully how the percentage is expressed. A markup on cost and a gross pro
 
 :::
 
-### Retail Inventory Method
+### Retail Inventory Method {/* #retail-inventory-method */}
 
 The retail inventory method keeps track of inventory at both cost and retail prices and converts ending inventory at retail to cost using a **cost-to-retail ratio**:
 
@@ -182,7 +186,7 @@ Under the conventional method, the ratio is 60% (\$150,000 ÷ \$250,000), and en
 
 ---
 
-## Rollforwards and Count Reconciliations
+## Rollforwards and Count Reconciliations {/* #rollforwards-and-count-reconciliations */}
 
 Every inventory balance must satisfy one identity:
 

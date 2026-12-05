@@ -1,3 +1,7 @@
+---
+uid: bar-capital-structure
+---
+
 # Capital Structure
 
 Every company has to pay for its assets somehow. **Capital structure** is the mix of **debt** and **equity** it uses to do so. The choice matters because it sets the company's cost of capital, its financial risk, its earnings per share, and how close it runs to the limits in its loan agreements.
@@ -6,7 +10,7 @@ The BAR section tests whether you can calculate the cost of capital, work out ho
 
 ---
 
-## Sources of Capital
+## Sources of Capital {/* #sources-of-capital */}
 
 A company raises capital from lenders and from owners. Each source has a different cost and a different kind of risk for the company.
 
@@ -20,11 +24,11 @@ Debt is usually the cheapest source, for two reasons. Interest is tax-deductible
 
 ---
 
-## Cost of Capital
+## Cost of Capital {/* #cost-of-capital */}
 
 The cost of capital is the minimum return a company must earn on its investments to satisfy the people who provide its funds. It is calculated for each source and then blended.
 
-### Cost of Debt (After-Tax)
+### Cost of Debt (After-Tax) {/* #cost-of-debt-after-tax */}
 
 Because interest is deductible, the government in effect pays part of it. The **after-tax cost of debt** is therefore lower than the interest rate:
 
@@ -40,7 +44,7 @@ $$
 k_d = 0.06 \times (1 - 0.25) = 0.045 = 4.5\%
 $$
 
-### Cost of Common Equity
+### Cost of Common Equity {/* #cost-of-common-equity */}
 
 Shareholders have no contract that states their return, so the cost of equity has to be estimated. The exam uses two models. If a question gives you a beta and market data, use CAPM. If it gives you dividends and a growth rate, use the dividend growth model.
 
@@ -76,7 +80,7 @@ $$
 
 That is the cost of retained earnings. **Newly issued** shares cost more, because the company receives the price less flotation (issuance) costs, so divide by the net proceeds instead of $P_0$. If Polar Inc. pays flotation costs of 5% on new shares, it nets \$47.50 a share, and the cost of new equity is \$2.50 ÷ \$47.50 + 4% = 5.26% + 4% = 9.26%.
 
-### Cost of Preferred Stock
+### Cost of Preferred Stock {/* #cost-of-preferred-stock */}
 
 Preferred stock usually pays a fixed dividend with no maturity, so its cost is the dividend divided by the net proceeds from issuing it:
 
@@ -86,7 +90,7 @@ $$
 
 $D_p$ is the annual preferred dividend and $P_p$ is the net issuance price. Preferred dividends are **not** tax-deductible, so there is no tax adjustment. A preferred share that pays \$7 a year and nets the company \$100 costs \$7 ÷ \$100 = 7%.
 
-### Weighted Average Cost of Capital (WACC)
+### Weighted Average Cost of Capital (WACC) {/* #weighted-average-cost-of-capital-wacc */}
 
 WACC blends the cost of each source, weighted by its share of total capital:
 
@@ -113,7 +117,7 @@ Grizzly must earn at least **8.7%** on new investments of similar risk to create
 
 ---
 
-## Operating and Financial Leverage
+## Operating and Financial Leverage {/* #operating-and-financial-leverage */}
 
 Leverage describes how strongly earnings react to a change in sales. Fixed costs create it. Fixed operating costs create operating leverage, and fixed interest costs create financial leverage.
 
@@ -151,7 +155,7 @@ A DTL of 4.0x means a 1% increase in sales produces roughly a 4% increase in EPS
 
 ---
 
-## Solvency and Liquidity Measures
+## Solvency and Liquidity Measures {/* #solvency-and-liquidity-measures */}
 
 Lenders and analysts judge the risk in a capital structure with a handful of ratios. The general ratio families are covered in [Financial Statement Analysis](../business-analysis-historical/financial-statement-analysis.md). The ones most tied to capital structure are:
 
@@ -175,7 +179,7 @@ Capital structure decisions also affect **liquidity**, measured by working capit
 
 ---
 
-## Loan Covenants
+## Loan Covenants {/* #loan-covenants */}
 
 Lenders protect themselves with **covenants**: contractual promises the borrower makes in the loan agreement. A capital structure decision has to fit within existing covenants and any a new lender would require.
 
@@ -205,7 +209,7 @@ If a covenant violation at the balance sheet date makes long-term debt callable 
 
 ---
 
-## Financing Strategies
+## Financing Strategies {/* #financing-strategies */}
 
 When a company needs capital, management compares the alternatives against its target capital structure.
 
@@ -220,7 +224,7 @@ When a company needs capital, management compares the alternatives against its t
 
 **Convertible securities** sit between the two. Convertible bonds or convertible preferred stock carry a lower coupon than straight debt because investors accept less current income in exchange for the chance to convert into common stock. The company gets cheaper financing now, at the risk of dilution later. They appeal to management that expects the stock price to rise.
 
-### Comparing Debt and Equity: EPS Analysis
+### Comparing Debt and Equity: EPS Analysis {/* #comparing-debt-and-equity-eps-analysis */}
 
 **Example:** Sloth Security, which has 500,000 shares outstanding, needs \$2,000,000 for an expansion. It can borrow at 6% or issue 100,000 new shares at \$20. Expected EBIT after the expansion is \$800,000, and the tax rate is 25%.
 
@@ -237,7 +241,7 @@ $$
 
 Above \$720,000 of EBIT, debt gives higher EPS. Below it, equity does. Management has to weigh that higher expected EPS against the added risk, the lower interest coverage, and any covenant limits.
 
-### Effects on the Financial Statements
+### Effects on the Financial Statements {/* #effects-on-the-financial-statements */}
 
 Each choice flows through the statements differently. Debt adds a liability and creates interest expense, which lowers pretax income but also lowers taxes (the **interest tax shield**). New equity adds to common stock and additional paid-in capital, has no income statement cost, and spreads earnings over more shares. Retaining earnings instead of paying dividends keeps cash in the business and leaves retained earnings higher than it would otherwise be. In every case, more leverage makes net income and EPS more variable.
 
@@ -251,7 +255,7 @@ Each choice flows through the statements differently. Debt adds a liability and 
 
 ---
 
-## Modigliani-Miller and the Trade-Off Theory
+## Modigliani-Miller and the Trade-Off Theory {/* #modigliani-miller-and-the-trade-off-theory */}
 
 The Modigliani-Miller (M&M) propositions are the theoretical starting point for capital structure.
 

@@ -1,3 +1,7 @@
+---
+uid: reg-reviewing-a-depreciation-schedule
+---
+
 # Review Exercise: Depreciation Schedule
 
 A depreciation schedule holds many of the judgment calls on a business return. Every asset on it carries a cost, a placed-in-service date, a recovery period, a convention, and often an election, and a mistake in any of them changes the deduction this year and in later years. Tax software computes flawlessly from whatever it is given, so the errors that survive are input errors: land coded as a building, a used asset coded as ineligible for bonus depreciation, a vehicle with no mileage, a date copied from the wrong document.
@@ -8,7 +12,7 @@ This chapter starts with how to review a schedule and work the messages tax soft
 
 ---
 
-## How to Review a Depreciation Schedule
+## How to Review a Depreciation Schedule {/* #how-to-review-a-depreciation-schedule */}
 
 A **depreciation schedule** (also called a fixed-asset report) lists every asset the business holds, with its cost, placed-in-service date, class, method, convention, and the current year's deduction. The schedule feeds **Form 4562**, Depreciation and Amortization, and Form 4562 feeds the return. Review it in the order the numbers are built:
 
@@ -23,7 +27,7 @@ A **depreciation schedule** (also called a fixed-asset report) lists every asset
 
 Line numbers in this chapter follow the IRS's draft 2026 Form 4562, which splits the special depreciation allowance line into lines 14a to 14d and moves amortization from Form 4562, Part VI (lines 42 to 44), to a new **Form 4562-B**, Amortization, whose line 3 is the total. On the exam, use the form excerpt you are given.
 
-### Validation Checks and Diagnostics
+### Validation Checks and Diagnostics {/* #validation-checks-and-diagnostics */}
 
 Tax software raises two kinds of messages. **Validation checks** test whether the return agrees with itself: the schedule total equals Form 4562, line 22; line 22 equals the depreciation on the return; the Section 179 deduction on line 12 is within the dollar limit on line 5 and the business income limit on line 11; and the carryover on line 10 equals line 13 of last year's Form 4562. Many programs also compare the schedule's ending cost with the book fixed-asset register.
 
@@ -33,9 +37,9 @@ Work every message the same way: find the asset and amount, trace them to the so
 
 ---
 
-## Quick Reference
+## Quick Reference {/* #quick-reference */}
 
-### Recovery Periods and Eligibility
+### Recovery Periods and Eligibility {/* #recovery-periods-and-eligibility */}
 
 | Asset | Recovery period and method | Convention | Bonus | §179 |
 |---|---|---|---|---|
@@ -51,7 +55,7 @@ Work every message the same way: find the asset and amount, trace them to the so
 
 The exercise below uses three indexed amounts for 2026, which an exam question would give you. The Section 179 dollar limit is \$2,560,000, reduced dollar for dollar by the cost of Section 179 property placed in service above \$4,090,000, and a sport utility vehicle over 6,000 pounds is limited to \$32,000 of Section 179 expense (Rev. Proc. 2025-32). A passenger automobile placed in service in 2026 may be depreciated by no more than \$20,300 in its first year if bonus depreciation applies, or \$12,300 if it does not (Rev. Proc. 2026-15), with each cap multiplied by the business-use percentage.
 
-### Amortization Periods
+### Amortization Periods {/* #amortization-periods */}
 
 | Intangible or cost | Period | Amortization begins |
 |---|---|---|
@@ -65,11 +69,11 @@ A covenant not to compete signed in connection with buying a business is amortiz
 
 ---
 
-## Exercise: Kodiak Coffee Inc.
+## Exercise: Kodiak Coffee Inc. {/* #exercise-kodiak-coffee-inc */}
 
 Kodiak Coffee Inc. is a calendar-year C corporation that roasts coffee and sells it wholesale to cafes and grocers. Its roasting and handling equipment is 7-year property (asset class 20.4, manufacture of other food products). Kodiak deducts all of its depreciation on Form 1120, line 20; none is included in cost of goods sold. Its controller prepared the 2026 depreciation schedule, and you are the reviewer.
 
-### Source Data
+### Source Data {/* #source-data */}
 
 The assets carried forward from the 2025 schedule all used the half-year convention:
 
@@ -90,7 +94,7 @@ Notes from the client file for 2026:
 7. **Roasting line.** Kodiak signed a written binding contract for a new roasting line on December 10, 2024. The contract has no cancellation clause. The line was installed and placed in service in November 2026 at a cost of \$500,000, and Kodiak elected to expense \$300,000 of it under Section 179, about the amount of taxable income it projected for the year.
 8. **Elections and income.** Kodiak did not elect out of bonus depreciation for any class of property in 2026. Its taxable income before depreciation, amortization, and the Section 179 deduction is \$640,000, and it has no net operating loss carryforward, charitable contributions, or dividends received.
 
-### Draft Schedule
+### Draft Schedule {/* #draft-schedule */}
 
 | No. | Asset | In service | Cost | As prepared | 2026 deduction |
 |---:|---|---|---:|---|---:|
@@ -121,7 +125,7 @@ The roasting line's \$362,864 is the \$300,000 Section 179 deduction, a 20% bonu
 | Form 4562-B, line 3, amortization (in Form 1120, line 26) | \$12,000 |
 | Form 1120, line 28, taxable income before NOL and special deductions | (\$31,677) |
 
-### Messages Raised by the Software
+### Messages Raised by the Software {/* #messages-raised-by-the-software */}
 
 | No. | Message |
 |---|---|
@@ -136,7 +140,7 @@ The roasting line's \$362,864 is the \$300,000 Section 179 deduction, a 20% bonu
 
 Before reading the solution, work each message against the source data, and check the rows that raised no message as well. Decide what each deduction should be.
 
-### Solution
+### Solution {/* #solution */}
 
 **Message 1: land depreciated.** Land is never depreciable. The appraisal in note 3 puts \$300,000 of the price on the land, so asset 6 stays on the schedule (its cost is part of the property's basis for a later sale) but is recoded as land with no recovery period. Depreciation **decreases \$3,846**. The reverse check also passes: nothing in the closing statement is a land improvement that should have been depreciated.
 
@@ -213,7 +217,7 @@ Three things stand out. First, corrected taxable income before the NOL deduction
 
 ---
 
-## Review Checklist
+## Review Checklist {/* #review-checklist */}
 
 - **Roll forward.** Beginning cost plus additions minus disposals equals ending cost, which agrees with the book register.
 - **Additions.** Cost and placed-in-service date agree with the invoice or closing statement and the installation record; land is split out and not depreciated.
@@ -231,7 +235,7 @@ Diagnostic flags in a simulation often point to a handful of errors: depreciatin
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Check | Rule applied in the exercise |
 |---|---|

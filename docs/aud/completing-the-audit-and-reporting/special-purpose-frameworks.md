@@ -1,10 +1,14 @@
+---
+uid: aud-special-purpose-frameworks
+---
+
 # Special-Purpose Frameworks
 
 Not every set of financial statements is prepared under U.S. GAAP. A small business may keep its books on the cash basis, a partnership may report on the same basis it uses for its tax return, an insurance company may file statements under its regulator's rules, and a borrower may prepare statements under accounting rules written into its loan agreement. These are **special-purpose frameworks**, and auditing statements prepared under them follows **AU-C 800**. The audit itself is much like any other; what changes is the acceptability of the framework, the disclosures, and the auditor's report. This chapter describes the five special-purpose frameworks, the auditor's responsibilities at acceptance and during the audit, and the reporting requirements, including when the report must restrict its use.
 
 ---
 
-## The Five Special-Purpose Frameworks
+## The Five Special-Purpose Frameworks {/* #the-five-special-purpose-frameworks */}
 
 A **special-purpose framework** is a financial reporting framework other than GAAP that is one of the following:
 
@@ -18,13 +22,13 @@ A **special-purpose framework** is a financial reporting framework other than GA
 
 The cash, tax, regulatory, and other bases were long called **other comprehensive bases of accounting (OCBOA)**, a term you may still see in older materials. AU-C 800 uses "special-purpose framework" for all five.
 
-### Cash Basis
+### Cash Basis {/* #cash-basis */}
 
 Under the pure cash basis, there are no receivables, payables, accruals, or deferrals; the statements show cash received and cash paid. Under a modified cash basis, the entity adds a few accrual-basis items that have substantial support in practice, such as capitalizing and depreciating property and recording long-term debt.
 
 **Example:** Sloth Bear Advisors, a small consulting firm, prepares cash-basis financial statements. It reports \$800,000 of revenue collected and \$620,000 of expenses paid. Unpaid client invoices and unpaid vendor bills at year-end do not appear in the statements.
 
-### Tax Basis
+### Tax Basis {/* #tax-basis */}
 
 Under the tax basis, the statements follow the rules used on the entity's income tax return. Common differences from GAAP include:
 
@@ -36,7 +40,7 @@ Under the tax basis, the statements follow the rules used on the entity's income
 
 **Example:** Ursa Security, a privately held security company, prepares tax-basis statements because its owners and its bank are mainly interested in taxable income. Depreciation is \$450,000 under MACRS, compared with \$280,000 under the straight-line method Ursa Security would use under GAAP. A note describes the tax basis and its main differences from GAAP.
 
-### Regulatory and Contractual Bases
+### Regulatory and Contractual Bases {/* #regulatory-and-contractual-bases */}
 
 A **regulatory basis** follows rules a regulator sets. State insurance regulators, for example, require insurers to file statements under statutory accounting principles, which differ from GAAP in areas such as the valuation of investments and the immediate expensing of policy acquisition costs.
 
@@ -44,7 +48,7 @@ A **contractual basis** follows the financial reporting provisions of an agreeme
 
 ---
 
-## Acceptance and Performing the Audit
+## Acceptance and Performing the Audit {/* #acceptance-and-performing-the-audit */}
 
 Before accepting the engagement, the auditor obtains an understanding of the purpose for which the financial statements are prepared, the intended users, and the steps management took to determine that the framework is **acceptable in the circumstances**. When management has a choice of frameworks, it is responsible for choosing an acceptable one, and the engagement letter describes that responsibility. For a contractual basis, the auditor also understands any significant interpretations of the contract that management made in preparing the statements.
 
@@ -58,9 +62,9 @@ For a contractual basis, the statements also describe any significant interpreta
 
 ---
 
-## Reporting
+## Reporting {/* #reporting */}
 
-### What the Report Includes
+### What the Report Includes {/* #what-the-report-includes */}
 
 The auditor's report on special-purpose financial statements follows the usual form of an audit report, adjusted in a few ways:
 
@@ -71,7 +75,7 @@ The auditor's report on special-purpose financial statements follows the usual f
 
 **Example:** Honey Entertainment prepares its statements on the income tax basis. They are titled "Statement of Assets, Liabilities, and Equity (Income Tax Basis)" and "Statement of Revenues and Expenses (Income Tax Basis)." The opinion says the statements "present fairly, in all material respects, the assets, liabilities, and equity of Honey Entertainment as of December 31, 20X5, and its revenues and expenses for the year then ended in accordance with the income tax basis of accounting described in Note 1." A Basis of Accounting paragraph follows, noting that the income tax basis is a basis other than GAAP.
 
-### When the Report Restricts Its Use
+### When the Report Restricts Its Use {/* #when-the-report-restricts-its-use */}
 
 For two of the frameworks, the auditor's report must also include an **alert that restricts the use** of the report: statements prepared on a **contractual basis**, and statements prepared on a **regulatory basis** (unless they are intended for general use, discussed below). The alert goes in an other-matter paragraph, usually headed "Restriction on Use," and states that the report is intended solely for the information and use of the specified parties, such as the parties to the contract or the regulator and the entity's management, and is not intended to be and should not be used by anyone else. No alert is required for the cash basis, the tax basis, or the other basis.
 
@@ -89,7 +93,7 @@ For two of the frameworks, the auditor's report must also include an **alert tha
 
 The auditor is not responsible for controlling who actually receives a restricted-use report. The alert tells readers who the report was written for.
 
-### Regulatory-Basis Statements Intended for General Use
+### Regulatory-Basis Statements Intended for General Use {/* #regulatory-basis-statements-intended-for-general-use */}
 
 Sometimes statements prepared on a regulatory basis are meant for general use, for example when they are filed publicly and distributed beyond the regulator. Then the alert is not appropriate, and the auditor reports differently: the report includes an opinion on whether the statements are presented fairly **in accordance with GAAP** (which will usually be an adverse opinion, because the regulatory basis differs from GAAP), together with a separate opinion on whether they are presented in accordance with the **regulatory basis**.
 
@@ -97,7 +101,7 @@ Sometimes statements prepared on a regulatory basis are meant for general use, f
 
 ---
 
-## Comparison With GAAP-Basis Reporting
+## Comparison With GAAP-Basis Reporting {/* #comparison-with-gaap-basis-reporting */}
 
 | Feature | GAAP-basis report | Special-purpose framework report |
 |---|---|---|
@@ -109,7 +113,7 @@ Sometimes statements prepared on a regulatory basis are meant for general use, f
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Concept | Key point |
 |---|---|

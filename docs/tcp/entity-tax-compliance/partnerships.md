@@ -1,3 +1,7 @@
+---
+uid: tcp-partnerships
+---
+
 # Partnerships
 
 A partnership pays no income tax. It files Form 1065 as an information return and passes its income, deductions, and credits through to the partners on Schedule K-1, and the partners pay the tax. REG covers that framework. TCP tests the record keeping that makes it work: each partner's basis and how contributions, debt, and distributions change it; the elections a partnership makes; transactions between a partner and the partnership; and what happens when an interest is sold. These are the calculations a preparer or reviewer of a partnership return makes, and this chapter takes them in that order.
@@ -6,11 +10,11 @@ The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) did not
 
 ---
 
-## Basis of a Partner's Interest
+## Basis of a Partner's Interest {/* #basis-of-a-partners-interest */}
 
 Two kinds of basis run through every partnership question. **Outside basis** is a partner's basis in the partnership interest itself. **Inside basis** is the partnership's basis in its own assets. Outside basis decides how much loss a partner can deduct (before the at-risk and passive activity limits, covered in [Passive Activity and At-Risk Loss Limitations](../passive-activity-and-at-risk-loss-limitations/passive-activity-and-at-risk-loss-limitations.md)), whether a distribution is taxable, and the gain or loss when the interest is sold.
 
-### What Changes Outside Basis
+### What Changes Outside Basis {/* #what-changes-outside-basis */}
 
 | Increases | Decreases |
 |---|---|
@@ -21,7 +25,7 @@ Two kinds of basis run through every partnership question. **Outside basis** is 
 
 Apply the increases first, then distributions, then losses. Basis can never go below zero. A loss that exceeds basis is suspended and carried forward until the partner has basis again.
 
-### Contributions of Property (§721)
+### Contributions of Property (§721) {/* #contributions-of-property-721 */}
 
 Contributing property to a partnership in exchange for an interest is generally tax-free to the partner and the partnership. Unlike a corporate formation, there is no control requirement.
 
@@ -45,7 +49,7 @@ Contributing mortgaged property has two effects at once. The partner is relieved
 >
 > Jordan's net relief of \$45,000 is less than his \$120,000 basis, so he recognizes no gain. Kodiak's basis in the land is \$120,000. If Jordan's basis in the land had been only \$30,000 instead, his net relief of \$45,000 would exceed that basis by \$15,000: he would recognize \$15,000 of gain (treated as gain from selling a partnership interest), and his outside basis would be zero.
 
-### Partnership Liabilities and Partner Loans
+### Partnership Liabilities and Partner Loans {/* #partnership-liabilities-and-partner-loans */}
 
 A partner's outside basis includes a share of the partnership's debts. This is the main reason partners can often deduct more loss than S corporation shareholders. How a debt is shared depends on who bears the risk of repaying it:
 
@@ -66,17 +70,17 @@ When a partner lends money to the partnership, the partnership has a liability t
 > | Loan from Sarah | \$0 | \$40,000 |
 > | **Increase in outside basis** | **\$200,000** | **\$140,000** |
 
-### Reviewing a Basis Schedule
+### Reviewing a Basis Schedule {/* #reviewing-a-basis-schedule */}
 
 The blueprint asks you to review a partner's basis schedule against the K-1 and other source documents. Check the share of liabilities against item K1 and the deemed distributions in box 19, code D; contributions against the partner's records of adjusted basis and liabilities assumed; and the order, with distributions before losses and basis never below zero. [Review Exercise: Basis Schedules](./reviewing-basis-schedules.md) works through a general partner's schedule with errors planted in it.
 
 ---
 
-## Partnership and Partner Elections
+## Partnership and Partner Elections {/* #partnership-and-partner-elections */}
 
 Most elections that affect a partnership's income are made by the **partnership**, not by each partner (§703(b)). A few belong to the partners individually, such as whether to deduct or credit foreign taxes.
 
-### Tax Year
+### Tax Year {/* #tax-year */}
 
 A partnership cannot simply pick its tax year. It must use the first of these that applies:
 
@@ -88,7 +92,7 @@ A partnership cannot simply pick its tax year. It must use the first of these th
 
 A partnership can use a different year only if it shows a business purpose (such as a natural business year, where at least 25% of gross receipts fall in the last 2 months) or makes a **§444 election**. A §444 election allows a year with no more than 3 months of deferral, and the partnership must make a required payment that roughly offsets the deferral benefit.
 
-### Optional Basis Adjustment (§754)
+### Optional Basis Adjustment (§754) {/* #optional-basis-adjustment-754 */}
 
 When a partnership interest changes hands, the buyer's outside basis reflects the price paid, but the partnership's inside basis does not change. Without an adjustment, the buyer can be taxed on gain that the buyer effectively paid for. A **§754 election** fixes this mismatch:
 
@@ -99,7 +103,7 @@ When a partnership interest changes hands, the buyer's outside basis reflects th
 
 Once made, the election applies to all later transfers and distributions until the IRS consents to revoke it. Even without an election, the adjustment is **mandatory** when the partnership has a **substantial built-in loss** at the time of a transfer (inside basis exceeds the FMV of its property by more than \$250,000) or a **substantial basis reduction** on a distribution. The §743(b) calculation appears under Ownership Changes below.
 
-### Other Elections
+### Other Elections {/* #other-elections */}
 
 | Election | What it does |
 |---|---|
@@ -108,9 +112,9 @@ Once made, the election applies to all later transfers and distributions until t
 
 ---
 
-## Transactions Between a Partner and the Partnership
+## Transactions Between a Partner and the Partnership {/* #transactions-between-a-partner-and-the-partnership */}
 
-### Services Performed by a Partner
+### Services Performed by a Partner {/* #services-performed-by-a-partner */}
 
 A partner who works for the partnership can be paid in two ways, and the difference is the capacity in which the partner acts:
 
@@ -125,7 +129,7 @@ A partner can also be paid for services with the partnership interest itself. A 
 
 **Disguised payments.** If a partner performs services or transfers property and receives a related allocation and distribution that is really a payment for them, §707(a)(2) recharacterizes the arrangement as a payment to a nonpartner. For services performed and property transferred after July 4, 2025, OBBBA made this rule apply "except as provided by the Secretary", so it no longer waits on regulations. Disguised sales of property are covered under Distributions below.
 
-### Built-In Gain on Contributed Property
+### Built-In Gain on Contributed Property {/* #built-in-gain-on-contributed-property */}
 
 Contributed property often has a built-in gain or loss: a difference between its FMV and its tax basis at contribution. Three rules keep that built-in amount with the contributing partner:
 
@@ -137,7 +141,7 @@ Contributed property often has a built-in gain or loss: a difference between its
 
 The planning side of §704(c), including the 7-year anti-mixing-bowl rules, is in [Tax Planning for Partnerships](../entity-tax-planning/tax-planning-for-partnerships.md).
 
-### Nonliquidating Distributions
+### Nonliquidating Distributions {/* #nonliquidating-distributions */}
 
 A distribution that does not end the partner's interest is almost always tax-free, because the partner simply reduces outside basis.
 
@@ -150,7 +154,7 @@ The partnership recognizes no gain or loss. If the partner's remaining outside b
 
 > **Example:** Sarah's outside basis in Grizzly Partners LP is \$50,000. The partnership distributes \$20,000 cash and equipment with an inside basis of \$40,000 (FMV \$55,000). The cash reduces her basis to \$30,000. Her basis in the equipment is the lesser of \$40,000 or \$30,000, so it is **\$30,000**, and her outside basis falls to **zero**. She recognizes no gain.
 
-### Liquidating Distributions
+### Liquidating Distributions {/* #liquidating-distributions */}
 
 A liquidating distribution ends the partner's entire interest, so the partner's whole outside basis must go somewhere.
 
@@ -162,27 +166,27 @@ A liquidating distribution ends the partner's entire interest, so the partner's 
 
 > **Example:** Alex's outside basis in Kodiak Partners is \$100,000. In liquidation of his interest, he receives \$30,000 cash and land with an inside basis of \$60,000 (FMV \$90,000). The cash leaves \$70,000 of basis, all of which goes to the land, so Alex's basis in the land is **\$70,000** and he recognizes no gain or loss. If Alex had instead received \$30,000 cash and inventory with an inside basis of \$40,000, he could not step the inventory up. He would take a \$40,000 basis in the inventory and recognize a **\$30,000 capital loss** (\$100,000 - \$30,000 - \$40,000).
 
-### Disguised Sales (§707(a)(2)(B))
+### Disguised Sales (§707(a)(2)(B)) {/* #disguised-sales-707a2b */}
 
 A partner might try to sell property to the partnership tax-free by "contributing" it and then taking cash out. If a contribution and a related distribution occur within **2 years**, they are **presumed** to be a sale unless the facts clearly show otherwise; after 2 years, the presumption reverses. A worked example is in [Tax Planning for Partnerships](../entity-tax-planning/tax-planning-for-partnerships.md).
 
 ---
 
-## Ownership Changes
+## Ownership Changes {/* #ownership-changes */}
 
-### Allocating the Year's Income When an Interest Is Sold
+### Allocating the Year's Income When an Interest Is Sold {/* #allocating-the-years-income-when-an-interest-is-sold */}
 
 When a partner sells an interest during the year, the year's income must be split between the seller and the buyer. The default is the **interim closing of the books** method, which allocates actual results before and after the sale. The partners may agree to use the **proration** method instead, which spreads the full year's results evenly by day.
 
 > **Example:** Sam sells his 25% interest in Kodiak Partners to Pat on September 30. Kodiak earns \$80,000 in the first 9 months and \$40,000 in the last 3 months. Under an interim closing, Sam is allocated 25% × \$80,000 = **\$20,000** and Pat is allocated 25% × \$40,000 = **\$10,000**. Under proration, the \$30,000 annual share would be split by days: about \$22,438 to Sam (273 days) and \$7,562 to Pat (92 days).
 
-### The Seller's Gain or Loss
+### The Seller's Gain or Loss {/* #the-sellers-gain-or-loss */}
 
 $$\text{Gain or loss} = \text{Amount realized} - \text{Outside basis}$$
 
 The amount realized includes cash, the FMV of any property received, and the seller's share of partnership liabilities, because the seller is relieved of them. The gain is capital, except that **§751** treats the part attributable to the partnership's "hot assets" (unrealized receivables, including depreciation recapture, and inventory) as **ordinary income**.
 
-### Basis Adjustment for the Buyer (§743(b))
+### Basis Adjustment for the Buyer (§743(b)) {/* #basis-adjustment-for-the-buyer-743b */}
 
 With a §754 election in effect (or when the adjustment is mandatory), the buyer gets a special basis adjustment equal to the difference between the buyer's outside basis and the buyer's share of the partnership's inside basis. The adjustment is then allocated among the partnership's assets based on the buyer's share of the built-in gain or loss in each, first between ordinary income property and capital gain property (§755).
 
@@ -198,7 +202,7 @@ With a §754 election in effect (or when the adjustment is mandatory), the buyer
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key rule |
 |---|---|

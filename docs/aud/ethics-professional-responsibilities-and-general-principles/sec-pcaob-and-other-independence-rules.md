@@ -1,10 +1,14 @@
+---
+uid: aud-sec-pcaob-and-other-independence-rules
+---
+
 # SEC, PCAOB, and Other Independence Rules
 
 The AICPA Code sets the baseline, but it is not the only independence rulebook. An auditor of a public company (an **issuer**) must also meet the rules of the **Securities and Exchange Commission (SEC)** and the **Public Company Accounting Oversight Board (PCAOB)**, which the Sarbanes-Oxley Act of 2002 (SOX) made considerably stricter. An auditor of a government or of an entity receiving government awards follows the **GAO's Government Auditing Standards**, and an auditor of an employee benefit plan covered by ERISA follows the **Department of Labor's** independence rules. Each adds requirements in specific places, and the exam tests exactly those places. This chapter takes the regulators in turn: the SEC and PCAOB rules for issuer audits (prohibited services, the audit committee's role, partner rotation, cooling-off periods, and tax services), then the GAO and DOL rules.
 
 ---
 
-## Who Sets the Rules
+## Who Sets the Rules {/* #who-sets-the-rules */}
 
 | Body | Applies to | Main sources |
 |---|---|---|
@@ -18,7 +22,7 @@ The rules stack rather than replace each other. An AICPA member auditing an issu
 
 ---
 
-## SEC Independence Rules
+## SEC Independence Rules {/* #sec-independence-rules */}
 
 The SEC states a general standard: an auditor is not independent if the auditor is not capable of exercising objective and impartial judgment on all issues in the engagement, or if a reasonable investor with knowledge of all relevant facts would conclude that the auditor is not capable of doing so. Behind the specific rules are four principles. An auditor should not:
 
@@ -43,7 +47,7 @@ Those four principles explain most of the differences between the SEC and AICPA 
 
 ---
 
-## Services an Issuer's Auditor May Not Provide
+## Services an Issuer's Auditor May Not Provide {/* #services-an-issuers-auditor-may-not-provide */}
 
 Section 201 of SOX, implemented by the SEC's rules, prohibits a registered firm from providing the following services to an issuer audit client:
 
@@ -63,7 +67,7 @@ Services not on the list, most notably **tax compliance and tax planning**, rema
 
 ---
 
-## The Audit Committee's Role
+## The Audit Committee's Role {/* #the-audit-committees-role */}
 
 SOX puts the audit committee, not management, in charge of the auditor relationship. Under Section 301, the audit committee of a listed company is directly responsible for appointing, compensating, and overseeing the auditor, and the auditor reports directly to it. The committee's members must be independent, and the committee must establish procedures for handling complaints about accounting, internal control, and auditing matters, including confidential, anonymous submissions by employees.
 
@@ -75,9 +79,9 @@ The PCAOB adds communication rules of its own. Before the audit committee preapp
 
 ---
 
-## Partner Rotation and Cooling-Off Periods
+## Partner Rotation and Cooling-Off Periods {/* #partner-rotation-and-cooling-off-periods */}
 
-### Partner Rotation
+### Partner Rotation {/* #partner-rotation */}
 
 To limit familiarity threats, the SEC's rules require audit partners on an issuer engagement to rotate off after a set number of years and stay off for a "time-out" period:
 
@@ -93,7 +97,7 @@ Remember the pairs **5 and 5** for the lead and engagement quality review partne
 
 :::
 
-### Employment Cooling-Off
+### Employment Cooling-Off {/* #employment-cooling-off */}
 
 When a member of the audit engagement team leaves the firm to join an issuer audit client in a **financial reporting oversight role** (such as CEO, CFO, controller, chief accounting officer, or any role with influence over the financial statements), the firm's independence is impaired unless the individual did not participate in the audit during the **one-year period** before the audit procedures began for the fiscal period that includes the date the individual was hired. Team members who provided 10 or fewer hours of audit, review, or attest services during that year are excluded, except the lead partner and the concurring (engagement quality review) partner, who are covered no matter how few hours they worked.
 
@@ -101,7 +105,7 @@ When a member of the audit engagement team leaves the firm to join an issuer aud
 
 ---
 
-## PCAOB Rules on Tax Services
+## PCAOB Rules on Tax Services {/* #pcaob-rules-on-tax-services */}
 
 Tax services are not banned for issuer audit clients, but the PCAOB restricts them in three ways:
 
@@ -113,13 +117,13 @@ Tax services are not banned for issuer audit clients, but the PCAOB restricts th
 
 ---
 
-## PCAOB Ethics: EI 1000
+## PCAOB Ethics: EI 1000 {/* #pcaob-ethics-ei-1000 */}
 
 The PCAOB's ethics requirements for integrity and objectivity are being updated alongside its new quality control standard. **EI 1000**, *Integrity and Objectivity*, replaces the PCAOB's interim ethics standard (ET 102) on December 15, 2026, the same day QC 1000 takes effect. It requires firm personnel to act with integrity and objectivity, avoid conflicts of interest, and neither knowingly misrepresent facts nor subordinate their judgment to others. EI 1000 is expected to be eligible for testing from January 1, 2027.
 
 ---
 
-## Government Auditing Standards (GAO)
+## Government Auditing Standards (GAO) {/* #government-auditing-standards-gao */}
 
 Auditors who perform audits or attestation engagements under **Government Auditing Standards** follow the GAO's ethical principles (serving the public interest; integrity; objectivity; proper use of government information, resources, and positions; and professional behavior) and its independence requirements. The auditor and the audit organization must be independent in mind and in appearance, both during the period covered by the subject matter and during the engagement.
 
@@ -129,7 +133,7 @@ The current edition of GAGAS is the 2024 revision, effective for financial audit
 
 ---
 
-## Department of Labor (ERISA Plan Audits)
+## Department of Labor (ERISA Plan Audits) {/* #department-of-labor-erisa-plan-audits */}
 
 Audits of employee benefit plans subject to ERISA are filed with the Department of Labor, and the DOL has its own independence rules. They are stricter than the AICPA Code in three notable ways. First, they apply not only during the engagement and at the date of the opinion but also **during the period covered by the financial statements**. Second, they reach the **plan sponsor** as well as the plan. Third, they prohibit **bookkeeping** outright.
 
@@ -145,13 +149,13 @@ Some relationships are expressly allowed. The firm may be engaged by the plan sp
 
 ---
 
-## State Boards of Accountancy
+## State Boards of Accountancy {/* #state-boards-of-accountancy */}
 
 State boards license CPAs and may impose independence rules beyond those of the AICPA, SEC, or PCAOB. A CPA must follow the rules of each state in which the CPA is licensed or practices.
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Rule | Key takeaway |
 |---|---|

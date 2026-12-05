@@ -1,8 +1,12 @@
+---
+uid: far-conceptual-framework
+---
+
 # Conceptual Framework for Financial Reporting
 
 The **FASB Conceptual Framework** is the set of objectives and fundamental concepts that the Financial Accounting Standards Board (FASB) uses to develop accounting standards. Think of it as the constitution of financial reporting: it does not prescribe specific rules, but every topic in the Accounting Standards Codification (ASC) is built on it, and preparers can use it to reason through transactions that no standard addresses. On the exam, the framework shows up in direct definition questions and, more quietly, as the logic behind classification answers. This chapter follows the framework's own order: the objective of reporting, the qualities that make information useful, the elements, recognition and measurement, and finally the assumptions and principles that sit underneath them.
 
-## The Concepts Statements
+## The Concepts Statements {/* #the-concepts-statements */}
 
 The framework is set out in **Statements of Financial Accounting Concepts (SFACs)**, also called Concepts Statements. Since 2010 the FASB has been replacing the older statements with chapters of a single statement, SFAC No. 8, *Conceptual Framework for Financial Reporting*. With the measurement chapter issued in 2024, all of the older statements covered in this chapter have now been replaced:
 
@@ -20,7 +24,7 @@ Concepts Statements are **not** authoritative GAAP (generally accepted accountin
 
 ---
 
-## Objective of General Purpose Financial Reporting
+## Objective of General Purpose Financial Reporting {/* #objective-of-general-purpose-financial-reporting */}
 
 The objective of general purpose financial reporting (Chapter 1) is to provide **financial information about the reporting entity that is useful to existing and potential investors, lenders, and other creditors** in making decisions about providing resources to the entity.
 
@@ -32,7 +36,7 @@ Consider Polar Co., which is deciding whether to extend a \$500,000 line of cred
 
 ---
 
-## Qualitative Characteristics of Useful Information
+## Qualitative Characteristics of Useful Information {/* #qualitative-characteristics-of-useful-information */}
 
 Chapter 3 describes the qualities that make financial information useful. They come in two tiers. The **fundamental** characteristics, relevance and faithful representation, are required: information without both is not useful. The **enhancing** characteristics make information that is already relevant and faithfully represented more useful.
 
@@ -54,19 +58,19 @@ graph LR
     C --> I["Understandability"]
 ```
 
-### Relevance
+### Relevance {/* #relevance */}
 
 Information is **relevant** if it can make a difference in a user's decision. It does so by having **predictive value** (it helps users form expectations about future outcomes), **confirmatory value** (it gives feedback on earlier evaluations), or both.
 
 **Materiality** is discussed alongside relevance, because both turn on what makes a difference to a decision maker, but the two can be distinguished: relevance is about what type of information is useful, while materiality is entity specific. Under Chapter 3 as amended in 2018, an omission or misstatement is material if, in light of the surrounding circumstances, its size makes it probable that the judgment of a reasonable person relying on the report would have been changed or influenced by including or correcting it. Because materiality depends on the entity's own circumstances, there is no universal dollar threshold: an amount that is material for a small company like Kodiak Partners may be immaterial for a large public company.
 
-### Faithful Representation
+### Faithful Representation {/* #faithful-representation */}
 
 Information **faithfully represents** an economic phenomenon when it is **complete** (it includes everything a user needs to understand the phenomenon), **neutral** (it is free from bias in selection or presentation), and **free from error** (the description has no errors or omissions). Free from error does not mean perfectly precise. An estimate can be free from error if it is clearly described as an estimate and the process used to make it was applied without error.
 
 "Faithful representation" replaced the older term "reliability" when Chapter 3 was issued in 2010. Expect the newer term on the exam.
 
-### Enhancing Characteristics
+### Enhancing Characteristics {/* #enhancing-characteristics */}
 
 | Characteristic | Description |
 |---|---|
@@ -75,17 +79,17 @@ Information **faithfully represents** an economic phenomenon when it is **comple
 | **Timeliness** | Information is available to decision makers before it loses its capacity to influence decisions |
 | **Understandability** | Information is classified, characterized, and presented clearly and concisely |
 
-### The Cost Constraint
+### The Cost Constraint {/* #the-cost-constraint */}
 
 The benefits of reporting financial information should justify the costs of providing and using it. This **cost constraint** applies to all financial reporting. It is a constraint on useful reporting, not a qualitative characteristic.
 
 ---
 
-## Elements of Financial Statements
+## Elements of Financial Statements {/* #elements-of-financial-statements */}
 
 The framework defines **ten elements**, the building blocks of every financial statement. Since December 2021 the definitions have appeared in Chapter 4, which replaced SFAC No. 6.
 
-### Balance Sheet Elements
+### Balance Sheet Elements {/* #balance-sheet-elements */}
 
 | Element | Definition |
 | --- | --- |
@@ -95,7 +99,7 @@ The framework defines **ten elements**, the building blocks of every financial s
 
 These definitions replaced the SFAC No. 6 versions, which described assets and liabilities as "probable" future economic benefits and sacrifices. You may still see the older wording in some study materials.
 
-### Income Statement Elements
+### Income Statement Elements {/* #income-statement-elements */}
 
 | Element      | Definition |
 | ------------ | ---------- |
@@ -106,7 +110,7 @@ These definitions replaced the SFAC No. 6 versions, which described assets and l
 
 Chapter 4 dropped two phrases from the SFAC No. 6 definitions: "ongoing major or central operations" for revenues and expenses, and "peripheral or incidental" for gains and losses. Gains and losses are now defined by what they are not. The older phrases still appear in many study materials, and the Codification's definition of revenue in ASC 606 still refers to an entity's ongoing major or central operations, so the familiar distinction holds. The difference between revenue and a gain is the nature of the activity, not the effect on net assets. For Bear Co., a retailer, selling merchandise produces **revenue**, while selling a delivery truck at a profit produces a **gain**.
 
-### Other Elements
+### Other Elements {/* #other-elements */}
 
 | Element | Definition |
 | --- | --- |
@@ -116,7 +120,7 @@ Chapter 4 dropped two phrases from the SFAC No. 6 definitions: "ongoing major or
 
 ---
 
-## Recognition and Derecognition
+## Recognition and Derecognition {/* #recognition-and-derecognition */}
 
 **Recognition** means depicting an item in the financial statements in both words and numbers, with the amount included in the statement totals. Disclosing an amount in the notes is not a substitute for recognizing it.
 
@@ -134,7 +138,7 @@ The older SFAC No. 5 list had four criteria, with relevance as a separate one. C
 
 ---
 
-## Measurement
+## Measurement {/* #measurement */}
 
 Chapter 6, issued in July 2024, says that measurement is anchored in **prices**. When an exchange takes place, the price is an entry price to one party and an exit price to the other:
 
@@ -166,7 +170,7 @@ Fair value measurement (ASC 820) is covered in its own chapter. In brief, it ran
 
 ---
 
-## Underlying Assumptions
+## Underlying Assumptions {/* #underlying-assumptions */}
 
 Four assumptions underlie financial reporting under GAAP.
 
@@ -178,9 +182,9 @@ Four assumptions underlie financial reporting under GAAP.
 
 **Periodicity.** The life of a business can be divided into artificial time periods (months, quarters, years). This assumption makes interim and annual reporting possible.
 
-## Principles of Financial Reporting
+## Principles of Financial Reporting {/* #principles-of-financial-reporting */}
 
-### Historical Cost
+### Historical Cost {/* #historical-cost */}
 
 Assets and liabilities are initially recorded at their **original transaction price**, the entry price described above. GAAP then permits or requires fair value for certain items, such as trading securities and derivatives.
 
@@ -191,7 +195,7 @@ Dr. Equipment[a]               80,000
     Cr. Cash[a]                    80,000
 ```
 
-### Revenue Recognition (ASC 606)
+### Revenue Recognition (ASC 606) {/* #revenue-recognition-asc-606 */}
 
 Revenue is recognized when (or as) the entity satisfies a **performance obligation** by transferring a promised good or service to a customer. ASC 606 applies a five-step model:
 
@@ -217,7 +221,7 @@ Dr. Unearned Revenue[l]        10
     Cr. Service Revenue[r]         10
 ```
 
-### Expense Recognition (Matching)
+### Expense Recognition (Matching) {/* #expense-recognition-matching */}
 
 Expenses are recognized in the **same period** as the revenues they help generate, so the income statement shows the cost of earning each period's revenue. There are three ways to do this:
 
@@ -227,13 +231,13 @@ Expenses are recognized in the **same period** as the revenues they help generat
 | **Systematic and rational allocation** | The cost benefits multiple periods | Depreciation of equipment over its useful life |
 | **Immediate recognition** | The cost has no future benefit or cannot be reasonably allocated | Advertising expense, CEO salary |
 
-### Full Disclosure
+### Full Disclosure {/* #full-disclosure */}
 
 Financial statements should include all information needed to keep them from being misleading, whether on the face of the statements, in the notes, or in supplementary schedules. The notes are an integral part of the financial statements, not optional appendices. The first note typically describes significant accounting policies (ASC 235).
 
 ---
 
-## Accrual Basis vs. Cash Basis
+## Accrual Basis vs. Cash Basis {/* #accrual-basis-vs-cash-basis */}
 
 Under the **accrual basis**, which GAAP requires, transactions are recognized when the economic event occurs, regardless of when cash changes hands. Revenue is recognized when a performance obligation is satisfied, and expenses are recognized when incurred. Under the **cash basis**, revenue is recognized when cash is received and expenses when cash is paid.
 
@@ -262,7 +266,7 @@ When an exam question describes an unfamiliar item, walk through the framework i
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Concept                   | Key Points |
 | ------------------------- | ---------- |

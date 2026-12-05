@@ -1,3 +1,7 @@
+---
+uid: reg-loss-limitations
+---
+
 # Loss Limitations
 
 The tax law generally lets taxpayers deduct losses, but it does not let them shelter other income with losses they have not truly borne, with losses from activities they do not run, or with losses from activities that are not really businesses. Several separate regimes enforce that idea: the capital loss limit (§1211), the basis, at-risk, passive activity, and excess business loss rules for business losses (§§704(d), 1366(d), 465, 469, and 461(l)), the hobby loss rules (§183), the wash sale rule (§1091), and the bar on losses from personal-use property.
@@ -6,9 +10,9 @@ This chapter takes them in that order. The four-step ordering for losses from pa
 
 ---
 
-## Capital Loss Limitations
+## Capital Loss Limitations {/* #capital-loss-limitations */}
 
-### Netting Capital Gains and Losses
+### Netting Capital Gains and Losses {/* #netting-capital-gains-and-losses */}
 
 Capital gains and losses are first netted within each holding-period group, then across groups:
 
@@ -18,7 +22,7 @@ Capital gains and losses are first netted within each holding-period group, then
 
 > **Example:** Pat has a short-term gain of \$8,000, a short-term loss of \$3,000, a long-term gain of \$2,000, and a long-term loss of \$10,000. Net short-term is a \$5,000 gain, and net long-term is an \$8,000 loss. Offsetting them leaves a **\$3,000 net capital loss** (long-term in character).
 
-### Annual Deduction Limit and Carryforward
+### Annual Deduction Limit and Carryforward {/* #annual-deduction-limit-and-carryforward */}
 
 An individual may deduct up to **\$3,000** of net capital loss against ordinary income each year (**\$1,500** for MFS). The limit is fixed by statute. Any excess carries forward **indefinitely** and keeps its short-term or long-term character; individuals cannot carry capital losses back. In a later year, the carryforward simply joins that year's netting.
 
@@ -26,7 +30,7 @@ See [Gains and Losses](../property-transactions/gains-and-losses.md) for the rat
 
 ---
 
-## Pass-Through Losses: The Four Hurdles
+## Pass-Through Losses: The Four Hurdles {/* #pass-through-losses-the-four-hurdles */}
 
 A loss allocated from a partnership or S corporation must clear **four hurdles, in order**, before it can reduce the owner's other income. A loss stopped at one hurdle never reaches the next one in that year; it is suspended and tested again in a later year.
 
@@ -43,7 +47,7 @@ flowchart TD
     E -->|Allowed| F["Deductible on<br/>Form 1040"]
 ```
 
-### Hurdle 1: Basis
+### Hurdle 1: Basis {/* #hurdle-1-basis */}
 
 An owner cannot deduct losses greater than his or her **tax basis** in the entity, and basis cannot go below zero.
 
@@ -56,7 +60,7 @@ The difference in the second column is a favorite exam point. A partner's share 
 
 > **Example:** Lee invested \$50,000 in an S corporation and has received no distributions. The corporation allocates a \$70,000 loss to Lee, who has made no loans to it. Lee may deduct only **\$50,000**. The other \$20,000 is suspended and carries forward indefinitely until Lee has new basis.
 
-### Hurdle 2: At Risk (§465)
+### Hurdle 2: At Risk (§465) {/* #hurdle-2-at-risk-465 */}
 
 A loss that passes the basis test is next limited to the amount the taxpayer has **at risk** in the activity. The at-risk amount generally includes:
 
@@ -69,11 +73,11 @@ Other **nonrecourse** debt does not count. That is the usual gap between basis a
 
 > **Example:** Nora contributes \$20,000 cash to Grizzly Partners, which buys equipment with a nonrecourse loan; Nora's share of the loan is \$30,000. Her basis is \$50,000, but she has only \$20,000 at risk. If the partnership allocates her a \$35,000 loss, all of it clears the basis hurdle, but the at-risk rule allows only **\$20,000**. The other \$15,000 is suspended until her amount at risk increases.
 
-### Hurdle 3: Passive Activity Losses (§469)
+### Hurdle 3: Passive Activity Losses (§469) {/* #hurdle-3-passive-activity-losses-469 */}
 
 A **passive activity** is a trade or business in which the taxpayer does not **materially participate**, plus (generally) any rental activity. Losses from passive activities can offset only **passive income**. Unused passive losses are suspended and carried forward.
 
-#### Material Participation
+#### Material Participation {/* #material-participation */}
 
 A taxpayer materially participates in an activity by meeting **any one** of seven tests:
 
@@ -89,17 +93,17 @@ A taxpayer materially participates in an activity by meeting **any one** of seve
 
 The 500-hour test is the one most often tested. A question that says the taxpayer "worked full time" in the business or "devoted 600 hours" to it is telling you the taxpayer materially participates. A limited partner can generally meet only tests 1, 5, and 6.
 
-#### The \$25,000 Rental Real Estate Allowance
+#### The \$25,000 Rental Real Estate Allowance {/* #the-25000-rental-real-estate-allowance */}
 
 An individual who owns at least 10% of a rental real estate activity and **actively participates** in it (a lower bar than material participation, met by approving tenants and setting rents) may deduct up to **\$25,000** of rental losses against nonpassive income each year. The allowance shrinks by 50% of modified AGI over \$100,000 and is gone at \$150,000. These amounts are fixed by statute. An MFS filer who lived with his or her spouse at any time during the year gets no allowance.
 
 > **Example:** Sam actively participates in a rental property that produces a \$30,000 loss, and Sam's modified AGI is \$120,000. The allowance is reduced by 50% × (\$120,000 - \$100,000) = \$10,000, leaving \$15,000. Sam deducts **\$15,000** and suspends the other \$15,000.
 
-#### Disposing of a Passive Activity
+#### Disposing of a Passive Activity {/* #disposing-of-a-passive-activity */}
 
 When a taxpayer sells his or her **entire interest** in a passive activity to an unrelated party in a fully taxable transaction, all suspended losses from that activity are released and become deductible that year.
 
-### Hurdle 4: Excess Business Loss (§461(l))
+### Hurdle 4: Excess Business Loss (§461(l)) {/* #hurdle-4-excess-business-loss-461l */}
 
 After the first three hurdles, a noncorporate taxpayer's **net business losses** for the year (business deductions minus business income and gains, combined across all businesses; wages do not count as business income) are deductible only up to an indexed threshold. The excess is disallowed for the year and carries forward as part of the taxpayer's **net operating loss**. The One Big Beautiful Bill Act (OBBBA, P.L. 119-21) made this limit permanent (it was already scheduled to run through 2028) and reset the threshold to a lower base starting in 2026. For 2026, the threshold is \$256,000 (\$512,000 MFJ); for 2027, it is \$264,000 (\$528,000 MFJ).
 
@@ -107,7 +111,7 @@ After the first three hurdles, a noncorporate taxpayer's **net business losses**
 
 ---
 
-## Hobby Losses (§183)
+## Hobby Losses (§183) {/* #hobby-losses-183 */}
 
 If an activity is **not engaged in for profit**, its losses cannot offset other income. Whether there is a profit motive depends on all the facts. The regulations list nine factors, none of them decisive:
 
@@ -129,7 +133,7 @@ Once an activity is a hobby, its gross income is fully taxable as other income o
 
 ---
 
-## Wash Sales (§1091)
+## Wash Sales (§1091) {/* #wash-sales-1091 */}
 
 A **wash sale** occurs when a taxpayer sells stock or securities at a loss and acquires **substantially identical** stock or securities within **30 days before or after** the sale, a 61-day window that includes the sale date.
 
@@ -146,7 +150,7 @@ The statute covers "stock or securities." Under current law, no statute or guida
 
 ---
 
-## Personal-Use Property
+## Personal-Use Property {/* #personal-use-property */}
 
 A loss on the sale of **personal-use property**, such as a personal residence, car, or boat, is **never deductible**. A gain on the same property is taxable. (A casualty loss on personal-use property is the narrow exception, covered in [Adjustments and Deductions](./adjustments-and-deductions.md).)
 
@@ -160,7 +164,7 @@ A loss on the sale of **personal-use property**, such as a personal residence, c
 
 ---
 
-## Net Operating Losses for Individuals
+## Net Operating Losses for Individuals {/* #net-operating-losses-for-individuals */}
 
 An individual has a **net operating loss (NOL)** when business deductions exceed income; nonbusiness deductions such as the standard deduction do not create an NOL. For losses arising in tax years beginning after 2017:
 
@@ -175,7 +179,7 @@ An individual has a **net operating loss (NOL)** when business deductions exceed
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Loss Limitation | IRC Section | Key Rule |
 |---|---|---|

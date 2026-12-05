@@ -1,3 +1,7 @@
+---
+uid: isc-regulations-standards-and-frameworks
+---
+
 # HIPAA, GDPR, and PCI DSS
 
 A hospital system that takes credit card payments and offers telehealth visits to patients in Europe can be bound by HIPAA, the GDPR, and PCI DSS all at once. Two of these are laws and the third is an industry standard enforced by contract, and each one reaches a different kind of data: health information, the personal data of people in the EU, and payment card data. CPAs who advise on or test a security program need to know what each source requires and who it applies to. These sources also supply the vocabulary for the rest of Area II: when a later chapter talks about breach notification, a business associate, or data minimization, it is drawing on the material here.
@@ -25,11 +29,11 @@ This chapter takes HIPAA, the GDPR, and PCI DSS in turn, then follows one organi
 
 ---
 
-## HIPAA
+## HIPAA {/* #hipaa */}
 
 The **Health Insurance Portability and Accountability Act of 1996 (HIPAA)** led to national rules, issued by the Department of Health and Human Services (HHS), that protect individually identifiable health information, called **protected health information (PHI)**. PHI held or sent in electronic form is **electronic PHI (ePHI)**.
 
-### Who HIPAA Covers
+### Who HIPAA Covers {/* #who-hipaa-covers */}
 
 HIPAA applies to three kinds of **covered entities**:
 
@@ -41,7 +45,7 @@ HIPAA applies to three kinds of **covered entities**:
 
 A **business associate** is a person or organization that performs services for a covered entity involving the use or disclosure of PHI, such as a cloud host, a billing company, or an IT consultant. The covered entity must have a **business associate agreement (BAA)** with each one, and business associates are directly subject to parts of the HIPAA rules.
 
-### Permitted Uses and Disclosures
+### Permitted Uses and Disclosures {/* #permitted-uses-and-disclosures */}
 
 The **Privacy Rule** starts from a simple position: a covered entity may not use or disclose PHI unless the rule permits or requires it, or the individual gives written **authorization**. Two disclosures are **required**: to the individual (when the individual asks for his or her own information) and to HHS (when it investigates compliance). The rule then **permits** use and disclosure without authorization in six situations:
 
@@ -60,7 +64,7 @@ Remember **TPO**: treatment, payment, and health care operations. These are the 
 
 :::
 
-### The Three HIPAA Rules
+### The Three HIPAA Rules {/* #the-three-hipaa-rules */}
 
 | Rule | What It Does | Key Requirements |
 |---|---|---|
@@ -82,11 +86,11 @@ HHS proposed a major overhaul of the Security Rule in January 2025. It is still 
 
 ---
 
-## GDPR
+## GDPR {/* #gdpr */}
 
 The **General Data Protection Regulation (GDPR)** is the European Union's law governing the processing of personal data. The References limit the exam to Articles 4 through 34, which cover definitions, principles, the rights of data subjects, the duties of controllers and processors, and breach notification.
 
-### Scope
+### Scope {/* #scope */}
 
 The GDPR applies to processing of personal data by:
 
@@ -95,7 +99,7 @@ The GDPR applies to processing of personal data by:
 
 **Example:** **Cub Entertainment**, a U.S. streaming service with no European office, sells subscriptions priced in euros to people living in Spain. Because it offers services to people in the EU, the GDPR applies to its processing of those subscribers' data.
 
-### Principles of Processing
+### Principles of Processing {/* #principles-of-processing */}
 
 Article 5(1) sets out the six principles the blueprint refers to:
 
@@ -112,7 +116,7 @@ Article 5(2) adds **accountability**: the controller is responsible for complyin
 
 Processing is lawful only on one of six bases in Article 6: the data subject's consent, performance of a contract, a legal obligation, the vital interests of a person, a task in the public interest, or the legitimate interests of the controller or a third party (unless overridden by the data subject's rights).
 
-### Key Concepts
+### Key Concepts {/* #key-concepts */}
 
 | Concept | Meaning |
 |---|---|
@@ -137,13 +141,13 @@ In November 2025 the European Commission proposed amendments to the GDPR as part
 
 ---
 
-## PCI DSS
+## PCI DSS {/* #pci-dss */}
 
 The **Payment Card Industry Data Security Standard (PCI DSS)** is a set of security requirements published by the PCI Security Standards Council, which the major card brands founded. It is not a law. The card brands and the banks that process card payments make compliance a condition of accepting or processing cards, so it is enforced by contract.
 
 The current version is **PCI DSS v4.0.1**, published in June 2024 as a limited revision of v4.0 with clarifications and no new requirements. Version 4.0 was retired at the end of 2024, so v4.0.1 is the only active version, and the requirements that v4.0 had marked as future-dated became effective on March 31, 2025. The exam References cite "PCI DSS v4.x."
 
-### Scope
+### Scope {/* #scope-1 */}
 
 PCI DSS protects **account data**, which has two parts:
 
@@ -152,7 +156,7 @@ PCI DSS protects **account data**, which has two parts:
 
 The standard applies to every entity that stores, processes, or transmits account data (merchants, processors, acquirers, issuers, and service providers) and to any system that could affect the security of that data.
 
-### The 12 Requirements, Grouped by Six Goals
+### The 12 Requirements, Grouped by Six Goals {/* #the-12-requirements-grouped-by-six-goals */}
 
 | Goal | Requirement |
 |---|---|
@@ -173,7 +177,7 @@ How an entity proves compliance is set by the card brands and acquiring banks, n
 
 ---
 
-## One Organization Under All Three
+## One Organization Under All Three {/* #one-organization-under-all-three */}
 
 The three sources come from different places (a U.S. statute, an EU regulation, and a contract with the card brands), but they often land on the same organization. **Grizzly Health** is a U.S. hospital system based in Illinois. It bills insurers electronically, so it is a covered health care provider under HIPAA. Its telehealth service offers second-opinion consultations to patients in Ireland, marketed there and priced in euros, so the GDPR applies to those patients' data even though Grizzly Health has no office in the EU. It accepts credit cards for copays and telehealth fees, so its acquiring bank requires PCI DSS compliance. Its patient portal and payment page are hosted by **Ursa Cloud**.
 
@@ -200,7 +204,7 @@ Each source sets its own scope and its own clock, but one good control can count
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Source | Key Takeaway |
 |---|---|
@@ -213,7 +217,7 @@ The five frameworks in the blueprint (the NIST CSF and Privacy Framework, NIST S
 
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 1. **Bear Co.** is a health insurer. It contracts with a cloud provider to store member records, and the provider suffers a breach of unsecured PHI affecting 1,200 members. Which HIPAA rule applies, what notices are required, and what must the cloud provider do?
 

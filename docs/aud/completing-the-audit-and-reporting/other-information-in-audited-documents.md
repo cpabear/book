@@ -1,3 +1,7 @@
+---
+uid: aud-other-information-in-audited-documents
+---
+
 # Other Information in Audited Documents
 
 Audited financial statements rarely travel alone. They usually sit in an annual report next to a letter from the CEO, management's discussion and analysis, operating highlights, and charts. Readers do not always notice where the audited part ends, so if the surrounding material contradicts the financial statements, it undermines them. The auditor does not audit this **other information**, but it does have to read it. This chapter covers what counts as other information, the auditor's responsibilities under AU-C 720 (nonissuers) and PCAOB AS 2710 (issuers), how the auditor responds to problems, and how the auditor's report describes the work.
@@ -6,7 +10,7 @@ For nonissuers, AU-C 720 as revised by SAS 137 sets the auditor's responsibiliti
 
 ---
 
-## What Counts as Other Information
+## What Counts as Other Information {/* #what-counts-as-other-information */}
 
 Under AU-C 720, **other information** is financial or nonfinancial information, other than the financial statements and the auditor's report, that is included in the entity's **annual report**. An annual report is a document, or a combination of documents, that management or those charged with governance prepare each year to tell owners (or similar stakeholders) about the entity's operations and financial results.
 
@@ -24,7 +28,7 @@ The auditor discusses with management which documents will make up the annual re
 
 ---
 
-## The Auditor's Responsibilities
+## The Auditor's Responsibilities {/* #the-auditors-responsibilities */}
 
 The auditor does **not** audit or review the other information and provides **no assurance** on it. The auditor's responsibility is to read it and consider it, using what the auditor already knows from the audit:
 
@@ -41,7 +45,7 @@ Under the revised AU-C 720, the umbrella term is a **misstatement of the other i
 
 ---
 
-## Responding to a Problem
+## Responding to a Problem {/* #responding-to-a-problem */}
 
 When the auditor identifies an apparent material inconsistency, or other information that appears to be materially misstated, the auditor discusses it with management and performs other procedures as needed to decide where the problem lies.
 
@@ -54,9 +58,9 @@ The auditor is not expected to be an expert in everything the other information 
 
 ---
 
-## Reporting on Other Information
+## Reporting on Other Information {/* #reporting-on-other-information */}
 
-### Nonissuers
+### Nonissuers {/* #nonissuers */}
 
 When the auditor has obtained some or all of the other information by the report date, the auditor's report includes a separate section titled **"Other Information"** (commonly "Other Information Included in the Annual Report"). It:
 
@@ -72,7 +76,7 @@ When the auditor has obtained some or all of the other information by the report
 
 If the auditor has obtained none of the other information by the report date, the section is not included.
 
-### Issuers
+### Issuers {/* #issuers */}
 
 PCAOB AS 2710 imposes the same read-and-consider duty but does **not** require a separate section in the auditor's report. If a material inconsistency is not resolved, the auditor considers adding an explanatory paragraph to the report describing it, withholding the report, or withdrawing from the engagement. For a material misstatement of fact that management will not correct, the auditor considers steps such as notifying the company in writing of its views and consulting its own legal counsel.
 

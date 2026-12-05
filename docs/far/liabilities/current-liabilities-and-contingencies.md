@@ -1,3 +1,7 @@
+---
+uid: far-current-liabilities-and-contingencies
+---
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -5,9 +9,9 @@ import TabItem from '@theme/TabItem';
 
 At the end of every period a business owes someone something: suppliers, employees, tax authorities, lenders. This chapter is about recognizing and measuring those obligations. FAR tests it with classifications, calculations, and journal entries: you will classify obligations as current or non-current, record payables under the gross and net methods, reconcile the payables subledger to the general ledger, and accrue interest, wages, bonuses, taxes, payroll, vacation pay, and self-insured claims. The chapter ends with two larger accruals, exit or disposal costs and asset retirement obligations. The harder cases, where it is not yet clear whether an obligation exists at all, such as a lawsuit, a guarantee, or a warranty, are covered in [Contingencies and Commitments](./contingencies-and-commitments.md).
 
-## Payables and Accrued Liabilities
+## Payables and Accrued Liabilities {/* #payables-and-accrued-liabilities */}
 
-### Liabilities Defined
+### Liabilities Defined {/* #liabilities-defined */}
 
 A **liability** is a present obligation of an entity to transfer an economic benefit. This is the definition in Financial Accounting Standards Board (FASB) Concepts Statement No. 8, Chapter 4, issued in 2021. It has two parts:
 
@@ -18,7 +22,7 @@ Older materials use the Concepts Statement No. 6 definition, "probable future sa
 
 ---
 
-### Current vs. Non-Current Classification
+### Current vs. Non-Current Classification {/* #current-vs-non-current-classification */}
 
 A liability is **current** if the entity expects to settle it within **one year** of the balance sheet date or within the **operating cycle**, whichever is longer. Accounts payable, accrued wages, and the current portion of long-term debt are current. Bonds payable, long-term notes, and lease obligations are non-current, except for the portion due within the next year.
 
@@ -26,7 +30,7 @@ Two classification rules come up often. The first lets a short-term obligation b
 
 ---
 
-### Trade Accounts Payable
+### Trade Accounts Payable {/* #trade-accounts-payable */}
 
 Trade accounts payable arise from buying goods or services on credit. When a vendor offers cash discount terms such as 2/10, n/30 (2% off if paid within 10 days; otherwise the full amount is due in 30 days), the buyer can record the payable using the **gross method** or the **net method**.
 
@@ -97,7 +101,7 @@ Some buyers pay their suppliers through a **supplier finance program** (sometime
 
 ---
 
-### Reconciling Payables to the General Ledger
+### Reconciling Payables to the General Ledger {/* #reconciling-payables-to-the-general-ledger */}
 
 The accounts payable subledger lists what the company owes each vendor, and its total should equal the accounts payable control account in the general ledger. When the two differ, trace each difference to its source and correct the record that is wrong. Common causes are invoices or vendor credit memos posted to one record but not the other, invoices posted twice, and payments recorded in the wrong period.
 
@@ -118,7 +122,7 @@ Agreement between the two records does not prove that payables are complete, bec
 
 ---
 
-### Notes Payable and Accrued Interest
+### Notes Payable and Accrued Interest {/* #notes-payable-and-accrued-interest */}
 
 A **trade note payable** is a formal written promise to pay a specified amount on a definite date. Unlike accounts payable, notes usually carry an explicit **stated interest rate** and a defined maturity. Interest accrues with time, so at each reporting date the borrower accrues interest from the last payment date through the balance sheet date, even if the note pays interest only at maturity:
 
@@ -158,7 +162,7 @@ Dr. Interest expense[x] 1,800
 
 ---
 
-### Current Portion of Long-Term Debt
+### Current Portion of Long-Term Debt {/* #current-portion-of-long-term-debt */}
 
 The part of a long-term obligation that is due within the next 12 months is classified as a **current liability**. Grizzly Inc. has a \$300,000 term loan requiring annual principal payments of \$60,000. At year-end, it reports:
 
@@ -169,13 +173,13 @@ The part of a long-term obligation that is due within the next 12 months is clas
 
 ---
 
-### Dividends Payable
+### Dividends Payable {/* #dividends-payable */}
 
 A cash dividend becomes a liability on the **declaration date**, when the board's vote obligates the company to pay. If Bear Co. declares a \$2 per share dividend on 50,000 shares on December 15, payable January 10, it reports \$100,000 of dividends payable at December 31. Two things that look similar are not liabilities: a declared **stock dividend**, which is settled in the company's own shares and stays in equity, and **dividends in arrears** on cumulative preferred stock, which are disclosed but not recorded until declared. The [Stockholders' Equity](../equity/stockholders-equity.md) chapter shows the entries.
 
 ---
 
-### Accrued Liabilities
+### Accrued Liabilities {/* #accrued-liabilities */}
 
 Accrued liabilities are expenses that have been **incurred** but not yet **paid**. Wages, bonuses, utilities, and rent are common examples. The work is always the same: find the portion of the cost that belongs to the period just ended.
 
@@ -204,11 +208,11 @@ Dr. Wages expense[x] 42,000
 
 ---
 
-### Taxes Payable
+### Taxes Payable {/* #taxes-payable */}
 
 Each category of tax is a current liability until it is remitted.
 
-#### Property Taxes
+#### Property Taxes {/* #property-taxes */}
 
 Property taxes are accrued **ratably over the fiscal year** to which they relate. Panda Industries receives a \$24,000 property tax assessment for the calendar year, so it accrues \$2,000 per month:
 
@@ -218,7 +222,7 @@ Dr. Property tax expense[x] 2,000
     Cr. Property taxes payable[l] 2,000
 ```
 
-#### Sales Taxes
+#### Sales Taxes {/* #sales-taxes */}
 
 Sales taxes collected from customers are held **in trust** for the government. They are never revenue to the seller; they are a liability from the moment of collection. Cub Entertainment collects \$5,300 from a customer on a \$5,000 sale with 6% sales tax:
 
@@ -228,7 +232,7 @@ Dr. Cash[a] 5,300
     Cr. Sales taxes payable[l] 300
 ```
 
-#### Income Taxes
+#### Income Taxes {/* #income-taxes */}
 
 Current income taxes payable are based on taxable income, which is pretax financial income adjusted for permanent and temporary differences. The [Accounting for Income Taxes](../special-topics-and-transactions/accounting-for-income-taxes.md) chapter covers the computation. If current tax for the year is \$75,000, the entry is:
 
@@ -240,7 +244,7 @@ Dr. Income tax expense[x] 75,000
 
 ---
 
-### Payroll Taxes and Deductions
+### Payroll Taxes and Deductions {/* #payroll-taxes-and-deductions */}
 
 Payroll creates two kinds of liabilities, and the exam expects you to keep them apart. **Employee withholdings** are part of the employee's gross pay; the employer collects them and remits them, acting as an agent. **Employer payroll taxes** are an additional cost to the employer. FICA is the Federal Insurance Contributions Act tax (Social Security and Medicare). FUTA and SUTA are the federal and state unemployment taxes.
 
@@ -282,7 +286,7 @@ Notice that the withholdings create liabilities but no extra expense. They are p
 
 ---
 
-### Compensated Absences (Vacation and Sick Pay)
+### Compensated Absences (Vacation and Sick Pay) {/* #compensated-absences-vacation-and-sick-pay */}
 
 Employees who have earned paid time off have, in effect, been paid partly in future days off. Under Accounting Standards Codification (ASC) 710-10, the employer accrues a liability for **compensated absences** when all four conditions are met:
 
@@ -307,7 +311,7 @@ Dr. Vacation expense[x] 120,000
 
 ---
 
-### Self-Insurance
+### Self-Insurance {/* #self-insurance */}
 
 A company that **self-insures** has chosen to bear its own risk instead of buying insurance. Choosing to bear a risk is not an obligation. Before a loss event occurs, no past event has created a present obligation, so the company cannot accrue for future fires, accidents, or storms, however likely they seem.
 
@@ -329,7 +333,7 @@ Self-insurance creates **no** liability for losses that have not happened yet. A
 
 ---
 
-### Exit or Disposal Activities (ASC 420)
+### Exit or Disposal Activities (ASC 420) {/* #exit-or-disposal-activities-asc-420 */}
 
 When a company closes a plant or exits a business line, it is tempting to book all the expected costs on the day management approves the plan. ASC 420 does not allow that. A plan is only an intention, so the company recognizes a liability for each cost, at fair value, when the cost is **incurred**:
 
@@ -363,7 +367,7 @@ Leases are handled differently. Under ASC 842, a lessee already reports a liabil
 
 ---
 
-### Asset Retirement Obligations (ASC 410-20)
+### Asset Retirement Obligations (ASC 410-20) {/* #asset-retirement-obligations-asc-410-20 */}
 
 An **asset retirement obligation (ARO)** is a legal obligation to dismantle, remove, or remediate a long-lived asset when it is retired. An offshore platform that must be removed and a landfill that must be capped are typical examples. The obligation is recognized at **fair value** when it is incurred, usually when the asset is placed in service. The same amount is added to the carrying amount of the related asset as the **asset retirement cost (ARC)**, so the cost of retirement is spread over the asset's life through depreciation.
 
@@ -417,6 +421,6 @@ Two more rules are worth remembering. Accretion is classified as an **operating 
 
 ---
 
-## Contingencies and Commitments
+## Contingencies and Commitments {/* #contingencies-and-commitments */}
 
 Some obligations are uncertain. A lawsuit may or may not be lost, a guaranteed loan may or may not go unpaid, and products already sold will need some repairs under warranty. These **contingencies** are accrued only when a loss is probable and can be reasonably estimated, and otherwise are disclosed or ignored depending on how likely the loss is, while **commitments** such as noncancelable purchase contracts are generally disclosed but not recorded. The rules, warranties and premium offers, and a review exercise based on year-end supporting documents are in [Contingencies and Commitments](./contingencies-and-commitments.md).

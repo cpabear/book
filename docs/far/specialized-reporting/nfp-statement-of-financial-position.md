@@ -1,10 +1,14 @@
+---
+uid: far-nfp-statement-of-financial-position
+---
+
 # Worked Example: NFP Statement of Financial Position
 
 A not-for-profit's statement of financial position looks like a business balance sheet with one important change: where a business reports owners' equity, a nongovernmental not-for-profit entity (NFP) reports **net assets**, split by whether donors have restricted them. The FAR blueprint asks you to prepare one from a trial balance and supporting documents, adjust it to correct errors, and spot amounts that disagree with the source records, which is the shape of a task-based simulation. This chapter works one from start to finish: a short recap of what the statement must show, a trial balance and eight supporting documents for a wildlife sanctuary, an adjusting entry for each error, the finished statement and its liquidity note, and the checks and traps that catch candidates. The underlying rules are in [Not-for-Profit Accounting](./not-for-profit-accounting.md).
 
 ---
 
-## What the Statement Must Show
+## What the Statement Must Show {/* #what-the-statement-must-show */}
 
 The statement of financial position (ASC 958-210, as amended by ASU 2016-14) gives donors, grantors, creditors, and other readers information about the NFP's **liquidity**, its **financial flexibility**, and the relationship between its assets and liabilities. It focuses on the organization as a whole, so it reports total assets, total liabilities, and **total net assets**, with net assets in two classes:
 
@@ -15,7 +19,7 @@ Liquidity shows up in two places. The statement or its notes show how near each 
 
 ---
 
-## The Facts
+## The Facts {/* #the-facts */}
 
 Grizzly Wildlife Fund runs a sanctuary that rescues and rehabilitates injured bears. It is a nongovernmental NFP with a December 31 year-end. Its bookkeeper has posted the year's transactions and prepared the unadjusted trial balance below. Revenue and expense accounts have not been closed. The two net asset accounts hold the January 1 balances plus two entries posted directly to them during 2026: a \$70,000 release of restrictions for the rescue program, which was correct, and the board designation described in document 8, which was not.
 
@@ -62,11 +66,11 @@ Before reading on, try the adjustments yourself: for each document, decide what 
 
 ---
 
-## Adjusting Entries
+## Adjusting Entries {/* #adjusting-entries */}
 
 The entries follow the statement's own order: assets first, then liabilities, then the split of net assets between the two classes.
 
-### 1. Discount and Allowance on the Multi-Year Pledge
+### 1. Discount and Allowance on the Multi-Year Pledge {/* #1-discount-and-allowance-on-the-multi-year-pledge */}
 
 An unconditional promise to give is recognized when it is made. One that will be collected over several years is measured at the present value of the cash the NFP expects to receive (ASC 958-605-30 and ASC 958-310). Grizzly expects to collect 95% of each installment, or \$95,000 a year, so the pledge is worth \$258,704 today (\$95,000 × 2.7232). The receivable stays at its \$300,000 face amount, reduced by a \$15,000 allowance for uncollectible pledges (5% of \$300,000) and a \$26,296 discount (\$285,000 of expected collections less their \$258,704 present value). The bookkeeper chose the right class: the cash arrives in later years and is restricted to the enclosure, so the revenue is with donor restrictions. Only the amount was wrong.
 
@@ -76,7 +80,7 @@ Dr. Contributions with donor restrictions[r] 41,296
     Cr. Discount on pledges receivable[ca] 26,296
 ```
 
-### 2. Investments at Fair Value
+### 2. Investments at Fair Value {/* #2-investments-at-fair-value */}
 
 NFPs report investments in debt securities, and in equity securities with readily determinable fair values, at fair value (ASC 958-320 and ASC 958-321). An NFP has no other comprehensive income, so the \$60,000 unrealized gain goes to investment return in the statement of activities. It is without donor restrictions because no donor restricted these investments.
 
@@ -85,7 +89,7 @@ Dr. Investments[a] 60,000
     Cr. Investment return[g] 60,000
 ```
 
-### 3. Contributed Land
+### 3. Contributed Land {/* #3-contributed-land */}
 
 A contributed nonfinancial asset is recognized at its fair value on the date of the gift (ASC 958-605). Unless the donor says how long a long-lived asset must be used, the gift is without donor restrictions. The statement of activities reports it on its own line, apart from contributions of cash and other financial assets.
 
@@ -94,7 +98,7 @@ Dr. Land[a] 180,000
     Cr. Contributions of nonfinancial assets[r] 180,000
 ```
 
-### 4. Conditional Grant Received in Advance
+### 4. Conditional Grant Received in Advance {/* #4-conditional-grant-received-in-advance */}
 
 Kodiak's promise contains both a **barrier** (accreditation by a set date) and a **right of return** of the money advanced, so it is a conditional contribution (ASC 958-605-25). Nothing is revenue until Grizzly overcomes the barrier, and cash received before then is a **refundable advance**, a liability. The unpaid \$60,000 is not recorded at all; Grizzly discloses it in the notes as a conditional promise.
 
@@ -103,7 +107,7 @@ Dr. Contributions without donor restrictions[r] 60,000
     Cr. Refundable advance[l] 60,000
 ```
 
-### 5. Membership Dues Received in Advance
+### 5. Membership Dues Received in Advance {/* #5-membership-dues-received-in-advance */}
 
 Dues that buy benefits of roughly equal value are an exchange transaction, not a contribution, so they follow ASC 606 and are earned over the membership year (ASC 958-605 explains how to tell the two apart). None of the 2027 membership year has passed, so the \$36,000 is a contract liability.
 
@@ -112,7 +116,7 @@ Dr. Membership dues[r] 36,000
     Cr. Dues received in advance[l] 36,000
 ```
 
-### 6. Perpetual Endowment
+### 6. Perpetual Endowment {/* #6-perpetual-endowment */}
 
 A gift that the donor requires to be held in perpetuity is a contribution with donor restrictions in the year it is received, however the cash is later invested (ASC 958-605 and ASC 958-205). Two entries fix the error. The first moves the revenue to the right class. The second separates the cash, because cash that a donor has limited to a long-term purpose may not be reported with cash available for current use (ASC 958-210-45).
 
@@ -128,7 +132,7 @@ Dr. Cash restricted for endowment[a] 200,000
 
 Once the money is invested, its return will also stay in net assets with donor restrictions until the board appropriates it for spending, as state law allows.
 
-### 7. Release for the X-Ray Unit
+### 7. Release for the X-Ray Unit {/* #7-release-for-the-x-ray-unit */}
 
 A purpose restriction on a gift for buying a long-lived asset expires when the asset is placed in service, unless the donor says how long it must be used (ASC 958-205-45). Grizzly placed the unit in service in September, so the \$50,000 restriction has been met. The release is limited to the restricted gift: the other \$8,000 of cost came from unrestricted resources, and there is no restriction on it to release.
 
@@ -137,7 +141,7 @@ Dr. Net assets with donor restrictions[e] 50,000
     Cr. Net assets without donor restrictions[e] 50,000
 ```
 
-### 8. Board Designation
+### 8. Board Designation {/* #8-board-designation */}
 
 Only a donor, or a law, can impose a restriction. The land reserve stays in net assets without donor restrictions, shown on the face of Grizzly's statement as board-designated (ASC 958-210-45). The entry reverses the bookkeeper's.
 
@@ -150,7 +154,7 @@ After the nine entries, the trial balance still balances, now at \$5,029,000 on 
 
 ---
 
-## Effect on Net Assets
+## Effect on Net Assets {/* #effect-on-net-assets */}
 
 Before building the statement, find each class's ending balance. A statement built straight from the unadjusted trial balance would close the revenue and expense accounts into their classes and show net assets without donor restrictions of \$1,984,000 (\$2,010,000 + \$1,254,000 of revenue - \$1,280,000 of expenses) and net assets with donor restrictions of \$560,000 (\$220,000 + \$340,000). The adjustments change those figures as follows:
 
@@ -171,7 +175,7 @@ The total column is a useful check. Only adjustments that change an asset or a l
 
 ---
 
-## The Finished Statement
+## The Finished Statement {/* #the-finished-statement */}
 
 Grizzly sequences assets by nearness to cash and liabilities by nearness to payment, as the FASB's illustrative NFP statements do. Property is shown net, and the pledge is shown net with its allowance and discount stated.
 
@@ -216,7 +220,7 @@ The notes describe the donor restrictions behind the \$518,704:
 
 ---
 
-## Liquidity and Availability Note
+## Liquidity and Availability Note {/* #liquidity-and-availability-note */}
 
 The quantitative part of the note starts with **financial assets**, not total assets, so prepaid expenses and property never enter it. It then subtracts the financial assets that donors or the board have put out of reach for general expenditures within the next year.
 
@@ -238,7 +242,7 @@ The qualitative part explains the policy behind the numbers. Grizzly aims to kee
 
 ---
 
-## Checks and Common Traps
+## Checks and Common Traps {/* #checks-and-common-traps */}
 
 **Make everything tie.** Total assets must equal total liabilities plus total net assets (\$3,227,704). The restriction detail in the notes must add to net assets with donor restrictions, and the liquidity table must start from the financial assets on the face of the statement. On a simulation, a mismatch between any two of these is usually the discrepancy you are meant to find.
 

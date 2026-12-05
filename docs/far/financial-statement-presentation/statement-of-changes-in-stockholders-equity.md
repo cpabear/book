@@ -1,16 +1,20 @@
+---
+uid: far-statement-of-changes-in-stockholders-equity
+---
+
 # Statement of Changes in Stockholders' Equity
 
 The **statement of changes in stockholders' equity** (also called the **statement of shareholders' equity**) reconciles the beginning and ending balance of each component of equity for the period. The balance sheet shows equity at a point in time, and the income statement shows one period's earnings; this statement shows how equity got from one balance sheet to the next. It is the linking statement: net income and other comprehensive income flow in from the period statements, owner transactions such as stock issuances and dividends are added, and the ending balances flow out to the equity section of the balance sheet. FAR asks you to prepare it from a trial balance, correct it, and agree it to supporting documents. This chapter covers what the statement must show, the items that change each column, a complete example, and the errors to look for.
 
 ---
 
-## What the Statement Must Show
+## What the Statement Must Show {/* #what-the-statement-must-show */}
 
 Under U.S. generally accepted accounting principles (GAAP), when both a balance sheet and an income statement are presented, the entity must disclose the changes in **each separate component** of stockholders' equity, and in the number of shares outstanding (ASC 505-10-50-2). Most entities meet this requirement with a separate statement, although the disclosure may appear in the notes. A statement of retained earnings alone is **not** enough, because it ignores contributed capital, accumulated other comprehensive income (AOCI), and treasury stock.
 
 The statement is usually presented in a **columnar format**: each equity component is a column, and each type of transaction is a row. The columns are the components covered in the stockholders' equity chapter: preferred stock, common stock, additional paid-in capital (APIC), retained earnings, AOCI, treasury stock, and, in consolidated statements, noncontrolling interest (NCI).
 
-## What Changes Each Column
+## What Changes Each Column {/* #what-changes-each-column */}
 
 Most transactions affect one or two columns, and knowing which ones is most of the work:
 
@@ -31,7 +35,7 @@ Two timing points cause many errors. Retained earnings is reduced when a dividen
 
 ---
 
-## A Complete Statement
+## A Complete Statement {/* #a-complete-statement */}
 
 Grizzly Inc. reports the following for the year:
 
@@ -51,7 +55,7 @@ Grizzly Inc. reports the following for the year:
 
 Each column foots to the ending balance on the balance sheet, and the Total column must equal both the sum of the ending balances across the bottom row and the beginning total plus every row. Checking both directions is the fastest way to catch a posting error.
 
-### The Retained Earnings Column
+### The Retained Earnings Column {/* #the-retained-earnings-column */}
 
 The retained earnings column works as its own mini-statement:
 
@@ -71,7 +75,7 @@ When an error from a prior year is corrected, the beginning balance is shown as 
 | Less: Stock dividends declared | (100,000) |
 | **Ending retained earnings** | **\$527,500** |
 
-### The AOCI Column
+### The AOCI Column {/* #the-aoci-column */}
 
 The AOCI column summarizes the period's OCI by type and shows any reclassifications into net income:
 
@@ -84,13 +88,13 @@ The AOCI column summarizes the period's OCI by type and shows any reclassificati
 | Reclassification to net income (net of tax) | (2,000) |
 | **Ending AOCI** | **\$14,000** |
 
-### Noncontrolling Interest
+### Noncontrolling Interest {/* #noncontrolling-interest */}
 
 In consolidated financial statements, NCI is presented within equity, separately from the parent's equity, in its own column. It increases for the noncontrolling shareholders' share of the subsidiary's net income and OCI, and decreases for dividends paid to them. A subsidiary's NCI that begins the year at \$45,000, is allocated \$12,000 of net income and \$2,000 of OCI, and receives \$5,000 of dividends ends the year at \$54,000.
 
 ---
 
-## Connections to the Other Statements
+## Connections to the Other Statements {/* #connections-to-the-other-statements */}
 
 The statement ties to every other statement, which is what makes it useful for finding errors:
 
@@ -107,7 +111,7 @@ Large stock dividends are recorded at par value, not market value. A stock split
 
 ---
 
-## Practice Problem
+## Practice Problem {/* #practice-problem */}
 
 Cub Entertainment provides the following information for the year ended December 31:
 

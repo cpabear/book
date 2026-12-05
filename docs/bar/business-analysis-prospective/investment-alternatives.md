@@ -1,3 +1,7 @@
+---
+uid: bar-investment-alternatives
+---
+
 # Investment Alternatives and Financial Valuation Decision Models
 
 Should the company buy the new machine, replace the old system, make the part or buy it, lease the equipment or own it? Each question is a choice between investment alternatives, and each is answered the same basic way: estimate the cash flows of each choice, adjust for the time value of money, and compare. This process of evaluating long-term investments is called **capital budgeting**.
@@ -6,11 +10,11 @@ The BAR section tests whether you can calculate present values and net present v
 
 ---
 
-## Time Value of Money Review
+## Time Value of Money Review {/* #time-value-of-money-review */}
 
 A dollar today is worth more than a dollar next year, because today's dollar can be invested to earn a return. Every capital budgeting technique except simple payback and the accounting rate of return builds on that idea.
 
-### Present Value and Future Value
+### Present Value and Future Value {/* #present-value-and-future-value */}
 
 $$
 FV = PV \times (1 + r)^n
@@ -26,7 +30,7 @@ $$
 PV = \frac{10{,}000}{(1.10)^5} = \frac{10{,}000}{1.6105} = \$6{,}209
 $$
 
-### Annuities
+### Annuities {/* #annuities */}
 
 An **ordinary annuity** is a series of equal payments at the **end** of each period. Its present value is:
 
@@ -44,7 +48,7 @@ An **annuity due** has payments at the **beginning** of each period, so each pay
 
 ---
 
-## Net Present Value (NPV)
+## Net Present Value (NPV) {/* #net-present-value-npv */}
 
 NPV measures how much value a project creates. Discount every expected cash flow at the required rate of return, then subtract the initial investment.
 
@@ -68,7 +72,7 @@ NPV uses **incremental after-tax cash flows**, not accounting income. Depreciati
 
 :::
 
-### Estimating the Cash Flows
+### Estimating the Cash Flows {/* #estimating-the-cash-flows */}
 
 Exam questions often give revenues, costs, and depreciation instead of cash flows, so you have to build the cash flows yourself. They fall into three groups. The **initial outlay** is the purchase price, installation, and any added working capital, less the after-tax proceeds from selling an asset being replaced. The **annual operating cash flows** are the incremental cash revenues less cash expenses, after tax, plus the tax saved by depreciation. The **terminal cash flows** at the end are the after-tax salvage value and the recovery of working capital.
 
@@ -80,7 +84,7 @@ $$
 
 ---
 
-## Internal Rate of Return (IRR)
+## Internal Rate of Return (IRR) {/* #internal-rate-of-return-irr */}
 
 The IRR is the discount rate that makes a project's NPV exactly zero. It is the project's expected rate of return.
 
@@ -103,7 +107,7 @@ When NPV and IRR rank mutually exclusive projects differently, **follow NPV**. I
 
 ---
 
-## Payback Period
+## Payback Period {/* #payback-period */}
 
 The payback period is the time it takes to recover the initial investment from the project's cash flows. When cash flows are uneven, count the full years before recovery and then add the fraction of the next year needed:
 
@@ -128,7 +132,7 @@ Payback is simple and highlights how quickly cash comes back, which matters to a
 
 ---
 
-## Accounting Rate of Return (ARR)
+## Accounting Rate of Return (ARR) {/* #accounting-rate-of-return-arr */}
 
 ARR uses accounting income instead of cash flows. It divides average annual net income by the average investment:
 
@@ -148,7 +152,7 @@ ARR is easy to compute from the accounting records, but it ignores the time valu
 
 ---
 
-## Profitability Index (PI)
+## Profitability Index (PI) {/* #profitability-index-pi */}
 
 The profitability index is the present value of future cash flows per dollar invested. It is most useful under **capital rationing**, when a company has more positive-NPV projects than it can fund and must rank them.
 
@@ -168,7 +172,7 @@ Each dollar invested returns about \$1.14 in present value.
 
 ---
 
-## Economic Value Added (EVA)
+## Economic Value Added (EVA) {/* #economic-value-added-eva */}
 
 EVA asks whether a business, division, or project earns more than the cost of the capital it uses. It is a form of **residual income**: profit left after charging for capital.
 
@@ -188,7 +192,7 @@ A positive EVA means Polar earns more than its investors require. A negative EVA
 
 ---
 
-## Comparison of Capital Budgeting Methods
+## Comparison of Capital Budgeting Methods {/* #comparison-of-capital-budgeting-methods */}
 
 | Method | Considers Time Value? | Uses Cash Flows? | Measures Value Created? | Best Use |
 |---|---|---|---|---|
@@ -208,7 +212,7 @@ When a question asks which method is most appropriate, remember the pattern: **N
 
 ---
 
-## Relevant Costs: Make, Buy, or Replace
+## Relevant Costs: Make, Buy, or Replace {/* #relevant-costs-make-buy-or-replace */}
 
 Make-or-buy and system replacement decisions use the same principle: only **differential (incremental)** costs and revenues matter. Sunk costs, and fixed costs that will be incurred whichever option is chosen, are irrelevant.
 
@@ -231,7 +235,7 @@ A **system replacement** decision compares the incremental cash flows of the new
 
 ---
 
-## Lease or Buy Decisions
+## Lease or Buy Decisions {/* #lease-or-buy-decisions */}
 
 A lease-or-buy analysis compares the cost of leasing an asset with the cost of buying it, often with borrowed money.
 
@@ -254,7 +258,7 @@ Leasing costs about \$3,100 less in present value terms, so Sloth Security shoul
 
 ---
 
-## Black-Scholes Option Pricing Model
+## Black-Scholes Option Pricing Model {/* #black-scholes-option-pricing-model */}
 
 The Black-Scholes model estimates the value of a European-style call option (one that can be exercised only at expiration). The exam does not ask you to solve the formula. It asks how a **change in one input** changes the option's value, with all other inputs held constant.
 
@@ -271,7 +275,7 @@ Volatility raises the value of both calls and puts. The risk-free rate moves the
 
 ---
 
-## Worked Example: Grizzly Industries
+## Worked Example: Grizzly Industries {/* #worked-example-grizzly-industries */}
 
 Grizzly Industries is choosing between two mutually exclusive projects. Each costs \$200,000, and the required rate of return is 12%.
 

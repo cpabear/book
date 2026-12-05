@@ -1,3 +1,7 @@
+---
+uid: far-reconciliations-and-rollforwards
+---
+
 # Reconciliations and Rollforwards
 
 Most balance sheet accounts are kept in two places. The general ledger carries one number for cash, receivables, inventory, fixed assets, or payables, and behind it sits a second record with the detail: the bank statement, the customer subledger, the perpetual inventory records and the physical count, the fixed asset register, the vendor subledger and vendor statements. A **reconciliation** compares the ledger balance with one of those records at a single date and explains every difference. A **rollforward** explains how a balance moved over a period, from the beginning balance through each addition and reduction to the ending balance. Done well, the two catch the errors that slip through day-to-day bookkeeping before they reach the financial statements. Done badly, with a plug to make the numbers agree, they hide them.
@@ -14,9 +18,9 @@ This chapter starts with the method all of these share: the rollforward identity
 
 ---
 
-## How Reconciliations and Rollforwards Work
+## How Reconciliations and Rollforwards Work {/* #how-reconciliations-and-rollforwards-work */}
 
-### The Rollforward Identity
+### The Rollforward Identity {/* #the-rollforward-identity */}
 
 A rollforward tells an account's story for the period in four parts: where it started, what added to it, what took away from it, and where it ended.
 
@@ -36,7 +40,7 @@ What makes a rollforward evidence rather than arithmetic is where each part come
 
 Two cautions. First, a journal total is not always a rollforward line. The cash receipts journal includes cash sales, loan proceeds, and proceeds from selling assets along with collections from customers, and only the collections reduce receivables. Second, solving for a missing amount, such as cash collected as the figure that makes the column foot, is a way to answer an exam question when a fact is withheld. It is not a review procedure. A rollforward that solves for one of its lines agrees with the ledger by construction, so it proves nothing about that line.
 
-### Reconciling a Subledger to the General Ledger
+### Reconciling a Subledger to the General Ledger {/* #reconciling-a-subledger-to-the-general-ledger */}
 
 A **subledger** holds the detail behind a **control account** in the general ledger: one balance per customer, inventory item, asset, or vendor. In an integrated system the same transaction posts to both, so differences come from a short list of places: a manual journal entry posted directly to the control account, a transaction in the subledger that never reached the ledger (a void, a failed interface batch), a posting to the wrong ledger account, or two reports run as of different dates.
 
@@ -46,7 +50,7 @@ Cub Co.'s receivables subledger totals \$50,000, and its general ledger shows \$
 
 Agreement is not proof. If a transaction is missing from both records, or both put it in the wrong period, the two agree and are both wrong. That is why each reconciliation is paired with evidence from outside the books: the bank statement, the physical count, vendor statements, shipping and receiving records around year-end, and, for payables, a search for unrecorded liabilities.
 
-### Classifying a Difference
+### Classifying a Difference {/* #classifying-a-difference */}
 
 Once a reconciling item is traced to its source, it falls into one of four kinds, and the kind decides the response. Timing differences split in two, depending on whether the ledger's cutoff is right.
 
@@ -60,7 +64,7 @@ Once a reconciling item is traced to its source, it falls into one of four kinds
 
 One refinement matters for fixed assets and other accounts where the ledger takes amounts from the subledger. If depreciation is computed in the fixed asset register and posted to the ledger, an error in the register's cost flows into the ledger's depreciation. Correct the subledger first, then check what the ledger took from it.
 
-### Investigating an Unexplained Difference
+### Investigating an Unexplained Difference {/* #investigating-an-unexplained-difference */}
 
 An unexplained difference is not an answer; it is work not yet done. A few clues narrow the search. A difference equal to a single transaction suggests a posting made in one record and not the other. A difference equal to twice an item suggests that the item was added when it should have been subtracted. A difference evenly divisible by 9 suggests a transposition, such as \$2,930 recorded as \$2,390 (a \$540 difference, which is 9 × \$60). Comparing this period's reconciliation with earlier ones shows when the difference first appeared, and the control account's manual entries for that period are the first place to look, because they bypass the subledger. Check the reports themselves, too: two reports run on different days, or with different parameters, will not agree.
 
@@ -68,11 +72,11 @@ Never book a plug. Charging the residual to miscellaneous expense makes this mon
 
 ---
 
-## Exercise 1: Bear Co. (Bank Reconciliation)
+## Exercise 1: Bear Co. (Bank Reconciliation) {/* #exercise-1-bear-co-bank-reconciliation */}
 
 Bear Co. reconciles its operating account at the end of every month. Which side each reconciling item belongs on, and why only book-side items are recorded, is taught in [Bank Reconciliations](../assets/cash-and-receivables.md#bank-reconciliations); this exercise applies those rules to a draft that does not balance.
 
-### Source Data
+### Source Data {/* #source-data */}
 
 The November 2026 bank statement and Bear's records show:
 
@@ -97,7 +101,7 @@ Bear Creek Landscaping is another customer of the bank, not a party Bear deals w
 
 Check 2209 paid an invoice from Sloth Security for \$2,930; the invoice and the image of the canceled check both show \$2,930.
 
-### Staff Draft
+### Staff Draft {/* #staff-draft */}
 
 | Balance per bank | | Balance per books | |
 |---|---:|---|---:|
@@ -112,7 +116,7 @@ The staff accountant noted an unreconciled difference of \$2,980 and proposed re
 
 Before reading on, decide what the \$2,980 is made of.
 
-### Review Findings
+### Review Findings {/* #review-findings */}
 
 **The plug.** The proposed \$2,980 entry has no source document behind it. It would make the books agree with a bank-side total that is itself wrong, and it would hide the three errors below, which explain the whole difference.
 
@@ -124,7 +128,7 @@ Before reading on, decide what the \$2,980 is made of.
 
 **What the draft got right.** The \$6,400 deposit is a deposit in transit; the December statement shows it credited on December 1, so it is a timing difference with no entry. The service charge, the interest, and the NSF check are book-side items that Bear learned about from the statement, and all three need entries.
 
-### Corrected Reconciliation and Entry
+### Corrected Reconciliation and Entry {/* #corrected-reconciliation-and-entry */}
 
 | Balance per bank | | Balance per books | |
 |---|---:|---|---:|
@@ -150,11 +154,11 @@ The ledger now shows \$50,000, the adjusted cash balance. The debit to receivabl
 
 ---
 
-## Exercise 2: Polar Co. (Trade Receivables)
+## Exercise 2: Polar Co. (Trade Receivables) {/* #exercise-2-polar-co-trade-receivables */}
 
 Polar Co. sells outdoor equipment to retailers on 30-day terms. It began 2026 with the year-end balances from the [allowance example in Cash and Receivables](../assets/cash-and-receivables.md#recording-the-allowance-write-offs-and-recoveries): gross receivables of \$200,000 and an allowance for credit losses of \$6,000, both agreed to the audited 2025 financial statements. The allowance is measured under the [CECL model](../assets/cash-and-receivables.md#the-allowance-for-credit-losses-cecl) with an aging schedule.
 
-### Source Data
+### Source Data {/* #source-data-1 */}
 
 1. **Sales journal.** Credit sales for 2026 were \$960,000.
 2. **Cash receipts journal.** Receipts for 2026 total \$950,000: collections on account of \$914,000, cash sales of \$30,000, and \$6,000 from the sale of a delivery van. The collections include \$1,000 from Sun Bear Outfitters, whose account was written off in 2025. Polar reinstated the account (debit receivables, credit the allowance) before recording the collection.
@@ -165,7 +169,7 @@ Polar Co. sells outdoor equipment to retailers on 30-day terms. It began 2026 wi
 7. **Shipping log.** A \$10,000 order for Black Bear Sports (cost \$6,000) shipped FOB shipping point on December 31 and was invoiced and recorded on January 4. Polar relieves inventory when it records an invoice.
 8. **Loss rates.** Polar's aging uses expected loss rates of 1% for current balances, 5% for 1-30 days past due, 10% for 31-90 days, and 30% over 90 days.
 
-### Staff Draft
+### Staff Draft {/* #staff-draft-1 */}
 
 The rollforward:
 
@@ -202,7 +206,7 @@ For the allowance, the staff applied Polar's loss rates to the aged trial balanc
 
 The staff proposed credit loss expense of \$8,800, enough to turn the \$1,000 debit balance into a \$7,800 credit balance.
 
-### Review Findings
+### Review Findings {/* #review-findings-1 */}
 
 **The rollforward solves for collections.** Every line was available from a source, and collections on account are in the cash receipts journal: \$914,000, not \$908,400. Rebuilt from sources, the rollforward also needs a line the staff left out, the \$1,000 recovery reinstated, because reinstatement debits receivables before the collection credits them. The rebuilt rollforward ends at \$217,000 (\$200,000 + \$960,000 + \$1,000 - \$914,000 - \$22,000 - \$8,000), so the ledger holds \$4,600 that the source documents do not support. The staff's balancing figure absorbed that \$4,600 and the \$1,000 recovery, which is why it was \$5,600 short. Subtracting the cash receipts journal's \$950,000 total would have been wrong in the other direction, because cash sales and the van proceeds never touched receivables.
 
@@ -216,7 +220,7 @@ The staff proposed credit loss expense of \$8,800, enough to turn the \$1,000 de
 
 **The allowance used the wrong population.** The required allowance must be computed on the corrected aging as of December 31: the January 4 receipts restored to the 1-30 day bucket, the duplicate invoice removed from the 31-90 day bucket, and the Black Bear Sports invoice added to current balances.
 
-### Corrected Schedules and Entries
+### Corrected Schedules and Entries {/* #corrected-schedules-and-entries */}
 
 | Trade receivables, 2026 | Amount |
 |---|---:|
@@ -277,11 +281,11 @@ Polar reports receivables of \$227,000 less an allowance of \$8,100, or \$218,90
 
 ---
 
-## Exercise 3: Kodiak Partners (Inventory)
+## Exercise 3: Kodiak Partners (Inventory) {/* #exercise-3-kodiak-partners-inventory */}
 
 Kodiak Partners distributes camping gear and keeps perpetual inventory records at FIFO cost. On December 31, 2026, its staff counted everything in the warehouse, and the count was priced at the unit costs in the perpetual records. Who owns goods in transit and on consignment is covered in [Ownership of Goods](../assets/inventory.md#ownership-of-goods), and the inventory identity in [Rollforwards and Count Reconciliations](../assets/inventory.md#rollforwards-and-count-reconciliations).
 
-### Source Data
+### Source Data {/* #source-data-2 */}
 
 | Balance at December 31 | Amount |
 |---|---:|
@@ -300,7 +304,7 @@ The ledger's activity for the year: beginning inventory of \$230,000 (agreed to 
 
 The count itself was well controlled: every tag was accounted for, and recounts of high-value items agreed.
 
-### Staff Draft
+### Staff Draft {/* #staff-draft-2 */}
 
 The staff compared the count with the ledger and proposed writing the ledger down to the count:
 
@@ -321,7 +325,7 @@ with this rollforward:
 | Less: shrinkage | (16,300) |
 | **Balance, December 31, per count** | **\$245,000** |
 
-### Review Findings
+### Review Findings {/* #review-findings-2 */}
 
 **Shrinkage is what is left over, not the whole difference.** Writing \$16,300 off as shrinkage, 6.7% of the count, treats every difference as goods lost or stolen. Before any amount is called shrinkage, the count must be adjusted to the goods Kodiak owns, and the records must be corrected for their own errors. Work the three comparisons in order.
 
@@ -333,7 +337,7 @@ with this rollforward:
 
 **The residual is shrinkage.** The corrected records (\$257,800) exceed the owned goods counted (\$256,000) by \$1,800, 0.7% of inventory. That is the shrinkage, and it should be traced to the item-level count differences before it is written off.
 
-### Corrected Reconciliation, Rollforward, and Entries
+### Corrected Reconciliation, Rollforward, and Entries {/* #corrected-reconciliation-rollforward-and-entries */}
 
 | Perpetual records | | Physical count | |
 |---|---:|---|---:|
@@ -382,11 +386,11 @@ Total cost of goods sold is \$1,420,500. The staff's entry would have overstated
 
 ---
 
-## Exercise 4: Grizzly Inc. (Property, Plant, and Equipment)
+## Exercise 4: Grizzly Inc. (Property, Plant, and Equipment) {/* #exercise-4-grizzly-inc-property-plant-and-equipment */}
 
 Grizzly Inc. makes granola and trail mix. Its fixed asset register is the subledger for property, plant, and equipment: it computes depreciation each month, and the total is posted to the general ledger. Grizzly uses straight-line depreciation with no salvage value, from the month an asset is placed in service through the month it is sold or retired, and it records impairment losses in accumulated depreciation, as in the [impairment example in Property, Plant, and Equipment](../assets/property-plant-and-equipment.md#impairment-of-assets-held-for-use). The same chapter's [rollforward](../assets/property-plant-and-equipment.md#rollforwards-and-subledger-reconciliations) ends with the balances Grizzly carries into 2026.
 
-### Source Data
+### Source Data {/* #source-data-3 */}
 
 | January 1, 2026 | Cost | Accumulated depreciation |
 |---|---:|---:|
@@ -415,7 +419,7 @@ At December 31, the ledger and the register show:
 
 The ledger shows depreciation expense of \$64,000 (posted from the register), the \$30,000 impairment loss, and a \$5,000 loss on the sale of the mixer.
 
-### Staff Draft
+### Staff Draft {/* #staff-draft-3 */}
 
 The staff built the rollforward from the ledger's activity:
 
@@ -430,7 +434,7 @@ The staff built the rollforward from the ledger's activity:
 
 and compared net book value with the register: "Ledger \$829,000, register \$821,000. The \$8,000 difference is under 1% of net PP&E and is immaterial. Update the register to agree with the ledger next year."
 
-### Review Findings
+### Review Findings {/* #review-findings-3 */}
 
 **A rollforward built from the ledger's own postings proves nothing.** It agrees with the ledger by construction. Rebuild each line from its source: the truck invoice, the construction project ledger, the bill of sale, the retirement form, the depreciation schedule, and the impairment analysis.
 
@@ -446,7 +450,7 @@ and compared net book value with the register: "Ledger \$829,000, register \$821
 
 **The rest agrees with its sources.** The trucks cost \$120,000 and were depreciated for 10 months, \$20,000 (\$120,000 ÷ 5 × 10/12). Depreciation for the year should be \$64,250: \$13,750 on buildings (\$12,500 plus \$1,250 on the addition) and \$50,500 on equipment (\$15,000, \$2,000, \$13,500, and \$20,000).
 
-### Corrected Rollforward and Entries
+### Corrected Rollforward and Entries {/* #corrected-rollforward-and-entries */}
 
 The cost rollforward by class shows the transfer, which moves cost between classes without changing the total:
 
@@ -505,11 +509,11 @@ The staff's plan to update the register to agree with the ledger would have put 
 
 ---
 
-## Exercise 5: Grizzly Inc. (Payables and Accrued Liabilities)
+## Exercise 5: Grizzly Inc. (Payables and Accrued Liabilities) {/* #exercise-5-grizzly-inc-payables-and-accrued-liabilities */}
 
 The same close covers Grizzly's payables. Its accounts payable subledger lists each vendor's open invoices, and its accrued liabilities account is supported by a schedule. At year-end Grizzly also accrues goods received but not yet invoiced (GRNI) from its unmatched receiving reports. Reconciling the vendor subledger to the ledger is taught in [Reconciling Payables to the General Ledger](../liabilities/current-liabilities-and-contingencies.md#reconciling-payables-to-the-general-ledger), and the auditor's version of the completeness search in [The Search for Unrecorded Liabilities](../../aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses.md#the-search-for-unrecorded-liabilities).
 
-### Source Data
+### Source Data {/* #source-data-4 */}
 
 1. **Vendor statement.** Sun Bear Packaging, which supplies cartons and film, reports a balance of \$57,600 at December 31. Grizzly's subledger shows \$31,200 for Sun Bear Packaging.
 2. **Check 8812.** Grizzly recorded and mailed a \$12,000 check to Sun Bear Packaging on December 30. It cleared the bank on January 6.
@@ -521,7 +525,7 @@ The same close covers Grizzly's payables. Its accounts payable subledger lists e
 8. **Receiving reports.** Reports for goods received through December 30 with no invoice matched: RR-4410, Black Bear Farms, \$6,000; RR-4415, Honey Bear Apiaries, \$3,200; RR-4419, Cub Nut Co., \$4,500. The payables system shows Honey Bear's invoice for RR-4415 entered on December 31.
 9. **Unpaid invoices on hand in January.** Ursa Legal LLP, dated January 14, \$9,500, "services rendered December 2026"; and Cub Nut Co., dated January 5, \$5,000, for almonds shipped FOB shipping point January 5.
 
-### Staff Draft
+### Staff Draft {/* #staff-draft-4 */}
 
 The vendor statement reconciliation:
 
@@ -549,7 +553,7 @@ The subledger reconciliation:
 
 The staff accrued GRNI of \$13,700 from the receiving report list and reported that a search of January payments over \$5,000 found no unrecorded liabilities.
 
-### Review Findings
+### Review Findings {/* #review-findings-4 */}
 
 **Check 8812 is a timing difference.** Grizzly paid on December 30; Sun Bear Packaging will record the payment when it arrives. The January 6 clearing confirms it. No entry.
 
@@ -569,7 +573,7 @@ The staff accrued GRNI of \$13,700 from the receiving report list and reported t
 
 **The search for unrecorded liabilities was too narrow.** Searching only January payments over \$5,000 misses invoices that are still unpaid and smaller items. The unpaid invoices on hand include Ursa Legal's \$9,500 bill for December services, an expense of 2026 that must be accrued. The Cub Nut Co. invoice is for almonds shipped January 5, a 2027 purchase, and is correctly left out. With SB-5521, which the vendor statement turned up, unrecorded liabilities total \$17,300.
 
-### Corrected Reconciliations and Entries
+### Corrected Reconciliations and Entries {/* #corrected-reconciliations-and-entries */}
 
 | Grizzly's subledger | | Vendor statement | |
 |---|---:|---|---:|
@@ -622,7 +626,7 @@ The staff's version would have left total liabilities understated by only \$5,20
 
 ---
 
-## Review Checklist
+## Review Checklist {/* #review-checklist */}
 
 - **Same date, right balances.** Each balance agrees to its report (trial balance, bank statement, aged trial balance, register, count, vendor statement), all as of the same date and cutoff, and the rollforward's beginning balance agrees to last period's closing balance.
 - **Every line from a source.** Each rollforward line traces to a journal or document; journal totals are split into the parts that affect the account; nothing is a balancing figure.
@@ -633,7 +637,7 @@ The staff's version would have left total liabilities understated by only \$5,20
 - **Downstream effects.** The allowance is recomputed on the corrected aging, depreciation after register corrections, and the inventory count for purchases found in payables.
 - **Follow-through.** Timing items clear next period; stale items (old outstanding checks, unapplied cash) are investigated; control findings are reported.
 
-## Common Traps
+## Common Traps {/* #common-traps */}
 
 The most common trap is the plug, in either form: a residual booked to miscellaneous expense, or a rollforward line solved for instead of sourced. Both make the schedule agree and destroy its value as evidence. Close behind is accepting a small net difference: in Exercises 4 and 5, net differences of \$8,000 and \$5,200 were built from errors of up to \$40,000, and the forklift had no net effect at all.
 
@@ -643,7 +647,7 @@ The third trap is forgetting that a reconciliation cannot find what is in neithe
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key point |
 |---|---|
@@ -661,7 +665,7 @@ The third trap is forgetting that a reconciliation cannot find what is in neithe
 
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 1. Sloth Security's June 30 bank statement shows \$30,000. Deposits in transit are \$4,000 and outstanding checks \$6,500. The statement also shows a \$2,000 note receivable collected by the bank for Sloth, a \$30 service charge, and a \$900 customer check returned NSF, none of which Sloth has recorded. What is the adjusted cash balance, and what was the balance per books before adjustment?
 

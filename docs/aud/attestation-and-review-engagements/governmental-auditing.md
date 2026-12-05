@@ -1,10 +1,14 @@
+---
+uid: aud-governmental-auditing
+---
+
 # Governmental Auditing
 
 Governments and organizations that spend public money answer to taxpayers, legislators, and grantors, not just to creditors and owners. To serve those users, the **Government Accountability Office (GAO)** issues **Government Auditing Standards**, known as the **Yellow Book** or **GAGAS** (generally accepted government auditing standards). GAGAS builds on the AICPA's auditing standards and adds requirements for ethics, competence, quality management, and reporting. This chapter explains when GAGAS applies, the types of GAGAS engagements, the general requirements every GAGAS auditor must meet, and the extra reports a GAGAS financial audit produces. The single audit, which layers federal program requirements on top of GAGAS, is introduced at the end and covered in depth in the next chapter.
 
 ---
 
-## What GAGAS Is and When It Applies
+## What GAGAS Is and When It Applies {/* #what-gagas-is-and-when-it-applies */}
 
 The Yellow Book is issued by the **Comptroller General of the United States**, who heads the GAO. It is not an AICPA or PCAOB standard. Auditors follow it when a law, regulation, contract, grant agreement, or policy requires it, which is common for state and local governments, federal agencies, and nonprofits and other entities that receive government awards.
 
@@ -14,7 +18,7 @@ The current edition is the **2024 revision** of the Yellow Book. It is effective
 
 ---
 
-## Types of GAGAS Engagements
+## Types of GAGAS Engagements {/* #types-of-gagas-engagements */}
 
 | Engagement | What It Covers | Standards Followed |
 |---|---|---|
@@ -26,25 +30,25 @@ Performance audits have no counterpart in the AICPA standards. Their reports des
 
 ---
 
-## General Requirements for GAGAS Auditors
+## General Requirements for GAGAS Auditors {/* #general-requirements-for-gagas-auditors */}
 
-### Ethics and Independence
+### Ethics and Independence {/* #ethics-and-independence */}
 
 GAGAS sets out five ethical principles (the public interest; integrity; objectivity; proper use of government information, resources, and positions; and professional behavior) and an **independence conceptual framework**: the auditor identifies threats to independence, evaluates their significance, and applies safeguards to eliminate them or reduce them to an acceptable level. If safeguards cannot do that, the auditor declines or withdraws.
 
 GAGAS is stricter than the AICPA Code in places, particularly for **nonaudit services**. An auditor may never assume management responsibilities for the audited entity. Before providing any nonaudit service, the auditor must determine that management has designated an individual with suitable skill, knowledge, or experience to oversee the service and accept responsibility for its results.
 
-### Competence and Continuing Professional Education
+### Competence and Continuing Professional Education {/* #competence-and-continuing-professional-education */}
 
 Auditors who plan, direct, perform, or report on GAGAS engagements must complete **80 hours of CPE every two years**, with at least **20 hours in each year**. At least **24 of the 80 hours** must relate directly to government auditing, the government environment, or the specific environment in which the audited entity operates; the other 56 hours may cover any subject that directly enhances the auditor's professional expertise.
 
-### Quality Management and Peer Review
+### Quality Management and Peer Review {/* #quality-management-and-peer-review */}
 
 The 2024 revision replaced the Yellow Book's system of quality control with a **system of quality management**, built around a quality risk assessment like the one in the AICPA's quality management standards. Audit organizations had to design and implement the system by December 15, 2025, and must complete their first evaluation of it by December 15, 2026. A CPA firm that already follows the quality management standards of the AICPA, the IAASB, or the PCAOB does not need a second system: it complies with those standards plus a few GAGAS-specific requirements. Each audit organization must also obtain an **external peer review at least once every three years**.
 
 ---
 
-## Additional Reporting in a GAGAS Financial Audit
+## Additional Reporting in a GAGAS Financial Audit {/* #additional-reporting-in-a-gagas-financial-audit */}
 
 The defining feature of a GAGAS financial audit is the extra reporting. The auditor's report states that the audit was conducted in accordance with GAGAS (in practice, the opinion cites both GAAS and *Government Auditing Standards*, issued by the Comptroller General of the United States). Besides the opinion on the financial statements, the auditor reports on **internal control over financial reporting** and on **compliance with provisions of laws, regulations, contracts, and grant agreements**. In practice this is usually one report, issued separately from the opinion and titled along the lines of "Report on Internal Control Over Financial Reporting and on Compliance and Other Matters Based on an Audit of Financial Statements Performed in Accordance With Government Auditing Standards." When the report is separate, the opinion on the financial statements refers to it and states that it is an integral part of a GAGAS audit.
 
@@ -64,7 +68,7 @@ Each finding is developed using the **elements of a finding**: the **criteria** 
 
 ---
 
-## Single Audits in Brief
+## Single Audits in Brief {/* #single-audits-in-brief */}
 
 The **Single Audit Act** (as amended) and OMB's **Uniform Guidance** (2 CFR Part 200, Subpart F) require a **single audit** of any non-federal entity that **expends \$1,000,000 or more** in federal awards during its fiscal year. The \$1,000,000 threshold applies to fiscal years beginning on or after October 1, 2024; the threshold for earlier years was \$750,000.
 
@@ -72,7 +76,7 @@ A single audit is a GAGAS financial audit plus a **compliance audit** of the ent
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Point |
 |---|---|

@@ -1,6 +1,10 @@
+---
+uid: reg-federal-tax-procedures
+---
+
 # Federal Tax Procedures
 
-## Introduction
+## Introduction {/* #introduction */}
 
 The federal income tax runs on **self-assessment**: taxpayers compute their own tax, file a return, and pay what they owe. The IRS then checks a small share of returns through examinations. When a taxpayer disagrees with the result, the dispute moves through IRS Appeals and, if necessary, the courts. This chapter follows that path, then covers the rules that decide how exposed a return is along the way: how long the IRS has to act, when a position must be disclosed, what substantiation is enough, which penalties apply, and how much weight each source of tax law carries. It ends with the reporting rules for foreign bank accounts.
 
@@ -8,9 +12,9 @@ The rules for tax return preparers and the penalties imposed on them are covered
 
 ---
 
-## The Audit Process
+## The Audit Process {/* #the-audit-process */}
 
-### How Returns Are Selected
+### How Returns Are Selected {/* #how-returns-are-selected */}
 
 The IRS uses several methods to choose returns for examination:
 
@@ -23,7 +27,7 @@ The IRS uses several methods to choose returns for examination:
 
 Information matching catches only income that a payer reports, and OBBBA cut the number of forms. A business files Form 1099-NEC or 1099-MISC only for payments to a payee of at least \$2,000 in 2026 (up from \$600, and indexed for inflation after 2026; \$2,100 in 2027), and a payment platform files Form 1099-K only for a payee with more than \$20,000 of payments and more than 200 transactions. Income below those thresholds is still taxable, so the taxpayer's own records must capture it.
 
-### Types of Audits
+### Types of Audits {/* #types-of-audits */}
 
 | Audit Type | Description |
 |---|---|
@@ -33,13 +37,13 @@ Information matching catches only income that a payer reports, and OBBBA cut the
 
 > **Example:** Panda Industries, a mid-size manufacturer, reported unusually high cost of goods sold relative to revenue. Its DIF score flagged the return, and a revenue agent was assigned to conduct a **field audit** at Panda's offices.
 
-### Math Error Notices
+### Math Error Notices {/* #math-error-notices */}
 
 Not every IRS adjustment is an audit. For a **mathematical or clerical error**, the IRS may assess the corrected tax directly and send a math error notice. The taxpayer then has 60 days to ask the IRS to abate the assessment, and if the taxpayer does, the IRS must follow the normal deficiency procedures described below. OBBBA expanded this authority: a missing or incorrect Social Security number on a claim for the new senior, tips, and overtime deductions, the child tax credit, or the education credits is treated as a math error. A 2025 law, P.L. 119-39, also requires each math error notice to explain the error in plain language and state the abatement deadline. It applies to notices sent after November 25, 2026, so it becomes eligible for testing in the third quarter of 2027.
 
 ---
 
-## Appeals
+## Appeals {/* #appeals */}
 
 A taxpayer who disagrees with an examiner's proposed changes can contest them within the IRS before going to court.
 
@@ -65,9 +69,9 @@ The **90-day letter**, or **statutory notice of deficiency**, is legally require
 
 ---
 
-## The Federal Judicial Process
+## The Federal Judicial Process {/* #the-federal-judicial-process */}
 
-### Trial Courts
+### Trial Courts {/* #trial-courts */}
 
 A taxpayer who litigates chooses among three trial courts. The choice turns on whether the taxpayer can pay first and whether a jury is wanted.
 
@@ -85,7 +89,7 @@ The **Tax Court** is the only forum where the taxpayer does **not** have to pay 
 
 :::
 
-### Appellate Courts
+### Appellate Courts {/* #appellate-courts */}
 
 Appeals from the Tax Court and the district courts go to the **U.S. Court of Appeals** for the taxpayer's circuit. Appeals from the Court of Federal Claims go to the Court of Appeals for the **Federal Circuit**. The **U.S. Supreme Court** hears tax cases only when it grants a **writ of certiorari**, which it does for very few tax cases each term.
 
@@ -93,7 +97,7 @@ Appeals from the Tax Court and the district courts go to the **U.S. Court of App
 
 ---
 
-## Statute of Limitations
+## Statute of Limitations {/* #statute-of-limitations */}
 
 The IRS has a limited time to assess additional tax, and the taxpayer has a limited time to claim a refund.
 
@@ -114,9 +118,9 @@ When a federally declared disaster strikes, the IRS may **postpone** filing and 
 
 ---
 
-## Substantiation and Disclosure
+## Substantiation and Disclosure {/* #substantiation-and-disclosure */}
 
-### Standards for Return Positions
+### Standards for Return Positions {/* #standards-for-return-positions */}
 
 Each position on a return can be measured against a ladder of confidence. The percentages are rules of thumb used to compare the standards; they do not appear in the regulations. The higher the rung a position reaches, the more protection it gives against penalties, for the taxpayer and for the preparer.
 
@@ -129,13 +133,13 @@ Each position on a return can be measured against a ladder of confidence. The pe
 
 Substantial authority is an **objective** test. It asks whether the weight of the authorities supporting the position is substantial compared with the weight of those against it. Only certain sources count, as described under [authoritative hierarchy](#authoritative-hierarchy) below.
 
-### Disclosing a Position
+### Disclosing a Position {/* #disclosing-a-position */}
 
 A taxpayer discloses an uncertain position on **Form 8275**, or on **Form 8275-R** if the position is contrary to a Treasury regulation. Disclosure lowers the standard the position must meet from substantial authority to reasonable basis. It does **not** protect a position with no reasonable basis, a tax shelter position, or an item the taxpayer failed to substantiate or keep records for.
 
 Some disclosure is required whatever the position's strength. A taxpayer who participates in a **reportable transaction**, such as a listed transaction the IRS has identified as a tax avoidance scheme, must disclose it on **Form 8886**, and failing to do so draws a separate penalty under §6707A.
 
-### Substantiation
+### Substantiation {/* #substantiation */}
 
 The taxpayer bears the burden of proving the income, deductions, and credits on a return, so adequate records are essential. Some items carry specific requirements:
 
@@ -148,15 +152,15 @@ The taxpayer bears the burden of proving the income, deductions, and credits on 
 
 > **Example:** Kodiak Partners deducts \$9,000 of client travel. Its employees kept hotel bills and airline receipts but no record of whom they met or why. Because §274(d) requires the business purpose to be documented, the substantiation is not sufficient, and the deduction can be disallowed even though the trips really happened.
 
-### Reasonable Cause and Good Faith
+### Reasonable Cause and Good Faith {/* #reasonable-cause-and-good-faith */}
 
 A taxpayer can avoid the accuracy-related penalty by showing **reasonable cause** for the underpayment **and** that the taxpayer acted in **good faith**. The defense does **not** save a taxpayer from the fraud penalty in practice, because fraud is the opposite of good faith. The IRS looks at the taxpayer's efforts to find the correct tax, the complexity of the issue, and whether the taxpayer reasonably relied on advice from a competent tax professional.
 
 ---
 
-## Taxpayer Penalties
+## Taxpayer Penalties {/* #taxpayer-penalties */}
 
-### Filing and Payment Penalties
+### Filing and Payment Penalties {/* #filing-and-payment-penalties */}
 
 | Penalty | Rate | Details |
 |---|---|---|
@@ -167,7 +171,7 @@ When both penalties apply in the same month, the failure-to-file penalty is redu
 
 > **Example:** Bear Co. files its return 3 months late without paying the \$100,000 tax due. The failure-to-pay penalty is 0.5% × 3 × \$100,000 = \$1,500. The failure-to-file penalty is (5% - 0.5%) × 3 × \$100,000 = \$13,500. The total is **\$15,000**, not \$16,500.
 
-### Accuracy-Related Penalties (§6662)
+### Accuracy-Related Penalties (§6662) {/* #accuracy-related-penalties-6662 */}
 
 The accuracy-related penalty is **20% of the underpayment** attributable to any of the following:
 
@@ -178,7 +182,7 @@ The accuracy-related penalty is **20% of the underpayment** attributable to any 
 | **Substantial valuation misstatement** | The value or adjusted basis claimed for property is **150% or more** of the correct amount. The rate doubles to **40%** for a **gross** valuation misstatement (200% or more) |
 | **Overstated charitable deduction for non-itemizers** | Any overstatement of the deduction for cash gifts by a taxpayer who takes the standard deduction (§170(p), available from 2026). The rate is **50%** |
 
-### Fraud
+### Fraud {/* #fraud */}
 
 | Type | Penalty | Burden of Proof |
 |---|---|---|
@@ -187,7 +191,7 @@ The accuracy-related penalty is **20% of the underpayment** attributable to any 
 
 The civil fraud penalty and the accuracy-related penalty cannot apply to the same part of an underpayment. Once fraud is established for an amount, §6663 replaces §6662 for that amount.
 
-### Other Taxpayer Penalties
+### Other Taxpayer Penalties {/* #other-taxpayer-penalties */}
 
 | Penalty | Description |
 |---|---|
@@ -198,7 +202,7 @@ The civil fraud penalty and the accuracy-related penalty cannot apply to the sam
 
 ---
 
-## Authoritative Hierarchy
+## Authoritative Hierarchy {/* #authoritative-hierarchy */}
 
 Not every source of tax law carries the same weight. **Primary authority** comes from the three branches of government; **secondary authority**, such as treatises, journal articles, and tax services, explains the law but is not law.
 
@@ -214,7 +218,7 @@ For the **substantial authority** test, the regulations list what counts: the Co
 
 ---
 
-## Reporting Foreign Accounts (FBAR)
+## Reporting Foreign Accounts (FBAR) {/* #reporting-foreign-accounts-fbar */}
 
 A U.S. person (a citizen, resident, or domestic entity) with a financial interest in, or signature authority over, **foreign financial accounts** must file a **Report of Foreign Bank and Financial Accounts (FBAR)**, FinCEN Form 114, if the **aggregate** value of those accounts exceeds **\$10,000** at any time during the calendar year.
 

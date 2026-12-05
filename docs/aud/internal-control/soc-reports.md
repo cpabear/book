@@ -1,3 +1,7 @@
+---
+uid: aud-soc-reports
+---
+
 # SOC Reports
 
 Many entities hand important processes to outside providers: payroll to a payroll processor, investment custody to a bank, the entire accounting system to a cloud software company. When those providers process transactions that end up in the financial statements, their controls become part of the entity's system of internal control, and the auditor cannot ignore them just because they sit in someone else's building. The usual way the auditor learns about them is a **SOC report**, a report by the provider's own CPA on its controls. This chapter explains the types of SOC reports, the difference between Type 1 and Type 2 reports, how the auditor uses a report, complementary user entity controls, subservice organizations, and the effect on the auditor's report.
@@ -6,7 +10,7 @@ Some vocabulary first. The entity being audited is the **user entity**, and its 
 
 ---
 
-## Why SOC Reports Matter
+## Why SOC Reports Matter {/* #why-soc-reports-matter */}
 
 When a user entity outsources a process that is significant to its financial reporting, the controls over that process may sit partly or entirely at the service organization. The user auditor must understand them, and may need evidence that they worked, just as if they were the user entity's own controls. Visiting every service organization would be impractical for both sides, so service organizations engage a service auditor once and provide the resulting report to all their customers and their auditors.
 
@@ -14,7 +18,7 @@ When a user entity outsources a process that is significant to its financial rep
 
 ---
 
-## Types of SOC Reports
+## Types of SOC Reports {/* #types-of-soc-reports */}
 
 | Report | Standard | Subject matter | Intended users |
 |---|---|---|---|
@@ -34,7 +38,7 @@ A **SOC 2** report addresses broader questions about a system, such as whether i
 
 ---
 
-## Type 1 and Type 2 Reports
+## Type 1 and Type 2 Reports {/* #type-1-and-type-2-reports */}
 
 SOC 1 and SOC 2 reports come in two types.
 
@@ -49,7 +53,7 @@ A **Type 1** report alone cannot support reliance on controls, because it says n
 
 ---
 
-## Using a SOC 1 Report
+## Using a SOC 1 Report {/* #using-a-soc-1-report */}
 
 The user auditor's work with a SOC 1 report follows a logical sequence.
 
@@ -70,7 +74,7 @@ The SOC report is evidence, not a substitute for judgment. The user auditor deci
 
 ---
 
-## Complementary User Entity Controls
+## Complementary User Entity Controls {/* #complementary-user-entity-controls */}
 
 Service organizations design their systems assuming that each customer will perform certain controls of its own. The system description lists these **complementary user entity controls (CUECs)**. The service organization's controls achieve their objectives only if the user entity's complementary controls are in place and working.
 
@@ -84,7 +88,7 @@ If Kodiak Partners does not perform these controls, the control objectives in th
 
 ---
 
-## Subservice Organizations
+## Subservice Organizations {/* #subservice-organizations */}
 
 A service organization may itself outsource part of its work to a **subservice organization**, as when a payroll processor uses a separate company to host its data center. The service organization's report handles the subservice organization in one of two ways.
 
@@ -99,7 +103,7 @@ Under the carve-out method, the description also identifies **complementary subs
 
 ---
 
-## Who Is Responsible for What
+## Who Is Responsible for What {/* #who-is-responsible-for-what */}
 
 | Party | Responsibilities |
 |---|---|
@@ -110,7 +114,7 @@ Under the carve-out method, the description also identifies **complementary subs
 
 ---
 
-## Effect on the Auditor's Report
+## Effect on the Auditor's Report {/* #effect-on-the-auditors-report */}
 
 If the user auditor cannot obtain sufficient appropriate evidence about services that are significant to the user entity's financial statements (for example, there is no SOC report and the service organization will not allow other procedures), the result is a **scope limitation**. Depending on how material and pervasive the possible effects are, the user auditor issues a **qualified opinion** or a **disclaimer of opinion**.
 

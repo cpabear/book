@@ -1,3 +1,7 @@
+---
+uid: far-financial-ratio-analysis
+---
+
 # Financial Ratio Analysis
 
 A balance sheet that shows \$480,000 of current assets says little by itself. Compared with \$300,000 of current liabilities, it says the company can cover its short-term debts 1.6 times over. Financial ratios turn raw financial statement numbers into comparable measures like that one. On FAR you may be asked to choose the right ratio for a given type of analysis, calculate it, or interpret a change in it, and to compare actual results with a budget. This chapter groups the ratios the way analysts do: **liquidity** (the ability to meet short-term obligations), **activity** (how efficiently the company uses its assets), **solvency** (the ability to meet long-term obligations), and **profitability**. It then covers DuPont analysis, market-based performance metrics, a comprehensive example, and budget variances.
@@ -10,11 +14,11 @@ The exam often tests whether you use **average** or **ending** balances. When a 
 
 ---
 
-## Liquidity Ratios
+## Liquidity Ratios {/* #liquidity-ratios */}
 
 Liquidity ratios measure whether a company can pay its bills as they come due.
 
-### Current Ratio
+### Current Ratio {/* #current-ratio */}
 
 Measures a company's ability to pay its short-term liabilities with its current assets.
 
@@ -32,7 +36,7 @@ $$
 
 Bear Co. has \$1.60 of current assets for every \$1.00 of current liabilities.
 
-### Quick Ratio (Acid-Test Ratio)
+### Quick Ratio (Acid-Test Ratio) {/* #quick-ratio-acid-test-ratio */}
 
 Measures the ability to meet short-term obligations with the **most liquid** assets. Inventory and prepaid expenses are excluded.
 
@@ -50,7 +54,7 @@ $$
 
 Polar Co.'s quick ratio of 0.75 suggests potential short-term liquidity pressure.
 
-### Operating Cash Flow Ratio
+### Operating Cash Flow Ratio {/* #operating-cash-flow-ratio */}
 
 Shows whether operating cash flows alone can cover current liabilities.
 
@@ -70,11 +74,11 @@ Grizzly Inc. generates \$0.90 of operating cash for every \$1.00 of current liab
 
 ---
 
-## Activity (Efficiency) Ratios
+## Activity (Efficiency) Ratios {/* #activity-efficiency-ratios */}
 
 These "turnover" ratios measure how quickly a company converts assets into cash or sales. The FAR blueprint lists accounts receivable turnover, inventory turnover, and days payables outstanding among the **liquidity** ratios, because they show how fast working capital turns into cash, so expect either label on the exam.
 
-### Accounts Receivable Turnover
+### Accounts Receivable Turnover {/* #accounts-receivable-turnover */}
 
 Measures how many times, on average, receivables are collected during a period.
 
@@ -90,7 +94,7 @@ $$
 \frac{\$1{,}200{,}000}{(\$90{,}000 + \$110{,}000)/2} = \frac{\$1{,}200{,}000}{\$100{,}000} = 12.0\text{ times}
 $$
 
-### Days Sales Outstanding (DSO)
+### Days Sales Outstanding (DSO) {/* #days-sales-outstanding-dso */}
 
 Average number of days to collect cash from a credit sale.
 
@@ -106,7 +110,7 @@ $$
 \frac{365}{12.0} \approx 30.4 \text{ days}
 $$
 
-### Inventory Turnover
+### Inventory Turnover {/* #inventory-turnover */}
 
 How many times the company sells and replaces its inventory in a period.
 
@@ -122,7 +126,7 @@ $$
 \frac{\$730{,}000}{(\$160{,}000 + \$200{,}000)/2} = \frac{\$730{,}000}{\$180{,}000} \approx 4.06 \text{ times}
 $$
 
-### Days in Inventory (DII)
+### Days in Inventory (DII) {/* #days-in-inventory-dii */}
 
 Average number of days inventory is held before being sold.
 
@@ -138,7 +142,7 @@ $$
 
 Dividing by the rounded 4.06 gives 89.9 days, a rounding difference only.
 
-### Days Payables Outstanding (DPO)
+### Days Payables Outstanding (DPO) {/* #days-payables-outstanding-dpo */}
 
 Average number of days a company takes to pay its suppliers.
 
@@ -154,7 +158,7 @@ $$
 \frac{\$95{,}000}{\$730{,}000 / 365} = \frac{\$95{,}000}{\$2{,}000} = 47.5 \text{ days}
 $$
 
-### Cash Conversion Cycle (CCC)
+### Cash Conversion Cycle (CCC) {/* #cash-conversion-cycle-ccc */}
 
 The number of days between paying suppliers for inventory and collecting cash from customers.
 
@@ -170,7 +174,7 @@ $$
 90.0 + 30.0 - 47.5 = 72.5 \text{ days}
 $$
 
-### Total Asset Turnover
+### Total Asset Turnover {/* #total-asset-turnover */}
 
 Measures how efficiently a company uses **all** of its assets to generate sales.
 
@@ -184,7 +188,7 @@ $$
 \frac{\$5{,}000{,}000}{\$2{,}500{,}000} = 2.0 \text{ times}
 $$
 
-### Fixed Asset Turnover
+### Fixed Asset Turnover {/* #fixed-asset-turnover */}
 
 Measures how efficiently a company uses its **property, plant, and equipment** (PP\&E) to generate sales.
 
@@ -202,11 +206,11 @@ Fixed asset turnover is especially useful for capital-intensive industries such 
 
 ---
 
-## Solvency (Leverage) Ratios
+## Solvency (Leverage) Ratios {/* #solvency-leverage-ratios */}
 
 These ratios measure long-term financial health and the degree to which a company relies on debt financing.
 
-### Debt-to-Assets Ratio
+### Debt-to-Assets Ratio {/* #debt-to-assets-ratio */}
 
 The percentage of total assets financed by debt. It is also called the **total debt ratio**.
 
@@ -222,7 +226,7 @@ $$
 \frac{\$600{,}000}{\$1{,}000{,}000} = 0.60
 $$
 
-### Debt-to-Equity Ratio
+### Debt-to-Equity Ratio {/* #debt-to-equity-ratio */}
 
 Compares total obligations to owners' equity.
 
@@ -238,7 +242,7 @@ $$
 \frac{\$600{,}000}{\$400{,}000} = 1.50
 $$
 
-### Equity Multiplier
+### Equity Multiplier {/* #equity-multiplier */}
 
 Shows how many dollars of assets are supported by each dollar of equity. It is one of the three components of the DuPont framework.
 
@@ -254,7 +258,7 @@ $$
 
 An equity multiplier of 2.50 means the company holds \$2.50 of assets for every \$1.00 of equity. Debt finances the other \$1.50.
 
-### Times Interest Earned (TIE) Ratio
+### Times Interest Earned (TIE) Ratio {/* #times-interest-earned-tie-ratio */}
 
 Measures the ability to cover interest payments from operating profit, measured as earnings before interest and taxes (EBIT).
 
@@ -274,11 +278,11 @@ Lenders often write ratios like TIE, debt-to-equity, and the current ratio into 
 
 ---
 
-## Profitability Ratios
+## Profitability Ratios {/* #profitability-ratios */}
 
 These ratios measure how well the company generates profit from its operations.
 
-### Gross Profit Margin
+### Gross Profit Margin {/* #gross-profit-margin */}
 
 The percentage of each sales dollar remaining after the cost of the goods sold.
 
@@ -292,7 +296,7 @@ $$
 \frac{\$1{,}200{,}000 - \$720{,}000}{\$1{,}200{,}000} = \frac{\$480{,}000}{\$1{,}200{,}000} = 40\%
 $$
 
-### Net Profit Margin
+### Net Profit Margin {/* #net-profit-margin */}
 
 The percentage of each sales dollar that becomes profit after **all** expenses. It is also called **return on sales**.
 
@@ -306,7 +310,7 @@ $$
 \frac{\$120{,}000}{\$1{,}200{,}000} = 10\%
 $$
 
-### Return on Assets (ROA)
+### Return on Assets (ROA) {/* #return-on-assets-roa */}
 
 Measures how efficiently management uses assets to generate profit.
 
@@ -320,7 +324,7 @@ $$
 \frac{\$90{,}000}{\$600{,}000} = 15\%
 $$
 
-### Return on Equity (ROE)
+### Return on Equity (ROE) {/* #return-on-equity-roe */}
 
 Measures the return generated for shareholders.
 
@@ -334,7 +338,7 @@ $$
 \frac{\$90{,}000}{\$300{,}000} = 30\%
 $$
 
-### Earnings Per Share (Basic EPS)
+### Earnings Per Share (Basic EPS) {/* #earnings-per-share-basic-eps */}
 
 The portion of net income allocated to each outstanding share of common stock.
 
@@ -352,7 +356,7 @@ $$
 
 ---
 
-## DuPont Analysis
+## DuPont Analysis {/* #dupont-analysis */}
 
 The DuPont model breaks **return on equity** into three drivers so you can pinpoint *why* ROE changed. Each fraction's denominator cancels the next fraction's numerator, so the product is simply net income divided by average equity:
 
@@ -375,11 +379,11 @@ The result matches the direct ROE calculation above (\$90,000 ÷ \$300,000 = 30%
 
 ---
 
-## Performance Metrics
+## Performance Metrics {/* #performance-metrics */}
 
 Several widely used metrics combine financial statement amounts with market data or add back noncash charges.
 
-### EBITDA
+### EBITDA {/* #ebitda */}
 
 **Earnings before interest, taxes, depreciation, and amortization (EBITDA)** approximates the cash earnings generated by operations before financing costs and taxes. It is not a GAAP measure.
 
@@ -391,7 +395,7 @@ Equivalently, EBITDA = EBIT + depreciation and amortization.
 
 **Example (Sloth Security):** EBIT \$250,000; depreciation and amortization \$40,000. EBITDA = \$250,000 + \$40,000 = **\$290,000**.
 
-### Price-to-Earnings (P/E) Ratio
+### Price-to-Earnings (P/E) Ratio {/* #price-to-earnings-pe-ratio */}
 
 The **P/E ratio** shows how much investors pay for each dollar of earnings. A high P/E usually signals that the market expects strong growth.
 
@@ -401,7 +405,7 @@ $$
 
 **Example (Grizzly Inc.):** EPS is \$4.00 (computed above) and the stock trades at \$60. P/E = \$60 ÷ \$4.00 = **15.0**.
 
-### Dividend Payout Ratio
+### Dividend Payout Ratio {/* #dividend-payout-ratio */}
 
 The **dividend payout ratio** shows the share of earnings paid out to common shareholders as dividends. The rest is retained in the business.
 
@@ -415,7 +419,7 @@ Asset turnover is often listed as a performance metric as well; it is covered wi
 
 ---
 
-## Comprehensive Worked Example: Cub Entertainment
+## Comprehensive Worked Example: Cub Entertainment {/* #comprehensive-worked-example-cub-entertainment */}
 
 Below is a condensed set of financial data for **Cub Entertainment** for the year ended December 31, 2024. All sales are on credit, so net credit sales equal net sales. Every ratio below is computed from this single data set.
 
@@ -453,7 +457,7 @@ Below is a condensed set of financial data for **Cub Entertainment** for the yea
 | Weighted Average Common Shares | 100,000 |
 | Market Price per Common Share | \$38 |
 
-### Computed Ratios
+### Computed Ratios {/* #computed-ratios */}
 
 The formulas are in the summary table that follows.
 
@@ -488,7 +492,7 @@ The DuPont ROE matches the direct ROE calculation, which makes it a useful self-
 
 ---
 
-## Summary Reference Table
+## Summary Reference Table {/* #summary-reference-table */}
 
 | Ratio | Formula | "Good" Direction |
 |-------|---------|-----------------|
@@ -526,7 +530,7 @@ The DuPont ROE matches the direct ROE calculation, which makes it a useful self-
 
 ---
 
-## Variance Analysis (Actual vs. Plan)
+## Variance Analysis (Actual vs. Plan) {/* #variance-analysis-actual-vs-plan */}
 
 Ratios compare one part of the statements with another. **Variance analysis** compares actual results with the **budget** (or business plan) to show where performance beat or fell short of expectations. A **variance** is the difference between the actual and budgeted amount for a line item. It is **favorable (F)** if it makes income higher than planned and **unfavorable (U)** if it makes income lower, so revenue and cost variances read in opposite directions:
 
@@ -535,7 +539,7 @@ Ratios compare one part of the statements with another. **Variance analysis** co
 | **Revenue** | Actual > Budget | Actual < Budget |
 | **Expense / Cost** | Actual < Budget | Actual > Budget |
 
-### Example: Budget Variance Analysis
+### Example: Budget Variance Analysis {/* #example-budget-variance-analysis */}
 
 Panda Industries compared its quarterly budget with actual results:
 
@@ -549,6 +553,6 @@ Panda Industries compared its quarterly budget with actual results:
 
 COGS came in \$20,000 below plan, a favorable variance. The \$25,000 revenue shortfall and the \$10,000 operating expense overrun more than offset it, producing a \$15,000 unfavorable variance in operating income.
 
-### Reading Variances with Care
+### Reading Variances with Care {/* #reading-variances-with-care */}
 
 "Favorable" describes the effect on income, not whether the result is good. Panda's favorable COGS variance may simply reflect lower sales volume rather than better cost control, and advertising spending well below plan is a favorable cost variance that could signal underinvestment. Variances are also only as good as the budget behind them: an unrealistic budget produces misleading variances, a single period does not reveal trends, and netting favorable against unfavorable variances can hide problems. A variance tells you where to look; it does not explain why results differed from plan.

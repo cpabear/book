@@ -1,3 +1,7 @@
+---
+uid: far-revenue-recognition
+---
+
 # Revenue Recognition (ASC 606)
 
 Revenue is usually the largest number on the income statement, and for decades the rules for recognizing it differed by industry. Accounting Standards Codification (ASC) 606, _Revenue from Contracts with Customers_, replaced them with one model for all industries. Its **core principle**: recognize revenue when (or as) the entity transfers promised goods or services to a customer, in the amount of consideration the entity expects to be entitled to in exchange. FAR asks you to recall the five-step model, determine the amount and timing of revenue and prepare the journal entries, and account for the costs of obtaining and fulfilling contracts. This chapter takes the five steps in order, then covers contract assets and liabilities, contract costs, and the special arrangements that appear most often on the exam. Contributions received by not-for-profit entities follow different rules and are covered in [Not-for-Profit Accounting](../specialized-reporting/not-for-profit-accounting.md).
@@ -12,7 +16,7 @@ graph TD
 
 ---
 
-## Step 1: Identify the Contract
+## Step 1: Identify the Contract {/* #step-1-identify-the-contract */}
 
 A **contract** is an agreement that creates enforceable rights and obligations. It falls under ASC 606 only when all five criteria are met:
 
@@ -24,11 +28,11 @@ A **contract** is an agreement that creates enforceable rights and obligations. 
 
 If a contract does not meet all five criteria, any consideration received is recorded as a **liability**. It becomes revenue only when the criteria are later met, or when the consideration received is nonrefundable and the entity's obligations have ended: for example, the contract has been terminated, or the entity has transferred everything it promised and collected substantially all of the consideration.
 
-### Contract Combination
+### Contract Combination {/* #contract-combination */}
 
 Two or more contracts entered into at or near the same time with the same customer are **combined** if any of the following applies: they were negotiated as a package with a single commercial objective, the price in one depends on the price or performance of the other, or the goods or services promised in them are a single performance obligation.
 
-### Contract Modifications
+### Contract Modifications {/* #contract-modifications */}
 
 A modification is treated as a **separate contract** when both conditions are met:
 
@@ -39,7 +43,7 @@ If the modification is not a separate contract, it is accounted for in one of tw
 
 ---
 
-## Step 2: Identify Performance Obligations
+## Step 2: Identify Performance Obligations {/* #step-2-identify-performance-obligations */}
 
 A **performance obligation** is a promise to transfer a distinct good or service, or a series of distinct goods or services that are substantially the same and have the same pattern of transfer.
 
@@ -54,11 +58,11 @@ Shipping and handling deserves a note. Shipping performed **before** the custome
 
 ---
 
-## Step 3: Determine the Transaction Price
+## Step 3: Determine the Transaction Price {/* #step-3-determine-the-transaction-price */}
 
 The **transaction price** is the amount of consideration the entity expects to be entitled to in exchange for the promised goods or services. It excludes amounts collected for third parties, such as sales taxes. Four items can make it differ from the stated contract price.
 
-### Variable Consideration
+### Variable Consideration {/* #variable-consideration */}
 
 Variable amounts (discounts, rebates, refunds, bonuses, penalties) are estimated using whichever of two methods better predicts the amount:
 
@@ -69,17 +73,17 @@ Variable amounts (discounts, rebates, refunds, bonuses, penalties) are estimated
 
 Variable consideration is included only to the extent it is **probable** that a **significant reversal** of cumulative revenue will not occur when the uncertainty is resolved. This limit is called the **constraint**, and it is reassessed at each reporting date.
 
-### Significant Financing Component
+### Significant Financing Component {/* #significant-financing-component */}
 
 If the timing of payments gives the customer or the entity a significant financing benefit, the transaction price is adjusted for the time value of money. As a **practical expedient**, no adjustment is needed if the period between payment and transfer is expected to be **one year or less**.
 
-### Noncash Consideration
+### Noncash Consideration {/* #noncash-consideration */}
 
 Noncash consideration, such as goods, services, or shares received from the customer, is measured at **fair value at contract inception**. If fair value cannot be reasonably estimated, it is measured by reference to the standalone selling price of the goods or services promised. Later changes in fair value that come only from the form of the consideration, such as a change in a share price, do not change the transaction price.
 
 ASU 2025-07, eligible for testing January 1, 2027, addresses payment in equity instruments. When an entity receives shares or share options from a customer as payment, it applies this Topic 606 noncash consideration guidance, and not the derivatives guidance (ASC 815) or the equity securities guidance (ASC 321), until its right to receive or keep the instruments is unconditional. Only then does the entity account for them as an investment under that other guidance. For example, Polar Co. agrees to provide a year of consulting in exchange for 1,000 shares of its customer's stock, worth \$20 per share at contract inception. The transaction price is \$20,000, recognized as Polar performs, and a rise or fall in the share price does not change it. Once Polar's right to the shares is unconditional, it accounts for them as an equity investment under ASC 321.
 
-### Consideration Payable to a Customer
+### Consideration Payable to a Customer {/* #consideration-payable-to-a-customer */}
 
 Payments to a customer, such as slotting fees or cooperative advertising allowances, **reduce the transaction price** unless they are for a **distinct good or service** the entity receives from the customer.
 
@@ -94,11 +98,11 @@ Some companies pay customers in equity, for example warrants that vest as the cu
 
 ---
 
-## Step 4: Allocate the Transaction Price
+## Step 4: Allocate the Transaction Price {/* #step-4-allocate-the-transaction-price */}
 
 The transaction price is allocated to each performance obligation based on **relative standalone selling prices (SSP)**.
 
-### Determining Standalone Selling Price
+### Determining Standalone Selling Price {/* #determining-standalone-selling-price */}
 
 The best evidence of SSP is the **observable price** when the entity sells the good or service separately. If that price is not directly observable, SSP is estimated using one of these methods:
 
@@ -108,7 +112,7 @@ The best evidence of SSP is the **observable price** when the entity sells the g
 | Expected cost plus margin | Forecast costs and add an appropriate margin |
 | Residual approach | Total transaction price minus the observable SSPs of the other goods or services; allowed only if SSP is highly variable or uncertain |
 
-### Allocating Discounts
+### Allocating Discounts {/* #allocating-discounts */}
 
 A discount is allocated to **all** performance obligations proportionally, unless the entity has observable evidence that the discount relates entirely to one or more (but not all) of them.
 
@@ -120,17 +124,17 @@ Grizzly Inc. enters a \$120,000 contract for equipment and installation. The SSP
 | Installation | \$40,000 | 28.6% | \$34,286 |
 | **Total** | **\$140,000** | **100%** | **\$120,000** |
 
-### Allocating Variable Consideration
+### Allocating Variable Consideration {/* #allocating-variable-consideration */}
 
 Variable consideration is allocated entirely to one performance obligation only if the variable payment relates specifically to that obligation **and** allocating it entirely to that obligation is consistent with the overall allocation objective.
 
 ---
 
-## Step 5: Recognize Revenue
+## Step 5: Recognize Revenue {/* #step-5-recognize-revenue */}
 
 Revenue is recognized when (or as) the entity **satisfies a performance obligation** by transferring **control** of the promised good or service to the customer. The first question is whether control transfers over time or at a point in time.
 
-### Satisfaction Over Time
+### Satisfaction Over Time {/* #satisfaction-over-time */}
 
 A performance obligation is satisfied over time if **any one** of the following criteria is met:
 
@@ -176,7 +180,7 @@ In Year 2, Kodiak Partners revises total estimated costs to \$2,200,000. The con
 
 :::
 
-### Satisfaction at a Point in Time
+### Satisfaction at a Point in Time {/* #satisfaction-at-a-point-in-time */}
 
 If none of the over-time criteria are met, revenue is recognized at the **point in time** when control transfers. Indicators of transfer include a present right to payment, the customer's legal title, physical possession, the significant risks and rewards of ownership, and the customer's acceptance of the asset.
 
@@ -194,7 +198,7 @@ Dr. Cost of goods sold[x]      50,000
 
 ---
 
-## Contract Assets and Contract Liabilities
+## Contract Assets and Contract Liabilities {/* #contract-assets-and-contract-liabilities */}
 
 When performance and payment happen at different times, the contract creates an asset or a liability:
 
@@ -220,7 +224,7 @@ Dr. Contract liability[l]       2,500
 
 ---
 
-## Costs to Obtain and Fulfill a Contract
+## Costs to Obtain and Fulfill a Contract {/* #costs-to-obtain-and-fulfill-a-contract */}
 
 **Incremental costs of obtaining a contract**, costs the entity would not have incurred if it had not won the contract, such as sales commissions, are capitalized as an asset if the entity expects to recover them. Costs that would be incurred whether or not the contract is obtained, such as legal fees for drafting a bid, are expensed as incurred. As a practical expedient, incremental costs may be expensed immediately if the amortization period would be **one year or less**.
 
@@ -250,7 +254,7 @@ Dr. Commission expense[x] 4,000
 
 ---
 
-## Principal vs. Agent
+## Principal vs. Agent {/* #principal-vs-agent */}
 
 When another party is involved in providing goods or services to a customer, the entity must decide whether it is a **principal** or an **agent**. The key test is whether the entity **controls** the specified good or service **before** it is transferred to the customer. Indicators of control are that the entity is **primarily responsible** for fulfilling the promise, bears **inventory risk**, and has **discretion to set the price**.
 
@@ -263,9 +267,9 @@ Cub Entertainment operates a ticket marketplace. For standard listings, Cub neve
 
 ---
 
-## Special Arrangements
+## Special Arrangements {/* #special-arrangements */}
 
-### Repurchase Agreements
+### Repurchase Agreements {/* #repurchase-agreements */}
 
 A **repurchase agreement** is a contract in which an entity sells an asset and promises (or has the option) to repurchase it later. If the entity must or may repurchase the asset, the customer never really obtains control, so no sale is recorded.
 
@@ -277,7 +281,7 @@ A **repurchase agreement** is a contract in which an entity sells an asset and p
 
 When a repurchase agreement is a **financing arrangement**, the entity keeps the asset on its books and records a financial liability for the consideration received.
 
-### Bill-and-Hold Arrangements
+### Bill-and-Hold Arrangements {/* #bill-and-hold-arrangements */}
 
 In a **bill-and-hold** arrangement, the entity bills the customer but keeps physical possession of the goods. Revenue may be recognized before delivery only if **all** of the following criteria are met:
 
@@ -288,17 +292,17 @@ In a **bill-and-hold** arrangement, the entity bills the customer but keeps phys
 
 Grizzly Inc. manufactures specialized equipment for Bear Co. The equipment is complete and Bear Co. has been billed \$200,000, but Bear Co.'s facility is not yet ready to receive it. Grizzly holds the equipment in its warehouse. If all four criteria are met, Grizzly recognizes revenue at the billing date.
 
-### Consignment Arrangements
+### Consignment Arrangements {/* #consignment-arrangements */}
 
 In a **consignment**, an entity (the consignor) delivers a product to a dealer (the consignee) to hold until a third-party customer buys it. The consignor keeps control until the ultimate sale, so delivery to the consignee is not a sale. The consignor recognizes revenue when the consignee sells to the end customer (or when a defined holding period expires). Indicators of a consignment are that the consignor controls the product until a specified event, can require its return or transfer it to another dealer, and the consignee has no unconditional obligation to pay for it.
 
-### Warranties
+### Warranties {/* #warranties */}
 
 An **assurance-type warranty** (assuring the product works as agreed) is not a separate performance obligation; its expected cost is accrued as a liability at the point of sale. A **service-type warranty** (sold separately, or providing a service beyond assurance) is a separate performance obligation, so part of the transaction price is allocated to it and recognized over the coverage period. A warranty is more likely to be a service-type warranty if it is **not** required by law, its coverage period is **long**, or it promises **specified tasks** beyond fixing defects. The journal entries for both kinds are shown in [Contingencies and Commitments](../liabilities/contingencies-and-commitments.md#warranties).
 
 Polar Co. sells a laptop for \$1,200 with a standard 1-year warranty (assurance-type) and offers an optional 2-year extended warranty for \$150 (service-type). The \$1,200 is recognized at the point of sale, along with an accrual for estimated costs under the standard warranty. The \$150 is recognized ratably over the 2-year extended period.
 
-### Customer Right of Return
+### Customer Right of Return {/* #customer-right-of-return */}
 
 When a customer has the right to return a product, the entity:
 
@@ -322,7 +326,7 @@ Dr. Right of return asset[a]    15,000
 
 Total cost is \$500,000 × 60% = \$300,000. The cost of the expected returns is \$25,000 × 60% = \$15,000, which becomes the right of return asset.
 
-### Customer Options and Gift Cards
+### Customer Options and Gift Cards {/* #customer-options-and-gift-cards */}
 
 An option to buy more goods or services later, such as loyalty points or a discount voucher, is a separate performance obligation only if it gives the customer a **material right**: a benefit the customer would not get without entering into the contract, such as a discount larger than the one other customers receive. Part of the transaction price is allocated to the material right based on relative SSP, and that part is recognized when the customer uses the option or it expires.
 
@@ -339,6 +343,6 @@ Dr. Contract liability[l]       5,000
 
 ---
 
-## Presentation and Disclosure
+## Presentation and Disclosure {/* #presentation-and-disclosure */}
 
 Revenue may be presented as a single line item on the income statement. Entities must also disclose revenue **disaggregated** into categories that show how economic factors affect the nature, amount, timing, and uncertainty of revenue and cash flows, such as type of good or service, geography, market or customer type, contract type, and timing of transfer (point in time vs. over time). Nonpublic entities may elect to disclose, at a minimum, revenue disaggregated by timing of transfer, plus qualitative information.

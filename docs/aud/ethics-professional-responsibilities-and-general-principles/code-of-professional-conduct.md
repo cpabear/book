@@ -1,10 +1,14 @@
+---
+uid: aud-code-of-professional-conduct
+---
+
 # Code of Professional Conduct
 
 An audit opinion is only worth something if the person giving it is honest, competent, and independent of the client. The **AICPA Code of Professional Conduct** is where those expectations are written down, and every AICPA member must follow it. On the AUD exam you will be asked to recognize what the Code requires and, more often, to apply it to a situation: Is this relationship a threat? Does a specific rule prohibit it? Can safeguards fix it? This chapter starts with how the Code is organized and the principles behind it, then explains the conceptual framework that ties the rules together, and then works through the rules the exam tests most: independence, integrity and objectivity, confidentiality, and fees.
 
 ---
 
-## How the Code Is Organized
+## How the Code Is Organized {/* #how-the-code-is-organized */}
 
 The Code is divided into three parts according to the member's role: **Part 1** for members in public practice, **Part 2** for members in business, and **Part 3** for other members (for example, retired or unemployed members). Each part contains three kinds of guidance:
 
@@ -34,7 +38,7 @@ The Code cites its guidance by section number (ET sec.). In the current numberin
 
 ---
 
-## The Six Principles
+## The Six Principles {/* #the-six-principles */}
 
 The principles describe the kind of professional the rules are trying to produce. Members should exercise sensitive professional and moral judgment in all their activities (**Responsibilities**) and act in a way that serves the public, which includes clients, investors, creditors, employers, and governments (**The Public Interest**). They should perform their work with **Integrity**, which means being honest and candid within the limits of client confidentiality and never putting personal gain ahead of the public trust. They should be objective and free of conflicts of interest and, in public practice, independent when providing attest services (**Objectivity and Independence**). They should follow technical and ethical standards and keep improving their competence (**Due Care**). Finally, members in public practice should consider all of these principles when deciding which services to offer a client (**Scope and Nature of Services**).
 
@@ -42,7 +46,7 @@ Independence has two sides, and the exam tests both. **Independence of mind** (s
 
 ---
 
-## The Conceptual Framework Approach
+## The Conceptual Framework Approach {/* #the-conceptual-framework-approach */}
 
 No list of rules can anticipate every situation. The Code therefore includes **conceptual frameworks**: one for members in public practice, one for members in business, and one specifically for independence. They all work the same way. When a relationship or circumstance is not addressed by a specific rule or interpretation, the member:
 
@@ -57,7 +61,7 @@ The order matters. If a specific rule or interpretation addresses the situation,
 
 ---
 
-## The Seven Threats
+## The Seven Threats {/* #the-seven-threats */}
 
 The Code names seven categories of threats. Most exam questions in this area describe a situation and ask which threat it creates, so it helps to attach each threat to a simple picture.
 
@@ -73,9 +77,9 @@ The Code names seven categories of threats. Most exam questions in this area des
 
 ---
 
-## Independence
+## Independence {/* #independence */}
 
-### Who Must Be Independent
+### Who Must Be Independent {/* #who-must-be-independent */}
 
 Independence rules apply to **covered members**. A covered member is:
 
@@ -92,7 +96,7 @@ Independence can also reach beyond the firm. Many firms belong to a **network**,
 
 A revised definition of the **attest engagement team** takes effect for attest engagements beginning on or after December 15, 2026. It states explicitly that internal auditors, the auditor's external specialists, and referred-to auditors and practitioners are not part of the team. Under the AICPA's policy for new pronouncements, the revised definition should become eligible for testing in the second quarter of 2027.
 
-### Financial Interests
+### Financial Interests {/* #financial-interests */}
 
 A **direct financial interest** in an attest client, such as stock, bonds, or a partnership interest held by a covered member or the member's immediate family, impairs independence no matter how small. An **indirect financial interest**, held through an intermediary like a diversified mutual fund, impairs independence only if it is material to the covered member.
 
@@ -100,7 +104,7 @@ A **direct financial interest** in an attest client, such as stock, bonds, or a 
 
 **Loans** between a covered member and an attest client also impair independence, with narrow exceptions for loans from a financial institution client made under its normal lending procedures. Home mortgages and other loans obtained before the lender became an attest client may be kept ("grandfathered") if they stay current under their original terms. A covered member may also obtain certain low-risk loans at any time, such as auto loans collateralized by the vehicle, loans secured by the cash surrender value of an insurance policy or by cash deposits, and credit cards with balances paid down to \$10,000 or less by the payment due date.
 
-### Employment and Family Relationships
+### Employment and Family Relationships {/* #employment-and-family-relationships */}
 
 Independence is impaired if a covered member's **immediate family member** holds a **key position** at an attest client. A key position is one with primary responsibility for significant accounting functions or the preparation of the financial statements, or the ability to influence their contents, such as CEO, CFO, controller, or chief accounting officer.
 
@@ -112,7 +116,7 @@ When a **former partner or professional employee** joins an attest client in a k
 
 **Example:** A senior manager who worked on the Honey Entertainment audit leaves the firm to become Honey Entertainment's controller. If her retirement balance with the firm will vary with the firm's future profits, the amount is not fixed, and independence is impaired. If the balance is fixed, immaterial, and paid on a set schedule, and she has no further involvement with the firm, independence can be preserved, although the firm should consider modifying the audit plan because she knows the firm's approach.
 
-### Nonattest Services
+### Nonattest Services {/* #nonattest-services */}
 
 A firm can provide nonattest services, such as tax preparation, bookkeeping, or consulting, to an attest client without impairing independence, but only if the client stays in charge. The general requirements are:
 
@@ -126,7 +130,7 @@ Before performing the service, the firm should document in writing its understan
 
 Some services are addressed by specific interpretations. The **tax services** interpretation was revised (and released in July 2026) to give a principles-based framework for evaluating the self-review and advocacy threats that tax services to attest clients can create. It takes effect January 15, 2027 and, under the AICPA's policy, should become eligible for testing April 1, 2027.
 
-### Fees
+### Fees {/* #fees */}
 
 Fees can create self-interest threats, and several rules address them.
 
@@ -136,13 +140,13 @@ Fees can create self-interest threats, and several rules address them.
 
 **Example:** Panda Records' auditor plans to issue its report on the 20X5 financial statements on March 15, 20X6. Panda Records still owes \$85,000 for tax work the firm performed in January 20X5, more than one year before the report date. Unless Panda Records pays before the report is issued, independence is impaired.
 
-### Gifts and Entertainment
+### Gifts and Entertainment {/* #gifts-and-entertainment */}
 
 A covered member who accepts a **gift** from an attest client impairs independence unless the value is **trivial and inconsequential** to the recipient. **Entertainment**, such as a dinner or a sporting event attended with client personnel, does not impair independence as long as it is reasonable in the circumstances. The member considers its nature, cost, frequency, and the occasion, and whether client representatives attend.
 
 ---
 
-## Integrity and Objectivity: Responding to Noncompliance With Laws and Regulations
+## Integrity and Objectivity: Responding to Noncompliance With Laws and Regulations {/* #integrity-and-objectivity-responding-to-noncompliance-with-laws-and-regulations */}
 
 The Integrity and Objectivity Rule also governs what a member does on discovering that a client may be breaking the law. Under the **noncompliance with laws and regulations (NOCLAR)** interpretations, which took effect June 30, 2023, a member in public practice who becomes aware of actual or suspected NOCLAR while providing professional services should:
 
@@ -156,7 +160,7 @@ The same rule covers **conflicts of interest**, for example advising two clients
 
 ---
 
-## Confidential Client Information, Including AI and Other Tools
+## Confidential Client Information, Including AI and Other Tools {/* #confidential-client-information-including-ai-and-other-tools */}
 
 A member in public practice may not disclose confidential client information without the client's specific consent. The rule does not prevent a member from:
 
@@ -171,7 +175,7 @@ The blueprint specifically tests confidentiality when a member uses **automated 
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Area | Rule |
 |---|---|

@@ -1,10 +1,14 @@
+---
+uid: aud-review-of-interim-financial-information
+---
+
 # Review of Interim Financial Information
 
 Public companies report every quarter, and many private companies give quarterly statements to lenders or owners. Auditing each quarter would be slow and expensive, so the auditor of the annual statements is often engaged to **review** the interim financial information instead. A review provides **limited assurance**: the auditor does not give an opinion, but reports whether anything came to light suggesting the information needs material changes. This chapter covers the standards and when they apply, the procedures, the communications and report, modifications to the report, the link to the annual audit, and the differences between the AICPA and PCAOB standards.
 
 ---
 
-## The Standards and When They Apply
+## The Standards and When They Apply {/* #the-standards-and-when-they-apply */}
 
 | Standard | Applies to |
 |---|---|
@@ -17,7 +21,7 @@ For issuers, the SEC requires the interim financial statements in each Form 10-Q
 
 ---
 
-## What a Review Is
+## What a Review Is {/* #what-a-review-is */}
 
 A review is substantially narrower than an audit.
 
@@ -32,7 +36,7 @@ The point of the review is to give the auditor a basis for reporting whether the
 
 ---
 
-## Procedures
+## Procedures {/* #procedures */}
 
 The review rests on an **understanding of the entity and its environment, including its internal control** over both annual and interim financial reporting. The auditor uses that understanding, largely carried over from the annual audit and updated for changes, to identify the kinds of misstatements that could occur and to choose the procedures. This is a key difference from a review of financial statements under the SSARSs, where the accountant is not required to understand internal control.
 
@@ -49,7 +53,7 @@ The core procedures are:
 
 ---
 
-## Communications
+## Communications {/* #communications */}
 
 If the auditor believes that a material modification should be made to the interim information, the auditor tells the appropriate level of management. If management does not respond appropriately within a reasonable time, the auditor informs those charged with governance. If they also do not respond appropriately, the auditor considers whether to modify the report or withdraw from the review engagement, and whether to resign as auditor of the annual statements.
 
@@ -57,7 +61,7 @@ The auditor also communicates to those charged with governance any fraud or nonc
 
 ---
 
-## The Review Report
+## The Review Report {/* #the-review-report */}
 
 The review report includes:
 
@@ -72,19 +76,19 @@ The auditor must be **independent** to issue a review report, under the AICPA Co
 
 ---
 
-## Modifications to the Report
+## Modifications to the Report {/* #modifications-to-the-report */}
 
-### Departures From the Framework
+### Departures From the Framework {/* #departures-from-the-framework */}
 
 If the interim information is materially affected by a **departure from the applicable framework**, including inadequate disclosure, and management will not correct it, the auditor modifies the report. The report describes the departure and its effects (if practicable) in a separate paragraph, and the conclusion begins "Based on our review, with the exception of the matter described in the following paragraph, we are not aware of any material modifications..." If the problems are so significant that modifying the report would not be enough, the auditor considers withdrawing from the review.
 
 **Example:** Grizzly Industries does not record a \$5 million inventory write-down in its second-quarter information, and the amount is material to the quarter. The auditor modifies the review report: a paragraph describes the missing write-down and its effect on inventory and net income, and the conclusion excepts that matter.
 
-### An Incomplete Review
+### An Incomplete Review {/* #an-incomplete-review */}
 
 A review is not modified for a scope limitation the way an audit opinion is. If the auditor cannot complete the review, for example because management will not answer key inquiries or provide written representations, the review is incomplete and the auditor **does not issue a review report**. The auditor communicates the reasons to management and those charged with governance.
 
-### Going Concern and Other Emphasis Paragraphs
+### Going Concern and Other Emphasis Paragraphs {/* #going-concern-and-other-emphasis-paragraphs */}
 
 If there is substantial doubt about the entity's ability to continue as a going concern (for example, because the prior year's audit report included a going concern paragraph and the conditions continue), the auditor considers whether the interim information adequately discloses it. If the disclosure is adequate, the auditor may add an **emphasis-of-matter paragraph** to the review report, but is not required to. If it is not adequate, that is a departure from the framework and the report is modified. The auditor may also add emphasis-of-matter or other-matter paragraphs for other matters, such as a significant subsequent event.
 
@@ -92,7 +96,7 @@ If there is substantial doubt about the entity's ability to continue as a going 
 
 ---
 
-## Relationship to the Annual Audit
+## Relationship to the Annual Audit {/* #relationship-to-the-annual-audit */}
 
 The review and the annual audit feed each other. The auditor's knowledge from the audit shapes the review procedures, and what the auditor learns in each quarterly review, such as misstatements found, control deficiencies, unusual transactions, or worsening going concern conditions, goes into the risk assessment for the year-end audit. The review is not a partial audit, though. Quarterly reviews do not reduce the evidence the auditor needs at year-end except to the extent the auditor uses what was learned to plan the audit.
 
@@ -100,7 +104,7 @@ The review and the annual audit feed each other. The auditor's knowledge from th
 
 ---
 
-## Interim Reviews for Issuers
+## Interim Reviews for Issuers {/* #interim-reviews-for-issuers */}
 
 For issuers, the review supports the quarterly report on **Form 10-Q**. The interim statements in a 10-Q are condensed and labeled **unaudited**, and they must be reviewed before filing. The review report itself does not have to be filed, unless the company states in the filing that the statements were reviewed by its independent accountant, in which case the report must be included.
 
@@ -115,7 +119,7 @@ For issuers, the review supports the quarterly report on **Form 10-Q**. The inte
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Concept | Key point |
 |---|---|

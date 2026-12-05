@@ -1,3 +1,7 @@
+---
+uid: bar-general-and-proprietary-long-term-liabilities
+---
+
 # General and Proprietary Long-Term Liabilities
 
 A government's long-term obligations go well beyond its bonds. It also owes its employees accumulated leave, its retirees pensions and health care, and claimants the settlements of lawsuits. Where each obligation is reported depends on which activities it belongs to. **General long-term liabilities** belong to governmental activities and appear only in the government-wide statements. **Proprietary long-term liabilities** belong to business-type activities and appear in both the proprietary fund statements and the government-wide statements.
@@ -6,7 +10,7 @@ The BAR blueprint asks you to identify both kinds, recall the recognition and me
 
 ---
 
-## General vs. Proprietary Long-Term Liabilities
+## General vs. Proprietary Long-Term Liabilities {/* #general-vs-proprietary-long-term-liabilities */}
 
 | | General long-term liabilities | Proprietary long-term liabilities |
 |---|---|---|
@@ -22,7 +26,7 @@ What decides the category is which activity will repay the debt, not how it is s
 
 ---
 
-## Types of Long-Term Liabilities
+## Types of Long-Term Liabilities {/* #types-of-long-term-liabilities */}
 
 | Liability | What it is |
 |---|---|
@@ -40,7 +44,7 @@ Two short-term notes deserve a word. **Tax anticipation notes** (borrowing again
 
 ---
 
-## Bonds: Government-Wide Entries
+## Bonds: Government-Wide Entries {/* #bonds-government-wide-entries */}
 
 At the government-wide level, bonds are recorded as liabilities, and interest is accrued as it is incurred. Premiums and discounts are reported with the bonds and amortized as adjustments to interest expense. GASB requires the effective interest method, but straight-line amortization is allowed when the results are not materially different, and exam problems often use it. Bond issuance costs (other than prepaid insurance) are expensed when incurred.
 
@@ -92,7 +96,7 @@ Cr. Cash[a] 150,000
 
 ---
 
-## Bonds: Governmental Fund Entries
+## Bonds: Governmental Fund Entries {/* #bonds-governmental-fund-entries */}
 
 In a governmental fund, no long-term liability is recorded. Debt proceeds and premiums are **other financing sources** (a discount is an other financing use), and principal and interest are **expenditures** when due.
 
@@ -114,13 +118,13 @@ Cr. Other Financing Sources (Premium on Bonds)[ofs] 100,000
 
 ---
 
-## Complete Worked Example
+## Complete Worked Example {/* #complete-worked-example */}
 
 Bear City's fiscal year ends December 31. On July 1, Year 1, it issues \$10,000,000 of 5%, 10-year general obligation serial bonds at 103, for proceeds of \$10,300,000. Interest is paid each January 1 and July 1. The \$300,000 premium is amortized straight-line over 20 periods (\$15,000 each). The first \$1,000,000 principal installment is due July 1, Year 2.
 
 Semiannual interest is \$10,000,000 × 5% × ½ = \$250,000 while all the bonds are outstanding. Net of \$15,000 of premium amortization, interest expense is \$235,000 for each of the first two periods. (After the first principal payment, interest is figured on the \$9,000,000 still outstanding.)
 
-### Government-Wide Entries
+### Government-Wide Entries {/* #government-wide-entries */}
 
 ```journal
 Jul 1, Year 1
@@ -157,7 +161,7 @@ Dr. Bonds Payable[l] 1,000,000
 Cr. Cash[a] 1,000,000
 ```
 
-### Governmental Fund Entries
+### Governmental Fund Entries {/* #governmental-fund-entries */}
 
 The capital projects fund receives the proceeds:
 
@@ -187,7 +191,7 @@ On December 31, Year 2, after three periods of amortization (December 31, Year 1
 
 ---
 
-## Calculating Total Indebtedness
+## Calculating Total Indebtedness {/* #calculating-total-indebtedness */}
 
 Total indebtedness in the government-wide statement of net position includes every long-term liability of both governmental and business-type activities, with bonds at their **carrying amount**: face value plus unamortized premium, or less unamortized discount. On the face of the statement, long-term liabilities are split between the amount **due within one year** and the amount **due in more than one year**; the long-term liability note gives the detail by type.
 
@@ -209,9 +213,9 @@ Total indebtedness in the government-wide statement of net position includes eve
 
 ---
 
-## Net Pension Liability (GASB 68)
+## Net Pension Liability (GASB 68) {/* #net-pension-liability-gasb-68 */}
 
-### Recognition
+### Recognition {/* #recognition */}
 
 An employer with a defined benefit pension plan administered through a qualifying trust reports a **net pension liability (NPL)** in the government-wide statements and in any proprietary fund that participates:
 
@@ -223,7 +227,7 @@ The **total pension liability (TPL)** is the actuarial present value of projecte
 
 In the **governmental funds**, only the portion that has matured (for example, contributions due to the plan but unpaid at year-end) is a fund liability. Pension expenditures equal the amounts paid plus the change in matured, unpaid amounts.
 
-### Measurement
+### Measurement {/* #measurement */}
 
 | Element | Requirement |
 |---|---|
@@ -232,7 +236,7 @@ In the **governmental funds**, only the portion that has matured (for example, c
 | Discount rate | A single rate that uses the **long-term expected rate of return** on plan investments for as long as plan assets are projected to cover benefit payments, and a **20-year, tax-exempt municipal bond rate** (AA/Aa or higher) for later periods |
 | Timing | Measured as of a date no earlier than the end of the employer's prior fiscal year; actuarial valuations at least every two years |
 
-### Pension Expense
+### Pension Expense {/* #pension-expense */}
 
 Most changes in the NPL go straight into **pension expense**. Others are deferred and recognized over time.
 
@@ -268,7 +272,7 @@ Employer contributions made **after the measurement date** but before year-end a
 
 ---
 
-## OPEB Liabilities (GASB 75)
+## OPEB Liabilities (GASB 75) {/* #opeb-liabilities-gasb-75 */}
 
 **Other postemployment benefits (OPEB)** are benefits other than pensions that retirees receive, mainly health care, along with life insurance and similar benefits provided separately from a pension plan. GASB 75 uses the same framework as GASB 68, with one key fork: whether the OPEB plan is **administered through a trust** that meets three criteria:
 
@@ -290,7 +294,7 @@ Many governments do not have such a trust. They pay retiree health premiums from
 
 In both cases, changes of benefit terms go straight into OPEB expense, while experience differences and assumption changes are deferred and recognized over the average expected remaining service lives of all employees in the plan. The practical difference shows up in the discount rate: a pay-as-you-go plan uses the municipal bond rate, which is lower than a typical expected return on investments and changes every year, so its liability tends to be larger and to swing with bond yields. A small employer whose plan has fewer than 100 members (active and inactive) may use a simplified **alternative measurement method** in place of a full actuarial valuation.
 
-### Example: OPEB Plan Not Administered Through a Trust
+### Example: OPEB Plan Not Administered Through a Trust {/* #example-opeb-plan-not-administered-through-a-trust */}
 
 Kodiak County provides retiree health benefits on a pay-as-you-go basis. Its measurement date is its fiscal year-end. For the year:
 
@@ -318,11 +322,11 @@ In the General Fund, the expenditure is the \$400,000 of benefits paid as they c
 
 ---
 
-## Compensated Absences (GASB 101)
+## Compensated Absences (GASB 101) {/* #compensated-absences-gasb-101 */}
 
 **GASB 101** (testable since January 1, 2024) replaced the old GASB 16 rules with one model for all types of leave. Under the old rules, sick leave was accrued only if it would be paid out at termination. Under GASB 101, sick leave that employees are expected to **use as time off** is a liability too.
 
-### Recognition
+### Recognition {/* #recognition-1 */}
 
 A liability is recognized for:
 
@@ -336,11 +340,11 @@ A government judges "more likely than not" from its leave policies and its histo
 
 Some leave is recognized only when it begins. **Parental leave, military leave, and jury duty leave** are not recognized until the leave **commences**, because each depends on a sporadic event that affects only a few employees in any period. Two other types are recognized only when **used**: **unlimited leave** and **holiday leave taken on a specific date**, such as July 4. Floating holidays that employees schedule themselves follow the general model.
 
-### Measurement
+### Measurement {/* #measurement-1 */}
 
 Unused leave is generally measured at each employee's **pay rate as of the statement date**. Leave that has been used but not paid is measured at the amount to be paid. Both include **salary-related payments** that are directly and incrementally tied to paying the leave, such as the employer's share of Social Security and Medicare taxes.
 
-### Reporting
+### Reporting {/* #reporting */}
 
 | Level | What is recognized |
 |---|---|
@@ -349,7 +353,7 @@ Unused leave is generally measured at each employee's **pay rate as of the state
 
 In the notes, GASB 101 lets the government disclose just the **net change** in the liability, labeled as such, instead of gross increases and decreases.
 
-### Example
+### Example {/* #example */}
 
 At year-end, Polar County employees have 30,000 hours of unused vacation and 50,000 hours of unused sick leave. Both carry forward. Based on its history, the county expects 25,000 vacation hours and 20,000 sick hours to be used as time off or paid. The average pay rate at year-end is \$40 per hour, and the employer's Social Security and Medicare rate is 7.65%.
 
@@ -364,7 +368,7 @@ The whole \$1,937,700 is reported in the government-wide statements. If \$120,00
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Concept | Key rule |
 |---|---|

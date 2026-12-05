@@ -1,3 +1,7 @@
+---
+uid: bar-notes-to-financial-statements
+---
+
 # Notes to Financial Statements
 
 A government's financial statements compress thousands of transactions into a few pages of totals. The notes explain those totals: which accounting policies produced them, what makes up the large balances, and what obligations and risks lie behind them. GASB treats the notes as part of the basic financial statements, so they are covered by the auditor's opinion just as the statements are.
@@ -6,7 +10,7 @@ The BAR blueprint asks you to recall the disclosure requirements in three areas:
 
 ---
 
-## Where the Notes Fit
+## Where the Notes Fit {/* #where-the-notes-fit */}
 
 The **basic financial statements** of a state or local government have three parts: the government-wide statements, the fund financial statements, and the notes. **Required supplementary information (RSI)** is different. It is required by GASB, but it sits outside the basic statements and receives only limited audit procedures. MD&A comes before the basic statements; the budgetary comparison schedules, the pension and OPEB schedules, and the modified approach infrastructure schedules come after the notes.
 
@@ -20,7 +24,7 @@ GASB does not prescribe the order of the notes, but the **summary of significant
 
 ---
 
-## Summary of Significant Accounting Policies
+## Summary of Significant Accounting Policies {/* #summary-of-significant-accounting-policies */}
 
 The first note gives the reader the framework for everything that follows. It describes the reporting entity, the basis of presentation, and the measurement focus and basis of accounting used in each set of statements.
 
@@ -37,7 +41,7 @@ The availability period deserves a closer look because it drives modified accrua
 
 ---
 
-## Capital Assets and Infrastructure
+## Capital Assets and Infrastructure {/* #capital-assets-and-infrastructure */}
 
 The capital asset note is built around a **rollforward schedule**: beginning balance, increases, decreases, and ending balance for each major class of capital asset, with accumulated depreciation shown the same way. Land and construction in progress are shown separately because they are not depreciated. The note also reports **depreciation expense charged to each function** in the statement of activities, and it is shown separately for governmental activities and business-type activities.
 
@@ -65,7 +69,7 @@ Here is a condensed rollforward for governmental activities. The lease asset row
 
 Notice that the \$1,800,000 decrease in construction in progress matches the \$1,800,000 increase in buildings: a finished project moves from one class to another.
 
-### The Modified Approach
+### The Modified Approach {/* #the-modified-approach */}
 
 A government may elect the **modified approach** for an infrastructure network or subsystem instead of depreciating it. It must keep an up-to-date inventory, assess condition at least every three years, estimate each year what it will cost to preserve the assets at a condition level it has set, and document that the assets are being preserved at or above that level. Preservation costs are then expensed, and only additions and improvements are capitalized. The accounting is covered in [Capital Assets and Infrastructure](../governmental-transactions-and-items/capital-assets-and-infrastructure.md).
 
@@ -73,7 +77,7 @@ The notes describe the election in the accounting policies note. The detailed sc
 
 ---
 
-## Long-Term Liabilities
+## Long-Term Liabilities {/* #long-term-liabilities */}
 
 The long-term liability note mirrors the capital asset note. It contains a rollforward for each type of long-term liability (beginning balance, increases, decreases, ending balance) and, importantly, the **amount due within one year**. That last column is how a reader finds the current portion, because the government-wide statement of net position may show long-term liabilities in just two lines: due within one year and due in more than one year. The rollforward is presented separately for governmental and business-type activities.
 
@@ -113,7 +117,7 @@ The \$82,000,000 total principal ties to the \$55,000,000 of general obligation 
 
 ---
 
-## Other Required Disclosures
+## Other Required Disclosures {/* #other-required-disclosures */}
 
 The blueprint focuses on the three areas above, but you should recognize the other major notes and know what each one is for.
 
@@ -138,7 +142,7 @@ Finally, under GASB 103 the notes are no longer an option for major component un
 
 ---
 
-## Exam Focus Summary
+## Exam Focus Summary {/* #exam-focus-summary */}
 
 | Topic | Key points |
 |-------|------------|

@@ -1,3 +1,7 @@
+---
+uid: isc-change-management
+---
+
 # Change Management
 
 Information systems change constantly. Vendors release patches, developers fix bugs and add features, and administrators adjust configurations as the business grows. Each change is a chance to introduce an error, open a security hole, or knock a critical system offline. **Change management** is the set of processes and controls that govern how changes to systems are requested, approved, tested, put into production, and monitored afterward.
@@ -6,7 +10,7 @@ Change management failures are among the deficiencies the exam tests most often,
 
 ---
 
-## Purpose of Change Management
+## Purpose of Change Management {/* #purpose-of-change-management */}
 
 A sound change management process makes sure that every change to a system is:
 
@@ -22,7 +26,7 @@ Change management carries on the discipline of the **system development life cyc
 
 ---
 
-## Tools and Documentation
+## Tools and Documentation {/* #tools-and-documentation */}
 
 The blueprint names several kinds of tools that support change management:
 
@@ -46,7 +50,7 @@ It also names the documentation that keeps the process accountable:
 
 ---
 
-## Environments
+## Environments {/* #environments */}
 
 A controlled process keeps changes in **separate environments** until they are ready:
 
@@ -74,7 +78,7 @@ If a scenario says developers have direct access to production, that is a **segr
 
 ---
 
-## Types of Testing
+## Types of Testing {/* #types-of-testing */}
 
 Before a change reaches production, it is tested at increasing levels of scope:
 
@@ -89,7 +93,7 @@ Before a change reaches production, it is tested at increasing levels of scope:
 
 ---
 
-## System Conversion Approaches
+## System Conversion Approaches {/* #system-conversion-approaches */}
 
 When an organization replaces a system, it must decide how to move from the old one to the new one. The approaches trade risk against cost:
 
@@ -104,7 +108,7 @@ When an organization replaces a system, it must decide how to move from the old 
 
 ---
 
-## Patch Management
+## Patch Management {/* #patch-management */}
 
 **Patch management** is the process of finding, testing, and applying patches: vendor updates that fix bugs, close security vulnerabilities, or add features. Unpatched systems are a favorite target of attackers, so patch management sits at the intersection of change management and security. The process typically runs:
 
@@ -120,7 +124,7 @@ A critical vulnerability that attackers are already exploiting may justify the e
 
 ---
 
-## Emergency Changes
+## Emergency Changes {/* #emergency-changes */}
 
 Some changes cannot wait for the normal cycle: a production failure in the middle of month-end close, or a flaw that attackers are actively exploiting. A sound policy allows for these without letting "emergency" become a back door around the controls. It defines what qualifies as an emergency and who may authorize one, often a designated manager who can approve by phone. It grants any access needed to fix production through a temporary, logged emergency account (sometimes called a firefighter or break-glass account) rather than standing developer access. And it requires every emergency change to be documented, tested, and formally approved after the fact within a set period, such as the next business day, with a review of whether it was a genuine emergency.
 
@@ -130,7 +134,7 @@ To test the design, the auditor inspects the emergency change policy for these e
 
 ---
 
-## Configuration Parameters
+## Configuration Parameters {/* #configuration-parameters */}
 
 Much of a system's behavior is controlled not by code but by **configuration parameters**: settings chosen when the software is installed and adjusted afterward. In an ERP system these include the tolerance allowed in a three-way match, the dollar threshold that requires a second approval, password length and lockout rules, and which fields are mandatory. Changing one setting can switch a control on or off for every transaction, whether the software was developed in-house or bought from a vendor.
 
@@ -140,7 +144,7 @@ The blueprint asks you to test controls over how these parameters are **selected
 
 ---
 
-## Testing Change Control Policies
+## Testing Change Control Policies {/* #testing-change-control-policies */}
 
 The blueprint asks you to test the design and implementation of change control policies. These are the policies to look for and the questions to ask about each:
 
@@ -154,7 +158,7 @@ The blueprint asks you to test the design and implementation of change control p
 | **Segregation of duties** | Is the person who writes a change different from the person who approves and deploys it? |
 | **Access restrictions** | Is the ability to change production limited to authorized people? |
 
-### Continuous Integration and Continuous Deployment (CI/CD)
+### Continuous Integration and Continuous Deployment (CI/CD) {/* #continuous-integration-and-continuous-deployment-cicd */}
 
 Many organizations now use **continuous integration (CI)**, in which developers merge code into a shared repository frequently and each merge triggers automated builds and tests, and **continuous deployment (CD)**, in which code that passes the automated tests is released to production automatically. Changes may go live many times a day with no person pressing a button.
 
@@ -167,7 +171,7 @@ The control objectives do not change, but the controls move into the pipeline:
 
 **Example:** **Illini Security** runs automated unit and integration tests on every commit and deploys automatically when they pass. That design can be acceptable. The deficiency the auditor finds is that developers can merge their own code into the main branch without anyone else's review, so no independent person authorizes any change before it reaches production.
 
-### Walking Through the Change Management Process
+### Walking Through the Change Management Process {/* #walking-through-the-change-management-process */}
 
 A walkthrough selects one change and follows it through the whole process to see whether the documented policy was followed:
 
@@ -184,7 +188,7 @@ Any difference between the observed procedure and the documented policy is a dev
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Takeaway |
 |---|---|
@@ -200,7 +204,7 @@ Any difference between the observed procedure and the documented policy is a dev
 
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 1. **Bear Co.** is replacing its payroll system. Because payroll errors would affect every employee, the HR director wants the lowest-risk conversion approach. Which approach should Bear Co. use, and why?
 

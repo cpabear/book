@@ -1,3 +1,7 @@
+---
+uid: tcp-reviewing-basis-schedules
+---
+
 # Review Exercise: Basis Schedules
 
 A basis schedule is the running record that decides how much of an owner's share of a pass-through loss is deductible, whether a distribution is taxable, and what a loan repayment produces. Software builds most of it from the Schedule K-1, but a contribution of mortgaged property, a loan, a guarantee, and last year's carryforwards come from other documents, and staff often key them by hand. That is where the errors are. The TCP blueprint asks you to find them in three representative tasks, all at the Analysis skill level:
@@ -10,7 +14,7 @@ This chapter starts with how to work a review and a short reference of the rules
 
 ---
 
-## How to Review a Basis Schedule
+## How to Review a Basis Schedule {/* #how-to-review-a-basis-schedule */}
 
 A basis schedule is a roll-forward: a beginning balance, increases, decreases, and an ending balance. Errors come from three places: a line that does not match its source document, lines applied in the wrong order, and beginning balances or carryforwards that do not match last year's schedule. Work every schedule the same way:
 
@@ -23,9 +27,9 @@ Two shortcuts never substitute for this work. Item L of a partner's K-1 is a tax
 
 ---
 
-## Reference: The Rules a Reviewer Checks
+## Reference: The Rules a Reviewer Checks {/* #reference-the-rules-a-reviewer-checks */}
 
-### S Corporation Stock Basis
+### S Corporation Stock Basis {/* #s-corporation-stock-basis */}
 
 A shareholder's stock basis rises with everything the corporation earns and falls with everything it pays out or loses. The regulations fix the order (Reg. §1.1367-1(f)), and Form 7203 follows it line by line:
 
@@ -40,13 +44,13 @@ A nondividend distribution in excess of stock basis is capital gain. Losses and 
 
 Two property rules come up in almost every review. Property [contributed](./s-corporations.md#contributions-of-noncash-property) under §351 adds its adjusted basis minus any liabilities the corporation assumes; if the liabilities exceed the basis, the excess is §357(c) gain to the shareholder, and the new stock takes a zero basis rather than a negative one. A [distribution](./s-corporations.md#distributions-of-noncash-property) of appreciated property produces corporate gain under §311(b) that passes through first, and then the distribution reduces basis at the property's **FMV**.
 
-### S Corporation Debt Basis
+### S Corporation Debt Basis {/* #s-corporation-debt-basis */}
 
 Only a loan the shareholder makes directly to the corporation creates debt basis. Nondeductible expenses, losses, and deductions reduce it once stock basis is zero; distributions never do. The reduction is reversed only by a **net increase**: the amount by which the year's income items exceed all of the year's decreases, including distributions, nondeductible expenses, losses, and losses carried in from earlier years (Reg. §1.1367-2(c)). A net increase restores debt basis first, up to the loan's face amount, before it increases stock basis. If the corporation repays a loan whose basis is still reduced, part of each dollar repaid is gain, capital gain if the loan is evidenced by a written note and ordinary income if it is an open account advance (see [S Corporations](./s-corporations.md#restoring-debt-basis-and-repayments)).
 
 > **Example:** Alex lent Polar Inc. \$40,000 on a written note. Losses in earlier years used up his stock basis and reduced his debt basis to \$10,000. In 2026 Polar earns \$50,000 of ordinary income and distributes \$20,000. The net increase is \$30,000 (\$50,000 - \$20,000), and it all goes to debt basis, restoring it to \$40,000; stock basis ends where it began, at zero (\$50,000 - \$20,000 - \$30,000). Now change the facts: Polar has no income in 2026 and repays \$20,000 of the note. Alex's \$10,000 of debt basis is one-quarter of the \$40,000 balance, so one-quarter of the repayment (\$5,000) is tax-free and **\$15,000 is capital gain**. His debt basis falls to \$5,000 on the remaining \$20,000 balance.
 
-### Partner Outside Basis
+### Partner Outside Basis {/* #partner-outside-basis */}
 
 A partner's [outside basis](./partnerships.md#what-changes-outside-basis) has the same structure, with one large addition: the partner's share of partnership liabilities, whose increases count as contributions of cash and whose decreases count as distributions of cash. Increases come first, then distributions, then nondeductible expenses and losses (Reg. §1.704-1(d)(2); Rev. Rul. 66-94). The basis worksheet in the Partner's Instructions for Schedule K-1 (Form 1065) uses this order and applies the year's adjustments at year-end, though its instructions warn that some transactions require basis to be figured on the date they occur.
 
@@ -54,11 +58,11 @@ Cash, including deemed cash, in excess of outside basis is gain (§731(a)). A di
 
 Beginning with 2025 returns, box 19 of the partner's K-1 codes distributions separately: code A for cash and marketable securities, code C for other property at the partnership's adjusted basis (with FMV in an attached statement), and code D for **deemed distributions of money** from a net decrease in the partner's share of liabilities, including the partner's own liabilities that the partnership assumed. Code D lets a reviewer tie the liability lines directly to the K-1.
 
-### Partnership Liabilities (§752)
+### Partnership Liabilities (§752) {/* #partnership-liabilities-752 */}
 
 **Recourse** debt goes to the partner who bears the economic risk of loss, which in a limited partnership is usually the general partner. **Nonrecourse** debt is shared under a three-tier rule (Reg. §1.752-3) whose last tier is usually profit shares; exam problems give you the shares. A **loan from a partner** on which no other partner is personally liable is allocated entirely to the lender (Reg. §1.752-2(c)(1)). When a partner contributes mortgaged property, the partnership's assumption of the debt is a deemed cash distribution of the whole debt, and the partner's share of it as a partnership liability is a deemed contribution; only the net relief reduces basis (see [Partnerships](./partnerships.md#partnership-liabilities-and-partner-loans)). Shares also move when the kind of debt changes: refinancing recourse debt with nonrecourse debt shifts shares among partners even though the total debt stays the same.
 
-### The Four Loss Limits
+### The Four Loss Limits {/* #the-four-loss-limits */}
 
 A loss passes through the limits in order, and each limit sees only what cleared the one before (see [The Order of the Limits](../passive-activity-and-at-risk-loss-limitations/passive-activity-and-at-risk-loss-limitations.md#the-order-of-the-limits)):
 
@@ -73,11 +77,11 @@ Basis and the amount at risk fall by the loss that cleared them, even when a lat
 
 ---
 
-## Exercise 1: Sun Bear Outfitters Inc. (Stock and Debt Basis)
+## Exercise 1: Sun Bear Outfitters Inc. (Stock and Debt Basis) {/* #exercise-1-sun-bear-outfitters-inc-stock-and-debt-basis */}
 
 Sun Bear Outfitters Inc. is a calendar-year S corporation that sells and rents camping gear. It has been an S corporation since it was formed, so it has no accumulated E&P. Dana owns all of its stock and works in the business full time.
 
-### Source Data
+### Source Data {/* #source-data */}
 
 | Dana's 2026 Schedule K-1 (Form 1120-S) | Amount |
 |---|---:|
@@ -97,7 +101,7 @@ Notes from the file:
 4. The statement attached to the K-1 shows that the distributions were \$25,000 of cash and publicly traded stock Sun Bear had held since 2021, with an FMV of \$30,000 and a basis to Sun Bear of \$12,000. Sun Bear's \$18,000 gain on distributing the stock is the gain in box 8a.
 5. The nondeductible expenses are a \$1,000 IRS penalty and the \$2,000 disallowed half of business meals.
 
-### Draft Schedule
+### Draft Schedule {/* #draft-schedule */}
 
 | Draft stock basis | Amount |
 |---|---:|
@@ -118,7 +122,7 @@ Notes from the file:
 
 On this draft, Dana deducts the whole \$72,000 ordinary loss and \$8,000 of charitable contributions, and reports a \$24,000 capital gain on the distributions plus the K-1's \$18,000 gain.
 
-### Exceptions Raised
+### Exceptions Raised {/* #exceptions-raised */}
 
 | No. | Message |
 |---|---|
@@ -129,7 +133,7 @@ On this draft, Dana deducts the whole \$72,000 ordinary loss and \$8,000 of char
 
 Message 4 points to an error without naming it, and one error raised no message at all. Work the four messages, then read the draft line by line against the notes.
 
-### Solution
+### Solution {/* #solution */}
 
 **Message 1: the property distribution at Sun Bear's basis.** A distribution of appreciated property reduces stock basis by its **FMV**. Sun Bear's \$18,000 gain under §311(b) is already in box 8a and has already increased Dana's basis; reducing basis by only \$12,000 would leave her \$18,000 of basis for value she has already taken out. The draft took the corporation's basis from the attached statement instead of the K-1 amount. Distributions are **\$55,000**, and Dana's basis in the stock she received is \$30,000.
 
@@ -175,11 +179,11 @@ The draft overstated Dana's deductions by \$45,000 and her capital gains by \$9,
 
 ---
 
-## Exercise 2: Grizzly Partners LP (Partner Basis)
+## Exercise 2: Grizzly Partners LP (Partner Basis) {/* #exercise-2-grizzly-partners-lp-partner-basis */}
 
 Grizzly Partners LP is a calendar-year limited partnership that owns and runs an indoor climbing gym. Jamie, the only general partner, manages it; Sarah is the limited partner. They share profits and losses 50/50, and the agreement shares excess nonrecourse liabilities the same way.
 
-### Source Data
+### Source Data {/* #source-data-1 */}
 
 | Jamie's 2026 Schedule K-1 (Form 1065) | Amount |
 |---|---:|
@@ -203,7 +207,7 @@ Notes from the file:
 6. The property distributed in December was stock in a privately held climbing-equipment maker (not a marketable security), with a basis to Grizzly of \$12,000 and an FMV of \$18,000.
 7. The file includes the adviser's memo concluding that the contribution and the 2026 distributions are not a disguised sale.
 
-### Draft Schedule
+### Draft Schedule {/* #draft-schedule-1 */}
 
 | Draft basis schedule | Amount |
 |---|---:|
@@ -221,7 +225,7 @@ Notes from the file:
 
 The preparer made no entry for the refinancing because Grizzly's total debt did not change. On this draft, Jamie deducts the \$24,000 loss on Schedule E, reports no gain, and takes a \$12,000 basis in the stock.
 
-### Exceptions Raised
+### Exceptions Raised {/* #exceptions-raised-1 */}
 
 | No. | Message |
 |---|---|
@@ -229,7 +233,7 @@ The preparer made no entry for the refinancing because Grizzly's total debt did 
 | 2 | Schedule K-1, box 19, code D reports deemed distributions of \$50,000; none are entered. |
 | 3 | The change in share of liabilities (\$15,000 increase) does not agree with Schedule K-1, item K1 (\$130,000 to \$100,000). |
 
-### Solution
+### Solution {/* #solution-1 */}
 
 **Message 1: guaranteed payments.** The \$36,000 is ordinary income and self-employment income to Jamie, but it is not a basis item. Grizzly deducted it in computing the \$48,000 loss the partners share, and the cash Jamie received is the payment itself, not a distribution. Remove the \$36,000.
 
@@ -278,18 +282,18 @@ Jamie reports a \$10,000 gain in the same year that he cannot deduct a \$24,000 
 
 ---
 
-## Exercise 3: Riley's Loss Limitations
+## Exercise 3: Riley's Loss Limitations {/* #exercise-3-rileys-loss-limitations */}
 
 Riley is single. For 2026 he received W-2 wages of \$180,000, \$15,000 of interest and dividends, and a \$120,000 long-term capital gain on a stock sale. He has two pass-through losses and no suspended losses from earlier years.
 
-### Source Data
+### Source Data {/* #source-data-2 */}
 
 1. **Black Bear Builders Inc.** is an S corporation Riley owns entirely and runs full time; his wages come from it. His K-1 shows a \$340,000 ordinary business loss. His Form 7203 shows \$180,000 of stock basis before the loss and \$120,000 of debt basis from a loan he made to the corporation on a written note. He paid for the stock and made the loan with his own savings. Black Bear also owes a bank \$100,000 on a line of credit that Riley personally guaranteed; he has made no payment on the guarantee.
 2. **Panda Warehouses LP** owns and leases warehouses. Riley is a limited partner and does no work for it. His K-1 shows a \$90,000 net rental real estate loss. His basis before the loss is \$80,000, which includes his \$45,000 share of Panda's debt from item K1: \$25,000 of qualified nonrecourse financing (a bank mortgage on the warehouses) and \$20,000 of other nonrecourse debt (a note to the seller of one warehouse).
 3. **A rental house** Riley owns and manages produced \$25,000 of net rental income.
 4. Treat both rental activities as trades or businesses for §461(l).
 
-### Draft Loss Allocation
+### Draft Loss Allocation {/* #draft-loss-allocation */}
 
 | Draft | Black Bear | Panda | Total |
 |---|---:|---:|---:|
@@ -302,7 +306,7 @@ Riley is single. For 2026 he received W-2 wages of \$180,000, \$15,000 of intere
 
 The preparer's notes: Black Bear basis of \$400,000 (stock \$180,000, Riley's loan \$120,000, guaranteed line \$100,000); Panda at risk \$80,000; passive income \$40,000 (rental house \$25,000, interest and dividends \$15,000); §461(l) business deductions \$380,000 less business income \$205,000 (rental house and wages) leaves \$175,000, under the \$256,000 threshold. The carryforward schedule shows "suspended losses, \$50,000" and Panda's ending amount at risk as \$40,000 (\$80,000 less the \$40,000 deducted).
 
-### Exceptions Raised
+### Exceptions Raised {/* #exceptions-raised-2 */}
 
 | No. | Message |
 |---|---|
@@ -310,7 +314,7 @@ The preparer's notes: Black Bear basis of \$400,000 (stock \$180,000, Riley's lo
 | 2 | Form 8582 passive income includes interest and dividends (\$15,000). |
 | 3 | Form 461 business income includes Form W-2 wages (\$180,000). |
 
-### Solution
+### Solution {/* #solution-2 */}
 
 **Basis.** Riley's guarantee is not an economic outlay, so it adds nothing to his debt basis until he pays the bank. Black Bear's loss meets \$300,000 of basis (\$180,000 of stock and \$120,000 of debt), and **\$40,000 is suspended under §1366(d)**. Panda's \$80,000 of basis, which properly includes all of Riley's share of its debt, lets \$80,000 through and suspends **\$10,000 under §704(d)**. The draft had this one right.
 
@@ -356,7 +360,7 @@ Panda's ending amount at risk is **zero**, not \$40,000. The amount at risk fall
 
 ---
 
-## Review Checklist
+## Review Checklist {/* #review-checklist */}
 
 - **Start from last year.** Beginning balances agree with the prior-year Form 7203, basis worksheet, and Form 6198, including any unrestored reduction in debt basis.
 - **Tie the K-1.** Every box is on the schedule, including tax-exempt income and nondeductible expenses, and distributions agree with box 16, code D (Form 1120-S) or box 19 (Form 1065).
@@ -374,7 +378,7 @@ Simulations hand you a completed schedule with planted errors. The usual ones ar
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key rule |
 |---|---|

@@ -1,6 +1,10 @@
+---
+uid: tcp-year-end-tax-planning
+---
+
 # Year-End Tax Planning
 
-## Introduction
+## Introduction {/* #introduction */}
 
 Every fall, tax advisers project their individual clients' income and deductions for the year and look for moves that still have time to work: a December invoice sent in January, a gift made in stock instead of cash, a losing investment sold to offset a gain, an estimated payment sized to avoid a penalty. After December 31, most of the numbers are fixed, so this review is where planning pays.
 
@@ -10,7 +14,7 @@ This chapter applies rules taught mostly in [Individual Compliance and Tax Plann
 
 ---
 
-## Building the Projection
+## Building the Projection {/* #building-the-projection */}
 
 A year-end projection is a draft of the current year's return, prepared while there is still time to change it. It starts from **year-to-date data**: pay stubs, brokerage statements, and the business books through the latest month. Items that arrive evenly, such as a salary, can be annualized; lumpy items, such as a business that bills most of its work in December, need their actual pattern. Next come the **known events** through December 31: remaining paychecks, a scheduled bonus, a closing on a sale, a required minimum distribution. Last are the items that need **judgment**: bonuses not yet set, mutual fund capital gain distributions (funds publish estimates in November and December), and Schedules K-1 that will arrive after the year closes, which the projection estimates from last year's K-1 and what the client knows. Flag each one; a plan that works only if one estimate is right is fragile.
 
@@ -31,7 +35,7 @@ The last two lines feed the decision in [Paying Enough During the Year](#paying-
 
 ---
 
-## The Marginal Rate That Matters
+## The Marginal Rate That Matters {/* #the-marginal-rate-that-matters */}
 
 Every planning move is priced at the **marginal rate**: the tax added by the next dollar of income, or saved by the next dollar of deduction. The bracket rate is the starting point, but many benefits shrink as income rises and some taxes switch on above a threshold, so one more dollar of income can also cost part of a deduction or move another dollar into a higher-rate band. The **effective marginal rate** is the change in total tax divided by the change in income. The reliable way to find it is to run the projection twice, with and without the extra income.
 
@@ -66,7 +70,7 @@ The rules behind these lines are in [Deductions After OBBBA](./individual-compli
 
 ---
 
-## Timing Income and Deductions
+## Timing Income and Deductions {/* #timing-income-and-deductions */}
 
 The basic principle is to recognize income in the year it will be taxed at the lower effective rate and to take deductions in the year they save the most. When the rates are the same, deferring income and accelerating deductions still wins, because tax paid a year later costs less in present-value terms.
 
@@ -83,7 +87,7 @@ The **AMT** reverses the usual logic too. State and local taxes and the standard
 
 Timing must also follow the cash method. Income is taxed when actually or [constructively received](../../reg/taxation-of-individuals/gross-income.md#constructive-receipt), so a sole proprietor may wait until January to send an invoice but cannot refuse a check offered in December. A deduction counts when paid, including a check mailed or a credit card charge made by December 31. Property tax is deductible only once assessed, and a December payment of the fourth-quarter state estimate is deductible this year if the client reasonably expects to owe the tax.
 
-### Changing Tax Law
+### Changing Tax Law {/* #changing-tax-law */}
 
 The biggest recent change removed a deadline. Before OBBBA, the individual provisions of the Tax Cuts and Jobs Act (TCJA) were set to expire after 2025, and planners pulled income into 2025 to beat expected rate increases. OBBBA made the brackets, the larger standard deduction, and the larger AMT exemption permanent, so that cliff is gone. The scheduled changes still in the law are narrower:
 
@@ -97,7 +101,7 @@ A few provisions take effect after 2026 and, under the AICPA's six-month rule, a
 
 ---
 
-## Deductions: Itemize or Take the Standard Deduction
+## Deductions: Itemize or Take the Standard Deduction {/* #deductions-itemize-or-take-the-standard-deduction */}
 
 Each year a taxpayer deducts the larger of itemized deductions or the standard deduction (\$32,200 on a 2026 joint return, plus \$1,650 for each spouse 65 or older); deductions allowed either way, such as the senior and QBI deductions, do not affect the choice. For a client near the line, **bunching** two or more years of discretionary gifts into one year lets the client itemize that year and take the standard deduction in the others. The mechanics and a worked comparison are in [Standard Deduction or Itemize: Bunching](./individual-compliance-and-tax-planning.md#standard-deduction-or-itemize-bunching).
 
@@ -111,7 +115,7 @@ The reverse holds for **loss property**: sell it, deduct the loss, and give the 
 
 ---
 
-## Investments: Losses, Gains, and the NIIT
+## Investments: Losses, Gains, and the NIIT {/* #investments-losses-gains-and-the-niit */}
 
 **Harvesting losses** means selling investments worth less than their basis to offset gains already realized. Losses offset gains first, then up to \$3,000 of ordinary income, and the rest carries forward (see [The \$3,000 Loss Limit and Carryforwards](../../reg/property-transactions/gains-and-losses.md#the-3000-loss-limit-and-carryforwards)). A harvested loss is worth the most against short-term gains and against long-term gains taxed at 15% or 20% plus the NIIT, and nothing against a gain that would have been taxed at 0%. It also lowers the basis of the replacement investment, so some of the saving can come back later. The **wash sale rule** disallows the loss if the client buys substantially identical securities within 30 days before or after the sale, including purchases in the client's IRA or by the client's spouse (see [Wash Sales](../../reg/property-transactions/gains-and-losses.md#wash-sales)). The usual fix is to buy a similar but not identical fund, or to wait 31 days.
 
@@ -121,7 +125,7 @@ The **net investment income tax** is 3.8% of the lesser of net investment income
 
 ---
 
-## Retirement and Health Accounts
+## Retirement and Health Accounts {/* #retirement-and-health-accounts */}
 
 These are the most reliable year-end tools, but each has its own deadline:
 
@@ -144,7 +148,7 @@ A **Roth conversion** belongs in a low-income year, such as the years between re
 
 ---
 
-## Paying Enough During the Year
+## Paying Enough During the Year {/* #paying-enough-during-the-year */}
 
 To avoid the underpayment penalty, a client must pay through withholding and estimates the **lesser of** 90% of this year's tax or 100% of last year's tax (110% if last year's AGI exceeded \$150,000), in four equal installments. The rules are in [Estimated Tax Payments](./individual-compliance-and-tax-planning.md#estimated-tax-payments) and [Estimated Tax and the Underpayment Penalty](../../reg/taxation-of-individuals/other-individual-taxes.md#estimated-tax-and-the-underpayment-penalty).
 
@@ -152,11 +156,11 @@ Three points matter at year end. A planning move that cuts this year's tax also 
 
 ---
 
-## Case: Planning for the Bruins
+## Case: Planning for the Bruins {/* #case-planning-for-the-bruins */}
 
 On December 3, 2026, Honeycomb & Hollow LLP, the Bruins' CPA firm, reviews Drew and Kelly Bruin's 2026 projection. The case uses 2026 amounts from Rev. Proc. 2025-32 as changed by OBBBA, and 2027 amounts from Rev. Proc. 2026-35, because some options move income into 2027. A script computed every amount.
 
-### The Facts
+### The Facts {/* #the-facts */}
 
 Drew, 64, retires from Polar Inc. on December 31, 2026, and turns 65 and enrolls in Medicare in 2027. Kelly, 58, owns Den Cabinetry, a cash-method sole proprietorship that designs and installs cabinets (not a specified service business). They file jointly and have no dependents.
 
@@ -176,7 +180,7 @@ Drew's \$160,000 salary is reduced by \$24,500 of pretax 401(k) deferrals and \$
 
 The Bruins also own Grizzly Inc. shares worth \$24,000 (basis \$6,000, held nine years) and a bond fund worth \$60,000 (basis \$80,000, held three years). Their 2025 tax was \$38,000 on AGI of \$231,000. Drew's 2026 federal withholding will total \$20,000, and Kelly paid estimates of \$5,000 each in April, June, and September.
 
-### The Baseline Projection
+### The Baseline Projection {/* #the-baseline-projection */}
 
 | Line | 2026 | 2027 |
 |---|---:|---:|
@@ -197,13 +201,13 @@ The Bruins also own Grizzly Inc. shares worth \$24,000 (basis \$6,000, held nine
 
 In 2026 the Bruins itemize \$39,653: \$20,000 of state and local taxes (under the \$40,400 cap), \$9,000 of mortgage interest, and \$12,000 of gifts less the 0.5% floor of \$1,347. In 2027 itemized deductions would be only \$34,775, so they take the \$34,900 standard deduction (\$33,200 plus \$1,700 because Drew is 65), the \$2,000 non-itemizer deduction, and Drew's \$6,000 senior deduction. The QBI deduction is 20% of the profit less the deductible part of self-employment tax. Neither year has AMT.
 
-### Where the Next Dollar Lands
+### Where the Next Dollar Lands {/* #where-the-next-dollar-lands */}
 
 In 2026, each extra \$1,000 of Kelly's profit adds about \$200 of income tax and NIIT. The bracket is 22%, but the QBI deduction and the deductible half of self-employment tax shrink the taxable part, and because the Bruins' MAGI exceeds \$250,000 by only \$19,435, less than their \$47,000 of investment income, any added income raises the NIIT. In 2027, the same \$1,000 adds only \$89, at 12%. Self-employment tax adds \$141 in either year, because Kelly stays below the Social Security wage base (\$184,500 for 2026, \$192,300 for 2027), so timing does not change it.
 
 Deferral can capture that gap, but only while the income stays in 2027's cheap territory: taxable income of \$83,448 sits below the end of the 12% bracket (\$104,050) and of the 0% capital gain band (\$102,100), and MAGI is below the \$150,000 point where Drew's senior deduction starts to shrink.
 
-### Comparing the Options
+### Comparing the Options {/* #comparing-the-options */}
 
 The team tested three options:
 
@@ -227,7 +231,7 @@ Tax below is regular tax, self-employment tax, and NIIT; the last row is the pla
 
 **Option C** saves \$7,238, again a little less than A plus B.
 
-### Refining the Plan
+### Refining the Plan {/* #refining-the-plan */}
 
 The deferral in B overshoots. Measured from the baseline, the first \$20,000 deferred saves \$3,998 of 2026 income tax and NIIT and adds \$1,882 in 2027, a net \$2,116. The second \$20,000 saves \$3,324 but adds \$3,425, a loss of \$101: it pushes 2027 taxable income past the 12% bracket and the 0% band, which moves the Bruins' \$8,000 of dividends to 15%, and it cuts further into Drew's senior deduction. So the team recommended A, the harvest, and a \$20,000 deferral: Kelly invoices half the work now and half on January 2. The plan's 2027 taxable income is \$101,129, just under both breakpoints, and the two-year saving is \$7,570.
 
@@ -241,7 +245,7 @@ Two smaller items complete the plan. Drew's HDHP covers him for all of 2026, his
 
 A 2026 conversion costs 22% plus the NIIT, since IRA income raises MAGI. In 2027 it is cheap only if the low-bracket room is still free, and the recommended deferral uses most of it; the room can be used only once. With several low-income years ahead before Drew's required minimum distributions, the team gave 2027's room to the one-time deferral and scheduled conversions for later years.
 
-### The Fourth-Quarter Estimate
+### The Fourth-Quarter Estimate {/* #the-fourth-quarter-estimate */}
 
 Under the baseline, the required annual payment is the lesser of 90% of the 2026 tax (\$42,971) or 110% of the 2025 tax (\$41,800), because 2025 AGI exceeded \$150,000. Each installment must be \$10,450. Drew's withholding counts as \$5,000 per quarter, so with Kelly's \$5,000 estimates the April, June, and September installments were each \$10,000, or \$450 short.
 
@@ -251,7 +255,7 @@ The recommended plan changes the answer. Its 2026 tax of \$35,227 makes the 90% 
 
 ---
 
-## Planning Checklist
+## Planning Checklist {/* #planning-checklist */}
 
 1. Build this year's projection from year-to-date data and known events, and flag each judgment item.
 2. Project next year at least roughly, with next year's brackets and scheduled law changes.
@@ -265,7 +269,7 @@ The recommended plan changes the answer. Its 2026 tax of \$35,227 makes the 90% 
 
 ---
 
-## Exam Tips and Common Traps
+## Exam Tips and Common Traps {/* #exam-tips-and-common-traps */}
 
 :::warning[Common Traps]
 
@@ -283,7 +287,7 @@ The recommended plan changes the answer. Its 2026 tax of \$35,227 makes the 90% 
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Point |
 |---|---|
@@ -298,7 +302,7 @@ The recommended plan changes the answer. Its 2026 tax of \$35,227 makes the 90% 
 
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 1. In 2026, a married couple filing jointly has MAGI of \$530,000, pays \$48,000 of state and local taxes, and has \$40,000 of other itemized deductions and \$30,000 of investment income. Their taxable income is in the 32% bracket. How much federal tax does \$5,000 of additional interest income add?
 

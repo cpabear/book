@@ -1,16 +1,20 @@
+---
+uid: bar-internally-developed-software
+---
+
 # Internally Developed Software
 
 Companies build software for two very different reasons: to run their own operations, or to sell to customers. GAAP treats the two cases differently. Internal-use software follows **ASC 350-40**, which starts capitalizing costs once a project moves past the planning stage. Software to be sold follows **ASC 985-20**, which treats nearly everything as research and development until the product is technologically feasible. This chapter works through each model in turn (what to capitalize, when to start and stop, how to amortize, and how to test for impairment) and ends with a side-by-side summary. The 2027 BAR blueprint (Area II, Group B) asks you to recall the capitalization criteria for both kinds of software and to calculate the capitalized cost and the related amortization.
 
 ---
 
-## Part 1: Software for Internal Use (ASC 350-40)
+## Part 1: Software for Internal Use (ASC 350-40) {/* #part-1-software-for-internal-use-asc-350-40 */}
 
-### Scope
+### Scope {/* #scope */}
 
 ASC 350-40 applies when software is developed or obtained **solely to meet the entity's internal needs** and there is **no substantive plan** to market it externally. Typical examples are an ERP system, an internal accounting platform, and a company intranet. If a plan to sell the software exists, the project falls under ASC 985-20 instead. Software bought from a vendor, and the implementation costs of a cloud computing arrangement, also follow ASC 350-40; FAR covers both in [Intangible Assets](../../far/assets/intangible-assets.md#cloud-computing-arrangements).
 
-### The Three Stages
+### The Three Stages {/* #the-three-stages */}
 
 An internal-use project moves through three stages, and the stage in which a cost is incurred decides whether it is expensed or capitalized. The logic is simple: until management has chosen a path and committed money to it, the project is still an idea, so its costs are expensed. Once the company is actually building the software, the costs create an asset. Once the software is running, the remaining costs keep it running and are expensed.
 
@@ -31,7 +35,7 @@ graph LR
 
 Capitalization **begins** when two things are true: the preliminary project stage is complete, and management with the relevant authority commits to funding the project and believes it is probable the project will be completed and the software will be used as intended. Capitalization **stops** when the software is substantially complete and ready for its intended use, which means all substantial testing is done.
 
-### Which Costs Are Capitalized
+### Which Costs Are Capitalized {/* #which-costs-are-capitalized */}
 
 Only three kinds of cost incurred during the application development stage are capitalized:
 
@@ -47,7 +51,7 @@ Several costs are expensed even when they are incurred during the application de
 
 :::
 
-### Example: Bear Co. Builds an ERP System
+### Example: Bear Co. Builds an ERP System {/* #example-bear-co-builds-an-erp-system */}
 
 Bear Co. incurs the following costs to develop a custom ERP system for its own use.
 
@@ -74,7 +78,7 @@ Dr. Software Development Expense[x] 140,000
 Cr. Cash[a] 820,000
 ```
 
-### Amortization
+### Amortization {/* #amortization */}
 
 Amortization begins when the software is ready for its intended use, whether or not it has actually been placed in service. Internal-use software is amortized on a **straight-line basis** over its estimated useful life, unless another systematic and rational basis better reflects how the software is used.
 
@@ -86,7 +90,7 @@ Dr. Amortization Expense[x] 136,000
 Cr. Accumulated Amortization (Software)[ca] 136,000
 ```
 
-### Impairment and Abandonment
+### Impairment and Abandonment {/* #impairment-and-abandonment */}
 
 Internal-use software is a finite-lived asset, so it is tested for impairment under the **ASC 360** model for long-lived assets held and used. The test runs only when events suggest the carrying amount may not be recoverable, for example when the software is no longer expected to provide substantive service or when its use changes significantly. It has two steps:
 
@@ -117,9 +121,9 @@ ASU 2025-06 (issued September 2025) removes the project stages from ASC 350-40. 
 
 ---
 
-## Part 2: Software to Be Sold, Leased, or Marketed (ASC 985-20)
+## Part 2: Software to Be Sold, Leased, or Marketed (ASC 985-20) {/* #part-2-software-to-be-sold-leased-or-marketed-asc-985-20 */}
 
-### Scope and Technological Feasibility
+### Scope and Technological Feasibility {/* #scope-and-technological-feasibility */}
 
 ASC 985-20 applies to software a company develops (or buys and modifies) with the intent to **sell, lease, or otherwise market** it. The central milestone is **technological feasibility**: the point at which the company has shown that the product can be built to meet its design specifications. All costs incurred to establish technological feasibility are research and development under ASC 730 and are expensed.
 
@@ -141,7 +145,7 @@ graph LR
 
 In practice, many companies reach technological feasibility only at the working-model stage, very close to release, so little is capitalized. On the exam, your job is to place each cost on the correct side of the two milestones.
 
-### Which Costs Are Capitalized
+### Which Costs Are Capitalized {/* #which-costs-are-capitalized-1 */}
 
 Between technological feasibility and general release, the costs of producing the **product masters** are capitalized. A product master is the completed version of the software, documentation, and training materials, ready for copying. Coding and testing done after technological feasibility are part of this cost.
 
@@ -151,7 +155,7 @@ Three kinds of cost are not capitalized as software:
 - Costs of **duplicating** the software, documentation, and training materials from the product masters, and of **physically packaging** the product, are inventory costs. They become cost of sales when the units are sold.
 - **Maintenance and customer support** after release are expensed.
 
-### Example: Bear Co. Develops Tax Software for Sale
+### Example: Bear Co. Develops Tax Software for Sale {/* #example-bear-co-develops-tax-software-for-sale */}
 
 Bear Co. develops a tax preparation product and incurs these costs:
 
@@ -176,7 +180,7 @@ Dr. Customer Support Expense[x] 50,000
 Cr. Cash[a] 715,000
 ```
 
-### Amortization
+### Amortization {/* #amortization-1 */}
 
 Amortization begins when the product is available for general release. Each year, amortization is the **greater of** two amounts:
 
@@ -208,7 +212,7 @@ Dr. Amortization Expense[x] 96,000
 Cr. Accumulated Amortization (Software)[ca] 96,000
 ```
 
-### Impairment: The Net Realizable Value Test
+### Impairment: The Net Realizable Value Test {/* #impairment-the-net-realizable-value-test */}
 
 At **each balance sheet date**, the company compares the unamortized capitalized cost with the product's **net realizable value (NRV)**: the estimated future gross revenue from the product, minus the estimated future costs of completing and disposing of it (including maintenance and customer support). Any excess of cost over NRV is written off. The reduced amount becomes the new cost basis and is not written back up later.
 
@@ -221,11 +225,11 @@ Cr. Capitalized Software Costs[a] 70,000
 
 ---
 
-## Presentation
+## Presentation {/* #presentation */}
 
 Capitalized internal-use software is reported with intangible assets or with property and equipment, and its amortization follows the function the software supports (for example, selling and administrative expense). Capitalized software to be sold is usually a separate noncurrent asset, and its amortization is charged to cost of sales or a similar expense. Impairment losses are reported in operating income, and costs incurred before technological feasibility are included in R&D expense.
 
-## Summary
+## Summary {/* #summary */}
 
 | Question | Internal use (ASC 350-40) | For sale (ASC 985-20) |
 | --- | --- | --- |

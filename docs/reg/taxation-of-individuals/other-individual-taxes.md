@@ -1,3 +1,7 @@
+---
+uid: reg-other-individual-taxes
+---
+
 # Other Individual Taxes
 
 The regular income tax is not the only tax on an individual return. Self-employed people owe self-employment tax, high earners can owe two Medicare surtaxes, a child's investment income can be taxed at the parent's rate, and almost everyone without enough withholding must make estimated payments during the year. The exam tests each of these separately, usually with a short computation.
@@ -6,7 +10,7 @@ This chapter covers them in that order: **self-employment tax**, the **additiona
 
 ---
 
-## Self-Employment Tax
+## Self-Employment Tax {/* #self-employment-tax */}
 
 **Self-employment (SE) tax** is the self-employed person's version of the Social Security and Medicare (FICA) taxes that an employer and employee split. Because there is no employer, the self-employed person pays both halves.
 
@@ -32,7 +36,7 @@ Tips and overtime are earnings like any other for these taxes. The income tax de
 
 ---
 
-## Additional Medicare Tax
+## Additional Medicare Tax {/* #additional-medicare-tax */}
 
 An **additional 0.9% Medicare tax** applies to wages and self-employment income above a threshold. The thresholds are fixed by statute and are not indexed, so they can be tested.
 
@@ -48,7 +52,7 @@ An employer must withhold the extra 0.9% on an employee's wages above \$200,000,
 
 ---
 
-## Net Investment Income Tax (NIIT)
+## Net Investment Income Tax (NIIT) {/* #net-investment-income-tax-niit */}
 
 The **net investment income tax** is a **3.8%** tax on the **lesser** of (1) net investment income or (2) modified AGI above a threshold. The thresholds are fixed by statute: \$250,000 for MFJ and a qualifying surviving spouse, \$125,000 for MFS, and \$200,000 for everyone else. They match the additional Medicare tax thresholds except for a qualifying surviving spouse, who uses \$200,000 for the Medicare tax but \$250,000 here.
 
@@ -64,7 +68,7 @@ A high-income taxpayer can owe all three taxes at once: regular income tax, the 
 
 ---
 
-## Kiddie Tax
+## Kiddie Tax {/* #kiddie-tax */}
 
 The **kiddie tax** keeps parents from shifting investment income to a child in a lower bracket. A child's **net unearned income** above a threshold is taxed at the **parent's** marginal rate.
 
@@ -88,7 +92,7 @@ A dependent child's standard deduction is the greater of the base amount or earn
 
 ---
 
-## Estimated Tax and the Underpayment Penalty
+## Estimated Tax and the Underpayment Penalty {/* #estimated-tax-and-the-underpayment-penalty */}
 
 A taxpayer whose withholding does not cover his or her tax, typically a self-employed person or an investor, must make **quarterly estimated tax payments**.
 
@@ -99,7 +103,7 @@ A taxpayer whose withholding does not cover his or her tax, typically a self-emp
 | 3rd | June 1 to August 31 | September 15 |
 | 4th | September 1 to December 31 | January 15 of the next year |
 
-### When the Penalty Applies
+### When the Penalty Applies {/* #when-the-penalty-applies */}
 
 No penalty applies if the tax owed after withholding and refundable credits is **less than \$1,000**. Otherwise, the taxpayer avoids the penalty by paying, through withholding and timely estimates, at least the **lesser** of:
 

@@ -1,3 +1,7 @@
+---
+uid: isc-nist-cis-and-cobit
+---
+
 # NIST, CIS, and COBIT Frameworks
 
 Laws such as HIPAA and the GDPR say what an organization must protect, but they say little about how to organize the work. That is the job of frameworks: published structures that an organization adopts to decide what its security and privacy program should achieve, which controls to put in place, and how its board and management should govern technology. Most are voluntary, yet they are everywhere in practice. A CISO's report to the board, a company's security policies, and the control lists that auditors test all tend to speak their language, so a CPA who advises on or tests a security program needs to recognize them.
@@ -14,7 +18,7 @@ The chapter takes the three NIST publications first: the Cybersecurity Framework
 
 ---
 
-## NIST Cybersecurity Framework (CSF)
+## NIST Cybersecurity Framework (CSF) {/* #nist-cybersecurity-framework-csf */}
 
 The **NIST Cybersecurity Framework (CSF)**, published by the National Institute of Standards and Technology, is a voluntary, risk-based framework for managing cybersecurity risk. The current version, **CSF 2.0**, was released in February 2024. It broadened the framework's audience from critical infrastructure to organizations of every size and sector, and it added a sixth function, Govern. The framework has three parts:
 
@@ -24,7 +28,7 @@ The **NIST Cybersecurity Framework (CSF)**, published by the National Institute 
 | **CSF Tiers** | Four levels describing how rigorous an organization's cybersecurity risk governance and management practices are |
 | **CSF Organizational Profiles** | Descriptions of an organization's current or target cybersecurity posture in terms of Core outcomes |
 
-### The Core: Six Functions
+### The Core: Six Functions {/* #the-core-six-functions */}
 
 | Function | Outcome | Example Categories |
 |---|---|---|
@@ -43,7 +47,7 @@ The functions are meant to operate at the same time and continuously, not in seq
 
 :::
 
-### Tiers
+### Tiers {/* #tiers */}
 
 | Tier | Name | Characteristics |
 |---|---|---|
@@ -54,13 +58,13 @@ The functions are meant to operate at the same time and continuously, not in seq
 
 Tiers describe the maturity of the organization's approach, not a score to maximize; an organization picks the Tier that fits its risks and resources.
 
-### Organizational Profiles
+### Organizational Profiles {/* #organizational-profiles */}
 
 A **Current Profile** describes the Core outcomes an organization is achieving now. A **Target Profile** describes the outcomes it wants to achieve. The gap between them becomes the action plan. CSF 2.0 also describes **Community Profiles**, shared baselines that a sector or other group develops for organizations with similar needs.
 
 ---
 
-## NIST Privacy Framework
+## NIST Privacy Framework {/* #nist-privacy-framework */}
 
 The **NIST Privacy Framework** is a voluntary tool for managing privacy risk as part of enterprise risk management. Version 1.0, issued in January 2020, is the current final version; a draft version 1.1 released for comment in April 2025 is not final.
 
@@ -88,7 +92,7 @@ Protect-P covers the security safeguards that protect privacy. For detecting, re
 
 ---
 
-## NIST SP 800-53
+## NIST SP 800-53 {/* #nist-sp-800-53 */}
 
 **NIST Special Publication 800-53, Revision 5**, *Security and Privacy Controls for Information Systems and Organizations*, is a catalog of security and privacy controls. The References limit the exam to its first two chapters, which explain the catalog's purpose, audience, and structure, so focus on those rather than on individual controls. (NIST has issued minor updates to the catalog itself since Rev. 5, most recently release 5.2.0 in August 2025, but those changes fall outside the tested chapters.)
 
@@ -100,7 +104,7 @@ Protect-P covers the security safeguards that protect privacy. For detecting, re
 
 **Organizational responsibilities.** Each organization decides which controls it needs. It manages risk through a defined process (NIST's Risk Management Framework, SP 800-37), selects and tailors controls to its systems and risk tolerance, implements them, assesses whether they work, and monitors them over time.
 
-### How the Catalog Is Organized
+### How the Catalog Is Organized {/* #how-the-catalog-is-organized */}
 
 The controls fall into **20 families**:
 
@@ -121,7 +125,7 @@ Each control has a base statement, optional **control enhancements** that streng
 
 ---
 
-## CIS Controls v8.1
+## CIS Controls v8.1 {/* #cis-controls-v81 */}
 
 The **CIS Controls**, published by the Center for Internet Security, are a prioritized set of security actions that defend against the most common attacks. Version 8.1, released in 2024, kept the 18 Controls of version 8 and added a **Govern** security function to align with NIST CSF 2.0. Each Control contains specific actions called safeguards. The References cover each Control's overview and its "Why is this Control critical?" explanation.
 
@@ -158,11 +162,11 @@ Each group builds on the one before it, so think of IG1 as essential hygiene, IG
 
 ---
 
-## COBIT 2019
+## COBIT 2019 {/* #cobit-2019 */}
 
 **COBIT 2019** is ISACA's framework for the governance and management of enterprise information and technology (I&T). The References cover *COBIT 2019 Framework: Introduction and Methodology*, Chapters 1 through 5. COBIT's starting point is that **governance** and **management** are different activities. Governance, usually the board's job, **evaluates** stakeholder needs, **directs** the enterprise by setting priorities, and **monitors** performance. Management **plans, builds, runs, and monitors** activities in line with that direction. COBIT organizes its 40 governance and management objectives into five domains on that basis: Evaluate, Direct and Monitor (EDM) for governance, and Align, Plan and Organize (APO); Build, Acquire and Implement (BAI); Deliver, Service and Support (DSS); and Monitor, Evaluate and Assess (MEA) for management.
 
-### Governance System Principles (Six)
+### Governance System Principles (Six) {/* #governance-system-principles-six */}
 
 | # | Principle | Meaning |
 |---|---|---|
@@ -173,7 +177,7 @@ Each group builds on the one before it, so think of IG1 as essential hygiene, IG
 | 5 | **Tailored to enterprise needs** | The system is customized to the enterprise using design factors |
 | 6 | **End-to-end governance system** | The system covers all of the enterprise's technology and information, not just the IT function |
 
-### Governance Framework Principles (Three)
+### Governance Framework Principles (Three) {/* #governance-framework-principles-three */}
 
 These describe the COBIT framework itself, rather than the governance system an enterprise builds with it:
 
@@ -183,7 +187,7 @@ These describe the COBIT framework itself, rather than the governance system an 
 | 2 | **Open and flexible** | The framework can take in new content and adapt to new issues |
 | 3 | **Aligned to major standards** | The framework aligns with related standards, frameworks, and regulations |
 
-### Components of a Governance System (Seven)
+### Components of a Governance System (Seven) {/* #components-of-a-governance-system-seven */}
 
 | Component | Description |
 |---|---|
@@ -205,7 +209,7 @@ ISACA released COBIT 7 in November 2026. The 2027 Blueprint still cites COBIT 20
 
 ---
 
-## How the Frameworks Fit Together
+## How the Frameworks Fit Together {/* #how-the-frameworks-fit-together */}
 
 The five frameworks do not compete. Each answers a different question, and many organizations use several at once. It helps to sort them by level. **COBIT 2019** works at the level of enterprise **governance**: how the board and management govern and manage information and technology as a whole, of which cybersecurity is one part. The **NIST CSF** works at the level of **outcomes**: it describes what a cybersecurity program should achieve, and the **Privacy Framework** does the same for privacy, but neither says exactly which controls to use. **SP 800-53** and the **CIS Controls** work at the level of **controls**: they supply the specific safeguards that produce those outcomes, SP 800-53 as a comprehensive catalog to select from and the CIS Controls as a short, prioritized list.
 
@@ -223,7 +227,7 @@ The frameworks are built to connect. The CSF calls its links to other documents 
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Source | Key Takeaway |
 |---|---|
@@ -236,7 +240,7 @@ The frameworks are built to connect. The CSF calls its links to other documents 
 
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 1. **Polar Inc.** has completed a Current Profile under the NIST CSF, and its CISO recommends building a Target Profile. A board member asks how a Profile differs from a Tier. How should the CISO answer?
 

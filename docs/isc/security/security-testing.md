@@ -1,3 +1,7 @@
+---
+uid: isc-security-testing
+---
+
 # Security Testing
 
 A security policy on paper proves little. The question for a CPA is whether the controls it describes are suitably designed and actually work. **Security testing**, in the blueprint's sense, is the work a CPA does to answer that question: understanding how an entity builds security awareness, walking through its security procedures, documenting what testing finds, and detecting deficiencies against the Trust Services Criteria in a SOC 2® engagement.
@@ -6,11 +10,11 @@ This chapter takes those tasks in turn: evaluating a security awareness training
 
 ---
 
-## Security Awareness Training Programs
+## Security Awareness Training Programs {/* #security-awareness-training-programs */}
 
 People are the target of most social engineering attacks, so a **security awareness training program** is one of the main ways an entity reduces human risk. It teaches personnel about threats, explains the entity's policies, and models the behavior expected of them. In SOC 2® terms, it is part of how the entity communicates information to support internal control.
 
-### What an Effective Program Includes
+### What an Effective Program Includes {/* #what-an-effective-program-includes */}
 
 | Element | Description |
 |---|---|
@@ -22,7 +26,7 @@ People are the target of most social engineering attacks, so a **security awaren
 | **Phishing simulations** | Fake phishing emails that test whether people recognize and report them |
 | **Metrics** | Completion rates, simulation click rates, reporting rates, and trends over time |
 
-### Procedures to Understand and Evaluate the Program
+### Procedures to Understand and Evaluate the Program {/* #procedures-to-understand-and-evaluate-the-program */}
 
 To understand how the entity communicates security knowledge, and whether the program works, the CPA can:
 
@@ -32,7 +36,7 @@ To understand how the entity communicates security knowledge, and whether the pr
 4. **Interview personnel** to gauge what they actually know.
 5. **Observe behavior**, such as locked screens, badge use, and clean desks, to see whether practice matches training.
 
-### Common Deficiencies
+### Common Deficiencies {/* #common-deficiencies */}
 
 | Deficiency | Why It Matters |
 |---|---|
@@ -46,7 +50,7 @@ To understand how the entity communicates security knowledge, and whether the pr
 
 ---
 
-## Security Assessment Reports
+## Security Assessment Reports {/* #security-assessment-reports */}
 
 A **security assessment report** documents the issues, findings, and recommendations that come out of testing security controls. The blueprint asks you to provide input into one, so know its structure and how to write up a finding.
 
@@ -74,7 +78,7 @@ Organizations rate severity with their own scales. A typical scheme rates a find
 
 ---
 
-## Walkthroughs of IT Security Procedures
+## Walkthroughs of IT Security Procedures {/* #walkthroughs-of-it-security-procedures */}
 
 A **walkthrough** follows a procedure from start to finish to see how the entity actually performs it, then compares what was observed with what the documented policy requires. The steps are:
 
@@ -107,7 +111,7 @@ A walkthrough shows how a procedure works and whether a control has been impleme
 
 ---
 
-## Using Vulnerability Scans and Penetration Tests
+## Using Vulnerability Scans and Penetration Tests {/* #using-vulnerability-scans-and-penetration-tests */}
 
 The entity's own technical testing is evidence too. As the [Mitigation](./mitigation.md) chapter explains, a **vulnerability scan** is an automated, frequent check for known weaknesses, and a **penetration test** is a periodic attempt by skilled testers to exploit weaknesses the way a real attacker would. Penetration tests are described by how much the testers know at the start:
 
@@ -123,7 +127,7 @@ The Trust Services Criteria point to both kinds of testing. A point of focus for
 
 ---
 
-## Evaluating Security Controls in a SOC 2® Engagement
+## Evaluating Security Controls in a SOC 2® Engagement {/* #evaluating-security-controls-in-a-soc-2-engagement */}
 
 In a SOC 2® engagement, the service auditor evaluates whether the service organization's controls achieve its **service commitments and system requirements** related to security, using the **Trust Services Criteria**. The criteria for security are the **common criteria**, numbered CC1 through CC9, which apply in every SOC 2® engagement whatever other categories are included.
 
@@ -141,13 +145,13 @@ In a SOC 2® engagement, the service auditor evaluates whether the service organ
 
 CC1 through CC5 restate COSO's 17 internal control principles. CC6 through CC9 are **supplemental criteria** that add security-specific detail; the [Planning and Performing SOC Engagements](../soc-engagements/planning-and-performing-soc-engagements.md) chapter explains this structure.
 
-### Design Deficiencies and Operating Deviations
+### Design Deficiencies and Operating Deviations {/* #design-deficiencies-and-operating-deviations */}
 
 Each finding against these criteria is either a **design deficiency**, where a needed control is missing or would not meet the criterion even if performed perfectly (a password policy that allows 4-character passwords, or no test environment, so changes reach production untested under CC8.1), or an **operating deviation**, where a suitably designed control was not performed as designed during the period (a quarterly access review skipped during staff turnover, or a monitoring tool left offline for three weeks under CC7.2). [Evaluating SOC 2® Controls](../soc-engagements/evaluating-soc-2-controls.md) explains how to tell them apart, how a deviation is investigated, and how the result reaches the report, and its [security case](../soc-engagements/evaluating-soc-2-controls.md#case-3-security) follows late removals of access under CC6.2 from the sample to a qualified opinion.
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Takeaway |
 |---|---|
@@ -159,7 +163,7 @@ Each finding against these criteria is either a **design deficiency**, where a n
 
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 1. **Kingfisher Industries** runs quarterly phishing simulations. For a year, the click rate has stayed at 22%, even though employees who click must complete extra training. Management asks the CPA to evaluate the program. What should the CPA look into, and what might the CPA recommend?
 

@@ -1,3 +1,7 @@
+---
+uid: isc-data-management
+---
+
 # Data Management
 
 Almost every audit procedure and management decision now starts with a data set: a trial balance exported from the ledger, a list of journal entries pulled with a query, or sales figures combined from three regional systems. If the extraction misses records, or the query filters out the wrong ones, every conclusion built on that data inherits the error. That is why the ISC exam asks CPAs to understand how data is extracted, stored, structured, queried, and combined.
@@ -6,7 +10,7 @@ This chapter follows data through its life: how it is extracted, where it is sto
 
 ---
 
-## Data Extraction Methods and Techniques
+## Data Extraction Methods and Techniques {/* #data-extraction-methods-and-techniques */}
 
 **Data extraction** is retrieving data from one or more sources for analysis, reporting, or loading into another system. CPAs meet it in audit data analytics, financial reporting, and system migrations.
 
@@ -23,7 +27,7 @@ Extractions also differ in how much they pull each time. A **full extraction** c
 
 ---
 
-## Data Storage Types
+## Data Storage Types {/* #data-storage-types */}
 
 Organizations store data differently depending on what they need to do with it:
 
@@ -48,7 +52,7 @@ The key contrast is when structure is imposed. A warehouse applies structure bef
 
 ---
 
-## Database Schemas
+## Database Schemas {/* #database-schemas */}
 
 A **database schema** is the logical design of a database: which tables exist and how they relate. Data warehouses commonly use one of two designs, both built around a **fact table** that holds the measurements (sales amounts, quantities) and **dimension tables** that describe them (date, product, customer, store).
 
@@ -73,7 +77,7 @@ In a **snowflake schema**, the dimension tables are themselves normalized into s
 
 ---
 
-## The Data Life Cycle
+## The Data Life Cycle {/* #the-data-life-cycle */}
 
 The blueprint defines the **data life cycle** as the span of the use of information, from creation, through active use and storage, to final disposition. Each stage needs its own controls:
 
@@ -91,13 +95,13 @@ Disposition is the stage most often neglected. Deleting a file usually removes o
 
 ---
 
-## Relational Database Structure
+## Relational Database Structure {/* #relational-database-structure */}
 
 A **relational database** stores data in **tables** of records (rows) and fields (columns), linked through **primary and foreign keys**. The blueprint asks you to examine a database's structure to see whether it applies data integrity rules (entity, referential, and domain integrity, enforced by constraints), uses a data dictionary that agrees with the schema and the data, and normalizes its data so that each fact is stored in one place. The [Relational Databases](./relational-databases.md) chapter teaches all three on a sample Bear Co. database, then works through the examination of a purchasing database with six planted problems.
 
 ---
 
-## Structured Query Language (SQL)
+## Structured Query Language (SQL) {/* #structured-query-language-sql */}
 
 **Structured Query Language (SQL)** is the standard language for working with relational databases, and the usual way data is extracted from them. A query names the columns to return (`SELECT`), the tables to read (`FROM`, with `JOIN` to combine tables), the rows to keep (`WHERE`), how to group and total them (`GROUP BY` and `HAVING`, with aggregate functions such as `SUM` and `COUNT`), and how to sort the result (`ORDER BY`). String functions such as `UPPER` and `TRIM` clean text so values can be compared.
 
@@ -105,7 +109,7 @@ The blueprint asks you to examine a standard query and decide whether the data i
 
 ---
 
-## Data Integration
+## Data Integration {/* #data-integration */}
 
 **Data integration** combines data from different sources into one consistent view for analysis and decisions. The blueprint asks you to integrate data from different sources to support financial and operational analysis. The work is mostly about resolving differences:
 
@@ -123,13 +127,13 @@ Integration can be done by **ETL** into a central repository (the most common ap
 
 ---
 
-## Business Process Models
+## Business Process Models {/* #business-process-models */}
 
 A **business process model** is a diagram of the steps, decisions, documents, data, and people in a process. The blueprint names three notations: flowcharts, which show the sequence of steps and decisions; data flow diagrams (DFDs), which show how data moves among sources, processes, and data stores; and diagrams in Business Process Model and Notation (BPMN), which show the work of each role in its own lane. It asks you to investigate a model for improvements, such as redundant or re-keyed steps, missing controls, bottlenecks, and duties that should be separated. The [Business Process Models](./business-process-models.md) chapter explains each notation, gives a checklist for reading a model, and works a purchase-to-pay case from the documented process through a walkthrough to an improved design.
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Takeaway |
 |---|---|
@@ -144,7 +148,7 @@ A **business process model** is a diagram of the steps, decisions, documents, da
 
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 1. **Bear Co.** loads its data warehouse nightly from its ERP system through an ETL process. The finance team finds the same customer listed twice under slightly different names ("Bear Co." and "Bear Company"). At which ETL step should this be fixed?
 

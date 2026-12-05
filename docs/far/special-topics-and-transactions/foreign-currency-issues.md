@@ -1,8 +1,12 @@
+---
+uid: far-foreign-currency-issues
+---
+
 # Foreign Currency Issues
 
 When a U.S. company sells to a customer in London and agrees to be paid in pounds, the dollar value of its receivable changes every time the exchange rate moves. Accounting Standards Codification (ASC) 830, _Foreign Currency Matters_, says how to record those changes. FAR tests **foreign currency transactions**: recording them at the spot rate, adjusting receivables and payables at the balance sheet date, and computing the transaction gain or loss reported in net income. Two related topics, converting a foreign subsidiary's financial statements into dollars and hedging with forward contracts, are tested in BAR. This chapter covers transactions in full and closes with a short preview of the BAR material.
 
-## What Counts as a Foreign Currency Transaction
+## What Counts as a Foreign Currency Transaction {/* #what-counts-as-a-foreign-currency-transaction */}
 
 Every entity has a **functional currency**, the currency of the primary economic environment in which it operates. For a U.S. company, that is usually the U.S. dollar (USD). A **foreign currency transaction** is a transaction **denominated** (to be settled) in a currency other than the functional currency, such as a sale invoiced in pounds or a purchase payable in yen. What matters is the currency of settlement, not where the customer is: a sale to a British customer invoiced in dollars is not a foreign currency transaction for a U.S. company, because its receivable is fixed in dollars and the customer bears the exchange risk.
 
@@ -16,9 +20,9 @@ Nonmonetary items, such as inventory or equipment bought with foreign currency, 
 
 ---
 
-## A Foreign Currency Receivable
+## A Foreign Currency Receivable {/* #a-foreign-currency-receivable */}
 
-### Transaction Date
+### Transaction Date {/* #transaction-date */}
 
 On November 1, Bear Co. sells merchandise to a customer in the United Kingdom for £100,000 when the spot rate is \$1.30/£:
 
@@ -34,7 +38,7 @@ Dr. Accounts receivable[a]    130,000
 
 The sale is recorded once, at \$130,000. Later rate changes affect the receivable, never the revenue.
 
-### Balance Sheet Date
+### Balance Sheet Date {/* #balance-sheet-date */}
 
 On December 31, the spot rate is \$1.35/£. The pound has **strengthened**, so the receivable is worth more dollars:
 
@@ -48,7 +52,7 @@ Dr. Accounts receivable[a]      5,000
     Cr. Foreign currency gain[g]        5,000
 ```
 
-### Settlement Date
+### Settlement Date {/* #settlement-date */}
 
 On February 1, Bear Co. collects the £100,000 when the spot rate is \$1.28/£. The receivable was carried at \$135,000, and the cash received is only \$128,000:
 
@@ -67,7 +71,7 @@ Over the life of the transaction, Bear Co. recognized a \$5,000 gain in the firs
 
 ---
 
-## A Foreign Currency Payable
+## A Foreign Currency Payable {/* #a-foreign-currency-payable */}
 
 A payable works the same way, but the direction of the gain or loss reverses. On December 1, Bear Co. buys inventory from a supplier in Japan for ¥10,000,000, payable in 60 days, when the spot rate is \$0.0070/¥:
 
@@ -98,7 +102,7 @@ The inventory stays at its original \$70,000 cost throughout.
 
 ---
 
-## Summary of Exchange Rate Effects
+## Summary of Exchange Rate Effects {/* #summary-of-exchange-rate-effects */}
 
 | Situation | Foreign Currency Strengthens | Foreign Currency Weakens |
 | --------- | ---------------------------- | ------------------------ |
@@ -115,7 +119,7 @@ Foreign currency **transaction** gains and losses are reported in **net income**
 
 ---
 
-## Looking Ahead to BAR: Hedging and Translation
+## Looking Ahead to BAR: Hedging and Translation {/* #looking-ahead-to-bar-hedging-and-translation */}
 
 **Forward contracts.** A company can lock in a future exchange rate with a **forward contract** to buy or sell foreign currency. The contract is a derivative, recorded on the balance sheet at fair value, and its gains and losses largely offset the transaction gains and losses on the hedged receivable or payable. Hedge accounting is covered in the BAR [Derivatives and Hedge Accounting](../../bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting.md) chapter.
 

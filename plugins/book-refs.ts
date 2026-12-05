@@ -1,0 +1,351 @@
+import { createHash } from "node:crypto";
+import { appendFileSync, existsSync, readFileSync, writeFileSync } from "node:fs";
+import path from "node:path";
+import type { LoadContext, Plugin } from "@docusaurus/types";
+
+// Stable references for the test bank.
+//
+// Every chapter has a `uid` in its front matter, and every heading has an
+// explicit ID written as an MDX comment at the end of the line:
+//
+//   ## Lower of Cost and Net Realizable Value {/* #lower-of-cost-and-net-realizable-value */}
+//
+// (The v4 future flag turns off the older `{#id}` syntax.) Neither ever
+// changes, so a test bank question can point to
+// `far-inventory#lower-of-cost-and-net-realizable-value` and keep working when
+// the page is renamed, moved to another part, or its heading is reworded.
+//
+// This plugin checks those IDs while the site loads (a build fails on a
+// problem; the dev server warns) and, after a build, writes:
+//
+// - `refs.json`: every page and section with its exam section, part, title,
+//   current URL, and a hash of its text, plus the book version and the map of
+//   retired IDs. The test bank validates its references against this file,
+//   shows breadcrumbs and links from it, and flags questions for review when
+//   a section's hash changes.
+// - `/ref/<uid>` redirects in `_redirects`, so a link such as
+//   `/ref/far-inventory#lower-of-cost-and-net-realizable-value` always reaches
+//   the page's current URL. Browsers keep the `#section` through a redirect.
+//
+// Retired IDs (a page or section that was removed, merged, or split) map to
+// their replacement in `retired-refs.json` at the repository root.
+
+const RETIRED_FILE = "retired-refs.json";
+const UID_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+
+type SidebarItem = {
+  type: string;
+  id?: string;
+  label?: string;
+  items?: SidebarItem[];
+};
+
+type Doc = {
+  id: string;
+  title: string;
+  source: string;
+  permalink: string;
+  sidebar?: string;
+  lastUpdatedAt?: number | null;
+  frontMatter: Record<string, unknown>;
+};
+
+type DocsContent = {
+  loadedVersions: { docs: Doc[]; sidebars: Record<string, SidebarItem[]> }[];
+};
+
+export type SectionRef = {
+  title: string;
+  level: number;
+  parent: string | null;
+  hash: string;
+};
+
+export type PageRef = {
+  exam: string;
+  part: string | null;
+  title: string;
+  url: string;
+  updated: string | null;
+  hash: string;
+  sections: Record<string, SectionRef>;
+};
+
+export type Refs = {
+  site: string;
+  version: unknown;
+  pages: Record<string, PageRef>;
+  retired: Record<string, string>;
+};
+
+type Heading = {
+  level: number;
+  title: string;
+  id: string | null;
+  line: number;
+};
+
+function hash(text: string): string {
+  const normalized = text
+    .split("\n")
+    .map((line) => line.trimEnd())
+    .join("\n")
+    .replace(/\n{3,}/g, "\n\n")
+    .trim();
+  return createHash("sha256").update(normalized).digest("hex").slice(0, 12);
+}
+
+/** Removes front matter and returns the body's lines. */
+function bodyLines(source: string): string[] {
+  const text = source.replace(/\r\n/g, "\n");
+  const match = /^---\n[\s\S]*?\n---\n/.exec(text);
+  return (match ? text.slice(match[0].length) : text).split("\n");
+}
+
+/** Markdown headings outside fenced code blocks. */
+function parseHeadings(lines: string[]): Heading[] {
+  const headings: Heading[] = [];
+  let fence: string | null = null;
+  lines.forEach((line, index) => {
+    const fenceMatch = /^\s{0,3}(`{3,}|~{3,})/.exec(line);
+    if (fenceMatch) {
+      const marker = fenceMatch[1];
+      if (fence === null) fence = marker;
+      else if (marker[0] === fence[0] && marker.length >= fence.length) {
+        fence = null;
+      }
+      return;
+    }
+    if (fence !== null) return;
+    const match = /^(#{1,6})\s+(.*?)\s*$/.exec(line);
+    if (!match) return;
+    const idMatch = /\s*\{\/\*\s*#(\S+)\s*\*\/\}$/.exec(match[2]);
+    const raw = idMatch ? match[2].slice(0, idMatch.index) : match[2];
+    headings.push({
+      level: match[1].length,
+      title: plainText(raw),
+      id: idMatch ? idMatch[1] : null,
+      line: index,
+    });
+  });
+  return headings;
+}
+
+function plainText(markdown: string): string {
+  return markdown
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, "$1")
+    .replace(/<[^>]+>/g, "")
+    .replace(/(\*\*|__|`)/g, "")
+    .replace(/\\([\\$*_`#[\]])/g, "$1")
+    .trim();
+}
+
+/** MDX partials a page imports, by component name. */
+function readPartials(lines: string[], file: string): Map<string, string> {
+  const partials = new Map<string, string>();
+  for (const line of lines) {
+    const match =
+      /^import\s+(\w+)\s+from\s+["'](\.{1,2}\/[^"']+\.mdx?)["'];?\s*$/.exec(
+        line,
+      );
+    if (!match) continue;
+    const partialPath = path.resolve(path.dirname(file), match[2]);
+    if (existsSync(partialPath)) {
+      partials.set(match[1], readFileSync(partialPath, "utf8"));
+    }
+  }
+  return partials;
+}
+
+/** A section's text, with the text of any partial it renders. */
+function withPartials(text: string, partials: Map<string, string>): string {
+  let result = text;
+  for (const [name, content] of partials) {
+    if (new RegExp(`<${name}[\\s/>]`).test(text)) result += `\n${content}`;
+  }
+  return result;
+}
+
+/** Top-level category label for each doc ID in a sidebar. */
+function partsByDoc(sidebars: Record<string, SidebarItem[]>): Map<string, string> {
+  const parts = new Map<string, string>();
+  const visit = (items: SidebarItem[], part: string | null) => {
+    for (const item of items) {
+      if (item.type === "category") {
+        visit(item.items ?? [], part ?? item.label ?? null);
+      } else if (item.type === "doc" && item.id && part) {
+        parts.set(item.id, part);
+      }
+    }
+  };
+  for (const items of Object.values(sidebars)) visit(items, null);
+  return parts;
+}
+
+function examOf(doc: Doc): string {
+  const name = doc.sidebar?.replace(/Sidebar$/, "") ?? doc.id.split("/")[0];
+  return name.toUpperCase();
+}
+
+function readRetired(siteDir: string, errors: string[]): Record<string, string> {
+  const file = path.join(siteDir, RETIRED_FILE);
+  if (!existsSync(file)) return {};
+  try {
+    return JSON.parse(readFileSync(file, "utf8")) as Record<string, string>;
+  } catch (error) {
+    errors.push(`${RETIRED_FILE} is not valid JSON: ${String(error)}`);
+    return {};
+  }
+}
+
+export function collectRefs(context: LoadContext, content: DocsContent) {
+  const { siteDir, siteConfig } = context;
+  const errors: string[] = [];
+  const pages: Record<string, PageRef> = {};
+  const uidFiles = new Map<string, string>();
+  const version = content.loadedVersions[0];
+  const parts = partsByDoc(version.sidebars);
+
+  for (const doc of version.docs) {
+    const file = path.join(siteDir, doc.source.replace(/^@site\//, ""));
+    const relative = path.relative(siteDir, file);
+    const uid = doc.frontMatter.uid;
+    if (typeof uid !== "string" || !UID_PATTERN.test(uid)) {
+      errors.push(
+        `${relative}: add a "uid" to the front matter (lowercase words joined by hyphens, such as far-inventory).`,
+      );
+      continue;
+    }
+    if (uidFiles.has(uid)) {
+      errors.push(
+        `${relative}: uid "${uid}" is already used by ${uidFiles.get(uid)}.`,
+      );
+      continue;
+    }
+    uidFiles.set(uid, relative);
+
+    const lines = bodyLines(readFileSync(file, "utf8"));
+    const partials = readPartials(lines, file);
+    const headings = parseHeadings(lines).filter((h) => h.level > 1);
+    const sections: Record<string, SectionRef> = {};
+    const stack: Heading[] = [];
+
+    headings.forEach((heading, index) => {
+      const where = `${relative}:${heading.line + 1}`;
+      if (heading.id === null) {
+        errors.push(
+          `${where}: heading "${heading.title}" has no ID. Run npm run write-heading-ids.`,
+        );
+        return;
+      }
+      if (sections[heading.id]) {
+        errors.push(`${where}: heading ID "${heading.id}" is used twice.`);
+        return;
+      }
+      const next = headings
+        .slice(index + 1)
+        .find((other) => other.level <= heading.level);
+      const text = lines
+        .slice(heading.line, next ? next.line : lines.length)
+        .join("\n");
+      while (stack.length && stack[stack.length - 1].level >= heading.level) {
+        stack.pop();
+      }
+      sections[heading.id] = {
+        title: heading.title,
+        level: heading.level,
+        parent: stack.length ? stack[stack.length - 1].id : null,
+        hash: hash(withPartials(text, partials)),
+      };
+      stack.push(heading);
+    });
+
+    pages[uid] = {
+      exam: examOf(doc),
+      part: parts.get(doc.id) ?? null,
+      title: doc.title,
+      url: doc.permalink,
+      updated: doc.lastUpdatedAt
+        ? new Date(doc.lastUpdatedAt).toISOString().slice(0, 10)
+        : null,
+      hash: hash([lines.join("\n"), ...partials.values()].join("\n")),
+      sections,
+    };
+  }
+
+  const retired = readRetired(siteDir, errors);
+  const isLive = (ref: string) => {
+    const [uid, section, extra] = ref.split("#");
+    if (extra !== undefined || !pages[uid]) return false;
+    return section === undefined || Boolean(pages[uid].sections[section]);
+  };
+  for (const [from, to] of Object.entries(retired)) {
+    if (isLive(from)) {
+      errors.push(
+        `${RETIRED_FILE}: "${from}" is retired but still exists in the book. Retired IDs are never reused.`,
+      );
+    }
+    if (typeof to !== "string" || !isLive(to)) {
+      errors.push(
+        `${RETIRED_FILE}: "${from}" maps to "${String(to)}", which is not a page or section in the book.`,
+      );
+    }
+  }
+
+  const refs: Refs = {
+    site: siteConfig.url,
+    version: siteConfig.customFields?.bookVersion ?? null,
+    pages,
+    retired,
+  };
+  return { refs, errors };
+}
+
+function redirects(refs: Refs): string {
+  const lines = [
+    "",
+    "# Permanent links for the test bank, generated by plugins/book-refs.ts:",
+    "# /ref/<uid> goes to the page's current URL.",
+  ];
+  for (const [uid, page] of Object.entries(refs.pages)) {
+    lines.push(`/ref/${uid} ${page.url} 302`);
+  }
+  for (const [from, to] of Object.entries(refs.retired)) {
+    if (from.includes("#")) continue;
+    const target = refs.pages[to.split("#")[0]];
+    if (target) lines.push(`/ref/${from} ${target.url} 302`);
+  }
+  return `${lines.join("\n")}\n`;
+}
+
+export default function bookRefs(context: LoadContext): Plugin {
+  let refs: Refs | null = null;
+  return {
+    name: "book-refs",
+
+    allContentLoaded({ allContent }) {
+      const content = allContent["docusaurus-plugin-content-docs"]?.default as
+        | DocsContent
+        | undefined;
+      if (!content) return;
+      const result = collectRefs(context, content);
+      refs = result.refs;
+      if (result.errors.length === 0) return;
+      const message = [
+        `Stable reference check found ${result.errors.length} problem(s). See "Stable references" in AGENTS.md.`,
+        ...result.errors.map((error) => `- ${error}`),
+      ].join("\n");
+      if (process.env.NODE_ENV === "production") throw new Error(message);
+      console.warn(`[book-refs] ${message}`);
+    },
+
+    postBuild({ outDir }) {
+      if (!refs) return;
+      writeFileSync(
+        path.join(outDir, "refs.json"),
+        `${JSON.stringify(refs, null, 2)}\n`,
+      );
+      appendFileSync(path.join(outDir, "_redirects"), redirects(refs));
+    },
+  };
+}

@@ -1,3 +1,7 @@
+---
+uid: bar-managerial-and-cost-accounting
+---
+
 # Managerial and Cost Accounting
 
 Financial accounting reports to outsiders under GAAP. Managerial and cost accounting serves the people inside the business: it measures what products, services, and activities cost so that managers can plan, set prices, and control operations. Almost every tool it offers starts from one question: how does a cost behave when activity changes?
@@ -8,11 +12,11 @@ The chapter begins with how costs are classified, then shows how to split a mixe
 
 ---
 
-## Cost Classifications
+## Cost Classifications {/* #cost-classifications */}
 
 Before choosing a costing method, you need to know how each cost behaves when activity changes.
 
-### Fixed, Variable, and Mixed Costs
+### Fixed, Variable, and Mixed Costs {/* #fixed-variable-and-mixed-costs */}
 
 | Cost Behavior | Definition | Example |
 |---|---|---|
@@ -29,7 +33,7 @@ On a per-unit basis the behavior flips. Fixed cost per unit **falls** as volume 
 
 :::
 
-### Direct and Indirect Costs
+### Direct and Indirect Costs {/* #direct-and-indirect-costs */}
 
 | Classification | Definition | Example |
 |---|---|---|
@@ -42,7 +46,7 @@ For decisions, one more classification matters: a cost is **relevant** only if i
 
 ---
 
-## Separating Mixed Costs: The High-Low Method
+## Separating Mixed Costs: The High-Low Method {/* #separating-mixed-costs-the-high-low-method */}
 
 To budget a mixed cost, you need its fixed and variable parts. The high-low method estimates them from two observations: the periods with the highest and lowest **activity** (not the highest and lowest cost).
 
@@ -56,7 +60,7 @@ $$
 \text{Fixed Cost} = \text{Total Cost} - (\text{Variable Rate} \times \text{Activity Level})
 $$
 
-### Worked Example: Bear Co. Utilities
+### Worked Example: Bear Co. Utilities {/* #worked-example-bear-co-utilities */}
 
 Bear Co. recorded these utility costs over six months:
 
@@ -85,7 +89,7 @@ The method is quick, but it uses only two data points, so one unusual month can 
 
 ---
 
-## Cost-Volume-Profit (CVP) Analysis
+## Cost-Volume-Profit (CVP) Analysis {/* #cost-volume-profit-cvp-analysis */}
 
 CVP analysis asks how operating income changes when volume, price, or costs change. It rests on the **contribution margin (CM)**: what remains of each sales dollar after variable costs, available first to cover fixed costs and then to provide profit.
 
@@ -113,7 +117,7 @@ $$
 \text{Margin of Safety \%} = \frac{\text{Margin of Safety}}{\text{Budgeted (or Actual) Sales}}
 $$
 
-### Worked Example: Polar Inc.
+### Worked Example: Polar Inc. {/* #worked-example-polar-inc */}
 
 Polar Inc. sells its product for \$50 per unit. Variable cost is \$30 per unit, and total fixed costs are \$160,000.
 
@@ -126,19 +130,19 @@ These results hold only under CVP's assumptions: costs are linear and can be spl
 
 ---
 
-## Costing Methods
+## Costing Methods {/* #costing-methods */}
 
 Knowing how costs behave is the first step. The next is attaching costs to the units a company makes. Job order costing does that for distinct jobs and process costing for continuous production, activity-based costing assigns overhead more accurately, and absorption and variable costing decide whether fixed manufacturing overhead becomes part of inventory. The [Costing Methods](./costing-methods.md) chapter covers each with worked cases, including the journal entries for a job shop, a full production cost report under the weighted average and FIFO methods, and income statements under absorption and variable costing.
 
 ---
 
-## Variance Analysis
+## Variance Analysis {/* #variance-analysis */}
 
 Budgets and standard costs become control tools when actual results are compared with them. A flexible budget restates the budget for the volume actually achieved, standard cost variances split the difference into price and quantity effects for materials, labor, and overhead, and sales variances explain revenue and margin in terms of price, volume, and mix. The [Variance Analysis](./variance-analysis.md) chapter covers all three and shows how to choose the variance that answers a manager's question. Comparing whole financial statements with a budget or a prior period is covered in [Financial Statement Analysis](./financial-statement-analysis.md#comparing-actual-results-to-budget).
 
 ---
 
-## Summary of Key Formulas
+## Summary of Key Formulas {/* #summary-of-key-formulas */}
 
 | Formula | Equation |
 |---|---|

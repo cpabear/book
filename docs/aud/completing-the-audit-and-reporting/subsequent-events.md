@@ -1,3 +1,7 @@
+---
+uid: aud-subsequent-events
+---
+
 # Subsequent Events
 
 The balance sheet captures one moment, but the auditor's report is usually dated weeks or months later, and business does not stop in between. A customer goes bankrupt, a lawsuit settles, a warehouse burns down. Some of these events tell us more about conditions that already existed at year-end; others are new. The first kind changes the numbers, the second kind may need to be disclosed, and the auditor has to look for both. This chapter explains the two types of subsequent events, the procedures the auditor performs to find them, how the report date limits the auditor's responsibility, what happens when the auditor learns of a fact after the report date, when to dual date the report, and how a registration statement extends the search.
@@ -6,7 +10,7 @@ For nonissuers, the standard is **AU-C 560**, *Subsequent Events and Subsequentl
 
 ---
 
-## Two Types of Subsequent Events
+## Two Types of Subsequent Events {/* #two-types-of-subsequent-events */}
 
 **Subsequent events** are events that occur between the date of the financial statements and the date of the auditor's report. The accounting rules (FASB ASC 855) sort them by one question: **did the condition exist at the balance sheet date?**
 
@@ -40,7 +44,7 @@ The entity evaluates subsequent events through the date its financial statements
 
 ---
 
-## Procedures to Identify Subsequent Events
+## Procedures to Identify Subsequent Events {/* #procedures-to-identify-subsequent-events */}
 
 The auditor performs procedures designed to identify subsequent events that require adjustment or disclosure, covering the period from the date of the financial statements through the date of the auditor's report, or as close to it as practicable. Under AU-C 560, these procedures include:
 
@@ -65,13 +69,13 @@ Inquiries of management typically cover whether there have been:
 
 ---
 
-## The Report Date Ends the Search
+## The Report Date Ends the Search {/* #the-report-date-ends-the-search */}
 
 The auditor's report is dated **no earlier than** the date on which the auditor has obtained sufficient appropriate evidence to support the opinion, including evidence that the complete financial statements (with notes) have been prepared and that management has taken responsibility for them. That date matters because it marks the end of the auditor's responsibility to search for subsequent events. After the report date, the auditor has **no obligation to perform any audit procedures** on the financial statements. The auditor responds only to facts that come to the auditor's attention.
 
 Those facts, known as **subsequently discovered facts**, are facts that become known to the auditor after the report date and that, had they been known at that date, might have caused the auditor to revise the report. How the auditor responds depends on whether the report has been released.
 
-### Before the Report Is Released
+### Before the Report Is Released {/* #before-the-report-is-released */}
 
 If such a fact comes to light after the report date but **before the report release date** (the date the auditor gives the entity permission to use the report), the auditor:
 
@@ -81,7 +85,7 @@ If such a fact comes to light after the report date but **before the report rele
 
 If management revises the financial statements, the auditor performs the necessary procedures on the revision and either dates the report as of a later date or dual dates it (both are explained below). If management does not make a revision the auditor believes is necessary, the auditor modifies the opinion before releasing the report.
 
-### After the Report Is Released
+### After the Report Is Released {/* #after-the-report-is-released */}
 
 If the auditor learns of such a fact **after the report has been released**, the steps begin the same way: discuss the matter with management and those charged with governance, determine whether the financial statements need revision, and if so ask how management intends to address it.
 
@@ -99,7 +103,7 @@ Do not confuse this situation with ordinary subsequent events. After the report 
 
 ---
 
-## Dual Dating
+## Dual Dating {/* #dual-dating */}
 
 Suppose a subsequent event comes to the auditor's attention after the report date but before the report is released, and management revises the financial statements to reflect it. The auditor has two choices for dating the report (AU-C 560; for issuers, AS 3110, *Dating of the Independent Auditor's Report*).
 
@@ -122,7 +126,7 @@ Dual dating is usually preferred because it limits the auditor's added work and 
 
 ---
 
-## Registration Statements Under the Securities Act of 1933
+## Registration Statements Under the Securities Act of 1933 {/* #registration-statements-under-the-securities-act-of-1933 */}
 
 There is one important exception to the rule that the search ends on the report date. When audited financial statements are included in a **registration statement** filed under the Securities Act of 1933, such as a Form S-1 for an initial public offering, the registration statement speaks as of its **effective date**, which can be weeks or months after the report date. The auditor can be liable for misleading statements as of that date unless it made a "reasonable investigation," so the auditor **extends its subsequent events procedures to the effective date**, or as close to it as is reasonable and practicable. This work is sometimes called an S-1 review.
 
@@ -137,7 +141,7 @@ A **predecessor auditor** whose report on earlier years appears in the filing ha
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key point |
 |---|---|

@@ -1,8 +1,12 @@
+---
+uid: far-stockholders-equity
+---
+
 # Stockholders' Equity
 
 **Stockholders' equity** is the residual interest in a corporation's assets after deducting its liabilities: the owners' claim on the company's net assets. Unlike assets and liabilities, equity is not measured directly. Its balance is the cumulative result of transactions with owners (issuing stock, buying it back, paying dividends) and of the company's earnings. FAR tests those owner transactions in journal entry form, especially stock issuances, treasury stock, stock dividends, and stock splits. This chapter starts with the components of equity, then works through common and preferred stock, treasury stock, distributions to shareholders, retained earnings, and book value per share, and closes with a short note on noncontrolling interest.
 
-## Components of Equity
+## Components of Equity {/* #components-of-equity */}
 
 The balance sheet reports equity in five major components:
 
@@ -20,11 +24,11 @@ The first two components together are **contributed capital** (or paid-in capita
 
 ---
 
-## Common Stock
+## Common Stock {/* #common-stock */}
 
 Common stock is the basic ownership interest in a corporation. Common stockholders typically have the right to vote (electing the board of directors and approving major corporate actions), to share in dividends when the board declares them, and to receive a proportionate share of the assets left in liquidation after all other claims are paid. Some corporations also grant **preemptive rights**, which let existing stockholders maintain their percentage ownership when new shares are issued.
 
-### Issuing Common Stock
+### Issuing Common Stock {/* #issuing-common-stock */}
 
 When a corporation issues common stock for cash, it credits **Common Stock** for the par value of the shares and **APIC** for the excess. Par value is a legal amount with no connection to market value, so the split between the two accounts matters for presentation, not for total equity. Bear Co. issues 10,000 shares of \$2 par value common stock at \$25 per share:
 
@@ -38,7 +42,7 @@ Direct costs of issuing stock, such as underwriting and legal fees, reduce the p
 
 Some states allow **no-par stock**. If no-par stock has a **stated value**, the stated value is treated like par value. If there is no stated value, the entire proceeds are credited to Common Stock. When Grizzly Inc. issues 1,000 shares of no-par stock with no stated value at \$40 per share, it credits Common Stock for the full \$40,000.
 
-### Issuing Stock for Noncash Consideration
+### Issuing Stock for Noncash Consideration {/* #issuing-stock-for-noncash-consideration */}
 
 Stock issued for property or services is recorded at the **fair value of the consideration received** or the **fair value of the stock issued**, whichever is more readily determinable. Polar Co. issues 5,000 shares of \$1 par common stock, which trades at \$30 per share, in exchange for a building with an appraised value of \$140,000. A quoted market price is more reliable than an appraisal, so Polar uses the stock's fair value of \$150,000 (5,000 × \$30):
 
@@ -50,7 +54,7 @@ Dr. Building[a]                 150,000
 
 Stock issued to **nonemployees** for goods or services is a share-based payment under ASC 718 and is measured at the **grant-date fair value of the equity instruments issued**. If Sloth Security issues 500 shares of \$1 par common stock (market price \$40 per share) to an attorney for legal services billed at \$19,000, it records legal expense of \$20,000 (500 × \$40), Common Stock of \$500, and APIC of \$19,500. Share-based payments in general, including employee stock options, are a BAR topic, covered in the BAR [Stock Compensation](../../bar/technical-accounting-assets-and-revenue/stock-compensation.md) chapter.
 
-### Stock Rights and Subscriptions
+### Stock Rights and Subscriptions {/* #stock-rights-and-subscriptions */}
 
 **Stock rights** (or warrants) give existing shareholders the right to buy additional shares at a specified price. Issuing rights to existing shareholders requires only a memo entry. If they are exercised, the corporation records an ordinary stock issuance at the exercise price; if they expire, nothing is recorded.
 
@@ -71,7 +75,7 @@ When the subscriber pays the remaining \$22,000, Panda records the cash, then is
 
 ---
 
-## Preferred Stock
+## Preferred Stock {/* #preferred-stock */}
 
 Preferred stock carries **preferential rights** over common stock, usually to dividends and to assets in liquidation, and usually gives up voting rights in exchange. Its features vary:
 
@@ -94,7 +98,7 @@ Dr. Cash[a]                     216,000
     Cr. Additional Paid-in Capital (Preferred)[e]  16,000
 ```
 
-### Converting Preferred to Common
+### Converting Preferred to Common {/* #converting-preferred-to-common */}
 
 Conversions of convertible preferred stock use the **book value method**: the carrying amount of the preferred stock moves to common stock, and no gain or loss is recognized. Panda Industries converts 1,000 shares of \$50 par preferred stock, originally issued at \$55 per share, into 4,000 shares of \$5 par common stock:
 
@@ -105,7 +109,7 @@ Dr. APIC (Preferred)[e]          5,000
     Cr. APIC (Common)[e]            35,000
 ```
 
-### Allocating Dividends Between Preferred and Common
+### Allocating Dividends Between Preferred and Common {/* #allocating-dividends-between-preferred-and-common */}
 
 When both classes are outstanding, dividends go to preferred stockholders first, including any arrears on cumulative preferred stock. Dividends in arrears are **not a liability** until the board declares them, but they must be **disclosed** in the notes.
 
@@ -122,13 +126,13 @@ Some preferred stock pays **paid-in-kind (PIK) dividends**: additional preferred
 
 ---
 
-## Treasury Stock
+## Treasury Stock {/* #treasury-stock */}
 
 **Treasury stock** is a corporation's own stock that has been **issued and later reacquired** but not retired. Companies buy back shares to return cash to shareholders, to offset shares issued to employees, or to support the stock price. Treasury stock is not an asset, because a company cannot own itself. It is reported as a **deduction from total stockholders' equity**. Treasury shares are issued but not outstanding: they have no voting or dividend rights and are excluded from the share count in [earnings per share (EPS)](../specialized-reporting/public-company-reporting.md#earnings-per-share-eps). No gain or loss is ever recognized on treasury stock transactions, because they are transactions with owners.
 
 GAAP allows two methods. The **cost method** is far more common.
 
-### Cost Method
+### Cost Method {/* #cost-method */}
 
 Under the cost method, treasury stock is recorded at its **reacquisition cost**. Polar Co. reacquires 1,000 shares of its own \$5 par common stock at \$35 per share:
 
@@ -167,7 +171,7 @@ This entry allocates the excess between APIC and retained earnings. GAAP also le
 
 If a shareholder **donates** shares back to the corporation, only a memo entry is made, because the corporation gives up nothing. When the shares are later resold, the proceeds are credited to APIC (Donated Capital).
 
-### Par Value Method
+### Par Value Method {/* #par-value-method */}
 
 The par value method treats a repurchase as if the shares were retired. Treasury stock is recorded at **par value**, the original APIC on those shares is removed, and any excess of cost over the original issue price is charged to retained earnings (or credited to APIC from treasury stock if the cost is lower). Grizzly Inc. reacquires 500 shares of its own \$10 par common stock, originally issued at \$28 per share, at \$32 per share:
 
@@ -195,9 +199,9 @@ Dr. Cash[a]                     10,800
 
 ---
 
-## Distributions to Shareholders
+## Distributions to Shareholders {/* #distributions-to-shareholders */}
 
-### Cash Dividends
+### Cash Dividends {/* #cash-dividends */}
 
 Three dates matter for a cash dividend:
 
@@ -221,7 +225,7 @@ Dr. Dividends Payable[l]        100,000
     Cr. Cash[a]                     100,000
 ```
 
-### Property Dividends
+### Property Dividends {/* #property-dividends */}
 
 A **property dividend** distributes noncash assets. The asset is first **remeasured to fair value** on the declaration date, with the gain or loss recognized in income, and the dividend is then recorded at that fair value. Cub Entertainment declares a dividend of investments with a carrying amount of \$60,000 and a fair value of \$75,000:
 
@@ -237,7 +241,7 @@ Dr. Retained Earnings[e]        75,000
 
 On the payment date, Cub debits Property Dividends Payable and credits Investments for \$75,000.
 
-### Stock Dividends
+### Stock Dividends {/* #stock-dividends */}
 
 A **stock dividend** distributes additional shares to existing shareholders. No assets leave the corporation, and each shareholder's percentage ownership is unchanged; the dividend simply moves an amount from retained earnings to contributed capital. How much it moves depends on the size of the dividend.
 
@@ -253,7 +257,7 @@ When the shares are distributed, Cub debits Common Stock Dividend Distributable 
 
 A **large stock dividend** (more than 20% to 25%) is likely to reduce the market price per share, much like a split, so it is recorded at **par value** only. If Cub instead declares a 50% stock dividend of 50,000 shares, it debits Retained Earnings and credits Common Stock Dividend Distributable for \$50,000 (50,000 × \$1).
 
-### Stock Splits
+### Stock Splits {/* #stock-splits */}
 
 A **stock split** increases the number of shares outstanding and reduces the par value per share in proportion, so total par value does not change. **No journal entry is required**; only a memo entry is made. Grizzly Inc. has 100,000 shares of \$10 par common stock outstanding and declares a 2-for-1 split:
 
@@ -281,7 +285,7 @@ A small stock dividend transfers fair value from retained earnings to paid-in ca
 
 ---
 
-## Retained Earnings
+## Retained Earnings {/* #retained-earnings */}
 
 Retained earnings is the corporation's cumulative net income since inception, less cumulative dividends declared, plus or minus prior period adjustments:
 
@@ -289,7 +293,7 @@ $$\text{Ending RE} = \text{Beginning RE} + \text{Net income} - \text{Dividends d
 
 As the treasury stock entries showed, retained earnings also absorbs certain charges from equity transactions once the related APIC is used up.
 
-### Prior Period Adjustments
+### Prior Period Adjustments {/* #prior-period-adjustments */}
 
 **Prior period adjustments** correct errors in previously issued financial statements (ASC 250). The correction is reported, net of tax, as an adjustment to the **beginning balance** of retained earnings for the earliest period presented, and any prior periods presented are restated.
 
@@ -303,13 +307,13 @@ Dr. Deferred Tax Liability[l]    7,500
 
 The retained earnings adjustment is the error net of tax: \$30,000 × (1 - 0.25) = \$22,500. If the depreciation had also been omitted from the tax return, the \$7,500 debit would go to Income Tax Refund Receivable instead. Error corrections are covered fully in [Accounting Changes and Error Corrections](../special-topics-and-transactions/accounting-changes-and-error-corrections.md).
 
-### Appropriations
+### Appropriations {/* #appropriations */}
 
 The board of directors may **appropriate** (restrict) part of retained earnings for a specific purpose, such as plant expansion or to signal a loan covenant restriction. Appropriated retained earnings are still part of total retained earnings, and the appropriation sets aside no cash or other asset. It is simply a reclassification within equity that tells readers those earnings are not available for dividends.
 
 ---
 
-## Book Value Per Share
+## Book Value Per Share {/* #book-value-per-share */}
 
 **Book value per share** measures the net assets attributable to each share of common stock:
 
@@ -325,13 +329,13 @@ $$\text{Book value per share} = \frac{\$1{,}200{,}000 - \$121{,}000}{50{,}000} =
 
 ---
 
-## Noncontrolling Interest
+## Noncontrolling Interest {/* #noncontrolling-interest */}
 
 When a parent consolidates a subsidiary that it does not wholly own, the portion of the subsidiary's equity that belongs to outside shareholders is reported as **noncontrolling interest (NCI)**. NCI is presented **within equity** in the consolidated balance sheet, separately from the parent's equity, and it increases for the noncontrolling shareholders' share of the subsidiary's net income and decreases for their share of its dividends. [Consolidated Financial Statements](../special-topics-and-transactions/consolidated-financial-statements.md) covers the computations.
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic                                  | Key Rule                                                |
 | -------------------------------------- | ------------------------------------------------------- |

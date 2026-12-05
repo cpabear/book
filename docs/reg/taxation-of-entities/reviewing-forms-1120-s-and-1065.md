@@ -1,10 +1,14 @@
+---
+uid: reg-reviewing-forms-1120-s-and-1065
+---
+
 # Review Exercise: Forms 1120-S and 1065
 
 The REG blueprint does not stop at computing ordinary business income. For both the S corporation and the partnership, it asks you to **review** a prepared return against its source data, decide whether each item is correctly classified as ordinary business income, separately stated, or nondeductible, and **resolve the discrepancies flagged by automated diagnostic and validation checks**. That is the work a reviewer does at a firm, and a task-based simulation can hand you a draft return, a trial balance, and a list of software messages and ask what is wrong.
 
 This chapter starts with how to work a diagnostic message and a one-page classification reference. Then come two exercises: an S corporation on Form 1120-S and a partnership on Form 1065, each for tax year 2026, each with source data, a draft return, the messages the software raised, and a worked solution. A short checklist and exam tips close the chapter. The rules themselves are taught in [S Corporation](./s-corporation.md), [General Partnership](./general-partnership.md), [Book-Tax Differences](./book-tax-differences.md), and [Pass-Through Entity Reporting](../taxation-of-individuals/pass-through-entity-reporting.md); this chapter applies them.
 
-## How to work a diagnostic message
+## How to work a diagnostic message {/* #how-to-work-a-diagnostic-message */}
 
 Tax software runs two kinds of checks after a return is prepared. **Validation checks** test whether the return agrees with itself: Schedule M-1 reconciles book income to the return's income total (Schedule K, line 18 on Form 1120-S, or the Analysis of Net Income (Loss) on Form 1065), the Schedule L balance sheet balances, the Schedules K-1 add up to Schedule K, and the owners' percentages total 100%. Software often treats a failed validation check as an error that must be cleared before the return can be filed electronically. **Diagnostics** are review notes that flag a likely misclassification, usually because an account description or input code looks out of place, such as a charitable contribution among other deductions. Both kinds of message tell you where to look. Neither tells you the answer.
 
@@ -17,7 +21,7 @@ Work every message the same way:
 
 The one thing a reviewer never does is make the message go away without fixing its cause: overriding a computed amount, plugging Schedule M-1 with an unexplained "other" item, or suppressing the message. A message that disappears because the return was forced to agree is still a wrong return.
 
-## Classification reference
+## Classification reference {/* #classification-reference */}
 
 Ordinary business income is the net of items that every owner treats the same way. Anything that can affect owners differently is separately stated on Schedule K, and nondeductible expenses are reported so the owners can reduce basis. The line numbers below follow the current forms; the IRS renumbers lines from time to time, so on the exam, use the form excerpt you are given.
 
@@ -39,11 +43,11 @@ Three rules need particular care in 2026. Business meals with clients remain **5
 
 ---
 
-## Exercise 1: Cub Supply Inc. (Form 1120-S)
+## Exercise 1: Cub Supply Inc. (Form 1120-S) {/* #exercise-1-cub-supply-inc-form-1120-s */}
 
 Cub Supply Inc. is a calendar-year wholesale distributor of camping gear. It has been an S corporation since it was formed, so it has no accumulated earnings and profits. It owns its warehouse. Dana owns 60% of the stock and serves as president; Taylor owns 40% and serves as vice president of sales. Both work in the business full time.
 
-### Source data
+### Source data {/* #source-data */}
 
 | Income statement for 2026 (books) | Amount |
 |---|---:|
@@ -76,7 +80,7 @@ Notes from the client file:
 7. Cash distributions were \$100,000: \$60,000 to Dana and \$40,000 to Taylor.
 8. The postclosing balance sheet shows total assets of \$1,200,000, liabilities of \$300,000, capital stock of \$20,000, and retained earnings of \$880,000 (beginning retained earnings were \$747,000).
 
-### Draft return
+### Draft return {/* #draft-return */}
 
 | Draft Form 1120-S, page 1 | Amount |
 |---|---:|
@@ -104,7 +108,7 @@ Notes from the client file:
 | Schedule M-1, line 8 (prepared from the book-tax workpaper) | \$190,000 |
 | Schedule L, line 24, retained earnings at year end | \$747,000 |
 
-### Messages raised by the software
+### Messages raised by the software {/* #messages-raised-by-the-software */}
 
 | No. | Message |
 |---|---|
@@ -118,7 +122,7 @@ Notes from the client file:
 
 Before reading the solution, work each message: find its cause in the source data, decide where the item belongs, and compute the corrected ordinary business income and Schedule K.
 
-### Solution
+### Solution {/* #solution */}
 
 **Message 1: capital gain in ordinary income.** Note 1 shows publicly traded stock held three years as an investment, a capital asset, so the \$18,000 is a long-term capital gain. It comes off line 5 and goes to Schedule D (Form 1120-S) and Schedule K, line 8a, where each shareholder nets it with his or her own capital gains and losses and taxes it at preferential rates. Ordinary business income **decreases \$18,000**.
 
@@ -172,11 +176,11 @@ The accumulated adjustments account rises by \$78,000 under both the draft and t
 
 ---
 
-## Exercise 2: Grizzly Partners (Form 1065)
+## Exercise 2: Grizzly Partners (Form 1065) {/* #exercise-2-grizzly-partners-form-1065 */}
 
 Grizzly Partners is a calendar-year general partnership that designs and installs landscapes. Its three partners, Jamie, Sarah, and Jordan, are individuals who work in the business.
 
-### Source data
+### Source data {/* #source-data-1 */}
 
 | Income statement for 2026 (books) | Amount |
 |---|---:|
@@ -203,7 +207,7 @@ Notes from the client file:
 4. Tax depreciation is \$40,000. No §179 election was made.
 5. The partners drew cash during the year, recorded in their drawing accounts: Jamie \$50,000, Sarah \$30,000, and Jordan \$20,000.
 
-### Draft return
+### Draft return {/* #draft-return-1 */}
 
 | Draft Form 1065, page 1 | Amount |
 |---|---:|
@@ -234,7 +238,7 @@ Notes from the client file:
 | Schedules K-1, item J, ending profit shares: Jamie, Sarah, Jordan | 50%, 30%, 30% |
 | Schedules K-1, box 1: Jamie \$98,500; Sarah \$59,100; Jordan \$59,100 | \$216,700 |
 
-### Messages raised by the software
+### Messages raised by the software {/* #messages-raised-by-the-software-1 */}
 
 | No. | Message |
 |---|---|
@@ -248,7 +252,7 @@ Notes from the client file:
 
 As before, work each message yourself before reading on.
 
-### Solution
+### Solution {/* #solution-1 */}
 
 **Message 1: guaranteed payment missing from Schedule K.** A guaranteed payment appears in three places by design. It is **deducted on page 1**, line 10, in computing ordinary business income; it is **reported on Schedule K**, line 4a (services), and on Jamie's K-1 as ordinary income; and because it pays for services, it is part of Jamie's **self-employment earnings** on line 14a. That is not double counting: at the partnership level the deduction and the income offset, and what remains is Jamie's \$60,000 of income on top of her share of ordinary business income. The draft took the deduction but never reported the income, so \$60,000 of compensation would have disappeared from every return. Enter \$60,000 on Schedule K, lines 4a and 4c, and allocate it entirely to Jamie, not by profit shares. Ordinary business income does not change.
 
@@ -289,7 +293,7 @@ Self-employment earnings for a general partner are his or her share of ordinary 
 
 ---
 
-## Review checklist
+## Review checklist {/* #review-checklist */}
 
 - **Tie out the totals.** Book income on the trial balance should reach Schedule K, line 18 (Form 1120-S) or the Analysis of Net Income (Loss) (Form 1065) through Schedule M-1, and Schedule L should agree with the postclosing balance sheet.
 - **Read the "other" statements.** Misclassified items hide in other income and other deductions. Read each account name against the source documents.

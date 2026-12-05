@@ -1,6 +1,10 @@
+---
+uid: reg-ethics-and-responsibilities-in-tax-practice
+---
+
 # Ethics and Responsibilities in Tax Practice
 
-## Introduction
+## Introduction {/* #introduction */}
 
 A tax practitioner serves two parties at once. The client wants the lowest tax the law allows, and the tax system depends on returns that are honest and complete. Two bodies of rules keep that balance. **Treasury Department Circular 230** governs people who practice before the IRS, and the **Internal Revenue Code (IRC)** imposes penalties directly on anyone who prepares a return for pay. On the exam, you will be asked to recall these rules and to apply them to short scenarios.
 
@@ -8,9 +12,9 @@ This chapter starts with Circular 230: who may practice, what duties practitione
 
 ---
 
-## Circular 230: Practice Before the IRS
+## Circular 230: Practice Before the IRS {/* #circular-230-practice-before-the-irs */}
 
-### Who May Practice
+### Who May Practice {/* #who-may-practice */}
 
 **Practice before the IRS** covers every matter connected with a presentation to the IRS: preparing and filing documents, corresponding with the IRS, giving written advice that could affect a filing, and representing a client at conferences, hearings, and meetings. Circular 230 (31 C.F.R. Part 10) says who may do this and sets the standards they must meet.
 
@@ -24,7 +28,7 @@ This chapter starts with Circular 230: who may practice, what duties practitione
 
 Any other paid preparer may prepare returns but may not represent clients before the IRS.
 
-### Duties of Every Practitioner
+### Duties of Every Practitioner {/* #duties-of-every-practitioner */}
 
 Circular 230 imposes a short list of affirmative duties:
 
@@ -40,7 +44,7 @@ A practitioner may generally rely in good faith on information the client provid
 
 > **Example:** Grizzly Inc. gives its CPA a list of deductible business expenses totaling \$500,000. Several items look personal, such as family vacations and clothing. Due diligence requires the CPA to ask about those items rather than accept the client's labels.
 
-### Conflicts of Interest
+### Conflicts of Interest {/* #conflicts-of-interest */}
 
 A **conflict of interest** exists when representing one client is directly adverse to another client, or when there is a significant risk that the representation will be materially limited by the practitioner's own interests or duties to someone else. A practitioner may still go ahead if all three conditions are met:
 
@@ -50,7 +54,7 @@ A **conflict of interest** exists when representing one client is directly adver
 
 > **Example:** Polar Co. and Kodiak Inc. are both clients of the same CPA firm. Polar Co. deducts payments to Kodiak Inc. that Kodiak Inc. does not report as income. The firm needs informed, written consent from both clients before it continues to represent them.
 
-### Return Positions and Written Advice
+### Return Positions and Written Advice {/* #return-positions-and-written-advice */}
 
 A practitioner may not willfully, recklessly, or through gross incompetence sign a return, or advise a client to take a position, that lacks a **reasonable basis** or that would expose the preparer to the Code's penalty for an unreasonable position. A practitioner also must tell the client about any penalties that are reasonably likely to apply to a position and explain how disclosure could avoid them. The confidence levels behind these standards appear in the ladder of authority in [Federal Tax Procedures](./federal-tax-procedures.md#standards-for-return-positions).
 
@@ -58,7 +62,7 @@ When a practitioner gives **written advice** on a federal tax matter, the advice
 
 AICPA members also follow the AICPA's **Statements on Standards for Tax Services (SSTSs)**, revised effective January 1, 2024. The REG blueprint's reference list names Circular 230 and the Code rather than those statements, so this chapter focuses on the federal rules, but the SSTSs point the same way. A member follows the taxing authority's standards for return positions, which for a federal return are the ones in this chapter, and at a minimum needs a good-faith belief that a position has a realistic possibility of being sustained on its merits (or a reasonable basis, if the position is disclosed). A member who learns of an error in a client's return should promptly tell the client, explain the consequences, and recommend corrective action. The member may not tell the taxing authority without the client's permission unless the law requires it, and should consider withdrawing if the client will not correct the error.
 
-### Fees, Records, and Advertising
+### Fees, Records, and Advertising {/* #fees-records-and-advertising */}
 
 **Contingent fees.** A practitioner generally may not charge a fee that depends on the outcome of a matter before the IRS. There are three exceptions:
 
@@ -72,11 +76,11 @@ Separately, a practitioner may not charge an **unconscionable** fee for any IRS 
 
 **Advertising and solicitation.** Practitioners may advertise, but not with false, fraudulent, coercive, or misleading statements. They may publish fee information such as hourly rates and fixed fees. An enrolled agent may describe the credential as "enrolled to represent taxpayers before the Internal Revenue Service" but may not use the word "certified" or imply employment by the IRS.
 
-### Best Practices
+### Best Practices {/* #best-practices */}
 
 Circular 230 §10.33 lists **best practices** for tax advisors: communicate clearly with the client about the terms of the engagement, establish the facts and evaluate any assumptions, reach a conclusion supported by the law and the facts, advise the client of the significance of that conclusion, and act fairly and with integrity before the IRS. Best practices are aspirations. Failing to follow them does not, by itself, lead to discipline.
 
-### Sanctions
+### Sanctions {/* #sanctions */}
 
 The IRS **Office of Professional Responsibility (OPR)** enforces Circular 230. For incompetence, disreputable conduct, or a willful violation, it may impose:
 
@@ -91,9 +95,9 @@ Circular 230 §10.51 gives examples of **disreputable conduct**, including a con
 
 ---
 
-## Tax Return Preparers
+## Tax Return Preparers {/* #tax-return-preparers */}
 
-### Who Is a Tax Return Preparer?
+### Who Is a Tax Return Preparer? {/* #who-is-a-tax-return-preparer */}
 
 Under IRC §7701(a)(36), a **tax return preparer** is any person who prepares for compensation, or who employs others to prepare for compensation, all or a substantial portion of a tax return or claim for refund. Every paid preparer must have a **Preparer Tax Identification Number (PTIN)**. Three parts of the definition drive most exam questions:
 
@@ -101,7 +105,7 @@ Under IRC §7701(a)(36), a **tax return preparer** is any person who prepares fo
 - **A substantial portion is enough.** A person who prepares a schedule, or gives advice on an entry, that is a substantial portion of the return is a preparer even without preparing the whole return. For a nonsigning preparer, a portion is not substantial if it involves less than \$10,000, or less than \$400,000 and also less than 20% of the gross income shown on the return.
 - **Some helpers are excluded.** A person is not a preparer if they provide only typing, data entry, or other mechanical help, prepare a return for their regular employer, or prepare a return as a fiduciary (such as an executor).
 
-### Signing and Nonsigning Preparers
+### Signing and Nonsigning Preparers {/* #signing-and-nonsigning-preparers */}
 
 Several people often work on one return, so the regulations divide preparers into two groups:
 
@@ -120,9 +124,9 @@ Several people often work on one return, so the regulations divide preparers int
 
 ---
 
-## Penalties on Tax Return Preparers
+## Penalties on Tax Return Preparers {/* #penalties-on-tax-return-preparers */}
 
-### Understatements Due to Unreasonable Positions: §6694(a)
+### Understatements Due to Unreasonable Positions: §6694(a) {/* #understatements-due-to-unreasonable-positions-6694a */}
 
 A preparer is penalized when an understatement on a return results from a position the preparer knew or should have known was **unreasonable**. Whether a position is reasonable depends on whether it was disclosed:
 
@@ -136,13 +140,13 @@ The penalty is the **greater of \$1,000 or 50%** of the income the preparer deri
 
 > **Example:** Marcus, a CPA, prepares a client's return and claims an aggressive deduction without disclosing it. The position lacks substantial authority, and Marcus should have known that. Marcus earned a \$3,000 fee. His penalty is the greater of \$1,000 or 50% × \$3,000 = \$1,500, so the penalty is **\$1,500**.
 
-### Willful or Reckless Conduct: §6694(b)
+### Willful or Reckless Conduct: §6694(b) {/* #willful-or-reckless-conduct-6694b */}
 
 A more severe penalty applies when the understatement results from a **willful** attempt to understate the tax or from a **reckless or intentional disregard** of rules and regulations. The penalty is the **greater of \$5,000 or 75%** of the income derived from the return. The two penalties do not stack: the §6694(b) penalty is reduced by any §6694(a) penalty paid for the same position.
 
 > **Example:** Sarah, a preparer, fabricates deductions to cut a client's tax and earns a \$10,000 fee. Her penalty is the greater of \$5,000 or 75% × \$10,000 = \$7,500, so the penalty is **\$7,500**.
 
-### Compliance Failures: §6695
+### Compliance Failures: §6695 {/* #compliance-failures-6695 */}
 
 Section 6695 penalizes routine compliance failures, whether or not any tax is understated:
 
@@ -162,7 +166,7 @@ The dollar amounts are indexed for inflation. For returns filed in 2027 (mostly 
 
 A preparer must never endorse or cash a client's refund check, even to deposit it into a client trust account. The refund should go directly to the client, for example by direct deposit to the client's own account.
 
-### Other Penalties
+### Other Penalties {/* #other-penalties */}
 
 - **Aiding and abetting an understatement (§6701).** Anyone, not only a preparer, who helps prepare a return or other document knowing it will be used to understate tax owes **\$1,000** per document (**\$10,000** if it relates to a corporation's tax).
 - **Disclosing or using return information without consent.** The civil penalty (§6713) is **\$250** per disclosure, up to **\$10,000** a year. Knowing or reckless disclosure is also a misdemeanor (§7216), punishable by a fine of up to **\$1,000**, up to **1 year** in prison, or both.
@@ -171,7 +175,7 @@ A preparer must never endorse or cash a client's refund check, even to deposit i
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Rule |
 |---|---|

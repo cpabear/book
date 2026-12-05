@@ -100,10 +100,13 @@ book/
 │       ├── PaginatorNavLink/ # Previous and Next links with lucide chevrons
 │       └── SearchBar/        # Pagefind search
 ├── i18n/en/code.json         # Overrides for theme labels (sentence-case admonition titles)
-├── static/                   # Static assets (images, favicon, `_redirects`)
+├── plugins/
+│   └── book-refs.ts          # Checks page uids and heading IDs; writes refs.json and /ref/ redirects
+├── static/                   # Static assets (images, favicon, `_redirects`, `_headers`)
 │   └── img/illustrations/    # Home and blueprint page illustrations (WebP, transparent)
 ├── docusaurus.config.ts      # Site configuration (title, navbar, footer, plugins)
 ├── sidebars.ts               # Sidebar structure for all six exam sections
+├── retired-refs.json         # Retired page and heading IDs, each mapped to its replacement
 ├── tsconfig.json             # TypeScript configuration
 ├── wrangler.jsonc            # Cloudflare Workers config (production domain, previews)
 └── package.json
@@ -133,7 +136,25 @@ All commands are run from the repository root.
 All content lives under `docs/`. Each section has its own subdirectory mirroring the sidebar defined in `sidebars.ts`. When adding a new page:
 
 1. Create the MDX file in the correct `docs/<section>/` subdirectory.
-2. Add the doc ID (file path without extension, relative to `docs/`) to `sidebars.ts` in the appropriate category.
+2. Give it a `uid` in its front matter and run `npm run write-heading-ids` (see [Stable References](#stable-references)).
+3. Add the doc ID (file path without extension, relative to `docs/`) to `sidebars.ts` in the appropriate category.
+
+### Stable References
+
+Every chapter and every heading has a fixed ID, so a test bank question (or any other link) can point to a page or a section and keep working when the page moves to another part, its file is renamed, or its wording changes. A reference is `uid` for a page or `uid#heading-id` for a section, such as `far-inventory#lower-of-cost-and-net-realizable-value`.
+
+- **Page uid.** Each chapter's front matter has a `uid`. A new page takes its exam section and file name (`aud-going-concern`); a section's index page is the section alone (`far`). A uid is lowercase words joined by hyphens and unique across the book. Once published it never changes, even if the file, title, part, or exam section does, and it is never reused. Nothing reads meaning from it: `far-inventory` stays `far-inventory` even if the chapter moves to BAR.
+- **Heading IDs.** Every heading from `##` down ends with its ID, written as an MDX comment because the `future.v4` flag turns off the older `{#id}` syntax:
+
+  ```md
+  ### Lower of Cost and Net Realizable Value {/* #lower-of-cost-and-net-realizable-value */}
+  ```
+
+  The ID is the heading's anchor, so it is unique within its page. After adding headings, run `npm run write-heading-ids`: it gives each new heading an ID from its text and leaves existing IDs alone. When you reword a heading, keep its ID. Never run the command with `--overwrite`, and never edit or remove an existing ID by hand.
+- **Removing, merging, or splitting.** When a page or section goes away, add its ID to `retired-refs.json`, mapped to the page or section that replaces it, such as `{ "far-inventory#lower-of-cost-or-market": "far-inventory#subsequent-measurement" }`. When you split a section, the original ID stays with the part that keeps most of its content, and the new part gets a new ID.
+- **Build checks.** `plugins/book-refs.ts` fails the build when a chapter has no uid or repeats one, a heading has no ID or repeats one on its page, or `retired-refs.json` retires an ID that still exists or points to one that does not. The dev server prints the same problems as warnings. `onBrokenAnchors: "throw"` also fails the build on a link to a missing heading.
+- **`refs.json`.** Every build writes `/refs.json` with each page's exam section, part, title, current URL, last update date, and a hash of its text; each section's title, level, parent heading, and hash; the book version; and the retired IDs. A section's hash covers its heading, its text and subsections, and any MDX partial it renders, so the test bank can flag questions whose sections changed since they were last checked. `static/_headers` lets other sites fetch the file.
+- **Permanent links.** The build also adds a `/ref/<uid>` redirect for every page to `_redirects`, so `https://book.cpabear.com/ref/far-inventory#lower-of-cost-and-net-realizable-value` always reaches the page's current URL.
 
 ### Journal Entry Code Blocks
 
@@ -265,7 +286,7 @@ The site is hosted on Cloudflare Workers as static assets and deployed by Worker
 
 The build and deploy commands live in the Cloudflare dashboard (Worker **Settings** > **Builds**), and the Worker settings live in `wrangler.jsonc`. Keep the Worker `name` in `wrangler.jsonc` in sync with the dashboard, or builds fail. Pull requests also run the `test-deploy.yml` GitHub Actions build check. To reproduce Cloudflare's routing locally (trailing-slash redirects, 404 handling), run `npm run build && npx wrangler dev`.
 
-When a page moves, add a 301 rule to `static/_redirects` (Cloudflare's `_redirects` format) so old links keep working. For example, `/blueprint/2026` redirects to `/blueprint/2027`.
+When a page moves, add a 301 rule to `static/_redirects` (Cloudflare's `_redirects` format) so old links keep working. For example, `/blueprint/2026` redirects to `/blueprint/2027`. The build appends the `/ref/<uid>` redirects to the copy in `build/` (see [Stable References](#stable-references)), so do not add those by hand.
 
 ## TypeScript
 

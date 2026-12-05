@@ -1,14 +1,18 @@
+---
+uid: reg-licensing-and-disciplinary-systems
+---
+
 # Licensing and Disciplinary Systems
 
-## Introduction
+## Introduction {/* #introduction */}
 
 No national body issues a CPA license. Each state, the District of Columbia, and the U.S. territories license their own CPAs through a **board of accountancy**, and that board can also take the license away. The REG blueprint asks you to understand and explain the role and authority of these boards, so this chapter starts there. It covers what the boards require to earn and keep a license, how they discipline licensees, how a CPA licensed in one state can practice in another, and how the boards fit alongside the AICPA and federal regulators.
 
 ---
 
-## State Boards of Accountancy
+## State Boards of Accountancy {/* #state-boards-of-accountancy */}
 
-### Role and Authority
+### Role and Authority {/* #role-and-authority */}
 
 There are 55 boards of accountancy: one for each state, the District of Columbia, Puerto Rico, Guam, the U.S. Virgin Islands, and the Northern Mariana Islands. Each board is a **government agency** created by its jurisdiction's accountancy law, so its rules have the force of law. A board typically:
 
@@ -22,7 +26,7 @@ The boards work together through the **National Association of State Boards of A
 
 The key contrast is with the **AICPA**. The AICPA is a voluntary professional association, and its Code of Professional Conduct binds only its members. A state board's authority comes from statute and reaches every licensee in the state, whether or not that person belongs to the AICPA.
 
-### Licensing Requirements
+### Licensing Requirements {/* #licensing-requirements */}
 
 Every jurisdiction builds its license on the "three Es": education, examination, and experience. In recent years, many states have added a second route to the license alongside the traditional one.
 
@@ -40,7 +44,7 @@ Each board also sets the **credit window** for the exam, the period in which all
 
 Many states let candidates **sit for the exam** before they meet the full education requirement for licensure, for example once they hold a bachelor's degree. Sitting for the exam and being licensed are separate steps.
 
-### Continuing Professional Education
+### Continuing Professional Education {/* #continuing-professional-education */}
 
 To keep a license active, a CPA must complete **CPE**. Requirements vary by board, but a typical rule calls for:
 
@@ -53,9 +57,9 @@ A CPA who does not meet the CPE requirement can face nonrenewal or suspension of
 
 ---
 
-## How State Boards Discipline Licensees
+## How State Boards Discipline Licensees {/* #how-state-boards-discipline-licensees */}
 
-### Grounds for Discipline
+### Grounds for Discipline {/* #grounds-for-discipline */}
 
 A board may discipline a CPA for conduct that includes:
 
@@ -66,11 +70,11 @@ A board may discipline a CPA for conduct that includes:
 - **Conviction of a felony**, or of a crime involving dishonesty or fraud
 - **Discipline by another authority**, such as another state board, the SEC, the PCAOB, or the IRS
 
-### The Process
+### The Process {/* #the-process */}
 
 Discipline usually begins with a **complaint** from a client, another CPA, a government agency, or the board's own review. The board investigates, and if it finds grounds, the licensee receives notice and an opportunity for a **hearing**. A licensee who disagrees with the board's final decision can generally ask a court to review it.
 
-### Sanctions
+### Sanctions {/* #sanctions */}
 
 | Sanction | Effect |
 |---|---|
@@ -86,7 +90,7 @@ Only the board that issued a license can suspend or revoke it. The AICPA can exp
 
 ---
 
-## Practicing in Other States
+## Practicing in Other States {/* #practicing-in-other-states */}
 
 **Mobility**, also called the **practice privilege**, lets a CPA licensed in one state serve clients in another state without getting a second license. Under the UAA approach most states follow, a CPA who holds a license in good standing can practice across state lines without notice or fees, as long as the CPA's qualifications meet the model's standards. The 2025 model legislation that added the newer licensure pathway also moves mobility to an **individual-based** test, so the privilege depends on the individual CPA's qualifications. A safe harbor keeps the privilege for CPAs who were licensed by December 31, 2024 under different education, experience, or exam requirements.
 
@@ -94,7 +98,7 @@ The privilege comes with a condition: by practicing in a state, the CPA **consen
 
 ---
 
-## How State Boards Fit With Other Regulators
+## How State Boards Fit With Other Regulators {/* #how-state-boards-fit-with-other-regulators */}
 
 | Regulator | Who It Covers | Primary Authority |
 |---|---|---|
@@ -106,7 +110,7 @@ The privilege comes with a condition: by practicing in a state, the CPA **consen
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Point |
 |---|---|

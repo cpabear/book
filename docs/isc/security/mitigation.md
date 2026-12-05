@@ -1,3 +1,7 @@
+---
+uid: isc-mitigation
+---
+
 # Security Mitigation
 
 The previous chapter described who attacks and how. This one describes the defenses. No single control stops every attack, so organizations combine people, processes, and technology in layers, each designed to **prevent, detect, or correct** a security event. A CPA evaluating a security program needs to know what each control does, which threat it answers, and whether it fits the situation.
@@ -6,9 +10,9 @@ The chapter starts with protecting networks and remote access, then vulnerabilit
 
 ---
 
-## Protecting Networks and Remote Access
+## Protecting Networks and Remote Access {/* #protecting-networks-and-remote-access */}
 
-### Segmentation and Isolation
+### Segmentation and Isolation {/* #segmentation-and-isolation */}
 
 **Network segmentation** divides a network into smaller zones, each with its own access rules. If an attacker gets into one zone, segmentation keeps them from moving freely to the others (lateral movement).
 
@@ -21,11 +25,11 @@ The chapter starts with protecting networks and remote access, then vulnerabilit
 
 **Example:** **Kingfisher Industries** separates its finance systems from the network on its manufacturing floor. When malware infects a machine on the factory network, segmentation keeps it from spreading to the systems that hold financial data.
 
-### Virtual Private Networks (VPNs)
+### Virtual Private Networks (VPNs) {/* #virtual-private-networks-vpns */}
 
 A **virtual private network (VPN)** creates an encrypted tunnel across a public network, usually the internet. A **remote access VPN** connects an individual user, such as an employee working from home, to the organization's network. A **site-to-site VPN** connects two whole networks, such as headquarters and a branch office. VPN security depends on strong encryption protocols (such as IPsec or TLS), multi-factor authentication for every VPN login, prompt removal of departed users, and attention to **split tunneling**, a setting that lets a connected device reach the internet directly instead of through the corporate network, bypassing corporate defenses.
 
-### Wireless Network Security
+### Wireless Network Security {/* #wireless-network-security */}
 
 Wireless signals pass through walls, so wireless networks need extra protection:
 
@@ -34,7 +38,7 @@ Wireless signals pass through walls, so wireless networks need extra protection:
 - **Separate guest networks**, which keep visitors off the corporate network.
 - **Hidden network names (SSIDs)** and **MAC address filtering**, which add a little obscurity but are easily defeated (device addresses can be spoofed), so they should never be the main control.
 
-### Endpoint Security
+### Endpoint Security {/* #endpoint-security */}
 
 **Endpoint security** protects the individual devices (laptops, desktops, phones, and servers) that connect to the network:
 
@@ -46,13 +50,13 @@ Wireless signals pass through walls, so wireless networks need extra protection:
 | **Device encryption** | Protects stored data if the device is lost or stolen |
 | **Mobile device management (MDM)** | Enforces security settings on mobile devices and allows remote wipe |
 
-### System Hardening
+### System Hardening {/* #system-hardening */}
 
 **System hardening** shrinks a system's attack surface by removing everything it does not need: disabling unused services and ports, removing default accounts and changing default passwords, uninstalling unneeded software, restricting administrator rights, turning on logging, and applying a secure configuration baseline such as the CIS Benchmarks.
 
 **Example:** **Polar Inc.** builds every new server from a hardened image that disables non-essential services, removes default accounts, and applies current patches before the server is connected to the production network.
 
-### Intrusion Detection and Prevention
+### Intrusion Detection and Prevention {/* #intrusion-detection-and-prevention */}
 
 | Feature | Intrusion Detection System (IDS) | Intrusion Prevention System (IPS) |
 |---|---|---|
@@ -71,7 +75,7 @@ An IDS **detects and alerts**, so it is a detective control. An IPS **detects an
 
 ---
 
-## Vulnerability Management
+## Vulnerability Management {/* #vulnerability-management */}
 
 **Vulnerability management** is the ongoing process of finding, ranking, and fixing security weaknesses in systems and software. Its purpose is to shrink the window in which an attacker can exploit a known weakness. It runs as a cycle:
 
@@ -102,7 +106,7 @@ Most vulnerabilities are fixed by applying a vendor's patch, so vulnerability ma
 
 ---
 
-## Layered Security and Defense in Depth
+## Layered Security and Defense in Depth {/* #layered-security-and-defense-in-depth */}
 
 **Defense in depth** uses several layers of different controls so that if one layer fails, others still protect the asset. No single control is trusted to do the job alone. Controls in the layers come in three broad types:
 
@@ -130,7 +134,7 @@ Defense in depth does not mean repeating the same control. Two firewalls from th
 
 ---
 
-## Least Privilege, Zero Trust, Allowlisting, and Need to Know
+## Least Privilege, Zero Trust, Allowlisting, and Need to Know {/* #least-privilege-zero-trust-allowlisting-and-need-to-know */}
 
 These principles govern who gets access to what:
 
@@ -145,7 +149,7 @@ Least privilege and need to know are close cousins. Least privilege limits the *
 
 Allowlisting is the opposite of a **denylist** (blacklist), which blocks known-bad items and lets everything else through. A denylist cannot stop malware it has never seen; an allowlist can, because anything not on the approved list is blocked by default.
 
-### Zero Trust
+### Zero Trust {/* #zero-trust */}
 
 Traditional security drew a hard perimeter and trusted everyone inside it, sometimes called the "castle and moat" approach. Once an attacker crossed the moat, they could move freely. **Zero trust** drops the idea of a trusted inside. It rests on three ideas:
 
@@ -157,7 +161,7 @@ Zero trust is an approach to architecture, not a product you can buy. If a scena
 
 ---
 
-## Technology Acceptable Use Policies
+## Technology Acceptable Use Policies {/* #technology-acceptable-use-policies */}
 
 A **technology acceptable use policy (AUP)** sets the rules for how employees and other users may use the organization's technology: computers, networks, email, internet access, and mobile devices. It sets clear expectations, reduces security and legal risk, supports compliance, and gives the organization a basis for discipline when the rules are broken.
 
@@ -170,7 +174,7 @@ A **technology acceptable use policy (AUP)** sets the rules for how employees an
 | **Monitoring** | Notice that the organization may monitor use of its systems |
 | **Consequences** | Discipline for violations |
 
-### BYOD and Mobile Devices
+### BYOD and Mobile Devices {/* #byod-and-mobile-devices */}
 
 The blueprint asks specifically about mobile technology and **bring your own device (BYOD)** policies, which govern personal devices used for work. The organization controls these devices less, so the policy has to compensate:
 
@@ -186,7 +190,7 @@ The blueprint asks specifically about mobile technology and **bring your own dev
 
 ---
 
-## COSO Frameworks for Cyber Risk
+## COSO Frameworks for Cyber Risk {/* #coso-frameworks-for-cyber-risk */}
 
 The blueprint asks how the COSO frameworks can be used to assess cyber risks and controls. The References limit any COSO task to the two COSO guides they list. The one written for this task is *Managing Cyber Risk in a Digital Age* (2019), which applies the five components of COSO's 2017 enterprise risk management (ERM) framework to cyber risk; the other, *Enterprise Risk Management for Cloud Computing*, is covered in the [IT Infrastructure](../information-systems/it-infrastructure.md) chapter. The point is that cyber risk is a business risk, managed with the same discipline as any other, and not just an IT problem.
 
@@ -202,7 +206,7 @@ You will also meet COSO's *Internal Control - Integrated Framework* (2013) on th
 
 ---
 
-## Preventive, Detective, and Corrective Controls
+## Preventive, Detective, and Corrective Controls {/* #preventive-detective-and-corrective-controls */}
 
 Controls are also classified by **when** they act relative to a security event:
 
@@ -233,7 +237,7 @@ A single control can play more than one role. Anti-malware software **prevents**
 
 ---
 
-## Identification and Authentication
+## Identification and Authentication {/* #identification-and-authentication */}
 
 **Identification** is claiming an identity, such as entering a username. **Authentication** is proving the claim. Together they come before any decision about what the user may do.
 
@@ -263,7 +267,7 @@ Biometric systems are judged by their error rates. The **false acceptance rate (
 
 ---
 
-## Authorization Models
+## Authorization Models {/* #authorization-models */}
 
 Once a user is authenticated, **authorization** decides what that user may access and do. The blueprint names three models:
 
@@ -298,7 +302,7 @@ Choosing a model is only the start. **Identity and access management (IAM)** kee
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Takeaway |
 |---|---|
@@ -314,7 +318,7 @@ Choosing a model is only the start. **Identity and access management (IAM)** kee
 
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 1. **Kingfisher Industries**' security team proposes that every user, in the office or remote, must authenticate and be authorized for each resource they use, with no trust based on network location. Which principle is this, and how does it differ from the traditional approach?
 

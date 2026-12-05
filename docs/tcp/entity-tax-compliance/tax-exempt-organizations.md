@@ -1,12 +1,16 @@
+---
+uid: tcp-tax-exempt-organizations
+---
+
 # Tax-Exempt Organizations
 
 Charities, schools, churches, and other organizations described in **IRC §501(c)(3)** pay no federal income tax on income from their exempt activities, and donors can deduct gifts to them. In return, the Code demands that they be organized and run for exempt purposes and not for the benefit of insiders. The TCP blueprint asks you to recall what it takes to qualify, what can cost an organization its exemption, and which kinds of income are taxed anyway as **unrelated business income**. This chapter follows that sequence and adds the excise taxes that can apply to an exempt organization or its insiders without costing it its exemption.
 
 ---
 
-## Qualifying Under §501(c)(3)
+## Qualifying Under §501(c)(3) {/* #qualifying-under-501c3 */}
 
-### Organizational and Operational Tests
+### Organizational and Operational Tests {/* #organizational-and-operational-tests */}
 
 An organization must pass two tests. The first looks at its governing documents; the second looks at what it actually does.
 
@@ -15,11 +19,11 @@ An organization must pass two tests. The first looks at its governing documents;
 | **Organizational test** | The articles of incorporation, trust instrument, or articles of association must **limit the organization's purposes** to exempt purposes, must not empower it to engage (other than insubstantially) in activities that do not further those purposes, and must dedicate its assets to exempt purposes if it dissolves |
 | **Operational test** | The organization must be **operated exclusively** for exempt purposes, which in practice means its primary activities further those purposes and no more than an insubstantial part of its activities does not |
 
-### Exempt Purposes
+### Exempt Purposes {/* #exempt-purposes */}
 
 Section 501(c)(3) lists the qualifying purposes: **religious, charitable, scientific, testing for public safety, literary, educational, fostering national or international amateur sports competition, and preventing cruelty to children or animals.** "Charitable" is broad. It includes relieving the poor, advancing education or religion, and lessening the burdens of government.
 
-### Applying for Recognition
+### Applying for Recognition {/* #applying-for-recognition */}
 
 | Item | Rule |
 |---|---|
@@ -33,9 +37,9 @@ Every §501(c)(3) organization is presumed to be a **private foundation** unless
 
 ---
 
-## Keeping Exempt Status
+## Keeping Exempt Status {/* #keeping-exempt-status */}
 
-### What Can Cost an Organization Its Exemption
+### What Can Cost an Organization Its Exemption {/* #what-can-cost-an-organization-its-exemption */}
 
 | Problem | Rule |
 |---|---|
@@ -52,7 +56,7 @@ The political campaign prohibition is the one rule with no substantiality thresh
 
 :::
 
-### Annual Filing Requirements
+### Annual Filing Requirements {/* #annual-filing-requirements */}
 
 | Form | Who files |
 |---|---|
@@ -66,11 +70,11 @@ Churches are not required to file the annual information return. An organization
 
 ---
 
-## Excise Taxes That Apply Without Revoking Exemption
+## Excise Taxes That Apply Without Revoking Exemption {/* #excise-taxes-that-apply-without-revoking-exemption */}
 
 Revoking an exemption punishes the whole organization and the people it serves. For several abuses, the Code instead imposes excise taxes, either on the insiders who benefit or on the organization itself.
 
-### Excess Benefit Transactions (§4958)
+### Excess Benefit Transactions (§4958) {/* #excess-benefit-transactions-4958 */}
 
 **Intermediate sanctions** apply when a public charity (or a §501(c)(4) social welfare organization) gives an economic benefit to a **disqualified person**, such as an officer, director, or other insider with substantial influence, that exceeds the value the organization receives in return.
 
@@ -82,7 +86,7 @@ Revoking an exemption punishes the whole organization and the people it serves. 
 
 > **Example:** The executive director of an educational §501(c)(3) organization is paid \$500,000 when comparable positions pay \$300,000. The \$200,000 excess benefit triggers a 25% tax of **\$50,000** on the executive director. If the director does not correct it by repaying the excess, an additional 200% tax of **\$400,000** applies.
 
-### Other Excise Taxes
+### Other Excise Taxes {/* #other-excise-taxes */}
 
 The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) changed two excise taxes for tax years beginning after December 31, 2025. Both changes have been eligible for TCP testing since July 1, 2026.
 
@@ -97,9 +101,9 @@ Private foundations face their own set of excise taxes, including a tax on net i
 
 ---
 
-## Unrelated Business Income
+## Unrelated Business Income {/* #unrelated-business-income */}
 
-### What Makes Income Unrelated
+### What Makes Income Unrelated {/* #what-makes-income-unrelated */}
 
 An exempt organization pays tax on its **unrelated business taxable income (UBTI)** at the regular corporate rate of 21% (or trust rates, if it is organized as a trust). The purpose is fairness: an exempt organization should not have a tax advantage over a taxable business when it competes in a commercial activity. Income is unrelated business income only if all three elements are present:
 
@@ -111,7 +115,7 @@ An exempt organization pays tax on its **unrelated business taxable income (UBTI
 
 > **Example:** The Bear Museum, an educational §501(c)(3) organization, runs a gift shop. Sales of art books and reproductions of works in its collection further its educational purpose and are not unrelated business income. Regular sales of souvenir apparel and novelty items with no educational connection are unrelated business income.
 
-### Types of Unrelated Business Income
+### Types of Unrelated Business Income {/* #types-of-unrelated-business-income */}
 
 The blueprint asks you to recall the kinds of income that are taxed. The most common are:
 
@@ -122,7 +126,7 @@ The blueprint asks you to recall the kinds of income that are taxed. The most co
 - **All income from S corporation stock** the organization owns, including gain on its sale.
 - An exempt partner's **share of a partnership's unrelated business income**.
 
-### Income Excluded From UBTI
+### Income Excluded From UBTI {/* #income-excluded-from-ubti */}
 
 Even when the three-part test is met, most passive investment income is excluded, because it does not involve competing with taxable businesses:
 
@@ -136,7 +140,7 @@ Even when the three-part test is met, most passive investment income is excluded
 
 Certain activities are also excluded entirely: a business in which **substantially all the work is done by volunteers**; a business run primarily for the **convenience** of members, students, patients, or employees (such as a university cafeteria); the sale of **donated merchandise** (such as a thrift shop); **qualified sponsorship payments**, which acknowledge a sponsor without advertising its products; and **bingo** games that are legal where they are played.
 
-### Computing UBTI
+### Computing UBTI {/* #computing-ubti */}
 
 | Line | Amount |
 |---|---|
@@ -147,19 +151,19 @@ Certain activities are also excluded entirely: a business in which **substantial
 
 > **Example:** Grizzly Foundation, a §501(c)(3) organization, runs a public parking garage that is not related to its exempt purpose. The garage has \$150,000 of revenue and \$90,000 of directly connected expenses. UBTI is \$150,000 - \$90,000 - \$1,000 = **\$59,000**, and the tax is 21% × \$59,000 = **\$12,390**.
 
-### Debt-Financed Property
+### Debt-Financed Property {/* #debt-financed-property */}
 
 When an exempt organization buys income-producing property with borrowed money, part of the income (and part of any gain on sale) becomes UBTI, even if it would otherwise be excluded as rent or a capital gain. The taxable share is the **debt-financed percentage**: average acquisition indebtedness for the year divided by the property's average adjusted basis. The same percentage of the property's deductions is allowed.
 
 > **Example:** Panda Charitable Foundation buys an office building for \$1,000,000, financing \$600,000 with a mortgage, and rents it out for \$100,000 a year. For the first year, the debt-financed percentage is about \$600,000 / \$1,000,000 = 60%, so about 60% × \$100,000 = **\$60,000** of the rent is gross UBTI, even though real property rent is normally excluded. Sixty percent of the building's depreciation and interest expense is deductible against it.
 
-### Each Business Computed Separately
+### Each Business Computed Separately {/* #each-business-computed-separately */}
 
 Since 2018, an organization with more than one unrelated business must compute UBTI **separately for each one** (§512(a)(6)). A loss from one business cannot offset income from another, and a net operating loss from a business can be carried forward only against that same business.
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key rule |
 |---|---|

@@ -1,3 +1,7 @@
+---
+uid: bar-fiduciary-funds-financial-statements
+---
+
 # Fiduciary Funds Financial Statements
 
 Governments sometimes hold money that is not theirs to spend. A pension plan holds assets for retired employees. A county collects property taxes on behalf of school districts. A city manages a scholarship trust for local students. **Fiduciary funds** report these resources, which the government holds as a **trustee** or **custodian** for individuals, private organizations, or other governments.
@@ -6,7 +10,7 @@ Because these resources cannot be used for the government's own programs, they a
 
 ---
 
-## Identifying a Fiduciary Activity
+## Identifying a Fiduciary Activity {/* #identifying-a-fiduciary-activity */}
 
 GASB Statement No. 84, *Fiduciary Activities*, sets the test for when an activity is fiduciary. It turns on two questions: does the government **control** the assets, and are the assets really held for **someone else**?
 
@@ -19,7 +23,7 @@ If the government uses the assets for its own programs, or is deeply involved in
 
 ---
 
-## Types of Fiduciary Funds
+## Types of Fiduciary Funds {/* #types-of-fiduciary-funds */}
 
 Fiduciary activities are reported in four fund types, which FAR's [Governmental Accounting](../../far/specialized-reporting/governmental-accounting.md) chapter also introduces. The first three are trust funds, used when the assets are held in a qualifying trust. Custodial funds take everything else.
 
@@ -34,7 +38,7 @@ Custodial funds replaced the old **agency funds** when GASB 84 took effect (fisc
 
 ---
 
-## Measurement Focus and Basis of Accounting
+## Measurement Focus and Basis of Accounting {/* #measurement-focus-and-basis-of-accounting */}
 
 All fiduciary funds use the **economic resources measurement focus** and the **accrual basis of accounting**, the same as proprietary funds and the government-wide statements. Additions are recognized when earned and deductions when incurred, and investments are generally reported at fair value.
 
@@ -46,7 +50,7 @@ Fiduciary funds are **never** included in the government-wide financial statemen
 
 ---
 
-## Required Financial Statements
+## Required Financial Statements {/* #required-financial-statements */}
 
 Fiduciary funds present exactly **two** statements, with a column for each fiduciary fund type. Any **fiduciary component units**, such as a legally separate pension plan that is a component unit of the government, are reported in these statements together with the primary government's own fiduciary funds (see [Financial Reporting Entity](financial-reporting-entity.md)).
 
@@ -69,7 +73,7 @@ The statement of changes ends with the net increase (decrease) in fiduciary net 
 
 ---
 
-## Example: Pension Trust Fund
+## Example: Pension Trust Fund {/* #example-pension-trust-fund */}
 
 **Bear City Employees' Pension Trust Fund, Trial Balance, June 30, 20X7**
 
@@ -92,7 +96,7 @@ The statement of changes ends with the net increase (decrease) in fiduciary net 
 
 To prepare the statements, sort the accounts: the asset and liability accounts go to the statement of fiduciary net position, and the addition and deduction accounts go to the statement of changes.
 
-### Statement of Fiduciary Net Position
+### Statement of Fiduciary Net Position {/* #statement-of-fiduciary-net-position */}
 
 **Bear City Employees' Pension Trust Fund, Statement of Fiduciary Net Position, June 30, 20X7**
 
@@ -110,7 +114,7 @@ To prepare the statements, sort the accounts: the asset and liability accounts g
 | **Total liabilities** | **\$550,000** |
 | **Net position restricted for pensions** | **\$51,100,000** |
 
-### Statement of Changes in Fiduciary Net Position
+### Statement of Changes in Fiduciary Net Position {/* #statement-of-changes-in-fiduciary-net-position */}
 
 **Bear City Employees' Pension Trust Fund, Statement of Changes in Fiduciary Net Position, Year Ended June 30, 20X7**
 
@@ -132,7 +136,7 @@ To prepare the statements, sort the accounts: the asset and liability accounts g
 
 The two statements tie: \$44,900,000 + \$6,200,000 = \$51,100,000, which equals total assets of \$51,650,000 less total liabilities of \$550,000. Checking that tie is the fastest way to catch an error on an exam simulation.
 
-### Summary Journal Entries
+### Summary Journal Entries {/* #summary-journal-entries */}
 
 The year's activity can be summarized in three entries. Contributions were received in cash except for \$800,000 still due from the employer:
 
@@ -165,7 +169,7 @@ Dr. Administrative Expenses[ded] 300,000
 
 ---
 
-## Custodial Fund Example
+## Custodial Fund Example {/* #custodial-fund-example */}
 
 **Bear County** collects property taxes for three school districts. During the year it collects \$12,000,000 and distributes \$11,500,000 to the districts.
 
@@ -185,7 +189,7 @@ Custodial funds that normally hold resources for three months or less may report
 
 ---
 
-## What Fiduciary Funds Do Not Include
+## What Fiduciary Funds Do Not Include {/* #what-fiduciary-funds-do-not-include */}
 
 | Item | Correct Fund or Reporting |
 |---|---|
@@ -197,7 +201,7 @@ Custodial funds that normally hold resources for three months or less may report
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Characteristic | Pension Trust | Investment Trust | Private-Purpose Trust | Custodial |
 |---|---|---|---|---|

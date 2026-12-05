@@ -1,10 +1,14 @@
+---
+uid: aud-attestation-engagements
+---
+
 # Attestation Engagements
 
 CPAs are asked to report on far more than historical financial statements: a company's compliance with a loan agreement, the controls at a service organization, a financial forecast, or the effects of an acquisition shown in pro forma statements. The AICPA's **Statements on Standards for Attestation Engagements (SSAEs)**, codified in the **AT-C sections**, give all of these engagements a common framework. This chapter first sets out the shared vocabulary, then covers the three engagement types (examination, review, and agreed-upon procedures), and finally the special subject matters the exam likes to test: prospective financial information, pro forma information, and compliance.
 
 ---
 
-## The Building Blocks: Subject Matter, Criteria, and Assertions
+## The Building Blocks: Subject Matter, Criteria, and Assertions {/* #the-building-blocks-subject-matter-criteria-and-assertions */}
 
 Every attestation engagement measures a **subject matter** against **criteria**. The subject matter is the thing being reported on, such as an entity's cybersecurity program, its compliance with a contract, or a forecast. The criteria are the benchmarks used to measure or evaluate it, such as a published control framework or the terms of the contract.
 
@@ -23,7 +27,7 @@ The **responsible party** is the party responsible for the subject matter, usual
 
 ---
 
-## Three Types of Attestation Engagements
+## Three Types of Attestation Engagements {/* #three-types-of-attestation-engagements */}
 
 | Type | Level of Assurance | Nature of Procedures | Report Expression |
 |---|---|---|---|
@@ -35,7 +39,7 @@ The assurance ladder mirrors the one for financial statements: an examination is
 
 ---
 
-## Examination Engagements
+## Examination Engagements {/* #examination-engagements */}
 
 An **examination** gives the highest level of assurance available under the SSAEs: **reasonable assurance**. The practitioner plans and performs procedures to obtain sufficient appropriate evidence and then expresses an **opinion**. There are two kinds of examination:
 
@@ -50,7 +54,7 @@ When the subject matter is **materially misstated**, the practitioner expresses 
 
 ---
 
-## Review Engagements
+## Review Engagements {/* #review-engagements */}
 
 A **review** under AT-C 210 (as revised by SSAE 22) provides **limited assurance**. The practitioner performs mainly inquiry and analytical procedures and reports a conclusion in negative-assurance form. Reviews are useful when users want some comfort at a lower cost than an examination.
 
@@ -64,7 +68,7 @@ The SSAEs do **not** permit a review of **prospective financial information**, *
 
 ---
 
-## Agreed-Upon Procedures Engagements
+## Agreed-Upon Procedures Engagements {/* #agreed-upon-procedures-engagements */}
 
 In an **agreed-upon procedures (AUP) engagement** under AT-C 215, the practitioner performs specific procedures and reports the **findings**. The **engaging party** agrees to the procedures and acknowledges that they are appropriate for its purpose. The practitioner gives no opinion or conclusion; users draw their own conclusions from the findings. Because the findings must be factual, procedures have to be specific (for example, "compare the invoice total to the amount recorded in the receivables ledger"), not vague ("review the receivables for reasonableness").
 
@@ -86,7 +90,7 @@ The AUP report includes:
 
 ---
 
-## Prospective Financial Statements
+## Prospective Financial Statements {/* #prospective-financial-statements */}
 
 **Prospective financial statements** look forward. They come in two forms that differ in their assumptions and in who may use them:
 
@@ -101,7 +105,7 @@ A practitioner may **examine**, **compile**, or perform **agreed-upon procedures
 
 ---
 
-## Pro Forma Financial Information
+## Pro Forma Financial Information {/* #pro-forma-financial-information */}
 
 **Pro forma financial information** shows the effects of a transaction, such as an acquisition or divestiture, on historical financial statements as if the transaction had occurred at an earlier date. Under AT-C 310, a practitioner may **examine** or **review** pro forma information. The historical statements it is built on must have been **audited or reviewed**, and the assurance on the pro forma information cannot exceed the assurance on the historical statements: an examination of pro forma information requires audited historical statements. An accountant can also compile pro forma information, but that is an SSARS engagement (AR-C 120), not an attestation engagement.
 
@@ -109,19 +113,19 @@ A practitioner may **examine**, **compile**, or perform **agreed-upon procedures
 
 ---
 
-## Compliance Attestation
+## Compliance Attestation {/* #compliance-attestation */}
 
 Under **AT-C 315**, a practitioner may **examine** an entity's compliance with specified requirements (laws, regulations, contracts, or grants) or perform **agreed-upon procedures** on compliance or on internal control over compliance. A review is not available. The [Reporting on Compliance](./reporting-on-compliance.md) chapter covers these engagements and their reports in detail.
 
 ---
 
-## Using the Work of Other Practitioners
+## Using the Work of Other Practitioners {/* #using-the-work-of-other-practitioners */}
 
 Some attestation engagements involve more than one firm. **SSAE 23** aligned the attestation standards with the quality management standards and replaced the old term "other practitioner" with two terms. A **participating practitioner** performs work on the engagement as a member of the engagement team, under the engagement partner's direction and supervision. A **referred-to practitioner** reports on part of the subject matter and is not on the engagement team; the practitioner's report may refer to that work. SSAE 23 applies to engagements beginning on or after December 15, 2025.
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Engagement | Assurance | Report Expression | Key Point |
 |---|---|---|---|

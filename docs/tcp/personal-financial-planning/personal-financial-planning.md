@@ -1,16 +1,20 @@
+---
+uid: tcp-personal-financial-planning
+---
+
 # Personal Financial Planning
 
-## Introduction
+## Introduction {/* #introduction */}
 
 Personal financial planning is where TCP looks past the current year's return. A CPA reviewing a client's Form 1040 sees the retirement contributions, the investment income, the tuition payments, and the insurance premiums, and is often the first adviser to notice that a different choice would leave the client better off. The blueprint tests that role. You need to know the advantages and disadvantages of retirement plans, investments, education funding tools, and insurance, and to understand how ownership and beneficiary designations decide who receives an asset at death. You also need to prepare comparison schedules and compute after-tax returns. This chapter takes those topics in that order.
 
 ---
 
-## Retirement Plans
+## Retirement Plans {/* #retirement-plans */}
 
 Every retirement account answers the same three questions: are contributions made with pretax or after-tax dollars, how are earnings taxed while they stay in the account, and how are withdrawals taxed. Most of the planning follows from the answers.
 
-### Traditional IRA
+### Traditional IRA {/* #traditional-ira */}
 
 | Feature | Detail |
 |---|---|
@@ -21,7 +25,7 @@ Every retirement account answers the same three questions: are contributions mad
 | **Required minimum distributions (RMDs)** | Must begin by April 1 of the year after the owner reaches the applicable age (73, rising to 75 for people born in 1960 or later) |
 | **Early withdrawal** | 10% additional tax before age 59½, with exceptions such as disability, qualified higher education expenses, and up to \$10,000 for a first home |
 
-### Roth IRA
+### Roth IRA {/* #roth-ira */}
 
 | Feature | Detail |
 |---|---|
@@ -31,7 +35,7 @@ Every retirement account answers the same three questions: are contributions mad
 | **Ordering of withdrawals** | Contributions come out first (always tax-free and penalty-free), then conversions, then earnings |
 | **RMDs** | None during the owner's lifetime |
 
-### 401(k) Plans
+### 401(k) Plans {/* #401k-plans */}
 
 | Feature | Detail |
 |---|---|
@@ -42,7 +46,7 @@ Every retirement account answers the same three questions: are contributions mad
 | **RMDs (traditional)** | Begin at the applicable age; an employee who is not a 5% owner can generally wait until retiring from that employer |
 | **Loans** | A plan may allow loans up to the lesser of \$50,000 or half the vested balance; IRAs cannot make loans |
 
-### Annuities
+### Annuities {/* #annuities */}
 
 An **annuity** is a contract, usually with an insurance company, that exchanges a lump sum or a series of premiums for a stream of payments. A nonqualified annuity, bought with after-tax money outside a retirement plan, has no contribution limit and grows tax-deferred.
 
@@ -58,7 +62,7 @@ An **annuity** is a contract, usually with an insurance company, that exchanges 
 
 Buying an annuity inside an IRA or 401(k) rarely makes sense. The account already defers tax, so the annuity adds cost without adding a tax benefit.
 
-### Employer Plans: Defined Contribution versus Defined Benefit
+### Employer Plans: Defined Contribution versus Defined Benefit {/* #employer-plans-defined-contribution-versus-defined-benefit */}
 
 | Feature | Defined Contribution (e.g., 401(k)) | Defined Benefit (Pension) |
 |---|---|---|
@@ -68,7 +72,7 @@ Buying an annuity inside an IRA or 401(k) rarely makes sense. The account alread
 | **Employer cost** | Predictable (the match or contribution percentage) | Variable and potentially large |
 | **Vesting** | Employer contributions may vest over time | Benefits vest under the plan's terms |
 
-### Preparing a Retirement Plan Comparison Schedule
+### Preparing a Retirement Plan Comparison Schedule {/* #preparing-a-retirement-plan-comparison-schedule */}
 
 The blueprint asks you to prepare a schedule that helps a client choose among plans. The core of most schedules is an after-tax comparison of pretax and Roth contributions. The rule is simple: if the tax rate at withdrawal will be lower than the rate today, the pretax account wins; if it will be higher, the Roth wins; if the rates are the same, the two come out equal.
 
@@ -89,11 +93,11 @@ A complete schedule adds the other rows a client cares about: each plan's contri
 
 ---
 
-## Investment Options and Risk
+## Investment Options and Risk {/* #investment-options-and-risk */}
 
 The blueprint asks you to understand the risks of common investments and to compute their return net of tax.
 
-### Types of Investment Risk
+### Types of Investment Risk {/* #types-of-investment-risk */}
 
 | Risk | Description |
 |---|---|
@@ -104,7 +108,7 @@ The blueprint asks you to understand the risks of common investments and to comp
 | **Liquidity risk** | The investment cannot be sold quickly at a fair price |
 | **Reinvestment risk** | Cash flows must be reinvested at lower rates |
 
-### Comparing Investments
+### Comparing Investments {/* #comparing-investments */}
 
 | Investment | Main Risks | Tax Treatment of Returns |
 |---|---|---|
@@ -115,7 +119,7 @@ The blueprint asks you to understand the risks of common investments and to comp
 
 For equities, the timing of the tax matters as much as the rate. Appreciation is not taxed until the stock is sold, and appreciation still held at death escapes income tax entirely because the heirs' basis steps up to fair market value.
 
-### Return on Investment Net of Tax
+### Return on Investment Net of Tax {/* #return-on-investment-net-of-tax */}
 
 The after-tax return on a taxable investment is:
 
@@ -137,11 +141,11 @@ High-income investors may also owe the 3.8% net investment income tax on taxable
 
 ---
 
-## Education Funding
+## Education Funding {/* #education-funding */}
 
 The blueprint covers four ways to pay for postsecondary education: qualified tuition programs, student loans, grants, and scholarships. OBBBA also created a new account for children that families will compare with a 529 plan.
 
-### Qualified Tuition Programs (529 Plans)
+### Qualified Tuition Programs (529 Plans) {/* #qualified-tuition-programs-529-plans */}
 
 | Feature | Detail |
 |---|---|
@@ -152,7 +156,7 @@ The blueprint covers four ways to pay for postsecondary education: qualified tui
 | **Nonqualified distributions** | The earnings portion is ordinary income plus a 10% additional tax. The additional tax is waived to the extent of tax-free scholarships, and on the beneficiary's death or disability. |
 | **Flexibility** | Change the beneficiary to another family member; roll over to an ABLE account for a beneficiary with a disability (made permanent by OBBBA); or roll limited amounts into the beneficiary's Roth IRA once the account is 15 years old (up to \$35,000 over the beneficiary's lifetime, within the annual Roth limit) |
 
-### Trump Accounts
+### Trump Accounts {/* #trump-accounts */}
 
 OBBBA created a new savings account for children, the **Trump account** (§530A). It is a traditional IRA set up for a child under 18 and opened by an election on Form 4547. Contributions could begin on July 4, 2026.
 
@@ -167,7 +171,7 @@ OBBBA created a new savings account for children, the **Trump account** (§530A)
 
 For paying for college, a 529 plan is usually the better tool, because qualified 529 withdrawals are entirely tax-free while Trump account withdrawals are taxable except for basis. A Trump account works more like an early start on retirement savings, with tax deferred for decades.
 
-### Coordinating 529 Plans with Education Credits
+### Coordinating 529 Plans with Education Credits {/* #coordinating-529-plans-with-education-credits */}
 
 The same expenses cannot support both a tax-free 529 distribution and an education credit. A common plan is to pay \$4,000 of tuition from other funds, which earns the full \$2,500 American opportunity tax credit, and pay the remaining costs from the 529.
 
@@ -181,13 +185,13 @@ The same expenses cannot support both a tax-free 529 distribution and an educati
 
 A missing SSN or EIN is treated as a math error, so the IRS can deny the credit without an audit.
 
-### Student Loans
+### Student Loans {/* #student-loans */}
 
 Interest on qualified student loans is deductible above the line, up to \$2,500 a year, and phased out at higher MAGI (indexed). The deduction is not available to married taxpayers filing separately or to someone claimed as a dependent.
 
 Employers can pay up to \$5,250 a year of an employee's student loan principal or interest tax-free through an educational assistance program (§127). OBBBA made this permanent, with the \$5,250 indexed after 2026 (\$5,400 for 2027). Loans discharged because of the student's death or total and permanent disability are permanently excluded from income. The broader exclusion for other student loan discharges in 2021 through 2025 has expired, so most other forgiven student debt is taxable unless another exclusion applies, such as insolvency or public service loan forgiveness.
 
-### Grants and Scholarships
+### Grants and Scholarships {/* #grants-and-scholarships */}
 
 A **qualified scholarship** or grant is tax-free to a degree candidate to the extent it pays tuition, required fees, books, supplies, and equipment. Amounts for room, board, and travel are taxable, and so are payments for teaching or research services the student must perform. A tax-free scholarship also reduces the expenses that count toward the education credits and tax-free 529 distributions.
 
@@ -199,11 +203,11 @@ For families who can start saving early, a 529 plan usually beats borrowing late
 
 ---
 
-## Insurance for Risk Mitigation
+## Insurance for Risk Mitigation {/* #insurance-for-risk-mitigation */}
 
 Insurance planning questions focus on what each type of policy is for and how it is taxed. You will not need actuarial calculations.
 
-### Life Insurance
+### Life Insurance {/* #life-insurance */}
 
 | Feature | Detail |
 |---|---|
@@ -216,7 +220,7 @@ Insurance planning questions focus on what each type of policy is for and how it
 
 Who owns the policy matters. Transferring a policy to an irrevocable life insurance trust keeps the proceeds out of the insured's estate, provided the insured survives the transfer by three years. Business owners also need to watch their buy-sell agreements. In *Connelly v. United States* (2024), the Supreme Court held that when a corporation owns life insurance to fund the redemption of a deceased shareholder's stock, the proceeds increase the corporation's value for estate tax, and the obligation to redeem the shares does not offset them. A cross-purchase agreement, in which the owners insure each other, keeps the proceeds out of the corporation's value.
 
-### Long-Term Care Insurance
+### Long-Term Care Insurance {/* #long-term-care-insurance */}
 
 | Feature | Detail |
 |---|---|
@@ -224,7 +228,7 @@ Who owns the policy matters. Transferring a policy to an irrevocable life insura
 | **Premiums** | Qualified long-term care premiums count as medical expenses, up to age-based limits (indexed), subject to the 7.5% of AGI floor; self-employed individuals can deduct them above the line |
 | **Benefits** | Generally tax-free up to a per diem limit (indexed) or the actual cost of care |
 
-### Umbrella Liability Policies
+### Umbrella Liability Policies {/* #umbrella-liability-policies */}
 
 | Feature | Detail |
 |---|---|
@@ -234,11 +238,11 @@ Who owns the policy matters. Transferring a policy to an irrevocable life insura
 
 ---
 
-## Legal Ownership of Assets and Beneficiary Designations
+## Legal Ownership of Assets and Beneficiary Designations {/* #legal-ownership-of-assets-and-beneficiary-designations */}
 
 How an asset is titled decides three things at death: who receives it, whether it goes through probate, and how much of it is included in the gross estate (and therefore gets a new basis). For 2026, the basic exclusion amount is \$15,000,000 per person, fixed by OBBBA for 2026 and indexed after that (\$15,480,000 for 2027), and portability lets a surviving spouse use the deceased spouse's unused exclusion. With exclusions that large, most clients owe no estate tax, so ownership planning usually turns on income tax basis, probate, and making sure assets reach the intended people. The estate and gift tax system itself is covered in [Gift Taxation](/tcp/gift-taxation).
 
-### Forms of Ownership
+### Forms of Ownership {/* #forms-of-ownership */}
 
 | Ownership Type | Key Features | Included in the Decedent's Gross Estate |
 |---|---|---|
@@ -254,7 +258,7 @@ Inherited property generally takes a basis equal to its FMV at the date of death
 
 :::
 
-### Beneficiary Designations
+### Beneficiary Designations {/* #beneficiary-designations */}
 
 Beneficiary designations on retirement accounts, life insurance, and payable-on-death or transfer-on-death accounts **override** the will. If a client's will leaves everything to the children but the IRA beneficiary form still names a former spouse, the former spouse receives the IRA.
 
@@ -276,7 +280,7 @@ A common planning mistake is failing to update beneficiary designations after ma
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Concept |
 |---|---|

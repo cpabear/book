@@ -1,8 +1,12 @@
+---
+uid: far-partnerships
+---
+
 # Partnership Accounting
 
 A **partnership** is an association of two or more persons who carry on a business as co-owners for profit. Instead of common stock and retained earnings, a partnership tracks each owner's stake in a separate **capital account**, and most of partnership accounting is about moving amounts into, out of, and between those accounts. The FAR blueprint lists capital account activity in pass-through entities among the equity transactions you should be able to journalize. For a partnership, that activity is forming the partnership, dividing profits and recording drawings, admitting a new partner, a partner's withdrawal, and liquidation. Limited liability companies (LLCs) taxed as partnerships keep a capital account for each member and use the same entries. This chapter takes the events in the order a partnership lives through them.
 
-## Capital Accounts and Taxation
+## Capital Accounts and Taxation {/* #capital-accounts-and-taxation */}
 
 Each partner's capital account increases with contributions and allocated income, and decreases with withdrawals (drawings) and allocated losses:
 
@@ -19,7 +23,7 @@ Partnerships are **not separate taxable entities**. Income and losses pass throu
 
 ---
 
-## Formation
+## Formation {/* #formation */}
 
 Each partner's contribution is recorded at **fair value** on the date of contribution, because that is the economic value each partner is putting at risk. If the partnership assumes a liability attached to a contributed asset, that partner's capital account is credited for the net amount.
 
@@ -40,7 +44,7 @@ After formation, total partnership capital is \$180,000 (Bear \$80,000 + Polar \
 
 ---
 
-## Dividing Profits and Losses
+## Dividing Profits and Losses {/* #dividing-profits-and-losses */}
 
 Partners share profits and losses according to their **partnership agreement**. If the agreement is **silent**, partners share them **equally**, regardless of capital balances or time devoted to the business. If it states a ratio for profits but not for losses, losses are shared in the profit ratio. Agreements commonly combine three steps:
 
@@ -68,7 +72,7 @@ Dr. Income Summary[clr] 170,000
 
 Salary and interest allowances are **not expenses** of the partnership. They are only steps in dividing profit, and they are allocated in full even if net income is less than the total allowances. In that case, the remainder is **negative** and is allocated to the partners as a loss in the residual ratio. If Kodiak had earned only \$115,000, the remainder would be a \$20,000 loss, and Bear's share would be \$52,000 (\$60,000 - 40% × \$20,000).
 
-### Drawings
+### Drawings {/* #drawings */}
 
 Partners often withdraw cash during the year in anticipation of their share of profit. Each withdrawal is debited to the partner's **drawing account**, a temporary account that is closed to the capital account at year-end. Drawings are distributions to owners, not expenses, so they do not affect net income or its division. If Bear withdrew \$50,000 during the year, the closing entry is:
 
@@ -82,7 +86,7 @@ Bear's ending capital is \$224,000: beginning capital of \$200,000, plus the \$7
 
 ---
 
-## Admitting a New Partner
+## Admitting a New Partner {/* #admitting-a-new-partner */}
 
 A new partner can join in one of two ways, and the accounting is completely different.
 
@@ -97,7 +101,7 @@ Dr. Bear, Capital[e] 60,000
 
 When the contribution and the share differ, the partnership agreement specifies one of two methods. The **bonus method** keeps total capital equal to prior capital plus the contribution and reallocates capital among the partners. The **goodwill method** records goodwill so that each partner's capital reflects the implied value of the business. The examples below all start from the same partnership: Kodiak Partners has total capital of \$200,000 (Bear \$120,000, Polar \$80,000), and Bear and Polar share profits equally.
 
-### Bonus Method
+### Bonus Method {/* #bonus-method */}
 
 **Bonus to existing partners.** Grizzly contributes \$160,000 for a 25% interest. Total capital after admission is \$360,000 (\$200,000 + \$160,000), so Grizzly's 25% share is \$90,000. Grizzly paid \$70,000 more than the book value received, and that excess is a bonus to Bear and Polar in their profit-and-loss ratio (\$35,000 each):
 
@@ -117,7 +121,7 @@ Dr. Polar, Capital[e] 10,000
     Cr. Cub, Capital[e] 60,000
 ```
 
-### Goodwill Method
+### Goodwill Method {/* #goodwill-method */}
 
 **Goodwill to existing partners.** Use the same facts as the first bonus example: Grizzly contributes \$160,000 for a 25% interest. If \$160,000 buys 25%, the whole partnership is implicitly worth \$640,000 (\$160,000 ÷ 0.25). Recorded capital after the contribution would be only \$360,000, so the implied goodwill is \$280,000, credited to the existing partners in their profit-and-loss ratio:
 
@@ -154,7 +158,7 @@ Compare the contribution with the book value of the share received. If the new p
 
 ---
 
-## Withdrawal of a Partner
+## Withdrawal of a Partner {/* #withdrawal-of-a-partner */}
 
 When a partner withdraws and is paid from partnership assets, the payment rarely equals the partner's capital balance. The difference is handled with either the bonus or the goodwill method.
 
@@ -184,7 +188,7 @@ Grizzly's capital is now \$85,000, and the partnership pays it out by debiting G
 
 ---
 
-## Liquidation
+## Liquidation {/* #liquidation */}
 
 **Liquidation** winds down the partnership: it sells its assets, pays its creditors, and distributes what is left to the partners. The steps are always in this order:
 
@@ -195,7 +199,7 @@ Grizzly's capital is now \$85,000, and the partnership pays it out by debiting G
 
 The last step is the most commonly tested point. After gains and losses have been allocated, each capital balance is exactly what that partner is owed, so the profit-and-loss ratio no longer matters.
 
-### A Simple Liquidation
+### A Simple Liquidation {/* #a-simple-liquidation */}
 
 Bear, Polar, and Panda decide to liquidate Kodiak Partners. They share profits and losses 50:30:20. Before liquidation, the partnership has cash of \$30,000, noncash assets of \$270,000, liabilities of \$60,000, and capital balances of Bear \$120,000, Polar \$72,000, and Panda \$48,000. The noncash assets are sold for \$180,000, a loss of \$90,000:
 
@@ -216,7 +220,7 @@ The partnership pays the \$60,000 of liabilities, leaving cash of \$150,000 (\$3
 | Panda | \$48,000 | (\$18,000) | \$30,000 |
 | **Total** | **\$240,000** | **(\$90,000)** | **\$150,000** |
 
-### Capital Deficiencies
+### Capital Deficiencies {/* #capital-deficiencies */}
 
 A **capital deficiency** occurs when a partner's capital account has a **debit balance** after realization losses are allocated. The deficient partner owes that amount to the partnership.
 

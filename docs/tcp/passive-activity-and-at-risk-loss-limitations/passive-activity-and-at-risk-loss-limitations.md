@@ -1,6 +1,10 @@
+---
+uid: tcp-passive-activity-and-at-risk-loss-limitations
+---
+
 # Passive Activity and At-Risk Loss Limitations
 
-## Introduction
+## Introduction {/* #introduction */}
 
 A loss on a tax return is not always a deduction. When an individual is allocated a loss from a partnership, an S corporation, or a rental property, the loss must clear a series of hurdles before it can offset wages or investment income. Each hurdle asks a different question: does the owner have enough basis, is the owner's money truly at risk, did the owner participate in the activity, and is the year's total business loss too large? This chapter takes the hurdles in the order the Code applies them, then covers the release of suspended losses when an activity is sold. [Review Exercise: Basis Schedules](../entity-tax-compliance/reviewing-basis-schedules.md) shows how to review a client's schedules to confirm that each dollar of loss landed in the right place.
 
@@ -8,7 +12,7 @@ TCP tests these rules more deeply than REG, mostly through calculations and sche
 
 ---
 
-## The Order of the Limits
+## The Order of the Limits {/* #the-order-of-the-limits */}
 
 A loss that fails a hurdle stops there and is tracked separately. Only the amount that clears one hurdle moves on to the next.
 
@@ -23,7 +27,7 @@ The basis rules for each entity type are covered in the [S Corporations](/tcp/en
 
 ---
 
-## At-Risk Rules (IRC §465)
+## At-Risk Rules (IRC §465) {/* #at-risk-rules-irc-465 */}
 
 The at-risk rules limit a deductible loss to the amount the taxpayer could actually lose in the activity: the cash and property the taxpayer has put in, plus debt the taxpayer is personally responsible for repaying. The rules apply activity by activity to individuals (and to closely held C corporations), and the amount at risk is measured at the end of the tax year.
 
@@ -55,7 +59,7 @@ For rental real estate, the source of the mortgage decides the amount at risk.
 
 ---
 
-## Passive Activity Loss Rules (IRC §469)
+## Passive Activity Loss Rules (IRC §469) {/* #passive-activity-loss-rules-irc-469 */}
 
 Money truly at risk may still not be deductible if the taxpayer is only an investor. The passive activity rules divide income into three baskets and let passive losses offset only passive income.
 
@@ -69,7 +73,7 @@ A **passive activity** is a trade or business in which the taxpayer does not mat
 
 A few arrangements that look like rentals are not "rental activities" under the regulations, most often property whose average customer use is 7 days or less, such as a vacation home rented by the night. For those, the ordinary material participation tests decide whether the activity is passive.
 
-### Material Participation Tests
+### Material Participation Tests {/* #material-participation-tests */}
 
 **Material participation** means involvement in the operations on a regular, continuous, and substantial basis. A taxpayer materially participates if they meet **any one** of seven tests:
 
@@ -85,17 +89,17 @@ A few arrangements that look like rentals are not "rental activities" under the 
 
 A limited partner can generally qualify only under tests 1, 5, or 6.
 
-### Netting Passive Gains and Losses
+### Netting Passive Gains and Losses {/* #netting-passive-gains-and-losses */}
 
 Passive income and losses from all of a taxpayer's passive activities are netted each year. A net passive gain is taxed normally. A net passive loss is **suspended** and carried forward indefinitely. The suspended loss is allocated among the activities that produced losses, so it can be released later when a specific activity is sold.
 
 > **Example:** Pat has three passive activities: Activity A produced a \$25,000 gain, Activity B a \$40,000 loss, and Activity C a \$10,000 gain. Net passive result: \$25,000 + \$10,000 - \$40,000 = (\$5,000). The \$5,000 net passive loss is suspended and assigned to Activity B, the only loss activity. Pat cannot deduct it against wages or portfolio income.
 
-### Rental Real Estate: Two Exceptions
+### Rental Real Estate: Two Exceptions {/* #rental-real-estate-two-exceptions */}
 
 Rental activities are passive by definition, but two exceptions let owners of rental real estate use losses against other income.
 
-#### Exception 1: The \$25,000 Allowance for Active Participation
+#### Exception 1: The \$25,000 Allowance for Active Participation {/* #exception-1-the-25000-allowance-for-active-participation */}
 
 An individual who **actively participates** in a rental real estate activity may deduct up to **\$25,000** a year of rental losses against nonpassive income. Active participation is a much lower standard than material participation. It requires bona fide involvement in management decisions, such as approving tenants, setting rents, and approving repairs, and it can be met even when a property manager handles daily operations.
 
@@ -109,7 +113,7 @@ These amounts are fixed in the statute and not indexed. A married taxpayer filin
 
 > **Example:** Alex owns a rental house and actively participates in its management. Alex's rental loss for the year is \$30,000, and MAGI is \$120,000. The \$25,000 allowance is reduced by 50% × (\$120,000 - \$100,000) = \$10,000, leaving \$15,000. Alex deducts \$15,000 of the rental loss against nonpassive income, and the remaining \$15,000 is suspended.
 
-#### Exception 2: Real Estate Professionals
+#### Exception 2: Real Estate Professionals {/* #exception-2-real-estate-professionals */}
 
 A taxpayer who qualifies as a **real estate professional** under §469(c)(7) is not automatically passive in rental real estate. To qualify for the year, the taxpayer must:
 
@@ -124,7 +128,7 @@ Qualifying is only the first step: each rental is nonpassive only if the taxpaye
 
 ---
 
-## Excess Business Loss Limitation (IRC §461(l))
+## Excess Business Loss Limitation (IRC §461(l)) {/* #excess-business-loss-limitation-irc-461l */}
 
 The last hurdle applies to noncorporate taxpayers with large business losses. After the other limits, the taxpayer's total deductions from all trades or businesses may exceed total business income and gains by no more than an annual threshold, which is indexed: \$256,000 (\$512,000 for joint filers) for 2026, and \$264,000 (\$528,000 for joint filers) for 2027. The **excess business loss** is not lost. It is carried forward as part of the taxpayer's net operating loss (NOL) in the next year. Wages are not business income for this purpose, so a large business loss cannot offset a spouse's salary without limit.
 
@@ -134,7 +138,7 @@ OBBBA made this limit permanent (it had been scheduled to end after 2028) and re
 
 ---
 
-## Disposition of a Passive Activity
+## Disposition of a Passive Activity {/* #disposition-of-a-passive-activity */}
 
 Suspended passive losses are not lost. When a taxpayer makes a **fully taxable disposition** of the **entire interest** in a passive activity to an **unrelated** party, all suspended losses from that activity are released. They first offset any gain on the sale and other passive income; the rest is treated as a nonpassive loss, deductible against any type of income.
 
@@ -150,13 +154,13 @@ Suspended passive losses are not lost. When a taxpayer makes a **fully taxable d
 
 ---
 
-## Reviewing Basis Schedules and Supporting Documentation
+## Reviewing Basis Schedules and Supporting Documentation {/* #reviewing-basis-schedules-and-supporting-documentation */}
 
 The blueprint asks you to review an owner's basis schedules and the source documents behind them, and to confirm how a loss was split among the amounts suspended under the at-risk rules, the amounts suspended under the passive rules, and the amount allowed. Work the hurdles in the order above, carry each suspended amount under the limit that suspended it, and remember that basis and the amount at risk fall by the loss that cleared them even when a later limit suspends it. [Review Exercise: Basis Schedules](../entity-tax-compliance/reviewing-basis-schedules.md) works through a full allocation for an S corporation owner who is also a limited partner, with errors planted in the draft.
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Concept | Key Rule |
 |---|---|

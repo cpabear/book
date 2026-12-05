@@ -1,10 +1,14 @@
+---
+uid: aud-auditing-inventory-and-cost-of-sales
+---
+
 # Auditing Inventory and Cost of Sales
 
 Inventory is often one of the largest assets on the balance sheet, and it is hard to audit from the records alone. Quantities can be inflated, goods can be counted that belong to someone else, and items that will never sell can sit on the books at full cost. Because ending inventory flows straight into cost of sales, an error in one is an error in the other. This chapter follows the inventory audit in the order the auditor performs it: observing the physical count, dealing with inventory held by others, testing valuation, testing cutoff, and using analytical procedures on cost of sales.
 
 ---
 
-## Observing the Physical Count
+## Observing the Physical Count {/* #observing-the-physical-count */}
 
 When inventory is material, AU-C 501 (and PCAOB AS 2510 for issuers) requires the auditor to obtain evidence about its **existence and condition** by **attending the physical count**, unless that is impracticable, and by performing procedures on the final inventory records to confirm that they reflect the count results.
 
@@ -30,7 +34,7 @@ Not every count happens on the balance sheet date. If the count takes place befo
 
 ---
 
-## Inventory Held by Others
+## Inventory Held by Others {/* #inventory-held-by-others */}
 
 Some inventory sits outside the entity's own facilities: in a public warehouse, with a processor, or on consignment with a retailer. When that inventory is material, the auditor obtains evidence about its existence and condition by one or both of the following:
 
@@ -45,7 +49,7 @@ Ownership runs the other way, too. Goods the entity has shipped **out** on consi
 
 ---
 
-## Valuation
+## Valuation {/* #valuation */}
 
 Inventory is measured at the lower of cost and net realizable value (lower of cost or market for entities using LIFO or the retail method). The auditor tests both halves:
 
@@ -58,7 +62,7 @@ Obsolete and slow-moving goods are the classic valuation risk. Observation at th
 
 ---
 
-## Cutoff and Ownership
+## Cutoff and Ownership {/* #cutoff-and-ownership */}
 
 Cutoff testing makes sure inventory transactions near year-end land in the right period, using the receiving and shipping document numbers the auditor recorded at the count.
 
@@ -71,13 +75,13 @@ An inventory cutoff error always has a partner: a purchase recorded in the wrong
 
 ---
 
-## Cost of Sales
+## Cost of Sales {/* #cost-of-sales */}
 
 Because cost of sales equals beginning inventory plus purchases minus ending inventory, much of the evidence for cost of sales comes from the inventory and purchases testing above. The auditor adds **analytical procedures**: comparing gross margin by product line and by month to the prior year, budgets, and industry data, and computing inventory turnover. A gross margin that jumps in the last month of the year can point to overstated ending inventory, since every dollar of overstated inventory is a dollar of understated cost of sales.
 
 ---
 
-## Presentation and Disclosure
+## Presentation and Disclosure {/* #presentation-and-disclosure */}
 
 Finally, the auditor checks that the notes disclose the costing method, the major categories of inventory (raw materials, work in process, finished goods), significant write-downs, and any inventory **pledged as collateral**. Bear Co., for example, uses FIFO and reports \$2.1 million of raw materials, \$0.8 million of work in process, and \$3.5 million of finished goods. The auditor agrees these amounts to the final inventory listing and confirms that the note discloses the \$1.2 million of finished goods pledged under the company's revolving credit facility, which the bank confirmation also reported.
 

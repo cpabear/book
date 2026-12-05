@@ -1,3 +1,7 @@
+---
+uid: far-comprehensive-income
+---
+
 # Statement of Comprehensive Income
 
 Net income does not capture every change in a company's equity from nonowner sources. A few kinds of gains and losses, mostly unrealized changes in the value of certain assets and liabilities, are kept out of net income so that it is not whipsawed by remeasurements that may reverse before they are ever realized. Those items are **other comprehensive income (OCI)**, and **comprehensive income** is the total of the two:
@@ -10,7 +14,7 @@ The FAR blueprint asks you to know the purpose and structure of the statement of
 
 ---
 
-## What Goes in OCI
+## What Goes in OCI {/* #what-goes-in-oci */}
 
 OCI includes gains and losses that U.S. generally accepted accounting principles (GAAP) recognize in equity but **exclude from net income**. Most are unrealized, so they are held in equity until they are realized or reclassified. The list is short and specific: if an item is not on it, it goes through net income.
 
@@ -35,7 +39,7 @@ OCI includes gains and losses that U.S. generally accepted accounting principles
 
 Just as important is what is **not** in OCI. Equity securities with readily determinable fair values are measured at fair value through **net income** under ASC 321, so their fair value changes never touch OCI. Unrealized gains and losses on trading debt securities also go to net income.
 
-### Recording an OCI Item
+### Recording an OCI Item {/* #recording-an-oci-item */}
 
 Bear Co. holds AFS debt securities with an amortized cost of \$200,000 and a year-end fair value of \$215,000. The \$15,000 increase is an unrealized gain recorded in OCI:
 
@@ -53,7 +57,7 @@ Dr. OCI (tax effect)[oci]          3,750
 
 ---
 
-## Accumulated Other Comprehensive Income
+## Accumulated Other Comprehensive Income {/* #accumulated-other-comprehensive-income */}
 
 Each period's OCI flows into **accumulated other comprehensive income (AOCI)**, a separate component of stockholders' equity, in the same way that net income flows into retained earnings. AOCI decreases when items are reclassified into net income. Companies track AOCI by component, and the notes show a rollforward like this one for Polar Co.:
 
@@ -66,7 +70,7 @@ Each period's OCI flows into **accumulated other comprehensive income (AOCI)**, 
 
 ---
 
-## Presenting Comprehensive Income
+## Presenting Comprehensive Income {/* #presenting-comprehensive-income */}
 
 GAAP allows two formats. Under either one, OCI must appear in a **statement of comprehensive income**; it may not be presented only in the statement of changes in stockholders' equity. (An entity with no OCI items does not need to report comprehensive income, and not-for-profit entities are not required to report it.)
 
@@ -101,7 +105,7 @@ When a company has a noncontrolling interest, comprehensive income is also split
 
 ---
 
-## Reclassification Adjustments
+## Reclassification Adjustments {/* #reclassification-adjustments */}
 
 When an OCI item is **realized**, for example when AFS securities are sold, the gain or loss is recognized in net income. Because the same gain was already included in OCI when it arose, a **reclassification adjustment** removes it from OCI in the same period. Without it, the gain would be counted twice in comprehensive income.
 
@@ -137,7 +141,7 @@ Fair value changes on **equity securities** go to net income, not OCI. Foreign c
 
 ---
 
-## Practice Problem
+## Practice Problem {/* #practice-problem */}
 
 Grizzly Inc. reports the following for the year ended December 31:
 

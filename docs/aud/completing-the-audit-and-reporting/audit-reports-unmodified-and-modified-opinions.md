@@ -1,3 +1,7 @@
+---
+uid: aud-audit-reports-unmodified-and-modified-opinions
+---
+
 # Audit Reports: Unmodified and Modified Opinions
 
 The auditor's report is the one part of the audit most users ever see, so its wording is tightly prescribed. A reader who knows the standard report can spot in seconds when something is different and what kind of difference it is. This chapter first walks through the standard unmodified report for nonissuers (AICPA standards) and issuers (PCAOB standards), including key audit matters and critical audit matters. It then covers the three modified opinions (qualified, adverse, and disclaimer) and how each changes the report. To see each of these reports in full, for both nonissuers and issuers, turn to [Sample Audit Reports](./sample-audit-reports.mdx).
@@ -6,7 +10,7 @@ The auditor's report is the one part of the audit most users ever see, so its wo
 
 ---
 
-## The Unmodified Opinion
+## The Unmodified Opinion {/* #the-unmodified-opinion */}
 
 An **unmodified opinion** says that the financial statements **present fairly, in all material respects**, the entity's financial position, results of operations, and cash flows in accordance with the applicable financial reporting framework. The AICPA calls it "unmodified"; the PCAOB calls it "unqualified." Both mean a clean opinion.
 
@@ -14,7 +18,7 @@ Notice what the phrase does not say. It does not say the statements are correct,
 
 ---
 
-## The Nonissuer Report
+## The Nonissuer Report {/* #the-nonissuer-report */}
 
 Under AU-C 700, the auditor's report for a nonissuer has a title that includes the word "independent," usually **"Independent Auditor's Report,"** and is addressed as the circumstances require, usually to the board of directors, the shareholders, or those charged with governance. Its sections appear in this order:
 
@@ -28,7 +32,7 @@ Under AU-C 700, the auditor's report for a nonissuer has a title that includes t
 
 ---
 
-## The Issuer Report
+## The Issuer Report {/* #the-issuer-report */}
 
 Under PCAOB AS 3101, the report is titled **"Report of Independent Registered Public Accounting Firm"** and is addressed to the shareholders and the board of directors. Its structure is similar but more compact:
 
@@ -48,7 +52,7 @@ Under PCAOB AS 3101, the report is titled **"Report of Independent Registered Pu
 
 ---
 
-## Dating the Report
+## Dating the Report {/* #dating-the-report */}
 
 The report is dated **no earlier than the date on which the auditor has obtained sufficient appropriate audit evidence** to support the opinion. Under AICPA standards, that evidence includes evidence that the audit documentation has been reviewed, that all the statements (including disclosures) have been prepared, and that management has asserted that it takes responsibility for them. The report date is not the date the report is delivered.
 
@@ -58,7 +62,7 @@ The date matters because it marks the end of the auditor's responsibility for se
 
 ---
 
-## Critical Audit Matters (Issuers)
+## Critical Audit Matters (Issuers) {/* #critical-audit-matters-issuers */}
 
 A **critical audit matter (CAM)** is any matter arising from the audit that was communicated or required to be communicated to the audit committee, and that:
 
@@ -80,7 +84,7 @@ If the auditor determines there are no CAMs, the report says so. Communicating a
 
 ---
 
-## Key Audit Matters (Nonissuers)
+## Key Audit Matters (Nonissuers) {/* #key-audit-matters-nonissuers */}
 
 **Key audit matters (KAMs)**, governed by AU-C 701, are the nonissuer counterpart of CAMs. They are the matters that, in the auditor's professional judgment, were of **most significance** in the audit of the current period, selected from the matters communicated with those charged with governance. Unlike CAMs, KAMs are **optional**: the auditor reports them only when engaged to do so, or when law or regulation requires it.
 
@@ -88,7 +92,7 @@ For each KAM, the auditor describes why it was considered one of the most signif
 
 ---
 
-## Modified Opinions
+## Modified Opinions {/* #modified-opinions */}
 
 When the auditor cannot issue a clean opinion, the type of modification depends on two questions:
 
@@ -102,13 +106,13 @@ When the auditor cannot issue a clean opinion, the type of modification depends 
 
 An effect is **pervasive** if it is not confined to specific elements, accounts, or items; if it is confined but represents a substantial portion of the financial statements; or, for a disclosure, if it is fundamental to users' understanding of the statements.
 
-### When the Statements Are Misstated
+### When the Statements Are Misstated {/* #when-the-statements-are-misstated */}
 
 A **qualified opinion** says the statements are fairly presented **except for** the effects of the matter described. Kodiak Partners, for example, charges all lease payments to expense instead of recognizing right-of-use assets and lease liabilities under ASC 842. The effect is material, but it is confined to identifiable accounts, so the auditor issues a qualified opinion.
 
 An **adverse opinion** says the statements are **not** fairly presented. It is reserved for misstatements so material and widespread that the statements as a whole are misleading. If Cub Entertainment fails to consolidate a material subsidiary, omits significant liabilities, and overstates revenue across its segments, an adverse opinion is appropriate.
 
-### When the Auditor Cannot Obtain Enough Evidence
+### When the Auditor Cannot Obtain Enough Evidence {/* #when-the-auditor-cannot-obtain-enough-evidence */}
 
 Scope limitations come from two sources. Some arise from **circumstances**: records destroyed in a fire, or an auditor engaged after year-end who could not observe the inventory count. Others are **imposed by management**, such as refusing to let the auditor confirm receivables. When management imposes a limitation, the auditor asks management to remove it; if management refuses, the auditor tells those charged with governance and tries alternative procedures. If the possible effects are material and pervasive, the auditor disclaims an opinion or, where practicable, withdraws from the engagement.
 
@@ -116,7 +120,7 @@ A **qualified opinion** fits a limitation confined to specific areas. Grizzly In
 
 A **disclaimer of opinion** states that the auditor **does not express an opinion**. When Panda Industries' management will not allow the auditor to confirm receivables, observe inventory, or access a key subsidiary's records, too much of the financial statements is unverifiable, and the auditor disclaims. A disclaimer does not say the statements are wrong; it says the auditor could not find out.
 
-### How the Report Changes
+### How the Report Changes {/* #how-the-report-changes */}
 
 | Modification | Opinion section heading | Key opinion language | Section explaining the reason |
 |---|---|---|---|
@@ -128,7 +132,7 @@ A disclaimer changes more than the opinion. The report states that the auditor w
 
 ---
 
-## Uncertainties
+## Uncertainties {/* #uncertainties */}
 
 An uncertainty, such as pending litigation, does not by itself lead to a modified opinion. If management has accounted for and disclosed the matter in accordance with the framework, the opinion is unmodified, and the auditor may add an **emphasis-of-matter paragraph** (an emphasis paragraph for issuers) to direct readers to the disclosure. If the accounting or disclosure departs from the framework and the effect is material, the opinion is qualified or adverse.
 
