@@ -22,6 +22,23 @@ An agency can also arise without an agreement:
 
 An agency agreement generally does not need to be in writing. The exception is the **equal dignities rule**: if the contract the agent will sign must be in writing under the Statute of Frauds (a sale of land, for example), the agent's authority must also be in writing. A written grant of authority is called a **power of attorney**.
 
+<MultipleChoice>
+
+Bear Co.'s president orally asks Lee, a retired real estate broker, to sell a parcel of Bear's land for at least \$400,000, and Lee agrees to do it without pay. Lee signs a written contract in Bear's name to sell the land to Polar Co. for \$420,000. Bear then refuses to go through with the sale. Which of the following is correct?
+
+- Polar can enforce the contract, because Lee signed a written contract for the sale.
+  > Lee's signature satisfies the Statute of Frauds only if Lee had authority to sign for Bear. Under the equal dignities rule, authority to sign a contract for land must itself be in writing.
+- Polar can enforce the contract, because an agency agreement need not be in writing.
+  > This is the general rule, but the equal dignities rule is the exception: when the agent's contract must be in writing, as a sale of land must, so must the agent's authority.
+- Bear is not bound, because Lee received no consideration for acting as its agent.
+  > An agency needs no consideration. A friend or volunteer who agrees to act for a principal is an agent, so Lee's lack of pay is not why Bear escapes the contract.
+- [o] Bear is not bound, because Lee's authority to sell land was not in writing.
+  > A contract to sell land falls within the Statute of Frauds, so the equal dignities rule requires the agent's authority to be in writing. Bear gave Lee only oral authority.
+
+An agency agreement generally needs neither a writing nor consideration, so Lee became Bear's agent when Lee agreed to help. The equal dignities rule is the exception: when the contract the agent will sign must be in writing under the Statute of Frauds, the agent's authority must also be in writing. A sale of land is such a contract, and Bear's authorization was only oral, so Polar cannot enforce the contract against Bear unless Bear ratifies it in writing, which it has not done.
+
+</MultipleChoice>
+
 ---
 
 ## Types of Authority {/* #types-of-authority */}
@@ -54,6 +71,23 @@ A principal can ratify an unauthorized act, which binds the principal as if the 
 
 Ratification may be express or implied from conduct, such as accepting the benefits of the contract. A principal who ratified without knowing the material facts may rescind the ratification.
 
+<MultipleChoice>
+
+Bear Co. authorizes its purchasing agent to buy equipment costing up to \$10,000 without further approval. Acting in Bear's name, the agent signs a contract to buy a used forklift from Polar Co. for \$18,000. Bear's president learns all the terms of the deal, says nothing to Polar, and has the forklift put to work in Bear's warehouse for two months. Bear then tells Polar it will not pay, because the agent exceeded his authority. Which of the following is correct?
+
+- [o] Bear must pay \$18,000, because it ratified the contract by using the forklift.
+  > With full knowledge of the terms, Bear accepted the benefits of the contract. That conduct ratifies the whole contract, which then binds Bear as if the agent had been authorized from the start.
+- Bear must pay only \$10,000, the amount the agent was authorized to spend.
+  > A principal must ratify the entire transaction or none of it. Having kept the benefits of the \$18,000 contract, Bear cannot hold itself to only the part the agent was authorized to make.
+- Bear owes nothing, because a ratification must be express and cannot be inferred.
+  > Ratification may be implied from conduct. Keeping and using the forklift for two months after learning the terms is the classic implied ratification.
+- Bear owes nothing, because the agent acted beyond the actual authority Bear gave him.
+  > The agent's lack of authority is what made the contract unauthorized in the first place. Ratification cures it, so Bear cannot rely on the agent's limit after ratifying.
+
+The agent had actual authority only for purchases up to \$10,000, so the \$18,000 contract did not bind Bear when it was signed. But the agent purported to act for Bear, and Bear later ratified: its president knew all the material facts and, instead of objecting, put the forklift to use for two months. Ratification may be implied from accepting the benefits of a contract, and it covers the entire transaction, so Bear is bound to pay the full \$18,000.
+
+</MultipleChoice>
+
 ---
 
 ## Duties Between Principal and Agent {/* #duties-between-principal-and-agent */}
@@ -71,6 +105,23 @@ An agent is a **fiduciary** of the principal and owes these duties:
 | **Notification** | Tell the principal all material facts that relate to the agency |
 
 > **Example:** Grizzly Partners hires an agent to buy a commercial building. The agent learns that the seller will accept far less than the price Grizzly authorized. The duty of **notification** requires the agent to tell Grizzly, and the duty of **loyalty** forbids the agent from buying at the lower price and pocketing the difference.
+
+<MultipleChoice>
+
+Grizzly Partners authorizes an agent to sell a piece of its equipment for at least \$40,000 and agrees to pay her a \$1,000 fee. A buyer offers \$48,000. The agent tells Grizzly that the best offer is \$43,000, sells the equipment to the buyer for \$48,000, sends Grizzly \$43,000, and keeps the other \$5,000. The buyer knows nothing of the arrangement. Which of the following is correct?
+
+- The agent may keep the \$5,000, because Grizzly received more than its minimum price.
+  > The \$40,000 minimum limits the agent's authority to sell; it does not cap what Grizzly is entitled to. Everything the agent receives from the sale belongs to the principal.
+- [o] The agent must pay over the \$5,000, because it is a secret profit.
+  > The duties of loyalty and accounting require an agent to turn over all money received in the agency. A profit made at the principal's expense without its knowledge belongs to the principal.
+- The agent must pay over the \$5,000, but only if Grizzly shows it was harmed.
+  > A principal recovers an agent's secret profit without proving a separate loss. In any case, Grizzly was harmed: it received \$5,000 less than the buyer paid.
+- Grizzly may cancel the sale and recover the equipment from the buyer.
+  > The sale was within the agent's actual authority, so it binds Grizzly, and the buyer acted in good faith. Grizzly's remedy is against the agent, not the buyer.
+
+An agent is a fiduciary. The duty of loyalty forbids secret profits, the duty of notification required the agent to report the real \$48,000 offer, and the duty of accounting requires her to account for all money she receives for Grizzly. The sale itself was authorized, because the price exceeded the \$40,000 minimum, so the buyer keeps the equipment. The agent must pay Grizzly the \$5,000 she kept, whether or not Grizzly can show any other loss.
+
+</MultipleChoice>
 
 ### The Principal's Duties {/* #the-principals-duties */}
 
@@ -124,6 +175,23 @@ A principal is liable for the **torts** of an **employee** committed within the 
 
 > **Example:** A Bear Co. delivery driver stops for coffee on the route and rear-ends another car. The stop is a detour, so Bear Co. is liable. If the driver instead takes the van on a weekend trip to visit family and causes the same accident, the trip is a frolic, and only the driver is liable.
 
+<MultipleChoice>
+
+Polar Co. requires its sales staff to obey speed limits and fires anyone caught speeding. A Polar salesperson, driving her company car to a customer meeting during work hours, stops at a pharmacy along her route to pick up a prescription. Back on the road and speeding to make up the lost time, she hits a pedestrian. Who is liable to the pedestrian?
+
+- The salesperson only, because Polar prohibited speeding
+  > An employer is liable for torts within the scope of employment even when it told the employee not to act that way. Polar's rule gives it a claim against the salesperson, not a defense against the pedestrian.
+- The salesperson only, because the pharmacy stop took her outside the scope of employment
+  > A short stop along the route is a detour, not a frolic, and she was back on her way to the customer when the accident happened.
+- Polar only, because the accident happened within the scope of her employment
+  > Respondeat superior makes the employer liable as well, not instead. The employee who commits a tort remains personally liable for it.
+- [o] Both Polar and the salesperson
+  > She was driving to a customer meeting during work hours, so Polar is vicariously liable, and she is liable for her own negligence.
+
+Under respondeat superior, an employer is liable for an employee's torts committed within the scope of employment. Driving to a customer meeting during work hours is the kind of work the salesperson was hired to do, and the pharmacy stop was a minor detour that ended when she resumed her route. Polar's ban on speeding does not take the accident outside the scope of employment. The salesperson remains liable too, so the pedestrian may sue either one, and Polar may seek reimbursement from her.
+
+</MultipleChoice>
+
 ---
 
 ## Employees and Independent Contractors {/* #employees-and-independent-contractors */}
@@ -150,6 +218,23 @@ A principal is generally **not** liable for an independent contractor's torts. T
 ### By the Parties {/* #by-the-parties */}
 
 An agency ends by **mutual agreement**, by **expiration** of its term, or when its **purpose is accomplished**. Either party may also end it unilaterally: the principal by **revocation**, or the agent by **renunciation**. A party always has the **power** to end the agency this way, but may not have the **right**. If ending it breaches a contract, the party who ended it owes damages.
+
+<MultipleChoice>
+
+Bear Co. signs a contract appointing Morgan its exclusive sales agent for a 2-year term, and the contract allows Bear to end it early only for cause. Six months later, although Morgan has performed well, Bear notifies Morgan that her authority is revoked. Which of the following is correct?
+
+- [o] Bear ended the agency, but it is liable to Morgan for breach of contract.
+  > A principal always has the power to revoke an agent's authority, but Bear had no right to do so here. Revoking without cause before the term ended breached the contract.
+- Bear did not end the agency, because the 2-year term had not yet expired.
+  > A fixed term gives the agent a right to damages if the agency ends early. It does not take away the principal's power to end it.
+- Bear did not end the agency, because Morgan never agreed to end it.
+  > Mutual agreement is one way to end an agency, but either party can also end it alone, by revocation or renunciation.
+- Bear ended the agency and owes Morgan nothing, because a principal may always revoke.
+  > A principal always has the power to revoke, but not always the right. Revoking in breach of the contract makes Bear liable for Morgan's damages.
+
+Either party to an agency has the power to end it at any time: the principal by revocation and the agent by renunciation. Whether the party also has the right to end it depends on their contract. Bear's revocation ended Morgan's authority, but the contract promised her a 2-year term ending early only for cause, and she gave no cause. Bear therefore owes Morgan damages for breach of contract.
+
+</MultipleChoice>
 
 ### By Operation of Law {/* #by-operation-of-law */}
 

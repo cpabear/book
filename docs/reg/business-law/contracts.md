@@ -26,6 +26,23 @@ Courts also describe contracts by their legal effect. A **valid** contract is fu
 
 Finally, contracts are described by how far performance has gone. An **executory** contract still has performance owed by at least one party. An **executed** contract has been fully performed by both parties.
 
+<MultipleChoice>
+
+Grizzly Inc. makes each of the following agreements. Which of them is voidable?
+
+- An oral agreement to buy a parcel of land for \$90,000
+  > This contract is valid but unenforceable: a contract for land falls within the Statute of Frauds, so it cannot be enforced without a signed writing.
+- An agreement with a competitor to fix the prices both will charge
+  > An agreement to fix prices is illegal, so it is void. It has no legal effect, and neither party can enforce it or choose to ratify it.
+- [o] An agreement to sell a used delivery van to a 17-year-old
+  > A minor may disaffirm most contracts, so the contract is voidable at the minor's option. Grizzly, an adult party, is bound unless the minor cancels.
+- A written agreement for services that both parties have fully performed
+  > A contract both parties have fully performed is executed. Nothing about it lets either party cancel it.
+
+The labels describe a contract's legal effect. A void agreement, such as one to fix prices, has no legal effect at all. A voidable contract is valid, but one party may choose to cancel it, as a minor may. An unenforceable contract is valid but cannot be enforced in court, as with an oral contract for land. An executed contract has been fully performed. Only the sale to the 17-year-old is voidable.
+
+</MultipleChoice>
+
 ---
 
 ## Formation {/* #formation */}
@@ -79,9 +96,43 @@ This is a contract for services, so the common law applies. An acceptance sent b
 
 A promise can be enforced without consideration under **promissory estoppel**, when the promisor should expect the promisee to rely on it, the promisee does rely on it to their detriment, and injustice can be avoided only by enforcing it.
 
+<MultipleChoice>
+
+Polar Co. hires Cub Construction to build a warehouse for \$500,000 under a signed contract. Halfway through the job, with no unforeseen difficulties, Cub tells Polar it will walk off the job unless Polar agrees to pay \$40,000 more. Needing the warehouse on time, Polar signs a written agreement to pay \$540,000. Cub finishes the warehouse, and Polar pays \$500,000. What amount of the \$40,000 increase, if any, can Cub recover from Polar?
+
+- [o] \$0, because Cub was already obligated to finish the warehouse
+  > Finishing the warehouse was a preexisting duty, so Cub gave nothing new for Polar's promise of \$40,000 more. The modification lacks consideration.
+- \$40,000, because Polar agreed to the increase in a signed writing
+  > A writing proves that a promise was made, but it does not supply consideration. Without new consideration, the promise is unenforceable however it was recorded.
+- \$40,000, because a good-faith modification needs no new consideration
+  > This is the UCC rule for contracts for the sale of goods. A construction contract is for services, so the common law preexisting duty rule applies.
+- \$40,000, because Cub relied on Polar's promise by finishing the job
+  > Promissory estoppel requires reliance to the promisee's detriment. Doing what Cub was already bound to do is not a detriment.
+
+A contract to build a warehouse is a contract for services, so the common law governs. Under the preexisting duty rule, a promise to do what one is already obligated to do is not consideration, so a modification that raises one party's price without any new duty for the other is unenforceable. Nothing unforeseen changed Cub's job, and Cub took on no new obligation, so Polar's promise to pay \$40,000 more is not binding, even though it was in writing. Cub recovers nothing beyond the \$500,000 it was paid.
+
+</MultipleChoice>
+
 ### Capacity and Legality {/* #capacity-and-legality */}
 
-**Minors** may disaffirm (cancel) most contracts until shortly after they reach the age of majority; the contract is voidable at the minor's option. Minors remain liable for the reasonable value of **necessaries**, such as food and shelter. People who are **mentally incompetent** or **intoxicated** when they contract may also be able to avoid the contract. A contract whose purpose is **illegal** is void.
+**Minors** may disaffirm (cancel) most contracts until shortly after they reach the age of majority; the contract is voidable at the minor's option. Minors remain liable for the reasonable value of **necessaries**, such as food and shelter, that they actually receive. That value may be less than the contract price, and a minor who disaffirms owes nothing for necessaries not yet furnished. People who are **mentally incompetent** or **intoxicated** when they contract may also be able to avoid the contract. A contract whose purpose is **illegal** is void.
+
+<MultipleChoice>
+
+Sam, age 17, lives on his own with no support from his parents. He signs a 12-month lease with Polar Co. for an apartment at \$1,200 a month; similar apartments rent for \$1,000 a month. After living there for 3 months without paying any rent, Sam disaffirms the lease and moves out. What amount, if any, can Polar recover from Sam?
+
+- \$0
+  > A minor may disaffirm the lease, but shelter for a minor living on his own is a necessary, and a minor remains liable for the reasonable value of necessaries he received.
+- [o] \$3,000
+  > Sam is liable for the reasonable value of the shelter he actually received: 3 months × \$1,000.
+- \$3,600
+  > This uses the \$1,200 contract rent. Once Sam disaffirms, he owes the reasonable value of the necessaries, not the contract price.
+- \$14,400
+  > This enforces the full 12-month lease. A minor who disaffirms is not liable for necessaries not yet furnished, such as the 9 months after he moved out.
+
+Sam, as a minor, may disaffirm the lease, so Polar cannot enforce it. But a minor living on his own needs shelter, and a minor is liable in quasi-contract for the reasonable value of necessaries actually furnished. Sam lived in the apartment for 3 months, and the reasonable rental value was \$1,000 a month, so Polar recovers \$3,000. The \$1,200 contract rent and the remaining 9 months of the lease are not recoverable.
+
+</MultipleChoice>
 
 ---
 
@@ -98,6 +149,23 @@ Even when an offer was accepted, a party may be able to avoid the contract if th
 | **Unilateral mistake** | Only one party is mistaken | Generally binding, unless the other party knew or should have known of the mistake |
 | **Duress** | Agreement obtained by an improper threat | Voidable (void if physical force is used) |
 | **Undue influence** | Unfair persuasion by someone in a position of trust or dominance | Voidable |
+
+<MultipleChoice>
+
+Bear Co. asks four roofing contractors for bids to replace its warehouse roof. Three bids come in at \$410,000, \$425,000, and \$440,000. Cub Roofing, which transposed two digits when adding up its costs, bids \$141,000. Bear immediately accepts Cub's bid in writing. Before starting work, Cub discovers its error and tells Bear it will not do the job at that price. Which of the following is correct?
+
+- Cub is bound, because a mistake by only one party never excuses it.
+  > A unilateral mistake usually does not excuse performance, but there is an exception when the other party knew or should have known of the mistake.
+- Cub is bound, but the price is raised to the lowest of the other bids.
+  > Courts do not rewrite a mistaken bid to match a competitor's price. The question is whether Cub may avoid the contract, and it may.
+- Cub may avoid it, because both parties were mistaken about the price.
+  > Only Cub was mistaken. Bear knew exactly what Cub had bid, so this is a unilateral mistake, not a mutual one.
+- [o] Cub may avoid it, because Bear should have known of the error.
+  > A bid about a third of the size of three others signals an obvious error. A party that knows or should know of the other side's mistake cannot hold it to the mistaken terms.
+
+A unilateral mistake, made by only one party, generally does not let that party avoid a contract. The exception applies when the other party knew or should have known of the mistake. Cub's \$141,000 bid was roughly a third of the other three, all between \$410,000 and \$440,000, so Bear should have realized it was an error, and its quick acceptance tried to take advantage of it. Cub may avoid the contract.
+
+</MultipleChoice>
 
 ---
 
@@ -177,6 +245,23 @@ Under common law, a party who has **substantially performed** in good faith has 
 
 An **anticipatory repudiation**, a clear statement before performance is due that a party will not perform, lets the other party treat the contract as breached and sue immediately.
 
+<MultipleChoice>
+
+Bear Co. hires Cub Construction to build an office building for \$400,000 and makes \$300,000 of progress payments during construction. Cub finishes on time, but through an honest oversight it installs a slightly lower grade of carpet than the contract specifies. Replacing the carpet would cost \$12,000. Cub's own cost to build the building was \$350,000. Bear refuses to pay anything more. What amount can Cub recover from Bear?
+
+- \$0
+  > This treats the carpet as a material breach that excuses Bear from paying. A minor deviation made in good faith is substantial performance, so Cub can recover the price less Bear's damages.
+- [o] \$88,000
+  > Cub substantially performed, so it recovers the unpaid price less the cost of the defect: \$400,000 - \$300,000 - \$12,000.
+- \$100,000
+  > This is the unpaid contract price, but it ignores Bear's \$12,000 of damages for the wrong carpet, which reduce Cub's recovery.
+- \$388,000
+  > This deducts the \$12,000 from the full \$400,000 price but forgets that Bear has already paid \$300,000.
+
+Under common law, a party that has substantially performed in good faith has met its obligation and may recover the contract price, minus damages for minor defects. The wrong carpet is a small, good-faith deviation in a completed building, so Cub substantially performed. It recovers the \$100,000 still unpaid, less the \$12,000 cost of replacing the carpet, or \$88,000. Cub's \$350,000 cost does not affect the amount; it only shows Cub's profit on the job.
+
+</MultipleChoice>
+
 ### Ways a Contract Is Discharged {/* #ways-a-contract-is-discharged */}
 
 | Method | Description |
@@ -189,6 +274,25 @@ An **anticipatory repudiation**, a clear statement before performance is due tha
 | **Other operation of law** | The statute of limitations runs, the debt is discharged in bankruptcy, or a party materially alters a written contract without consent |
 
 > **Example:** Salmon Entertainment rents a rooftop terrace overlooking a stadium for one evening to host a party during a championship parade. The parade is canceled. The owner can still provide the terrace, but the only reason Salmon rented it is gone. The contract may be discharged by **frustration of purpose**.
+
+The agreement in an accord and satisfaction does not discharge the original obligation by itself. The **accord** (the promise to accept a substitute performance) only suspends the original obligation, and the **satisfaction** (carrying out that performance) discharges it. If the debtor fails to perform the accord, the creditor may sue on either the original obligation or the accord. A **novation** or other substituted contract is different: the new agreement itself replaces the old obligation at once.
+
+<MultipleChoice>
+
+Polar Co. owes Kodiak Inc. \$10,000 for consulting services, and the debt is due and undisputed. The two agree that Kodiak will accept Polar's used delivery van, worth \$8,000, in full satisfaction of the debt, with delivery by May 1. Polar never delivers the van. Which of the following is correct?
+
+- [o] Kodiak may sue on either the original \$10,000 debt or the agreement for the van.
+  > The agreement was an accord, which only suspended the debt. When Polar failed to deliver the van, Kodiak could enforce either the original debt or the accord.
+- Kodiak may enforce only the agreement for the van, which replaced the original debt.
+  > This treats the agreement as a substituted contract or novation. An agreement to accept a substitute performance discharges the debt only when that performance is carried out.
+- Kodiak may recover nothing, because the debt ended when the parties made their agreement.
+  > Making the agreement was only the accord. The debt would end on satisfaction, the delivery of the van, which never happened.
+- Kodiak may recover only \$8,000, because it agreed to accept that value for the debt.
+  > Kodiak agreed to accept the van, not \$8,000 in cash, and only if Polar delivered it. After Polar's breach, Kodiak may sue for the full original debt.
+
+An accord and satisfaction discharges a contract only when both parts are complete. The accord, Kodiak's agreement to take the van instead of \$10,000, suspended Polar's original obligation. The satisfaction, delivering the van by May 1, never occurred. Because Polar breached the accord, Kodiak may choose to sue on the original \$10,000 debt or to enforce the accord.
+
+</MultipleChoice>
 
 ---
 
