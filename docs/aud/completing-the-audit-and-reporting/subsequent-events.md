@@ -42,6 +42,23 @@ The same kind of event can fall on either side of the line. A customer's bankrup
 
 The entity evaluates subsequent events through the date its financial statements are issued (for SEC filers) or available to be issued (for other entities, which must also disclose that date). The auditor's responsibility to search for them runs through the date of the auditor's report.
 
+<MultipleChoice>
+
+Kodiak Partners, a nonissuer, is preparing its financial statements for the year ended December 31, Year 1, and Honeycomb & Hollow LLP expects to date its report March 5, Year 2. Each of the following occurs in February, Year 2, and is material. Which of them requires Kodiak to adjust its Year 1 financial statements?
+
+- A customer that was current at year-end goes bankrupt after a February fire destroys its only plant
+  > The customer's problems began with the February fire, after the balance sheet date. The bankruptcy is a nonrecognized event that Kodiak discloses but does not record.
+- Kodiak's investments in equity securities lose 20% of their market value in February
+  > A decline in market value after year-end reflects conditions that arose after the balance sheet date. It may need disclosure, but the year-end measurement stands.
+- [o] Kodiak's controller finds that a December, Year 1, sale was recorded twice
+  > The error existed in the year-end balances, so its discovery is evidence about conditions at the balance sheet date and calls for adjusting the Year 1 statements.
+- A customer sues Kodiak over an injury from a product it bought in January, Year 2
+  > The injury, and so the claim, arose after year-end. A lawsuit about an event after the balance sheet date is a nonrecognized subsequent event.
+
+The test for every subsequent event is whether the condition existed at the balance sheet date. A sale recorded twice in December is an error in the year-end balances, so its discovery is a recognized subsequent event and the statements are adjusted. The customer's fire, the market decline, and the January injury all arose after December 31, Year 1, so they are nonrecognized events: Kodiak discloses them if they are material but does not adjust for them. A customer's bankruptcy is usually recognized only when its financial weakness already existed at year-end.
+
+</MultipleChoice>
+
 ---
 
 ## Procedures to Identify Subsequent Events {/* #procedures-to-identify-subsequent-events */}
@@ -67,6 +84,25 @@ Inquiries of management typically cover whether there have been:
 
 **Example:** While performing subsequent events procedures for Kodiak Partners, the auditor reads the January and February board minutes. They show that the board approved the acquisition of a competitor on January 15, 20X5. The acquisition is a nonrecognized subsequent event, so the auditor confirms that it is disclosed in the December 31, 20X4 financial statements.
 
+Not every procedure the auditor performs after year-end is a subsequent events procedure. Confirming year-end balances and testing sales and purchases cutoff also use replies and documents dated after the balance sheet date, but they test the year-end balances themselves. Subsequent events procedures look for new information about the period after the balance sheet date.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is completing its audit of Polar Inc.'s financial statements for the year ended December 31, Year 1, and expects to date its report March 8, Year 2. Which of the following procedures would the auditor most likely perform to identify subsequent events?
+
+- [o] Ask management about unusual accounting adjustments made since year-end
+  > Inquiring of management about unusual adjustments made or contemplated after the balance sheet date is one of the standard inquiries designed to find subsequent events.
+- Confirm the December 31, Year 1, balances of a sample of customer accounts
+  > Confirmation tests whether the receivables existed at year-end. It is a substantive test of a year-end balance, not a search for events after the balance sheet date.
+- Vouch late December sales to shipping documents to test sales cutoff
+  > A cutoff test checks that sales were recorded in the right period. It looks at transactions around year-end, not at new events after it.
+- Compare Year 1 gross margin with the prior year's to find unusual changes
+  > This is an analytical procedure on the year's results. It can point to misstatements in Year 1 but is not designed to find events after year-end.
+
+Subsequent events procedures cover the period from the balance sheet date to the report date. They include understanding management's procedures for identifying subsequent events, inquiring of management and those charged with governance (about new commitments, borrowings, asset sales, unusual accounting adjustments, and the like), reading minutes of meetings held after year-end, and reading the latest interim financial statements. Confirmations, cutoff tests, and analytical procedures on the year's results test the year-end balances instead.
+
+</MultipleChoice>
+
 ---
 
 ## The Report Date Ends the Search {/* #the-report-date-ends-the-search */}
@@ -84,6 +120,23 @@ If such a fact comes to light after the report date but **before the report rele
 3. if they do, asks how management intends to address the matter.
 
 If management revises the financial statements, the auditor performs the necessary procedures on the revision and either dates the report as of a later date or dual dates it (both are explained below). If management does not make a revision the auditor believes is necessary, the auditor modifies the opinion before releasing the report.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP dates its report on the Year 1 financial statements of Grizzly Industries, a nonissuer, March 5, Year 2, and plans to release it March 12. On March 9, the auditor learns that a customer whose large balance was past due at December 31, Year 1, filed for bankruptcy on March 3 because of financial problems that had been building for more than a year. The uncollectible amount is material but not pervasive, and Grizzly's management refuses to increase its allowance for credit losses. What should the auditor do?
+
+- Release the report as dated, because the auditor learned of the fact after the report date
+  > The report date ends the search for new information, but a fact that comes to light before release, and that would have changed the report, must be dealt with before the report goes out.
+- Dual date the report for the bankruptcy and release it with an unmodified opinion
+  > Dual dating applies when management revises the statements for the new matter. Here management refuses, so the statements remain misstated.
+- Release the report and then notify known users that they should not rely on it
+  > Acting to prevent reliance is the response when management refuses to act after the report has been released. Before release, the auditor can still fix the report itself.
+- [o] Modify the opinion before releasing the report
+  > The customer's weakness existed at year-end, so the allowance is understated. If management will not revise the statements before release, the auditor modifies the opinion and then releases the report.
+
+A fact that becomes known after the report date but before the report release date is handled before the report goes out. The auditor discusses it with management, decides whether the statements need revision, and, if management revises them, audits the revision and redates or dual dates the report. If management refuses a revision the auditor believes is necessary, the auditor modifies the opinion, here a qualified opinion because the misstatement is material but not pervasive. Notifying users to prevent reliance is reserved for refusals after the report has been released.
+
+</MultipleChoice>
 
 ### After the Report Is Released {/* #after-the-report-is-released */}
 
@@ -172,6 +225,23 @@ The requirements are in **AS 4101** for issuers and **AU-C 925** for nonissuers 
 A **predecessor auditor** whose report on earlier years appears in the filing has a narrower duty. It reads the pertinent portions of the prospectus and registration statement and obtains a representation letter from the successor auditor stating whether the successor's audit revealed anything that might materially affect the earlier statements.
 
 **Example:** Panda Industries' auditor dates its report on the December 31, 20X4 statements March 5, 20X5. Panda then files a registration statement for a stock offering, which becomes effective on May 20, 20X5. The auditor's subsequent events procedures now run to May 20: it reads the entire prospectus, reads the latest minutes and interim statements, and obtains written representations from Panda's CEO and CFO near the effective date. If these procedures reveal an event that requires adjustment or disclosure, the auditor responds as described earlier in this chapter.
+
+<MultipleChoice>
+
+Panda Industries, an issuer, files a registration statement under the Securities Act that includes its financial statements for Year 1 and Year 2. Honeycomb & Hollow LLP audited Year 2. Panda's predecessor auditor audited Year 1, and its report on the Year 1 statements is also included in the filing. Before the registration statement becomes effective, what should the predecessor auditor do?
+
+- Take no further action, because its responsibility ended at its report date
+  > A Securities Act registration statement speaks as of its effective date, so a predecessor whose report is included has a duty to perform limited procedures before the filing becomes effective.
+- [o] Read pertinent parts of the filing and obtain a letter from Honeycomb & Hollow
+  > The predecessor reads the pertinent portions of the prospectus and registration statement and obtains a representation letter from the successor about whether its audit revealed anything that might materially affect the Year 1 statements.
+- Perform the full set of subsequent events procedures through the effective date
+  > Extending the full subsequent events procedures to the effective date is the duty of the auditor of the most recent statements, Honeycomb & Hollow, not the predecessor.
+- Obtain written representations from Panda's officers as of the effective date
+  > Representations from the officers near the effective date are part of the current auditor's procedures. The predecessor's representation letter comes from the successor auditor.
+
+When audited statements appear in a Securities Act registration statement, the auditor of the latest statements extends its subsequent events procedures to the effective date: it reads the entire prospectus, performs the usual subsequent events procedures, and obtains written representations from officers. A predecessor auditor whose report on earlier years is included has a narrower duty. It reads the pertinent portions of the prospectus and registration statement and obtains a letter of representations from the successor auditor stating whether the successor's audit revealed any matters that might have a material effect on the statements the predecessor reported on.
+
+</MultipleChoice>
 
 ---
 

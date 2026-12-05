@@ -32,6 +32,23 @@ The auditor does not audit RSI. Instead, the auditor applies **limited procedure
 
 These procedures are designed to catch information that is missing, inconsistent, or clearly not prepared according to the guidelines. They do not provide any assurance.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits the basic financial statements of Bear City, a city government. The city presents management's discussion and analysis, a budgetary comparison schedule for the general fund, and a schedule of changes in its net pension liability as required supplementary information. Which of the following is one of the limited procedures the auditor applies to this information?
+
+- [o] Obtain written representations from management about the RSI
+  > Written representations about the RSI, covering the matters the auditor asked about, are one of the three limited procedures, along with inquiry and comparison.
+- Recompute the actuarially determined amounts in the pension schedule
+  > Recomputing amounts is an audit procedure aimed at an opinion on the figures. The auditor does not audit RSI.
+- Vouch the amounts in the budgetary comparison schedule to source documents
+  > Vouching to source documents would test the schedule's amounts in detail, which goes beyond limited procedures. The auditor compares the RSI with the basic statements and with what it learned in the audit.
+- Test the operating effectiveness of controls over preparing the MD&A
+  > Testing controls over the RSI is not part of the limited procedures, which provide no assurance on the information.
+
+For RSI, the auditor applies limited procedures under AU-C 730: inquire of management about the methods used to prepare the information (including any changes from the prior period and significant assumptions), compare the information for consistency with management's responses, the basic financial statements, and other knowledge from the audit, and obtain written representations. Because these procedures are not designed to support an opinion, the auditor's report says the auditor does not express an opinion or provide any assurance on the RSI.
+
+</MultipleChoice>
+
 ### Reporting on RSI {/* #reporting-on-rsi */}
 
 For nonissuers, the auditor's report always includes an **other-matter paragraph** about RSI. When everything is in order, the paragraph identifies the RSI, states that the framework requires it, states that the auditor applied certain limited procedures, and states that the auditor does not express an opinion or provide any assurance on it. The paragraph is expanded to describe any of these exceptions:
@@ -106,6 +123,23 @@ An "in relation to" opinion is narrower than an opinion on the information by it
 
 :::
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits the consolidated financial statements of Panda Industries, a nonissuer, and is engaged to report on its consolidating schedule in relation to the consolidated financial statements as a whole. Panda has not consolidated a subsidiary it controls, and the effects are material and pervasive, so the auditor expresses an adverse opinion on the consolidated statements. The firm does not withdraw from the engagement to report on the schedule. How should the auditor report on the consolidating schedule?
+
+- An unmodified opinion on the schedule in relation to the statements as a whole
+  > An "in relation to" opinion depends on the opinion on the financial statements. Once that opinion is adverse, there is no sound base for any opinion on the schedule.
+- A qualified opinion on the schedule that refers to the adverse opinion
+  > A qualified "in relation to" opinion fits when the financial statement opinion is qualified and the matter affects the schedule. An adverse opinion precludes any opinion on the schedule.
+- An adverse opinion on the schedule, matching the opinion on the statements
+  > That is the PCAOB approach under AS 2701 for issuers and brokers and dealers. For a nonissuer, AU-C 725 precludes an opinion on the schedule.
+- [o] A statement that the firm does not express an opinion on the schedule
+  > Under AU-C 725, an adverse opinion on the statements precludes an opinion on the schedule, so the report states that it is inappropriate to express, and the auditor does not express, an opinion on it.
+
+An "in relation to" opinion uses the audit of the financial statements as its base, so it can be no better than the opinion on them. When that opinion is adverse or a disclaimer, AU-C 725 precludes an opinion on the supplementary information. The auditor may withdraw from the engagement to report on it, where law or regulation permits; otherwise the report states that, because of the significance of the matter, it is inappropriate to, and the auditor does not, express an opinion on the supplementary information. AS 2701 differs: it calls for an adverse opinion or a disclaimer on the supplemental information.
+
+</MultipleChoice>
+
 ### Issuers and Brokers and Dealers {/* #issuers-and-brokers-and-dealers */}
 
 Under PCAOB standards, **AS 2701** applies when the auditor is engaged to report on supplemental information that accompanies the audited statements, most often the supporting schedules that SEC-registered brokers and dealers must file under Rule 17a-5. The idea is the same: the auditor reconciles the information to the records or the financial statements, tests its completeness and accuracy to the extent the audit did not, evaluates whether its form and content follow any regulatory requirements, obtains written representations, and gives an opinion on whether it is fairly stated, in all material respects, in relation to the financial statements as a whole. One difference is worth remembering: when the opinion on the financial statements is adverse or a disclaimer, AS 2701 calls for an adverse opinion or a disclaimer on the supplemental information, while AU-C 725 precludes any opinion on it.
@@ -133,3 +167,20 @@ When information that is not RSI, and that the auditor is not engaged to report 
 Ask two questions in order. Is the information **required** by the standard setter? If so, it is RSI: limited procedures, no assurance. If not, was the auditor **engaged to report** on it? If so, apply AU-C 725 and give an "in relation to" opinion. If not, and it appears in the annual report, it is other information to read and consider.
 
 :::
+
+<MultipleChoice>
+
+Polar Inc., a nonissuer, sends its shareholders an annual report that contains its audited financial statements, the auditor's report, a letter from the chief executive officer, and a five-year summary of selected operating data. GAAP does not require the summary, and the engagement letter does not ask Honeycomb & Hollow LLP to report on it. What is the auditor's responsibility for the five-year summary?
+
+- None, because GAAP does not require it and the firm was not engaged to report on it
+  > Information in the annual report that is neither RSI nor supplementary information the auditor reports on is other information, and AU-C 720 gives the auditor a duty to read it.
+- Apply limited procedures and describe them in an other-matter paragraph
+  > Limited procedures and the other-matter paragraph apply to required supplementary information. The summary is not required by GAAP.
+- [o] Read it and consider whether it is materially inconsistent with the statements
+  > The summary is other information in the annual report. The auditor reads it, considers whether it is materially inconsistent with the statements or the auditor's knowledge, and gives no opinion on it.
+- Report whether it is fairly stated in relation to the statements as a whole
+  > An "in relation to" opinion is given only when the auditor is engaged to report on the information under AU-C 725, and Honeycomb was not.
+
+Classify the information with two questions in order. Is it required by the standard setter? The summary is not, so it is not RSI. Was the auditor engaged to report on it? No, so AU-C 725 does not apply. Because it appears in the annual report, it is other information under AU-C 720: the auditor reads it, considers whether it is materially inconsistent with the financial statements or with the auditor's knowledge from the audit, and expresses no opinion on it.
+
+</MultipleChoice>

@@ -28,6 +28,25 @@ Under the pure cash basis, there are no receivables, payables, accruals, or defe
 
 **Example:** Sloth Bear Advisors, a small consulting firm, prepares cash-basis financial statements. It reports \$800,000 of revenue collected and \$620,000 of expenses paid. Unpaid client invoices and unpaid vendor bills at year-end do not appear in the statements.
 
+A modification has to be one with substantial support in practice, and it has to stay modest. If the entity starts recording revenue when earned, receivables, payables, and allowances, it is no longer using a modified cash basis at all: it has moved to the accrual basis, and its statements would have to be judged against GAAP.
+
+<MultipleChoice>
+
+Panda Industries, a nonissuer, prepares its financial statements on a modified cash basis and engages Honeycomb & Hollow LLP to audit them. Its owners and its bank receive the statements, and its revenue is collected within 30 days of billing. Which of the following modifications of the cash basis would most likely be acceptable?
+
+- [o] Capitalizing equipment and depreciating it over its useful life
+  > Depreciating fixed assets is the classic modification with substantial support in practice, so a modified cash basis may include it.
+- Recording revenue when earned, with receivables for unpaid invoices
+  > Recording revenue when earned and the related receivables is accrual accounting for the revenue cycle. Statements that do this are no longer on a modified cash basis.
+- Recording an allowance for expected credit losses on receivables
+  > An allowance for expected credit losses is a GAAP (ASC 326) measurement of accrual-basis receivables. It has no place in statements built on cash receipts.
+- Accruing a liability for estimated future warranty claims
+  > An estimated warranty liability is a GAAP accrual for costs not yet paid. It is not a modification with substantial support in cash-basis practice.
+
+A modified cash basis starts from cash receipts and disbursements and adds a few accrual-basis items that have substantial support in practice, such as capitalizing and depreciating property and equipment or recording long-term debt. Modifications that bring in revenue when earned, receivables, allowances, or estimated liabilities turn the statements into accrual-basis statements, which would then have to follow GAAP. The 30-day collection period does not change the analysis.
+
+</MultipleChoice>
+
 ### Tax Basis {/* #tax-basis */}
 
 Under the tax basis, the statements follow the rules used on the entity's income tax return. Common differences from GAAP include:
@@ -39,6 +58,23 @@ Under the tax basis, the statements follow the rules used on the entity's income
 | **Deferred taxes** | Not recorded | Recorded for temporary differences |
 
 **Example:** Ursa Security, a privately held security company, prepares tax-basis statements because its owners and its bank are mainly interested in taxable income. Depreciation is \$450,000 under MACRS, compared with \$280,000 under the straight-line method Ursa Security would use under GAAP. A note describes the tax basis and its main differences from GAAP.
+
+<MultipleChoice>
+
+Ursa Security, a nonissuer, prepares its financial statements on the income tax basis of accounting, and Note 1 describes the basis and its main differences from GAAP. While auditing the statements, Honeycomb & Hollow LLP notes the accounting practices below. Which of them is a departure from the income tax basis?
+
+- Depreciation computed under MACRS, including bonus depreciation
+  > MACRS and bonus depreciation are the methods Ursa uses on its tax return, so they are exactly what the tax basis calls for, even though GAAP would use a systematic method over useful life.
+- Bad debt expense recognized when specific accounts are written off
+  > The direct write-off method is generally the tax method for bad debts, so it is consistent with the tax basis.
+- No deferred tax assets or liabilities recorded at year-end
+  > Deferred taxes arise from differences between GAAP and tax amounts. Tax-basis statements do not record them.
+- [o] An allowance for expected credit losses measured under ASC 326
+  > An allowance for expected credit losses is the GAAP approach. On the tax basis, bad debts are generally deducted only when specific accounts are written off, so the allowance departs from the framework Ursa says it follows.
+
+Special-purpose financial statements must follow their own framework consistently. On the income tax basis, the statements use the methods of the tax return: tax depreciation such as MACRS and bonus depreciation, the direct write-off method for bad debts, and no deferred taxes. An allowance for expected credit losses belongs to GAAP, so recording one is a departure from the income tax basis that the auditor would evaluate like any other misstatement.
+
+</MultipleChoice>
 
 ### Regulatory and Contractual Bases {/* #regulatory-and-contractual-bases */}
 
@@ -60,6 +96,23 @@ The audit is performed under GAAS, as in any audit. In forming the opinion, the 
 
 For a contractual basis, the statements also describe any significant interpretations of the contract on which they are based.
 
+<MultipleChoice>
+
+Sloth Bear Advisors, a nonissuer, prepares its financial statements on the cash basis. Its draft statements are titled "Balance Sheet" and "Income Statement." Note 1 describes the cash basis and how it differs from GAAP but does not quantify the differences, and the statements report no receivables or payables. Which of the following should the auditor most likely ask management to change?
+
+- Note 1, so that it quantifies the effect of each difference from GAAP
+  > The summary of significant accounting policies must describe how the framework differs from GAAP, but the effects of the differences need not be quantified.
+- [o] The titles, which suggest that the statements follow GAAP
+  > "Balance sheet" and "income statement" are GAAP titles. Cash-basis statements should be titled to show the basis, such as a statement of assets and liabilities arising from cash transactions.
+- The statements, so that they record receivables and payables
+  > Pure cash-basis statements show only cash received and paid, so the absence of receivables and payables is what the framework requires.
+- Note 1, so that it no longer describes the differences from GAAP
+  > The description of the framework and how it differs from GAAP is required. Removing it would make the statements less adequate, not more.
+
+In an audit under AU-C 800, the auditor evaluates whether the special-purpose financial statements are suitably titled, whether they adequately describe the framework and how it differs from GAAP (without quantifying the differences), and whether they include informative disclosures for items similar to GAAP items. Titles such as "balance sheet" and "income statement" imply GAAP, so the auditor would ask Sloth Bear Advisors to retitle them, for example "Statement of Assets and Liabilities Arising From Cash Transactions" and "Statement of Revenues Collected and Expenses Paid."
+
+</MultipleChoice>
+
 ---
 
 ## Reporting {/* #reporting */}
@@ -74,6 +127,23 @@ The auditor's report on special-purpose financial statements follows the usual f
 - The report includes an **emphasis-of-matter paragraph** (usually headed "Basis of Accounting") that states that the statements are prepared in accordance with the special-purpose framework, refers to the note that describes it, and states that the framework is a basis of accounting other than GAAP.
 
 **Example:** Honey Entertainment prepares its statements on the income tax basis. They are titled "Statement of Assets, Liabilities, and Equity (Income Tax Basis)" and "Statement of Revenues and Expenses (Income Tax Basis)." The opinion says the statements "present fairly, in all material respects, the assets, liabilities, and equity of Honey Entertainment as of December 31, 20X5, and its revenues and expenses for the year then ended in accordance with the income tax basis of accounting described in Note 1." A Basis of Accounting paragraph follows, noting that the income tax basis is a basis other than GAAP.
+
+<MultipleChoice>
+
+Polar Inc.'s loan agreement with First National Bank requires annual financial statements prepared under the agreement's own accounting provisions. Honeycomb & Hollow LLP audits those statements and finds them fairly presented in accordance with the provisions. Apart from the alert restricting the report's use, which of the following would the auditor's report on these statements include that a report on tax-basis statements would not?
+
+- [o] A description of the purpose for which the statements are prepared
+  > For a regulatory or contractual basis, the report describes the purpose of the statements, or refers to a note that does, because the statements are written for a particular agreement or regulator.
+- An opinion that refers to the framework the statements follow, not GAAP
+  > Every report on special-purpose financial statements expresses its opinion in terms of the special-purpose framework, so a tax-basis report does this too.
+- An emphasis-of-matter paragraph stating that the basis is not GAAP
+  > The Basis of Accounting paragraph appears in reports on all five special-purpose frameworks, including the tax basis.
+- A separate opinion on whether the statements conform to GAAP
+  > A GAAP opinion is added only when regulatory-basis statements are intended for general use. Contractual-basis statements do not get one.
+
+All reports on special-purpose financial statements express the opinion in terms of the framework and include an emphasis-of-matter paragraph that refers to the note describing the framework and states that it is not GAAP. Reports on regulatory-basis and contractual-basis statements add two things: a description of the purpose for which the statements are prepared (or a reference to a note that gives it) and, unless regulatory-basis statements are intended for general use, an alert restricting the report's use. With the alert set aside, the description of purpose is the difference.
+
+</MultipleChoice>
 
 ### When the Report Restricts Its Use {/* #when-the-report-restricts-its-use */}
 
@@ -115,6 +185,23 @@ Under AU-C 800, the auditor's report on tax-basis financial statements expresses
 Sometimes statements prepared on a regulatory basis are meant for general use, for example when they are filed publicly and distributed beyond the regulator. Then the alert is not appropriate, and the auditor reports differently: the report includes an opinion on whether the statements are presented fairly **in accordance with GAAP** (which will usually be an adverse opinion, because the regulatory basis differs from GAAP), together with a separate opinion on whether they are presented in accordance with the **regulatory basis**.
 
 **Example:** Grizzly Mutual Insurance prepares statutory-basis statements solely for filing with its state insurance department. The auditor's report gives an opinion on the statutory basis, includes a Basis of Accounting paragraph, and restricts use to the insurance department and the company's board and management. If Grizzly Mutual instead distributed the same statements to the public as its general-purpose statements, the auditor would give an adverse opinion on GAAP and a separate opinion on the statutory basis.
+
+<MultipleChoice>
+
+Grizzly Mutual Insurance, a nonissuer, prepares its financial statements under the statutory accounting principles that its state insurance department requires. This year it will file the statements with the department and also distribute them to policyholders and the public as its general-purpose financial statements. The differences between statutory accounting principles and GAAP are material and pervasive, and the statements are fairly presented in accordance with the statutory basis. What should the auditor's report include?
+
+- An opinion on the statutory basis and an alert restricting use to the regulator
+  > A restricted-use alert fits regulatory-basis statements prepared only for the regulator. These statements are intended for general use, so an alert is not appropriate.
+- An opinion on the statutory basis only, with a Basis of Accounting paragraph
+  > That is the report for statements filed only with the regulator. Statements intended for general use must also be measured against GAAP.
+- [o] An adverse opinion on GAAP and a separate opinion on the statutory basis
+  > When regulatory-basis statements are intended for general use, the auditor gives an opinion on GAAP, adverse here because the differences are material and pervasive, and a separate opinion on the regulatory basis.
+- An adverse opinion on GAAP only, because the statements are for general use
+  > The auditor still reports on whether the statements follow the statutory basis, in a separate opinion, because that is the framework management used.
+
+Regulatory-basis statements prepared only for filing with the regulator get an opinion on the regulatory basis and an alert restricting the report's use. When the same statements are intended for general use, the alert is not appropriate. Instead, the auditor expresses an opinion on whether the statements are presented fairly in accordance with GAAP, which is adverse when the differences are material and pervasive, and, in a separate paragraph, an opinion on whether they are presented in accordance with the regulatory basis.
+
+</MultipleChoice>
 
 ---
 

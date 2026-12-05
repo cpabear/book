@@ -32,6 +32,23 @@ The auditor also coordinates practical matters with **management**: the fieldwor
 
 **Example:** Before the audit of Bear Co. begins, the engagement partner meets with the audit committee. She explains that revenue recognition and inventory valuation are significant risks, that the firm will use a valuation specialist for the goodwill impairment test, and that inventory counts will be observed at three warehouses in late December. She asks the committee whether it is aware of any fraud or concerns about management. Separately, the audit senior sends Bear Co.'s controller a PBC list and schedules interim fieldwork for October.
 
+<MultipleChoice>
+
+Before the audit of Panda Industries, a nonissuer, begins, the engagement partner prepares to meet with Panda's audit committee to discuss the planned scope and timing of the audit. Which of the following would the partner be **least likely** to share with the committee?
+
+- [o] The sample sizes and dollar thresholds for its tests of journal entries
+  > Detailed procedures such as sample sizes and testing thresholds are usually not shared, because predictable procedures are easier for anyone intent on fraud to get around.
+- How the audit will respond to the significant risk of improper revenue recognition
+  > How the auditor plans to address significant risks of material misstatement, whether due to fraud or error, is a core part of the planned scope and timing communication.
+- The planned use of Panda's internal audit function and of a valuation specialist
+  > The planned use of the internal audit function and of specialists is among the matters the auditor typically communicates.
+- The expected timing of interim work, the inventory observation, and the report
+  > The overview covers the timing of the audit, including interim work, year-end fieldwork, and the report.
+
+The communication of planned scope and timing gives those charged with governance an overview of the audit: how the auditor will address significant risks, its approach to internal control, how it applies the concept of materiality (the factors, not specific amounts), its planned use of specialists, internal auditors, and other auditors, and the expected timing. The auditor avoids details that would make its procedures predictable, which is why specific materiality amounts, sample sizes, and testing thresholds are usually left out.
+
+</MultipleChoice>
+
 ### Presentation Materials and Supporting Schedules {/* #presentation-materials-and-supporting-schedules */}
 
 The blueprint expects candidates to be able to prepare the materials used in these communications. For an audit committee meeting, these usually include a summary of the engagement terms, a short presentation of the audit plan (key risks, approach, team, and timeline), a packet of the communications the standards require, and supporting schedules, such as a summary of corrected and uncorrected misstatements with their individual and aggregate effects. Significant findings must be communicated in writing when, in the auditor's judgment, oral communication would not be adequate. When the auditor communicates something orally, the auditor documents what was said, when, and to whom.
@@ -124,6 +141,23 @@ The 60-day outer limit under AU-C 265 matches the 60-day documentation completio
 
 **Example:** During October interim testing at Kodiak Partners, the team finds that wire transfers of any size can be released by a single employee without a second approval. Given the risk of loss, the engagement partner tells the audit committee immediately instead of waiting for the year-end letter.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP identifies a significant deficiency during its audit of the Year 1 financial statements of Polar Inc., a nonissuer. It dates its report March 6, Year 2, and grants Polar permission to use the report on March 13, Year 2. What is the latest date by which the auditor may communicate the significant deficiency in writing to those charged with governance?
+
+- March 13, Year 2
+  > The report release date is when the communication is best made, and an issuer's auditor must communicate before the report is issued. For a nonissuer, the written communication may come up to 60 days later.
+- April 27, Year 2
+  > This counts 45 days from the release date, which is the PCAOB's documentation completion period for issuer audits, not the AU-C 265 deadline.
+- May 5, Year 2
+  > This counts 60 days from the report date, March 6. The 60-day window runs from the report release date, March 13.
+- [o] May 12, Year 2
+  > Under AU-C 265, the written communication is due no later than 60 days after the report release date: 60 days after March 13 is May 12.
+
+AU-C 265 requires significant deficiencies and material weaknesses identified in the audit to be communicated in writing to management and those charged with governance. The communication is best made by the report release date and must be made no later than 60 days after it. Polar's report release date is March 13, Year 2 (the date the auditor grants permission to use the report), so the deadline is May 12, Year 2. For an issuer, AS 1305 requires the written communication before the auditor's report is issued.
+
+</MultipleChoice>
+
 ---
 
 ## AICPA and PCAOB Differences {/* #aicpa-and-pcaob-differences */}
@@ -138,6 +172,23 @@ The 60-day outer limit under AU-C 265 matches the 60-day documentation completio
 | **Integrated audit** | Engagement is optional (AU-C 940) | Required for accelerated and large accelerated filers; material weaknesses appear in the public report on internal control |
 
 In an integrated audit of an issuer, a material weakness is not only communicated privately to the audit committee; it leads to an adverse opinion on internal control in the auditor's public report. See [Reporting on Internal Control](/aud/completing-the-audit-and-reporting/reporting-on-internal-control).
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Bear Co., an issuer that is not an emerging growth company, and Polar Inc., a nonissuer. The firm has not been engaged to communicate key audit matters in its report on Polar. Which of the following communications with the audit committee is required for Bear but not for Polar?
+
+- The significant deficiencies and material weaknesses identified in the audit
+  > Both standard setters require written communication of significant deficiencies and material weaknesses, under AS 1305 for Bear and AU-C 265 for Polar. Only the deadline differs.
+- An overview of the planned scope and timing of the audit
+  > AU-C 260 and AS 1301 both require the auditor to communicate an overview of the planned scope and timing of the audit.
+- [o] A draft of the auditor's report and a discussion of critical audit matters
+  > AS 1301 requires the auditor of an issuer to provide and discuss a draft of the report, including its critical audit matters. A nonissuer auditor not engaged to report key audit matters has no such requirement.
+- The uncorrected misstatements and their effect on the opinion
+  > Uncorrected misstatements are communicated to those charged with governance in audits of issuers and nonissuers alike.
+
+The AICPA and PCAOB communication requirements overlap heavily: both cover the planned scope and timing, significant findings, uncorrected misstatements, and significant deficiencies and material weaknesses. Critical audit matters are a PCAOB requirement for most issuers (emerging growth companies are among the exceptions), and AS 1301 has the auditor provide and discuss a draft of the auditor's report, including the critical audit matters, with the audit committee. For a nonissuer, key audit matters arise only if the auditor is engaged to report them.
+
+</MultipleChoice>
 
 ---
 

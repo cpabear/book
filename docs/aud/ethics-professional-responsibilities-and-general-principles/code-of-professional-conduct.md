@@ -36,6 +36,25 @@ For an auditor, Part 1 matters most. Its main rules are summarized below. Indepe
 
 The Code cites its guidance by section number (ET sec.). In the current numbering, used since the Code was reorganized in 2014, the first digit is the part: ET sec. 1.200.001 is the Independence Rule in Part 1, ET sec. 1.210.010 is the Conceptual Framework for Independence, and ET sec. 1.700.001 is the Confidential Client Information Rule. Older study materials use the earlier rule numbers, such as Rule 101 for independence and Rule 301 for confidentiality, which no longer appear in the Code.
 
+The fee rules turn on the kind of client. The prohibitions on contingent fees and commissions reach clients for whom the firm performs an audit, review, examination of prospective financial information, or a compilation that third parties will use without an independence disclosure, during the engagement and the period its financial statements cover. For other clients, a contingent fee is allowed (except for tax returns and refund claims), and a commission or referral fee is allowed if the member discloses it to the client.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits the financial statements of Bear Co. It also prepares the income tax returns of Polar Inc., for which it performs no audit, review, compilation, or examination services. Which of the following fee arrangements is permitted under the AICPA Code of Professional Conduct?
+
+- [o] A fee from Polar for a cost-reduction study equal to 25% of the savings
+  > Polar is not an attest client, and the study is not a tax return or refund claim, so a fee based on the savings achieved is permitted.
+- A fee from Polar for an amended tax return equal to 20% of the refund obtained
+  > A contingent fee for preparing an original or amended tax return or a claim for a tax refund is prohibited for every client, attest or not.
+- A fee from Bear for a cost-reduction study equal to 25% of the savings achieved
+  > Bear is an audit client, so the firm may not charge it a contingent fee for any service while it performs the audit.
+- A commission from a software vendor for recommending its product to Bear
+  > A member may not accept a commission involving a client for whom the firm performs an audit, so the commission is prohibited even if disclosed.
+
+The Contingent Fees Rule prohibits contingent fees for any service to a client for whom the firm performs an audit, review, examination of prospective financial information, or compilation used by third parties without an independence disclosure, and for preparing an original or amended tax return or a refund claim for any client. The Commissions and Referral Fees Rule prohibits commissions involving the same attest clients and requires disclosure of those it permits. Polar is only a tax client, and the cost-reduction study is not tax return preparation, so the contingent fee is allowed.
+
+</MultipleChoice>
+
 ---
 
 ## The Six Principles {/* #the-six-principles */}
@@ -58,6 +77,23 @@ No list of rules can anticipate every situation. The Code therefore includes **c
 The order matters. If a specific rule or interpretation addresses the situation, the member follows it, and safeguards cannot rescue a relationship that a rule prohibits. The framework fills the gaps between the rules.
 
 **Example:** Bear Co. hires a new CFO, who turns out to be the brother of the engagement partner's spouse. A brother-in-law is neither immediate family nor a close relative as the Code defines those terms (both are explained below), so no specific rule addresses the relationship. The firm applies the framework. The relationship creates a familiarity threat, and because the two families are close and the CFO is responsible for the financial statements, the firm judges the threat significant. It applies a safeguard: a different partner takes over the engagement. With that safeguard, the threat is at an acceptable level and the firm can continue the audit.
+
+<MultipleChoice>
+
+The wife of the engagement partner on Honeycomb & Hollow LLP's audit of Grizzly Industries, a nonissuer, owns 50 shares of Grizzly Industries stock, which are immaterial to her and to the couple. The firm proposes to keep the partner on the engagement and to have a second partner review all of his work. Under the AICPA Code of Professional Conduct, is the firm's independence impaired?
+
+- No, because the shares are immaterial to the partner's wife
+  > Materiality matters only for an indirect financial interest. A spouse's shares are a direct interest of a covered member's immediate family, which impairs independence at any amount.
+- [o] Yes, because a rule prohibits the interest and safeguards cannot cure it
+  > A specific interpretation prohibits a direct financial interest held by a covered member's spouse. When a rule addresses the situation, the conceptual framework and its safeguards do not apply.
+- No, if the second-partner review reduces the threat to an acceptable level
+  > Safeguards are used under the conceptual framework only when no specific rule addresses the situation. They cannot rescue a relationship that a rule prohibits.
+- Yes, unless Grizzly's board of directors approves the arrangement in advance
+  > Client approval does not change the independence rules. The prohibition on direct financial interests applies whatever the client thinks of the arrangement.
+
+The conceptual framework fills the gaps between the rules. The first step in any independence question is to check whether a specific rule or interpretation addresses the relationship. Here one does: a covered member's immediate family, including a spouse, is generally subject to the Independence Rule, and a direct financial interest in an attest client impairs independence no matter how small. Because a rule prohibits the interest, a second-partner review cannot cure it.
+
+</MultipleChoice>
 
 ---
 
@@ -115,6 +151,23 @@ Independence can also reach beyond the firm. Many firms belong to a **network**,
 
 A revised definition of the **attest engagement team** takes effect for attest engagements beginning on or after December 15, 2026. It states explicitly that internal auditors, the auditor's external specialists, and referred-to auditors and practitioners are not part of the team. Under the AICPA's policy for new pronouncements, the revised definition should become eligible for testing in the second quarter of 2027.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Panda Industries, a nonissuer. The lead engagement partner primarily practices in the firm's Denver office. None of the individuals below is on the engagement team or in a position to influence the engagement. Which of them is a covered member with respect to Panda?
+
+- A staff accountant in the Denver office who works only on other clients
+  > Only partners in the lead engagement partner's office are covered by virtue of their office. A staff accountant who has no role on the engagement is not a covered member.
+- A manager in the Chicago office who gave Panda 8 hours of tax advice this year
+  > A partner or manager who provides nonattest services to an attest client becomes a covered member once those services reach 10 hours in a fiscal year. Eight hours is below that threshold.
+- A partner in the Chicago office who has no involvement with Panda
+  > A partner outside the lead engagement partner's office who neither works on nor can influence the engagement is not a covered member.
+- [o] A partner in the Denver office who works only on other clients
+  > Every partner in the office where the lead attest engagement partner primarily practices is a covered member, whether or not the partner works on the engagement.
+
+Covered members are the people whose relationships with an attest client can impair the firm's independence: the engagement team, those in a position to influence the engagement, partners and managers who provide at least 10 hours of nonattest services to the client in a fiscal year, partners in the office where the lead attest engagement partner primarily practices, the firm and its benefit plans, and entities any of them control. Only the Denver partner fits one of these categories.
+
+</MultipleChoice>
+
 ### Financial Interests {/* #financial-interests */}
 
 A **direct financial interest** in an attest client, such as stock, bonds, or a partnership interest held by a covered member or the member's immediate family, impairs independence no matter how small. An **indirect financial interest**, held through an intermediary like a diversified mutual fund, impairs independence only if it is material to the covered member.
@@ -122,6 +175,23 @@ A **direct financial interest** in an attest client, such as stock, bonds, or a 
 **Example:** An audit partner on the Grizzly Industries engagement inherits 10 shares of Grizzly Industries stock. A direct interest of any size would normally impair independence. Because the shares were unsolicited (an inheritance), independence is not impaired if the partner disposes of them as soon as practicable, and no later than 30 days after learning of the shares and gaining the right to sell them. If the partner instead holds a diversified mutual fund that owns some Grizzly Industries stock, that is an indirect interest, and independence is impaired only if the partner's interest is material to the partner.
 
 **Loans** between a covered member and an attest client also impair independence, with narrow exceptions for loans from a financial institution client made under its normal lending procedures. Home mortgages and other loans obtained before the lender became an attest client may be kept ("grandfathered") if they stay current under their original terms. A covered member may also obtain certain low-risk loans at any time, such as auto loans collateralized by the vehicle, loans secured by the cash surrender value of an insurance policy or by cash deposits, and credit cards with balances paid down to \$10,000 or less by the payment due date.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Cub Savings Bank, a nonissuer. A senior on the engagement team has the loans below from Cub Savings Bank, each made under the bank's normal lending procedures, terms, and requirements and kept current. Which loan impairs the firm's independence?
+
+- A car loan collateralized by the car, obtained after the bank became a client
+  > An automobile loan collateralized by the vehicle is a permitted loan that a covered member may obtain from a financial institution client at any time.
+- A home mortgage obtained before the bank became a client and kept current
+  > A home mortgage obtained before the lender became an attest client is grandfathered as long as it stays current under its original terms.
+- [o] A home mortgage obtained after the bank became an audit client
+  > A new home mortgage from an attest client is neither a grandfathered loan nor one of the permitted low-risk loans, so it impairs independence.
+- A credit card on which she pays the balance down to \$4,000 by each due date
+  > Credit card balances reduced to \$10,000 or less by the payment due date are a permitted loan, so this card does not impair independence.
+
+Loans between a covered member and an attest client generally impair independence. Two exceptions apply to loans from a financial institution client made under its normal lending procedures, terms, and requirements. Grandfathered loans, such as a home mortgage obtained before the lender became an attest client, may be kept if they stay current under their original terms. Permitted loans, such as auto loans collateralized by the vehicle and credit cards paid down to \$10,000 or less by the due date, may be obtained at any time. A home mortgage obtained after the bank became an audit client is neither, so independence is impaired.
+
+</MultipleChoice>
 
 ### Employment and Family Relationships {/* #employment-and-family-relationships */}
 
@@ -165,6 +235,23 @@ Before performing the service, the firm should document in writing its understan
 **Example:** Kodiak Partners engages its audit firm to help with bookkeeping. Independence is maintained if Kodiak Partners' controller, who has the needed accounting knowledge, reviews and approves every proposed journal entry and accepts responsibility for the records. If the firm starts approving transactions on its own, it has taken over a management responsibility and independence is impaired.
 
 Some services are addressed by specific interpretations. The **tax services** interpretation was revised (and released in July 2026) to give a principles-based framework for evaluating the self-review and advocacy threats that tax services to attest clients can create. It takes effect January 15, 2027 and, under the AICPA's policy, should become eligible for testing April 1, 2027.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Kodiak Partners, a nonissuer, and also provides bookkeeping services to it. Kodiak's controller, who has suitable accounting knowledge, oversees the services, reviews the firm's work, and accepts responsibility for the results. Which of the following additional activities by the firm would impair its independence?
+
+- [o] Approving vendor invoices for payment when the controller is on vacation
+  > Authorizing transactions is a management responsibility. A firm that approves the client's payments has taken over management's role, which impairs independence.
+- Proposing standard adjusting entries that the controller reviews and approves
+  > Proposing entries is a bookkeeping service. Because the controller reviews, approves, and takes responsibility for them, the firm does not assume a management responsibility.
+- Recommending improvements to Kodiak's controls over cash disbursements
+  > Giving advice and recommendations is not a management responsibility, as long as Kodiak decides whether and how to act on them.
+- Posting journal entries that the controller has approved to the ledger
+  > Recording transactions that management has approved is a permitted bookkeeping service when the general requirements are met, as they are here.
+
+A firm can provide nonattest services to an attest client if the client agrees to perform all management responsibilities, designates an individual with suitable skill, knowledge, or experience to oversee the services, and evaluates and accepts responsibility for the results, and if the firm does not assume a management responsibility. Making decisions, authorizing or approving transactions, and having custody of client assets are management responsibilities. Approving vendor invoices for payment, even for a short time, crosses that line.
+
+</MultipleChoice>
 
 ### Fees {/* #fees */}
 
@@ -220,6 +307,23 @@ Clearly inconsequential matters are excluded. The interpretations do not overrid
 
 The same rule covers **conflicts of interest**, for example advising two clients on opposite sides of a transaction. The member identifies and evaluates the conflict. If the threat is significant, the member discloses it to the affected clients and obtains their consent; if safeguards cannot reduce it to an acceptable level, the member declines or ends the service.
 
+<MultipleChoice>
+
+During the audit of Ursa Security, a nonissuer, a senior on Honeycomb & Hollow LLP's engagement team finds payments to a foreign government official that may violate anti-bribery law. The payments are not clearly inconsequential. Under the NOCLAR interpretations of the AICPA Code of Professional Conduct, what should the member do first?
+
+- [o] Obtain an understanding of the matter, including the applicable law
+  > The first step is to understand the nature of the act, the circumstances, the laws involved, and the potential consequences, before deciding whom to tell and what else to do.
+- Report the payments to the appropriate government authority
+  > Disclosure to an authority comes, if at all, after the matter has been understood and raised within the client. It also requires a legal basis or Ursa's consent, because the confidentiality rule still applies.
+- Withdraw from the engagement and inform Ursa of the reason
+  > Withdrawal is one possible further action after the member has understood the matter and discussed it with management and those charged with governance. It is not the first step.
+- Discuss the matter with Ursa's board of directors without telling management
+  > The member discusses the matter with the appropriate level of management and communicates it, as appropriate, to those charged with governance, after first understanding it.
+
+Under the NOCLAR interpretations, a member in public practice who becomes aware of actual or suspected noncompliance with laws and regulations, other than clearly inconsequential matters, first obtains an understanding of the matter. The member then discusses it with the appropriate level of management and communicates it, as appropriate, to those charged with governance, and finally decides whether further action is needed, such as disclosure to an authority where law or regulation requires it, or withdrawal. The interpretations do not override the Confidential Client Information Rule.
+
+</MultipleChoice>
+
 ---
 
 ## Confidential Client Information, Including AI and Other Tools {/* #confidential-client-information-including-ai-and-other-tools */}
@@ -234,6 +338,23 @@ A member in public practice may not disclose confidential client information wit
 The blueprint specifically tests confidentiality when a member uses **automated or third-party tools, including artificial intelligence**. The Code's existing rules answer the question. Before using a third-party service provider that will have access to confidential client information, the member should inform the client. Before disclosing confidential information to the provider, the member should either have a contract requiring the provider to keep the information confidential (and be reasonably assured the provider has procedures to do so) or obtain the client's specific consent. A cloud-based or generative AI tool whose provider can retain, view, or train on the data entered into it is a third party for this purpose.
 
 **Example:** A staff accountant wants to paste Polar Inc.'s customer aging report into a free public AI chatbot to summarize it. The chatbot's terms allow the provider to keep and use what users enter. Doing so would disclose confidential client information to a third party without a confidentiality agreement or Polar Inc.'s consent, which violates the rule. The firm's approved AI tool, licensed under a contract that bars the provider from retaining or using client data, can be used instead. Either way, the member remains responsible for checking the tool's output, because due care and supervision apply to work produced with technology just as they do to work produced by people.
+
+<MultipleChoice>
+
+A manager at Honeycomb & Hollow LLP wants to use a cloud-based generative AI tool from a third-party provider to analyze the detailed general ledger of Polar Inc., an audit client. The provider's standard terms allow it to retain and use the data that users enter, and the firm has no separate contract with the provider. Polar has not been told about the tool. Which of the following would allow the manager to use the tool without violating the Confidential Client Information Rule?
+
+- Reviewing the tool's output for accuracy before relying on it
+  > Reviewing the output is required by due care, but it does nothing to protect the confidential data the manager would disclose to the provider.
+- [o] Obtaining Polar's specific consent before entering its data
+  > The rule permits disclosure of confidential client information with the client's specific consent. Without a confidentiality agreement with the provider, consent is what makes the use acceptable.
+- Relying on the privacy policy published on the provider's website
+  > A published policy is not a contract requiring the provider to keep Polar's information confidential, and here the terms let the provider retain and use it.
+- Limiting the upload to the ledger data the analysis needs
+  > Uploading less data still discloses confidential client information to a third party that may retain and use it.
+
+Before disclosing confidential client information to a third-party service provider, including a generative AI tool whose provider can retain, view, or train on what users enter, the member should inform the client and either have a contract requiring the provider to keep the information confidential (and be reasonably assured that the provider has procedures to do so) or obtain the client's specific consent. Here there is no such contract, so Polar's specific consent is required. Reviewing the output is still necessary, but for due care, not confidentiality.
+
+</MultipleChoice>
 
 ---
 
