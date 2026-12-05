@@ -170,6 +170,23 @@ Cr. Property Tax Revenue[r] 100,000
 
 A shortcut for the modified accrual amount: levy, less estimated uncollectible, less the amount collected after the availability period. Here, \$10,000,000 - \$200,000 - \$100,000 = \$9,700,000.
 
+<MultipleChoice>
+
+Grizzly County's fiscal year ends June 30. For fiscal Year 2, it levied \$6,000,000 of property taxes and estimated that 2% would be uncollectible. Of the fiscal Year 2 levy, the county collected \$5,400,000 during fiscal Year 2 and \$240,000 from July 1 through August 29, Year 2 (within 60 days after year-end), and it expects to collect the remaining \$240,000 later in fiscal Year 3. In June, Year 2, it also received \$90,000 of taxes levied for fiscal Year 3. What amount should Grizzly report as property tax revenue in its general fund for fiscal Year 2?
+
+- \$5,400,000
+  > This counts only cash collected during the year. Under modified accrual, taxes collected within the 60-day availability period after year-end are also revenue of fiscal Year 2.
+- [o] \$5,640,000
+  > The net levy of \$5,880,000 less the \$240,000 that will be collected more than 60 days after year-end, which is not available.
+- \$5,730,000
+  > This adds the \$90,000 received for the fiscal Year 3 levy. Property taxes collected before the period for which they are levied are a deferred inflow of resources.
+- \$5,880,000
+  > This is the accrual-basis revenue reported in the government-wide statements. The general fund must also apply the availability test, so the \$240,000 collected after 60 days is a deferred inflow.
+
+Property tax revenue belongs to the period for which the tax is levied, net of estimated uncollectible amounts: \$6,000,000 - \$120,000 = \$5,880,000. In the general fund, it must also be available, which for property taxes generally means collected within 60 days after year-end. The \$240,000 expected later is a deferred inflow of resources (unavailable revenue), so fund revenue is \$5,400,000 + \$240,000 = \$5,640,000. The \$90,000 received for the fiscal Year 3 levy is a deferred inflow on both bases.
+
+</MultipleChoice>
+
 ### Fines and Penalties {/* #fines-and-penalties */}
 
 Fines are imposed nonexchange revenues. They are recognized when the government has an **enforceable legal claim** (for example, when a court imposes the fine), net of estimated uncollectible amounts. In the governmental funds, they must also be available.
@@ -218,6 +235,31 @@ Jun 20X5
 Dr. Cash[a] 300,000
 Cr. Deferred Inflows of Resources[di] 300,000
 ```
+
+<MultipleChoice>
+
+Kodiak County meets the required recipient characteristics of each of the following grants. During fiscal Year 2:
+
+| Grant | Amount |
+|---|--:|
+| State grant received in cash, restricted to road repairs; no repairs had been made by year-end | \$300,000 |
+| Federal cost-reimbursement grant awarded; the county received a \$400,000 advance and incurred \$150,000 of allowable costs during fiscal Year 2 | 1,000,000 |
+| State grant received in June, Year 2, that may be spent only in fiscal Year 3 | 350,000 |
+
+What amount should Kodiak report as grant revenue in its government-wide statement of activities for fiscal Year 2?
+
+- [o] \$450,000
+  > The road grant (\$300,000), whose purpose restriction is not an eligibility requirement, plus the \$150,000 of allowable costs incurred under the federal grant.
+- \$700,000
+  > This recognizes the whole \$400,000 advance on the federal grant. Revenue on a cost-reimbursement grant is limited to allowable costs incurred; the other \$250,000 of the advance is a liability.
+- \$800,000
+  > This includes the \$350,000 grant that may be spent only in fiscal Year 3. Until that time requirement is met, the cash is a deferred inflow of resources.
+- \$1,300,000
+  > This recognizes the full federal award. On a cost-reimbursement grant, the eligibility requirements are met only as allowable costs are incurred.
+
+Grants are government-mandated or voluntary nonexchange transactions, recognized as revenue when all eligibility requirements are met. A purpose restriction is not an eligibility requirement, so the road grant is revenue now (and restricted net position). The reimbursement requirement limits the federal grant's revenue to the \$150,000 of costs incurred, and the unused \$250,000 of the advance is a liability. The fiscal Year 3 grant does not yet meet its time requirement, so it is a deferred inflow. Revenue is \$300,000 + \$150,000 = \$450,000.
+
+</MultipleChoice>
 
 ---
 

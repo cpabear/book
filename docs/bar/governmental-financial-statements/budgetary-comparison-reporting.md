@@ -44,6 +44,32 @@ A major special revenue fund **without** a legally adopted annual budget does no
 
 :::
 
+<MultipleChoice>
+
+Bear City adopts a legally binding annual budget for its general fund. Its other governmental funds are:
+
+| Fund | Fund type | Major fund? | Legally adopted annual budget? |
+|---|---|---|---|
+| Street Fund | Special revenue | Yes | Yes |
+| Grants Fund | Special revenue | Yes | No |
+| Parks Fund | Special revenue | No | Yes |
+| Debt Service Fund | Debt service | Yes | Yes |
+
+For which funds must Bear City present a budgetary comparison schedule as required supplementary information?
+
+- The general fund only
+  > A comparison is also required for each major special revenue fund that has a legally adopted annual budget, and the Street Fund is one.
+- [o] The general fund and the Street Fund
+  > The general fund always needs a comparison, and the Street Fund is a major special revenue fund with a legally adopted annual budget.
+- The general fund, the Street Fund, and the Grants Fund
+  > Being major is not enough. The Grants Fund has no legally adopted annual budget, so there is no annual budget to compare with.
+- The general fund, the Street Fund, and the Debt Service Fund
+  > The requirement covers only the general fund and major special revenue funds. A debt service fund does not need a comparison, even when it is major and has an annual budget.
+
+Budgetary comparison schedules are required for the general fund and for each major special revenue fund that has a legally adopted annual budget. Only the Street Fund meets both conditions. The Parks Fund has a budget but is nonmajor, the Grants Fund is major but has no annual budget, and debt service funds are outside the requirement. Bear City may present comparisons for other budgeted funds voluntarily, but they are not RSI.
+
+</MultipleChoice>
+
 ---
 
 ## Presentation Under GASB 103 {/* #presentation-under-gasb-103 */}

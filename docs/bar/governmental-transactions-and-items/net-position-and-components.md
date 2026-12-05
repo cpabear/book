@@ -85,6 +85,34 @@ $$
 
 The \$3,500,000 of debt that was left out goes to restricted net position, where it offsets the \$3,500,000 of restricted cash. The net effect of the unspent proceeds on restricted net position is zero.
 
+<MultipleChoice>
+
+Grizzly County reports the following for its governmental activities at December 31, Year 2:
+
+| Item | Amount |
+|---|--:|
+| Capital assets, net of accumulated depreciation | \$60,000,000 |
+| Bonds payable, issued to build capital assets | 30,000,000 |
+| Unamortized premium on those bonds | 1,000,000 |
+| Unspent proceeds of those bonds, restricted for construction | 4,000,000 |
+| Pension obligation bonds payable | 5,000,000 |
+| Deferred outflow of resources: loss on refunding of capital-related bonds | 500,000 |
+
+What amount should Grizzly report as net investment in capital assets in its December 31, Year 2, statement of net position?
+
+- \$28,500,000
+  > This also subtracts the pension obligation bonds. That debt paid for pension contributions, not capital assets, so it reduces unrestricted net position instead.
+- \$29,500,000
+  > This subtracts all of the capital bonds, including the \$4,000,000 attributable to unspent proceeds. That part of the debt goes with the unspent cash, usually into restricted net position.
+- \$33,000,000
+  > This leaves out the deferred loss on refunding. Deferred outflows and inflows attributable to capital-related debt are part of net investment in capital assets.
+- [o] \$33,500,000
+  > \$60,000,000 - (\$30,000,000 + \$1,000,000 - \$4,000,000) + \$500,000 = \$33,500,000.
+
+Net investment in capital assets is capital assets net of accumulated depreciation, less the capital-related debt (with its unamortized premium) attributable to those assets, plus or minus the related deferred outflows and inflows. Because \$4,000,000 of the bond proceeds has not yet been spent on capital assets, the debt attributable to capital assets is \$30,000,000 + \$1,000,000 - \$4,000,000 = \$27,000,000. So net investment in capital assets is \$60,000,000 - \$27,000,000 + \$500,000 = \$33,500,000. The pension obligation bonds are not capital-related debt.
+
+</MultipleChoice>
+
 ---
 
 ## Restricted Net Position {/* #restricted-net-position */}
@@ -111,6 +139,34 @@ Restricted net position is narrower than the combination of restricted, committe
 :::
 
 When both restricted and unrestricted resources are available for the same expense, which is used first is a **policy choice**, and the policy is disclosed in the notes. The same is true for fund balance: GASB 54 sets a default order only among committed, assigned, and unassigned amounts, not between restricted and unrestricted ones.
+
+<MultipleChoice>
+
+Bear City's governmental activities report the following at December 31, Year 2:
+
+| Item | Amount |
+|---|--:|
+| Unspent federal grant, restricted by the grantor to road repairs | \$800,000 |
+| Unspent motor fuel tax collections that state law requires be spent on transportation | 500,000 |
+| Hotel tax collections that the ordinance levying the tax legally requires be spent on tourism | 300,000 |
+| Cash the city council committed by ordinance to a future park | 600,000 |
+| Unspent proceeds of capital-related bonds, restricted to construction | 2,000,000 |
+| Accounts payable to be paid from the federal grant | 150,000 |
+
+The bonds whose proceeds are unspent remain outstanding, and no liabilities other than the accounts payable will be paid from these resources. What amount should Bear City report as restricted net position in its December 31, Year 2, statement of net position?
+
+- [o] \$1,450,000
+  > The grant (\$800,000 less the \$150,000 payable from it), the motor fuel tax (\$500,000), and the hotel tax (\$300,000). The unspent bond proceeds are offset by the debt attributable to them.
+- \$1,600,000
+  > This does not subtract the \$150,000 of accounts payable. Restricted net position is restricted assets less the liabilities that will be paid from them.
+- \$2,050,000
+  > This adds the \$600,000 the council committed to the park. A constraint the government's own governing body can remove is not a restriction, so that amount is unrestricted net position.
+- \$3,450,000
+  > This counts the \$2,000,000 of unspent bond proceeds without the related debt. The debt attributable to unspent proceeds moves into restricted net position with the cash, and the two offset.
+
+Net position is restricted when external parties (grantors, creditors, or other governments through their laws) or constitutional provisions or enabling legislation constrain its use. The motor fuel tax is restricted by state law, and the hotel tax qualifies because the ordinance that levies it legally requires it to be spent on tourism. Restricted net position is (\$800,000 - \$150,000) + \$500,000 + \$300,000 + (\$2,000,000 - \$2,000,000) = \$1,450,000. The council's park commitment is a self-imposed constraint, so it is part of unrestricted net position, even though the same amount is committed fund balance in the general fund.
+
+</MultipleChoice>
 
 ---
 

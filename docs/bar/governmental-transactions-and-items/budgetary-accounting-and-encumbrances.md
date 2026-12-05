@@ -71,6 +71,40 @@ Cr. Appropriations[bud] 3,500,000
 Cr. Estimated Other Financing Uses[bud] 100,000
 ```
 
+<MultipleChoice>
+
+Grizzly County's board adopts the following general fund budget for Year 2:
+
+| Budget item | Amount |
+|---|--:|
+| Estimated revenues | \$6,400,000 |
+| Estimated transfer in from a special revenue fund | 300,000 |
+| Appropriations | 6,250,000 |
+| Estimated transfer out to the debt service fund | 500,000 |
+
+In the entry to record the budget, should Grizzly debit or credit Budgetary Fund Balance, and by what amount, respectively?
+
+- [o] Debit; \$50,000
+  > Planned inflows of \$6,700,000 fall \$50,000 short of planned outflows of \$6,750,000, and a planned deficit is a debit to Budgetary Fund Balance.
+- Debit; \$350,000
+  > This leaves out the estimated transfer in. Estimated other financing sources are debited in the budget entry along with estimated revenues.
+- Credit; \$150,000
+  > This compares only estimated revenues with appropriations. The budget entry also records the estimated transfers in and out.
+- Credit; \$450,000
+  > This leaves out the estimated transfer out. Estimated other financing uses are credited in the budget entry along with appropriations.
+
+Budgetary Fund Balance is the balancing figure: (\$6,400,000 + \$300,000) - (\$6,250,000 + \$500,000) = -\$50,000. A negative result is a planned deficit, so Budgetary Fund Balance is debited:
+
+```journal
+Dr. Estimated Revenues[bud] 6,400,000
+Dr. Estimated Other Financing Sources[bud] 300,000
+Dr. Budgetary Fund Balance[bud] 50,000
+Cr. Appropriations[bud] 6,250,000
+Cr. Estimated Other Financing Uses[bud] 500,000
+```
+
+</MultipleChoice>
+
 ---
 
 ## Budget Amendments and the Final Budget {/* #budget-amendments-and-the-final-budget */}
@@ -151,6 +185,31 @@ Cr. Vouchers Payable[l] 42,500
 ```
 
 No other entry is needed for the \$2,500 difference. It simply uses \$2,500 more of the available appropriation than was set aside.
+
+<MultipleChoice>
+
+Bear City's legal level of budgetary control is the department. For Year 2, the public works department's original appropriation was \$2,400,000, and the council later amended it to \$2,500,000. During the year, the department:
+
+| Activity | Amount |
+|---|--:|
+| Issued purchase orders, at estimated cost | \$900,000 |
+| Received goods on purchase orders estimated at \$700,000; the invoices totaled | 690,000 |
+| Incurred salaries and other costs that were not encumbered | 1,300,000 |
+
+The remaining purchase orders were still open at year-end. What amount of the public works department's appropriation remained available at the end of Year 2?
+
+- \$210,000
+  > This starts from the original appropriation of \$2,400,000. The available appropriation is measured against the final budget, which includes the \$100,000 amendment.
+- \$300,000
+  > This subtracts the \$700,000 estimate for the goods received. Once the goods arrive, the encumbrance is reversed and the expenditure is recorded at the actual invoice amount, \$690,000.
+- [o] \$310,000
+  > \$2,500,000 - expenditures of \$1,990,000 (\$690,000 + \$1,300,000) - outstanding encumbrances of \$200,000 (\$900,000 - \$700,000).
+- \$510,000
+  > This ignores the \$200,000 of purchase orders still open. Outstanding encumbrances reduce the available appropriation even though they are not expenditures.
+
+Available appropriation = appropriations - expenditures - outstanding encumbrances. The final appropriation is \$2,500,000. Expenditures are the actual invoices of \$690,000 plus \$1,300,000 of costs that were not encumbered, or \$1,990,000. Outstanding encumbrances are the orders not yet filled, at their estimated cost: \$900,000 - \$700,000 = \$200,000. So \$2,500,000 - \$1,990,000 - \$200,000 = \$310,000 remains available.
+
+</MultipleChoice>
 
 ---
 

@@ -47,7 +47,7 @@ flowchart TD
 
 | Component | Position | Classification |
 |---|---|---|
-| Letter of transmittal | Introductory section | Not RSI; unaudited |
+| Letter of transmittal, organization chart, and list of principal officials | Introductory section | Not RSI; unaudited |
 | Independent auditor's report | Start of the financial section | Auditor's report |
 | **MD&A** | Before the basic financial statements | RSI |
 | Government-wide statements, fund statements, and notes | Basic financial statements | Covered by the audit opinion |
@@ -167,6 +167,23 @@ This section describes the year's significant **capital asset activity** (additi
 
 A short narrative would then explain the main items, for example that the \$5,000,000 of new governmental debt was a bond issue for the Main Street bridge, and whether the city's credit rating changed.
 
+<MultipleChoice>
+
+During the current year, a rating agency lowered its rating on Panda City's general obligation bonds from AA to A. Panda City issued no new debt during the year, and its legal debt limit did not change. In which section of its MD&A should Panda City describe the rating change?
+
+- The financial summary
+  > The financial summary presents condensed government-wide amounts for the current and prior years. A credit rating is not one of its elements.
+- The detailed analyses
+  > The detailed analyses explain why net position, results, and major fund balances changed. The rating change did not change any of those amounts this year.
+- The currently known facts, decisions, or conditions section
+  > This section covers facts expected to affect future financial position, such as next year's tax rates, and a lower rating may well raise future borrowing costs. But GASB 103 names changes in credit ratings as part of the capital asset and long-term financing section.
+- [o] The capital asset and long-term financing activity section
+  > GASB 103 lists changes in credit ratings, along with commitments for capital expenditures and debt limitations, in the section on significant capital asset and long-term financing activity. A downgrade belongs there even in a year with no new borrowing.
+
+Under GASB 103, MD&A has five sections: an overview of the financial statements, a financial summary, detailed analyses, significant capital asset and long-term financing activity, and currently known facts, decisions, or conditions. The capital asset and long-term financing section describes the year's significant capital asset additions and disposals and its long-term financing activity, including changes in credit ratings and debt limitations that could affect the financing of planned facilities or services. So Panda City describes the downgrade there, even though it issued no new debt.
+
+</MultipleChoice>
+
 ### Section 5: Currently Known Facts, Decisions, or Conditions {/* #section-5-currently-known-facts-decisions-or-conditions */}
 
 The final section looks ahead, but only on the basis of what management **currently knows** when the statements are issued. It is not a forecast. It describes facts, decisions, or conditions expected to significantly affect financial position or to make future results differ significantly from this year's. GASB 103's examples include:
@@ -198,3 +215,20 @@ MD&A has firm boundaries. Information must relate to the topics in the five sect
 When a question asks whether an item belongs in MD&A, test it against the five sections. A discussion of budget variances, for example, now belongs in the notes to RSI, not in MD&A. A discussion of a new bond issue belongs in Section 4, and an approved future tax increase belongs in Section 5.
 
 :::
+
+<MultipleChoice>
+
+Panda City is preparing its MD&A for the current year under GASB 103. Which of the following should Panda City include in its MD&A?
+
+- [o] An explanation of why the general fund's balance decreased during the year
+  > The detailed analyses section explains the significant changes in the fund balance and results of each major fund, and the general fund is always a major fund.
+- An analysis of significant variances between the final budget and actual results
+  > GASB 103 moved the explanation of budget variances out of MD&A. Significant variances are explained in the notes to RSI, next to the budgetary comparison schedule.
+- A projection of property tax revenues for each of the next five years
+  > MD&A is based on currently known facts, decisions, or conditions. A multi-year revenue forecast is speculation, which does not belong in MD&A.
+- A list of the city's principal officials and an organization chart
+  > These do not relate to any of the five sections of MD&A. They belong in the introductory section of the annual comprehensive financial report.
+
+MD&A is limited to topics in five sections: an overview of the financial statements, a financial summary, detailed analyses, significant capital asset and long-term financing activity, and currently known facts, decisions, or conditions. The detailed analyses cover both the government-wide results and each major fund, so an explanation of the change in the general fund's balance belongs there. Budget variance analysis now goes in the notes to RSI, forecasts are not allowed, and information unrelated to the five sections, such as the list of principal officials, goes elsewhere in the report.
+
+</MultipleChoice>

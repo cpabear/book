@@ -189,6 +189,31 @@ Cr. Cash[a] 1,250,000
 
 On December 31, Year 2, after three periods of amortization (December 31, Year 1; July 1, Year 2; and December 31, Year 2), the **net general long-term debt** for this issue is \$9,000,000 of bonds plus \$255,000 of unamortized premium (\$300,000 less 3 × \$15,000), or \$9,255,000. (Older questions and the statistical section's debt ratios sometimes use "net" in a different sense: general bonded debt less the resources already set aside in debt service funds to repay it. Read the question for which meaning it intends.) Each reconciling difference between the two sets of entries (the proceeds, the principal payment, the accrued interest, and the premium amortization) becomes an item in the reconciliation described in [Deriving Government-Wide Financial Statements](deriving-government-wide-financial-statements.md).
 
+<MultipleChoice>
+
+Bear City's fiscal year ends December 31. At December 31, Year 2, its outstanding bonds include:
+
+| Bonds | Face amount |
+|---|--:|
+| 10-year general obligation term bonds issued January 1, Year 1, at 104, to build a new city hall | \$6,000,000 |
+| General obligation bonds issued to expand the water utility (an enterprise fund), to be repaid from water charges | 2,000,000 |
+| Revenue bonds of the water utility | 3,000,000 |
+
+Bear City amortizes bond premiums by the straight-line method, which does not differ materially from the effective interest method. What amount should Bear City report as general obligation bonds payable, including unamortized premium, for governmental activities in its December 31, Year 2, government-wide statement of net position?
+
+- \$6,000,000
+  > This is the face amount alone. Government-wide, bonds are reported at their carrying amount: face plus unamortized premium.
+- [o] \$6,192,000
+  > The \$240,000 premium is amortized at \$24,000 a year, so \$192,000 remains after two years, and the carrying amount is \$6,000,000 + \$192,000.
+- \$6,240,000
+  > This leaves the premium unamortized. Premium amortization reduces interest expense each year, so two years of it (\$48,000) have already reduced the premium.
+- \$8,192,000
+  > This adds the water utility's bonds because they are general obligation bonds. Debt to be repaid from an enterprise fund's revenues is a liability of that fund and of business-type activities, however it is secured.
+
+The city hall bonds were issued at 104, for a premium of \$6,000,000 × 4% = \$240,000. Straight-line amortization over 10 years is \$24,000 a year, so at December 31, Year 2, the unamortized premium is \$240,000 - \$48,000 = \$192,000, and the carrying amount is \$6,192,000. The general obligation bonds for the water utility and the utility's revenue bonds will both be repaid from water charges, so they are reported in the enterprise fund and in business-type activities, not in governmental activities.
+
+</MultipleChoice>
+
 ---
 
 ## Calculating Total Indebtedness {/* #calculating-total-indebtedness */}
@@ -320,6 +345,33 @@ Cr. Cash[a] 400,000
 
 In the General Fund, the expenditure is the \$400,000 of benefits paid as they came due.
 
+<MultipleChoice>
+
+Grizzly County provides retiree health care through a plan that is not administered through a trust, paying the benefits as they come due. Its measurement date is December 31, its fiscal year-end. For Year 2:
+
+| Item | Amount |
+|---|--:|
+| Total OPEB liability, January 1, Year 2 | \$8,000,000 |
+| Service cost | 400,000 |
+| Interest on the total OPEB liability | 300,000 |
+| Difference between expected and actual experience that increased the liability, recognized in OPEB expense over four years | 240,000 |
+| Benefit payments made by the county | 350,000 |
+
+The county also holds \$1,000,000 in a general fund reserve that its board has set aside for future retiree health costs. What amount should Grizzly report as its OPEB liability in its December 31, Year 2, government-wide statement of net position?
+
+- \$7,590,000
+  > This subtracts the \$1,000,000 reserve. Money held outside a qualifying trust is not plan assets, so it does not reduce the total OPEB liability.
+- \$8,350,000
+  > This leaves out the experience loss. The full \$240,000 increases the liability now; only its recognition in OPEB expense is spread over four years, through a deferred outflow.
+- [o] \$8,590,000
+  > \$8,000,000 + \$400,000 service cost + \$300,000 interest + \$240,000 experience loss - \$350,000 benefits paid = \$8,590,000.
+- \$8,940,000
+  > This does not subtract the benefit payments. In a plan with no trust, the benefits the employer pays to retirees reduce the total OPEB liability.
+
+With no qualifying trust, there are no plan assets, so Grizzly reports its total OPEB liability. The liability increases by service cost, interest, and the experience loss, and decreases by the benefits paid: \$8,000,000 + \$400,000 + \$300,000 + \$240,000 - \$350,000 = \$8,590,000. The experience loss is recognized in OPEB expense over four years (\$60,000 in Year 2), and the other \$180,000 is a deferred outflow of resources, but the liability includes the whole amount now.
+
+</MultipleChoice>
+
 ---
 
 ## Compensated Absences (GASB 101) {/* #compensated-absences-gasb-101 */}
@@ -365,6 +417,31 @@ At year-end, Polar County employees have 30,000 hours of unused vacation and 50,
 | **Compensated absences liability** | | **\$1,937,700** |
 
 The whole \$1,937,700 is reported in the government-wide statements. If \$120,000 of it is owed to employees who retired before year-end and has not been paid, that \$120,000 is also a liability, and an expenditure, of the General Fund.
+
+<MultipleChoice>
+
+At December 31, Year 2, Kodiak County employees have unused vacation and sick leave, both of which carry forward to future years. Based on its leave policies and history, the county expects the unused leave to be used or settled as follows:
+
+| Expected use or settlement | Hours |
+|---|--:|
+| Vacation used as time off or paid at termination | 18,000 |
+| Sick leave used as time off (sick leave is not paid at termination) | 12,000 |
+| Sick leave converted into service credit in the county's defined benefit pension plan at retirement | 4,000 |
+
+The average pay rate at December 31, Year 2, is \$30 per hour, and the employer's share of Social Security and Medicare taxes is 7.65%. What amount should Kodiak report as its compensated absences liability in its December 31, Year 2, government-wide statement of net position?
+
+- \$581,310
+  > This leaves out the sick leave, as the old GASB 16 rules did for sick leave not paid at termination. Under GASB 101, sick leave that is more likely than not to be used as time off is a liability too.
+- \$900,000
+  > This leaves out salary-related payments. The liability includes the employer's Social Security and Medicare taxes tied directly to paying the leave, 7.65% of \$900,000.
+- [o] \$968,850
+  > Vacation and sick leave expected to be used or paid, 30,000 hours × \$30 = \$900,000, plus 7.65% for salary-related payments (\$68,850).
+- \$1,098,030
+  > This includes the 4,000 hours expected to become pension service credit. Leave expected to be converted into defined benefit postemployment benefits belongs in the pension liability, not compensated absences.
+
+Under GASB 101, unused leave is a liability if it is attributable to services already rendered, accumulates, and is more likely than not to be used for time off or otherwise paid or settled. Leave expected to be converted into defined benefit pension credit is excluded. The liability is measured at the pay rate at the statement date, plus salary-related payments: (18,000 + 12,000) × \$30 = \$900,000, and \$900,000 × 1.0765 = \$968,850.
+
+</MultipleChoice>
 
 ---
 

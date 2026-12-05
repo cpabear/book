@@ -103,6 +103,35 @@ Under **GASB 101** (testable since January 1, 2024), a governmental fund recogni
 
 The same pattern applies to other long-term obligations. A governmental fund's pension or OPEB expenditure equals the amounts paid plus the change in amounts that have matured and remain unpaid (for example, contributions due to the plan at year-end). Claims and judgments are expenditures to the extent the settlement is due and payable at year-end.
 
+<MultipleChoice>
+
+Bear City's general fund uses the consumption method for supplies. For Year 2:
+
+| Item | Amount |
+|---|--:|
+| Salaries earned and paid | \$1,840,000 |
+| Supplies purchased | 120,000 |
+| Supplies on hand, January 1 | 10,000 |
+| Supplies on hand, December 31 | 25,000 |
+| Increase in the compensated absences liability, including \$12,000 owed to employees who retired in December and had not been paid at year-end | 70,000 |
+| Police vehicles purchased | 300,000 |
+| Depreciation on capital assets used by general fund departments | 90,000 |
+
+What amount should Bear City report as expenditures in its general fund for Year 2?
+
+- \$2,047,000
+  > This substitutes depreciation for the police vehicles. A governmental fund reports the full \$300,000 cost as a capital outlay expenditure and never records depreciation.
+- [o] \$2,257,000
+  > Salaries \$1,840,000 + supplies used \$105,000 + matured compensated absences \$12,000 + capital outlay \$300,000.
+- \$2,272,000
+  > This uses the purchase method, charging all \$120,000 of supplies bought. Under the consumption method, the expenditure is the \$105,000 used, because \$15,000 went into inventory.
+- \$2,315,000
+  > This charges the whole \$70,000 increase in compensated absences. A governmental fund recognizes only the matured portion, the \$12,000 owed to employees who have retired.
+
+Under modified accrual, an expenditure is recognized when the fund liability is incurred, except that long-term obligations such as compensated absences are expenditures only as they mature. Supplies used are \$120,000 + \$10,000 - \$25,000 = \$105,000, and total expenditures are \$1,840,000 + \$105,000 + \$12,000 + \$300,000 = \$2,257,000. Depreciation is an expense in the government-wide statements, not a fund expenditure.
+
+</MultipleChoice>
+
 ---
 
 ## Expenses Under Accrual {/* #expenses-under-accrual */}

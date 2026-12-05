@@ -48,6 +48,23 @@ flowchart TD
     D -->|No| N["Not a component unit<br/>(disclose if a related<br/>organization)"]
 ```
 
+<MultipleChoice>
+
+The Bear City School District is a legally separate entity whose board is elected by the city's voters. The district cannot adopt its budget or levy its property tax without the approval of the Bear City council, and city law obligates Bear City to fund any deficit the district incurs. The district serves the public and repays its bonds from its own property tax levy. How should Bear City report the school district?
+
+- As a related organization, disclosed only in the notes
+  > A related organization is one whose board the primary government appoints without being financially accountable for it. Bear City is financially accountable for the district through fiscal dependency and a financial burden.
+- [o] As a discretely presented component unit
+  > The district is fiscally dependent on the city, and the city bears a financial burden for its deficits, so it is a component unit. It meets none of the blending criteria, so it is presented discretely.
+- As a blended component unit, reported as a special revenue fund
+  > Blending requires a closer tie, such as the same governing body, services almost entirely to the city, or debt repaid with the city's resources. The district has its own elected board, serves the public, and repays its own debt.
+- As a separate primary government, outside Bear City's reporting entity
+  > An elected board is not enough to be a primary government. A primary government must also be fiscally independent, and the district needs the council's approval for its budget and tax levy.
+
+Work through the criteria in order. The district is legally separate, but it is not a primary government, because it is fiscally dependent on Bear City. Fiscal dependency plus a financial benefit or burden relationship (the city must fund its deficits) makes it a component unit of Bear City. None of the blending criteria applies: its governing body is separately elected, it serves the public rather than the city, and its debt is repaid from its own tax levy. So it is a discretely presented component unit, reported apart from the primary government in the government-wide statements and left out of the fund statements.
+
+</MultipleChoice>
+
 ---
 
 ## Blended Component Units {/* #blended-component-units */}
@@ -111,6 +128,23 @@ Discretely presented component units appear **only** in the government-wide stat
 | **Blended component unit** | Combined with the primary government | Reported as funds of the primary government |
 | **Discretely presented component unit** | Separate columns and rows | Not included |
 | **Fiduciary component unit** | Not included | Reported in the fiduciary fund statements |
+
+<MultipleChoice>
+
+Grizzly County has three discretely presented component units: a hospital authority and an airport authority, both of which are major, and a library foundation, which is nonmajor. Grizzly determines that separate columns for its major component units would not reduce the readability of its government-wide statements. Under GASB 103, how should Grizzly present the component units in its government-wide statement of net position?
+
+- [o] A column for each major component unit and one column for the nonmajor unit
+  > Each major component unit gets its own column when that does not reduce readability, and nonmajor component units are aggregated in a single column.
+- A column for each of the three component units, whether major or not
+  > Separate presentation is required only for major component units. Nonmajor component units are combined in one column.
+- One column for all three units, with condensed statements of the major units in the notes
+  > This was an option under GASB 34. GASB 103 removed the notes option for major component unit information.
+- One column for all three units, with combining statements after the fund statements
+  > Combining statements are used only when separate columns would reduce the readability of the government-wide statements, and Grizzly has determined that they would not.
+
+Under GASB 103, each major component unit is presented separately in the government-wide statement of net position and statement of activities. If separate columns would make those statements hard to read, combining statements of the major component units follow the fund financial statements instead. Condensed information in the notes is no longer an option. Nonmajor component units are aggregated in one column, and discretely presented component units never appear in the fund financial statements.
+
+</MultipleChoice>
 
 ---
 

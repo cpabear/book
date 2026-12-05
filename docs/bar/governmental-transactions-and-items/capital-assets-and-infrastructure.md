@@ -79,6 +79,33 @@ Cr. Capital Grants and Contributions[r] 1,200,000
 
 No entry is made in the governmental funds, because no financial resources were received.
 
+<MultipleChoice>
+
+During Year 2, Grizzly County built a garage for its public works department and placed it in service on November 1, Year 2. The county paid the following:
+
+| Cost | Amount |
+|---|--:|
+| Payments to the construction contractor | \$3,600,000 |
+| Architect and engineering fees | 180,000 |
+| Building permits | 20,000 |
+| Interest on money borrowed to finance construction, incurred before November 1 | 150,000 |
+| Insurance on the garage for the 12 months beginning November 1, Year 2 | 12,000 |
+
+What amount should Grizzly report as the cost of the garage in its government-wide statements?
+
+- \$3,600,000
+  > This counts only the contractor's payments. Historical cost includes all the charges needed to place the asset in service, including architect and engineering fees and permits.
+- [o] \$3,800,000
+  > The contract (\$3,600,000), the architect and engineering fees (\$180,000), and the permits (\$20,000). Under GASB 89, interest incurred during construction is an expense, not part of the cost.
+- \$3,812,000
+  > This adds the insurance, which covers the period after the garage was placed in service. It is a prepaid item that becomes an expense, not part of the asset's cost.
+- \$3,950,000
+  > This capitalizes the construction-period interest, as FASB requires for businesses. GASB 89 requires governments to expense interest incurred during construction.
+
+A government records a capital asset at historical cost, which includes the charges needed to place it in its intended location and condition: \$3,600,000 + \$180,000 + \$20,000 = \$3,800,000. Under GASB 89, interest incurred before the end of construction is not capitalized; it is reported as an expense in the government-wide statements. Insurance for the period after the garage entered service is an operating cost.
+
+</MultipleChoice>
+
 ---
 
 ## Depreciation {/* #depreciation */}
@@ -184,6 +211,33 @@ $$
 When computing net capital assets, include every class: land and CIP (which have no accumulated depreciation), infrastructure, and lease assets. The common errors are leaving out CIP or infrastructure, or subtracting depreciation from land.
 
 :::
+
+<MultipleChoice>
+
+Polar County reports the following capital assets for its governmental activities at June 30, Year 2:
+
+| Capital asset class | Cost | Accumulated depreciation or amortization |
+|---|--:|--:|
+| Land | \$3,000,000 | \$0 |
+| Buildings | 20,000,000 | 6,000,000 |
+| Infrastructure | 40,000,000 | 12,000,000 |
+| Construction in progress | 2,500,000 | 0 |
+| Lease asset (equipment) | 1,500,000 | 500,000 |
+
+During the year, Polar also spent \$700,000 on routine repairs and maintenance of its buildings. What amount should Polar report as capital assets, net, in its June 30, Year 2, government-wide statement of net position?
+
+- \$46,000,000
+  > This leaves out construction in progress. An unfinished project is a capital asset; it is just not depreciated until it is placed in service.
+- \$47,500,000
+  > This leaves out the lease asset. A lessee's right-to-use lease asset is a capital asset, reported net of its accumulated amortization.
+- [o] \$48,500,000
+  > Land \$3,000,000 + buildings \$14,000,000 + infrastructure \$28,000,000 + construction in progress \$2,500,000 + lease asset \$1,000,000.
+- \$49,000,000
+  > This reports the lease asset at its full cost. Lease assets are amortized, so the \$500,000 of accumulated amortization is subtracted.
+
+Net capital assets are historical cost less accumulated depreciation and amortization, across every class: land and construction in progress (which are not depreciated), buildings, infrastructure, and lease assets. Cost of \$67,000,000 less \$18,500,000 of accumulated depreciation and amortization is \$48,500,000. The \$700,000 of routine repairs and maintenance is an expense, not a capital asset.
+
+</MultipleChoice>
 
 ---
 

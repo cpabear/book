@@ -51,6 +51,33 @@ Assigned fund balance reflects the government's **intent** to use resources for 
 
 In governmental funds other than the General Fund, assigned also serves as the residual: whatever is not nonspendable, restricted, or committed is assigned to the purpose of that fund.
 
+<MultipleChoice>
+
+Panda Township's general fund reports total fund balance of \$3,000,000 at June 30, Year 2. The township board is its highest level of decision-making authority. The fund balance relates to the following items, among others:
+
+| Item | Amount |
+|---|--:|
+| Supplies inventory | \$60,000 |
+| Outstanding purchase orders for general operating supplies | 90,000 |
+| Amount the finance director, under authority delegated by the board, set aside for software upgrades | 150,000 |
+| Existing fund balance used in the Year 3 budget, adopted in June, Year 2, to cover the projected excess of expenditures over revenues | 250,000 |
+| Amount set aside by ordinance of the board for a new fire station | 400,000 |
+
+What amount should Panda report as assigned fund balance in its June 30, Year 2, general fund balance sheet?
+
+- \$240,000
+  > This leaves out the \$250,000 of fund balance appropriated in the Year 3 budget. Using existing fund balance to cover a projected deficit in next year's budget is an assignment, up to the amount of the projected deficit.
+- \$400,000
+  > This leaves out the \$90,000 of outstanding encumbrances. GASB 54 has no separate encumbrance classification, and encumbrances of ordinary general fund resources are usually reported as assigned.
+- [o] \$490,000
+  > The encumbrances (\$90,000), the finance director's earmark (\$150,000), and the fund balance appropriated in the Year 3 budget (\$250,000).
+- \$890,000
+  > This adds the \$400,000 the board set aside by ordinance. Formal action by the highest level of decision-making authority makes that amount committed, not assigned.
+
+Assigned fund balance reflects an intent to use resources for a specific purpose, expressed by the governing body or by an official it has authorized, that falls short of a restriction or commitment. The encumbrances, the finance director's earmark, and the fund balance used to balance next year's budget all qualify: \$90,000 + \$150,000 + \$250,000 = \$490,000. The inventory is nonspendable, and the fire station amount is committed because the board acted by ordinance.
+
+</MultipleChoice>
+
 ### Unassigned {/* #unassigned */}
 
 Unassigned fund balance is the residual classification for the **General Fund**: everything not placed in another classification.
@@ -96,7 +123,24 @@ Many governments keep a "rainy day" amount for emergencies or revenue shortfalls
 | Set by formal action of the highest decision-making authority, with specific circumstances for its use that are not expected to occur routinely | **Committed** |
 | Does not meet the criteria for restricted or committed | **Unassigned** (in the General Fund) |
 
-The last row is the one candidates miss. A stabilization amount that is only informally earmarked, or whose conditions for use are routine, is **not** assigned. It stays in unassigned fund balance.
+The last row is the one candidates miss. A stabilization amount that is only informally earmarked, or whose conditions for use are routine, is **not** assigned. It stays in unassigned fund balance. GASB 54 gives an example of a routine condition: an arrangement that lets the government use the money to offset an anticipated revenue shortfall does not qualify as committed, even if the governing body created it by ordinance, because budget shortfalls can be expected to occur routinely. By contrast, a specific condition that is not expected to recur routinely, such as a declared emergency, can support a commitment.
+
+<MultipleChoice>
+
+Bear City's council, its highest level of decision-making authority, adopted an ordinance that sets aside \$1,000,000 of general fund balance as a budget stabilization amount. The ordinance allows the council to use the money in any year in which budgeted revenues fall short of budgeted expenditures. No outside party, constitutional provision, or enabling legislation requires the set-aside. How should Bear City classify the \$1,000,000 in its general fund balance sheet?
+
+- Restricted
+  > Restricted fund balance requires a constraint imposed by outside parties or by a constitution or enabling legislation. The council's own ordinance does not qualify.
+- Committed
+  > Formal action alone is not enough for a stabilization amount. It is committed only if it may be used in specific circumstances that are not expected to occur routinely, and budget shortfalls occur routinely.
+- Assigned
+  > GASB 54 does not allow a stabilization amount that fails the committed criteria to be reported as assigned. In the general fund it is unassigned.
+- [o] Unassigned
+  > A stabilization amount that meets neither the restricted nor the committed criteria is reported as unassigned in the general fund. Money usable whenever the budget does not balance is not set aside for a non-routine circumstance.
+
+GASB 54 classifies stabilization amounts by the source of the constraint, but it sets a high bar for committed: formal action of the highest level of decision-making authority, and specific circumstances for using the money that are not expected to occur routinely. A gap between budgeted revenues and budgeted expenditures can arise in any year, so the ordinance does not create a commitment, despite being formal action. With no outside or legal restriction, the \$1,000,000 remains part of unassigned fund balance in the general fund.
+
+</MultipleChoice>
 
 ---
 

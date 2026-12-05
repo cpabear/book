@@ -57,6 +57,23 @@ Older study materials say the variance column is "encouraged but not required" a
 
 The budget entries behind these schedules are covered in [Budgetary Accounting and Encumbrances](../governmental-transactions-and-items/budgetary-accounting-and-encumbrances.md), and the reporting itself in more depth in [Budgetary Comparison Reporting](budgetary-comparison-reporting.md).
 
+<MultipleChoice>
+
+Grizzly County is preparing the budgetary comparison for its general fund for the current year. The county budgets on a basis that differs from GAAP: it charges outstanding encumbrances against appropriations. Under GASB 103, how should Grizzly present the comparison?
+
+- As a basic statement or RSI, at the county's option, with a variance column encouraged
+  > This describes the superseded GASB 34 rules. GASB 103 removed both the option to present the comparison as a basic financial statement and the optional variance column.
+- As RSI, with a final-to-actual variance column and variances explained in MD&A
+  > GASB 103 requires an original-to-final variance column as well, and significant variances are explained in the notes to RSI, not in MD&A.
+- As a basic statement, with actual amounts restated to GAAP so no reconciliation is needed
+  > The comparison is no longer a basic statement, and the actual column uses the budgetary basis so it can be compared with the budget. A reconciliation to GAAP is required when the bases differ.
+- [o] As RSI, with both variance columns and a reconciliation of budgetary amounts to GAAP
+  > The comparison is RSI only, it shows original-to-final and final-to-actual variances, and because Grizzly's budgetary basis differs from GAAP, it is reconciled to the GAAP amounts in the fund statements.
+
+Under GASB 103, a budgetary comparison is presented only as RSI. It shows the original budget, the final budget, and actual amounts on the budgetary basis, with two required variance columns: original to final, and final to actual. Significant variances in both columns are explained in the notes to RSI. When the budgetary basis differs from GAAP, as Grizzly's does because of its encumbrances, the schedule is accompanied by a reconciliation to the GAAP amounts in the governmental fund statements, either on the schedule or in the notes to RSI.
+
+</MultipleChoice>
+
 ---
 
 ## Pension Schedules (GASB 67 and 68) {/* #pension-schedules-gasb-67-and-68 */}
@@ -116,6 +133,23 @@ Other postemployment benefits (OPEB), mainly retiree health care, follow the sam
 Many governments pay retiree health benefits from the General Fund as the bills come due ("pay-as-you-go"), with no trust at all. That is the non-trust case, and it is common. The liability and expense rules behind these schedules are covered in [General and Proprietary Long-Term Liabilities](../governmental-transactions-and-items/general-and-proprietary-long-term-liabilities.md).
 
 Note disclosures, not RSI, carry the sensitivity analysis: the OPEB liability recalculated with a discount rate 1 percentage point higher and lower, and with a health care cost trend rate 1 percentage point higher and lower.
+
+<MultipleChoice>
+
+Grizzly County pays its retirees' health insurance premiums from the general fund as they come due. It has also set aside \$2,000,000 in the general fund toward future retiree health costs, but the county board may spend that money for any purpose. No trust has been established for the plan. Which of the following should Grizzly present as required supplementary information for this OPEB plan?
+
+- A schedule of changes in the net OPEB liability, net of the reserve
+  > The \$2,000,000 is not held in a qualifying trust (the board can spend it on anything), so it is not plan assets and does not reduce the liability. There is no net OPEB liability to report.
+- A schedule comparing employer contributions with a required contribution
+  > A contribution schedule is presented only for a plan administered through a trust, when an actuarially determined, statutory, or contractual contribution exists. Grizzly makes no contributions to a trust.
+- [o] A schedule of changes in the total OPEB liability and related ratios
+  > For a plan not administered through a qualifying trust, the 10-year RSI schedule shows the changes in the total OPEB liability, and a note states that no assets are accumulated in a qualifying trust.
+- A schedule of the liability at discount rates 1 percentage point higher and lower
+  > The sensitivity of the OPEB liability to the discount rate (and to the health care cost trend rate) is a note disclosure, not RSI.
+
+Grizzly has a pay-as-you-go plan: there is no trust whose assets are irrevocable, dedicated to providing benefits, and protected from creditors, and money a government sets aside on its own does not count as plan assets. So the county reports a total OPEB liability, and its RSI is a 10-year schedule of changes in the total OPEB liability and related ratios, built up prospectively, with a note that no assets are accumulated in a trust that meets GASB 75's criteria. No contribution schedule is presented, and the sensitivity analysis goes in the notes.
+
+</MultipleChoice>
 
 ---
 

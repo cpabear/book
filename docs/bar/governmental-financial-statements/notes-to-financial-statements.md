@@ -39,6 +39,23 @@ The first note gives the reader the framework for everything that follows. It de
 
 The availability period deserves a closer look because it drives modified accrual revenue. For **property taxes**, "available" generally means collected within 60 days after year-end; a longer period is allowed only in unusual circumstances, and the period and the reasons for it must be disclosed. For other revenues, such as grants and charges, each government sets its own period (60 days, 90 days, and one year are all seen in practice) and discloses it.
 
+<MultipleChoice>
+
+Bear City is preparing the notes to its basic financial statements for the year ended June 30, Year 2. Which of the following should Bear City disclose in its summary of significant accounting policies?
+
+- [o] The period used to define revenues as available
+  > Under modified accrual, revenue must be available, and each government sets and discloses its own availability period (generally 60 days for property taxes). That policy belongs in the first note, with the measurement focus and basis of accounting.
+- Principal and interest due in each of the next five years
+  > Debt service requirements to maturity are disclosed in the long-term liabilities note, after the rollforward, not among the accounting policies.
+- The computation of the legal debt margin
+  > The legal debt margin is reported in the statistical section of the annual comprehensive financial report, not in the notes.
+- Ten years of changes in the net pension liability
+  > The 10-year schedule of changes in the net pension liability is required supplementary information, presented after the notes. It is not part of the notes at all.
+
+The summary of significant accounting policies gives the framework for the rest of the statements: the reporting entity, the basis of presentation, the measurement focus and basis of accounting for each set of statements, revenue recognition (including the availability period), capital asset policies, and fund balance and net position policies. The other three items are all required, but they belong in the long-term liabilities note, the statistical section, and RSI.
+
+</MultipleChoice>
+
 ---
 
 ## Capital Assets and Infrastructure {/* #capital-assets-and-infrastructure */}
@@ -114,6 +131,32 @@ A schedule of debt service requirements for the bonds above looks like this. Not
 | **Total** | **\$82,000,000** | **\$24,000,000** | **\$106,000,000** |
 
 The \$82,000,000 total principal ties to the \$55,000,000 of general obligation bonds plus the \$27,000,000 of revenue bonds in the rollforward.
+
+<MultipleChoice>
+
+The long-term liability note for Grizzly County's governmental activities shows the following for the year ended June 30, Year 2:
+
+| Liability | Beginning | Increases | Decreases | Ending | Due within one year |
+|---|--:|--:|--:|--:|--:|
+| General obligation bonds | \$40,000,000 | \$8,000,000 | \$4,000,000 | \$44,000,000 | \$4,200,000 |
+| Lease liabilities | 3,000,000 | 1,000,000 | 600,000 | 3,400,000 | 700,000 |
+| Compensated absences (net change) | 2,500,000 | 300,000 | | 2,800,000 | 900,000 |
+| Net pension liability | 15,000,000 | 2,000,000 | 1,000,000 | 16,000,000 | 0 |
+
+What amount should Grizzly report as long-term liabilities due in more than one year for governmental activities in its June 30, Year 2, government-wide statement of net position?
+
+- \$44,400,000
+  > This leaves out the net pension liability. It is a long-term liability like the others, and none of it is due within one year, so all \$16,000,000 is due in more than one year.
+- \$54,700,000
+  > This starts from the beginning balances (\$60,500,000) instead of the ending balances. The statement of net position reports the liabilities owed at the end of the year.
+- [o] \$60,400,000
+  > The ending balances total \$66,200,000, and \$5,800,000 of that is due within one year, which leaves \$60,400,000 due in more than one year.
+- \$66,200,000
+  > This is the total of the ending balances. The statement of net position splits long-term liabilities into the amount due within one year and the amount due in more than one year, so the \$5,800,000 due within one year goes on its own line.
+
+The statement of net position may show long-term liabilities on just two lines, and the note's due-within-one-year column is how the split is made. The ending balances are \$44,000,000 + \$3,400,000 + \$2,800,000 + \$16,000,000 = \$66,200,000, and the amounts due within one year are \$4,200,000 + \$700,000 + \$900,000 = \$5,800,000. Long-term liabilities due in more than one year are \$66,200,000 - \$5,800,000 = \$60,400,000.
+
+</MultipleChoice>
 
 ---
 

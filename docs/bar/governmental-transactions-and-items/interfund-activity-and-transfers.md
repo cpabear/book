@@ -105,6 +105,33 @@ Cr. Cash[a] 30,000
 
 No transfer accounts are used. After the reimbursement, the expenditure appears only in the fund that should bear it.
 
+<MultipleChoice>
+
+During Year 2, Bear City's general fund had the following transactions with other funds:
+
+| Transaction | Amount |
+|---|--:|
+| Annual operating subsidy paid to the transit enterprise fund | \$400,000 |
+| Cash sent to the debt service fund for this year's principal and interest | 650,000 |
+| Loan to the transit fund, of which the council has determined \$200,000 will not be repaid | 300,000 |
+| Payment to the water utility fund for water used by city departments, at standard rates | 80,000 |
+| Repayment received from a special revenue fund for supplies the general fund bought on its behalf | 30,000 |
+
+What amount should the general fund report as transfers out in its Year 2 statement of revenues, expenditures, and changes in fund balances?
+
+- \$600,000
+  > This treats the cash sent to the debt service fund as a debt service expenditure. The debt service fund pays the bondholders and records the expenditure; the general fund's payment to it, with no repayment required, is a transfer.
+- \$850,000
+  > This treats the transit subsidy as an expenditure. A subsidy sent to another fund, with nothing received in return and no repayment required, is a transfer.
+- \$1,050,000
+  > This reports the whole \$300,000 as a loan. The \$200,000 that will not be repaid is not really a loan, so it is reported as a transfer.
+- [o] \$1,250,000
+  > The transit subsidy (\$400,000), the transfer to the debt service fund (\$650,000), and the part of the loan that will not be repaid (\$200,000).
+
+Transfers are flows of assets between funds with no equivalent flow in return and no requirement for repayment: \$400,000 + \$650,000 + \$200,000 = \$1,250,000 of transfers out, reported as other financing uses. The other \$100,000 of the loan remains a receivable from the transit fund. The water bill is an interfund service at external prices, so it is an expenditure of the general fund, and the special revenue fund's repayment is a reimbursement that reduces the general fund's expenditures.
+
+</MultipleChoice>
+
 ---
 
 ## Where It Appears in the Fund Statements {/* #where-it-appears-in-the-fund-statements */}
@@ -147,6 +174,32 @@ The government-wide statements have two columns for the primary government: **go
 Ask two questions. First: is it an interfund service at external prices between functions? If yes, it stays (unless it is an internal service fund billing). Second: does it cross between governmental and business-type activities? If yes, loans become internal balances and transfers stay on the transfers line. If it is neither, eliminate it.
 
 :::
+
+<MultipleChoice>
+
+At December 31, Year 2, Bear City's fund balance sheets show the following interfund amounts. The water utility is an enterprise fund, and the internal service fund serves mainly governmental departments.
+
+| Fund | Interfund receivable | Amount |
+|---|---|--:|
+| General fund | Due from the water utility fund, for a short-term loan | \$150,000 |
+| Water utility fund | Due from the general fund, for water billed at standard rates | 60,000 |
+| General fund | Due from a special revenue fund | 40,000 |
+| Internal service fund | Due from the general fund | 25,000 |
+
+What amount should Bear City report as internal balances for governmental activities in its December 31, Year 2, government-wide statement of net position?
+
+- [o] \$90,000
+  > Governmental activities are owed \$150,000 by the water utility and owe it \$60,000, a net internal receivable of \$90,000. The other two balances are both inside governmental activities and are eliminated.
+- \$130,000
+  > This adds the \$40,000 due from the special revenue fund. Both funds are governmental, so the receivable and the payable cancel within the governmental activities column.
+- \$150,000
+  > This counts only the loan. The \$60,000 the general fund owes for water is also a balance between governmental and business-type activities, so it is netted into internal balances.
+- \$210,000
+  > This adds the \$60,000 the general fund owes instead of subtracting it. A payable to business-type activities reduces governmental activities' net internal balance.
+
+Interfund receivables and payables between funds in the same column are eliminated, and those between governmental and business-type activities become internal balances, which offset in the total column. The general fund's \$150,000 receivable from the water utility and its \$60,000 payable to it net to an internal balance of \$90,000 for governmental activities (and a negative \$90,000 for business-type activities). The special revenue fund and the internal service fund are both part of governmental activities, so their balances with the general fund are eliminated.
+
+</MultipleChoice>
 
 ---
 
