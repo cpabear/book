@@ -20,6 +20,25 @@ A second model, the **variable interest entity (VIE)** model, can require consol
 
 The portion of a subsidiary's equity not owned by the parent is the **noncontrolling interest (NCI)**. Even when the parent owns less than 100%, the consolidated statements include **100%** of the subsidiary's assets, liabilities, revenues, and expenses. The NCI is then shown as a separate claim within equity.
 
+Majority ownership creates a presumption of control, not a certainty. A parent does not consolidate a majority-owned subsidiary when control does not rest with the majority owner: for example, when the subsidiary is in legal reorganization or bankruptcy, or operates under foreign exchange restrictions, controls, or other government-imposed uncertainties so severe that they cast significant doubt on the parent's ability to control it. A subsidiary whose business differs from the parent's, one with a large or negative NCI, and one the parent plans to sell are all still consolidated.
+
+<MultipleChoice>
+
+Bear Co. owns more than 50% of the voting stock of each of the following companies. Which of them should Bear leave out of its consolidated financial statements?
+
+- [o] A subsidiary in legal reorganization under the control of a bankruptcy court
+  > Control of a company in legal reorganization rests with the court, not with the majority owner, so the presumption of control fails and Bear does not consolidate it.
+- A finance subsidiary whose business is unlike Bear's manufacturing business
+  > Differences in a subsidiary's line of business are not a reason to exclude it. A parent consolidates every entity it controls.
+- A subsidiary that Bear has formally committed to sell within the next year
+  > A subsidiary held for sale is still controlled, so it is consolidated, with its assets and liabilities presented as held for sale.
+- A subsidiary whose recent losses have made its noncontrolling interest negative
+  > Losses are attributed to the noncontrolling interest even when they drive its balance below zero. They do not affect whether Bear controls the subsidiary.
+
+Owning more than 50% of the voting stock creates a presumption of control, and a parent consolidates every entity it controls, whatever its business and whatever the parent plans to do with it. A majority-owned subsidiary is left out only when control does not rest with the majority owner, as when a bankruptcy court controls a subsidiary in legal reorganization, or when severe foreign government restrictions cast significant doubt on the parent's control.
+
+</MultipleChoice>
+
 ---
 
 ## The Consolidation Worksheet {/* #the-consolidation-worksheet */}
@@ -122,6 +141,25 @@ Dr. Cost of goods sold[x]       6,000
 
 Because the sale was upstream, the \$6,000 reduction in consolidated income is shared: \$4,800 (80%) reduces the parent's share and \$1,200 (20%) reduces the NCI's share.
 
+Unrealized profit carries over from one year to the next. The \$6,000 deferred at the end of this year is still in Bear's beginning inventory next year, and when Bear sells those goods to outside customers, the group earns it. Next year's worksheet therefore **reduces** cost of goods sold by the profit in beginning inventory, just as it **increases** cost of goods sold by any profit in ending inventory. For an upstream sale, the profit realized this way is shared with the NCI, in the same 80/20 split.
+
+<MultipleChoice>
+
+Bear Co. owns 80% of Polar Co., which sells goods to Bear at a markup. Polar's sales to Bear in Year 2 were \$200,000. Bear's inventory held \$10,000 of unrealized profit on goods bought from Polar at January 1, Year 2, all of which Bear sold to outside customers during Year 2, and \$16,000 of unrealized profit on goods bought from Polar at December 31, Year 2. The companies' separate income statements for Year 2 report cost of goods sold of \$900,000 for Bear and \$600,000 for Polar. What amount should be reported as cost of goods sold in the consolidated income statement for Year 2?
+
+- \$1,294,000
+  > This reverses the two adjustments. Profit in ending inventory is deferred by increasing cost of goods sold, and profit in beginning inventory is realized by decreasing it.
+- \$1,300,000
+  > This eliminates the intercompany sale but makes no adjustment for unrealized profit, in either the beginning or the ending inventory.
+- \$1,304,800
+  > This adjusts for only 80% of each amount of unrealized profit. Intercompany profit is eliminated in full; the ownership percentage decides only how an upstream elimination is shared with the noncontrolling interest.
+- [o] \$1,306,000
+  > Combined cost of goods sold of \$1,500,000, less the \$200,000 intercompany sale, less the \$10,000 of profit realized from beginning inventory, plus the \$16,000 deferred in ending inventory.
+
+Consolidated cost of goods sold is \$1,500,000 - \$200,000 - \$10,000 + \$16,000 = \$1,306,000. The \$10,000 of profit in Bear's beginning inventory was eliminated in the Year 1 statements; Bear sold those goods to outsiders in Year 2, so the group earns that profit now, and consolidated cost of goods sold is reduced. The \$16,000 in ending inventory is deferred until Bear sells those goods. Because the sales are upstream, the net \$6,000 reduction in consolidated income (\$16,000 - \$10,000) is shared 80% to Bear and 20% to the noncontrolling interest.
+
+</MultipleChoice>
+
 ---
 
 ## Intercompany Land and Depreciable Assets {/* #intercompany-land-and-depreciable-assets */}
@@ -133,7 +171,7 @@ Dr. Gain on sale of land[g]    30,000
     Cr. Land[a]                        30,000
 ```
 
-The land stays on the consolidated balance sheet at its **original cost** of \$100,000 until it is sold outside the group.
+The land stays on the consolidated balance sheet at its **original cost** of \$100,000 until it is sold outside the group. Until then, each year's worksheet repeats the elimination, charging the \$30,000 to the seller's beginning retained earnings (or, if the parent uses the equity method, to its investment account) instead of the gain. When the buyer finally sells the land to an outside party, the deferred gain is realized: the consolidated gain is the outside price less the group's original cost.
 
 A depreciable asset needs one more step, because the buyer depreciates the higher price it paid. Consolidation must (1) eliminate the unrealized gain and restore the asset and accumulated depreciation to their original amounts, and (2) eliminate the excess depreciation each year.
 
@@ -158,6 +196,23 @@ Dr. Accumulated depreciation[ca]    4,000
 
 At the end of Year 1, Cub carries the equipment at \$56,000 (\$70,000 - \$14,000). The consolidated carrying amount is \$40,000 (\$80,000 cost - \$40,000 accumulated depreciation). The \$16,000 difference is the part of the gain not yet realized (\$20,000 - \$4,000). Each year, another \$4,000 of the gain is realized through the lower consolidated depreciation.
 
+<MultipleChoice>
+
+In Year 1, Bear Co. sold land that had cost it \$100,000 to Polar Co., its 80%-owned subsidiary, for \$130,000. In Year 3, Polar sold the land to an unrelated buyer for \$150,000. What amount should be reported as a gain on the sale of land in the consolidated income statement for Year 3?
+
+- \$20,000
+  > This is the gain Polar recorded, based on its \$130,000 cost. To the group, the land still cost the original \$100,000.
+- \$30,000
+  > This is only the intercompany gain deferred since Year 1. It is realized now, but the group also earns the \$20,000 by which the land rose in value after Polar bought it.
+- \$44,000
+  > This realizes only 80% of the deferred gain. Intercompany profit is eliminated in full, and on a downstream sale all of it belongs to Bear, so all \$30,000 is realized when the land leaves the group.
+- [o] \$50,000
+  > The group bought the land for \$100,000 and sold it to an outsider for \$150,000: Polar's \$20,000 gain plus the \$30,000 deferred since Year 1.
+
+The Year 1 gain was eliminated in consolidation, and the land stayed at its \$100,000 original cost to the group. In Year 3 the land leaves the group, so the deferred gain is realized, and the consolidated gain is \$150,000 - \$100,000 = \$50,000. The worksheet keeps Polar's \$20,000 gain and adds the \$30,000 deferred since Year 1.
+
+</MultipleChoice>
+
 ---
 
 ## Intercompany Bonds {/* #intercompany-bonds */}
@@ -172,6 +227,23 @@ Dr. Bonds payable (Grizzly)[l]         200,000
     Cr. Investment in bonds (Kodiak)[a]        193,000
     Cr. Gain on constructive retirement[g]       3,000
 ```
+
+<MultipleChoice>
+
+Polar Co., an 80%-owned subsidiary of Bear Co., has \$1,000,000 face amount of bonds outstanding. On December 31, Year 2, when the bonds' carrying amount was \$980,000, Bear bought \$400,000 face amount of them from outside investors for \$410,000. What amount should be reported in the Year 2 consolidated income statement for the constructive retirement of the bonds?
+
+- \$10,000 loss
+  > This compares the price with the face amount. The bonds are carried at a discount, so the carrying amount of the bonds retired is only \$392,000 (40% of \$980,000).
+- \$18,000 gain
+  > This gets the direction backward. The group paid \$410,000 to retire debt it carried at \$392,000, which is a loss.
+- [o] \$18,000 loss
+  > Bear paid \$410,000 for bonds the group carried at \$392,000 (40% of \$980,000), so the group retired them at an \$18,000 loss.
+- \$30,000 loss
+  > This deducts the whole \$20,000 discount from the \$400,000 face amount bought. Only 40% of the discount, \$8,000, relates to the bonds Bear acquired.
+
+From the group's point of view, Bear's purchase retires 40% of Polar's bonds: the group now owes that money to itself. The carrying amount retired is 40% × \$980,000 = \$392,000, and the price was \$410,000, so consolidated income for Year 2 includes an \$18,000 loss that neither company recorded. The other \$600,000 of face amount is still owed to outsiders and stays in consolidated debt.
+
+</MultipleChoice>
 
 ---
 
@@ -239,6 +311,23 @@ The downstream profit was recorded by Bear and does not affect the noncontrollin
 **Statement of changes in equity.** Show the parent's equity accounts (common stock, additional paid-in capital, retained earnings, and accumulated other comprehensive income) and, in a separate column, the NCI balance and its changes.
 
 **Statement of cash flows.** Cash paid for an acquisition is an **investing** outflow, reported net of the subsidiary's cash acquired. Only the subsidiary's post-acquisition cash flows are included, and intercompany cash flows are eliminated. If Bear Co. pays \$640,000 cash for 80% of Polar Co. and Polar holds \$40,000 of cash at acquisition, Bear reports an investing outflow of \$600,000 (\$640,000 - \$40,000). Dividends the subsidiary pays to noncontrolling shareholders leave the group, so they are a **financing** outflow; dividends paid to the parent are eliminated.
+
+<MultipleChoice>
+
+On July 1, Year 1, Bear Co. acquired 80% of the voting stock of Polar Co. For Year 1, Bear reported revenue of \$1,000,000. Polar reported revenue of \$600,000, earned evenly over the year, which includes \$50,000 of sales to Bear made after July 1. What amount should be reported as revenue in the consolidated income statement for Year 1?
+
+- \$1,190,000
+  > This includes only 80% of Polar's revenue after the acquisition. Consolidation includes 100% of the subsidiary's revenues and expenses; the noncontrolling interest's share is separated only at net income.
+- [o] \$1,250,000
+  > Bear's \$1,000,000, plus Polar's \$300,000 of revenue for July through December, less the \$50,000 of sales within the group.
+- \$1,300,000
+  > This does not eliminate Polar's \$50,000 of sales to Bear. Sales within the group are eliminated in full.
+- \$1,550,000
+  > This includes Polar's revenue for the whole year. Revenue Polar earned before July 1 belongs to the period before Bear controlled it.
+
+The consolidated income statement includes the parent's revenues for the full year and the subsidiary's only for the period after the acquisition, and it eliminates sales between them. Polar's revenue after July 1 is \$600,000 × 6/12 = \$300,000, so consolidated revenue is \$1,000,000 + \$300,000 - \$50,000 = \$1,250,000.
+
+</MultipleChoice>
 
 ---
 

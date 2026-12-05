@@ -60,6 +60,38 @@ Dr. Interest expense[x]         4,132
     Cr. Discount on notes payable[cl]   4,132
 ```
 
+A note given in exchange for property, goods, or services follows the same idea. When the note bears no interest, or a rate that is unreasonably low, the note and the asset are recorded at the **fair value of the property, goods, or services** or at the **market value of the note**, whichever is more clearly determinable. A cash price for the asset is usually the clearer measure. Only when neither amount can be determined does the buyer impute an interest rate, one close to what an independent lender would charge it, and record the present value of the note. Grizzly Inc. gives a 2-year, \$60,000 noninterest-bearing note for a truck with a cash price of \$50,000. The truck and the note are recorded at \$50,000, and the \$10,000 discount is amortized to interest expense over the two years using the effective interest method:
+
+```journal
+Dr. Truck[a] 50,000
+Dr. Discount on notes payable[cl] 10,000
+    Cr. Notes payable[l] 60,000
+```
+
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. bought a machine by giving the seller a \$150,000 noninterest-bearing note due December 31, Year 3. The machine's cash price was \$118,000, and the seller's list price was \$125,000. Bear's incremental borrowing rate is 9%, and the present value of \$1 at 9% for three periods is 0.772183. At what amount should Bear record the machine?
+
+- \$115,827
+  > This imputes the 9% rate (\$150,000 × 0.772183). A rate is imputed only when neither the fair value of the property nor the market value of the note can be determined, and here the machine's cash price is known.
+- [o] \$118,000
+  > The machine's cash price is its fair value, the more clearly determinable amount, so the machine and the note are both recorded at \$118,000.
+- \$125,000
+  > This uses the list price. A list price is an asking price, not necessarily what buyers pay; the \$118,000 cash price is the machine's fair value.
+- \$150,000
+  > This records the machine at the note's face amount. The face includes interest for three years, which is separated as a discount and charged to interest expense over the note's life.
+
+A noninterest-bearing note exchanged for property is recorded at the fair value of the property or the market value of the note, whichever is more clearly determinable. The cash price gives the machine's fair value, so Bear records the machine and the note at \$118,000. The other \$32,000 of the face amount is interest: Bear records it as a discount and amortizes it by the effective interest method over the three years, at the rate implicit in the exchange (about 8.3%).
+
+```journal
+Jan 1, Year 1
+Dr. Machine[a] 118,000
+Dr. Discount on notes payable[cl] 32,000
+    Cr. Notes payable[l] 150,000
+```
+
+</MultipleChoice>
+
 ---
 
 ## Bonds Payable {/* #bonds-payable */}
@@ -124,6 +156,39 @@ Dr. Debt issue costs[cl]       12,000
 ```
 
 The bonds' net carrying amount is then \$449,391 (\$461,391 - \$12,000). The effective rate becomes the rate that discounts the bond payments to that amount, about 5.33% per half-year instead of 5%, so first-period interest expense would be about \$23,960 (\$449,391 × 5.332%) rather than the \$23,070 computed below. To keep the numbers simple, the rest of the Grizzly example ignores issue costs.
+
+<MultipleChoice>
+
+On January 1, Year 1, Kodiak Corp. issued \$400,000 of 10-year, 6% bonds that pay interest each June 30 and December 31, when the market rate for similar bonds was 8%. Kodiak paid \$8,000 of underwriting and legal fees to issue the bonds. Present value factors at 4% for 20 periods are:
+
+| Factor | Value |
+|---|---:|
+| Present value of \$1 | 0.456387 |
+| Present value of an ordinary annuity of \$1 | 13.590326 |
+| Present value of an annuity due of \$1 | 14.133939 |
+
+What amount should Kodiak report as the carrying amount of the bonds immediately after issuance?
+
+- [o] \$337,639
+  > The bonds sell for \$345,639 (\$400,000 × 0.456387 + \$12,000 × 13.590326), and the \$8,000 of issue costs is deducted directly from that carrying amount.
+- \$344,162
+  > This values the coupons with the annuity due factor, as if each were paid at the start of a period. Bond interest is paid at the end of each period, so the ordinary annuity factor applies.
+- \$345,639
+  > This is the issue price before issue costs. Debt issue costs are presented as a direct deduction from the carrying amount of the debt, like a discount, not as a separate asset.
+- \$392,000
+  > This treats the bonds as issued at par. The 6% coupon is below the 8% market rate, so the bonds sell at a discount: both the face amount and the coupons are discounted at the market rate.
+
+The issue price is the present value of the face amount plus the present value of the 20 semiannual coupons of \$12,000 (\$400,000 × 6% ÷ 2), both at the market rate of 4% per half-year: \$182,555 + \$163,084 = \$345,639. Debt issue costs reduce the carrying amount, so the bonds start at \$345,639 - \$8,000 = \$337,639. The discount and the issue costs are both amortized to interest expense by the effective interest method, at a rate a little above 4% per half-year.
+
+```journal
+Jan 1, Year 1
+Dr. Cash[a] 337,639
+Dr. Discount on bonds payable[cl] 54,361
+Dr. Debt issue costs[cl] 8,000
+    Cr. Bonds payable[l] 400,000
+```
+
+</MultipleChoice>
 
 ### Amortizing a Discount or Premium {/* #amortizing-a-discount-or-premium */}
 
@@ -213,6 +278,31 @@ Dr. Interest expense[x]         4,000
     Cr. Cash[a]                         6,000
 ```
 
+<MultipleChoice>
+
+On April 1, Year 1, Polar Co. issued 500 of its \$1,000, 6% bonds at 103 plus accrued interest. The bonds are dated January 1, Year 1, mature in 10 years, and pay interest each January 1 and July 1. What amount of cash did Polar receive from the bond issue?
+
+- \$507,500
+  > This adds the accrued interest to the face amount but leaves out the premium. The bonds sold at 103% of face, \$515,000.
+- \$515,000
+  > This is the price of the bonds alone. Because they were sold between interest dates, the buyers also paid three months of accrued interest, which Polar returns to them in the July 1 payment.
+- [o] \$522,500
+  > The buyers paid the \$515,000 price (103% of \$500,000) plus \$7,500 of interest accrued from January 1 to April 1 (\$500,000 × 6% × 3/12).
+- \$530,000
+  > This adds a full six months of interest (\$15,000). The buyers pay only the interest accrued from the last interest date, January 1, to the date of sale, which is three months.
+
+Bonds sold between interest dates are priced as a percentage of face, and the buyers also pay the interest accrued since the last interest date, because Polar will pay a full six months of interest on July 1. Polar receives \$515,000 + \$7,500 = \$522,500:
+
+```journal
+Apr 1, Year 1
+Dr. Cash[a] 522,500
+    Cr. Bonds payable[l] 500,000
+    Cr. Premium on bonds payable[l] 15,000
+    Cr. Interest payable[l] 7,500
+```
+
+</MultipleChoice>
+
 ## Year-End Accrual {/* #year-end-accrual */}
 
 If the fiscal year-end falls between interest payment dates, accrue interest from the last payment date to year-end. Bear Co. has \$300,000 of 8% bonds (interest paid semiannually on April 1 and October 1) and a December 31 year-end. Accrued interest from October 1 to December 31 (3 months):
@@ -249,6 +339,23 @@ Bear Co. has violated the interest coverage covenant. A violation matters for cl
 1. **Waiver.** Before the financial statements are issued (or available to be issued), the lender waives or loses its right to demand repayment for more than one year from the balance sheet date.
 2. **Grace period.** The agreement gives the borrower a grace period to cure the violation, and it is probable that the borrower will cure it within that period.
 
+<MultipleChoice>
+
+At December 31, Year 1, Bear Co. violated a covenant in its loan agreement, which made its \$2,000,000 long-term note payable callable by the lender on demand. Bear will issue its Year 1 financial statements on March 15, Year 2. Which of the following would allow Bear to continue to report the note as a noncurrent liability at December 31, Year 1?
+
+- A waiver, signed February 20, Year 2, of the lender's right to demand repayment until December 1, Year 2
+  > The waiver must cover more than one year from the balance sheet date. Through December 1, Year 2, is only 11 months, so the note is still a current liability.
+- A waiver, signed April 10, Year 2, of the lender's right to demand repayment until April 1, Year 3
+  > This waiver runs long enough, but it was signed after Bear issued its statements. Only a waiver obtained before the statements are issued can change the classification.
+- A 60-day grace period to cure the violation, which Bear does not expect to be able to cure in time
+  > A grace period keeps the debt noncurrent only if it is probable that the borrower will cure the violation within it.
+- [o] A waiver, signed February 20, Year 2, of the lender's right to demand repayment until April 1, Year 3
+  > The lender gave up its right to demand repayment for more than one year from December 31, Year 1, and did so before the statements were issued.
+
+Debt that is callable at the balance sheet date because of a covenant violation is a current liability unless, before the statements are issued, the lender waives or loses its right to demand repayment for more than one year from the balance sheet date, or the agreement provides a grace period in which a cure is probable. Only the waiver signed February 20, Year 2, and running to April 1, Year 3, meets the test: Bear obtained it before March 15, Year 2, and it covers 15 months from December 31, Year 1.
+
+</MultipleChoice>
+
 ---
 
 ## Changing the Terms of Debt {/* #changing-the-terms-of-debt */}
@@ -274,6 +381,31 @@ Dr. Notes payable[l]          500,000
     Cr. Gain on disposition of land[g]    50,000
     Cr. Gain on restructuring[g]      150,000
 ```
+
+<MultipleChoice>
+
+Panda Industries is in financial difficulty and owes its bank a \$600,000 note plus \$60,000 of accrued interest. The bank agrees to accept land in full settlement of the debt. Panda carries the land at \$350,000, and its fair value is \$480,000. What amount should Panda report as a gain on restructuring?
+
+- \$120,000
+  > This compares the land's fair value with the \$600,000 principal alone. The carrying amount of the debt settled also includes the \$60,000 of accrued interest.
+- \$130,000
+  > This is the gain on disposing of the land (\$480,000 - \$350,000), which Panda reports separately. The gain on restructuring is the excess of the debt's carrying amount over the land's fair value.
+- [o] \$180,000
+  > The \$660,000 carrying amount of the debt, including accrued interest, exceeds the \$480,000 fair value of the land by \$180,000.
+- \$310,000
+  > This is Panda's total gain, measured against the land's book value. Panda first adjusts the land to fair value, which produces a separate \$130,000 gain on disposition, and only the rest is a gain on restructuring.
+
+When a debtor settles debt by transferring an asset, it first remeasures the asset to fair value and recognizes the \$130,000 gain on disposition. It then recognizes a gain on restructuring for the excess of the debt's carrying amount, including accrued interest, over that fair value: \$660,000 - \$480,000 = \$180,000.
+
+```journal
+Dr. Notes payable[l] 600,000
+Dr. Interest payable[l] 60,000
+    Cr. Land[a] 350,000
+    Cr. Gain on disposition of land[g] 130,000
+    Cr. Gain on restructuring[g] 180,000
+```
+
+</MultipleChoice>
 
 #### Equity Transfer {/* #equity-transfer */}
 
@@ -335,6 +467,23 @@ If the change is not a TDR, ASC 470-50 asks whether the new terms are **substant
 | Third-party costs | Treated as issue costs of the new debt | Expensed as incurred |
 
 For example, if the remaining cash flows on Grizzly Inc.'s note have a present value of \$1,000,000 and the cash flows under the proposed new terms have a present value of \$880,000 (both at the original rate), the 12% difference makes the change an extinguishment.
+
+<MultipleChoice>
+
+Grizzly Inc. has a \$1,000,000, 9% note payable that it issued at par and that has four years remaining. Grizzly is not in financial difficulty. On January 1, Year 3, the lender agrees to lower the interest rate to 6.5% for the rest of the term, and no fees are paid. Discounted at the note's original 9% effective rate, the cash flows under the new terms have a present value of \$919,000. At the 7% current market rate, the fair value of the modified note is \$983,000. What amount, if any, should Grizzly recognize as a gain on the change in terms?
+
+- [o] \$0
+  > The present value of the new cash flows at the original rate is 8.1% below the \$1,000,000 present value of the old ones, short of 10%, so the change is a modification: no gain, and a new effective rate applies from now on.
+- \$17,000
+  > This treats the change as an extinguishment and records the new note at its \$983,000 fair value. Extinguishment accounting applies only when the present values differ by at least 10%.
+- \$81,000
+  > This is the difference in present values at the original rate. That difference decides whether the terms are substantially different; it is never itself recorded as a gain.
+- \$100,000
+  > This is the undiscounted interest Grizzly will save (2.5% × \$1,000,000 × 4 years). In a modification, the lower interest shows up over the remaining term through a new effective rate, not as a gain now.
+
+Because Grizzly is not in financial difficulty, the change is not a troubled debt restructuring, so the 10% test decides between modification and extinguishment. The note was issued at par, so the remaining cash flows under the original terms are worth \$1,000,000 at 9%. The new cash flows are worth \$919,000 at the same rate, a difference of \$81,000, or 8.1%. That is less than 10%, so the terms are not substantially different. Grizzly keeps the note at its \$1,000,000 carrying amount, recognizes no gain, and from now on uses the effective rate that equates the new payments with that amount (here 6.5%). The note's fair value would matter only in an extinguishment.
+
+</MultipleChoice>
 
 ---
 
@@ -410,3 +559,28 @@ Dr. Induced conversion expense[x]   300,000
 ```
 
 ASU 2024-04, eligible for testing since January 1, 2026, clarifies which settlements qualify. A settlement is accounted for as an induced conversion only if the offer gives the holder at least the consideration, in form and amount, issuable under the existing conversion privileges, tested on the date the holder accepts. If the conversion terms were changed within the past year in a modification that was not accounted for as an extinguishment, the comparison uses the terms that existed one year earlier. The guidance also applies to debt with cash conversion features and to debt that is not currently convertible, as long as the conversion feature was substantive both when the debt was issued and when the offer is accepted. A settlement that fails the test is accounted for as a debt extinguishment.
+
+<MultipleChoice>
+
+On July 1, Year 4, immediately after an interest payment, the holders of all \$500,000 face amount of Polar Co.'s convertible bonds converted them under the original terms. Each \$1,000 bond converts into 30 shares of Polar's \$5 par common stock. On that date, the unamortized discount on the bonds was \$12,000, and Polar's stock traded at \$40 per share. What amount should Polar credit to additional paid-in capital for the conversion?
+
+- [o] \$413,000
+  > Polar moves the bonds' \$488,000 carrying amount (\$500,000 - \$12,000) into equity: \$75,000 to common stock for the par value of the 15,000 shares and \$413,000 to additional paid-in capital.
+- \$425,000
+  > This moves the \$500,000 face amount into equity and ignores the unamortized discount. The amount transferred is the carrying amount of the bonds.
+- \$488,000
+  > This credits the whole carrying amount to additional paid-in capital. The \$75,000 par value of the 15,000 shares issued goes to common stock.
+- \$525,000
+  > This measures the shares at their \$600,000 market value, which would require recognizing a loss. A conversion under the original terms is recorded at the bonds' carrying amount, with no gain or loss.
+
+When convertible bonds are converted under their original terms, the issuer removes the bonds' carrying amount, including any unamortized discount or premium, and records the shares at that amount. No gain or loss is recognized, and the stock's market price is not used. Polar issues 500 × 30 = 15,000 shares with a par value of \$75,000, so additional paid-in capital is \$488,000 - \$75,000 = \$413,000.
+
+```journal
+Jul 1, Year 4
+Dr. Bonds payable[l] 500,000
+    Cr. Discount on bonds payable[cl] 12,000
+    Cr. Common stock[e] 75,000
+    Cr. Additional paid-in capital[e] 413,000
+```
+
+</MultipleChoice>

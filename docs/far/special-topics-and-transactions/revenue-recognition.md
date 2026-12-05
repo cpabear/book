@@ -39,7 +39,24 @@ A modification is treated as a **separate contract** when both conditions are me
 1. The scope increases because of **distinct** goods or services, **and**
 2. The price increases by the **standalone selling price** of those goods or services
 
-If the modification is not a separate contract, it is accounted for in one of two ways. If the remaining goods or services are distinct from those already transferred, the entity accounts for it **prospectively**, as if it had terminated the old contract and created a new one. If they are not distinct, the entity records a **cumulative catch-up adjustment** to revenue on the existing contract.
+If the modification is not a separate contract, it is accounted for in one of two ways. If the remaining goods or services are distinct from those already transferred, the entity accounts for it **prospectively**, as if it had terminated the old contract and created a new one. If they are not distinct, the entity records a **cumulative catch-up adjustment** to revenue on the existing contract. Under the prospective method, the consideration not yet recognized under the original contract and the consideration added by the modification are pooled and allocated to the goods or services still to be delivered; revenue already recognized is not adjusted.
+
+<MultipleChoice>
+
+Polar Co. contracts to sell a customer 1,000 units of a product for \$50 each; each unit is a distinct good. After Polar has delivered 400 units, the parties modify the contract: the customer will buy 200 more units at \$35 each. Polar's standalone selling price for the product at the time of the modification is \$45, and the \$35 price does not reflect it. During the rest of Year 1, Polar delivers 500 more units. What amount of revenue should Polar recognize for those 500 units?
+
+- \$22,500
+  > This uses the \$45 standalone selling price. Revenue comes from the consideration in the contract; standalone selling prices only help allocate it.
+- \$22,750
+  > This is a cumulative catch-up, which applies only when the remaining goods are not distinct from those already delivered. Each unit here is distinct, so the modification is accounted for prospectively.
+- [o] \$23,125
+  > The \$37,000 of consideration not yet recognized (600 × \$50 + 200 × \$35) is spread over the 800 undelivered units, \$46.25 each, and 500 × \$46.25 = \$23,125.
+- \$25,000
+  > This treats the modification as a separate contract and keeps the original \$50 price for these units. A modification is a separate contract only if the added units are priced at their standalone selling price, and \$35 is below it.
+
+The added units are distinct, but their price does not reflect their standalone selling price, so the modification is not a separate contract. Because the remaining units are distinct from the 400 already delivered, Polar accounts for it prospectively, as if it had ended the old contract and signed a new one for the 800 undelivered units. The consideration for them is \$30,000 still due under the original contract plus \$7,000 for the added units, or \$46.25 a unit. Revenue for the 500 units is \$23,125, and the \$20,000 already recognized for the first 400 units is not adjusted.
+
+</MultipleChoice>
 
 ---
 
@@ -55,6 +72,23 @@ A good or service is **distinct** if both conditions are met:
 Bear Co. sells a software license and provides 2 years of post-contract customer support (PCS). The software functions without the PCS. These are **two** performance obligations because the license is distinct from the PCS.
 
 Shipping and handling deserves a note. Shipping performed **before** the customer obtains control is a fulfillment cost, not a performance obligation. Shipping performed **after** control transfers is a promised service, but the entity may elect to treat it as a fulfillment cost as well.
+
+<MultipleChoice>
+
+Kodiak Corp. contracts to sell a customer a packaging machine, together with standard installation, a one-year warranty that the machine will work as specified, and two years of maintenance service. The installation does not modify the machine, and other vendors routinely provide it. Kodiak ships the machine FOB destination, so it controls the machine until delivery. How many performance obligations does the contract contain?
+
+- 1
+  > This treats the whole contract as one combined item. That would be right only if the promises were inputs to a single combined output, such as installation that significantly customizes the machine.
+- 2
+  > This combines the installation with the machine. The installation is distinct: the customer could have other vendors install the machine, and it does not modify the machine.
+- [o] 3
+  > The machine, the installation, and the maintenance are each distinct. The warranty only assures that the machine works as specified, and shipping before control transfers is a fulfillment activity.
+- 4
+  > This counts either the warranty or the shipping as a separate obligation. An assurance-type warranty is accrued as a cost, not a performance obligation, and shipping before the customer obtains control is a fulfillment cost.
+
+A promise is a separate performance obligation if the good or service is capable of being distinct and is distinct within the context of the contract. The machine, the standard installation, and the maintenance each qualify. A warranty that only assures the product works as agreed is not a performance obligation; its expected cost is accrued. Shipping done while Kodiak still controls the machine is part of fulfilling the promise to deliver it, not a separate service.
+
+</MultipleChoice>
 
 ---
 
@@ -94,6 +128,31 @@ Grizzly estimates variable consideration with whichever method better predicts t
 
 If the timing of payments gives the customer or the entity a significant financing benefit, the transaction price is adjusted for the time value of money. As a **practical expedient**, no adjustment is needed if the period between payment and transfer is expected to be **one year or less**.
 
+The adjustment works in both directions. When the entity delivers first and the customer pays later, revenue is the cash selling price, and the rest is interest income. When the customer pays well in advance, the entity is the borrower: it accrues interest expense on the contract liability, and the revenue it recognizes when it transfers the goods includes that interest.
+
+<MultipleChoice>
+
+On January 1, Year 1, a customer pays Panda Industries \$100,000 for a machine that Panda will build and deliver on December 31, Year 2, when control will transfer to the customer. The customer accepted a lower price in return for paying two years in advance, and the contract has a significant financing component. The rate Panda would pay to borrow from the customer in a separate financing transaction is 6%. What amount of revenue should Panda recognize when it delivers the machine?
+
+- \$89,000
+  > This discounts the payment, as if Panda were the lender. Panda received the cash two years early, so it is the borrower: the contract liability grows with interest, and revenue grows with it.
+- \$100,000
+  > This ignores the financing component. The practical expedient applies only when payment and transfer are one year or less apart, and here they are two years apart.
+- \$106,000
+  > This accrues only one year of interest. The contract liability accrues interest for both years between payment and delivery.
+- [o] \$112,360
+  > Panda accrues interest expense on the \$100,000 contract liability for two years at 6% (\$6,000, then \$6,360), so the liability, and the revenue at delivery, is \$112,360.
+
+The customer financed Panda by paying in advance, so Panda accounts for the financing: it records a \$100,000 contract liability, recognizes interest expense of \$6,000 in Year 1 and \$6,360 in Year 2, and adds the interest to the liability. When it delivers the machine, it recognizes the \$112,360 balance as revenue.
+
+```journal
+Dec 31, Year 2
+Dr. Contract liability[l] 112,360
+    Cr. Revenue[r] 112,360
+```
+
+</MultipleChoice>
+
 ### Noncash Consideration {/* #noncash-consideration */}
 
 Noncash consideration, such as goods, services, or shares received from the customer, is measured at **fair value at contract inception**. If fair value cannot be reasonably estimated, it is measured by reference to the standalone selling price of the goods or services promised. Later changes in fair value that come only from the form of the consideration, such as a change in a share price, do not change the transaction price.
@@ -102,7 +161,7 @@ ASU 2025-07, eligible for testing January 1, 2027, addresses payment in equity i
 
 ### Consideration Payable to a Customer {/* #consideration-payable-to-a-customer */}
 
-Payments to a customer, such as slotting fees or cooperative advertising allowances, **reduce the transaction price** unless they are for a **distinct good or service** the entity receives from the customer.
+Payments to a customer, such as slotting fees or cooperative advertising allowances, **reduce the transaction price** unless they are for a **distinct good or service** the entity receives from the customer. Even then, any amount paid above the fair value of that good or service reduces the transaction price, and if the fair value cannot be reasonably estimated, the whole payment does.
 
 Polar Co. pays a retailer \$50,000 for shelf space. This is consideration payable to a customer, so it reduces revenue:
 
@@ -112,6 +171,23 @@ Dr. Revenue (contra)[cr]       50,000
 ```
 
 Some companies pay customers in equity, for example warrants that vest as the customer buys more. This **share-based consideration payable to a customer** is measured under the stock compensation guidance (ASC 718) and also reduces the transaction price. ASU 2025-04, eligible for testing January 1, 2027, clarifies three points for these awards: vesting conditions based on the customer's purchases (including purchases by the customer's own customers) are **performance conditions**; the entity must **estimate forfeitures** rather than recognize them as they occur; and the variable consideration constraint does not apply. Awards to employees and other nonemployees are unaffected.
+
+<MultipleChoice>
+
+During Year 1, Bear Co. sold \$600,000 of products to Grizzly Inc., a retailer. Bear also paid Grizzly a \$30,000 fee for prominent shelf placement of its products and \$20,000 for in-store advertising of Bear's products, a distinct service with a fair value of \$12,000. What amount should Bear report as revenue from its sales to Grizzly for Year 1?
+
+- [o] \$562,000
+  > The \$30,000 shelf fee buys nothing distinct, so it reduces revenue in full, and so does the \$8,000 by which the advertising payment exceeds the service's fair value.
+- \$570,000
+  > This reduces revenue only by the shelf fee and treats the whole advertising payment as an expense. The \$8,000 paid above fair value is a price concession, not advertising.
+- \$580,000
+  > This reverses the two payments: it treats the shelf fee as an expense and the advertising payment as a price reduction. The shelf fee buys nothing distinct, so all of it reduces revenue, while only the \$8,000 excess of the advertising payment does.
+- \$600,000
+  > This treats both payments as expenses. A payment to a customer reduces the transaction price unless it buys a distinct good or service, and even then the excess over fair value does.
+
+Consideration payable to a customer reduces the transaction price unless it pays for a distinct good or service. The shelf placement fee buys nothing distinct, so it reduces revenue by \$30,000. The advertising is distinct, so Bear expenses \$12,000, its fair value, as advertising, and the \$8,000 excess reduces revenue. Revenue is \$600,000 - \$30,000 - \$8,000 = \$562,000.
+
+</MultipleChoice>
 
 ---
 
@@ -235,6 +311,30 @@ The higher cost estimate is a change in estimate, recognized in Year 2 through t
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Kodiak Partners has a \$5,000,000 fixed-price contract to build a bridge. It recognizes revenue over time and measures progress using the cost-to-cost method. Data for the first two years:
+
+| | Year 1 | Year 2 |
+|---|---:|---:|
+| Costs incurred during the year | \$1,800,000 | \$2,100,000 |
+| Estimated costs to complete at year-end | 2,700,000 | 1,300,000 |
+
+What amount should Kodiak report as gross profit or loss on the contract for Year 2?
+
+- \$200,000 loss
+  > This recognizes the \$200,000 loss now expected on the whole contract but does not reverse the \$200,000 of gross profit recognized in Year 1. Cumulative results through Year 2 must equal the expected loss.
+- \$350,000 loss
+  > This is the result of cost-to-cost accounting alone (\$1,750,000 of revenue less \$2,100,000 of costs), which recognizes only 75% of the expected loss. The entire expected loss on a contract is recognized as soon as it is expected.
+- [o] \$400,000 loss
+  > The contract is now expected to lose \$200,000 (\$5,200,000 of total costs against \$5,000,000 of revenue). Year 2 must reverse Year 1's \$200,000 profit and record that whole loss.
+- \$550,000 loss
+  > This adds the full \$200,000 expected loss to the \$350,000 loss from cost-to-cost accounting. That \$350,000 already includes \$150,000 of the expected loss, so only the remaining \$50,000 is added.
+
+In Year 1, progress was 40% (\$1,800,000 ÷ \$4,500,000), so Kodiak recognized \$2,000,000 of revenue and \$200,000 of gross profit. By the end of Year 2, total estimated costs are \$5,200,000 (\$3,900,000 incurred plus \$1,300,000 to complete), so the contract will lose \$200,000. The whole expected loss must be recognized by the end of Year 2, so Year 2 shows a \$400,000 loss: \$200,000 to reverse Year 1's profit and \$200,000 for the expected loss. Cost-to-cost accounting gives a Year 2 loss of \$350,000 (progress is 75%, so cumulative revenue is \$3,750,000), and Kodiak adds a \$50,000 provision for the loss on the remaining 25% of the work.
+
+</MultipleChoice>
+
 ### Satisfaction at a Point in Time {/* #satisfaction-at-a-point-in-time */}
 
 If none of the over-time criteria are met, revenue is recognized at the **point in time** when control transfers. Indicators of transfer include a present right to payment, the customer's legal title, physical possession, the significant risks and rewards of ownership, and the customer's acceptance of the asset.
@@ -302,6 +402,31 @@ Dr. Contract liability[l]       2,500
     Cr. Subscription revenue[r]         2,500
 ```
 
+A contract asset arises when the entity has performed but its right to be paid still depends on something other than the passage of time, most often on delivering something else in the same contract. When that condition is met, and only time stands between the entity and payment, the contract asset becomes a receivable.
+
+<MultipleChoice>
+
+On December 15, Year 1, Kodiak Partners agrees to deliver product X and product Y to a customer for \$10,000, payable only after both products have been delivered. Each product is a separate performance obligation, and \$4,000 of the price is allocated to product X. Kodiak delivers product X on December 20, Year 1, and expects to deliver product Y in February, Year 2. What should Kodiak record when it delivers product X?
+
+- [o] Revenue of \$4,000 and a contract asset of \$4,000
+  > Kodiak has satisfied one obligation, so it recognizes the \$4,000 allocated to it. Its right to that amount depends on also delivering product Y, so the asset is a contract asset.
+- Revenue of \$4,000 and an account receivable of \$4,000
+  > A receivable is an unconditional right to payment, which requires only the passage of time. Kodiak cannot collect anything until it also delivers product Y.
+- Revenue of \$10,000 and a contract liability of \$6,000
+  > Revenue is recognized as each performance obligation is satisfied. Product Y has not been delivered, and Kodiak has received nothing for it, so there is no liability either.
+- No revenue until product Y is delivered to the customer
+  > Control of product X has passed to the customer, so that performance obligation is satisfied now. Payment terms decide whether the asset is a receivable or a contract asset, not when revenue is recognized.
+
+Revenue is recognized when each performance obligation is satisfied, so Kodiak recognizes \$4,000 when it delivers product X. Because the customer owes nothing until product Y is also delivered, Kodiak's right to the \$4,000 is conditional on its own further performance, which makes it a contract asset. When Kodiak delivers product Y, it reclassifies the \$4,000 to accounts receivable and records a receivable for the other \$6,000.
+
+```journal
+Dec 20, Year 1
+Dr. Contract asset[a] 4,000
+    Cr. Revenue[r] 4,000
+```
+
+</MultipleChoice>
+
 ---
 
 ## Costs to Obtain and Fulfill a Contract {/* #costs-to-obtain-and-fulfill-a-contract */}
@@ -332,6 +457,23 @@ Dr. Commission expense[x] 4,000
     Cr. Contract acquisition costs[a] 4,000
 ```
 
+<MultipleChoice>
+
+On January 1, Year 1, Panda Industries signed a customer to a two-year service contract and paid its salesperson a \$24,000 commission for it. Panda expects the customer to renew for two more years and pays no commission on renewals. Panda also spent \$4,000 on legal fees to draft its proposal and \$2,000 on travel to present it, costs it would have incurred even if it had lost the bid. Panda provides the service evenly. What amount, if any, should Panda report as capitalized contract costs in its December 31, Year 1, balance sheet?
+
+- \$0
+  > This expenses the commission under the practical expedient, which is available only when the amortization period is one year or less. Here the commission benefits four years of service.
+- \$6,000
+  > This is the amortization for Year 1, the part of the commission charged to expense. The question asks for the asset that remains at year-end.
+- \$12,000
+  > This amortizes the commission over the two-year initial contract. Because no commission is paid on the expected renewal, the commission also relates to the renewal period, so it is amortized over four years.
+- [o] \$18,000
+  > The \$24,000 commission is an incremental cost of obtaining the contract, amortized over the four years of expected service, so \$6,000 is amortized in Year 1 and \$18,000 remains.
+
+Only incremental costs of obtaining a contract, costs Panda would not have incurred without it, are capitalized, so the commission qualifies and the \$6,000 of legal and travel costs, which Panda would have spent anyway, is expensed. The commission is amortized over the period of service it relates to, which includes the expected renewal because renewals earn no commission of their own: \$24,000 ÷ 4 = \$6,000 a year. At December 31, Year 1, the asset is \$24,000 - \$6,000 = \$18,000.
+
+</MultipleChoice>
+
 ---
 
 ## Principal vs. Agent {/* #principal-vs-agent */}
@@ -344,6 +486,23 @@ When another party is involved in providing goods or services to a customer, the
 | **Agent** | No; it arranges for another party to provide it | Fee or commission only (net) |
 
 Cub Entertainment operates a ticket marketplace. For standard listings, Cub never takes possession of the tickets and has no pricing discretion. It simply connects the seller and buyer and earns a 15% commission. Cub is an **agent** and recognizes revenue equal to its commission.
+
+<MultipleChoice>
+
+Cub Entertainment operates an online ticket marketplace. During Year 1, it sold \$500,000 of tickets listed by other sellers, who set the prices; Cub never controls those tickets and keeps a 15% commission. Cub also bought tickets to a concert series from the promoter for \$150,000, which it cannot return, and resold all of them for \$200,000 at prices it set. What amount should Cub report as revenue for Year 1?
+
+- \$125,000
+  > This reports the concert tickets net, as a \$50,000 margin. Cub controlled those tickets before reselling them: it bore the inventory risk and set the prices, so it is the principal and reports the gross \$200,000.
+- [o] \$275,000
+  > Cub is an agent for the listed tickets, so it reports its \$75,000 commission, and the principal for the concert tickets, so it reports the \$200,000 it charged customers.
+- \$550,000
+  > This reverses the two roles, reporting the listed tickets gross and the concert tickets net. Cub never controls the listed tickets, so it reports only its commission on them.
+- \$700,000
+  > This reports all ticket sales gross. For the listed tickets, Cub only arranges the sale for a 15% commission, so it reports that commission as revenue.
+
+The question for each line of business is whether Cub controls the tickets before the customer gets them. It never controls the listed tickets, so it is an agent and reports its commission: 15% × \$500,000 = \$75,000. It bought the concert tickets, could not return them, and set the prices, so it is the principal and reports \$200,000 of revenue and \$150,000 of cost of sales. Total revenue is \$275,000.
+
+</MultipleChoice>
 
 ---
 
@@ -394,6 +553,23 @@ In a **bill-and-hold** arrangement, the entity bills the customer but keeps phys
 4. The entity **cannot** use the product or direct it to another customer
 
 Grizzly Inc. manufactures specialized equipment for Bear Co. The equipment is complete and Bear Co. has been billed \$200,000, but Bear Co.'s facility is not yet ready to receive it. Grizzly holds the equipment in its warehouse. If all four criteria are met, Grizzly recognizes revenue at the billing date.
+
+<MultipleChoice>
+
+On December 28, Year 1, Grizzly Inc. finished specialized equipment for Bear Co. and billed Bear \$200,000. At Bear's request, because Bear's new plant will not be ready until March, Year 2, Grizzly is holding the equipment in its warehouse, tagged as Bear's and ready to ship. Which of the following facts, by itself, would prevent Grizzly from recognizing revenue on the equipment in Year 1?
+
+- Bear has not yet paid any part of the \$200,000 it was billed
+  > Payment is not one of the bill-and-hold criteria. Grizzly has billed Bear and has a right to payment, and when the cash arrives does not decide when control transfers.
+- Grizzly will store and insure the equipment until Bear asks for it
+  > Holding the goods is what makes this a bill-and-hold arrangement. Storage may be a separate service that receives part of the price, but it does not prevent revenue on the equipment.
+- Bear asked for the arrangement because its plant is not finished
+  > A customer's request because it lacks space is the substantive reason the criteria require, so this fact supports recognizing revenue now.
+- [o] Grizzly may ship the equipment to another customer if needed
+  > Revenue can be recognized on a bill-and-hold basis only if the entity cannot use the product or direct it to another customer. If Grizzly can, Bear has not obtained control.
+
+In a bill-and-hold arrangement, the customer obtains control of goods the seller still holds only if there is a substantive reason for the arrangement, the goods are identified as the customer's, they are ready for transfer, and the seller cannot use them or send them to another customer. Grizzly's freedom to ship the equipment elsewhere would mean Bear does not control it, so Grizzly would wait until delivery. Unpaid invoices and storage services do not affect the test, and Bear's request supports it.
+
+</MultipleChoice>
 
 ### Consignment Arrangements {/* #consignment-arrangements */}
 

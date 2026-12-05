@@ -79,6 +79,23 @@ Grizzly Inc. owns land that it uses as a parking lot. As a parking lot, the land
 
 The highest and best use concept does not apply to financial assets or to liabilities.
 
+<MultipleChoice>
+
+Grizzly Inc. owns land with a warehouse that it uses in its business; the property's carrying amount is \$900,000. Market participants would pay \$1,500,000 for the property in its current use. Zoning permits residential development, and market participants would pay \$2,000,000 for the land as a vacant residential site; demolishing the warehouse would cost \$200,000. If zoning permitted office towers, the land would sell for \$2,100,000, but no change in zoning is expected. Grizzly plans to keep using the warehouse. What is the fair value of the property?
+
+- \$1,500,000
+  > This values the property in Grizzly's current use. The current use is presumed to be the highest and best use only until market participants would pay more for another use, and here they would pay more for residential development.
+- [o] \$1,800,000
+  > Residential development is physically possible, legally permissible, and financially feasible, and it yields the most: \$2,000,000 for the site less the \$200,000 cost of clearing it.
+- \$2,000,000
+  > This ignores the \$200,000 cost of demolishing the warehouse. A buyer pricing the land as a development site deducts the cost of preparing it.
+- \$2,100,000
+  > Office use is not legally permissible under the current zoning, and no change is expected, so market participants would not pay for it.
+
+Fair value of a nonfinancial asset assumes its highest and best use by market participants: the use that is physically possible, legally permissible, and financially feasible and that produces the highest value. The office site fails the legal test. Of the permitted uses, residential development is worth \$2,000,000 - \$200,000 = \$1,800,000, more than the \$1,500,000 in current use, so fair value is \$1,800,000. Grizzly's plan to keep the warehouse and the property's carrying amount do not affect the measurement.
+
+</MultipleChoice>
+
 ---
 
 ## Unit of Account {/* #unit-of-account */}
@@ -90,6 +107,23 @@ For securities with a quoted price in an active market (Level 1, described below
 The same logic applies to restrictions on sale. A restriction that is a characteristic of the security itself, and would pass to any buyer, is reflected in fair value. A **contractual sale restriction** that the holder agreed to, such as an underwriter's lock-up agreement, is a separate agreement, not part of the unit of account, so it is **not** considered in measuring fair value (ASU 2022-03). Coming change: ASU 2026-03, eligible for testing January 1, 2028, will require investment companies to consider contractual sale restrictions; other entities will continue to ignore them.
 
 Polar Co. holds 1,000,000 shares of a listed stock that closes at \$45 per share. Polar agreed to a 180-day lock-up when the shares were issued, and its block is large compared with the stock's daily trading volume. Fair value is still 1,000,000 × \$45 = **\$45,000,000**, with no discount for the block size or the lock-up.
+
+<MultipleChoice>
+
+Polar Co. holds 400,000 shares of Kodiak Corp. common stock, which trades actively on a national exchange. Which of the following should Polar reflect in measuring the fair value of its shares?
+
+- [o] A restriction on resale that is part of the shares and passes to any buyer
+  > A restriction that is a characteristic of the security itself would pass to any market participant who bought the shares, so it affects the price a buyer would pay and is reflected in fair value.
+- A discount because its block is large compared with daily trading volume
+  > A blockage factor reflects the size of Polar's holding, not a characteristic of the shares, so it is not allowed at any level of the hierarchy.
+- A 180-day lock-up period that Polar agreed to with the offering's underwriter
+  > A contractual sale restriction that Polar agreed to is a separate agreement, not part of the unit of account, so it is not considered in measuring fair value.
+- The commissions Polar would pay a broker to sell the shares on the exchange
+  > Commissions are transaction costs: they belong to the sale, not to the shares, so they are not deducted in measuring fair value.
+
+Fair value is measured for the unit of account, here the individual share, using the assumptions of market participants. A restriction on resale that is part of the security itself transfers with it to any buyer, so a buyer would pay less, and fair value reflects that. The size of Polar's block, restrictions that Polar agreed to separately, and the costs of selling are characteristics of the holder or of the transaction, not of the shares.
+
+</MultipleChoice>
 
 ---
 
@@ -157,6 +191,23 @@ The level depends on the **inputs**, not on the valuation approach. A DCF model 
 
 :::
 
+<MultipleChoice>
+
+Panda Industries measures the fair value of a customer relationship intangible asset by discounting the cash flows it expects the relationship to generate. The projections rest on Panda's own forecasts of customer retention, which are significant to the measurement. Which valuation approach does Panda use, and in which level of the fair value hierarchy is the measurement classified, respectively?
+
+- Cost approach; Level 3
+  > The cost approach measures what it would cost to replace an asset's service capacity. Discounting expected future cash flows is the income approach.
+- Income approach; Level 2
+  > Panda does use the income approach, but its own retention forecasts are unobservable inputs. Because they are significant, the whole measurement is Level 3.
+- Market approach; Level 2
+  > The market approach uses prices from transactions in identical or comparable assets. Panda converts future cash flows to a present value, which is the income approach.
+- [o] Income approach; Level 3
+  > Discounting future cash flows is the income approach, and a significant unobservable input, Panda's own forecast, puts the whole measurement in Level 3.
+
+The approach comes from the technique: converting future amounts to a single present value is the income approach. The level comes from the inputs: a measurement takes the level of the lowest-level input that is significant to it, and Panda's own retention forecasts are unobservable, Level 3 inputs. A discounted cash flow model built only on observable market data would be Level 2.
+
+</MultipleChoice>
+
 ---
 
 ## Disclosures {/* #disclosures */}
@@ -206,3 +257,27 @@ Dr. Notes payable[l]                      20,000
 ```
 
 The fair value of a liability reflects **nonperformance risk**, the risk that the obligation will not be paid, which includes the entity's own credit risk. So for a liability measured under the fair value option, the part of the change in fair value caused by **instrument-specific credit risk** (the entity's own credit standing) is reported in **other comprehensive income (OCI)**, not net income. Without that rule, a company whose credit was deteriorating would report a gain in earnings.
+
+<MultipleChoice>
+
+On January 1, Year 1, Cub Entertainment issued a \$1,000,000 note payable at par and elected the fair value option for it. At December 31, Year 1, the note's fair value was \$940,000. Of the \$60,000 decline, \$25,000 resulted from a deterioration in Cub's own credit standing and the rest from a rise in market interest rates. What amount, if any, should Cub report as a gain on the note in net income for Year 1?
+
+- \$0
+  > This sends the whole change to other comprehensive income. Under the fair value option, changes in fair value go to earnings, except the part caused by the entity's own instrument-specific credit risk.
+- \$25,000
+  > This is the part caused by Cub's own credit risk, which is reported in other comprehensive income. The part caused by market interest rates is the part reported in net income.
+- [o] \$35,000
+  > The \$60,000 decline in the liability is a gain, but the \$25,000 caused by Cub's worsening credit goes to other comprehensive income, leaving \$35,000 in net income.
+- \$60,000
+  > This reports the whole decline in earnings. The part caused by instrument-specific credit risk is reported in other comprehensive income, so a company does not report income because its own credit has worsened.
+
+A liability measured under the fair value option is remeasured each period, with the change in fair value reported in earnings, except that the part caused by a change in instrument-specific credit risk is reported in other comprehensive income. The liability fell by \$60,000: \$35,000 from higher market rates, reported as a gain in net income, and \$25,000 from Cub's own credit, reported in other comprehensive income.
+
+```journal
+Dec 31, Year 1
+Dr. Notes payable[l] 60,000
+    Cr. Unrealized gain (fair value option)[g] 35,000
+    Cr. Other comprehensive income, own credit risk[oci] 25,000
+```
+
+</MultipleChoice>

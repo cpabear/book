@@ -88,6 +88,23 @@ $$
 
 An increase in a DTL adds to tax expense. An increase in a DTA reduces it.
 
+<MultipleChoice>
+
+Bear Co. reported pretax financial income of \$800,000 for Year 1. That amount includes \$40,000 of interest on municipal bonds and a \$10,000 fine paid to a regulator, which is not deductible. Tax depreciation exceeded book depreciation by \$60,000, and warranty expense accrued in the books exceeded the warranty costs Bear paid by \$25,000; warranty costs are deductible when paid. The enacted tax rate is 21%, and Bear made \$120,000 of estimated tax payments during Year 1. What amount should Bear report as income taxes payable at December 31, Year 1?
+
+- [o] \$34,350
+  > Taxable income is \$735,000 (\$800,000 - \$40,000 + \$10,000 - \$60,000 + \$25,000), so current tax is \$154,350, of which Bear has already paid \$120,000.
+- \$42,750
+  > This taxes the municipal bond interest. That interest is a permanent difference that is never taxable, so it is subtracted from book income.
+- \$48,000
+  > This applies the 21% rate to pretax financial income. The tax owed is based on taxable income, which removes the permanent differences and reflects the temporary ones.
+- \$154,350
+  > This is current tax expense for the year. Bear has already paid \$120,000 of it in estimated payments, so only the rest is still owed.
+
+Taxable income starts from book income, subtracts the municipal bond interest (never taxable), adds back the fine (never deductible), subtracts the extra tax depreciation, and adds back the warranty expense not yet deductible: \$800,000 - \$40,000 + \$10,000 - \$60,000 + \$25,000 = \$735,000. Current tax expense is \$735,000 × 21% = \$154,350, and after \$120,000 of estimated payments, \$34,350 is still payable. The temporary differences also create a \$12,600 deferred tax liability and a \$5,250 deferred tax asset, which affect deferred tax expense but not the amount payable.
+
+</MultipleChoice>
+
 ---
 
 ## DTL and DTA Calculations {/* #dtl-and-dta-calculations */}
@@ -286,6 +303,30 @@ Dr. Income tax expense[x]      18,480
 
 The remaining DTA is \$2,520 (\$12,000 × 21%). Sloth also records current tax expense on the \$22,000 of taxable income that the NOL could not shelter (\$22,000 × 21% = \$4,620), so its total 2025 tax expense is \$18,480 + \$4,620 = \$23,100, the same as \$110,000 × 21%.
 
+<MultipleChoice>
+
+Panda Industries began Year 2 with a \$500,000 federal net operating loss carryforward from Year 1, which is subject to current federal tax law, and a related deferred tax asset of \$105,000 with no valuation allowance. For Year 2, Panda's taxable income before the NOL deduction is \$400,000. The tax rate is 21%. What amount, if any, should Panda report as current income tax expense for Year 2?
+
+- \$0
+  > This lets the NOL shelter all \$400,000 of Year 2 income. Under current federal law, the NOL deduction is limited to 80% of taxable income computed before the deduction.
+- [o] \$16,800
+  > The NOL deduction is limited to \$320,000 (80% of \$400,000), so \$80,000 of income remains taxable, and current tax is \$80,000 × 21%.
+- \$67,200
+  > This is the part of the deferred tax asset Panda uses up (\$320,000 × 21%). It is deferred tax expense, not current tax.
+- \$84,000
+  > This is total income tax expense, current plus deferred (\$400,000 × 21%). The question asks only for the current part.
+
+An NOL under current federal law is carried forward indefinitely, but the deduction in any year cannot exceed 80% of taxable income computed before it. Panda deducts \$320,000, leaving \$80,000 of taxable income and current tax of \$16,800. It also reduces its deferred tax asset by \$67,200 for the part of the carryforward used, leaving \$37,800 for the \$180,000 still available. Total income tax expense is \$84,000.
+
+```journal
+Dec 31, Year 2
+Dr. Income tax expense[x] 84,000
+    Cr. Income taxes payable[l] 16,800
+    Cr. Deferred tax asset[a] 67,200
+```
+
+</MultipleChoice>
+
 ---
 
 ## Uncertain Tax Positions {/* #uncertain-tax-positions */}
@@ -349,6 +390,31 @@ Dr. Income tax expense[x] 20,000
 
 All deferred tax assets and liabilities are classified as **noncurrent**. Within each tax-paying component (an entity or group of entities that files one tax return) and tax jurisdiction, DTAs and DTLs are netted and presented as a single noncurrent amount. Income taxes payable for the current year are a current liability.
 
+<MultipleChoice>
+
+Grizzly Inc. files a federal income tax return and a state income tax return. At December 31, Year 1, it has the following deferred tax balances:
+
+| Item | Amount |
+|---|---:|
+| Federal deferred tax liability, depreciation | \$90,000 |
+| Federal deferred tax asset, warranty liability | 24,000 |
+| State deferred tax asset, net operating loss carryforward | 11,000 |
+
+Of the federal deferred tax asset, \$15,000 relates to warranty costs that Grizzly expects to pay in Year 2. No valuation allowance is needed. What amount should Grizzly report as a deferred tax liability in its December 31, Year 1, balance sheet?
+
+- \$55,000
+  > This also nets the state deferred tax asset against the federal liability. Deferred tax assets and liabilities of different tax jurisdictions are not offset.
+- [o] \$66,000
+  > Within the federal jurisdiction, the \$90,000 liability and the \$24,000 asset are netted into one noncurrent liability; the state asset is reported separately.
+- \$81,000
+  > This nets only the \$9,000 of the federal asset expected to reverse after Year 2, as if the rest were current. All deferred taxes are noncurrent, so the whole \$24,000 is netted.
+- \$90,000
+  > This reports the federal liability gross. Within one tax-paying component and jurisdiction, deferred tax assets and liabilities are offset and shown as a single amount.
+
+All deferred tax balances are classified as noncurrent, and within each tax-paying component and tax jurisdiction they are netted. The federal balances net to a \$66,000 noncurrent deferred tax liability (\$90,000 - \$24,000). The \$11,000 state asset belongs to a different jurisdiction, so Grizzly reports it separately, as a noncurrent deferred tax asset. When the warranty costs will be paid does not affect the classification.
+
+</MultipleChoice>
+
 ---
 
 ## Investee Undistributed Earnings {/* #investee-undistributed-earnings */}
@@ -360,6 +426,23 @@ $$
 $$
 
 This simplified formula ignores any dividends-received deduction (DRD). If a DRD applies, use only the taxable portion of the undistributed earnings. The **indefinite reversal** exception, which allows a company to skip the DTL when it can show the earnings will be reinvested indefinitely, applies only to the undistributed earnings of **foreign subsidiaries and foreign corporate joint ventures** that are essentially permanent in duration. It does not apply to an ordinary equity-method investee.
+
+<MultipleChoice>
+
+Grizzly Inc. owns 30% of Kodiak Corp., a domestic corporation, and accounts for the investment by the equity method. For Year 1, Kodiak reported net income of \$500,000 and paid dividends of \$200,000. Dividends Grizzly receives from Kodiak qualify for a 65% dividends-received deduction, and Grizzly expects to recover its share of Kodiak's undistributed earnings through future dividends. The tax rate is 21%. What amount should Grizzly report as the deferred tax liability for its share of Kodiak's Year 1 undistributed earnings?
+
+- [o] \$6,615
+  > Grizzly's share of undistributed earnings is \$90,000 (30% of \$300,000). Only 35% of it will be taxable after the deduction, so the liability is \$90,000 × 35% × 21%.
+- \$11,025
+  > This uses Grizzly's whole \$150,000 share of Kodiak's income. The \$60,000 of dividends Grizzly received were taxed in Year 1; only the undistributed \$90,000 is a temporary difference.
+- \$18,900
+  > This ignores the dividends-received deduction. When the earnings are expected to come back as dividends, only the taxable 35% of them is a future taxable amount.
+- \$22,050
+  > This uses all \$300,000 of Kodiak's undistributed earnings. Grizzly's temporary difference is only its 30% share, the amount by which its investment account grew beyond the dividends it received.
+
+Under the equity method, Grizzly's book income from Kodiak is 30% × \$500,000 = \$150,000, but only the \$60,000 of dividends it received is taxable in Year 1. The other \$90,000 raises the investment's book basis above its tax basis, a temporary difference that will be taxed when it comes back as dividends. After the 65% dividends-received deduction, 35% of it, \$31,500, will be taxable, so the deferred tax liability is \$31,500 × 21% = \$6,615. The indefinite reversal exception does not apply, because Kodiak is a domestic equity-method investee, not a foreign subsidiary.
+
+</MultipleChoice>
 
 ---
 
@@ -395,3 +478,20 @@ If Panda Industries in the comprehensive example is a public business entity, it
 | **Income tax expense and effective rate** | **\$100,800** | **20.16%** |
 
 ASU 2023-09 also removed two older disclosures: the estimate of how unrecognized tax benefits could reasonably change within the next 12 months, and the cumulative amount of temporary differences for which no DTL was recognized on investments in subsidiaries and corporate joint ventures.
+
+<MultipleChoice>
+
+Panda Industries is not a public business entity. Which of the following must Panda include in its income tax disclosures?
+
+- A tabular reconciliation of the statutory tax rate to its effective tax rate
+  > Only public business entities present the tabular rate reconciliation. Other entities describe the nature and effect of their significant reconciling items in words.
+- An estimate of how its unrecognized tax benefits may change within 12 months
+  > The updated income tax disclosure rules removed this disclosure for all entities.
+- The cumulative temporary differences on subsidiaries with no deferred tax liability
+  > The updated rules also removed the cumulative amount of these temporary differences from the disclosures of all entities.
+- [o] Income taxes paid, net of refunds, split among federal, state, and foreign
+  > Every entity discloses income taxes paid, net of refunds, split among federal, state, and foreign, and further by any jurisdiction that accounts for at least 5% of the total.
+
+The current income tax disclosures come in two tiers. Every entity discloses income taxes paid by jurisdiction, pretax income from continuing operations split between domestic and foreign, and income tax expense split among federal, state, and foreign. Only public business entities add the tabular rate reconciliation in percentages and amounts; other entities describe their significant reconciling items in words. The 12-month estimate of changes in unrecognized tax benefits and the cumulative temporary differences on subsidiaries with no recognized liability are no longer disclosed by anyone.
+
+</MultipleChoice>

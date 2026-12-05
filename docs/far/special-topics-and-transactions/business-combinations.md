@@ -41,6 +41,23 @@ Dr. Net identifiable assets[a]    450,000
     Cr. Gain on bargain purchase[g]     50,000
 ```
 
+<MultipleChoice>
+
+On January 1, Year 1, Grizzly Inc., a public business entity, acquired 70% of the voting stock of Kodiak Corp. for \$560,000 in cash. The fair value of the noncontrolling interest was \$240,000. Kodiak's identifiable net assets had a book value of \$500,000 and a fair value of \$650,000. Grizzly's annual impairment tests in Year 1 and Year 2 found no impairment. What amount should Grizzly report as goodwill in its December 31, Year 2, consolidated balance sheet?
+
+- \$105,000
+  > This compares Grizzly's \$560,000 price with only its 70% share of Kodiak's identifiable net assets, leaving out the noncontrolling interest's share of goodwill. U.S. GAAP measures the noncontrolling interest at fair value, so goodwill is recognized for all of Kodiak.
+- \$120,000
+  > This amortizes goodwill over 10 years. That is an accounting alternative for private companies and not-for-profit entities; a public business entity does not amortize goodwill.
+- [o] \$150,000
+  > The \$560,000 consideration plus the \$240,000 noncontrolling interest, less the \$650,000 fair value of Kodiak's identifiable net assets. With no impairment, goodwill is unchanged.
+- \$300,000
+  > This measures goodwill against the book value of Kodiak's net assets. Goodwill is the excess over their fair value; the \$150,000 by which fair value exceeds book value goes to the individual assets.
+
+Goodwill is (\$560,000 + \$240,000) - \$650,000 = \$150,000. It is recorded in the consolidation worksheet each year as part of the investment elimination, and it stays at \$150,000: a public business entity does not amortize goodwill but tests it for impairment, and the tests found none. (Impairment testing itself is a BAR topic.)
+
+</MultipleChoice>
+
 ---
 
 ## Example: Acquisition with a Noncontrolling Interest {/* #example-acquisition-with-a-noncontrolling-interest */}
@@ -147,6 +164,25 @@ The acquirer recognizes an intangible asset **separately from goodwill** if it m
 
 In-process research and development acquired in a business combination is also recognized at fair value, as an indefinite-lived intangible until the project is completed or abandoned.
 
+Items that meet neither criterion are not recognized separately; their value is part of goodwill. The most common are an **assembled workforce**, the **synergies** the acquirer expects from combining the businesses, and **potential contracts** the acquiree is still negotiating at the acquisition date.
+
+<MultipleChoice>
+
+When Bear Co. acquired all of the stock of Polar Co., Polar had the following items, none of which it had recorded in its own books. Which of them should Bear report as an intangible asset separate from goodwill in its consolidated balance sheet?
+
+- Polar's assembled and trained workforce of 200 employees
+  > An assembled workforce is not an identifiable asset: it arises from no contract and cannot be sold on its own, so its value is part of goodwill.
+- Cost savings Bear expects from combining the two companies
+  > Expected synergies are a classic part of goodwill. They are not an asset Polar owns, and they cannot be separated from the combined business.
+- Contracts Polar was negotiating with new customers at the acquisition date
+  > Potential contracts are not assets at the acquisition date, so whatever value they have is part of goodwill.
+- [o] Polar's list of customers, which could be sold or licensed
+  > A customer list meets the separability criterion: it could be sold, licensed, or exchanged on its own, so it is recognized at fair value apart from goodwill.
+
+In consolidation, an intangible asset of the acquiree is recognized separately from goodwill if it arises from contractual or legal rights or is separable. A customer list is separable, so it is recognized even though Polar never recorded it. An assembled workforce, expected synergies, and contracts still under negotiation meet neither criterion and are part of goodwill.
+
+</MultipleChoice>
+
 ---
 
 ## Acquisition-Related Costs {/* #acquisition-related-costs */}
@@ -161,6 +197,32 @@ Dr. Acquisition expense[x]      25,000
 ```
 
 The one exception is the cost of issuing the debt or equity securities used to pay for the acquisition. Those costs follow the related standard: debt issue costs reduce the carrying amount of the debt, and stock issue costs reduce APIC.
+
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. acquired all of the outstanding stock of Polar Co. by issuing 20,000 shares of its \$1 par common stock, which had a fair value of \$40 per share. Bear paid \$35,000 of legal and advisory fees for the acquisition and \$15,000 to register and issue the shares. By what amount should Bear's additional paid-in capital increase as a result of the acquisition?
+
+- \$730,000
+  > This also deducts the \$35,000 of legal and advisory fees. Those are acquisition-related costs, expensed as incurred; only the costs of issuing the shares reduce additional paid-in capital.
+- [o] \$765,000
+  > The shares' \$800,000 fair value, less the \$20,000 of par value credited to common stock and the \$15,000 cost of issuing the shares.
+- \$780,000
+  > This ignores the registration and issue costs. Costs of issuing equity securities reduce additional paid-in capital; they are not an expense or part of the investment.
+- \$785,000
+  > This credits the shares' whole fair value, less the issue costs, to additional paid-in capital. The \$20,000 par value of the 20,000 shares is credited to common stock.
+
+Bear records its investment at the \$800,000 fair value of the shares issued, crediting \$20,000 to common stock and \$780,000 to additional paid-in capital. The \$15,000 cost of registering and issuing the shares reduces additional paid-in capital to \$765,000. The \$35,000 of legal and advisory fees is an acquisition-related cost, expensed in Year 1 and never part of the investment or goodwill.
+
+```journal
+Jan 1, Year 1
+Dr. Investment in Polar[a] 800,000
+Dr. Acquisition expense[x] 35,000
+    Cr. Common stock[e] 20,000
+    Cr. Additional paid-in capital[e] 765,000
+    Cr. Cash[a] 50,000
+```
+
+</MultipleChoice>
 
 ---
 

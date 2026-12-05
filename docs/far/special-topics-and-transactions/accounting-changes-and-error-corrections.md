@@ -43,6 +43,23 @@ Panda Industries bought a machine for \$100,000 (5-year life, no salvage value) 
 
 For a change in estimate that affects several future periods, such as a change in useful life, the entity discloses its effect on income from continuing operations, net income, and per-share amounts for the current period. Routine estimates made every period, such as credit loss allowances, need no disclosure unless the effect of the change is material.
 
+<MultipleChoice>
+
+On January 1, Year 1, Panda Industries bought a machine for \$250,000. It estimated a useful life of 10 years and a salvage value of \$10,000, and it uses the straight-line method. Early in Year 4, before recording any depreciation for the year, Panda revised the machine's total useful life to 8 years and its salvage value to \$4,000. What amount should Panda report as depreciation expense for Year 4?
+
+- \$30,750
+  > This divides cost less the new salvage value by the new 8-year life, as if the machine were new. A change in estimate starts from the book value at the date of the change and spreads it over the remaining life.
+- [o] \$34,800
+  > Book value at the start of Year 4 is \$178,000 (\$250,000 - 3 × \$24,000). Less the new \$4,000 salvage value, \$174,000 is spread over the 5 remaining years.
+- \$35,600
+  > This spreads the \$178,000 book value over the 5 remaining years but ignores the \$4,000 salvage value, which is never depreciated.
+- \$51,000
+  > This adds a catch-up for Years 1-3: \$123,000 of depreciation under the new estimates less the \$72,000 recorded. A change in estimate is applied prospectively, with no catch-up for earlier years.
+
+Through Year 3, depreciation was (\$250,000 - \$10,000) ÷ 10 = \$24,000 a year, so accumulated depreciation is \$72,000 and book value is \$178,000. A change in estimate is applied prospectively: the book value less the revised salvage value is depreciated over the remaining life of 8 - 3 = 5 years, so Year 4 depreciation is (\$178,000 - \$4,000) ÷ 5 = \$34,800. Years 1 through 3 are not restated.
+
+</MultipleChoice>
+
 ---
 
 ## Changes in Accounting Principle {/* #changes-in-accounting-principle */}
@@ -96,6 +113,25 @@ Changes in accounting principle are applied retrospectively, as if the new princ
 ## Changes in Reporting Entity {/* #changes-in-reporting-entity */}
 
 A **change in reporting entity** occurs when the entity being reported on differs from the one reported in prior periods. Examples include presenting consolidated statements in place of individual company statements and changing which subsidiaries are included in the consolidated group. All prior-period statements presented are **restated** as if the new entity structure had always existed.
+
+Two events that change what a company reports are **not** changes in reporting entity. A business combination accounted for by the acquisition method brings the acquiree's results into the consolidated statements only from the acquisition date, and earlier periods are not restated. An increase in ownership that brings an investee under the equity method is applied prospectively, from the date the investment qualifies.
+
+<MultipleChoice>
+
+During Year 2, Grizzly Inc. made the following changes. Which of them is a change in reporting entity?
+
+- Consolidating Kodiak Corp. from the date in Year 2 when Grizzly obtained control of it
+  > Obtaining control of a business is a business combination, accounted for by the acquisition method from the acquisition date. Earlier periods are not restated.
+- Adopting the equity method after raising its stake in an investee from 10% to 30%
+  > Moving to the equity method because ownership increased is applied prospectively, from the date the investment qualifies. The reporting entity is unchanged.
+- Changing the inventory cost flow method used by one of its subsidiaries
+  > A switch between inventory methods is a change in accounting principle. It is applied retrospectively, but the entity being reported on is the same.
+- [o] Presenting consolidated statements in place of individual company statements
+  > Statements covering a different group of entities than before are, in effect, those of a different reporting entity, so all periods presented are restated for the new group.
+
+A change in reporting entity produces statements that are, in effect, those of a different entity: consolidated or combined statements presented in place of individual company statements, or a change in the subsidiaries included in the consolidated group. It is applied retrospectively. Acquiring a business is not one, because the new subsidiary's results enter the consolidated statements only from the date control is obtained.
+
+</MultipleChoice>
 
 ---
 
@@ -184,6 +220,32 @@ Dr. Repairs expense[x]          5,000
 
 Correcting entries are different from **adjusting entries**, which are routine end-of-period entries for accruals and deferrals and are covered in [Adjusting Journal Entries](../accounting-basics/adjusting-journal-entries.md). If a mistake affects a period whose books have already been closed, the income statement accounts for that period no longer exist, so the correction goes through retained earnings as shown above.
 
+<MultipleChoice>
+
+Before issuing its Year 2 financial statements, Polar Co. discovered the following errors. Polar's Year 2 net income before correcting them was \$400,000. Ignore income taxes.
+
+| Error | Amount |
+|---|---:|
+| Ending inventory at December 31, Year 1, overstated | \$30,000 |
+| Ending inventory at December 31, Year 2, understated | 20,000 |
+| Wages earned in the last week of Year 2, not accrued | 15,000 |
+| Two-year insurance premium paid July 1, Year 2, all charged to expense | 24,000 |
+
+What amount should Polar report as net income for Year 2?
+
+- \$393,000
+  > This subtracts the Year 1 inventory error. The overstated inventory was Year 2's beginning inventory, so it overstated Year 2 cost of goods sold, and correcting it raises Year 2 net income.
+- \$435,000
+  > This leaves the insurance alone. Only 6 of the 24 months of coverage, \$6,000, belong to Year 2; the other \$18,000 is a prepaid asset.
+- [o] \$453,000
+  > \$400,000 + \$30,000 (beginning inventory) + \$20,000 (ending inventory) - \$15,000 (wages) + \$18,000 (insurance prepaid at year-end).
+- \$459,000
+  > This removes the whole \$24,000 premium from expense. Six months of coverage, \$6,000, was used up in Year 2 and is Year 2 expense.
+
+Work out each error's effect on Year 2 income. The overstated December 31, Year 1, inventory is Year 2's beginning inventory, so it overstated Year 2 cost of goods sold by \$30,000; its effect on Year 1 is corrected through opening retained earnings. The understated ending inventory overstated cost of goods sold by another \$20,000. The unrecorded wages understated expense by \$15,000. Of the \$24,000 premium, \$18,000 covers the 18 months after Year 2 and belongs in prepaid insurance. Corrected net income is \$400,000 + \$30,000 + \$20,000 - \$15,000 + \$18,000 = \$453,000.
+
+</MultipleChoice>
+
 ---
 
 ## Disclosures {/* #disclosures */}
@@ -197,3 +259,20 @@ Each type of change carries its own disclosures:
 | Change in estimate effected by a change in principle | The change-in-estimate disclosures, plus the nature of and reason for the change, including why the new method is preferable |
 | Change in reporting entity | Nature of and reason for the change; the effect on income from continuing operations, net income, other comprehensive income, and per-share amounts for each period presented |
 | Error correction | That previously issued statements have been restated and the nature of the error; the effect on each line item and per-share amount for each prior period presented; the cumulative effect on retained earnings at the beginning of the earliest period presented |
+
+<MultipleChoice>
+
+Panda Industries made each of the following changes in Year 2. For which of them must Panda disclose why the new method is preferable?
+
+- [o] A switch from accelerated to straight-line depreciation
+  > A change in depreciation method is a change in estimate effected by a change in principle. It is applied prospectively, but because it is also a change in principle, Panda must explain why the new method is preferable.
+- A change in the estimated useful lives of its delivery trucks
+  > A change in estimate reflects new information and needs no preferability justification. Panda discloses its effect on income if it affects several future periods or is material.
+- A change in its warranty cost estimate based on recent claims
+  > Revising an estimate for new experience is a change in estimate, which needs no preferability justification.
+- A correction of depreciation omitted from its Year 1 statements
+  > An error correction restates the prior periods and discloses the nature of the error. There is no new method to justify.
+
+Preferability is the test for a voluntary change in accounting principle, so the disclosure of why the new principle is preferable goes with every change in principle, including one effected through a change in estimate. A change in depreciation method is that hybrid: Panda applies it prospectively and discloses its effect on income, as for a change in estimate, and also discloses the nature of and reason for the change, including why the new method is preferable. Pure changes in estimate and error corrections have no new method to justify.
+
+</MultipleChoice>

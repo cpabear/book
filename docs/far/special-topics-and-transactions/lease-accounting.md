@@ -10,6 +10,25 @@ Before Accounting Standards Codification (ASC) 842, a lessee could keep most of 
 
 A **lease** is a contract that conveys the right to control the use of an identified asset for a period of time in exchange for consideration. The key question is whether the customer has the **right to control the use** of the asset: it directs how and for what purpose the asset is used, and it obtains substantially all of the asset's economic benefits during the period of use. A contract to have a supplier deliver goods using whatever trucks it chooses is a service, not a lease of the trucks.
 
+The asset must also be **identified**, either named in the contract or implicitly specified when it is made available. A supplier's right to swap in a different asset during the period of use means there is no identified asset if the right is **substantive**: the supplier has the practical ability to substitute and would benefit economically from doing so. A portion of a larger asset's capacity, such as 20% of a power plant's output, is an identified asset only if it is physically distinct or is substantially all of the asset's capacity.
+
+<MultipleChoice>
+
+Which of the following contracts contains a lease for Bear Co.?
+
+- Polar supplies rail cars of a stated type and often swaps them at little cost
+  > Polar can substitute the cars at any time and benefits from doing so, so its substitution right is substantive. Without an identified asset, the contract is a service.
+- Polar delivers Bear's goods each day using whichever of its trucks it chooses
+  > Polar decides which trucks to use, so no truck is identified, and Bear does not direct the use of any of them. Bear is buying a delivery service.
+- [o] Bear uses five specified trucks for three years and decides their routes
+  > The trucks are identified, and Bear directs how they are used and obtains substantially all of their benefits during the three years, so it controls their use.
+- Bear buys 20% of a power plant's output, and Polar decides how the plant runs
+  > A 20% share of output is not physically distinct and is not substantially all of the plant's capacity, and Polar directs how the plant is used.
+
+A contract contains a lease if it conveys the right to control the use of an identified asset for a period of time. Control means the customer directs how and for what purpose the asset is used and obtains substantially all of its economic benefits. The truck contract is the only one with both an identified asset and a customer that controls its use.
+
+</MultipleChoice>
+
 ---
 
 ## Lease and Non-Lease Components {/* #lease-and-non-lease-components */}
@@ -19,6 +38,30 @@ A contract may contain **lease components** (the right to use an asset) and **no
 The general rule is to separate each lease component and allocate the consideration based on relative standalone prices. As a **practical expedient**, a lessee may elect (by class of underlying asset) to combine lease and non-lease components into a single lease component.
 
 Bear Co. leases office space for \$10,000 per month. The payment includes \$1,500 per month for common area maintenance (CAM). If Bear Co. elects the practical expedient, the entire \$10,000 is treated as a lease payment. Otherwise, Bear Co. allocates the \$10,000 between the lease and the CAM service based on relative standalone prices.
+
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. leases equipment for five years. Bear pays the lessor \$50,000 at the end of each year, both for the use of the equipment and for maintenance services the lessor provides. The standalone price of the equipment lease is \$48,000 a year, and that of the maintenance is \$12,000 a year. Bear has not elected the practical expedient to combine lease and non-lease components. The rate implicit in the lease is not readily determinable, and Bear's incremental borrowing rate is 5%. Present value factors at 5% for five periods are:
+
+| Factor | Value |
+|---|---:|
+| Present value of an ordinary annuity of \$1 | 4.329477 |
+| Present value of an annuity due of \$1 | 4.545951 |
+
+What amount should Bear record as its lease liability at January 1, Year 1?
+
+- [o] \$173,179
+  > Bear allocates \$40,000 of each payment to the lease (\$50,000 × \$48,000 ÷ \$60,000), and \$40,000 × 4.329477 = \$173,179.
+- \$181,838
+  > This uses the annuity due factor. Bear pays at the end of each year, so the ordinary annuity factor applies.
+- \$207,815
+  > This discounts the \$48,000 standalone price of the lease instead of the part of Bear's actual payment allocated to it. Bear's \$50,000 payment is split in proportion to the standalone prices.
+- \$216,474
+  > This treats the whole \$50,000 payment as a lease payment, which would be right only if Bear had elected the practical expedient. Without it, the maintenance component is separated.
+
+Without the practical expedient, Bear allocates each \$50,000 payment between the lease and the maintenance in proportion to their standalone prices: 48/60 to the lease (\$40,000) and 12/60 to maintenance (\$10,000). The lease liability is the present value of the lease component only: \$40,000 × 4.329477 = \$173,179. The \$10,000 a year for maintenance is expensed as the service is received.
+
+</MultipleChoice>
 
 ---
 
@@ -80,6 +123,30 @@ Three items deserve a closer look, because the exam tests them by name.
 **Residual value guarantees.** In a residual value guarantee, the lessee promises the lessor that the asset will be worth at least a stated amount at the end of the lease and agrees to make up any shortfall. The lessee includes only the amount it **expects to owe**, not the full guaranteed amount. Grizzly Inc. guarantees that a leased truck will be worth \$10,000 at the end of the lease and expects it to be worth \$7,000. Grizzly includes the expected \$3,000 shortfall in its lease payments. (For the 90% classification test, by contrast, the full guaranteed amount is used.)
 
 **Variable payments.** Payments that vary with an **index or rate**, such as rent adjusted annually for the consumer price index, are included using the index or rate at commencement. Later changes in the index are recognized in expense as they occur; the liability is not remeasured for them alone. Payments based on **usage or performance**, such as rent equal to a percentage of the lessee's sales, are **excluded** from the lease liability entirely and expensed as incurred.
+
+<MultipleChoice>
+
+On January 1, Year 1, Grizzly Inc. leases a machine for five years, paying \$30,000 at the end of each year. Grizzly guarantees the lessor that the machine will be worth at least \$20,000 at the end of the lease, and it expects the machine to be worth \$14,000 then. The machine's economic life is 10 years, the rate implicit in the lease is not readily determinable, and Grizzly's incremental borrowing rate is 6%. Present value factors at 6% for five periods are:
+
+| Factor | Value |
+|---|---:|
+| Present value of \$1 | 0.747258 |
+| Present value of an ordinary annuity of \$1 | 4.212364 |
+
+What amount should Grizzly record as its lease liability at January 1, Year 1?
+
+- \$126,371
+  > This leaves out the residual value guarantee. The \$6,000 Grizzly expects to owe under it is a lease payment.
+- [o] \$130,854
+  > The five payments are worth \$126,371 (\$30,000 × 4.212364), and the \$6,000 shortfall Grizzly expects to pay at the end of the lease adds \$4,484 (\$6,000 × 0.747258).
+- \$132,371
+  > This adds the expected \$6,000 shortfall without discounting it. The shortfall is paid at the end of the fifth year, so it is discounted with the present value of \$1 factor.
+- \$141,316
+  > This includes the full \$20,000 guarantee. A lessee includes only the amount it expects to owe, the \$6,000 by which the guarantee exceeds the expected residual value; the full amount is used only in the 90% classification test.
+
+The lease liability is the present value of the lease payments: the fixed payments plus the amount probable of being owed under the residual value guarantee. Grizzly expects the machine to be worth \$6,000 less than the guaranteed \$20,000, so it includes \$6,000: \$126,371 + \$4,484 = \$130,854 (\$130,854.47 before rounding). The machine's economic life matters for classification, not for measuring the liability.
+
+</MultipleChoice>
 
 ### Discount Rate {/* #discount-rate */}
 
@@ -235,6 +302,30 @@ Total Year 1 expense is \$23,404 (\$3,901 + \$19,503), more than the \$22,000 ca
 
 Year 4 interest is rounded so the liability ends at zero.
 
+<MultipleChoice>
+
+On January 1, Year 1, Polar Co. leases a machine for four years, paying \$25,000 at the end of each year. At the end of the lease, Polar may buy the machine for \$10,000, and it is reasonably certain to do so. The machine has a useful life of eight years and no salvage value. The rate implicit in the lease, 8%, is known to Polar. Present value factors at 8% for four periods are:
+
+| Factor | Value |
+|---|---:|
+| Present value of \$1 | 0.735030 |
+| Present value of an ordinary annuity of \$1 | 3.312127 |
+
+What amount should Polar report as amortization of the right-of-use asset for Year 1?
+
+- \$10,350
+  > This leaves the \$10,000 purchase price out of the lease payments (\$82,803 ÷ 8). The exercise price of an option the lessee is reasonably certain to exercise is a lease payment.
+- [o] \$11,269
+  > The right-of-use asset is \$90,153 (\$25,000 × 3.312127 + \$10,000 × 0.735030), amortized over the machine's 8-year useful life because Polar expects to keep it.
+- \$18,481
+  > This is total Year 1 expense on the lease: \$11,269 of amortization plus \$7,212 of interest on the lease liability (\$90,153 × 8%). A finance lease reports the two separately.
+- \$22,538
+  > This amortizes the asset over the 4-year lease term. When the lessee is reasonably certain to exercise a purchase option, it amortizes the right-of-use asset over the asset's useful life.
+
+The reasonably certain purchase option makes this a finance lease and puts the \$10,000 exercise price into the lease payments, so the lease liability and the right-of-use asset are \$82,803 + \$7,350 = \$90,153. Because Polar expects to own the machine, it amortizes the right-of-use asset over the machine's 8-year useful life, not the 4-year term: \$90,153 ÷ 8 = \$11,269. Interest on the liability, \$7,212, is reported separately.
+
+</MultipleChoice>
+
 ---
 
 ## Comparison: Operating vs. Finance Lease {/* #comparison-operating-vs-finance-lease */}
@@ -258,6 +349,23 @@ Kodiak Partners leases a copier for 10 months at \$500 per month and has elected
 Dr. Lease expense[x]              500
     Cr. Cash[a]                          500
 ```
+
+<MultipleChoice>
+
+Kodiak Partners has elected the short-term lease exception for all classes of equipment. Which of the following leases may Kodiak leave off its balance sheet?
+
+- A 10-month lease with a purchase option Kodiak is reasonably certain to exercise
+  > A lease with a purchase option the lessee is reasonably certain to exercise does not qualify, however short its term.
+- A 9-month lease with a 6-month renewal option Kodiak is reasonably certain to exercise
+  > The lease term includes a renewal the lessee is reasonably certain to exercise, so the term is 15 months, more than 12.
+- A four-year lease that, at the end of this year, has 10 months left to run
+  > The 12-month test is applied at commencement. A lease that began with a four-year term stays on the balance sheet as it nears its end.
+- [o] A 12-month lease with a 12-month renewal option Kodiak is unlikely to exercise
+  > The lease term is the 12-month noncancelable period, because Kodiak is not reasonably certain to renew, and there is no purchase option, so the lease qualifies.
+
+A short-term lease has a lease term of 12 months or less at commencement, counting renewal periods the lessee is reasonably certain to exercise, and no purchase option the lessee is reasonably certain to exercise. Only the 12-month lease meets both conditions. Kodiak recognizes its payments as expense on a straight-line basis and records no right-of-use asset or lease liability.
+
+</MultipleChoice>
 
 ---
 

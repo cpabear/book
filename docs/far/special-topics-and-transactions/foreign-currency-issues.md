@@ -8,7 +8,7 @@ When a U.S. company sells to a customer in London and agrees to be paid in pound
 
 ## What Counts as a Foreign Currency Transaction {/* #what-counts-as-a-foreign-currency-transaction */}
 
-Every entity has a **functional currency**, the currency of the primary economic environment in which it operates. For a U.S. company, that is usually the U.S. dollar (USD). A **foreign currency transaction** is a transaction **denominated** (to be settled) in a currency other than the functional currency, such as a sale invoiced in pounds or a purchase payable in yen. What matters is the currency of settlement, not where the customer is: a sale to a British customer invoiced in dollars is not a foreign currency transaction for a U.S. company, because its receivable is fixed in dollars and the customer bears the exchange risk.
+Every entity has a **functional currency**, the currency of the primary economic environment in which it operates. For a U.S. company, that is usually the U.S. dollar (USD). A **foreign currency transaction** is a transaction **denominated** (to be settled) in a currency other than the functional currency, such as a sale invoiced in pounds or a purchase payable in yen. What matters is the currency of settlement, not where the customer is: a sale to a British customer invoiced in dollars is not a foreign currency transaction for a U.S. company, because its receivable is fixed in dollars and the customer bears the exchange risk. The same test applies to borrowing and lending: a loan that must be repaid in euros is a foreign currency transaction for a U.S. company, even if the lender is a U.S. bank.
 
 The accounting follows three dates:
 
@@ -17,6 +17,23 @@ The accounting follows three dates:
 3. **Settlement date:** record the cash at the spot rate on that date. Any further change since the last balance sheet date is another transaction gain or loss.
 
 Nonmonetary items, such as inventory or equipment bought with foreign currency, stay at the historical dollar amount. Only the receivable or payable is exposed to rate changes.
+
+<MultipleChoice>
+
+Bear Co.'s functional currency is the U.S. dollar. Which of the following is a foreign currency transaction for Bear?
+
+- A sale to a customer in London, invoiced and collected in U.S. dollars
+  > The currency of settlement decides, not the customer's location. A receivable fixed in dollars exposes Bear to no exchange rate changes.
+- A purchase from a supplier in Japan, priced and paid in U.S. dollars
+  > Bear owes a fixed number of dollars, so the purchase is not denominated in a foreign currency; the supplier bears the exchange risk.
+- [o] A loan from a bank in Chicago that Bear must repay in euros
+  > The loan is denominated in euros, a currency other than Bear's functional currency, so it is a foreign currency transaction even though the lender is a U.S. bank.
+- Translating its Canadian subsidiary's statements into U.S. dollars
+  > Restating a foreign subsidiary's statements in dollars for consolidation is translation, a separate topic tested in BAR. It is not a transaction of Bear's.
+
+A foreign currency transaction is one that will be settled in a currency other than the entity's functional currency. The location of the other party does not matter: sales and purchases with foreign companies settled in dollars carry no exchange risk for Bear, while a euro loan from a U.S. bank does. Bear remeasures the loan at each balance sheet date at the current spot rate and reports the change as a transaction gain or loss in net income.
+
+</MultipleChoice>
 
 ---
 
@@ -68,6 +85,31 @@ Dr. Foreign currency loss[lo]   7,000
 ```
 
 Over the life of the transaction, Bear Co. recognized a \$5,000 gain in the first year and a \$7,000 loss in the second, a net loss of \$2,000. That equals the difference between the \$130,000 recorded at the sale and the \$128,000 actually collected.
+
+<MultipleChoice>
+
+On November 1, Year 1, Bear Co., whose functional currency is the U.S. dollar, sold goods to a customer in the United Kingdom for £200,000, payable in pounds. Bear collected £80,000 on December 1, Year 1, and the rest on February 1, Year 2. Spot rates for the pound were:
+
+| Date | Dollars per pound |
+|---|---:|
+| November 1, Year 1 | \$1.25 |
+| December 1, Year 1 | 1.28 |
+| December 31, Year 1 | 1.31 |
+
+At December 31, Year 1, the forward rate for delivery of pounds on February 1, Year 2, was \$1.34. What amount should Bear report as a foreign currency transaction gain in its Year 1 income statement?
+
+- \$7,200
+  > This remeasures only the £120,000 still owed at year-end and leaves out the \$2,400 gain on the £80,000 collected December 1, when the pound had risen to \$1.28.
+- [o] \$9,600
+  > The £80,000 collected December 1 brought a \$2,400 gain (£80,000 × \$0.03), and remeasuring the £120,000 still owed at \$1.31 adds \$7,200 (£120,000 × \$0.06).
+- \$12,000
+  > This remeasures the whole £200,000 at the year-end rate, as if nothing had been collected. The £80,000 collected December 1 was settled at \$1.28.
+- \$13,200
+  > This remeasures the year-end balance at the forward rate. A foreign currency receivable is adjusted to the spot rate at the balance sheet date.
+
+The sale is recorded once, at £200,000 × \$1.25 = \$250,000, and later rate changes affect only the receivable. The December 1 collection realized a gain of £80,000 × (\$1.28 - \$1.25) = \$2,400. At December 31, the £120,000 still owed is remeasured to the spot rate, a gain of £120,000 × (\$1.31 - \$1.25) = \$7,200. Bear reports \$9,600 of transaction gains in Year 1 net income; any change between December 31 and February 1 belongs to Year 2.
+
+</MultipleChoice>
 
 ---
 
