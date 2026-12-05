@@ -52,6 +52,23 @@ A **grantor trust** is one in which the grantor keeps enough control or benefit 
 | Power to **revoke** the trust | §676 |
 | Income that is or may be paid to, or accumulated for, the **grantor or the grantor's spouse** | §677 |
 
+<MultipleChoice>
+
+In 2025, Alex transferred securities to the Cub Trust, an irrevocable trust for his children, and kept the power to decide each year which of the children receives the trust's income and corpus. For 2026 the trust has \$12,000 of taxable interest, \$8,000 of qualified dividends, \$3,000 of tax-exempt interest, and a \$5,000 long-term capital gain that the trust instrument allocates to corpus. The trustee pays \$15,000 to Alex's daughter, Dana. What amount of the trust's income must Alex include in his gross income for 2026?
+
+- \$0
+  > This treats the trust as a separate taxpayer. Alex's power to decide who benefits makes it a grantor trust under §674, so the Code ignores the trust and taxes him on its income.
+- \$10,000
+  > This subtracts the \$15,000 paid to Dana as if it were a distribution deduction. A grantor trust has no distribution deduction; the payment is treated as Alex's own transfer to Dana and does not reduce his income.
+- \$20,000
+  > This leaves out the capital gain because it is allocated to corpus. Alex's power reaches corpus as well as income, so every item of the trust, including the gain, is taxed to him.
+- [o] \$25,000
+  > Alex reports the interest, dividends, and capital gain as if he held the securities himself, and he excludes the tax-exempt interest just as he would on his own investments.
+
+Because Alex can decide who enjoys the trust's income and corpus, the trust is a grantor trust under §674, and Alex is treated as owning its assets. He reports \$12,000 + \$8,000 + \$5,000 = \$25,000 of gross income, each item keeping its character (the dividends are qualified and the gain is long-term), and he excludes the \$3,000 of tax-exempt interest. The \$15,000 paid to Dana does not change his income, Dana reports nothing, and the trust itself pays no income tax.
+
+</MultipleChoice>
+
 ### Revocable Trusts {/* #revocable-trusts */}
 
 A **revocable trust** (often called a living trust) is the most common grantor trust. The grantor can amend or revoke it at any time.
@@ -88,6 +105,23 @@ A trust is simple for a year only if its instrument requires all accounting inco
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+In 2018, Sam transferred stock that cost him \$40,000 to a revocable trust he created. Sam died on March 1, 2026, when the stock was worth \$100,000, and the trust became irrevocable. No alternate valuation election is made for Sam's estate. In November 2026, the trustee sells the stock for \$110,000. What gain does the trust recognize on the sale?
+
+- \$0
+  > This treats the trust's assets as passing free of any further income tax. Avoiding probate does not exempt a later sale: the trust takes a \$100,000 basis and is taxed on the appreciation after Sam's death.
+- [o] \$10,000
+  > The stock is included in Sam's gross estate, so its basis becomes the \$100,000 FMV at his death, and the sale for \$110,000 produces a \$10,000 gain.
+- \$60,000
+  > This is the appreciation during Sam's life. The step-up in basis at his death means that gain is never taxed.
+- \$70,000
+  > This uses Sam's \$40,000 cost as a carryover basis, as for a gift. Property in a revocable trust is included in the grantor's gross estate, so its basis steps up to FMV at death.
+
+While Sam was alive, the trust was a grantor trust and he was treated as owning the stock. Because he could revoke the trust, the stock is included in his gross estate, and under §1014 its basis becomes its \$100,000 FMV on the date of death. The trust, now a separate taxpayer, recognizes \$110,000 - \$100,000 = \$10,000 of gain. The gain is long-term even though the trust sold the stock within a year of Sam's death, because property acquired from a decedent is treated as held for more than one year.
+
+</MultipleChoice>
+
 ### The Trust as a Conduit {/* #the-trust-as-a-conduit */}
 
 A non-grantor trust is taxed only on income it keeps. It deducts what it distributes, and the beneficiaries report that income on their own returns from Schedule K-1 (Form 1041).
@@ -101,6 +135,23 @@ flowchart TD
 ```
 
 Keeping income in the trust is expensive. The trust brackets use four of the individual rates, 10%, 24%, 35%, and 37%, but they are compressed: for 2026 the 37% rate applies to taxable income over \$16,000 (\$16,500 for 2027; the bracket amounts are indexed). Undistributed net investment income above that same point is also subject to the 3.8% net investment income tax. Distributing income to beneficiaries in lower brackets therefore saves tax. A complex trust can even elect to treat distributions made within the first **65 days** of the next year as made on the last day of the current year, which lets the trustee fine-tune the deduction after year-end.
+
+<MultipleChoice>
+
+The Panda Family Trust, a complex trust that uses the calendar year, has DNI of \$50,000 for 2026, all of it taxable interest. It distributes \$20,000 to its beneficiary, Pat, during 2026, then \$12,000 on February 20, 2027, and \$8,000 on March 20, 2027. The trustee makes the 65-day election for 2026. What is the trust's income distribution deduction for 2026?
+
+- \$20,000
+  > This counts only the payments made during 2026. With the 65-day election, payments made through March 6, 2027, are treated as made on December 31, 2026.
+- [o] \$32,000
+  > The \$12,000 paid on February 20 falls within the first 65 days of 2027, so it is treated as paid in 2026 and added to the \$20,000 paid during the year.
+- \$40,000
+  > This also counts the March 20 payment. The 65th day of 2027 is March 6, so that payment counts only for 2027.
+- \$50,000
+  > This deducts all of DNI. DNI caps the deduction, but the trust deducts only what it distributed, or is treated as distributing, for 2026.
+
+The 65-day election lets a complex trust treat distributions made within the first 65 days of the next year as made on the last day of the current year. In 2027 the 65th day is March 6 (31 days in January, 28 in February, and 6 in March), so the \$12,000 paid on February 20 counts for 2026 and the \$8,000 paid on March 20 does not. Distributions for 2026 are \$20,000 + \$12,000 = \$32,000, less than DNI, so the deduction is \$32,000. The trust is taxed on the \$18,000 it kept, less its \$100 exemption, and the February payment cannot be counted again for 2027.
+
+</MultipleChoice>
 
 ---
 
@@ -119,6 +170,34 @@ Keeping income in the trust is expensive. The trust brackets use four of the ind
 | Depreciation | Set by the instrument or state law | A trustee may reserve income to cover it |
 
 > **Example:** The Bear Family Trust receives \$60,000 of taxable interest, \$20,000 of dividends, and a \$35,000 long-term capital gain. The trust instrument allocates capital gains to corpus and requires all income to be paid currently to the beneficiary, Dana, so it is a simple trust. Its accounting income is \$60,000 + \$20,000 = **\$80,000**. The \$35,000 gain stays in corpus.
+
+<MultipleChoice>
+
+The Cub Family Trust's instrument allocates capital gains and stock dividends to corpus and charges trustee fees half to income and half to corpus. For 2026 the trust has the following items:
+
+| Item | Amount |
+|---|---:|
+| Taxable interest | \$40,000 |
+| Tax-exempt interest | 6,000 |
+| Cash dividends | 14,000 |
+| Stock dividend received, at fair value | 5,000 |
+| Long-term capital gain | 20,000 |
+| Trustee fees | 8,000 |
+
+What is the trust's accounting income for 2026?
+
+- [o] \$56,000
+  > Interest of \$46,000, taxable and tax-exempt, plus \$14,000 of cash dividends, less the \$4,000 of fees charged to income, is \$56,000.
+- \$60,000
+  > This leaves out the half of the trustee fees charged to income. Expenses charged to income reduce what is available to the income beneficiaries.
+- \$61,000
+  > This counts the stock dividend as income. The instrument allocates stock dividends to corpus, because they are part of the principal investment.
+- \$76,000
+  > This includes the capital gain, which the instrument allocates to corpus.
+
+Accounting income is the amount the trust instrument, or state law where it is silent, makes available to the income beneficiaries; it is not taxable income. It includes the \$40,000 of taxable interest, the \$6,000 of tax-exempt interest, and the \$14,000 of cash dividends, and it bears half of the \$8,000 of fees: \$40,000 + \$6,000 + \$14,000 - \$4,000 = \$56,000. The capital gain, the stock dividend, and the other \$4,000 of fees belong to corpus.
+
+</MultipleChoice>
 
 ### Distributable Net Income {/* #distributable-net-income */}
 
@@ -206,6 +285,23 @@ $$\text{Trust taxable income} = \text{Gross income} - \text{Deductions} - \text{
 >
 > Dana reports \$60,000 of interest and \$20,000 of dividends. For a simple trust that distributes all of its income, the trust's taxable income is usually just its corpus capital gains less the exemption.
 
+<MultipleChoice>
+
+The Bruin Family Trust must distribute all of its accounting income currently to its beneficiary, Dana. Its instrument allocates capital gains to corpus and charges all trustee fees to corpus. For 2026 it has \$40,000 of taxable interest, \$10,000 of tax-exempt interest, a \$15,000 long-term capital gain, and \$5,000 of trustee fees, of which \$1,000 is allocable to the tax-exempt interest. It distributes its \$50,000 of accounting income to Dana. What is the trust's income distribution deduction for 2026?
+
+- [o] \$36,000
+  > DNI of \$45,000 caps the deduction below the \$50,000 distributed, and the \$9,000 of net tax-exempt interest in DNI comes out, leaving \$36,000.
+- \$41,000
+  > This takes the net tax-exempt interest out of the \$50,000 distributed without first limiting the distribution to DNI. Fees charged to corpus still reduce DNI, so DNI of \$45,000 is the cap.
+- \$45,000
+  > This is DNI, the cap, but it still includes \$9,000 of tax-exempt interest, which is never part of the deduction.
+- \$50,000
+  > This deducts the whole distribution. The deduction is limited to DNI and excludes the tax-exempt income included in it.
+
+Taxable income before the distribution deduction is \$40,000 + \$15,000 - \$4,000 of deductible fees - \$300 exemption = \$50,700. DNI adds back the \$300 exemption and the \$9,000 of tax-exempt interest net of its fees, and removes the \$15,000 gain allocated to corpus: \$50,700 + \$300 + \$9,000 - \$15,000 = \$45,000. The deduction is the \$50,000 required distribution, limited to \$45,000 of DNI, less the \$9,000 of tax-exempt income: \$36,000. Dana reports \$36,000 of taxable interest and excludes \$9,000, and the trust's taxable income is \$50,700 - \$36,000 = \$14,700, the capital gain less the exemption.
+
+</MultipleChoice>
+
 ### Character of Distributions {/* #character-of-distributions */}
 
 Distributions carry out each class of income in DNI in proportion to its share of DNI, so a beneficiary who receives a distribution of a trust's tax-exempt interest keeps the exemption.
@@ -250,6 +346,23 @@ The trust's distributions of \$80,000 exceed its \$60,000 of DNI, so the tier ru
 | **Depreciation** | Divided between the trust and the beneficiaries in proportion to the accounting income allocated to each, unless the instrument requires a depreciation reserve |
 | **Expenses allocable to tax-exempt income** | Not deductible |
 
+<MultipleChoice>
+
+The Polar Rental Trust, a complex trust, owns a rental building. The trust instrument says nothing about depreciation, and state law does not require a reserve for it. For 2026 the trust's accounting income is \$80,000; the trustee distributes \$60,000 of it to the beneficiary, Sam, and accumulates \$20,000. Depreciation on the building is \$16,000. What amount of the depreciation deduction is allocated to Sam?
+
+- \$0
+  > This leaves all of the depreciation with the trust because it owns the building. Without a reserve, depreciation is divided between the trust and the beneficiaries in proportion to the accounting income allocated to each.
+- \$4,000
+  > This is the trust's share, based on the \$20,000 of income it kept, one-quarter of the accounting income.
+- [o] \$12,000
+  > Sam receives \$60,000 of the \$80,000 of accounting income, or 75%, so 75% of the \$16,000 of depreciation is allocated to him.
+- \$16,000
+  > This gives all of the depreciation to Sam because he receives most of the income. It is divided in proportion, so the trust keeps the share that matches the income it accumulated.
+
+Under §167(d), when the instrument does not require a depreciation reserve, the depreciation deduction is divided between the trust and its beneficiaries in proportion to the accounting income allocated to each. Sam is allocated \$16,000 × \$60,000 / \$80,000 = \$12,000, which he deducts on his own return, and the trust deducts the other \$4,000. If the instrument required the trustee to set aside income as a reserve for depreciation, the deduction would go first to the trust, up to the amount of the reserve.
+
+</MultipleChoice>
+
 ---
 
 ## Filing Form 1041 {/* #filing-form-1041 */}
@@ -262,6 +375,23 @@ A non-grantor trust reports its income, deductions, and income distribution dedu
 | **Tax year** | A calendar year (an estate may choose a fiscal year) |
 | **Due date** | The 15th day of the 4th month after the year ends (April 15 for a calendar year), with an automatic 5½-month extension available |
 | **Estimated tax** | Generally required on the same basis as for individuals |
+
+<MultipleChoice>
+
+Each of the following trusts has \$500 of taxable interest for 2026 and no other income. None of them is a grantor trust or has a beneficiary who is a nonresident alien. Which trust must file Form 1041 for 2026?
+
+- A simple trust that distributes all \$500 of its interest
+  > Its \$500 distribution deduction leaves no taxable income, and its gross income is under \$600, so it does not have to file.
+- A complex trust that distributes all \$500 of its interest
+  > Its \$500 distribution deduction leaves no taxable income, and its gross income is under \$600.
+- A complex trust that distributes \$450 and keeps \$50
+  > The \$50 it keeps is less than its \$100 exemption, so it has no taxable income, and its gross income is under \$600.
+- [o] A complex trust that accumulates all \$500 of its interest
+  > With no distribution deduction, its \$500 of interest less the \$100 exemption leaves \$400 of taxable income, and any taxable income requires a return.
+
+A trust must file Form 1041 if it has any taxable income, gross income of \$600 or more, or a beneficiary who is a nonresident alien. Each trust's gross income is \$500, below \$600, so taxable income decides. The two trusts that distribute everything deduct all \$500, and the trust that keeps \$50 has it covered by its \$100 exemption, so none of them has taxable income. The trust that accumulates all \$500 has \$500 - \$100 = \$400 of taxable income and must file.
+
+</MultipleChoice>
 
 ---
 

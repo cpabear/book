@@ -14,6 +14,23 @@ The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) made no
 
 REG covers the requirements in depth; TCP assumes you know them. A corporation can elect and keep S status only if it is a **domestic** corporation with no more than **100 shareholders** (family members can count as one), only **eligible shareholders** (individuals who are U.S. citizens or residents, estates, certain trusts, and certain tax-exempt organizations, but not partnerships, corporations, or nonresident aliens), and **one class of stock** (differences in voting rights alone are allowed). An S corporation generally must use a calendar year unless it has a business purpose for a fiscal year or makes a §444 election.
 
+<MultipleChoice>
+
+Polar Inc. has been an S corporation since it was formed, and its 60 shareholders are all individuals who are U.S. citizens. Which of the following events during 2026 terminates its S election?
+
+- [o] A shareholder transfers his shares to a partnership
+  > A partnership is not an eligible shareholder, so the transfer ends the election on the day it occurs.
+- A shareholder dies, and her estate holds her shares
+  > An estate is an eligible shareholder, so the election continues while the estate holds the stock.
+- Polar issues nonvoting common stock to key employees
+  > Shares that differ only in voting rights are still one class of stock, so the election continues.
+- Polar issues shares that bring it to 100 shareholders
+  > An S corporation may have up to 100 shareholders, so reaching 100 does not end the election.
+
+An S election terminates when the corporation stops meeting the eligibility rules: more than 100 shareholders, an ineligible shareholder, or a second class of stock. Estates are eligible shareholders, and differences in voting rights alone do not create a second class of stock. A partnership is never an eligible shareholder, so the election ends on the date of the transfer. Polar's year then splits into an S short year that ends the day before the transfer and a C short year that begins on that day.
+
+</MultipleChoice>
+
 ---
 
 ## Stock Basis {/* #stock-basis */}
@@ -31,6 +48,8 @@ A shareholder starts with the stock's cost (or the basis carried over from a §3
 
 Putting income before distributions lets current-year income be distributed tax-free. Putting losses last means a distribution is tested before the year's losses use up basis. Losses that exceed basis are suspended and carry forward indefinitely, but they are personal to the shareholder and do not pass to a buyer of the stock.
 
+One deduction has its own measure. When the corporation gives property to charity, each shareholder's stock basis falls by his or her share of the corporation's **adjusted basis** in the property, not its FMV (§1367(a)(2)), even though the charitable deduction that passes through generally reflects the FMV. The appreciation is deducted without ever reducing basis.
+
 > **Example:** Alex owns 100% of Polar Inc., an S corporation. Alex's stock basis at the start of the year is \$75,000. During the year, Polar has \$40,000 of ordinary income, \$2,000 of tax-exempt interest, and a \$5,000 charitable contribution, and it distributes \$30,000 to Alex.
 >
 > | Adjustment | Amount |
@@ -40,6 +59,23 @@ Putting income before distributions lets current-year income be distributed tax-
 > | Less: distribution | (\$30,000) |
 > | Less: charitable contribution (a separately stated deduction) | (\$5,000) |
 > | **Ending stock basis** | **\$82,000** |
+
+<MultipleChoice>
+
+Jordan owns all of the stock of Bear Co., an S corporation with no accumulated E&P, and his stock basis at the start of 2026 is \$40,000. For 2026, Bear Co. reports \$30,000 of ordinary business income and \$2,000 of tax-exempt interest, pays a \$1,000 penalty that is not deductible, and distributes \$25,000 of cash to Jordan. It also gives land to a public charity; the land's FMV is \$15,000, and Bear Co.'s adjusted basis in it is \$6,000. What is Jordan's stock basis at December 31, 2026?
+
+- \$31,000
+  > This reduces basis by the land's \$15,000 FMV. For a contribution of property, stock basis falls only by the corporation's \$6,000 basis in it.
+- [o] \$40,000
+  > Income items raise basis to \$72,000, and the distribution, the penalty, and the land's \$6,000 basis reduce it to \$40,000.
+- \$41,000
+  > This leaves out the \$1,000 penalty. A nondeductible expense still reduces stock basis, after distributions and before losses and deductions.
+- \$46,000
+  > This leaves out the charitable contribution. A separately stated deduction reduces stock basis even though Jordan claims it on his own return.
+
+The year's income items come first: \$40,000 + \$30,000 + \$2,000 = \$72,000. The \$25,000 distribution is tax-free and reduces basis to \$47,000, the nondeductible penalty to \$46,000, and the charitable contribution to \$40,000. The contribution reduces basis by Bear Co.'s \$6,000 basis in the land, not its \$15,000 FMV (§1367(a)(2)), so the \$9,000 of appreciation that the charitable deduction generally reflects never reduces Jordan's basis.
+
+</MultipleChoice>
 
 ### Contributions of Noncash Property {/* #contributions-of-noncash-property */}
 
@@ -54,6 +90,23 @@ A shareholder who contributes property to an S corporation follows the same **§
 The corporation's assumption of a liability on the property is treated as money received for basis purposes, so it **reduces** stock basis.
 
 > **Example:** Jordan contributes equipment (FMV \$80,000, adjusted basis \$50,000, subject to a \$20,000 liability that the corporation assumes) to Bear Co., an S corporation he controls. Jordan recognizes no gain because the liability does not exceed his basis. His added stock basis is \$50,000 - \$20,000 = **\$30,000**, and Bear Co.'s basis in the equipment is **\$50,000**. If the liability had been \$65,000, Jordan would recognize \$15,000 of gain (\$65,000 - \$50,000) and add zero to his stock basis (\$50,000 - \$65,000 + \$15,000), and Bear Co.'s basis in the equipment would be \$50,000 + \$15,000 = **\$65,000**.
+
+<MultipleChoice>
+
+Pat contributes land she has held as an investment (adjusted basis \$30,000, FMV \$100,000) to Kodiak Corp., an S corporation, in exchange for newly issued shares that give her 25% of Kodiak's outstanding stock. No other shareholder transfers property to Kodiak as part of the same plan. What amount of gain does Pat recognize, and what is her basis in the new shares, respectively?
+
+- \$0; \$30,000
+  > This applies §351, which requires the transferors to control at least 80% of the corporation immediately afterward. Pat, the only transferor, ends up with 25%.
+- \$0; \$100,000
+  > This gives Pat an FMV basis without taxing her gain. The shares take an FMV basis only because the exchange is taxable.
+- \$70,000; \$30,000
+  > This taxes the gain but keeps a carryover basis. In a taxable exchange, the shares Pat receives take a basis equal to their FMV.
+- [o] \$70,000; \$100,000
+  > Without 80% control, §351 does not apply, so Pat recognizes her \$70,000 gain and takes the shares at their \$100,000 FMV.
+
+Section 351 applies only if the transferors of property control at least 80% of the corporation immediately after the exchange. Pat is the only transferor and owns 25%, so the exchange is taxable: she recognizes a \$70,000 long-term capital gain (\$100,000 - \$30,000), her shares take a \$100,000 basis, and Kodiak's basis in the land is also \$100,000. The S election does not change this, because contributions to an S corporation follow the same §351 rules as contributions to a C corporation.
+
+</MultipleChoice>
 
 ---
 
@@ -71,9 +124,26 @@ Here S corporations differ sharply from partnerships. A partner's basis includes
 
 Losses reduce stock basis first. Once stock basis reaches zero, further losses reduce debt basis. Losses beyond both are suspended until basis is restored. (Deductible losses must then also clear the at-risk and passive activity limits.)
 
+<MultipleChoice>
+
+Kim owns all of the stock of Cub Inc., an S corporation. At the start of 2026, her stock basis is \$15,000, and she holds a \$10,000 note for a loan she made directly to Cub in 2025. Kim has also personally guaranteed a \$60,000 bank loan to Cub. During 2026 Cub misses payments, and Kim pays the bank \$25,000 under her guarantee. Cub reports a \$70,000 ordinary business loss for 2026 and no other items. What amount of the loss can Kim deduct for 2026 under the basis limitation?
+
+- \$15,000
+  > This limits the loss to stock basis. Once stock basis is zero, losses reduce debt basis from Kim's direct loan and from her payment on the guarantee.
+- \$25,000
+  > This counts stock basis and the direct loan but not the \$25,000 Kim paid the bank. A payment on a guarantee creates debt basis when it is made.
+- [o] \$50,000
+  > Kim has \$15,000 of stock basis, \$10,000 of debt basis from her loan, and \$25,000 of debt basis from her payment on the guarantee.
+- \$70,000
+  > This counts the whole \$60,000 guarantee as debt basis. A guarantee creates debt basis only to the extent Kim actually pays.
+
+The loss reduces stock basis first and then debt basis. Kim's direct loan gives her \$10,000 of debt basis. Her guarantee gave her none until she paid; her \$25,000 payment makes Cub indebted to her for that amount, so it adds \$25,000 of debt basis. She deducts \$15,000 + \$10,000 + \$25,000 = \$50,000 (before the at-risk and passive limits) and carries \$20,000 forward. The \$35,000 of the bank loan she has not paid still adds nothing.
+
+</MultipleChoice>
+
 ### Restoring Debt Basis and Repayments {/* #restoring-debt-basis-and-repayments */}
 
-In a later year, net income restores **debt basis first**, up to its original amount, before increasing stock basis. If the loan is repaid during a year, that year's net income restores debt basis effective immediately before the repayment. If the corporation repays the loan in full while debt basis is still reduced, the shareholder recognizes gain equal to the repayment minus the reduced debt basis. A partial repayment is gain in proportion: each dollar repaid carries the same fraction of gain as the loan as a whole (see REG's [S Corporation](../../reg/taxation-of-entities/s-corporation.md#repayment-of-a-shareholder-loan-with-reduced-basis) chapter). The gain is capital if the loan is evidenced by a note, and ordinary if it is an open account advance.
+In a later year, net income restores **debt basis first**, up to its original amount, before increasing stock basis. If the loan is repaid during a year, that year's net income restores debt basis effective immediately before the repayment. If the corporation repays the loan in full while debt basis is still reduced, the shareholder recognizes gain equal to the repayment minus the reduced debt basis. A partial repayment is gain in proportion: each dollar repaid carries the same fraction of gain as the loan as a whole (see REG's [S Corporation](../../reg/taxation-of-entities/s-corporation.md#repayment-of-a-shareholder-loan-with-reduced-basis) chapter). The gain is capital if the loan is evidenced by a note, and ordinary if it is an open account advance: an advance with no separate written instrument, which the regulations treat, together with the shareholder's other such advances and repayments, as a single debt while the total owed at year-end is \$25,000 or less.
 
 > **Example:** Dana's stock basis in Bear Co. is \$10,000, and her debt basis is \$25,000 from a direct loan evidenced by a note. Bear Co. allocates a \$30,000 loss to her. The first \$10,000 reduces stock basis to zero, and the next \$20,000 reduces debt basis to \$5,000. If Bear Co. repays the full \$25,000 next year and has no net income that year to restore her debt basis, Dana recognizes a **\$20,000 capital gain** (\$25,000 - \$5,000).
 
@@ -82,6 +152,23 @@ In a later year, net income restores **debt basis first**, up to its original am
 A guarantee is not an economic outlay. Candidates often add a guaranteed bank loan to an S shareholder's basis because they are thinking of partnership rules. For an S corporation, only a direct loan from the shareholder, or an actual payment on the guarantee, creates debt basis.
 
 :::
+
+<MultipleChoice>
+
+In 2024, Dana advanced \$20,000 to Bear Co., her wholly owned S corporation, without a note or any other written instrument; it is her only loan to Bear Co. Losses in 2025 reduced her stock basis to zero and her debt basis to \$8,000. In 2026, Bear Co. has no income, loss, or distributions, and it repays \$10,000 of the advance. What income does Dana report on the repayment?
+
+- \$2,000 of ordinary income
+  > This subtracts all \$8,000 of debt basis from the \$10,000 repayment. A partial repayment recovers basis in proportion: \$8,000 / \$20,000, or 40%, of each dollar repaid.
+- [o] \$6,000 of ordinary income
+  > Debt basis is 40% of the balance, so 40% of the repayment is tax-free and \$6,000 is income, ordinary because the advance has no written instrument.
+- \$6,000 of capital gain
+  > This gets the amount right but not the character. Gain on repaying an open account advance is ordinary; only a loan evidenced by a note gives capital gain.
+- \$10,000 of ordinary income
+  > This treats the whole repayment as income. Dana still has \$8,000 of debt basis, and a proportionate part of it comes back tax-free.
+
+Debt basis is \$8,000 on a \$20,000 balance, so each dollar repaid carries 40 cents of basis and 60 cents of income: \$10,000 × 60% = \$6,000. An advance with no written instrument is open account debt, and its repayment is not a sale or exchange, so the income is ordinary. Had Dana taken a note, the same \$6,000 would be capital gain. Her debt basis in the remaining \$10,000 balance is \$4,000.
+
+</MultipleChoice>
 
 ---
 
@@ -180,6 +267,23 @@ Without an election to close the books, an S corporation allocates each item per
 ## Reviewing Stock and Debt Basis Schedules {/* #reviewing-stock-and-debt-basis-schedules */}
 
 The blueprint also asks you to review a shareholder's stock and debt basis schedules (Form 7203) against the K-1 and the documents behind them: loan notes, contribution records, and the statement of property distributed. Most errors break one of the rules above, such as losses taken before distributions, a guaranteed bank loan counted as debt basis, a property distribution at the corporation's basis instead of FMV, or a beginning debt basis that ignores last year's reduction. [Review Exercise: Basis Schedules](./reviewing-basis-schedules.md) works through a full review, with the corrected Form 7203.
+
+<MultipleChoice>
+
+Grizzly Inc. was a C corporation before it elected S status and still has accumulated E&P. During 2026 it earned tax-exempt interest and distributed land and cash to Sam, its sole shareholder, and part of the cash was a dividend out of AE&P. Sam lent Grizzly money in 2024, earlier losses reduced the loan's basis, and Grizzly had a net increase for 2026. A reviewer is checking the staff's draft 2026 Form 7203 for Sam. Which entry in the draft is an error?
+
+- Stock basis increased by Grizzly's tax-exempt interest
+  > Tax-exempt income increases stock basis, so this entry is right.
+- Stock basis reduced by the land's FMV, not its basis to Grizzly
+  > An S corporation's property distribution reduces stock basis by the property's FMV, after Grizzly's gain on it passes through, so this entry is right.
+- Debt basis restored first by the year's net increase
+  > A net increase restores reduced debt basis before it increases stock basis, so this entry is right.
+- [o] Stock basis reduced by the dividend part of the cash
+  > The part of a distribution taxed as a dividend out of AE&P does not reduce stock basis, because Sam pays tax on it. Only the AAA layer and any return of basis do.
+
+A distribution from an S corporation with AE&P comes out of AAA first, then AE&P, then remaining basis. The AAA layer and any return of basis reduce stock basis; the dividend layer does not, because it is taxed to Sam as a dividend. The other three entries follow the rules: tax-exempt income increases basis, property distributions reduce it at FMV, and a net increase restores debt basis before stock basis. Correcting the error raises Sam's ending stock basis by the amount of the dividend.
+
+</MultipleChoice>
 
 ---
 
