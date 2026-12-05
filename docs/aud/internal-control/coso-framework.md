@@ -40,6 +40,23 @@ The five components, in the order COSO presents them, are the control environmen
 
 COSO often draws the framework as a cube. One face shows the three objective categories, another the five components, and the third the entity's organizational structure (entity, division, operating unit, function). The picture makes a simple point: every component applies to every objective at every level of the organization.
 
+<MultipleChoice>
+
+In assessing internal control over financial reporting under the COSO framework, Grizzly Industries' management concludes that all five components and all relevant principles are present and functioning and that the components operate together. Management also finds that two of the points of focus listed under one principle do not fit Grizzly's business, and it has no practices that match them. Which of the following is correct?
+
+- Grizzly cannot conclude that internal control is effective until every point of focus is present
+  > Points of focus are not requirements. Effectiveness depends on the components and principles, not on a checklist of points of focus.
+- The missing points of focus are a major deficiency in the related component
+  > A major deficiency is one that severely reduces the likelihood that the entity can achieve its objectives. A point of focus that does not fit the business is not a deficiency at all.
+- The related principle is present but cannot be considered functioning
+  > Whether a principle is present and functioning is judged on the principle as a whole. Points of focus help with that judgment but are not individually required.
+- [o] Grizzly may still conclude that internal control is effective
+  > Points of focus are guidance that helps management judge whether a principle is present and functioning. Management may decide that some do not suit its entity.
+
+The COSO framework has three layers: 5 components, 17 principles, and points of focus. Effective internal control requires each component and each relevant principle to be present and functioning, and the components to operate together. Points of focus are characteristics that help management make that judgment; they are not a checklist, and management may conclude that some do not apply to its entity.
+
+</MultipleChoice>
+
 ---
 
 ## Control Environment {/* #control-environment */}
@@ -55,6 +72,23 @@ The **control environment** is the set of standards, processes, and structures t
 | 5 | The organization holds individuals **accountable** for their internal control responsibilities |
 
 **Example:** At Bear Co., the CEO talks about ethics at every quarterly all-staff meeting and disciplines employees who violate the code of conduct. The audit committee consists entirely of independent directors who meet privately with the auditor. Job descriptions define who can approve what, the company pays for accounting staff to keep their skills current, and performance reviews include control responsibilities. Each of these is evidence of a strong control environment.
+
+<MultipleChoice>
+
+Which of the following at Bear Co. is part of the control environment component of internal control?
+
+- Accounting reconciles each bank account to the general ledger every month
+  > A reconciliation is a control activity: an action taken to carry out management's directives to mitigate a risk.
+- Management analyzes how a planned system conversion could affect its controls
+  > Identifying and assessing changes that could affect internal control is Principle 9, in the risk assessment component.
+- [o] The board appoints an audit committee of directors independent of management
+  > The board's independence from management and its oversight of internal control is Principle 2, one of the five control environment principles.
+- Internal audit tests key financial controls each year and reports to the audit committee
+  > A periodic evaluation of whether controls are present and functioning is a separate evaluation, part of the monitoring activities component.
+
+The control environment is the foundation of internal control, often called the tone at the top. Its five principles cover integrity and ethical values, the board's independence and oversight, structures and authorities, competence, and accountability. An audit committee of independent directors that oversees financial reporting and internal control is evidence of Principle 2.
+
+</MultipleChoice>
 
 ---
 
@@ -165,6 +199,23 @@ Segregation of duties separates authorization, recordkeeping, and custody of ass
 | 17 | The organization evaluates and communicates **deficiencies** in a timely manner to those responsible for corrective action, including senior management and the board |
 
 **Example:** At Panda Records, the controller reviews exception reports from the payroll system every pay period, an ongoing evaluation. Once a year, the internal audit department tests key financial controls and reports its findings to the audit committee, a separate evaluation. When internal audit finds that terminated employees kept system access for weeks, it reports the deficiency to the CFO and the audit committee, who assign someone to fix it.
+
+<MultipleChoice>
+
+Each year, Panda Records' internal audit department, which performs none of the controls it reviews, tests selected controls over payroll and reports its findings to the audit committee. How does the COSO framework classify this activity?
+
+- [o] A separate evaluation within monitoring activities
+  > Monitoring includes separate evaluations, performed periodically by people outside the process, such as internal audit's annual testing, to determine whether controls are present and functioning.
+- An ongoing evaluation within monitoring activities
+  > Ongoing evaluations are built into normal operations and run continuously, such as a manager's routine review of exception reports. An annual test by internal audit is periodic.
+- A supervisory control within control activities
+  > A supervisory control is part of the process, such as a supervisor reviewing staff work as it is done. Internal audit evaluates whether the payroll controls work.
+- An internal communication within information and communication
+  > Reporting findings is part of the activity, but its purpose is to evaluate whether controls are present and functioning, which is monitoring.
+
+Monitoring activities determine whether each component of internal control, and the principles within it, is present and functioning. COSO distinguishes ongoing evaluations, built into business processes and performed as the work is done, from separate evaluations performed periodically by people outside the process, such as internal audit. Communicating the deficiencies found to those responsible for corrective action, including senior management and the board, is Principle 17.
+
+</MultipleChoice>
 
 ---
 

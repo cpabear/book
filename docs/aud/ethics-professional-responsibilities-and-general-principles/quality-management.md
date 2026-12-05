@@ -32,6 +32,23 @@ The system has eight components. Two are **processes** that run through everythi
 | **Information and communication** | Getting quality-related information to the people who need it, inside and outside the firm |
 | **The monitoring and remediation process** | Checking whether the system works and fixing what does not |
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP adopts an AI tool for analyzing journal entries. Before engagement teams may use it, the firm's methodology group tests whether it flags the entries it is designed to flag, and the firm limits teams to the approved version. Under SQMS 1, these policies relate most directly to which component of the firm's system of quality management?
+
+- [o] Resources
+  > The resources component covers human, technological, and intellectual resources. Testing and approving a technology tool before teams use it addresses the firm's technological resources.
+- Engagement performance
+  > Engagement performance covers direction, supervision, and review on engagements, consultation, and differences of opinion. Deciding which tools all engagements may use is a resources matter.
+- Information and communication
+  > This component covers getting quality-related information to the people who need it. The policy is about whether the tool is fit to use.
+- Monitoring and remediation
+  > Monitoring checks whether the system as a whole works, mainly through inspections of completed engagements. Testing a tool before it is deployed is a response within the resources component.
+
+SQMS 1 has eight components. The resources component includes technological resources, such as audit software and analytics or AI tools, and the firm sets quality objectives for obtaining, developing, and using them appropriately. Testing a tool and limiting teams to approved versions are responses to the quality risk that a tool produces unreliable results.
+
+</MultipleChoice>
+
 ### A Risk-Based Approach {/* #a-risk-based-approach */}
 
 The old quality control standards told firms which policies to have. SQMS 1 instead asks each firm to manage the risks it actually faces. Through its risk assessment process, the firm establishes **quality objectives** for each component, identifies and assesses **quality risks** (risks with a reasonable possibility of occurring that could, alone or together, adversely affect achieving an objective), and designs and implements **responses** to those risks. A small firm that only performs compilations will end up with a much simpler system than a large firm that audits banks.
@@ -73,6 +90,23 @@ For nonissuer engagements, SQMS 1 leaves the choice largely to the firm: its pol
 
 The reviewer must have the competence, capability, time, and authority to perform the review, and must comply with ethical requirements, including objectivity and independence. Because objectivity is hard to maintain when reviewing your own past decisions, both standards impose a cooling-off period: a person who served as engagement partner cannot become the engagement quality reviewer on that engagement for **two years**.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP's policies require an engagement quality review of each annual audit of Bear Co., a nonissuer. The partner who served as engagement partner on Bear's audits of Years 1 through 3 moves to other work, and a different partner leads the audits from Year 4 on. For which year's audit, at the earliest, may the former engagement partner serve as Bear's engagement quality reviewer?
+
+- Year 4
+  > This ignores the cooling-off period. A former engagement partner cannot move straight into the reviewer's role on the same engagement.
+- Year 5
+  > This applies a one-year wait, like the SEC's employment cooling-off period for people who join an issuer client. The reviewer's cooling-off period is two years.
+- [o] Year 6
+  > SQMS 2 requires a two-year cooling-off period. The partner sits out the Year 4 and Year 5 audits and may review the Year 6 audit.
+- Year 9
+  > This applies the five-year time-out that the SEC's rotation rules impose on the lead engagement partner of an issuer. For the reviewer of a nonissuer audit, the cooling-off period is two years.
+
+An engagement quality reviewer must be objective, and objectivity is hard to keep when reviewing one's own past decisions. Both SQMS 2 and AS 1220 therefore impose a two-year cooling-off period before a former engagement partner can become the engagement quality reviewer on that engagement. A partner whose last audit as engagement partner was Year 3 is eligible from the Year 6 audit.
+
+</MultipleChoice>
+
 ### What the Reviewer Does {/* #what-the-reviewer-does */}
 
 The review is an evaluation, not a second audit. The reviewer discusses significant matters and judgments with the engagement partner and team, reviews selected workpapers related to those judgments, considers whether difficult or contentious matters were properly consulted on, evaluates the basis for the team's conclusions on independence, and reads the financial statements and the proposed report. The reviewer is not expected to reperform audit procedures.
@@ -110,6 +144,23 @@ Before dating the report, the engagement partner takes a step back and determine
 SAS 146 also redefined the **engagement team**: all partners and staff performing the engagement and anyone else who performs audit procedures on it, wherever they work, but not the auditor's external specialists or internal auditors providing direct assistance. This definition matters for group audits. Under **SAS 149**, eligible for testing January 1, 2027, component auditors are members of the engagement team and work under the group engagement partner's direction, supervision, and review.
 
 For issuer audits, the PCAOB's **AS 1000** describes the engagement partner's responsibilities, and AS 1201 covers supervision of the engagement team.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is the group auditor of Grizzly Inc., a nonissuer, and performs the audit under AU-C 220 as revised by SAS 146 and the group audit standard, SAS 149. Which of the following individuals is a member of the engagement team?
+
+- An external valuation specialist the firm engages to help evaluate goodwill
+  > SAS 146 excludes the auditor's external specialists from the engagement team, even though the auditor uses their work.
+- [o] A component auditor from another firm who audits a subsidiary for the group
+  > The engagement team includes anyone who performs audit procedures on the engagement, wherever they work. Under SAS 149, component auditors are members of the engagement team.
+- A Grizzly internal auditor who provides direct assistance under supervision
+  > Internal auditors providing direct assistance perform procedures under the auditor's direction, but SAS 146 expressly excludes them from the engagement team.
+- The partner who performs the engagement quality review of the audit
+  > The engagement quality reviewer evaluates the team's significant judgments and is, by design, not a member of the engagement team.
+
+SAS 146 defines the engagement team as all partners and staff performing the engagement and any other individuals who perform audit procedures on it, wherever they are located, excluding the auditor's external specialists and internal auditors who provide direct assistance. Under SAS 149, component auditors are therefore part of the group engagement team, and the group engagement partner directs, supervises, and reviews their work. The engagement quality reviewer is outside the team.
+
+</MultipleChoice>
 
 ---
 

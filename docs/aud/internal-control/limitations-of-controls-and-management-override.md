@@ -56,6 +56,23 @@ In assessing the effect, the auditor considers whether compensating controls exi
 
 **Example:** Bear Co.'s CFO alone selects the method, chooses the assumptions, and approves the final amount of the warranty liability, with no review by anyone else. The absence of oversight creates an opportunity for management to bias the estimate, so the auditor assesses a higher risk of material misstatement for the **valuation** of the warranty liability.
 
+<MultipleChoice>
+
+In planning the audit of Kodiak Corp., the auditor identifies the following control weaknesses. Which one most likely raises the risk of material misstatement at the financial statement level rather than for specific assertions?
+
+- [o] Senior management often ignores established controls when convenient
+  > A poor tone at the top undermines every component of internal control and can affect many accounts and assertions at once, so it is a pervasive, financial statement level risk.
+- The shipping clerk also prepares the sales invoices for the goods shipped
+  > Inadequate segregation of duties in the revenue cycle raises the risk for particular assertions, such as the occurrence and accuracy of sales.
+- No one independent of the cashier reviews the monthly bank reconciliation
+  > This raises the risk for particular assertions about cash, such as existence. It is an assertion-level weakness.
+- Counts at one warehouse are never compared with the perpetual records
+  > This raises the risk for the existence of inventory at that location. It is specific to particular assertions.
+
+Limitations in internal control raise the risk of material misstatement at two levels. Specific weaknesses, such as missing segregation of duties in one cycle, raise the risk for particular assertions. A weak control environment, such as management's disregard for controls, is pervasive: it undermines every other component and can affect many accounts at once, so the auditor responds at the financial statement level, for example by assigning more experienced staff, adding unpredictability, and seeking more evidence from outside sources.
+
+</MultipleChoice>
+
 ---
 
 ## Management Override: A Risk in Every Audit {/* #management-override-a-risk-in-every-audit */}
@@ -67,6 +84,23 @@ AU-C 240 and AS 2401 recognize that the risk of management override is present i
 Management override is different from a control deficiency. A deficiency means a control is poorly designed or not operating. Override means the control works for everyone else, and management deliberately goes around it.
 
 **Example:** Honey Entertainment's CEO tells the controller to record a fictitious sale at year-end so the company meets analysts' expectations. The controller records it even though there is no contract, invoice, or shipment. Revenue controls work properly for every other transaction; management has simply bypassed them for this one.
+
+<MultipleChoice>
+
+Bear Co. is a small nonissuer whose owner-manager has run the business for 20 years with no history of disputes with the auditor. The auditor concludes that the owner has little incentive to manipulate the financial statements, because Bear has no outside lenders or investors. Which of the following is correct about the risk of management override of controls?
+
+- The auditor may conclude that the risk does not apply, as it may for revenue recognition
+  > The presumed fraud risk in revenue recognition can be rebutted in particular circumstances. The risk of management override cannot.
+- The auditor may omit journal entry testing if controls over entries are well designed
+  > Override is the risk that management goes around controls that otherwise work, so well-designed controls over journal entries do not remove the need to test them.
+- [o] The auditor must treat it as a significant risk and perform the required procedures
+  > The risk of management override is present in every entity. Its level varies, but it is always a significant risk, and the three required procedures are performed on every audit.
+- The auditor must assess control risk at the maximum for every relevant assertion
+  > Override risk calls for specific procedures and skepticism, not a blanket conclusion that no control can be relied on.
+
+AU-C 240 and AS 2401 treat the risk of management override as present in every entity. Its level varies, but it is a risk of material misstatement due to fraud and therefore a significant risk, and the auditor always tests journal entries, reviews estimates for bias, and evaluates the business rationale for significant unusual transactions. Unlike the presumed fraud risk in revenue recognition, it cannot be set aside, however trustworthy management seems. An owner-manager who is involved in everything has, if anything, more opportunity to override controls.
+
+</MultipleChoice>
 
 ---
 
@@ -127,6 +161,23 @@ Journal entry testing works best when management cannot predict it. Varying the 
 
 :::
 
+<MultipleChoice>
+
+Using data analytics on all of Grizzly Industries' journal entries for the year, the auditor flags entries for follow-up. Which of the following entries has the most characteristics associated with fraudulent entries?
+
+- Monthly depreciation posted automatically by the fixed asset system
+  > Recurring, system-generated entries from a subledger follow the normal process and are the least likely to be used for override.
+- A month-end payroll accrual posted by the payroll accountant
+  > A routine accrual made by the person who normally makes it, through the normal process, has none of the warning signs.
+- A reversing entry posted on the first day of the year for a prior-year accrual
+  > Reversals of routine accruals are expected at the start of a period and are made through the normal process.
+- [o] A round-dollar entry by the CFO, who rarely posts entries, after closing
+  > The entry is in a round amount, made after the close, by someone who does not normally make entries. Each is a characteristic associated with fraudulent entries.
+
+To respond to the risk of management override, the auditor tests journal entries and other adjustments, focusing on the end of the period and considering entries throughout it. Characteristics associated with fraudulent entries include entries to unrelated, unusual, or seldom-used accounts; entries by people who do not normally make entries; entries recorded at the end of the period or after closing with little or no explanation; round numbers or consistent ending digits; and entries with no account number. The CFO's entry shows three of these at once.
+
+</MultipleChoice>
+
 ### 2. Review Accounting Estimates for Bias {/* #2-review-accounting-estimates-for-bias */}
 
 The auditor evaluates whether the judgments and decisions management made in developing significant estimates indicate possible bias, even if each estimate is individually reasonable. If they do, the auditor reevaluates the estimates taken as a whole. The auditor also performs a **retrospective review**, comparing the judgments and assumptions behind significant estimates in the prior year's financial statements with how things actually turned out.
@@ -173,6 +224,23 @@ The three required procedures are a floor, not a ceiling. When the risk of overr
 The auditor changes the **nature** of procedures by relying more on evidence from independent outside sources, such as confirmations, and by building in unpredictability, for example by testing locations or accounts management would not expect. The auditor changes the **timing** by performing more work at or near year-end, when override is most likely, and by performing some procedures without advance notice. And the auditor changes the **extent** by testing larger samples and widening journal entry testing to more accounts, locations, or periods. If controls are vulnerable to override, the auditor may also rely less on them and take a more substantive approach.
 
 **Example:** Bear Co. hired a new CEO and CFO this year, and the board has set aggressive growth targets. The auditor judges the risk of override to be elevated. The team increases journal entry testing from 25 entries to 60, moves substantive testing of receivables from interim to year-end, sends confirmations to more customers, and develops independent estimates for every significant estimate instead of only the riskiest ones.
+
+<MultipleChoice>
+
+Bear Co. hired a new CEO and CFO this year, and its board has set aggressive growth targets. The auditor judges the risk of management override to be elevated and plans several changes to the audit. Which of the following changes the nature of the auditor's procedures?
+
+- Selecting 60 journal entries for testing instead of 25
+  > Testing more items changes the extent of a procedure, not its nature.
+- [o] Confirming the terms of large year-end sales directly with customers
+  > Obtaining evidence from independent outside sources about the terms of the sales, rather than relying on the client's records, changes the nature of the procedures and makes them more persuasive.
+- Performing receivables procedures at year-end instead of at an interim date
+  > Moving work closer to year-end changes the timing of procedures.
+- Sending confirmations to more customers than in the prior year
+  > Sending more confirmations changes the extent of the procedure. Changing the nature means changing the type of procedure or the source of evidence.
+
+When the risk of override is higher than usual, the auditor adjusts the nature, timing, and extent of procedures. Nature is the type of procedure and the source of evidence: relying more on independent outside sources such as confirmations, and building in unpredictability. Timing is when the work is done, such as at or near year-end. Extent is how much is done, such as larger samples or more journal entries tested.
+
+</MultipleChoice>
 
 ---
 

@@ -24,6 +24,25 @@ An **issuer** is, broadly, an entity whose securities are registered with the SE
 
 **Example:** Grizzly Industries is publicly traded, so its audit follows PCAOB standards. Bear Co. is privately held, so its audit follows GAAS. If Bear Co. decides it needs only a review or a compilation, the engagement follows the SSARSs instead.
 
+One review is an exception to that last point. When the firm that audits a nonissuer's annual financial statements also reviews its **interim financial information** (quarterly statements, for example) prepared under the same framework, the review follows **AU-C 930**, a SAS, not the SSARSs. The SSARSs' review standard, AR-C 90, covers the other reviews of a nonissuer's financial statements, such as a quarterly review by an accountant who does not audit the entity. For an issuer, the PCAOB's AS 4105 governs interim reviews.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audited the Year 1 financial statements of Panda Industries, a nonissuer, and has been engaged to audit its Year 2 statements. Panda's bank also asks the firm to review Panda's financial information for the quarter ended March 31, Year 2, which Panda prepares under the same framework as its annual statements. Which standards govern the review?
+
+- SSARSs (AR-C 90), issued by the ARSC
+  > AR-C 90 governs reviews of a nonissuer's financial statements by an accountant who is not engaged to audit them. When the entity's auditor reviews its interim information, AU-C 930 applies instead.
+- [o] SASs (AU-C 930), issued by the ASB
+  > A review of interim financial information by the auditor of the entity's annual financial statements, prepared under the same framework, is performed under AU-C 930, which is part of GAAS.
+- SSAEs (AT-C 210), issued by the ASB
+  > AT-C 210 covers attestation reviews of subject matter other than historical financial statements, such as compliance with a contract. Interim financial information is historical financial information.
+- PCAOB standards (AS 4105)
+  > AS 4105 governs reviews of an issuer's interim financial information. Panda is a nonissuer.
+
+The standard depends on the kind of entity and on who performs the review. When the firm that audits a nonissuer's annual financial statements reviews its interim financial information, prepared under the same framework, the review follows AU-C 930, a SAS issued by the Auditing Standards Board. An accountant who is not the entity's auditor reviews its financial statements under the SSARSs (AR-C 90). The PCAOB's AS 4105 applies only to issuers.
+
+</MultipleChoice>
+
 ---
 
 ## What an Audit Is {/* #what-an-audit-is */}
@@ -56,6 +75,23 @@ The standards also use two levels of obligation. An **unconditional requirement*
 
 **Example:** Honey Entertainment's revenue rose 40% while the rest of its industry was flat. Skepticism leads the auditor to treat the increase as a possible risk rather than good news, judgment shapes the extra procedures, and the auditor does not conclude until the evidence explains the increase.
 
+<MultipleChoice>
+
+During the audit of Bear Co., a nonissuer, the auditor concludes that a procedure called for by a presumptively mandatory requirement in GAAS would not be effective in Bear's unusual circumstances. Which of the following is appropriate?
+
+- Omit the procedure, because presumptively mandatory requirements are optional
+  > A presumptively mandatory requirement must be followed unless the auditor, in rare circumstances, departs from it and achieves its intent another way. It is not optional.
+- Perform the procedure anyway, because GAAS never permits a departure
+  > That describes an unconditional requirement (the word "must"). A presumptively mandatory requirement (the word "should") permits a departure in rare circumstances.
+- Describe the departure in the report and express a qualified opinion
+  > A justified departure, with alternative procedures that achieve the requirement's intent, is not a scope limitation and is not described in the auditor's report.
+- [o] Perform alternative procedures that achieve its intent and document why
+  > In rare circumstances the auditor may depart from a presumptively mandatory requirement by performing alternative procedures that achieve its intent, and must document the justification for the departure.
+
+GAAS uses two levels of obligation. An unconditional requirement ("must") is followed whenever it is relevant. A presumptively mandatory requirement ("should") is also followed, except that in rare circumstances the auditor may depart from it by performing alternative procedures that achieve its intent. The documentation must give the justification for the departure and explain how the alternative procedures achieved the requirement's intent.
+
+</MultipleChoice>
+
 ---
 
 ## Types of Audit Engagements {/* #types-of-audit-engagements */}
@@ -67,6 +103,23 @@ The blueprint asks you to distinguish the kinds of audits performed for issuers 
 - **Compliance audit.** An opinion on whether the entity complied with the requirements of laws, regulations, or grant agreements, performed under AU-C 935 when a law, regulation, or award requires it. See [Reporting on Compliance](/aud/attestation-and-review-engagements/reporting-on-compliance).
 - **Audits under Government Auditing Standards and single audits.** GAGAS adds requirements to GAAS for audits of governments and recipients of government awards. It covers three kinds of engagements: financial audits, attestation engagements and reviews of financial statements, and performance audits of how well a government program works. A nonfederal entity that expends \$1,000,000 or more of federal awards in a fiscal year beginning on or after October 1, 2024 must have a **single audit** under the Uniform Guidance, which covers both the financial statements and compliance for major federal programs. See [Governmental Auditing](/aud/attestation-and-review-engagements/governmental-auditing) and [Uniform Guidance for Single Audits](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits).
 - **Audits of employee benefit plans subject to ERISA.** These follow AU-C 703. In an ERISA section 103(a)(3)(C) audit, plan management may elect to have the auditor exclude from audit procedures investment information certified by a qualified bank or insurance company, but the auditor still performs specified procedures on that information.
+
+<MultipleChoice>
+
+Four entities each engage Honeycomb & Hollow LLP to audit their financial statements for the current year. Which entity is required by law to obtain an integrated audit that includes an opinion on internal control over financial reporting?
+
+- A nonissuer whose bank loan agreement requires audited financial statements
+  > A lender's requirement for audited statements calls for a financial statement audit. A nonissuer has an audit of internal control under AU-C 940 only when it engages its auditor to perform one.
+- An issuer that is a non-accelerated filer
+  > A non-accelerated filer's management assesses internal control under SOX Section 404(a), but Section 404(b), which requires the auditor's opinion, applies to accelerated and large accelerated filers.
+- [o] An issuer that is an accelerated filer
+  > SOX Section 404(b) requires accelerated and large accelerated filers to obtain an auditor's opinion on internal control, performed together with the financial statement audit under AS 2201.
+- A nongovernmental, not-for-profit entity that expends \$1,500,000 of federal awards
+  > Expending \$1,000,000 or more of federal awards calls for a single audit, which covers the financial statements and compliance for major federal programs. It is not an integrated audit of internal control over financial reporting.
+
+An integrated audit combines the financial statement audit with an opinion on the effectiveness of internal control over financial reporting. SOX Section 404(b) requires one for accelerated and large accelerated filers, performed under PCAOB AS 2201. A non-accelerated filer reports only management's own assessment under Section 404(a). A nonissuer can engage its auditor for an integrated audit under AU-C 940, and a single audit is a different engagement that adds compliance testing of major federal programs.
+
+</MultipleChoice>
 
 ---
 

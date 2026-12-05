@@ -89,6 +89,23 @@ If no suitable report is available, the user auditor can obtain evidence in othe
 
 The SOC report is evidence, not a substitute for judgment. The user auditor decides how much it supports and remains fully responsible for the conclusion.
 
+<MultipleChoice>
+
+Grizzly Inc.'s auditor plans to rely on controls at Grizzly's payroll processor over changes to employees' pay rates. The processor's SOC 1 Type 2 report covers January 1 through September 30. The service auditor found deviations in the pay rate change control and qualified its opinion on that control objective. What should Grizzly's auditor most likely do?
+
+- Rely on the control as planned, since the deviations are described in the report
+  > Describing the deviations does not make the control effective. The service auditor's qualified opinion means the control objective was not achieved.
+- Qualify the opinion on Grizzly's financial statements because of a scope limitation
+  > The auditor can still obtain evidence at Grizzly, so there is no scope limitation. A deviation at the service organization changes the audit plan, not the opinion.
+- Refer to the service auditor's qualified opinion in the auditor's report
+  > A deviation at the service organization is not a reason to modify the opinion, and the user auditor does not refer to the service auditor's work in an unmodified opinion.
+- [o] Perform more work at Grizzly, such as testing its own controls over pay rates
+  > When a relevant control did not operate effectively, the user auditor cannot rely on it as planned and obtains evidence at the user entity instead, through its own controls or more substantive testing.
+
+A Type 2 report supports reliance only on controls that operated effectively. When the service auditor finds deviations in a relevant control, or modifies its opinion on a relevant control objective, the user auditor cannot rely on that control as planned and obtains evidence elsewhere: by testing the user entity's own controls over the outsourced data, such as Grizzly's review of pay rate change reports, or by performing more substantive procedures on payroll. The auditor must still cover October through December as well.
+
+</MultipleChoice>
+
 ---
 
 ## Complementary User Entity Controls {/* #complementary-user-entity-controls */}
@@ -102,6 +119,23 @@ Service organizations design their systems assuming that each customer will perf
 - reviews and approves trade confirmations within two business days.
 
 If Kodiak Partners does not perform these controls, the control objectives in the report may not be achieved for Kodiak Partners, whatever the custodian does. The auditor cannot rely on those controls without more testing.
+
+<MultipleChoice>
+
+Kodiak Partners' investment custodian provides a SOC 1 Type 2 report covering Kodiak's full year, with no deviations. The report lists a complementary user entity control: each customer reconciles its investment records to the custodian's statements monthly. Kodiak's auditor, who had planned to rely on the custodian's controls, learns that Kodiak stopped performing the reconciliations in March, when its investment accountant left. What is the most likely effect?
+
+- None, because the service auditor found no deviations in the custodian's controls
+  > The service auditor tests the custodian's controls, not Kodiak's. The control objectives assume Kodiak's reconciliations, so a clean report is not enough when they are missing.
+- [o] The auditor cannot rely on the related controls as planned without more work
+  > The custodian's controls achieve their objectives only if Kodiak's complementary controls operate. Without the reconciliations, the auditor obtains more evidence, for example by confirming holdings with the custodian at year-end.
+- The auditor should obtain a Type 1 report covering the period after March
+  > A Type 1 report covers design at a point in time and provides no evidence of operation. The gap is at Kodiak, not at the custodian.
+- The service auditor must modify its opinion to reflect Kodiak's missing control
+  > The service auditor reports on the custodian's controls for all its customers. One customer's failure to perform its own controls does not change that report.
+
+A service organization designs its controls assuming its customers perform complementary user entity controls, and the system description lists them. The control objectives in a SOC 1 report may not be achieved for a user entity that does not perform them, however well the service organization's controls work. The user auditor determines whether the user entity has the controls and tests them if it plans to rely on the related controls at the service organization. When they are missing, it does more substantive work instead.
+
+</MultipleChoice>
 
 ---
 
@@ -161,3 +195,20 @@ The user auditor should **not refer** to the work of the service auditor in a re
 A user auditor never divides responsibility with a **service auditor**. Do not confuse this with a group audit, where the group auditor may decide to **make reference** to a **referred-to auditor**, another firm that audited a component and whose report the group auditor uses without supervising its work.
 
 :::
+
+<MultipleChoice>
+
+Polar Inc., a nonissuer, uses a service organization to process all of its sales, receivables, and cash receipts. The service organization has no SOC 1 report and will not let Polar's auditor perform procedures there, and Polar keeps no records of its own that would let the auditor test these accounts substantively. The auditor concludes that the possible effects are material and pervasive. Which opinion should the auditor express?
+
+- [o] A disclaimer of opinion
+  > When the auditor cannot obtain sufficient appropriate evidence and the possible effects are both material and pervasive, the auditor disclaims an opinion.
+- A qualified opinion
+  > A qualified opinion fits a scope limitation whose possible effects are material but not pervasive. Here they are pervasive.
+- An adverse opinion
+  > An adverse opinion is for misstatements that are material and pervasive. The auditor has not found misstatements; it cannot obtain evidence.
+- An unmodified opinion with an emphasis-of-matter paragraph
+  > An emphasis-of-matter paragraph draws attention to a matter properly presented in the financial statements. It cannot make up for evidence the auditor could not obtain.
+
+If the user auditor cannot obtain sufficient appropriate evidence about services that are significant to the user entity's financial statements, the result is a scope limitation. The opinion depends on how material and pervasive the possible effects are: a qualified opinion when they are material but not pervasive, and a disclaimer of opinion when they are also pervasive. Whatever the opinion, the user auditor does not divide responsibility with a service auditor.
+
+</MultipleChoice>

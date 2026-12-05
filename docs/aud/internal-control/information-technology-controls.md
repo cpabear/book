@@ -24,6 +24,23 @@ The kind of software matters. A **packaged** application bought from a vendor, w
 
 When an application or its infrastructure is run by an outside provider, such as a cloud-based accounting system, the provider is a service organization. The auditor's understanding then often relies on a SOC 1 report, covered in [SOC Reports](/aud/internal-control/soc-reports).
 
+<MultipleChoice>
+
+Kodiak Corp. runs its general ledger and payables on a packaged accounting application licensed from a software vendor. Kodiak cannot change the application's source code, but its controller can change settings such as approval limits and the tolerance for matching invoices to purchase orders. Which general IT controls will the auditor most likely focus on for this application?
+
+- Controls over changes to the application's program source code
+  > With a packaged application whose code the entity cannot change, the risk of unauthorized program changes is low, so controls over the code are not the focus.
+- Controls over the vendor's development of new versions
+  > The vendor's software development is outside Kodiak's IT environment. Kodiak's risks lie in who can use the application and how it is set up.
+- Backup and recovery controls for the server hardware
+  > Backup and recovery matter for availability, but they do not address the main risks in a packaged application: who has access and who can change its settings.
+- [o] Access controls and controls over configuration changes
+  > For packaged software, the auditor's work focuses on access and on how the entity configures the application. Changing a setting such as a matching tolerance changes how every transaction is processed.
+
+The kind of software affects which risks arising from IT matter. A packaged application whose source code the entity cannot modify carries little risk of unauthorized program changes, so the auditor focuses on logical access (who can use and administer it) and on configuration (who can change settings such as matching tolerances and approval limits, and how those changes are controlled). A custom or modifiable application calls for more attention to program change controls.
+
+</MultipleChoice>
+
 ---
 
 ## General IT Controls and Application Controls {/* #general-it-controls-and-application-controls */}
@@ -50,6 +67,23 @@ GITCs are organized around the three IT processes.
 Access controls restrict who can use systems and data and what they can do. **Logical access** controls protect software and data through user authentication (passwords, multi-factor authentication), role-based permissions, and restrictions on direct access to databases. **Physical access** controls protect the hardware through locked server rooms, badge readers, and cameras.
 
 Effective access management rests on a few principles: **least privilege** (users receive only the access their job requires), **segregation of incompatible access** (the same user cannot, for example, both create vendors and approve payments), careful control of **privileged** or administrator access, prompt **removal of access** when employees leave or change jobs, and **periodic reviews** in which managers confirm that each user's access is still appropriate.
+
+<MultipleChoice>
+
+Polar Inc.'s IT department disables a user's ERP account only when the user's manager submits a request. The auditor finds 14 active accounts belonging to people who left Polar during the year, including two former accounts payable clerks. Which control would best address this risk?
+
+- Requiring all users to change their ERP passwords every 90 days
+  > A former employee who still has an active account can change the password too. Password rotation does not remove access that should not exist.
+- [o] Using HR's termination records to trigger prompt removal of ERP access
+  > Prompt removal of access when employees leave is a basic access principle. Driving removal from HR's records means it no longer depends on a manager remembering to ask.
+- Restricting entry to the server room to IT staff with badge access
+  > Badge access is a physical control over the hardware. Former employees can reach the ERP from any device with their credentials, so logical access is the issue.
+- Requiring multi-factor authentication for system administrator accounts
+  > Stronger authentication for administrators does nothing about ordinary user accounts that should have been disabled.
+
+Access management rests on least privilege, segregation of incompatible access, control over privileged access, prompt removal of access when people leave or change jobs, and periodic access reviews. Polar's weakness is removal, which depends on managers remembering to ask. Driving removal from HR's termination records, backed by periodic reviews of user lists, closes the gap. Meanwhile, the auditor considers whether any former employee's account was used after the employee left.
+
+</MultipleChoice>
 
 ### Managing Program and Other Changes {/* #managing-program-and-other-changes */}
 
@@ -128,6 +162,23 @@ Manual controls depend on IT more often than they seem to. A manager who reviews
 
 **Example:** Honey Entertainment calculates its allowance for credit losses in a spreadsheet that one accountant maintains, using data exported from the ERP system. No one else reviews the formulas, and the file is not protected. The auditor treats the calculation as higher risk, tests the completeness of the exported data, and recalculates the allowance independently rather than relying on the spreadsheet.
 
+<MultipleChoice>
+
+Bear Co. calculates its warranty reserve in a spreadsheet that a staff accountant maintains on a shared drive, using claims data exported from the ERP. Which of the following controls would best address the risks that the spreadsheet creates?
+
+- Saving a copy of the spreadsheet at each month-end in a separate folder
+  > Keeping copies preserves past versions, but it neither prevents nor detects unauthorized or mistaken formula changes.
+- Having the staff accountant recheck the formulas each quarter
+  > A preparer reviewing his or her own work is not an independent check, and errors in logic the preparer built are the hardest for that person to see.
+- Giving every accountant edit access so errors can be fixed quickly
+  > Broad edit access increases the risk of unauthorized or untracked changes, one of the main risks of end-user computing.
+- [o] Locking formulas and having a second person review any change to them
+  > Protecting the formulas and requiring an independent review of changes brings the spreadsheet under the kind of access and change controls that IT applies to its systems.
+
+Spreadsheets and other end-user tools usually sit outside IT's access and change management controls, so formulas can be changed without review, anyone with access can edit them, and no one tracks who changed what. Effective controls apply the same discipline: restricted access, protected formulas, independent review of changes, and checks that the data imported from the ERP is complete. Without such controls, the auditor recalculates the reserve or tests the spreadsheet's logic and inputs itself.
+
+</MultipleChoice>
+
 ---
 
 ## Artificial Intelligence and Other Emerging Technologies {/* #artificial-intelligence-and-other-emerging-technologies */}
@@ -135,6 +186,23 @@ Manual controls depend on IT more often than they seem to. A manager who reviews
 The blueprint lists an entity's **adoption and use of technologies, including artificial intelligence**, among the factors that affect the risk of material misstatement. An entity might use AI to code vendor invoices to accounts, match customer payments to open invoices, flag unusual transactions, or help develop estimates. For the auditor, an AI tool is another IT application, and the same questions apply: What does it do in the financial reporting process? What could go wrong? Which controls address it?
 
 The risks have some distinctive features. Outputs depend on the **quality and completeness of the data** the tool uses. A model can be **changed or retrained** without the formal change management that applies to ordinary programs. Some outputs are **hard to explain**, and some are simply **wrong** while looking authoritative. And a model can carry **bias** from the data it learned from. The controls follow the general IT control pattern (restricted access to models and data, change management over models, and monitoring of performance), plus management review of the tool's outputs before they are recorded. When the auditor uses information generated by such a tool as evidence, the auditor evaluates its reliability, as discussed in [Reliability of Data and Information](/aud/audit-evidence-and-procedures/reliability-of-data-and-information).
+
+<MultipleChoice>
+
+Panda Industries uses an AI tool to code vendor invoices to general ledger accounts. Each month its data science team retrains the model on recent invoices and puts the new version into use the same day, outside the IT change management process. Which control would best address the risk that a retrained model starts miscoding invoices?
+
+- Encrypting the invoice data that the model reads and stores
+  > Encryption protects the confidentiality of data. It does nothing to show that a new version of the model codes invoices correctly.
+- Backing up the model and its training data to a second site nightly
+  > Backups let Panda recover a lost model, an IT operations control. They do not stop an inaccurate model from being put into use.
+- [o] Testing and approving each new model version before it is used
+  > A retrained model is a change to the program. Testing and approving it before it goes into use applies change management to the model, the control the retraining now skips.
+- Giving the data scientists direct access to the production system
+  > Direct access to production for the people who build the changes is the opposite of a control: it removes the separation between development and production.
+
+An AI tool is another IT application, and one of its distinctive risks is a model that can be changed or retrained without the formal change management that applies to other programs. The general IT control pattern still applies: restricted access to models and data, change management over models (testing and approval before use), and monitoring of performance, together with management review of the tool's outputs. A model that miscodes invoices would misstate the classification of expenses and assets.
+
+</MultipleChoice>
 
 ---
 

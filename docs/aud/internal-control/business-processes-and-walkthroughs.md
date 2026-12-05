@@ -26,6 +26,23 @@ A **business process** is the set of activities that turns an economic event int
 
 The controls inside these flows are what the blueprint calls **transaction-level controls**. SAS 145 calls them **information-processing controls**, also known as transaction controls: controls in IT applications or manual processes that directly address risks to the integrity of information, meaning its completeness, accuracy, and validity. Entity-level controls such as the tone at the top work differently, by making process controls more reliable (see [Understanding the Entity and Its Environment](../audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment.md#internal-control-and-the-it-environment)).
 
+<MultipleChoice>
+
+Under AU-C 315, as revised by SAS 145, which of the following is an information-processing control at Grizzly Inc.?
+
+- The CEO's quarterly message to all employees on the code of conduct
+  > This is part of the control environment, an entity-level control that makes process controls more reliable but does not act on the data of individual transactions.
+- The audit committee's oversight of the financial reporting process
+  > Board and audit committee oversight belongs to the control environment. It works indirectly, not on individual transactions.
+- Internal audit's annual evaluation of the purchasing process controls
+  > A periodic evaluation of whether controls work is a monitoring activity, not a control over the processing of transactions.
+- [o] An ERP edit check that rejects orders with no valid customer number
+  > Information-processing controls are controls in IT applications or manual processes that directly address risks to the completeness, accuracy, and validity of information. An edit check on each order is one.
+
+SAS 145 calls the transaction-level controls inside a business process information-processing controls: controls in IT applications or manual processes that directly address risks to the integrity of information, meaning its completeness, accuracy, and validity. Entity-level controls, such as the tone at the top, board oversight, and monitoring, work differently, by making the process controls more reliable.
+
+</MultipleChoice>
+
 ---
 
 ## Identifying Significant Processes and Data Flows {/* #identifying-significant-processes-and-data-flows */}
@@ -43,6 +60,23 @@ The auditor does not document every process the entity runs. The work starts fro
 | Every account and disclosure | Financial close and reporting | General ledger, journal entries, disclosure spreadsheets |
 
 When part of a process runs at a service organization, such as a payroll provider, the understanding includes the provider's controls and the user entity controls that complement them (see [SOC Reports](./soc-reports.md#complementary-user-entity-controls)).
+
+<MultipleChoice>
+
+Panda Industries outsources payroll to a service organization that maintains employee pay rates, calculates pay and withholdings, and issues payments. Payroll expense is a significant class of transactions for Panda. What should the auditor's understanding of the payroll process include?
+
+- Only Panda's own controls, because the provider's controls are outside Panda's system
+  > Controls at a service organization that processes the entity's transactions are part of the entity's system of internal control for the audit. The auditor cannot ignore them because they sit elsewhere.
+- Only the provider's controls, because Panda has outsourced the entire process
+  > The provider's controls usually assume that Panda performs complementary controls of its own, such as approving pay rate changes and reviewing payroll registers. Those belong in the understanding too.
+- [o] The provider's relevant controls and the Panda controls that complement them
+  > When part of a process runs at a service organization, the understanding includes the provider's controls and the user entity controls that complement them.
+- Only the provider's security controls described in its SOC 2 report
+  > A SOC 2 report addresses the Trust Services Criteria, not financial reporting. The auditor needs the controls over payroll transactions, usually from a SOC 1 report, plus Panda's complementary controls.
+
+The auditor starts from the significant classes of transactions and asks which process creates them and which systems handle the data. When part of that process runs at a service organization, the understanding covers the provider's relevant controls, usually through a SOC 1 report, and the complementary user entity controls the provider assumes Panda performs.
+
+</MultipleChoice>
 
 ### Direct and Indirect Data Flows {/* #direct-and-indirect-data-flows */}
 
@@ -68,6 +102,23 @@ A direct data flow carries data that becomes an amount in the financial statemen
 ### The Financial Close and Journal Entry Process {/* #the-financial-close-and-journal-entry-process */}
 
 One process is significant in every audit: **financial close and reporting**, which covers how transaction totals reach the general ledger, how journal entries are initiated, authorized, recorded, and processed, and how the statements and disclosures are prepared. Under AU-C 315, controls over journal entries are always among the controls the auditor must identify and evaluate, because management override usually works through entries made outside the normal flow (see [Limitations of Controls and Management Override](./limitations-of-controls-and-management-override.md#1-test-the-appropriateness-of-journal-entries-and-other-adjustments)). In an integrated audit, AS 2201 requires the auditor to evaluate the period-end financial reporting process, including its inputs and outputs, the IT involved, who participates, and the types of adjusting and consolidating entries.
+
+<MultipleChoice>
+
+The auditor of Ursa Security, a nonissuer, plans a substantive approach for every account and does not plan to test the operating effectiveness of any control. Under AU-C 315, which of the following controls must the auditor nonetheless identify and evaluate for design and implementation?
+
+- [o] Controls over journal entries, including nonstandard entries
+  > AU-C 315 always includes controls over journal entries among the controls the auditor identifies, because management override usually works through entries made outside the normal flow.
+- Controls over every relevant assertion for each significant account
+  > Evaluating and testing controls over every relevant assertion is the scope of an integrated audit under AS 2201. AU-C 315 requires the auditor to evaluate only the controls it identifies.
+- Controls over the safeguarding of the entity's physical assets
+  > Safeguarding controls matter when they affect the financial statements, but AU-C 315 does not single them out for evaluation on every audit.
+- None, because design and implementation matter only when relying on controls
+  > Evaluating the design and implementation of identified controls is required on every audit, whether or not the auditor plans to rely on them, because it informs the risk assessment.
+
+Under AU-C 315, the auditor identifies the controls that address risks of material misstatement at the assertion level: controls over significant risks, controls over journal entries (including nonstandard entries for nonrecurring or unusual transactions), controls whose operating effectiveness the auditor plans to test, and others it judges appropriate. It then evaluates their design and determines whether they are implemented. Controls over journal entries are on the list in every audit, even a fully substantive one, because management override usually works through them.
+
+</MultipleChoice>
 
 ---
 
@@ -100,6 +151,23 @@ flowchart TD
 
 Even this small chart raises the right questions. What happens to goods that arrive without a purchase order? Can the AP clerk who investigates an exception simply override the match? How are goods received but not yet invoiced accrued at month-end? A good flowchart is a list of questions for the walkthrough.
 
+<MultipleChoice>
+
+While reviewing the flowchart of Panda Industries' purchasing process before the walkthrough, the auditor notes that the decision "Invoice agrees to PO and receiving report?" has a "Yes" branch leading to the payables subledger but no "No" branch. What should the auditor most likely do next?
+
+- Conclude that the match is effectively designed, because matched invoices post correctly
+  > A chart that shows only what happens to matched invoices says nothing about the ones that fail. That is a gap to investigate, not evidence of good design.
+- Conclude that the match is a detective control rather than a preventive one
+  > The missing branch does not change the type of control. A match before posting is preventive; the open question is what happens to the exceptions.
+- [o] Ask in the walkthrough what happens to invoices that fail the match
+  > A decision with no "No" branch is the kind of gap a flowchart makes visible. A probing question shows whether failed invoices are investigated or can simply be posted and paid.
+- Replace the flowchart with a narrative of the purchasing process
+  > A narrative is harder to scan and would make the gap easier to miss. The flowchart has done its job by revealing it.
+
+A flowchart makes gaps visible: a document that goes nowhere, a decision with no "No" branch, or one person holding both the goods and the records of them. Each gap becomes a question for the walkthrough. Here the auditor needs to learn whether invoices that fail the match are routed for investigation or can be posted and paid anyway, which affects the occurrence and accuracy of purchases and payables.
+
+</MultipleChoice>
+
 ---
 
 ## Performing a Walkthrough {/* #performing-a-walkthrough */}
@@ -118,6 +186,23 @@ A **walkthrough** follows a transaction from origination through the entity's pr
 
 :::
 
+<MultipleChoice>
+
+Polar Inc. is an issuer, and its auditor is performing an integrated audit. Polar's internal audit department has prepared detailed walkthroughs of each significant process. How may the auditor meet AS 2201's requirement to understand the flow of transactions and identify the points at which a material misstatement could arise?
+
+- By relying on internal audit's walkthroughs after evaluating its competence and objectivity
+  > AS 2201 lets the auditor use the work of others in some tests of controls, but it requires the auditor to achieve these objectives personally or by supervising those who provide direct assistance.
+- [o] By performing the procedures itself or supervising those who provide direct assistance
+  > AS 2201 paragraph .35 requires the auditor to perform these procedures personally or to supervise the work of others, such as internal auditors, who provide direct assistance to the auditor.
+- By relying on management's documentation, since management is responsible for controls
+  > Management's responsibility for internal control does not shift the auditor's responsibility for understanding the flow of transactions. Management's documentation is a starting point, not evidence.
+- By obtaining the audit committee's approval to use internal audit's walkthroughs
+  > The audit committee cannot waive a requirement of the auditing standards.
+
+In an integrated audit, AS 2201 paragraph .34 requires the auditor to understand the flow of transactions for each relevant assertion, verify the points at which a material misstatement could arise, and identify the controls over them. Paragraph .35 requires the auditor to do this personally or to supervise others who provide direct assistance, so internal auditors may help only in that supervised role. Walkthroughs are frequently the most effective way to meet these objectives.
+
+</MultipleChoice>
+
 ### Steps and Probing Questions {/* #steps-and-probing-questions */}
 
 1. **Select a typical transaction** from the current year, such as one sale from the sales journal.
@@ -129,6 +214,23 @@ A **walkthrough** follows a transaction from origination through the entity's pr
 
 At each point where important processing occurs, the standards direct the auditor to ask personnel what the prescribed procedures and controls require. These **probing questions** turn a walkthrough from a tour into an evaluation of design: "What do you do if the documents do not match?" "What happens when the nightly interface fails?" "Who does this review when you are on vacation?" "Can anyone change this field after approval?" "What other kinds of orders come through here?" The answers show where a necessary control is missing or poorly designed, and they reveal transaction types that one sample transaction cannot show.
 
+<MultipleChoice>
+
+Kodiak Corp.'s ERP is set to hold any sales order that would take a customer's balance over its credit limit until the credit manager releases it. During the walkthrough, the credit manager describes this automated control. Which procedure would best corroborate her description?
+
+- [o] Having a clerk enter an order over a customer's limit to see whether it is held
+  > For an automated control, the auditor can reperform it in the walkthrough: try the transaction the control should stop and see whether the system stops it.
+- Asking the credit manager's assistant how the credit limit check works
+  > This is more inquiry. A second person's description does not corroborate the first.
+- Reading Kodiak's credit policy, which describes the credit limit check
+  > A policy shows how the control was designed, not that the system actually enforces it.
+- Agreeing a sample of customers' credit limits to the credit manager's written approvals
+  > This tests whether the limits in the customer master file were authorized, which is a different control. It does not show whether the ERP holds orders that exceed them.
+
+A walkthrough corroborates inquiry at each control point by inspecting evidence that the control was performed, observing it, or reperforming it. For an automated control, reperformance can mean entering a transaction the control should stop, such as an order over a credit limit, and seeing whether the system stops it. A policy and further inquiries show the design or what people believe, not that the system does what they say.
+
+</MultipleChoice>
+
 ### What a Walkthrough Can and Cannot Show {/* #what-a-walkthrough-can-and-cannot-show */}
 
 A walkthrough can confirm the auditor's understanding of the flow, show what could go wrong and where, and support conclusions that controls are effectively designed and implemented. It cannot, on its own, show that a control operated effectively throughout the period: seeing a manual review performed on October 8 says nothing about March. The two sets of standards draw that line a little differently.
@@ -138,6 +240,23 @@ A walkthrough can confirm the auditor's understanding of the flow, show what cou
 | Controls evaluated | The identified controls listed above, plus related general IT controls | Controls relevant to the audit; in an integrated audit, controls for each relevant assertion |
 | Walkthrough required? | No, but usually the practical way to go beyond inquiry | No in a financial statement audit; in an integrated audit the paragraph .34 objectives are required, and walkthroughs are the usual way to meet them |
 | Walkthrough as evidence of operating effectiveness | Only for an automated control, if the procedures meet the requirements of a test of controls and general IT controls provide for its consistent operation | Might be enough for a lower-risk control, depending on the procedures performed and their results |
+
+<MultipleChoice>
+
+In a walkthrough, an auditor observes a supervisor perform one month's review of vendor statement reconciliations, a lower-risk manual control, and performs no other procedures on it. Could the walkthrough by itself provide sufficient evidence of the control's operating effectiveness in a nonissuer audit under AICPA standards and in an integrated audit of an issuer under PCAOB standards, respectively?
+
+- No; no
+  > This is right for AICPA standards but too strict for the PCAOB's: AS 2201 allows that a walkthrough might be enough for a lower-risk control, depending on the procedures performed and their results.
+- [o] No; possibly
+  > Under AICPA standards, only an automated control backed by effective general IT controls can have its walkthrough serve as a test of operating effectiveness. Under PCAOB standards, a walkthrough might suffice for a lower-risk control.
+- Yes; no
+  > This reverses the two frameworks. AICPA standards allow it only for automated controls, while the PCAOB allows a walkthrough to be enough for some lower-risk controls.
+- Yes; possibly
+  > Under AICPA standards, seeing a manual control performed once says nothing about the other months. The auditor would test a sample of months.
+
+A walkthrough confirms the auditor's understanding and supports conclusions on design and implementation, but seeing a manual control performed once says little about the rest of the period. Under AU-C 315, design and implementation procedures can double as a test of operating effectiveness only for an automated control, when they meet the requirements of a test of controls and general IT controls provide for its consistent operation. AS 2201 allows that a walkthrough might provide sufficient evidence of operating effectiveness for a lower-risk control, depending on the procedures performed and their results.
+
+</MultipleChoice>
 
 ---
 
@@ -217,6 +336,23 @@ A **risk and control matrix (RCM)** pulls the work together. Each row links a WC
 
 Two habits make a matrix useful. Every relevant assertion should have at least one control mapped to it, or a note that none exists, which is itself a finding. And each control should be described as it actually operates, not as the policy manual says. Finding the difference is what the walkthrough is for.
 
+<MultipleChoice>
+
+While completing the risk and control matrix for Kodiak Corp.'s payroll process, the auditor finds that no control addresses the risk that wages earned but unpaid at month-end are not accrued. Accrued payroll is a significant account, and completeness is a relevant assertion. What should the auditor do?
+
+- Omit the row, because the matrix lists only the controls that exist
+  > Every relevant assertion should have a control mapped to it or a note that none exists. Leaving the row out would hide the gap.
+- Map the monthly payroll bank reconciliation to the assertion instead
+  > A bank reconciliation shows whether payments were recorded correctly, not whether unpaid wages were accrued. Mapping a control that does not address the risk misstates the design.
+- [o] Note that no control addresses it and evaluate the gap as a deficiency
+  > A missing necessary control is itself a finding: a deficiency in design. Control risk for the assertion stays at the maximum, and the auditor plans substantive procedures for it.
+- Assess control risk below the maximum, since other payroll controls work well
+  > Controls over other risks do not address the completeness of the accrual. With no control over it, control risk for that assertion is at the maximum.
+
+A risk and control matrix links each what-could-go-wrong and its assertion to the control that addresses it. Every relevant assertion should have at least one control mapped to it, or a note that none exists, and a missing necessary control is a deficiency in design. The auditor evaluates its severity, keeps control risk for the assertion at the maximum, and designs substantive procedures, such as recalculating the accrual from the first payroll after month-end.
+
+</MultipleChoice>
+
 ---
 
 ## Design and Implementation Versus Operating Effectiveness {/* #design-and-implementation-versus-operating-effectiveness */}
@@ -231,6 +367,23 @@ Two habits make a matrix useful. Every relevant assertion should have at least o
 | **What it supports** | The risk assessment and the design of further procedures; control risk stays at the maximum | Control risk below the maximum and less substantive work; the opinion on internal control in an integrated audit |
 
 Design and implementation come first. As AU-C 315 puts it, there is little point in assessing the implementation of a control that is not designed effectively, and no benefit in testing a control that is not designed or implemented effectively.
+
+<MultipleChoice>
+
+In September, the auditor of Panda Industries, a nonissuer, observes the controller review one month's bank reconciliation and concludes that the review is effectively designed and implemented. The auditor performs no other procedures on the review. How may the auditor use this conclusion?
+
+- To assess control risk for cash below the maximum for the year
+  > Assessing control risk below the maximum requires evidence that the control operated effectively throughout the period of reliance, which takes a test of controls across the period.
+- To reduce the substantive procedures on cash at year-end
+  > Reducing substantive work depends on relying on the control, which requires a test of its operating effectiveness, not only of its design and implementation.
+- To support the operating effectiveness of the review through December
+  > A manual control observed once in September says nothing about the other months. Rolling forward requires tests of the later period.
+- [o] To inform the risk assessment, with control risk at the maximum
+  > Design and implementation support the risk assessment and the design of further procedures. Without tests of operating effectiveness, control risk stays at the maximum.
+
+Design and implementation answer whether a control could prevent or detect a material misstatement and whether it is in use. They support the risk assessment and the design of further procedures, but not reliance: control risk stays at the maximum until the auditor tests operating effectiveness across the period of reliance. For a manual control such as a monthly review, that means testing a sample of months.
+
+</MultipleChoice>
 
 ---
 
@@ -249,6 +402,23 @@ A control is effectively designed if, operated as prescribed by people with the 
 7. **Follow-up.** Are exceptions investigated and resolved, with evidence that they were?
 
 A "no" to any of these is a **design deficiency**: a necessary control is missing, or an existing control would not meet its objective even if it operated exactly as designed.
+
+<MultipleChoice>
+
+Kodiak Corp.'s ERP blocks payment of any invoice that does not agree with a purchase order and a receiving report. Purchases of services, about 35% of Kodiak's purchases, have no receiving report, so the ERP is set to skip the match for them and pay them as soon as the AP clerk enters them. In the walkthrough, the auditor saw the match block a mismatched inventory invoice. What should the auditor conclude about the match?
+
+- Effectively designed, because it blocked the mismatched invoice in the walkthrough
+  > Seeing the match work on an inventory invoice shows that it is implemented for those invoices. It does not show that the design reaches every purchase.
+- [o] Not effectively designed, because it misses a significant class of purchases
+  > A control must cover every transaction type the risk affects. Even operating perfectly, the match leaves 35% of purchases paid with no check that the services were received or approved.
+- Effectively designed, but not implemented for purchases of services
+  > The ERP works exactly as configured for services: it skips them. The problem is the configuration, a gap in design, not a failure to use the control.
+- Not effectively designed, because automated controls need a manual review
+  > Automated controls can be effectively designed on their own. The weakness here is what the control leaves out.
+
+A control is effectively designed only if, operated as prescribed, it can prevent or detect a material misstatement in the assertion it addresses. One test of design is coverage: does the control reach every transaction type, location, and system the risk affects? A match that skips services leaves the occurrence and accuracy of a third of purchases unaddressed, so it is a design deficiency even though it works on the invoices it checks. The auditor would look for another control over service purchases, such as approval of each service invoice by the manager who ordered the service.
+
+</MultipleChoice>
 
 ### Has It Been Placed in Operation? {/* #has-it-been-placed-in-operation */}
 
@@ -276,6 +446,23 @@ AU-C 315 requires the auditor to determine whether each identified control has b
 AU-C 315 requires the auditor to document its evaluation of design and its determination of implementation for each identified control. A good conclusion names the control and the risk and assertion it addresses, states the procedures and documents examined, gives the result and the conclusion on design and on implementation, and says what it means for the audit plan. For control C4 in the Bear Co. case below:
 
 > C4. The ERP creates each invoice from a confirmed shipment, at shipped quantities and sales-order prices, dated with the ship date (occurrence, accuracy, cutoff). We inspected the invoicing configuration and agreed invoice INV-301562 to shipment SH-90417 and sales order SO-48213. Effectively designed and implemented. Automated; if the ERP general IT controls are tested and effective, this procedure also supports operating effectiveness for the year.
+
+<MultipleChoice>
+
+A senior's workpaper on one of Polar Inc.'s controls reads in full: "Bank reconciliation not prepared or differences not resolved (existence and completeness of cash). The controller reviews and signs the monthly bank reconciliations. Effectively designed and implemented." Which of the following is the workpaper most clearly missing?
+
+- [o] The procedures performed and the items examined
+  > Without the procedures and the specific reconciliation examined, an experienced auditor could not tell what was done or what supports the conclusion.
+- A conclusion on operating effectiveness throughout the year
+  > Design and implementation are separate from operating effectiveness. A conclusion on operation is needed only if the auditor tests the control to rely on it.
+- Management's written representation that the control operated
+  > A representation is not required for each control and would not support the conclusion. What is missing is the auditor's own evidence.
+- The names of all employees with access to the bank accounts
+  > Access to the accounts may matter when evaluating segregation of duties, but a list of names is not what the conclusion lacks.
+
+AU-C 315 requires the auditor to document its evaluation of design and its determination of implementation for each identified control, and AU-C 230 requires enough detail for an experienced auditor to understand the procedures, the evidence, and the conclusions. A good conclusion names the control and the risk and assertion it addresses, states the procedures performed and the documents examined (for example, the September reconciliation and the controller's dated signature), and gives the result and its effect on the audit plan.
+
+</MultipleChoice>
 
 ### When the Answer Is No {/* #when-the-answer-is-no */}
 
@@ -415,6 +602,23 @@ Before reading on, decide for each control whether it is effectively designed an
 **C6 and C7: reconciliation and journal entry approval.** Both are effectively designed and were seen operating on October items; C7 is one of the journal entry controls AU-C 315 requires the auditor to evaluate in every audit. Because both are manual and the team saw one month, reliance would require testing a sample of months and entries.
 
 **Severity and communication.** The deficiencies are evaluated alone and in combination, since C2 and C3 both affect the valuation of receivables and C3 also undermines C2. The final evaluation waits for the year-end results, but the facts already point well beyond minor deficiencies: C5 has let \$212,450 of revenue go unrecorded and could let a material amount through near year-end, and C3 leaves more than twice materiality in credits unapproved, with an opportunity for fraud. Significant deficiencies and material weaknesses are communicated in writing to those charged with governance ([Communicating Deficiencies](../completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies.md#communicating-deficiencies)). Were Bear Co. an issuer in an integrated audit, the team would also test operating effectiveness over all relevant assertions, and C2, C3, and C5 would count against the opinion on internal control unless fixed and tested before December 31.
+
+<MultipleChoice>
+
+Cub Entertainment's warehouse system sends each day's shipments to the ERP in a nightly interface, and the ERP invoices them and posts the invoices to the receivables subledger and the general ledger. In March, the interface failed on two nights, and those shipments were never invoiced. Which of the following controls would most likely detect the problem?
+
+- The monthly reconciliation of the receivables subledger to the general ledger
+  > An unbilled shipment is in neither the subledger nor the ledger, so the two still agree. The reconciliation cannot find a sale that was never recorded.
+- The controller's approval of manual journal entries to revenue before posting
+  > This control addresses entries that someone makes, not transactions that never reach the system.
+- The ERP's automatic matching of customer payments to open invoices
+  > Customers rarely pay invoices they never received, and payment matching works only on invoices that exist.
+- [o] A daily review of a report of shipments that have no matching invoice
+  > Comparing every shipment in the warehouse system with the ERP's invoices finds shipments lost in the interface, which addresses the completeness of revenue and receivables.
+
+A completeness risk needs a control that starts from the population that should have been recorded. A report of shipments with no matching invoice compares the warehouse system, where every shipment is recorded, with the ERP's invoices, so a failed interface shows up as unmatched shipments. Controls that work only on recorded data, such as a subledger-to-ledger reconciliation, cannot detect transactions that never reached the ledger, as the Bear Co. case shows with its unbilled shipments.
+
+</MultipleChoice>
 
 ---
 

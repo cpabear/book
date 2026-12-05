@@ -95,6 +95,23 @@ Additions typically arise when the auditor learns of a fact that existed at the 
 
 **Example:** Six months after the documentation completion date for Ursa Security's audit, the firm learns that a large receivable it confirmed was fictitious. The auditor adds a dated memorandum describing the discovery, the additional procedures performed, and the effect on the report. The original confirmation workpaper is not removed; it stays in the file alongside the new memo.
 
+<MultipleChoice>
+
+Eight months after the documentation completion date for the audit of Ursa Security, a nonissuer, the firm's internal inspection asks how the team concluded on the inventory obsolescence reserve. Before the report was dated, the senior and the engagement partner discussed the reserve and agreed that it was reasonable, but the file contains only the reserve schedule with the senior's sign-off. What should the firm do?
+
+- Replace the reserve workpaper with a revised one that describes the discussion
+  > Documentation may not be deleted or discarded before the end of the retention period. The original schedule stays in the file, and anything new is added alongside it.
+- [o] Add a memo on the discussion that shows when, by whom, and why it was added
+  > After the documentation completion date, additions are allowed if they show when they were made, who made and reviewed them, and the specific reasons for them.
+- Leave the file as it is, because nothing may be added after that date
+  > The file is locked against deletions, not additions. AU-C 230 permits additions after the documentation completion date if they are properly identified.
+- Add a memo on the discussion, dated as of the original report release date
+  > Backdating the memo would misrepresent when it was written. An addition must show the date it was actually made.
+
+After the documentation completion date, AU-C 230 forbids deleting or discarding documentation before the end of the retention period, but it permits additions. Each addition must show when it was made, who made and reviewed it, and the specific reasons for it, and the original documentation stays in the file. Here the work was done but not clearly documented, so a dated memo describing the discussion and its conclusion is the appropriate response.
+
+</MultipleChoice>
+
 ---
 
 ## PCAOB Requirements Beyond AU-C 230 {/* #pcaob-requirements-beyond-au-c-230 */}
@@ -107,6 +124,23 @@ The two standards share the experienced auditor test and most of the content req
 - **Work of other auditors.** The office issuing the report must obtain and retain specified documentation of work performed by other auditors, or have access to it.
 
 **Example:** In Polar Inc.'s audit, the team tests journal entries for management override. The file lists each entry tested by entry number, date, and amount, along with the selection criteria and results. A note saying only "tested a sample of journal entries; no exceptions" would not meet either standard, because another auditor could not identify what was tested.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Polar Inc., an issuer, and Panda Industries, a nonissuer. Which of the following documentation requirements applies to the Polar Inc. audit but not to the Panda Industries audit?
+
+- Recording the identifying characteristics of the specific items tested
+  > Both AU-C 230 and AS 1215 require the file to identify the items tested, so that another auditor could find them.
+- Recording who reviewed the work and the date of the review
+  > Both standards require the file to show who performed the work and who reviewed it, and when.
+- [o] Listing significant findings in an engagement completion document
+  > AS 1215 requires an engagement completion document that identifies all significant findings or issues, cross-referenced to the supporting workpapers. AU-C 230 has no such requirement.
+- Recording how information inconsistent with a final conclusion was addressed
+  > Both standards require the auditor to document information that is inconsistent with its final conclusion on a significant matter and how the inconsistency was addressed.
+
+AU-C 230 and AS 1215 share the experienced auditor test and most of the content requirements: the identifying characteristics of the items tested, who performed and reviewed the work and when, and how information inconsistent with a final conclusion on a significant matter was addressed. The PCAOB adds an engagement completion document that identifies all significant findings or issues, a 14-day documentation completion date and 7-year retention, a presumption that undocumented work was not performed, and requirements for documenting the work of other auditors.
+
+</MultipleChoice>
 
 ---
 

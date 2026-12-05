@@ -65,6 +65,23 @@ Section 201 of SOX, implemented by the SEC's rules, prohibits a registered firm 
 
 Services not on the list, most notably **tax compliance and tax planning**, remain permitted if the audit committee preapproves them and they do not fall within the PCAOB's specific tax prohibitions described below. A related SEC rule keeps partners from pushing those services: the firm is not independent if any audit partner earns or receives compensation based on selling services other than audit, review, or attest services to the audit client.
 
+<MultipleChoice>
+
+Polar Inc. is an issuer. Its audit committee is willing to preapprove any service that the independence rules allow. Which of the following services may Polar's auditor provide?
+
+- Designing and implementing Polar's new general ledger system
+  > Financial information systems design and implementation is a prohibited service: the auditor would later evaluate a system it built.
+- [o] Preparing Polar's federal and state corporate income tax returns
+  > Tax compliance is not a prohibited service. With audit committee preapproval, and outside the PCAOB's specific tax restrictions, the auditor may provide it.
+- Valuing the intangible assets Polar acquired in a business combination
+  > Appraisal and valuation services are prohibited, because the auditor would audit its own valuations.
+- Performing Polar's internal audit function under an outsourcing contract
+  > Internal audit outsourcing is prohibited for an issuer audit client, whatever safeguards are applied.
+
+SOX Section 201 and the SEC's rules prohibit nine categories of nonaudit services for issuer audit clients, including financial information systems design and implementation, appraisal or valuation services, and internal audit outsourcing. No safeguard cures them, and audit committee approval cannot permit them. Tax compliance is not on the list, so the auditor may prepare the company's tax returns once the audit committee preapproves the service after the communications that PCAOB Rule 3524 requires.
+
+</MultipleChoice>
+
 ---
 
 ## The Audit Committee's Role {/* #the-audit-committees-role */}
@@ -76,6 +93,23 @@ The audit committee must **preapprove** every audit service and every permitted 
 The PCAOB adds communication rules of its own. Before the audit committee preapproves a tax service, the firm must describe the scope of the service and its fee structure in writing, discuss with the committee how the service could affect independence, and document that discussion (Rule 3524). Rule 3525 requires the same written description, discussion, and documentation before the committee preapproves a nonaudit service related to internal control over financial reporting. And before accepting an initial engagement, and at least annually afterward, the firm must describe in writing all relationships between the firm (or its affiliates) and the company or people in financial reporting oversight roles there that may reasonably be thought to bear on independence, discuss their potential effects with the audit committee, and document the discussion. The annual communication also affirms in writing that the firm is independent (Rule 3526).
 
 **Example:** At the start of each year, Grizzly Industries' audit committee preapproves a list of permitted tax compliance services and estimated fees. In July, the audit firm proposes a new advisory project. Because it is not covered by the existing preapproval, the firm must obtain the committee's specific approval before starting the work.
+
+<MultipleChoice>
+
+Grizzly Industries is an issuer. Its audit committee meets quarterly, and between meetings its auditor sometimes proposes small permitted nonaudit services. To whom may the audit committee delegate the authority to preapprove those services?
+
+- [o] One or more of the audit committee's own members
+  > The audit committee may delegate preapproval to one or more of its own members, who present their decisions to the full committee.
+- The chief financial officer, with a report to the committee
+  > Preapproval may never be delegated to management, even with a later report. SOX puts the audit committee, not management, in charge of the auditor relationship.
+- The head of internal audit, who reports to the committee
+  > The head of internal audit is part of management, even with a reporting line to the committee, so the committee cannot delegate preapproval to that person.
+- The audit firm's lead engagement partner
+  > Letting the auditor approve its own services would defeat the purpose of preapproval, which is the audit committee's oversight of the auditor.
+
+The audit committee must preapprove every audit service and every permitted nonaudit service, either engagement by engagement or through detailed preapproval policies. It may delegate that authority to one or more of its own members, who present their decisions to the full committee, but it may never delegate it to management.
+
+</MultipleChoice>
 
 ---
 
@@ -119,6 +153,23 @@ The SEC's rotation rules pair 5 and 5 for the lead engagement partner and the en
 When a member of the audit engagement team leaves the firm to join an issuer audit client in a **financial reporting oversight role** (such as CEO, CFO, controller, chief accounting officer, or any role with influence over the financial statements), the firm's independence is impaired unless the individual did not participate in the audit during the **one-year period** before the audit procedures began for the fiscal period that includes the date the individual was hired. Team members who provided 10 or fewer hours of audit, review, or attest services during that year are excluded, except the lead partner and the concurring (engagement quality review) partner, who are covered no matter how few hours they worked.
 
 **Example:** A senior manager on the Polar Inc. audit accepts a job as Polar Inc.'s controller. If she worked on the Polar Inc. audit during the year before the current audit began, the firm is not independent. Polar Inc. would have to engage a different firm or wait until the cooling-off period has passed. The AICPA, by contrast, has no fixed waiting period; it looks at the amounts owed to the former employee, her continuing ties to the firm, and the familiarity threat.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Kodiak Partners, an issuer. This year four people from the firm accept jobs at Kodiak. Unless stated otherwise, each worked on Kodiak's audit during the one-year period before the audit procedures began for the period that includes the hiring date. Which hire impairs the firm's independence?
+
+- A staff auditor who worked 8 hours on the audit, hired as Kodiak's controller
+  > Team members who provided 10 or fewer hours of audit, review, or attest services during the one-year period are excluded from the cooling-off rule, unless they were the lead or concurring partner.
+- A senior who worked 300 hours on the audit, hired as Kodiak's plant manager
+  > The rule covers only people hired into a financial reporting oversight role. A plant manager has no responsibility for or influence over the financial statements.
+- A manager whose last work on the audit was three years ago, hired as Kodiak's CFO
+  > The cooling-off period is one year: the person must not have participated in the audit during the year before the current audit procedures began. Three years have passed.
+- [o] The concurring partner, who worked 6 hours on the audit, hired as Kodiak's CFO
+  > The 10-hour exclusion does not apply to the lead partner or the concurring partner, who are covered however few hours they worked, and a CFO holds a financial reporting oversight role.
+
+When a member of the audit engagement team joins an issuer audit client in a financial reporting oversight role, such as CFO or controller, the firm is not independent unless the person did not participate in the audit during the one-year period before audit procedures began for the period that includes the hiring date. People who provided 10 or fewer hours of audit, review, or attest services in that period are excluded, but the lead partner and the concurring partner are not. Only the concurring partner's hire impairs independence.
+
+</MultipleChoice>
 
 ---
 
@@ -164,6 +215,23 @@ Auditors who perform audits or attestation engagements under **Government Auditi
 GAGAS uses a conceptual framework much like the AICPA's: identify threats, evaluate their significance, and apply safeguards, declining or ending the engagement if threats cannot be reduced to an acceptable level. Its stricter features concern **nonaudit services**. Before providing one to an audited entity, the auditor must determine that management will assume all management responsibilities and has designated an individual with suitable skill, knowledge, or experience to oversee the service, and the auditor documents that conclusion. Some services, such as assuming management responsibilities, impair independence regardless of safeguards. Others create significant threats that must be documented and addressed with safeguards; for example, GAGAS treats preparing an entity's financial statements in their entirety from its trial balance as a significant threat.
 
 The current edition of GAGAS is the 2024 revision, effective for financial audits, attestation engagements, and reviews of financial statements for periods beginning on or after December 15, 2025. Its main changes were to quality management; the independence framework described here carries forward. The [Governmental Auditing](/aud/attestation-and-review-engagements/governmental-auditing) chapter covers GAGAS engagements in more detail.
+
+<MultipleChoice>
+
+Bear City's auditor, who audits the city under Government Auditing Standards, is asked to prepare the city's financial statements in their entirety from the trial balance. The auditor concludes that safeguards can reduce the threats the service creates to an acceptable level. Before providing the service, which of the following must the auditor determine and document?
+
+- That the fee is no more than 5% of the fees the city pays the auditor
+  > The 5% figure comes from the SEC's de minimis exception to audit committee preapproval for issuers. GAGAS sets no fee test for nonaudit services.
+- That the city's audit committee has preapproved the service in writing
+  > Audit committee preapproval of every service is an SEC requirement for issuers. GAGAS instead looks to management's oversight of the service.
+- [o] That a city official with suitable skill or knowledge will oversee it
+  > GAGAS requires the auditor to determine that management will assume all management responsibilities and has designated an individual with suitable skill, knowledge, or experience to oversee the service, and to document it.
+- That the service is not one that GAGAS treats as a significant threat
+  > Preparing financial statements in their entirety is a significant threat under GAGAS, but that does not bar the service. The auditor documents the threat and the safeguards applied.
+
+GAGAS uses a conceptual framework for independence and adds specific requirements for nonaudit services. Before agreeing to provide one, the auditor must determine that the audited entity's management will assume all management responsibilities and has designated an individual with suitable skill, knowledge, or experience to oversee the service, and must document that determination. Because preparing financial statements in their entirety from the trial balance is a significant threat, the auditor also documents the threat and the safeguards that reduce it.
+
+</MultipleChoice>
 
 ---
 
