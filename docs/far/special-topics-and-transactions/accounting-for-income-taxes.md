@@ -45,6 +45,23 @@ The two kinds of differences are treated very differently, so the first job in a
 | Inventory costs capitalized for tax but expensed for books (uniform capitalization rules) | Book expense now, tax deduction when the inventory is sold | **DTA** |
 | Inventory obsolescence reserve | Book write-down now, tax deduction when the goods are sold or scrapped | **DTA** |
 
+<MultipleChoice>
+
+Which of the following, arising in the current year, creates a deferred tax asset for Panda Industries?
+
+- Depreciation that is larger on the tax return than in the books
+  > Deducting more for tax now means smaller deductions, and more taxable income, when the difference reverses. That is a future taxable amount, which creates a deferred tax liability.
+- Interest earned on municipal bonds held as an investment
+  > Municipal bond interest is never taxable, so it is a permanent difference. It changes the effective tax rate but creates no deferred taxes.
+- Gross profit on an installment sale, taxed as the cash is collected
+  > The profit is book income now and taxable income later, so it is a future taxable amount, which creates a deferred tax liability.
+- [o] Rent collected in advance, taxed when it is received
+  > The rent is taxed now but becomes book income later, when it is earned. In those later years Panda's taxable income will be lower than its book income, a future deductible amount, which creates a deferred tax asset.
+
+Classify a temporary difference by what it will do when it reverses. A difference that will increase future taxable income creates a deferred tax liability; one that will decrease it creates a deferred tax asset. Unearned rent is taxed before it is recognized in the books, so when Panda earns it, it will be book income that is not taxed again, and Panda records a deferred tax asset now. Municipal bond interest never reverses, so it creates neither.
+
+</MultipleChoice>
+
 ---
 
 ## Computing Tax Expense {/* #computing-tax-expense */}
@@ -182,6 +199,31 @@ Dr. Income tax expense[x]      20,000
 
 The DTA is presented net: \$60,000 - \$20,000 = \$40,000. The allowance is reassessed every period. If the evidence later improves, the allowance is reduced, and the reduction lowers income tax expense.
 
+<MultipleChoice>
+
+At December 31, Year 1, Grizzly Inc. had a deferred tax asset of \$60,000 and no valuation allowance. At December 31, Year 2, its deferred tax asset is \$100,000, and it has no deferred tax liabilities. Grizzly expects \$30,000 of the deferred tax asset, which relates to a capital loss carryforward, to expire unused, and it is more likely than not that the rest will be realized. Grizzly's current income tax expense for Year 2 is \$50,000. What amount should Grizzly report as total income tax expense for Year 2?
+
+- \$10,000
+  > This records the \$40,000 increase in the deferred tax asset but no valuation allowance. The \$30,000 that is more likely than not to go unused must be reduced by an allowance, which increases tax expense.
+- [o] \$40,000
+  > Current tax of \$50,000, less the \$40,000 deferred tax benefit from the larger deferred tax asset, plus \$30,000 for the new valuation allowance.
+- \$50,000
+  > This is current tax expense alone. Total income tax expense also includes the deferred tax benefit from the larger asset and the expense from the new valuation allowance.
+- \$80,000
+  > This adds the valuation allowance to current tax but leaves out the \$40,000 increase in the deferred tax asset, which reduces tax expense.
+
+Total income tax expense is current tax expense plus the change in net deferred taxes. The deferred tax asset rose by \$40,000, a deferred tax benefit. The \$30,000 that Grizzly expects to expire unused fails the more-likely-than-not test, so Grizzly records a valuation allowance for it, which adds \$30,000 of expense. Total expense is \$50,000 - \$40,000 + \$30,000 = \$40,000, and the deferred tax asset is reported at \$70,000, net of the allowance.
+
+```journal
+Dec 31, Year 2
+Dr. Income tax expense[x] 40,000
+Dr. Deferred tax asset[a] 40,000
+    Cr. Income taxes payable[l] 50,000
+    Cr. Valuation allowance[ca] 30,000
+```
+
+</MultipleChoice>
+
 ---
 
 ## Enacted Tax Rate Changes {/* #enacted-tax-rate-changes */}
@@ -202,6 +244,23 @@ $$
 Dr. Deferred tax liability[l]  28,000
     Cr. Income tax expense[x]          28,000
 ```
+
+<MultipleChoice>
+
+At December 31, Year 1, Bear Co. had a cumulative taxable temporary difference of \$60,000 from depreciation and a deferred tax liability of \$12,000, measured at the enacted rate of 20%. During Year 2, a law is enacted that raises the tax rate to 25% for Year 3 and later years; the rate for Year 2 stays at 20%. At December 31, Year 2, the cumulative difference is \$90,000, all of which will reverse in Year 3 or later. Bear's taxable income for Year 2 is \$400,000. What amount should Bear report as deferred income tax expense for Year 2?
+
+- \$6,000
+  > This measures the year-end liability at the old 20% rate (\$90,000 × 20% = \$18,000). Deferred taxes use the enacted rate for the years the difference reverses, 25%.
+- \$7,500
+  > This taxes only the \$30,000 of new difference at 25% and leaves the opening liability at 20%. When a new rate is enacted, the whole balance is remeasured, and the \$3,000 effect is part of Year 2 deferred tax expense.
+- [o] \$10,500
+  > The year-end liability is \$22,500 (\$90,000 × 25%), up from \$12,000, so deferred tax expense is \$10,500, including \$3,000 from remeasuring the opening balance at the new rate.
+- \$22,500
+  > This is the deferred tax liability at year-end. Deferred tax expense is the change in the liability during the year.
+
+Deferred tax expense is the change in the deferred tax balances. At year-end, the liability is the cumulative temporary difference times the enacted rate for the years it reverses: \$90,000 × 25% = \$22,500. It was \$12,000 at the start of the year, so deferred tax expense is \$10,500. Of that, \$7,500 comes from the new \$30,000 of difference and \$3,000 from applying the higher rate to the \$60,000 that existed when the law was enacted; the whole effect of an enacted rate change goes to income tax expense in the period of enactment. Taxable income affects only current tax expense (\$400,000 × 20% = \$80,000).
+
+</MultipleChoice>
 
 ---
 
@@ -252,6 +311,37 @@ Dr. Income tax expense[x]       6,000
 ```
 
 If the position had failed step 1, Polar would recognize no benefit at all and the liability would be the full \$21,000. Both steps use the information available at the balance sheet date. A settlement with the tax authority or other new information that arrives after year-end, even before the statements are issued, is recorded in the period it occurs, not in the year-end statements (see [Subsequent Events](./subsequent-events.md)). Interest and penalties on unrecognized tax benefits are accrued. The company elects, as a policy applied consistently, whether to classify them as income tax expense or as interest and other expense.
+
+<MultipleChoice>
+
+On its Year 1 tax return, Polar Co. takes a deduction that reduces its income taxes by \$50,000. Polar concludes that the position is more likely than not to be sustained on examination, based on its technical merits, and estimates these possible outcomes on settlement:
+
+| Tax benefit realized | Probability |
+|---:|---:|
+| \$50,000 | 45% |
+| 30,000 | 15% |
+| 0 | 40% |
+
+What amount should Polar report as a liability for unrecognized tax benefits at December 31, Year 1?
+
+- [o] \$20,000
+  > Polar recognizes \$30,000, the largest benefit with a cumulative probability above 50% (45% + 15% = 60%), so the other \$20,000 it claimed is a liability.
+- \$23,000
+  > This measures the benefit at its probability-weighted expected value of \$27,000. The measurement step uses the largest amount with a cumulative probability of more than 50%, not an average.
+- \$30,000
+  > This is the benefit Polar recognizes, not the part it does not. The liability is the \$50,000 claimed on the return less the \$30,000 recognized.
+- \$50,000
+  > This recognizes no benefit, which would be right only if the position failed the more-likely-than-not recognition test. Polar concluded that it passes.
+
+The position passes step 1, so Polar measures the benefit in step 2: the largest amount with a cumulative probability of more than 50% of being realized. The probability of realizing at least \$50,000 is 45%, and of realizing at least \$30,000 is 60%, so Polar recognizes \$30,000. It claimed \$50,000 on its return, so it records a \$20,000 liability for unrecognized tax benefits:
+
+```journal
+Dec 31, Year 1
+Dr. Income tax expense[x] 20,000
+    Cr. Liability for unrecognized tax benefits[l] 20,000
+```
+
+</MultipleChoice>
 
 ---
 

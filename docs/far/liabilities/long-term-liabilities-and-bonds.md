@@ -297,6 +297,31 @@ Dr. Interest payable[l]        50,000
 
 Creditors no longer apply separate TDR accounting. ASU 2022-02 eliminated the creditor TDR recognition and measurement guidance for entities that apply the current expected credit loss (CECL) model in ASC 326. A creditor now accounts for the change under the general loan modification guidance and measures credit losses under CECL. The rules above are for the **debtor**.
 
+<MultipleChoice>
+
+At December 31, Year 1, Grizzly Inc. owes its bank an \$800,000 note plus \$80,000 of accrued interest. Because Grizzly is in financial difficulty, the bank agrees on that date to forgive the accrued interest, reduce the principal to \$600,000, and lower the interest rate to 6%, payable each December 31, for the remaining three years. The current market rate for similar loans is 10%. What amount should Grizzly report as a gain on restructuring for Year 1?
+
+- \$92,000
+  > This compares the \$708,000 of future payments with the \$800,000 principal alone. The carrying amount of the debt also includes the \$80,000 of accrued interest.
+- [o] \$172,000
+  > The \$880,000 carrying amount, including accrued interest, exceeds the \$708,000 of total future payments (\$600,000 of principal plus three payments of \$36,000) by \$172,000.
+- \$200,000
+  > This is only the reduction in principal. The gain compares the whole carrying amount, including the forgiven interest, with all the payments still due, including interest.
+- \$280,000
+  > This compares the carrying amount with the new \$600,000 principal and leaves out the \$108,000 of interest still to be paid, which is part of the future cash payments.
+
+In a troubled debt restructuring by modification of terms, Grizzly compares the total undiscounted future cash payments under the new terms with the carrying amount of the debt. The future payments are \$600,000 + 3 × \$36,000 = \$708,000, less than the \$880,000 carrying amount, so Grizzly recognizes a \$172,000 gain and carries the restructured debt at \$708,000. Each later payment reduces that liability, so Grizzly recognizes no interest expense for the rest of the term. The 10% market rate is not used, because the test uses undiscounted payments.
+
+```journal
+Dec 31, Year 1
+Dr. Notes payable[l] 800,000
+Dr. Interest payable[l] 80,000
+    Cr. Restructured note payable[l] 708,000
+    Cr. Gain on restructuring[g] 172,000
+```
+
+</MultipleChoice>
+
 ### Modification or Extinguishment {/* #modification-or-extinguishment */}
 
 If the change is not a TDR, ASC 470-50 asks whether the new terms are **substantially different** from the old ones. They are if the present value of the cash flows under the new terms differs by **at least 10%** from the present value of the remaining cash flows under the original terms, with both discounted at the **original effective interest rate**.
@@ -335,6 +360,32 @@ Dr. Loss on extinguishment[lo]  4,800
 ```
 
 The gain or loss is reported in **income from continuing operations**. The extraordinary item classification no longer exists.
+
+<MultipleChoice>
+
+On July 1, Year 3, immediately after paying semiannual interest, Polar Co. called all \$500,000 face amount of its outstanding bonds at 101. On that date, the unamortized discount on the bonds was \$12,000, the unamortized debt issue costs were \$3,000, and the bonds were trading at 99. What amount should Polar report as a loss on extinguishment of debt for Year 3?
+
+- \$5,000
+  > This compares the call price with face value. The loss is measured against the net carrying amount, which is below face by the unamortized discount and issue costs.
+- \$8,000
+  > This deducts the issue costs but not the \$12,000 unamortized discount in computing the net carrying amount.
+- \$17,000
+  > This deducts the discount but not the \$3,000 of unamortized issue costs, which are presented as a direct deduction from the debt, like a discount.
+- [o] \$20,000
+  > The reacquisition price of \$505,000 exceeds the net carrying amount of \$485,000 (\$500,000 - \$12,000 - \$3,000) by \$20,000.
+
+The reacquisition price is \$500,000 × 101% = \$505,000. The net carrying amount is face value less the unamortized discount and debt issue costs: \$500,000 - \$12,000 - \$3,000 = \$485,000. The \$20,000 difference is a loss, reported in income from continuing operations. The market price of 99 is not used, because Polar paid the call price.
+
+```journal
+Jul 1, Year 3
+Dr. Bonds payable[l] 500,000
+Dr. Loss on extinguishment[lo] 20,000
+    Cr. Discount on bonds payable[cl] 12,000
+    Cr. Debt issue costs[cl] 3,000
+    Cr. Cash[a] 505,000
+```
+
+</MultipleChoice>
 
 ---
 

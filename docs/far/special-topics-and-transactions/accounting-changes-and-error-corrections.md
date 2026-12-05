@@ -74,6 +74,23 @@ A change **to** LIFO from another method is not applied retrospectively, because
 
 **Indirect effects** of a change in principle, such as a change in profit-sharing or royalty payments based on reported income, are recognized in the period of change. They are **not** included in the retrospective restatement.
 
+<MultipleChoice>
+
+During Year 2, Panda Industries made each of the following changes. Which should Panda apply retrospectively?
+
+- A change from double-declining-balance to straight-line depreciation
+  > A change in depreciation method is a change in estimate effected by a change in principle, so it is applied prospectively to the remaining book value.
+- A change in the estimated useful life of its delivery trucks
+  > A revised estimate reflects new information, not an error, so it is applied prospectively, in the current and future periods.
+- A change from FIFO to LIFO for its inventory
+  > A change to LIFO is the exception to retrospective application: earlier LIFO layers usually cannot be reconstructed, so the beginning inventory of the year of change becomes the first LIFO layer.
+- [o] A change from LIFO to FIFO for its inventory
+  > A change from LIFO to another method is an ordinary change in accounting principle, applied retrospectively: the periods presented are restated, and the cumulative effect on earlier years adjusts beginning retained earnings.
+
+Changes in accounting principle are applied retrospectively, as if the new principle had always been used, so that all periods presented are comparable. Changes in estimate, including a change in depreciation method, are applied prospectively. A change to LIFO is the one exception among these inventory changes: it starts from the beginning inventory of the year of change. A change away from LIFO has no such problem, because FIFO costs for earlier years can be determined, so it follows the general rule.
+
+</MultipleChoice>
+
 ---
 
 ## Changes in Reporting Entity {/* #changes-in-reporting-entity */}
@@ -127,6 +144,34 @@ Dr. Inventory[a] 10,000
 ```
 
 If Polar discovers the error after the Year 2 books are closed, no entry is needed, because retained earnings has already corrected itself. The Year 1 and Year 2 statements are still restated if they are presented for comparison. Other common counterbalancing errors are failures to record accrued expenses, accrued revenue, and prepaid items. Errors such as unrecorded depreciation are **non-counterbalancing**: they do not reverse until the asset is disposed of, so they always require a correcting entry.
+
+<MultipleChoice>
+
+In Year 3, before closing its books for the year, Polar Co. discovers two errors. It did not record \$50,000 of depreciation expense on equipment in Year 1, although its Year 1 tax return deducted the depreciation correctly. It also overstated its ending inventory at December 31, Year 2, by \$20,000, in both its books and its tax return. The tax rate is 25% in all years, and Polar presents single-year financial statements. By what amount should Polar reduce its retained earnings at January 1, Year 3, to correct the errors?
+
+- \$22,500
+  > This treats the inventory error as an understatement and adds its \$15,000 after-tax effect back. Overstated ending inventory understates cost of goods sold, so it overstated Year 2 income.
+- \$37,500
+  > This corrects only the depreciation, as if the inventory error had already reversed. It counterbalances only at the end of Year 3, so at January 1, Year 3, retained earnings is still overstated.
+- [o] \$52,500
+  > The after-tax effects of the missing depreciation (\$50,000 × 75% = \$37,500) and of the overstated Year 2 inventory (\$20,000 × 75% = \$15,000) both overstate retained earnings at January 1, Year 3.
+- \$70,000
+  > This corrects the two errors before tax. A prior period adjustment is reported net of its tax effect.
+
+Both errors overstated income in earlier years, so retained earnings at January 1, Year 3, is too high. The missing Year 1 depreciation will not reverse until the equipment is disposed of. The overstated Year 2 ending inventory is also Year 3's beginning inventory, so it has not yet counterbalanced: that would happen only when the Year 3 books are closed. Polar reduces opening retained earnings by the after-tax total, \$37,500 + \$15,000 = \$52,500:
+
+```journal
+Jan 1, Year 3
+Dr. Retained earnings[e] 52,500
+Dr. Deferred tax liability[l] 12,500
+Dr. Income tax refund receivable[a] 5,000
+    Cr. Accumulated depreciation[ca] 50,000
+    Cr. Inventory[a] 20,000
+```
+
+The \$12,500 corrects the deferred tax liability that the missing book depreciation overstated, and the \$5,000 is the tax Polar overpaid on the overstated Year 2 income, which it recovers by amending its Year 2 return.
+
+</MultipleChoice>
 
 ### Correcting Entries {/* #correcting-entries */}
 

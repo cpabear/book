@@ -84,6 +84,32 @@ Dr. Bear, Capital[e] 50,000
 
 Bear's ending capital is \$224,000: beginning capital of \$200,000, plus the \$74,000 share of income, less \$50,000 of drawings.
 
+<MultipleChoice>
+
+Bear and Polar are partners in Kodiak Partners. Their agreement provides salary allowances of \$30,000 to Bear and \$20,000 to Polar, interest of 10% on beginning capital balances of \$100,000 for Bear and \$60,000 for Polar, and any remainder shared 60% to Bear and 40% to Polar. Kodiak's net income for Year 1 is \$50,000. During Year 1, Bear withdrew \$35,000 and Polar withdrew \$15,000. What amount of Year 1 net income should be allocated to Polar?
+
+- [o] \$19,600
+  > Polar's \$20,000 salary and \$6,000 of interest, less 40% of the \$16,000 by which the allowances exceed net income (\$6,400).
+- \$20,000
+  > This splits net income in the 60:40 residual ratio alone. The residual ratio applies only to what is left after the salary and interest allowances.
+- \$25,000
+  > This splits net income equally, the rule when the agreement is silent. Kodiak's agreement sets out how profits are divided.
+- \$26,000
+  > This gives Polar its full salary and interest allowances but ignores the shortfall. The allowances total \$66,000, more than net income, so the \$16,000 difference is allocated as a loss in the residual ratio.
+
+The allowances are allocated in full even when net income does not cover them, and the shortfall is shared in the residual ratio:
+
+| Step | Bear | Polar | Total |
+|---|---:|---:|---:|
+| Salary allowances | \$30,000 | \$20,000 | \$50,000 |
+| Interest (10% of beginning capital) | 10,000 | 6,000 | 16,000 |
+| Remainder (\$50,000 - \$66,000), 60:40 | (9,600) | (6,400) | (16,000) |
+| Share of net income | \$30,400 | \$19,600 | \$50,000 |
+
+Drawings are distributions to the partners, not expenses, so the \$35,000 and \$15,000 withdrawals do not affect the division of net income. They reduce the capital accounts when the drawing accounts are closed.
+
+</MultipleChoice>
+
 ---
 
 ## Admitting a New Partner {/* #admitting-a-new-partner */}
@@ -120,6 +146,32 @@ Dr. Bear, Capital[e] 10,000
 Dr. Polar, Capital[e] 10,000
     Cr. Cub, Capital[e] 60,000
 ```
+
+<MultipleChoice>
+
+Bear and Polar are partners in Kodiak Partners, with capital balances of \$90,000 and \$60,000, and they share profits and losses equally. Grizzly is admitted to the partnership with a cash contribution of \$50,000 for a 30% interest in capital. The partners use the bonus method. What is Bear's capital balance immediately after Grizzly's admission?
+
+- \$84,000
+  > This charges Bear with 60% of the \$10,000 bonus, in proportion to the capital balances. A bonus is shared in the profit-and-loss ratio, which is equal here.
+- [o] \$85,000
+  > Grizzly's 30% share of the \$200,000 total capital is \$60,000, \$10,000 more than Grizzly contributed. Bear and Polar each give up half of that bonus, so Bear's capital falls by \$5,000.
+- \$90,000
+  > This leaves Bear's capital unchanged, as if Grizzly were credited with the \$50,000 contributed or the difference were recorded as goodwill. Under the bonus method, Grizzly's capital is 30% of total capital, and the difference comes from the existing partners.
+- \$95,000
+  > This gives the bonus to the existing partners. Grizzly contributed less than the book value of the interest received, so the bonus goes to Grizzly, not to Bear and Polar.
+
+Under the bonus method, total capital after admission is the old capital plus the contribution: \$150,000 + \$50,000 = \$200,000. Grizzly's 30% interest is \$60,000, so Grizzly receives a \$10,000 bonus, taken from Bear and Polar in their equal profit-and-loss ratio:
+
+```journal
+Dr. Cash[a] 50,000
+Dr. Bear, Capital[e] 5,000
+Dr. Polar, Capital[e] 5,000
+    Cr. Grizzly, Capital[e] 60,000
+```
+
+Bear's capital becomes \$85,000 and Polar's \$55,000.
+
+</MultipleChoice>
 
 ### Goodwill Method {/* #goodwill-method */}
 
@@ -266,3 +318,29 @@ flowchart TD
     F -- No --> G["Other partners absorb it<br/>in their relative ratio"]
     G --> E
 ```
+
+<MultipleChoice>
+
+Bear, Polar, and Panda share the profits and losses of Kodiak Partners 50:30:20 and decide to liquidate it. Before liquidation, Kodiak has cash of \$20,000, noncash assets of \$200,000, and liabilities of \$40,000, and the capital balances are Bear \$90,000, Polar \$70,000, and Panda \$20,000. Kodiak sells the noncash assets for \$80,000 and pays its liabilities. Panda is personally insolvent and cannot contribute anything. How much cash should Polar receive in the final distribution?
+
+- \$18,000
+  > This distributes the \$60,000 of cash in Polar's 30% profit-and-loss ratio. After gains and losses are allocated, cash is distributed according to the capital balances.
+- \$32,000
+  > This splits Panda's \$4,000 deficiency equally between Bear and Polar. The remaining partners absorb it in their relative profit-and-loss ratio, 50:30.
+- [o] \$32,500
+  > Polar's capital falls to \$34,000 after its 30% share of the \$120,000 loss, and Polar then absorbs three-eighths of Panda's \$4,000 deficiency (\$1,500).
+- \$34,000
+  > This ignores Panda's deficiency. Panda cannot pay its \$4,000 debit balance, so Bear and Polar must absorb it; the \$60,000 of cash cannot pay both of them their full balances.
+
+The \$120,000 loss on the sale (\$200,000 - \$80,000) is allocated 50:30:20, and Bear and Polar then absorb Panda's deficiency in their relative ratio of 5:3:
+
+| Partner | Capital before | Loss | Balance | Panda's deficiency | Cash received |
+|---|---:|---:|---:|---:|---:|
+| Bear | \$90,000 | (\$60,000) | \$30,000 | (\$2,500) | \$27,500 |
+| Polar | 70,000 | (36,000) | 34,000 | (1,500) | 32,500 |
+| Panda | 20,000 | (24,000) | (4,000) | 4,000 | 0 |
+| Total | \$180,000 | (\$120,000) | \$60,000 | \$0 | \$60,000 |
+
+Cash after the sale and the payment of liabilities is \$20,000 + \$80,000 - \$40,000 = \$60,000, which equals the total of the capital balances, and it is paid out according to the final balances.
+
+</MultipleChoice>

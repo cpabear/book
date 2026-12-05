@@ -54,6 +54,29 @@ Dr. Building[a]                 150,000
 
 Stock issued to **nonemployees** for goods or services is a share-based payment under ASC 718 and is measured at the **grant-date fair value of the equity instruments issued**. If Sloth Security issues 500 shares of \$1 par common stock (market price \$40 per share) to an attorney for legal services billed at \$19,000, it records legal expense of \$20,000 (500 × \$40), Common Stock of \$500, and APIC of \$19,500. Share-based payments in general, including employee stock options, are a BAR topic, covered in the BAR [Stock Compensation](../../bar/technical-accounting-assets-and-revenue/stock-compensation.md) chapter.
 
+<MultipleChoice>
+
+Grizzly Inc. issues 8,000 shares of its \$10 par common stock to acquire a parcel of land. On that date, Grizzly's stock trades actively at \$45 per share. An independent appraiser values the land at \$340,000, and the seller had bought it for \$300,000. At what amount should Grizzly record the land?
+
+- \$80,000
+  > This is the par value of the shares issued. Par is a legal amount that sets the credit to common stock, not the value of what was received.
+- \$300,000
+  > This is the seller's cost. Grizzly records the land at fair value, and what the seller paid years earlier says nothing about the land's value today.
+- \$340,000
+  > This uses the appraisal. A quoted price in an active market is more reliable than an appraisal, so the stock's fair value is the more readily determinable measure.
+- [o] \$360,000
+  > The 8,000 shares have a quoted market value of \$360,000 (8,000 × \$45), the more readily determinable fair value.
+
+Stock issued for property is recorded at the fair value of the consideration received or of the stock issued, whichever is more readily determinable. Grizzly's actively traded stock has a quoted price, so the land is recorded at \$360,000. Common stock is credited for par (8,000 × \$10 = \$80,000), and the rest goes to APIC:
+
+```journal
+Dr. Land[a] 360,000
+    Cr. Common Stock[e] 80,000
+    Cr. Additional Paid-in Capital[e] 280,000
+```
+
+</MultipleChoice>
+
 ### Stock Rights and Subscriptions {/* #stock-rights-and-subscriptions */}
 
 **Stock rights** (or warrants) give existing shareholders the right to buy additional shares at a specified price. Issuing rights to existing shareholders requires only a memo entry. If they are exercised, the corporation records an ordinary stock issuance at the exercise price; if they expire, nothing is recorded.
@@ -97,6 +120,23 @@ Dr. Cash[a]                     216,000
     Cr. Preferred Stock[e]          200,000
     Cr. Additional Paid-in Capital (Preferred)[e]  16,000
 ```
+
+<MultipleChoice>
+
+At December 31, Year 2, Panda Industries has each of the following outstanding. Which should Panda report as a liability in its balance sheet?
+
+- [o] Preferred stock that Panda must redeem for cash on June 30, Year 6
+  > Mandatorily redeemable preferred stock is an unconditional obligation to pay cash on a fixed date, so it is a liability, and its dividends are reported as interest expense.
+- Preferred stock that Panda may call at its option at \$105 a share
+  > A call option lets Panda redeem the shares but does not require it to. Because redemption is not certain, the stock stays in equity.
+- Preferred stock that holders may convert into common stock at any time
+  > Conversion would settle the stock in Panda's own shares, not in cash, and may never happen, so the stock stays in equity.
+- Two years of undeclared dividends on its cumulative preferred stock
+  > Dividends in arrears are not a liability until the board declares them. Panda discloses them in the notes.
+
+Stock is a liability when the issuer is unconditionally obligated to redeem it by transferring assets on a specified or determinable date, or on an event certain to occur. Only the stock Panda must redeem on a fixed date meets that test. Callable and convertible preferred stock remain equity, and undeclared dividends in arrears are disclosed, not accrued.
+
+</MultipleChoice>
 
 ### Converting Preferred to Common {/* #converting-preferred-to-common */}
 
@@ -170,6 +210,32 @@ Dr. Retained Earnings[e]         2,000
 This entry allocates the excess between APIC and retained earnings. GAAP also lets an entity charge the entire excess over par to retained earnings, and ASU 2025-12 (eligible for testing starting January 1, 2027) restores a third option: charging it entirely to APIC, as long as APIC does not become negative. Unless a question says otherwise, use the allocation shown above.
 
 If a shareholder **donates** shares back to the corporation, only a memo entry is made, because the corporation gives up nothing. When the shares are later resold, the proceeds are credited to APIC (Donated Capital).
+
+<MultipleChoice>
+
+Bear Co. originally issued its \$10 par common stock at \$25 per share. During Year 2, Bear reacquired 3,000 of its shares at \$40 per share, reissued 1,000 of them at \$46 per share, and later reissued the other 2,000 at \$35 per share. Bear uses the cost method and had no additional paid-in capital from treasury stock transactions before Year 2. What amount, if any, should Bear charge to retained earnings as a result of these transactions?
+
+- \$0
+  > This charges the whole shortfall to the APIC from the original issuance. A shortfall on reissued treasury stock can be charged to APIC only to the extent of earlier net gains on treasury stock transactions.
+- [o] \$4,000
+  > The \$10,000 shortfall on the second reissuance (2,000 × \$5) is charged first against the \$6,000 of APIC from the first reissuance, and the remaining \$4,000 goes to retained earnings.
+- \$10,000
+  > This charges the whole shortfall to retained earnings. The \$6,000 of APIC (Treasury Stock) created by the first reissuance absorbs the shortfall first.
+- \$45,000
+  > This applies the par value method, which charges the excess of the \$40 cost over the \$25 original issue price to retained earnings at purchase. Bear uses the cost method.
+
+Under the cost method, treasury stock is recorded at its \$120,000 cost (3,000 × \$40). Reissuing 1,000 shares at \$46 credits APIC (Treasury Stock) for the \$6,000 excess over cost. Reissuing 2,000 shares at \$35 falls \$10,000 short of their \$80,000 cost; the shortfall is charged against the \$6,000 of APIC (Treasury Stock), which cannot go below zero, and the remaining \$4,000 to retained earnings:
+
+```journal
+Dr. Cash[a] 70,000
+Dr. APIC (Treasury Stock)[e] 6,000
+Dr. Retained Earnings[e] 4,000
+    Cr. Treasury Stock[ce] 80,000
+```
+
+No gain or loss is reported in income on treasury stock transactions, because they are transactions with owners.
+
+</MultipleChoice>
 
 ### Par Value Method {/* #par-value-method */}
 
@@ -256,6 +322,29 @@ Dr. Retained Earnings[e]        300,000
 When the shares are distributed, Cub debits Common Stock Dividend Distributable and credits Common Stock for \$10,000. Between declaration and distribution, Common Stock Dividend Distributable is reported in **equity**, not as a liability, because the company will never pay out assets to settle it.
 
 A **large stock dividend** (more than 20% to 25%) is likely to reduce the market price per share, much like a split, so it is recorded at **par value** only. If Cub instead declares a 50% stock dividend of 50,000 shares, it debits Retained Earnings and credits Common Stock Dividend Distributable for \$50,000 (50,000 × \$1).
+
+<MultipleChoice>
+
+Cub Entertainment has 200,000 shares of \$2 par common stock outstanding, originally issued at \$10 per share. On the declaration date, when the stock's market price is \$18 per share, Cub declares a 15% stock dividend. After the shares are distributed, the market price settles at \$16 per share. What amount, if any, should Cub debit to retained earnings for the stock dividend?
+
+- \$0
+  > This treats the stock dividend like a stock split, which needs only a memo entry. A stock dividend moves an amount from retained earnings to paid-in capital.
+- \$60,000
+  > This is the par value of the 30,000 new shares, the measure for a large stock dividend. A 15% dividend is small, so it is recorded at fair value.
+- \$480,000
+  > This is only the excess of fair value over par, the credit to APIC. The debit to retained earnings is the full fair value of the shares distributed.
+- [o] \$540,000
+  > A 15% dividend is a small stock dividend, recorded at the fair value of the 30,000 new shares on the declaration date: 30,000 × \$18.
+
+A stock dividend of less than 20% to 25% of the shares outstanding is small and is recorded at the fair value of the shares on the declaration date. Cub distributes 200,000 × 15% = 30,000 shares, so it debits retained earnings for \$540,000 and credits common stock dividend distributable for par (\$60,000) and APIC for the rest (\$480,000). The \$10 original issue price and the \$16 price after distribution are not used.
+
+```journal
+Dr. Retained Earnings[e] 540,000
+    Cr. Common Stock Dividend Distributable[e] 60,000
+    Cr. APIC (Common)[e] 480,000
+```
+
+</MultipleChoice>
 
 ### Stock Splits {/* #stock-splits */}
 

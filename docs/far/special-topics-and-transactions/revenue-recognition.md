@@ -73,6 +73,23 @@ Variable amounts (discounts, rebates, refunds, bonuses, penalties) are estimated
 
 Variable consideration is included only to the extent it is **probable** that a **significant reversal** of cumulative revenue will not occur when the uncertainty is resolved. This limit is called the **constraint**, and it is reassessed at each reporting date.
 
+<MultipleChoice>
+
+On January 1, Year 1, Grizzly Inc. contracts to build a custom machine for a customer for \$400,000, plus a \$50,000 bonus if the machine is delivered by June 30, Year 1. The bonus is earned in full or not at all, and Grizzly estimates an 80% chance of earning it. Based on its experience with similar machines, Grizzly concludes that including the bonus will not lead to a significant reversal of revenue. Grizzly will also bill the customer \$24,000 of sales tax, which it collects for the state. What transaction price should Grizzly use for the contract?
+
+- \$400,000
+  > This leaves out the bonus. Variable consideration is included in the transaction price to the extent the constraint allows, and Grizzly has concluded that the bonus passes it.
+- \$440,000
+  > This is the expected value (\$400,000 + 80% × \$50,000). With only two possible outcomes, the most likely amount predicts the consideration better.
+- [o] \$450,000
+  > The bonus has two possible outcomes, so Grizzly estimates it using the most likely amount, the full \$50,000, and the constraint does not limit it.
+- \$474,000
+  > This also includes the sales tax. Amounts collected on behalf of third parties, such as sales taxes, are excluded from the transaction price.
+
+Grizzly estimates variable consideration with whichever method better predicts the amount it will be entitled to. For a bonus that is earned in full or not at all, that is the most likely amount: \$50,000, because earning it is more likely than not. The constraint does not limit it, so the transaction price is \$400,000 + \$50,000 = \$450,000. The sales tax is a liability to the state, not revenue.
+
+</MultipleChoice>
+
 ### Significant Financing Component {/* #significant-financing-component */}
 
 If the timing of payments gives the customer or the entity a significant financing benefit, the transaction price is adjusted for the time value of money. As a **practical expedient**, no adjustment is needed if the period between payment and transfer is expected to be **one year or less**.
@@ -172,6 +189,8 @@ Dr. Construction expense[x]   600,000
 
 Year 1 gross profit is \$200,000 (\$800,000 - \$600,000).
 
+In later years, progress is measured **cumulatively**, using the latest estimate of total costs. Revenue for the year is cumulative revenue to date less the revenue recognized in earlier years. A revised cost estimate is a change in estimate, so its whole effect falls in the current year (a **cumulative catch-up**), and earlier years are not restated. Suppose that by the end of Year 2 Kodiak has incurred \$1,170,000 in total and now expects total costs of \$1,800,000. Progress is 65% (\$1,170,000 ÷ \$1,800,000), cumulative revenue is \$1,300,000, and Year 2 revenue is \$500,000 (\$1,300,000 - \$800,000). Against Year 2 costs of \$570,000, Year 2 shows a gross loss of \$70,000, even though the contract is still profitable: cumulative gross profit is \$130,000, which is 65% of the \$200,000 now expected.
+
 :::warning[Loss recognition on long-term contracts]
 
 For construction-type and production-type contracts, when a contract becomes unprofitable, the **entire estimated loss is recognized immediately**, whether revenue is recognized over time or at a point in time.
@@ -179,6 +198,42 @@ For construction-type and production-type contracts, when a contract becomes unp
 In Year 2, Kodiak Partners revises total estimated costs to \$2,200,000. The contract now has an expected loss of \$200,000 (\$2,200,000 of costs against \$2,000,000 of revenue). The full \$200,000 loss must be reflected by the end of Year 2. Because Year 1 already recognized \$200,000 of gross profit, Year 2 reports a loss of **\$400,000**: \$200,000 to reverse the Year 1 profit plus the \$200,000 expected loss.
 
 :::
+
+<MultipleChoice>
+
+Polar Co. has a \$3,000,000 fixed-price contract to build a warehouse. It recognizes revenue over time and measures progress using the cost-to-cost method. Data for the first two years:
+
+| | Year 1 | Year 2 |
+|---|---:|---:|
+| Costs incurred during the year | \$800,000 | \$760,000 |
+| Estimated costs to complete at year-end | 1,200,000 | 840,000 |
+| Billings during the year | 900,000 | 1,100,000 |
+
+What amount of revenue should Polar recognize for Year 2?
+
+- [o] \$750,000
+  > Progress at the end of Year 2 is 65% (\$1,560,000 ÷ \$2,400,000), so cumulative revenue is \$1,950,000. Less the \$1,200,000 recognized in Year 1, Year 2 revenue is \$750,000.
+- \$950,000
+  > This measures progress on Year 2 costs alone (\$760,000 ÷ \$2,400,000 × \$3,000,000). The revised estimate also changes the progress on Year 1's costs, so revenue is computed cumulatively and the Year 1 amount subtracted.
+- \$1,140,000
+  > This measures progress against the original \$2,000,000 estimate of total costs. Progress at each year-end uses the latest estimate, \$2,400,000 at the end of Year 2.
+- \$1,950,000
+  > This is cumulative revenue through Year 2. Year 2 revenue is the cumulative amount less the \$1,200,000 recognized in Year 1.
+
+Progress is measured on a cumulative basis with the latest estimate of total costs:
+
+| | Year 1 | Year 2 |
+|---|---:|---:|
+| Costs incurred to date | \$800,000 | \$1,560,000 |
+| Estimated total costs | 2,000,000 | 2,400,000 |
+| Percentage complete | 40% | 65% |
+| Cumulative revenue | 1,200,000 | 1,950,000 |
+| Less revenue recognized in earlier years | 0 | (1,200,000) |
+| Revenue for the year | \$1,200,000 | \$750,000 |
+
+The higher cost estimate is a change in estimate, recognized in Year 2 through this cumulative catch-up rather than by restating Year 1. Billings do not determine revenue; they decide only whether Polar reports a contract asset or a contract liability.
+
+</MultipleChoice>
 
 ### Satisfaction at a Point in Time {/* #satisfaction-at-a-point-in-time */}
 
@@ -305,6 +360,29 @@ A **repurchase agreement** is a contract in which an entity sells an asset and p
 | **Put option** | **Customer** has the right to require repurchase | Repurchase price below the original selling price: lease if the customer has a significant economic incentive to exercise; otherwise, a sale with a right of return. Repurchase price at or above the original selling price: financing arrangement if it exceeds the asset's expected market value; otherwise, a sale with a right of return |
 
 When a repurchase agreement is a **financing arrangement**, the entity keeps the asset on its books and records a financial liability for the consideration received.
+
+<MultipleChoice>
+
+On January 1, Year 1, Polar Co. sells a machine from its inventory to Bear Co. for \$500,000. The contract gives Polar the right to buy the machine back on December 31, Year 2, for \$540,000. The machine cost Polar \$380,000, and its expected market value at December 31, Year 2, is \$450,000. How should Polar account for the transaction on January 1, Year 1?
+
+- As a lease, with Polar as the lessor
+  > A repurchase right is accounted for as a lease only when the repurchase price is below the original selling price. Here it is above.
+- [o] As a financing arrangement
+  > Polar's right to buy the machine back means Bear never obtains control, and the \$540,000 repurchase price is at least the \$500,000 selling price, so Polar keeps the machine and records a liability for the cash received.
+- As a sale with a right of return
+  > A sale with a right of return can arise when the customer holds a put option, not when the seller has the right to repurchase.
+- As a sale, with \$500,000 of revenue
+  > Because Polar can take the machine back, Bear does not obtain control, so no sale is recorded.
+
+When the seller has an obligation (a forward) or a right (a call option) to repurchase an asset, the customer does not obtain control, and no revenue is recognized. If the repurchase price is below the original selling price, the arrangement is a lease; if it is equal to or above the original price, it is a financing arrangement. Polar keeps the machine in inventory, records a \$500,000 liability, and recognizes the \$40,000 difference as interest expense over the two years. The expected market value would matter only for a put option held by the customer.
+
+```journal
+Jan 1, Year 1
+Dr. Cash[a] 500,000
+    Cr. Financing liability[l] 500,000
+```
+
+</MultipleChoice>
 
 ### Bill-and-Hold Arrangements {/* #bill-and-hold-arrangements */}
 

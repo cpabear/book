@@ -83,6 +83,25 @@ Dr. Cost of goods sold[x]       5,000
     Cr. Inventory (Polar)[a]            5,000
 ```
 
+Together, the two entries reduce consolidated sales by \$80,000 and consolidated cost of goods sold by \$75,000 (\$80,000 - \$5,000). Consolidated income keeps only the \$15,000 of Bear's profit on the 75% of the goods that Polar has sold to outside customers.
+
+<MultipleChoice>
+
+Bear Co. owns 80% of Polar Co. During Year 2, Bear sold goods that cost it \$100,000 to Polar for \$150,000. At December 31, Year 2, Polar still held 30% of these goods; no intercompany goods were on hand at the start of the year. The companies' separate income statements for Year 2 report cost of goods sold of \$600,000 for Bear and \$400,000 for Polar. What amount should be reported as cost of goods sold in the consolidated income statement for Year 2?
+
+- [o] \$865,000
+  > Combined cost of goods sold of \$1,000,000, less the \$150,000 intercompany sale, plus the \$15,000 of profit still in Polar's ending inventory (30% × \$50,000).
+- \$900,000
+  > This adds back the whole \$50,000 intercompany profit. Only the profit on goods still held at year-end is unrealized; the profit on the 70% sold to outside customers has been earned.
+- \$1,000,000
+  > This simply adds the two companies' amounts. The intercompany sale and its cost of goods sold must be eliminated, because a group cannot sell to itself.
+- \$1,015,000
+  > This defers the unrealized profit but does not eliminate the \$150,000 intercompany sale from cost of goods sold.
+
+Consolidation eliminates the intercompany sale and its cost of goods sold, then removes the unrealized profit from ending inventory. Bear's profit on the sale was \$50,000, and \$15,000 of it is in the 30% of the goods Polar still holds. Consolidated cost of goods sold is \$1,000,000 - \$150,000 + \$15,000 = \$865,000. Intercompany items are eliminated in full whatever the ownership percentage, so the 80% is not used. Because the sale is downstream, the whole \$15,000 reduces Bear's share of income.
+
+</MultipleChoice>
+
 ### Upstream Sale (Subsidiary to Parent) {/* #upstream-sale-subsidiary-to-parent */}
 
 Polar Co. (an 80%-owned subsidiary) sells inventory costing \$40,000 to Bear Co. for \$55,000. Bear Co. still holds 40% of it at year-end.
@@ -181,6 +200,31 @@ If consolidated net income is \$500,000, the consolidated income statement ends:
 The NCI balance in equity grows by the NCI's share of income and shrinks by dividends paid to the noncontrolling shareholders. Starting from \$160,000 at acquisition, it would be \$176,800 at year-end if Polar paid no dividends. Losses are attributed the same way, even if they drive the NCI balance below zero.
 
 If Bear later buys or sells some Polar shares but keeps control, the change is a transaction between owners, not a sale of a business. No gain or loss is recognized: the NCI balance is adjusted for the change in ownership, and any difference between the price and that adjustment goes to Bear's additional paid-in capital. Losing control is different: the subsidiary is deconsolidated and a gain or loss is recognized, as the BAR chapter on [consolidated financial statements](../../bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements.md#control-is-lost-deconsolidation) shows.
+
+<MultipleChoice>
+
+Bear Co. acquired 80% of Polar Co. several years ago. At the acquisition date, Polar's building was written up by \$120,000 to fair value; it had a remaining life of 10 years. For Year 2, Polar reports net income of \$200,000 and pays dividends of \$50,000. At December 31, Year 2, Bear's inventory includes \$10,000 of unrealized profit on goods bought from Polar, and Polar's inventory includes \$15,000 of unrealized profit on goods bought from Bear. Neither company held intercompany goods at the start of the year. What amount should be reported as net income attributable to the noncontrolling interest for Year 2?
+
+- \$32,600
+  > This also deducts the \$15,000 of profit on Bear's downstream sales. Bear recorded that profit, so its elimination falls entirely on Bear's share of income.
+- [o] \$35,600
+  > 20% of Polar's net income after the \$12,000 of depreciation on the building write-up and the \$10,000 of unrealized upstream profit (20% × \$178,000).
+- \$37,600
+  > This adjusts for the write-up but not for the \$10,000 of profit on Polar's upstream sales, which Polar recorded and which is shared with the noncontrolling interest.
+- \$40,000
+  > This is 20% of Polar's reported net income. The noncontrolling interest's share is based on Polar's income adjusted for the acquisition-date write-ups and for unrealized upstream profit.
+
+| Item | Amount |
+|---|---:|
+| Polar's reported net income | \$200,000 |
+| Depreciation of the building write-up (\$120,000 ÷ 10) | (12,000) |
+| Unrealized profit on upstream sales | (10,000) |
+| Polar's adjusted net income | \$178,000 |
+| Noncontrolling interest's share (20%) | \$35,600 |
+
+The downstream profit was recorded by Bear and does not affect the noncontrolling interest. Dividends reduce the noncontrolling interest's balance in equity, not its share of net income.
+
+</MultipleChoice>
 
 ---
 

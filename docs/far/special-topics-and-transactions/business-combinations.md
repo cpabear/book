@@ -91,6 +91,43 @@ Dr. Goodwill[a]                150,000
 
 The debits total \$800,000, the **full (100%) fair value** of Polar: the parent's \$640,000 plus the NCI's \$160,000. That is also the fair value of the identifiable net assets (\$650,000) plus goodwill (\$150,000), a quick way to check your entry.
 
+Because the entry removes all of Polar's equity accounts, the consolidated balance sheet on the acquisition date shows Bear's own equity (including any shares Bear issued to pay for Polar) plus the \$160,000 NCI, presented within equity. Consolidated retained earnings is Bear's alone: Polar's earnings before the acquisition were earned for its former owners, not for the group. U.S. GAAP measures the NCI at its acquisition-date fair value, so goodwill includes the NCI's share. IFRS also allows the NCI to be measured at its proportionate share of the identifiable net assets (here 20% × \$650,000 = \$130,000), which leaves the NCI's share of goodwill unrecorded.
+
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. acquired 75% of the voting stock of Polar Co. for \$600,000 in cash. The fair value of the noncontrolling interest was \$200,000, and the fair value of Polar's identifiable net assets was \$700,000. Immediately before the acquisition, the stockholders' equity of the two companies was:
+
+| | Bear Co. | Polar Co. |
+|---|---:|---:|
+| Common stock | \$500,000 | \$100,000 |
+| Retained earnings | 900,000 | 300,000 |
+| Total stockholders' equity | 1,400,000 | 400,000 |
+
+What amount should Bear report as total equity in its consolidated balance sheet immediately after the acquisition?
+
+- \$1,400,000
+  > This is Bear's equity alone. The noncontrolling interest is the claim of Polar's other owners and is presented within consolidated equity, not as a liability or outside equity.
+- \$1,575,000
+  > This measures the noncontrolling interest at 25% of Polar's identifiable net assets (\$175,000), an option under IFRS. U.S. GAAP measures it at its \$200,000 acquisition-date fair value.
+- [o] \$1,600,000
+  > Bear's \$1,400,000 of equity plus the \$200,000 noncontrolling interest at fair value. Polar's own equity is eliminated against Bear's investment.
+- \$1,800,000
+  > This adds Polar's \$400,000 of book equity instead of the noncontrolling interest. The elimination entry removes all of the subsidiary's equity accounts.
+
+Bear paid cash, so its own equity is unchanged at \$1,400,000. In consolidation, Polar's common stock and retained earnings are eliminated against Bear's \$600,000 investment, and the noncontrolling interest is recorded at its \$200,000 fair value, within equity. Consolidated equity is \$1,400,000 + \$200,000 = \$1,600,000, and consolidated retained earnings is Bear's \$900,000 alone. The elimination entry also steps Polar's net assets up by \$300,000 to fair value and records \$100,000 of goodwill (\$600,000 + \$200,000 - \$700,000):
+
+```journal
+Jan 1, Year 1
+Dr. Common stock (Polar)[e] 100,000
+Dr. Retained earnings (Polar)[e] 300,000
+Dr. Net assets step-up[a] 300,000
+Dr. Goodwill[a] 100,000
+    Cr. Investment in Polar[a] 600,000
+    Cr. Noncontrolling interest[e] 200,000
+```
+
+</MultipleChoice>
+
 ---
 
 ## Identifiable Intangible Assets {/* #identifiable-intangible-assets */}

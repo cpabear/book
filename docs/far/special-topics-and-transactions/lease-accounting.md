@@ -36,6 +36,23 @@ A lessee classifies a lease as a **finance lease** if it meets **any one** of th
 
 If **none** of the criteria are met, the lease is an **operating lease**. (ASC 842 says "substantially all" and "major part"; 90% and 75% are the commonly used thresholds. The economic life test is skipped when the lease begins at or near the end of the asset's economic life, commonly read as its last 25%.) Both kinds of leases put a **right-of-use (ROU) asset** and a **lease liability** on the balance sheet. The difference is in how expense is recognized.
 
+<MultipleChoice>
+
+Bear Co. leases a machine from Polar Co. The machine has a fair value of \$200,000 and a remaining economic life of 10 years, and title stays with Polar at the end of the lease. Which of the following facts, by itself, would require Bear to classify the lease as a finance lease?
+
+- The lease term is seven years, and Bear has no option to renew
+  > Seven years is 70% of the machine's remaining economic life, short of a major part (commonly 75%), so this fact alone does not make the lease a finance lease.
+- [o] The machine is built to Bear's design and has no other use to Polar
+  > An asset so specialized that it has no alternative use to the lessor at the end of the lease meets the specialized asset criterion, and any one criterion makes the lease a finance lease.
+- The present value of the lease payments is \$170,000
+  > That is 85% of the machine's fair value, short of substantially all (commonly 90%), so this fact alone does not make the lease a finance lease.
+- Bear may buy the machine at the end of the lease at its fair value then
+  > An option priced at fair value gives Bear no economic reason to exercise it, so it is not a purchase option Bear is reasonably certain to exercise.
+
+A lessee classifies a lease as a finance lease if it meets any one of five criteria: ownership transfers, a purchase option the lessee is reasonably certain to exercise, a lease term that is a major part of the remaining economic life, payments (plus any residual value the lessee guarantees) worth substantially all of the fair value, or an asset so specialized that it has no alternative use to the lessor. Only the specialized machine meets one. The term and the payments fall short of the thresholds commonly used (75% and 90%), and a fair value purchase option gives no reason to expect exercise.
+
+</MultipleChoice>
+
 ---
 
 ## Measuring the Lease Liability and ROU Asset {/* #measuring-the-lease-liability-and-rou-asset */}
@@ -73,6 +90,30 @@ The lessee uses the rate **implicit in the lease** if it is readily determinable
 The **ROU asset** starts at the amount of the lease liability, adjusted for three items: add lease payments made at or before commencement and **initial direct costs** (incremental costs of obtaining the lease, such as commissions), and subtract **lease incentives** received.
 
 The first adjustment matters whenever payments are due at the **start** of each period. Kodiak Partners leases a machine for 3 years at \$10,000 per year, paid each January 1, and its discount rate is 10%. The first payment is made at commencement, so the lease liability is the PV of the two remaining payments, \$17,355 (\$10,000 × 1.73554). The ROU asset is \$27,355: the \$17,355 liability plus the \$10,000 paid at commencement, which equals the PV of all three payments as an annuity due.
+
+<MultipleChoice>
+
+On January 1, Year 1, Grizzly Inc. leases equipment for six years. Grizzly pays \$50,000 each January 1, beginning at commencement. The rate implicit in the lease is not readily determinable, and Grizzly's incremental borrowing rate is 7%. At commencement, Grizzly paid a \$4,000 commission to a broker to arrange the lease and received a \$10,000 cash incentive from the lessor. Present value factors at 7% for six periods are:
+
+| Factor | Value |
+|---|---:|
+| Present value of an ordinary annuity of \$1 | 4.766540 |
+| Present value of an annuity due of \$1 | 5.100197 |
+
+What amount should Grizzly record as its right-of-use asset at commencement?
+
+- \$205,010
+  > This is the lease liability after the first payment. The ROU asset also includes the payment made at commencement and the initial direct costs, less the incentive.
+- \$232,327
+  > This uses the ordinary annuity factor (\$50,000 × 4.766540 = \$238,327), as if payments came at year-end. Grizzly pays at the start of each year, so the annuity due factor applies.
+- [o] \$249,010
+  > The present value of all six payments, \$255,010 (\$50,000 × 5.100197), plus the \$4,000 commission, less the \$10,000 incentive.
+- \$259,010
+  > This adds the commission but does not subtract the lease incentive received, which reduces the ROU asset.
+
+The lease liability is the present value of the payments not yet made: \$255,010 - \$50,000 = \$205,010. The ROU asset starts at that liability, adds the \$50,000 paid at commencement and the \$4,000 of initial direct costs, and subtracts the \$10,000 incentive: \$205,010 + \$50,000 + \$4,000 - \$10,000 = \$249,010. Classification does not matter here, because operating and finance leases are measured the same way at commencement.
+
+</MultipleChoice>
 
 ---
 
@@ -120,6 +161,23 @@ Dr. Lease liability[l]         17,934
 At the end of Year 1, both the lease liability and the ROU asset are \$83,163 (\$101,097 - \$17,934). Because the payments are level and there is no prepaid rent, lease incentive, or initial direct cost, the two balances stay equal throughout the lease.
 
 Initial direct costs and lease incentives change the straight-line amount, because the single lease cost spreads the **total cost of the lease** evenly over its term. If Polar had also paid a \$5,000 commission to arrange the lease, the ROU asset would start at \$106,097, and lease cost would be \$25,000 per year (\$120,000 of payments plus the \$5,000 commission, divided by 5 years). Variable payments that are not in the lease liability, such as usage-based rent, are added to lease cost in the period they are incurred.
+
+<MultipleChoice>
+
+On January 1, Year 1, Polar Co. leases retail space for four years and classifies the lease as an operating lease. Fixed payments, due each December 31, are \$40,000 for Year 1, \$42,000 for Year 2, \$44,000 for Year 3, and \$46,000 for Year 4. Polar also pays rent of 1% of its annual sales above \$1,000,000; its Year 1 sales were \$1,250,000. Polar paid a \$2,000 commission to obtain the lease, and its incremental borrowing rate is 6%. What amount should Polar report as lease cost for Year 1?
+
+- \$42,500
+  > This is the cash Polar paid in Year 1 (\$40,000 + \$2,500). An operating lease's fixed cost is recognized on a straight-line basis, not as paid.
+- \$43,500
+  > This is the straight-line cost of the fixed payments and the commission, but it leaves out the \$2,500 of sales-based rent, which is added to lease cost in the period it is incurred.
+- \$45,500
+  > This spreads only the fixed payments (\$172,000 ÷ 4 = \$43,000) and adds the variable rent. The commission is an initial direct cost, part of the total cost spread over the term.
+- [o] \$46,000
+  > The \$172,000 of fixed payments plus the \$2,000 commission, spread evenly over four years, gives \$43,500, and the \$2,500 of sales-based rent is added to it.
+
+An operating lease's single lease cost spreads the total fixed cost of the lease, including initial direct costs, evenly over the term: (\$172,000 + \$2,000) ÷ 4 = \$43,500. Rent based on sales is not a lease payment; it is left out of the lease liability and added to lease cost when incurred: 1% × (\$1,250,000 - \$1,000,000) = \$2,500. Year 1 lease cost is \$43,500 + \$2,500 = \$46,000. The 6% rate measures the liability and the ROU asset, but it does not change the straight-line cost.
+
+</MultipleChoice>
 
 ---
 

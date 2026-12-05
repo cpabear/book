@@ -60,6 +60,29 @@ Kodiak Partners also **discloses** the nature of the lawsuit and the reasonably 
 
 Change the facts and the answer changes. If counsel instead advised that the loss was only **reasonably possible**, Kodiak would record no entry and would disclose the lawsuit and the \$200,000 to \$500,000 range. If counsel considered the loss **remote**, as with a frivolous claim, Kodiak would generally neither record nor disclose anything.
 
+<MultipleChoice>
+
+At December 31, Year 1, Bear Co. is the defendant in two lawsuits, and its insurance covers neither. In the first, which seeks \$1,500,000, counsel advises that a loss is probable and estimates it at \$300,000 to \$900,000, with no amount in that range a better estimate than any other. In the second, counsel advises that a loss is reasonably possible but not probable and estimates it at \$100,000 to \$250,000. What amount should Bear report as an accrued litigation liability in its December 31, Year 1, balance sheet?
+
+- [o] \$300,000
+  > The first suit is probable and estimable, and with no best estimate in the range, Bear accrues the minimum. The second suit is only reasonably possible, so it is disclosed, not accrued.
+- \$400,000
+  > This also accrues the low end of the second suit's range. A reasonably possible loss is disclosed with its range but not accrued.
+- \$600,000
+  > This is the midpoint of the first range. When no amount in a range is a better estimate than any other, the accrual is the minimum, not the midpoint.
+- \$900,000
+  > This accrues the top of the range. Bear accrues the minimum and discloses the reasonably possible additional loss of up to \$600,000.
+
+A loss contingency is accrued only when the loss is probable and can be reasonably estimated. The first suit meets both tests, and because counsel names no best estimate, Bear accrues the \$300,000 minimum and discloses that the loss could be up to \$600,000 more. The second suit is only reasonably possible, so Bear discloses it and its \$100,000 to \$250,000 range without recording anything. The \$1,500,000 the plaintiff seeks is not an estimate of the loss and is not used.
+
+```journal
+Dec 31, Year 1
+Dr. Litigation loss[lo] 300,000
+    Cr. Litigation liability[l] 300,000
+```
+
+</MultipleChoice>
+
 ### What the Notes Disclose {/* #what-the-notes-disclose */}
 
 For an accrued loss, the note describes the nature of the accrual and, when needed to keep the statements from being misleading, the amount accrued. Use a descriptive name such as "estimated litigation liability," not "reserve." If it is reasonably possible that the loss will exceed the accrual, the note also gives the nature of the contingency and an estimate of the additional loss or range, or says that an estimate cannot be made. An unaccrued loss that is reasonably possible, or probable but not estimable, gets the same disclosure.
@@ -74,17 +97,75 @@ In December, Polar Co. discovers that 400 space heaters it sold in the fall have
 
 Because a lawyer who volunteered a client's unasserted claims could invite them, the auditor's letter to counsel handles them differently: management lists the ones it considers probable of assertion, and the lawyer confirms an understanding instead of listing them. The [sample letter](../../aud/completing-the-audit-and-reporting/sample-audit-letters.mdx#audit-inquiry-letter-to-legal-counsel) in AUD includes one, which is disclosed but not accrued because an unfavorable outcome is only reasonably possible.
 
+<MultipleChoice>
+
+In December, Year 1, Polar Co. discovers that a faulty switch in electric kettles it sold during Year 1 can cause burns. No customer has made a claim yet. Counsel advises that claims are probable of being asserted and that, once they are, an unfavorable outcome is reasonably possible but not probable, with losses of \$40,000 to \$120,000. How should Polar report the matter in its December 31, Year 1, financial statements?
+
+- Accrue \$40,000 and disclose a possible additional loss of \$80,000
+  > This treats the loss as probable. Assertion is probable, but the outcome is only reasonably possible, and a reasonably possible loss is disclosed, not accrued.
+- [o] Disclose the matter and the range of loss, but accrue no loss
+  > Because claims are probable of being asserted, Polar applies the usual test to the outcome. A reasonably possible loss calls for disclosure, with the estimated range, and no accrual.
+- Disclose the matter, but omit the range so as not to invite claims
+  > The note must give an estimate of the possible loss or range, or say that no estimate can be made. Keeping unasserted claims out of view is a concern of the lawyer's letter to the auditor, not of the financial statements.
+- Neither accrue nor disclose the matter, because no claim has been made
+  > An unasserted claim is left out only when assertion is not probable. Here counsel expects claims, so the matter is judged like any other loss contingency.
+
+An unasserted claim is evaluated in two steps. First, is it probable that a claim will be asserted? If not, Polar neither accrues nor discloses it. Here assertion is probable, so the second step applies the usual likelihood test to the outcome. The loss is reasonably possible but not probable, so Polar discloses the nature of the matter and the \$40,000 to \$120,000 range and records no entry.
+
+</MultipleChoice>
+
 ### Insurance and Other Recoveries {/* #insurance-and-other-recoveries */}
 
 An insurance policy, an indemnity from a supplier, or another party's share of a cleanup can make a loss less painful, but it does not make the liability smaller. The liability is measured on its own. The recovery is a separate **asset**, recognized only when it is **probable**, and only up to the amount of the loss recognized; any recovery expected above that amount is a gain contingency. On the balance sheet the two are reported **gross**. The company owes the plaintiff and the insurer owes the company, so the conditions for offsetting, which require amounts owed between the same two parties, are almost never met. In the income statement, the recovery may reduce the related loss.
 
 Suppose Kodiak's policy covers the lawsuit above a \$75,000 deductible and the insurer has accepted the claim. Kodiak reports the \$200,000 liability and a \$125,000 insurance receivable separately, and its net expense is \$75,000. Netting them into a \$75,000 liability would understate both assets and liabilities by \$125,000.
 
+<MultipleChoice>
+
+Kodiak Partners is the defendant in a product liability suit over an accident in Year 1. At December 31, Year 1, counsel advises that a loss is probable and that \$500,000 is the best estimate. Before year-end, Kodiak's insurer accepted coverage of the claim in writing, subject to a \$150,000 deductible and a \$2,000,000 policy limit. What amounts should Kodiak report as a litigation liability and an insurance receivable, respectively, in its December 31, Year 1, balance sheet?
+
+- \$150,000; \$0
+  > This nets the recovery against the liability and reports only the deductible. Kodiak owes the plaintiff and the insurer owes Kodiak, so the two amounts are reported gross.
+- \$500,000; \$0
+  > This leaves out the recovery. A recovery that is probable, as the insurer's written acceptance makes this one, is recognized as a separate asset.
+- \$500,000; \$150,000
+  > This records the deductible as the receivable. The deductible is the part of the loss Kodiak bears itself; the insurer pays the rest.
+- [o] \$500,000; \$350,000
+  > The liability is the \$500,000 best estimate, measured on its own, and the probable recovery is the loss less the deductible, reported separately as an asset.
+
+Kodiak accrues the probable, estimable loss at its best estimate, \$500,000. The insurer's acceptance makes a recovery probable, so Kodiak also recognizes a receivable for \$500,000 - \$150,000 = \$350,000, which does not exceed the loss recognized; the policy limit is not reached. Offsetting requires amounts owed between the same two parties, so the liability and the receivable are reported gross, while in the income statement the recovery reduces the loss to a net \$150,000:
+
+```journal
+Dec 31, Year 1
+Dr. Litigation loss[lo] 150,000
+Dr. Insurance receivable[a] 350,000
+    Cr. Litigation liability[l] 500,000
+```
+
+</MultipleChoice>
+
 ### Events After the Balance Sheet Date {/* #events-after-the-balance-sheet-date */}
 
 The likelihood test is applied as of the balance sheet date, but evidence keeps arriving until the statements are issued (or, for an entity that is not an SEC filer, available to be issued). Information in that window about a condition that **existed at year-end** is used to decide whether to accrue and how much. If Kodiak settles its lawsuit on February 10 for \$260,000, before its statements are issued, the settlement is the best evidence of the year-end loss: Kodiak accrues \$260,000, an increase of \$60,000 over the \$200,000 minimum. A loss from an event **after** year-end, such as a lawsuit over a January accident, is never accrued in the year-end statements. It is disclosed if leaving it out would make the statements misleading.
 
 In a simulation, the facts usually come from documents such as a letter from the company's lawyer, board minutes, or a contract. Read them for three things: the likelihood of loss, any estimate or range, and when the underlying event happened. What counts is when the event behind the claim occurred, not when the claim was filed or the notice arrived. The [Subsequent Events](../special-topics-and-transactions/subsequent-events.md#type-i-recognized-subsequent-events) chapter covers that timing.
+
+<MultipleChoice>
+
+Cub Entertainment's financial statements for the year ended December 31, Year 1, will be issued on March 10, Year 2. Which of the following should Cub accrue as a liability in its December 31, Year 1, balance sheet?
+
+- A loss on a suit over a January, Year 2, accident that counsel expects Cub to lose
+  > The accident happened after year-end, so no condition existed at the balance sheet date. Cub discloses the suit if leaving it out would make the statements misleading, but it does not accrue it.
+- A loss on a suit over a Year 1 accident that counsel considers reasonably possible
+  > A loss that is reasonably possible but not probable is disclosed with an estimate or range, not accrued, whenever the underlying event occurred.
+- [o] A loss on a suit over a Year 1 accident that Cub settled in February, Year 2
+  > The accident, and so the condition, existed at year-end. The settlement, reached before the statements are issued, is the best evidence of the loss at December 31, Year 1, so Cub accrues it.
+- The balance due on a noncancelable Year 1 contract for a ride to be delivered in Year 2
+  > This is an unexecuted commitment. Neither party has performed, so Cub discloses the commitment if it is significant but records no liability.
+
+Information that arrives after year-end but before the statements are issued is used to measure conditions that existed at the balance sheet date. The settlement of a suit over a Year 1 accident shows the loss that existed at December 31, Year 1, so Cub accrues the settlement amount. A suit over an accident after year-end is a nonrecognized subsequent event, a reasonably possible loss is disclosed only, and an unexecuted purchase commitment is disclosed rather than recorded.
+
+</MultipleChoice>
 
 ---
 
@@ -107,6 +188,23 @@ Dr. Cash[a] 27,000
 Each year Bear Co. reduces the liability by \$9,000 (debit guarantee liability, credit guarantee fee income), and it discloses the \$900,000 maximum potential payment.
 
 **Exceptions to recognition, not to disclosure.** A parent's guarantee of its subsidiary's debt, a subsidiary's guarantee of its parent's debt, and guarantees between companies under common control are disclosed but not recognized. Product warranties are a kind of guarantee too, but they follow the warranty rules below.
+
+<MultipleChoice>
+
+On January 1, Year 1, Panda Industries issued each of the following guarantees. In every case, the chance that Panda will have to pay is remote. For which guarantee must Panda recognize a liability at inception for the fair value of its obligation to stand ready to perform?
+
+- A guarantee of a bank loan made to Panda's wholly owned subsidiary
+  > A parent's guarantee of its subsidiary's debt is excepted from the recognition rule. Panda discloses it, with the maximum potential payments, but records no liability.
+- A guarantee of bonds issued by the parent company that controls Panda
+  > A subsidiary's guarantee of its parent's debt is also excepted from recognition, though it must be disclosed.
+- [o] A guarantee of a bank loan made to an unrelated dealer, for a fee
+  > A guarantee of an unrelated party's debt falls under the recognition rule, so Panda records a liability for its stand-ready obligation, measured at the fee received, even though default is remote.
+- A one-year warranty that Panda's products will work as specified
+  > Product warranties follow the warranty rules: Panda accrues the expected cost of claims when it makes the sale. They are not measured as a stand-ready obligation at fair value.
+
+A guarantor recognizes a liability at inception for the fair value of its obligation to stand ready to perform, even when payment is remote. An arm's-length fee from an unrelated party is used as that fair value, and the liability is reduced as Panda is released from risk. Guarantees between a parent and its subsidiaries, or between companies under common control, are excepted from recognition but not from disclosure. Product warranties are guarantees too, but they follow their own rules.
+
+</MultipleChoice>
 
 ---
 
@@ -209,6 +307,32 @@ Dr. Warranty expense[x] 180
 </Tabs>
 
 The notes describe the company's warranty accounting and reconcile the warranty liability for the period: the beginning balance, accruals for warranties issued, payments, any change in estimates for earlier warranties, and the ending balance.
+
+<MultipleChoice>
+
+Grizzly Inc. sells scooters for \$900 each with a two-year assurance-type warranty. Experience shows that 5% of scooters need warranty repairs, at an average cost of \$120 per claim. Grizzly sold 6,000 scooters in Year 2. Its warranty liability was \$40,000 at January 1, Year 2, and it paid \$45,000 of warranty claims during Year 2 on scooters sold in both years. What amount should Grizzly report as warranty liability in its December 31, Year 2, balance sheet?
+
+- [o] \$31,000
+  > The \$40,000 beginning balance plus the \$36,000 accrual for Year 2 sales, less the \$45,000 of claims paid.
+- \$36,000
+  > This is only the accrual for Year 2 sales. The liability also carries the balance left from earlier sales and is reduced by the claims paid.
+- \$40,000
+  > This expenses claims as they are paid and leaves the liability unchanged. An assurance-type warranty is expensed in the year of sale, and later claims reduce the liability.
+- \$76,000
+  > This adds the Year 2 accrual to the beginning balance but does not subtract the \$45,000 of claims paid, which settle part of the liability.
+
+The expected cost of claims on Year 2 sales is 6,000 × 5% × \$120 = \$36,000, accrued as warranty expense in Year 2. Claims paid reduce the liability, whichever year's sales they relate to:
+
+| Warranty liability | Amount |
+|---|---:|
+| Balance, January 1, Year 2 | \$40,000 |
+| Accrual for Year 2 sales | 36,000 |
+| Claims paid | (45,000) |
+| Balance, December 31, Year 2 | \$31,000 |
+
+The \$900 selling price is not used: the accrual depends on the expected number of claims and their cost.
+
+</MultipleChoice>
 
 ### Premium Offers {/* #premium-offers */}
 
