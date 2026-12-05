@@ -31,6 +31,23 @@ Work every message the same way:
 
 On Form 1040, the order of the fixes matters. AGI drives the medical and charitable floors, the SALT cap phase-down, the IRA and Schedule 1-A phase-outs, and the overall limit for the 37% bracket, so fix gross income and the adjustments first and then review every deduction that depends on AGI. And never make a message go away without fixing its cause, by overriding a computed line, deleting an information return, or suppressing the message: an income item left off the return is still on the IRS's copy of the Form 1099.
 
+<MultipleChoice>
+
+While reviewing a 2026 joint return, a reviewer finds that a Form 1099-INT reporting \$12,000 of taxable bank interest was never entered. Before the correction, the couple's AGI is about \$150,000. Neither spouse has self-employment income. They itemize deductions, including medical expenses, real property taxes well below the SALT cap, and home mortgage interest. After entering the interest, which deduction should the reviewer recompute?
+
+- Home mortgage interest
+  > Qualified residence interest depends on the acquisition debt and the interest paid, not on AGI, so more interest income does not change it.
+- Real property taxes
+  > The SALT cap phases down only for MAGI above \$505,000, and these taxes are well below the cap, so the correction does not affect them.
+- Half of self-employment tax
+  > Neither spouse has self-employment income, and bank interest is not self-employment income, so there is no deduction for self-employment tax to change.
+- [o] Medical expenses
+  > Medical expenses are deductible only above 7.5% of AGI. Adding \$12,000 to AGI raises the floor by \$900 and lowers the deduction.
+
+A change to gross income flows through AGI to every deduction that depends on it. The medical expense deduction is the amount above 7.5% of AGI, so \$12,000 more AGI raises the floor by \$900 and lowers the deduction by up to \$900. Mortgage interest does not depend on AGI, and neither do real property taxes below the SALT cap when MAGI is under \$505,000. That is why a reviewer finishes AGI first and then rechecks every AGI-based floor and phase-out.
+
+</MultipleChoice>
+
 ## Where Items Go on the 2026 Form 1040 {/* #where-items-go-on-the-2026-form-1040 */}
 
 The line numbers below follow the 2026 forms: the final Form 1040 and Schedules 1, 1-A, B, E, and SE, and the IRS's 2026 drafts of Schedules A and D and Form 8949. The IRS renumbers lines from time to time, so on the exam, use the form excerpt you are given.
@@ -59,6 +76,50 @@ The line numbers below follow the 2026 forms: the final Form 1040 and Schedules 
 Form 1040 totals income on line 9, subtracts the adjustments from Schedule 1 (line 10) to reach **AGI** on line 11a, and subtracts the deductions on lines 12e through 13b (totaled on line 14) to reach **taxable income** on line 15.
 
 The One Big Beautiful Bill Act (OBBBA) shows up on several forms. **Schedule 1-A, Additional Deductions**, has a part for each temporary deduction (qualified tips, qualified overtime, car loan interest, and the enhanced deduction for seniors), each with its own MAGI phase-out. On **Schedule A**, line 5e applies the 2026 SALT cap and its phase-down, line 13 takes charitable gifts after the 0.5%-of-AGI floor, and line 18 tests for the overall limit in the 37% bracket. And the 2026 Form 1040 adds line 12f for the non-itemizer charitable deduction and swaps the Schedule 1-A and QBI lines (13a and 13b) from their 2025 order, so read line descriptions rather than memorizing numbers.
+
+<MultipleChoice>
+
+A taxpayer received each of the following in 2026. Which of them is excluded from gross income but must still be reported on Form 1040?
+
+- A cash gift from a parent
+  > Gifts are excluded under §102 and are not reported on the recipient's Form 1040. A large gift may require the donor to file a gift tax return.
+- Life insurance proceeds paid at death
+  > Life insurance proceeds paid because of the insured's death are excluded under §101 and do not appear on Form 1040. Only a taxable part, such as interest on proceeds paid in installments, is reported.
+- Damages received for a broken leg
+  > Compensatory damages for a physical injury are excluded under §104(a)(2) and are not reported on Form 1040.
+- [o] Interest on bonds issued by a city
+  > Municipal bond interest is excluded under §103, but it is reported on its own line, outside total income, because it counts in provisional income for taxing Social Security benefits.
+
+All four items are excluded from gross income. Only tax-exempt interest is still reported: the amount in box 8 of Form 1099-INT goes on line 2a, which is not part of total income. It is reported because it counts in provisional income when Social Security benefits are taxed. Gifts, life insurance paid at death, and physical injury damages are not reported at all, so a reviewer who finds one of them on Schedule 1 should take it off.
+
+</MultipleChoice>
+
+### Retirement Distributions and Social Security Benefits {/* #retirement-distributions-and-social-security-benefits */}
+
+Two more information returns feed the income lines. **Form 1099-R** reports distributions from pensions, 401(k) plans, and IRAs: the gross distribution in box 1, the taxable amount in box 2a (which the payer may leave undetermined), federal tax withheld in box 4, and a distribution code in box 7. Form 1040 shows each gross distribution and its taxable part on separate lines, so the reviewer's job is to decide the taxable part from the facts, not to copy box 1. Three checks catch most errors:
+
+- **Rollovers.** A direct rollover (code G) to a traditional IRA or another employer plan is not taxable. When an employer plan pays an eligible rollover distribution to the participant instead, it must withhold 20%, and only the amount the participant deposits in an IRA or another plan within 60 days escapes tax. To roll over the whole distribution, the participant must make up the withheld amount from other funds; any part not rolled over is taxable.
+- **Early distributions.** Code 1 means the participant was under 59½ and the payer knows of no exception. The taxable amount not rolled over also bears the 10% additional tax unless an exception applies, such as separation from an employer's service in or after the year the employee turns 55 (for an employer plan, not an IRA), disability, or a series of substantially equal periodic payments.
+- **Basis.** Nondeductible IRA contributions tracked on Form 8606 come out tax free in proportion to the value of all of the taxpayer's traditional, SEP, and SIMPLE IRAs, so a taxpayer with basis owes tax on less than the gross distribution.
+
+**Form SSA-1099** reports Social Security benefits in box 5. The taxable part comes from the provisional income computation in [Gross Income](./gross-income.md#retirement-income-and-social-security), and because provisional income includes tax-exempt interest, an error on line 2a can change taxable benefits too.
+
+<MultipleChoice>
+
+In June 2026, Ana, age 52, leaves her job at Polar Inc. and takes a distribution of her \$50,000 balance in its 401(k) plan. The plan withholds 20% for federal income tax and pays her \$40,000, and her Form 1099-R shows code 1 in box 7. In July, she deposits the \$40,000 in a traditional IRA. She has no basis in the plan. What amount of the distribution must Ana include in gross income, and what is her 10% additional tax on early distributions, respectively?
+
+- \$0; \$0
+  > This treats the whole distribution as rolled over. Only the \$40,000 Ana deposited within 60 days escapes tax; the \$10,000 withheld was not rolled over.
+- \$10,000; \$0
+  > This includes the right amount but misses the additional tax. Ana is under 59½ and left her job before the year she turns 55, so no exception applies.
+- [o] \$10,000; \$1,000
+  > The \$10,000 withheld and not rolled over is taxable, and because Ana is 52 and no exception applies, it also bears a 10% additional tax of \$1,000.
+- \$50,000; \$5,000
+  > This ignores the rollover. The \$40,000 deposited in an IRA within 60 days is neither taxable nor subject to the additional tax.
+
+A distribution paid to the participant rather than rolled over directly is subject to 20% withholding, and only the amount deposited in an IRA or another plan within 60 days is excluded. Ana rolled over \$40,000, so the \$10,000 withheld is taxable because she did not make it up from other funds. She is under 59½, and the exception for leaving an employer applies only to a separation in or after the year the employee turns 55, so the \$10,000 also bears the 10% additional tax of \$1,000. The \$10,000 withheld is credited against her 2026 tax as a payment.
+
+</MultipleChoice>
 
 ---
 
@@ -186,6 +247,23 @@ The corrections pull in opposite directions:
 
 Look at how little the totals moved. The draft included \$206,000 of excluded items (the municipal interest and the life insurance) and left out \$180,000 of taxable items (the punitive damages and the guaranteed payments), so total income was off by only \$26,000. A reviewer who compared total income with last year's would have seen nothing wrong; only tracing each line to its source found the errors. And AGI fell by \$24,142 while taxable income rose by \$6,137, because the SALT phase-down took back more than the AGI corrections gave.
 
+<MultipleChoice>
+
+Hugo and Mei file a joint 2026 return and had family coverage under a high-deductible health plan all year. Hugo's Form W-2 shows \$3,000 in box 12 with code W, and the Form 5498-SA for his HSA shows 2026 contributions of \$8,000: the \$3,000 from his employer and \$5,000 that Hugo deposited from the couple's checking account. The 2026 HSA limit for family coverage is \$8,750. The draft return deducts \$8,000 on Form 8889 and Schedule 1. What is the correct HSA deduction?
+
+- [o] \$5,000
+  > Only Hugo's own \$5,000 deposit is deductible. The employer's \$3,000 was already excluded from his wages in box 1.
+- \$5,750
+  > This deducts the room left under the limit (\$8,750 - \$3,000). The deduction is limited to what the taxpayer actually contributed, \$5,000.
+- \$8,000
+  > This is the draft's figure. It deducts the employer's \$3,000 again, although that amount was already excluded from Hugo's wages.
+- \$8,750
+  > This deducts the annual limit. The limit caps total contributions; the deduction is the taxpayer's own contributions within it.
+
+Employer contributions to an HSA, reported in Form W-2, box 12, with code W, are excluded from box 1 wages, so they are never deducted a second time. Only contributions the taxpayer makes personally are an adjustment to income. Total contributions of \$8,000 are within the \$8,750 family limit, so all \$5,000 that Hugo deposited is deductible, and Schedule 1 falls by \$3,000.
+
+</MultipleChoice>
+
 ---
 
 ## Exercise 2: Avery (Losses) {/* #exercise-2-avery-losses */}
@@ -207,7 +285,7 @@ Notes from the client file:
 1. For the Panda Industries sale, the Form 1099-B also reports \$4,000 in box 1g (wash sale loss disallowed). On November 24, 2026, Avery bought 100 shares of Panda Industries in the same account for \$6,500.
 2. Avery's 2025 Capital Loss Carryover Worksheet shows a carryover to 2026 of \$20,000, all long-term (short-term carryover \$0).
 3. In June 2026 Avery sold for \$9,000 the fishing boat she used for weekend recreation. She bought it in 2021 for \$20,000. No Form 1099 was issued.
-4. Avery keeps bees and sells honey and beeswax candles at a weekend farmers' market: \$6,000 of sales and \$9,500 of expenses in 2026. It has lost money every year since she started in 2022. She has no separate bank account or business plan, keeps receipts in a box, and does it because she enjoys it.
+4. Avery keeps bees and sells honey and beeswax candles at a weekend farmers' market: \$6,000 of sales and \$9,500 of expenses in 2026 for market booth fees, travel, and new hives. It has lost money every year since she started in 2022. She has no separate bank account or business plan, keeps receipts in a box, and does it because she enjoys it.
 5. Avery's Schedule K-1 (Form 1120-S) from Kodiak Outfitters reports her 40% share of an ordinary business loss, \$50,000, in box 1, and no other items or distributions. She works about 2,000 hours a year in the business.
 6. Avery's stock basis at January 1, 2026 was \$20,000. In 2024 she lent the corporation \$10,000 under a written note, still outstanding. She has also personally guaranteed the corporation's \$200,000 bank line of credit.
 
@@ -306,6 +384,23 @@ The corrected return also carries these amounts into 2027, and the reviewer shou
 
 The \$30,000 allowed loss also gives Avery no QBI deduction for 2026 and carries forward to reduce her qualified business income in 2027.
 
+<MultipleChoice>
+
+Dale, who files single, has the following for 2026: a \$4,000 short-term gain from selling stock, a \$5,000 long-term loss from selling stock, and a \$9,000 long-term capital loss carryover from 2025. Dale also sold the car he drove to work and on vacations at a \$6,000 loss. What is Dale's capital loss carryover to 2027?
+
+- [o] \$7,000, all long-term
+  > The \$4,000 net short-term gain offsets part of the \$14,000 net long-term loss, leaving a \$10,000 net capital loss. Dale deducts \$3,000 and carries \$7,000 forward as long-term.
+- \$7,000, of which \$2,000 is short-term
+  > This treats the 2025 carryover as short-term. A carryover keeps its character, so the \$9,000 joins the long-term group, and the short-term group ends with a gain.
+- \$10,000, all long-term
+  > This carries forward the whole net capital loss. Dale first deducts \$3,000 of it against ordinary income in 2026.
+- \$13,000, all long-term
+  > This includes the \$6,000 loss on the car. A loss on personal-use property is never deductible.
+
+Net each group first. Short-term: a \$4,000 gain. Long-term: the \$5,000 loss plus the \$9,000 long-term carryover, a \$14,000 loss. Offsetting them leaves a \$10,000 net capital loss, long-term in character because the short-term group had a gain. Dale deducts \$3,000 in 2026 and carries \$7,000 to 2027, all long-term. The car loss is a personal-use loss, which is not deductible and does not enter the netting at all.
+
+</MultipleChoice>
+
 ---
 
 ## Review Checklist {/* #review-checklist */}
@@ -323,6 +418,32 @@ The \$30,000 allowed loss also gives Avery no QBI deduction for 2026 and carries
 For each flagged item, ask two questions: which line is it on, and which line should it be on? Then trace the effect through AGI to taxable income, fixing AGI before any deduction that depends on it. Expect errors that offset each other, so a total that looks reasonable proves nothing. Expect at least one message that is correct as reported, such as a zero QBI deduction for an SSTB above the phase-in range or a nonpassive loss for an owner who works full time; the right response is an explanation, not a change. And when a loss is limited, check what carries forward as carefully as what is deducted.
 
 :::
+
+<MultipleChoice>
+
+A draft 2026 return for Kim reports the following items on Schedule 1 as other income:
+
+| Item | Amount |
+|---|---:|
+| Inheritance from her aunt | \$25,000 |
+| Compensatory damages for a back injury in a car accident | 40,000 |
+| Punitive damages in the same case (Form 1099-MISC) | 8,000 |
+| Fees for playing music at weddings, an activity not engaged in for profit (expenses of \$4,500) | 3,000 |
+
+What total amount of these items should be included in gross income?
+
+- \$3,000
+  > This excludes the punitive damages along with the compensatory damages. Punitive damages are taxable even in a physical injury case.
+- \$6,500
+  > This nets the \$4,500 of hobby expenses against the income. Hobby income is taxable in full, and hobby expenses are not deductible at all.
+- \$8,000
+  > This leaves out the wedding fees because the activity lost money. Income from an activity not engaged in for profit is included in full, whatever its expenses.
+- [o] \$11,000
+  > The punitive damages (\$8,000) and the fees from the hobby (\$3,000) are taxable. The inheritance and the damages for the physical injury are excluded.
+
+Reading the "other income" lines against the source documents sorts these items. The inheritance is excluded under §102 and the compensatory damages for a physical injury under §104(a)(2), so both come off the return. Punitive damages are taxable even when they arise from a physical injury, and income from an activity not engaged in for profit is taxable in full while its expenses are not deductible. Gross income from these items is \$8,000 + \$3,000 = \$11,000, with the hobby income moving to its own line (Schedule 1, line 8j).
+
+</MultipleChoice>
 
 ## Summary {/* #summary */}
 

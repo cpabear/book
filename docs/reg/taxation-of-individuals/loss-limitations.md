@@ -73,6 +73,23 @@ Other **nonrecourse** debt does not count. That is the usual gap between basis a
 
 > **Example:** Nora contributes \$20,000 cash to Grizzly Partners, which buys equipment with a nonrecourse loan; Nora's share of the loan is \$30,000. Her basis is \$50,000, but she has only \$20,000 at risk. If the partnership allocates her a \$35,000 loss, all of it clears the basis hurdle, but the at-risk rule allows only **\$20,000**. The other \$15,000 is suspended until her amount at risk increases.
 
+<MultipleChoice>
+
+At the start of 2026, Rory contributes \$30,000 of cash to Polar Partners for a 25% interest. Rory's share of the partnership's liabilities is \$20,000 of recourse debt, for which Rory is personally liable, and \$40,000 of nonrecourse debt that is not qualified nonrecourse financing. For 2026, Polar allocates Rory an ordinary loss of \$100,000. Rory materially participates in the business, and the excess business loss limit does not apply. What amount of the loss may Rory deduct for 2026?
+
+- \$30,000
+  > This counts only the cash contributed. Rory is also at risk for the \$20,000 of recourse debt for which Rory is personally liable.
+- [o] \$50,000
+  > Rory's \$90,000 basis allows the first \$90,000 of the loss, but only \$50,000 (the cash plus the recourse debt) is at risk, so \$50,000 is deductible.
+- \$90,000
+  > This stops at the basis limit. A partner's share of ordinary nonrecourse debt adds to basis but not to the amount at risk.
+- \$100,000
+  > This deducts the whole loss. The loss is limited first to Rory's basis (\$90,000) and then to the amount at risk (\$50,000).
+
+Rory's basis is the \$30,000 contribution plus the share of all partnership liabilities, \$20,000 + \$40,000, or \$90,000, so \$90,000 of the loss clears the basis hurdle and \$10,000 is suspended. The amount at risk counts cash and debt for which Rory is personally liable, but not ordinary nonrecourse debt: \$30,000 + \$20,000 = \$50,000. Rory deducts \$50,000, and the other \$40,000 that cleared the basis hurdle is suspended under the at-risk rules until the amount at risk increases. Because Rory materially participates, the passive activity rules do not limit the loss.
+
+</MultipleChoice>
+
 ### Hurdle 3: Passive Activity Losses (§469) {/* #hurdle-3-passive-activity-losses-469 */}
 
 A **passive activity** is a trade or business in which the taxpayer does not **materially participate**, plus (generally) any rental activity. Losses from passive activities can offset only **passive income**. Unused passive losses are suspended and carried forward.
@@ -98,6 +115,23 @@ The 500-hour test is the one most often tested. A question that says the taxpaye
 An individual who owns at least 10% of a rental real estate activity and **actively participates** in it (a lower bar than material participation, met by approving tenants and setting rents) may deduct up to **\$25,000** of rental losses against nonpassive income each year. The allowance shrinks by 50% of modified AGI over \$100,000 and is gone at \$150,000. These amounts are fixed by statute. An MFS filer who lived with his or her spouse at any time during the year gets no allowance.
 
 > **Example:** Sam actively participates in a rental property that produces a \$30,000 loss, and Sam's modified AGI is \$120,000. The allowance is reduced by 50% × (\$120,000 - \$100,000) = \$10,000, leaving \$15,000. Sam deducts **\$15,000** and suspends the other \$15,000.
+
+<MultipleChoice>
+
+In 2026, Carla owns a rental house outright and actively participates in managing it: she approves tenants, sets the rent, and arranges repairs. The house produces a \$28,000 net loss. Carla files single, her modified AGI is \$112,000, and she has no passive income. What amount of the rental loss may Carla deduct in 2026?
+
+- \$0
+  > Rental losses are passive, but an owner who actively participates may deduct up to \$25,000 of them against nonpassive income, an allowance that Carla's MAGI reduces to \$19,000.
+- \$9,000
+  > This is the part of the loss that is suspended (\$28,000 - \$19,000), not the part Carla may deduct.
+- [o] \$19,000
+  > The \$25,000 allowance is reduced by 50% × (\$112,000 - \$100,000) = \$6,000, to \$19,000, and the \$28,000 loss exceeds it.
+- \$25,000
+  > This is the full allowance without the phase-out. The allowance is reduced by 50% of modified AGI over \$100,000.
+
+Rental activities are passive, so Carla's loss could normally offset only passive income, and she has none. Because she owns at least 10% of the property and actively participates, she qualifies for the \$25,000 allowance, which shrinks by half of her MAGI over \$100,000: \$25,000 - 50% × \$12,000 = \$19,000. She deducts \$19,000 and suspends the other \$9,000, which carries forward until she has passive income or sells the house.
+
+</MultipleChoice>
 
 #### Disposing of a Passive Activity {/* #disposing-of-a-passive-activity */}
 
@@ -127,7 +161,7 @@ If an activity is **not engaged in for profit**, its losses cannot offset other 
 
 An activity that shows a profit in **3 of the last 5 years** (2 of 7 for horse breeding, training, showing, or racing) is presumed to be engaged in for profit. The presumption can be rebutted, and a taxpayer who misses it can still prove a profit motive.
 
-Once an activity is a hobby, its gross income is fully taxable as other income on Schedule 1, and its expenses are **not deductible at all**. Before 2018, hobby expenses were miscellaneous itemized deductions subject to the 2% floor; that category was suspended for 2018 through 2025, and OBBBA eliminated it permanently.
+Once an activity is a hobby, its gross income is fully taxable as other income on Schedule 1, and its expenses are **not deductible at all**. For a hobby that sells goods, gross income is sales minus the cost of the goods sold, because that cost reduces gross receipts rather than being deducted; every other expense is lost. Before 2018, hobby expenses were miscellaneous itemized deductions subject to the 2% floor; that category was suspended for 2018 through 2025, and OBBBA eliminated it permanently.
 
 > **Example:** Alex breeds show dogs as a hobby, selling puppies for \$8,000 and spending \$15,000 on the activity. Alex reports the \$8,000 as income and deducts **none** of the expenses, so the hobby adds \$8,000 to taxable income even though it lost money.
 
@@ -146,7 +180,26 @@ A **wash sale** occurs when a taxpayer sells stock or securities at a loss and a
 
 > **Example:** On November 10, Jordan sells 100 shares of Panda Industries stock at a \$4,000 loss. On November 28, Jordan buys 100 shares of Panda Industries for \$6,000. The \$4,000 loss is disallowed, and Jordan's basis in the new shares is \$6,000 + \$4,000 = **\$10,000**.
 
+The window counts calendar days and ignores the end of the tax year. A loss sale in late December followed by a purchase in early January is a wash sale, so the loss is disallowed on the return for the year of the sale.
+
 The statute covers "stock or securities." Under current law, no statute or guidance extends it to digital assets such as bitcoin that are not securities, so a taxpayer may sell such an asset at a loss and buy it back right away and still deduct the loss.
+
+<MultipleChoice>
+
+On December 20, 2026, Casey sells 100 shares of Grizzly Inc. stock for \$8,000. Casey bought the shares in 2024 for \$11,000. On January 10, 2027, Casey buys 100 shares of Grizzly Inc. stock for \$8,500. What is Casey's basis in the shares bought on January 10, 2027?
+
+- \$8,000
+  > This is the amount Casey received for the shares sold, not the cost of the new shares. Replacement shares start from their own \$8,500 cost, plus the disallowed loss.
+- \$8,500
+  > This is the cost of the new shares alone. The purchase falls within 30 days after the sale, so the \$3,000 loss is disallowed and added to their basis, even though the purchase is in the next tax year.
+- \$11,000
+  > This carries over the basis of the shares sold. Under the wash sale rule, the replacement shares take their own cost plus the disallowed loss.
+- [o] \$11,500
+  > The \$3,000 loss on the December sale is disallowed because Casey bought identical stock 21 days later, and it is added to the \$8,500 cost of the new shares.
+
+Casey's \$3,000 loss (\$11,000 of basis less \$8,000 of proceeds) is a wash sale, because Casey bought substantially identical stock within 30 days after the sale. The window ignores the year-end, so the 2026 loss is disallowed even though the purchase is in 2027. The disallowed loss is added to the cost of the replacement shares, \$8,500 + \$3,000 = \$11,500, and their holding period includes the time Casey held the shares sold, so they are already long-term.
+
+</MultipleChoice>
 
 ---
 

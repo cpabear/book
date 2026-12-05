@@ -88,6 +88,23 @@ Under a pre-2019 instrument, a payment counts as deductible alimony only if it i
 
 > **Example:** Derek pays his former spouse \$2,000 a month under a divorce decree entered in 2017, of which \$800 is designated as child support. Derek deducts \$1,200 a month (\$14,400 a year) as alimony, and his former spouse includes the same \$14,400 in income. If the decree had been entered in 2020, none of the \$2,000 would be deductible or taxable.
 
+<MultipleChoice>
+
+Under a divorce decree entered in 2017, Sam pays his former spouse \$3,000 a month. The decree does not designate any part of the payments as child support, but it reduces the payments to \$2,000 a month when the couple's daughter turns 18, in 2029. The payments are made in cash, the former spouses live apart, and the obligation ends at the former spouse's death. In 2026, Sam pays \$36,000. What amount may Sam deduct as alimony for 2026?
+
+- \$0
+  > This applies the rule for instruments executed after 2018. Sam's decree was entered in 2017, so qualifying alimony is still deductible.
+- \$12,000
+  > This deducts the \$1,000 a month that ends when the daughter turns 18. That part is treated as child support, which is never deductible; the \$2,000 that continues is the alimony.
+- [o] \$24,000
+  > The \$1,000 reduction tied to the daughter's 18th birthday is treated as child support, so only \$2,000 a month, or \$24,000 for the year, is deductible alimony.
+- \$36,000
+  > This deducts every payment. Although the decree does not label any part as child support, an amount that ends on a child-related event is treated as child support.
+
+Under a divorce or separation instrument executed before 2019, alimony is deductible by the payor and taxable to the payee. Child support is never deductible, and the amount by which payments will drop when a child reaches a certain age is treated as child support even if the decree does not call it that. Of Sam's \$3,000 monthly payment, \$1,000 is child support and \$2,000 is alimony: \$2,000 × 12 = \$24,000 is deductible, and his former spouse includes the same \$24,000 in income.
+
+</MultipleChoice>
+
 ---
 
 ## IRA Contributions {/* #ira-contributions */}
@@ -146,6 +163,32 @@ Qualifying expenses include payments to physicians, dentists, and other practiti
 
 > **Example:** Grace has AGI of \$80,000 and pays \$9,500 of unreimbursed medical expenses. The floor is \$80,000 × 7.5% = \$6,000, so she deducts \$9,500 - \$6,000 = **\$3,500** on Schedule A.
 
+<MultipleChoice>
+
+In 2026, Felix has AGI of \$60,000 and itemizes his deductions. He paid the following for his own care:
+
+| Item | Amount |
+|---|---:|
+| Doctor and hospital bills | \$7,000 |
+| Health insurance premiums, paid with after-tax dollars | 2,400 |
+| Prescription drugs | 800 |
+| Over-the-counter pain relievers and vitamins | 300 |
+
+His insurance company reimbursed \$2,000 of the doctor and hospital bills. What amount may Felix deduct for medical expenses for 2026?
+
+- \$2,200
+  > This subtracts a floor of 10% of AGI (\$6,000). The floor is 7.5% of AGI, or \$4,500.
+- [o] \$3,700
+  > Qualifying expenses are \$5,000 of unreimbursed doctor and hospital bills, \$2,400 of premiums, and \$800 of prescriptions, or \$8,200, and Felix deducts the \$3,700 above the \$4,500 floor.
+- \$4,000
+  > This counts the over-the-counter pain relievers and vitamins. Over-the-counter medicines other than insulin are not deductible medical expenses.
+- \$5,700
+  > This ignores the \$2,000 insurance reimbursement. Only expenses the taxpayer bears are deductible.
+
+Deductible medical expenses are those paid and not reimbursed: \$7,000 - \$2,000 = \$5,000 of doctor and hospital bills, \$2,400 of health insurance premiums paid with after-tax dollars, and \$800 of prescription drugs, for \$8,200. Over-the-counter items other than insulin do not count. Only the amount above 7.5% of AGI (\$60,000 × 7.5% = \$4,500) is deductible: \$8,200 - \$4,500 = \$3,700.
+
+</MultipleChoice>
+
 ---
 
 ## State and Local Taxes (SALT) {/* #state-and-local-taxes-salt */}
@@ -179,6 +222,23 @@ The cap applies only to taxes claimed as personal itemized deductions. Taxes pai
 
 A refund of state income tax deducted in an earlier year may be taxable under the tax benefit rule, and the SALT cap can shrink the taxable part. See [Gross Income](./gross-income.md).
 
+<MultipleChoice>
+
+In 2026, Lena, who files single, has MAGI of \$545,000 and itemizes her deductions. During the year she pays \$32,000 of state income tax, \$14,000 of real property tax on her home, and \$2,000 of state general sales tax. For 2026, the SALT cap is \$40,400, reduced by 30% of MAGI above \$505,000 but not below \$10,000. What amount may Lena deduct for state and local taxes?
+
+- \$10,000
+  > This applies the \$10,000 floor, as if the phase-down had used up the cap. The floor matters only when MAGI is high enough to cut the cap below \$10,000, which takes MAGI of more than about \$606,000.
+- [o] \$28,400
+  > Lena's MAGI is \$40,000 over the threshold, which cuts the cap by \$12,000 to \$28,400. Her income and property taxes of \$46,000 exceed it.
+- \$40,400
+  > This uses the full cap and skips the phase-down. Lena's MAGI exceeds \$505,000, so the cap shrinks by 30% of the excess.
+- \$46,000
+  > This deducts the income and property taxes in full. The SALT cap limits the combined deduction for state and local income or sales taxes and property taxes.
+
+A taxpayer deducts state income tax or general sales tax, not both, so Lena takes the larger income tax: \$32,000 + \$14,000 = \$46,000 of deductible taxes before the cap. The cap is reduced by 30% × (\$545,000 - \$505,000) = \$12,000, from \$40,400 to \$28,400, which is above the \$10,000 floor. Her deduction is the lesser of \$46,000 or \$28,400.
+
+</MultipleChoice>
+
 ---
 
 ## Charitable Contributions {/* #charitable-contributions */}
@@ -206,6 +266,23 @@ Every gift needs records. A gift of \$250 or more requires a written acknowledgm
 > **Example (cash):** In 2026, Nora has AGI of \$80,000 and gives \$6,000 of cash to her church. The 60% limit (\$48,000) does not bind. The 0.5% floor is \$400, so if Nora itemizes she deducts **\$5,600**. If she takes the standard deduction instead, she can still deduct **\$1,000** as a non-itemizer.
 
 > **Example (property):** In 2026, Hank has AGI of \$100,000. He gives a public charity inventory from his sole proprietorship with a basis of \$10,000 and an FMV of \$14,000, plus stock held for three years with an FMV of \$30,000. The inventory is ordinary income property, so it counts at its \$10,000 basis (limit \$50,000). The stock counts at its \$30,000 FMV (limit \$30,000). The \$40,000 total is within the limits, and after the \$500 floor (0.5% × \$100,000) Hank deducts **\$39,500**.
+
+<MultipleChoice>
+
+In 2026, Vera has AGI of \$120,000 and itemizes her deductions. She gives \$8,000 of cash to her church. She also gives a public charity shares of stock she bought 8 months earlier for \$14,000, which are worth \$20,000 on the date of the gift. Vera has written acknowledgments for both gifts. What is Vera's charitable contribution deduction for 2026?
+
+- [o] \$21,400
+  > The stock, held one year or less, counts at its \$14,000 basis. With the \$8,000 of cash, the total is \$22,000, and the 0.5%-of-AGI floor (\$600) leaves \$21,400.
+- \$22,000
+  > This omits the floor. Starting in 2026, itemized charitable deductions are allowed only to the extent they exceed 0.5% of AGI, here \$600.
+- \$22,400
+  > This adds the \$1,000 deduction for cash gifts by non-itemizers. That deduction is available only to a taxpayer who takes the standard deduction, not on top of itemized deductions.
+- \$27,400
+  > This values the stock at its \$20,000 fair market value. Stock held one year or less is ordinary income property, deductible at the lesser of basis or fair market value.
+
+Cash to a public charity is deductible in full, up to 60% of AGI. Stock held one year or less is ordinary income property, deductible at the lesser of its basis (\$14,000) or fair market value (\$20,000), up to 50% of AGI. Neither limit binds at \$120,000 of AGI. The \$22,000 total is then reduced by the 0.5% floor, \$120,000 × 0.5% = \$600, for a deduction of \$21,400. Had Vera held the stock for more than a year, it would have counted at its \$20,000 fair market value.
+
+</MultipleChoice>
 
 ---
 
@@ -323,6 +400,23 @@ Work a QBI question in this order:
 
 :::
 
+<MultipleChoice>
+
+In 2026, Grant, who files single, owns Cub Bakery, a sole proprietorship that is not an SSTB. The bakery produces \$100,000 of qualified business income and paid \$30,000 of W-2 wages. Grant's taxable income before the QBI deduction is \$110,000, which includes \$20,000 of net long-term capital gain from selling stock. Grant's taxable income is well below the 2026 threshold at which the SSTB and W-2 wage limits begin to apply. What is Grant's QBI deduction for 2026?
+
+- \$16,000
+  > This subtracts the capital gain from QBI. The gain was never part of QBI; it is subtracted from taxable income in applying the overall limit.
+- [o] \$18,000
+  > The deduction is the lesser of 20% of QBI (\$20,000) or 20% of taxable income minus net capital gain: 20% × (\$110,000 - \$20,000) = \$18,000.
+- \$20,000
+  > This is 20% of QBI without the taxable income limit. The limit uses taxable income minus net capital gain, \$90,000, and 20% of that is lower.
+- \$22,000
+  > This takes 20% of taxable income, including the capital gain. The deduction starts from QBI and is limited to 20% of taxable income after subtracting net capital gain.
+
+Grant's taxable income is below the threshold, so the SSTB and W-2 wage limits do not apply, and the bakery's W-2 wages do not matter. The deduction is the lesser of 20% × \$100,000 = \$20,000 or 20% × (\$110,000 - \$20,000) = \$18,000. Net capital gain is subtracted in the taxable income limit because it is already taxed at preferential rates.
+
+</MultipleChoice>
+
 ### Senior Deduction (2025-2028) {/* #senior-deduction-2025-2028 */}
 
 For 2025 through 2028, each taxpayer who is 65 or older by year-end may deduct an extra **\$6,000**, on top of the additional standard deduction for age. On a joint return, each qualifying spouse gets one. Each \$6,000 is reduced by 6% of MAGI over \$75,000 (\$150,000 MFJ), so it disappears at MAGI of \$175,000 for a single filer and \$250,000 on a joint return. The qualifying person's SSN must be on the return, and married taxpayers must file jointly. The deduction does not change how Social Security benefits are taxed.
@@ -344,6 +438,23 @@ These two deductions take part of a worker's pay out of taxable income. The pay 
 > **Example (tips):** Kai, a single restaurant server, has \$18,000 of qualified tips and MAGI of \$60,000. He deducts **\$18,000**.
 
 > **Example (overtime):** Mia, a single warehouse employee with a regular rate of \$30 an hour, works 200 overtime hours at \$45 an hour, for \$9,000 of overtime pay. Her qualified overtime is only the premium: 200 × \$15 = **\$3,000** (one third of the \$9,000). If her MAGI were \$170,000, the deduction would be reduced by 20 × \$100 = \$2,000, to \$1,000.
+
+<MultipleChoice>
+
+In 2026, Leo, who files single, works as an hourly warehouse employee covered by the Fair Labor Standards Act (FLSA). His regular rate is \$24 an hour, and he is paid \$36 an hour for 300 overtime hours that the FLSA requires to be paid at time and a half. He also receives a \$2,000 year-end bonus. His MAGI is \$80,000, and his overtime is properly reported on his Form W-2. What is Leo's deduction for qualified overtime compensation for 2026?
+
+- [o] \$3,600
+  > Only the FLSA premium counts: 300 hours × \$12 (half of the \$24 regular rate) = \$3,600, and Leo's MAGI is below the \$150,000 phase-out threshold.
+- \$7,200
+  > This is the regular-rate part of the overtime pay (300 × \$24). That part is ordinary pay for the hours worked; only the half-time premium is qualified overtime.
+- \$10,800
+  > This deducts all of the overtime pay (300 × \$36). The deduction covers only the premium the FLSA requires, which is one third of time-and-a-half pay.
+- \$12,500
+  > This is the annual cap for a single filer, not the deduction. Leo's qualified overtime is well below the cap.
+
+Qualified overtime compensation is the FLSA-required premium above the regular rate: the "half" in time and a half. Leo's overtime pay of 300 × \$36 = \$10,800 is \$7,200 of regular pay and \$3,600 of premium. The deduction is capped at \$12,500 for a single filer and phases down by \$100 for each \$1,000 of MAGI over \$150,000, and neither limit affects Leo. The bonus is ordinary wages, and the \$3,600 is still subject to Social Security and Medicare taxes.
+
+</MultipleChoice>
 
 ### Car Loan Interest (2025-2028) {/* #car-loan-interest-2025-2028 */}
 

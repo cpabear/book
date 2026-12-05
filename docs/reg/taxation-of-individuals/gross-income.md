@@ -49,6 +49,32 @@ A fringe benefit is taxable compensation unless a specific section excludes it. 
 
 OBBBA also permanently ended two exclusions. Bicycle commuting reimbursements are now taxable, and so are moving expense reimbursements, except for members of the Armed Forces and certain intelligence-community employees.
 
+<MultipleChoice>
+
+In 2026, Polar Co. pays its sales manager, Iris, a salary of \$95,000. Polar also provides the following benefits:
+
+| Benefit | Amount |
+|---|---:|
+| Employer-paid premiums for Iris's health insurance | \$14,000 |
+| Group-term life insurance with \$50,000 of coverage (cost) | 300 |
+| Dependent care assistance under a qualified plan | 8,000 |
+| Reimbursement of moving expenses for a transfer to another office | 3,000 |
+
+Iris is not a member of the Armed Forces or the intelligence community. What amount should Iris include in gross income for 2026?
+
+- \$95,500
+  > This treats the moving reimbursement as excluded. OBBBA permanently ended that exclusion except for members of the Armed Forces and certain intelligence-community employees.
+- \$98,000
+  > This excludes all \$8,000 of dependent care assistance. Starting in 2026 the exclusion is \$7,500, so the other \$500 is income.
+- [o] \$98,500
+  > Iris includes her salary (\$95,000), the moving reimbursement (\$3,000), and the \$500 of dependent care assistance above the \$7,500 exclusion.
+- \$101,000
+  > This applies the old \$5,000 limit on dependent care assistance and includes \$3,000 of it. OBBBA raised the exclusion to \$7,500 starting in 2026.
+
+A fringe benefit is income unless a specific section excludes it. Employer-paid health insurance is fully excluded (§106), and so is the cost of the first \$50,000 of group-term life coverage (§79). Dependent care assistance is excluded up to \$7,500 starting in 2026, so \$500 of the \$8,000 is income. Moving expense reimbursements are taxable for anyone outside the Armed Forces and the intelligence community. Gross income is \$95,000 + \$3,000 + \$500 = \$98,500.
+
+</MultipleChoice>
+
 ### Guaranteed Payments From a Partnership {/* #guaranteed-payments-from-a-partnership */}
 
 A **guaranteed payment** is a partnership's payment to a partner for services or for the use of capital, fixed without regard to partnership income. It is ordinary income to the partner, reported on Schedule E, whether or not the partnership has income for the year, and a guaranteed payment for services is subject to self-employment tax. See [Pass-Through Entity Reporting](./pass-through-entity-reporting.md).
@@ -87,6 +113,27 @@ Distributions from a traditional IRA, a 401(k), or a pension are ordinary income
 
 An MFS filer who lived with his or her spouse at any time during the year has a base amount of zero, so up to 85% of benefits are taxable. The new senior deduction did not change these rules.
 
+**Computing the taxable amount.** Between the two base amounts, the taxable portion is the **lesser** of 50% of the benefits or 50% of provisional income above the first base amount. Above the second base amount, it is the lesser of 85% of the benefits or the sum of two pieces: 85% of provisional income above the second base amount, plus the smaller of 50% of the benefits or \$4,500 (\$6,000 MFJ). The worksheet in the Form 1040 instructions follows the same steps.
+
+> **Example:** Hector, who is single, has \$22,000 of pension and interest income, \$2,000 of tax-exempt interest, and \$14,000 of Social Security benefits. His provisional income is \$22,000 + \$2,000 + \$7,000 = \$31,000, between \$25,000 and \$34,000. The taxable amount is the lesser of \$7,000 (50% of the benefits) or 50% × (\$31,000 - \$25,000) = \$3,000, so **\$3,000**. If his pension and interest were \$40,000 instead, provisional income would be \$49,000. Then 85% × (\$49,000 - \$34,000) = \$12,750, plus the smaller of \$7,000 or \$4,500, gives \$17,250. That is more than 85% of his benefits (\$11,900), so **\$11,900** would be taxable.
+
+<MultipleChoice>
+
+In 2026, Rita, who is single and 68, receives \$12,000 of Social Security benefits. Her other income is \$20,000 of taxable pension and interest income, and she also receives \$3,000 of interest on municipal bonds. She has no adjustments to income. What amount of Rita's Social Security benefits is taxable for 2026?
+
+- \$500
+  > This leaves the municipal bond interest out of provisional income. Tax-exempt interest is excluded from gross income, but it is added back in measuring provisional income.
+- [o] \$2,000
+  > Provisional income is \$20,000 + \$3,000 + \$6,000 = \$29,000, and 50% of the \$4,000 above the \$25,000 base amount is less than 50% of the benefits.
+- \$4,000
+  > This taxes the full \$4,000 by which provisional income exceeds the \$25,000 base amount. Between the base amounts, only half of that excess is taxable, up to half of the benefits.
+- \$6,000
+  > This is 50% of the benefits, the most that can be taxable between the two base amounts. The taxable amount is the lesser of that or 50% of provisional income above \$25,000.
+
+Provisional income is AGI before the benefits (\$20,000), plus tax-exempt interest (\$3,000), plus half of the benefits (\$6,000), or \$29,000. That falls between the \$25,000 and \$34,000 base amounts for a single filer, so the taxable portion is the lesser of 50% of the benefits (\$6,000) or 50% × (\$29,000 - \$25,000) = \$2,000. The base amounts are fixed by statute, and Rita's senior deduction, which comes later on the return, does not change this computation.
+
+</MultipleChoice>
+
 ---
 
 ## Other Common Inclusions {/* #other-common-inclusions */}
@@ -106,6 +153,23 @@ An MFS filer who lived with his or her spouse at any time during the year has a 
 **Discharge of indebtedness.** When a lender forgives debt, the borrower generally has gross income equal to the amount forgiven. The main exclusions apply when the debt is discharged in a Title 11 bankruptcy; when the taxpayer is insolvent (to the extent of the insolvency); for qualified farm debt or qualified real property business debt; and for qualified principal residence debt, but only if it was discharged before 2026 or under a written arrangement entered into before 2026. Student loans discharged because of the student's death or total and permanent disability are permanently excluded starting in 2026, but the broader exclusion for most other student loan discharges ended after 2025. A taxpayer who excludes canceled debt generally reduces tax attributes such as NOLs and basis.
 
 > **Example:** Ivan owes \$200,000 on a business loan, and the lender accepts \$150,000 in full settlement, canceling \$50,000. Just before the discharge, Ivan has assets of \$500,000 and liabilities of \$600,000, so he is insolvent by \$100,000. Because his insolvency exceeds the \$50,000 discharged, he excludes the entire \$50,000.
+
+<MultipleChoice>
+
+In 2026, Kodiak Bank agrees to settle Rosa's \$200,000 business loan for \$120,000, canceling \$80,000. Immediately before the cancellation, Rosa's assets have a fair market value of \$450,000, and her liabilities, including the full loan, total \$500,000. Rosa is not in bankruptcy, and the loan is not qualified farm debt or qualified real property business debt. What amount of the canceled debt must Rosa include in gross income for 2026?
+
+- \$0
+  > This excludes the entire discharge. Outside bankruptcy, the insolvency exclusion is limited to the amount by which liabilities exceed the value of assets, here \$50,000.
+- [o] \$30,000
+  > Rosa is insolvent by \$500,000 - \$450,000 = \$50,000 just before the discharge, so she excludes \$50,000 of the \$80,000 canceled and includes the other \$30,000.
+- \$50,000
+  > This is the amount Rosa excludes, not the amount she includes. The insolvency exclusion covers the discharge up to the \$50,000 of insolvency.
+- \$80,000
+  > This ignores the insolvency exclusion. A taxpayer whose liabilities exceed the fair market value of his or her assets excludes canceled debt to the extent of the insolvency.
+
+Canceled debt is gross income unless an exclusion applies. A discharge in a Title 11 bankruptcy case is excluded in full, but an insolvent taxpayer outside bankruptcy excludes the discharge only to the extent liabilities exceed the fair market value of assets immediately before it: \$500,000 - \$450,000 = \$50,000. Rosa excludes \$50,000 and includes \$80,000 - \$50,000 = \$30,000. She must also reduce tax attributes, such as an NOL or the basis of her property, by the \$50,000 excluded.
+
+</MultipleChoice>
 
 ---
 
@@ -185,6 +249,23 @@ Under §111, recovering an amount that was deducted in an earlier year is income
 > **Example:** Two taxpayers each receive an \$800 state income tax refund this year. Assume each was entitled to a \$15,000 standard deduction last year. Taxpayer A itemized \$15,500 last year, \$500 more than the standard deduction, so only **\$500** of the refund is taxable. Taxpayer B itemized \$16,500, a \$1,500 benefit, so the entire **\$800** is taxable.
 
 The SALT cap adds one more step. Tax paid above the cap was never deducted, so the part of a refund that merely reverses that excess is not income. Suppose a taxpayer paid \$45,000 of state and local taxes last year but could deduct only the \$40,400 cap. Of a \$6,000 refund, the first \$4,600 reverses tax that was never deducted, so at most \$1,400 is taxable, and then only to the extent it passes the lesser-of test above.
+
+<MultipleChoice>
+
+In 2027, Mark, who files single, receives a \$1,200 refund of state income tax withheld from his wages in 2026. On his 2026 return he itemized deductions of \$17,000, including \$9,000 of state and local taxes, when his standard deduction would have been \$16,100. What amount of the refund must Mark include in gross income for 2027?
+
+- \$0
+  > A refund of a tax that was deducted is income to the extent the deduction reduced tax. Mark itemized, and the deduction gave him a \$900 benefit over the standard deduction.
+- \$300
+  > This is the part of the refund that gave Mark no tax benefit (\$1,200 - \$900). It is the excluded part, not the included part.
+- [o] \$900
+  > The taxable part is the lesser of the \$1,200 refund or the \$900 by which Mark's 2026 itemized deductions exceeded his standard deduction.
+- \$1,200
+  > This includes the whole refund. Without the refunded tax, Mark would still have had a \$16,100 standard deduction, so only \$900 of the deduction reduced his tax.
+
+Under the tax benefit rule, a recovery is income only to the extent the earlier deduction reduced tax. Had Mark not deducted the \$1,200 that was later refunded, his itemized deductions would have been \$15,800, and he would have taken the \$16,100 standard deduction instead. The deduction therefore saved tax on only \$17,000 - \$16,100 = \$900, and the taxable portion is the lesser of the refund or that excess: \$900. The SALT cap does not matter here, because his \$9,000 of taxes was far below it.
+
+</MultipleChoice>
 
 ---
 

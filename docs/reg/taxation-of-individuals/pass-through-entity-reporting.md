@@ -93,6 +93,33 @@ The IRS scrutinizes S corporation shareholder-employees who pay themselves an un
 
 :::
 
+<MultipleChoice>
+
+Jordan is a general partner in Kodiak Partners and works full time in its business. For 2026, Jordan's Schedule K-1 reports the following:
+
+| Item | Amount |
+|---|---:|
+| Ordinary business income | \$50,000 |
+| Guaranteed payments for services | 18,000 |
+| Interest income | 2,000 |
+| Net §1231 gain | 5,000 |
+| Cash distributions | 30,000 |
+
+What are Jordan's net earnings from self-employment from the partnership, before the 92.35% factor?
+
+- \$18,000
+  > This counts only the guaranteed payments, which is the rule for a limited partner. A general partner's distributive share of ordinary business income is also self-employment income.
+- \$50,000
+  > This omits the guaranteed payments for services, which are self-employment income for every partner.
+- [o] \$68,000
+  > A general partner's self-employment income is the distributive share of ordinary business income (\$50,000) plus guaranteed payments for services (\$18,000).
+- \$75,000
+  > This adds the interest and the §1231 gain. Investment income and gains on the sale of business property are excluded from self-employment income.
+
+For a general partner, net earnings from self-employment are the distributive share of ordinary business income plus guaranteed payments for services: \$50,000 + \$18,000 = \$68,000. Interest, dividends, and gains from selling property, including §1231 gains, are excluded, and distributions are not income at all; they reduce basis. Schedule SE then multiplies the \$68,000 by 92.35%.
+
+</MultipleChoice>
+
 ---
 
 ## Disregarded Entities on Schedule C {/* #disregarded-entities-on-schedule-c */}
@@ -121,6 +148,23 @@ Partners and S corporation shareholders report their share of entity items in th
 | January 31, 2027 (fiscal-year partnership) | 2027 return |
 
 An S corporation generally must use a calendar year. A partnership generally must use the tax year of its majority partners, but it may elect a fiscal year under §444, limited to a three-month deferral and conditioned on a required payment.
+
+<MultipleChoice>
+
+Grizzly Partners uses a fiscal year ending September 30 under a §444 election. Morgan, a calendar-year partner, receives guaranteed payments of \$5,000 a month for the partnership year from October 1, 2025, through September 30, 2026, and \$6,000 a month starting October 1, 2026. What amount of guaranteed payments should Morgan report on the 2026 return?
+
+- \$45,000
+  > This counts only the January through September 2026 payments. Morgan reports the payments for the whole partnership year that ends in 2026, including October through December 2025.
+- [o] \$60,000
+  > Morgan reports the guaranteed payments for the partnership year ended September 30, 2026, which ends within Morgan's 2026 year: 12 × \$5,000 = \$60,000.
+- \$63,000
+  > This reports the payments received during calendar 2026 (\$45,000 + \$18,000). A partner reports guaranteed payments for the partnership year that ends within the partner's year, not as received.
+- \$72,000
+  > This uses the new \$6,000 rate for 12 months. Payments at that rate belong to the partnership year ending September 30, 2027, which Morgan reports in 2027.
+
+A partner reports guaranteed payments, like the distributive share, in the partner's tax year in which the partnership's tax year ends. Grizzly's year ended September 30, 2026, falls within Morgan's 2026 year, so Morgan reports the twelve \$5,000 payments for that year, \$60,000, including the three made in late 2025. The October through December 2026 payments belong to Grizzly's year ending September 30, 2027, and go on Morgan's 2027 return.
+
+</MultipleChoice>
 
 ---
 

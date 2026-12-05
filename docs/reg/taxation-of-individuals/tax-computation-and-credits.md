@@ -41,6 +41,23 @@ The 0%, 15%, and 20% rates are statutory, but the breakpoints are indexed. For 2
 
 > **Example:** In 2026, Rosa, who files single, has \$40,000 of ordinary taxable income and \$20,000 of qualified dividends, for taxable income of \$60,000. The ordinary income is taxed first: \$1,240 + 12% × (\$40,000 - \$12,400) = \$4,552. The dividends sit on top. The first \$9,450 of them fills the rest of the 0% range (up to \$49,450) and is taxed at 0%; the remaining \$10,550 is taxed at 15%, or \$1,582.50. Total tax is **\$6,134.50**.
 
+<MultipleChoice>
+
+In 2027, Hal, who files single, has taxable income of \$59,050. It includes \$15,000 of long-term capital gain from selling stock he held for three years; the rest is ordinary income. Hal has no other capital gains or losses and no qualified dividends. For 2027, the 0% rate on net capital gain applies up to taxable income of \$51,050 for a single filer, and the 15% rate applies above that up to \$563,200. What is the tax on Hal's long-term capital gain?
+
+- \$0
+  > This stacks the gain at the bottom of taxable income. Ordinary income fills the lower brackets first, and the gain sits on top, so only part of it falls in the 0% range.
+- \$1,050
+  > This reverses the two layers, taxing the \$7,000 that falls in the 0% range at 15%. The first \$7,000 of gain is taxed at 0% and the remaining \$8,000 at 15%.
+- [o] \$1,200
+  > Ordinary income of \$44,050 leaves \$7,000 of room in the 0% range, so \$7,000 of the gain is taxed at 0% and \$8,000 at 15%, or \$1,200.
+- \$2,250
+  > This taxes all \$15,000 of gain at 15%. Part of the gain falls below the \$51,050 breakpoint and is taxed at 0%.
+
+Net capital gain is stacked on top of ordinary income. Hal's ordinary income is \$59,050 - \$15,000 = \$44,050, which leaves \$51,050 - \$44,050 = \$7,000 of the 0% range for the gain. That \$7,000 is taxed at 0%, and the remaining \$8,000 at 15%: \$8,000 × 15% = \$1,200. The ordinary income is taxed separately under the regular rate schedule.
+
+</MultipleChoice>
+
 ---
 
 ## Alternative Minimum Tax (AMT) {/* #alternative-minimum-tax-amt */}
@@ -98,6 +115,23 @@ Most people receive the premium tax credit in advance, paid to their health insu
 
 > **Example:** Jordan and Alex file jointly with MAGI of \$410,000. They have two children under 17 and a dependent 18-year-old in college. Their tentative credit is 2 × \$2,200 + \$500 = \$4,900. MAGI exceeds \$400,000 by \$10,000, so the credit is reduced by 10 × \$50 = \$500. They claim **\$4,400**.
 
+<MultipleChoice>
+
+In 2026, Ken and Lucy file jointly with modified AGI of \$423,500. They have three children, ages 4, 10, and 17 at year-end, who live with them all year, have SSNs valid for employment, and are their dependents. For 2026, the child tax credit is \$2,200 per qualifying child, and the credit for other dependents is \$500. What is the total of Ken and Lucy's child tax credit and credit for other dependents for 2026?
+
+- [o] \$3,700
+  > Two children under 17 give \$4,400 and the 17-year-old \$500, for \$4,900. MAGI exceeds \$400,000 by \$23,500, which counts as 24 steps of \$1,000, so the reduction is \$1,200.
+- \$3,750
+  > This counts only the 23 full \$1,000 steps (\$1,150). The reduction is \$50 for each \$1,000 or part of \$1,000, so the last \$500 counts as a 24th step.
+- \$4,900
+  > This skips the phase-out. The credits shrink by \$50 for each \$1,000 (or part) of MAGI over \$400,000 on a joint return.
+- \$5,400
+  > This treats the 17-year-old as a qualifying child (\$6,600 less \$1,200). The child tax credit requires a child under 17 at year-end; a 17-year-old dependent gets the \$500 credit instead.
+
+The children ages 4 and 10 are qualifying children for the child tax credit (\$2,200 each), and the 17-year-old qualifies only for the \$500 credit for other dependents, for \$4,900 in all. The combined credits phase out by \$50 for each \$1,000, or part of \$1,000, of MAGI over \$400,000. The excess of \$23,500 counts as 24 steps, a reduction of \$1,200, leaving \$3,700.
+
+</MultipleChoice>
+
 ### Child and Dependent Care Credit {/* #child-and-dependent-care-credit */}
 
 This nonrefundable credit covers care for a child under 13, or a disabled spouse or dependent, so that the taxpayer (and spouse) can work or look for work. Eligible expenses are capped at **\$3,000** for one qualifying individual or **\$6,000** for two or more, cannot exceed the earned income of the lower-earning spouse, and are reduced by any excluded employer-provided dependent care assistance.
@@ -105,6 +139,23 @@ This nonrefundable credit covers care for a child under 13, or a disabled spouse
 Starting in 2026, OBBBA raised the credit rate. The rate is **50%** for AGI of \$15,000 or less. It drops 1 percentage point for each \$2,000 (or part) of AGI above \$15,000 until it reaches **35%**, and stays at 35% until AGI reaches \$75,000 (\$150,000 MFJ). Above that, it drops 1 point for each \$2,000 (\$4,000 MFJ) of additional AGI, but never below **20%**. These amounts are statutory. The maximum credit is therefore \$1,500 for one qualifying individual and \$3,000 for two or more.
 
 > **Example:** In 2026, Ellen and Raj file jointly with AGI of \$130,000 and pay \$8,000 for day care for their two young children. Eligible expenses are capped at \$6,000, and their AGI is in the 35% range, so the credit is \$6,000 × 35% = **\$2,100**. If their AGI were \$250,000, the rate would fall to the 20% floor and the credit would be \$1,200.
+
+<MultipleChoice>
+
+In 2026, Paula and Ray file jointly with AGI of \$110,000. Both work, and each earns more than \$40,000. They pay \$9,000 for day care for their two children, ages 3 and 6, so that they can work. Ray's employer also provides \$2,000 of dependent care assistance, which is excluded from Ray's income. What is Paula and Ray's child and dependent care credit for 2026?
+
+- \$800
+  > This applies a 20% rate, which the law before 2026 used at this income. Starting in 2026, the rate is 35% for joint filers with AGI from just over \$43,000 to \$150,000.
+- [o] \$1,400
+  > The \$6,000 limit for two children is reduced by the \$2,000 of excluded employer assistance, leaving \$4,000 of eligible expenses, and the rate at \$110,000 of AGI is 35%.
+- \$2,000
+  > This applies the top 50% rate, which is for AGI of \$15,000 or less. At \$110,000 of AGI on a joint return, the rate is 35%.
+- \$2,100
+  > This ignores the employer's dependent care assistance. Excluded assistance reduces the \$6,000 limit on eligible expenses dollar for dollar.
+
+Eligible expenses are capped at \$6,000 for two or more qualifying children, and the cap is reduced by excluded employer-provided dependent care assistance: \$6,000 - \$2,000 = \$4,000. Both spouses earn more than that, so the earned income limit does not bind. With AGI of \$110,000 on a joint return, the 2026 rate is 35%, which applies from just over \$43,000 of AGI until AGI passes \$150,000. The credit is \$4,000 × 35% = \$1,400.
+
+</MultipleChoice>
 
 ### Earned Income Credit (EIC) {/* #earned-income-credit-eic */}
 

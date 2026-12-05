@@ -66,6 +66,34 @@ $$
 
 A high-income taxpayer can owe all three taxes at once: regular income tax, the 3.8% NIIT on investment income, and the 0.9% additional Medicare tax on earned income.
 
+<MultipleChoice>
+
+In 2026, Selma, who files single, has the following income:
+
+| Item | Amount |
+|---|---:|
+| Wages | \$210,000 |
+| Interest on corporate bonds | 6,000 |
+| Dividends | 10,000 |
+| Interest on municipal bonds | 4,000 |
+| Taxable distribution from a traditional IRA | 15,000 |
+| Net income from a rental property (passive) | 12,000 |
+
+Her modified AGI is \$253,000. What is Selma's net investment income tax for 2026?
+
+- [o] \$1,064
+  > Net investment income is \$28,000 (interest, dividends, and rent), less than the \$53,000 by which MAGI exceeds \$200,000, so the tax is 3.8% × \$28,000.
+- \$1,216
+  > This adds the \$4,000 of municipal bond interest. Tax-exempt interest is not net investment income.
+- \$1,634
+  > This adds the IRA distribution to net investment income. Distributions from IRAs and qualified retirement plans are excluded, although they count in MAGI.
+- \$2,014
+  > This applies the 3.8% rate to the full \$53,000 of MAGI above the threshold. The tax applies to the lesser of that excess or net investment income.
+
+The NIIT is 3.8% of the lesser of net investment income or MAGI above \$200,000 for a single filer. Net investment income includes the corporate bond interest, the dividends, and the passive rental income: \$6,000 + \$10,000 + \$12,000 = \$28,000. It excludes wages, tax-exempt interest, and IRA distributions. MAGI exceeds the threshold by \$53,000, so the tax applies to the smaller \$28,000: \$28,000 × 3.8% = \$1,064. Selma's wages above \$200,000 also bring the separate 0.9% additional Medicare tax.
+
+</MultipleChoice>
+
 ---
 
 ## Kiddie Tax {/* #kiddie-tax */}
@@ -124,3 +152,20 @@ The penalty works like interest. It is figured separately for each installment, 
 On an estimated tax question, check the safe harbors first. If the taxpayer's payments meet the 90% current-year test or the 100% (or 110%) prior-year test, installment by installment, there is no penalty, however much tax is due with the return.
 
 :::
+
+<MultipleChoice>
+
+Victor is self-employed and files single. His 2025 return, for a full 12-month year, showed total tax of \$40,000 and AGI of \$180,000. He expects his 2026 tax to be \$50,000 and has no withholding. What is the smallest total of 2026 estimated tax payments, made in four equal installments by the due dates, that avoids the underpayment penalty?
+
+- \$36,000
+  > This applies the 90% figure to the prior year's tax. The 90% safe harbor is based on the current year's tax; the prior-year safe harbor is 100% or 110% of last year's tax.
+- \$40,000
+  > This is 100% of the prior year's tax. Because Victor's 2025 AGI exceeded \$150,000, the prior-year safe harbor rises to 110%.
+- [o] \$44,000
+  > The required annual payment is the lesser of 90% of the 2026 tax (\$45,000) or 110% of the 2025 tax (\$44,000), because 2025 AGI exceeded \$150,000.
+- \$45,000
+  > This is 90% of the current year's tax. The prior-year safe harbor, 110% of \$40,000, is lower, and Victor needs to meet only the lower one.
+
+To avoid the penalty, a taxpayer pays the lesser of 90% of the current year's tax or 100% of the prior year's tax, which becomes 110% when the prior year's AGI exceeded \$150,000. Victor's choices are 90% × \$50,000 = \$45,000 and 110% × \$40,000 = \$44,000. Paying \$11,000 by each due date, \$44,000 in all, avoids the penalty even though he will owe \$6,000 more with his return.
+
+</MultipleChoice>

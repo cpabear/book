@@ -50,6 +50,23 @@ QSS lets a surviving spouse keep the MFJ brackets and standard deduction for the
 
 > **Example:** Maria's spouse died in March 2025. Maria files a joint return for 2025. For 2026 and 2027, she files as a qualifying surviving spouse if she keeps a home for her dependent son and does not remarry. In 2028 she becomes HOH or single.
 
+<MultipleChoice>
+
+Ellen's husband died in 2024, and they filed a joint return for that year. Ellen has not remarried. Her son, who is 12 and is her dependent, has lived with her all year in the home she owns, and she pays all the costs of keeping it up. What is Ellen's filing status for 2027?
+
+- [o] Head of household
+  > Qualifying surviving spouse status covered only 2025 and 2026, the two years after the death. In 2027 Ellen is unmarried, pays all the costs of her home, and her dependent son lives there, so she files as head of household.
+- Married filing jointly
+  > A joint return with a deceased spouse is allowed only for the year of death, 2024. Ellen has been unmarried since then.
+- Qualifying surviving spouse
+  > Qualifying surviving spouse status is available only for the two years after the year of death, 2025 and 2026. It has expired by 2027.
+- Single
+  > Single is for an unmarried taxpayer who does not qualify for a better status. Ellen keeps up a home for her dependent son, which qualifies her as head of household.
+
+The status follows a timeline. In the year of the spouse's death (2024), the survivor may file jointly. For the next two years (2025 and 2026), a survivor who has not remarried and keeps up a home for a dependent child files as a qualifying surviving spouse. After that, the survivor files as head of household if he or she still has a qualifying person, as Ellen does, or as single if not.
+
+</MultipleChoice>
+
 ### 3. Head of Household (HOH) {/* #3-head-of-household-hoh */}
 
 HOH gives wider brackets and a larger standard deduction than single. The taxpayer must meet three requirements:
@@ -78,6 +95,23 @@ A qualifying person must be **related** to the taxpayer. A boyfriend or girlfrie
 5. The taxpayer can claim the child as a dependent, or could except that the taxpayer released the claim to the other parent.
 
 > **Example:** Robin is married but has lived apart from Casey since March 1. Robin keeps up the family home for their daughter all year and pays all of its costs. Because Casey was gone for the last six months of the year, Robin is considered unmarried and files as HOH.
+
+<MultipleChoice>
+
+Pat is unmarried and paid more than half the cost of keeping up her own home for all of 2026. Which of the following persons qualifies Pat to file as head of household?
+
+- A friend who lived with Pat all year and is her dependent
+  > A friend can be a dependent as a member of the household, but a qualifying person for head of household must be related to the taxpayer.
+- Her brother, 30, who lived with her all year and earned \$40,000
+  > The brother is too old to be a qualifying child, and his gross income is far above the limit for a qualifying relative, so he is not her dependent and not a qualifying person.
+- Her daughter, 22, who lived with her and files a joint return
+  > A married child who files a joint return (other than one filed only to claim a refund) cannot be claimed as a dependent, so she is not a qualifying person.
+- [o] Her dependent mother, who lives in a nursing home Pat pays for
+  > A dependent parent does not have to live with the taxpayer. It is enough that Pat pays more than half the cost of her mother's home, and a nursing home counts.
+
+Head of household requires a qualifying person who is related to the taxpayer. A qualifying person usually must live in the taxpayer's home for more than half the year, but a dependent parent is the exception: it is enough that the taxpayer pays more than half the cost of keeping up the parent's main home, including a nursing home or home for the elderly. The friend fails the relationship requirement, the brother is not a dependent because of his income, and the married daughter cannot be a dependent because she files a joint return.
+
+</MultipleChoice>
 
 ### 4. Single {/* #4-single */}
 
@@ -147,6 +181,23 @@ For divorced or separated parents, the **custodial parent** (the one the child l
 | Support | The taxpayer provides more than half of the person's total support |
 
 When no single person provides more than half of a relative's support, a **multiple support agreement** (Form 2120) lets one member of the group claim the relative. The claimant must provide more than 10% of the support, and the group together must provide more than half.
+
+<MultipleChoice>
+
+Four siblings provide all the support of their widowed mother, who lives alone and has no gross income. For 2026 their shares of her support are: Ann 45%, Ben 30%, Carl 18%, and Dee 7%. The mother meets every other test to be a qualifying relative. Which of the following statements about claiming her as a dependent is correct?
+
+- Only Ann may claim her, because she gave the most support.
+  > Giving the most support is not enough; the support test requires more than half. When no one gives more than half, a multiple support agreement can designate any member of the group who gave more than 10%.
+- No one may claim her, because no one gave over half her support.
+  > When no single person gives more than half, a multiple support agreement lets one member of the group claim her, as long as the group together gave more than half.
+- Any of the four may claim her, because together they gave all of it.
+  > Dee gave only 7%. A person must give more than 10% of the support to claim a dependent under a multiple support agreement.
+- [o] Ann, Ben, or Carl may claim her under a multiple support agreement.
+  > The siblings together gave more than half, and Ann, Ben, and Carl each gave more than 10%. The group picks one of them, and the other members who gave over 10% sign statements that they will not claim her.
+
+No sibling gave more than half of the mother's support, so none passes the support test alone. A multiple support agreement (Form 2120) lets one member of a group that together gives more than half claim the dependent, if that member gave more than 10%. Ann, Ben, and Carl qualify; Dee, at 7%, does not. The one who claims her files Form 2120, and each other member who gave more than 10% signs a statement agreeing not to claim her for the year.
+
+</MultipleChoice>
 
 ---
 

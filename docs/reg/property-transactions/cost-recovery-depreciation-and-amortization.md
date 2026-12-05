@@ -79,6 +79,23 @@ Real property (27.5-year and 39-year) uses the **mid-month** convention: the pro
 
 > **Example:** Panda Industries places a commercial building in service on March 8. Under the mid-month convention, depreciation begins in mid-March, so the first year includes 9.5 months (half of March plus April through December). If the building cost \$390,000 (not counting the land), a full year's depreciation is \$390,000 ÷ 39 = \$10,000, and the first year's is \$10,000 × 9.5/12 = **\$7,917**.
 
+<MultipleChoice>
+
+On August 20, 2026, Panda Industries buys an office building for \$1,170,000 and places it in service the same day. An appraisal allocates \$195,000 of the price to the land. Panda also spends \$12,000 that month on new office furniture for the building. Computing depreciation directly rather than from the IRS percentage tables, what is Panda's 2026 depreciation deduction for the building?
+
+- \$8,333
+  > This starts depreciation in September, the first full month. The mid-month convention treats the building as placed in service in the middle of August, so the first year also gets half of August.
+- [o] \$9,375
+  > The building's basis is \$975,000 (\$1,170,000 less \$195,000 for the land). A full year's depreciation is \$975,000 ÷ 39 = \$25,000, and 4.5 months gives \$25,000 × 4.5/12 = \$9,375.
+- \$11,250
+  > This depreciates the land too: \$1,170,000 ÷ 39 × 4.5/12. Land is never depreciable, so the \$195,000 allocated to it comes out first.
+- \$12,500
+  > This applies the half-year convention, which is for personal property. Nonresidential real property uses the mid-month convention.
+
+An office building is 39-year nonresidential real property, depreciated straight-line under the mid-month convention. Only the building is depreciable: \$1,170,000 - \$195,000 = \$975,000, so a full year's depreciation is \$975,000 ÷ 39 = \$25,000. Placed in service in August, the building gets half of August plus September through December, or 4.5 months: \$25,000 × 4.5/12 = \$9,375. The furniture is 7-year personal property with its own convention and does not affect the building's deduction.
+
+</MultipleChoice>
+
 ---
 
 ## Bonus Depreciation {/* #bonus-depreciation */}
@@ -128,6 +145,23 @@ Because Section 179 covers these building improvements, which bonus depreciation
 
 A taxpayer may revoke a Section 179 election for any property on an amended return, but a revocation cannot later be undone.
 
+<MultipleChoice>
+
+In 2027, Polar Co., a calendar-year C corporation, buys and places in service \$4,300,000 of new equipment, all of it Section 179 property, and elects to expense the largest amount Section 179 allows. For 2027, the Section 179 dollar limit is \$2,640,000, reduced dollar for dollar by the cost of Section 179 property placed in service above \$4,230,000. Polar's taxable income from the active conduct of its business, computed before the Section 179 deduction, is \$2,000,000, and it has no Section 179 carryover from earlier years. What is Polar's Section 179 deduction for 2027?
+
+- [o] \$2,000,000
+  > The dollar limit is \$2,640,000 - (\$4,300,000 - \$4,230,000) = \$2,570,000, and the business income limit then holds the deduction to Polar's \$2,000,000 of business income.
+- \$2,570,000
+  > This applies the phase-out correctly but stops there. The deduction also cannot exceed taxable income from the active conduct of a trade or business, which is \$2,000,000.
+- \$2,640,000
+  > This is the full dollar limit. Polar placed \$70,000 of property in service above the \$4,230,000 threshold, which reduces the limit dollar for dollar, and the business income limit is lower still.
+- \$4,300,000
+  > This expenses the entire cost, as bonus depreciation could. Section 179 has its own dollar limit and business income limit; cost it does not expense is left for bonus depreciation or MACRS.
+
+Section 179 applies two limits in turn. The dollar limit comes first: \$4,300,000 of property exceeds the \$4,230,000 threshold by \$70,000, so the limit is \$2,640,000 - \$70,000 = \$2,570,000. Then the business income limit: the deduction cannot exceed the \$2,000,000 of taxable income from Polar's active business. Polar deducts \$2,000,000, and the other \$570,000 it elected carries forward indefinitely. Unlike bonus depreciation, Section 179 can never create a loss.
+
+</MultipleChoice>
+
 ### Combining Section 179, Bonus, and MACRS {/* #combining-section-179-bonus-and-macrs */}
 
 When a taxpayer uses more than one provision on the same asset, they apply in this order:
@@ -140,6 +174,23 @@ When a taxpayer uses more than one provision on the same asset, they apply in th
 >
 > - **With 100% bonus depreciation**, bonus covers the remaining \$150,000. The first-year deduction is \$50,000 + \$150,000 = **\$200,000**, the entire cost.
 > - **If Salmon elects out of bonus depreciation** for 5-year property, the remaining \$150,000 is depreciated under MACRS at the first-year rate of 20%, or \$30,000. The first-year deduction is \$50,000 + \$30,000 = **\$80,000**.
+
+<MultipleChoice>
+
+In May 2026, Kodiak Corp. buys and places in service new machinery costing \$300,000. The machinery is 7-year property and is the only property Kodiak places in service during the year. Kodiak elects to expense \$100,000 of the cost under Section 179 and elects out of bonus depreciation for all 7-year property placed in service in 2026. Kodiak's business income is far above \$100,000. The first-year MACRS rate for 7-year property under the half-year convention is 14.29%. What is Kodiak's total 2026 deduction for the machinery?
+
+- \$28,580
+  > This is only the MACRS on the \$200,000 left after Section 179. The \$100,000 expensed under Section 179 is also part of the first-year deduction.
+- \$42,870
+  > This applies 14.29% to the full \$300,000 and ignores the Section 179 election. The \$100,000 expensed comes first and reduces the basis left for MACRS.
+- \$100,000
+  > This stops after Section 179. The remaining \$200,000 of basis is still depreciated under MACRS in the first year.
+- [o] \$128,580
+  > Section 179 expenses \$100,000, bonus depreciation is zero because Kodiak elected out, and MACRS on the remaining \$200,000 is \$200,000 × 14.29% = \$28,580.
+
+The provisions apply in order: Section 179 first (\$100,000), then bonus depreciation on the remaining basis (none, because Kodiak elected out for the class), then regular MACRS on whatever basis is left (\$200,000 × 14.29% = \$28,580). The first-year deduction is \$100,000 + \$28,580 = \$128,580. Had Kodiak not elected out, 100% bonus depreciation would have deducted the remaining \$200,000, for a total of \$300,000.
+
+</MultipleChoice>
 
 ---
 
