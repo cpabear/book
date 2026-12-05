@@ -33,6 +33,23 @@ The auditor provides **reasonable assurance**, a high but not absolute level of 
 
 Because of these limitations, an audit performed properly can still miss a material misstatement. What the standards demand is that the auditor plan and perform the audit to obtain reasonable assurance that the statements as a whole are free of material misstatement, whether due to fraud or error.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP expressed an unmodified opinion on the Year 1 financial statements of Bear Co., a nonissuer. In Year 2, Bear learns that during Year 1 its controller and a supplier colluded, using forged receiving documents, to overstate inventory by a material amount. The audit did not detect the scheme, although it was planned and performed in accordance with GAAS. Which of the following is correct?
+
+- The auditor breached GAAS, because the opinion guaranteed accuracy
+  > An audit provides reasonable assurance, a high but not absolute level. The opinion says the statements are fairly presented in all material respects; it does not guarantee that they are.
+- [o] Missing the fraud does not by itself show that GAAS was breached
+  > Because of the inherent limitations of an audit, a material misstatement can go undetected even when the audit is properly planned and performed. Collusion and forgery are the kind of concealment that can defeat procedures performed in accordance with GAAS.
+- The auditor should have examined every inventory purchase in Year 1
+  > Audits test on a sample basis and focus effort where the risk is highest. Examining every transaction is not required for reasonable assurance, and it would not reliably reveal forged documents.
+- An audit addresses errors, so detecting fraud is outside its scope
+  > The auditor's objective is reasonable assurance that the statements are free of material misstatement, whether due to fraud or error. Fraud is within the scope of the audit, even though it is harder to detect.
+
+An audit provides reasonable assurance, not absolute assurance, because of inherent limitations: financial reporting involves judgment, procedures test samples and yield persuasive rather than conclusive evidence, and fraud can be concealed through collusion, forgery, or management override. So the later discovery of a material misstatement, even one caused by fraud, does not by itself show that the audit failed to comply with GAAS. The question is whether the auditor planned and performed the audit properly and responded to the assessed risks, which the facts say it did.
+
+</MultipleChoice>
+
 ---
 
 ## General Requirements of Every Audit {/* #general-requirements-of-every-audit */}
@@ -49,6 +66,23 @@ AU-C 200 sets out requirements that apply throughout every GAAS audit. The PCAOB
 
 The [professional skepticism and judgment](../ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment.md) chapter covers the first and third items in depth.
 
+<MultipleChoice>
+
+In auditing Kodiak Partners, the auditor notices that sales in the last month of the year rose 40% over the prior December, although sales across Kodiak's industry were flat. Kodiak's sales manager, whose bonus depends on annual sales, explains that a new marketing campaign drove the increase. Which response by the auditor best demonstrates professional skepticism?
+
+- [o] Seeking evidence that would corroborate or contradict the explanation
+  > A questioning mind and a critical assessment of evidence mean testing the explanation, for example by examining shipping documents, customer orders, and January returns for the December sales.
+- Accepting the explanation, because management was honest in past audits
+  > Past experience with management's honesty does not relieve the auditor of the need for persuasive evidence. Skepticism does not assume management is honest.
+- Documenting the manager's explanation as the cause of the increase
+  > Recording the explanation without testing it accepts inquiry alone as evidence, from someone whose bonus depends on the number being explained.
+- Treating the explanation as false and proposing to reverse the increase
+  > Skepticism does not assume management is dishonest either. Proposing an adjustment with no evidence that the sales are misstated is as unsupported as accepting the explanation.
+
+Professional skepticism is an attitude of a questioning mind and a critical assessment of audit evidence. It does not presume that management is honest or that it is dishonest. Here an unusual fluctuation, an explanation from a person with an incentive to inflate sales, and the presumed fraud risk in revenue recognition all call for corroboration. The auditor tests the explanation against evidence from sources other than the person who gave it, and weighs evidence that contradicts management as heavily as evidence that supports it.
+
+</MultipleChoice>
+
 ---
 
 ## Factors the Auditor Considers in Forming the Opinion {/* #factors-the-auditor-considers-in-forming-the-opinion */}
@@ -64,6 +98,23 @@ Near the end of the audit, the auditor steps back and asks whether the work done
 - **Completion matters**, such as the review of subsequent events, the evaluation of going concern, and the receipt of management's written representations.
 
 If the auditor concludes that the statements are fairly presented and the evidence is sufficient, the opinion is unmodified. If not, the auditor decides between a qualified opinion, an adverse opinion, and a disclaimer, as described in the next chapter. For an integrated audit of an issuer, the auditor also forms a separate opinion on internal control over financial reporting (see [Reporting on Internal Control](./reporting-on-internal-control.md)).
+
+<MultipleChoice>
+
+In the audit of Panda Industries, the auditor developed a range of reasonable amounts for each of Panda's four significant accounting estimates. Each estimate management recorded falls within the auditor's range, but each sits at the end of its range that increases net income. Panda's managers earn bonuses only if net income exceeds a target, which Panda exceeded by a small margin. What should the auditor do?
+
+- Conclude that no further evaluation is needed, since each estimate is reasonable
+  > Each estimate is reasonable on its own, but the auditor must also evaluate the qualitative aspects of the accounting practices, including indicators of possible bias. A consistent lean toward higher income is such an indicator.
+- Treat each estimate's distance from the midpoint as a factual misstatement
+  > An estimate within the auditor's range is not itself a misstatement, and a difference that depends on judgment about an estimate would never be factual. The concern is the pattern, not any single estimate.
+- Express a qualified opinion because management's estimates show bias
+  > Indicators of bias call for evaluation, not an automatic modification. The opinion is modified only if the auditor concludes that the statements are materially misstated.
+- [o] Evaluate whether the pattern of bias makes the statements misleading
+  > A series of estimates that all lean in management's favor can make the statements misleading even if each one is individually reasonable. The auditor evaluates the effect of the possible bias, together with any uncorrected misstatements, on the statements as a whole.
+
+In forming the opinion, the auditor evaluates the qualitative aspects of the entity's accounting practices, including indicators of possible bias in management's judgments. Each of Panda's estimates is within the auditor's range, so none is a misstatement on its own. But four estimates that all lean toward higher income, in a year when a small margin decides management's bonuses, are an indicator of possible bias. The auditor considers whether the combined effect of that bias and any uncorrected misstatements makes the financial statements as a whole materially misleading, and also reconsiders whether its risk assessment and procedures for the estimates were adequate.
+
+</MultipleChoice>
 
 ---
 

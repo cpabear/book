@@ -26,6 +26,23 @@ When payments arrive, the person opening the mail lists them on the remittance l
 
 The same logic applies to write-offs. Writing off an uncollectible account should be approved by someone independent of both cash receipts and accounts receivable, typically in the treasurer's office. Otherwise an accounts receivable clerk at Polar Inc. could write off a customer's balance, then pocket the customer's payment when it arrives, and no one would notice the missing cash.
 
+<MultipleChoice>
+
+At Polar Inc., one employee opens the mail containing customer payments and also maintains the accounts receivable subsidiary ledger, including recording write-offs of uncollectible accounts. The auditor is concerned that this employee could keep a customer's payment and conceal the theft by writing off the customer's balance. Which control would best address this risk?
+
+- [o] Treasurer's office approval of each write-off before posting
+  > An approver independent of cash and receivables reviews each write-off, so the employee cannot clear a customer's balance alone. Without the write-off, the stolen payment would leave the balance open, and the theft would surface when the customer is billed again.
+- Reconciling the subsidiary ledger to the general ledger each month
+  > The write-off is posted to both the subsidiary ledger and the general ledger control account, so the two still agree. The reconciliation catches posting errors, not an improper write-off.
+- Independent mailing of monthly statements to all customers
+  > The customer paid and sees a zero balance, which is what it expects, so it has no reason to complain. Independent statements help expose lapping, where a payment is credited late, not a write-off that clears the balance.
+- Credit approval by the credit department before shipment
+  > Credit approval reduces sales to customers who cannot pay. It does nothing to stop an employee from writing off an account that the customer has already paid.
+
+The scheme works because one person can both reach the cash and remove the customer's balance from the records. The control that breaks it is independent authorization of write-offs, typically in the treasurer's office, by someone who handles neither cash receipts nor the receivables records. The stronger fix is to segregate the duties themselves: someone outside accounts receivable opens the mail and lists the payments, so the receivables employee never touches the cash.
+
+</MultipleChoice>
+
 ---
 
 ## Revenue Is a Presumed Fraud Risk {/* #revenue-is-a-presumed-fraud-risk */}
@@ -107,6 +124,23 @@ Silence is weak evidence, so negative requests come with limits. Under AICPA sta
 **Example.** The auditor of Kodiak Partners sends **positive** requests to its largest customers, Grizzly Industries and Cub Entertainment, because their balances are material. For several thousand small retail accounts, controls are effective and few errors are expected, so the auditor sends **negative** requests and, because Kodiak Partners is a nonissuer meeting all four conditions, may rely on them for that group.
 
 Exceptions, nonresponses, and the alternative procedures that replace a missing reply (such as tracing subsequent cash receipts to the bank, or examining the sales invoice and shipping document) are covered in [External Confirmations](../audit-evidence-and-procedures/external-confirmations.md).
+
+<MultipleChoice>
+
+Polar Inc., an issuer, has several thousand small, similar retail receivable balances. The auditor has assessed the risk of material misstatement for these balances as low, has tested the related controls and found them effective, expects very few exceptions, and has no reason to think customers will ignore the requests. The auditor plans to send negative confirmation requests to a sample of these customers. Which of the following is correct?
+
+- The negative requests may be the only substantive procedure for these balances
+  > This is the AICPA rule for a nonissuer that meets all four conditions. Polar is an issuer, and under PCAOB AS 2310 negative confirmations are never sufficient on their own.
+- Negative requests are not permitted for an issuer's receivables
+  > AS 2310 does not prohibit negative requests. It accepts them as evidence when they are combined with other substantive procedures.
+- [o] The negative requests must be combined with other substantive procedures
+  > Under AS 2310, negative confirmation requests alone do not provide sufficient appropriate evidence, so the auditor pairs them with other substantive procedures, such as examining cash received after year-end.
+- Blank requests must be used instead, because the balances are small
+  > Blank requests are a form of positive request, chosen when the auditor wants customers to state the balance themselves. Many small, similar balances are the setting where negative requests fit.
+
+The two standard setters treat negative confirmations differently. Under AICPA standards, a nonissuer's auditor may use negative requests as the only substantive procedure for an assertion when all four conditions hold: low assessed risk with evidence that controls operate effectively, a large number of small, homogeneous balances, a very low expected exception rate, and no reason to believe recipients will ignore the requests. Under PCAOB AS 2310, which governs Polar's audit because Polar is an issuer, negative requests are never sufficient on their own; they provide evidence only together with other substantive procedures. Meeting every AICPA condition does not change the PCAOB rule.
+
+</MultipleChoice>
 
 ---
 

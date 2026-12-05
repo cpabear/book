@@ -50,6 +50,23 @@ Under PCAOB AS 3101, the report is titled **"Report of Independent Registered Pu
 | Reporting on significant matters | Key audit matters, only if the auditor is engaged to report them | Critical audit matters, required for most audits |
 | Auditor tenure | Not required | Required |
 
+<MultipleChoice>
+
+Grizzly Industries is an issuer, and Honeycomb & Hollow LLP expresses an unqualified opinion on its financial statements under PCAOB standards. Which of the following would appear in Grizzly's audit report but not in an auditor's report on a nonissuer under AICPA standards?
+
+- [o] The year the firm began serving consecutively as Grizzly's auditor
+  > AS 3101 requires a statement of auditor tenure: the year the firm began serving consecutively as the company's auditor. AICPA standards have no such requirement.
+- A statement that the auditor is required to be independent of Grizzly
+  > Both reports state that the auditor must be independent: the nonissuer report under the relevant ethical requirements, the issuer report under the federal securities laws and SEC and PCAOB rules.
+- A statement that the audit was designed to obtain reasonable assurance
+  > Both reports describe the audit as designed to obtain reasonable assurance about whether the statements are free of material misstatement, whether due to error or fraud.
+- An Opinion section that comes before the Basis for Opinion section
+  > Both report models put the opinion first and follow it with the basis for the opinion.
+
+The two reports share most of their content and order: an opinion first, then a basis for opinion that cites the standards, states the independence requirement, and rests on reasonable assurance. Features that appear only in the issuer report include its title ("Report of Independent Registered Public Accounting Firm"), the statement that the firm is registered with the PCAOB, critical audit matters for most issuers, and the statement of auditor tenure. A nonissuer report, in contrast, sets out management's and the auditor's responsibilities in separate sections and includes key audit matters only when the auditor is engaged to report them.
+
+</MultipleChoice>
+
 ---
 
 ## Dating the Report {/* #dating-the-report */}
@@ -59,6 +76,32 @@ The report is dated **no earlier than the date on which the auditor has obtained
 **Example.** Bear Co.'s auditor obtains sufficient appropriate evidence on March 5, 20X5, for the December 31, 20X4 financial statements. The report is dated March 5, 20X5, even though it is delivered to the board on March 15.
 
 The date matters because it marks the end of the auditor's responsibility for searching out subsequent events. If a subsequent event that requires disclosure comes to light after the report date but before the report is released, the auditor may **dual date** the report, keeping the original date for everything except the note describing the new event (see [Subsequent Events](./subsequent-events.md)).
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits the December 31, Year 1, financial statements of Bear Co., a nonissuer. The audit ends as follows in Year 2:
+
+| Date | Event |
+|---|---|
+| February 20 | Fieldwork is substantially complete |
+| March 2 | The engagement partner finishes reviewing the audit documentation; the financial statements and notes are in final draft |
+| March 6 | Management approves the final financial statements and asserts in writing that it takes responsibility for them |
+| March 15 | The report is delivered to Bear's board |
+
+What is the earliest date Honeycomb & Hollow may use as the date of its report?
+
+- February 20, Year 2
+  > The end of fieldwork was the report date under older standards. Today the report cannot be dated until the auditor has all the evidence the opinion needs, including the documentation review and management's assertion of responsibility.
+- March 2, Year 2
+  > The documentation review is complete, but management has not yet asserted that it takes responsibility for the financial statements, which is part of the evidence the report date requires.
+- [o] March 6, Year 2
+  > By March 6 the audit documentation has been reviewed, the statements and notes have been prepared, and management has asserted that it takes responsibility for them, so the auditor has sufficient appropriate evidence for the opinion.
+- March 15, Year 2
+  > This is the delivery date. The report date marks when the auditor obtained sufficient appropriate evidence, not when the report reaches its readers.
+
+Under AU-C 700, the report is dated no earlier than the date on which the auditor has obtained sufficient appropriate audit evidence for the opinion, including evidence that the audit documentation has been reviewed, that all the statements, including the notes, have been prepared, and that management has asserted that it takes responsibility for them. The last of those conditions is met on March 6. The date matters because it ends the auditor's responsibility for searching out subsequent events, so dating the report earlier would leave a gap, and dating it at delivery would stretch that responsibility for no reason.
+
+</MultipleChoice>
 
 ---
 
@@ -106,6 +149,23 @@ A critical audit matter is a matter arising from the audit that was communicated
 **Key audit matters (KAMs)**, governed by AU-C 701, are the nonissuer counterpart of CAMs. They are the matters that, in the auditor's professional judgment, were of **most significance** in the audit of the current period, selected from the matters communicated with those charged with governance. Unlike CAMs, KAMs are **optional**: the auditor reports them only when engaged to do so, or when law or regulation requires it.
 
 For each KAM, the auditor describes why it was considered one of the most significant matters, how it was addressed in the audit, and where it is disclosed in the financial statements, if applicable. If the auditor is engaged to report KAMs and concludes there are none, the report says so. Two kinds of matters are KAMs by their nature but are not described in the KAM section: a matter that causes a qualified opinion, and substantial doubt about going concern. Each is reported in its own section (Basis for Qualified Opinion, or the going concern section), and the KAM section refers to it. The auditor does **not** report KAMs when expressing an adverse opinion or disclaiming an opinion, unless law or regulation requires them. With a disclaimer in particular, describing individual matters could suggest the auditor obtained more evidence than it did.
+
+<MultipleChoice>
+
+Kodiak Partners, a nonissuer, engages Honeycomb & Hollow LLP to audit its financial statements and to communicate key audit matters in the report. The auditor concludes that substantial doubt about Kodiak's ability to continue as a going concern exists, that Kodiak's disclosure of it is adequate, and that the opinion should be unmodified. How should the report present the going concern matter?
+
+- Describe it in the key audit matters section only, with no separate section
+  > Substantial doubt about going concern is a key audit matter by its nature, but AU-C 701 does not let the auditor describe it in the KAM section. AU-C 570 requires it to be reported in its own section.
+- Describe it in an emphasis-of-matter paragraph instead of the KAM section
+  > Under current AICPA standards, substantial doubt is reported in a separate going concern section, not in an emphasis-of-matter paragraph.
+- Leave it out of the report, because going concern is not a key audit matter
+  > Going concern is a key audit matter by its nature, and AU-C 570 requires the going concern section whenever substantial doubt remains. Leaving it out would omit required reporting.
+- [o] Report it in its own going concern section, referred to in the KAM section
+  > The matter is described in the going concern section that AU-C 570 requires, and the KAM section refers to that section rather than describing the matter again.
+
+Two kinds of matters are key audit matters by their nature but are not described in the KAM section: a matter that causes a qualified opinion and substantial doubt about going concern. Each is reported in the section its own standard requires (the Basis for Qualified Opinion section, or the section headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern"), and the KAM section includes a reference to it. Kodiak's opinion is unmodified, so the auditor reports the going concern section and the KAM section, and the KAM section points to the going concern section.
+
+</MultipleChoice>
 
 ---
 

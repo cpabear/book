@@ -24,6 +24,23 @@ The central control is the **three-way match**. Before an invoice is approved fo
 
 **Example.** Bear Co. orders 500 units at \$10 each. The receiving report shows 480 units, but the vendor bills for 500. The accounts payable clerk catches the 20-unit difference, contacts the vendor, and approves payment of \$4,800 for the units actually received.
 
+<MultipleChoice>
+
+Bear Co.'s auditor is evaluating controls in the expenditure cycle. Several of Bear's vendors send a second copy of an invoice when payment is slow, and the auditor is concerned that Bear could pay the same invoice twice. Which control would most likely prevent a duplicate payment?
+
+- Accounting for the sequence of prenumbered purchase orders
+  > Accounting for prenumbered purchase orders shows that every order issued was recorded. It says nothing about whether an invoice has already been paid.
+- Matching each invoice to a purchase order and a receiving report
+  > The three-way match confirms that the goods were ordered and received at the billed price. A second copy of an invoice that was already paid would match the same purchase order and receiving report again.
+- Approving all additions to the vendor master file
+  > Approving new vendors guards against payments to fictitious vendors. A duplicate invoice comes from a real vendor that is already approved.
+- [o] Canceling the supporting documents when the payment is signed
+  > Once the treasurer marks the invoice, purchase order, and receiving report as paid, the same documents cannot support a second payment, so a second copy of the invoice has nothing valid to match.
+
+The risk here is a second payment of a valid invoice. The control that addresses it is the treasurer's cancellation of the voucher package (stamping or perforating the invoice and its supporting documents "paid") when the payment is signed or released, so the documents cannot be presented again. The three-way match is the central control over paying only for goods that were ordered and received, but on its own it does not stop a duplicate copy of an invoice that matches the same documents. As a detective backup, the auditor can use data analytics to scan the year's disbursements for payments with the same vendor, amount, and invoice number.
+
+</MultipleChoice>
+
 ---
 
 ## The Search for Unrecorded Liabilities {/* #the-search-for-unrecorded-liabilities */}
@@ -46,6 +63,23 @@ December 31
 Dr. Consulting Expense[x] 150,000
 Cr. Accounts Payable[l] 150,000
 ```
+
+<MultipleChoice>
+
+Bear Co.'s December 31, Year 1, accounts payable listing agrees with the general ledger. In its search for unrecorded liabilities, Bear's auditor examines payments made in January, Year 2, together with the related invoices and receiving reports. Except where noted, none of the related invoices appears on the year-end listing. Which payment points to a liability that Bear should have recorded at December 31, Year 1?
+
+- [o] Payment for machine repairs completed on December 28
+  > The repairs were performed before year-end, so Bear owed for them at December 31 even though the invoice came later. The invoice is not on the listing, so the liability was left out.
+- Payment for raw materials shipped FOB shipping point on January 3
+  > Under FOB shipping point, Bear obtained the materials when they were shipped on January 3. The purchase and the liability belong to Year 2.
+- Payment of a December supplies invoice that is on the listing
+  > This liability was recorded at year-end. The January payment supports it but reveals nothing that was left out.
+- Payment of a deposit on equipment to be delivered in March
+  > Bear had received nothing by December 31, so it owed nothing then. The deposit is a prepayment made in Year 2, and the order is at most a purchase commitment.
+
+The search for unrecorded liabilities starts outside the payables records and asks, for each item, when the goods or services were received. A January payment for goods or services received in December is a December 31 liability whatever the invoice date, so if it is not on the year-end listing, it was left out. Payments for goods received in January or for items not yet delivered belong to Year 2, and paying an invoice that is already on the listing confirms a recorded liability rather than revealing a missing one.
+
+</MultipleChoice>
 
 ---
 

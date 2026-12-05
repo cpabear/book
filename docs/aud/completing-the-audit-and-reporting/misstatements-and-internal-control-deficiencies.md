@@ -20,6 +20,25 @@ A **misstatement** is a difference between the amount, classification, presentat
 
 The distinction matters in the evaluation. A factual misstatement is certain. A judgmental misstatement depends on how far management's estimate sits from the auditor's range. A projected misstatement carries sampling risk, so the true amount could be larger.
 
+For a judgmental misstatement in an estimate, the auditor often develops a **range** of reasonable amounts rather than a single figure. If management's estimate falls inside the range, the auditor does not treat it as misstated, although it still watches for a pattern of possible bias across estimates. If the estimate falls outside the range, the misstatement is the difference between management's estimate and the **nearest end** of the range, since any amount within the range would be reasonable. In the warranty example, if the evidence supported a range of \$350,000 to \$420,000, the judgmental misstatement would be \$350,000 - \$200,000 = \$150,000.
+
+<MultipleChoice>
+
+Panda Industries recorded an allowance for credit losses of \$600,000 at December 31, Year 1. Based on Panda's collection history, an aging of its receivables, and forecast economic conditions, the auditor developed a range of reasonable amounts for the allowance of \$700,000 to \$800,000. Panda's allowance at the end of the prior year was \$550,000, and write-offs during Year 1 were \$480,000. What amount, if any, should the auditor accumulate as a misstatement of the allowance?
+
+- \$0
+  > Estimates involve judgment, but one outside the auditor's range of reasonable amounts is not reasonable. The difference is a judgmental misstatement, accumulated with the others.
+- [o] \$100,000
+  > Management's \$600,000 is below the auditor's range, so the misstatement runs to the nearest end of the range: \$700,000 - \$600,000.
+- \$150,000
+  > This measures to the midpoint of the range, \$750,000. Any amount in the range is reasonable, so the misstatement runs only to the nearest reasonable amount.
+- \$200,000
+  > This measures to the far end of the range, \$800,000. An allowance of \$700,000 would already be reasonable, so this overstates the misstatement.
+
+When the auditor's evidence supports a range of reasonable amounts and management's estimate falls outside it, the judgmental misstatement is the difference between the estimate and the nearest end of the range: \$700,000 - \$600,000 = \$100,000. The allowance is understated, so receivables and pretax income are overstated by that amount. The prior-year allowance and the Year 1 write-offs are inputs the auditor considers in developing the range, not part of the measurement. The \$100,000 joins the summary of uncorrected misstatements if management does not record it.
+
+</MultipleChoice>
+
 ---
 
 ## Accumulating Misstatements {/* #accumulating-misstatements */}
@@ -111,6 +130,23 @@ Exam questions often give a misstatement below materiality and then add one fact
 
 :::
 
+<MultipleChoice>
+
+Materiality for the audit of Kodiak Partners is \$500,000 of pretax income. Each of the following uncorrected misstatements was found during the audit, and none involves fraud. Which is most likely material despite its size?
+
+- [o] A \$40,000 overstatement of revenue that lets Kodiak meet a loan covenant
+  > Although \$40,000 is far below materiality, it is what keeps Kodiak in compliance with its covenant. A misstatement that masks a covenant violation matters to lenders and other users, so it is material by its nature.
+- A \$90,000 misclassification between two operating expense lines
+  > Moving an amount between two expense lines does not change pretax income. It is evaluated against the lines it affects, and nothing in the facts makes those lines sensitive.
+- A \$120,000 understatement of prepaid insurance caused by a clerical error
+  > The error overstates expense and understates income by \$120,000, under a quarter of materiality, and nothing about its nature or circumstances makes it more important.
+- A \$70,000 overstatement of accrued wages caused by a cutoff timing error
+  > The overstatement reduces income by \$70,000, well below materiality, and it arises from timing rather than from any circumstance that would make it significant to users.
+
+A misstatement below materiality can still be material because of its nature or circumstances. The factors most often tested are compliance with requirements such as loan covenants, management compensation tied to a target, a change in a trend (turning a loss into a profit), the effect on a segment, and fraud. The \$40,000 revenue overstatement is the smallest amount on the list, but it is the only one tied to such a factor: without it, Kodiak would violate its covenant. The larger misstatements, with no qualitative factor, are evaluated on size alone and are well below materiality.
+
+</MultipleChoice>
+
 ### The Effect on the Opinion {/* #the-effect-on-the-opinion */}
 
 If uncorrected misstatements are material, individually or in the aggregate, and management will not correct them, the financial statements are materially misstated and the auditor modifies the opinion. For example, Kodiak Partners has \$180,000 of uncorrected misstatements against materiality of \$200,000, and they include an overstatement of revenue that lets Kodiak meet a loan covenant. The auditor concludes they are material in the aggregate. Because their effect is confined to a few accounts, the auditor issues a **qualified opinion**; if the effect were pervasive, the opinion would be adverse.
@@ -136,6 +172,23 @@ Certain findings are **indicators of a material weakness**: fraud of any size by
 **Example.** At Sloth Security, one employee authorizes, records, and reconciles all cash disbursements, and no one reviews the work. A material misstatement, or a material theft, could easily go undetected. This is a **material weakness**.
 
 **Example.** Polar Inc. occasionally fails to get a second signature on purchase orders over \$10,000, but a supervisor reviews every purchase on a monthly report and would catch an unauthorized order. The compensating review makes a material misstatement unlikely, so this is a **deficiency**, and at most a significant deficiency.
+
+<MultipleChoice>
+
+In the audit of Bear Co., a nonissuer, the auditor finds that the monthly review of changes to inventory prices, Bear's only control over the prices used to value inventory, was not performed from August through December. Inventory is material, and the auditor concludes that there is a reasonable possibility that a material misstatement of inventory would not have been prevented, or detected and corrected, on a timely basis. The auditor's substantive tests of inventory pricing found no misstatements. How should the auditor classify the control deficiency?
+
+- Not a deficiency, because no misstatement occurred
+  > A control that did not operate as designed for five months is a deficiency in operation, whether or not a misstatement resulted.
+- A deficiency, but not a significant deficiency
+  > Severity depends on what could happen. A reasonable possibility of a material misstatement goes well beyond an ordinary deficiency.
+- A significant deficiency, but not a material weakness
+  > A significant deficiency is less severe than a material weakness. Once there is a reasonable possibility of a material misstatement, the deficiency is a material weakness.
+- [o] A material weakness
+  > Both conditions are met: a reasonable possibility (more than remote) of a misstatement, and a potential misstatement that is material. The clean substantive results do not lower the severity.
+
+Severity rests on two questions: how likely it is that the deficiency could result in a misstatement, and how large that misstatement could be. Here both answers point to a material weakness: a reasonable possibility of a material misstatement, with no compensating control. The substantive tests show that no misstatement actually occurred this year, which supports the opinion on the financial statements, but severity depends on what could have happened, not on what did. The auditor communicates the material weakness in writing to those charged with governance and to management.
+
+</MultipleChoice>
 
 ### Effect on the Audit {/* #effect-on-the-audit */}
 

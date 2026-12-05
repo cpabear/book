@@ -57,6 +57,23 @@ Other warning signs include prices or terms far from market (a loan to an office
 
 **Example.** While auditing Grizzly Industries, the auditor learns from inquiry that the CEO's brother owns Panda Industries, which supplies promotional materials. The proxy statement shows that a director owns 15% of Cub Entertainment, a major customer. The prior-year file notes purchases from Kodiak Partners, a company co-owned by Grizzly's CFO. The auditor obtains a list of all transactions and year-end balances with all three companies and tests them as described below.
 
+<MultipleChoice>
+
+During the audit of Grizzly Industries, the auditor reviews significant transactions for signs of related parties that management has not identified. Which of the following would most likely indicate an undisclosed related party?
+
+- Recurring sales to a major customer on Grizzly's standard terms
+  > A major customer buying on ordinary terms is a concentration, not a sign of a related party. Nothing about the terms departs from what unrelated parties would agree to.
+- A bank loan at a market rate, secured by Grizzly's receivables
+  > A loan at a market rate with ordinary collateral is what an unrelated lender would offer. The terms give no hint of outside influence.
+- [o] Equipment bought from a new company at twice the market price
+  > Paying twice the going price to a newly formed company is far from market terms and has no apparent business reason. Terms that unrelated parties would not accept, with a counterparty of little substance, suggest that someone with influence over Grizzly may be on the other side.
+- Purchases from a sole supplier at its published list prices
+  > Dependence on a single supplier is a concentration. Buying at published list prices is consistent with an arm's-length relationship.
+
+Because management may not volunteer its related parties, the auditor stays alert for transactions whose terms or counterparties suggest one: prices or terms far from market, entities with no apparent economic substance, transactions with no sensible business purpose, and parties that share an address, owner, or officer with the entity. A large or important relationship on ordinary terms is not a warning sign by itself. When the auditor finds such a sign, it finds out who owns the counterparty, for example from ownership records, and asks management about the relationship.
+
+</MultipleChoice>
+
 ---
 
 ## Responding to Related Party Transactions {/* #responding-to-related-party-transactions */}
@@ -72,9 +89,26 @@ A related party that management never disclosed is a serious finding. The audito
 
 :::warning[Arm's-Length Claims]
 
-The auditor generally cannot confirm that a related party transaction was on the same terms as one with an unrelated party. If management's disclosure claims arm's-length terms, the auditor needs evidence to support that claim. If the evidence is not available and management will not remove or revise the statement, the auditor evaluates the effect on the opinion, which may require a modified opinion.
+The auditor generally cannot confirm that a related party transaction was on the same terms as one with an unrelated party. If management's disclosure claims arm's-length terms, the auditor needs evidence to support that claim. If the evidence is not available and management will not remove or revise the statement, the auditor evaluates the effect on the opinion. Because ASC 850 allows the claim only when management can substantiate it, an unsupported claim is a departure from GAAP in the disclosures, so the auditor expresses a qualified or adverse opinion, depending on how material and pervasive the effect is.
 
 :::
+
+<MultipleChoice>
+
+Bear Co., a nonissuer, buys most of its packaging from a supplier owned by Bear's CEO. Note 11 discloses the relationship and the purchases, and states that they were made on terms equivalent to those in arm's-length transactions. Management cannot provide evidence to support that statement and refuses to remove it. The auditor concludes that the effect is material but not pervasive. What type of opinion should the auditor express?
+
+- An unmodified opinion with an emphasis-of-matter paragraph
+  > An emphasis-of-matter paragraph can point only to a matter that is appropriately disclosed. A note that makes an unsupported arm's-length claim is not, so a paragraph cannot cure it.
+- [o] A qualified opinion because of a departure from GAAP
+  > ASC 850 permits the arm's-length statement only if management can substantiate it. An unsupported claim left in the notes misstates the disclosures, and because the effect is material but not pervasive, the opinion is qualified.
+- An adverse opinion because of a departure from GAAP
+  > An adverse opinion is for misstatements that are material and pervasive. The unsupported claim affects one disclosure, and the auditor judged it not pervasive.
+- A disclaimer of opinion because of a scope limitation
+  > The problem is not missing evidence about the amounts in the financial statements. GAAP forbids the claim unless it is substantiated, so leaving it in is a departure from the framework, a misstatement rather than a scope limitation.
+
+Related party transactions often are not negotiated at arm's length, so ASC 850 lets a disclosure say they were made on terms equivalent to arm's-length transactions only when management can substantiate the claim. The auditor asks for that support. If management has none and will not remove or revise the statement, the disclosure departs from GAAP, and the auditor modifies the opinion for a misstatement: qualified when the effect is material but not pervasive, as here, and adverse when it is pervasive.
+
+</MultipleChoice>
 
 ---
 

@@ -87,6 +87,23 @@ Other information in an annual report, such as a letter to shareholders, is **no
 
 **Example.** Cub Entertainment changed auditors this year. The predecessor issued an unmodified opinion on the 20X3 statements dated March 10, 20X4, and is not reissuing it. The successor's 20X4 report includes an other-matter paragraph: "The financial statements of Cub Entertainment as of and for the year ended December 31, 20X3, were audited by other auditors, whose report dated March 10, 20X4, expressed an unmodified opinion on those statements."
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP expresses an unmodified opinion on the financial statements of each of the following clients, all audited under GAAS. Which matter is reported in an other-matter paragraph rather than an emphasis-of-matter paragraph?
+
+- Polar Inc. changed its inventory method, with a material effect
+  > A change in accounting principle is disclosed in the notes, and AU-C 708 requires an emphasis-of-matter paragraph that points to that note.
+- Kodiak Corp. prepares its statements on the cash basis of accounting
+  > AU-C 800 requires an emphasis-of-matter paragraph that refers to the note describing the special-purpose framework, because the basis is disclosed in the statements.
+- [o] Bear City presents MD&A as required supplementary information
+  > Required supplementary information is not part of the basic financial statements. AU-C 730 calls for an other-matter paragraph stating that the auditor applied limited procedures to it and does not express an opinion or provide any assurance on it.
+- Grizzly Industries discloses a fire after year-end that shut its main plant
+  > A properly disclosed subsequent event is in the financial statements, so a paragraph pointing to it is an emphasis-of-matter paragraph, which the auditor may add at its discretion.
+
+The test is where the matter lives. An emphasis-of-matter paragraph points to something presented or disclosed in the financial statements, such as a change in accounting principle, a special-purpose framework, or a significant subsequent event. An other-matter paragraph tells readers about something that is not in the statements but bears on the audit, the auditor's responsibilities, or the report. Required supplementary information, such as a city's MD&A, accompanies the basic financial statements but is not part of them, and the auditor's report describes the limited procedures applied to it in an other-matter paragraph.
+
+</MultipleChoice>
+
 ---
 
 ## Telling Them Apart {/* #telling-them-apart */}
@@ -122,3 +139,20 @@ The auditor may also add an **emphasis paragraph** to draw attention to a matter
 Do not confuse these paragraphs with modified opinions. A qualified, adverse, or disclaimer opinion reflects a problem with the statements or with the evidence. An emphasis-of-matter, other-matter, explanatory, or emphasis paragraph adds information but leaves the opinion as it is.
 
 :::
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Grizzly Industries, an issuer, and expresses an unqualified opinion on its financial statements. Each of the following matters is properly disclosed in the statements where disclosure applies. Which matter requires explanatory language in the auditor's report?
+
+- Significant transactions with entities that Grizzly's chief executive controls
+  > Significant related party transactions are a typical subject for an emphasis paragraph, which the auditor may add at its discretion. Nothing requires it.
+- [o] Reliance on another firm's audit of a subsidiary, dividing responsibility
+  > When the lead auditor divides responsibility with a referred-to auditor under AS 1206, the report must say so and state the magnitude of the portion that firm audited. That is required explanatory language.
+- An unusually important subsequent event that occurred after year-end
+  > An unusually important subsequent event is a matter the auditor may emphasize at its discretion. It does not require an explanatory paragraph.
+- An uncertainty about the outcome of a significant pending lawsuit
+  > A properly disclosed uncertainty about litigation may be emphasized, but no paragraph is required. Among uncertainties, only substantial doubt about going concern requires explanatory language.
+
+PCAOB standards separate required explanatory language from optional emphasis. Explanatory language is required for substantial doubt about going concern (AS 2415), a change in accounting principle or the correction of a material misstatement that materially affects comparability (AS 2820), and a division of responsibility with a referred-to auditor (AS 1206). An emphasis paragraph is the auditor's choice, for matters such as significant related party transactions, unusually important subsequent events, and uncertainties, provided they are disclosed in the financial statements. None of these paragraphs changes the opinion.
+
+</MultipleChoice>

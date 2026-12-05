@@ -34,6 +34,23 @@ Because management may not volunteer unfavorable legal matters, the auditor comb
 - **Examine legal expense accounts and lawyers' invoices.** An invoice from a firm the auditor did not know about identifies a lawyer who should receive an inquiry letter, and the invoice descriptions often name the matters.
 - **Read contracts, loan agreements, and correspondence** with regulators and taxing authorities for guarantees, penalties, indemnifications, and disputed assessments. Bank confirmations may also report guarantees and other contingent liabilities.
 
+<MultipleChoice>
+
+Kodiak Partners' management gives its auditor a list of the outside lawyers it consulted during Year 1, and the auditor plans to send each of them a letter of audit inquiry. The auditor is concerned that Kodiak also used a law firm that is not on the list. Which procedure would most likely identify such a firm?
+
+- [o] Examining the invoices charged to legal expense during the year
+  > Invoices come from every firm that billed Kodiak, so an invoice from a firm not on the list identifies a lawyer who should also receive an inquiry letter. The invoice descriptions often name the matters too.
+- Sending letters of audit inquiry to the lawyers on management's list
+  > The letters go only to lawyers the auditor already knows about. They corroborate the matters those lawyers handle but cannot reach a firm left off the list.
+- Obtaining management's written representation about litigation
+  > The representation comes from the same management that prepared the list. It supplements the other evidence but is not an independent check on whether the list is complete.
+- Reading the litigation note in Kodiak's draft financial statements
+  > Management prepares the note from the same information as the list, so a matter handled by an omitted firm is likely to be missing from the note as well.
+
+Management may leave out unfavorable legal matters, so the auditor does not rely only on management's list of lawyers. The legal expense accounts and lawyers' invoices are a record of every firm that worked for the entity during the year, whatever management chose to list, which makes them the natural place to find a missing firm. Reading minutes, contracts, and correspondence with regulators helps identify the matters themselves. Once a new firm turns up, the auditor asks management about it and sends that firm a letter of audit inquiry too.
+
+</MultipleChoice>
+
 ---
 
 ## The Letter of Audit Inquiry {/* #the-letter-of-audit-inquiry */}
@@ -49,6 +66,23 @@ A typical inquiry letter includes:
 - **A statement about unasserted claims the lawyer knows of.** The lawyer is not asked to list them for the auditor, since disclosing a claim no one has made yet could breach confidentiality and invite the claim. Instead, the letter asks the lawyer to confirm the client's understanding that whenever the lawyer concludes that an unasserted claim requires disclosure, the lawyer will advise the client of that and consult with the client about it.
 - **A request to explain any limitation** on the lawyer's response.
 - **The date as of which the response is effective**, which should be close to the date of the auditor's report. If significant time passes before the report is dated, the auditor obtains an update.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Panda Industries. Panda's management prepares a letter of audit inquiry to its outside counsel that lists the pending litigation and the unasserted claims that management considers probable of assertion. How should the letter deal with unasserted claims that the lawyer knows of but management has not listed?
+
+- It asks the lawyer to list each such claim and estimate the possible loss from it
+  > Listing unasserted claims for the auditor could breach client confidentiality and invite a claim that no one has made yet. Lawyers will not do it, and the letter does not ask.
+- [o] It asks the lawyer to confirm that it will advise Panda when one needs disclosure
+  > The letter asks the lawyer to confirm the client's understanding that whenever the lawyer concludes an unasserted claim requires disclosure, the lawyer will advise the client and consult with it about the disclosure.
+- It asks the lawyer to describe any such claims directly to the auditor in confidence
+  > Describing unasserted claims to the auditor would still take confidential information outside the attorney-client relationship, which is exactly what the standard wording avoids.
+- It leaves them out, relying on management's written representations instead
+  > Management's representations do cover unasserted claims, but the letter addresses them too, through the lawyer's confirmation of its duty to advise the client.
+
+Unasserted claims are handled delicately because the attorney-client privilege belongs to the client, and disclosing a possible claim could prompt someone to assert it. The letter lists the unasserted claims that management considers probable of assertion and asks the lawyer to comment where the lawyer's views differ. For claims management has not listed, the lawyer is not asked to name them. Instead, the letter asks the lawyer to confirm that whenever the lawyer concludes that an unasserted claim requires disclosure, the lawyer will advise the client and consult with it. That gives the auditor comfort that an unlisted claim needing disclosure would come to management's attention.
+
+</MultipleChoice>
 
 ### Limits on the Lawyer's Response {/* #limits-on-the-lawyers-response */}
 
@@ -99,6 +133,23 @@ The management representation letter states that management has disclosed all kn
 A significant lawsuit that is properly accounted for and disclosed does not change the opinion. If the auditor believes users should pay particular attention to it, the auditor may add an **emphasis-of-matter paragraph** (an emphasis paragraph for issuers) that points to the disclosure. When litigation is serious enough to threaten the entity's survival, the auditor also evaluates going concern.
 
 **Example.** Polar Inc. is the subject of a \$50,000,000 government fraud investigation, and its outside counsel refuses to respond to the inquiry letter about it. The auditor cannot obtain sufficient appropriate evidence about the potential liability by other means. Because the possible effect is both material and pervasive, the auditor issues a **disclaimer of opinion**. A smaller matter with a material but not pervasive effect would lead to a qualified opinion instead.
+
+<MultipleChoice>
+
+Cub Entertainment, a nonissuer, is the defendant in a lawsuit that could result in damages larger than its total equity. Management gives the auditor a written representation that the lawsuit is properly accounted for and disclosed, but it refuses to let the auditor communicate with Cub's outside counsel about the case. The auditor cannot obtain sufficient appropriate evidence about the lawsuit by other means, concludes that the possible effects are material and pervasive, and does not withdraw. What type of opinion should the auditor express?
+
+- An unmodified opinion, relying on management's written representation
+  > Management's representations supplement the lawyer's response; they do not replace it. Without independent corroboration, the auditor lacks sufficient appropriate evidence.
+- An unmodified opinion with an emphasis-of-matter paragraph on the lawsuit
+  > An emphasis-of-matter paragraph points to a matter that is properly presented and supported by evidence. It cannot make up for evidence the auditor was not allowed to obtain.
+- A qualified opinion because of a scope limitation imposed by management
+  > A qualified opinion fits a scope limitation whose possible effects are material but not pervasive. Damages that could exceed Cub's total equity are pervasive.
+- [o] A disclaimer of opinion
+  > Management's refusal is a scope limitation it imposed, and the possible effects are material and pervasive. An auditor that does not withdraw disclaims an opinion.
+
+The letter of audit inquiry is the auditor's primary means of corroborating management's information about litigation, and management's written representations cannot take its place. When management will not let the auditor communicate with its lawyer, the limitation is imposed by management, and AU-C 501 requires the auditor to modify the opinion if alternative procedures cannot supply the evidence. With possible effects that are material and pervasive, the auditor disclaims an opinion or, where practicable, withdraws. If the possible effects were material but not pervasive, the opinion would be qualified.
+
+</MultipleChoice>
 
 ### Issuers {/* #issuers */}
 

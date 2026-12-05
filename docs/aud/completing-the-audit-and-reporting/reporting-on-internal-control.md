@@ -22,6 +22,23 @@ In an integrated audit, the auditor:
 
 **Example:** Bear Co. is a large accelerated filer. Its auditor issues two opinions each year: one on whether the financial statements are fairly presented for the year, and one on whether Bear Co. maintained effective ICFR as of December 31.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits the financial statements of each of the following companies. For which company does SOX Section 404(b) require the auditor to express an opinion on internal control over financial reporting?
+
+- A non-accelerated filer whose shares trade on a national exchange
+  > Non-accelerated filers provide management's assessment of ICFR under Section 404(a), but they are exempt from the auditor attestation in Section 404(b).
+- An emerging growth company in its second year after its initial public offering
+  > Emerging growth companies are exempt from Section 404(b) while they keep that status, although management still reports on ICFR.
+- A privately held manufacturer that borrows heavily from banks
+  > SOX applies to public companies. A private company may engage its auditor for an integrated audit under AU-C 940, but SOX does not require one.
+- [o] An accelerated filer that is not an emerging growth company
+  > Section 404(b) requires the auditor to attest to ICFR for accelerated filers and large accelerated filers that are not emerging growth companies, so this company needs an integrated audit.
+
+Section 404(a) requires the management of every public company to assess and report on ICFR each year. Section 404(b) adds the auditor's attestation, an opinion on ICFR in an integrated audit under AS 2201, but only for accelerated and large accelerated filers. Non-accelerated filers and emerging growth companies give management's assessment without an auditor's opinion. A nonissuer may engage its auditor for an integrated audit under AU-C 940 (banks subject to FDICIA are a common example), but SOX does not require it.
+
+</MultipleChoice>
+
 ---
 
 ## The Top-Down, Risk-Based Approach {/* #the-top-down-risk-based-approach */}
@@ -37,6 +54,23 @@ The auditor does not test every control. AS 2201 requires a **top-down approach*
 The amount of evidence the auditor needs for each control depends on the risk associated with it. Higher-risk controls get more testing, and the auditor can use the work of others, such as internal auditors, for lower-risk areas.
 
 **Entity-level controls** include controls related to the control environment; controls over management override; the company's risk assessment process; centralized processing and controls, including shared service centers; controls that monitor results of operations; controls that monitor other controls, such as internal audit, the audit committee, and self-assessment programs; controls over the **period-end financial reporting process**; and policies on significant business control and risk management practices. Some are precise enough to prevent or detect misstatements on their own; others, like the control environment, matter because they affect how well every other control works.
+
+<MultipleChoice>
+
+In planning the integrated audit of Polar Inc., an issuer, the auditor follows the top-down approach and evaluates entity-level controls before selecting the process-level controls to test. Which of the following is an entity-level control?
+
+- [o] Controls over the period-end financial reporting process
+  > AS 2201 lists controls over the period-end financial reporting process among entity-level controls, because the process that produces the financial statements affects every significant account and disclosure.
+- Matching vendor invoices to purchase orders and receiving reports
+  > The three-way match is a process-level control in the expenditure cycle, addressing specific assertions about purchases and payables.
+- Approving customer credit before goods are shipped to them
+  > Credit approval is a process-level control in the revenue cycle, addressing the collectibility, and so the valuation, of receivables.
+- Comparing physical inventory counts with the perpetual records
+  > Comparing counts with the perpetual records is a process-level control over the existence and accuracy of inventory.
+
+The top-down approach begins at the financial statement level and evaluates entity-level controls before moving to significant accounts, their relevant assertions, and the process-level controls that address them. Entity-level controls include the control environment, controls over management override, the risk assessment process, centralized processing and controls, controls that monitor results of operations and other controls (such as internal audit and the audit committee), controls over the period-end financial reporting process, and policies on significant business control and risk management practices. Strong entity-level controls can reduce the testing needed at the process level, and the period-end financial reporting process is always an important one to evaluate.
+
+</MultipleChoice>
 
 ---
 
@@ -158,6 +192,23 @@ The auditor may issue a **combined report** containing both opinions or **separa
 When the reports are separate, each refers to the other. The report on the financial statements includes a paragraph referring to the report on ICFR, and the report on ICFR refers to the report on the financial statements. When the ICFR opinion is adverse, the separate ICFR report also states whether the material weakness affected the auditor's opinion on the financial statements. Typically it says the weakness was considered in determining the nature, timing, and extent of the tests applied in the financial statement audit and does not affect the report on the financial statements.
 
 **Example:** Kodiak Partners, a public company, has a material weakness in its controls over inventory valuation. After expanding substantive testing of inventory, the auditor concludes that the financial statements are fairly presented. The auditor issues a combined report, dated the same day for both opinions, with an unmodified opinion on the financial statements and an adverse opinion on ICFR that describes the inventory valuation weakness.
+
+<MultipleChoice>
+
+Grizzly Industries, an issuer, has an integrated audit for Year 2, and the auditor issues separate reports on the financial statements and on internal control over financial reporting. The ICFR opinion is adverse because of a material weakness; after expanding its substantive procedures, the auditor expresses an unmodified opinion on the financial statements. Which of the following is correct?
+
+- The ICFR report may be dated later than the report on the statements
+  > The two audits are performed together and end together, so AS 2201 requires both reports to bear the same date.
+- The report on the statements must be qualified because of the weakness
+  > A material weakness does not by itself modify the financial statement opinion. The auditor responds with more substantive testing, and here the statements are fairly presented.
+- [o] Each report is dated the same date and refers to the other report
+  > When the reports are separate, they bear the same date, and each includes a paragraph referring to the other.
+- The ICFR report must not mention the opinion on the financial statements
+  > With an adverse ICFR opinion, the separate ICFR report states whether the weakness affected the opinion on the statements, typically that it was considered in planning the tests and does not affect that report.
+
+The auditor may issue one combined report or two separate reports. Separate reports carry the same date and refer to each other: the report on the financial statements refers to the ICFR report, and the ICFR report refers to the report on the financial statements. When the ICFR opinion is adverse, the separate ICFR report also explains that the material weakness was considered in determining the nature, timing, and extent of the tests in the financial statement audit and does not affect the report on the statements. An adverse ICFR opinion alongside an unmodified opinion on the statements is a common combination.
+
+</MultipleChoice>
 
 ---
 

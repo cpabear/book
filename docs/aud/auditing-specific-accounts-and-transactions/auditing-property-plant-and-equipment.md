@@ -76,6 +76,34 @@ The auditor tests depreciation expense by recalculation for a sample of assets, 
 
 **Example.** Polar Inc. depreciates equipment straight-line. For a \$200,000 machine with a 10-year life and \$20,000 salvage value, the auditor recalculates annual depreciation of (\$200,000 - \$20,000) ÷ 10 = \$18,000, which agrees with the client's records.
 
+The auditor can also turn the analysis around and build an expectation of the year's expense for a whole asset class. Two adjustments make the expectation precise. Assets that are fully depreciated but still in use stay in the cost balance, yet they no longer generate depreciation, so the auditor removes them from the base. Assets added or disposed of during the year are depreciated only for the part of the year they were in service, under the entity's policy (often by month). The auditor then compares the expectation with the recorded expense and investigates any difference larger than the threshold set for the procedure. A recorded amount well above the expectation can mean, for example, that the client is still depreciating fully depreciated assets or took a full year on assets bought during the year.
+
+<MultipleChoice>
+
+Polar Inc. depreciates its equipment straight-line over 10 years with no salvage value, taking depreciation for the months an asset is in service. To develop an expectation of Year 2 depreciation expense, the auditor gathers the following data:
+
+| Item | Amount |
+|---|---:|
+| Equipment cost, January 1, Year 2 | \$5,400,000 |
+| Fully depreciated equipment still in use, included in the cost above | 400,000 |
+| Equipment purchased and placed in service on July 1, Year 2 | 1,200,000 |
+| Depreciation expense recorded by Polar for Year 2 | 610,000 |
+
+There were no disposals. What amount should the auditor expect Polar's Year 2 depreciation expense to be?
+
+- \$500,000
+  > This depreciates the \$5,000,000 of equipment that is not yet fully depreciated but leaves out the July 1 purchase, which was in service for six months: \$1,200,000 ÷ 10 × 6/12 = \$60,000.
+- [o] \$560,000
+  > Depreciation on the equipment held all year is (\$5,400,000 - \$400,000) ÷ 10 = \$500,000, and the July 1 purchase adds \$1,200,000 ÷ 10 × 6/12 = \$60,000.
+- \$600,000
+  > This depreciates the whole \$5,400,000 beginning balance (\$540,000), including \$400,000 of equipment that is already fully depreciated and generates no more expense.
+- \$620,000
+  > This takes a full year of depreciation on the July 1 purchase (\$120,000) instead of six months.
+
+The expectation starts from the depreciable base: the January 1 cost less the fully depreciated equipment still on the books, \$5,400,000 - \$400,000 = \$5,000,000, which gives \$500,000 for the year. The July 1 purchase adds six months, \$60,000, for an expectation of \$560,000. Polar's recorded \$610,000 is not part of the expectation; it is what the expectation is compared with. The \$50,000 difference goes to the auditor's threshold, and if it is larger, the auditor investigates, starting with whether Polar depreciated fully depreciated equipment or took a full year on the additions.
+
+</MultipleChoice>
+
 ---
 
 ## Searching Repairs Expense for Capital Items {/* #searching-repairs-expense-for-capital-items */}
@@ -91,6 +119,23 @@ Cr. Repairs and Maintenance Expense[x] 75,000
 ```
 
 The auditor would also consider the depreciation on the improvement from the date it was placed in service.
+
+<MultipleChoice>
+
+In auditing Bear Co.'s Year 1 financial statements, the auditor uses data analytics to list every charge to repairs and maintenance expense over \$20,000 and examines the related invoices. Which of the following charges should the auditor propose to reclassify to property, plant, and equipment?
+
+- Annual servicing of delivery trucks under a maintenance contract
+  > Routine servicing keeps the trucks running at their existing level. It does not extend their lives or add capacity, so it stays in expense.
+- Repainting the interior walls of the headquarters offices
+  > Repainting is ordinary maintenance that preserves the building's condition. It is expensed.
+- Repairing a broken conveyor belt to restore its normal operation
+  > Fixing a breakdown returns the asset to its previous working order without improving it, so the cost is a repair.
+- [o] Installing a new motor that raises a machine's output by 30%
+  > A cost that increases an asset's capacity or efficiency is a capital expenditure. Leaving it in repairs understates equipment and net income, so the auditor proposes reclassifying it.
+
+Scanning repairs and maintenance expense finds capital expenditures that never reached the asset accounts, which is why it is one of the most productive PP&E procedures. A cost is capitalized when it extends an asset's useful life, increases its capacity, or improves its efficiency. Costs that maintain an asset or restore it to its previous condition are expensed. Of the four charges, only the new motor makes the machine produce more. Along with the reclassification, the auditor considers depreciation on the motor from the date it was placed in service.
+
+</MultipleChoice>
 
 ---
 
