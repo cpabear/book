@@ -148,7 +148,7 @@ for (const file of files(args.length ? args : [join(ROOT, "docs")])) {
       if (BANNED.test(line)) report(file, n, `banned character: ${JSON.stringify(line.match(BANNED)[0])}`);
       if (/(^|[^\\])\$/.test(line) && !/\$\$|\$[^$\s][^$]*[^$\s\\]\$/.test(line))
         report(file, n, "unescaped $ (write \\$ for dollars)");
-      if (!["reg", "tcp"].includes(exam) && /\b(19|20)\d\d\b/.test(line.replace(/\b(Act|Code|Standard|Rule) of (19|20)\d\d\b/g, "")))
+      if (!["reg", "tcp"].includes(exam) && /(?<![\d.,])\b(19|20)\d\d\b(?![.,]\d)/.test(line.replace(/\b(?:(?:Act|Code|Standard|Rule) of|COBIT|ISO\/IEC [0-9]+:) ?(19|20)\d\d\b/g, "")))
         report(file, n, "calendar year: use Year 1, Year 2 outside REG and TCP");
       if (/^\s*(Dr|Cr)\. /.test(line) && !/\[[^\][]+\]\s+[$0-9.,]+\s*$/.test(line))
         report(file, n, "journal line without a type code");
