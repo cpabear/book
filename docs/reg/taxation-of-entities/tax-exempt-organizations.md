@@ -32,7 +32,26 @@ A §501(c)(3) organization must be organized and operated **exclusively** for on
 | **Private benefit** | No part of net earnings may benefit any private individual (no private inurement) |
 | **Annual filing** | Most public charities file **Form 990**; smaller ones file Form 990-EZ or the Form 990-N e-postcard; churches are exempt from filing. Every private foundation files **Form 990-PF**, whatever its size |
 
+These limits differ in how strictly they apply. The ban on campaign activity is absolute: endorsing or opposing a candidate, even once, can cost the organization its exemption, and the political spending is also subject to an excise tax (§4955). Lobbying is allowed as long as it stays an insubstantial part of the organization's activities. Unrelated business income is taxed, but it threatens exemption only if the business grows so large that the organization is no longer operated primarily for its exempt purpose.
+
 Every §501(c)(3) organization is either a **public charity** or a **private foundation**. Private foundation status is the default; an organization must show that it qualifies as a public charity to avoid it.
+
+<MultipleChoice>
+
+Bruin Community Foundation is a §501(c)(3) public charity. Which of the following activities would most likely cause it to lose its tax-exempt status?
+
+- Lobbying for a state literacy bill as a small part of its work
+  > Lobbying is allowed as long as it is not a substantial part of a §501(c)(3) organization's activities. A small amount does not threaten exemption.
+- Earning a small amount of unrelated income from a gift shop
+  > Unrelated business income is taxed and reported on Form 990-T, but a small business does not cost the organization its exemption.
+- Paying its director a salary in line with similar charities
+  > Reasonable pay for services is not private inurement. Inurement arises when net earnings benefit an insider beyond the fair value of what the insider provides.
+- [o] Endorsing a candidate for mayor in a newsletter to the public
+  > The ban on participating in political campaigns has no exception for small amounts. A single endorsement of a candidate can cost a §501(c)(3) organization its exemption.
+
+A §501(c)(3) organization may not participate in any political campaign for or against a candidate, and the ban has no threshold: an endorsement can cost the organization its exemption and triggers an excise tax on the political spending. Lobbying, by contrast, is allowed if it is not substantial; unrelated business income is taxed but does not by itself end exemption; and reasonable pay is not private inurement.
+
+</MultipleChoice>
 
 ### Public charities {/* #public-charities */}
 
@@ -134,6 +153,33 @@ A **§527 political organization** is a party, committee, fund, or similar group
 
 > **Example:** Derek contributes \$10,000 to the Ursa Political Action Committee, a §527 organization supporting candidates for local office. Derek cannot deduct the contribution. The PAC pays no tax on the \$10,000, but if it earns \$2,500 of interest on its bank account, that interest is taxable.
 
+<MultipleChoice>
+
+The Ursa Political Action Committee is a §527 political organization that supports candidates for local office. During the current year, it receives the following:
+
+| Item | Amount |
+|---|---:|
+| Contributions from individuals | \$150,000 |
+| Membership dues | 12,000 |
+| Proceeds from a political fundraising dinner | 20,000 |
+| Interest on its bank account | 4,000 |
+| Dividends on stock it holds | 2,000 |
+
+Before any deductions, what amount of these receipts is subject to federal income tax?
+
+- [o] \$6,000
+  > Only the interest and dividends are taxable. Contributions, membership dues, and proceeds from political fundraising events are exempt function income.
+- \$26,000
+  > This also taxes the fundraising dinner proceeds. Proceeds from a political fundraising event are exempt function income, like contributions.
+- \$38,000
+  > This also taxes the membership dues and the dinner proceeds, exempting only contributions. Dues are exempt function income too.
+- \$188,000
+  > This taxes every receipt, as if Ursa were an ordinary corporation. A §527 organization is taxed only on income other than exempt function income.
+
+A political organization pays no tax on its exempt function income: contributions, membership dues, and proceeds from political fundraising events, here \$182,000. Its other income, such as the \$4,000 of interest and \$2,000 of dividends, is taxed at the highest corporate rate, so \$6,000 is subject to tax before deductions. The individuals who contributed cannot deduct their gifts.
+
+</MultipleChoice>
+
 ---
 
 ## Summary {/* #summary */}
@@ -152,3 +198,20 @@ A **§527 political organization** is a party, committee, fund, or similar group
 The most tested distinction is **donor deductibility**. Only contributions to §501(c)(3) organizations (and a few others, such as governmental units and veterans' organizations) are charitable contributions. Payments to other exempt organizations may be deductible as business expenses if they are ordinary and necessary, but they are never charitable contributions.
 
 :::
+
+<MultipleChoice>
+
+Sarah itemizes her deductions. During the current year, she makes each of the following payments to an organization that is exempt from federal income tax. Which payment is deductible as a charitable contribution?
+
+- A gift to a §501(c)(4) social welfare group
+  > A §501(c)(4) organization may lobby without limit, and contributions to it are generally not deductible as charitable contributions.
+- A gift to a §527 political action committee
+  > Contributions to political organizations are never deductible, as charitable contributions or otherwise.
+- [o] A gift to a §501(c)(19) veterans' post
+  > Gifts to qualifying veterans' organizations are one of the few exceptions to the rule that only §501(c)(3) organizations receive deductible contributions.
+- Dues paid to a §501(c)(7) country club
+  > Social clubs are exempt on income from their members, but dues paid to them are personal expenses, not charitable contributions.
+
+Exempt status and donor deductibility are separate questions. Contributions are deductible when made to §501(c)(3) organizations and to a few other recipients the Code lists, such as governmental units and veterans' organizations. Payments to social welfare organizations, social clubs, and political organizations are not charitable contributions, and dues to a business league are at most a business expense.
+
+</MultipleChoice>

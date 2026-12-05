@@ -66,11 +66,45 @@ The election is made on **Form 2553** (Election by a Small Business Corporation)
 | **New corporation** | The tax year starts on the earliest of the date it first has shareholders, acquires assets, or begins business, so the 2-month-and-15-day window runs from that date |
 | **Late election** | Takes effect for the **following** tax year, unless the IRS grants relief for reasonable cause |
 
+<MultipleChoice>
+
+Kodiak Corp. is incorporated on January 10, 2027, and adopts a calendar year. It issues stock to its first shareholders and acquires its first assets on February 1, 2027, and it begins business on March 3, 2027. Kodiak wants to be an S corporation for its first tax year. What is the last day on which it can file Form 2553 for the election to take effect for that year?
+
+- March 15, 2027
+  > This is the deadline for an existing calendar-year corporation, 2 months and 15 days after January 1. A new corporation's window runs from the day its first tax year begins.
+- March 24, 2027
+  > This counts from the date of incorporation. Incorporating alone does not start the tax year; it starts when the corporation first has shareholders, acquires assets, or begins business.
+- [o] April 15, 2027
+  > Kodiak's first tax year began on February 1, when it first had shareholders and assets. Two months run through March 31, and 15 more days end on April 15.
+- May 17, 2027
+  > This counts from March 3, when Kodiak began business. The tax year starts on the earliest of the three events, and Kodiak had shareholders and assets a month earlier.
+
+A new corporation's first tax year begins on the earliest of the dates it first has shareholders, acquires assets, or begins business. For Kodiak that is February 1, 2027, when it issued stock and acquired assets. The election is timely for that year if it is filed within 2 months and 15 days of that date: two months end on March 31, and 15 more days end on April 15, 2027. A later filing would make the election effective for 2028, unless the IRS grants relief for a late election.
+
+</MultipleChoice>
+
 ### Shareholder consent {/* #shareholder-consent */}
 
 **Every shareholder** who owns stock when the election is filed must consent. For an election filed during the year it is to take effect, anyone who owned stock earlier in that year and has since sold it must also consent; if any of them does not, or if the corporation was not eligible for the whole pre-election part of the year, the election starts the next year.
 
 > **Example:** Sarah and Marcus each own 50% of Salmon Entertainment, a calendar-year C corporation. To be an S corporation for all of 2027, Salmon must file Form 2553 by **March 15, 2027**, and both Sarah and Marcus must consent.
+
+<MultipleChoice>
+
+Grizzly Inc. has been a calendar-year C corporation since it was formed. On January 25, 2027, Tom sells all of his Grizzly stock to Ann, an existing shareholder. On February 20, 2027, Grizzly files Form 2553 to elect S status for 2027. Every person who owns stock on February 20 consents, but Tom refuses to sign a consent. Grizzly meets every eligibility requirement for all of 2027. On what date does the S election take effect?
+
+- January 1, 2027
+  > This counts only the shareholders who own stock when the form is filed. For an election meant to cover the current year, anyone who held stock earlier in that year must also consent.
+- January 26, 2027
+  > This starts the S year the day after Tom sold his stock, as if his refusal mattered only for the days he owned shares. An election cannot start partway through a year this way.
+- February 20, 2027
+  > An S election does not take effect on the day the form is filed. It takes effect at the start of a tax year: this one, or the next if the election fails for this one.
+- [o] January 1, 2028
+  > Tom held stock earlier in 2027 and did not consent, so the election, although filed by March 15, is treated as made for the following tax year.
+
+An election filed within the first 2 months and 15 days of the year is effective for that year only if every person who held stock at any time during the year before the election consents and the corporation was eligible for that whole period. Tom owned stock in January and refused, so the election is treated as made for 2028. Grizzly is a C corporation for all of 2027 and an S corporation from January 1, 2028.
+
+</MultipleChoice>
 
 ---
 
@@ -117,6 +151,23 @@ A revocation requires the consent of shareholders holding more than 50% of the s
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Co. has been a calendar-year S corporation for several years. On May 1, 2027, one of its shareholders sells shares to a nonresident alien, and the S election terminates. Polar's ordinary income for all of 2027 is \$730,000, and its books show that \$300,000 of that income was earned from January 1 through April 30. Polar's shareholders do not elect to close the books. What amount of ordinary income does Polar report on its short S corporation return for 2027?
+
+- [o] \$240,000
+  > The S short year runs from January 1 through April 30, 120 of the year's 365 days, so it gets 120/365 × \$730,000 = \$240,000.
+- \$300,000
+  > This uses the income the books show through April 30, the closing-of-the-books method. That method requires an election consented to by every affected shareholder, and none was made.
+- \$490,000
+  > This is the C short year's share, for the 245 days from May 1 through December 31. Polar is a C corporation from the day of the sale.
+- \$730,000
+  > This passes the whole year's income through, as if the election ended on December 31. A termination by an ineligible shareholder ends the S year on the day before the sale.
+
+The election terminates on May 1, 2027, the date of the sale to an ineligible shareholder, so the S short year is January 1 through April 30 (120 days) and the C short year is May 1 through December 31 (245 days). Without an election to close the books, the year's income is allocated pro rata by day: \$730,000 ÷ 365 = \$2,000 a day. The S short year gets \$240,000, which passes through to the shareholders, and Polar pays corporate tax on the other \$490,000 on its short C corporation return.
+
+</MultipleChoice>
+
 ---
 
 ## Ordinary business income and separately stated items {/* #ordinary-business-income-and-separately-stated-items */}
@@ -144,6 +195,36 @@ When you review a draft Form 1120-S, look for three kinds of misclassification: 
 
 An S corporation usually pays no federal income tax. The exceptions apply to former C corporations: a **built-in gains tax** on appreciation that existed at conversion and is recognized within five years, and a tax on **excess net passive income** when C corporation E&P remains.
 
+<MultipleChoice>
+
+Panda Industries, an S corporation, reports the following for the current year:
+
+| Item | Amount |
+|---|---:|
+| Gross receipts | \$800,000 |
+| Cost of goods sold | 300,000 |
+| Salaries to employees who own no stock | 150,000 |
+| Salary to Lin, the sole shareholder, who works full time (reasonable compensation) | 90,000 |
+| MACRS depreciation | 40,000 |
+| §179 expense | 25,000 |
+| Charitable contributions | 10,000 |
+| Distributions to Lin | 70,000 |
+
+What amount should Panda report as ordinary business income on its Form 1120-S?
+
+- \$150,000
+  > This also deducts the \$70,000 of distributions. Distributions to a shareholder are not deductible; they reduce the shareholder's stock basis.
+- \$185,000
+  > This nets the §179 expense and the charitable contributions into ordinary income. Both are separately stated, because each is subject to limits applied at the shareholder level.
+- [o] \$220,000
+  > Gross receipts less cost of goods sold, both salaries, and MACRS depreciation: \$800,000 - \$300,000 - \$150,000 - \$90,000 - \$40,000 = \$220,000.
+- \$310,000
+  > This leaves out Lin's \$90,000 salary. Reasonable compensation paid to a shareholder-employee is deductible wages, like any other employee's pay.
+
+Ordinary business income nets the items that need no special treatment at the shareholder level: gross receipts, cost of goods sold, salaries (including Lin's reasonable compensation, which is reported on his W-2), and regular MACRS depreciation, for \$220,000. The §179 expense and the charitable contributions are separately stated on Schedule K and the K-1, because each shareholder applies his or her own limits to them. The distributions are neither income nor deductions: they reduce Lin's stock basis.
+
+</MultipleChoice>
+
 ### QBI deduction {/* #qbi-deduction */}
 
 Shareholders may claim the **§199A QBI deduction** of up to **20%** of the qualified business income that passes through, computed on their own returns. The One Big Beautiful Bill Act (OBBBA, P.L. 119-21) made the deduction permanent. **Reasonable compensation** paid to a shareholder-employee is wages, not QBI. See [Adjustments and Deductions](../taxation-of-individuals/adjustments-and-deductions.md) for the computation.
@@ -151,6 +232,23 @@ Shareholders may claim the **§199A QBI deduction** of up to **20%** of the qual
 ### Fringe benefits for more-than-2% shareholders {/* #fringe-benefits-for-more-than-2-shareholders */}
 
 A shareholder who owns **more than 2%** of the stock is treated like a **partner** for fringe benefit purposes. Health insurance premiums the corporation pays for that shareholder are included in the shareholder's W-2 wages (and the shareholder may then deduct them as self-employed health insurance), and benefits such as group-term life insurance and on-premises meals and lodging are not tax free to that shareholder.
+
+<MultipleChoice>
+
+Maya owns 30% of the stock of Cub Entertainment, an S corporation, and works for it full time at a salary of \$80,000. During the current year, Cub pays \$12,000 of premiums for Maya's coverage under the health insurance plan it maintains for its employees. Maya is not eligible for any other employer's health plan. What amount should Cub report as Maya's wages in box 1 of her Form W-2, and what amount may Maya deduct as self-employed health insurance, respectively?
+
+- \$80,000; \$0
+  > This treats the premiums as a tax-free fringe benefit, as they would be for an employee who owns 2% or less. A more-than-2% shareholder is treated like a partner, so the premiums are wages.
+- \$80,000; \$12,000
+  > This leaves the premiums out of wages but still deducts them. The deduction is available because the premiums are included in Maya's wages first; she cannot both exclude and deduct them.
+- \$92,000; \$0
+  > This includes the premiums in wages but denies the offsetting deduction. A more-than-2% shareholder whose premiums are included in wages may deduct them as self-employed health insurance.
+- [o] \$92,000; \$12,000
+  > The premiums are added to Maya's W-2 wages, and because she is not eligible for another employer's plan, she deducts them as an adjustment to income.
+
+Because Maya owns more than 2% of the stock, she is treated like a partner for fringe benefit purposes. Cub deducts the premiums as compensation and includes them in her box 1 wages: \$80,000 + \$12,000 = \$92,000. Maya then deducts the \$12,000 as self-employed health insurance on her own return, so the two entries offset for income tax. An employee who owns 2% or less would simply exclude the premiums.
+
+</MultipleChoice>
 
 ---
 
@@ -171,6 +269,23 @@ AAA starts at zero on the first day of the S election and is adjusted each year 
 | Distributions | Decrease (not below zero) | Decrease, but **not below zero** |
 
 > **Example:** Panda Industries, an S corporation that was once a C corporation, begins the year with AAA of \$40,000. During the year it has \$60,000 of ordinary income, \$5,000 of tax-exempt interest, and \$2,000 of nondeductible penalties, and it distributes \$30,000. Ending AAA is \$40,000 + \$60,000 - \$2,000 - \$30,000 = **\$68,000**. The tax-exempt interest increases the shareholders' stock basis but not AAA.
+
+<MultipleChoice>
+
+Kodiak Corp. converted from a C corporation to an S corporation several years ago and still has accumulated E&P from its C corporation years. Derek is its sole shareholder. On January 1, 2026, Kodiak's AAA is \$10,000, and Derek's stock basis is \$30,000. For 2026, Kodiak reports a \$25,000 ordinary loss and \$3,000 of tax-exempt interest, and it makes no distributions. What are Kodiak's AAA and Derek's stock basis on December 31, 2026, respectively?
+
+- (\$15,000); \$5,000
+  > This gets AAA right but leaves the tax-exempt interest out of stock basis. Tax-exempt income has no effect on AAA, but it does increase stock basis.
+- [o] (\$15,000); \$8,000
+  > AAA is \$10,000 - \$25,000 = (\$15,000), because losses can take AAA below zero. Stock basis is \$30,000 + \$3,000 - \$25,000 = \$8,000.
+- (\$12,000); \$8,000
+  > This adds the tax-exempt interest to AAA. Tax-exempt income increases stock basis but has no effect on AAA.
+- \$0; \$8,000
+  > This stops AAA at zero. Only distributions cannot reduce AAA below zero; losses can make it negative.
+
+AAA and stock basis start from different amounts and move differently. AAA falls by the \$25,000 loss, from \$10,000 to (\$15,000); the tax-exempt interest is ignored, and a loss can push AAA below zero. Stock basis rises by the \$3,000 of tax-exempt interest and falls by the loss: \$30,000 + \$3,000 - \$25,000 = \$8,000, so the whole loss is within Derek's basis. Until later income restores the negative AAA, no distribution can come out of AAA, so a distribution would come from accumulated E&P as a dividend.
+
+</MultipleChoice>
 
 ### Distribution ordering when accumulated E&P exists {/* #distribution-ordering-when-accumulated-ep-exists */}
 
@@ -283,6 +398,23 @@ Stock basis is adjusted in order: increase for the \$4,000 of tax-exempt interes
 If the corporation repays a shareholder loan whose debt basis was reduced by losses, part of each repayment is **gain**. The gain is the repayment times the ratio of the gain built into the loan (face amount minus debt basis) to the face amount. The gain is capital if the loan is evidenced by a written note, and ordinary if it is an open account.
 
 > **Example:** Continue with Marcus. The next year, a year in which Cub Entertainment has no net income to restore his debt basis, Cub Entertainment repays \$6,000 of the \$15,000 loan, which is evidenced by a note. His debt basis is \$0, so the entire \$6,000 repayment is capital gain. If losses had reduced his debt basis only to \$5,000, the gain would be \$6,000 × (\$10,000 ÷ \$15,000) = \$4,000, and his debt basis would fall to \$5,000 - \$2,000 = \$3,000.
+
+<MultipleChoice>
+
+Sarah owns 100% of Bear Co., an S corporation. Several years ago she lent Bear \$20,000 in exchange for a written note. Losses passed through in earlier years reduced her stock basis to zero and her basis in the note to \$12,000. In 2027, Bear has no income or loss, and it repays \$5,000 of the note's principal. What amount of gain does Sarah recognize on the repayment, and what is her basis in the note afterward, respectively?
+
+- \$0; \$7,000
+  > This treats the repayment as a tax-free return of basis because it is less than her \$12,000 of debt basis. Once debt basis has been reduced, each repayment is part gain and part return of basis.
+- [o] \$2,000; \$9,000
+  > The reduced basis leaves 40% of the note (\$8,000 ÷ \$20,000) as built-in gain, so \$2,000 of the \$5,000 is gain and \$3,000 recovers basis, leaving \$9,000.
+- \$3,000; \$10,000
+  > This inverts the ratio, using basis over face (60%) to measure the gain. The gain fraction is the face amount minus the debt basis, over the face amount.
+- \$5,000; \$12,000
+  > This treats the whole repayment as gain, which is right only when debt basis has been reduced to zero. Sarah still has \$12,000 of basis in the note.
+
+The gain on repaying a loan with reduced basis is the repayment times (face amount - debt basis) ÷ face amount: \$5,000 × (\$20,000 - \$12,000) ÷ \$20,000 = \$2,000. The other \$3,000 is a return of basis, so Sarah's basis in the note falls from \$12,000 to \$9,000, and the remaining \$15,000 of principal still carries the same 40% of built-in gain (\$6,000 ÷ \$15,000). Because the loan is evidenced by a written note, the gain is capital gain; on an open account it would be ordinary income.
+
+</MultipleChoice>
 
 ---
 

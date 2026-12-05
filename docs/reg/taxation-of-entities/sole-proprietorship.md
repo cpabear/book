@@ -96,6 +96,33 @@ A business bad debt is an **ordinary deduction** when a specific receivable beco
 
 > **Example:** Sarah operates Polar Co. on the accrual method. She bills a client \$8,000 and includes it in income. When the client goes bankrupt and the receivable becomes worthless, she deducts \$8,000 as a business bad debt on Schedule C. A cash-method owner in the same situation would deduct nothing, because the \$8,000 was never income.
 
+A **loan** is different from an unpaid bill. When the owner lends cash for a business reason, such as an advance to a supplier, customer, or employee, the cash itself is the basis, so a loan that becomes worthless is a business bad debt under **either** method. A personal loan to a friend or relative that goes bad is a **nonbusiness bad debt**: it is deductible only when it is wholly worthless, and only as a **short-term capital loss** on the owner's Schedule D, never on Schedule C.
+
+<MultipleChoice>
+
+Sarah operates Polar Co. as a sole proprietorship and uses the cash method. During 2026, three amounts owed to her become wholly worthless:
+
+| Item | Amount |
+|---|---:|
+| Fee billed to a client for services, never collected | \$8,000 |
+| Cash Sarah lent to a key supplier to keep it in business | 5,000 |
+| Cash Sarah lent to her cousin to buy a car, under a written note | 1,000 |
+
+What amount may Sarah deduct as a business bad debt on Schedule C for 2026?
+
+- \$0
+  > This applies the cash-method rule for unpaid bills to the supplier loan as well. A cash-method owner cannot deduct an unpaid fee, but a loan of cash has basis and is deductible under either method.
+- [o] \$5,000
+  > The loan to the supplier was made for a business reason and has a \$5,000 basis, so it is a business bad debt. The fee was never income, and the loan to the cousin is personal.
+- \$6,000
+  > This adds the loan to Sarah's cousin. A personal loan is a nonbusiness bad debt, deductible only as a short-term capital loss on Schedule D.
+- \$13,000
+  > This adds the uncollected fee. A cash-method owner never included the fee in income, so it has no basis and produces no deduction.
+
+A bad debt deduction requires basis. The \$8,000 fee was never reported as income under the cash method, so it has none. The \$5,000 lent to the supplier came out of Sarah's pocket for a business purpose, so it is a business bad debt, deducted as an ordinary loss on Schedule C. The \$1,000 loan to her cousin is a nonbusiness bad debt: because it is wholly worthless, Sarah reports a \$1,000 short-term capital loss on Schedule D, not a Schedule C deduction.
+
+</MultipleChoice>
+
 ---
 
 ## Business interest expense limitation {/* #business-interest-expense-limitation */}
@@ -109,6 +136,23 @@ $$
 For tax years beginning after 2024, **ATI** is again computed before depreciation, amortization, and depletion, a measure much like EBITDA, which makes the 30% limit more generous for capital-intensive businesses. Disallowed interest carries forward indefinitely. The limit applies at the owner level for a sole proprietorship.
 
 Most sole proprietorships are exempt. A business whose average annual gross receipts for the prior three years do not exceed an indexed threshold (\$32 million for 2026, \$33 million for 2027) is not subject to §163(j).
+
+<MultipleChoice>
+
+Derek operates Grizzly Freight, a trucking business, as a sole proprietorship. Its average annual gross receipts for the prior three years are \$40 million, above the \$32 million threshold for 2026. For 2026, before deducting any business interest expense, the business has \$300,000 of taxable income, computed after \$200,000 of depreciation and including \$20,000 of business interest income. Its business interest expense is \$250,000. What amount of business interest expense may Derek deduct for 2026?
+
+- \$104,000
+  > This computes ATI after depreciation, the rule for 2022 through 2024. For tax years beginning after 2024, depreciation is added back, so ATI is \$480,000.
+- \$144,000
+  > This is 30% of ATI alone. The limit also allows interest expense up to the business's \$20,000 of business interest income.
+- [o] \$164,000
+  > ATI is \$300,000 - \$20,000 + \$200,000 = \$480,000. The limit is the \$20,000 of business interest income plus 30% × \$480,000, or \$164,000.
+- \$250,000
+  > This deducts all of the interest, as if the small business exemption applied. Grizzly Freight's average gross receipts exceed the threshold, so §163(j) applies.
+
+ATI starts with taxable income before business interest expense, removes business interest income, and, for tax years beginning after 2024, adds back depreciation: \$300,000 - \$20,000 + \$200,000 = \$480,000. The deduction is limited to business interest income plus 30% of ATI: \$20,000 + \$144,000 = \$164,000. The other \$86,000 of interest expense carries forward indefinitely.
+
+</MultipleChoice>
 
 ---
 
@@ -126,6 +170,33 @@ Some expenses are never deductible on Schedule C:
 | Dues to country clubs and social clubs | Specifically disallowed |
 | Commuting between home and a regular workplace | Personal expense |
 | Life insurance premiums when the owner or family is the beneficiary | Personal expense |
+
+<MultipleChoice>
+
+Jamie operates Bear Co. as a sole proprietorship. In 2026 she pays the following:
+
+| Item | Amount |
+|---|---:|
+| Rent on Bear Co.'s office | \$24,000 |
+| Employer's share of Social Security and Medicare taxes on employees' wages | 3,000 |
+| Penalty paid to the state for filing sales tax returns late | 1,500 |
+| Dues to a country club where Jamie entertains clients | 4,000 |
+| Estimated federal income tax payments on Bear Co.'s profit | 10,000 |
+
+What total amount may Jamie deduct for these items on Schedule C?
+
+- [o] \$27,000
+  > Rent (\$24,000) and the employer's payroll taxes (\$3,000) are ordinary and necessary business expenses. The penalty, the club dues, and the federal income tax are not deductible.
+- \$28,500
+  > This adds the late-filing penalty. Fines and penalties paid to a government are not deductible, even when they arise from running the business.
+- \$31,000
+  > This adds the country club dues because Jamie uses the club for business. Dues to social and country clubs are specifically disallowed, whatever the business purpose.
+- \$37,000
+  > This adds the estimated federal income tax payments. Federal income tax is never deductible, even when it is tax on business profit.
+
+Rent and the employer's share of payroll taxes on employees' wages are deductible business expenses: \$24,000 + \$3,000 = \$27,000. The federal income tax on Jamie's profit is specifically disallowed, unlike the payroll taxes Bear Co. owes as an employer. Penalties paid to a government are disallowed on public policy grounds, and dues to country and social clubs are disallowed whatever their business use.
+
+</MultipleChoice>
 
 ---
 
@@ -184,6 +255,31 @@ If the activity is not engaged in for profit, it is a **hobby** under §183. Hob
 ## Basis and sale of the business {/* #basis-and-sale-of-the-business */}
 
 There is no ownership interest separate from the business assets, so the owner tracks the **basis of each asset**. A sale of the business is treated as a sale of its individual assets, which can produce a mix of ordinary income (for example, on inventory and depreciation recapture), §1231 gain, and capital gain.
+
+<MultipleChoice>
+
+In 2026, Marcus sells the assets of Salmon Entertainment, the sole proprietorship he has run for ten years, for \$300,000, allocated among the assets as follows:
+
+| Asset | Sale price | Adjusted basis |
+|---|---:|---:|
+| Inventory | \$60,000 | \$45,000 |
+| Equipment (original cost \$120,000) | 90,000 | 50,000 |
+| Goodwill Marcus built up himself | 150,000 | 0 |
+
+What amount of Marcus's gain on the sale is ordinary income?
+
+- \$0
+  > This treats the sale as the sale of one capital asset, like a share of stock. A sole proprietor has no ownership interest apart from the assets, so each asset is treated as sold separately.
+- \$15,000
+  > This counts only the inventory gain and treats the equipment gain as §1231 gain. Gain on equipment is ordinary income to the extent of the depreciation taken.
+- \$40,000
+  > This counts only the depreciation recapture on the equipment. Inventory is not a capital or §1231 asset, so its \$15,000 gain is ordinary income too.
+- [o] \$55,000
+  > The \$15,000 inventory gain is ordinary, and the \$40,000 equipment gain is all §1245 recapture, because Marcus took \$70,000 of depreciation on it.
+
+The sale is treated as a sale of each asset. Inventory produces \$60,000 - \$45,000 = \$15,000 of ordinary income. The equipment's \$40,000 gain is less than the \$70,000 of depreciation taken (\$120,000 - \$50,000), so all of it is recaptured as ordinary income under §1245. Self-created goodwill held for years is a capital asset with no basis, so its \$150,000 gain is long-term capital gain. Ordinary income is \$15,000 + \$40,000 = \$55,000.
+
+</MultipleChoice>
 
 ## Advantages and disadvantages {/* #advantages-and-disadvantages */}
 

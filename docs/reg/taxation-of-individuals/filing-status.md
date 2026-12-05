@@ -24,6 +24,23 @@ Marital status is determined on the **last day of the tax year** (December 31 fo
 
 An **interlocutory decree** (a divorce that is not yet final) does not make the taxpayer unmarried. The divorce must be final by December 31.
 
+<MultipleChoice>
+
+Which of the following taxpayers is treated as unmarried for all of 2026 in determining filing status?
+
+- [o] A taxpayer whose divorce became final on December 31
+  > Marital status is determined on the last day of the year. A divorce that is final by December 31 makes the taxpayer unmarried for the entire year.
+- A taxpayer whose spouse died on November 2, 2026
+  > A taxpayer whose spouse dies during the year is treated as married for that year and may file a joint return with the deceased spouse.
+- A taxpayer living apart under an interlocutory divorce decree
+  > An interlocutory decree is not a final divorce. The taxpayer remains married until the decree becomes final.
+- A taxpayer who has lived apart from a spouse since January
+  > Living apart without a final divorce or a decree of separate maintenance does not end a marriage for tax purposes, however long it lasts.
+
+Filing status depends on marital status on December 31. A divorce or decree of separate maintenance that is final by that date makes the taxpayer unmarried for the whole year, even if it became final on the last day. A spouse's death during the year, an interlocutory decree, and an informal separation all leave the taxpayer married for the year, although a separated taxpayer may still be "considered unmarried" for head of household.
+
+</MultipleChoice>
+
 ---
 
 ## The Five Filing Statuses {/* #the-five-filing-statuses */}
@@ -32,11 +49,28 @@ From most to least favorable, the statuses rank this way: married filing jointly
 
 ### 1. Married Filing Jointly (MFJ) {/* #1-married-filing-jointly-mfj */}
 
-Spouses filing jointly report all of their income and deductions on one return. To file jointly, the taxpayers must be married on December 31 (or one spouse must have died during the year), both must agree and sign, and neither may be a nonresident alien at any time during the year unless the couple elects to treat that spouse as a resident.
+Spouses filing jointly report all of their income and deductions on one return. To file jointly, the taxpayers must be married on December 31 (or one spouse must have died during the year), both must agree and sign, and neither may be a nonresident alien at any time during the year unless the couple elects to treat that spouse as a resident. Without that election, a U.S. citizen or resident married to a nonresident alien files as married filing separately, or as head of household if he or she has a qualifying person, because a nonresident alien spouse is disregarded for head of household purposes.
 
 Both spouses are **jointly and severally liable** for the tax on a joint return, which means the IRS can collect the entire tax from either one. A spouse who did not know about an understatement may qualify for innocent spouse relief under §6015.
 
 > **Example:** Jordan marries Alex on December 30, 2026. Although they were married for only two days, they may file a joint return for all of 2026.
+
+<MultipleChoice>
+
+Hiro is a U.S. citizen. On December 31, 2026, he is married to Yuki, a nonresident alien with no U.S. income, and they do not elect to treat Yuki as a U.S. resident. Hiro pays all the costs of their home, and no one else lives with them. What is Hiro's filing status for 2026?
+
+- Single, because Yuki is a nonresident alien
+  > Hiro is married on December 31, so he cannot file as single. A spouse's nonresident status does not make the taxpayer unmarried.
+- Head of household, because Hiro pays all the costs of the home
+  > A U.S. citizen married to a nonresident alien may file as head of household, but only with a qualifying person in the home. Hiro has none.
+- Married filing jointly, because they are married on December 31
+  > A joint return is not allowed if either spouse was a nonresident alien at any time during the year, unless the couple elects to treat that spouse as a resident.
+- [o] Married filing separately, because they made no election
+  > Hiro is married on December 31, cannot file jointly without the election, and has no qualifying person for head of household.
+
+A couple may file jointly only if neither spouse was a nonresident alien at any time during the year, unless they elect to treat the nonresident spouse as a U.S. resident for the whole year, which puts that spouse's worldwide income on the joint return. Without the election, Hiro is still married on December 31 and has no qualifying person, so he files as married filing separately.
+
+</MultipleChoice>
 
 ### 2. Qualifying Surviving Spouse (QSS) {/* #2-qualifying-surviving-spouse-qss */}
 
@@ -129,6 +163,23 @@ Either spouse may choose MFS. It has the narrowest brackets, and it gives up a l
 
 MFS can still make sense when one spouse has large medical expenses (the 7.5%-of-AGI floor is easier to pass on a lower separate AGI) or when a spouse wants to avoid joint liability for the other's tax.
 
+<MultipleChoice>
+
+Ann and Ben are married and file separate returns for 2026. Ann's AGI is \$40,000; she pays \$9,000 of unreimbursed medical expenses for her own care and has \$14,000 of other itemized deductions, so she itemizes. Ben's AGI is \$100,000, and his itemized deductions total \$6,000. The 2026 standard deduction for a married person filing separately is \$16,100. What are Ann's deductible medical expenses and Ben's standard deduction, respectively?
+
+- \$0; \$0
+  > This measures Ann's floor on the couple's combined AGI: 7.5% × \$140,000 = \$10,500, more than her \$9,000 of expenses. On a separate return, the 7.5% floor uses Ann's own \$40,000 of AGI.
+- \$5,000; \$0
+  > This applies a floor of 10% of AGI: \$9,000 - \$4,000. The floor for medical expenses is 7.5% of AGI.
+- [o] \$6,000; \$0
+  > Ann's floor is 7.5% × \$40,000 = \$3,000, so she deducts \$6,000. Because Ann itemizes, Ben must itemize too, so he gets no standard deduction.
+- \$6,000; \$16,100
+  > This gives Ben the MFS standard deduction. When one spouse filing separately itemizes, the other cannot take the standard deduction.
+
+Filing separately can help a spouse with large medical expenses, because the 7.5% floor is measured on that spouse's own AGI: Ann deducts \$9,000 - \$3,000 = \$6,000, while the \$10,500 floor on their combined AGI would have left nothing. The cost is that when one spouse filing separately itemizes, the other must itemize as well. Ben's standard deduction is \$0, so he deducts only his \$6,000 of itemized deductions instead of \$16,100.
+
+</MultipleChoice>
+
 ---
 
 ## Filing Status Selection Flowchart {/* #filing-status-selection-flowchart */}
@@ -170,6 +221,23 @@ A person can be a dependent in one of two ways: as a **qualifying child** or as 
 When two taxpayers could claim the same child, **tiebreaker rules** decide: a parent wins over a non-parent; between two parents, the one the child lived with longer wins, and if that is equal, the parent with the higher AGI. If the parents do not claim the child, another eligible person may claim the child only if his or her AGI is higher than either parent's.
 
 For divorced or separated parents, the **custodial parent** (the one the child lived with for more nights) may release the dependency claim to the noncustodial parent on Form 8332. The noncustodial parent then claims the child tax credit, but the custodial parent **keeps** HOH status, the earned income credit, and the child and dependent care credit.
+
+<MultipleChoice>
+
+Ken, age 45, is unmarried. For 2026 he provides more than half of the support of each of the following relatives, and none of them provides more than half of his or her own support. Unless stated otherwise, each one's main home is Ken's home. Which of them is Ken's qualifying child?
+
+- [o] His daughter, 23, a full-time student living in a college dorm
+  > A full-time student under 24 meets the age test, and time away at school is a temporary absence that counts as living in Ken's home.
+- His son, 20, who works full time and lived with Ken all year
+  > A child who is 19 or older at year-end meets the age test only as a full-time student under 24 or if permanently and totally disabled.
+- His niece, 16, who lived with Ken for four months of the year
+  > A niece is a close relative and meets the age test, but she must live with Ken for more than half the year.
+- His brother, 25, a full-time student who lived with Ken all year
+  > A sibling can be a qualifying child, but a full-time student qualifies under the age test only if under 24 at year-end.
+
+A qualifying child must pass the close relative, age, residency, and support tests; there is no gross income test. The daughter is a close relative, under 24 and a full-time student, and her time at college is a temporary absence, so she counts as living with Ken. The son fails the age test (20 and not a student), the niece fails the residency test, and the brother is too old for the student rule. The brother could still be Ken's qualifying relative if his gross income is under the limit.
+
+</MultipleChoice>
 
 ### Qualifying Relative {/* #qualifying-relative */}
 
@@ -214,6 +282,23 @@ No sibling gave more than half of the mother's support, so none passes the suppo
 | Net investment income tax threshold | \$250,000 MFJ and QSS; \$200,000 single and HOH; \$125,000 MFS |
 | Capital loss deduction | \$3,000 (\$1,500 MFS) |
 
+<MultipleChoice>
+
+Dana files as head of household for 2026. Her MAGI is \$260,000, which includes \$25,000 of net investment income. What is Dana's net investment income tax for 2026?
+
+- \$0
+  > This compares net investment income, rather than MAGI, with the threshold. The tax applies because Dana's MAGI exceeds the threshold.
+- \$380
+  > This uses the \$250,000 threshold for joint filers and qualifying surviving spouses: 3.8% × \$10,000. A head of household uses the \$200,000 threshold, like a single filer.
+- [o] \$950
+  > MAGI exceeds the \$200,000 head of household threshold by \$60,000. The tax is 3.8% of the lesser of that excess or the \$25,000 of net investment income: \$950.
+- \$2,280
+  > This applies 3.8% to the \$60,000 of MAGI above the threshold. The base is the lesser of that excess or net investment income.
+
+The net investment income tax is 3.8% of the lesser of net investment income or MAGI above a threshold set by filing status: \$250,000 for joint filers and qualifying surviving spouses, \$125,000 for married filing separately, and \$200,000 for everyone else, including heads of household. Dana's MAGI is \$60,000 over \$200,000, and her net investment income is \$25,000, so the tax is 3.8% × \$25,000 = \$950.
+
+</MultipleChoice>
+
 ---
 
 ## Common Exam Scenarios and Traps {/* #common-exam-scenarios-and-traps */}
@@ -225,6 +310,23 @@ No sibling gave more than half of the mother's support, so none passes the suppo
 > **Scenario 3:** Dana is married but separated without a divorce decree. Dana keeps up a home for a dependent child, and Dana's spouse moved out on August 15. **Filing status: MFS** (or MFJ if both spouses agree), not HOH. To be considered unmarried, the spouse must not have lived in the home at any time during the last six months of the year (July through December). Had the spouse moved out by June 30, Dana could file as HOH.
 
 > **Scenario 4:** Lee is unmarried with no children. Lee's brother (age 30, earning \$50,000) lives with Lee all year. **Filing status: single**. The brother is too old to be a qualifying child, and his gross income is far above the qualifying relative limit.
+
+<MultipleChoice>
+
+Robin is married to Casey. Casey moved out of the family home on May 10, 2026, and has not returned; they have no divorce or separation decree. Their son, age 10, lived with Robin all year, and Robin paid all the costs of the home. Robin signed Form 8332 releasing the 2026 dependency claim for their son to Casey, who claims the child tax credit. Robin files a separate return. What is Robin's filing status for 2026?
+
+- Married filing separately, because Robin released the dependency claim
+  > The considered-unmarried test is met by a child Robin could claim but for the release, so signing Form 8332 does not cost Robin head of household status.
+- Married filing separately, because they have no separation decree
+  > No decree is needed. A married taxpayer is considered unmarried for head of household if the spouse was out of the home for the last six months of the year and the other tests are met.
+- Single, because Robin and Casey lived apart for most of the year
+  > Robin is still married on December 31. Living apart does not make a taxpayer single, although it can make the taxpayer considered unmarried.
+- [o] Head of household, because Casey moved out before July 1
+  > Casey was gone for the last six months of the year, Robin paid all the home's costs, and the son lived there all year, so Robin is considered unmarried and qualifies.
+
+A married taxpayer is considered unmarried for head of household if the taxpayer files separately, pays more than half the cost of the home, the spouse did not live there at any time during the last six months of the year, and the home was the main home for more than half the year of the taxpayer's child, whom the taxpayer can claim or could claim but for releasing the claim to the other parent. Robin meets every test. The custodial parent keeps head of household status after a release, even though the other parent claims the child tax credit.
+
+</MultipleChoice>
 
 ---
 

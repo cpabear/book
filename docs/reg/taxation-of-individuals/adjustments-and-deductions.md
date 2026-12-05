@@ -27,6 +27,23 @@ Adjustments are available whether or not the taxpayer itemizes. Because they red
 | Self-employed health insurance | §162(l) | Net SE income from the business |
 | Self-employed retirement plans | §404 | Plan limits |
 
+<MultipleChoice>
+
+Which of the following is deductible in arriving at adjusted gross income for 2026?
+
+- Unreimbursed travel costs of an employee on business trips
+  > Unreimbursed employee business expenses were miscellaneous itemized deductions, which OBBBA permanently eliminated. They are not adjustments either.
+- Moving costs of a civilian employee who relocates for a job
+  > The moving expense deduction is repealed except for active-duty military moving under orders and certain intelligence-community employees.
+- Alimony paid under a divorce decree executed in 2021
+  > Alimony is deductible only under an instrument executed before 2019. Under a later decree it is neither deductible nor taxable.
+- [o] Interest forfeited on an early withdrawal from a bank CD
+  > The penalty on early withdrawal of savings is an adjustment to income, deductible whether or not the taxpayer itemizes.
+
+Adjustments are the deductions §62 allows in computing AGI, and the penalty on early withdrawal of savings, such as interest a bank keeps when a certificate of deposit is cashed early, is one of them. Unreimbursed employee expenses are permanently nondeductible, moving expenses are allowed only to members of the Armed Forces and certain intelligence-community employees, and alimony under an instrument executed after 2018 is not deductible at all.
+
+</MultipleChoice>
+
 ---
 
 ## Educator Expenses {/* #educator-expenses */}
@@ -47,6 +64,23 @@ A taxpayer may deduct up to **\$2,500** a year of interest on a qualified educat
 
 > **Example:** Marcus pays \$3,200 of interest on his federal student loans. His MAGI is below the phase-out range, so he deducts the \$2,500 maximum.
 
+<MultipleChoice>
+
+Marcus and Jill are married and file separate returns for 2026. Marcus pays \$3,000 of interest on qualified education loans he took out to pay for his own graduate degree. His MAGI is well below the range over which the deduction phases out, and no one can claim him as a dependent. What amount may Marcus deduct for student loan interest for 2026?
+
+- [o] \$0
+  > The student loan interest deduction is not available to a married taxpayer who files separately, whatever the amount of interest or MAGI.
+- \$1,250
+  > This halves the \$2,500 limit, as the Code does for some limits on separate returns, such as the SALT cap. For student loan interest, a separate return gets no deduction at all.
+- \$2,500
+  > This is the maximum deduction for a taxpayer who is eligible to claim it. Marcus files separately, which bars the deduction.
+- \$3,000
+  > This deducts all of the interest. The deduction is capped at \$2,500, and in any case Marcus cannot claim it on a separate return.
+
+The deduction for interest on qualified education loans is limited to \$2,500 and phases out at higher MAGI, but two taxpayers cannot claim it at all: a married taxpayer filing separately and a taxpayer who can be claimed as someone else's dependent. Marcus files separately, so his deduction is \$0. On a joint return with Jill he could deduct up to \$2,500, subject to the phase-out based on their joint MAGI.
+
+</MultipleChoice>
+
 ---
 
 ## Health Savings Accounts (HSAs) {/* #health-savings-accounts-hsas */}
@@ -58,6 +92,23 @@ Distributions used for qualified medical expenses are tax free. A distribution u
 OBBBA widened HSA eligibility starting in 2026. Bronze and catastrophic plans bought through an exchange now count as HDHPs, and a direct primary care arrangement no longer disqualifies a taxpayer (its fees, up to a monthly cap, are qualified medical expenses). The rule letting an HDHP cover telehealth before the deductible is now permanent.
 
 > **Example:** Jamie (age 42, self-only HDHP coverage) contributes \$4,400 to an HSA in 2026 and deducts the full amount. A \$1,200 withdrawal to pay for a dental procedure is tax free. If Jamie instead withdrew \$800 for a vacation, the \$800 would be taxable income plus a \$160 additional tax (20%).
+
+<MultipleChoice>
+
+In 2026, Jamie, age 56, is covered all year by a family high-deductible health plan and has no other health coverage. His employer contributes \$1,500 to his HSA, and Jamie contributes \$9,000 himself. For 2026, the HSA limit for family coverage is \$8,750 (\$4,400 for self-only coverage). What amount may Jamie deduct as an adjustment for his HSA contributions?
+
+- \$3,900
+  > This uses the \$4,400 self-only limit, plus the catch-up, less the employer's contribution. Jamie has family coverage, so the \$8,750 limit applies.
+- \$7,250
+  > This leaves out the \$1,000 catch-up contribution: \$8,750 - \$1,500. An HSA owner who is 55 or older adds the catch-up to the limit.
+- [o] \$8,250
+  > Jamie's limit is \$8,750 plus the \$1,000 catch-up, or \$9,750, and the employer's \$1,500 counts against it, leaving \$8,250 that he may deduct.
+- \$9,000
+  > This deducts everything Jamie contributed. His employer's contribution counts toward the same annual limit, so only \$8,250 of his contribution fits within it.
+
+Jamie's total HSA limit is the \$8,750 family limit plus the \$1,000 catch-up for age 55 or older, \$9,750. His employer's \$1,500 is excluded from his income and uses up part of that limit, so he may deduct \$9,750 - \$1,500 = \$8,250. The other \$750 he contributed is an excess contribution, subject to a 6% excise tax unless he withdraws it, with its earnings, by the due date of his return.
+
+</MultipleChoice>
 
 ---
 
@@ -123,6 +174,23 @@ A traditional IRA contribution is fully deductible unless the taxpayer (or spous
 
 OBBBA also created **Trump accounts** (§530A), a type of traditional IRA for a child under 18. Contributions began July 4, 2026, are limited to \$5,000 a year, and are **not deductible**. An employer may contribute up to \$2,500 a year per employee without the contribution being taxable to the employee (see [Gross Income](./gross-income.md)), and Treasury deposits \$1,000 for each eligible U.S.-citizen child born in 2025 through 2028. No distributions are allowed before the year the child turns 18.
 
+<MultipleChoice>
+
+Ken and Lia, both age 40, file a joint return for 2026. Ken earns \$11,000 of wages from a part-time job, Lia has no earned income, and they have \$2,500 of interest income. Neither is an active participant in an employer retirement plan. Each of them contributes \$7,500, the 2026 annual limit, to a traditional IRA. What total amount may they deduct for these contributions?
+
+- \$7,500
+  > This allows a contribution only for Ken, the spouse with earnings. On a joint return, a spouse with no earnings may make a spousal IRA contribution based on the other spouse's earned income.
+- [o] \$11,000
+  > Combined contributions cannot exceed the couple's combined earned income. Ken's \$11,000 of wages supports \$7,500 for him and \$3,500 for Lia.
+- \$13,500
+  > This counts the interest income as compensation. Only earned income, such as wages and self-employment income, supports an IRA contribution.
+- \$15,000
+  > This allows the full \$7,500 for each spouse. Their combined contributions are limited to their combined earned income of \$11,000.
+
+Each spouse may contribute up to the annual limit, and a spouse with no earnings may use the other's compensation, but the couple's combined contributions cannot exceed their combined compensation. Ken's \$11,000 of wages supports \$7,500 for Ken and \$11,000 - \$7,500 = \$3,500 for Lia, all deductible because neither is an active participant. Interest is not compensation, so the other \$4,000 Lia contributed is an excess contribution.
+
+</MultipleChoice>
+
 ---
 
 ## Self-Employed Adjustments {/* #self-employed-adjustments */}
@@ -137,15 +205,49 @@ Self-employed individuals get several adjustments that mirror benefits an employ
 
 > **Example:** Dana has \$150,000 of net profit from her consulting business. Her SE tax is \$150,000 × 92.35% × 15.3% = \$21,194, so the deduction for half of it is \$10,597. Her maximum SEP contribution is 20% × (\$150,000 - \$10,597) = 20% × \$139,403 = **\$27,881**, which she deducts as an adjustment to income.
 
+<MultipleChoice>
+
+Rosa operates a consulting business as a sole proprietorship and has \$60,000 of net profit in 2026. She pays \$900 a month (\$10,800 for the year) for a health insurance policy covering herself and her husband. On October 1, 2026, her husband starts a job in which he is eligible for his employer's subsidized family health plan, but he does not enroll, and Rosa keeps her policy. What amount may Rosa deduct as self-employed health insurance for 2026?
+
+- \$0
+  > This disallows the whole year because Rosa's husband became eligible for an employer plan. The test is applied month by month, so only October through December are lost.
+- \$2,700
+  > This deducts only the October-through-December premiums, the reverse of the rule. Those are the months in which an employer plan was available, so they are the ones disallowed.
+- [o] \$8,100
+  > The deduction is lost only for months in which Rosa or her husband was eligible for an employer-subsidized plan. January through September is 9 months × \$900 = \$8,100.
+- \$10,800
+  > This deducts all 12 months because her husband did not enroll. Eligibility for a subsidized employer plan, not enrollment, disallows the deduction for those months.
+
+A self-employed individual may deduct health insurance premiums for herself, her spouse, and her dependents, up to the net self-employment income of the business, but not for any month in which she or her spouse is eligible to participate in a subsidized plan of any employer. Rosa's husband was eligible from October, so only the January-through-September premiums count: 9 × \$900 = \$8,100, well within the limit based on her \$60,000 of profit.
+
+</MultipleChoice>
+
 ---
 
 ## Standard Deduction {/* #standard-deduction */}
 
 After computing AGI, a taxpayer subtracts the **larger** of the standard deduction or itemized deductions. OBBBA made the larger standard deduction permanent. The basic amounts are indexed; for 2026 they are \$16,100 for single or MFS, \$24,150 for head of household, and \$32,200 for MFJ or a qualifying surviving spouse (for 2027, \$16,600, \$24,925, and \$33,200).
 
-Taxpayers who are 65 or older or blind add an **additional standard deduction** for each condition. The amount is indexed and is larger for unmarried taxpayers (for 2026, \$1,650 per condition if married and \$2,050 if unmarried; for 2027, \$1,700 and \$2,100), so a married taxpayer who is both 65 and blind adds two amounts. A taxpayer who can be claimed as someone else's dependent is limited to the greater of a small fixed amount (\$1,350 for 2026, \$1,400 for 2027) or earned income plus \$450 (\$500 for 2027).
+Taxpayers who are 65 or older or blind add an **additional standard deduction** for each condition. The amount is indexed and is larger for unmarried taxpayers (for 2026, \$1,650 per condition if married and \$2,050 if unmarried; for 2027, \$1,700 and \$2,100), so a married taxpayer who is both 65 and blind adds two amounts. A taxpayer who can be claimed as someone else's dependent is limited to the greater of a small fixed amount (\$1,350 for 2026, \$1,400 for 2027) or earned income plus \$450 (\$500 for 2027), but never more than the regular basic standard deduction. Only earned income, such as wages, counts; interest and dividends do not raise the limit.
 
 Some taxpayers cannot use the standard deduction at all: an MFS filer whose spouse itemizes, a nonresident alien, and a taxpayer filing a short-year return because of a change in accounting period.
+
+<MultipleChoice>
+
+Mia, age 17, is claimed as a dependent on her parents' 2026 return. During 2026 she earns \$5,000 of wages from a summer job and \$1,500 of interest on a savings account. For 2026, the basic standard deduction for a single filer is \$16,100, and a dependent's standard deduction is limited to the greater of \$1,350 or earned income plus \$450. What is Mia's standard deduction for 2026?
+
+- \$1,350
+  > This is the minimum standard deduction for a dependent. Mia's earned income plus \$450 is larger, so the larger amount applies.
+- [o] \$5,450
+  > The limit is the greater of \$1,350 or Mia's \$5,000 of earned income plus \$450, which is \$5,450. That is less than \$16,100, so it is her standard deduction.
+- \$6,950
+  > This adds the interest income: \$5,000 + \$1,500 + \$450. Only earned income, such as wages, counts in the dependent's limit.
+- \$16,100
+  > This gives Mia the full basic standard deduction. Because she can be claimed as a dependent, her standard deduction is limited.
+
+A taxpayer who can be claimed as someone else's dependent gets a standard deduction equal to the greater of \$1,350 or earned income plus \$450 (for 2026), but no more than the regular basic standard deduction. Mia's wages give \$5,000 + \$450 = \$5,450. Her interest is unearned income and does not raise the limit, so her taxable income is \$6,500 - \$5,450 = \$1,050.
+
+</MultipleChoice>
 
 ---
 
@@ -306,9 +408,47 @@ Interest on debt secured by a **qualified residence** (the main home and one oth
 >
 > Their deductible interest is \$22,000 + \$3,100 = **\$25,100**.
 
+When acquisition debt exceeds the limit, only a proportionate share of the interest is deductible: interest × (\$750,000 ÷ average balance of the debt).
+
+<MultipleChoice>
+
+In 2022, Ben and Carla bought their main home with a mortgage secured by the home. In 2026 the mortgage's average balance is \$1,200,000, and they pay \$60,000 of interest on it. They also pay \$3,000 of interest on a \$50,000 home equity loan secured by the home, which they used to buy a car. They file jointly and itemize. What amount of qualified residence interest may they deduct for 2026?
+
+- [o] \$37,500
+  > The mortgage is acquisition debt incurred after December 15, 2017, so interest is deductible on \$750,000 of the \$1,200,000 balance: \$60,000 × 750/1,200 = \$37,500.
+- \$40,500
+  > This adds the home equity loan interest. The loan proceeds bought a car, not the home, so that interest is nondeductible personal interest.
+- \$50,000
+  > This applies the \$1,000,000 limit (\$60,000 × 1,000/1,200), which covers only acquisition debt incurred on or before December 15, 2017. Ben and Carla borrowed in 2022.
+- \$60,000
+  > This deducts all of the mortgage interest. Interest is deductible on no more than \$750,000 of acquisition debt.
+
+Interest on acquisition debt for a qualified residence is deductible on up to \$750,000 of debt incurred after December 15, 2017. Ben and Carla's \$1,200,000 average balance exceeds the limit, so only 750/1,200 of the interest is deductible: \$60,000 × 62.5% = \$37,500. The home equity loan is not acquisition debt, because its proceeds did not buy, build, or improve the home, so its \$3,000 of interest is personal interest. It does not qualify for the car loan interest deduction either, because that deduction requires a loan secured by a first lien on the vehicle.
+
+</MultipleChoice>
+
 ### Investment Interest {/* #investment-interest */}
 
 Interest on money borrowed to buy taxable investments is deductible only up to **net investment income**. Any excess carries forward indefinitely.
+
+Net investment income is investment income, such as taxable interest, nonqualified dividends, and short-term capital gains on investments, less any deductible investment expenses. **Qualified dividends and net long-term capital gains are left out** unless the taxpayer elects to have them taxed at ordinary rates instead of the lower capital gain rates. The election can cover just the amount needed, and it gives up the lower rate on that income in exchange for a larger interest deduction now. Investment interest is an itemized deduction.
+
+<MultipleChoice>
+
+In 2026, Theo pays \$12,000 of interest on a margin loan he used to buy taxable stocks and bonds. His investment income for the year is \$5,000 of taxable interest, \$3,000 of qualified dividends, and \$8,000 of net long-term capital gain. He itemizes and does not elect to tax his dividends or gains at ordinary rates. What amount of investment interest may Theo deduct for 2026, and what amount carries forward to 2027, respectively?
+
+- \$0; \$0
+  > This treats the margin interest as personal interest. Interest on money borrowed to buy taxable investments is investment interest, deductible up to net investment income.
+- \$5,000; \$0
+  > This limits the deduction correctly but drops the excess. Disallowed investment interest carries forward indefinitely.
+- [o] \$5,000; \$7,000
+  > Without the election, net investment income is only the \$5,000 of interest. Theo deducts \$5,000 and carries the other \$7,000 forward.
+- \$8,000; \$4,000
+  > This counts the qualified dividends as investment income. Like net long-term capital gain, they count only if Theo elects to tax them at ordinary rates.
+
+Investment interest is deductible only up to net investment income, and any excess carries forward indefinitely. Qualified dividends and net long-term capital gain are left out of investment income unless the taxpayer elects to give up their preferential rates. Without the election, Theo's net investment income is the \$5,000 of interest, so he deducts \$5,000 and carries \$7,000 forward. Electing to treat \$7,000 of his dividends and gains as ordinary income would let him deduct all \$12,000 now, at the cost of the lower rate on that \$7,000.
+
+</MultipleChoice>
 
 ### Personal Interest {/* #personal-interest */}
 
@@ -341,6 +481,23 @@ Business casualty losses are not subject to the disaster requirement or to the \
 
 A separate law, P.L. 119-108 (September 2026), gives more generous treatment to a **qualified disaster loss**: a loss from a major disaster whose incident period began between December 28, 2019 and December 31, 2026. The floor is \$500 per event, there is no 10%-of-AGI floor, and the loss is deductible even by a taxpayer who takes the standard deduction. If Victor's loss qualified, he would deduct \$15,000 - \$500 = \$14,500. Under the AICPA's six-month rule, these rules should become eligible for testing on April 1, 2027.
 
+<MultipleChoice>
+
+In 2027, a hurricane in a federally declared disaster area damages Victor's personal car, which he bought for \$30,000. The car's value falls from \$25,000 to \$10,000, and his insurance pays \$4,000. Later in 2027, jewelry worth \$5,000 is stolen from his home in a burglary unrelated to any disaster; it was not insured. Victor's AGI for 2027 is \$60,000, and he has no personal casualty gains. What amount may Victor deduct as a personal casualty and theft loss for 2027?
+
+- [o] \$4,900
+  > The car loss is the \$15,000 decline in value, less \$4,000 of insurance and the \$100 floor, or \$10,900. Subtracting 10% of AGI (\$6,000) leaves \$4,900, and the theft is not deductible.
+- \$9,800
+  > This includes the jewelry theft: \$10,900 + (\$5,000 - \$100) - \$6,000. A personal theft loss outside a declared disaster is deductible only to the extent of personal casualty gains, and Victor has none.
+- \$10,900
+  > This skips the 10%-of-AGI floor. After the \$100 floor for each event, total personal casualty losses are deductible only above 10% of AGI.
+- \$19,900
+  > This measures the loss by the car's \$30,000 basis: \$30,000 - \$4,000 - \$100 - \$6,000. The loss is the lesser of the decline in value (\$15,000) or the adjusted basis.
+
+Only the hurricane loss qualifies, because it occurred in a federally declared disaster area; the burglary is a personal theft with no casualty gains to offset. The car's loss is the lesser of its \$15,000 decline in value or its \$30,000 basis. Subtracting the \$4,000 reimbursement and the \$100 floor leaves \$10,900, and subtracting 10% of AGI (\$6,000) leaves a \$4,900 itemized deduction.
+
+</MultipleChoice>
+
 ---
 
 ## Gambling Losses {/* #gambling-losses */}
@@ -349,6 +506,23 @@ Gambling winnings are included in gross income in full. Gambling losses are dedu
 
 > **Example:** In 2026, Lee wins \$10,000 at a casino and loses \$10,000 over the year. Lee includes \$10,000 in gross income and, if itemizing, deducts 90% × \$10,000 = \$9,000 of losses. The net \$1,000 is taxable even though Lee broke even. If Lee had lost \$15,000, the deduction would be the lesser of \$13,500 (90% × \$15,000) or the \$10,000 of winnings, so \$10,000.
 
+<MultipleChoice>
+
+In 2026, Kim, who files single, has \$70,000 of wages, \$20,000 of gambling winnings, and \$18,000 of gambling losses, all documented. Her other itemized deductions total \$12,000. The 2026 standard deduction for a single filer is \$16,100, and Kim has no other income or deductions. What is Kim's taxable income for 2026?
+
+- \$55,900
+  > This nets the losses against the winnings in AGI (\$72,000) and then takes the standard deduction. Winnings are included in gross income in full; the losses are an itemized deduction.
+- \$57,700
+  > This claims the gambling losses on top of the standard deduction: \$90,000 - \$16,100 - \$16,200. Gambling losses are deductible only by a taxpayer who itemizes.
+- \$60,000
+  > This deducts all \$18,000 of losses (\$90,000 - \$12,000 - \$18,000), the rule through 2025. Starting in 2026, only 90% of wagering losses are deductible, still capped at winnings.
+- [o] \$61,800
+  > AGI is \$90,000. Itemized deductions are \$12,000 plus 90% × \$18,000 = \$16,200, or \$28,200, which beats the \$16,100 standard deduction: \$90,000 - \$28,200 = \$61,800.
+
+Gambling winnings are included in gross income in full, so Kim's AGI is \$70,000 + \$20,000 = \$90,000. Starting in 2026, only 90% of wagering losses are deductible (\$16,200, less than her \$20,000 of winnings), and only as an itemized deduction. Her itemized deductions of \$12,000 + \$16,200 = \$28,200 exceed the standard deduction, so she itemizes, and her taxable income is \$90,000 - \$28,200 = \$61,800.
+
+</MultipleChoice>
+
 ---
 
 ## Overall Limit for the 37% Bracket {/* #overall-limit-for-the-37-bracket */}
@@ -356,6 +530,23 @@ Gambling winnings are included in gross income in full. Gambling losses are dedu
 OBBBA permanently replaced the old "Pease" limitation with a simpler cap on the value of itemized deductions for taxpayers in the top bracket. Starting in 2026, itemized deductions are reduced by **2/37** of the lesser of (1) the itemized deductions or (2) the amount by which taxable income (computed before this limit) plus itemized deductions exceeds the start of the 37% bracket. The effect is that each dollar of itemized deductions saves a top-bracket taxpayer about 35 cents instead of 37. The limit is applied after every other limit, such as the SALT cap and the charitable floor.
 
 > **Example:** In 2026, Theo and Ana file jointly. Before this limit, their taxable income is \$900,000 and their itemized deductions are \$100,000. Taxable income plus itemized deductions is \$1,000,000, which is \$231,300 above the \$768,700 start of the 2026 joint 37% bracket. The reduction is 2/37 of the lesser of \$100,000 or \$231,300: 2/37 × \$100,000 = **\$5,405**.
+
+<MultipleChoice>
+
+In 2026, Hal and Ines file jointly. Before the overall limit on itemized deductions, their taxable income is \$740,000 and their itemized deductions, after the SALT cap and the charitable floor, are \$80,000. The 37% bracket for joint filers begins at \$768,700 of taxable income in 2026. By what amount must they reduce their itemized deductions under the overall limit for the 37% bracket?
+
+- \$0
+  > This compares taxable income alone with the start of the 37% bracket. The test adds the itemized deductions back: \$740,000 + \$80,000 = \$820,000, which is above \$768,700.
+- \$1,026
+  > This takes 2% of the \$51,300 excess, reading the limit as a 2-point rate cut. The reduction is 2/37 of the smaller amount, not 2% of it.
+- [o] \$2,773
+  > Taxable income plus itemized deductions exceeds the bracket start by \$51,300, which is less than the \$80,000 of deductions, so the reduction is 2/37 × \$51,300 = \$2,773.
+- \$4,324
+  > This applies 2/37 to all \$80,000 of itemized deductions. The base is the lesser of the deductions or the \$51,300 by which income plus deductions exceeds the bracket start.
+
+The reduction is 2/37 of the lesser of the itemized deductions or the amount by which taxable income (before the limit) plus itemized deductions exceeds the start of the 37% bracket. Here \$740,000 + \$80,000 - \$768,700 = \$51,300, which is less than \$80,000, so the reduction is 2/37 × \$51,300 = \$2,773. Only the deductions that offset income that would otherwise be taxed at 37% lose part of their value.
+
+</MultipleChoice>
 
 ---
 
@@ -423,6 +614,23 @@ For 2025 through 2028, each taxpayer who is 65 or older by year-end may deduct a
 
 > **Example:** Ruth, who is single and 70, has MAGI of \$95,000. Her senior deduction is \$6,000 - 6% × (\$95,000 - \$75,000) = \$6,000 - \$1,200 = **\$4,800**.
 
+<MultipleChoice>
+
+Ruth, age 67, files single for 2026 and takes the standard deduction. Her AGI and MAGI are both \$110,000, and she has no other deductions. For 2026, the basic standard deduction for a single filer is \$16,100, and the additional standard deduction for an unmarried taxpayer age 65 or older is \$2,050. What is Ruth's taxable income for 2026?
+
+- \$85,850
+  > This takes the full \$6,000 senior deduction: \$110,000 - \$18,150 - \$6,000. It is reduced by 6% of MAGI over \$75,000, here by \$2,100.
+- [o] \$87,950
+  > Ruth deducts \$16,100 + \$2,050 = \$18,150 of standard deduction plus a senior deduction of \$6,000 - 6% × \$35,000 = \$3,900: \$110,000 - \$22,050 = \$87,950.
+- \$90,000
+  > This leaves out the additional standard deduction for age: \$110,000 - \$16,100 - \$3,900. The senior deduction is allowed on top of it, not instead of it.
+- \$91,850
+  > This leaves out the senior deduction: \$110,000 - \$18,150. For 2025 through 2028 it is allowed in addition to the standard deduction, whether or not the taxpayer itemizes.
+
+Ruth's standard deduction is the \$16,100 basic amount plus \$2,050 for being 65 or older. The senior deduction is a separate deduction from AGI: \$6,000 reduced by 6% of her MAGI above \$75,000, or \$6,000 - \$2,100 = \$3,900. Her taxable income is \$110,000 - \$16,100 - \$2,050 - \$3,900 = \$87,950.
+
+</MultipleChoice>
+
 ### Qualified Tips and Qualified Overtime (2025-2028) {/* #qualified-tips-and-qualified-overtime-2025-2028 */}
 
 These two deductions take part of a worker's pay out of taxable income. The pay itself is still gross income and is still subject to Social Security and Medicare taxes and to withholding; only the income tax deduction is new.
@@ -461,3 +669,20 @@ Qualified overtime compensation is the FLSA-required premium above the regular r
 For 2025 through 2028, an individual may deduct up to **\$10,000** a year of interest on a loan used to buy a new vehicle for personal use. The loan must be incurred after 2024 and secured by a first lien on the vehicle. The vehicle must be a car, minivan, van, SUV, pickup, or motorcycle under 14,000 pounds, its final assembly must have occurred in the United States, and its original use must begin with the taxpayer. Leases, used vehicles, and commercial vehicles do not qualify, and the vehicle identification number (VIN) must be on the return. The deduction is reduced by \$200 for each \$1,000 (or part of \$1,000) of MAGI over \$100,000 (\$200,000 MFJ).
 
 > **Example:** In 2026, Omar, who files single, pays \$4,000 of interest on a loan for a new U.S.-assembled pickup that he uses personally. His MAGI is \$110,000, so the deduction is reduced by 10 × \$200 = \$2,000, leaving **\$2,000**.
+
+<MultipleChoice>
+
+In 2026, Omar, who files single, has MAGI of \$106,000. He pays \$3,000 of interest on a loan taken out in 2026 to buy a new, U.S.-assembled SUV for personal use; the loan is secured by a first lien on the SUV. He also pays \$700 of interest on a loan to buy a used pickup truck for personal use. What amount may Omar deduct for car loan interest for 2026?
+
+- [o] \$1,800
+  > Only the new SUV's loan qualifies. MAGI is \$6,000 over \$100,000, so the \$3,000 is reduced by 6 × \$200 = \$1,200, leaving \$1,800.
+- \$2,400
+  > This uses the \$100-per-\$1,000 reduction from the tips and overtime deductions: \$3,000 - 6 × \$100. The car loan interest deduction is reduced by \$200 for each \$1,000 of MAGI over \$100,000.
+- \$2,500
+  > This includes the interest on the used truck's loan: \$3,700 - \$1,200. The deduction covers only new vehicles, whose original use begins with the taxpayer.
+- \$3,000
+  > This skips the phase-out. Omar's MAGI exceeds the \$100,000 threshold for a single filer, so the deduction is reduced.
+
+For 2025 through 2028, interest on a loan to buy a new vehicle for personal use is deductible up to \$10,000 if the loan is secured by a first lien on the vehicle and the vehicle's final assembly occurred in the United States. Used vehicles do not qualify, so the \$700 is nondeductible personal interest. Omar's MAGI is \$6,000 over the \$100,000 threshold, so the \$3,000 is reduced by 6 × \$200 = \$1,200, to \$1,800. He may take the deduction whether or not he itemizes.
+
+</MultipleChoice>

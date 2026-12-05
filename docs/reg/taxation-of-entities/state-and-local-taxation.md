@@ -67,6 +67,32 @@ Once a state has nexus, the next step is deciding how much income it may tax. Th
 
 > **Example:** Kodiak Inc. is commercially domiciled in Illinois. It owns a Florida rental building, unrelated to its business, that produces \$80,000 of rent, and it earns \$25,000 of interest on investments that are not part of its business. The \$80,000 is **allocated entirely to Florida**, where the property sits, and the \$25,000 is **allocated to Illinois**, its commercial domicile. Neither amount is apportioned.
 
+<MultipleChoice>
+
+Kodiak Inc. is commercially domiciled in State A and does business in States A, B, and C. In addition to its apportionable business income, it has the following nonbusiness income for the current year:
+
+| Item | Amount |
+|---|---:|
+| Rent from an apartment building in State B | \$90,000 |
+| Gain on the sale of investment land in State C | 40,000 |
+| Interest on investment bonds | 25,000 |
+| Dividends on an investment portfolio | 15,000 |
+
+Under UDITPA, what amount of this nonbusiness income is allocated to State A?
+
+- \$0
+  > This treats the interest and dividends as apportionable along with the business income. Nonbusiness income is not apportioned; each item is allocated to a single state.
+- [o] \$40,000
+  > Nonbusiness interest (\$25,000) and dividends (\$15,000) are allocated to the commercial domicile, State A. The rent and the land gain follow the property to States B and C.
+- \$80,000
+  > This also allocates the land gain to State A. Gains on the sale of real property, like its rents, are allocated to the state where the property is located.
+- \$170,000
+  > This allocates all nonbusiness income to the commercial domicile. Rents and gains from real property go to the state where the property sits.
+
+UDITPA allocates nonbusiness income to one state instead of apportioning it. Rents from real property, and gains on its sale, go to the state where the property is located: the \$90,000 of rent to State B and the \$40,000 gain to State C. Nonbusiness interest and dividends go to the commercial domicile, so State A receives \$25,000 + \$15,000 = \$40,000.
+
+</MultipleChoice>
+
 ---
 
 ## Apportionment {/* #apportionment */}
@@ -91,9 +117,59 @@ $$
 \text{State business income} = \text{Apportionment \%} \times \text{Total business income}
 $$
 
+<MultipleChoice>
+
+Polar Co. computes its State X property factor under UDITPA. Its average property values for the current year are:
+
+| Property | State X | Everywhere |
+|---|---:|---:|
+| Owned property, at original cost | \$2,000,000 | \$6,000,000 |
+| Owned property, at net book value | 1,600,000 | 4,000,000 |
+| Annual rent paid for rented property | 100,000 | 250,000 |
+
+What is Polar's State X property factor?
+
+- 33.3%
+  > This uses only owned property: \$2,000,000 ÷ \$6,000,000. Rented property is included in the factor, valued at 8 times its annual rent.
+- 33.6%
+  > This adds the annual rent itself to owned property: \$2,100,000 ÷ \$6,250,000. Rented property is valued at 8 times the annual rent, so State X includes \$800,000 and everywhere \$2,000,000.
+- [o] 35.0%
+  > State X property is \$2,000,000 + 8 × \$100,000 = \$2,800,000, and property everywhere is \$6,000,000 + 8 × \$250,000 = \$8,000,000, a ratio of 35%.
+- 40.0%
+  > This values owned property at net book value: \$2,400,000 ÷ \$6,000,000. UDITPA values owned property at original cost, without subtracting depreciation.
+
+The property factor compares the average value of real and tangible personal property used in the state with the same property everywhere. Owned property is valued at original cost, and rented property at 8 times its annual rent: (\$2,000,000 + \$800,000) ÷ (\$6,000,000 + \$2,000,000) = \$2,800,000 ÷ \$8,000,000 = 35.0%. Net book value plays no part.
+
+</MultipleChoice>
+
 ### Weighted and single sales factor formulas {/* #weighted-and-single-sales-factor-formulas */}
 
 Most states have moved away from equal weighting. Some **double-weight the sales factor** (counting it twice and dividing by four), and many now use a **single sales factor**, which apportions income using only the sales ratio. A sales-heavy formula shifts tax toward the states where a company's customers are and away from the states where its factories and employees are, which is why states use it to attract in-state investment.
+
+<MultipleChoice>
+
+Bear Co. manufactures equipment in State M, where it keeps most of its property and payroll, and ships its products from State M to customers in many states. It files income tax returns in every state where its customers are located. State M apportions business income using a single sales factor. Bear's data for the current year are:
+
+| Factor | State M | Everywhere |
+|---|---:|---:|
+| Property | \$8,000,000 | \$10,000,000 |
+| Payroll | 3,000,000 | 4,000,000 |
+| Sales delivered to customers | 2,000,000 | 16,000,000 |
+
+Bear has \$4,000,000 of apportionable business income. What amount of business income is apportioned to State M?
+
+- [o] \$500,000
+  > Only the sales factor counts: \$2,000,000 ÷ \$16,000,000 = 12.5%, and 12.5% × \$4,000,000 = \$500,000.
+- \$1,800,000
+  > This uses the double-weighted sales formula, (80% + 75% + 12.5% + 12.5%) ÷ 4 = 45%. State M uses a single sales factor.
+- \$2,233,333
+  > This weights the three factors equally: (80% + 75% + 12.5%) ÷ 3 × \$4,000,000 = \$2,233,333. Under a single sales factor, property and payroll do not count.
+- \$4,000,000
+  > This assigns all sales to State M because the goods are shipped from there. Sales of tangible goods are assigned to the state where they are delivered to the customer.
+
+Under a single sales factor formula, the apportionment percentage is the sales factor alone. Sales of tangible goods are assigned to the state of delivery, so State M's sales are the \$2,000,000 delivered to customers there, 12.5% of the total, and State M taxes \$500,000 of Bear's business income. Bear's large property and payroll in State M do not count, which is why a single sales factor favors companies that make goods in the state and sell them elsewhere.
+
+</MultipleChoice>
 
 ### Comprehensive example {/* #comprehensive-example */}
 
@@ -174,6 +250,23 @@ Most states tax partnerships and S corporations through their owners, just as th
 IRS Notice 2020-75 allows the entity-level deduction. The One Big Beautiful Bill Act (OBBBA, P.L. 119-21) raised the individual cap starting in 2025 but phases the higher cap back down to \$10,000 for high-income taxpayers, and it did not restrict PTET deductions, so the election remains valuable, especially for high-income owners (see [Adjustments and Deductions](../taxation-of-individuals/adjustments-and-deductions.md#the-salt-cap)).
 
 > **Example:** Grizzly Partners, owned equally by two partners, elects its state's PTET and pays \$50,000 of state tax on its \$1,000,000 of income. It deducts the \$50,000 in computing ordinary business income, so each partner's K-1 shows \$475,000 instead of \$500,000. Had the partners paid the tax themselves, it would have counted toward their capped itemized deductions for state and local taxes.
+
+<MultipleChoice>
+
+Sarah owns 60% and Marcus owns 40% of Bear Co., an S corporation. For 2026, Bear's ordinary business income before state income tax is \$500,000. Bear elects its state's pass-through entity tax and pays \$30,000 of state income tax at the entity level. The state gives each shareholder a credit for his or her share of the tax, so Sarah owes no personal state income tax on her Bear income. Sarah also pays \$15,000 of real property tax on her home, and her MAGI is well below the level at which the SALT cap begins to phase down. What are Sarah's share of Bear's ordinary business income and her itemized deduction for state and local taxes, respectively?
+
+- \$270,000; \$15,000
+  > This subtracts all \$30,000 of the entity-level tax from Sarah's share. Bear deducts the tax, so each shareholder bears only her pro rata share of it: 60%, or \$18,000.
+- [o] \$282,000; \$15,000
+  > Bear deducts the \$30,000 tax, so Sarah's share is 60% × \$470,000 = \$282,000. Her only personal state and local tax is the \$15,000 of property tax.
+- \$282,000; \$33,000
+  > This also deducts Sarah's \$18,000 share of the entity-level tax on Schedule A. The tax was already deducted in computing Bear's income, so it cannot be deducted again.
+- \$300,000; \$15,000
+  > This ignores the entity-level tax. Under the election, Bear deducts the tax in computing ordinary business income, which reduces each shareholder's share.
+
+With a PTET election, the S corporation pays the state tax and deducts it in computing ordinary business income: \$500,000 - \$30,000 = \$470,000, of which Sarah's 60% is \$282,000. Because the tax never reaches her Schedule A, it does not use up any of her SALT cap. Her itemized deduction for state and local taxes is just the \$15,000 of property tax on her home, well within the cap.
+
+</MultipleChoice>
 
 ---
 
