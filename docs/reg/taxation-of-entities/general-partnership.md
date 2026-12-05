@@ -23,6 +23,25 @@ For REG, the partnership rules come down to three skills: computing ordinary bus
 
 When a partner contributes cash or property in exchange for a partnership interest, neither the partner nor the partnership generally recognizes gain or loss (§721).
 
+The rule covers contributions of **property**, not services. A partner who receives a capital interest in exchange for services, rather than for cash or property, recognizes **ordinary income** equal to the fair market value of the interest when it is fully vested, as if the partnership had paid the partner in cash. (A profits interest, a share only of future profits, is generally not taxed when received.)
+
+<MultipleChoice>
+
+Jamie, Pat, Sarah, and Jordan form Kodiak Partners, a general partnership. Jamie contributes land with an adjusted basis of \$30,000 and a fair market value of \$80,000. Pat contributes equipment with an adjusted basis of \$60,000 and a fair market value of \$100,000, subject to a \$20,000 loan that the partnership assumes. Sarah contributes \$80,000 of cash. Each of the three receives a 30% interest in capital and profits. Jordan contributes no cash or property; for agreeing to manage the business, he receives a fully vested 10% interest in capital and profits, worth \$24,000. Which partner recognizes income or gain on the formation of the partnership?
+
+- Jamie, who contributes land that has appreciated by \$50,000
+  > A contribution of property for a partnership interest is tax free under §721, however much the property has appreciated. Jamie's basis in her interest starts with the land's \$30,000 basis.
+- Pat, who contributes equipment subject to a \$20,000 loan
+  > Pat is relieved of \$20,000 of debt and takes on a 30% share of it, \$6,000, a net \$14,000 deemed distribution. That is less than her \$60,000 basis in the equipment, so she recognizes no gain.
+- Sarah, who contributes \$80,000 of cash
+  > A cash contribution produces no gain or loss. Sarah's basis starts with the \$80,000 she contributed.
+- [o] Jordan, who receives his interest for services
+  > Section 721 applies only to contributions of money or property. A capital interest received for services is compensation, so Jordan has \$24,000 of ordinary income.
+
+Section 721 makes a contribution of money or property in exchange for a partnership interest tax free, even when the property is worth more than its basis, as Jamie's land is. Pat's net deemed distribution of \$14,000 from the debt relief does not exceed her basis, so she has no gain either. Jordan, however, contributes only services, which are not property. A fully vested capital interest received for services is taxed as ordinary income at its \$24,000 fair market value, and that amount, plus his share of partnership liabilities, is his outside basis.
+
+</MultipleChoice>
+
 ### Outside basis {/* #outside-basis */}
 
 A partner's **outside basis** (tax basis in the partnership interest) starts with:
@@ -146,6 +165,23 @@ Guaranteed payments are compensation: deductible by the partnership and income t
 
 :::
 
+<MultipleChoice>
+
+Kodiak Partners, a general partnership, pays Jordan a \$70,000 guaranteed payment for managing the business in 2026. Before deducting that payment, Kodiak's 2026 ordinary business income is \$50,000. Jordan has a 40% share of every item other than the guaranteed payment, works full time in the business, and has enough basis and amount at risk to absorb any loss. What net amount of ordinary income from Kodiak does Jordan report for 2026?
+
+- \$20,000
+  > This treats the guaranteed payment as a distribution, giving Jordan only 40% of the \$50,000. A guaranteed payment is deductible by the partnership and is ordinary income to Jordan.
+- [o] \$62,000
+  > The guaranteed payment turns ordinary business income into a \$20,000 loss, of which Jordan's 40% share is \$8,000. He reports the \$70,000 payment less his \$8,000 share of the loss.
+- \$70,000
+  > This reports the guaranteed payment but ignores Jordan's 40% share of the \$20,000 loss that the payment creates.
+- \$90,000
+  > This adds the guaranteed payment to 40% of the \$50,000 without deducting the payment at the partnership level. Kodiak deducts it, which turns its income into a loss.
+
+A guaranteed payment is ordinary income to the partner whether or not the partnership has income, and it is deductible in computing ordinary business income. Kodiak's ordinary business income is \$50,000 - \$70,000 = (\$20,000), and Jordan's 40% share is an \$8,000 loss. Jordan reports \$70,000 of guaranteed payment income and an \$8,000 ordinary loss, a net \$62,000. The other partners share the remaining \$12,000 of loss.
+
+</MultipleChoice>
+
 ---
 
 ## Organizational and start-up costs {/* #organizational-and-start-up-costs */}
@@ -169,6 +205,23 @@ Partners may claim the **§199A QBI deduction** of up to **20%** of the qualifie
 For partners with taxable income above the threshold, the deduction can be limited by the W-2 wages the partnership paid, by the unadjusted basis of its qualified property, and by whether the business is a **specified service trade or business (SSTB)**. See [Adjustments and Deductions](../taxation-of-individuals/adjustments-and-deductions.md) for the full computation.
 
 > **Example:** Jamie's share of Grizzly Partners' qualified business income is \$100,000 (her \$60,000 guaranteed payment is not QBI), and her taxable income is below the threshold. Her QBI deduction is 20% × \$100,000 = **\$20,000** (assuming 20% of her taxable income is at least that much), claimed on her own return.
+
+<MultipleChoice>
+
+Sarah, who is single, is a general partner in Grizzly Partners, which is not a specified service trade or business. Her 2026 Schedule K-1 shows a \$90,000 share of ordinary business income, a \$40,000 guaranteed payment for services, and a \$10,000 share of long-term capital gain. Her taxable income before the QBI deduction is \$150,000, which includes the \$10,000 gain and is below the threshold at which the W-2 wage and property limits apply. Disregard the reduction of QBI for the deduction for one-half of self-employment tax. What is Sarah's QBI deduction?
+
+- [o] \$18,000
+  > Only the \$90,000 share of ordinary business income is QBI: 20% × \$90,000 = \$18,000, which is less than the overall limit of 20% × (\$150,000 - \$10,000) = \$28,000.
+- \$20,000
+  > This counts the long-term capital gain as QBI. Capital gains are investment items, not qualified business income.
+- \$26,000
+  > This counts the guaranteed payment as QBI (20% × \$130,000). Guaranteed payments are compensation for services and are excluded.
+- \$28,000
+  > This is the overall limit, 20% of taxable income after subtracting net capital gain. The deduction is the lesser of 20% of QBI and that limit.
+
+Below the threshold, the QBI deduction is the lesser of 20% of qualified business income and 20% of taxable income minus net capital gain. Sarah's QBI is her \$90,000 share of ordinary business income; the guaranteed payment and the capital gain are excluded. Twenty percent of QBI is \$18,000, and the overall limit is 20% × (\$150,000 - \$10,000) = \$28,000, so her deduction is \$18,000, claimed on her own Form 1040.
+
+</MultipleChoice>
 
 ---
 
@@ -242,7 +295,26 @@ Losses suspended for lack of basis are **lost** if the partner sells or otherwis
 
 > **Example:** Jamie's outside basis in Grizzly Partners is \$15,000, and her share of the year's ordinary loss is \$22,000. She deducts \$15,000, reducing her basis to zero, and the remaining \$7,000 is suspended. If she sells her interest next year without restoring basis, the \$7,000 is never deductible.
 
+Order matters within the year. Outside basis is first increased by the year's income items and any increase in the partner's share of liabilities, then reduced by distributions, including deemed distributions from a decrease in liabilities. Losses are deductible only against the basis that remains, so a distribution taken during a loss year can push part of the loss into the suspended carryforward.
+
 A loss that passes the basis test must then clear the at-risk limit (§465), the passive activity limit (§469), and the excess business loss limit (§461(l)), in that order. See [Loss Limitations](../taxation-of-individuals/loss-limitations.md).
+
+<MultipleChoice>
+
+At January 1, 2026, Jamie's outside basis in Grizzly Partners, a general partnership, is \$12,000. For 2026, her Schedule K-1 shows a \$30,000 share of ordinary loss and \$5,000 of cash distributions, and her share of partnership liabilities rose by \$8,000 during the year. Before the at-risk, passive activity, and excess business loss limits, what amount of the ordinary loss may Jamie deduct for 2026?
+
+- \$7,000
+  > This leaves out the \$8,000 increase in Jamie's share of partnership liabilities, which is treated as a cash contribution and increases her basis.
+- \$12,000
+  > This limits the loss to beginning basis, ignoring both the increase in liabilities and the distribution.
+- [o] \$15,000
+  > Basis available for the loss is \$12,000 + \$8,000 increase in liabilities - \$5,000 distribution = \$15,000. The other \$15,000 of loss is suspended.
+- \$20,000
+  > This deducts the loss before reducing basis for the distribution. Distributions reduce basis first, and losses are allowed only against what remains.
+
+Jamie's basis is increased by the \$8,000 increase in her share of liabilities and reduced by the \$5,000 distribution before the loss is applied: \$12,000 + \$8,000 - \$5,000 = \$15,000. She deducts \$15,000 of the \$30,000 loss, bringing her basis to zero, and the remaining \$15,000 is suspended until she has more basis. Because the distribution did not exceed her basis before it, it is tax free.
+
+</MultipleChoice>
 
 ---
 
@@ -266,9 +338,43 @@ A domestic LLC with two or more members is taxed as a partnership by default. It
 
 A current distribution is generally tax free. The partner recognizes gain only if **cash** distributed, including a deemed cash distribution from a decrease in the partner's share of liabilities, exceeds outside basis. Distributed property generally takes the partnership's basis, limited to the partner's remaining outside basis, and reduces outside basis by that amount.
 
+<MultipleChoice>
+
+Sarah's outside basis in Grizzly Partners is \$20,000 just before a current distribution of \$26,000 of cash and land with a partnership basis of \$18,000 and a fair market value of \$30,000. The partnership has no liabilities, unrealized receivables, or inventory. What gain does Sarah recognize, and what is her basis in the land, respectively?
+
+- \$0; \$0
+  > The land's basis is right, but Sarah does recognize gain: cash distributed in excess of outside basis is taxable, and her \$26,000 of cash exceeds her \$20,000 basis.
+- [o] \$6,000; \$0
+  > The cash reduces Sarah's basis to zero, and the \$6,000 excess is gain. Nothing is left to allocate to the land, so its basis is zero.
+- \$6,000; \$18,000
+  > The gain is right, but distributed property cannot take more basis than the partner has left after the cash. With none left, the land's basis is zero.
+- \$24,000; \$18,000
+  > This counts the land as if it were cash. Only money distributed in excess of basis produces gain; the land carries over basis instead.
+
+A current distribution reduces outside basis by cash first. Sarah's \$26,000 of cash exceeds her \$20,000 basis, so she recognizes \$6,000 of gain, treated as gain from the sale of her partnership interest, and her basis falls to zero. Distributed property takes the partnership's basis, \$18,000, but no more than the partner's remaining outside basis, which is now zero, so Sarah's basis in the land is zero. The land's fair market value plays no part.
+
+</MultipleChoice>
+
 ### Liquidating distributions {/* #liquidating-distributions */}
 
 A liquidating distribution ends the partner's interest. The partner's remaining outside basis is allocated to the assets received. A loss can be recognized only when the partner receives nothing but cash, unrealized receivables, and inventory, and the total is less than outside basis.
+
+<MultipleChoice>
+
+Kodiak Partners liquidates. In complete liquidation of his interest, Jordan receives \$10,000 of cash and inventory with a partnership basis of \$15,000 and a fair market value of \$18,000. His outside basis just before the distribution is \$50,000, and the partnership has no liabilities. What amount of loss, if any, does Jordan recognize?
+
+- \$0
+  > A partner can recognize a loss on a liquidating distribution when he receives only cash, unrealized receivables, and inventory. Jordan received only cash and inventory.
+- \$22,000
+  > This uses the inventory's fair market value. Inventory takes the partnership's \$15,000 basis, so the loss is measured against that amount.
+- [o] \$25,000
+  > Jordan's \$50,000 basis is reduced by the \$10,000 of cash and the inventory's \$15,000 carryover basis. The \$25,000 of basis left over is a capital loss.
+- \$40,000
+  > This leaves out the inventory. Jordan takes the inventory with a \$15,000 basis, which uses up that much of his outside basis.
+
+In a liquidating distribution, cash reduces outside basis first. Inventory and unrealized receivables then take the partnership's basis in them, never more, and any other property would absorb whatever outside basis remains. Because Jordan received only cash and inventory, \$50,000 - \$10,000 - \$15,000 = \$25,000 of basis has nowhere to go, and he recognizes it as a capital loss. Had he received a parcel of land as well, the land would have taken the remaining basis, and he would have recognized no loss.
+
+</MultipleChoice>
 
 ---
 

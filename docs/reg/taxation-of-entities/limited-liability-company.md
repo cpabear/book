@@ -24,6 +24,25 @@ Under the "check-the-box" regulations (Reg. §301.7701-3), a domestic LLC that m
 | One | **Disregarded entity** | On the owner's return (Schedule C, E, or F for an individual owner) |
 | Two or more | **Partnership** | Form 1065, with a K-1 for each member |
 
+A disregarded entity is ignored only for federal income tax. When the single member is a corporation or a partnership, the LLC's income and deductions go straight onto the owner's own return, as if the LLC were a division of the owner. The LLC still exists under state law, so it keeps its liability protection, and it is treated as a separate entity for some employment and excise taxes.
+
+<MultipleChoice>
+
+Bear Co., a calendar-year C corporation, forms Cub Logistics LLC, a domestic LLC, with Bear as its only member. Cub never files Form 8832 or Form 2553, and in its first year it earns \$200,000 of net income from trucking services. How is Cub's income reported for federal income tax purposes?
+
+- [o] On Bear's own Form 1120
+  > A single-member LLC that makes no election is disregarded, so its income is reported on its owner's return. Its owner is a corporation, so the income goes on Bear's Form 1120.
+- On Schedule C of a Form 1040
+  > Schedule C is where a disregarded LLC's income goes when its single owner is an individual. Cub's owner is a corporation.
+- On a Form 1065 filed by Cub
+  > Partnership treatment is the default for an LLC with two or more members. Cub has only one.
+- On a separate Form 1120 filed by Cub
+  > A corporate owner does not make the LLC a corporation. Cub would be taxed as a corporation only if it elected to be on Form 8832 or Form 2553.
+
+Classification depends on the number of members, not on who they are. A domestic LLC with one member that makes no election is a disregarded entity, so its activity is reported on the owner's return as if the owner had earned it directly. Because Bear is a C corporation, the \$200,000 is part of Bear's own taxable income on its Form 1120, and Cub files no income tax return of its own.
+
+</MultipleChoice>
+
 ## Elections {/* #elections */}
 
 An LLC that wants a different result can elect it:
@@ -64,6 +83,25 @@ Always identify how the LLC is taxed before analyzing basis, distributions, or o
 - **Partnership:** use the partnership rules for basis (including shares of LLC debt), distributions, and guaranteed payments. A member who works in the business is not an employee; payments for services are guaranteed payments, generally subject to self-employment tax.
 - **C corporation:** use the corporate rules, including double taxation of distributed profits.
 - **S corporation:** use the S corporation rules. Member-employees receive W-2 wages subject to payroll taxes, and their share of the remaining income is not self-employment income.
+
+> **Example:** Two members each contribute \$30,000 to an LLC, which borrows \$80,000 from a bank that neither member guarantees. Taxed as a partnership, the LLC's debt is nonrecourse to the members and is shared between them, so each member's outside basis is \$30,000 + \$40,000 = \$70,000. Taxed as an S corporation, the same LLC gives each member a stock basis of only \$30,000, because entity-level debt never adds to a shareholder's basis.
+
+<MultipleChoice>
+
+Kodiak Ventures LLC is a domestic LLC with two equal members, Jamie and Sarah. It filed a timely Form 2553, effective from its formation on January 1, 2026, and meets every S corporation requirement. Each member contributed \$30,000 of cash. During 2026, the LLC borrowed \$80,000 from a bank, which neither member guaranteed, and it reported a \$10,000 ordinary loss. It made no distributions. What is Jamie's basis in her LLC interest, her stock basis for tax purposes, at December 31, 2026?
+
+- \$20,000
+  > This charges Jamie with the LLC's entire \$10,000 loss. Each shareholder takes a pro rata share, so Jamie's share is \$5,000.
+- [o] \$25,000
+  > The LLC is taxed as an S corporation, so Jamie's basis is her \$30,000 contribution less her \$5,000 share of the loss. Entity-level debt is not part of a shareholder's basis.
+- \$30,000
+  > This leaves out Jamie's share of the loss. A shareholder's stock basis is reduced by her pro rata share of the corporation's losses.
+- \$65,000
+  > This adds half of the bank loan, the rule for an LLC taxed as a partnership. Under S corporation rules, debt of the entity never adds to a shareholder's basis.
+
+Find the classification first. Kodiak Ventures elected S status, so it is analyzed as an S corporation, and each member's basis is stock basis: \$30,000 contributed, less a 50% share of the \$10,000 loss, or \$25,000. The bank loan does not count, because an S corporation shareholder gets debt basis only for loans the shareholder makes to the corporation, not for the entity's own borrowing. Had the LLC kept its default partnership status, Jamie's basis would have been \$30,000 + \$40,000 - \$5,000 = \$65,000.
+
+</MultipleChoice>
 
 ## Advantages and disadvantages {/* #advantages-and-disadvantages */}
 

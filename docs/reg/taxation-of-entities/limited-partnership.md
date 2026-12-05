@@ -27,11 +27,45 @@ As with any partnership, contributing cash or property is generally tax free, an
 
 Every partner's outside basis includes a share of partnership liabilities, but the two kinds of debt are shared differently. **Recourse** debt is allocated to the partners who bear the economic risk of loss, which usually means the general partners, because limited partners are not personally liable. **Nonrecourse** debt, which no partner is personally liable for, is generally shared by all partners, including limited partners, in proportion to their profit shares.
 
+<MultipleChoice>
+
+Kodiak Partners LP has one general partner, Bear Co., with a 10% interest in profits and losses, and one limited partner, Pat, with a 90% interest. Kodiak owes \$100,000 on a recourse bank loan, which Pat has not guaranteed, and \$200,000 on a nonrecourse mortgage on its building. Kodiak shares nonrecourse liabilities in proportion to profit shares. What amount, if any, of Kodiak's liabilities is included in Pat's outside basis?
+
+- \$0
+  > Limited partners do not share recourse debt they have no risk on, but they do share nonrecourse debt. Pat's 90% share of the mortgage is part of Pat's basis.
+- \$90,000
+  > This takes 90% of the recourse loan and none of the mortgage, the reverse of the rules. Pat bears no risk on the recourse loan, while the nonrecourse mortgage is shared by profit shares.
+- [o] \$180,000
+  > Pat's share of the nonrecourse mortgage is 90% × \$200,000. The recourse loan goes entirely to Bear Co., the general partner, which bears the economic risk of loss.
+- \$270,000
+  > This takes 90% of both liabilities. Recourse debt is allocated to the partners who bear the economic risk of loss, and Pat, as a limited partner who did not guarantee the loan, bears none.
+
+Recourse liabilities are allocated to the partners who would bear the loss if the partnership could not pay, which here is Bear Co., the general partner. Nonrecourse liabilities are shared by all partners in proportion to profit shares, because no partner bears the risk, so Pat's share is 90% × \$200,000 = \$180,000. That share adds to Pat's outside basis and can let Pat deduct losses beyond Pat's cash investment, subject to the at-risk and passive activity limits.
+
+</MultipleChoice>
+
 ### Passive activity treatment {/* #passive-activity-treatment */}
 
 A limited partner's share of losses is generally **passive**, because a limited partner can show material participation under only three of the seven tests (more than 500 hours, material participation in 5 of the prior 10 years, or a personal service activity in which the partner materially participated in 3 prior years). Passive losses can offset only passive income until the partner disposes of the interest.
 
 > **Example:** Kodiak Partners LP allocates a \$20,000 ordinary loss to Pat, a limited partner who does not work in the business. Pat has enough basis and amount at risk to absorb it, but the loss is passive. If Pat has no passive income, the \$20,000 is suspended and carries forward.
+
+<MultipleChoice>
+
+Kodiak Partners LP is not a personal service activity, and none of its four limited partners took part in its business before 2026. In 2026 each of them worked in the business. Which limited partner materially participated in Kodiak's business in 2026, so that the share of its loss is not passive?
+
+- One who worked 150 hours, more than any other individual
+  > Participating more than 100 hours and at least as much as anyone else is a material participation test, but not one a limited partner can use.
+- [o] One who worked 520 hours in the business during the year
+  > Working more than 500 hours is one of the three tests available to a limited partner, so this partner materially participates.
+- One who worked 400 hours on a regular, continuous, and substantial basis
+  > The facts-and-circumstances test is not available to a limited partner. Only the 500-hour, 5-of-10-years, and personal service tests are.
+- One who worked 90 hours, which was substantially all the work done
+  > Doing substantially all the participation in an activity is a material participation test, but a limited partner cannot use it.
+
+A limited partner can establish material participation under only three of the seven tests: more than 500 hours in the year, material participation in any 5 of the prior 10 years, or material participation in a personal service activity in any 3 prior years. Kodiak is not a personal service activity, and none of the partners has a prior history, so only the 500-hour test is open. The partner with 520 hours materially participates and may deduct the loss against nonpassive income. The other three are passive investors, however much they worked.
+
+</MultipleChoice>
 
 ### Self-employment tax {/* #self-employment-tax */}
 

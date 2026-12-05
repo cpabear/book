@@ -19,6 +19,25 @@ A corporation keeps two sets of numbers. Its books follow **GAAP**, which aims t
 
 A corporation with both total receipts and total assets under \$250,000 does not have to complete Schedule M-1. Schedule M-3 is far more detailed: it reconciles line by line and splits each difference into **temporary** and **permanent** parts, which helps the IRS spot issues for examination.
 
+The test uses total assets on the **last day** of the tax year, as shown on Schedule L. A corporation below the threshold may file Schedule M-3 voluntarily, but filing it one year does not require it the next.
+
+<MultipleChoice>
+
+Kodiak Inc., a calendar-year C corporation, had total assets of \$10.6 million on January 1, 2026, and \$9.4 million on December 31, 2026. Its total receipts for 2026 were \$14 million, and it filed Schedule M-3 with its 2025 return. Which reconciliation must Kodiak file with its 2026 Form 1120, and why?
+
+- Schedule M-3, because it filed Schedule M-3 for 2025
+  > Filing Schedule M-3 in one year does not commit a corporation to it. The requirement is tested again each year on that year's total assets.
+- Schedule M-3, because its total assets topped \$10 million on January 1
+  > The test uses total assets at the end of the tax year, not the beginning. Kodiak's year-end total of \$9.4 million is under the threshold.
+- Schedule M-3, because its total receipts are over \$10 million
+  > For a corporation filing Form 1120, the \$10 million threshold applies to total assets, not receipts. Kodiak's receipts do not decide which schedule it files.
+- [o] Schedule M-1, because its year-end total assets are under \$10 million
+  > A corporation must file Schedule M-3 only if its total assets at the end of the year are \$10 million or more. Kodiak's are \$9.4 million, so it files Schedule M-1 (or Schedule M-3 voluntarily).
+
+The Schedule M-3 requirement for Form 1120 turns on total assets at the end of the tax year: \$10 million or more requires Schedule M-3, and anything less allows Schedule M-1. Kodiak ended 2026 with \$9.4 million, so Schedule M-1 is enough, even though its assets were higher on January 1, its receipts are large, and it filed Schedule M-3 the year before. Only a corporation with total receipts and total assets both under \$250,000 may skip Schedule M-1 altogether.
+
+</MultipleChoice>
+
 ---
 
 ## Permanent Differences {/* #permanent-differences */}
@@ -60,6 +79,33 @@ A permanent difference is an item the books count and the return never will, or 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Panda Industries is a publicly held, calendar-year C corporation. Its 2026 books include the following expenses:
+
+| Expense | Amount |
+|---|---:|
+| Salary and bonus paid to its chief executive officer, including a \$500,000 bonus tied to the stock price | \$1,800,000 |
+| Salary paid to its chief financial officer | 900,000 |
+| Premiums on a life insurance policy on the chief executive officer, with Panda as beneficiary | 15,000 |
+| Fine paid to a state environmental agency | 25,000 |
+| Meals with customers | 30,000 |
+
+What is the total of the permanent differences that Panda adds to net income per books on its 2026 Schedule M-1 for these expenses?
+
+- \$355,000
+  > This excludes the \$500,000 performance bonus from the \$1 million limit. The exception for performance-based pay was repealed for tax years after 2017, so all of a covered employee's pay counts.
+- \$840,000
+  > This treats the customer meals as fully deductible. Only 50% of business meals is deductible, so \$15,000 is added back.
+- [o] \$855,000
+  > The chief executive officer's pay over \$1 million (\$800,000), the life insurance premiums (\$15,000), the fine (\$25,000), and the nondeductible half of the meals (\$15,000).
+- \$870,000
+  > This adds back all \$30,000 of the meals. Meals with customers remain 50% deductible; only entertainment is wholly nondeductible.
+
+A publicly held corporation may deduct no more than \$1 million a year of pay to each covered employee, and since 2018 the limit covers bonuses and commissions of every kind, so \$800,000 of the chief executive officer's pay is added back. The chief financial officer is a covered employee too, but \$900,000 is under the limit. Premiums on a policy that names the corporation as beneficiary (§264), fines paid to a government (§162(f)), and half of business meals (§274) are also never deductible. The total is \$800,000 + \$15,000 + \$25,000 + \$15,000 = \$855,000. None of these reverses, so none creates deferred tax.
+
+</MultipleChoice>
+
 ---
 
 ## Temporary Differences {/* #temporary-differences */}
@@ -88,6 +134,25 @@ Starting in 2026, a corporation may deduct charitable contributions only to the 
 > **Example:** In 2026, Panda Industries buys equipment for \$100,000 and claims 100% bonus depreciation. For the books, it depreciates the equipment straight-line over 10 years, or \$10,000 a year (assume a full year). Tax depreciation of \$100,000 exceeds book depreciation by \$90,000, so taxable income is \$90,000 lower than book income this year. That temporary difference creates a **deferred tax liability**, which reverses over the next 9 years as Panda records \$10,000 of book depreciation each year with no tax depreciation left to claim.
 
 When tax depreciation runs **ahead** of book depreciation, taxable income is lower now and will be higher later, so the corporation records a deferred tax liability.
+
+**Advance payments** for goods and services have their own timing rule (§451(c)). An accrual-method corporation either includes the whole payment in income when it is received or, under the **deferral method**, includes in the year of receipt the part its financial statements recognize that year and **all** the rest in the next tax year, even if the books spread it over a longer period. Advance rent never qualifies for the deferral; it is taxed when received.
+
+<MultipleChoice>
+
+On October 1, 2026, Bear Co., an accrual-method, calendar-year C corporation, receives \$24,000 for a two-year support contract that begins that day. Bear's audited financial statements recognize the revenue ratably as the services are provided. For tax purposes, Bear uses the deferral method for advance payments. What amounts of the \$24,000 must Bear include in taxable income for 2026 and 2027, respectively?
+
+- \$0; \$24,000
+  > This defers the entire payment by one year. The deferral method defers only the part the books have not yet recognized; the \$3,000 recognized in 2026 is taxed in 2026.
+- \$3,000; \$12,000
+  > This follows the books into 2027 and beyond. The deferral method allows only one year of deferral, so everything not included in 2026 is taxed in 2027.
+- [o] \$3,000; \$21,000
+  > Bear includes the \$3,000 its financial statements recognize for October through December (\$24,000 × 3/24) in 2026, and the remaining \$21,000 in 2027.
+- \$24,000; \$0
+  > This is the full inclusion method, which Bear did not choose, and the rule for advance rent. Under the deferral method, Bear includes only the amount recognized in its financial statements in the year of receipt.
+
+Under the deferral method of §451(c), the year-of-receipt inclusion is the amount recognized in the financial statements for that year, \$24,000 × 3/24 = \$3,000, and the entire remaining \$21,000 is included in the next tax year, although the books will recognize \$12,000 in 2027 and \$9,000 in 2028. The difference is temporary: taxable income exceeds book income by \$9,000 in 2027, which reverses in 2028, so Bear records a deferred tax asset at the end of 2027.
+
+</MultipleChoice>
 
 ---
 
@@ -182,6 +247,25 @@ Column (a) + Column (b) + Column (c) = Column (d).
 
 > **Example:** Kodiak Inc. records \$60,000 of depreciation expense on its income statement, and its tax depreciation is \$85,000. On the depreciation line of Schedule M-3, it reports \$60,000 in column (a), \$25,000 in column (b) as a temporary difference, \$0 in column (c), and \$85,000 in column (d).
 
+Expenses are entered in Part III as positive amounts, so a difference that makes the tax deduction **smaller** than the book expense is a negative amount in column (b) or (c). A nondeductible fine, for example, appears in column (a) and again, as a negative amount, in column (c), leaving \$0 in column (d).
+
+<MultipleChoice>
+
+Polar Co. files Schedule M-3 with its 2026 Form 1120. Under the allowance method, its income statement reports \$90,000 of bad debt expense for 2026. During the year, Polar wrote off \$70,000 of specific customer accounts as worthless. On the bad debt expense line of Schedule M-3, Part III, what amounts should Polar report in column (b) and column (d), respectively?
+
+- [o] (\$20,000); \$70,000
+  > The tax deduction is limited to the \$70,000 written off, so column (d) is \$70,000, and the \$20,000 by which it falls short of book expense is a temporary difference, a negative amount in column (b).
+- \$0; \$70,000
+  > This puts the \$20,000 difference in column (c) as permanent. The excess allowance becomes deductible when the accounts are written off, so the difference reverses and belongs in column (b).
+- \$0; \$90,000
+  > This deducts the book expense. For tax, a bad debt is deductible only when a specific account is written off, so the allowance method's estimate is not deductible.
+- \$20,000; \$110,000
+  > This gets the direction backward. The tax deduction is smaller than the book expense, so the difference reduces the amount in column (d).
+
+Column (a) holds the book expense of \$90,000, and column (d) the tax deduction, which under the direct write-off method is the \$70,000 written off. The \$20,000 difference is temporary, because the rest of the allowance becomes deductible when those accounts are written off, so it goes in column (b) as a negative amount: \$90,000 - \$20,000 + \$0 = \$70,000. A corporation filing Schedule M-1 would add the same \$20,000 back to book income.
+
+</MultipleChoice>
+
 ---
 
 ## Reviewing a Trial Balance for Book-Tax Differences {/* #reviewing-a-trial-balance-for-book-tax-differences */}
@@ -234,6 +318,33 @@ Book warranty expense is the change in the liability plus the claims paid: \$45,
 5. **Installment sales** create a temporary difference: the books recognize the full gain at once, while the return recognizes it as cash is collected.
 
 > **Example:** Honey Security's Schedule M-1 starts with after-tax book income of \$200,000. A preparer who forgets to add back the \$50,000 of federal income tax expense understates taxable income by \$50,000.
+
+<MultipleChoice>
+
+Grizzly Inc., a calendar-year C corporation, reports income before federal income tax of \$500,000 on its 2026 income statement. Its federal income tax expense is \$98,000, so net income is \$402,000. Its books also include the following:
+
+| Item | Amount |
+|---|---:|
+| Interest on municipal bonds | \$20,000 |
+| Premiums on life insurance on its officers, with Grizzly as beneficiary | 6,000 |
+| Gain on an installment sale of land held as an investment (\$10,000 is reported for tax in 2026) | 50,000 |
+| Fine paid to a government agency | 4,000 |
+| State income tax expense | 30,000 |
+
+What is Grizzly's 2026 taxable income?
+
+- \$352,000
+  > This starts from net income after the \$98,000 of federal income tax and does not add the tax back. Starting from after-tax income, the federal tax expense must be added back.
+- [o] \$450,000
+  > Starting from pretax income of \$500,000: subtract \$20,000 of tax-exempt interest and the \$40,000 of deferred installment gain, and add back the \$6,000 of premiums and the \$4,000 fine.
+- \$490,000
+  > This taxes the full \$50,000 gain in 2026. Under the installment method, only the \$10,000 attributable to payments received is taxed this year, so \$40,000 is subtracted.
+- \$548,000
+  > This adds federal income tax expense back to income that is already before tax. The starting point here is pretax income, so there is no tax expense to add back.
+
+Check the starting point first. Grizzly's \$500,000 is before federal income tax, so no add-back is needed for the tax. Then adjust for the differences: \$500,000 - \$20,000 (tax-exempt interest) + \$6,000 (officer life insurance premiums) - \$40,000 (installment gain deferred) + \$4,000 (fine) = \$450,000. State income tax is deductible for both book and tax, so it needs no adjustment. The installment sale is a temporary difference that creates a deferred tax liability; the other three items are permanent.
+
+</MultipleChoice>
 
 ---
 
