@@ -35,6 +35,23 @@ An S corporation may have voting and nonvoting common stock, because the economi
 
 :::
 
+<MultipleChoice>
+
+Bear Co. has been an S corporation since it was formed. It has 40 shareholders, all individuals who are U.S. citizens. Which of the following events would terminate its S election?
+
+- [o] Selling 5% of its stock to a nonresident alien
+  > A nonresident alien is not an eligible shareholder. The election ends on the date of the sale, and a C corporation year begins that day.
+- Issuing nonvoting common stock to a key employee
+  > Shares that differ only in voting rights are one class of stock, so nonvoting common stock does not create a second class.
+- Earning passive income of 40% of gross receipts for 3 years
+  > The passive income test can end the election only for a corporation with accumulated E&P from C corporation years. Bear has always been an S corporation, so it has none.
+- Admitting a §501(c)(3) public charity as a shareholder
+  > A §501(c)(3) organization is an eligible shareholder, and adding one brings Bear to only 41 shareholders.
+
+An S corporation must have only eligible shareholders (U.S. citizen or resident individuals, estates, certain trusts, and certain exempt organizations, including §501(c)(3) charities), no more than 100 shareholders, and one class of stock. A sale to a nonresident alien breaks the first rule, so the election terminates on the date of the sale. Voting differences are allowed, and the excess passive income test applies only to former C corporations with accumulated E&P.
+
+</MultipleChoice>
+
 ---
 
 ## Election process {/* #election-process */}
@@ -82,6 +99,23 @@ If an S corporation has **accumulated earnings and profits (E&P)** from years wh
 ### Short years and the 5-year wait {/* #short-years-and-the-5-year-wait */}
 
 When an election ends mid-year, the year's income is split between the short S year and the short C year either **pro rata by day** (the default) or by an **actual closing of the books**, which requires the consent of every affected shareholder. After a termination or revocation, the corporation generally **cannot re-elect** S status for **five tax years** without IRS consent. The IRS can waive a termination that was inadvertent and promptly corrected.
+
+<MultipleChoice>
+
+Bear Co. has been a calendar-year S corporation since 2020. On March 10, 2027, shareholders holding 60% of its outstanding shares file a revocation of the S election. The revocation names July 1, 2027, as its effective date. On what date does Bear Co. become a C corporation?
+
+- January 1, 2027
+  > This applies the rule for a revocation filed by the 15th day of the 3rd month that names no date. When the revocation names a future date, that date controls.
+- March 10, 2027
+  > This treats the filing like a disqualifying event, such as a sale to an ineligible shareholder, which ends the election on the day it happens. A revocation takes effect under its own timing rules.
+- [o] July 1, 2027
+  > A revocation that names a specific future date takes effect on that date. Bear files a short S corporation return for January 1 to June 30 and a short C corporation return for the rest of 2027.
+- January 1, 2028
+  > This applies the rule for a revocation filed after the 15th day of the 3rd month that names no date. This revocation was filed on time and names a date.
+
+A revocation requires the consent of shareholders holding more than 50% of the shares, which the 60% group meets. With no date named, a revocation filed by March 15 would take effect on January 1, 2027, and one filed later on January 1, 2028. Here the revocation names July 1, 2027, so the election ends then. Bear's 2027 income is split between the short S year and the short C year, and Bear generally cannot elect S status again for five tax years.
+
+</MultipleChoice>
 
 ---
 
@@ -157,6 +191,23 @@ AAA starts at zero on the first day of the S election and is adjusted each year 
 
 An S corporation with **no** accumulated E&P (one that has always been an S corporation, for example) skips the AAA layers: distributions are tax free up to stock basis, and any excess is capital gain.
 
+<MultipleChoice>
+
+Polar Co. converted from a C corporation to an S corporation several years ago. On January 1, 2026, it has AAA of \$30,000 and accumulated E&P of \$25,000 from its C corporation years. For 2026 it reports \$50,000 of ordinary business income and \$6,000 of tax-exempt interest. On December 31, 2026, it distributes \$100,000 to its sole shareholder, Sarah, whose stock basis on January 1, 2026, was \$40,000. What amount of the distribution is dividend income to Sarah?
+
+- \$0
+  > This ignores the accumulated E&P and treats the distribution as tax free up to basis, the rule for an S corporation with no C corporation E&P. Polar has E&P, so the part beyond AAA is a dividend.
+- \$14,000
+  > This counts the \$6,000 of tax-exempt interest in AAA. Tax-exempt income increases stock basis but not AAA.
+- [o] \$20,000
+  > AAA before the distribution is \$30,000 + \$50,000 = \$80,000. The first \$80,000 is tax free, and the next \$20,000 comes from accumulated E&P and is a dividend.
+- \$25,000
+  > This uses only the \$30,000 of AAA at the start of the year. AAA is increased by the year's income before the year-end distribution is applied to it.
+
+AAA at year end, before the distribution, is \$30,000 + \$50,000 = \$80,000 (the tax-exempt interest is left out). Sarah's stock basis before the distribution is \$40,000 + \$50,000 + \$6,000 = \$96,000. The first \$80,000 comes from AAA: tax free, and it reduces her basis to \$16,000. The remaining \$20,000 comes from accumulated E&P and is a dividend that does not reduce basis. Nothing is left over for the return-of-capital or capital gain layers.
+
+</MultipleChoice>
+
 ---
 
 ## Shareholder basis {/* #shareholder-basis */}
@@ -209,6 +260,23 @@ This is one of the most tested distinctions in REG. A **partner's** share of par
 A shareholder can deduct passed-through losses only up to **stock basis plus debt basis**. Losses first reduce stock basis to zero and then reduce debt basis. Any excess is **suspended** and carries forward indefinitely, to be used when basis is restored. When debt basis has been reduced, later net income restores **debt basis first**, before it increases stock basis.
 
 > **Example:** Marcus owns 100% of Cub Entertainment, an S corporation. His stock basis is \$10,000, and he has lent the corporation \$15,000, so his debt basis is \$15,000. Cub Entertainment passes through a \$35,000 ordinary loss. Marcus deducts **\$25,000** (his total basis), stock and debt basis both fall to zero, and the remaining **\$10,000** is suspended.
+
+<MultipleChoice>
+
+Derek owns 100% of Kodiak Corp., an S corporation. At January 1, 2026, his stock basis is \$20,000, and he has lent Kodiak \$8,000 under a written note. He has also personally guaranteed a \$5,000 bank loan to Kodiak. For 2026, Kodiak reports a \$30,000 ordinary loss, \$4,000 of tax-exempt interest, and \$1,000 of nondeductible penalties, and it distributes \$10,000 to Derek. Before the at-risk and passive activity limits, what amount of the ordinary loss may Derek deduct for 2026?
+
+- \$13,000
+  > This is Derek's stock basis after the income, distribution, and nondeductible items. It leaves out his \$8,000 of debt basis from the loan he made directly to Kodiak.
+- [o] \$21,000
+  > Stock basis is \$20,000 + \$4,000 - \$10,000 - \$1,000 = \$13,000, and debt basis is \$8,000. The loss is deductible up to \$21,000, and \$9,000 is suspended.
+- \$26,000
+  > This counts the \$5,000 bank loan Derek guaranteed. A guarantee does not give an S corporation shareholder debt basis; only a loan he makes directly to the corporation does.
+- \$30,000
+  > This applies the loss before the distribution. Stock basis is reduced by distributions before losses, so the \$10,000 distribution uses up basis that would otherwise absorb the loss.
+
+Stock basis is adjusted in order: increase for the \$4,000 of tax-exempt interest (\$24,000), decrease for the \$10,000 distribution (\$14,000), decrease for the \$1,000 of nondeductible penalties (\$13,000), and then the loss. The loss uses the \$13,000 of stock basis and then the \$8,000 of debt basis from Derek's direct loan, so he deducts \$21,000. The other \$9,000 is suspended and carries forward indefinitely. The guaranteed bank loan adds nothing.
+
+</MultipleChoice>
 
 ### Repayment of a shareholder loan with reduced basis {/* #repayment-of-a-shareholder-loan-with-reduced-basis */}
 

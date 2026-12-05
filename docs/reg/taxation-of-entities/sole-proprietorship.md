@@ -56,6 +56,33 @@ Starting in 2026, meals an employer provides for its own convenience or through 
 
 > **Example:** Jamie operates Bear Co. as a sole proprietorship and spends \$2,400 on business lunches with clients during the year. She deducts \$1,200 (50% × \$2,400) on Schedule C. The other \$1,200 is nondeductible.
 
+<MultipleChoice>
+
+Jamie operates Bear Co. as a sole proprietorship. In 2026 she pays the following, each with a clear business purpose, properly documented, and not lavish:
+
+| Item | Amount |
+|---|---:|
+| Meals with clients, with Jamie present | \$3,000 |
+| Meals while traveling away from home on business | 1,200 |
+| Holiday party for all employees | 2,500 |
+| Tickets to basketball games for clients | 800 |
+| Lunches provided to employees on the premises for Bear Co.'s convenience | 1,000 |
+
+What total amount may Jamie deduct for these items on Schedule C?
+
+- [o] \$4,600
+  > Half of the client meals (\$1,500) and travel meals (\$600), plus the full \$2,500 for the holiday party. The tickets are entertainment and the on-premises lunches are disallowed from 2026, so both are \$0.
+- \$5,000
+  > This deducts half of the basketball tickets as if they were meals. Entertainment is not deductible at all, even with a business purpose.
+- \$5,100
+  > This deducts half of the on-premises lunches, the rule through 2025. Starting in 2026, meals an employer provides on its premises for its own convenience are not deductible.
+- \$7,700
+  > This deducts every meal in full and excludes only the tickets. Client and travel meals are 50% deductible, and the on-premises lunches are not deductible at all.
+
+Client meals and meals while traveling are 50% deductible: \$1,500 + \$600 = \$2,100. A holiday party for all employees is fully deductible: \$2,500. Entertainment, such as sports tickets for clients, is never deductible, and from 2026 meals provided on the premises for the employer's convenience are not deductible either (§274(o)). The deduction is \$2,100 + \$2,500 = \$4,600.
+
+</MultipleChoice>
+
 ---
 
 ## Bad debts {/* #bad-debts */}
@@ -111,7 +138,7 @@ Net earnings from the business are subject to **self-employment (SE) tax** in ad
 3. Apply **12.4%** Social Security (up to the indexed wage base) and **2.9%** Medicare (no cap).
 4. If combined wages and SE income exceed \$200,000 (\$250,000 MFJ), the owner also owes the **0.9%** additional Medicare tax.
 
-The owner deducts **half** of the SE tax as an adjustment to income on Schedule 1, not on Schedule C.
+The owner deducts **half** of the SE tax as an adjustment to income on Schedule 1, not on Schedule C. Adjustments to income, such as that deduction and the self-employed health insurance deduction, do not reduce net earnings from self-employment, which start from Schedule C net profit.
 
 > **Example:** Marcus operates Salmon Entertainment as a sole proprietorship and has \$120,000 of net profit. His SE earnings are \$120,000 × 92.35% = \$110,820, and his SE tax is \$110,820 × 15.3% = **\$16,955**. He deducts half, \$8,478, as an adjustment to income. See [Other Individual Taxes](../taxation-of-individuals/other-individual-taxes.md) for the full SE tax rules.
 
@@ -120,6 +147,23 @@ The owner deducts **half** of the SE tax as an adjustment to income on Schedule 
 Self-employment tax is one of the biggest differences between a sole proprietorship and an S corporation. An S corporation owner who works in the business pays payroll taxes only on reasonable **wages**, not on the rest of the profit. A sole proprietor pays SE tax on **all** net earnings.
 
 :::
+
+<MultipleChoice>
+
+Marcus operates Salmon Entertainment as a sole proprietorship. His 2026 Schedule C shows net profit of \$80,000. He also paid \$6,000 of health insurance premiums for himself, which he deducts as an adjustment to income, and he had no wages. The Social Security wage base for 2026 is \$184,500. What amount may Marcus deduct as an adjustment to income for one-half of his self-employment tax?
+
+- \$5,228
+  > This reduces net profit by the \$6,000 of health insurance before computing SE tax. The self-employed health insurance deduction is an adjustment to income and does not reduce net earnings from self-employment.
+- [o] \$5,652
+  > Net earnings are \$80,000 × 92.35% = \$73,880, SE tax is \$73,880 × 15.3% = \$11,304, and half of that is \$5,652.
+- \$6,120
+  > This applies 15.3% to the full \$80,000 and halves it. SE tax is computed on 92.35% of net profit, which stands in for the employer's deduction for its half of FICA.
+- \$11,304
+  > This is the whole SE tax. Only half of it is deductible as an adjustment to income.
+
+Net earnings from self-employment are 92.35% of Schedule C net profit: \$80,000 × 92.35% = \$73,880. That is below the \$184,500 wage base, so the full 15.3% applies: \$73,880 × 15.3% = \$11,304 of SE tax. Marcus deducts half, \$5,652, on Schedule 1. The health insurance premiums are a separate adjustment and do not change the SE tax computation.
+
+</MultipleChoice>
 
 ---
 

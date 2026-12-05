@@ -35,6 +35,23 @@ After an LLC changes its classification by election, it generally cannot change 
 
 > **Example:** Cub Entertainment LLC has two members and makes no election, so it files Form 1065 as a partnership. After a few profitable years, it files Form 2553 to be taxed as an S corporation. From then on it files Form 1120-S, and a member who works in the business must be paid reasonable W-2 compensation.
 
+<MultipleChoice>
+
+Grizzly Design LLC is a domestic LLC with one member, an individual who is a U.S. citizen. It has never filed Form 8832. Early in the current year, it filed a timely Form 2553, and it meets every S corporation requirement. Which return should Grizzly Design file for the current year?
+
+- Schedule C of the member's Form 1040
+  > A single-member LLC is disregarded and reported on its owner's return only by default. The valid Form 2553 overrides the default.
+- Form 1065
+  > Form 1065 is the default return for an LLC with two or more members. Grizzly Design has one member and has elected S status.
+- Form 1120
+  > An LLC files Form 1120 when it elects to be taxed as a C corporation. Filing Form 2553 is treated as electing corporate classification and S status together, so the LLC is an S corporation, not a C corporation.
+- [o] Form 1120-S
+  > An eligible LLC that files a timely Form 2553 is taxed as an S corporation. It needs no separate Form 8832, because the S election is treated as also electing corporate classification.
+
+By default, a single-member LLC is a disregarded entity reported on its owner's return. An LLC can change that by election: Form 8832 to be taxed as a C corporation, or Form 2553 to be taxed as an S corporation, which is treated as electing corporate classification at the same time. Grizzly Design filed a timely Form 2553 and meets the S corporation requirements, so it files Form 1120-S, and its member reports the K-1 items on his or her own return.
+
+</MultipleChoice>
+
 ## Why LLCs are popular {/* #why-llcs-are-popular */}
 
 LLCs combine **limited liability**, which a partnership's general partners lack, with **tax flexibility**: the default pass-through treatment of a partnership or sole proprietorship, plus the option to elect corporate or S corporation status later. That combination makes LLCs common for closely held businesses, real estate ventures, and professional practices.

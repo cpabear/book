@@ -61,6 +61,23 @@ $$
 
 > **Example:** Panda Industries has \$500,000 of business interest expense, \$20,000 of business interest income, and ATI of \$1,200,000, computed before \$300,000 of depreciation. The limit is \$20,000 + (30% × \$1,200,000) = **\$380,000**, and the remaining \$120,000 carries forward. Because ATI is computed before depreciation, the \$300,000 of depreciation does not reduce the limit.
 
+<MultipleChoice>
+
+Grizzly Inc., a calendar-year C corporation, has average annual gross receipts of \$90 million for the prior three years; the small business threshold for 2026 is \$32 million. In 2026, Grizzly has \$400,000 of business interest expense. Before deducting any business interest expense, its taxable income is \$710,000, which includes \$10,000 of business interest income and is after \$300,000 of depreciation. Grizzly has no NOL or disallowed interest carryforward. What amount of business interest expense may Grizzly deduct for 2026?
+
+- \$220,000
+  > This computes ATI without adding back depreciation (30% × \$700,000), the rule for 2022 through 2024. For tax years beginning after 2024, ATI is again computed before depreciation, amortization, and depletion.
+- [o] \$310,000
+  > ATI is \$710,000 - \$10,000 + \$300,000 = \$1,000,000. The limit is the \$10,000 of business interest income plus 30% × \$1,000,000, or \$310,000.
+- \$313,000
+  > This leaves the \$10,000 of business interest income in ATI and then adds it again to the limit. ATI excludes business interest income, which enters the limit only once.
+- \$400,000
+  > This deducts all the interest. The small business exemption applies only when average gross receipts are at or below the threshold, and Grizzly's \$90 million is well above it.
+
+Grizzly is not a small business, so §163(j) applies. ATI is taxable income computed without business interest expense or income and before depreciation: \$710,000 - \$10,000 + \$300,000 = \$1,000,000. The deduction is limited to business interest income plus 30% of ATI: \$10,000 + \$300,000 = \$310,000. The other \$90,000 carries forward indefinitely.
+
+</MultipleChoice>
+
 ### Charitable contributions {/* #charitable-contributions */}
 
 A corporation may deduct charitable contributions up to **10%** of its taxable income computed **before** the charitable deduction, the dividends-received deduction, and any NOL or capital loss carryback. Beginning in 2026, the One Big Beautiful Bill Act (OBBBA, P.L. 119-21) adds a **1% floor**: contributions are deductible only to the extent they exceed 1% of that same taxable income.
@@ -74,6 +91,23 @@ A corporation may deduct charitable contributions up to **10%** of its taxable i
 | Accrual-method timing | A contribution authorized by the board during the year may be deducted that year if it is paid by the **15th day of the 4th month** after year end |
 
 > **Example:** In 2026, Kodiak Inc. has modified taxable income of \$800,000 and gives \$50,000 to charity. The floor is 1% × \$800,000 = \$8,000, and the cap is 10% × \$800,000 = \$80,000. Kodiak deducts \$50,000 - \$8,000 = **\$42,000**. Because its contributions did not exceed the cap, the \$8,000 below the floor does not carry forward; it is a permanent book-tax difference.
+
+<MultipleChoice>
+
+Polar Co., an accrual-method, calendar-year C corporation, has 2026 taxable income of \$600,000 before the charitable deduction. It received no dividends and has no NOL or capital loss carryback. During 2026 it paid \$35,000 of cash to public charities. On December 20, 2026, its board authorized a further \$10,000 gift to a university, which Polar paid on May 3, 2027. What amount may Polar deduct as charitable contributions for 2026?
+
+- [o] \$29,000
+  > Only the \$35,000 paid in 2026 counts, and it is deductible above the 1% floor: \$35,000 - (1% × \$600,000) = \$29,000, well under the \$60,000 cap.
+- \$32,000
+  > This subtracts a 0.5% floor (\$3,000), the floor for individuals who itemize. A corporation's floor is 1% of its modified taxable income.
+- \$35,000
+  > This ignores the 1% floor that applies to corporations starting in 2026. Contributions are deductible only to the extent they exceed 1% of modified taxable income.
+- \$39,000
+  > This includes the \$10,000 gift the board authorized in December. An accrual-method corporation may deduct it in 2026 only if it is paid by April 15, 2027, the 15th day of the 4th month after year end; Polar paid it in May.
+
+Count only the contributions deductible in 2026: the \$35,000 paid during the year. The \$10,000 authorized in December was paid after April 15, 2027, so it is a 2027 contribution. The floor is 1% × \$600,000 = \$6,000 and the cap is 10% × \$600,000 = \$60,000, so Polar deducts \$35,000 - \$6,000 = \$29,000. Because its contributions did not exceed the cap, the \$6,000 below the floor does not carry forward.
+
+</MultipleChoice>
 
 ### Capital gains and losses {/* #capital-gains-and-losses */}
 
@@ -113,6 +147,23 @@ A corporation that receives dividends from a domestic corporation may deduct par
 >
 > If Polar Co.'s taxable income before the DRD were only \$80,000, the limit would be 65% × \$80,000 = \$52,000. A full \$65,000 DRD would still leave \$15,000 of taxable income, so the limit applies and the DRD is **\$52,000**. If its taxable income before the DRD were \$60,000 instead, a full \$65,000 DRD would create a \$5,000 NOL. The limit then does not apply, and Polar Co. deducts the full **\$65,000**.
 
+<MultipleChoice>
+
+In 2026, Bear Co. has gross profit of \$500,000 and operating expenses of \$520,000. It also receives \$200,000 of dividends from Grizzly Inc., a domestic corporation in which Bear owns 40% of the stock, and it pays \$30,000 of dividends to its own shareholders. Bear has no charitable contributions and no NOL carryforward. What is Bear's dividends-received deduction for 2026?
+
+- \$90,000
+  > This uses the 50% rate. Bear owns 40% of Grizzly, which falls in the 20%-to-less-than-80% range, so the rate is 65%.
+- \$97,500
+  > This deducts the \$30,000 of dividends Bear paid, giving a \$150,000 base for the limit. Dividends paid are distributions of earnings, not deductions.
+- [o] \$117,000
+  > The tentative DRD is 65% × \$200,000 = \$130,000. Taxable income before the DRD is \$180,000, so the limit is 65% × \$180,000 = \$117,000, and a full DRD would not create an NOL.
+- \$130,000
+  > This ignores the taxable income limit. The full DRD would leave \$50,000 of taxable income rather than an NOL, so the limit applies even though Bear's operations lost money.
+
+Taxable income before the DRD is \$500,000 - \$520,000 + \$200,000 = \$180,000. Because Bear owns 40% of Grizzly, the DRD is 65%: \$130,000 tentatively. The limit is 65% of taxable income before the DRD, \$117,000. Taking the full \$130,000 would still leave \$50,000 of taxable income, so the NOL exception does not apply, and the DRD is the lesser amount, \$117,000. Bear's taxable income is \$63,000.
+
+</MultipleChoice>
+
 ### Organizational and start-up costs {/* #organizational-and-start-up-costs */}
 
 A corporation may deduct up to **\$5,000** of organizational expenditures and, separately, up to **\$5,000** of start-up costs in the year it begins business. Each \$5,000 is reduced by the amount by which that category exceeds \$50,000, and the rest is amortized over **180 months**. The full rules are in [Determination of Basis](../property-transactions/determination-of-basis.md#organizational-and-start-up-costs). Costs of issuing stock, such as underwriting commissions, are neither: they reduce paid-in capital and are never deductible.
@@ -140,6 +191,23 @@ For tax years beginning after 2024, a corporation may again deduct **domestic** 
 The 80% limit means a corporation using post-2017 NOLs still pays some tax in a profitable year. OBBBA did not change the NOL rules.
 
 A corporation's current-year NOL is its negative taxable income, with three points to keep in mind. The DRD is allowed in full, because its taxable income limit does not apply when the DRD creates or increases an NOL. A net capital loss never offsets ordinary income, so it does not add to the NOL; it carries back and forward under the capital loss rules. Charitable contributions cannot create an NOL either: the cap is 10% of taxable income before the charitable deduction and the DRD, so if that amount is zero or negative, nothing is deductible and the contributions carry forward.
+
+<MultipleChoice>
+
+Kodiak Inc., a calendar-year C corporation, has a \$250,000 NOL carryforward from 2024. In 2026, its taxable income from operations, before any NOL deduction, is \$200,000. It also sells stock it held as an investment at a \$15,000 loss, its only capital transaction for the year. What is Kodiak's 2026 taxable income?
+
+- \$0
+  > This deducts the NOL without limit, the rule for NOLs that arose before 2018. An NOL from 2024 may offset only 80% of taxable income.
+- \$37,000
+  > This deducts the \$15,000 capital loss from ordinary income first. A corporation's capital losses offset only capital gains, so the loss carries back 3 years and forward 5 instead.
+- \$39,400
+  > This deducts \$3,000 of the capital loss, the allowance an individual gets. A corporation has no such allowance.
+- [o] \$40,000
+  > The capital loss is not deductible, so taxable income before the NOL deduction is \$200,000. The NOL deduction is 80% of that, \$160,000, leaving \$40,000.
+
+A corporation's net capital loss cannot offset ordinary income, so taxable income before the NOL deduction stays at \$200,000, and the \$15,000 loss carries back 3 years (and then forward 5) against capital gains. An NOL that arose after 2017 may offset only 80% of taxable income: 80% × \$200,000 = \$160,000. Taxable income is \$40,000, and the remaining \$90,000 of the NOL carries forward indefinitely.
+
+</MultipleChoice>
 
 ### Putting it together {/* #putting-it-together */}
 

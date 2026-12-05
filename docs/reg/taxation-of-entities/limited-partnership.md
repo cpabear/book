@@ -39,6 +39,23 @@ A limited partner's distributive share of ordinary business income is generally 
 
 The exception is for a partner who is a limited partner in substance, not just in name. The Tax Court and the Fifth Circuit have both held that a partner with state-law limited liability who plays a significant role in running the business is not a "limited partner" for this purpose, so that partner's distributive share can be self-employment income. On the exam, treat a limited partner as a passive investor unless the facts say otherwise.
 
+<MultipleChoice>
+
+Pat is a limited partner in Kodiak Partners LP and takes no part in managing it. Pat's 2026 Schedule K-1 shows a \$30,000 share of ordinary business income, a \$10,000 guaranteed payment for consulting services Pat actually performed for the partnership, and a \$4,000 share of long-term capital gain. What amount, if any, of Pat's income from Kodiak Partners is self-employment income?
+
+- \$0
+  > A limited partner's distributive share is excluded from self-employment income, but guaranteed payments for services actually performed are not. The \$10,000 is self-employment income.
+- [o] \$10,000
+  > Only the guaranteed payment for services counts. Pat's distributive share of ordinary income is excluded because Pat is a limited partner, and capital gains are never self-employment income.
+- \$40,000
+  > This treats Pat like a general partner, whose distributive share of ordinary business income is self-employment income. Section 1402(a)(13) excludes a limited partner's distributive share.
+- \$44,000
+  > This also counts the capital gain. Capital gains are excluded from self-employment income for every partner, general or limited.
+
+Under §1402(a)(13), a limited partner's distributive share of partnership income is not self-employment income, but guaranteed payments for services actually rendered are. Pat's self-employment income is the \$10,000 guaranteed payment. The \$30,000 share of ordinary income is excluded because Pat is a limited partner in substance as well as in name, and the \$4,000 capital gain is excluded for any partner.
+
+</MultipleChoice>
+
 ## Distributions {/* #distributions */}
 
 Current and liquidating distributions follow the general partnership rules: no gain unless cash (including a deemed distribution from a drop in the partner's share of liabilities) exceeds outside basis, and basis shifts from the partnership interest to the property distributed.

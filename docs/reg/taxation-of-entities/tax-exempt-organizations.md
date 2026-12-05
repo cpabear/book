@@ -57,6 +57,23 @@ Donors to a private nonoperating foundation face **lower deduction limits**: gen
 
 > **Example:** Marcus gives \$500,000 of cash to the Bear Family Foundation, a private foundation he created to make grants to local schools, in a year when his AGI is \$1,000,000. Under the AGI limits alone, his deduction is limited to 30% of AGI, or \$300,000, and the \$200,000 excess carries forward 5 years. Had he given the same cash to Ursa University, a public charity, the 60% limit (\$600,000) would have let him deduct all \$500,000 that year. Starting in 2026, each result is also reduced by the floor on itemized charitable deductions, 0.5% of AGI or \$5,000 here: Marcus would deduct \$295,000 and carry forward \$205,000 from the foundation gift (the floor amount carries forward because the 30% limit was exceeded), or deduct \$495,000 from the university gift and lose the \$5,000. See [Adjustments and Deductions](../taxation-of-individuals/adjustments-and-deductions.md#charitable-contributions).
 
+<MultipleChoice>
+
+Which of the following requirements applies to a private foundation but not to a public charity?
+
+- An annual information return filed with the IRS
+  > Both file one. Most public charities file Form 990, 990-EZ, or 990-N (churches are excused), and every private foundation files Form 990-PF.
+- A tax on its unrelated business taxable income
+  > Every exempt organization, public charity or private foundation, is subject to the tax on unrelated business taxable income and reports it on Form 990-T.
+- A ban on intervening in political campaigns
+  > The ban on campaign activity applies to every §501(c)(3) organization, so public charities are bound by it too.
+- [o] A minimum annual charitable distribution
+  > Section 4942 requires a private foundation to distribute about 5% of the value of its investment assets each year. Public charities have no payout requirement.
+
+Every §501(c)(3) organization must stay out of political campaigns, is taxed on unrelated business income, and, with few exceptions, files an annual return. Because a private foundation is controlled by a small group, the Code adds excise taxes that public charities do not face: the tax on net investment income, the self-dealing rules, the minimum distribution requirement, and the rules on excess business holdings, jeopardizing investments, and taxable expenditures.
+
+</MultipleChoice>
+
 ### Excise taxes on large organizations {/* #excise-taxes-on-large-organizations */}
 
 Two excise taxes changed under the One Big Beautiful Bill Act (OBBBA, P.L. 119-21) starting in 2026:
@@ -87,6 +104,23 @@ Contributions to §501(c)(4), (5), (6), and (7) organizations are generally **no
 :::
 
 > **Example:** Polar Co. pays \$15,000 of annual dues to the National Association of Widget Manufacturers, a §501(c)(6) business league. The dues are not a charitable contribution, but they are deductible as an **ordinary and necessary business expense**, except for any part the association spends on lobbying.
+
+<MultipleChoice>
+
+Grizzly Inc. pays \$20,000 of annual dues to a state manufacturers' association, a §501(c)(6) business league. The association tells its members that 25% of their dues pays for lobbying. Grizzly also contributes \$5,000 to a §527 political action committee that supports candidates for state office. What total amount may Grizzly deduct for these two payments?
+
+- \$0
+  > This treats both payments as nondeductible because neither recipient is a §501(c)(3) charity. That rule governs charitable contributions; dues to a business league can still be a business expense.
+- [o] \$15,000
+  > The dues are an ordinary and necessary business expense except for the 25% spent on lobbying: 75% × \$20,000 = \$15,000. The political contribution is not deductible.
+- \$20,000
+  > This deducts all of the dues. The part of business league dues that pays for lobbying is not deductible (§162(e)).
+- \$25,000
+  > This also deducts the contribution to the political action committee. Political contributions are never deductible, as a charitable contribution or as a business expense.
+
+Dues to a §501(c)(6) business league are not charitable contributions, but they are deductible as a business expense, except for the share the league spends on lobbying: \$20,000 - \$5,000 = \$15,000. A contribution to a §527 political organization is not deductible at all. Grizzly deducts \$15,000.
+
+</MultipleChoice>
 
 ---
 

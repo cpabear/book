@@ -43,6 +43,23 @@ The **dividends-received deduction** is also a permanent difference. Because it 
 
 > **Example:** Bear Co. reports \$500,000 of book income after taxes. Its books include \$10,000 of municipal bond interest and \$20,000 of federal income tax expense. On Schedule M-1, Bear Co. subtracts the \$10,000 of tax-exempt interest and adds back the \$20,000 of federal income tax, a net increase of \$10,000, for taxable income of \$510,000 (before any other adjustments).
 
+<MultipleChoice>
+
+Bear Co., a calendar-year C corporation, is preparing its 2026 Schedule M-1, which starts with net income per books. Which of the following is a permanent difference that Bear adds to net income per books?
+
+- [o] Interest on a loan used to buy tax-exempt municipal bonds
+  > Section 265 disallows interest on debt incurred to buy or carry tax-exempt bonds. The books deduct it and the return never will, so it is a permanent difference added back on Schedule M-1.
+- Accrued warranty expense in excess of warranty claims paid
+  > This is added back, but it is a temporary difference: the accrued amount becomes deductible when the claims are paid, so it reverses in a later year.
+- Life insurance proceeds received on the death of an officer
+  > The proceeds are a permanent difference, but they work in the other direction. They are income on the books and excluded from taxable income (§101), so Bear subtracts them.
+- State income tax expense accrued and paid during the year
+  > State income tax accrued and paid in the same year is deductible for federal purposes that year, just as the books expense it, so it creates no book-tax difference. Only federal income tax is added back.
+
+A permanent difference is an item the books count and the return never will, or the reverse. Interest on debt that carries tax-exempt bonds is expensed on the books but disallowed by §265, so Bear adds it back, and it never reverses. Warranty accruals are added back too, but they reverse when claims are paid. Life insurance proceeds are permanent but are subtracted. State income tax is deductible and creates no difference.
+
+</MultipleChoice>
+
 ---
 
 ## Temporary Differences {/* #temporary-differences */}
@@ -119,6 +136,35 @@ Schedule M-1 starts with net income per books **after** federal income tax, so f
 
 :::
 
+<MultipleChoice>
+
+Kodiak Inc., a calendar-year C corporation, reports the following for 2026:
+
+| Item | Amount |
+|---|---:|
+| Net income per books (after tax) | \$300,000 |
+| Federal income tax expense | 90,000 |
+| State income tax expense | 20,000 |
+| Tax-exempt interest income | 12,000 |
+| Business meals with customers | 16,000 |
+| Net capital loss (Kodiak had no capital gains) | 10,000 |
+| Excess of tax depreciation over book depreciation | 30,000 |
+
+Kodiak has no NOL carryforward and received no dividends. What is Kodiak's 2026 taxable income?
+
+- \$276,000
+  > This leaves out the \$90,000 of federal income tax expense. Net income per books is after that expense, and federal income tax is never deductible, so it must be added back.
+- \$358,000
+  > This treats the customer meals as fully deductible. Only 50% of business meals is deductible, so the other \$8,000 is added back.
+- \$363,000
+  > This deducts \$3,000 of the capital loss, the allowance an individual gets. A corporation's net capital loss cannot offset ordinary income at all, so the full \$10,000 is added back.
+- [o] \$366,000
+  > Book income of \$300,000, plus federal income tax of \$90,000, the nondeductible half of meals of \$8,000, and the \$10,000 capital loss, minus tax-exempt interest of \$12,000 and excess tax depreciation of \$30,000.
+
+Start with net income per books and add back what the books deducted but the return does not: federal income tax (\$90,000), half of the meals (\$8,000), and the net capital loss (\$10,000), which a corporation can use only against capital gains of other years. Then subtract what the books counted as income that is not taxable (the \$12,000 of tax-exempt interest) and the deduction the return takes beyond the books (the \$30,000 of extra tax depreciation): \$300,000 + \$108,000 - \$42,000 = \$366,000. State income tax needs no adjustment, because the books and the return both deduct it.
+
+</MultipleChoice>
+
 ---
 
 ## Schedule M-3 Format {/* #schedule-m-3-format */}
@@ -159,6 +205,23 @@ When you review an adjusted trial balance, certain accounts should prompt you to
 | Fines, penalties, political contributions, and lobbying | Not deductible | Permanent |
 
 > **Example:** Salmon Entertainment's allowance for doubtful accounts was \$40,000 at the start of the year and \$50,000 at year end, and it wrote off \$12,000 of specific accounts during the year. Book bad debt expense is \$50,000 - \$40,000 + \$12,000 = \$22,000. The tax deduction is only the \$12,000 written off. Salmon adds back \$10,000 on Schedule M-1, a **temporary** difference that reverses when the remaining accounts are written off.
+
+<MultipleChoice>
+
+While reviewing Grizzly Inc.'s 2026 adjusted trial balance, a preparer finds that the warranty liability was \$30,000 on January 1 and \$45,000 on December 31, and that Grizzly paid \$25,000 of warranty claims during the year. Grizzly's Schedule M-1 starts with net income per books. What adjustment should the preparer make on Schedule M-1 for warranties, and what kind of book-tax difference is it, respectively?
+
+- Add back \$15,000; permanent
+  > The amount is right, but the difference is temporary. The accrued costs not yet paid become deductible when Grizzly pays the claims, so the difference reverses.
+- [o] Add back \$15,000; temporary
+  > Book warranty expense is \$45,000 - \$30,000 + \$25,000 = \$40,000, and the return deducts only the \$25,000 paid. The \$15,000 excess is added back and reverses as claims are paid.
+- Add back \$40,000; temporary
+  > This adds back the entire book expense. The \$25,000 of claims paid during the year is deductible for tax, so only the excess of the accrual over the payments is added back.
+- Subtract \$15,000; temporary
+  > This gets the direction backward. When accruals exceed payments, the books deduct more than the return, so taxable income is higher than book income.
+
+Book warranty expense is the change in the liability plus the claims paid: \$45,000 - \$30,000 + \$25,000 = \$40,000. For tax, warranty costs are deductible only when paid, so Grizzly deducts \$25,000 and adds back the \$15,000 difference, which equals the growth in the liability. It is a temporary difference: it reverses when the remaining claims are paid, and it gives rise to a deferred tax asset on the books.
+
+</MultipleChoice>
 
 ---
 

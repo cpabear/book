@@ -21,6 +21,23 @@ Work every message the same way:
 
 The one thing a reviewer never does is make the message go away without fixing its cause: overriding a computed amount, plugging Schedule M-1 with an unexplained "other" item, or suppressing the message. A message that disappears because the return was forced to agree is still a wrong return.
 
+<MultipleChoice>
+
+A reviewer runs the checks on a draft 2026 Form 1120-S. One message reports that Schedule M-1, line 8, which the preparer built from the book-tax workpaper, is \$7,000 higher than Schedule K, line 18. Which response is most appropriate?
+
+- Add a \$7,000 "other" reconciling item to Schedule M-1
+  > A plug makes the schedules agree without explaining the difference, so whatever caused it stays in the return.
+- Override Schedule K, line 18, so that it equals Schedule M-1
+  > Overriding a computed amount hides the problem rather than fixing it. Line 18 is computed from the return's inputs, and one of those inputs is probably wrong.
+- [o] Trace the \$7,000 to the source data and correct its cause
+  > The size of the difference points to the error. Find the item that produced it, classify it correctly, fix the input, and rerun the checks.
+- Suppress the message, since Schedule M-1 is only a reconciliation
+  > The reconciliation is only a check, but the difference it found signals an error in the return itself, such as a nondeductible item deducted on page 1, which misstates what the shareholders report.
+
+A reconciliation message tells the reviewer where to look, not what the answer is. The reviewer reads the message, traces the \$7,000 to the trial balance or source documents, classifies the item, corrects the input, and reruns the checks. A difference of this kind often means a nondeductible item, such as a penalty, was deducted on page 1. Plugging, overriding, or suppressing makes the message go away but leaves a wrong return.
+
+</MultipleChoice>
+
 ## Classification reference {/* #classification-reference */}
 
 Ordinary business income is the net of items that every owner treats the same way. Anything that can affect owners differently is separately stated on Schedule K, and nondeductible expenses are reported so the owners can reduce basis. The line numbers below follow the current forms; the IRS renumbers lines from time to time, so on the exam, use the form excerpt you are given.
@@ -40,6 +57,23 @@ Ordinary business income is the net of items that every owner treats the same wa
 | Distributions to owners | Not deductible; reduce basis | Schedule K, line 16d | Schedule K, line 19a |
 
 Three rules need particular care in 2026. Business meals with clients remain **50%** deductible, entertainment is not deductible, and meals an employer provides on its premises for its own convenience are **not deductible at all** starting in 2026 (§274(o)), even though employees still exclude them from income. An S corporation or partnership takes **no charitable deduction** of its own, so the 10% cap and the new 1% floor that limit a [C corporation's](./c-corporation.md#charitable-contributions) deduction do not apply to it; each owner applies his or her own individual limits, including the 0.5%-of-AGI floor for itemizers described in [Adjustments and Deductions](../taxation-of-individuals/adjustments-and-deductions.md). And **§179** expense is separately stated because its dollar limit (\$2,560,000 for 2026, phased out above \$4,090,000) and business income limit apply again at the owner level, while **bonus depreciation** has no owner-level limit and stays in ordinary business income. See [Cost Recovery, Depreciation, and Amortization](../property-transactions/cost-recovery-depreciation-and-amortization.md) for both.
+
+<MultipleChoice>
+
+Kodiak Partners, a general partnership, is preparing its 2026 Form 1065. Which of the following items belongs in ordinary business income on page 1 rather than being separately stated on Schedule K?
+
+- Gain on sale of land used in the business for five years
+  > Land used in a business and held more than one year is §1231 property. The gain goes on Form 4797 and Schedule K, where each partner nets it with his or her own §1231 items.
+- Interest earned on the partnership's business savings account
+  > Interest is portfolio income, separately stated on Schedule K, even when it is earned on the business's own cash.
+- Section 179 expense on equipment placed in service this year
+  > Section 179 expense is separately stated because its dollar limit and business income limit apply again at the partner level.
+- [o] Bonus depreciation on equipment placed in service this year
+  > Bonus depreciation is a depreciation method applied at the partnership level with no partner-level limit, so it is deducted on page 1 with regular depreciation.
+
+An item is separately stated when it can affect partners differently: §1231 gains and losses, portfolio income such as interest, and §179 expense, which partners limit on their own returns. Bonus depreciation has no partner-level limit, so it stays in ordinary business income, which is why a diagnostic flagging it can be cleared with a note rather than a change.
+
+</MultipleChoice>
 
 ---
 
@@ -174,6 +208,32 @@ Line 18 is now \$220,000 + \$4,000 + \$18,000 - \$40,000 - \$12,000 = **\$190,00
 
 The accumulated adjustments account rises by \$78,000 under both the draft and the corrected return (\$178,000 of income less deductions and nondeductible expenses, minus \$100,000 of distributions), because nondeductible expenses reduce AAA just as deductions do. The corrections change the character of what each shareholder reports, not the total.
 
+<MultipleChoice>
+
+A reviewer is checking the draft 2026 Form 1120-S of Honey Security, an S corporation that has always been an S corporation. The draft shows ordinary business income of \$300,000. The reviewer finds four errors:
+
+| Item in the draft | Amount |
+|---|---:|
+| Cash charitable contributions deducted as other deductions | \$20,000 |
+| Long-term capital gain on investment stock included in other income | 15,000 |
+| Meals with customers deducted in full | 8,000 |
+| Cash distributions to shareholders deducted as salaries and wages | 50,000 |
+
+Every other item in the draft is correct. What is Honey Security's corrected ordinary business income?
+
+- \$309,000
+  > This leaves the \$50,000 of distributions deducted. A distribution is not compensation and is never deductible; it goes on Schedule K, line 16d.
+- \$339,000
+  > This leaves the \$20,000 of contributions on page 1. An S corporation takes no charitable deduction; contributions are separately stated so each shareholder applies his or her own limits.
+- \$355,000
+  > This leaves the customer meals deducted in full. Only half, \$4,000, is deductible; the other \$4,000 is a nondeductible expense on Schedule K, line 16c.
+- [o] \$359,000
+  > \$300,000 + \$20,000 contributions + \$4,000 nondeductible meals + \$50,000 distributions - \$15,000 capital gain.
+
+Each correction moves an item off page 1: add back the \$20,000 of contributions (separately stated), the nondeductible half of the meals (\$4,000), and the \$50,000 of distributions (not deductible), and remove the \$15,000 capital gain (separately stated). Corrected ordinary business income is \$300,000 + \$20,000 + \$4,000 + \$50,000 - \$15,000 = \$359,000.
+
+</MultipleChoice>
+
 ---
 
 ## Exercise 2: Grizzly Partners (Form 1065) {/* #exercise-2-grizzly-partners-form-1065 */}
@@ -291,6 +351,23 @@ The K-1s now follow the agreement: the guaranteed payment to Jamie alone, everyt
 
 Self-employment earnings for a general partner are his or her share of ordinary business income plus guaranteed payments for services, so Jamie's are \$133,500 + \$60,000 = **\$193,500**. The interest and the §1231 gain are left out. The Analysis of Net Income (Loss) is now \$267,000 + \$60,000 + \$2,000 + \$30,000 = **\$359,000**, which agrees with Schedule M-1. For the QBI deduction, remember that Jamie's guaranteed payment is not qualified business income.
 
+<MultipleChoice>
+
+After review, Kodiak Partners, a general partnership, reports 2026 ordinary business income of \$200,000, after deducting a \$40,000 guaranteed payment to Jordan for services. It also reports \$8,000 of interest income, a \$12,000 net §1231 gain, and \$10,000 of tax-exempt interest. Jordan, a general partner, has a 25% share of every item other than the guaranteed payment. What amount should Jordan's Schedule K-1 report as net earnings from self-employment?
+
+- \$50,000
+  > This is Jordan's 25% share of ordinary business income alone. A guaranteed payment for services is also self-employment income.
+- \$60,000
+  > This allocates the guaranteed payment by profit shares, 25% × (\$200,000 + \$40,000). The guaranteed payment belongs entirely to Jordan, the partner who earned it.
+- [o] \$90,000
+  > Jordan's 25% share of ordinary business income, \$50,000, plus his \$40,000 guaranteed payment for services.
+- \$95,000
+  > This adds Jordan's shares of the interest (\$2,000) and the §1231 gain (\$3,000). Interest and §1231 gains are not self-employment income.
+
+A general partner's net earnings from self-employment are his share of ordinary business income plus guaranteed payments for services: 25% × \$200,000 + \$40,000 = \$90,000. The guaranteed payment is reported in full to Jordan, not split by profit shares. Interest, §1231 gains, and tax-exempt interest are left out.
+
+</MultipleChoice>
+
 ---
 
 ## Review checklist {/* #review-checklist */}
@@ -308,3 +385,20 @@ Self-employment earnings for a general partner are his or her share of ordinary 
 For each flagged item, ask two questions: which line is it on, and which line should it be on? Then work out the effect. Moving an item between page 1 and Schedule K changes ordinary business income but not the total that Schedule M-1 reconciles to; turning a deduction into a nondeductible expense changes both. Use the size of any reconciliation difference as evidence, and break it into the errors that explain it. Finally, expect at least one message that is correct as reported, such as bonus depreciation in ordinary income or a guaranteed payment on both page 1 and Schedule K. The right response is an explanation, not a change.
 
 :::
+
+<MultipleChoice>
+
+Bear Co. is an S corporation. Its Schedule M-1, prepared from a book-tax workpaper that the reviewer has verified, shows \$6,000 more than Schedule K, line 18, of the draft Form 1120-S. Which of the following errors in the draft return explains the difference?
+
+- [o] A \$6,000 IRS penalty for late payroll deposits deducted on page 1
+  > A deducted penalty lowers ordinary business income and line 18, while the workpaper adds it back as nondeductible. Moving it to Schedule K, line 16c, raises line 18 by \$6,000.
+- A \$6,000 charitable contribution deducted on page 1
+  > Line 18 subtracts charitable contributions whether they sit on page 1 or on Schedule K, so moving them changes ordinary business income but not line 18.
+- A \$6,000 long-term capital gain reported as other income on page 1
+  > Line 18 includes both ordinary business income and capital gains, so the misclassification leaves line 18 unchanged.
+- \$6,000 of officer wages reported on line 8 instead of line 7
+  > Both lines are deductions on page 1, so the mistake changes neither ordinary business income nor line 18.
+
+Schedule K, line 18, adds up the income and deduction items on Schedule K, so moving an item between page 1 and Schedule K changes ordinary business income but not line 18. Only an error that turns a nondeductible expense into a deduction, or the reverse, changes line 18. A penalty is never deductible (§162(f)); deducting it lowers line 18 by \$6,000, while Schedule M-1 correctly adds it back.
+
+</MultipleChoice>

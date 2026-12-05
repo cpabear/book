@@ -38,6 +38,23 @@ The startup that receives venture money is usually a **C corporation**, very oft
 
 An S corporation is usually a poor fit for venture capital because it cannot have ineligible shareholders (such as the fund itself, if it is a partnership, or a corporate investor), more than 100 shareholders, or more than one class of stock. Venture deals almost always involve a partnership investor and preferred stock, so the election would terminate.
 
+<MultipleChoice>
+
+Cub Robotics Inc. is a calendar-year S corporation owned by its three founders, all U.S. citizens. On June 1, 2027, it sells convertible preferred stock to Kodiak Ventures LP, a venture capital fund organized as a limited partnership. What is the effect on Cub Robotics' S election?
+
+- [o] It ends on June 1, 2027, the date of the sale
+  > A partnership is not an eligible shareholder, and preferred stock is a second class of stock. Either one ends the election on the date of the sale.
+- It ends on January 1, 2028, the start of the next tax year
+  > A start-of-next-year date applies to a revocation filed after the 15th day of the 3rd month. Ceasing to be eligible ends the election on the date of the disqualifying event.
+- It continues, because preferred stock may be nonvoting
+  > Differences in voting rights alone are allowed, but preferred stock also has different rights to distributions and liquidation proceeds, which makes it a second class.
+- It continues, because the fund's partners are individuals
+  > A partnership cannot hold S corporation stock, whoever its partners are. The rules do not look through the fund to its investors.
+
+An S corporation may have only eligible shareholders and one class of stock. The sale to Kodiak Ventures breaks both rules: the fund is a partnership, and convertible preferred stock carries preferred rights to distributions and liquidation proceeds. The election ends on June 1, 2027, so Cub Robotics files a short S corporation return through May 31 and is a C corporation from June 1, which is the structure venture investors usually expect.
+
+</MultipleChoice>
+
 ### LLC limits {/* #llc-limits */}
 
 An LLC taxed as a partnership can work at an early stage, but it becomes less attractive once investors want preferred equity, standardized exit terms, or corporate-style stock options. Tax-exempt and foreign investors also generally avoid partnerships that run operating businesses, because the business income would flow through to them.

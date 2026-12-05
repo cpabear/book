@@ -30,6 +30,23 @@ P.L. 86-272 is a federal statute that limits a state's power to impose a **net i
 
 > **Example:** Bear Co. is based in Illinois and sends sales representatives into Indiana to solicit orders for the widgets it manufactures. Every order is approved in Illinois and shipped from Illinois. Under P.L. 86-272, Indiana cannot impose its income tax on Bear Co. If Bear Co. also began performing consulting services for Indiana customers, the protection would not cover that activity, and Indiana could tax Bear Co.
 
+<MultipleChoice>
+
+Bear Co. manufactures furniture in Illinois and owns no property in Indiana. Which of the following activities in Indiana would cause Bear Co. to lose the protection of P.L. 86-272 from Indiana's net income tax?
+
+- [o] Sending technicians to install and repair customers' furniture
+  > Installation and repair are services, not solicitation of orders for tangible personal property. Once Bear Co. does more than solicit, P.L. 86-272 no longer protects it.
+- Sending salespeople to solicit orders that are approved in Illinois
+  > Soliciting orders for tangible personal property, with the orders approved outside the state, is the core activity P.L. 86-272 protects.
+- Shipping orders from Illinois to customers by common carrier
+  > Filling orders by shipment from outside the state is part of the protected pattern: orders approved and filled from outside Indiana.
+- Advertising its furniture in Indiana newspapers and on radio
+  > Advertising is a way of soliciting orders, so it stays within the protection.
+
+P.L. 86-272 bars a state from imposing a net income tax on a company whose only in-state activity is soliciting orders for tangible personal property, with the orders approved and filled from outside the state. Salespeople, shipping by common carrier, and advertising all fit that pattern. Installing and repairing furniture is a service performed in the state, so it goes beyond solicitation, and Indiana may tax Bear Co.'s income if it otherwise has nexus.
+
+</MultipleChoice>
+
 ---
 
 ## Allocation vs. Apportionment {/* #allocation-vs-apportionment */}
@@ -107,6 +124,31 @@ On the exam, the steps are usually:
 3. **Remove nonbusiness income** to leave apportionable business income.
 4. **Apportion** the business income using the state's formula.
 5. **Add** nonbusiness income allocated to the state.
+
+<MultipleChoice>
+
+Grizzly Inc. is commercially domiciled in State A and also does business in State B. For the current year it has \$3,000,000 of apportionable business income, \$200,000 of nonbusiness rent from an office building it owns in State B, and \$50,000 of nonbusiness dividends. State B follows UDITPA's allocation rules and apportions business income with a three-factor formula that double-weights sales. Grizzly's factors are:
+
+| Factor | State B | Everywhere |
+|---|---:|---:|
+| Property | \$2,000,000 | \$10,000,000 |
+| Payroll | 600,000 | 6,000,000 |
+| Sales | 8,000,000 | 20,000,000 |
+
+What is Grizzly's State B taxable income?
+
+- \$825,000
+  > This is the apportioned business income alone. The rent from the State B building is nonbusiness income allocated entirely to State B, so it is added.
+- \$893,750
+  > This apportions all \$3,250,000 of income, including the rent and dividends. Nonbusiness income is allocated to one state, not apportioned.
+- \$900,000
+  > This weights the three factors equally, (20% + 10% + 40%) ÷ 3 = 23.33%. State B double-weights sales, so the sales ratio counts twice and the sum is divided by four.
+- [o] \$1,025,000
+  > The apportionment percentage is (20% + 10% + 40% + 40%) ÷ 4 = 27.5%, so State B gets \$825,000 of business income, plus the \$200,000 of rent from property located there.
+
+The ratios are 20% for property, 10% for payroll, and 40% for sales. With sales double-weighted, the apportionment percentage is (20% + 10% + 40% + 40%) ÷ 4 = 27.5%, and 27.5% × \$3,000,000 = \$825,000. Nonbusiness income is allocated: rent from real property goes to the state where the property sits (State B, \$200,000), and nonbusiness dividends go to the commercial domicile (State A). State B taxable income is \$825,000 + \$200,000 = \$1,025,000.
+
+</MultipleChoice>
 
 ---
 

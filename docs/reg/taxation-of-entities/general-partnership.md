@@ -32,11 +32,30 @@ A partner's **outside basis** (tax basis in the partnership interest) starts wit
 - Plus the partner's share of partnership liabilities
 - Minus any of the partner's own liabilities that the partnership assumes (the other partners' share of that debt is treated as a cash distribution to the contributing partner)
 
+> **Example:** Jordan contributes equipment with an adjusted basis of \$60,000 and a fair market value of \$90,000 to Grizzly Partners for a one-third interest. The equipment is subject to a \$30,000 loan that the partnership assumes, and the partnership has no other debt. Jordan's basis starts at the \$60,000 basis of the equipment, falls by the \$30,000 of debt he is relieved of, and rises by his one-third share of the partnership's new \$30,000 liability, \$10,000: \$60,000 - \$30,000 + \$10,000 = **\$40,000**. The net decrease in his debt, \$20,000, is a deemed cash distribution. Because it does not exceed his basis, he recognizes no gain; if it did, the excess would be gain.
+
 ### Inside basis {/* #inside-basis */}
 
 The partnership's **inside basis** in contributed property is the partner's **carryover basis**, and the partner's holding period carries over as well.
 
 These basis rules matter because outside basis decides how much loss a partner can deduct, whether a distribution is taxable, and the gain or loss when the partner sells the interest.
+
+<MultipleChoice>
+
+Sarah contributes land to Grizzly Partners, a general partnership, for a 25% interest in capital and profits. The land has an adjusted basis of \$30,000 and a fair market value of \$50,000, and it is subject to a \$20,000 mortgage that the partnership assumes. Grizzly Partners has no other liabilities, and Sarah's share of its liabilities is 25%. What is Sarah's basis in her partnership interest immediately after the contribution?
+
+- \$10,000
+  > This subtracts the whole \$20,000 mortgage but forgets to add back Sarah's 25% share of it, \$5,000, which she still bears as a partner.
+- [o] \$15,000
+  > Her \$30,000 basis in the land, minus the \$20,000 mortgage she is relieved of, plus her \$5,000 share of the partnership's new liability.
+- \$30,000
+  > This ignores the mortgage. When the partnership assumes it, Sarah is relieved of \$20,000 of debt and takes on a \$5,000 share, and the net \$15,000 decrease is a deemed distribution that reduces her basis.
+- \$35,000
+  > This starts from the land's \$50,000 fair market value. A contribution is tax free under §721, so Sarah's basis carries over from the land's \$30,000 adjusted basis.
+
+Outside basis starts with the adjusted basis of the property contributed, \$30,000. The partnership's assumption of the \$20,000 mortgage is treated as a distribution of cash to Sarah, and her 25% share of the partnership's liability, \$5,000, as a contribution of cash. Her basis is \$30,000 - \$20,000 + \$5,000 = \$15,000. The net deemed distribution of \$15,000 does not exceed her \$30,000 basis, so she recognizes no gain. The partnership's inside basis in the land is \$30,000.
+
+</MultipleChoice>
 
 ---
 
@@ -74,6 +93,37 @@ Form 1065 is due by the **15th day of the 3rd month** after the end of the partn
 > **Example:** Grizzly Partners, a general partnership with two equal partners, Jamie and Sarah, has \$600,000 of sales, \$250,000 of cost of goods sold, \$70,000 of employee wages, a \$60,000 guaranteed payment to Jamie for managing the business, \$20,000 of depreciation, \$30,000 of long-term capital gain, and \$10,000 of charitable contributions. Ordinary business income is \$600,000 - \$250,000 - \$70,000 - \$60,000 - \$20,000 = **\$200,000**. Each partner's K-1 shows \$100,000 of ordinary income, \$15,000 of long-term capital gain, and \$5,000 of charitable contributions, and Jamie's also shows the \$60,000 guaranteed payment. The contributions are separately stated because each partner's deduction depends on his or her own AGI.
 
 When you review a draft Form 1065, check that nothing with its own partner-level limit or rate (capital gains and losses, charitable contributions, portfolio income, §179 expense) has been netted into ordinary business income, that nondeductible items have not been deducted, and that guaranteed payments are both deducted on page 1 and reported on the receiving partner's K-1. Distributions to partners are never deducted. To practice finding these errors in a draft return and its diagnostic messages, see the [Review Exercise: Forms 1120-S and 1065](./reviewing-forms-1120-s-and-1065.md).
+
+<MultipleChoice>
+
+Polar Partners, a calendar-year general partnership, reports the following for 2026:
+
+| Item | Amount |
+|---|---:|
+| Service revenue | \$500,000 |
+| Employee wages | 180,000 |
+| Guaranteed payment to Sarah for managing the business | 50,000 |
+| Rent | 40,000 |
+| Regular MACRS depreciation | 30,000 |
+| Section 179 expense on new equipment | 20,000 |
+| Interest income on a business savings account | 3,000 |
+| Charitable contributions | 6,000 |
+| Cash distributions to partners | 60,000 |
+
+What amount should Polar Partners report as ordinary business income on its 2026 Form 1065?
+
+- \$140,000
+  > This deducts the \$60,000 of distributions. A distribution is a withdrawal of profits the partners are already taxed on, so it is never deductible.
+- \$180,000
+  > This deducts the \$20,000 of §179 expense on page 1. Section 179 expense is separately stated because its dollar and business income limits apply again at the partner level.
+- [o] \$200,000
+  > Revenue of \$500,000 less wages, the guaranteed payment, rent, and regular depreciation (\$300,000). The §179 expense, interest, and contributions are separately stated, and distributions are not deductible.
+- \$250,000
+  > This leaves out the guaranteed payment. A guaranteed payment for services is deductible by the partnership in computing ordinary business income and is ordinary income to Sarah.
+
+Ordinary business income nets the items every partner treats the same way: \$500,000 - \$180,000 - \$50,000 - \$40,000 - \$30,000 = \$200,000. The guaranteed payment is deducted here and also reported to Sarah on her K-1. The §179 expense, the interest income, and the charitable contributions go to Schedule K as separately stated items, and the \$60,000 of distributions reduces the partners' bases but is not a deduction.
+
+</MultipleChoice>
 
 ---
 
@@ -150,6 +200,33 @@ A partner's share of **partnership liabilities**, recourse and nonrecourse, is p
 | **Ending outside basis** | **\$105,000** |
 
 If the partnership later repays \$40,000 of the loan, Sarah's share of liabilities falls by \$20,000. That decrease is a deemed cash distribution that reduces her basis to \$85,000.
+
+<MultipleChoice>
+
+At January 1, 2026, Jamie's outside basis in Grizzly Partners is \$40,000, which includes her \$10,000 share of partnership liabilities. Her 2026 Schedule K-1 shows the following:
+
+| Item | Amount |
+|---|---:|
+| Share of ordinary business income | \$28,000 |
+| Share of tax-exempt interest | 2,000 |
+| Share of nondeductible expenses | 1,000 |
+| Cash distributions | 30,000 |
+| Share of partnership liabilities at December 31 | 16,000 |
+
+What is Jamie's outside basis at December 31, 2026?
+
+- \$39,000
+  > This ignores the \$6,000 increase in Jamie's share of partnership liabilities, which is treated as a cash contribution and adds to basis.
+- \$43,000
+  > This leaves out the tax-exempt interest. Tax-exempt income increases basis; otherwise the partner would pay tax on it later, as extra gain when the interest is sold.
+- [o] \$45,000
+  > \$40,000 + \$28,000 + \$2,000 + \$6,000 increase in her liability share - \$30,000 distributed - \$1,000 of nondeductible expenses.
+- \$55,000
+  > This adds the full \$16,000 year-end share of liabilities. The beginning basis already includes \$10,000 of that share, so only the \$6,000 increase is added.
+
+Using BASE: beginning basis of \$40,000; add ordinary income of \$28,000, tax-exempt interest of \$2,000, and the \$6,000 increase in her share of liabilities (from \$10,000 to \$16,000); subtract the \$30,000 distribution and \$1,000 of nondeductible expenses. Ending basis is \$45,000. The distribution is tax free because it does not exceed her basis before it.
+
+</MultipleChoice>
 
 ---
 
