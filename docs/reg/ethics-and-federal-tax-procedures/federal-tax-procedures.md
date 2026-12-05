@@ -65,7 +65,24 @@ The **30-day letter** tells the taxpayer about the proposed changes and the righ
 
 An **Appeals conference** is an informal meeting with an Appeals Officer. The Independent Office of Appeals is separate from the examination function and may settle a case based on the **hazards of litigation**, meaning its estimate of how likely the IRS is to win in court.
 
-The **90-day letter**, or **statutory notice of deficiency**, is legally required before the IRS can assess additional income tax. The taxpayer has **90 days** (150 days if the notice is addressed to a taxpayer outside the United States) to file a petition with the U.S. Tax Court. If no petition is filed, the deficiency is assessed and the IRS may begin collection. The IRS cannot extend this period.
+The **90-day letter**, or **statutory notice of deficiency**, is legally required before the IRS can assess additional income tax. The taxpayer has **90 days** (150 days if the notice is addressed to a taxpayer outside the United States) to file a petition with the U.S. Tax Court. If no petition is filed, the deficiency is assessed and the IRS may begin collection. The IRS cannot extend this period. A taxpayer who lets it pass can still litigate, but only by paying the tax and suing for a refund in a district court or the Court of Federal Claims.
+
+<MultipleChoice>
+
+Kodiak Corp., which is located in the United States, received a 30-day letter proposing \$70,000 of additional income tax and did not respond. The IRS then mailed Kodiak a statutory notice of deficiency, and Kodiak let 90 days pass without filing a petition. Kodiak still believes the deficiency is wrong. Which of the following is now true?
+
+- [o] The IRS may assess the tax, and Kodiak can litigate only by paying and suing for a refund.
+  > With no petition filed within 90 days, the deficiency is assessed and the IRS may collect. The district courts and the Court of Federal Claims remain open, but only for a refund suit after Kodiak pays.
+- The IRS may not assess the tax unless Kodiak signs an agreement to the deficiency.
+  > Signing an agreement would let the IRS assess sooner, but it is not required. Once 90 days pass without a petition, the IRS may assess on its own.
+- The IRS may not assess the tax until it issues a second notice after an Appeals conference.
+  > One statutory notice of deficiency is all the Code requires before assessment. An Appeals conference is optional, and Kodiak passed up the offer in the 30-day letter.
+- Kodiak may still request an Appeals conference, which keeps the IRS from assessing the tax.
+  > The chance to settle with Appeals before assessment came with the 30-day letter. Nothing Kodiak asks for now stops the assessment that follows the lapsed 90-day period.
+
+The 30-day letter is an administrative offer to go to Appeals. The statutory notice of deficiency is the legal step that must come before assessment, and it gives the taxpayer 90 days (150 days if addressed to a taxpayer outside the United States) to petition the Tax Court, the only forum that hears a case before the tax is paid. When that period passes without a petition, the IRS assesses the deficiency and may collect it. Kodiak can still litigate, but only by paying the \$70,000, filing a refund claim, and suing for a refund in a district court or the Court of Federal Claims.
+
+</MultipleChoice>
 
 ---
 
@@ -127,7 +144,7 @@ The IRS has a limited time to assess additional tax, and the taxpayer has a limi
 
 Once tax is assessed, the IRS generally has **10 years** to collect it.
 
-A **refund claim** must be filed within **3 years** of the date the return was filed or **2 years** of the date the tax was paid, whichever is later. For bad debts and worthless securities, the period is 7 years.
+A **refund claim** must be filed within **3 years** of the date the return was filed or **2 years** of the date the tax was paid, whichever is later. A claim that relies on the 2-year rule can recover only the tax paid in the 2 years before the claim. For bad debts and worthless securities, the period is 7 years.
 
 > **Example:** Bear Co. files its calendar-year 2025 return on March 1, 2026, before its April 15, 2026 due date. The return is treated as filed on April 15, 2026, so the IRS generally has until April 15, 2029 to assess more tax. If Bear Co. left out more than 25% of its gross income, the period runs to April 15, 2032.
 
@@ -147,6 +164,23 @@ Polar Co., a calendar-year C corporation, filed its 2026 income tax return on Ma
   > The omission exceeds 25% of the gross income reported, so the IRS has 6 years, measured from April 15, 2027, because a return filed early is treated as filed on its due date.
 
 The general assessment period is 3 years after the later of the due date or the filing date, and a return filed early is treated as filed on the due date. When a return omits more than 25% of the gross income stated on it, the period is 6 years. Polar omitted \$240,000 ÷ \$800,000 = 30%, so the IRS has until April 15, 2033. The period would have no limit only if the return were fraudulent or no return were filed.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Co., a calendar-year C corporation, obtained an extension and filed its 2026 income tax return on September 15, 2027. After an IRS examination, Polar paid \$30,000 of additional 2026 tax on March 1, 2029. Polar now believes it did not owe the additional tax. What is the last day on which Polar can file a claim for refund of the \$30,000?
+
+- April 15, 2030
+  > This counts 3 years from the original due date. Only a return filed early is treated as filed on the due date; Polar's return counts from September 15, 2027, and the 2-year rule gives even more time.
+- September 15, 2030
+  > This is 3 years from the date the return was filed. A refund claim may also be filed within 2 years after the tax was paid, whichever is later.
+- October 15, 2030
+  > This counts 3 years from the extended due date. The 3-year period runs from the date the return was actually filed, and here the 2-year rule ends later in any case.
+- [o] March 1, 2031
+  > Two years after the March 1, 2029, payment is later than 3 years after the September 15, 2027, filing, so the later date controls.
+
+A refund claim must be filed within 3 years from the time the return was filed or 2 years from the time the tax was paid, whichever is later. Polar filed on September 15, 2027, so the 3-year period ends September 15, 2030. It paid the \$30,000 on March 1, 2029, so the 2-year period ends March 1, 2031, the later date. A claim filed after the 3-year period can recover only tax paid within the 2 years before the claim, which covers the \$30,000.
 
 </MultipleChoice>
 
@@ -173,6 +207,23 @@ A taxpayer discloses an uncertain position on **Form 8275**, or on **Form 8275-R
 
 Some disclosure is required whatever the position's strength. A taxpayer who participates in a **reportable transaction**, such as a listed transaction the IRS has identified as a tax avoidance scheme, must disclose it on **Form 8886**, and failing to do so draws a separate penalty under §6707A.
 
+<MultipleChoice>
+
+Grizzly Inc. is preparing its current-year return and plans to disclose several positions on Form 8275, hoping to avoid the substantial understatement penalty if the IRS later disallows them. Disclosure can protect which of the following positions?
+
+- A tax shelter item that has substantial authority but is not more likely than not to be sustained
+  > A tax shelter position needs a reasonable belief that it is more likely than not to be sustained. Disclosure does not help a tax shelter item.
+- A deduction for travel costs that Grizzly cannot substantiate with records
+  > Disclosure does not protect an item the taxpayer failed to substantiate or keep adequate records for.
+- A position that is not frivolous but has no reasonable basis
+  > Disclosure lowers the standard to reasonable basis, not below it. A position without a reasonable basis stays exposed to the penalty, disclosed or not.
+- [o] A position that has a reasonable basis but lacks substantial authority
+  > An undisclosed position needs substantial authority, but an adequately disclosed one needs only a reasonable basis, which this position has.
+
+For the substantial understatement penalty, an item is left out of the understatement if it has substantial authority, or if it is adequately disclosed and has a reasonable basis. Disclosure therefore protects a position that clears the reasonable basis standard but falls short of substantial authority. It does not help a position with no reasonable basis, a tax shelter item (which must meet the more-likely-than-not standard), or an item the taxpayer cannot substantiate.
+
+</MultipleChoice>
+
 ### Substantiation {/* #substantiation */}
 
 The taxpayer bears the burden of proving the income, deductions, and credits on a return, so adequate records are essential. Some items carry specific requirements:
@@ -185,6 +236,23 @@ The taxpayer bears the burden of proving the income, deductions, and credits on 
 | **Noncash contributions over \$5,000** | A qualified appraisal, in most cases |
 
 > **Example:** Kodiak Partners deducts \$9,000 of client travel. Its employees kept hotel bills and airline receipts but no record of whom they met or why. Because §274(d) requires the business purpose to be documented, the substantiation is not sufficient, and the deduction can be disallowed even though the trips really happened.
+
+<MultipleChoice>
+
+Taylor, a sole proprietor, has the records described below for four items she wants to deduct for the current year. She has no other evidence for any of them. Which item is adequately substantiated?
+
+- A \$150 hotel bill for a business trip, recorded in a log kept at the time but with no receipt
+  > Lodging always needs documentary evidence, such as the hotel's itemized bill, whatever the amount. A log entry alone is not enough.
+- A \$400 cash gift to her church, supported only by her bank statement
+  > A contribution of \$250 or more needs a contemporaneous written acknowledgment from the charity. A bank record does not satisfy that rule.
+- [o] A \$60 taxi fare on a business trip, logged at the time with its date, place, and purpose
+  > Travel needs adequate records of the amount, time, place, and business purpose, which the log provides. A receipt is required only for lodging and for other expenses of \$75 or more.
+- Business mileage on her car for the year, estimated at year-end from memory
+  > Listed property such as a car falls under §274(d), which does not allow estimates. Taylor needs records made at or near the time of each trip.
+
+Section 274(d) requires adequate records or sufficient evidence for travel, gifts, and listed property: the amount, the time and place, and the business purpose, recorded at or near the time, with no estimates allowed. Documentary evidence, such as a receipt, is also needed for any lodging and for any other expense of \$75 or more. Charitable gifts of \$250 or more need the charity's contemporaneous written acknowledgment. Only the taxi fare, under \$75 and recorded in a contemporaneous log, meets its rule.
+
+</MultipleChoice>
 
 ### Reasonable Cause and Good Faith {/* #reasonable-cause-and-good-faith */}
 
@@ -233,6 +301,25 @@ The accuracy-related penalty is **20% of the underpayment** attributable to any 
 | **Substantial valuation misstatement** | The value or adjusted basis claimed for property is **150% or more** of the correct amount. The rate doubles to **40%** for a **gross** valuation misstatement (200% or more) |
 | **Overstated charitable deduction for non-itemizers** | Any overstatement of the deduction for cash gifts by a taxpayer who takes the standard deduction (§170(p), available from 2026). The rate is **50%** |
 
+Once an understatement is substantial, the 20% penalty applies to the whole underpayment it causes, not just to the part above the threshold. Items that have substantial authority, or that were adequately disclosed and have a reasonable basis, are left out of the understatement first.
+
+<MultipleChoice>
+
+Taylor, a single taxpayer who claims the qualified business income (QBI) deduction, filed her current-year return showing tax of \$54,000. An IRS examination later determined that her correct tax was \$60,000. Her adjusted gross income was \$310,000. No part of the understatement was disclosed, had substantial authority, or came from a tax shelter, and Taylor was not negligent. What amount, if any, is Taylor's accuracy-related penalty under §6662?
+
+- \$0
+  > This applies the usual 10% test: 10% of \$60,000 is \$6,000, which a \$6,000 understatement does not exceed. A taxpayer who claims the QBI deduction uses 5% instead.
+- \$200
+  > This takes 20% of only the \$1,000 by which the understatement exceeds the \$5,000 threshold. Once the understatement is substantial, the penalty applies to all of it.
+- [o] \$1,200
+  > With the QBI deduction, the threshold is the greater of 5% × \$60,000 = \$3,000 or \$5,000. The \$6,000 understatement exceeds \$5,000, so the penalty is 20% × \$6,000.
+- \$4,500
+  > This applies the 75% civil fraud rate. Nothing suggests fraud, and the accuracy-related penalty is 20%.
+
+The understatement is \$60,000 - \$54,000 = \$6,000. For an individual, it is substantial if it exceeds the greater of 10% of the correct tax or \$5,000, but a taxpayer who claims the QBI deduction substitutes 5% for 10%. Taylor's threshold is the greater of \$3,000 or \$5,000, so \$5,000, and her \$6,000 understatement exceeds it. The penalty is 20% × \$6,000 = \$1,200. Without the QBI deduction, her threshold would have been \$6,000, and no penalty would apply. Her AGI does not enter the test.
+
+</MultipleChoice>
+
 ### Fraud {/* #fraud */}
 
 | Type | Penalty | Burden of Proof |
@@ -240,7 +327,24 @@ The accuracy-related penalty is **20% of the underpayment** attributable to any 
 | **Civil fraud (§6663)** | **75%** of the underpayment attributable to fraud | The IRS must prove fraud by **clear and convincing evidence** |
 | **Criminal tax evasion (§7201)** | A felony punishable by fines and up to **5 years** in prison | The government must prove guilt **beyond a reasonable doubt** |
 
-The civil fraud penalty and the accuracy-related penalty cannot apply to the same part of an underpayment. Once fraud is established for an amount, §6663 replaces §6662 for that amount.
+The civil fraud penalty and the accuracy-related penalty cannot apply to the same part of an underpayment. Once fraud is established for an amount, §6663 replaces §6662 for that amount. If the IRS proves that any part of an underpayment is due to fraud, the **entire** underpayment is treated as due to fraud, except any part the taxpayer proves, by a preponderance of the evidence, is not. The accuracy-related penalty can still apply to that remaining part.
+
+<MultipleChoice>
+
+The IRS determines that Derek underpaid his current-year income tax by \$100,000. It proves by clear and convincing evidence that \$60,000 of the underpayment is due to fraud. Derek proves by a preponderance of the evidence that the other \$40,000 is not due to fraud, but that part resulted from his negligence. What is the total of Derek's civil fraud and accuracy-related penalties?
+
+- \$45,000
+  > This is only the 75% civil fraud penalty on \$60,000. The \$40,000 that Derek showed was not fraudulent still draws the 20% negligence penalty.
+- [o] \$53,000
+  > The fraud penalty is 75% × \$60,000 = \$45,000, and the negligence penalty on the rest is 20% × \$40,000 = \$8,000.
+- \$65,000
+  > This adds a 20% penalty on the whole \$100,000, \$20,000, to the \$45,000 fraud penalty. The two penalties cannot apply to the same part of an underpayment.
+- \$75,000
+  > This applies 75% to the entire underpayment. That would be right if Derek had not proved that \$40,000 of it was not due to fraud.
+
+Once the IRS proves fraud by clear and convincing evidence, the whole underpayment is treated as due to fraud except the part the taxpayer proves is not. Derek rebutted the presumption for \$40,000, so the 75% civil fraud penalty applies to \$60,000: \$45,000. The remaining \$40,000 resulted from negligence, so the 20% accuracy-related penalty applies to it: \$8,000. The total is \$53,000. The two penalties never apply to the same dollars.
+
+</MultipleChoice>
 
 ### Other Taxpayer Penalties {/* #other-taxpayer-penalties */}
 
@@ -266,6 +370,23 @@ Not every source of tax law carries the same weight. **Primary authority** comes
 How courts treat Treasury regulations changed in 2024. In ***Loper Bright Enterprises v. Raimondo***, the Supreme Court overruled the *Chevron* doctrine. Courts no longer defer to an agency's reasonable reading of an ambiguous statute; they decide for themselves what the statute means. Regulations remain highly persuasive, and courts still respect them where Congress expressly gave Treasury the authority to fill in details. But do not describe *Chevron* deference as current law.
 
 For the **substantial authority** test, the regulations list what counts: the Code and other statutes; proposed, temporary, and final regulations; revenue rulings and revenue procedures; tax treaties and Treasury's explanations of them; court cases; congressional committee reports and the Joint Committee on Taxation's General Explanation (the "Blue Book"); private letter rulings and technical advice memoranda; and IRS notices, announcements, and press releases. Conclusions in treatises, journal articles, legal opinions, and opinions of other tax professionals are **not** authority, no matter how well reasoned.
+
+<MultipleChoice>
+
+Bear Co. wants to know whether an undisclosed position on its current-year return has substantial authority. Which of the following may Bear take into account as authority in making that judgment?
+
+- [o] A private letter ruling the IRS issued to another taxpayer
+  > A private letter ruling binds the IRS only for the taxpayer that requested it, but the regulations list private letter rulings among the authorities that count toward substantial authority.
+- A leading tax treatise whose author concludes the position is correct
+  > Treatises are secondary sources. The authorities a treatise cites can count, but its own conclusions do not, however well reasoned.
+- A legal opinion from Bear's own tax counsel supporting the position
+  > Opinions of tax professionals, including the taxpayer's own counsel, are not authority. Reliance on such advice may matter for a reasonable cause defense instead.
+- A tax journal article by a former IRS official endorsing the position
+  > Journal articles are not authority, whoever writes them. Only the sources the regulations list count.
+
+Substantial authority is an objective test that weighs the authorities for a position against those against it. The regulations list what counts: the Code and other statutes; final, temporary, and proposed regulations; revenue rulings and procedures; treaties; court cases; committee reports and the Blue Book; private letter rulings and technical advice memoranda; and IRS notices, announcements, and press releases. Treatises, articles, and professional opinions are not on the list. A private letter ruling issued to another taxpayer cannot be cited as precedent and does not bind the IRS for Bear, but it still counts in the substantial authority analysis.
+
+</MultipleChoice>
 
 ---
 

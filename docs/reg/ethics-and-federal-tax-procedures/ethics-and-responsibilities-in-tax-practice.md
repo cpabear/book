@@ -28,6 +28,23 @@ This chapter starts with Circular 230: who may practice, what duties practitione
 
 Any other paid preparer may prepare returns but may not represent clients before the IRS.
 
+<MultipleChoice>
+
+Derek is an unenrolled tax return preparer who holds an Annual Filing Season Program record of completion for every year involved. For a fee, he prepared and signed Marcus's current-year Form 1040, and the IRS has opened an examination of that return. Which of the following may Derek do for Marcus?
+
+- Represent Marcus before an appeals officer if he disagrees with the examination results
+  > AFSP participants may not represent clients before appeals officers. If Marcus appeals, he needs a CPA, an attorney, or an enrolled agent.
+- Represent Marcus before a revenue officer collecting tax assessed after the examination
+  > Revenue officers work in collection. AFSP participants may appear only before revenue agents, customer service staff, and similar IRS employees during an examination.
+- Represent Marcus in an examination of his prior-year return, which another preparer signed
+  > AFSP representation is limited to returns the participant prepared and signed. Derek did not prepare the prior-year return.
+- [o] Represent Marcus before the revenue agent examining the current-year return
+  > Derek prepared and signed this return, and an examination before a revenue agent is the kind of matter in which an AFSP participant may represent a client.
+
+Circular 230 gives AFSP participants only limited representation rights. They may represent a client whose return they prepared and signed, and only before revenue agents, customer service representatives, and similar IRS employees during an examination of that return. Derek may therefore represent Marcus before the revenue agent, but not before Appeals, in collection, or for a return he did not prepare. CPAs, attorneys, and enrolled agents have none of these limits.
+
+</MultipleChoice>
+
 ### Duties of Every Practitioner {/* #duties-of-every-practitioner */}
 
 Circular 230 imposes a short list of affirmative duties:
@@ -71,6 +88,23 @@ A **conflict of interest** exists when representing one client is directly adver
 
 > **Example:** Polar Co. and Kodiak Inc. are both clients of the same CPA firm. Polar Co. deducts payments to Kodiak Inc. that Kodiak Inc. does not report as income. The firm needs informed, written consent from both clients before it continues to represent them.
 
+<MultipleChoice>
+
+For several years, a CPA has prepared joint returns for Alex and Morgan. They are now divorcing, and the IRS is examining one of their joint returns. Alex asks the CPA to request innocent spouse relief, which would shift the liability to Morgan, and Morgan also wants the CPA's representation in the examination. The CPA reasonably believes she can represent both competently and diligently, and no law prohibits it. Under Circular 230, on what condition may the CPA represent both?
+
+- [o] Each gives informed consent, confirmed in writing within 30 days after the consent
+  > Seeking relief for Alex is directly adverse to Morgan, a conflict of interest. Circular 230 lets the CPA proceed if each affected client gives informed consent, confirmed in writing no later than 30 days after it is given.
+- Each consents orally, and the CPA documents both consents in her own files
+  > Oral consent is not enough. Each affected client must confirm the informed consent in writing, and the CPA's own notes cannot stand in for that confirmation.
+- The IRS Office of Professional Responsibility approves the dual representation
+  > OPR does not approve conflicts in advance. The clients themselves waive the conflict, through informed consent confirmed in writing.
+- The CPA discloses the conflict in writing to the revenue agent conducting the examination
+  > Telling the IRS does not cure a conflict of interest. The consent that matters is that of each affected client.
+
+Representing Alex in an innocent spouse claim is directly adverse to Morgan, so a conflict of interest exists under Circular 230 §10.29. The CPA may still represent both if she reasonably believes she can represent each competently and diligently, the representation is not prohibited by law, and each affected client gives informed consent, confirmed in writing within a reasonable time and no later than 30 days after the consent. She must keep the written confirmations for at least 36 months after the representation ends.
+
+</MultipleChoice>
+
 ### Return Positions and Written Advice {/* #return-positions-and-written-advice */}
 
 A practitioner may not willfully, recklessly, or through gross incompetence sign a return, or advise a client to take a position, that lacks a **reasonable basis** or that would expose the preparer to the Code's penalty for an unreasonable position. A practitioner also must tell the client about any penalties that are reasonably likely to apply to a position and explain how disclosure could avoid them. The confidence levels behind these standards appear in the ladder of authority in [Federal Tax Procedures](./federal-tax-procedures.md#standards-for-return-positions).
@@ -93,6 +127,23 @@ Separately, a practitioner may not charge an **unconscionable** fee for any IRS 
 
 **Advertising and solicitation.** Practitioners may advertise, but not with false, fraudulent, coercive, or misleading statements. They may publish fee information such as hourly rates and fixed fees. An enrolled agent may describe the credential as "enrolled to represent taxpayers before the Internal Revenue Service" but may not use the word "certified" or imply employment by the IRS.
 
+<MultipleChoice>
+
+Bear Co. ends its engagement with its CPA and refuses to pay the \$9,000 fee for this year's return, which the CPA has prepared but not yet delivered. Bear asks the CPA to return the bank statements, Forms 1099, and prior-year returns Bear provided at the start of the engagement. State law does not let a practitioner keep a client's records during a fee dispute. Under Circular 230, what must the CPA do?
+
+- Keep everything until Bear pays, because the fee dispute suspends the duty to return records
+  > A fee dispute does not relieve a practitioner of the duty to return a client's records. Withholding them to force payment is what Circular 230 forbids.
+- Return only the documents Bear must attach to its return, and let Bear review the rest
+  > This narrower duty applies only where state law lets a practitioner keep client records during a fee dispute. Here state law does not.
+- [o] Return Bear's records promptly, and it may hold back the return until it is paid
+  > The documents Bear provided are client records and must be returned on request, though the CPA may keep copies. The return the CPA prepared is its own work product, which it may withhold pending payment.
+- Return Bear's records and also deliver the completed return, because both belong to Bear
+  > A return the practitioner prepared and is withholding until it is paid for is not a client record. Only Bear's own records must be returned.
+
+Under Circular 230 §10.28, a practitioner must, at the client's request, promptly return the client's records needed to comply with federal tax obligations, even when the fee is in dispute, and may keep copies. Client records include the documents Bear provided, such as bank statements, Forms 1099, and prior-year returns. They do not include a return the practitioner prepared and is withholding until the client pays for it. Only if state law allowed the CPA to keep records during a fee dispute would the duty shrink to the documents Bear must attach to its return, with reasonable access to the rest.
+
+</MultipleChoice>
+
 ### Best Practices {/* #best-practices */}
 
 Circular 230 §10.33 lists **best practices** for tax advisors: communicate clearly with the client about the terms of the engagement, establish the facts and evaluate any assumptions, reach a conclusion supported by the law and the facts, advise the client of the significance of that conclusion, and act fairly and with integrity before the IRS. Best practices are aspirations. Failing to follow them does not, by itself, lead to discipline.
@@ -110,6 +161,23 @@ The IRS **Office of Professional Responsibility (OPR)** enforces Circular 230. F
 
 Circular 230 §10.51 gives examples of **disreputable conduct**, including a conviction for a federal tax crime or a crime involving dishonesty, giving false or misleading information to the IRS, misappropriating money a client gave the practitioner to pay its taxes, willfully failing to file one's own return, being suspended or disbarred as a CPA or attorney, and giving a false opinion knowingly, recklessly, or through gross incompetence.
 
+<MultipleChoice>
+
+Sarah, a CPA, earned \$30,000 of fees from engagements in which she knowingly gave clients false written opinions on tax shelter positions. After notice and a hearing, the IRS Office of Professional Responsibility finds that her conduct was disreputable and decides to impose a monetary penalty on her under Circular 230. What is the maximum monetary penalty OPR may impose on Sarah?
+
+- \$1,000
+  > This is the §6701 penalty per document for aiding and abetting an understatement of an individual's tax. That is a Code penalty, not a Circular 230 sanction.
+- \$15,000
+  > This is the greater of \$1,000 or 50% of the fees, the §6694(a) penalty on preparers for unreasonable positions. Circular 230 sets its own limit.
+- \$22,500
+  > This is the greater of \$5,000 or 75% of the fees, the §6694(b) penalty for willful or reckless conduct. Circular 230 does not borrow that formula.
+- [o] \$30,000
+  > A Circular 230 monetary penalty may be as large as the gross income derived from the conduct, here the \$30,000 of fees.
+
+For incompetence, disreputable conduct, or a willful violation, OPR may censure, suspend, or disbar a practitioner, or impose a monetary penalty. The penalty may be imposed alone or with another sanction, on the practitioner, the firm, or both, and it may not exceed the gross income derived (or to be derived) from the conduct giving rise to it. Sarah derived \$30,000 from the false opinions, so that is the maximum. The percentages in §6694 belong to separate Code penalties on tax return preparers.
+
+</MultipleChoice>
+
 ---
 
 ## Tax Return Preparers {/* #tax-return-preparers */}
@@ -119,8 +187,25 @@ Circular 230 §10.51 gives examples of **disreputable conduct**, including a con
 Under IRC §7701(a)(36), a **tax return preparer** is any person who prepares for compensation, or who employs others to prepare for compensation, all or a substantial portion of a tax return or claim for refund. Every paid preparer must have a **Preparer Tax Identification Number (PTIN)**. Three parts of the definition drive most exam questions:
 
 - **Compensation is required.** Someone who prepares a return for a friend or relative for free is not a tax return preparer.
-- **A substantial portion is enough.** A person who prepares a schedule, or gives advice on an entry, that is a substantial portion of the return is a preparer even without preparing the whole return. For a nonsigning preparer, a portion is not substantial if it involves less than \$10,000, or less than \$400,000 and also less than 20% of the gross income shown on the return.
+- **A substantial portion is enough.** A person who prepares a schedule, or gives advice on an entry, that is a substantial portion of the return is a preparer even without preparing the whole return. For a nonsigning preparer, a portion is not substantial if it involves less than \$10,000, or less than \$400,000 and also less than 20% of the gross income shown on the return (for an individual, adjusted gross income).
 - **Some helpers are excluded.** A person is not a preparer if they provide only typing, data entry, or other mechanical help, prepare a return for their regular employer, or prepare a return as a fiduciary (such as an executor).
+
+<MultipleChoice>
+
+Morgan, a tax consultant, is paid to advise on one deduction on a corporate client's income tax return. She does not prepare or sign the return, and that deduction is the only part of it she works on. In which of the following cases does her advice make her a nonsigning tax return preparer?
+
+- A \$9,500 deduction on a return showing \$30,000 of gross income
+  > A portion involving less than \$10,000 is never substantial, even though this deduction is about 32% of gross income.
+- A \$90,000 deduction on a return showing \$600,000 of gross income and \$300,000 of taxable income
+  > The 20% test compares the amount with gross income, not taxable income. \$90,000 is 15% of \$600,000, and it is under \$400,000, so the portion is not substantial.
+- A \$300,000 deduction on a return showing \$2,000,000 of gross income
+  > An amount over \$10,000 is not automatically substantial. \$300,000 is less than \$400,000 and only 15% of gross income, so it falls within the safe harbor.
+- [o] A \$120,000 deduction on a return showing \$500,000 of gross income
+  > \$120,000 is under \$400,000 but is 24% of the \$500,000 of gross income, so it is a substantial portion, and paid advice on it makes Morgan a preparer.
+
+A paid adviser who neither prepares nor signs the return is a nonsigning preparer if the advice concerns a substantial portion of it. The regulations treat a portion as not substantial if it involves less than \$10,000, or less than \$400,000 and also less than 20% of the gross income shown on the return (adjusted gross income for an individual). Only the \$120,000 deduction fails both tests: it is at least \$10,000, and although it is under \$400,000, it is 24% of gross income. Morgan is then subject to the preparer penalties for that return.
+
+</MultipleChoice>
 
 ### Signing and Nonsigning Preparers {/* #signing-and-nonsigning-preparers */}
 
@@ -197,6 +282,23 @@ A more severe penalty applies when the understatement results from a **willful**
 
 > **Example:** Sarah, a preparer, fabricates deductions to cut a client's tax and earns a \$10,000 fee. Her penalty is the greater of \$5,000 or 75% × \$10,000 = \$7,500, so the penalty is **\$7,500**.
 
+<MultipleChoice>
+
+Alex, a paid preparer, fabricated deductions on a client's current-year return, understating the client's tax by \$24,000, and charged a \$12,000 fee for the return. The IRS first assessed a \$6,000 penalty under §6694(a) for the understatement, which Alex paid. It then determined that the understatement resulted from Alex's willful attempt to understate the tax and assessed the §6694(b) penalty for the same return. After any reduction the Code provides, what amount does Alex owe under §6694(b)?
+
+- \$0
+  > Paying the §6694(a) penalty does not bar the §6694(b) penalty. It only reduces it, so Alex still owes the difference.
+- [o] \$3,000
+  > The §6694(b) penalty is the greater of \$5,000 or 75% × \$12,000 = \$9,000, reduced by the \$6,000 §6694(a) penalty already paid.
+- \$9,000
+  > This is the §6694(b) penalty before the reduction. The two penalties do not stack: §6694(b) is reduced by any §6694(a) penalty paid for the same return.
+- \$12,000
+  > This takes 75% of the client's \$24,000 understatement, \$18,000, and subtracts the \$6,000. The base is the income the preparer derived from the return, not the client's tax.
+
+Section 6694(b) penalizes a preparer whose willful attempt to understate tax, or reckless or intentional disregard of the rules, causes an understatement. The penalty is the greater of \$5,000 or 75% of the income the preparer derived from the return: 75% × \$12,000 = \$9,000. The Code reduces it by any §6694(a) penalty paid for the same return, so Alex owes \$9,000 - \$6,000 = \$3,000 more, for \$9,000 of §6694 penalties in all.
+
+</MultipleChoice>
+
 ### Compliance Failures: §6695 {/* #compliance-failures-6695 */}
 
 Section 6695 penalizes routine compliance failures, whether or not any tax is understated:
@@ -216,6 +318,23 @@ The dollar amounts are indexed for inflation. For returns filed in 2027 (mostly 
 > **Example:** Jamie files 600 returns during the 2027 filing season and leaves the PTIN off 10 of them. Using the amount for returns filed in 2027, the penalty is 10 × \$65 = **\$650**.
 
 A preparer must never endorse or cash a client's refund check, even to deposit it into a client trust account. The refund should go directly to the client, for example by direct deposit to the client's own account.
+
+<MultipleChoice>
+
+Jamie, a paid preparer, filed 300 returns during the 2027 filing season. She did not sign 4 of the client returns she prepared for a fee, and she endorsed 2 clients' refund checks and deposited them into her firm's bank account. She also prepared her brother's return without charge and did not sign it. For returns filed in 2027, the §6695 penalty is \$65 for each failure to sign, up to \$33,000 a year, and \$665 for each refund check endorsed. What is Jamie's total §6695 penalty?
+
+- \$390
+  > This charges the \$65 rate on all six failures: 6 × \$65. Endorsing a client's refund check carries the higher \$665 penalty per check.
+- \$1,330
+  > This counts only the refund checks. Failing to sign a return is penalized under §6695(b) even when no tax is understated.
+- [o] \$1,590
+  > The 4 unsigned client returns cost 4 × \$65 = \$260, and the 2 endorsed checks cost 2 × \$665 = \$1,330.
+- \$1,655
+  > This also charges \$65 for her brother's return. She prepared it without compensation, so she is not a tax return preparer for that return.
+
+Section 6695 penalizes compliance failures whether or not any tax is understated. Jamie owes 4 × \$65 = \$260 for the unsigned client returns and 2 × \$665 = \$1,330 for the refund checks, a total of \$1,590, far below the \$33,000 annual cap. Her brother's return carries no penalty, because a person who prepares a return without compensation is not a tax return preparer. The 300 returns she filed do not affect the computation.
+
+</MultipleChoice>
 
 ### Other Penalties {/* #other-penalties */}
 

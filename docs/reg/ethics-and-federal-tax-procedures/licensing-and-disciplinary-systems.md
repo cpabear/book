@@ -44,6 +44,23 @@ Each board also sets the **credit window** for the exam, the period in which all
 
 Many states let candidates **sit for the exam** before they meet the full education requirement for licensure, for example once they hold a bachelor's degree. Sitting for the exam and being licensed are separate steps.
 
+<MultipleChoice>
+
+Morgan earned a bachelor's degree with an accounting concentration, totaling 120 semester hours, and has passed all four sections of the CPA Exam within her board's credit window. She has completed one year of supervised experience. Her state has adopted the newer licensure pathway alongside the traditional one. Morgan does not plan to take any more courses. What must she still do to qualify for a license?
+
+- Nothing, because she has passed all four sections of the exam
+  > Passing the exam is only one of the three Es. Morgan also needs the experience her pathway requires, and one year is not enough without 150 semester hours.
+- Earn a master's degree, because every license requires 150 semester hours
+  > The traditional pathway requires 150 semester hours, not a graduate degree, and the newer pathway accepts a bachelor's degree with an accounting concentration.
+- Complete 40 hours of continuing professional education before applying
+  > CPE is a requirement for keeping a license active, not for earning one.
+- [o] Complete a second year of experience under the newer pathway
+  > Her bachelor's degree with an accounting concentration qualifies her for the newer pathway, which requires 2 years of experience instead of 1.
+
+Every jurisdiction licenses CPAs on education, examination, and experience. Under the traditional pathway, Morgan would need 150 semester hours, 30 more than she has, plus about 1 year of experience. Under the newer pathway, a bachelor's degree with an accounting concentration is enough education, but the experience requirement is 2 years. Because she will not take more courses, the newer pathway is her route, and she must complete a second year of experience before applying.
+
+</MultipleChoice>
+
 ### Continuing Professional Education {/* #continuing-professional-education */}
 
 To keep a license active, a CPA must complete **CPE**. Requirements vary by board, but a typical rule calls for:
@@ -69,6 +86,23 @@ A board may discipline a CPA for conduct that includes:
 - Failing to follow professional standards, such as auditing or accounting standards
 - **Conviction of a felony**, or of a crime involving dishonesty or fraud
 - **Discipline by another authority**, such as another state board, the SEC, the PCAOB, or the IRS
+
+<MultipleChoice>
+
+Derek is a CPA licensed in State X. The IRS Office of Professional Responsibility disbars him from practice before the IRS for misappropriating a client's tax payment. Derek argues that the State X board of accountancy cannot discipline him, because the misconduct involved federal tax practice rather than State X law. Which of the following is correct?
+
+- [o] The board may discipline him, because discipline by another authority is a ground.
+  > Discipline by another authority, such as the IRS, is itself a ground for board discipline. Misappropriating a client's money is also dishonesty in performing professional services.
+- The board may not act, because the IRS has already sanctioned Derek for the same conduct.
+  > A sanction by one regulator does not bar another. The board acts on its own authority over its licensee.
+- The board may not act, because federal tax practice is regulated only by the IRS.
+  > The IRS decides who may practice before it, but the board licenses Derek under state law and may discipline him for misconduct in any professional work, including tax practice.
+- The board may act only after the AICPA expels Derek from membership.
+  > AICPA membership has nothing to do with the board's authority, which reaches every licensee whether or not the licensee belongs to the AICPA.
+
+A board of accountancy may discipline a licensee for, among other things, dishonesty or fraud in performing professional services and discipline by another authority, such as another state board, the SEC, the PCAOB, or the IRS. Derek's disbarment by OPR and the misappropriation behind it are both grounds. The IRS sanction does not bar the board from acting, and the board needs no action by the AICPA. After notice and a hearing, it may impose its own sanction, up to revocation of his license.
+
+</MultipleChoice>
 
 ### The Process {/* #the-process */}
 
@@ -141,6 +175,23 @@ Mobility lets a CPA licensed in good standing in one state serve clients in anot
 | **SEC** | Accountants who practice before the SEC | May suspend or bar an accountant from practicing before the SEC (Rule 102(e)) |
 | **PCAOB** | Firms registered to audit public companies | Auditing standards for public company audits, inspections, sanctions |
 | **IRS Office of Professional Responsibility** | Anyone who practices before the IRS | Circular 230 sanctions, from censure to disbarment |
+
+<MultipleChoice>
+
+Priya is a CPA licensed in State A who is not a member of the AICPA. She represents clients before the IRS, and during a client's examination she knowingly gave a revenue agent false information. Which of the following correctly pairs a regulator with a sanction it may impose on Priya for this conduct?
+
+- The AICPA: expulsion from membership in the AICPA
+  > The AICPA's discipline reaches only its members, and Priya is not one. It could not touch her license in any case.
+- The SEC: revocation of her CPA license under its Rule 102(e)
+  > Rule 102(e) lets the SEC suspend or bar an accountant from practicing before the SEC. Only the board that issued a license can revoke it.
+- [o] The IRS Office of Professional Responsibility: disbarment
+  > Giving false information to the IRS is disreputable conduct under Circular 230, and OPR may censure, suspend, or disbar anyone who practices before the IRS.
+- NASBA: suspension of her CPA license in State A
+  > NASBA is an association of the state boards. It helps them work together but does not issue, suspend, or revoke licenses.
+
+Each regulator has its own reach. State boards license and discipline every CPA in their jurisdictions, up to revocation. The AICPA can only discipline its members, the SEC controls practice before the SEC, and the PCAOB oversees registered audit firms. The IRS Office of Professional Responsibility enforces Circular 230 against anyone who practices before the IRS, member of the AICPA or not. Priya's false statements to a revenue agent are disreputable conduct, so OPR may sanction her, up to disbarment, and the State A board may also act on its own.
+
+</MultipleChoice>
 
 ---
 

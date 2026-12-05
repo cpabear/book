@@ -33,11 +33,45 @@ The standard is reasonable competence, not perfection. Evidence that the CPA ign
 
 > **Example:** Kodiak Partners' CPA fails to make a time-sensitive election that the facts clearly called for. As a result, the partners lose deductions and pay \$12,000 more tax than they would have. The CPA may be liable in negligence for that extra tax, because the partners would not have owed it if the work had been done properly.
 
+<MultipleChoice>
+
+Panda Industries' CPA negligently left a \$30,000 deduction off Panda's current-year return. Before the IRS processed the return, Panda's controller noticed the omission and filed an amended return, and Panda received the full refund with interest. Panda incurred no other cost. Panda sues the CPA for negligence. Which element of its claim will Panda most likely be unable to prove?
+
+- A duty owed to Panda
+  > The engagement created a duty to perform with the skill and care of a reasonably competent tax practitioner.
+- A breach of that duty
+  > Leaving a deduction that the facts clearly supported off the return falls short of reasonable competence, so the breach can be shown.
+- Proximate cause
+  > Causation links the breach to a loss. The CPA's error would have caused any loss here; the problem is that no loss resulted.
+- [o] Actual damages
+  > The amended return recovered the full refund with interest, and Panda incurred no other cost, so it suffered no actual loss to recover.
+
+Negligence requires duty, breach, causation, and damages. The CPA owed Panda a duty of reasonable care and breached it by omitting a clearly available deduction. But negligence law compensates actual losses, and the amended return made Panda whole: it received the refund with interest and incurred no other cost. Without damages, the claim fails, even though the CPA's work fell below the standard.
+
+</MultipleChoice>
+
 ### Fraud and Constructive Fraud {/* #fraud-and-constructive-fraud */}
 
 **Fraud** requires proof that the CPA made a **material misrepresentation** of fact, **knowing it was false** (scienter) or with reckless disregard for the truth, with **intent** that the client rely on it, that the client **justifiably relied**, and that the client suffered **damages**. **Constructive fraud** replaces knowledge with **gross negligence**: a reckless disregard of professional duties that is treated like fraud even though there was no intent to deceive.
 
 Fraud carries two consequences that ordinary negligence does not. The client may recover **punitive damages**, and contract terms that limit the CPA's liability generally do not protect against fraud.
+
+<MultipleChoice>
+
+Polar Co.'s engagement letter with its CPA limits the CPA's liability for any claim to the \$8,000 fee. To keep the engagement, the CPA told Polar that an aggressive tax position was "certain to be upheld," knowing that was false. Polar relied on the statement and took the position. When the IRS disallowed it, Polar incurred \$90,000 of penalties and costs of contesting the IRS's challenge. Polar proves fraud. Which of the following best describes what Polar may recover?
+
+- Only the \$8,000 fee, because the engagement letter caps the CPA's liability
+  > Contract terms that limit a CPA's liability generally do not protect against fraud.
+- Its \$90,000 of losses, but no punitive damages, because the claim arose from a contract
+  > Fraud is a tort, and it allows punitive damages even though the relationship began with an engagement letter.
+- [o] Its \$90,000 of losses, plus any punitive damages a court awards
+  > A client who proves fraud recovers its actual losses, the liability cap does not apply, and a court may add punitive damages.
+- Punitive damages only, because fraud voids the engagement and its fee
+  > Punitive damages are added to the client's actual losses, not substituted for them.
+
+Fraud requires a material misrepresentation, made with knowledge of its falsity or reckless disregard for the truth, intended to induce reliance, justifiable reliance, and damages. Polar proved each element. Fraud carries two consequences that negligence does not: contract terms limiting the CPA's liability generally do not apply, and a court may award punitive damages on top of the client's actual losses. Polar therefore recovers its \$90,000 of losses and may also receive punitive damages.
+
+</MultipleChoice>
 
 ### Defenses {/* #defenses */}
 
@@ -47,6 +81,23 @@ A CPA sued by a client typically argues one or more of the following:
 - **No causation:** the loss came from something other than the CPA's work.
 - **The client's own fault:** the client withheld information or supplied false information. Depending on the state, this reduces or bars recovery (comparative or contributory negligence).
 - **Statute of limitations:** the claim was filed too late.
+
+<MultipleChoice>
+
+Grizzly Inc. sues its CPA for negligence after the IRS assesses \$40,000 of penalties on Grizzly's return. The court finds that the CPA was negligent in failing to follow up on an obvious gap in Grizzly's sales records, and that Grizzly was also negligent: its controller withheld sales invoices the CPA had asked for. The state follows the contributory negligence rule. What is the most likely result?
+
+- [o] Grizzly recovers nothing, because its own negligence contributed.
+  > Under contributory negligence, a client whose own negligence contributed to its loss is barred from recovering at all.
+- Grizzly recovers \$40,000 reduced by its percentage of fault.
+  > This is the comparative negligence rule, which reduces recovery by the client's share of fault. This state follows contributory negligence instead.
+- Grizzly recovers the full \$40,000, because the CPA was also negligent.
+  > The CPA's negligence would make it liable if Grizzly were blameless. Under contributory negligence, Grizzly's own fault bars the claim.
+- Grizzly recovers only the fee it paid the CPA for the return.
+  > Negligence damages are the client's actual loss, not a refund of the fee, and here the client's own negligence bars even that.
+
+A client's own fault is a defense to a negligence claim, and its effect depends on the state. Under contributory negligence, any negligence by the client that contributed to the loss bars recovery entirely. Under comparative negligence, followed by most states, the client's recovery is reduced by its share of fault. Grizzly withheld the invoices the CPA requested, and the state follows contributory negligence, so Grizzly recovers nothing even though the CPA was also negligent.
+
+</MultipleChoice>
 
 ---
 
@@ -98,6 +149,23 @@ Tax return information is protected by statute. A preparer may not disclose or u
 Federal privacy law adds an obligation to **safeguard** client data. Tax preparers are treated as financial institutions under the Gramm-Leach-Bliley Act, so they must protect the security and confidentiality of client information and maintain a written information security plan. Under the Federal Trade Commission's Safeguards Rule, a preparer must also notify the FTC within 30 days of discovering a breach that exposes unencrypted information about 500 or more customers.
 
 The AICPA Code of Professional Conduct also bars members from disclosing confidential client information without consent. Its exceptions let a CPA comply with a valid subpoena or summons, respond to an ethics investigation, take part in a peer review, and comply with applicable laws and professional standards.
+
+<MultipleChoice>
+
+A laptop stolen from Polar Tax Services, a tax return preparation firm, held unencrypted names, Social Security numbers, and return information for 650 of its clients. Polar discovers the theft the next morning. Under the Federal Trade Commission's Safeguards Rule, which of the following must Polar do?
+
+- Nothing, because the Safeguards Rule applies to banks, not to tax preparers
+  > Tax preparers are treated as financial institutions under the Gramm-Leach-Bliley Act, so the Safeguards Rule applies to Polar.
+- [o] Notify the FTC no later than 30 days after discovering the breach
+  > A breach that exposes unencrypted information about 500 or more customers must be reported to the FTC within 30 days of discovery, and 650 clients is over that number.
+- Notify the FTC, but only if 1,000 or more clients were affected
+  > The threshold is 500 customers, not 1,000. The breach affected 650 clients, so notice is required.
+- Notify the IRS Office of Professional Responsibility within 10 days
+  > OPR enforces Circular 230 and does not receive notices under the Safeguards Rule. The rule requires notice to the FTC.
+
+Under the Gramm-Leach-Bliley Act, tax preparers are financial institutions, so they must safeguard client information and keep a written information security plan. The FTC's Safeguards Rule adds a notice requirement: a firm that discovers a breach exposing unencrypted information about at least 500 customers must notify the FTC as soon as possible, and no later than 30 days after discovery. Polar's breach involves 650 clients, so it must notify the FTC within 30 days.
+
+</MultipleChoice>
 
 ### Privileged Communications {/* #privileged-communications */}
 

@@ -21,6 +21,23 @@ When a taxpayer buys property, basis is its **cost**: the purchase price plus th
 
 When a taxpayer buys land and a building together, the cost must be **allocated** between them in proportion to their fair market values, because the building can be depreciated and the land cannot.
 
+<MultipleChoice>
+
+Bear Co. buys an office building and its land. It pays the seller \$500,000 in cash and assumes the seller's \$300,000 mortgage on the property. Bear also pays \$20,000 of legal fees, recording fees, and transfer taxes connected with the purchase. At the purchase date, an appraisal values the land at \$200,000 and the building at \$800,000. The seller's adjusted basis in the property was \$350,000. What is Bear's basis in the building?
+
+- \$400,000
+  > This allocates only the cash: \$500,000 × 80%. Debt the buyer assumes and the costs of acquiring the property are also part of its cost.
+- \$416,000
+  > This allocates \$520,000 × 80%, including the \$20,000 of acquisition costs but leaving out the \$300,000 mortgage Bear assumed, which is part of the purchase price.
+- \$640,000
+  > This allocates \$800,000 × 80%, leaving out the \$20,000 of legal fees, recording fees, and transfer taxes, which are added to the cost of the property and allocated with it.
+- [o] \$656,000
+  > Total cost is \$500,000 + \$300,000 + \$20,000 = \$820,000, and the building's share by fair value is \$800,000 ÷ \$1,000,000 = 80%.
+
+Bear's cost includes the cash paid, the debt assumed, and the costs connected with the purchase: \$500,000 + \$300,000 + \$20,000 = \$820,000. That cost is allocated between land and building in proportion to their fair market values. The building is 80% of the \$1,000,000 appraised total, so its basis is \$820,000 × 80% = \$656,000, and the land's is \$164,000. The seller's basis does not affect the buyer's cost.
+
+</MultipleChoice>
+
 ### Adjusted Basis {/* #adjusted-basis */}
 
 Over time, basis changes. Capital improvements increase it, and depreciation, amortization, casualty losses, and Section 179 expensing decrease it:
@@ -41,6 +58,23 @@ When a taxpayer holds units of the same asset bought at different prices, basis 
 
 > **Example:** Priya buys 2 units of a cryptocurrency in her exchange account for \$30,000, paying a \$150 fee. Her basis is \$30,150, or \$15,075 per unit. If she later receives a third unit as a staking reward when it is worth \$16,000, she includes \$16,000 in income and takes a \$16,000 basis in that unit.
 
+<MultipleChoice>
+
+Priya holds a cryptocurrency in two accounts at different exchanges. In Account A, she holds 1 unit she bought in 2023 for \$12,000. In Account B, she bought 1 unit in February 2026 for \$20,000 plus a \$100 fee, and 1 unit in June 2026 for \$26,000 with no fee. In November 2026, she sells 1 unit from Account B for \$28,000, paying no fee, and does not specifically identify which unit she sold. What is Priya's gain on the sale?
+
+- \$2,000
+  > This treats the June unit, the most recent purchase, as sold: \$28,000 - \$26,000. Without specific identification, the unit held longest in the account is treated as sold first.
+- [o] \$7,900
+  > The February unit is the first in Account B, and its basis includes the fee: \$28,000 - (\$20,000 + \$100) = \$7,900.
+- \$8,000
+  > This leaves the \$100 fee out of basis: \$28,000 - \$20,000. Fees and commissions paid to acquire a digital asset are part of its cost.
+- \$16,000
+  > This treats the 2023 unit in Account A as sold first: \$28,000 - \$12,000. Since January 1, 2025, basis is tracked account by account, so only the units in Account B count.
+
+Since January 1, 2025, a taxpayer tracks digital asset basis wallet by wallet or account by account. Without specific identification, the units held longest in the account the sale came from are treated as sold first. The unit sold from Account B is therefore the one bought in February 2026, with a basis of \$20,000 + \$100 = \$20,100, and Priya's gain is \$28,000 - \$20,100 = \$7,900, a short-term gain because she held the unit for less than a year. The unit in Account A keeps its \$12,000 basis for a later sale from that account.
+
+</MultipleChoice>
+
 ---
 
 ## Capitalize or Expense? {/* #capitalize-or-expense */}
@@ -60,6 +94,25 @@ Two simplifying rules let taxpayers deduct small items:
 
 > **Example:** Polar Co. has audited financial statements and buys 20 laptops at \$2,400 each. Each laptop costs less than \$5,000, so Polar Co. may elect to deduct the full \$48,000 under the de minimis safe harbor instead of depreciating the laptops.
 
+The limit is a ceiling, not an allowance. An item that costs more than the limit does not qualify at all: the taxpayer cannot deduct the first \$2,500 (or \$5,000) of it and capitalize the rest.
+
+<MultipleChoice>
+
+Panda Industries does not have an applicable financial statement. It elects the de minimis safe harbor for the current year and has accounting procedures under which it expenses such items on its books. During the year, it buys 10 printers at \$2,300 each and 4 laptops at \$3,200 each, each priced separately on the invoices. All of the items will last more than 12 months. What amount must Panda capitalize?
+
+- \$0
+  > This applies the \$5,000 limit, which is available only to a taxpayer with an applicable financial statement. Without one, Panda's limit is \$2,500.
+- \$2,800
+  > This capitalizes only the \$700 by which each laptop exceeds \$2,500. An item over the limit does not qualify for the safe harbor at all.
+- [o] \$12,800
+  > The printers, at \$2,300 each, fall under the \$2,500 limit and are deducted. The laptops, at \$3,200 each, exceed it, so all 4 × \$3,200 is capitalized.
+- \$35,800
+  > This capitalizes everything, as if the safe harbor required an applicable financial statement. A taxpayer without one may still use it, with a \$2,500 limit.
+
+A taxpayer without an applicable financial statement may elect the de minimis safe harbor for items costing up to \$2,500 per item or invoice, if it also expenses them on its books. The printers qualify, so Panda deducts 10 × \$2,300 = \$23,000. Each laptop costs more than \$2,500, so none of a laptop's cost qualifies, and Panda capitalizes 4 × \$3,200 = \$12,800 and depreciates it. With an applicable financial statement, the \$5,000 limit would have covered both.
+
+</MultipleChoice>
+
 ---
 
 ## Gifted Property {/* #gifted-property */}
@@ -73,6 +126,23 @@ If the property's **fair market value (FMV)** at the date of the gift equals or 
 $$\text{Basis Increase} = \text{Gift Tax Paid} \times \frac{\text{FMV} - \text{Donor's Basis}}{\text{Taxable Gift}}$$
 
 The taxable gift is the FMV minus the annual exclusion. For example, a donor gives land with a basis of \$40,000 and an FMV of \$100,000. Assume the taxable gift is \$80,000 and the donor pays \$16,000 of gift tax. The increase is \$16,000 × \$60,000 ÷ \$80,000 = \$12,000, so the donee's basis is \$40,000 + \$12,000 = **\$52,000**.
+
+<MultipleChoice>
+
+In 2026, Taylor received land as a gift from her father. His adjusted basis in the land was \$60,000, and its fair market value at the date of the gift was \$160,000. After the \$19,000 annual exclusion, the taxable gift was \$141,000, and her father, who had used his entire basic exclusion amount on earlier gifts, paid \$56,400 of gift tax. In 2027, Taylor sells the land to an unrelated buyer for \$150,000. What is Taylor's recognized gain or loss on the sale?
+
+- (\$10,000)
+  > This uses the \$160,000 value at the gift date as basis (\$150,000 - \$160,000), as for inherited property. A gift worth more than the donor's basis keeps the donor's basis, adjusted for gift tax.
+- \$33,600
+  > This adds all \$56,400 of gift tax to basis, for \$116,400. Only the part of the tax attributable to the appreciation is added: \$56,400 × \$100,000 ÷ \$141,000 = \$40,000.
+- [o] \$50,000
+  > Taylor's basis is the father's \$60,000 plus \$40,000 of gift tax attributable to the appreciation, or \$100,000, and \$150,000 - \$100,000 = \$50,000.
+- \$90,000
+  > This uses the father's \$60,000 basis without the gift tax adjustment: \$150,000 - \$60,000. When the donor pays gift tax, the part attributable to the appreciation increases the donee's basis.
+
+The land was worth more than the father's basis at the date of the gift, so Taylor takes his \$60,000 basis, increased by the gift tax attributable to the appreciation. The appreciation was \$160,000 - \$60,000 = \$100,000, and the taxable gift was \$141,000, so the increase is \$56,400 × \$100,000 ÷ \$141,000 = \$40,000. Her basis is \$100,000, and her gain is \$150,000 - \$100,000 = \$50,000. Because she uses the donor's basis, his holding period tacks on to hers.
+
+</MultipleChoice>
 
 ### When FMV Is Below the Donor's Basis: The Dual Basis Rule {/* #when-fmv-is-below-the-donors-basis-the-dual-basis-rule */}
 
@@ -173,6 +243,25 @@ $$\text{Basis of Replacement Shares} = \text{Cost of Replacement Shares} + \text
 
 > **Example:** Sarah sells 100 shares of Grizzly Inc. for \$4,000. Her basis was \$7,000, so she has a \$3,000 loss. Fifteen days later she buys 100 shares of Grizzly Inc. for \$4,500. The loss is disallowed, and her basis in the new shares is \$4,500 + \$3,000 = **\$7,500**.
 
+If the taxpayer buys back **fewer** shares than were sold, only the loss on the number of shares bought back is disallowed and added to their basis; the loss on the rest is recognized. The 61-day window also runs across year-end, so a sale in December and a purchase in January can be a wash sale.
+
+<MultipleChoice>
+
+On December 20, 2026, Sarah sells 100 shares of Polar Co. stock for \$4,000. She had bought them in 2024 for \$7,000. On January 8, 2027, she buys 60 shares of Polar Co. stock for \$2,700. She makes no other trades in Polar stock. What are Sarah's recognized loss for 2026 and her basis in the 60 new shares, respectively?
+
+- \$0; \$5,700
+  > This disallows the entire \$3,000 loss. Sarah replaced only 60 of the 100 shares, so only the loss on 60 shares is disallowed.
+- [o] \$1,200; \$4,500
+  > The loss is \$30 a share. The \$1,800 loss on the 60 shares replaced is disallowed and added to their \$2,700 cost; the \$1,200 loss on the other 40 shares is recognized.
+- \$1,800; \$3,900
+  > This reverses the two parts: it recognizes the loss on the 60 shares replaced and adds the loss on the 40 shares not replaced to basis.
+- \$3,000; \$2,700
+  > This treats the purchase as outside the wash sale rule because it falls in the next year. The rule looks at the 30 days after the sale, even across year-end.
+
+Sarah's loss is \$7,000 - \$4,000 = \$3,000, or \$30 a share. Buying substantially identical stock within 30 days after the sale makes it a wash sale, even though the purchase falls in 2027. Because she bought back only 60 shares, the loss on 60 shares, \$1,800, is disallowed and added to the basis of the new shares, \$2,700 + \$1,800 = \$4,500. The loss on the other 40 shares, \$1,200, is recognized in 2026. Her holding period for the new shares includes the time she held the old ones.
+
+</MultipleChoice>
+
 ---
 
 ## Property Converted from Personal to Business Use {/* #property-converted-from-personal-to-business-use */}
@@ -196,6 +285,23 @@ If the sale price falls between the two figures, there is no gain or loss.
 > - If he later sells for \$350,000 after claiming \$30,000 of depreciation, his gain basis is \$300,000 - \$30,000 = \$270,000, and his gain is \$350,000 - \$270,000 = **\$80,000**.
 > - If he instead sells for \$200,000, his loss basis is \$250,000 - \$30,000 = \$220,000, and his loss is \$200,000 - \$220,000 = **(\$20,000)**.
 > - A sale for any price between \$220,000 and \$270,000 produces no gain or loss.
+
+<MultipleChoice>
+
+In 2019, Jamie bought a home for \$360,000, of which \$60,000 was for the land. She lived in it until October 1, 2026, when she converted it to a rental. At that date, the home's fair market value was \$310,000, of which \$90,000 was for the land. She made no improvements. Computing depreciation directly rather than from the IRS tables, what is Jamie's 2026 depreciation deduction for the rental?
+
+- [o] \$1,667
+  > The building's basis for depreciation is the lesser of \$300,000 or \$220,000. Then \$220,000 ÷ 27.5 = \$8,000 a year, and 2.5 months gives \$8,000 × 2.5/12 = \$1,667.
+- \$2,000
+  > This takes all of October: \$8,000 × 3/12. Residential rental property uses the mid-month convention, so October counts as half a month.
+- \$2,273
+  > This depreciates the building's \$300,000 adjusted basis: \$300,000 ÷ 27.5 × 2.5/12. On conversion, the basis for depreciation is the lower fair market value of \$220,000.
+- \$2,348
+  > This depreciates the home's full \$310,000 value: \$310,000 ÷ 27.5 × 2.5/12. Land is never depreciable, so only the building's \$220,000 counts.
+
+When personal-use property is converted to rental use, the basis for depreciation is the lesser of its adjusted basis or its fair market value at conversion, for the building alone. The building's adjusted basis is \$360,000 - \$60,000 = \$300,000, and its value is \$310,000 - \$90,000 = \$220,000, so Jamie depreciates \$220,000 over 27.5 years: \$8,000 a year. Under the mid-month convention, a rental placed in service in October gets half of October plus November and December, 2.5 months, or \$1,667.
+
+</MultipleChoice>
 
 ---
 

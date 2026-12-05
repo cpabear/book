@@ -31,6 +31,23 @@ The **amount realized** is everything the seller receives:
 
 A **realized** gain or loss is usually also **recognized**, meaning it is reported in income now. A few nonrecognition rules defer it, such as those for like-kind exchanges of real property and involuntary conversions.
 
+<MultipleChoice>
+
+Polar Co. sells land it held for investment. The buyer pays \$150,000 in cash, transfers equipment with a fair market value of \$40,000 (the buyer's adjusted basis in the equipment is \$25,000), and assumes Polar's \$100,000 mortgage on the land. Polar pays a \$15,000 broker's commission. Polar's adjusted basis in the land is \$180,000. What is Polar's realized gain or loss on the sale?
+
+- (\$5,000)
+  > This leaves out the \$100,000 mortgage the buyer assumed: \$175,000 - \$180,000. Debt of the seller that the buyer assumes is part of the amount realized.
+- \$55,000
+  > This leaves out the equipment: \$235,000 - \$180,000. Property received is part of the amount realized, at its fair market value.
+- \$80,000
+  > This counts the equipment at the buyer's \$25,000 basis: \$260,000 - \$180,000. The seller includes property received at its fair market value, \$40,000.
+- [o] \$95,000
+  > The amount realized is \$150,000 + \$40,000 + \$100,000 - \$15,000 = \$275,000, and \$275,000 - \$180,000 = \$95,000.
+
+The amount realized is everything Polar receives, less its selling expenses: \$150,000 of cash, equipment at its \$40,000 fair market value, and the \$100,000 mortgage the buyer assumed, less the \$15,000 commission, for \$275,000. Subtracting Polar's \$180,000 adjusted basis gives a realized gain of \$95,000. The buyer's basis in the equipment matters only to the buyer.
+
+</MultipleChoice>
+
 ---
 
 ## Character: Capital or Ordinary {/* #character-capital-or-ordinary */}
@@ -73,6 +90,23 @@ The holding period begins the **day after** the property is acquired and include
 
 > **Example:** A parent held shares for 3 months before dying, the estate held them for 2 months, and the heir sold them 1 month after receiving them. The heir's gain or loss is **long-term**, even though the combined holding period was only 6 months.
 
+<MultipleChoice>
+
+In each case below, Jamie sells shares of stock that she holds as an investment. Which sale produces a long-term capital gain or loss?
+
+- Shares she bought on March 1, 2026, and sold at a gain on March 1, 2027
+  > Her holding period began on March 2, 2026, so on March 1, 2027, she had held the shares exactly one year. Long-term requires more than one year.
+- Gifted shares worth less than the donor's basis, held 3 years by the donor and 8 months by Jamie, sold below their value at the gift date
+  > The loss is computed from the value at the gift date, so Jamie's holding period starts on the date of the gift and does not include the donor's 3 years. Eight months is short-term.
+- Gifted shares worth less than the donor's basis, held 5 months by the donor and 4 months by Jamie, sold above the donor's basis
+  > Because the gain is computed with the donor's basis, the donor's holding period tacks on, but 5 + 4 = 9 months is still one year or less.
+- [o] Gifted shares worth more than the donor's basis, held 10 months by the donor and 4 months by Jamie, sold at a gain
+  > Jamie uses the donor's basis, so the donor's 10 months tack on to her 4, a holding period of 14 months, more than one year.
+
+A holding period begins the day after the property is acquired and includes the day of sale, and a gain or loss is long-term only if the property was held more than one year. For gifted property, the donor's holding period tacks on whenever the donee uses the donor's basis. When the value at the gift date is used to compute a loss, the holding period starts on the date of the gift. Only the gift with 10 months of donor holding and 4 months of Jamie's own reaches more than a year.
+
+</MultipleChoice>
+
 ---
 
 ## Digital Assets {/* #digital-assets */}
@@ -94,6 +128,23 @@ Buying a digital asset with dollars, simply holding it, and moving it between on
 > **Example:** In March 2025, Derek buys 2 units of a cryptocurrency for \$8,000, including fees, so each unit has a \$4,000 basis. In June 2026, he exchanges 1 unit for an NFT worth \$6,500. The exchange is a taxable disposition. Derek has a **long-term** capital gain of \$6,500 - \$4,000 = **\$2,500**, because he held the unit for more than a year. His basis in the NFT is \$6,500, and its holding period starts the day after the exchange.
 
 Under current law, the **wash sale rule** applies only to stock and securities. It does not reach digital assets that are not securities, such as bitcoin, so a loss on selling and quickly rebuying such an asset is not disallowed by §1091.
+
+<MultipleChoice>
+
+In March 2025, Derek bought 4 units of a cryptocurrency as an investment for \$16,000, including fees, a basis of \$4,000 per unit. In April 2026, he moved 2 units from his exchange account to his own hardware wallet when each was worth \$6,000. In June 2026, he exchanged 1 unit for another digital asset worth \$7,000, and he used 1 unit to pay a contractor for remodeling his kitchen when the unit was worth \$6,500. He also received a staking reward worth \$500. What amount of capital gain does Derek recognize for 2026?
+
+- [o] \$5,500
+  > The exchange produces \$7,000 - \$4,000 = \$3,000 of gain, and paying the contractor produces \$6,500 - \$4,000 = \$2,500.
+- \$6,000
+  > This adds the \$500 staking reward. A staking reward is ordinary income when received, not a capital gain.
+- \$9,500
+  > This also taxes the move to his own hardware wallet, \$2,000 a unit. Moving digital assets between one's own wallets or accounts is not a disposition.
+- \$13,500
+  > This counts the full \$7,000 and \$6,500 received as gain. Each unit's \$4,000 basis is subtracted from the value received for it.
+
+Exchanging one digital asset for another and using a digital asset to pay for goods or services are both taxable dispositions. Derek recognizes \$7,000 - \$4,000 = \$3,000 on the exchange and \$6,500 - \$4,000 = \$2,500 on the payment, a \$5,500 long-term capital gain, because he held the units more than a year. Moving units to his own wallet is not a disposition. The \$500 staking reward is ordinary income, and it becomes the basis of the units he received.
+
+</MultipleChoice>
 
 ---
 
@@ -139,6 +190,32 @@ Because long-term gains are taxed at different rates, an individual cannot simpl
 Do not apply the \$3,000 loss deduction until all netting is finished, and do not offset the 0/15/20% group before the 28% group. A net short-term loss always absorbs the most heavily taxed gains first.
 
 :::
+
+<MultipleChoice>
+
+Priya, an individual, has the following capital gains and losses for the current year:
+
+| Item | Amount |
+|---|---:|
+| Short-term capital gain on stock | \$8,000 |
+| Long-term gain on collectible coins | 20,000 |
+| Unrecaptured §1250 gain on a rental building | 15,000 |
+| Long-term capital loss on stock held 3 years | (30,000) |
+
+What amounts of her net gain are taxed at maximum rates of 25% and 28%, respectively?
+
+- \$0; \$5,000
+  > This applies the \$30,000 loss to the 25% group first. A net loss in the 0/15/20% group offsets the 28% group first, then the 25% group.
+- [o] \$5,000; \$0
+  > The \$30,000 loss wipes out the \$20,000 collectibles gain, and the remaining \$10,000 reduces the \$15,000 unrecaptured §1250 gain to \$5,000.
+- \$13,000; \$0
+  > This first uses \$8,000 of the long-term loss against the short-term gain. Losses net within the long-term groups first; the short-term gain is a separate net gain taxed at ordinary rates.
+- \$15,000; \$20,000
+  > This leaves the long-term loss stuck in its own group. A net loss in one group offsets net gains in the other groups.
+
+Netting within each group gives a net short-term gain of \$8,000, a 28% group gain of \$20,000, a 25% group gain of \$15,000, and a 0/15/20% group loss of \$30,000. A net loss in the 0/15/20% group offsets the 28% group first, eliminating it, and the remaining \$10,000 offsets the 25% group, leaving \$5,000. The \$8,000 net short-term gain is not a loss, so it does not enter the long-term netting; it is taxed at ordinary rates. Priya has \$5,000 taxed at up to 25% and nothing at 28%.
+
+</MultipleChoice>
 
 ### The \$3,000 Loss Limit and Carryforwards {/* #the-3000-loss-limit-and-carryforwards */}
 
@@ -262,3 +339,20 @@ Section 267 disallows losses on sales between related parties: family members (s
 A loss on selling **personal-use property**, such as a personal residence, car, furniture, or jewelry, is not deductible. A **gain** on the same property is taxable as a capital gain. This asymmetry appears often on the exam.
 
 > **Example:** Taylor sells a personal boat for \$5,000 that cost \$12,000. The \$7,000 loss is **nondeductible**. If Taylor had sold the boat for \$15,000 instead, the \$3,000 gain would be a **taxable capital gain**.
+
+<MultipleChoice>
+
+During the current year, Taylor, who is single, sold three assets, each held for more than one year: her personal car at a \$12,000 loss, a personal-use boat at a \$4,000 gain, and stock held as an investment at a \$9,000 loss. She had no other capital gains or losses and no carryovers from earlier years. What amount of capital loss carryforward does Taylor have to next year?
+
+- [o] \$2,000
+  > The boat's \$4,000 gain and the stock's \$9,000 loss net to a \$5,000 capital loss. Taylor deducts \$3,000 and carries \$2,000 forward.
+- \$5,000
+  > This is the full net capital loss. Taylor deducts \$3,000 of it against ordinary income this year, so only \$2,000 carries forward.
+- \$6,000
+  > This leaves out the boat's gain. A gain on personal-use property is a taxable capital gain, and it offsets the stock loss.
+- \$14,000
+  > This includes the \$12,000 loss on the personal car. A loss on personal-use property is not deductible and never enters the netting.
+
+The car loss is nondeductible because the car is personal-use property, but the boat gain is a taxable capital gain. Netting the capital items gives \$4,000 - \$9,000 = a \$5,000 net long-term capital loss. Taylor deducts \$3,000 against ordinary income and carries the remaining \$2,000 forward as a long-term capital loss, with no expiration.
+
+</MultipleChoice>
