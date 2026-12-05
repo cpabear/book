@@ -23,6 +23,23 @@ A net capital loss never adds to an NOL; it follows the separate capital loss ru
 
 > **Example:** In 2026, Bear Co. has \$400,000 of gross income from operations, \$100,000 of dividends from a 30%-owned domestic corporation, and \$560,000 of operating expenses. Before the DRD, Bear Co. has a \$60,000 loss (\$500,000 - \$560,000). The 65% DRD adds \$65,000 of deductions, and because it increases an NOL, the taxable income limit does not cut it back. Bear Co.'s 2026 NOL is **\$125,000**.
 
+<MultipleChoice>
+
+In 2026, Polar Inc. has \$300,000 of gross income from operations, \$80,000 of dividends from a domestic corporation in which it owns 25% of the stock, \$400,000 of operating expenses, and \$10,000 of cash contributions to public charities. What is Polar's net operating loss for 2026?
+
+- \$20,000
+  > This applies the DRD's taxable income limit, which leaves no DRD because income before the DRD is already a loss. The limit does not apply when the full DRD creates or increases an NOL.
+- \$60,000
+  > This uses the 50% DRD, which applies to dividends from a corporation owned less than 20%. Polar owns 25%, so the DRD is 65%.
+- [o] \$72,000
+  > Income before the DRD is a \$20,000 loss, and the full 65% DRD of \$52,000 increases it to \$72,000. The charitable contributions are not deductible in a loss year.
+- \$82,000
+  > This deducts the \$10,000 of contributions. The corporate charitable limit is a percentage of taxable income, so a loss year allows no deduction; the contributions carry forward 5 years.
+
+Polar's gross income is \$380,000 and its expenses \$400,000, a \$20,000 loss before the DRD. Owning 25% of the payer entitles Polar to a 65% DRD of \$52,000, and because the full DRD increases an NOL, the usual taxable income limit does not apply. The NOL is \$20,000 + \$52,000 = \$72,000. The \$10,000 of contributions produces no deduction this year and carries forward.
+
+</MultipleChoice>
+
 ### Carryforward and the 80% Limit {/* #carryforward-and-the-80-limit */}
 
 For NOLs arising in tax years beginning after 2017, three rules apply:
@@ -64,6 +81,23 @@ The loss goes to the earliest year first. A carryback cannot create or increase 
 
 > **Example:** In 2026, Panda Industries has \$200,000 of ordinary income and a \$50,000 net capital loss. None of the loss reduces 2026 income. Panda carries it back to 2023 first, where it had \$20,000 of net capital gain, and claims a refund of \$4,200 (21% × \$20,000). It had no capital gains in 2024 or 2025, so the remaining \$30,000 carries forward as a short-term capital loss to 2027 through 2031.
 
+<MultipleChoice>
+
+In 2026, Grizzly Inc. has \$500,000 of ordinary taxable income and a \$70,000 net capital loss. Its net capital gains in earlier years were \$15,000 in 2023, \$0 in 2024, and \$25,000 in 2025, and it has no other capital loss carryovers. What amount of the 2026 capital loss carries forward to 2027?
+
+- [o] \$30,000
+  > The loss carries back 3 years, earliest year first: \$15,000 is used in 2023 and \$25,000 in 2025, leaving \$30,000 to carry forward as a short-term capital loss.
+- \$45,000
+  > This carries the loss back only 2 years, to 2024 and 2025. A corporation's capital loss carries back 3 years, so the 2023 gain absorbs \$15,000 too.
+- \$67,000
+  > This applies the individual rule and deducts \$3,000 against ordinary income. A corporation's capital losses offset only capital gains.
+- \$70,000
+  > This carries the whole loss forward. Unlike a post-2017 NOL, a corporate capital loss carries back 3 years before it carries forward.
+
+None of the \$70,000 loss offsets Grizzly's ordinary income. It carries back to the earliest of the three prior years first: \$15,000 absorbs the 2023 gain, nothing is used in 2024, and \$25,000 absorbs the 2025 gain, producing refunds at 21%. The remaining \$30,000 carries forward to 2027 through 2031 as a short-term capital loss.
+
+</MultipleChoice>
+
 ---
 
 ## Transactions Between a Shareholder and the Corporation {/* #transactions-between-a-shareholder-and-the-corporation */}
@@ -83,6 +117,23 @@ If the shareholder also receives **boot** (cash or other property), gain is reco
 > **Example:** Jordan transfers equipment (FMV \$100,000, adjusted basis \$60,000) to Grizzly Inc. for all of its stock (worth \$85,000) plus \$15,000 cash. Jordan's realized gain is \$100,000 - \$60,000 = \$40,000. Jordan recognizes gain equal to the \$15,000 of boot. Jordan's stock basis is \$60,000 - \$15,000 + \$15,000 = **\$60,000**, and Grizzly's basis in the equipment is \$60,000 + \$15,000 = **\$75,000**.
 
 **Liabilities.** A corporation's assumption of the shareholder's debt is not boot, with two exceptions. Under **§357(c)**, if the total liabilities assumed exceed the total basis of the property transferred, the excess is gain. Under **§357(b)**, if the assumption has no business purpose or is aimed at avoiding tax, the **entire** liability is treated as boot. Either way, the liabilities reduce the shareholder's stock basis.
+
+<MultipleChoice>
+
+Casey transfers land to Grizzly Inc. in exchange for all of its stock, worth \$40,000, and \$10,000 in cash. The land has an adjusted basis of \$50,000 and a fair market value of \$120,000, and Grizzly assumes the \$70,000 mortgage on it for a valid business purpose. What is Grizzly's basis in the land?
+
+- \$50,000
+  > This carries over Casey's basis without adding any gain. Casey recognizes \$30,000 of gain, which increases Grizzly's basis.
+- \$60,000
+  > This adds only the \$10,000 of gain from the cash. The \$20,000 by which the mortgage exceeds the land's basis is also gain, under §357(c).
+- \$70,000
+  > This adds only the \$20,000 §357(c) gain. The \$10,000 of cash is boot, which Casey also recognizes as gain.
+- [o] \$80,000
+  > Casey's \$50,000 basis plus the \$30,000 of gain Casey recognizes: \$10,000 for the cash boot and \$20,000 because the liability exceeds the land's basis.
+
+Casey realizes \$70,000 of gain (\$40,000 of stock + \$10,000 of cash + \$70,000 of debt relief - \$50,000 basis) and is in control afterward, so §351 applies. Casey recognizes gain for the \$10,000 of cash boot and, under §357(c), for the \$20,000 by which the \$70,000 liability exceeds the \$50,000 basis, \$30,000 in all. Grizzly's basis in the land is Casey's \$50,000 basis plus that \$30,000, or \$80,000. Casey's stock basis is \$50,000 - \$10,000 - \$70,000 + \$30,000 = \$0.
+
+</MultipleChoice>
 
 ### Nonliquidating Distributions {/* #nonliquidating-distributions */}
 
@@ -128,6 +179,23 @@ Because OBBBA made 100% bonus depreciation permanent for property acquired after
 - The corporation's E&P increases by the recognized gain and decreases by the property's FMV (its adjusted basis, if higher), net of any liability the shareholder assumes.
 
 > **Example:** Panda Industries distributes land (FMV \$80,000, adjusted basis \$30,000, subject to a \$10,000 mortgage that the shareholder assumes) to its shareholder, Alex. Panda recognizes a **\$50,000** gain, which increases its E&P, and its E&P then decreases by \$70,000 for the distribution. Alex receives a distribution of \$80,000 - \$10,000 = **\$70,000**, a dividend to the extent of Panda's E&P. Alex's basis in the land is **\$80,000**.
+
+<MultipleChoice>
+
+Bear Co.'s 2026 taxable income is \$400,000, after a \$26,000 dividends-received deduction and \$90,000 of bonus depreciation on equipment whose straight-line (ADS) depreciation would be \$30,000. Bear Co. also earned \$12,000 of tax-exempt interest, paid a \$3,000 fine, deducted \$4,000 for business meals that cost \$8,000, and owes \$84,000 of federal income tax. What is Bear Co.'s current E&P for 2026?
+
+- \$347,000
+  > This leaves out the \$60,000 by which bonus depreciation exceeds ADS depreciation. E&P allows only ADS depreciation, so the excess is added back.
+- \$381,000
+  > This leaves out the \$26,000 DRD. The DRD is not an outlay, so E&P adds it back.
+- \$403,000
+  > This subtracts all \$8,000 of meals. Bear Co. already deducted \$4,000; only the nondeductible \$4,000 is subtracted.
+- [o] \$407,000
+  > \$400,000 + \$26,000 DRD + \$60,000 excess depreciation + \$12,000 tax-exempt interest - \$3,000 fine - \$4,000 nondeductible meals - \$84,000 federal income tax.
+
+Current E&P starts with taxable income and moves it toward what Bear Co. could actually pay out. Add back the DRD (\$26,000) and the depreciation in excess of ADS (\$90,000 - \$30,000 = \$60,000), and add the \$12,000 of tax-exempt interest. Then subtract the outlays that were not deducted: the \$3,000 fine, the \$4,000 nondeductible half of the meals, and the \$84,000 of federal income tax. Current E&P is \$407,000.
+
+</MultipleChoice>
 
 ### Liquidating Distributions {/* #liquidating-distributions */}
 
@@ -180,6 +248,23 @@ The **source** of income decides which country has the first claim to tax it. A 
 | **Purchased inventory** | Where **title passes** |
 | **Inventory the seller produces** | Where the **production** takes place |
 | **Other personal property** | Generally the **residence** of the seller |
+
+<MultipleChoice>
+
+Bear Co., a U.S. corporation, earns the following items during the year. Which of them is foreign-source income?
+
+- [o] Royalties from a Canadian company for a patent used only in Canada
+  > Royalties are sourced where the property is used. The patent is used only in Canada, so the royalties are foreign-source.
+- Interest on a U.S. corporation's bonds held by Bear Co.'s London office
+  > Interest is sourced by the residence of the payer. A U.S. corporation pays it, so it is U.S.-source wherever the bonds are held.
+- Fees for engineering work done in Ohio for a customer in Germany
+  > Compensation for services is sourced where the services are performed. The work was done in Ohio, so the fees are U.S.-source.
+- Dividends from a U.S. company that earns all of its income in Mexico
+  > Dividends are sourced by the paying corporation's country of incorporation. The payer is a U.S. company, so the dividends are U.S.-source.
+
+The source rules look at a different fact for each kind of income: where services are performed, where property is used, where the payer resides, or where the paying corporation is incorporated. Only the royalties have a foreign source, because the patent is used in Canada. Where the customer is, where the bonds are held, and where the dividend payer earns its income do not change the result.
+
+</MultipleChoice>
 
 ### A Foreign Corporation With U.S. Operations {/* #a-foreign-corporation-with-us-operations */}
 

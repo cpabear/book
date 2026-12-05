@@ -57,6 +57,23 @@ For rental real estate, the source of the mortgage decides the amount at risk.
 
 > **Example:** Morgan buys a rental duplex for \$400,000, paying \$40,000 in cash and borrowing \$360,000 from a bank on a nonrecourse mortgage secured by the duplex. Morgan actively participates in managing it. The bank loan is qualified nonrecourse financing, so Morgan's amount at risk is the full \$400,000, and a \$20,000 rental loss easily clears the at-risk limit. The loss then moves to the passive activity rules, where the \$25,000 allowance for active participation (explained below) may let Morgan deduct it. Had the seller financed the \$360,000 with a nonrecourse note instead, the loan would not be qualified nonrecourse financing, because a loan from the person who sold the property never is. Morgan would have only \$40,000 at risk, and losses beyond that amount would be suspended under §465.
 
+<MultipleChoice>
+
+At the start of the year, Casey becomes a limited partner in Kodiak Partners by contributing \$30,000 of cash and equipment with an adjusted basis of \$10,000 and a fair market value of \$15,000. At year end, Casey's share of the partnership's liabilities is \$25,000 of nonrecourse debt that is not qualified nonrecourse financing. Kodiak Partners allocates Casey a \$60,000 ordinary loss for the year. What amount of the loss is suspended under the at-risk rules?
+
+- \$0
+  > This tests the loss against Casey's \$65,000 basis, which includes the \$25,000 share of nonrecourse debt. The loss clears the basis limit, but nonrecourse debt that is not qualified nonrecourse financing is not at risk.
+- \$15,000
+  > This counts the equipment at its \$15,000 fair market value, for \$45,000 at risk. Contributed property adds its adjusted basis, \$10,000.
+- [o] \$20,000
+  > Casey has \$40,000 at risk: \$30,000 of cash plus the equipment's \$10,000 basis. Of the \$60,000 loss, \$40,000 is allowed under §465 and \$20,000 is suspended.
+- \$30,000
+  > This counts only the cash. The adjusted basis of property contributed to the activity is also at risk.
+
+Casey's basis is \$30,000 + \$10,000 + \$25,000 = \$65,000, so the whole \$60,000 loss clears the basis limit. The amount at risk leaves out the nonrecourse debt: \$30,000 + \$10,000 = \$40,000. The \$20,000 excess is suspended under §465 until Casey's amount at risk increases. The \$40,000 that clears moves on to the passive activity rules, where a limited partner's loss is almost always passive.
+
+</MultipleChoice>
+
 ---
 
 ## Passive Activity Loss Rules (IRC §469) {/* #passive-activity-loss-rules-irc-469 */}
@@ -113,6 +130,23 @@ These amounts are fixed in the statute and not indexed. A married taxpayer filin
 
 > **Example:** Alex owns a rental house and actively participates in its management. Alex's rental loss for the year is \$30,000, and MAGI is \$120,000. The \$25,000 allowance is reduced by 50% × (\$120,000 - \$100,000) = \$10,000, leaving \$15,000. Alex deducts \$15,000 of the rental loss against nonpassive income, and the remaining \$15,000 is suspended.
 
+<MultipleChoice>
+
+Sam, who is single, owns a rental house. Sam approves tenants, sets the rent, and approves repairs, and a property manager handles daily operations. Sam's rental loss for 2026 is \$28,000, Sam's MAGI before the loss is \$110,000, and Sam has no passive income. What amount of the rental loss can Sam deduct against nonpassive income in 2026?
+
+- \$0
+  > This treats the rental as passive with no exception. Sam actively participates, a lower standard than material participation, so the \$25,000 allowance is available.
+- \$15,000
+  > This reduces the \$25,000 allowance by the full \$10,000 of MAGI above \$100,000. The reduction is only 50% of the excess.
+- [o] \$20,000
+  > The allowance is \$25,000 - 50% × (\$110,000 - \$100,000) = \$20,000, and the \$28,000 loss is larger, so Sam deducts \$20,000.
+- \$25,000
+  > This ignores the phase-out. The allowance shrinks once MAGI exceeds \$100,000.
+
+Sam actively participates, so up to \$25,000 of rental loss can offset nonpassive income, reduced by 50% of MAGI above \$100,000: \$25,000 - \$5,000 = \$20,000. Sam deducts \$20,000, and the other \$8,000 is suspended until Sam has passive income or sells the house. Using a property manager does not prevent active participation, because Sam still makes the management decisions.
+
+</MultipleChoice>
+
 #### Exception 2: Real Estate Professionals {/* #exception-2-real-estate-professionals */}
 
 A taxpayer who qualifies as a **real estate professional** under §469(c)(7) is not automatically passive in rental real estate. To qualify for the year, the taxpayer must:
@@ -125,6 +159,23 @@ On a joint return, one spouse must meet both tests alone. Hours worked as an emp
 Qualifying is only the first step: each rental is nonpassive only if the taxpayer also materially participates in it. Because meeting a material participation test for each property separately is hard, most real estate professionals elect to treat all of their rental real estate as a single activity and test material participation for the combined activity. A spouse's hours count toward material participation, even though they do not count toward the two qualifying tests.
 
 > **Example:** Kai owns a real estate brokerage and works in it 1,600 hours a year. Kai also spends 550 hours managing three rental buildings and has elected to treat them as one activity. Kai qualifies as a real estate professional (more than 750 hours, and all of Kai's personal services are in real property businesses, which include brokerage) and materially participates in the combined rental activity (more than 500 hours). A \$60,000 rental loss is therefore nonpassive and can offset Kai's brokerage income, subject to the excess business loss limit. Kai's spouse, a full-time teacher who also works on the rentals, cannot qualify, because most of the spouse's working hours are spent teaching.
+
+<MultipleChoice>
+
+Which of the following taxpayers qualifies as a real estate professional for the year?
+
+- [o] A retiree who spends 800 hours a year managing his own apartment buildings
+  > He spends more than 750 hours in a real property business in which he materially participates, and that work is all of his personal services, so he meets both tests.
+- A full-time accountant who spends 900 hours a year managing her rentals
+  > She has more than 750 hours in real property, but her accounting practice takes most of her working time. More than half of all her personal services must be in real property businesses.
+- A leasing agent who owns no stock in her employer and works 2,000 hours a year
+  > Hours worked as an employee count as real property hours only if the employee owns more than 5% of the employer. She has no qualifying hours.
+- A spouse who spends 400 hours on rentals while the other spouse spends 500 hours
+  > On a joint return, one spouse must meet both tests alone. Neither spouse has more than 750 hours, and their hours cannot be combined to qualify.
+
+A real estate professional must spend more than 750 hours during the year in real property trades or businesses in which the taxpayer materially participates, and those hours must be more than half of all the personal services the taxpayer performs. Only the retiree meets both: 800 hours, and no other work. Employee hours count only for a more-than-5% owner, and spouses cannot combine hours to qualify, although a spouse's hours do count toward material participation once one spouse qualifies.
+
+</MultipleChoice>
 
 ---
 
@@ -151,6 +202,23 @@ Suspended passive losses are not lost. When a taxpayer makes a **fully taxable d
 | **Installment sale** | Released each year in proportion to the gain recognized that year |
 
 > **Example:** Casey has \$80,000 of suspended passive losses from a limited partnership interest in Panda Industries LP. Casey sells the entire interest to an unrelated buyer at a \$30,000 gain. The \$80,000 of losses is released: \$30,000 offsets the gain, and the remaining \$50,000 is a nonpassive loss Casey can deduct against wages, interest, or any other income.
+
+<MultipleChoice>
+
+Taylor has \$70,000 of suspended passive losses from a limited partnership interest in Kodiak Partners. In 2026, Taylor sells the entire interest to an unrelated buyer at a \$25,000 gain. For 2026, Taylor also has \$15,000 of net income from another passive activity, along with wages and interest. What amount of the released losses is treated as a nonpassive loss that offsets Taylor's wages and interest?
+
+- [o] \$30,000
+  > The \$70,000 of losses first offsets the \$25,000 gain on the sale and then the \$15,000 of income from the other passive activity. The \$30,000 left is nonpassive.
+- \$45,000
+  > This offsets the gain on the sale but skips the \$15,000 of income from Taylor's other passive activity, which the released losses offset before any nonpassive income.
+- \$55,000
+  > This offsets the other passive income but skips the \$25,000 gain on the sale, which the activity's own losses offset first.
+- \$70,000
+  > This treats all of the suspended losses as nonpassive. They first offset the gain on the sale and the other passive income.
+
+A fully taxable sale of the entire interest to an unrelated party releases all \$70,000 of suspended losses. The activity's losses net with the \$25,000 gain on the sale, leaving a \$45,000 loss, which then offsets the \$15,000 of net income from Taylor's other passive activity. The remaining \$30,000 is a nonpassive loss, deductible against wages, interest, or any other income. All \$70,000 is used in 2026; the order decides only which income it offsets.
+
+</MultipleChoice>
 
 ---
 

@@ -27,6 +27,23 @@ Ownership can be combined. If Bear Co. owns 60% of Den Builders Inc. and Cub Sup
 
 An **includible corporation** is any corporation except those listed in §1504(b): tax-exempt organizations, life insurance companies (unless the group elects to include them), **foreign corporations**, RICs and REITs, DISCs, and **S corporations**. A wholly owned foreign subsidiary therefore stays outside the group, although its earnings may still reach the parent through the CFC rules in [C Corporations](./c-corporations.md#controlled-foreign-corporations).
 
+<MultipleChoice>
+
+Grizzly Inc., a domestic corporation, owns all of the stock of Cub Supply Inc., also a domestic corporation, and the two file a consolidated return. Grizzly also holds stock in the four corporations below, none of which has any preferred stock. Which of them can be included in the group's consolidated return?
+
+- [o] Den Builders Inc., owned 45% by Grizzly and 40% by Cub Supply
+  > Grizzly and Cub Supply are both members, and together they own 85% of Den Builders' vote and value. Ownership by members is combined for the 80% test.
+- Salmon Logistics Inc., in which Grizzly holds 85% of the vote and 75% of the value
+  > Both tests must be met. Grizzly's 85% of the vote is enough, but 75% of the value falls short of 80%.
+- Grizzly GmbH, a German corporation wholly owned by Grizzly
+  > Foreign corporations are not includible corporations, however much of their stock the group owns.
+- Honey Supply Inc., owned 50% by Grizzly and 50% by Grizzly's sole shareholder
+  > Stock owned by an individual never counts toward the 80% test. Members of the group own only 50% of Honey Supply.
+
+An affiliated group is a common parent and the includible corporations that it and the other members own at 80% of both vote and value. Den Builders qualifies because Grizzly (45%) and Cub Supply (40%), both members, together own 85%. Salmon Logistics fails the value test, Grizzly GmbH is a foreign corporation and not includible, and the 50% of Honey Supply held by Grizzly's shareholder is ownership by an individual, which cannot be combined with Grizzly's.
+
+</MultipleChoice>
+
 ### The Election and What It Commits the Group To {/* #the-election-and-what-it-commits-the-group-to */}
 
 Filing a consolidated return is an election that the group makes by filing one. The rules are in the regulations under §1502:
@@ -50,6 +67,23 @@ Remember the two forms by when they are used. **Form 851** goes with every conso
 
 :::
 
+<MultipleChoice>
+
+Bear Co. and its two wholly owned domestic subsidiaries, Cub Supply Inc. and Kodiak Realty Inc., have always filed separate returns. They file their first consolidated return for 2026. Which forms must Bear Co. attach to the group's 2026 Form 1120?
+
+- Form 851 only
+  > Form 851 is needed every year, but in the first consolidated year each subsidiary must also consent on Form 1122.
+- Form 1122 for each subsidiary only
+  > Each subsidiary's Form 1122 is required in the first year, but so is Form 851, the affiliations schedule, which goes with every consolidated return.
+- Form 851, plus Form 1122 for each of the three corporations
+  > The common parent does not file Form 1122. It consents by filing the consolidated return; only subsidiaries sign Form 1122.
+- [o] Form 851, plus Form 1122 for each subsidiary
+  > The first consolidated return needs the affiliations schedule (Form 851) and a consent (Form 1122) from each subsidiary, here Cub Supply and Kodiak Realty.
+
+The group makes the election by filing a consolidated return by Bear Co.'s due date, including extensions. Form 851, which lists the members, their ownership, and their shares of the estimated tax payments, goes with every consolidated return. Form 1122 is each subsidiary's consent, and in the group's first year every subsidiary signs one. For 2027, the group must file a consolidated return again, with Form 851 but without new Forms 1122 for Cub Supply and Kodiak Realty.
+
+</MultipleChoice>
+
 ### Members Joining and Leaving {/* #members-joining-and-leaving */}
 
 A corporation becomes or stops being a member **at the end of the day** its ownership changes, and its tax year ends at that point. Its income for the part of the year before it joins goes on its own separate return (or another group's consolidated return), and its income from the next day on goes on the group's return. The same split happens in reverse when a member leaves. Unless the parties elect to allocate the year's items ratably by day, each part of the year uses the member's actual results.
@@ -61,6 +95,23 @@ Leaving has three further consequences:
 - **It cannot come back quickly.** A corporation that leaves generally cannot rejoin the same group's consolidated return until the 61st month after its first tax year outside the group, unless the IRS waives the rule (§1504(a)(3)).
 
 A corporation that joins brings its own NOLs with it, but the group's use of those losses is limited (see [Losses Brought Into the Group](#losses-brought-into-the-group-srly-and-382) below).
+
+<MultipleChoice>
+
+Bear Co. and its wholly owned subsidiary Cub Supply Inc. file calendar-year consolidated returns. In 2025, Bear Co. sold land to Cub Supply at a \$40,000 gain, which is still deferred because Cub Supply still holds the land. At the end of the day on September 30, 2026, Bear Co. sells all of the Cub Supply stock to an unrelated buyer. Cub Supply's taxable income is \$90,000 for January 1 through September 30 and \$30,000 for October 1 through December 31, and no election is made to allocate the year's items ratably. What total amount of Cub Supply's income and Bear Co.'s deferred gain is included in the group's 2026 consolidated return?
+
+- \$40,000
+  > This leaves all of Cub Supply's 2026 income off the group's return. Cub Supply was a member through the end of the day on September 30, so its income through that day belongs on the group's return.
+- \$90,000
+  > This leaves out the deferred gain. When Cub Supply leaves the group, the matching rule can no longer work, so Bear Co. takes the \$40,000 into account immediately before Cub Supply leaves.
+- [o] \$130,000
+  > The group's return includes Cub Supply's \$90,000 of income through September 30 and Bear Co.'s \$40,000 deferred gain, accelerated because Cub Supply leaves the group.
+- \$160,000
+  > This includes Cub Supply's income for the whole year. Its income from October 1 on goes on its own separate return.
+
+Cub Supply stops being a member at the end of the day on September 30, so its year splits there: \$90,000 goes on the group's 2026 return and \$30,000 on Cub Supply's separate return for October through December. Because the member holding the land is leaving the group, Bear Co.'s deferred \$40,000 gain is taken into account immediately before Cub Supply leaves, on the group's return. The group reports \$90,000 + \$40,000 = \$130,000 of these items.
+
+</MultipleChoice>
 
 ### Advantages and Disadvantages {/* #advantages-and-disadvantages */}
 
@@ -109,6 +160,23 @@ If you studied consolidated financial statements for FAR, steps 1 and 2 will loo
 
 Two other OBBBA changes reach a consolidated computation. The **§163(j)** limit on business interest is computed once for the group, on consolidated adjusted taxable income, which for tax years beginning after 2024 again adds back depreciation and amortization; interest on loans between members is ignored for this purpose. And while OBBBA made **100% bonus depreciation** permanent for property acquired after January 19, 2025, a member that buys used property from another member cannot claim it, because property acquired from a member of the same controlled group does not qualify.
 
+<MultipleChoice>
+
+Panda Industries and its wholly owned subsidiary Panda Retail file a consolidated return for 2026. The group's adjusted CTI is \$1,800,000: Panda Industries' items contribute \$1,900,000, and Panda Retail's items are a \$100,000 loss. Panda Industries gives \$90,000 in cash to public charities, and Panda Retail gives \$40,000. What is the group's 2026 charitable contribution deduction?
+
+- \$71,000
+  > This applies the limits member by member: Panda Industries deducts \$90,000 less a \$19,000 floor, and Panda Retail, with a loss, deducts nothing. A group applies the limits once, to adjusted CTI.
+- [o] \$112,000
+  > The group's \$130,000 of contributions is below the \$180,000 cap (10% of adjusted CTI), and the floor is 1% of \$1,800,000, or \$18,000.
+- \$121,000
+  > This subtracts a 0.5% floor of \$9,000. That is the individual floor; a corporation's floor is 1% of taxable income, here of adjusted CTI.
+- \$130,000
+  > This leaves out the 1% floor that applies to corporations starting in 2026.
+
+Charitable contributions are a consolidated item. The members' gifts are added together (\$130,000) and tested against limits based on the group's adjusted CTI of \$1,800,000: a 1% floor of \$18,000 and a 10% cap of \$180,000. The contributions are under the cap, so the group deducts \$130,000 - \$18,000 = \$112,000. Panda Retail's loss does not keep its gifts from counting, because the limits look at the group's income, not the member's.
+
+</MultipleChoice>
+
 ---
 
 ## Intercompany Transactions {/* #intercompany-transactions */}
@@ -128,6 +196,23 @@ S's gain is not erased. It waits until B does something with the asset that woul
 When one member sells inventory to another, S's profit is deferred until B sells the goods to an outsider. B's cost of goods sold reflects the price it paid S, so the group is taxed on the right total once both members' items are counted.
 
 > **Example:** In 2026, Panda Industries sells goods that cost \$150,000 to its subsidiary Panda Retail for \$200,000, a \$50,000 intercompany profit. By year-end, Panda Retail has resold 60% of the goods to customers. Panda Industries takes **\$30,000** (60% × \$50,000) of its profit into account in 2026 and defers the **\$20,000** on goods still in Panda Retail's inventory. When Panda Retail sells the rest in 2027, Panda Industries takes the remaining \$20,000 into account.
+
+<MultipleChoice>
+
+In 2026, Grizzly Inc. sells goods that cost \$180,000 to its wholly owned subsidiary Sun Bear Sporting Inc. for \$300,000. By year end, Sun Bear Sporting has resold 70% of the goods to customers. Computed as if each filed alone, Grizzly's taxable income is \$600,000, including the full profit on the sale, and Sun Bear Sporting's is \$100,000. There are no other intercompany transactions and no consolidated items. What is the group's 2026 consolidated taxable income?
+
+- \$580,000
+  > This eliminates the whole \$120,000 profit. The profit on the 70% of the goods resold to customers is earned by the group in 2026.
+- \$610,000
+  > This defers 30% of the \$300,000 sale price, \$90,000. Only the profit on the goods still held is deferred, 30% of \$120,000.
+- \$616,000
+  > This defers the profit on the 70% that was resold, \$84,000. Profit is deferred only on goods still in Sun Bear Sporting's inventory.
+- [o] \$664,000
+  > The members' income totals \$700,000, and the profit on the 30% of goods still in Sun Bear Sporting's inventory, 30% × \$120,000 = \$36,000, is deferred.
+
+Grizzly's intercompany profit is \$300,000 - \$180,000 = \$120,000. By year end the group has sold 70% of the goods to outsiders, so \$84,000 of the profit stays in 2026 income; the \$36,000 on goods still in Sun Bear Sporting's inventory is deferred until it sells them. CTI is \$600,000 + \$100,000 - \$36,000 = \$664,000.
+
+</MultipleChoice>
 
 ### Land and Other Property Held by the Group {/* #land-and-other-property-held-by-the-group */}
 
@@ -153,6 +238,23 @@ When B buys depreciable property from S, B depreciates its higher cost. S's gain
 > Panda Retail continues Panda Industries' depreciation on the first \$80,000 of its basis, \$10,000 a year, and depreciates the \$50,000 of extra basis as new 10-year property, \$5,000 a year, for a total of \$15,000. Each year, Panda Industries takes **\$5,000** of its gain into account as ordinary income. The group's net deduction stays at \$10,000, as if the sale had not happened.
 >
 > If Panda Retail sells the equipment to an outsider on January 1, 2028 for \$110,000, its basis is \$100,000 (\$130,000 - 2 × \$15,000), so it reports a \$10,000 gain, and Panda Industries takes the remaining **\$40,000** (\$50,000 - 2 × \$5,000) into account. The group's total gain is \$50,000, which equals \$110,000 minus the \$60,000 basis a single corporation would have had after four years of \$10,000 depreciation.
+
+<MultipleChoice>
+
+On January 1, 2024, Bear Co. bought equipment for \$80,000 and began depreciating it straight-line over 8 years. On January 1, 2026, when its adjusted basis is \$60,000, Bear Co. sells it to its wholly owned subsidiary Cub Supply Inc. for \$92,000. Cub Supply continues Bear Co.'s depreciation of \$10,000 a year on \$60,000 of its basis and depreciates the \$32,000 excess straight-line over 8 years as new property. On January 1, 2028, Cub Supply sells the equipment to an unrelated buyer for \$70,000. Ignore conventions and bonus depreciation. What total gain does the group report in 2028 on these transactions?
+
+- \$6,000
+  > This is only Cub Supply's gain on the sale. Bear Co. also takes the rest of its deferred gain into account when the equipment leaves the group.
+- \$24,000
+  > This is only Bear Co.'s remaining deferred gain. Cub Supply also reports its own \$6,000 gain on the sale.
+- [o] \$30,000
+  > Cub Supply's gain is \$70,000 - \$64,000 = \$6,000, and Bear Co. takes into account the \$24,000 of its gain still deferred after matching Cub Supply's extra depreciation in 2026 and 2027.
+- \$38,000
+  > This adds Bear Co.'s whole \$32,000 gain to Cub Supply's \$6,000. Bear Co. already took \$4,000 into account in each of 2026 and 2027, matching Cub Supply's extra depreciation.
+
+Cub Supply's depreciation is \$10,000 + \$32,000 ÷ 8 = \$14,000 a year, so its basis on January 1, 2028, is \$92,000 - \$28,000 = \$64,000, and it reports a \$6,000 gain. Bear Co. took \$4,000 of its \$32,000 gain into account in each of 2026 and 2027 to offset Cub Supply's extra depreciation, and it takes the remaining \$24,000 into account in 2028. The group's \$30,000 equals the gain a single corporation would have had: \$70,000 less a \$40,000 basis after four years of \$10,000 depreciation.
+
+</MultipleChoice>
 
 ### Services, Rent, and Interest {/* #services-rent-and-interest */}
 
@@ -294,6 +396,23 @@ When a group buys 80% or more of a loss corporation at once, the purchase is bot
 >
 > In 2026, the Grizzly group's CTI before the NOL deduction is \$900,000, of which Sun Bear Sporting's items contribute \$100,000. The SRLY limit is 80% × \$100,000 = **\$80,000**. The group's own 80% limit (\$720,000) is not the constraint. The group deducts \$80,000 of Sun Bear Sporting's NOL, so CTI is \$820,000 and the tax is \$172,200. The other **\$220,000** carries forward, still usable only against future income from Sun Bear Sporting.
 
+<MultipleChoice>
+
+Panda Industries has owned 75% of Honey Supply Inc. since 2020. At the close of December 31, 2025, it buys another 10%, and Honey Supply joins the Panda group for 2026. Panda's ownership rose only 10 points within three years, so there is no ownership change under §382. Honey Supply brings a \$400,000 NOL from 2024. In 2026, the group's CTI before the NOL deduction is \$1,000,000, of which Honey Supply's items contribute \$150,000. What is the group's 2026 CTI?
+
+- \$600,000
+  > This deducts the whole \$400,000 NOL as if it were the group's own loss. Honey Supply's NOL arose before it joined the group, so it is a SRLY loss.
+- \$680,000
+  > This deducts 80% of the NOL, \$320,000. The 80% limit applies to income, here Honey Supply's \$150,000 contribution to CTI, not to the loss.
+- \$850,000
+  > This limits the deduction to Honey Supply's \$150,000 contribution but leaves out the 80% limit, which applies to that contribution for a loss arising after 2017.
+- [o] \$880,000
+  > The SRLY limit is 80% × \$150,000 = \$120,000, well under the group's own 80% limit of \$800,000, so CTI is \$1,000,000 - \$120,000.
+
+Because Honey Supply joined without an ownership change, the SRLY rule, not §382, limits its NOL. The group can deduct the loss only against Honey Supply's own contribution to CTI, \$150,000, and only 80% of it because the loss arose after 2017: \$120,000. CTI is \$880,000, and the other \$280,000 of the NOL carries forward, still usable only against Honey Supply's future income in the group.
+
+</MultipleChoice>
+
 ---
 
 ## Basis in Subsidiary Stock {/* #basis-in-subsidiary-stock */}
@@ -309,6 +428,23 @@ Because a subsidiary's income is taxed on the group's return, the parent's basis
 A deferred intercompany gain changes basis only when it is taken into account. If the negative adjustments exceed the parent's basis, the result is negative basis, called an **excess loss account**, which is taken into income if the parent sells the stock or the subsidiary leaves the group.
 
 > **Example:** At the start of 2026, Bear Co.'s basis in its Kodiak Realty stock is \$800,000. In the worked case, the group uses Kodiak's \$150,000 ordinary loss and \$50,000 §1231 gain, a net taxable loss of \$100,000. Assume no tax is allocated to Kodiak and it pays no dividends. Bear Co.'s basis falls to **\$700,000**. In 2027, Kodiak's \$60,000 loss and its \$30,000 gain on the land together reduce the basis by another \$30,000, to **\$670,000**. Cub Supply's \$100,000 land gain increases Bear Co.'s basis in Cub Supply in 2027, the year it is taken into account, not 2026. Cub Supply's \$60,000 dividend in 2026 reduces that basis.
+
+<MultipleChoice>
+
+At the start of 2026, Bear Co.'s basis in its Cub Supply Inc. stock is \$400,000. For 2026, Cub Supply contributes \$150,000 of taxable income to CTI and earns \$10,000 of tax-exempt interest on municipal bonds. It is allocated \$31,500 of the group's federal income tax and pays Bear Co. a \$60,000 dividend. Cub Supply also sold land to Bear Co. in 2026 at a \$20,000 gain. That gain is deferred because Bear Co. still holds the land, and it is not included in the \$150,000. What is Bear Co.'s basis in the Cub Supply stock at the end of 2026?
+
+- [o] \$468,500
+  > \$400,000 + \$150,000 of taxable income + \$10,000 of tax-exempt income - \$31,500 of allocated tax - \$60,000 dividend.
+- \$488,500
+  > This adds the \$20,000 deferred gain. A deferred intercompany gain changes basis only in the year it is taken into account.
+- \$500,000
+  > This does not subtract the \$31,500 of federal income tax allocated to Cub Supply, a noncapital, nondeductible expense that reduces basis.
+- \$528,500
+  > This does not subtract the \$60,000 dividend. Distributions to the parent reduce its basis in the subsidiary's stock.
+
+Bear Co.'s basis rises by Cub Supply's \$150,000 of taxable income and its \$10,000 of tax-exempt income, and falls by the \$31,500 of tax allocated to Cub Supply and the \$60,000 dividend: \$400,000 + \$160,000 - \$91,500 = \$468,500. The \$20,000 land gain will increase the basis in the year Cub Supply takes it into account, when Bear Co. sells the land outside the group or the gain is accelerated.
+
+</MultipleChoice>
 
 ---
 

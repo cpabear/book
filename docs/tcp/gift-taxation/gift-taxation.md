@@ -125,6 +125,23 @@ Tuition and medical expenses paid directly are left out from the start, because 
 >
 > Morgan files Form 709 because the gifts to Alex and Pat exceed the annual exclusion. The \$37,000 of taxable gifts uses part of Morgan's unified credit; no gift tax is due.
 
+<MultipleChoice>
+
+In 2027, Sam gives \$70,000 in cash to Sam's daughter and \$30,000 in cash to a nephew. Sam also pays \$45,000 of tuition directly to the university Sam's granddaughter attends. Sam's spouse, Pat, a U.S. citizen, makes no gifts, and Sam and Pat elect to split gifts. The annual exclusion for 2027 is \$20,000. What amount of taxable gifts does Sam report for 2027?
+
+- [o] \$15,000
+  > With gift splitting, Sam is treated as giving \$35,000 to the daughter and \$15,000 to the nephew. After a \$20,000 exclusion for each donee, only \$15,000 of the gift to the daughter is taxable.
+- \$17,500
+  > This treats the tuition as a split gift of \$22,500 per spouse, \$2,500 of it taxable. Tuition paid directly to the school is not a gift at all.
+- \$30,000
+  > This applies one \$20,000 exclusion to Sam's \$50,000 half of all the gifts. The annual exclusion is allowed once per donee, so the nephew's \$15,000 is fully excluded.
+- \$60,000
+  > This ignores the gift-splitting election and charges Sam with the full gifts: \$50,000 to the daughter and \$10,000 to the nephew after exclusions.
+
+Gift splitting treats each gift to a third party as made half by each spouse, and each spouse gets an annual exclusion for each donee. Sam's half is \$35,000 to the daughter (\$15,000 taxable) and \$15,000 to the nephew (fully excluded). The tuition is paid directly to the university, so it is not a gift and needs no exclusion. Sam reports \$15,000 of taxable gifts, and Pat reports the same \$15,000.
+
+</MultipleChoice>
+
 ### Gift Tax Owed {/* #gift-tax-owed */}
 
 When cumulative taxable gifts exceed the basic exclusion amount, gift tax is due. The computation is:
@@ -144,6 +161,23 @@ When cumulative taxable gifts exceed the basic exclusion amount, gift tax is due
 > | **Gift tax due** | **\$400,000** |
 >
 > The shortcut gives the same answer: the \$1,000,000 by which cumulative gifts exceed the \$15,000,000 exclusion, taxed at 40%.
+
+<MultipleChoice>
+
+Dana made \$12,000,000 of taxable gifts in 2026, when the basic exclusion amount was \$15,000,000, and the unified credit sheltered all of them. In 2027, Dana makes another \$4,000,000 of taxable gifts. The basic exclusion amount for 2027 is \$15,480,000, and the gift tax rate on cumulative transfers above \$1,000,000 is 40%. What amount of gift tax does Dana owe for 2027?
+
+- \$0
+  > This tests the 2027 gifts alone against the exclusion. The gift tax is cumulative, and the \$12,000,000 of earlier gifts already used most of the credit.
+- [o] \$208,000
+  > Cumulative taxable gifts of \$16,000,000 exceed the 2027 basic exclusion amount of \$15,480,000 by \$520,000, which is taxed at 40%.
+- \$400,000
+  > This measures the excess against the 2026 exclusion amount of \$15,000,000. The credit for 2027 is based on the 2027 basic exclusion amount.
+- \$1,600,000
+  > This taxes all \$4,000,000 of 2027 gifts at 40%. Dana still had enough credit left to shelter \$3,480,000 of them.
+
+The tentative tax on all \$16,000,000 of taxable gifts is \$6,345,800, and on the earlier \$12,000,000 it is \$4,745,800, so the 2027 gifts add \$1,600,000 of tax before the credit. The 2027 unified credit is \$6,137,800, of which \$4,745,800 was used on the earlier gifts, leaving \$1,392,000. Gift tax due is \$1,600,000 - \$1,392,000 = \$208,000, the same as 40% of the \$520,000 by which cumulative gifts exceed \$15,480,000.
+
+</MultipleChoice>
 
 ---
 
@@ -173,6 +207,23 @@ Giving away loss property usually wastes the loss: neither the donor nor, in mos
 To reduce a donor's future estate, give the property with the **highest expected appreciation**. The gift is valued now, at its current FMV, and everything it earns or gains afterward stays out of the estate.
 
 > **Example:** Lee, the founder of Polar Inc., expects an estate well above the exclusion. He owns two assets, each worth \$500,000 today: Property X, expected to grow to \$2,000,000 over 10 years, and Property Y, expected to stay level. Giving Property X uses the same \$500,000 of exclusion (less the annual exclusion) as giving Property Y, but it keeps \$1,500,000 of growth out of Lee's estate and can save up to 40% × \$1,500,000 = **\$600,000** of estate tax. Before recommending it, compare that saving with the income tax the donee will owe on the built-in gain that a step-up at death would have erased.
+
+<MultipleChoice>
+
+Jordan, the founder of Panda Industries, expects an estate well above the basic exclusion amount and plans to give a child one asset worth \$600,000 this year. Which of the following assets should Jordan give to reduce the future estate the most?
+
+- Treasury bonds with a basis of \$600,000, expected to hold their value
+  > The bonds use \$600,000 of exclusion and remove only their current value. With no expected growth, nothing more leaves the estate.
+- Kodiak Corp. stock with a basis of \$700,000, expected to rise 10%
+  > This stock is worth less than its basis, so a gift wastes the \$100,000 loss, and its expected growth is small. Jordan should sell it, deduct the loss, and give cash instead.
+- Farmland with a basis of \$100,000, expected to rise 40%
+  > The land would remove \$240,000 of growth, less than the Polar Inc. stock, and it carries a \$500,000 built-in gain that a step-up at death would erase.
+- [o] Polar Inc. stock with a basis of \$550,000, expected to double
+  > The stock is expected to grow by \$600,000 after the gift, the most of any choice, and all of that growth stays out of Jordan's estate. Its built-in gain is only \$50,000, so little step-up is lost.
+
+Each asset uses the same \$600,000 of exclusion (less the annual exclusion), because a gift is valued when it is made. The saving comes from growth after the gift: the Polar Inc. stock is expected to keep \$600,000 of growth out of the estate, which could save up to 40% × \$600,000 = \$240,000 of estate tax. Its small built-in gain means the child gives up little by taking Jordan's carryover basis instead of a stepped-up basis at death.
+
+</MultipleChoice>
 
 ### Shifting Income to Lower-Bracket Family Members {/* #shifting-income-to-lower-bracket-family-members */}
 

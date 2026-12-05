@@ -47,6 +47,8 @@ If Riley's options above had been NQSOs, Riley would report \$30,000 of wages at
 
 The **§83(b) election** lets a holder of restricted stock (not RSUs) recognize the income at grant instead. It must be filed within **30 days** after the stock is transferred. The election is a bet that the stock will rise: the ordinary income is locked in at the low grant-date value, later appreciation is capital gain, and the capital gain holding period starts at grant. The risk is forfeiture. If the employee leaves before vesting and forfeits the shares, no deduction is allowed for the income already reported.
 
+With or without the election, the employee's basis in the shares is the amount paid for them plus the ordinary income reported, and the capital gain holding period starts on the date that income is recognized: at grant with the election, at vesting without it.
+
 > **Example:** Bear Co. grants Casey 1,000 restricted shares worth \$5 each, vesting in three years. At vesting the shares are worth \$40, and Casey sells them two years after vesting for \$60.
 >
 > | Item | No Election | §83(b) Election |
@@ -58,6 +60,23 @@ The **§83(b) election** lets a holder of restricted stock (not RSUs) recognize 
 > | **Total income** | **\$60,000** | **\$60,000** |
 >
 > Total income is the same either way. The election converts \$35,000 of ordinary income into long-term capital gain. The price is paying tax on \$5,000 at grant, with no deduction if Casey later forfeits the shares.
+
+<MultipleChoice>
+
+On March 1, 2026, Grizzly Inc. transfers 2,000 restricted shares to its employee Jamie, who pays \$1 per share. The shares are worth \$8 each that day and vest on March 1, 2028, if Jamie is still employed. Jamie files a timely §83(b) election. The shares are worth \$25 each when they vest, and Jamie sells all of them on June 1, 2029, for \$30 per share. What amount of long-term capital gain does Jamie report on the sale?
+
+- \$10,000
+  > This ignores the election. Without it, Jamie would report \$48,000 of ordinary income at vesting and take a \$50,000 basis, leaving \$10,000 of gain. The election fixed the ordinary income at grant instead.
+- [o] \$44,000
+  > Jamie's basis is the \$2,000 paid plus the \$14,000 of ordinary income reported at grant, or \$16,000, so the gain is \$60,000 - \$16,000. The holding period began at grant, so the gain is long-term.
+- \$46,000
+  > This uses only the \$14,000 of income reported at grant as basis and leaves out the \$2,000 Jamie paid for the shares.
+- \$58,000
+  > This uses only the \$2,000 Jamie paid as basis. The \$14,000 of ordinary income Jamie reported at grant is also part of basis, or it would be taxed twice.
+
+The §83(b) election makes Jamie report ordinary income at grant equal to the shares' value less the amount paid: (\$8 - \$1) × 2,000 = \$14,000. Nothing is reported at vesting. Jamie's basis is the amount paid plus the income reported, \$2,000 + \$14,000 = \$16,000, and the holding period starts at grant, so the sale for \$60,000 produces \$44,000 of long-term capital gain. Over the whole period Jamie reports \$58,000 of income (the \$60,000 sale price less the \$2,000 paid), but only \$14,000 of it is ordinary income.
+
+</MultipleChoice>
 
 ---
 
@@ -100,6 +119,23 @@ The ISO bargain element is the most commonly tested AMT adjustment. When a quest
 
 :::
 
+<MultipleChoice>
+
+Morgan, who files as single, exercises incentive stock options in 2026 and still holds the shares at year end. The bargain element at exercise is \$100,000. Morgan's 2026 regular taxable income is \$420,000, after \$55,000 of itemized deductions made up of \$40,000 of state and local taxes and \$15,000 of charitable contributions, and Morgan has no other AMT adjustments or preferences. For 2026, the AMT exemption for a single filer is \$90,100, reduced by 50% of AMTI above \$500,000. What is Morgan's AMT exemption for 2026?
+
+- [o] \$60,100
+  > AMTI is \$420,000 + \$40,000 + \$100,000 = \$560,000, which is \$60,000 over the threshold. The exemption falls by 50% of that excess, or \$30,000.
+- \$75,100
+  > This reduces the exemption by 25 cents per dollar, the rule before 2026. OBBBA doubled the phase-out rate to 50 cents starting in 2026.
+- \$80,100
+  > This leaves out the \$40,000 of state and local taxes, which are not deductible for AMT and must be added back. AMTI of \$520,000 would cut the exemption by only \$10,000.
+- \$90,100
+  > This leaves out the ISO bargain element. It is an AMT adjustment in the year of exercise even though it is not regular income, and it pushes AMTI over the threshold.
+
+AMTI starts with regular taxable income of \$420,000, adds back the \$40,000 of state and local taxes deducted for regular tax, and adds the \$100,000 ISO bargain element, for \$560,000. The charitable contributions are deductible for AMT too, so they stay out. The exemption is \$90,100 - 50% × (\$560,000 - \$500,000) = \$60,100. A large ISO exercise both creates AMTI and shrinks the exemption, which is why the faster phase-out makes AMT more likely after a big exercise.
+
+</MultipleChoice>
+
 ---
 
 ## Tax on a Child's Unearned Income (Kiddie Tax) {/* #tax-on-a-childs-unearned-income-kiddie-tax */}
@@ -120,6 +156,23 @@ The child's unearned income (interest, dividends, capital gains, and other inves
 The child normally reports the kiddie tax on the child's own return (Form 8615). If the child's only income is interest and dividends below an indexed ceiling, the parent can instead elect to include it on the parent's return (Form 8814), which avoids a separate return but can raise the parent's AGI and shrink the parent's AGI-based benefits.
 
 Because the kiddie tax reaches only current income, gifts to children work better when the property produces little current income: growth stock that will not be sold until the child is older, or tax-exempt bonds. Accounts that defer income, such as a 529 plan or a Trump account (see [Personal Financial Planning](/tcp/personal-financial-planning)), avoid the kiddie tax while the money stays in the account.
+
+<MultipleChoice>
+
+In 2027, Dana's 15-year-old child has \$6,000 of taxable interest from bonds the child's grandparents gave the child, and no other income. Dana's marginal rate is 35%, and the child's own rate is 10%. For 2027, the child's standard deduction is \$1,400, and the kiddie tax reaches unearned income above \$2,800. What is the child's 2027 income tax?
+
+- \$460
+  > This taxes all \$4,600 of taxable income at the child's 10% rate and ignores the kiddie tax. The child is under 18 and has a living parent, so unearned income above \$2,800 is taxed at Dana's rate.
+- \$1,120
+  > This is only the tax on the \$3,200 of net unearned income at Dana's 35% rate. The child also owes 10% on the \$1,400 layer taxed at the child's own rate.
+- [o] \$1,260
+  > The first \$1,400 is offset by the standard deduction, the next \$1,400 is taxed at 10% (\$140), and the remaining \$3,200 is taxed at 35% (\$1,120).
+- \$1,610
+  > This taxes everything above the standard deduction at Dana's rate. Only unearned income above \$2,800 is net unearned income; the layer between \$1,400 and \$2,800 is taxed at the child's rate.
+
+The child's \$6,000 of interest splits into three layers: \$1,400 offset by the child's standard deduction, \$1,400 taxed at the child's 10% rate (\$140), and \$3,200 of net unearned income taxed at Dana's 35% rate (\$1,120). The child's tax is \$1,260. Who gave the child the bonds does not matter; the kiddie tax looks at the child's age and support, whether a parent is living, and the amount of unearned income.
+
+</MultipleChoice>
 
 ---
 
@@ -153,6 +206,23 @@ The exclusion covers **earned income only** (wages, salaries, and self-employmen
 Two rules surprise people. First, the exclusion does not remove income from the bottom of the rate schedule. Under the **stacking rule**, the remaining income is taxed at the rates that would apply if the excluded income were still included. Second, the FEIE is an income tax rule only: self-employment tax is still due on excluded self-employment income.
 
 > **Example:** Kodiak Partners sends Avery, a U.S. citizen, to work in Germany for all of 2026 at a salary of \$150,000. Avery meets the physical presence test and elects the exclusion (\$132,900 for 2026). Only \$17,100 of salary is taxable, but it is taxed at the rates that apply to income between \$132,900 and \$150,000, not at the 10% and 12% rates. When the foreign country's tax rate is higher than the U.S. rate, the foreign tax credit alone often eliminates U.S. tax on the salary, so the exclusion adds little.
+
+<MultipleChoice>
+
+Avery, a U.S. citizen, lives in Country X for all of 2027 and works there as a self-employed consultant, earning \$160,000 of net self-employment income. Avery also earns \$4,000 of interest from a Country X bank. The United States has no social security (totalization) agreement with Country X. Avery meets the physical presence test and elects the foreign earned income exclusion, which is \$137,300 for 2027. Which of the following statements about Avery's 2027 U.S. taxes is correct?
+
+- [o] The excluded earnings are still subject to self-employment tax.
+  > The exclusion is an income tax rule only. Self-employment tax is figured on all of Avery's net earnings, including the \$137,300 excluded from income.
+- The \$4,000 of interest is also excluded from gross income.
+  > The exclusion covers only earned income, such as wages and self-employment income. Interest is investment income, so it stays taxable.
+- The \$22,700 of taxable earnings is taxed starting at the 10% rate.
+  > Under the stacking rule, the remaining income is taxed at the rates that would apply if the excluded \$137,300 were still included, not from the bottom of the rate schedule.
+- Country X tax on the excluded earnings is eligible for the credit.
+  > No foreign tax credit is allowed for foreign tax on income that has been excluded. Only tax on income Avery does not exclude can be credited.
+
+The foreign earned income exclusion removes up to \$137,300 of Avery's consulting income from income tax, and does nothing else. The \$22,700 that remains is taxed at the rates for income above \$137,300 (the stacking rule), the bank interest is fully taxable because it is not earned income, foreign tax on the excluded income cannot also be credited, and self-employment tax still applies to all of Avery's net earnings.
+
+</MultipleChoice>
 
 ---
 
@@ -233,6 +303,23 @@ Owners of partnerships and S corporations can often do better through a **pass-t
 
 > **Example:** In 2026, a married couple filing jointly has taxable income of \$900,000 before this rule and \$100,000 of itemized deductions. Taxable income plus itemized deductions is \$1,000,000, which is \$231,300 above the start of the 37% bracket (\$768,700 for 2026). The lesser amount is the \$100,000 of deductions, so the reduction is 2/37 × \$100,000 = \$5,405.
 
+<MultipleChoice>
+
+In 2026, Jordan, who files as single, has MAGI of \$545,000, pays \$36,000 of state income and property taxes, and pays \$18,000 of home mortgage interest. For 2026, the SALT cap is \$40,400, reduced by 30% of MAGI above \$505,000 but not below \$10,000. What amount of state and local taxes can Jordan deduct as an itemized deduction for 2026?
+
+- \$10,000
+  > This uses the cap's floor, which was also the cap before 2025. Jordan's MAGI is only \$40,000 over the threshold, so the reduced cap is well above \$10,000.
+- \$24,000
+  > This subtracts the \$12,000 reduction from the taxes Jordan paid. The phase-down reduces the cap, and Jordan deducts the lesser of the taxes paid and the reduced cap.
+- [o] \$28,400
+  > The cap falls by 30% × (\$545,000 - \$505,000) = \$12,000, to \$28,400, which is less than the \$36,000 Jordan paid.
+- \$36,000
+  > This compares the taxes paid with the full \$40,400 cap. At Jordan's MAGI, the cap is reduced to \$28,400.
+
+The 2026 SALT cap of \$40,400 shrinks by 30% of MAGI above \$505,000: 30% × \$40,000 = \$12,000, leaving a \$28,400 cap. Jordan paid \$36,000, so the deduction is limited to \$28,400. The mortgage interest is deductible separately and does not affect the SALT limit, and Jordan's taxable income is far below the 37% bracket, so the 2/37 limit does not apply.
+
+</MultipleChoice>
+
 ### Standard Deduction or Itemize: Bunching {/* #standard-deduction-or-itemize-bunching */}
 
 Most taxpayers take the standard deduction, so the planning question is whether shifting deductible payments can push one year over the line. **Bunching** concentrates two or more years of discretionary deductions, usually charitable gifts, into one year so the taxpayer itemizes that year and takes the standard deduction in the others. Two OBBBA changes affect the math. The 0.5% floor trims the charitable deduction in each itemizing year, and starting in 2026 non-itemizers can deduct up to **\$1,000 (\$2,000 MFJ)** of cash gifts to public charities (not donor-advised funds) on top of the standard deduction.
@@ -308,6 +395,30 @@ The blueprint asks you to pick the property that minimizes the current year's ta
 > - **Sell Stock B and give the cash:** a \$50,000 deduction plus a \$10,000 capital loss Taylor can use against other gains.
 >
 > Taylor should give Stock A. If Taylor also wants out of Stock B, Taylor should sell it rather than donate it. The 0.5% floor reduces the deduction by the same amount under every option, so it does not change the choice.
+
+<MultipleChoice>
+
+In 2027, Pat, who is single and itemizes, gives two blocks of stock to a public charity and makes no other gifts:
+
+| Stock | Held | Basis | Fair market value |
+|---|---|---:|---:|
+| Polar Inc. | 4 years | \$10,000 | \$25,000 |
+| Grizzly Inc. | 7 months | 8,000 | 11,000 |
+
+Pat's AGI is \$400,000, and Pat is in the 35% bracket. What is Pat's 2027 charitable contribution deduction?
+
+- \$16,000
+  > This deducts both blocks at basis. Long-term capital gain property given to a public charity is deductible at its full fair market value.
+- [o] \$31,000
+  > The Polar Inc. stock is deductible at its \$25,000 value and the short-term Grizzly Inc. stock at its \$8,000 basis, a total of \$33,000, less the 0.5% floor of \$2,000.
+- \$33,000
+  > This leaves out the floor. Starting in 2026, itemized gifts are deductible only to the extent they exceed 0.5% of the contribution base, here 0.5% × \$400,000 = \$2,000.
+- \$34,000
+  > This deducts the Grizzly Inc. stock at its \$11,000 value. Stock held one year or less is ordinary income property, deductible only at basis.
+
+Long-term capital gain property is deductible at fair market value (\$25,000), and property held one year or less only at basis (\$8,000). The \$33,000 total is well under the AGI limits, so the only other step is the 0.5% floor: \$33,000 - \$2,000 = \$31,000. Pat is in the 35% bracket, so the 2/37 limit does not apply. Had Pat waited until the Grizzly Inc. stock had been held more than one year, it would have been deductible at its \$11,000 value.
+
+</MultipleChoice>
 
 ---
 

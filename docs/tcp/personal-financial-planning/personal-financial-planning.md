@@ -62,6 +62,23 @@ An **annuity** is a contract, usually with an insurance company, that exchanges 
 
 Buying an annuity inside an IRA or 401(k) rarely makes sense. The account already defers tax, so the annuity adds cost without adding a tax benefit.
 
+<MultipleChoice>
+
+In January of the current year, Casey, age 70, pays \$120,000 for a nonqualified annuity that pays \$1,000 a month for life, starting that month. Casey's expected return under the IRS tables is \$200,000. What amount of the 12 payments Casey receives this year is taxable?
+
+- \$0
+  > This treats the payments as a tax-free return of the investment until Casey recovers \$120,000. Annuity payments are split into tax-free and taxable parts from the first payment.
+- [o] \$4,800
+  > The exclusion ratio is \$120,000 ÷ \$200,000 = 60%, so \$600 of each payment is tax-free and \$400 is taxable: \$400 × 12.
+- \$7,200
+  > This is the tax-free part. The exclusion ratio gives the share of each payment that is excluded, not the share that is taxed.
+- \$12,000
+  > This taxes every payment in full. Casey bought the annuity with after-tax money, so part of each payment is a return of that investment.
+
+Casey's exclusion ratio is the investment in the contract divided by the expected return, \$120,000 ÷ \$200,000 = 60%. Of the \$12,000 received this year, \$7,200 is a tax-free return of investment and \$4,800 is ordinary income. Once Casey has recovered the full \$120,000, every later payment is fully taxable.
+
+</MultipleChoice>
+
 ### Employer Plans: Defined Contribution versus Defined Benefit {/* #employer-plans-defined-contribution-versus-defined-benefit */}
 
 | Feature | Defined Contribution (e.g., 401(k)) | Defined Benefit (Pension) |
@@ -90,6 +107,23 @@ The blueprint asks you to prepare a schedule that helps a client choose among pl
 > The traditional 401(k) wins because Drew deducts at 32% and pays tax at 22%. If Drew's rate in retirement were also 32%, both columns would end at \$13,600.
 
 A complete schedule adds the other rows a client cares about: each plan's contribution limit, the employer match and vesting schedule, RMD rules, access to money before retirement (loans and early withdrawal exceptions), and investment choices and fees. Non-tax factors often tip the decision. A Roth account has no lifetime RMDs, gives tax diversification when future rates are uncertain, and shelters more money when the client already contributes the maximum, because the limit applies to after-tax dollars.
+
+<MultipleChoice>
+
+Riley, a Panda Industries employee, can put \$10,000 of salary into either a traditional 401(k) or a Roth 401(k). Riley's marginal rate is 22% now and is expected to be 32% in retirement. Assume the investments in either account grow to 2.5 times their original amount before withdrawal. What after-tax amount would the traditional 401(k) provide at withdrawal?
+
+- \$13,260
+  > This taxes the contribution now and the withdrawal later. A traditional 401(k) deferral comes out of pretax salary, so the full \$10,000 is invested.
+- [o] \$17,000
+  > The full \$10,000 grows to \$25,000, and the withdrawal is taxed at 32%: \$25,000 × 68% = \$17,000.
+- \$19,500
+  > This taxes the withdrawal at today's 22% rate. A traditional withdrawal is taxed at the rate when it is made, expected to be 32%. (\$19,500 is what the Roth 401(k) provides.)
+- \$25,000
+  > This leaves out the tax at withdrawal. Traditional 401(k) distributions are ordinary income.
+
+The traditional 401(k) invests the full \$10,000, which grows to \$25,000; after 32% tax at withdrawal, Riley keeps \$17,000. The Roth 401(k) invests \$7,800 after 22% tax, which grows to \$19,500 and comes out tax-free. Because Riley's rate is expected to rise, the Roth leaves \$2,500 more after tax: a pretax account wins only when the rate at withdrawal is lower than the rate today.
+
+</MultipleChoice>
 
 ---
 
@@ -139,6 +173,23 @@ $$\text{Tax-Equivalent Yield} = \frac{\text{Tax-Exempt Yield}}{1 - \text{Margina
 
 High-income investors may also owe the 3.8% net investment income tax on taxable interest, dividends, and gains (MAGI above \$200,000, or \$250,000 for joint filers). It does not apply to tax-exempt interest, so it widens the municipal bond's advantage. If Jordan owes it, the corporate bond's after-tax return falls to 5% × (1 - 0.408) = 2.96%.
 
+<MultipleChoice>
+
+Morgan, the CFO of Kodiak Corp., is in the 35% bracket and owes the 3.8% net investment income tax on investment income. Morgan is comparing a municipal bond yielding 4% with a corporate bond yielding 6%. Ignore state income taxes. What is the municipal bond's tax-equivalent yield for Morgan?
+
+- 5.55%
+  > This multiplies the 4% yield by 1.388. The tax-equivalent yield divides the tax-exempt yield by 1 minus the combined rate.
+- 6.15%
+  > This uses only the 35% income tax rate. Taxable interest would also bear the 3.8% NIIT, so the combined rate is 38.8%.
+- [o] 6.54%
+  > 4% ÷ (1 - 0.388) = 6.54%. A taxable bond would have to yield that much to match the municipal bond after tax.
+- 10.31%
+  > This divides by the 38.8% tax rate instead of by 1 minus the rate.
+
+Taxable interest would cost Morgan 35% income tax plus 3.8% NIIT, a combined 38.8%; municipal bond interest bears neither. The tax-equivalent yield is 4% ÷ (1 - 0.388) = 6.54%. The corporate bond's 6% is lower, so the municipal bond gives the higher after-tax return: 4%, against 6% × (1 - 0.388) = 3.67% for the corporate bond.
+
+</MultipleChoice>
+
 ---
 
 ## Education Funding {/* #education-funding */}
@@ -155,6 +206,25 @@ The blueprint covers four ways to pay for postsecondary education: qualified tui
 | **K-12 expenses** | Up to \$20,000 a year starting in 2026 (was \$10,000). Since July 2025, these cover more than tuition: books, curriculum, online materials, tutoring, test fees, dual enrollment, and educational therapies. |
 | **Nonqualified distributions** | The earnings portion is ordinary income plus a 10% additional tax. The additional tax is waived to the extent of tax-free scholarships, and on the beneficiary's death or disability. |
 | **Flexibility** | Change the beneficiary to another family member; roll over to an ABLE account for a beneficiary with a disability (made permanent by OBBBA); or roll limited amounts into the beneficiary's Roth IRA once the account is 15 years old (up to \$35,000 over the beneficiary's lifetime, within the annual Roth limit) |
+
+Every distribution is part contributions and part earnings, in the same proportion as the whole account. If an account worth \$30,000 holds \$10,000 of earnings, one-third of any distribution is earnings. When a distribution is not used for qualified expenses, only that earnings portion is taxable, and only it can bear the 10% additional tax; the contributions come back tax-free because they were made with after-tax dollars.
+
+<MultipleChoice>
+
+Avery is the beneficiary of a 529 plan worth \$60,000, made up of \$40,000 of contributions and \$20,000 of earnings. In 2027, Avery receives a \$12,000 tax-free scholarship that covers all of Avery's tuition, and the account owner, Avery's parent, withdraws \$12,000 from the plan and does not use it for qualified expenses. What amount of the withdrawal is included in the parent's gross income, and what amount of additional tax is due, respectively?
+
+- \$0; \$0
+  > This treats a withdrawal up to the scholarship amount as fully tax-free. The scholarship exception waives only the 10% additional tax; the earnings are still taxed.
+- [o] \$4,000; \$0
+  > One-third of the account is earnings, so \$4,000 of the \$12,000 is income. The 10% additional tax is waived because the withdrawal does not exceed the tax-free scholarship.
+- \$4,000; \$400
+  > This taxes the earnings correctly but also charges the 10% additional tax. The additional tax is waived to the extent of tax-free scholarships.
+- \$12,000; \$0
+  > This taxes the whole withdrawal. The \$8,000 that comes from contributions is a tax-free return of after-tax money.
+
+Each distribution carries the account's mix of contributions and earnings: \$20,000 ÷ \$60,000 = one-third earnings, so \$4,000 of the \$12,000 withdrawal is earnings and \$8,000 is a return of contributions. Because the money is not used for qualified expenses, the \$4,000 is ordinary income to the parent. The 10% additional tax would normally apply to that \$4,000, but it is waived up to the amount of Avery's tax-free scholarship, so none is due.
+
+</MultipleChoice>
 
 ### Trump Accounts {/* #trump-accounts */}
 
@@ -257,6 +327,23 @@ How an asset is titled decides three things at death: who receives it, whether i
 Inherited property generally takes a basis equal to its FMV at the date of death. For spousal JTWROS property, only the decedent's half is included in the estate, so only that half gets the step-up. For community property, both halves get the step-up, even though only half is included. This is a significant income tax advantage when appreciated property is later sold.
 
 :::
+
+<MultipleChoice>
+
+Kai and Kai's brother bought land for \$200,000 as joint tenants with right of survivorship. Kai paid the entire price. When Kai dies, the land is worth \$800,000, and it passes to the brother without probate. What amount is included in Kai's gross estate?
+
+- \$0
+  > Survivorship property avoids probate, but it is still included in the gross estate. Probate and estate inclusion are separate questions.
+- \$200,000
+  > This includes the price Kai paid. The gross estate includes property at its fair market value at death.
+- \$400,000
+  > This applies the rule for spouses, who include half no matter who paid. For other joint tenants, inclusion follows each owner's contribution to the price.
+- [o] \$800,000
+  > For joint tenants who are not spouses, the estate includes the property's value in proportion to the decedent's contribution. Kai paid the whole price, so all \$800,000 is included.
+
+Joint tenancy with right of survivorship passes Kai's interest to the brother automatically, without probate, but the land is still part of Kai's gross estate. Because the joint tenants are not spouses, the amount included depends on who paid for the property. Kai furnished the whole \$200,000, so the full \$800,000 value at death is included, and the brother takes an \$800,000 basis in the land.
+
+</MultipleChoice>
 
 ### Beneficiary Designations {/* #beneficiary-designations */}
 
