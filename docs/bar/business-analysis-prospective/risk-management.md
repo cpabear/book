@@ -82,6 +82,23 @@ For each significant risk, management chooses a response. COSO 2017 lists five:
 
 Sharing usually means insurance, hedging, or outsourcing. The risk does not disappear; a counterparty bears it in exchange for a premium or fee.
 
+<MultipleChoice>
+
+Kodiak Partners has agreed to pay a Canadian supplier 5,000,000 Canadian dollars in six months. A sharp rise in the Canadian dollar would push the cost of the order beyond the tolerance Kodiak's CFO has set for currency exposure. To stay within that tolerance, Kodiak enters into a forward contract with its bank to buy 5,000,000 Canadian dollars in six months at a fixed rate. Under the COSO Enterprise Risk Management framework, which type of risk response has Kodiak chosen?
+
+- Accept
+  > Accepting means taking no action because the risk is already within appetite. Kodiak acted because the exposure exceeded its tolerance.
+- Avoid
+  > Avoiding means exiting the activity that creates the risk, for example by buying from a domestic supplier instead. Kodiak kept the Canadian purchase and its exposure to the Canadian dollar.
+- Reduce
+  > Reducing means acting to lower a risk's likelihood or impact, often inside the entity, such as by strengthening controls or adding suppliers. COSO classifies hedging, which moves the risk to another party, as sharing.
+- [o] Share
+  > The forward contract transfers the currency risk to the bank, which takes the other side of the exchange. COSO lists hedging, along with insurance and outsourcing, as ways to share a risk.
+
+COSO's ERM framework names five risk responses: accept, avoid, pursue, reduce, and share. Kodiak keeps the purchase but passes the effect of currency movements to a counterparty, which is sharing. The risk does not disappear: the bank bears it, and Kodiak gives up any gain if the Canadian dollar falls. What remains is the residual risk, which the hedge brings back within Kodiak's tolerance.
+
+</MultipleChoice>
+
 ---
 
 ## ESG Risk Management {/* #esg-risk-management */}
@@ -208,3 +225,20 @@ The bonds bring in \$1,000,000 of cash, and the buyback pays it out, so total as
 | ROE | \$450,000 ÷ \$3,000,000 = 15.0% | \$405,000 ÷ \$2,000,000 = 20.3% |
 
 Leverage more than doubles. ROA falls because of the interest. ROE rises, because the assets earn more (9% after tax, before the new interest) than the debt costs after tax (4.5%), and the earnings are now spread over a smaller equity base. With fewer shares outstanding, EPS would also likely rise. Management has to weigh those gains against the higher financial risk and any loan covenants that limit leverage.
+
+<MultipleChoice>
+
+Polar Inc. has total assets of \$8,000,000, total liabilities of \$3,000,000, equity of \$5,000,000, and net income of \$600,000. Its assets include \$1,500,000 of cash and short-term investments that earn 4% a year, and its current ratio is 2.5. Polar proposes to use \$1,000,000 of that cash to repurchase its own common stock. Its income tax rate is 25%. If nothing else changes, what would Polar's return on equity be after the repurchase, measured as net income divided by equity after the repurchase?
+
+- 11.40%
+  > This lowers net income for the lost interest but divides by the original \$5,000,000 of equity. The repurchase also reduces equity by \$1,000,000.
+- 14.00%
+  > This subtracts the \$40,000 of lost interest before tax. Giving up taxable interest also lowers income tax by \$10,000, so net income falls by only \$30,000.
+- [o] 14.25%
+  > Net income falls by the after-tax interest given up, \$1,000,000 × 4% × (1 - 25%) = \$30,000, to \$570,000, and equity falls to \$4,000,000: \$570,000 ÷ \$4,000,000 = 14.25%.
+- 15.00%
+  > This divides the original \$600,000 of net income by the smaller equity. The cash used for the repurchase was earning interest, so net income falls too.
+
+Apply the transaction to every affected account. The repurchase removes \$1,000,000 of cash and \$1,000,000 of equity, leaving equity of \$4,000,000. It also removes the interest that cash earned: \$40,000 before tax, or \$30,000 after tax, so net income falls to \$570,000. ROE rises from 12.00% (\$600,000 ÷ \$5,000,000) to 14.25%, because the cash earned only 3% after tax, far less than the 12% return on equity. ROA rises too, from 7.5% to about 8.1% (\$570,000 ÷ \$7,000,000), because the idle cash earned less than the other assets. The cost is liquidity: Polar's current ratio falls, and it has less cash to absorb a bad quarter.
+
+</MultipleChoice>

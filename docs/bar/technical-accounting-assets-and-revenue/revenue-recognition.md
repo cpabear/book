@@ -171,6 +171,23 @@ Bear Co. agrees to deliver 100 units to Polar Inc. at \$50 each. After 60 units 
 - **If the SSP is \$50**, the \$42 price is a discount, so the modification is not a separate contract. Because the remaining units are distinct from those already delivered, Bear Co. treats the change as ending the old contract and starting a new one, prospectively. The remaining consideration is spread over the 80 remaining units: (40 × \$50 + 40 × \$42) / 80 = \$46 per unit.
 - **If the remaining goods or services are not distinct** from those already transferred (for example, part of one construction project), the modification is treated as part of the existing contract, with a **cumulative catch-up** adjustment to revenue on the modification date.
 
+<MultipleChoice>
+
+In Year 1, Polar Inc. contracts to sell Bear Co. 1,000 units of a product at \$100 each, its standalone selling price. Each unit is distinct, and control passes on delivery. By December 31, Year 1, Polar has delivered 500 units. On January 2, Year 2, the parties modify the contract to add 500 more units at \$70 each. Polar's standalone selling price for the product is still \$100 a unit. Polar delivers 600 units in Year 2. What amount of revenue should Polar recognize from the contract for Year 2?
+
+- \$42,000
+  > This prices all 600 units at the new \$70. The added units carry a discount, so the remaining consideration is spread over all of the remaining units, original and added.
+- \$49,000
+  > This applies a cumulative catch-up, which is used when the remaining goods are not distinct from those already delivered. These units are distinct, so the modification is accounted for prospectively.
+- [o] \$51,000
+  > The \$85,000 of consideration not yet recognized (500 × \$100 + 500 × \$70) is spread over the 1,000 remaining units at \$85 each, and 600 × \$85 = \$51,000.
+- \$57,000
+  > This treats the added units as a separate contract, delivering the 500 original units first (500 × \$100 + 100 × \$70). A separate contract requires the added units to be priced at their standalone selling price.
+
+A modification is a separate contract only if it adds distinct goods at their standalone selling price. The \$70 price is a discount, so it is not. Because the remaining units are distinct from the 500 already delivered, Polar accounts for the modification as if it ended the old contract and began a new one. The consideration not yet recognized, \$50,000 for the original units plus \$35,000 for the added ones, is spread over the 1,000 remaining units at \$85 each. Year 2 revenue is 600 × \$85 = \$51,000, and the \$50,000 recognized in Year 1 is not changed.
+
+</MultipleChoice>
+
 ### Licenses of Intellectual Property {/* #licenses-of-intellectual-property */}
 
 A license is either a **right to access** the entity's intellectual property (IP) as it exists throughout the license period, recognized **over time**, or a **right to use** the IP as it exists when the license is granted, recognized at the **point in time** the customer can first use it. Under U.S. GAAP, the answer depends on the nature of the IP:
@@ -202,6 +219,23 @@ Two more license rules come up often. First, a license fee paid as a **sales-bas
 
 Second, the license must be **distinct** before these rules apply on their own. A license that is not distinct from other promises, such as a license the customer can use only together with the seller's online service, is combined with those promises, and the combined performance obligation follows the over-time or point-in-time criteria.
 
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. licenses its well-known brand name to Polar Inc. for four years. Polar pays a fixed fee of \$400,000 at signing plus a royalty of 3% of its sales of products bearing the brand. The license is Bear's only promise in the contract. Bear expects Polar's sales of these products to total \$12,000,000 over the four years, and Polar's sales in Year 1 are \$2,500,000. What amount of revenue should Bear recognize from the license for Year 1?
+
+- \$100,000
+  > This recognizes the fixed fee over the license term but leaves out the royalty. A sales-based royalty is recognized as the licensee's sales occur: 3% × \$2,500,000 = \$75,000 for Year 1.
+- [o] \$175,000
+  > A brand name is symbolic IP, so the \$400,000 fee is recognized over the four years (\$100,000 a year), and the royalty is recognized as Polar's sales occur (\$75,000).
+- \$190,000
+  > This estimates the royalties for the whole term (\$360,000) as variable consideration and spreads them evenly with the fee. Sales-based royalties on a license are not estimated in advance.
+- \$475,000
+  > This recognizes the whole fixed fee at signing, as for functional IP such as software. A brand has no standalone functionality, so the license is a right to access, recognized over time.
+
+A license of symbolic IP, such as a brand name, gives the customer a right to access the IP as it exists throughout the license period, so the fixed fee is recognized over time: \$400,000 ÷ 4 = \$100,000 for Year 1. The royalty falls under the exception for sales-based and usage-based royalties, so Bear does not estimate it at inception. It recognizes royalty revenue at the later of the customer's sale and the satisfaction of the performance obligation the royalty relates to, which here means as Polar sells: \$2,500,000 × 3% = \$75,000. Year 1 revenue is \$175,000, and Bear reports the \$300,000 of the fee not yet earned as a contract liability.
+
+</MultipleChoice>
+
 ### Principal or Agent {/* #principal-or-agent */}
 
 When another party is involved in providing goods to the customer, the seller must decide whether it is the **principal** (it controls the goods before they pass to the customer) or an **agent** (it arranges for another party to provide them). A principal reports revenue **gross**, at the full price the customer pays. An agent reports revenue **net**, at its fee or commission. Three indicators help decide control: primary responsibility for fulfilling the promise, inventory risk before and after transfer, and discretion in setting the price.
@@ -224,7 +258,7 @@ The second BAR task asks you to read **outputs from data analytic techniques** (
 | **Contract-to-revenue reconciliation** | Revenue that does not match contract terms | Revenue recognized ratably on a contract that transfers control at delivery |
 | **Outlier detection** | Transactions far outside normal ranges | One invoice is 60% of the quarter's revenue |
 
-Two ratios come up often. **Days sales outstanding (DSO)** shows how long receivables take to collect, and a sudden rise suggests revenue that customers have not accepted or are not obligated to pay yet. The **contract liability balance** (deferred revenue) should usually move with new billings; a sharp drop can mean revenue was released before the work was done.
+Two ratios come up often. **Days sales outstanding (DSO)** shows how long receivables take to collect, and a sudden rise suggests revenue that customers have not accepted or are not obligated to pay yet. The **contract liability balance** (deferred revenue) should usually move with new billings; a sharp drop can mean revenue was released before the work was done. For a business that bills in advance, the link is simple arithmetic: the ending contract liability equals the beginning balance plus billings minus the revenue recognized from it. Revenue that outruns billings must therefore show up as a falling contract liability.
 
 $$
 \text{DSO} = \frac{\text{Accounts receivable}}{\text{Revenue for the period}} \times \text{Days in the period}
@@ -258,6 +292,33 @@ graph TD
     style E fill:#d9ead3,stroke:#333
     style F fill:#f4cccc,stroke:#333
 ```
+
+<MultipleChoice>
+
+Bear Co. sells one-year software subscriptions. It bills each subscription in full at the start of the term and recognizes the revenue evenly over the term. Its revenue dashboard shows the following (dollar amounts in thousands):
+
+| Metric | Q3 | Q4 |
+| --- | --: | --: |
+| Billings | \$2,400 | \$2,450 |
+| Revenue | \$2,300 | \$3,000 |
+| Accounts receivable, end of quarter | \$1,200 | \$1,210 |
+| Contract liability, end of quarter | \$4,800 | \$4,250 |
+| New subscriptions signed | 410 | 415 |
+
+Which of the following most likely explains the change in Q4?
+
+- Billing customers earlier in each subscription term
+  > Billing earlier would raise billings and the contract liability. Billings were about flat, and the contract liability fell.
+- Granting customers longer payment terms
+  > Longer terms would leave more of each quarter's billings uncollected, raising accounts receivable. Receivables barely moved.
+- Recording next quarter's billings in this quarter
+  > A billing cutoff error would raise billings, receivables, and the contract liability together. None of them rose.
+- [o] Recognizing deferred revenue before it is earned
+  > Revenue rose by \$700,000 while billings and new subscriptions were about flat, and the contract liability fell by \$550,000, so revenue was drawn out of deferred revenue faster than the service was provided.
+
+For subscriptions billed in advance, billings flow into the contract liability, and revenue flows out of it evenly over each term. Revenue recognized ratably changes slowly, so with flat billings and flat new subscriptions, a 30% jump in one quarter does not fit. The contract liability confirms it: \$4,800,000 + \$2,450,000 - \$3,000,000 = \$4,250,000, a drop of \$550,000. The likely error is recognizing subscription revenue for service not yet provided, such as recording some annual subscriptions in full at the start of the term. The next step is to trace a sample of Q4 revenue entries to the subscription contracts, recompute the ratable amounts, and move any excess back to the contract liability.
+
+</MultipleChoice>
 
 ---
 

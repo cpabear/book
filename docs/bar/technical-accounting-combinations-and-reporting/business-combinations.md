@@ -102,6 +102,23 @@ Dr. Acquisition Expense[x] 45,000
 Cr. Cash[a] 45,000
 ```
 
+<MultipleChoice>
+
+On July 1, Year 1, Polar Inc. acquires all of the shares of Kodiak Corp. Polar pays \$600,000 in cash, issues 30,000 shares of its \$1 par common stock with a fair value of \$25 per share, and transfers land with a carrying amount of \$200,000 and a fair value of \$260,000. Polar also agrees to pay the sellers up to \$150,000 more if Kodiak meets an earnings target; the acquisition-date fair value of that obligation is \$90,000. Polar pays \$70,000 of legal and advisory fees and \$20,000 to register and issue the shares. What amount should Polar report as the consideration transferred?
+
+- \$1,610,000
+  > This leaves out the earn-out. Contingent consideration in a business combination is part of the consideration transferred, at its acquisition-date fair value of \$90,000, however uncertain the payment.
+- \$1,640,000
+  > This includes the land at its \$200,000 carrying amount. Assets transferred are measured at fair value, \$260,000, and Polar recognizes a \$60,000 gain on the land.
+- \$1,680,000
+  > This measures the shares net of the \$20,000 of issuance costs. Issuance costs reduce additional paid-in capital; they do not change the fair value of the shares given for the business.
+- [o] \$1,700,000
+  > Cash of \$600,000, shares of \$750,000 (30,000 × \$25), land at its \$260,000 fair value, and the earn-out at its \$90,000 fair value.
+
+The consideration transferred is the acquisition-date fair value of everything Polar gives up: \$600,000 + \$750,000 + \$260,000 + \$90,000 = \$1,700,000. The \$150,000 maximum earn-out is not used, because the fair value already reflects the chance of paying it. The \$70,000 of legal and advisory fees is expensed, and the \$20,000 of registration and issuance costs reduces additional paid-in capital; neither is part of the consideration. Transferring the land also produces a \$60,000 gain in Polar's earnings.
+
+</MultipleChoice>
+
 ---
 
 ## Goodwill {/* #goodwill */}
@@ -212,6 +229,29 @@ Cr. Noncontrolling Interest[e] 220,000
 
 The trap is to plug the old interest in at its \$260,000 carrying amount. That would understate goodwill by \$70,000 and leave out the gain.
 
+<MultipleChoice>
+
+Bear Co. owns 20% of Cub Entertainment and accounts for it by the equity method at a carrying amount of \$170,000. On July 1, Year 2, Bear pays \$720,000 in cash for another 60% of Cub's shares and obtains control. On that date, Bear's original 20% interest has a fair value of \$230,000, the 20% held by other shareholders has a fair value of \$230,000, and Cub's identifiable net assets have a fair value of \$1,000,000. What amount of goodwill should Bear recognize?
+
+- \$120,000
+  > This includes the previously held interest at its \$170,000 carrying amount. Bear remeasures that interest to its \$230,000 fair value, recognizes a \$60,000 gain, and uses the fair value in the goodwill calculation.
+- \$150,000
+  > This measures the noncontrolling interest at its 20% share of the identifiable net assets (\$200,000), a method IFRS permits. U.S. GAAP measures the noncontrolling interest at fair value, \$230,000.
+- [o] \$180,000
+  > The \$720,000 paid, plus the \$230,000 fair value of the noncontrolling interest and the \$230,000 fair value of the previously held interest, less the \$1,000,000 of identifiable net assets.
+- \$190,000
+  > This values the noncontrolling interest at the price Bear paid per share (\$720,000 ÷ 60% × 20% = \$240,000). Bear's price includes a premium for control that the noncontrolling shares do not carry.
+
+Goodwill in a business combination achieved in stages uses the fair values of all three pieces: \$720,000 + \$230,000 + \$230,000 - \$1,000,000 = \$180,000. Before computing it, Bear remeasures its old 20% interest to fair value and recognizes the increase in earnings:
+
+```journal
+Jul 1, Year 2
+Dr. Investment in Cub Entertainment[a] 60,000
+Cr. Gain on Previously Held Interest[g] 60,000
+```
+
+</MultipleChoice>
+
 ---
 
 ## Contingent Consideration {/* #contingent-consideration */}
@@ -280,6 +320,31 @@ Cr. Goodwill[a] 25,000
 ```
 
 Bear Co. also records, in the current period, any extra amortization on the \$25,000 back to January 1. If the appraisal had instead shown the patent was overvalued by \$25,000, the entry would be reversed (debit goodwill, credit patent).
+
+<MultipleChoice>
+
+On March 1, Year 1, Grizzly Inc. acquired all of Panda Industries. It recorded provisional goodwill of \$400,000, along with a liability for contingent consideration. On June 1, Year 1, a storm damaged one of Panda's warehouses, causing a \$45,000 loss. On September 10, Year 1, an independent appraisal ordered for the acquisition showed that Panda's equipment had been worth \$60,000 more on March 1 than its provisional amount. On November 30, Year 1, the fair value of the contingent consideration rose by \$30,000 because Panda's sales exceeded expectations. Goodwill is not impaired. What amount should Grizzly report as goodwill in its December 31, Year 1, balance sheet?
+
+- [o] \$340,000
+  > Only the appraisal is a measurement period adjustment: it is new information about the equipment's value on March 1, so equipment rises by \$60,000 and goodwill falls by the same amount.
+- \$370,000
+  > This also adds the \$30,000 increase in the contingent consideration liability to goodwill. Changes in the fair value of contingent consideration after the acquisition date go to earnings.
+- \$385,000
+  > This also adds the \$45,000 storm loss to goodwill. The storm happened after the acquisition date, so it is a loss in earnings, not new information about conditions on March 1.
+- \$460,000
+  > This moves goodwill the wrong way. A higher fair value for the equipment increases the identifiable net assets, which decreases goodwill.
+
+A measurement period adjustment reflects new information about facts and circumstances that existed at the acquisition date, learned within one year of that date, and it adjusts goodwill. The appraisal qualifies:
+
+```journal
+Sep 10, Year 1
+Dr. Equipment[a] 60,000
+Cr. Goodwill[a] 60,000
+```
+
+Goodwill is \$400,000 - \$60,000 = \$340,000. Grizzly also records in Year 1 the extra depreciation on the \$60,000 back to March 1. The storm loss and the \$30,000 increase in the contingent consideration both arise after the acquisition date, so both go to Year 1 earnings and leave goodwill alone.
+
+</MultipleChoice>
 
 ---
 

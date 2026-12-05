@@ -90,6 +90,33 @@ Dr. Amortization Expense[x] 136,000
 Cr. Accumulated Amortization (Software)[ca] 136,000
 ```
 
+<MultipleChoice>
+
+Polar Inc. is building a warehouse management system for its own use and has no plan to market it. Before choosing a design, Polar spent \$30,000 evaluating vendors and technologies. After the preliminary project stage ended, and management authorized and committed to funding the project, which it considered probable of completion, Polar incurred these costs:
+
+| Cost | Amount |
+|---|---:|
+| Fees paid to outside programmers for coding and testing | \$300,000 |
+| Payroll of employees working directly on coding and testing | 180,000 |
+| General and administrative overhead allocated to the project | 40,000 |
+| Training warehouse staff to use the system | 25,000 |
+| Converting and cleaning data from the old system | 35,000 |
+
+The system was ready for its intended use and placed in service on July 1, Year 1. Polar amortizes it on a straight-line basis over 4 years with no residual value. What amount should Polar report as the carrying amount of the software in its December 31, Year 1, balance sheet?
+
+- \$360,000
+  > This takes a full year of amortization (\$120,000). Amortization begins when the software is ready for its intended use, July 1, so Year 1 has six months, \$60,000.
+- [o] \$420,000
+  > Polar capitalizes the outside programmers' fees and the direct payroll, \$480,000, and amortizes six months of it, \$480,000 ÷ 4 × 6/12 = \$60,000, leaving \$420,000.
+- \$480,000
+  > This records no amortization for Year 1. Amortization begins on July 1, when the software is ready for its intended use, not at the start of the next year.
+- \$507,500
+  > This capitalizes the overhead, training, and data conversion because they were incurred during development (\$580,000, less \$72,500 of amortization). Those costs are expensed whenever they occur.
+
+Only three kinds of cost are capitalized for internal-use software: external direct costs of materials and services, payroll of employees who work directly on the project, and interest. Here that is \$300,000 + \$180,000 = \$480,000. The \$30,000 spent evaluating vendors and technologies comes before capitalization begins, and the \$100,000 of overhead, training, and data conversion is expensed even though it was incurred during development. Half a year of amortization (\$60,000) leaves a carrying amount of \$420,000. The coming change noted at the end of Part 1 removes the project stages, but it keeps this list of costs that qualify, so the answer would be the same.
+
+</MultipleChoice>
+
 ### Impairment and Abandonment {/* #impairment-and-abandonment */}
 
 Internal-use software is a finite-lived asset, so it is tested for impairment under the **ASC 360** model for long-lived assets held and used. The test runs only when events suggest the carrying amount may not be recoverable, for example when the software is no longer expected to provide substantive service or when its use changes significantly. It has two steps:
@@ -211,6 +238,23 @@ Dec 31, Year 1
 Dr. Amortization Expense[x] 96,000
 Cr. Accumulated Amortization (Software)[ca] 96,000
 ```
+
+<MultipleChoice>
+
+Polar Inc. develops software to sell. It capitalized \$900,000 of costs incurred between technological feasibility and the product's general release on January 1, Year 1. At release, Polar estimated an economic life of 4 years and total gross revenue of \$3,000,000. Revenue was \$1,200,000 in Year 1 and \$360,000 in Year 2, and the estimate of total revenue did not change. What amount of amortization should Polar recognize for Year 2?
+
+- \$64,800
+  > This applies Year 2's revenue to the original \$3,000,000 estimate (12% of \$540,000). Each year's ratio uses the revenue still expected at the start of that year, \$1,800,000 for Year 2.
+- \$108,000
+  > This is the revenue-based amount, \$540,000 × (\$360,000 ÷ \$1,800,000). Amortization is the greater of that amount and the straight-line amount.
+- \$135,000
+  > This spreads the unamortized cost over the original 4-year life. At the start of Year 2, only 3 years of the economic life remain.
+- [o] \$180,000
+  > The unamortized cost at the start of Year 2 is \$540,000 (\$900,000 less Year 1's \$360,000). Straight-line over the 3 remaining years gives \$180,000, more than the \$108,000 revenue-based amount.
+
+In Year 1, the revenue-based amount, \$900,000 × (\$1,200,000 ÷ \$3,000,000) = \$360,000, exceeds the straight-line \$225,000, so amortization is \$360,000 and \$540,000 remains. In Year 2, the revenue-based amount is \$540,000 × 20% = \$108,000, because \$360,000 is 20% of the \$1,800,000 still expected. The straight-line amount is \$540,000 ÷ 3 = \$180,000. The straight-line amount is a floor, so Year 2 amortization is \$180,000, leaving \$360,000 to amortize over Years 3 and 4.
+
+</MultipleChoice>
 
 ### Impairment: The Net Realizable Value Test {/* #impairment-the-net-realizable-value-test */}
 

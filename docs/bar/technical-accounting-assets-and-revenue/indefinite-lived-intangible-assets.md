@@ -206,6 +206,39 @@ When the reporting unit's fair value is far below its carrying amount, always co
 
 Bear Co.'s tax advisory reporting unit has identifiable net assets of \$6,000,000 and goodwill of \$2,500,000, a carrying amount of \$8,500,000. Its fair value is \$9,200,000. Fair value exceeds carrying amount, so there is no impairment and no entry.
 
+<MultipleChoice>
+
+Bear Co. tests a reporting unit's goodwill and the unit's indefinite-lived trade name for impairment on the same date each year, and it skips the optional qualitative assessment. At this year's test date, the reporting unit's carrying amounts are:
+
+| Item | Carrying amount |
+|---|---:|
+| Trade name | \$700,000 |
+| Goodwill | 700,000 |
+| Other net assets | 3,700,000 |
+| Total | \$5,100,000 |
+
+The trade name's fair value is \$500,000, and the reporting unit's fair value is \$4,550,000. What amount, if any, of goodwill impairment loss should Bear recognize?
+
+- \$0
+  > This compares the unit's fair value with its carrying amount excluding goodwill (\$4,400,000 after the trade name is written down). The goodwill test compares fair value with the carrying amount including goodwill.
+- [o] \$350,000
+  > The trade name is tested first and written down by \$200,000, reducing the unit's carrying amount to \$4,900,000. That exceeds the \$4,550,000 fair value by \$350,000, which is less than the \$700,000 of goodwill.
+- \$550,000
+  > This tests goodwill before the trade name. When goodwill and another asset of the unit are tested at the same time, the other asset is tested first, and its \$200,000 loss lowers the carrying amount used in the goodwill test.
+- \$700,000
+  > This writes off all of the goodwill. The loss is the amount by which the unit's carrying amount exceeds its fair value, \$350,000, with goodwill only as a cap.
+
+The trade name is tested first, as an individual indefinite-lived asset: \$700,000 - \$500,000 = \$200,000 of impairment. That lowers the reporting unit's carrying amount to \$5,100,000 - \$200,000 = \$4,900,000. The goodwill test then compares that amount with the unit's \$4,550,000 fair value. The \$350,000 shortfall is below the \$700,000 of goodwill, so the whole shortfall is recognized, leaving goodwill of \$350,000.
+
+```journal
+Dr. Impairment Loss[lo] 200,000
+Dr. Goodwill Impairment Loss[lo] 350,000
+Cr. Trade Name[a] 200,000
+Cr. Goodwill[a] 350,000
+```
+
+</MultipleChoice>
+
 ---
 
 ## The Private Company Alternative for Goodwill {/* #the-private-company-alternative-for-goodwill */}
@@ -252,6 +285,23 @@ Then amortization begins on the new carrying amount of \$480,000, at \$48,000 pe
 Dr. Amortization Expense[x] 48,000
 Cr. Accumulated Amortization (Trademark)[ca] 48,000
 ```
+
+<MultipleChoice>
+
+Polar Inc. carries a broadcast license at \$1,200,000 as an indefinite-lived intangible asset. On January 1, Year 4, a new regulation limits the license to 8 more years, with no renewal. On that date, the license's fair value is \$1,040,000. Polar amortizes finite-lived intangible assets on a straight-line basis with no residual value. What amount should Polar report as the carrying amount of the license in its December 31, Year 4, balance sheet?
+
+- [o] \$910,000
+  > Polar first writes the license down to its \$1,040,000 fair value, then amortizes that amount over the 8 remaining years, \$130,000 for Year 4.
+- \$1,040,000
+  > This records the impairment but does not start amortizing. Once its life is finite, the license is amortized prospectively from January 1, Year 4.
+- \$1,050,000
+  > This amortizes the \$1,200,000 carrying amount (\$150,000 a year) without testing the license first. When an indefinite life ends, the asset is tested for impairment before amortization begins.
+- \$1,200,000
+  > This keeps the license unamortized and untested, as if it were still indefinite-lived. A regulation that limits its life to 8 years makes it a finite-lived asset.
+
+When an indefinite-lived intangible turns out to have a finite life, the entity first tests it for impairment as an indefinite-lived asset (fair value against carrying amount), then amortizes the new carrying amount prospectively over the remaining life. The test gives a loss of \$1,200,000 - \$1,040,000 = \$160,000. Amortization for Year 4 is \$1,040,000 ÷ 8 = \$130,000, leaving a carrying amount of \$910,000. Polar's Year 4 income statement shows both charges, \$290,000 in all.
+
+</MultipleChoice>
 
 ---
 

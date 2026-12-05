@@ -46,6 +46,23 @@ How an award vests changes how its cost is measured and recognized.
 
 The contrast between the last two rows is a favorite exam point. If a performance target turns out to be unreachable, previously recognized cost is reversed. If a market target is missed, nothing is reversed, because the chance of missing it was already priced into the fair value.
 
+<MultipleChoice>
+
+On January 1, Year 1, Polar Inc. grants a group of managers 12,000 stock options that vest on December 31, Year 3, if the managers are still employed and Polar's share price has reached \$60 by that date. The grant-date fair value, estimated with a Monte Carlo simulation that reflects the share price target, is \$6 per option. Polar accounts for forfeitures as they occur. A manager holding 1,000 of the options leaves in Year 2, and the others stay through Year 3. On December 31, Year 3, Polar's share price is \$48, so the target is missed, and each option's fair value is \$2. What total compensation cost should Polar recognize for the options over Years 1 through 3?
+
+- \$0
+  > This treats the share price target like a performance condition and reverses the cost when the target is missed. A market condition is built into the grant-date fair value, so cost is recognized for every manager who provides the service.
+- \$22,000
+  > This remeasures the options at their \$2 fair value on December 31, Year 3. Options settled in shares are equity-classified and measured once, at the grant date.
+- [o] \$66,000
+  > Cost is recognized for the 11,000 options held by the managers who stayed through Year 3, at the \$6 grant-date fair value, even though the share price target was missed.
+- \$72,000
+  > This includes the 1,000 options of the manager who left in Year 2. Failing a service condition forfeits the award, and the cost recognized for it is reversed.
+
+The share price target is a market condition. Its effect is already reflected in the \$6 grant-date fair value, so missing the target reverses nothing, as long as the employees provide the required service. The requirement to stay employed through Year 3 is a service condition, and the manager who left in Year 2 did not meet it, so the cost for those 1,000 options is reversed when they are forfeited. Total cost is 11,000 × \$6 = \$66,000, recognized over the three years. The options never become exercisable, but the cost remains in paid-in capital.
+
+</MultipleChoice>
+
 ---
 
 ## Equity-Classified Awards {/* #equity-classified-awards */}
@@ -178,6 +195,29 @@ Cr. Cash[a] 60,000
 ```
 
 Total cost for a liability award is not known until settlement. If the fair value falls, the cumulative cost falls with it, and the entity records a credit to compensation expense. If the SARs had stayed outstanding after vesting, Polar Inc. would keep remeasuring the full liability each period, with every change going to expense.
+
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. grants employees 9,000 cash-settled stock appreciation rights (SARs) that cliff-vest on December 31, Year 4. Bear expects no forfeitures. The fair value of each SAR is \$5 on January 1, Year 1, \$6 on December 31, Year 1, and \$7 on December 31, Year 2. What amount should Bear recognize as compensation expense for the SARs for Year 2?
+
+- \$11,250
+  > This spreads the \$5 grant-date fair value evenly over four years, as for an equity-classified award. Cash-settled SARs are liabilities, remeasured at fair value at each reporting date.
+- \$13,500
+  > This repeats Year 1's measurement (\$6 × 9,000 × 1/4) without remeasuring. At December 31, Year 2, the liability is updated to the \$7 fair value.
+- \$15,750
+  > This applies the \$7 fair value to Year 2's quarter of the service period only. The remeasurement also covers the quarter of service already provided in Year 1.
+- [o] \$18,000
+  > The cumulative cost at December 31, Year 2, is \$7 × 9,000 × 2/4 = \$31,500. Less the \$13,500 recognized in Year 1 (\$6 × 9,000 × 1/4), Year 2 expense is \$18,000.
+
+A liability-classified award is remeasured at fair value at each reporting date. The cumulative cost equals the current fair value times the portion of the service period completed, and each year's expense is the change in that amount. At the end of Year 1, the liability is \$6 × 9,000 × 1/4 = \$13,500. At the end of Year 2, it is \$7 × 9,000 × 2/4 = \$31,500, so the Year 2 expense is \$18,000:
+
+```journal
+Dec 31, Year 2
+Dr. Compensation Expense[x] 18,000
+Cr. SAR Liability[l] 18,000
+```
+
+</MultipleChoice>
 
 ---
 

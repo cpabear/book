@@ -61,6 +61,23 @@ The absolute value, 1.5, is greater than 1, so demand is **elastic**. Total reve
 
 Some questions use the **midpoint (arc) method**, which divides each change by the average of the starting and ending values, so the answer is the same whether the price rises or falls. For Bear Co., the quantity change is -3,000 ÷ 8,500 = -35.3% and the price change is \$4 ÷ \$22 = 18.2%, so PED is about -1.94. Demand is still elastic. Use whichever method the question specifies.
 
+<MultipleChoice>
+
+Polar Inc. raises the price of its insulated jackets from \$45 to \$55. Monthly unit sales fall from 11,250 to 8,750 jackets, and nothing else that affects demand changes. Polar's variable cost is \$20 a jacket. Using the midpoint (arc) method, what is the absolute value of the price elasticity of demand for the jackets?
+
+- 0.80
+  > This divides the percentage change in price by the percentage change in quantity (20% ÷ 25%). Elasticity puts the change in quantity on top.
+- 1.00
+  > This measures each change from the starting values: -2,500 ÷ 11,250 = -22.2% and \$10 ÷ \$45 = 22.2%. The midpoint method divides each change by the average of the two values.
+- [o] 1.25
+  > The quantity change is -2,500 ÷ 10,000 = -25%, and the price change is \$10 ÷ \$50 = 20%, so elasticity is -25% ÷ 20% = -1.25, or 1.25 in absolute value.
+- 1.57
+  > This measures each change from the ending values: -2,500 ÷ 8,750 = -28.6% and \$10 ÷ \$55 = 18.2%. The midpoint method uses the averages of the starting and ending values.
+
+The average quantity is (11,250 + 8,750) ÷ 2 = 10,000 jackets, and the average price is (\$45 + \$55) ÷ 2 = \$50. Quantity falls 25% while price rises 20%, so PED is -1.25. Because its absolute value exceeds 1, demand is elastic, and the price increase lowers total revenue from \$506,250 (11,250 × \$45) to \$481,250 (8,750 × \$55). Revenue is not profit, though. The \$20 variable cost does not affect elasticity, but it shows that contribution margin rises, from \$281,250 (11,250 × \$25) to \$306,250 (8,750 × \$35), so the price increase may still be worth making.
+
+</MultipleChoice>
+
 ### Cross-Price and Income Elasticity {/* #cross-price-and-income-elasticity */}
 
 Two related measures look at other influences on demand. **Cross-price elasticity** measures how demand for one good responds to a change in the price of another:
@@ -246,6 +263,23 @@ $$
 $$
 \text{Equity Value} = \$32{,}000{,}000 - \$5{,}000{,}000 + \$1{,}000{,}000 = \$28{,}000{,}000
 $$
+
+<MultipleChoice>
+
+Grizzly Industries is considering buying all of the shares of a competitor. The competitor has annual revenue of \$20,000,000, EBITDA of \$2,500,000, debt of \$4,000,000, and cash of \$500,000. Comparable companies trade at 7 times EBITDA. Using the comparable multiple, what is the value of the competitor's equity?
+
+- [o] \$14,000,000
+  > Enterprise value is \$2,500,000 × 7 = \$17,500,000. Subtracting the \$4,000,000 of debt and adding the \$500,000 of cash leaves \$14,000,000 for the shareholders.
+- \$17,500,000
+  > This is enterprise value, the value of the whole business to all capital providers. To reach the value of the equity, subtract the lenders' claim and add the cash.
+- \$18,000,000
+  > This adds the cash but does not subtract the debt. The lenders' \$4,000,000 claim comes ahead of the shareholders', so it reduces the value of the equity.
+- \$22,000,000
+  > This adds the debt, as when moving from equity value to enterprise value. Moving from enterprise value to equity value runs the other way: subtract debt and add cash.
+
+An EBITDA multiple values the business before any financing, so it gives enterprise value: \$2,500,000 × 7 = \$17,500,000. Equity value is enterprise value minus debt plus cash: \$17,500,000 - \$4,000,000 + \$500,000 = \$14,000,000. The revenue figure is not used, because the multiple is applied to EBITDA. Grizzly would then compare the \$14,000,000 (plus a realistic estimate of synergies) with the price the sellers ask for their shares.
+
+</MultipleChoice>
 
 ### Divestitures {/* #divestitures */}
 

@@ -117,6 +117,23 @@ Rankings are predictable: the aggressive strategy has the highest expected retur
 
 :::
 
+<MultipleChoice>
+
+Sun Bear Sporting follows a matching strategy: long-term debt and equity finance its fixed assets and its \$6,000,000 of permanent current assets, and a bank line finances its seasonal inventory. Its long-term debt costs 8%, and short-term notes cost 6%. The CFO proposes to repay \$2,000,000 of long-term debt with the proceeds of 90-day notes that Sun Bear would roll over each quarter. What effect would the proposal most likely have on Sun Bear's current ratio and its expected return on equity, respectively?
+
+- [o] Decrease; increase
+  > Current liabilities rise by \$2,000,000 while current assets stay the same, so the current ratio falls. Interest falls by \$40,000 a year (2% × \$2,000,000), so net income and return on equity rise.
+- Increase; decrease
+  > This reverses both effects, as if the proposal moved Sun Bear toward the conservative strategy. Financing permanent assets with short-term debt is the aggressive strategy, which lowers liquidity and raises expected return.
+- Increase; increase
+  > This treats the notes as if their proceeds stayed in current assets. The proceeds repay long-term debt, so only current liabilities change, and the current ratio falls.
+- No effect; increase
+  > This sees only the lower interest cost. Moving \$2,000,000 of debt from long term to short term adds it to current liabilities, which lowers the current ratio.
+
+Financing part of the permanent current assets with short-term debt moves Sun Bear from the matching strategy toward the aggressive one. With a normal yield curve, short-term debt is cheaper, so interest falls by \$40,000 before tax, and with equity unchanged, return on equity rises. The price is a lower current ratio and refinancing risk: the \$2,000,000 is tied up in assets that will not turn into cash, so Sun Bear must roll the notes over every 90 days. If short-term rates rise or the bank declines to renew, it must find long-term money in a hurry.
+
+</MultipleChoice>
+
 ---
 
 ## The Cash Conversion Cycle {/* #the-cash-conversion-cycle */}
@@ -162,6 +179,32 @@ Suppose Panda's managers set these targets:
 The cycle falls from 95 days to 34 (34 + 60 - 60), a cut of 61 days, and releases \$4,600,000 of cash. At 6%, that saves \$276,000 a year of interest, before counting what each lever costs. Multiplying the 61 days by sales per day (\$6,100,000) or by COGS per day (\$4,270,000) gives the wrong answer; convert each days figure at its own rate and add.
 
 Each lever has a price. Collecting faster usually means offering a cash discount, holding less inventory means more frequent orders and more stockouts, and paying later can cost discounts and supplier goodwill. The next four sections price them, and the integrated case at the end decides which are worth it.
+
+<MultipleChoice>
+
+Grizzly Inc. has annual sales of \$54,750,000, all on credit, and cost of goods sold of \$32,850,000. Its days sales outstanding is 50, its days inventory outstanding is 70, and its days payables outstanding is 30. Management plans to collect receivables in 42 days, cut inventory to 60 days, and negotiate supplier terms that let it pay in 40 days. Grizzly's bank line costs 7%. Using a 365-day year, how much cash would these changes free?
+
+- \$1,200,000
+  > This subtracts the payables lever. Paying suppliers 10 days later keeps \$900,000 more in Grizzly's hands, so it adds to the cash freed.
+- \$2,100,000
+  > This counts faster collections (\$1,200,000) and lower inventory (\$900,000) but leaves out paying later, which frees another 10 days of cost of goods sold, \$900,000.
+- \$2,520,000
+  > This converts the whole 28-day cut in the cycle at cost of goods sold per day (\$90,000). Receivables are carried at selling price, so each day of DSO is worth a day of sales, \$150,000.
+- [o] \$3,000,000
+  > Eight days of sales at \$150,000 (\$1,200,000), plus 10 days of cost of goods sold at \$90,000 for inventory (\$900,000) and 10 more for payables (\$900,000).
+
+Sales per day are \$54,750,000 ÷ 365 = \$150,000, and cost of goods sold per day is \$32,850,000 ÷ 365 = \$90,000. The cash conversion cycle falls from 90 days (70 + 50 - 30) to 62 days (60 + 42 - 40), but the 28 days are not all worth the same amount:
+
+| Lever | Days | Value of one day | Cash freed |
+|---|---:|---:|---:|
+| Collect faster (DSO) | 8 | \$150,000 | \$1,200,000 |
+| Hold less inventory (DIO) | 10 | 90,000 | 900,000 |
+| Pay suppliers later (DPO) | 10 | 90,000 | 900,000 |
+| Total | 28 | | \$3,000,000 |
+
+At Grizzly's 7% borrowing rate, the freed cash would save \$210,000 a year of interest, before counting what each lever costs.
+
+</MultipleChoice>
 
 ---
 
@@ -230,6 +273,32 @@ The supporting figures:
 
 Proposal A grows sales by \$3,650,000 and still loses money: the longer terms apply to every customer, so the carrying cost falls on all the receivables, and the new customers pay slowly and default more often. Counting only the contribution margin and the bad debts (\$292,000) would approve it, which is the classic error. Proposal B adds a little income and frees \$1,100,000 of cash, but its benefit rests on the bad debt estimate: without the \$73,000 saving, it would lose \$58,000. Skipping a 1/10, net 30 discount costs a customer about 18.4% a year (see [The Cost of Skipping a Trade Discount](#the-cost-of-skipping-a-trade-discount)), so customers who can borrow for less have reason to take it, which supports the 40% estimate. Watch for customers who take the discount and pay late anyway; enforcing the terms is part of the policy.
 
+<MultipleChoice>
+
+Polar Inc. has annual credit sales of \$18,250,000 on terms of net 30, and its customers pay in 30 days on average. Bad debts are 1% of sales, variable costs are 75% of sales, and Polar requires a 12% pretax return on its investment in receivables. A proposal to lengthen terms to net 60 and accept riskier customers would raise sales by 10%, raise days sales outstanding to 50, and raise bad debts to 1.5% of all sales. Fixed costs would not change. Using a 365-day year, by how much would the proposal increase Polar's annual pretax income?
+
+- \$187,625
+  > This charges the 12% return on the full \$1,250,000 increase in receivables (\$150,000). Polar has invested only the variable cost of the goods sold on credit, 75% of the balance, so the carrying cost is \$112,500.
+- [o] \$225,125
+  > The added contribution margin of \$456,250 (25% × \$1,825,000), less \$118,625 of added bad debts and \$112,500 of carrying cost on the added investment in receivables.
+- \$316,375
+  > This charges the 1.5% bad debt rate only on the new sales (\$27,375). The higher rate applies to all of Polar's sales, so bad debts rise from \$182,500 to \$301,125, an increase of \$118,625.
+- \$337,625
+  > This leaves out the carrying cost of the larger receivables. Money tied up for 50 days instead of 30 has a cost at Polar's 12% required return.
+
+Sales would rise by \$1,825,000 to \$20,075,000, or \$55,000 a day. Receivables would rise from \$1,500,000 (30 days × \$50,000) to \$2,750,000 (50 days × \$55,000), an increase of \$1,250,000, of which Polar's investment is 75%, or \$937,500.
+
+| Item | Amount |
+|---|---:|
+| Incremental contribution margin (\$1,825,000 × 25%) | \$456,250 |
+| Added bad debts (\$301,125 - \$182,500) | (118,625) |
+| Carrying cost of receivables (\$937,500 × 12%) | (112,500) |
+| Change in pretax income | \$225,125 |
+
+The proposal pays, but about half of its added contribution margin goes to bad debts and carrying costs, which fall on all customers, not just the new ones.
+
+</MultipleChoice>
+
 ### Financing with Receivables: Factoring Versus a Line of Credit {/* #financing-with-receivables-factoring-versus-a-line-of-credit */}
 
 Receivables can raise cash before customers pay. **Pledging** uses them as collateral for a loan; the company keeps the receivables and the credit risk. **Factoring** sells them to a factor, which collects from the customers. **Without recourse**, the factor bears the credit losses; **with recourse**, the seller does. A factor typically charges a fee on the receivables it buys, holds back a reserve against returns and disputes, and charges interest on the cash it advances before customers pay.
@@ -290,7 +359,33 @@ $$
 | **2,000** | **20** | **\$5,000** | **1,000** | **\$5,000** | **\$10,000** |
 | 4,000 | 10 | \$2,500 | 2,000 | \$10,000 | \$12,500 |
 
-At the EOQ, ordering cost equals holding cost. The total cost curve is flat near the minimum, so doubling or halving the order size raises cost by only 25% here. The model assumes steady demand, a constant cost per order, and no quantity discounts; when a supplier offers a discount for larger orders, compare the price savings with the added holding cost.
+At the EOQ, ordering cost equals holding cost. The total cost curve is flat near the minimum, so doubling or halving the order size raises cost by only 25% here. The model assumes steady demand, a constant cost per order, and no quantity discounts.
+
+When a supplier offers a discount for larger orders, the EOQ is no longer the whole answer, because the price now depends on the order size. Compare the price savings with the change in ordering and holding costs. Suppose Panda's tent supplier offers 1% off orders of 4,000 tents or more. The discount saves \$10,000 a year (1% × \$25 × 40,000). The table shows that ordering 4,000 at a time raises ordering and holding costs from \$10,000 to \$12,500, an increase of \$2,500, so the larger orders leave Panda \$7,500 a year ahead. (The lower price also trims the holding cost slightly, because part of it is a percentage of the tent's cost; ignoring that, as here, understates the gain a little.)
+
+<MultipleChoice>
+
+Kodiak Partners buys 48,000 units a year of a part that costs \$25 a unit. Each order costs \$75 to place and receive, and holding one unit for a year costs \$5. Kodiak now orders the economic order quantity. Its supplier offers a 1% price discount on orders of 4,000 units or more. Assume demand is steady and the holding cost stays at \$5 a unit. By how much would ordering 4,000 units at a time reduce Kodiak's total annual cost of purchases, ordering, and holding?
+
+- \$5,000
+  > This counts the discount and the higher holding cost but not the lower ordering cost. Placing 12 orders a year instead of 40 saves \$2,100.
+- [o] \$7,100
+  > The discount saves \$12,000 and ordering cost falls by \$2,100 (from \$3,000 to \$900), while holding cost rises by \$7,000 (from \$3,000 to \$10,000).
+- \$12,000
+  > This is the discount alone (1% × \$25 × 48,000). Larger orders also change ordering and holding costs, and together those rise by \$4,900.
+- \$14,100
+  > This adds the ordering cost saved to the discount but ignores the higher holding cost of an average inventory of 2,000 units instead of 600.
+
+The EOQ is $\sqrt{2 \times 48{,}000 \times 75 \div 5} = \sqrt{1{,}440{,}000} = 1{,}200$ units. Compare the two order sizes:
+
+| Order size | Orders a year | Ordering cost | Average inventory | Holding cost | Total |
+|---:|---:|---:|---:|---:|---:|
+| 1,200 | 40 | \$3,000 | 600 | \$3,000 | \$6,000 |
+| 4,000 | 12 | 900 | 2,000 | 10,000 | 10,900 |
+
+Ordering and holding costs rise by \$4,900, but the discount saves \$12,000 on purchases, so the larger orders reduce total cost by \$7,100 a year. The EOQ minimizes ordering and holding costs only when the price does not depend on the order size; a quantity discount adds a third cost to compare.
+
+</MultipleChoice>
 
 ### Reorder Point and Safety Stock {/* #reorder-point-and-safety-stock */}
 
@@ -352,6 +447,23 @@ $$
 $$
 
 Panda buys \$7,300,000 a year, \$20,000 a day, from its main tent supplier on these terms and now pays on day 30. Taking the discount would save \$146,000 a year (2% × \$7,300,000). To pay on day 10, Panda must pay each day's \$19,600 net amount 20 days sooner, which keeps about \$392,000 more drawn on its bank line (20 × \$19,600). At the line's 6.67% effective rate, that costs \$26,133, so taking the discount adds \$119,867 a year. The rule gives the same answer more quickly: \$146,000 ÷ \$392,000 is the 37.24% cost of skipping the discount, far above the 6.67% cost of borrowing. **Borrow to take the discount whenever the borrowing rate is below the cost of skipping it.**
+
+<MultipleChoice>
+
+A new supplier offers Panda Industries terms of 3/10, net 60 on purchases of about \$2,000,000 a year. Panda's bank line has an effective annual cost of 6.67%. Using the simple (not compounded) formula and a 365-day year, what is the annual cost to Panda of skipping the discount and paying on day 60?
+
+- 18.81%
+  > This spreads the cost over the full 60-day net period. Panda can already pay on day 10 at no cost, so skipping the discount buys only 50 more days of credit.
+- 21.90%
+  > This uses the 3% discount as the cost per period. Panda gives up \$3 to keep \$97 longer, so the cost per period is 3 ÷ 97, or 3.09%.
+- [o] 22.58%
+  > The cost per period is 0.03 ÷ 0.97 = 3.093%, and there are 365 ÷ 50 = 7.3 such periods in a year: 3.093% × 7.3 = 22.58%.
+- 24.90%
+  > This compounds the cost per period over 7.3 periods a year, which gives the effective annual cost. The question asks for the simple annual cost.
+
+Simple annual cost = $\frac{0.03}{0.97} \times \frac{365}{60 - 10} = 22.58\%$. Because Panda can borrow at 6.67%, it should borrow to pay on day 10. The discount is worth about \$60,000 a year (3% × \$2,000,000), against about \$17,700 of interest on the roughly \$265,800 of extra borrowing needed to pay 50 days sooner.
+
+</MultipleChoice>
 
 ### Stretching Payables {/* #stretching-payables */}
 

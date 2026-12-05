@@ -76,6 +76,34 @@ Many activities around a new product look like R&D but are part of commercial pr
 
 Engineering follow-through and adaptation for a customer are common distractors. If the work applies a known process to production or tailors an existing product for one customer, it is not R&D. The opposite trap is a prototype or a pilot plant: both come before commercial production, so their costs are R&D.
 
+<MultipleChoice>
+
+Polar Inc. incurred the following costs in Year 2:
+
+| Cost | Amount |
+|---|---:|
+| Salaries of laboratory staff searching for a new battery material | \$250,000 |
+| Designing, building, and testing preproduction prototypes | 180,000 |
+| Operating a pilot plant too small for economical commercial production | 120,000 |
+| Engineering follow-through in an early phase of commercial production | 90,000 |
+| Modifying an existing product to meet one customer's specifications | 70,000 |
+| Routine quality control testing of products in commercial production | 45,000 |
+
+What amount should Polar report as research and development expense for Year 2?
+
+- [o] \$550,000
+  > The laboratory research (\$250,000), the prototypes (\$180,000), and the pilot plant (\$120,000) all come before commercial production and aim at new knowledge or a new product.
+- \$595,000
+  > This adds the quality control testing. Routine testing during commercial production supports ongoing operations and is not R&D.
+- \$620,000
+  > This adds the customer modification. Adapting an existing product to one customer's requirements is part of a continuing commercial activity, not R&D.
+- \$640,000
+  > This adds the engineering follow-through. Engineering work in an early phase of commercial production is production start-up, not R&D.
+
+ASC 730 covers the search for new knowledge and the work of turning it into a design for a new product or process, up to the start of commercial production: laboratory research, preproduction prototypes, and a pilot plant that is not of a scale economically feasible for commercial production. R&D expense is \$250,000 + \$180,000 + \$120,000 = \$550,000. The other \$205,000 supports production or serves one customer. Polar expenses it too, but as production or contract costs, not as R&D.
+
+</MultipleChoice>
+
 ---
 
 ## Example: Bear Co. Computes R&D Expense {/* #example-bear-co-computes-rd-expense */}
@@ -214,6 +242,23 @@ Compare an **asset acquisition**. Suppose Polar Inc. instead bought only the rig
 Dr. Research and Development Expense[x] 1,200,000
 Cr. Cash[a] 1,200,000
 ```
+
+<MultipleChoice>
+
+During Year 1, Bear Co. acquired all of Kodiak Biotech in a business combination. The acquisition-date fair value of Kodiak's in-process research and development project, which has no alternative future use, was \$900,000. In a separate transaction that was not a business combination, Bear paid an unrelated company \$400,000 for the rights to an unfinished drug compound that also has no alternative future use. On January 1, Year 1, Bear bought laboratory equipment for \$250,000 that it will use on this and future research projects; the equipment has a 5-year life and no residual value. What amount should Bear report as research and development expense for Year 1 from these transactions?
+
+- \$50,000
+  > This capitalizes the \$400,000 compound as if it had been acquired in a business combination. In-process R&D bought in an asset acquisition with no alternative future use is expensed at once.
+- [o] \$450,000
+  > The \$400,000 compound, bought outside a business combination with no alternative future use, plus a year's depreciation on the multi-use equipment (\$250,000 ÷ 5 = \$50,000).
+- \$650,000
+  > This expenses the full \$250,000 cost of the equipment. Equipment with an alternative future use is capitalized, and only its depreciation is R&D expense.
+- \$1,350,000
+  > This also expenses Kodiak's \$900,000 project. In-process R&D acquired in a business combination is capitalized at fair value as an indefinite-lived intangible, whether or not it has an alternative future use.
+
+Three rules apply. In-process R&D acquired in a business combination is recognized at its \$900,000 fair value as an indefinite-lived intangible asset, tested for impairment until the project is completed (then amortized) or abandoned (then written off). In-process R&D bought in an asset acquisition is expensed at once if it has no alternative future use, so the \$400,000 is R&D expense. Equipment with an alternative future use is capitalized, and its \$50,000 of depreciation for Year 1 is R&D expense. The total is \$400,000 + \$50,000 = \$450,000.
+
+</MultipleChoice>
 
 ---
 
