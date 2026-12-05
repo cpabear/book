@@ -311,6 +311,13 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
   font-size: calc(var(--ifm-h6-font-size) * var(--cpab-text-scale));
 }
 
+/* Navbar logo: the running bear in the link green (a separate file for dark
+   mode, since an <img> cannot take a CSS color), a little smaller than
+   Infima's 2rem. */
+.navbar__logo {
+  height: 1.5rem;
+}
+
 /* Sidebar and mobile drawer menu items: a touch lighter than Infima's 500 */
 .menu__link {
   font-weight: 450;

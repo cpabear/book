@@ -163,6 +163,7 @@ const config: Config = {
       logo: {
         alt: "CPA Bear Logo",
         src: "img/cpabear-logo-040.svg",
+        srcDark: "img/cpabear-logo-040-dark.svg",
       },
       items: [
         {
