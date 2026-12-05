@@ -36,9 +36,55 @@ Aunts, uncles, nieces, nephews, cousins, and in-laws are **not** related parties
 
 Section 267 also has a **matching rule** for expenses. When an accrual-method payer owes a deductible amount, such as salary or interest, to a related cash-method payee, the payer cannot deduct it until the payee includes it in income.
 
+The rule matters most for year-end bonuses. An accrual-method employer normally deducts a bonus that is fixed by year-end and paid within 2½ months after it in the year it accrues, but not when the employee is related.
+
+> **Example:** Bear Co., an accrual-method, calendar-year corporation, accrues year-end bonuses of \$50,000 to Derek, who owns all of its stock, and \$30,000 to an unrelated manager. Both bonuses are fixed on December 31, 2026, and paid on February 15, 2027, and both employees use the cash method. Bear deducts the manager's bonus in 2026, but Derek's only in 2027, the year Derek reports it.
+
+<MultipleChoice>
+
+Kodiak Corp., an accrual-method, calendar-year C corporation, accrues the following 2026 bonuses, all fixed on December 31, 2026, and paid on March 1, 2027, to cash-method employees:
+
+| Employee | Stock owned directly | Bonus |
+|---|---:|---:|
+| Harper, president | 45% | \$60,000 |
+| Harper's husband, sales manager | 10% | 20,000 |
+| Plant manager, unrelated to the owners | 0% | 40,000 |
+
+Unrelated investors own the other 45% of Kodiak's stock. What amount of these bonuses may Kodiak deduct for 2026?
+
+- \$0
+  > This defers every bonus until it is paid. An unrelated employee's bonus that is fixed at year-end and paid within 2½ months is deductible in the year it accrues.
+- [o] \$40,000
+  > Only the plant manager's bonus is deductible for 2026. Harper and her husband each own 55% counting the other's shares, so their bonuses wait until 2027.
+- \$60,000
+  > This defers Harper's bonus but not her husband's. He owns 10% directly and 45% through his wife, so he is related to Kodiak too.
+- \$120,000
+  > This treats Harper and her husband as unrelated because neither owns more than 50% directly. Constructive ownership counts.
+
+Under the §267 matching rule, an accrual-method payer cannot deduct an amount owed to a related cash-method payee until the payee includes it in income. Each spouse owns more than 50% of Kodiak counting the other's shares (45% + 10% = 55%), so the \$80,000 of bonuses to Harper and her husband is deductible in 2027, when they report it. The plant manager is unrelated, and that bonus was fixed at year-end and paid within 2½ months, so Kodiak deducts it for 2026.
+
+</MultipleChoice>
+
 ### IRC §707(b): Partnerships {/* #irc-707b-partnerships */}
 
 Section 707(b) applies the same idea to partnerships. A loss on a sale between a partnership and a partner who owns **more than 50%** of its capital or profits (directly or constructively) is disallowed, and so is a loss between two partnerships in which the same persons own more than 50%. Gain on a sale between those parties is ordinary income if the property is not a capital asset in the buyer's hands.
+
+<MultipleChoice>
+
+Morgan owns a 60% capital and profits interest in Kodiak Partners. In 2027, Kodiak sells Morgan two parcels of land it has held as investments for several years, each at its fair market value. Parcel A, with a basis of \$100,000, sells for \$250,000, and Morgan will subdivide it into lots to sell to customers. Parcel B, with a basis of \$140,000, sells for \$100,000, and Morgan will hold it as an investment. What amounts of ordinary income and deductible loss does Kodiak Partners recognize on the sales, respectively?
+
+- \$0; \$0
+  > This treats Parcel A's gain as capital gain because the land was a capital asset to the partnership. Under §707(b), the character depends on what the property is in the buyer's hands.
+- \$0; \$40,000
+  > This treats both sales as if Morgan were an unrelated buyer. A partner who owns more than 50% of the capital or profits is related to the partnership.
+- [o] \$150,000; \$0
+  > Parcel A will be inventory in Morgan's hands, so the gain on a sale to a more-than-50% partner is ordinary, and the loss on Parcel B is disallowed.
+- \$150,000; \$40,000
+  > This makes the gain ordinary but deducts the loss. A loss on a sale between a partnership and a more-than-50% partner is disallowed.
+
+Morgan's 60% interest makes her and Kodiak related under §707(b). Parcel A is not a capital asset in Morgan's hands, because she will hold it for sale to customers, so Kodiak's \$150,000 gain is ordinary income. Parcel B's \$40,000 loss is disallowed. Morgan's basis in Parcel B is her \$100,000 cost, and if she later sells it at a gain, the disallowed loss can reduce that gain, as under §267.
+
+</MultipleChoice>
 
 ### Constructive Ownership Under §267(c) {/* #constructive-ownership-under-267c */}
 
@@ -75,6 +121,33 @@ Family attribution includes siblings under §267, and the no-double-attribution 
 
 > **Example:** Taylor owns 30% of Honey Entertainment, and Taylor's brother Drew owns 25%. Taylor is treated as owning Drew's shares, for a total of 55%, so Taylor and Honey Entertainment are related. Taylor's spouse is treated as owning Taylor's 30%, but not Drew's 25%: those shares reached Taylor through family attribution and cannot be passed along again, and a brother-in-law is not family.
 
+<MultipleChoice>
+
+Honey Entertainment has 1,000 shares of stock outstanding, owned as follows:
+
+| Owner | Shares |
+|---|---:|
+| Rowan | 100 |
+| Taylor, Rowan's husband | 300 |
+| Drew, Taylor's brother | 250 |
+| Blair, Rowan's sister | 150 |
+| Unrelated investors | 200 |
+
+Under §267(c), what percentage of Honey's stock is Rowan treated as owning?
+
+- 10%
+  > This counts only Rowan's own shares. Under §267(c), she is also treated as owning the shares of her family members.
+- 40%
+  > This leaves out Blair's shares, as the §318 family rules would. Section 267 counts brothers and sisters as family.
+- [o] 55%
+  > Rowan owns 10% directly and is treated as owning her husband's 30% and her sister's 15%. Drew is her brother-in-law, not family.
+- 80%
+  > This adds Drew's 25% by attributing it to Taylor and then on to Rowan. Stock attributed under the family rule cannot be attributed again, and a brother-in-law is not family.
+
+Under §267(c), an individual is treated as owning the stock of a spouse, siblings, ancestors, and lineal descendants. Rowan owns 100 shares and is treated as owning Taylor's 300 and Blair's 150, 550 shares or 55% in all, so a loss on a sale between Rowan and Honey would be disallowed. Drew's shares are attributed to Taylor, his brother, but they cannot be passed on to Rowan, and in-laws are not family.
+
+</MultipleChoice>
+
 ### Entity Attribution {/* #entity-attribution */}
 
 > **Example:** Priya owns a 60% capital and profits interest in Kodiak Partners. Kodiak Partners owns 400 of the 1,000 outstanding shares of Grizzly Inc. (40%), and Priya owns another 30% of Grizzly Inc. directly.
@@ -86,6 +159,23 @@ Family attribution includes siblings under §267, and the no-double-attribution 
 > | **Total** | **54%** |
 >
 > Priya and Grizzly Inc. are related parties (54% > 50%).
+
+<MultipleChoice>
+
+Panda Industries has 1,000 shares of stock outstanding. Logan owns 300 shares, and his wife, Priya, owns 100. Priya also owns a 60% capital and profits interest in Kodiak Partners, which owns 400 shares of Panda. Unrelated investors own the other 200 shares. Under §267(c), what percentage of Panda's stock is Logan treated as owning?
+
+- 30%
+  > This counts only Logan's own shares. He is also treated as owning his wife's shares, including those attributed to her.
+- 40%
+  > This attributes Priya's own shares to Logan but not the shares she owns through Kodiak. Stock attributed from an entity is treated as actually owned, so it passes on to family.
+- [o] 64%
+  > Logan owns 30% directly, 10% through Priya's own shares, and 24% (60% × 40%) that Priya owns through Kodiak, which can be attributed again to him.
+- 80%
+  > This attributes all of Kodiak's 40% instead of Priya's 60% share of it. Entity attribution is proportionate.
+
+Kodiak's 400 shares are attributed proportionately to its partners, so Priya is treated as owning 60% × 40% = 24% in addition to her own 10%. Stock attributed from an entity counts as actually owned and can be attributed again, so Logan, as Priya's husband, is treated as owning her 34%. With his own 30%, Logan owns 64% and is related to Panda. Only stock that reaches someone through the family or partner rule is barred from a second round.
+
+</MultipleChoice>
 
 ### Chains of Ownership {/* #chains-of-ownership */}
 
@@ -141,7 +231,7 @@ Alex owns 20% directly. Family attribution adds all of his brother's 15%, and en
 
 ### The Basic Rule {/* #the-basic-rule */}
 
-When a taxpayer sells or exchanges property **at a loss** to a related party, the loss is **disallowed**. The seller cannot deduct it now, later, or as a carryforward. The rule applies even when the sale is at fair market value and has a good business reason.
+When a taxpayer sells or exchanges property **at a loss** to a related party, the loss is **disallowed**. The seller cannot deduct it now, later, or as a carryforward. The rule applies even when the sale is at fair market value and has a good business reason. One exception: a loss on a sale between two corporations in the same controlled group is deferred rather than disallowed, and the seller deducts it when the property leaves the group (§267(f)).
 
 The **buyer** gets a limited benefit. The buyer's basis is what it paid, but if the buyer later sells the property to an **unrelated** party at a gain, the seller's disallowed loss can reduce that gain.
 
@@ -183,6 +273,23 @@ Think of the disallowed loss as a coupon the buyer holds. It can **reduce a gain
 
 :::
 
+<MultipleChoice>
+
+In 2025, Kai sold shares of Sloth Security stock with a basis of \$50,000 to his sister, Sasha, for their \$35,000 fair market value. In 2027, Sasha sells the shares to an unrelated buyer for \$28,000. What amount of loss does Sasha recognize on the 2027 sale?
+
+- \$0
+  > This treats property bought from a related party as unable to produce any loss. The buyer always recognizes her own loss; only the seller's disallowed loss is lost.
+- [o] \$7,000
+  > Sasha's basis is her \$35,000 cost, so she recognizes her own \$7,000 loss. Kai's disallowed loss can only reduce a gain, so it does not add to her loss.
+- \$15,000
+  > This is Kai's disallowed loss. It never becomes deductible by either party when the buyer later sells at a loss.
+- \$22,000
+  > This adds Kai's \$15,000 disallowed loss to Sasha's own loss, which is the same as using Kai's \$50,000 basis. The disallowed loss can reduce a later gain but never create or increase a loss.
+
+Siblings are related under §267, so Kai's \$15,000 loss (\$35,000 - \$50,000) was disallowed. Sasha's basis is her \$35,000 cost. When she sells for \$28,000, she recognizes her own \$7,000 capital loss. Kai's disallowed loss could have reduced a gain on her sale, but it cannot increase a loss, so it is gone for good.
+
+</MultipleChoice>
+
 ### Putting the Steps Together {/* #putting-the-steps-together */}
 
 > **Example:** Jordan owns 40% of Ursa Security, and Jordan's mother owns another 20%. Jordan sells investment land with a basis of \$80,000 to Ursa Security for \$55,000. Two years later, Ursa Security sells the land to an unrelated buyer for \$72,000.
@@ -222,6 +329,23 @@ Without a special rule, an owner could sell an appreciated building to his own c
 | **Depreciable property** | The property is depreciable **by the buyer** |
 | **Related persons** | Under §1239's own definition, below |
 
+<MultipleChoice>
+
+Kai owns 80% of the stock of Panda Industries Inc. and 70% of the stock of Polar Inc.; unrelated investors own the rest of each. In 2027, Panda sells Polar a warehouse, excluding land, for \$650,000, and Polar will depreciate it in its business. Panda's cost for the building was \$500,000, and it has claimed \$200,000 of straight-line depreciation. What amount of Panda's gain on the building is ordinary income?
+
+- \$40,000
+  > This is the §291 amount, 20% of the depreciation, which would apply on a sale to an unrelated buyer. Here the buyer is related.
+- \$70,000
+  > This applies the §291 percentage to the whole gain. Section 291 uses the lesser of the gain or the depreciation, and in any case §1239 governs this sale.
+- \$200,000
+  > This treats the depreciation as fully recaptured, as §1245 would. Section 1239 goes further and makes the whole gain ordinary.
+- [o] \$350,000
+  > Panda and Polar are both controlled by Kai, so they are related persons under §1239, and the building is depreciable in Polar's hands. All of the gain is ordinary.
+
+Panda's adjusted basis is \$500,000 - \$200,000 = \$300,000, so its gain is \$350,000. Two entities controlled by the same person are related under §1239, and Kai owns more than 50% of each. Because the building will be depreciable by Polar, the entire gain, including the \$150,000 of appreciation above Panda's cost, is ordinary income. Without §1239, only the \$40,000 §291 amount would be ordinary, and the other \$310,000 would be §1231 gain.
+
+</MultipleChoice>
+
 ### Related Persons Under §1239 {/* #related-persons-under-1239 */}
 
 | Relationship | §1239 Applies? |
@@ -257,6 +381,23 @@ Harper owns 20% of the stock of Kodiak Corp., and Harper's son owns 35%; unrelat
   > Harper owns 55% of Kodiak counting her son's shares, so Kodiak is her controlled entity, and §1239 makes the entire \$120,000 gain on the depreciable building ordinary.
 
 Section 1239 measures control with the §267(c) attribution rules: Harper owns 20% directly and 35% through her son, 55% in all, so Kodiak is her controlled entity. The building is depreciable in Kodiak's hands, so all of Harper's \$330,000 - \$210,000 = \$120,000 gain on it is ordinary income, not §1231 gain. The land produces no gain or loss, and §1239 would not reach it anyway, because land is not depreciable.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Priya owns 20% of the stock of Grizzly Inc. Kendall, Priya's partner in Kodiak Partners but not a family member, owns 35%; unrelated investors own the rest, and Kodiak Partners owns no Grizzly stock. Priya sells Grizzly two assets she has used in her sole proprietorship: land, at a \$30,000 loss, and a building that Grizzly will depreciate, at a \$100,000 gain. Priya has claimed \$60,000 of straight-line depreciation on the building. What amount of loss can Priya deduct, and what amount of ordinary income does she recognize, respectively?
+
+- [o] \$0; \$0
+  > The partner rule gives Priya 55% for §267, so the loss is disallowed. Section 1239 ignores the partner rule, so at 20% Grizzly is not her controlled entity, and the gain stays §1231 gain.
+- \$0; \$60,000
+  > This treats the depreciation as recaptured. A building depreciated straight-line has no §1250 recapture; for an individual, that part of the gain is unrecaptured §1250 gain.
+- \$0; \$100,000
+  > This uses the partner rule for §1239 as well. Control under §1239 is measured without the partner rule, so Priya owns only 20%.
+- \$30,000; \$0
+  > This ignores the partner rule for §267. Priya owns stock directly, so she is treated as owning the stock of her partner, 55% in all.
+
+For §267, an individual who owns stock directly is treated as owning the stock owned by his or her partners, so Priya owns 20% + 35% = 55% of Grizzly, and her \$30,000 loss on the land is disallowed. Section 1239 measures control with the §267(c) rules other than the partner rule, so Priya owns only 20%, Grizzly is not her controlled entity, and §1239 does not apply. Her \$100,000 gain on the building has no §1250 recapture, so it is §1231 gain, of which \$60,000 is unrecaptured §1250 gain.
 
 </MultipleChoice>
 
@@ -311,6 +452,23 @@ For a **term loan** (with a fixed repayment date) that is not a gift loan, the l
 > - Pat is treated as making an **\$8,000 gift** to Jamie (which may be covered by the annual gift tax exclusion).
 > - Jamie is treated as paying **\$8,000 of interest** to Pat, deductible only if it qualifies (for example, as investment interest or home mortgage interest).
 > - Pat reports **\$10,000 of interest income**: the \$2,000 actually received plus the \$8,000 imputed.
+
+<MultipleChoice>
+
+On January 1, 2027, Bear Co., a C corporation with ample earnings and profits, lends \$250,000 to Jordan, who owns 70% of its stock, as an interest-free demand loan. The loan is outstanding all year. The applicable federal rates for 2027 are 4% short-term, 5% mid-term, and 6% long-term; ignore compounding. By what amount does the loan increase Bear's 2027 taxable income?
+
+- \$0
+  > This treats the forgone interest as deductible by Bear, as it would be on a loan to an employee. On a loan to a shareholder, the deemed transfer is a dividend, which Bear cannot deduct.
+- [o] \$10,000
+  > Bear is treated as receiving \$10,000 of interest at the short-term rate, and the matching deemed dividend to Jordan is not deductible.
+- \$12,500
+  > This uses the mid-term rate. A demand loan uses the short-term AFR.
+- \$20,000
+  > This counts the deemed dividend as income to Bear as well. Bear pays the dividend, so only the interest is income to it.
+
+A corporation-to-shareholder loan of more than \$10,000 at below the AFR is recast. For a demand loan, the forgone interest is computed each year at the short-term AFR: \$250,000 × 4% = \$10,000. Bear is treated as paying Jordan a \$10,000 dividend, which it cannot deduct, and Jordan as paying it back as interest, which is income to Bear, so Bear's taxable income rises by \$10,000. Jordan reports a \$10,000 dividend and \$10,000 of interest expense, deductible only if it qualifies, for example as investment interest.
+
+</MultipleChoice>
 
 ### De Minimis Exceptions {/* #de-minimis-exceptions */}
 
@@ -415,6 +573,23 @@ Two more related party rules appear in the property transactions chapters:
 Most related party problems can be avoided with planning before the deal. A client who wants to deduct a loss should sell the property to an unrelated buyer on the open market, not to a family member or a controlled company. If the family wants to keep the property, the related buyer can purchase a similar asset separately. Ownership just above 50% can sometimes be reduced below the line, but constructive ownership must be counted before concluding that two parties are no longer related.
 
 For loans and seller financing, the simplest protection is to charge at least the AFR and put the terms in writing: a promissory note, a repayment schedule, and actual payments. A sale between family members at a price well below fair market value can be treated as part sale and part gift, so independent appraisals are worth the cost for significant transfers.
+
+<MultipleChoice>
+
+Morgan owns investment land with an adjusted basis of \$200,000 and a fair market value of \$150,000. He plans to sell it at its fair market value and wants to deduct the loss. To which of the following buyers can he sell the land and deduct the loss?
+
+- His younger sister
+  > Siblings are family under §267, so a loss on a sale to a sister is disallowed.
+- A corporation his son owns entirely
+  > Morgan is treated as owning his son's shares, so he owns more than 50% of the corporation, and the loss is disallowed.
+- A trust of which he is the grantor
+  > A grantor and the fiduciary of the grantor's trust are related parties under §267.
+- [o] His wife's brother
+  > In-laws are not family under §267, so a sale to a brother-in-law at fair market value produces a deductible capital loss.
+
+Section 267 disallows a loss on a sale to a related party: family members (siblings, a spouse, ancestors, and lineal descendants), a corporation the seller owns more than 50% of directly or constructively, and the fiduciary of a trust the seller created, among others. A brother-in-law is not on the list, so a sale to him at fair market value lets Morgan deduct his \$50,000 capital loss. A sale on the open market would work too; the planning point is to avoid every buyer on the related party list.
+
+</MultipleChoice>
 
 ---
 
