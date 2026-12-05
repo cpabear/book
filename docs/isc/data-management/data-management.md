@@ -25,6 +25,42 @@ ETL is worth knowing step by step. **Extract** pulls the data from the sources. 
 
 Extractions also differ in how much they pull each time. A **full extraction** copies every record, which is simple and complete but slow for large tables. An **incremental extraction** pulls only the records added or changed since the last run, identified by a timestamp or by **change data capture**, which reads the database's own log of changes. Incremental runs are faster, but a record changed without updating its timestamp can be missed, so a periodic full extraction, or a comparison of record counts and totals with the source, is a useful check.
 
+However data is extracted, check it before relying on it. Compare the extract's record count and control totals (total debits and credits, say, or a hash total of document numbers) with the same figures produced independently from the source, such as the general ledger's totals for the period, and confirm the parameters the extraction used: the period, the entities, and any filters. An auditor who neither ran the extraction nor watched it run needs this evidence before using the data, because a file can look complete and still be missing a whole batch of records.
+
+<MultipleChoice>
+
+Panda Industries loads its data warehouse each night from a 300-million-row sales table in its ERP system. A full extraction now takes 9 hours, but the nightly window is 3 hours. Most changes to the table update its LastModified timestamp, but a monthly pricing script changes rows directly in the database without updating it. Which extraction approach best meets the window without missing changed rows?
+
+- A full extraction of the whole table every night
+  > A full extraction is complete, but at 9 hours it cannot fit the 3-hour window.
+- A manual export of the table through the ERP's reports
+  > A manual export of 300 million rows is slow and uncontrolled, and it is still a full extraction.
+- [o] An incremental extraction that uses change data capture
+  > Change data capture reads the database's own log of changes, so it picks up every changed row, the script's included, while pulling only what changed.
+- An incremental extraction of rows by their LastModified timestamp
+  > This is fast, but it misses every row the pricing script changes, because the script leaves the timestamp alone.
+
+A full extraction copies everything, which is simple and complete but too slow for a table this size. An incremental extraction pulls only new and changed records, but one that relies on a timestamp misses any change that skips the timestamp, as the pricing script does. Change data capture identifies changes from the database's own change log, so it is both incremental and complete. A periodic comparison of record counts and totals with the source remains a useful check.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co.'s IT staff send the external auditor a spreadsheet of all Year 2 journal entries, produced by a query the auditor did not see run. The file holds 48,210 lines, and every line has an entry number, date, account, and amount. Which procedure gives the auditor the best evidence that the file is complete?
+
+- Confirm that no entry number in the file is blank or repeated
+  > This tests the file's internal consistency. A file missing a whole batch of entries could still have no blank or repeated numbers.
+- [o] Agree the file's debit and credit totals to the ledger's Year 2 totals
+  > Control totals from the file, compared with the same totals produced independently from the general ledger, show whether entries are missing, whatever the query did.
+- Obtain a written statement from IT that the query selected every entry
+  > A written statement is still inquiry. It does not show what the query actually returned.
+- Sort the file by date and confirm that each month of Year 2 appears
+  > Every month could appear while entries within a month, or a whole journal source, are missing.
+
+Before relying on extracted data, the auditor compares record counts and control totals from the file with figures produced independently from the source, here the general ledger's total debits and credits for Year 2, and confirms the parameters the query used. Agreement shows that no group of entries is missing; checks of the file against itself and inquiry of the people who produced it cannot show that. Seeing the query, or watching it run, would add further evidence.
+
+</MultipleChoice>
+
 ---
 
 ## Data Storage Types {/* #data-storage-types */}
@@ -49,6 +85,23 @@ graph TD
 **Example:** **Polar Inc.** consolidates data from its ERP system, its customer relationship management (CRM) system, and external market feeds in a data warehouse. The finance team works from a finance **data mart** that holds only the data it needs, so its queries run faster than they would against the whole warehouse.
 
 The key contrast is when structure is imposed. A warehouse applies structure before data is loaded (cleaned, consistent, ready for reliable reporting). A lake stores data first and applies structure only when someone reads it (flexible, but less controlled).
+
+<MultipleChoice>
+
+Polar Inc.'s data science team wants to keep several years of raw web server logs, scanned customer contracts, and call center recordings so that it can explore them later for machine learning, without deciding now how each will be structured. Which storage type fits this need, and when is structure applied to the data, respectively?
+
+- Data warehouse; before the data is loaded
+  > A warehouse cleans and structures data before loading it, which suits reliable reporting but not raw files whose structure is undecided.
+- Data mart; before the data is loaded
+  > A data mart is a subset of a warehouse for one function, such as finance. It holds structured data, not raw logs and recordings.
+- Data lake; before the data is loaded
+  > The storage type is right, but a lake keeps data in its native format and applies structure only when someone reads it.
+- [o] Data lake; when the data is read
+  > A lake holds raw structured, semi-structured, and unstructured data in its native format and imposes structure only when the data is used.
+
+The key contrast is when structure is imposed. A warehouse, and the marts built from it, applies structure before data is loaded, which makes the data consistent and reliable for reporting. A lake stores data first and applies structure when someone reads it, which is flexible enough for varied raw data such as logs, documents, and recordings, at the cost of less control. Polar's team wants raw data kept for later exploration without deciding its structure now, so a data lake fits.
+
+</MultipleChoice>
 
 ---
 
@@ -92,6 +145,23 @@ Both designs are built around a fact table of measurements and dimension tables 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Inc. is designing a star schema for sales analysis. Each sales line records the date, customer, product, and store, along with the quantity sold and the sale amount. Which of the following belongs in the fact table rather than in a dimension table?
+
+- [o] The quantity sold on each sales line
+  > Quantity is a measurement of the sale, the kind of number analysts total and average, so it sits in the fact table with the sale amount.
+- The region where each customer is located
+  > Region describes the customer, so it belongs in the customer dimension, reached by joining on customer_id.
+- The category each product is assigned to
+  > Category describes the product, so it belongs in the product dimension (or, in a snowflake schema, in a category table of its own).
+- The fiscal quarter of each sale's date
+  > The quarter describes the date, so it belongs in the date dimension, where each date row carries its year, quarter, and month.
+
+A star schema puts measurements in a fact table and descriptions in dimension tables. The fact table holds one row per sales line, with the numbers to be summed (quantity and amount) and a foreign key to each dimension (date_id, customer_id, product_id, and store_id). The dimension tables hold the attributes used to group and filter those numbers, such as a customer's region, a product's category, and a date's quarter.
+
+</MultipleChoice>
+
 ---
 
 ## The Data Life Cycle {/* #the-data-life-cycle */}
@@ -124,6 +194,23 @@ Grizzly Inc. is setting up data governance for its general ledger data. Under th
   > Internal audit evaluates the controls independently. Owning the data would put the auditor in the position of auditing its own decisions.
 
 Data governance sets the policies, roles, and standards for how data is defined, classified, kept accurate, retained, and destroyed. Each important data set has a data owner, usually a business manager, who is accountable for it and approves who may access it and how long it is kept; for general ledger data that is usually the controller. A data steward handles definitions and quality day to day, IT staff such as the database administrator carry out the owner's decisions, and internal audit evaluates the controls. When nobody owns a data set, its life-cycle controls tend to slip.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. must keep its sales invoices for seven years to meet tax and legal requirements. Invoices more than two years old are no longer used in day-to-day work, so Bear moves them from its production database to lower-cost long-term storage. Which control matters most for these invoices at this stage of the data life cycle?
+
+- [o] Retention rules and tested procedures to retrieve the invoices
+  > Archived data must be kept as long as required and be retrievable when an auditor or tax authority asks for it, so retention rules and tested retrieval are the key controls.
+- Input validation of each invoice's fields as the invoice is created
+  > Input validation belongs to creation or collection. The archived invoices were validated when they were first recorded.
+- Audit trails recording who changes invoice records during processing
+  > Audit trails matter during active use, when records are processed and changed. Archived invoices should not be changing at all.
+- Secure destruction of the invoices, with documentation of each step
+  > Destruction belongs to disposition, which comes only after the seven-year retention period ends. Destroying the invoices now would break the legal requirement.
+
+The data life cycle runs from creation through storage and active use to archival and disposition, and each stage has its own controls. Archival covers data no longer in active use but still required, so its key controls are retention policies that keep the data for the required period, access controls, and retrieval procedures tested so that the data can actually be produced when needed. Secure deletion comes later, at disposition, once the retention period ends.
 
 </MultipleChoice>
 
@@ -176,6 +263,23 @@ Integrating data means resolving differences in format, duplicates, quality, tim
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Panda Industries combines order data from its online store system with sales from its ERP system to analyze Year 2 revenue by product. Both extracts were taken after Year 2 was closed. The general ledger shows Year 2 revenue of \$5,000,000: \$4,000,000 from online orders and \$1,000,000 from wholesale. In the store system, each order's total is the amount the customer paid, including the 6% sales tax Panda collects on online orders; the ERP records sales net of tax. The combined data set totals \$5,240,000. Which integration challenge most likely explains the difference?
+
+- Duplicate records, from customers who buy in both channels
+  > Customers in both systems can appear twice under different IDs, but that duplicates customer records, not sales amounts. Each sale is recorded once.
+- Format differences, from dates stored differently in each system
+  > Date formats must be converted before the data is combined, but a format difference does not add \$240,000 to the sales amounts.
+- [o] Meaning, from an order total that differs from revenue
+  > The store's order total includes sales tax, which Panda collects for the taxing authority and owes as a liability; it is not revenue. Tax of 6% on \$4,000,000 is \$240,000, exactly the difference.
+- Timing, from systems that are updated on different schedules
+  > Timing differences arise when sources are pulled during a period. Both extracts were taken after Year 2 was closed.
+
+Integrating data means resolving differences in format, duplicates, quality, timing, and meaning, and then reconciling the result to the sources. The combined total exceeds the ledger by \$240,000, and 6% sales tax on \$4,000,000 of online revenue is \$240,000, so the store's order totals add up to \$4,240,000. The same idea, a sale's amount, means different things in the two systems: the store records what the customer paid, while the ledger records revenue net of tax. The analyst should use the store's net sales amount, or remove the tax, and confirm that the combined total agrees with the ledger's \$5,000,000.
+
+</MultipleChoice>
+
 ---
 
 ## Business Process Models {/* #business-process-models */}
@@ -188,7 +292,7 @@ A **business process model** is a diagram of the steps, decisions, documents, da
 
 | Topic | Key Takeaway |
 |---|---|
-| Data extraction | Manual export, queries, APIs, and ETL, run as full or incremental extractions; ETL transforms and validates data before loading it |
+| Data extraction | Manual export, queries, APIs, and ETL, run as full or incremental extractions; ETL transforms and validates data before loading it; agree an extract's counts and control totals to the source before relying on it |
 | Storage types | Warehouses hold structured, integrated data; lakes hold raw data; marts are departmental subsets |
 | Schemas | Star schemas are denormalized and fast; snowflake schemas are normalized and use less storage |
 | Data life cycle | Creation, storage, use, archival, and disposition, each with its own controls, set through data governance and assigned to data owners |
