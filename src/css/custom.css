@@ -407,10 +407,36 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
   }
 }
 
+/* Sidebar parts. The docs sidebars show the whole table of contents
+   (sidebarCollapsible: false in docusaurus.config.ts), so each category is a
+   part of the book that is always open. Its label is a quiet heading in the
+   text color, not a link: it keeps that color when it holds the current page
+   and on hover, and its chapters sit flush under it instead of indented. */
+.theme-doc-sidebar-item-category-level-1:not(:first-child) {
+  margin-top: 1rem;
+}
+
+.theme-doc-sidebar-item-category-level-1
+  > .menu__list-item-collapsible
+  > .menu__link,
+.theme-doc-sidebar-item-category-level-1
+  > .menu__list-item-collapsible
+  > .menu__link:hover {
+  color: var(--ifm-font-color-base);
+  font-weight: 600;
+  cursor: default;
+}
+
+.theme-doc-sidebar-item-category-level-1 > .menu__list {
+  margin-top: 0;
+  padding-left: 0;
+}
+
 /* Sidebar category chevrons: lucide's chevron-down, drawn as a mask so CSS
    sets its color, at the menu text size (1em) instead of Infima's larger
    Material icon. It points down when a category is open and right when it
-   is collapsed. */
+   is collapsed. The docs sidebars have no collapsible categories now; this
+   keeps the chevrons consistent if they come back. */
 .menu__link--sublist-caret::after,
 .menu__caret::before {
   width: 1em;

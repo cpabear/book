@@ -46,6 +46,9 @@ const config: Config = {
         docs: {
           routeBasePath: "/", // Serve the docs at the site's root,
           sidebarPath: "./sidebars.ts",
+          // Show the whole table of contents: every part stays open, and its
+          // label is a heading rather than a toggle (styled in custom.css).
+          sidebarCollapsible: false,
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           // editUrl: "https://github.com/cpabear/book/",
@@ -90,8 +93,12 @@ const config: Config = {
     },
   ],
 
-  // Centers wide chapter tables and indents narrow ones (see the module)
-  clientModules: ["./src/clientModules/tableLayout.ts"],
+  // Centers wide chapter tables and indents narrow ones, and scrolls the
+  // sidebar to the current page (see each module)
+  clientModules: [
+    "./src/clientModules/tableLayout.ts",
+    "./src/clientModules/sidebarScroll.ts",
+  ],
 
   themes: ["@docusaurus/theme-mermaid"],
   markdown: {
