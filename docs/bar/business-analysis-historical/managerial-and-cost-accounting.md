@@ -33,6 +33,23 @@ On a per-unit basis the behavior flips. Fixed cost per unit **falls** as volume 
 
 :::
 
+<MultipleChoice>
+
+At its normal volume of 4,000 kayaks a month, Bear Co.'s monthly assembly costs are \$480,000 for components (variable), \$60,000 for the factory lease (fixed), \$24,000 for supervisors, and \$13,000 for utilities. Bear needs one supervisor, paid \$6,000 a month, for each 1,000 kayaks of monthly volume or part of 1,000. Utilities are a mixed cost: \$5,000 a month plus \$2 per kayak. What total assembly cost should Bear budget for a month in which it makes 4,500 kayaks?
+
+- \$638,000
+  > This holds supervisors at \$24,000 as if they were a fixed cost. Supervision is step-fixed, and 4,500 kayaks cross the 4,000 threshold, so Bear needs a fifth supervisor.
+- \$641,000
+  > This raises supervision in proportion to volume (\$24,000 × 4,500 ÷ 4,000 = \$27,000), as if it were variable. A step cost jumps by a whole supervisor's \$6,000.
+- [o] \$644,000
+  > Components are \$120 × 4,500 = \$540,000, the lease \$60,000, supervisors 5 × \$6,000 = \$30,000, and utilities \$5,000 + \$9,000 = \$14,000.
+- \$649,125
+  > This multiplies the \$577,000 total by 4,500 ÷ 4,000, which treats every cost as variable. Only the components and the variable part of utilities rise in proportion to volume.
+
+Budget each cost by its behavior. Components are variable at \$480,000 ÷ 4,000 = \$120 a kayak, or \$540,000. The lease stays at \$60,000. Supervision steps up to five supervisors, because 4,500 kayaks is more than 4,000, so it is \$30,000. Utilities are \$5,000 + (\$2 × 4,500) = \$14,000. The total is \$644,000. Cost per kayak falls from \$144.25 at 4,000 kayaks to about \$143.11 at 4,500, because the fixed costs are spread over more units.
+
+</MultipleChoice>
+
 ### Direct and Indirect Costs {/* #direct-and-indirect-costs */}
 
 | Classification | Definition | Example |
@@ -43,6 +60,23 @@ On a per-unit basis the behavior flips. Fixed cost per unit **falls** as volume 
 Whether a cost is direct or indirect depends on the **cost object** (the product, department, or activity being costed). A department manager's salary is a direct cost of the department but an indirect cost of each product the department makes.
 
 For decisions, one more classification matters: a cost is **relevant** only if it differs between the alternatives being considered. Sunk costs, already incurred, never are. The [Investment Alternatives](../business-analysis-prospective/investment-alternatives.md) chapter applies this idea to make-or-buy and replacement decisions.
+
+<MultipleChoice>
+
+Polar Inc. makes ice cream in two departments, Mixing and Freezing, and each department works on every flavor Polar sells. Polar costs both its departments and its flavors. Which of the following is a direct cost of the Mixing Department but an indirect cost of each flavor?
+
+- Cream added to each batch of a flavor
+  > Cream can be traced to the batches of each flavor, so it is a direct cost of the flavor as well as of the department.
+- Rent on the factory that both departments share
+  > Rent is shared by both departments, so it is indirect even to the Mixing Department and has to be allocated.
+- Depreciation of the Freezing Department's equipment
+  > This is a direct cost of the Freezing Department, not of Mixing. It is also indirect to each flavor.
+- [o] Salary of the Mixing Department supervisor
+  > The salary belongs entirely to the Mixing Department, but the supervisor oversees every flavor, so it cannot be traced to any one flavor and must be allocated.
+
+Direct and indirect describe a cost's relationship to a cost object, so the same cost can be both. The Mixing supervisor's salary traces entirely to the Mixing Department, which makes it direct to the department, but it supports all the flavors at once, which makes it indirect to each flavor. Cream is direct to both cost objects, factory rent is indirect to both, and the Freezing Department's depreciation belongs to a different department.
+
+</MultipleChoice>
 
 ---
 
@@ -154,6 +188,23 @@ Polar Inc. sells its product for \$50 per unit. Variable cost is \$30 per unit, 
 - If budgeted sales are 10,000 units (\$500,000), the **margin of safety** is \$500,000 - \$400,000 = **\$100,000**, or 20% of sales
 
 These results hold only under CVP's assumptions: costs are linear and can be split cleanly into fixed and variable, the selling price does not change with volume, and for a company with several products, the sales mix stays constant. When a question changes one of those facts, the breakeven point changes too. [Planning Techniques](../business-analysis-prospective/planning-techniques.md#breakeven-analysis-beyond-the-basics) takes CVP further, to breakeven for several products with a sales mix, after-tax profit targets, and operating leverage.
+
+<MultipleChoice>
+
+Cub Co. sells its product for \$40 a unit. Variable cost is \$24 a unit, fixed costs are \$192,000 a year, and Cub expects to sell 15,000 units. Cub is considering cutting the price to \$36, which it expects would raise sales to 18,000 units, with no change in costs. What would Cub's margin of safety in sales dollars be at the new price?
+
+- \$24,000
+  > This is operating income at the new price: 18,000 × \$12 - \$192,000. The margin of safety measures how far sales could fall before reaching breakeven, not the profit earned.
+- [o] \$72,000
+  > At \$36 the contribution margin is \$12 a unit, so breakeven is \$192,000 ÷ \$12 = 16,000 units, or \$576,000 of sales. Expected sales of \$648,000 exceed that by \$72,000.
+- \$120,000
+  > This is the margin of safety at the current \$40 price: \$600,000 of sales less breakeven sales of \$480,000 (12,000 units). The question asks about the new price.
+- \$168,000
+  > This compares the new sales of \$648,000 with breakeven at the old price, \$480,000. The price cut lowers the contribution margin to \$12, which raises breakeven to 16,000 units.
+
+At the new price, the contribution margin is \$36 - \$24 = \$12 a unit and the CM ratio is \$12 ÷ \$36 = one third. Breakeven is \$192,000 ÷ \$12 = 16,000 units, or \$576,000. Expected sales are 18,000 × \$36 = \$648,000, so the margin of safety is \$72,000, or about 11% of sales. At the current price it is \$120,000, or 20% of sales: the price cut raises volume but leaves Cub closer to breakeven. As a check, the margin of safety times the CM ratio equals operating income: \$72,000 × one third = \$24,000.
+
+</MultipleChoice>
 
 ---
 

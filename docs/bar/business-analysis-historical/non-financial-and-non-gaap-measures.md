@@ -136,6 +136,23 @@ Both measures try to show sustainable earning power. **Core earnings** remove ga
 | Add: Restructuring charge (after tax) | \$20,000 |
 | **Adjusted Net Income** | **\$155,000** |
 
+<MultipleChoice>
+
+Panda Industries reported net income of \$600,000 for Year 2, after income tax at 25%. Its pretax income included an \$80,000 gain on the sale of a warehouse, a \$120,000 impairment charge on a plant it closed, and \$50,000 of stock-based compensation expense, which Panda incurs every year. Panda defines adjusted net income as net income excluding nonrecurring gains and losses, net of tax. What adjusted net income should Panda report for Year 2?
+
+- \$570,000
+  > This adds back the gain and subtracts the impairment charge, the reverse of the adjustments. A nonrecurring gain is removed from income, and a nonrecurring loss is added back.
+- [o] \$630,000
+  > The after-tax gain of \$60,000 (\$80,000 × 75%) comes out and the after-tax impairment of \$90,000 (\$120,000 × 75%) goes back in: \$600,000 - \$60,000 + \$90,000.
+- \$640,000
+  > This makes the adjustments at their pretax amounts. Net income is after tax, so each adjustment is made net of the 25% tax effect.
+- \$667,500
+  > This also adds back \$37,500 of stock-based compensation net of tax. Panda incurs that expense every year, so it is not a nonrecurring item under its own definition.
+
+Adjusted net income starts from net income and removes the nonrecurring items at their after-tax amounts. The gain on the warehouse raised net income by \$80,000 × (1 - 25%) = \$60,000, so it is subtracted, and the impairment lowered net income by \$120,000 × 75% = \$90,000, so it is added back: \$600,000 - \$60,000 + \$90,000 = \$630,000. Stock-based compensation recurs every year and is a real cost of paying employees, so it stays in.
+
+</MultipleChoice>
+
 ### Same-Store Sales (Comparable-Store Sales) {/* #same-store-sales-comparable-store-sales */}
 
 Retailers and restaurant chains grow in two ways: by selling more at existing locations and by opening new ones. Same-store sales measure only the first. The calculation includes only locations open during **both** the current and prior periods, which isolates organic growth.
@@ -146,7 +163,35 @@ $$
 
 For example, Polar Inc.'s total sales rose from \$10.0 million to \$12.0 million, a 20% increase. But \$1.5 million came from stores opened this year. The stores open in both years sold \$10.5 million, up from \$10.0 million, so same-store sales grew only 5%. Most of the growth came from expansion, not from selling more at existing stores.
 
+Each company defines which stores are comparable, and the definition matters as much as the arithmetic. A common definition counts a store only once it has been open for all of both periods, and drops a store from both periods once it closes, so that the two periods compare exactly the same set of stores. A store that opened during the prior year, or closed during the current one, would otherwise inflate or depress the growth rate.
+
 Strictly, same-store sales is not a non-GAAP financial measure under the SEC's definition when the underlying sales are measured under GAAP. That definition leaves out measures calculated only from GAAP amounts and operating data, such as same-store sales and sales per square foot, so the SEC treats them as operating metrics or key performance indicators. Analysts use them alongside the non-GAAP measures above.
+
+<MultipleChoice>
+
+Polar Inc. counts a store in same-store sales only if it was open for all of both years being compared. Its sales, in millions of dollars, were:
+
+| Stores | Year 1 | Year 2 |
+|---|---:|---:|
+| 40 stores open throughout both years | \$20.0 | \$21.0 |
+| Store opened March 1, Year 2 | 0.0 | 1.2 |
+| Store closed June 30, Year 2 | 1.0 | 0.4 |
+| **Total** | **21.0** | **22.6** |
+
+What was Polar's same-store sales growth for Year 2?
+
+- 1.9%
+  > This keeps the closed store in both years. It was open for only half of Year 2, so its falling sales reflect the closing, not demand at comparable stores.
+- 4.8%
+  > This divides the \$1.0 million increase by Year 2 sales of \$21.0 million. Growth is measured against the prior period, \$20.0 million.
+- [o] 5.0%
+  > Only the 40 stores open throughout both years count: (\$21.0 million - \$20.0 million) ÷ \$20.0 million = 5.0%.
+- 7.6%
+  > This is total sales growth, (\$22.6 million - \$21.0 million) ÷ \$21.0 million. It mixes in the new store and the closed one, which same-store sales are designed to leave out.
+
+Same-store sales compare the same set of stores in both periods. Under Polar's definition, the store opened in March of Year 2 and the store closed in June of Year 2 are both excluded, leaving the 40 stores open throughout: \$20.0 million in Year 1 and \$21.0 million in Year 2, growth of 5.0%. Total sales grew 7.6%, so part of the headline growth came from the new store rather than from selling more at existing ones.
+
+</MultipleChoice>
 
 ### SEC Rules on Non-GAAP Measures {/* #sec-rules-on-non-gaap-measures */}
 
@@ -163,6 +208,23 @@ The SEC does not prohibit non-GAAP measures. It requires transparency, so that i
 | **Per-share amounts and EBITDA** | A liquidity measure, such as free cash flow, may not be presented per share. A measure called EBIT or EBITDA must be calculated exactly as the acronym says, starting from net income; any other adjustment needs a different title, such as "Adjusted EBITDA." |
 
 Earnings releases furnished to the SEC on Form 8-K (Item 2.02) are not filed, but they must still meet the reconciliation, prominence, and purpose requirements. The staff positions in the last two rows come from the SEC staff's Compliance and Disclosure Interpretations (C&DIs) on non-GAAP measures, last revised in December 2022. For the exam, Item 10(e) of Regulation S-K is the rule to know, because Regulation S-K is one of the SEC references listed in the BAR blueprint.
+
+<MultipleChoice>
+
+Grizzly Industries, a public company, plans to present non-GAAP measures in the MD&A section of its annual report on Form 10-K. For each measure, it will present the most directly comparable GAAP measure, a reconciliation to it, and a statement of why the measure is useful to investors. Which of the following presentations is permitted?
+
+- [o] Adjusted EBITDA, presented after net income
+  > A measure with a different title from EBITDA may carry other adjustments, and placing it after net income gives the GAAP measure greater prominence. With the reconciliation and statement of purpose, it meets Item 10(e).
+- Free cash flow per share, presented after operating cash flow
+  > Free cash flow is a liquidity measure, and liquidity measures may not be presented per share, whatever their placement or reconciliation.
+- A measure titled EBITDA that also excludes restructuring charges
+  > A measure called EBITDA must be calculated exactly as the acronym says. One with further adjustments needs a different title, such as Adjusted EBITDA.
+- Adjusted net income, presented in the notes to the financial statements
+  > Non-GAAP measures may not appear on the face of the financial statements or in the notes. They belong in MD&A, earnings releases, and similar disclosures outside the statements.
+
+Item 10(e) of Regulation S-K does not ban non-GAAP measures in filings; it sets conditions. Each measure needs the comparable GAAP measure with equal or greater prominence, a reconciliation, and a statement of purpose, and some presentations are prohibited outright: non-GAAP measures in the financial statements or notes, liquidity measures per share, and measures called EBIT or EBITDA that are calculated any other way. Adjusted EBITDA, clearly titled and shown after net income, fits within those rules.
+
+</MultipleChoice>
 
 ---
 
@@ -288,6 +350,23 @@ Tracing the chain shows management which operational levers matter most and wher
 | Monitor strategic execution | Balanced scorecard with targets and actuals |
 | Compare with peers | Benchmarked EBITDA margins, turnover rates, NPS |
 | Evaluate dividend sustainability | FCF relative to dividend payments |
+
+<MultipleChoice>
+
+Polar Inc.'s strategy is to win more grocery chain customers by filling their orders faster and more completely than its competitors. It is building a balanced scorecard around that strategy. Which of the following measures belongs in the internal process perspective?
+
+- Percentage of orders delivered on time
+  > On-time delivery is the result the grocery chains see, so it belongs in the customer perspective. The internal process measure tracks the operation that produces it.
+- Revenue from grocery chain customers
+  > Revenue is a financial outcome of the strategy, so it belongs in the financial perspective, at the end of the cause-and-effect chain.
+- Training hours per warehouse employee
+  > Training builds the capabilities of employees, so it belongs in the learning and growth perspective, at the start of the chain.
+- [o] Order fulfillment cycle time
+  > Cycle time measures how well Polar runs the process of filling orders, the internal process the strategy says it must excel at.
+
+The four perspectives form a chain. Training (learning and growth) should shorten order fulfillment (internal process), which should improve on-time delivery and win customers (customer), which should raise revenue (financial). Cycle time is the measure of the process itself. On-time delivery is close to it, but it measures the outcome from the customer's side, which is why the balanced scorecard places it in the customer perspective.
+
+</MultipleChoice>
 
 ---
 

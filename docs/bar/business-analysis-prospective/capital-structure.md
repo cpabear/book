@@ -44,6 +44,25 @@ $$
 k_d = 0.06 \times (1 - 0.25) = 0.045 = 4.5\%
 $$
 
+The rate that matters is the yield lenders require today, not the coupon printed on bonds issued years ago. If Bear Co. also has older 8% bonds that now trade above par at a price that yields 6%, its pre-tax cost of debt is still 6%, the rate it would pay to borrow now.
+
+<MultipleChoice>
+
+Kodiak Partners has 10-year bonds outstanding with a 9% coupon rate. Market rates have fallen since the bonds were issued, and they now trade at 114, a yield to maturity of 7%. Kodiak could issue new bonds of the same risk at par, and its marginal income tax rate is 25%. What after-tax cost of debt should Kodiak use in computing its weighted average cost of capital?
+
+- [o] 5.25%
+  > The yield to maturity of 7% is the market's current required return on Kodiak's debt, and 7% × (1 - 25%) = 5.25%.
+- 5.92%
+  > This starts from the current yield, the \$90 annual coupon on a \$1,000 bond divided by its \$1,140 price (7.89%), and takes it after tax. The current yield ignores the premium that will disappear by maturity; the yield to maturity includes it.
+- 6.75%
+  > This uses the 9% coupon rate after tax. The coupon reflects market rates when the bonds were issued, not what lenders require now.
+- 7.00%
+  > This is the pre-tax yield. Interest is deductible, so the cost of debt is the yield times (1 - tax rate).
+
+The cost of debt in WACC is the after-tax rate the company would pay on new borrowing, measured by the yield to maturity on its existing debt (or the rate on new debt of the same risk, which here is the same 7%). The coupon rate is historical and the current yield leaves out the premium. After tax, 7% × 0.75 = 5.25%.
+
+</MultipleChoice>
+
 ### Cost of Common Equity {/* #cost-of-common-equity */}
 
 Shareholders have no contract that states their return, so the cost of equity has to be estimated. The exam uses two models. If a question gives you a beta and market data, use CAPM. If it gives you dividends and a growth rate, use the dividend growth model.
@@ -70,7 +89,7 @@ $$
 k_e = \frac{D_1}{P_0} + g
 $$
 
-$D_1$ is next year's expected dividend, $P_0$ is the current stock price, and $g$ is the constant growth rate.
+$D_1$ is next year's expected dividend, $P_0$ is the current stock price, and $g$ is the constant growth rate. If a question gives the dividend just paid ($D_0$) instead, grow it one year first: $D_1 = D_0 \times (1 + g)$.
 
 **Example (Polar Inc.):** Polar Inc. stock trades at \$50 per share. It expects to pay a \$2.50 dividend next year, and dividends are expected to grow 4% a year.
 
@@ -79,6 +98,23 @@ k_e = \frac{2.50}{50} + 0.04 = 0.05 + 0.04 = 0.09 = 9.0\%
 $$
 
 That is the cost of retained earnings. **Newly issued** shares cost more, because the company receives the price less flotation (issuance) costs, so divide by the net proceeds instead of $P_0$. If Polar Inc. pays flotation costs of 5% on new shares, it nets \$47.50 a share, and the cost of new equity is \$2.50 ÷ \$47.50 + 4% = 5.26% + 4% = 9.26%.
+
+<MultipleChoice>
+
+Panda Industries' common stock sells for \$40 a share. Panda just paid an annual dividend of \$1.60 a share, and dividends are expected to grow 5% a year. To finance an expansion, Panda will issue new common shares and pay flotation costs of 10% of the price. Using the dividend growth model, what is Panda's cost of the new common equity?
+
+- 9.00%
+  > This divides the dividend just paid by the full market price. It misses both the growth in next year's dividend and the flotation costs on new shares.
+- 9.20%
+  > This uses next year's dividend of \$1.68 over the \$40 market price, which is the cost of retained earnings. New shares net only \$36 after flotation costs.
+- 9.44%
+  > This uses the net proceeds of \$36 but the \$1.60 dividend already paid. The model uses next year's dividend, \$1.60 × 1.05 = \$1.68.
+- [o] 9.67%
+  > Next year's dividend is \$1.60 × 1.05 = \$1.68, and new shares net \$40 × 90% = \$36. The cost is \$1.68 ÷ \$36 + 5% = 4.67% + 5%.
+
+The dividend growth model is $k_e = D_1 \div P_0 + g$. For new shares, the company receives the price less flotation costs, so the denominator is \$40 × (1 - 10%) = \$36. The dividend just paid must be grown one year: \$1.60 × 1.05 = \$1.68. The cost of new equity is \$1.68 ÷ \$36 + 5% = 4.67% + 5% = 9.67%, higher than the 9.20% cost of retained earnings because of the flotation costs.
+
+</MultipleChoice>
 
 ### Cost of Preferred Stock {/* #cost-of-preferred-stock */}
 
@@ -241,6 +277,23 @@ If a covenant violation at the balance sheet date makes long-term debt callable 
 
 :::
 
+<MultipleChoice>
+
+Grizzly Industries has total debt of \$4,000,000, stockholders' equity of \$5,000,000, earnings before interest and taxes of \$1,500,000, and interest expense of \$300,000. Its loan agreement requires a debt-to-equity ratio no higher than 1.2 and times interest earned of at least 3.0. Grizzly plans to borrow at 8% to buy equipment that will not add to earnings until the following year. What is the most Grizzly can borrow without breaching either covenant?
+
+- \$500,000
+  > This is the total interest the coverage covenant allows (\$1,500,000 ÷ 3.0), not an amount of borrowing. Grizzly already pays \$300,000 of it, which leaves room for \$200,000 more interest.
+- [o] \$2,000,000
+  > Debt can rise to 1.2 × \$5,000,000 = \$6,000,000, or \$2,000,000 more. The coverage covenant would allow \$2,500,000, so the debt-to-equity limit binds first.
+- \$2,500,000
+  > This applies only the coverage covenant: \$200,000 of added interest ÷ 8%. Borrowing that much would push debt-to-equity to 1.3, above the 1.2 limit.
+- \$6,000,000
+  > This is the total debt the debt-to-equity covenant allows. Grizzly already owes \$4,000,000, so only \$2,000,000 more is available.
+
+Check each covenant and take the lower limit. Debt-to-equity: equity stays at \$5,000,000 because borrowing does not change it, so debt may reach \$6,000,000, an increase of \$2,000,000. Times interest earned: with EBIT unchanged at \$1,500,000, interest may reach \$500,000, an increase of \$200,000, which supports \$200,000 ÷ 8% = \$2,500,000 of new debt. The debt-to-equity covenant binds at \$2,000,000. After borrowing that amount, debt-to-equity is exactly 1.2 and times interest earned is \$1,500,000 ÷ \$460,000 = 3.26.
+
+</MultipleChoice>
+
 ---
 
 ## Financing Strategies {/* #financing-strategies */}
@@ -274,6 +327,25 @@ $$
 $$
 
 Above \$720,000 of EBIT, debt gives higher EPS. Below it, equity does. Management has to weigh that higher expected EPS against the added risk, the lower interest coverage, and any covenant limits.
+
+If the company already has debt, subtract its interest on both sides of the equation, because it is paid under either plan. Only the new debt's interest belongs to the debt plan alone.
+
+<MultipleChoice>
+
+Cub Entertainment has 400,000 common shares outstanding and \$750,000 of existing debt at 8%. It needs \$3,000,000 for an expansion and can either borrow the full amount at 8% or issue 100,000 new shares at \$30. Its income tax rate is 25%. At what level of earnings before interest and taxes would the two plans give the same earnings per share?
+
+- \$300,000
+  > This is the total interest under the debt plan, the EBIT at which its EPS would fall to zero. The indifference point is where the two plans' EPS are equal.
+- \$1,200,000
+  > This leaves out the \$60,000 of interest on the existing debt. Cub pays it under both plans, so it is subtracted on both sides.
+- [o] \$1,260,000
+  > Setting (EBIT - \$300,000) ÷ 400,000 equal to (EBIT - \$60,000) ÷ 500,000 gives EBIT = \$1,260,000, where both plans earn \$1.80 a share.
+- \$1,500,000
+  > This subtracts the existing \$60,000 of interest under the debt plan but not under the stock plan. Cub pays that interest whichever way it raises the new money.
+
+Under the debt plan, interest is \$60,000 on the existing debt plus \$240,000 on the new debt, and 400,000 shares stay outstanding. Under the stock plan, interest is only the \$60,000, and 500,000 shares are outstanding. The tax rate is the same under both plans, so it cancels: (EBIT - \$300,000) ÷ 400,000 = (EBIT - \$60,000) ÷ 500,000. Cross-multiplying, 5 × (EBIT - \$300,000) = 4 × (EBIT - \$60,000), so 5 EBIT - \$1,500,000 = 4 EBIT - \$240,000, and EBIT = \$1,260,000. At that level, EPS is \$960,000 × 75% ÷ 400,000 = \$1.80 under debt and \$1,200,000 × 75% ÷ 500,000 = \$1.80 under stock. Above \$1,260,000 of EBIT, borrowing gives the higher EPS.
+
+</MultipleChoice>
 
 ### Effects on the Financial Statements {/* #effects-on-the-financial-statements */}
 

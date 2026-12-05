@@ -133,6 +133,23 @@ The production budget comes first: 12,000 units to sell + 3,000 desired ending f
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Kodiak Partners sells only on credit. It collects 50% of each month's sales in the month of sale, 30% in the following month, and 18% in the second month after the sale; the remaining 2% is never collected. Budgeted sales are \$300,000 for March, \$360,000 for April, \$400,000 for May, and \$420,000 for June. What amount should Kodiak budget for cash collections in May?
+
+- \$308,000
+  > This leaves out the 18% of March sales collected in May, the second month after the sale. Each month's collections draw on three months of sales.
+- \$354,800
+  > This reverses the lags, applying 30% to March sales and 18% to April sales. The 30% comes from the month just before May, April, and the 18% from March.
+- [o] \$362,000
+  > May collects 50% of May's sales (\$200,000), 30% of April's (\$108,000), and 18% of March's (\$54,000).
+- \$368,000
+  > This collects 20% of March sales in May, including the 2% that is never collected. Uncollectible sales never appear as receipts in a cash budget.
+
+May's collections come from three months of sales: 50% × \$400,000 = \$200,000 from May, 30% × \$360,000 = \$108,000 from April, and 18% × \$300,000 = \$54,000 from March, for a total of \$362,000. June sales have not happened yet and contribute nothing to May. The 2% of each month's sales that is never collected is a bad debt expense in the budgeted income statement but never a cash receipt.
+
+</MultipleChoice>
+
 ---
 
 ## Budget Approaches {/* #budget-approaches */}
@@ -155,6 +172,34 @@ The static and flexible budgets are the pair most often confused. A static budge
 When a question describes a budget that "adjusts for the actual number of units produced," it is describing a **flexible budget**.
 
 :::
+
+<MultipleChoice>
+
+Cub Co.'s static budget for March, based on making 8,000 units, included these manufacturing costs:
+
+| Cost | Static budget |
+|---|---:|
+| Direct materials (variable) | \$96,000 |
+| Direct labor (variable) | 64,000 |
+| Utilities (\$6,000 a month plus \$2 per unit) | 22,000 |
+| Supervision (fixed) | 40,000 |
+| Depreciation (fixed) | 30,000 |
+| **Total** | **252,000** |
+
+Cub actually made 10,000 units in March. What total manufacturing cost should Cub's flexible budget show for March?
+
+- \$252,000
+  > This is the static budget for 8,000 units. A flexible budget restates the budget for the 10,000 units actually made.
+- [o] \$296,000
+  > Materials and labor rise to \$120,000 and \$80,000, utilities to \$6,000 + \$20,000 = \$26,000, and supervision and depreciation stay at \$70,000.
+- \$297,500
+  > This treats utilities as wholly variable and raises the full \$22,000 by 25%, to \$27,500. Only the \$2 per unit part of a mixed cost changes with volume.
+- \$315,000
+  > This raises every cost by 25%, including the fixed supervision and depreciation. A flexible budget changes only the variable costs, and the variable part of mixed costs, with volume.
+
+A flexible budget keeps the budgeted cost behavior and applies it to the actual volume. Variable costs per unit are \$12 for materials (\$96,000 ÷ 8,000) and \$8 for labor (\$64,000 ÷ 8,000), so 10,000 units call for \$120,000 and \$80,000. Utilities are \$6,000 + (\$2 × 10,000) = \$26,000. Supervision and depreciation stay at \$40,000 and \$30,000. The total is \$296,000, the benchmark against which March's actual costs should be judged.
+
+</MultipleChoice>
 
 ---
 
@@ -222,6 +267,31 @@ Pro forma statements show what the financial statements will look like if a give
 
 Every assumption should be traceable to historical data, a contract, or a documented management decision. "Revenue will double" with no support is not a budget assumption.
 
+Step 3 is often done with the **percentage-of-sales method**. Balance sheet items that rise with sales are projected at their historical percentage of sales: receivables and inventory, fixed assets if the company is already at full capacity, and the accounts payable and accrued liabilities that grow on their own as activity rises (often called spontaneous liabilities). Retained earnings grow by projected net income less dividends. Notes payable, bonds, and stock stay where they are unless the plan changes them. Whatever growth in assets these sources do not cover is the **external financing needed**:
+
+$$
+\text{External Financing Needed} = \text{Increase in Assets} - \text{Increase in Spontaneous Liabilities} - \text{Addition to Retained Earnings}
+$$
+
+**Example (Bear Co.):** Bear Co. had sales of \$4,000,000 this year and projects \$5,000,000 next year. It is at full capacity, its assets have run at 60% of sales, and its accounts payable and accruals at 15%. It expects a 5% net profit margin and pays out 40% of net income as dividends. Assets must grow by 60% × \$1,000,000 = \$600,000. Payables and accruals supply 15% × \$1,000,000 = \$150,000, and retained earnings supply \$5,000,000 × 5% × 60% = \$150,000. Bear Co. must raise the remaining \$300,000 by borrowing or issuing stock, and the projected balance sheet and cash flows should show which. A company with spare capacity does not need to grow its fixed assets, so its financing need is smaller.
+
+<MultipleChoice>
+
+Polar Inc. had sales of \$5,000,000 in Year 1 and projects sales 20% higher in Year 2. Its current assets have run at 30% of sales, and its accounts payable and accrued liabilities at 10% of sales. Its fixed assets of \$2,000,000 have enough spare capacity to support the higher sales without new investment. Polar expects a net profit margin of 4% in Year 2 and pays out 40% of net income as dividends. Using the percentage-of-sales method, what external financing will Polar need for Year 2?
+
+- [o] \$56,000
+  > Current assets grow by 30% × \$1,000,000 = \$300,000. Payables and accruals supply \$100,000, and retained earnings supply \$6,000,000 × 4% × 60% = \$144,000.
+- \$80,000
+  > This bases the addition to retained earnings on Year 1 sales (\$5,000,000 × 4% × 60% = \$120,000). The earnings retained in Year 2 come from Year 2's projected sales.
+- \$156,000
+  > This leaves out the \$100,000 increase in payables and accruals. Those liabilities grow with sales and finance part of the new current assets.
+- \$456,000
+  > This also grows fixed assets in proportion to sales (40% × \$1,000,000 = \$400,000). With spare capacity, Polar can support the higher sales with the fixed assets it already has.
+
+Sales rise by \$1,000,000, to \$6,000,000. Only the assets that must grow with sales count, here current assets, which rise by \$300,000. Spontaneous liabilities supply \$100,000, and retained earnings supply \$144,000 (net income of \$240,000 less dividends of \$96,000). External financing needed is \$300,000 - \$100,000 - \$144,000 = \$56,000. Had the plant been at full capacity, fixed assets would also have had to grow, and the need would have been \$456,000.
+
+</MultipleChoice>
+
 ---
 
 ## Planning Techniques {/* #planning-techniques */}
@@ -246,6 +316,23 @@ Second, compare the projection with outside economic and industry indices:
 | **Prime rate or SOFR** | Are projected interest costs consistent with expected borrowing rates? |
 
 A projection that departs sharply from the indices needs an explanation. If Kodiak Partners projects 15% revenue growth while its industry is growing 4%, the analyst should look for a supportable reason, such as a new product launch or an acquisition, or revise the assumption downward. A strong historical correlation between a company's sales and an index (for example, housing starts for a building supplier) can also be used to test, or even build, the revenue forecast.
+
+<MultipleChoice>
+
+Kodiak Partners, a building supplier, projects that its revenue will grow 12% in Year 2: 3% from price increases and 9% from selling more units. Economists expect consumer price inflation of 3% and real GDP growth of 2%, and industry revenue, in dollars, is forecast to grow 4%. Kodiak plans no new products, locations, or acquisitions. Which conclusion about the projection is best supported?
+
+- The projection is reasonable because it exceeds expected inflation.
+  > Beating inflation says nothing about whether the volume growth is achievable. Revenue growth three times the industry's needs a reason.
+- The price assumption is too high because it exceeds GDP growth.
+  > Price increases are tested against inflation, not against GDP growth, which measures the real growth of the economy. A 3% price increase matches the 3% expected inflation.
+- The projection is too low because industry growth plus inflation is 7%.
+  > Industry revenue growth in dollars already includes price increases, so adding inflation counts them twice. Kodiak's 12% is well above the industry's 4%, not below it.
+- [o] The volume assumption implies market share gains that need support.
+  > The industry's revenue is expected to grow only 4% in dollars, so selling 9% more units means taking share from competitors. With no new products, locations, or acquisitions, that needs a supportable reason.
+
+Test each part of the projection against the index that answers its question. The 3% price assumption matches expected inflation of 3%, so it is reasonable. The 9% volume assumption is the problem: an industry growing 4% in dollars, with prices rising about 3%, is selling only about 1% more units, so Kodiak would have to win a large share of its competitors' customers. Without a new product, location, or acquisition to explain that, the analyst should ask for support or revise the volume assumption downward.
+
+</MultipleChoice>
 
 ---
 

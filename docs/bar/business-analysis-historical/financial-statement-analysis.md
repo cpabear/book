@@ -57,6 +57,23 @@ $$
 
 Because every line is a percentage, common-size statements let you compare companies of different sizes, or compare a company with its industry average. If a competitor spends 30% of revenue on operating expenses, Bear Co.'s 24% suggests tighter cost control, or perhaps underinvestment in selling and administration.
 
+<MultipleChoice>
+
+Polar Inc. reported net revenue of \$800,000 and cost of goods sold of \$480,000 for Year 1. In Year 2, net revenue increased 25%, cost of goods sold increased 20%, and operating expenses increased 10%. What was Polar's gross margin percentage for Year 2?
+
+- [o] 42.4%
+  > Year 2 revenue is \$1,000,000 and cost of goods sold \$576,000, which leaves gross profit of \$424,000, or 42.4% of revenue.
+- 45.0%
+  > This adds the 5-point gap between the two growth rates to Year 1's 40% margin. The growth rates apply to different bases, revenue and cost of goods sold, so they cannot be added to a margin.
+- 53.0%
+  > This divides Year 2 gross profit of \$424,000 by Year 1 revenue. A common-size percentage uses the same period's revenue as its base.
+- 57.6%
+  > This is cost of goods sold as a percentage of Year 2 revenue (\$576,000 ÷ \$1,000,000). The gross margin is what remains of revenue after cost of goods sold.
+
+Horizontal analysis gives the Year 2 amounts: revenue of \$800,000 × 1.25 = \$1,000,000 and cost of goods sold of \$480,000 × 1.20 = \$576,000. Vertical analysis then expresses gross profit of \$424,000 as a percentage of the same year's revenue: 42.4%, up from 40.0% in Year 1 because revenue grew faster than cost of goods sold. The growth in operating expenses affects operating income but not gross margin.
+
+</MultipleChoice>
+
 ---
 
 ## Key Financial Ratios {/* #key-financial-ratios */}
@@ -153,6 +170,23 @@ $$
 
 Grizzly earns four dollars of operating income for every dollar of interest. That is a comfortable cushion, but lenders often write a minimum coverage ratio into loan covenants, so the analyst should compare 4.0x with any covenant in the debt agreement.
 
+<MultipleChoice>
+
+Grizzly Inc. reported the following for Year 2: net income of \$300,000, income tax expense of \$100,000, interest expense of \$80,000, depreciation expense of \$60,000, and principal repayments on long-term debt of \$150,000. What was Grizzly's times interest earned ratio for Year 2?
+
+- 3.75x
+  > This divides net income by interest expense. Times interest earned uses earnings before interest and taxes, because interest is paid before taxes and before the owners' share.
+- 5.00x
+  > This divides earnings before taxes (\$400,000) by interest. Interest expense must be added back too, or the earnings available to pay it are understated.
+- [o] 6.00x
+  > EBIT is \$300,000 + \$100,000 + \$80,000 = \$480,000, and \$480,000 ÷ \$80,000 = 6.00x.
+- 6.75x
+  > This also adds back depreciation, which gives EBITDA coverage of \$540,000 ÷ \$80,000. Times interest earned uses EBIT, which is after depreciation.
+
+Times interest earned is EBIT divided by interest expense. Working back from net income, EBIT = \$300,000 + \$100,000 of income tax + \$80,000 of interest = \$480,000, and \$480,000 ÷ \$80,000 = 6.00x. The principal repayments are not interest and do not enter the ratio; a measure of total debt service would include them.
+
+</MultipleChoice>
+
 ### Activity and Efficiency Ratios {/* #activity-and-efficiency-ratios */}
 
 Activity ratios measure how quickly the company turns its assets into sales and cash.
@@ -188,6 +222,23 @@ $$
 $$
 
 Cub collects its receivables in about a month and holds inventory for about two and a half months. Whether that is good depends on its credit terms and its industry, which is why ratios are most useful when compared with a benchmark.
+
+<MultipleChoice>
+
+Cub Entertainment's Year 2 sales were \$1,200,000, of which \$240,000 were cash sales, and its cost of sales was \$720,000. Its net accounts receivable were \$100,000 at the start of Year 2 and \$140,000 at the end. Using a 365-day year, what were Cub's days sales outstanding for Year 2?
+
+- 36.5 days
+  > This uses total sales, which gives a turnover of 10.0. Cash sales never pass through receivables, so the turnover uses the \$960,000 of credit sales.
+- [o] 45.6 days
+  > Receivables turnover is \$960,000 of credit sales ÷ \$120,000 of average receivables = 8.0, and 365 ÷ 8.0 = 45.6 days.
+- 53.2 days
+  > This divides credit sales by the ending balance of \$140,000 instead of the average. When both balances are given, a turnover ratio uses their average.
+- 60.8 days
+  > This uses cost of sales, the numerator for inventory turnover. Receivables arise from sales at selling prices, so receivables turnover uses net credit sales.
+
+Receivables turnover is net credit sales divided by average net receivables: (\$1,200,000 - \$240,000) ÷ [(\$100,000 + \$140,000) ÷ 2] = \$960,000 ÷ \$120,000 = 8.0 times. Days sales outstanding is 365 ÷ 8.0 = 45.6 days. If Cub's credit terms are net 30, customers are paying about two weeks late on average.
+
+</MultipleChoice>
 
 ---
 
@@ -257,6 +308,23 @@ The three-component DuPont model multiplies net profit margin, asset turnover, a
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+For Year 2, Kodiak Partners reported revenue of \$2,000,000, earnings before interest and taxes of \$300,000, interest expense of \$60,000, and income tax expense of \$60,000. Its average total assets were \$1,600,000 and its average equity \$800,000. In the five-component DuPont model, what was Kodiak's interest burden for Year 2?
+
+- 0.20
+  > This is interest expense divided by EBIT, the share of operating income paid to lenders. The interest burden is the share left after interest: EBT ÷ EBIT.
+- 0.60
+  > This is net income divided by EBIT, which combines the interest burden with the tax burden (0.80 × 0.75). The interest burden stops at earnings before taxes.
+- 0.75
+  > This is the tax burden, net income of \$180,000 divided by earnings before taxes of \$240,000. It measures the effect of taxes, not interest.
+- [o] 0.80
+  > Earnings before taxes are \$300,000 - \$60,000 = \$240,000, and \$240,000 ÷ \$300,000 of EBIT = 0.80.
+
+The interest burden is EBT ÷ EBIT: Kodiak keeps 80% of its operating income after paying interest. The full decomposition is tax burden 0.75 (\$180,000 ÷ \$240,000) × interest burden 0.80 × operating margin 15% (\$300,000 ÷ \$2,000,000) × asset turnover 1.25 (\$2,000,000 ÷ \$1,600,000) × financial leverage 2.0 (\$1,600,000 ÷ \$800,000) = 22.5%, which matches net income of \$180,000 ÷ average equity of \$800,000. A lower interest burden ratio means more of operating income goes to lenders, which offsets part of the boost that leverage gives ROE.
+
+</MultipleChoice>
+
 ---
 
 ## Comparing Actual Results to Budget {/* #comparing-actual-results-to-budget */}
@@ -282,6 +350,32 @@ A variance is **favorable** if it increases income (more revenue or less expense
 Sloth Security beat its operating income budget by \$12,000. Revenue came in \$25,000 over plan because of a new corporate client signed in the third quarter. Labor ran \$15,000 over budget because of the overtime needed to serve that client. The two variances are linked, so management should judge them together: the new client added \$10,000 of income after its labor cost.
 
 A good variance explanation always gives both the direction of the change and a plausible cause. "Revenue went up" is not an explanation; "revenue went up because of a new client" is. Focus on variances that are **material** in both dollar and percentage terms. A \$500 variance on a \$2,000,000 line item rarely deserves a paragraph.
+
+<MultipleChoice>
+
+Polar Inc. investigates any budget variance that exceeds both 5% of the budgeted amount and \$20,000. Its Year 2 results were:
+
+| Line item | Budget | Actual |
+|---|---:|---:|
+| Sales revenue | \$4,000,000 | \$3,970,000 |
+| Cost of goods sold | 2,400,000 | 2,425,000 |
+| Marketing expense | 300,000 | 335,000 |
+| Office supplies expense | 12,000 | 18,000 |
+
+Which line item's variance should Polar investigate?
+
+- Sales revenue
+  > The \$30,000 unfavorable variance passes the dollar test but is only 0.75% of the \$4,000,000 budget, so it fails the percentage test.
+- Cost of goods sold
+  > The \$25,000 unfavorable variance passes the dollar test but is only about 1% of budget, so it fails the percentage test.
+- [o] Marketing expense
+  > The \$35,000 unfavorable variance is more than \$20,000 and about 11.7% of the \$300,000 budget, so it passes both tests.
+- Office supplies expense
+  > The \$6,000 unfavorable variance is 50% of budget but far below \$20,000. A large percentage on a small line item is not material in dollars.
+
+Polar's policy requires a variance to be material on both measures. Sales revenue (\$30,000, 0.75%) and cost of goods sold (\$25,000, 1.04%) pass only the dollar test, and office supplies (\$6,000, 50%) passes only the percentage test. Marketing expense, \$35,000 over a \$300,000 budget (11.7%), passes both, so it is the one to explain, with its direction and a likely cause, such as a campaign launched earlier than planned.
+
+</MultipleChoice>
 
 ---
 
