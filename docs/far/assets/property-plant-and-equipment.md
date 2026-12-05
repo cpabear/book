@@ -97,6 +97,23 @@ Dr. Interest expense[x]            70,000
     Cr. Interest payable[l]           105,000
 ```
 
+<MultipleChoice>
+
+On January 1, Year 2, Grizzly Inc. began building a plant for its own use and completed it on December 31, Year 2. Construction expenditures were \$600,000 on January 1, \$900,000 on May 1, and \$480,000 on September 1. On January 1, Grizzly borrowed \$500,000 at 9% specifically to finance the plant. Its only other debt, outstanding throughout Year 2, was a \$2,000,000, 7% note payable and a \$1,000,000, 10% bond payable. What amount of interest should Grizzly capitalize for Year 2?
+
+- [o] \$113,800
+  > Weighted-average accumulated expenditures are \$1,360,000. The specific loan covers \$500,000 at 9% (\$45,000), and the \$860,000 excess bears the 8% weighted-average rate on other debt (\$68,800).
+- \$118,100
+  > This applies a simple average of the two rates (8.5%) to the excess. The rate on other borrowings is weighted by the amount of each debt: \$240,000 of interest on \$3,000,000 of debt is 8%.
+- \$122,400
+  > This applies the 9% construction loan rate to all \$1,360,000 of weighted-average expenditures. The specific rate applies only up to the \$500,000 borrowed; the excess uses the rate on other debt.
+- \$163,400
+  > This uses total expenditures of \$1,980,000 instead of weighted-average accumulated expenditures. Each expenditure accrues avoidable interest only for the part of the year it was outstanding.
+
+Weighted-average accumulated expenditures are \$600,000 + (\$900,000 × 8/12) + (\$480,000 × 4/12) = \$600,000 + \$600,000 + \$160,000 = \$1,360,000. The weighted-average rate on other debt is (\$140,000 + \$100,000) ÷ \$3,000,000 = 8%. Avoidable interest is (\$500,000 × 9%) + (\$860,000 × 8%) = \$45,000 + \$68,800 = \$113,800, well below actual interest of \$285,000, so all of it is capitalized.
+
+</MultipleChoice>
+
 ## Costs After Acquisition {/* #costs-after-acquisition */}
 
 Once an asset is in service, the question for each new cost is whether it merely keeps the asset working or makes it better. **Ordinary repairs and maintenance** keep the asset in normal operating condition and are expensed as incurred. **Improvements and extraordinary repairs** extend the useful life or increase capacity or efficiency, and they are capitalized.
@@ -163,6 +180,25 @@ Panda Industries purchases equipment for \$100,000 with a \$10,000 salvage value
 | **Total** | **\$90,000** | **\$90,000** | **\$90,000** |
 
 SYD uses a denominator of 15 (5 × 6 ÷ 2), so Year 1 is 5/15 of \$90,000. DDB uses a 40% rate (2 × 1/5) applied to beginning book value: \$100,000 in Year 1, \$60,000 in Year 2, and so on. Book value at the start of Year 5 is \$12,960, so Year 5 DDB depreciation is limited to \$2,960, which brings book value down to the \$10,000 salvage value and no lower. Every method depreciates the same \$90,000 in total; only the timing differs.
+
+Assets are rarely bought on January 1. When one is placed in service during the year, the usual approach is to depreciate it to the nearest month: the first year gets a full year's charge times the fraction of the year the asset was in service. Under the declining balance method, every later year then applies the rate to the book value at the start of that year, just as before. If Panda had bought the equipment on July 1, Year 1, DDB depreciation would be \$20,000 for Year 1 (\$100,000 × 40% × 6/12) and \$32,000 for Year 2 ((\$100,000 - \$20,000) × 40%).
+
+<MultipleChoice>
+
+On April 1, Year 1, Kodiak Corp. bought a machine for \$120,000. The machine has an estimated useful life of five years and a salvage value of \$12,000. Kodiak uses the double-declining-balance method and computes depreciation for partial years to the nearest month. What amount should Kodiak report as depreciation expense for the year ended December 31, Year 2?
+
+- \$21,600
+  > This is straight-line depreciation (\$108,000 ÷ 5). Kodiak uses the double-declining-balance method.
+- \$28,800
+  > This takes a full year of depreciation in Year 1 (\$48,000). The machine was in service for only nine months of Year 1, so Year 1 depreciation is \$36,000, and Year 2 starts from a higher book value.
+- \$30,240
+  > This subtracts the salvage value before applying the rate. The declining balance rate applies to the full book value; salvage value only sets the floor the book value cannot go below.
+- [o] \$33,600
+  > Year 1 depreciation is \$36,000 (\$120,000 × 40% × 9/12), so book value at January 1, Year 2, is \$84,000, and Year 2 depreciation is \$84,000 × 40%.
+
+The DDB rate is 40% (2 × 1/5). Year 1 covers nine months: \$120,000 × 40% × 9/12 = \$36,000. Year 2 applies the full rate to the \$84,000 book value at the start of the year: \$33,600. Book value at the end of Year 2 is \$50,400, still well above the \$12,000 salvage value, so no limit applies yet.
+
+</MultipleChoice>
 
 ### Component and Composite Depreciation {/* #component-and-composite-depreciation */}
 

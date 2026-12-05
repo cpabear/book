@@ -20,7 +20,7 @@ Notes are typically presented in this order:
 
 ## Note 1: Summary of Significant Accounting Policies {/* #note-1-summary-of-significant-accounting-policies */}
 
-The policies note tells readers how the numbers were prepared. Under ASC 235, it should preferably be the **first note**, or a separate summary just before the notes. Its main job is to disclose the **methods chosen when GAAP permits alternatives**, such as the inventory cost flow method or the depreciation method, along with unusual or industry-specific applications of GAAP. Entities often describe policies where GAAP allows no choice too, for readers' convenience. Common topics include:
+The policies note tells readers how the numbers were prepared. Under ASC 235, it should preferably be the **first note**, or a separate summary just before the notes. Its main job is to disclose the **methods chosen when GAAP permits alternatives**, such as the inventory cost flow method or the depreciation method, along with unusual or industry-specific applications of GAAP. Entities often describe policies where GAAP allows no choice too, for readers' convenience. The note describes methods rather than amounts, and it should not repeat details presented elsewhere in the notes, such as the composition of inventories or of plant assets. Common topics include:
 
 | Policy Area                  | What to Disclose                                                                    |
 | ---------------------------- | ----------------------------------------------------------------------------------- |
@@ -42,6 +42,23 @@ A typical excerpt:
 > _Property, Plant, and Equipment:_ PP&E is recorded at historical cost and depreciated using the straight-line method over estimated useful lives of 5 to 40 years. Land is not depreciated.
 >
 > _Revenue Recognition:_ Revenue is recognized when control of goods or services transfers to the customer, in an amount that reflects the consideration the Company expects to be entitled to in exchange for those goods or services.
+
+<MultipleChoice>
+
+Bear Co. is drafting the notes to its Year 2 financial statements. Which of the following should Bear include in its summary of significant accounting policies?
+
+- The maturities of long-term debt for each of the next five years
+  > Debt maturities are a detailed disclosure in the long-term debt note. The policies note describes methods, not amounts.
+- The composition of inventory by raw materials, work in process, and finished goods
+  > The breakdown of inventory into its components belongs in the inventory note. The policies note should not repeat details presented elsewhere in the notes.
+- The amount of depreciation expense recognized for the year
+  > The period's depreciation expense is an amount disclosed in the property, plant, and equipment note. The policies note would describe the depreciation method instead.
+- [o] The cost flow method used to measure inventory
+  > The policies note discloses the accounting methods an entity chose where GAAP permits alternatives, and FIFO, LIFO, and weighted average are such alternatives.
+
+Under ASC 235, the summary of significant accounting policies describes the principles and methods used to prepare the statements, especially where GAAP allows a choice, along with unusual or industry-specific applications. Amounts and breakdowns, such as debt maturities, inventory components, and the year's depreciation expense, belong in the notes for the related accounts.
+
+</MultipleChoice>
 
 ---
 
@@ -150,6 +167,23 @@ The research credit and the nondeductible fines exceed \$10,500, so each is desc
 
 ASU 2023-09 also removed two older disclosures: the estimated range of reasonably possible changes in unrecognized tax benefits over the next 12 months, and the cumulative amount of temporary differences for which no deferred tax liability is recognized on investments in subsidiaries and joint ventures. If a practice question shows either one as required, it is testing the old rules.
 
+<MultipleChoice>
+
+Polar Co., a public business entity, reported pretax income from continuing operations of \$3,000,000 for Year 2, income tax expense of \$780,000, and income taxes paid of \$700,000. The federal statutory income tax rate is 21%. In the tabular rate reconciliation that Polar must present, what is the smallest reconciling item outside the eight required categories that Polar must present as a separate line?
+
+- [o] \$31,500
+  > The threshold is 5% of pretax income from continuing operations multiplied by the statutory rate: 5% × (\$3,000,000 × 21%) = 5% × \$630,000.
+- \$35,000
+  > This applies 5% to income taxes paid. A 5% test on taxes paid decides which individual jurisdictions are broken out in the taxes-paid disclosure, not which reconciling items are separate.
+- \$39,000
+  > This applies 5% to reported income tax expense. The threshold is based on tax at the statutory rate, so it does not depend on the effective rate.
+- \$150,000
+  > This applies 5% to pretax income itself. The base is pretax income multiplied by the statutory rate.
+
+Polar's reconciliation starts with tax at the statutory rate, \$630,000 (\$3,000,000 × 21%), and ends with income tax expense of \$780,000, an effective rate of 26%. The eight categories are always presented. A reconciling item outside them gets its own line, described by its nature, if it is at least \$31,500 (5% × \$630,000); smaller items outside the categories are grouped as other adjustments.
+
+</MultipleChoice>
+
 ### Expense Disaggregation (ASU 2024-03) {/* #expense-disaggregation-asu-2024-03 */}
 
 Starting with annual periods beginning after December 15, 2026, a **public business entity** must add a tabular note that breaks each relevant income statement expense caption into purchases of inventory, employee compensation, depreciation, intangible asset amortization, and depletion, with a qualitative description of what remains, plus total selling expenses and the entity's definition of them. The face of the income statement does not change. ASU 2024-03 is eligible for testing starting January 1, 2027; the [income statement](./income-statement.md) chapter shows an example.
@@ -192,6 +226,32 @@ Subsequent events occur **after the balance sheet date** but **before the financ
 | **Nonrecognized** | Concerns a condition that arose after the balance sheet date, such as a fire in January or a business combination completed after year-end | **Disclose** the nature and an estimate of the effect (do not adjust) |
 
 If Grizzly Inc.'s main warehouse burns down on January 25, an estimated \$2,000,000 loss, nothing is adjusted in the December 31 statements, but a note describes the fire and its estimated effect. The subsequent events chapter covers the rules and examples in depth.
+
+<MultipleChoice>
+
+Kodiak Corp.'s financial statements for the year ended December 31, Year 1, were issued on March 1, Year 2. At December 31, Year 1, Kodiak had accrued a \$150,000 liability for a lawsuit filed against it in Year 1. In January and February, Year 2:
+
+| Event | Amount |
+|---|---:|
+| The lawsuit was settled, and Kodiak agreed to pay | \$210,000 |
+| A customer declared bankruptcy because of financial difficulties that began before year-end; Kodiak had provided no allowance for the balance it was owed at December 31, Year 1 | 80,000 |
+| Another customer, financially sound at year-end, lost its only plant in a February flood and cannot pay the balance it owed at December 31, Year 1 | 50,000 |
+| A fire destroyed one of Kodiak's warehouses, an uninsured loss | 300,000 |
+
+What total amount of additional losses should Kodiak recognize in its Year 1 financial statements because of these events?
+
+- \$60,000
+  > This adjusts for the lawsuit but not for the bankruptcy. The customer's financial difficulties existed at year-end, so the bankruptcy is evidence about the receivable's value at December 31, Year 1.
+- [o] \$140,000
+  > The \$60,000 by which the settlement exceeds the accrual and the \$80,000 uncollectible receivable both reflect conditions that existed at December 31, Year 1.
+- \$190,000
+  > This also recognizes the \$50,000 owed by the customer hit by the flood. That customer was sound at year-end, so its inability to pay arose after the balance sheet date; Kodiak discloses it, if material, but does not adjust.
+- \$440,000
+  > This also recognizes the \$300,000 fire loss. The fire is a condition that arose after year-end, a nonrecognized subsequent event that is disclosed rather than recorded.
+
+A subsequent event is recognized only if it gives evidence about a condition that existed at the balance sheet date. The lawsuit and the bankrupt customer's difficulties existed at December 31, Year 1, so Kodiak increases its litigation liability by \$60,000 (\$210,000 - \$150,000) and recognizes an \$80,000 credit loss, a total of \$140,000. The flood and the fire happened after year-end; they are disclosed, with an estimate of their effect, but not recognized.
+
+</MultipleChoice>
 
 ---
 

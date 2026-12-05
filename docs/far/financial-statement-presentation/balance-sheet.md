@@ -69,6 +69,36 @@ Cash that is restricted for a long-term purpose is **not** a current asset. A **
 
 **Other noncurrent assets** include deferred tax assets (which are always classified as noncurrent), long-term prepayments, and operating lease right-of-use assets.
 
+<MultipleChoice>
+
+Panda Industries' records show the following balances at December 31, Year 2:
+
+| Account | Amount |
+|---|---:|
+| Cash in checking accounts | \$70,000 |
+| Accounts receivable, net of the allowance for credit losses | 134,000 |
+| Inventory | 180,000 |
+| Prepaid insurance for Year 3 | 9,000 |
+| AFS debt securities (bonds maturing in Year 9), which management plans to sell in March, Year 3 | 40,000 |
+| Cash in a sinking fund to retire bonds payable due in Year 6 | 50,000 |
+| Deferred tax asset | 15,000 |
+| Cash surrender value of officers' life insurance | 12,000 |
+
+Panda's operating cycle is shorter than one year. What amount should Panda report as total current assets in its December 31, Year 2, balance sheet?
+
+- \$393,000
+  > This leaves out the AFS debt securities. Their classification depends on when management expects to turn them into cash, not on the bonds' maturity, and Panda plans to sell them within the year.
+- [o] \$433,000
+  > Cash (\$70,000), net receivables (\$134,000), inventory (\$180,000), prepaid insurance (\$9,000), and the AFS securities Panda plans to sell in March, Year 3 (\$40,000).
+- \$448,000
+  > This adds the deferred tax asset. Deferred tax assets are always classified as noncurrent.
+- \$483,000
+  > This adds the sinking fund. Cash set aside to retire long-term debt is restricted for a noncurrent purpose and is reported with investments and funds, even though it is cash.
+
+Current assets are those expected to be converted to cash, sold, or consumed within one year (or the operating cycle, if longer): \$70,000 + \$134,000 + \$180,000 + \$9,000 + \$40,000 = \$433,000. The sinking fund (\$50,000) and the cash surrender value of life insurance (\$12,000) are noncurrent investments and funds, and the deferred tax asset (\$15,000) is noncurrent by rule.
+
+</MultipleChoice>
+
 ---
 
 ## Liabilities {/* #liabilities */}
@@ -95,6 +125,23 @@ Two classification rules for debt come up often.
 **Short-term debt expected to be refinanced.** A short-term obligation is classified as **current** unless the entity intends to refinance it on a long-term basis **and** demonstrates the ability to do so before the financial statements are issued (or available to be issued). Under ASC 470-10, it demonstrates that ability either by actually refinancing the obligation on a long-term basis after the balance sheet date, or by entering into a qualifying financing agreement that clearly permits long-term refinancing.
 
 **Debt covenant violations.** Long-term debt becomes **current** if the borrower has violated a covenant at the balance sheet date and the violation makes the debt callable by the lender. It stays noncurrent only if the lender waives the right to demand repayment for more than one year from the balance sheet date, or if the agreement gives a grace period and it is probable that the violation will be cured within it.
+
+<MultipleChoice>
+
+At December 31, Year 2, Polar Co. owed \$2,000,000 on a note payable due in Year 6. On that date Polar was in violation of a debt covenant, which made the note callable by the lender. On February 10, Year 3, before Polar issued its financial statements, the lender waived its right to demand repayment because of the violation until April 1, Year 4. The loan agreement has no grace period. How should Polar classify the note in its December 31, Year 2, balance sheet, and how would it classify the note if the waiver had run only until October 1, Year 3, respectively?
+
+- [o] Noncurrent; current
+  > The actual waiver runs 15 months past the balance sheet date, so the note stays noncurrent. A waiver of only 9 months leaves the lender able to demand repayment within one year, so the note would be current.
+- Current; current
+  > This treats any covenant violation at the balance sheet date as making the debt current. A waiver obtained before the statements are issued keeps the debt noncurrent if it covers more than one year from the balance sheet date.
+- Noncurrent; noncurrent
+  > This accepts any waiver, or looks only at the note's Year 6 due date. The waiver must cover more than one year from the balance sheet date, and October 1, Year 3, is only 9 months away.
+- Current; noncurrent
+  > This reverses the test. The longer waiver is the one that removes the lender's right to demand repayment within the next year.
+
+Debt that is callable at the balance sheet date because of a covenant violation is a current liability, unless the lender has waived (or lost) its right to demand repayment for more than one year from the balance sheet date, or a grace period makes a cure probable. A waiver obtained after year-end but before the statements are issued counts. Polar's waiver to April 1, Year 4, keeps the note noncurrent; a waiver to October 1, Year 3, would not.
+
+</MultipleChoice>
 
 ### Noncurrent Liabilities {/* #noncurrent-liabilities */}
 

@@ -82,6 +82,23 @@ Net income is the same under both formats; only the subtotals differ. (With no d
 
 Items that are **unusual in nature or infrequent in occurrence**, such as a large loss from an earthquake, stay inside income from continuing operations. They may be shown as a separate line item or disclosed in the notes, but they are reported **before tax**, not net of tax. GAAP no longer has a separate "extraordinary items" category, so discontinued operations are the only income statement section reported net of tax.
 
+<MultipleChoice>
+
+During Year 2, a tornado destroyed one of Grizzly Inc.'s warehouses, causing an uninsured loss of \$300,000. Tornadoes are rare where the warehouse stood, so the loss is both unusual in nature and infrequent in occurrence. Grizzly has no discontinued operations. How should Grizzly report the loss in its Year 2 income statement?
+
+- [o] As a separate line within income from continuing operations, before tax
+  > A material item that is unusual, infrequent, or both is reported as a separate component of income from continuing operations (or described in the notes). It is shown before tax, and its tax effect is part of income tax expense.
+- As an extraordinary item below income from continuing operations, net of tax
+  > GAAP no longer has an extraordinary items category. An event that once qualified as extraordinary now stays inside income from continuing operations.
+- As a separate line after income from continuing operations, net of tax
+  > Only discontinued operations appear below income from continuing operations, net of tax. A storm loss is not the disposal of a component of the entity.
+- As a component of other comprehensive income, net of tax
+  > Other comprehensive income is a short list of specific items, such as unrealized gains and losses on available-for-sale debt securities. A casualty loss is not on it, so it goes through net income.
+
+An unusual or infrequent item stays in income from continuing operations. Grizzly may show the \$300,000 loss as its own line or disclose it in the notes, but either way it is measured before tax. Discontinued operations are now the only part of the income statement reported net of tax.
+
+</MultipleChoice>
+
 ---
 
 ## Discontinued Operations {/* #discontinued-operations */}
@@ -132,6 +149,23 @@ Dr. Net assets of discontinued component[a]    60,000
 ```
 
 Because of the limit, a component can never be written up above its carrying amount before the impairment.
+
+<MultipleChoice>
+
+On October 1, Year 2, Bear Co.'s board approved a plan to sell its restaurant division, and the division met the held-for-sale criteria that day. The division is a component of Bear, and its sale is a strategic shift that will have a major effect on Bear's operations. For Year 2, the division had a pretax operating loss of \$160,000. At December 31, Year 2, the division's net assets had a carrying amount of \$1,500,000 and a fair value of \$1,350,000, and Bear expected to incur \$50,000 of costs to sell the division. Bear's pretax income from continuing operations was \$900,000, and its income tax rate is 25%. What amount should Bear report as loss from discontinued operations, net of tax, in its Year 2 income statement?
+
+- \$120,000
+  > This reports only the operating loss (\$160,000 × 75%). A component held for sale is also written down to fair value less costs to sell, and that impairment loss is part of discontinued operations.
+- \$232,500
+  > This measures the impairment at fair value, \$150,000, without deducting the costs to sell. A component held for sale is measured at the lower of carrying amount or fair value less costs to sell.
+- [o] \$270,000
+  > The operating loss of \$160,000 and the impairment loss of \$200,000 (\$1,500,000 - \$1,300,000) total \$360,000 before tax, or \$270,000 after the 25% tax benefit.
+- \$360,000
+  > This is the pretax total. Discontinued operations are reported net of their income tax effect.
+
+The division's net assets are written down from \$1,500,000 to fair value less costs to sell of \$1,300,000 (\$1,350,000 - \$50,000), an impairment loss of \$200,000. Adding the \$160,000 operating loss gives a pretax loss of \$360,000, and the 25% tax benefit of \$90,000 leaves \$270,000, reported below income from continuing operations. The \$900,000 of income from continuing operations is not part of the calculation.
+
+</MultipleChoice>
 
 ---
 
@@ -192,6 +226,39 @@ Over the life of the transaction, Grizzly's net loss is \$2,000, the difference 
 A **weakening** U.S. dollar (more dollars per euro) means a foreign-currency **payable** costs more, which is a loss, and a foreign-currency **receivable** is worth more, which is a gain. A strengthening dollar reverses both. Check the direction of the rate change and whether the company owes or is owed before choosing the sign.
 
 :::
+
+<MultipleChoice>
+
+On November 1, Year 1, Panda Industries, whose functional currency is the U.S. dollar, sold goods to a Canadian customer for 200,000 Canadian dollars (CAD), payable on February 1, Year 2. The exchange rates were:
+
+| Date | U.S. dollars per CAD |
+|---|---:|
+| November 1, Year 1 | \$0.74 |
+| December 31, Year 1 | 0.71 |
+| February 1, Year 2 | 0.73 |
+
+The customer paid on February 1, Year 2. What amount, if any, should Panda report as a foreign currency transaction loss in its Year 1 income statement?
+
+- \$0
+  > This defers the effect until the receivable is collected. A receivable denominated in a foreign currency is a monetary item, remeasured at the spot rate at each balance sheet date, with the change in net income.
+- \$2,000
+  > This is the net loss over the whole transaction (\$148,000 recorded less \$146,000 collected). Year 1 reports the change through December 31; the later recovery is a Year 2 gain.
+- \$4,000
+  > This is the change from December 31 to the settlement date (CAD 200,000 × \$0.02). It is a Year 2 gain, because the Canadian dollar strengthened while Panda was still owed it.
+- [o] \$6,000
+  > The receivable was recorded at \$148,000 (CAD 200,000 × \$0.74) and remeasured at \$142,000 (× \$0.71) at December 31, a \$6,000 loss, because the Canadian dollar weakened while Panda was owed it.
+
+Panda records the sale and receivable at the spot rate on November 1, \$148,000. At December 31, Year 1, it remeasures the receivable at the year-end rate:
+
+```journal
+Dec 31, Year 1
+Dr. Foreign currency transaction loss[lo] 6,000
+    Cr. Accounts receivable[a]           6,000
+```
+
+When the customer pays on February 1, Year 2, Panda receives \$146,000 for a receivable carried at \$142,000 and reports a \$4,000 gain in Year 2. The sales revenue stays at \$148,000; exchange rate changes after the sale are transaction gains and losses, not revenue.
+
+</MultipleChoice>
 
 ---
 

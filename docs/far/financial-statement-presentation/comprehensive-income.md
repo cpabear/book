@@ -39,6 +39,23 @@ OCI includes gains and losses that U.S. generally accepted accounting principles
 
 Just as important is what is **not** in OCI. Equity securities with readily determinable fair values are measured at fair value through **net income** under ASC 321, so their fair value changes never touch OCI. Unrealized gains and losses on trading debt securities also go to net income.
 
+<MultipleChoice>
+
+Polar Co. had each of the following items in Year 2. Which of them should Polar report in other comprehensive income?
+
+- An unrealized gain on equity securities with a readily determinable fair value
+  > Under ASC 321, equity securities with readily determinable fair values are measured at fair value through net income. Their unrealized gains never pass through OCI.
+- A foreign currency transaction loss on a payable denominated in euros
+  > Transaction gains and losses on foreign-currency receivables and payables go to net income. Only translation adjustments from translating a foreign operation's statements go to OCI.
+- [o] A noncredit decline in fair value of available-for-sale debt securities
+  > Unrealized gains and losses on AFS debt securities go to OCI. Only the credit loss portion of a decline goes to net income, through an allowance.
+- An unrealized gain on debt securities classified as trading
+  > Trading debt securities are measured at fair value with every change in net income, because they are held for short-term profit.
+
+OCI is a short, specific list: pension adjustments, unrealized gains and losses on AFS debt securities (other than credit losses) and cash flow hedges, foreign currency translation adjustments, and instrument-specific credit risk on liabilities measured under the fair value option. Every other gain or loss, including the other three items here, flows through net income.
+
+</MultipleChoice>
+
 ### Recording an OCI Item {/* #recording-an-oci-item */}
 
 Bear Co. holds AFS debt securities with an amortized cost of \$200,000 and a year-end fair value of \$215,000. The \$15,000 increase is an unrealized gain recorded in OCI:
@@ -138,6 +155,30 @@ For the year, net income includes the \$10,000 gain and OCI includes a \$10,000 
 Fair value changes on **equity securities** go to net income, not OCI. Foreign currency **transaction** gains and losses go to net income; only **translation** adjustments go to OCI. And presenting OCI only in the statement of changes in equity is not allowed.
 
 :::
+
+<MultipleChoice>
+
+At December 31, Year 1, Grizzly Inc. held one available-for-sale (AFS) debt security, bought at its par amount of \$80,000 and carried at its fair value of \$90,000. On June 30, Year 2, Grizzly sold it for \$93,000. During Year 2, Grizzly also bought another AFS debt security at its par amount of \$50,000; its fair value at December 31, Year 2, was \$70,000. Neither security had a credit loss. Ignore income taxes. What amount should Grizzly report as other comprehensive income for Year 2?
+
+- \$7,000
+  > This reclassifies the \$13,000 realized gain but leaves out the \$3,000 rise in the sold security's fair value during Year 2, before the sale. That rise is Year 2 OCI before the whole gain is reclassified.
+- [o] \$10,000
+  > The new security adds a \$20,000 unrealized gain. The sold security adds a \$3,000 holding gain and then a \$13,000 reclassification out of OCI, a net decrease of \$10,000.
+- \$20,000
+  > This counts only the new security's unrealized gain and ignores the sale. The gain on the sold security that sat in AOCI at the start of the year leaves OCI when it is realized.
+- \$23,000
+  > This omits the reclassification adjustment. The \$13,000 realized gain is in net income, and the parts of it already recorded in OCI (\$10,000 in Year 1 and \$3,000 in Year 2) must be removed, or they are counted in comprehensive income twice.
+
+| Year 2 OCI | Amount |
+|---|---:|
+| Unrealized gain on the new security (\$70,000 - \$50,000) | \$20,000 |
+| Holding gain on the sold security before the sale (\$93,000 - \$90,000) | 3,000 |
+| Reclassification of the realized gain (\$93,000 - \$80,000) | (13,000) |
+| **Other comprehensive income** | **\$10,000** |
+
+Net income includes the \$13,000 realized gain, so comprehensive income from the two securities is \$23,000 for Year 2: exactly the \$3,000 and \$20,000 increases in value that arose during the year. The \$10,000 gain that arose in Year 1 was in Year 1's comprehensive income and is not counted again.
+
+</MultipleChoice>
 
 ---
 

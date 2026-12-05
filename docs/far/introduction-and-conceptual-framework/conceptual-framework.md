@@ -70,6 +70,23 @@ Information **faithfully represents** an economic phenomenon when it is **comple
 
 "Faithful representation" replaced the older term "reliability" when Chapter 3 was issued in 2010. Expect the newer term on the exam.
 
+<MultipleChoice>
+
+Kodiak Corp.'s management can choose among several acceptable estimates of its warranty liability. Each year it picks whichever estimate lets the company meet the earnings target in its executive bonus plan, and it describes the amount accurately in the notes as an estimate. Under the FASB's conceptual framework, which quality of useful financial information does this practice most directly impair?
+
+- [o] Neutrality, a component of faithful representation
+  > A neutral depiction is free from bias in the selection or presentation of information. Choosing among acceptable estimates to hit a bonus target is bias in selection, even when each estimate is honestly labeled.
+- Predictive value, a component of relevance
+  > Predictive value concerns whether information helps users form expectations about future outcomes. The problem here is not the kind of information reported but the slant in choosing it.
+- Freedom from error, a component of faithful representation
+  > Free from error means the description has no errors and the estimation process was applied without error. Kodiak describes each estimate accurately as an estimate, so the defect is bias, not error.
+- Verifiability, an enhancing qualitative characteristic
+  > Verifiability is an enhancing characteristic: independent observers could agree that a depiction is faithful. The practice most directly fails a fundamental characteristic, through bias in what is selected.
+
+Faithful representation has three components: complete, neutral, and free from error. Neutrality means no bias in the selection or presentation of information, so picking among acceptable estimates to produce a desired result fails it even if every estimate is described accurately. Because faithful representation is a fundamental characteristic, information that lacks it is not useful, however relevant it is.
+
+</MultipleChoice>
+
 ### Enhancing Characteristics {/* #enhancing-characteristics */}
 
 | Characteristic | Description |
@@ -135,6 +152,23 @@ All three criteria are subject to the cost constraint and to materiality.
 The older SFAC No. 5 list had four criteria, with relevance as a separate one. Chapter 5 drops relevance as a separate test, because an item that meets the three criteria is already relevant. If your study materials list four recognition criteria, they are out of date.
 
 **Derecognition** is the reverse: removing an asset, liability, or equity item from the statements. It occurs when an item no longer meets any one of the three recognition criteria. For example, a receivable that has been collected no longer meets the definition of an asset.
+
+<MultipleChoice>
+
+Under the FASB's current conceptual framework (Concepts Statement No. 8, Chapter 5), which of the following is one of the criteria an item must meet to be recognized in the financial statements?
+
+- It is relevant to the decisions of investors and creditors
+  > Relevance was a separate criterion in the older SFAC No. 5 list of four. Chapter 5 drops it as a separate test, because an item that meets the three current criteria is already relevant.
+- It is probable that economic benefits will flow to or from the entity
+  > Probability is not one of the Chapter 5 criteria. The word "probable" came from the old SFAC No. 6 definitions of assets and liabilities, which Chapter 4 replaced.
+- It is verifiable by independent observers
+  > Verifiability is an enhancing qualitative characteristic, not a recognition criterion. Enhancing characteristics make useful information more useful; an item need not have them to be recognized.
+- [o] It is measurable and has a relevant measurement attribute
+  > This is the measurability criterion. The other two are that the item meets the definition of an element and that it can be depicted and measured with faithful representation.
+
+Chapter 5 lists three recognition criteria: the item meets the definition of an element, it is measurable with a relevant measurement attribute, and it can be depicted and measured with faithful representation. All three are subject to the cost constraint and materiality. Study materials that list four criteria, including relevance, describe the superseded SFAC No. 5.
+
+</MultipleChoice>
 
 ---
 
@@ -258,11 +292,41 @@ $$\text{Revenue} = \$300{,}000 + (\$55{,}000 - \$40{,}000) + (\$10{,}000 - \$6{,
 
 The \$15,000 increase in AR is revenue earned this year but not yet collected. The \$4,000 decrease in unearned revenue is cash collected in an earlier year and earned this year. Both are added to cash collections.
 
+Expenses convert the same way, from the other side of the balance sheet. Start with cash paid, add the increase in accrued liabilities (costs incurred this year but not yet paid), and subtract the increase in prepaid expenses (cash paid this year for costs of later years):
+
+$$\text{Expense} = \text{Cash paid} + \text{Increase in accrued liabilities} - \text{Increase in prepaid expenses}$$
+
+A decrease in either balance works in the opposite direction: a decrease in accrued liabilities means some of this year's payments settled last year's expenses, and a decrease in prepaid expenses means last year's prepayments were used up this year.
+
 :::tip[Reason from first principles]
 
 When an exam question describes an unfamiliar item, walk through the framework in order. Does the item meet the definition of an element? Can it be measured with a relevant attribute? Can it be depicted faithfully? If the answer to any of these is no, the item is not recognized, though it may still need disclosure.
 
 :::
+
+<MultipleChoice>
+
+Polar Co. keeps its books on the cash basis. During Year 2, it paid \$250,000 in cash for operating expenses and collected \$410,000 from customers. Its records show the following balances:
+
+| Item | January 1, Year 2 | December 31, Year 2 |
+|---|---:|---:|
+| Prepaid expenses | \$12,000 | \$18,000 |
+| Accrued expenses payable | 5,000 | 9,000 |
+
+What amount should Polar report as operating expenses for Year 2 under the accrual basis?
+
+- \$240,000
+  > This subtracts the \$4,000 increase in accrued expenses. Costs incurred in Year 2 but not yet paid are Year 2 expenses, so an increase in accrued expenses is added to cash paid.
+- [o] \$248,000
+  > Cash paid of \$250,000, less the \$6,000 increase in prepaid expenses (cash paid for later periods), plus the \$4,000 increase in accrued expenses (Year 2 costs not yet paid).
+- \$252,000
+  > This reverses both adjustments: it adds the increase in prepaid expenses and subtracts the increase in accrued expenses.
+- \$260,000
+  > This adds the \$6,000 increase in prepaid expenses. Cash spent on prepayments that are still unused at year-end is an asset, not a Year 2 expense, so the increase is subtracted.
+
+Accrual-basis expense is cash paid, adjusted for the changes in the related prepaid and accrued balances: \$250,000 - (\$18,000 - \$12,000) + (\$9,000 - \$5,000) = \$248,000. The \$410,000 collected from customers relates to revenue, not expenses, and is not used.
+
+</MultipleChoice>
 
 ---
 

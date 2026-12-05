@@ -33,6 +33,23 @@ Most transactions affect one or two columns, and knowing which ones is most of t
 
 Two timing points cause many errors. Retained earnings is reduced when a dividend is **declared**, not when it is paid; payment only affects cash and dividends payable. And a prior period adjustment changes the **beginning** balance of retained earnings, net of tax, rather than flowing through current-period net income. The journal entries for all of these transactions are in the stockholders' equity chapter.
 
+<MultipleChoice>
+
+On June 1, Year 2, when its \$1 par common stock had a market price of \$25 per share, Bear Co. declared and distributed a 5% stock dividend on its 100,000 outstanding shares. What was the effect of the stock dividend on Bear's retained earnings and on its total stockholders' equity, respectively?
+
+- No effect; no effect
+  > This treats the stock dividend like a stock split. A split changes only the par value and the number of shares, but a stock dividend moves an amount out of retained earnings.
+- No effect; decrease
+  > This is the pattern for a purchase of treasury stock under the cost method, which reduces total equity without touching retained earnings. A stock dividend distributes no assets.
+- Decrease; decrease
+  > This treats the stock dividend like a cash dividend. A cash dividend reduces total equity because assets leave the company (or a liability arises); a stock dividend distributes only additional shares.
+- [o] Decrease; no effect
+  > A small stock dividend moves the fair value of the new shares from retained earnings to common stock and additional paid-in capital, so retained earnings falls while total equity is unchanged.
+
+A 5% stock dividend is a small stock dividend, recorded at fair value: 5,000 new shares × \$25 = \$125,000 moves out of retained earnings, with \$5,000 to common stock at par and \$120,000 to additional paid-in capital. The entry only reclassifies amounts within equity, so total stockholders' equity does not change.
+
+</MultipleChoice>
+
 ---
 
 ## A Complete Statement {/* #a-complete-statement */}
@@ -74,6 +91,33 @@ When an error from a prior year is corrected, the beginning balance is shown as 
 | Less: Cash dividends declared | (50,000) |
 | Less: Stock dividends declared | (100,000) |
 | **Ending retained earnings** | **\$527,500** |
+
+<MultipleChoice>
+
+Panda Industries reported retained earnings of \$900,000 at December 31, Year 1. During Year 2, Panda discovered that it had failed to record \$40,000 of depreciation expense in Year 1, a material error; its income tax rate is 25%. For Year 2, Panda reported net income of \$300,000 and other comprehensive income of \$12,000. In December, Year 2, it declared a \$60,000 cash dividend payable on January 15, Year 3. During Year 2, it also distributed a 10% stock dividend, recorded at the new shares' fair value of \$80,000, and carried out a two-for-one stock split. What amount should Panda report as retained earnings in its December 31, Year 2, balance sheet?
+
+- [o] \$1,030,000
+  > The restated beginning balance of \$870,000 (\$900,000 less the \$30,000 after-tax correction), plus \$300,000 of net income, less the \$60,000 cash dividend and the \$80,000 stock dividend.
+- \$1,042,000
+  > This adds the \$12,000 of OCI. OCI accumulates in accumulated other comprehensive income, a separate component of equity, never in retained earnings.
+- \$1,060,000
+  > This leaves out the prior period adjustment. The Year 1 error is corrected by restating beginning retained earnings, net of tax: \$40,000 × (1 - 25%) = \$30,000.
+- \$1,090,000
+  > This leaves out the cash dividend because it was unpaid at year-end. Retained earnings decreases when a dividend is declared; paying it later only settles dividends payable.
+
+| Retained Earnings Reconciliation | Amount |
+|---|---:|
+| Beginning retained earnings, as previously reported | \$900,000 |
+| Prior period adjustment, net of \$10,000 tax | (30,000) |
+| **Beginning retained earnings, as restated** | **\$870,000** |
+| Add: Net income | 300,000 |
+| Less: Cash dividend declared | (60,000) |
+| Less: Stock dividend | (80,000) |
+| **Ending retained earnings** | **\$1,030,000** |
+
+The stock split changes only the par value and the number of shares, so it has no effect on retained earnings.
+
+</MultipleChoice>
 
 ### The AOCI Column {/* #the-aoci-column */}
 

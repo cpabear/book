@@ -28,6 +28,36 @@ A liability is **current** if the entity expects to settle it within **one year*
 
 Two classification rules come up often. The first lets a short-term obligation be classified as non-current when it will be **refinanced**. The company must intend to refinance on a long-term basis and show the **ability** to do so before the statements are issued (or available to be issued), either by actually refinancing or by entering into a qualifying financing agreement. The second rule works in the other direction: a debt covenant violation that makes long-term debt callable moves the debt into current liabilities. That rule and its exceptions are covered with debt covenants in [Long-Term Liabilities and Bonds](./long-term-liabilities-and-bonds.md).
 
+Two details of the refinancing rule are tested often. First, the amount excluded from current liabilities cannot exceed the amount actually refinanced: the proceeds of the new long-term debt or equity, or the amount available under the financing agreement. Any excess stays current. Second, the refinancing must replace the short-term obligation. If the company pays the obligation with current assets and only afterward borrows long-term to rebuild its cash, the obligation stays current, because it was settled with current assets.
+
+Polar Co. owes a \$500,000 note due February 15, Year 3, and issues its Year 2 statements on March 10, Year 3. On February 1, Year 3, it issues \$400,000 of five-year notes to refinance the note and pays the remaining \$100,000 from its own cash. At December 31, Year 2, Polar reports \$400,000 of the note as noncurrent and \$100,000 as current. Had Polar instead paid the whole note from cash on February 15 and issued the five-year notes on February 20, all \$500,000 would be current.
+
+<MultipleChoice>
+
+Bear Co.'s liabilities at December 31, Year 2, included the following:
+
+| Liability | Amount |
+|---|---:|
+| Accounts payable | \$120,000 |
+| Note payable to a bank, due March 1, Year 3 | 300,000 |
+| Commercial paper, due February 15, Year 3 | 100,000 |
+| Term loan, payable in four annual installments of \$50,000 beginning June 30, Year 3 | 200,000 |
+
+On January 20, Year 3, Bear issued \$250,000 of 10-year bonds to refinance the bank note, and it used the proceeds, with other cash, to repay the note at maturity. Bear repaid the commercial paper from its operating cash on February 15, Year 3, and on February 20, Year 3, it borrowed \$100,000 under a five-year loan to replenish its cash. Bear issued its Year 2 financial statements on February 28, Year 3. What amount should Bear report as total current liabilities in its December 31, Year 2, balance sheet?
+
+- \$220,000
+  > This also excludes the commercial paper. Bear repaid it with current assets before obtaining the five-year loan, so it was not refinanced on a long-term basis and stays current.
+- \$270,000
+  > This excludes the entire \$300,000 bank note. Only the \$250,000 refinanced with the bonds is excluded; the other \$50,000 is paid with current assets.
+- [o] \$320,000
+  > Accounts payable (\$120,000), the \$50,000 of the bank note not refinanced, the commercial paper (\$100,000), and the \$50,000 term loan installment due in Year 3.
+- \$570,000
+  > This makes no exclusion for the refinancing. Issuing long-term bonds after year-end but before the statements are issued demonstrates the ability to refinance, so the \$250,000 refinanced is noncurrent.
+
+Current liabilities are \$120,000 + \$50,000 + \$100,000 + \$50,000 = \$320,000. The bank note is split: \$250,000 noncurrent (refinanced by the bonds) and \$50,000 current. The commercial paper is current because current assets paid it before any long-term borrowing, and only the next year's \$50,000 installment of the term loan is current.
+
+</MultipleChoice>
+
 ---
 
 ### Trade Accounts Payable {/* #trade-accounts-payable */}
@@ -177,6 +207,23 @@ The part of a long-term obligation that is due within the next 12 months is clas
 
 A cash dividend becomes a liability on the **declaration date**, when the board's vote obligates the company to pay. If Bear Co. declares a \$2 per share dividend on 50,000 shares on December 15, payable January 10, it reports \$100,000 of dividends payable at December 31. Two things that look similar are not liabilities: a declared **stock dividend**, which is settled in the company's own shares and stays in equity, and **dividends in arrears** on cumulative preferred stock, which are disclosed but not recorded until declared. The [Stockholders' Equity](../equity/stockholders-equity.md) chapter shows the entries.
 
+<MultipleChoice>
+
+Which of the following should Bear Co. report as a liability in its December 31, Year 2, balance sheet?
+
+- A 10% stock dividend declared on December 15, Year 2, distributable on January 10, Year 3
+  > A stock dividend is settled with Bear's own shares, not with assets, so the declaration creates no liability. Until distribution, the shares are shown in equity as stock dividend distributable.
+- [o] A cash dividend declared on December 15, Year 2, payable on January 10, Year 3
+  > The board's declaration creates a present obligation to pay cash to stockholders, so Bear reports dividends payable as a current liability at December 31.
+- Dividends in arrears on cumulative preferred stock that the board has not declared
+  > Dividends in arrears are not a liability until the board declares them, because nothing obligates Bear to pay them before then. They are disclosed in the notes.
+- Expected losses from future storms at warehouses that Bear has chosen to self-insure
+  > Choosing to bear a risk creates no present obligation. Until a storm actually occurs, no past event has created a liability, however likely future losses are.
+
+A liability is a present obligation to transfer an economic benefit, created by a past event. Declaring a cash dividend is that event. A stock dividend transfers no assets, dividends in arrears await a declaration, and future storm losses await the storm.
+
+</MultipleChoice>
+
 ---
 
 ### Accrued Liabilities {/* #accrued-liabilities */}
@@ -309,6 +356,23 @@ Dr. Vacation expense[x] 120,000
     Cr. Vacation liability[l] 120,000
 ```
 
+<MultipleChoice>
+
+Grizzly Inc. began operations on January 1, Year 2. Each of its 40 employees earns 12 vacation days and 6 sick days a year. Unused vacation days vest. Unused sick days accumulate but do not vest, and Grizzly's policy is not to accrue sick pay that does not vest. During Year 2, employees took 300 vacation days and 150 sick days. Each employee is paid \$250 a day. What amount should Grizzly report as a liability for compensated absences in its December 31, Year 2, balance sheet?
+
+- [o] \$45,000
+  > Employees earned 480 vacation days (40 × 12) and took 300, so 180 vested days remain: 180 × \$250.
+- \$67,500
+  > This also accrues the 90 unused sick days (240 earned less 150 taken). Sick pay that accumulates but does not vest need not be accrued, and Grizzly's policy is not to accrue it.
+- \$75,000
+  > This values the 300 vacation days employees took. Those days were paid with Year 2 wages; the liability is for days earned but not yet taken.
+- \$120,000
+  > This accrues all 480 vacation days earned in Year 2 without subtracting the 300 days already taken and paid.
+
+Vacation pay meets all four conditions for accrual: it relates to services already rendered, the rights vest, payment is probable, and the amount can be estimated. The liability covers the 180 unused vacation days, 180 × \$250 = \$45,000. The 90 unused sick days accumulate but do not vest, so accruing them is permitted but not required, and Grizzly has chosen not to.
+
+</MultipleChoice>
+
 ---
 
 ### Self-Insurance {/* #self-insurance */}
@@ -418,6 +482,31 @@ Dr. Depreciation expense[x] 77,951
 By the end of the asset's life, accretion has grown the liability to the full \$5,000,000 estimated removal cost, and the ARC is fully depreciated. When the platform is removed, any difference between the liability and the actual settlement cost is a **gain or loss on settlement**.
 
 Two more rules are worth remembering. Accretion is classified as an **operating expense**, not interest expense, so it is never capitalized as interest. And when the estimate of the future cost changes, the liability and the asset retirement cost are adjusted together: an increase is discounted at the **current** credit-adjusted risk-free rate, and a decrease at the **original** rate used when the obligation was first recognized.
+
+<MultipleChoice>
+
+On January 1, Year 1, Kodiak Corp. placed in service a facility that cost \$4,000,000. Kodiak is legally required to dismantle the facility at the end of its 10-year useful life and estimates that dismantling will then cost \$800,000. Kodiak's credit-adjusted risk-free rate is 8%, and the present value of \$1 at 8% for 10 periods is 0.463193. Kodiak uses straight-line depreciation with no salvage value. What total amount should Kodiak report for Year 1 as accretion expense and depreciation of the asset retirement cost?
+
+- \$29,644
+  > This is accretion alone (\$370,554 × 8%). The asset retirement cost added to the facility is also depreciated, \$37,055 a year.
+- \$37,055
+  > This is depreciation of the asset retirement cost alone (\$370,554 ÷ 10). The liability also grows each year through accretion expense.
+- [o] \$66,699
+  > The obligation and the asset retirement cost start at \$370,554 (\$800,000 × 0.463193). Year 1 accretion is \$29,644 (8% of the liability), and depreciation of the cost is \$37,055 (\$370,554 ÷ 10).
+- \$80,000
+  > This spreads the undiscounted \$800,000 evenly over 10 years. The obligation is recognized at present value, and the cost reaches expense through depreciation of the asset retirement cost and accretion of the liability.
+
+Kodiak records the obligation at its present value and adds the same amount to the facility:
+
+```journal
+Jan 1, Year 1
+Dr. Facility (asset retirement cost)[a]   370,554
+    Cr. Asset retirement obligation[l]        370,554
+```
+
+In Year 1, accretion is \$370,554 × 8% = \$29,644 and depreciation of the asset retirement cost is \$370,554 ÷ 10 = \$37,055, a total of \$66,699. The \$400,000 of depreciation on the facility's own \$4,000,000 cost is separate. Over the 10 years, accretion (\$429,446) and depreciation of the asset retirement cost (\$370,554) add up to the \$800,000 dismantling cost.
+
+</MultipleChoice>
 
 ---
 

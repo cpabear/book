@@ -75,6 +75,33 @@ Dr. Bank service charge expense[x] 50
 
 If the two adjusted balances do not agree, something is unreconciled. Investigate before booking a plug: the difference is usually an unrecorded book-side item or an error on one side, and only a book-side item calls for an adjustment to the general ledger. [Exercise 1 in Reconciliations and Rollforwards](../accounting-basics/reconciliations-and-rollforwards.md#exercise-1-bear-co-bank-reconciliation) works a reconciliation that does not balance, from the bank statement to the adjusting entry.
 
+<MultipleChoice>
+
+Polar Co.'s general ledger showed a cash balance of \$65,210 at December 31, Year 2. Its bank reconciliation at that date identified the following items:
+
+| Item | Amount |
+|---|---:|
+| Deposit in transit | \$7,400 |
+| Outstanding checks | 12,600 |
+| Bank service charge | 100 |
+| Customer's check returned for not-sufficient funds (NSF) | 1,800 |
+| Interest earned on the account, credited by the bank | 300 |
+
+Polar also found that a \$2,450 check to a supplier had been recorded in the ledger as \$2,540. What amount should Polar report as cash in its December 31, Year 2, balance sheet?
+
+- \$58,500
+  > This also adjusts the book balance for the deposit in transit and the outstanding checks. Those items are already in Polar's ledger; they adjust the bank's balance, not the books.
+- \$63,400
+  > This leaves out the \$300 of interest. The bank has credited it but Polar has not recorded it, so it is a book-side addition.
+- \$63,520
+  > This corrects the check error in the wrong direction. Polar recorded \$90 too much as a payment, so the correction adds \$90 to its cash balance.
+- [o] \$63,700
+  > The ledger balance of \$65,210, less the \$100 service charge and the \$1,800 NSF check, plus the \$300 of interest and the \$90 overstatement of the supplier check.
+
+The book-side items are the ones the bank knew about and Polar did not, plus Polar's own error: \$65,210 - \$100 - \$1,800 + \$300 + \$90 = \$63,700. As a check, the bank balance must have been \$68,900, because \$68,900 + \$7,400 - \$12,600 = \$63,700. Only the book-side items need journal entries.
+
+</MultipleChoice>
+
 ## Trade Receivables {/* #trade-receivables */}
 
 Receivables are claims to cash arising from sales, loans, or other transactions. **Accounts receivable** are open-account customer balances. **Notes receivable** are written promises to pay, usually with interest and a specific maturity date. Other receivables include interest receivable, advances to employees, and tax refunds.
@@ -145,6 +172,23 @@ Dr. Credit loss expense[x] 5,000
 ```
 
 Polar reports accounts receivable of \$200,000 less an allowance of \$6,000, or \$194,000 net. Notice that net receivables did not change when the account was written off: gross receivables and the allowance fell by the same amount.
+
+<MultipleChoice>
+
+Grizzly Inc. estimates its allowance for credit losses with an aging schedule. At January 1, Year 2, the allowance had a credit balance of \$20,000. During Year 2, Grizzly wrote off \$26,000 of customer accounts and recovered \$4,000 of accounts written off in Year 1. At December 31, Year 2, gross accounts receivable were \$640,000, and the aging schedule showed a required allowance of \$25,000. What amount should Grizzly report as credit loss expense for Year 2?
+
+- \$22,000
+  > This is the direct write-off method: write-offs less recoveries. GAAP requires the allowance method, under which expense is the amount needed to bring the allowance to its required balance.
+- \$25,000
+  > This is the required ending balance of the allowance. Before the adjustment the allowance has a \$2,000 debit balance, so the expense must also cover that shortfall.
+- [o] \$27,000
+  > The allowance stands at a \$2,000 debit balance before adjustment (\$20,000 - \$26,000 + \$4,000), so bringing it to a \$25,000 credit balance takes \$27,000 of expense.
+- \$31,000
+  > This leaves out the \$4,000 recovery. Reinstating an account written off earlier credits the allowance, which reduces the expense needed at year-end.
+
+Write-offs reduce the allowance and recoveries restore it, so the unadjusted balance is \$20,000 - \$26,000 + \$4,000 = \$2,000 debit. Credit loss expense is whatever brings the allowance to the \$25,000 the aging requires: \$25,000 + \$2,000 = \$27,000. Grizzly reports net receivables of \$615,000 (\$640,000 - \$25,000).
+
+</MultipleChoice>
 
 ### Rollforwards and Reconciliations {/* #rollforwards-and-reconciliations */}
 
@@ -232,3 +276,20 @@ If the same transfer were with recourse and the recourse obligation had a fair v
 When an exam question describes a receivables transfer, decide first whether the seller gave up control. A sale removes the receivables and produces a gain or loss. A secured borrowing leaves the receivables on the books and adds a liability, with the bank's charges recorded as interest expense.
 
 :::
+
+<MultipleChoice>
+
+Bear Co. transfers \$200,000 of trade receivables to a finance company for cash. The receivables are legally isolated from Bear and its creditors. In which of the following cases should Bear account for the transfer as a secured borrowing rather than a sale?
+
+- The finance company takes the credit risk and may resell the receivables
+  > A transfer without recourse in which the transferee can pledge or exchange the receivables is the clearest case of a sale: Bear has given up control.
+- [o] Bear is both entitled and obligated to buy the receivables back before maturity
+  > An agreement that both entitles and obligates Bear to repurchase the receivables before they mature means Bear keeps effective control, so the transfer fails the sale conditions.
+- Bear guarantees collection of the receivables, and all three control conditions are met
+  > Recourse alone does not make a transfer a borrowing. When the control conditions are met, the transfer is a sale, and Bear records the recourse obligation as a liability, which increases the loss.
+- The finance company holds back 5% of the price to cover sales returns
+  > A holdback for returns and allowances is common in a sale, and Bear records it as a receivable from the factor. It does not affect whether control has passed.
+
+Under ASC 860, a transfer is a sale only if the receivables are legally isolated from the transferor, the transferee can pledge or exchange them, and the transferor does not keep effective control. A repurchase agreement keeps effective control with Bear, so Bear leaves the receivables on its balance sheet, records the cash received as a liability, and treats the finance company's charges as interest.
+
+</MultipleChoice>

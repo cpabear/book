@@ -54,6 +54,35 @@ The cash side of a journal entry gives the amount, and the other account usually
 
 Not-for-profit entities use the same three sections, with one notable difference: cash contributions that donors restrict for long-term purposes, such as buying a building or adding to an endowment, are financing inflows. The [not-for-profit accounting](../specialized-reporting/not-for-profit-accounting.md) chapter covers their statement of cash flows.
 
+<MultipleChoice>
+
+Polar Co. had the following cash transactions during Year 2:
+
+| Transaction | Amount |
+|---|---:|
+| Purchase of equipment | \$150,000 |
+| Proceeds from sale of land with a carrying amount of \$40,000 | 55,000 |
+| Loan made to a supplier | 30,000 |
+| Collection of principal on a note receivable from another company | 20,000 |
+| Interest collected on that note | 3,000 |
+| Purchase of a Treasury bill maturing in 60 days | 25,000 |
+| Cash dividends paid to Polar's stockholders | 18,000 |
+
+What amount should Polar report as net cash used in investing activities for Year 2?
+
+- \$102,000
+  > This counts the \$3,000 of interest collected as an investing inflow. Under U.S. GAAP, interest received is an operating cash flow, even though collecting the note's principal is investing.
+- [o] \$105,000
+  > The equipment purchase (\$150,000) and the loan to the supplier (\$30,000) are outflows; the land sale proceeds (\$55,000) and the principal collected (\$20,000) are inflows.
+- \$120,000
+  > This reports only the land's \$40,000 carrying amount in investing. The full \$55,000 of proceeds is the investing inflow; the indirect method removes the \$15,000 gain from net income so it is not counted twice.
+- \$130,000
+  > This treats the Treasury bill as an investment. A bill bought with 60 days to maturity is a cash equivalent, so buying it moves cash within cash and cash equivalents and is not a cash flow.
+
+Investing outflows of \$180,000 (\$150,000 + \$30,000) less investing inflows of \$75,000 (\$55,000 + \$20,000) leave net cash used in investing activities of \$105,000. The interest collected is an operating inflow, the dividends paid are a financing outflow, and the Treasury bill purchase is not reported at all, because the statement explains the change in cash and cash equivalents together.
+
+</MultipleChoice>
+
 ---
 
 ## The Indirect Method {/* #the-indirect-method */}
@@ -97,6 +126,46 @@ Bear Co. reports net income of \$180,000 for the year, along with the following:
 | **Net cash provided by operating activities** | **\$230,000** |
 
 Depreciation is not a source of cash. It is added back only because it was subtracted to arrive at net income without using any cash.
+
+<MultipleChoice>
+
+Grizzly Inc. reported net income of \$400,000 for Year 2. The following information also relates to Year 2:
+
+| Item | Amount |
+|---|---:|
+| Depreciation expense | \$70,000 |
+| Gain on sale of equipment | 25,000 |
+| Increase in accounts receivable | 40,000 |
+| Decrease in inventory | 30,000 |
+| Decrease in accounts payable | 15,000 |
+| Increase in income taxes payable | 10,000 |
+| Cash dividends paid | 50,000 |
+
+What amount should Grizzly report as net cash provided by operating activities for Year 2 under the indirect method?
+
+- \$370,000
+  > This subtracts the \$30,000 decrease in inventory. A decrease in a current asset means less cash was tied up in inventory, so it is added to net income.
+- \$380,000
+  > This subtracts the \$50,000 of dividends paid. Dividends paid are a financing outflow and do not belong in the operating section.
+- [o] \$430,000
+  > Net income of \$400,000, plus depreciation of \$70,000, less the \$25,000 gain, less the \$40,000 increase in receivables, plus the \$30,000 decrease in inventory, less the \$15,000 decrease in payables, plus the \$10,000 increase in taxes payable.
+- \$480,000
+  > This adds the \$25,000 gain instead of subtracting it. The gain is part of the sale proceeds, which are reported in investing activities, so it is removed from net income.
+
+| Grizzly Inc.: Operating Activities | Amount |
+|---|---:|
+| Net income | \$400,000 |
+| Depreciation expense | 70,000 |
+| Gain on sale of equipment | (25,000) |
+| Increase in accounts receivable | (40,000) |
+| Decrease in inventory | 30,000 |
+| Decrease in accounts payable | (15,000) |
+| Increase in income taxes payable | 10,000 |
+| **Net cash provided by operating activities** | **\$430,000** |
+
+The dividends paid appear in the financing section, not here.
+
+</MultipleChoice>
 
 ---
 

@@ -28,6 +28,23 @@ Whether an intangible is recognized depends mainly on how it was obtained:
 
 The logic for expensing internally developed intangibles is that their costs are hard to separate from the cost of running the business. Under ASC 350-30, costs of developing, maintaining, or restoring intangibles that are not specifically identifiable, that have indeterminate lives, or that are inherent in a continuing business are expensed as incurred. That is why internally generated **goodwill**, **brands**, and **customer lists** are never capitalized under U.S. generally accepted accounting principles (GAAP). The direct costs of obtaining legal protection for an internally developed intangible, such as the legal and registration fees for a patent, are capitalized. So are the legal costs of successfully defending a patent; if the defense fails, the costs are expensed and the patent is written off.
 
+<MultipleChoice>
+
+Panda Industries incurred each of the following costs in Year 2. Which of them should Panda capitalize as an intangible asset?
+
+- Salaries of engineers who designed a new product in Panda's laboratory
+  > These are research and development costs, which are expensed as incurred, even when the work leads to a valuable product or patent.
+- Costs of a campaign to build a customer list for Panda's new product line
+  > A customer list that Panda develops internally is never capitalized. Only a customer list bought from a third party or acquired in a business combination is recognized.
+- [o] Legal and filing fees to obtain a patent on a process Panda developed
+  > The direct costs of obtaining legal protection for an internally developed intangible, such as patent legal and registration fees, are capitalized as the cost of the patent.
+- Costs of opening a new sales office in another state
+  > These are start-up costs, which are expensed as incurred for financial reporting, even though tax law allows part of them to be amortized.
+
+Internally developed intangibles are generally expensed as incurred, because their costs are hard to separate from the cost of running the business. The exception is the direct cost of securing legal rights, such as the fees to register a patent, which Panda capitalizes and amortizes over the shorter of the patent's useful life and its legal life.
+
+</MultipleChoice>
+
 ## Finite-Lived Intangibles: Amortization {/* #finite-lived-intangibles-amortization */}
 
 A finite-lived intangible is amortized over the **shorter of** its economic life and its legal life. Use the **straight-line method** unless another pattern better reflects how the benefits are used up. Intangibles usually have no residual value, so the entire cost is generally amortized.
@@ -55,6 +72,23 @@ Dr. Amortization expense[x]          15,625
 ```
 
 Many companies credit the patent account directly instead of using accumulated amortization; either presentation is acceptable. If Bear later concludes the useful life is shorter or longer, it amortizes the remaining carrying amount over the revised remaining life. That is a change in estimate, applied prospectively.
+
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. bought a patent for \$240,000. The patent had 12 years of legal life remaining, but Bear expected it to provide benefits for only 8 years. On January 1, Year 3, Bear paid \$54,000 in legal fees to successfully defend the patent against an infringement claim. Bear's estimate of the patent's useful life did not change. Bear amortizes the patent on a straight-line basis with no residual value. What amount should Bear report as patent amortization expense for Year 3?
+
+- \$25,400
+  > This amortizes over the 12-year legal life: \$200,000 left at January 1, Year 3, plus \$54,000, spread over 10 years. A patent is amortized over the shorter of its legal life and its useful life, which is 8 years.
+- \$30,000
+  > This expenses the defense costs and keeps amortizing only the original cost (\$240,000 ÷ 8). The legal costs of a successful patent defense are capitalized.
+- \$36,750
+  > This adds the defense costs but amortizes them over the full 8-year life (\$54,000 ÷ 8 = \$6,750). Only 6 years of the patent's useful life remain at January 1, Year 3.
+- [o] \$39,000
+  > The carrying amount at January 1, Year 3, is \$180,000 (\$240,000 less two years at \$30,000), and the \$54,000 of defense costs raises it to \$234,000, amortized over the remaining 6 years.
+
+Bear amortizes the patent over its 8-year useful life, the shorter of the useful and legal lives: \$30,000 a year for Years 1 and 2, leaving \$180,000. The successful defense costs are added to the patent, giving \$234,000, which is amortized over the 6 years that remain: \$234,000 ÷ 6 = \$39,000. Had the defense failed, Bear would have expensed the legal fees and written the patent off.
+
+</MultipleChoice>
 
 ## Impairment of Finite-Lived Intangibles {/* #impairment-of-finite-lived-intangibles */}
 
@@ -135,6 +169,33 @@ Dr. Hosting service expense[x]          12,000
 ASU 2025-06 removes the project stages from the internal-use software guidance, including for CCA implementation costs. Capitalization will start when management has authorized and committed to funding the project and it is probable that the project will be completed and the software will perform its intended function. ASU 2025-06 is eligible for testing starting January 1, 2028. Through December 31, 2027, the stage model above is the tested rule.
 
 :::
+
+<MultipleChoice>
+
+On January 1, Year 2, Polar Co. signed a three-year agreement to use a vendor's hosted inventory software. The agreement is a service contract: Polar has no right to take possession of the software. Polar incurred the following costs related to the arrangement:
+
+| Cost | Amount |
+|---|---:|
+| Consultant's evaluation of competing vendors, before Polar chose this one | \$15,000 |
+| Configuring the hosted software and integrating it with Polar's systems | 60,000 |
+| Testing the configured software before go-live | 18,000 |
+| Training employees to use the software | 9,000 |
+| Monthly hosting fees for Year 2 | 36,000 |
+
+What amount should Polar capitalize as implementation costs of the arrangement?
+
+- [o] \$78,000
+  > The configuration and integration (\$60,000) and the testing (\$18,000) are application development stage costs, which are capitalized.
+- \$87,000
+  > This also capitalizes the \$9,000 of training. Training is a post-implementation cost and is expensed as incurred.
+- \$93,000
+  > This also capitalizes the \$15,000 evaluation of vendors. Evaluating alternatives and selecting a vendor are preliminary project stage activities, which are expensed.
+- \$114,000
+  > This also capitalizes the \$36,000 of hosting fees. Fees for the hosting service itself are expensed as the service is received; only implementation costs are capitalized.
+
+A cloud computing arrangement that is a service contract has no software asset, but its implementation costs follow the internal-use software stage model. Polar capitalizes the application development costs, \$60,000 + \$18,000 = \$78,000, as a prepaid asset presented with prepaid hosting fees, and amortizes them over the three-year hosting term, \$26,000 a year, in the same income statement line as the hosting fees.
+
+</MultipleChoice>
 
 ## Franchises {/* #franchises */}
 

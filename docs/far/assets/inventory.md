@@ -25,6 +25,32 @@ For goods in transit, the shipping terms decide. Under free on board (FOB) terms
 
 In a **consignment**, the consignor ships goods to a consignee (often a retailer) who sells them on the consignor's behalf. The consignor keeps title until the consignee sells the goods to a third party. If Panda Industries sends goods costing \$18,000 to a retailer on consignment, Panda records no sale when it ships them and continues to report the \$18,000 as inventory, even though the goods sit on the retailer's shelves. The retailer never includes them in its own inventory.
 
+<MultipleChoice>
+
+Bear Co.'s physical count at December 31, Year 2, found goods costing \$500,000 in its warehouse, including \$30,000 of goods that Bear holds on consignment for another company. The count did not include the following:
+
+| Item | Cost |
+|---|---:|
+| Goods bought from a supplier, shipped FOB shipping point on December 29, Year 2, and received January 4, Year 3 | \$40,000 |
+| Goods bought from a supplier, shipped FOB destination on December 30, Year 2, and received January 3, Year 3 | 25,000 |
+| Goods sold to a customer, shipped FOB destination on December 30, Year 2, and delivered January 2, Year 3 | 18,000 |
+| Goods Bear sent to a retailer on consignment in December, Year 2, still unsold at year-end | 12,000 |
+
+What amount should Bear report as inventory in its December 31, Year 2, balance sheet?
+
+- \$500,000
+  > This leaves out the \$40,000 of goods bought FOB shipping point. Title passed to Bear when the supplier shipped them on December 29, so they are Bear's inventory while in transit.
+- \$522,000
+  > This leaves out the \$18,000 of goods shipped to a customer FOB destination. Title does not pass until the customer receives them, so they are still Bear's at year-end.
+- \$528,000
+  > This leaves out the \$12,000 of goods on consignment at the retailer. A consignor keeps title, and the goods stay in its inventory, until the consignee sells them.
+- [o] \$540,000
+  > The \$500,000 count, less the \$30,000 of goods Bear holds on consignment, plus \$40,000 in transit to Bear FOB shipping point, \$18,000 in transit to a customer FOB destination, and \$12,000 out on consignment.
+
+Goods belong to whoever holds title: \$500,000 - \$30,000 + \$40,000 + \$18,000 + \$12,000 = \$540,000. The \$30,000 of consigned goods in Bear's warehouse belong to the consignor, and the \$25,000 shipped FOB destination still belongs to the supplier until Bear receives it in January.
+
+</MultipleChoice>
+
 ## Cost Flow Assumptions {/* #cost-flow-assumptions */}
 
 When identical units are bought at different prices, the company needs a rule for which costs go to cost of goods sold and which stay in ending inventory. U.S. generally accepted accounting principles (GAAP) permit several:
@@ -184,6 +210,33 @@ The gross profit method is **not** acceptable for annual financial statements un
 Read carefully how the percentage is expressed. A markup on cost and a gross profit percentage on sales give different answers. To convert, gross profit on sales = markup on cost ÷ (1 + markup on cost). A 25% markup on cost equals a 20% gross profit on sales.
 
 :::
+
+<MultipleChoice>
+
+A fire on June 30, Year 2, destroyed most of Polar Co.'s inventory. Goods costing \$8,000 were salvaged undamaged. Polar's records for the first half of Year 2 show:
+
+| Item | Amount |
+|---|---:|
+| Inventory, January 1, Year 2 | \$80,000 |
+| Purchases | 320,000 |
+| Purchase returns | 6,000 |
+| Freight-in | 10,000 |
+| Net sales | 450,000 |
+
+Polar has consistently priced its goods at a markup of 25% on cost. Using the gross profit method, what is the estimated cost of the inventory destroyed by the fire?
+
+- [o] \$36,000
+  > Goods available of \$404,000 less estimated cost of goods sold of \$360,000 (\$450,000 ÷ 1.25) leaves \$44,000 on hand at June 30, of which \$8,000 was salvaged.
+- \$42,000
+  > This does not deduct the \$6,000 of purchase returns. Goods sent back to suppliers are no longer available for sale.
+- \$44,000
+  > This is the estimated inventory on hand before the fire. The \$8,000 of salvaged goods was not lost.
+- \$58,500
+  > This treats the 25% markup on cost as a 25% gross profit on sales, giving cost of goods sold of \$337,500. A 25% markup on cost is a 20% gross profit on sales, so cost of goods sold is 80% of sales.
+
+Goods available for sale are \$80,000 + \$320,000 - \$6,000 + \$10,000 = \$404,000, with freight-in included as part of the cost of purchases. With a 25% markup on cost, sales are 125% of cost, so estimated cost of goods sold is \$450,000 ÷ 1.25 = \$360,000, and estimated inventory at June 30 is \$44,000. Subtracting the \$8,000 salvaged leaves a loss of \$36,000.
+
+</MultipleChoice>
 
 ### Retail Inventory Method {/* #retail-inventory-method */}
 

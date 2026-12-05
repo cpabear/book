@@ -73,6 +73,33 @@ One case skips the allowance. If Polar **intends to sell** the security, or **mo
 
 When an AFS security is sold, the realized gain or loss (proceeds minus amortized cost) goes to net income. The unrealized gain or loss already recorded in OCI for that security is removed with a **reclassification adjustment**, so it is not counted twice in comprehensive income. The [Statement of Comprehensive Income](../financial-statement-presentation/comprehensive-income.md) chapter works through the entries.
 
+<MultipleChoice>
+
+On January 1, Year 2, Polar Co. bought corporate bonds at their par amount of \$500,000 and classified them as available-for-sale. At December 31, Year 2, the bonds' fair value was \$440,000. Polar's analysis of the cash flows it expects to collect shows a credit loss of \$25,000; the rest of the decline reflects a rise in market interest rates. Polar does not intend to sell the bonds, and it is not more likely than not that it will be required to sell them before it recovers their amortized cost. What amount, if any, should Polar report as credit loss expense for Year 2?
+
+- \$0
+  > This sends the whole decline to OCI, as if every change in an AFS security's fair value bypassed net income. The credit loss portion goes to net income through an allowance.
+- [o] \$25,000
+  > The credit loss portion of the decline goes to net income through an allowance for credit losses, and the remaining \$35,000 goes to OCI.
+- \$35,000
+  > This is the noncredit portion of the decline, which goes to OCI. It reverses the split.
+- \$60,000
+  > This recognizes the entire excess of amortized cost over fair value in net income. That happens only when Polar intends to sell the bonds, or more likely than not will be required to sell them, before recovery.
+
+The \$60,000 decline in fair value (\$500,000 - \$440,000) is split. The \$25,000 credit loss goes to net income through an allowance, which is limited to the \$60,000 by which fair value is below amortized cost. The other \$35,000 is an unrealized loss in OCI:
+
+```journal
+Dec 31, Year 2
+Dr. Credit loss expense[x]                 25,000
+Dr. Unrealized loss on AFS (OCI)[oci]       35,000
+    Cr. Allowance for credit losses (AFS)[ca]   25,000
+    Cr. Investment in AFS securities[a]         35,000
+```
+
+The bonds are reported at their \$440,000 fair value.
+
+</MultipleChoice>
+
 ### Held-to-Maturity Securities {/* #held-to-maturity-securities */}
 
 HTM securities are those the investor has the positive intent and ability to hold until they mature. Because the investor does not plan to sell, interim changes in fair value are not relevant to it, and the securities are reported at **amortized cost**.
@@ -127,6 +154,32 @@ Dr. Cash[a]                           37,000
     Cr. Investment in equity securities[a] 34,000
     Cr. Gain on sale of investments[g]      3,000
 ```
+
+<MultipleChoice>
+
+During Year 2, Bear Co. bought the following investments, all of which it still held at December 31, Year 2. Bear bought each bond at its par amount, none of the bonds has a credit loss, and Bear has no significant influence over any issuer.
+
+| Investment | Cost | Fair value, Dec. 31, Year 2 |
+|---|---:|---:|
+| Corporate bonds classified as trading | \$100,000 | \$108,000 |
+| Corporate bonds classified as available-for-sale | 200,000 | 215,000 |
+| Government bonds classified as held-to-maturity | 150,000 | 141,000 |
+| Common stock of a listed company (3% of its shares) | 80,000 | 92,000 |
+
+What amount should Bear report as net unrealized holding gains in net income for Year 2?
+
+- \$8,000
+  > This includes only the trading bonds. Equity securities with readily determinable fair values are also measured at fair value through net income; there is no available-for-sale category for stock.
+- \$11,000
+  > This also recognizes the \$9,000 decline on the held-to-maturity bonds. HTM securities are carried at amortized cost, so changes in their fair value are not recognized.
+- \$12,000
+  > This includes only the stock, treating the trading bonds like available-for-sale bonds. Every change in the fair value of a trading security goes to net income.
+- [o] \$20,000
+  > The \$8,000 gain on the trading bonds and the \$12,000 gain on the stock go to net income.
+
+Unrealized gains and losses go to net income for trading debt securities and for equity securities with readily determinable fair values: \$8,000 + \$12,000 = \$20,000. The \$15,000 gain on the available-for-sale bonds goes to other comprehensive income, and the held-to-maturity bonds stay at their \$150,000 amortized cost.
+
+</MultipleChoice>
 
 ### The Measurement Alternative {/* #the-measurement-alternative */}
 
@@ -204,6 +257,23 @@ Dr. Equity in earnings of investee[r]  6,000
 ```
 
 Combined with the basic entries above, Panda's equity method income for the year is \$54,000, and its year-end carrying amount is \$639,000 (\$645,000 less \$6,000).
+
+<MultipleChoice>
+
+On January 1, Year 2, Grizzly Inc. paid \$900,000 for 25% of the outstanding common stock of Kodiak Corp. and obtained significant influence. At that date, Kodiak's net assets had a carrying amount of \$3,000,000. Their fair values equaled their carrying amounts except for equipment, whose fair value exceeded its carrying amount by \$400,000 and which had a remaining useful life of five years. Any remaining excess of cost is goodwill. For Year 2, Kodiak reported net income of \$500,000 and paid dividends of \$200,000. The fair value of Grizzly's investment was \$980,000 at December 31, Year 2. What amount should Grizzly report as equity in earnings of Kodiak for Year 2?
+
+- \$45,000
+  > This amortizes the whole \$400,000 equipment excess (\$80,000 a year). Grizzly paid for only its 25% share of the excess, \$100,000, so it amortizes \$20,000 a year.
+- \$55,000
+  > This also subtracts Grizzly's \$50,000 share of the dividends. Dividends reduce the carrying amount of the investment, not equity method income.
+- [o] \$105,000
+  > Grizzly's 25% share of Kodiak's net income (\$125,000), less one year of amortization of its share of the equipment excess (\$100,000 ÷ 5 = \$20,000).
+- \$125,000
+  > This leaves out the amortization of the excess paid for the equipment. Kodiak depreciates the equipment on its carrying amount, so Grizzly records the extra depreciation on its share of the fair value excess.
+
+Grizzly's \$900,000 cost exceeds its \$750,000 share of Kodiak's book value (25% × \$3,000,000) by \$150,000: \$100,000 for the equipment (25% × \$400,000) and \$50,000 of goodwill, which is not amortized. Equity in earnings is \$125,000 - \$20,000 = \$105,000. The year-end carrying amount is \$900,000 + \$105,000 - \$50,000 = \$955,000; the \$980,000 fair value is not used under the equity method.
+
+</MultipleChoice>
 
 ### Moving to the Equity Method {/* #moving-to-the-equity-method */}
 
