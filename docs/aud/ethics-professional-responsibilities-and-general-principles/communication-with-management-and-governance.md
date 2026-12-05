@@ -54,6 +54,23 @@ Two factors drive the classification: the **likelihood** that the deficiency cou
 
 **Example:** Polar Inc. has no effective controls over its financial close. Journal entries are posted without review, account reconciliations are not prepared, and nobody reviews the trial balance before the statements are drafted. A material misstatement could easily go undetected, so the auditor concludes there is a **material weakness**.
 
+<MultipleChoice>
+
+During the audit of Grizzly Industries, a nonissuer, the auditor identifies two deficiencies in controls over cash disbursements: the accounts payable clerk can add new vendors to the vendor master file, and checks are signed without a review of the supporting invoices. The auditor concludes that neither deficiency alone creates a reasonable possibility of a material misstatement, but that together they do. The auditor's substantive tests found no misstatement of cash disbursements. How should the auditor classify and report the deficiencies?
+
+- As deficiencies that need not be reported, since no misstatement was found
+  > Severity depends on what could happen, not on whether a misstatement occurred. A material weakness can exist even when the auditor's tests find no misstatement.
+- As two control deficiencies to communicate orally to management
+  > This judges each deficiency only by itself. Deficiencies that affect the same account are also evaluated in combination, and together these reach the most severe level.
+- [o] As a material weakness to communicate in writing
+  > Together the deficiencies create a reasonable possibility that a material misstatement will not be prevented, or detected and corrected, on a timely basis, which is the definition of a material weakness.
+- As two significant deficiencies to communicate in writing
+  > This also evaluates the deficiencies one at a time. Their combined effect meets the definition of a material weakness, a more severe classification than a significant deficiency.
+
+The severity of a deficiency depends on the likelihood and magnitude of the misstatement that could result, not on whether one actually occurred, and the auditor evaluates deficiencies in combination as well as one by one. Letting a clerk add vendors and signing checks without reviewing support together leave the door open to payments to fictitious vendors. Because the combination creates a reasonable possibility of a material misstatement, it is a material weakness, which the auditor communicates in writing to those charged with governance and to management.
+
+</MultipleChoice>
+
 ---
 
 ## Communicating Deficiencies {/* #communicating-deficiencies */}
@@ -73,6 +90,23 @@ The written communication to those charged with governance should include:
 One thing the auditor may **not** do is issue a written communication stating that no significant deficiencies were identified. Because the audit was not designed to find them, such a statement could be misunderstood as assurance on internal control.
 
 **Example:** After the audit of Honey Entertainment, the engagement partner sends a letter to the audit committee describing two significant deficiencies: inadequate review of complex revenue contracts and weak IT access controls over the general ledger. The letter defines the terms, describes the potential effects, explains the limits of the audit, and restricts its use. In a separate meeting with the controller, the partner discusses less serious deficiencies, such as inconsistent documentation of inventory count procedures.
+
+<MultipleChoice>
+
+In September, during interim work on the audit of Polar Inc., a nonissuer, the auditor identifies a significant deficiency in the review of manual journal entries. Management fixes the control in October, and the auditor's year-end work shows that the revised control operated effectively for the rest of the year. What should the auditor communicate about the deficiency?
+
+- Nothing, because management remediated the deficiency before year-end
+  > Significant deficiencies identified during the audit must be communicated in writing even when management remediated them during the audit.
+- [o] The significant deficiency, in writing, to those charged with governance
+  > AU-C 265 requires written communication to those charged with governance of the significant deficiencies and material weaknesses identified during the audit, including those remediated during the audit.
+- The significant deficiency, orally, to management only
+  > Oral communication to management is enough only for lesser deficiencies that merit management's attention. A significant deficiency goes in writing to those charged with governance (and to management).
+- A written statement that no significant deficiencies existed at the end of the year
+  > The auditor may not issue a written communication stating that no significant deficiencies were identified, because the audit is not designed to find them all. Here, one was found.
+
+Under AU-C 265, the auditor communicates in writing to those charged with governance the significant deficiencies and material weaknesses identified during the audit, including those remediated during the audit, and also communicates them in writing to management. The written communication is best made by the report release date and is due no later than 60 days after it. Remediation does not erase the deficiency; it existed for part of the year, and those charged with governance need to know about it.
+
+</MultipleChoice>
 
 ---
 

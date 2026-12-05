@@ -71,6 +71,23 @@ The **control environment** is the set of standards, processes, and structures t
 
 **Example:** Polar Inc. is replacing its billing system. Management identifies the risk that invoices could be lost or duplicated during the conversion (Principle 7), considers whether employees with new system access could create fictitious credit memos (Principle 8), and evaluates how the change affects existing reconciliation controls (Principle 9).
 
+<MultipleChoice>
+
+Panda Records plans to start selling music subscriptions through a new mobile app next year. Before the launch, management meets to analyze how the app's billing could cause revenue to be misstated and whether the company's existing revenue controls will still work once the app is live. Which component of internal control does this activity represent?
+
+- [o] Risk assessment
+  > Identifying and analyzing risks to reliable reporting, including how a significant change could affect internal control (Principle 9), is risk assessment.
+- Control activities
+  > Control activities are the policies and procedures that respond to risks. The meeting identifies and analyzes the risks; any controls Panda Records later designs for the app would be control activities.
+- Monitoring activities
+  > Monitoring evaluates whether existing components are present and functioning, through ongoing or separate evaluations. Here management is looking ahead to a change that has not happened yet.
+- Information and communication
+  > Information and communication covers the systems that capture and report transactions and the way responsibilities and information are shared. Analyzing the risks that a new channel brings is risk assessment.
+
+Risk assessment is the entity's process for identifying and analyzing risks to achieving its objectives, as a basis for deciding how to manage them. Its four principles cover specifying objectives, identifying and analyzing risks, considering the potential for fraud, and identifying and assessing changes that could significantly affect internal control. A new sales channel is such a change, and management's analysis of it before launch is a risk assessment activity.
+
+</MultipleChoice>
+
 ---
 
 ## Control Activities {/* #control-activities */}
@@ -104,6 +121,23 @@ Control activities can be **preventive** (stopping an error before it is recorde
 **Example:** At Grizzly Industries, the purchasing manager approves purchase orders (authorization), the accounts payable clerk records vendor invoices (recordkeeping), and the warehouse supervisor receives and holds the goods (custody). No single person can order goods, record the purchase, and take the inventory, so a fictitious purchase or a theft would require collusion.
 
 When an entity is too small to separate these duties fully, it relies on **compensating controls**, such as an owner who reviews every bank statement and approves every disbursement.
+
+<MultipleChoice>
+
+Which of the following combinations of duties for one employee of Grizzly Industries would give the greatest opportunity to steal cash and conceal the theft?
+
+- Approving customer credit limits and approving sales returns
+  > Both duties are authorizations. Without access to the cash or to the accounting records, the employee cannot take cash and hide it.
+- Recording sales in the sales journal and posting them to the general ledger
+  > Both duties are recordkeeping. Combining them can let errors go unnoticed, but the employee never handles cash.
+- [o] Receiving customer checks and posting payments to customer accounts
+  > This combines custody of cash with recordkeeping. The employee could keep a payment and hide the theft by crediting the customer with a later customer's payment (lapping) or by writing off the account.
+- Opening the mail and depositing customer checks at the bank
+  > Both duties involve custody of the checks. Because someone else posts the payments, a stolen check would leave the customer's account unpaid, and the customer would complain.
+
+Segregation of duties separates authorization, recordkeeping, and custody of assets so that no one person can both commit and conceal an error or fraud. An employee who handles cash and also keeps the customer accounts can steal a payment and then alter the records to hide it. Each of the other combinations pairs two duties of the same kind, so stealing and concealing would require collusion with someone else.
+
+</MultipleChoice>
 
 ---
 

@@ -51,6 +51,23 @@ Think of the strategy as the "what and why" and the plan as the "how." The strat
 
 **Example:** For Bear Co., the engagement partner sets the strategy: all five operating segments are in scope, interim fieldwork begins October 15 and year-end work finishes in February, and two staff members with industry experience are assigned because the revenue arrangements are complex. The audit plan then lists the specific procedures for each segment, such as revenue cutoff testing, receivable confirmations, and inventory observations.
 
+<MultipleChoice>
+
+In planning the audit of Polar Inc., which of the following decisions would the auditor most likely document in the audit plan rather than in the overall audit strategy?
+
+- The dates for communicating with the audit committee
+  > Reporting deadlines and the key dates for communications with those charged with governance are reporting objectives, which belong to the overall audit strategy.
+- [o] The sample size for confirming receivables at year-end
+  > The extent of a specific substantive procedure at the assertion level is part of the audit plan, which sets out the nature, timing, and extent of further audit procedures.
+- The decision to use a valuation specialist on goodwill
+  > Deciding which specialists the engagement needs is a resources decision, part of the overall audit strategy.
+- The locations and subsidiaries to be covered by the audit
+  > The locations and components to be covered define the scope of the audit, part of the overall audit strategy.
+
+The overall audit strategy sets the scope, timing, and direction of the audit: what is in scope, the reporting objectives and key dates, significant factors such as materiality and higher-risk areas, and the resources to be used, including specialists. The audit plan turns the strategy into procedures. It describes the nature, timing, and extent of the planned risk assessment procedures and further audit procedures, such as how many receivables to confirm and when.
+
+</MultipleChoice>
+
 ---
 
 ## Planning Materials: Starting From Last Year {/* #planning-materials-starting-from-last-year */}
@@ -148,11 +165,30 @@ PCAOB standards (AS 1105) group the assertions into five: **existence or occurre
 - **Accuracy, valuation, and allocation:** Are receivables stated at the amount expected to be collected, after the allowance for credit losses?
 - **Rights and obligations:** Does Sloth own the receivables, or were some sold or pledged?
 
+The direction of a test often decides which assertion it addresses. **Vouching** starts with an item in the records and examines the documents that support it, so it tests existence or occurrence: a recorded sale with no shipping document behind it may never have happened. **Tracing** starts with source documents and follows them into the records, so it tests completeness: a shipping document with no matching sale in the sales journal points to a sale that was never recorded.
+
 :::tip[Exam Tip]
 
 Questions often ask you to match a procedure to the assertion it addresses. Confirming receivables mainly tests **existence**. Searching for unrecorded liabilities after year-end mainly tests **completeness** of payables. Reviewing the aging and subsequent collections tests **valuation**.
 
 :::
+
+<MultipleChoice>
+
+The auditor of Grizzly Inc. selects a sample of entries recorded in the sales journal during the year and examines the customer order, shipping document, and sales invoice for each. Which assertion does this procedure primarily address?
+
+- Completeness
+  > Completeness is tested in the opposite direction: starting from shipping documents and tracing them into the sales journal to see whether every shipment was recorded.
+- Cutoff
+  > A cutoff test focuses on transactions near year-end to see whether they were recorded in the right period. This sample is drawn from the whole year, and the test asks whether the sales happened, not when.
+- [o] Occurrence
+  > Starting from recorded sales and vouching them to orders, shipping documents, and invoices tests whether the recorded sales actually took place.
+- Rights and obligations
+  > Rights and obligations is an assertion about account balances, such as whether Grizzly owns its receivables. It does not address whether recorded sales took place.
+
+The direction of the test decides the assertion. Vouching starts from an entry in the records and looks for the evidence behind it, so it addresses whether recorded transactions occurred and pertain to the entity. Tracing starts from source documents and follows them into the records, so it addresses completeness. A sales journal entry with no shipping document behind it would suggest a fictitious sale, an occurrence problem.
+
+</MultipleChoice>
 
 ---
 

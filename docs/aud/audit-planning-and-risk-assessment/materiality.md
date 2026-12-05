@@ -31,6 +31,23 @@ A small misstatement can be material because of what it does. Examples include a
 
 **Example:** Bear Co. reports income before taxes of \$30,000 on revenue of \$50 million, and the auditor's overall materiality is \$250,000. An uncorrected \$50,000 overstatement of revenue is far below that amount. But correcting it would turn the reported profit into a \$20,000 pretax loss, so the misstatement is **qualitatively material**.
 
+<MultipleChoice>
+
+Cub Entertainment's loan agreement requires it to maintain a current ratio of at least 1.50. Its draft balance sheet reports current assets of \$3,000,000 and current liabilities of \$2,000,000. The auditor set overall materiality at \$120,000 and has found four uncorrected misstatements, which it evaluates one at a time. Which misstatement is most likely material?
+
+- A \$12,000 overstatement of equipment
+  > Equipment is a noncurrent asset, so correcting this leaves the current ratio at 1.50, and \$12,000 is far below materiality.
+- [o] A \$20,000 overstatement of inventory
+  > Correcting it reduces current assets to \$2,980,000 and the current ratio to 1.49, below the covenant's 1.50. A misstatement that makes the entity appear to comply with a covenant is qualitatively material.
+- A \$100,000 misclassification of selling expense as administrative expense
+  > This moves an amount between two operating expense lines. It does not change total expenses, net income, or the current ratio, and it is below materiality.
+- A \$110,000 overstatement of depreciation expense
+  > This is the largest misstatement, but it is below materiality, it understates income rather than overstating it, and it does not touch current assets or current liabilities.
+
+A misstatement well below overall materiality can still be material because of what it does. Cub's reported current ratio is \$3,000,000 ÷ \$2,000,000 = 1.50, exactly the covenant minimum. Only the inventory overstatement affects current assets; once it is corrected, the ratio is \$2,980,000 ÷ \$2,000,000 = 1.49, a covenant violation. Because the misstatement hides a violation, it is material even though it is only one-sixth of overall materiality.
+
+</MultipleChoice>
+
 ---
 
 ## Materiality for the Financial Statements as a Whole {/* #materiality-for-the-financial-statements-as-a-whole */}
@@ -109,6 +126,23 @@ When materiality is lowered, the auditor also reconsiders performance materialit
 If a question asks when the auditor should revise materiality, the answer is whenever the auditor becomes aware of information that would have caused a different amount to be set initially. A lower materiality means more audit work, not less.
 
 :::
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP planned its audit of Grizzly Inc. using overall materiality of 5% of estimated pretax income of \$6,000,000 and performance materiality of 60% of overall materiality. Grizzly's revenue is \$75,000,000. Near the end of fieldwork, a large inventory write-down reduces actual pretax income to \$4,000,000. The auditor concludes that materiality should be based on actual pretax income, using the same percentages. What amount should the auditor now use as performance materiality?
+
+- [o] \$120,000
+  > Revised overall materiality is 5% × \$4,000,000 = \$200,000, and performance materiality is 60% of that.
+- \$180,000
+  > This is the original performance materiality (60% of \$300,000). When overall materiality is lowered, performance materiality is lowered with it.
+- \$200,000
+  > This is the revised overall materiality. Performance materiality is set below it, at 60%.
+- \$300,000
+  > This is the original overall materiality (5% of \$6,000,000), neither revised for actual results nor reduced to performance materiality.
+
+The auditor revises materiality when information comes to light that would have led to a different amount at the start, such as actual results well below the planning estimate. Revised overall materiality is 5% × \$4,000,000 = \$200,000, and performance materiality is 60% × \$200,000 = \$120,000. The lower amounts call for more extensive procedures. Revenue is not the benchmark the auditor chose, so it is not used.
+
+</MultipleChoice>
 
 ---
 

@@ -80,6 +80,23 @@ Biases are systematic errors in thinking that the auditor usually does not notic
 
 Because these biases are unconscious, telling auditors to "be less biased" does not work. Structure does: brainstorming sessions that invite alternative explanations, assigning someone to argue the opposite view, explicit criteria for decisions, consultation on difficult matters, and review by someone outside the team, such as an engagement quality reviewer.
 
+<MultipleChoice>
+
+At the planning meeting for the audit of Polar Inc., the senior concluded that Polar's 30% revenue growth came from a new distribution agreement. During fieldwork, 3 of the 40 customer confirmations report balances well below Polar's records. The senior attributes the differences to timing without investigating them and highlights in the workpapers the 37 confirmations that agreed. Which bias does the senior's behavior most likely reflect?
+
+- [o] Confirmation bias
+  > The senior favors the evidence that supports the conclusion reached at planning (the 37 agreeing confirmations) and explains away the evidence that contradicts it (the three exceptions).
+- Anchoring bias
+  > Anchoring is relying too heavily on a starting number, such as last year's balance or management's estimate, and adjusting too little from it. The senior's problem is how the confirmation evidence is weighed, not an initial number.
+- Availability bias
+  > Availability bias is giving too much weight to information that is recent or vivid, such as a fraud in the news. Nothing in the facts suggests a memorable event is driving the senior's view.
+- Overconfidence bias
+  > Overconfidence is overrating one's own knowledge or accuracy, which often leads to skipped procedures. The senior performed the confirmations; the failure is in dismissing the exceptions that contradict an earlier belief.
+
+Confirmation bias is the tendency to seek or favor evidence that supports what one already believes. A skeptical auditor would investigate each exception: confirmations reporting balances below the recorded amounts could point to fictitious or overstated sales, the very risk that unusual revenue growth raises. Structural safeguards, such as a reviewer who challenges the "timing" explanation and asks for the reconciling items, counter the bias.
+
+</MultipleChoice>
+
 ### Threats {/* #threats */}
 
 The threats described in the [Code of Professional Conduct](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct) erode skepticism as well as independence. A **self-interest threat**, such as heavy fee dependence on Grizzly Industries, makes the team reluctant to raise contentious issues. A **familiarity threat**, such as a long friendship with the CFO, makes management's explanations easier to accept. An **undue influence threat** (other frameworks call it intimidation), such as Ursa Security's CEO hinting that the firm will be replaced, pressures the auditor to back down. A **self-review threat** arises when the firm audits its own earlier work, because people rarely look hard for their own mistakes.

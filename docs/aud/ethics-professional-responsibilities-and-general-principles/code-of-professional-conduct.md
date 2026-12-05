@@ -75,6 +75,25 @@ The Code names seven categories of threats. Most exam questions in this area des
 | **Self-review** | The member evaluates the results of the firm's own earlier work | The firm prepared the depreciation schedules that support Polar Inc.'s fixed asset balances and now audits those balances |
 | **Undue influence** | Pressure from the client or others causes the member to subordinate judgment | Ursa Security's CEO threatens to replace the firm unless the auditor accepts an aggressive accounting position |
 
+The same threat can come from very different services. Advocacy, for example, arises whenever the firm takes the client's side in front of others: promoting its shares in an offering, testifying as an expert witness in support of its claims in a lawsuit, or representing it in court. Self-review arises whenever the firm will later audit something its own people produced, whether a depreciation schedule, a valuation, or a system.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Kodiak Partners, a nonissuer. Kodiak Partners is suing a former supplier for breach of contract, and it asks a partner in the firm's forensic accounting practice to testify in court, as an expert witness for Kodiak Partners, about the damages it suffered. The firm would bill for the work at its standard hourly rates. Which threat to independence does this service most likely create?
+
+- Adverse interest
+  > Adverse interest arises when the firm's interests are opposed to the client's, as when the firm and its client sue each other. Here the lawsuit is between Kodiak Partners and a supplier, and the firm would be on Kodiak's side.
+- Self-interest
+  > A self-interest threat would arise if the firm stood to gain from the outcome, for example through a fee based on the damages awarded. The firm would bill at its standard hourly rates.
+- [o] Advocacy
+  > Testifying for Kodiak Partners about its damages puts the firm in the position of promoting the client's claims before a court, which can compromise the objectivity the firm needs as auditor.
+- Self-review
+  > Self-review arises when the firm audits the results of its own earlier work. The testimony supports Kodiak's claim against a third party; it does not put the firm in the position of evaluating work it performed.
+
+An advocacy threat is the threat that a member will promote an attest client's interests or position to the point that objectivity or independence is compromised. Serving as an expert witness for the client, like promoting its securities, places the firm on the client's side of a dispute. Naming the threat is the first step of the conceptual framework; the firm then checks whether a specific interpretation addresses the service and, if none does, evaluates the threat's significance and whether safeguards can reduce it to an acceptable level.
+
+</MultipleChoice>
+
 ---
 
 ## Independence {/* #independence */}
@@ -116,6 +135,23 @@ When a **former partner or professional employee** joins an attest client in a k
 
 **Example:** A senior manager who worked on the Honey Entertainment audit leaves the firm to become Honey Entertainment's controller. If her retirement balance with the firm will vary with the firm's future profits, the amount is not fixed, and independence is impaired. If the balance is fixed, immaterial, and paid on a set schedule, and she has no further involvement with the firm, independence can be preserved, although the firm should consider modifying the audit plan because she knows the firm's approach.
 
+<MultipleChoice>
+
+A senior auditor on Honeycomb & Hollow LLP's audit of Bear Co., a nonissuer, has the relatives described below. Apart from his wife, none of them is his dependent, and he knows the facts about each. Which relationship impairs the firm's independence?
+
+- His wife owns an immaterial interest in a diversified mutual fund that holds Bear Co. stock
+  > A spouse's interests are treated as the senior's own, but a holding through a diversified mutual fund is an indirect interest, and an indirect interest impairs independence only if it is material.
+- His brother owns Bear Co. stock that is immaterial to the brother
+  > A brother is a close relative, not immediate family. A close relative's financial interest impairs independence only if it is material to the relative and known to the team member, or gives the relative significant influence over the client. This applies the immediate-family rule (any direct interest impairs) to a close relative.
+- His sister works for Bear Co. as a sales representative
+  > A close relative's job at the client impairs independence only if it is a key position, one with influence over the accounting records or the financial statements. A sales representative does not hold one.
+- [o] His mother is Bear Co.'s chief financial officer
+  > A parent is a close relative, and the CFO holds a key position. A close relative of an engagement team member in a key position at the client impairs independence.
+
+The Code treats immediate family (spouse, spousal equivalent, and dependents) almost like the covered member, and close relatives (parents, siblings, and nondependent children) more leniently. For a member of the engagement team, a close relative impairs independence only by holding a key position at the client or by having a financial interest that is material to the relative and known to the team member (or that lets the relative significantly influence the client). The mother's role as CFO meets that test. The wife's indirect, immaterial interest, the brother's immaterial holding, and the sister's job outside a key position do not.
+
+</MultipleChoice>
+
 ### Nonattest Services {/* #nonattest-services */}
 
 A firm can provide nonattest services, such as tax preparation, bookkeeping, or consulting, to an attest client without impairing independence, but only if the client stays in charge. The general requirements are:
@@ -138,11 +174,37 @@ Fees can create self-interest threats, and several rules address them.
 - **Determining the attest fee.** Since January 1, 2025, the Code has addressed the threat that arises when the fee for an attest engagement is influenced by other services the firm provides to the client. The attest fee should be set on its own merits.
 - **Fee dependency.** When fees from one attest client are significant to the firm, the firm evaluates the resulting self-interest and undue influence threats. If the dependency continues for five years, safeguards are required.
 
-**Example:** Panda Records' auditor plans to issue its report on the 20X5 financial statements on March 15, 20X6. Panda Records still owes \$85,000 for tax work the firm performed in January 20X5, more than one year before the report date. Unless Panda Records pays before the report is issued, independence is impaired.
+**Example:** Panda Records' auditor plans to issue its report on the Year 1 financial statements on March 15, Year 2. Panda Records still owes \$85,000 for tax work the firm performed in January, Year 1, more than one year before the report date. Unless Panda Records pays before the report is issued, independence is impaired.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP expects to date and issue its report on the December 31, Year 2, financial statements of Ursa Security, a nonissuer, on March 10, Year 3. Ursa Security has not paid the following fees:
+
+| Service | Performed | Fee |
+|---|---|---:|
+| Tax planning | September, Year 1 | \$15,000 |
+| Audit of the Year 1 financial statements | January and February, Year 2 | 45,000 |
+| Preparation of the Year 1 tax return | April, Year 2 | 8,000 |
+| Interim audit work for Year 2 | November, Year 2 | 20,000 |
+
+What is the least amount of these fees Ursa Security must pay before the report is issued for the firm's independence not to be impaired?
+
+- \$15,000
+  > This measures one year back from the balance sheet date, December 31, Year 2, so it counts only the tax planning. The test runs from the date of the current-year report, March 10, Year 3, so the Year 1 audit work done in early Year 2 is also more than a year old.
+- [o] \$60,000
+  > The services performed more than one year before March 10, Year 3, are the tax planning (\$15,000) and the Year 1 audit (\$45,000).
+- \$68,000
+  > This treats every fee except the current audit as overdue, adding the \$8,000 tax return prepared in April, Year 2. That work was done less than one year before the report date, so its fee can remain unpaid.
+- \$88,000
+  > This is every unpaid fee. Fees for services performed within one year of the report date, such as the April tax return and the November interim work, do not impair independence.
+
+Independence is impaired if, when the current-year report is issued, fees remain unpaid, billed or not, for professional services provided more than one year before the date of that report. One year before March 10, Year 3, is March 10, Year 2. The tax planning (September, Year 1) and the Year 1 audit (January and February, Year 2) both fall before that date, so Ursa Security must pay \$15,000 + \$45,000 = \$60,000 before the report is issued. The rule covers fees for all professional services, attest and nonattest alike.
+
+</MultipleChoice>
 
 ### Gifts and Entertainment {/* #gifts-and-entertainment */}
 
-A covered member who accepts a **gift** from an attest client impairs independence unless the value is **trivial and inconsequential** to the recipient. **Entertainment**, such as a dinner or a sporting event attended with client personnel, does not impair independence as long as it is reasonable in the circumstances. The member considers its nature, cost, frequency, and the occasion, and whether client representatives attend.
+A covered member who accepts a **gift** from an attest client impairs independence unless the value is **clearly insignificant** to the recipient, meaning trivial and inconsequential. **Entertainment**, such as a dinner or a sporting event attended with client personnel, does not impair independence as long as it is reasonable in the circumstances. The member considers its nature, cost, frequency, and the occasion, and whether client representatives attend.
 
 ---
 
@@ -188,7 +250,7 @@ The blueprint specifically tests confidentiality when a member uses **automated 
 | Former employee joins client | Amounts owed must be immaterial and fixed; no continued participation in the firm |
 | Nonattest services | Permitted if the client assumes management responsibilities and an individual with suitable skill, knowledge, or experience oversees the service |
 | Unpaid fees | Fees for services more than one year before the report date must be paid before the report is issued |
-| Gifts and entertainment | Gifts must be trivial and inconsequential; entertainment must be reasonable |
+| Gifts and entertainment | Gifts must be clearly insignificant; entertainment must be reasonable |
 | Loans | Generally prohibited, except grandfathered and permitted loans from financial institution clients |
 | NOCLAR | Understand, discuss, communicate to governance, then decide on further action |
 | Confidentiality | No disclosure without consent; third-party tools, including AI, require a confidentiality agreement or client consent |

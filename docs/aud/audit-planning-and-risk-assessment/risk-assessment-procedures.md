@@ -32,6 +32,23 @@ $$\text{RMM} = \text{Inherent Risk} \times \text{Control Risk}$$
 
 **Detection risk** is the risk that the auditor's procedures will fail to detect a misstatement that exists and could be material. The auditor does not control inherent risk or control risk; it **assesses** them. Detection risk is the only component the auditor sets, by choosing the nature, timing, and extent of procedures.
 
+<MultipleChoice>
+
+In auditing Bear Co.'s inventory, the auditor wants to hold audit risk to 5%. It assesses inherent risk at 50% and control risk at 40%. The inventory balance is \$2,000,000, and performance materiality is \$60,000. Using the audit risk model, what is the planned level of detection risk?
+
+- 1.0%
+  > This multiplies all three risks (5% × 50% × 40%). Detection risk is found by dividing audit risk by the risk of material misstatement.
+- 10.0%
+  > This divides audit risk by inherent risk alone (5% ÷ 50%), leaving out control risk.
+- 12.5%
+  > This divides audit risk by control risk alone (5% ÷ 40%), leaving out inherent risk.
+- [o] 25.0%
+  > The risk of material misstatement is 50% × 40% = 20%, and detection risk is 5% ÷ 20% = 25%.
+
+Audit risk equals the risk of material misstatement times detection risk, and the risk of material misstatement equals inherent risk times control risk. Solving for detection risk gives 5% ÷ (50% × 40%) = 5% ÷ 20% = 25%. The auditor then sets the nature, timing, and extent of substantive procedures to achieve that detection risk. Higher assessed risks would leave a lower acceptable detection risk and call for more persuasive evidence. The balance and performance materiality do not enter the calculation.
+
+</MultipleChoice>
+
 ---
 
 ## Inherent Risk and the Inherent Risk Factors {/* #inherent-risk-and-the-inherent-risk-factors */}
@@ -82,6 +99,23 @@ Significant risks carry extra requirements:
 - The auditor evaluates the **design and implementation** of the controls that address them.
 - The auditor performs substantive procedures that respond **specifically** to each one. If the response is substantive procedures only, it must include **tests of details**. In an issuer audit, AS 2301 requires tests of details for every significant risk, even when the auditor also tests controls.
 - If the auditor relies on controls over a significant risk, those controls must be tested in the **current period**.
+
+<MultipleChoice>
+
+The auditor of Panda Industries, a nonissuer, identifies a significant risk in the valuation of Panda's Level 3 investments. The auditor plans to respond with substantive procedures only and will not rely on controls over the valuation. Which of the following must the auditor's response include?
+
+- [o] Tests of details that respond specifically to the risk
+  > When the response to a significant risk consists only of substantive procedures, those procedures must include tests of details.
+- Substantive analytical procedures as the only substantive test
+  > Substantive analytical procedures alone are not enough when a significant risk is addressed only with substantive procedures; tests of details are required.
+- Tests of the operating effectiveness of controls in the current period
+  > Controls over a significant risk must be tested in the current period only if the auditor plans to rely on them, and here it does not.
+- An evaluation of the controls' design, but not of their implementation
+  > For a significant risk, the auditor evaluates both the design and the implementation of the related controls.
+
+A significant risk carries extra requirements: the auditor evaluates the design and implementation of the related controls, performs substantive procedures that respond specifically to the risk, and, when the response is substantive procedures only, includes tests of details. Controls over a significant risk must be tested in the current period only if the auditor relies on them. In an issuer audit, AS 2301 requires tests of details for every significant risk, even when the auditor also tests controls.
+
+</MultipleChoice>
 
 ---
 

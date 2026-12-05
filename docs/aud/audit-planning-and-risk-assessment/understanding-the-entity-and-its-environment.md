@@ -65,6 +65,23 @@ Demand is **elastic** when the absolute value is greater than 1 (buyers respond 
 | **Bond yields** | The return investors require on bonds | Rising yields lower the value of bond investments and raise discount rates used in impairment tests and fair value models |
 | **Unemployment rate** | The share of the labor force without jobs; a lagging indicator | Higher unemployment hurts collections for lenders and consumer businesses |
 
+<MultipleChoice>
+
+Bear Co. sells 100,000 units a year of its only product at \$50 per unit, and its variable cost is \$30 per unit. Management's going concern forecast assumes that Bear will raise the price to \$55 next year with no change in units sold. The auditor obtains an industry study that estimates the price elasticity of demand for the product at 2.0. Using that elasticity, what revenue should the auditor expect for next year?
+
+- \$4,000,000
+  > This applies the 20% drop in units to the old price (80,000 × \$50). The forecast is at the new price of \$55.
+- [o] \$4,400,000
+  > A 10% price increase with an elasticity of 2.0 reduces units sold by 20%, to 80,000, and 80,000 × \$55 = \$4,400,000.
+- \$5,225,000
+  > This divides the price change by the elasticity (10% ÷ 2.0 = 5% fewer units, or 95,000 × \$55). Elasticity is the percentage change in quantity divided by the percentage change in price, so the quantity change is the price change times the elasticity.
+- \$5,500,000
+  > This is management's forecast, which assumes no loss of volume. With an elasticity above 1, demand is elastic, and a price increase cuts units sold by a larger percentage.
+
+Price elasticity of demand equals the percentage change in quantity demanded divided by the percentage change in price. The price rises from \$50 to \$55, or 10%, so with an elasticity of 2.0 the quantity demanded falls 20%, from 100,000 to 80,000 units. Expected revenue is 80,000 × \$55 = \$4,400,000, 12% below this year's \$5,000,000 rather than 10% above it. The forecast's assumption is not plausible for a product with elastic demand, and the auditor should challenge it. The variable cost is not needed to compute revenue.
+
+</MultipleChoice>
+
 ---
 
 ## Internal Factors {/* #internal-factors */}
@@ -126,6 +143,23 @@ The auditor also understands the **IT environment**: the IT applications that pr
 Understanding internal control is required in **every** audit. **Testing** controls is required only when the auditor plans to rely on them or when substantive procedures alone cannot provide sufficient evidence. Evaluating design and implementation is not the same as testing operating effectiveness.
 
 :::
+
+<MultipleChoice>
+
+The auditor of Grizzly Inc., a nonissuer, plans a fully substantive approach and will not rely on any controls. Which of the following must the auditor still do for the controls it identifies as addressing risks at the assertion level, such as controls over journal entries?
+
+- Test their operating effectiveness throughout the period
+  > Testing operating effectiveness is required only when the auditor plans to rely on controls or when substantive procedures alone cannot provide sufficient appropriate evidence.
+- Test them only if they address a significant risk
+  > Controls over a significant risk must be tested in the current period only if the auditor plans to rely on them. A significant risk calls for evaluating the related controls' design and implementation, not for testing them.
+- Document them without evaluating them, because no reliance is planned
+  > The understanding of internal control is required on every audit, and for identified controls it includes evaluating their design and implementation whether or not the auditor relies on them.
+- [o] Evaluate their design and determine whether they are implemented
+  > For each identified control, AU-C 315 requires the auditor to evaluate its design and determine whether it has been implemented, on every audit.
+
+Under AU-C 315, as revised by SAS 145, the auditor identifies the controls that address risks of material misstatement at the assertion level, including controls over significant risks and over journal entries, and for each one evaluates its design and determines whether it has been implemented. That requires more than inquiry: observation, inspection, or a walkthrough. Testing operating effectiveness is a separate step, required only when the auditor plans to rely on the controls or when substantive procedures alone cannot provide sufficient appropriate evidence.
+
+</MultipleChoice>
 
 ---
 

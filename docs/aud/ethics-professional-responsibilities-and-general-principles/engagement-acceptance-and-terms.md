@@ -108,6 +108,23 @@ If the auditor agrees to a justified change, the auditor and management agree on
 
 **Example:** Partway through the audit of Polar Inc., the auditor finds significant problems with revenue recognition. Soon afterward, the CFO asks to convert the audit into a compilation. Because the request appears designed to keep the auditor from investigating further, there is no reasonable justification. The auditor refuses the change, discusses the matter with those charged with governance, and considers withdrawing from the engagement.
 
+<MultipleChoice>
+
+During its audit of the Year 2 financial statements of Grizzly Industries, a nonissuer, Honeycomb & Hollow LLP receives a request from Grizzly's management to change the engagement to a review. Which of the following circumstances would most likely give the firm a reasonable justification for agreeing to the change?
+
+- Management will not allow the firm to confirm receivables with Grizzly's largest customers
+  > This is a scope limitation imposed by management. Changing to a review would hide it, so it is not a reasonable justification.
+- The firm has proposed adjustments that would turn reported net income into a net loss
+  > A request that follows an unfavorable finding looks like an attempt to avoid its consequences, which is not a reasonable justification.
+- The firm has found that Grizzly's inventory records are incomplete and unreliable
+  > A change requested because the entity's information is incomplete or otherwise unsatisfactory would let Grizzly avoid a modified audit opinion. It is not a reasonable justification.
+- [o] Grizzly's bank, which required the audit, has agreed to accept reviewed statements
+  > A change in circumstances that affects the need for the service, such as a lender that no longer requires audited statements, is a reasonable justification.
+
+An auditor agrees to change an audit to a lower level of service only with reasonable justification, such as a change in circumstances that affects the entity's need for the service or a misunderstanding about the service originally requested. A request that would let the entity avoid a scope limitation, an unfavorable finding, or a problem with its own information is not justified. If the firm agrees to the change, the review report does not mention the original audit, the procedures performed in it, or any scope limitation.
+
+</MultipleChoice>
+
 ---
 
 ## Summary {/* #summary */}

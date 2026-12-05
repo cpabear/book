@@ -97,6 +97,23 @@ Remember the pairs **5 and 5** for the lead and engagement quality review partne
 
 :::
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Kodiak Partners, an issuer. This year two partners must rotate off the engagement: the lead engagement partner, who has served in that role for five consecutive years, and another audit partner with significant responsibility for the engagement, who has served for seven consecutive years. What is the minimum time-out before the lead engagement partner and the other audit partner, respectively, may return to the engagement?
+
+- 2 years; 2 years
+  > Two years is the time-out for other audit partners. The lead engagement partner, like the engagement quality review partner, must stay off for five years.
+- 2 years; 5 years
+  > This reverses the two time-outs: five years applies to the lead engagement partner and two years to other audit partners.
+- [o] 5 years; 2 years
+  > The lead engagement partner serves at most five consecutive years and then takes a five-year time-out; other audit partners serve at most seven years and take a two-year time-out.
+- 5 years; 5 years
+  > This applies the lead partner's time-out to every audit partner. Other audit partners with significant responsibility need only two years off.
+
+The SEC's rotation rules pair 5 and 5 for the lead engagement partner and the engagement quality review (concurring) partner, and 7 and 2 for other audit partners with significant responsibility for the engagement. Rotation limits the familiarity threat that long association creates. The AICPA Code has no rotation requirement for nonissuer audits.
+
+</MultipleChoice>
+
 ### Employment Cooling-Off {/* #employment-cooling-off */}
 
 When a member of the audit engagement team leaves the firm to join an issuer audit client in a **financial reporting oversight role** (such as CEO, CFO, controller, chief accounting officer, or any role with influence over the financial statements), the firm's independence is impaired unless the individual did not participate in the audit during the **one-year period** before the audit procedures began for the fiscal period that includes the date the individual was hired. Team members who provided 10 or fewer hours of audit, review, or attest services during that year are excluded, except the lead partner and the concurring (engagement quality review) partner, who are covered no matter how few hours they worked.
@@ -114,6 +131,23 @@ Tax services are not banned for issuer audit clients, but the PCAOB restricts th
 - **Preapproval documentation (Rule 3524).** As described above, tax services require written disclosure to, and discussion with, the audit committee before preapproval.
 
 **Example:** Kodiak Partners, a public company, asks its audit firm to prepare its corporate income tax return. That is permitted once the audit committee preapproves it. If the firm also offered to prepare the personal tax return of Kodiak Partners' CFO, or to design and market a tax shelter to Kodiak Partners, independence would be impaired.
+
+<MultipleChoice>
+
+Grizzly Industries is an issuer, and its audit committee would preapprove any service the independence rules allow. Grizzly's directors have no role at the company other than serving on its board. Grizzly asks its auditor to provide the tax services below. Which service could the auditor provide without impairing its independence?
+
+- Preparing the personal tax return of the controller's spouse
+  > The controller is in a financial reporting oversight role. PCAOB Rule 3523 bars tax services to a person in that role and to his or her immediate family, which includes a spouse.
+- [o] Preparing the personal tax return of one of Grizzly's directors
+  > A person who is in a financial reporting oversight role only because he or she sits on the board of directors is an exception to Rule 3523, so the firm may prepare the director's return.
+- Planning a listed transaction that the IRS has identified as tax avoidance
+  > Under Rule 3522, a firm that markets, plans, or opines in favor of a listed transaction or another aggressive tax position transaction for its audit client is not independent, whatever the audit committee approves.
+- Preparing Grizzly's research credit claim for a fee based on the tax saved
+  > A contingent fee from an audit client impairs independence under the SEC's rules. Preapproval cannot cure it.
+
+Tax services are not among the services SOX prohibits, so the auditor of an issuer may provide them with audit committee preapproval, within the PCAOB's limits: no confidential or aggressive tax position transactions (Rule 3522), and no tax services to people in financial reporting oversight roles or their immediate family (Rule 3523), except people who are in such a role only because they serve on the board. The SEC's ban on contingent fees from audit clients also applies. Of the four services, only the director's personal return is allowed.
+
+</MultipleChoice>
 
 ---
 

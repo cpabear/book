@@ -52,6 +52,23 @@ An **engagement quality review** is an objective evaluation of the significant j
 
 Under SQMS 1, a firm's policies must require an engagement quality review when law or regulation requires one, and for any other engagement for which the firm decides a review is an appropriate response to its quality risks. Common triggers include significant public interest (for example, an entity with many outside lenders or investors), unusual circumstances or new industries, significant going concern doubt, and complex estimates. Under AS 1220, every **audit of an issuer**, and every review of an issuer's interim financial information, requires an engagement quality review.
 
+<MultipleChoice>
+
+Which of the following engagements requires an engagement quality review even if the firm's own policies do not call for one?
+
+- An audit of a nonissuer with significant going concern doubt
+  > Going concern doubt is a common trigger in firms' policies, but for a nonissuer, SQMS 1 requires a review only when law or regulation or the firm's own policies call for one.
+- An audit of a nonissuer that has many outside lenders
+  > Significant public interest is a factor a firm may build into its policies, but no standard requires a review of a nonissuer audit because the entity has many lenders.
+- A compilation of a nonissuer's financial statements
+  > A compilation provides no assurance, and nothing requires an engagement quality review of one unless the firm's policies or a law do.
+- [o] A review of an issuer's interim financial information
+  > PCAOB AS 1220 requires an engagement quality review for every audit of an issuer and every review of an issuer's interim financial information.
+
+For nonissuer engagements, SQMS 1 leaves the choice largely to the firm: its policies must require an engagement quality review when law or regulation requires one and for any other engagement for which the firm judges a review an appropriate response to its quality risks. Going concern doubt and significant public interest are common triggers in those policies, but they are the firm's to set. For issuers, PCAOB AS 1220 requires a review of every audit and every interim review, whatever the firm's policies.
+
+</MultipleChoice>
+
 ### Who Can Serve {/* #who-can-serve */}
 
 The reviewer must have the competence, capability, time, and authority to perform the review, and must comply with ethical requirements, including objectivity and independence. Because objectivity is hard to maintain when reviewing your own past decisions, both standards impose a cooling-off period: a person who served as engagement partner cannot become the engagement quality reviewer on that engagement for **two years**.
@@ -126,6 +143,23 @@ When monitoring identifies findings, the firm:
 Information from outside the firm feeds the same process. AICPA members' firms that perform accounting and auditing work undergo **peer review**: a system review of the whole quality management system for firms that perform audits or examinations, or an engagement review for firms whose highest level of service is reviews, compilations, or agreed-upon procedures. Firms that audit issuers are also inspected by the **PCAOB**, annually if they audit more than 100 issuers and at least every three years otherwise.
 
 **Example:** During its annual internal inspection, the firm that audits Ursa Security finds that three engagement files, including Ursa Security's, did not document the assessed risks of material misstatement at the assertion level. The firm evaluates the finding as a deficiency, because the same gap appeared on several engagements. The root-cause analysis shows that staff were not trained on the new risk assessment templates. The firm requires training, updates its templates, and checks the next round of inspected files to confirm the fix worked.
+
+<MultipleChoice>
+
+A CPA firm that is not registered with the PCAOB performs audits of nonissuers under the SASs. Its annual inspection of completed engagements finds that several audit files did not document the auditor's evaluation of management's going concern assessment. The firm concludes that the findings indicate a deficiency in its system of quality management. Under SQMS 1, which of the following must the firm do?
+
+- [o] Investigate the root cause of the deficiency
+  > SQMS 1 requires the firm to investigate the root cause of each identified deficiency and to design and implement remedial actions that address it.
+- Conclude that its system does not provide reasonable assurance
+  > A deficiency does not by itself mean the system has failed. The firm assesses the deficiency's severity and pervasiveness, and the annual evaluation of the system weighs them.
+- Report the deficiency to the PCAOB on Form QC
+  > Form QC is the annual report that the PCAOB's QC 1000 requires of registered firms. A firm that is not registered with the PCAOB follows SQMS 1, which has no such filing.
+- Reissue its audit reports on the engagements with the deficient files
+  > SQMS 1 does not call for reissuing reports. If a firm finds that a necessary procedure was omitted, it assesses whether the omission affects its ability to support the opinion that was issued.
+
+When monitoring identifies findings, SQMS 1 has the firm evaluate whether they indicate a deficiency, assess the deficiency's severity and pervasiveness, investigate its root cause, and design and implement remedial actions, then check that the actions worked. Root-cause analysis matters because the right fix depends on why the problem arose: a lack of training, a poor template, and time pressure each call for a different response.
+
+</MultipleChoice>
 
 ---
 

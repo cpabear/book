@@ -52,6 +52,23 @@ The **fraud triangle** describes three conditions that are generally present whe
 
 Internal controls act mainly on **opportunity**. Strong controls reduce it, but they cannot remove pressure or rationalization, and management can override controls. That is why management override is treated as a fraud risk in every audit.
 
+<MultipleChoice>
+
+In planning the audit of Grizzly Inc., the auditor considers four fraud risk factors. Which of them indicates an opportunity to commit fraudulent financial reporting?
+
+- Senior management's bonuses depend on meeting an aggressive earnings target
+  > A bonus tied to earnings gives management a reason to misstate results. It is an incentive or pressure, not an opportunity.
+- [o] One executive dominates management without effective board oversight
+  > Domination of management by one person without effective oversight lets that person override controls and direct others, which is an opportunity to commit fraud.
+- Management frequently disputes the auditor's accounting positions
+  > Frequent disputes with the auditor reveal management's attitude toward financial reporting. It is an attitude or rationalization factor.
+- Many companies in Grizzly's industry are failing as demand declines
+  > A declining industry threatens the entity's financial stability and creates pressure to misstate results. It does not make a fraud easier to commit or conceal.
+
+The fraud triangle has three conditions. Incentives and pressures give a reason to commit fraud (bonus targets, a declining industry). Opportunities are circumstances that allow it (weak controls, ineffective oversight, management dominated by one person). Attitudes and rationalizations let people justify it (disregard for controls, frequent disputes with the auditor). Internal control acts mainly on opportunity, and ineffective oversight of a dominant executive removes one of its most important checks.
+
+</MultipleChoice>
+
 ---
 
 ## The Auditor's Required Steps {/* #the-auditors-required-steps */}
@@ -126,6 +143,23 @@ The auditor must **presume** that there are risks of fraud in revenue recognitio
 The presumption is **rebuttable**, but only when the auditor concludes it does not apply to the engagement (for example, a single type of simple rental revenue). The auditor must document the reasons.
 
 **Example:** Cub Entertainment earns revenue from film licensing, theatrical distribution, and merchandise, each with different recognition patterns. The auditor identifies fraud risks in the timing of licensing revenue and in year-end merchandise cutoff. The responses include reading license agreements to check when control passes, testing merchandise sales on either side of year-end, and comparing revenue by stream with industry trends.
+
+<MultipleChoice>
+
+Bear Co. earns all of its revenue from one type of transaction: monthly rent under simple, fixed-price leases of storage units, with no variable payments. After considering the facts, the auditor concludes that the presumed risk of fraud in revenue recognition does not apply to Bear. What must the auditor do?
+
+- Treat revenue as a significant risk anyway, because the presumption cannot be rebutted
+  > The revenue recognition presumption is rebuttable. It is the risk of management override that can never be set aside.
+- Also conclude that management override is not a fraud risk for the engagement
+  > Management override is a fraud risk in every audit and cannot be rebutted, whatever the auditor concludes about revenue.
+- [o] Document the reasons for concluding that the presumption does not apply
+  > When the auditor concludes that the presumed fraud risk in revenue recognition does not apply, the audit documentation must include the reasons for that conclusion.
+- Obtain the approval of those charged with governance for the conclusion
+  > The conclusion is the auditor's professional judgment. No approval from those charged with governance is required.
+
+AU-C 240 requires the auditor to presume a risk of fraud in revenue recognition and to evaluate which types of revenue, revenue transactions, or assertions give rise to it. The presumption can be overcome, as it may be for a single stream of simple rental revenue, but the auditor must document the reasons. The risk of management override is different: it is present in every audit, and the procedures that respond to it are always required.
+
+</MultipleChoice>
 
 ---
 

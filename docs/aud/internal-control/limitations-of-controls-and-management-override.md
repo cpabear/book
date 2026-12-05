@@ -24,6 +24,23 @@ Two practical constraints make these limitations worse. **Small entities** often
 
 **Example:** Panda Records, a small owner-managed company, has three people in its accounting department, too few to separate authorization, recordkeeping, and custody completely. To compensate, the owner reviews every bank reconciliation and approves all disbursements over \$500. That review reduces the risk of employee error and theft, but it cannot catch everything, and it introduces a different risk: because the owner is involved in so much, the owner is also in a position to override the controls.
 
+<MultipleChoice>
+
+Grizzly Industries requires one employee to order goods, a second to record their receipt, and a third to approve payment. A purchasing agent and a receiving clerk agree to record deliveries of goods that never arrive from a company the agent secretly owns, and they split the payments. Every control operates exactly as designed, and the scheme goes undetected. Which inherent limitation of internal control does this illustrate?
+
+- Human error
+  > Human error is an unintentional mistake, such as misreading a report. This scheme was deliberate.
+- Management override
+  > Override is management directing others to bypass controls. Neither the purchasing agent nor the receiving clerk is part of management, and no one bypassed a control.
+- [o] Collusion
+  > Two people acting together defeated controls that depend on separating their duties.
+- Cost versus benefit
+  > The cost-benefit limitation is a decision not to adopt a control because it would cost more than the risk is worth. Grizzly has the relevant controls; two employees working together defeated them.
+
+Segregation of duties works because committing and concealing a fraud requires people with different duties to cooperate. When they collude, every control can operate as designed and the fraud can still go undetected. Collusion is one of the inherent limitations that keep internal control from providing more than reasonable assurance, which is why auditors do not treat effective controls as a guarantee against fraud.
+
+</MultipleChoice>
+
 ---
 
 ## Effect on the Risk of Material Misstatement {/* #effect-on-the-risk-of-material-misstatement */}
@@ -114,7 +131,26 @@ Journal entry testing works best when management cannot predict it. Varying the 
 
 The auditor evaluates whether the judgments and decisions management made in developing significant estimates indicate possible bias, even if each estimate is individually reasonable. If they do, the auditor reevaluates the estimates taken as a whole. The auditor also performs a **retrospective review**, comparing the judgments and assumptions behind significant estimates in the prior year's financial statements with how things actually turned out.
 
+The retrospective review is not a second look at last year's audit. An estimate made with the information available at the time can turn out differently without having been wrong, so a single difference does not mean the prior-year statements were misstated. What the review looks for is a pattern, such as estimates that consistently turn out too low, that suggests management is shading its current estimates as well.
+
 **Example:** Grizzly Industries' auditor reviews the warranty liability for the past four years. Actual warranty costs exceeded management's estimate every year, by an average of 18%. The consistent shortfall suggests a bias toward understating the liability and overstating income, so the auditor raises the assessed risk for the valuation of the warranty liability and expands substantive testing.
+
+<MultipleChoice>
+
+As part of its audit of Polar Inc.'s Year 2 financial statements, the auditor compares the warranty liability Polar reported at December 31, Year 1, with the warranty claims Polar actually paid during Year 2. What is the main purpose of this procedure?
+
+- [o] To identify whether management's estimates show a pattern of bias
+  > The retrospective review shows how management's past estimates turned out, which can reveal a tendency to understate or overstate them and so a risk of bias in the current estimates.
+- To decide whether the Year 1 financial statements must be restated
+  > A difference between an estimate and its outcome does not by itself mean the prior-year statements were misstated. The review is not meant to question judgments made with the information available at the time.
+- To test the operating effectiveness of controls over the estimate
+  > Comparing an estimate with its outcome does not show whether a control operated throughout the period. Tests of controls examine how the control itself was performed.
+- To replace substantive testing of the Year 2 warranty liability
+  > The review informs the auditor's assessment of risk and its response, but the current-year estimate still needs its own substantive procedures.
+
+AU-C 240 requires a retrospective review of the judgments and assumptions behind significant estimates in the prior year's financial statements as one of the three procedures that respond to the risk of management override. Estimates that turn out consistently too low, or consistently too high, suggest management bias, which calls for more skepticism and more evidence about the current estimates. The review is not intended to call into question the prior year's judgments, which were based on the information available then.
+
+</MultipleChoice>
 
 ### 3. Evaluate the Business Rationale for Significant Unusual Transactions {/* #3-evaluate-the-business-rationale-for-significant-unusual-transactions */}
 

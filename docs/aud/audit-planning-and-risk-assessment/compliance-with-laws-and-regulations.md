@@ -42,6 +42,23 @@ For **other laws**, the specified procedures are to **inquire** of management an
 
 **Example:** Asked about compliance, Sloth Security's management discloses that a state attorney general has sent a notice alleging that the company violated data breach notification rules. The auditor must now evaluate whether the matter could lead to a material liability or a required disclosure.
 
+<MultipleChoice>
+
+Panda Industries, a nonissuer, operates chemical plants that are subject to environmental regulations. The regulations do not determine any amounts in Panda's financial statements, but violations could lead to large fines. Besides inquiring of management and those charged with governance about compliance, which of the following procedures does AU-C 250 require the auditor to perform to help identify noncompliance with these regulations?
+
+- Confirm with each regulator that no violations have occurred
+  > No such confirmation is required. For laws without a direct effect, the auditor's responsibility is limited to specified procedures and staying alert during the audit.
+- Obtain a legal opinion on Panda's compliance with each regulation
+  > The auditor is not required to obtain a legal opinion on compliance. Whether an act is noncompliance is ultimately a legal determination, outside the auditor's expertise.
+- Test compliance in the same way as for income tax laws
+  > Income tax laws have a direct effect on amounts in the statements, so compliance with them is tested like any other assertion. Environmental rules are other laws, which carry a narrower responsibility.
+- [o] Inspect correspondence with the relevant regulatory authorities
+  > For other laws and regulations, AU-C 250 requires inquiry of management and those charged with governance and inspection of any correspondence with the relevant licensing or regulatory authorities.
+
+Environmental regulations are other laws and regulations: they do not determine amounts in the statements, but noncompliance could bring material fines. For these laws, AU-C 250 requires two specified procedures, inquiring of management and those charged with governance about compliance and inspecting correspondence with the relevant licensing or regulatory authorities, and the auditor stays alert for noncompliance throughout the audit. It does not require procedures designed to detect all noncompliance.
+
+</MultipleChoice>
+
 ---
 
 ## When Noncompliance Is Identified or Suspected {/* #when-noncompliance-is-identified-or-suspected */}

@@ -68,6 +68,23 @@ Watch the entity type. Nonissuer: **60 days and 5 years**. Issuer: **14 days and
 
 :::
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP completed its audit of Honey Entertainment, a nonissuer, and dated its report March 2, Year 2. On March 9, Year 2, the firm gave Honey Entertainment permission to use the report, and Honey Entertainment sent its financial statements to its lenders on March 20, Year 2. What is the latest date by which the firm must complete the assembly of the final audit file?
+
+- March 23, Year 2
+  > This is 14 days after the report release date, the PCAOB's deadline for audits of issuers. Honey Entertainment is a nonissuer, so AU-C 230's 60 days applies.
+- April 23, Year 2
+  > This is 45 days after the report release date, the PCAOB's former deadline for issuer audits, which AS 1000 shortened to 14 days. It never applied to nonissuers.
+- May 1, Year 2
+  > This counts 60 days from the date of the report, March 2. The period runs from the report release date, March 9, when the firm gave permission to use the report.
+- [o] May 8, Year 2
+  > AU-C 230 allows 60 days after the report release date: 22 days remain in March after March 9, then 30 in April and 8 in May.
+
+The documentation completion date for an audit of a nonissuer is no later than 60 days after the report release date, which is the date the auditor grants the entity permission to use the report. Here that is March 9, not the report date (March 2) or the date Honey Entertainment sent the statements to its lenders (March 20). Sixty days after March 9, Year 2, is May 8, Year 2. For an issuer audit, the PCAOB would allow only 14 days.
+
+</MultipleChoice>
+
 ---
 
 ## Changes After the Documentation Completion Date {/* #changes-after-the-documentation-completion-date */}

@@ -102,3 +102,20 @@ The [Attestation Engagements](/aud/attestation-and-review-engagements/attestatio
 Match the engagement to the assurance and the wording. Audits and examinations give reasonable assurance and an opinion. Reviews give limited assurance and a conclusion ("not aware of any material modifications"). Compilations, preparations, and agreed-upon procedures give no assurance. Then check independence: required for everything except compilations (where a lack of independence must be disclosed) and preparations.
 
 :::
+
+<MultipleChoice>
+
+Bear Co., a nonissuer, needs its Year 2 financial statements for a bank loan, and the bank requires them to be accompanied by an accountant's report. Bear asks Honeycomb & Hollow LLP to perform the engagement. The firm has concluded that it is not independent of Bear. Which engagement may the firm perform?
+
+- [o] A compilation, with the lack of independence disclosed in the report
+  > A compilation provides no assurance, so independence is not required. The accountant may issue a compilation report if the report discloses that the accountant is not independent.
+- A review, with the lack of independence disclosed in the report
+  > A review provides limited assurance and requires independence. Disclosing the lack of independence does not cure it, so the firm may not issue a review report.
+- A preparation engagement, with a report that discloses the lack of independence
+  > A preparation engagement does not require independence, but it has no report at all, only a "no assurance is provided" legend on each page. It would not give the bank the report it requires.
+- An audit, with the lack of independence disclosed in an emphasis-of-matter paragraph
+  > An audit provides reasonable assurance and requires independence. An emphasis-of-matter paragraph cannot cure the lack of it, and an auditor who is not independent cannot express an opinion.
+
+Independence is required for audits, reviews, examinations, and agreed-upon procedures engagements. It is not required for a compilation, but the compilation report must disclose the lack of independence (the accountant may also describe the reasons). A preparation engagement does not require independence either, but it produces no report. Because the bank needs an accountant's report, a compilation is the only one of these engagements the firm can perform.
+
+</MultipleChoice>
