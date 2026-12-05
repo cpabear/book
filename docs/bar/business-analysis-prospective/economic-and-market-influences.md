@@ -90,6 +90,23 @@ A **positive** value means the goods are **substitutes** (for example, competing
 
 **Income elasticity** measures how demand responds to changes in buyers' income. A positive value marks a **normal good**, which people buy more of as they earn more. A negative value marks an **inferior good**, which people buy less of as their income rises.
 
+<MultipleChoice>
+
+Bear Co. sells camping stoves for \$60 each. Another company makes the fuel canisters the stoves burn. When the canister maker raised its price from \$8 to \$10, Bear's monthly stove sales fell from 5,000 to 4,500 units. Bear's own price and its customers' incomes did not change. Measuring each percentage change from the starting values, what is the cross-price elasticity of demand for Bear's stoves with respect to the price of canisters, and what does it show about the two products, respectively?
+
+- -2.50; complements
+  > This divides the 25% change in the canister price by the 10% change in stove sales. Cross-price elasticity puts the change in quantity of the good being studied, the stoves, on top.
+- -0.40; substitutes
+  > The value is right, but a negative cross-price elasticity marks complements. Substitutes have a positive value, because a higher price for one sends buyers to the other.
+- [o] -0.40; complements
+  > Stove sales fell 10% (-500 ÷ 5,000) when the canister price rose 25% (\$2 ÷ \$8), so the elasticity is -10% ÷ 25% = -0.40. A negative value marks goods that are used together.
+- 0.40; substitutes
+  > This drops the sign. Stove sales fell when the canister price rose, so the elasticity is negative, which marks complements, not substitutes.
+
+Cross-price elasticity is the percentage change in the quantity demanded of one good divided by the percentage change in the price of another: -10% ÷ 25% = -0.40. The negative sign means the goods are complements. Buyers use the canisters with the stoves, so a higher canister price makes a stove more expensive to own and lowers demand for it. The \$60 stove price does not enter the calculation; it would matter for the stoves' own price elasticity, which measures the response to a change in the stove's own price.
+
+</MultipleChoice>
+
 ---
 
 ## Inflation {/* #inflation */}
@@ -119,6 +136,23 @@ $$
 $$
 
 **Example (Bear Co.):** Bear Co. holds a bond yielding 7% nominal, and inflation is 3%. The approximate real rate is 7% - 3% = 4%. The exact real rate is (1.07 ÷ 1.03) - 1 = 3.88%.
+
+<MultipleChoice>
+
+Kodiak Partners wants a real return of 6% on a one-year investment. A price index that stands at 125.0 today is expected to reach 130.0 in one year. Kodiak can borrow at 7%. Using the exact Fisher relationship, what nominal rate of return must the investment earn?
+
+- 1.92%
+  > This divides 1.06 by 1.04, which removes inflation from a nominal rate. Here the real rate is known and the nominal rate is needed, so the two factors are multiplied.
+- 10.00%
+  > This adds the 6% real rate and 4% inflation, the approximate version of the Fisher equation. The exact version also includes the cross term, 6% × 4% = 0.24%.
+- 10.08%
+  > This measures inflation from the ending index (5.0 ÷ 130.0 = 3.85%). A percentage change is measured from the starting value, so inflation is 5.0 ÷ 125.0 = 4%.
+- [o] 10.24%
+  > Inflation is 5.0 ÷ 125.0 = 4%, and the nominal rate is (1.06 × 1.04) - 1 = 10.24%.
+
+Expected inflation is the change in the index divided by its starting level: (130.0 - 125.0) ÷ 125.0 = 4%. The exact Fisher relationship is (1 + nominal rate) = (1 + real rate) × (1 + inflation rate), so the nominal rate is 1.06 × 1.04 - 1 = 10.24%. The approximation, 6% + 4% = 10%, understates it a little. Kodiak's 7% borrowing rate does not enter the calculation.
+
+</MultipleChoice>
 
 ### Effects on Investments, Debt, and Future Expenses {/* #effects-on-investments-debt-and-future-expenses */}
 
@@ -157,6 +191,23 @@ $$
 $$
 
 The portfolio would lose about \$60,000 of value. The longer the duration, the greater the interest rate risk. An entity can reduce that risk by shifting to shorter-maturity bonds or by hedging with derivatives such as interest rate swaps.
+
+<MultipleChoice>
+
+Kodiak Partners holds a bond portfolio with a market value of \$4,000,000, a Macaulay duration of 6.3 years, and a yield to maturity of 5%. The portfolio pays \$180,000 of interest a year. If market interest rates fall by 0.5 percentage point, what is the approximate value of the portfolio immediately after the change?
+
+- \$3,880,000
+  > This moves the value the wrong way. Bond prices move inversely to interest rates, so a fall in rates raises the portfolio's value.
+- \$4,020,000
+  > This raises the value by the 0.5% change in rates alone. Duration is the multiplier that turns a change in rates into a change in price.
+- [o] \$4,120,000
+  > Modified duration is 6.3 ÷ 1.05 = 6.0, so the value rises by about 6.0 × 0.005 × \$4,000,000 = \$120,000.
+- \$4,126,000
+  > This uses the Macaulay duration of 6.3 directly. The price change formula uses modified duration, which is the Macaulay duration divided by one plus the yield.
+
+Modified duration is 6.3 ÷ (1 + 0.05) = 6.0. The approximate price change is -6.0 × (-0.005) × \$4,000,000 = +\$120,000, so the portfolio is worth about \$4,120,000. The \$180,000 of annual interest does not affect the calculation. Duration gives an estimate: the longer the duration, the larger the change in value for a given change in rates.
+
+</MultipleChoice>
 
 ---
 
@@ -203,6 +254,31 @@ $$
 If Cub chooses Project A, its opportunity cost is the \$90,000 it could have earned from Project B. If it chooses B, the opportunity cost is A's \$120,000. Project A earns \$30,000 a year more than its opportunity cost, so it is the better choice if Cub is willing to accept its higher risk.
 
 The same idea runs through many exam questions: keeping an asset versus selling it (the forgone sale proceeds), making a component versus buying it (the other uses of the factory space), and accepting a special order when the plant is at capacity (the contribution margin from the regular sales displaced). In each case, compare the chosen option with the **best** alternative, not the worst.
+
+<MultipleChoice>
+
+Grizzly Industries owns a vacant warehouse with a book value of \$400,000. It has three possible uses for the space and can choose only one:
+
+| Use | Annual effect |
+|---|---|
+| Rent it to another company | \$60,000 of rent |
+| Store its own inventory there | \$45,000 of outside storage fees saved |
+| Make a new product line there | \$90,000 of contribution margin, less \$20,000 of added fixed costs |
+
+Taking opportunity cost into account, what is the annual net advantage (disadvantage) of using the space for the new product line?
+
+- (\$35,000)
+  > This charges the product line for both other uses, \$105,000 in all. Grizzly can choose only one use, so the opportunity cost is the best single alternative, the \$60,000 of rent.
+- [o] \$10,000
+  > The product line nets \$70,000 (\$90,000 - \$20,000), and its opportunity cost is the \$60,000 of rent from the best use given up: \$70,000 - \$60,000 = \$10,000.
+- \$25,000
+  > This compares the product line with storing inventory, which saves only \$45,000. Opportunity cost is the benefit of the best alternative given up, which is renting.
+- \$70,000
+  > This is the product line's own net benefit, with no charge for the space. Using the space for the product line gives up \$60,000 a year of rent.
+
+Opportunity cost is the benefit of the best alternative not chosen. The product line adds \$90,000 - \$20,000 = \$70,000 a year, and renting, the best of the other uses, would bring in \$60,000. So the product line leaves Grizzly \$10,000 a year better off than its best alternative. The \$400,000 book value is a sunk cost and does not affect the choice.
+
+</MultipleChoice>
 
 ---
 

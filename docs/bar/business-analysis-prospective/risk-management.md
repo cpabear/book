@@ -121,6 +121,23 @@ The guidance walks each ESG risk through the five components:
 
 ESG regulation keeps changing, so the exam focuses on applying the COSO framework, not on any one set of reporting rules. The SEC's climate disclosure rules adopted in 2024, for example, were stayed and never took effect, and in 2026 the SEC proposed rescinding them. They are not tested as requirements.
 
+<MultipleChoice>
+
+Polar Inc. applies COSO's guidance on enterprise risk management for environmental, social, and governance (ESG) risks. Its risk team estimates how likely water shortages are at each of Polar's bottling plants and how much they would cost, then ranks water risk against Polar's other risks to decide which responses to fund first. Under the COSO ERM framework, to which component does this work belong?
+
+- [o] Performance
+  > Identifying risks, assessing their severity, prioritizing them, and choosing responses are principles 10-14 of the framework, all in the Performance component.
+- Strategy and Objective-Setting
+  > This component analyzes the business context, defines risk appetite, and evaluates alternative strategies. Assessing and ranking specific risks comes later, in Performance.
+- Review and Revision
+  > This component asks whether ERM is still working, for example by tracking emissions against targets and responding to substantial change. It does not assess individual risks.
+- Governance and Culture
+  > This component covers board oversight, operating structures, culture, and core values, which set the tone for ESG risk. The work described is management's assessment of a specific risk.
+
+The COSO and WBCSD guidance on ESG-related risks applies the same five components to ESG risks as to any other. Estimating a risk's likelihood and impact (its severity), ranking it against other risks, and choosing responses fall under Performance (principles 10-14). Defining how much water risk Polar will accept would belong to Strategy and Objective-Setting, and checking later whether the responses worked would belong to Review and Revision.
+
+</MultipleChoice>
+
 ---
 
 ## Mitigating Financial Risks {/* #mitigating-financial-risks */}
@@ -152,7 +169,31 @@ Interest rate risk is the risk that rate changes will raise borrowing costs (on 
 | Pay on swap (fixed) | 5% | 5% |
 | **Net cost** | **7%** | **7%** |
 
-The swap converts variable-rate debt into synthetic fixed-rate debt. Accounting for swaps as hedges is covered in [Derivatives and Hedge Accounting](../technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting.md).
+The swap converts variable-rate debt into synthetic fixed-rate debt. The reverse swap, receiving fixed and paying variable, converts fixed-rate debt into synthetic variable-rate debt, which suits a borrower that expects rates to fall. Either way, add up every rate the borrower pays and subtract what it receives. Accounting for swaps as hedges is covered in [Derivatives and Hedge Accounting](../technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting.md).
+
+<MultipleChoice>
+
+Polar Inc. has \$6,000,000 of bonds outstanding that pay a fixed 7% a year. Expecting interest rates to fall, Polar enters into an interest rate swap on a \$6,000,000 notional amount under which it receives a fixed 6.25% and pays SOFR plus 0.75%, settled annually. SOFR averages 4% during the year. What is Polar's net interest cost for the year on the bonds and the swap together?
+
+- \$45,000
+  > This nets the 7% bond coupon against the 6.25% Polar receives on the swap but leaves out the variable payment Polar makes on the swap, SOFR plus 0.75%.
+- \$285,000
+  > This counts only the swap's variable payment of 4.75%. The 6.25% Polar receives does not fully cover the 7% coupon on its bonds, so 0.75% of the coupon remains a cost.
+- [o] \$330,000
+  > Polar pays 7% on the bonds and 4.75% on the swap and receives 6.25%, a net 5.50% of \$6,000,000.
+- \$420,000
+  > This is the bond interest alone. The swap's payments and receipts change Polar's net cost.
+
+| Item | Rate |
+|---|---:|
+| Pay on the bonds (fixed) | 7.00% |
+| Receive on the swap (fixed) | (6.25%) |
+| Pay on the swap (SOFR + 0.75%) | 4.75% |
+| Net cost | 5.50% |
+
+The net cost is 5.50% × \$6,000,000 = \$330,000. Whatever SOFR does, Polar now pays SOFR plus 1.50%: the swap has turned its fixed-rate bonds into synthetic variable-rate debt. That helps while SOFR stays below 5.50% and costs Polar more than its 7% coupon if SOFR rises above that.
+
+</MultipleChoice>
 
 ### Currency Risk {/* #currency-risk */}
 
@@ -165,6 +206,25 @@ Currency risk arises when an entity has assets, liabilities, or expected cash fl
 | **Natural hedge** | Matches revenues and expenses (or assets and liabilities) in the same foreign currency so they offset |
 
 **Example (Polar Inc.):** Polar Inc. expects to receive €2,000,000 from a European customer in 90 days. The spot rate is \$1.10 per euro. Polar enters a 90-day forward contract at \$1.09, locking in proceeds of \$2,180,000 regardless of how the rate moves.
+
+Suppose Polar instead buys an option to sell €2,000,000 at \$1.09 in 90 days, paying a premium of \$0.01 per euro, or \$20,000. If the euro falls to \$1.05, Polar exercises the option and receives \$2,180,000, or \$2,160,000 net of the premium. If the euro rises to \$1.15, Polar lets the option lapse and sells its euros at the market rate for \$2,300,000, or \$2,280,000 net. The option sets a floor under the proceeds while keeping the upside, and the premium is the price of that flexibility.
+
+<MultipleChoice>
+
+Grizzly Industries expects to receive €2,000,000 from a European customer in 90 days. To protect against a weaker euro, it buys an option to sell €2,000,000 at \$1.08 per euro in 90 days and pays a premium of \$0.02 per euro. A 90-day forward contract at \$1.09 was also available, but Grizzly chose the option. When the customer pays, the spot rate is \$1.02. How much will Grizzly receive for the euros, net of the premium?
+
+- \$2,000,000
+  > This sells the euros at the \$1.02 spot rate (\$2,040,000) and then subtracts the premium. Grizzly would exercise its right to sell at \$1.08, the higher rate.
+- [o] \$2,120,000
+  > Grizzly exercises the option and sells at \$1.08 for \$2,160,000, less the \$40,000 premium (€2,000,000 × \$0.02).
+- \$2,160,000
+  > This is the proceeds from exercising the option, but the \$40,000 premium is part of the option's cost and reduces what Grizzly nets.
+- \$2,180,000
+  > This is the result of the forward contract at \$1.09. Grizzly chose the option, so the forward rate does not apply.
+
+An option to sell gives Grizzly the right, but not the obligation, to sell at \$1.08. With the spot rate at \$1.02, it exercises: €2,000,000 × \$1.08 = \$2,160,000, less the \$40,000 premium, nets \$2,120,000. In this outcome the forward contract would have done \$60,000 better. Had the euro risen above \$1.11, the option would have done better, because Grizzly could let it lapse, sell at the market rate, and keep the gain.
+
+</MultipleChoice>
 
 ### Liquidity Risk {/* #liquidity-risk */}
 
@@ -199,6 +259,23 @@ Sloth Security is a mid-size cybersecurity firm deciding whether to expand into 
 | **External** | **Opportunities:** Government cybersecurity spending projected to grow 12% a year; few competitors hold the required federal security authorizations | **Threats:** Large defense contractors entering cybersecurity; complex federal compliance requirements |
 
 **Interpretation:** Sloth Security can use its proprietary technology (a strength) to pursue the growing government market (an opportunity). Before it does, it needs to fix its lack of procurement experience (a weakness), through hiring or a partnership, before larger competitors (a threat) take the market. A good SWOT conclusion ties each recommendation to specific factors, which is what exam questions ask you to do.
+
+<MultipleChoice>
+
+Panda Industries is preparing a SWOT analysis before deciding whether to expand into Canada. Which of the following should Panda classify as a weakness?
+
+- A recession that is reducing demand across the industry
+  > A recession is unfavorable, but it comes from Panda's environment, so it is a threat. Weaknesses describe the company itself.
+- A competitor's new line of lower-priced products
+  > A competitor's action is external to Panda, so it is a threat, not a weakness.
+- Proposed tariffs on the raw materials Panda imports
+  > Tariffs are set by governments outside Panda's control, so they are an external threat.
+- [o] High turnover among Panda's warehouse employees
+  > Turnover is a condition inside Panda that works against it, which makes it a weakness.
+
+SWOT sorts factors on two dimensions: internal or external, and favorable or unfavorable. Strengths and weaknesses are internal, describing the company itself; opportunities and threats are external, describing its environment. All four choices are unfavorable, so the test is where each one comes from. Only employee turnover arises inside Panda, so it is the weakness; the other three are threats.
+
+</MultipleChoice>
 
 ---
 

@@ -101,6 +101,23 @@ Some effects of automation are real but hard to price. On the benefit side, mach
 
 Quantify what you reasonably can (warranty costs have a history) and describe the rest. To weigh the rest, turn the NPV into an annual amount: \$110,773 ÷ 3.79079 = \$29,222 a year after tax, or about \$38,962 before tax. The factors left out would have to cost Bear Co. more than about \$39,000 a year to reverse the decision, a threshold management can judge even when it cannot price each factor.
 
+<MultipleChoice>
+
+Cub Entertainment is evaluating a ticketing system with a net present value of -\$47,548 over its four-year life at Cub's 10% required return. Management believes the system would also raise customer satisfaction and cut ticket fraud in ways it cannot price. Cub's income tax rate is 25%, and the present value of an ordinary annuity of \$1 for four periods at 10% is 3.169865. What is the smallest annual pretax value those unpriced benefits must have for the system to be worth buying?
+
+- \$15,000
+  > This is the annual amount after tax, \$47,548 ÷ 3.169865. Benefits such as fraud savings would be taxed, so before tax they must be worth \$15,000 ÷ (1 - 25%).
+- [o] \$20,000
+  > Spreading the shortfall over four years gives \$47,548 ÷ 3.169865 = \$15,000 a year after tax, which is \$15,000 ÷ 0.75 = \$20,000 a year before tax.
+- \$47,548
+  > This is the whole shortfall in present value terms. The benefits would arrive each year for four years, so the shortfall must be turned into an annual amount.
+- \$63,397
+  > This grosses up the whole present value shortfall for tax (\$47,548 ÷ 0.75) but does not spread it over the four years.
+
+To reverse a negative NPV, the unpriced benefits need a present value of at least \$47,548. Over four years at 10%, that is \$47,548 ÷ 3.169865 = \$15,000 a year after tax, or \$15,000 ÷ (1 - 25%) = \$20,000 a year before tax. Management cannot price the benefits exactly, but it can judge whether happier customers and less fraud are plausibly worth \$20,000 a year.
+
+</MultipleChoice>
+
 ### Reading the Result {/* #reading-the-result */}
 
 A positive NPV says the project creates value **if the assumptions hold**. It says nothing about how likely they are to hold, and every number in the cash flow table is an estimate. The rest of the chapter asks how far each estimate can move before the answer changes. The same logic reaches beyond capital projects: a new internal control, for example, is worth adding when the expected losses it prevents exceed its cost.
@@ -152,6 +169,23 @@ A breakeven point is only as good as the mix behind it. Suppose a recession push
 
 So when a company sells as many units as planned and still misses its profit target, look at the mix. Variance analysis measures the same effect after the fact as the [sales mix variance](../business-analysis-historical/variance-analysis.md#sales-variances-price-volume-mix-and-quantity).
 
+<MultipleChoice>
+
+Kodiak Partners sells two camp chairs. The Basic sells for \$80 and has a variable cost of \$50, and the Pro sells for \$150 and has a variable cost of \$80. Fixed costs are \$450,000 a year. Kodiak's budget assumes it will sell 12,000 chairs in a mix of 60% Basic and 40% Pro. If Kodiak sells the 12,000 chairs but the mix shifts to 75% Basic and 25% Pro, what will its operating income be?
+
+- [o] \$30,000
+  > At the new mix, the weighted-average contribution margin is 0.75 × \$30 + 0.25 × \$70 = \$40, so operating income is 12,000 × \$40 - \$450,000 = \$30,000.
+- \$102,000
+  > This is the budgeted operating income at the 60/40 mix, where the weighted-average contribution margin is \$46. The shift toward the lower-margin Basic chair lowers it.
+- \$150,000
+  > This uses a simple average of the two contribution margins, (\$30 + \$70) ÷ 2 = \$50. The average must be weighted by the mix, which is now three Basic chairs for every Pro.
+- \$270,000
+  > This reverses the weights, applying 75% to the Pro chair's \$70 margin. The 75% share belongs to the Basic chair.
+
+The contribution margins are \$30 for the Basic (\$80 - \$50) and \$70 for the Pro (\$150 - \$80). At the budgeted mix, the weighted-average contribution margin is \$46 and operating income is \$102,000. At the new mix it is \$40, so operating income falls to 12,000 × \$40 - \$450,000 = \$30,000, even though unit sales meet the budget. Breakeven rises too, from about 9,783 chairs to 11,250.
+
+</MultipleChoice>
+
 ### Target Profit After Tax {/* #target-profit-after-tax */}
 
 Managers usually state goals as net income, but CVP formulas run on pre-tax income. Convert first:
@@ -161,6 +195,23 @@ $$
 $$
 
 Bear Co. wants net income of \$180,000, which requires \$180,000 ÷ 0.75 = \$240,000 before tax. The current plant needs (\$360,000 + \$240,000) ÷ \$60 = 10,000 coolers, exactly the budget. The automated plant needs (\$570,000 + \$240,000) ÷ \$90 = 9,000 coolers (5,400 Standard and 3,600 Premium). Adding the \$180,000 straight to fixed costs, without grossing it up, would understate the current plant's requirement at 9,000 coolers.
+
+<MultipleChoice>
+
+Panda Industries sells a lantern for \$40. Variable costs are \$24 a lantern, fixed costs are \$240,000 a year, and Panda's income tax rate is 30%. How many lanterns must Panda sell to earn net income of \$84,000?
+
+- 15,000 lanterns
+  > This is the breakeven volume, \$240,000 ÷ \$16. It covers the fixed costs but leaves no profit.
+- 20,250 lanterns
+  > This adds the \$84,000 after-tax target straight to fixed costs. CVP formulas run on pretax income, so the target must first be grossed up to \$120,000.
+- 21,825 lanterns
+  > This grosses up the target by multiplying it by 1.30 (\$109,200). Pretax income must be the target divided by 1 - 30%, or \$120,000, because tax takes 30% of pretax income, not 30% of net income.
+- [o] 22,500 lanterns
+  > Required pretax income is \$84,000 ÷ (1 - 30%) = \$120,000, so Panda needs (\$240,000 + \$120,000) ÷ \$16 = 22,500 lanterns.
+
+The contribution margin is \$40 - \$24 = \$16 a lantern. Pretax income must be \$84,000 ÷ 0.70 = \$120,000, so the volume needed is (\$240,000 + \$120,000) ÷ \$16 = 22,500 lanterns. To check: contribution margin of \$360,000 less fixed costs of \$240,000 is \$120,000 before tax; tax of \$36,000 leaves \$84,000.
+
+</MultipleChoice>
 
 ### Margin of Safety and Operating Leverage {/* #margin-of-safety-and-operating-leverage */}
 
@@ -199,6 +250,23 @@ The contribution margin ratio is \$600,000 ÷ \$1,500,000 = 40%, so breakeven sa
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Grizzly Inc. budgets Year 2 sales of \$2,400,000, a contribution margin ratio of 30%, and fixed costs of \$540,000. If sales instead come in 10% above budget, with no change in prices, cost structure, or sales mix, what will Grizzly's operating income be?
+
+- \$184,500
+  > This inverts the degree of operating leverage, using operating income ÷ contribution margin (0.25), so a 10% rise in sales lifts income only 2.5%.
+- \$198,000
+  > This raises operating income by the same 10% as sales. Fixed costs do not rise with sales, so operating income rises by a larger percentage.
+- [o] \$252,000
+  > The degree of operating leverage is \$720,000 ÷ \$180,000 = 4.0, so a 10% rise in sales lifts operating income 40%, from \$180,000 to \$252,000.
+- \$420,000
+  > This measures operating leverage as sales ÷ operating income (13.3), which would lift income 133%. The degree of operating leverage uses contribution margin, not sales.
+
+The budgeted contribution margin is 30% × \$2,400,000 = \$720,000, and operating income is \$720,000 - \$540,000 = \$180,000, so the degree of operating leverage is 4.0. A 10% rise in sales raises operating income 4.0 × 10% = 40%, to \$252,000. The direct check agrees: contribution margin of 30% × \$2,640,000 = \$792,000, less \$540,000 of fixed costs, is \$252,000.
+
+</MultipleChoice>
+
 ### Comparing Cost Structures: The Indifference Point {/* #comparing-cost-structures-the-indifference-point */}
 
 When two alternatives have different cost structures, there is a volume, the **indifference point**, at which they earn the same operating income. Below it, the alternative with lower fixed costs earns more; above it, the one with the higher contribution margin does. Set the two profit equations equal and solve for volume, Q:
@@ -219,9 +287,43 @@ $$
 
 Each cooler above 7,000 adds \$30 more to the automated plant's income than to the current plant's, and each cooler below takes \$30 away. The indifference point compares operating income, which charges the investment as depreciation and ignores the time value of money, so it is not the volume at which automating stops paying. The sensitivity analysis below finds that volume, and it is higher.
 
+<MultipleChoice>
+
+Polar Inc. can process a product in one of two ways. Leasing its own machine would cost \$180,000 a year in fixed costs plus \$14 a unit. Outsourcing the processing would cost \$60,000 a year in fixed costs plus \$20 a unit. Each unit sells for \$35. At what annual volume would the two methods produce the same operating income, and which method would earn more at Polar's expected volume of 18,000 units, respectively?
+
+- 10,000 units; leasing
+  > This divides only outsourcing's \$60,000 of fixed costs by the \$6 difference in variable cost. The indifference point divides the difference in fixed costs, \$120,000.
+- [o] 20,000 units; outsourcing
+  > (\$180,000 - \$60,000) ÷ (\$21 - \$15) = 20,000 units. At 18,000 units, outsourcing earns \$210,000 and leasing \$198,000.
+- 20,000 units; leasing
+  > The indifference point is right, but 18,000 units is below it, and below the indifference point the method with lower fixed costs earns more.
+- 30,000 units; outsourcing
+  > This divides leasing's full \$180,000 of fixed costs by the \$6 difference, forgetting that outsourcing has fixed costs of its own. Only the difference in fixed costs must be made up.
+
+The contribution margin is \$35 - \$14 = \$21 a unit with leasing and \$35 - \$20 = \$15 with outsourcing. Setting \$21Q - \$180,000 = \$15Q - \$60,000 gives Q = 20,000 units. Above that volume, leasing's higher margin wins; below it, outsourcing's lower fixed costs win. At 18,000 units, leasing earns 18,000 × \$21 - \$180,000 = \$198,000 and outsourcing 18,000 × \$15 - \$60,000 = \$210,000. Outsourcing also has the lower breakeven (4,000 units against 8,571) and lower operating leverage.
+
+</MultipleChoice>
+
 ### The Assumptions Behind Breakeven {/* #the-assumptions-behind-breakeven */}
 
 Every result above rests on CVP's simplifying assumptions, and an Analysis question may ask which one a scenario breaks. Revenue and costs are assumed linear within the **relevant range**, so the price does not fall to move more units and variable cost per unit does not change with volume. Costs split cleanly into fixed and variable, and fixed costs stay fixed (a second shift would add a step). The **sales mix is constant**. Volume is the only cost driver. And production equals sales, so no fixed overhead is deferred in inventory. When a fact pattern breaks one of these, recompute rather than adjust the old answer.
+
+<MultipleChoice>
+
+Sun Bear Co. computed a breakeven point of 7,500 units for its single product with the standard cost-volume-profit formula. Its plant can make up to 12,000 units a year with its current staff and equipment. Marketing now reports that to sell more than 9,000 units a year, Sun Bear would have to cut the price of every unit by 5%. For volumes above 9,000 units, which assumption of the cost-volume-profit model does the report call into question?
+
+- Fixed costs stay the same throughout the relevant range
+  > The plant can make 12,000 units with its current staff and equipment, so fixed costs do not step up at the volumes being considered.
+- The sales mix of the company's products stays constant
+  > Sun Bear sells a single product, so it has no sales mix to change.
+- Units produced during the period equal units sold
+  > Nothing in the report concerns building up or drawing down inventory. The report is about the price needed to sell more units.
+- [o] The selling price per unit is the same at every volume
+  > A price cut on every unit once sales pass 9,000 makes revenue nonlinear: contribution margin per unit falls above that volume, so results there must be recomputed.
+
+Cost-volume-profit analysis assumes that revenue and costs are linear within the relevant range: the price does not fall to move more units, and variable cost per unit does not change with volume. Above 9,000 units, Sun Bear's contribution margin per unit would drop, so any target profit, margin of safety, or operating income computed at those volumes with the old price would be overstated. The 7,500-unit breakeven still holds, because it lies below 9,000 units.
+
+</MultipleChoice>
 
 ---
 
@@ -260,6 +362,32 @@ Equal percentage changes treat every assumption as equally uncertain, and they a
 | Service contract | \$100,000 to \$85,000 | \$82,342 | \$124,988 | \$42,646 |
 
 Read the table from the top. Volume's swing is three times the next one, and **volume is the only assumption whose plausible range crosses zero**. Any other assumption could land at its worst value and the project would still have a positive NPV. Management should check the volume forecast first, then the labor savings, and spend little effort on the service contract.
+
+<MultipleChoice>
+
+Grizzly Inc.'s analyst prepared this sensitivity analysis for a proposed product line with a base-case net present value of \$80,000. The selling price is set by a three-year contract with Grizzly's largest customer, so its plausible range is narrow.
+
+| Assumption | NPV change for a 10% move | NPV at unfavorable end of plausible range | NPV at favorable end of plausible range |
+|---|---:|---:|---:|
+| Selling price | ±\$95,000 | \$35,000 | \$125,000 |
+| Unit sales | ±\$45,000 | (\$50,000) | \$170,000 |
+| Labor cost | ±\$30,000 | \$20,000 | \$115,000 |
+| Discount rate | ±\$12,000 | \$60,000 | \$98,000 |
+
+Which assumption should management verify first?
+
+- [o] Unit sales
+  > Unit sales have the widest swing over their plausible range, \$220,000, and they are the only assumption whose range turns the NPV negative.
+- Selling price
+  > Price has the largest effect of a 10% move, but a 10% table treats every assumption as equally uncertain. Over its narrow plausible range, price moves the NPV by \$90,000 and never turns it negative.
+- Labor cost
+  > Labor cost swings the NPV by \$95,000 over its plausible range, well under half the swing for unit sales, and the NPV stays positive even at the unfavorable end.
+- Discount rate
+  > The discount rate has the narrowest swing, \$38,000, and the smallest effect in the 10% table, so it deserves the least attention.
+
+A tornado ranking sorts the assumptions by the swing in NPV between the two ends of each one's plausible range: unit sales \$220,000, labor cost \$95,000, selling price \$90,000, and discount rate \$38,000. Unit sales lead the ranking, and theirs is the only range that crosses zero, so they are the assumption that could reverse the decision. The 10% table ranks price first only because it moves every assumption by the same percentage, which ignores how uncertain each one really is.
+
+</MultipleChoice>
 
 ### Where the Decision Flips {/* #where-the-decision-flips */}
 
@@ -341,6 +469,31 @@ $$
 
 For Bear Co., the expected NPV is 0.25 × (-\$145,106) + 0.50 × \$110,773 + 0.25 × \$304,103 = -\$36,276 + \$55,386 + \$76,026 = **\$95,136**. On average, automation creates value. But the average hides a one-in-four chance of an NPV of about -\$145,000, and whether Bear Co. can accept that is a judgment the numbers inform but do not make. The probabilities are estimates too, so an expected value is only as good as the judgment behind them.
 
+<MultipleChoice>
+
+Panda Industries is evaluating a \$300,000 investment with a five-year life. Its analyst prepared three scenarios for the annual after-tax cash flow:
+
+| Scenario | Probability | Annual after-tax cash flow |
+|---|---:|---:|
+| Worst | 30% | \$40,000 |
+| Base | 50% | 90,000 |
+| Best | 20% | 120,000 |
+
+Panda's required return is 10%, and the present value of an ordinary annuity of \$1 for five periods at 10% is 3.790787. What is the expected net present value of the investment?
+
+- [o] \$7,054
+  > The expected annual cash flow is 0.30 × \$40,000 + 0.50 × \$90,000 + 0.20 × \$120,000 = \$81,000, and \$81,000 × 3.790787 - \$300,000 = \$7,054.
+- \$15,899
+  > This gives each scenario equal weight, using a simple average cash flow of \$83,333. The worst case is more likely (30%) than the best case (20%), so the weights must be the probabilities.
+- \$41,171
+  > This is the NPV of the base case alone. The expected value weights all three scenarios by their probabilities.
+- \$105,000
+  > This does not discount the cash flows: \$81,000 × 5 - \$300,000. Cash received over five years is worth less than \$300,000 spent today.
+
+The scenario NPVs are -\$148,369 for the worst case, \$41,171 for the base case, and \$154,894 for the best case. Weighting them by their probabilities gives 0.30 × (-\$148,369) + 0.50 × \$41,171 + 0.20 × \$154,894 = \$7,054, the same as discounting the expected cash flow. The expected NPV is barely positive, and it hides a 30% chance of losing about \$148,000 in present value, which management must decide whether it can accept.
+
+</MultipleChoice>
+
 ### Sensitivity Analysis Versus Scenario Analysis {/* #sensitivity-analysis-versus-scenario-analysis */}
 
 | Feature | Sensitivity analysis | Scenario (what-if) analysis |
@@ -390,6 +543,39 @@ Read it in this order:
 
 Dropping rep experience leaves R Square almost unchanged (0.874) and raises adjusted R Square to 0.865, so the simpler model is the better one.
 
+<MultipleChoice>
+
+Sun Bear Co. regressed the monthly shipping cost of its 36 warehouses on three possible drivers. The output shows:
+
+| Statistic | Value |
+|---|---:|
+| Multiple R | 0.900 |
+| R Square | 0.810 |
+| Adjusted R Square | 0.792 |
+| Standard Error | 4,200 |
+
+| Variable | Coefficient | Standard Error | t Stat | P-value |
+|---|---:|---:|---:|---:|
+| Intercept | 12,500 | 5,100 | 2.45 | 0.020 |
+| Orders shipped | 3.20 | 0.40 | 8.00 | 0.000 |
+| Average package weight (pounds) | 450 | 120 | 3.75 | 0.001 |
+| Temporary workers | 150 | 300 | 0.50 | 0.620 |
+
+Which of the following conclusions does the output support?
+
+- The model explains 90% of the variation in monthly shipping cost.
+  > 0.900 is Multiple R. The share of the variation explained is R Square, 0.810, or 81%.
+- Each added temporary worker raises monthly shipping cost by about \$150.
+  > The p-value of 0.620 is far above 0.05, so the data give no reason to think temporary workers affect cost at all.
+- Adding more drivers would improve the model, because R Square would rise.
+  > R Square rises whenever a variable is added, even one that is pure noise. Adjusted R Square and the p-values are the tests of whether a variable belongs.
+- [o] Each added order shipped is associated with about \$3.20 of added cost.
+  > The orders coefficient is 3.20, with a t of 8.00 and a p-value below 0.001, so it is significant. It measures the change in cost per order with the other drivers held constant.
+
+Read each coefficient with its p-value. Orders shipped (p = 0.000) and package weight (p = 0.001) are significant drivers; temporary workers (p = 0.620) are not. The orders coefficient means each added order is associated with about \$3.20 more monthly cost, holding package weight and staffing constant. R Square of 0.810 means the model explains 81% of the variation in cost, and Multiple R is its square root. The standard error of 4,200 means a typical prediction misses by about \$4,200.
+
+</MultipleChoice>
+
 ### Using the Model to Predict {/* #using-the-model-to-predict */}
 
 The sales team's 2027 plan adds 10 dealers (to 310) and raises advertising by \$24,000 (to \$400,000), with the same reps. A regression with an intercept reproduces the total of the data it was fitted on, so the model's 2027 forecast is the 2026 total plus the predicted effect of the changes:
@@ -400,6 +586,27 @@ $$
 
 The model supports 9,673 coolers, about 3% below the sales team's 10,000 but above the 8,701-cooler flip point. The same equation predicts a single territory: one with 12 dealers, \$15,000 of advertising, and a rep with 5 years' experience should sell 57.13 + 235.68 + 75.90 - 2.85 = 366 coolers, with a rough 95% range of 327 to 404 (two standard errors either side).
 
+<MultipleChoice>
+
+Polar Inc. fitted the following regression to the unit sales of its 40 sales territories, which have 5 to 20 dealers and \$10,000 to \$40,000 of advertising each:
+
+Units = 80 + 18 × Dealers + 4.5 × Advertising (in thousands of dollars)
+
+Both drivers are statistically significant. The intercept's standard error is 30, and the standard error of the estimate is 22. Using the rough rule that about 95% of actual results fall within two standard errors of the prediction, in what range should sales fall for a territory with 12 dealers and \$20,000 of advertising?
+
+- 262 to 350 units
+  > This leaves out the intercept of 80 and centers the range on 306 units. The prediction includes the intercept: 80 + 216 + 90 = 386 units.
+- 326 to 446 units
+  > This uses the intercept's standard error of 30. The spread of actual results around a prediction is measured by the standard error of the estimate, 22.
+- [o] 342 to 430 units
+  > The prediction is 80 + 18 × 12 + 4.5 × 20 = 386 units, and two standard errors of the estimate are 2 × 22 = 44 units.
+- 364 to 408 units
+  > This is one standard error either side of 386, which covers only about two-thirds of actual results. The rough 95% range is two standard errors either side.
+
+The prediction is 80 + (18 × 12) + (4.5 × 20) = 80 + 216 + 90 = 386 units; advertising is measured in thousands, so \$20,000 enters as 20. Two standard errors of the estimate are 2 × 22 = 44 units, so the rough 95% range is 342 to 430 units. The territory's 12 dealers and \$20,000 of advertising lie inside the range of the data, so the prediction is not an extrapolation.
+
+</MultipleChoice>
+
 ### Limits: Extrapolation, Causation, and Overfitting {/* #limits-extrapolation-causation-and-overfitting */}
 
 **Extrapolation.** A model is reliable only within the range of its data. Change the territory above to 25 dealers and the model returns 621 coolers, but nothing in data drawn from 6 to 15 dealers says the relationship stays linear that far out; dealers crowded into one territory may take sales from each other. The same caution applies across time: a model fitted on one year's territories says nothing about a recession that lowers sales everywhere at once.
@@ -407,6 +614,30 @@ The model supports 9,673 coolers, about 3% below the sales team's 10,000 but abo
 **Correlation is not causation.** The advertising coefficient says territories with bigger budgets sold more, not that the budgets caused the sales. If Bear Co. sets each territory's budget from its past sales, strong territories get more advertising because they are strong, and the coefficient overstates what an extra \$24,000 will buy. A controlled test, raising advertising in some comparable territories and not in others, is the way to find out.
 
 **Overfitting.** Adding a variable always raises R Square, even when the variable is noise, because the model bends to fit the quirks of the sample. A model with many variables and few observations can match the past closely and predict the future badly. The defenses are to prefer the simpler model when adjusted R Square supports it, drop variables that are not significant, and test the model on data it was not fitted on (a holdout sample) before relying on it.
+
+<MultipleChoice>
+
+Moon Bear Outdoors fitted two regression models to 24 months of sales data. Model 1 uses two drivers, both statistically significant. Model 2 adds six more drivers, none of them significant at the 5% level.
+
+| Statistic | Model 1 | Model 2 |
+|---|---:|---:|
+| R Square | 0.78 | 0.80 |
+| Adjusted R Square | 0.76 | 0.69 |
+
+Which conclusion is best supported?
+
+- Model 2 is better, because it explains more of the variation in past sales.
+  > R Square always rises when a variable is added, even one that is pure noise, so Model 2's higher R Square does not show that the six drivers help.
+- [o] Model 1 is better, because adjusted R Square penalizes the six added drivers.
+  > Adjusted R Square charges for each added variable, and Model 2's falls to 0.69 from Model 1's 0.76. None of the six drivers is significant, so Model 2 is fitting noise.
+- Model 2 is better, because each added driver makes its forecasts more precise.
+  > Variables that are not significant add noise, not precision. A model fitted closely to a small sample usually predicts new data worse.
+- The two models are equally good, because their R Square values are nearly equal.
+  > Comparing models with different numbers of variables calls for adjusted R Square, where Model 1 is clearly ahead.
+
+Adding a variable always raises R Square, because the model bends to fit the quirks of the sample. Adjusted R Square charges a penalty for each variable, so it is the right measure for comparing models of different sizes: Model 1's 0.76 beats Model 2's 0.69. With eight drivers and only 24 observations, none of the six additions significant, Model 2 is overfitted: it matches the past slightly better and is likely to predict the future worse. Testing both models on months they were not fitted on would confirm it.
+
+</MultipleChoice>
 
 ### Classification Models {/* #classification-models */}
 

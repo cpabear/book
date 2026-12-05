@@ -44,6 +44,25 @@ Analysts judge working capital with a handful of measures:
 
 Panda sells \$100,000 a day, and its cost of goods sold runs \$70,000 a day. Those two figures turn days into dollars throughout the chapter. A current ratio of 2.00 looks comfortable, but the quick ratio of 0.95 shows that Panda needs to sell inventory to pay all its current liabilities, and inventory is its largest current asset. The definitions and interpretation of these ratios are covered in [Liquidity Ratios](../business-analysis-historical/financial-statement-analysis.md#liquidity-ratios) and [Activity and Efficiency Ratios](../business-analysis-historical/financial-statement-analysis.md#activity-and-efficiency-ratios); this chapter uses them to compare decisions.
 
+A single transaction can move these measures in different directions. Paying a current liability with cash lowers current assets and current liabilities by the same amount, so working capital does not change, but a ratio above 1.0 rises and a ratio below 1.0 falls. If Panda used \$1,000,000 of cash to pay suppliers, its current ratio would rise to 2.20 (\$11,000,000 ÷ \$5,000,000) while its quick ratio fell to 0.94 (\$4,700,000 ÷ \$5,000,000). Buying inventory with cash leaves working capital and the current ratio unchanged but lowers the quick ratio, because inventory is not a quick asset.
+
+<MultipleChoice>
+
+Sun Bear Sporting has current assets of \$3,000,000: cash of \$400,000, accounts receivable of \$800,000, and inventory of \$1,800,000. Its current liabilities are \$1,500,000, all accounts payable. If Sun Bear uses \$300,000 of cash to pay suppliers, what is the effect on its current ratio and its quick ratio, respectively?
+
+- [o] Increase; decrease
+  > Current assets and current liabilities both fall by \$300,000. The current ratio rises from 2.00 to 2.25 (\$2,700,000 ÷ \$1,200,000), and the quick ratio falls from 0.80 to 0.75 (\$900,000 ÷ \$1,200,000).
+- Increase; increase
+  > This carries the current ratio's result over to the quick ratio. Taking equal amounts out of the top and bottom of a ratio raises it only when it is above 1.0, and the quick ratio is 0.80.
+- No effect; no effect
+  > This is true of working capital, which stays at \$1,500,000. A ratio changes when equal amounts come out of its numerator and denominator, unless it is exactly 1.0.
+- Decrease; decrease
+  > This treats the payment as a loss of liquidity on both measures. The payment also removes a liability from the denominator, so the current ratio, which is above 1.0, rises.
+
+Before the payment, the current ratio is \$3,000,000 ÷ \$1,500,000 = 2.00 and the quick ratio is (\$400,000 + \$800,000) ÷ \$1,500,000 = 0.80. After it, current assets are \$2,700,000, quick assets \$900,000, and current liabilities \$1,200,000, so the ratios are 2.25 and 0.75. Working capital stays at \$1,500,000. Paying a current liability with cash raises any liquidity ratio above 1.0 and lowers any ratio below 1.0.
+
+</MultipleChoice>
+
 ---
 
 ## Working Capital Strategies {/* #working-capital-strategies */}
@@ -61,6 +80,32 @@ The **matching (hedging) principle** says to finance each asset with money of si
 | **Conservative** | Ample, with a cash cushion | Long-term funds; surplus invested between peaks | Long-term funds |
 | **Matching (hedging)** | Moderate | Short-term debt, repaid after each peak | Long-term funds |
 | **Aggressive** | Lean | Short-term debt | Partly short-term debt, rolled over |
+
+<MultipleChoice>
+
+Grizzly Inc.'s current assets at the end of each quarter, which rise and fall with a seasonal build-up of inventory and receivables, were:
+
+| Quarter | Current assets |
+|---|---:|
+| First | \$5,000,000 |
+| Second | 6,500,000 |
+| Third | 8,000,000 |
+| Fourth | 6,000,000 |
+
+Grizzly's fixed assets total \$9,000,000. Under the matching (hedging) strategy, how much of its third-quarter current assets should Grizzly finance with short-term borrowing?
+
+- \$1,625,000
+  > This treats the average level of current assets, \$6,375,000, as permanent. Permanent current assets are the level the business never drops below, \$5,000,000.
+- [o] \$3,000,000
+  > Permanent current assets are the lowest level, \$5,000,000. Only the seasonal excess above it, \$8,000,000 - \$5,000,000, is financed short term under matching.
+- \$5,000,000
+  > This is the amount of permanent current assets, which the matching strategy finances with long-term debt and equity, not short-term borrowing.
+- \$8,000,000
+  > This finances all current assets short term because they are current. Permanent current assets are a lasting need, so matching finances them with long-term funds.
+
+Under matching, the fixed assets (\$9,000,000) and the permanent current assets (\$5,000,000) are financed with long-term debt and equity, and only the seasonal build-up is borrowed short term, to be repaid as the season's inventory is sold and collected. At the third-quarter peak, the seasonal amount is \$8,000,000 - \$5,000,000 = \$3,000,000. In the first quarter it is zero, so the short-term borrowing is fully repaid each year.
+
+</MultipleChoice>
 
 ### Comparing the Three Strategies at Panda Industries {/* #comparing-the-three-strategies-at-panda-industries */}
 
@@ -97,6 +142,23 @@ Using annual averages, the three strategies produce these results:
 | Short-term debt at the seasonal low | \$0 | \$0 | \$3,000,000 |
 
 The conservative plan pays \$800,000 of interest on \$10,000,000 of long-term debt and earns \$80,000 on an average \$2,000,000 of Treasury bills, for a net cost of \$720,000. The matching plan pays \$480,000 on long-term debt and \$120,000 on short-term debt. The aggressive plan pays \$80,000 and \$300,000.
+
+<MultipleChoice>
+
+Polar Inc.'s seasonal current assets are \$0 in the first quarter, \$1,000,000 in the second, \$3,000,000 in the third, and \$2,000,000 in the fourth, an average of \$1,500,000. Under a conservative strategy, Polar would finance the full \$3,000,000 peak with long-term debt at 7% all year and hold any unused funds in Treasury bills earning 4%. Short-term bank borrowing costs 5%. Using quarterly averages, what is the annual net interest cost of financing Polar's seasonal needs under the conservative strategy?
+
+- \$75,000
+  > This is the cost under the matching strategy, which borrows the average seasonal need of \$1,500,000 short term at 5%.
+- \$105,000
+  > This charges 7% on only the average need of \$1,500,000. Under the conservative strategy, Polar borrows the full \$3,000,000 peak long term and pays interest on it all year.
+- [o] \$150,000
+  > Interest on \$3,000,000 at 7% is \$210,000, and the unused funds, \$1,500,000 on average, earn \$60,000 in Treasury bills.
+- \$210,000
+  > This leaves out the \$60,000 Polar earns by investing the unused funds in Treasury bills between peaks.
+
+The conservative strategy pays 7% on \$3,000,000 all year, \$210,000. The unused funds are \$3,000,000, \$2,000,000, \$0, and \$1,000,000 in the four quarters, an average of \$1,500,000, which earns \$60,000 at 4%. The net cost is \$150,000, twice the \$75,000 the matching strategy would pay to borrow the average \$1,500,000 at 5%. The extra \$75,000 buys freedom from refinancing risk: Polar never has to borrow from a bank to fund its peak.
+
+</MultipleChoice>
 
 ### Reading the Trade-Off {/* #reading-the-trade-off */}
 
@@ -163,6 +225,23 @@ graph LR
 
 Panda's own cash is out from day 40, when it pays the supplier, to day 135, when the customer pays: 95 days. Across the business, that is \$8,000,000 tied up in receivables and inventory, net of payables (\$4,500,000 + \$6,300,000 - \$2,800,000).
 
+<MultipleChoice>
+
+Kodiak Partners reports annual sales of \$29,200,000, all on credit, and cost of goods sold of \$21,900,000. Its average balances are accounts receivable of \$3,200,000, inventory of \$4,800,000, and accounts payable of \$2,100,000. Using a 365-day year, what is Kodiak's cash conversion cycle?
+
+- 74 days
+  > This converts all three balances at sales per day (\$80,000). Inventory and payables are carried at cost, so they are measured with cost of goods sold per day (\$60,000): 80 days and 35 days.
+- [o] 85 days
+  > DSO is \$3,200,000 ÷ \$80,000 = 40 days, DIO is \$4,800,000 ÷ \$60,000 = 80 days, and DPO is \$2,100,000 ÷ \$60,000 = 35 days: 80 + 40 - 35 = 85.
+- 98 days
+  > This measures receivables with cost of goods sold per day (\$3,200,000 ÷ \$60,000 = 53 days). Receivables are carried at selling price, so DSO uses sales per day.
+- 120 days
+  > This is the operating cycle, DIO plus DSO. The cash conversion cycle subtracts the 35 days of credit that suppliers provide.
+
+Sales per day are \$29,200,000 ÷ 365 = \$80,000, and cost of goods sold per day is \$21,900,000 ÷ 365 = \$60,000. The cash conversion cycle is DIO + DSO - DPO = 80 + 40 - 35 = 85 days. Kodiak's own money is tied up from day 35, when it pays suppliers, to day 120, when its customers pay.
+
+</MultipleChoice>
+
 ### What Each Day Is Worth {/* #what-each-day-is-worth */}
 
 The three days figures are not worth the same number of dollars. A day of DSO is worth a day of **sales**, \$100,000, because receivables are carried at selling price. A day of DIO or DPO is worth a day of **COGS**, \$70,000, because inventory and payables are carried at cost.
@@ -226,11 +305,45 @@ Panda receives \$100,000 a day, as about 50 checks averaging \$2,000, and it tak
 
 A lockbox pays when days saved × daily receipts × the interest rate exceeds its cost. Here the break-even is about 1.9 days, so the bank's estimate has some room for error.
 
+<MultipleChoice>
+
+Grizzly Inc. receives about 100 customer checks a day, 365 days a year, totaling \$150,000 a day. Its bank offers a lockbox system that would cut collection float by 3 days, for a fee of \$0.20 a check plus \$5,000 a year. Grizzly can earn 5% a year on cash it frees. What is the net annual benefit of the lockbox?
+
+- [o] \$10,200
+  > Cutting float by 3 days frees \$450,000, which earns \$22,500 a year. The fees are 36,500 checks × \$0.20 = \$7,300 plus \$5,000, or \$12,300.
+- \$15,200
+  > This leaves out the \$5,000 fixed fee. Both the per-check fees and the fixed fee are costs of the lockbox.
+- \$17,500
+  > This leaves out the per-check fees, 36,500 checks × \$0.20 = \$7,300 a year.
+- \$437,700
+  > This subtracts the annual fees from the \$450,000 of cash freed. The cash is freed once; its annual benefit is the \$22,500 it earns.
+
+The lockbox frees 3 days × \$150,000 = \$450,000, worth \$450,000 × 5% = \$22,500 a year. It costs 36,500 × \$0.20 + \$5,000 = \$12,300, so the net benefit is \$10,200. The float reduction at which Grizzly would just break even is \$12,300 ÷ (\$150,000 × 5%) = 1.64 days, well below the 3 days the bank expects.
+
+</MultipleChoice>
+
 ### Concentration Banking and Zero-Balance Accounts {/* #concentration-banking-and-zero-balance-accounts */}
 
 **Concentration banking** gathers deposits from many local or regional accounts into one central account each day, by automated transfer. Panda deposits at four regional banks, each of which ends the day with about \$150,000 of idle balances. If daily sweeps let it run the four accounts with \$100,000 in total, it frees \$500,000, worth \$20,000 a year at a 4% Treasury bill rate. Pooling also gives the treasurer one balance to invest and one to borrow against.
 
 A **zero-balance account (ZBA)** works on the payment side. Panda's payroll and divisional disbursement accounts are kept at zero; each day the bank moves exactly enough from the master account to cover the checks presented. No idle balances sit in the many accounts, yet each purpose keeps its own records.
+
+<MultipleChoice>
+
+Kodiak Partners keeps five disbursement accounts at its main bank, one for payroll and one for each division, and each holds an average of \$60,000 to cover checks as they are presented. The bank offers to keep all five at a zero balance and, each day, move just enough from Kodiak's master account to cover the checks presented, for a fee of \$3,000 a year. Kodiak earns 4% on its invested cash. What is this arrangement called, and what is its net annual benefit to Kodiak, respectively?
+
+- Concentration banking; \$9,000
+  > The benefit is right, but concentration banking sweeps collections from many deposit accounts into one central account. This arrangement funds disbursement accounts from a master account.
+- Zero-balance accounts; \$12,000
+  > This is the interest earned on the \$300,000 freed, before the bank's \$3,000 annual fee.
+- Zero-balance accounts; \$297,000
+  > This subtracts the annual fee from the \$300,000 of balances freed. The cash is freed once; its yearly benefit is the \$12,000 it earns.
+- [o] Zero-balance accounts; \$9,000
+  > Freeing 5 × \$60,000 = \$300,000 earns \$12,000 a year at 4%, less the \$3,000 fee.
+
+In a zero-balance account system, payroll and divisional accounts hold nothing until checks are presented, and the bank funds them each day from the master account. No idle balances sit in the five accounts, yet each purpose keeps its own records. The \$300,000 freed earns \$12,000 a year, so the net benefit is \$12,000 - \$3,000 = \$9,000.
+
+</MultipleChoice>
 
 ### Cash Versus Short-Term Investments {/* #cash-versus-short-term-investments */}
 
@@ -299,6 +412,32 @@ The proposal pays, but about half of its added contribution margin goes to bad d
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Grizzly Inc. has annual credit sales of \$14,600,000 on terms of net 45, and its days sales outstanding is 50. It is considering terms of 2/10, net 45. It expects customers who make half of its sales to take the discount and pay on day 10, and the rest to keep paying in 50 days. Sales would not change, and bad debts would fall from 1.2% to 0.9% of sales. Grizzly's variable costs are 70% of sales, and it requires a 12% pretax return on its investment in receivables. Using a 365-day year, by how much would the new terms increase (decrease) Grizzly's annual pretax income?
+
+- (\$181,000)
+  > This charges the 2% discount on all sales, \$292,000. Only the customers who pay within 10 days take it: 2% × 50% × \$14,600,000 = \$146,000.
+- (\$78,800)
+  > This leaves out the drop in bad debts, 0.3% × \$14,600,000 = \$43,800 a year.
+- [o] (\$35,000)
+  > The carrying cost saved (\$67,200) and the bad debts saved (\$43,800) fall short of the \$146,000 of discounts by \$35,000.
+- \$111,000
+  > This counts the savings but not the cost of the discounts, which is the main cost of offering them.
+
+Days sales outstanding falls to 0.5 × 10 + 0.5 × 50 = 30 days, so receivables fall from \$2,000,000 (50 × \$40,000 a day) to \$1,200,000. The investment in receivables, at the 70% variable cost ratio, falls by \$560,000.
+
+| Item | Amount |
+|---|---:|
+| Carrying cost saved (\$560,000 × 12%) | \$67,200 |
+| Bad debts saved (\$175,200 - \$131,400) | 43,800 |
+| Cost of discounts (2% × 50% × \$14,600,000) | (146,000) |
+| Change in pretax income | (\$35,000) |
+
+The new terms would free \$800,000 of cash but lower pretax income. A discount pays only when the faster collections and lower bad debts are worth more than the discounts customers take.
+
+</MultipleChoice>
+
 ### Financing with Receivables: Factoring Versus a Line of Credit {/* #financing-with-receivables-factoring-versus-a-line-of-credit */}
 
 Receivables can raise cash before customers pay. **Pledging** uses them as collateral for a loan; the company keeps the receivables and the credit risk. **Factoring** sells them to a factor, which collects from the customers. **Without recourse**, the factor bears the credit losses; **with recourse**, the seller does. A factor typically charges a fee on the receivables it buys, holds back a reserve against returns and disputes, and charges interest on the cash it advances before customers pay.
@@ -330,6 +469,31 @@ Banks add other terms that raise the effective rate. Each is handled the same wa
 | Discounted with a 10% compensating balance, 6% ÷ (1 - 0.06 - 0.10) | 7.14% |
 
 The line costs 6.67% against 9.57% for factoring, a difference of about \$117,500 a year on \$4,050,000. Factoring could still be the better choice for a company that cannot get a bank line, or that values handing off credit risk and collections, but on cost alone Panda should use the line.
+
+<MultipleChoice>
+
+Polar Inc. sells \$12,000,000 of receivables a year to a factor without recourse, and its average receivables balance is \$1,500,000. The factor charges a fee of 2% of the receivables it buys, holds back a 10% reserve, and charges 9% interest on the cash it advances. Factoring would let Polar close its credit department, saving \$90,000 a year, and avoid bad debts of \$120,000 a year. What is the effective annual cost of factoring?
+
+- [o] 11.22%
+  > The net cost is \$240,000 of fees plus \$121,500 of interest, less \$210,000 of savings, or \$151,500, on an advance of \$1,350,000.
+- 12.22%
+  > This charges interest on the full \$1,500,000 of receivables. The factor holds back a 10% reserve and advances only \$1,350,000, so interest is \$121,500.
+- 20.11%
+  > This subtracts the credit department savings but not the \$120,000 of bad debts that the factor absorbs, which it does because the sale is without recourse.
+- 26.78%
+  > This leaves out both savings. Without recourse, the factor takes over credit checking and bears the losses, so Polar saves \$210,000 a year.
+
+| Item | Annual amount |
+|---|---:|
+| Factoring fee (2% × \$12,000,000) | \$240,000 |
+| Interest on the advance (9% × \$1,350,000) | 121,500 |
+| Credit department costs saved | (90,000) |
+| Bad debts saved | (120,000) |
+| Net annual cost | \$151,500 |
+
+The effective annual cost is \$151,500 ÷ \$1,350,000 = 11.22%: annual cost, net of savings, divided by the money Polar can actually use. The reserve is not a cost, because Polar receives it as customers pay.
+
+</MultipleChoice>
 
 ---
 
@@ -405,6 +569,31 @@ Panda sells tents on 250 days a year, 160 a day, and the supplier takes 5 days t
 
 With no safety stock, Panda runs 200 short 20% of the time and 400 short 10% of the time, an expected 80 units per order (0.2 × 200 + 0.1 × 400). The best choice is 200 units, for a reorder point of 1,000. Going to 400 would cost \$1,000 more a year to hold and save only \$800 of rush shipping. The rule is marginal: add safety stock until the holding cost of the next block exceeds the stockout cost it saves. If a stockout meant a lost sale rather than a \$2 rush charge, the cost of running short would be several times higher and the full 400 units would pay.
 
+<MultipleChoice>
+
+Kodiak Partners uses 12,000 units a year of a part, evenly over 300 working days, and places 10 orders a year. The supplier's lead time is 6 days. Demand during the lead time is 240 units 60% of the time, 300 units 30% of the time, and 360 units 10% of the time. Holding a unit of safety stock costs \$3 a year, and each unit short costs \$5 in rush shipping. What reorder point minimizes Kodiak's expected annual cost of safety stock and stockouts?
+
+- 120 units
+  > This is the best level of safety stock, not the reorder point. The reorder point adds normal demand during the lead time, 40 units a day × 6 days = 240 units.
+- 240 units
+  > With no safety stock, Kodiak expects to run 30 units short per order, which costs \$1,500 a year in rush shipping, far more than the cost of holding safety stock.
+- 300 units
+  > Sixty units of safety stock cost \$480 a year (\$180 to hold and \$300 of expected stockouts). Holding 60 more costs another \$180 and saves the remaining \$300 of stockouts.
+- [o] 360 units
+  > With 120 units of safety stock, Kodiak never runs short, and holding them costs \$360 a year, the lowest total of the three levels.
+
+Daily usage is 12,000 ÷ 300 = 40 units, so normal demand during the 6-day lead time is 240 units.
+
+| Safety stock | Reorder point | Expected shortage per order | Stockout cost | Holding cost | Total |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 240 | 30 units | \$1,500 | \$0 | \$1,500 |
+| 60 | 300 | 6 units | 300 | 180 | 480 |
+| 120 | 360 | 0 units | 0 | 360 | 360 |
+
+With no safety stock, Kodiak runs 60 units short 30% of the time and 120 units short 10% of the time, an expected 30 units per order. Over 10 orders, that is 300 units a year, which cost \$1,500 at \$5 each. Each block of safety stock is worth adding while it saves more in stockouts than it costs to hold, so the reorder point is 360 units.
+
+</MultipleChoice>
+
 ### Just-in-Time {/* #just-in-time */}
 
 **Just-in-time (JIT)** inventory aims to receive goods only as they are needed, so very little is held. It needs reliable suppliers, predictable demand, short lead times, and close information sharing, and it trades lower holding costs for higher ordering costs and more exposure to supply disruptions.
@@ -421,6 +610,32 @@ Panda's main suppliers offer to move to frequent small deliveries. Average inven
 | **Net annual benefit** | **\$132,250** |
 
 JIT pays if the estimates hold, and it releases \$2,100,000 of cash. Its main risk is a supplier failure, which can stop sales entirely; that is why the stockout estimate deserves the closest look.
+
+<MultipleChoice>
+
+Polar Inc. is considering just-in-time deliveries that would cut its average inventory by \$1,500,000. Polar's cost of capital is 8%, and storage, insurance, and shrinkage cost another 6% of average inventory a year. Suppliers would raise prices by 0.4% on Polar's \$20,000,000 of annual purchases, more frequent orders and deliveries would cost \$40,000 a year, and Polar expects \$50,000 a year of added stockout costs. What is the net annual benefit (cost) of the change?
+
+- (\$50,000)
+  > This counts only the 8% cost of the money tied up (\$120,000) and leaves out the \$90,000 of storage, insurance, and shrinkage saved.
+- [o] \$40,000
+  > Savings of \$210,000 (14% of \$1,500,000) exceed the \$170,000 of higher prices, ordering costs, and stockouts by \$40,000.
+- \$90,000
+  > This leaves out the \$50,000 a year of added stockout costs, which are the main risk of running with less inventory.
+- \$120,000
+  > This leaves out the \$80,000 price increase (0.4% × \$20,000,000), which applies to all of Polar's purchases, not just the inventory it no longer holds.
+
+| Item | Annual amount |
+|---|---:|
+| Cost of money tied up, saved (8% × \$1,500,000) | \$120,000 |
+| Storage, insurance, and shrinkage saved (6% × \$1,500,000) | 90,000 |
+| Higher prices (0.4% × \$20,000,000) | (80,000) |
+| More frequent orders and deliveries | (40,000) |
+| Expected cost of added stockouts | (50,000) |
+| Net annual benefit | \$40,000 |
+
+Just-in-time pays if the estimates hold, and it frees \$1,500,000 of cash. The margin is thin, though: stockout costs only \$40,000 higher than expected would erase the benefit, which is why a JIT decision turns on how reliable the suppliers are.
+
+</MultipleChoice>
 
 ---
 
@@ -485,6 +700,32 @@ Every source of short-term money can be reduced to one number, its effective ann
 
 **Commercial paper**, unsecured short-term notes that usually mature in 270 days or less, is often cheaper than bank borrowing, but it is available only to large companies with strong credit ratings, usually backed by a bank line. Panda does not qualify. The rates also differ in quality: factoring buys credit protection and collection services along with the money, and stretching payables carries costs that the rate does not show.
 
+<MultipleChoice>
+
+Kodiak Partners needs funds for one year and has four choices:
+
+| Source | Terms |
+|---|---|
+| Bank loan | 7.5% interest paid at maturity, with a 20% compensating balance; Kodiak keeps no other money at this bank |
+| Discounted bank loan | 8% interest deducted in advance, with no compensating balance |
+| Factoring | A net annual cost, after savings, of \$46,000 on an advance of \$500,000 |
+| Trade credit | Skipping terms of 1/10, net 40 and paying on day 40 |
+
+Using a 365-day year and simple rates, which source has the lowest effective annual cost?
+
+- The bank loan with a compensating balance
+  > Its 7.5% stated rate is the lowest, but Kodiak can use only 80% of what it borrows, so the effective rate is 7.5% ÷ (1 - 0.20) = 9.38%.
+- Factoring the receivables
+  > Factoring costs \$46,000 ÷ \$500,000 = 9.20% a year, more than the discounted loan.
+- Skipping the trade discount
+  > Skipping 1/10, net 40 costs 1 ÷ 99 × 365 ÷ 30 = 12.29% a year, the most expensive of the four.
+- [o] The discounted bank loan
+  > Interest deducted in advance leaves Kodiak 92% of the loan to use, so the effective rate is 8% ÷ (1 - 0.08) = 8.70%, the lowest of the four.
+
+Divide each source's annual cost by the money Kodiak can actually use. The bank loan with a compensating balance costs 9.38%, the discounted loan 8.70%, factoring 9.20%, and skipping the trade discount 12.29%. The lowest stated rate is not the lowest cost: the compensating balance raises the 7.5% loan above the 8% discounted loan.
+
+</MultipleChoice>
+
 ---
 
 ## Integrated Case: Funding Panda's New Product Line {/* #integrated-case-funding-pandas-new-product-line */}
@@ -510,6 +751,32 @@ The JIT cost is the higher prices (\$127,750), added ordering (\$60,000), and ad
 4. **Risk.** JIT's figures are estimates, and a supplier failure could stop sales. JIT costs \$77,750 a year against \$160,000 for the term loan, so its costs could run \$82,250 a year over the estimate before the loan would have been cheaper.
 
 **Recommendation.** Adopt JIT to fund the stove line, since it is the cheapest source and a permanent one. Arrange the term loan as a fallback in case JIT is delayed or suppliers prove unreliable, and keep the bank line for seasonal needs, as the matching strategy intends. Reject stretching and factoring. The cash discount can be judged on its own merits as a credit policy, where it adds a modest \$15,000 a year.
+
+<MultipleChoice>
+
+Grizzly Inc. needs \$1,500,000 of additional working capital, permanently, for a new product line. It is considering four sources:
+
+| Source | Cash provided | Annual cost |
+|---|---:|---:|
+| Draw on its seasonal bank line | \$1,500,000 | \$82,500 |
+| Just-in-time inventory deliveries | 1,600,000 | 96,000 |
+| Five-year term loan | 1,500,000 | 112,500 |
+| Stretch payables to 60 days | 1,500,000 | 225,000 |
+
+Considering both cost per dollar and the matching principle, which source should Grizzly choose?
+
+- Draw on the seasonal bank line
+  > The line is the cheapest per dollar (5.5%), but it is short-term money. Using it for a permanent need is the aggressive strategy: the balance would not be paid down after the season, and Grizzly would face refinancing risk.
+- Take the five-year term loan
+  > The term loan matches the permanent need, but at 7.5% it costs more than just-in-time deliveries, which are also a permanent source.
+- [o] Adopt just-in-time deliveries
+  > At \$96,000 ÷ \$1,600,000 = 6.0%, this is the cheapest permanent source: a lasting cut in inventory meets a lasting need, as the matching principle asks.
+- Stretch payables to 60 days
+  > At 15% per dollar, stretching is the most expensive source, and paying late damages supplier relationships.
+
+The cost per dollar is 5.5% for the bank line, 6.0% for just-in-time deliveries, 7.5% for the term loan, and 15.0% for stretching payables. The matching principle says a permanent need should be financed with a permanent source, which rules out the seasonal line even though it is cheapest. Just-in-time deliveries are the cheapest permanent source; the term loan can stand by in case the supplier arrangements prove less reliable than expected.
+
+</MultipleChoice>
 
 ---
 

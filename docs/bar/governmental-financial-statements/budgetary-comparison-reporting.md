@@ -90,6 +90,23 @@ GASB Statement No. 103, *Financial Reporting Model Improvements*, effective for 
 
 Because the schedule is RSI, it sits after the notes to the basic financial statements and is not covered by the auditor's opinion on those statements. The auditor applies limited procedures to it instead.
 
+<MultipleChoice>
+
+Bear City has adopted GASB Statement No. 103, *Financial Reporting Model Improvements*. A staff accountant's draft of the general fund budgetary comparison places it among the basic financial statements, right after the statement of revenues, expenditures, and changes in fund balances. The draft shows the original budget, the final budget, actual amounts on the budgetary basis, and one variance column, final budget to actual. What change does GASB 103 require?
+
+- Report the actual amounts on the GAAP basis
+  > The actual column stays on the budgetary basis, the same basis as the budget, so that it shows compliance with the budget. Differences from GAAP are reconciled separately.
+- Remove the original budget column
+  > GASB 103 requires both the original and the final budget, so that readers can see how much the budget changed during the year.
+- Keep it among the basic statements and add an original-to-final column
+  > The added column is right, but GASB 103 removed the option to present the comparison as a basic financial statement. It is presented only as RSI.
+- [o] Move it to RSI and add an original-to-final variance column
+  > GASB 103 presents budgetary comparisons only as required supplementary information, with two required variance columns: original to final and final to actual.
+
+GASB 103 changed two of the older GASB 34 rules. The comparison may no longer be a basic financial statement; it is presented only as RSI, after the notes to the basic statements. And the variance columns are no longer optional: the schedule shows the original budget, the final budget, and actual amounts on the budgetary basis, plus the variances from original to final and from final to actual. Significant variances in both columns are explained in the notes to RSI.
+
+</MultipleChoice>
+
 ---
 
 ## Example Budgetary Comparison Schedule {/* #example-budgetary-comparison-schedule */}
@@ -119,6 +136,23 @@ Reading the schedule tells a story. During the year the council raised the sales
 
 For the final-to-actual column, a revenue variance is favorable when actual revenue **exceeds** the budget, and an expenditure variance is favorable when actual spending is **less** than the budget. GASB's own illustrations label the variance columns "over (under)" instead. Either labeling works if it is applied consistently.
 
+<MultipleChoice>
+
+Bear City's original general fund budget appropriated \$5,000,000 for public safety. During the year, the council amended the budget to add \$300,000 for police overtime. Public safety spending on the budgetary basis, which charges encumbrances against appropriations, was \$5,360,000; on the GAAP basis it was \$5,310,000. What amounts should Bear City report for public safety in the original-to-final variance column and the final-to-actual variance column of its budgetary comparison schedule, respectively?
+
+- \$300,000 increase; \$10,000 unfavorable
+  > This compares the final budget with GAAP-basis spending. The actual column is on the budgetary basis, \$5,360,000, so the comparison shows how the budget was used.
+- \$300,000 increase; \$60,000 favorable
+  > The amount is right, but spending more than the appropriation is unfavorable. A favorable expenditure variance means actual spending was below the budget.
+- [o] \$300,000 increase; \$60,000 unfavorable
+  > The amendment raised the appropriation from \$5,000,000 to \$5,300,000, and budgetary-basis spending of \$5,360,000 exceeded it by \$60,000.
+- \$300,000 increase; \$360,000 unfavorable
+  > This compares actual spending with the original budget. The final-to-actual column compares it with the final budget, \$5,300,000, which includes the amendment.
+
+The original-to-final column shows how the budget changed during the year: \$5,300,000 - \$5,000,000 = a \$300,000 increase. The final-to-actual column compares budgetary-basis spending with the final appropriation: \$5,360,000 - \$5,300,000 = \$60,000 over, an unfavorable variance. Overspending an appropriation is the kind of significant variance the notes to RSI must explain, and if public safety is a legal level of budgetary control, it is also a violation of the budget.
+
+</MultipleChoice>
+
 ---
 
 ## Budgetary Basis and GAAP Basis {/* #budgetary-basis-and-gaap-basis */}
@@ -146,6 +180,31 @@ When the two bases differ, the budgetary schedule must be accompanied by a **rec
 | **Net change in fund balance (GAAP basis)** | **\$1,708,000** |
 
 The reconciliation is a schedule, not a set of journal entries. Nothing is posted to the ledger to prepare it.
+
+<MultipleChoice>
+
+Grizzly County's budget treats encumbrances as expenditures when purchase orders are issued, and it charges inventory purchases as expenditures when bought; GAAP statements use the consumption method for inventory. For the year, the general fund's budgetary comparison schedule reports a net change in fund balance of \$500,000. Encumbrances outstanding were \$90,000 at the beginning of the year, charged to the prior year's budget, and the goods arrived this year at those amounts. Encumbrances outstanding at year-end were \$130,000, and inventory increased by \$20,000. What net change in fund balance should the county report on the GAAP basis?
+
+- \$480,000
+  > This reverses both encumbrance adjustments. Year-end encumbrances are budgetary expenditures but not GAAP expenditures, so they are added back, and the goods received against last year's encumbrances are GAAP expenditures this year, so they are subtracted.
+- [o] \$560,000
+  > \$500,000 + \$130,000 of year-end encumbrances - \$90,000 of goods received against last year's encumbrances + \$20,000 inventory increase = \$560,000.
+- \$650,000
+  > This leaves out the beginning encumbrances. Goods ordered last year and received this year are GAAP expenditures this year, though this year's budget never charged them.
+- \$740,000
+  > This adds back the beginning encumbrances along with the year-end ones. They were charged to last year's budget, not this year's, so they reduce the GAAP result.
+
+| Item | Amount |
+|---|---:|
+| Net change in fund balance (budgetary basis) | \$500,000 |
+| Add: encumbrances outstanding at year-end | 130,000 |
+| Less: goods received against beginning encumbrances | (90,000) |
+| Add: increase in inventory (consumption method) | 20,000 |
+| Net change in fund balance (GAAP basis) | \$560,000 |
+
+Under the consumption method, the \$20,000 of inventory bought but not used is not yet a GAAP expenditure, so it is added back. The reconciliation is a schedule presented with the budgetary comparison, not a set of journal entries.
+
+</MultipleChoice>
 
 ---
 
