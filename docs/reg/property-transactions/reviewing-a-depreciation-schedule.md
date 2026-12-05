@@ -552,18 +552,18 @@ A taxpayer elects out of bonus depreciation by class, not asset by asset: Polar'
 
 <MultipleChoice>
 
-On November 4, 2024, Kodiak Corp. signed a written binding contract, with no cancellation clause, to buy a new packaging machine for \$250,000. The machine was delivered and placed in service in April 2026. It is 7-year property and Kodiak's only addition for 2026, and Kodiak made no Section 179 election and no election out of bonus depreciation. The first-year MACRS rate for 7-year property under the half-year convention is 14.29%. What is Kodiak's 2026 depreciation deduction for the machine?
+On November 4, 2024, Kodiak Corp. signed a written binding contract, with no cancellation clause, to buy a new packaging machine for \$250,000. Delivery slipped, and the machine was placed in service in February 2027. It is 7-year property and Kodiak's only addition for 2027, and Kodiak made no Section 179 election and no election out of bonus depreciation. The first-year MACRS rate for 7-year property under the half-year convention is 14.29%. What is Kodiak's 2027 depreciation deduction for the machine?
 
-- [o] \$78,580
-  > The contract date makes the machine property acquired before January 20, 2025, so it gets the 20% rate for 2026: \$50,000 of bonus depreciation, then \$200,000 × 14.29% = \$28,580 of MACRS.
-- \$85,725
-  > This takes the 20% bonus but then applies MACRS to the full \$250,000. Bonus depreciation reduces basis first, so MACRS applies to the remaining \$200,000.
+- [o] \$35,725
+  > The contract date makes the machine property acquired before January 20, 2025, and the old phase-down schedule allows no bonus depreciation for such property placed in service after 2026. Only MACRS applies: \$250,000 × 14.29% = \$35,725.
+- \$78,580
+  > This applies the 20% rate, which covers property acquired before January 20, 2025, and placed in service in 2026. The machine went into service in 2027, after the phase-down ended.
 - \$121,435
-  > This uses the 40% rate, which applied to property acquired before January 20, 2025, and placed in service in 2025. The machine was placed in service in 2026, when the rate is 20%.
+  > This applies the 40% rate, which covered property acquired before January 20, 2025, and placed in service in 2025. The rate follows the year the machine was placed in service, here 2027.
 - \$250,000
-  > This applies the 100% rate based on the 2026 delivery. Property bought under a written binding contract is acquired when the contract is signed, here in 2024.
+  > This applies the 100% rate based on the 2027 delivery. Property bought under a written binding contract is acquired when the contract is signed, here in 2024.
 
-The bonus rate depends on when the property was acquired, and property bought under a written binding contract is acquired on the contract date. A 2024 contract leaves the machine on the old phase-down schedule: 20% for property placed in service in 2026. Bonus depreciation is \$250,000 × 20% = \$50,000, and regular MACRS applies to the remaining \$200,000: \$200,000 × 14.29% = \$28,580, for a total of \$78,580. A schedule that wrote off the full cost at the 100% rate would overstate the deduction by \$171,420.
+The bonus rate depends on when the property was acquired and when it was placed in service. A written binding contract fixes the acquisition date on the day it is signed, so the 2024 contract leaves the machine on the old phase-down schedule: 40% for property placed in service in 2025, 20% in 2026, and nothing after 2026. The permanent 100% rate is only for property acquired after January 19, 2025. Placed in service in 2027, the machine gets no bonus depreciation, and regular MACRS gives \$250,000 × 14.29% = \$35,725. A schedule that wrote off the full cost at the 100% rate would overstate the deduction by \$214,275.
 
 </MultipleChoice>
 
