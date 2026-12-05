@@ -121,10 +121,10 @@ In an audit under AU-C 800, the auditor evaluates whether the special-purpose fi
 
 The auditor's report on special-purpose financial statements follows the usual form of an audit report, adjusted in a few ways:
 
-- The opinion states that the financial statements are presented fairly, in all material respects, **in accordance with the special-purpose framework**, for example "in accordance with the income tax basis of accounting described in Note 1." It never refers to GAAP.
+- The opinion states that the financial statements are presented fairly, in all material respects, **in accordance with the special-purpose framework**, for example "in accordance with the income tax basis of accounting described in Note 1." It does not refer to GAAP, except for regulatory-basis statements intended for general use (discussed below).
 - When management has a choice of frameworks, the description of management's responsibility includes its responsibility for **determining that the framework is acceptable** in the circumstances.
 - For a regulatory or contractual basis, the report describes the **purpose** for which the statements are prepared, or refers to a note that does.
-- The report includes an **emphasis-of-matter paragraph** (usually headed "Basis of Accounting") that states that the statements are prepared in accordance with the special-purpose framework, refers to the note that describes it, and states that the framework is a basis of accounting other than GAAP.
+- The report includes an **emphasis-of-matter paragraph** (usually headed "Basis of Accounting") that states that the statements are prepared in accordance with the special-purpose framework, refers to the note that describes it, and states that the framework is a basis of accounting other than GAAP. Regulatory-basis statements intended for general use are the exception, discussed below.
 
 **Example:** Honey Entertainment prepares its statements on the income tax basis. They are titled "Statement of Assets, Liabilities, and Equity (Income Tax Basis)" and "Statement of Revenues and Expenses (Income Tax Basis)." The opinion says the statements "present fairly, in all material respects, the assets, liabilities, and equity of Honey Entertainment as of December 31, 20X5, and its revenues and expenses for the year then ended in accordance with the income tax basis of accounting described in Note 1." A Basis of Accounting paragraph follows, noting that the income tax basis is a basis other than GAAP.
 
@@ -141,7 +141,7 @@ Polar Inc.'s loan agreement with First National Bank requires annual financial s
 - A separate opinion on whether the statements conform to GAAP
   > A GAAP opinion is added only when regulatory-basis statements are intended for general use. Contractual-basis statements do not get one.
 
-All reports on special-purpose financial statements express the opinion in terms of the framework and include an emphasis-of-matter paragraph that refers to the note describing the framework and states that it is not GAAP. Reports on regulatory-basis and contractual-basis statements add two things: a description of the purpose for which the statements are prepared (or a reference to a note that gives it) and, unless regulatory-basis statements are intended for general use, an alert restricting the report's use. With the alert set aside, the description of purpose is the difference.
+Reports on tax-basis and contractual-basis statements both express the opinion in terms of the framework and include an emphasis-of-matter paragraph that refers to the note describing the framework and states that it is not GAAP. Reports on regulatory-basis and contractual-basis statements add two things: a description of the purpose for which the statements are prepared (or a reference to a note that gives it) and, unless regulatory-basis statements are intended for general use, an alert restricting the report's use. With the alert set aside, the description of purpose is the difference.
 
 </MultipleChoice>
 
@@ -172,7 +172,7 @@ Kodiak Partners, a nonissuer, prepares its financial statements on the income ta
 - An alert restricting the report's use to Kodiak's partners and its bank
   > A restricted-use alert is required for contractual-basis statements and for regulatory-basis statements not intended for general use. Tax-basis statements may be used generally.
 - [o] An emphasis-of-matter paragraph stating that the basis is not GAAP
-  > Every report on special-purpose financial statements includes an emphasis-of-matter paragraph, usually headed Basis of Accounting, that refers to Note 1 and states that the basis is a basis of accounting other than GAAP.
+  > A report on tax-basis financial statements includes an emphasis-of-matter paragraph, usually headed Basis of Accounting, that refers to Note 1 and states that the basis is a basis of accounting other than GAAP.
 - A paragraph quantifying how the tax-basis amounts differ from GAAP amounts
   > The statements must describe how the basis differs from GAAP, but the effects of the differences need not be quantified, and the report does not quantify them either.
 
@@ -182,7 +182,7 @@ Under AU-C 800, the auditor's report on tax-basis financial statements expresses
 
 ### Regulatory-Basis Statements Intended for General Use {/* #regulatory-basis-statements-intended-for-general-use */}
 
-Sometimes statements prepared on a regulatory basis are meant for general use, for example when they are filed publicly and distributed beyond the regulator. Then the alert is not appropriate, and the auditor reports differently: the report includes an opinion on whether the statements are presented fairly **in accordance with GAAP** (which will usually be an adverse opinion, because the regulatory basis differs from GAAP), together with a separate opinion on whether they are presented in accordance with the **regulatory basis**.
+Sometimes statements prepared on a regulatory basis are meant for general use, for example when they are filed publicly and distributed beyond the regulator. Then the alert is not appropriate, and the auditor reports differently: the report includes an opinion on whether the statements are presented fairly **in accordance with GAAP** (which will usually be an adverse opinion, because the regulatory basis differs from GAAP), together with a separate opinion on whether they are presented in accordance with the **regulatory basis**. The report also leaves out the Basis of Accounting emphasis-of-matter paragraph, because the paragraph explaining the GAAP opinion already describes the regulatory basis and how it differs from GAAP.
 
 **Example:** Grizzly Mutual Insurance prepares statutory-basis statements solely for filing with its state insurance department. The auditor's report gives an opinion on the statutory basis, includes a Basis of Accounting paragraph, and restricts use to the insurance department and the company's board and management. If Grizzly Mutual instead distributed the same statements to the public as its general-purpose statements, the auditor would give an adverse opinion on GAAP and a separate opinion on the statutory basis.
 
@@ -211,7 +211,7 @@ Regulatory-basis statements prepared only for filing with the regulator get an o
 |---|---|---|
 | **Opinion refers to** | Accounting principles generally accepted in the United States of America | The specific framework, for example the cash basis described in Note 1 |
 | **Statement titles** | Balance sheet, income statement, and so on | Titles that identify the basis |
-| **Basis of accounting paragraph** | Not included | Required emphasis-of-matter paragraph |
+| **Basis of accounting paragraph** | Not included | Required emphasis-of-matter paragraph (except regulatory-basis statements for general use) |
 | **Description of differences from GAAP** | Not applicable | Required in the summary of significant accounting policies (not quantified) |
 | **Restriction on use** | None | Required for contractual and regulatory bases (unless regulatory-basis statements are for general use) |
 
@@ -224,7 +224,7 @@ Regulatory-basis statements prepared only for filing with the regulator get an o
 | **Frameworks** | Cash, tax, regulatory, contractual, and other basis; all but the contractual basis were once called OCBOA |
 | **Acceptance** | Understand the purpose, users, and why management considers the framework acceptable |
 | **Fair presentation** | Suitable titles, an adequate description of the framework and how it differs from GAAP, and informative disclosures for GAAP-like items |
-| **Opinion** | In accordance with the special-purpose framework, never GAAP |
-| **Basis of Accounting paragraph** | Required emphasis-of-matter paragraph in every special-purpose framework report |
+| **Opinion** | In accordance with the special-purpose framework; on GAAP as well only for regulatory-basis statements intended for general use |
+| **Basis of Accounting paragraph** | Required emphasis-of-matter paragraph, except for regulatory-basis statements intended for general use |
 | **Restricted-use alert** | Contractual basis and regulatory basis (unless intended for general use) |
-| **General-use regulatory statements** | Opinion on GAAP (usually adverse) plus an opinion on the regulatory basis |
+| **General-use regulatory statements** | Opinion on GAAP (usually adverse) plus an opinion on the regulatory basis; no Basis of Accounting paragraph and no alert |
