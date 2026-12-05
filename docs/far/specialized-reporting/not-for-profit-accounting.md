@@ -214,7 +214,7 @@ By contrast, fifteen volunteers who spend 200 hours sorting donations at Bruin C
 
 <MultipleChoice>
 
-Bear Haven, a not-for-profit animal shelter, relies on volunteers. Which of the following donated services should Bear Haven recognize as contribution revenue?
+Bear Haven, a nongovernmental, not-for-profit animal shelter, relies on volunteers. Which of the following donated services should Bear Haven recognize as contribution revenue?
 
 - Local high school students who walk and feed the animals on weekends
   > This work needs no specialized skills and creates no nonfinancial asset, so it is not recognized, however valuable it is to the shelter.
