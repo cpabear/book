@@ -98,6 +98,33 @@ Because each adjustment touches both statements, a missing adjusting entry misst
 
 When you work an adjustment problem, start by asking whether cash or performance came first. If performance came first, you are accruing a receivable or a payable. If cash came first, you are reducing an unearned revenue liability or a prepaid asset.
 
+The direction of a deferral adjustment also depends on how the cash was first recorded. Some companies post a prepayment straight to expense, or a customer's advance straight to revenue, and adjust at year-end. The adjustment then runs the other way: it moves the part not yet used or earned back to the balance sheet. Had Bear Co. debited the \$24,000 to insurance expense on July 1, its December 31 entry would debit prepaid insurance and credit insurance expense for \$12,000. The adjusted balances are the same either way, but a missed adjustment now has the opposite effect: prepaid insurance is understated by \$12,000, and pretax income is understated by \$12,000.
+
+<MultipleChoice>
+
+On November 1, Year 1, Polar Co. collected \$18,000 in advance for six months of maintenance services, which it performs evenly from November 1, Year 1, through April 30, Year 2. Polar credited the full \$18,000 to service revenue and made no adjusting entry for the advance at December 31, Year 1. Ignore income taxes. What is the effect of the omission on Polar's total liabilities at December 31, Year 1, and on its Year 1 net income, respectively?
+
+- No effect; overstated
+  > This sees that revenue is too high but misses the other side of the entry. The \$12,000 for services not yet performed is an obligation to the customer, so it belongs in unearned revenue, a liability.
+- Overstated; understated
+  > This is the effect of a missed adjustment under the usual recording, a credit to unearned revenue. Polar credited revenue instead, so its missed adjustment runs the other way.
+- Understated; no effect
+  > This misses where the credit went. The \$12,000 that should be a liability was recorded as revenue, so net income is overstated by the same amount that liabilities are understated.
+- [o] Understated; overstated
+  > Polar has earned two of the six months (\$6,000), so \$12,000 of the revenue it recorded is still unearned. Without the adjustment, liabilities are \$12,000 too low and net income \$12,000 too high.
+
+Because Polar credited revenue when it collected the cash, the year-end adjustment moves the unearned part back to a liability: \$18,000 × 4/6 = \$12,000.
+
+```journal
+Dec 31, Year 1
+Dr. Service revenue[r] 12,000
+    Cr. Unearned revenue[l] 12,000
+```
+
+Omitting it overstates Year 1 revenue and net income by \$12,000 and understates liabilities by the same amount. If the error is never corrected, it reverses in Year 2, when Polar earns the \$12,000 without recording it as revenue.
+
+</MultipleChoice>
+
 ## Correcting Entries Are Different {/* #correcting-entries-are-different */}
 
 An adjusting entry updates timing. A **correcting entry** fixes an error, such as a payment posted to the wrong account. Correcting entries may involve cash and may touch two balance sheet accounts or two income statement accounts; adjusting entries do not. Errors discovered after the statements are issued are corrected under the error correction rules covered in the accounting changes chapter.

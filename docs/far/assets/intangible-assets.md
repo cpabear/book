@@ -103,9 +103,26 @@ Dr. Impairment loss[lo]               35,000
 
 The \$45,000 becomes the new cost basis and is amortized over the remaining useful life. Under U.S. GAAP, impairment losses on intangibles held for use are **never reversed**.
 
+<MultipleChoice>
+
+On January 1, Year 1, Grizzly Inc. bought a patent for \$180,000. The patent had 15 years of legal life remaining, and Grizzly expected it to provide benefits for 10 years. Grizzly amortizes the patent on a straight-line basis with no residual value. At December 31, Year 3, a competitor's new product led Grizzly to test the patent for recoverability. It estimated undiscounted future cash flows from the patent of \$130,000 and a fair value of \$110,000. What amount, if any, should Grizzly report as an impairment loss on the patent in its Year 3 income statement?
+
+- [o] \$0
+  > After three years of amortization at \$18,000, the carrying amount is \$126,000. The undiscounted cash flows of \$130,000 exceed it, so the patent passes the recoverability test, and no loss is recognized.
+- \$16,000
+  > This writes the patent down to fair value (\$126,000 - \$110,000) without first applying the recoverability test. A loss is recognized only when the undiscounted cash flows are less than the carrying amount.
+- \$34,000
+  > This tests the carrying amount before Year 3 amortization (\$144,000), which the cash flows do not recover. The test applies to the carrying amount at December 31, Year 3, after the year's amortization.
+- \$70,000
+  > This compares fair value with the patent's original cost. The recoverability test and any loss use the carrying amount, cost less accumulated amortization.
+
+The patent is amortized over the shorter of its useful and legal lives, 10 years, at \$18,000 a year, so its carrying amount at December 31, Year 3, is \$126,000. Because the undiscounted future cash flows (\$130,000) exceed that amount, the carrying amount is recoverable, and Grizzly recognizes no impairment loss, even though fair value is lower. Grizzly continues to amortize the \$126,000 over the remaining 7 years.
+
+</MultipleChoice>
+
 ## Indefinite-Lived Intangibles and Goodwill {/* #indefinite-lived-intangibles-and-goodwill */}
 
-An intangible has an **indefinite** life when no legal, regulatory, contractual, competitive, or economic factor limits the period over which it will generate cash flows. Examples include a trademark the entity intends and is able to renew indefinitely and a broadcast license that can be renewed at little cost. Indefinite-lived intangibles are **not amortized**. Instead, they are tested for impairment **at least annually**, and more often if a triggering event occurs, by comparing carrying amount with fair value (after an optional qualitative assessment). Each period the entity also reassesses whether the life is still indefinite; if it has become finite, amortization begins.
+An intangible has an **indefinite** life when no legal, regulatory, contractual, competitive, or economic factor limits the period over which it will generate cash flows. Examples include a trademark the entity intends and is able to renew indefinitely and a broadcast license that can be renewed at little cost. Indefinite-lived intangibles are **not amortized**. Instead, they are tested for impairment **at least annually**, and more often if a triggering event occurs, by comparing carrying amount with fair value (after an optional qualitative assessment). Each period the entity also reassesses whether the life is still indefinite; if it has become finite, the entity tests the asset for impairment and then amortizes it over its remaining useful life. An impairment loss alone does not make the life finite: an impaired trademark is written down to fair value and keeps being tested, not amortized, unless something now limits its life.
 
 **Goodwill** arises only in a **business combination**, when the price paid exceeds the fair value of the identifiable net assets acquired:
 
@@ -116,6 +133,23 @@ $$
 If Panda Industries pays \$2,000,000 for a business whose identifiable assets have a fair value of \$2,800,000 and whose liabilities have a fair value of \$1,200,000, the identifiable net assets are \$1,600,000 and goodwill is \$400,000.
 
 Goodwill is not amortized by public companies. It is tested for impairment at the reporting unit level at least annually, and any loss is limited to the goodwill balance and never reversed. Private companies may elect to amortize goodwill on a straight-line basis over 10 years or less. The details of goodwill and indefinite-lived intangible impairment testing are BAR topics; see [Indefinite-Lived Intangible Assets](../../bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets.md).
+
+<MultipleChoice>
+
+Bear Co., a public business entity, reported each of the following assets at December 31, Year 1, without amortizing it. Which of them should Bear begin to amortize in Year 2?
+
+- Goodwill recognized when Bear acquired a business in Year 1
+  > A public business entity does not amortize goodwill. It tests goodwill for impairment at least annually; only private companies may elect to amortize it.
+- A broadcast license it can renew at little cost and intends to renew indefinitely
+  > No legal, regulatory, or economic factor limits the period over which the license will produce cash flows, so it remains indefinite-lived and is not amortized.
+- A trademark whose fair value fell below its carrying amount during Year 2
+  > A decline in fair value calls for an impairment loss, which writes the trademark down to fair value. It does not by itself limit the trademark's life, so the trademark is still not amortized.
+- [o] A trademark that a new competitor now limits to five more years of cash flows
+  > The annual reassessment shows that competition now limits the trademark's life, so it is finite-lived. Bear tests it for impairment and then amortizes it over the five years that remain.
+
+Indefinite-lived intangibles are not amortized, but each period the entity reassesses whether the life is still indefinite. Once a legal, regulatory, contractual, competitive, or economic factor limits the life, the asset is finite-lived: it is tested for impairment and then amortized prospectively over its remaining useful life.
+
+</MultipleChoice>
 
 ## Purchased Software {/* #purchased-software */}
 
@@ -133,6 +167,23 @@ Over a five-year useful life, annual amortization is \$15,000 (\$75,000 ÷ 5).
 
 Software a company **develops** itself, whether for internal use or for sale to customers, follows separate capitalization rules (ASC 350-40 and ASC 985-20) that are tested in BAR; see [Internally Developed Software](../../bar/technical-accounting-assets-and-revenue/internally-developed-software.md).
 
+<MultipleChoice>
+
+On March 1, Year 2, Polar Co. bought a perpetual license for accounting software to use in its own business for \$90,000. It paid an outside consultant \$30,000 to install and configure the software and \$6,000 to test it, spent \$8,000 training employees, and spent \$4,000 converting data from its old system. The software was ready for its intended use on July 1, Year 2. Polar amortizes software on a straight-line basis over five years with no residual value. What amount should Polar report as the carrying amount of the software in its December 31, Year 2, balance sheet?
+
+- \$100,800
+  > This takes a full year of amortization (\$25,200). Amortization begins when the software is ready for its intended use, July 1, so Year 2 has six months.
+- \$105,000
+  > This starts amortization on March 1, when Polar bought the license. Amortization begins when the software is ready for use, so the four months of installation and testing are not included.
+- [o] \$113,400
+  > Polar capitalizes \$126,000 (\$90,000 + \$30,000 + \$6,000) and amortizes it for six months: \$126,000 ÷ 5 × 6/12 = \$12,600.
+- \$124,200
+  > This capitalizes the training and data conversion, for a cost of \$138,000 less \$13,800 of amortization. Training and data conversion are expensed as incurred, because they prepare Polar's people and records, not the software.
+
+The cost of purchased internal-use software is the license price plus the external costs of getting the software ready for use: \$90,000 + \$30,000 + \$6,000 = \$126,000. The \$8,000 of training and \$4,000 of data conversion are expensed. Amortization of \$25,200 a year starts July 1, so Year 2 bears \$12,600, and the carrying amount is \$113,400.
+
+</MultipleChoice>
+
 ## Cloud Computing Arrangements {/* #cloud-computing-arrangements */}
 
 Many companies no longer install software at all. They pay a vendor a subscription to use software hosted on the vendor's servers. The first question in a **cloud computing arrangement (CCA)** is whether the company has bought a software license or a service:
@@ -148,7 +199,7 @@ Even in a service contract, the customer often pays significant **implementation
 | **Application development stage** (configuration, integration, testing) | **Capitalize** |
 | **Post-implementation and operation stage** (training, maintenance) | Expense |
 
-Capitalized implementation costs are **not** an intangible asset. They are presented in the same balance sheet line as prepaid hosting fees, amortized on a straight-line basis over the term of the hosting arrangement (including renewals the customer is reasonably certain to exercise), and the amortization is presented in the same income statement line as the hosting fees. They are tested for impairment under the same long-lived asset model as purchased software.
+Capitalized implementation costs are **not** an intangible asset. They are presented in the same balance sheet line as prepaid hosting fees, amortized on a straight-line basis over the term of the hosting arrangement (including renewals the customer is reasonably certain to exercise), and the amortization is presented in the same income statement line as the hosting fees. Amortization begins when the hosted software, or a module of it, is ready for its intended use and runs to the end of that term. They are tested for impairment under the same long-lived asset model as purchased software.
 
 Kodiak Partners signs a three-year hosting arrangement that is a service contract. It spends \$6,000 evaluating vendors, \$36,000 configuring and testing the hosted software, and \$4,000 training staff. Kodiak expenses the \$10,000 of evaluation and training costs and capitalizes \$36,000:
 
@@ -197,6 +248,23 @@ A cloud computing arrangement that is a service contract has no software asset, 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+On January 1, Year 2, Bear Co. signed a three-year hosting arrangement for a vendor's software that is a service contract. Bear may renew the arrangement for two more years and, because of its large investment in implementation, is reasonably certain to do so. Bear capitalized \$90,000 of implementation costs, and the hosted software was ready for its intended use on July 1, Year 2. What amount should Bear report as capitalized implementation costs in its December 31, Year 2, balance sheet?
+
+- \$60,000
+  > This takes a full year of amortization over the three-year noncancelable term (\$30,000). Amortization starts when the software is ready for use, and the term includes the renewal Bear is reasonably certain to exercise.
+- \$72,000
+  > This leaves out the renewal and amortizes over the 30 months from July 1, Year 2, to the end of the noncancelable term (\$18,000 for six months). The term includes renewals that Bear is reasonably certain to exercise.
+- [o] \$80,000
+  > With the renewal, the term runs through December 31, Year 6, so 54 months remain on July 1, Year 2. Six months of amortization is \$10,000 (\$90,000 × 6/54).
+- \$81,000
+  > This amortizes over five full years from July 1, Year 2 (\$9,000 for six months). The arrangement ends December 31, Year 6, so only 54 months remain when the software is ready for use.
+
+Capitalized implementation costs of a hosting arrangement that is a service contract are amortized on a straight-line basis over the term of the arrangement, including renewals the customer is reasonably certain to exercise, starting when the software is ready for its intended use. Bear's term ends December 31, Year 6, and amortization starts July 1, Year 2, so 54 months remain: \$90,000 × 6/54 = \$10,000, leaving \$80,000, presented with prepaid hosting fees.
+
+</MultipleChoice>
+
 ## Franchises {/* #franchises */}
 
 When a franchisee pays an initial franchise fee, it records an **intangible asset** at the **present value** of the payments and amortizes it over the period of expected benefit, usually the franchise term.
@@ -215,6 +283,30 @@ Dr. Discount on note payable[cl]       6,879
 ```
 
 Over a 20-year franchise term, annual amortization is \$2,156 (\$43,121 ÷ 20). The \$6,879 discount is recognized as interest expense over the four years of the note.
+
+<MultipleChoice>
+
+On January 1, Year 1, Kodiak Corp. bought a 10-year franchise for an initial fee of \$60,000. It paid \$20,000 at signing and signed a non-interest-bearing note for the rest, payable in four annual installments of \$10,000 beginning December 31, Year 1. The appropriate interest rate is 8%. Kodiak also pays the franchisor a continuing fee of 3% of sales, which came to \$15,000 for Year 1. Present value factors at 8% for four periods are:
+
+| Factor | Value |
+|---|---:|
+| Present value of an ordinary annuity of \$1 | 3.312127 |
+| Present value of an annuity due of \$1 | 3.577097 |
+
+Kodiak amortizes the franchise on a straight-line basis over its term. What amount should Kodiak report for the franchise, net of accumulated amortization, in its December 31, Year 1, balance sheet?
+
+- \$29,809
+  > This records only the present value of the note (\$33,121) and amortizes it. The \$20,000 paid at signing is part of the franchise's cost too.
+- [o] \$47,809
+  > The franchise costs \$53,121 (\$20,000 + \$10,000 × 3.312127), and a year of amortization over 10 years (\$5,312) leaves \$47,809.
+- \$50,194
+  > This uses the annuity due factor. The first installment is due at the end of the first year, December 31, Year 1, so the installments are an ordinary annuity.
+- \$54,000
+  > This records the franchise at the \$60,000 total of the payments. A non-interest-bearing note is recorded at its present value; the \$6,879 difference is interest, recognized over the four years of the note.
+
+The initial franchise fee is capitalized at the present value of the payments: \$20,000 + \$10,000 × 3.312127 = \$53,121. Amortization over the 10-year term is \$5,312 a year, so the net franchise is \$47,809 at the end of Year 1. The continuing fee is an expense as sales occur, and the note's discount becomes interest expense, not part of the franchise's amortization.
+
+</MultipleChoice>
 
 ## Costs That Are Always Expensed {/* #costs-that-are-always-expensed */}
 

@@ -33,6 +33,36 @@ A **contra-asset** account has a credit balance, the opposite of an asset, and r
 
 A **contra-liability** account is less common. It has a debit balance and reduces the carrying amount of a related liability. The usual example is **Discount on Bonds Payable**, which arises when a company issues bonds for less than their face value. A discount on a note payable works the same way. A **Premium on Bonds Payable**, which arises when bonds are issued for more than their face value, is not a contra account: it has a credit balance and adds to the liability, so it is sometimes called an adjunct account.
 
+<MultipleChoice>
+
+Bear Co.'s adjusted trial balance at December 31, Year 2, includes the following accounts, each with its normal balance:
+
+| Account | Balance |
+|---|---:|
+| Accounts payable | \$45,000 |
+| Unearned revenue | 9,000 |
+| Bonds payable | 200,000 |
+| Premium on bonds payable | 6,000 |
+| Note payable | 50,000 |
+| Discount on note payable | 4,000 |
+| Allowance for credit losses | 3,000 |
+| Treasury stock | 15,000 |
+
+What amount should Bear report as total liabilities in its December 31, Year 2, balance sheet?
+
+- \$294,000
+  > This subtracts the premium as if it were a contra account. A premium has a credit balance and adds to the bonds' carrying amount, so the bonds are carried at \$206,000.
+- \$297,000
+  > This leaves out unearned revenue, perhaps because of its name. Cash received before it is earned is an obligation to the customer, so it is a liability until Bear performs.
+- [o] \$306,000
+  > Accounts payable (\$45,000), unearned revenue (\$9,000), the bonds at \$206,000 including the premium, and the note at \$46,000 net of its discount.
+- \$314,000
+  > This adds the discount on the note payable as if it were a liability. The discount is a contra-liability with a debit balance, so it reduces the note to \$46,000.
+
+Liabilities and adjunct accounts have credit balances; contra-liabilities have debit balances and reduce them: \$45,000 + \$9,000 + (\$200,000 + \$6,000) + (\$50,000 - \$4,000) = \$306,000. The allowance for credit losses also has a credit balance, but it is a contra-asset that reduces receivables, and treasury stock is a contra-equity account.
+
+</MultipleChoice>
+
 ### Equity {/* #equity */}
 
 **Equity** is the owners' residual claim on the company's assets after deducting its liabilities, often called the company's book value. In a corporation, **Common Stock** records the par (or stated) value of shares issued, **Additional Paid-in Capital** records amounts received above par, and **Retained Earnings** holds the cumulative net income kept in the business rather than paid out as dividends.
@@ -56,6 +86,23 @@ An **expense** is a cost of carrying out those central operations. Examples incl
 ### Gains and Losses {/* #gains-and-losses */}
 
 **Gains** and **losses** are increases and decreases in equity from peripheral or incidental transactions, events outside the company's primary business. The classic example is selling a used asset. If a company sells a delivery van with a book value of \$6,000 for \$8,000, it records a \$2,000 gain. If it sells the same van for \$5,000, it records a \$1,000 loss. Other examples include amounts received or paid to settle a lawsuit and impairment losses (write-downs of assets whose carrying amounts are no longer recoverable).
+
+<MultipleChoice>
+
+Grizzly Inc. buys, sells, and repairs used trucks. Which of the following should Grizzly report as a gain rather than as revenue?
+
+- [o] Selling its own tow truck for more than its book value
+  > Grizzly used the tow truck to move vehicles around its lot; it was equipment, not inventory. Selling it is peripheral to Grizzly's business, so the excess over book value is a gain, reported net.
+- Selling a truck from its sales lot for more than its cost
+  > Selling trucks is Grizzly's central business. The sale is revenue at the full selling price, and the truck's cost goes to cost of goods sold.
+- Charging customers for repairs to their trucks
+  > Repairs are one of Grizzly's ongoing major operations, so the fees are service revenue.
+- Charging customers to deliver purchased trucks to them
+  > Delivering the trucks it sells is part of Grizzly's central operations, so the charges are revenue.
+
+The same kind of item can produce revenue or a gain. What decides it is whether the transaction is part of the entity's ongoing major or central operations (revenue, reported gross, with the related cost shown separately) or peripheral to them (a gain or loss, reported net). A truck on the sales lot is inventory; the tow truck is equipment.
+
+</MultipleChoice>
 
 ---
 

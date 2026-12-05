@@ -12,6 +12,35 @@ Inventory includes goods held for sale in the ordinary course of business, goods
 
 The cost of inventory includes the purchase price and the costs of bringing the goods to a saleable condition and location, such as freight-in and, for a manufacturer, direct labor and allocated overhead. Purchase discounts reduce cost. Selling costs, freight-out, and abnormal amounts of waste or idle capacity are expensed as incurred rather than added to inventory.
 
+A manufacturer allocates fixed production overhead to units on the basis of the plant's **normal capacity**. When production is abnormally low, because of a strike or a long shutdown, the fixed overhead per unit is not increased: the overhead left unallocated is expensed in the period. When production is abnormally high, the rate per unit is lowered so that inventory is not carried above actual cost.
+
+<MultipleChoice>
+
+Panda Industries normally produces 10,000 units a year, but a two-month strike cut its Year 2 production to 8,000 units. It had no beginning inventory and sold 6,000 of the units in Year 2. Its Year 2 costs were:
+
+| Cost | Amount |
+|---|---:|
+| Direct materials used, including \$12,000 of materials wasted when a machine malfunctioned, an abnormal loss | \$252,000 |
+| Direct labor | 160,000 |
+| Variable manufacturing overhead | 80,000 |
+| Fixed manufacturing overhead | 200,000 |
+| Selling and administrative expenses | 90,000 |
+
+What amount should Panda report as inventory in its December 31, Year 2, balance sheet?
+
+- \$120,000
+  > This leaves out fixed manufacturing overhead, as variable costing would. GAAP requires absorption costing, so fixed production overhead is part of inventory cost, allocated at normal capacity.
+- [o] \$160,000
+  > Each unit costs \$80: \$60 of materials, labor, and variable overhead (\$480,000 ÷ 8,000) plus \$20 of fixed overhead (\$200,000 ÷ 10,000 units of normal capacity). The 2,000 units on hand cost \$160,000.
+- \$163,000
+  > This includes the \$12,000 of wasted materials in the cost of the units. Abnormal spoilage is expensed in the period, not carried in inventory.
+- \$170,000
+  > This spreads all \$200,000 of fixed overhead over the 8,000 units produced (\$25 a unit). When production is abnormally low, fixed overhead is allocated at normal capacity, and the \$40,000 not allocated is expensed.
+
+The fixed overhead rate is \$200,000 ÷ 10,000 = \$20 a unit, so \$160,000 is allocated to the 8,000 units produced and \$40,000 is expensed. The abnormal spoilage (\$12,000) and the selling and administrative expenses are expensed too. Unit cost is (\$240,000 + \$160,000 + \$80,000 + \$160,000) ÷ 8,000 = \$80, and the 2,000 units on hand are reported at \$160,000.
+
+</MultipleChoice>
+
 ## Ownership of Goods {/* #ownership-of-goods */}
 
 The first step in many inventory problems is deciding who owns the goods at year-end, because goods belong in the inventory of whoever holds title, wherever the goods happen to be.
@@ -85,6 +114,32 @@ Goods available for sale are 300 units costing \$3,600. Bear sells 220 units, so
 
 FIFO leaves the newest costs in ending inventory, and LIFO leaves the oldest. So when prices are rising, FIFO produces the highest ending inventory and the highest net income, LIFO produces the lowest of both, and weighted average falls in between. A simple memory aid: when prices rise, LIFO means lowest. The exam often asks which method gives the highest income or the highest ending inventory rather than for every journal entry.
 
+<MultipleChoice>
+
+Bear Co. uses a perpetual inventory system and the moving-average method. Its records for January, Year 2, show:
+
+| Date | Transaction | Units | Unit cost |
+|---|---|---:|---:|
+| Jan. 1 | Beginning inventory | 200 | \$10 |
+| Jan. 10 | Purchase | 300 | 12 |
+| Jan. 15 | Sale | 400 | |
+| Jan. 20 | Purchase | 300 | 14 |
+
+What amount should Bear report as inventory at January 31, Year 2?
+
+- \$4,800
+  > This prices the 400 units at a simple average of the three unit costs (\$12). An average weights each cost by its units, and a moving average is recomputed after each purchase.
+- \$4,900
+  > This is the periodic weighted average: \$9,800 of goods available ÷ 800 units = \$12.25 a unit. Under the moving-average method, the January 15 sale is costed at the average on that date, before the January 20 purchase.
+- \$5,200
+  > This is perpetual LIFO: the sale takes the 300 units at \$12 and 100 at \$10, leaving 100 at \$10 plus the 300 bought at \$14. Bear uses the moving-average method.
+- [o] \$5,320
+  > After the January 10 purchase, 500 units cost \$5,600 (\$11.20 a unit). The sale removes 400 at \$11.20, leaving 100 units at \$1,120, and the January 20 purchase adds \$4,200.
+
+A moving average is recomputed after each purchase, and each sale is costed at the average on the date of the sale. On January 15, the average is \$5,600 ÷ 500 = \$11.20, so cost of goods sold is \$4,480. The 100 units left (\$1,120) plus the 300 units bought January 20 (\$4,200) give ending inventory of \$5,320, or \$13.30 a unit.
+
+</MultipleChoice>
+
 ### LIFO Layers and Dollar-Value LIFO {/* #lifo-layers-and-dollar-value-lifo */}
 
 Under LIFO, each year in which a company buys more than it sells adds a new **layer** to inventory, priced at that year's costs, on top of the older layers. If the company later sells more than it buys, it dips into the old layers, a **LIFO liquidation**. When prices have been rising, those old, low costs flow into cost of goods sold and inflate income. A company that uses LIFO on its federal income tax return must also use it in its financial statements (the **LIFO conformity rule**), and LIFO companies commonly disclose the **LIFO reserve**, the difference between inventory at FIFO (or current cost) and at LIFO.
@@ -96,6 +151,30 @@ Tracking layers unit by unit is impractical for a company with thousands of prod
 3. Price each layer at the index for the year it was added: (\$100,000 × 1.00) + (\$20,000 × 1.10) = \$122,000.
 
 Ending inventory under dollar-value LIFO is \$122,000. In a later year when inventory at base-year prices falls, no layer is added, and the decrease comes out of the most recent layer first, then older ones.
+
+<MultipleChoice>
+
+Grizzly Inc. adopted dollar-value LIFO on January 1, Year 1, when its inventory was \$200,000 (a base-year price index of 1.00). Its inventory at year-end prices and its price indexes were:
+
+| Date | Inventory at year-end prices | Price index |
+|---|---:|---:|
+| December 31, Year 1 | \$231,000 | 1.05 |
+| December 31, Year 2 | 225,500 | 1.10 |
+
+What amount should Grizzly report as inventory in its December 31, Year 2, balance sheet?
+
+- [o] \$205,250
+  > At base-year prices, inventory fell from \$220,000 to \$205,000, so \$15,000 of the Year 1 layer is gone. Left are the \$200,000 base layer and \$5,000 of the Year 1 layer at 1.05 (\$5,250).
+- \$205,500
+  > This prices the remaining \$5,000 layer at the Year 2 index of 1.10. Each layer keeps the index of the year it was added, and this one came from Year 1.
+- \$221,000
+  > This is the Year 1 balance. Inventory at base-year prices fell in Year 2, so no layer was added, and the decrease comes out of the Year 1 layer.
+- \$225,500
+  > This is inventory at current year-end prices. Dollar-value LIFO restates inventory to base-year prices to measure the change in quantity, then prices each layer at its own year's index.
+
+Convert each year-end inventory to base-year prices: \$231,000 ÷ 1.05 = \$220,000 for Year 1 (a \$20,000 layer, priced at \$21,000), and \$225,500 ÷ 1.10 = \$205,000 for Year 2. The \$15,000 decrease comes out of the most recent layer, leaving \$5,000 of it: \$200,000 + \$5,000 × 1.05 = \$205,250.
+
+</MultipleChoice>
 
 ## Subsequent Measurement {/* #subsequent-measurement */}
 
@@ -165,6 +244,30 @@ Inventory measured using LIFO or the retail inventory method is carried at the *
 Then compare market with cost and report the lower amount.
 
 Grizzly Inc. uses LIFO. One item has a cost of \$100, a replacement cost of \$70, an expected selling price of \$110, costs to sell of \$20, and a normal profit margin of \$15. The ceiling is \$90 (\$110 - \$20) and the floor is \$75 (\$90 - \$15). Replacement cost of \$70 is below the floor, so market is \$75. Because market is below cost, the item is written down by \$25 to \$75.
+
+<MultipleChoice>
+
+Kodiak Partners uses LIFO and applies the lower of cost or market to each item separately. At December 31, Year 2, its inventory included:
+
+| Item | Units | Unit cost | Replacement cost | Selling price | Costs to sell | Normal profit |
+|---|---:|---:|---:|---:|---:|---:|
+| Lanterns | 1,000 | \$60 | \$58 | \$64 | \$8 | \$10 |
+| Stoves | 500 | 40 | 30 | 50 | 5 | 9 |
+
+All amounts except units are per unit. What amount should Kodiak report as inventory in its December 31, Year 2, balance sheet?
+
+- \$64,000
+  > This uses the floor as market for both items. The floor applies only when replacement cost is below it, as it is for stoves; the lanterns' replacement cost is above the ceiling, so their market is the ceiling.
+- \$73,000
+  > This uses replacement cost as market without the ceiling and floor. Market cannot exceed NRV (\$56 for lanterns) or fall below NRV less the normal profit (\$36 for stoves).
+- [o] \$74,000
+  > Lanterns: replacement cost of \$58 is above the \$56 ceiling, so market is \$56. Stoves: replacement cost of \$30 is below the \$36 floor, so market is \$36. Both are below cost: 1,000 × \$56 + 500 × \$36.
+- \$76,000
+  > This applies the lower of cost and NRV, which leaves stoves at their \$40 cost (NRV \$45). Kodiak uses LIFO, so it applies the lower of cost or market, and the stoves' market is the \$36 floor.
+
+For each item, market is the middle value of replacement cost, the ceiling (NRV), and the floor (NRV less a normal profit). Lanterns: ceiling \$56, floor \$46, replacement cost \$58, so market is \$56. Stoves: ceiling \$45, floor \$36, replacement cost \$30, so market is \$36. Each market is below cost, so inventory is \$56,000 + \$18,000 = \$74,000.
+
+</MultipleChoice>
 
 ## Firm Purchase Commitments {/* #firm-purchase-commitments */}
 
@@ -261,6 +364,34 @@ Polar Co. has the following data:
 | **Ending inventory at retail** | | **\$30,000** |
 
 Under the conventional method, the ratio is 60% (\$150,000 ÷ \$250,000), and ending inventory at cost is \$18,000 (\$30,000 × 60%). Under the average cost version, the markdowns are also included, so the ratio is 62.5% (\$150,000 ÷ \$240,000) and ending inventory is \$18,750.
+
+<MultipleChoice>
+
+Polar Co. uses the conventional retail inventory method, which approximates lower of cost or market. Its records for Year 2 show:
+
+| | Cost | Retail |
+|---|---:|---:|
+| Beginning inventory | \$36,000 | \$60,000 |
+| Purchases | 154,000 | 240,000 |
+| Freight-in | 2,000 | |
+| Net markups | | 20,000 |
+| Net markdowns | | 12,000 |
+| Net sales | | 248,000 |
+
+What amount should Polar report as inventory at cost in its December 31, Year 2, balance sheet?
+
+- [o] \$36,000
+  > The cost-to-retail ratio is 60% (\$192,000 ÷ \$320,000, with markups but not markdowns), and ending inventory at retail is \$60,000 (\$320,000 - \$12,000 - \$248,000).
+- \$37,403
+  > This includes the markdowns in the ratio's denominator (\$192,000 ÷ \$308,000), which gives the average cost version. The conventional method leaves markdowns out of the ratio so that it approximates lower of cost or market.
+- \$38,400
+  > This leaves the net markups out of the ratio's denominator (\$192,000 ÷ \$300,000 = 64%). The conventional method includes markups, which lowers the ratio.
+- \$43,200
+  > This does not subtract the markdowns in computing ending inventory at retail (\$72,000). Markdowns are left out of the ratio, but they still reduce the retail value of the goods on hand.
+
+Goods available at cost are \$192,000, including freight-in. At retail, before markdowns, they are \$320,000, so the conventional ratio is 60%. Ending inventory at retail is \$320,000 - \$12,000 - \$248,000 = \$60,000, and at cost it is \$60,000 × 60% = \$36,000.
+
+</MultipleChoice>
 
 ---
 
