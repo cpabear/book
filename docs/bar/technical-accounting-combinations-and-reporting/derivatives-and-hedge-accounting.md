@@ -81,6 +81,25 @@ graph TD
 
 The second condition is a common trap. If the whole hybrid is already carried at fair value through earnings, its derivative-like changes are already captured, so there is nothing to separate. An entity can also elect fair value for the entire hybrid instead of bifurcating.
 
+The third condition brings in the scope exceptions. If a contract with the feature's terms would fall within one of them, it would not be a derivative on its own, so nothing is separated. Interest that rises and falls with the issuer's own sales is an example: a contract based on one party's sales volume is excluded from ASC 815, as are the other operations-specific underlyings described in the note above.
+
+<MultipleChoice>
+
+Which of the following contains an embedded derivative that Bear Co. must bifurcate, that is, separate from the host contract and account for at fair value?
+
+- A note payable whose interest rises and falls with Bear's own annual sales
+  > A separate contract based on one party's own sales would fall within a scope exception from ASC 815, so it would not be a derivative. The third condition fails, and nothing is bifurcated.
+- A note payable whose interest resets each quarter to SOFR plus 2%
+  > A variable interest rate on a debt host is clearly and closely related to the host, so the first condition fails.
+- A bond investment indexed to the S&P 500, carried under the fair value option
+  > The equity-indexed interest is not clearly and closely related to the debt host, but the whole hybrid is already remeasured at fair value through earnings, so the second condition fails.
+- [o] A note payable at amortized cost whose interest is indexed to gold prices
+  > Commodity-indexed interest is not clearly and closely related to a debt host, the note is not carried at fair value through earnings, and a gold-indexed contract would be a derivative on its own. All three conditions are met.
+
+An embedded derivative is bifurcated only if it is not clearly and closely related to the host, the hybrid is not remeasured at fair value through earnings, and a separate instrument with the same terms would be a derivative. Only the gold-indexed note meets all three. The SOFR note fails the first condition, the S&P 500 bond fails the second, and the sales-based note fails the third.
+
+</MultipleChoice>
+
 ---
 
 ## Derivatives Without Hedge Accounting {/* #derivatives-without-hedge-accounting */}
@@ -105,6 +124,23 @@ Hedge accounting is **elective**, and it must be earned. The entity must meet al
 If the documentation is missing at inception, hedge accounting is not available, and the derivative gets the default treatment. If a hedge later stops being highly effective, hedge accounting is discontinued prospectively.
 
 ASU 2025-09 (effective for public business entities for annual periods beginning after December 15, 2026, and eligible for testing starting January 1, 2027) makes targeted improvements. For example, a group of forecasted transactions may now be hedged together if they share a **similar** risk exposure rather than the same one, and there are new rules for hedges of choose-your-rate debt and nonfinancial forecasted transactions. The basic fair value and cash flow hedge mechanics in this chapter do not change.
+
+<MultipleChoice>
+
+On March 1, Year 1, Kodiak Corp., a public business entity, enters into a pay-fixed, receive-variable interest rate swap to hedge the interest payments on its variable-rate bank loan, intending to apply cash flow hedge accounting. Which of the following, by itself, would prevent Kodiak from applying hedge accounting to the swap from March 1?
+
+- [o] Kodiak documented the hedging relationship four months after inception
+  > Formal designation and documentation must exist at the inception of the hedge. Kodiak can apply hedge accounting only from the date it designates and documents the hedge; until then, the swap's fair value changes go to earnings.
+- Kodiak expects the swap to offset about 90% of the hedged cash flow changes
+  > An offset of about 90% is within the 80% to 125% range commonly used to judge whether a hedge is highly effective, so it does not disqualify the hedge.
+- The hedged interest payments are forecasted transactions, not recognized items
+  > A cash flow hedge may hedge forecasted transactions, as long as they are probable and specifically identified. Future interest payments on existing variable-rate debt qualify.
+- Kodiak hedged with an interest rate swap rather than with a forward contract
+  > A derivative of any common type, including a swap, can serve as a hedging instrument. A pay-fixed swap is the standard instrument for hedging variable interest payments.
+
+Hedge accounting is elective, and it must be earned. The entity must formally designate and document the hedging relationship at inception (the hedging instrument, the hedged item, the risk, the strategy, and how effectiveness will be assessed), hedge an eligible item, and expect the hedge to be highly effective. Late documentation is the one fact here that disqualifies the hedge from March 1.
+
+</MultipleChoice>
 
 ---
 
@@ -161,6 +197,37 @@ Cr. Gain on Hedged Note Payable[g] 18,000
 The note's carrying amount is now \$982,000. In Year 2, Bear Co. will pay \$50,000 of interest on the note plus a net swap settlement of (6% - 5%) × \$1,000,000 = \$10,000, for a total interest cost of \$60,000, or 6%. That is the point of the hedge: Bear Co.'s fixed-rate debt now behaves like variable-rate debt.
 
 The giveaway for a fair value hedge on the exam is that the **carrying amount of the hedged item is adjusted**, and both sides go to earnings in the same period.
+
+<MultipleChoice>
+
+On January 1, Year 1, Grizzly Inc. issues a \$2,000,000, five-year note payable at par, with 6% fixed interest paid each December 31. It also enters a five-year interest rate swap with a notional amount of \$2,000,000, under which it receives 6% fixed and pays SOFR, and designates the swap as a fair value hedge of the note's benchmark interest rate risk. SOFR was 6% for Year 1, so the swap had no net settlement. At December 31, Year 1, after market rates fall, the swap has a fair value of \$25,000 (an asset). The note's fair value has risen by \$34,000: \$26,000 from the fall in the benchmark rate and \$8,000 from a narrowing of Grizzly's credit spread. What amount should Grizzly report as the carrying amount of the note payable in its December 31, Year 1, balance sheet?
+
+- \$1,974,000
+  > This moves the note's carrying amount the wrong way. Falling rates increase the fair value of fixed-rate debt, so the hedge adjustment increases the liability, with a loss in earnings that offsets the swap's gain.
+- \$2,000,000
+  > This leaves the note at its original carrying amount, as in a cash flow hedge. In a fair value hedge, the hedged item's carrying amount is adjusted for the change in its fair value caused by the hedged risk.
+- [o] \$2,026,000
+  > The \$2,000,000 carrying amount plus the \$26,000 change in fair value attributable to the hedged risk, the benchmark interest rate.
+- \$2,034,000
+  > This adjusts the note for its whole change in fair value. Only the change caused by the hedged risk is recorded; the \$8,000 from Grizzly's credit spread is not hedged.
+
+In a fair value hedge, the swap is carried at fair value, and the hedged item's carrying amount is adjusted for the change in its fair value attributable to the hedged risk, both through earnings and in the same income statement line. Grizzly records a \$25,000 gain on the swap and a \$26,000 loss on the note, so interest expense rises by a net \$1,000:
+
+```journal
+Dec 31, Year 1
+Dr. Interest Rate Swap[a] 25,000
+Cr. Gain on Interest Rate Swap[g] 25,000
+```
+
+```journal
+Dec 31, Year 1
+Dr. Loss on Hedged Note Payable[lo] 26,000
+Cr. Note Payable[l] 26,000
+```
+
+The note's carrying amount is \$2,000,000 + \$26,000 = \$2,026,000.
+
+</MultipleChoice>
 
 ---
 
@@ -286,6 +353,32 @@ Interest expense is \$150,000 + \$30,000 = \$180,000, the 6% fixed rate Kodiak l
 | Net investment hedge | OCI, as part of the cumulative translation adjustment, until the foreign operation is sold or liquidated |
 | Components excluded from the effectiveness assessment, such as an option's time value | Earnings, generally through a systematic and rational amortization |
 
+<MultipleChoice>
+
+At December 31, Year 1, Bear Co. holds four derivatives. None has components excluded from the assessment of effectiveness, and no amounts were reclassified during Year 1. Ignore income taxes.
+
+| Derivative | Year 1 change in fair value |
+|---|---:|
+| Foreign currency forward, not designated as a hedge | \$8,000 gain |
+| Pay-fixed swap designated as a cash flow hedge of variable-rate debt | 15,000 gain |
+| Forward designated as a hedge of Bear's net investment in its euro subsidiary | 10,000 gain |
+| Receive-fixed swap designated as a fair value hedge of fixed-rate debt | 20,000 gain |
+
+In the fair value hedge, Bear also increased the carrying amount of the hedged debt by \$20,000 for the hedged risk. What amount should Bear report in other comprehensive income for Year 1 from these derivatives?
+
+- \$15,000
+  > This includes only the cash flow hedge. Gains on a hedge of a net investment in a foreign operation also go to OCI, as part of the cumulative translation adjustment.
+- [o] \$25,000
+  > The \$15,000 gain on the cash flow hedge and the \$10,000 gain on the net investment hedge, both reported in OCI.
+- \$33,000
+  > This also includes the \$8,000 gain on the undesignated forward. A derivative that is not designated as a hedge reports its fair value changes in earnings.
+- \$45,000
+  > This also includes the \$20,000 gain on the fair value hedge swap. In a fair value hedge, the swap's gain goes to earnings, where it offsets the \$20,000 loss on the hedged debt.
+
+Where a derivative's gains and losses go depends on its designation. Cash flow hedges and net investment hedges report the change in fair value in OCI: \$15,000 + \$10,000 = \$25,000. The undesignated forward's \$8,000 gain and the fair value hedge swap's \$20,000 gain go to earnings, where the swap's gain is offset by the \$20,000 loss on the hedged debt, so the four derivatives add \$8,000 to Year 1 net income.
+
+</MultipleChoice>
+
 ---
 
 ## Discontinuing Hedge Accounting {/* #discontinuing-hedge-accounting */}
@@ -294,3 +387,30 @@ Hedge accounting stops **prospectively** when the derivative expires or is sold 
 
 - **Fair value hedge.** No further adjustments are made to the hedged item. The adjustments already made stay in its carrying amount and are amortized to earnings over the item's remaining life, like any other part of its carrying amount.
 - **Cash flow hedge.** The amount in AOCI generally **stays there** and is reclassified when the forecasted transaction affects earnings. The exception: if it becomes **probable that the forecasted transaction will not occur** (by the end of the originally specified period or within two months after), the AOCI amount is reclassified to earnings **immediately**.
+
+A delay alone does not trigger that exception. If a forecasted purchase slips a month past the documented period but is still expected within the two months that follow, the gain or loss stays in AOCI until the purchase affects earnings. Removing the designation works the same way: hedge accounting stops, but the amount already in AOCI waits for the hedged transaction.
+
+<MultipleChoice>
+
+During Year 2, Panda Industries has three cash flow hedges of forecasted transactions, each with a gain deferred in AOCI:
+
+| Hedged transaction | What happened in Year 2 | Gain in AOCI |
+|---|---|---:|
+| Purchase of natural gas | The purchase is now expected one month after the period documented at inception | \$12,000 |
+| Purchase of copper | Panda removed the hedge designation; the purchase is still probable | 18,000 |
+| Sale of equipment to a customer | The customer canceled the order, and it is probable the sale will not occur | 30,000 |
+
+None of the forecasted transactions has affected earnings yet. What amount should Panda reclassify from AOCI into its Year 2 earnings?
+
+- [o] \$30,000
+  > Only the canceled sale is probable not to occur, so only its \$30,000 gain is reclassified into earnings at once.
+- \$42,000
+  > This also reclassifies the natural gas hedge. A delay does not release the AOCI amount as long as the transaction is still expected within two months after the originally documented period.
+- \$48,000
+  > This also reclassifies the copper hedge. Removing the designation stops hedge accounting prospectively, but the gain stays in AOCI until the purchase affects earnings.
+- \$60,000
+  > This reclassifies every hedge whose accounting has stopped. Ending hedge accounting leaves the AOCI amount in place; only a forecasted transaction that is probable not to occur releases it immediately.
+
+When a cash flow hedge is discontinued, the amount in AOCI generally stays there and is reclassified when the hedged transaction affects earnings. The exception is a forecasted transaction that is probable not to occur by the end of the originally specified period or within two months after it: its AOCI amount is reclassified into earnings immediately. Only the canceled equipment sale fits. The \$12,000 and \$18,000 stay in AOCI until the gas and copper purchases affect earnings, for example when the inventory made with them is sold.
+
+</MultipleChoice>

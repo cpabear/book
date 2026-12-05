@@ -43,6 +43,23 @@ Consolidating means four things:
 3. **Present the NCI** as a separate component of equity.
 4. **Attribute** consolidated net income and comprehensive income between the parent and the NCI.
 
+<MultipleChoice>
+
+Bear Co. owns 60% of the voting shares of Polar Co. and controls it. For Year 2, Bear reports revenue of \$2,400,000, including \$300,000 of sales to Polar, and Polar reports revenue of \$1,000,000, including \$100,000 of sales to Bear. Each company resold to outside customers, before December 31, Year 2, all of the goods it bought from the other. Net income attributable to the noncontrolling interest is \$48,000. What amount should Bear report as revenue in its Year 2 consolidated income statement?
+
+- [o] \$3,000,000
+  > Combined revenue of \$3,400,000 less all \$400,000 of intercompany sales, in both directions, regardless of the 60% ownership.
+- \$3,100,000
+  > This eliminates only Bear's \$300,000 of sales to Polar. Upstream sales from the subsidiary to the parent are intercompany too, and they are eliminated in full.
+- \$3,160,000
+  > This eliminates only 60% of the intercompany sales (\$240,000). Intercompany transactions are eliminated in full, whatever the parent's ownership percentage.
+- \$3,400,000
+  > This combines the two companies' revenue without eliminating the intercompany sales. Consolidated revenue includes only sales to outsiders.
+
+Consolidation combines 100% of the subsidiary's revenues and expenses with the parent's and eliminates 100% of intercompany transactions, even when the parent owns less than 100%. Revenue is \$2,400,000 + \$1,000,000 - \$300,000 - \$100,000 = \$3,000,000. The noncontrolling interest affects only how net income is attributed, not the revenue line, and because all the goods were resold to outsiders, there is no unrealized intercompany profit to defer.
+
+</MultipleChoice>
+
 ---
 
 ## The Variable Interest Entity Model {/* #the-variable-interest-entity-model */}
@@ -145,6 +162,23 @@ Bear Co. owns 80% of Sloth Security. This year, Bear Co.'s own operations earn \
 | Less: net income attributable to the NCI | (\$40,000) |
 | **Net income attributable to Bear Co.** | **\$660,000** |
 
+<MultipleChoice>
+
+Bear Co. owns 80% of Sloth Security. At January 1, Year 2, the noncontrolling interest in Sloth is carried at \$30,000 in Bear's consolidated balance sheet. For Year 2, Bear's own operations earn \$400,000, and Sloth reports a net loss of \$250,000. There are no intercompany transactions, and Sloth paid no dividends. What amount should Bear report as net income attributable to Bear Co. for Year 2?
+
+- \$150,000
+  > This is consolidated net income. The NCI's 20% share of Sloth's loss is attributed to it, so net income attributable to Bear is higher than the consolidated total.
+- \$180,000
+  > This stops attributing losses to the NCI once its \$30,000 balance reaches zero and charges the other \$20,000 to Bear. Losses are attributed to the NCI even when that drives its balance below zero.
+- [o] \$200,000
+  > Consolidated net income of \$150,000 plus the NCI's \$50,000 share of Sloth's loss, which is attributed to the NCI.
+- \$350,000
+  > This charges Bear with only 20% of Sloth's loss. Bear's 80% share (\$200,000) reduces its income, and the NCI bears the other 20%.
+
+Consolidated net income is \$400,000 - \$250,000 = \$150,000. The NCI's share is 20% × \$250,000 = a \$50,000 loss, so net income attributable to Bear is \$150,000 + \$50,000 = \$200,000, which equals Bear's \$400,000 less its 80% share of the loss. The NCI's balance falls to \$30,000 - \$50,000, a \$20,000 deficit reported in equity, because losses are attributed to the NCI even when that makes its balance negative.
+
+</MultipleChoice>
+
 ---
 
 ## Changes in the Parent's Ownership Interest {/* #changes-in-the-parents-ownership-interest */}
@@ -164,6 +198,30 @@ Cr. Additional Paid-In Capital[e] 30,000
 ```
 
 A purchase of shares from the NCI works the same way in reverse: debit the NCI for the carrying amount of the shares bought, and the difference from the price paid goes to APIC.
+
+<MultipleChoice>
+
+Polar Co. owns 70% of Kodiak Corp. On March 1, Year 3, Kodiak's net assets, including goodwill, are carried at \$1,500,000 in Polar's consolidated statements, and the noncontrolling interest is carried at \$450,000. On that date, Polar buys half of the noncontrolling shares, 15% of Kodiak, from the outside owners for \$270,000 in cash, raising its stake to 85%. An appraisal values Kodiak as a whole at \$1,900,000. How should Polar report the purchase in its consolidated statements?
+
+- A \$45,000 loss in consolidated net income
+  > A purchase of shares from the NCI while the parent keeps control is a transaction between owners, so it produces no gain or loss in net income.
+- [o] A \$45,000 decrease in additional paid-in capital
+  > The NCI falls by the carrying amount of the shares bought (\$225,000), and the \$45,000 Polar paid above that amount reduces additional paid-in capital.
+- A \$45,000 increase in consolidated goodwill
+  > Goodwill is measured once, when control is obtained. Buying more shares after that is an equity transaction and does not change goodwill or the subsidiary's net assets.
+- A \$15,000 increase in additional paid-in capital
+  > This measures the shares bought at 15% of the \$1,900,000 appraisal (\$285,000). The NCI is reduced by its carrying amount, not by fair value, so Polar paid \$45,000 more than the amount removed.
+
+Because Polar controls Kodiak before and after the purchase, the purchase is an equity transaction. Polar reduces the NCI by the carrying amount of the shares it bought, half of \$450,000 (equivalently, 15% × \$1,500,000), or \$225,000, and records the \$45,000 difference from the \$270,000 price in additional paid-in capital. The appraisal is not used.
+
+```journal
+Mar 1, Year 3
+Dr. Noncontrolling Interest[e] 225,000
+Dr. Additional Paid-In Capital[e] 45,000
+Cr. Cash[a] 270,000
+```
+
+</MultipleChoice>
 
 ### Control Is Lost: Deconsolidation {/* #control-is-lost-deconsolidation */}
 

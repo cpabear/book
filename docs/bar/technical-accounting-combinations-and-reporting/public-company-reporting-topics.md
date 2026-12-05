@@ -85,6 +85,23 @@ Some SEC rules you may read about are not in force, and proposals are not tested
 
 Do not confuse SEC MD&A with the MD&A that GASB requires state and local governments to present as required supplementary information. The two serve similar purposes but come from different frameworks.
 
+<MultipleChoice>
+
+Bear Co., a large accelerated filer, is drafting management's discussion and analysis (MD&A) for its annual report on Form 10-K. Which of the following does Regulation S-K Item 303 require Bear to include in MD&A?
+
+- A five-year table of selected financial data
+  > Selected financial data was Item 301, which the SEC has eliminated. It was never part of MD&A.
+- The compensation of its named executive officers
+  > Executive compensation is Item 402, a separate disclosure usually presented in the proxy statement and incorporated into Form 10-K, not part of MD&A.
+- The board's oversight of cybersecurity risk
+  > Cybersecurity risk management and the board's oversight of it are Item 106, reported in a separate item of Form 10-K, not in MD&A.
+- [o] Its critical accounting estimates
+  > MD&A must discuss critical accounting estimates: estimates that involve a significant level of uncertainty and have had or are reasonably likely to have a material effect, with why they are uncertain and how sensitive they are.
+
+MD&A (Item 303) presents the company's financial condition and results through the eyes of management: liquidity and capital resources, results of operations, and critical accounting estimates, with emphasis on known trends, events, and uncertainties. Executive compensation (Item 402) and cybersecurity (Item 106) are separate Regulation S-K items, and the five-year selected financial data table (Item 301) no longer exists.
+
+</MultipleChoice>
+
 ---
 
 ## XBRL {/* #xbrl */}
@@ -106,6 +123,23 @@ Tags come from a **taxonomy**, a dictionary of standardized elements. For financ
 
 When no standard element fits a concept, a company may create an **extension element**, but it should use standard elements whenever possible so its data stay comparable with other filers'. XBRL tagging is not covered by the auditor's opinion on the financial statements.
 
+<MultipleChoice>
+
+Polar Inc. files its annual report on Form 10-K with the SEC, with its financial data tagged in Inline XBRL. Which of the following statements about Polar's XBRL tagging is correct?
+
+- [o] The tags are embedded in the same HTML document that people read.
+  > Inline XBRL places the tags directly in the HTML filing, so a single document can be read by people in a browser and by software.
+- Polar tags its financial statements but not its notes or cover page.
+  > The SEC requires tagging of the notes and the cover page as well as the financial statements themselves.
+- The tags come from a U.S. GAAP taxonomy that the SEC maintains.
+  > The U.S. GAAP Financial Reporting Taxonomy is maintained by the FASB. The SEC requires filers to use it but does not maintain it.
+- The auditor's opinion on the financial statements covers the tags.
+  > XBRL tagging is not covered by the auditor's opinion on the financial statements.
+
+XBRL is an XML-based standard for tagging financial data so software can read it. Inline XBRL embeds the tags in the HTML filing itself, in place of a human-readable document plus a separate XBRL exhibit. Filers tag the financial statements, notes, and cover page with elements from the FASB's U.S. GAAP Financial Reporting Taxonomy, creating extension elements only when no standard element fits. The tags are not covered by the auditor's opinion.
+
+</MultipleChoice>
+
 ---
 
 ## Segment Reporting (ASC 280) {/* #segment-reporting-asc-280 */}
@@ -122,7 +156,24 @@ An **operating segment** is a component of a public entity that has all three of
 2. Its operating results are **regularly reviewed by the CODM** to make decisions about resources and assess performance.
 3. **Discrete financial information** is available for it.
 
-A corporate headquarters or a functional department that earns no revenue, or earns only incidental revenue, is not an operating segment.
+A corporate headquarters or a functional department that earns no revenue, or earns only incidental revenue, is not an operating segment. The first characteristic asks whether a component **may** earn revenue, not whether it already does, so a start-up operation can be an operating segment before it earns any. A component that sells mainly or only to other segments of the same company can be one too.
+
+<MultipleChoice>
+
+Bear Co., a public entity, is identifying its operating segments. Its chief executive officer is its chief operating decision maker (CODM). Which of the following is an operating segment?
+
+- Its headquarters, which earns only incidental rental revenue
+  > A corporate headquarters that earns no revenue, or only incidental revenue, is not an operating segment.
+- A product line whose results the CODM does not regularly review
+  > An operating segment's results must be regularly reviewed by the CODM to allocate resources and assess performance. Discrete information alone is not enough.
+- A sales region for which no discrete financial information is prepared
+  > Without discrete financial information, the CODM cannot review the region's results on their own, so it is not an operating segment.
+- [o] A start-up division with no revenue yet, reviewed monthly by the CODM
+  > A start-up can be an operating segment before it earns revenue, because it engages in activities from which it may earn revenue, and the CODM regularly reviews its discrete results.
+
+An operating segment engages in business activities from which it may earn revenues and incur expenses, has operating results that the CODM regularly reviews, and has discrete financial information. The start-up division meets all three, because it may earn revenue in the future. The headquarters fails the first characteristic, the product line the second, and the sales region the third.
+
+</MultipleChoice>
 
 ### Aggregation {/* #aggregation */}
 
@@ -161,6 +212,32 @@ flowchart TD
     G -- Yes --> H["Done"]
     G -- No --> I["Add segments until<br/>75% is reached"]
 ```
+
+<MultipleChoice>
+
+Bear Co., a public entity, has seven operating segments. Three of them meet at least one of the 10% tests; the other four meet none. Revenue for Year 1 was:
+
+| Segment | External revenue | Intersegment revenue |
+|---|---:|---:|
+| Retail | \$2,600,000 | \$400,000 |
+| Wholesale | 1,500,000 | 300,000 |
+| Online | 900,000 | 0 |
+| Four other segments | 2,000,000 | 0 |
+
+Bear's consolidated revenue is \$7,000,000. What amount of additional external revenue, if any, must Bear bring into its reportable segments, by treating more operating segments as reportable, to meet the 75% test?
+
+- \$0
+  > This counts intersegment revenue: \$5,700,000 of total revenue is more than 75% of \$7,000,000. Intersegment sales count in the 10% revenue test but not in the 75% test.
+- \$75,000
+  > This includes intersegment revenue on both sides: 75% of \$7,700,000 is \$5,775,000, compared with \$5,700,000. The test compares external revenue only with consolidated revenue, which excludes intersegment sales.
+- [o] \$250,000
+  > The three reportable segments have \$5,000,000 of external revenue, and 75% of consolidated revenue is \$5,250,000, so \$250,000 more is needed.
+- \$775,000
+  > This takes 75% of \$7,700,000, a base that wrongly includes \$700,000 of intersegment revenue. Consolidated revenue, \$7,000,000, already excludes intersegment sales.
+
+The reportable segments' external revenue is \$2,600,000 + \$1,500,000 + \$900,000 = \$5,000,000. The 75% test requires 75% × \$7,000,000 = \$5,250,000. Bear falls \$250,000 short, so it must treat more operating segments as reportable, even though they fail every 10% test, until their added external revenue is at least \$250,000.
+
+</MultipleChoice>
 
 ### Example: Bear Co.'s Five Segments {/* #example-bear-cos-five-segments */}
 
@@ -245,6 +322,32 @@ For example, Polar Inc.'s CODM, its chief executive officer, receives monthly re
 | Less: cloud hosting | (150,000) |
 | Less: other segment items (rent, travel, and other operating costs) | (50,000) |
 | **Segment operating income** | **\$300,000** |
+
+<MultipleChoice>
+
+Polar Inc., a public entity, reports segment operating income as its measure of segment profit. Its chief operating decision maker (CODM) receives monthly reports for the Cloud segment that show cost of revenue and employee compensation separately. Cloud's other operating costs, mainly rent and travel, are included in segment operating income but are not reported to the CODM separately. A \$150,000 allocation of corporate overhead is not included in segment operating income. For Year 2, Cloud reported:
+
+| Cloud segment | Amount |
+|---|---:|
+| Revenue | \$3,000,000 |
+| Cost of revenue | 1,200,000 |
+| Employee compensation | 700,000 |
+| Segment operating income | 800,000 |
+
+Under the expanded segment disclosure requirements, what amount should Polar disclose as other segment items for Cloud?
+
+- \$0
+  > This assumes costs not regularly provided to the CODM drop out of the disclosure. Other segment items exist to bridge from revenue less the significant expenses to segment profit, so they include those costs.
+- [o] \$300,000
+  > Revenue of \$3,000,000 less the significant expenses of \$1,900,000 is \$1,100,000, and segment operating income is \$800,000, so other segment items are \$300,000.
+- \$450,000
+  > This adds the \$150,000 corporate overhead allocation. That allocation is not included in segment operating income, so it is not part of the bridge to that measure.
+- \$1,100,000
+  > This is revenue less the significant expenses. Other segment items are the difference between that amount and segment profit or loss.
+
+Significant segment expenses are the categories regularly provided to the CODM and included in segment profit or loss: cost of revenue (\$1,200,000) and employee compensation (\$700,000). Other segment items are the difference between revenue less those expenses and segment operating income: \$3,000,000 - \$1,900,000 - \$800,000 = \$300,000, which is the rent, travel, and other operating costs, described qualitatively in the note. The corporate overhead allocation falls outside the segment measure, so it appears in the reconciliation to consolidated income, not in other segment items.
+
+</MultipleChoice>
 
 ### The Full Set of Disclosures {/* #the-full-set-of-disclosures */}
 

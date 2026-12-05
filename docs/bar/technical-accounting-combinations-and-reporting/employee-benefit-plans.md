@@ -69,6 +69,35 @@ There are two notable exceptions to fair value:
 
 Receivables for contributions owed to the plan at year-end (from the employer or from participants' payroll deductions) are also assets of the plan.
 
+<MultipleChoice>
+
+At December 31, Year 2, the Polar Inc. 401(k) Plan, a defined contribution plan, reports the following:
+
+| Item | Amount |
+|---|---:|
+| Mutual funds, at fair value | \$8,000,000 |
+| Fully benefit-responsive investment contract, fair value | 1,050,000 |
+| Fully benefit-responsive investment contract, contract value | 1,000,000 |
+| Participant loans, unpaid principal plus accrued interest | 305,000 |
+| Participant loans, fair value | 280,000 |
+| Employer contributions receivable | 120,000 |
+| Accrued administrative expenses | 40,000 |
+
+What amount should the plan report as net assets available for benefits?
+
+- \$9,080,000
+  > This leaves out the participant loans. They are not investments, but they are plan assets, reported as notes receivable from participants.
+- \$9,360,000
+  > This measures the participant loans at fair value. Notes receivable from participants are measured at their unpaid principal plus accrued interest, \$305,000.
+- [o] \$9,385,000
+  > Mutual funds of \$8,000,000, the investment contract at its \$1,000,000 contract value, participant loans of \$305,000, and the \$120,000 receivable, less \$40,000 of accrued expenses.
+- \$9,435,000
+  > This measures the investment contract at fair value. A fully benefit-responsive investment contract held by a defined contribution plan is measured at contract value, the amount participants would receive under it.
+
+Plan investments are generally reported at fair value, with two exceptions in a defined contribution plan: fully benefit-responsive investment contracts at contract value, and participant loans as notes receivable at unpaid principal plus accrued interest. Net assets available for benefits are \$8,000,000 + \$1,000,000 + \$305,000 + \$120,000 - \$40,000 = \$9,385,000.
+
+</MultipleChoice>
+
 ---
 
 ## Statement of Net Assets Available for Benefits {/* #statement-of-net-assets-available-for-benefits */}
@@ -201,6 +230,35 @@ This statement reconciles the obligation from the beginning of the year to the e
 | **Net decrease** | **(800,000)** |
 | **Actuarial present value of accumulated plan benefits, end of year** | **\$16,500,000** |
 
+<MultipleChoice>
+
+The Grizzly Inc. Pension Plan, a defined benefit plan, reports the following for Year 3:
+
+| Item | Amount |
+|---|---:|
+| Actuarial present value of accumulated plan benefits, January 1 | \$40,000,000 |
+| Benefits accumulated | 2,400,000 |
+| Increase for interest due to the decrease in the discount period | 2,800,000 |
+| Plan amendment granting higher benefits | 600,000 |
+| Benefits paid to participants | 3,200,000 |
+| Employer contributions | 3,000,000 |
+| Net appreciation in fair value of investments | 4,000,000 |
+
+During Year 3, the plan also raised its discount rate assumption, which changed the actuarial present value of accumulated plan benefits by \$1,200,000. What amount should the plan report as the actuarial present value of accumulated plan benefits at December 31, Year 3?
+
+- [o] \$41,400,000
+  > The opening \$40,000,000, plus \$5,800,000 for benefits accumulated, interest, and the amendment, less the \$1,200,000 effect of the higher discount rate and the \$3,200,000 of benefits paid.
+- \$43,800,000
+  > This treats the change in assumption as an increase. A higher discount rate lowers the present value of future benefits, so it decreases the obligation.
+- \$44,400,000
+  > This adds the employer contributions. Contributions increase net assets available for benefits; they do not change the actuarial present value of the benefits owed.
+- \$44,600,000
+  > This leaves out the benefits paid. Paying benefits settles part of the obligation, so it reduces accumulated plan benefits as well as net assets.
+
+The statement of changes in accumulated plan benefits reconciles the obligation from the beginning of the year to the end: \$40,000,000 + \$2,400,000 + \$2,800,000 + \$600,000 - \$1,200,000 - \$3,200,000 = \$41,400,000. Contributions and investment returns belong to the statement of changes in net assets available for benefits. Comparing the ending amounts of the two shows the plan's funded status.
+
+</MultipleChoice>
+
 ---
 
 ## Defined Contribution Plan Example {/* #defined-contribution-plan-example */}
@@ -247,6 +305,40 @@ A defined contribution plan presents only the two net asset statements. Its stat
 | Net assets available for benefits, beginning of year | 19,300,000 |
 | **Net assets available for benefits, end of year** | **\$22,900,000** |
 
+Participant loans move money within the plan without changing net assets. When a participant borrows from his or her account, the plan sells investments and records a note receivable; when the participant repays principal, the note shrinks and the cash is reinvested. Neither step is an addition or a deduction. Only the interest participants pay on their loans is an addition, as investment income.
+
+<MultipleChoice>
+
+The Panda Industries 401(k) Plan, a defined contribution plan, reports the following for Year 3:
+
+| Item | Amount |
+|---|---:|
+| Net assets available for benefits, January 1 | \$19,300,000 |
+| Participant contributions | 3,000,000 |
+| Employer contributions | 1,400,000 |
+| Rollovers from other plans | 250,000 |
+| Interest and dividends | 600,000 |
+| Net depreciation in fair value of investments | 1,100,000 |
+| Benefits paid to participants | 2,700,000 |
+| Administrative expenses | 120,000 |
+| New loans to participants | 400,000 |
+| Repayments of participant loan principal | 150,000 |
+
+What amount should the plan report as net assets available for benefits at December 31, Year 3?
+
+- \$20,230,000
+  > This deducts the new participant loans. A loan moves money from investments to notes receivable within the plan, so it does not reduce net assets.
+- [o] \$20,630,000
+  > Additions of \$4,150,000 (contributions, rollovers, and interest and dividends, less the \$1,100,000 of net depreciation) and deductions of \$2,820,000 (benefits and administrative expenses), applied to the \$19,300,000 opening balance.
+- \$20,780,000
+  > This adds the loan principal repayments. A repayment turns a note receivable back into cash or investments, so it does not increase net assets.
+- \$22,830,000
+  > This adds the net depreciation instead of subtracting it. A decline in the fair value of the plan's investments reduces net assets.
+
+Contributions of \$4,400,000, rollovers of \$250,000, and investment results of \$600,000 less \$1,100,000 of net depreciation give additions of \$4,150,000. Deductions are benefits of \$2,700,000 and administrative expenses of \$120,000, or \$2,820,000. Net assets are \$19,300,000 + \$4,150,000 - \$2,820,000 = \$20,630,000. The new loans and the repayments only change the mix of the plan's assets between investments and notes receivable from participants.
+
+</MultipleChoice>
+
 ---
 
 ## Note Disclosures {/* #note-disclosures */}
@@ -270,6 +362,23 @@ Defined benefit plans add disclosures about the obligation and its funding:
 Defined contribution plans add disclosures about how the accounts work, such as how employer contributions are allocated to participant accounts, how participants can direct their investments, and the amount and treatment of **forfeited** nonvested balances.
 
 Two disclosures that older materials list are no longer required: individual investments that represent 5% or more of net assets, and net appreciation broken down by type of investment. ASU 2015-12 removed both.
+
+<MultipleChoice>
+
+The Grizzly Inc. Pension Plan is a defined benefit pension plan. Which of the following must the plan disclose in the notes to its financial statements?
+
+- Each investment that is 5% or more of net assets available for benefits
+  > The FASB removed this disclosure. Older materials still list it, but plans no longer identify investments that represent 5% or more of net assets.
+- How forfeited nonvested account balances are used or allocated
+  > Forfeited account balances arise in defined contribution plans, which disclose how forfeitures are used. A defined benefit plan has no individual accounts to forfeit.
+- The pension cost and funded status the sponsor reports under ASC 715
+  > Pension cost and the funded status on the sponsor's balance sheet belong in the sponsor's own financial statements. The plan reports on itself as a separate entity.
+- [o] The priority order of participants' claims if the plan terminates
+  > A defined benefit plan discloses the priority order of participants' claims to plan assets on termination, along with the benefits guaranteed by the PBGC.
+
+Both kinds of plan describe the plan and disclose their accounting policies, investments, tax status, related-party transactions, and risks. A defined benefit plan adds disclosures about its obligation and its funding: accumulated plan benefits and the factors that changed them (if not shown as statements), the significant actuarial assumptions, the funding policy, and the priority order of claims on termination, with the benefits the PBGC guarantees.
+
+</MultipleChoice>
 
 ---
 
