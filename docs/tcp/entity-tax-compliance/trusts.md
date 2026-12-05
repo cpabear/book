@@ -29,6 +29,8 @@ Beneficiaries who receive the current income are **income beneficiaries**. Those
 
 A **simple trust** meets three conditions for the year: the trust instrument requires it to distribute all of its accounting income currently, it makes no charitable contributions, and it distributes no corpus. Any trust that is not simple is a **complex trust**. The test is applied each year, so a simple trust that distributes corpus in a given year is complex for that year.
 
+The first condition looks at what the trust instrument requires, not at what the trustee happens to do. A trust whose trustee may accumulate income is complex even in a year when the trustee pays out every dollar of it. Keeping capital gains in corpus, on the other hand, does not make a trust complex, because capital gains allocated to corpus are not accounting income (see [Trust Accounting Income](#trust-accounting-income) below).
+
 | Feature | Simple trust | Complex trust |
 |---|---|---|
 | **Income** | Must distribute all accounting income currently | May accumulate income |
@@ -59,6 +61,32 @@ A **revocable trust** (often called a living trust) is the most common grantor t
 | **During the grantor's life** | A grantor trust: all income is taxed to the grantor |
 | **At the grantor's death** | Becomes **irrevocable** and a separate taxpayer (simple or complex under its terms); because the assets are included in the grantor's estate, they get a basis equal to FMV at death |
 | **Planning effect** | Avoids probate, but does **not** remove the assets from the gross estate |
+
+<MultipleChoice>
+
+Four trusts had the following terms and activity for 2026. None of them made a charitable contribution.
+
+| Trust | Terms and activity for 2026 |
+|---|---|
+| Bear Trust | Must distribute all accounting income currently; paid all of it out; trustee fees were charged half to corpus |
+| Kodiak Trust | Must distribute all accounting income currently; paid all of it out; kept a \$20,000 capital gain allocated to corpus |
+| Panda Trust | The grantor may revoke it at any time; paid all of its income to the grantor |
+| Polar Trust | The trustee may accumulate income or pay it out; paid all of its accounting income out |
+
+Which trust is a complex trust for 2026?
+
+- Bear Trust
+  > Charging part of the trustee fees to corpus is an allocation of expenses, not a distribution of corpus. The trust must distribute all of its income and did, so it is a simple trust.
+- Kodiak Trust
+  > A capital gain allocated to corpus is not accounting income, so keeping it does not break the requirement to distribute all income. The trust is a simple trust that pays tax on the gain itself.
+- Panda Trust
+  > A trust the grantor can revoke is a grantor trust under §676. Its income is taxed to the grantor, and it is not taxed as a simple or a complex trust.
+- [o] Polar Trust
+  > The trust instrument does not require all income to be distributed currently. A trust whose trustee may accumulate income is complex, even in a year when it pays everything out.
+
+A trust is simple for a year only if its instrument requires all accounting income to be distributed currently, and it makes no charitable contributions and distributes no corpus that year. Bear Trust and Kodiak Trust meet all three conditions: fees charged to corpus and capital gains kept in corpus are not distributions of corpus. Polar Trust fails the first condition, because its trustee has discretion to accumulate, so it is complex and its exemption is \$100. Panda Trust is a revocable grantor trust, so its income is reported by the grantor.
+
+</MultipleChoice>
 
 ### The Trust as a Conduit {/* #the-trust-as-a-conduit */}
 
@@ -129,6 +157,33 @@ Deductible expenses reduce DNI whether the trustee charges them to income or to 
 > | Subtract: capital gain allocated to corpus | (\$25,000) |
 > | **DNI** | **\$80,000** |
 
+<MultipleChoice>
+
+The Polar Family Trust, a complex trust, has the following items for 2026:
+
+| Item | Amount |
+|---|---:|
+| Taxable interest | \$30,000 |
+| Qualified dividends | 20,000 |
+| Tax-exempt interest | 10,000 |
+| Long-term capital gain, allocated to corpus | 15,000 |
+| Trustee fees | 6,000 |
+
+Of the trustee fees, \$1,000 is allocable to the tax-exempt interest. The trustee distributes \$25,000 to the beneficiary, Sam. What is the trust's distributable net income for 2026?
+
+- [o] \$54,000
+  > Taxable interest and dividends of \$50,000, plus \$9,000 of tax-exempt interest net of its fees, less \$5,000 of deductible fees, gives \$54,000.
+- \$55,000
+  > This adds all \$10,000 of tax-exempt interest without taking out the \$1,000 of fees allocable to it. Those fees are not deductible, but they still reduce the tax-exempt income that goes into DNI.
+- \$59,900
+  > This is taxable income before the distribution deduction, the starting point. DNI adds back the exemption and the net tax-exempt interest and removes the capital gain allocated to corpus.
+- \$69,000
+  > This keeps the \$15,000 capital gain in DNI. Capital gains allocated to corpus and not distributed stay out of DNI and are taxed to the trust.
+
+Taxable income before the distribution deduction is \$30,000 + \$20,000 + \$15,000 - \$5,000 of deductible fees - \$100 exemption = \$59,900. DNI adds back the \$100 exemption and the \$9,000 of tax-exempt interest net of its allocable fees, and subtracts the \$15,000 capital gain allocated to corpus: \$59,900 + \$100 + \$9,000 - \$15,000 = \$54,000. The \$25,000 distribution does not change DNI; DNI is what limits the trust's deduction for it.
+
+</MultipleChoice>
+
 ### Income Distribution Deduction {/* #income-distribution-deduction */}
 
 The **income distribution deduction** is how the trust avoids being taxed on income the beneficiaries report.
@@ -169,6 +224,23 @@ Distributions carry out each class of income in DNI in proportion to its share o
 **Several beneficiaries.** When a complex trust's distributions exceed DNI, DNI is carried out first to income that must be distributed currently (the **first tier**), and any DNI left is shared pro rata among all other distributions (the **second tier**), such as discretionary payments and distributions of corpus. A beneficiary never reports more than the DNI assigned to him or her; the rest of the distribution is a tax-free distribution of corpus.
 
 > **Example:** Suppose instead that the Kodiak Family Trust must pay Dana \$50,000 of income each year, and this year it also makes a \$60,000 discretionary distribution to Sam. Dana's first-tier \$50,000 carries out \$50,000 of the \$80,000 of DNI. Only \$30,000 of DNI is left for the second tier, so Sam's \$60,000 carries out \$30,000 of DNI, and the other \$30,000 reaches him tax-free.
+
+<MultipleChoice>
+
+The Grizzly Family Trust has DNI of \$60,000 for 2026, all of it taxable interest. Its trust instrument requires it to pay Dana \$40,000 of income each year and lets the trustee distribute income or corpus to Sam and Pat at its discretion. For 2026 the trust pays Dana \$40,000 and makes discretionary distributions of \$30,000 to Sam and \$10,000 to Pat. What amount of taxable interest does Sam's distribution carry out to him?
+
+- [o] \$15,000
+  > Dana's first-tier \$40,000 uses \$40,000 of DNI, and Sam's \$30,000 is three-quarters of the \$40,000 of second-tier distributions, so he gets three-quarters of the \$20,000 of DNI left.
+- \$20,000
+  > This gives Sam all of the DNI left after the first tier, as if second-tier distributions were filled in order. The DNI left is shared pro rata among all second-tier distributions.
+- \$22,500
+  > This shares DNI pro rata among all \$80,000 of distributions. Income required to be distributed currently carries out DNI before any discretionary distribution does.
+- \$30,000
+  > This treats all of Sam's distribution as income. A beneficiary reports no more than the DNI assigned to him; the rest of the distribution is tax-free corpus.
+
+The trust's distributions of \$80,000 exceed its \$60,000 of DNI, so the tier rules decide who is taxed. Dana's required \$40,000 is first tier and carries out \$40,000 of DNI. The remaining \$20,000 of DNI is shared by the second-tier distributions in proportion to their size: \$15,000 to Sam (\$30,000 of \$40,000) and \$5,000 to Pat. Sam reports \$15,000 of taxable interest, and the other \$15,000 he received is a tax-free distribution of corpus.
+
+</MultipleChoice>
 
 ### Other Deduction Rules {/* #other-deduction-rules */}
 

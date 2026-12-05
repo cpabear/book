@@ -100,11 +100,49 @@ For most S corporations, distributions are simple: they are tax-free to the exte
 
 The order makes sense once you see what each layer represents. AAA is income the shareholders were already taxed on, so it comes out first and tax-free. AE&P was never taxed to the shareholders, so it is a dividend. The corporation can elect to reverse the first two layers; that planning choice is covered in [Tax Planning for S Corporations](../entity-tax-planning/tax-planning-for-s-corporations.md).
 
+Two details decide the numbers. AAA, like stock basis, is increased by the year's income before the year's distributions are applied, so current-year income can come out tax-free. And the part of a distribution that is a dividend out of AE&P does **not** reduce stock basis, because the shareholder is taxed on it.
+
+> **Example:** Bear Co. was a C corporation before its S election and still has \$20,000 of AE&P. At the start of the year, its AAA is \$5,000 and Jordan, its only shareholder, has a stock basis of \$15,000. Bear Co. earns \$25,000 of ordinary income and distributes \$65,000 to Jordan. The income raises AAA to \$30,000 and stock basis to \$40,000. The first \$30,000 comes from AAA, tax-free, and reduces basis to \$10,000. The next \$20,000 is a dividend from AE&P and leaves basis alone. The last \$15,000 returns the remaining \$10,000 of basis tax-free, and the other **\$5,000 is capital gain**.
+
+<MultipleChoice>
+
+Grizzly Inc. was a C corporation for several years before it elected S status, and it still has \$30,000 of accumulated E&P from those years. At the start of 2026, its AAA is \$10,000 and its sole shareholder, Sam, has a stock basis of \$25,000. For 2026, Grizzly reports \$40,000 of ordinary business income and no other items, and in December it distributes \$105,000 of cash to Sam. Grizzly makes no election to change the order of distributions. What amounts should Sam report as dividend income and as capital gain from the distribution, respectively?
+
+- \$0; \$40,000
+  > This treats Grizzly as if it had no AE&P, so the distribution is tax-free up to the \$65,000 basis and the rest is capital gain. Because Grizzly still has AE&P from its C years, the part of the distribution beyond AAA is a dividend first.
+- [o] \$30,000; \$10,000
+  > The first \$50,000 comes from AAA tax-free and leaves \$15,000 of basis, the next \$30,000 is a dividend from AE&P, and the last \$25,000 is a \$15,000 return of basis and \$10,000 of capital gain.
+- \$30,000; \$25,000
+  > This reduces stock basis by the \$30,000 dividend as well, leaving no basis for the last \$25,000. The dividend part of a distribution is taxed to Sam, so it does not reduce his stock basis.
+- \$30,000; \$50,000
+  > This applies the distribution before the year's income, using the beginning AAA of \$10,000 and beginning basis of \$25,000. Income increases both AAA and stock basis before distributions are applied.
+
+The year's \$40,000 of income comes first: it raises AAA to \$50,000 and Sam's stock basis to \$65,000. The \$105,000 distribution then comes out in layers. The first \$50,000 is from AAA and is tax-free, reducing basis to \$15,000. The next \$30,000 exhausts AE&P and is a dividend, which does not reduce basis. The remaining \$25,000 is a return of the last \$15,000 of basis, and the \$10,000 excess is capital gain. Sam reports a \$30,000 dividend and a \$10,000 capital gain, and his stock basis ends at zero.
+
+</MultipleChoice>
+
 ### Distributions of Noncash Property {/* #distributions-of-noncash-property */}
 
 An S corporation that distributes appreciated property recognizes **gain** as if it sold the property at FMV, just as a C corporation would. The difference is that the gain passes through to the shareholders and increases their stock basis before the distribution reduces it. Loss on depreciated property is **not** recognized. The shareholder's basis in the property is its **FMV**.
 
 > **Example:** Bear Co., an S corporation owned entirely by Jordan, distributes equipment (FMV \$45,000, adjusted basis \$20,000). Jordan's stock basis before the distribution is \$30,000. Bear Co. recognizes a \$25,000 gain (ordinary §1245 recapture, because the drop in basis came from depreciation), which passes through and raises Jordan's basis to \$55,000. The \$45,000 distribution then reduces it to **\$10,000**. Jordan's basis in the equipment is **\$45,000**.
+
+<MultipleChoice>
+
+Polar Inc., an S corporation that has never been a C corporation, is owned entirely by Alex. Polar distributes to Alex land it has held as an investment for six years (FMV \$70,000, adjusted basis \$40,000). Polar has no other items for the year, and Alex's stock basis before the distribution is \$60,000. What are Alex's basis in the land and his stock basis immediately after the distribution, respectively?
+
+- \$40,000; \$20,000
+  > This treats the distribution like one from a partnership: no gain to Polar and a carryover basis for Alex. An S corporation recognizes gain on distributing appreciated property, and the shareholder takes the property at FMV.
+- \$40,000; \$50,000
+  > This passes through Polar's gain but then measures the distribution, and Alex's basis in the land, at Polar's \$40,000 basis. An S corporation's property distribution reduces stock basis by the property's FMV, and the shareholder's basis in the property is FMV.
+- \$70,000; \$0
+  > This skips the pass-through of Polar's \$30,000 gain, so the \$70,000 distribution exceeds the \$60,000 basis by \$10,000. The gain increases Alex's stock basis before the distribution reduces it.
+- [o] \$70,000; \$20,000
+  > Polar's \$30,000 gain raises Alex's stock basis to \$90,000, and the distribution at FMV reduces it to \$20,000. Alex takes the land at its \$70,000 FMV.
+
+Polar recognizes gain as if it sold the land for its \$70,000 FMV (§311(b)), a \$30,000 long-term capital gain that passes through to Alex and raises his stock basis from \$60,000 to \$90,000. The distribution then reduces basis by the land's FMV, leaving \$20,000, and Alex's basis in the land is its \$70,000 FMV. Alex is taxed once, on the \$30,000 of appreciation.
+
+</MultipleChoice>
 
 ### Liquidating Distributions {/* #liquidating-distributions */}
 
@@ -119,6 +157,23 @@ In a complete liquidation, the S corporation recognizes gain and loss on its ass
 When a shareholder sells stock during the year, the corporation's items are allocated **per share, per day**. The selling shareholder is treated as owning the stock on the day of the sale. If the seller's entire interest ends, the corporation and all affected shareholders can instead elect to **close the books** as of the sale date and allocate actual results to each period.
 
 > **Example:** Cub Entertainment, an S corporation with \$365,000 of ordinary income for the year, has one shareholder, Marcus. Marcus sells all of his stock to Pat on July 1, the 182nd day of the year. Under the per-day method, Marcus is allocated 182/365 × \$365,000 = **\$182,000**, and Pat is allocated 183/365 × \$365,000 = **\$183,000**.
+
+<MultipleChoice>
+
+Kodiak Corp., a calendar-year S corporation, has 1,000 shares outstanding: Dana owns 500 and Sam owns 500. On April 10, 2026, the 100th day of the year, Sam sells all of his shares to Pat. Kodiak's ordinary business income for 2026 is \$730,000, of which \$150,000 was earned through April 10. Kodiak and its shareholders do not elect to close the books. What amount of Kodiak's 2026 ordinary business income is allocated to Sam?
+
+- \$75,000
+  > This is half of the income actually earned through April 10, which is the result of closing the books. Without that election, income is allocated per share, per day.
+- \$99,000
+  > This counts only the 99 days before the sale. The seller is treated as owning the stock on the day of the sale, so Sam's period runs through April 10.
+- [o] \$100,000
+  > Sam's 500 shares earn half of \$2,000 a day (\$730,000 ÷ 365) for the 100 days through the sale date: \$1,000 × 100 = \$100,000.
+- \$365,000
+  > This is half of the full year's income, as if Sam had owned his shares all year. Pat owned them for the 265 days after the sale, and that income is allocated to Pat.
+
+Without an election to close the books, an S corporation allocates each item per share, per day, and the seller is treated as the owner on the day of the sale. Kodiak's income is \$2,000 a day, and Sam's shares are half of the stock, so they carry \$1,000 a day. Sam owned them for days 1 through 100, so he is allocated \$100,000, and Pat is allocated \$1,000 × 265 = \$265,000. Dana's \$365,000 share is not affected by the sale.
+
+</MultipleChoice>
 
 ---
 

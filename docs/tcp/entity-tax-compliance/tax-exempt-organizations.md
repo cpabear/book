@@ -56,6 +56,23 @@ The political campaign prohibition is the one rule with no substantiality thresh
 
 :::
 
+<MultipleChoice>
+
+Panda Charitable Foundation is a §501(c)(3) public charity that has not elected the §501(h) expenditure limits. Which of the following activities can cost Panda its exemption even if Panda does it only once?
+
+- Lobbying for a state literacy bill with 2% of its budget
+  > Lobbying on legislation is allowed as long as it is not a substantial part of the organization's activities, and 2% of its budget is not substantial.
+- Selling advertising in its monthly magazine
+  > Advertising income is unrelated business income, taxed at the corporate rate. It threatens the exemption only if unrelated business becomes a primary activity.
+- Paying its director what similar charities pay
+  > Reasonable pay for services is not private inurement. Only pay above what comparable organizations pay is an excess benefit.
+- [o] Publishing a statement that endorses a candidate
+  > Intervening in a political campaign for or against a candidate is absolutely prohibited, with no substantiality threshold, so a single endorsement can cost the exemption.
+
+A §501(c)(3) organization may lobby on legislation, earn some unrelated business income, and pay reasonable compensation without losing its exemption. Participating or intervening in a campaign for or against a candidate for public office is different: the prohibition is absolute, so a single published endorsement is enough for the IRS to revoke the exemption.
+
+</MultipleChoice>
+
 ### Annual Filing Requirements {/* #annual-filing-requirements */}
 
 | Form | Who files |
@@ -85,6 +102,23 @@ Revoking an exemption punishes the whole organization and the people it serves. 
 | **Tax on an organization manager** who knowingly approved it | **10%** of the excess benefit, up to \$20,000 per transaction |
 
 > **Example:** The executive director of an educational §501(c)(3) organization is paid \$500,000 when comparable positions pay \$300,000. The \$200,000 excess benefit triggers a 25% tax of **\$50,000** on the executive director. If the director does not correct it by repaying the excess, an additional 200% tax of **\$400,000** applies.
+
+<MultipleChoice>
+
+Grizzly Foundation, a §501(c)(3) public charity, pays its executive director, a disqualified person, \$560,000 for the year. Comparable organizations pay \$260,000 for the same position. The board chair, an organization manager, approved the pay knowing that it was an excess benefit transaction. What is the total of the initial excise taxes imposed under §4958 on the executive director and the board chair?
+
+- [o] \$95,000
+  > The \$300,000 excess benefit draws a 25% tax of \$75,000 on the director and a 10% tax on the board chair, capped at \$20,000.
+- \$105,000
+  > This taxes the board chair at the full 10% of \$300,000, or \$30,000. The tax on organization managers is capped at \$20,000 per transaction.
+- \$160,000
+  > This applies the rates to the director's whole \$560,000 of pay. The taxes apply only to the excess benefit, the \$300,000 above what comparable organizations pay.
+- \$695,000
+  > This adds the 200% additional tax of \$600,000. That tax applies only if the excess benefit is not corrected within the taxable period, and it is not an initial tax.
+
+The excess benefit is the \$300,000 by which the pay exceeds the value of the services (\$560,000 - \$260,000). The executive director owes an initial tax of 25% × \$300,000 = \$75,000, and the board chair owes 10% × \$300,000 = \$30,000, limited to \$20,000, for a total of \$95,000. Grizzly itself pays no tax and keeps its exemption; intermediate sanctions fall on the insiders.
+
+</MultipleChoice>
 
 ### Other Excise Taxes {/* #other-excise-taxes */}
 
@@ -159,7 +193,35 @@ When an exempt organization buys income-producing property with borrowed money, 
 
 ### Each Business Computed Separately {/* #each-business-computed-separately */}
 
-Since 2018, an organization with more than one unrelated business must compute UBTI **separately for each one** (§512(a)(6)). A loss from one business cannot offset income from another, and a net operating loss from a business can be carried forward only against that same business.
+Since 2018, an organization with more than one unrelated business must compute UBTI **separately for each one** (§512(a)(6)). A loss from one business cannot offset income from another, and a net operating loss from a business can be carried forward only against that same business. UBTI is the total of the separately computed amounts, with a business that has a loss counting as zero, and the \$1,000 specific deduction is taken once, against that total.
+
+> **Example:** Suppose Grizzly Foundation's parking garage from the example above has \$60,000 of income before the specific deduction, and the advertising in its newsletter has a \$15,000 loss. Grizzly's UBTI is \$60,000 - \$1,000 = **\$59,000**, not \$44,000. The \$15,000 loss carries forward and can offset only future advertising income.
+
+<MultipleChoice>
+
+The Bear Museum, an educational §501(c)(3) organization, reports the following for the year:
+
+| Activity | Gross income | Directly connected expenses |
+|---|---:|---:|
+| Parking garage open to the public | \$90,000 | \$60,000 |
+| Advertising in its monthly magazine | 25,000 | 33,000 |
+| Dividends on publicly traded stock bought without debt | 14,000 | 0 |
+| Thrift shop selling donated goods | 40,000 | 22,000 |
+
+Neither the garage nor the magazine advertising is related to the museum's exempt purpose. What is the museum's unrelated business taxable income for the year?
+
+- \$21,000
+  > This nets the \$8,000 advertising loss against the garage's income. Each unrelated business is computed separately, so the loss carries forward against future advertising income only.
+- [o] \$29,000
+  > The garage's \$30,000 of net income less the \$1,000 specific deduction is \$29,000. The advertising loss counts as zero, and the dividends and thrift shop are excluded.
+- \$43,000
+  > This adds the \$14,000 of dividends. Dividends are passive investment income, excluded from UBTI unless they are debt-financed or come from a controlled entity.
+- \$47,000
+  > This adds the thrift shop's \$18,000 of net income. Selling donated merchandise is excluded from unrelated business income.
+
+Only the garage and the advertising are unrelated businesses, and each is computed on its own: the garage earns \$30,000, and the advertising loses \$8,000, which cannot reduce the garage's income. The dividends are excluded passive income, and the thrift shop is excluded because it sells donated goods. UBTI is \$30,000 - \$1,000 specific deduction = \$29,000, and the \$8,000 advertising loss carries forward against that business.
+
+</MultipleChoice>
 
 ---
 

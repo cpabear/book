@@ -43,6 +43,23 @@ The heart of the decision is a schedule that compares the total tax on the same 
 
 Above an indexed income threshold, the QBI deduction can be limited by the business's W-2 wages and property and can disappear for a specified service business, so the comparison depends on the client's facts.
 
+<MultipleChoice>
+
+Pat expects her new business to earn \$300,000 a year before tax. She pays tax at 37% on ordinary income and 23.8% on qualified dividends (including the net investment income tax). As a pass-through, the business would qualify for the full 20% QBI deduction. Ignoring payroll and self-employment taxes, what is the total annual federal income tax on the business's profit if Pat operates it as a C corporation that pays out all of its after-tax profit as dividends?
+
+- \$56,406
+  > This is only Pat's tax on the \$237,000 of dividends. The corporation first pays 21% on the \$300,000, and that tax is part of the total.
+- \$63,000
+  > This is only the corporate tax, which would be the whole current cost if the corporation kept its profits. Paying them out as dividends adds a second level of tax.
+- \$88,800
+  > This is the tax if the business is a pass-through: 37% of \$240,000 after the QBI deduction. A C corporation gets no QBI deduction and is taxed twice.
+- [o] \$119,406
+  > The corporation pays \$63,000 (21% of \$300,000), and Pat pays 23.8% on the \$237,000 left, \$56,406, for a total of \$119,406.
+
+A C corporation pays 21% on its \$300,000 of profit, or \$63,000, and can pay out the remaining \$237,000 as dividends, on which Pat pays 23.8%, or \$56,406. The total is \$119,406, about 39.8% of the profit. As an S corporation or partnership, the same profit would bear 37% × (\$300,000 - \$60,000 QBI deduction) = \$88,800, so the pass-through saves \$30,606 a year when profits are paid out.
+
+</MultipleChoice>
+
 ### How OBBBA Changed the Comparison {/* #how-obbba-changed-the-comparison */}
 
 Beyond making the QBI deduction permanent, OBBBA changed three rules that favor one entity over another. Each has been eligible for TCP testing since July 1, 2026.
@@ -65,6 +82,23 @@ Work through these questions in order. The first one that clearly applies usuall
 | Will most profits be reinvested for years, or does the business plan to go public? | A C corporation's 21% rate and unlimited classes of stock fit best |
 | Do the owners want flexible profit splits or to distribute appreciated property later? | A partnership allows special allocations and has no entity-level gain on distributions |
 
+<MultipleChoice>
+
+Four investors plan to form a business to buy and lease commercial buildings. One investor is a nonresident alien, and another is Kodiak Corp., a C corporation. The business expects tax losses in its first several years, financed largely with nonrecourse mortgage loans. The investors want the losses to pass through to them, want their shares of the mortgage debt to count in their basis, and want none of them to be personally liable for the business's debts. Which form of business best meets these goals?
+
+- A C corporation
+  > A C corporation can have any kind of owner and protects all of them, but its losses stay in the corporation; they do not pass through to the owners.
+- A general partnership
+  > Losses pass through and partners get basis for the debt, but every general partner is personally liable for the partnership's debts.
+- An S corporation
+  > A nonresident alien and a corporation cannot own S corporation stock, and S shareholders get no basis from the corporation's debts.
+- [o] A multi-member LLC
+  > An LLC with two or more members is taxed as a partnership by default, so losses pass through and entity debt adds to basis, and no member is personally liable.
+
+Work through the decision factors in order. The nonresident alien and the corporate investor rule out an S corporation. Pass-through losses rule out a C corporation. Of the partnership forms, a general partnership exposes every partner to the business's debts, while an LLC protects all of its members and, with more than one member, is taxed as a partnership unless it elects otherwise. Each member's share of the nonrecourse mortgages adds to outside basis, generally by profit shares, which lets the members deduct the early losses (subject to the at-risk and passive activity limits).
+
+</MultipleChoice>
+
 ---
 
 ## Formation {/* #formation */}
@@ -72,6 +106,8 @@ Work through these questions in order. The first one that clearly applies usuall
 ### C Corporation (§351) {/* #c-corporation-351 */}
 
 A transfer of property for stock is tax-free under **§351** if the transferors are in **control** immediately afterward: at least 80% of the voting power and at least 80% of the shares of each other class of stock.
+
+Exactly 80% is enough. Stock issued for services is not issued for property, so a person who receives stock only for services is not a transferor: those shares count in the total outstanding, but not toward the transferors' 80%.
 
 | Item | Rule |
 |---|---|
@@ -84,6 +120,23 @@ A transfer of property for stock is tax-free under **§351** if the transferors 
 > **Example:** Sam transfers land (FMV \$300,000, adjusted basis \$100,000, subject to a \$130,000 mortgage) to newly formed Bear Co., a C corporation, for all of its stock. The \$130,000 liability exceeds Sam's \$100,000 basis by \$30,000, so Sam recognizes **\$30,000** of gain under §357(c). His stock basis is \$100,000 - \$130,000 + \$30,000 = **\$0**, and Bear Co.'s basis in the land is \$100,000 + \$30,000 = **\$130,000**.
 >
 > Change one fact: the land is free of debt, and Bear Co. gives Sam stock worth \$260,000 plus \$40,000 cash. Sam's realized gain is \$200,000, but he recognizes only the **\$40,000** of boot. His stock basis is \$100,000 - \$40,000 + \$40,000 = **\$100,000**, and Bear Co.'s basis in the land is \$100,000 + \$40,000 = **\$140,000**.
+
+<MultipleChoice>
+
+Alex transfers equipment (FMV \$120,000, adjusted basis \$70,000) to newly formed Bear Co. in exchange for 80 of its 100 shares of common stock, worth \$100,000, and \$20,000 of cash. At the same time, Dana receives the other 20 shares, worth \$25,000, solely for services she will perform for Bear Co. What amount of gain does Alex recognize, and what is his basis in his Bear Co. stock, respectively?
+
+- \$0; \$50,000
+  > This treats the cash as tax-free and only subtracts it from basis. Boot is taxed to the extent of the realized gain, and the gain recognized is added back to basis.
+- \$20,000; \$50,000
+  > This recognizes the gain on the cash but leaves it out of basis. Stock basis is increased by the gain recognized, so the \$20,000 subtracted for the cash is added back.
+- [o] \$20,000; \$70,000
+  > Alex's 80% meets the control test, so he recognizes gain only to the extent of the \$20,000 of cash, and his basis is \$70,000 - \$20,000 + \$20,000 = \$70,000.
+- \$50,000; \$100,000
+  > This treats the exchange as fully taxable, as if Dana's shares defeated control. Alex alone owns 80% of the stock immediately afterward, which meets the test.
+
+Dana receives her shares only for services, so she is not a transferor, but Alex alone owns exactly 80% of Bear Co.'s stock immediately after the exchange, and §351 applies. His realized gain is \$120,000 - \$70,000 = \$50,000, but he recognizes only the \$20,000 of cash boot. His stock basis is \$70,000 - \$20,000 of boot + \$20,000 of gain = \$70,000, and Bear Co.'s basis in the equipment is \$70,000 + \$20,000 = \$90,000. Dana has \$25,000 of ordinary income for her services.
+
+</MultipleChoice>
 
 ### S Corporation {/* #s-corporation */}
 
@@ -142,6 +195,23 @@ Liabilities are the second big difference, and a schedule that runs the same con
 >
 > Pat's cash makes the two of them a control group, so the §351 result for Sam is the same as when he formed Bear Co. alone. Only the partnership lets Sam keep part of the debt in his basis, which is why mortgaged property is usually easier to contribute to a partnership.
 
+<MultipleChoice>
+
+Jordan, Sam, and Pat form a business. Jordan contributes a building (FMV \$400,000, adjusted basis \$150,000) subject to a \$210,000 recourse mortgage, which the business assumes; Sam and Pat each contribute \$190,000 of cash; and each owner receives a one-third interest. The mortgage was placed on the building eight years ago to finance improvements. If the business is a partnership, the owners share losses, and the economic risk of loss on the mortgage, equally. What amount of gain does Jordan recognize if the business is formed as a partnership and if it is formed as a corporation, respectively?
+
+- \$0; \$0
+  > This overlooks §357(c). In a §351 exchange, the shareholder recognizes gain to the extent the liabilities the corporation assumes exceed the basis of the property transferred.
+- [o] \$0; \$60,000
+  > In the partnership, Jordan's net relief of \$140,000 is less than his \$150,000 basis; in the corporation, the full \$210,000 counts and exceeds his basis by \$60,000.
+- \$0; \$210,000
+  > This treats the whole mortgage as boot under §357(b). That rule applies only when the assumption has a tax-avoidance purpose or no business purpose, and this mortgage financed improvements years ago.
+- \$60,000; \$60,000
+  > This applies the corporate rule to the partnership too, ignoring Jordan's share of the debt. As a partner, he picks up one-third of the mortgage, so only \$140,000 of net relief counts against his basis.
+
+Both formations are tax-free except for the mortgage. In the partnership, Jordan is relieved of \$210,000 but picks up a one-third share of it, \$70,000, so his net relief is \$140,000; that is less than his \$150,000 basis, so he recognizes no gain and his outside basis is \$10,000. In the corporation, the three owners have control under §351, but Jordan keeps no share of the debt, so the full \$210,000 is compared with his \$150,000 basis, and he recognizes \$60,000 of gain under §357(c), leaving his stock with a zero basis.
+
+</MultipleChoice>
+
 ---
 
 ## Liquidation {/* #liquidation */}
@@ -155,6 +225,23 @@ A C corporation's liquidation is usually the most expensive exit, because it tri
 Loss recognition is limited. No loss is allowed on property distributed to a shareholder who owns more than 50% if the distribution is not pro rata or the property was acquired in a §351 transfer or capital contribution within the previous 5 years.
 
 **Subsidiary liquidation (§332).** When a parent corporation owns at least 80% of a subsidiary's vote and value, neither recognizes gain or loss, and the parent takes a carryover basis in the assets and inherits the subsidiary's tax attributes.
+
+<MultipleChoice>
+
+Grizzly Inc., a C corporation with no liabilities, adopts a plan of complete liquidation. Its assets are land (FMV \$600,000, adjusted basis \$200,000) and \$100,000 of cash. Grizzly pays the 21% corporate tax on its gain on the land out of the cash, then distributes the land and the remaining cash to its sole shareholder, Alex, whose stock basis is \$250,000. What amount of gain should Alex recognize on the liquidation?
+
+- \$350,000
+  > This counts only the land. Alex also receives the \$16,000 of cash left after Grizzly pays its tax, and that cash is part of his amount realized.
+- [o] \$366,000
+  > Grizzly's \$84,000 tax leaves \$16,000 of cash, so Alex receives \$616,000 of land and cash for stock with a \$250,000 basis.
+- \$400,000
+  > This is Grizzly's gain on the land, which Grizzly itself is taxed on. Alex's gain is a second level of tax, measured by what he receives less his stock basis.
+- \$450,000
+  > This ignores Grizzly's tax on the land, as if Alex received all \$100,000 of cash. The corporate tax is paid before the distribution, so it reduces what Alex receives.
+
+Grizzly recognizes a \$400,000 gain on distributing the land, as if it sold it at FMV, and pays 21% × \$400,000 = \$84,000 of tax, leaving \$16,000 of cash. Alex receives land worth \$600,000 and \$16,000 of cash and recognizes a capital gain of \$616,000 - \$250,000 = \$366,000. His basis in the land is its \$600,000 FMV. The same appreciation is taxed twice, once to Grizzly and again to Alex.
+
+</MultipleChoice>
 
 ### S Corporation {/* #s-corporation-1 */}
 
