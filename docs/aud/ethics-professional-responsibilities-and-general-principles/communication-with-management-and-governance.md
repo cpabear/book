@@ -216,7 +216,7 @@ Honeycomb & Hollow LLP identifies a significant deficiency during its audit of t
 - March 13, Year 2
   > The report release date is when the communication is best made, and an issuer's auditor must communicate before the report is issued. For a nonissuer, the written communication may come up to 60 days later.
 - April 27, Year 2
-  > This counts 45 days from the release date, which is the PCAOB's documentation completion period for issuer audits, not the AU-C 265 deadline.
+  > This counts 45 days from the release date, the PCAOB's former documentation completion period for issuer audits (AS 1000 shortened it to 14 days), not the AU-C 265 deadline.
 - May 5, Year 2
   > This counts 60 days from the report date, March 6. The 60-day window runs from the report release date, March 13.
 - [o] May 12, Year 2
