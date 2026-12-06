@@ -68,6 +68,54 @@ The common criteria trace a path. Under CC7.2 the entity monitors for anomalies 
 
 </MultipleChoice>
 
+### Incidents and Breaches {/* #incidents-and-breaches */}
+
+Every data breach is a security incident, but not every incident is a breach. Notification laws apply to breaches, and each law defines the term in its own words.
+
+The GDPR defines a **personal data breach** as "a breach of security leading to the accidental or unlawful destruction, loss, alteration, unauthorised disclosure of, or access to, personal data transmitted, stored or otherwise processed" (Article 4(12)). The definition reaches all three security properties: disclosure and access (confidentiality), alteration (integrity), and destruction and loss (availability). Ransomware that encrypts a customer database is a personal data breach even if no record leaves the network, because the controller has lost the use of the data. A denial-of-service attack that takes down a public website holding no personal data is an incident but not a personal data breach.
+
+HIPAA defines a **breach** as the acquisition, access, use, or disclosure of protected health information in a manner its Privacy Rule does not permit, which compromises the information's security or privacy (45 CFR 164.402). It then excludes three narrow cases:
+
+- an unintentional acquisition, access, or use by a workforce member acting in good faith and within the scope of authority, if the information is not further used or disclosed improperly;
+- an inadvertent disclosure from one person authorized to access protected health information to another at the same covered entity or business associate, if the information is not further used or disclosed improperly; and
+- a disclosure to an unauthorized person who could not reasonably have retained the information.
+
+**Example:** A nurse at **Polar Clinic** hands a patient the discharge papers of another patient, notices at once, and takes them back before the patient reads them. Polar documents why the patient could not reasonably have retained the information. Under the third exception, this is not a breach, and no notices are due.
+
+<MultipleChoice>
+
+Bear Co., a controller subject to the GDPR, is hit by ransomware that encrypts its human resources database, which holds the personal data of 1,200 employees. Bear's forensic firm finds no sign that any data left the network, and Bear restores the database from a clean backup after three days. Bear's cyber insurance covers the restoration costs. Which statement about the incident is correct under the GDPR?
+
+- [o] It is a personal data breach, because Bear lost the use of the data
+  > The GDPR's definition includes the loss of personal data, not only its disclosure. For three days Bear could not use its employees' data, which is a loss of availability.
+- It is not a personal data breach, because no data left the network
+  > Disclosure is only one kind of personal data breach. The definition also covers destruction, loss, and alteration, so a breach can occur without any data leaving.
+- It is not a personal data breach, because Bear restored all of the data
+  > Restoring the data limits the harm and bears on whether Bear must notify anyone, but it does not undo the breach. Bear must at least document it.
+- It is a personal data breach only if the attackers could read the data
+  > Reading the data would add a breach of confidentiality, but the loss of availability is enough on its own.
+
+Article 4(12) of the GDPR defines a personal data breach as a breach of security leading to the accidental or unlawful destruction, loss, alteration, unauthorized disclosure of, or access to, personal data. Ransomware that makes personal data unavailable causes a loss of that data, so this is a personal data breach even though nothing left the network. Bear must document it, and whether it must also notify the supervisory authority depends on whether the breach is likely to result in a risk to the employees, a judgment the quick restoration and the absence of exfiltration bear on. The insurance coverage does not affect the answer.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Clinic is a covered entity under HIPAA. Which of the following events is excluded from HIPAA's definition of a breach?
+
+- A thief steals a laptop that holds 50 patients' unencrypted records
+  > Theft of unsecured protected health information is an acquisition the Privacy Rule does not permit, and no exception applies. It is presumed to be a breach unless a risk assessment shows a low probability of compromise.
+- [o] A nurse's misdirected email reaches a billing clerk, who reports and deletes it
+  > The clerk, a workforce member, received the information unintentionally, acted in good faith within the scope of her job, and used it no further. The exceptions for good-faith, unintentional acquisition and for inadvertent disclosure between authorized people both fit.
+- A receptionist browses a famous patient's chart out of curiosity
+  > Looking up a record with no work reason is neither unintentional nor within the scope of authority, so no exception applies.
+- A letter mailed to a patient's old address is opened and kept by the new resident
+  > The new resident is an unauthorized person who read and kept the information, so the exception for recipients who could not retain it does not apply.
+
+HIPAA defines a breach as an acquisition, access, use, or disclosure of protected health information that the Privacy Rule does not permit and that compromises the information's security or privacy. It excludes three cases: unintentional acquisition, access, or use by a workforce member acting in good faith and within the scope of authority, with no further improper use; inadvertent disclosure between people authorized to access the information at the same entity; and disclosure to someone who could not reasonably have retained the information. The misdirected email fits the first two. The stolen laptop, the curious receptionist, and the opened letter fit none, so each is presumed to be a breach unless Polar's risk assessment shows a low probability of compromise.
+
+</MultipleChoice>
+
 ---
 
 ## Cyber Insurance {/* #cyber-insurance */}
@@ -121,6 +169,31 @@ Polar Inc. carries a cyber insurance policy with first-party and third-party cov
   > The card brand assessments are third-party, but lost income from Polar's own outage is a first-party loss.
 
 First-party coverage pays the insured's own losses: forensic investigation, legal advice, notification, credit monitoring, data restoration, business interruption, and crisis communications. Third-party coverage pays claims made by others: lawsuits, regulatory defense costs and insurable fines, and payment card assessments. Polar's lost sales during the outage are its own loss, and the card brands' assessments are claims by others. Both payments remain subject to the policy's limits, sub-limits, exclusions, and conditions, such as any controls the policy requires.
+
+</MultipleChoice>
+
+### Retentions, Sub-limits, and Waiting Periods {/* #retentions-sub-limits-and-waiting-periods */}
+
+A policy's limit is only the ceiling. Three other terms decide how much of a covered loss the insurer actually pays. The **retention**, the cyber policy's word for a deductible, is the part of a claim the insured pays before coverage begins. A **sub-limit** caps what the policy pays for one kind of loss, such as ransom payments or regulatory fines, and it sits inside the overall limit rather than adding to it. And business interruption coverage usually begins only after a **waiting period**, a number of hours the outage must last; income lost during those first hours is not covered, though the rest of the outage is.
+
+The insurer pays the covered loss above the retention, or after the waiting period, up to the applicable sub-limit or limit, and the insured bears everything else. An entity choosing its coverage should compare these terms with the losses its own business impact analysis predicts. A 12-hour waiting period matters far more to an online retailer whose sales stop with its website than to a firm that can work offline for a day.
+
+**Example:** **Polar Inc.**'s policy has a \$1 million limit, a \$50,000 retention on costs, and a 12-hour waiting period, instead of a retention, for lost income. After a ransomware attack, Polar spends \$230,000 on forensic and legal work, and its online store is down for 40 hours, losing \$4,000 of income an hour. The insurer pays \$180,000 of the costs (\$230,000 less the \$50,000 retention) and \$112,000 of the lost income (28 hours × \$4,000), a total of \$292,000. Polar bears the \$50,000 retention and the \$48,000 of income lost in the first 12 hours.
+
+<MultipleChoice>
+
+Bear Co.'s cyber policy covers lost income from an outage after an 8-hour waiting period, with a \$600,000 sub-limit for lost income. Its \$75,000 retention applies only to costs, such as forensic work, and not to lost income. A ransomware attack shuts down Bear's online store for 50 hours, and Bear loses \$9,000 of income for each hour the store is down. How much will the insurer pay for Bear's lost income?
+
+- \$72,000
+  > This is the income lost during the 8-hour waiting period, which is the part the policy does not cover.
+- \$303,000
+  > This also deducts the \$75,000 retention, which the policy applies only to costs. Lost income has the waiting period instead.
+- [o] \$378,000
+  > The policy covers the 42 hours after the 8-hour waiting period: 42 × \$9,000 = \$378,000, which is within the \$600,000 sub-limit.
+- \$450,000
+  > This covers all 50 hours. Income lost during the first 8 hours falls within the waiting period and is not covered.
+
+Business interruption coverage begins after the waiting period, so the insurer pays for 50 - 8 = 42 hours of lost income, or 42 × \$9,000 = \$378,000. That is below the \$600,000 sub-limit, so the sub-limit does not reduce it, and the retention applies only to costs. Bear bears the \$72,000 of income lost in the first 8 hours, plus the retention on any covered costs.
 
 </MultipleChoice>
 
@@ -253,6 +326,31 @@ A communication protocol separates escalation from external notice. When an inci
 
 </MultipleChoice>
 
+#### Out-of-Band Communication {/* #out-of-band-communication */}
+
+A communication protocol assumes that the organization's channels work and are private, and during a serious incident neither may be true. An attacker inside the network may be reading email and chat, and watching the response team plan its moves would tell the attacker when to hide or strike again. Ransomware may take email and the phone system down altogether. The plan should therefore provide **out-of-band communication**: channels that do not depend on the affected systems, such as mobile phones, a messaging service hosted outside the organization's network, or an outside conference line.
+
+The plan should also keep the contact list for the response team, executives, legal counsel, the insurer, and outside specialists where it can be reached when internal systems are down, for example in print and on team members' phones, and it should say who decides to move the team to the backup channels. Tabletop exercises should test the switch, since a backup channel no one has used is unlikely to work smoothly in a crisis.
+
+**Example:** When **Grizzly Inc.**'s security team finds that an attacker has administrator access to its email server, the incident commander moves the team to a messaging service hosted outside Grizzly's network, reached on company mobile phones, and tells everyone to say nothing about the investigation in company email.
+
+<MultipleChoice>
+
+Kodiak Corp.'s response team confirms that an attacker has had administrator access to Kodiak's email and chat servers for several weeks. The incident commander must coordinate the response with executives, legal counsel, and an outside forensic firm without alerting the attacker. Kodiak's chat system keeps a log of every message for one year. Which channel should the team use?
+
+- Company email, with each message marked as confidential
+  > A label does not stop an attacker with administrator access to the email server from reading the messages.
+- Company email, from a new mailbox created for the incident
+  > A new mailbox sits on the same compromised server, where an administrator can read any mailbox.
+- The company chat system, in a private channel for the team
+  > Private channels are private only from other users. An attacker with administrator access to the chat servers can read them.
+- [o] An outside messaging service, used on mobile phones
+  > A service that does not depend on Kodiak's compromised servers keeps the team's plans out of the attacker's view.
+
+Out-of-band communication uses channels that do not depend on the affected systems. Kodiak's email and chat servers are in the attacker's hands, so anything the team says there, in any mailbox or channel, may reach the attacker and warn of the team's next steps. The team should move to a separately hosted service on mobile phones, using a contact list kept outside the compromised systems, and keep the investigation out of company email and chat until the attacker is removed. How long the chat system keeps its logs does not change the answer.
+
+</MultipleChoice>
+
 ### Notification Deadlines the Plan Must Track {/* #notification-deadlines-the-plan-must-track */}
 
 Many incidents trigger legal duties to notify regulators or affected people within fixed periods, so the plan's timelines must reflect every regime that applies to the organization:
@@ -306,6 +404,61 @@ On the evening of May 8, an attacker copies unencrypted records of 20,000 custom
   > Sixty days is a HIPAA deadline. The GDPR gives the authority 72 hours and sets no fixed period for individuals beyond "without undue delay."
 
 Under Article 33 of the GDPR, a controller notifies the supervisory authority without undue delay and, where feasible, within 72 hours after becoming aware of a personal data breach, unless the breach is unlikely to result in a risk to individuals; a later notice must give the reasons for the delay. Under Article 34, when a breach is likely to result in a high risk to individuals, the controller also tells them without undue delay. Illini became aware at 9 a.m. on May 11, so its 72 hours run to 9 a.m. on May 14, whenever the attacker actually got in.
+
+</MultipleChoice>
+
+#### When the HIPAA Clock Starts {/* #when-the-hipaa-clock-starts */}
+
+HIPAA's 60 days run from the day a breach is **discovered**, and the rule defines that day broadly. A breach is treated as discovered on the first day it is known to the covered entity or, by exercising reasonable diligence, would have been known to it. And the entity is treated as knowing whatever any workforce member or agent knows, other than the person who committed the breach (45 CFR 164.404(a)(2)). So the clock can start when a help desk analyst notices the problem, not when the report reaches the privacy officer, and a breach that went unnoticed only because no one reviewed the access logs may be treated as discovered when a reasonable review would have found it.
+
+The 60 days are an outer limit, not a grace period. Notice must go out without unreasonable delay, so an entity that has what it needs by day 10 should not wait until day 60. The one permitted delay is at the request of law enforcement: when an official states that notice would impede a criminal investigation or damage national security, the entity delays for the period a written statement specifies, or for up to 30 days after an oral statement that is not confirmed in writing (164.412).
+
+**Example:** On June 2, a nurse at **Polar Clinic** faxes a patient's records to the wrong number, and Polar's risk assessment cannot show a low probability that the information was compromised. A coworker sees the error on June 4 and tells the nurse's supervisor, who reports it to the privacy officer on June 20. The breach was discovered on June 4, when a workforce member other than the nurse knew of it, so Polar must notify the patient by August 3 at the latest.
+
+<MultipleChoice>
+
+Polar Clinic, a covered entity under HIPAA, keeps patient records in a system that logs every access. On March 2, a receptionist looks up the records of 40 patients who are her neighbors, with no work reason. On March 9, an IT analyst reviewing the access log notices the lookups and reports them to the receptionist's manager, who tells the privacy officer on March 30. Polar's risk assessment cannot show a low probability that the information was compromised. By what date must Polar notify the 40 patients at the latest?
+
+- April 8
+  > This counts 30 days, the deadline under rules such as the FTC Safeguards Rule. HIPAA allows up to 60 days from discovery.
+- May 1
+  > This counts 60 days from March 2, when the receptionist looked up the records. Her own knowledge does not count, because she committed the breach.
+- [o] May 8
+  > The breach was discovered on March 9, when the IT analyst, a workforce member other than the receptionist, knew of it. Sixty days later is May 8.
+- May 29
+  > This counts from March 30, when the privacy officer learned of the breach. The entity is treated as knowing what any workforce member knows, so the clock started on March 9.
+
+A breach is treated as discovered on the first day it is known, or by reasonable diligence would have been known, to any workforce member or agent other than the person who committed it. The receptionist committed the breach, so her knowledge on March 2 does not start the clock; the IT analyst's knowledge on March 9 does. Sixty days after March 9 is May 8: 22 days remain in March, 30 days pass in April, and 8 more reach May 8. That is the outer limit. Polar should notify the patients without unreasonable delay, and the 21 days the report took to reach the privacy officer do not extend it.
+
+</MultipleChoice>
+
+#### What the Notice to the Authority Contains {/* #what-the-notice-to-the-authority-contains */}
+
+A GDPR controller rarely knows everything about a breach within 72 hours, and the regulation does not ask it to wait until it does. Article 33(3) lists what the notice to the supervisory authority must contain, at a minimum:
+
+- the nature of the breach, including, where possible, the categories and approximate number of people and of records concerned;
+- the name and contact details of the data protection officer or another contact point;
+- the likely consequences of the breach; and
+- the measures taken or proposed to address it, including, where appropriate, measures to reduce its possible harm.
+
+Where the controller cannot provide all of this at once, it may provide it **in phases**, without undue further delay (Article 33(4)). So the plan should have the team file an initial notice within the 72 hours with what it knows, then follow up as the investigation finds more; incomplete facts are not a reason to miss the deadline. Whether or not it notifies, the controller must document every breach: the facts, its effects, and the remedial action taken (Article 33(5)).
+
+**Example:** **Illini Entertainment** becomes aware of a breach at 9 a.m. on a Monday. By Wednesday evening it knows which database the attacker reached but not how many customers were affected. It notifies the supervisory authority that evening with an estimate, the likely consequences, the steps taken so far, and its contact point, and it sends the final count the following week.
+
+<MultipleChoice>
+
+Polar Inc., a controller subject to the GDPR, became aware of a breach of its customer database at 10 a.m. on a Tuesday. The breach is likely to result in a risk to customers, but not a high risk. At 8 a.m. on Friday, Polar's team knows that the attacker used a stolen administrator password and saw customers' names and addresses, but it does not yet know how many customers were affected. Polar has a data protection officer. What should Polar do about notifying the supervisory authority?
+
+- [o] Notify it by 10 a.m. Friday with what it knows, then add the rest
+  > The 72 hours run out at 10 a.m. Friday. The GDPR lets a controller provide the information in phases, so missing facts are no reason to wait.
+- Wait for the final count, then notify with reasons for the delay
+  > A late notice must give reasons for the delay, but incomplete facts are not a good one, since the GDPR allows the information to be provided in phases.
+- Notify it within 60 days of discovery, once the facts are complete
+  > Sixty days from discovery is HIPAA's outer limit for notifying individuals. The GDPR gives the supervisory authority 72 hours.
+- Give no notice, since the breach is not likely to result in a high risk
+  > High risk is the test for telling the customers. The authority must be notified unless the breach is unlikely to result in any risk, and this one is likely to result in a risk.
+
+Under Article 33, a controller notifies the supervisory authority without undue delay and, where feasible, within 72 hours after becoming aware of a breach, unless it is unlikely to result in a risk to individuals. Polar became aware at 10 a.m. Tuesday, so its 72 hours end at 10 a.m. Friday. The notice should describe the breach, including the approximate number of people and records where possible, give the data protection officer's contact details, and describe the likely consequences and the measures taken. What Polar cannot yet provide, it may provide in phases without undue further delay. Because the risk is not high, Polar need not tell the customers, but it must document the breach.
 
 </MultipleChoice>
 
@@ -421,6 +574,50 @@ Revision 3 replaced Revision 2's four-phase cycle with the six CSF 2.0 functions
 
 </MultipleChoice>
 
+### Preserving Evidence {/* #preserving-evidence */}
+
+Containment and evidence pull in opposite directions. The quickest ways to stop an attack, shutting a server down or wiping it, can destroy what the team needs to learn how the attacker got in and what was taken, and what the entity may later need for a lawsuit, a regulator, an insurance claim, or a prosecution. The plan's documentation and evidence component sets out how to do both.
+
+Evidence is collected in **order of volatility**, the most fleeting first. The contents of memory, such as running processes, open network connections, and encryption keys in use, vanish when a machine is powered off, so responders capture memory before any shutdown and contain the machine by disconnecting it from the network instead. They then make a **forensic image** of each disk, an exact bit-for-bit copy, and record its hash. Analysts work on copies of the image, and a matching hash later shows that the image has not changed since it was made.
+
+Each item of evidence also needs a **chain of custody**: a record of who collected it, when and where, and everyone who has held it since, with the date and purpose of each transfer, kept for as long as the evidence may be needed. A gap in the chain lets an opposing party argue that the evidence could have been altered, which can keep it out of court.
+
+**Example:** **Illini Security** finds malware on a file server. Rather than pulling the plug, the responder disconnects the server from the network, captures its memory to an external drive, and only then shuts it down. A forensic firm images the disk and records the image's SHA-256 hash, and each transfer of the drive and the image is logged on a chain-of-custody form.
+
+<MultipleChoice>
+
+Bear Co.'s security analyst finds that a server holding customer records is sending data to an unknown outside address. The server is still running. Bear's incident response plan calls for preserving evidence in case of prosecution, and the server was last backed up two days ago. Which action should the analyst take first?
+
+- Power the server off at once to stop the data transfer
+  > Powering off stops the transfer, but it also erases the server's memory, including the running processes and network connections that show what the attacker is doing.
+- [o] Isolate it from the network, then capture its memory
+  > Disconnecting the server stops the transfer without powering it off, so the analyst can capture memory, the most volatile evidence, before anything else.
+- Restore the server from the backup made two days ago
+  > Restoring overwrites the evidence before it is collected, and a two-day-old backup may already hold the attacker's tools. Recovery comes after containment and evidence collection.
+- Run antivirus software to delete the malware it finds
+  > Deleting the malware changes the disk and loses evidence of how the attack works, and it may miss other footholds. Eradication follows evidence collection.
+
+Containment and evidence preservation must be balanced. Evidence is collected in order of volatility, and memory is the most volatile: it holds running processes, open connections, and keys in use, and it is lost when the server is powered off. Disconnecting the server from the network contains the attack while keeping memory intact for capture. The team can then image the disk, remove the malware, and restore clean data, in that order. The age of the last backup matters for recovery, not for the first step.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In Year 1, a forensic firm imaged the disk of a compromised laptop for Polar Inc., and Polar may offer the image as evidence in a lawsuit in Year 3. Polar's counsel must show who has had possession of the laptop's drive and the image at every point since they were collected. Which record provides that showing?
+
+- [o] The chain-of-custody log for the drive and the image
+  > A chain-of-custody log records who collected each item, when and where, and everyone who has held it since, with the date and purpose of each transfer.
+- The SHA-256 hash recorded when the image was made
+  > A matching hash shows that the image has not changed since it was made, but not who has held it along the way.
+- The incident ticket that recorded the incident's severity
+  > The ticket records how the incident was classified and handled. It does not track who held the evidence.
+- The lessons-learned report written after the incident closed
+  > The report captures what the organization learned and how it will improve. It says nothing about custody of the evidence.
+
+Evidence that may go to court needs two kinds of support. Its integrity is shown by hashes: a forensic image whose hash still matches the one recorded when it was made has not changed. Its custody is shown by the chain-of-custody log, which accounts for every person who held the drive and the image from collection on. Counsel needs the log to answer the question of possession, and a gap in it would let the other side argue that the evidence could have been altered.
+
+</MultipleChoice>
+
 ---
 
 ## Testing Whether the Entity Followed Its Plan {/* #testing-whether-the-entity-followed-its-plan */}
@@ -483,6 +680,31 @@ The direction of a test decides what it can find. To show that every qualifying 
 
 </MultipleChoice>
 
+### When No Incident Occurred {/* #when-no-incident-occurred */}
+
+Testing a response requires incidents to test. In a SOC 2® Type 2 examination, a period with no security incidents leaves the service auditor nothing to trace through the controls that operate only when an incident occurs, such as a control requiring containment within two hours after a critical incident is declared. The auditor cannot test the operating effectiveness of such a control. That is not a deviation, since the control did not fail; it simply had no occasion to operate. The description of tests and results says so, noting that no incidents occurred during the period and that the control was therefore not tested.
+
+The auditor still has work to do. First, it confirms that no incidents really occurred, because an empty incident log may mean that incidents went unrecognized or unrecorded. It does that by starting from the source, such as the SIEM alerts that met the plan's incident criteria, as in the completeness test above. Second, it tests the related controls that did operate during the period, such as daily monitoring of alerts, the annual review and approval of the plan, and the tabletop exercise.
+
+**Example:** **Kodiak Corp.** had no security incidents during its Type 2 period. The service auditor examines the SIEM's high-priority alerts for the period and the tickets that closed them, confirming that none met Kodiak's incident criteria. It tests the plan's annual review and the year's tabletop exercise, and it reports that the containment control did not operate during the period because no incident occurred.
+
+<MultipleChoice>
+
+Bear Co.'s SOC 2® Type 2 examination covers January 1 to December 31, Year 2. One of Bear's controls requires the incident commander to notify affected customers within 72 hours after a critical incident is declared. Bear's incident log shows no critical incidents during the period, and Bear had two critical incidents in Year 1. Which approach should the service auditor take to this control?
+
+- Report a deviation, since the control never operated in the period
+  > A deviation is an instance in which a control did not operate as designed when it should have. With no critical incident, the control had no occasion to operate.
+- Conclude that the control operated effectively, since no notice was missed
+  > The absence of failures is not evidence that the control works. Without an instance to test, there is no evidence of operation either way.
+- Test the control on the two critical incidents from Year 1
+  > Year 1 incidents fall outside the examination period, so they cannot show how the control operated during Year 2.
+- [o] Confirm none occurred, and state that the control was not tested
+  > The auditor first makes sure the empty log is complete, then reports that no critical incidents occurred, so the control's operation could not be tested.
+
+A control that operates only when an incident occurs cannot be tested in a period with no incidents. That is neither a deviation nor evidence of effective operation, and incidents from outside the period cannot take their place. The service auditor confirms that the log is complete by tracing qualifying SIEM alerts to it, states in the description of tests and results that no critical incidents occurred and the control was not tested, and tests the related controls that did operate, such as monitoring and the tabletop exercise.
+
+</MultipleChoice>
+
 ---
 
 ## Summary {/* #summary */}
@@ -515,3 +737,170 @@ The direction of a test decides what it can find. To show that every qualifying 
 3. Any three of these: **(1) Trace the incident through the plan's steps.** Obtain the incident timeline and compare the actual detection, containment, eradication, and recovery steps with the plan; evidence includes tickets, SIEM logs, and containment and recovery records. **(2) Compare timing and notifications with the plan and the law.** Compare timestamps for detection, escalation, containment, and notification with the plan's targets and legal deadlines; evidence includes timestamps, notification letters, and regulatory filings. **(3) Inspect the post-incident review.** Confirm the root cause was identified and the plan updated; evidence includes the lessons-learned report, the plan's revision history, and updated detection rules. **(4) Interview the response team.** Confirm people followed the escalation path and knew their roles; evidence is interview notes compared with the plan.
 
 :::
+
+---
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Under the Trust Services Criteria's definitions, which of the following occurrences at Polar Inc. is a security event?
+
+- An employee signs in with her own password at the start of her shift
+  > Authorized use by an employee does not arise from unauthorized access or use, so it is not a security event under the TSC's narrower definition.
+- [o] Guessed passwords for an administrator account are rejected
+  > Password guessing is attempted unauthorized access that could impair the confidentiality or integrity of systems, which is what the TSC's definition requires, even though every attempt failed.
+- A worn-out disk in a storage array fails and is rebuilt from parity
+  > A hardware failure affects availability, but it does not arise from actual or attempted unauthorized access or use.
+- A power outage shuts down a branch office's servers for an hour
+  > The outage affects availability, but it is not caused by unauthorized access or use, so it falls outside the TSC's definition of a security event.
+
+The general definition of a security event is broad: any observable occurrence that may be relevant to security. The Trust Services Criteria use a narrower one: an occurrence, arising from actual or attempted unauthorized access or use, that impairs or could impair the availability, integrity, or confidentiality of information or systems. The rejected password guesses are attempted unauthorized access, so they are a security event; whether they also become an incident depends on whether they require action to protect information assets, which Polar evaluates under CC7.3. The employee's sign-in is authorized, and the disk failure and power outage, however disruptive, do not arise from unauthorized access or use.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. bought its first cyber insurance policy, with first-party and third-party coverage, on March 1, Year 2. In May, Year 2, it discovers that an intruder has been in its network since January, Year 2. Which of the following losses is most likely excluded from the policy's coverage?
+
+- [o] Costs of investigating the intrusion that began in January
+  > Policies commonly exclude incidents that began before the policy started. The intrusion began in January, before the March 1 start date, even though it was found later.
+- Forensic costs after ransomware struck Grizzly in June, Year 2
+  > Forensic investigation is a standard first-party cost, and this incident began after the policy took effect.
+- Settlements of customer lawsuits over a breach in July, Year 2
+  > Defending and settling lawsuits by customers is the core of third-party coverage, and this breach occurred during the policy period.
+- Income lost during an outage from an attack in August, Year 2
+  > Business interruption losses are first-party coverage, and the attack occurred during the policy period.
+
+Cyber insurance transfers part of an incident's financial impact, but only within the policy's terms. First-party coverage pays the insured's own costs, such as forensic investigation and business interruption, and third-party coverage pays claims by others, such as customer lawsuits. Common exclusions include acts of war, failure to maintain required security controls, intentional acts by the insured, infrastructure failures, and incidents that began before the policy started. The January intrusion predates the policy, so its costs are the most likely to be excluded, even though Grizzly found it after March 1.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc.'s cyber policy requires it to notify the insurer promptly and to use the insurer's approved forensic firms and lawyers. During a ransomware attack, Polar's IT director, who did not know of these terms, hires a forensic firm that is not on the insurer's list and tells the insurer two weeks later. The insurer questions both the forensic costs and the late notice. Which change to Polar's incident response plan would best prevent a repeat?
+
+- [o] Pre-arrange approved firms and notify the insurer on escalation
+  > Outside specialists are often arranged in advance, and the plan should build in the policy's terms: the insurer's approved firms, and notice to the insurer when a serious incident is escalated.
+- Have communications notify the insurer once the incident is closed
+  > Policies require prompt notice, and late notice can jeopardize coverage. Notice belongs at escalation, not after the incident ends.
+- Let the IT director pick whichever forensic firm can start fastest
+  > That is what went wrong. A firm outside the insurer's list may not be paid for, however quickly it starts.
+- Ask senior management to reapprove the plan after each renewal
+  > Approval gives the plan authority, but it does not put the policy's vendor and notice terms into the plan.
+
+Insurance and incident response are tied together. Many policies require the insured to use the insurer's approved forensic firms, lawyers, and notification vendors and to notify the insurer quickly, and late notice can jeopardize coverage. A plan that assigns roles in advance should list those approved firms among its outside specialists, and its communication protocol should notify the insurer, along with executives and legal counsel, as soon as a critical or high incident is escalated. Polar's plan left both to chance.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+During a ransomware attack at Kingfisher Industries, one person decides whether to raise the incident's severity and whether to bring in more staff and an outside forensic firm, while another directs the analysts' hands-on work of isolating the affected servers. Kingfisher's plan follows a typical assignment of roles. Which roles do these two people hold, respectively?
+
+- Executive management; incident commander
+  > Executives receive briefings and make major business decisions, such as shutting down a business system. Escalation and resources belong to the incident commander, and the hands-on work to the team lead.
+- Response team lead; incident commander
+  > This reverses the two roles. The incident commander holds overall authority, and the response team lead directs the technical work.
+- [o] Incident commander; response team lead
+  > The incident commander has overall authority and decides on escalation and resources, while the response team lead directs the hands-on technical response.
+- Incident commander; security and IT analysts
+  > The analysts do the hands-on work of investigating and containing, but someone directs them, and that is the response team lead.
+
+A typical plan separates authority from technical direction. The incident commander has overall authority during the incident and decides on escalation and resources, such as calling in a forensic firm. The response team lead directs the hands-on technical response, and the security and IT analysts carry it out. Executive management is briefed and makes major business decisions, and legal counsel, communications, and human resources join as the incident requires.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kingfisher Industries' SIEM flags a file server that is sending far more data to an outside address than it normally does. An analyst finds no confirmed compromise so far; the transfers might come from a misconfigured backup job. The server holds customer contracts. Under a typical severity scheme and communication protocol, what severity should the event receive, and how should it be handled, respectively?
+
+- Low; logged and monitored as part of routine operations
+  > Low is for minor events that routine operations handle, such as malware already quarantined. Unexplained transfers of data out of the network need investigation.
+- [o] Medium; investigated within hours, with routine reporting
+  > Suspicious activity with no confirmed compromise is medium severity. The response team investigates it within hours and reports it routinely, without activating the full team.
+- High; executives, legal counsel, and the cyber insurer notified
+  > High is for a likely compromise or active threat, such as an attacker controlling a privileged account. Nothing yet shows that the transfers are an attack.
+- Critical; full response team activated immediately
+  > Critical is for a confirmed compromise with major business impact, such as ransomware encrypting production databases. No compromise has been confirmed.
+
+Incidents are rated by severity, and the rating sets the speed of the response and who is told. Activity that needs investigation but shows no confirmed compromise is medium: the response team investigates it within hours and handles it with routine reporting. If the investigation finds that an attacker is moving the data, the team raises the rating, and a high or critical rating brings in the incident commander, executives, legal counsel, and the cyber insurer. The sensitivity of the contracts would weigh in that decision, but it does not by itself confirm a compromise.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co., a controller subject to the GDPR, assesses three personal data breaches in the same month:
+
+| Breach | Bear's risk assessment |
+|---|---|
+| A USB drive is lost; its data was encrypted with AES-256, and the key is held only in Bear's key management system | Unlikely to result in a risk to the customers |
+| A spreadsheet of 600 customers' names and work email addresses is emailed to the wrong business partner | Likely to result in a risk, but not a high risk |
+| An attacker copies a database of 9,000 customers' passport numbers | Likely to result in a high risk |
+
+For how many of these breaches must Bear notify the supervisory authority and the affected customers, respectively?
+
+- 1; 1
+  > This notifies the authority only of the high-risk breach. The authority must be told of every breach except one unlikely to result in a risk, which includes the misdirected spreadsheet.
+- [o] 2; 1
+  > The authority must be told of the spreadsheet and passport breaches, and only the passport breach, the one likely to result in a high risk, requires telling the customers.
+- 2; 2
+  > This tells the customers whenever the authority is told. Customers must be told only when the risk to them is high, which applies only to the passport breach.
+- 3; 1
+  > This notifies the authority of every breach. A breach unlikely to result in a risk, such as the encrypted USB drive, need only be documented.
+
+The GDPR sets three tiers. A breach unlikely to result in a risk to individuals is documented but not reported. A breach likely to result in a risk is reported to the supervisory authority within 72 hours of becoming aware of it. A breach likely to result in a high risk is also communicated to the affected people without undue delay, unless an exception applies, such as data that was unintelligible to anyone not authorized to see it. Bear reports the spreadsheet and passport breaches to the authority, tells only the passport customers, and documents all three.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Illini Entertainment has removed ransomware from its accounting servers and closed the flaw the attackers used. It now restores the servers' data from clean backups, checks that the systems work correctly, and returns them to service. Illini's plan follows NIST SP 800-61 Revision 3, which organizes incident response around the CSF 2.0 functions. To which function do these restoration activities belong?
+
+- Protect
+  > Protect is part of the preparation layer: it covers safeguards, such as making the backups in the first place. Restoring operations after an incident belongs to a later function.
+- Detect
+  > Detect finds and analyzes possible incidents. Checking that restored systems work is part of returning them to service, not of detecting an incident.
+- Respond
+  > Respond covers handling a detected incident, including containment and eradication, which Illini has finished. Restoring operations comes next.
+- [o] Recover
+  > Revision 3 maps Revision 2's containment, eradication, and recovery phase to Respond and Recover, and restoring assets and operations falls under Recover.
+
+Revision 3 of SP 800-61 organizes incident response around the six CSF 2.0 functions. Govern, Identify, and Protect form the preparation layer; Detect, Respond, and Recover are the incident response itself. Revision 2's containment, eradication, and recovery phase maps to Respond and Recover: removing the ransomware and closing the flaw were Respond activities, and restoring data from clean backups, verifying the systems, and returning them to service are Recover activities.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+A CPA is testing whether Polar Clinic, a covered entity under HIPAA, followed its incident response plan, which adopts HIPAA's notification rules. One breach of unsecured protected health information was discovered on April 10, Year 2, and affected 800 patients who live in three states, with no more than 400 in any one state. Polar mailed notices to all 800 patients on May 20, Year 2, and reported the breach to HHS only in the log of small breaches it submitted on February 15, Year 3. What should the CPA conclude?
+
+- No exception, since the patients were notified within 60 days
+  > The patient notices were on time, but HIPAA also sets rules for notifying HHS, and Polar's plan adopts them.
+- No exception, since HHS received the log within 60 days of year-end
+  > The year-end log is for breaches affecting fewer than 500 people. With 800 affected, HHS had to be told at the same time as the patients.
+- [o] An operating deviation, since HHS had to be told with the patients
+  > A breach affecting 500 or more people is reported to HHS at the same time as the individual notices. Polar's plan required that, and Polar did not do it.
+- An operating deviation, since the media in each state had to be told
+  > Media notice is required only when more than 500 residents of one state are affected. No state here had more than 400.
+
+HIPAA's notification duties depend on the breach's size. Affected individuals are notified without unreasonable delay and within 60 days of discovery, and Polar's May 20 notices met that. When 500 or more people are affected, HHS is notified at the same time as the individuals; only smaller breaches go in the log reported within 60 days after the end of the calendar year. Media notice is needed only when more than 500 residents of one state are affected. Polar's plan adopts these rules, but Polar treated an 800-patient breach as a small one, so the CPA reports an operating deviation.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc.'s incident response plan requires a lessons-learned review within 30 days after each high-severity incident closes, and it requires the changes the review calls for to be made to the plan and to the SIEM's detection rules. A CPA is testing a phishing incident that closed on March 10. Which evidence best shows that the review's lessons were acted on?
+
+- The incident ticket showing containment within the plan's target time
+  > The ticket shows how the response went during the incident. Post-incident activity begins after the incident closes.
+- An interview in which the response team lead describes the review
+  > Inquiry is a useful start, but on its own it is weak evidence. The CPA needs records that show the changes were made.
+- The lessons-learned report, dated March 28, listing needed changes
+  > The report shows that the review was held within 30 days and what it recommended, but not that the plan or the rules were changed.
+- [o] Plan revision history and SIEM rule changes dated after the review
+  > Dated changes to the plan and the detection rules that match the report's recommendations show that the lessons were acted on, not only identified.
+
+Post-incident activity has two parts: identifying lessons and acting on them. To test the plan's requirement, the CPA inspects the lessons-learned report to confirm that the review took place on time, then traces its recommendations to the plan's revision history and the SIEM's change records, looking for dated changes that carry them out. An interview can explain the review but cannot substitute for those records, and the incident ticket speaks to the response, not to what happened afterward. A recommendation with no matching change would be an operating deviation, and the weakness it addressed could be exploited again.
+
+</MultipleChoice>

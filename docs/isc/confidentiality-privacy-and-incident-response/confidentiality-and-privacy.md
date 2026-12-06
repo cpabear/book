@@ -94,6 +94,31 @@ A hash turns any input into a fixed-length output, and the input cannot be recov
 
 </MultipleChoice>
 
+#### Storing Passwords as Salted Hashes {/* #storing-passwords-as-salted-hashes */}
+
+One everyday use of hashing is storing passwords. A system should not keep passwords in plaintext, and it should not keep them encrypted either, since anyone who obtained the key could decrypt every one. Instead it stores a hash of each password. When a user signs in, the system hashes the password entered and compares the result with the stored hash, so it can check the password without ever keeping it.
+
+A plain hash is not enough, though. The same password always produces the same hash, so an attacker who steals the password table can see which users share a password and can look up common passwords in **rainbow tables**, precomputed lists of the hashes of millions of likely passwords. The defense is a **salt**: a random value, different for each user, that is combined with the password before hashing and stored beside the hash. The salt is not secret. Its job is to make every stored hash unique, so precomputed tables no longer match and the attacker must guess each user's password separately. Systems also use hashing functions designed for passwords, such as bcrypt, scrypt, Argon2, and PBKDF2, which are deliberately slow, so that each guess costs an attacker far more time than one SHA-256 calculation.
+
+**Example:** Two **Polar Inc.** employees happen to choose the same password. Stored as plain SHA-256 hashes, their entries are identical, and cracking one cracks both. With a different random salt for each employee, the two stored hashes have nothing in common.
+
+<MultipleChoice>
+
+Bear Co.'s customer portal has 80,000 accounts and stores each password as an unsalted SHA-256 hash. Bear's security team is concerned that an attacker who copied the password table could use precomputed tables of the hashes of common passwords to recover thousands of passwords at once. Which change best addresses this concern?
+
+- Encrypt each password with AES instead of hashing it
+  > Encryption can be reversed by anyone who obtains the key, so an attacker who steals the table and the key recovers every password. A system needs only to check passwords, never to read them, so it should hash them.
+- Hash each password twice with SHA-256 before storing it
+  > Hashing twice is still unsalted. The same password still produces the same stored value for every user, and an attacker can precompute tables of double hashes just as easily.
+- [o] Hash each password together with its own random salt
+  > A unique salt makes every stored hash different, even for users who share a password, so precomputed tables no longer match and each password must be attacked on its own.
+- Lock each account after five failed sign-in attempts
+  > A lockout limits guessing at the sign-in page. An attacker with a copy of the table guesses offline, where no lockout applies.
+
+Systems store password hashes so that they can check a password without keeping it. Unsalted hashes are vulnerable because the same password always yields the same hash: rainbow tables map the hashes of common passwords back to the passwords, and identical hashes reveal users who share a password. A random salt, different for each user and stored beside the hash, makes every stored hash unique and defeats precomputed tables. The salt need not be secret. Bear should also move to a slow function built for passwords, such as bcrypt or Argon2, so that guessing each salted password is expensive. The number of accounts does not change the answer.
+
+</MultipleChoice>
+
 ### Public Key Infrastructure (PKI) {/* #public-key-infrastructure-pki */}
 
 Asymmetric encryption only works if you can trust that a public key really belongs to the person or website it claims to. **Public key infrastructure (PKI)** provides that trust through **digital certificates**, electronic documents that bind a public key to an identity. A **certificate authority (CA)** verifies the identity and signs the certificate, sometimes relying on a **registration authority (RA)** to do the verification. Certificates that are compromised or no longer valid are revoked and listed on a **certificate revocation list (CRL)**.
@@ -138,6 +163,48 @@ Bear Co. sends payroll files to its payroll provider through a web portal protec
   > TLS uses asymmetric cryptography only to authenticate the server and agree on a session key; fast symmetric encryption protects the data. The portal is a sound control for transit.
 
 Data has two states, each with its own controls. In transit, TLS authenticates the server with asymmetric cryptography, agrees on a symmetric session key, encrypts the data with that key, and protects its integrity, but its protection ends when the file reaches the provider. At rest, the files need full-disk or database encryption, encrypted backups, and access controls. The provider's statement confuses the two states, so Bear should ask how the stored files are protected, for example by reading the provider's SOC 2® report.
+
+</MultipleChoice>
+
+### Key Management {/* #key-management */}
+
+Encryption turns the problem of protecting data into the problem of protecting keys: whoever holds a key can read the data, and whoever loses it loses the data. **Key management** covers a key's whole life. Keys are generated randomly, at the length the algorithm calls for, and distributed only through protected channels. They are stored apart from the data they protect, in a key management system or a **hardware security module (HSM)**, a tamper-resistant device that generates and stores keys and performs encryption inside itself, so the keys never leave it in readable form. They are **rotated**: replaced on a schedule, so that any one key protects a limited amount of data, and at once whenever a compromise is suspected, in which case the data is re-encrypted under the new key. They are backed up securely and separately, because data encrypted under a lost key cannot be recovered. And they are destroyed when they are no longer needed, along with every backup copy.
+
+Key management also depends on **separation of duties**. The administrators who run a database should not also control the keys that protect it, or one person could read everything and hide having done so. Sensitive key operations often require **split knowledge**, so that no one person knows a whole key, and **dual control**, so that two people must act together.
+
+**Example:** **Bear Co.** encrypts its customer database. Its database administrators manage the servers, but the keys sit in an HSM that only two members of the security team can administer, and only together. Bear rotates the keys every year and keeps a backup of each key in a second HSM at its recovery site.
+
+<MultipleChoice>
+
+Kingfisher Industries encrypts its payroll database with AES-256. Dana, one of its database administrators, manages the database servers and also generates, stores, and rotates the encryption keys, which she keeps in a key management system that only she can administer. The keys are rotated every year and backed up at Kingfisher's recovery site. Which weakness does this arrangement show?
+
+- The keys are rotated on a schedule of only once a year
+  > Rotating keys on a set schedule is sound key management. The schedule is not the problem; rotation at once is needed only when a compromise is suspected.
+- The keys are backed up at a second site for recovery
+  > Backing up keys securely and separately is required, because data encrypted under a lost key cannot be recovered.
+- The keys are kept in a system apart from the database
+  > Storing keys apart from the data they protect is what key management calls for, so that a stolen copy of the database cannot be read.
+- [o] One administrator controls both the data and its keys
+  > Dana can reach the encrypted data and holds the keys that decrypt it, so she alone could read every payroll record and hide having done so. Key administration should be separated from database administration.
+
+Key management covers generating, distributing, storing, rotating, backing up, and destroying keys, and it relies on separation of duties. Kingfisher stores its keys apart from the data, rotates them on a schedule, and backs them up, all sound practices. But Dana administers both the database and the only system that holds its keys, so the encryption does not protect the data from her, and no one else can check what she does with the keys. Kingfisher should move key administration to its security team, ideally with dual control, so that no one person controls both the data and its keys.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. encrypts its customer database under a key held in a hardware security module. Its policy rotates keys every two years, and the current key was created eight months ago. Polar then learns that a contractor who helped install the module may have copied the key before his contract ended. His access to Polar's systems was removed on his last day. What should Polar do about the key?
+
+- Keep the key until its scheduled rotation in 16 months
+  > The two-year schedule governs routine rotation. A suspected compromise calls for rotation at once, since anyone holding the key can read data encrypted under it.
+- [o] Replace the key now and re-encrypt the data under the new key
+  > A key that may be in someone else's hands no longer protects the data. Rotating at once and re-encrypting the data means a copy of the old key no longer opens the current database.
+- Copy the key to a second module so that it cannot be lost
+  > Backups protect against losing a key, not against someone else having it. A second copy of a compromised key is still compromised.
+- Rely on the removal of the contractor's access to Polar's systems
+  > Removing his access keeps him out of Polar's systems, but a copied key works wherever the encrypted data turns up, such as in a stolen backup.
+
+Keys are rotated on a schedule so that each key protects a limited amount of data, and at once whenever a compromise is suspected. The contractor may hold a copy of the key, so the database's protection now depends on keeping every copy of the encrypted data away from him, which Polar cannot assure. Polar should generate a new key in the module, re-encrypt the data under it, and retire the old key. The eight months since the last rotation and the 16 months left on the schedule do not matter.
 
 </MultipleChoice>
 
@@ -233,6 +300,33 @@ The methods differ in where they act and whether they can be reversed. Dynamic m
 
 </MultipleChoice>
 
+### Tokenization and PCI DSS Scope {/* #tokenization-and-pci-dss-scope */}
+
+The table above says that tokenization reduces PCI DSS scope. The reason lies in what a token is. A token is generated at random, so it has no mathematical relationship to the card number it replaces: no key or calculation turns a stolen token back into a card number. The only way back is through the token vault, which the tokenization system controls.
+
+PCI DSS applies to the cardholder data environment, the systems that store, process, or transmit card data, and to the systems that could affect its security. A system that holds only tokens, and cannot exchange them for card numbers, holds no card data, so once it is segmented from the systems that do, it can fall outside scope. The token vault, the system that issues tokens, and any application that can submit a token and get the card number back all remain in scope.
+
+Encryption does not give the same result. An encrypted card number is still cardholder data, because anyone with the key can recover it, so a system that stores encrypted card numbers stays in scope for an entity that can decrypt them.
+
+**Example:** **Polar Inc.** sends each customer's card number from its checkout page straight to a tokenization service run by its payment processor, which keeps the number in its vault and returns a token. Polar's order system, customer service screens, and sales reports store only tokens, and none of them can retrieve a card number. Once they are segmented from the checkout systems, they fall outside Polar's PCI DSS scope.
+
+<MultipleChoice>
+
+Bear Co.'s online store sends each card number to a tokenization service, which keeps the number in its vault and returns a random token. Bear's order system, its customer service screens, and its sales analytics warehouse store only tokens. Bear's dispute application can submit a token to the vault and receive the full card number, which Bear needs to answer chargebacks. Each of these systems is segmented from the others. Which of these systems remains within the scope of PCI DSS?
+
+- The order system, which stores a token with every order
+  > A token is random and cannot be turned back into a card number, so a segmented system that stores only tokens holds no card data.
+- The customer service screens, which show tokens to agents
+  > A token reveals nothing about the card number it replaces, so agents who see only tokens see no card data.
+- The analytics warehouse, which holds millions of tokens
+  > The number of tokens does not matter. Millions of random values with no link to card numbers are still not cardholder data.
+- [o] The dispute application, which can retrieve card numbers
+  > Any system that can exchange a token for the card number can reach card data, so it stays in scope along with the vault.
+
+Tokenization reduces PCI DSS scope because tokens are random: they have no mathematical relationship to the card numbers they replace, and only the vault can map them back. A system that stores only tokens and cannot retrieve card numbers holds no cardholder data, so once it is segmented it can fall outside scope. The vault, the system that issues tokens, and any application that can detokenize stay in scope. Bear's dispute application receives full card numbers, so it remains in scope, while the order system, customer service screens, and analytics warehouse do not.
+
+</MultipleChoice>
+
 ---
 
 ## Data Loss Prevention (DLP) {/* #data-loss-prevention-dlp */}
@@ -265,6 +359,31 @@ Kingfisher Industries' network DLP blocks outbound email and web uploads that co
   > Full-disk encryption protects the data if a laptop is lost or stolen. It does nothing to stop an authorized user from copying files to a USB drive.
 
 DLP works only where it can see the data. Network DLP sits where traffic leaves the network; endpoint DLP runs on laptops and workstations and watches copying to USB drives, printing, and uploads from the device; and cloud DLP works inside SaaS and cloud platforms. Kingfisher's gap is on the laptops, off the network, so it needs endpoint DLP with rules that block or log copies of customer data to removable media, built on the same data classes as its network rules.
+
+</MultipleChoice>
+
+### What DLP Cannot See {/* #what-dlp-cannot-see */}
+
+DLP inspects content, so it is blind to content it cannot read, and the largest blind spot is encryption. Most web traffic and much email now travel over TLS, and to a network DLP tool an encrypted session is unreadable: it can see where the traffic is going but not what it carries. The same is true of a file that the user encrypts, or puts in a password-protected archive, before sending it.
+
+Organizations close these gaps in several ways. **TLS inspection** at a web proxy decrypts outbound traffic, lets the DLP tool inspect it, and re-encrypts it before sending it on; because it exposes employees' traffic, policies usually exempt sites such as banks and health care providers and tell employees about the monitoring. **Endpoint DLP** sees data on the device before it is encrypted for sending. And many organizations block, or hold for review, outbound files that DLP cannot open, such as encrypted or password-protected attachments. Content inside images, such as a photo of a document, can be read only if the tool applies optical character recognition first.
+
+**Example:** **Illini Security**'s network DLP blocks email containing Social Security numbers. An employee uploads a spreadsheet of customer Social Security numbers to a personal file-sharing site over HTTPS, and no alert fires, because the upload was encrypted. Turning on TLS inspection at the web proxy, with the usual exemptions, lets the DLP tool see such uploads.
+
+<MultipleChoice>
+
+Kingfisher Industries' DLP rules block outbound email that contains customer account numbers, and its mail gateway inspects every outbound message and attachment. An employee puts a customer list in a password-protected ZIP archive and emails it to a personal address. The email leaves without an alert. Which change best closes this gap?
+
+- Add rules that recognize more formats of account numbers
+  > New patterns cannot match content the tool cannot read. The archive's encryption hides every number, whatever its format.
+- Turn on TLS inspection for all outbound web traffic
+  > TLS inspection decrypts traffic in transit. This file was locked by the employee and sent by email, so decrypting a connection would still leave a locked archive.
+- [o] Block outbound files that DLP cannot open and inspect
+  > A password-protected archive cannot be inspected, so a rule that blocks such files, or holds them for review, closes the gap that pattern rules cannot.
+- Extend cloud DLP to the company's file-sharing service
+  > Cloud DLP watches the company's own cloud platforms. The file left by email, not through the file-sharing service.
+
+DLP inspects content, so encryption it cannot undo blinds it. A password-protected archive hides its contents from the gateway even though the gateway reads every message, so no pattern rule can fire. Kingfisher should treat files it cannot inspect as a risk in themselves: block them, or quarantine them until someone reviews them, and allow exceptions only through an approved process. TLS inspection answers a different problem, traffic encrypted in transit, and new patterns or cloud rules do not reach a locked file sent by email.
 
 </MultipleChoice>
 
@@ -319,6 +438,58 @@ Kingfisher Industries, which is subject to the GDPR, had worldwide annual turnov
   > This adds the two figures together. The GDPR uses whichever of them is higher, not their sum.
 
 At its highest level, the GDPR allows fines of up to €20 million or 4% of the undertaking's worldwide annual turnover for the preceding financial year, whichever is higher. Kingfisher's 4% figure is €300 million × 4% = €12 million, which is lower than €20 million, so the most it can be fined is €20 million. Only a company with worldwide turnover above €500 million faces a maximum above €20 million. Fines are one of the regulatory and legal costs of a breach, alongside lawsuits, settlements, and mandated audits.
+
+</MultipleChoice>
+
+### Putting a Number on Breach Risk {/* #putting-a-number-on-breach-risk */}
+
+The costs above describe what one breach does. To decide how much to spend preventing breaches, organizations also estimate what breaches can be expected to cost each year, using three measures from quantitative risk analysis:
+
+| Measure | Meaning | Calculation |
+|---|---|---|
+| **Single loss expectancy (SLE)** | The expected loss from one occurrence | Asset value × exposure factor (the share of the asset's value one occurrence would destroy) |
+| **Annualized rate of occurrence (ARO)** | How many times a year the event is expected | Once every five years is an ARO of 0.2 |
+| **Annualized loss expectancy (ALE)** | The expected loss per year | SLE × ARO |
+
+A control is worth its cost when it lowers the ALE by more than it costs each year:
+
+$$\text{Value of a control} = \text{ALE before} - \text{ALE after} - \text{Annual cost of the control}$$
+
+**Example:** **Bear Co.** values its customer database at \$4,000,000 and estimates that a breach would cost 50% of that value, so the SLE is \$2,000,000. It expects a breach once every 10 years, an ARO of 0.1, so the ALE is \$200,000. Encrypting the database and adding endpoint DLP would cost \$50,000 a year and cut the expected rate to once every 25 years (an ARO of 0.04), for an ALE of \$80,000. The controls are worth \$200,000 - \$80,000 - \$50,000 = \$70,000 a year, so Bear should adopt them.
+
+The inputs are estimates, often rough ones, and a control can lower the SLE as well as the ARO, as encryption does when it removes notification costs. The method's value is that it states the cost of a control and the risk it removes in the same units.
+
+<MultipleChoice>
+
+Kingfisher Industries values its payment records database at \$6,000,000. It estimates that a breach of the database would destroy 30% of that value, and it expects such a breach once every four years. Kingfisher's cyber insurance policy has a \$5,000,000 limit. What is Kingfisher's annualized loss expectancy for a breach of the database?
+
+- [o] \$450,000
+  > The SLE is \$6,000,000 × 30% = \$1,800,000, and once every four years is an ARO of 0.25, so the ALE is \$1,800,000 × 0.25 = \$450,000.
+- \$1,500,000
+  > This multiplies the database's full value by the ARO, skipping the exposure factor. A breach is expected to destroy only 30% of the value.
+- \$1,800,000
+  > This is the single loss expectancy, the loss from one breach. The annualized figure multiplies it by the ARO of 0.25.
+- \$7,200,000
+  > This multiplies the SLE by 4, treating once every four years as four times a year. The ARO is 1 ÷ 4 = 0.25.
+
+Annualized loss expectancy is the single loss expectancy times the annualized rate of occurrence. The SLE is the asset value times the exposure factor: \$6,000,000 × 30% = \$1,800,000. A breach once every four years is an ARO of 0.25. The ALE is \$1,800,000 × 0.25 = \$450,000. The insurance limit is not part of the calculation, which measures the loss Kingfisher can expect, not what an insurer might repay.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. estimates that a breach of its customer database would cost \$800,000, and it expects one breach every four years. A program of database encryption and endpoint DLP would cost \$90,000 a year and would cut the expected rate of breaches by 80%. The database holds records for 40,000 customers. Measured with annualized loss expectancy, what is the program's annual value to Polar?
+
+- (\$50,000)
+  > This reads "cut the rate by 80%" as cutting it to 80% of today's rate, which leaves an ALE of \$160,000. The program cuts the rate by 80%, to 20% of today's.
+- [o] \$70,000
+  > The ALE falls from \$200,000 to \$40,000, a reduction of \$160,000, and the program costs \$90,000 a year, so its value is \$70,000.
+- \$110,000
+  > This subtracts the program's cost from the ALE before the program, as if the program removed all risk. An ALE of \$40,000 remains.
+- \$160,000
+  > This is the reduction in ALE before the program's \$90,000 annual cost, which must be deducted to find its value.
+
+A control's value is the ALE before it, less the ALE after it, less its annual cost. Before the program, the ALE is \$800,000 × 0.25 = \$200,000. Cutting the rate of breaches by 80% leaves an ARO of 0.25 × 20% = 0.05, so the ALE after is \$800,000 × 0.05 = \$40,000. The program's value is \$200,000 - \$40,000 - \$90,000 = \$70,000 a year, so it is worth adopting. The number of customer records is already reflected in the \$800,000 estimate.
 
 </MultipleChoice>
 
@@ -380,6 +551,31 @@ Bear Co. is designing controls over how it collects, processes, stores, transmit
   > Controls start with classification. Bear cannot protect data appropriately until it knows how sensitive it is, and each later control is set by class.
 
 Data classification comes first because every other control depends on it. A four-level scheme ranks data by the harm disclosure would cause: marketing materials are public, unreleased financial statements confidential, and customer and employee personal data restricted. Once each kind of data has a level, Bear can set controls for each activity by class: notice and consent at collection, least privilege at processing, encryption and retention periods at storage, TLS in transit, and secure deletion at the end of the retention period. DLP rules are then written for the classes that must not leave.
+
+</MultipleChoice>
+
+### Legal Holds {/* #legal-holds */}
+
+A retention schedule says when data must be destroyed, but one thing overrides it: a **legal hold**, also called a litigation hold. When an entity is sued, or reasonably expects to be, or faces a government investigation, it must preserve the records that may be relevant, even if its schedule calls for destroying them. Destroying them anyway is **spoliation** of evidence, which can bring court sanctions and badly damage the entity's case.
+
+Legal counsel issues the hold, describing the matter, the records it covers, and the people who hold them. IT then exempts those records from automated deletion, and the hold is logged in a register. When the matter ends, counsel releases the hold, and the records go back on the normal schedule and are disposed of. A hold covers only the records relevant to the matter, not everything the entity keeps; holding everything would defeat the schedule and add the risks that come with keeping data too long. Privacy law allows for holds: the GDPR's right to erasure does not apply to data needed to establish, exercise, or defend legal claims (Article 17(3)). In a SOC 2® examination, records kept under an approved hold that the disposal control provides for are not a C1.2 deviation.
+
+**Example:** **Bear Co.**'s schedule calls for deleting client files 90 days after an engagement ends. When a former client sues Bear, its general counsel places a hold on that client's files. The deletion job skips them, and every other client's files are deleted on schedule.
+
+<MultipleChoice>
+
+Polar Inc.'s retention schedule calls for deleting each client's files 90 days after the engagement ends, and an automated job runs the deletions every month. Grizzly Inc., whose engagement ended five months ago, has threatened to sue Polar, and Polar's general counsel has placed a legal hold on Grizzly's files. Polar also holds the files of 40 other clients whose engagements ended more than 90 days ago. What should the next deletion job do?
+
+- [o] Skip Grizzly's files and delete the other 40 clients' files
+  > The hold covers only the records relevant to the threatened suit. Grizzly's files are preserved until counsel releases the hold, and the other clients' files are deleted on schedule.
+- Skip all 41 clients' files until the Grizzly matter ends
+  > A hold covers only the records relevant to the matter. Keeping the other 40 clients' files past their retention period breaks the schedule and adds risk for no legal reason.
+- Delete all 41 clients' files, as the retention schedule requires
+  > A legal hold overrides the schedule. Deleting Grizzly's files while the hold is in place is spoliation of evidence and can bring court sanctions.
+- Delete Grizzly's files after keeping an anonymized copy of them
+  > Anonymizing strips out the details the hold exists to preserve, so it destroys the evidence as surely as deletion does.
+
+A legal hold suspends the retention schedule for records relevant to a lawsuit or investigation that is pending or reasonably expected. Grizzly has threatened to sue, so its files must be kept until counsel releases the hold, even though they are past their 90 days. The hold does not reach the other 40 clients, whose files should be deleted as the schedule and criterion C1.2 require. The deletion job should exclude the files listed in Polar's legal hold register and run as usual for everything else.
 
 </MultipleChoice>
 
@@ -478,6 +674,44 @@ A walkthrough compares the observed procedure with the documented requirement. K
 
 </MultipleChoice>
 
+### Walking Through a Data Subject Request {/* #walking-through-a-data-subject-request */}
+
+Requests from people to see, correct, or erase their personal data make a good privacy procedure to walk through, because the requirements are specific and each step leaves a record. Privacy criterion P5 covers access and correction, and the GDPR sets out these rights, and how a controller must handle them, in Articles 12 to 22:
+
+- **Timing.** The controller acts on a request without undue delay and within one month of receiving it. It may extend that by two further months when requests are complex or numerous, but it must tell the person of the extension, and the reasons, within the first month (Article 12(3)).
+- **Identity.** If the controller has reasonable doubts about who is asking, it may ask for information to confirm the requester's identity (Article 12(6)). Sending one person's data to someone posing as that person would itself be a breach.
+- **Recipients.** When it corrects or erases data, the controller tells each recipient to whom it disclosed the data, such as a vendor that mails its catalogs, unless that proves impossible or involves disproportionate effort (Article 19).
+
+A walkthrough traces one request from start to finish and compares each step with the policy and these rules: when the request arrived and was logged, how the requester's identity was confirmed, which systems and vendors were searched or updated, when the reply went out, and how the request was closed.
+
+**Example:** **Kingfisher Industries**, which is subject to the GDPR, receives an erasure request on March 3. The walkthrough shows the request logged that day, the requester's identity confirmed through her account, her data deleted from the customer database and the email platform, the catalog vendor told to delete her address, and a reply sent on March 24, within the one-month limit.
+
+<MultipleChoice>
+
+Illini Entertainment is a controller subject to the GDPR, and its policy adopts the GDPR's rules for requests from data subjects. In a walkthrough, an auditor traces a request to erase a customer's data, which she was entitled to have erased. The file shows these steps:
+
+| Date | Step |
+|---|---|
+| April 2 | Request received by email from the address on her account, and logged |
+| April 3 | Identity confirmed with a code sent to that address |
+| April 15 | Her records deleted from Illini's ticketing and customer databases |
+| April 20 | Reply sent telling her the erasure is complete |
+
+The marketing vendor that holds her email address to send Illini's newsletters was not told of the erasure. Which part of Illini's handling departs from the GDPR's requirements?
+
+- Confirming her identity before acting on the request
+  > A controller with reasonable doubts about a requester's identity may ask for information to confirm it. A code sent to the address on file is a proportionate check that keeps her data from an impostor.
+- Deleting her records 13 days after her request arrived
+  > The GDPR requires action without undue delay and within one month. Deleting the records 13 days after the request is within that period.
+- Sending the reply 18 days after the request arrived
+  > The reply went out well within the one-month limit and told her what action was taken, as the GDPR requires.
+- [o] Leaving the marketing vendor uninformed of the erasure
+  > A controller that erases data must tell each recipient to whom the data was disclosed, unless that is impossible or involves disproportionate effort. Nothing suggests either here, and the vendor still holds her address.
+
+A walkthrough compares each observed step with the requirement. Illini logged the request at once, confirmed the requester's identity in a reasonable way, deleted her records, and replied within one month of receipt, all as Article 12 requires. But Article 19 also requires a controller that erases data to tell each recipient to whom it disclosed the data, unless that proves impossible or involves disproportionate effort. The newsletter vendor still holds her email address, so the erasure is incomplete. Illini should notify the vendor, and its procedure should list the recipients to be told of each erasure.
+
+</MultipleChoice>
+
 ---
 
 ## Summary {/* #summary */}
@@ -512,3 +746,162 @@ A walkthrough compares the observed procedure with the documented requirement. K
 3. The DLP **rules were incomplete**: the tool can block only the kinds of data it is set to recognize. Illini Security should have classified all of its sensitive data (card data, personal data, health information, intellectual property) first, written DLP rules for each class, and tested that each rule actually detects its data type.
 
 :::
+
+---
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Every night, Bear Co. sends Polar Inc. a 40-gigabyte file of transaction data over the internet. Each company has its own public and private key pair, and each has the other's public key. Bear wants the file encrypted quickly and readable only by Polar. Which approach should Bear use?
+
+- Encrypt the whole file with RSA under Polar's public key each night
+  > Only Polar could read the file, but asymmetric encryption is slow and computationally heavy, which makes it a poor fit for 40 gigabytes a night.
+- [o] Encrypt it with AES, and send the AES key under Polar's public key
+  > The fast symmetric algorithm handles the bulk data, and encrypting its key with Polar's public key means only Polar's private key can unlock it. This is how real systems combine the two.
+- Encrypt it with an AES key that Bear sends Polar by email every month
+  > AES is fast enough, but sending the secret key by ordinary email exposes it. That is the key distribution problem asymmetric encryption solves.
+- Hash it with SHA-256, and send the hash along with the file
+  > A hash lets Polar check that the file was not changed, but it does not hide the file's contents from anyone who intercepts it.
+
+Symmetric encryption is fast but needs a safe way to share its key; asymmetric encryption solves key distribution but is slow. Real systems combine them. Bear encrypts each night's file with a new AES key and encrypts that key with Polar's public key, so only Polar's private key can recover the AES key, and with it the file. RSA alone would be too slow for 40 gigabytes, emailing an AES key exposes it, and a hash protects integrity, not confidentiality.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+When a customer's browser connects to Bear Co.'s website over TLS, Bear's server presents its public key so that the two can agree on a session key. What lets the browser trust that the public key really belongs to Bear?
+
+- [o] A certificate for Bear's site, signed by a certificate authority
+  > A certificate authority verifies Bear's identity and signs a certificate binding Bear's name to the public key. The browser checks that signature, and that the certificate has not expired or been revoked.
+- The session key that the browser and the server agree on for the visit
+  > The session key protects the data once the connection is set up. It is agreed on only after the browser accepts the server's public key, so it cannot vouch for that key.
+- Bear's private key, which the server sends along with its public key
+  > A private key never leaves its owner. A server that sent out its private key would let anyone impersonate it.
+- A SHA-256 hash of the public key, posted on Bear's own home page
+  > A hash posted on a website proves nothing about who posted it. An attacker who controls the connection could show a hash of the attacker's own key.
+
+TLS uses asymmetric cryptography to authenticate the server and agree on a session key, then symmetric encryption for the data. Authentication rests on public key infrastructure: a certificate authority, sometimes relying on a registration authority, verifies that the site belongs to Bear and signs a digital certificate binding Bear's identity to its public key. The browser trusts the certificate authority, so it can trust the key, unless the certificate has expired or appears on a certificate revocation list. Without that signed certificate, a public key is only a claim.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kingfisher Industries replaces customers' names and email addresses with random customer codes before giving purchase data to its analysts. The table that links each code to a customer is kept in a separate system that the analysts cannot reach. The data covers three years of purchases by 200,000 customers. How should Kingfisher treat the analysts' data under its privacy commitments?
+
+- As anonymized data, since the link table sits in another system
+  > Anonymization removes identifying information permanently. Here the link still exists and Kingfisher holds it, so the data is pseudonymized, not anonymized.
+- As confidential business data only, since it names no one
+  > The data is confidential, but that does not end its privacy status. Privacy turns on whether the people can be identified, and Kingfisher can identify every one of them.
+- [o] As personal information, since Kingfisher can link it back
+  > Pseudonymization replaces identifiers but keeps a link back. Because Kingfisher can reidentify the customers, the data remains personal information, and its privacy commitments still apply.
+- As tokenized data, which the vault keeps outside privacy rules
+  > Tokenization, like pseudonymization, can be reversed by whoever controls the link. Neither takes personal data outside privacy rules.
+
+Pseudonymization replaces identifiers with artificial ones and keeps the link back separately. It is a sound protection, since the analysts cannot see who the customers are, but the data still relates to identifiable people, because Kingfisher can use the link table to reidentify them. It therefore remains personal information, subject to Kingfisher's commitments on use, retention, and disposal, and it is still personal data under the GDPR. Only anonymization, which removes the link permanently, takes data outside privacy rules. The size of the data set does not change the answer.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co.'s DLP tool lets an email with a spreadsheet of 300 employees' Social Security numbers go to Bear's payroll provider, but it blocks the same spreadsheet when an employee addresses it to a personal webmail account. Both emails are sent from the same laptop on the same day. Which DLP step accounts for the different treatment?
+
+- Inspecting content for patterns such as Social Security numbers
+  > Content inspection finds the same 300 numbers in both emails, so it cannot explain why one went through and the other was blocked.
+- [o] Considering context, such as who is sending the data and to whom
+  > The content is identical; the recipient is not. DLP weighs who is sending, to whom, and where, so a transfer to an approved payroll provider is allowed while the same data bound for personal webmail is blocked.
+- Enforcing policy by blocking, quarantining, or encrypting messages
+  > Enforcement carries out the decision. The decision itself, to allow one email and block the other, comes from weighing the context.
+- Classifying the spreadsheet as restricted when it is first created
+  > The spreadsheet has one classification, whichever email carries it. Classification tells DLP what to look for, not where the data may go.
+
+DLP works in three steps. It inspects content for patterns such as Social Security numbers, considers context such as the sender, the recipient, and the destination, and enforces policy by blocking, quarantining, encrypting, or alerting. Both emails carry the same content from the same laptop, so the difference is the recipient: an approved payroll provider is an expected destination for payroll data, and personal webmail is not. Context lets DLP stop leaks without blocking the transfers the business relies on.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. expects two of its sales laptops, each holding customer data, to be stolen each year. The drives are unencrypted, and each theft costs \$400,000: \$300,000 to notify customers and pay for credit monitoring, and \$100,000 to investigate and replace the laptop. Polar's counsel advises that if every drive used full-disk encryption, with the keys kept in Polar's key management system, a theft would require no notices. Measured with annualized loss expectancy, by how much would encryption reduce Polar's expected annual loss from stolen laptops?
+
+- \$200,000
+  > This is the annualized loss expectancy that remains after encryption, two thefts a year at \$100,000 each, not the reduction.
+- \$300,000
+  > This is the notification cost avoided on one theft. Polar expects two thefts a year, so the annual saving is twice that.
+- [o] \$600,000
+  > Encryption removes \$300,000 of notification and monitoring costs from each theft, and Polar expects two a year, so the ALE falls from \$800,000 to \$200,000.
+- \$800,000
+  > This assumes encryption removes every cost of a theft. Polar still investigates each loss and replaces the laptop.
+
+Before encryption, the single loss expectancy is \$400,000 and the annualized rate of occurrence is 2, so the ALE is \$800,000. Encryption with the keys kept elsewhere leaves the stolen data unreadable, so the notification and credit monitoring costs fall away, but Polar still investigates and replaces each laptop: the SLE falls to \$100,000 and the ALE to \$200,000. The reduction is \$800,000 - \$200,000 = \$600,000 a year, which Polar would compare with the annual cost of encrypting its laptops.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kingfisher Industries is disposing of 300 laptops with solid-state drives and 60 magnetic backup tapes, all of which it owns and none of which will be reused. The data on them was never encrypted. Kingfisher wants a single sanitization method that leaves the data unrecoverable on every item, even with laboratory techniques. Which method should it use?
+
+- Clearing, by overwriting all of the stored data with zeros
+  > Clearing defeats ordinary recovery tools, not laboratory techniques, and overwriting is unreliable on solid-state drives, which spread data across spare blocks that overwriting cannot reach.
+- Crypto-shredding, by destroying the encryption keys
+  > Crypto-shredding works only for data that was stored encrypted from the start. This data never was.
+- Degaussing, by exposing the media to a strong magnetic field
+  > Degaussing erases magnetic tapes but does nothing to solid-state drives, which store data electronically.
+- [o] Destruction, by shredding or disintegrating the media
+  > Physical destruction defeats every recovery technique on every kind of media, and Kingfisher will not reuse any of it.
+
+NIST's media sanitization guidance describes three levels: clear, purge, and destroy. Degaussing purges magnetic media only, overwriting is unreliable on solid-state drives, and crypto-shredding needs data that was encrypted from the start. Shredding or disintegrating works on both the drives and the tapes and suits media that will not be reused. Whatever the method, Kingfisher should document the destruction of each item.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. keeps each client's data in a cloud database, encrypted under a separate key for each client that Bear holds in its key management system. When a contract ends, Bear crypto-shreds the client's data by deleting that client's key from the system. A review finds that the system also copies every key to a backup hardware security module at Bear's recovery site, and that deletions are not passed on to the backup. Has Bear made former clients' data unrecoverable?
+
+- [o] No, because the backup copy of each key can still decrypt the data
+  > Crypto-shredding works only if every copy of the key is destroyed. The backup module still holds the keys, so the encrypted data in the database, its replicas, and its backups can still be read.
+- No, because crypto-shredding works only on media that Bear owns
+  > Crypto-shredding destroys keys, not media, which is why it is often the only practical method in the cloud, where the customer cannot reach the provider's drives.
+- Yes, because the key in the key management system has been deleted
+  > Deleting one copy of a key is not enough. As long as a backup copy survives, so does the ability to decrypt the data.
+- Yes, because the data was encrypted from the start with a separate key
+  > Encryption from the start and separate keys are what make crypto-shredding possible, but they do not complete it. Every copy of each key must also be destroyed.
+
+Crypto-shredding makes data unrecoverable by destroying the keys that decrypt it, which reaches every encrypted copy, including replicas and backups the customer cannot touch. Key management also calls for backing keys up, so destroying a key means destroying every copy of it, backups included. Bear's backup module still holds the keys, so the former clients' data can still be decrypted. Bear should extend its deletion procedure to the backup module and document the destruction of every copy.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co.'s privacy notice says that it collects customers' names, addresses, and payment details to fill their orders. Its new checkout page also requires every customer to enter a date of birth and an employer's name, which Bear never uses and has no plan to use. The extra data is encrypted and kept only as long as the order records. Bear's SOC 2® examination includes the privacy category. Which group of privacy criteria does the checkout page most directly fail to meet?
+
+- Notice (P1)
+  > Adding the fields to the notice would not cure the problem. The data serves none of Bear's purposes, and collection should be limited to what those purposes need.
+- [o] Collection (P3)
+  > Personal information is to be collected only for the purposes identified. Dates of birth and employers serve none of Bear's stated purposes, so collecting them fails the collection criteria.
+- Use, retention, and disposal (P4)
+  > Bear never uses the extra data and keeps it no longer than the order records, so nothing here is misuse or over-retention. The failure happens earlier, at collection.
+- Access (P5)
+  > Access covers people's ability to see and correct their personal information. Nothing in the facts concerns access.
+
+Controls over personal data start at collection: an entity collects only the data its stated purposes need. Privacy criterion P3 makes the same point, requiring personal information to be collected only for the purposes identified. Bear's notice names filling orders as the purpose, and a date of birth and an employer do nothing for it, so the checkout page fails P3. Encrypting the extra data and limiting its retention reduce the harm, but every unneeded field is one more that can be breached. Bear should stop requiring the fields and dispose of what it has collected.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In a walkthrough of Kingfisher Industries' procedure for privacy complaints, an auditor finds that complaints sent through the website's privacy form are logged in a ticket system, as the policy requires. The form was added in Year 1. None of the 25 complaints logged in Year 2 was assigned to anyone, investigated, or answered, because the procedure names no one to handle them. Which group of privacy criteria does this finding most directly relate to?
+
+- Notice (P1)
+  > The notice tells people about the entity's privacy practices, perhaps including how to complain. The finding is that complaints received go unhandled, which is a different matter.
+- Access (P5)
+  > Access covers people's ability to see and correct their personal information. The finding concerns complaints, not access requests.
+- Disclosure and notification (P6)
+  > P6 covers disclosures to third parties and notices of breaches. No disclosure or breach is at issue.
+- [o] Monitoring and enforcement (P8)
+  > P8 covers monitoring compliance and handling privacy inquiries and complaints. Complaints that are logged but never answered fall squarely under it.
+
+A walkthrough compares the observed procedure with the documented policy. Kingfisher's procedure logs complaints but stops there, because no one is assigned to handle them. Privacy criterion P8 calls for the entity to monitor compliance with its privacy commitments and to address inquiries and complaints. Because the procedure assigns no one, the finding is a design deficiency rather than an operating deviation, and Kingfisher should name an owner for complaints and set a deadline for answering them.
+
+</MultipleChoice>
