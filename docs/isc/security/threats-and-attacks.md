@@ -53,6 +53,23 @@ Classify a threat agent by answering two questions. Internal threats come from p
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+A security researcher with no connection to Polar Inc. probes Polar's customer portal without asking Polar's permission and finds that it is open to SQL injection. She copies no data, asks for no payment, and promotes no cause. She emails Polar's security team a description of the flaw so that it can be fixed. How is this researcher best described?
+
+- Black-hat hacker
+  > A black-hat hacker breaks in for gain or to cause harm. The researcher took nothing, asked for nothing, and reported the flaw.
+- [o] Gray-hat hacker
+  > A gray-hat hacker probes without permission but without malicious intent. Reporting the flaw does not cure the lack of permission.
+- Hacktivist
+  > A hacktivist attacks to promote a political or social cause. The researcher promoted no cause.
+- White-hat hacker
+  > A white-hat hacker tests systems with the owner's permission, as a penetration tester does. Polar never gave permission.
+
+Hackers are sorted by intent and by permission. A black hat breaks in for gain or harm, a white hat tests with the owner's permission, and a gray hat probes without permission but without malicious intent. The researcher's intent was good, since she took nothing and reported the flaw, but she never had Polar's permission, and permission is what separates a white hat from the rest. That makes her a gray-hat hacker.
+
+</MultipleChoice>
+
 ---
 
 ## Types of Attacks {/* #types-of-attacks */}
@@ -177,6 +194,23 @@ Social engineering attacks are told apart mainly by their medium and their targe
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+One morning, several USB drives labeled "Executive Bonuses - Confidential" are found in the parking lot of Grizzly Inc.'s headquarters. An accounts payable clerk picks one up and plugs it into her office computer to see what is on it. The drive installs malware that gives an outside attacker remote access to her computer. No one contacted the clerk beforehand. Which type of social engineering attack is this?
+
+- [o] Baiting
+  > Baiting leaves infected media, such as USB drives, where someone will find them and plug them in. The tempting label is the bait.
+- Pretexting
+  > Pretexting invents a believable scenario to win a person's trust and extract information. No one spoke to or contacted the clerk.
+- Spear phishing
+  > Spear phishing is a targeted email that uses personal details. Here the malware arrived on a drive left in the parking lot.
+- Tailgating
+  > Tailgating is following an authorized person through a secured door. The attacker never entered the building; the clerk carried the drive in herself.
+
+Social engineering attacks are told apart by their medium. Baiting is the physical one: the attacker leaves infected media where people will find it and relies on curiosity, often helped by a label like "bonuses" or "layoffs", to get it plugged in. Pretexting needs a conversation, phishing needs a message, and tailgating is a physical attack on a door. The defenses are training employees never to plug in found media and technical controls that block unknown USB storage devices.
+
+</MultipleChoice>
+
 ### Web Application and Mobile Device Attacks {/* #web-application-and-mobile-device-attacks */}
 
 **Web application attacks** exploit weaknesses in web-based software. The main examples, SQL injection and cross-site scripting, are techniques covered in the next section. Two others are **cross-site request forgery**, which tricks a logged-in user's browser into performing an action the user did not intend, and **session hijacking**, which steals or predicts a session token to impersonate a logged-in user.
@@ -293,6 +327,23 @@ The blueprint's stages are reconnaissance, gaining access, escalation of privile
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+An attacker targeting Panda Industries spends two weeks studying Panda's website, press releases, and employees' social media profiles, and learns that Panda's purchasing staff use an older version of a spreadsheet program. The attacker then builds a spreadsheet, made to look like a supplier's price list, containing code that exploits a flaw in that version. The attacker has not yet sent the file to anyone at Panda. Under the Lockheed Martin Cyber Kill Chain, which step has the attacker most recently completed?
+
+- Delivery
+  > Delivery is sending the payload to the target, for example by email. The file has not been sent.
+- Exploitation
+  > Exploitation is the payload running on the victim's system. That cannot happen until someone at Panda opens the file.
+- Reconnaissance
+  > The two weeks of studying Panda's website and employees were reconnaissance. Building the malicious file came after it.
+- [o] Weaponization
+  > Weaponization is building the malicious payload. The attacker has turned what reconnaissance revealed into a booby-trapped spreadsheet but has not sent it.
+
+The Cyber Kill Chain's seven steps are reconnaissance, weaponization, delivery, exploitation, installation, command and control, and actions on objectives. The attacker finished reconnaissance (learning about Panda and its software) and then weaponization (building a spreadsheet that exploits the flaw). Delivery, the next step, would be emailing the file to Panda's purchasing staff. Weaponization happens on the attacker's own systems, so Panda cannot see it; its best chances to break the chain come at delivery (email filtering and trained staff) and exploitation (patching the spreadsheet program).
+
+</MultipleChoice>
+
 ---
 
 ## Cloud, IoT, and Mobile Risks {/* #cloud-iot-and-mobile-risks */}
@@ -380,6 +431,23 @@ Mobile devices carry corporate data outside the organization's physical perimete
 | **Data leakage** | Corporate data drifts into personal cloud storage, messaging apps, or screenshots |
 
 **Example:** A **Kingfisher Industries** employee reads company email on a personal phone over a coffee shop's public Wi-Fi without using a VPN. An attacker on the same network intercepts the traffic and captures the employee's email password: a **man-in-the-middle attack** made possible by unsecured Wi-Fi on an unmanaged device.
+
+<MultipleChoice>
+
+Kodiak Corp. issues company-owned smartphones to its sales staff and installs updates on them automatically. A sales manager uses a tool downloaded from the internet to remove the phone manufacturer's restrictions so that he can install a game that is not offered in the official app store. The phone holds Kodiak's customer contact list and signs in to Kodiak's email. Which mobile risk has the sales manager created?
+
+- Bring your own device (BYOD)
+  > BYOD is the risk of personal devices used for work. Kodiak owns this phone.
+- Data leakage
+  > Data leakage is corporate data drifting into personal storage, messaging apps, or screenshots. Nothing suggests the manager moved any data.
+- [o] Jailbreaking or rooting
+  > Removing the manufacturer's restrictions is jailbreaking (on iPhones) or rooting (on Android phones). It disables the phone's built-in protections and lets apps from outside the official store run.
+- Outdated software
+  > Kodiak installs updates automatically, so the phone is not missing patches.
+
+Removing the manufacturer's restrictions on a phone, called jailbreaking or rooting, disables protections such as app review and the separation that keeps one app from reading another's data. A game from outside the official store could then steal the customer list or the email credentials. Because Kodiak owns the phone, the risk is not BYOD, and because updates install automatically, the phone is not out of date. Mobile device management can detect jailbroken or rooted phones and block them from company email and data.
+
+</MultipleChoice>
 
 ---
 
@@ -478,6 +546,23 @@ Panda Industries installs a routine update to its network monitoring software, d
   > Credential stuffing tries stolen passwords in bulk against a login page. No passwords were used; the backdoor came with the update.
 
 Every connection to an outside party is a path in, including the software and hardware an organization buys. In a supply chain compromise, the attacker targets a trusted supplier so that the supplier's own product carries the attack. Because the update was signed after the backdoor was inserted, checking the signature would not have caught it, which is why the controls also include vendor due diligence, tracking of third-party components, and limiting and monitoring what the vendor's software can reach on the network.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Illini Entertainment's ticketing website lets customers sign in with an email address and a password. Over one weekend, the site receives 400,000 sign-in attempts from thousands of different internet addresses, using email and password pairs that were leaked in breaches at other companies. Hundreds of customer accounts are taken over because their owners reused the same passwords. The site already sits behind a web application firewall and requires passwords of at least 12 characters. Which additional control would best address this threat?
+
+- A longer minimum password length for customer accounts
+  > The attackers are using passwords that already work. A longer minimum applies only to new passwords and does not stop a reused password that is long enough.
+- A vendor risk assessment of the ticketing software provider
+  > Vendor assessments address threats that come through a vendor. The attack came through stolen customer credentials, not through Illini's software provider.
+- [o] Multi-factor authentication for customer sign-ins
+  > This is credential stuffing: trying stolen passwords in bulk. A second factor means a stolen password alone no longer opens the account.
+- Segmentation of the network that hosts the website
+  > Segmentation limits how far an attacker can move inside a network. The attackers signed in to customer accounts through the front door.
+
+Trying passwords leaked elsewhere in bulk against a login page is credential stuffing, a typical threat to customer portals. It works because people reuse passwords, so the strength of the password does not matter once it has leaked. The controls for customer portals are web application firewalls, rate limiting, and multi-factor authentication. Illini already has a firewall, and attempts spread over thousands of addresses make limits per address less effective, so multi-factor authentication is the control that best stops a stolen password from opening an account.
 
 </MultipleChoice>
 

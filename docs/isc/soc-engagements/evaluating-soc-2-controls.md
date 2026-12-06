@@ -84,6 +84,23 @@ An operating deviation is an instance in which a suitably designed control did n
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Inc.'s control requires the change manager to approve each production change before it is deployed (CC8.1). The control provides no other approval path. Of 25 changes the service auditor sampled, 23 have the change manager's prior approval. The other 2 were approved before deployment by a senior developer while the change manager was on vacation; the developer had no authority to approve changes. Neither change caused a problem. How should the service auditor classify the 2 changes?
+
+- As neither, since both changes were approved before deployment
+  > An approval counts only if it comes from someone the control authorizes. The developer had no such authority, so the control did not operate as designed.
+- As neither, since neither change caused a problem
+  > Whether harm occurred is not the test. The question is whether the control operated as designed for these changes, and it did not.
+- As a design deficiency, since the control has no backup approver
+  > Approval by the change manager before every deployment would meet CC8.1 if performed every time. The missing backup explains why these instances failed; it is the cause of the deviations, not a flaw that keeps the control from meeting the criterion.
+- [o] As operating deviations, since the approver lacked authority
+  > A suitably designed control that is performed by someone without the required authority has not operated as designed. Each change is an operating deviation.
+
+An operating deviation is an instance in which a suitably designed control did not operate as designed: skipped, performed late, or performed by someone without the required authority. Unlike an emergency path that a control itself provides for, approval by someone the control does not authorize is a deviation, whether or not the change caused harm. The cause, an absence with no backup assigned, touched every change made that week, so the service auditor would examine all changes deployed during the vacation and report the deviations with the number of items tested.
+
+</MultipleChoice>
+
 ### Type 1 and Type 2 Engagements {/* #type-1-and-type-2-engagements */}
 
 A **Type 1** report covers design and implementation **as of a date**. It has no tests of operation and so no operating deviations, but a design deficiency goes straight to the design opinion. A **Type 2** report covers a **period** and adds operating effectiveness. There, a design deficiency affects both parts of the opinion for its criterion, because a control that could not meet the criterion even when performed perfectly cannot have operated effectively to meet it.
@@ -244,6 +261,23 @@ Another control can carry a criterion only if it is in the description, was test
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co. commits to disabling a departing user's access within 24 hours of termination (CC6.2). Its automated removal control was late for 4 of 25 sampled departures, more than the service auditor's methodology tolerates. Management points to a second control in Bear's description: each evening, the identity team compares the terminations HR recorded that day with the list of active accounts and disables any it finds. The service auditor tested that comparison and found no evidence that it was performed on 3 of 25 days sampled, also more than the methodology tolerates. Can the evening comparison support a conclusion that CC6.2 was met?
+
+- Yes, since it is in the description and runs every day
+  > Being in the description is only one of the conditions. The comparison must also have been tested and operated effectively, and the test found too many days without it.
+- No, since a manual control cannot back up an automated one
+  > Nothing limits redundant controls by type. A manual control can carry a criterion if it is in the description, was tested and operated effectively, and addresses the risk in time.
+- No, since an evening check is too late for the commitment
+  > A comparison each evening of that day's terminations would disable access the same day, within 24 hours, so timing is not the problem.
+- [o] No, since it did not operate effectively
+  > Another control can carry the criterion only if it operated effectively. Three missed days in 25 are more than the methodology tolerates, so the comparison cannot fill the gap.
+
+A redundant or compensating control counts only if it is in the description, was tested and operated effectively, and addresses the same risk in time to meet the commitment. Bear's evening comparison is described and would act within 24 hours, but it failed the middle condition. With neither control operating effectively and nothing else in place, CC6.2 is not met, and the deviations in both controls are reported in the results.
+
+</MultipleChoice>
+
 ### Is the Criterion Still Met? {/* #is-the-criterion-still-met */}
 
 The conclusion that drives the opinion is reached for the criterion as a whole, considering every control that addresses it. The service auditor weighs the deviation rate against the tolerable rate along with qualitative factors: whether privileged access or sensitive data was involved, how long the failure lasted, whether it was intentional, and whether a commitment actually failed. Whether harm occurred is not the test.
@@ -262,6 +296,23 @@ Bear Co.'s security team is supposed to review a report of failed sign-in attemp
   > A redundant control counts when it is in the description, was tested and operated effectively, and addresses the same risk in time. An automated alert on repeated failed sign-ins does all of that.
 
 A control that did not operate effectively does not decide the opinion by itself. The conclusion is reached for the criterion as a whole, considering every control that addresses it. Another control can carry the criterion only if it is in the description, was tested and operated effectively, and addresses the same risk in time to meet the commitment. An automated SIEM alert on repeated failed sign-ins meets all three conditions. The 3 deviations in the daily review are still reported in the results, with the 40 days tested.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. commits to disabling a departing user's access within 24 hours of termination (CC6.2). After extending its sample, the service auditor finds 1 late removal in 40 departures, within the rate its methodology tolerates. The account was disabled 5 days after the user left. In deciding whether CC6.2 was met, which additional finding would weigh most toward a conclusion that it was not met?
+
+- [o] The account removed late had privileged access to production
+  > The conclusion weighs qualitative factors along with the deviation rate, and privileged access is one of them. An administrator account left active for 5 days is a far greater risk than an ordinary one.
+- Bear has since automated the removal of departing users' access
+  > A fix made after the deviation does not change what happened during the period. It belongs in management's response, not in the evaluation of the criterion.
+- The departed user never signed in after leaving Bear
+  > Whether harm occurred is not the test. Nothing happening on the account is good fortune, and it does not weigh toward either conclusion.
+- The deviation will be described in the results of tests
+  > Every deviation is reported, whether or not the criterion is met, so reporting it says nothing about the conclusion.
+
+Whether a criterion is met is decided for the criterion as a whole, weighing the deviation rate against the tolerable rate along with qualitative factors: whether privileged access or sensitive data was involved, how long the failure lasted, whether it was intentional, and whether a commitment actually failed. One late removal in 40 is within the tolerable rate, but a privileged account left active for 5 days could lead the service auditor to conclude that CC6.2 was not met. Remediation, the absence of harm, and the reporting of the deviation do not enter the evaluation.
 
 </MultipleChoice>
 
@@ -300,6 +351,23 @@ Three planning choices drive the sample size for a test of controls: the tolerab
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP tests Polar Inc.'s daily review of the backup job report. Its methodology, whose sample sizes are built around tolerating about 1 failure in 10, calls for 25 of the period's 365 days, and the sample comes back with no deviations. The same review had no exceptions in last year's examination. Why does the clean sample support a conclusion that the review operated effectively?
+
+- It proves the review was performed on every day of the period
+  > A sample gives reasonable assurance, not proof. The other 340 days were not inspected, and a few of them could have been missed.
+- It covers a large share of the period's 365 days
+  > Twenty-five days is under 7% of the period. The sample size comes from the tolerable rate, not from the share of the population tested.
+- [o] A 10% failure rate would rarely produce 25 clean days
+  > If the review failed 1 day in 10, a random sample of 25 would come back clean only about 7% of the time. A clean result makes a rate that high unlikely.
+- Combined with last year's results, it covers two full periods
+  > Evidence from prior engagements does not reduce or add to the testing of operating effectiveness in the current period.
+
+If the review truly failed 10% of the time, the chance that 25 randomly chosen days would all be clean is $0.9^{25}$, about 7%. So a clean sample is strong evidence that the failure rate is lower: at 90% confidence, a clean sample of 25 shows a population deviation rate of no more than 8.8%, within the roughly 10% the sample sizes are built to tolerate. The size of the sample, not its share of the population, gives this assurance, and last year's results play no part.
+
+</MultipleChoice>
+
 ### Testing Automated Controls {/* #testing-automated-controls */}
 
 An automated control, such as a setting that rejects short passwords or a job that disables accounts when HR records a termination, does the same thing every time until someone changes it. So instead of drawing a sample, the service auditor tests it once for each condition it is meant to handle (a password one character too short is rejected; a recorded termination leads to a disabled account), often called a test of one. That single test speaks for the whole period only if the general IT controls around the automated control operated effectively all period: changes to its settings or code were authorized, tested, and approved (CC8.1), and only authorized people could make them (the logical access criteria in CC6).
@@ -320,6 +388,23 @@ Polar Inc.'s identity platform is configured to reject any password shorter than
   > A setting that rejects short passwords is suitably designed for the criterion. The open question is whether it stayed in place all period, which is a matter of operation.
 
 An automated control can usually be tested once, because it does the same thing every time until someone changes it. That reasoning holds only if the general IT controls over changes to it operated effectively all period. When they did not, the service auditor obtains direct evidence that the control stayed as designed throughout the period, or tests it at several points. The change management deviations are reported under the change management control and evaluated against CC8.1.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc.'s identity platform automatically disables a user's accounts when HR records a termination (CC6.2). The service auditor's tests found that the change management controls (CC8.1) and the logical access controls over the platform's configuration (CC6) operated effectively all period. HR recorded 210 terminations during the period. What is the least testing of the automated control's operation that would ordinarily support a conclusion that it operated effectively throughout the period?
+
+- Inquiry of the identity manager about how the control works
+  > Inquiry alone never supports a conclusion on operating effectiveness. It must be combined with inspection, observation, or reperformance.
+- [o] Tracing one recorded termination to its disabled accounts
+  > An automated control does the same thing every time until someone changes it. With the general IT controls over changes and access effective all period, a test of one speaks for the whole period.
+- A random sample of 25 terminations drawn across the period
+  > A sample of 25 is the size for a manual control performed many times a day. An automated control does not vary from item to item, so sampling adds little.
+- Examination of all 210 terminations recorded in the period
+  > Testing every termination would support the conclusion, but it is far more than needed. The test of one, backed by effective general IT controls, already does.
+
+An automated control is tested once for each condition it is meant to handle, often called a test of one: here, that a recorded termination leads to disabled accounts. That single test covers the whole period only because the general IT controls around the control operated effectively all period: changes to its settings or code were authorized, tested, and approved (CC8.1), and only authorized people could make them (CC6). Had those controls failed, the service auditor would need direct evidence about the rest of the period.
 
 </MultipleChoice>
 
@@ -353,6 +438,23 @@ Polar Inc.'s control requires a second engineer to approve each production chang
   > A fix is management's statement about events after the deviations. It belongs in management's response in the other information section, not in the service auditor's results.
 
 When a test finds deviations, the results state the extent of testing, including the number of items tested, and the number and nature of the deviations, even if the service auditor concludes that the criterion was met. The entry is factual and in the service auditor's voice; adding the cause, where the service auditor has identified it, helps users. Conclusions about significance belong in the opinion, and management's fixes belong in its own response.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc.'s database administrator reviews and signs a daily report of changes to database permissions (CC6.3). The service auditor inspected the signed report for a random selection of 25 of the 365 days in the period and found no deviations. Which test description should appear next to the control in Polar's SOC 2® report?
+
+- "Tested the daily review and determined that it operated effectively."
+  > A test description says what the service auditor did, not what it concluded. The conclusion belongs in the opinion, and the entry omits the number of days tested.
+- [o] "Inspected the signed report for a sample of 25 of the 365 days."
+  > It names the procedure (inspection), shows that it covered a selection rather than all items, and gives the number tested.
+- "Inquired of the database administrator about the daily review."
+  > Inquiry alone cannot support operating effectiveness, and this leaves out the inspection the service auditor actually performed.
+- "Inspected the signed reports and noted that each was reviewed."
+  > It names the procedure but not whether it covered all items or a selection, or how many were tested.
+
+Each entry gives the criterion, the control as stated in the description, the test performed, and the results. The test description says what the service auditor did (inquiry, inspection, observation, or reperformance) and whether the test covered all items or a selection, with the number tested. Here the service auditor inspected 25 of 365 days, and with no deviations the results column reads "No exceptions noted." Whether the control operated effectively is a conclusion for the opinion.
 
 </MultipleChoice>
 
@@ -455,6 +557,23 @@ Bear Co.'s SOC 2® Type 2 examination covers security and processing integrity. 
   > The description omits a system incident that DC4 requires it to disclose, and the missing duplicate check is a design deficiency, which in a Type 2 report qualifies operating effectiveness as well as design.
 
 The missing duplicate check is a design deficiency: no control, however well performed, would have caught the second file. In a Type 2 report it modifies the opinions on design and on operating effectiveness for PI1.2. The duplicate payments are a system incident, a significant failure to achieve a commitment caused by a control that was not suitably designed, so description criterion DC4 requires the description to disclose its nature, timing, extent, and disposition. Because the description omits it, the opinion on the description is qualified too.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries runs a cloud inventory platform and commits to customers that orders received through its electronic data feed are posted to their inventory records by 7:00 a.m. the next day (PI1.2). Nothing at Panda detects a feed file that never arrives. Management points to a complementary user entity control in its description: each quarter, customers reconcile their inventory records to their own order records. Why does this CUEC not make Panda's controls suitably designed for the commitment?
+
+- CUECs cannot be considered in evaluating the design of controls
+  > Design is evaluated assuming the CUECs in the description are performed, so a CUEC can be part of a suitable design.
+- The service auditor did not test whether customers performed it
+  > The service auditor never tests CUECs. They are outside the examination, and the opinion is conditioned on user entities performing them.
+- The reconciliation addresses accuracy, not completeness
+  > A reconciliation to customers' own order records would reveal orders missing from the platform, so it does address completeness. Its problem is timing.
+- [o] A quarterly check cannot meet a next-morning commitment
+  > Even performed perfectly, a reconciliation each quarter would find a missing file weeks or months after the 7:00 a.m. deadline had passed.
+
+A control is suitably designed if, operating as described and assuming the CUECs and CSOCs are performed, it would provide reasonable assurance that the commitment is achieved. A CUEC can therefore help, but only if it acts in time. A quarterly reconciliation by customers cannot get orders posted by the next morning, so the missing control over files that never arrive is a design deficiency at Panda. Panda needs its own control, such as an alert when an expected file has not been received.
 
 </MultipleChoice>
 
@@ -592,6 +711,23 @@ The control provides for legal holds, so an item kept under a valid hold is hand
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co.'s control deletes a client's data within 90 days after the client's contract ends, and Bear's description lists it under both C1.2 (disposing of confidential information) and P4.3 (securely disposing of personal information). Testing 40 ended contracts, the service auditor finds one client whose data was not deleted because an engineer skipped the deletion script. The cause is isolated, and 1 deviation in 40 is within what the service auditor's methodology tolerates. How should the service auditor treat the finding?
+
+- As two deviations, one for each criterion the control addresses
+  > The control failed once, for one client. Counting it once per criterion would overstate the deviations.
+- [o] As one deviation, evaluated against each criterion
+  > One control serves both criteria, so its single failure is evaluated against C1.2 and against P4.3, but it remains one deviation.
+- As one deviation, evaluated against C1.2 only
+  > The client's data included personal information, and the control also addresses P4.3. The deviation must be evaluated against both criteria.
+- As a design deficiency, since one control cannot serve two criteria
+  > A single control can address more than one criterion. Deleting client data serves both confidentiality and privacy.
+
+When one control addresses two criteria, a failure of the control is still one deviation, but the service auditor evaluates it against each criterion, since each conclusion is reached for the criterion as a whole. Here 1 deviation in 40 with an isolated cause is within the tolerable rate, so both C1.2 and P4.3 can be met, and the deviation is reported in the results with the number of contracts tested.
+
+</MultipleChoice>
+
 ---
 
 ## Summary Decision Table {/* #summary-decision-table */}
@@ -631,6 +767,23 @@ Polar Inc. presents Kingfisher Industries, which operates its data centers, usin
   > Kingfisher's controls are outside the examination, but Polar's monitoring of Kingfisher is inside it, and the exception is evidence for testing that control.
 
 Know whose control failed. Under the carve-out method, the subservice organization's controls are excluded from the examination, and the opinion is conditioned on the complementary subservice organization controls (CSOCs) operating as assumed. A failure at Kingfisher is therefore not a deviation in Polar's controls. What the examination does cover is Polar's own monitoring of Kingfisher, so the service auditor tests whether Polar's annual review caught the exception and responded to it appropriately.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc.'s description states that a data loss prevention tool blocks any email containing a customer's bank account number from leaving the company (CC6.7). During Polar's SOC 2® Type 2 examination, the service auditor learns that Polar bought the tool but never installed it. No other control addresses the risk. How should the service auditor view this matter?
+
+- [o] As a description misstatement and a design deficiency
+  > The description presents a control that was never put in place, so it is not fairly presented, and with no other control, CC6.7 is left without a suitably designed control.
+- As an operating deviation in the tool for the period
+  > A deviation is an instance in which a control in place did not operate as designed. This control never existed, so there was nothing to operate.
+- As neither, since the tool was purchased as described
+  > Buying a tool does not put a control in place. The description says the tool blocks emails, and it never blocked any.
+- As a matter for management's response only
+  > Management's response holds management's own explanations and fixes. A control that was never implemented goes to the description and to the design of controls.
+
+A described control that was never put in place is not a deviation. The description does not present the system as it was actually designed and implemented, which affects the opinion on the description, and the criterion may be left without a suitably designed control. Here no other control addresses the risk of account numbers leaving by email, so the missing tool is also a design deficiency for CC6.7, which in a Type 2 report reaches operating effectiveness too.
 
 </MultipleChoice>
 
