@@ -264,6 +264,59 @@ Both gifts were received in cash during Year 1 and are included in the increase 
 
 </MultipleChoice>
 
+#### Noncash Contributions and Investment Gains {/* #noncash-contributions-and-investment-gains */}
+
+The change in net assets also includes revenues and gains that brought in no operating cash, and the reconciliation takes them out. **Realized and unrealized gains on investments** are subtracted, and losses added back: an unrealized gain brings in no cash, and the full proceeds of a sale are reported as an investing inflow, so leaving a realized gain in operating activities would count it twice. **Contributions of noncash assets**, such as donated equipment or donated securities the NFP keeps, are subtracted too, because the contribution revenue came with no cash. A gift of land, a building, or equipment is reported instead as a **noncash investing and financing activity**, disclosed with the statement.
+
+Donated securities have one more rule. If the NFP had no limitations of its own on selling them and converts them to cash nearly immediately after receiving them, the proceeds are classified as if the donor had given cash: an operating inflow, or a financing inflow if the donor restricted the gift to a long-term purpose. If instead the NFP holds the securities as investments and sells them later, the proceeds are an investing inflow.
+
+Polar University's total net assets increased by \$700,000 in Year 1. The change includes \$60,000 of unrealized gains on investments, a \$20,000 gain on investments sold for \$220,000, and laboratory equipment donated at a fair value of \$90,000; depreciation was \$100,000. Net cash provided by operating activities is \$700,000 + \$100,000 - \$60,000 - \$20,000 - \$90,000 = \$630,000. The \$220,000 from the sale is an investing inflow, and the equipment gift is disclosed as a noncash investing and financing activity.
+
+<MultipleChoice>
+
+Bruin Community Foundation, a nongovernmental, not-for-profit entity, prepares its statement of cash flows using the indirect method. For Year 2 it reports:
+
+| Item | Amount |
+|---|---:|
+| Increase in total net assets | \$500,000 |
+| Depreciation expense | 40,000 |
+| Unrealized gains on investments held at year-end | 70,000 |
+| Realized loss on investments sold during Year 2 for \$150,000 | 10,000 |
+| Office equipment donated by a local business, at fair value | 25,000 |
+| Decrease in accounts payable | 5,000 |
+
+No contributions were restricted by donors to long-term purposes. What amount should Bruin report as net cash provided by operating activities for Year 2?
+
+- [o] \$450,000
+  > Add depreciation (\$40,000) and the realized loss (\$10,000) to the \$500,000 change in net assets, then subtract the unrealized gains (\$70,000), the donated equipment (\$25,000), and the decrease in payables (\$5,000).
+- \$460,000
+  > This adds the decrease in accounts payable. Paying down payables used more cash than the expenses recorded, so a decrease is subtracted.
+- \$475,000
+  > This leaves the donated equipment in operating activities. The gift is included in the change in net assets but brought in no cash, so it is subtracted and disclosed as a noncash investing and financing activity.
+- \$520,000
+  > This leaves the unrealized gains in. They raised the change in net assets but brought in no cash, so the reconciliation subtracts them.
+
+\$500,000 + \$40,000 - \$70,000 + \$10,000 - \$25,000 - \$5,000 = \$450,000. The realized loss is added back because the full \$150,000 of sale proceeds is reported as an investing inflow, and the unrealized gains and the donated equipment are subtracted because they increased net assets without bringing in cash.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On March 1, Year 1, a donor gave Polar University, a nongovernmental, not-for-profit entity, shares of stock with a fair value of \$80,000 and no restrictions. Polar's investment committee added the shares to its investment portfolio, and Polar sold them on November 15, Year 1, for \$86,000. How should Polar classify the \$86,000 received in its Year 1 statement of cash flows?
+
+- An operating inflow, as for a gift of cash
+  > Proceeds from donated securities are classified like a gift of cash only when the NFP converts them to cash nearly immediately after receiving them. Polar held these shares as an investment for more than eight months.
+- A financing inflow, as for a gift to an endowment
+  > Financing classification is for gifts the donor restricts to a long-term purpose, such as an endowment. This gift had no restrictions.
+- A noncash activity, disclosed in a separate schedule
+  > The gift of the shares brought in no cash, but their sale did. The \$86,000 is a cash receipt and is reported in the statement itself.
+- [o] An investing inflow from a sale of investments
+  > Polar held the donated shares in its portfolio and sold them months later, so the proceeds come from a sale of investments.
+
+Proceeds from selling donated financial assets are classified as if the donor had given cash (an operating inflow, or a financing inflow if the gift is restricted to a long-term purpose) only when the NFP had no limitations of its own on selling them and converted them to cash nearly immediately. Otherwise, the proceeds are investing inflows. In the indirect-method reconciliation, Polar subtracts both the \$80,000 noncash contribution and the \$6,000 realized gain, because the whole \$86,000 is reported in investing activities.
+
+</MultipleChoice>
+
 ---
 
 ## Revenue Recognition for NFPs {/* #revenue-recognition-for-nfps */}
@@ -359,6 +412,44 @@ An unconditional promise to give is recognized as a receivable and revenue when 
 
 </MultipleChoice>
 
+#### Intentions to Give and Bequests {/* #intentions-to-give-and-bequests */}
+
+Not every statement about future giving is a promise. A promise to give, written or oral, is recognized only when there is sufficient verifiable evidence that the donor made it and the NFP received it. An **intention to give** is not a promise and is not recognized. The common example is a will. A donor who tells Bruin Community Foundation that she has named it in her will can change the will at any time while she is alive, so Bruin records nothing.
+
+A **bequest** becomes an unconditional promise to give after the donor dies, when the probate court declares the will valid. The NFP then recognizes a receivable and contribution revenue for the fair value of what it will receive, even though the estate may not pay for months.
+
+Suppose a donor tells Bruin in Year 1 that she has left it \$100,000 in her will. She dies in Year 3, and in December, Year 3, the probate court declares the will valid; the estate pays in Year 4. Bruin records nothing in Year 1 or Year 2 and recognizes the bequest in Year 3:
+
+```journal
+Dr. Bequest receivable[a] 100,000
+    Cr. Contribution revenue[r] 100,000
+```
+
+<MultipleChoice>
+
+During Year 2, Bruin Community Foundation, a nongovernmental, not-for-profit entity, had the following:
+
+| Item | Amount |
+|---|---:|
+| Letter from a living donor saying she has named Bruin in her will | \$200,000 |
+| Bequest from a donor who died in Year 1; the probate court declared the will valid in November, Year 2, and the estate will pay in Year 3 | 120,000 |
+| Signed, unconditional pledge from another donor, payable in Year 3 | 30,000 |
+
+Bruin expects to collect the bequest and the pledge in full. What amount, if any, should Bruin report as contribution revenue from these items for Year 2?
+
+- \$0
+  > This waits for cash. Unconditional promises to give, including a bequest under a will the court has declared valid, are recognized when Bruin's right to them arises, even if payment comes later.
+- \$30,000
+  > This leaves out the bequest until the estate pays. Once the probate court declares the will valid, the bequest is an unconditional promise to give and is recognized then.
+- [o] \$150,000
+  > The bequest (\$120,000) became an unconditional promise when the will was declared valid in Year 2, and the signed pledge (\$30,000) is recognized when it is made.
+- \$350,000
+  > This also counts the letter about the living donor's will. She can change her will at any time, so the letter is an intention to give, not a promise, and is not recognized.
+
+An unconditional promise to give is recognized when it is made, even when the cash comes in a later year. A will can be changed while its maker lives, so a donor's statement that she has named Bruin in her will is only an intention to give. After a donor dies and the probate court declares the will valid, the bequest is an unconditional promise. Contribution revenue for Year 2 is \$120,000 + \$30,000 = \$150,000.
+
+</MultipleChoice>
+
 ### Conditional Promises {/* #conditional-promises */}
 
 A conditional promise is **not** recognized as revenue or a receivable until the condition is met. Kodiak Partners pledges \$200,000 to Bear Valley Hospital on the condition that the hospital raises \$500,000 in matching funds by December 31. Until the hospital reaches the \$500,000 threshold, it records nothing. Once the condition is met:
@@ -367,6 +458,46 @@ A conditional promise is **not** recognized as revenue or a receivable until the
 Dr. Pledges receivable[a] 200,000
     Cr. Contribution revenue[r] 200,000
 ```
+
+#### Conditional Gifts Received in Advance {/* #conditional-gifts-received-in-advance */}
+
+Donors sometimes pay part of a conditional promise before the condition is met. The NFP holds the cash, but it has no right to keep it until it overcomes the barrier, so it records a liability, a **refundable advance**, not revenue. When the barrier is overcome, the advance becomes contribution revenue, along with any unpaid part of the promise, which is now an unconditional promise to give. Until then, the unpaid part is not recorded at all; the NFP discloses its conditional promises in the notes, with the amounts promised and a description of the conditions.
+
+Panda Industries promises Bear Valley Hospital \$300,000 if the hospital obtains a state license for a new clinic by December 31, and it pays \$150,000 in advance on March 1. If the hospital fails, it must return the advance, and Panda owes nothing more.
+
+```journal
+Mar 1
+Dr. Cash[a] 150,000
+    Cr. Refundable advance[l] 150,000
+```
+
+The license is granted on October 15, so the condition is met:
+
+```journal
+Oct 15
+Dr. Refundable advance[l] 150,000
+Dr. Pledges receivable[a] 150,000
+    Cr. Contribution revenue[r] 300,000
+```
+
+Meeting a condition and satisfying a restriction are different events. If Panda had also required the money to be spent on the clinic, the \$300,000 would be revenue with donor restrictions in October, released as the hospital spends it.
+
+<MultipleChoice>
+
+In October, Year 1, Kodiak Corp. promised Bruin Community Foundation, a nongovernmental, not-for-profit entity, \$200,000 for its literacy program, payable only if Bruin enrolls 500 children in the program by June 30, Year 2. If Bruin falls short, Kodiak owes nothing more and Bruin must return any amount advanced. Kodiak paid \$80,000 in advance in November, Year 1, and Bruin had enrolled 320 children by December 31, Year 1. What amounts should Bruin report as contribution revenue for Year 1 and as a refundable advance at December 31, Year 1, respectively?
+
+- [o] \$0; \$80,000
+  > The barrier (500 children) has not been overcome, so nothing is revenue yet. The cash Bruin holds is a refundable advance, a liability.
+- \$0; \$200,000
+  > This records the whole promise as a receivable and a liability. The unpaid \$120,000 of a conditional promise is not recorded; Bruin discloses it in the notes.
+- \$80,000; \$0
+  > This treats the cash as earned when received. Cash paid on a conditional promise before the barrier is overcome must be returned if Bruin fails, so it is a liability.
+- \$200,000; \$0
+  > This treats the enrollment target as a restriction on how the money is used. A barrier with a right of release and a right of return makes the promise conditional, so it is not recognized until the barrier is overcome.
+
+Kodiak's promise has a barrier (enrolling 500 children by a set date) and a right of release and return if Bruin fails, so it is a conditional promise. Enrolling 320 children is progress, but the barrier is overcome only at 500. Until then, the \$80,000 received is a refundable advance, and the other \$120,000 is disclosed as a conditional promise. When Bruin reaches 500 children, it moves the advance to contribution revenue and records the rest of the promise as a receivable and revenue.
+
+</MultipleChoice>
 
 ### Contributed Services {/* #contributed-services */}
 
@@ -449,6 +580,36 @@ Contributed materials are recognized at fair value: the supplies are \$15,000 of
 
 </MultipleChoice>
 
+#### Contributed Use of Facilities {/* #contributed-use-of-facilities */}
+
+A donor can give the use of an asset instead of the asset itself, as when a company lets an NFP occupy space rent-free. The NFP receives something it would otherwise pay for, so it recognizes contribution revenue at the **fair rental value** of what it uses (the rent it would pay for the same space in an arm's-length lease) and an equal rent expense, assigned to the functions that use the space. The donor's own costs of the space, such as its depreciation and property taxes, do not measure the gift. Like supplies, the use of facilities is a contributed nonfinancial asset, so it is part of the separate line for gifts in kind and the notes that describe them.
+
+Kodiak Corp. lets Bruin Community Foundation use a floor of its office building rent-free for all of Year 1. Similar space rents for \$4,000 a month, and Kodiak's depreciation and taxes on the floor are \$18,000 a year. Bruin uses 75% of the space for its programs and 25% for administration:
+
+```journal
+Dr. Rent expense[x] 48,000
+    Cr. Contribution revenue (contributed use of facilities)[r] 48,000
+```
+
+Bruin reports \$36,000 of the rent in program services and \$12,000 in management and general. Kodiak's \$18,000 of costs plays no part.
+
+<MultipleChoice>
+
+Panda Industries let Grizzly Wildlife Fund, a nongovernmental, not-for-profit entity, use one of its warehouses rent-free from April 1 through December 31, Year 1. Comparable warehouse space rents for \$3,000 a month, and Panda's depreciation on the warehouse is \$20,000 a year. Also in Year 1, Grizzly received veterinary supplies with a fair value of \$10,000, all used during the year, and volunteers with no special skills spent 1,500 hours feeding animals, time Grizzly values at \$8 an hour. What amount should Grizzly report as contribution revenue from these gifts for Year 1?
+
+- \$25,000
+  > This measures the use of the warehouse at Panda's depreciation for nine months (\$15,000). A contribution is measured at the fair value of what the NFP receives, here the rent it would otherwise pay.
+- [o] \$37,000
+  > Nine months of free rent at its \$3,000 monthly fair value (\$27,000) plus the \$10,000 of supplies.
+- \$46,000
+  > This recognizes a full year of rent. Grizzly used the warehouse only from April 1, so it received nine months of use in Year 1.
+- \$49,000
+  > This adds the volunteers' time (\$12,000). Services that need no specialized skills and do not create or enhance a nonfinancial asset are not recognized.
+
+The use of facilities is a contributed nonfinancial asset, recognized at its fair value, 9 × \$3,000 = \$27,000, with an equal rent expense. The supplies are recognized at their \$10,000 fair value, as revenue and, because they were used, as expense. The volunteers' time is not recognized. Contribution revenue is \$27,000 + \$10,000 = \$37,000; Panda's depreciation does not measure the gift.
+
+</MultipleChoice>
+
 ### Timing of Restricted Contributions {/* #timing-of-restricted-contributions */}
 
 A restriction affects **classification**, not **timing**. Contributions with donor restrictions are recognized as revenue with donor restrictions in the period they are received or unconditionally pledged. They are not deferred until the restriction is met. When the restriction is later satisfied, the release moves the amount to without donor restrictions.
@@ -467,6 +628,54 @@ In December, Year 1, a donor gave Polar University, a nongovernmental, not-for-p
   > Disclosure without recognition is for conditional promises not yet met. This gift has no conditions and has been received in cash, so Polar recognizes it.
 
 A restriction affects classification, not timing. Polar recognizes the \$300,000 as contribution revenue with donor restrictions when it receives the gift in Year 1. When it awards the scholarships in Year 2, it reports the expense in the without donor restrictions column and releases \$300,000 from restriction to cover it.
+
+</MultipleChoice>
+
+#### Gifts of Long-Lived Assets {/* #gifts-of-long-lived-assets */}
+
+Gifts of buildings and equipment, and gifts of cash to buy them, follow the same principle, with one rule about when a restriction ends. A long-lived asset given with **no donor stipulations** is a contribution without donor restrictions, even though the NFP will use it for many years; the NFP may not imply a time restriction over its useful life. Cash that a donor restricts to buying or building a long-lived asset is with donor restrictions until the NFP **places the asset in service**. At that point the whole restriction expires at once, and the release is reported then, not spread over the asset's useful life. Only an explicit donor stipulation about how long the asset must be used keeps a restriction in place after that, and the restriction then expires over the stipulated period.
+
+In Year 1, a donor gives Bear Haven \$90,000 restricted to buying an animal transport van. Bear Haven buys a van for \$100,000, paying the other \$10,000 from unrestricted cash, and places it in service on April 1, Year 2. It reports \$90,000 of net assets released from restrictions in Year 2. The van's depreciation is an expense in the without donor restrictions column, like every expense, and nothing more is released in later years.
+
+<MultipleChoice>
+
+In November, Year 1, a donor gave Bear Valley Hospital, a nongovernmental, not-for-profit entity, \$400,000 in cash restricted to buying an MRI unit, without saying how long the unit must be used. The hospital bought the unit for \$500,000, paying the other \$100,000 from its own unrestricted cash, and placed it in service on July 1, Year 2. It depreciates the unit by the straight-line method over 10 years with no salvage value. What amount, if any, should Bear Valley report as net assets released from restrictions for this gift in Year 2?
+
+- \$0
+  > This keeps the gift restricted while the unit is in use, as if the donor had required the hospital to keep it for a set period. With no such stipulation, the restriction expires when the unit is placed in service.
+- \$20,000
+  > This releases the gift as the unit is depreciated (\$400,000 ÷ 10 × 6/12). Unless the donor says how long the asset must be used, the whole restriction expires when the asset is placed in service.
+- [o] \$400,000
+  > The donor's purpose was met when the hospital placed the MRI unit in service on July 1, Year 2, so the whole restricted gift is released then.
+- \$500,000
+  > This releases the full cost of the unit. Only the \$400,000 gift was restricted; the hospital's own \$100,000 was never in net assets with donor restrictions.
+
+Absent a donor stipulation about how long a long-lived asset must be used, a restriction on a gift for acquiring the asset expires when the asset is placed in service. Bear Valley releases the full \$400,000 in Year 2. Depreciation of \$25,000 (\$500,000 ÷ 10 × 6/12) is an expense in the without donor restrictions column, and nothing further is released in later years.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In Year 1, Polar University, a nongovernmental, not-for-profit entity, received the following gifts:
+
+| Gift | Amount |
+|---|---:|
+| Building, with no donor stipulations | \$2,000,000 |
+| Laboratory equipment the donor requires Polar to use in its chemistry program for at least five years | 300,000 |
+| Cash restricted to buying a telescope, not yet bought at December 31, Year 1 | 500,000 |
+
+What amount should Polar report as contributions without donor restrictions for Year 1?
+
+- \$0
+  > This implies a time restriction on the building over its useful life. A long-lived asset given without donor stipulations is a contribution without donor restrictions.
+- [o] \$2,000,000
+  > Only the building came with no donor stipulations. The equipment carries an explicit five-year use requirement, and the telescope cash is restricted until the telescope is placed in service.
+- \$2,300,000
+  > This also includes the laboratory equipment. The donor explicitly stipulated how long the equipment must be used, so it is with donor restrictions, released over the five years.
+- \$2,500,000
+  > This also includes the telescope cash. A gift restricted to buying a long-lived asset stays with donor restrictions until the asset is bought and placed in service.
+
+Restrictions come only from donors, and an NFP may not imply a time restriction of its own on a gift of a long-lived asset. The building, given with no stipulations, is \$2,000,000 of contributions without donor restrictions. The equipment (\$300,000) and the telescope cash (\$500,000) are contributions with donor restrictions: the first until its five-year use period runs, the second until Polar places the telescope in service.
 
 </MultipleChoice>
 
@@ -584,6 +793,53 @@ Bruin Community Foundation, a nongovernmental, not-for-profit entity, exists to 
   > Polar can influence the foundation's decisions and has an ongoing economic interest in its net assets, so the two are financially interrelated. Polar reports its interest in the foundation's net assets, which the gift increases.
 
 Because the university appoints the foundation's board and has an ongoing economic interest in its net assets, the two are financially interrelated. The foundation therefore records the \$150,000 as its own contribution revenue, and the university, as the specified beneficiary, reports an interest in the foundation's net assets and adjusts it for its share of the change in them, here an increase of \$150,000. Without the interrelationship, the foundation would record a liability, and the university a receivable and contribution revenue.
+
+</MultipleChoice>
+
+### Other Transfers That Are Not Contributions {/* #other-transfers-that-are-not-contributions */}
+
+Variance power and financial interrelationship decide how a recipient reports a gift it holds for a beneficiary the donor named. Some transfers are not contributions at all, whoever the beneficiary is, because the resource provider has not really given the assets away. The recipient reports the assets it holds and an equal liability, and the resource provider keeps an asset, when any of the following is true:
+
+- The resource provider keeps the unilateral right to redirect the assets to another beneficiary.
+- The transfer is revocable or repayable, for example because it comes with the resource provider's conditional promise.
+- The resource provider controls the recipient and names an unaffiliated beneficiary.
+- The resource provider names itself or its affiliate as the beneficiary, unless the two entities are financially interrelated and the transfer is an equity transaction.
+
+Do not confuse the first case with variance power. Variance power is the **recipient's** power to redirect the gift, granted by the donor, and it makes the gift the recipient's contribution. A right to redirect that the **donor** keeps means the donor has not yet given anything away, so neither the recipient nor the named beneficiary has a contribution.
+
+The last case is common at community foundations. Bear Haven, an animal shelter, transfers \$500,000 to Bruin Community Foundation, with which it is not financially interrelated, to create a fund whose investment income Bruin will pay to Bear Haven, and it grants Bruin no variance power. Bruin reports the \$500,000 as a liability to Bear Haven, not as contribution revenue, and Bear Haven reports its beneficial interest in the fund as an asset, not as an expense.
+
+<MultipleChoice>
+
+Grizzly Health Foundation, a nongovernmental, not-for-profit entity, raises money only for Bear Valley Hospital, also a nongovernmental, not-for-profit entity. The hospital appoints the foundation's board and has an ongoing economic interest in its net assets. In Year 1, Panda Industries gave the foundation \$200,000 in cash for the hospital's new cancer center but reserved the right to direct the foundation, at any time before the money is paid out, to give it to another hospital instead. How should the foundation and the hospital report the \$200,000 at December 31, Year 1, respectively?
+
+- As contribution revenue; not at all
+  > This treats Panda's right to redirect the gift as if it were variance power. Variance power is granted by the donor to the recipient and makes the gift the recipient's; a right the donor keeps means no gift has been made yet.
+- As contribution revenue; as an increase in its interest in the foundation
+  > This applies the rule for financially interrelated entities. That rule decides how a contribution is reported, but Panda's right to redirect the money means the transfer is not a contribution at all.
+- As a liability; as an increase in its interest in the foundation
+  > The hospital's interest follows the foundation's net assets, which do not change when the foundation records a liability. The hospital has no right to the money while Panda can redirect it.
+- [o] As a liability; not at all
+  > Because Panda kept the unilateral right to redirect the money, the transfer is not a contribution. The foundation holds the cash with an equal liability, and the hospital has nothing to recognize yet.
+
+A transfer is not a contribution, whatever the relationship between the recipient and the beneficiary, if the resource provider keeps the unilateral right to redirect the assets to another beneficiary. The foundation records the cash and a liability, and Panda, not the hospital, still has a claim to the money. If Panda later gives up that right, the transfer becomes a contribution, and because the foundation and the hospital are financially interrelated, the foundation would then report contribution revenue and the hospital an increase in its interest in the foundation's net assets.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Haven, a nongovernmental, not-for-profit animal shelter, transferred \$400,000 to Bruin Community Foundation, also a nongovernmental, not-for-profit entity, to establish a fund whose investment income Bruin will pay to Bear Haven each year. Bear Haven did not grant Bruin variance power, and the two entities are not financially interrelated. How should Bruin and Bear Haven report the transfer, respectively?
+
+- As contribution revenue; as contribution expense
+  > This treats the transfer as a gift from Bear Haven to the foundation. Bear Haven named itself as the beneficiary, so it has kept the benefit of the assets and given nothing away.
+- As contribution revenue; as an asset, its beneficial interest
+  > Bear Haven's side is right, but the foundation has received no contribution. It holds the assets for the entity that transferred them, so it reports a liability.
+- As a liability; as contribution expense
+  > The foundation's side is right, but Bear Haven still benefits from the assets. A resource provider that names itself as the beneficiary reports an asset, not an expense.
+- [o] As a liability; as an asset, its beneficial interest
+  > A transfer in which the resource provider names itself as the beneficiary is not a contribution unless it is an equity transaction between financially interrelated entities. The foundation reports a liability, and Bear Haven an asset.
+
+When a resource provider transfers assets to a recipient and names itself or its affiliate as the beneficiary, the transfer is not a contribution, unless the two are financially interrelated and the transfer is an equity transaction. Bruin is holding the \$400,000 for Bear Haven, so it records the cash and a liability to Bear Haven, and Bear Haven reports its beneficial interest in the fund as an asset. Community foundations often call such funds agency endowments.
 
 </MultipleChoice>
 
@@ -794,5 +1050,233 @@ What amount should Polar report as the change in net assets without donor restri
   > This adds the \$20,000 endowment gain. Unappropriated return on a donor-restricted endowment stays in net assets with donor restrictions.
 
 All expenses are reported in the without donor restrictions column, so the release of restrictions for the scholarships is added there: \$500,000 + \$30,000 + \$90,000 - \$420,000 - \$80,000 - \$40,000 = \$80,000. Net assets with donor restrictions change by \$150,000 + \$20,000 - \$90,000 = \$80,000, so total net assets increase by \$160,000. The board designation changes neither figure.
+
+</MultipleChoice>
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+At December 31, Year 2, Bruin Community Foundation, a nongovernmental, not-for-profit entity, has no liabilities. Its net assets consist of the following:
+
+| Item | Amount |
+|---|---:|
+| Resources with no donor restrictions and no board designation | \$500,000 |
+| Quasi-endowment the board created from unrestricted gifts | 300,000 |
+| Endowment the donor requires Bruin to maintain permanently | 1,000,000 |
+| Unspent part of a \$130,000 gift restricted to the literacy program | 80,000 |
+| Gift received in Year 2 that the donor said may be spent only in Year 3 | 40,000 |
+
+What amount should Bruin report as net assets without donor restrictions in its December 31, Year 2, statement of financial position?
+
+- \$500,000
+  > This treats the quasi-endowment as restricted. The board created it and can undo it, so it stays in net assets without donor restrictions.
+- [o] \$800,000
+  > The undesignated resources (\$500,000) and the board-designated quasi-endowment (\$300,000). Only donors create restrictions.
+- \$840,000
+  > This adds the gift that may be spent only in Year 3. A donor's time restriction is a donor restriction, just as a purpose restriction is.
+- \$880,000
+  > This releases the rest of the literacy gift because Bruin has started spending it. A purpose restriction is released only as the money is spent for the purpose.
+
+Net assets without donor restrictions include board-designated amounts, because only donor-imposed stipulations create restrictions: \$500,000 + \$300,000 = \$800,000. The permanent endowment (\$1,000,000), the unspent literacy gift (\$80,000), and the time-restricted gift (\$40,000) are net assets with donor restrictions, \$1,120,000 in all.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Wildlife Fund, a nongovernmental, not-for-profit entity, reports the following for Year 1:
+
+| Item | Amount |
+|---|---:|
+| Mailing that teaches hikers how to avoid bear encounters and asks for donations; it meets the purpose, audience, and content criteria, and 70% of its cost relates to the educational content | \$60,000 |
+| Printing and mailing invitations to its annual gala | 8,000 |
+| Cost of the dinner and entertainment provided to gala guests | 30,000 |
+| Salary of its development director, who spends all her time soliciting gifts | 70,000 |
+
+What amount should Grizzly report as fundraising expense for Year 1?
+
+- [o] \$96,000
+  > The fundraising share of the mailing (30% of \$60,000, or \$18,000), the invitations (\$8,000), and the development director (\$70,000).
+- \$120,000
+  > This assigns 70% of the mailing to fundraising. The 70% that relates to educational content is program expense, leaving 30% for fundraising.
+- \$126,000
+  > This adds the cost of the gala dinner and entertainment. That is the cost of what guests bought, reported as costs of direct benefits to donors, not as fundraising.
+- \$138,000
+  > This charges the whole mailing to fundraising. Because the mailing meets all three criteria, its joint costs are allocated, and \$42,000 is program expense.
+
+Joint costs of an activity that meets the purpose, audience, and content criteria are allocated between program services and fundraising: \$42,000 and \$18,000. The gala invitations promote the event, so they are fundraising, but the dinner and entertainment are costs of direct benefits to donors. Fundraising expense is \$18,000 + \$8,000 + \$70,000 = \$96,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar University, a nongovernmental, not-for-profit entity, had the following in Year 2:
+
+| Item | Amount |
+|---|---:|
+| Cash collected on pledges that donors restricted to its endowment | \$300,000 |
+| New pledges restricted to its endowment, made in Year 2 and not yet collected | 200,000 |
+| Cash gift restricted by the donor to a building addition | 150,000 |
+| Proceeds from a bank loan | 250,000 |
+| Repayment of principal on an older loan | 100,000 |
+| Cash paid for laboratory equipment | 120,000 |
+
+What amount should Polar report as net cash provided by financing activities for Year 2?
+
+- \$450,000
+  > This leaves out the building gift. A donor's restriction to acquiring or building long-lived assets makes a cash gift a financing inflow.
+- \$480,000
+  > This subtracts the equipment purchase. Buying equipment is an investing activity, even when a restricted gift pays for it.
+- [o] \$600,000
+  > Endowment pledge collections (\$300,000), the building gift (\$150,000), and the loan proceeds (\$250,000), less the loan repayment (\$100,000).
+- \$800,000
+  > This adds the new pledges. They are recognized as contribution revenue and receivables, but no cash has come in, so there is nothing to report in the statement of cash flows yet.
+
+Cash contributions that donors restrict to endowment or to long-lived assets are financing inflows, along with borrowing, and repayments of principal are financing outflows: \$300,000 + \$150,000 + \$250,000 - \$100,000 = \$600,000. The equipment purchase is an investing outflow, and the uncollected pledges bring in no cash until they are paid.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On December 31, Year 1, a donor made an unconditional promise to give Bruin Community Foundation, a nongovernmental, not-for-profit entity, \$100,000 on December 31, Year 3, with no stipulation about its use. Bruin expects to collect the full amount and measured the promise at its present value using a 5% discount rate. Present value factors at 5% are:
+
+| Factor | Value |
+|---|---:|
+| Present value of \$1, one period | 0.952381 |
+| Present value of \$1, two periods | 0.907029 |
+
+What amount should Bruin report as contribution revenue from this promise for Year 2?
+
+- \$0
+  > This reports the accretion of the discount as interest income. For a promise to give, the accretion is additional contribution revenue.
+- [o] \$4,535
+  > The promise was recorded at \$90,703 (\$100,000 × 0.907029), and 5% accretion on that amount for Year 2 is \$4,535, reported as contribution revenue.
+- \$4,762
+  > This applies 5% to the carrying amount at the end of Year 2 (\$95,238), which gives the accretion for Year 3. Year 2's accretion is based on the \$90,703 carried at the start of Year 2.
+- \$5,000
+  > This applies 5% to the \$100,000 face amount. Accretion is based on the present value carried for the promise, which starts below face.
+
+Bruin recognized the promise in Year 1 at its present value, \$100,000 × 0.907029 = \$90,703, as contribution revenue with donor restrictions, because the cash is due in a later period. In Year 2 the discount is accreted by \$90,703 × 5% = \$4,535, which is reported as contribution revenue, not interest income. The receivable reaches \$95,238 at the end of Year 2 and \$100,000 when the cash is due.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In Year 1, Bear Haven, a nongovernmental, not-for-profit animal shelter, received the following:
+
+| Item | Amount |
+|---|---:|
+| Cash gift with no donor restrictions | \$50,000 |
+| Unconditional pledge restricted to building new kennels, due in Year 2 | 30,000 |
+| Promise payable only if Bear Haven raises \$40,000 of new gifts by March 31, Year 2; otherwise the donor owes nothing | 40,000 |
+| Surgery performed free by a licensed veterinarian, at her normal fees | 12,000 |
+| Time of volunteers who clean kennels, at the minimum wage | 18,000 |
+| Time of a practicing attorney who answers the shelter's phones, at her legal billing rate | 8,000 |
+
+Bear Haven expects to collect the pledge in full. What amount should Bear Haven report as contribution revenue for Year 1?
+
+- [o] \$92,000
+  > The cash gift (\$50,000), the unconditional pledge (\$30,000), and the veterinarian's surgery (\$12,000), a specialized service the shelter would otherwise buy.
+- \$100,000
+  > This adds the attorney's time. Answering phones does not require her legal skills, so the service is not recognized, whatever her billing rate.
+- \$110,000
+  > This adds the kennel volunteers. Their work requires no specialized skills and creates no nonfinancial asset, so it is not recognized.
+- \$132,000
+  > This adds the matching promise. A promise with a barrier and a right of release is conditional and is not recognized until Bear Haven raises the new gifts.
+
+Unconditional gifts and pledges are recognized when received or made, whatever their restrictions: \$50,000 + \$30,000. Contributed services are recognized only if they create or enhance a nonfinancial asset or require specialized skills that the provider has and that would otherwise be purchased, and only the veterinarian's \$12,000 qualifies. The conditional promise waits for its barrier. Total contribution revenue is \$92,000, of which the \$30,000 pledge is with donor restrictions.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries gave \$250,000 to Bruin Community Foundation, a nongovernmental, not-for-profit entity, naming Polar University, also a nongovernmental, not-for-profit entity, as the intended beneficiary. Panda's gift agreement explicitly gives Bruin the unilateral power to redirect the gift to another beneficiary. Bruin and Polar are not financially interrelated, and at year-end Bruin had not distributed or promised anything to Polar. How should Polar report the gift in its financial statements for the year?
+
+- As a receivable and contribution revenue
+  > A specified beneficiary recognizes its right to assets held by a recipient only if the donor did not grant the recipient variance power. Panda did.
+- As an increase in its interest in Bruin's net assets
+  > That method applies when the recipient and the beneficiary are financially interrelated. Bruin and Polar are not.
+- As a conditional promise to give, in the notes only
+  > Nothing has been promised to Polar. With variance power, the gift is Bruin's to direct, and Bruin has made no promise, conditional or otherwise.
+- [o] Not at all, until Bruin distributes or promises it
+  > Variance power makes the gift Bruin's contribution. Polar has a contribution only when Bruin gives it the money or promises it unconditionally.
+
+Variance power is the unilateral power, explicitly granted by the donor, to redirect a gift to a beneficiary other than the one the donor named. When the recipient has it, the recipient reports contribution revenue, and the specified beneficiary recognizes nothing until the recipient distributes the assets or unconditionally promises them. Polar records nothing for the year.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar University, a nongovernmental, not-for-profit entity, has an endowment that donors require it to maintain permanently, and the donors restricted the endowment's return to scholarships. For Year 2, Polar reports the following for the endowment, which is not underwater:
+
+| Item | Amount |
+|---|---:|
+| New cash gifts to the endowment | \$400,000 |
+| Interest and dividends | 60,000 |
+| Realized gains on investments sold | 30,000 |
+| Unrealized gains on investments held | 60,000 |
+| Fees of the outside investment manager | 10,000 |
+| Endowment return appropriated and spent on scholarships | 70,000 |
+
+What amount should Polar report as the increase in net assets with donor restrictions from the endowment for Year 2?
+
+- \$400,000
+  > This reports the investment return in net assets without donor restrictions. The donors restricted the return to scholarships, so it is with donor restrictions until spent for them.
+- \$410,000
+  > This leaves out the unrealized gains. An NFP has no other comprehensive income, so unrealized gains are part of investment return in the statement of activities.
+- [o] \$470,000
+  > Gifts of \$400,000, plus investment return of \$140,000 net of the \$10,000 fee, less the \$70,000 released when the return was spent on scholarships.
+- \$540,000
+  > This leaves out the release. Spending \$70,000 of restricted return on scholarships satisfies that much of the restriction and moves it to net assets without donor restrictions, where the scholarship expense is reported.
+
+Investment return is reported net of external investment expenses: \$60,000 + \$30,000 + \$60,000 - \$10,000 = \$140,000, all with donor restrictions because the donors restricted it to scholarships. The \$70,000 spent on scholarships is released. The increase in net assets with donor restrictions is \$400,000 + \$140,000 - \$70,000 = \$470,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Valley Hospital, a nongovernmental, not-for-profit entity, provided care in Year 1 to patients who qualified under its charity care policy. Its standard charges for that care were \$600,000, and its cost of providing it was \$350,000. How should Bear Valley report the charity care in its Year 1 financial statements?
+
+- Revenue of \$600,000 and bad debt expense of \$600,000
+  > Bad debt expense arises when a patient who was expected to pay later cannot. Charity care patients were never expected to pay, so there is no revenue to write off.
+- Revenue of \$600,000 less a \$600,000 price concession
+  > Charity care is not part of revenue at all, not even as a gross amount offset by a concession. It is excluded from revenue and disclosed.
+- No revenue, and its \$600,000 of charges in the notes
+  > Charity care is excluded from revenue, but the notes measure it at the hospital's cost, not at its standard charges.
+- [o] No revenue, and its \$350,000 cost in the notes
+  > Charity care is never recognized as revenue, and the notes disclose the policy and the level of care provided, measured at cost.
+
+Health care NFPs do not recognize revenue or receivables for charity care, because they never expect to collect for it. They disclose their charity care policy and the amount of care provided, measured at the cost of providing it: \$350,000 for Bear Valley. Implicit price concessions apply to patients from whom some payment is expected, and bad debt expense to patients whose ability to pay declines after the service.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bruin Community Foundation, a nongovernmental, not-for-profit entity, reports the following for Year 2:
+
+| Item | Amount |
+|---|---:|
+| Contributions without donor restrictions | \$600,000 |
+| Contributions restricted by donors to the literacy program | 120,000 |
+| Literacy program expenses paid from the restricted gifts | 90,000 |
+| All other expenses | 480,000 |
+| Accounting services donated by a CPA, which Bruin would otherwise have purchased, at fair value | 15,000 |
+| Board designation of net assets without donor restrictions as a quasi-endowment | 200,000 |
+| Unrealized loss on investments of a permanent endowment | 40,000 |
+
+What amount should Bruin report as the change in total net assets for Year 2?
+
+- (\$90,000)
+  > This subtracts the board designation. A designation sets aside net assets within the without donor restrictions class; it is neither an expense nor a change in total net assets.
+- \$20,000
+  > This subtracts the \$90,000 released from restriction on top of the literacy expenses. A release moves net assets between the two classes and leaves the total unchanged.
+- [o] \$110,000
+  > Contributions of \$735,000, including \$15,000 of donated services, less expenses of \$585,000, including the same \$15,000, and the \$40,000 endowment loss.
+- \$150,000
+  > This leaves out the endowment loss. Unrealized losses on an NFP's investments are reported in its statement of activities, here as a decrease in net assets with donor restrictions.
+
+The donated accounting services are recognized as both revenue and expense, so they have no net effect. Releases and board designations move amounts within net assets and do not change the total. The change in total net assets is \$600,000 + \$120,000 + \$15,000 - \$90,000 - \$480,000 - \$15,000 - \$40,000 = \$110,000.
 
 </MultipleChoice>
