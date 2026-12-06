@@ -24,6 +24,23 @@ A budget is only as good as its data. Organizations hold **structured data** (ge
 
 The old rule "garbage in, garbage out" applies. A budget built on duplicate transactions, miscoded accounts, or stale prices produces misleading targets and unreliable variance analysis later.
 
+<MultipleChoice>
+
+Before building its Year 2 sales budget, Panda Industries' analyst exports 36 months of sales orders from its ERP system. She then checks every order line against the company's business rules, flags the lines that show a negative quantity or a ship date earlier than the order date, and sends them to the sales team to resolve. Which data transformation step is she performing?
+
+- Cleaning
+  > Cleaning removes duplicate records, corrects known errors, and standardizes formats. Testing each record against business rules and resolving the anomalies it turns up is scrubbing.
+- Enriching
+  > Enriching adds outside data, such as a price index or an industry benchmark, to the internal records. Nothing from outside the company is being added here.
+- [o] Scrubbing
+  > Scrubbing validates data against business rules, such as "a quantity cannot be negative", and resolves the anomalies it finds before the data is used.
+- Structuring
+  > Structuring puts data into a consistent, analyzable format, such as converting free-text dates to one date format. The analyst is testing whether values make sense, not changing how they are recorded.
+
+Exporting the orders from the ERP system is collecting. Checking each line against the company's rules (a quantity cannot be negative, and an order cannot ship before it is placed) and resolving the exceptions with the people who know the facts is scrubbing. If the analyst skipped this step, the bad lines would flow into the sales forecast and every budget built on it, and later into the variance analysis: garbage in, garbage out.
+
+</MultipleChoice>
+
 ---
 
 ## Budgeting Overview {/* #budgeting-overview */}
@@ -37,6 +54,23 @@ Budgets fall into three broad types:
 | **Operating budget** | Revenue, production, and operating expense plans for the coming period |
 | **Financial budget** | Cash budget, budgeted balance sheet, and budgeted statement of cash flows |
 | **Capital budget** | Long-term investments in plant, equipment, and other capital assets |
+
+<MultipleChoice>
+
+Bear Co. is preparing its budgets for Year 2. Which of the following belongs to Bear's financial budget?
+
+- [o] The cash budget, showing monthly receipts and payments
+  > The financial budget is made up of the cash budget, the budgeted balance sheet, and the budgeted statement of cash flows, which show how the operating plans affect cash and financial position.
+- The production budget, showing units to be made each month
+  > Production plans are part of the operating budget, which covers revenue, production, and operating expenses for the coming period.
+- The plan to replace a packaging line with new equipment
+  > A long-term investment in plant and equipment belongs in the capital budget, not the financial budget.
+- The selling and administrative expense budget for the year
+  > Selling and administrative costs are operating expenses, so their budget is part of the operating budget.
+
+Budgets fall into three types. The operating budget plans revenue, production, and operating expenses: the sales, production, materials, labor, overhead, and selling and administrative budgets. The financial budget shows what those plans mean for cash and financial position: the cash budget, the budgeted balance sheet, and the budgeted statement of cash flows. The capital budget plans long-term investments in plant, equipment, and other capital assets.
+
+</MultipleChoice>
 
 ---
 
@@ -78,6 +112,23 @@ $$
 $$
 
 The **manufacturing overhead** and **selling and administrative** budgets separate fixed and variable costs, so that a flexible budget can be prepared later. All of these feed the **cash budget**, which projects cash receipts and payments month by month and shows whether the entity will need to borrow. It is the main tool for short-term cash management.
+
+<MultipleChoice>
+
+Cub Co. budgets sales of 20,000 units for the first quarter of Year 2. It expects to have 3,000 finished units on hand at the start of the quarter and wants 4,500 at the end. Each unit takes 0.5 direct labor hour, and the wage rate is \$24 an hour. Cub applies variable manufacturing overhead at \$6 per direct labor hour. What amount should Cub budget for direct labor cost in the first quarter?
+
+- \$240,000
+  > This budgets labor for the 20,000 units to be sold. Labor is needed for the units to be produced, which must also build finished goods inventory by 1,500 units.
+- [o] \$258,000
+  > Production is 20,000 + 4,500 - 3,000 = 21,500 units, which need 10,750 labor hours at \$24 an hour.
+- \$294,000
+  > This adds the 4,500 units of desired ending inventory but does not subtract the 3,000 units already on hand, so it budgets production of 24,500 units.
+- \$322,500
+  > This adds the \$6 overhead rate to the \$24 wage rate. Variable overhead applied on labor hours belongs in the manufacturing overhead budget, not the direct labor budget.
+
+The production budget comes first: 20,000 units to sell + 4,500 desired ending units - 3,000 on hand = 21,500 units to make. Those take 21,500 × 0.5 = 10,750 direct labor hours, so budgeted labor cost is 10,750 × \$24 = \$258,000. The \$6 overhead rate is used in the manufacturing overhead budget, which would show 10,750 × \$6 = \$64,500 of variable overhead for the same hours.
+
+</MultipleChoice>
 
 ### Worked Example: Bear Co. Cash Budget {/* #worked-example-bear-co-cash-budget */}
 
@@ -201,6 +252,23 @@ A flexible budget keeps the budgeted cost behavior and applies it to the actual 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co.'s new chief financial officer believes that department managers have built slack into their budgets for years by starting from the prior year's amounts and adding a percentage. For Year 2, she wants each manager to justify every expense, including those that have been in the budget for years, as if it were a new request. Which budgeting approach is she proposing?
+
+- Activity-based budgeting
+  > Activity-based budgeting builds costs from expected activities and their cost drivers. It improves accuracy where overhead is large, but it does not require each expense to be justified anew.
+- Incremental budgeting
+  > Incremental budgeting is the approach the CFO wants to replace. It starts from the prior budget and adjusts it, which carries forward past inefficiencies and slack.
+- Rolling budgeting
+  > A rolling budget adds a new period as each period ends, so it always covers a full planning horizon. It says nothing about how each expense is justified.
+- [o] Zero-based budgeting
+  > Zero-based budgeting requires every expense to be justified from zero each period, which removes budgetary slack at the cost of more time and effort.
+
+Incremental budgeting is quick, but because it starts from last year's numbers, it carries forward whatever slack and inefficiency they contain. Zero-based budgeting starts each expense at zero and makes managers justify it, which removes the slack but takes much longer to prepare. Rolling and activity-based budgets answer other problems: keeping a full planning horizon in view, and budgeting overhead from its cost drivers.
+
+</MultipleChoice>
+
 ---
 
 ## Forecasting Techniques {/* #forecasting-techniques */}
@@ -251,6 +319,23 @@ Kodiak Partners regressed its monthly shipping cost on the number of orders ship
   > The arithmetic follows the formula (\$6,000 + \$4.20 × 9,000), but 9,000 orders is far outside the 2,000 to 5,000 orders in the data. The cost formula is reliable only within that range.
 
 The cost formula is Shipping Cost = \$6,000 + \$4.20 × Orders, so a month with 4,000 orders should cost about \$6,000 + \$16,800 = \$22,800. The $R^2$ of 0.64 means orders explain 64% of the month-to-month variation in shipping cost, and the correlation coefficient is its square root, 0.80. Two cautions limit what the output supports: the formula should not be stretched beyond the 2,000 to 5,000 orders it was fitted on, and a strong fit shows that two things move together, not that one causes the other.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Partners forecasts monthly sales with exponential smoothing, using a smoothing constant of 0.4. Its forecast for March was \$250,000, and actual sales for March were \$280,000. Actual sales were \$240,000 in January and \$260,000 in February. What is Kodiak's sales forecast for April?
+
+- \$260,000
+  > This is a three-month moving average of January through March sales. Exponential smoothing combines the latest actual result with the latest forecast.
+- [o] \$262,000
+  > The forecast is 0.4 × \$280,000 + 0.6 × \$250,000 = \$112,000 + \$150,000 = \$262,000.
+- \$268,000
+  > This reverses the weights, applying 0.6 to the actual result and 0.4 to the forecast. The smoothing constant, 0.4, is the weight on the most recent actual result.
+- \$280,000
+  > This uses March's actual sales as the forecast, which is exponential smoothing with a constant of 1. With a constant of 0.4, only 40% of the latest result enters the forecast.
+
+The next forecast is $\alpha$ times the latest actual plus $(1 - \alpha)$ times the latest forecast: 0.4 × \$280,000 + 0.6 × \$250,000 = \$262,000. Put another way, the forecast moves 40% of the way from the \$250,000 forecast toward the \$280,000 actual: \$250,000 + 0.4 × \$30,000. January and February sales are not needed, because the March forecast already reflects them. A constant closer to 1 would react faster to the jump in March.
 
 </MultipleChoice>
 
@@ -331,6 +416,23 @@ Kodiak Partners, a building supplier, projects that its revenue will grow 12% in
   > The industry's revenue is expected to grow only 4% in dollars, so selling 9% more units means taking share from competitors. With no new products, locations, or acquisitions, that needs a supportable reason.
 
 Test each part of the projection against the index that answers its question. The 3% price assumption matches expected inflation of 3%, so it is reasonable. The 9% volume assumption is the problem: an industry growing 4% in dollars, with prices rising about 3%, is selling only about 1% more units, so Kodiak would have to win a large share of its competitors' customers. Without a new product, location, or acquisition to explain that, the analyst should ask for support or revise the volume assumption downward.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc.'s pro forma balance sheet at December 31, Year 2, shows current assets of \$1,200,000, total assets of \$4,800,000, current liabilities of \$600,000, and total liabilities of \$2,700,000. Polar's loan agreement requires a current ratio of at least 1.5 and a debt-to-equity ratio of no more than 1.2. What is Polar's projected debt-to-equity ratio, and does the projection comply with that covenant, respectively?
+
+- 0.56; complies
+  > This divides total liabilities by total assets (\$2,700,000 ÷ \$4,800,000), which is the debt ratio. Debt-to-equity divides by equity, total assets less total liabilities.
+- 0.78; complies
+  > This inverts the ratio, dividing equity of \$2,100,000 by liabilities of \$2,700,000. Debt-to-equity puts the debt on top.
+- [o] 1.29; breaches
+  > Equity is \$4,800,000 - \$2,700,000 = \$2,100,000, and \$2,700,000 ÷ \$2,100,000 = 1.29, above the 1.2 maximum.
+- 2.29; breaches
+  > This divides total assets by equity, which is the equity multiplier. Debt-to-equity puts total liabilities, not total assets, on top.
+
+Projected equity is \$4,800,000 - \$2,700,000 = \$2,100,000, so the projected debt-to-equity ratio is \$2,700,000 ÷ \$2,100,000 = 1.29, above the covenant's 1.2 limit. The current ratio, \$1,200,000 ÷ \$600,000 = 2.0, meets its 1.5 minimum, so the debt covenant is the problem. The analyst should flag it before the plan is adopted: Polar would need to change how the plan is financed, for example with more equity and less borrowing, or reach an agreement with its lender.
 
 </MultipleChoice>
 
