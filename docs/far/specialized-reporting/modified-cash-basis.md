@@ -260,6 +260,109 @@ Accrual purchases are the cash paid to suppliers, adjusted for the change in wha
 
 </MultipleChoice>
 
+### Receivables Written Off {/* #receivables-written-off */}
+
+The revenue formula assumes that every receivable either was collected or is still on the books. A third thing can happen to one: the company writes it off. A written-off account was revenue when the sale was made, but it never became cash and it is no longer in ending receivables, so neither the cash collected nor the change in receivables picks it up. When receivables are stated gross, before any allowance, add the write-offs back:
+
+$$
+\text{Accrual Revenue} = \text{Cash Collected} + \text{Ending A/R} - \text{Beginning A/R} + \text{Accounts Written Off}
+$$
+
+The unearned revenue adjustment still applies when there is one. Suppose Polar Co. collected \$300,000 from customers during the year, its gross accounts receivable rose from \$40,000 to \$50,000, and it wrote off \$4,000 of accounts it could not collect. Its revenue was \$300,000 + \$50,000 - \$40,000 + \$4,000 = \$314,000. The receivables account confirms it: \$40,000 + \$314,000 of sales - \$300,000 collected - \$4,000 written off leaves \$50,000.
+
+The write-offs are not the accrual-basis credit loss expense. That expense is the amount needed to bring the allowance for credit losses to its required ending balance, which equals the write-offs plus any increase in the allowance, or less any decrease.
+
+<MultipleChoice>
+
+Kodiak Partners keeps its books on the cash basis. In Year 2 it collected \$520,000 from clients and wrote off \$9,000 of client accounts it could not collect. Its balances were:
+
+| Account | January 1, Year 2 | December 31, Year 2 |
+|---|---:|---:|
+| Accounts receivable, before the allowance | \$60,000 | \$48,000 |
+| Allowance for credit losses | 5,000 | 7,000 |
+
+What amount should Kodiak report as revenue for Year 2 on the accrual basis?
+
+- \$508,000
+  > This leaves out the \$9,000 written off. Those accounts were revenue when Kodiak billed them, but they never became cash and are not in ending receivables, so they must be added back.
+- \$515,000
+  > This uses receivables net of the allowance. Write-offs are added to the change in gross receivables; the allowance measures credit loss expense, not revenue.
+- [o] \$517,000
+  > Cash collected of \$520,000, less the \$12,000 decrease in gross receivables, plus the \$9,000 of accounts written off.
+- \$541,000
+  > This adds the \$12,000 decrease in receivables instead of subtracting it. When receivables fall, part of the cash collected was for revenue earned in Year 1.
+
+Accrual revenue is the cash collected, adjusted for the change in gross receivables, plus the accounts written off, which were revenue when Kodiak billed them but will never be collected: \$520,000 + \$48,000 - \$60,000 + \$9,000 = \$517,000. The allowance does not affect revenue. It is used for credit loss expense, which on the accrual basis would be \$9,000 + \$7,000 - \$5,000 = \$11,000.
+
+</MultipleChoice>
+
+### Converting Net Income and Equity {/* #converting-net-income-and-equity */}
+
+When a question asks only for accrual net income, there is no need to rebuild each revenue and expense. Start from cash-basis (or modified cash basis) net income and apply each balance's change once:
+
+| Change during the year in | Increase | Decrease |
+|---|---|---|
+| Receivables, prepaid expenses, and inventory | Add | Subtract |
+| Payables, accrued liabilities, and unearned revenue | Subtract | Add |
+
+Inventory and payables to suppliers belong in the table only when the starting figure deducted purchases as they were paid. Starting from pure cash-basis income, also add back any equipment purchases deducted when paid and subtract depreciation.
+
+Kodiak Partners shows how it works. Its modified cash basis statement reported an excess of revenues over expenses of \$84,000, after depreciation. Receivables rose \$10,000 (add), unearned fees fell \$3,000 (add), salaries payable rose \$2,000 (subtract), prepaid rent fell \$1,000 (subtract), and, if the note carries 6%, \$1,500 of interest payable accrued (subtract): \$84,000 + \$10,000 + \$3,000 - \$2,000 - \$1,000 - \$1,500 = \$92,500. That matches the line-by-line route: \$253,000 of revenue less \$153,000 of salaries and rent, \$6,000 of depreciation, and \$1,500 of interest.
+
+Equity converts with ending balances, not changes, because accrual equity carries every past adjustment forward. Add the year-end receivables and prepaids to modified cash basis equity, and subtract the year-end accrued liabilities and unearned revenue. Kodiak's accrual-basis partners' capital is \$104,000 + \$25,000 + \$2,000 - \$5,000 - \$6,000 - \$1,500 = \$118,500. As a check, its beginning accrual capital was \$20,000 + \$15,000 + \$3,000 - \$8,000 - \$4,000 = \$26,000, and \$26,000 + \$92,500 = \$118,500.
+
+<MultipleChoice>
+
+Grizzly Inc. keeps its books on the cash basis and reported cash-basis net income of \$150,000 for Year 2. It bought no equipment in Year 2, and its depreciation on the accrual basis would be \$12,000. Its balances were:
+
+| Account | January 1, Year 2 | December 31, Year 2 |
+|---|---:|---:|
+| Accounts receivable | \$34,000 | \$46,000 |
+| Prepaid insurance | 8,000 | 5,000 |
+| Accrued wages payable | 10,000 | 16,000 |
+| Unearned revenue | 20,000 | 14,000 |
+
+What amount should Grizzly report as net income for Year 2 on the accrual basis?
+
+- \$135,000
+  > This subtracts the \$6,000 decrease in unearned revenue. When unearned revenue falls, Grizzly earned revenue in Year 2 from cash it collected earlier, so the decrease is added.
+- [o] \$147,000
+  > \$150,000, plus the \$12,000 increase in receivables and the \$6,000 decrease in unearned revenue, less the \$3,000 decrease in prepaid insurance, the \$6,000 increase in accrued wages, and \$12,000 of depreciation.
+- \$153,000
+  > This adds the \$3,000 decrease in prepaid insurance. When prepaids fall, Grizzly used up insurance it paid for in Year 1, which is an expense of Year 2, so the decrease is subtracted.
+- \$159,000
+  > This leaves out the \$12,000 of depreciation. The cash basis deducts nothing for equipment bought in earlier years, so accrual net income must deduct the year's depreciation.
+
+Apply each change once to cash-basis net income: \$150,000 + \$12,000 increase in receivables - \$3,000 decrease in prepaid insurance - \$6,000 increase in accrued wages + \$6,000 decrease in unearned revenue - \$12,000 of depreciation = \$147,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. prepares modified cash basis financial statements. Its statement of assets, liabilities, and equity (modified cash basis) at December 31, Year 2, reports total equity of \$410,000. Its records show these year-end balances, which its modified cash basis does not record:
+
+| Item | December 31, Year 2 |
+|---|---:|
+| Accounts receivable | \$65,000 |
+| Prepaid rent | 9,000 |
+| Accrued salaries payable | 22,000 |
+| Customer deposits for orders not yet shipped | 15,000 |
+
+Accounts receivable rose by \$20,000 during Year 2. What amount should Bear report as total equity at December 31, Year 2, on the accrual basis?
+
+- \$402,000
+  > This uses the \$20,000 increase in receivables instead of the \$65,000 balance. Changes convert a year's income; equity is converted with year-end balances.
+- \$429,000
+  > This subtracts the prepaid rent as if it were a liability. Prepaid rent is an asset, so it increases accrual equity.
+- \$438,000
+  > This leaves out the prepaid rent. On the accrual basis, rent paid for a later period is an asset, not an expense of Year 2.
+- [o] \$447,000
+  > \$410,000, plus receivables of \$65,000 and prepaid rent of \$9,000, less accrued salaries of \$22,000 and customer deposits of \$15,000.
+
+Accrual equity is modified cash basis equity plus the assets that basis leaves out, less the liabilities it leaves out, all at their year-end balances: \$410,000 + \$65,000 + \$9,000 - \$22,000 - \$15,000 = \$447,000. The customer deposits are unearned revenue, a liability until Bear ships the orders. The \$20,000 change in receivables would help convert Year 2 income, not year-end equity.
+
+</MultipleChoice>
+
 ---
 
 ## Income Tax Basis {/* #income-tax-basis */}
@@ -327,5 +430,157 @@ Grizzly Inc., a C corporation, files its federal income tax return on the accrua
   > This adds the GAAP deferred tax expense. Deferred taxes come from differences between book and tax methods, and income tax basis statements use the tax methods, so there are none.
 
 Income tax basis statements follow the methods of the tax return. Because their amounts match the return, there are no temporary differences to defer, and no deferred tax asset, liability, or expense. Grizzly files on the accrual method, so its income tax expense is the tax on its Year 2 return, \$63,000, of which \$8,000 is still payable at year-end after the \$55,000 of estimated payments.
+
+</MultipleChoice>
+
+### Advance Rent and Lawsuit Losses {/* #advance-rent-and-lawsuit-losses */}
+
+Two more differences come from the tax rules on timing, and they run in opposite directions. **Rent received in advance** is taxable when it is received, whatever accounting method the taxpayer uses and whatever period the rent covers. GAAP defers it as unearned rent until the rent is earned. So income tax basis statements report advance rent as revenue in the year the cash comes in, with no liability for it.
+
+**Estimated losses**, such as a probable loss on a lawsuit, work the other way. GAAP accrues a loss contingency when it is probable and can be reasonably estimated. Tax law allows the deduction only when the liability is fixed and, for a lawsuit, when it is paid. Income tax basis statements therefore report the loss in the year the settlement or judgment is paid, at the amount paid.
+
+Suppose Polar Co., which files on the accrual method, collects \$36,000 in December, Year 2, from a tenant for rent covering January through June, Year 3, and at year-end GAAP would accrue a \$50,000 probable loss on a lawsuit that Polar settles and pays for that amount in Year 3. Starting from GAAP pretax income of \$400,000, Polar's income tax basis amount for Year 2 is \$400,000 + \$36,000 + \$50,000 = \$486,000. In Year 3 the differences reverse: income tax basis income will be \$86,000 lower than GAAP income, because GAAP earns the rent and the tax basis deducts the settlement.
+
+<MultipleChoice>
+
+Panda Industries files its federal income tax return on the accrual method and prepares its financial statements on the income tax basis. Its GAAP pretax income for Year 2 would be \$300,000. That amount includes \$15,000 of rent revenue from a tenant who paid \$60,000 on October 1, Year 2, for one year's rent of warehouse space beginning that day. It also includes \$20,000 of interest on municipal bonds, which is exempt from tax. What amount should Panda report as the excess of revenues over expenses before income taxes in its Year 2 statement of revenues and expenses (income tax basis)?
+
+- \$300,000
+  > This keeps the GAAP deferral of \$45,000 of rent. Advance rent is taxable when received, so the income tax basis reports all \$60,000 as revenue in Year 2.
+- \$325,000
+  > This also removes the \$20,000 of municipal bond interest. Tax-exempt revenue is still reported in income tax basis statements, so they reflect all of Panda's transactions.
+- [o] \$345,000
+  > GAAP income of \$300,000 plus the \$45,000 of rent that GAAP defers to Year 3. The tax basis reports all \$60,000 of rent when it is received.
+- \$360,000
+  > This adds the full \$60,000 of rent to GAAP income, which already includes \$15,000 of it. Only the \$45,000 that GAAP defers is added.
+
+Income tax basis statements use the methods of the tax return, and advance rent is taxable when received. GAAP income includes only the \$15,000 earned from October to December, so the adjustment is the \$45,000 that GAAP defers: \$300,000 + \$45,000 = \$345,000. The municipal bond interest stays in, because income tax basis statements report every transaction, including revenue that is never taxed.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. files its federal income tax return on the accrual method and prepares its financial statements on the income tax basis. In December, Year 2, it concluded that it would probably lose a lawsuit filed by a former customer and estimated the loss at \$80,000. It settled the claim and paid \$75,000 in March, Year 3. What amounts should Grizzly report as a loss from the lawsuit in its Year 2 and Year 3 statements of revenues and expenses (income tax basis), respectively?
+
+- [o] \$0; \$75,000
+  > Tax law deducts a lawsuit loss when it is paid, so the income tax basis reports the \$75,000 settlement in Year 3 and nothing in Year 2.
+- \$0; \$80,000
+  > This uses Grizzly's estimate. When a loss is reported on payment, the amount is what Grizzly actually paid, \$75,000.
+- \$75,000; \$0
+  > This treats the settlement as a recognized subsequent event and adjusts Year 2, as GAAP would before the statements are issued. The income tax basis reports no loss before payment.
+- \$80,000; \$0
+  > This accrues the probable loss in Year 2, as GAAP does for a loss that is probable and can be reasonably estimated. The income tax basis reports the loss only when it is paid.
+
+Income tax basis statements follow the tax return, and tax law deducts a lawsuit loss only when the liability is fixed and paid. Grizzly reports no loss in Year 2, when it had only an estimate, and reports the \$75,000 it paid in Year 3. Under GAAP, by contrast, it would accrue the probable loss in Year 2.
+
+</MultipleChoice>
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Polar Co. prepares its financial statements on the cash basis. Which title is appropriate for the statement that takes the place of its income statement?
+
+- Income statement
+  > An unmodified title such as "income statement" suggests a GAAP statement, which special purpose framework statements must avoid. Cash basis titles describe what the statement shows: receipts and disbursements.
+- Statement of cash flows
+  > This is the title of a GAAP statement, which classifies cash flows by activity. It is not required in special purpose framework statements and would suggest GAAP.
+- Statement of revenues and expenses (income tax basis)
+  > This title names the income tax basis. Polar's statements are on the cash basis, and the title must describe the basis actually used.
+- [o] Statement of cash receipts and disbursements
+  > This is the usual title of the income statement equivalent under the cash basis. It tells readers the statement reports cash in and cash out, not GAAP revenue and expense.
+
+Special purpose framework statements must use titles that distinguish them from GAAP statements and fit the basis used. Under the cash basis, the income statement equivalent is usually the statement of cash receipts and disbursements, and the balance sheet equivalent is the statement of assets and liabilities arising from cash transactions.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. prepares modified cash basis financial statements. Under its policies, it capitalizes and depreciates equipment, records inventory as an asset, records bank loans as liabilities, and accrues income taxes. It does not record receivables, payables to suppliers, or prepaid expenses. At December 31, Year 2, its records show:
+
+| Item | Amount |
+|---|---:|
+| Cash | \$85,000 |
+| Accounts receivable | 40,000 |
+| Inventory | 60,000 |
+| Equipment, at cost | 120,000 |
+| Accumulated depreciation | 45,000 |
+| Prepaid insurance | 6,000 |
+| Bank loan | 50,000 |
+| Accounts payable to suppliers | 25,000 |
+
+What amount should Bear report as total assets in its statement of assets, liabilities, and equity (modified cash basis)?
+
+- [o] \$220,000
+  > Cash of \$85,000, inventory of \$60,000, and equipment net of accumulated depreciation, \$75,000.
+- \$226,000
+  > This includes the prepaid insurance. Bear's modified cash basis does not record prepaid expenses, so the insurance was deducted when paid.
+- \$260,000
+  > This includes the receivables. Bear's modified cash basis records revenue when collected, so uncollected accounts are not assets.
+- \$265,000
+  > This reports the equipment at cost. Because Bear capitalizes and depreciates equipment, it reports it net of the \$45,000 of accumulated depreciation.
+
+A modified cash basis statement reports cash plus the accrual items the entity has chosen to record. Bear records inventory and equipment, net of depreciation, but not receivables or prepaids: \$85,000 + \$60,000 + (\$120,000 - \$45,000) = \$220,000. The loan and the payables affect liabilities, not total assets, and Bear's policy leaves the payables out.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc., a retailer, keeps its books on the cash basis. In Year 2 it collected \$900,000 from customers and paid \$560,000 to suppliers for merchandise. Its balances were:
+
+| Account | January 1, Year 2 | December 31, Year 2 |
+|---|---:|---:|
+| Accounts receivable | \$70,000 | \$95,000 |
+| Inventory | 140,000 | 110,000 |
+| Accounts payable to suppliers | 60,000 | 75,000 |
+
+What amount should Grizzly report as gross profit for Year 2 on the accrual basis?
+
+- \$295,000
+  > This uses cash collected as sales. Receivables rose \$25,000, so Grizzly's sales were \$925,000, more than it collected.
+- [o] \$320,000
+  > Sales of \$925,000 less cost of goods sold of \$605,000.
+- \$335,000
+  > This uses the cash paid to suppliers as purchases. Payables rose \$15,000, so purchases were \$575,000, and cost of goods sold is \$605,000.
+- \$380,000
+  > This subtracts the \$30,000 decrease in inventory from purchases. Selling down inventory adds the cost of goods bought earlier to cost of goods sold.
+
+Sales are \$900,000 + \$95,000 - \$70,000 = \$925,000. Purchases are \$560,000 + \$75,000 - \$60,000 = \$575,000, and cost of goods sold is \$140,000 + \$575,000 - \$110,000 = \$605,000. Gross profit is \$925,000 - \$605,000 = \$320,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries files its federal income tax return on the accrual method and prepares its financial statements on the income tax basis. During Year 2 it wrote off \$25,000 of customer accounts as uncollectible. Under GAAP, its allowance for credit losses would have risen from \$10,000 to \$16,000 during the year, and its credit loss expense would have been \$31,000. What amount should Panda report as credit loss expense in its Year 2 statement of revenues and expenses (income tax basis)?
+
+- \$6,000
+  > This is the increase in the GAAP allowance. The income tax basis keeps no allowance at all, so its change has no effect.
+- \$16,000
+  > This is the GAAP allowance at year-end. The income tax basis has no allowance for expected credit losses.
+- [o] \$25,000
+  > Tax law deducts credit losses when specific accounts are written off, so the income tax basis reports the \$25,000 of write-offs.
+- \$31,000
+  > This is GAAP credit loss expense, based on expected credit losses. The income tax basis follows the tax return, which deducts only the accounts written off.
+
+Income tax basis statements use the methods of the tax return. Tax law uses the specific charge-off method, so credit losses are deducted when specific accounts are written off: \$25,000 for Year 2. GAAP instead estimates expected credit losses through an allowance, giving \$25,000 + \$16,000 - \$10,000 = \$31,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp., a consulting firm, files its federal income tax return on the cash method and prepares its financial statements on the income tax basis. In Year 2 it collected \$400,000 from clients, including \$30,000 for work done in Year 1, and at year-end clients owed it \$45,000 for work done in Year 2. It paid \$250,000 for salaries and rent. On January 2, it bought a computer system for \$60,000; its tax depreciation on the system for Year 2 is \$12,000, and GAAP depreciation would be \$10,000. What amount should Kodiak report as the excess of revenues over expenses before income taxes in its Year 2 statement of revenues and expenses (income tax basis)?
+
+- \$90,000
+  > This deducts the whole \$60,000 cost of the computer system. Even on the tax cash method, equipment is capitalized and recovered through tax depreciation.
+- [o] \$138,000
+  > Cash collected of \$400,000, less cash paid for salaries and rent of \$250,000 and tax depreciation of \$12,000.
+- \$140,000
+  > This uses GAAP depreciation. Income tax basis statements use the depreciation on the tax return, \$12,000.
+- \$153,000
+  > This reports revenue on the accrual basis, \$400,000 - \$30,000 + \$45,000 = \$415,000. Kodiak files on the cash method, so its income tax basis revenue is the cash it collected.
+
+Income tax basis statements follow the methods of the return. On the tax cash method, revenue is recognized when collected and expenses when paid, except that equipment is capitalized and recovered through tax depreciation: \$400,000 - \$250,000 - \$12,000 = \$138,000.
 
 </MultipleChoice>
