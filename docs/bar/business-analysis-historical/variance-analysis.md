@@ -21,6 +21,23 @@ Every variance compares an actual amount with a benchmark, and the skill lies in
 
 A variance is **favorable (F)** if it makes operating income higher than the benchmark and **unfavorable (U)** if it makes operating income lower. More revenue is favorable; more cost is unfavorable.
 
+<MultipleChoice>
+
+Cub Co.'s plant budgeted manufacturing costs for 10,000 units: variable costs of \$20 a unit and fixed costs of \$50,000. Demand was strong, and the plant made 12,000 units at a total cost of \$280,000. The plant manager's report compares that with the \$250,000 budget and shows costs \$30,000 over budget. What is the plant's flexible budget variance for manufacturing costs?
+
+- [o] \$10,000 favorable
+  > The flexible budget for 12,000 units is 12,000 × \$20 + \$50,000 = \$290,000, and actual costs of \$280,000 are \$10,000 less.
+- \$20,000 favorable
+  > This also flexes the fixed costs, raising them to \$60,000 for 12,000 units. Fixed costs stay at the budgeted \$50,000 whatever the volume.
+- \$30,000 unfavorable
+  > This is the static budget variance, which compares the cost of 12,000 units with a budget for 10,000. Part of the gap is just the cost of making 2,000 more units.
+- \$40,000 unfavorable
+  > This is the difference between the flexible budget and the static budget, the variable cost of the 2,000 extra units. It reflects volume, not how well the plant controlled costs.
+
+The flexible budget restates the budget for the 12,000 units actually made: variable costs of 12,000 × \$20 = \$240,000 plus the fixed \$50,000, a total of \$290,000. Actual costs were \$280,000, so the flexible budget variance is \$10,000 favorable. The \$30,000 unfavorable static budget variance combines that with the \$40,000 of extra cost that 2,000 more units should have caused. Judged against the volume it actually produced, the plant spent less than it should have.
+
+</MultipleChoice>
+
 ### Worked Example: Polar Inc. {/* #worked-example-polar-inc */}
 
 **Polar Inc.** budgeted to sell 10,000 units at \$50, with variable costs of \$30 per unit and fixed costs of \$160,000. It actually sold 9,000 units at \$52 each, with variable costs of \$31 per unit and fixed costs of \$165,000.
@@ -88,6 +105,23 @@ Because actual fixed overhead equaled the budget, the whole underapplied balance
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Panda Industries sells two models of storage crate. In Year 2 it sold the total number of crates it had budgeted, at budgeted prices and costs, but a larger share of its sales were the model with the lower contribution margin. Which variance measures the effect of the change in the proportion of models sold, and which broader variance is it part of, respectively?
+
+- Sales quantity variance; sales volume variance
+  > The sales quantity variance measures selling more or fewer units in total at the budgeted mix. Panda's total units were on budget, so its quantity variance is zero.
+- Sales mix variance; flexible budget variance
+  > The flexible budget variance measures performance at the volume achieved: the prices charged and the costs incurred. The mix of units sold is a volume effect.
+- Materials mix variance; materials quantity variance
+  > The materials mix variance concerns the proportions of inputs used in production, not the proportions of products sold.
+- [o] Sales mix variance; sales volume variance
+  > Selling a different proportion of products than planned is the sales mix variance, which together with the sales quantity variance makes up the sales volume variance.
+
+The variance map splits the static budget variance into the sales volume variance and the flexible budget variance. The sales volume variance splits again into the sales quantity variance (total units) and the sales mix variance (proportions). Panda sold the budgeted number of crates, so its quantity variance is zero and its whole volume variance is mix, unfavorable because the mix shifted toward the lower-margin model. Materials mix variances sit on the cost side of the map, under the quantity and efficiency variances.
+
+</MultipleChoice>
+
 ---
 
 ## Standard Costs {/* #standard-costs */}
@@ -95,6 +129,23 @@ Because actual fixed overhead equaled the budget, the whole underapplied balance
 A **standard cost** is a predetermined cost for one unit of output: how much of each input it should use, and what each input should cost. Comparing actual costs with the standard costs allowed for the actual output produces **variances**, which point management to the cost drivers that need attention. Standards are usually set at **attainable** (practical) levels that allow for normal waste, breaks, and machine downtime, rather than **ideal** levels that only perfect conditions could achieve. Ideal standards produce unfavorable variances every period, and managers soon learn to ignore them.
 
 Each input cost splits into a **price effect** (paying more or less per unit of input than standard) and a **quantity effect** (using more or less input than standard for the output achieved). In every cost variance formula below, a positive result is **unfavorable** (actual exceeded standard) and a negative result is **favorable**.
+
+<MultipleChoice>
+
+Grizzly Inc. sets its direct labor standards at ideal levels, which assume no breaks, machine downtime, or waste. Its competitors use attainable standards. Which result is most likely at Grizzly?
+
+- Favorable variances that overstate how well the crews perform
+  > Ideal standards are harder to meet than attainable ones, so they push variances toward unfavorable, not favorable.
+- Small variances that are easy to explain at each month-end
+  > Ideal standards allow nothing for normal breaks and downtime, so the variances are large every period.
+- Standards that match actual costs under normal conditions
+  > That describes attainable standards, which allow for normal waste, breaks, and machine downtime.
+- [o] Persistent unfavorable variances that managers stop heeding
+  > Only perfect conditions could meet an ideal standard, so variances are unfavorable every period, and managers soon learn to ignore them.
+
+Attainable (practical) standards allow for normal waste, breaks, and machine downtime, so a variance signals something out of the ordinary. Ideal standards assume perfect conditions, so normal operations produce unfavorable variances every month. Because the variances are always there, managers stop treating them as signals, which defeats their purpose. That is why most companies set standards at attainable levels.
+
+</MultipleChoice>
 
 ### The Standard Cost Card: Panda Industries {/* #the-standard-cost-card-panda-industries */}
 
@@ -132,6 +183,23 @@ Cub Co.'s standard cost card allows 2 pounds of material at \$6.00 a pound and 1
   > This is the standard cost of the 4,000 units planned, a static budget figure. Variances compare actual cost with the standard allowed for the 3,600 units actually made.
 
 The standard cost allowed is the standard quantity for the actual output at standard prices: each unit allows \$12.00 of materials and \$30.00 of labor, so 3,600 units allow 3,600 × \$42.00 = \$151,200. Actual cost was \$164,100, so the materials and labor variances total \$12,900 unfavorable: a price variance of \$1,500 U and a quantity variance of \$1,800 U for materials, and a rate variance of \$5,600 U and an efficiency variance of \$4,000 U for labor.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Moon Bear Outdoors' standard cost card for a camp chair allows 2 pounds of material at \$4.00 a pound and 0.4 direct labor hours at \$20.00 an hour. It applies variable overhead at \$6.00 per direct labor hour, and it applies fixed overhead on direct labor hours using a monthly budget of \$48,000 and a denominator level of 2,000 hours (5,000 chairs). In March, Moon Bear made 4,500 chairs. What is the standard cost of one chair?
+
+- \$18.40
+  > This leaves out fixed overhead. The standard cost card also carries fixed overhead of 0.4 hours × \$24 = \$9.60 per chair.
+- [o] \$28.00
+  > Material of \$8.00, labor of \$8.00, variable overhead of \$2.40 (0.4 × \$6), and fixed overhead of \$9.60 (0.4 × \$24) total \$28.00.
+- \$29.07
+  > This sets the fixed overhead rate from the 1,800 hours that March's 4,500 chairs allow (\$48,000 ÷ 1,800). The rate comes from the denominator level of 2,000 hours, set before the month began.
+- \$46.00
+  > This adds the overhead rates of \$6 and \$24 as if they were per chair. They are per labor hour, and each chair uses 0.4 hours.
+
+The fixed overhead rate is \$48,000 ÷ 2,000 hours = \$24 per direct labor hour. The standard cost of a chair is material of 2 × \$4.00 = \$8.00, labor of 0.4 × \$20.00 = \$8.00, variable overhead of 0.4 × \$6.00 = \$2.40, and fixed overhead of 0.4 × \$24.00 = \$9.60, a total of \$28.00. March's output does not change the standard. It determines the standard cost allowed (4,500 × \$28.00 = \$126,000) and the production volume variance, (2,000 - 1,800) × \$24 = \$4,800 unfavorable.
 
 </MultipleChoice>
 
@@ -186,6 +254,32 @@ The standard quantity allowed for 11,000 units is 44,000 pounds. The price varia
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Black Bear Outfitters' standard price for plastic resin is \$3.00 a pound, and it records the materials price variance when it buys materials. In April it bought 18,000 pounds of resin for \$56,700 and used 16,500 pounds. The standard quantity allowed for April's output was 16,000 pounds. What amount should Black Bear debit to Raw Materials for the April purchase?
+
+- \$49,500
+  > This is the standard cost of the 16,500 pounds used, the amount later credited to Raw Materials when the resin goes into production.
+- \$51,975
+  > This is the actual cost of the 16,500 pounds used. The purchase entry records all 18,000 pounds bought.
+- [o] \$54,000
+  > With the price variance taken at purchase, Raw Materials is carried at standard: 18,000 pounds × \$3.00.
+- \$56,700
+  > This records the purchase at actual cost. When the price variance is recorded at purchase, the \$2,700 difference goes to Materials Price Variance and Raw Materials is carried at standard.
+
+The actual price was \$56,700 ÷ 18,000 = \$3.15 a pound. Because the price variance is recorded at purchase, it is 18,000 × \$0.15 = \$2,700 unfavorable, and the resin enters Raw Materials at its \$3.00 standard:
+
+```journal
+April purchase
+Dr. Raw Materials[a] 54,000
+Dr. Materials Price Variance[var] 2,700
+Cr. Accounts Payable[l] 56,700
+```
+
+When the resin is used, Work in Process is debited for the 16,000 pounds allowed at standard, \$48,000, and the 500 extra pounds go to a materials quantity variance of \$1,500 unfavorable. The 1,500 pounds still on hand stay in Raw Materials at \$4,500.
+
+</MultipleChoice>
+
 ### Direct Labor Variances {/* #direct-labor-variances */}
 
 $$
@@ -220,6 +314,23 @@ The actual rate is \$148,050 ÷ 6,300 hours = \$23.50. The rate variance is AH �
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Kodiak Inc.'s standard allows 1.5 direct labor hours per unit at \$22.00 an hour. In September, Kodiak made 4,000 units. Its labor efficiency variance was \$4,400 favorable, and its labor rate variance was \$2,900 unfavorable. What was Kodiak's direct labor payroll for September?
+
+- \$124,700
+  > This subtracts the unfavorable rate variance from the actual hours at the standard rate. An unfavorable rate variance means Kodiak paid more than standard, so it is added.
+- \$127,600
+  > This is the 5,800 actual hours at the \$22.00 standard rate. It leaves out the \$2,900 unfavorable rate variance.
+- [o] \$130,500
+  > The efficiency variance shows that Kodiak worked 200 fewer hours than the 6,000 allowed, or 5,800 hours. Adding the \$2,900 rate variance to 5,800 × \$22.00 gives \$130,500, or \$22.50 an hour.
+- \$132,000
+  > This is the standard cost allowed, 6,000 hours × \$22.00. It ignores both variances.
+
+Work backward through the formulas. The 4,000 units allow 6,000 hours. The efficiency variance is (AH - 6,000) × \$22 = -\$4,400, so AH = 5,800. The rate variance is 5,800 × (AR - \$22) = \$2,900, so AR = \$22.50, and payroll is 5,800 × \$22.50 = \$130,500. As a check, the standard cost allowed of \$132,000, less the \$4,400 favorable efficiency variance, plus the \$2,900 unfavorable rate variance, is \$130,500.
+
+</MultipleChoice>
+
 ### Variable Overhead Variances {/* #variable-overhead-variances */}
 
 Variable overhead is applied on labor hours, so its variances mirror the labor variances:
@@ -250,6 +361,23 @@ Kodiak Inc. applies variable overhead on machine hours at a standard rate of \$1
   > Actual overhead of \$121,680 is \$3,120 less than 10,400 actual machine hours × \$12. The 5,000 units allow 10,000 machine hours, and 400 extra hours × \$12 is the efficiency variance.
 
 The variable overhead variances use whatever base the overhead is applied on, here machine hours. The spending variance is \$121,680 - (10,400 × \$12) = \$3,120 favorable: Kodiak spent \$11.70 per machine hour against a standard of \$12. The efficiency variance is (10,400 - 10,000) × \$12 = \$4,800 unfavorable. Together they make up the \$1,680 unfavorable total. The labor hours are not used: when overhead is applied on machine hours, the overhead efficiency variance follows machine time, not the labor efficiency variance.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. applies variable overhead at \$8 per direct labor hour. In September its crews worked 200 hours more than the standard allows for their output, and its variable overhead efficiency variance was \$1,600 unfavorable. What does the \$1,600 represent?
+
+- Higher prices paid for supplies and electricity
+  > Paying more for supplies and power is part of the variable overhead spending variance, not the efficiency variance.
+- Supplies and power wasted in each hour worked
+  > Using more supplies or power per labor hour also falls in the spending variance. The efficiency variance assumes overhead per hour is at standard.
+- [o] Overhead assumed to be driven by the extra labor hours
+  > The efficiency variance is the 200 extra labor hours × the \$8 standard rate. It measures how many more hours were used, not how efficiently the overhead itself was used.
+- Fixed overhead left unabsorbed because output fell short
+  > Unabsorbed fixed overhead is the production volume variance. The variable overhead efficiency variance concerns variable overhead only.
+
+Despite its name, the variable overhead efficiency variance says nothing about using overhead efficiently. Because variable overhead is applied on labor hours, the standard assumes that each extra labor hour drives \$8 of overhead, so 200 extra hours × \$8 = \$1,600. The variance moves with the labor efficiency variance. Paying more for supplies and power, or using more of them per hour, falls in the spending variance instead.
 
 </MultipleChoice>
 
@@ -315,6 +443,23 @@ Grizzly Inc. applies overhead on direct labor hours. Its monthly budget is \$90,
   > This is the total underapplied overhead, \$116,500 less \$104,500 applied (5,500 × \$19). It is the sum of the budget and volume variances.
 
 The fixed overhead rate is \$90,000 ÷ 6,000 = \$15 per hour, so overhead is applied at \$19 per standard hour: 5,500 × \$19 = \$104,500, which leaves \$12,000 underapplied. Two-way analysis splits that into the budget variance, \$116,500 - \$112,000 = \$4,500 U, and the volume variance, \$112,000 - \$104,500 = \$7,500 U. Three-way analysis would split the \$4,500 further into a spending variance of \$3,300 U (\$116,500 - \$90,000 - 5,800 × \$4) and an efficiency variance of \$1,200 U (300 extra hours × \$4).
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Sun Bear Co. applies overhead on machine hours. Its monthly budget is \$120,000 of fixed overhead, based on a denominator level of 8,000 machine hours, plus variable overhead of \$5 per machine hour. In June, the plant ran 7,600 machine hours, the standard hours allowed for actual output were 7,200, and actual overhead was \$161,000. Using three-way analysis, what is Sun Bear's overhead spending variance for June?
+
+- [o] \$3,000 U
+  > Actual overhead of \$161,000 exceeds the flexible budget for actual hours, \$120,000 + (7,600 × \$5) = \$158,000, by \$3,000.
+- \$5,000 U
+  > This is the two-way budget variance, which uses the flexible budget for the 7,200 standard hours allowed, \$156,000. The three-way spending variance uses actual hours.
+- \$9,000 U
+  > This compares actual overhead with overhead applied on actual hours (7,600 × \$20 = \$152,000). The spending variance holds fixed overhead at its \$120,000 budget.
+- \$17,000 U
+  > This is the total underapplied overhead, \$161,000 less \$144,000 applied (7,200 × \$20). It also includes the efficiency and volume variances.
+
+The fixed overhead rate is \$120,000 ÷ 8,000 = \$15 per machine hour, so overhead is applied at \$20 per standard hour: 7,200 × \$20 = \$144,000, leaving \$17,000 underapplied. Three-way analysis splits that into a spending variance of \$161,000 - \$158,000 = \$3,000 U, an efficiency variance of (7,600 - 7,200) × \$5 = \$2,000 U, and a volume variance of \$120,000 - (7,200 × \$15) = \$12,000 U. The two-way budget variance, \$5,000 U, is the spending and efficiency variances combined.
 
 </MultipleChoice>
 
@@ -405,6 +550,23 @@ Polar Inc. makes sorbet from fruit puree, with a standard price of \$3.00 a poun
   > This compares the 21,000 pounds of input with the 18,000 pounds of output, ignoring the 90% standard yield. The standard allows 18,000 ÷ 90% = 20,000 pounds of input.
 
 The standard input allowed for 18,000 pounds of sorbet is 18,000 ÷ 0.9 = 20,000 pounds, at a weighted-average standard price of \$2.40 a pound. Polar used 21,000 pounds, so the yield variance is (21,000 - 20,000) × \$2.40 = \$2,400 unfavorable. The mix variance is (14,000 - 14,700) × \$3.00 + (7,000 - 6,300) × \$1.00 = \$1,400 favorable, because Polar used proportionally more of the cheaper syrup. Together they make up the \$1,000 unfavorable materials quantity variance. The cheaper mix saved \$1,400, but it took 1,000 more pounds of input to make the same sorbet.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Sun Bear Foods also makes trail mix from peanuts, with a standard price of \$2.00 a pound, and almonds, at \$6.00 a pound, blended 75% peanuts and 25% almonds. The standard yield is 9 pounds of trail mix from every 10 pounds of input. In May, Sun Bear made 9,000 pounds of trail mix from 7,200 pounds of peanuts and 3,600 pounds of almonds. What was Sun Bear's materials mix variance for May?
+
+- \$2,400 unfavorable
+  > This is the yield variance: 10,800 pounds used against the 10,000 allowed, × the \$3.00 weighted-average standard price. The mix variance concerns the proportions, not the total.
+- \$3,600 favorable
+  > The amount is right, but the direction is reversed. Sun Bear used a larger share of the more expensive almonds than the recipe calls for, which raises cost.
+- [o] \$3,600 unfavorable
+  > At the standard mix, 10,800 pounds would be 8,100 pounds of peanuts and 2,700 of almonds: (7,200 - 8,100) × \$2.00 + (3,600 - 2,700) × \$6.00 = \$1,800 F + \$5,400 U.
+- \$6,000 unfavorable
+  > This is the whole materials quantity variance, which combines the \$3,600 mix variance with the \$2,400 yield variance.
+
+The mix variance compares the actual quantity of each input with what it would have been at the standard mix of the actual total input, 10,800 pounds: 8,100 pounds of peanuts and 2,700 of almonds. Sun Bear used 900 fewer pounds of peanuts (\$1,800 favorable) and 900 more pounds of almonds (\$5,400 unfavorable), for a mix variance of \$3,600 unfavorable. The standard input allowed is 9,000 ÷ 0.9 = 10,000 pounds, so the yield variance is (10,800 - 10,000) × \$3.00 = \$2,400 unfavorable. Together they make up the \$6,000 unfavorable materials quantity variance.
 
 </MultipleChoice>
 
@@ -508,6 +670,30 @@ Kodiak sold 11,000 tents against a budget of 10,000, and the mix moved toward th
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Grizzly Inc. sells two lines of steel shelving. Its Year 2 budget and actual unit sales were:
+
+| Line | Budgeted units | Budgeted CM per unit | Actual units |
+|---|---:|---:|---:|
+| Standard | 9,000 | \$10 | 9,800 |
+| Heavy-duty | 3,000 | 30 | 4,200 |
+
+Actual selling prices and variable costs per unit equaled the budget. What is Grizzly's total sales quantity variance for Year 2, measured in contribution margin?
+
+- \$14,000 favorable
+  > This is the sales mix variance, from the shift in mix from 75% and 25% to 70% and 30% across 14,000 units. The quantity variance holds the budgeted mix.
+- [o] \$30,000 favorable
+  > Grizzly sold 2,000 more units than budgeted, and at the budgeted mix each earns an average of \$15 (75% × \$10 + 25% × \$30).
+- \$40,000 favorable
+  > This multiplies the 2,000 extra units by a simple average contribution margin of \$20. The budgeted average is weighted by the budgeted mix, 75% and 25%.
+- \$44,000 favorable
+  > This is the whole sales volume variance, 800 × \$10 + 1,200 × \$30. It includes the \$14,000 mix variance as well as the quantity variance.
+
+The sales quantity variance is (total actual units - total budgeted units) × budgeted mix % × budgeted CM per unit. Grizzly sold 14,000 units against 12,000 budgeted, so Standard contributes 2,000 × 75% × \$10 = \$15,000 and Heavy-duty 2,000 × 25% × \$30 = \$15,000, a total of \$30,000 favorable. The mix variance is (70% - 75%) × 14,000 × \$10 + (30% - 25%) × 14,000 × \$30 = \$7,000 U + \$21,000 F = \$14,000 F, and the two make up the \$44,000 favorable sales volume variance.
+
+</MultipleChoice>
+
 ---
 
 ## Interpreting Variances {/* #interpreting-variances */}
@@ -602,6 +788,23 @@ Favorable is an arithmetic label: it says actual cost was below standard or budg
 
 Investigating every variance costs more than it saves, so managers use **management by exception**. A variance is worth investigating when it is material (beyond a threshold set both as a percentage of the standard and as a dollar amount), when it recurs or trends in one direction even if each month is small, when it is controllable so that the investigation can lead to action, and when the likely benefit of correcting the cause exceeds the cost of investigating. Some companies set statistical control limits from a variance's normal fluctuation and investigate only what falls outside them. Large favorable variances deserve a look too: they may reveal a standard that is out of date, or a saving that other departments could copy.
 
+<MultipleChoice>
+
+Panda Industries uses management by exception. It treats a variance as material when it exceeds both 5% of the standard and \$5,000. Which of the following variances on its October report most deserves investigation?
+
+- Materials price, \$3,000 U, from a one-time freight surcharge already explained
+  > The variance is below the threshold, it will not recur, and its cause is already known, so an investigation would add nothing.
+- Property taxes, \$9,000 U, from a county rate increase announced last year
+  > The variance is large, but it is not controllable and its cause is known. An investigation could not lead to action; the budget should simply reflect the new rate.
+- [o] Labor efficiency, \$4,000 U, the sixth monthly increase in a row
+  > Each month is below the threshold, but a variance that trends in one direction month after month points to a lasting problem that production can control.
+- Supplies, \$1,000 F, within the plant's normal monthly range
+  > The variance is small and within its normal fluctuation, so it falls inside any reasonable control limits.
+
+Management by exception investigates a variance when the likely benefit of correcting its cause exceeds the cost of investigating. Size is one test, but a variance that recurs or trends in one direction deserves a look even when each month is small, especially when it is controllable. The labor efficiency variance has grown for six months in a row, so its cause, such as worn equipment or a training gap, is likely to keep costing Panda money. The property tax variance is large but uncontrollable and already explained, and the other two are small and either explained or within normal limits.
+
+</MultipleChoice>
+
 ---
 
 ## Choosing the Right Variance: Scenario Cases {/* #choosing-the-right-variance-scenario-cases */}
@@ -619,11 +822,45 @@ The Analysis task asks you to work backward from a business question to the vari
 | Selling a different number of units | Sales volume variance, split into quantity and mix |
 | Performance at the volume actually achieved | Flexible budget variance |
 
+<MultipleChoice>
+
+Cub Co. rearranged its bunk bed assembly line in June to cut handling time. The same month, a new union contract raised wage rates by \$1.50 an hour. The plant manager wants to know whether the new layout let the crews build beds faster. Which variance answers that question?
+
+- Labor rate variance
+  > The rate variance measures the wage paid per hour, which the union contract changed. It says nothing about how fast the crews worked.
+- Materials quantity variance
+  > This measures how much material the output used, not how long the crews took.
+- Production volume variance
+  > This measures output against the capacity the fixed overhead rate assumed, not the hours each bed took.
+- [o] Labor efficiency variance
+  > It compares actual hours with the standard hours allowed for the beds built, priced at the standard rate, so the wage increase cannot leak into it.
+
+Name the cost driver the question is about, then choose the variance that isolates it. The question is how long the crews took to build the beds, which is the quantity of labor used for the output, so the labor efficiency variance answers it. Because it prices the hours at the standard rate, the new union wage falls entirely in the labor rate variance and does not distort the comparison.
+
+</MultipleChoice>
+
 ### Case 1: A Supplier Raises Its Price {/* #case-1-a-supplier-raises-its-price */}
 
 **Grizzly Inc.** makes steel shelving and sets a standard price of \$2.40 per pound of steel. In March its main supplier raised the price to \$2.55. Grizzly bought 40,000 lbs and used 38,000 lbs, and the standard quantity allowed for March output was 37,500 lbs. The controller asks how much the price increase cost Grizzly this month, and whether the production manager should answer for it.
 
 The question is about the price paid, so the answer is the materials price variance, measured at purchase because that is when the higher price was paid: 40,000 × (\$2.55 - \$2.40) = **\$6,000 U**. It belongs to purchasing, or, if the increase is market-wide and lasting, to the standard itself, which should be updated. The production manager answers only for the quantity variance, (38,000 - 37,500) × \$2.40 = **\$1,200 U**, which is priced at standard so that the supplier's increase cannot leak into it. If the controller wanted only the price effect on the steel used, the variance at use would be 38,000 × \$0.15 = \$5,700 U.
+
+<MultipleChoice>
+
+Kodiak Inc. sets a standard price of \$8.00 a pound for copper wire. In April its supplier raised the price to \$8.50. Kodiak bought 12,000 pounds and used 11,600 pounds, and the standard quantity allowed for April's output was 11,000 pounds. Kodiak records the materials price variance at purchase. What amount of materials variance should the production manager answer for?
+
+- [o] \$4,800 unfavorable
+  > The production manager answers for the quantity variance, (11,600 - 11,000) × \$8.00, which is priced at standard so that the supplier's increase cannot leak into it.
+- \$5,100 unfavorable
+  > This prices the 600 extra pounds at the new \$8.50 price. The quantity variance uses the standard price, so the price increase stays in the price variance.
+- \$6,000 unfavorable
+  > This is the price variance at purchase, 12,000 × \$0.50. It belongs to purchasing, or to the standard itself if the increase lasts.
+- \$10,800 unfavorable
+  > This adds the price and quantity variances. The production manager controls how much wire is used, not what the supplier charges.
+
+The two materials variances answer to different managers. The price variance, 12,000 × (\$8.50 - \$8.00) = \$6,000 U, reflects the supplier's increase and belongs to purchasing, or, if the increase is market-wide and lasting, to the standard, which should be updated. The quantity variance, (11,600 - 11,000) × \$8.00 = \$4,800 U, reflects the 600 extra pounds used, which production controls. Pricing it at standard keeps the supplier's increase out of the production manager's results.
+
+</MultipleChoice>
 
 ### Case 2: A New, Untrained Crew {/* #case-2-a-new-untrained-crew */}
 
@@ -640,6 +877,23 @@ The question is whether the crew's lower wage was worth its slower pace, so spli
 
 The favorable rate variance is real, but the 300 extra hours cost more than it saved. Counting the overhead driven by labor hours, the crew cost \$3,600 more than standard, not \$600. If training brings the crew up to standard within a few months, the decision may still pay off, and that is the question to ask next.
 
+<MultipleChoice>
+
+Grizzly Inc.'s standard allows 1.5 labor hours per unit at \$20 an hour, and it applies variable overhead at \$8 per labor hour. To save money, Grizzly staffed a new product line with a crew paid \$18 an hour. In July the crew made 2,000 units in 3,400 hours, and its work met Grizzly's quality standards. What was the net effect of the crew decision on Grizzly's costs, compared with standard?
+
+- \$1,200 unfavorable
+  > This nets the labor rate and efficiency variances but leaves out the variable overhead that the 400 extra hours drove.
+- [o] \$4,400 unfavorable
+  > The \$6,800 favorable rate variance is outweighed by \$8,000 of labor efficiency and \$3,200 of variable overhead efficiency, both unfavorable.
+- \$6,800 favorable
+  > This is the labor rate variance alone. The crew's lower wage came with 400 extra hours, which cost more than the wage saved.
+- \$11,200 unfavorable
+  > This counts the cost of the extra hours, for labor and overhead, but leaves out the \$6,800 that the lower wage saved.
+
+Split the crew's effect into the variances it caused. The 2,000 units allow 3,000 hours. The labor rate variance is 3,400 × (\$18 - \$20) = \$6,800 F, the labor efficiency variance is (3,400 - 3,000) × \$20 = \$8,000 U, and the variable overhead efficiency variance is 400 × \$8 = \$3,200 U. The net effect is \$8,000 + \$3,200 - \$6,800 = \$4,400 unfavorable. Payroll alone was only \$1,200 over standard (\$61,200 against \$60,000), but the extra hours also drove extra overhead, so the cheaper crew cost more than it saved.
+
+</MultipleChoice>
+
 ### Case 3: Volume Drops and Fixed Overhead Is Underapplied {/* #case-3-volume-drops-and-fixed-overhead-is-underapplied */}
 
 **Kodiak Inc.** budgets fixed manufacturing overhead of \$240,000 a quarter and applies it at \$20 per machine hour, based on a denominator of 12,000 machine hours. In the third quarter demand fell. The output Kodiak made allowed 10,500 standard machine hours, and actual fixed overhead was \$241,500. Kodiak applied 10,500 × \$20 = \$210,000, leaving \$31,500 of fixed overhead underapplied. The CFO asks whether the plant manager overspent.
@@ -650,6 +904,23 @@ Split the underapplied amount into its two drivers:
 - **Production volume variance** = (12,000 - 10,500) × \$20 = **\$30,000 U**. Kodiak ran 12.5% below the capacity its rate assumed. That is the cost of idle capacity caused by lower demand, a question for sales and for capacity planning, not for the plant manager's spending.
 
 The answer is no: almost all of the underapplied overhead is a volume effect. The volume variance does not mean Kodiak spent \$30,000 more than planned; its fixed costs were close to budget. It means there were fewer units to absorb them.
+
+<MultipleChoice>
+
+Polar Inc. budgets fixed manufacturing overhead of \$300,000 a quarter and applies it at \$25 per machine hour, based on a denominator of 12,000 machine hours. In the second quarter, a large customer canceled its orders. The output Polar made allowed 10,800 standard machine hours, the plant ran 11,000 machine hours, and actual fixed overhead was \$296,000. The CFO asks whether the plant manager kept fixed costs under control. Which variance answers the CFO's question, and what is its amount?
+
+- [o] Fixed overhead spending variance of \$4,000 favorable
+  > The spending variance compares actual fixed overhead of \$296,000 with the \$300,000 budget. The plant manager spent \$4,000 less than planned.
+- Fixed overhead spending variance of \$26,000 unfavorable
+  > This compares actual fixed overhead with the \$270,000 applied. That difference is the total underapplied overhead, most of which comes from lower volume, not spending.
+- Production volume variance of \$25,000 unfavorable
+  > This applies fixed overhead to the 11,000 actual machine hours rather than the 10,800 standard hours allowed. In any case, a volume variance measures idle capacity, not spending.
+- Production volume variance of \$30,000 unfavorable
+  > This is the volume variance, (12,000 - 10,800) × \$25, but it measures capacity left idle by the canceled orders, a matter for sales and capacity planning, not the plant manager's spending.
+
+Polar applied 10,800 × \$25 = \$270,000 of fixed overhead, leaving \$26,000 underapplied. The spending variance, \$296,000 - \$300,000 = \$4,000 favorable, is the part the plant manager controls, and it shows fixed costs slightly under budget. The production volume variance, (12,000 - 10,800) × \$25 = \$30,000 unfavorable, is the cost of idle capacity after the customer canceled. Together they make up the \$26,000 underapplied. The plant manager did not overspend; the shortfall is a volume effect.
+
+</MultipleChoice>
 
 ### Case 4: Sales Shift Toward a Lower-Margin Product {/* #case-4-sales-shift-toward-a-lower-margin-product */}
 
@@ -664,6 +935,23 @@ Total units are on budget, so the sales quantity variance is zero. The question 
 | **Total** | | **\$21,000 U** |
 
 The whole \$21,000 shortfall is mix. The budgeted mix earned an average contribution margin of \$26 per cooler, and the actual mix earned \$23.90. A unit target rewarded the sales team for selling whichever cooler was easier to sell. A target set in contribution margin, or a separate target for Deluxe coolers, would tie the team to profit.
+
+<MultipleChoice>
+
+Moon Bear Outdoors budgeted sales of 6,000 Basic grills, at a price of \$120 and a contribution margin of \$30 each, and 4,000 Premium grills, at a price of \$250 and a contribution margin of \$80 each. It sold 10,000 grills, as budgeted, at budgeted prices and costs, but 7,000 were Basic and 3,000 Premium. What was Moon Bear's sales volume variance, measured in contribution margin?
+
+- \$0
+  > This is the sales quantity variance, which is zero because total units were on budget. The volume variance also includes the mix variance.
+- [o] \$50,000 unfavorable
+  > Basic contributes (7,000 - 6,000) × \$30 = \$30,000 F, and Premium (3,000 - 4,000) × \$80 = \$80,000 U.
+- \$80,000 unfavorable
+  > This counts the lost Premium sales but not the contribution margin from the extra Basic grills sold in their place.
+- \$130,000 unfavorable
+  > This measures the volume variance at budgeted prices, the revenue version: 1,000 × \$120 - 1,000 × \$250. The question asks for contribution margin.
+
+The sales volume variance is (actual units - budgeted units) × budgeted contribution margin for each product: \$30,000 F for Basic and \$80,000 U for Premium, \$50,000 unfavorable in total. Because total units were on budget, the quantity variance is zero, and the whole volume variance is mix. The shift toward the Basic grill lowered the budgeted average contribution margin from \$50 (60% × \$30 + 40% × \$80) to \$45 (70% × \$30 + 30% × \$80), or \$5 on each of 10,000 grills.
+
+</MultipleChoice>
 
 ---
 

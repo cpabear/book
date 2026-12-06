@@ -58,6 +58,23 @@ EBITDA is **not** a GAAP measure and is **not** a substitute for operating cash 
 
 :::
 
+<MultipleChoice>
+
+Bear Co. reported net income of \$240,000 and EBITDA of \$390,000 for Year 2. A lender reviewing Bear's results treats EBITDA as a measure of the cash that Bear's operations generate. Which of the following reduces Bear's cash flow from operating activities but does not reduce its EBITDA?
+
+- [o] An increase in accounts receivable
+  > Sales on account raise net income and EBITDA before the cash is collected. Under the indirect method, the increase in receivables is subtracted in operating activities, but EBITDA ignores changes in working capital.
+- A cash purchase of factory equipment
+  > A capital expenditure is an investing cash outflow, so it does not reduce operating cash flow, and it is not an expense, so it does not reduce EBITDA either. It does reduce free cash flow.
+- A cash payment for advertising
+  > Advertising is an operating expense, so it reduces EBITDA as well as operating cash flow.
+- A repayment of bank loan principal
+  > Repaying principal is a financing cash outflow, and principal is not an expense, so it reduces neither operating cash flow nor EBITDA.
+
+EBITDA is built from the income statement, so it moves only with revenues and with expenses other than interest, taxes, depreciation, and amortization. Operating cash flow also moves with working capital. When receivables rise, Bear has recognized revenue, and so EBITDA, that it has not yet collected, so operating cash flow falls short of what earnings suggest. That is one reason EBITDA is not a substitute for operating cash flow. Equipment purchases and loan repayments reduce cash too, but in investing and financing activities, not in operating activities.
+
+</MultipleChoice>
+
 ### Adjusted EBITDA {/* #adjusted-ebitda */}
 
 Management often goes a step further and presents "Adjusted EBITDA," which also removes items it considers unrepresentative of ongoing operations, such as restructuring charges, stock-based compensation, or acquisition costs.
@@ -122,6 +139,33 @@ $$
 | **Free Cash Flow** | **\$340,000** |
 
 FCF is a common input to discounted cash flow valuation and to judging whether a dividend can be sustained.
+
+<MultipleChoice>
+
+Kodiak Partners defines free cash flow as cash flow from operations less capital expenditures. For Year 2, it reported the following:
+
+| Item | Amount |
+|---|---:|
+| Net income | \$410,000 |
+| Cash flow from operations | 560,000 |
+| Capital expenditures | 210,000 |
+| Distributions to partners | 120,000 |
+| Repayment of long-term debt | 90,000 |
+
+What free cash flow should Kodiak report for Year 2?
+
+- \$200,000
+  > This subtracts capital expenditures from net income. Free cash flow starts from cash flow from operations, which adjusts net income for noncash items and changes in working capital.
+- \$230,000
+  > This also subtracts the distributions to partners. Distributions are paid out of free cash flow; they are not deducted in computing it.
+- \$260,000
+  > This also subtracts the debt repayment. Free cash flow is the cash available to lenders and owners, so payments to them come out of it rather than reduce it.
+- [o] \$350,000
+  > Cash flow from operations of \$560,000 less capital expenditures of \$210,000 leaves \$350,000.
+
+Under Kodiak's definition, free cash flow is \$560,000 - \$210,000 = \$350,000, the cash left after the capital spending needed to maintain and expand the business. It is the cash available to repay debt and to pay the owners, so the \$90,000 debt repayment and the \$120,000 of distributions are uses of it, leaving \$140,000. Comparing free cash flow with distributions is how an analyst judges whether the payouts can be sustained.
+
+</MultipleChoice>
 
 ### Core Earnings and Adjusted Net Income {/* #core-earnings-and-adjusted-net-income */}
 
@@ -226,6 +270,23 @@ Item 10(e) of Regulation S-K does not ban non-GAAP measures in filings; it sets 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Panda Industries, a public company, recorded restructuring charges in Year 1 and again in Year 3. In the MD&A section of its Year 3 annual report on Form 10-K, Panda plans to present adjusted operating income, which excludes the Year 3 restructuring charge, with a reconciliation to GAAP operating income and a statement of why the measure is useful to investors. Under Item 10(e) of Regulation S-K, which of the following is permitted?
+
+- [o] Excluding the charge without calling it non-recurring
+  > Item 10(e) restricts how such a charge is described, not whether it may be adjusted. Panda may exclude the charge as long as it does not call it non-recurring, infrequent, or unusual and the measure is not otherwise misleading.
+- Excluding the charge and calling it non-recurring
+  > A similar charge occurred in Year 1, within the two years before Year 3, so Panda may not describe the Year 3 charge as non-recurring, infrequent, or unusual.
+- Showing the adjusted measure ahead of GAAP operating income
+  > In a filing, the GAAP measure must be presented with equal or greater prominence than the non-GAAP measure, so the adjusted measure may not lead.
+- Showing the adjusted measure on the face of the income statement
+  > Non-GAAP measures may not appear on the face of the financial statements or in the notes. They belong in MD&A and similar disclosures.
+
+Item 10(e) lets Panda present adjusted operating income in MD&A if GAAP operating income has equal or greater prominence, the two are reconciled, and Panda explains why the measure is useful. Excluding a restructuring charge is an adjustment Panda may make. But because a similar charge occurred within the prior two years, Panda may not describe the Year 3 charge as non-recurring, infrequent, or unusual. The rule limits the label, not the adjustment.
+
+</MultipleChoice>
+
 ---
 
 ## Non-Financial Measures of Performance {/* #non-financial-measures-of-performance */}
@@ -242,6 +303,23 @@ Non-financial measures track the customers, employees, and operations that produ
 | **Productivity** | Labor Productivity Rate | $\text{Output (units or revenue)} \div \text{Labor Hours}$ |
 | **Service** | Ticket Response Time | Average time from a customer inquiry to the first response |
 | **Quality** | Defect Rate | $\text{Defective Units} \div \text{Total Units Produced} \times 100$ |
+
+<MultipleChoice>
+
+Cub Entertainment asked 800 customers how likely they were, on a scale of 0 to 10, to recommend its streaming service. It counts scores of 9 or 10 as promoters, 7 or 8 as passives, and 0 to 6 as detractors. Of the 800 customers, 360 were promoters, 240 were passives, and 200 were detractors. Cub's customer retention rate for the year was 90%. What is Cub's net promoter score?
+
+- -10
+  > This treats the 240 passives as detractors, giving 45% - 55%. Passives count in the total but in neither group.
+- [o] 20
+  > Promoters are 360 ÷ 800 = 45% of respondents and detractors are 200 ÷ 800 = 25%, so the score is 45 - 25 = 20.
+- 45
+  > This is the percentage of promoters alone. The score subtracts the percentage of detractors.
+- 50
+  > This counts the passives as promoters, giving 75% - 25%. Only scores of 9 or 10 are promoters.
+
+Net promoter score is the percentage of promoters less the percentage of detractors, with all respondents as the base. Promoters are 45% and detractors 25%, so the score is 20. Passives are part of the base but neither add to nor subtract from the score. The score is reported as a number from -100 to 100, not a percentage. The retention rate is a separate customer measure and is not used.
+
+</MultipleChoice>
 
 ### Worked Example: Grizzly Industries {/* #worked-example-grizzly-industries */}
 
@@ -295,6 +373,23 @@ The retention rate is (ending customers - new customers) ÷ starting customers =
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Inc.'s distribution center had 180 employees on January 1, Year 2, and 220 on December 31, Year 2. During the year, 30 employees left and 70 were hired. Polar measures turnover against average headcount. What was the distribution center's employee turnover rate for Year 2?
+
+- 13.6%
+  > This divides by ending headcount of 220. Turnover is measured against average headcount for the period.
+- [o] 15.0%
+  > Average headcount is (180 + 220) ÷ 2 = 200, and 30 separations ÷ 200 = 15.0%.
+- 16.7%
+  > This divides by starting headcount of 180 rather than average headcount.
+- 35.0%
+  > This divides the 70 hires by average headcount. Turnover counts the employees who left, not those hired.
+
+The employee turnover rate is separations ÷ average headcount. Average headcount is (180 + 220) ÷ 2 = 200, so turnover is 30 ÷ 200 = 15.0%. The 70 hires do not enter the formula, though they explain the change in headcount: 180 + 70 - 30 = 220. A growing workforce can hide high turnover, which is why the rate counts separations rather than the net change.
+
+</MultipleChoice>
+
 ---
 
 ## The Balanced Scorecard {/* #the-balanced-scorecard */}
@@ -328,6 +423,32 @@ Cub Entertainment **beat** its revenue target, but the scorecard shows weaknesse
 When a question presents a balanced scorecard, look for **conflicting signals** across perspectives. A favorite exam point is that strong financial results can hide weakening customer, process, or learning measures.
 
 :::
+
+<MultipleChoice>
+
+Panda Industries' balanced scorecard for Year 2 showed the following results:
+
+| Perspective | Measure | Target | Actual |
+|---|---|---|---|
+| Financial | Operating income growth | 8% | 12% |
+| Customer | Customer retention rate | 90% | 84% |
+| Internal process | Defect rate | Under 1.5% | 2.4% |
+| Learning and growth | Training hours per employee | 30 hrs | 18 hrs |
+
+Which of the following is the best conclusion from Panda's scorecard?
+
+- Panda is performing well, since it beat its financial target
+  > This judges Panda on the financial perspective alone, which is what the balanced scorecard exists to prevent. Panda missed its targets in the other three perspectives.
+- The measures conflict, so the scorecard cannot be relied on
+  > Conflicting signals across perspectives are what the scorecard is designed to reveal. They are the information it provides, not a flaw in it.
+- [o] Strong income may be masking problems that will hurt later
+  > Customer, process, and learning measures are leading indicators. Lower retention, more defects, and less training tend to show up in financial results in later periods.
+- Cutting training raised income and should continue next year
+  > Less training may have helped this year's income, but training sits at the start of the cause-and-effect chain. It can lead to more defects and lower retention, which hurt future income.
+
+Panda beat its financial target but missed every other one: retention fell short, defects ran well above target, and training hours were cut to 60% of the target. In the scorecard's cause-and-effect chain, learning and growth drives internal processes, which drive customer results, which drive financial results. Because the non-financial measures are leading indicators, this year's income growth may not last. Surfacing that kind of conflict is the scorecard's purpose.
+
+</MultipleChoice>
 
 ### Linking the Perspectives {/* #linking-the-perspectives */}
 
@@ -402,6 +523,23 @@ The normalizing step deserves care. Before comparing, make sure **accounting pol
 
 Bear Co. trails the industry on all four measures (pp means percentage points). The measures are probably connected: high turnover means a less experienced workforce, which can explain both the higher defect rate and the weaker retention. Management would likely start with workforce stability before expecting the other measures to improve.
 
+<MultipleChoice>
+
+Bear Co. is starting a benchmarking program. Which of the following is an example of functional benchmarking?
+
+- Bear Co. compares defect rates across its three plants
+  > Comparing locations within the same entity is internal benchmarking.
+- Bear Co. compares its EBITDA margin with its main rival's
+  > Comparing the entity with a direct competitor is external, or competitive, benchmarking.
+- Bear Co. compares this year's retention rate with last year's
+  > Comparing periods within the same entity is internal benchmarking.
+- [o] Bear Co. compares its call center with a top hotel chain's
+  > Functional benchmarking compares one function or process with best-in-class performers, even in other industries. A hotel chain does not compete with Bear, but its call center may be among the best.
+
+The types of benchmarking differ in their reference point. Internal benchmarking compares divisions, locations, or periods within the same entity. External, or competitive, benchmarking compares the entity with direct competitors or industry averages. Functional benchmarking compares one function or process with the best performers anywhere, so studying a hotel chain's call center is functional benchmarking.
+
+</MultipleChoice>
+
 ---
 
 ## Limitations of Non-GAAP Measures {/* #limitations-of-non-gaap-measures */}
@@ -422,3 +560,20 @@ Non-GAAP measures are useful, but they carry risks that analysts and exam candid
 If GAAP net income is falling while adjusted EBITDA is rising, look closely at the **nature and frequency** of the excluded items. "Non-recurring" charges that appear every year are a red flag that the adjustments may be hiding weaker fundamentals.
 
 :::
+
+<MultipleChoice>
+
+Bear Co. and Cub Entertainment each reported EBITDA of \$20 million for Year 2, and their interest expense was similar. Bear, which runs a fleet of delivery trucks, recorded \$12 million of depreciation and spent \$14 million on new trucks and equipment. Cub recorded \$2 million of depreciation and amortization and spent \$1 million on equipment. Which of the following conclusions is best supported?
+
+- [o] EBITDA overstates Bear's earning power more than Cub's
+  > Bear's trucks wear out at a cost of about \$12 million a year, a real cost that EBITDA leaves out, so Bear's EBITDA is much further from its sustainable earnings.
+- Bear's free cash flow is likely higher than Cub's
+  > Bear's \$14 million of capital spending, which EBITDA ignores, absorbs most of its cash. With similar EBITDA and interest, Cub's free cash flow is likely far higher.
+- Bear's operating income is about the same as Cub's
+  > Equal EBITDA does not mean equal operating income. After depreciation and amortization, Bear's operating income is about \$8 million and Cub's about \$18 million.
+- EBITDA measures both companies' earning power equally well
+  > EBITDA ignores depreciation, the cost of using up long-lived assets, so it flatters a capital-intensive company like Bear far more than one that needs few assets.
+
+EBITDA leaves out depreciation and amortization, the cost of using up long-lived assets. For Cub, which needs few assets, the omission is small: its operating income is about \$18 million. For Bear it is large: operating income is about \$8 million, and its \$14 million of capital spending shows that the trucks really must be replaced. Equal EBITDA hides very different earning power and cash flow, which is why capital intensity is one of the main limitations of EBITDA.
+
+</MultipleChoice>
