@@ -45,6 +45,38 @@ Circular 230 gives AFSP participants only limited representation rights. They ma
 
 </MultipleChoice>
 
+#### Limited Practice Without Enrollment {/* #limited-practice-without-enrollment */}
+
+The practitioners in the table represent clients as a profession. Circular 230 §10.7 also lets some people who are not practitioners appear before the IRS because of their relationship to the taxpayer. Anyone may represent themselves, and a person who presents satisfactory identification and proof of authority may represent the following taxpayers:
+
+| Taxpayer | Who May Represent It |
+|---|---|
+| An individual | A member of the individual's immediate family (a spouse, parent, child, sibling, grandparent, or grandchild, including step-relatives), or a regular full-time employee of the individual as an employer |
+| A partnership | A general partner or a regular full-time employee |
+| A corporation | A bona fide officer or a regular full-time employee |
+| A trust or estate | A regular full-time employee of the trust or estate |
+
+A fiduciary, such as an executor or a trustee, is treated as the taxpayer rather than as a representative. Unlike AFSP participants, these representatives are not limited to the examination of a return, so a corporation's officer may also represent it before Appeals. Two limits apply. The relationship must be the one listed: an outside bookkeeper paid by the hour is not a full-time employee, and a full-time employee of a corporation may represent the corporation but not its shareholders. And a person who is suspended or disbarred from practice before the IRS may not use these rights.
+
+> **Example:** The IRS proposes adjustments to Polar Co.'s return, and Polar requests an Appeals conference. Polar's controller, a full-time employee who is not a CPA, may represent Polar at the conference. The unenrolled preparer who prepared Polar's return may not, even with an AFSP record of completion, because AFSP representation ends with the examination.
+
+<MultipleChoice>
+
+The IRS has examined Marcus's current-year Form 1040 and proposed adjustments, and Marcus plans to take the case to the IRS Independent Office of Appeals. Marcus owns all of the stock of Bear Co., a corporation. None of the people below is a CPA, an attorney, or an enrolled agent, and none is suspended or disbarred from practice before the IRS. Under Circular 230, which of them may represent Marcus before Appeals?
+
+- [o] His daughter, who works as a bookkeeper for an unrelated company
+  > A member of the taxpayer's immediate family, such as a child, may represent the taxpayer under Circular 230's limited practice rules, and those rights are not confined to the examination.
+- His neighbor, a retired IRS revenue agent who never became enrolled
+  > Former IRS employment does not by itself give anyone the right to represent taxpayers. The neighbor is not enrolled and has no family or employment relationship with Marcus.
+- The AFSP participant who prepared and signed the return under examination
+  > AFSP participants may represent a client only before revenue agents, customer service staff, and similar employees during an examination. They may not appear before Appeals.
+- A full-time employee of Bear Co., the corporation Marcus owns
+  > A corporation's full-time employee may represent the corporation, not its shareholder. Marcus is not the employer, so the employee has no relationship with him that Circular 230 recognizes.
+
+Circular 230 §10.7 lets certain people who are not practitioners represent a taxpayer because of their relationship to the taxpayer: a member of an individual's immediate family, a full-time employee of an individual employer, a general partner or full-time employee of a partnership, and an officer or full-time employee of a corporation. Unlike AFSP rights, these rights are not limited to the examination. Marcus's daughter is a member of his immediate family, so she may represent him before Appeals. Bear's employee could represent Bear, but Marcus's own return is not Bear's matter.
+
+</MultipleChoice>
+
 ### Duties of Every Practitioner {/* #duties-of-every-practitioner */}
 
 Circular 230 imposes a short list of affirmative duties:
@@ -195,9 +227,59 @@ A practitioner generally may not charge a fee that depends on the outcome of a m
 
 </MultipleChoice>
 
+#### Publishing Fees and Soliciting Clients {/* #publishing-fees-and-soliciting-clients */}
+
+Circular 230 §10.30 adds a few concrete rules to the ban on false or misleading advertising. A practitioner may publish fixed fees for specific routine services, hourly rates, a range of fees for particular services, and the fee for an initial consultation. Once published, a fee is a commitment: the practitioner must adhere to it for **at least 30 calendar days after the last date it was published**. Each time an advertisement runs again, the 30 days start over.
+
+Solicitation is allowed too, within limits. A practitioner may not make an uninvited solicitation that federal or state law, or a rule of the practitioner's profession, prohibits. A lawful solicitation must clearly identify itself as a solicitation and, if applicable, name the source of the information used to choose the recipient. A practitioner may not keep contacting a prospective client who has said they do not want to be solicited. For direct mail and electronic communications, the practitioner keeps a copy of the actual communication, with a list or description of the people it went to, for at least **36 months** after it was last sent or used.
+
+> **Example:** Kodiak Tax Group advertised a \$300 fixed fee for preparing a simple Form 1040 in a newspaper that last ran the advertisement on January 31, and it has not published that fee anywhere since. On March 15, more than 30 days later, it may quote a new client \$350 for the same service.
+
+<MultipleChoice>
+
+Polar Tax Services ran a weekly newspaper advertisement from January 5 through February 10 offering to prepare a simple Form 1040 for a fixed fee of \$250. On March 1, Marcus engages Polar to prepare his simple Form 1040. Polar's software costs have risen, and it wants to charge Marcus \$300. Under Circular 230, which of the following is correct?
+
+- Polar may charge \$300, because more than 30 days have passed since the advertisement first ran
+  > The 30 days run from the last date the fee was published, February 10, not from the first. Every new run of the advertisement restarts the period.
+- Polar may charge \$300, because a published fee is only an estimate it may revise
+  > A published fee is not an estimate. Circular 230 requires the practitioner to adhere to it for at least 30 calendar days after it was last published.
+- Polar may charge \$300, if it tells Marcus about the increase before starting work
+  > Telling the client does not change the rule. The duty to adhere to the published fee lasts 30 calendar days after the last publication, whatever the practitioner says later.
+- [o] Polar may charge no more than \$250, because it last published the fee within 30 days
+  > The advertisement last ran on February 10, and March 1 falls within the 30 calendar days that follow, so Polar must honor the published \$250 fee.
+
+Under Circular 230 §10.30, a practitioner who publishes fee information must adhere to it for at least 30 calendar days after the last date on which it was published. Polar's advertisement last ran on February 10, and the 30-day period runs to March 12, so on March 1 Polar may charge Marcus no more than the \$250 it advertised. The date the advertisement first ran, January 5, does not matter, and neither do Polar's rising costs.
+
+</MultipleChoice>
+
 ### Best Practices {/* #best-practices */}
 
 Circular 230 §10.33 lists **best practices** for tax advisors: communicate clearly with the client about the terms of the engagement, establish the facts and evaluate any assumptions, reach a conclusion supported by the law and the facts, advise the client of the significance of that conclusion, and act fairly and with integrity before the IRS. Best practices are aspirations. Failing to follow them does not, by itself, lead to discipline.
+
+#### Procedures to Ensure Compliance {/* #procedures-to-ensure-compliance */}
+
+Section 10.36 sits next to the best practices but works differently, because it is enforced by discipline. Anyone who has, or shares, **principal authority and responsibility for overseeing a firm's tax practice** must take reasonable steps to make sure the firm has adequate procedures for complying with Circular 230 and that those procedures are followed. If a firm names no one, the IRS may identify the responsible individuals itself.
+
+The duty is one of supervision, so a manager can be disciplined for violations the manager did not commit. Discipline follows in either of two situations. In the first, the manager, through willfulness, recklessness, or gross incompetence, fails to take reasonable steps to put adequate procedures in place or to see that they are followed, and people in the firm engage in a **pattern or practice** of noncompliance. In the second, the manager knows or should know of such a pattern or practice and, through willfulness, recklessness, or gross incompetence, fails to take **prompt action to correct it**.
+
+> **Example:** The managing partner of Kodiak Tax Group oversees its tax practice but never adopts any compliance procedures. Over two filing seasons, several of the firm's preparers routinely refuse to return clients' records until their fees are paid, in a state whose law gives them no right to keep the records. The managing partner never withheld a client's records herself, but OPR may discipline her if her failure to put procedures in place was willful, reckless, or grossly incompetent.
+
+<MultipleChoice>
+
+Ava is the managing partner of Grizzly Tax Advisors and has principal authority for overseeing its tax practice. The firm has written procedures for complying with Circular 230. Ava learns that one of the firm's preparers has, for two filing seasons, charged each client a fee equal to 20% of the refund shown on the original return he prepares. She decides to deal with it after the filing season and takes no action for months. Under Circular 230, which of the following is correct?
+
+- Ava cannot be disciplined, because the firm has written compliance procedures
+  > Having procedures is only part of the duty. A manager who knows of a pattern of noncompliance must also take prompt action to correct it.
+- [o] Ava may be disciplined if her inaction was willful, reckless, or grossly incompetent
+  > A manager with principal authority who knows of a pattern or practice of noncompliance and, through willfulness, recklessness, or gross incompetence, fails to take prompt corrective action is subject to discipline under §10.36.
+- Ava cannot be disciplined, because she did not personally charge any of the contingent fees
+  > Section 10.36 makes the manager answerable for supervising others. A manager can be disciplined for violations by others that she fails to correct.
+- Ava has failed only a best practice, which does not lead to discipline on its own
+  > The best practices in §10.33 are aspirations, but §10.36 is a separate requirement that OPR enforces through discipline.
+
+A fee based on the refund shown on an original return is a contingent fee that Circular 230 prohibits, and charging it on every return for two seasons is a pattern or practice of noncompliance. Under §10.36, an individual with principal authority for a firm's tax practice who knows or should know of such a pattern and, through willfulness, recklessness, or gross incompetence, fails to take prompt corrective action is subject to discipline. The firm's written procedures do not protect Ava, because the duty also requires her to act on what she knows.
+
+</MultipleChoice>
 
 ### Sanctions {/* #sanctions */}
 
@@ -404,6 +486,53 @@ Section 6695 penalizes compliance failures whether or not any tax is understated
 
 </MultipleChoice>
 
+#### Due Diligence for Credits and Head of Household Status {/* #due-diligence-for-credits-and-head-of-household-status */}
+
+The last line of the table works differently from the others. When a paid preparer prepares a return that claims the earned income credit, the child tax credit (including the additional child tax credit and the credit for other dependents), or the American Opportunity credit, or that uses head of household filing status, the regulations under §6695(g) impose four due diligence requirements:
+
+1. **Form 8867.** Complete the Paid Preparer's Due Diligence Checklist from information the client provides or the preparer otherwise knows, and submit it with the return.
+2. **Computation.** Complete the worksheet for each credit, or keep the preparer's own record of how it was computed.
+3. **Knowledge.** Do not use information the preparer knows, or has reason to know, is incorrect. When information appears incorrect, inconsistent, or incomplete, make reasonable inquiries, and **document the questions and the client's answers at the time** they are made.
+4. **Records.** Keep Form 8867, the computations, and the record of the inquiries for **3 years**.
+
+The penalty applies **separately to each credit and to head of household status** for which the requirements are not met, so one return can draw several penalties. Credits outside the list, such as the child and dependent care credit, carry no due diligence penalty.
+
+> **Example:** A preparer completes no Form 8867 for a client whose return claims the earned income credit and the American Opportunity credit, with single filing status. Two penalties apply, one for each credit.
+
+<MultipleChoice>
+
+Jamie, a paid preparer, prepares Ava's current-year return for a \$450 fee. The return uses head of household filing status and claims the earned income credit, the child tax credit, and the child and dependent care credit. Jamie does not complete Form 8867 or keep any record of how she computed the credits. Assume the §6695(g) penalty is \$665 per failure. What is Jamie's total §6695(g) penalty for Ava's return?
+
+- \$665
+  > This charges one penalty for the whole return. The penalty applies separately to each covered credit and to head of household status.
+- \$1,330
+  > This counts the two covered credits but not head of household status, which carries its own due diligence penalty.
+- [o] \$1,995
+  > Three items on the return are covered: the earned income credit, the child tax credit, and head of household status. 3 × \$665 = \$1,995.
+- \$2,660
+  > This also charges a penalty for the child and dependent care credit. That credit is not one of the items the due diligence rules cover.
+
+The §6695(g) due diligence rules cover the earned income credit, the child tax credit (with the additional child tax credit and the credit for other dependents), the American Opportunity credit, and head of household status, and a separate penalty applies to each one for which the preparer fails the requirements. Ava's return has three covered items, so Jamie owes 3 × \$665 = \$1,995. The child and dependent care credit is outside the rules, and the \$450 fee does not affect the computation.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Morgan, a paid preparer, is preparing the current-year return of Lee, a 22-year-old client. Lee wants to claim the earned income credit for two boys, ages 10 and 11, whom Lee describes as Lee's sons. Under the §6695(g) due diligence rules, what must Morgan do?
+
+- Accept Lee's description, because a preparer may rely in good faith on what a client says
+  > Good-faith reliance has a limit. A preparer may not ignore information that appears incorrect, inconsistent, or incomplete, and a 22-year-old with sons aged 10 and 11 raises an obvious question.
+- [o] Ask more questions and document the questions and answers when they are made
+  > The knowledge requirement calls for reasonable inquiries when information appears inconsistent, and for contemporaneous documentation of the inquiries and the client's responses.
+- Obtain the boys' birth certificates before claiming the credit for them
+  > The rules require reasonable inquiries, not particular documents. Morgan may ask for records, but what the rules demand is that she ask and record the answers.
+- Refuse to prepare the return, because the information is inconsistent
+  > Inconsistent information calls for questions, not refusal. If Lee's answers resolve the doubt, Morgan may claim the credit.
+
+The knowledge requirement of the §6695(g) due diligence rules lets a preparer rely on the client's information only if the preparer does not know, or have reason to know, that it is incorrect. When information appears incorrect, inconsistent, or incomplete, the preparer must make reasonable inquiries and document them, and the client's responses, at the time. A 22-year-old claiming sons aged 10 and 11 is inconsistent on its face, so Morgan must ask, for example, how the boys are related to Lee, and record the questions and answers.
+
+</MultipleChoice>
+
 ### Other Penalties {/* #other-penalties */}
 
 - **Aiding and abetting an understatement (§6701).** Anyone, not only a preparer, who helps prepare a return or other document knowing it will be used to understate tax owes **\$1,000** per document (**\$10,000** if it relates to a corporation's tax).
@@ -428,6 +557,50 @@ Section 6701 penalizes anyone, not only a tax return preparer, who helps prepare
 
 </MultipleChoice>
 
+#### Injunctions and Criminal Prosecution {/* #injunctions-and-criminal-prosecution */}
+
+The penalties above cost a preparer money but do not stop the preparer from working. Two other tools can.
+
+**Injunctions (§7407).** At the IRS's request, the United States may sue a tax return preparer in federal district court for an injunction. The court may order the preparer to stop specific conduct if the preparer has engaged in conduct subject to a §6694 or §6695 penalty or a criminal penalty, misrepresented the preparer's eligibility to practice before the IRS or the preparer's experience or education, guaranteed the payment of a refund or the allowance of a credit, or engaged in other fraudulent or deceptive conduct that substantially interferes with tax administration, and an injunction is appropriate to prevent the conduct from happening again. If the preparer has engaged in such conduct **continually or repeatedly** and an order aimed at that conduct alone would not be enough, the court may bar the person from **acting as a tax return preparer** at all.
+
+**Criminal prosecution (§7206(2)).** Anyone who willfully aids or assists in, or advises on, the preparation of a return or other document that is false or fraudulent as to any material matter commits a **felony**, punishable by a fine and up to **3 years** in prison. It makes no difference whether the taxpayer knew the return was false. Compare the disclosure crime under §7216 above, a misdemeanor with a 1-year maximum.
+
+> **Example:** Derek advertises that every client is guaranteed a refund and, for three filing seasons, inflates clients' deductions to deliver on the promise. The government may ask a district court to bar him from preparing returns, and it may also prosecute him under §7206(2) for each false return.
+
+<MultipleChoice>
+
+Kai, an unenrolled preparer who is not a CPA, has for four filing seasons prepared returns claiming credits his clients do not qualify for, and the IRS has assessed §6694 penalties against him for several of them. He keeps preparing returns for pay. Which of the following can bar Kai from preparing returns for others?
+
+- A §6695 penalty for each return he prepared without due diligence
+  > A civil penalty is paid in money. However many are assessed, none of them bars a preparer from continuing to prepare returns.
+- An order of the U.S. Tax Court in one of his clients' deficiency cases
+  > The Tax Court decides the client's tax liability. It does not issue injunctions against preparers.
+- A suspension issued by the state board of accountancy
+  > A board of accountancy disciplines the CPAs it licenses, and Kai is not one. Preparing tax returns does not require a CPA license.
+- [o] A federal district court injunction obtained by the United States
+  > Under §7407, a district court may bar a preparer who has continually or repeatedly engaged in penalized conduct from acting as a tax return preparer, if an order aimed at the conduct alone would not be enough.
+
+Section 7407 lets the United States, at the IRS's request, sue a tax return preparer in federal district court. A preparer who has engaged in conduct subject to the §6694 or §6695 penalties can be ordered to stop that conduct, and one who has done so continually or repeatedly can be barred from acting as a tax return preparer if a narrower order would not suffice. Kai's four seasons of penalized returns fit that description. Penalties alone, a client's Tax Court case, and a board of accountancy cannot stop him from preparing returns.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Casey, a paid preparer, willfully adds fictitious charitable deductions to the returns of several clients, who do not know about them, so that the clients' refunds look larger. Under §7206(2), which of the following describes Casey's criminal exposure for each false return?
+
+- [o] A felony, punishable by up to 3 years in prison
+  > Willfully aiding or assisting in the preparation of a return that is false as to a material matter is a felony under §7206(2), punishable by a fine and up to 3 years in prison.
+- A misdemeanor, punishable by up to 1 year in prison
+  > This is the penalty for knowingly or recklessly disclosing return information under §7216. Preparing a false return is a more serious crime.
+- None, because the clients did not know the returns were false
+  > Section 7206(2) applies whether or not the taxpayer knew of the falsity. The preparer's own willfulness is what matters.
+- A felony, but only after the IRS assesses a §6694(b) penalty
+  > Criminal prosecution does not depend on a civil penalty. The government may prosecute whether or not the IRS has assessed one.
+
+Section 7206(2) makes it a felony to willfully aid or assist in, or advise on, the preparation of a return that is false or fraudulent as to any material matter, whether or not the taxpayer knows of the falsity. The punishment is a fine and up to 3 years in prison. Casey added the fictitious deductions willfully, so each false return exposes her to prosecution, separately from any civil penalty under §6694(b).
+
+</MultipleChoice>
+
 ---
 
 ## Summary {/* #summary */}
@@ -444,3 +617,126 @@ Section 6701 penalizes anyone, not only a tax return preparer, who helps prepare
 | §6694(a) | Greater of \$1,000 or 50% of the preparer's income from the return |
 | §6694(b) | Greater of \$5,000 or 75%, reduced by any §6694(a) penalty |
 | §6695 | Indexed per-failure penalties for compliance failures |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+During an examination of Bear Co.'s current-year return, a revenue agent makes a proper and lawful request to Bear's CPA for the sales journals Bear gave the CPA to prepare the return. Bear would prefer that the CPA wait until the IRS issues a summons. The CPA has no reason to think the journals are privileged. Under Circular 230, what must the CPA do?
+
+- Wait for a summons, because Bear has asked her not to provide the journals
+  > The duty to furnish information does not depend on the client's wishes. A practitioner must promptly provide records the IRS lawfully requests unless she believes in good faith that they are privileged.
+- Provide the journals only after Bear consents in writing within 30 days
+  > Informed consent confirmed in writing within 30 days is how a client waives a conflict of interest. It has nothing to do with furnishing records to the IRS.
+- [o] Provide them promptly, because she has no good-faith belief they are privileged
+  > Circular 230 requires a practitioner to promptly submit records or information the IRS properly and lawfully requests, unless she believes in good faith that they are privileged.
+- Tell the agent to ask Bear, because a practitioner may not furnish client records
+  > Circular 230 imposes the opposite duty. A practitioner must furnish records the IRS lawfully requests, unless she believes in good faith that they are privileged.
+
+Circular 230 requires a practitioner, on a proper and lawful request by the IRS, to promptly submit records or information in any matter before the IRS, unless the practitioner believes in good faith and on reasonable grounds that they are privileged. Bear's preference for a summons is not a reason to delay, and the CPA has no reason to think the journals are privileged, so she must provide them promptly.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. participates in a transaction that is a tax shelter. Its CPA, the signing preparer of Grizzly's current-year return, concludes that the position Grizzly takes on the transaction has substantial authority but is not more likely than not to be sustained, and she discloses it on Form 8275. Her fee for the return is \$1,600. The IRS disallows the position, producing an understatement of tax, and the CPA cannot show reasonable cause and good faith. What is the CPA's penalty under §6694(a)?
+
+- \$0
+  > Substantial authority, or disclosure with a reasonable basis, protects an ordinary position. A tax shelter position needs a reasonable belief that it is more likely than not to be sustained, and disclosure does not help.
+- \$800
+  > This is 50% of the \$1,600 fee with no minimum. The §6694(a) penalty is the greater of \$1,000 or 50% of the fee.
+- [o] \$1,000
+  > The position falls short of the more-likely-than-not standard a tax shelter requires, so the penalty applies. It is the greater of \$1,000 or 50% × \$1,600 = \$800.
+- \$5,000
+  > This is the minimum §6694(b) penalty for willful or reckless conduct. The CPA believed the position had substantial authority and disclosed it, so nothing suggests willfulness or recklessness.
+
+For a tax shelter or reportable transaction, a position is unreasonable unless the preparer reasonably believes it is more likely than not to be sustained, and disclosure does not change that. The CPA concluded that the position fell short of that standard, so it was unreasonable, and without reasonable cause the §6694(a) penalty applies. The penalty is the greater of \$1,000 or 50% of the income derived from the return. Half of \$1,600 is \$800, so the \$1,000 minimum controls.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Inc. ends its engagement with its CPA after she files Kodiak's current-year return, and it asks her to return everything it gave her. She promptly returns Kodiak's bank statements, invoices, and prior-year returns. Which of the following must the CPA still keep to avoid a penalty under §6695?
+
+- [o] A copy of the return, or a list of the returns she prepared, for 3 years
+  > Section 6695(d) penalizes a preparer who does not keep a copy of each return, or a list of the returns prepared, for 3 years. Returning the client's records does not end that duty.
+- Nothing, because she returned Kodiak's records on request
+  > Returning the client's records satisfies Circular 230, but the Code separately requires the preparer to keep a copy or list of the returns she prepared.
+- Copies of every document Kodiak gave her, for 3 years
+  > The CPA may keep copies of the client's records, but nothing requires it. The Code's requirement covers a copy or list of the returns prepared.
+- A copy of the return and Kodiak's records, for 36 months after the engagement ends
+  > Thirty-six months after the engagement ends is how long a practitioner keeps written conflict-of-interest consents. The return rule calls for a copy or list of returns, kept for 3 years, and does not cover the client's records.
+
+Two different rules apply. Under Circular 230, a practitioner must promptly return a client's records on request, which the CPA did, and she may keep copies if she wishes. Under §6695(d), a tax return preparer is penalized for failing to keep a copy of each return prepared, or a list of the returns with each taxpayer's name and identifying number, for 3 years. Returning Kodiak's records does not relieve the CPA of that duty.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Priya, an enrolled agent, willfully understated a client's tax on a current-year return she prepared for an \$8,000 fee, and the IRS assessed a \$6,000 penalty against her under §6694(b). After notice and a hearing, the Office of Professional Responsibility finds that the same conduct was disreputable. Under Circular 230, which of the following may OPR impose?
+
+- Nothing, because the §6694(b) penalty covers the same conduct
+  > Code penalties and Circular 230 sanctions are separate. A preparer penalty does not stop OPR from acting on the same conduct.
+- A suspension or a monetary penalty, but not both
+  > A Circular 230 monetary penalty may be imposed alone or in addition to censure, suspension, or disbarment.
+- A monetary penalty of up to \$6,000, the limit under §6694(b)
+  > The Circular 230 limit is the gross income derived from the conduct, here the \$8,000 fee. The §6694(b) formula does not apply.
+- [o] A suspension, plus a monetary penalty of up to \$8,000
+  > OPR may suspend Priya and add a monetary penalty of up to the gross income derived from the conduct, the \$8,000 fee, on top of the Code penalty.
+
+For disreputable conduct, OPR may censure, suspend, or disbar a practitioner, and it may impose a monetary penalty alone or in addition to another sanction, up to the gross income derived from the conduct. Priya derived \$8,000 from the return, so OPR may suspend her and impose a monetary penalty of up to \$8,000. The \$6,000 §6694(b) penalty, the greater of \$5,000 or 75% × \$8,000, is a separate Code penalty and neither bars nor limits the Circular 230 sanction.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Co. pays an outside consultant \$4,000 to advise on a single \$150,000 deduction on its current-year return, which shows \$600,000 of gross income. The consultant neither prepares nor signs the return. The deduction lacks substantial authority and is not disclosed, and the consultant knew or should have known that. The IRS disallows the deduction, which had reduced Polar's tax by \$31,500. What is the consultant's penalty under §6694(a)?
+
+- \$0
+  > This treats the consultant as outside the preparer rules, because she did not sign or because the deduction is under \$400,000. But a paid adviser on a substantial portion is a nonsigning preparer, and \$150,000 is 25% of gross income, which is substantial.
+- \$1,000
+  > This applies the \$1,000 minimum without comparing it with 50% of the fee. The penalty is the greater of the two.
+- [o] \$2,000
+  > The consultant is a nonsigning preparer, and the penalty is the greater of \$1,000 or 50% × \$4,000 = \$2,000.
+- \$5,000
+  > This is the minimum §6694(b) penalty for willful or reckless conduct. An undisclosed position the preparer should have known lacked substantial authority falls under §6694(a).
+
+A paid adviser who neither prepares nor signs a return is a nonsigning preparer if the advice concerns a substantial portion of it. A portion is not substantial if it involves less than \$10,000, or less than \$400,000 and also less than 20% of the gross income shown on the return. The \$150,000 deduction is under \$400,000 but is 25% of the \$600,000 of gross income, so it is substantial. Because the undisclosed position lacked substantial authority, the §6694(a) penalty applies: the greater of \$1,000 or 50% × \$4,000, which is \$2,000. The \$31,500 of tax saved does not enter the computation.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Derek, a paid preparer, recklessly disregarded the regulations in claiming a deduction on a client's current-year return, causing an understatement of tax. His fee for the return was \$4,000, and the IRS has not assessed a §6694(a) penalty for the return. What is Derek's penalty under §6694(b)?
+
+- \$1,000
+  > This is the minimum §6694(a) penalty for an unreasonable position. Reckless disregard of the rules falls under §6694(b), whose minimum is \$5,000.
+- \$2,000
+  > This is 50% of the fee, the §6694(a) rate. Section 6694(b) uses 75%, with a \$5,000 minimum.
+- \$3,000
+  > This is 75% of the \$4,000 fee without the minimum. The §6694(b) penalty is the greater of \$5,000 or 75% of the fee.
+- [o] \$5,000
+  > 75% of the \$4,000 fee is \$3,000, which is less than the \$5,000 minimum, so the penalty is \$5,000.
+
+Section 6694(b) applies when an understatement results from a willful attempt to understate tax or from a reckless or intentional disregard of rules or regulations. The penalty is the greater of \$5,000 or 75% of the income derived from the return. 75% × \$4,000 = \$3,000, so the \$5,000 minimum controls. No §6694(a) penalty was assessed, so there is nothing to subtract.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Without her clients' written consent, Taylor, a paid preparer, sold the names, incomes, and refund amounts from 60 of her clients' current-year returns to a marketing firm during the year, making one disclosure for each client. What is the maximum civil penalty Taylor faces under §6713 for the year?
+
+- \$1,000
+  > This is the maximum fine for the separate misdemeanor under §7216. The question asks about the civil penalty under §6713.
+- [o] \$10,000
+  > Sixty disclosures at \$250 each come to \$15,000, but the §6713 penalty is capped at \$10,000 a year.
+- \$11,000
+  > This adds the \$1,000 criminal fine under §7216 to the civil cap. The civil penalty alone is limited to \$10,000.
+- \$15,000
+  > This charges \$250 for each of the 60 disclosures without applying the \$10,000 annual cap.
+
+Section 6713 imposes a civil penalty of \$250 for each unauthorized disclosure or use of return information, up to \$10,000 a year. Taylor's 60 disclosures would come to 60 × \$250 = \$15,000, so the cap limits the penalty to \$10,000. Knowing or reckless disclosure is also a misdemeanor under §7216, punishable by a fine of up to \$1,000, up to 1 year in prison, or both, but that criminal penalty is not part of the §6713 amount.
+
+</MultipleChoice>

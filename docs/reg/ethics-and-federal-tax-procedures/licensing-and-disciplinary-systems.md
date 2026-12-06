@@ -106,6 +106,93 @@ To keep a license active, a CPA must complete the CPE the board requires: typica
 
 </MultipleChoice>
 
+### Firm Permits {/* #firm-permits */}
+
+Boards license firms as well as individuals. Under the UAA approach, a firm needs a **permit** from a state's board if it has an office in the state and performs attest services or uses the title "CPA" or "CPA firm". A firm with no office in the state also needs one to perform audits and certain other attest engagements for a client whose home office is there. To get and keep a permit, a firm must meet the UAA's ownership rules:
+
+- A **simple majority** of the firm's ownership, measured by both financial interests and voting rights, must belong to CPAs licensed in some state.
+- Owners who are not CPAs must be individuals who **actively participate** in the firm or an affiliated entity. A passive investor who does not work in the firm cannot be an owner.
+
+The board also makes **peer review** a condition of renewing the permit of a firm that performs attest or compilation services. Most boards rely on the AICPA's peer review program, under which a firm is reviewed **once every three years**. A firm that performs audits, or examinations under the attestation standards, has a **system review**, which evaluates the firm's whole system for managing the quality of its work. A firm whose highest level of service is reviews or compilations has an **engagement review**, which looks at a sample of its engagements. A firm that only prepares tax returns and provides consulting needs no peer review.
+
+> **Example:** Grizzly CPAs has ten owners with equal interests: seven licensed CPAs and three tax specialists who are not CPAs but work in the firm full-time. It meets the ownership rules. Because it performs audits, its peer review every three years is a system review.
+
+<MultipleChoice>
+
+Four firms with offices in State X apply for permits from the State X board of accountancy, whose law follows the UAA. Each firm has ten owners with equal financial interests and voting rights, and every owner described as a CPA holds a license in good standing. Which firm meets the ownership requirements for a permit?
+
+- [o] A firm with six CPA owners and four non-CPA owners who work in it full-time
+  > CPAs hold 60% of the ownership, a simple majority, and every non-CPA owner actively participates in the firm.
+- A firm with five CPA owners and five non-CPA owners who work in it full-time
+  > CPAs hold exactly half. The UAA requires a simple majority, more than 50%, of both financial interests and voting rights.
+- A firm with seven CPA owners, two non-CPA owners who work in it, and one passive investor
+  > CPAs hold a majority, but every non-CPA owner must actively participate in the firm. A passive investor may not be an owner.
+- A firm with four CPA owners and six owners who passed the exam but hold no license
+  > Passing the exam does not make someone a licensee. Licensed CPAs own only 40% of this firm.
+
+Under the UAA, a simple majority of a firm's ownership, in both financial interests and voting rights, must belong to licensed CPAs, and every non-CPA owner must be an individual who actively participates in the firm or an affiliated entity. With equal interests, six licensed owners out of ten hold 60%, and the four non-CPA owners all work in the firm, so that firm qualifies. Five of ten is not a majority, a passive investor cannot be an owner, and owners who passed the exam but are not licensed do not count toward the majority.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak CPAs holds a permit from its state board and performs reviews and compilations of financial statements for small businesses. It also prepares tax returns, but it performs no audits or examinations. The board requires peer review under the AICPA's program as a condition of renewing the permit. Which peer review must Kodiak undergo?
+
+- No peer review, because it performs no audits
+  > Peer review covers firms that perform attest or compilation services, not only auditors. Kodiak's reviews and compilations bring it within the requirement.
+- [o] An engagement review once every three years
+  > A firm whose highest level of service is reviews or compilations has an engagement review, and peer reviews come once every three years.
+- An engagement review every year
+  > Engagement review is the right type, but peer reviews come once every three years, not every year.
+- A system review once every three years
+  > A system review is for firms that perform audits or examinations. Kodiak's highest level of service is reviews.
+
+A board makes peer review a condition of renewing the permit of a firm that performs attest or compilation services, and most boards rely on the AICPA's program, which reviews each firm once every three years. A firm that performs audits or examinations has a system review of its whole quality system. Kodiak's highest level of service is reviews, so it has an engagement review, which examines a sample of its engagements. Its tax work does not affect the answer.
+
+</MultipleChoice>
+
+### Who May Use the CPA Title {/* #who-may-use-the-cpa-title */}
+
+Accountancy laws protect the public by reserving two things for licensees: the title and the reports. Only an individual who holds a license, or who practices under the mobility privilege described below, may use the title "certified public accountant" or "CPA", and a firm generally needs a permit to call itself a CPA firm. Passing the exam is not enough. A candidate who has passed all four sections but is not yet licensed may not put "CPA" on a business card, a website, or a signature, and neither may a person whose license has lapsed or been revoked.
+
+The UAA also reserves **attest and compilation services** for licensees: only a licensee may issue a report on another entity's financial statements, such as an audit, review, or compilation report. Much of an accountant's work is open to anyone, including preparing tax returns (subject to the IRS's rules for paid preparers), keeping books, consulting, and preparing financial statements without issuing a report on them. A person without a license who does that work must simply avoid the CPA title and any wording that suggests an audit, review, or compilation.
+
+A board can enforce these limits even against people it never licensed, for example by asking a court for an injunction, and in many states unlicensed use of the title is also a crime.
+
+<MultipleChoice>
+
+Jordan passed all four sections of the CPA Exam last year and is completing the experience her state requires for a license. Meanwhile, she runs a tax return preparation business on the side and holds a PTIN. Under an accountancy law based on the UAA, which of the following may Jordan do now?
+
+- Call herself a CPA, because she has already passed all four sections of the exam
+  > Passing the exam is only one of the three Es. Only a licensee may use the CPA title.
+- Call herself a CPA once the board receives her license application
+  > Applying is not the same as being licensed. She may use the title only after the board grants the license.
+- [o] Prepare tax returns for pay, as long as she does not call herself a CPA
+  > Tax return preparation is open to anyone who follows the IRS's rules for paid preparers. What Jordan may not do is use the CPA title before she is licensed.
+- Call herself a CPA, as long as she performs no attest services
+  > The title itself is reserved for licensees, whatever services the person offers.
+
+Accountancy laws reserve the CPA title for licensees and for CPAs practicing under the mobility privilege. Jordan has passed the exam but does not yet hold a license, so she may not call herself a CPA, whether or not she offers attest services and whether or not she has applied. Preparing tax returns is not reserved for licensees, so she may continue her business as a paid preparer under the IRS's rules.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Taylor is a bookkeeper who has never held a CPA license. Panda Industries asks her to take on four projects for pay. Under an accountancy law based on the UAA, which of them may Taylor perform?
+
+- Reviewing Panda's financial statements and issuing a review report
+  > A review report is an attest report, and only a licensee may issue a report on another entity's financial statements.
+- Auditing the financial statements Panda will give its bank
+  > An audit is the central attest service, reserved for licensees in firms that hold a permit.
+- Compiling Panda's financial statements and issuing a compilation report
+  > The UAA reserves compilation services, as well as attest services, for licensees.
+- [o] Keeping Panda's books and preparing its payroll records
+  > Bookkeeping is open to anyone. Only attest and compilation services, and the CPA title, are reserved for licensees.
+
+The UAA reserves attest and compilation services for licensees: only a licensee may issue an audit, review, or compilation report on another entity's financial statements. Bookkeeping, payroll, tax preparation, and consulting are open to anyone who does not hold out as a CPA. Taylor may keep Panda's books and prepare its payroll records, but not the three reporting engagements.
+
+</MultipleChoice>
+
 ---
 
 ## How State Boards Discipline Licensees {/* #how-state-boards-discipline-licensees */}
@@ -198,6 +285,33 @@ Mobility lets a CPA licensed in good standing in one state serve clients in anot
 
 </MultipleChoice>
 
+### Moving to Another State {/* #moving-to-another-state */}
+
+Mobility is for CPAs who serve clients across a state line without moving there. The UAA ties it to the CPA's **principal place of business**, the office location the CPA designates as the main place of practice, and the privilege covers practice only in states other than that one. A CPA who relocates the principal place of business to a new state therefore cannot rely on the privilege there. To keep practicing as a CPA, the CPA must get a license from the new state's board.
+
+The usual route is **reciprocity**: the new board grants a license on the strength of the license the CPA already holds. The CPA does not retake the exam. The board looks at whether the CPA's education, examination, and experience are substantially equivalent to its own requirements, and many states, following the UAA, also accept four years of experience within the ten years before the application. Each board sets its own application process and deadlines for CPAs who move in.
+
+Once licensed in the new state, the CPA may keep the old license or let it lapse. A CPA who lets it lapse can still serve clients back in the old state under that state's practice privilege, because the principal place of business is now somewhere else.
+
+> **Example:** A tax manager licensed in State A moves to State B to run Polar Inc.'s tax department. Her principal place of business is now in State B, so she applies to the State B board for a license by reciprocity. Once she has it, mobility lets her keep advising a few clients in State A.
+
+<MultipleChoice>
+
+Avery has held a CPA license in good standing in State A for six years. She accepts a position at the State B office of a CPA firm and moves there, making that office her principal place of business. Both states' accountancy laws follow the UAA. What must Avery do to keep practicing as a CPA in State B?
+
+- [o] Obtain a State B license, generally by reciprocity based on her State A license
+  > The practice privilege covers only states other than the CPA's principal place of business. Avery's is now State B, so she needs a State B license, and reciprocity lets her get one on the strength of the license she holds.
+- Nothing, because the practice privilege lets her practice in State B on her State A license
+  > Mobility covers serving clients in a state where the CPA does not have the principal place of business. It does not apply in the state where she now works.
+- Pass the CPA Exam again under State B's requirements
+  > Reciprocity rests on the license she already holds. A licensed CPA who moves does not retake the exam.
+- Register with NASBA, which issues a national practice privilege
+  > NASBA is an association of the boards and issues neither licenses nor practice privileges. The privilege comes from each state's own law.
+
+The practice privilege lets a CPA serve clients in other states without a second license, but only in states other than the one where the CPA has the principal place of business. When Avery moves her principal place of business to State B, the privilege no longer covers her practice there, and she must get a State B license. Reciprocity lets the State B board license her based on her State A license and qualifications, without a new exam. Once she has it, she can still serve clients in State A under the privilege.
+
+</MultipleChoice>
+
 ---
 
 ## How State Boards Fit With Other Regulators {/* #how-state-boards-fit-with-other-regulators */}
@@ -241,3 +355,92 @@ Each regulator has its own reach. State boards license and discipline every CPA 
 | Discipline | From reprimand to revocation, after notice and a hearing |
 | AICPA | Can expel members but cannot revoke a license |
 | Mobility | Practice across state lines without a second license, subject to the host board's jurisdiction |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Which of the following is a function of a state board of accountancy rather than of the AICPA?
+
+- Writing the Code of Professional Conduct that binds members
+  > The AICPA writes its Code of Professional Conduct, which binds only its voluntary members.
+- [o] Issuing and renewing the permits CPA firms need to practice
+  > Boards license firms as well as individuals. A firm that performs attest services or uses the CPA title needs a permit from the board, which renews it on conditions such as peer review.
+- Administering the peer review program most boards rely on
+  > The board requires peer review, but the program most boards rely on is the AICPA's.
+- Expelling members who violate the Code of Professional Conduct
+  > Expulsion from membership is the AICPA's strongest sanction. A board acts on licenses and permits, not membership.
+
+A state board of accountancy is a government agency that grants and renews individual licenses and firm permits, sets the requirements for them, and disciplines licensees. The AICPA is a voluntary association: it writes the Code of Professional Conduct for its members, runs the peer review program that most boards rely on, and can expel members. Issuing and renewing firm permits is the board's job.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Leah passed her first section of the CPA Exam in March and is planning when to take the other three. She asks how long she has to pass all four sections. Which of the following is correct?
+
+- The AICPA sets a uniform 18-month window for every jurisdiction
+  > The AICPA prepares the exam, but the credit window is set by each board. The 18-month figure is the older window that many boards have since lengthened.
+- NASBA sets a uniform 30-month window that every board in the country must follow
+  > The rolling 30 months is NASBA's model rule, which boards may adopt or change. Some boards allow longer.
+- [o] Her board sets the window, and NASBA's model rule is a rolling 30 months
+  > Each board sets the credit window in which all four sections must be passed. The NASBA model rule is a rolling 30 months, and some boards allow longer.
+- There is no limit, because passed sections never expire
+  > Every board sets a credit window. A section passed outside it loses its credit and must be retaken.
+
+The credit window, the period in which a candidate must pass all four sections of the exam, is set by each board of accountancy, like the other licensing requirements. NASBA's model rule is a rolling 30 months, and some boards allow longer. Leah should check the rule of the board where she plans to be licensed.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Ellis is a CPA licensed in State X. He is convicted of a felony for preparing false financial statements for a lender, a matter unrelated to any client of his firm. After notice and a hearing, the State X board lets Ellis keep his license on the condition that another CPA review all his work for two years. Which sanction has the board imposed, and could the board have acted on the conviction alone, respectively?
+
+- Reprimand; yes
+  > A reprimand is a formal finding of wrongdoing with no conditions on the license. Review of Ellis's work is a condition, which makes this probation.
+- Probation; no
+  > The sanction is probation, but a felony conviction is itself a ground for discipline, whether or not the crime involved a client.
+- [o] Probation; yes
+  > The license continues subject to a condition, review of his work, which is probation. A conviction of a felony, or of a crime involving dishonesty or fraud, is itself a ground for discipline.
+- Suspension; yes
+  > A suspension makes the license inactive for a set period. Ellis keeps practicing, subject to review.
+
+Among the grounds for discipline is conviction of a felony or of a crime involving dishonesty or fraud, so the board could act on the conviction without any other misconduct. Its sanctions range from reprimand to revocation. A license that continues subject to conditions, such as extra CPE or review of the CPA's work, is on probation. Ellis's license was neither suspended nor revoked, and the review condition makes the sanction more than a reprimand.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+After an investigation, notice, and a hearing, the State X board of accountancy suspends Riley's CPA license for one year. Riley believes the board's decision was wrong. Where can she generally seek review of the board's final decision?
+
+- [o] In a court, which can review the board's final decision
+  > A licensee who disagrees with a board's final decision can generally ask a court to review it.
+- With NASBA, which hears appeals from all the state boards
+  > NASBA is an association of the boards. It helps them work together but hears no appeals and has no power over licenses.
+- With the AICPA, which oversees the state boards' discipline
+  > The AICPA is a voluntary professional association. It does not oversee the boards, which are government agencies.
+- With the SEC, which can reinstate a suspended CPA license
+  > The SEC controls practice before the SEC under Rule 102(e). It neither grants nor reinstates state licenses.
+
+Discipline begins with a complaint and an investigation. If the board finds grounds, the licensee gets notice and an opportunity for a hearing, and a licensee who disagrees with the board's final decision can generally ask a court to review it. NASBA, the AICPA, and the SEC have no authority over a state's licenses.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+The State X board of accountancy revokes Rowan's CPA license after finding that he committed fraud in an audit. Rowan holds no license in any other state, and State X's accountancy law follows the UAA. He wants to keep working for small businesses in State X. Which of the following may Rowan do?
+
+- Use the CPA title and keep all his clients, because the board's authority over him ended with the license
+  > Revocation takes away the right to the title. A board can enforce the limits on the title and on reports against anyone, licensed or not, for example through a court injunction.
+- Use the CPA title on tax returns he prepares, but not on audit reports
+  > The title is reserved for licensees in every setting. Rowan may still prepare returns as a paid preparer, but not as a CPA.
+- Do no accounting work of any kind, because revocation bars all of it
+  > Revocation ends the right to practice as a CPA, not all accounting work. Bookkeeping, tax preparation, and consulting are open to anyone who does not hold out as a CPA.
+- [o] Keep books for his clients, but not use the CPA title or issue reports
+  > With his license revoked, Rowan stands where a person who never held one stands: he may do work open to anyone, but the title and attest and compilation reports are reserved for licensees.
+
+Revocation, the most severe sanction, takes the license away. Without it, Rowan may not use the CPA title, which the law reserves for licensees and CPAs practicing under the mobility privilege, and he may not issue audit, review, or compilation reports. Bookkeeping, tax preparation, and consulting are open to anyone who avoids the title and any wording that suggests an audit, review, or compilation, so he may keep books for his clients. If he keeps using the title, the board can ask a court for an injunction even though he is no longer its licensee.
+
+</MultipleChoice>
