@@ -64,6 +64,39 @@ Two questions decide the answer: whether State W has nexus, and whether P.L. 86-
 
 </MultipleChoice>
 
+### Sales and use taxes {/* #sales-and-use-taxes */}
+
+Nexus matters for sales taxes too, but the question is different: whether a state can make an out-of-state **seller** collect its sales tax. For decades the Supreme Court required the seller to have a physical presence in the state. In *South Dakota v. Wayfair* (2018), the Court dropped that requirement, so a state may now require a remote seller to collect its tax once the seller's sales into the state pass an economic threshold, such as \$100,000 a year. P.L. 86-272 does not help here, because it limits only net income taxes.
+
+A state's sales tax applies to retail sales of goods (and some services) delivered to customers in the state. When a business buys taxable goods from a seller that does not collect the tax, typically one with no nexus in the buyer's state, the buyer owes a **use tax** at the same rate on goods it uses, stores, or consumes there. The use tax keeps buyers from escaping the sales tax by buying out of state. Goods bought **for resale** are exempt from both taxes, because the tax is collected when they are sold at retail.
+
+> **Example:** Grizzly Inc. operates in State K, which has a 6% sales and use tax. It buys \$20,000 of office furniture from an out-of-state dealer that has no nexus in State K and charges no tax. Grizzly owes State K \$1,200 of use tax. Had the dealer collected State K's sales tax, Grizzly would owe no use tax.
+
+<MultipleChoice>
+
+Polar Co. operates only in State K, which imposes a 6% sales and use tax. During the current year, it makes the following purchases from sellers outside State K:
+
+| Purchase | Amount |
+|---|---:|
+| Office furniture from a seller with no nexus in State K, which charged no tax | \$30,000 |
+| Computers from a seller that collected State K sales tax | 10,000 |
+| Merchandise bought for resale to Polar's customers, with no tax charged | 5,000 |
+
+What amount of use tax does Polar Co. owe State K?
+
+- \$0
+  > This treats the seller's lack of nexus as ending the tax. State K cannot make that seller collect its tax, but Polar, the buyer, owes use tax on goods it uses in State K.
+- [o] \$1,800
+  > Only the office furniture bears use tax: 6% × \$30,000. The computers were already taxed when bought, and the merchandise is exempt because it was bought for resale.
+- \$2,100
+  > This also taxes the merchandise bought for resale. Goods bought for resale are exempt; the tax is collected when Polar sells them to its customers.
+- \$2,400
+  > This also taxes the computers. The seller collected State K sales tax on them, so no use tax is due.
+
+A buyer owes use tax on taxable goods it uses, stores, or consumes in its state when the seller did not collect the state's sales tax. The office furniture fits: its seller had no nexus in State K and charged no tax, so Polar owes 6% × \$30,000 = \$1,800. The computers already bore State K sales tax, and the merchandise was bought for resale, so it will be taxed only when Polar sells it at retail.
+
+</MultipleChoice>
+
 ---
 
 ## Allocation vs. Apportionment {/* #allocation-vs-apportionment */}
@@ -127,6 +160,31 @@ Business income arises from transactions in the regular course of the taxpayer's
 
 </MultipleChoice>
 
+### Gains on business property {/* #gains-on-business-property */}
+
+UDITPA's definition of business income has two parts. The **transactional test** covers income from transactions in the regular course of the business, such as sales to customers. The **functional test** adds income from property whose acquisition, management, and disposition are integral parts of the business. The functional test matters most for gains on selling business assets. A manufacturer does not sell factories in the regular course of its business, but a factory it used in the business is integral to it, so the gain on its sale is generally business income and is **apportioned** among the states, not allocated to the state where the factory sits.
+
+Property that was never part of the business is different. Gain on land held only as an investment is nonbusiness income, allocated to the state where the land is located. What decides the treatment is how the property was used, not how unusual the sale was or where the property is.
+
+> **Example:** Bear Co. sells a warehouse in State C that it used for ten years to store its inventory, for a \$600,000 gain. Because the warehouse was used in Bear's business, the gain is business income: it is added to Bear's other business income and apportioned among all the states where Bear files. Had Bear held the building only as a rental investment unrelated to its business, the gain would be nonbusiness income allocated entirely to State C.
+
+<MultipleChoice>
+
+Kodiak Inc. is commercially domiciled in State A and also does business in State B, which follows UDITPA. For the current year, Kodiak has \$2,000,000 of business income from its operations and \$100,000 of nonbusiness dividends. It also sells a manufacturing plant in State B that it had used in its business for 12 years, for a \$500,000 gain. Kodiak's State B apportionment percentage is 30%. What is Kodiak's State B taxable income?
+
+- [o] \$750,000
+  > The plant was used in Kodiak's business, so the gain is business income under the functional test: 30% × (\$2,000,000 + \$500,000) = \$750,000. The dividends go to State A.
+- \$780,000
+  > This apportions the nonbusiness dividends along with the business income: 30% × \$2,600,000. Nonbusiness dividends are allocated to the commercial domicile, State A.
+- \$850,000
+  > This allocates the nonbusiness dividends to State B. Nonbusiness interest and dividends are allocated to the state of commercial domicile, which is State A.
+- \$1,100,000
+  > This treats the gain as nonbusiness income allocated to State B, where the plant sits: \$600,000 + \$500,000. A plant used in the business is integral to it, so the gain is apportioned.
+
+Selling a plant is not a regular transaction for Kodiak, but the plant was used in its business for 12 years, so under the functional test the gain is business income. It joins the \$2,000,000 of operating income and is apportioned: 30% × \$2,500,000 = \$750,000. The nonbusiness dividends are allocated to State A, Kodiak's commercial domicile, so State B taxes none of them.
+
+</MultipleChoice>
+
 ---
 
 ## Apportionment {/* #apportionment */}
@@ -173,6 +231,77 @@ What is Polar's State X property factor?
   > This values owned property at net book value: \$2,400,000 ÷ \$6,000,000. UDITPA values owned property at original cost, without subtracting depreciation.
 
 The property factor compares the average value of real and tangible personal property used in the state with the same property everywhere. Owned property is valued at original cost, and rented property at 8 times its annual rent: (\$2,000,000 + \$800,000) ÷ (\$6,000,000 + \$2,000,000) = \$2,800,000 ÷ \$8,000,000 = 35.0%. Net book value plays no part.
+
+</MultipleChoice>
+
+#### Throwback sales {/* #throwback-sales */}
+
+Assigning sales of goods to the state of delivery leaves a gap when the seller is **not taxable** in the state where the goods arrive, because it has no nexus there or because P.L. 86-272 protects it. Income from those sales would be taxed nowhere. UDITPA closes the gap with a **throwback rule**: a sale shipped from an office, warehouse, or factory in the state to a customer in a state where the seller is not taxable is thrown back into the numerator of the state the goods were shipped from. (Sales shipped from the state to the U.S. government are thrown back too.) The denominator does not change, because the sales are part of total sales everywhere either way. Not every state has a throwback rule, so apply it only when the facts say the state uses one.
+
+> **Example:** Polar Co. ships all of its products from its only factory, in State A. Of its \$10,000,000 of sales, \$3,000,000 are delivered to customers in State A, \$5,000,000 to customers in State B, where Polar has a sales office and files returns, and \$2,000,000 to customers in State C, where Polar's only activity is soliciting orders. P.L. 86-272 protects Polar in State C, so if State A has a throwback rule, those sales are thrown back to State A. Its State A sales factor is (\$3,000,000 + \$2,000,000) ÷ \$10,000,000 = 50%, instead of 30%.
+
+<MultipleChoice>
+
+Bear Co. manufactures equipment at its only factory, in State M, and ships all of its products from there. State M follows UDITPA, including its throwback rule, and apportions business income with an equally weighted three-factor formula. Bear's State M property factor is 60%, and its payroll factor is 70%. Its sales for the current year are:
+
+| Customers located in | Sales |
+|---|---:|
+| State M | \$2,000,000 |
+| State N, where Bear has a sales office and files returns | 4,000,000 |
+| State P, where Bear has no nexus | 2,000,000 |
+
+Bear has \$3,000,000 of apportionable business income. What amount of business income is apportioned to State M?
+
+- \$1,500,000
+  > This uses the sales factor alone: 50% × \$3,000,000. State M weights property, payroll, and sales equally.
+- \$1,550,000
+  > This leaves out the throwback, so the sales factor is only 25%: (60% + 70% + 25%) ÷ 3 × \$3,000,000. Bear is not taxable in State P, so those sales are thrown back to State M.
+- [o] \$1,800,000
+  > With the State P sales thrown back, the sales factor is \$4,000,000 ÷ \$8,000,000 = 50%, and (60% + 70% + 50%) ÷ 3 = 60% of \$3,000,000 is \$1,800,000.
+- \$2,300,000
+  > This also throws back the State N sales, for a 100% sales factor. Bear files returns in State N, so it is taxable there, and those sales stay assigned to State N.
+
+Sales of goods are assigned to the state of delivery, so State M's numerator starts with the \$2,000,000 delivered there. Bear has no nexus in State P, so the \$2,000,000 shipped there from State M is thrown back, raising the numerator to \$4,000,000 and the sales factor to 50%. The State N sales stay out, because Bear is taxable in State N. The apportionment percentage is (60% + 70% + 50%) ÷ 3 = 60%, and 60% × \$3,000,000 = \$1,800,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. makes outdoor gear at a factory in State A and also ships from a warehouse it owns in State W. State A follows UDITPA, including its throwback rule. Which of the following sales is included in the numerator of Grizzly's State A sales factor?
+
+- Gear shipped from State A to customers in State B, where it has an office and files returns
+  > Grizzly is taxable in State B, so the sale stays assigned to State B, the state of delivery.
+- Gear shipped from State A to customers in State H, where its employees install the gear
+  > Installation goes beyond the solicitation P.L. 86-272 protects, so Grizzly is taxable in State H, and the sale stays assigned there.
+- Gear shipped from the State W warehouse to customers in State D, where it has no nexus
+  > A sale is thrown back to the state the goods were shipped from. These were shipped from State W, so any throwback goes to State W, not State A.
+- [o] Gear shipped from State A to customers in State C, where it only solicits orders
+  > P.L. 86-272 bars State C from taxing Grizzly's income, so Grizzly is not taxable there, and the sale is thrown back to State A, where the goods were shipped from.
+
+A sale of goods is in State A's numerator if it is delivered to a customer in State A or, under the throwback rule, if it is shipped from State A to a state where Grizzly is not taxable. Grizzly is taxable in State B, where it has an office, and in State H, where installing the gear goes beyond solicitation. In State C its only activity is soliciting orders, so P.L. 86-272 protects it, and the sales shipped there from State A are thrown back to State A. The State D sales were shipped from State W, so State A cannot claim them.
+
+</MultipleChoice>
+
+#### Sales of services {/* #sales-of-services */}
+
+Delivery works for goods but not for services, so states assign receipts from services under one of two rules. UDITPA's original rule uses **cost of performance**: receipts belong to the state where the income-producing activity is performed, and when it is performed in more than one state, all of the receipts go to the state where the largest share of the costs of performance is incurred. The rule is all or nothing; it does not split receipts by the share of costs. Most states now use **market-based sourcing** instead, which the Multistate Tax Commission adopted for its model version of UDITPA in 2014: receipts from a service are assigned to the state where the customer receives the benefit of the service. Like a single sales factor, market-based sourcing shifts tax toward the states where customers are and away from the states where the work is done.
+
+> **Example:** Panda Industries performs engineering studies from offices in States A and B, and on every engagement 70% of its costs are incurred in State A. This year it earns \$2,000,000, all from customers in State B. Under cost of performance, all \$2,000,000 is in State A's sales numerator and none is in State B's. Under market-based sourcing, all of it is in State B's numerator.
+
+<MultipleChoice>
+
+Kodiak Inc. provides consulting services from offices in State A and State B, and it has nexus in both states. On every engagement, 70% of its costs of performance are incurred in State A. Its consulting receipts for the current year are \$1,000,000: \$400,000 from customers in State A and \$600,000 from customers in State B, each of whom receives the benefit of the services in its own state. What amount of these receipts is included in the numerator of State A's sales factor if State A uses cost of performance and if it uses market-based sourcing, respectively?
+
+- \$400,000; \$400,000
+  > This assigns receipts by customer location under both rules. Cost of performance looks to where the work is done, not where the customer is.
+- \$700,000; \$400,000
+  > This splits the receipts by State A's 70% share of costs. Cost of performance is all or nothing: the state with the largest share of costs gets all of the receipts.
+- [o] \$1,000,000; \$400,000
+  > State A incurs the largest share of the costs, so it gets all of the receipts under cost of performance. Under market-based sourcing, it gets only the \$400,000 from its own customers.
+- \$1,000,000; \$1,000,000
+  > This applies cost of performance under both rules. Market-based sourcing assigns each receipt to the state where the customer receives the benefit.
+
+Under cost of performance, receipts from an activity performed in more than one state all go to the state where the largest share of the costs is incurred. State A incurs 70% of Kodiak's costs, so all \$1,000,000 is in its numerator. Under market-based sourcing, each receipt goes to the state where the customer receives the benefit: \$400,000 to State A and \$600,000 to State B.
 
 </MultipleChoice>
 
@@ -356,3 +485,99 @@ With a PTET election, the S corporation pays the state tax and deducts it in com
 Expect to classify income as business (apportioned) or nonbusiness (allocated), decide whether an activity creates nexus or is protected by P.L. 86-272, and compute an apportionment percentage and the resulting state taxable income.
 
 :::
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Kodiak Inc. provides software consulting from its offices in State A. It has no employees or property in State F and serves its State F customers remotely, but its fees from State F customers exceed State F's economic nexus threshold. May State F impose its net income tax on Kodiak?
+
+- No, because Kodiak has no physical presence in State F
+  > This applies a physical presence standard. A state may base income tax nexus on economic presence, such as sales into the state above a stated threshold.
+- No, because P.L. 86-272 protects Kodiak's sales into State F
+  > P.L. 86-272 protects only the solicitation of orders for tangible personal property. Consulting is a service, so the statute does not apply.
+- No, because Kodiak performs all of its services outside State F
+  > Where the work is done does not decide nexus. Kodiak's receipts from State F customers give it economic nexus even though its staff work in State A.
+- [o] Yes, because its fees from State F customers create nexus
+  > Kodiak's fees exceed State F's economic nexus threshold, and P.L. 86-272 does not cover services, so nothing blocks State F's net income tax.
+
+Nexus no longer requires physical presence: a business whose sales into a state exceed the state's economic nexus threshold has nexus there. P.L. 86-272 would still bar a net income tax if Kodiak only solicited orders for tangible goods, but it does not cover services. State F may therefore tax Kodiak, on the share of Kodiak's business income apportioned to State F.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries is commercially domiciled in State A, which follows UDITPA's allocation rules and apportions business income using a single sales factor. For the current year, Panda has \$5,000,000 of apportionable business income, \$100,000 of nonbusiness dividends, and \$200,000 of nonbusiness rent from an apartment building it owns in State B. Its State A property factor is 50%, its payroll factor is 40%, and its sales factor is 20%. What is Panda's State A taxable income?
+
+- \$1,060,000
+  > This apportions the nonbusiness income along with the business income: 20% × \$5,300,000. Nonbusiness income is allocated to a single state, not apportioned.
+- [o] \$1,100,000
+  > State A apportions 20% × \$5,000,000 = \$1,000,000 of business income and adds the \$100,000 of nonbusiness dividends allocated to it as the commercial domicile.
+- \$1,300,000
+  > This also allocates the rent to State A, the commercial domicile. Rent from real property is allocated to the state where the property is located, State B.
+- \$1,933,333
+  > This weights the three factors equally: (50% + 40% + 20%) ÷ 3 × \$5,000,000, plus the dividends. Under a single sales factor, property and payroll do not count.
+
+Business income is apportioned with State A's single sales factor: 20% × \$5,000,000 = \$1,000,000. Nonbusiness income is allocated: the dividends to State A, the commercial domicile, and the rent to State B, where the building is located. Panda's State A taxable income is \$1,000,000 + \$100,000 = \$1,100,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Inc. apportions its business income to State A with an equally weighted three-factor formula. Its State A property factor is 40%, and its State A sales factor is 25%. For the current year it made the following payments for services:
+
+| Payments | State A | Everywhere |
+|---|---:|---:|
+| Wages and salaries of employees | \$500,000 | \$2,000,000 |
+| Fees paid to independent contractors | 500,000 | 500,000 |
+
+Kodiak has \$3,000,000 of apportionable business income. What amount of business income is apportioned to State A?
+
+- \$750,000
+  > This uses the sales factor alone: 25% × \$3,000,000. Under an equally weighted three-factor formula, property and payroll count too.
+- \$862,500
+  > This double-weights the sales factor: (40% + 25% + 25% + 25%) ÷ 4. State A weights the three factors equally.
+- [o] \$900,000
+  > The payroll factor counts only employees' pay: \$500,000 ÷ \$2,000,000 = 25%. The percentage is (40% + 25% + 25%) ÷ 3 = 30%, and 30% × \$3,000,000 = \$900,000.
+- \$1,050,000
+  > This counts the contractors' fees as payroll, for a 40% payroll factor (\$1,000,000 ÷ \$2,500,000). The payroll factor measures compensation paid to employees.
+
+The payroll factor compares compensation paid to employees working in the state with compensation paid to all employees, so fees paid to independent contractors stay out of both the numerator and the denominator: \$500,000 ÷ \$2,000,000 = 25%. With equal weights, the apportionment percentage is (40% + 25% + 25%) ÷ 3 = 30%, and State A's share of business income is 30% × \$3,000,000 = \$900,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. is commercially domiciled in State B and also does business in State A. Its federal taxable income for the current year is \$1,500,000. That amount is after a \$60,000 deduction for state income taxes, and it includes \$30,000 of interest on U.S. Treasury bonds and \$90,000 of nonbusiness dividends. State A makes the common modifications to federal taxable income and follows UDITPA's allocation rules, and all of Grizzly's other income is business income. Grizzly's State A apportionment percentage is 40%. What is Grizzly's State A taxable income?
+
+- [o] \$576,000
+  > Modified income is \$1,500,000 + \$60,000 - \$30,000 = \$1,530,000. Removing the \$90,000 of dividends leaves \$1,440,000 of business income, and 40% of it is \$576,000.
+- \$588,000
+  > This skips the subtraction for U.S. Treasury interest: 40% × (\$1,500,000 + \$60,000 - \$90,000). States cannot tax interest on U.S. obligations, so it is subtracted.
+- \$612,000
+  > This apportions the nonbusiness dividends along with the business income: 40% × \$1,530,000. Nonbusiness income is removed before apportionment and allocated.
+- \$666,000
+  > This allocates the dividends to State A. Nonbusiness dividends go to the commercial domicile, which is State B, so State A gets none of them.
+
+Start with federal taxable income of \$1,500,000, add back the \$60,000 of state income taxes, and subtract the \$30,000 of U.S. Treasury interest, for \$1,530,000. Remove the \$90,000 of nonbusiness dividends, leaving \$1,440,000 of business income, and apportion it: 40% × \$1,440,000 = \$576,000. The dividends are allocated to State B, Grizzly's commercial domicile, so nothing is added back for State A.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+State M requires combined reporting for unitary businesses. Which of the following pairs of corporations would most likely have to report as a unitary group in State M?
+
+- A furniture maker and an unrelated retailer that buys most of its output
+  > The two companies are not commonly owned. Combined reporting covers a group of related corporations, not independent companies that trade with each other.
+- Two sister companies, a hotel chain and a farm, run separately by one parent
+  > The two are commonly owned but their operations are not integrated or interdependent, so they are not a unitary business.
+- A furniture maker and a 10%-owned supplier that sells it lumber
+  > A 10% interest does not make the supplier part of a commonly owned group, even though the two companies do business with each other.
+- [o] A furniture maker and its wholly owned subsidiary that sells its products
+  > The two are commonly owned, and the subsidiary sells what the parent makes, so their operations are integrated and form a unitary business.
+
+Combined reporting applies to related corporations that are commonly owned and engaged in a unitary business, meaning their operations are integrated, interdependent, or contribute to one another. A manufacturer and the wholly owned subsidiary that sells its output meet both tests, so State M combines their income, eliminates intercompany sales, and apportions the total. An unrelated retailer and a 10%-owned supplier fail the ownership test, and sister companies in unrelated businesses run separately fail the integration test.
+
+</MultipleChoice>

@@ -144,6 +144,48 @@ HSA distributions used for qualified medical expenses are tax free, so the \$1,8
 
 </MultipleChoice>
 
+### Partial-Year Eligibility {/* #partial-year-eligibility */}
+
+The HSA limits assume a full year of eligibility. A taxpayer who is eligible for only part of the year earns the limit month by month: 1/12 of the annual limit for each month in which the taxpayer is eligible on the first day of the month. The \$1,000 catch-up is prorated the same way, and a taxpayer enrolled in Medicare is not eligible for any month of enrollment. Employer contributions still count against the prorated limit.
+
+The **last-month rule** is the exception. A taxpayer who is eligible on December 1 is treated as eligible for the whole year and may contribute the full annual limit. The price is a **testing period**: the taxpayer must stay eligible through December 31 of the following year. A taxpayer who fails, for any reason other than death or disability, includes in gross income the contributions that only the last-month rule allowed, in the year of the failure, and pays a 10% additional tax on that amount.
+
+> **Example:** Bianca (age 40) starts self-only HDHP coverage on July 1, 2026. Without the last-month rule, her limit would be 6/12 × \$4,400 = \$2,200. Because she is eligible on December 1, she may contribute the full \$4,400 for 2026. If she then drops HDHP coverage in 2027, she includes the extra \$2,200 in her 2027 gross income and pays a \$220 additional tax.
+
+<MultipleChoice>
+
+In 2026, Nadia, age 57, has self-only coverage under her employer's high-deductible health plan from January 1 through September 30. On October 1 she switches to her employer's traditional health plan, which is not an HDHP, and keeps it for the rest of the year. Her employer contributes \$1,050 to her HSA during the year, and Nadia contributes \$4,500. For 2026, the HSA limit for self-only coverage is \$4,400, and the catch-up contribution is \$1,000. What amount may Nadia deduct for her HSA contributions?
+
+- [o] \$3,000
+  > Nadia was eligible for 9 months, so her limit is 9/12 × (\$4,400 + \$1,000) = \$4,050. Her employer's \$1,050 uses part of it, leaving \$3,000.
+- \$3,250
+  > This prorates the \$4,400 limit but adds the full \$1,000 catch-up. The catch-up is prorated by months of eligibility too.
+- \$4,050
+  > This is Nadia's prorated limit, but her employer's \$1,050 contribution counts against it, so she may deduct only the rest.
+- \$4,350
+  > This uses the full-year limit of \$5,400 less the employer's contribution. Nadia was eligible for only 9 months and was not eligible on December 1, so her limit is prorated.
+
+Nadia was eligible on the first day of each month from January through September, 9 months, and was not eligible on December 1, so the last-month rule does not apply. Her limit is 9/12 of the \$4,400 self-only limit plus the \$1,000 catch-up: 9/12 × \$5,400 = \$4,050. Her employer's \$1,050 is excluded from her income and counts against the limit, so she may deduct \$4,050 - \$1,050 = \$3,000. The other \$1,500 she contributed is an excess contribution.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kendra, age 40, begins self-only coverage under a high-deductible health plan on October 1, 2026, and has no other health coverage. Relying on the last-month rule, she contributes \$4,400, the full 2026 self-only limit, to her HSA for 2026 and deducts it. On July 1, 2027, she leaves the HDHP for a traditional health plan; she has not become disabled. What amount must Kendra include in gross income for 2027 because of her 2026 contribution, and what is her additional tax, respectively?
+
+- \$0; \$0
+  > This treats the contribution as safe once it is made. A contribution allowed only by the last-month rule is recaptured if the taxpayer stops being eligible during the testing period.
+- \$1,100; \$110
+  > This recaptures the \$1,100 Kendra earned for October through December. That part was allowed without the last-month rule; only the other \$3,300 is recaptured.
+- \$3,300; \$0
+  > This includes the right amount but leaves out the additional tax. Failing the testing period also brings a 10% additional tax on the amount included.
+- [o] \$3,300; \$330
+  > Without the last-month rule, Kendra's limit was 3/12 × \$4,400 = \$1,100. The other \$3,300 is included in her 2027 gross income, with a 10% additional tax of \$330.
+
+Kendra was eligible on December 1, 2026, so the last-month rule let her contribute the full \$4,400 for 2026. In exchange, she had to remain eligible through December 31, 2027. She left the HDHP in July 2027 for a reason other than death or disability, so she fails the testing period. The amount that only the last-month rule allowed, \$4,400 - (3/12 × \$4,400) = \$3,300, is included in her gross income for 2027, the year of the failure, and carries a 10% additional tax of \$330.
+
+</MultipleChoice>
+
 ---
 
 ## Moving Expenses {/* #moving-expenses */}
@@ -256,6 +298,31 @@ Ken and Lia, both age 40, file a joint return for 2026. Ken earns \$11,000 of wa
   > This allows the full \$7,500 for each spouse. Their combined contributions are limited to their combined earned income of \$11,000.
 
 Each spouse may contribute up to the annual limit, and a spouse with no earnings may use the other's compensation, but the couple's combined contributions cannot exceed their combined compensation. Ken's \$11,000 of wages supports \$7,500 for Ken and \$11,000 - \$7,500 = \$3,500 for Lia, all deductible because neither is an active participant. Interest is not compensation, so the other \$4,000 Lia contributed is an excess contribution.
+
+</MultipleChoice>
+
+### Contribution Deadline and Excess Contributions {/* #contribution-deadline-and-excess-contributions */}
+
+An IRA contribution for a year does not have to be made during that year. A taxpayer may contribute for a year until the **due date of that year's return, not including extensions** (generally April 15 of the next year), and the contribution counts for the year the taxpayer designates. A contribution made in early 2027 can therefore still be deducted on the 2026 return.
+
+A contribution above the taxpayer's limit (more than the annual limit, or more than the taxpayer's compensation) is an **excess contribution**. It is not deductible, and it carries a **6% excise tax** for each year it remains in the IRA at year-end. The taxpayer avoids the tax by withdrawing the excess, with any earnings on it, by the due date of the return, including extensions; the earnings withdrawn are taxable income.
+
+> **Example:** Carlos (age 30) earns \$50,000, is not an active participant in an employer plan, and contributes \$8,500 to a traditional IRA for 2026. He deducts \$7,500. If he leaves the \$1,000 excess in the account, he owes a 6% excise tax of \$60 for 2026, and again for each later year the excess remains.
+
+<MultipleChoice>
+
+Dev, age 45, files single and has \$40,000 of wages in 2026. He is not an active participant in an employer retirement plan. He contributes \$5,000 to his traditional IRA in May 2026 and another \$5,000 on April 1, 2027, which he designates as a 2026 contribution. He files his 2026 return on April 10, 2027, and never withdraws any of the contributions. For 2026, the IRA contribution limit is \$7,500. What is Dev's IRA deduction for 2026, and what excise tax does he owe on the excess contribution for 2026, respectively?
+
+- \$5,000; \$0
+  > This counts only the contribution made during 2026. A contribution made by the return's due date, without extensions, and designated for 2026 counts for 2026.
+- \$7,500; \$0
+  > This limits the deduction correctly but leaves out the excise tax. An excess that is not withdrawn by the due date of the return, including extensions, carries a 6% excise tax.
+- [o] \$7,500; \$150
+  > Both contributions count for 2026. Dev deducts the \$7,500 limit, and the \$2,500 excess he leaves in the account carries a 6% excise tax of \$150.
+- \$10,000; \$0
+  > This deducts both contributions in full. The deduction cannot exceed the \$7,500 annual limit.
+
+A contribution made by the due date of the return, not including extensions, and designated for the prior year counts for that year, so both of Dev's \$5,000 contributions are 2026 contributions. He is not an active participant, so he deducts up to the \$7,500 limit. He does not withdraw the \$2,500 excess by the due date of his return, including extensions, so he owes a 6% excise tax of \$2,500 × 6% = \$150 for 2026, and the tax repeats for each later year the excess remains in the IRA.
 
 </MultipleChoice>
 
@@ -393,6 +460,48 @@ Deductible medical expenses are those paid and not reimbursed: \$7,000 - \$2,000
 
 </MultipleChoice>
 
+### Home Improvements and Travel for Medical Care {/* #home-improvements-and-travel-for-medical-care */}
+
+Some medical spending happens away from the doctor's office. When a taxpayer installs equipment or makes an improvement to a home mainly for medical care, such as an elevator for a patient with a heart condition, the cost is a medical expense only to the extent it **exceeds the increase in the home's value**. Improvements that make a home accessible to a person with a disability, such as entrance ramps, wider doorways, and grab bars, usually add no value, so their full cost counts. The costs of operating and maintaining the equipment count too, even when none of its cost did.
+
+Travel for medical care also qualifies. Transportation to and from care counts, including the travel of a parent who must go with a child who is the patient. Lodging away from home counts when the care is given by a doctor in a hospital or a similar facility and the trip has no significant element of personal pleasure, but only up to **\$50 a night for each person**, including a person who must go with the patient. Meals on the trip do not count.
+
+> **Example:** On her doctor's advice, Opal installs a \$12,000 stair lift in her home. An appraiser finds that it adds \$2,000 to the home's value, so \$10,000 is a medical expense. The \$150 she pays that year to service the lift is a medical expense as well.
+
+<MultipleChoice>
+
+In 2026, Hugo has AGI of \$100,000 and itemizes his deductions. On his doctor's advice, he installs an elevator in his home for \$30,000 because a heart condition keeps him from climbing stairs. An appraiser determines that the elevator increases the value of the home by \$10,000. During the year, Hugo also pays \$400 to operate and maintain the elevator and \$3,000 of other unreimbursed medical expenses. What amount may Hugo deduct for medical expenses for 2026?
+
+- \$0
+  > This treats the elevator as a nondeductible home improvement, which leaves \$3,400 of expenses, under the floor. An improvement made mainly for medical care is a medical expense to the extent its cost exceeds the increase in the home's value.
+- \$13,400
+  > This subtracts 10% of AGI, the floor for personal casualty losses. The floor for medical expenses is 7.5% of AGI.
+- \$15,500
+  > This leaves out the \$400 to operate and maintain the elevator. Upkeep of equipment installed for medical care is also a medical expense.
+- [o] \$15,900
+  > The elevator counts at \$30,000 - \$10,000 = \$20,000. Adding \$400 of upkeep and \$3,000 of other expenses gives \$23,400, and \$23,400 - \$7,500 = \$15,900.
+
+The elevator's cost is a medical expense only to the extent it exceeds the increase in the home's value: \$30,000 - \$10,000 = \$20,000. Its operating and maintenance costs (\$400) and Hugo's other expenses (\$3,000) bring the total to \$23,400. The floor is 7.5% × \$100,000 = \$7,500, so Hugo deducts \$23,400 - \$7,500 = \$15,900.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Maya's son, Eli, age 10, needs outpatient treatment at a hospital in another city, and Maya must go with him. In 2026 she pays round-trip airfare of \$300 for each of them, \$150 a night for one hotel room they share for 4 nights near the hospital, and \$240 for their meals on the trip. The trip has no element of personal pleasure, and none of the costs is reimbursed. What amount of these costs counts as medical expenses, before the 7.5%-of-AGI floor?
+
+- \$600
+  > This counts only the airfare. Lodging away from home for care at a hospital is also a medical expense, up to \$50 a night for each person.
+- \$700
+  > This leaves out Maya's own airfare. Transportation of a parent who must go with a child receiving medical care is a medical expense.
+- \$800
+  > This allows \$50 a night for Eli only. A person who must go with the patient counts too, so the limit is \$100 a night for the two of them.
+- [o] \$1,000
+  > Both airfares (\$600) count, and lodging counts at \$50 a night for each of them, \$400 for the 4 nights. Meals do not count.
+
+Transportation for medical care counts, including the airfare of a parent who must go with a child: 2 × \$300 = \$600. Lodging away from home for care at a hospital counts up to \$50 a night for each person, including the parent, so the \$150 room counts at \$100 a night, or \$400 for 4 nights. Meals on the trip are not medical expenses. The total is \$600 + \$400 = \$1,000.
+
+</MultipleChoice>
+
 ---
 
 ## State and Local Taxes (SALT) {/* #state-and-local-taxes-salt */}
@@ -488,6 +597,48 @@ The SALT cap applies only to taxes claimed as personal itemized deductions. Paul
 
 </MultipleChoice>
 
+### When Taxes Are Deductible {/* #when-taxes-are-deductible */}
+
+Most individuals use the cash method, so they deduct a tax in the year they **pay** it, not the year it is for. For state and local income tax, the year's deduction is the tax withheld from wages during the year, estimated payments made during the year (including a fourth-quarter estimate for the prior year paid in January), and any balance due for the prior year paid with that year's return. An estimate for this year paid in January of next year is deducted next year.
+
+Real property tax on a home sold during the year is split by time. The seller is treated as paying the tax for the part of the year before the **date of sale**, and the buyer the tax for the rest of the year, starting on that date, whoever actually pays the bill. When the buyer pays the seller's share and is not repaid at closing, the seller still deducts that share (and adds it to the amount realized on the sale), and the buyer adds it to the home's basis instead of deducting it.
+
+> **Example:** Reed has \$4,000 of state income tax withheld from his wages in 2026, and in January 2026 he pays a \$500 fourth-quarter estimate of his 2025 state income tax. His 2026 deduction for state income tax is \$4,500, subject to the SALT cap.
+
+<MultipleChoice>
+
+Gina, who files single, has MAGI of \$120,000 and itemizes her deductions. During 2026, her employer withholds \$5,000 of state income tax from her wages. On January 15, 2026, she pays an \$800 fourth-quarter estimated payment of her 2025 state income tax, and on April 15, 2026, she pays a \$600 balance due with her 2025 state return. On January 15, 2027, she pays a \$900 fourth-quarter estimated payment of her 2026 state income tax. She has no other state or local taxes. What amount may Gina deduct for state income tax for 2026?
+
+- \$5,600
+  > This leaves out the January 2026 estimated payment because it was for 2025. A cash-method taxpayer deducts a tax in the year it is paid.
+- \$5,800
+  > This leaves out the \$600 balance due paid with the 2025 return. It was paid in 2026, so it is deducted in 2026.
+- \$5,900
+  > This counts the tax for 2026 rather than the tax paid in 2026. The estimate paid in January 2027 is deducted in 2027.
+- [o] \$6,400
+  > Gina deducts what she paid in 2026: \$5,000 withheld, the \$800 January estimate, and the \$600 balance due, for \$6,400.
+
+Gina uses the cash method, so she deducts state income tax in the year she pays it, whatever year it is for. During 2026 she paid \$5,000 through withholding, \$800 in January for the fourth quarter of 2025, and \$600 with her 2025 return, a total of \$6,400, well under the \$40,400 SALT cap. The \$900 she pays in January 2027 will be part of her 2027 deduction.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On April 1, 2026, Sarah sells her home to Derek. The real property tax on the home for calendar year 2026 is \$7,300, or \$20 a day, and the 90 days from January 1 through March 31 fall before the sale. The tax is not prorated at closing. In December 2026 Derek pays the full \$7,300, and Sarah does not repay him. Both of them itemize, and neither is limited by the SALT cap. What amounts of real property tax may Sarah and Derek deduct for 2026, respectively?
+
+- \$0; \$5,500
+  > This denies Sarah a deduction because she did not pay the bill. When the buyer pays the seller's share, the seller is treated as paying it and deducts it.
+- \$0; \$7,300
+  > This lets whoever pays the bill deduct all of it. The tax is split by time between the seller and the buyer, whoever pays it.
+- [o] \$1,800; \$5,500
+  > Sarah is treated as paying the tax for the 90 days before the sale (90 × \$20 = \$1,800), and Derek the tax for the 275 days starting on the date of sale (\$5,500).
+- \$1,800; \$7,300
+  > This also lets Derek deduct the \$1,800 he paid for Sarah's share. He adds that amount to his basis in the home instead.
+
+Real property tax for the year of a sale is split between the seller and the buyer: the seller is treated as paying the tax for the days before the date of sale, and the buyer the tax for the rest of the year, beginning on that date. Sarah's share is 90 × \$20 = \$1,800, and Derek's is 275 × \$20 = \$5,500. Because Derek paid Sarah's share and she did not repay him, Sarah still deducts \$1,800 and adds it to her amount realized on the sale, while Derek deducts \$5,500 and adds \$1,800 to his basis in the home.
+
+</MultipleChoice>
+
 ---
 
 ## Charitable Contributions {/* #charitable-contributions */}
@@ -550,6 +701,48 @@ Starting in 2026, a taxpayer who takes the standard deduction may deduct up to \
 
 </MultipleChoice>
 
+### Benefits Received and Services Donated {/* #benefits-received-and-services-donated */}
+
+A charitable deduction is for what the donor gives up. When a donor receives something in return, such as a dinner at a fundraising gala, only the part of the payment that exceeds the **value of the benefit** is a contribution. A charity that receives a payment of more than \$75 of this kind must tell the donor in writing how much of it is deductible.
+
+Time is not property, so the **value of services** donated to a charity is never deductible, however much the volunteer could have earned in that time. The unreimbursed costs of volunteering are deductible, though: supplies bought for the charity's work, uniforms the charity requires that are not suitable for everyday wear, and travel. For driving a personal car, the deduction is either the actual cost of gas and oil or a fixed **14 cents a mile**, plus parking and tolls.
+
+> **Example:** Wanda pays \$250 for a ticket to a charity's auction dinner, and the meal is worth \$70. She also volunteers 20 hours at the charity's office. Her contribution is \$250 - \$70 = \$180. Her hours give her no deduction.
+
+<MultipleChoice>
+
+In 2026, Lucia has AGI of \$100,000 and itemizes her deductions. She gives \$4,000 of cash to her church. She also pays \$600 for two tickets to a public charity's gala, at which the dinner and entertainment are worth \$200 in all, and she volunteers 40 hours at a food bank run by a public charity. Lucia is a lawyer who normally bills \$100 an hour. She has the required written acknowledgments. What is Lucia's charitable contribution deduction for 2026?
+
+- [o] \$3,900
+  > Lucia's contributions are \$4,000 of cash and \$600 - \$200 = \$400 for the gala tickets, or \$4,400. The 0.5%-of-AGI floor (\$500) leaves \$3,900.
+- \$4,100
+  > This deducts the full \$600 for the tickets. Only the part of the payment above the \$200 value of the dinner and entertainment is a contribution.
+- \$4,400
+  > This leaves out the floor. Starting in 2026, itemized charitable deductions are allowed only to the extent they exceed 0.5% of AGI, here \$500.
+- \$7,900
+  > This adds the value of Lucia's 40 hours at \$100 an hour. The value of services donated to a charity is never deductible.
+
+A payment for which the donor receives a benefit is a contribution only to the extent it exceeds the benefit's value, so the gala tickets give a \$400 contribution. Volunteer time is not deductible at any value. Lucia's contributions total \$4,000 + \$400 = \$4,400, well under the AGI limits, and the 0.5% floor of \$100,000 × 0.5% = \$500 leaves a deduction of \$3,900.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+During 2026, Felipe drives his own car 2,000 miles delivering meals for a public charity. He also pays \$40 for parking while making deliveries, \$150 for supplies he buys for the charity's meal program, and \$80 for the uniform the charity requires its volunteers to wear, which is not suitable for everyday wear. He volunteers 100 hours in all, and his regular wage is \$30 an hour. The charity reimburses none of his costs, and he uses the standard mileage rate for charitable driving. What amount of charitable contributions does Felipe have from his volunteer work, before any AGI floor or limit?
+
+- \$270
+  > This leaves out the use of Felipe's car. Driving for a charity is deductible at 14 cents a mile, here \$280.
+- \$470
+  > This leaves out the uniform. A uniform the charity requires that is not suitable for everyday wear is a deductible cost of volunteering.
+- \$510
+  > This leaves out the parking. Parking and tolls are deductible in addition to the 14-cents-a-mile rate.
+- [o] \$550
+  > The mileage is 2,000 × \$0.14 = \$280. Adding \$40 of parking, \$150 of supplies, and the \$80 uniform gives \$550. His hours are not deductible.
+
+The value of Felipe's 100 hours is not deductible, but his unreimbursed costs of volunteering are. Driving his car for the charity counts at the 14-cents-a-mile rate, 2,000 × \$0.14 = \$280, plus \$40 of parking. The supplies (\$150) and the required uniform that is not suitable for everyday wear (\$80) also count. His contributions total \$280 + \$40 + \$150 + \$80 = \$550.
+
+</MultipleChoice>
+
 ---
 
 ## Interest Expense {/* #interest-expense */}
@@ -588,6 +781,31 @@ In 2022, Ben and Carla bought their main home with a mortgage secured by the hom
   > This deducts all of the mortgage interest. Interest is deductible on no more than \$750,000 of acquisition debt.
 
 Interest on acquisition debt for a qualified residence is deductible on up to \$750,000 of debt incurred after December 15, 2017. Ben and Carla's \$1,200,000 average balance exceeds the limit, so only 750/1,200 of the interest is deductible: \$60,000 × 62.5% = \$37,500. The home equity loan is not acquisition debt, because its proceeds did not buy, build, or improve the home, so its \$3,000 of interest is personal interest. It does not qualify for the car loan interest deduction either, because that deduction requires a loan secured by a first lien on the vehicle.
+
+</MultipleChoice>
+
+#### Points on a Home Mortgage {/* #points-on-a-home-mortgage */}
+
+**Points** are charges a borrower pays the lender up front, usually in exchange for a lower interest rate. Points paid for the use of money are prepaid interest, and prepaid interest is normally deducted over the life of the loan, not when it is paid.
+
+Points paid on a loan **to buy, build, or improve the taxpayer's main home**, secured by that home, are the exception: they are deductible in full in the year paid, if charging points is an established practice in the area and the amount is normal there. Points paid to **refinance** a mortgage, or on a loan for a second home, are deducted ratably over the term of the loan. If the home is sold and the loan paid off early, any points not yet deducted are deducted in that year.
+
+> **Example:** In 2026, Leah pays \$3,000 of points on a 30-year mortgage to buy her main home. She also pays \$2,400 of points to refinance the mortgage on her vacation home with a 20-year loan that starts on January 1. She deducts the \$3,000 in full and \$2,400 ÷ 20 = \$120 of the refinancing points for 2026.
+
+<MultipleChoice>
+
+On March 1, 2026, Joy pays \$4,500 of points to obtain a 15-year mortgage to buy her main home. On October 1, 2026, she refinances the mortgage on her vacation home with a new 30-year loan and pays \$3,600 of points. Both loans are secured by the homes and are well under the acquisition debt limit, and charging points is an established practice in her area. Joy itemizes her deductions. What amount may Joy deduct for points for 2026?
+
+- \$280
+  > This spreads both payments over their loans: 10 months of the purchase points (\$250) and 3 months of the refinancing points (\$30). Points on a loan to buy the main home are deductible in full in the year paid.
+- \$3,850
+  > This reverses the rules, deducting the refinancing points in full and spreading the purchase points (\$250). Only points on a loan to buy the main home are deductible at once.
+- \$4,500
+  > This leaves out the refinancing points. They are deductible, but over the life of the loan: \$3,600 ÷ 360 months × 3 months = \$30 for 2026.
+- [o] \$4,530
+  > The \$4,500 of points on the loan to buy her main home is deductible in 2026. The refinancing points are spread over 360 months, and 3 of them fall in 2026, for \$30.
+
+Points paid on a loan to buy the main home, secured by it, are deductible in full in the year paid, so Joy deducts the \$4,500. Points paid to refinance are deducted ratably over the new loan's term: \$3,600 ÷ 360 months = \$10 a month, and the loan was outstanding for October through December, so she deducts \$30 for 2026. Her deduction for points is \$4,500 + \$30 = \$4,530, and the remaining \$3,570 of refinancing points will be deducted over the rest of the loan.
 
 </MultipleChoice>
 
@@ -659,6 +877,31 @@ In 2027, a hurricane in a federally declared disaster area damages Victor's pers
   > This measures the loss by the car's \$30,000 basis: \$30,000 - \$4,000 - \$100 - \$6,000. The loss is the lesser of the decline in value (\$15,000) or the adjusted basis.
 
 Only the hurricane loss qualifies, because it occurred in a federally declared disaster area; the burglary is a personal theft with no casualty gains to offset. The car's loss is the lesser of its \$15,000 decline in value or its \$30,000 basis. Subtracting the \$4,000 reimbursement and the \$100 floor leaves \$10,900, and subtracting 10% of AGI (\$6,000) leaves a \$4,900 itemized deduction.
+
+</MultipleChoice>
+
+### Deducting a Disaster Loss in the Prior Year {/* #deducting-a-disaster-loss-in-the-prior-year */}
+
+A taxpayer whose property is damaged in a federally declared disaster often needs the tax savings quickly. For such a loss, the Code offers an **election to deduct it on the return for the year before** the disaster year, by filing or amending that return. A loss from a disaster in 2027 can then reduce the taxpayer's 2026 tax, and the refund can arrive long before the 2027 return is filed.
+
+The election also changes the arithmetic. The loss is figured as if it occurred in the earlier year, so the 10%-of-AGI floor uses **that year's AGI**. When the taxpayer's income is lower in the earlier year, the election produces a larger deduction as well as an earlier one. The election is due within six months after the original due date, without extensions, of the return for the disaster year.
+
+> **Example:** A federally declared flood in 2027 causes Mason a \$20,100 loss after insurance. His AGI is \$80,000 for 2026 and \$140,000 for 2027. Deducted for 2027, the loss is \$20,100 - \$100 - \$14,000 = \$6,000. If he elects to deduct it on his 2026 return, it is \$20,100 - \$100 - \$8,000 = \$12,000.
+
+<MultipleChoice>
+
+In August 2027, a hurricane in a federally declared disaster area damages Ella's home, which has a basis of \$200,000. The home's value falls by \$30,000, and her insurance pays \$10,000. Ella's AGI is \$60,000 for 2026 and \$150,000 for 2027, and she itemizes in both years. She has no personal casualty gains. What is the largest casualty loss deduction Ella can claim for the damage?
+
+- \$4,900
+  > This deducts the loss for 2027, where the 10% floor is \$15,000. Ella may elect to deduct the loss on her 2026 return, where the floor uses her lower 2026 AGI.
+- [o] \$13,900
+  > Electing to deduct the loss for 2026, Ella subtracts \$10,000 of insurance, the \$100 floor, and 10% of her 2026 AGI (\$6,000) from the \$30,000 loss.
+- \$19,900
+  > This skips the 10%-of-AGI floor. The floor applies in whichever year the loss is deducted.
+- \$23,900
+  > This leaves out the \$10,000 insurance payment. A casualty loss is reduced by insurance and other reimbursements.
+
+The loss is the lesser of the \$30,000 decline in value or the \$200,000 basis, reduced by the \$10,000 insurance payment and the \$100 floor, or \$19,900. Deducted for 2027, it is reduced by 10% of 2027 AGI (\$15,000), leaving \$4,900. Because the loss is from a federally declared disaster, Ella may instead elect to deduct it on her 2026 return, where the floor is 10% × \$60,000 = \$6,000, leaving \$13,900. The election gives the larger deduction, and sooner.
 
 </MultipleChoice>
 
@@ -789,6 +1032,31 @@ Twenty percent of QBI is \$60,000. Because Paige's taxable income is above the p
 
 </MultipleChoice>
 
+#### Qualified REIT Dividends {/* #qualified-reit-dividends */}
+
+Section 199A has a second, simpler part for investors: a taxpayer may also deduct **20% of qualified REIT dividends**. A qualified REIT dividend is an ordinary dividend from a real estate investment trust; capital gain dividends and dividends taxed as qualified dividends are left out.
+
+This part is not QBI and is figured separately. The SSTB rules and the W-2 wage and property limit never apply to it, so it is available at any income. It does count toward the overall limit, though: the QBI part and the REIT part together cannot exceed 20% of taxable income before the QBI deduction, minus net capital gain.
+
+> **Example:** Suppose Elise, from Example 1, also receives \$5,000 of qualified REIT dividends, so her taxable income before the QBI deduction is \$155,000. Her deduction is 20% × \$100,000 + 20% × \$5,000 = \$21,000, under the overall limit of 20% × \$155,000 = \$31,000.
+
+<MultipleChoice>
+
+In 2026, Quinn, who files single, has \$31,100 of wages, \$50,000 of qualified business income allocated to him as a limited partner in Grizzly Partners, a landscaping business, \$10,000 of qualified REIT dividends, and \$5,000 of interest from a bank account. He takes the \$16,100 standard deduction, so his taxable income before the QBI deduction is \$80,000, well below the threshold at which the SSTB and W-2 wage limits apply. He has no capital gains. What is Quinn's QBI deduction for 2026?
+
+- \$10,000
+  > This is 20% of QBI alone. Qualified REIT dividends add a separate 20% part to the deduction.
+- [o] \$12,000
+  > The deduction is 20% × \$50,000 of QBI plus 20% × \$10,000 of qualified REIT dividends, \$12,000, which is under 20% of taxable income (\$16,000).
+- \$13,000
+  > This also takes 20% of the bank interest. Interest not allocable to a business is not QBI, and only REIT dividends get the separate investor part.
+- \$16,000
+  > This is 20% of taxable income, which is only the ceiling. The deduction is the lesser of that amount or the QBI and REIT parts together, \$12,000.
+
+Quinn's QBI is the \$50,000 from the landscaping partnership; his wages and bank interest are not QBI. His deduction starts with 20% × \$50,000 = \$10,000 and adds 20% × \$10,000 = \$2,000 for qualified REIT dividends, for \$12,000. The total is limited to 20% of taxable income before the deduction, 20% × \$80,000 = \$16,000, which does not bind, so the deduction is \$12,000.
+
+</MultipleChoice>
+
 ### Senior Deduction (2025-2028) {/* #senior-deduction-2025-2028 */}
 
 For 2025 through 2028, each taxpayer who is 65 or older by year-end may deduct an extra **\$6,000**, on top of the additional standard deduction for age. On a joint return, each qualifying spouse gets one. Each \$6,000 is reduced by 6% of MAGI over \$75,000 (\$150,000 MFJ), so it disappears at MAGI of \$175,000 for a single filer and \$250,000 on a joint return. The qualifying person's SSN must be on the return, and married taxpayers must file jointly. The deduction does not change how Social Security benefits are taxed.
@@ -882,5 +1150,196 @@ In 2026, Omar, who files single, has MAGI of \$106,000. He pays \$3,000 of inter
   > This skips the phase-out. Omar's MAGI exceeds the \$100,000 threshold for a single filer, so the deduction is reduced.
 
 For 2025 through 2028, interest on a loan to buy a new vehicle for personal use is deductible up to \$10,000 if the loan is secured by a first lien on the vehicle and the vehicle's final assembly occurred in the United States. Used vehicles do not qualify, so the \$700 is nondeductible personal interest. Omar's MAGI is \$6,000 over the \$100,000 threshold, so the \$3,000 is reduced by 6 × \$200 = \$1,200, to \$1,800. He may take the deduction whether or not he itemizes.
+
+</MultipleChoice>
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Ava, who files single, teaches high school English and works more than 900 hours during the 2026 school year. Her 2026 income is \$80,000 of wages and \$3,000 of interest on a certificate of deposit, and she forfeits \$150 of interest when she cashes the CD early. She spends \$500 of her own money on classroom supplies and pays \$3,000 of interest on qualified education loans; her MAGI is below the student loan interest phase-out range. She also pays \$9,000 of unreimbursed medical expenses and itemizes. For 2026, the educator expense cap is \$350. What amount may Ava deduct for medical expenses?
+
+- \$1,000
+  > This subtracts 10% of AGI, the floor for personal casualty losses. The floor for medical expenses is 7.5% of AGI.
+- \$2,775
+  > This applies the floor to \$83,000 of income before adjustments. The floor is 7.5% of AGI, which is figured after the penalty, educator, and student loan adjustments.
+- [o] \$3,000
+  > AGI is \$83,000 - \$150 - \$350 - \$2,500 = \$80,000, so the floor is \$6,000, and \$9,000 - \$6,000 = \$3,000 is deductible.
+- \$9,000
+  > This deducts all of the medical expenses. Only the amount above 7.5% of AGI is deductible.
+
+Ava's gross income is \$80,000 + \$3,000 = \$83,000. Her adjustments are the \$150 early withdrawal penalty, \$350 of educator expenses (the cap; the other \$150 is an itemized deduction), and \$2,500 of student loan interest (the maximum), so her AGI is \$83,000 - \$3,000 = \$80,000. The medical floor is 7.5% × \$80,000 = \$6,000, and she deducts \$9,000 - \$6,000 = \$3,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Dana, age 40, is a self-employed graphic designer with \$100,000 of net profit in 2026, and her self-employment tax is \$14,130. She pays \$6,000 of premiums for a self-only high-deductible health plan in her own name, and she is not eligible for any employer's health plan. She also contributes \$4,400, the 2026 self-only limit, to her HSA. What is the total of Dana's adjustments to income for these items?
+
+- \$10,400
+  > This leaves out the deduction for half of self-employment tax, \$7,065, an adjustment for every self-employed taxpayer.
+- \$11,465
+  > This leaves out the health insurance premiums, as if they were only an itemized medical expense. A self-employed individual deducts them as an adjustment, up to the business's net profit.
+- \$13,065
+  > This leaves out the HSA contribution, as if only an employee could make one. Anyone covered by an HDHP and no other health plan may contribute and deduct the contribution.
+- [o] \$17,465
+  > Dana deducts half of her self-employment tax (\$7,065), the \$6,000 of premiums, and the \$4,400 HSA contribution.
+
+Each item is an adjustment to income. Half of Dana's self-employment tax is \$14,130 ÷ 2 = \$7,065. Her premiums are deductible in full as self-employed health insurance, because she is not eligible for an employer plan and the \$6,000 is less than her net profit. Her HSA contribution is within the \$4,400 self-only limit. The total is \$7,065 + \$6,000 + \$4,400 = \$17,465.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Nina, age 35, files single and earns \$60,000 of wages in 2026. She participates in her employer's 401(k) plan, and her MAGI is below the ranges over which the traditional IRA deduction and Roth contributions phase out. During 2026 she contributes \$3,000 to a Roth IRA and \$5,000 to a traditional IRA. For 2026, the IRA contribution limit is \$7,500. What amount may Nina deduct for her IRA contributions?
+
+- \$0
+  > This denies the deduction because Nina is an active participant. Active participation only phases the deduction out over a MAGI range, and her MAGI is below it.
+- [o] \$4,500
+  > The \$7,500 limit covers all of Nina's IRAs. The Roth contribution uses \$3,000 of it, leaving \$4,500 for the traditional IRA.
+- \$5,000
+  > This applies the limit to each account separately. The \$7,500 limit applies per person, to traditional and Roth IRAs together.
+- \$7,500
+  > This treats the Roth contribution as deductible. Roth contributions are never deductible; only the \$4,500 that fits in the traditional IRA is.
+
+The annual limit applies per person, not per account, so Nina's Roth and traditional contributions together cannot exceed \$7,500. The \$3,000 Roth contribution leaves room for \$4,500 in the traditional IRA, and because her MAGI is below the phase-out range, all \$4,500 is deductible even though she is an active participant. The other \$500 is an excess contribution, subject to the 6% excise tax unless she withdraws it, with its earnings, by the due date of her return.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Ray, age 67, is married and files a separate return for 2026, and his wife itemizes deductions on her separate return. Ray's AGI and MAGI are \$60,000, and his itemized deductions total \$5,000. He has no qualified business income, tips, overtime, or car loan interest. For 2026, the basic standard deduction for a married individual filing separately is \$16,100, and the additional standard deduction for a married taxpayer age 65 or older is \$1,650. What is the total of Ray's deductions from AGI for 2026?
+
+- [o] \$5,000
+  > Because his wife itemizes, Ray cannot take the standard deduction, and the senior deduction requires a joint return. He deducts only his \$5,000 of itemized deductions.
+- \$11,000
+  > This adds the \$6,000 senior deduction. Married taxpayers must file jointly to claim it.
+- \$16,100
+  > This takes the standard deduction. A married taxpayer filing separately whose spouse itemizes cannot use the standard deduction.
+- \$17,750
+  > This takes the standard deduction plus the additional amount for age. Neither is available to an MFS filer whose spouse itemizes.
+
+A married taxpayer filing separately whose spouse itemizes cannot use the standard deduction, so Ray gets neither the basic amount nor the additional amount for age and must itemize. The senior deduction for 2025 through 2028 requires married taxpayers to file jointly, so Ray cannot claim it either. His deductions from AGI are his \$5,000 of itemized deductions.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Tess, who files single, has AGI of \$40,000 in 2026 and itemizes her deductions. In February 2026 she pays a \$5,000 hospital bill for surgery she had in November 2025. In 2026 she also pays a dentist \$2,000 with a tax-free distribution from her HSA, and her employer withholds \$1,200 of premiums for its health plan from her pay before taxes under a cafeteria plan. None of these costs is reimbursed. What amount may Tess deduct for medical expenses for 2026?
+
+- [o] \$2,000
+  > Only the \$5,000 hospital bill counts, even though the surgery was in 2025. It exceeds the \$3,000 floor (7.5% of \$40,000) by \$2,000.
+- \$3,200
+  > This adds the premiums paid before taxes. Premiums paid through a cafeteria plan are already excluded from income, so they are not deductible.
+- \$4,000
+  > This adds the dental bill paid from the HSA. Expenses paid with tax-free HSA distributions are not also deductible.
+- \$5,000
+  > This deducts the hospital bill without the floor. Only medical expenses above 7.5% of AGI are deductible.
+
+Medical expenses are deducted in the year paid, so the \$5,000 hospital bill paid in 2026 counts even though the surgery was in 2025. The \$2,000 dental bill was paid with tax-free HSA money, and premiums paid before taxes through a cafeteria plan are excluded from income, so neither is deductible. Tess deducts \$5,000 - (7.5% × \$40,000) = \$5,000 - \$3,000 = \$2,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Dan is married and files a separate return for 2026. His MAGI is \$300,000, and he pays \$27,000 of state income tax and real property tax on his home. For 2026, the SALT cap is \$40,400, and it is reduced by 30% of MAGI above \$505,000, but not below \$10,000. What amount may Dan deduct for these taxes?
+
+- [o] \$5,950
+  > For an MFS filer, the cap (\$20,200), threshold (\$252,500), and floor (\$5,000) are all halved. The cap falls by 30% × \$47,500 = \$14,250, to \$5,950.
+- \$10,000
+  > This applies the \$10,000 floor. A married taxpayer filing separately has a floor of \$5,000, so the reduced cap of \$5,950 applies.
+- \$20,200
+  > This halves the cap but not the threshold. An MFS filer's cap begins to shrink at \$252,500 of MAGI, half of \$505,000.
+- \$27,000
+  > This deducts the taxes in full. The SALT cap limits the deduction, and for an MFS filer it is half the regular amount.
+
+Each dollar amount in the SALT cap is halved for a married taxpayer filing separately. Dan's cap starts at \$40,400 ÷ 2 = \$20,200 and is reduced by 30% of his MAGI above \$505,000 ÷ 2 = \$252,500: 30% × (\$300,000 - \$252,500) = \$14,250. The reduced cap of \$20,200 - \$14,250 = \$5,950 is above the \$5,000 MFS floor, so Dan deducts \$5,950 of his \$27,000 of taxes.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Wes, who files single, has AGI of \$400,000 in 2026 and itemizes his deductions. He gives two assets to a private nonoperating foundation: publicly traded stock he has held for five years, with a basis of \$10,000 and a fair market value of \$30,000, and land he has held for six years, with a basis of \$15,000 and a fair market value of \$40,000. He makes no other gifts. What is Wes's charitable contribution deduction for 2026?
+
+- \$23,000
+  > This values both gifts at basis. Publicly traded stock is the exception: given to a private nonoperating foundation, it counts at fair market value.
+- [o] \$43,000
+  > The stock counts at its \$30,000 fair market value and the land at its \$15,000 basis. The \$45,000 total is under the 20% limit (\$80,000), and the 0.5% floor (\$2,000) leaves \$43,000.
+- \$45,000
+  > This leaves out the floor. Starting in 2026, itemized charitable deductions are allowed only to the extent they exceed 0.5% of AGI.
+- \$68,000
+  > This values the land at fair market value too. Long-term capital gain property other than publicly traded stock counts at basis when given to a private nonoperating foundation.
+
+Long-term capital gain property given to a private nonoperating foundation generally counts at basis, but publicly traded stock counts at fair market value. Wes's gifts count at \$30,000 for the stock and \$15,000 for the land, \$45,000 in all, which is under the 20%-of-AGI limit of \$80,000. The 0.5% floor, \$400,000 × 0.5% = \$2,000, leaves a deduction of \$43,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+David and Elena file a joint return for 2026, with AGI of \$104,000, and itemize. They pay \$15,000 of interest on the mortgage they used to buy their main home, which is well under the \$750,000 limit, and \$2,000 of mortgage insurance premiums on that loan. They also pay \$1,200 of interest on their credit cards. What amount may they deduct for interest for 2026?
+
+- \$15,000
+  > This leaves out the mortgage insurance premiums, as under the rule for 2022 through 2025. Starting in 2026, they are again treated as qualified residence interest.
+- [o] \$16,200
+  > AGI is \$4,000 over \$100,000, so the \$2,000 of premiums is reduced by 40%, to \$1,200. With the \$15,000 of mortgage interest, the total is \$16,200.
+- \$17,000
+  > This deducts the premiums in full. The deduction for mortgage insurance premiums is reduced by 10% for each \$1,000 of AGI over \$100,000.
+- \$17,400
+  > This adds the credit card interest. Credit card interest is personal interest, which is not deductible.
+
+Interest on acquisition debt for the main home is deductible, so the \$15,000 counts. Starting in 2026, mortgage insurance premiums are again treated as qualified residence interest, but they are reduced by 10% for each \$1,000 of AGI over \$100,000. AGI is \$4,000 over, so the premiums are reduced by 40%, from \$2,000 to \$1,200. Credit card interest is nondeductible personal interest. The total is \$15,000 + \$1,200 = \$16,200.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2027, a hurricane in a federally declared disaster area damages Sofia's personal boat and her home. The boat, which cost \$12,000, falls in value by \$9,000, and her insurance pays \$2,000 for it. Flood damage reduces the home's value by \$20,000; its basis is \$250,000, and the damage is not insured. Sofia's AGI for 2027 is \$50,000, she has no personal casualty gains, and she does not elect to deduct the loss in the prior year. What amount may Sofia deduct as a casualty loss for 2027?
+
+- \$16,800
+  > This applies the \$100 and 10% floors to the boat and the home separately. The \$100 floor applies once to the hurricane, a single event, and the 10% floor once to the year's total losses.
+- \$21,800
+  > This subtracts \$100 for each item. The \$100 floor applies per casualty event, and the hurricane is one event.
+- [o] \$21,900
+  > The boat's loss is the \$9,000 decline less \$2,000 of insurance, \$7,000, and the home's is \$20,000. From the \$27,000 total, subtract \$100 and 10% of AGI (\$5,000).
+- \$24,900
+  > This measures the boat's loss by its \$12,000 basis. The loss is the lesser of the decline in value or the adjusted basis.
+
+Each item's loss is the lesser of its decline in value or its basis, less reimbursements: the boat's is \$9,000 - \$2,000 = \$7,000, and the home's is \$20,000. Damage to several items in one casualty is a single event, so the \$100 floor is subtracted once: \$27,000 - \$100 = \$26,900. The 10% floor applies to the year's total personal casualty losses: \$26,900 - (10% × \$50,000) = \$21,900.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Sam, who files single, owns all the stock of Bear Builders Inc., an S corporation that builds homes. In 2026 the corporation pays Sam \$40,000 of reasonable compensation as W-2 wages, allocates \$60,000 of ordinary business income to him, and distributes \$25,000 of cash to him. Sam has no other income and takes the \$16,100 standard deduction. His taxable income is well below the threshold at which the SSTB and W-2 wage limits apply. What is Sam's QBI deduction for 2026?
+
+- \$0
+  > This treats an S corporation shareholder as ineligible. The deduction is available to owners of sole proprietorships, partnerships, and S corporations.
+- \$5,000
+  > This bases the deduction on the \$25,000 distribution. QBI is Sam's share of the corporation's income, whether or not it is distributed.
+- [o] \$12,000
+  > QBI is the \$60,000 of allocated income; Sam's wages are not QBI. The deduction, 20% × \$60,000 = \$12,000, is under 20% of taxable income (\$16,780).
+- \$16,780
+  > This counts the wages as QBI too, so 20% × \$100,000 = \$20,000 is held to 20% of taxable income. Reasonable compensation paid to an S corporation shareholder is not QBI.
+
+Sam's AGI is \$40,000 + \$60,000 = \$100,000, and his taxable income before the QBI deduction is \$100,000 - \$16,100 = \$83,900. His QBI is the \$60,000 of ordinary income allocated to him; the reasonable compensation paid to him as a shareholder-employee is not QBI, and the distribution does not matter. The deduction is the lesser of 20% × \$60,000 = \$12,000 or 20% × \$83,900 = \$16,780, so \$12,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Tom, who files single, works as a server at Panda Bistro in 2026. He earns \$40,000 of wages plus \$12,000 of qualified tips, all reported on his Form W-2, and his MAGI is below every phase-out threshold that could apply to him. He also pays \$2,500 of interest on a loan secured by a first lien on a new, U.S.-assembled car he bought in 2026 for personal use. He has no other income and no adjustments to income. What is Tom's AGI for 2026?
+
+- \$37,500
+  > This subtracts both deductions in computing AGI. They are deductions from AGI, claimed on Schedule 1-A, so they reduce taxable income but not AGI.
+- \$40,000
+  > This leaves the tips out of gross income. Qualified tips are still gross income; the deduction for them comes after AGI.
+- \$49,500
+  > This subtracts the car loan interest as an adjustment. It is a deduction from AGI, allowed whether or not Tom itemizes.
+- [o] \$52,000
+  > Tom's AGI includes his \$40,000 of wages and \$12,000 of tips. Neither the tips deduction nor the car loan interest deduction reduces AGI.
+
+Tips are gross income, so Tom's gross income and AGI are \$40,000 + \$12,000 = \$52,000. The deductions for qualified tips (\$12,000) and car loan interest (\$2,500) are taken after AGI, in addition to the standard deduction, so they reduce his taxable income but not his AGI.
 
 </MultipleChoice>
