@@ -148,6 +148,53 @@ The operating cash flow ratio is cash flow from operations divided by ending cur
 
 </MultipleChoice>
 
+### Cash Ratio {/* #cash-ratio */}
+
+The quick ratio still counts receivables, which turn into cash only when customers pay. The **cash ratio** is the strictest liquidity test: it asks how much of the current liabilities the company could pay today with cash and assets it could sell for cash almost at once.
+
+$$
+\text{Cash Ratio} = \frac{\text{Cash and Cash Equivalents} + \text{Marketable Securities}}{\text{Current Liabilities}}
+$$
+
+Receivables, inventory, and prepaid expenses all drop out of the numerator, so the cash ratio is never higher than the quick ratio. Like the current and quick ratios, it compares balances at the same date, so it uses **ending** current liabilities. Few healthy companies have a cash ratio near 1.0, because holding that much cash earns little; lenders watch it most closely for companies with slow or doubtful receivables.
+
+**Example (Polar Co.):** Using the figures from the quick ratio example (cash \$50,000, marketable securities \$20,000, net receivables \$80,000, current liabilities \$200,000):
+
+$$
+\frac{\$50{,}000 + \$20{,}000}{\$200{,}000} = 0.35
+$$
+
+Polar Co. could pay 35% of its current liabilities from cash and securities on hand, compared with 75% once receivables are counted. The gap shows how much Polar's liquidity depends on collecting from its customers.
+
+<MultipleChoice>
+
+Bear Co. reported the following at December 31, Year 2:
+
+| Item | Amount |
+|---|---:|
+| Cash and cash equivalents | \$90,000 |
+| Marketable securities | 30,000 |
+| Accounts receivable, net | 150,000 |
+| Inventory | 210,000 |
+| Prepaid expenses | 20,000 |
+| Current liabilities, January 1, Year 2 | 260,000 |
+| Current liabilities, December 31, Year 2 | 300,000 |
+
+What was Bear's cash ratio at December 31, Year 2?
+
+- 0.30
+  > This leaves out the marketable securities. The cash ratio counts cash and cash equivalents plus marketable securities, which can be sold for cash almost at once.
+- [o] 0.40
+  > Cash and cash equivalents of \$90,000 plus marketable securities of \$30,000 is \$120,000, and \$120,000 ÷ \$300,000 = 0.40.
+- 0.43
+  > This divides by average current liabilities of \$280,000. The cash ratio compares balances at the same date, so it uses ending current liabilities.
+- 0.90
+  > This adds the net receivables, which gives the quick ratio. The cash ratio leaves out receivables because they become cash only when customers pay.
+
+The cash ratio is (cash and cash equivalents + marketable securities) ÷ current liabilities: (\$90,000 + \$30,000) ÷ \$300,000 = 0.40. Receivables, inventory, and prepaid expenses are left out. Bear's quick ratio is (\$120,000 + \$150,000) ÷ \$300,000 = 0.90 and its current ratio is \$500,000 ÷ \$300,000 = 1.67, so most of Bear's liquidity depends on collecting receivables and selling inventory.
+
+</MultipleChoice>
+
 ---
 
 ## Activity (Efficiency) Ratios {/* #activity-efficiency-ratios */}
@@ -345,6 +392,70 @@ What was Panda's fixed asset turnover for Year 2?
   > This uses beginning net PP\&E of \$1,200,000. The assets added during the year also helped produce sales, so the ratio uses the average of the beginning and ending balances.
 
 Fixed asset turnover is net sales divided by average net fixed assets. Net PP\&E was \$2,000,000 - \$800,000 = \$1,200,000 at the start of the year and \$2,400,000 - \$1,000,000 = \$1,400,000 at the end, an average of \$1,300,000, so turnover is \$3,900,000 ÷ \$1,300,000 = 3.00 times. Average total assets belong in total asset turnover (\$3,900,000 ÷ \$2,600,000 = 1.50 times), not in this ratio.
+
+</MultipleChoice>
+
+### Inventory Methods and the Ratios {/* #inventory-methods-and-the-ratios */}
+
+Two companies with identical operations can report different ratios simply because they use different inventory cost flow methods. When prices are rising and inventory quantities are not falling, LIFO charges the newest, highest costs to cost of goods sold and leaves the oldest, lowest costs in inventory. Compared with FIFO, a LIFO company therefore reports:
+
+| Item or ratio | LIFO compared with FIFO (rising prices, ignoring taxes) |
+|---|---|
+| Cost of goods sold | Higher |
+| Ending inventory | Lower |
+| Gross profit margin, net profit margin | Lower |
+| Inventory turnover | Higher (larger numerator, smaller denominator) |
+| Days in inventory | Fewer |
+| Current ratio | Lower |
+
+To compare a LIFO company with FIFO companies, analysts restate it to FIFO using the **LIFO reserve**, the difference between inventory at FIFO and at LIFO. FIFO inventory is LIFO inventory plus the reserve, and FIFO cost of goods sold is LIFO cost of goods sold minus the increase in the reserve during the year.
+
+**Example (Grizzly Inc.):** Grizzly uses LIFO. Its cost of goods sold is \$900,000 and its average inventory \$150,000, so its inventory turnover is 6.0 times. Its LIFO reserve rose from \$40,000 to \$60,000 during the year. At FIFO, cost of goods sold is \$900,000 - \$20,000 = \$880,000, and average inventory is \$150,000 plus the average reserve of \$50,000, or \$200,000:
+
+$$
+\frac{\$880{,}000}{\$200{,}000} = 4.4 \text{ times}
+$$
+
+On a FIFO basis, Grizzly turns its inventory 4.4 times a year, not 6.0. Its faster LIFO turnover comes from its cost flow assumption, not from better inventory management.
+
+<MultipleChoice>
+
+Bear Co. and Polar Co. are identical in every way except that Bear uses LIFO and Polar uses FIFO. Prices have risen steadily, and neither company's inventory quantities have declined. Ignoring income taxes, how do Bear's current ratio and inventory turnover compare with Polar's, respectively?
+
+- Higher; higher
+  > The turnover is right, but LIFO lowers the current ratio. LIFO leaves the older, lower costs in inventory, so Bear has fewer current assets against the same current liabilities.
+- Higher; lower
+  > This reverses both effects. It would describe LIFO when prices are falling, when LIFO's ending inventory is the higher one.
+- [o] Lower; higher
+  > LIFO leaves lower costs in ending inventory, which lowers current assets, and charges higher costs to cost of goods sold, which raises the turnover's numerator while its denominator falls.
+- Lower; lower
+  > The current ratio is right, but LIFO raises inventory turnover. Higher cost of goods sold divided by lower average inventory gives a larger ratio.
+
+With rising prices and stable or growing quantities, LIFO puts the newest, highest costs in cost of goods sold and the oldest, lowest costs in inventory. Bear's lower inventory means lower current assets and a lower current ratio. Its inventory turnover is higher on both counts: the numerator, cost of goods sold, is larger, and the denominator, average inventory, is smaller.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp. uses LIFO. Its records for Year 2 show:
+
+| Item | January 1, Year 2 | December 31, Year 2 |
+|---|---:|---:|
+| Inventory at LIFO | \$280,000 | \$320,000 |
+| LIFO reserve | 100,000 | 140,000 |
+
+Kodiak's cost of goods sold under LIFO for Year 2 was \$1,200,000, and its net sales were \$1,800,000. An analyst wants to compare Kodiak with competitors that use FIFO. What was Kodiak's inventory turnover for Year 2 on a FIFO basis?
+
+- [o] 2.76 times
+  > FIFO cost of goods sold is \$1,200,000 - \$40,000 = \$1,160,000, and FIFO inventory averages (\$380,000 + \$460,000) ÷ 2 = \$420,000, so turnover is 2.76 times.
+- 2.86 times
+  > This restates inventory to FIFO but leaves cost of goods sold at LIFO. The \$40,000 increase in the reserve is cost that FIFO keeps in inventory, so FIFO cost of goods sold is \$40,000 lower.
+- 2.95 times
+  > This adds the \$40,000 increase in the reserve to cost of goods sold. A growing reserve means FIFO leaves more cost in inventory, so FIFO cost of goods sold is lower than LIFO's, not higher.
+- 4.00 times
+  > This is the turnover at LIFO, \$1,200,000 ÷ \$300,000. Comparing Kodiak with FIFO companies requires restating both cost of goods sold and inventory to FIFO.
+
+FIFO inventory is LIFO inventory plus the LIFO reserve: \$380,000 at January 1 and \$460,000 at December 31, an average of \$420,000. FIFO cost of goods sold is LIFO cost of goods sold less the increase in the reserve: \$1,200,000 - (\$140,000 - \$100,000) = \$1,160,000. Inventory turnover on a FIFO basis is \$1,160,000 ÷ \$420,000 = 2.76 times, well below the 4.00 times Kodiak reports under LIFO. Net sales are not used in inventory turnover.
 
 </MultipleChoice>
 
@@ -602,6 +713,50 @@ $$
 \frac{\$500{,}000 - \$20{,}000}{120{,}000} = \frac{\$480{,}000}{120{,}000} = \$4.00 \text{ per share}
 $$
 
+### Return on Common Equity {/* #return-on-common-equity */}
+
+ROE compares net income with all of the equity, but when a company has preferred stock, part of that income belongs to the preferred stockholders, and part of the equity is theirs too. **Return on common equity** isolates the return earned for the common stockholders, the residual owners. It matches the numerator to the denominator the same way basic EPS does: preferred dividends come out of income, and the preferred stock comes out of equity.
+
+$$
+\text{Return on Common Equity} = \frac{\text{Net Income} - \text{Preferred Dividends}}{\text{Average Common Stockholders' Equity}}
+$$
+
+Common stockholders' equity is total equity less the preferred stock. Only preferred dividends are subtracted in the numerator; dividends on common stock are a distribution of the common stockholders' own return, so they do not reduce it. As with ROE, the denominator is an average, because income is earned over the whole year.
+
+**Example (Grizzly Inc.):** Using the EPS example, net income is \$500,000 and preferred dividends are \$20,000. Grizzly's average total equity is \$2,600,000, of which \$200,000 is preferred stock, so average common equity is \$2,400,000.
+
+$$
+\frac{\$500{,}000 - \$20{,}000}{\$2{,}400{,}000} = 20.0\%
+$$
+
+Grizzly's ROE is \$500,000 ÷ \$2,600,000 = 19.2%. The return to common stockholders is higher, because the preferred stockholders receive a fixed 10% (\$20,000 on \$200,000) while the common stockholders keep everything Grizzly earns above that.
+
+<MultipleChoice>
+
+Polar Co. reported net income of \$340,000 for Year 2. During Year 2 it declared and paid \$40,000 of dividends on its preferred stock and \$100,000 of dividends on its common stock. Its stockholders' equity was:
+
+| Item | January 1, Year 2 | December 31, Year 2 |
+|---|---:|---:|
+| Preferred stock | \$400,000 | \$400,000 |
+| Common stock and additional paid-in capital | 800,000 | 800,000 |
+| Retained earnings | 600,000 | 800,000 |
+| Total stockholders' equity | \$1,800,000 | \$2,000,000 |
+
+What was Polar's return on common equity for Year 2?
+
+- 13.3%
+  > This also subtracts the common dividends from net income. Common dividends distribute the common stockholders' return; they do not reduce it.
+- 15.8%
+  > This divides the income available to common stockholders by average total equity, which still includes the preferred stock. The denominator should hold only the common stockholders' equity.
+- 17.9%
+  > This is ROE: net income over average total equity. Return on common equity removes the preferred stockholders' share from both the income and the equity.
+- [o] 20.0%
+  > Income available to common stockholders is \$340,000 - \$40,000 = \$300,000, and average common equity is (\$1,400,000 + \$1,600,000) ÷ 2 = \$1,500,000, so the return is 20.0%.
+
+Return on common equity is (net income - preferred dividends) ÷ average common stockholders' equity. The numerator is \$340,000 - \$40,000 = \$300,000. Common equity is total equity less the preferred stock: \$1,400,000 at January 1 and \$1,600,000 at December 31, an average of \$1,500,000. The return is \$300,000 ÷ \$1,500,000 = 20.0%, above Polar's ROE of \$340,000 ÷ \$1,900,000 = 17.9%.
+
+</MultipleChoice>
+
 ---
 
 ## DuPont Analysis {/* #dupont-analysis */}
@@ -714,6 +869,54 @@ EBITDA = net income + interest + taxes + depreciation + amortization = \$300,000
 
 </MultipleChoice>
 
+#### Debt-to-EBITDA {/* #debt-to-ebitda */}
+
+Lenders often measure leverage by comparing a company's debt with its EBITDA rather than with its assets or equity. The ratio answers a practical question: how many years of operating earnings, before interest, taxes, and noncash charges, would it take to repay what the company has borrowed?
+
+$$
+\text{Debt-to-EBITDA} = \frac{\text{Interest-Bearing Debt}}{\text{EBITDA}}
+$$
+
+The numerator is borrowed money: notes, bonds, and other loans, **including the current portion** of long-term debt. Operating liabilities such as accounts payable and accrued expenses are left out, which makes this ratio narrower than the debt-to-assets and debt-to-equity ratios, which use total liabilities. Debt is measured at year-end and EBITDA for the year. A lower ratio is safer, and loan agreements commonly cap it, at 3.0 or 4.0, say, as a covenant. Because the agreement defines both terms, a covenant test follows the agreement's definitions when they differ from the usual ones.
+
+**Example (Sloth Security):** Using the EBITDA example above, Sloth's EBITDA is \$290,000. Its interest-bearing debt at year-end is \$870,000.
+
+$$
+\frac{\$870{,}000}{\$290{,}000} = 3.0 \text{ times}
+$$
+
+Sloth would need three years of EBITDA to repay its debt, ignoring interest, taxes, and capital spending.
+
+<MultipleChoice>
+
+Kodiak Corp. reported the following at December 31, Year 2, and for the year then ended:
+
+| Item | Amount |
+|---|---:|
+| Accounts payable | \$180,000 |
+| Accrued liabilities | 80,000 |
+| Current portion of long-term notes payable | 100,000 |
+| Long-term notes payable, less current portion | 700,000 |
+| Net income | 220,000 |
+| Income tax expense | 60,000 |
+| Interest expense | 70,000 |
+| Depreciation and amortization | 50,000 |
+
+Kodiak's loan agreement defines debt as interest-bearing borrowings and limits debt-to-EBITDA to 3.0. What was Kodiak's debt-to-EBITDA ratio at December 31, Year 2?
+
+- 1.75
+  > This leaves out the current portion of the notes. The part of long-term debt due within a year is still interest-bearing debt, so it stays in the numerator.
+- [o] 2.00
+  > EBITDA is \$220,000 + \$60,000 + \$70,000 + \$50,000 = \$400,000, and interest-bearing debt is \$100,000 + \$700,000 = \$800,000, so the ratio is 2.00.
+- 2.29
+  > This divides by EBIT of \$350,000. EBITDA also adds back the \$50,000 of depreciation and amortization.
+- 2.65
+  > This uses total liabilities of \$1,060,000. Accounts payable and accrued liabilities are operating liabilities, not interest-bearing borrowings.
+
+EBITDA is net income plus income taxes, interest, and depreciation and amortization: \$220,000 + \$60,000 + \$70,000 + \$50,000 = \$400,000. Debt as the agreement defines it is the interest-bearing notes, current portion included: \$100,000 + \$700,000 = \$800,000. Debt-to-EBITDA is \$800,000 ÷ \$400,000 = 2.00, within the 3.0 limit.
+
+</MultipleChoice>
+
 ### Price-to-Earnings (P/E) Ratio {/* #price-to-earnings-pe-ratio */}
 
 The **P/E ratio** shows how much investors pay for each dollar of earnings. A high P/E usually signals that the market expects strong growth.
@@ -750,6 +953,83 @@ Grizzly Inc. reported net income of \$650,000 for Year 2. It declared and paid \
   > This divides all dividends, preferred included, by net income: \$290,000 ÷ \$650,000. The payout ratio measures the share of common earnings paid to common shareholders.
 
 The dividend payout ratio is dividends per common share divided by EPS. Basic EPS subtracts the preferred dividends: (\$650,000 - \$50,000) ÷ 200,000 = \$3.00. Grizzly paid out \$1.20 ÷ \$3.00 = 40.0% of its earnings available to common shareholders and kept the other 60%. The market price is used in the price-to-earnings ratio (\$45 ÷ \$3.00 = 15.0), not in the payout ratio.
+
+</MultipleChoice>
+
+### Dividend Yield {/* #dividend-yield */}
+
+The payout ratio tells a company's owners how much of its earnings it pays out. An investor deciding whether to buy the stock asks a different question: how much cash income does each dollar invested in the shares return? The **dividend yield** answers it by comparing the dividend with the market price rather than with earnings.
+
+$$
+\text{Dividend Yield} = \frac{\text{Dividends per Common Share}}{\text{Market Price per Common Share}}
+$$
+
+The price is the current market price, usually the price at the end of the period when a question gives several. Because the dividend yield is dividends over price, it equals the payout ratio (dividends over EPS) divided by the P/E ratio (price over EPS). A company with a high P/E, which investors expect to grow, usually has a low yield; a mature company that pays out most of its earnings usually has a higher one.
+
+**Example (Grizzly Inc.):** Grizzly pays common dividends of \$1.20 per share, and its stock trades at \$60.
+
+$$
+\frac{\$1.20}{\$60} = 2.0\%
+$$
+
+This agrees with the other two ratios: a 30% payout ratio divided by a P/E of 15.0 is 2.0%.
+
+<MultipleChoice>
+
+Panda Industries reported net income of \$900,000 for Year 2. It had 300,000 shares of common stock outstanding all year and no preferred stock, and it paid common dividends of \$0.80 per share. Panda's stock traded as low as \$32 during Year 2 and closed the year at \$40. What was Panda's dividend yield for Year 2, based on the year-end price?
+
+- [o] 2.0%
+  > The dividend of \$0.80 per share divided by the \$40 year-end market price is 2.0%.
+- 2.5%
+  > This divides by the \$32 low price for the year. The question asks for the yield at the year-end price, the price an investor would pay now.
+- 7.5%
+  > This divides EPS of \$3.00 by the \$40 price, which is the earnings yield, the inverse of the P/E ratio. The dividend yield uses dividends per share.
+- 26.7%
+  > This divides dividends per share by EPS (\$0.80 ÷ \$3.00), which is the dividend payout ratio. The dividend yield compares dividends with the market price.
+
+The dividend yield is dividends per common share divided by the market price per share: \$0.80 ÷ \$40 = 2.0%. As a check, EPS is \$900,000 ÷ 300,000 = \$3.00, so the payout ratio is \$0.80 ÷ \$3.00 = 26.7% and the P/E ratio is \$40 ÷ \$3.00 = 13.3, and 26.7% ÷ 13.3 = 2.0%.
+
+</MultipleChoice>
+
+### Leases and the Ratios {/* #leases-and-the-ratios */}
+
+Under ASC 842, a lessee records a right-of-use asset and a lease liability for every lease longer than 12 months, whether it is a finance lease or an operating lease. Signing a lease therefore adds the same amount to total assets and total liabilities, which raises the debt-to-assets and debt-to-equity ratios. The part of the lease liability due within a year is a current liability, while the right-of-use asset is noncurrent, so a new lease also lowers the current ratio.
+
+The classification still matters for the income statement, and so for EBITDA. A **finance lease** produces amortization of the right-of-use asset and interest on the liability, and EBITDA adds both back, so a finance lease does not reduce EBITDA. An **operating lease** produces a single straight-line lease cost reported among operating expenses, so the whole cost reduces EBITDA. The same lease therefore gives a higher EBITDA if it is classified as a finance lease, even though the cash paid is identical.
+
+**Example (Panda Industries):** Panda has total assets of \$1,000,000 and total liabilities of \$600,000, a debt-to-assets ratio of 0.60. It leases offices for five years at \$50,000 a year, and the right-of-use asset and lease liability are each \$200,000. After the lease, the ratio is \$800,000 ÷ \$1,200,000 = 0.67. If the lease is an operating lease, its \$50,000 annual lease cost reduces Panda's EBITDA by \$50,000; if it is a finance lease, its amortization of \$40,000 a year and its interest leave EBITDA unchanged.
+
+<MultipleChoice>
+
+Before recording a new lease, Cub Entertainment had total assets of \$3,000,000, total liabilities of \$1,800,000, and current liabilities of \$600,000. On December 31, Year 2, Cub leased a warehouse for ten years under an operating lease, with payments due at the end of each year, and recorded a right-of-use asset and a lease liability of \$600,000 each; \$60,000 of the liability is due within a year. What was Cub's debt-to-assets ratio at December 31, Year 2, after recording the lease?
+
+- 0.60
+  > This leaves the operating lease off the balance sheet. Under ASC 842, a lessee records a right-of-use asset and a lease liability for an operating lease longer than 12 months.
+- [o] 0.67
+  > The lease adds \$600,000 to both total liabilities and total assets: \$2,400,000 ÷ \$3,600,000 = 0.67.
+- 0.80
+  > This adds the lease liability but not the right-of-use asset. The lease adds the same amount to both sides of the balance sheet.
+- 2.00
+  > This divides total liabilities by equity of \$1,200,000, which is the debt-to-equity ratio. The debt-to-assets ratio divides total liabilities by total assets.
+
+An operating lease longer than 12 months is recorded on the balance sheet, so total liabilities rise to \$1,800,000 + \$600,000 = \$2,400,000 and total assets to \$3,000,000 + \$600,000 = \$3,600,000. The debt-to-assets ratio rises from 0.60 to \$2,400,000 ÷ \$3,600,000 = 0.67. Equity is unchanged at \$1,200,000. The \$60,000 current portion also lowers Cub's current ratio, because the right-of-use asset is noncurrent.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Grizzly Inc. leased equipment for five years, with payments of \$100,000 due at the end of each year. The right-of-use asset and lease liability were \$400,000 at commencement. If the lease is a finance lease, Grizzly will record Year 1 amortization of \$80,000 and interest of \$32,000. If it is an operating lease, Grizzly will record a Year 1 lease cost of \$100,000. Grizzly's EBITDA before any lease costs is \$1,000,000. By how much would Grizzly's Year 1 EBITDA be higher if the lease were classified as a finance lease rather than an operating lease?
+
+- \$0
+  > This assumes the classification does not matter because both kinds of lease are on the balance sheet. They differ in the income statement: only the operating lease cost reduces EBITDA.
+- \$20,000
+  > This is the difference in EBIT: the \$100,000 operating lease cost versus \$80,000 of amortization. EBITDA also adds back the amortization, so none of the finance lease's cost reduces it.
+- \$68,000
+  > This deducts the \$32,000 of interest from EBITDA under the finance lease. EBITDA is earnings before interest, so the interest is added back too.
+- [o] \$100,000
+  > Under a finance lease, Grizzly's EBITDA is \$1,000,000, because amortization and interest are both excluded; under an operating lease, the \$100,000 lease cost reduces it to \$900,000.
+
+EBITDA excludes interest, depreciation, and amortization. A finance lease's costs are amortization and interest, so they leave EBITDA at \$1,000,000. An operating lease's single lease cost is an operating expense, so it reduces EBITDA to \$900,000. The finance lease classification therefore gives an EBITDA \$100,000 higher, though Grizzly pays the same \$100,000 in cash either way.
 
 </MultipleChoice>
 
@@ -949,5 +1229,152 @@ Bear Co. budgeted \$100,000 of advertising expense for Year 2 and spent \$60,000
   > The sales shortfall is a separate, unfavorable revenue variance. The advertising variance compares actual with budgeted advertising cost, and spending less is favorable.
 
 A cost variance is favorable when actual cost is below budget, because it makes income higher than planned: \$100,000 - \$60,000 = \$40,000 favorable. But "favorable" describes the effect on income, not whether the result is good. Advertising well below plan, in a year when sales fell 15% short of budget, may signal underinvestment rather than better cost control. A variance tells you where to look; it does not explain why results differed from plan.
+
+</MultipleChoice>
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Kodiak Corp. is deciding whether to sell goods to Cub Entertainment on 30-day credit. Most of Cub's current assets are inventory that has been selling slowly. Which ratio would best show whether Cub can pay Kodiak within 30 days?
+
+- Current ratio
+  > The current ratio counts all current assets, including the slow-moving inventory, so it would overstate how much Cub could pay soon.
+- Debt-to-equity ratio
+  > The debt-to-equity ratio measures long-term solvency, how a company is financed. Kodiak's question is about paying a bill within a month.
+- Inventory turnover
+  > Inventory turnover measures how quickly inventory sells, an activity ratio. It does not compare Cub's liquid assets with what it owes.
+- [o] Quick ratio
+  > The quick ratio compares cash, marketable securities, and receivables with current liabilities, leaving out the inventory that Cub may not be able to turn into cash in time.
+
+A supplier deciding on short-term credit cares about liquidity: whether the customer can pay its current liabilities as they come due. When much of a company's current assets are slow-moving inventory, the current ratio overstates that ability, so the quick ratio, which leaves out inventory and prepaid expenses, is the better measure. Solvency and activity ratios answer different questions.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At December 31, Year 2, Grizzly Inc. had a current ratio of 2.5, a quick ratio of 1.5, and current liabilities of \$200,000. Its current assets consisted of cash, marketable securities, net accounts receivable, inventory, and \$20,000 of prepaid expenses. What was Grizzly's inventory at December 31, Year 2?
+
+- [o] \$180,000
+  > Current assets are \$500,000 and quick assets \$300,000; the \$200,000 difference is inventory plus prepaid expenses, so inventory is \$180,000.
+- \$200,000
+  > This treats the whole difference between current and quick assets as inventory. The quick ratio also leaves out the \$20,000 of prepaid expenses, so they are part of the difference.
+- \$300,000
+  > This is the quick assets: cash, marketable securities, and receivables (1.5 × \$200,000). Inventory is what the current ratio counts and the quick ratio does not.
+- \$500,000
+  > This is total current assets (2.5 × \$200,000). Inventory is only the part of current assets left out of the quick ratio, less the prepaid expenses.
+
+Current assets are 2.5 × \$200,000 = \$500,000, and quick assets (cash, marketable securities, and net receivables) are 1.5 × \$200,000 = \$300,000. The \$200,000 difference consists of the assets the quick ratio excludes, inventory and prepaid expenses, so inventory is \$200,000 - \$20,000 = \$180,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Co. is looking for ways to shorten its cash conversion cycle. Other things equal, which of the following would shorten it?
+
+- Giving customers 60 days instead of 30 to pay
+  > Longer credit terms raise days sales outstanding, which lengthens the cycle: Polar waits longer for its cash.
+- Holding larger safety stocks of inventory
+  > Larger inventories raise days in inventory, which lengthens the cycle: cash stays tied up in goods longer.
+- [o] Taking 45 days instead of 30 to pay suppliers
+  > Paying suppliers later raises days payables outstanding, which the cycle subtracts, so the cycle gets shorter.
+- Paying suppliers early to earn cash discounts
+  > Paying early lowers days payables outstanding. The cycle subtracts DPO, so a lower DPO lengthens it, even if the discounts are worth taking.
+
+The cash conversion cycle is days in inventory plus days sales outstanding minus days payables outstanding. It gets shorter when inventory sells faster, customers pay sooner, or Polar pays its suppliers later. Of the four choices, only taking longer to pay suppliers shortens it; the others raise days in inventory or days sales outstanding, or lower days payables outstanding.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Partners reported net sales of \$1,500,000 and a gross profit margin of 40% for Year 2. Its inventory was \$160,000 at January 1, Year 2, and \$200,000 at December 31, Year 2. What was Kodiak's inventory turnover for Year 2?
+
+- 3.33 times
+  > This divides gross profit of \$600,000 by average inventory. Inventory turnover uses cost of goods sold, the other 60% of sales.
+- 4.50 times
+  > This uses ending inventory of \$200,000. Turnover compares a year's cost of goods sold with the average inventory held during the year.
+- [o] 5.00 times
+  > Cost of goods sold is 60% of \$1,500,000, or \$900,000, and average inventory is \$180,000, so turnover is 5.00 times.
+- 8.33 times
+  > This divides net sales by average inventory. Inventory is carried at cost, so turnover uses cost of goods sold.
+
+A 40% gross profit margin means cost of goods sold is 60% of sales: \$1,500,000 × 60% = \$900,000. Average inventory is (\$160,000 + \$200,000) ÷ 2 = \$180,000, so inventory turnover is \$900,000 ÷ \$180,000 = 5.00 times, or about 73 days in inventory.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries reported net sales of \$2,000,000 and a net profit margin of 9% for Year 2. Its income tax rate was 20%, and its interest expense was \$75,000. What was Panda's times interest earned ratio for Year 2?
+
+- 2.4 times
+  > This divides net income of \$180,000 by interest expense. Times interest earned uses EBIT, so income taxes and interest are added back first.
+- 3.0 times
+  > This divides income before taxes of \$225,000 by interest expense. EBIT is earnings before interest as well as taxes, so interest is added back too.
+- 3.4 times
+  > This adds back interest but not income taxes, dividing \$255,000 by interest expense. EBIT is earnings before taxes as well.
+- [o] 4.0 times
+  > Net income is \$180,000, income before taxes \$180,000 ÷ 0.80 = \$225,000, and EBIT \$225,000 + \$75,000 = \$300,000, which is 4.0 times interest.
+
+Net income is 9% × \$2,000,000 = \$180,000. With a 20% tax rate, income before taxes is \$180,000 ÷ (1 - 0.20) = \$225,000. Adding back interest gives EBIT of \$300,000, and times interest earned is \$300,000 ÷ \$75,000 = 4.0 times.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On December 31, Year 2, Polar Co. borrowed \$200,000 on a five-year note and immediately used the cash to buy back \$200,000 of its own common stock. What is the effect of the two transactions on Polar's return on assets and return on equity for Year 2, respectively?
+
+- Decrease; increase
+  > This counts the borrowed cash as an increase in assets. Polar spent it at once on the buyback, so total assets end where they started.
+- [o] No effect; increase
+  > Total assets and net income are unchanged, so return on assets is too. Equity falls by \$200,000, so the same income is spread over less equity and return on equity rises.
+- No effect; no effect
+  > Return on assets is unchanged, but replacing equity with debt lowers equity. With the same net income, return on equity rises, as the higher equity multiplier shows.
+- Increase; increase
+  > This counts the cash paid for the shares as a decrease in assets but not the cash borrowed. The borrowing brought in the same \$200,000, so total assets are unchanged.
+
+The note brings in \$200,000 of cash and the buyback pays it out, so total assets do not change; liabilities rise by \$200,000 and equity falls by \$200,000. Net income is unchanged because the note was signed on the last day of the year. Return on assets is unchanged, but return on equity rises because equity is lower. In DuPont terms, the net profit margin and total asset turnover are unchanged, and the higher equity multiplier raises return on equity.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. reported net income of \$860,000 for Year 2 and declared \$60,000 of dividends on its nonconvertible preferred stock. It had 180,000 shares of common stock outstanding on January 1, Year 2, and issued 40,000 more on July 1, Year 2. In December, Year 2, it paid common dividends of \$0.80 per share on all 220,000 shares. Its common stock closed the year at \$52 per share. What was Grizzly's price-to-earnings ratio for Year 2?
+
+- 12.1
+  > This uses EPS of \$4.30, computed without subtracting the preferred dividends. EPS measures the earnings available to common stockholders.
+- [o] 13.0
+  > EPS is (\$860,000 - \$60,000) ÷ 200,000 weighted average shares = \$4.00, and \$52 ÷ \$4.00 = 13.0.
+- 14.3
+  > This computes EPS with the 220,000 shares outstanding at year-end. Basic EPS uses the weighted average, and the 40,000 new shares were outstanding for only half the year.
+- 16.7
+  > This also subtracts the \$176,000 of common dividends from earnings. Only preferred dividends reduce the earnings available to common stockholders.
+
+The weighted average number of common shares is 180,000 + 40,000 × 6/12 = 200,000. Basic EPS is (\$860,000 - \$60,000) ÷ 200,000 = \$4.00, and the price-to-earnings ratio is \$52 ÷ \$4.00 = 13.0. The common dividends are a distribution of earnings, so they do not affect EPS or the P/E ratio.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. prepared the following budget for Year 2 and reported the following actual results:
+
+| Line item | Budget | Actual |
+|---|---:|---:|
+| Sales revenue | \$1,000,000 | \$1,100,000 |
+| Cost of goods sold | 600,000 | 682,000 |
+
+What were Bear's gross profit variance and the change in its gross profit margin from budget to actual, respectively?
+
+- [o] \$18,000 favorable; 2.0 points lower
+  > Gross profit was \$418,000 against a budget of \$400,000, \$18,000 better than planned, but the margin fell from 40.0% to 38.0% of sales.
+- \$18,000 favorable; 2.0 points higher
+  > The variance is right, but the margin fell. Gross profit grew more slowly than sales, so each dollar of sales earned less gross profit: 38.0% against 40.0%.
+- \$18,000 unfavorable; 2.0 points lower
+  > The margin is right, but actual gross profit above budget raises income, so the variance is favorable even though the margin fell.
+- \$82,000 unfavorable; 2.0 points lower
+  > This is the cost of goods sold variance (\$682,000 - \$600,000). Gross profit also reflects the \$100,000 favorable sales variance, which more than offsets it.
+
+Budgeted gross profit is \$1,000,000 - \$600,000 = \$400,000, a 40.0% margin. Actual gross profit is \$1,100,000 - \$682,000 = \$418,000, an \$18,000 favorable variance, but a margin of \$418,000 ÷ \$1,100,000 = 38.0%, 2.0 percentage points lower. Higher sales volume produced more gross profit even though costs grew faster than sales, which is why a favorable dollar variance can hide a weaker margin.
 
 </MultipleChoice>
