@@ -494,7 +494,7 @@
   font-weight: 600;
   letter-spacing: 0.04em;
   color: var(--sec-far);
-  background: color-mix(in srgb, var(--sec-far) 13%, transparent);
+  background: color-mix(in srgb, var(--sec-far) 10%, transparent);
 }
 
 .sampleBody {

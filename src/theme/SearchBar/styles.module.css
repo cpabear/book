@@ -1,31 +1,57 @@
-/* Search button in navbar */
+/* Search button in the navbar: no border or fill at rest, for a clean bar.
+   Its icon and label take the navbar link color, like the round "Aa", color
+   mode, and GitHub buttons beside it, and it takes the same soft gray on
+   hover. On phones, where the label is hidden, it is one of those round
+   buttons. */
+:global(.navbar__items--right) > :global([class*="navbarSearchContainer"]) {
+  padding-left: 0.25rem;
+}
+
 .searchButton {
   display: flex;
   align-items: center;
   gap: 6px;
-  padding: 6px 10px;
+  height: 2rem;
+  padding: 0 10px;
   background: transparent;
-  border: 1px solid var(--ifm-color-emphasis-300);
-  border-radius: 8px;
+  border: none;
+  border-radius: 1rem;
   cursor: pointer;
-  color: var(--ifm-color-emphasis-700);
-  font-size: 0.85rem;
-  transition: border-color 0.15s, background 0.15s;
+  color: var(--ifm-navbar-link-color);
+  font-family: inherit;
+  font-size: 0.875rem;
+  transition: background-color var(--ifm-transition-fast);
   white-space: nowrap;
 }
 
 .searchButton:hover {
-  border-color: var(--ifm-color-primary);
-  background: var(--ifm-color-emphasis-100);
+  background: var(--ifm-color-emphasis-200);
+}
+
+.searchButton:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
 }
 
 .searchIcon {
   flex-shrink: 0;
-  opacity: 0.7;
 }
 
 .searchLabel {
   display: none;
+}
+
+@media (max-width: 767px) {
+  .searchButton {
+    width: 2rem;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .searchIcon {
+    width: 20px;
+    height: 20px;
+  }
 }
 
 @media (min-width: 768px) {
@@ -34,20 +60,22 @@
   }
 }
 
+/* The shortcut hint is quiet text, with no box around it */
 .searchKbd {
   display: none;
-  font-size: 0.7rem;
-  padding: 1px 4px;
-  border-radius: 4px;
-  border: 1px solid var(--ifm-color-emphasis-300);
-  background: var(--ifm-color-emphasis-100);
+  padding: 0;
+  border: none;
+  background: none;
+  box-shadow: none;
   color: var(--ifm-color-emphasis-600);
   font-family: inherit;
+  font-size: 0.75rem;
 }
 
 @media (min-width: 900px) {
   .searchKbd {
     display: inline;
+    margin-left: 4px;
   }
 }
 

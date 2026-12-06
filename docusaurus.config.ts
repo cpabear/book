@@ -21,7 +21,6 @@ const versionNote = bookVersion.commit
 const config: Config = {
   title: "CPA Bear",
   tagline: "Make the CPA exam bear-able",
-  favicon: "img/favicon.ico",
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
@@ -100,10 +99,34 @@ const config: Config = {
     },
   ],
 
-  // Apply the reader's saved text size before the page paints, so chapter text
-  // does not jump after hydration. Keep the key and values in sync with
-  // src/components/TextSize.
   headTags: [
+    // Favicons: the running bear from the navbar logo, in the body text color.
+    // Browsers that take SVG favicons use favicon.svg, which turns light gray
+    // when the system is in dark mode; others use favicon.ico. The ICO link
+    // carries sizes="32x32" so Chrome prefers the SVG. (Docusaurus's own
+    // `favicon` option is unset, because it adds an ICO link without sizes.)
+    {
+      tagName: "link",
+      attributes: { rel: "icon", href: "/img/favicon.ico", sizes: "32x32" },
+    },
+    {
+      tagName: "link",
+      attributes: {
+        rel: "icon",
+        href: "/img/favicon.svg",
+        type: "image/svg+xml",
+      },
+    },
+    {
+      tagName: "link",
+      attributes: {
+        rel: "apple-touch-icon",
+        href: "/img/apple-touch-icon.png",
+      },
+    },
+    // Apply the reader's saved text size before the page paints, so chapter
+    // text does not jump after hydration. Keep the key and values in sync with
+    // src/components/TextSize.
     {
       tagName: "script",
       attributes: {},
@@ -202,12 +225,9 @@ const config: Config = {
           position: "left",
           label: "TCP",
         },
-        {
-          href: "https://github.com/cpabear/book",
-          label: "GitHub",
-          position: "right",
-        },
-        // Reader text size control (src/components/TextSize)
+        // Reader text size control (src/components/TextSize). The color mode
+        // toggle and the GitHub icon button follow it, from
+        // src/theme/Navbar/ColorModeToggle.
         {
           type: "custom-textSize",
           position: "right",

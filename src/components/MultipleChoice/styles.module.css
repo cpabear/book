@@ -10,8 +10,12 @@
    - Fonts come from the book (Inter through --ifm-font-family-base), and the
      dark card takes the page background (--ifm-background-color).
    - Font sizes are in em, so the card follows the reader's text size (the
-     "Aa" control). The card is 14px at the default size, as in Dataslope;
-     each size below is the original px value divided by its parent's. */
+     "Aa" control). The card keeps Dataslope's proportions, scaled so the
+     question text is 16px beside 17px chapter text (the card itself is just
+     under 15px); each size below is the original px value divided by its
+     parent's.
+   - The card has more space above and below than Dataslope's, so it stands
+     apart from the chapter text around it. */
 
 .cardShell {
   --ds-white: #ffffff;
@@ -67,7 +71,9 @@
   overflow: hidden;
   font-family: var(--mc-font-ui);
   color: var(--mc-text);
-  font-size: 0.875em; /* 14px */
+  /* The question text (.bodyMd, 15/14 of the card) is 16/17 of the chapter
+     text. */
+  font-size: calc(1em * 16 / 17 * 14 / 15);
   line-height: 1.5;
   letter-spacing: normal;
   position: relative;
@@ -80,7 +86,7 @@
   /* The striped elevation is absolutely positioned, so it hangs past the
      bottom edge without taking up layout; the larger bottom margin keeps
      room for it. */
-  margin: 1rem 0 2rem;
+  margin: 2.5em 0 calc(3em + 6px);
   --mc-shadow-offset: 6px;
   --mc-shadow-color: color-mix(in srgb, var(--ds-black) 6%, transparent);
   --mc-shadow-stripe: 1px;
