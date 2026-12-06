@@ -133,6 +133,58 @@ Economic indicators are grouped by when they move relative to the economy. Leadi
 
 </MultipleChoice>
 
+#### Income and Cross-Price Elasticity {/* #income-and-cross-price-elasticity */}
+
+The blueprint refers to elasticity measures in the plural. Besides price elasticity, two others help the auditor judge how a change outside the entity will affect its sales.
+
+**Income elasticity of demand** measures how the quantity demanded responds to a change in buyers' income:
+
+$$\text{Income elasticity of demand} = \frac{\%\ \text{change in quantity demanded}}{\%\ \text{change in income}}$$
+
+It is positive for **normal goods**, which people buy more of as their income rises, and greater than 1 for luxuries, whose sales swing more than income does. It is negative for **inferior goods**, which people buy less of as their income rises, such as store-brand groceries.
+
+**Cross-price elasticity of demand** measures how the quantity demanded of one product responds to a change in the price of another:
+
+$$\text{Cross-price elasticity of demand} = \frac{\%\ \text{change in quantity demanded of product A}}{\%\ \text{change in price of product B}}$$
+
+It is positive for **substitutes**: when a rival's product gets cheaper, buyers switch to it, and demand for the entity's product falls. It is negative for **complements**, products used together, such as printers and ink cartridges: a higher price for one reduces demand for the other.
+
+**Example:** Panda Industries sells high-end bicycles with an income elasticity of 2.5. If a recession cuts household income by 4%, Panda should expect unit sales to fall by about 10% (2.5 × 4%). An auditor evaluating a forecast that assumes flat sales through the recession, or an inventory valuation that assumes the bicycles will sell at full price, has reason to challenge it.
+
+<MultipleChoice>
+
+Grizzly Inc. sells a budget line of frozen meals, which economists classify as an inferior good. An industry study estimates its income elasticity of demand at -0.5. Grizzly sold 2,000,000 units this year at \$4 per unit, and household income is expected to rise 6% next year. Management's forecast assumes that unit sales will grow 6%, in line with income. Using the elasticity, how many units should the auditor expect Grizzly to sell next year?
+
+- 1,760,000
+  > This divides the income change by the elasticity (6% ÷ 0.5 = 12% fewer units). Income elasticity is the percentage change in quantity divided by the percentage change in income, so the quantity change is the income change times the elasticity.
+- [o] 1,940,000
+  > A 6% rise in income times an elasticity of -0.5 gives a 3% drop in units sold, and 2,000,000 × 97% = 1,940,000.
+- 2,060,000
+  > This ignores the negative sign and treats the meals as a normal good. For an inferior good, higher income reduces the quantity demanded.
+- 2,120,000
+  > This is management's forecast, which assumes that sales rise with income. For an inferior good, rising income lowers sales.
+
+Income elasticity of demand equals the percentage change in quantity demanded divided by the percentage change in income. It is negative for inferior goods, which buyers replace with better products as their income rises. Here the quantity change is -0.5 × 6% = -3%, so expected sales are 2,000,000 × 0.97 = 1,940,000 units. The forecast's 6% growth is not plausible, and the auditor should challenge it. The \$4 price is not needed to forecast units.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. makes ink cartridges that fit only one brand of printer, made by another company. That company raises its printer prices by 10%. An industry study estimates the cross-price elasticity of demand for Polar's cartridges with respect to the printer price at -0.8, and the price elasticity of demand for the cartridges themselves at 1.2. What change in demand for Polar's cartridges should the auditor expect?
+
+- [o] A decrease of about 8%, because the products are complements
+  > The cross-price elasticity times the price change gives -0.8 × 10% = -8%. The negative sign shows that the products are complements: fewer printers sold means fewer cartridges needed.
+- A decrease of about 12%, because demand for cartridges is elastic
+  > This uses the cartridges' own price elasticity (1.2 × 10%). Polar's price did not change; the printer's price did, which calls for the cross-price elasticity.
+- A decrease of about 12.5%, because the products are complements
+  > This divides the price change by the elasticity (10% ÷ 0.8). The quantity change is the price change times the elasticity.
+- An increase of about 8%, because the products are substitutes
+  > This ignores the negative sign. A negative cross-price elasticity means that the products are complements, so a higher printer price reduces cartridge demand.
+
+Cross-price elasticity of demand equals the percentage change in the quantity demanded of one product divided by the percentage change in the price of another. It is negative for complements and positive for substitutes. Printers and their cartridges are used together, so the 10% increase in printer prices reduces cartridge demand by about 0.8 × 10% = 8%. The cartridges' own price elasticity measures the response to a change in Polar's price, which did not change.
+
+</MultipleChoice>
+
 ---
 
 ## Internal Factors {/* #internal-factors */}
@@ -210,6 +262,56 @@ Bear Co. is an issuer. Its audit committee has three independent directors, none
   > Section 302 certifications cover the annual and quarterly reports and the officers' responsibility for controls, not the committee's membership.
 
 Section 407 is a disclosure requirement: the company discloses whether its audit committee includes at least one financial expert, and if not, why not. Section 406 works the same way for a code of ethics for senior financial officers. Section 301 requires the audit committee to consist of independent directors, which Bear's does. Section 302 covers the officers' certifications, and Section 404 covers reporting on internal control.
+
+</MultipleChoice>
+
+### Business Risks and Risks of Material Misstatement {/* #business-risks-and-risks-of-material-misstatement */}
+
+An entity's objectives and strategies bring **business risks**: conditions, events, or actions that could keep the entity from achieving its objectives or carrying out its strategies. Business risk is broader than the risk of material misstatement. It includes that risk, but many business risks never reach the financial statements, so the auditor is not responsible for identifying or assessing all of them. The auditor's interest is in the business risks that could lead to a material misstatement.
+
+Some have an immediate effect on the statements. A shrinking customer base, for example, raises the risk that receivables will not be collected, so the allowance for credit losses may be understated. Others have a longer-term effect: the same shrinking customer base, combined with a weak economy, may eventually raise substantial doubt about the entity's ability to continue as a going concern. Still others, such as the chance that a key engineer will retire in a few years, may matter a great deal to the business without creating any risk of misstatement in this year's statements.
+
+**Example:** Bear Co. plans to expand into three new countries in Year 2. Its business risks include unfamiliar regulations, currency swings, and the cost of a failed launch. The auditor concentrates on the ones that reach the statements: receivables and payables in foreign currencies that must be remeasured at current exchange rates, new tax filings and the related liabilities, and start-up costs that must be expensed rather than capitalized.
+
+<MultipleChoice>
+
+In discussing business risks with Kodiak Corp.'s management, the auditor learns of four matters. Which of them most likely creates a risk of material misstatement in Kodiak's December 31, Year 2, financial statements?
+
+- A competitor may open a store next to Kodiak's largest location in Year 4
+  > A possible future event may matter to the business, but it does not affect any amount or disclosure in the Year 2 statements.
+- Kodiak's founder and chief engineer may retire within the next five years
+  > Losing a key person is a business risk, but it creates no risk of misstatement in the Year 2 statements.
+- [o] A customer owing Kodiak a large balance filed for bankruptcy in Year 2
+  > A customer's bankruptcy bears directly on whether its receivable will be collected, so the allowance for credit losses at December 31, Year 2, may be understated.
+- Kodiak's brand may slowly lose its appeal to younger buyers over time
+  > A gradual shift in tastes is a business risk for Kodiak's strategy, but it does not by itself point to a misstatement in this year's statements.
+
+Business risk is broader than the risk of material misstatement, and the auditor is not responsible for identifying or assessing every business risk. It concentrates on those that could lead to a material misstatement. Some, like a large customer's bankruptcy, affect the current statements immediately, here through the allowance for credit losses. Others, such as a possible competitor years from now, the retirement of a key person, or a slow change in tastes, matter to the business but create no risk of misstatement in the Year 2 statements.
+
+</MultipleChoice>
+
+### Measures Used to Assess Financial Performance {/* #measures-used-to-assess-financial-performance */}
+
+AU-C 315 also requires the auditor to understand the **measures used, internally and externally, to assess the entity's financial performance**. Inside the entity, these include key performance indicators, budgets and variance analyses, segment and divisional reports, and the targets behind incentive pay. Outside it, analysts' forecasts, credit rating agencies, lenders' debt covenants, and comparisons with competitors all judge the entity by its numbers.
+
+The purpose is not to judge how well management runs the business but to see the **pressure** the measures create. People manage what they are measured on, and a target that is hard to reach may push management to improve the business or to misstate the financial statements. A measure can also show unexpected results or trends that the auditor should ask about, such as a division that lands exactly on budget every quarter. Understanding the measures therefore helps the auditor identify risks of material misstatement, including risks due to fraud.
+
+**Example:** Polar Inc.'s loan agreement requires it to keep its ratio of debt to EBITDA below 3.0, and its regional managers earn bonuses for beating quarterly sales budgets. Both measures put pressure on the same numbers: revenue and earnings. The auditor plans more work on revenue cutoff at the end of each quarter and on year-end expense accruals that may be understated.
+
+<MultipleChoice>
+
+Panda Industries' bank loan requires it to keep a current ratio of at least 1.5 at each year-end, or the loan becomes due on demand. Panda's current ratio was 1.52 at the end of Year 1, and its sales fell during Year 2. Panda's plant managers also earn bonuses based on their safety records. Which risk of material misstatement do these performance measures most directly raise for Panda's Year 2 balance sheet?
+
+- Current assets reported as noncurrent
+  > Moving current assets out of the current section would lower the current ratio. The covenant pressures management to raise the ratio, not lower it.
+- Long-term debt reported as current
+  > Reporting more debt as current would lower the current ratio, the opposite of what the covenant pressures management to do.
+- Year 2 sales recorded in Year 3
+  > Pushing sales into Year 3 would leave Year 2 receivables out of current assets, with only the lower cost of the goods remaining in inventory, so the current ratio would fall. The pressure runs the other way.
+- [o] Current debt reported as long-term
+  > Reporting debt that is due within a year as long-term shrinks current liabilities and raises the current ratio, which helps Panda stay above the covenant's 1.5 minimum.
+
+Performance measures, whether internal targets or external ones such as debt covenants, create pressure that may lead management to misstate the statements. With its ratio barely above the 1.5 minimum and sales falling, Panda has an incentive to raise its current ratio, and reporting current debt as long-term does that. The other choices would all lower the ratio. The safety bonuses do not bear on the balance sheet.
 
 </MultipleChoice>
 
@@ -347,6 +449,35 @@ The understanding comes from many sources: inquiries of management and others, p
 
 </MultipleChoice>
 
+### Information From Prior Audits and Other Engagements {/* #information-from-prior-audits-and-other-engagements */}
+
+On a recurring audit, much of what the auditor knows about the client comes from earlier work: prior-year audit documentation, the results of last year's procedures, the misstatements found and whether they were corrected, and the firm's own client continuance procedures. AU-C 315 lets the auditor draw on this information, with three requirements:
+
+- The auditor considers whether information obtained in the firm's **acceptance or continuance** procedures is relevant to identifying and assessing risks.
+- If the engagement partner has performed **other engagements** for the entity, such as a tax engagement, the partner considers whether information from that work is relevant.
+- When the auditor intends to use information from **previous audits** and its previous experience with the entity, it evaluates whether that information **remains relevant and reliable** as audit evidence for the current audit.
+
+The last requirement is the one candidates miss. Last year's narrative of the purchasing process is a good starting point, but it is evidence about this year only if the process has not changed, and systems, people, and controls do change. The auditor usually confirms that with inquiry combined with other procedures, such as a walkthrough.
+
+**Example:** Last year's documentation for Kodiak Corp. describes a manual payroll process with a supervisor's review of time cards. In its continuance procedures, the firm learned that Kodiak moved payroll to an outside service in March of this year. Last year's understanding no longer describes how payroll works, so the auditor updates it for the new process, including the controls at the service organization and Kodiak's own controls over the data it sends.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is beginning its third audit of Polar Inc., a nonissuer. Last year's documentation includes a detailed narrative of Polar's sales process and the conclusion that its sales controls were suitably designed and implemented. Polar's controller says nothing in the sales process has changed. How may the auditor use last year's understanding of the sales process?
+
+- Carry it forward unchanged, since the controller says nothing changed
+  > Inquiry alone does not show that last year's understanding still holds. The auditor must evaluate whether it remains relevant and reliable, usually with inquiry combined with other procedures, such as a walkthrough.
+- [o] Use it after evaluating whether it remains relevant and reliable
+  > AU-C 315 allows the auditor to use information from previous audits once it has evaluated whether that information remains relevant and reliable as audit evidence for the current audit.
+- Set it aside, since evidence from a prior audit can never be used
+  > Information from previous audits can be used. It is a good starting point, as long as the auditor evaluates whether it is still relevant and reliable.
+- Use it only if the sales controls are tested for operating effectiveness
+  > Testing operating effectiveness is a separate step, required only if the auditor plans to rely on the controls. It is not a condition for using last year's understanding.
+
+On a recurring audit, the auditor may use information from previous audits and its previous experience with the entity, but AU-C 315 requires it first to evaluate whether that information remains relevant and reliable for the current audit. A controller's statement that nothing changed is a start, but the auditor usually confirms it with other procedures, such as a walkthrough of the current year's process. The auditor also considers information from the firm's continuance procedures and from any other engagements the engagement partner has performed for Polar.
+
+</MultipleChoice>
+
 ---
 
 ## Summary {/* #summary */}
@@ -360,3 +491,101 @@ The understanding comes from many sources: inquiries of management and others, p
 | **SOX governance** | Audit committee (301), certifications (302), executive loans (402), internal control reporting (404), code of ethics (406), financial expert (407) |
 | **Internal control** | Understand all components, including entity-level controls; evaluate design and implementation of identified controls and the related ITGCs |
 | **Business processes and walkthroughs** | Follow one transaction from initiation to reporting to confirm the understanding and evaluate the controls; see [Business Processes and Walkthroughs](../internal-control/business-processes-and-walkthroughs.md) |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Bear Co. is preparing a production budget that the auditor will use in evaluating Bear's going concern forecast. Bear's analysis shows the marginal revenue and marginal cost of the last unit produced at four levels of annual output:
+
+| Units produced | Marginal revenue | Marginal cost |
+|---:|---:|---:|
+| 8,000 | \$40 | \$26 |
+| 10,000 | 34 | 22 |
+| 12,000 | 28 | 28 |
+| 14,000 | 0 | 36 |
+
+Bear's fixed costs are \$200,000 a year. Management has budgeted 14,000 units because total revenue is highest at that level. At what level of output would Bear maximize its profit?
+
+- 8,000 units
+  > This is where marginal revenue exceeds marginal cost by the most. Each unit beyond it still adds more revenue than cost, so stopping here leaves profit unearned.
+- 10,000 units
+  > This is where marginal cost is lowest. Marginal revenue still exceeds marginal cost at this level, so producing more adds profit.
+- [o] 12,000 units
+  > Profit is maximized where marginal revenue equals marginal cost. At 12,000 units both are \$28.
+- 14,000 units
+  > This maximizes total revenue, not profit. Units beyond 12,000 cost more to make than they bring in, so they reduce profit.
+
+A firm maximizes profit by producing up to the point where marginal revenue equals marginal cost. Below that point, each additional unit adds more revenue than cost; beyond it, each unit adds more cost than revenue. Marginal revenue and marginal cost are both \$28 at 12,000 units. Management's plan to maximize revenue would overproduce, and the auditor should question a forecast built on it. Fixed costs do not change with output, so they do not affect the profit-maximizing level.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp. is an issuer. During Year 2, its board approved a personal loan from Kodiak to its chief financial officer to help him buy a house. Kodiak is not a bank or other lender, and the loan carries a market rate of interest. Which provision of the Sarbanes-Oxley Act of 2002 does the loan most directly violate?
+
+- Section 302, on officers' certifications
+  > Section 302 requires the CEO and CFO to certify each annual and quarterly report. It does not address loans.
+- [o] Section 402, on loans to executives
+  > Section 402 generally prohibits an issuer from making personal loans to its directors and executive officers. A market rate of interest does not make the loan acceptable.
+- Section 404, on internal control reports
+  > Section 404 requires management's report on internal control over financial reporting and, for larger public companies, the auditor's attestation. It does not address loans.
+- Section 406, on codes of ethics
+  > Section 406 requires disclosure of whether the company has a code of ethics for its senior financial officers. It does not itself prohibit loans.
+
+Section 402 of the Sarbanes-Oxley Act generally prohibits issuers from making personal loans to directors and executive officers. Its narrow exceptions, such as consumer credit that an issuer extends in the ordinary course of its business on the terms it offers the public, do not apply to Kodiak, and the market rate of interest does not matter. The other provisions cover the officers' certifications (302), reporting on internal control (404), and the code of ethics disclosure (406).
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. tests goodwill for impairment by estimating the fair value of its reporting unit with a discounted cash flow model. Management used the same 8% discount rate as last year, although yields on the bonds of companies with similar risk rose by about 3 percentage points during the year. Grizzly's own debt carries a fixed interest rate of 6%. Which risk of material misstatement do these facts most directly raise?
+
+- [o] Impairment understated, because the discount rate is too low
+  > Rising bond yields raise the return investors require, so the discount rate should rise. A rate that is too low overstates the present value of the cash flows and the unit's fair value, which can hide or reduce an impairment.
+- Impairment overstated, because the discount rate is too low
+  > This gets the direction wrong. A lower discount rate produces a higher present value and a higher fair value, which reduces the impairment rather than increasing it.
+- Interest expense understated on Grizzly's fixed-rate debt
+  > Interest on fixed-rate debt does not change when market yields rise. The rising yields matter here because they affect the discount rate in the impairment model.
+- No added risk, because the discount rate is management's choice
+  > Significant estimates must rest on supportable assumptions. A discount rate that ignores a 3-point rise in market yields is not supportable.
+
+Two parts of the understanding combine here. Bond yields are an economic indicator, and rising yields raise the discount rates used in impairment tests and fair value models. Among accounting policies, the auditor considers whether significant estimates rest on supportable assumptions. Keeping last year's 8% rate after yields rose about 3 points overstates the present value of the reporting unit's cash flows, and so its fair value, which may understate or hide a goodwill impairment.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+The auditor of Bear Co. needs to evaluate the design of the three-way match that Bear performs before paying vendor invoices and to determine whether the match has been implemented. Bear's written policy has required the match for many years. Which procedure would best accomplish both?
+
+- An inquiry of the accounts payable clerk who performs the match
+  > Inquiry alone is not enough to evaluate design and determine implementation. The auditor must also observe, inspect, or follow a transaction through the process.
+- A reading of Bear's written policy that requires the match
+  > A written policy describes how the control is supposed to work, which bears on design. It does not show that the control is actually in use.
+- A review of last year's documentation of the match
+  > Last year's documentation can be a starting point, but the auditor must evaluate whether it remains relevant and reliable this year. It does not show that the control is in place now.
+- [o] A walkthrough of one payment and its documents
+  > Following one payment through the process with Bear's own documents lets the auditor evaluate the match's design and see that it is actually performed.
+
+For each identified control, the auditor evaluates its design and determines whether it has been implemented, which takes more than inquiry. A walkthrough follows a transaction from initiation to the ledger using the entity's own documents and systems, so it shows both how the control is designed and that it is in use. A written policy speaks only to design, and last year's documentation must first be evaluated to see whether it remains relevant and reliable.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Reading the minutes of Polar Inc.'s December, Year 2, board meeting, the auditor finds that the board approved a plan to close Polar's East plant in March, Year 3, and sell its equipment, carried at \$4,000,000, for scrap. Management had not mentioned the plan in the auditor's inquiries. Which risk of material misstatement does this most directly raise for Polar's Year 2 financial statements?
+
+- [o] Equipment overstated, because an impairment is unrecorded
+  > Expecting to dispose of an asset well before the end of its useful life is an indicator that its carrying amount may not be recoverable. Equipment carried at \$4,000,000 and headed for scrap is likely impaired.
+- Equipment understated, because depreciation has been too high
+  > This gets the direction wrong. A plan to scrap the equipment early shortens its useful life and points to an impairment; nothing suggests past depreciation was excessive.
+- No risk for Year 2, since the plant does not close until Year 3
+  > The plan was approved in Year 2, and the conditions that point to impairment existed at December 31, Year 2. The closing date does not postpone the risk.
+- Revenue overstated, since the plant's sales will stop next year
+  > Sales the plant made in Year 2 really occurred. Lower future sales are a business risk, not a misstatement of Year 2 revenue.
+
+Board minutes are the primary record of what the board approved, and they can reveal plans that management has not mentioned. An approved plan to close a plant and scrap its equipment is a strategic decision with an immediate effect on the statements: disposing of assets well before the end of their useful lives is an indicator that their carrying amount may not be recoverable, so the equipment must be tested for impairment at December 31, Year 2. The closing date in Year 3 does not defer the risk.
+
+</MultipleChoice>

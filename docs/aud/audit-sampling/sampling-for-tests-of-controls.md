@@ -41,6 +41,48 @@ Attribute sampling suits manual controls that leave evidence of performance and 
 
 </MultipleChoice>
 
+### Testing Several Attributes With One Sample {/* #testing-several-attributes-with-one-sample */}
+
+Auditors often examine one sample of documents for several controls at once, because pulling the documents is the costly part. A sample of Bear Co.'s disbursement vouchers might be checked for the controller's approval, an attached receiving report, and cancellation of the supporting documents to prevent a second payment. Each of these is a separate **attribute**, and the auditor plans and evaluates each one on its own.
+
+Each attribute may call for a different sample size, because each has its own tolerable and expected deviation rates. One sample can serve all of them only if it is as large as the largest size any attribute requires. In evaluating the results, the auditor counts the deviations for each attribute separately, computes a separate sample deviation rate and upper deviation rate for each, and compares each with that attribute's tolerable rate. A voucher that fails two attributes is a deviation for each of them, and one attribute can pass while another fails.
+
+**Example.** The auditor examines 80 of Bear's vouchers. Two lack the controller's approval, and one lacks a receiving report. The approval attribute has a sample deviation rate of 2 ÷ 80 = 2.5%, and the receiving report attribute a rate of 1 ÷ 80 = 1.25%. Each rate leads to its own upper deviation rate, which is compared with that attribute's own tolerable rate.
+
+<MultipleChoice>
+
+The auditor of Kodiak Corp. examines a sample of 60 disbursement vouchers for two attributes: the controller's approval and an attached receiving report. Two vouchers lack the approval and three lack a receiving report; one of these vouchers lacks both. What is the sample deviation rate for the approval attribute?
+
+- [o] 3.3%
+  > Only the 2 vouchers without approval are approval deviations, so the rate is 2 ÷ 60 = 3.3%, whether or not they also lack a receiving report.
+- 5.0%
+  > This is the rate for the receiving report attribute (3 ÷ 60). The approval attribute counts only the vouchers that lack approval.
+- 6.7%
+  > This counts the 4 vouchers with any deviation (2 + 3 - 1) as approval deviations. A missing receiving report is not a deviation from the approval control.
+- 8.3%
+  > This adds the deviations for both attributes (5 ÷ 60). The attributes are evaluated separately, each with its own rate.
+
+Each attribute is evaluated on its own. For the approval attribute, only the vouchers missing approval count: 2 ÷ 60 = 3.3%. The receiving report attribute has its own rate, 3 ÷ 60 = 5.0%, and the voucher missing both is a deviation for each attribute. Each rate then leads to its own upper deviation rate, which is compared with that attribute's tolerable rate.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+The auditor of Grizzly Industries will examine one sample of sales invoices for three attributes: credit approval, a matching shipping document, and evidence that a clerk checked the price. At 95% confidence, the sampling table calls for 29 invoices to test credit approval, 59 to test the shipping document, and 93 to test the price check. Grizzly issued 24,000 invoices during the year. What is the smallest sample that lets the auditor evaluate all three attributes as planned?
+
+- 29
+  > This is enough for credit approval only. The shipping document and the price check need more items to give the planned assurance.
+- 61
+  > This averages the three sizes (181 ÷ 3 = 60.3, rounded up). The price check would then be tested with fewer items than the 93 it requires.
+- [o] 93
+  > A sample of 93 meets the largest requirement, and each invoice is examined for all three attributes, so it also covers the two attributes that need fewer items.
+- 181
+  > This adds the three sizes, as if each attribute needed its own invoices. One sample serves all three, because each invoice is examined for every attribute.
+
+When one sample serves several attributes, the size each attribute requires is determined separately, from its own tolerable and expected deviation rates. A single sample serves them all only if it is as large as the largest requirement, here 93 invoices for the price check. The other two attributes are then tested with more items than they strictly need, which costs little because the invoices are already pulled. The number of invoices issued, 24,000, has little effect on the sample size for a population this large.
+
+</MultipleChoice>
+
 ---
 
 ## Defining the Population and Sampling Unit {/* #defining-the-population-and-sampling-unit */}
@@ -88,6 +130,31 @@ The auditor of Polar Inc. plans to rely on the approval of purchase orders for a
   > A selected document that cannot be found is treated as a deviation, but these orders are not missing. They simply were not part of the population tested.
 
 The population for a test of controls must include every item subject to the control during the period the auditor intends to rely on it. A sample drawn from January through September supports a conclusion about those nine months only. To rely on the control for the full year, the auditor either extends testing to October through December or performs other procedures that cover those months.
+
+</MultipleChoice>
+
+### When the Control Changes During the Period {/* #when-the-control-changes-during-the-period */}
+
+The population is defined by the control, not just by the transactions it covers. If the entity replaces one control with a substantially different one partway through the year, the auditor considers each control separately: each version is its own population, covering the part of the period it operated, and the auditor needs evidence about each one for the part of the period it plans to rely on it. Lumping the two together would let results from one control stand in for a different control.
+
+The method can differ too. A manual control is tested with an attribute sample drawn from the items it covered. An automated control that replaced it can usually be tested with one or a few instances, supported by effective IT general controls for the months it ran.
+
+**Example.** Through April, Bear Co.'s purchasing manager approved each purchase order by signing it. On May 1, Bear moved approvals into its purchasing system, which blocks any order that a manager has not approved electronically. To rely on approval for the whole year, the auditor samples the signed purchase orders from January through April and separately tests the system's approval workflow, together with Bear's IT general controls, for May through December.
+
+<MultipleChoice>
+
+Through June 30, Year 2, a Kodiak Partners supervisor approved each disbursement voucher by signing it. On July 1, Kodiak replaced the signature with an automated approval workflow in its accounting system, which will not release a payment until an authorized manager approves it electronically. The auditor plans to rely on approval of disbursements for all of Year 2 and has found Kodiak's IT general controls effective. How should the auditor obtain evidence about approval?
+
+- Sample all of Year 2's disbursements as a single population
+  > The signature and the workflow are substantially different controls. Results for one cannot stand in for the other, so each is tested as its own population.
+- Test only the new workflow, since it operated at year-end
+  > Testing the workflow covers only July to December. To rely on approval for the whole year, the auditor also needs evidence about the signature control for January to June.
+- Sample January to June only, since automated controls need no testing
+  > An automated control still needs testing, though usually only one or a few instances, supported by effective IT general controls.
+- [o] Sample January to June, and test the new workflow separately
+  > Each version of the control is tested for the part of the year it operated: an attribute sample of the signed vouchers, and a test of one or a few instances of the workflow.
+
+When substantially different controls operate at different times during the period, the auditor considers each separately. The signed approvals from January through June form one population, tested with an attribute sample. The automated workflow, which ran from July through December, is tested separately; because it performs the same way every time and Kodiak's IT general controls are effective, one or a few instances usually suffice. Together the two tests cover the whole period of reliance.
 
 </MultipleChoice>
 
@@ -224,6 +291,31 @@ Numbers are not the whole story. Even when the upper deviation rate is below the
 
 </MultipleChoice>
 
+### Evaluating a Nonstatistical Sample {/* #evaluating-a-nonstatistical-sample */}
+
+Steps 2 and 3 rely on statistical tables or software to turn the sample results into an upper deviation rate. A nonstatistical sample has no such measure of sampling risk, so the auditor needs another yardstick, and the AICPA's audit sampling guide uses the **expected deviation rate** from planning. If the sample deviation rate **exceeds** the expected rate used to plan the sample, the auditor generally concludes that the risk that the true rate exceeds the tolerable rate is unacceptably high, and it does not rely on the control as planned. If the sample deviation rate does not exceed the expected rate, the auditor can generally conclude that the risk is acceptable, after also considering the nature of the deviations as in Step 4.
+
+The logic mirrors statistical sampling, where sample sizes are planned so that finding no more deviations than expected leaves room under the tolerable rate for sampling risk. A sample rate below the tolerable rate is not enough on its own, because the true rate could be higher than the sample shows.
+
+**Example.** The auditor of Sloth Security plans a nonstatistical sample of 60 shipping documents, with an expected deviation rate of 1% and a tolerable rate of 7%. It finds 2 deviations, a sample rate of 3.3%. That is well below 7%, but it exceeds the 1% expected rate, so the auditor does not rely on the control as planned.
+
+<MultipleChoice>
+
+The auditor of Polar Inc. uses nonstatistical sampling to test whether the human resources manager approved each payroll change. It planned the sample with an expected deviation rate of 1% and a tolerable deviation rate of 6%, and it examines 50 payroll change forms. Two forms lack the manager's approval. What should the auditor conclude?
+
+- Rely on the control, since 4% is below the 6% tolerable rate
+  > Comparing the sample rate with the tolerable rate ignores sampling risk. The true rate could be well above the 4% the sample shows.
+- [o] Do not rely as planned, since 4% exceeds the 1% expected rate
+  > The sample rate of 2 ÷ 50 = 4% exceeds the 1% expected rate used to plan the sample, so the risk that the true rate exceeds 6% is generally unacceptably high.
+- Rely on the control, since nonstatistical samples carry no sampling risk
+  > Every sample carries sampling risk. Nonstatistical sampling does not measure it, but the auditor must still allow for it.
+- Rely on the control after replacing the two deviations
+  > Replacement is only for items never subject to the control, such as voided forms. A form without the required approval is a deviation.
+
+A nonstatistical sample yields no upper deviation rate, so the auditor compares the sample deviation rate with the expected rate used to plan the sample. Here 2 ÷ 50 = 4%, which exceeds the 1% expected rate. The auditor therefore generally concludes that the risk that the true deviation rate exceeds the 6% tolerable rate is unacceptably high and does not rely on the control as planned: it assesses control risk higher and expands substantive procedures, or tests other controls that address the same risk.
+
+</MultipleChoice>
+
 ---
 
 ## When the Control Fails {/* #when-the-control-fails */}
@@ -282,5 +374,133 @@ The auditor of Polar Inc. is choosing a sampling approach for four procedures. F
   > Discovery sampling assumes an expected deviation rate near zero. A control expected to fail 4% of the time would produce deviations in almost any sample, so the method would add nothing.
 
 Discovery sampling is a form of attribute sampling used when the expected deviation rate is near zero and a single deviation would be significant, as with fraud or unauthorized transactions. The sample is sized so that, if the population rate were at or above a critical rate, at least one deviation would almost certainly appear. Finding none supports the conclusion that the rate is below the critical rate; finding one usually leads the auditor to investigate rather than continue sampling.
+
+</MultipleChoice>
+
+### Sizing a Discovery Sample {/* #sizing-a-discovery-sample */}
+
+A discovery sample is sized from two judgments: the confidence level and the **critical rate**, the lowest rate of deviation the auditor wants to be nearly sure of catching. Because no deviations are expected, the size is simply the attribute sample size for zero expected deviations, with the critical rate in the place of the tolerable rate. Published tables give the sizes:
+
+| Critical rate | 90% confidence | 95% confidence |
+|---|---:|---:|
+| 5% | 45 | 59 |
+| 3% | 76 | 99 |
+| 2% | 114 | 149 |
+
+The lower the critical rate and the higher the confidence, the larger the sample. As with other attribute samples, the size of a large population has little effect.
+
+**Example.** To test whether any of Grizzly Industries' wire transfers lacked authorization, the auditor chooses 95% confidence and a critical rate of 2%, so it examines 149 randomly selected transfers. If unauthorized transfers made up 2% or more of the population, a sample of 149 would contain at least one of them with 95% probability. If the sample contains none, the auditor concludes, with 95% confidence, that the rate is below 2%.
+
+<MultipleChoice>
+
+The auditor of Panda Industries uses discovery sampling to find out whether any of Year 2's 9,000 vendor payments went to vendors not on Panda's approved list. Management believes that such payments, if there are any, are well under 2% of the total. The auditor sets the critical rate at 3% and will accept a 5% risk of failing to find such a payment if they occur at that rate or above. The table of discovery sample sizes shows:
+
+| Critical rate | 90% confidence | 95% confidence |
+|---|---:|---:|
+| 5% | 45 | 59 |
+| 3% | 76 | 99 |
+| 2% | 114 | 149 |
+
+How many payments should the auditor examine?
+
+- 59
+  > This uses the 5% risk as the critical rate. The risk sets the confidence level at 95%; the critical rate is 3%.
+- 76
+  > This is the 90% confidence column. A 5% risk of failing to find a deviation means 95% confidence.
+- [o] 99
+  > At 95% confidence and a 3% critical rate, the table calls for 99 payments.
+- 149
+  > This uses management's estimate of 2% as the critical rate. The critical rate is the auditor's own judgment, here 3%.
+
+Discovery sample size depends on the confidence level and the critical rate. A 5% risk of failing to find a deviation means 95% confidence, and the auditor's critical rate is 3%, so the table calls for 99 payments. If payments to unapproved vendors made up 3% or more of the 9,000, a random sample of 99 would contain at least one with 95% probability. Management's estimate does not set the critical rate, and the number of payments has little effect on the sample size.
+
+</MultipleChoice>
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+The auditor of Cub Entertainment plans to rely on four controls over cash receipts. For which control would the auditor most likely rely on observation and inquiry rather than an attribute sample of documents?
+
+- [o] Separating the handling of cash from its recording
+  > Segregation of duties leaves no documentary trail of performance, so the auditor tests it by observing who handles cash and who records it, and by inquiry.
+- A supervisor's initials on each day's deposit summary
+  > Initials on each deposit summary are documentary evidence of performance, so an attribute sample can estimate how often the review was skipped.
+- A clerk's match of each remittance advice to the deposit
+  > A documented match performed on each remittance can be sampled, because each match either was or was not performed.
+- The controller's signature on each monthly bank reconciliation
+  > A signed monthly reconciliation leaves evidence of performance that the auditor can examine for a sample of months.
+
+Attribute sampling suits controls that leave documentary evidence of performance on each item. Segregation of duties leaves none: no document shows that the person who records receipts never handled the cash. The auditor therefore tests it by observation and inquiry, and by considering whether the same person can both receive and record cash. Each of the other controls leaves a signature, initials, or a documented match that the auditor can examine for a sample of items.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At Panda Industries, a billing clerk matches each prenumbered shipping document to a sales invoice and initials it, so that every shipment is billed. The auditor plans to rely on this control for Year 2 and to test it with an attribute sample. From which population should the auditor select the sample?
+
+- Sales invoices recorded in the sales journal
+  > Invoices were already billed. Starting from them cannot reveal a shipment that was never invoiced, which is the failure the control is meant to catch.
+- Customer balances on the year-end aging
+  > Year-end balances are a population for a substantive test of receivables, not for a control performed on each shipment during the year.
+- [o] Shipping documents issued during the year
+  > The control is performed on each shipping document, so the population is every shipping document issued during the period of reliance, and the sampling unit is one document.
+- Cash receipts recorded during the year
+  > Cash receipts relate to collections, not billing. A shipment that was never billed would never produce a receipt to select.
+
+The population for a test of controls is every item subject to the control during the period of reliance, and the sampling unit should match the way the control operates. Panda's clerk matches each shipping document to an invoice so that every shipment is billed, so the auditor samples shipping documents from all of Year 2 and checks each for the clerk's match and initials. Sampling invoices would point in the wrong direction: a shipment that was never billed has no invoice to select.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+The auditor of Honey Entertainment is planning a test of the review of employee expense reports. Last year's test of the same review, which has not changed, found a deviation rate of 6%, and the auditor expects a similar rate this year. The planned reliance calls for a tolerable deviation rate of 5%. What should the auditor do?
+
+- Test a larger sample to offset the high expected rate
+  > A larger sample cannot help when the expected rate is at or above the tolerable rate. The upper deviation rate can be expected to exceed the tolerable rate however many items are tested.
+- Raise the tolerable rate to 7% so the test can support reliance
+  > The tolerable rate follows from the planned reliance, not from the expected results. Raising it just to let the test pass would leave the auditor relying on the control more than the evidence supports.
+- Use discovery sampling, since deviations are expected
+  > Discovery sampling is for deviations expected to be near zero, where even one would be significant. It does not fit a control expected to fail 6% of the time.
+- [o] Assess control risk at the maximum and not test it
+  > When the expected rate is at or above the tolerable rate, the test cannot support reliance, so the auditor assesses control risk at the maximum, skips the test, and relies on substantive procedures.
+
+Sample size grows as the expected deviation rate approaches the tolerable rate, and when the expected rate is at or above the tolerable rate, no sample can support reliance: the upper deviation rate would be expected to exceed the tolerable rate. The auditor therefore assesses control risk at the maximum for the related assertions, does not perform the test, and designs substantive procedures that do not depend on the review. It may also look for other controls that address the same risk.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+The auditor of Polar Inc. planned to rely on the three-way match performed before each payment, which would have allowed a smaller substantive sample of accounts payable. The test of the control gives an upper deviation rate of 9%, above the 5% tolerable rate. How should the auditor change the planned substantive sample of accounts payable?
+
+- Smaller, because the control failures have already been found
+  > Finding deviations shows that the control did not work; it does not find the misstatements the control was meant to prevent. Substantive procedures still have to find those.
+- [o] Larger, because the acceptable detection risk is now lower
+  > With the control unreliable, control risk is assessed higher, so the auditor can accept less detection risk. A lower acceptable risk of incorrect acceptance calls for a larger substantive sample.
+- Unchanged, because tests of controls and details are independent
+  > The two tests are linked through the audit risk model. Reliance on the control is what allowed the smaller substantive sample, so losing it changes the plan.
+- Larger, because each deviation is added to the misstatements
+  > A deviation means the control was not performed, not that an amount is wrong. The sample grows because the assessed risk is higher, not because deviations count as misstatements.
+
+Reliance on the three-way match was what allowed a smaller substantive sample. With an upper deviation rate of 9% against a 5% tolerable rate, the auditor cannot rely on the control, so it assesses control risk higher and expands its substantive procedures. A higher risk of material misstatement leaves less room for detection risk, so the auditor accepts a lower risk of incorrect acceptance in its substantive tests, which calls for a larger sample. The deviations themselves are evaluated as a control deficiency, not added to the misstatements.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+The auditor of Kodiak Partners uses discovery sampling to test whether any of Year 2's wire transfers lacked authorization. It plans to examine 99 transfers, a sample sized for 95% confidence and a 3% critical rate. The 40th transfer examined lacks authorization and was sent to an account in the name of the assistant treasurer's brother. What should the auditor do?
+
+- [o] Stop sampling and investigate it as possible fraud
+  > In discovery sampling, one deviation rules out the planned conclusion, and a transfer to a relative's account suggests fraud. The auditor investigates it directly and reconsiders its risk assessment.
+- Finish the sample and conclude the rate is below 3%
+  > One deviation in 99 is a sample rate of about 1%, but discovery sampling supports a conclusion that the rate is below the critical rate only when the sample contains no deviations.
+- Replace the transfer with another and continue sampling
+  > Replacement is only for items never subject to the control, such as a voided transfer. This transfer was sent without authorization.
+- Rely on the control, since one deviation is an isolated error
+  > A single deviation that suggests fraud matters because of its nature, not its frequency. It calls for investigation, not reliance.
+
+Discovery sampling is designed to find at least one deviation if deviations occur at or above the critical rate. Finding none would support a conclusion, at 95% confidence, that the rate is below 3%; finding one rules that conclusion out, and the auditor typically stops sampling and investigates the deviation. Here the deviation's nature also points to possible fraud: an unauthorized transfer to an account linked to the assistant treasurer. The auditor investigates it, considers its effect on the assessed risks of material misstatement due to fraud, and does not rely on the control as planned.
 
 </MultipleChoice>
