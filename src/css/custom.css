@@ -450,10 +450,23 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
   font-size: calc(var(--ifm-h6-font-size) * var(--cpab-text-scale));
 }
 
-/* Navbar: the page background in both modes. Infima gives it the raised
-   surface color (#242526) in dark mode. */
+/* Navbar: the page background in both modes (Infima gives it the raised
+   surface color, #242526, in dark mode), set off from the page by a subtle
+   1px rule instead of Infima's shadow. The rule is about as faint in both
+   modes: 1.17:1 on white and 1.25:1 on the dark page. With border-box
+   sizing it sits inside the bar, so the bar's height is unchanged. */
+:root {
+  --ifm-navbar-shadow: none;
+  --cpab-navbar-border: #ebedf0;
+}
+
 [data-theme="dark"] {
   --ifm-navbar-background-color: var(--ifm-background-color);
+  --cpab-navbar-border: #2c2d30;
+}
+
+.navbar {
+  border-bottom: 1px solid var(--cpab-navbar-border);
 }
 
 /* Announcement bar: no rule under it. The lemon fill already sets it apart

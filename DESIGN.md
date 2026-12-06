@@ -43,6 +43,7 @@ Light mode is the page on white; dark mode is the page on `#1b1b1d`. Outside the
 | Page background | `#ffffff` | `#1b1b1d` | Infima defaults |
 | Body text, logo, and favicon | `#1c1e21` | `#e3e3e3` | Infima defaults |
 | Links (ice cyan) | `#007a92` | `#00cff7` | `--ifm-color-primary` |
+| Navbar rule (1px, under the navbar) | `#ebedf0` | `#2c2d30` | `--cpab-navbar-border` |
 | Highlight (lemon) | `#fef925` | `#f1eb00` | `--cpab-highlight` |
 | Text on a highlight | `#1c1e21` | `#1c1e21` | `--cpab-highlight-text` |
 
@@ -136,6 +137,7 @@ Every pair below was measured with the WCAG 2 contrast formula. Keep these minim
 | Rule | Minimum | Current |
 |---|---|---|
 | Body text on the page | 4.5:1 | 16.7:1 light, 13.4:1 dark |
+| Navbar rule on the page (kept faint on purpose) | None | 1.17:1 light, 1.25:1 dark |
 | Links on the page | 4.5:1 light, 7:1 dark | 5.0:1 light, 9.2:1 dark |
 | Admonition titles on their own fill | 4.5:1 | 4.59 to 4.66:1 light, 6.5 to 7.1:1 dark |
 | Body text on admonition fills | 13:1 light, 11:1 dark | 15.5:1 or more light, 12.8:1 or more dark |
