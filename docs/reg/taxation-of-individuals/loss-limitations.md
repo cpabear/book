@@ -22,6 +22,23 @@ Capital gains and losses are first netted within each holding-period group, then
 
 > **Example:** Pat has a short-term gain of \$8,000, a short-term loss of \$3,000, a long-term gain of \$2,000, and a long-term loss of \$10,000. Net short-term is a \$5,000 gain, and net long-term is an \$8,000 loss. Offsetting them leaves a **\$3,000 net capital loss** (long-term in character).
 
+<MultipleChoice>
+
+In 2026, Jules, who files single, earns \$85,000 of wages and has the following capital gains and losses: a short-term gain of \$9,000, a short-term loss of \$12,000, a long-term gain of \$15,000, and a long-term loss of \$4,000. After netting, what is Jules's net capital gain or loss for 2026?
+
+- \$3,000 net short-term capital loss
+  > This stops after netting the short-term group. When one group ends with a net gain and the other with a net loss, the two are offset against each other.
+- [o] \$8,000 net long-term capital gain
+  > Net short-term is a \$3,000 loss and net long-term an \$11,000 gain. Offsetting them leaves an \$8,000 gain, long-term in character.
+- \$8,000 net short-term capital gain
+  > This gets the amount right but not the character. The net short-term loss reduces the net long-term gain, so what remains is long-term.
+- \$11,000 net long-term capital gain
+  > This leaves out the net short-term loss. The third step offsets it against the net long-term gain.
+
+Netting within each group first: short-term, \$9,000 - \$12,000 = a \$3,000 net loss; long-term, \$15,000 - \$4,000 = an \$11,000 net gain. Because one group ends with a gain and the other with a loss, they are offset, leaving an \$8,000 net long-term capital gain, taxed at the 0%, 15%, or 20% rates. The wages do not enter the netting at all.
+
+</MultipleChoice>
+
 ### Annual Deduction Limit and Carryforward {/* #annual-deduction-limit-and-carryforward */}
 
 An individual may deduct up to **\$3,000** of net capital loss against ordinary income each year (**\$1,500** for MFS). The limit is fixed by statute. Any excess carries forward **indefinitely** and keeps its short-term or long-term character; individuals cannot carry capital losses back. In a later year, the carryforward simply joins that year's netting.
@@ -68,6 +85,23 @@ flowchart TD
     E -->|Allowed| F["Deductible on<br/>Form 1040"]
 ```
 
+<MultipleChoice>
+
+Kai is a limited partner in Polar Partners and does not participate in its business, so the partnership is a passive activity for Kai. Before the 2026 loss, Kai's basis in the partnership interest is \$40,000, and Kai's amount at risk is \$25,000. For 2026, Polar allocates Kai an ordinary loss of \$60,000. Kai has \$10,000 of passive income from another activity and \$120,000 of wages, and the excess business loss limit does not apply. What amount of the loss is suspended under the passive activity rules for 2026?
+
+- [o] \$15,000
+  > Of the \$60,000 loss, \$40,000 clears basis and \$25,000 clears at risk. The passive rules allow \$10,000 of that \$25,000 against passive income and suspend the other \$15,000.
+- \$20,000
+  > This is the part of the loss that the basis hurdle stops (\$60,000 - \$40,000). Only the \$25,000 that clears both basis and at risk reaches the passive activity test.
+- \$30,000
+  > This skips the at-risk hurdle and applies the passive limit to the \$40,000 that clears basis. The at-risk rules stop \$15,000 of it first.
+- \$50,000
+  > This applies the passive limit to the whole loss. The basis and at-risk hurdles come first, and a loss they stop never reaches the passive test that year.
+
+The hurdles apply in order. Basis allows \$40,000 of the \$60,000 loss and suspends \$20,000. The amount at risk allows \$25,000 of that \$40,000 and suspends \$15,000. The passive activity rules then let the \$25,000 offset only passive income, so \$10,000 is deductible and \$15,000 is suspended as a passive loss; the wages cannot absorb it. Each suspended layer (\$20,000 + \$15,000 + \$15,000 = \$50,000) is tested again in a later year under the hurdle that stopped it.
+
+</MultipleChoice>
+
 ### Hurdle 1: Basis {/* #hurdle-1-basis */}
 
 An owner cannot deduct losses greater than his or her **tax basis** in the entity, and basis cannot go below zero.
@@ -80,6 +114,23 @@ An owner cannot deduct losses greater than his or her **tax basis** in the entit
 The difference in the second column is a favorite exam point. A partner's share of a bank loan to the partnership increases basis; an S corporation shareholder gets basis only from his or her own direct loans to the corporation, not from the corporation's borrowing, even if the shareholder guarantees it.
 
 > **Example:** Lee invested \$50,000 in an S corporation and has received no distributions. The corporation allocates a \$70,000 loss to Lee, who has made no loans to it. Lee may deduct only **\$50,000**. The other \$20,000 is suspended and carries forward indefinitely until Lee has new basis.
+
+<MultipleChoice>
+
+Eli owns a 25% interest in Panda Partners, a general partnership, and works full time in its business. Before the 2026 loss, Eli's basis from his contributions and earlier years' results is \$10,000, not counting partnership liabilities. Panda's only liabilities are a \$60,000 bank loan for which the partners are personally liable and a \$20,000 nonrecourse loan secured by equipment, and Eli's share of each is 25%. Eli's share of Panda's 2026 ordinary loss is \$50,000. What amount of Eli's loss is suspended under the basis limitation?
+
+- \$0
+  > This adds all \$80,000 of partnership liabilities to Eli's basis. A partner's basis includes only his share of the liabilities, here 25%.
+- [o] \$20,000
+  > Eli's basis is \$10,000 plus his 25% share of both loans, \$15,000 + \$5,000, or \$30,000, so \$20,000 of the \$50,000 loss is suspended.
+- \$25,000
+  > This counts only Eli's share of the recourse loan. Nonrecourse debt is left out of the amount at risk, the next hurdle, but a partner's share of it is part of basis.
+- \$40,000
+  > This counts no liabilities, which is the rule for an S corporation shareholder who has made no loans. A partner's basis includes his share of all partnership liabilities.
+
+A partner's basis includes his share of all partnership liabilities, recourse and nonrecourse: \$10,000 + 25% × \$60,000 + 25% × \$20,000 = \$30,000. Eli may deduct \$30,000 of the loss as far as the basis limit goes, and the other \$20,000 is suspended until he has new basis. The next hurdle then trims the \$30,000: his share of the nonrecourse loan is not at risk, so only \$25,000 clears the at-risk rules.
+
+</MultipleChoice>
 
 ### Hurdle 2: At Risk (§465) {/* #hurdle-2-at-risk-465 */}
 
@@ -201,6 +252,23 @@ The suspended losses are released when the taxpayer disposes of the entire inter
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Pia owned a limited partnership interest in Kodiak Partners, a passive activity for her, and had \$30,000 of suspended losses from it. She had no other passive activities. Pia died in 2026. At her death, her basis in the interest was \$50,000, and its fair market value, which becomes the basis of the heir who inherits it, was \$62,000. What amount of the suspended losses may be deducted on Pia's final return?
+
+- \$0
+  > This treats death like a gift, adding the suspended losses to the basis of the interest. At death, the losses are deductible to the extent they exceed the step-up in basis.
+- \$12,000
+  > This is the step-up in basis (\$62,000 - \$50,000), which is the part of the suspended losses that is lost. The deductible part is the excess of the losses over the step-up.
+- [o] \$18,000
+  > The \$30,000 of suspended losses exceeds the \$12,000 step-up in the interest's basis by \$18,000, which is deductible on the final return.
+- \$30,000
+  > This treats death like a fully taxable sale to an unrelated party. At death, the losses are deductible only to the extent they exceed the step-up in basis.
+
+At death, suspended passive losses are deductible on the decedent's final return only to the extent they exceed the step-up in the interest's basis. The step-up is \$62,000 - \$50,000 = \$12,000, so \$30,000 - \$12,000 = \$18,000 is deductible, against any income on the final return. The other \$12,000 is never deducted by anyone, because the heir's higher basis already gives the same benefit.
+
+</MultipleChoice>
+
 ### Hurdle 4: Excess Business Loss (§461(l)) {/* #hurdle-4-excess-business-loss-461l */}
 
 After the first three hurdles, a noncorporate taxpayer's **net business losses** for the year (business deductions minus business income and gains, combined across all businesses; wages do not count as business income) are deductible only up to an indexed threshold. The excess is disallowed for the year and carries forward as part of the taxpayer's **net operating loss**. The One Big Beautiful Bill Act (OBBBA, P.L. 119-21) made this limit permanent (it was already scheduled to run through 2028) and reset the threshold to a lower base starting in 2026. For 2026, the threshold is \$256,000 (\$512,000 MFJ); for 2027, it is \$264,000 (\$528,000 MFJ).
@@ -263,6 +331,23 @@ Income from an activity not engaged in for profit is included in gross income on
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Each of the following taxpayers has a net loss from an activity for 2026. Which taxpayer's activity is presumed to be engaged in for profit?
+
+- [o] Ana, who breeds and races horses and had a profit in 2 of the last 7 years
+  > For an activity of breeding, training, showing, or racing horses, a profit in 2 of the last 7 years is enough for the presumption.
+- Ben, who breeds show dogs and had a profit in 2 of the last 7 years
+  > The 2-of-7 test applies only to horses. Dog breeding is held to the general test, a profit in 3 of the last 5 years.
+- Cal, who sells photographs and had a profit in 2 of the last 5 years
+  > The general presumption requires a profit in 3 of the last 5 years. Cal can still try to prove a profit motive from all the facts, but he is not presumed to have one.
+- Dee, who restores furniture and keeps a written business plan but has had no profits
+  > A business plan is one of the factors that can show a profit motive, but the presumption depends on profitable years, and Dee has none.
+
+An activity is presumed to be engaged in for profit if it shows a profit in 3 of the last 5 years, or 2 of the last 7 for breeding, training, showing, or racing horses. Only Ana meets a test. The others may still prove a profit motive under the nine factors, but they have to make that case without the presumption, and the IRS may rebut even a presumption with contrary facts.
+
+</MultipleChoice>
+
 ---
 
 ## Wash Sales (§1091) {/* #wash-sales-1091 */}
@@ -299,6 +384,23 @@ Casey's \$3,000 loss (\$11,000 of basis less \$8,000 of proceeds) is a wash sale
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Each of the following taxpayers, none of them a dealer, sold an asset at a loss in late 2026. Which of them may deduct the loss on his or her 2026 return?
+
+- Ann, who sold Polar Co. stock after buying identical shares 20 days earlier
+  > The wash sale window runs 30 days before the sale as well as after it, so buying identical shares 20 days earlier disallows the loss.
+- Ben, who sold Polar Co. stock on December 28 and bought identical shares on January 5
+  > The window counts calendar days and ignores the year-end. The January purchase falls within 30 days, so the 2026 loss is disallowed.
+- Cal, who sold a Polar Co. bond and bought an identical bond 10 days later
+  > The rule covers stock or securities, and a bond is a security. Buying an identical bond within 30 days disallows the loss.
+- [o] Dee, who sold bitcoin and bought the same amount of bitcoin the next day
+  > The wash sale rule applies to stock or securities. Under current law it does not reach a digital asset such as bitcoin that is not a security.
+
+A loss on stock or securities is disallowed when the taxpayer acquires substantially identical stock or securities within 30 days before or after the sale, whatever the tax year of the purchase. Ann, Ben, and Cal all did so; their losses are added to the basis of the replacement shares or bond. No statute or guidance extends the rule to digital assets that are not securities, so Dee deducts the bitcoin loss even though she bought back right away.
+
+</MultipleChoice>
+
 ---
 
 ## Personal-Use Property {/* #personal-use-property */}
@@ -312,6 +414,23 @@ A loss on the sale of **personal-use property**, such as a personal residence, c
 | Business | Taxable (§1231 or ordinary) | Deductible (§1231 or ordinary) |
 
 > **Example:** Kim sells the car she drove to work and on vacations for \$9,000. It cost her \$30,000. The \$21,000 loss is nondeductible. If she had sold the car for more than \$30,000, the gain would be a taxable capital gain.
+
+<MultipleChoice>
+
+In 2026, Wes, who files single, sells three assets, each owned for more than one year: the car he drove to work and on vacations, which cost \$28,000, for \$10,000; a sailboat he used for weekend recreation, which cost \$12,000, for \$15,000; and Polar Co. stock he held as an investment, which cost \$9,000, for \$4,000. What is Wes's net capital gain or loss for 2026?
+
+- (\$20,000)
+  > This includes the \$18,000 loss on the car. A loss on personal-use property is never deductible, and driving to work does not make a car business property.
+- (\$5,000)
+  > This leaves out the gain on the sailboat, as if personal-use property produced neither gain nor loss. A gain on personal-use property is a taxable capital gain.
+- [o] (\$2,000)
+  > The \$3,000 gain on the sailboat is taxable and the \$5,000 loss on the stock is deductible, but the \$18,000 loss on the car is not.
+- \$3,000
+  > This also disallows the stock loss. Only losses on personal-use property are nondeductible; stock held as an investment produces a capital loss.
+
+The car and the sailboat are personal-use property: the \$3,000 gain on the sailboat is a taxable capital gain, but the \$18,000 loss on the car is never deductible. The stock is investment property, so its \$5,000 loss is a capital loss. Netting the two gives a \$2,000 net capital loss, which Wes deducts in full against his other income, because it is within the \$3,000 annual limit.
+
+</MultipleChoice>
 
 ---
 
@@ -327,6 +446,23 @@ An individual has a **net operating loss (NOL)** when business deductions exceed
 | Older NOLs | NOLs from tax years beginning before 2018 are not subject to the 80% limit and are used first |
 
 > **Example:** Morgan has a \$100,000 NOL carryforward from 2025. In 2026, Morgan's taxable income before the NOL deduction is \$80,000. The NOL deduction is limited to 80% × \$80,000 = **\$64,000**, and the remaining \$36,000 carries forward to 2027.
+
+<MultipleChoice>
+
+Lin has a \$90,000 net operating loss carryforward from her sole proprietorship's 2024 loss, none of which she has used. She closed the business in 2025 and now works as an employee. In 2026, her taxable income before any NOL deduction is \$70,000, and she has no QBI deduction. In 2022, before the loss, she had \$40,000 of taxable income. What is Lin's NOL deduction for 2026?
+
+- [o] \$56,000
+  > The deduction for an NOL that arose after 2017 is limited to 80% of taxable income before the NOL deduction: 80% × \$70,000.
+- \$70,000
+  > This deducts the NOL up to 100% of taxable income, the rule for NOLs from tax years beginning before 2018. Lin's 2024 NOL is subject to the 80% limit.
+- \$72,000
+  > This applies the 80% to the NOL instead of to taxable income. The limit is 80% of taxable income before the NOL deduction.
+- \$90,000
+  > This deducts the whole carryforward. The deduction cannot exceed 80% of taxable income, and the rest carries forward.
+
+An NOL that arose in 2024 cannot be carried back to 2022 (farming losses aside), so it carries forward indefinitely. In 2026 the deduction is limited to 80% × \$70,000 = \$56,000, which leaves Lin with \$14,000 of taxable income, and the other \$34,000 of the NOL carries forward to 2027.
+
+</MultipleChoice>
 
 ---
 

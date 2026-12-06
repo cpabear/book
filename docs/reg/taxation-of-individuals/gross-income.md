@@ -121,6 +121,33 @@ A **guaranteed payment** is a partnership's payment to a partner for services or
 
 Interest on bank accounts, certificates of deposit, corporate bonds, and U.S. Treasury obligations is taxable. Interest on **state and local (municipal) bonds** is excluded under §103, although interest on private activity bonds can be an AMT preference. Treasury interest runs the other way at the state level: it is taxable federally but exempt from state income tax.
 
+<MultipleChoice>
+
+In 2026, Omar receives the following interest:
+
+| Source | Amount |
+|---|---:|
+| Certificate of deposit at Kodiak Bank | \$1,500 |
+| U.S. Treasury notes | 2,000 |
+| General obligation bonds issued by his state | 3,000 |
+| Tax-exempt private activity bonds issued by a city | 800 |
+| Panda Industries corporate bonds | 1,000 |
+
+What amount of interest should Omar include in gross income on his 2026 federal return?
+
+- \$2,500
+  > This excludes the Treasury interest. Interest on U.S. Treasury obligations is exempt from state income tax, but it is taxable on the federal return.
+- [o] \$4,500
+  > The bank, Treasury, and corporate bond interest is taxable: \$1,500 + \$2,000 + \$1,000. Interest on state and local bonds, including the city's private activity bonds, is excluded under §103.
+- \$5,300
+  > This includes the private activity bond interest. That interest can be an AMT preference, but it is still excluded from gross income for the regular tax.
+- \$8,300
+  > This includes all of the interest. Interest on bonds issued by a state or a city is excluded from gross income under §103.
+
+Interest on bank deposits, corporate bonds, and U.S. Treasury obligations is taxable on the federal return: \$1,500 + \$2,000 + \$1,000 = \$4,500. Interest on state and local bonds is excluded under §103, and that includes the \$800 on the city's tax-exempt private activity bonds, although that interest may be added back for the AMT. The Treasury interest works the other way: it is exempt from state income tax but fully taxable on the federal return.
+
+</MultipleChoice>
+
 ### Dividends {/* #dividends */}
 
 **Qualified dividends** are taxed at the long-term capital gain rates of 0%, 15%, or 20%. To qualify, the dividend must come from a U.S. corporation (or a qualifying foreign corporation), and the shareholder must have held the stock for more than 60 days during the 121-day period that begins 60 days before the ex-dividend date. Other dividends are taxed at ordinary rates. Some payments called "dividends" are not dividends at all: the "dividends" a credit union, a cooperative bank, or a savings and loan association credits on a deposit or share account are interest, taxed at ordinary rates.
@@ -213,6 +240,32 @@ Provisional income is AGI before the benefits (\$20,000), plus tax-exempt intere
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+In 2026, Gail, who is 62 and retired, receives the following distributions. She has never made a nondeductible contribution to a traditional IRA.
+
+| Distribution | Amount |
+|---|---:|
+| Pension from Polar Co., of which \$3,000 is a return of her after-tax contributions | \$18,000 |
+| Withdrawal from a Roth IRA she opened in 2014 | 10,000 |
+| Withdrawal from a traditional IRA at Kodiak Bank, all of which she deposited in another traditional IRA 40 days later | 25,000 |
+| Withdrawal from another traditional IRA, which she kept | 6,000 |
+
+What amount of these distributions should Gail include in gross income for 2026?
+
+- [o] \$21,000
+  > Gail includes the pension less her after-tax contributions (\$15,000) and the traditional IRA withdrawal she kept (\$6,000).
+- \$24,000
+  > This taxes the whole pension. The part of a distribution that returns the taxpayer's after-tax contributions is a tax-free recovery of basis.
+- \$31,000
+  > This taxes the Roth IRA withdrawal. Gail is over 59½ and the account has been open more than 5 years, so it is a qualified distribution and entirely tax free.
+- \$46,000
+  > This taxes the withdrawal that Gail redeposited. Money rolled over to another IRA within 60 days is not taxable.
+
+Retirement distributions are ordinary income except for the part that returns after-tax contributions, so the pension adds \$18,000 - \$3,000 = \$15,000, and the traditional IRA withdrawal she kept adds all \$6,000. The Roth IRA withdrawal is a qualified distribution, because the account has been open at least 5 years and Gail is over 59½, so it is tax free. The \$25,000 she redeposited within 60 days is a rollover and is not taxed. Gross income from the distributions is \$15,000 + \$6,000 = \$21,000, and because Gail is over 59½, none of it bears the 10% additional tax.
+
+</MultipleChoice>
+
 ---
 
 ## Other Common Inclusions {/* #other-common-inclusions */}
@@ -247,6 +300,33 @@ In 2026, Kodiak Bank agrees to settle Rosa's \$200,000 business loan for \$120,0
   > This ignores the insolvency exclusion. A taxpayer whose liabilities exceed the fair market value of his or her assets excludes canceled debt to the extent of the insolvency.
 
 Canceled debt is gross income unless an exclusion applies. A discharge in a Title 11 bankruptcy case is excluded in full, but an insolvent taxpayer outside bankruptcy excludes the discharge only to the extent liabilities exceed the fair market value of assets immediately before it: \$500,000 - \$450,000 = \$50,000. Rosa excludes \$50,000 and includes \$80,000 - \$50,000 = \$30,000. She must also reduce tax attributes, such as an NOL or the basis of her property, by the \$50,000 excluded.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, Tara receives the following:
+
+| Item | Amount |
+|---|---:|
+| Compensatory damages for a broken arm suffered in a car accident | \$60,000 |
+| Punitive damages awarded in the same lawsuit | 25,000 |
+| Damages for emotional distress caused by a former employer's harassment, with no physical injury or sickness | 15,000 |
+| Unemployment compensation | 4,000 |
+| Alimony under a divorce decree executed in 2020 | 12,000 |
+
+What amount should Tara include in gross income for 2026?
+
+- \$19,000
+  > This excludes the punitive damages because the lawsuit was about a physical injury. Punitive damages are always taxable, even in a physical injury case.
+- \$29,000
+  > This excludes the emotional distress damages. Only damages for a personal physical injury or physical sickness are excluded, and Tara's distress did not come from one.
+- \$40,000
+  > This excludes the unemployment compensation. Unemployment compensation is fully taxable.
+- [o] \$44,000
+  > Tara includes the punitive damages (\$25,000), the emotional distress damages (\$15,000), and the unemployment compensation (\$4,000).
+
+Compensatory damages for a personal physical injury are excluded under §104(a)(2), so the \$60,000 for Tara's broken arm is not income. Punitive damages are taxable even in a physical injury case, damages for emotional distress not caused by a physical injury are taxable, and unemployment compensation is fully taxable. Alimony is income only under an instrument executed before 2019, so the payments under her 2020 decree are excluded. Gross income is \$25,000 + \$15,000 + \$4,000 = \$44,000.
 
 </MultipleChoice>
 
@@ -303,6 +383,23 @@ Gains from selling stocks, bonds, digital assets, and other investments are incl
 
 See [Determination of Basis](../property-transactions/determination-of-basis.md) and [Gains and Losses](../property-transactions/gains-and-losses.md) for the full basis rules and the netting of gains and losses.
 
+<MultipleChoice>
+
+On November 1, 2025, Theo's uncle gave him stock that the uncle had bought in 2018 for \$12,000. The stock was worth \$9,000 on the date of the gift, and no gift tax was paid. On May 20, 2026, Theo sold the stock for \$7,000. What is Theo's loss on the sale, and what is its holding period, respectively?
+
+- [o] \$2,000; short-term
+  > Because the stock was worth less than the donor's basis when given, Theo's basis for the loss is its \$9,000 value, and his holding period starts on the date of the gift.
+- \$2,000; long-term
+  > This uses the right basis but adds the uncle's holding period. When the lower fair market value is used for a loss, the holding period starts on the date of the gift.
+- \$5,000; long-term
+  > This uses the uncle's \$12,000 basis and holding period, the general rule for gifts. A sale at a loss uses the lower \$9,000 value at the date of the gift.
+- \$5,000; short-term
+  > This uses the uncle's \$12,000 basis. When property is worth less than the donor's basis at the time of the gift, a sale at a loss uses that lower value.
+
+A gift recipient generally takes the donor's basis and holding period. The exception applies here: the stock was worth \$9,000 at the date of the gift, less than the uncle's \$12,000 basis, and Theo sold it at a loss, so his basis for the loss is \$9,000 and his loss is \$9,000 - \$7,000 = \$2,000. Using the lower value also starts the holding period on November 1, 2025, so the loss is short-term. Had Theo sold for more than \$12,000, he would have used the uncle's basis and holding period and reported a long-term gain.
+
+</MultipleChoice>
+
 ---
 
 ## Major Exclusions {/* #major-exclusions */}
@@ -334,6 +431,23 @@ In 2026, Mia, a full-time degree candidate at Polar University, receives a schol
   > This taxes the whole life insurance installment. The death benefit is excluded under §101 even when paid over time; only the interest element is taxable.
 
 A scholarship is excluded under §117 only to the extent it pays tuition, required fees, and required books, supplies, and equipment for a degree candidate; the \$9,000 for room and board is income. Life insurance paid because of death is excluded, and when it is paid in installments, the \$100,000 payable at death is spread over the five payments: \$20,000 of each \$22,000 installment is excluded, and \$2,000 is taxable interest. Mia's gross income from these items is \$9,000 + \$2,000 = \$11,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2021, Bruno, an investor, paid Sid, an unrelated individual, \$30,000 for an existing \$200,000 policy on Sid's life. Sid had paid \$20,000 of premiums before the sale, and Bruno paid another \$12,000 of premiums after buying the policy. Sid died in 2026, and Bruno received the \$200,000 death benefit in a lump sum. What amount should Bruno include in gross income for 2026?
+
+- \$0
+  > This applies the general exclusion for life insurance paid at death. When a policy has been sold for value, the exclusion is limited to the buyer's cost and the premiums the buyer paid later.
+- \$138,000
+  > This also subtracts the \$20,000 of premiums Sid paid before the sale. Bruno's exclusion is limited to what Bruno himself paid, for the policy and in later premiums.
+- [o] \$158,000
+  > The policy was sold for value, so Bruno excludes only his \$30,000 cost and the \$12,000 of premiums he paid later, and the rest of the proceeds is income.
+- \$170,000
+  > This subtracts the price Bruno paid but not the \$12,000 of premiums he paid after buying the policy, which are also excluded.
+
+Life insurance proceeds paid at death are normally excluded under §101, but a policy sold for value loses most of that exclusion. The buyer excludes only the amount paid for the policy and the premiums paid after the purchase: \$30,000 + \$12,000 = \$42,000. Bruno includes \$200,000 - \$42,000 = \$158,000. The premiums Sid paid before the sale were Sid's costs, not Bruno's, so they play no part in the computation.
 
 </MultipleChoice>
 
@@ -384,9 +498,43 @@ Income is taxed to the person who **earns** it. In *Lucas v. Earl* (1930), the S
 
 > **Example:** Salmon Entertainment's lead performer directs that \$50,000 of her concert fees be paid directly to her brother. She still includes the \$50,000 in her own gross income.
 
+<MultipleChoice>
+
+Mona, a self-employed consultant, wants some of her income to be taxed to her son, age 30, who is in a lower tax bracket. Which of the following steps shifts income to her son for federal income tax purposes?
+
+- Directing a client to pay her son a \$10,000 fee that Mona earned
+  > Income from services is taxed to the person who earns it. Having the client pay her son does not change who earned the fee.
+- Directing her bank to pay her son the interest on her savings account
+  > Interest is taxed to the owner of the account that earns it. Directing it to someone else is an assignment of income, still taxed to Mona.
+- Giving her son the right to a dividend already declared on stock she keeps
+  > Mona keeps the stock, the tree that grew the dividend, and the dividend was declared while she owned it, so it is still her income.
+- [o] Giving her son shares of stock before any dividend on them is declared
+  > Once the son owns the shares, the dividends later declared on them are income from his own property, taxed to him.
+
+Income is taxed to the person who earns it, or to the owner of the property that produces it. Mona cannot shift income by directing that a fee she earned, interest on her own account, or a dividend on stock she keeps be paid to someone else: in each case the tree is still hers, so the fruit is taxed to her. Giving away the property itself is different. Once her son owns the shares, the dividends they later produce are his income, although a large gift may require Mona to file a gift tax return.
+
+</MultipleChoice>
+
 ### Community Property {/* #community-property */}
 
 In the community property states (Arizona, California, Idaho, Louisiana, Nevada, New Mexico, Texas, Washington, and Wisconsin), income earned during the marriage generally belongs half to each spouse. Spouses who file separately each report half of the community income.
+
+<MultipleChoice>
+
+Ray and Dina are married and live all year in Texas, a community property state. For 2026, Ray earns a salary of \$90,000 and Dina a salary of \$30,000, and they have no other income. They file separate returns. What amount of salary should Dina report on her 2026 return?
+
+- \$15,000
+  > This splits only Dina's own salary. Ray's salary is community income too, so half of it is hers.
+- \$30,000
+  > This reports only the salary Dina earned, as a spouse in a state without community property would. In a community property state, each spouse reports half of the community income.
+- \$45,000
+  > This reports half of Ray's salary but leaves out Dina's half of her own salary.
+- [o] \$60,000
+  > Salaries earned during the marriage are community income, so Dina reports half of the couple's \$120,000.
+
+In a community property state, income earned during the marriage generally belongs half to each spouse, and spouses who file separately each report half of it. The couple's salaries total \$90,000 + \$30,000 = \$120,000, so Dina reports \$60,000 and Ray reports \$60,000, whoever actually earned the pay.
+
+</MultipleChoice>
 
 ### The Tax Benefit Rule {/* #the-tax-benefit-rule */}
 
@@ -413,6 +561,23 @@ In 2027, Mark, who files single, receives a \$1,200 refund of state income tax w
   > This includes the whole refund. Without the refunded tax, Mark would still have had a \$16,100 standard deduction, so only \$900 of the deduction reduced his tax.
 
 Under the tax benefit rule, a recovery is income only to the extent the earlier deduction reduced tax. Had Mark not deducted the \$1,200 that was later refunded, his itemized deductions would have been \$15,800, and he would have taken the \$16,100 standard deduction instead. The deduction therefore saved tax on only \$17,000 - \$16,100 = \$900, and the taxable portion is the lesser of the refund or that excess: \$900. The SALT cap does not matter here, because his \$9,000 of taxes was far below it.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2027, Nora, who files single, receives a \$5,000 refund of 2026 state income tax. For 2026, she paid \$43,000 of state and local taxes, but her deduction was limited to the \$40,400 SALT cap, which did not phase down at her income. Her 2026 itemized deductions totaled \$62,000, and her standard deduction would have been \$16,100. What amount of the refund must Nora include in gross income for 2027?
+
+- \$0
+  > This treats the whole refund as a return of tax that Nora never deducted. Only the first \$2,600 of it reverses tax paid above the cap.
+- [o] \$2,400
+  > The first \$2,600 of the refund reverses tax above the cap, which was never deducted. The other \$2,400 reverses a deduction that reduced her tax.
+- \$2,600
+  > This is the part of the refund that reverses tax paid above the cap. That tax was never deducted, so this is the part that is not income.
+- \$5,000
+  > This ignores the SALT cap. Nora deducted only \$40,400 of her \$43,000 of taxes, so part of the refund merely returns tax that was never deducted.
+
+Under the tax benefit rule, a recovery is income only to the extent the earlier deduction reduced tax. Nora paid \$43,000 of state and local taxes but deducted only \$40,400, so \$2,600 of the taxes was never deducted, and the first \$2,600 of the refund simply reverses it. Had she paid \$5,000 less, her taxes would have been \$38,000, below the cap, and her deduction would have been \$2,400 smaller. Her itemized deductions exceeded the standard deduction by far more than that (\$62,000 - \$16,100 = \$45,900), so the lesser-of test does not reduce the taxable amount further: \$2,400 is income in 2027.
 
 </MultipleChoice>
 
@@ -450,6 +615,23 @@ Owners of S corporations, partnerships, and LLCs taxed as partnerships report th
 > **Example:** Grizzly Partners earns \$300,000 of ordinary business income and \$40,000 of long-term capital gain. A 25% partner reports \$75,000 of ordinary income and \$10,000 of long-term capital gain, regardless of distributions.
 
 See [Pass-Through Entity Reporting](./pass-through-entity-reporting.md) for how Schedule K-1 items flow to Form 1040.
+
+<MultipleChoice>
+
+Ada has a 30% interest in the profits, losses, and capital of Kodiak Partners. For 2026, the partnership earns \$200,000 of ordinary business income, \$20,000 of long-term capital gain, and \$10,000 of interest on municipal bonds. It distributes \$40,000 of cash to Ada during the year. What amounts of ordinary income and long-term capital gain from Kodiak should Ada report for 2026, respectively?
+
+- [o] \$60,000; \$6,000
+  > Ada reports 30% of each item with its own character: \$60,000 of ordinary income and \$6,000 of long-term capital gain.
+- \$63,000; \$6,000
+  > This adds Ada's \$3,000 share of the municipal bond interest to ordinary income. Tax-exempt interest keeps its character when it passes through, so it is not taxed.
+- \$66,000; \$0
+  > This folds the capital gain into ordinary income. Each item keeps its character on the owner's return, so Ada's share of the gain is long-term capital gain.
+- \$100,000; \$6,000
+  > This adds the \$40,000 distribution to Ada's share of ordinary income. A partner is taxed on her share of the partnership's income whether or not cash is distributed, and the distribution itself is not income.
+
+An owner of a partnership reports her share of the entity's income whether or not any cash is distributed, and each item keeps its character. Ada's 30% share is \$60,000 of ordinary business income and \$6,000 of long-term capital gain. Her \$3,000 share of the municipal bond interest is still tax-exempt, and the \$40,000 distribution is not income at all; it reduces her basis in the partnership.
+
+</MultipleChoice>
 
 ---
 
