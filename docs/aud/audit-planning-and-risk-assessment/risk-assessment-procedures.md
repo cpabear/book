@@ -18,6 +18,23 @@ The modern audit is **risk-based**. Instead of testing everything equally, the a
 
 The engagement team also **discusses** how the entity's financial statements could be materially misstated, including through fraud. Risk assessment procedures tell the auditor where to look. They do not, on their own, provide sufficient appropriate evidence for the opinion.
 
+<MultipleChoice>
+
+While planning the audit of Sloth Security, the auditor performs several procedures. Which of the following is a risk assessment procedure rather than a further audit procedure?
+
+- [o] Charting daily sales for the year to spot unusual spikes
+  > This is an analytical procedure on high-level data. Run over the whole year, it points the auditor to transactions with a higher risk of misstatement, which is what risk assessment procedures are for.
+- Confirming year-end receivable balances with customers
+  > External confirmation is a substantive procedure performed in response to assessed risks. It is not one of the risk assessment procedures.
+- Recalculating depreciation for a sample of fixed assets
+  > Recalculation is a substantive test of details, a further audit procedure that responds to an assessed risk rather than identifying one.
+- Reperforming a sample of the monthly bank reconciliations
+  > Reperformance is a further audit procedure. Here it tests whether the reconciliation control operated effectively, which the auditor does when it plans to rely on the control.
+
+Risk assessment procedures consist of inquiries of management and others, analytical procedures (increasingly, audit data analytics), and observation and inspection, together with the engagement team's discussion of how the statements could be misstated. They tell the auditor where to look but do not, on their own, provide sufficient appropriate evidence for the opinion. Confirmation, recalculation, and reperformance are further audit procedures: tests of details and tests of controls designed in response to the assessed risks.
+
+</MultipleChoice>
+
 ---
 
 ## The Audit Risk Model {/* #the-audit-risk-model */}
@@ -67,6 +84,40 @@ Inherent risk is assessed on a **spectrum**, from lower to higher, by considerin
 
 **Example:** Cub Entertainment produces feature films and must estimate the ultimate revenue from each film to amortize its capitalized costs. The estimate is highly subjective and uncertain, and management's bonuses depend on reported earnings. Three inherent risk factors point the same way, so inherent risk for the film cost asset is near the upper end of the spectrum.
 
+<MultipleChoice>
+
+During Year 2, Panda Industries acquired a competitor, adopted a newly effective accounting standard, and moved its general ledger to a new cloud-based system. The transactions affected are routine, carry fixed prices, and need little judgment to measure. In assessing inherent risk, which inherent risk factor do these facts most directly raise?
+
+- Complexity
+  > Complexity arises when information is hard to prepare or calculate, such as derivatives or contracts with multiple elements. These transactions are routine and carry fixed prices.
+- Subjectivity
+  > Subjectivity arises when measurement calls for judgment, as with fair value estimates. These amounts need little judgment.
+- [o] Change
+  > An acquisition, a new accounting standard, and a new system are all events that alter the business or its reporting, which is what the change factor captures.
+- Uncertainty
+  > Uncertainty applies to amounts that cannot be measured precisely, such as litigation outcomes. Fixed prices can be measured precisely.
+
+SAS 145's inherent risk factors are complexity, subjectivity, change, uncertainty, and susceptibility to misstatement due to management bias or other fraud risk factors. Acquisitions, new accounting standards, new systems, and new regulations are typical sources of change: new processes, and often new people, handle the reporting for the first time. The stem rules out the other factors by describing routine, fixed-price transactions that need little judgment.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In the last week of Year 2, Grizzly Inc. signed a single sales contract worth several times materiality. The auditor identifies a risk that the contract's revenue is recorded in the wrong period. Because the contract's terms are standard, the auditor judges a misstatement fairly unlikely, but one would be very large if it occurred. Where on the spectrum of inherent risk may the auditor assess this risk?
+
+- Near the lower end, given the low likelihood
+  > This looks at likelihood alone. Inherent risk is assessed by considering likelihood and magnitude together.
+- [o] Near the upper end, given the possible size
+  > Likelihood and magnitude are considered together, and both do not have to be high. A misstatement that is fairly unlikely but would be very large can be assessed near the top of the spectrum.
+- Near the upper end only if the likelihood is high
+  > Both do not have to be high. A fairly unlikely misstatement can still sit near the top when its potential magnitude is very large.
+- Only after control risk for revenue is assessed
+  > Inherent risk is assessed before considering any related controls, and SAS 145 requires control risk to be assessed separately.
+
+SAS 145 has the auditor assess inherent risk on a spectrum, from lower to higher, by considering the likelihood of a misstatement and its potential magnitude together. A risk that is both quite likely and potentially large sits near the top, but so can one that is fairly unlikely and would be very large if it occurred, as with a single contract worth several times materiality. Inherent risk is assessed before considering controls; control risk is a separate assessment.
+
+</MultipleChoice>
+
 ---
 
 ## Control Risk {/* #control-risk */}
@@ -74,6 +125,23 @@ Inherent risk is assessed on a **spectrum**, from lower to higher, by considerin
 **Control risk** is the risk that a material misstatement will **not be prevented, or detected and corrected, on a timely basis** by the entity's internal control. SAS 145 requires the auditor to assess control risk **separately** from inherent risk. Control risk can be assessed below the maximum only if the auditor plans to **test** the operating effectiveness of the related controls. If the auditor does not plan to test them, control risk is at the **maximum**, and the risk of material misstatement equals inherent risk. Even effective controls cannot reduce control risk to zero, because all controls have inherent limitations.
 
 **Example:** Sloth Security separates its cash disbursement duties: one person prepares payments, another approves them, and a third reconciles the bank account. The auditor tests these controls, finds them operating effectively, and assesses control risk for the disbursement assertions as low.
+
+<MultipleChoice>
+
+The auditor of Sloth Security performs a walkthrough of the payroll process and concludes that the payroll controls are suitably designed and implemented. Because a substantive approach will be more efficient, the auditor does not plan to test their operating effectiveness. Inherent risk for payroll is assessed as moderate. How should the auditor assess control risk for the payroll assertions?
+
+- [o] At the maximum, so the RMM equals inherent risk
+  > Control risk can be assessed below the maximum only if the auditor tests the controls' operating effectiveness. With no testing, control risk is at the maximum, and the risk of material misstatement equals inherent risk.
+- Low, because the walkthrough showed sound design
+  > A walkthrough supports design and implementation, not operating effectiveness throughout the period. Without tests of operating effectiveness, control risk cannot be assessed below the maximum.
+- At zero, since effective controls prevent all errors
+  > Even controls that are tested and found effective cannot reduce control risk to zero, because all controls have inherent limitations.
+- Jointly with inherent risk, in one combined assessment
+  > SAS 145 requires the auditor to assess control risk separately from inherent risk.
+
+Control risk is the risk that a material misstatement will not be prevented, or detected and corrected, on a timely basis by internal control. SAS 145 requires it to be assessed separately from inherent risk, and it can be assessed below the maximum only if the auditor plans to test the operating effectiveness of the related controls. Evaluating design and implementation in a walkthrough is not such a test. Control risk is therefore at the maximum, and the risk of material misstatement for the payroll assertions equals the moderate inherent risk.
+
+</MultipleChoice>
 
 ---
 
@@ -105,6 +173,23 @@ Financial statement level risks are pervasive: they relate to the statements as 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+In planning the audit of Panda Industries, the auditor concludes that Panda's control environment is weak: senior management shows little interest in internal control, and the board does not oversee financial reporting. Panda has six warehouses, and the auditor had planned to visit the two largest. Which response to the weak control environment is most appropriate?
+
+- Perform more of the substantive procedures at an interim date
+  > A weak control environment gives little confidence in the controls that would have to cover the period from an interim date to year-end, so more of the work belongs at year-end.
+- Rely on process-level controls to reduce substantive testing
+  > A weak control environment undermines the controls within each process, so the auditor obtains more evidence from substantive procedures, not less.
+- Limit the work to the two largest warehouses as planned
+  > A weak control environment is a reason to extend the procedures to more locations, not to keep the planned coverage.
+- [o] Do more work at year-end and extend it to more warehouses
+  > When the control environment is weak, the auditor typically performs more procedures at year-end rather than at an interim date and extends the work to more locations.
+
+A weak control environment is a financial statement level risk, because it undermines confidence in all of the entity's controls. The auditor's overall response typically includes performing more procedures at year-end rather than at an interim date, obtaining more evidence from substantive procedures, extending the work to more locations, emphasizing professional skepticism, assigning more experienced staff, and increasing supervision.
+
+</MultipleChoice>
+
 ---
 
 ## Significant Risks {/* #significant-risks */}
@@ -131,6 +216,23 @@ The auditor of Panda Industries, a nonissuer, identifies a significant risk in t
   > For a significant risk, the auditor evaluates both the design and the implementation of the related controls.
 
 A significant risk carries extra requirements: the auditor evaluates the design and implementation of the related controls, performs substantive procedures that respond specifically to the risk, and, when the response is substantive procedures only, includes tests of details. Controls over a significant risk must be tested in the current period only if the auditor relies on them. In an issuer audit, AS 2301 requires tests of details for every significant risk, even when the auditor also tests controls.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+The auditor of Bear Co., a nonissuer, has identified the following four risks of material misstatement. Which of them must the auditor treat as a significant risk, wherever its inherent risk falls on the spectrum?
+
+- The valuation of a large but routine accounts payable balance
+  > Size alone does not make a risk significant. A routine payable balance whose inherent risk is not close to the upper end of the spectrum is not a significant risk.
+- Payroll accuracy, where an outside service processes payroll
+  > Routine, high-volume processing is not a significant risk unless its assessed inherent risk is close to the upper end of the spectrum.
+- [o] The risk that management will override controls
+  > The risk of management override is a fraud risk, present in every entity, and fraud risks must always be treated as significant risks.
+- Depreciation of standard equipment on the straight-line method
+  > A simple, consistent calculation involves little complexity or subjectivity, and no standard requires it to be treated as significant.
+
+A significant risk is an identified risk of material misstatement whose assessed inherent risk is close to the upper end of the spectrum, or one that another standard says must be treated as significant. Fraud risks, including the risk of management override of controls, are always significant, as are significant related party transactions outside the normal course of business. Significant risks carry extra requirements, such as evaluating the design and implementation of the related controls and performing substantive procedures that respond specifically to each one.
 
 </MultipleChoice>
 

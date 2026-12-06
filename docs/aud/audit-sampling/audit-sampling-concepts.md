@@ -16,6 +16,23 @@ Not every selection of fewer than all items is sampling. When the auditor tests 
 
 Technology has made this distinction more practical. With audit data analytics, the auditor can run a query over all 40,000 of Bear Co.'s journal entries and flag the 120 that were posted after hours by senior management. Testing those 120 entries is a test of specific items, not sampling, and the analytic itself examined 100% of the population. Sampling remains useful when each item must be examined by hand, for example when the evidence is a signed approval on a paper invoice or a customer's confirmation reply.
 
+<MultipleChoice>
+
+The auditor of Bear Co. performs four procedures on Bear's Year 2 records. Which of them is audit sampling?
+
+- Testing every journal entry that was posted on a weekend
+  > Testing every item with a chosen characteristic is selecting specific items. The results describe those entries only and are not projected to the rest.
+- [o] Testing 60 invoices chosen at random from 8,000
+  > The procedure is applied to less than 100% of the population, in a way expected to be representative, so the results can support a conclusion about all 8,000 invoices.
+- Examining all 25 receivable balances over \$100,000 each
+  > Testing every item above a threshold is selecting specific items. Its results are not projected to the smaller balances.
+- Running a query over all 40,000 of Bear's journal entries
+  > An analytic run over the entire population examines 100% of the items, so there is no sampling risk and nothing to project.
+
+Audit sampling applies a procedure to less than 100% of a population so that the items selected are expected to be representative, and uses the results to reach a conclusion about the whole population. Selecting specific items, such as every item over a threshold or every entry with an unusual feature, is not sampling, because the results are not projected to the items not tested. A procedure applied to every item, such as a data analytic over all the entries, is not sampling either.
+
+</MultipleChoice>
+
 ---
 
 ## Matching the Method to the Procedure {/* #matching-the-method-to-the-procedure */}
@@ -28,6 +45,23 @@ The 2027 blueprint frames the choice in two pairs: the sampling method (attribut
 | **Test of details** | **Variables sampling** (classical variables sampling or probability-proportional-to-size sampling) | The dollar amount of misstatement | Is the account balance or class of transactions materially misstated? |
 
 Attribute sampling counts how often something happens. Each purchase order either carries the required approval or it does not. Variables sampling measures how much: each receivable is overstated by some number of dollars, or it is not misstated at all. A single sample can serve both purposes (a **dual-purpose test**), such as examining an invoice for approval and for the correct amount, but the auditor evaluates the deviation rate and the dollar misstatements separately.
+
+<MultipleChoice>
+
+The auditor of Grizzly Industries selects a sample of 80 sales invoices and examines each one for two things: evidence that the credit manager approved the sale, and whether the invoice was priced correctly. The sample turns up 3 invoices without approval and \$2,400 of pricing errors. How should the auditor evaluate the results?
+
+- [o] Evaluate the deviation rate and the misstatements separately
+  > In a dual-purpose test, the missing approvals are evaluated as a deviation rate for the control, and the pricing errors as dollar misstatements in the balance.
+- Combine the deviations and misstatements into one error rate
+  > A missing approval is a yes/no control deviation, and a pricing error is a dollar amount. They answer different questions and cannot be added into one rate.
+- Evaluate only the dollar misstatements, since dollars matter most
+  > The approval control was also tested, so its deviation rate must be evaluated to decide whether the control can be relied on.
+- Evaluate only the deviations, since the test began as a control test
+  > The pricing errors are evidence about the dollar amount of misstatement and must be projected and evaluated as well.
+
+Attribute sampling measures how often a control fails; variables sampling measures how many dollars of misstatement an account contains. A single sample can serve both purposes, as here, but the auditor evaluates the two results separately: the 3 missing approvals as a deviation rate compared with the tolerable deviation rate, and the \$2,400 of pricing errors as misstatements projected to the population and compared with tolerable misstatement.
+
+</MultipleChoice>
 
 ---
 
@@ -72,6 +106,23 @@ Either attribute or variables sampling can be statistical or nonstatistical. Bot
 
 The difference lies in how sampling risk is handled, not in the quality of the evidence. A nonstatistical sample should usually be about as large as a well-designed statistical sample for the same objective. Professional judgment runs through both approaches: the auditor still defines the population, sets the acceptable risk and tolerable error, and decides what the results mean.
 
+<MultipleChoice>
+
+The auditor of Kodiak Partners plans a test of details of accounts receivable. A well-designed statistical sample for the test would contain about 90 items, but the auditor prefers nonstatistical sampling for this engagement. Which sample size is most appropriate for the nonstatistical sample?
+
+- About 30 items, since nonstatistical sampling need not measure risk
+  > Nonstatistical sampling does not quantify sampling risk, but it still has to hold that risk to an acceptable level. A much smaller sample would leave more risk than the auditor planned to accept.
+- About 60 items, since judgment replaces probability theory
+  > Using judgment to evaluate the results does not make a smaller sample adequate. The same objective calls for about the same amount of evidence.
+- [o] About 90 items, about as large as the statistical sample
+  > A nonstatistical sample should usually be about as large as a well-designed statistical sample for the same objective.
+- About 180 items, twice as large to offset the unmeasured risk
+  > Nonstatistical sampling does not call for doubling the sample. A size close to that of a well-designed statistical sample is generally appropriate.
+
+Statistical and nonstatistical sampling differ in how sampling risk is handled, not in the quality of the evidence. Statistical sampling uses random-based selection and probability theory to measure sampling risk; nonstatistical sampling relies on the auditor's judgment to evaluate it. Both are acceptable, and a nonstatistical sample should usually be about as large as a well-designed statistical sample for the same objective, here about 90 items.
+
+</MultipleChoice>
+
 ### Selection Methods {/* #selection-methods */}
 
 | Method | How it works | Use |
@@ -81,6 +132,23 @@ The difference lies in how sampling risk is handled, not in the quality of the e
 | **Monetary unit selection** | Every *n*th dollar, so larger items are more likely to be chosen | Probability-proportional-to-size sampling (see the substantive tests chapter) |
 | **Haphazard selection** | The auditor picks items without a structured technique but avoids conscious bias | Nonstatistical only |
 | **Block selection** | A contiguous group, such as all December disbursements | Rarely appropriate on its own, because one block seldom represents a full year |
+
+<MultipleChoice>
+
+Sloth Security receives and deposits cash every day of the week. To test the daily review of cash receipts for Year 1, the auditor plans to select every 7th day of the year after a random start between 1 and 7. Sloth's largest and most error-prone receipts arrive on Mondays. What is the main weakness of this selection plan?
+
+- Systematic selection can be used only in nonstatistical sampling
+  > Systematic selection with a random start can be used in statistical sampling. The method is not the problem; the interval is.
+- [o] Every day selected falls on the same day of the week
+  > An interval of 7 lines up with the weekly pattern, so the sample is all Mondays or contains no Mondays at all. Either way it does not represent the year.
+- The random start turns the method into haphazard selection
+  > A random start is what makes systematic selection random-based. Haphazard selection uses no structured technique at all.
+- Days with larger receipts are more likely to be chosen
+  > That describes monetary unit selection, which favors larger items. Systematic selection by day gives each day the same chance.
+
+Systematic selection picks every nth item after a random start, and with a random start it can be used in statistical sampling. Its weakness is a pattern in the population that lines up with the interval. Here the interval of 7 matches the weekly cycle, so all of the roughly 52 days selected fall on one weekday: if the start is a Monday, the sample holds only the busiest days, and otherwise it never tests a Monday. The auditor should choose an interval that does not match the weekly cycle or use random selection.
+
+</MultipleChoice>
 
 ---
 
@@ -150,6 +218,23 @@ $$
 $$
 
 If the auditor will accept only a 5% risk of incorrect acceptance when testing Bear Co.'s accounts receivable, the auditor is working at a 95% confidence level. Moving to 90% confidence (10% risk) allows a smaller sample, and moving to 99% confidence requires a larger one.
+
+<MultipleChoice>
+
+In testing Bear Co.'s accounts receivable, the auditor will accept a 10% risk of incorrect acceptance and a 25% risk of incorrect rejection. What confidence level is the auditor working at?
+
+- 10%
+  > This is the risk of incorrect acceptance itself. The confidence level is its complement.
+- 65%
+  > This subtracts both risks from 100%. The confidence level is the complement of the effectiveness risk alone.
+- 75%
+  > This uses the risk of incorrect rejection, an efficiency risk. The confidence level is set by the risk of incorrect acceptance.
+- [o] 90%
+  > The confidence level is 100% minus the 10% risk of incorrect acceptance, the effectiveness risk in a test of details.
+
+The confidence level, or reliability level, is the complement of the effectiveness risk the auditor will accept: the risk of incorrect acceptance in a test of details, or the risk of assessing control risk too low in a test of controls. Here 100% - 10% = 90%. The risk of incorrect rejection threatens only the audit's efficiency and does not set the confidence level.
+
+</MultipleChoice>
 
 ---
 

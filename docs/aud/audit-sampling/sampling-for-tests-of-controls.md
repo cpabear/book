@@ -24,6 +24,23 @@ The process follows a predictable sequence:
 
 Sampling is not the right tool for every control. An automated control (such as a system edit that rejects a sale over the customer's credit limit) performs the same way every time, so the auditor usually tests one or a few instances and relies on effective IT general controls for the rest. A control that leaves no documentary trail, such as segregation of duties, is tested by observation and inquiry rather than by sampling documents.
 
+<MultipleChoice>
+
+The auditor of Grizzly Industries plans to rely on four controls over sales. The auditor has tested Grizzly's IT general controls and found them effective. For which control would the auditor most likely test one or a few instances rather than an attribute sample?
+
+- A supervisor's approval of each credit memo over \$500
+  > A manual approval depends on the person performing it each time, so the auditor needs a sample to estimate how often it was skipped.
+- A clerk's match of each invoice to its shipping document
+  > A manual comparison can be performed carefully on one day and skipped on another, so it calls for an attribute sample.
+- The controller's monthly review of sales by region
+  > A manual review performed each month is tested with a sample of months, because its performance can vary from one month to the next.
+- [o] A system edit rejecting sales over a credit limit
+  > An automated control performs the same way every time, so with effective IT general controls the auditor usually tests one or a few instances rather than a sample.
+
+Attribute sampling suits manual controls that leave evidence of performance and may be performed inconsistently. An automated control, such as a system edit that rejects a sale over the customer's credit limit, performs the same way each time it runs. When the IT general controls that protect it, such as controls over program changes, are effective, the auditor usually tests one or a few instances and relies on those IT general controls for the rest of the period.
+
+</MultipleChoice>
+
 ---
 
 ## Defining the Population and Sampling Unit {/* #defining-the-population-and-sampling-unit */}
@@ -57,6 +74,23 @@ The sample must come from items subject to the control. A properly voided docume
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+The auditor of Polar Inc. plans to rely on the approval of purchase orders for all of Year 2. During interim fieldwork in October, the auditor tests a random sample of 60 purchase orders drawn from those issued January through September and finds no deviations. What must the auditor do to support reliance on the control for the full year?
+
+- [o] Obtain evidence about the control for October to December
+  > The sample says nothing about the last three months. The auditor extends testing to those months or performs other procedures to cover them.
+- Rely on the control for the full year without further testing
+  > Nine months of results do not cover the period of reliance. The population must include every item subject to the control while the auditor relies on it.
+- Project the January to September results to the whole year
+  > A sample represents only the population it was drawn from. October to December purchase orders had no chance of selection, so the results cannot be projected to them.
+- Treat the October to December purchase orders as deviations
+  > A selected document that cannot be found is treated as a deviation, but these orders are not missing. They simply were not part of the population tested.
+
+The population for a test of controls must include every item subject to the control during the period the auditor intends to rely on it. A sample drawn from January through September supports a conclusion about those nine months only. To rely on the control for the full year, the auditor either extends testing to October through December or performs other procedures that cover those months.
+
+</MultipleChoice>
+
 ---
 
 ## Determining the Sample Size {/* #determining-the-sample-size */}
@@ -64,6 +98,23 @@ The sample must come from items subject to the control. A properly voided docume
 ### Tolerable Deviation Rate {/* #tolerable-deviation-rate */}
 
 The **tolerable deviation rate** is the highest rate of deviation the auditor can accept and still rely on the control at the planned level. The auditor sets it before selecting the sample, based on how much reliance the auditor plans to place on the control. The more the auditor wants to rely on a control (and the more substantive testing that reliance will replace), the lower the tolerable rate and the larger the sample. If the auditor plans no reliance at all, the control is not tested.
+
+<MultipleChoice>
+
+The auditor of Bear Co. plans to test two controls. It plans to rely heavily on the three-way match performed before payment (Control 1), so that it can greatly reduce its substantive tests of accounts payable. It plans to rely only moderately on the review of monthly sales reports (Control 2). Compared with Control 2, what tolerable deviation rate and sample size should the auditor plan for Control 1, respectively?
+
+- Higher; larger
+  > Heavier reliance calls for a lower tolerable rate, not a higher one. A higher tolerable rate would also mean a smaller sample, not a larger one.
+- Higher; smaller
+  > This reverses the link between reliance and the tolerable rate. The more the auditor relies on a control, the less deviation it can tolerate.
+- [o] Lower; larger
+  > Heavier reliance means a lower tolerable deviation rate, and a lower tolerable rate requires a larger sample.
+- Lower; smaller
+  > The tolerable rate is right, but a lower tolerable rate requires a larger sample, because the auditor must show that the true rate is below a tighter limit.
+
+The tolerable deviation rate is the highest rate of deviation the auditor can accept and still rely on the control at the planned level. The more the auditor relies on a control, and the more substantive testing that reliance replaces, the lower the tolerable rate, and the tolerable rate moves opposite to sample size. Control 1 therefore gets a lower tolerable rate and a larger sample than Control 2. A control the auditor does not plan to rely on at all is not tested.
+
+</MultipleChoice>
 
 ### Factors That Drive Sample Size {/* #factors-that-drive-sample-size */}
 
@@ -156,6 +207,23 @@ The sample deviation rate is 2 ÷ 80 = 2.5%. Adding the allowance for sampling r
 
 Numbers are not the whole story. Even when the upper deviation rate is acceptable, the auditor asks whether the deviations were intentional, whether they cluster in one period or with one employee, and whether they suggest management override or fraud. A single deviation that points to fraud calls for investigation far beyond what the deviation rate would suggest.
 
+<MultipleChoice>
+
+The auditor of Panda Industries tests the approval of vendor payments with a sample of 100 payments, at 95% confidence and a 6% tolerable deviation rate. It finds one deviation: the purchasing manager signed the approver's name on a payment to a vendor whose address is the manager's home. The upper deviation rate for the sample is 4.7%. What should the auditor do?
+
+- Rely on the control, since 4.7% is below the 6% tolerable rate
+  > The rates alone would support reliance, but the auditor also considers the nature of each deviation. A forged approval on a payment to the manager's own address suggests fraud.
+- [o] Investigate the deviation as possible fraud
+  > A deviation that points to fraud calls for investigation far beyond what the deviation rate suggests, including its effect on the auditor's risk assessment and other procedures.
+- Replace the payment with another one and retest the control
+  > Replacement is for items that were never subject to the control, such as properly voided documents. This payment was made without a valid approval.
+- Ignore the deviation, since one in 100 is an isolated error
+  > A single deviation matters when it suggests intentional override or fraud. Its nature, not its frequency, drives the response.
+
+Numbers are not the whole story. Even when the upper deviation rate is below the tolerable rate, the auditor considers whether deviations were intentional, whether they cluster in one period or with one employee, and whether they suggest management override or fraud. A forged approval on a payment to an address linked to the manager is an indicator of fraud, so the auditor investigates it and considers its effect on the assessed risks and the rest of the audit, whatever the deviation rate says.
+
+</MultipleChoice>
+
 ---
 
 ## When the Control Fails {/* #when-the-control-fails */}
@@ -174,6 +242,23 @@ For example, the auditor of Panda Industries sets a 5% tolerable rate for the mo
 An auditor whose initial sample fails may test more items, but the original and additional items must be evaluated together as one sample. The auditor cannot discard the original deviations or keep adding items until the results look acceptable.
 
 :::
+
+<MultipleChoice>
+
+The auditor of Grizzly Industries tested the review of vendor invoices before payment and found an upper deviation rate of 9.1%, well above the 5% tolerable rate. The auditor has decided to assess control risk higher for the related assertions and to expand its substantive procedures for accounts payable. What else should the auditor do with the deviations found?
+
+- Propose an adjusting entry for the dollar amount of each one
+  > A deviation means the control was not performed, not necessarily that an amount is wrong. Dollar misstatements are found and measured by substantive procedures.
+- Replace each one with another randomly selected invoice
+  > Replacement is only for items that were never subject to the control, such as voided documents. Deviations cannot be discarded.
+- Disregard them, because the added substantive work covers them
+  > Expanded substantive work responds to the higher risk but does not make the control failures go away. They still have to be evaluated.
+- [o] Evaluate them as a possible control deficiency
+  > When a control fails, the auditor evaluates the deviations as a control deficiency, which may need to be communicated to management and those charged with governance.
+
+When the upper deviation rate exceeds the tolerable rate, the auditor reassesses control risk at a higher level, expands substantive procedures, looks for other controls that address the same risk, and evaluates the deviations as a control deficiency. Depending on its severity, the deficiency may need to be communicated to management and those charged with governance. Whether the failures led to dollar misstatements is a question for the substantive procedures.
+
+</MultipleChoice>
 
 ---
 
