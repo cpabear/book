@@ -99,6 +99,31 @@ Every asset is a capital asset unless §1221 excludes it. The Polar stock is an 
 
 </MultipleChoice>
 
+### Nonbusiness Bad Debts {/* #nonbusiness-bad-debts */}
+
+A loan that goes bad is another case where the Code sets the character directly. When an individual lends money outside a trade or business, such as a loan to a friend or relative, and the debt becomes **wholly worthless**, the loss is a **short-term capital loss**, however long the loan was outstanding. It is deducted in the year the debt becomes completely worthless; a nonbusiness debt that is only partly worthless gives no deduction.
+
+Two conditions come first. The loan must be a **bona fide debt**, with a real obligation to repay and a real expectation of repayment; a "loan" to a relative that no one expected to be repaid is a gift, which produces no deductible loss. And the lender must have **basis** in the debt, so wages, rent, or fees that a cash-method taxpayer was never paid, and so never included in income, cannot become a bad debt. A **business bad debt**, such as an uncollectible receivable of a business, is an ordinary loss instead, and it can be deducted even when it is only partly worthless.
+
+> **Example:** In 2023, Casey lent \$20,000 to a friend under a signed note with interest. In 2026, the friend goes bankrupt and the note becomes worthless. Casey has a \$20,000 short-term capital loss for 2026. If Casey has no other capital gains or losses, she deducts \$3,000 and carries \$17,000 forward.
+
+<MultipleChoice>
+
+In 2024, Riley lent \$15,000 to a former coworker to help her open a bakery. The loan was documented by a signed note with interest, and Riley expected to be repaid. Riley is not in the business of lending money. In 2026, the bakery closes, the coworker files for bankruptcy, and the note becomes wholly worthless. How should Riley treat the \$15,000 loss for 2026?
+
+- As a long-term capital loss
+  > This bases the character on the two years the loan was outstanding. A nonbusiness bad debt is a short-term capital loss however long the loan was held.
+- As an ordinary loss
+  > Ordinary treatment is for business bad debts, such as a business's uncollectible receivables. Riley made the loan outside any trade or business.
+- As a nondeductible personal loss
+  > A bona fide loan that becomes worthless is deductible, unlike a gift or a loss on personal-use property. Riley's loan was documented, bore interest, and was expected to be repaid.
+- [o] As a short-term capital loss
+  > A nonbusiness bad debt of an individual is treated as a short-term capital loss in the year it becomes wholly worthless.
+
+Riley's loan was a bona fide debt made outside a trade or business, so it is a nonbusiness bad debt. When such a debt becomes wholly worthless, the individual deducts it as a short-term capital loss, whatever the actual holding period. Riley nets the \$15,000 loss with his other capital gains and losses for 2026, subject to the \$3,000 limit on a net capital loss.
+
+</MultipleChoice>
+
 ---
 
 ## Holding Period {/* #holding-period */}
@@ -292,9 +317,87 @@ Within each group, the short-term items net to a \$3,000 gain (\$4,000 - \$1,000
 
 </MultipleChoice>
 
+#### Which Losses Carry Forward {/* #which-losses-carry-forward */}
+
+When netting leaves a loss in only one group, the whole carryforward has that group's character, as in Jamie's example. When both groups end in a loss, the taxpayer has to know which loss the \$3,000 deduction used up, because a short-term carryforward and a long-term carryforward are netted differently next year.
+
+The rule is that the \$3,000 deduction comes out of the **net short-term capital loss first**. Only the part of the \$3,000 that the short-term loss cannot cover uses up long-term loss. What is left of each loss carries forward with its own character: next year, a short-term carryforward is treated as a short-term capital loss and a long-term carryforward as a long-term capital loss, and each is netted with that year's gains and losses in its group.
+
+> **Example:** Avery has a net short-term capital loss of \$2,000 and a net long-term capital loss of \$7,000, a net capital loss of \$9,000. The \$3,000 deduction uses all \$2,000 of the short-term loss and \$1,000 of the long-term loss. Avery carries forward a \$6,000 long-term capital loss and no short-term loss.
+
+<MultipleChoice>
+
+Quinn, who is single, has the following capital gains and losses for the current year and no carryforwards from earlier years:
+
+| Item | Amount |
+|---|---:|
+| Short-term capital gain | \$2,000 |
+| Short-term capital loss | (7,000) |
+| Long-term capital gain | 1,000 |
+| Long-term capital loss | (5,000) |
+
+What are Quinn's short-term and long-term capital loss carryforwards to next year, respectively?
+
+- \$0; \$6,000
+  > This treats the whole net capital loss as long-term. Each group's net loss keeps its own character, and the \$3,000 deduction comes out of the short-term loss first.
+- [o] \$2,000; \$4,000
+  > The \$3,000 deduction comes out of the \$5,000 net short-term loss first, leaving \$2,000 short-term and the full \$4,000 long-term to carry forward.
+- \$5,000; \$1,000
+  > This takes the \$3,000 deduction out of the long-term loss. The deduction uses up the net short-term loss first.
+- \$5,000; \$4,000
+  > This carries both net losses forward in full. The \$3,000 deducted against ordinary income this year reduces the carryforward.
+
+The short-term items net to a \$5,000 loss (\$2,000 - \$7,000) and the long-term items to a \$4,000 loss (\$1,000 - \$5,000), a net capital loss of \$9,000. Quinn deducts \$3,000 against ordinary income, and that deduction comes out of the short-term loss first, leaving \$5,000 - \$3,000 = \$2,000. None of the long-term loss is used. Quinn carries forward a \$2,000 short-term capital loss and a \$4,000 long-term capital loss, and neither expires.
+
+</MultipleChoice>
+
 ### C Corporations {/* #c-corporations */}
 
 C corporations follow different rules: their capital gains get no preferential rate, their capital losses can offset only capital gains, and an unused net capital loss is carried back 3 years and forward 5 years as a short-term loss. See [C Corporation](../taxation-of-entities/c-corporation.md#capital-gains-and-losses).
+
+### Worthless Securities and Section 1244 Stock {/* #worthless-securities-and-section-1244-stock */}
+
+When stock or a bond held as a capital asset becomes **wholly worthless**, nothing is sold, but §165(g) treats the security as sold for \$0 on the **last day of the tax year** in which it became worthless. The loss is a capital loss, and that deemed sale date, not the day the company failed, ends the holding period, so it can make the loss long-term. A security that has only fallen in value gives no deduction until it is sold or becomes wholly worthless.
+
+> **Example:** Nina paid \$10,000 for Grizzly Inc. bonds on September 1, 2025. In May 2026, Grizzly is liquidated and the bonds become worthless. They are treated as sold on December 31, 2026, so Nina has a \$10,000 long-term capital loss.
+
+**Section 1244** makes an exception for losses on small business stock. An individual who bought stock **directly from** a small business corporation, for money or property, may treat a loss on selling the stock, or on its becoming worthless, as an **ordinary loss** of up to **\$50,000** a year (**\$100,000** on a joint return). Any loss above that amount is a capital loss. The corporation qualifies if it received no more than \$1 million for its stock and most of its receipts come from an active business rather than from rents, royalties, dividends, and interest. Only the original owner gets the ordinary loss, so stock bought from another shareholder or on an exchange does not qualify, and neither does stock received for services.
+
+> **Example:** In 2022, Owen, who is single, paid \$80,000 for newly issued shares of a qualifying small manufacturer. In 2026, the business fails and the shares become worthless. Owen has a \$50,000 ordinary loss and a \$30,000 long-term capital loss.
+
+<MultipleChoice>
+
+On March 10, 2025, Elena paid \$12,000 for 1,000 shares of Kodiak Corp. stock on a stock exchange as an investment. On February 15, 2026, Kodiak's assets are sold in bankruptcy, its shareholders receive nothing, and the shares become wholly worthless. How should Elena treat the \$12,000 loss?
+
+- [o] As a long-term capital loss for 2026
+  > A worthless security is treated as sold on the last day of the year it became worthless, December 31, 2026, more than a year after Elena bought the shares.
+- As a short-term capital loss for 2026
+  > This ends the holding period on February 15, 2026, the date the shares became worthless. The deemed sale date is the last day of the year, December 31, 2026.
+- As an ordinary loss for 2026
+  > Ordinary treatment under §1244 is only for stock bought directly from a small business corporation. Elena bought widely traded shares on an exchange.
+- As a capital loss in a later year when sold
+  > A wholly worthless security needs no sale. Elena deducts the loss for the year the shares became worthless.
+
+Under §165(g), a security that becomes wholly worthless is treated as sold for \$0 on the last day of the tax year in which it became worthless. Elena's shares are deemed sold on December 31, 2026, so her holding period runs from March 11, 2025, to that date, more than one year. Her \$12,000 loss is a long-term capital loss for 2026. Section 1244 does not apply, because she did not buy the shares from the corporation.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2022, Leo paid \$150,000 for newly issued common stock of Sun Bear Co., a manufacturer that received \$400,000 in total for its stock and qualifies as a small business corporation under §1244. In 2026, Leo sells all of the stock to an unrelated buyer for \$20,000. Leo and his wife, Maya, file a joint return for 2026 and have no other capital gains or losses. What total amount of loss on the stock may they deduct against their other income for 2026?
+
+- \$3,000
+  > This treats the whole \$130,000 loss as a capital loss subject to the \$3,000 limit. Section 1244 makes up to \$100,000 of it an ordinary loss on a joint return.
+- \$53,000
+  > This uses the \$50,000 limit for a single return. On a joint return, up to \$100,000 of a §1244 loss is ordinary.
+- \$100,000
+  > This deducts the ordinary part but leaves out the capital part. The \$30,000 above the limit is a capital loss, and \$3,000 of it is deductible this year.
+- [o] \$103,000
+  > On a joint return, \$100,000 of the loss is ordinary, and \$3,000 of the remaining \$30,000 capital loss is deductible this year.
+
+Leo's loss is \$150,000 - \$20,000 = \$130,000. Because he bought the stock directly from a qualifying small business corporation, up to \$100,000 of the loss is ordinary on a joint return, and that part is fully deductible. The other \$30,000 is a long-term capital loss. With no capital gains to offset, they deduct \$3,000 of it and carry \$27,000 forward. The total deduction is \$100,000 + \$3,000 = \$103,000.
+
+</MultipleChoice>
 
 ---
 
@@ -341,6 +444,54 @@ Dana, who is single, rented a house and lived in it as her principal residence f
   > This ignores the \$20,000 of commissions. Selling expenses reduce the amount realized, and so the gain.
 
 The amount realized is \$500,000 - \$20,000 = \$480,000, and the realized gain is \$480,000 - \$300,000 = \$180,000. Dana meets the use test, because her 24 months as a resident count whether she rented or owned, but she owned the house for only 14 months, so she fails the 2-year ownership test. Moving to a larger home is not a change in place of employment, health, or unforeseen circumstances, so no partial exclusion is available. She recognizes the full \$180,000 as a long-term capital gain.
+
+</MultipleChoice>
+
+### Depreciation and Nonqualified Use {/* #depreciation-and-nonqualified-use */}
+
+Two rules keep the exclusion from sheltering gain that does not come from living in the home.
+
+**Depreciation.** Gain equal to any depreciation claimed on the home after May 6, 1997, such as for a home office or a period of rental use, cannot be excluded. It is taxed even when the rest of the gain is excluded, as unrecaptured §1250 gain at up to 25%. When the office was a room inside the house, only the depreciation is taxed; the gain is not split between the office and the rest of the home.
+
+**Nonqualified use.** Gain is also taxed to the extent it belongs to periods of **nonqualified use** after 2008, when neither spouse used the property as a principal residence, such as years it served as a vacation home or rental before the owners moved in. The gain, apart from any depreciation, is allocated by time:
+
+$$\text{Gain Not Excludable} = \text{Gain} \times \frac{\text{Nonqualified Use After 2008}}{\text{Total Period of Ownership}}$$
+
+Time after the owner moves out does not count if it falls within the 5 years before the sale, so renting out a former home for a year or two before selling it leaves the exclusion intact, apart from any depreciation taken while it was rented. Temporary absences of up to 2 years for work or health do not count either.
+
+> **Example:** Hana and Theo, who file jointly, bought a beach house on January 1, 2019, and used it as a vacation home through 2022. They moved in on January 1, 2023, and sold it on December 31, 2026, at a \$400,000 gain. Four of their 8 years of ownership were nonqualified use, so 4/8 × \$400,000 = \$200,000 of the gain is taxed. They exclude the other \$200,000.
+
+<MultipleChoice>
+
+Logan, who is single, bought a home in 2020 and has lived in it as his principal residence ever since. From 2021 through 2025, he used a bedroom, 10% of the home's floor space, exclusively and regularly as the office for his consulting business and claimed \$20,000 of depreciation on it. In 2026, he sells the home. His realized gain, computed with a basis reduced by the depreciation, is \$150,000. He has never excluded gain on the sale of another home. What amount of gain must Logan recognize on the sale?
+
+- \$0
+  > This excludes the whole gain because it is under \$250,000. Gain equal to depreciation claimed after May 6, 1997, cannot be excluded.
+- \$15,000
+  > This allocates 10% of the gain to the office as business property. When the office is inside the home, no allocation is made; only the depreciation is taxed.
+- [o] \$20,000
+  > Gain equal to the \$20,000 of depreciation cannot be excluded, and the rest of the gain falls within the \$250,000 exclusion.
+- \$150,000
+  > This denies the exclusion because part of the home was used in a business. Logan meets the ownership and use tests for the whole home, and only the depreciation is taxed.
+
+Logan owned the home and used it as his principal residence for more than 2 of the 5 years before the sale, so he qualifies for the \$250,000 exclusion. Because the office was part of the house, the gain is not split between business and personal use. The only gain he cannot exclude is the \$20,000 equal to the depreciation he claimed after May 6, 1997, which is taxed as unrecaptured §1250 gain at up to 25%. He excludes the other \$130,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Robin and Sam, who file jointly, bought a lake house on January 1, 2019, and used it only as a vacation home, never renting it out, through December 31, 2020. On January 1, 2021, they moved in and used it as their principal residence until they sold it on December 31, 2026. Their realized gain is \$400,000, and they never claimed depreciation on the house. What amount of gain must Robin and Sam recognize on the sale?
+
+- \$0
+  > This excludes the whole gain because it is under \$500,000. The 2 years as a vacation home after 2008 are nonqualified use, and the gain allocated to them cannot be excluded.
+- \$25,000
+  > This scales the \$500,000 maximum exclusion by 6/8. The nonqualified use fraction applies to the gain, not to the exclusion limit.
+- [o] \$100,000
+  > Two of their 8 years of ownership were nonqualified use, so 2/8 of the \$400,000 gain cannot be excluded.
+- \$160,000
+  > This divides by the 5-year look-back period. The fraction's denominator is the total period of ownership, 8 years.
+
+Robin and Sam owned the house for 8 years. The 2 years it served as a vacation home, 2019 and 2020, are nonqualified use because they fall after 2008 and neither spouse used the house as a principal residence. The gain that cannot be excluded is \$400,000 × 2/8 = \$100,000. The other \$300,000 qualifies for the exclusion, because they lived in the house for more than 2 of the 5 years before the sale and \$300,000 is within the \$500,000 limit.
 
 </MultipleChoice>
 
@@ -459,5 +610,113 @@ During the current year, Taylor, who is single, sold three assets, each held for
   > This includes the \$12,000 loss on the personal car. A loss on personal-use property is not deductible and never enters the netting.
 
 The car loss is nondeductible because the car is personal-use property, but the boat gain is a taxable capital gain. Netting the capital items gives \$4,000 - \$9,000 = a \$5,000 net long-term capital loss. Taylor deducts \$3,000 against ordinary income and carries the remaining \$2,000 forward as a long-term capital loss, with no expiration.
+
+</MultipleChoice>
+
+---
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Drew bought a rental house for \$200,000 and later added a \$30,000 deck. He has claimed \$45,000 of depreciation on the house. In the current year, he sells it to a buyer who pays \$120,000 in cash and takes the house subject to Drew's \$140,000 mortgage. Drew pays \$15,000 of selling expenses. What is Drew's realized gain or loss on the sale?
+
+- (\$80,000)
+  > This leaves out the \$140,000 mortgage. Debt that the buyer takes the property subject to is part of the amount realized, just like debt the buyer assumes.
+- \$15,000
+  > This leaves the \$45,000 of depreciation in basis. Depreciation reduces adjusted basis, so the adjusted basis is \$185,000, not \$230,000.
+- [o] \$60,000
+  > The amount realized is \$120,000 + \$140,000 - \$15,000 = \$245,000, and the adjusted basis is \$200,000 + \$30,000 - \$45,000 = \$185,000.
+- \$90,000
+  > This leaves the \$30,000 deck out of basis. Improvements increase adjusted basis.
+
+The amount realized is the \$120,000 of cash plus the \$140,000 mortgage the buyer takes the house subject to, less the \$15,000 of selling expenses, or \$245,000. The adjusted basis is the \$200,000 cost, plus the \$30,000 deck, less the \$45,000 of depreciation, or \$185,000. Drew's realized gain is \$245,000 - \$185,000 = \$60,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Jesse, who is single, bought bitcoin as an investment in July 2025. In March 2026, he sells all of it at a \$14,000 loss, and 5 days later he buys the same amount of bitcoin back. During 2026, he also sells stock he has held for 3 years at a \$4,000 gain. He has no other capital gains or losses and no carryforwards. What amount of capital loss may Jesse deduct against his ordinary income for 2026?
+
+- \$0
+  > This applies the wash sale rule to the bitcoin. The rule reaches only stock and securities, so the \$14,000 loss is allowed even though Jesse bought bitcoin back within 30 days.
+- [o] \$3,000
+  > The \$14,000 short-term loss offsets the \$4,000 long-term gain, and \$3,000 of the \$10,000 net capital loss is deductible this year.
+- \$7,000
+  > This is the part of the net capital loss that carries forward to 2027. The amount deductible against ordinary income this year is limited to \$3,000.
+- \$10,000
+  > This deducts the whole net capital loss. An individual may deduct only \$3,000 of a net capital loss against ordinary income each year.
+
+Bitcoin is a digital asset, not a security, so the wash sale rule does not disallow the loss even though Jesse bought it back 5 days later. He held the bitcoin about 8 months, so the \$14,000 loss is short-term. Netting it against the \$4,000 long-term gain leaves a \$10,000 net capital loss. Jesse deducts \$3,000 against ordinary income for 2026 and carries the other \$7,000 forward as a short-term capital loss.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Rosa, who is single and in the highest tax bracket, sells four assets during the current year, each at a gain. Which gain is taxed at a maximum rate of 28%?
+
+- Gain on rare coins held for 10 months
+  > Coins are collectibles, but these were held one year or less, so the gain is short-term and taxed at ordinary rates, up to 37% for Rosa.
+- Gain on stock fund shares held for 3 years
+  > Long-term gain on stock and mutual fund shares falls in the 0/15/20% group. Rosa's top rate on it is 20%.
+- Unrecaptured §1250 gain on a rental house held for 6 years
+  > Gain on real estate that reflects straight-line depreciation is unrecaptured §1250 gain, taxed at a maximum rate of 25%.
+- [o] Gain on rare stamps held for 2 years
+  > Stamps are collectibles, and a long-term gain on collectibles is taxed at a maximum rate of 28%.
+
+Long-term capital gains fall into rate groups by kind. Collectibles, such as stamps, coins, art, and antiques, are taxed at up to 28%, and unrecaptured §1250 gain at up to 25%. Most other long-term gains, such as those on stock and fund shares, are taxed at 0%, 15%, or 20%. These preferential rates apply only to long-term gains: the coins were held one year or less, so their gain is short-term and taxed at Rosa's ordinary rate, even though coins are collectibles.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In September 2025, Omar paid \$50,000 for stock issued directly to him by a qualified small business corporation. In November 2028, he sells all of the stock for \$250,000; his gain is well under the per-issuer cap. During 2028, he also sells shares of a public company that he had held for 2 years, at a \$30,000 loss. He has no other capital gains or losses. After netting, what amount of Omar's capital gain is taxed at a maximum rate of 28%?
+
+- \$20,000
+  > This uses the 75% exclusion, which requires holding the stock at least 4 years. Omar held it for about 3 years and 2 months, which earns the 50% exclusion.
+- [o] \$70,000
+  > Half of the \$200,000 gain is excluded, and the \$30,000 long-term loss offsets the \$100,000 taxable part, which is in the 28% group.
+- \$85,000
+  > This nets the \$30,000 loss against the whole \$200,000 gain before applying the 50% exclusion. The exclusion applies to the stock's gain, and the loss then offsets the taxable part.
+- \$100,000
+  > This leaves the \$30,000 loss in its own group. A net loss in the 0/15/20% group offsets the 28% group first.
+
+Omar's gain on the stock is \$250,000 - \$50,000 = \$200,000. He acquired the stock after July 4, 2025, and held it for more than 3 but less than 4 years, so 50% of the gain, \$100,000, is excluded under §1202. The taxable \$100,000 is in the 28% group. The \$30,000 loss on the public company's shares is a long-term loss in the 0/15/20% group, and a net loss in that group offsets the 28% group first. That leaves \$100,000 - \$30,000 = \$70,000 taxed at up to 28%.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Chris bought a house for \$340,000 in 2019 and has lived in it as his principal residence ever since. In 2021, he added a \$60,000 kitchen. In early 2023, he married Kim, who moved in and has lived there since, but the house stayed in Chris's name alone. In late 2026, they sell the house for \$1,000,000 and pay \$40,000 of selling costs. Chris and Kim file a joint return, and neither has ever excluded gain on the sale of another home. What amount of gain must they recognize on the sale?
+
+- [o] \$60,000
+  > Their \$560,000 gain is reduced by the full \$500,000 joint exclusion, because Chris meets the ownership test and both spouses meet the use test.
+- \$100,000
+  > This leaves out the \$40,000 of selling costs. Selling expenses reduce the amount realized, and so the gain.
+- \$120,000
+  > This leaves the \$60,000 kitchen out of basis. A capital improvement increases the home's adjusted basis.
+- \$310,000
+  > This allows only the \$250,000 exclusion because Kim does not own the house. For the \$500,000 joint exclusion, either spouse may meet the ownership test, but both must meet the use test.
+
+The amount realized is \$1,000,000 - \$40,000 = \$960,000, and the adjusted basis is \$340,000 + \$60,000 = \$400,000, so the realized gain is \$560,000. On a joint return, either spouse may meet the ownership test, and Chris has owned the house for more than 2 years. Both spouses must meet the use test, and both lived in the house as their principal residence for more than 2 of the 5 years before the sale. They exclude \$500,000 and recognize \$60,000 as a long-term capital gain.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grant sells shares of Polar Inc. stock to his daughter, Ivy, for \$25,000, their fair market value. Grant's adjusted basis in the shares was \$40,000. Two years later, Ivy sells all of the shares to an unrelated buyer for \$20,000. Ivy is single and has no other capital gains or losses for the year and no carryforwards. What amount of capital loss may Ivy deduct against ordinary income for the year, and what amount does she carry forward, respectively?
+
+- \$0; \$0
+  > This disallows Ivy's own loss as well. Section 267 disallowed Grant's loss on the sale to his daughter, but Ivy sells to an unrelated buyer, so her loss is allowed.
+- [o] \$3,000; \$2,000
+  > Ivy's loss is \$25,000 - \$20,000 = \$5,000, measured from her cost. She deducts \$3,000 and carries \$2,000 forward.
+- \$3,000; \$17,000
+  > This adds Grant's \$15,000 disallowed loss to Ivy's loss. A disallowed related-party loss can reduce the buyer's later gain, but it never creates or increases a loss.
+- \$5,000; \$0
+  > This deducts the whole \$5,000 capital loss. An individual may deduct only \$3,000 of a net capital loss against ordinary income each year.
+
+Grant's \$15,000 loss (\$25,000 - \$40,000) is disallowed under §267 because Ivy is his daughter. Ivy takes a cost basis of \$25,000, so her sale for \$20,000 produces a \$5,000 long-term capital loss. Grant's disallowed loss could only have reduced a gain on Ivy's sale; it cannot increase her loss, so it is lost permanently. Ivy deducts \$3,000 against ordinary income and carries \$2,000 forward.
 
 </MultipleChoice>
