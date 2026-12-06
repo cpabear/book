@@ -116,6 +116,48 @@ A regulatory basis follows the rules the regulator sets, and statutory accountin
 
 </MultipleChoice>
 
+### Frameworks That Are Not Special-Purpose {/* #frameworks-that-are-not-special-purpose */}
+
+"Special-purpose" does not mean "anything other than U.S. GAAP." A **general-purpose framework** is designed to meet the common needs of a wide range of users, and the frameworks set by the bodies the AICPA's Council designates are general-purpose: U.S. GAAP as set by the FASB (including the private company alternatives it offers), the GASB's standards for state and local governments, and **International Financial Reporting Standards (IFRS)** as issued by the International Accounting Standards Board (IASB). Statements prepared under them are audited and reported on under AU-C 700, not AU-C 800. The opinion names the framework, for example "in accordance with International Financial Reporting Standards as issued by the International Accounting Standards Board," and the report needs no Basis of Accounting paragraph and no restricted-use alert.
+
+Going the other way, a framework written by a respected body can still be special-purpose. The AICPA's **Financial Reporting Framework for Small- and Medium-Sized Entities (FRF for SMEs)** is a set of simplified accrual-basis principles, a blend of traditional accounting methods and accrual income tax methods, that a privately held company may choose instead of GAAP. It is not GAAP, and the AICPA places it in the other-basis category, so its statements are audited under AU-C 800, and the report includes a Basis of Accounting paragraph but no alert, like any other-basis report.
+
+**Example:** Grizzly Inc. prepares IFRS statements for its foreign lenders, and Cub Entertainment prepares FRF for SMEs statements. Honeycomb & Hollow LLP reports on Grizzly's under AU-C 700, with an opinion that refers to IFRS as issued by the IASB and no Basis of Accounting paragraph. It reports on Cub Entertainment's under AU-C 800, with an opinion that refers to FRF for SMEs and a Basis of Accounting paragraph.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP has been engaged to audit the financial statements of four clients, each prepared under the framework named below and each fairly presented under it. Which client's statements should the firm audit and report on under AU-C 800, the standard for special-purpose frameworks?
+
+- Grizzly Industries', prepared under IFRS as issued by the IASB
+  > IFRS as issued by the International Accounting Standards Board is a general-purpose framework, so the audit and report follow AU-C 700. A framework other than U.S. GAAP is not automatically special-purpose.
+- Bear City's, prepared under the standards of the GASB
+  > GASB standards are generally accepted accounting principles for state and local governments, a general-purpose framework, so the report takes the usual AU-C 700 form.
+- Panda Industries', prepared under GAAP with private company alternatives
+  > The private company alternatives are part of U.S. GAAP, so statements that use them are still GAAP statements, reported on under AU-C 700.
+- [o] Kodiak Partners', prepared under the AICPA's FRF for SMEs
+  > FRF for SMEs is not GAAP. It is a special-purpose framework in the other-basis category, so the audit and the report follow AU-C 800.
+
+A special-purpose framework is one of the five bases AU-C 800 lists: cash, tax, regulatory, contractual, and other. Frameworks set by the bodies the AICPA's Council designates, such as the FASB, the GASB, and the IASB, are general-purpose, and that includes GAAP with the private company alternatives and IFRS as issued by the IASB; statements under them are reported on under AU-C 700. The AICPA's FRF for SMEs is a set of principles a privately held company may choose instead of GAAP, and it falls in the other-basis category. Kodiak's report therefore follows AU-C 800, with a Basis of Accounting paragraph and no restricted-use alert.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc., a nonissuer owned by a European group, prepares its financial statements in accordance with International Financial Reporting Standards as issued by the International Accounting Standards Board. Its parent and its bank receive the statements. Honeycomb & Hollow LLP finds the statements fairly presented under that framework. Which of the following should the auditor's report include?
+
+- [o] An opinion on IFRS, with no Basis of Accounting paragraph
+  > IFRS as issued by the IASB is a general-purpose framework. The report follows AU-C 700, with an opinion that names IFRS, and needs no paragraph saying the framework is not U.S. GAAP.
+- An opinion on IFRS, with an alert restricting the report's use
+  > A restricted-use alert is required only for contractual-basis statements and for regulatory-basis statements not intended for general use. IFRS statements are general-purpose.
+- An opinion on IFRS, plus a Basis of Accounting paragraph stating it is not GAAP
+  > The Basis of Accounting paragraph is required for the special-purpose frameworks under AU-C 800. IFRS as issued by the IASB is not one of them.
+- An adverse opinion on U.S. GAAP, with a separate opinion on IFRS
+  > IFRS as issued by the IASB is an acceptable general-purpose framework, so not following U.S. GAAP is not a departure. The dual opinions belong to regulatory-basis statements intended for general use.
+
+An audit of statements prepared under a general-purpose framework other than U.S. GAAP, such as IFRS as issued by the IASB, follows AU-C 700, not AU-C 800. The opinion states that the statements present fairly, in all material respects, Polar's financial position and results in accordance with IFRS as issued by the IASB. Because IFRS is not a special-purpose framework, the report needs no Basis of Accounting paragraph and no alert restricting its use, and the users who receive the statements do not change that.
+
+</MultipleChoice>
+
 ---
 
 ## Acceptance and Performing the Audit {/* #acceptance-and-performing-the-audit */}
@@ -271,6 +313,73 @@ Regulatory-basis statements prepared only for filing with the regulator get an o
 
 </MultipleChoice>
 
+#### The Matter Giving Rise to the Adverse Opinion {/* #the-matter-giving-rise-to-the-adverse-opinion */}
+
+A report on general-use regulatory-basis statements carries two opinions, and AU-C 800's illustrative report heads them "Adverse and Unmodified Opinions." The adverse opinion states that the statements do not present fairly, in accordance with GAAP, the entity's financial position or the changes in it. The unmodified opinion, under its own heading, states that the statements present fairly, in all material respects, the entity's regulatory-basis amounts in accordance with the financial reporting provisions the regulator prescribes.
+
+The reason for the adverse opinion goes in a section headed "Matter Giving Rise to Adverse Opinion on U.S. Generally Accepted Accounting Principles." It explains that the statements are prepared on the regulatory basis described in a note, to meet the regulator's requirements, and that this basis is not GAAP. The auditor does not have to restate the statements under GAAP to support the opinion. When the effects of the differences cannot reasonably be determined, the illustrative report says that they, "although not reasonably determinable, are presumed to be material and pervasive," and that presumption supports the adverse opinion.
+
+**Example:** Grizzly County prepares its statements on the regulatory basis that state law prescribes, which records receipts and expenditures as cash changes hands, and publishes them as its general-purpose statements. It has never measured what the statements would show under GAAP. Honeycomb & Hollow LLP finds them fairly presented on the regulatory basis. The report gives an adverse opinion on GAAP, explains in the matter section that the effects of the differences, although not reasonably determinable, are presumed to be material and pervasive, and gives an unmodified opinion on the regulatory basis.
+
+<MultipleChoice>
+
+Bear City prepares its financial statements on the regulatory basis that state law prescribes and publishes them as its general-purpose financial statements. The basis reports no capital assets or long-term debt. The city has never measured what its statements would show under GAAP, and doing so would take several months. Honeycomb & Hollow LLP finds the statements fairly presented on the regulatory basis. How should the auditor report on whether the statements follow GAAP?
+
+- Disclaim an opinion on GAAP, because the effects cannot be determined
+  > A disclaimer is for an inability to obtain sufficient appropriate evidence. The auditor knows the statements follow a basis other than GAAP, which is a departure from GAAP, not a scope limitation.
+- Qualify the opinion on GAAP, because the effects are not quantified
+  > A qualified opinion fits a misstatement that is material but not pervasive. Leaving the effects unquantified does not make them less than pervasive, and the illustrative report presumes they are pervasive.
+- [o] Express an adverse opinion on GAAP, presuming the effects pervasive
+  > When the effects cannot reasonably be determined, AU-C 800's illustrative report presumes them to be material and pervasive, which supports an adverse opinion on GAAP alongside the opinion on the regulatory basis.
+- Withhold the report until the city measures its differences from GAAP
+  > The auditor does not need the GAAP amounts. When they are not reasonably determinable, the report says so and presumes the effects to be material and pervasive.
+
+Regulatory-basis statements intended for general use get an opinion on GAAP and a separate opinion on the regulatory basis. Bear City's basis leaves out capital assets and long-term debt, and the effects of the differences from GAAP have not been determined. AU-C 800's illustrative report handles this in the section on the matter giving rise to the adverse opinion: it describes the regulatory basis and states that the effects of the differences, "although not reasonably determinable, are presumed to be material and pervasive." The auditor therefore expresses an adverse opinion on GAAP and, because the statements are fairly presented on the regulatory basis, an unmodified opinion on that basis, without waiting for GAAP amounts.
+
+</MultipleChoice>
+
+### Modified Opinions on Special-Purpose Statements {/* #modified-opinions-on-special-purpose-statements */}
+
+A report on special-purpose statements carries extra paragraphs, but they do not modify the opinion. The Basis of Accounting paragraph is an emphasis-of-matter paragraph and says so: "Our opinion is not modified with respect to this matter." The restricted-use alert is an other-matter paragraph. Nor are the differences between the framework and GAAP misstatements. Cash-basis statements that report no receivables are not wrong, because their framework has no receivables; the note describing the basis tells readers about the difference.
+
+The opinion is modified for the same reasons as in any audit, under AU-C 705, but the yardstick is the special-purpose framework. A material misstatement measured against the framework calls for a qualified opinion if its effects are not pervasive and an adverse opinion if they are, and an inability to obtain sufficient appropriate evidence calls for a qualified opinion or a disclaimer. A qualified opinion still names the framework: except for the effects of the matter described, the statements are presented fairly in accordance with, say, the income tax basis of accounting described in Note 1.
+
+**Example:** Honey Entertainment's tax-basis statements report depreciation under MACRS and record no deferred taxes, as the income tax basis requires, so the \$150,000 by which its depreciation exceeds the straight-line amount GAAP would use is not a misstatement, and the opinion is unmodified. If the statements had instead reported the straight-line amount while the tax return deducted MACRS depreciation, they would depart from their own framework, and a material but not pervasive departure would lead to a qualified opinion on the income tax basis.
+
+<MultipleChoice>
+
+Kodiak Partners, a nonissuer, files its partnership tax return on the cash method and prepares its financial statements on the income tax basis, as Note 1 describes. At December 31, Year 2, the statements include \$250,000 of receivables, and the related revenue, for services billed but not yet collected, as GAAP would require. The amount is material but not pervasive, and management declines to remove it. What type of opinion should Honeycomb & Hollow LLP express?
+
+- Unmodified, since the receivables are what GAAP requires
+  > Tax-basis statements are judged against the income tax basis, not GAAP. Following GAAP for an item the tax basis treats differently is a departure from the framework.
+- [o] Qualified, for a departure from the income tax basis
+  > A return on the cash method records no receivables, so recording them misstates the statements under their own framework. A material but not pervasive misstatement calls for a qualified opinion.
+- Adverse, for a departure from the income tax basis
+  > An adverse opinion requires a misstatement that is both material and pervasive. This one is material but not pervasive.
+- Qualified, because the income tax basis is not GAAP
+  > The income tax basis is an acceptable framework. Its differences from GAAP are described in the note and the Basis of Accounting paragraph, which do not modify the opinion.
+
+Special-purpose statements are measured against their own framework. Kodiak's tax return uses the cash method, so its income tax basis records revenue when cash is collected, and the \$250,000 of receivables and related revenue overstate the statements under that basis. The misstatement is material but not pervasive, so under AU-C 705 the auditor expresses a qualified opinion, stating that except for the effects of the matter, the statements are presented fairly in accordance with the income tax basis of accounting described in Note 1. The report still includes its Basis of Accounting paragraph.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Sloth Bear Advisors, a nonissuer, prepares its financial statements on the cash basis, and Note 1 describes the basis and how it differs from GAAP. At year-end, clients owe Sloth Bear \$90,000 of unpaid invoices and Sloth Bear owes vendors \$30,000, amounts that would be material in accrual-basis statements. Neither appears in the statements. Honeycomb & Hollow LLP finds no departures from the cash basis. What opinion should the auditor express?
+
+- Qualified, for the receivables and payables it omits
+  > Differences from GAAP are not misstatements in special-purpose statements. The cash basis records no receivables or payables, so leaving them out is what the framework requires.
+- Qualified, because a Basis of Accounting paragraph is added
+  > The Basis of Accounting paragraph is an emphasis-of-matter paragraph, and it states that the opinion is not modified with respect to the matter.
+- Adverse, because the cash basis is not GAAP
+  > An adverse opinion on GAAP is given only when regulatory-basis statements are intended for general use. Cash-basis statements are judged against the cash basis.
+- [o] Unmodified, with a Basis of Accounting paragraph
+  > The statements follow their framework with no departures, so the opinion is unmodified, and the required emphasis-of-matter paragraph states that the cash basis is not GAAP.
+
+The auditor's opinion on special-purpose statements is measured against the special-purpose framework. Sloth Bear's statements follow the cash basis, which records no receivables or payables, so the \$90,000 of unpaid invoices and \$30,000 owed to vendors are differences from GAAP, not misstatements. The opinion is unmodified, and the report includes the Basis of Accounting paragraph, which refers to Note 1, states that the cash basis is a basis other than GAAP, and states that the opinion is not modified with respect to this matter.
+
+</MultipleChoice>
+
 ---
 
 ## Comparison With GAAP-Basis Reporting {/* #comparison-with-gaap-basis-reporting */}
@@ -296,3 +405,104 @@ Regulatory-basis statements prepared only for filing with the regulator get an o
 | **Basis of Accounting paragraph** | Required emphasis-of-matter paragraph, except for regulatory-basis statements intended for general use |
 | **Restricted-use alert** | Contractual basis and regulatory basis (unless intended for general use) |
 | **General-use regulatory statements** | Opinion on GAAP (usually adverse) plus an opinion on the regulatory basis; no Basis of Accounting paragraph and no alert |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Sloth Bear Advisors, a nonissuer, prepares cash-basis financial statements. During Year 2, it billed clients \$900,000 for services. Unpaid client invoices totaled \$70,000 at January 1, Year 2, and \$110,000 at December 31, Year 2, and no invoices were written off. Sloth Bear paid \$620,000 of expenses during Year 2. What amount should Sloth Bear report as revenues collected in its statement of revenues collected and expenses paid for Year 2?
+
+- \$790,000
+  > This subtracts the year-end unpaid invoices from billings but leaves out the \$70,000 of beginning invoices that were collected in Year 2.
+- [o] \$860,000
+  > Cash collected is the year's billings plus the beginning unpaid invoices collected, less the invoices still unpaid at year-end: \$900,000 + \$70,000 - \$110,000.
+- \$900,000
+  > This is the amount billed, which is accrual-basis revenue. The cash basis records revenue only when cash is received.
+- \$940,000
+  > This adjusts in the wrong direction, adding the \$40,000 increase in unpaid invoices to billings instead of subtracting it.
+
+The cash basis records revenue when cash is received, so the statement reports collections, not billings. Collections equal billings plus the invoices unpaid at the start of the year, less those still unpaid at the end: \$900,000 + \$70,000 - \$110,000 = \$860,000. The \$620,000 of expenses paid appears on the same statement but does not affect revenues collected.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Partners, a nonissuer, prepares its Year 2 financial statements on the income tax basis, using the accrual method it uses on its partnership tax return. For Year 2 it has the following:
+
+| Item | Amount |
+|---|---:|
+| Revenue | \$1,500,000 |
+| Operating expenses other than depreciation and bad debts | \$900,000 |
+| Depreciation under MACRS | \$260,000 |
+| Depreciation under the straight-line method | \$150,000 |
+| Customer accounts written off as uncollectible | \$20,000 |
+| Credit loss expense under ASC 326 | \$35,000 |
+| Distributions to partners | \$200,000 |
+
+As a partnership, Kodiak pays no income tax. What amount should Kodiak report as net income in its statement of revenues and expenses (income tax basis) for Year 2?
+
+- \$305,000
+  > This deducts the \$35,000 of ASC 326 credit loss expense. On the tax basis, bad debts are generally deducted only when specific accounts are written off.
+- [o] \$320,000
+  > The tax basis uses MACRS depreciation and deducts the \$20,000 of accounts written off: \$1,500,000 - \$900,000 - \$260,000 - \$20,000.
+- \$415,000
+  > This is GAAP net income, with straight-line depreciation and ASC 326 credit loss expense. Tax-basis statements follow the methods of the tax return.
+- \$430,000
+  > This uses straight-line depreciation. Tax-basis statements use the depreciation method on the return, MACRS.
+
+The income tax basis follows the methods the entity uses on its tax return: MACRS depreciation and the direct write-off method for bad debts. Net income is \$1,500,000 - \$900,000 - \$260,000 - \$20,000 = \$320,000. Distributions to partners are not expenses, so the \$200,000 does not reduce net income, and a partnership records no income tax.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is accepting four engagements to audit special-purpose financial statements. In which engagement should the engagement letter and the auditor's report describe management's responsibility for determining that the framework is acceptable in the circumstances?
+
+- [o] Sloth Bear Advisors' cash-basis statements, which nothing requires it to use
+  > No law, regulator, or agreement requires Sloth Bear to use the cash basis, so management chose it and is responsible for determining that it is acceptable.
+- Grizzly Mutual's statutory-basis statements, which its insurance regulator requires
+  > The insurance regulator prescribes statutory accounting, so management had no choice of framework.
+- Polar Inc.'s statements under the provisions that its loan agreement requires
+  > The loan agreement prescribes the contractual basis, so management did not choose among frameworks.
+- Bear City's regulatory-basis statements, which state law requires
+  > State law prescribes the regulatory basis, so management had no choice of framework.
+
+Before accepting the engagement, the auditor understands the purpose of the statements, their intended users, and the steps management took to determine that the framework is acceptable. When management has a choice of frameworks, it is responsible for choosing an acceptable one: the engagement letter describes that responsibility, and the report's description of management's responsibilities includes determining that the framework is acceptable in the circumstances. A regulatory basis is prescribed by a regulator or by law, and a contractual basis by an agreement, so Grizzly Mutual, Polar, and Bear City had no choice to make. Sloth Bear could have used GAAP, so its management chose the cash basis.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc.'s loan agreement with First National Bank requires annual financial statements prepared under the agreement's accounting provisions, which define "net earnings" but do not say whether a gain from an insurance recovery belongs in it. Management excluded Polar's \$400,000 insurance recovery gain from net earnings in Year 2. The bank uses net earnings to test a covenant. In evaluating the statements, what should Honeycomb & Hollow LLP expect them to include about this matter?
+
+- A note quantifying how net earnings would differ under GAAP measurement
+  > Special-purpose statements describe how their basis differs from GAAP, but the effects of the differences need not be quantified.
+- Written approval of management's interpretation from First National Bank
+  > AU-C 800 has the auditor understand management's significant interpretations of the contract and expects the statements to describe them. It does not require the other party's written approval.
+- [o] A note describing management's interpretation of the agreement
+  > For a contractual basis, the statements describe any significant interpretations of the contract on which they are based, such as how management applied the definition of net earnings to the gain.
+- Inclusion of the gain in net earnings, as GAAP would require
+  > The statements are measured under the agreement's provisions, not GAAP. Management's reading of the definition is what the statements must describe.
+
+When statements are prepared on a contractual basis, the auditor obtains an understanding of any significant interpretations of the contract that management made in preparing them and evaluates whether the statements describe those interpretations. Whether a \$400,000 gain counts toward net earnings is a significant interpretation, all the more because the bank uses the measure to test a covenant, so the statements should describe how management interpreted the definition. They are measured under the agreement, not GAAP, and their differences from GAAP are described without being quantified.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits four sets of financial statements, each fairly presented under the basis described below. Which auditor's report must include an alert restricting its use?
+
+- Kodiak Partners' statements on the basis used for its partnership tax return
+  > The basis used for the tax return is the tax basis, which calls for a Basis of Accounting paragraph but no restricted-use alert.
+- Sloth Bear Advisors' statements of cash receipts and disbursements, given to its bank
+  > Cash-basis statements need no restricted-use alert, even when a bank receives them.
+- Grizzly Mutual's statutory statements, distributed to the public as general-purpose statements
+  > Regulatory-basis statements intended for general use get an opinion on GAAP and a separate opinion on the regulatory basis, and an alert is not appropriate.
+- [o] Panda Industries' statements under the accounting provisions of its franchise agreement
+  > Accounting provisions in an agreement with a third party other than a regulator form a contractual basis, and a report on contractual-basis statements must include an alert restricting its use.
+
+A restricted-use alert is required for statements on a contractual basis and for regulatory-basis statements not intended for general use. Panda's statements follow the accounting provisions of an agreement with a party other than a regulator, so they are on a contractual basis, and the report must restrict its use to the specified parties, such as Panda's management and the franchisor. Kodiak's tax basis and Sloth Bear's cash basis need no alert. Grizzly Mutual's statutory statements are intended for general use, so the report gives an opinion on GAAP (usually adverse) and an opinion on the statutory basis, and an alert would not be appropriate.
+
+</MultipleChoice>
