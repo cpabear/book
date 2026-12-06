@@ -33,6 +33,48 @@ When a user entity outsources a process that is significant to its financial rep
 
 </MultipleChoice>
 
+### Degree of Interaction {/* #degree-of-interaction */}
+
+How much the user auditor depends on a service organization's controls turns on the **degree of interaction** between the two organizations: the extent to which the user entity can, and chooses to, implement effective controls of its own over the processing. Interaction is high when the user entity authorizes each transaction and the service organization processes it and does the accounting. The user entity can then check what comes back, for example by approving every payroll change before it is sent and reviewing the payroll register before payment. Interaction is low when the service organization initiates or initially records, processes, and accounts for the transactions itself, as an investment manager with discretion to buy and sell does. The user entity may then have no practical way to check the work, and the controls that matter sit mostly at the service organization.
+
+At the far end of high interaction, AU-C 402 does not apply at all. Services limited to processing transactions that the entity specifically authorizes, in the entity's own account at a financial institution (a bank clearing the entity's checks, or a broker executing the trades the entity orders), do not make the institution a service organization for the audit. The entity keeps its own records of those transactions, and the auditor uses its usual procedures, such as bank confirmations and a review of the reconciliations.
+
+**Example:** Bear Co. holds a portfolio of bonds managed by an investment manager with full discretion to buy and sell, and the manager's monthly statements are Bear's only record of the trades. Bear's operating cash is in a checking account at its bank, and Bear records and reconciles every transaction itself. The investment manager's controls are central to the audit of the investments, so the auditor obtains its SOC 1 report. The bank's processing of Bear's checks is outside AU-C 402.
+
+<MultipleChoice>
+
+Polar Inc. uses four outside providers. For which arrangement is Polar's auditor most likely to need evidence about controls at the provider, because Polar has little practical ability to control the processing itself?
+
+- A payroll processor pays employees using hours and rates that Polar approves
+  > Polar authorizes each payroll input and can review what the processor produces, a high degree of interaction. Polar's own controls can address much of the risk.
+- A payment processor pays the vendor invoices that Polar approves each week
+  > Polar authorizes every payment the processor makes, so its own approvals and reconciliations can address much of the risk.
+- [o] An investment manager trades securities for Polar at its own discretion
+  > The manager initiates, executes, and records the transactions, a low degree of interaction. Polar may have no practical way to check the processing, so the controls that matter sit at the manager.
+- A tax preparer drafts returns from Polar's data for Polar to review and sign
+  > Polar supplies the data and reviews the returns before signing them, so it can control the result itself.
+
+The degree of interaction is the extent to which a user entity can, and chooses to, implement effective controls over the processing a service organization performs. It is high when the user entity authorizes transactions and can check what comes back, and low when the service organization initiates or initially records, processes, and accounts for the transactions itself. An investment manager with discretionary authority is the classic low-interaction case, so Polar's auditor will most likely need the manager's SOC 1 report or other evidence about its controls.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. writes checks and makes deposits through a checking account at its bank. Grizzly records every transaction in its own cash records and reconciles the account each month. The bank has no SOC 1 report. How does AU-C 402 affect the auditor's work on Grizzly's cash?
+
+- [o] It does not apply, so the auditor uses its usual cash procedures
+  > AU-C 402 does not apply to services limited to processing transactions the entity specifically authorizes, in its own account at a financial institution, such as a bank clearing the entity's checks.
+- It applies, and the missing report limits the scope of the audit
+  > A missing SOC 1 report could limit the scope only if the services were within AU-C 402 and no other evidence were available. Neither is true here.
+- It applies, so the auditor must test the bank's controls at the bank
+  > The bank is not acting as a service organization for the audit. Grizzly authorizes each transaction and keeps its own records.
+- It applies, so the auditor needs a SOC 1 report on the bank's processing
+  > A bank processing an entity's authorized checking account transactions is outside AU-C 402, so no SOC 1 report is needed.
+
+AU-C 402 covers service organizations whose services are part of the user entity's information system relevant to financial reporting. It does not apply to services limited to processing transactions that the entity specifically authorizes, in the entity's own account at a financial institution, such as a bank's processing of checking account transactions or a broker's processing of the trades the entity orders. Grizzly authorizes every transaction and keeps its own records, so its auditor uses ordinary procedures, such as a bank confirmation and a review of the reconciliations.
+
+</MultipleChoice>
+
 ---
 
 ## Types of SOC Reports {/* #types-of-soc-reports */}
@@ -174,6 +216,73 @@ The user auditor works through a sequence when using a SOC 1 report: understand 
 
 </MultipleChoice>
 
+### Gap Periods and Bridge Letters {/* #gap-periods-and-bridge-letters */}
+
+Service organizations rarely time their reports to each customer's year-end. A SOC 1 Type 2 report may cover, say, October 1 through September 30, which leaves a gap of three months before a user entity's December 31 year-end. Step 5 above calls for evidence about that remaining period. A frequent source is a **bridge letter** (also called a gap letter): a letter from service organization management stating whether there have been significant changes in the system or its controls since the report period ended, and whether management is aware of any deficiencies.
+
+A bridge letter is useful, but it is a representation by the service organization's management, not a report by the service auditor. No one has examined it, and it carries no opinion. The user auditor therefore treats it as inquiry evidence and decides what else is needed, considering how long the gap is, how significant the risks are, how much it plans to rely on the controls, and what controls the user entity itself has over the outsourced processing. A short gap and modest reliance may call for little more than the bridge letter and the user entity's own monitoring, such as its review of the reports the service organization sends. A long gap, or heavy reliance, calls for more, such as tests of the user entity's controls over the processing or more substantive procedures for the gap months.
+
+**Example:** Panda Industries' payroll processor issues a SOC 1 Type 2 report for October 1, Year 1, through September 30, Year 2, and a bridge letter for October through December, Year 2. Panda's auditor, relying on the processor's controls for Year 2, also tests Panda's monthly review of the payroll register for October through December.
+
+<MultipleChoice>
+
+Bear Co.'s payroll processor provides a SOC 1 Type 2 report for January 1 through September 30 and a bridge letter, signed by the processor's management, stating that its controls did not change significantly from October 1 through December 31, Bear's year-end. Which statement about the bridge letter is correct?
+
+- It extends the service auditor's opinion through December 31
+  > The service auditor's opinion covers only the report period. The bridge letter comes from the processor's management, and no CPA has examined it.
+- It must be signed by the service auditor before it can be used
+  > Bridge letters are issued by service organization management. The user auditor can use one as inquiry evidence without a CPA's signature.
+- It replaces the need for evidence at Bear about those months
+  > A representation is not a substitute for evidence. Depending on the length of the gap and the reliance planned, the auditor may need procedures at Bear as well.
+- [o] It is management's representation, not examined by any CPA
+  > A bridge letter is service organization management's statement about the gap period. It carries no opinion, so the user auditor treats it as inquiry evidence and decides what else it needs.
+
+SOC reports rarely end on a user entity's year-end, so the user auditor obtains evidence about the remaining period. A bridge letter, issued by service organization management, states whether the system or its controls changed significantly after the report period and whether management knows of any deficiencies. It is useful, but it is a representation that no service auditor has examined, so the user auditor weighs it with other evidence, such as tests of Bear's own controls over the processor's output for October through December.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc.'s auditor plans to rely on controls at Grizzly's payroll processor, using the processor's SOC 1 Type 2 report and a bridge letter for the months after the report period. Which of the following would most increase the additional evidence the auditor needs about those months?
+
+- The bridge letter reports no significant changes in the processor's controls
+  > A bridge letter reporting no changes is some evidence about the gap. It does not increase what the auditor needs.
+- [o] The report period ends six months, rather than one month, before year-end
+  > The longer the period the report does not cover, the more evidence the auditor needs about it, because more time has passed since the controls were tested.
+- Grizzly reviews the processor's payroll registers each pay period
+  > Effective controls at Grizzly over the processor's output give the auditor another source of evidence and reduce what it needs from elsewhere.
+- The service auditor's opinion is unmodified, with no deviations noted
+  > Clean test results for the report period are a reason for confidence in the controls, not for more evidence about the gap.
+
+When a Type 2 report's period ends before the user entity's year-end, the user auditor decides what additional evidence it needs for the remaining months. That depends on the length of the gap, the significance of the risks, the extent of planned reliance, and the controls at the user entity. A six-month gap leaves half the year without tested evidence and calls for more than a bridge letter, such as tests of Grizzly's own controls over the processor's output or more substantive procedures.
+
+</MultipleChoice>
+
+### Deviations in an Unmodified Report {/* #deviations-in-an-unmodified-report */}
+
+A Type 2 report describes every test of controls and its results, including **deviations**: items in the service auditor's sample for which a control did not operate as described. Deviations do not always lead the service auditor to modify its opinion. The opinion is on whether the controls operated effectively to achieve the stated **control objectives**, and the service auditor may conclude that an objective was achieved despite a few deviations, for example because they were isolated or because other controls supporting the same objective worked. The deviations still appear in the description of tests and results.
+
+The user auditor cannot stop at the opinion. Its question is narrower than the service auditor's: whether the specific controls it plans to rely on operated well enough to support its own risk assessment for the user entity's assertions. So for each relevant control, it reads the results and considers the nature and cause of any deviations; an isolated lapse is different from a control that was skipped for a month. Deviations in a control it plans to rely on may lead it to reduce that reliance and obtain more evidence at the user entity, even though the opinion is unmodified.
+
+**Example:** Kodiak Partners' investment custodian receives an unmodified opinion. The report shows that, in a sample of 40 trades, the review of trade confirmations was not performed for 3, all in the same month, when the reviewer was on leave. Kodiak's auditor, who planned to rely on that review, considers the cause and extends its testing of Kodiak's own reconciliations of its holdings to cover that month.
+
+<MultipleChoice>
+
+Panda Industries' auditor plans to rely on a control at Panda's payroll processor that requires a second employee to approve each new employee added to the payroll file. The processor's SOC 1 Type 2 report contains an unmodified opinion, but the description of tests shows that 3 of the 40 additions tested lacked the second approval. What should Panda's auditor do?
+
+- Rely on the control as planned, because the opinion is unmodified
+  > The opinion addresses whether control objectives were achieved. Deviations in a specific control the auditor relies on still matter for its own risk assessment.
+- [o] Evaluate the deviations' cause and effect on its planned reliance
+  > The user auditor evaluates the tests and results for the controls it relies on. Deviations may lead it to reduce reliance and obtain more evidence at Panda, even when the opinion is unmodified.
+- Ask the service auditor to modify its opinion on the control objective
+  > Whether a control objective was achieved is the service auditor's judgment. The user auditor responds through its own audit, not by changing the service auditor's report.
+- Treat the deviations as misstatements in Panda's payroll expense
+  > A deviation is a failure of a control, not a misstatement. It may increase the risk of misstatement, which the auditor addresses with further procedures.
+
+A Type 2 report describes each test and its results, including deviations, even when the service auditor concludes that the control objectives were achieved and gives an unmodified opinion. The user auditor asks a narrower question: whether the controls it plans to rely on operated well enough to support its risk assessment. Here 3 of 40 additions lacked approval, so Panda's auditor considers why, whether the lapses were isolated, and how they affect its planned reliance, and it may test Panda's own controls over new employees or do more substantive work on payroll.
+
+</MultipleChoice>
+
 ---
 
 ## Complementary User Entity Controls {/* #complementary-user-entity-controls */}
@@ -312,5 +421,94 @@ Kodiak Partners' auditor relied on a SOC 1 Type 2 report from Kodiak's investmen
   > An emphasis-of-matter paragraph draws attention to a matter presented in the financial statements. The service auditor's work is not such a matter.
 
 The user auditor remains fully responsible for the opinion, and the SOC report is evidence like any other. In a report containing an unmodified opinion, the user auditor does not refer to the service auditor's work unless law or regulation requires it, because a reference could be misread as dividing responsibility or as a qualification. If a reference is relevant to explaining a modified opinion, the report states that the reference does not diminish the user auditor's responsibility for the opinion.
+
+</MultipleChoice>
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+The cloud provider that hosts Ursa Security's customer data wants to post a report on its public website so that anyone considering its services can see that an independent CPA examined its controls over security and availability. Which report fits this purpose?
+
+- A SOC 1 Type 1 report
+  > SOC 1 reports address controls relevant to user entities' financial reporting, and their use is restricted to the service organization, its user entities, and their auditors.
+- A SOC 1 Type 2 report
+  > A Type 2 report adds tests of operating effectiveness, but a SOC 1 report is still about financial reporting and is restricted in use.
+- A SOC 2 Type 2 report
+  > A SOC 2 report covers security and availability, but it includes a detailed description of tests and results and is restricted to specified parties with knowledge of the system.
+- [o] A SOC 3 report
+  > A SOC 3 report covers the same Trust Services Criteria as SOC 2 in a short general-use report, so it can be posted for anyone to read.
+
+SOC 1 reports address controls relevant to user entities' financial reporting and go to the service organization, its user entities, and their auditors. SOC 2 reports address the Trust Services Criteria (security, plus availability, processing integrity, confidentiality, or privacy when relevant) and go to specified parties with sufficient knowledge of the system. SOC 3 reports cover the same criteria as SOC 2 without the detailed tests and results, for general use, which suits a public website.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co.'s year ends December 31, Year 2. The SOC 1 Type 2 report from Bear's payroll processor covers October 1, Year 1, through March 31, Year 2, and reports no deviations. Bear's auditor plans to rely on the processor's controls for all of Year 2. What is the main limitation of the report for this purpose?
+
+- [o] Its tests cover only the first three months of Bear's year
+  > A Type 2 report supports reliance only for the period its tests cover. Here that is January through March of Year 2, leaving nine months for which the auditor needs other evidence.
+- It is a Type 2 report rather than a Type 1 report
+  > A Type 2 report is what the auditor needs for reliance, because it includes tests of operating effectiveness. A Type 1 report includes none.
+- Its period includes three months of the prior year
+  > The months from Year 1 are simply not relevant to the Year 2 audit. They do not weaken the evidence for the months of Year 2 that the report covers.
+- It does not describe the tests the service auditor performed
+  > A Type 2 report does describe the service auditor's tests and results. That is what makes it useful for reliance.
+
+The user auditor checks whether a Type 2 report's period is appropriate for its purposes. This report overlaps Bear's year only from January through March, and the time since those tests grows as the year goes on. To rely on the processor's controls for all of Year 2, the auditor needs evidence about April through December, such as the processor's next report if it is available in time, a bridge letter together with tests of Bear's own controls over the processor's output, or more substantive procedures.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Partners uses a service organization to process its investment transactions, and Kodiak's auditor has obtained the service organization's SOC 1 Type 2 report. Which of the following must the auditor ask Kodiak's management?
+
+- Whether the service auditor is independent of Kodiak
+  > The independence that matters is the service auditor's independence from the service organization, and the user auditor evaluates it itself rather than asking Kodiak's management.
+- [o] Whether the service organization reported any fraud affecting Kodiak
+  > The user auditor asks user entity management whether the service organization has reported, or management is otherwise aware of, any fraud, noncompliance with laws and regulations, or uncorrected misstatements affecting the user entity's financial statements.
+- Whether Kodiak's management prepared the system description
+  > Service organization management, not Kodiak's, prepares the description of the system.
+- Whether Kodiak's management has tested the service organization's controls
+  > User entity management monitors the service organization and performs the complementary user entity controls. It is not expected to test the service organization's controls.
+
+Besides evaluating the SOC report, the user auditor asks user entity management whether the service organization has reported to it, or management is otherwise aware of, any fraud, noncompliance with laws and regulations, or uncorrected misstatements affecting the user entity's financial statements, and evaluates how any such matters affect the audit. Matters at the service organization can affect the user entity's statements even when the SOC report is clean.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+A payroll processor's SOC 1 report uses the carve-out method for the data center company that hosts the processor's system. Besides describing the data center's services, what does the processor's description of its system include about the data center?
+
+- The data center's controls, with the service auditor's tests and results
+  > That describes the inclusive method. Under the carve-out method, the data center's controls are excluded from the description and from the service auditor's tests.
+- The controls that the processor's customers must perform themselves
+  > Those are complementary user entity controls, performed by the user entities, not by the data center.
+- [o] The controls the processor assumes the data center performs
+  > Under the carve-out method, the description identifies complementary subservice organization controls: the controls the service organization assumes the subservice organization performs.
+- Nothing more, since carved-out services are left out entirely
+  > The data center's services are still described. Only its controls are excluded from the description and the tests.
+
+Under the inclusive method, the subservice organization's relevant controls are in the description and the service auditor's tests. Under the carve-out method, its services are described but its controls are left out, and the description identifies the complementary subservice organization controls that the service organization assumes the subservice organization performs. A user auditor for whom those controls are relevant obtains evidence about them from another source, such as the data center's own SOC 1 report.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Ursa Security, a nonissuer, uses a service organization to process its fixed asset additions and calculate depreciation. The service organization has no SOC 1 report. Ursa keeps copies of every purchase invoice and of the depreciation schedules the service organization sends, and the auditor vouches the additions to the invoices and recalculates depreciation, obtaining sufficient appropriate evidence. No misstatements are found. Which opinion should the auditor express?
+
+- A disclaimer of opinion, because no controls could be tested
+  > A disclaimer is for a scope limitation whose possible effects are material and pervasive. The auditor obtained sufficient appropriate evidence substantively, so there is no scope limitation.
+- A qualified opinion, because no SOC 1 report was available
+  > A missing SOC report is not a scope limitation when the auditor can obtain sufficient appropriate evidence in other ways, as it did here.
+- An unmodified opinion with an other-matter paragraph about the service organization
+  > Nothing about the service organization needs to be communicated in the report, and an other-matter paragraph is not used to describe how the auditor obtained its evidence.
+- [o] An unmodified opinion that makes no reference to the service organization
+  > The auditor obtained sufficient appropriate evidence from Ursa's own records, so it expresses an unmodified opinion, and the report does not refer to the service organization or its work.
+
+When no suitable SOC report is available, the user auditor can obtain evidence in other ways, including more substantive procedures on the records the user entity keeps. Ursa's invoices and depreciation schedules let the auditor test the additions and depreciation directly, so the lack of a SOC 1 report does not limit the scope of the audit. With sufficient appropriate evidence and no misstatements, the opinion is unmodified, and it makes no reference to the service organization.
 
 </MultipleChoice>

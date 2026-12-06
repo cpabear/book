@@ -41,6 +41,37 @@ The kind of software affects which risks arising from IT matter. A packaged appl
 
 </MultipleChoice>
 
+### Cloud Computing Arrangements {/* #cloud-computing-arrangements */}
+
+In a **cloud computing** arrangement, the entity uses computing resources that a provider owns and runs. Three service models are common, and they differ in how much of the IT environment the provider manages:
+
+| Model | The provider manages | The entity still manages |
+|---|---|---|
+| **Infrastructure as a service (IaaS)** | Data centers, servers, storage, and networks | Operating systems, databases, applications, user access, and data |
+| **Platform as a service (PaaS)** | The infrastructure plus the operating systems and other software that applications run on | The applications it builds or installs, user access, and data |
+| **Software as a service (SaaS)** | The infrastructure, the platform, and the application itself | User access, configuration settings, and its own data |
+
+Moving to the cloud shifts some general IT controls to the provider, but never all of them. Even in a SaaS arrangement, where the provider runs and changes the application, the entity decides who gets access and what each user can do, sets up the application's configuration, and remains responsible for the data it enters and the reports it uses. For the controls the provider performs, such as physical security, backups, and changes to the application's code, the auditor usually looks to the provider's SOC 1 report. For the controls the entity keeps, the auditor obtains an understanding at the entity, as with any other application.
+
+**Example:** Ursa Security moves its billing to a SaaS application. The provider patches the servers and releases new versions of the software. Ursa's billing manager approves each new user, assigns roles, and sets the rules that determine when an invoice is generated.
+
+<MultipleChoice>
+
+Kodiak Corp. runs its general ledger on a software-as-a-service (SaaS) application. The provider hosts the application in its own data centers and develops and releases all changes to the software. Kodiak's auditor plans to use the provider's SOC 1 Type 2 report. Which general IT control is most likely Kodiak's own responsibility rather than the provider's?
+
+- [o] Approving and removing users' access to the application
+  > Even in a SaaS arrangement, the customer decides who may use the application and what each user can do. Kodiak grants, changes, and removes its own users' access.
+- Backing up the application's databases and testing recovery
+  > The SaaS provider runs the infrastructure and databases, so backup and recovery are among the controls its SOC 1 report would cover.
+- Restricting physical access to the servers that run the application
+  > The servers sit in the provider's data centers, so physical security is the provider's responsibility.
+- Testing changes to the application's code before release
+  > The provider develops and releases the changes, so change management over the code is its responsibility, covered by its SOC 1 report.
+
+In a SaaS arrangement, the provider manages the infrastructure, the platform, and the application itself, including physical security, backups, and changes to the code. The customer still manages user access, the application's configuration settings, and its own data. The auditor looks to the provider's SOC 1 report for the provider's controls and obtains its understanding of the controls Kodiak keeps, such as access management, at Kodiak.
+
+</MultipleChoice>
+
 ---
 
 ## General IT Controls and Application Controls {/* #general-it-controls-and-application-controls */}
@@ -102,6 +133,31 @@ Access management rests on least privilege, segregation of incompatible access, 
 
 </MultipleChoice>
 
+#### Privileged Access {/* #privileged-access */}
+
+Some users need more power than others. System administrators can create users and change their permissions, database administrators can change data directly in the database, and an application may have a "superuser" role that can do almost anything. This **privileged access** is necessary to keep systems running, but it is also the most dangerous access an entity grants, because a privileged user can go around application controls entirely: change a vendor's bank account without the approval workflow, edit a posted transaction, give its own account a role it should not have, or, if logging is weak, erase the trail.
+
+Because privileged access cannot simply be taken away, the controls aim to limit it and watch it. The entity keeps the number of privileged accounts small and assigns each to a named person rather than a shared login. Administrators use those accounts only for administrative work and ordinary accounts for everything else. Elevated access for a specific task is approved and removed afterward. And privileged activity is logged, with the logs protected from the administrators and reviewed by someone independent of them. An administrator's review of his or her own activity is not a control.
+
+**Example:** Two database administrators at Bear Co. can update the ERP tables directly. Every direct change is written to a log that the administrators cannot edit, and each week the controller traces the logged changes to approved change tickets and investigates any that have none.
+
+<MultipleChoice>
+
+Grizzly Industries' database administrator can change data in the payables tables directly, outside the ERP application and its approval workflow. Management says the access is needed to fix data errors. Which control would best address the risk that the administrator makes unauthorized changes to vendor payment data?
+
+- Requiring the administrator to sign in with multi-factor authentication
+  > Multi-factor authentication confirms who is signing in. It does nothing to limit what an authorized administrator does once signed in.
+- Having the administrator review a log of his own changes each week
+  > A review of one's own activity is not a control. An administrator who made an improper change would not report it.
+- Restricting entry to the server room to IT staff with badges
+  > Physical access controls protect the hardware. The administrator changes data logically, from a workstation.
+- [o] Logging direct changes and having the controller review the log
+  > Privileged access that is needed cannot simply be removed, so it is monitored. A log the administrator cannot edit, reviewed by someone independent such as the controller, reveals unauthorized changes.
+
+Privileged users, such as database administrators, can bypass application controls entirely, for example by changing a vendor's bank account without the approval workflow. Because the access is needed, the controls limit and watch it: few privileged accounts, each assigned to a named person; elevated access approved for specific tasks and then removed; and logs of privileged activity that the administrators cannot alter, reviewed by someone independent of them.
+
+</MultipleChoice>
+
 ### Managing Program and Other Changes {/* #managing-program-and-other-changes */}
 
 Change management controls make sure that changes to applications, databases, and infrastructure are authorized, tested, approved, and documented before they reach the live (production) environment. Key elements are formal change requests, testing in a separate environment, approval by both IT and the business owner, separation of the development, testing, and production environments, and a rule that the person who wrote a change is not the person who moves it into production. The same discipline applies to developing or acquiring a new system and to converting data from an old system to a new one.
@@ -122,6 +178,73 @@ Ursa Security's change process for its billing system requires a written change 
   > Restricting programmers' access to production supports the separation of development and production. The gap is the migration step they still perform.
 
 Change management controls make sure that changes to applications, databases, and infrastructure are authorized, tested, approved, and documented before they reach production. Key elements are formal change requests, testing in a separate environment, approval by IT and the business owner, separation of the development, testing, and production environments, and a rule that the person who wrote a change is not the person who moves it into production. Ursa's process has every element but the last, so the code that runs in production may not be the code that was tested and approved.
+
+</MultipleChoice>
+
+#### Emergency Changes {/* #emergency-changes */}
+
+Sometimes a problem in production cannot wait for the normal process. If the billing system stops generating invoices at midnight, someone has to fix it before morning, without days of testing and sign-offs. Most entities allow such **emergency changes** through a faster path, and that path is a common weak spot: a route that skips the usual controls can become the way changes are routinely made.
+
+A well-controlled emergency process keeps the shortcut temporary and visible. A programmer receives access to production only for the fix, often through a special account that is logged and disabled as soon as the fix is in place. The change is documented when it is made. Then, promptly (often by the next business day), it goes back through the normal controls: it is tested, and the IT manager and the business owner review and approve it after the fact, so that an inappropriate change is caught and reversed. Management also watches how many changes use the emergency path, because a rising count suggests that people are using it to avoid the normal process.
+
+**Example:** On a Saturday night, Panda Records' payment program fails. The on-call programmer receives a temporary production account, fixes the code, and records the change, and the account is disabled when the fix is done. On Monday, the change is tested, and the IT manager and the controller approve it.
+
+<MultipleChoice>
+
+Ursa Security allows emergency changes to its billing system when a problem must be fixed before the normal change process could be completed. A programmer receives temporary access to the live system, makes the fix, and records it in the change log. Which additional control is most important for these changes?
+
+- Recording how long each emergency fix took to complete
+  > Timing information does not show whether the change was appropriate. The risk is an untested, unapproved change in production.
+- Having a second programmer watch over each fix as it is made
+  > Another programmer is not the business owner and does not test or approve the change. A colleague's observation leaves no tested, approved record of what went into production.
+- [o] Testing and approving each change soon after it is made
+  > The emergency path skips testing and approval only temporarily. Sending each change back through those controls promptly catches an inappropriate change and keeps the shortcut from becoming a back door.
+- Limiting emergency changes to nights and weekends
+  > When a change is made does not matter. What matters is that it is tested and approved after the fact.
+
+Emergency changes skip the normal process so that urgent problems can be fixed, which makes the emergency path a common weak spot. Good controls keep the shortcut temporary and visible: access to production only for the fix, documentation when the change is made, and prompt testing and approval afterward by IT and the business owner. Management also watches the number of emergency changes, since a rising count suggests the normal process is being avoided.
+
+</MultipleChoice>
+
+#### Data Conversion {/* #data-conversion */}
+
+When an entity replaces a system, it moves its balances and master data (open invoices, customer and vendor files, the fixed asset register) from the old system to the new one. A **data conversion** can introduce errors into thousands of records at once: records dropped, amounts truncated, fields mapped to the wrong place. The entity's controls over conversion therefore focus on proving that what arrived matches what left. Typical controls compare record counts and control totals (the number of open invoices and their total, say) between the old system and the new, investigate every difference, and have the business owner sign off before the new system goes live. Some entities also run both systems side by side for a period, a **parallel run**, and compare their results.
+
+For the auditor, a conversion during the year is a significant change that affects the risk assessment, and it also splits the year in two. The auditor tests controls for the period in which it intends to rely on them, and the old system's controls and the new system's are different controls: evidence about one says nothing about the other. To rely on controls for the whole year, the auditor needs evidence about each system for the months it was used, plus evidence that the balances were converted completely and accurately. Otherwise, it relies on controls only for part of the year and responds substantively for the rest.
+
+**Example:** Polar Inc. moves its receivables to a new ERP system on July 1. Before go-live, the accounting team agrees the 4,812 open invoices and their total of \$9.6 million in the new system to the old system's closing report, and the controller signs off.
+
+<MultipleChoice>
+
+Bear Co. will move its fixed asset register to a new ERP system at the start of Year 2. Which control would best ensure that the register is converted completely and accurately?
+
+- Backing up all of the old system's data before the conversion
+  > A backup lets Bear recover if the conversion fails. It does not show that the records that arrived in the new system match those that left the old one.
+- [o] Agreeing record counts and cost totals between the two systems
+  > Comparing the number of assets and their total cost, and investigating every difference, shows whether records were dropped, duplicated, or changed in conversion.
+- Obtaining the software vendor's certification of its conversion tool
+  > A certification says the tool can work, not that Bear's data was converted correctly. Mapping errors and dropped records are specific to Bear's data.
+- Training the fixed asset accountant on the new system before go-live
+  > Training helps people use the new system. It does not check the data moved into it.
+
+A data conversion can introduce errors into many records at once, so the controls focus on proving that what arrived in the new system matches what left the old one. Typical controls agree record counts and control totals between the systems, investigate differences, and have the business owner sign off before go-live. Some entities also run the two systems in parallel for a period and compare the results.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Industries replaced its payroll system on July 1, Year 2. Its auditor plans to rely on automated payroll controls for all of Year 2. In October, the auditor tested the automated controls in the new system and found them effective, and the general IT controls over the new system were effective for the rest of the year. The auditor also has evidence that the data conversion was reconciled and approved. What else does the auditor need in order to rely on payroll controls for the whole year?
+
+- No further evidence, since the new system's controls are effective
+  > The new system ran only from July. Evidence about its controls says nothing about the system Grizzly used from January through June.
+- A second test of the new system's controls at year-end
+  > With effective general IT controls, one test of an automated control supports reliance for the months the new system operated. The gap is in the first half of the year.
+- Management's written representation about the old system's controls
+  > A representation does not provide evidence that controls operated effectively. The auditor needs tests of the old system's controls.
+- [o] Tests of the old system's controls for January through June
+  > The auditor tests controls for the period in which it intends to rely on them. Relying for the full year requires evidence about the controls that operated in each part of it.
+
+The auditor tests controls for the particular time, or throughout the period, for which it intends to rely on them. When a system is replaced during the year, the old system's controls and the new system's are different controls, so the auditor needs evidence about each for the months it operated, plus evidence that balances were converted completely and accurately. Without tests of the old system's controls, Grizzly's auditor can rely on controls only for July through December and must respond substantively for the first half of the year.
 
 </MultipleChoice>
 
@@ -355,5 +478,94 @@ During risk assessment for Polar Inc., a nonissuer, the auditor learns that prog
   > Without effective program change controls, no one can be sure the matching logic and the edit check worked the same way all year, so one test no longer covers the period.
 
 Automated controls perform consistently only if their programs cannot be changed without authorization. A weakness in program change controls therefore undermines every automated control and system-generated report in the affected application, not just one. The auditor either obtains other evidence that the controls operated throughout the period or, more often, moves toward a substantive approach, and evaluates the weakness as a control deficiency.
+
+</MultipleChoice>
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Polar Inc.'s auditor reviews the access rights that users have in Polar's ERP system. Which user's access should concern the auditor most?
+
+- [o] An accounts payable clerk who can add vendors and release payments
+  > Adding a vendor and paying it are incompatible duties. The clerk could set up a fictitious vendor and pay it without anyone else's involvement.
+- A purchasing agent who can create purchase orders but not approve them
+  > Creating purchase orders without being able to approve them is ordinary access for a purchasing agent. Someone else's approval is still required.
+- A sales manager who can view, but not change, customer credit limits
+  > Read-only access to credit limits lets the manager do the job without being able to change the limits, which is least privilege at work.
+- A payroll clerk who can enter hours but cannot change pay rates
+  > Entering hours is the clerk's job, and leaving pay rate changes to someone else separates incompatible duties.
+
+Access management rests on least privilege and the segregation of incompatible access. A clerk who can both create a vendor in the master file and release payments can pay a fictitious vendor with no one else in a position to notice. Each of the other users has access limited to the job, with approvals or changes left to someone else.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co.'s payroll application includes the following controls. Which of them is an output control?
+
+- A check that rejects any time card showing more than 80 hours
+  > Rejecting unreasonable data as it is entered is a limit check, an input control.
+- A sequence check that flags gaps in paycheck numbers during processing
+  > Flagging missing or duplicate document numbers as transactions are processed is a processing control.
+- [o] Delivery of the payroll register only to the payroll manager
+  > Output controls make sure results are complete and accurate and reach only authorized people. Restricting who receives a sensitive report is an output control.
+- A check digit that verifies each employee number as it is keyed
+  > A check digit catches errors in identification numbers at entry, so it is an input control.
+
+Application controls are grouped by the stage of processing they address. Input controls, such as limit checks, check digits, validity checks, and batch totals, make sure data entered is complete, accurate, and authorized. Processing controls, such as run-to-run totals and sequence checks, make sure entered data is processed completely and accurately. Output controls, such as reconciling output totals to input totals, restricting the distribution of reports, and reviewing exception reports, make sure results are complete and accurate and reach only authorized people.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp.'s credit manager reviews a system-generated aged receivables report each month and follows up on every customer balance more than 90 days past due. Kodiak's auditor plans to rely on this review in assessing the risk of material misstatement for the allowance for credit losses. Besides how the credit manager performs the review, what must the auditor obtain evidence about?
+
+- The credit manager's initials on each month's report
+  > Initials show that someone looked at the report. They do not show that the report lists every customer and ages each balance correctly.
+- [o] Whether the aged receivables report is complete and accurate
+  > The review is only as good as the report it uses. When a control uses information produced by the entity, the auditor obtains evidence that the information is complete and accurate.
+- Whether the review could be replaced by an automated control in the ERP
+  > Whether an automated control would work better is a question for management. The auditor tests the control Kodiak has.
+- Whether each customer agrees with its balance at year-end
+  > Confirming balances is a substantive test of existence. It does not show whether the report the review depends on is reliable.
+
+A manual control that works from a system report depends on IT more than it seems. When a control or a substantive procedure uses information produced by the entity, the auditor obtains evidence that the information is complete and accurate, for example by testing the logic of the aging report and the general IT controls over the application that produces it. Without that evidence, the review could miss past-due balances that the report leaves out or ages wrongly.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. uses an AI tool to estimate the allowance for credit losses on its small customer accounts. The tool's estimates look precise, but no one at Bear can explain how any particular estimate was produced. Which control would best address the risk that the tool's estimates are wrong?
+
+- Encrypting the customer data that the tool reads and stores
+  > Encryption protects the confidentiality of data. It does nothing to show that the estimates are right.
+- Backing up the model and its data to a second site each night
+  > Backups let Bear recover the tool if it is lost. They do not test whether its outputs are accurate.
+- Limiting access to the tool and its training data to two data scientists
+  > Restricting access reduces the risk of unauthorized changes, but a model used exactly as intended can still produce wrong estimates.
+- [o] Reviewing the estimates against actual losses before they are recorded
+  > Outputs that are hard to explain can be wrong while looking authoritative. Management review of the outputs before they are recorded, informed by how the tool's past estimates compared with actual losses, addresses that risk directly.
+
+For the auditor, an AI tool is another IT application with some distinctive risks: outputs that depend on the quality of the data, models that can be retrained outside change management, outputs that are hard to explain or simply wrong, and bias learned from the data. The controls follow the general IT control pattern of access, change management, and monitoring of performance, plus management review of the tool's outputs before they are recorded. Comparing the tool's past estimates with actual losses is the most direct check on its accuracy.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries sells its products only through its website. About 300,000 orders a year are accepted, priced, shipped, billed, and recorded electronically, with no paper documents at any step. Panda's auditor would prefer a substantive approach to revenue. Which conclusion is most appropriate?
+
+- Substantive procedures can always replace tests of controls
+  > A substantive approach is usually available when controls are weak, but not always. When processing is highly automated with little or no paper trail, substantive procedures alone may not provide sufficient appropriate evidence.
+- [o] Controls over the processing may need to be tested
+  > With large volumes processed electronically and no paper trail, substantive procedures alone may not provide sufficient appropriate evidence, and the auditor then must test the controls over that processing.
+- The auditor must disclaim an opinion for lack of paper evidence
+  > Electronic records can be audit evidence. The question is how to obtain enough of it, not whether the audit can be done.
+- Automated controls can be relied on without being tested
+  > Automated controls perform consistently only if the general IT controls are effective, and the auditor must test them before relying on them.
+
+When IT controls are effective, the auditor can combine tests of controls with reduced substantive procedures; when they are not, it generally moves toward a substantive approach. That fallback has a limit: when an entity processes large volumes of transactions electronically with little or no paper trail, substantive procedures alone may not provide sufficient appropriate evidence. For Panda's revenue, the auditor will likely need to test the automated controls over order processing, together with the general IT controls that support them.
 
 </MultipleChoice>

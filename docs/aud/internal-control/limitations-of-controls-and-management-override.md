@@ -136,6 +136,31 @@ Management override is different from a control deficiency. A deficiency means a
 
 </MultipleChoice>
 
+### Override Versus Management Intervention {/* #override-versus-management-intervention */}
+
+Not every departure from a prescribed control is override. COSO distinguishes **management override**, the overruling of prescribed policies or procedures for an illegitimate purpose (personal gain, or making the entity's financial condition or compliance status look better than it is), from **management intervention**, a departure from prescribed policies or procedures for a legitimate purpose. Intervention is often necessary, because routine controls are built for routine transactions, and a nonrecurring or nonstandard transaction might be handled badly if the system were left to process it alone.
+
+What separates the two is the purpose, and the way the departure is handled usually reveals it. Legitimate intervention is done in the open: the reason is documented, the action is approved by someone with the authority to approve it, and the people who should know about it are told. Override is usually concealed, comes with little or no explanation, often falls near the end of a period, and is aimed at a reported result or a personal benefit.
+
+**Example:** A court orders Bear Co. to pay a \$250,000 settlement within two days, but the normal disbursement cycle takes a week. The CFO approves a manual wire transfer outside the usual process, documents the court order and the reason for the exception, and reports it to the audit committee. That is intervention. Had the CFO instead told the accounting staff to leave the settlement out of the year's records and to tell no one, it would be override.
+
+<MultipleChoice>
+
+Which of the following actions by Kodiak Corp.'s management is management intervention rather than management override?
+
+- The CFO has December repair invoices held until January so the year meets its profit target
+  > Delaying expenses to reach a profit target serves an illegitimate purpose, a better-looking presentation of results. That is override.
+- The CEO approves an unusual payment to a company owned by the CEO's spouse and tells no one
+  > A concealed payment that benefits the CEO's own family is override for personal gain.
+- [o] The CFO approves an urgent payment outside the usual cycle and documents why for the board
+  > Departing from a prescribed procedure for a legitimate purpose, openly, with the reason documented and reported, is management intervention.
+- The controller lengthens useful lives at year-end at the CEO's request, giving no reason
+  > An unexplained change in an estimate at year-end, at the CEO's request, has the marks of override aimed at reported results.
+
+COSO distinguishes management override, the overruling of prescribed policies or procedures for illegitimate purposes such as personal gain or a better-looking presentation of results, from management intervention, a departure for legitimate purposes, often to handle a nonrecurring or nonstandard transaction the routine controls were not built for. The purpose is what separates them, and the handling usually reveals it: intervention is documented and disclosed to the people who should know, while override is concealed and aimed at a result.
+
+</MultipleChoice>
+
 ---
 
 ## How Management Override Happens {/* #how-management-override-happens */}
@@ -229,6 +254,48 @@ Significant unusual transactions are outside the normal course of business or ot
 
 </MultipleChoice>
 
+### Other Override Techniques {/* #other-override-techniques */}
+
+The three methods above are the ones the required procedures target, but AU-C 240 lists other techniques management can use to override controls. Management can **omit, advance, or delay** the recognition of transactions and events that occurred during the period, for example by keeping the books open after year-end so that January shipments are recorded as December sales, or by holding December vendor invoices until January. It can **conceal or fail to disclose** facts that affect the amounts recorded, such as a side agreement that lets a customer return goods it cannot resell. And it can enter into complex transactions structured to misrepresent the entity's financial position or performance, or alter the records and terms of significant and unusual transactions.
+
+Each technique calls for a response aimed at it. Timing manipulation is tested through cutoff procedures: comparing the shipping dates of sales recorded in the last days of the year with the dates they were recorded, reviewing returns and credit memos issued after year-end, and examining payments made after year-end for liabilities that belonged in the old year. Side agreements are hard to find in the entity's own records, because keeping them out of the records is the point. So the auditor goes outside the entity, confirming the relevant terms of significant sales directly with customers, including the absence of side agreements, and asks people outside accounting, such as sales staff, about unusual terms.
+
+**Example:** At the CFO's direction, Grizzly Industries' payables clerk holds \$90,000 of invoices for repairs performed in December, Year 2, and records them as Year 3 expenses. Year 2 pretax income is overstated by \$90,000 and Year 3 pretax income is understated by the same amount. The error reverses over the two years, but each year's financial statements are misstated.
+
+<MultipleChoice>
+
+Polar Inc.'s CFO keeps the Year 2 sales journal open until January 8, Year 3. Goods shipped from January 1 through January 8, Year 3, are recorded as Year 2 sales of \$500,000, and their cost of \$350,000 is recorded as Year 2 cost of goods sold. Polar's usual gross margin on its other sales is 32%. Ignore income taxes. By what amount is Polar's Year 2 pretax income overstated?
+
+- \$0
+  > The misstatement reverses in Year 3, when the sales should have been recorded, but Year 2 income is still overstated. Each year's statements must be right on their own.
+- [o] \$150,000
+  > Year 2 includes \$500,000 of revenue and \$350,000 of cost of goods sold that belong to Year 3, so pretax income is overstated by the \$150,000 gross profit on those sales.
+- \$160,000
+  > This applies Polar's usual 32% margin to the sales. The actual cost of these goods was recorded, so the overstatement is their actual gross profit.
+- \$500,000
+  > This counts the revenue but ignores the \$350,000 cost of goods sold that was also moved into Year 2.
+
+Keeping the books open after year-end advances the next year's sales into the current year, one of the override techniques AU-C 240 describes. Year 2 revenue is overstated by \$500,000 and Year 2 cost of goods sold by \$350,000, so Year 2 pretax income is overstated by \$500,000 - \$350,000 = \$150,000, and Year 3 pretax income is understated by the same amount. Cutoff tests that compare shipping dates with recording dates for sales near year-end are the usual way to detect it.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. recorded large sales to three distributors in the last week of Year 2. Bear's sales staff were under pressure to meet an annual target, and the auditor suspects that management may have given the distributors unrecorded rights to return any goods they do not resell. Which procedure would best address this risk?
+
+- Asking the CFO whether Bear has made any side agreements
+  > A side agreement made at management's direction would not be disclosed by management. Inquiry of management alone cannot address the risk.
+- Recalculating the prices and extensions on the sales invoices
+  > Recalculation tests the arithmetic of the invoices. A side agreement changes the terms of the sale, not its arithmetic.
+- Vouching the recorded sales to signed sales orders, invoices, and shipping documents
+  > Bear's own documents show the sale as recorded. A side agreement is kept out of them, which is why it is hard to find inside the entity.
+- [o] Confirming the terms with the distributors, including any side agreements
+  > Side agreements are concealed from the entity's records, so the auditor goes to the other party. Confirming the relevant terms of the sales, including the absence of side agreements, tests whether undisclosed terms exist.
+
+Concealing facts that affect recorded amounts, such as a side agreement that grants a right of return, is one of the techniques management can use to override controls. Because the point of a side agreement is that it stays out of the entity's records, procedures inside Bear will not find it. The auditor confirms the relevant terms directly with the customers, including the absence of side agreements, and can also review returns and credit memos issued after year-end and ask sales staff about unusual terms.
+
+</MultipleChoice>
+
 ---
 
 ## Required Audit Procedures {/* #required-audit-procedures */}
@@ -268,6 +335,48 @@ Using data analytics on all of Grizzly Industries' journal entries for the year,
   > The entry is in a round amount, made after the close, by someone who does not normally make entries. Each is a characteristic associated with fraudulent entries.
 
 To respond to the risk of management override, the auditor tests journal entries and other adjustments, focusing on the end of the period and considering entries throughout it. Characteristics associated with fraudulent entries include entries to unrelated, unusual, or seldom-used accounts; entries by people who do not normally make entries; entries recorded at the end of the period or after closing with little or no explanation; round numbers or consistent ending digits; and entries with no account number. The CFO's entry shows three of these at once.
+
+</MultipleChoice>
+
+#### Finding Every Entry and Adjustment {/* #finding-every-entry-and-adjustment */}
+
+Journal entry testing can find an inappropriate entry only if the entry is in the population the auditor selects from, and management that wants to hide an entry has every reason to keep it out of the listing the auditor receives. So before selecting entries, the auditor obtains evidence that the population is **complete**. The listing is information produced by the entity, and a common test is a roll-forward: for each account, the auditor starts with the opening balance, adds the activity in the listing, and agrees the result to the closing balance in the trial balance. An account that does not roll forward means that entries are missing from the listing, or that the listing contains entries that never posted.
+
+The population is also wider than the general ledger. AU-C 240 requires the auditor to test journal entries recorded in the general ledger **and other adjustments** made in preparing the financial statements, including entries posted directly to financial statement drafts. Consolidating entries, eliminations, reclassifications, and top-side adjustments often live in a spreadsheet or a consolidation system rather than in the ledger. They are made late, by senior people, with little review, which is the profile of the entries that override produces.
+
+**Example:** Polar Inc.'s auditor rolls the year's journal entry listing forward from the opening trial balance and finds that the activity in the revenue account falls \$410,000 short of the change in its balance. The IT department explains that one batch of manual entries was left out of the export. The auditor obtains the missing batch and adds it to the population before running its selection criteria.
+
+<MultipleChoice>
+
+Before running its selection criteria on Grizzly Industries' journal entries for the year, the auditor wants evidence that the listing of entries exported by Grizzly's IT department is complete. Which procedure provides the best evidence?
+
+- Asking the IT manager to confirm in writing that the export is complete
+  > A written statement from the entity is a representation, not a test of the listing. Management that wanted to hide entries would also control the export.
+- Vouching a sample of entries in the listing to their supporting documents
+  > Vouching starts from entries in the listing, so it cannot find entries that were left out of it.
+- [o] Rolling opening balances forward with the listing to the trial balance
+  > If each account's opening balance plus the activity in the listing equals its closing balance in the trial balance, no entries posted to the ledger are missing from the listing.
+- Comparing the number of entries with the prior year's listing
+  > A similar count in both years says little. A missing batch could easily hide in normal year-to-year variation.
+
+Journal entry testing can find an inappropriate entry only if the entry is in the population the auditor selects from. The listing is information produced by the entity, so the auditor obtains evidence that it is complete, typically by rolling each account's opening balance forward with the activity in the listing and agreeing the result to the closing trial balance. Differences point to entries missing from the listing, which the auditor obtains before making its selections. Adjustments made outside the general ledger must be gathered as well.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp., a nonissuer, prepares its consolidated financial statements in a spreadsheet. After its subsidiaries' general ledgers are closed, the CFO records a \$1.1 million reclassification and two consolidating adjustments directly in the spreadsheet. None of these entries appears in any general ledger. How should the auditor treat them in testing journal entries and other adjustments?
+
+- Exclude them, because the test covers only general ledger entries
+  > The test also covers other adjustments made in preparing the financial statements, including entries posted directly to financial statement drafts.
+- [o] Include them as other adjustments made in preparing the statements
+  > AU-C 240 requires testing journal entries in the general ledger and other adjustments made in preparing the financial statements, so consolidating entries and top-side adjustments are part of the population.
+- Include only the reclassification, since it is the only one over \$1 million
+  > No dollar threshold keeps an adjustment out of the population. The auditor gathers every entry and adjustment and then applies its selection criteria.
+- Exclude them, unless the engagement is an integrated audit
+  > The requirement applies to every audit under AU-C 240, not just integrated audits of issuers.
+
+The population for journal entry testing is wider than the general ledger. Consolidating entries, eliminations, reclassifications, and top-side adjustments recorded only in a consolidation spreadsheet are other adjustments made in preparing the financial statements, and AU-C 240 specifically includes entries posted directly to financial statement drafts. These adjustments are often made late, by senior people, with little review, which is the profile of the entries override produces, so the auditor includes all of them.
 
 </MultipleChoice>
 
@@ -322,6 +431,29 @@ In December, Honey Entertainment records \$5 million of revenue from a consultin
   > Withdrawal may become appropriate in rare cases, but the auditor first evaluates the effect on the statements and communicates with those charged with governance.
 
 For significant transactions outside the normal course of business, the auditor evaluates whether the business rationale, or its absence, suggests that they were entered into to engage in fraudulent financial reporting or to conceal misappropriation of assets, considering whether the terms are arm's-length and whether related parties or entities with little substance are involved. Honey's contract fails on every count, so the auditor evaluates the effect on the financial statements and communicates the matter to those charged with governance.
+
+</MultipleChoice>
+
+#### Procedures for Significant Unusual Transactions {/* #procedures-for-significant-unusual-transactions */}
+
+Evaluating the business rationale takes more than asking management for it. PCAOB AS 2401 spells out the procedures, and the same work supports the evaluation under AU-C 240. The auditor reads the underlying documentation, such as contracts and board minutes, and evaluates whether the terms are consistent with management's explanations and the other evidence. It determines whether the transaction was **authorized and approved** in accordance with the entity's established policies and procedures. And when the entity depends on the other party to pay a significant receivable, honor a guarantee, or perform under a loan commitment or supply arrangement, it evaluates that party's **financial capability**. A sale to a buyer that has no way to pay except with money from the seller, or by reselling the asset it bought, may have no economic substance at all.
+
+**Example:** In December, Panda Industries sells a warehouse with a carrying amount of \$2.5 million for \$4 million, receiving \$200,000 in cash and a \$3.8 million note. The buyer was formed in November and has no other assets. Panda's auditor reads the sale agreement and the board minutes and finds that the board never approved the sale, although Panda's policy requires board approval for any sale of property over \$1 million. The buyer's financial information shows that it could pay the note only by reselling the warehouse. The auditor questions whether the sale, and its \$1.5 million gain, has substance, and raises the matter with those charged with governance.
+
+<MultipleChoice>
+
+In the last week of Year 2, Ursa Security sells an office building with a carrying amount of \$3 million for \$5 million. It receives \$250,000 in cash and a note for the rest from a buyer that was formed a month earlier and has no other assets. The sale turns Ursa's loss for the year into a profit. Which procedure would best help the auditor evaluate whether the sale has economic substance?
+
+- [o] Evaluating the buyer's ability to pay the note
+  > The note is 95% of the price. A buyer with no other assets may be able to pay only if the building's value holds or Ursa supplies the money, so the buyer's financial capability goes to the heart of whether the sale is real.
+- Confirming the note's balance with the buyer at year-end
+  > A confirmation shows that the buyer acknowledges the debt. It says nothing about whether the buyer can pay it.
+- Recomputing the gain from the sale price and the carrying amount
+  > Recomputing the \$2 million gain tests its arithmetic, not whether the transaction behind it has substance.
+- Inspecting the recorded deed that transfers title to the buyer
+  > The deed shows the legal form of the sale. A transaction can transfer title and still lack economic substance.
+
+For a significant unusual transaction, the auditor evaluates whether the business rationale, or its absence, suggests fraudulent financial reporting. That means reading the underlying documents and comparing their terms with management's explanations, determining whether the transaction was authorized and approved under the entity's policies, and, when the entity depends on the other party to pay a receivable or honor another obligation, evaluating that party's financial capability. Ursa's sale is financed almost entirely by a \$4.75 million note from a new buyer with no other assets, so the buyer's ability to pay is the key question.
 
 </MultipleChoice>
 
@@ -396,3 +528,92 @@ The auditor documents the fraud risk assessment and the response to it: the sign
 | **Required procedures** | Test journal entries and adjustments, review estimates for bias (including a retrospective review), and evaluate the business rationale for significant unusual transactions |
 | **Strategy** | Heightened override risk changes the nature, timing, and extent of procedures |
 | **Coming change** | SAS 151 replaces AU-C 240 for periods ending on or after December 15, 2028; not tested before 2029 |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Honey Entertainment's controller proposes having a second employee count the cash at each of its 40 concession stands every evening. The added labor would cost about \$200,000 a year, while cash shortages at the stands average \$15,000 a year. Management decides not to adopt the control and accepts the small shortages. Which inherent limitation of internal control does this decision illustrate?
+
+- Collusion among employees
+  > Collusion is two or more people working together to defeat a control. No one has defeated a control here; management chose not to adopt one.
+- Faulty judgment
+  > Faulty judgment is a wrong decision, for example one made under time pressure or with incomplete information. Management's decision is a reasoned trade-off, and the numbers support it.
+- Management override
+  > Override is management bypassing a control that exists. Management has simply decided not to adopt this one.
+- [o] Cost versus benefit
+  > An entity will not spend more on a control than the risk is worth. Spending \$200,000 a year to prevent \$15,000 of shortages would not make sense, so management accepts the risk.
+
+Internal control provides only reasonable assurance, partly because an entity weighs the cost of a control against the risk it addresses. Honey would spend about \$200,000 a year to address shortages that average \$15,000, so it accepts the shortages. The auditor keeps such choices in mind: where an entity has decided not to control a risk, there is no control for the auditor to rely on.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In planning the audit of Grizzly Industries, the auditor learns that the new CEO has told managers to skip controls that "slow down sales" and has twice overruled the controller on accounting matters. The auditor concludes that the control environment is weak and that the risk of material misstatement is higher at the financial statement level. Which of the following responses is directed at that level?
+
+- [o] Assigning more experienced staff and supervising them more closely
+  > Responses to risks at the financial statement level affect the whole audit. More experienced staff and closer supervision raise the quality of every procedure the team performs.
+- Increasing the sample of sales invoices vouched to shipping documents
+  > This responds to the risk that recorded sales did not occur, a risk for a particular assertion.
+- Performing cutoff tests on sales recorded in the last week of the year
+  > Cutoff testing addresses an assertion-level risk for revenue. It does not respond to a weakness that can affect every account.
+- Recalculating depreciation on the year's equipment additions
+  > Recalculation addresses the accuracy of one expense. A weak control environment calls for responses that cover the whole audit.
+
+Limitations in internal control raise the risk of material misstatement at two levels. A weak control environment, such as a CEO who disregards controls, is pervasive: it undermines every other component and can affect many accounts at once. The auditor responds at the financial statement level with overall responses, such as assigning more experienced staff, increasing supervision, and adding unpredictability, alongside assertion-level procedures for specific risks.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In testing the appropriateness of journal entries and other adjustments for Bear Co., a nonissuer, which of the following does AU-C 240 require the auditor to do?
+
+- Test every manual entry above performance materiality
+  > AU-C 240 sets no dollar threshold and does not require testing every entry above any amount. The auditor chooses selection criteria based on the characteristics of fraudulent entries.
+- Test a sample of entries from every month of the year in every audit
+  > The auditor must consider the need to test entries made throughout the period, but testing every month is not required on every audit.
+- [o] Select entries and adjustments made at the end of the period
+  > Override often happens at the end of a period, so AU-C 240 requires the auditor to select entries and other adjustments made at the end of the reporting period.
+- Have the CFO approve in writing each entry the auditor selects
+  > Management's approval adds nothing to the auditor's evidence, and the CFO may be the person overriding controls.
+
+AU-C 240 requires the auditor to understand the financial reporting process and the controls over journal entries, to ask people involved in financial reporting about inappropriate or unusual activity, to select entries and other adjustments made at the end of the reporting period, and to consider the need to test entries made throughout the period. The auditor then looks for the characteristics associated with fraudulent entries, such as round amounts, unusual accounts, and entries by people who do not normally make them.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In auditing Kodiak Corp.'s Year 3 financial statements, the auditor compares Kodiak's inventory obsolescence reserves at the end of each of the prior three years with the write-downs that followed. Every year, the write-downs exceeded the reserve, by 20% to 25%. Kodiak developed its Year 3 reserve with the same assumptions. How should the auditor respond?
+
+- Require Kodiak to restate the prior years for the shortfalls
+  > Shortfalls against estimates made with the information available at the time do not by themselves mean the prior statements were misstated. The review looks for a pattern, not prior-year errors.
+- Accept the Year 3 reserve, because each past estimate was reasonable when made
+  > Each estimate may have been within a reasonable range, but estimates that fall short year after year are an indicator of management bias that the auditor cannot ignore.
+- Increase the Year 3 reserve by 25% and treat the difference as a misstatement
+  > A pattern of bias is an indicator, not a measure of misstatement. The auditor obtains evidence about the current reserve before concluding whether it is misstated.
+- [o] Assess a higher risk for the reserve's valuation and expand substantive work
+  > The retrospective review revealed a consistent shortfall, which suggests a bias toward understating the reserve. The auditor raises the assessed risk for valuation and obtains more persuasive evidence about the Year 3 reserve.
+
+The retrospective review compares the judgments behind prior-year estimates with how things turned out. A single difference proves nothing, but reserves that fall short year after year, always in the same direction, suggest bias. Kodiak used the same assumptions for Year 3, so the auditor assesses a higher risk of material misstatement for the valuation of the reserve and responds with more substantive work, such as developing an independent estimate, while applying more skepticism to management's assumptions.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc.'s auditor assesses the risk of management override as normal: management is long-tenured, the board is active, and there are no unusual pressures to meet targets. Which of the following must the auditor still perform?
+
+- [o] Evaluating the business rationale for significant unusual transactions
+  > This is one of the three procedures required on every audit, whatever the assessed level of override risk, along with testing journal entries and reviewing estimates for bias.
+- Moving receivables testing from an interim date to year-end
+  > Changing the timing of procedures is a response the auditor adds when the risk of override is elevated. It is not required when the risk is normal.
+- Testing more journal entries than last year, at more of Polar's locations
+  > Expanding the extent of testing is a response to heightened override risk, not a requirement on every audit.
+- Engaging a forensic specialist to review the year's journal entries
+  > Nothing in the standards requires a forensic specialist on every audit. The auditor decides whether one is needed based on the assessed risks.
+
+The three procedures that respond to management override (testing journal entries and other adjustments, reviewing estimates for bias, including a retrospective review, and evaluating the business rationale for significant unusual transactions) are required on every audit, however low the auditor judges the risk. They are a floor, not a ceiling: when the risk is higher than usual, the auditor also changes the nature, timing, and extent of procedures, for example by moving work to year-end and testing more entries.
+
+</MultipleChoice>
