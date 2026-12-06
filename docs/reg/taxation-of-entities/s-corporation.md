@@ -52,6 +52,32 @@ An S corporation must have only eligible shareholders (U.S. citizen or resident 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Kodiak Corp., an S corporation, has the following shareholders on December 31, 2026. Each one is an eligible shareholder.
+
+| Shareholder | Number of persons |
+|---|---:|
+| Unrelated individuals, all U.S. citizens | 90 |
+| One family: a grandmother, her 3 children, their 3 spouses, and her 5 grandchildren | 12 |
+| The estate of a deceased shareholder | 1 |
+| A §501(c)(3) public charity | 1 |
+
+How many shareholders does Kodiak have for purposes of the 100-shareholder limit?
+
+- [o] 93
+  > The 12 family members count as one shareholder, and the estate and the charity count as one each: 90 + 1 + 1 + 1 = 93.
+- 95
+  > This counts each generation of the family as a separate shareholder. A common ancestor, her descendants, and their spouses count as one shareholder across all of their generations, up to six.
+- 96
+  > This counts the 3 spouses as separate shareholders. Spouses of the common ancestor's descendants are members of the family, so they count with it as one.
+- 104
+  > This counts every family member separately. Members of one family, a common ancestor and her descendants plus their spouses, count as a single shareholder.
+
+An S corporation may have no more than 100 shareholders, and members of one family count as one: a common ancestor, her lineal descendants up to six generations, and the spouses of all of them. Kodiak's 12 family members are one shareholder, the estate and the charity are one each, and the 90 unrelated individuals count individually, for 93. Kodiak could add 7 more unrelated shareholders before another sale would end its election.
+
+</MultipleChoice>
+
 ---
 
 ## Election process {/* #election-process */}
@@ -121,6 +147,23 @@ Shareholders holding **more than 50%** of the shares (voting and nonvoting) cons
 | On or before the **15th day of the 3rd month** of the year | Beginning of the **current** tax year |
 | After that date | Beginning of the **following** tax year |
 | With a **specific future date** designated | The designated date |
+
+<MultipleChoice>
+
+Grizzly Inc., a calendar-year S corporation, has 1,000 shares outstanding: 700 voting shares and 300 nonvoting shares. On February 10, 2027, shareholders who own 450 of the voting shares, and no nonvoting shares, file a revocation of the S election that names no effective date. No other shareholder consents. What is the effect of the filing?
+
+- The election ends on January 1, 2027
+  > This counts only the voting shares, of which the group holds 64%. A revocation needs consent from holders of more than 50% of all outstanding shares, voting and nonvoting, and the group holds 45%.
+- The election ends on February 10, 2027
+  > This treats the filing like a disqualifying event, which ends the election on the day it occurs. A valid revocation takes effect at the start of a tax year or on a date it names, and this one is not valid.
+- The election ends on January 1, 2028
+  > This applies the rule for a revocation filed after the 15th day of the 3rd month. This one was filed in time; the problem is that too few shares consented.
+- [o] The election does not end
+  > The consenting shareholders own 450 of the 1,000 outstanding shares, or 45%. Without consent from holders of more than 50%, the revocation has no effect.
+
+A revocation requires the consent of shareholders holding more than 50% of the corporation's outstanding shares, counting voting and nonvoting shares alike. The group owns 450 ÷ 1,000 = 45%, so the revocation fails and Grizzly remains an S corporation. Had holders of more than 500 shares consented, a revocation filed by March 15 that names no date would have taken effect on January 1, 2027.
+
+</MultipleChoice>
 
 ### 2. Ceasing to be eligible {/* #2-ceasing-to-be-eligible */}
 
@@ -225,9 +268,43 @@ Ordinary business income nets the items that need no special treatment at the sh
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Each of the following calendar-year corporations sells land at a gain in 2026. A corporation described as converted was a C corporation until its S election took effect on January 1 of the year shown, and any land it owned on that date was then worth more than its basis. Which corporation owes federal income tax at the corporate level on its gain?
+
+- Always an S corporation; sells land it bought in 2016
+  > A corporation that has always been an S corporation has no appreciation from C corporation years. Its gain passes through to the shareholders, and it pays no tax.
+- Converted in 2018; sells land it bought in 2010
+  > The built-in gains tax reaches only gain recognized within five years after the conversion, a period that ended on December 31, 2022. The 2026 gain simply passes through.
+- Converted in 2023; sells land it bought in 2024
+  > Land bought after the conversion carries no appreciation from C corporation years, so the built-in gains tax does not reach it, even within the five-year period.
+- [o] Converted in 2023; sells land it bought in 2010
+  > The land had appreciated while the corporation was a C corporation, and 2026 falls within the five years that began on January 1, 2023, so the built-in gain is taxed at the corporate level.
+
+An S corporation usually pays no federal income tax, but a former C corporation that recognizes gain within five years after converting pays the built-in gains tax on the appreciation that existed on the conversion date. That keeps a C corporation from escaping corporate tax on gains that arose in its C corporation years by electing S status just before a sale. Only the corporation that converted in 2023 and sells land it owned at conversion meets both conditions; the other three owe no corporate-level tax, and their gains pass through to the shareholders.
+
+</MultipleChoice>
+
 ### QBI deduction {/* #qbi-deduction */}
 
 Shareholders may claim the **§199A QBI deduction** of up to **20%** of the qualified business income that passes through, computed on their own returns. The One Big Beautiful Bill Act (OBBBA, P.L. 119-21) made the deduction permanent. **Reasonable compensation** paid to a shareholder-employee is wages, not QBI. See [Adjustments and Deductions](../taxation-of-individuals/adjustments-and-deductions.md) for the computation.
+
+<MultipleChoice>
+
+Lin owns all of the stock of Panda Industries, an S corporation whose business is not a specified service trade or business. In 2026, Panda pays Lin \$90,000 of wages, which is reasonable compensation for his work, and reports \$150,000 of ordinary business income after deducting them. Lin and his spouse file jointly. Their taxable income before the QBI deduction is \$260,000, with no capital gains, which is below the threshold at which the SSTB and W-2 wage limits begin to apply. What is Lin's QBI deduction for 2026?
+
+- \$12,000
+  > This subtracts Lin's wages from ordinary business income a second time: 20% × (\$150,000 - \$90,000). Panda already deducted the wages in arriving at \$150,000.
+- [o] \$30,000
+  > QBI is Panda's \$150,000 of ordinary business income, which already leaves out Lin's wages. Twenty percent of it is \$30,000, less than 20% of taxable income (\$52,000).
+- \$48,000
+  > This counts Lin's \$90,000 of wages as QBI: 20% × \$240,000. Reasonable compensation paid to a shareholder-employee is wages, not qualified business income.
+- \$52,000
+  > This is 20% of taxable income, which is only the ceiling on the deduction. The deduction starts from 20% of QBI, which is lower here.
+
+The QBI deduction is the lesser of 20% of qualified business income or 20% of taxable income before the deduction (minus net capital gain), and Lin claims it on his own return. His QBI is Panda's \$150,000 of ordinary business income. The \$90,000 of reasonable compensation is wages, not QBI, and Panda has already deducted it. The deduction is the lesser of 20% × \$150,000 = \$30,000 or 20% × \$260,000 = \$52,000, so \$30,000.
+
+</MultipleChoice>
 
 ### Fringe benefits for more-than-2% shareholders {/* #fringe-benefits-for-more-than-2-shareholders */}
 
@@ -323,6 +400,23 @@ AAA at year end, before the distribution, is \$30,000 + \$50,000 = \$80,000 (the
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Kodiak Inc. has always been an S corporation and has no accumulated E&P. Its sole shareholder, Nora, has a stock basis of \$20,000 on January 1, 2026. For 2026, Kodiak reports \$30,000 of ordinary business income and a \$5,000 long-term capital loss, and on December 31, 2026, it distributes \$65,000 to Nora. What amount of capital gain does Nora recognize on the distribution?
+
+- [o] \$15,000
+  > Basis is first increased by the income, to \$50,000. The distribution is tax free up to that \$50,000, and the \$15,000 excess is capital gain. The loss comes off last and is suspended.
+- \$20,000
+  > This subtracts the \$5,000 loss before the distribution. Stock basis is reduced by distributions before losses, so the loss does not reduce the tax-free amount.
+- \$35,000
+  > This treats only the year's \$30,000 of income as tax free. With no accumulated E&P, a distribution is tax free up to the shareholder's entire stock basis, including her basis at the start of the year.
+- \$45,000
+  > This compares the distribution with Nora's basis at the start of the year. Basis is increased by the year's income before the year-end distribution is applied.
+
+Because Kodiak has no accumulated E&P, the distribution is tax free up to Nora's stock basis, and any excess is capital gain. Her basis is adjusted in order: \$20,000 + \$30,000 of income = \$50,000, then the \$65,000 distribution takes it to zero, leaving \$65,000 - \$50,000 = \$15,000 of capital gain. The \$5,000 capital loss comes off after the distribution, so with no basis left it is suspended and carries forward until Nora has basis to absorb it.
+
+</MultipleChoice>
+
 ---
 
 ## Shareholder basis {/* #shareholder-basis */}
@@ -354,6 +448,23 @@ Because distributions come off **before** losses, a large distribution can use u
 | - Charitable contributions | (\$8,000) |
 | **Ending stock basis** | **\$95,000** |
 
+<MultipleChoice>
+
+Ana owns all of the stock of Bear Co., which has always been an S corporation. Her stock basis on January 1, 2026, is \$50,000. For 2026, Bear pays Ana \$60,000 of wages, which is reasonable compensation, and reports \$30,000 of ordinary business income after deducting them, \$2,000 of tax-exempt interest, and \$4,000 of cash charitable contributions. It distributes \$10,000 to Ana during the year. On December 31, 2026, Ana sells all of her Bear stock for \$90,000. What amount of gain does Ana recognize on the sale?
+
+- \$18,000
+  > This leaves the charitable contributions out of the basis adjustments. Separately stated deductions passed through to Ana reduce her stock basis, so her basis is \$68,000, not \$72,000.
+- [o] \$22,000
+  > Ana's basis is adjusted for the year's items before the sale: \$50,000 + \$30,000 + \$2,000 - \$10,000 - \$4,000 = \$68,000, and \$90,000 - \$68,000 = \$22,000.
+- \$24,000
+  > This leaves the tax-exempt interest out of basis. Tax-exempt income increases stock basis, so it is not taxed again when Ana sells the stock.
+- \$40,000
+  > This uses Ana's basis at the start of the year. Stock basis is adjusted for the year's income, deductions, and distributions before the gain on a sale at year end is measured.
+
+Ana's stock basis increases for the \$30,000 of ordinary business income and the \$2,000 of tax-exempt interest (\$82,000), decreases for the \$10,000 distribution (\$72,000), and decreases for her \$4,000 share of the charitable contributions (\$68,000). Her gain is \$90,000 - \$68,000 = \$22,000. The \$60,000 of wages is taxed to her as compensation and does not affect her stock basis; Bear has already deducted it in arriving at ordinary business income.
+
+</MultipleChoice>
+
 ### Debt basis {/* #debt-basis */}
 
 An S corporation shareholder gets **debt basis** only from **loans the shareholder makes directly to the corporation**. Debt the corporation owes to a bank or other third party never creates basis for a shareholder, **even if the shareholder guarantees it**.
@@ -369,6 +480,23 @@ An S corporation shareholder gets **debt basis** only from **loans the sharehold
 This is one of the most tested distinctions in REG. A **partner's** share of partnership liabilities increases outside basis. An **S corporation shareholder** gets basis only from his or her own direct loans to the corporation.
 
 :::
+
+<MultipleChoice>
+
+Lee owns 50% of the stock of Grizzly Inc., an S corporation. He is also a 50% general partner in Polar Partners, a general partnership whose two partners share profits, losses, and liabilities equally. In 2026, Grizzly borrows \$100,000 from a bank, and Lee personally guarantees the loan. Lee also lends Grizzly \$20,000 of his own money in exchange for a note. Polar Partners borrows \$100,000 from a bank on a recourse loan that no partner guarantees. By what amounts do these loans increase Lee's basis in Grizzly (stock and debt basis combined) and his outside basis in Polar Partners, respectively?
+
+- \$0; \$50,000
+  > This gets the partnership right but gives no basis for the \$20,000 Lee lent Grizzly himself. A shareholder's direct loan to the S corporation creates debt basis.
+- \$20,000; \$0
+  > This applies the S corporation rule to the partnership. A partner's share of partnership liabilities increases outside basis, whether or not he guarantees them.
+- [o] \$20,000; \$50,000
+  > Only Lee's direct loan gives him basis in Grizzly, and his 50% share of the partnership's \$100,000 loan increases his outside basis in Polar Partners.
+- \$120,000; \$50,000
+  > This gives Lee basis for the bank loan he guaranteed. Debt an S corporation owes to a bank never creates shareholder basis, even with a guarantee.
+
+For an S corporation shareholder, only a loan the shareholder makes directly to the corporation creates debt basis, so Lee's basis in Grizzly increases by \$20,000; the guaranteed bank loan adds nothing. For a partner, the share of partnership liabilities is treated as a contribution of money, so Lee's outside basis in Polar Partners increases by 50% × \$100,000 = \$50,000, even though he signed nothing.
+
+</MultipleChoice>
 
 ### Losses limited to stock and debt basis {/* #losses-limited-to-stock-and-debt-basis */}
 
@@ -390,6 +518,23 @@ Derek owns 100% of Kodiak Corp., an S corporation. At January 1, 2026, his stock
   > This applies the loss before the distribution. Stock basis is reduced by distributions before losses, so the \$10,000 distribution uses up basis that would otherwise absorb the loss.
 
 Stock basis is adjusted in order: increase for the \$4,000 of tax-exempt interest (\$24,000), decrease for the \$10,000 distribution (\$14,000), decrease for the \$1,000 of nondeductible penalties (\$13,000), and then the loss. The loss uses the \$13,000 of stock basis and then the \$8,000 of debt basis from Derek's direct loan, so he deducts \$21,000. The other \$9,000 is suspended and carries forward indefinitely. The guaranteed bank loan adds nothing.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Marcus owns 100% of Cub Entertainment, an S corporation. He lent Cub \$15,000 in exchange for a written note, and losses passed through by December 31, 2026, reduced both his stock basis and his basis in the note to zero. He has no suspended losses. For 2027, Cub reports \$40,000 of ordinary business income and \$3,000 of tax-exempt interest. It makes no distributions and does not repay any of the loan. What are Marcus's basis in the note and his stock basis on December 31, 2027, respectively?
+
+- \$0; \$43,000
+  > This adds all of the year's income to stock basis. When losses have reduced debt basis, the next net increase restores debt basis first.
+- \$15,000; \$25,000
+  > This restores debt basis correctly but leaves the tax-exempt interest out of the increase. Tax-exempt income is part of the net increase that restores basis.
+- [o] \$15,000; \$28,000
+  > The \$43,000 net increase first restores the \$15,000 of debt basis that losses took, and the remaining \$28,000 increases stock basis.
+- \$43,000; \$0
+  > This puts the whole increase into debt basis. Debt basis is restored only up to the \$15,000 that losses took away, and the rest goes to stock basis.
+
+Cub's income items for 2027 total \$40,000 + \$3,000 = \$43,000, with nothing to subtract, so the net increase is \$43,000. Because losses reduced Marcus's debt basis, the net increase restores debt basis first, but only to its \$15,000 face amount. The remaining \$43,000 - \$15,000 = \$28,000 increases his stock basis. With his debt basis fully restored, a later repayment of the note would be a tax-free return of basis.
 
 </MultipleChoice>
 

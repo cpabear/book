@@ -147,6 +147,35 @@ Head of household requires a qualifying person who is related to the taxpayer. A
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Lena is unmarried and lives in a rented apartment with her son, who is her dependent. In 2026 she pays the following amounts:
+
+| Item | Amount |
+|---|---:|
+| Rent | \$14,400 |
+| Utilities | 3,000 |
+| Food eaten in the home | 6,000 |
+| Renter's insurance | 600 |
+| Clothing for herself and her son | 2,000 |
+| Her son's private school tuition | 4,000 |
+| Medical expenses for the family | 1,500 |
+
+For purposes of the head of household test, what is the total cost of keeping up Lena's home for 2026?
+
+- \$18,000
+  > This leaves out the food. Food eaten in the home is part of the cost of keeping it up.
+- [o] \$24,000
+  > Rent, utilities, food eaten in the home, and insurance are costs of keeping up the home: \$14,400 + \$3,000 + \$6,000 + \$600.
+- \$26,000
+  > This adds the clothing. Clothing is a cost of supporting the family, not of keeping up the home.
+- \$31,500
+  > This counts every amount Lena paid. Clothing, education, and medical care are not costs of keeping up a home.
+
+The costs of keeping up a home include rent, mortgage interest, property taxes, insurance, repairs, utilities, and food eaten in the home, but not clothing, education, medical care, vacations, or life insurance. Lena's costs are \$14,400 + \$3,000 + \$6,000 + \$600 = \$24,000. To meet the head of household test, she must pay more than half of that, more than \$12,000; since she pays all of it, she qualifies.
+
+</MultipleChoice>
+
 ### 4. Single {/* #4-single */}
 
 Single is the status for an unmarried taxpayer who does not qualify as HOH or QSS.
@@ -208,6 +237,23 @@ The personal exemption deduction is permanently zero under the One Big Beautiful
 
 A person can be a dependent in one of two ways: as a **qualifying child** or as a **qualifying relative**. A few rules apply to both. The dependent generally cannot file a joint return (except one filed only to claim a refund), must be a U.S. citizen, national, or resident (or a resident of Canada or Mexico), and a taxpayer who is someone else's dependent cannot claim dependents of his or her own.
 
+<MultipleChoice>
+
+Apart from the rules that apply to every dependent, each person below meets the tests to be a qualifying child or qualifying relative of the taxpayer named. Which person may be claimed as a dependent for 2026?
+
+- Ivan's niece, a citizen and resident of Brazil
+  > A dependent must be a U.S. citizen, national, or resident, or a resident of Canada or Mexico. A citizen and resident of Brazil does not qualify.
+- [o] Ana's father, a citizen and resident of Mexico
+  > A resident of Mexico (or Canada) can be a dependent even if not a U.S. citizen or resident, so Ana may claim her father.
+- Omar's son, who files a joint return to report his wife's wages
+  > A person who files a joint return cannot be a dependent unless the return is filed only to claim a refund. This one reports income.
+- Tess's son, while Tess is herself her parents' dependent
+  > A taxpayer who is someone else's dependent cannot claim dependents of his or her own.
+
+Three rules apply to every dependent, whether a qualifying child or a qualifying relative. The dependent must be a U.S. citizen, national, or resident, or a resident of Canada or Mexico, which rules out Ivan's niece and allows Ana's father. The dependent cannot file a joint return other than one filed only to claim a refund, which rules out Omar's son. And a taxpayer who is someone else's dependent cannot claim a dependent, which rules out Tess.
+
+</MultipleChoice>
+
 ### Qualifying Child: The CARES Test {/* #qualifying-child-the-cares-test */}
 
 | Test | Requirement |
@@ -236,6 +282,23 @@ Ken, age 45, is unmarried. For 2026 he provides more than half of the support of
   > A sibling can be a qualifying child, but a full-time student qualifies under the age test only if under 24 at year-end.
 
 A qualifying child must pass the close relative, age, residency, and support tests; there is no gross income test. The daughter is a close relative, under 24 and a full-time student, and her time at college is a temporary absence, so she counts as living with Ken. The son fails the age test (20 and not a student), the niece fails the residency test, and the brother is too old for the student rule. The brother could still be Ken's qualifying relative if his gross income is under the limit.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Rosa, her 6-year-old son, Leo, and her father, Hank, live together all of 2026 in Hank's home. Rosa is unmarried and has AGI of \$30,000. Hank has AGI of \$60,000. Leo meets the qualifying child tests for both Rosa and Hank. Which statement about claiming Leo as a dependent is true?
+
+- Only Rosa may claim Leo, because she is his parent
+  > A parent wins only when both people claim the child. If Rosa does not claim Leo, Hank may, because his AGI is higher than hers.
+- Hank wins if both claim Leo, because his AGI is higher
+  > A parent always wins over a non-parent. Hank's higher AGI matters only if Rosa does not claim Leo.
+- [o] Hank may claim Leo, but only if Rosa does not claim him
+  > If Rosa does not claim Leo, Hank may, because his AGI is higher than hers. If she does claim him, the parent wins.
+- Hank may claim Leo only if he pays over half of Leo's support
+  > The qualifying child support test asks only whether the child provided more than half of his own support. The person claiming him need not provide any.
+
+When a child is the qualifying child of more than one person, the tiebreakers decide. A parent wins over a non-parent, so if Rosa and Hank both claim Leo, Rosa wins. If Rosa does not claim him, another eligible person may claim him only if that person's AGI is higher than the parent's, and Hank's \$60,000 is higher than Rosa's \$30,000. The family can therefore choose which of them claims Leo.
 
 </MultipleChoice>
 
