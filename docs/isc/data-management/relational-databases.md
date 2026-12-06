@@ -160,6 +160,32 @@ A candidate key is any field, or minimal set of fields, that could identify each
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Kodiak Corp. is choosing a primary key for its FixedAssets table. These sample rows are typical:
+
+| AssetTag | SerialNumber | Description | Location |
+|---|---|---|---|
+| FA-1001 | SN-88412 | Forklift | Warehouse |
+| FA-1002 | NULL | Office furniture set | Head office |
+| FA-1003 | SN-90117 | Forklift | Warehouse |
+| FA-1004 | SN-77230 | Delivery van | Garage |
+
+Kodiak gives every asset its own tag when the asset is received, but some assets, such as furniture, have no manufacturer's serial number. Which field should be the primary key?
+
+- [o] AssetTag
+  > Every asset gets a tag on receipt, and no two assets share one, so AssetTag is unique and never NULL, the two requirements of a primary key.
+- SerialNumber
+  > Serial numbers are unique where they exist, but the furniture has none. A primary key can never be NULL, because a record with no identifier cannot be referred to.
+- Description
+  > Two assets are both described as Forklift. A primary key must be unique.
+- Location
+  > Several assets share a location, and assets move. A primary key must identify exactly one record.
+
+A primary key is the field, or set of fields, whose value identifies exactly one record, so it must be unique and it must never be NULL. AssetTag passes both tests. SerialNumber fails the second: it is missing for assets that have no manufacturer's number, so it cannot identify every record, though it remains useful evidence that a recorded asset exists. Description and Location repeat across assets and fail the first test.
+
+</MultipleChoice>
+
 ### Foreign Keys {/* #foreign-keys */}
 
 A **foreign key** is a field that holds the primary key of a record in another table, and it is how tables are linked. Invoices.CustomerID is a foreign key to Customers; InvoiceLines has two, InvoiceID and ProductID. The table that holds the primary key is the **parent**, and the table that holds the foreign key is the **child**. A foreign key need not be unique: Polar Inc.'s ID, 101, appears on two invoices.
@@ -181,6 +207,23 @@ A foreign key need not be unique, and in Invoices it must not be: one customer h
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co.'s InvoiceLines table has the composite primary key (InvoiceID, ProductID). Which statement about the InvoiceID field in InvoiceLines is correct?
+
+- It cannot be a foreign key, because it is part of the primary key
+  > A field can be part of a key and a foreign key at once. CustomerTax's CustomerID is even a whole primary key and a foreign key.
+- [o] It is part of the primary key and a foreign key to Invoices
+  > The pair (InvoiceID, ProductID) identifies each line, and InvoiceID on its own links each line to its invoice, so it does both jobs.
+- It is the whole primary key, so it is unique in InvoiceLines
+  > Invoice 5001 has two lines, so InvoiceID repeats in InvoiceLines. Only the pair with ProductID is unique.
+- It is a foreign key, so InvoiceLines is the parent of Invoices
+  > The parent is the table that holds the primary key being referred to. Invoices holds InvoiceID as its key, so Invoices is the parent and InvoiceLines the child.
+
+A foreign key holds the primary key of a record in another table. The table that holds the referenced primary key is the parent, and the table that holds the foreign key is the child, so Invoices is the parent of InvoiceLines, and Products is another parent. Fields can do two jobs: InvoiceID and ProductID together identify each line, and each one separately links the line to its invoice or its product. Because a foreign key need not be unique, InvoiceID repeats on every line of the same invoice.
+
+</MultipleChoice>
+
 ### Composite Keys {/* #composite-keys */}
 
 A **composite key** is a primary key made of two or more fields that identify a record only together. No single field in InvoiceLines is unique (invoice 5001 has two lines, and product 201 appears on three invoices), but the pair (InvoiceID, ProductID) is, so it is the table's primary key.
@@ -199,6 +242,23 @@ Bear Co.'s InvoiceLines table has the composite primary key (InvoiceID, ProductI
   > Product 202 also appears on invoices 5002 and 5003, and that is allowed: the key permits each product once per invoice, not once in the table.
 
 A composite key identifies a record only by all of its fields together. (InvoiceID, ProductID) allows a product on many invoices and many products on one invoice, but each product only once on each invoice. That is a business rule built into the key, and here it blocks a legitimate sale of one product at two prices. If Bear needs to record such sales, the key must change: number the lines and key the table on (InvoiceID, LineNumber), as Polar Inc.'s POLines table does in the example later in this chapter.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc.'s ExchangeRates table holds the fields CurrencyCode, RateDate, and Rate. Polar's rule is that each currency has exactly one rate on each business day, and every currency has a rate every business day. Which primary key enforces the rule?
+
+- CurrencyCode alone
+  > Each currency has a rate every business day, so CurrencyCode repeats. As the key, it would allow only one rate per currency, ever.
+- RateDate alone
+  > Every currency has a rate on the same day, so RateDate repeats. As the key, it would allow only one currency's rate per day.
+- CurrencyCode, RateDate, and Rate together
+  > With Rate in the key, two rows for the same currency and day with different rates would have different keys, so the database would accept conflicting rates.
+- [o] CurrencyCode and RateDate together
+  > Neither field is unique alone, but each currency appears only once on each day, so the pair identifies each row and refuses a second rate for the same currency and day.
+
+A composite key is a primary key made of two or more fields that identify a record only together, and it should hold no field it does not need. (CurrencyCode, RateDate) allows many rates for each currency and many currencies on each day, but only one rate for each currency on each day, which is the business rule. Adding Rate to the key would keep the key unique even when the rule is broken. With the right key, a second euro rate for the same day is refused, so a currency conversion cannot pick up the wrong one.
 
 </MultipleChoice>
 
@@ -436,6 +496,23 @@ A `CHECK` constraint applies domain integrity by rejecting a value only when its
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Grizzly Inc.'s Invoices table declares Status as `VARCHAR(10) NOT NULL` with no other constraint, although its data dictionary allows only Open, Paid, and Disputed. When a customer pays invoice 3318 in full, a clerk changes its status from Open to Pd. The paid-invoices report selects rows whose Status is 'Paid', and the receivables aging selects rows whose Status is 'Open' or 'Disputed'. In which report does invoice 3318 now appear?
+
+- In the paid-invoices report only
+  > The report selects the exact value 'Paid'. 'Pd' is a different value, so the condition is false.
+- In the receivables aging only
+  > The aging selects Open and Disputed invoices, and 'Pd' is neither. Before the change the invoice was in the aging; now it is not.
+- In both reports
+  > A row can meet at most one of the two conditions, and 'Pd' meets neither.
+- [o] In neither report
+  > 'Pd' matches no recognized status, so both conditions are false and the invoice drops out of each report.
+
+Domain integrity requires every value to belong to its field's allowed values. With only a data type and `NOT NULL`, the database accepts any text of up to 10 characters, so 'Pd' is saved. Reports that filter on the recognized statuses then skip the invoice altogether: as far as either report is concerned, it is neither paid nor outstanding, and the two reports together no longer account for every invoice. `CHECK (Status IN ('Open', 'Paid', 'Disputed'))`, or a lookup table of statuses, would have refused the entry.
+
+</MultipleChoice>
+
 ### Lookup Tables {/* #lookup-tables */}
 
 A `CHECK` that lists the allowed values suits a short list that rarely changes, such as Bear Co.'s three invoice statuses. When the list is long or changes often, a **lookup table** (also called a reference or code table) applies domain integrity better. It holds one row for each allowed value, and the field that uses the values is declared a foreign key to it, so the database refuses any value that is not on the list. The chart of accounts is the classic case: if JournalLines.AccountCode refers to ChartOfAccounts.AccountCode, no journal line can be posted to an account that does not exist.
@@ -456,6 +533,23 @@ Kodiak Corp.'s general ledger database should accept a journal line only for an 
   > A lookup table of approved accounts, referred to by a foreign key from the journal lines, refuses any code not on the list. The controller approves a new account by adding a row, with no change to the schema.
 
 Domain integrity can be applied with a `CHECK` or with a lookup table. A chart of accounts is long and grows, so it belongs in a lookup table: ChartOfAccounts holds one row per approved account, keyed by AccountCode, and JournalLines.AccountCode is a foreign key to it, also declared `NOT NULL` so that every line has an account. The control then rests on who may add rows to ChartOfAccounts, so that right should be limited to the controller's staff, and each new account should be reviewed.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries' JournalLines.AccountCode is a foreign key to a ChartOfAccounts lookup table, so the database refuses a journal line for any account that is not in that table. An auditor finds that every accounts payable clerk can add rows to ChartOfAccounts. Why does this access matter?
+
+- [o] Each row a clerk adds widens the codes the database will accept
+  > The foreign key accepts any code in ChartOfAccounts, so a clerk could add an account and then post entries to it, defeating the control the lookup table provides.
+- Each row a clerk adds changes the table definition without approval
+  > Adding a row changes data, not the schema; that is the advantage of a lookup table over a `CHECK`. The risk lies in who may change that data.
+- Each row a clerk adds breaks referential integrity for existing lines
+  > Existing journal lines still point to accounts that exist, so referential integrity holds. A new account adds a valid target and removes nothing.
+- Each row a clerk adds deletes the lines posted to existing accounts
+  > Adding a row deletes nothing, and the foreign key's `RESTRICT` rule keeps anyone from deleting an account that lines still use.
+
+A lookup table applies domain integrity by listing the allowed values, and the foreign key makes the database refuse anything else. That moves the control from the schema into the data. Adding an account needs no change to the table definition, which is the design's advantage, but it also means that whoever can add rows decides what the database accepts. Only the data's owner, here the controller, should be able to add an account, and new rows should be logged and reviewed like any other change to master data. Panda should remove the clerks' right to add accounts and review the accounts added so far.
 
 </MultipleChoice>
 
@@ -725,6 +819,23 @@ The examiner compares three things. Dictionary against schema: here they agree. 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co.'s data dictionary entry for Invoices.CustomerID reads: integer; foreign key to Customers; required; must exist in Customers. Which declaration in the Invoices table implements the whole entry, and nothing more?
+
+- `CustomerID INTEGER REFERENCES Customers (CustomerID)`
+  > This links each invoice to an existing customer but allows a NULL CustomerID, so an invoice could be saved with no customer. The entry says the field is required.
+- `CustomerID INTEGER NOT NULL CHECK (CustomerID > 0)`
+  > `NOT NULL` covers "required," but a `CHECK` on the number's range cannot tell whether the customer exists.
+- [o] `CustomerID INTEGER NOT NULL REFERENCES Customers (CustomerID)`
+  > `NOT NULL` makes the field required, and `REFERENCES` requires each value to match an existing customer, which together implement every part of the entry.
+- `CustomerID INTEGER NOT NULL UNIQUE REFERENCES Customers (CustomerID)`
+  > This implements the entry but adds `UNIQUE`, which would let each customer have only one invoice. A foreign key on the many side repeats by design.
+
+An examiner reads the dictionary against the schema, and each rule in the dictionary should appear as a constraint. "Required" becomes `NOT NULL`, and "foreign key to Customers" and "must exist in Customers" become `REFERENCES Customers`. Nothing in the entry calls for `UNIQUE` or a range check. A dictionary rule with no constraint behind it is a rule nobody enforces, so a declaration missing either clause would be a finding, and because a declared foreign key can be switched off, the examiner would still run the orphan check on the data.
+
+</MultipleChoice>
+
 ---
 
 ## Normalization {/* #normalization */}
@@ -765,6 +876,23 @@ Storing facts about different things in one table invites three anomalies: updat
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Inc. tracks its consulting work in a single table with one row per engagement, and each row repeats the client's name, contact person, and billing address. Polar signs a new client whose first engagement will not start for two months, and the office manager finds there is nowhere to record the client's billing address until then. Which kind of problem does this illustrate?
+
+- An update anomaly
+  > An update anomaly arises when a fact stored on several rows is changed on some of them but not all. Nothing has been changed here.
+- [o] An insert anomaly
+  > The client's details can be recorded only on an engagement row, so a fact about the client cannot be stored until an unrelated fact, an engagement, exists.
+- A delete anomaly
+  > A delete anomaly arises when removing one fact destroys another. Nothing has been deleted; the address cannot be entered in the first place.
+- A referential integrity violation
+  > Referential integrity concerns foreign keys that point to missing parents. The table has no client table to point to at all, which is the design flaw behind the anomaly.
+
+Storing facts about two kinds of things in one table invites update, insert, and delete anomalies. Polar's table stores client facts only on engagement rows, so a client with no engagement has nowhere to go, the same problem Sun Bear Sporting, an approved customer with no invoices, has in Bear Co.'s old spreadsheet. Normalizing fixes it: a Clients table keyed by a client ID holds each client's name, contact, and address once, and the engagements table carries the client ID as a foreign key, so a client can be recorded the day it signs.
+
+</MultipleChoice>
+
 ### First Normal Form {/* #first-normal-form */}
 
 A table is in **first normal form (1NF)** when every field holds a single, atomic value, there are no repeating groups, and each row is identified by a key. The Items column holds several products in one cell. Numbered columns such as Product1, Qty1, Product2, Qty2 are the same problem in another shape: the third product has nowhere to go. The fix is one row per invoice line, identified by the composite key (InvoiceID, ProductID):
@@ -796,6 +924,23 @@ Kodiak Corp.'s Vendors table has the fields VendorID (the primary key), VendorNa
   > One row for each number, keyed by VendorID and the number, holds any count of numbers in a single column, with every field atomic.
 
 First normal form requires each field to hold one atomic value and the table to have no repeating groups. Phone1, Phone2, and Phone3 are a repeating group, and the comma-separated entries in Phone3 have already broken the one-value rule. The fix moves the phones to a child table, VendorPhones (VendorID, PhoneNumber), with VendorID a foreign key to Vendors. Any number of phones then fits, and a fraud test that compares vendor phone numbers with employee phone numbers reads one column.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+An analyst reviews four tables in Panda Industries' HR database. Which table violates first normal form?
+
+- A Departments table keyed by DepartmentID, with DepartmentName and ManagerID
+  > Every field describes the department and holds one value, so the table breaks none of the first three normal forms.
+- A Staff table keyed by EmployeeID, with DepartmentID and DepartmentName
+  > DepartmentName depends on DepartmentID, another non-key field, which breaks third normal form. Every field still holds one value, so the table is in 1NF.
+- A Timesheets table keyed by EmployeeID and ProjectID, with EmployeeName
+  > EmployeeName depends on EmployeeID alone, part of the composite key, which breaks second normal form. Every field still holds one value, so the table is in 1NF.
+- [o] A Training table keyed by EmployeeID, with Courses such as "Excel, SQL"
+  > A field that holds a list is not atomic, which breaks first normal form. Finding everyone who has taken SQL becomes a text search.
+
+Work up the forms. First normal form requires every field to hold one atomic value and the table to have no repeating groups, and only the Training table breaks it, because its Courses field holds a list. The Timesheets table is in 1NF but fails 2NF, with a partial dependency on part of its key. The Staff table is in 2NF but fails 3NF, with a transitive dependency. The Departments table passes all three. The fix for Training is a table with one row for each course each employee has taken, keyed by EmployeeID and the course.
 
 </MultipleChoice>
 
@@ -837,6 +982,23 @@ A table is in second normal form when every non-key field depends on the whole p
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+While normalizing Bear Co.'s sales data, a developer proposes removing UnitPrice from InvoiceLines, which is keyed by (InvoiceID, ProductID), because Products already stores each product's ListPrice. Bear plans to raise the Trail Tent's list price from \$400 to \$420 next year. Why should UnitPrice stay in InvoiceLines?
+
+- [o] It is the price charged on that invoice, a fact about the line
+  > UnitPrice is the price billed for this product on this invoice, so it depends on both InvoiceID and ProductID. It can differ from the list price and must not change when the list price does.
+- It is part of the table's primary key, so it cannot be moved
+  > The key is (InvoiceID, ProductID). UnitPrice is a non-key field.
+- It depends on ProductID alone, a dependency second normal form allows
+  > A field that depends on part of a composite key is a partial dependency, which second normal form forbids. And the price charged does not depend on the product alone.
+- It keeps the table from having no fields outside its key
+  > The normal forms do not require any non-key fields. UnitPrice stays because of what it means, not to fill the table.
+
+Repeated values are not always redundancy. ListPrice in Products is what Bear currently asks for a product; UnitPrice in InvoiceLines is what Bear charged on a particular invoice, so it depends on the whole key and belongs on the line. If UnitPrice were removed and invoices were priced from Products, raising the tent's list price to \$420 would change invoices 5001 to 5003, which billed \$400. Ask whether a field describes the record it sits in: the price charged describes the line.
+
+</MultipleChoice>
+
 ### Third Normal Form {/* #third-normal-form */}
 
 A table is in **third normal form (3NF)** when it is in 2NF and no non-key field depends on another non-key field. A chain such as InvoiceID determining CustomerID, and CustomerID determining CustomerName and CreditLimit, is a **transitive dependency**, and the 2NF Invoices table still has one:
@@ -873,6 +1035,23 @@ Kodiak Corp.'s Employees table has the primary key EmployeeID and the fields Emp
   > EmployeeID determines DepartmentID, and DepartmentID determines DepartmentName, so DepartmentName depends on a non-key field. That transitive dependency breaks 3NF.
 
 Work up the forms. The table is in 1NF, since every field holds one value and the key identifies each row. It is in 2NF, because a partial dependency needs a composite key and EmployeeID is a single field. It fails 3NF, because DepartmentName depends on DepartmentID, another non-key field: a transitive dependency. Renaming a department would mean changing every one of its employees' rows. The fix moves DepartmentName to a Departments table keyed by DepartmentID and keeps DepartmentID in Employees as a foreign key.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. splits a table with one row per invoice line into four tables in third normal form: Customers, Invoices, Products, and InvoiceLines. An analyst then joins the four tables on their keys and gets back every row of the original table, with the same values. What does this show about the split?
+
+- It is denormalized, because the data is stored redundantly on purpose
+  > Denormalization stores data redundantly to make reading faster. The four tables store each fact once.
+- [o] It is lossless, because no information was lost in the split
+  > A split is lossless when joining the new tables on their keys rebuilds the original rows exactly. The facts are stored once each, and nothing is lost.
+- It is in first normal form only, not yet in third normal form
+  > Rebuilding the rows says nothing about the normal form, and the four tables are already in third normal form.
+- It has broken referential integrity among the four tables
+  > An orphan would drop out of the inner joins and leave the rebuild short. Getting back every row is consistent with links that hold.
+
+Normalization moves fields into tables of their own, but it must not lose anything. When joining the tables on their keys rebuilds every row of the original table, the split is lossless: each fact is stored once, and every combination the original table held can still be produced by a query. A split that could not rebuild the rows, because a link between the tables was missing, would have lost information along with the redundancy.
 
 </MultipleChoice>
 
@@ -932,6 +1111,23 @@ What does the query return?
   > Invoice 803 does not reconcile either, but it has no lines, so the inner join drops it. Finding it takes a separate query for invoices with no lines.
 
 The query joins each invoice to its lines, totals the lines, and keeps the invoices whose stored Amount differs. Invoice 801 agrees (10 × \$100 + 5 × \$100 = \$1,500), and invoice 802 does not (\$800 against \$900). Invoice 803, a \$600 invoice with no lines at all, is the bigger problem, and the inner join hides it. That is why a complete test also looks for invoices with no lines, with a left join from Invoices and `WHERE l.InvoiceID IS NULL`. A stored total is safe only when a reconciliation like this is run and its exceptions are followed up.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries stores each invoice's total in Invoices.Amount, although the lines in InvoiceLines already determine it, so that statements and agings do not have to add up lines. Clerks can edit both tables. Which control best makes this deliberate redundancy acceptable?
+
+- `CHECK (Amount > 0)` on Invoices.Amount
+  > The check keeps each total positive, but a positive total can still differ from the sum of its lines.
+- A `UNIQUE` constraint on Invoices.Amount
+  > Two invoices can have the same total. `UNIQUE` would refuse the second and does nothing to keep totals equal to their lines.
+- [o] Reconciling each Amount to its lines regularly
+  > A stored total is safe only if it stays equal to its parts, and a regular reconciliation, with its exceptions followed up, shows whether it does.
+- Dropping InvoiceLines and keeping only the totals
+  > This removes the redundancy by throwing away the detail of what was sold, which billing, inventory, and sales analysis need.
+
+Denormalization stores data redundantly on purpose, usually to make reading faster. The question is not whether the design is normalized but whether the redundancy is deliberate, documented in the dictionary, and reconciled. Because Panda's clerks can edit both tables, a total and its lines can drift apart. A reconciliation query that lists each invoice whose Amount differs from the sum of its lines, together with a test for invoices that have no lines at all, shows whether they have.
 
 </MultipleChoice>
 
@@ -1158,6 +1354,23 @@ Return to Polar Inc.'s purchasing database. Suppose the auditor had received the
   > Comparing the schema with the dictionary shows that TaxID is not declared `UNIQUE`, but only the rows show that two vendors actually share a TIN.
 
 The schema and the dictionary show what the database allows; only the data shows what has happened. From the documents alone the auditor could have found five of the six problems as design flaws: no primary key on PurchaseOrders, no `CHECK` on Quantity, the repeating bank account fields, BuyerName stored on each order, and the TaxID rule missing from the schema. Only the unenforced foreign key needs the data (or a question to the administrator about enforcement), and so does every consequence: the duplicate PO 7003, the orphan PO 7004, the line of -300 boxes, the two names for buyer 31, and the shared TIN. That is why the checklist's first step gathers both the documents and read access to the data.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp.'s purchasing database declares no primary key on PurchaseOrders, and foreign key enforcement is off. Its POLines table totals \$50,000. PO 9002, whose lines total \$2,500, appears twice in PurchaseOrders, once for each of two vendors that both exist in Vendors. PO 9004, whose lines total \$6,000, points to a vendor that does not exist. Every other PO appears once in PurchaseOrders, for a vendor that exists. A report of orders by vendor joins POLines to PurchaseOrders, and PurchaseOrders to Vendors, with inner joins. What total does the report show?
+
+- \$41,500
+  > This drops PO 9002's lines along with PO 9004's. A duplicated PO number does not remove lines from an inner join; it matches each line twice.
+- \$44,000
+  > This drops the orphan PO 9004 but counts PO 9002's lines only once. Each of those lines matches both rows numbered 9002, so it is counted twice.
+- [o] \$46,500
+  > The inner join to Vendors drops PO 9004's \$6,000, and the duplicate PO number counts PO 9002's \$2,500 a second time: \$50,000 - \$6,000 + \$2,500.
+- \$52,500
+  > This counts PO 9002 twice but keeps PO 9004. An inner join drops a row with no match, so the orphan's \$6,000 falls out.
+
+Inner joins keep only rows with a match on both sides, and they repeat a row once for every match. PO 9004's lines match its purchase order, but that order matches no vendor, so its \$6,000 drops out. Each of PO 9002's lines matches two purchase order rows, so its \$2,500 appears twice. The report totals \$50,000 - \$6,000 + \$2,500 = \$46,500. The \$3,500 gap from POLines is the net of two errors, a \$6,000 omission and a \$2,500 double count, so a reconciliation finds both only if each part of the difference is explained.
 
 </MultipleChoice>
 

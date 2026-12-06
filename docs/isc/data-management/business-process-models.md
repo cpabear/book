@@ -37,6 +37,23 @@ The three-way match compares the invoice with the purchase order (what Polar ord
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Inc.'s ERP system performs a three-way match on every vendor invoice before the invoice can be paid. Which of the following errors is the three-way match designed to catch?
+
+- A buyer orders goods that Polar does not actually need
+  > The match compares the invoice with the purchase order, so an unneeded order that is billed as ordered passes. Approval of the purchase order is the control for that.
+- [o] A vendor bills Polar for goods that never arrived
+  > Comparing the invoice with the receiving record shows whether the goods billed were actually received. Goods that never arrived have no receipt to match.
+- A vendor's bank account is changed to a fraudster's account
+  > Bank accounts sit in the vendor master file, which the match never reads. A redirected payment can pass a perfect match.
+- An invoice is recorded in the wrong accounting period
+  > The match compares quantities and prices across three documents, not dates against the period end. Cutoff needs its own review.
+
+The three-way match compares the purchase order (what Polar ordered, and at what price), the receiving record (what actually arrived), and the vendor's invoice (what the vendor bills). Its job is to see that Polar pays only for goods it ordered and received, at the agreed price, so it catches billings for goods never received, quantities billed above those received, and prices above the order. It does not judge whether the order was needed, where the money goes, or which period an invoice belongs to. Purchase order approval, vendor master controls, and cutoff reviews cover those risks.
+
+</MultipleChoice>
+
 ---
 
 ## Three Ways to Draw a Process {/* #three-ways-to-draw-a-process */}
@@ -480,6 +497,23 @@ A walkthrough shows how a process works and whether a control has been implement
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+In a walkthrough of Bear Co.'s purchasing process, the auditor traces one \$40,000 purchase order and sees the purchasing manager's approval recorded in the ERP system before the order was issued, as the narrative requires for orders over \$25,000. Bear issued about 600 orders over \$25,000 during the year. What can the auditor conclude from the walkthrough alone?
+
+- The approval control operated effectively all year
+  > One order says nothing about the other 599. Concluding on the whole year takes testing a sample of large orders from across the period.
+- The approval control is suitably designed but was bypassed
+  > Nothing in the walkthrough shows a bypass. The one order traced was approved as the narrative requires.
+- [o] The approval control has been implemented
+  > A walkthrough shows how a process works and whether a control is in place. An approved order traced through the system shows that the approval step exists and is used.
+- The approval control needs no further testing this year
+  > Implementation is only the first question. Relying on the control still requires evidence that it operated throughout the period.
+
+A walkthrough shows how a process works and whether a control has been implemented, not that it operated throughout a period. Bear's one approved order shows that the approval step exists in practice. To conclude that it operated all year, the auditor tests a sample of the 600 large orders from across the year, or, if the ERP itself blocks unapproved orders, tests that configuration along with the IT general controls that keep it from changing. Had the walkthrough found an unapproved order instead, it would already show that the control failed at least once.
+
+</MultipleChoice>
+
 ---
 
 ## Choosing Improvements {/* #choosing-improvements */}
@@ -670,6 +704,23 @@ The risk of redirected payments sits in the vendor master file, where bank accou
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Compare Polar Inc.'s narrative with the flowchart in the same file. Which control described in the narrative does not appear on the flowchart at all?
+
+- The three-way match of every invoice (step 4)
+  > The flowchart shows the match as a step in the AP clerk's box, fed by the PO and receipt data.
+- The AP manager's approval in the ERP system (step 5)
+  > The flowchart's decision "Over \$10,000?" sends large invoices to "Manager approves in ERP."
+- The controller's signature on each check (step 6)
+  > The flowchart shows "Controller signs check" as a manual operation, followed by the check to the vendor.
+- [o] The reconciliation of the AP subledger (step 7)
+  > Nothing on the flowchart shows the senior accountant's monthly reconciliation of the AP subledger to the general ledger. Only the narrative describes it.
+
+A flowchart follows each transaction: its documents, inputs, processing, decisions, and approvals. A control that runs apart from that flow, such as a monthly reconciliation of the subledger to the general ledger, has no natural place on it, so only the narrative records it. That is why a narrative fills in what diagrams leave out, and why the first step of a walkthrough lists every step, document, system, and control the documentation describes, whichever document describes it. The walkthrough notes later confirm that the October reconciliation was performed.
+
+</MultipleChoice>
+
 ### The Walkthrough Notes {/* #the-walkthrough-notes */}
 
 The team traced a \$14,600 invoice from Ursa Packaging LLC and a \$1,250 invoice from Kodiak Freight on November 17-19, 2026:
@@ -698,6 +749,23 @@ A documented control can disappear for a good reason. Here the process it contro
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Compare step 3 of Polar Inc.'s narrative with walkthrough note 1. How should the team classify the clerk's practice of logging each invoice in the shared "AP log" spreadsheet before keying it into the ERP system?
+
+- [o] An inefficiency, because the log adds time but serves no control
+  > The log takes about 3 minutes an invoice, no one else uses it, and the ERP's open-invoice report shows the same fields. A step that adds cost but no control is an inefficiency.
+- A deviation, because the narrative does not mention the spreadsheet
+  > A deviation is a well-designed control that is not performed, or not as designed. The clerk still keys every invoice into the ERP; the log is an extra step, not a skipped control.
+- A control gap, because the spreadsheet keeps payables data outside the ERP
+  > The ownerless copy is a risk worth removing, but no control is missing: the ERP remains the record of payables, and dropping the log loses nothing.
+- A documentation update, because the clerk relies on the log to track invoices
+  > A documentation update fits a process that changed for an acceptable reason. The log duplicates the ERP's report, so the response is to stop it, not to document it.
+
+Two questions sort a difference: does it affect a control, and would the control as documented address the risk if performed? The log affects no control. It repeats fields the ERP already holds and shows in its open-invoice report, no one else uses it, and it costs about 3 minutes an invoice. That makes it an inefficiency, a document created but never used, and the response is to eliminate it. Its ownerless copy of payables data, which can disagree with the ERP, is one more reason to stop.
+
+</MultipleChoice>
+
 ### Solution: The Reconciliation {/* #solution-the-reconciliation */}
 
 | # | Documented | Observed | Classification |
@@ -720,6 +788,40 @@ A documented control can disappear for a good reason. Here the process it contro
 **5. Check signing.** The documented control is gone because the process it controlled is gone. Dual approval in the bank portal is a reasonable replacement, so the finding is out-of-date documentation, but the new control has never been assessed, and it has a weakness: the file sits in a shared folder where it could be altered, and nobody agrees the batch to the ERP. **Recommendation:** rewrite step 6 and the flowchart for ACH, agree the batch's count and total to the ERP proposal before the treasurer approves (or send the file from the ERP to the bank over a secured connection), restrict the folder, and test the new controls.
 
 Difference 6 is a reminder to record what agrees as well as what does not.
+
+<MultipleChoice>
+
+Kodiak Corp.'s narrative says the controller approves every manual journal entry over \$50,000 in the ERP system before it posts. In a walkthrough, the team finds that when the controller is traveling she approves large entries by email, and the senior accountant then posts them using an override that his ERP role allows. How should the team classify the emailed approvals and the override, respectively?
+
+- Control gap; control gap
+  > The override is a control gap, but the approval itself is a sound control. Performing it by email rather than in the system is a deviation.
+- Control gap; deviation
+  > This reverses the two. The approval control is well designed but was performed by email, and the override is the flaw in the design.
+- [o] Deviation; control gap
+  > Approving by email instead of in the system is a well-designed control not performed as designed. The override lets an entry post with no approval at all, a flaw in the design.
+- Deviation; deviation
+  > The emailed approvals are a deviation, but the override is not a failure to perform a control. It is a hole in the design that lets a large entry post unapproved.
+
+One difference can be both a deviation and a control gap. The documented approval is a sound control, so approving by email instead of in the ERP is a deviation: the approval leaves no evidence in the system and cannot be tested from system data. The override is a control gap, because the system lets a large entry post whether or not anyone approved it. The fixes match the two findings: let the controller approve in the ERP while traveling, for example through mobile workflow approval, remove the override from the accountant's role, and review a report of large entries posted without the controller's approval in the system.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc.'s AP clerks match only invoices over \$3,000 to the purchase order and receiving record, an informal practice that no one approved. In June, which management says was a typical month, Grizzly recorded 1,400 invoices: 1,000 of \$3,000 or less, totaling \$900,000, and 400 over \$3,000, totaling \$5,100,000. If June is typical, what value of invoices goes unmatched each year?
+
+- \$900,000
+  > This is one month's unmatched value. The question asks for a year.
+- [o] \$10,800,000
+  > The 1,000 small invoices total \$900,000 a month, and twelve typical months give \$10,800,000 paid without a match.
+- \$61,200,000
+  > This is the value matched each year (\$5,100,000 × 12), the invoices over \$3,000, not the value that skips the match.
+- \$72,000,000
+  > This is the total value of all invoices for a year (\$6,000,000 × 12), matched and unmatched together.
+
+The extent of a deviation is measured by count and by value. By count, 1,000 of 1,400 invoices, about 71%, skip the match; by value, \$900,000 of \$6,000,000, or 15%. Over a year, \$900,000 × 12 = \$10,800,000 is paid with no comparison to a receipt, so Grizzly could pay for goods it never received, and a fictitious invoice kept at \$3,000 or less would never be matched. Turning on the ERP's automatic match for every invoice, with a tolerance and an exception queue, would close the gap.
+
+</MultipleChoice>
 
 ### The Improved Process {/* #the-improved-process */}
 
@@ -777,6 +879,23 @@ Polar Inc.'s improved process moves the three-way match from the AP clerk to the
   > The reconciliation was performed before the change and still is. It does not address the new risk that the automated match is altered.
 
 Every improvement needs controls of its own. Configuring the ERP to match invoices moves the control from a person to the system, where it runs the same way every time, but only as long as its configuration stays as approved. So Polar needs change management over the tolerance and matching rules, roles that restrict who can change them, tests of the automated match, and someone who works the exception queue. The other three controls were needed before the change and are still needed after it.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc.'s improved flowchart still shows the vendor master file in Purchasing's box, exactly where the documented flowchart put it. How does the improved process deal with the finding that AP clerks could create and change vendor records, including bank accounts?
+
+- The vendor master file moves into the ERP system's box
+  > The improved flowchart leaves the vendor master in Purchasing. Moving a symbol on a diagram would change nothing about who can edit the file.
+- The AP clerk now handles vendor changes as exceptions
+  > The clerk's lane holds only match exceptions. Giving AP any part in vendor changes would recreate the conflict.
+- The treasurer approves vendor changes in the bank portal
+  > The treasurer approves payment batches in the bank portal, not changes to vendor records in the ERP.
+- [o] ERP roles now limit vendor changes to Purchasing
+  > The documented design was always right; the system never enforced it. Removing vendor master rights from AP roles makes the ERP match the diagram.
+
+A diagram shows who is supposed to do what; system access decides who can. Polar's documented design already kept the vendor master in Purchasing, but the ERP roles let AP clerks create and change vendors, a control gap no flowchart could show. The improved process keeps the design and enforces it: AP roles lose vendor master rights, every change goes through the vendor master team and its callback, and someone outside AP and Purchasing reviews the monthly change report. That is why a walkthrough inspects the access listing as well as the flowchart.
 
 </MultipleChoice>
 

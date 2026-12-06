@@ -171,6 +171,23 @@ A **limited liability company (LLC)** combines the liability shield of a corpora
 
 > **Example:** Three friends form Salmon Entertainment LLC, and their operating agreement names two of them as managers. All three have limited liability. Only the two managers can bind the LLC, and they owe the LLC fiduciary duties. Unless the LLC elects otherwise, it is taxed as a partnership and each member reports a share of income from Schedule K-1.
 
+<MultipleChoice>
+
+Cub Cycles LLC is a member-managed LLC with three members, Ivy, Jo, and Kai, who each contributed \$50,000. Its operating agreement says nothing about transfers of membership interests. Ivy sells her entire interest in the LLC to Jack for \$60,000, and Jo and Kai refuse to admit Jack as a member. Which of the following is correct?
+
+- [o] Jack receives Ivy's share of distributions but cannot vote or manage.
+  > A member may transfer economic rights without the others' consent, but the transferee becomes a member, with a vote and a role in management, only if the other members consent.
+- Jack becomes a member and takes over Ivy's vote and management rights.
+  > This treats an LLC interest like corporate stock. Unless the operating agreement says otherwise, a transferee becomes a member only with the other members' consent, which Jo and Kai refused.
+- Jack receives nothing, because the transfer needed the other members' consent.
+  > Consent is needed only to make Jack a member. The right to receive Ivy's share of distributions passes to Jack without anyone's consent.
+- The LLC dissolves, because one of its members transferred her entire interest.
+  > An LLC dissolves as its operating agreement or the statute provides. A member's transfer of her economic rights does not end the LLC, just as a partner's departure need not end a partnership.
+
+An LLC interest has two parts: the economic rights (the member's share of profits, losses, and distributions) and the governance rights (voting and, in a member-managed LLC, managing and binding the LLC). Unless the operating agreement provides otherwise, a member may transfer the economic rights freely, but the transferee becomes a member only with the other members' consent. Jack therefore receives the distributions Ivy would have received, but because Jo and Kai refused to admit him, he cannot vote or take part in management. The price Jack paid and the members' capital contributions do not affect the answer.
+
+</MultipleChoice>
+
 ### LLP {/* #llp */}
 
 A **limited liability partnership (LLP)** is a general partnership that has registered with the state as an LLP. It is popular with accounting and law firms. An LLP partner is **not** personally liable for the negligence or misconduct of **other** partners or of employees the partner does not supervise. Each partner remains liable for the partner's **own** negligence and for the work of those the partner directly supervises, and the firm's assets remain exposed. Under RUPA, and in most states, the LLP shield covers all partnership obligations, including contract debts such as the firm's lease, not just malpractice claims.
@@ -273,6 +290,23 @@ Shareholders are generally liable only to the extent of their investment. A cour
 
 > **Example:** The sole shareholder of Cub Records pays personal expenses from the corporate bank account, holds no board meetings, and keeps no minutes. A court may pierce the veil and hold the shareholder personally liable for Cub Records' debts.
 
+<MultipleChoice>
+
+A supplier that Polar Co. cannot pay asks a court to hold Polar's shareholders personally liable for Polar's debts. Which of the following facts would most likely lead the court to pierce the corporate veil?
+
+- Polar has one shareholder, who also serves as its only director and officer.
+  > A corporation may have a single shareholder who fills every corporate role. Owning and running a corporation alone is not a reason to disregard it.
+- [o] Polar's shareholders pay their personal bills from Polar's bank account.
+  > Commingling corporate and personal funds shows that the shareholders treat the corporation as their alter ego, a classic ground for piercing the veil.
+- Polar has lost money for three straight years and cannot pay its suppliers.
+  > Limited liability exists so that shareholders do not bear the business's losses beyond their investment. A failing business, without more, is not a ground for piercing.
+- Polar's shareholders have elected to have Polar taxed as an S corporation.
+  > An S election is a federal tax choice. Under state law, an S corporation is an ordinary corporation, and its shareholders keep limited liability.
+
+Shareholders are generally liable only to the extent of their investment. A court pierces the corporate veil when the corporation is a mere alter ego of its owners, when formalities are ignored and funds are commingled, when it was inadequately capitalized from the start, or when the corporate form is used to commit fraud. Paying personal bills from the corporate account is commingling. A one-person corporation, an unprofitable business, and an S election are all consistent with limited liability.
+
+</MultipleChoice>
+
 ### C and S Corporations {/* #c-and-s-corporations */}
 
 Under state law, an S corporation is an ordinary corporation. The difference is a federal tax election.
@@ -311,6 +345,23 @@ A corporation can end in three ways:
 - **Judicial dissolution:** a court orders dissolution, for example when directors are deadlocked, those in control act illegally or fraudulently, or corporate assets are being wasted.
 
 After dissolution, the corporation **winds up**: it collects its assets, pays or provides for its **creditors**, and distributes what remains to its **shareholders**.
+
+<MultipleChoice>
+
+Ada and Ben each own 50% of the shares of Polar Co. and are its only two directors. For the past year they have disagreed on every major decision, the board has been unable to act, and the business is losing customers. Polar is current on its annual reports and state fees. Ada wants to end the corporation, but Ben refuses. How can Ada bring about Polar's dissolution?
+
+- Ada may file articles of dissolution, because she owns half of the shares.
+  > Voluntary dissolution starts with a board recommendation and then needs shareholder approval. A deadlocked board cannot recommend it, and half the shares cannot approve it alone.
+- Ada may withdraw as a shareholder, which automatically dissolves Polar.
+  > This borrows the rule for an at-will partnership, which a partner's notice of withdrawal dissolves. A shareholder's exit does not end a corporation.
+- [o] Ada may ask a court to dissolve Polar, because its directors are deadlocked.
+  > Judicial dissolution is available when the directors are deadlocked and the shareholders cannot break the deadlock, as here, where each owns half the shares.
+- Ada cannot, because only the board may start the dissolution of a corporation.
+  > The board's role in starting dissolution applies only to voluntary dissolution. A court may order dissolution without the board's approval.
+
+A corporation can be dissolved voluntarily, administratively, or judicially. Voluntary dissolution needs the board to recommend it and the shareholders to approve it, which Ben can block as a director and as a 50% shareholder. Administrative dissolution follows a failure to file reports, pay fees, or keep a registered agent, and Polar is current on all of them. Judicial dissolution fits the facts: the directors are deadlocked, the shareholders are evenly split and cannot elect a new board, and the business is suffering, so Ada may ask a court to order dissolution.
+
+</MultipleChoice>
 
 ---
 
@@ -361,6 +412,23 @@ The business judgment rule protects directors from liability for decisions made 
 | **Management** | Owner | All partners equally | General partners | Members or managers | All partners | Board and officers | Board and officers |
 | **Maximum owners** | 1 | No limit | No limit | No limit | No limit | No limit | 100 |
 | **Transfer of full ownership rights** | N/A | Requires consent | Requires consent | Requires consent | Requires consent | Shares freely transferable | Transferable, but eligibility rules apply |
+
+<MultipleChoice>
+
+Ann, Bo, and Cy plan to open a restaurant and expect to bring in more investors later, including Polar Co., a corporation. They want a business form in which none of the owners is personally liable for the business's debts, the business's income is taxed only once, at the owner level, and Polar can become an owner. They expect to have about 20 owners. Which form best meets all three goals?
+
+- C corporation
+  > A C corporation pays tax on its income, and its shareholders pay tax again on dividends. That fails the goal of a single level of tax.
+- Limited partnership
+  > A limited partnership needs at least one general partner with unlimited personal liability, so not every owner would be protected.
+- S corporation
+  > An S corporation's shareholders must be individuals who are U.S. citizens or residents, estates, certain trusts, or certain tax-exempt organizations. Polar, a corporation, could not own shares.
+- [o] LLC
+  > Members of an LLC are not personally liable for its debts, a multi-member LLC is taxed as a partnership by default, and any type of owner, including a corporation, may be a member.
+
+Compare each form with the three goals. A C corporation gives limited liability but taxes income twice. A limited partnership taxes income once but leaves its general partner personally liable. An S corporation gives limited liability and a single level of tax, but a corporation cannot be one of its shareholders. An LLC meets all three goals: its members have limited liability, it is taxed as a partnership unless it elects otherwise, and it has no limits on the number or type of its members. The expected 20 owners would fit any of the four forms.
+
+</MultipleChoice>
 
 ---
 

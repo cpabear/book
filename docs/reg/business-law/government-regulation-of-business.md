@@ -72,6 +72,23 @@ The employer's share of FICA matches the employee's regular FICA: Social Securit
 
 Self-employed people pay both halves of Social Security and Medicare themselves, as **self-employment tax** of 15.3% on 92.35% of net self-employment earnings. They deduct half of it in computing AGI. The full computation is in [Other Individual Taxes](../taxation-of-individuals/other-individual-taxes.md).
 
+<MultipleChoice>
+
+In 2026, Ava runs a consulting business as a sole proprietor, and its net profit is \$80,000. She has no wages, and she also earns \$4,000 of interest on a savings account. Self-employment tax is 15.3% of 92.35% of net self-employment earnings. What amount may Ava deduct in computing her 2026 adjusted gross income for her self-employment tax? Round to the nearest dollar.
+
+- \$0
+  > This applies the rule for employees, who cannot deduct their share of FICA. A self-employed person deducts half of the self-employment tax in computing AGI.
+- [o] \$5,652
+  > Her self-employment tax is \$80,000 × 92.35% × 15.3% = \$11,304, and she deducts half of it.
+- \$6,120
+  > This applies the 15.3% rate to the full \$80,000 of profit. The tax applies to only 92.35% of net self-employment earnings.
+- \$11,304
+  > This is the full self-employment tax. Only half of it, the part that corresponds to an employer's share of FICA, is deductible.
+
+A self-employed person pays both halves of Social Security and Medicare as self-employment tax of 15.3% on 92.35% of net self-employment earnings. Ava's tax base is \$80,000 × 92.35% = \$73,880, and her tax is \$73,880 × 15.3% = \$11,304. She deducts half, \$5,652, in computing AGI. Her interest income is not self-employment income and does not enter the computation, and her earnings are well below the Social Security wage base.
+
+</MultipleChoice>
+
 ### The Trust Fund Recovery Penalty {/* #the-trust-fund-recovery-penalty */}
 
 The income tax and employee FICA an employer withholds are held **in trust** for the government. If they are not paid over, the IRS can assess a penalty equal to **100%** of the unpaid trust fund taxes against any **responsible person** (such as an owner, officer, or bookkeeper with authority over payments) who **willfully** failed to pay them. The penalty is personal, so it can be collected from the individual even if the business has failed. The employer's own matching share of FICA and its FUTA tax are not trust fund taxes, so the penalty does not reach them.
@@ -109,6 +126,23 @@ The trust fund recovery penalty equals 100% of the unpaid taxes an employer with
 ### Why It Matters {/* #why-it-matters */}
 
 For an **employee**, the business must withhold income tax and FICA, pay the employer's share of FICA and FUTA, and issue a Form W-2. For an **independent contractor**, it does none of these. It simply reports the payments on **Form 1099-NEC** once they reach the reporting threshold, which rose from \$600 to **\$2,000** for payments made after 2025 (and is indexed after 2026, to \$2,100 for payments made in 2027). The contractor pays self-employment tax. Misclassifying an employee as a contractor can leave the business owing the employment taxes it should have withheld and paid, plus penalties and interest.
+
+<MultipleChoice>
+
+In 2026, Polar Co. pays a freelance graphic designer \$9,000 for a new logo and website graphics. The designer works in her own studio with her own equipment, sets her own hours, and serves many other clients, so she is an independent contractor. Which of the following must Polar do with respect to the payments?
+
+- Withhold income tax and FICA from each payment
+  > Withholding applies to an employee's wages. A business withholds nothing from payments to an independent contractor.
+- Pay its own share of FICA and FUTA on the payments
+  > The employer's share of FICA and FUTA is owed only on employees' wages. The contractor pays self-employment tax on her own earnings instead.
+- [o] Report the payments on Form 1099-NEC
+  > A business reports payments to an independent contractor on Form 1099-NEC once they reach the reporting threshold, and \$9,000 is well above it.
+- Report the payments on a Form W-2 by January 31
+  > Form W-2 reports an employee's wages and the taxes withheld from them. Payments to a contractor go on Form 1099-NEC.
+
+Worker classification decides a business's employment tax duties. For an employee, it withholds income tax and FICA, pays its own share of FICA and FUTA, and issues a Form W-2. For an independent contractor, it does none of these; it reports the payments on Form 1099-NEC once they reach the threshold (\$2,000 for payments made after 2025). The designer controls how, when, and where she works, so Polar's only duty is to file a Form 1099-NEC, and she pays self-employment tax on what she earns.
+
+</MultipleChoice>
 
 ### The Common Law Control Test {/* #the-common-law-control-test */}
 
@@ -210,9 +244,43 @@ Several changes now apply:
 - **Repayment.** Beginning in 2026, the One Big Beautiful Bill Act (OBBBA, enacted July 4, 2025) removed the cap on repaying **excess advance payments**, so a taxpayer whose income turns out higher than estimated repays the full excess.
 - **Eligibility.** Beginning in 2026, no credit is allowed for coverage bought through an income-based special enrollment period, or for certain lawfully present immigrants with income below the poverty line. Further OBBBA limits on which immigrants qualify begin in 2027 and are not expected to be eligible for testing until July 1, 2027.
 
+<MultipleChoice>
+
+Four individuals bought health insurance for all of 2026. None of them was eligible for Medicare or Medicaid, and none was offered coverage by an employer unless stated below. Which of them is most likely eligible for the premium tax credit?
+
+- Ben, who bought exchange coverage after declining an affordable, minimum-value plan from his employer
+  > A person who is offered employer coverage that is affordable and provides minimum value is not eligible, even if he turns it down and buys exchange coverage.
+- Cy, who bought exchange coverage with household income at 90% of the poverty line
+  > The credit is for households with income of at least 100% of the federal poverty line. Cy's income is below that floor.
+- Dee, who bought coverage directly from an insurer, with household income at 250% of the poverty line
+  > The credit helps pay for coverage bought on an exchange. A policy bought directly from an insurer, outside the exchange, does not qualify.
+- [o] Eve, who bought exchange coverage with household income at 250% of the poverty line
+  > Eve bought coverage on an exchange, has household income within the eligible range, and has no offer of employer coverage.
+
+The premium tax credit is a refundable credit that helps individuals and families with household income of at least 100% of the federal poverty line pay for coverage bought on an exchange. For 2026, income is again generally limited to 400% of the poverty line. A person offered affordable employer coverage that provides minimum value is not eligible. Only Eve meets every condition: exchange coverage, income of 250% of the poverty line, and no employer offer.
+
+</MultipleChoice>
+
 ### The Small Business Health Care Credit {/* #the-small-business-health-care-credit */}
 
 A small employer with **fewer than 25** full-time equivalent employees and low average wages that pays at least half of its employees' premiums for coverage bought through the Small Business Health Options Program (SHOP) can claim a credit of up to **50%** of its premium contributions (35% for tax-exempt employers). The credit is available for two consecutive years.
+
+<MultipleChoice>
+
+Bruin Community Foundation, a tax-exempt organization, has 8 full-time equivalent employees with low average wages. In 2026, the first year it claims the small business health care credit, the total premiums for its employees' coverage bought through SHOP are \$80,000. Bruin pays \$48,000 of the premiums, and the employees pay the other \$32,000. Assume Bruin qualifies for the full credit percentage and no other limit applies. What is Bruin's small business health care credit for 2026?
+
+- [o] \$16,800
+  > A tax-exempt employer's credit is 35% of the premiums it pays: 35% × \$48,000.
+- \$24,000
+  > This uses the 50% rate for taxable employers. A tax-exempt employer's credit is limited to 35% of its premium contributions.
+- \$28,000
+  > This applies the 35% rate to the total premiums of \$80,000. The credit is based only on the premiums the employer pays, not those its employees pay.
+- \$40,000
+  > This applies the 50% rate for taxable employers to the total premiums. Both the rate and the base are wrong for Bruin.
+
+A small employer with fewer than 25 full-time equivalent employees and low average wages that pays at least half of its employees' premiums for SHOP coverage can claim a credit of up to 50% of its own premium contributions, or 35% for a tax-exempt employer. Bruin has 8 full-time equivalents and pays 60% of the premiums, so it qualifies. Its credit is 35% × \$48,000 = \$16,800. Because 2026 is its first year, it can claim the credit again for 2027.
+
+</MultipleChoice>
 
 ---
 
@@ -229,6 +297,23 @@ There is one narrow exception and two defenses:
 - **Facilitating payments** (sometimes called grease payments) to speed up **routine governmental actions**, such as processing a visa or connecting utilities, are not bribes. A payment to win a contract or a favorable decision never qualifies.
 - It is a defense that the payment was **lawful under the written laws** of the foreign country.
 - It is a defense that the payment was a **reasonable and bona fide expenditure**, such as travel and lodging, directly related to promoting products or performing a contract.
+
+<MultipleChoice>
+
+Panda Industries, a U.S. company, is trying to sell its water treatment equipment to foreign governments. Which of the following payments does the Foreign Corrupt Practices Act permit?
+
+- A gift to a deputy minister that is customary in his country but not allowed by its written laws
+  > The defense for local law requires that the payment be lawful under the country's written laws. Local custom or common practice is not enough.
+- A \$300 payment to a licensing official to approve a permit the official has discretion to deny
+  > A facilitating payment speeds up a routine, nondiscretionary action. Paying for a decision the official may refuse is a bribe, however small.
+- A campaign contribution to a candidate for foreign office in return for a promise of future contracts
+  > The FCPA covers payments to candidates for foreign office and to foreign political parties, not just to officials who already hold office.
+- [o] Reasonable airfare and lodging for officials to attend a demonstration of Panda's equipment
+  > Reasonable and bona fide travel and lodging costs directly related to promoting a company's products are a defense under the FCPA.
+
+The FCPA bars corruptly paying, offering, or promising anything of value to a foreign official, a foreign political party, or a candidate for foreign office to obtain or keep business. It is a defense that a payment was lawful under the foreign country's written laws, or that it was a reasonable and bona fide expenditure directly related to promoting products or performing a contract. Paying officials' reasonable travel costs to see Panda's equipment demonstrated fits the second defense. The customary gift is not allowed by written law, the permit payment buys a discretionary decision, and the contribution seeks future contracts, so each is prohibited.
+
+</MultipleChoice>
 
 ### Accounting Provisions {/* #accounting-provisions */}
 

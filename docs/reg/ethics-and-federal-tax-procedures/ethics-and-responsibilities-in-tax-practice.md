@@ -78,6 +78,23 @@ Under Circular 230 §10.21, a practitioner who knows that a client has not compl
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Ava, a CPA, has prepared only individual income tax returns. Bear Co. asks her to prepare its first consolidated corporate return, which involves rules she has never studied. Ava has a full season ahead and wants to accept the engagement. Under Circular 230, may she accept it?
+
+- No, because she may accept only work she is already competent to do
+  > Circular 230 does not limit a practitioner to work she can already do. A practitioner may become competent before performing the work.
+- [o] Yes, if she becomes competent through study or by consulting an expert
+  > Competence means the knowledge, skill, thoroughness, and preparation the matter requires, and a practitioner may acquire it through study or by consulting someone who already has it.
+- Yes, if Bear signs a written waiver acknowledging her lack of experience
+  > Written consent cures a conflict of interest, not a lack of competence. A client cannot waive the requirement that the practitioner be competent.
+- Yes, because a CPA has unlimited rights to practice before the IRS
+  > A CPA's unlimited representation rights say who may practice, not how well. The competence duty applies to every practitioner.
+
+Circular 230 requires a practitioner to be competent for any matter she takes on, which means having the knowledge, skill, thoroughness, and preparation the matter requires. A practitioner who lacks competence at the start may acquire it by studying the subject or by consulting a practitioner who is competent in it. Ava may accept Bear's engagement as long as she becomes competent in the consolidated return rules before she does the work. Her CPA license and any waiver from Bear do not satisfy the duty.
+
+</MultipleChoice>
+
 ### Conflicts of Interest {/* #conflicts-of-interest */}
 
 A **conflict of interest** exists when representing one client is directly adverse to another client, or when there is a significant risk that the representation will be materially limited by the practitioner's own interests or duties to someone else. A practitioner may still go ahead if all three conditions are met:
@@ -113,6 +130,23 @@ When a practitioner gives **written advice** on a federal tax matter, the advice
 
 AICPA members also follow the AICPA's **Statements on Standards for Tax Services (SSTSs)**, revised effective January 1, 2024. The REG blueprint's reference list names Circular 230 and the Code rather than those statements, so this chapter focuses on the federal rules, but the SSTSs point the same way. A member follows the taxing authority's standards for return positions, which for a federal return are the ones in this chapter, and at a minimum needs a good-faith belief that a position has a realistic possibility of being sustained on its merits (or a reasonable basis, if the position is disclosed). A member who learns of an error in a client's return should promptly tell the client, explain the consequences, and recommend corrective action. The member may not tell the taxing authority without the client's permission unless the law requires it, and should consider withdrawing if the client will not correct the error.
 
+<MultipleChoice>
+
+Polar Co. asks its CPA for written advice on whether it may deduct a \$200,000 payment on its current-year return. The CPA concludes that the deduction has a reasonable basis but not substantial authority, and that disclosing it on Form 8275 would avoid the accuracy-related penalty. The CPA also notes that Polar's returns have not been examined in eight years. Under Circular 230, what must the CPA tell Polar in the advice?
+
+- [o] The penalties reasonably likely to apply and how disclosure could avoid them
+  > Circular 230 requires a practitioner to tell the client about any penalties reasonably likely to apply to a return position and about any chance to avoid them by disclosure.
+- Nothing about penalties, because the position has a reasonable basis
+  > A reasonable basis lets the CPA advise the position, but the duty to explain penalties and the effect of disclosure still applies.
+- That the deduction is unlikely to be challenged, because Polar is rarely audited
+  > A practitioner may not take into account the chance that a return will not be audited or that an issue will not be raised.
+- That the CPA must disclose the position to the IRS if Polar does not
+  > Disclosure is the client's choice, made on its return. Circular 230 does not require the CPA to report a client's position to the IRS.
+
+A practitioner may not advise a position that lacks a reasonable basis, and this one has a reasonable basis. The practitioner must also tell the client about any penalties reasonably likely to apply to the position and explain how disclosure could avoid them. Here, disclosing the deduction on Form 8275 would protect Polar from the accuracy-related penalty, and the CPA must say so. Polar's audit history is irrelevant: written advice may not take into account the chance that a return will not be audited.
+
+</MultipleChoice>
+
 ### Fees, Records, and Advertising {/* #fees-records-and-advertising */}
 
 **Contingent fees.** A practitioner generally may not charge a fee that depends on the outcome of a matter before the IRS. There are three exceptions:
@@ -141,6 +175,23 @@ Bear Co. ends its engagement with its CPA and refuses to pay the \$9,000 fee for
   > A return the practitioner prepared and is withholding until it is paid for is not a client record. Only Bear's own records must be returned.
 
 Under Circular 230 §10.28, a practitioner must, at the client's request, promptly return the client's records needed to comply with federal tax obligations, even when the fee is in dispute, and may keep copies. Client records include the documents Bear provided, such as bank statements, Forms 1099, and prior-year returns. They do not include a return the practitioner prepared and is withholding until the client pays for it. Only if state law allowed the CPA to keep records during a fee dispute would the duty shrink to the documents Bear must attach to its return, with reasonable access to the rest.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. proposes several fee arrangements to its CPA. Under Circular 230, which of the following fees may the CPA charge?
+
+- [o] A fee of 25% of the tax saved by representing Bear in an IRS examination of its original return
+  > Services in connection with an IRS examination of, or challenge to, an original return are one of the three exceptions to the ban on contingent fees.
+- A fee of 20% of the refund shown on the original return the CPA prepares for Bear
+  > A fee based on the result of preparing an original return is a contingent fee, and preparing a return is not one of the exceptions.
+- A fee of 25% of the refund on an amended return filed 8 months after the IRS gave notice of an examination
+  > An amended return or refund claim qualifies only if it is filed within 120 days after the client receives written notice of the examination. Eight months is too late.
+- A fee of 30% of the refund on an amended return claiming a missed deduction, with no examination under way
+  > An amended return filed outside an examination falls under the general ban. The refund claim exception covers only claims solely for statutory interest or penalties.
+
+A practitioner generally may not charge a fee that depends on the outcome of a matter before the IRS. The exceptions are services in connection with an IRS examination of, or challenge to, an original return, or an amended return or refund claim filed within 120 days after the client received written notice of the examination; services on a refund claim solely for statutory interest or penalties; and services in a judicial proceeding under the Code. Only the fee for representing Bear in the examination of its original return fits an exception.
 
 </MultipleChoice>
 
@@ -175,6 +226,23 @@ Sarah, a CPA, earned \$30,000 of fees from engagements in which she knowingly ga
   > A Circular 230 monetary penalty may be as large as the gross income derived from the conduct, here the \$30,000 of fees.
 
 For incompetence, disreputable conduct, or a willful violation, OPR may censure, suspend, or disbar a practitioner, or impose a monetary penalty. The penalty may be imposed alone or with another sanction, on the practitioner, the firm, or both, and it may not exceed the gross income derived (or to be derived) from the conduct giving rise to it. Sarah derived \$30,000 from the false opinions, so that is the maximum. The percentages in §6694 belong to separate Code penalties on tax return preparers.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Lena is an enrolled agent. Under Circular 230, which of the following is disreputable conduct for which the Office of Professional Responsibility may sanction her?
+
+- Failing to follow one of the best practices for tax advisors in §10.33
+  > The best practices are aspirations. Failing to follow them does not, by itself, lead to discipline.
+- [o] Using money a client gave her for its taxes to pay her firm's rent
+  > Misappropriating money a client gave the practitioner to pay its taxes is one of Circular 230's examples of disreputable conduct.
+- Advertising the fixed fees she charges for preparing individual returns
+  > Practitioners may advertise and may publish fee information such as hourly rates and fixed fees, as long as the advertising is not false or misleading.
+- Relying in good faith on a client's records without verifying them
+  > A practitioner may generally rely in good faith on information the client provides without verifying it, unless it looks incorrect, inconsistent, or incomplete.
+
+OPR may censure, suspend, or disbar a practitioner, or impose a monetary penalty, for incompetence, disreputable conduct, or a willful violation of Circular 230. Its examples of disreputable conduct include misappropriating funds a client gave the practitioner to pay its taxes, giving false or misleading information to the IRS, and willfully failing to file one's own return. Publishing fixed fees and relying in good faith on client information are permitted, and the best practices are not enforced by discipline on their own.
 
 </MultipleChoice>
 
@@ -342,6 +410,23 @@ Section 6695 penalizes compliance failures whether or not any tax is understated
 - **Disclosing or using return information without consent.** The civil penalty (§6713) is **\$250** per disclosure, up to **\$10,000** a year. Knowing or reckless disclosure is also a misdemeanor (§7216), punishable by a fine of up to **\$1,000**, up to **1 year** in prison, or both.
 
 > **Example:** Derek, a preparer, shares a client's income information with a mortgage broker without the client's written consent. Derek faces a \$250 civil penalty under §6713 and possible criminal prosecution under §7216.
+
+<MultipleChoice>
+
+Lee is the salaried bookkeeper of Polar Co., a corporation, and prepares Polar's income tax return as part of her job. At the owner's direction, she adds a schedule of fictitious expenses to the return, knowing that it will understate Polar's income tax for the year. What is the maximum penalty Lee faces under §6701 for aiding and abetting the understatement?
+
+- \$0
+  > Lee is not a tax return preparer, because she prepared the return for her regular employer. But the §6701 penalty applies to anyone who helps prepare a document knowing it will understate tax, not only to preparers.
+- \$1,000
+  > This is the §6701 amount for a document that relates to the tax of someone other than a corporation. Polar is a corporation, so the higher amount applies.
+- \$5,000
+  > This is the minimum §6694(b) penalty for a preparer's willful conduct. Lee is not a tax return preparer, so §6694 does not reach her.
+- [o] \$10,000
+  > The §6701 penalty is \$1,000 per document, or \$10,000 when the document relates to a corporation's tax, as Polar's return does.
+
+Section 6701 penalizes anyone, not only a tax return preparer, who helps prepare a return or other document knowing it will be used to understate tax. The penalty is \$1,000 per document, or \$10,000 if the document relates to a corporation's tax. Lee prepared Polar's return for her regular employer, so she is not a tax return preparer and the §6694 penalties do not apply to her, but she knowingly helped prepare a return that understates a corporation's tax, so she faces a \$10,000 penalty.
+
+</MultipleChoice>
 
 ---
 

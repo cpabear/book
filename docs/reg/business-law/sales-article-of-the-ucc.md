@@ -14,6 +14,23 @@ When a contract mixes goods and services, courts apply the **predominant purpose
 
 The **2022 amendments** to the UCC, now adopted by most states, soften the all-or-nothing result for these **hybrid transactions**. If the goods predominate, Article 2 still governs the whole contract. If the services predominate, the Article 2 rules that relate mainly to the goods still apply to the goods part of the deal. In the HVAC example, the UCC warranties would cover the unit itself even if the installation work predominates.
 
+<MultipleChoice>
+
+Bear Co. contracts with Cub Systems for a security system for its warehouse. Cub will supply cameras and control equipment priced at \$42,000 and install them in one day for \$8,000. Before installation, the parties disagree about whether Bear may reject equipment that has a minor defect. Which law governs the contract?
+
+- [o] Article 2 governs the entire contract.
+  > The equipment is the main thing Bear is paying for, and installation is incidental, so under the predominant purpose test Article 2 governs the whole contract.
+- Common law governs the entire contract.
+  > Common law governs a mixed contract only when its main purpose is services. Here the goods account for most of the price, and the installation takes one day.
+- Article 2 governs the equipment, and common law governs the installation.
+  > The 2022 amendments split a hybrid contract only when the services predominate. When the goods predominate, Article 2 governs the entire contract.
+- Article 2 governs the entire contract only if Cub is a merchant.
+  > Article 2 applies to every sale of goods, by merchants and non-merchants alike. Merchant status triggers only certain special rules within it.
+
+When a contract mixes goods and services, courts apply the predominant purpose test. Cub's cameras and control equipment make up \$42,000 of the \$50,000 price, and installation is a one-day job, so the main purpose is to buy goods and Article 2 governs the whole contract, including the perfect tender rule that will decide whether Bear may reject the equipment. The 2022 amendments change the result only for a hybrid contract in which the services predominate.
+
+</MultipleChoice>
+
 ### Merchants {/* #merchants */}
 
 A **merchant** is a party who deals in goods of the kind sold or who holds itself out as having special knowledge or skill about them. Several Article 2 rules apply only to merchants:
@@ -42,6 +59,23 @@ A contract for the sale of goods does not fail for indefiniteness if the parties
 - An open **price** becomes a reasonable price at the time of delivery.
 - Open **delivery**, **place**, and **payment** terms are filled by UCC gap-fillers (for example, payment is due at the time and place the buyer receives the goods).
 - **Quantity** is the one term that generally must be stated. **Output** and **requirements** contracts are the exception: the quantity is whatever the seller produces or the buyer needs, in good faith.
+
+<MultipleChoice>
+
+Kodiak Inc. and Grizzly Inc., both merchants, sign a written agreement under which Grizzly will buy from Kodiak all the packing foam it requires for its shipping operations over the next 12 months. The agreement says nothing about price, the place of delivery, or the time of payment. Before the first delivery, the market price of packing foam rises, and Kodiak claims that no contract exists. Which of the following is correct?
+
+- No contract was formed, because the agreement states no quantity.
+  > Quantity is generally required, but a requirements contract is the exception: the quantity is whatever Grizzly needs in good faith.
+- No contract was formed, because the parties never agreed on a price.
+  > Under the UCC, a sales contract does not fail for an open price when the parties intended to contract. The UCC supplies a reasonable price.
+- A contract was formed, at the market price on the day the agreement was signed.
+  > The UCC fills an open price with a reasonable price at the time of delivery, not at the time the contract was made.
+- [o] A contract was formed, at a reasonable price at the time of each delivery.
+  > The parties intended to contract, and the requirements term supplies the quantity. The UCC fills the open price with a reasonable price at the time of delivery.
+
+A contract for the sale of goods does not fail for indefiniteness if the parties intended to contract and there is a reasonably certain basis for a remedy. Quantity is the one term that generally must be stated, but in a requirements contract the quantity is whatever the buyer needs in good faith. The UCC supplies the missing terms: a reasonable price at the time of delivery, and gap-fillers for the place of delivery and the time of payment. A rise in the market price does not let Kodiak escape the contract.
+
+</MultipleChoice>
 
 ### Merchant's Firm Offer {/* #merchants-firm-offer */}
 
@@ -208,6 +242,23 @@ A seller is excused from delivering if performance becomes **commercially imprac
 
 If an agreed method of delivery becomes unavailable, a **commercially reasonable substitute** must be offered and accepted if one exists.
 
+<MultipleChoice>
+
+Panda Industries, an ore dealer, contracts to deliver 5,000 tons of copper ore to Bear Co. over the next year at a fixed price. The contract states that Panda will obtain the ore only from the Ridge Mine, which Panda does not own, and will ship it by rail. Which of the following events is most likely to excuse Panda's performance as commercially impracticable?
+
+- [o] The Ridge Mine, the contract's sole source of the ore, floods and closes for good
+  > Both parties assumed the Ridge Mine would keep operating, because the contract names it as the only source. Its permanent closing is the kind of event the defense covers.
+- The price the Ridge Mine charges for the ore triples because of a worldwide shortage
+  > An increase in cost, even a large one, is a market risk a fixed-price seller is expected to bear. It is usually not enough to excuse performance.
+- The rail line named for delivery closes, but trucks can deliver at slightly higher cost
+  > When an agreed method of delivery becomes unavailable, a commercially reasonable substitute must be used if one exists. Trucks are such a substitute.
+- Panda runs short of cash and cannot pay the Ridge Mine for the ore
+  > A seller's own financial trouble is not an event whose nonoccurrence was a basic assumption of the contract. Panda bears that risk.
+
+A seller is excused when performance becomes commercially impracticable because of an event whose nonoccurrence was a basic assumption of the contract. The parties named the Ridge Mine as the only source of the ore, so its continued operation was such an assumption, and its permanent closing excuses Panda. A sharp rise in cost and the seller's own financial problems are risks the seller bears, and the loss of the agreed rail route requires Panda to use a reasonable substitute such as trucks, not stop performing.
+
+</MultipleChoice>
+
 ---
 
 ## Delivery, Risk of Loss, and Title {/* #delivery-risk-of-loss-and-title */}
@@ -228,6 +279,23 @@ Unless the parties agree otherwise, the seller's basic duty is to make the goods
 ### Identification {/* #identification */}
 
 **Identification** occurs when specific goods are designated as the goods the contract covers. It gives the buyer an **insurable interest** in them. Existing goods are identified when the contract is made, unless the parties agree otherwise. Future goods are identified when the seller ships, marks, or otherwise designates them, and crops and unborn animals when they are planted or conceived.
+
+<MultipleChoice>
+
+On May 1, Bear Co. contracts to buy 500 standard display racks from Kodiak Inc., which has not yet made them. On June 1, Kodiak finishes a production run of 2,000 racks of that model for many customers. On June 5, Kodiak tags 500 of the finished racks with Bear's name and sets them aside. Kodiak ships those racks to Bear on June 10. On what date did Bear first have an insurable interest in the racks?
+
+- May 1
+  > Goods are identified when the contract is made only if they already exist. The racks had not been made on May 1, so they were future goods.
+- June 1
+  > Making the racks did not identify any of them as Bear's. The run of 2,000 racks was for many customers, and none was yet designated for Bear.
+- [o] June 5
+  > Future goods are identified when the seller ships, marks, or otherwise designates them, and tagging 500 racks with Bear's name came first.
+- June 10
+  > Shipment is one way to identify future goods, but Kodiak had already identified the racks by marking them for Bear five days earlier.
+
+Identification occurs when specific goods are designated as the goods the contract covers, and it gives the buyer an insurable interest in them. Existing goods are identified when the contract is made. Future goods, such as racks not yet built, are identified when the seller ships, marks, or otherwise designates them. Kodiak first designated specific racks for Bear when it tagged them with Bear's name on June 5, so Bear's insurable interest arose that day.
+
+</MultipleChoice>
 
 ### Risk of Loss {/* #risk-of-loss */}
 
@@ -297,6 +365,23 @@ A sale or return is a sale to a buyer who takes the goods mainly to resell them,
 
 Unless the parties agree otherwise, title passes when the seller **completes physical delivery**: at the carrier in a shipment contract, and at the destination in a destination contract. If the goods are not to be moved, title passes when the seller delivers a document of title or, if there is none, when the contract is made, provided the goods are identified.
 
+<MultipleChoice>
+
+On March 1, Bear Co., a dealer in used machine tools, contracts to sell Polar Co. a specific used lathe on display in Bear's showroom, for \$18,000. Polar will pick up the lathe itself, and no document of title is involved. On March 5, Bear tells Polar the lathe is ready, and Polar picks it up on March 10. Unless the parties agreed otherwise, on what dates did title and the risk of loss pass to Polar, respectively?
+
+- March 1; March 1
+  > Title did pass on March 1, but under the UCC risk of loss does not follow title. A merchant seller keeps the risk until the buyer receives the goods.
+- March 1; March 5
+  > Risk passes on tender only when the seller is not a merchant. Bear deals in machine tools, so it kept the risk until Polar received the lathe.
+- [o] March 1; March 10
+  > The lathe was identified and was not to be moved by Bear, so title passed when the contract was made. Risk passed when Polar, buying from a merchant, received the lathe.
+- March 10; March 10
+  > Title passes on physical delivery only when the seller is to move the goods. For identified goods delivered without being moved and with no document of title, title passes when the contract is made.
+
+Title and risk of loss follow separate rules. When the goods are not to be moved and no document of title is involved, title passes when the contract is made, provided the goods are identified. The lathe was a specific machine in Bear's showroom, so title passed on March 1. Risk of loss, when no carrier is involved, passes on the buyer's receipt if the seller is a merchant and on tender if it is not. Bear is a merchant, so the risk passed when Polar picked up the lathe on March 10.
+
+</MultipleChoice>
+
 ---
 
 ## Warranties {/* #warranties */}
@@ -329,6 +414,23 @@ An affirmation of fact or a description of the goods that is part of the basis o
 In every sale, the seller warrants that it has **good title**, that the transfer is **rightful**, and that the goods are free of **liens or claims** the buyer does not know about. A **merchant** seller also warrants that the goods do not **infringe** a third party's patent, trademark, or copyright. This warranty can be disclaimed only by **specific language** or by circumstances that tell the buyer the seller does not claim full title, such as a sheriff's sale.
 
 > **Example:** Bear Co. buys equipment from Polar Co. and later learns that a bank holds a security interest in it that Polar Co. never disclosed. Polar Co. has breached the warranty of title.
+
+<MultipleChoice>
+
+Grizzly Inc., a software company, sells a used generator from its offices to Kodiak Inc. for \$6,000 under a written contract stating that the generator is sold "as is." Neither party knows that the generator had been stolen from Polar Co. before Grizzly bought it, in good faith, from a stranger. Polar later finds the generator and reclaims it from Kodiak. Which of the following is correct?
+
+- Grizzly made no warranty of title, because the sale was "as is."
+  > "As is" disclaims the implied warranties of quality, merchantability and fitness. The warranty of title can be disclaimed only by specific language or circumstances that show the seller does not claim full title.
+- [o] Grizzly breached the implied warranty of title.
+  > Every seller warrants that it has good title and that the transfer is rightful. Grizzly bought from a thief, so it had no title to pass to Kodiak.
+- Grizzly made no warranty of title, because it did not know of the theft.
+  > The warranty of title does not depend on what the seller knew. A seller who sells in good faith without title still breaches it.
+- Grizzly made no warranty of title, because it does not deal in generators.
+  > Only the warranty against infringement is limited to merchants. The warranty of title arises in every sale, by merchants and non-merchants alike.
+
+In every sale, the seller warrants that it has good title, that the transfer is rightful, and that the goods are free of undisclosed liens or claims. A thief has no title, so Grizzly received none and could pass none to Kodiak, which is why Polar could reclaim the generator. Grizzly breached the warranty of title even though it acted in good faith and is not a merchant in generators, and the "as is" clause does not disclaim this warranty. Kodiak's remedy is against Grizzly.
+
+</MultipleChoice>
 
 ### Implied Warranty of Merchantability {/* #implied-warranty-of-merchantability */}
 
@@ -399,6 +501,23 @@ If a party clearly indicates **before performance is due** that it will not perf
 When **reasonable grounds for insecurity** arise about the other party's performance, a party may **demand adequate assurance in writing** and suspend its own performance until it receives it. Failure to provide adequate assurance within a reasonable time, not more than **30 days**, is a repudiation.
 
 > **Example:** Grizzly Inc. has contracted to buy \$100,000 of inventory from Polar Co., then learns that Polar Co. has defaulted on payments to several suppliers. Grizzly may demand written assurance that Polar Co. will perform. If Polar Co. gives none within 30 days, Grizzly may treat the contract as repudiated.
+
+<MultipleChoice>
+
+On March 1, Polar Co. contracts to deliver 800 cases of paper to Kodiak Inc. on June 1 at \$30 a case. On April 1, Polar tells Kodiak that it will not deliver. Kodiak does not reply, makes no other arrangements, and does not cancel. On April 10, Polar notifies Kodiak that it retracts the repudiation and will deliver on June 1 as agreed. The market price has since fallen to \$25 a case, and Kodiak now wants out of the contract. Which of the following is correct?
+
+- Kodiak may cancel, because Polar's repudiation was a breach of the contract.
+  > A repudiation lets the other party treat the contract as breached, but until that party acts on it, the repudiating party may retract it.
+- Kodiak may cancel, because a repudiation cannot be retracted without its consent.
+  > A repudiation can be retracted without the other party's consent until performance is due, unless that party has canceled, materially changed its position, or said it considers the repudiation final.
+- Kodiak may cancel only after demanding adequate assurance and waiting 30 days.
+  > This applies the rule for reasonable grounds for insecurity. Failing to give assurance is a repudiation, but nothing here lets Kodiak cancel after an effective retraction.
+- [o] Kodiak is bound, because Polar retracted before Kodiak acted on the repudiation.
+  > Polar retracted before performance was due, and Kodiak had not canceled, changed its position, or said it considered the repudiation final, so the contract stands.
+
+A party that repudiates may retract the repudiation until its performance is due, unless the other party has canceled, materially changed its position, or indicated that it considers the repudiation final. Kodiak did none of these between April 1 and April 10, so Polar's retraction restored the contract. Kodiak must buy the paper at \$30 a case on June 1, even though the market price has fallen to \$25.
+
+</MultipleChoice>
 
 ### Seller's Remedies {/* #sellers-remedies */}
 
