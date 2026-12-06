@@ -97,7 +97,7 @@ SQMS 1 assigns responsibility to people. The firm's managing partner (or equival
 
 ## Engagement Quality Reviews {/* #engagement-quality-reviews */}
 
-An **engagement quality review** is an objective evaluation of the significant judgments made by the engagement team and the conclusions reached, performed by an **engagement quality reviewer** who is not part of the team and completed before the report is dated. The AICPA standard is **SQMS No. 2**; the PCAOB standard is **AS 1220**.
+An **engagement quality review** is an objective evaluation of the significant judgments made by the engagement team and the conclusions reached, performed by an **engagement quality reviewer** who is not part of the team and completed before the report is released. The AICPA standard is **SQMS No. 2**; the PCAOB standard is **AS 1220**.
 
 ### Which Engagements Need One {/* #which-engagements-need-one */}
 
@@ -122,22 +122,22 @@ For nonissuer engagements, SQMS 1 leaves the choice largely to the firm: its pol
 
 ### Who Can Serve {/* #who-can-serve */}
 
-The reviewer must have the competence, capability, time, and authority to perform the review, and must comply with ethical requirements, including objectivity and independence. Because objectivity is hard to maintain when reviewing your own past decisions, both standards impose a cooling-off period: a person who served as engagement partner cannot become the engagement quality reviewer on that engagement for **two years**.
+The reviewer must have the competence, capability, time, and authority to perform the review, and must comply with ethical requirements, including objectivity and independence. Objectivity is hard to maintain when reviewing your own past decisions, and the two standards deal with a former engagement partner differently. AS 1220 sets a fixed **cooling-off period**: a person who served as engagement partner on either of the two audits before the one under review cannot be its engagement quality reviewer, so the partner sits out **two years**. SQMS 2 sets no fixed period. It requires the firm's policies to **address the threat to objectivity** when a former engagement partner is appointed as the reviewer. A firm may do that with a cooling-off period of its own, and a suitable length depends on the facts and circumstances of the engagement, such as how much the significant judgments have changed since the individual led it.
 
 <MultipleChoice>
 
-Honeycomb & Hollow LLP's policies require an engagement quality review of each annual audit of Bear Co., a nonissuer. The partner who served as engagement partner on Bear's audits of Years 1 through 3 moves to other work, and a different partner leads the audits from Year 4 on. For which year's audit, at the earliest, may the former engagement partner serve as Bear's engagement quality reviewer?
+Honeycomb & Hollow LLP's policies require an engagement quality review of each annual audit of Bear Co., a nonissuer. The partner who served as engagement partner on Bear's audits of Years 1 through 3 moves to other work, and a different partner leads the audits from Year 4 on. The firm is considering the former engagement partner as Bear's engagement quality reviewer for Year 5. What does SQMS 2 require in this situation?
 
-- Year 4
-  > This ignores the cooling-off period. A former engagement partner cannot move straight into the reviewer's role on the same engagement.
-- Year 5
-  > This applies a one-year wait, like the SEC's employment cooling-off period for people who join an issuer client. The reviewer's cooling-off period is two years.
-- [o] Year 6
-  > SQMS 2 requires a two-year cooling-off period. The partner sits out the Year 4 and Year 5 audits and may review the Year 6 audit.
-- Year 9
-  > This applies the five-year time-out that the SEC's rotation rules impose on the lead engagement partner of an issuer. For the reviewer of a nonissuer audit, the cooling-off period is two years.
+- No restriction, since the partner has left the engagement team
+  > Leaving the team does not remove the threat. Reviewing judgments the partner once made, or that grew out of them, creates a self-review threat that the firm's policies must address.
+- A two-year wait before the partner may serve as reviewer
+  > This is the fixed cooling-off period of PCAOB AS 1220, which applies to issuer audits. SQMS 2 sets no fixed period for a nonissuer audit like Bear's.
+- [o] Firm policies that address the threat to objectivity
+  > SQMS 2 requires the firm's policies to address threats to objectivity created when a former engagement partner is appointed as the engagement quality reviewer. A cooling-off period is one way to do so.
+- A five-year wait before the partner may serve as reviewer
+  > This is the five-year time-out that the SEC's rotation rules impose on the lead and concurring partners of an issuer. It does not apply to a nonissuer audit.
 
-An engagement quality reviewer must be objective, and objectivity is hard to keep when reviewing one's own past decisions. Both SQMS 2 and AS 1220 therefore impose a two-year cooling-off period before a former engagement partner can become the engagement quality reviewer on that engagement. A partner whose last audit as engagement partner was Year 3 is eligible from the Year 6 audit.
+An engagement quality reviewer must be objective, and objectivity is hard to keep when reviewing one's own past decisions. SQMS 2 does not fix a waiting period. It requires the firm's policies on the reviewer's eligibility to address the threats to objectivity created when an individual who previously served as engagement partner is appointed as the reviewer. A firm may meet that requirement with a cooling-off period, and a suitable length depends on the facts and circumstances, such as how much the significant judgments have changed since the partner led the engagement. The fixed two-year cooling-off period belongs to AS 1220, which governs issuer audits.
 
 </MultipleChoice>
 
@@ -145,14 +145,14 @@ An engagement quality reviewer must be objective, and objectivity is hard to kee
 
 The review is an evaluation, not a second audit. The reviewer discusses significant matters and judgments with the engagement partner and team, reviews selected workpapers related to those judgments, considers whether difficult or contentious matters were properly consulted on, evaluates the basis for the team's conclusions on independence, and reads the financial statements and the proposed report. The reviewer is not expected to reperform audit procedures.
 
-Timing is the reviewer's main source of authority. Under SQMS 2, the engagement partner may not **date** the report until notified that the review is complete. Under AS 1220, the firm may not grant the client permission to **use** the report until the reviewer provides concurring approval of issuance.
+Timing is the reviewer's main source of authority. Under SQMS 2 and AU-C 220, the engagement partner may not **release** the report until notified that the review is complete. Under AS 1220, the firm may not grant the client permission to **use** the report until the reviewer provides concurring approval of issuance.
 
 | Feature | AICPA (SQMS 2) | PCAOB (AS 1220) |
 |---|---|---|
 | **When required** | When required by law or regulation, or by the firm's policies in response to quality risks | Every issuer audit and interim review |
 | **Reviewer** | Not on the engagement team; competent, objective, independent | A partner or equivalent, from the firm or outside it; competent, objective, independent |
-| **Cooling-off** | Two years for a former engagement partner | Two years for a former engagement partner |
-| **Completion** | Before the report is dated | Concurring approval before the client may use the report |
+| **Cooling-off** | No fixed period; firm policies address the threat to objectivity of a former engagement partner | Two years for a former engagement partner |
+| **Completion** | Before the report is released | Concurring approval before the client may use the report |
 
 The SEC's partner rotation rules use the older name **concurring partner** for the engagement quality reviewer on an issuer audit. It is the same role, and it rotates after five years.
 
@@ -163,15 +163,15 @@ The SEC's partner rotation rules use the older name **concurring partner** for t
 Honeycomb & Hollow LLP's audits of Bear Co., a nonissuer, and Grizzly Industries, an issuer, both have engagement quality reviews, the first because the firm's policies call for one. Which action must the firm wait to take until the engagement quality review is complete on the Bear audit and on the Grizzly audit, respectively?
 
 - Date the report; date the report
-  > This applies the AICPA rule to Grizzly. Under AS 1220, the constraint is on release: the firm may not let Grizzly use the report until the reviewer provides concurring approval of issuance.
-- [o] Date the report; permit use of the report
-  > Under SQMS 2, the engagement partner may not date the report until notified that the review is complete. Under AS 1220, the firm may not grant the client permission to use the report until the reviewer provides concurring approval of issuance.
-- Permit use of the report; date the report
-  > This reverses the two rules. Dating the report is the AICPA's constraint and permission to use it is the PCAOB's.
-- Permit use of the report; permit use of the report
-  > This applies the PCAOB rule to Bear. Under SQMS 2, the review must be complete before the report is dated, which comes earlier than permission to use it.
+  > Neither standard makes the report date the deadline for the review. The AICPA restricts releasing the report, and the PCAOB restricts the client's use of it.
+- [o] Release the report; permit its use
+  > Under SQMS 2 and AU-C 220, the engagement partner may not release Bear's report until notified that the review is complete. Under AS 1220, the firm may not let Grizzly use its report until the reviewer provides concurring approval of issuance.
+- Date the report; permit its use
+  > This borrows the rule for differences of opinion, which bars dating the report until they are resolved. For an engagement quality review, SQMS 2 and AU-C 220 bar releasing Bear's report until the review is complete.
+- Release the report; date the report
+  > This applies the AICPA rule correctly to Bear but ties Grizzly's review to the report date. AS 1220 bars granting the client permission to use the report until the reviewer provides concurring approval of issuance.
 
-Timing is the engagement quality reviewer's main source of authority. Under SQMS 2, which governs Bear's review, the engagement partner may not date the report until notified that the engagement quality review is complete. Under AS 1220, which governs Grizzly's, the firm may not grant the client permission to use the report until the reviewer provides concurring approval of issuance.
+Timing is the engagement quality reviewer's main source of authority. Under SQMS 2 and AU-C 220, which govern Bear's review, the engagement partner may not release the report until notified that the engagement quality review is complete. Under AS 1220, which governs Grizzly's, the firm may not grant the client permission to use the report until the reviewer provides concurring approval of issuance. Neither standard makes the report date the deadline; under AU-C 220, it is differences of opinion that must be resolved before the report is dated.
 
 </MultipleChoice>
 
@@ -462,7 +462,7 @@ At least annually, the individual with ultimate responsibility and accountabilit
 |---|---|
 | **SQMS 1** | Firm-level, risk-based system of quality management, designed and implemented by December 15, 2025 |
 | **Eight components** | Governance and leadership; the firm's risk assessment process; relevant ethical requirements; acceptance and continuance; engagement performance; resources; information and communication; monitoring and remediation |
-| **Engagement quality review** | Objective evaluation of significant judgments; required for every issuer audit (AS 1220) and as the firm's policies require for nonissuers (SQMS 2); two-year cooling-off for a former engagement partner |
+| **Engagement quality review** | Objective evaluation of significant judgments; required for every issuer audit (AS 1220) and as the firm's policies require for nonissuers (SQMS 2); a former engagement partner waits two years under AS 1220, while SQMS 2 requires firm policies on the threat to objectivity; completed before the report is released (SQMS 2) or before the client may use it (AS 1220) |
 | **AU-C 220 (SAS 146)** | The engagement partner has overall responsibility for managing and achieving quality on the engagement |
 | **QC 1000** | PCAOB firm-level standard effective December 15, 2026; tested from January 1, 2027; its 2026 amendments are tested from July 12, 2027 |
 | **Monitoring and remediation** | Inspect, evaluate findings, find root causes, remediate, and confirm the fix; peer review and PCAOB inspections add external information |
