@@ -217,6 +217,59 @@ Equity increases by \$50,000 + \$110,000 - \$96,000 = \$64,000. Each later colle
 
 </MultipleChoice>
 
+### Authorized, Issued, and Outstanding Shares {/* #authorized-issued-and-outstanding-shares */}
+
+A corporation's charter sets the number of **authorized** shares, the most it may issue without amending the charter. Shares are **issued** once the corporation has sold or otherwise distributed them, and they stay issued until they are retired. **Outstanding** shares are the issued shares held by stockholders, so shares in treasury are issued but not outstanding:
+
+$$\text{Shares outstanding} = \text{Shares issued} - \text{Treasury shares}$$
+
+The three counts drive different amounts. The Common Stock account carries the par value of every issued share, including those in treasury, because neither treasury stock method changes it when shares are bought back. Dividends, voting rights, and book value per share use the shares outstanding. A stock dividend adds shares to both counts, and a stock split multiplies both. Retiring treasury shares reduces the shares issued but leaves the shares outstanding unchanged, because those shares left the outstanding count when they were reacquired. The balance sheet or the notes report the number of shares authorized, issued, and outstanding for each class of stock.
+
+Bear Co. is authorized to issue 500,000 shares, has issued 120,000, and holds 15,000 in treasury, so 105,000 shares are outstanding. A 10% stock dividend distributes 10,500 shares, computed on the shares outstanding, which leaves 130,500 shares issued and 115,500 outstanding. If Bear then retires its 15,000 treasury shares, 115,500 shares are both issued and outstanding.
+
+<MultipleChoice>
+
+On January 1, Year 2, Polar Co.'s charter authorized 1,000,000 shares of \$10 par common stock, of which 200,000 shares were issued and outstanding. During Year 2, Polar had the following transactions:
+
+| Date | Transaction |
+|---|---|
+| February 1 | Issued 30,000 shares for cash at \$25 per share |
+| May 1 | Reacquired 12,000 shares at \$28 per share, to be held in treasury |
+| August 1 | Reissued 4,000 of the treasury shares at \$31 per share |
+| October 1 | Declared and distributed a 2-for-1 stock split, reducing par value to \$5 per share |
+
+How many shares of common stock should Polar report as outstanding at December 31, Year 2?
+
+- 222,000
+  > This ignores the split. A 2-for-1 split doubles the shares outstanding, just as it doubles the shares issued.
+- 436,000
+  > This leaves out the reissuance. The 4,000 treasury shares reissued in August are outstanding again, so only 8,000 shares were in treasury when the split took effect.
+- [o] 444,000
+  > Before the split, 222,000 shares were outstanding (230,000 issued less 8,000 in treasury), and the split doubles them.
+- 460,000
+  > This doubles all 230,000 shares issued, including the 8,000 held in treasury. Treasury shares are issued but not outstanding.
+
+The February issuance raised the shares issued to 230,000. The May reacquisition put 12,000 shares in treasury, and the August reissuance brought 4,000 of them back out, leaving 8,000 in treasury and 222,000 outstanding before the split. The 2-for-1 split doubles that count to 444,000 shares outstanding. The 1,000,000 authorized shares are only the ceiling on issuance, and the prices paid and received do not affect the count.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At December 31, Year 2, Grizzly Inc.'s charter authorizes 400,000 shares of \$5 par common stock. Grizzly has issued 150,000 shares, all at \$12 per share, and holds 10,000 of them in treasury. It reacquired those shares at \$30 per share and accounts for them by the cost method. What amount should Grizzly report as common stock in its December 31, Year 2, balance sheet?
+
+- \$700,000
+  > This uses the 140,000 shares outstanding. Buying back shares does not change the Common Stock account under either treasury stock method; the cost of the treasury shares is a separate deduction from equity.
+- [o] \$750,000
+  > The par value of the 150,000 shares issued, including the 10,000 held in treasury.
+- \$1,800,000
+  > This is everything received for the shares issued (150,000 × \$12). Only par value goes to common stock; the \$7 per share above par is additional paid-in capital.
+- \$2,000,000
+  > This uses the 400,000 shares authorized. Authorized shares set the ceiling on issuance, and only issued shares are recorded.
+
+The Common Stock account carries the par value of the shares issued: 150,000 × \$5 = \$750,000. The treasury shares are still issued, so their par stays in common stock, and their \$300,000 cost (10,000 × \$30) is deducted separately, at the end of the equity section. Grizzly also reports that 400,000 shares are authorized, 150,000 issued, and 140,000 outstanding.
+
+</MultipleChoice>
+
 ---
 
 ## Preferred Stock {/* #preferred-stock */}
@@ -333,6 +386,79 @@ Preferred dividends come first, including arrears on the cumulative class:
 
 </MultipleChoice>
 
+#### Participating Preferred Stock {/* #participating-preferred-stock */}
+
+**Participating** preferred stock, listed in the table at the start of this section, shares in dividends beyond its stated rate. **Fully participating** preferred stock first receives its stated dividend, including any arrears if it is cumulative. Common stock then receives the same rate on its own par value, and whatever is left is shared between the two classes in proportion to their total par values. (A partially participating issue shares the same way, but only up to a stated maximum rate.) Nonparticipating preferred stock, the usual kind, never receives more than its stated dividend.
+
+Kodiak Corp. has 10,000 shares of \$100 par, 5% noncumulative, fully participating preferred stock (\$1,000,000 of par) and 300,000 shares of \$10 par common stock (\$3,000,000 of par). Its board declares dividends of \$400,000:
+
+| Allocation | Preferred | Common |
+|---|---:|---:|
+| Preferred's current dividend (5% × \$1,000,000) | \$50,000 | \$0 |
+| Matching 5% on common par (5% × \$3,000,000) | 0 | 150,000 |
+| Remaining \$200,000, in proportion to par (25% and 75%) | 50,000 | 150,000 |
+| **Total** | **\$100,000** | **\$300,000** |
+
+Each class ends up with 10% of its par value. If the preferred stock were nonparticipating, it would receive only its \$50,000, and the common stockholders would receive \$350,000.
+
+<MultipleChoice>
+
+Polar Co. has outstanding 20,000 shares of \$50 par, 6% cumulative, fully participating preferred stock and 300,000 shares of \$10 par common stock. Polar declared no dividends in Year 1. In Year 2, when its common stock traded at \$18 per share, its board declared dividends totaling \$600,000. What amount of the Year 2 dividends should the preferred stockholders receive?
+
+- \$120,000
+  > This pays only the arrears and the current year's dividend, the result for nonparticipating stock. Fully participating stock also shares in what is left after the common stock receives a matching 6%.
+- \$138,750
+  > This shares the \$300,000 remainder by number of shares (20,000 and 300,000). Participation is in proportion to the par value of each class, and the preferred stock's \$1,000,000 of par is 25% of the total.
+- \$150,000
+  > This leaves out the Year 1 dividend in arrears. Cumulative stock receives its \$60,000 of arrears before anything else is allocated.
+- [o] \$195,000
+  > The \$60,000 in arrears and the current \$60,000, plus 25% of the \$300,000 left after the common stock receives its matching \$180,000.
+
+The preferred stock's par is \$1,000,000 (20,000 × \$50) and the common stock's \$3,000,000, so the preferred receives 25% of whatever remains after the stated and matching dividends:
+
+| Allocation | Preferred | Common |
+|---|---:|---:|
+| Year 1 dividend in arrears (6% × \$1,000,000) | \$60,000 | \$0 |
+| Year 2 dividend at 6% | 60,000 | 0 |
+| Matching 6% on common par (6% × \$3,000,000) | 0 | 180,000 |
+| Remaining \$300,000, in proportion to par (25% and 75%) | 75,000 | 225,000 |
+| **Total** | **\$195,000** | **\$405,000** |
+
+The market price of the common stock plays no part in the allocation.
+
+</MultipleChoice>
+
+### Preferred Stock Redeemable at the Holder's Option {/* #preferred-stock-redeemable-at-the-holders-option */}
+
+Mandatorily redeemable preferred stock is a liability because the issuer cannot avoid paying it off. Preferred stock that the **holder** can require the issuer to redeem for cash (often called puttable preferred stock), or that becomes redeemable on an event outside the issuer's control, such as a change in control, falls short of that test: redemption is possible but not certain, so ASC 480 does not make it a liability. A company that is not a Securities and Exchange Commission (SEC) registrant reports it in stockholders' equity and discloses its redemption terms.
+
+SEC registrants follow an added rule. Because the issuer cannot prevent the redemption, SEC guidance requires the stock to be presented outside permanent equity, as **temporary equity** (also called mezzanine equity), in a separate caption between liabilities and stockholders' equity. It is still equity, not a liability, so its dividends reduce retained earnings rather than being reported as interest expense. If redemption later becomes certain, for example because a holder exercises the right to redeem, those shares are reclassified as a liability.
+
+| Redemption feature | Not an SEC registrant | SEC registrant |
+|---|---|---|
+| Required on a fixed date | Liability | Liability |
+| At the holder's option, or on an event outside the issuer's control | Stockholders' equity | Temporary equity |
+| At the issuer's option (callable) | Stockholders' equity | Stockholders' equity |
+
+Polar Co., an SEC registrant, issues \$500,000 of preferred stock that holders may require Polar to redeem at par after five years. Polar reports the \$500,000 in a caption between its liabilities and its stockholders' equity, and it charges the dividends on the stock to retained earnings.
+
+<MultipleChoice>
+
+Grizzly Inc., an SEC registrant, has outstanding 10,000 shares of \$100 par, 7% cumulative preferred stock. Beginning in Year 6, each holder may require Grizzly to redeem the holder's shares for \$105 per share in cash; otherwise the shares have no redemption date. Grizzly's common stock trades at \$40 per share. How should Grizzly present the preferred stock in its December 31, Year 2, balance sheet, and how should it report the dividends on the stock, respectively?
+
+- [o] Temporary equity; reduction of retained earnings
+  > Redemption depends on the holders, not on Grizzly, so an SEC registrant presents the stock between liabilities and stockholders' equity. It is still equity, so its dividends are distributions charged to retained earnings.
+- Temporary equity; interest expense
+  > This places the stock correctly but treats it as debt for its dividends. Stock in temporary equity is not a liability, so its dividends are not interest expense.
+- Liability; interest expense
+  > This is the treatment for mandatorily redeemable stock. Grizzly has no unconditional obligation to redeem, because the holders may never use their right.
+- Stockholders' equity; reduction of retained earnings
+  > This is the presentation for a company that is not an SEC registrant, or for stock that only Grizzly can call. Because the holders can force redemption, SEC guidance moves the stock out of permanent equity.
+
+Preferred stock is a liability under ASC 480 only when the issuer is unconditionally obligated to redeem it. Grizzly's stock is redeemable at the holders' option, so it is not a liability, but because redemption is outside Grizzly's control, an SEC registrant presents it as temporary equity, between liabilities and stockholders' equity. Its dividends are still dividends, charged to retained earnings. If a holder exercises the right to redeem, Grizzly will reclassify those shares as a liability.
+
+</MultipleChoice>
+
 ---
 
 ## Treasury Stock {/* #treasury-stock */}
@@ -403,6 +529,47 @@ Dr. Retained Earnings[e] 4,000
 ```
 
 No gain or loss is reported in income on treasury stock transactions, because they are transactions with owners.
+
+</MultipleChoice>
+
+#### Retirement Below the Original Issue Price {/* #retirement-below-the-original-issue-price */}
+
+The retirement above involved shares bought back for more than they were originally issued for. When the reacquisition cost is **less** than the original issue price, retirement still removes the par value and the original APIC on the shares, and the difference is credited to APIC, often in an account called APIC (Retirement of Stock). It never goes to retained earnings or to income, because a company cannot profit from dealing in its own shares.
+
+Grizzly Inc. originally issued its \$10 par common stock at \$30 per share. It reacquires 2,000 shares at \$24 per share under the cost method and later retires them. Retirement removes \$20,000 of par and \$40,000 of original APIC, and the \$12,000 by which the original issue price exceeds the cost (\$6 × 2,000) is credited to APIC:
+
+```journal
+Dr. Common Stock[e]                  20,000
+Dr. APIC (Common)[e]                 40,000
+    Cr. Treasury Stock[ce]               48,000
+    Cr. APIC (Retirement of Stock)[e]    12,000
+```
+
+Shares bought back and retired at once, without passing through treasury, take the same entry with a credit to Cash in place of Treasury Stock. Retirement leaves total stockholders' equity unchanged, because equity already fell by the \$48,000 cost when the shares were reacquired.
+
+<MultipleChoice>
+
+Panda Industries originally issued all of its \$5 par common stock at \$22 per share. On January 1, Year 2, Panda had 20,000 shares issued and outstanding, additional paid-in capital of \$340,000, and retained earnings of \$500,000. During Year 2, Panda reacquired 4,000 of its shares at \$18 per share under the cost method and later retired them. Panda reported net income of \$90,000 for Year 2. What amount should Panda report as additional paid-in capital in its December 31, Year 2, balance sheet?
+
+- \$256,000
+  > This debits APIC for the \$16,000 difference, as if the shares had cost more than their original issue price. They cost less, so the difference is credited to APIC.
+- \$272,000
+  > This removes the original APIC on the retired shares but leaves out the \$16,000 credit for the excess of their original issue price over their cost, as if it went to retained earnings or income.
+- [o] \$288,000
+  > Retirement removes the \$68,000 of original APIC on the 4,000 shares (\$17 each) and credits APIC for the \$16,000 by which their \$88,000 original issue price exceeded their \$72,000 cost.
+- \$340,000
+  > This treats the shares as still held in treasury. The cost method leaves APIC alone when shares are reacquired, but retirement removes their par and original APIC.
+
+Panda retires 4,000 shares that cost \$72,000 (4,000 × \$18) and were originally issued for \$88,000 (4,000 × \$22):
+
+```journal
+Dr. Common Stock[e] 20,000
+Dr. APIC (Common)[e] 68,000
+    Cr. Treasury Stock[ce] 72,000
+    Cr. APIC (Retirement of Stock)[e] 16,000
+```
+
+APIC is \$340,000 - \$68,000 + \$16,000 = \$288,000. Neither net income nor retained earnings is affected by the retirement.
 
 </MultipleChoice>
 
@@ -514,6 +681,46 @@ Dr. Retained Earnings[e] 120,000
 ```
 
 The stock dividend of 8,000 shares (10% of 80,000) is recorded within equity, so it adds nothing to liabilities.
+
+</MultipleChoice>
+
+#### Liquidating Dividends {/* #liquidating-dividends */}
+
+Most dividends distribute earnings, so they are charged to retained earnings. A **liquidating dividend** instead returns part of the stockholders' investment, and it is charged to paid-in capital, usually APIC. A dividend is liquidating to the extent that it exceeds retained earnings, or when the board declares it as a return of capital. Mining and oil companies sometimes pay dividends equal to net income plus depletion; the part based on depletion is liquidating. Because stockholders could otherwise mistake a return of their capital for a share of profits, the company tells them how much of each dividend is liquidating.
+
+Kodiak Corp. has retained earnings of \$300,000 and APIC of \$900,000 when it declares a cash dividend of \$400,000. The first \$300,000 distributes earnings, and the other \$100,000 is a liquidating dividend:
+
+```journal
+Dr. Retained Earnings[e]               300,000
+Dr. Additional Paid-in Capital[e]      100,000
+    Cr. Dividends Payable[l]               400,000
+```
+
+Either way, total stockholders' equity falls by the full \$400,000, and a liability arises on the declaration date. The liquidating part changes only which component of equity absorbs the dividend.
+
+<MultipleChoice>
+
+On December 20, Year 2, before declaring any dividends for the year, Kodiak Corp. had 330,000 shares of common stock issued, of which 30,000 were held in treasury. Its retained earnings were \$250,000, and its additional paid-in capital was \$800,000. That day, Kodiak's board declared a cash dividend of \$1.20 per share, payable on January 15, Year 3. What amount should Kodiak debit to additional paid-in capital for the dividend?
+
+- \$0
+  > This charges the whole dividend to retained earnings, leaving a deficit. Only \$250,000 of retained earnings is available; the rest of the dividend returns paid-in capital.
+- [o] \$110,000
+  > The \$360,000 dividend on 300,000 outstanding shares exceeds retained earnings by \$110,000, and that excess is a liquidating dividend charged to APIC.
+- \$146,000
+  > This pays the dividend on all 330,000 issued shares. Treasury shares are not outstanding and receive no dividends, so the dividend is \$360,000.
+- \$360,000
+  > This charges the whole dividend to APIC. A dividend is liquidating only to the extent that it exceeds retained earnings, so the first \$250,000 distributes earnings.
+
+The dividend is \$1.20 × 300,000 outstanding shares (330,000 issued less 30,000 in treasury) = \$360,000. Retained earnings absorbs \$250,000, and APIC the remaining \$110,000:
+
+```journal
+Dec 20, Year 2
+Dr. Retained Earnings[e] 250,000
+Dr. Additional Paid-in Capital[e] 110,000
+    Cr. Dividends Payable[l] 360,000
+```
+
+The \$360,000 of dividends payable is a current liability at December 31, Year 2.
 
 </MultipleChoice>
 
@@ -747,6 +954,56 @@ Of the \$605,000, \$50,000 is appropriated for the plant expansion and \$555,000
 
 </MultipleChoice>
 
+### Changes in Accounting Principle {/* #changes-in-accounting-principle */}
+
+Prior period adjustments are not the only items that change the beginning balance of retained earnings. A **change in accounting principle**, such as a switch from the weighted-average inventory method to FIFO, does too. It is applied **retrospectively**: the statements for every period presented are restated as if the new principle had always been used, and the cumulative effect on all earlier periods, net of tax, adjusts the beginning retained earnings of the earliest period presented. The cumulative effect never passes through the current year's net income.
+
+A **change in accounting estimate**, such as a new useful life or a new warranty cost rate, works the other way. It is applied prospectively, in the current and future periods, and beginning retained earnings is never adjusted for it. A change in depreciation method is treated the same way, as a change in estimate effected by a change in principle.
+
+Panda Industries presents single-year statements and switches from weighted-average to FIFO at the start of Year 3. Its inventory at December 31, Year 2, would have been \$40,000 higher under FIFO, and its tax rate is 25%:
+
+| Panda Industries retained earnings, Year 3 | Amount |
+|---|---:|
+| Balance, January 1, as previously reported | \$800,000 |
+| Cumulative effect of the change to FIFO, net of \$10,000 of tax | 30,000 |
+| Balance, January 1, as adjusted | 830,000 |
+
+Net income, dividends, and any charges from treasury stock transactions then follow the adjusted balance.
+
+<MultipleChoice>
+
+Kodiak Corp. presents single-year financial statements. Its retained earnings at January 1, Year 3, as previously reported, were \$600,000. At the start of Year 3, Kodiak changed its inventory method from weighted-average to FIFO, and inventory at December 31, Year 2, would have been \$24,000 higher under FIFO. Kodiak also lengthened the estimated useful life of its equipment; had the new life been used from the start, depreciation for the years before Year 3 would have been \$16,000 lower. Kodiak's income tax rate is 25%, and its Year 3 net income was \$150,000. What amount should Kodiak report as adjusted beginning retained earnings for Year 3?
+
+- [o] \$618,000
+  > The change to FIFO is applied retrospectively, so its \$24,000 cumulative effect, net of \$6,000 of tax, adjusts the beginning balance. The change in useful life is applied prospectively.
+- \$624,000
+  > This adds the cumulative effect before tax. The adjustment to retained earnings is net of the \$6,000 tax effect.
+- \$630,000
+  > This also adjusts for the change in useful life, net of tax. A change in estimate is applied prospectively, so depreciation for earlier years is never recomputed.
+- \$640,000
+  > This adds both effects before tax. Only the change in principle adjusts beginning retained earnings, and it does so net of tax.
+
+The change from weighted-average to FIFO is a change in accounting principle, applied retrospectively. Beginning retained earnings of the earliest period presented, here the only one, absorbs the cumulative effect on prior years: \$24,000 × (1 - 0.25) = \$18,000, so adjusted beginning retained earnings is \$600,000 + \$18,000 = \$618,000. The longer useful life is a change in estimate: Kodiak depreciates the equipment's remaining book value over its new remaining life from Year 3 on. Year 3 net income is added after the adjusted beginning balance.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+During Year 3, Bear Co. made each of the following changes. Which should Bear report as an adjustment to its beginning retained earnings?
+
+- A change in the estimated useful lives of its delivery trucks
+  > A change in useful life is a change in estimate. The remaining book value is depreciated over the new remaining life, and earlier years are not adjusted.
+- A change from double-declining-balance to straight-line depreciation
+  > A change in depreciation method is a change in estimate effected by a change in principle, so it is applied prospectively, like any change in estimate.
+- A change in its estimate of warranty costs, from 2% to 3% of sales
+  > A new warranty cost rate is a change in estimate. It affects warranty expense for Year 3 and later, not retained earnings for earlier years.
+- [o] A change in its inventory method from FIFO to weighted-average
+  > A change in inventory method is a change in accounting principle. It is applied retrospectively, and its cumulative effect on earlier years, net of tax, adjusts beginning retained earnings.
+
+Changes in accounting principle are applied retrospectively, so their cumulative effect on earlier periods adjusts the beginning retained earnings of the earliest period presented. Changes in estimate, including a change in depreciation method, are applied prospectively, in the current and future periods, and never adjust retained earnings.
+
+</MultipleChoice>
+
 ---
 
 ## Book Value Per Share {/* #book-value-per-share */}
@@ -804,3 +1061,176 @@ When a parent consolidates a subsidiary that it does not wholly own, the portion
 | Property dividend                      | Remeasure to **fair value**; recognize gain or loss     |
 | Prior period adjustment                | Adjust beginning retained earnings, net of tax          |
 | Noncontrolling interest                | Report in equity, separate from parent's equity         |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Bear Co. was incorporated on January 1, Year 1. During Year 1, it had the following equity transactions:
+
+| Date | Transaction |
+|---|---|
+| February 1 | Issued 50,000 shares of \$1 par common stock for \$20 per share in cash and paid \$15,000 of direct issuance costs |
+| May 1 | Issued 2,000 shares of common stock to an attorney for legal services billed at \$40,000, when the stock traded at \$22 per share |
+| August 1 | Reacquired 5,000 shares at \$25 per share, accounted for by the cost method |
+| November 1 | Reissued 2,000 of the treasury shares at \$28 per share |
+
+Bear's Year 1 net income was \$120,000. What amount should Bear report as additional paid-in capital in its December 31, Year 1, balance sheet?
+
+- \$977,000
+  > This leaves out the \$6,000 from reissuing treasury shares above cost, as if it were a gain in income. The excess over cost is credited to APIC (Treasury Stock), because no gain is recognized on transactions in a company's own shares.
+- \$979,000
+  > This records the legal services at the \$40,000 billed. Stock issued to a nonemployee for services is measured at the fair value of the shares issued, \$44,000.
+- [o] \$983,000
+  > APIC from the cash issuance, net of issuance costs (\$935,000), from the shares issued for legal services (\$42,000), and from the treasury shares reissued above cost (\$6,000).
+- \$998,000
+  > This ignores the issuance costs. Direct costs of issuing stock reduce the proceeds, so they are debited to APIC.
+
+| Source of APIC | Amount |
+|---|---:|
+| Cash issuance: 50,000 × (\$20 - \$1), less \$15,000 of issuance costs | \$935,000 |
+| Legal services: 2,000 × (\$22 - \$1) | 42,000 |
+| Treasury shares reissued: 2,000 × (\$28 - \$25) | 6,000 |
+| **Additional paid-in capital** | **\$983,000** |
+
+The reacquisition itself does not affect APIC under the cost method; the 3,000 shares still in treasury are deducted from equity at their \$75,000 cost. Net income goes to retained earnings.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On March 1, Year 2, Bear Co., which had 400,000 shares of \$1 par common stock outstanding, issued its common stockholders one stock right for each share they held. Ten rights entitle the holder to buy one share for \$24. The stock traded at \$30 per share on March 1. By June 30, Year 2, when the rights expired, holders had exercised 300,000 rights, and the rest expired unexercised. What amount should Bear credit to additional paid-in capital as a result of the rights?
+
+- [o] \$690,000
+  > The 300,000 rights exercised bought 30,000 shares at \$24. Their \$30,000 of par goes to common stock, and the remaining \$690,000 is APIC.
+- \$720,000
+  > This credits the whole proceeds to APIC. The \$1 par of each new share is credited to common stock.
+- \$870,000
+  > This records the new shares at their \$30 market price. When rights are exercised, the issuance is recorded at the exercise price, the cash actually received.
+- \$920,000
+  > This assumes that all 400,000 rights were exercised. The 100,000 rights that expired produce no entry, so only 30,000 shares were issued.
+
+Issuing rights to existing stockholders requires only a memo entry. When 300,000 rights were exercised, Bear issued 300,000 ÷ 10 = 30,000 shares for \$24 each:
+
+```journal
+Dr. Cash[a] 720,000
+    Cr. Common Stock[e] 30,000
+    Cr. Additional Paid-in Capital[e] 690,000
+```
+
+The rights that expired require no entry.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Co. has 10,000 shares of \$50 par, 6% cumulative preferred stock outstanding, and it had no dividends in arrears at January 1, Year 1. In Year 1, Polar's board declared and paid preferred dividends of \$10,000, and in Year 2 it declared no dividends. Polar's Year 2 net income was \$80,000. What amount of preferred dividends in arrears should Polar disclose at December 31, Year 2?
+
+- \$0
+  > This treats the stock as noncumulative. Undeclared dividends on cumulative preferred stock carry forward as dividends in arrears, which are disclosed even though they are not a liability.
+- \$20,000
+  > This counts only the Year 1 shortfall. Polar declared nothing for Year 2 either, so the full \$30,000 for Year 2 is also in arrears at December 31, Year 2.
+- \$30,000
+  > This counts only Year 2. Polar paid just \$10,000 of the \$30,000 due for Year 1, and the unpaid \$20,000 carries forward.
+- [o] \$50,000
+  > The \$20,000 left unpaid for Year 1 plus the full \$30,000 for Year 2.
+
+The annual preferred dividend is 10,000 × \$50 × 6% = \$30,000. Polar paid \$10,000 for Year 1, leaving \$20,000 in arrears, and paid nothing for Year 2, adding \$30,000. The \$50,000 is disclosed in the notes; it becomes a liability only when the board declares it. Net income does not affect the arrears.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In Year 2, a stockholder donated 1,000 shares of Grizzly Inc.'s \$10 par common stock back to Grizzly, when the stock traded at \$40 per share. Grizzly had originally issued the shares at \$15 per share. Later in Year 2, Grizzly sold the shares for \$45 per share. How should Grizzly report the \$45,000 received from the sale?
+
+- [o] As additional paid-in capital
+  > Donated shares cost Grizzly nothing, so receiving them requires only a memo entry, and the proceeds of the resale are credited to APIC (Donated Capital).
+- As a gain in net income
+  > No gain or loss is recognized on transactions in a company's own shares, because they are transactions with owners.
+- As an increase in retained earnings
+  > Retained earnings comes from earnings, and treasury stock transactions can only charge it, never credit it. The proceeds are contributed capital.
+- As common stock and additional paid-in capital
+  > This records the sale like a new issuance. The donated shares were issued long ago, and their par is still in common stock, so none of the proceeds goes there.
+
+When a stockholder donates shares, the corporation gives up nothing, so it makes only a memo entry. When it resells them, the whole \$45,000 is credited to APIC (Donated Capital), and total equity rises by the cash received. The \$40,000 market value on the donation date and the \$15 original issue price are not used.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 2, Grizzly Inc. had 100,000 shares of \$10 par common stock issued and outstanding, and its common stock account had a balance of \$1,000,000. On March 1, when the stock traded at \$50 per share, Grizzly declared and distributed a 10% stock dividend. On September 1, it carried out a 2-for-1 stock split that reduced the par value to \$5 per share. What amount should Grizzly report as common stock in its December 31, Year 2, balance sheet?
+
+- \$1,000,000
+  > This treats the stock dividend like the split, with no transfer to common stock. A stock dividend issues new shares, and their par value is credited to common stock.
+- [o] \$1,100,000
+  > The stock dividend added 10,000 shares at \$10 par, or \$100,000, and the split changed the number of shares and their par value without changing the total.
+- \$1,500,000
+  > This credits common stock with the full \$500,000 fair value of the dividend shares. For a small stock dividend, only par goes to common stock, and the excess goes to APIC.
+- \$2,200,000
+  > This doubles the balance for the split. A split doubles the shares and halves the par value, so total par value does not change.
+
+The 10% stock dividend is small, so Grizzly debits retained earnings for the \$500,000 fair value of the 10,000 new shares (10,000 × \$50) and credits common stock for their \$100,000 par and APIC for \$400,000. The split then turns 110,000 shares of \$10 par into 220,000 shares of \$5 par, still \$1,100,000 in total, and needs only a memo entry.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries had retained earnings of \$900,000 at January 1, Year 2. During Year 2, Panda declared a property dividend of land with a carrying amount of \$70,000 and a fair value of \$100,000, and it declared cash dividends of \$60,000. It reissued treasury shares that had cost \$50,000 for \$42,000, at a time when its APIC from treasury stock transactions was \$3,000. Its board also appropriated \$100,000 of retained earnings for a plant expansion. Panda's Year 2 net income, which includes the gain on remeasuring the land, was \$250,000. What amount should Panda report as total retained earnings at December 31, Year 2?
+
+- \$982,000
+  > This charges the whole \$8,000 shortfall on the treasury shares to retained earnings. The \$3,000 of APIC from treasury stock transactions absorbs it first.
+- [o] \$985,000
+  > The beginning balance plus net income, less the property dividend at its \$100,000 fair value, the \$60,000 of cash dividends, and the \$5,000 of the treasury stock shortfall left after APIC is used up.
+- \$990,000
+  > This leaves out the shortfall on the treasury shares. The \$5,000 left after APIC (Treasury Stock) is used up is charged to retained earnings.
+- \$1,015,000
+  > This records the property dividend at the land's \$70,000 carrying amount. The land is remeasured to fair value, and the dividend is recorded at \$100,000.
+
+| Panda Industries retained earnings, Year 2 | Amount |
+|---|---:|
+| Balance, January 1 | \$900,000 |
+| Net income | 250,000 |
+| Property dividend, at fair value | (100,000) |
+| Cash dividends | (60,000) |
+| Shortfall on reissued treasury stock, after \$3,000 of APIC | (5,000) |
+| **Balance, December 31** | **\$985,000** |
+
+The appropriation leaves the total unchanged: \$100,000 of the balance is appropriated and \$885,000 is unappropriated.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At December 31, Year 2, Kodiak Corp. reports total stockholders' equity of \$3,100,000. Its liabilities include \$400,000 of mandatorily redeemable preferred stock. Its equity includes 10,000 shares of \$50 par, 8% noncumulative preferred stock, callable at \$55 per share, on which Kodiak declared no dividends in Year 2. Kodiak has issued 180,000 shares of common stock, of which 10,000 are held in treasury. What is Kodiak's book value per common share at December 31, Year 2?
+
+- \$12.65
+  > This also deducts the mandatorily redeemable preferred stock. That stock is a liability, already excluded from the \$3,100,000 of stockholders' equity, so deducting it again counts it twice.
+- \$14.76
+  > This deducts a year of dividends in arrears. The stock is noncumulative, so the undeclared Year 2 dividend is lost and does not belong to preferred stock equity.
+- [o] \$15.00
+  > Preferred stock equity is the \$550,000 call price (10,000 × \$55), which leaves \$2,550,000 for the 170,000 common shares outstanding.
+- \$15.29
+  > This measures the preferred stock at its \$500,000 par. Preferred stock equity is what the preferred stockholders would receive, here the \$55 call price.
+
+Preferred stock equity is the call price of the noncumulative preferred stock, 10,000 × \$55 = \$550,000, with no arrears. Book value per common share is (\$3,100,000 - \$550,000) ÷ 170,000 shares outstanding (180,000 issued less 10,000 in treasury) = \$15.00. The mandatorily redeemable preferred stock is reported as a liability, so it is not part of stockholders' equity to begin with.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. owns 75% of the voting stock of Kodiak Corp. and consolidates it. How should Grizzly report the 25% of Kodiak's equity owned by outside stockholders in its consolidated balance sheet?
+
+- As a liability, because it is owed to outside stockholders
+  > The noncontrolling stockholders are owners of the consolidated group, not its creditors, and Grizzly owes them no repayment.
+- As temporary equity, between liabilities and equity
+  > Temporary equity is for stock that its holders can force the issuer to redeem. Nothing here lets the outside stockholders do so.
+- Only in the notes to the consolidated statements
+  > The noncontrolling interest is part of the equity of the consolidated group, so it appears on the face of the balance sheet, not only in the notes.
+- [o] Within equity, separately from Grizzly's own equity
+  > The noncontrolling interest is reported in equity in the consolidated balance sheet, apart from the equity attributable to the parent.
+
+Noncontrolling interest is the part of a consolidated subsidiary's equity that the parent does not own. It is presented within equity in the consolidated balance sheet, separately from the parent's equity, because the outside stockholders are owners of the group. It increases for their share of Kodiak's net income and decreases for their share of Kodiak's dividends.
+
+</MultipleChoice>
