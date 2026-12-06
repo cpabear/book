@@ -34,6 +34,31 @@ Risk assessment procedures help the auditor understand the entity and identify w
 
 </MultipleChoice>
 
+### Evidence From Earlier Audits {/* #evidence-from-earlier-audits */}
+
+Evidence from earlier work is a natural starting point, but it was gathered for an earlier period. Before using information from previous audits, or from the firm's acceptance and continuance procedures, as audit evidence in the current audit, the auditor evaluates whether it **remains relevant and reliable**. A change since then, such as a new accounting system, new management, or a new line of business, can make last year's understanding out of date. The auditor can learn of changes through inquiry and confirm what it hears by observation or inspection, such as walking a transaction through the system again.
+
+Evidence from prior-year **substantive procedures** rarely helps with this year's amounts, because balances and transactions turn over every year. In most cases it provides little or no evidence for the current period. The exceptions involve matters that have not changed, such as a legal opinion obtained in a previous audit on the structure of an arrangement whose terms are the same today. Evidence from prior-year tests of controls has its own rules, covered in [Tests of Controls](./tests-of-controls.md#using-evidence-from-prior-audits).
+
+**Example:** In the Year 1 audit of Grizzly Inc., the auditor confirmed a \$900,000 receivable from a major customer and obtained an attorney's opinion on the legal structure of Grizzly's receivables financing arrangement. By the end of Year 2 the customer has paid that balance and owes \$1,100,000 for new sales, so last year's confirmation says nothing about the Year 2 balance. The attorney's opinion may still be relevant if the arrangement has not changed, which the auditor checks by reading the current agreement.
+
+<MultipleChoice>
+
+In the Year 2 audit of Grizzly Inc., the auditor wants to use items from its Year 1 audit documentation as evidence. Grizzly replaced its accounting system in March, Year 2, and the auditor has read Grizzly's current agreements. Which item is most likely to remain relevant audit evidence for Year 2?
+
+- The Year 1 confirmation of a \$900,000 receivable from a major customer
+  > A confirmation shows a balance at one date. Year 1 balances have been collected and replaced by new ones, so prior-year substantive evidence gives little or no evidence about Year 2 amounts.
+- The Year 1 understanding of how sales flow through the accounting system
+  > Grizzly replaced its accounting system in March, so last year's understanding of how sales are processed no longer describes the system in use. The auditor must update it.
+- [o] An attorney's Year 1 opinion on an unchanged financing structure
+  > Evidence about a matter that has not changed can stay relevant. Because the auditor read the current agreements and the arrangement is the same, the legal opinion on its structure still applies.
+- The Year 1 test counts of inventory at Grizzly's largest warehouse
+  > Test counts give evidence about quantities on one date. Inventory has turned over since then, so they say nothing about the Year 2 count.
+
+Before using information from previous audits as evidence in the current audit, the auditor evaluates whether it remains relevant and reliable. Prior-year substantive evidence about balances, such as a confirmation or test counts, usually provides little or no evidence for the current period, because the balances have turned over. Grizzly's new accounting system makes last year's understanding of the sales process out of date. A legal opinion on an arrangement whose terms have not changed is the kind of exception the standards allow, and reading the current agreements is how the auditor confirms that nothing has changed.
+
+</MultipleChoice>
+
 ---
 
 ## Sources of Audit Evidence {/* #sources-of-audit-evidence */}
@@ -122,6 +147,31 @@ Sufficiency is the quantity of evidence, and two things drive it: the assessed r
 
 </MultipleChoice>
 
+#### Persuasive Evidence and the Cost of Obtaining It {/* #persuasive-evidence-and-the-cost-of-obtaining-it */}
+
+Most audit evidence is **persuasive rather than conclusive**. The auditor tests rather than examines everything and must finish the audit within a reasonable time and at a reasonable cost, so the goal is reasonable assurance, not certainty. Cost therefore has a legitimate place in planning: when two procedures would give evidence of similar quality, the auditor may choose the less costly one.
+
+Cost has a limit, though. The difficulty, time, or cost involved is **not in itself a valid reason** to omit a procedure for which there is no alternative, or to settle for evidence that is less than persuasive. If the only procedure that gives sufficient appropriate evidence is expensive, the auditor performs it. A scope limitation arises when evidence cannot be obtained, not when it is costly to obtain.
+
+**Example:** To test interest expense on Polar Inc.'s fixed-rate bank loan, the auditor can recompute a year's interest from the principal, rate, and dates in the loan agreement, or vouch all twelve monthly payments. Both give persuasive evidence, so the auditor may choose the recomputation because it takes less time. If the only procedure that could give sufficient evidence were costly, its cost would not be a reason to skip it.
+
+<MultipleChoice>
+
+Kodiak Partners carries \$3,000,000 of construction equipment, about 30% of its total assets, at a remote site. The auditor has assessed the risk that the equipment does not exist as a significant risk, and no outside party can confirm it. Physical inspection, which would cost about \$15,000 in travel, is the only procedure that would provide sufficient appropriate evidence of existence. Kodiak's controller offers the fixed asset register and recent photographs of the equipment instead. What should the auditor do?
+
+- Rely on the register and the photographs, since the trip's cost exceeds its benefit
+  > The difficulty, time, or cost of a procedure is not in itself a valid reason to omit a procedure for which there is no alternative, or to accept evidence that is less than persuasive.
+- [o] Inspect the equipment, because cost alone is not a reason to skip it
+  > Inspection is the only procedure that gives sufficient evidence for a significant risk, so the auditor performs it. Cost may guide a choice among procedures that give similar evidence, but it does not justify omitting the only one that works.
+- Obtain a written representation that the equipment exists and is in use
+  > A representation adds management's word, not independent evidence, and it cannot replace the procedure the risk calls for.
+- Qualify the opinion for a scope limitation, since inspection is too costly
+  > A scope limitation arises when evidence cannot be obtained. Here it can be obtained by inspection; its cost does not make it unavailable.
+
+Most audit evidence is persuasive rather than conclusive, and the auditor may weigh cost when choosing among procedures that give evidence of similar quality. But the difficulty, time, or cost of a procedure is not in itself a valid basis for omitting a procedure for which there is no alternative, or for settling for less persuasive evidence. Inspection is the only procedure that gives sufficient evidence of a significant risk, so the auditor performs it. The register and photographs are Kodiak's own records, a representation is management's word, and a scope limitation arises only when evidence cannot be obtained, not when it is expensive.
+
+</MultipleChoice>
+
 ### Appropriateness: Relevance and Reliability {/* #appropriateness-relevance-and-reliability */}
 
 **Appropriateness** is the quality of evidence, and it has two parts: **relevance** and **reliability**.
@@ -173,6 +223,31 @@ While auditing Polar Inc.'s lease liabilities, the auditor notices that one page
   > Withdrawing is premature. The auditor first investigates to find out whether the document was altered and what that means for the audit.
 
 The auditor is not expected to be an expert in authenticating documents and is not required to authenticate them. But if conditions suggest that a document may not be authentic, or that its terms were modified without disclosure, the auditor must investigate further. A page in a different font that conflicts with the payment records is such a condition. Confirming the lease terms directly with the lessor answers the question with evidence from an independent source that reaches the auditor directly.
+
+</MultipleChoice>
+
+#### Evidence About One Assertion Cannot Replace Another {/* #evidence-about-one-assertion-cannot-replace-another */}
+
+A single procedure often gives evidence about more than one assertion, but strong evidence about one assertion is **never a substitute** for evidence about another. The standards illustrate the point with inventory: evidence that inventory exists does not make up for a lack of evidence about its valuation. Watching Panda Industries' staff count the goods shows that the goods are there. It does not show whether they are worth what Panda paid for them, or whether some of them belong to someone else.
+
+So the auditor plans its evidence assertion by assertion. For each relevant assertion of a material account, it asks which procedure gives relevant evidence, and it counts that evidence only toward the assertion it addresses. Gaps are easy to miss when one procedure has produced a lot of clean results.
+
+**Example:** Bear Co.'s auditor confirms 40 customer balances, and every customer agrees with Bear's records. That is strong evidence that the receivables **exist**. But a customer can confirm a balance it has no means of paying, so the confirmations say little about **valuation**. Because several of the confirmed balances are more than 120 days past due, the auditor still examines cash received after year-end and evaluates Bear's allowance for credit losses.
+
+<MultipleChoice>
+
+During Panda Industries' year-end inventory count, the auditor makes 60 test counts, tracing 30 items from the floor to the count sheets and 30 from the count sheets to the floor, and finds no differences. The auditor has also read Panda's supplier contracts and found no goods held on consignment. Inventory totals \$4,200,000, and several product lines have not sold in more than a year. Which procedure does the auditor most need to add?
+
+- Tracing more test counts from the floor to the count sheets
+  > Tracing from the floor to the count sheets tests completeness, which the 30 floor-to-sheet test counts already address. More of the same evidence cannot fill a gap in another assertion.
+- Tracing more test counts from the count sheets to the floor
+  > Tracing from the count sheets to the floor tests existence, which the other 30 test counts already address.
+- Repeating the test counts at the same locations one week after year-end
+  > A second round of counts adds more evidence about quantities, which are already supported. It says nothing about what the goods are worth.
+- [o] Comparing slow-moving goods' costs with expected selling prices
+  > Nothing so far addresses valuation. Goods that have not sold in more than a year may be worth less than cost, and comparing cost with expected selling prices, less costs to sell, shows whether they need to be written down.
+
+Evidence about one assertion cannot compensate for a lack of evidence about another. The floor-to-sheet test counts address completeness, the sheet-to-floor test counts address existence, and the contracts address rights. None of these shows whether goods that have not sold in more than a year are worth their recorded cost, so the auditor adds a valuation procedure, such as comparing their costs with expected selling prices less costs to sell. More test counts, in either direction or on another day, would only add to evidence the auditor already has.
 
 </MultipleChoice>
 
@@ -255,6 +330,54 @@ Inquiry is used throughout the audit, but inquiry alone rarely provides sufficie
 
 </MultipleChoice>
 
+### Selecting Items for Testing {/* #selecting-items-for-testing */}
+
+Whatever procedure the auditor uses, it must decide which items to apply it to. The standards describe three means of selecting items, and the auditor may use more than one in the same test:
+
+| Means of Selection | When It Fits | What the Results Describe |
+|---|---|---|
+| **Selecting all items** (100% examination) | A population made up of a small number of large items; a significant risk that other means would not address well enough; or a calculation that a system performs repetitively, which an automated tool can recheck for every item | The whole population, with no sampling risk |
+| **Selecting specific items** | High-value or key items, all items over an amount, unusual or risk-prone items, or items chosen to learn about the entity | The selected items only |
+| **Audit sampling** | A large population about which the auditor wants a conclusion without testing every item | The population, by projecting the sample's results, with sampling risk |
+
+The distinction that matters most is between specific items and sampling. Confirming every receivable over \$100,000 is efficient and often wise, but it is not sampling: the results describe those balances and nothing else. If the remaining balances could hold a material misstatement, the auditor obtains evidence about them separately, for example by sampling them or by performing substantive analytical procedures. [Audit Sampling Concepts](../audit-sampling/audit-sampling-concepts.md) covers sampling itself.
+
+**Example:** Kodiak Partners recorded six additions to property and equipment during the year, totaling \$4.8 million. The auditor vouches all six to invoices and title documents. For Kodiak's 9,000 customer balances, the auditor confirms the 20 largest and draws a sample from the rest.
+
+<MultipleChoice>
+
+The auditor of Polar Inc. is deciding how to select items for four tests. For which test would examining every item in the population be most appropriate?
+
+- [o] Vouching Polar's seven investment purchases during the year, which total \$5,600,000
+  > A population made up of a small number of large items is the classic case for examining all items. Testing all seven costs little more than testing a few and leaves no sampling risk.
+- Vouching Polar's 14,000 sales invoices, whose amounts average \$400, to shipping documents
+  > Thousands of small, similar items are where audit sampling is efficient. A sample supports a conclusion about all the invoices without examining each by hand.
+- Confirming Polar's 2,500 customer balances at year-end, none of them over \$10,000
+  > Many small balances can be confirmed on a sample basis. Sending a request to every customer is not needed to reach a conclusion about the total.
+- Inspecting Polar's 6,000 manual purchase orders for a manager's signed approval
+  > A manual control applied to thousands of documents is a typical use of attribute sampling, which supports a conclusion about the control's operation without inspecting every order.
+
+The standards describe three means of selecting items: all items, specific items, and audit sampling. Examining all items is most appropriate when the population is a small number of large items, when a significant risk is not addressed well enough by other means, or when a system's repetitive calculation can be rechecked for every item with an automated tool. Seven large investment purchases fit the first case. The other three populations hold thousands of small or routine items, where sampling gives a conclusion about the whole population at a fraction of the cost.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc.'s accounts receivable total \$6,000,000. The auditor confirms every balance over \$50,000, which together total \$4,200,000, and finds misstatements of \$21,000. The other balances total \$1,800,000, and performance materiality is \$150,000. What should the auditor conclude about the balances of \$50,000 or less?
+
+- They are misstated by about \$9,000, applying the confirmed balances' 0.5% rate
+  > This treats the confirmed balances as a sample: \$21,000 ÷ \$4,200,000 = 0.5%, times \$1,800,000 = \$9,000. Selecting every balance over \$50,000 is selecting specific items, and its results are not projected to other items.
+- They need no further testing, because the confirmations covered 70% of the total
+  > Coverage of the largest balances gives no evidence about the rest. The untested \$1,800,000 is well above performance materiality.
+- They need no further testing, because \$21,000 is far below performance materiality
+  > The \$21,000 describes only the confirmed balances. It says nothing about the balances that were not tested.
+- [o] They need procedures of their own, since they could be materially misstated
+  > Results for specific items describe only those items. The untested balances total twelve times performance materiality, so the auditor obtains evidence about them separately.
+
+Confirming every balance over a threshold is selecting specific items, not audit sampling, so the results describe only the balances confirmed and cannot be projected to the others. The auditor then asks whether the untested balances could hold a material misstatement. At \$1,800,000, twelve times performance materiality, they could, so the auditor applies procedures to them, such as confirming a sample or performing substantive analytical procedures. The \$21,000 found is accumulated as a misstatement of the confirmed balances.
+
+</MultipleChoice>
+
 ---
 
 ## Direction of Testing: Vouching and Tracing {/* #direction-of-testing-vouching-and-tracing */}
@@ -290,5 +413,94 @@ The auditor of Bear Co. wants evidence that all goods Bear received in the last 
   > Recomputing invoices tests the accuracy of recorded amounts, not whether all receipts were recorded.
 
 The direction of testing determines the assertion tested. To test completeness, the auditor starts from an independent record of what happened, such as receiving reports or shipping documents, and traces forward to the accounting records. To test existence or occurrence, the auditor starts from the recorded items and vouches back to support. Selecting from the journal can never reveal an item that is missing from it.
+
+</MultipleChoice>
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Early in the audit of Bear Co., the auditor compares each month's gross margin by product line with the prior year to identify areas where misstatements could occur. Near year-end, the auditor develops an expectation of Bear's interest expense from its average debt and average interest rate and compares it with the recorded amount. How should the two procedures be described, respectively?
+
+- Risk assessment procedure; test of controls
+  > The interest expense comparison evaluates a recorded amount against an expectation. It gives no evidence about whether a control operated.
+- [o] Risk assessment procedure; substantive procedure
+  > The margin comparison helps the auditor identify where misstatements could occur, a risk assessment purpose. The interest expectation tests whether a recorded amount is misstated, a substantive purpose.
+- Substantive procedure; risk assessment procedure
+  > This reverses the two purposes. The margin comparison was performed to find risks, and the interest comparison tests a recorded amount.
+- Substantive procedure; substantive procedure
+  > The gross margin comparison was performed to identify where misstatements could occur, not to test a recorded amount, so it is a risk assessment procedure.
+
+Each type of procedure can serve as a risk assessment procedure, a test of controls, or a substantive procedure, depending on its purpose. Both procedures here are analytical procedures. The first is performed to identify where misstatements could occur, so it is a risk assessment procedure, which produces evidence but is not enough on its own to support the opinion. The second develops an expectation of a recorded amount and compares it with the amount recorded, so it is a substantive procedure, one of the further audit procedures that respond to the assessed risks.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp.'s auditor plans a substantive analytical procedure for revenue that compares each store's monthly sales with an expectation based on the store's floor space. Kodiak's system produces a report of annual revenue for each of its four regions. The auditor has tested the report's logic and agreed its \$96,000,000 total to the general ledger. What is the main problem with using this report for the planned procedure?
+
+- [o] It is too summarized for a store-by-month comparison
+  > Information produced by the entity must be precise and detailed enough for the auditor's purpose. Annual totals for four regions cannot support an expectation of each store's monthly sales.
+- Its accuracy and completeness have not yet been tested
+  > The auditor tested the report's logic and agreed its total to the general ledger, which is evidence about its accuracy and completeness.
+- It was produced by Kodiak, so it cannot serve as audit evidence
+  > Information produced by the entity can be used as evidence once the auditor has tested it and found it suitable for the purpose.
+- It needs to be confirmed with Kodiak's customers before it is used
+  > Confirmation is not how the auditor evaluates an entity-prepared report. The question is whether the report fits the procedure.
+
+Before using information produced by the entity, the auditor obtains evidence about its accuracy and completeness and evaluates whether it is precise and detailed enough for the auditor's purpose. Kodiak's report passes the first test, but annual totals for four regions cannot support an expectation of each store's monthly sales. The auditor needs a report by store and month, which it would also test for accuracy and completeness, for example by agreeing its total to the general ledger.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co.'s auditor sends a positive confirmation request to a customer that owes Bear \$600,000. The customer's reply comes directly to the auditor and agrees with Bear's records. The auditor then learns from the board minutes that Bear's CEO owns the customer. How should the auditor regard the confirmation?
+
+- As highly reliable, because it reached the auditor directly
+  > A direct reply rules out interception by Bear's staff, but it does not make the source independent. A customer the CEO owns can reply however the CEO wishes.
+- As reliable, because written evidence is better than oral evidence
+  > Documentary evidence is generally more reliable than oral evidence, but its form cannot make up for a source that is not independent of the entity.
+- As unusable, so the auditor must disclaim an opinion
+  > A disclaimer follows only if sufficient appropriate evidence cannot be obtained. The auditor can still seek other evidence about the balance.
+- [o] As less reliable, because the source is not independent of Bear
+  > Evidence from outside the entity is more reliable because the outside party is independent of management. A customer owned by Bear's CEO is not, so its reply carries less weight.
+
+Reliability depends on the source as well as on how the evidence reached the auditor. Evidence from outside the entity is generally more reliable because the outside party is independent of management, but each generalization has exceptions. A customer owned by Bear's CEO is not independent, so its confirmation carries less weight even though it came directly to the auditor in writing. The auditor seeks corroborating evidence the CEO is less able to shape, such as the shipping documents for the underlying sales and the customer's payments after year-end traced to Bear's bank statements, and considers the related party relationship in its other procedures.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+To test the extended cost of Panda Industries' year-end inventory, the auditor uses an audit tool to multiply quantity by unit cost for each of the 12,000 lines in Panda's inventory listing, and agrees the listing's total to the general ledger. How should the auditor's procedure and its selection of items be described, respectively?
+
+- Reperformance; examination of all items
+  > Reperformance is the independent execution of a procedure or control the entity performed, such as a reconciliation. Checking the arithmetic of the listing is recalculation.
+- [o] Recalculation; examination of all items
+  > Recalculation checks the mathematical accuracy of records, manually or with automated tools. The tool checked every one of the 12,000 lines, so every item was examined and there is no sampling risk.
+- Recalculation; audit sampling
+  > The tool checked every line, so there is no sample and nothing to project. Audit sampling applies a procedure to fewer than all the items.
+- Analytical procedure; examination of all items
+  > An analytical procedure compares a recorded amount with an expectation built from relationships among data. Multiplying quantity by cost for each line checks arithmetic.
+
+Recalculation checks the mathematical accuracy of documents or records, and automated tools make it practical for a whole population. Examining all items suits a calculation that a system performs repetitively and that a tool can recheck for every item at little extra cost, and it leaves no sampling risk. The procedure confirms the listing's arithmetic, not the quantities or unit costs themselves, which the auditor tests with other procedures, such as test counts and comparisons with vendor invoices.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc.'s sales staff earn bonuses on recorded sales, and the auditor is concerned that Polar recorded fictitious sales in the last two weeks of the year. The audit senior plans to select 40 shipping documents from those two weeks and trace each to the sales journal. The manager suggests doubling the selection to 80. Which of the following best evaluates the plan?
+
+- Effective, since doubling the selection makes the evidence sufficient
+  > Sufficiency cannot rescue relevance. More documents traced in the same direction still test the wrong assertion.
+- Effective, since shipping documents show the goods actually left Polar
+  > Shipping documents support occurrence only when the auditor starts from the recorded sales and vouches back to them. A fictitious sale has no shipping document to select.
+- [o] Ineffective, since tracing from shipments cannot reveal fictitious sales
+  > Tracing shipping documents to the journal tests completeness. A fictitious sale has no shipping document, so it can be found only by starting from the recorded sales and vouching back to support.
+- Ineffective, since only customer confirmations can show that sales occurred
+  > Confirmations are useful, but they are not the only evidence of occurrence. Vouching recorded sales to shipping documents and customer orders addresses the risk directly.
+
+The direction of testing determines the assertion tested. The risk here is fictitious sales, an occurrence risk, so the auditor selects from the sales recorded in the last two weeks and vouches them to shipping documents and customer orders. Tracing shipping documents forward to the journal tests completeness. Doubling the selection does not help, because more evidence cannot make up for evidence that is not relevant to the assertion.
 
 </MultipleChoice>

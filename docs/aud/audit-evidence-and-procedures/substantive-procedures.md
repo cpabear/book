@@ -111,6 +111,73 @@ Each exception is evaluated before it is projected. The \$6,000 payment was in t
 
 </MultipleChoice>
 
+#### Anomalous Misstatements {/* #anomalous-misstatements */}
+
+Occasionally a misstatement found in a sample looks like a one-time event that could not have happened anywhere else in the population, such as an error caused by a system failure on a single day that has since been fixed. The standards call such a misstatement an **anomaly**, and they set a high bar for treating one that way. The auditor may treat a misstatement as an anomaly only in extremely rare circumstances, and only after obtaining a **high degree of certainty**, through additional audit procedures, that it is not representative of the population. Management's explanation alone is not enough.
+
+An anomaly is left out when the auditor projects the sample's misstatements to the population. It is not ignored, though: if it is not corrected, the auditor adds it, at its actual amount, to the projected misstatement from the rest of the sample.
+
+**Example:** The auditor vouches \$600,000 of Bear Co.'s recorded sales, drawn from \$6,000,000 for the year, and finds two misstatements. One is a \$3,000 pricing error. The other is a \$9,000 duplicate invoice created on March 14, when a power failure interrupted the billing run and a clerk restarted it. The auditor examines every invoice from the March 14 run and the billing system's logs for the year, finds no other duplicates, and treats the \$9,000 as an anomaly. The projected misstatement is \$3,000 ÷ \$600,000 = 0.5%, times \$6,000,000 = \$30,000. Adding the uncorrected \$9,000 anomaly gives \$39,000.
+
+<MultipleChoice>
+
+Using the ratio approach, the auditor vouches a sample of Polar Inc.'s recorded purchases totaling \$500,000, drawn from a population of \$4,000,000. Two misstatements turn up: a \$2,500 overstatement from a vendor's pricing error, and a \$6,000 overstatement from a duplicate posting caused by a one-day interface failure in May. Additional procedures, including a review of every posting from that day and of the interface logs for the year, give the auditor a high degree of certainty that the duplicate posting is not representative of the population. Neither misstatement has been corrected. What is the auditor's best estimate of misstatement in the population?
+
+- \$8,500
+  > This adds the two misstatements found in the sample without projecting the pricing error to the population.
+- \$20,000
+  > This projects the pricing error but leaves out the anomaly altogether. An uncorrected anomaly is excluded from the projection, not from the estimate.
+- [o] \$26,000
+  > The pricing error is projected: \$2,500 ÷ \$500,000 = 0.5%, times \$4,000,000 = \$20,000. The uncorrected anomaly is added at its actual amount of \$6,000.
+- \$68,000
+  > This projects both misstatements: \$8,500 ÷ \$500,000 = 1.7%, times \$4,000,000. The auditor has a high degree of certainty that the duplicate posting is not representative, so it is not projected.
+
+A misstatement may be treated as an anomaly only in extremely rare circumstances, after additional procedures give a high degree of certainty that it is not representative of the population. The auditor has that certainty for the duplicate posting, so it is excluded from the projection but, because it is uncorrected, is added at its actual amount. The pricing error is projected: \$2,500 ÷ \$500,000 = 0.5%, times \$4,000,000 = \$20,000. The best estimate of misstatement is \$20,000 + \$6,000 = \$26,000.
+
+</MultipleChoice>
+
+#### What Substantive Results Say About Controls {/* #what-substantive-results-say-about-controls */}
+
+Substantive procedures test amounts, but their results also bear on the auditor's view of internal control, in one direction only. A misstatement that the auditor's substantive procedures find, and that the entity's controls should have prevented or detected, is evidence that a control is not operating effectively. So when evaluating controls it relies on, the auditor considers whether misstatements found this way show that those controls failed. In an integrated audit of an issuer, a material misstatement the auditor finds in circumstances indicating that the company's controls would not have detected it is an indicator of a material weakness.
+
+The reverse does not hold. Finding **no** misstatements in substantive testing is **not** evidence that the related controls are effective. The amounts may be right because no errors happened to occur, because someone caught them outside the control, or because the testing covered only part of the population. Evidence that a control works comes only from testing the control.
+
+**Example:** The auditor confirms Grizzly Inc.'s receivables and finds a \$70,000 sale recorded twice, an error Grizzly's monthly review of billing exceptions should have caught. The auditor proposes the adjustment and also concludes that the review did not operate effectively, assesses control risk for billing higher, and evaluates the deficiency. At Polar Inc., by contrast, the auditor's tests of details of payroll find no misstatements, but the auditor did not test payroll controls, so it draws no conclusion about them.
+
+<MultipleChoice>
+
+Kodiak Partners' auditor planned to rely on a control under which the controller reviews and approves every journal entry over \$25,000, and tests of the control found evidence of approval on all 40 entries sampled. Substantive testing of accrued liabilities then finds a \$180,000 accrual recorded twice, through two entries that the controller approved. Performance materiality is \$100,000. What should the auditor conclude about the control?
+
+- [o] The misstatement indicates the review may not be operating effectively
+  > A misstatement that a control should have caught is evidence that the control is not operating effectively. Two approved entries recorded the same accrual, so the auditor reconsiders its reliance.
+- The control is effective, because its test found no deviations
+  > The control test showed that approvals were documented, not that the reviews were done well enough to catch errors. The misstatement is contrary evidence the auditor must weigh.
+- The control is effective, because the misstatement was found and corrected
+  > The auditor's substantive procedures found the misstatement, not the control. A misstatement the control should have caught counts against it.
+- The control's effectiveness is unaffected, since it was tested separately
+  > The auditor evaluates whether misstatements found by substantive procedures indicate that controls it relies on are not operating effectively, whatever its control tests showed.
+
+When evaluating the operating effectiveness of controls it relies on, the auditor considers whether misstatements found by substantive procedures indicate that those controls are not operating effectively. Two entries over \$25,000, each approved by the controller, recorded the same \$180,000 accrual, so the approvals did not catch an error the review was designed to catch. The clean control test showed that approvals were documented, not that the reviews were done with care. The auditor reconsiders its reliance on the control, assesses control risk accordingly, extends substantive procedures where needed, and evaluates the deficiency.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries' auditor took a substantive approach to inventory and did not test inventory controls. Extensive tests of details of inventory found no misstatements. The staff accountant concludes that Panda's inventory controls must therefore be operating effectively. Which of the following best evaluates the conclusion?
+
+- Appropriate, since effective controls are the usual reason for clean results
+  > Clean results can have other causes: no errors happened to occur, errors were caught outside the control, or the testing covered only part of the population.
+- Appropriate, since tests of details give stronger evidence than tests of controls
+  > Tests of details give strong evidence about amounts, not about whether controls operated. The two kinds of tests answer different questions.
+- Inappropriate, since substantive procedures cannot be performed without first testing controls
+  > A substantive approach without tests of controls is acceptable. Control risk is then assessed at the maximum.
+- [o] Inappropriate, since the absence of misstatements is not evidence of effective controls
+  > Misstatements found by substantive procedures can show that controls failed, but finding none does not show that they worked. Only tests of controls provide that evidence.
+
+Substantive results bear on controls in one direction only. A misstatement that a control should have caught is evidence that the control is not operating effectively, but the absence of misstatements found by substantive procedures does not provide evidence that the related controls are effective. The amounts may be right because no errors occurred, because errors were caught outside the control, or because the testing covered only part of the population. Evidence that a control works comes from testing the control, which Panda's auditor chose not to do, so control risk for inventory stays at the maximum.
+
+</MultipleChoice>
+
 ### Substantive Analytical Procedures {/* #substantive-analytical-procedures */}
 
 **Substantive analytical procedures** develop an independent **expectation** of a recorded amount and compare it with the amount recorded. If the difference is larger than the auditor can accept, the auditor investigates.
@@ -196,6 +263,31 @@ The higher the assessed risk, the more persuasive the evidence must be, and pers
 
 </MultipleChoice>
 
+#### Misstatements Found at an Interim Date {/* #misstatements-found-at-an-interim-date */}
+
+Interim testing rests on a risk assessment that said the account could safely be tested early. If substantive procedures at the interim date turn up misstatements the auditor **did not expect** when assessing the risks, that assessment may have been wrong. The standards therefore require the auditor to evaluate whether the related risk assessment, and the planned nature, timing, or extent of the substantive procedures covering the **remaining period**, need to be modified.
+
+The usual result is more persuasive work for the remaining period and less reliance on the interim results. The auditor might extend or repeat the interim procedures at year-end, test the transactions recorded after the interim date in detail, or replace an analytical rollforward with tests of details. It also considers what caused the misstatements, because a cause that persists into the remaining period will affect the year-end balance too.
+
+**Example:** The auditor confirms Bear Co.'s receivables at September 30 because the assessed risk is low, planning only analytical procedures for October through December. The confirmations reveal \$45,000 of credit memos for returned goods that were never recorded, a problem the auditor had not expected. The auditor raises its assessment of the risk for receivables, examines credit memos and returns for the remaining period, and confirms a further sample of balances at December 31.
+
+<MultipleChoice>
+
+Grizzly Inc.'s auditor assessed the risk of material misstatement for accounts payable as low and tested payables at October 31, Year 2, planning to cover November and December with analytical procedures only. The interim tests found \$120,000 of unrecorded invoices, far more than the auditor expected. Performance materiality is \$200,000. What should the auditor do?
+
+- Continue with the planned analytical procedures, since \$120,000 is below performance materiality
+  > The amount found at one date does not show how large the problem is by year-end. Unexpected misstatements call for reevaluating the plan whatever their size compared with materiality.
+- [o] Reevaluate the risk and the procedures planned for November and December
+  > When interim procedures find misstatements the auditor did not expect, it evaluates whether the risk assessment and the planned procedures for the remaining period need to be modified.
+- Repeat all the October 31 procedures at year-end and discard the interim results
+  > Modifying the plan may include repeating some procedures at year-end, but the interim results remain evidence. The auditor decides what more is needed rather than starting over.
+- Propose an adjustment for the \$120,000 and make no other change to the plan
+  > Correcting the misstatement found does not address the risk that the same problem continued in November and December.
+
+Interim testing relies on a risk assessment that said the account could be tested early. When interim procedures find misstatements the auditor did not expect, the standards require the auditor to evaluate whether the related risk assessment and the planned nature, timing, and extent of procedures for the remaining period need to be modified. Unrecorded invoices of \$120,000, far more than expected, suggest that the low assessment was wrong and that the same problem may have continued, so analytical procedures alone are unlikely to be enough for November and December, and a search for unrecorded liabilities at year-end is a likely response. The \$120,000 is also accumulated as a misstatement.
+
+</MultipleChoice>
+
 ---
 
 ## Examples by Account {/* #examples-by-account */}
@@ -230,5 +322,77 @@ The auditor of Kodiak Partners is concerned that Kodiak understated its accounts
   > Footing and agreeing the listing tests its arithmetic and its agreement with the ledger. Both could leave out the same liabilities.
 
 Start with the assertion at risk. A concern that payables are understated is a completeness concern, so the procedure must start from a source that would include liabilities missing from the records. The search for unrecorded liabilities does that: the auditor examines payments made after year-end, with the related invoices and receiving reports, to find obligations that existed at December 31 but were not recorded. Vouching recorded items tests existence, and an analytical comparison is less direct.
+
+</MultipleChoice>
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Bear Co. is a nonissuer. Its auditor has identified a significant risk that Bear recorded revenue on bill-and-hold sales before the criteria for recognizing it were met. The auditor has decided not to test controls over these sales. Which substantive approach meets the requirements of AICPA standards?
+
+- Substantive analytical procedures alone, if the expectation is precise enough
+  > When the response to a significant risk consists only of substantive procedures, AU-C 330 requires tests of details. Analytical procedures alone are not enough, however precise.
+- No substantive procedures, since the controls' design was evaluated
+  > Evaluating design and implementation is part of risk assessment. Substantive procedures that respond specifically to the significant risk are required in every case.
+- Inquiry of management, documented in the written representations
+  > Inquiry and written representations do not provide the specific substantive response a significant risk requires.
+- [o] Tests of details, alone or combined with substantive analytical procedures
+  > Because the response consists only of substantive procedures, AU-C 330 requires it to include tests of details, which may be combined with substantive analytical procedures.
+
+Both sets of standards require substantive procedures that respond specifically to each significant risk. Under AU-C 330, when the response to a significant risk consists only of substantive procedures, as it does when the auditor does not test controls, those procedures must include tests of details, alone or combined with substantive analytical procedures. For bill-and-hold sales, that could mean examining each customer's written request, inspecting the goods set aside, and confirming the terms with the customers. Under PCAOB AS 2301, tests of details would be required even if the auditor had tested controls.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In vouching a sample of Kodiak Corp.'s sales, the auditor finds four invoices for one product line billed with a 20% discount instead of the approved 10%. The auditor learns that since a pricing update on August 1, Kodiak's billing system has applied the 20% discount to every sale of that product line. Which response is most appropriate?
+
+- Treat the four errors as an anomaly and exclude them from the projection
+  > An anomaly requires a high degree of certainty that the misstatement is not representative of the population. A setting applied to every sale since August 1 is the opposite: the error is systematic.
+- [o] Have Kodiak list all sales of that line since August 1 to measure the error
+  > When the cause is systematic and the affected sales can be identified, the auditor measures the full misstatement rather than estimating it from a sample.
+- Project the sample's misstatement rate to all sales and take no other action
+  > Projection only estimates the misstatement. Here the cause shows exactly which sales are affected, so the full amount can be measured, and the failed pricing update needs evaluation.
+- Increase the sample size for all product lines and vouch a new sample
+  > A larger sample across all product lines spreads effort over sales the error does not affect and still only estimates an amount that can be measured directly.
+
+For each exception, the auditor determines its cause, whether it is a misstatement, and its amount. When the cause is systematic, such as a billing setting applied to every sale of a product line since August 1, the affected sales can be identified, so the auditor asks Kodiak to list them and measures the full misstatement rather than estimating it. An anomaly requires a high degree of certainty that an error is not representative, which a systematic error cannot meet. The auditor also evaluates why the pricing update was not caught, as a possible control deficiency.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc.'s auditor is planning substantive procedures for four accounts. For which account would substantive analytical procedures performed at an interim date, with procedures covering the rest of the year, be most appropriate?
+
+- [o] Rent expense under long-term leases with fixed monthly payments
+  > Fixed lease payments produce a stable, predictable amount, ideal for an analytical expectation, and a low-risk, stable balance suits interim work.
+- Revenue from three large contracts that Polar signed in December
+  > A few large transactions call for tests of details, and contracts signed in December fall after any interim date, so the work belongs at or near year-end.
+- The allowance for credit losses after a major customer filed for bankruptcy
+  > A judgmental, volatile balance with a new, higher risk calls for direct evidence at or near year-end, not an interim analytical procedure.
+- Inventory at a warehouse where controls over the physical count failed
+  > Weak controls point to year-end testing and tests of details, such as observing the count, because interim conclusions could not be reliably extended to year-end.
+
+Substantive analytical procedures work best when relationships among the data are plausible and predictable, the data are reliable, and the expectation is precise. Interim testing is more appropriate when the assessed risk is lower, controls are effective over the remaining period, and balances are predictable and stable. Rent under fixed leases meets these conditions. Large December contracts, a judgmental allowance after a customer's bankruptcy, and inventory with failed count controls are higher-risk, volatile, or poorly controlled, so they call for tests of details at or near year-end.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc.'s auditor is concerned that Grizzly's receivables include balances that customers will not pay, because two large customers are in financial difficulty and Grizzly's allowance for credit losses did not increase. Which procedure most directly addresses this concern?
+
+- Confirming the year-end balances owed by the two customers
+  > Confirmations test existence. A customer in financial difficulty can confirm a balance it is unable to pay.
+- Vouching a sample of recorded sales to shipping documents
+  > Vouching recorded sales to shipping documents tests occurrence, not whether customers will pay.
+- [o] Testing the aging and reviewing later cash receipts
+  > A concern about collectibility is a valuation concern. The aging and cash received after year-end, especially from the two customers, show which balances are likely to be collected.
+- Tracing a sample of shipping documents to the sales journal
+  > Tracing shipping documents forward tests completeness, the opposite concern.
+
+Start with the assertion at risk. A concern that customers will not pay is a valuation concern, about whether the allowance for credit losses is adequate. Testing the aging and examining cash received after year-end, especially from the two customers in difficulty, address collectibility directly. Confirmations test existence, since a customer can confirm a balance it cannot pay, vouching recorded sales tests occurrence, and tracing shipping documents tests completeness.
 
 </MultipleChoice>

@@ -95,6 +95,31 @@ Both forms are positive confirmations, so the auditor expects a reply in every c
 
 </MultipleChoice>
 
+#### Confirming Invoices Instead of Balances {/* #confirming-invoices-instead-of-balances */}
+
+A request works only if the confirming party can answer it. In designing a positive request, the auditor considers what the respondent's own records can readily show. Some customers, especially large companies and governments, pay through **voucher systems** that track each invoice separately and never compute a running balance owed to each supplier. Asked to confirm a total balance, such a customer often cannot answer, or answers without really checking.
+
+For these customers the auditor can ask instead about the **individual invoices** that make up the balance: their numbers, dates, and amounts, and whether each was unpaid at year-end. More customers reply, and each reply is more reliable, because the respondent is checking something its records actually contain. The auditor covers any part of the balance the request leaves out with other procedures, such as examining payments received after year-end.
+
+**Example:** Bear Co. sells to Grizzly County, which pays suppliers invoice by invoice through a voucher system. Bear's \$240,000 receivable from the county consists of four invoices. Rather than asking the county to confirm the \$240,000 total, the auditor lists the four invoices on the request and asks the county to confirm that each was open at December 31.
+
+<MultipleChoice>
+
+Polar Inc.'s auditor sends positive requests asking customers to confirm their year-end balances. Several of Polar's largest customers, which owe \$1,800,000 in total, have replied in past years that their payment systems track open invoices individually and cannot report a total balance owed to one supplier. How should the auditor most likely design the requests to those customers?
+
+- As negative requests, so that the customers need to reply only if they disagree
+  > Negative requests treat silence as agreement, which tells the auditor little when respondents cannot easily check what they are asked. These are also large balances, not small, homogeneous ones.
+- As blank requests, asking each customer to fill in the balance it owes Polar
+  > A blank request still asks for a total balance, which these customers' systems cannot produce, so it would draw even fewer useful replies.
+- As the same balance requests, followed by alternative procedures if unanswered
+  > This plans for nonresponses instead of designing a request the customers can answer, giving up external evidence the auditor could have obtained.
+- [o] As requests listing the open invoices, asking the customers to confirm each
+  > A request is designed around what the respondent can confirm. Customers that track invoices individually can confirm each open invoice from their own records.
+
+In designing a confirmation request, the auditor considers whether the confirming party can readily confirm or provide the information requested. Customers whose payment systems track invoices individually often cannot confirm a total balance, so the auditor lists the open invoices that make up the balance and asks the customer to confirm each. The replies are more likely to come back and more reliable, because the customers check them against their own records. Negative and blank requests do not solve the problem, and planning on alternative procedures gives up evidence the auditor could have obtained.
+
+</MultipleChoice>
+
 ### Negative Confirmations {/* #negative-confirmations */}
 
 A **negative confirmation** asks the confirming party to respond **only if it disagrees**. Silence is treated as agreement, which is the weakness: the auditor cannot tell whether a recipient checked the balance and agreed, or never opened the request.
@@ -163,6 +188,48 @@ The auditor of Panda Industries is concerned that Panda understated its accounts
   > Balances that already agree with vendor statements add little evidence, and the selection still starts from recorded amounts rather than from Panda's suppliers.
 
 The risk is understatement, so the relevant assertion is completeness, and the sample must come from a source that includes liabilities missing from the records. For payables that source is the list of vendors Panda does business with, so the auditor confirms major suppliers, including those with small or zero recorded balances. The requests usually ask the vendor to state the balance (a blank form) rather than agree to Panda's figure. The auditor also searches for unrecorded liabilities by examining payments after year-end.
+
+</MultipleChoice>
+
+### Confirming Terms and Side Agreements {/* #confirming-terms-and-side-agreements */}
+
+Confirmations are not limited to balances. A request can ask the confirming party about the **terms** of a contract or transaction, such as delivery terms, rights of return, payment terms, or a bill-and-hold arrangement, and about the **absence** of conditions that would change the accounting. A side agreement is the classic example: an understanding outside the written contract that lets a customer return unsold goods or delay payment until it resells them. A balance confirmation can come back in full agreement while a side agreement makes the revenue premature. When the risk lies in the terms, as it often does with the presumed fraud risk in revenue recognition, the auditor confirms the terms, including that no side agreements exist.
+
+Who receives the request matters as much as what it asks. Responses are more relevant and reliable when the request goes to someone at the confirming party who is **knowledgeable** about the information being confirmed. A customer's accounts payable clerk can confirm an amount owed but may know nothing of terms negotiated by the purchasing director, so a request about terms goes to the person who negotiated or approved them.
+
+**Example:** In the last week of the year, Grizzly Inc. recorded \$2.5 million of sales to two distributors, double their usual orders. The auditor sends each distributor's purchasing director a request that states the contract terms and asks the director to confirm them and to state whether any other agreement allows returns, price reductions, or delayed payment.
+
+<MultipleChoice>
+
+Kodiak Corp. recorded \$3,000,000 of sales to a new distributor in the last two weeks of the year, about four times the distributor's usual monthly orders. Kodiak's sales director earns a bonus tied to annual revenue. The auditor has already received a positive confirmation from the distributor's accounts payable department agreeing that it owed Kodiak \$3,000,000 at year-end. Which additional procedure would best address the risk that the sales should not have been recognized?
+
+- [o] Confirming the sale terms, including that no side agreements exist
+  > A balance confirmation can agree while a side agreement, such as a right to return unsold goods, makes the revenue premature. Confirming the terms and the absence of side agreements addresses that risk directly.
+- Sending a second balance confirmation to a different employee
+  > Another balance confirmation repeats evidence the auditor already has. The risk lies in the terms of the sales, not in the amount owed.
+- Examining Kodiak's sales invoices and shipping documents for the sales
+  > Kodiak's own documents show that goods were billed and shipped. They would not reveal an agreement made outside the written contract.
+- Obtaining the sales director's written statement that the sales are final
+  > A statement from the person whose bonus depends on the sales is weak evidence and cannot replace evidence from the distributor.
+
+A balance confirmation shows that the distributor agrees it owes the amount, but it says nothing about terms that could make the revenue premature, such as a right to return unsold goods or to delay payment until the goods are resold. Large year-end sales to a new customer, with a bonus tied to revenue, point to that risk. Confirming the relevant terms, and the absence of side agreements, with someone at the distributor who knows the arrangement addresses it directly. Kodiak's own invoices and shipping documents show what was billed and shipped, not what was agreed outside the written contract.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co.'s auditor wants to confirm the terms of a bill-and-hold arrangement under which a major customer asked Bear to store \$800,000 of finished goods until the customer's new warehouse opens. To whom at the customer should the auditor most appropriately address the confirmation request?
+
+- The accounts payable clerk who processes Bear's invoices
+  > The clerk can confirm amounts billed and paid but is unlikely to know the storage and delivery terms the customer negotiated.
+- The receiving supervisor at the customer's current warehouse
+  > A receiving supervisor sees goods that arrive. These goods have not been delivered, and the supervisor would not know the terms under which Bear holds them.
+- [o] The operations director who negotiated the arrangement
+  > Responses are more relevant and reliable when the request goes to someone knowledgeable about the information being confirmed, here the person who negotiated the terms.
+- Bear's sales manager who handles the customer's account
+  > Bear's own employee is not a confirming party. A reply from inside Bear is not an external confirmation.
+
+Responses to confirmation requests are more relevant and reliable when the request goes to a person at the confirming party who is knowledgeable about the information to be confirmed. The terms of a bill-and-hold arrangement, such as whether the customer asked for it and when delivery will occur, are known to whoever negotiated them, here the operations director. An accounts payable clerk or a receiving supervisor sees only part of the transaction, and Bear's own sales manager cannot provide external evidence.
 
 </MultipleChoice>
 
@@ -276,6 +343,31 @@ Before relying on a response, the auditor considers whether it really came from 
 
 </MultipleChoice>
 
+#### Disclaimers and Restrictive Language {/* #disclaimers-and-restrictive-language */}
+
+Many responses, especially from banks, arrive with a disclaimer or other restrictive language. Its effect depends on what it says. Wording that only limits the respondent's legal exposure, such as "provided as a courtesy, without warranty or liability" or "provided solely for use in your audit," does not ordinarily make the response unreliable. Wording that casts doubt on the **completeness or accuracy** of the information itself is different, such as "this information may not include all accounts," "this information is not guaranteed to be accurate or current," or "the recipient may not rely on this information."
+
+When restrictive language raises doubt, the auditor may ask the respondent to clarify or remove it, or perform other procedures to obtain the evidence the response was meant to provide. If the auditor concludes that a response is not reliable, it evaluates the effect on its assessment of the related risks of material misstatement, including the risk of fraud, and on its other procedures.
+
+**Example:** Polar Inc.'s bank confirms a \$2,000,000 loan balance and adds, "This information is provided as a courtesy and without liability." The auditor can rely on the reply. A second bank confirms a deposit balance but adds, "This response may not include all accounts or obligations." That wording undercuts the completeness of the reply, so the auditor asks the bank to clarify and reads Polar's loan agreements and board minutes for borrowings that might be missing.
+
+<MultipleChoice>
+
+Grizzly Inc.'s auditor receives four bank confirmation replies, each agreeing with Grizzly's records. Each bank has added a different statement to its reply. Which statement would most likely require the auditor to perform further procedures before relying on the reply?
+
+- "This information is furnished as a courtesy, without warranty or liability."
+  > Language that only limits the bank's legal exposure does not ordinarily make a reply unreliable.
+- [o] "Our response may not include all accounts held by the customer."
+  > This casts doubt on the completeness of the information itself, so the auditor asks the bank to clarify or obtains the evidence another way.
+- "This response is provided solely for use in connection with your audit."
+  > Limiting who may use the reply does not cast doubt on the information in it. It is a common restriction that does not affect reliability.
+- "The bank assumes no responsibility for decisions based on this response."
+  > Disclaiming responsibility for how the reply is used limits the bank's liability. It does not suggest the information is wrong or incomplete.
+
+Restrictive language in a confirmation reply affects reliability only when it casts doubt on the information itself. Statements that limit the bank's liability or say the reply is for the audit only are common and do not ordinarily make a response unreliable. A statement that the reply may not include all accounts undercuts its completeness, which is much of the reason for confirming with a bank. The auditor asks the bank to clarify or obtains the evidence in other ways, and if it concludes the reply is unreliable, it evaluates the effect on its risk assessment, including fraud risk, and on its other procedures.
+
+</MultipleChoice>
+
 ### Exceptions {/* #exceptions */}
 
 An **exception** is a response that differs from the entity's records. Not every exception is a misstatement.
@@ -342,6 +434,31 @@ When a positive request goes unanswered after follow-up, the auditor performs al
 
 </MultipleChoice>
 
+#### Requests Returned Undelivered {/* #requests-returned-undelivered */}
+
+A positive request that comes back undelivered, whether a letter returned by the post office or an email that bounces, counts as a **nonresponse**. But it deserves more attention than a request that is simply ignored, because it raises a question about the confirming party itself. A customer that cannot be reached at the address in the client's records may have moved, or the address may be wrong, but the customer may also not exist.
+
+The auditor first finds out why the request failed. It obtains a correct address from a source independent of the client, such as the customer's website or a business directory, and sends the request again. It considers whether the failure points to a **fictitious** customer or another fraud risk, and it performs alternative procedures, giving particular weight to evidence from outside the client, such as cash received from the customer after year-end. Several failed requests for customers recorded near year-end form a pattern that is a warning sign in itself.
+
+**Example:** Two of Kodiak Corp.'s confirmation requests come back marked "addressee unknown." The auditor finds one customer's new address on its website, resends the request, and receives an agreeing reply. For the other, a \$95,000 balance from a sale in late December, the auditor finds no public record of the business and no payment since year-end. The auditor treats the balance as a possible fictitious sale and expands its procedures.
+
+<MultipleChoice>
+
+Panda Industries' auditor mails positive confirmation requests to 40 customers. The post office returns three of them as undeliverable. All three customers were added to Panda's customer list in December, and their balances total \$310,000. Which response is most appropriate?
+
+- Treat the three as exceptions and project their total to the population
+  > An undelivered request is a nonresponse, not an exception. No customer has reported a difference that could be projected.
+- Ask Panda's credit manager for updated addresses and mail the requests again
+  > The wrong addresses came from Panda's records, which is part of what needs explaining. The auditor obtains contact details from a source independent of Panda.
+- Replace the three customers with three others selected at random
+  > Replacing the selections would drop exactly the balances that raise questions. Nonresponses are followed up and covered by alternative procedures, not swapped out.
+- [o] Verify the customers independently and consider whether they are fictitious
+  > A request returned undelivered raises the question of whether the customer exists. New customers with large December balances and addresses that do not work call for independent verification and attention to fraud risk.
+
+A request returned undelivered is a nonresponse, but it also raises the question of whether the confirming party exists. New customers with large balances added in December, whose addresses do not work, fit the pattern of fictitious sales. The auditor obtains contact information from sources independent of Panda, resends the requests where it finds the customers, considers the fraud risk, and performs alternative procedures that rely on evidence from outside Panda, such as cash received after year-end. Addresses from Panda's own staff and replacing the selections would both leave the question unanswered.
+
+</MultipleChoice>
+
 ### Incomplete Responses {/* #incomplete-responses */}
 
 A response that confirms only part of the information, such as some invoices but not others, is followed up with the respondent, and alternative procedures are performed for the unconfirmed portion.
@@ -374,3 +491,92 @@ A response that confirms only part of the information, such as some invoices but
 | **Management refusal** | Evaluate reasonableness and fraud risk; alternative procedures; possible scope limitation |
 | **Nonresponses** | Follow up, then alternative procedures (subsequent cash receipts), unless a response is necessary |
 | **SAS 150** | Issued July 2026; effective 2028; not tested before 2029 |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Polar Inc. is an issuer whose accounts receivable are material. Most of its customers are government agencies whose policies forbid answering confirmation requests, and no direct access to their records is available. The assessed risk of material misstatement for receivables is moderate, and no significant risk was identified. Under PCAOB AS 2310, which approach meets the auditor's requirement for these receivables?
+
+- Sending negative confirmations, since the agencies need to reply only if they disagree
+  > Under AS 2310, negative confirmations are never the only substantive procedure, and from agencies that ignore requests, silence would mean nothing.
+- Omitting tests of these receivables, since confirmation is not feasible
+  > When neither confirmation nor direct access is feasible, AS 2310 requires other substantive procedures, not none.
+- [o] Comparing later cash receipts with remittance advices and shipping documents
+  > If confirmation and direct access are not feasible, AS 2310 calls for other substantive procedures, including tests of details that obtain external evidence indirectly, such as this one.
+- Telling the audit committee that the receivables will not be confirmed
+  > The audit committee communication concerns a significant risk addressed without confirmation or direct access, and it never replaces substantive procedures. No significant risk exists here.
+
+AS 2310 requires the auditor of an issuer to confirm receivables or obtain the evidence by directly accessing information held by a knowledgeable external source. If neither is feasible, the auditor performs other substantive procedures, including tests of details that obtain external evidence indirectly, such as examining cash received after year-end and comparing it with remittance advices and shipping documents. Negative confirmations are never enough on their own for an issuer, skipping the receivables is not an option, and the audit committee communication applies to a significant risk addressed without confirmation or direct access.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+To test the completeness of Bear Co.'s accounts payable, the auditor will send confirmation requests to Bear's major suppliers, including several whose recorded balances are zero. Which form of request is most appropriate?
+
+- [o] Positive requests that leave the balance owed blank for the supplier to fill in
+  > A blank request asks the supplier to state what Bear owes from its own records, so a liability missing from Bear's records shows up as a difference.
+- Positive requests that show Bear's recorded balance for the supplier to agree
+  > A formatted request invites the supplier to agree with Bear's figure, and for a zero balance that means agreeing that nothing is owed without checking.
+- Negative requests that show Bear's recorded balance and ask for replies only on disagreement
+  > Silence counts as agreement, so a supplier that ignores the request confirms nothing. Negative requests suit large numbers of small, low-risk balances, not major suppliers tested for completeness.
+- Positive requests that list Bear's recorded invoices for the supplier to confirm
+  > Listing recorded invoices asks the supplier about items Bear already recorded. An invoice Bear never recorded would not appear on the request.
+
+For payables the risk is understatement, so confirmations test completeness, and the request should draw out amounts missing from Bear's records. A blank positive request asks the supplier to state what Bear owes, so an unrecorded liability shows up as a difference. A formatted request or a list of recorded invoices invites the supplier to agree with what Bear already recorded, and a negative request treats silence as agreement. Blank requests draw fewer replies, so the auditor follows up on nonresponses and also searches for unrecorded liabilities among payments made after year-end.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc.'s auditor plans to send its bank and customer confirmation requests through an electronic confirmation platform operated by an intermediary. In evaluating the platform, the auditor learns four facts about it. Which fact would most concern the auditor about the reliability of the responses?
+
+- The platform keeps a complete record of every request and response
+  > A complete audit trail is one of the platform's strengths. It helps the auditor show what was sent and received.
+- [o] Grizzly's CFO is a director and part owner of the platform's operator
+  > The auditor evaluates whether the intermediary has any relationship with the entity that could compromise the responses. An operator partly owned and directed by Grizzly's CFO is not independent of Grizzly's management.
+- The platform authenticates each respondent before accepting a reply
+  > Authenticating respondents helps show that each reply came from the intended confirming party, which supports reliability.
+- The platform's service auditor issued a SOC report with an unmodified opinion
+  > An unmodified SOC report on the intermediary's controls supports the auditor's evaluation of the platform.
+
+Electronic platforms do not remove the auditor's responsibility for confirmations. The auditor evaluates the intermediary's controls over the process, often using its SOC report, how it authenticates respondents, and whether it has any relationship with the entity that could compromise the responses. A platform operator in which Grizzly's CFO has an ownership interest and a board seat is not independent of Grizzly's management, so the auditor considers whether the responses could be intercepted or altered and may send its requests another way.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co.'s management asks the auditor not to confirm the \$1,200,000 balance owed by Bear's largest customer, saying a request would annoy the customer during contract talks. The auditor concludes that the reason is unreasonable, because confirmation requests are routine. Alternative procedures show that the customer paid the full balance in January, and the payment matches the year-end invoices. What should the auditor do?
+
+- Express a qualified opinion because of the scope limitation
+  > The alternative procedures provided relevant and reliable evidence about the balance, so the refusal has not kept the auditor from obtaining sufficient appropriate evidence.
+- Take no further action, since the alternative procedures succeeded
+  > An unreasonable refusal is communicated to those charged with governance whatever the alternative procedures show, and it may point to a fraud risk.
+- [o] Inform those charged with governance and assess the implications
+  > When management's refusal is unreasonable, the auditor communicates with those charged with governance and determines the implications for the audit and the opinion, including any fraud risk.
+- Withdraw from the engagement, since management restricted the audit
+  > Withdrawal is far too severe. The auditor has evidence about the balance and considers what the refusal implies for the rest of the audit.
+
+When management refuses to let the auditor send a confirmation request, AU-C 505 requires the auditor to ask why and seek evidence about the reason, evaluate the implications for the assessed risks, including fraud risk, and perform alternative procedures. If the refusal is unreasonable, or alternative procedures fail, the auditor communicates with those charged with governance and determines the implications for the audit and the opinion. Here the refusal is unreasonable, so the communication is required even though the January payment gives good evidence that the balance existed. Because sufficient evidence was obtained, a scope limitation does not follow.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp.'s customer replies to a positive confirmation of its \$95,000 balance, which consists of five invoices. The customer confirms three invoices totaling \$60,000 and leaves the other two, totaling \$35,000, blank. What should the auditor do about the \$35,000?
+
+- Propose an adjustment, because the customer did not confirm the amount
+  > An unconfirmed amount is not a misstatement. No one has reported that the two invoices are wrong; the evidence about them is simply missing.
+- Accept the reply, because most of the balance was confirmed
+  > Confirming part of the balance gives no evidence about the rest. The two unconfirmed invoices need evidence of their own.
+- Treat the whole \$95,000 as a nonresponse and set the reply aside
+  > The reply is good evidence for the three invoices it confirmed. Only the unconfirmed portion needs more work.
+- [o] Follow up and perform alternative procedures on the two invoices
+  > A response that confirms only part of the information is followed up with the respondent, and the auditor performs alternative procedures for the unconfirmed portion.
+
+A response that confirms only part of the information is an incomplete response. The auditor follows up with the customer, for example by asking about the two blank invoices, and performs alternative procedures for the unconfirmed portion, such as examining cash received after year-end for those invoices, or the related shipping documents and customer orders. The reply remains good evidence for the three invoices it confirmed, and an unconfirmed amount is not by itself a misstatement.
+
+</MultipleChoice>

@@ -89,6 +89,53 @@ The source of data strongly affects how much testing it needs. Information from 
 
 </MultipleChoice>
 
+### Evaluating an External Information Source {/* #evaluating-an-external-information-source */}
+
+External information is not reliable just because it comes from outside the entity. Entities and auditors draw on many **external information sources**, such as pricing services, published interest and exchange rates, government statistics, industry reports, and credit agencies, and their reliability varies. The auditor considers factors such as these:
+
+- **Independence from the entity.** Could the entity influence what the source says, for example because it commissioned, paid for, or reviewed the information?
+- **Authority and competence.** Is the source recognized as authoritative, such as a central bank or a securities exchange, or known for expertise in the subject? Is it subject to regulatory oversight?
+- **Market acceptance.** Do others use the information for the same purpose?
+- **How the information was developed.** Is it an observed fact, such as a closing price on an exchange, or the output of a model whose assumptions require judgment?
+
+The last factor matters most for prices. A pricing service that reports the closing price of a heavily traded stock is passing on an observed fact. The same service may value a corporate bond that rarely trades with a model built on prices of similar bonds and its own assumptions. For that bond, the auditor needs to understand the service's method and inputs, and may compare the price with a second source, before relying on it.
+
+**Example:** To evaluate Bear Co.'s inventory reserve, the auditor considers two outlooks on demand for Bear's main product. One is published by a government statistics agency. The other was commissioned and paid for by Bear's management, which reviewed a draft before it was final. The government data needs much less evaluation; the commissioned report could reflect what management wanted to hear.
+
+<MultipleChoice>
+
+Panda Industries' auditor is evaluating Panda's estimate of the net realizable value of its specialty steel inventory. Four external sources of steel price data are available. Which source would require the most additional evaluation before the auditor relies on it?
+
+- Futures prices published by a regulated commodities exchange
+  > Prices from a regulated exchange are observed, widely used, and outside Panda's influence, so they need little evaluation.
+- [o] A market study that Panda commissioned and reviewed in draft
+  > A source the entity can influence is less independent. Panda commissioned the study and saw it before it was final, so the auditor evaluates its methods and conclusions before relying on it.
+- Producer price indexes published by a government statistics agency
+  > A government statistics agency is an authoritative source, independent of Panda, whose data are widely used.
+- Price data from a trade publication used across the steel industry
+  > Information that others in the industry use for the same purpose has general market acceptance, and nothing suggests Panda can shape it.
+
+Information from outside the entity varies in reliability. The auditor considers the source's independence from the entity, including whether the entity could influence it; its authority, competence, and regulatory oversight; whether others use the information for the same purpose; and how the information was developed. A study that Panda commissioned and reviewed in draft could reflect management's preferences, so it needs the most evaluation, such as understanding its methods and comparing its conclusions with independent data. Exchange prices, government indexes, and a widely used trade publication are outside Panda's influence.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. holds two investments that it values using prices from the same pricing service: shares of a company listed on a major stock exchange, and corporate bonds that rarely trade. For the bonds, the service uses a model based on prices of similar bonds and its own assumptions. Which procedure is most important before the auditor relies on the bond price?
+
+- Agreeing the bond price to the pricing service's published report
+  > Agreeing the price to the service's report shows that Polar used the service's figure, not whether the figure is reliable.
+- Recomputing the bonds' fair value by multiplying the price by the units held
+  > Recomputation tests the arithmetic of the valuation and takes the price as given.
+- Relying on the bond price because the share price from the service was reliable
+  > The share price is an observed exchange price, while the bond price is the output of a model. Reliability for one does not carry over to the other.
+- [o] Understanding the service's model and inputs for the bonds
+  > When an external source provides a model's output rather than an observed price, the auditor needs to understand the method and inputs before relying on it, and may compare the price with a second source.
+
+How an external source develops information affects its reliability. The listed share price is an observed fact from an exchange, so the auditor can rely on it with little evaluation. The bond price is the output of the service's model, built on similar bonds and the service's own assumptions, so the auditor needs to understand the method and inputs, and may compare the price with a second source, before relying on it. Agreeing the price to the service's report or recomputing the fair value would show only that Polar used the price correctly.
+
+</MultipleChoice>
+
 ---
 
 ## Procedures to Validate Reliability {/* #procedures-to-validate-reliability */}
@@ -150,6 +197,31 @@ Reconciling an extract to control totals in the source system shows whether the 
 
 </MultipleChoice>
 
+#### Hash Totals {/* #hash-totals */}
+
+Dollar totals and record counts can both agree while individual records have been changed. If someone alters the vendor number on a payment, redirecting it to a different vendor, the extract still has the same number of records and the same dollar total. A **hash total** catches changes like this. It is the sum of a field that has no meaning as a total, such as vendor numbers, customer numbers, or invoice numbers, computed both on the source data and on the extract. The sum itself means nothing, but if any value in the field changes, is dropped, or is added, the two hash totals no longer agree.
+
+Auditors use hash totals the same way the entity's own batch controls use them: as a quick check that a file arrived intact. A difference tells the auditor that the data changed somewhere between the system and the extract, and the auditor finds out why before relying on it.
+
+**Example:** The auditor extracts Bear Co.'s 6,200 vendor payments for a duplicate payment test. The record count and the \$18.4 million total agree to the payables system. But the sum of the vendor numbers in the extract is 41,773,905, while the same sum computed from the payables system is 41,780,221. At least one payment's vendor number differs between the two, so the auditor compares the files record by record to find it.
+
+<MultipleChoice>
+
+To validate an extract of Grizzly Inc.'s 12,500 sales invoices for a revenue analytic, the auditor wants a control total that would reveal whether any invoice in the extract carries a different customer number than it does in Grizzly's billing system. Which control total would best serve this purpose?
+
+- [o] The sum of the invoices' customer numbers
+  > A hash total of customer numbers changes whenever any customer number changes, so comparing it between the system and the extract reveals an altered field that other totals miss.
+- The number of invoice records in the extract
+  > A record count changes only when records are dropped or added. A changed customer number leaves the count the same.
+- The sum of the invoice amounts in the extract
+  > A dollar total changes only when amounts change. Moving an invoice to a different customer leaves the total the same.
+- The number of distinct customers in the extract
+  > A count of customers would miss a change from one existing customer number to another, because the same customers would still appear.
+
+A record count detects records that were dropped or added, and a dollar total detects changes in amounts, but neither changes when a non-amount field such as the customer number is altered. A hash total, the sum of a field that has no meaning as a total, changes when any value in the field changes. Computing it in the billing system and on the extract and comparing the two shows whether any customer number differs. A count of distinct customers would miss a change from one existing customer to another.
+
+</MultipleChoice>
+
 ### Testing Completeness in More Detail {/* #testing-completeness-in-more-detail */}
 
 Totals can agree even when individual records are missing and offset by others, so the auditor also tests completeness more finely:
@@ -177,6 +249,36 @@ Sloth Security's billing system issues prenumbered invoices. For a revenue analy
   > Looking for outliers can find suspicious recorded items, but it cannot reveal invoices that are not in the extract at all.
 
 Agreeing an extract's total to the general ledger shows that the extraction did not drop or add records relative to the ledger. It cannot show that the ledger itself is complete. Finer completeness tests look for items missing from both: sequence gap analysis of prenumbered documents, record counts compared with the source system's log, and cross-referencing to an independent population such as shipping records.
+
+</MultipleChoice>
+
+### Spreadsheets and Other User-Developed Tools {/* #spreadsheets-and-other-user-developed-tools */}
+
+Many schedules the auditor receives are built in spreadsheets: an allowance calculation, a lease schedule, a bonus accrual. Spreadsheets are flexible, and that is the problem. Unlike a system module, a spreadsheet rarely has controls over who can change it or testing of its changes, and its errors are hard to see. The common ones are:
+
+- **Hard-coded values**, where someone types a number over a formula, so the cell no longer updates when its inputs change
+- **Formula errors**, such as a sum whose range stops short of the last rows, or a reference to the wrong cell
+- **Stale inputs**, such as rates or balances pasted in from an earlier period or an earlier version of the file
+- **Broken or outdated links** to other files
+
+So the auditor does not rely on a spreadsheet's output just because its total agrees to the ledger, since the ledger entry may have been made from the spreadsheet. The auditor agrees the inputs to their sources, tests the key formulas or recomputes the result independently, and looks for typed-in values in cells that should hold formulas. Who prepared and reviewed the spreadsheet, and whether management controls changes to it, tell the auditor how much of this testing to do.
+
+**Example:** Kodiak Corp.'s bonus accrual spreadsheet shows a total of \$840,000, the amount recorded. The auditor finds that the total cell holds a typed-in number rather than a formula. Summing the individual bonuses gives \$910,000, so the accrual is understated by \$70,000.
+
+<MultipleChoice>
+
+Cub Entertainment calculates its allowance for credit losses in a spreadsheet that applies a loss rate to each aging category. The spreadsheet's \$420,000 total agrees with the allowance recorded in the general ledger, and its aging totals agree with the receivables subledger. Which procedure would provide the best evidence that the spreadsheet's calculation is correct?
+
+- Agreeing the spreadsheet's \$420,000 total to the general ledger again
+  > The ledger entry was made from the spreadsheet, so agreement shows only that the spreadsheet's figure was recorded, not that it was computed correctly.
+- Obtaining the controller's representation that the spreadsheet is accurate
+  > A representation adds management's word, not evidence about the formulas or the values in the spreadsheet.
+- [o] Recomputing the allowance and checking for typed-in values
+  > Recomputing the allowance from the tested aging totals and loss rates, and looking for numbers typed over formulas, tests the calculation itself.
+- Agreeing the loss rates in the spreadsheet to those used in the prior year
+  > Consistency with last year says nothing about whether this year's formulas compute correctly, and the rates themselves may need updating for current conditions.
+
+Spreadsheets rarely have the change and access controls of a system module, and their errors, such as typed-in values over formulas, sum ranges that miss rows, and stale inputs, are hard to see. A spreadsheet total that agrees to the ledger proves little, because the ledger entry was made from the spreadsheet. The auditor agrees the inputs to their sources, recomputes the result or tests the key formulas, and looks for typed-in values in cells that should hold formulas. A representation or a comparison with last year's rates does not test the calculation.
 
 </MultipleChoice>
 
@@ -323,6 +425,50 @@ The same reliability thinking applies to the audit team's own tools. Evidence pr
 
 </MultipleChoice>
 
+### Reconciliations Produced by Automation {/* #reconciliations-produced-by-automation */}
+
+Many entities now reconcile accounts with software that matches items between two sources, such as the bank statement and the cash ledger, or the payables subledger and the general ledger, and reports only what it cannot match. The output looks clean, but two features need attention.
+
+First, **matching rules** decide what counts as a match. A tool set to treat items as matched when their amounts differ by less than a tolerance, or to write off unmatched differences below a threshold, can hide many small differences that add up to a large one. The auditor reads the rules and tolerances, asks who can change them, and obtains the total of the differences the tool cleared or wrote off.
+
+Second, a reconciliation is only as good as the two **balances** it starts from. The auditor agrees each balance to a reliable source, such as a bank statement or confirmation the auditor obtains directly, rather than to figures someone typed into the reconciliation. It then examines the reconciling items that remain, paying attention to large or old items and to items that never seem to clear.
+
+**Example:** Cub Entertainment's tool reconciles about 40,000 card sales a month between its card processor's reports and its sales ledger, treating differences under \$25 as matched. The auditor finds 3,800 such differences in December alone, totaling \$61,000, all in the same direction: the ledger shows more sales than the processor settled. A pattern like that calls for investigation, not automatic matching.
+
+<MultipleChoice>
+
+Grizzly Inc. reconciles its cash ledger to its bank statements with software that marks a ledger item and a bank item as matched when their amounts differ by less than \$100, and writes the difference off to miscellaneous expense. The year-end reconciliation shows no unmatched items. Which procedure would best address the risk that this setting creates?
+
+- Agreeing the reconciled book balance to the general ledger cash account
+  > The book balance is one side of the reconciliation. Agreeing it to the ledger says nothing about the differences the tolerance cleared.
+- Reperforming the year-end reconciliation with the same software settings
+  > Running the tool again with the same rules produces the same result. It does not test whether the rules hide differences.
+- Asking the treasurer whether the tool ever cleared a large difference
+  > No single write-off can exceed \$100. The risk is in the total and pattern of many small write-offs, which inquiry does not measure.
+- [o] Totaling the differences the tool wrote off during the year
+  > A tolerance can hide many small differences that add up to a large amount or a pattern. The auditor obtains their total, reviews the matching rules, and investigates any pattern.
+
+Matching rules decide what an automated reconciliation treats as reconciled. A tolerance that matches items differing by less than \$100 and writes off the difference can hide many small differences that add up to a material amount, or a pattern such as a steady leak of cash. The auditor reads the rules and tolerances, asks who can change them, and obtains the total of the differences written off, investigating any pattern. Rerunning the tool with the same settings or agreeing one side of the reconciliation would not reveal what the tolerance cleared.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co.'s automated reconciliation of its main bank account at December 31, Year 1, shows a bank balance of \$1,240,000, outstanding checks of \$310,000, deposits in transit of \$95,000, and a book balance of \$1,025,000, which agrees with the general ledger. Bear's treasury staff entered the bank balance into the reconciliation. Which procedure would provide the best evidence about the bank balance used in the reconciliation?
+
+- Agreeing it to the copy of the December bank statement in Bear's files
+  > A statement that passes through Bear's hands could have been altered. The auditor obtains bank evidence directly.
+- [o] Agreeing it to bank evidence the auditor obtains directly
+  > A reconciliation is only as good as the balances it starts from. A confirmation or statement the auditor receives directly from the bank is evidence Bear's staff could not change.
+- Recomputing the reconciliation and agreeing the book balance to the ledger
+  > Recomputation checks the arithmetic and takes the bank balance as given, and the book balance is the other side of the reconciliation.
+- Tracing the deposits in transit to the January bank statement
+  > This tests one reconciling item, which the auditor also does, but it gives no evidence about the bank balance itself.
+
+A reconciliation is only as good as the two balances it starts from. The book balance agrees with the general ledger, but Bear's treasury staff typed in the bank balance, so the auditor agrees it to evidence from the bank that does not pass through Bear's hands, such as a confirmation or a statement the auditor obtains directly. A copy from Bear's files could have been altered, recomputing the arithmetic takes the balance as given, and tracing deposits in transit tests a reconciling item. The auditor also tests the reconciling items and checks the arithmetic: \$1,240,000 - \$310,000 + \$95,000 = \$1,025,000.
+
+</MultipleChoice>
+
 ---
 
 ## Relationship to Audit Data Analytics {/* #relationship-to-audit-data-analytics */}
@@ -365,3 +511,92 @@ Validating data is a prerequisite to any audit data analytic, and when an analys
 | **Control totals and completeness** | Reconcile totals and record counts; test date ranges, sequences, and cross-references |
 | **IT general controls** | Effective ITGCs support reliance on system data; deficient ITGCs call for more testing |
 | **Technology and AI** | Understand inputs, logic, and controls over the tool; test the output's completeness, accuracy, authenticity, and susceptibility to bias like any other management-produced data |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+For a test of Bear Co.'s additions to equipment, the auditor selects 40 records from an extract of the year's additions and, for each, examines the vendor invoice and the signed purchase approval, comparing the date, amount, and description. Which attributes of the extract's reliability does this procedure mainly address?
+
+- [o] Accuracy and authenticity
+  > Comparing the key fields with the invoices tests accuracy, and finding legitimate, approved support for each record tests whether the records are genuine.
+- Completeness and accuracy
+  > The selection starts from records already in the extract, so it cannot reveal additions that are missing from it.
+- Completeness and authenticity
+  > Starting from the extract cannot reveal missing additions, and the comparison of dates, amounts, and descriptions is a test of accuracy.
+- Accuracy and susceptibility to management bias
+  > Bias concerns how management selected, filtered, or adjusted the data. Agreeing records to invoices does not show whether anything was left out or shaped.
+
+Each attribute calls for its own procedure. Agreeing records from the data to original source documents tests accuracy, by comparing the key fields, and authenticity, by showing that each record has legitimate support. Because the selection starts from records already in the extract, it cannot reveal additions that were left out, so completeness needs a different test, such as reconciling the extract to the ledger or tracing purchase invoices for equipment to the extract. Management bias is addressed by asking who selected or filtered the data and by reviewing adjustments.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+For journal entry testing, Kodiak Partners' IT staff extract every entry with a posting date from January 1 through December 31, Year 2. The auditor learns that Kodiak's year-end adjusting entries are posted in mid-January, Year 3, with an effective date of December 31, Year 2. Which reliability problem does this filter create?
+
+- Inaccuracy, because January postings will show the wrong amounts
+  > Nothing suggests the amounts are wrong. The problem is which entries the filter includes.
+- Inauthenticity, because entries posted after year-end are not genuine
+  > Posting adjusting entries after year-end with a year-end effective date is a normal part of closing. The entries are genuine; they are just missing from the extract.
+- [o] Incompleteness, because the year-end adjustments are left out
+  > A filter on posting date stops at December 31, so it misses entries posted in January that belong to Year 2, the period-end adjustments most at risk of management override.
+- Management bias, because Kodiak's staff chose the date filter
+  > Nothing suggests the filter was chosen to shape the results. A routine date filter simply misses entries posted after year-end, which makes the population incomplete.
+
+When data come from a query, the auditor validates the criteria, including boundary conditions such as date ranges. Filtering on posting date leaves out entries posted after year-end with a year-end effective date, here the year-end adjusting entries. Those period-end entries, made outside routine processing, are among the most important for journal entry testing, so the extract is incomplete for its purpose. The auditor has the extract rerun on effective date and reconciles the entries to the change in the trial balance for the year.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. uses a vendor's machine learning tool to estimate its warranty reserve. In the first quarter, the auditor tested the tool's logic by recalculating its output for a sample of products and found it accurate. Testing of IT general controls later shows that Polar's IT staff installed a new version of the model in August without testing or approval. Which response is most appropriate?
+
+- Rely on the tool for the year, because the first-quarter tests found it accurate
+  > The first-quarter tests show how the earlier version worked. An untested change in August means the logic that produced the year-end estimate may be different.
+- Rely on the tool, because the model was developed by an outside software vendor
+  > The estimate is Polar's, produced by Polar's use of the tool, and Polar installed the new version without testing it. Who wrote the software does not make the output reliable.
+- Disclaim an opinion, because the estimate can no longer be audited
+  > Deficient change controls limit reliance on the tool, not the audit. The auditor can test the current version or develop its own expectation.
+- [o] Test the year-end output of the new version, or develop an expectation
+  > With deficient change management, the auditor cannot carry the earlier tests forward. It tests the output of the version actually used at year-end, or obtains evidence another way.
+
+The reliability of system output depends on the IT general controls over the system, and for technology tools that includes change management over models and their settings. Program change controls keep processing logic from changing without testing; here the model changed in August without testing or approval, so the first-quarter tests no longer show how the tool produced the year-end estimate. The auditor tests the new version's output, for example by recalculating it or comparing it with known outcomes, or obtains evidence another way, such as its own expectation of the reserve. The deficiency is also evaluated for communication.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. uses a generative AI tool to extract lease terms from its contracts, and its staff may override an extracted term after reviewing the contract. The auditor reviews all 30 overrides made during the year. In 27 of them, staff shortened the lease term, each time reducing the lease liability, and the same manager approved all 30. Which attribute of reliability does this pattern mainly call into question?
+
+- [o] Management bias
+  > Overrides that consistently push the liability in one direction, approved by one person, suggest that management may be shaping the output.
+- Completeness of the data
+  > Completeness asks whether every contract was processed. The overrides change terms of contracts that were processed.
+- Accuracy of the data
+  > The auditor will agree the overridden terms to the contracts to test accuracy, but the one-directional pattern itself points to management's influence over the data.
+- Authenticity of the data
+  > Authenticity asks whether the data are what they claim to be, for example whether the schedule was altered after the tool produced it. These overrides are recorded and approved.
+
+Susceptibility to management bias is the degree to which management could influence the data. For an AI-generated schedule, management writes the prompts, chooses the settings, and decides which outputs to override. Overrides that nearly all push the lease liability down, approved by one manager, are the kind of pattern the auditor looks for. The auditor agrees the overridden terms to the signed contracts and asks why the tool's readings were changed. Completeness and authenticity concern whether all contracts were processed and whether the schedule was altered after the tool produced it.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+The auditor plans an analytic that compares every one of Grizzly Inc.'s purchase invoices with the related purchase order and receiving report, using extracts from three of Grizzly's systems. Which step should the auditor perform before running the analytic?
+
+- Selecting a sample of matched invoices to vouch to supporting documents
+  > Vouching matched items comes after the analytic and tests its results. It does not show that the extracts are complete and accurate.
+- [o] Reconciling each extract to its source system's totals and record counts
+  > Validating the data is a prerequisite to any analytic. Reconciling each extract to control totals in its source system shows whether the extraction dropped or added records.
+- Asking Grizzly's purchasing manager which invoices are likely to be exceptions
+  > Inquiry may help interpret the results later, but it does nothing to validate the data the analytic will use.
+- Obtaining management's representation that the extracts are complete
+  > A representation adds management's word, not evidence. The auditor tests the extracts itself.
+
+Validating data is a prerequisite to any audit data analytic: unreliable data can create false exceptions or hide real misstatements. Before matching invoices, purchase orders, and receiving reports, the auditor reconciles each extract to its source system's totals and record counts and validates the query criteria used to produce it. Vouching matched items tests results after the fact, and neither an inquiry nor a representation validates the data.
+
+</MultipleChoice>
