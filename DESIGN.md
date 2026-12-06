@@ -171,29 +171,38 @@ The logo is a running bear, facing right. On the website it is drawn in the body
 
 ### Wordmark
 
-The wordmark sets "CPA" on the left, the bear in the middle, and "Bear" on the right, all in black (`#000000`), for videos, slides, and other materials outside the website. Four options are in `brand/wordmark/`, each as an SVG with the text converted to outlines (so it needs no fonts installed) and a transparent PNG 720px tall. `brand/wordmark/options.png` shows them side by side.
+The wordmark sets "CPA" on the left, the bear in the middle, and "Bear" on the right, all in black (`#000000`), for videos, slides, and other materials outside the website. It is not used on the site.
 
-| File | Typeface | Name |
-|---|---|---|
-| `cpa-bear-inter` | Inter Display SemiBold | CPA Bear |
-| `cpa-bear-inter-caps` | Inter Display SemiBold | CPA BEAR |
-| `cpa-bear-serif` | Source Serif 4 SemiBold (20pt optical size) | CPA Bear |
-| `cpa-bear-serif-caps` | Source Serif 4 SemiBold (20pt optical size) | CPA BEAR |
+| File | What it is |
+|---|---|
+| `brand/cpa-bear-wordmark.svg` | The master: vector, with the text converted to outlines, so it needs no fonts installed |
+| `brand/cpa-bear-wordmark.png` | A transparent PNG, 720px tall |
 
-All four share one layout, so any of them can be rebuilt or adjusted the same way:
+It was chosen from four versions (Inter Display or Source Serif 4, with "Bear" or "BEAR"), then from Inter Display weights 400 to 800 and six gap widths. To rebuild or adjust it, keep this layout:
 
+- **Typeface.** Inter Display Medium (500) for both words. Inter Display is the large-size cut of Inter, the site's heading font, with tighter spacing.
 - **Size.** The capital letters are 42% of the bear's height.
 - **Vertical position.** The capitals are centered on the bear's height, so the baseline falls through the bear's lower body.
-- **Spacing.** The gap from "CPA" to the bear is 13% of the bear's height, and from the bear to "Bear" 20%. The bear's back arm and leg sit in from the left edge of its outline, while its front fist reaches the right edge, so the smaller left gap looks equal to the right one.
-- **Weight.** SemiBold (600), the weight of headings on the site. The serif uses Source Serif 4's 20pt optical size, which the site's chapter text also uses; its display cut has hairlines too thin beside the solid bear.
+- **Spacing.** The gap from "CPA" to the bear is 13% of the bear's height, and from the bear to "Bear" 20%. The bear's back foot reaches the left edge of its outline but its body sits further in, while its front fist reaches the right edge, so the smaller left gap looks equal to the right one.
 
-The SVGs are tight to the artwork, with no margin. Leave clear space around the wordmark of at least the height of its capital letters.
+The SVG is tight to the artwork, with no margin. Leave clear space around the wordmark of at least the height of its capital letters.
+
+### Profile picture
+
+The profile picture is the bear alone in black (`#000000`), centered on a 1024px square for avatars such as the GitHub organization's. The bear spans 76% of the square's width, which leaves enough margin for a rounded-square crop and keeps the bear inside a circular one.
+
+| File | Background | Use |
+|---|---|---|
+| `brand/cpa-bear-avatar.png` and `.svg` | Transparent | Light backgrounds only |
+| `brand/cpa-bear-avatar-white.png` and `.svg` | White | Anywhere the background may be dark |
+
+GitHub shows a transparent avatar on the page background, so in its dark theme a black bear on a transparent background almost disappears. The white version reads in both themes.
 
 ## Typefaces
 
 | Typeface | Used for |
 |---|---|
-| [Inter](https://rsms.me/inter/) | Headings and interface text on the website; the sans wordmark (Inter Display, its large-size cut) |
-| [Source Serif 4](https://fonts.google.com/specimen/Source+Serif+4) | Chapter body text on the website; the serif wordmark |
+| [Inter](https://rsms.me/inter/) | Headings and interface text on the website; the wordmark (Inter Display, its large-size cut) |
+| [Source Serif 4](https://fonts.google.com/specimen/Source+Serif+4) | Chapter body text on the website |
 
-Headings, bold text, and the wordmark use weight 600; the website avoids heavier weights unless strictly necessary. Labels use sentence case with normal letter spacing, not all capitals. Both typefaces are open source (SIL Open Font License). The full rules for type on the website are in the Typefaces, Font weight, and Letter spacing rules in AGENTS.md.
+Headings and bold text use weight 600 and the wordmark 500; the website avoids weights above 600 unless strictly necessary. Labels use sentence case with normal letter spacing, not all capitals. Both typefaces are open source (SIL Open Font License). The full rules for type on the website are in the Typefaces, Font weight, and Letter spacing rules in AGENTS.md.
