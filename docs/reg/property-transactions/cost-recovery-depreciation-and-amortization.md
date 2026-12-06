@@ -80,8 +80,8 @@ A building is residential rental property, with a 27.5-year recovery period, onl
 | Property | Method |
 |---|---|
 | 3-, 5-, 7-, and 10-year property | **200% declining balance**, switching to straight-line when that gives a larger deduction |
-| 15- and 20-year property | **150% declining balance**, switching to straight-line |
-| 27.5- and 39-year real property | **Straight-line** |
+| 15- and 20-year property, other than qualified improvement property | **150% declining balance**, switching to straight-line |
+| Qualified improvement property (15-year), and 27.5- and 39-year real property | **Straight-line** |
 
 On the exam, you will usually be given a MACRS percentage table. The first-year rate for 5-year property under the half-year convention, for example, is 20%: the 200% declining balance rate of 2 ÷ 5 = 40%, for half a year.
 
