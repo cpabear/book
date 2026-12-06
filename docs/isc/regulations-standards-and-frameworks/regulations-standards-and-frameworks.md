@@ -79,6 +79,35 @@ HIPAA's obligations follow PHI down the chain of vendors. A covered entity needs
 
 </MultipleChoice>
 
+#### Who Is Not a Business Associate {/* #who-is-not-a-business-associate */}
+
+A business associate creates, receives, maintains, or transmits PHI on behalf of a covered entity, or provides it a service that involves PHI. Several parties that handle PHI still fall outside the definition:
+
+- **Workforce members.** Employees, volunteers, trainees, and others whose work is under the covered entity's direct control are its workforce, whether or not they are paid. The covered entity trains and supervises them itself, with no business associate agreement.
+- **Providers receiving PHI for treatment.** A practice that sends records to a specialist to treat a patient needs no business associate agreement with the specialist.
+- **Mere conduits.** HHS treats a courier such as the Postal Service, or an internet service provider that only carries data and stores it no longer than the transmission requires, as a conduit rather than a business associate.
+
+The conduit idea is narrow, and storage does not fit it. A company that **maintains** ePHI, such as a cloud host that stores a hospital's records, is a business associate even if the records are encrypted and it has no key to read them. HHS's reasoning is that encryption protects the records' confidentiality but not their integrity and availability, which the host still controls, for example through its backups and its defenses against malware.
+
+For example, Grizzly Health's billing clerks, the cardiologist it refers patients to, and the internet provider that carries its claims to insurers need no business associate agreements. The firm that stores its encrypted backup tapes offsite needs one.
+
+<MultipleChoice>
+
+Panda Medical Group, a physician practice that bills insurers electronically, works with the four parties below, each of which handles its patients' protected health information. Which of them is a business associate of Panda under HIPAA?
+
+- A courier service that delivers sealed envelopes of patient records to other practices
+  > A courier that only transports PHI, with no access beyond what delivery requires, is a conduit, which HHS does not treat as a business associate.
+- A hospital that receives patient records from Panda in order to treat the patients
+  > Disclosures to a health care provider for treatment are excluded from the definition, so Panda needs no business associate agreement with the hospital.
+- [o] A cloud service that stores Panda's encrypted ePHI and holds no key to read it
+  > A cloud service that maintains ePHI is a business associate even without the key, because it still controls the records' integrity and availability.
+- A nursing student who volunteers at Panda's front desk under Panda's supervision
+  > Volunteers whose work is under Panda's direct control are members of its workforce, whether or not they are paid, so they are not business associates.
+
+A business associate creates, receives, maintains, or transmits PHI on behalf of a covered entity. The definition excludes members of the covered entity's workforce, such as a supervised volunteer, and health care providers that receive PHI for treatment, and HHS treats mere conduits, such as couriers that only transport PHI, as outside it too. A cloud service that stores ePHI maintains it, so it is a business associate even when the data is encrypted and it holds no key, and Panda must have a business associate agreement with it.
+
+</MultipleChoice>
+
 ### Permitted Uses and Disclosures {/* #permitted-uses-and-disclosures */}
 
 The **Privacy Rule** starts from a simple position: a covered entity may not use or disclose PHI unless the rule permits or requires it, or the individual gives written **authorization**. Two disclosures are **required**: to the individual (when the individual asks for his or her own information) and to HHS (when it investigates compliance). The rule then **permits** use and disclosure without authorization in six situations:
@@ -129,6 +158,31 @@ Panda Medical Group, a physician practice that bills insurers electronically, re
   > Disclosure to a family member involved in the patient's care is permitted if the patient has had a chance to agree or object. It is never required.
 
 The Privacy Rule bars a covered entity from using or disclosing PHI unless the rule permits or requires it or the individual authorizes it. Most disclosures, including those for treatment, payment, and health care operations and those made with an opportunity to agree or object, are permitted: the covered entity may make them but need not. Only two are required: to the individual on request, and to HHS when it investigates or reviews the covered entity's compliance.
+
+</MultipleChoice>
+
+#### De-identified Information {/* #de-identified-information */}
+
+The Privacy Rule protects individually identifiable health information. Health information that does not identify an individual, and for which there is no reasonable basis to believe it could be used to identify one, is **de-identified**. It is not PHI, so the rule's limits on use and disclosure do not apply to it. The rule recognizes two ways to meet this standard: a qualified expert determines that the risk of identifying anyone is very small, or the covered entity removes a specified list of identifiers (the safe harbor method) and has no actual knowledge that what remains could identify someone. The list reaches well beyond names and Social Security numbers. It includes street addresses and other geographic units smaller than a state (for a populous area, the first three digits of a ZIP code may stay) and every element of a date except the year, such as dates of birth, admission, and service.
+
+A **limited data set** sits in between. It removes direct identifiers, such as names, street addresses, telephone numbers, and account numbers, but may keep dates, towns or cities, states, and ZIP codes. It is still PHI. A covered entity may use or disclose it without authorization only for research, public health, or health care operations, and only under a **data use agreement** in which the recipient promises, among other things, not to identify or contact the individuals.
+
+For example, Bear Co., a health insurer, can give Polar University's researchers claims data with names, street addresses, and Social Security numbers removed but dates of service and full ZIP codes kept, as a limited data set under a data use agreement. To release the data free of the Privacy Rule's restrictions, Bear would have to de-identify it.
+
+<MultipleChoice>
+
+Bear Co., a health insurer, plans to give Polar University's researchers a file of members' claims for a study of the cost of diabetes care. Bear will remove members' names, street addresses, telephone numbers, Social Security numbers, member numbers, and other direct identifiers, but it will keep each member's date of birth, dates of service, and five-digit ZIP code. No expert has reviewed the file. Under the HIPAA Privacy Rule, which of the following is correct?
+
+- [o] The file is a limited data set, so Bear needs a data use agreement
+  > With direct identifiers removed but dates and ZIP codes kept, the file is a limited data set. Bear may disclose it for research without authorization, under a data use agreement.
+- The file is de-identified, so Bear may release it without restriction
+  > Removing names and Social Security numbers is not enough. The dates of birth and service and the five-digit ZIP codes keep the file from meeting the safe harbor method, and no expert has found the risk of identification very small.
+- The file is PHI, so each member must sign an authorization first
+  > The file is PHI, but a limited data set may be disclosed for research without authorization when the recipient signs a data use agreement.
+- The file is PHI, so Bear may not disclose it for research at all
+  > Research is one of the three purposes, with public health and health care operations, for which a covered entity may disclose a limited data set.
+
+De-identified information is not PHI, but meeting the standard takes more than removing names. Under the safe harbor method, Bear would also have to remove the dates (except years) and shorten the ZIP codes, and no expert has determined the file to be de-identified. A file that drops direct identifiers but keeps dates and ZIP codes is a limited data set. It is still PHI, and Bear may disclose it for research without the members' authorization only under a data use agreement in which the researchers promise, among other things, not to identify or contact the members.
 
 </MultipleChoice>
 
@@ -188,6 +242,88 @@ The Privacy Rule and the Security Rule reach different information. The Security
 
 </MultipleChoice>
 
+#### The Right to an Accounting of Disclosures {/* #the-right-to-an-accounting-of-disclosures */}
+
+Among the individual rights in the Privacy Rule, the right to an **accounting of disclosures** is often misunderstood. It is not a record of everyone who looked at a patient's file. It is a list, given on the individual's request, of certain disclosures of his or her PHI that the covered entity made in the six years before the request.
+
+The rule works by exception, leaving out the disclosures that the individual would expect or already knows about:
+
+- disclosures for treatment, payment, and health care operations;
+- disclosures to the individual, and those made under the individual's authorization;
+- disclosures incident to an otherwise permitted use or disclosure;
+- disclosures for a facility directory, or to family members and others involved in the individual's care;
+- disclosures of a limited data set; and
+- a few others, for national security and to correctional institutions or law enforcement about inmates.
+
+What remains is mostly the public interest and benefit disclosures, which the individual would otherwise have no way of knowing about: reports to public health authorities, disclosures required by law, responses to court orders, disclosures to law enforcement, and the like. Disclosures that the rule did not permit at all also belong in the accounting.
+
+For example, a patient asks Panda Medical Group for an accounting. Over the past year, Panda sent her records to her insurer to be paid and to a specialist who treated her, and it reported her case of a communicable disease to the state health department, as state law requires. Only the report to the health department appears in the accounting.
+
+<MultipleChoice>
+
+A patient asks Grizzly Health, a hospital that bills insurers electronically, for an accounting of disclosures of her protected health information. During the past year, Grizzly Health made each of the following disclosures of her PHI. Which one must appear in the accounting?
+
+- Records sent to her health plan to obtain payment for her stay
+  > Disclosures for payment are among the routine disclosures for treatment, payment, and health care operations, which the accounting leaves out.
+- Her name and room number listed in the hospital's directory
+  > Disclosures for a facility directory, made after she had a chance to agree or object, are excluded from the accounting.
+- Records sent to a life insurer under an authorization she signed
+  > Disclosures under the individual's own authorization are excluded. She already knows about them because she signed the authorization.
+- [o] Records produced in response to a court order in a lawsuit
+  > A disclosure for a judicial proceeding is a public interest and benefit disclosure, which the accounting must include.
+
+An individual may request an accounting of certain disclosures of her PHI made in the six years before the request. The accounting excludes disclosures for treatment, payment, and health care operations, disclosures to the individual or under her authorization, incidental disclosures, facility directory disclosures and those to people involved in her care, limited data sets, and a few others. Disclosures for public interest and benefit purposes, such as those in response to a court order, remain, so the court-ordered disclosure must be listed.
+
+</MultipleChoice>
+
+#### What Counts as a Breach {/* #what-counts-as-a-breach */}
+
+The Breach Notification Rule defines a **breach** as the acquisition, access, use, or disclosure of PHI in a manner the Privacy Rule does not permit, which compromises the security or privacy of the PHI. Two parts of the definition settle most questions.
+
+**The presumption.** An impermissible use or disclosure is presumed to be a breach unless the covered entity or business associate shows, through a risk assessment, a low probability that the PHI has been compromised. The assessment weighs at least four factors: the nature and extent of the PHI, including how easily the individuals could be identified; the unauthorized person who used it or received it; whether the PHI was actually acquired or viewed; and the extent to which the risk has been mitigated.
+
+**The exceptions.** Three situations are not breaches at all:
+
+- a workforce member or other person acting under the organization's authority unintentionally acquires, accesses, or uses PHI in good faith and within the scope of that authority, and it goes no further;
+- a person authorized to access PHI inadvertently discloses it to another person authorized to access PHI at the same covered entity, business associate, or organized health care arrangement, and it goes no further; and
+- the organization believes in good faith that the unauthorized recipient could not reasonably have retained the information, as when a letter mailed to the wrong address comes back from the post office unopened.
+
+For example, a Bear Co. claims processor who opens the wrong member's file while looking up a claim, closes it at once, and tells no one has not caused a breach. But if Bear mails a member's explanation of benefits to another member, who opens it, Bear must treat the disclosure as a breach and give notice unless its risk assessment shows a low probability of compromise.
+
+<MultipleChoice>
+
+A nurse at Grizzly Health, a hospital that bills insurers electronically, means to email a patient's lab results to the patient's attending physician but by mistake sends them to a pharmacist who also works at Grizzly Health and is authorized to access PHI there. The pharmacist deletes the email without using or forwarding it. The results include the patient's name and diagnosis. Under the HIPAA Breach Notification Rule, how should Grizzly Health treat this event?
+
+- A breach, because the pharmacist had no need for the results
+  > An impermissible disclosure is usually presumed to be a breach, but the rule excludes an inadvertent disclosure between people authorized to access PHI at the same covered entity.
+- A breach unless a risk assessment shows a low probability of compromise
+  > The risk assessment is how a covered entity overcomes the presumption for disclosures outside the exceptions. This one falls within an exception, so it is not a breach in the first place.
+- [o] Not a breach, because both people are authorized at the same hospital
+  > An inadvertent disclosure by a person authorized to access PHI to another person authorized at the same covered entity, with no further use or disclosure, is excluded from the definition of a breach.
+- Not a breach, because only one patient's information was involved
+  > The number of people affected changes whom a covered entity must notify and when, not whether an event is a breach. One patient's PHI can be breached.
+
+The Breach Notification Rule presumes that an impermissible use or disclosure of PHI is a breach, but three situations are excluded from the definition. One is an inadvertent disclosure by a person authorized to access PHI to another person authorized to access PHI at the same covered entity, business associate, or organized health care arrangement, when the information goes no further. The nurse and the pharmacist are both authorized at Grizzly Health, and the pharmacist deleted the email, so there is no breach and no notice is due.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co., a health insurer with 40,000 members, mistakenly faxes a page listing three members' names and claim numbers to a dental office outside Bear. The dental office is itself a covered entity under HIPAA. Its office manager calls Bear within minutes to say that she has not read the page and has shredded it, and she confirms this in writing. Under the HIPAA Breach Notification Rule, which of the following is correct?
+
+- A breach requiring notice, because the disclosure was impermissible
+  > This skips the risk assessment. An impermissible disclosure is presumed to be a breach, but the presumption can be overcome by showing a low probability that the PHI was compromised.
+- [o] No breach, if a risk assessment shows a low probability of compromise
+  > Bear may overcome the presumption with a risk assessment. The recipient is a covered entity that must protect PHI, the page was not read, and it was destroyed, all of which point to a low probability of compromise.
+- No breach, because inadvertent disclosures to providers are excluded
+  > The inadvertent disclosure exception covers disclosures between authorized people at the same covered entity, business associate, or organized health care arrangement. The dental office is a separate covered entity.
+- No breach, because the Breach Notification Rule covers only electronic PHI
+  > The Breach Notification Rule applies to unsecured PHI in any form, including paper. Only the Security Rule is limited to ePHI.
+
+An impermissible disclosure is presumed to be a breach unless a risk assessment shows a low probability that the PHI has been compromised. The assessment weighs the nature and extent of the PHI, the person who received it, whether it was actually acquired or viewed, and how far the risk has been mitigated. Here the PHI was limited, the recipient is a covered entity bound by HIPAA, the page was never read, and it was shredded with written confirmation. If Bear documents that assessment, it may conclude that no breach occurred and that no notice is required.
+
+</MultipleChoice>
+
 ---
 
 ## GDPR {/* #gdpr */}
@@ -236,6 +372,31 @@ Sun Bear Analytics is established in Dublin, and it runs its whole business from
   > The GDPR does not turn on citizenship. For an EU establishment, it covers all the personal data processed in the context of its activities.
 
 The GDPR's reach has two branches. An organization established in the EU is covered for processing in the context of that establishment, wherever the processing happens and wherever the people are. An organization outside the EU is covered only when it offers goods or services to people in the EU or monitors their behavior there. Sun Bear falls under the first branch, so the U.S. location of its servers and of the data subjects does not matter.
+
+</MultipleChoice>
+
+#### Representatives of Organizations Outside the EU {/* #representatives-of-organizations-outside-the-eu */}
+
+When the GDPR reaches an organization with no establishment in the EU, because it offers goods or services to people in the EU or monitors their behavior there, Article 27 requires the controller or processor to **designate in writing a representative in the EU**. The representative must be established in one of the member states where the data subjects are. Supervisory authorities and data subjects can address it, in addition to or instead of the organization, on any issue related to the processing. Designating one does not shield the organization itself: legal action can still be brought against the controller or processor directly.
+
+Two kinds of organizations are exempt. The first is a public authority or body. The second is an organization whose processing is **occasional**, does not include large-scale processing of special categories of data or of data about criminal convictions and offenses, and is unlikely to result in a risk to people's rights and freedoms. All three conditions must hold. An organization established in the EU never needs a representative, because it can already be reached there.
+
+For example, Cub Entertainment, the U.S. streaming service that sells subscriptions priced in euros to people in Spain, processes its subscribers' data continuously, not occasionally. It must designate a representative in writing, established in Spain, the member state where its subscribers are. If it later began selling to people in Portugal as well, one representative established in either country would meet the rule.
+
+<MultipleChoice>
+
+Kingfisher Industries, a manufacturer established only in the United States, has sold products through its website to customers in France and Germany every day for three years, with prices in euros and delivery to EU addresses. It does not process special categories of data, and it has not designated anyone in the EU to act for it. Under the GDPR, which of the following is correct?
+
+- Kingfisher needs no EU representative, because it has no EU establishment
+  > This reverses the rule. A representative is required precisely because an organization covered by the GDPR has no establishment in the EU.
+- Kingfisher is exempt, because it processes no special categories of data
+  > The exemption requires all three conditions: occasional processing, no large-scale processing of special categories or criminal data, and little risk. Daily sales over three years are not occasional.
+- [o] Kingfisher must designate a representative established in France or Germany
+  > Kingfisher is covered because it offers goods to people in the EU, its processing is not occasional, and the representative must be established in a member state where those customers are.
+- Kingfisher must designate a representative, which may be established anywhere in the EU
+  > A representative is required, but it must be established in one of the member states where the data subjects are, here France or Germany.
+
+Article 27 requires a controller or processor that is subject to the GDPR but not established in the EU to designate a representative in the EU in writing. The exemption for occasional, low-risk processing that involves no large-scale processing of special categories or criminal data does not apply to daily sales over three years. The representative must be established in a member state where the data subjects are, so Kingfisher must choose France or Germany. Designating one does not shield Kingfisher from legal action against it directly.
 
 </MultipleChoice>
 
@@ -344,6 +505,77 @@ A bank established in Dublin uses software that scores each online loan applicat
   > This right protects people from decisions made only by automated processing that significantly affect them, such as a loan refusal. Where such decisions are allowed, the person can ask for human intervention.
 
 Among the GDPR's data subject rights is the right not to be subject to a decision based solely on automated processing that produces legal effects or similarly significant effects, such as refusing credit. Where an automated decision is allowed, for example because it is necessary for a contract, the controller must still let the person obtain human intervention, express her view, and contest the decision. The other rights deal with the data itself: correcting it, restricting its processing, or moving it.
+
+</MultipleChoice>
+
+#### When a Processor Hires Another Processor {/* #when-a-processor-hires-another-processor */}
+
+Article 28 governs the relationship between a controller and its processors. The contract it requires binds the processor to act only on the controller's documented instructions, keep the data confidential and secure, help the controller respond to data subjects, and delete or return the data when the service ends. Two further rules apply when processing passes down a chain or strays from the controller's instructions.
+
+First, a processor **may not engage another processor** without the controller's prior written authorization, which may be specific (naming the other processor) or general. Under a general authorization, the processor must tell the controller of any intended addition or replacement of another processor, giving the controller the chance to object. The processor must bind the other processor by contract to the same data protection obligations, and if the other processor fails to meet them, the initial processor remains **fully liable** to the controller.
+
+Second, a processor that starts deciding the **purposes and means** of processing for itself, such as by using a client's customer data to build products of its own, is treated as a controller for that processing.
+
+HIPAA builds a similar chain by a different route: a business associate's subcontractor is itself a business associate, and the business associate signs the agreement with it, but HIPAA does not require the covered entity to approve the subcontractor in advance.
+
+For example, Ursa Cloud hosts customer data for Sun Bear Analytics under a contract that gives Ursa general written authorization to use other processors. Before moving Sun Bear's backups to Den Backup Services, Ursa must tell Sun Bear, which may object, and must bind Den to the same obligations by contract.
+
+<MultipleChoice>
+
+Ursa Cloud hosts customer records for Sun Bear Analytics, a Dublin company, under a contract that meets Article 28 of the GDPR. Without Sun Bear's knowledge, Ursa begins analyzing the records to build a market research product that it sells to its other clients. Under the GDPR, how is Ursa treated for the market research processing?
+
+- [o] As a controller, because it decides the purposes and means
+  > A processor that determines the purposes and means of processing is treated as a controller for that processing, with a controller's obligations.
+- As a processor, because its contract with Sun Bear meets Article 28
+  > The contract covers processing on Sun Bear's instructions. Processing that Ursa decides on for its own purposes falls outside it, and Ursa cannot claim to be a processor for it.
+- As a processor, because Sun Bear remains liable for the data
+  > Sun Bear is the controller only for the processing whose purposes and means it determines. Ursa, not Sun Bear, decided on the market research.
+- As a sub-processor that needs Sun Bear's written authorization
+  > Written authorization governs a processor's use of another processor for the controller's purposes. In the market research, Ursa is not acting for Sun Bear at all.
+
+A processor processes personal data only on the controller's documented instructions. Article 28 provides that a processor that infringes the GDPR by determining the purposes and means of processing is considered a controller for that processing. Ursa decided on its own to use Sun Bear's customer records for a product it sells, so for that processing it is a controller, responsible for meeting the principles, having a lawful basis, and answering to data subjects. It has also broken its contract with Sun Bear.
+
+</MultipleChoice>
+
+#### Responding to Data Subject Requests {/* #responding-to-data-subject-requests */}
+
+The data subject rights in the table above are exercised by request, and Article 12 sets the rules for answering. The controller must act on a request **without undue delay and in any event within one month** of receiving it. Where necessary, taking into account the complexity and number of requests, it may extend that period by **two further months**, but it must tell the data subject of the extension, with the reasons for the delay, within the first month. If it decides not to act, it must say so within one month, giving its reasons and noting that the person may complain to a supervisory authority or go to court. Responses are **free of charge**. Only when a request is manifestly unfounded or excessive, for example because it is repetitive, may the controller charge a reasonable fee or refuse to act, and the controller must be able to show that the request was.
+
+The rights themselves have limits, and the **right to erasure** shows them most clearly. A person can require erasure when, for example, the data is no longer needed for its purpose, consent has been withdrawn, or the data was processed unlawfully. But the right does not apply to the extent that processing remains necessary for, among other things, complying with a legal obligation, public health, or establishing, exercising, or defending legal claims.
+
+For example, on March 3, a former customer asks Sun Bear Analytics to erase all of his data. Sun Bear must answer by April 3, or by June 3 if the request is complex and it explains the extension by April 3. It erases his marketing profile but keeps the invoices that Irish tax law requires it to retain, and it tells him why.
+
+<MultipleChoice>
+
+On October 5, Year 1, Sun Bear Analytics, based in Dublin, receives a customer's first request for a copy of all the personal data it holds about her. Answering requires searching six separate systems, so on October 20, Year 1, Sun Bear tells her that it needs more time and explains why. Sun Bear's processor, Ursa Cloud, hosts two of the systems. Under the GDPR, what is the latest date by which Sun Bear may respond to the request?
+
+- October 8, Year 1
+  > Seventy-two hours is the GDPR's deadline for notifying the supervisory authority of a breach, not for answering a data subject's request.
+- November 5, Year 1
+  > One month is the normal deadline, but Sun Bear validly extended it: the request is complex, and Sun Bear told her of the extension and its reasons within the first month.
+- December 5, Year 1
+  > This adds only one month to the deadline. Article 12 allows an extension of two further months.
+- [o] January 5, Year 2
+  > This is one month from receipt plus the two-month extension that Sun Bear announced, with its reasons, within the first month.
+
+Article 12 gives a controller one month from receipt to act on a data subject's request, extendable by two further months where necessary because of the complexity or number of requests, provided the controller tells the data subject of the extension and the reasons within the first month. Sun Bear received the request on October 5, Year 1, and told her of the extension on October 20, within the first month, so its deadline moves from November 5, Year 1, to January 5, Year 2. That Ursa hosts some of the systems does not change the deadline; as a processor, Ursa must help Sun Bear respond.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+A former customer of Sun Bear Analytics, based in Dublin, asks Sun Bear to erase all the personal data it holds about him. His account closed last year, and Sun Bear no longer needs his data for the service he bought. But he has sued Sun Bear over a billing dispute, and Sun Bear's lawyers need his account records to defend the suit. This is his first request of any kind. Under the GDPR, which of the following is correct?
+
+- Sun Bear must erase all of his data within one month of the request
+  > The right to erasure does not apply to the extent processing is needed to establish, exercise, or defend legal claims, so Sun Bear need not erase the records its defense requires.
+- [o] Sun Bear may keep the records it needs to defend the lawsuit
+  > The right to erasure does not reach data needed to defend legal claims. Sun Bear keeps those records, erases the rest, and explains its reasons to him.
+- Sun Bear may refuse because the request is manifestly unfounded
+  > A first request with a valid ground, data no longer needed for its purpose, is neither manifestly unfounded nor excessive.
+- Sun Bear may refuse because erasure rights end when an account closes
+  > Closing the account is what ended Sun Bear's need for most of the data, which supports erasure rather than defeating it.
+
+A data subject can require erasure when, among other grounds, the data is no longer needed for the purpose it was collected for, as is true of most of this customer's data. But the right does not apply to the extent processing is necessary to establish, exercise, or defend legal claims. Sun Bear should erase what it no longer needs, keep the account records its lawyers need for the lawsuit, and tell him within one month which data it is keeping and why. A first request with a valid ground is neither manifestly unfounded nor excessive.
 
 </MultipleChoice>
 
@@ -470,6 +702,79 @@ PCI DSS sets the security requirements; it does not say how a particular entity 
 
 </MultipleChoice>
 
+#### Defined and Customized Approaches {/* #defined-and-customized-approaches */}
+
+PCI DSS v4.0.1 offers two ways to meet a requirement. Under the **defined approach**, the traditional one, the entity puts in place the controls the requirement states, and the assessor follows the testing procedures the standard gives for it. Under the **customized approach**, the entity meets the requirement's stated **customized approach objective** with controls it designs itself, which need not follow the requirement's wording. This approach is meant for entities with mature, robust risk management. For each requirement it meets this way, the entity documents its controls and performs a **targeted risk analysis**, and the assessor develops testing procedures to fit the controls. An entity may use the defined approach for some requirements and the customized approach for others.
+
+A **compensating control** belongs to the defined approach. It is for an entity that cannot meet a requirement as stated because of a legitimate, documented technical or business constraint, but has reduced the risk with other controls. A compensating control must meet the intent and rigor of the original requirement, provide a similar level of defense, go above and beyond the other PCI DSS requirements (a control another requirement already demands does not count), and be commensurate with the added risk of not meeting the requirement. The entity documents it on a compensating controls worksheet. Compensating controls are not an option under the customized approach, which already lets the entity design its own controls.
+
+For example, Kodiak Outfitters runs an old point-of-sale server whose vendor no longer releases security patches, so Kodiak cannot patch it as Requirement 6 calls for. Until it replaces the server, Kodiak documents the constraint and, as a compensating control, isolates the server on a network segment of its own that only the payment terminals can reach.
+
+<MultipleChoice>
+
+Panda Industries, an online retailer, validates its PCI DSS compliance each year with a Report on Compliance prepared by a Qualified Security Assessor, and it has a mature risk management program. Panda could meet one PCI DSS v4.0.1 requirement exactly as written, but its security team has designed a different control that it believes meets the requirement's objective better on Panda's systems. The control does not follow the requirement's wording. How may Panda use its own control to meet the requirement?
+
+- [o] Under the customized approach, backed by a targeted risk analysis
+  > The customized approach lets an entity meet a requirement's stated objective with controls it designs. Panda documents the control and performs a targeted risk analysis, and the assessor develops tests to fit it.
+- Under the defined approach, documented as a compensating control
+  > A compensating control needs a legitimate, documented technical or business constraint that prevents meeting the requirement as stated. Panda could meet it as written; it simply prefers its own control.
+- Under the defined approach, tested with the standard's procedures
+  > The defined approach means putting in place the controls the requirement states. A control that departs from the requirement's wording does not fit the standard's testing procedures.
+- Only after the PCI Security Standards Council approves the control
+  > The Council publishes the standard; it does not approve individual entities' controls. Panda's assessor evaluates the customized control.
+
+PCI DSS v4.0.1 offers two approaches. The defined approach puts each requirement in place as written and tests it with the standard's procedures; compensating controls are part of it, but only for an entity with a legitimate, documented constraint. The customized approach, meant for entities with mature risk management, lets an entity meet a requirement's customized approach objective with controls it designs, supported by documentation and a targeted risk analysis, and tested with procedures the assessor develops. Panda has no constraint, wants to use its own design, and has the risk management the approach expects, so the customized approach fits.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Outfitters runs an old point-of-sale server whose vendor no longer releases security patches, so Kodiak cannot keep it patched as PCI DSS Requirement 6 calls for. Kodiak has documented the constraint and plans to replace the server next year. Until then, it intends to meet the requirement under the defined approach with a compensating control. Under PCI DSS v4.0.1, which of the following must be true of the compensating control?
+
+- It may be a control that another PCI DSS requirement already calls for
+  > A compensating control must go above and beyond the other PCI DSS requirements. A control Kodiak must have anyway, such as the network security controls of Requirement 1, does nothing to make up for the missing patches.
+- It must be approved in advance by the PCI Security Standards Council
+  > The Council does not approve individual entities' controls. Kodiak documents the compensating control on a worksheet, and its assessor evaluates it.
+- It must provide more protection than the original requirement would
+  > The control must provide a similar level of defense, not a greater one. Going "above and beyond" means going beyond the other PCI DSS requirements, not beyond the requirement it replaces.
+- [o] It must meet the intent and rigor of the original requirement
+  > This is one of the four criteria for a compensating control, along with a similar level of defense, going above and beyond the other requirements, and being commensurate with the added risk.
+
+A compensating control is an option under the defined approach for an entity that cannot meet a requirement as stated because of a legitimate, documented technical or business constraint, as Kodiak cannot patch a system its vendor no longer supports. The control must meet the intent and rigor of the original requirement, provide a similar level of defense, go above and beyond the other PCI DSS requirements, and be commensurate with the added risk. Kodiak documents it on a compensating controls worksheet, and its assessor evaluates it. Isolating the server on a network segment of its own, which PCI DSS does not otherwise require, is the kind of control that can qualify.
+
+</MultipleChoice>
+
+#### Managing Third-Party Service Providers {/* #managing-third-party-service-providers */}
+
+Many merchants hand card processing, hosting, or their payment pages to **third-party service providers (TPSPs)**. Outsourcing the work does not outsource the responsibility: PCI DSS states that using a compliant service provider does not make an entity compliant and does not remove its responsibility for its own compliance. Requirement 12.8 sets out how the entity manages every TPSP with which it shares account data or that could affect the security of that data. The entity must:
+
+1. Keep a list of those TPSPs, with a description of the services each provides.
+2. Keep written agreements in which each TPSP acknowledges that it is responsible for the security of the account data it possesses or stores, processes, or transmits for the entity, or to the extent it could affect the security of the entity's cardholder data environment.
+3. Follow an established process, including due diligence, before engaging a TPSP.
+4. Monitor each TPSP's PCI DSS compliance status at least once every 12 months.
+5. Record which requirements each TPSP manages, which the entity manages, and which they share.
+
+Requirement 12.9 gives service providers the matching duties: acknowledging that responsibility to their customers in writing, and providing information about their compliance status and responsibilities when customers ask. A service provider can show its compliance by undergoing its own annual assessment and giving customers the evidence, such as its **Attestation of Compliance**, or by having its services reviewed in each customer's assessment.
+
+For example, when Kodiak Outfitters moves its checkout page to Ursa Cloud, it adds Ursa to its list, signs an agreement in which Ursa acknowledges its responsibility, and checks Ursa's Attestation of Compliance each year.
+
+<MultipleChoice>
+
+Kodiak Outfitters moves its online checkout page to Ursa Cloud, a service provider that gives Kodiak a current Attestation of Compliance showing that Ursa's hosting service meets PCI DSS. Ursa also hosts Kodiak's blog, which handles no card data. Kodiak's CFO says that because Ursa is compliant, PCI DSS no longer concerns Kodiak's online sales. Under PCI DSS v4.0.1, which of the following must Kodiak do?
+
+- Nothing more, because Ursa's compliance makes Kodiak's online sales compliant
+  > Using a compliant service provider does not make Kodiak compliant or remove its responsibility for its own compliance, which includes managing Ursa under Requirement 12.8.
+- [o] Monitor Ursa's PCI DSS compliance status at least once every 12 months
+  > Requirement 12.8 calls for a program to monitor each service provider's compliance status at least once every 12 months. Ursa's current Attestation of Compliance is the usual evidence.
+- Inspect Ursa's data centers on site at least once every 12 months
+  > Kodiak must monitor Ursa's compliance status each year, not audit its facilities itself. Ursa shows its compliance through its own annual assessment and Attestation of Compliance.
+- Get the PCI Security Standards Council's approval before engaging Ursa
+  > The Council does not approve service providers for merchants. Before engaging Ursa, Kodiak itself must follow an established process that includes due diligence.
+
+Outsourcing card processing does not outsource responsibility. Under Requirement 12.8, Kodiak must list Ursa among its service providers, with a description of its services; keep a written agreement in which Ursa acknowledges its responsibility for the security of the account data it handles; perform due diligence before engaging it; monitor its PCI DSS compliance status at least once every 12 months; and record which requirements Ursa manages, which Kodiak manages, and which they share. The CFO is wrong: Ursa's compliance helps, but it does not make Kodiak compliant.
+
+</MultipleChoice>
+
 ---
 
 ## One Organization Under All Three {/* #one-organization-under-all-three */}
@@ -579,3 +884,211 @@ The five frameworks in the blueprint (the NIST CSF and Privacy Framework, NIST S
 7. (a) **HIPAA only**: the practice is a covered health care provider, but it has no EU patients and takes no cards. (b) **PCI DSS only**: it accepts cards, it is not a covered entity, and it neither offers goods or services to nor monitors people in the EU. (c) **The GDPR and PCI DSS**: it is established in the EU and accepts cards, and HIPAA does not reach a retailer. (d) **HIPAA**, as a **business associate**: it handles PHI on behalf of covered entities, so it must sign business associate agreements and is directly subject to parts of the HIPAA rules.
 
 :::
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+At Grizzly Health, a hospital that bills insurers electronically, a physician discusses a patient's diagnosis with her at her bedside in a semi-private room. The physician draws the curtain, speaks quietly, and shares no more than the discussion requires, but the patient in the next bed overhears the diagnosis. Under HIPAA, how should Grizzly Health treat what the roommate overheard?
+
+- [o] As a permitted incidental disclosure, since reasonable safeguards were used
+  > A disclosure incident to a permitted one, here the physician's talk with her own patient, is permitted when the covered entity used reasonable safeguards and limited the information to what was needed.
+- As a breach, which Grizzly Health must report to the patient within 60 days
+  > A breach is a use or disclosure that the Privacy Rule does not permit. An incidental disclosure despite reasonable safeguards is permitted, so there is nothing to report.
+- As a disclosure that required the patient's written authorization
+  > Authorization is needed only for uses and disclosures the rule does not otherwise permit. Talking with a patient about her own care is permitted, and so is what others overhear despite reasonable safeguards.
+- As a permitted disclosure, because she had a chance to agree or object
+  > She was given no such chance. The opportunity to agree or object covers disclosures such as a hospital directory listing or talking with family members involved in her care, not a roommate who overhears.
+
+The Privacy Rule permits uses and disclosures incident to an otherwise permitted use or disclosure, such as being overheard despite reasonable safeguards. The physician's conversation with the patient about her own diagnosis is permitted, and drawing the curtain, speaking quietly, and sharing only what the discussion needed are reasonable safeguards. What the roommate overheard is therefore a permitted incidental disclosure. Because it is permitted, it is not a breach, and no authorization or notice is needed.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Medical Group, a small physician practice that bills insurers electronically, keeps its patients' records in an electronic system. Its office manager asks which specific security products the HIPAA Security Rule requires a practice to buy, noting that Panda has 3,000 patients and a security budget of \$20,000 for the year. Which statement best describes the Security Rule's approach?
+
+- It requires every covered entity to buy the same specific products
+  > The Security Rule sets standards, not a product list. Each covered entity decides how to meet them.
+- It sets safeguards only for entities with 500 or more patients
+  > No size threshold limits the Security Rule; it applies to every covered entity and business associate that holds ePHI. The 500 figure comes from the Breach Notification Rule's notice requirements.
+- It leaves safeguards to Panda and does not require a risk analysis
+  > The choice of safeguards is Panda's, but it starts from a risk analysis, which the rule requires as part of the security management process.
+- [o] It lets Panda choose safeguards suited to its size and risks
+  > The rule is flexible and risk-based: each covered entity picks safeguards that fit its size and risks, starting from a risk analysis.
+
+The Security Rule requires administrative, physical, and technical safeguards that protect the confidentiality, integrity, and availability of ePHI, but it does not prescribe particular products. It is flexible and risk-based: each covered entity, large or small, chooses safeguards suited to its size and risks, starting from a risk analysis. Panda's patient count and budget bear on which safeguards are reasonable for it, not on whether the rule applies.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+A software error at Bear Co., a health insurer, prints 620 members' explanation of benefits forms with other members' mailing addresses, so each form goes to the wrong member. The recipients opened and read the letters, and Bear's risk assessment cannot show a low probability that the information was compromised. Of the 620 affected members, 540 live in Ohio and 80 live in Kentucky. Under the HIPAA Breach Notification Rule, whom must Bear notify?
+
+- No one, because the disclosures were unintentional
+  > The exception for unintentional access covers a workforce member acting in good faith within the scope of his or her authority, with nothing going further. Mailing PHI to other members is an impermissible disclosure outside Bear, presumed to be a breach.
+- The members and HHS only
+  > HHS is notified at the same time as the members because 500 or more people are affected, but this misses the media notice that more than 500 affected residents of one state require.
+- [o] The members, HHS, and prominent media outlets in Ohio
+  > More than 500 Ohio residents are affected, so media notice is required there, and 620 affected members in all call for notice to HHS at the same time as the members.
+- The members, HHS, and prominent media outlets in both states
+  > Media notice is required only in a state or jurisdiction where more than 500 residents are affected. Kentucky's 80 fall well short.
+
+An impermissible disclosure is presumed to be a breach unless a risk assessment shows a low probability of compromise, and Bear's cannot. No exception applies: the letters went to people outside Bear's workforce, and they were opened and read. Bear must notify all 620 members without unreasonable delay and within 60 days of discovery. Because 500 or more people are affected, it notifies HHS at the same time. Because more than 500 residents of Ohio are affected, it also notifies prominent media outlets serving Ohio. Kentucky, with 80, needs no media notice.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+A customer of Sun Bear Analytics, based in Dublin, moves and tells Sun Bear her new address. Three months later, Sun Bear's records still show her old address, and it keeps mailing her invoices there. Sun Bear collected the address only to send invoices, and it deletes customer records two years after an account closes. Under the GDPR, which principle has Sun Bear failed to meet, and which right lets her require it to fix the record, respectively?
+
+- [o] Accuracy; rectification
+  > Accuracy requires personal data to be kept accurate and up to date, and the right to rectification lets her require the correction without undue delay.
+- Accuracy; erasure
+  > Accuracy is the principle at stake, but erasure would delete her data. She wants it corrected, which is rectification.
+- Data minimization; rectification
+  > Sun Bear collected only the address it needs to send invoices. The problem is that the address is out of date, not that too much was collected.
+- Storage limitation; restriction of processing
+  > Sun Bear's two-year deletion rule meets storage limitation, which is not the problem here. Restriction pauses processing; it does not correct the record.
+
+The accuracy principle in Article 5(1) requires personal data to be accurate and kept up to date, with inaccurate data corrected or erased without delay. Sun Bear knew her address had changed and did not update it, so it failed that principle. The data subject's tool for fixing the record is the right to rectification. Data minimization and storage limitation concern how much data is collected and how long it is kept, and Sun Bear's practices on both are sound.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Sun Bear Analytics, based in Dublin, runs an online marketplace. It analyzes the device and payment details of each purchase to detect and block fraudulent transactions, and the checks stop about 200 fraudulent orders a month. No law requires it to run them, and it has not asked customers for consent. Sun Bear has concluded that its customers' interests and rights do not override its interest in preventing fraud. Under Article 6 of the GDPR, which lawful basis best supports this processing?
+
+- The data subject's consent
+  > Sun Bear has not asked for consent, and it does not need to when another basis fits.
+- Compliance with a legal obligation
+  > This basis needs a law that requires the processing. No law requires Sun Bear to run these checks.
+- A task carried out in the public interest
+  > This basis covers tasks carried out in the public interest or under official authority. Protecting its own marketplace from fraud is Sun Bear's own interest.
+- [o] The controller's legitimate interests
+  > Preventing fraud is a legitimate interest, and Sun Bear has weighed it against its customers' interests and rights and found that theirs do not override it.
+
+Article 6 lists six lawful bases: consent, performance of a contract, legal obligation, vital interests, public interest, and legitimate interests. The legitimate interests basis applies when processing is necessary for the legitimate interests of the controller or a third party, unless the data subject's interests or rights override them. Preventing fraud on its marketplace is Sun Bear's legitimate interest, and no law requires the checks, Sun Bear has not sought consent, and it is not performing a public task. The number of fraudulent orders stopped shows that the checks work, but it does not change the basis.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Sun Bear Analytics, based in Dublin, holds the following data about its 120 employees. Which is a special category of personal data under the GDPR?
+
+- Bank account numbers used to pay their monthly salaries
+  > Financial data is sensitive in everyday terms, but the GDPR does not list it as a special category. It is ordinary personal data.
+- [o] Fingerprint templates that identify staff at the door
+  > Biometric data processed to identify a person uniquely is a special category, which may be processed only under narrow conditions.
+- Home addresses and personal mobile phone numbers
+  > Contact details are personal data, but they are not a special category.
+- Annual salaries and the ratings from performance reviews
+  > Pay and performance data are personal data that an employer must protect, but they are not among the special categories.
+
+The GDPR gives special protection to certain sensitive data: health data, genetic data, biometric data used to identify a person, racial or ethnic origin, political opinions, religious or philosophical beliefs, trade union membership, and sex life or sexual orientation. Such data may be processed only under narrow conditions. Fingerprint templates used to identify employees are biometric data of that kind. Bank details, contact details, and pay and performance data are ordinary personal data: protected, but not a special category.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Sun Bear Analytics, based in Dublin, asks visitors to its website whether they want its marketing emails. A visitor agrees by ticking an empty box next to a short, clear description of the emails. To stop the emails later, a customer must mail a signed letter to Sun Bear's head office. Under the GDPR, which condition for valid consent does this practice fail?
+
+- It must be freely given, without a penalty for refusing
+  > Nothing here penalizes a visitor who leaves the box empty. Giving consent is free; withdrawing it is the problem.
+- It must be specific and informed about its purpose
+  > The box sits beside a short, clear description of the emails, so visitors know what they are agreeing to.
+- It must be an unambiguous indication of agreement
+  > Ticking an empty box is a clear act of agreement. A box that was ticked in advance would not be.
+- [o] It must be as easy to withdraw as to give
+  > Consent is given with one click but can be withdrawn only by a signed letter, so withdrawing it is far harder than giving it.
+
+Under the GDPR, consent must be freely given, specific, informed, and unambiguous, and it must be as easy to withdraw as to give. Sun Bear's sign-up meets the first conditions: the box starts empty, and the description is clear. But a visitor consents with one click and can withdraw only by mailing a signed letter, so the consent fails the withdrawal condition. Sun Bear should offer an equally easy way out, such as an unsubscribe link in each email.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On Tuesday at 2:00 p.m., Grizzly Health, a U.S. hospital system that markets telehealth consultations to patients in Ireland, confirms that an attacker read the unencrypted telehealth records of 60 Irish patients, including their diagnoses. The exposure puts the patients at high risk. Grizzly Health has no establishment in the EU, and Ireland's supervisory authority is the Data Protection Commission. Under the GDPR, which notices must Grizzly Health give?
+
+- The patients within 60 days of discovery, and the Commission at the same time
+  > This is HIPAA's pattern for a large breach, with notice to HHS at the same time as the individuals. The GDPR sets its own deadlines.
+- The Commission within 72 hours, and no notice to the patients
+  > The Commission must be told within 72 hours, but a breach that puts the patients at high risk also requires telling them.
+- [o] The Commission within 72 hours, and the patients without undue delay
+  > The controller notifies the supervisory authority within 72 hours of becoming aware of the breach and, because the risk is high, the patients without undue delay.
+- The Commission within 72 hours, and the patients within 60 days
+  > Sixty days is HIPAA's outer limit for notifying individuals. The GDPR requires telling data subjects at high risk without undue delay.
+
+The GDPR reaches Grizzly Health because it offers its telehealth service to people in the EU, and for the Irish patients' data it is the controller. A controller must notify the supervisory authority within 72 hours of becoming aware of a personal data breach, unless the breach is unlikely to result in a risk to individuals: here, by 2:00 p.m. on Friday. When the breach is likely to result in a high risk, as exposed diagnoses are, it must also tell the affected individuals without undue delay. HIPAA's 60-day notices apply to Grizzly Health separately and do not replace either GDPR notice.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Cub Payments runs a payment gateway. It receives card numbers from online merchants' checkout pages and passes them to the merchants' acquiring banks for authorization, but it never stores them. Cub sells nothing to cardholders itself. Is Cub subject to PCI DSS?
+
+- [o] Yes, because it transmits account data for merchants
+  > PCI DSS applies to every entity that stores, processes, or transmits account data. Passing card numbers to acquirers is transmitting them, so Cub must comply as a service provider.
+- No, because it never stores account data
+  > Storage is only one of three activities that bring an entity within PCI DSS. Processing or transmitting account data is enough.
+- No, because it does not accept cards for its own sales
+  > PCI DSS reaches service providers that handle account data for others, not only merchants that accept cards.
+- No, because its merchants are responsible for the card data
+  > Merchants remain responsible for their own compliance, but a service provider that handles their account data must meet PCI DSS too.
+
+PCI DSS applies to every entity that stores, processes, or transmits account data, including merchants, processors, acquirers, issuers, and service providers, and to any system that could affect the security of that data. A gateway that passes card numbers from checkout pages to acquirers transmits account data, so Cub is in scope as a service provider even though it stores nothing and sells nothing to cardholders. Its merchants, in turn, must manage Cub as a third-party service provider.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Outfitters gives every employee in its warehouse a user account on the server that stores customers' encrypted card numbers. Each account has its own user ID and requires multi-factor authentication, but no warehouse job requires access to the server. Which PCI DSS requirement does this practice fail?
+
+- Requirement 3, protect stored account data
+  > The card numbers are encrypted. The problem is who can reach the server, not how the stored data is protected.
+- [o] Requirement 7, restrict access by business need to know
+  > Requirement 7 limits access to system components and cardholder data to people whose jobs need it. The warehouse staff have no such need.
+- Requirement 8, identify users and authenticate access
+  > Each user has a unique ID and multi-factor authentication, so identification and authentication are in place. Requirement 8 confirms who a user is; it does not decide what the user may reach.
+- Requirement 9, restrict physical access to cardholder data
+  > The accounts give logical access to a server. Requirement 9 covers physical access, such as entry to the room where the server sits.
+
+PCI DSS separates two access questions. Requirement 8 asks who a user is, through unique IDs and strong authentication, which Kodiak has. Requirement 7 asks what a user may reach: access to system components and cardholder data is restricted to those whose jobs need it. Giving warehouse staff accounts on the server that stores card numbers fails Requirement 7, however strong their authentication.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Health, a U.S. hospital that bills insurers electronically, uses Ursa Cloud to host its patient portal, which holds patients' records, and the payment page where patients pay copays by credit card. Ursa gives Grizzly Health a current Attestation of Compliance. Under HIPAA and PCI DSS, respectively, what agreement must Grizzly Health have with Ursa?
+
+- A business associate agreement; none, since Ursa is compliant
+  > A business associate agreement is right for HIPAA, but Ursa's compliance does not remove the need for a written agreement under Requirement 12.8.
+- [o] A business associate agreement; a Requirement 12.8 agreement
+  > Ursa maintains PHI for a covered entity, so it is a business associate. It hosts the payment page, so it is a service provider that must acknowledge its responsibility in a written agreement under Requirement 12.8.
+- A data use agreement; a Requirement 12.8 agreement
+  > A data use agreement governs the disclosure of a limited data set. A vendor that maintains PHI for a covered entity needs a business associate agreement.
+- An Article 28 contract; a business associate agreement
+  > An Article 28 contract is the GDPR's processor agreement, and a business associate agreement is HIPAA's. Neither is the agreement PCI DSS calls for.
+
+One vendor needs a different agreement under each source. Under HIPAA, Ursa maintains PHI on Grizzly Health's behalf, so it is a business associate, and Grizzly Health must have a business associate agreement with it. Under PCI DSS, Ursa is a third-party service provider that hosts the payment page, so Requirement 12.8 calls for a written agreement in which Ursa acknowledges its responsibility for the security of the account data. Ursa's Attestation of Compliance is evidence Grizzly Health uses to monitor Ursa's compliance each year, not a substitute for the agreement.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Outfitters discovers that an attacker planted a script on its online payment page that copied customers' card numbers as they typed them. About 3,000 customers, all in the United States, were affected. Kodiak is not a HIPAA covered entity and offers nothing to people in the EU. Under PCI DSS v4.0.1, what notice does Kodiak's response to the incident call for?
+
+- Give no notice, because PCI DSS is enforced only by contract
+  > PCI DSS is enforced by contract, but the contract binds Kodiak to it, and Requirement 12.10.1 calls for an incident response plan that includes notifying the acquirer and the card brands.
+- Notify each affected cardholder within 60 days of discovery
+  > Sixty days is HIPAA's deadline for notifying individuals. PCI DSS sets no deadline for telling cardholders.
+- [o] Notify its acquirer and the card brands under its plan
+  > Requirement 12.10.1 calls for an incident response plan that includes notifying the payment brands and the acquirer, so Kodiak activates its plan and reports to them.
+- Notify the PCI Security Standards Council within 72 hours
+  > Seventy-two hours is the GDPR's deadline for notifying a supervisory authority. The Council publishes the standard; incident reports go to the acquirer and the card brands.
+
+PCI DSS has no breach notice rule with a deadline for telling cardholders. Requirement 12.10.1 instead requires an incident response plan, ready to be activated, that includes notifying the payment brands and the acquirer. Kodiak activates its plan and reports to its acquiring bank and the card brands. Other laws may require notice to the customers, but PCI DSS itself does not. The planted script also points to a gap under Requirement 6, which includes managing the scripts that run on payment pages.
+
+</MultipleChoice>
