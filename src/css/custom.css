@@ -450,6 +450,13 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
   font-size: calc(var(--ifm-h6-font-size) * var(--cpab-text-scale));
 }
 
+/* Announcement bar: no rule under it. The lemon fill already sets it apart
+   from the navbar. Its close button is swizzled in
+   src/theme/AnnouncementBar/CloseButton. */
+.theme-announcement-bar {
+  border-bottom: none;
+}
+
 /* Navbar logo: the running bear in the body text color (a separate file for
    dark mode, since an <img> cannot take a CSS color), a little smaller than
    Infima's 2rem. The navbar has no title beside it, so it drops Infima's
