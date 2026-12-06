@@ -16,6 +16,23 @@ An **unmodified opinion** says that the financial statements **present fairly, i
 
 Notice what the phrase does not say. It does not say the statements are correct, accurate, or free of error. It says they are fairly presented in all **material** respects, based on **reasonable** assurance, which is a high level of assurance but not a guarantee.
 
+<MultipleChoice>
+
+Kodiak Partners, a nonissuer, receives an unmodified opinion on its Year 1 financial statements. Kodiak's banker reads the opinion as a statement that the auditor checked every transaction and found the statements free of errors. What level of assurance does the opinion actually provide?
+
+- Absolute assurance that there is no misstatement
+  > An audit does not provide a guarantee. Reasonable assurance is a high level of assurance, but not absolute.
+- [o] Reasonable assurance that there is no material misstatement
+  > The opinion says the statements present fairly in all material respects, based on reasonable assurance: a high level of assurance, but not a guarantee, about misstatements that are material.
+- Reasonable assurance that there is no misstatement of any size
+  > The opinion speaks only to material respects. Statements that receive an unmodified opinion can still contain immaterial errors.
+- Limited assurance that no material changes are needed
+  > Limited assurance that no material modifications are needed is what a review provides. An audit provides reasonable assurance.
+
+An unmodified opinion says that the financial statements present fairly, in all material respects, the entity's financial position, results of operations, and cash flows in accordance with the applicable framework. It does not say they are correct, accurate, or free of error. It rests on reasonable assurance, a high level of assurance but not a guarantee, and it covers only misstatements that are material. The banker reads more into the report than it says.
+
+</MultipleChoice>
+
 ---
 
 ## The Nonissuer Report {/* #the-nonissuer-report */}
@@ -29,6 +46,23 @@ Under AU-C 700, the auditor's report for a nonissuer has a title that includes t
 5. **Auditor's Responsibilities for the Audit of the Financial Statements.** The auditor's objectives are to obtain reasonable assurance about whether the statements are free from material misstatement, whether due to fraud or error, and to issue a report that includes an opinion. The section explains that reasonable assurance is not absolute, that the risk of not detecting fraud is higher than for error, and that the auditor exercises professional judgment and skepticism, assesses risks, considers internal control without expressing an opinion on it, evaluates accounting policies, estimates, and overall presentation, concludes on going concern, and communicates with those charged with governance.
 6. **Sections that follow the auditor's responsibilities when they apply**: other-matter sections on **supplementary information** and **required supplementary information** (see [Supplementary Information](./supplementary-information.md)), the **Other Information** section when the entity issues an annual report containing the financial statements (see [Other Information in Audited Documents](./other-information-in-audited-documents.md)), and any **other reporting responsibilities** required by law or regulation.
 7. **The firm's signature, the city and state where the auditor practices, and the date.**
+
+<MultipleChoice>
+
+Bear Co., a nonissuer, receives an unmodified opinion under AU-C 700. In which section of the auditor's report does the auditor state that it considers internal control relevant to the audit in order to design appropriate procedures, but not to express an opinion on the effectiveness of Bear's internal control?
+
+- Opinion
+  > The Opinion section identifies the entity, the statements, and the periods, and states the opinion under the named framework. It does not describe the audit work.
+- Basis for Opinion
+  > This section states that the audit followed GAAS, that the auditor is independent, and that the evidence is sufficient and appropriate. It refers to the auditor's responsibilities section for the description of the audit.
+- Responsibilities of Management
+  > This section describes management's responsibility for designing, implementing, and maintaining internal control relevant to the statements. The auditor's own consideration of internal control is described elsewhere.
+- [o] Auditor's Responsibilities
+  > The Auditor's Responsibilities for the Audit of the Financial Statements section explains that the auditor considers internal control relevant to the audit without expressing an opinion on its effectiveness, along with the other parts of the audit.
+
+The Auditor's Responsibilities for the Audit of the Financial Statements section sets out the auditor's objectives and explains that reasonable assurance is not absolute, that the risk of not detecting fraud is higher than for error, and that the auditor exercises professional judgment and skepticism, assesses risks, considers internal control without expressing an opinion on it, evaluates accounting policies, estimates, and overall presentation, concludes on going concern, and communicates with those charged with governance. Management's responsibility for internal control appears in its own section.
+
+</MultipleChoice>
 
 ---
 
@@ -103,6 +137,23 @@ Under AU-C 700, the report is dated no earlier than the date on which the audito
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP dates its report on Bear Co.'s December 31, Year 1, financial statements March 6, Year 2. On March 12, Year 2, before the report is released, a fire destroys Bear's main warehouse. Management adds Note 15 to disclose the fire, and the auditor obtains sufficient appropriate evidence about the note the same day. The auditor does not extend its other subsequent events procedures, and the report is released on March 20, Year 2. How should the report be dated?
+
+- March 6, Year 2, with no separate date for Note 15
+  > The original date alone would mean the auditor's responsibility for subsequent events ended on March 6, yet Note 15 describes a March 12 event. The note needs its own date.
+- [o] March 6, Year 2, except for Note 15, dated March 12, Year 2
+  > Dual dating keeps the original date for everything except the note on the new event, so the auditor's responsibility after March 6 is limited to that note.
+- March 12, Year 2, for the whole report, including all of the notes
+  > Dating the whole report March 12 would extend the auditor's responsibility for all subsequent events to that date, which requires extending the subsequent events procedures. The auditor did not.
+- March 20, Year 2, the date the report is released to the board
+  > The release date is not a report date. The report is dated when the auditor obtained sufficient appropriate evidence for the opinion.
+
+The report date marks the end of the auditor's responsibility for searching out subsequent events. When an event that requires disclosure comes to light after the report date but before the report is released, the auditor may dual date the report: the original date for everything except the note describing the new event, which carries its own later date. Dating the whole report later is also possible, but only if the auditor extends its subsequent events procedures to the new date.
+
+</MultipleChoice>
+
 ---
 
 ## Critical Audit Matters (Issuers) {/* #critical-audit-matters-issuers */}
@@ -139,6 +190,23 @@ Polar Inc. is an issuer and not an emerging growth company. During the audit, th
   > Communication with the audit committee is only the starting point. Independence does not relate to any account or disclosure in the financial statements, so it is not a CAM.
 
 A critical audit matter is a matter arising from the audit that was communicated or required to be communicated to the audit committee and that both (1) relates to accounts or disclosures that are material to the financial statements and (2) involved especially challenging, subjective, or complex auditor judgment. Many matters reach the audit committee; only those that meet both tests are CAMs. Goodwill impairment testing is a common CAM because it rests on forecasts and discount rates. For each CAM, the report identifies it, describes the principal considerations, describes how the auditor addressed it, and refers to the relevant accounts or disclosures.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Each of the following audits is performed under PCAOB standards. In which audit must the auditor's report communicate critical audit matters, or state that there are none?
+
+- An emerging growth company, with an unqualified opinion
+  > Audits of emerging growth companies are exempt from the CAM requirements, although the auditor may include CAMs voluntarily.
+- A registered broker-dealer, with an unqualified opinion
+  > Audits of brokers and dealers are exempt from the CAM requirements.
+- [o] A large accelerated filer, with a qualified opinion
+  > A large accelerated filer is not exempt, and a qualified report still includes the CAM section. The matter that causes the qualification is explained in the basis for the qualified opinion.
+- A large accelerated filer, with an adverse opinion
+  > Under AS 3105, the CAM requirements do not apply when the auditor expresses an adverse opinion or disclaims an opinion.
+
+CAMs are required in issuer audit reports except for audits of emerging growth companies, brokers and dealers, investment companies other than business development companies, and certain employee benefit plans. A large accelerated filer cannot be an emerging growth company, so its audit is covered. The type of opinion matters too: a qualified report still includes the CAM section, but the CAM requirements do not apply to an adverse opinion or a disclaimer. Communicating a CAM never substitutes for a modified opinion.
 
 </MultipleChoice>
 
@@ -183,11 +251,45 @@ When the auditor cannot issue a clean opinion, the type of modification depends 
 
 An effect is **pervasive** if it is not confined to specific elements, accounts, or items; if it is confined but represents a substantial portion of the financial statements; or, for a disclosure, if it is fundamental to users' understanding of the statements.
 
+<MultipleChoice>
+
+Bear Co., a nonissuer, is a holding company with significant influence over an investee that makes up 70% of Bear's total assets. Bear carries the investment at cost instead of using the equity method, and it refuses to correct the error. The misstatement is material and affects only the investment account and the related line of the income statement. How should the auditor assess the effect of the misstatement?
+
+- Not pervasive, because it is confined to specific accounts
+  > Being confined to specific accounts does not end the test. A confined effect is still pervasive when those accounts represent a substantial portion of the statements, and this investment is 70% of total assets.
+- [o] Pervasive, because it affects a substantial portion of the statements
+  > An effect confined to specific accounts is pervasive if those accounts represent a substantial portion of the financial statements, as an investment equal to 70% of total assets does.
+- Not pervasive, because the auditor has sufficient appropriate evidence
+  > Having the evidence tells the auditor that the problem is a misstatement rather than a scope limitation. It says nothing about how far the effect reaches.
+- Pervasive, because every misstatement of net income is pervasive
+  > Pervasiveness depends on how far the effect reaches, not on which line it touches. A misstatement of net income confined to one minor item can be material but not pervasive.
+
+An effect is pervasive if it is not confined to specific elements, accounts, or items; if it is confined but represents a substantial portion of the financial statements; or, for a disclosure, if it is fundamental to users' understanding of the statements. Bear's misstatement is confined to two lines, but the investment makes up 70% of total assets, so the effect is pervasive. Because the problem is a misstatement and the effect is material and pervasive, the auditor would express an adverse opinion.
+
+</MultipleChoice>
+
 ### When the Statements Are Misstated {/* #when-the-statements-are-misstated */}
 
 A **qualified opinion** says the statements are fairly presented **except for** the effects of the matter described. Kodiak Partners, for example, charges all lease payments to expense instead of recognizing right-of-use assets and lease liabilities under ASC 842. The effect is material, but it is confined to identifiable accounts, so the auditor issues a qualified opinion.
 
 An **adverse opinion** says the statements are **not** fairly presented. It is reserved for misstatements so material and widespread that the statements as a whole are misleading. If Cub Entertainment fails to consolidate a material subsidiary, omits significant liabilities, and overstates revenue across its segments, an adverse opinion is appropriate.
+
+<MultipleChoice>
+
+Polar Inc., a nonissuer, refuses to correct three misstatements that its auditor has found: it has not consolidated a material subsidiary that it controls, it has left significant liabilities unrecorded, and it has overstated revenue in every segment. Together the misstatements affect most of the major captions in the financial statements. The auditor obtained sufficient appropriate evidence for its conclusions. What type of opinion should the auditor express?
+
+- An unmodified opinion with an emphasis-of-matter paragraph
+  > An emphasis-of-matter paragraph points readers to a matter that is properly presented. It cannot cure misstatements that management refuses to correct.
+- A qualified opinion
+  > A qualified opinion fits misstatements that are material but confined to specific items. These reach most of the major captions, so their effect is pervasive.
+- [o] An adverse opinion
+  > The statements are materially misstated and the effects are pervasive, so the statements as a whole are misleading, and the auditor states that they do not present fairly.
+- A disclaimer of opinion
+  > A disclaimer is for an evidence problem. The auditor has the evidence it needs; the problem is what the statements say.
+
+The opinion turns on two questions. The problem is a misstatement, not a lack of evidence, because the auditor obtained sufficient appropriate evidence and management will not correct what it found. And the effect is pervasive, because the misstatements are not confined to specific items but run through most of the statements. A material and pervasive misstatement calls for an adverse opinion, which says the financial statements do not present fairly. A misstatement confined to specific accounts would lead to a qualified opinion instead.
+
+</MultipleChoice>
 
 ### When the Auditor Cannot Obtain Enough Evidence {/* #when-the-auditor-cannot-obtain-enough-evidence */}
 
@@ -223,6 +325,23 @@ Two questions decide the opinion. The problem is evidence, not misstatement: the
 | Disclaimer | Disclaimer of Opinion | "We were engaged to audit... we do not express an opinion..." | Basis for Disclaimer of Opinion |
 
 A disclaimer changes more than the opinion. The report states that the auditor was **engaged to audit** the statements rather than that the auditor audited them, omits the statement that the evidence obtained is sufficient and appropriate, and revises the auditor's responsibilities section to explain that the auditor could not obtain sufficient appropriate evidence. Key audit matters are not reported. PCAOB reports follow the same logic under AS 3105, with the reasons for a modification set out in the report. [Sample Audit Reports](./sample-audit-reports.mdx) shows every modified report in full, with the changed wording highlighted.
+
+<MultipleChoice>
+
+Grizzly Industries, a nonissuer, engaged Honeycomb & Hollow LLP to audit its Year 1 financial statements and to report key audit matters. A flood destroyed most of Grizzly's accounting records. The auditor cannot obtain sufficient appropriate evidence by other means, and the possible effects are material and pervasive, so it disclaims an opinion. Which of the following will the auditor's report include?
+
+- [o] A statement that the auditor was engaged to audit the statements
+  > A disclaimer states that the auditor was engaged to audit the financial statements, not that it audited them, because the audit could not be completed.
+- A statement that the auditor audited the financial statements
+  > This is the wording of an unmodified, qualified, or adverse report. A disclaimer says the auditor was engaged to audit the statements.
+- A statement that the evidence obtained is sufficient and appropriate
+  > A disclaimer omits this statement, because the auditor could not obtain sufficient appropriate evidence.
+- A key audit matters section describing the most significant matters
+  > Key audit matters are not reported with a disclaimer, unless law or regulation requires them, because describing individual matters could suggest the auditor obtained more evidence than it did.
+
+A disclaimer changes more than the opinion. The Disclaimer of Opinion section states that the auditor was engaged to audit the statements and does not express an opinion, and the Basis for Disclaimer of Opinion section explains why. The report omits the statement that the evidence obtained is sufficient and appropriate, revises the auditor's responsibilities section to explain that the auditor could not obtain sufficient appropriate evidence, and leaves out key audit matters even though the auditor was engaged to report them.
+
+</MultipleChoice>
 
 ---
 

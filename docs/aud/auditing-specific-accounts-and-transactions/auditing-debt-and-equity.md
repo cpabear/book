@@ -37,11 +37,45 @@ An unrecorded loan is a completeness problem, so the evidence has to come from o
 
 Interest expense and the related accrual are tested by recalculation. Bear Co. has a \$2,000,000 term loan at 6%, with interest paid monthly in arrears. The auditor recalculates annual interest expense of \$2,000,000 × 6% = \$120,000 and a year-end accrual of one month's interest, \$120,000 ÷ 12 = \$10,000. For bonds issued at a premium or discount, the auditor recalculates the amortization under the effective interest method and confirms the carrying amount at year-end. Cutoff testing makes sure borrowings and repayments near year-end, and interest through the balance sheet date, are recorded in the right period.
 
+<MultipleChoice>
+
+On August 1, Year 1, Panda Industries borrowed \$3,000,000 from a bank under a five-year note at 8%. Interest is payable quarterly in arrears on October 31, January 31, April 30, and July 31, and Panda made the October 31, Year 1, payment on time. The bank confirmation agrees with the \$3,000,000 principal, and the note is secured by Panda's equipment. What amount of accrued interest payable should the auditor's recalculation produce at December 31, Year 1?
+
+- \$20,000
+  > This is one month of interest, \$3,000,000 × 8% ÷ 12. Interest has been accruing since the last payment on October 31, so both November and December are unpaid.
+- [o] \$40,000
+  > Two months of interest, for November and December, have accrued since the October 31 payment: \$3,000,000 × 8% × 2/12 = \$40,000.
+- \$60,000
+  > This is the full quarterly payment due January 31, Year 2. One month of that payment, for January, is interest for Year 2.
+- \$100,000
+  > This is interest expense for Year 1, five months from August 1 through December 31. The October 31 payment already settled \$60,000 of it.
+
+Annual interest on the note is \$3,000,000 × 8% = \$240,000, or \$20,000 a month. The October 31 payment covered August through October, so at December 31 two months of interest are unpaid, \$40,000. Interest expense for Year 1 is five months, \$100,000, of which \$60,000 was paid and \$40,000 is accrued. The collateral and the confirmed principal do not change the calculation.
+
+</MultipleChoice>
+
 ### Covenants and Classification {/* #covenants-and-classification */}
 
 A covenant violation can change the balance sheet. When a borrower violates a covenant and the lender can demand repayment, long-term debt generally must be reclassified as **current** unless the lender has waived its right to demand repayment for more than a year from the balance sheet date, or the agreement allows a grace period and it is probable the violation will be cured within it. A violation can also signal liquidity problems that bear on the going concern evaluation (see [Going Concern](../completing-the-audit-and-reporting/going-concern.md)). The auditor recalculates each covenant ratio from the audited figures rather than relying on management's computation.
 
 **Example.** Grizzly Industries has \$5,000,000 of 5% bonds issued at a discount, with \$500,000 maturing within the next 12 months. The auditor confirms the balance with the bond trustee, recalculates interest and discount amortization, and verifies that the \$500,000 is classified as current. The indenture requires a current ratio of at least 1.5 to 1; the auditor recalculates the ratio from the audited balance sheet as 1.7 to 1, so the covenant is met. The board minutes also show approval of a new \$1,000,000 line of credit, which the auditor traces to the bank confirmation and the debt note.
+
+<MultipleChoice>
+
+Grizzly Industries has a \$4,000,000 note payable that matures on December 31, Year 5. At December 31, Year 1, the auditor recalculates Grizzly's current ratio from the audited balance sheet as 1.3 to 1, below the 1.5 to 1 that the loan agreement requires. The violation allows the lender to demand repayment, the agreement provides no grace period, and Grizzly has made every interest payment on time. Which of the following, obtained before the financial statements are issued, would allow Grizzly to continue to classify the note as noncurrent?
+
+- A waiver of the lender's right to demand repayment until June 30, Year 2
+  > This waiver lasts only six months from the balance sheet date. Because the lender regains the right to demand repayment within a year, the note is current.
+- Management's plan to cure the violation by issuing stock in March, Year 2
+  > A probable cure keeps debt noncurrent only when the agreement provides a grace period for it. This agreement has none, so the lender can demand repayment now.
+- Disclosure of the violation and its terms in the notes to the statements
+  > The violation should be disclosed, but disclosure does not change the classification. A note the lender can call within a year is a current liability.
+- [o] A waiver of the lender's right to demand repayment until March 31, Year 3
+  > This waiver runs 15 months from the balance sheet date, more than a year, so the lender cannot demand repayment within the next 12 months and the note stays noncurrent.
+
+When a covenant violation lets the lender demand repayment, long-term debt is generally reclassified as current unless the lender has waived its right to demand repayment for more than a year from the balance sheet date, or the agreement provides a grace period and it is probable the violation will be cured within it. Only the waiver through March 31, Year 3, extends beyond December 31, Year 2. The auditor bases the conclusion on the ratio recalculated from audited figures, not on management's computation, and also considers whether the violation bears on the going concern evaluation.
+
+</MultipleChoice>
 
 ---
 
@@ -83,6 +117,23 @@ Cr. Additional Paid-in Capital[e] 1,200,000
 ```
 
 The auditor also reads Cub's loan agreement, which prohibits dividends if retained earnings fall below \$2,000,000, and confirms that the restriction is disclosed.
+
+<MultipleChoice>
+
+Polar Inc.'s general ledger shows retained earnings of \$4,000,000 at January 1, Year 1, and \$4,770,000 at December 31, Year 1. Polar's audited net income for Year 1 is \$900,000. The board declared cash dividends of \$250,000 during the year, of which \$50,000 was unpaid at year-end. Polar also bought back shares for \$60,000 and recorded them as treasury stock under the cost method. What amount of other direct entries to retained earnings should the auditor investigate?
+
+- [o] \$120,000
+  > The expected ending balance is \$4,000,000 + \$900,000 - \$250,000 = \$4,650,000. The ledger shows \$4,770,000, so \$120,000 of credits came from other entries, which bypass the income statement.
+- \$130,000
+  > This leaves out the dividends: \$4,770,000 - (\$4,000,000 + \$900,000). Dividends declared reduce retained earnings, so they are part of the expected change.
+- \$180,000
+  > This also charges the treasury stock purchase to retained earnings. Under the cost method, treasury stock goes to its own contra-equity account, so it explains none of the change in retained earnings.
+- \$770,000
+  > This is the total change in retained earnings. Most of it is explained by net income and dividends, which the auditor has already agreed to the audited income statement and the board's declaration.
+
+The auditor analyzes the change in retained earnings by starting with the beginning balance, adding net income, and subtracting dividends declared, whether or not they have been paid: \$4,000,000 + \$900,000 - \$250,000 = \$4,650,000. The ledger balance of \$4,770,000 leaves \$120,000 of other credits, such as a prior period adjustment or the cumulative effect of adopting a new standard. Because such entries bypass the income statement, the auditor examines their support closely. The \$50,000 of unpaid dividends is a liability and does not change the analysis.
+
+</MultipleChoice>
 
 ---
 

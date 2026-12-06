@@ -22,6 +22,23 @@ When a probable loss is estimated as a range and no amount in the range is a bet
 
 To evaluate this accounting, the auditor needs evidence about three things for each matter: the period in which the underlying cause occurred (a matter that arose from events before year-end can require an accrual even if the suit was filed later), the likelihood of an unfavorable outcome, and the amount or range of the potential loss.
 
+<MultipleChoice>
+
+Bear Co.'s Year 1 financial statements will be issued on March 15, Year 2. On February 10, Year 2, a customer sues Bear for \$600,000 over injuries suffered in December, Year 1, from a product Bear sold in November, Year 1. Bear's lawyer concludes that a loss is probable and estimates it at \$250,000. Bear's Year 1 statements say nothing about the suit. What should the auditor conclude?
+
+- No accrual or disclosure is needed, because the suit was filed after year-end
+  > The filing date does not decide the period. The injury and the sale behind it occurred in Year 1, so the underlying cause existed at year-end.
+- Disclosure is needed, but no accrual, because the suit was filed after year-end
+  > Disclosure without accrual fits an event whose cause arose after year-end. Here the cause arose in Year 1, and the loss is probable and can be estimated.
+- [o] An accrual of \$250,000 is needed, because the cause arose before year-end
+  > A matter that arose from events before year-end can require an accrual even if the suit was filed later. The loss is probable and reasonably estimable, so Bear accrues \$250,000 and discloses the suit.
+- An accrual of \$600,000 is needed, because that is the amount the customer seeks
+  > The amount claimed is not the measure of the loss. Bear accrues its reasonable estimate, \$250,000, based on the lawyer's evaluation.
+
+For each legal matter, the auditor needs evidence about the period in which the underlying cause occurred, the likelihood of an unfavorable outcome, and the amount or range of the potential loss. The injury occurred in Year 1, so the lawsuit, though filed in February, gives evidence about a liability that existed at December 31, Year 1. Because the loss is probable and can be reasonably estimated before the statements are issued, Bear should accrue \$250,000 and disclose the matter. If Bear refused, the auditor would consider the effect on the opinion.
+
+</MultipleChoice>
+
 ---
 
 ## Procedures to Detect Litigation {/* #procedures-to-detect-litigation */}
@@ -56,6 +73,23 @@ Management may leave out unfavorable legal matters, so the auditor does not rely
 ## The Letter of Audit Inquiry {/* #the-letter-of-audit-inquiry */}
 
 The **letter of audit inquiry** (often called the attorney letter or legal letter) is the auditor's primary means of corroborating management's information. Unless the other procedures show that no actual or potential legal matters exist, the auditor seeks direct communication with each external lawyer the entity consulted about litigation, claims, or assessments. **Management prepares** the letter, on its own letterhead, because the attorney-client relationship belongs to the client. Under AU-C 501 the auditor then sends it; under AS 2505 the auditor asks management to send it. Either way, the letter asks the lawyer to reply **directly to the auditor**, so the response does not pass through management's hands.
+
+<MultipleChoice>
+
+Bear Co., a nonissuer, consulted an outside law firm during Year 1 about a pending lawsuit, and Bear's auditor plans to obtain a letter of audit inquiry from the firm. Under AU-C 501, who should prepare the letter, and to whom should the lawyer send the response, respectively?
+
+- The auditor; the auditor
+  > The response does go to the auditor, but management prepares the letter, because the attorney-client relationship belongs to the client.
+- The auditor; Bear's management
+  > This reverses both roles. Management prepares the letter, and the response must not pass through management's hands.
+- Bear's management; Bear's management
+  > Management prepares the letter, but a response routed through management could be altered or withheld. The lawyer replies directly to the auditor.
+- [o] Bear's management; the auditor
+  > Management prepares the letter on its own letterhead, because the attorney-client relationship is Bear's, and the lawyer replies directly to the auditor.
+
+The letter of audit inquiry is the auditor's primary means of corroborating management's information about litigation, claims, and assessments. Management prepares it, on its own letterhead, because the attorney-client relationship belongs to the client. Under AU-C 501 the auditor then sends it; under AS 2505 the auditor asks management to send it. Either way, the lawyer is asked to reply directly to the auditor, so the response does not pass through management's hands.
+
+</MultipleChoice>
 
 ### What the Letter Contains {/* #what-the-letter-contains */}
 
@@ -111,6 +145,31 @@ Not every limit in a lawyer's response restricts the audit. Limits to matters gi
 
 Grizzly Industries is defending two lawsuits: a patent infringement claim seeking \$2,000,000 and a personal injury claim seeking \$150,000. The lawyer's response assesses the patent claim as **reasonably possible**, with a possible loss of \$500,000 to \$2,000,000, and the injury claim as **probable**, with an estimated loss of \$120,000. The auditor checks that Grizzly has **accrued** \$120,000 for the injury claim and **disclosed** the patent claim and its range in the notes, without an accrual.
 
+<MultipleChoice>
+
+The response from Kodiak Corp.'s outside counsel describes three matters pending at December 31, Year 1:
+
+| Matter | Lawyer's assessment | Estimated loss |
+|---|---|---|
+| Breach of contract suit seeking \$1,200,000 | Probable | \$400,000 to \$1,000,000 |
+| Environmental claim by a state agency | Reasonably possible | \$250,000 |
+| Customer suit seeking \$2,000,000 | Remote | Not estimated |
+
+For the breach of contract suit, no amount in the range is a better estimate than any other. Management agrees with each assessment. What total amount should the auditor expect Kodiak to accrue for these matters in its December 31, Year 1, balance sheet?
+
+- [o] \$400,000
+  > The probable suit's range has no better estimate, so Kodiak accrues the minimum, \$400,000, and discloses the possible additional loss. The other two matters are not accrued.
+- \$650,000
+  > This also accrues the reasonably possible environmental claim. A reasonably possible loss is disclosed, with its estimate, but not accrued.
+- \$700,000
+  > This accrues the midpoint of the range. When no amount in the range is a better estimate than any other, the entity accrues the minimum.
+- \$1,000,000
+  > This accrues the top of the range. The amount above the minimum is disclosed as a possible additional loss, not accrued.
+
+A loss that is probable and can be reasonably estimated is accrued; when the estimate is a range with no better amount in it, the accrual is the minimum of the range. A reasonably possible loss is disclosed but not accrued, and a remote one generally needs no disclosure. The auditor checks that Kodiak accrues \$400,000, discloses the contract suit with the possible additional loss of up to \$600,000, and discloses the environmental claim with its \$250,000 estimate. The amounts the plaintiffs seek are not the measure of the loss.
+
+</MultipleChoice>
+
 ---
 
 ## Management's Written Representations {/* #managements-written-representations */}
@@ -118,6 +177,23 @@ Grizzly Industries is defending two lawsuits: a patent infringement claim seekin
 The management representation letter states that management has disclosed all known actual or possible litigation and claims whose effects should be considered in preparing the financial statements, and that they have been accounted for and disclosed in accordance with the framework. The representations **supplement** the lawyer's response; they do not replace it. Management's word and the lawyer's independent corroboration serve different purposes, and the auditor needs both.
 
 **Example.** During the subsequent events review, the auditor of Honey Entertainment learns of a \$5,000,000 lawsuit filed in mid-January over products sold in November. The matter appears in neither management's list nor the lawyer's response. The auditor asks management why it was omitted and obtains an updated response from counsel. Because the suit arises from sales made before year-end, the auditor evaluates whether information available before the financial statements are issued shows that a loss is probable and estimable, which would require an accrual, or whether disclosure is enough. The auditor also considers what the omission says about the reliability of management's other representations.
+
+<MultipleChoice>
+
+Grizzly Industries' management signs a representation letter stating that it has disclosed all known actual or possible litigation and claims and that they are properly accounted for and disclosed. Grizzly's outside counsel, who handles its pending lawsuits, has not yet replied to the letter of audit inquiry. How should the auditor regard management's representation?
+
+- As a replacement for the lawyer's reply if the lawyer does not respond
+  > Management's word cannot substitute for independent corroboration. If the lawyer does not reply, the auditor follows up, and a refusal to furnish the information is a scope limitation.
+- [o] As a supplement to the lawyer's reply that does not replace it
+  > Management's representation and the lawyer's independent corroboration serve different purposes, and the auditor needs both.
+- As needed only if the lawyer's reply reports a probable loss
+  > The representation is obtained in every audit and covers all known actual or possible litigation and claims, whatever their likely outcome.
+- As unnecessary once the lawyer's reply has been received
+  > The lawyer's reply covers only the matters that lawyer handles. Management's representation covers every known matter and is obtained whether or not the lawyer replies.
+
+The management representation letter states that management has disclosed all known actual or possible litigation and claims and that they have been accounted for and disclosed in accordance with the framework. The representation supplements the lawyer's response but does not replace it: management's word and the lawyer's independent corroboration serve different purposes, and the auditor needs both before dating the report.
+
+</MultipleChoice>
 
 ---
 
@@ -154,3 +230,20 @@ The letter of audit inquiry is the auditor's primary means of corroborating mana
 ### Issuers {/* #issuers */}
 
 For issuers, the procedures under AS 2505 are the same, and an integrated audit adds a controls dimension: the auditor tests the company's controls over identifying, evaluating, accruing, and disclosing legal matters, and evaluates whether any deficiency in them is a significant deficiency or material weakness. A large, judgmental litigation reserve is also a common **critical audit matter** in an issuer's report.
+
+<MultipleChoice>
+
+Polar Inc., an issuer, is the defendant in several lawsuits, and Honeycomb & Hollow LLP performs an integrated audit of its financial statements and internal control over financial reporting. Compared with an audit of a nonissuer's financial statements, what additional work does the auditor perform on Polar's legal matters?
+
+- Sending the letter of audit inquiry itself instead of through management
+  > This reverses the two standards. Under AS 2505 the auditor asks management to send the letter; under AU-C 501 the auditor sends it. Either way, the lawyer replies directly to the auditor.
+- Obtaining a legal opinion from the firm's own counsel on each lawsuit
+  > Neither standard calls for the auditor's own legal opinion on the lawsuits. The auditor corroborates management's information through the company's lawyers.
+- [o] Testing Polar's controls over identifying and accruing legal matters
+  > An integrated audit adds a controls dimension: the auditor tests the company's controls over identifying, evaluating, accruing, and disclosing legal matters, and evaluates any deficiencies found.
+- Relying on management's representations in place of a lawyer's letter
+  > Under both standards, management's representations supplement the lawyer's response; they never replace it.
+
+For issuers, the procedures under AS 2505 are the same in substance as those under AU-C 501. An integrated audit adds the controls dimension: the auditor tests the company's controls over identifying, evaluating, accruing, and disclosing legal matters, and evaluates whether any deficiency in them is a significant deficiency or material weakness. A large, judgmental litigation reserve is also a common critical audit matter in an issuer's report.
+
+</MultipleChoice>

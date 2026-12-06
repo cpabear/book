@@ -49,6 +49,23 @@ An auditor engaged after year-end cannot attend the year-end count, so attendanc
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+During Grizzly Industries' year-end inventory count, the auditor selects bins of components on the warehouse floor, counts them, and agrees each count to the count team's tag for that bin. Grizzly keeps perpetual records and uses prenumbered tags. Which assertion about inventory does this procedure primarily test?
+
+- [o] Completeness
+  > The test starts with goods physically on hand and looks for them in the count records. Goods on the floor with no tag, or with an understated tag, would show up as omissions.
+- Existence
+  > Existence is tested in the other direction: selecting tags from the count records and finding the goods on the floor.
+- Rights and obligations
+  > Ownership is tested by examining cutoff documents, consignment agreements, and confirmations. Counting goods on the floor cannot show whether Grizzly owns them.
+- Valuation
+  > Valuation concerns cost and net realizable value, tested by vouching unit costs and comparing them with selling prices after year-end. A test count addresses quantities.
+
+Test counts run in two directions. Starting from the goods on the floor and tracing them to the count records tests completeness: is every item on hand recorded? Starting from the count records and finding the goods tests existence: does every recorded item actually exist? The prenumbered tags and perpetual records are part of Grizzly's count controls, but they do not change which assertion this direction tests.
+
+</MultipleChoice>
+
 ---
 
 ## Inventory Held by Others {/* #inventory-held-by-others */}
@@ -78,6 +95,23 @@ Panda Industries, a nonissuer, stores finished goods equal to 35% of its total a
   > Nothing prevents the auditor from obtaining evidence, so there is no scope limitation. The relationship calls for more procedures, not a modified opinion.
 
 When material inventory is held by a third party, the auditor obtains evidence about its existence and condition by confirmation, by inspection or other procedures, or both. Confirmation is most reliable when the custodian is independent and reputable. Here the custodian is controlled by Panda's CEO and the goods are 35% of total assets, so the auditor adds procedures such as observing a count at the warehouse or examining evidence of the goods' later sale. If the auditor could not obtain sufficient appropriate evidence, it would then face a scope limitation.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co.'s count of the goods in its own warehouse at December 31, Year 1, totals \$500,000 at cost. That total includes \$40,000 of goods that Bear holds on consignment for a supplier. It does not include Bear's own goods held by retailers on consignment, which cost \$60,000 and have a retail selling price of \$90,000. What amount should the auditor expect Bear to report as inventory in its December 31, Year 1, balance sheet?
+
+- \$460,000
+  > This removes the supplier's goods but leaves out Bear's goods at the retailers. Goods shipped out on consignment still belong to Bear.
+- \$500,000
+  > This is the count as taken. It includes goods Bear holds for a consignor, which Bear does not own, and leaves out Bear's own goods on consignment at the retailers.
+- [o] \$520,000
+  > The \$500,000 count, less the \$40,000 of goods that belong to the supplier, plus the \$60,000 cost of Bear's goods held by the retailers.
+- \$550,000
+  > This adds Bear's goods at the retailers at their \$90,000 selling price. Inventory is carried at cost, or a lower net realizable value, so those goods are included at \$60,000.
+
+Ownership, not location, decides what belongs in inventory. Goods the entity has shipped out on consignment still belong to it, and goods it holds for a consignor do not: \$500,000 - \$40,000 + \$60,000 = \$520,000. Because the goods at the retailers are inventory held by others, the auditor would obtain evidence of their existence and condition, for example by confirming them with the retailers.
 
 </MultipleChoice>
 
@@ -156,6 +190,23 @@ Cutoff testing uses the last receiving report recorded at the count to check tha
 
 Because cost of sales equals beginning inventory plus purchases minus ending inventory, much of the evidence for cost of sales comes from the inventory and purchases testing above. The auditor adds **analytical procedures**: comparing gross margin by product line and by month to the prior year, budgets, and industry data, and computing inventory turnover. A gross margin that jumps in the last month of the year can point to overstated ending inventory, since every dollar of overstated inventory is a dollar of understated cost of sales.
 
+<MultipleChoice>
+
+Polar Inc. uses a periodic inventory system. Its gross margin was between 29% and 31% in each of the first 11 months of Year 1 and 41% in December. Polar's selling prices, product mix, and suppliers did not change during the year. Which misstatement does this pattern most likely indicate?
+
+- Understated ending inventory
+  > Understating ending inventory overstates cost of sales, which would push December's gross margin down, not up.
+- Overstated December purchases
+  > Recording purchases too early raises cost of sales under a periodic system, which would lower the gross margin.
+- [o] Overstated ending inventory
+  > Cost of sales is beginning inventory plus purchases minus ending inventory, so every dollar of overstated ending inventory is a dollar of understated cost of sales. That raises the margin in the month the year-end count is recorded.
+- Understated December sales
+  > Leaving sales out reduces revenue while the goods shipped still flow into cost of sales, which lowers the gross margin.
+
+Because cost of sales equals beginning inventory plus purchases minus ending inventory, much of the evidence for cost of sales comes from the inventory testing, and analytical procedures on gross margin can point to a misstatement. A margin that jumps in the last month of the year, with no change in prices, mix, or suppliers to explain it, suggests that ending inventory is overstated. The auditor would follow up with tests of the count, the pricing of the inventory, and cutoff.
+
+</MultipleChoice>
+
 ---
 
 ## Presentation and Disclosure {/* #presentation-and-disclosure */}
@@ -167,3 +218,20 @@ Finally, the auditor checks that the notes disclose the costing method, the majo
 The auditor **observes** the client's count and makes **test counts**; the auditor does not take the inventory. Responsibility for the count and the inventory records belongs to management.
 
 :::
+
+<MultipleChoice>
+
+Bear Co.'s bank confirmation reports that \$1,200,000 of Bear's finished goods secures its revolving credit facility. Bear's inventory note discloses its FIFO costing method and its major categories of inventory but does not mention the pledge. The auditor has agreed the category amounts to the final inventory listing. What should the auditor do?
+
+- Propose removing the \$1,200,000 of pledged goods from inventory
+  > Pledging goods as collateral does not transfer ownership. Bear still owns them, so they stay in inventory.
+- [o] Ask Bear to disclose the pledged inventory in the notes
+  > Inventory pledged as collateral must be disclosed. Without the disclosure, the notes leave out a restriction on the assets that users need to know about.
+- Propose reclassifying the pledged goods as a noncurrent asset
+  > A pledge does not change when the goods are expected to be sold. Inventory held for sale in the normal operating cycle remains current.
+- Accept the note, since the bank confirmation already reports the pledge
+  > The confirmation is the auditor's evidence, and users never see it. The financial statements themselves must disclose the pledge.
+
+The auditor checks that the notes disclose the costing method, the major categories of inventory, significant write-downs, and any inventory pledged as collateral. A pledge found through the bank confirmation or the loan agreement must appear in the notes, while the goods remain Bear's inventory, measured and classified as before. If Bear refused to add a material omitted disclosure, the auditor would consider the effect on the opinion.
+
+</MultipleChoice>
