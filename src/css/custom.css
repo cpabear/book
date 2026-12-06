@@ -11,7 +11,7 @@
    teal, Warning and Caution orange, Danger red. Practice questions use the
    right and wrong colors. Admonition fills are faint, so body text keeps at
    least 13:1 on them in light mode and 11:1 in dark mode; every title and
-   colored text passes 4.5:1 on its own fill. Keep AGENTS.md in step. */
+   colored text passes 4.5:1 on its own fill. Keep DESIGN.md in step. */
 :root {
   --ifm-color-primary: #007a92;
   --ifm-color-primary-dark: #006e83;

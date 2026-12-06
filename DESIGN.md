@@ -1,0 +1,199 @@
+# CPA Bear Design Reference
+
+This file records the book's visual identity: the Glacier color palette, the logo and wordmark, and the typefaces. Use it for the website and for anything else that carries the CPA Bear name, such as videos, slides, and print.
+
+The website's design rules (how chapters, the sidebar, admonitions, and other components use these colors and fonts) are in the Design Rules section of [AGENTS.md](AGENTS.md). The color values themselves are defined once, as variables at the top of `src/css/custom.css`. When a color changes, change it in `custom.css`, in the other places listed under [Where the colors live](#where-the-colors-live), and in this file, in the same pull request.
+
+## Color palette: Glacier
+
+Glacier is a cool palette named for blue ice: ice cyan links, an azure note, a bright lemon highlight, and one hue for each other role. Neutral grays carry the page; color marks meaning (a link, a kind of admonition, a right or wrong answer, an exam section), so the page stays calm.
+
+### How it is built
+
+Every color is set in OKLCH, a color space where equal steps in lightness look equal across hues. Each role has one hue, and that hue is the same in light and dark mode; only lightness and chroma change. A new color for an existing role should keep the role's hue and take the lightness of its level below.
+
+| Hue | OKLCH hue | Used for |
+|---|---:|---|
+| Ice cyan | 218 | Links, home page accent |
+| Azure | 245 | Note, AUD |
+| Green | 150 | Tip, right answer, FAR, the good diagram fill |
+| Teal | 185 | Info, ISC |
+| Orange | 58 | Warning and Caution, TCP |
+| Red | 27 | Danger, wrong answer, REG, the bad diagram fill |
+| Purple | 318 | BAR only (no admonition uses it) |
+| Lemon | 108 | Highlights |
+
+| Level | Light mode (OKLCH L) | Dark mode (OKLCH L) |
+|---|---|---|
+| Titles and colored text | 0.53 to 0.57, as deep as the hue needs for 4.5:1 on its own fill | 0.70 to 0.75 |
+| Admonition bars | 0.68 | 0.70 |
+| Admonition fills | 0.975, chroma up to about 0.03 | 0.235, chroma about 0.045 |
+| Answer fills (practice questions) | 0.96 | 0.255 |
+| Exam section colors | 0.49 to 0.535 | Same as the titles |
+| Diagram fills | 0.90 (lemon 0.955) | Same as light |
+
+### Values
+
+Light mode is the page on white; dark mode is the page on `#1b1b1d`. Outside the website, use the light values on white or light backgrounds and the dark values on dark ones.
+
+#### Base
+
+| Role | Light | Dark | Variable |
+|---|---|---|---|
+| Page background | `#ffffff` | `#1b1b1d` | Infima defaults |
+| Body text, logo, and favicon | `#1c1e21` | `#e3e3e3` | Infima defaults |
+| Links (ice cyan) | `#007a92` | `#00cff7` | `--ifm-color-primary` |
+| Highlight (lemon) | `#fef925` | `#f1eb00` | `--cpab-highlight` |
+| Text on a highlight | `#1c1e21` | `#1c1e21` | `--cpab-highlight-text` |
+
+The link color has Infima's six-step scale around it, used for hover and pressed states:
+
+| Step | Light | Dark |
+|---|---|---|
+| `-darkest` | `#005566` | `#0091ad` |
+| `-darker` | `#00687c` | `#00b0d2` |
+| `-dark` | `#006e83` | `#00bade` |
+| Base | `#007a92` | `#00cff7` |
+| `-light` | `#0086a1` | `#11d8ff` |
+| `-lighter` | `#008ca8` | `#1ddaff` |
+| `-lightest` | `#009fbe` | `#42e0ff` |
+
+#### Admonitions
+
+Each admonition has a title (and icon) color, a faint fill, and a 5px bar on the left. Body text inside stays the normal text color.
+
+| Type | Light: title, fill, bar | Dark: title, fill, bar | Variables |
+|---|---|---|---|
+| Note (azure) | `#0075ba`, `#f0f8ff`, `#009ff9` | `#2ea9ff`, `#092032`, `#1da6ff` | `--cpab-note*` |
+| Tip (green) | `#00823a`, `#e9fdec`, `#00b754` | `#28bc5e`, `#0c2412`, `#0fbd59` | `--cpab-tip*` |
+| Info (teal) | `#007f74`, `#e7fcf9`, `#00b0a2` | `#00beaf`, `#002421`, `#00b7a8` | `--cpab-info*` |
+| Warning and Caution (orange) | `#ab5b00`, `#fff5ed`, `#e07a00` | `#fd8a00`, `#2e1806`, `#e97f00` | `--cpab-warning*` |
+| Danger (red) | `#df071a`, `#fff4f2`, `#f75e54` | `#ff786d`, `#301512`, `#ff655a` | `--cpab-danger*` |
+
+#### Practice questions
+
+| Role | Light: text, fill, solid | Dark: text, fill | Variables |
+|---|---|---|---|
+| Right answer | `#007f38`, `#ddfbe2`, `#00843b` | `#30c162`, `#0b2a14` | `--cpab-right*` |
+| Wrong answer | `#db0017`, `#ffedeb`, `#e3121e` | `#ff7f73`, `#391714` | `--cpab-wrong*` |
+
+The solid colors carry white text (the verdict banner). The `MultipleChoice` card also has its own copies of these values (see below).
+
+#### Exam sections
+
+| Section | Light | Dark | Variable |
+|---|---|---|---|
+| FAR (green) | `#007533` | `#28bc5e` | `--sec-far` |
+| AUD (azure) | `#0068a5` | `#2ea9ff` | `--sec-aud` |
+| REG (red) | `#cb0015` | `#ff786d` | `--sec-reg` |
+| BAR (purple) | `#a127c0` | `#d67ff0` | `--sec-bar` |
+| ISC (teal) | `#007268` | `#00beaf` | `--sec-isc` |
+| TCP (orange) | `#9a5200` | `#fd8a00` | `--sec-tcp` |
+
+In dark mode these are the admonition title colors (and Glacier's own purple for BAR). In light mode they are a little deeper than the titles, so a section label keeps 4.5:1 on the page background and on its own 10% tint. Solid section blocks carry white text in light mode and the dark surface color in dark mode.
+
+#### Diagram fills
+
+Mermaid diagrams use transparent nodes with 1px borders in the text color. To mark a node, fill it with one of these, the same in both modes, with dark label text:
+
+| Meaning | Fill |
+|---|---|
+| Good outcome | `#b4efbf` |
+| Bad outcome | `#ffd2cc` |
+| The step to notice | `#fef925` |
+| Neutral category | `#c2e2ff` |
+
+For example: `style X fill:#b4efbf,stroke:#333`.
+
+#### Home and blueprint pages
+
+The home page and the 2027 blueprint guide read every color from `--land-*` tokens in `custom.css`. They follow the palette: neutral grays, a near-black hero, lemon for the headline accent and main buttons (with dark text), and the link color for kickers and links. The blueprint band is blueprint blue, on purpose.
+
+| Token | Light | Dark |
+|---|---|---|
+| `--land-bg` | `#f5f6f7` | `#1b1b1d` |
+| `--land-surface` | `#ffffff` | `#242526` |
+| `--land-surface-2` | `#ebedf0` | `#2c2d30` |
+| `--land-ink` | `#1c1e21` | `#e3e3e3` |
+| `--land-ink-2` | `#444950` | `#b4b9c1` |
+| `--land-ink-3` | `#606770` | `#8d949e` |
+| `--land-line` | `#dadde1` | `#3a3c40` |
+| `--land-hero` | `#1c1e21` | `#111214` |
+| `--land-hero-deep` | `#141517` | `#0b0c0d` |
+| `--land-on-dark` | `#f2f4f7` | `#eef0f3` |
+| `--land-on-dark-2` | `#b4b9c1` | `#a8aeb6` |
+| `--land-highlight` | `#fef925` | `#f1eb00` |
+| `--land-highlight-ink` | `#1c1e21` | `#1c1e21` |
+| `--land-accent` and `--land-link` | `#007a92` | `#00cff7` |
+| `--land-accent-soft` | `#e0f4fa` | `#0d2a33` |
+| `--land-blueprint` | `#1c3d6b` | `#132b4b` |
+| `--land-blueprint-deep` | `#163257` | `#0f233e` |
+
+### Contrast rules
+
+Every pair below was measured with the WCAG 2 contrast formula. Keep these minimums when a value changes.
+
+| Rule | Minimum | Current |
+|---|---|---|
+| Body text on the page | 4.5:1 | 16.7:1 light, 13.4:1 dark |
+| Links on the page | 4.5:1 light, 7:1 dark | 5.0:1 light, 9.2:1 dark |
+| Admonition titles on their own fill | 4.5:1 | 4.59 to 4.66:1 light, 6.5 to 7.1:1 dark |
+| Body text on admonition fills | 13:1 light, 11:1 dark | 15.5:1 or more light, 12.8:1 or more dark |
+| Right and wrong text on their fills | 4.5:1 | 4.6:1 light, 6.5:1 dark |
+| White text on the right and wrong solids | 4.5:1 | 4.8:1 |
+| Section colors on the page and on their 10% tint | 4.5:1 | 4.9:1 or more light, 5.7:1 or more dark |
+| Dark text on the highlight | 4.5:1 | 14.9:1 light, 13.2:1 dark |
+| Dark text on diagram fills | 4.5:1 | 12.2:1 or more |
+
+A few rules of use go with the numbers:
+
+- Highlights always carry dark text (`#1c1e21`), never light, and stay bright in dark mode.
+- Links in chapter text are underlined (a 50% tint of the link color, full color on hover), so they never depend on color alone. Links are never green or red, so they cannot be mistaken for right or wrong answers.
+- Notes are always blue or aqua, and warnings are orange.
+- Ice cyan links look lighter than blue ones at the same contrast, which is one more reason they keep the underline.
+
+### Where the colors live
+
+`src/css/custom.css` defines every palette variable. A few values are also written out where a variable cannot reach:
+
+- `docusaurus.config.ts`: the announcement bar (lemon `#fef925` with `#1c1e21` text).
+- `static/img/cpabear-logo-040.svg`, `cpabear-logo-040-dark.svg`, and `favicon.svg`: the body text colors, because an `<img>` cannot take a CSS color. `favicon.ico` and `apple-touch-icon.png` are rendered from them.
+- `src/components/MultipleChoice/styles.module.css`: the right and wrong colors in Dataslope's `--ds-*` variables.
+- `src/components/AuditReport/styles.module.css`: the report ink, in the text colors.
+- `src/theme/SearchBar/styles.module.css`: the dark page background.
+- Mermaid `style` lines in `docs/`: the diagram fills.
+
+## Logo and wordmark
+
+### The running bear
+
+The logo is a running bear, facing right. On the website it is drawn in the body text color: `static/img/cpabear-logo-040.svg` (`#1c1e21`) in light mode and `cpabear-logo-040-dark.svg` (`#e3e3e3`) in dark mode. The favicons are the same bear (see the Logo rule in AGENTS.md).
+
+### Wordmark
+
+The wordmark sets "CPA" on the left, the bear in the middle, and "Bear" on the right, all in black (`#000000`), for videos, slides, and other materials outside the website. Four options are in `brand/wordmark/`, each as an SVG with the text converted to outlines (so it needs no fonts installed) and a transparent PNG 720px tall. `brand/wordmark/options.png` shows them side by side.
+
+| File | Typeface | Name |
+|---|---|---|
+| `cpa-bear-inter` | Inter Display SemiBold | CPA Bear |
+| `cpa-bear-inter-caps` | Inter Display SemiBold | CPA BEAR |
+| `cpa-bear-serif` | Source Serif 4 SemiBold (20pt optical size) | CPA Bear |
+| `cpa-bear-serif-caps` | Source Serif 4 SemiBold (20pt optical size) | CPA BEAR |
+
+All four share one layout, so any of them can be rebuilt or adjusted the same way:
+
+- **Size.** The capital letters are 42% of the bear's height.
+- **Vertical position.** The capitals are centered on the bear's height, so the baseline falls through the bear's lower body.
+- **Spacing.** The gap from "CPA" to the bear is 13% of the bear's height, and from the bear to "Bear" 20%. The bear's back arm and leg sit in from the left edge of its outline, while its front fist reaches the right edge, so the smaller left gap looks equal to the right one.
+- **Weight.** SemiBold (600), the weight of headings on the site. The serif uses Source Serif 4's 20pt optical size, which the site's chapter text also uses; its display cut has hairlines too thin beside the solid bear.
+
+The SVGs are tight to the artwork, with no margin. Leave clear space around the wordmark of at least the height of its capital letters.
+
+## Typefaces
+
+| Typeface | Used for |
+|---|---|
+| [Inter](https://rsms.me/inter/) | Headings and interface text on the website; the sans wordmark (Inter Display, its large-size cut) |
+| [Source Serif 4](https://fonts.google.com/specimen/Source+Serif+4) | Chapter body text on the website; the serif wordmark |
+
+Headings, bold text, and the wordmark use weight 600; the website avoids heavier weights unless strictly necessary. Labels use sentence case with normal letter spacing, not all capitals. Both typefaces are open source (SIL Open Font License). The full rules for type on the website are in the Typefaces, Font weight, and Letter spacing rules in AGENTS.md.
