@@ -14,6 +14,23 @@ Fraud is what separates a misstatement that someone intended from one that happe
 
 Fraud is harder to detect than error because it is concealed, sometimes through forged documents or collusion among several people. Fraud by management is harder to detect than fraud by employees, because management can override controls and direct others. That is why even a well-planned audit carries a higher risk of missing a material fraud than a material error, and why the standards require a specific, skeptical approach.
 
+<MultipleChoice>
+
+Why is an auditor less likely to detect a material misstatement caused by fraud committed by management than one caused by fraud committed by employees?
+
+- Management fraud usually involves amounts too small to be material
+  > Management fraud tends to involve large amounts and to misstate the statements directly. Size is not what makes it hard to detect.
+- [o] Management can override controls and direct others to help conceal it
+  > Management's position lets it override controls that otherwise appear effective and direct employees, which makes its fraud easier to conceal than an employee's.
+- The auditor's responsibility extends only to fraud committed by employees
+  > The auditor seeks reasonable assurance that the statements are free of material misstatement whether caused by fraud or error, whoever commits it.
+- Management fraud rarely involves forged documents or collusion with others
+  > Forgery and collusion are ways of concealing fraud, and management is well placed to use them. If they were rare, management fraud would be easier to detect, not harder.
+
+Fraud is harder to detect than error because it is concealed, sometimes through forged documents or collusion. Fraud by management is harder to detect than fraud by employees, because management can override controls that otherwise appear effective and can direct others to record or hide transactions. That is why even a well-planned audit carries a higher risk of missing a material fraud than a material error, and why AU-C 240 requires a skeptical approach and treats management override as a fraud risk in every audit.
+
+</MultipleChoice>
+
 ---
 
 ## Two Types of Fraud {/* #two-types-of-fraud */}
@@ -35,6 +52,23 @@ Fraud is harder to detect than error because it is concealed, sometimes through 
 **Example:** A warehouse supervisor at Grizzly Inc. diverts finished goods to a personal storage unit, sells them, and adjusts the inventory records to hide the shortages.
 
 Fraudulent financial reporting usually involves management and misstates the statements directly, typically by overstating revenue or assets or understating liabilities and expenses. Misappropriation is usually committed by employees and is often immaterial, though it can be material when amounts are large or the concealment distorts the records.
+
+<MultipleChoice>
+
+In planning the audit of Panda Industries, the auditor considers four ways a fraud could occur. Which of them is misappropriation of assets?
+
+- [o] A purchasing manager approves invoices from a shell company she secretly owns
+  > Paying a sham vendor diverts Panda's cash to the manager. It is theft of the entity's assets, hidden by false records.
+- The controller records January sales in December so Panda meets a loan covenant
+  > Recording next period's sales early is improper cutoff designed to mislead the lender. It misstates the statements but takes nothing from Panda.
+- The CFO leaves a pending lawsuit out of the notes to avoid alarming investors
+  > Intentionally omitting significant information is fraudulent financial reporting, aimed at the users of the statements.
+- Management keeps obsolete inventory at cost to avoid recording a write-down
+  > Intentionally misapplying accounting principles to overstate assets is fraudulent financial reporting.
+
+Fraudulent financial reporting is an intentional misstatement or omission designed to deceive users: manipulating records, omitting significant information, or misapplying accounting principles, usually by management. Misappropriation of assets is theft or misuse of the entity's assets, which employees at any level can commit and which is often hidden by false records. A manager approving payments to her own shell company takes cash from Panda; the other three misstate the statements without taking anything.
+
+</MultipleChoice>
 
 ---
 
@@ -94,6 +128,23 @@ As part of risk assessment, the auditor:
 
 The auditor identifies the risks of material misstatement due to fraud at the financial statement level and the assertion level. Assessed fraud risks are treated as **significant risks**, so the auditor must evaluate the design and implementation of the entity's related controls.
 
+<MultipleChoice>
+
+The auditor of Kodiak Corp., a nonissuer, identifies a risk of material misstatement due to fraud: Kodiak's sales manager could record fictitious sales near year-end to meet a bonus target. The auditor plans a substantive approach for revenue and does not plan to rely on Kodiak's controls. What must the auditor do about Kodiak's controls that address this risk?
+
+- Nothing, because the auditor does not plan to rely on the controls
+  > Even with a substantive approach, an assessed fraud risk is a significant risk, and the auditor must evaluate the related controls' design and implementation.
+- Test their operating effectiveness, because the risk involves fraud
+  > Tests of operating effectiveness are required only when the auditor plans to rely on controls or substantive procedures alone are not enough. A fraud risk calls for evaluating design and implementation.
+- Report them to those charged with governance as a significant deficiency
+  > Identifying a fraud risk does not mean the controls are deficient. Deficiencies are evaluated if the auditor finds them.
+- [o] Evaluate their design and determine whether they have been implemented
+  > Assessed fraud risks are treated as significant risks, so the auditor evaluates the design of the related controls and whether they have been implemented, whatever it plans for testing them.
+
+AU-C 240 treats assessed risks of material misstatement due to fraud as significant risks. For each one, the auditor evaluates the design of the entity's related controls and determines whether they have been implemented, as part of its risk assessment, even under a substantive approach. Testing operating effectiveness is a separate decision, required only if the auditor plans to rely on the controls or substantive procedures alone cannot provide sufficient evidence.
+
+</MultipleChoice>
+
 ### 5. Respond to the Assessed Risks {/* #5-respond-to-the-assessed-risks */}
 
 Responses work at two levels:
@@ -121,6 +172,23 @@ AU-C 240 requires the auditor to incorporate an element of unpredictability in s
 ### 6. Evaluate the Evidence {/* #6-evaluate-the-evidence */}
 
 The auditor considers whether analytical procedures performed near the end of the audit indicate a previously unrecognized fraud risk. When a misstatement is found, the auditor considers whether it may be **intentional**. If it may be, the auditor evaluates the implications, especially for management's integrity and the reliability of its representations, because a fraud is unlikely to be an isolated event. If a fraud or suspected fraud raises doubts about whether the auditor can continue the audit (for example, because management will not take appropriate action), the auditor considers its legal and professional responsibilities, including whether to withdraw from the engagement.
+
+<MultipleChoice>
+
+Near the end of the audit of Bear Co., a nonissuer, the auditor finds that Bear's controller recorded the same \$15,000 accrual reversal twice, overstating income. Overall materiality is \$400,000. Asked about it, the controller first denies making the second entry, then admits recording it to reach a bonus threshold. What should the auditor do?
+
+- Record the \$15,000 on the summary of uncorrected misstatements and take no other action
+  > Accumulating the misstatement is necessary but not enough. A misstatement that may be intentional calls for evaluating its implications, whatever its size.
+- Withdraw from the engagement at once, because the controller committed fraud
+  > The auditor considers withdrawal when a fraud raises doubts about whether the audit can continue, for example because management will not act. It is not the automatic response to a fraud found.
+- [o] Evaluate the implications for management's integrity and its representations
+  > A fraud is unlikely to be an isolated event. When a misstatement may be intentional, the auditor evaluates its implications, especially for management's integrity and the reliability of its representations.
+- Disregard the misstatement, because it is less than 4% of overall materiality
+  > Size is not the test. An intentional misstatement by a member of management matters for what it says about management, even when it is immaterial.
+
+When the auditor finds a misstatement, it considers whether the misstatement may be intentional. Here it is: the controller recorded the entry to reach a bonus and first denied it. Because a fraud is unlikely to be an isolated event, the auditor evaluates the implications for management's integrity and the reliability of its representations, which may lead it to reassess the fraud risks and change its procedures, however small the amount (\$15,000 ÷ \$400,000 = 3.75% of materiality). Fraud involving management is also communicated to those charged with governance, and withdrawal is considered only if the fraud raises doubts about whether the audit can continue.
+
+</MultipleChoice>
 
 ### 7. Communicate {/* #7-communicate */}
 
@@ -160,6 +228,23 @@ Under AU-C 240, when the auditor identifies fraud or has information indicating 
 | **Documentation** | Missing or altered documents; unexplained reconciling items; excessive credits or voids |
 
 **Example:** At Bear Co., the CEO personally approves all journal entries over \$10,000 with no one reviewing his approvals, and several large nonroutine entries were recorded in the last week of the year. The concentration of authority and the unusual year-end entries raise the assessed risk of fraudulent financial reporting.
+
+<MultipleChoice>
+
+In planning the audit of Polar Inc., the auditor notes the four conditions below. Which of them most likely indicates a risk of misappropriation of assets?
+
+- [o] A cashier who refuses vacation and guards her duties from others
+  > Refusing vacation and keeping others away from one's work are behaviors of employees hiding a theft that someone else doing the job would discover.
+- Executive bonuses that depend heavily on meeting an aggressive earnings target
+  > Compensation tied to aggressive targets is a financial pressure on management, a risk factor for fraudulent financial reporting.
+- Significant related party transactions outside the normal course of business
+  > Complex or unusual transactions, such as significant related party transactions, are risk factors for fraudulent financial reporting.
+- Management's excessive interest in maintaining or increasing the stock price
+  > Excessive interest in the stock price is an attitude risk factor for fraudulent financial reporting by management.
+
+Fraud risk factors are events or conditions that indicate an incentive or pressure, an opportunity, or an attitude or rationalization. They do not mean that fraud has occurred, but the auditor considers each one. Financial pressure on management, complex or unusual transactions, and attitudes such as excessive interest in the stock price point to fraudulent financial reporting. Employee behaviors such as living beyond one's means, refusing to take vacation, and guarding duties from others point to misappropriation, because the employee may be hiding a theft that a substitute would discover.
+
+</MultipleChoice>
 
 ---
 

@@ -23,6 +23,23 @@ A **guarantor** promises to pay if the debtor does not, and the terms of the gua
 
 A promise to answer for another person's debt must be **in writing** under the Statute of Frauds, unless the promisor's main purpose is to benefit itself (the **main purpose rule**).
 
+<MultipleChoice>
+
+Kodiak Corp. borrows \$90,000 from Polar Bank. Grizzly Inc. signs a written guaranty of payment for the loan, and Panda Industries signs a written guaranty of collection. Kodiak, which has enough assets to pay, misses a payment and is in default. Without suing Kodiak or notifying either guarantor, Polar Bank demands that both guarantors pay the loan. From which guarantor may Polar Bank collect at this point?
+
+- [o] Grizzly only
+  > A guarantor of payment, like a surety, is liable as soon as the debtor defaults, with no need for the creditor to notify it or sue the debtor first. A guarantor of collection is not.
+- Panda only
+  > This reverses the two kinds of guaranty. The guarantor of collection is the one the creditor reaches only after it has tried and failed to collect from the debtor.
+- Both Grizzly and Panda
+  > This treats every guarantor as primarily liable. Panda guaranteed collection, so Polar Bank must first try to collect from Kodiak before it can turn to Panda.
+- Neither, until the bank sues Kodiak
+  > Suing the debtor first is a condition only for a guarantor of collection. A guarantor of payment may be pursued as soon as the debtor defaults.
+
+The terms of a guaranty decide how quickly the creditor can come after the guarantor. A guarantor of payment, like a surety, is liable as soon as the debtor defaults, and the creditor need not notify it or sue the debtor first, so Polar Bank may collect from Grizzly now. A guarantor of collection is liable only after the creditor has tried and failed to collect from the debtor, for example by obtaining a judgment it cannot collect. Kodiak can pay, and the bank has not tried to collect from it, so Panda is not yet liable.
+
+</MultipleChoice>
+
 ### The Surety's Rights {/* #the-suretys-rights */}
 
 | Right | Description |
@@ -31,6 +48,23 @@ A promise to answer for another person's debt must be **in writing** under the S
 | **Reimbursement** | After paying, recover the amount paid from the debtor |
 | **Subrogation** | After paying, step into the creditor's shoes, including its rights in any collateral |
 | **Contribution** | After paying more than its share, recover the excess from co-sureties |
+
+<MultipleChoice>
+
+Kodiak Corp. borrows \$40,000 from Polar Bank, which takes a perfected security interest in Kodiak's delivery truck. Grizzly Inc. is the only surety on the loan. When Kodiak defaults, Grizzly pays Polar Bank the full \$40,000. The truck is worth \$25,000, and Kodiak has few other assets. Which of Grizzly's rights lets it enforce Polar Bank's security interest in the truck?
+
+- Reimbursement
+  > Reimbursement lets Grizzly recover the \$40,000 from Kodiak, but by itself it is only an unsecured claim. It does not give Grizzly the bank's rights in the truck.
+- [o] Subrogation
+  > A surety that pays the debt steps into the creditor's shoes, taking over the creditor's rights against the debtor, including its security interest in the collateral.
+- Exoneration
+  > Exoneration is a right a surety uses before it pays, asking a court to make the debtor pay a debt that is due. Grizzly has already paid.
+- Contribution
+  > Contribution lets a surety that paid more than its share recover the excess from co-sureties. Grizzly is the only surety, and contribution gives no rights in collateral.
+
+A surety that pays the creditor has two rights against the debtor. Reimbursement lets it recover what it paid, as an unsecured claim. Subrogation lets it step into the creditor's shoes, so Grizzly takes over Polar Bank's perfected security interest in the truck and can enforce it against Kodiak, which matters because Kodiak has few other assets. Exoneration is used before paying, and contribution runs against co-sureties.
+
+</MultipleChoice>
 
 ### The Surety's Defenses {/* #the-suretys-defenses */}
 
@@ -106,6 +140,23 @@ A security interest **attaches**, meaning it becomes enforceable against the deb
 1. The secured party has given **value** (for example, made the loan).
 2. The debtor has **rights in the collateral**.
 3. The debtor has **signed** a **security agreement** that describes the collateral, or the secured party has **possession** or **control** of the collateral. An electronic signature on an electronic record counts.
+
+<MultipleChoice>
+
+Bear Co. borrows \$10,000 from Kodiak Inc. to cover a cash shortfall. The parties orally agree that a painting Bear owns, worth \$15,000, will secure the loan, and Bear hands the painting to Kodiak to hold until the loan is repaid. Bear never signs a security agreement, and Kodiak never files a financing statement. Which of the following is correct about Kodiak's security interest in the painting?
+
+- It has not attached, because Bear never signed a security agreement.
+  > A signed security agreement is one way to meet the third requirement for attachment. The secured party's possession of the collateral is the other, and Kodiak has the painting.
+- It has attached but is unperfected, because Kodiak has not filed.
+  > Filing is the most common method of perfection, but not the only one. A security interest in goods can also be perfected by the secured party's possession.
+- It is perfected by possession but has not attached, because the agreement was oral.
+  > Perfection can never come before attachment. In any case, possession makes an oral security agreement enough for attachment.
+- [o] It has attached and is perfected, because Kodiak has possession of the painting.
+  > Kodiak gave value, Bear owns the painting, and Kodiak's possession takes the place of a signed agreement. The same possession perfects the interest.
+
+A security interest attaches when the secured party has given value, the debtor has rights in the collateral, and either the debtor has signed a security agreement or the secured party has possession or control of the collateral. Kodiak gave value by making the loan, Bear owns the painting, and Kodiak holds it, so the interest attached even though the agreement was oral. Possession is also a method of perfection for tangible collateral such as goods, so the interest is perfected without a filing for as long as Kodiak keeps the painting.
+
+</MultipleChoice>
 
 ### Perfection {/* #perfection */}
 
@@ -239,6 +290,23 @@ When the debtor has 12 or more creditors, an involuntary petition needs at least
 
 Filing a petition creates an **automatic stay** that immediately halts most collection efforts against the debtor and its property, including lawsuits, foreclosures, repossessions, wage garnishments, and collection calls and letters. The stay does **not** stop criminal proceedings or the collection of domestic support obligations (alimony and child support).
 
+<MultipleChoice>
+
+Ava, an individual, files a voluntary Chapter 7 petition on March 1. Several matters against her are under way on that date. Which of the following may continue after the filing without the bankruptcy court's permission?
+
+- A supplier's lawsuit to collect an unpaid invoice from Ava
+  > A lawsuit to collect a debt is the most basic action the automatic stay halts.
+- [o] A criminal prosecution of Ava for writing bad checks
+  > The automatic stay does not stop criminal proceedings, even when the conduct charged also gave rise to a debt.
+- A bank's repossession of Ava's car for missed loan payments
+  > The stay halts repossessions, including those by secured creditors. A secured creditor must ask the court for relief from the stay.
+- A wage garnishment by a creditor that won a judgment before the filing
+  > A judgment won before the filing does not let a creditor keep collecting. The stay halts wage garnishments along with other collection efforts.
+
+Filing a petition creates an automatic stay that immediately halts most collection efforts against the debtor and its property, including lawsuits, foreclosures, repossessions, wage garnishments, and collection calls and letters. It applies to secured and unsecured creditors alike, and to creditors that already hold judgments. The stay does not stop criminal proceedings or the collection of domestic support obligations, so only the prosecution for writing bad checks may go on.
+
+</MultipleChoice>
+
 ### The Three Main Chapters {/* #the-three-main-chapters */}
 
 **Chapter 7 (liquidation).** A **trustee** collects the debtor's nonexempt property, sells it, and distributes the proceeds to creditors in the order of priority below. An individual debtor keeps **exempt property** (such as a homestead exemption, household goods, and tools of the trade) and usually receives a **discharge** of most remaining debts. Under the **Bankruptcy Abuse Prevention and Consumer Protection Act of 2005 (BAPCPA)**, an individual with primarily consumer debts whose income is above the state median must pass a **means test**. A debtor who can afford to repay a meaningful part of the debts is presumed to be abusing Chapter 7 and is generally steered to Chapter 13.
@@ -246,6 +314,23 @@ Filing a petition creates an **automatic stay** that immediately halts most coll
 **Chapter 11 (reorganization).** Used mainly by businesses to restructure their debts while continuing to operate. The debtor usually stays in control as **debtor in possession**. A **plan of reorganization** must be proposed and confirmed by the court. Small businesses can use a simpler version under **Subchapter V**.
 
 **Chapter 13 (adjustment of debts of an individual).** Available only to **individuals with regular income** whose debts fall under limits that are adjusted every three years. The debtor keeps their property and pays creditors from future income under a **3- to 5-year plan**.
+
+<MultipleChoice>
+
+Each of the following debtors is behind on its debts and wants to keep its property while repaying creditors over time from future income. Which of them may file a petition under Chapter 13?
+
+- [o] Ava, a salaried individual whose debts are within the limits
+  > Chapter 13 is available to individuals with regular income whose debts fall under the limits, and a salary is regular income.
+- Ben, an individual who has no job or other source of regular income
+  > Ben is an individual, but Chapter 13 requires regular income, because the plan pays creditors from future income. Ben could file under Chapter 7.
+- Grizzly Partners, a partnership that earns steady consulting fees
+  > Steady income is not enough: Chapter 13 is only for individuals. A partnership that wants to reorganize would use Chapter 11.
+- Polar Co., a corporation that earns steady revenue from its stores
+  > Chapter 13 is only for individuals. A corporation that wants to keep operating while it restructures its debts files under Chapter 11, often under Subchapter V if it is small.
+
+Chapter 13, the adjustment of debts of an individual, is available only to individuals with regular income whose debts fall under limits that are adjusted every three years. The debtor keeps their property and pays creditors from future income under a 3- to 5-year plan. Ava meets every requirement. Ben is an individual but has no regular income, and a partnership and a corporation are not individuals, whatever their income; businesses restructure under Chapter 11 instead.
+
+</MultipleChoice>
 
 ### Distribution of the Debtor's Property {/* #distribution-of-the-debtors-property */}
 

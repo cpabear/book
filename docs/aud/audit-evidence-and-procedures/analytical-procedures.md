@@ -72,6 +72,23 @@ The auditor decides whether an analytical procedure suits the assertion and the 
 
 Analytical procedures alone are rarely enough for a **significant risk**. When the auditor responds to a significant risk only with substantive procedures, those procedures must include tests of details, and PCAOB standards require tests of details for every significant risk.
 
+<MultipleChoice>
+
+In the audit of Polar Inc., a nonissuer, the auditor identifies a significant risk that sales are recorded in Year 2 for goods shipped in Year 3. The auditor does not plan to rely on controls over shipping and billing and will respond with substantive procedures only. Polar's monthly sales follow a stable seasonal pattern. Which of the following responses meets AICPA standards?
+
+- Substantive analytical procedures alone, if they are precise enough
+  > Analytical procedures alone are rarely enough for a significant risk, and when the response is substantive procedures only, tests of details are required. A stable seasonal pattern does not change that.
+- [o] Tests of details, alone or with substantive analytical procedures
+  > When the auditor responds to a significant risk only with substantive procedures, those procedures must include tests of details, such as matching shipping documents to sales recorded near year-end.
+- The planning analytics, updated with the year-end amounts
+  > Risk assessment analytics use high-level data and are not precise. Updating them does not turn them into tests of details.
+- Inquiries of the sales manager, confirmed by the controller
+  > Inquiry alone does not provide sufficient appropriate evidence for a significant risk, even when a second employee agrees.
+
+Analytical procedures suit large volumes of transactions with predictable relationships, which is why they often fit income statement accounts. But they are rarely enough for a significant risk. When the auditor responds to a significant risk with substantive procedures only, those procedures must include tests of details, and PCAOB standards require tests of details for every significant risk. For a cutoff risk, the auditor would compare shipping documents for shipments near year-end with the period in which the sales were recorded. A precise analytical procedure may supplement those tests but cannot replace them.
+
+</MultipleChoice>
+
 ### Step 2: Evaluate the Reliability of the Data {/* #step-2-evaluate-the-reliability-of-the-data */}
 
 The expectation is only as good as the data it is built on. The auditor considers:
@@ -80,6 +97,23 @@ The expectation is only as good as the data it is built on. The auditor consider
 - The **comparability** of the data (industry averages may not fit an entity with an unusual product mix)
 - The **nature and relevance** of the data (budgets prepared to be achievable, or prepared as stretch goals)
 - The **controls** over preparing the data, and whether the data were themselves audited or tested
+
+<MultipleChoice>
+
+Grizzly Inc. runs a chain of grocery stores whose staff, unlike most of the industry's, is mostly part-time. Its auditor plans a substantive analytical procedure for wages expense and is choosing the data for the expectation. Which source would give the most reliable basis for the expectation?
+
+- Average wages per worker published by a national trade group
+  > External data are generally reliable, but an industry average may not be comparable to Grizzly's mostly part-time workforce.
+- The monthly wage budget management set as a stretch goal
+  > A budget prepared as a stretch goal shows what management hopes for, not what it expects, so it is a weak basis for an expectation.
+- A headcount summary the payroll clerk prepared, never tested
+  > Data prepared by the employee who records payroll, with no tested controls or audit work behind it, is not reliable enough to build an expectation on.
+- [o] Tested timekeeping hours times union contract pay rates
+  > Hours from a system whose controls the auditor tested, multiplied by rates set in a contract with a third party, fit Grizzly's own workforce and come from reliable sources.
+
+An expectation is only as good as the data behind it. The auditor considers the source (independent external sources are generally more reliable), comparability, nature and relevance (a stretch budget is not a prediction), and the controls over the data or whether they were tested. Timekeeping hours from a system with tested controls, priced at rates fixed in the union contract, give a reliable and relevant basis. The trade group's figures are external but do not fit a mostly part-time workforce.
+
+</MultipleChoice>
 
 ### Step 3: Develop an Expectation {/* #step-3-develop-an-expectation */}
 
@@ -122,6 +156,23 @@ The auditor investigates any difference above the threshold. AU-C 520 also requi
 A difference that cannot be explained and corroborated means the procedure has not provided the planned assurance. The auditor treats it as a potential misstatement, evaluates it with the other misstatements found in the audit, and usually performs tests of details on the account.
 
 For every substantive analytical procedure, AU-C 520 requires the auditor to document the expectation and the factors considered in developing it, the results of the comparison, and any additional procedures performed on significant differences and their results. PCAOB AS 2305 requires the same documentation when a substantive analytical procedure is the principal procedure for a significant assertion.
+
+<MultipleChoice>
+
+Bear Co. pays its sales staff commissions of 5% of sales. In Year 2, Bear doubled its sales force, and sales rose from \$8,000,000 to \$10,000,000. Recorded commission expense was \$400,000 in Year 1 and \$402,000 in Year 2. The auditor will investigate any change from the prior year greater than \$30,000. What should the auditor do?
+
+- [o] Investigate, since flat commissions conflict with higher sales
+  > AU-C 520 requires investigating relationships that are inconsistent with other relevant information, even when the amount is close to expectations. Commissions of 5% of \$10,000,000 would be about \$500,000.
+- Accept the expense, since its change is within the \$30,000 threshold
+  > Passing the trend comparison is not enough. An expected change that did not happen, here commissions that did not rise with sales, is itself a warning sign.
+- Accept the expense once management gives a reasonable explanation
+  > An explanation alone is not evidence. The auditor must corroborate it, for example with commission agreements and payroll records.
+- Propose an adjustment of \$98,000 to commission expense
+  > The \$98,000 gap (\$500,000 - \$402,000) is not yet a misstatement. The auditor first inquires and corroborates; only a difference that cannot be explained is treated as a potential misstatement.
+
+With commissions at 5% of sales, expected commission expense is 5% × \$10,000,000 = \$500,000, yet recorded expense barely moved. The \$2,000 change from Year 1 passes the \$30,000 threshold, but AU-C 520 also requires the auditor to investigate fluctuations or relationships that are inconsistent with other relevant information, and the absence of an expected change is a warning sign. The auditor inquires of management, corroborates the explanation with evidence, and performs other procedures if it cannot be corroborated. A difference that remains unexplained is treated as a potential misstatement.
+
+</MultipleChoice>
 
 ### Worked Example {/* #worked-example */}
 

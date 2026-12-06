@@ -89,6 +89,34 @@ Grizzly Inc. reports the following for the year:
 
 Each column foots to the ending balance on the balance sheet, and the Total column must equal both the sum of the ending balances across the bottom row and the beginning total plus every row. Checking both directions is the fastest way to catch a posting error.
 
+<MultipleChoice>
+
+Kodiak Corp. reported total stockholders' equity of \$1,200,000 at January 1, Year 2. During Year 2, it reported the following:
+
+| Item | Amount |
+|---|---:|
+| Net income | \$250,000 |
+| Other comprehensive loss, net of tax | 15,000 |
+| Common stock issued for cash | 90,000 |
+| Cash dividends declared, of which \$20,000 was unpaid at December 31, Year 2 | 70,000 |
+| 10% stock dividend distributed, recorded at fair value | 60,000 |
+| Treasury stock purchased | 35,000 |
+
+What amount should Kodiak report as total stockholders' equity at December 31, Year 2?
+
+- \$1,360,000
+  > This subtracts the stock dividend. It moves \$60,000 from retained earnings to common stock and additional paid-in capital, so it changes two columns but not the total.
+- [o] \$1,420,000
+  > Beginning equity, plus net income and the stock issued, less the other comprehensive loss, the dividends declared, and the treasury stock purchased.
+- \$1,435,000
+  > This leaves out the other comprehensive loss. OCI flows into the AOCI column, which is part of total equity.
+- \$1,440,000
+  > This subtracts only the \$50,000 of dividends paid. Equity decreases when a dividend is declared; the unpaid \$20,000 is a liability, dividends payable.
+
+The Total column equals the beginning total plus every row: \$1,200,000 + \$250,000 - \$15,000 + \$90,000 - \$70,000 - \$35,000 = \$1,420,000. The stock dividend has its own row, but its entries in retained earnings and contributed capital offset, so it adds nothing to the total. Footing each column to the balance sheet and cross-footing the bottom row to this total is the check on the work.
+
+</MultipleChoice>
+
 ### The Retained Earnings Column {/* #the-retained-earnings-column */}
 
 The retained earnings column works as its own mini-statement:

@@ -48,6 +48,23 @@ A change to gross income flows through AGI to every deduction that depends on it
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Ivan and Ella itemize deductions on their 2026 joint return, and their AGI is \$120,000. They paid \$6,000 of unreimbursed medical expenses during the year. The software displays a diagnostic: "Medical expenses were entered, but Schedule A, line 4 is zero." What should the reviewer do?
+
+- Enter \$6,000 on Schedule A, line 4, over the computed amount
+  > This overrides a computed line to clear the message. Medical expenses are deductible only above 7.5% of AGI, here \$9,000, so the override overstates deductions.
+- [o] Leave the deduction at zero and note why it is correct
+  > The \$6,000 is below the \$9,000 floor (7.5% of \$120,000), so zero is right. A message cleared without a change gets a short note explaining why.
+- Suppress the message, since the computed deduction is correct
+  > The deduction is right, but suppressing the message leaves no record of why. When an item is already correct, the reviewer leaves it and documents the reason.
+- Move the \$6,000 to Schedule 1 as an adjustment to income
+  > Medical expenses are an itemized deduction, not an adjustment to income. Moving them to Schedule 1 would understate AGI.
+
+Working the message means tracing the amount to its source and classifying it. Medical expenses are an itemized deduction only to the extent they exceed 7.5% of AGI: 7.5% × \$120,000 = \$9,000, so the couple's \$6,000 produces no deduction, and line 4 is correctly zero. When the item is already right, the reviewer leaves it and writes a short note. Overriding a computed line, deleting an information return, or suppressing the message is never the way to clear one.
+
+</MultipleChoice>
+
 ### Information Returns That Do Not Match {/* #information-returns-that-do-not-match */}
 
 Many messages come from a mismatch between the return and an information return. Three situations come up again and again, and each has a set way to handle it.
@@ -70,6 +87,23 @@ Gus and his sister own a joint savings account at Kodiak Bank. Gus's 2026 Form 1
   > No adjustment to income exists for interest that belongs to someone else. The nominee amount is subtracted on Schedule B itself, before taxable interest reaches line 2b.
 
 Income from property is taxed to the owner of the property, so Gus owes tax only on the \$600 earned on his own money. Because the bank reported all \$2,400 under his number, he lists the full amount on Schedule B, subtracts \$1,800 on a line labeled "Nominee Distribution," and carries \$600 to line 2b. He should also give his sister a Form 1099-INT for the \$1,800, so that she reports it on her own return.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Nico's draft 2026 return reports only the \$52,000 of wages on his Form W-2. His records show that he also received \$1,800 of cash tips that he did not report to his employer, \$250 of staking rewards on a digital asset, for which no information return was issued, and a \$3,000 birthday gift from his grandmother. What should Nico's gross income be?
+
+- \$52,000
+  > This is the draft's figure, which includes only income reported on an information return. Income is taxable whether or not anyone reports it.
+- \$53,800
+  > This leaves out the staking rewards, as if digital assets were taxed only when sold. Staking rewards are ordinary income at their fair market value when received.
+- [o] \$54,050
+  > Gross income includes the wages, the cash tips, and the staking rewards, none of which needs a form to be taxable. The gift is excluded.
+- \$57,050
+  > This includes the gift from his grandmother. Gifts are excluded from gross income under §102.
+
+A missing Form 1099 is never a reason to leave income off the return. Cash tips are compensation whether or not they were reported to the employer, and staking rewards are ordinary income when received, even though no Form 1099-DA reports them. Gross income is \$52,000 + \$1,800 + \$250 = \$54,050. The gift is excluded, so it does not appear on the return at all.
 
 </MultipleChoice>
 
@@ -207,6 +241,23 @@ All of Tess's traditional IRAs are combined: \$30,000 + \$100,000 at year-end, p
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Rae, age 45, opened a Roth IRA in 2015 and has made \$20,000 of regular contributions to it. She has made no conversions and taken no earlier distributions. In 2026, when the account is worth \$32,000, she withdraws \$26,000 to buy a boat. She is not disabled. The draft return reports the whole \$26,000 as taxable. What is the taxable amount of Rae's distribution?
+
+- [o] \$6,000
+  > Roth IRA contributions come out first, tax free. The first \$20,000 is a return of Rae's contributions, and only the other \$6,000, from earnings, is taxable.
+- \$9,750
+  > This applies the pro rata rule for traditional IRAs, taxing 37.5% of the withdrawal. A Roth IRA distribution recovers all contributions first.
+- \$12,000
+  > This takes all of the account's earnings out first. For a Roth IRA, contributions come out first, and earnings only after them.
+- \$26,000
+  > This is the draft's figure. A Roth IRA distribution that is not qualified is taxable only to the extent it exceeds the owner's contributions.
+
+Rae is under 59½ and not disabled, so the distribution is not qualified, and the ordering rules matter. Unlike a traditional IRA, a Roth IRA returns contributions first: the first \$20,000 is tax free, and the remaining \$6,000 comes from earnings and is taxable. Because she is under 59½, the \$6,000 also bears the 10% additional tax of \$600. Form 8606 shows the computation.
+
+</MultipleChoice>
+
 ### Wages on Form W-2 {/* #wages-on-form-w-2 */}
 
 Line 1a takes box 1 of each Form W-2, and box 1 is already net of the pay that is excluded from income tax: elective deferrals to a 401(k) or 403(b) plan (box 12, code D or E), employer HSA contributions (code W), and pretax health premiums. Boxes 3 and 5, Social Security and Medicare wages, are often higher, because elective deferrals are still subject to payroll taxes. The other box 12 codes need the same care. Code C, the taxable cost of group-term life coverage over \$50,000, is already included in box 1. Code DD, the cost of employer-sponsored health coverage, is reported for information only and is never taxable. A draft that uses box 5, or adds box 12 amounts to box 1, overstates wages.
@@ -270,6 +321,23 @@ Box 1a, \$5,000, goes on line 3b, with the \$3,500 from box 1b on line 3a to sho
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Ned's 2026 Form 1099-DIV from Sun Bear Securities reports \$2,000 of total ordinary dividends in box 1a, of which \$1,500 is qualified dividends in box 1b, and a \$3,000 nondividend distribution in box 3. Before the distribution, Ned's basis in the shares, which he has held for six years, was \$1,800. The draft return reports \$5,000 of ordinary dividends. What total amount from this form should be included in Ned's gross income?
+
+- \$2,000
+  > This treats the whole nondividend distribution as a return of capital. It reduces basis only to zero, and the \$1,200 beyond Ned's basis is capital gain.
+- [o] \$3,200
+  > Ned includes the \$2,000 of ordinary dividends and the \$1,200 of the nondividend distribution that exceeds his \$1,800 basis.
+- \$4,700
+  > This adds box 1b to box 1a. Qualified dividends are part of total ordinary dividends, so adding them counts \$1,500 twice.
+- \$5,000
+  > This is the draft's figure, which taxes the nondividend distribution as a dividend. It is a return of capital up to Ned's basis.
+
+Box 1a, \$2,000, goes on line 3b, with the \$1,500 from box 1b on line 3a. The \$3,000 in box 3 is a return of capital: the first \$1,800 reduces Ned's basis to zero, and the other \$1,200 is long-term capital gain, because he has held the shares for more than a year. Gross income from the form is \$2,000 + \$1,200 = \$3,200, and Ned's basis in the shares is now zero.
+
+</MultipleChoice>
+
 ### Sales Reported on Form 1099-B {/* #sales-reported-on-form-1099-b */}
 
 Form 1099-B reports the proceeds of each sale and, for a covered security (generally stock acquired in 2011 or later), the basis as well. Basis is where reviews find errors. For a noncovered security the broker may leave the basis blank, and a draft that treats the blank as zero taxes the whole proceeds. A broker also may not know the basis rules that apply to the taxpayer: inherited shares take their fair market value at the date of death and are always long-term, and gifted shares generally take the donor's basis and holding period. The taxpayer reports each sale on Form 8949 with the correct basis and, when the broker reported a wrong basis to the IRS, an adjustment (code B) that explains the difference.
@@ -288,6 +356,23 @@ Lena inherited 500 shares of Polar Co. stock from her uncle, who died on March 3
   > This is the draft's figure, which treats the blank basis as zero. A noncovered security still has a basis, and the taxpayer must supply it.
 
 Lena's basis is the \$40,000 fair market value at her uncle's death, so her gain is \$43,000 - \$40,000 = \$3,000. The gain is long-term automatically, even though she held the shares for less than six months. Because the broker did not report a basis, Lena reports the sale on Form 8949 as a long-term sale with basis not reported to the IRS (box E), entering the \$40,000 basis herself. The correction cuts the draft's gain by \$40,000 and changes its character.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In June 2026, Bea's mother gave her 400 shares of Grizzly Inc. stock that the mother had bought in 2009 for \$10,000. The shares were worth \$14,000 on the date of the gift, and no gift tax was paid. Bea sold them in August 2026 for \$16,000. The broker's Form 1099-B reports the \$16,000 of proceeds, marks the shares as a noncovered security, and leaves the basis blank, and the draft return reports a \$16,000 short-term gain. What gain should Bea report, and what is its holding period, respectively?
+
+- \$2,000; long-term
+  > This uses the \$14,000 value at the date of the gift as basis, which is the rule for inherited property. A gift recipient generally takes the donor's basis.
+- \$6,000; short-term
+  > This uses the right basis but measures the holding period from the gift. When Bea takes her mother's basis, her mother's holding period tacks on.
+- [o] \$6,000; long-term
+  > Bea takes her mother's \$10,000 basis and her mother's holding period, which began in 2009.
+- \$16,000; short-term
+  > This is the draft's figure, which treats the blank basis as zero. A noncovered security still has a basis, and the taxpayer must supply it.
+
+Gifted shares generally take the donor's basis and holding period. The shares were worth more than the mother's basis at the date of the gift, so no special loss rule applies: Bea's basis is \$10,000, her gain is \$16,000 - \$10,000 = \$6,000, and it is long-term because the holding period runs from 2009. She reports the sale on Form 8949 as a long-term sale with basis not reported to the IRS, entering the \$10,000 basis herself. The correction cuts the draft's gain by \$10,000 and changes its character.
 
 </MultipleChoice>
 
@@ -312,6 +397,23 @@ The fees are business income, so they move to Schedule C, where the \$4,000 of e
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Tia teaches high school full time. In 2026, a local business paid her \$1,500 to judge a single art contest and issued her a Form 1099-NEC. She has never done this kind of work before and does not plan to again. The draft return reports the \$1,500 on Schedule C, with self-employment tax on Schedule SE. Where should the fee be reported?
+
+- On Schedule C, with self-employment tax
+  > This is the draft's treatment. Schedule C is for a trade or business carried on regularly for profit, and a single paid task is not one.
+- On Schedule 1, line 8j, as hobby income
+  > Line 8j is for an activity not engaged in for profit. Tia judged the contest to be paid, so this is not a hobby.
+- On Form 1040, line 1a, as wages
+  > Tia is not the business's employee, and no Form W-2 was issued. Line 1a is for wages.
+- [o] On Schedule 1, line 8z, as other income
+  > The fee is taxable, but it does not come from a business and has no line of its own, so it belongs on line 8z, with no self-employment tax.
+
+Form 1099-NEC tells the reviewer that the fee was paid to someone who is not an employee, not that it is business income. Fees belong on Schedule C only when the work is a trade or business, carried on regularly for profit. A one-time task is not, so the \$1,500 is other income on Schedule 1, line 8z. Removing Schedule C and Schedule SE also removes the self-employment tax and the adjustment for half of it.
+
+</MultipleChoice>
+
 ### Unemployment and Tax Refunds on Form 1099-G {/* #unemployment-and-tax-refunds-on-form-1099-g */}
 
 Form 1099-G reports payments from a government. Box 1, unemployment compensation, is fully taxable on Schedule 1. Box 2, a refund of state or local income tax, is taxable only under the tax benefit rule (see [Gross Income](./gross-income.md#the-tax-benefit-rule)): not at all if the taxpayer took the standard deduction in the year the tax was paid, and only to the extent the earlier deduction reduced tax if he or she itemized. Box 4, federal income tax withheld, is a payment credited against the tax; the amount in box 1 already includes it. So before entering box 2, the reviewer needs last year's return.
@@ -330,6 +432,23 @@ Hal's 2026 Form 1099-G reports \$6,000 of unemployment compensation in box 1, a 
   > This is the draft's figure, which treats every amount on the form as income. Only box 1 is income here.
 
 Unemployment compensation is fully taxable, so the \$6,000 in box 1 is income. A state income tax refund is income only to the extent the tax deducted in the earlier year reduced federal tax, and Hal took the standard deduction for 2025, so none of the \$900 is taxable. The \$600 in box 4 was withheld from the \$6,000 and goes on the return as a payment. Gross income from the form is \$6,000, and the draft overstates it by \$1,500.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Ivy's 2026 Form 1099-G reports \$4,000 of unemployment compensation in box 1 and a \$1,800 refund of 2025 state income tax in box 2. On her 2025 return, Ivy, who files single, itemized deductions of \$17,000, including \$9,000 of state and local taxes, when her standard deduction would have been \$15,750. The draft return includes \$5,800 from this form. What amount from this form should be included in Ivy's 2026 gross income?
+
+- \$4,000
+  > This excludes the whole refund, as if Ivy had taken the standard deduction. She itemized, and her deduction gave her a \$1,250 benefit over the standard deduction.
+- \$4,550
+  > This includes the \$550 of the refund that gave Ivy no tax benefit (\$1,800 - \$1,250). That is the excluded part; the \$1,250 that did reduce her tax is the included part.
+- [o] \$5,250
+  > Ivy includes the \$4,000 of unemployment compensation and \$1,250 of the refund, the lesser of the refund or the excess of her 2025 itemized deductions over her standard deduction.
+- \$5,800
+  > This is the draft's figure, which includes the whole refund. Only the part of the refund that reversed a deduction that reduced her tax is income.
+
+Unemployment compensation is fully taxable, so the \$4,000 in box 1 is income. Under the tax benefit rule, the \$1,800 refund is income only to the extent the 2025 deduction reduced tax: the lesser of the refund or the \$17,000 - \$15,750 = \$1,250 by which her itemized deductions exceeded the standard deduction. Her \$9,000 of taxes was far below the SALT cap, so the cap does not matter. Gross income from the form is \$4,000 + \$1,250 = \$5,250.
 
 </MultipleChoice>
 
@@ -354,6 +473,23 @@ Form 8889 sorts the \$5,000: \$3,200 paid qualified medical expenses of Rosa and
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Ted, age 67, receives a 2026 Form 1099-SA reporting \$6,000 of distributions from his HSA. He used \$2,500 to pay his wife's dental bills and \$3,500 to replace the roof on their home. He is not disabled. The draft return reports nothing from the form. What amount should Ted include in gross income, and what is his additional tax on the distribution, respectively?
+
+- \$0; \$0
+  > This is the draft's treatment, as if every HSA distribution after 65 were tax free. At 65 the additional tax ends, but a nonmedical distribution is still income.
+- [o] \$3,500; \$0
+  > The \$2,500 for his wife's dental care is excluded. The \$3,500 spent on the roof is income, but Ted is over 65, so it bears no additional tax.
+- \$3,500; \$700
+  > This applies the 20% additional tax. It does not apply once the account holder is 65 or older.
+- \$6,000; \$0
+  > This treats the wife's dental bills as nonqualified. HSA distributions are excluded when they pay the medical expenses of the account holder's spouse.
+
+Form 8889 sorts the \$6,000: the \$2,500 that paid qualified medical expenses of Ted's spouse is excluded, and the \$3,500 used for the roof is included in gross income on Schedule 1. Because Ted is 65 or older, the nonmedical part does not bear the 20% additional tax, so the correction adds \$3,500 of income and no additional tax.
+
+</MultipleChoice>
+
 ### Gambling Winnings on Form W-2G {/* #gambling-winnings-on-form-w-2g */}
 
 Form W-2G reports gambling winnings above set thresholds, but all gambling winnings are income whether or not a form was issued. Winnings go on Schedule 1 in full. Losses are never netted against them there: they are an itemized deduction on Schedule A, limited to the year's winnings, and starting in 2026 only 90% of losses count (see [Adjustments and Deductions](./adjustments-and-deductions.md#gambling-losses)). A taxpayer who takes the standard deduction gets no deduction for gambling losses at all. A draft that nets losses against winnings understates AGI and can give a taxpayer who does not itemize a deduction the law does not allow.
@@ -372,6 +508,23 @@ Abe and Lin file jointly for 2026. A Form W-2G reports \$12,000 of slot machine 
   > This deducts all of the losses, the rule before 2026. Even then, itemized deductions of \$28,000 would fall short of the \$32,200 standard deduction.
 
 Gambling winnings are gross income in full, so Schedule 1 should show \$12,000. Losses are deductible only as an itemized deduction, at 90% starting in 2026 and limited to winnings: 90% × \$10,000 = \$9,000. Even with them, itemized deductions would be \$27,000, below the \$32,200 standard deduction, so the couple takes the standard deduction and gets no benefit from the losses. Correcting the draft raises AGI and taxable income by \$10,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Cora, who files single, itemizes deductions for 2026. A Form W-2G reports \$8,000 of lottery winnings, and her records show \$12,000 of gambling losses for the year. Her other itemized deductions total \$30,000, and the 2026 standard deduction for a single filer is \$16,100. The draft return deducts \$12,000 of gambling losses on Schedule A. What deduction for gambling losses should the return claim?
+
+- \$7,200
+  > This applies the 90% to the winnings. The 90% applies to the losses, and the result is then limited to the winnings.
+- [o] \$8,000
+  > Ninety percent of the losses is \$10,800, but the deduction cannot exceed the \$8,000 of winnings.
+- \$10,800
+  > This takes 90% of the losses but skips the limit. Gambling losses are deductible only up to the year's winnings.
+- \$12,000
+  > This is the draft's figure, which deducts every dollar of losses. Starting in 2026 only 90% of losses count, and the deduction cannot exceed winnings.
+
+Gambling losses are an itemized deduction, and starting in 2026 only 90% of them count: 90% × \$12,000 = \$10,800. The deduction is then limited to the year's winnings, \$8,000, and the excess cannot be carried to another year. With \$30,000 of other itemized deductions, Cora still itemizes, so the correction lowers her deduction by \$4,000 and raises taxable income by the same amount.
 
 </MultipleChoice>
 

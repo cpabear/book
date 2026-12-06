@@ -45,6 +45,30 @@ Internally developed intangibles are generally expensed as incurred, because the
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Panda Industries' patent had a cost of \$150,000 and accumulated amortization of \$60,000 at December 31, Year 2, after Year 2 amortization was recorded. During Year 2, Panda paid \$25,000 in legal fees to defend the patent against a competitor's claim that it was invalid. On December 31, Year 2, the court ruled the patent invalid, and Panda does not plan to appeal. What amount should Panda report as the patent, net of accumulated amortization, in its December 31, Year 2, balance sheet?
+
+- [o] \$0
+  > The defense failed, so the patent no longer gives Panda an exclusive right. Panda writes off its \$90,000 carrying amount and expenses the \$25,000 of legal fees.
+- \$25,000
+  > This writes off the patent but keeps the legal fees as an asset, as if patent legal costs were always capitalized. The costs of defending a patent are capitalized only when the defense succeeds.
+- \$90,000
+  > This expenses the legal fees but keeps the patent on the books. A patent ruled invalid has no future benefit, so its carrying amount is written off.
+- \$115,000
+  > This capitalizes the legal fees and keeps the patent, the treatment for a successful defense. Here the defense failed.
+
+The legal costs of a successful defense are capitalized because they protect a right that still has value. When the defense fails, the costs are expensed and the patent is written off. Panda charges \$115,000 to Year 2 income: the \$25,000 of legal fees and a \$90,000 loss on the patent (\$150,000 - \$60,000).
+
+```journal
+Dec 31, Year 2
+Dr. Accumulated amortization (patent)[ca] 60,000
+Dr. Loss on patent write-off[lo] 90,000
+    Cr. Patent[a] 150,000
+```
+
+</MultipleChoice>
+
 ## Finite-Lived Intangibles: Amortization {/* #finite-lived-intangibles-amortization */}
 
 A finite-lived intangible is amortized over the **shorter of** its economic life and its legal life. Use the **straight-line method** unless another pattern better reflects how the benefits are used up. Intangibles usually have no residual value, so the entire cost is generally amortized.
@@ -90,6 +114,23 @@ Bear amortizes the patent over its 8-year useful life, the shorter of the useful
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. bought a patent for \$96,000. The patent had 15 years of legal life remaining, and Bear expected it to provide benefits for 8 years. Bear amortizes the patent on a straight-line basis with no residual value. On January 1, Year 4, Bear decided to replace the patented process sooner than planned and revised the patent's remaining useful life to 3 years. The patent's carrying amount is recoverable. What amount should Bear report as patent amortization expense for Year 4?
+
+- \$12,000
+  > This keeps the original amortization (\$96,000 ÷ 8). A revised useful life changes amortization from the date of the revision.
+- [o] \$20,000
+  > The carrying amount at January 1, Year 4, is \$60,000 (\$96,000 less three years at \$12,000), amortized over the 3 years that remain.
+- \$28,000
+  > This applies the revised 6-year total life from the start and catches up the difference in Year 4: \$16,000 for Year 4 plus \$12,000 for Years 1 to 3. A change in estimate is applied prospectively, with no catch-up.
+- \$32,000
+  > This spreads the original \$96,000 cost over the 3 remaining years, ignoring the \$36,000 already amortized. Only the remaining carrying amount is left to amortize.
+
+A change in useful life is a change in estimate, applied prospectively. Bear amortized \$12,000 a year for Years 1 through 3 over the 8-year useful life, the shorter of the useful and legal lives, leaving \$60,000. From Year 4, that amount is spread over the 3 remaining years: \$60,000 ÷ 3 = \$20,000. Earlier years are not restated.
+
+</MultipleChoice>
+
 ## Impairment of Finite-Lived Intangibles {/* #impairment-of-finite-lived-intangibles */}
 
 Finite-lived intangibles follow the **same two-step test** as property, plant, and equipment (PP&E) under Accounting Standards Codification (ASC) 360. When a triggering event suggests the carrying amount may not be recoverable, compare the carrying amount with the **undiscounted** future cash flows. If the cash flows are lower, write the asset down to **fair value**.
@@ -117,6 +158,23 @@ On January 1, Year 1, Grizzly Inc. bought a patent for \$180,000. The patent had
   > This compares fair value with the patent's original cost. The recoverability test and any loss use the carrying amount, cost less accumulated amortization.
 
 The patent is amortized over the shorter of its useful and legal lives, 10 years, at \$18,000 a year, so its carrying amount at December 31, Year 3, is \$126,000. Because the undiscounted future cash flows (\$130,000) exceed that amount, the carrying amount is recoverable, and Grizzly recognizes no impairment loss, even though fair value is lower. Grizzly continues to amortize the \$126,000 over the remaining 7 years.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Grizzly Inc. bought a patent for \$90,000 and began amortizing it on a straight-line basis over its 9-year useful life, which is shorter than its legal life. At December 31, Year 4, after recording Year 4 amortization, Grizzly tested the patent for recoverability because sales of the patented product had fallen. The patent's undiscounted future cash flows were \$45,000, its fair value was \$35,000, and its remaining useful life was still 5 years. By December 31, Year 5, its fair value had recovered to \$48,000. What amount should Grizzly report as the carrying amount of the patent in its December 31, Year 5, balance sheet?
+
+- \$25,000
+  > This keeps amortizing at the original \$10,000 a year. After the write-down, the \$35,000 new basis is amortized over the 5 remaining years, \$7,000 a year.
+- [o] \$28,000
+  > The patent is written down to its \$35,000 fair value at December 31, Year 4, and Year 5 amortization of \$7,000 (\$35,000 ÷ 5) leaves \$28,000.
+- \$36,000
+  > This writes the patent down to its \$45,000 of undiscounted cash flows. Those cash flows only decide whether the patent is impaired; the write-down is to fair value.
+- \$48,000
+  > This writes the patent back up to its recovered fair value. Under U.S. GAAP, an impairment loss on an intangible held for use is never reversed.
+
+At December 31, Year 4, the carrying amount is \$50,000 (\$90,000 less four years at \$10,000). The undiscounted cash flows of \$45,000 do not recover it, so Grizzly writes the patent down to its \$35,000 fair value, a \$15,000 loss. The \$35,000 becomes the new cost basis, amortized over the 5 remaining years at \$7,000 a year, and the later recovery in fair value is not recognized.
 
 </MultipleChoice>
 
@@ -316,6 +374,31 @@ Two categories of cost look like they create long-term benefits but are expensed
 
 **Research and development costs** (ASC 730) are expensed as incurred, including salaries, materials, contract research performed by others, and a reasonable allocation of indirect costs. Equipment and facilities bought for R&D are capitalized only if they have an **alternative future use**; the depreciation on them is then R&D expense. Items with no alternative future use are expensed when acquired. Intangible R&D acquired in a business combination is the main exception: it is recognized at fair value as an indefinite-lived intangible until the project is completed or abandoned. R&D is covered in depth in BAR; see [Research and Development Costs](../../bar/technical-accounting-assets-and-revenue/research-and-development-costs.md).
 
+<MultipleChoice>
+
+In Year 2, Kodiak Corp. prepared to open a new distribution center, which began operating on January 2, Year 3. Before the opening, Kodiak incurred the following costs:
+
+| Cost | Amount |
+|---|---:|
+| Conveyor equipment for the center | \$300,000 |
+| Training the center's new employees | 40,000 |
+| Rent on the building for the months before the opening | 25,000 |
+
+On its tax return, Kodiak will amortize the training and rent over 15 years as start-up costs. Ignore depreciation. What amount should Kodiak report as expense in Year 2 for these costs?
+
+- \$0
+  > This defers the start-up costs as an asset, as the tax return does. For financial reporting, start-up costs are expensed as incurred.
+- \$25,000
+  > This capitalizes the training as a cost of getting the center ready. Training prepares people, not an asset, and it is a start-up cost, expensed as incurred.
+- [o] \$65,000
+  > The training (\$40,000) and the rent before the opening (\$25,000) are start-up costs, expensed as incurred. The equipment is capitalized.
+- \$365,000
+  > This treats the equipment as a start-up cost. The cost of buying long-lived assets is capitalized as property, plant, and equipment, even when the assets are bought for a new facility.
+
+Start-up costs, such as training new employees and paying rent before a new facility opens, are expensed as incurred under ASC 720, even though tax law lets them be amortized. The equipment is not a start-up cost: Kodiak capitalizes it as property, plant, and equipment at \$300,000 and depreciates it once it is placed in service.
+
+</MultipleChoice>
+
 ## Crypto Assets {/* #crypto-assets */}
 
 A **crypto asset** (such as bitcoin or ether) is a digital asset recorded on a blockchain. Because it is not cash, a financial instrument, or tangible property, it is an **intangible asset**. Under ASC 350-60, added by ASU 2023-08 and eligible for testing since January 1, 2025, a crypto asset is measured at **fair value**, with changes recognized in **net income**, when it meets **all** of the following conditions:
@@ -336,6 +419,23 @@ Dr. Crypto assets[a] 25,000
 ```
 
 Crypto assets measured at fair value are presented separately from other intangibles on the balance sheet, and their remeasurement gains and losses are presented separately from changes in other intangibles in the income statement. A crypto asset that does **not** meet all six conditions, such as a non-fungible token (NFT), follows the general intangible asset guidance: it is carried at cost less impairment.
+
+<MultipleChoice>
+
+At December 31, Year 2, Bear Co. holds each of the following digital assets. Which of them should Bear measure at fair value, with changes in fair value recognized in net income?
+
+- A non-fungible token that represents a piece of digital art
+  > An NFT is unique, so it fails the condition that the asset be fungible. It follows the general intangible asset guidance and is carried at cost less impairment.
+- Tokens created and issued by one of Bear's related parties
+  > A crypto asset created or issued by the reporting entity or its related parties is outside the fair value guidance.
+- Tokens that each entitle the holder to redeem one ounce of gold
+  > A token that gives its holder an enforceable right to underlying goods or other assets fails the second condition, so it is outside the fair value guidance.
+- [o] Bitcoin bought on a crypto exchange as an investment
+  > Bitcoin meets all six conditions: it is an intangible asset, gives no claim on underlying assets, resides on a blockchain, is secured through cryptography, is fungible, and was not created by Bear or its related parties.
+
+ASC 350-60 measures a crypto asset at fair value through net income only when it meets all six conditions: it is an intangible asset; it gives no enforceable rights to underlying goods, services, or other assets; it resides on a blockchain or similar distributed ledger; it is secured through cryptography; it is fungible; and it was not created or issued by the entity or its related parties. A holding that fails any condition follows the general intangible asset guidance and is carried at cost less impairment.
+
+</MultipleChoice>
 
 ---
 

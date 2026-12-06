@@ -52,6 +52,23 @@ An ISO sale is a qualifying disposition only if the shares are held more than 2 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+On March 1, 2026, Grizzly Inc. grants its employee Kim incentive stock options to buy 1,000 shares at \$20 per share, the stock's value that day. Kim exercises the options on June 1, 2026, when the stock trades at \$50, and sells all 1,000 shares on November 15, 2026, for \$40 per share. Kim has no other stock transactions in 2026. What is Kim's 2026 AMT adjustment from the options, and what amount of ordinary income does Kim report, respectively?
+
+- [o] \$0; \$20,000
+  > The sale is a disqualifying disposition in the year of exercise, so there is no AMT adjustment, and the ordinary income is the bargain element limited to the actual gain of \$20,000.
+- \$0; \$30,000
+  > This reports the full bargain element as ordinary income. In a disqualifying disposition, the ordinary income cannot exceed the actual gain on the sale, (\$40 - \$20) × 1,000.
+- \$30,000; \$0
+  > This applies the rule for an exercise when the shares are still held at year end. Kim sold the shares in 2026, a disqualifying disposition that produces ordinary income.
+- \$30,000; \$20,000
+  > This keeps the AMT adjustment for the exercise. When the disqualifying sale is in the same year as the exercise, there is no AMT adjustment.
+
+Kim sells within 2 years of the grant and within 1 year of the exercise, so the sale is a disqualifying disposition. The bargain element at exercise is (\$50 - \$20) × 1,000 = \$30,000, but the ordinary income is limited to the actual gain, (\$40 - \$20) × 1,000 = \$20,000. That uses up the whole gain, so Kim has no capital gain or loss: the \$20,000 of ordinary income raises her basis to \$40,000, the amount realized. Because the exercise and the sale fall in the same year, the regular tax already reflects the income, and there is no AMT adjustment.
+
+</MultipleChoice>
+
 ### Nonqualified Stock Options (NQSOs) {/* #nonqualified-stock-options-nqsos */}
 
 Any option that does not meet the ISO rules is a **nonqualified stock option**. NQSOs are simpler and less generous. When the option has no readily ascertainable value at grant (the usual case), nothing happens at grant. At exercise, the bargain element is ordinary compensation income, reported as wages and subject to withholding and FICA, and the employer deducts the same amount. The employee's basis in the shares is their FMV at exercise, and the holding period starts then, so any later gain or loss is capital.
@@ -72,6 +89,23 @@ Kodiak Corp. grants its employee Casey nonqualified stock options, which have no
   > Casey reports the \$30,000 bargain element, (\$45 - \$15) × 1,000, as wages at exercise, and Kodiak deducts the same amount.
 
 With no readily ascertainable value at grant, a nonqualified option produces nothing until exercise. At exercise, Casey has \$30,000 of wages, subject to withholding and FICA, and Kodiak deducts \$30,000 in the same year. Casey's basis in the shares is their \$45,000 value at exercise, and the holding period starts then, so the sale 14 months later for \$40,000 produces a \$5,000 long-term capital loss. The decline after exercise does not reduce the compensation already reported.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In March 2024, Panda Industries grants its employee Emery nonqualified stock options, which have no readily ascertainable value, to buy 1,000 shares at \$10 per share. Emery exercises the options on May 1, 2026, when the stock trades at \$25 per share, and sells all 1,000 shares on January 4, 2027, for \$32 per share. What gain does Emery report on the sale in 2027?
+
+- \$7,000 long-term capital gain
+  > This starts the holding period at the grant in 2024. For shares acquired with a nonqualified option, the holding period starts at exercise, and Emery held them about 8 months.
+- [o] \$7,000 short-term capital gain
+  > Emery's basis is the \$25,000 value at exercise, so the gain is \$32,000 - \$25,000, and the shares were held for only about 8 months after exercise.
+- \$22,000 short-term capital gain
+  > This uses the \$10 exercise price as basis. The \$15,000 bargain element was taxed as wages at exercise, so it is part of Emery's basis.
+- \$22,000 ordinary income
+  > This treats the whole gain over the exercise price as compensation at the sale. A nonqualified option produces compensation at exercise; later gain is capital gain.
+
+At exercise in 2026, Emery reports the \$15,000 bargain element, (\$25 - \$10) × 1,000, as wages, and the shares take a \$25,000 basis, their value at exercise. The holding period starts on May 1, 2026, not at the grant, so the January 4, 2027, sale is short-term. The gain is \$32,000 - \$25,000 = \$7,000 of short-term capital gain, taxed at ordinary rates. Holding the shares until after May 1, 2027, would have made the gain long-term.
 
 </MultipleChoice>
 
@@ -168,6 +202,23 @@ AMTI starts with regular taxable income of \$180,000 and adds back the \$16,100 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+In 2026, Robin, who files as single and takes the \$16,100 standard deduction, has regular taxable income of \$283,900 and regular income tax of \$68,100. During the year, Robin exercises incentive stock options with a \$100,000 bargain element and still holds the shares at year end. Robin has no other AMT adjustments or preferences and no capital gains or qualified dividends. For 2026, the AMT exemption for a single filer is \$90,100, reduced by 50% of AMTI above \$500,000, and the tentative minimum tax is 26% of the first \$244,500 of the AMT base (AMTI less the exemption) plus 28% of the rest. What is Robin's AMT for 2026?
+
+- \$0
+  > This treats \$500,000 as the point where the AMT begins. That is only where the exemption starts to phase out; AMT is owed whenever the tentative minimum tax exceeds the regular tax.
+- \$9,274
+  > This leaves out the \$16,100 standard deduction, which is not allowed for AMT and must be added back to regular taxable income.
+- \$12,474
+  > This taxes the whole \$309,900 AMT base at 26%. The part of the base above \$244,500 is taxed at 28%.
+- [o] \$13,782
+  > The tentative minimum tax is 26% × \$244,500 + 28% × \$65,400 = \$81,882, which exceeds the \$68,100 regular tax by \$13,782.
+
+AMTI is \$283,900 + \$16,100 standard deduction + \$100,000 bargain element = \$400,000. That is below \$500,000, so the full \$90,100 exemption applies, and the AMT base is \$309,900. The first \$244,500 is taxed at 26% (\$63,570) and the remaining \$65,400 at 28% (\$18,312), for a tentative minimum tax of \$81,882. The AMT is \$81,882 - \$68,100 = \$13,782, and the part caused by the ISO exercise becomes a minimum tax credit for later years.
+
+</MultipleChoice>
+
 ### Common Adjustments and Preferences {/* #common-adjustments-and-preferences */}
 
 | Item | AMT Treatment |
@@ -201,6 +252,23 @@ Morgan, who files as single, exercises incentive stock options in 2026 and still
   > This leaves out the ISO bargain element. It is an AMT adjustment in the year of exercise even though it is not regular income, and it pushes AMTI over the threshold.
 
 AMTI starts with regular taxable income of \$420,000, adds back the \$40,000 of state and local taxes deducted for regular tax, and adds the \$100,000 ISO bargain element, for \$560,000. The charitable contributions are deductible for AMT too, so they stay out. The exemption is \$90,100 - 50% × (\$560,000 - \$500,000) = \$60,100. A large ISO exercise both creates AMTI and shrinks the exemption, which is why the faster phase-out makes AMT more likely after a big exercise.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+A taxpayer who files as single computes alternative minimum taxable income for 2026. Which of the following items is a negative adjustment in that computation?
+
+- Taking the standard deduction instead of itemizing
+  > This is a positive adjustment. The standard deduction is not allowed for AMT, so it is added back to regular taxable income.
+- Receiving interest on private activity bonds issued in 2020
+  > This is a tax preference item, and preferences are always added. The interest is exempt from regular tax but not from the AMT.
+- Exercising ISOs and holding the shares at year end
+  > This is a positive adjustment. The bargain element is added to AMTI in the year of exercise when the shares are still held at year end.
+- [o] Selling ISO stock acquired by an exercise in 2024
+  > The AMT basis of the stock includes the bargain element added in 2024, so the AMT gain is smaller than the regular gain, and the difference is subtracted.
+
+Most adjustments add to regular taxable income, and preference items always do. An adjustment turns negative when an earlier timing difference reverses. Shares acquired by exercising an ISO have a higher basis for AMT, because the bargain element was added to AMTI in the year of exercise, so when they are sold in a later year the AMT gain is smaller and the difference is subtracted. Depreciation adjustments reverse the same way in an asset's later years.
 
 </MultipleChoice>
 
@@ -292,6 +360,23 @@ Section 7872 treats Bear Co. as paying Alex the \$8,000 of forgone interest (4% 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+On January 1, 2026, Dana lends her son \$250,000, payable on demand, at 1% interest, and the son pays her \$2,500 of interest for 2026. The loan is outstanding all year, the applicable federal rate is 4%, and the son's net investment income for 2026 is \$800. Dana makes no other loans or gifts to her son. What amount of interest income should Dana report for 2026?
+
+- \$2,500
+  > This reports only the interest actually paid, as if the exception for small gift loans applied because the son's investment income is low. That relief covers only gift loans of \$100,000 or less.
+- \$7,500
+  > This reports only the imputed interest. Dana also has the \$2,500 of interest her son actually paid.
+- [o] \$10,000
+  > Dana reports the \$2,500 her son paid plus \$7,500 of forgone interest, the 4% AFR interest less the 1% charged, for a total equal to interest at the AFR.
+- \$12,500
+  > This imputes the full 4% without subtracting the 1% Dana charged, then adds the interest actually paid. Only the shortfall below the AFR is imputed.
+
+This is a gift loan of more than \$100,000, so none of the exceptions applies. Interest at the AFR would be 4% × \$250,000 = \$10,000, and the son pays only \$2,500, so the forgone interest is \$7,500. Section 7872 treats Dana as giving her son \$7,500 (a gift within the annual exclusion) and the son as paying it back to her as interest. Dana's interest income is the \$2,500 actually paid plus the \$7,500 deemed paid, or \$10,000.
+
+</MultipleChoice>
+
 ---
 
 ## Income Earned Outside the U.S. {/* #income-earned-outside-the-us */}
@@ -323,6 +408,23 @@ Avery, a U.S. citizen, lives in Country X for all of 2027 and works there as a s
   > No foreign tax credit is allowed for foreign tax on income that has been excluded. Only tax on income Avery does not exclude can be credited.
 
 The foreign earned income exclusion removes up to \$137,300 of Avery's consulting income from income tax, and does nothing else. The \$22,700 that remains is taxed at the rates for income above \$137,300 (the stacking rule), the bank interest is fully taxable because it is not earned income, foreign tax on the excluded income cannot also be credited, and self-employment tax still applies to all of Avery's net earnings.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Parker, a U.S. citizen, moves to Country Y in 2026 to work for Kodiak Partners and establishes a tax home there. Parker meets the physical presence test for a 12-month period that includes 146 days of 2026. During those 146 days, Parker earns \$80,000 of salary for work in Country Y; earlier in 2026, Parker earned \$90,000 for work in the United States. Parker elects the foreign earned income exclusion, which is \$132,900 for 2026. What amount of 2026 income can Parker exclude?
+
+- \$0
+  > This requires a full tax year abroad, a condition of the bona fide residence test. The physical presence test can be met with a 12-month period that spans two tax years.
+- \$32,000
+  > This applies the 146/365 fraction to Parker's foreign salary. The fraction prorates the maximum exclusion, and Parker's foreign salary is more than the prorated amount.
+- [o] \$53,160
+  > The maximum exclusion is prorated for the 146 qualifying days, \$132,900 × 146 ÷ 365, and Parker's \$80,000 of foreign salary exceeds it.
+- \$80,000
+  > This excludes all of the foreign salary because it is below \$132,900. For a partial qualifying year, the maximum exclusion is prorated by days.
+
+Parker qualifies under the physical presence test, but only 146 days of 2026 fall in the qualifying period, so the maximum exclusion is \$132,900 × 146 ÷ 365 = \$53,160. The exclusion is the lesser of that amount or Parker's foreign earned income for the period, \$80,000, so Parker excludes \$53,160. The \$90,000 earned in the United States is not foreign earned income. The other \$26,840 of foreign salary and the U.S. wages are taxable, at the rates that would apply if the excluded amount were still included.
 
 </MultipleChoice>
 
@@ -361,6 +463,23 @@ Sam and Pat, who file jointly and have AGI of \$300,000, pay \$9,000 for day car
   > This ignores the FSA. Amounts excluded through a dependent care FSA cannot also count toward the credit.
 
 The credit is figured on the lesser of the qualifying expenses not paid through the FSA (\$9,000 - \$4,000 = \$5,000) or the \$6,000 cap reduced by the FSA exclusion (\$6,000 - \$4,000 = \$2,000). The credit is 20% × \$2,000 = \$400. Together the two benefits cover \$6,000 of expenses: \$4,000 excluded at the couple's marginal rate and \$2,000 credited at 20%. Excluding the full \$7,500 instead would cost the \$400 credit but exclude \$3,500 more of wages, which saves more at any marginal rate above about 11%.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Logan elects to contribute \$3,000 to the employer's calendar-year health FSA for 2026, withheld at \$250 from the last paycheck of each month. On February 10, 2026, Logan has knee surgery and pays \$3,600 of costs that insurance does not cover. The plan has no carryover or grace period, and the 2026 limit on health FSA salary reductions is \$3,400. What amount can the FSA reimburse Logan for the surgery in February?
+
+- \$250
+  > This limits the reimbursement to the January contribution withheld before the surgery. A health FSA must make the full annual election available from the first day of the plan year.
+- [o] \$3,000
+  > Logan's full \$3,000 election is available from January 1, even though only \$250 has been withheld by February 10.
+- \$3,400
+  > This uses the annual limit on salary reductions. The FSA can pay no more than the amount Logan elected, \$3,000.
+- \$3,600
+  > This reimburses the full cost of the surgery. Reimbursements cannot exceed Logan's \$3,000 election; the other \$600 is paid with after-tax dollars.
+
+A health FSA must make the employee's full annual election available for reimbursement from the first day of the plan year, whatever has been contributed so far. Logan elected \$3,000, so the FSA reimburses \$3,000 of the \$3,600 cost in February, and the remaining \$2,750 is withheld over the rest of the year. If Logan left the job in March, the employer would bear the shortfall. The \$3,400 limit only caps what Logan could have elected.
 
 </MultipleChoice>
 
@@ -448,6 +567,23 @@ In 2026, Jamie, who files as single, earns \$18,000 of overtime pay at one and a
   > This treats all of the overtime pay as qualified, limited to \$12,500 and reduced by the phase-out. Only the premium portion qualifies.
 
 Overtime pay at time and a half is 1.5 times the regular rate, and only the extra 0.5 is qualified overtime compensation: \$18,000 × 0.5 ÷ 1.5 = \$6,000. That is under the \$12,500 single limit. MAGI exceeds \$150,000 by \$10,000, so the deduction is reduced by 10 × \$100 = \$1,000, to \$5,000. The deduction reduces taxable income but not AGI, and all \$18,000 remains subject to FICA.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, Skyler, who files as single, works as a restaurant server, an occupation on Treasury's list of tipped occupations, and receives \$30,000 of voluntary cash tips, all reported to the employer and shown on Skyler's Form W-2. Skyler's MAGI is \$175,000, and Skyler has a valid Social Security number. The restaurant is not a specified service trade or business. What is Skyler's 2026 deduction for qualified tips?
+
+- \$20,000
+  > This uses the car loan interest phase-out of \$200 for each \$1,000. The tips deduction falls by \$100 for each \$1,000 of MAGI over \$150,000.
+- [o] \$22,500
+  > The deduction is capped at \$25,000 and then reduced by \$100 for each \$1,000 of MAGI over \$150,000: 25 × \$100 = \$2,500.
+- \$25,000
+  > This applies the cap but leaves out the phase-out. Skyler's MAGI is \$25,000 over the \$150,000 threshold for a single filer.
+- \$27,500
+  > This applies the phase-out to all \$30,000 of tips and ignores the \$25,000 cap. The reduction comes off the deduction after the cap.
+
+Skyler's tips qualify: they are voluntary, received in a listed occupation outside a specified service business, and reported on Form W-2. The deduction is limited to \$25,000, and that amount is reduced by \$100 for each \$1,000 by which MAGI exceeds \$150,000. Skyler's MAGI is \$25,000 over, so the reduction is \$2,500 and the deduction is \$22,500. It reduces taxable income but not AGI, and all \$30,000 of tips remain subject to FICA.
 
 </MultipleChoice>
 
@@ -579,6 +715,23 @@ Morgan's 2026 tax was \$40,000 on AGI of \$200,000, and Morgan's 2027 tax will b
   > This ignores the \$20,000 already being withheld, which counts toward the \$44,000 required annual payment.
 
 Morgan's prior-year AGI exceeded \$150,000, so the prior-year safe harbor is 110% × \$40,000 = \$44,000, which is less than 90% × \$60,000 = \$54,000. Morgan needs \$44,000 of withholding and estimates in total, and \$20,000 is already coming, so \$24,000 more is needed. Because withholding is treated as paid evenly through the year, the extra December withholding covers all four installments at \$11,000 each. A \$24,000 estimated payment on January 15, 2028, would instead cover only the fourth installment, leaving penalties on the first three.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Blake's 2026 tax was \$24,000 on AGI of \$120,000. For 2027, Blake projects tax of \$36,000, and Blake's employer will withhold \$26,000 evenly through the year. Blake has no other payments and expects 2027 AGI of \$165,000. What is the smallest total of 2027 estimated tax payments that avoids an underpayment penalty?
+
+- [o] \$0
+  > The required annual payment is the lesser of \$32,400 (90% of the 2027 tax) or \$24,000 (100% of the 2026 tax), and withholding of \$26,000 already covers it.
+- \$400
+  > This uses 110% of the 2026 tax. The 110% rule depends on the prior year's AGI, and Blake's 2026 AGI of \$120,000 did not exceed \$150,000.
+- \$6,400
+  > This aims for 90% of the 2027 tax, \$32,400. The required payment is the lesser of that amount and 100% of the 2026 tax.
+- \$10,000
+  > This pays the whole projected balance. Blake will owe it with the return, but the safe harbor does not require paying it during the year.
+
+The required annual payment is the lesser of 90% × \$36,000 = \$32,400 or 100% of the 2026 tax, \$24,000. The prior-year test is 100% because Blake's 2026 AGI was \$120,000; the higher 2027 AGI does not matter. Withholding of \$26,000, treated as paid evenly through the year, exceeds \$24,000, so Blake needs no estimated payments. Blake will still owe \$10,000 with the 2027 return, without a penalty.
 
 </MultipleChoice>
 

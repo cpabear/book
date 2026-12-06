@@ -43,6 +43,23 @@ The standard depends on the kind of entity and on who performs the review. When 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear City receives a federal grant whose terms require an audit of the city's financial statements under Government Auditing Standards. The city's general obligation bonds are held by the public. Honeycomb & Hollow LLP accepts the engagement. Which of the following describes the standards that govern the audit?
+
+- PCAOB standards, because the city's bonds are publicly held
+  > PCAOB standards govern audits of issuers. A government is a nonissuer, even when its bonds are held by the public.
+- SSARSs, issued by the ARSC, because the city is a nonissuer
+  > The SSARSs cover preparation, compilation, and review of a nonissuer's financial statements, not audits.
+- [o] GAGAS, issued by the GAO, which build on the SASs
+  > Audits of governments and of entities receiving government awards, when required, follow Government Auditing Standards, issued by the U.S. Government Accountability Office. GAGAS build on the SASs and add requirements.
+- SSAEs, issued by the ASB, because a grant agreement requires it
+  > The SSAEs govern attestation engagements on subject matter other than historical financial statements. An audit of the city's financial statements is not an attestation engagement.
+
+The standards depend on the kind of entity and the kind of engagement. A grant that requires an audit under Government Auditing Standards brings in GAGAS, issued by the GAO, which build on the SASs (and on the SSAEs for attestation engagements) and add requirements of their own. A city is a nonissuer, so PCAOB standards do not apply, and the SSARSs and SSAEs cover other kinds of engagements.
+
+</MultipleChoice>
+
 ---
 
 ## What an Audit Is {/* #what-an-audit-is */}
@@ -53,11 +70,45 @@ The opinion rests on **reasonable assurance**: a high, but not absolute, level o
 
 **Example:** Polar Inc.'s auditor assesses risks, tests controls over revenue and cash, performs substantive procedures on significant accounts, and concludes that the financial statements are presented fairly. The opinion gives Polar Inc.'s lenders good reason to rely on the statements. It does not certify that every number is exactly right.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP issues an unmodified opinion on the Year 1 financial statements of Polar Inc., a nonissuer. The firm was not engaged to report on Polar's internal control. One of Polar's lenders asks what level of assurance the opinion provides. Which of the following best describes it?
+
+- [o] High, but not absolute, assurance of no material misstatement
+  > An audit provides reasonable assurance: a high, but not absolute, level of assurance that the financial statements as a whole are free from material misstatement, whether caused by error or fraud.
+- Absolute assurance that the statements are free of misstatement
+  > No audit provides absolute assurance, and an audit is aimed at material misstatements, not every misstatement. The opinion does not certify that every number is exactly right.
+- Limited assurance that no material modifications are needed
+  > Limited assurance, expressed as not being aware of any material modifications that should be made, is what a review provides.
+- Reasonable assurance about the effectiveness of internal control
+  > An opinion on internal control comes from an integrated audit or an engagement to report on internal control. The firm's opinion is on whether the financial statements are presented fairly.
+
+The purpose of an audit is to enhance the degree of confidence that intended users can place in the financial statements, through an opinion on whether they are presented fairly, in all material respects, in accordance with the applicable financial reporting framework. That opinion rests on reasonable assurance: high, but not absolute, assurance that the statements as a whole are free from material misstatement, whether caused by error or fraud.
+
+</MultipleChoice>
+
 ### Why Assurance Is Reasonable, Not Absolute {/* #why-assurance-is-reasonable-not-absolute */}
 
 Several **inherent limitations** keep an audit from providing absolute assurance. Financial reporting involves judgment, and many amounts are estimates that cannot be known precisely. Audit procedures have limits: the auditor tests samples rather than every transaction, management may withhold information, and fraud can be concealed through collusion, forgery, or management override of controls. Finally, an audit must be completed in a reasonable time and at a reasonable cost. That last point is not an excuse to skip a necessary procedure, but it explains why the auditor focuses on the areas where misstatement is most likely.
 
 The practical consequence is that an auditor is not a guarantor. A properly planned and performed audit can still miss a material misstatement, especially one caused by a well-concealed fraud. Whether the auditor met the standards depends on whether the audit was performed with due care, not on whether a misstatement later surfaced.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP issued an unmodified opinion on the Year 1 financial statements of Kodiak Corp., a nonissuer. In Year 2, Kodiak discovers that its CFO and two vendors had colluded to record fictitious purchases supported by forged invoices and forged confirmation replies, materially overstating Year 1 inventory. Which of the following statements about the firm's audit is accurate?
+
+- The firm failed to meet GAAS, because its opinion turned out to be wrong
+  > An auditor is not a guarantor. A properly planned and performed audit can miss a material misstatement, especially one concealed by collusion and forgery, so a misstatement found later does not by itself show a failure.
+- The firm failed to meet GAAS, because it should have tested every purchase
+  > Testing samples rather than every transaction is one of the inherent limitations of an audit, not a departure from GAAS.
+- The firm met GAAS, because auditors are not responsible for detecting fraud
+  > The auditor obtains reasonable assurance that the statements are free from material misstatement whether caused by error or fraud. Fraud is within the audit's scope; concealment is what limits the assurance.
+- [o] Whether the firm met GAAS depends on whether it used due care
+  > Whether the auditor met the standards depends on whether the audit was properly planned and performed with due care, not on whether a misstatement later surfaced.
+
+Inherent limitations keep an audit from providing absolute assurance: amounts involve judgment and estimates, the auditor tests samples, management may withhold information, and fraud can be concealed through collusion, forgery, or management override of controls. A well-concealed fraud like Kodiak's can go undetected in an audit that met GAAS. The question is whether the firm planned and performed the audit with due care.
+
+</MultipleChoice>
 
 ---
 
@@ -92,6 +143,23 @@ GAAS uses two levels of obligation. An unconditional requirement ("must") is fol
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Panda Industries, a nonissuer, has no internal audit function, so the AU-C section on using the work of internal auditors does not apply to its audit. The auditor complied with every other AU-C section relevant to the audit and obtained sufficient appropriate evidence. May the auditor's report state that the audit was conducted in accordance with GAAS?
+
+- No, because GAAS requires compliance with every AU-C section
+  > The auditor complies with every AU-C section relevant to the audit. A section is relevant when it is in effect and the circumstances it addresses exist, so a section on internal auditors' work is not relevant to an entity without them.
+- [o] Yes, because the auditor complied with every relevant AU-C section
+  > The auditor may claim compliance with GAAS after complying with all the requirements relevant to the audit. A section addressing circumstances that do not exist is not relevant.
+- Yes, but only if the report says the internal audit section was not applied
+  > The report does not list sections that did not apply. Stating compliance with GAAS already means complying with every relevant requirement.
+- Yes, but only if the file documents a departure from that section
+  > A departure is a decision not to follow a relevant presumptively mandatory requirement, documented with its justification. A section that is not relevant involves no departure.
+
+AU-C 200 requires the auditor to comply with every AU-C section relevant to the audit and prohibits claiming compliance with GAAS without having complied with all the relevant requirements. A section is relevant when it is in effect and the circumstances it addresses exist. Panda has no internal audit function, so that section is not relevant, and an auditor who complied with every relevant section may state that the audit was conducted in accordance with GAAS.
+
+</MultipleChoice>
+
 ---
 
 ## Types of Audit Engagements {/* #types-of-audit-engagements */}
@@ -118,6 +186,23 @@ Four entities each engage Honeycomb & Hollow LLP to audit their financial statem
   > Expending \$1,000,000 or more of federal awards calls for a single audit, which covers the financial statements and compliance for major federal programs. It is not an integrated audit of internal control over financial reporting.
 
 An integrated audit combines the financial statement audit with an opinion on the effectiveness of internal control over financial reporting. SOX Section 404(b) requires one for accelerated and large accelerated filers, performed under PCAOB AS 2201. A non-accelerated filer reports only management's own assessment under Section 404(a). A nonissuer can engage its auditor for an integrated audit under AU-C 940, and a single audit is a different engagement that adds compliance testing of major federal programs.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+The administrator of the Polar Inc. 401(k) plan, which is subject to ERISA, engages Honeycomb & Hollow LLP to audit the plan's financial statements. The plan's investments, about 90% of its net assets, are held by a qualified bank that certifies the investment information, and plan management elects an ERISA section 103(a)(3)(C) audit. How does the election affect the auditor's work on the certified investment information?
+
+- The auditor audits it like the plan's other balances
+  > Without the election, the auditor would audit the investments like other balances. The election lets the auditor exclude the certified investment information from audit procedures.
+- [o] The auditor performs only specified procedures on it
+  > In an ERISA section 103(a)(3)(C) audit, the certified investment information is excluded from audit procedures, but AU-C 703 still requires the auditor to perform specified procedures on it.
+- The auditor performs no procedures, relying on the certification
+  > The election does not remove the auditor's work on the certified information entirely. AU-C 703 still requires specified procedures on it.
+- The auditor reports on it under AU-C 935 as a compliance audit
+  > AU-C 935 governs compliance audits required by law, regulation, or the terms of an award. ERISA plan audits follow AU-C 703, and the election changes only the procedures on the certified investment information.
+
+Audits of employee benefit plans subject to ERISA follow AU-C 703. When plan management elects an ERISA section 103(a)(3)(C) audit, the auditor may exclude from audit procedures the investment information certified by a qualified bank or insurance company, but still performs specified procedures on that information. The size of the investments does not change the rule.
 
 </MultipleChoice>
 
@@ -170,5 +255,22 @@ Bear Co., a nonissuer, needs its Year 2 financial statements for a bank loan, an
   > An audit provides reasonable assurance and requires independence. An emphasis-of-matter paragraph cannot cure the lack of it, and an auditor who is not independent cannot express an opinion.
 
 Independence is required for audits, reviews, examinations, and agreed-upon procedures engagements. It is not required for a compilation, but the compilation report must disclose the lack of independence (the accountant may also describe the reasons). A preparation engagement does not require independence either, but it produces no report. Because the bank needs an accountant's report, a compilation is the only one of these engagements the firm can perform.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP, which is independent of Grizzly Industries, a nonissuer, is engaged to review Grizzly's Year 2 financial statements under the SSARSs. Grizzly's lender will accept reviewed statements. Which of the following procedures would the firm most likely perform?
+
+- [o] Analytical procedures comparing expenses with the prior year
+  > A review consists mainly of inquiry and analytical procedures, such as comparing current amounts with the prior year and with expectations and asking about unexpected differences.
+- Confirmation of receivable balances with Grizzly's major customers
+  > Confirmation is an audit procedure. A review does not require the accountant to test the accounting records by obtaining evidence from outside parties.
+- Tests of the operating effectiveness of controls over sales
+  > In a review the accountant is not required even to obtain an understanding of internal control, let alone test its operating effectiveness.
+- Observation of Grizzly's year-end physical inventory count
+  > Observing inventory is an audit procedure. A review does not involve testing the accounting records.
+
+A review of financial statements under AR-C 90 provides limited assurance, mainly through inquiry and analytical procedures, along with written representations from management. The accountant is not required to obtain an understanding of internal control, assess fraud risk, or test the accounting records, so confirmation, tests of controls, and inventory observation are audit procedures. The review report concludes that the accountant is not aware of any material modifications that should be made.
 
 </MultipleChoice>

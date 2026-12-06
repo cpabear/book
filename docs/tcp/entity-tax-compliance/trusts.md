@@ -21,6 +21,23 @@ The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) did not
 
 Beneficiaries who receive the current income are **income beneficiaries**. Those who receive the corpus when the trust ends are **remaindermen**. Their interests can conflict, which is why the line between income and corpus matters so much.
 
+<MultipleChoice>
+
+In 2025, Alex transferred publicly traded stock to the Bear Family Trust, an irrevocable trust, and named First Polar Bank to manage it. The trust instrument requires the bank to pay the trust's income to Alex's mother, Dana, for her life and, at Dana's death, to distribute the trust property to Alex's daughter, Pat. In 2026 the bank sells some of the stock at a \$30,000 gain, which the instrument adds to principal. Which of the following describes Pat?
+
+- The grantor
+  > Alex is the grantor: he created the trust and funded it with the stock.
+- An income beneficiary
+  > Dana is the income beneficiary, because she receives the trust's current income. Pat receives nothing until Dana dies.
+- [o] A remainderman
+  > Pat receives the corpus when the trust ends at Dana's death, so she is the remainderman.
+- The trustee
+  > First Polar Bank is the trustee: it holds and manages the stock and makes the distributions the instrument requires.
+
+The grantor creates and funds a trust (Alex), the trustee manages it and makes distributions (First Polar Bank), and the beneficiaries are entitled to its income, its corpus, or both. Dana, who receives the income for her life, is the income beneficiary. Pat, who receives the corpus when the trust ends, is the remainderman. Because the instrument adds capital gains to principal, the \$30,000 gain increases the corpus Pat will receive rather than Dana's income, which is why the two can disagree about where the line between income and corpus falls.
+
+</MultipleChoice>
+
 ---
 
 ## Types of Trusts {/* #types-of-trusts */}
@@ -39,6 +56,23 @@ The first condition looks at what the trust instrument requires, not at what the
 | **Exemption** | **\$300** | **\$100** |
 
 The exemptions are fixed in the Code and are not indexed. (A decedent's estate, which is taxed under the same rules, gets \$600.)
+
+<MultipleChoice>
+
+The Sloth Family Trust's instrument requires it to distribute all of its accounting income currently to Dana, allocates capital gains to corpus, and lets the trustee pay corpus to Dana for her medical needs. In 2025 the trust distributed only its income. For 2026 it has \$24,000 of taxable interest, a \$10,000 long-term capital gain, and no expenses. The trustee pays Dana the \$24,000 of income and, in addition, \$6,000 of corpus for her medical bills; the capital gain stays in corpus. What is the trust's taxable income for 2026?
+
+- \$3,900
+  > This deducts the whole \$30,000 distributed. The distribution deduction is limited to DNI of \$24,000, because the capital gain stays in corpus and is taxed to the trust.
+- \$9,400
+  > This uses the \$600 exemption of a decedent's estate. A trust's exemption is \$300 or \$100, depending on whether it is simple or complex for the year.
+- \$9,700
+  > This uses the \$300 exemption of a simple trust. A trust that distributes corpus is complex for that year, even though its instrument requires all income to be distributed.
+- [o] \$9,900
+  > The corpus distribution makes the trust complex for 2026, so its exemption is \$100, and it is taxed on the \$10,000 gain it keeps, less that \$100.
+
+A trust is simple for a year only if it must distribute all of its accounting income currently, makes no charitable contributions, and distributes no corpus that year. The \$6,000 paid from corpus makes the trust complex for 2026, whatever its instrument requires and whatever it did in 2025, so its exemption is \$100. Taxable income before the distribution deduction is \$24,000 + \$10,000 - \$100 = \$33,900, and DNI is \$33,900 + \$100 - \$10,000 = \$24,000. The deduction is the lesser of the \$30,000 distributed or DNI, so it is \$24,000, and taxable income is \$34,000 - \$24,000 - \$100 = \$9,900. In a later year when the trust distributes only its income, it is simple again.
+
+</MultipleChoice>
 
 ### Grantor Trusts {/* #grantor-trusts */}
 
@@ -335,6 +369,23 @@ The Grizzly Family Trust has DNI of \$60,000 for 2026, all of it taxable interes
   > This treats all of Sam's distribution as income. A beneficiary reports no more than the DNI assigned to him; the rest of the distribution is tax-free corpus.
 
 The trust's distributions of \$80,000 exceed its \$60,000 of DNI, so the tier rules decide who is taxed. Dana's required \$40,000 is first tier and carries out \$40,000 of DNI. The remaining \$20,000 of DNI is shared by the second-tier distributions in proportion to their size: \$15,000 to Sam (\$30,000 of \$40,000) and \$5,000 to Pat. Sam reports \$15,000 of taxable interest, and the other \$15,000 he received is a tax-free distribution of corpus.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+The Panda Family Trust is a complex trust whose trustee may accumulate income or distribute it. Its DNI for 2026 is \$80,000: \$40,000 of taxable interest, \$24,000 of qualified dividends, and \$16,000 of tax-exempt interest, each net of its allocable expenses. The trust also has a \$20,000 long-term capital gain allocated to corpus. The trustee distributes \$40,000 to Sam, the only beneficiary, and the trust instrument says nothing about the character of distributions. What amount of qualified dividends does Sam report for 2026?
+
+- \$0
+  > This carries out the taxable interest first, so the \$40,000 never reaches the dividends. A distribution carries out each class of income in proportion to its share of DNI.
+- [o] \$12,000
+  > Sam's \$40,000 is half of the \$80,000 of DNI, so it carries out half of each class, including half of the \$24,000 of dividends.
+- \$15,000
+  > This shares the distribution among the taxable classes only. Tax-exempt interest is part of DNI and takes its own proportionate share of the distribution.
+- \$24,000
+  > This carries out the dividends first. No class of income comes out ahead of another; each is carried out in proportion to its share of DNI.
+
+A distribution carries out a proportionate share of each class of income in DNI. Sam's \$40,000 is \$40,000 / \$80,000 = 50% of DNI, so he reports \$20,000 of taxable interest and \$12,000 of qualified dividends and excludes \$8,000 of tax-exempt interest. The capital gain allocated to corpus is not part of DNI, so none of it is carried out to Sam; the trust pays tax on it. The trust's distribution deduction is \$40,000 - \$8,000 = \$32,000, matching the taxable income Sam reports.
 
 </MultipleChoice>
 

@@ -114,6 +114,23 @@ The stated rate fixes the cash interest. The **effective (market or yield) rate*
 | Coupon > Market | **Premium** | Above face value |
 | Coupon < Market | **Discount** | Below face value |
 
+<MultipleChoice>
+
+On January 1, Year 1, Polar Co. issued \$500,000 of 10-year bonds with a stated interest rate of 9%, payable each December 31. On that date, the market rate for bonds of similar risk and maturity was 8%. Did Polar issue the bonds at a premium or at a discount, and what amount of interest will it pay in cash each December 31, respectively?
+
+- Discount; \$40,000
+  > This swaps the roles of the two rates, as if the coupon were 8% and investors demanded 9%. The stated rate fixes the cash interest, and the market rate sets the price.
+- Discount; \$45,000
+  > The cash interest is right, but the direction is backward. A bond that pays more than the market rate is worth more than its face value, so it sells at a premium.
+- Premium; \$40,000
+  > The bonds do sell at a premium, but the cash interest comes from the stated rate, not the market rate: \$500,000 × 9% = \$45,000.
+- [o] Premium; \$45,000
+  > The 9% coupon is above the 8% market rate, so investors pay more than face value, and Polar pays the stated 9% on the face amount each year.
+
+The stated rate and the face amount fix the cash Polar pays: \$500,000 × 9% = \$45,000 each December 31, whatever the bonds sold for. The market rate sets the price. Investors who can earn only 8% on similar bonds will pay more than \$500,000 for bonds that pay 9%, so the bonds sell at a premium, and their carrying value starts above face value.
+
+</MultipleChoice>
+
 ### Bond Pricing {/* #bond-pricing */}
 
 A bond's issue price is the PV of its face value plus the PV of its interest payments, both discounted at the **market rate**.
@@ -143,6 +160,38 @@ Dr. Cash[a]                   461,391
 Dr. Discount on bonds payable[cl]  38,609
     Cr. Bonds payable[l]              500,000
 ```
+
+<MultipleChoice>
+
+On January 1, Year 1, Panda Industries issued \$200,000 of five-year, 10% bonds that pay interest each June 30 and December 31. The market rate for similar bonds was 8%. Present value factors are:
+
+| Factor | 4%, 10 periods | 8%, 5 periods |
+|---|---:|---:|
+| Present value of \$1 | 0.675564 | 0.680583 |
+| Present value of an ordinary annuity of \$1 | 8.110896 | 3.992710 |
+| Present value of an annuity due of \$1 | 8.435332 | 4.312127 |
+
+What amount did Panda receive for the bonds?
+
+- \$200,000
+  > This treats the bonds as issued at par, which happens only when the coupon rate equals the market rate. Both the face amount and the coupons are discounted at the 8% market rate, and a 10% coupon makes the bonds worth more than face.
+- \$215,971
+  > This uses annual factors (8% for five periods) and a \$20,000 annual coupon. Interest is paid semiannually, so the bonds have 10 periods at 4%, with a \$10,000 coupon each period.
+- [o] \$216,222
+  > The face amount is worth \$135,113 (\$200,000 × 0.675564) and the ten \$10,000 coupons \$81,109 (\$10,000 × 8.110896), both discounted at 4% per half-year.
+- \$219,466
+  > This values the coupons with the annuity due factor, as if each were paid at the start of a period. Bond interest is paid at the end of each period, so the ordinary annuity factor applies.
+
+With semiannual payments, the 8% market rate becomes 4% per period over 10 periods, and each coupon is \$200,000 × 10% ÷ 2 = \$10,000. The issue price is the present value of the face amount plus the present value of the coupons: \$135,113 + \$81,109 = \$216,222. The 10% coupon is above the 8% market rate, so the bonds sell at a premium of \$16,222:
+
+```journal
+Jan 1, Year 1
+Dr. Cash[a] 216,222
+    Cr. Bonds payable[l] 200,000
+    Cr. Premium on bonds payable[l] 16,222
+```
+
+</MultipleChoice>
 
 ### Carrying Value and Issue Costs {/* #carrying-value-and-issue-costs */}
 
@@ -318,6 +367,31 @@ Dr. Interest expense[x]         6,000
 
 If the bonds were issued at a premium or discount, the issuer also records amortization for the three months.
 
+<MultipleChoice>
+
+On March 1, Year 1, Bear Co. issued \$400,000 of 6% bonds at par. The bonds are dated March 1, Year 1, mature in 10 years, and pay interest each March 1 and September 1. Bear's fiscal year ends December 31. What amount should Bear report as interest expense on the bonds for Year 1?
+
+- \$8,000
+  > This is only the interest accrued from September 1 to December 31. Year 1 expense also includes the six months of interest Bear paid on September 1.
+- \$12,000
+  > This is the cash Bear paid on September 1. The four months of interest from September 1 to December 31 have been incurred but not paid, so Bear accrues them at year-end.
+- [o] \$20,000
+  > The bonds were outstanding for ten months of Year 1: \$12,000 paid on September 1 plus \$8,000 accrued for September through December.
+- \$24,000
+  > This is a full year of interest. The bonds were issued on March 1, so Year 1 bears only ten months of it.
+
+Bear pays \$400,000 × 6% × 6/12 = \$12,000 on September 1 for March through August. At December 31, four more months of interest have accrued, \$400,000 × 6% × 4/12 = \$8,000, and Bear records it:
+
+```journal
+Dec 31, Year 1
+Dr. Interest expense[x] 8,000
+    Cr. Interest payable[l] 8,000
+```
+
+Year 1 interest expense is \$12,000 + \$8,000 = \$20,000, and the \$8,000 is reported as interest payable. The bonds were issued at par, so there is no premium or discount to amortize.
+
+</MultipleChoice>
+
 ---
 
 ## Debt Covenants {/* #debt-covenants */}
@@ -356,6 +430,23 @@ Debt that is callable at the balance sheet date because of a covenant violation 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Kodiak Corp.'s loan agreement requires times interest earned of at least 3.0, defined as earnings before interest and taxes divided by interest expense. For Year 1, Kodiak reported net income of \$180,000 after deducting income tax expense of \$60,000 and interest expense of \$80,000. Kodiak also paid dividends of \$50,000 during Year 1, and its current ratio at December 31, Year 1, was 1.6. What is Kodiak's times interest earned for Year 1 under the agreement?
+
+- 2.25
+  > This divides net income by interest expense. The agreement uses earnings before interest and taxes, so both the interest and the income tax expense are added back first.
+- 3.00
+  > This divides pretax income (\$180,000 + \$60,000) by interest expense. Pretax income is already after interest, so the \$80,000 of interest must be added back as well.
+- 3.25
+  > This adds back the interest but not the income tax expense. Earnings before interest and taxes is before both.
+- [o] 4.00
+  > Earnings before interest and taxes are \$320,000 (\$180,000 + \$60,000 + \$80,000), and \$320,000 ÷ \$80,000 = 4.00.
+
+Compliance is measured with the definitions in the agreement. Earnings before interest and taxes are net income plus income tax expense plus interest expense: \$180,000 + \$60,000 + \$80,000 = \$320,000. Times interest earned is \$320,000 ÷ \$80,000 = 4.00, above the required 3.0, so Kodiak meets the covenant. A candidate who divided net income by interest (2.25) would wrongly conclude that the covenant was violated and the debt might be callable. The dividends and the current ratio do not enter this calculation.
+
+</MultipleChoice>
+
 ---
 
 ## Changing the Terms of Debt {/* #changing-the-terms-of-debt */}
@@ -365,6 +456,23 @@ Borrowers and lenders often renegotiate debt: a lower rate, a longer maturity, a
 ### Troubled Debt Restructuring {/* #troubled-debt-restructuring */}
 
 A **troubled debt restructuring (TDR)** occurs when the creditor, because of the debtor's **financial difficulty**, grants a **concession** it would not otherwise consider. Both elements are required. Signs of financial difficulty include a current or probable default, bankruptcy proceedings, substantial doubt about the debtor's ability to continue as a going concern, and an inability to obtain funds elsewhere at market rates. A concession exists when the debtor's effective borrowing rate on the restructured debt is **lower** than the effective rate on the old debt. The debtor accounts for a TDR under ASC 470-60, and the method depends on how the debt is settled or changed.
+
+<MultipleChoice>
+
+Which of the following is a troubled debt restructuring for the borrower?
+
+- A borrower with a strong credit rating has its rate lowered to the market rate
+  > A lower rate alone is not enough. The borrower must also be in financial difficulty, and a borrower with strong credit is not; the change is tested as a modification or an extinguishment instead.
+- [o] A borrower in default has its rate lowered below the old note's effective rate
+  > Both elements are present: a default is a sign of financial difficulty, and an effective rate lower than on the old debt is a concession.
+- A borrower in default has its maturity extended at a higher effective rate
+  > The borrower is in financial difficulty, but the lender grants no concession: the effective rate on the restructured debt is higher than on the old debt, not lower.
+- A borrower in default repays the note with a market-rate loan from another bank
+  > The original lender is repaid in full and grants nothing, and a borrower that can borrow elsewhere at market rates has received no concession. The old note is simply extinguished.
+
+A troubled debt restructuring requires both financial difficulty on the debtor's part and a concession by the creditor that it would not otherwise grant. The concession test compares the debtor's effective borrowing rate on the restructured debt with the effective rate on the old debt: a lower rate is a concession. Only the borrower in default whose rate is cut below the old effective rate has both elements, so only that change is accounted for as a troubled debt restructuring. Changes that are not troubled debt restructurings go to the test for modification or extinguishment.
+
+</MultipleChoice>
 
 #### Transfer of Assets {/* #transfer-of-assets */}
 
@@ -581,6 +689,32 @@ Dr. Bonds payable[l] 500,000
     Cr. Discount on bonds payable[cl] 12,000
     Cr. Common stock[e] 75,000
     Cr. Additional paid-in capital[e] 413,000
+```
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp. had \$2,000,000 face amount of convertible bonds outstanding with a carrying amount of \$1,950,000. Each \$1,000 bond converts into 40 shares of Kodiak's \$1 par common stock. On March 1, Year 2, when the stock traded at \$25 per share, Kodiak offered holders 45 shares per bond for a limited time. On April 1, Year 2, when the stock traded at \$30 per share, all holders accepted the offer. What amount should Kodiak recognize as induced conversion expense?
+
+- \$250,000
+  > This values the 10,000 extra shares at the \$25 price on the date of the offer. The expense is measured at fair value on the date the holders accept, when the stock was \$30.
+- [o] \$300,000
+  > The holders received 10,000 shares more than the original terms required (2,000 bonds × 5 shares), and those shares were worth \$30 each when the holders accepted.
+- \$700,000
+  > This compares the \$2,700,000 fair value of all 90,000 shares issued with the bonds' face amount. The expense is only the fair value of what was transferred beyond the shares issuable under the original terms.
+- \$750,000
+  > This compares the fair value of all 90,000 shares issued with the bonds' \$1,950,000 carrying amount, as if the conversion were a settlement at a loss. Only the sweetener is expensed.
+
+Under the original terms, the 2,000 bonds would convert into 2,000 × 40 = 80,000 shares. Kodiak issues 2,000 × 45 = 90,000 shares, so the inducement is 10,000 shares. Induced conversion expense is the fair value of that excess on the date the holders accept: 10,000 × \$30 = \$300,000. The bonds' carrying amount and the expense go to equity:
+
+```journal
+Apr 1, Year 2
+Dr. Bonds payable[l] 2,000,000
+Dr. Induced conversion expense[x] 300,000
+    Cr. Discount on bonds payable[cl] 50,000
+    Cr. Common stock[e] 90,000
+    Cr. Additional paid-in capital[e] 2,160,000
 ```
 
 </MultipleChoice>

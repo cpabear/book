@@ -120,6 +120,31 @@ Casualty and theft gains and losses on business property held more than one year
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Morgan, a sole proprietor, sells three business assets to unrelated buyers in 2027, all held more than one year:
+
+| Asset | Depreciation taken | Gain (loss) |
+|---|---:|---:|
+| Land used as a parking lot | \$0 | \$7,000 |
+| Delivery truck | 30,000 | 12,000 |
+| Equipment | 65,000 | (50,000) |
+
+Morgan also earns \$80,000 of wages from a part-time job and had no §1231 losses in the prior five years. What amount of net §1231 loss can Morgan deduct as an ordinary loss for 2027?
+
+- \$3,000
+  > This treats the net §1231 loss as a capital loss, deductible against ordinary income only up to \$3,000 a year. A net §1231 loss is ordinary and fully deductible.
+- \$31,000
+  > This puts the truck's gain into the §1231 netting. The truck's gain is less than its depreciation, so all of it is §1245 ordinary income, and none of it is §1231 gain.
+- [o] \$43,000
+  > After recapture, the land's \$7,000 gain and the equipment's \$50,000 loss net to a \$43,000 §1231 loss, which is ordinary.
+- \$50,000
+  > This deducts the equipment loss without netting the land gain against it. All §1231 gains and losses for the year are netted first.
+
+Recapture comes first. The truck's \$12,000 gain is less than its \$30,000 of depreciation, so all of it is §1245 ordinary income. The equipment was sold at a loss, which has no recapture. The §1231 netting is then the land's \$7,000 gain less the equipment's \$50,000 loss, a \$43,000 net §1231 loss. A net §1231 loss is ordinary, so Morgan deducts all of it against the wages and other income, with no \$3,000 limit. The lookback rule applies only to net gains, but this loss will make up to \$43,000 of Morgan's net §1231 gains in the next 5 years ordinary income.
+
+</MultipleChoice>
+
 ### The §1231 Lookback Rule {/* #the-1231-lookback-rule */}
 
 Without a limit, a taxpayer could sell loss assets in one year for ordinary losses and gain assets the next year for capital gains. The **lookback rule** closes that gap. A current net §1231 gain is **ordinary income** to the extent of **nonrecaptured net §1231 losses** from the **prior 5 years**, meaning losses deducted as ordinary in those years that have not already been recaptured.
@@ -217,6 +242,23 @@ The machine's adjusted basis is \$150,000 - \$125,000 = \$25,000, so the gain is
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+In 2022, Bear Co. bought the assets of a competing business, and \$150,000 of the price was allocated to its customer list. Bear has claimed \$50,000 of §197 amortization on the list. In 2027, Bear sells the customer list to an unrelated buyer for \$170,000. What amount of the gain on the customer list is §1231 gain?
+
+- \$0
+  > This treats the whole gain as ordinary income. Recapture is limited to the \$50,000 of amortization taken, and the gain above it is §1231 gain.
+- [o] \$20,000
+  > The \$70,000 gain is ordinary income up to the \$50,000 of amortization, and the other \$20,000 is §1231 gain.
+- \$50,000
+  > This is the §1245 recapture, the part of the gain that equals the amortization taken. It is ordinary income, not §1231 gain.
+- \$70,000
+  > This leaves amortization out of recapture. Amortizable §197 intangibles are §1245 property, so their amortization is recaptured like depreciation.
+
+The customer list's adjusted basis is \$150,000 - \$50,000 = \$100,000, so the gain is \$170,000 - \$100,000 = \$70,000. A customer list acquired with a business is a §197 intangible, which is §1245 property, so the gain is ordinary income up to the \$50,000 of amortization taken. The remaining \$20,000, the excess of the price over the list's original cost, is §1231 gain.
+
+</MultipleChoice>
+
 ### Sale at a Loss {/* #sale-at-a-loss */}
 
 Recapture can never create or increase a loss. If §1245 property is sold at a loss, there is nothing to recapture, and the loss is a §1231 loss.
@@ -273,6 +315,23 @@ Buildings placed in service after 1986 must be depreciated straight-line: reside
 > - Excess depreciation = \$320,000 - \$280,000 = **\$40,000**, which is §1250 ordinary income
 > - The remaining **\$180,000** is §1231 gain, all of it unrecaptured §1250 gain (explained below), because it is less than the \$280,000 of straight-line depreciation
 
+<MultipleChoice>
+
+Jordan, a sole proprietor, placed a warehouse in service in 2015 at a cost of \$500,000, excluding land, and has claimed \$150,000 of straight-line depreciation on it. In 2027, Jordan sells the warehouse to an unrelated buyer for \$540,000, excluding land. Jordan has no other §1231 transactions in 2027. What amount of the gain is §1231 gain, and what amount is §1250 ordinary income, respectively?
+
+- \$40,000; \$0
+  > This counts only the gain above original cost as §1231 gain. The \$150,000 that reflects depreciation is unrecaptured §1250 gain, which is still §1231 gain.
+- \$40,000; \$150,000
+  > This recaptures all of the depreciation, as §1245 would. Section 1250 recaptures only depreciation in excess of straight-line, and Jordan used straight-line.
+- \$160,000; \$30,000
+  > This applies §291, which makes 20% of the depreciation-related gain ordinary only for C corporations. Jordan is an individual.
+- [o] \$190,000; \$0
+  > Straight-line depreciation leaves no excess depreciation to recapture, so the whole \$190,000 gain is §1231 gain.
+
+The warehouse's adjusted basis is \$500,000 - \$150,000 = \$350,000, so the gain is \$540,000 - \$350,000 = \$190,000. Section 1250 recaptures only excess depreciation, the amount above straight-line, and a building placed in service after 1986 must be depreciated straight-line, so there is none. The whole \$190,000 is §1231 gain. Of it, \$150,000, the depreciation taken, is unrecaptured §1250 gain, taxed at up to 25% if the netting produces a net gain.
+
+</MultipleChoice>
+
 ### Bonus Depreciation and §179 on Real Property {/* #bonus-depreciation-and-179-on-real-property */}
 
 Recapture on real property is not only a pre-1987 issue. **Qualified improvement property (QIP)**, the 15-year interior improvements to a nonresidential building, is §1250 property that is eligible for bonus depreciation. The regulations treat bonus depreciation as **not** straight-line, so when the building is sold, the depreciation claimed on the QIP in excess of straight-line is §1250 ordinary income. Real property improvements expensed under **§179**, such as a new roof or HVAC system on a nonresidential building, go further: they are §1245 property to the extent of the §179 deduction, so that amount is recaptured in full.
@@ -296,6 +355,23 @@ The adjusted basis is \$600,000 - \$230,000 = \$370,000 for the building and \$0
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Casey, a sole proprietor, placed a retail building in service in 2016 at a cost of \$500,000, excluding land, and has claimed \$140,000 of straight-line depreciation on it. In 2025, Casey replaced the building's roof at a cost of \$120,000 and deducted the full cost under §179. Straight-line depreciation on the roof through the date of sale would have been \$6,000. In 2027, Casey sells the building, with its new roof, to an unrelated buyer for \$620,000, excluding land, and \$120,000 of the gain is attributable to the roof. What amount of the gain is ordinary income?
+
+- \$114,000
+  > This recaptures only the §179 deduction in excess of straight-line, the §1250 rule for bonus depreciation on QIP. Real property expensed under §179 is §1245 property to the extent of the deduction, so all of it is recaptured.
+- [o] \$120,000
+  > The roof is §1245 property to the extent of the \$120,000 §179 deduction, so the gain attributable to it is all ordinary income. The building's straight-line depreciation produces no recapture.
+- \$148,000
+  > This adds 20% of the building's \$140,000 of straight-line depreciation under §291. That rule applies only to C corporations, and Casey is an individual.
+- \$260,000
+  > This recaptures the building's straight-line depreciation too, as if the whole building were §1245 property. Only the roof's §179 deduction is recaptured in full.
+
+The building's adjusted basis is \$500,000 - \$140,000 = \$360,000, and the roof's is \$0, so the gain is \$620,000 - \$360,000 = \$260,000. A roof expensed under §179 is §1245 property to the extent of the deduction, so the \$120,000 of gain attributable to it is ordinary income. The rest of the gain, \$140,000, comes from the building, which was depreciated straight-line, so it has no §1250 recapture. That \$140,000 is §1231 gain, all of it unrecaptured §1250 gain because it does not exceed the building's depreciation.
+
+</MultipleChoice>
+
 ### Corporations: The §291 Add-On {/* #corporations-the-291-add-on */}
 
 C corporations get no capital gain rate preference, so the 25% rate discussed next does not apply to them. Instead, **§291** makes a corporation treat **20%** of the depreciation-related gain on real property as ordinary income: 20% of the lesser of the gain or the straight-line depreciation (more precisely, of the excess of what §1245 would have recaptured over the §1250 recapture). The rest is §1231 gain.
@@ -314,6 +390,23 @@ Grizzly Inc., a C corporation, placed a warehouse in service in 2012 at a cost o
   > This treats the whole gain as §1231 gain, which is right for an individual's straight-line building but not for a C corporation, which must apply §291.
 
 The building's adjusted basis is \$600,000 - \$200,000 = \$400,000, so the gain is \$300,000. There is no §1250 recapture, because the depreciation was straight-line. Section 291 makes a corporation treat as ordinary income 20% of the excess of what §1245 would have recaptured (the lesser of the \$300,000 gain or the \$200,000 of depreciation) over the §1250 recapture (\$0): 20% × \$200,000 = \$40,000. The other \$260,000 is §1231 gain.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co., a C corporation, placed a warehouse in service in 2012. It paid \$1,000,000 for the building and \$200,000 for the land, and it has claimed \$400,000 of straight-line depreciation on the building. In 2027, Bear sells the property to an unrelated buyer for \$900,000, of which \$660,000 is for the building and \$240,000 is for the land. What amount of Bear's gain is ordinary income under §291?
+
+- [o] \$12,000
+  > Section 291 makes ordinary 20% of the lesser of the building's \$60,000 gain or its \$400,000 of depreciation.
+- \$20,000
+  > This applies the 20% to the land's \$40,000 gain as well. Land is not depreciable, so §291 reaches only the gain on the building.
+- \$60,000
+  > This recaptures the building's whole gain, as §1245 would. A straight-line building is §1250 property, and §291 makes only 20% of the depreciation-related gain ordinary.
+- \$80,000
+  > This takes 20% of all \$400,000 of depreciation. The base is the lesser of the gain or the depreciation, and the gain is only \$60,000.
+
+The building's adjusted basis is \$1,000,000 - \$400,000 = \$600,000, so its gain is \$660,000 - \$600,000 = \$60,000. Straight-line depreciation leaves no §1250 recapture, so §291 makes 20% of the lesser of the \$60,000 gain or the \$400,000 of depreciation ordinary: 20% × \$60,000 = \$12,000. The building's other \$48,000 and the land's \$40,000 gain (\$240,000 - \$200,000) are §1231 gain.
 
 </MultipleChoice>
 
@@ -526,6 +619,23 @@ In September 2025, Riley paid \$500,000 for newly issued common stock of Panda I
   > Riley will have held the stock at least 4 years but less than 5, so 75% of the \$2,000,000 gain is excluded.
 
 Riley's gain will be \$2,500,000 - \$500,000 = \$2,000,000, well under the per-issuer cap. For stock acquired after July 4, 2025, the exclusion is 50% after 3 years, 75% after 4, and 100% after 5. A sale in November 2029, about 4 years and 2 months after the purchase, excludes \$1,500,000, and the other \$500,000 is taxed at a maximum 28% rate. Holding the shares until September 2030, 5 years after the purchase, would exclude the entire gain.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In August 2025, Avery paid \$3,000,000 for newly issued common stock of Polar Inc., a domestic C corporation that manufactures outdoor gear. Polar's gross assets were \$60 million when the stock was issued, and it meets the active business requirement. In September 2030, Avery sells all of the shares for \$38,000,000. Avery has never sold any other Polar stock. Assume the indexed per-issuer dollar cap for 2030 is \$16,500,000. What amount of Avery's gain is included in gross income?
+
+- \$0
+  > This excludes the whole gain. The exclusion is limited to the per-issuer cap, here 10 times Avery's basis.
+- [o] \$5,000,000
+  > The cap is the greater of the dollar cap or 10 times the \$3,000,000 basis, so \$30,000,000 of the \$35,000,000 gain is excluded.
+- \$18,500,000
+  > This limits the exclusion to the dollar cap. The cap is the greater of the dollar cap or 10 times basis, and 10 times basis is larger.
+- \$35,000,000
+  > This applies the \$50,000,000 gross assets limit for older stock. For stock issued after July 4, 2025, the limit is \$75,000,000, so Polar's stock qualifies.
+
+Avery's gain is \$38,000,000 - \$3,000,000 = \$35,000,000. Polar's \$60 million of gross assets is within the \$75,000,000 limit for stock issued after July 4, 2025, and Avery held the stock more than 5 years, so the exclusion is 100%, up to the per-issuer cap. The cap is the greater of the \$16,500,000 dollar cap or 10 × \$3,000,000 = \$30,000,000. Avery excludes \$30,000,000, and the other \$5,000,000 is long-term capital gain.
 
 </MultipleChoice>
 
@@ -743,6 +853,23 @@ Riley's gross profit percentage is (\$200,000 - \$60,000) ÷ \$200,000 = 70%, so
 ### Farmland Sold to Farmers (§1062) {/* #farmland-sold-to-farmers-1062 */}
 
 OBBBA added a separate election for sales of qualified farmland to a qualified farmer in tax years beginning after July 4, 2025. The seller may pay the net income tax on the gain in **four equal annual installments**. The land must have been farmed, or leased to a farmer, for substantially all of the 10 years before the sale, and it must carry a 10-year covenant restricting it to farming. The election defers payment of the tax, not recognition of the gain, so it is not the §453 installment method.
+
+<MultipleChoice>
+
+In 2027, Jordan sells farmland to a qualified farmer for \$1,500,000 in cash. Jordan's basis in the land is \$500,000. Jordan has leased the land to farmers for the last 15 years, and the deed restricts the land to farming for the next 10 years. Jordan makes the §1062 election for sales of farmland to farmers. Which of the following describes how the \$1,000,000 gain is taxed?
+
+- [o] The gain is recognized in 2027, and the tax is paid over four years
+  > The election defers payment of the tax on the gain, in four equal annual installments, not recognition of the gain.
+- The gain is recognized in 2027, and all of the tax is due with that return
+  > That is the result without the election. The §1062 election lets Jordan pay the tax on the gain in four equal annual installments.
+- One-fourth of the gain is recognized in each year from 2027 through 2030
+  > This spreads the gain itself over four years. The election spreads only the payment of the tax; the whole gain is recognized in the year of sale.
+- The gain is excluded if the land is used for farming for 10 more years
+  > This treats the 10-year farming covenant as a condition for an exclusion. The covenant is a requirement for the election, which only defers payment of the tax.
+
+Jordan's sale qualifies: the land was leased to farmers for substantially all of the 10 years before the sale, the buyer is a qualified farmer, and the land carries a 10-year covenant restricting it to farming. The election lets Jordan pay the net income tax on the \$1,000,000 gain in four equal annual installments. It does not defer or exclude the gain, which is all recognized in 2027, and because the buyer paid in cash, the §453 installment method does not apply either.
+
+</MultipleChoice>
 
 ---
 

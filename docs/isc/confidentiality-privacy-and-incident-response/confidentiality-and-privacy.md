@@ -49,6 +49,23 @@ In asymmetric encryption, what one key of a pair encrypts, only the other key of
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Inc. receives a purchase order by email that Bear Co. has digitally signed. Polar wants to confirm that the order came from Bear and was not changed after Bear signed it. Each company has its own public and private key pair, and each has the other's public key. Which key does Polar use to verify the signature?
+
+- Bear's private key
+  > Bear used its private key to create the signature, and that key never leaves Bear. Polar does not have it and should not.
+- [o] Bear's public key
+  > What Bear's private key signs, only Bear's public key verifies. A signature that checks out with Bear's public key shows that the holder of Bear's private key signed the order and that it has not changed since.
+- Polar's private key
+  > Polar's private key decrypts messages encrypted with Polar's public key, which keeps them confidential. It plays no part in checking a signature that Bear created.
+- Polar's public key
+  > Polar's public key is the one Bear would use to encrypt a message that only Polar can read. It cannot verify a signature made with Bear's key.
+
+A digital signature runs in the opposite direction from encryption for confidentiality. The sender signs with the sender's own private key, and anyone with the sender's public key can verify the signature. A signature that verifies shows that the message came from the holder of the private key and was not altered after signing. It does not keep the message secret: a signed message is not encrypted unless Bear also encrypts it with Polar's public key.
+
+</MultipleChoice>
+
 ### Hashing {/* #hashing */}
 
 **Hashing** is a one-way function: it turns any input into a fixed-length output (a **hash** or digest), and the input cannot be recovered from the hash. Changing even one character of the input produces a completely different hash. Hashing therefore checks **integrity** (has the data changed?) rather than providing confidentiality.
@@ -199,6 +216,23 @@ The methods differ in whether the data can be traced back to a person. Encryptio
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Kingfisher Industries' call center agents need to see the last four digits of a customer's card number to confirm the customer's identity, but they should never see the full number. Kingfisher's billing system reads the same customer database and must still read the full stored number to charge each card every month. Which method should Kingfisher apply to the card numbers on the agents' screens?
+
+- [o] Dynamic masking
+  > Dynamic masking hides all but the last four digits on the agents' screens while leaving the stored number intact, so the billing system can still read it.
+- Pseudonymization
+  > Pseudonymization replaces identifiers with artificial ones and keeps the link back elsewhere. The agents would see an artificial value, not the last four digits they need.
+- Scrambling
+  > Scrambling mixes up characters or swaps values among records, which suits test environments. Here the agents would see digits that are not the customer's.
+- Static masking
+  > Static masking permanently replaces the hidden digits in the stored data. It would hide them from the agents, but the billing system would lose the full number it needs.
+
+The methods differ in where they act and whether they can be reversed. Dynamic masking hides data on the screen, showing a viewer only what the viewer needs, such as XXXX-XXXX-XXXX-1234, while the stored value stays intact for the systems that need all of it. Static masking and scrambling change the data itself, which suits test data and reports where the full value is never needed, and pseudonymization replaces the number altogether. In production, dynamic masking goes with access controls that decide which roles, if any, may see the full number.
+
+</MultipleChoice>
+
 ---
 
 ## Data Loss Prevention (DLP) {/* #data-loss-prevention-dlp */}
@@ -271,6 +305,23 @@ Breach costs fall into direct, regulatory and legal, operational, reputational, 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Kingfisher Industries, which is subject to the GDPR, had worldwide annual turnover of €300 million in its preceding financial year, €100 million of it from customers in the European Union. A supervisory authority is considering a fine at the GDPR's highest level for infringing the regulation's basic principles for processing personal data. What is the most the authority can fine Kingfisher?
+
+- €4 million
+  > This takes 4% of Kingfisher's EU turnover. The percentage applies to worldwide annual turnover.
+- €12 million
+  > This is 4% of worldwide turnover, but the maximum is that amount or €20 million, whichever is higher.
+- [o] €20 million
+  > The maximum is the higher of €20 million and 4% of worldwide annual turnover. 4% of €300 million is €12 million, so the €20 million figure applies.
+- €32 million
+  > This adds the two figures together. The GDPR uses whichever of them is higher, not their sum.
+
+At its highest level, the GDPR allows fines of up to €20 million or 4% of the undertaking's worldwide annual turnover for the preceding financial year, whichever is higher. Kingfisher's 4% figure is €300 million × 4% = €12 million, which is lower than €20 million, so the most it can be fined is €20 million. Only a company with worldwide turnover above €500 million faces a maximum above €20 million. Fines are one of the regulatory and legal costs of a breach, alongside lawsuits, settlements, and mandated audits.
+
+</MultipleChoice>
+
 ---
 
 ## Controls Over Confidential and Personal Data {/* #controls-over-confidential-and-personal-data */}
@@ -312,6 +363,23 @@ Polar Inc. keeps a client's data in a cloud database that encrypts everything it
   > Destruction would work for media Polar owns, but Polar cannot reach the provider's drives, and destroying them would also destroy other customers' data.
 
 NIST's media sanitization guidance describes clearing, purging, and destroying media. Crypto-shredding, a form of cryptographic erase, makes data unreadable by destroying the keys rather than the media, so it reaches every copy wherever it is stored. It is the practical choice here because the data was always encrypted, Polar alone holds the keys, and the media are out of Polar's reach. Polar should document the destruction of the keys.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. is designing controls over how it collects, processes, stores, transmits, and deletes confidential and personal data. Its systems hold customer records, employee files, marketing materials, and unreleased financial statements, and Bear has not yet decided how sensitive each kind of data is. Which step should Bear take first?
+
+- Encrypt all stored data and every backup with AES
+  > Encryption is one control for stored data. Until Bear knows how sensitive each kind of data is, it cannot tell what else each needs, such as who may see it and how long to keep it.
+- Write DLP rules for each kind of data it holds
+  > DLP rules must track the classification scheme, because a tool protects only the kinds of data it is set to recognize. Written first, they leave gaps.
+- Set a retention period for each type of record
+  > A retention schedule sets how long each class of data is kept, so the classes must exist before the schedule can be written.
+- [o] Classify each kind of data by its sensitivity
+  > Controls start with classification. Bear cannot protect data appropriately until it knows how sensitive it is, and each later control is set by class.
+
+Data classification comes first because every other control depends on it. A four-level scheme ranks data by the harm disclosure would cause: marketing materials are public, unreleased financial statements confidential, and customer and employee personal data restricted. Once each kind of data has a level, Bear can set controls for each activity by class: notice and consent at collection, least privilege at processing, encryption and retention periods at storage, TLS in transit, and secure deletion at the end of the retention period. DLP rules are then written for the classes that must not leave.
 
 </MultipleChoice>
 

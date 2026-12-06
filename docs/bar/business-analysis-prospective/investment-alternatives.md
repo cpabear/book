@@ -30,6 +30,30 @@ $$
 PV = \frac{10{,}000}{(1.10)^5} = \frac{10{,}000}{1.6105} = \$6{,}209
 $$
 
+<MultipleChoice>
+
+Bear Co. deposits \$300,000 today in an account that earns 8% interest, compounded annually, to help pay for a plant expansion it plans to start in five years. Factors at 8% are:
+
+| Factor | 4 periods | 5 periods |
+|---|---:|---:|
+| Future value of \$1 | 1.360489 | 1.469328 |
+| Present value of \$1 | 0.735030 | 0.680583 |
+
+How much will the account hold at the end of five years?
+
+- \$204,175
+  > This multiplies by the present value factor, which discounts a future amount back to today. Growing today's deposit forward uses the future value factor.
+- \$408,147
+  > This uses the four-period factor. The deposit earns interest for five years.
+- \$420,000
+  > This adds simple interest of 8% × 5 = 40%. With annual compounding, each year's interest also earns interest in the years that follow.
+- [o] \$440,798
+  > The future value is \$300,000 × 1.469328 = \$440,798.
+
+The future value is the deposit times $(1.08)^5$: \$300,000 × 1.469328 = \$440,798. The account earns \$140,798 of interest, \$20,798 more than simple interest of \$120,000, because interest compounds. The present value factor answers the opposite question: how much must be deposited today to have a given amount in five years.
+
+</MultipleChoice>
+
 ### Annuities {/* #annuities */}
 
 An **ordinary annuity** is a series of equal payments at the **end** of each period. Its present value is:
@@ -45,6 +69,23 @@ PV_{\text{annuity}} = 3{,}000 \times \frac{1 - (1.08)^{-4}}{0.08} = 3{,}000 \tim
 $$
 
 An **annuity due** has payments at the **beginning** of each period, so each payment is discounted one period less. To convert, multiply the ordinary annuity PV by $(1 + r)$. Watch for which one a question describes.
+
+<MultipleChoice>
+
+Polar Inc. licenses a patent to another company for five annual payments of \$40,000. The first payment is received today, and the rest at the start of each of the next four years. Polar discounts the payments at 8%. Present value factors for an ordinary annuity of \$1 at 8% are 3.312127 for four periods and 3.992710 for five periods. What is the present value of the license payments?
+
+- \$132,485
+  > This values the four later payments with the four-period factor but leaves out the \$40,000 received today, which needs no discounting.
+- \$147,878
+  > This divides the ordinary annuity value by 1.08. Payments at the start of each period are discounted one period less, so the conversion multiplies by (1 + r).
+- \$159,708
+  > This treats the payments as an ordinary annuity, received at the end of each year. The first payment comes today, so this is an annuity due.
+- [o] \$172,485
+  > The ordinary annuity value, \$40,000 × 3.992710 = \$159,708, times 1.08 gives \$172,485.
+
+Payments at the beginning of each period form an annuity due, and each one is discounted one period less than in an ordinary annuity. Convert by multiplying: \$40,000 × 3.992710 × 1.08 = \$172,485. A check gives the same answer: the payment today is worth \$40,000, and the four later payments form a four-year ordinary annuity worth \$40,000 × 3.312127 = \$132,485, for a total of \$172,485.
+
+</MultipleChoice>
 
 ---
 
@@ -71,6 +112,30 @@ The NPV is positive, so Polar Inc. should accept the project.
 NPV uses **incremental after-tax cash flows**, not accounting income. Depreciation is not a cash flow, but it reduces taxes, so include its tax savings (depreciation × tax rate). Also include changes in working capital and the after-tax salvage value. **Sunk costs** (money already spent) are irrelevant.
 
 :::
+
+<MultipleChoice>
+
+Cub Entertainment is considering a \$120,000 sound system with a five-year life. The system would produce after-tax operating cash flows of \$32,000 a year, including the tax saved by depreciation. At the end of Year 5, Cub expects to sell the system for \$10,000. It will be fully depreciated by then, so the whole \$10,000 will be taxed at Cub's 25% rate. Last year Cub spent \$8,000 on an acoustic study for the project. Cub's required return is 10%, and the factors at 10% for five periods are:
+
+| Factor | Value |
+|---|---:|
+| Present value of \$1 | 0.620921 |
+| Present value of an ordinary annuity of \$1 | 3.790787 |
+
+What is the net present value of the sound system?
+
+- (\$2,038)
+  > This also subtracts the \$8,000 acoustic study. That cost is sunk: Cub has spent it whether or not it buys the system.
+- \$1,305
+  > This leaves out the salvage value. The \$7,500 Cub keeps after tax from selling the system is a terminal cash flow worth \$4,657 today.
+- [o] \$5,962
+  > The annual cash flows are worth \$32,000 × 3.790787 = \$121,305, and the after-tax salvage of \$7,500 is worth \$4,657, for \$125,962 against the \$120,000 cost.
+- \$7,514
+  > This discounts the full \$10,000 sale price. The system is fully depreciated, so the whole price is a taxable gain, and Cub keeps only \$7,500 after tax.
+
+The after-tax salvage value is \$10,000 × (1 - 25%) = \$7,500, received at the end of Year 5. NPV = \$32,000 × 3.790787 + \$7,500 × 0.620921 - \$120,000 = \$121,305 + \$4,657 - \$120,000 = \$5,962. The NPV is positive, so Cub should buy the system. Charging the sunk study to the project would turn the NPV negative and reject a project that creates value.
+
+</MultipleChoice>
 
 ### Estimating the Cash Flows {/* #estimating-the-cash-flows */}
 
@@ -128,6 +193,30 @@ IRR is easy to communicate, but it has weaknesses:
 | Mutually exclusive projects | IRR can rank projects differently from NPV when they differ in size or timing |
 
 When NPV and IRR rank mutually exclusive projects differently, **follow NPV**. It measures the dollars of value added and assumes reinvestment at the required rate of return, which is more realistic.
+
+<MultipleChoice>
+
+Bear Co. must choose one of two mutually exclusive projects. Both have five-year lives and the same risk, and Bear's required return is 12%. Bear has enough capital for either one.
+
+| Project | Initial investment | NPV at 12% | IRR |
+|---|---:|---:|---:|
+| North | \$100,000 | \$34,042 | 25% |
+| South | 400,000 | 61,091 | 18% |
+
+Which project should Bear choose, and why?
+
+- North, because its IRR is higher
+  > IRR ignores the size of the investment: North's higher rate is earned on only \$100,000. When IRR and NPV rank mutually exclusive projects differently, follow NPV.
+- [o] South, because it adds more value
+  > NPV measures the dollars of value a project adds, \$61,091 for South against \$34,042 for North, and assumes reinvestment at the required return.
+- North, because it costs less to undertake
+  > A smaller outlay matters only when capital is limited, and Bear can fund either project. What matters is the value each one adds.
+- Both, because each IRR exceeds the required return
+  > Accepting every project whose IRR beats the required return works for independent projects. These are mutually exclusive, so Bear can take only one.
+
+Both projects clear the 12% required return, so the question is which one to take. IRR favors North, but a percentage says nothing about scale: North earns 25% on \$100,000, while South earns 18% on four times as much. NPV measures the dollars of value added, and South adds \$27,049 more. IRR also assumes that cash flows are reinvested at the IRR itself, which is less realistic than NPV's assumption of reinvestment at the required return. When the two rank mutually exclusive projects differently, follow NPV.
+
+</MultipleChoice>
 
 ---
 
@@ -331,6 +420,23 @@ When a question asks which method is most appropriate, remember the pattern: **N
 
 :::
 
+<MultipleChoice>
+
+Which capital budgeting method ignores the time value of money and measures returns with accounting income rather than cash flows?
+
+- [o] Accounting rate of return
+  > ARR divides average annual net income by the average investment, with no discounting, so it uses income and ignores when the returns arrive.
+- Discounted payback period
+  > Discounted payback uses the present values of cash flows, so it does consider the time value of money. Its weakness is that it ignores cash flows after payback.
+- Economic value added (EVA)
+  > EVA uses NOPAT, an income measure, but its capital charge at the WACC brings in the time value of money.
+- Simple payback period
+  > Simple payback ignores the time value of money, but it measures recovery with cash flows, not accounting income.
+
+Of the common methods, only the accounting rate of return fails both tests: it uses accounting income and does no discounting. Simple payback fails only the first (it ignores the time value of money but uses cash), and EVA only the second (it uses NOPAT but charges for capital at the WACC). NPV, IRR, discounted payback, and the profitability index use discounted cash flows.
+
+</MultipleChoice>
+
 ---
 
 ## Relevant Costs: Make, Buy, or Replace {/* #relevant-costs-make-buy-or-replace */}
@@ -382,6 +488,23 @@ Making the part costs Polar \$420,000 a year that it could avoid (20,000 × \$21
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Panda Industries plans to replace its warehouse system. The new system costs \$180,000 installed. The old system has a book value of \$50,000 and can be sold today for \$30,000, and the loss on the sale is deductible at Panda's 25% income tax rate. Last year Panda paid a consultant \$12,000 to study the replacement. What is the net initial cash outlay for the replacement?
+
+- \$130,000
+  > This subtracts the old system's \$50,000 book value. Panda receives only \$30,000 for it, plus the tax saved on the loss; book value matters only through that tax effect.
+- [o] \$145,000
+  > The \$20,000 loss on the sale saves \$5,000 of tax, so the old system brings in \$35,000 after tax, and \$180,000 - \$35,000 = \$145,000.
+- \$150,000
+  > This ignores the tax effect of selling the old system. Selling it \$20,000 below book value creates a deductible loss that saves \$5,000 of tax.
+- \$155,000
+  > This treats the \$5,000 tax effect as a cost, as if the sale produced a taxable gain. Selling below book value produces a deductible loss, which saves tax.
+
+The initial outlay is the cost of the new system less the after-tax proceeds from selling the old one. The sale brings in \$30,000, and the \$20,000 loss (\$50,000 - \$30,000) saves \$20,000 × 25% = \$5,000 of tax, so the old system contributes \$35,000. The net outlay is \$180,000 - \$35,000 = \$145,000. The old system's book value is sunk except for this tax effect, and the \$12,000 consultant's fee is sunk entirely.
+
+</MultipleChoice>
+
 ---
 
 ## Lease or Buy Decisions {/* #lease-or-buy-decisions */}
@@ -404,6 +527,23 @@ A lease-or-buy analysis compares the cost of leasing an asset with the cost of b
 - **Buy:** Straight-line depreciation is \$20,000 a year, which saves \$20,000 × 25% = \$5,000 of tax a year, with a PV of \$5,000 × 4.2124 = \$21,062. Discounted at the after-tax borrowing rate, the after-tax loan payments have a PV equal to the \$100,000 borrowed. The PV cost of buying is \$100,000 - \$21,062 = **\$78,938**.
 
 Leasing costs about \$3,100 less in present value terms, so Sloth Security should lease, before considering qualitative factors such as maintenance terms and the risk of obsolescence.
+
+<MultipleChoice>
+
+Sloth Security can lease delivery vans for \$50,000 a year for four years, paid at the end of each year, or buy them with a four-year loan at 8%. The lease payments are deductible, and Sloth's income tax rate is 25%. Present value factors for an ordinary annuity of \$1 for four periods are 3.465106 at 6% and 3.312127 at 8%. What is the present value of the after-tax cost of leasing?
+
+- \$124,205
+  > This discounts the after-tax payments at the 8% pre-tax borrowing rate. Leasing substitutes for borrowing, so the after-tax cash flows are discounted at the after-tax cost of debt, 8% × (1 - 25%) = 6%.
+- [o] \$129,941
+  > Each payment costs \$50,000 × (1 - 25%) = \$37,500 after tax, and \$37,500 × 3.465106 = \$129,941.
+- \$165,606
+  > This ignores taxes altogether, discounting the full \$50,000 payments at the pre-tax 8% rate. Both the payments and the discount rate should be after tax.
+- \$173,255
+  > This discounts the full \$50,000 payments. Lease payments are deductible, so each one costs Sloth only \$37,500 after tax.
+
+The after-tax lease payment is \$50,000 × 75% = \$37,500. Because leasing is a substitute for borrowing, the discount rate is the after-tax cost of debt, 8% × 75% = 6%. The present value of the after-tax cost of leasing is \$37,500 × 3.465106 = \$129,941. Sloth would compare it with the present value of the after-tax cost of buying, discounted at the same 6%, and choose the lower.
+
+</MultipleChoice>
 
 ---
 
@@ -436,6 +576,23 @@ Grizzly Industries is estimating the value of a European call option on its comm
   > More time gives the stock price more chance to rise above the exercise price, which raises the value of a call.
 
 In the Black-Scholes model, a call option is worth more when the stock price, the time to expiration, the risk-free rate, or the volatility is higher, and less when the exercise price or the expected dividends are higher. Dividends work against the holder of a call because they move value out of the stock, through a lower share price, to the shareholders who receive them.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. holds a European call option and a European put option on the same stock, with the same exercise price and expiration date. Holding all other inputs constant, which of the following changes would increase the value of both options?
+
+- [o] Higher volatility of the stock price
+  > Bigger price swings raise the chance of a large payoff on either option, while each holder's loss is capped at the premium paid.
+- A higher risk-free interest rate
+  > A higher rate lowers the present value of the exercise price. That raises the value of the call but lowers the value of the put, whose holder receives the exercise price.
+- A higher current stock price
+  > A higher stock price moves the call further into the money and the put further out of it, so the call gains value and the put loses it.
+- Higher expected dividends on the stock
+  > Dividends lower the stock price when they are paid, which lowers the value of the call and raises the value of the put.
+
+Most inputs move calls and puts in opposite directions, because a call pays off when the stock rises and a put when it falls. A higher stock price, a higher risk-free rate, and lower expected dividends help the call and hurt the put. Volatility is the exception: it raises the value of both, because the holder of either option gains from a large move in its favor and can lose no more than the premium if the move goes the other way.
 
 </MultipleChoice>
 
@@ -472,3 +629,20 @@ Grizzly Industries is choosing between two mutually exclusive projects. Each cos
 Alpha pays back faster because its cash flows come early. Beta's larger later cash flows create far more value even after discounting. Because the projects are mutually exclusive, **Grizzly Industries should choose Project Beta**. This is the classic exam scenario showing why payback should not override NPV.
 
 The answer also depends on the assumptions. If Grizzly's required return rose to 14%, Alpha's NPV would turn negative (about -\$1,400) while Beta's would fall to about \$22,500. A higher discount rate shrinks distant cash flows the most, so projects whose cash arrives late, like Beta, are the most sensitive to the rate.
+
+<MultipleChoice>
+
+Kodiak Partners is comparing two mutually exclusive projects, each costing \$300,000. Project Early returns \$420,000 in total, most of it in Years 1 and 2. Project Late returns \$520,000 in total, most of it in Years 4 and 5. At Kodiak's 10% required return, both have positive NPVs, and Late's is slightly higher. If Kodiak's required return rises to 14%, which of the following is most likely?
+
+- Both NPVs fall by the same amount, since both face the same higher rate
+  > The same rate does not shrink every cash flow by the same amount. The higher rate is compounded over more periods for distant cash flows, so they lose more value.
+- Early's NPV falls more, since its large early cash flows are discounted most
+  > Early's cash flows are discounted the least, because they arrive soonest. Cash received in Years 1 and 2 loses little value when the rate rises.
+- Neither NPV changes, since the projects' cash flows do not depend on the rate
+  > The cash flows themselves do not change, but their present values do. NPV discounts every cash flow at the required return.
+- [o] Late's NPV falls more, since its distant cash flows are discounted most
+  > A higher rate shrinks cash flows in Years 4 and 5 far more than those in Years 1 and 2, so the project whose cash arrives late is the more sensitive.
+
+A cash flow received in year $t$ is divided by $(1 + r)^t$, so raising the rate cuts the value of distant cash flows the most. Late's NPV falls further than Early's, and its small lead at 10% is likely to disappear: Early may well have the higher NPV at 14%. That is why a project whose cash arrives late, like Grizzly's Project Beta, deserves a careful look at the discount rate before it is chosen.
+
+</MultipleChoice>

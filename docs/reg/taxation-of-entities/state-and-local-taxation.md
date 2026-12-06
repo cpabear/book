@@ -47,6 +47,23 @@ P.L. 86-272 bars a state from imposing a net income tax on a company whose only 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Co. manufactures kitchen equipment in Illinois. Its only activity in State W is sending salespeople to solicit orders, which are approved in Illinois and shipped from Illinois. Polar has no property or employees based in State W, but its sales to State W customers exceed State W's economic nexus threshold. State W imposes both a corporate net income tax and a tax measured by gross receipts. Which of these taxes may State W impose on Polar Co.?
+
+- Both the net income tax and the gross receipts tax
+  > This lets economic nexus override P.L. 86-272. Polar's sales create nexus, but the statute still bars a net income tax when the only in-state activity is soliciting orders for tangible goods.
+- [o] The gross receipts tax only
+  > P.L. 86-272 shields Polar from the net income tax, but it does not limit taxes measured by gross receipts, and Polar's sales give State W economic nexus for that tax.
+- The net income tax only
+  > This reverses the protection. P.L. 86-272 limits only net income taxes, and it says nothing about taxes measured by gross receipts.
+- Neither of the two taxes
+  > This extends P.L. 86-272 to every tax. It does not limit gross receipts taxes, and Polar's sales exceed the economic nexus threshold, so the gross receipts tax applies.
+
+Two questions decide the answer: whether State W has nexus, and whether P.L. 86-272 blocks the tax. Polar's sales exceed the economic nexus threshold, so State W has nexus even though Polar has no physical presence there. P.L. 86-272 then protects Polar from the net income tax, because its only activity in State W is soliciting orders for tangible personal property that are approved and filled from outside the state. The statute does not reach taxes measured by gross receipts, so State W may impose its gross receipts tax.
+
+</MultipleChoice>
+
 ---
 
 ## Allocation vs. Apportionment {/* #allocation-vs-apportionment */}
@@ -90,6 +107,23 @@ Under UDITPA, what amount of this nonbusiness income is allocated to State A?
   > This allocates all nonbusiness income to the commercial domicile. Rents and gains from real property go to the state where the property sits.
 
 UDITPA allocates nonbusiness income to one state instead of apportioning it. Rents from real property, and gains on its sale, go to the state where the property is located: the \$90,000 of rent to State B and the \$40,000 gain to State C. Nonbusiness interest and dividends go to the commercial domicile, so State A receives \$25,000 + \$15,000 = \$40,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. manufactures industrial equipment and sells much of it to customers on installment terms. It also holds several investments that have nothing to do with its business. Under UDITPA, which of the following items of Grizzly's income is apportionable business income?
+
+- [o] Interest on installment sales to its customers
+  > The interest arises from Grizzly's regular sales to its customers, so it is business income, divided among the states by formula.
+- Rent from an apartment building held as an investment
+  > Rent from real property that is not part of the business is nonbusiness income, allocated to the state where the building is located.
+- Dividends on a stock portfolio unrelated to its business
+  > Dividends on investments unrelated to the business are nonbusiness income, allocated to the state of commercial domicile.
+- Gain on the sale of land it held only as an investment
+  > Gain on real property held as an investment is nonbusiness income, allocated to the state where the land is located.
+
+Business income arises from transactions in the regular course of the taxpayer's trade or business, including income from property that is an integral part of the business. Interest on installment receivables from Grizzly's own sales meets that test and is apportioned. The rent, dividends, and land gain come from investments unrelated to the business, so each is nonbusiness income allocated to a single state: the rent and the land gain to the state where the property sits, and the dividends to the commercial domicile.
 
 </MultipleChoice>
 
@@ -226,6 +260,23 @@ The ratios are 20% for property, 10% for payroll, and 40% for sales. With sales 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co. does business in State A and State B. Its federal taxable income for the current year is \$1,000,000. That amount is after a \$60,000 deduction for state income taxes, includes \$40,000 of interest on U.S. Treasury bonds, and excludes \$20,000 of interest on bonds issued by State B, which is exempt from federal tax. State A makes the common modifications to federal taxable income. All of Bear's income is business income, and its State A apportionment percentage is 40%. What is Bear's State A taxable income?
+
+- \$392,000
+  > This skips the add-back for state income taxes. States that start from federal taxable income add back the state income taxes deducted federally.
+- \$400,000
+  > This apportions federal taxable income without making any modifications. The state tax and other-state bond interest are added back, and the U.S. interest is subtracted.
+- \$408,000
+  > This leaves out the add-back for interest on another state's bonds. That interest is exempt federally but taxable to State A.
+- [o] \$416,000
+  > Modified income is \$1,000,000 + \$60,000 + \$20,000 - \$40,000 = \$1,040,000, and 40% of it is apportioned to State A.
+
+Starting from federal taxable income of \$1,000,000, State A adds back the \$60,000 of state income taxes deducted federally and the \$20,000 of State B bond interest excluded federally, and it subtracts the \$40,000 of U.S. Treasury interest, which states cannot tax. Modified income is \$1,040,000. There is no nonbusiness income to remove, so the whole amount is apportioned: 40% × \$1,040,000 = \$416,000.
+
+</MultipleChoice>
+
 ---
 
 ## Combined Reporting {/* #combined-reporting */}
@@ -240,6 +291,23 @@ Some states require **combined reporting** for a group of related corporations e
 Other states use **separate entity reporting**, in which each corporation files on its own. The method chosen can change a group's total state tax considerably.
 
 > **Example:** Panda Industries owns two subsidiaries: Panda Manufacturing, in California, and Panda Sales, in Nevada, which has no corporate income tax. All of Panda Manufacturing's products are sold through Panda Sales. California requires combined reporting for unitary businesses, and the two subsidiaries form one. California therefore **combines** their income before apportioning it, so the group cannot shelter profit in Nevada by routing every sale through the Nevada subsidiary.
+
+<MultipleChoice>
+
+Polar Inc. owns two subsidiaries that form a unitary business. Polar Manufacturing operates only in State M, which requires combined reporting for unitary businesses. Polar Sales operates only in State N, which has no corporate income tax, and resells everything Polar Manufacturing makes. Because of the prices Polar Sales pays for the products, Polar Manufacturing reports \$200,000 of income on its own and Polar Sales reports \$1,800,000. Their combined income, after eliminating intercompany sales, is \$2,000,000. Using the factors of both companies, the group's State M apportionment percentage is 30%. What amount of income is apportioned to State M?
+
+- \$60,000
+  > This applies the group's percentage to Polar Manufacturing's separate income. Under combined reporting, the percentage is applied to the group's combined income.
+- \$200,000
+  > This is separate entity reporting, in which Polar Manufacturing reports only its own income. State M requires combined reporting for a unitary business.
+- [o] \$600,000
+  > State M combines the two companies' income, \$2,000,000, and apportions it with factors that include both: 30% × \$2,000,000 = \$600,000.
+- \$2,000,000
+  > This taxes all of the combined income in State M. Combined income is apportioned, so State M taxes only its share.
+
+Combined reporting treats the unitary group as one business. The members' income is combined, with intercompany sales eliminated, for \$2,000,000, and the total is apportioned to State M with factors that include every member: 30% × \$2,000,000 = \$600,000. Under separate entity reporting, State M would tax only Polar Manufacturing's \$200,000, which is why combined reporting keeps the group from shifting profit to the subsidiary in the no-tax state.
+
+</MultipleChoice>
 
 ---
 

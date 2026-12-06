@@ -32,6 +32,23 @@ The AICPA's guidance describes five steps:
 
 The planning step is where many analytics go wrong. An analysis without a clear objective produces a list of oddities, not audit evidence.
 
+<MultipleChoice>
+
+The audit team at Polar Inc. plans an ADA to identify Year 2 sales recorded without a matching shipment. It has defined the objective, the population, the technique, and what will count as a notable item. Polar's IT staff then extracted the sales and shipping tables, and the team transformed them into a usable form. Under the AICPA's ADA process, what should the team do next?
+
+- Run the matching query on the prepared tables
+  > Performing the ADA is the fourth step. Before relying on the data, the team must consider their relevance and reliability.
+- [o] Test the data's completeness and accuracy
+  > The third step, consider relevance and reliability, validates the data before the team relies on them, for example by agreeing record counts and totals to Polar's system.
+- Investigate the sales the query flags as notable
+  > Investigating notable items is part of the fifth step, evaluating the results, which comes after the ADA has been performed.
+- Decide which assertion the analysis will address
+  > That is part of the first step, planning, which the team has already completed by defining the objective.
+
+The AICPA's ADA process has five steps: plan the ADA; access and prepare the data; consider the relevance and reliability of the data; perform the ADA; and evaluate the results and conclude. Polar's team has planned and has accessed and prepared the data, so it now validates the data, asking whether they are complete and accurate and whether they could have been altered, before running the query. Results built on unreliable data are not good audit evidence.
+
+</MultipleChoice>
+
 ---
 
 ## Working With Data {/* #working-with-data */}
@@ -132,9 +149,43 @@ Raw data rarely arrive ready to analyze. Auditors often describe preparation as 
 
 Every transformation should be documented, and the auditor should confirm that the prepared data still reconcile to the source totals. Cleaning that silently drops records is a common way for an analysis to go wrong.
 
+<MultipleChoice>
+
+While preparing Bear Co.'s Year 2 vendor payment file for analysis, an audit staff member removes rows that look like duplicates, converts dates stored as text into date fields, and standardizes vendor names. The source system reported 18,400 payments totaling \$62.5 million; the cleaned file holds 18,150 payments totaling \$61.9 million. Tolerable misstatement for disbursements is \$900,000. What should the auditor do before running the analysis?
+
+- [o] Reconcile the cleaned file to the source and explain the gap
+  > Prepared data should still reconcile to the source totals. The 250 payments and \$600,000 removed must be explained and documented, because cleaning that silently drops records is a common way for an analysis to go wrong.
+- Run the analysis, since \$600,000 is below tolerable misstatement
+  > The gap is not a misstatement to compare with tolerable misstatement; it is a hole in the population. The removed rows might even be real duplicate payments, which the analysis may be looking for.
+- Request a new extract, since any cleaning makes data unreliable
+  > Transforming data is a normal part of preparing it. The problem is not that the data were cleaned but that the cleaning has not been reconciled and documented.
+- Analyze the raw file instead and drop the cleaning steps
+  > Skipping the transformation would leave inconsistent dates and vendor names that distort the analysis. The auditor keeps the cleaning and reconciles its effect.
+
+In ETL, the transform stage cleans the data: removing duplicates, standardizing dates and names, and converting data types. Every transformation should be documented, and the prepared data should still reconcile to the source totals. Here 250 payments and \$600,000 (\$62.5 million - \$61.9 million) dropped out. The auditor finds out why, for example whether the rows were duplicated in the extraction or were real duplicate payments that belong in the population, and documents the result before running the analysis.
+
+</MultipleChoice>
+
 ### Structured and Unstructured Data {/* #structured-and-unstructured-data */}
 
 Most ADAs use **structured data**, which fits predefined rows and fields: general ledger detail, payroll registers, inventory files. **Unstructured data**, such as emails, contracts, and scanned documents, has no predefined format and must be processed before it can be analyzed, which raises extra questions about completeness and extraction accuracy. AI tools that read contracts or summarize documents are one way auditors now work with unstructured data; their output still has to be checked against the source documents (see the AI-generated lease schedule example in [Reliability of Data and Information](./reliability-of-data-and-information.md#applying-the-four-attributes-to-an-ai-generated-schedule)).
+
+<MultipleChoice>
+
+Kodiak Corp. has 300 equipment leases, kept as scanned contracts. The auditor uses an AI tool to read the contracts and produce a schedule of each lease's start date, term, and monthly payment, which the auditor plans to use to recalculate Kodiak's lease liabilities. What should the auditor do with the schedule?
+
+- Use it as is, since the tool turned it into structured data
+  > Converting unstructured data into rows and fields raises questions about completeness and extraction accuracy; it does not answer them.
+- Rely on it, since the auditor's own tool produced it
+  > Who ran the tool does not make its output accurate. AI output still has to be checked against the source documents.
+- Set it aside, since unstructured data cannot be audit evidence
+  > Unstructured data can be used once it is processed, as long as the auditor addresses the completeness and accuracy of the extraction.
+- [o] Check its terms and completeness against the source contracts
+  > AI output must be checked against the source documents, including whether every contract was captured and whether the extracted terms are accurate.
+
+Structured data fit predefined rows and fields. Unstructured data, such as scanned contracts, emails, and other documents, must be processed before analysis, which raises extra questions about completeness and extraction accuracy. AI tools that read contracts are one way to process them, but their output still has to be checked against the source documents. Before recalculating the lease liabilities, the auditor agrees extracted terms to the contracts and checks that the schedule includes all 300 leases.
+
+</MultipleChoice>
 
 ---
 
@@ -176,6 +227,23 @@ ADAs help identify where misstatements are most likely: unusual growth by produc
 
 **Example:** Planning the audit of Grizzly Inc., the team runs a Benford's Law analysis on all vendor payments over \$1,000. Payments beginning with the digit 8 occur far more often than expected. Investigation finds a procurement clerk who set up a fictitious vendor and billed between \$8,000 and \$8,999 each time, staying just under the \$10,000 level that requires a manager's approval.
 
+<MultipleChoice>
+
+Planning the audit of Polar Inc., the auditor runs a Benford's Law analysis on all 40,000 employee expense reimbursements for Year 2. Reimbursements of \$5,000 or more require a vice president's approval. Benford's Law predicts that about 30% of amounts begin with the digit 1, about 10% with 4, and about 5% with 9. Which result would most likely point to a risk of misstatement?
+
+- About 30% of the amounts begin with the digit 1
+  > This matches what Benford's Law predicts for naturally occurring amounts, so it raises no flag.
+- About 5% of the amounts begin with the digit 9
+  > This matches the prediction for the digit 9, so it raises no flag.
+- The share of each leading digit falls steadily from 1 to 9
+  > A steady decline from 1 to 9 is the pattern Benford's Law predicts, so it is what the auditor expects to see.
+- [o] About 16% of the amounts begin with the digit 4
+  > This is far above the predicted 10%, and amounts from \$4,000 to \$4,999 sit just under the \$5,000 approval limit, which suggests claims kept under the limit to avoid review.
+
+Benford's Law predicts the frequency of leading digits in many naturally occurring sets of amounts: about 30% begin with 1, and the share falls steadily to about 5% for 9. Results that match the prediction raise no flag. A leading digit of 4 on 16% of the amounts, against a predicted 10%, departs sharply, and with a \$5,000 approval limit it points to reimbursements kept just under the limit, as in the Grizzly Inc. example with the digit 8. The auditor drills into those amounts and plans more work on reimbursements.
+
+</MultipleChoice>
+
 ### Tests of Controls {/* #tests-of-controls */}
 
 ADAs can test a control across the whole population instead of a sample: checking every purchase for a three-way match, confirming that every disbursement over the approval limit at Sloth Security carries the required authorization, or analyzing user access logs for conflicts in segregation of duties.
@@ -183,6 +251,23 @@ ADAs can test a control across the whole population instead of a sample: checkin
 ### Tests of Details {/* #tests-of-details */}
 
 ADAs can provide direct evidence about assertions: matching the full revenue population to shipping records (occurrence and cutoff), comparing the inventory master file to the general ledger, or recalculating depreciation for every asset Bear Co. owns. When an analysis covers the whole population and the data are reliable, the auditor may not need a separate sample for that assertion. Under PCAOB amendments effective for fiscal years beginning on or after December 15, 2025, the auditor must investigate the items such an analysis flags, consider whether the items not flagged could still be materially misstated, and, if one analysis serves several purposes, achieve the objective of each (see [Substantive Procedures](./substantive-procedures.md)).
+
+<MultipleChoice>
+
+To obtain evidence about the occurrence of sales, the auditor of Kodiak Corp., an issuer, matches all 250,000 of Kodiak's recorded sales for Year 2 to shipping records, using data the auditor has tested and found reliable. The analysis flags 30 sales with no matching shipment and finds a match for every other sale. The PCAOB's amendments on technology-assisted analysis apply to the audit. Which of the following must the auditor do?
+
+- Rely on the matched sales without considering them further
+  > The amended PCAOB standards also require the auditor to consider whether items the analysis did not flag could still be materially misstated, for example sales matched to the wrong shipment.
+- Vouch a random sample of the matched sales as well
+  > When an analysis covers the whole population and the data are reliable, the auditor may not need a separate sample for that assertion.
+- [o] Investigate the flagged sales and consider the others too
+  > The amended PCAOB standards require the auditor to investigate the items an analysis flags and to consider whether items not flagged could still be materially misstated.
+- Treat the 30 flagged sales as misstatements and project them
+  > A flagged item may be a misstatement, a legitimate transaction, or a data problem, so each is investigated first. Projection is for samples, and here the whole population was tested.
+
+ADAs can provide direct evidence about assertions, and a full-population match using reliable data may make a separate sample unnecessary. Under the PCAOB's amendments, the auditor must investigate the items such an analysis flags, consider whether the items not flagged could still be materially misstated, and, if one analysis serves several purposes, achieve the objective of each. Each of the 30 flagged sales may prove to be a misstatement, a legitimate transaction, or a data problem, and what the investigation finds decides whether more procedures are needed.
+
+</MultipleChoice>
 
 ### Analytical Procedures and the Overall Conclusion {/* #analytical-procedures-and-the-overall-conclusion */}
 
@@ -229,6 +314,23 @@ Match the chart to the question. Bar charts compare categories, line charts show
 
 **Variance analysis** compares recorded amounts with budgets, prior periods, or benchmarks, such as identifying Kodiak Partners' departments that overspent budget by more than 10% and corroborating management's explanations. **Trend analysis** looks for unusual changes over time, such as a buildup of Bear Co.'s inventory over three years or a falling allowance-to-receivables ratio.
 
+<MultipleChoice>
+
+The auditor models Cub Entertainment's monthly revenue by regression on active subscribers and a seasonal index. The model predicts March, Year 2, revenue of \$2,400,000; recorded March revenue is \$2,750,000, and the auditor's threshold for investigation is \$150,000. Investigation shows that Cub recorded \$300,000 of annual memberships sold in March entirely as March revenue. The membership contracts, which the auditor inspected, give 12 months of access starting March 1. By what amount is March revenue overstated because of the memberships?
+
+- \$200,000
+  > This is the \$350,000 difference less the \$150,000 threshold. The threshold decides what needs investigating; it is not subtracted from a misstatement.
+- [o] \$275,000
+  > Only one-twelfth of the memberships, \$25,000, was earned in March, so \$300,000 - \$25,000 = \$275,000 should have been deferred.
+- \$300,000
+  > This defers the whole amount, but one month of access, \$25,000, was provided in March and is March revenue.
+- \$350,000
+  > This treats the entire gap between the model and the recorded amount as misstatement. The regression gives an expectation; the misstatement is what the investigation found and corroborated.
+
+Regression gives an expectation, here \$2,400,000, and the \$350,000 difference from recorded revenue exceeds the threshold, so the auditor investigates. The cause is memberships recorded in full when sold. With 12 months of access starting March 1, March earns \$300,000 / 12 = \$25,000, so March revenue is overstated by \$300,000 - \$25,000 = \$275,000, which belongs in a contract liability. After the correction, recorded revenue of \$2,475,000 is \$75,000 above the expectation, inside the threshold.
+
+</MultipleChoice>
+
 ### Evaluating Exceptions {/* #evaluating-exceptions */}
 
 When an ADA flags items, the auditor:
@@ -244,6 +346,23 @@ When an ADA flags items, the auditor:
 An ADA that finds **no exceptions** does not prove the assertion is free of misstatement. The auditor must consider whether the analysis was designed well, whether the data were reliable, and whether the technique could have detected the misstatements that might exist.
 
 :::
+
+<MultipleChoice>
+
+To address a cutoff risk for revenue at Panda Industries, the auditor's ADA joins every invoice recorded in Year 2 to the shipments table by order number. Every invoice has a matching shipment, so the ADA reports no exceptions. The auditor extracted the shipments table directly from Panda's system and tested its reliability. What is the most appropriate conclusion about cutoff?
+
+- Cutoff is supported, because every invoice matched a shipment
+  > No exceptions does not prove an assertion. A December invoice for a January shipment still matches by order number, so this design could not detect a cutoff error.
+- Cutoff is supported, because the shipping data were tested
+  > Reliable data are necessary but not enough. The technique must also be able to detect the misstatement at issue.
+- [o] Cutoff is not tested, because the match ignores the dates
+  > Cutoff concerns the period in which sales are recorded. The ADA would have to compare each invoice date with its shipment date to reveal a December invoice for a January shipment.
+- Cutoff is not tested, because a full-population ADA is not evidence
+  > A full-population ADA can provide direct evidence about assertions. The problem is this ADA's design, not the use of analytics.
+
+An ADA that finds no exceptions does not prove the assertion is free of misstatement. The auditor considers whether the analysis was designed well, whether the data were reliable, and whether the technique could have detected the misstatements that might exist. Here the data were reliable, but the design fails the last test: matching invoices to shipments by order number speaks to occurrence, while cutoff needs a comparison of invoice and shipment dates for sales near year-end. The auditor reruns the ADA with a date comparison or performs other cutoff procedures.
+
+</MultipleChoice>
 
 ---
 

@@ -71,6 +71,23 @@ By default, a single-member LLC is a disregarded entity reported on its owner's 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Ventures LLC, a domestic LLC with three members, was formed in 2019 and was taxed as a partnership by default. It filed Form 8832 to be taxed as a C corporation, effective January 1, 2025. In 2027, the members decide they want the LLC taxed as a partnership again. Its ownership has not changed, and it has not asked the IRS for permission to change sooner. Which of the following describes when Polar Ventures can change its classification?
+
+- It can elect partnership status for 2028 by filing a new Form 8832.
+  > This ignores the 60-month rule. After an LLC changes its classification by election, it generally cannot change again for 60 months.
+- [o] It cannot elect a new classification effective before January 1, 2030.
+  > The 60 months run from January 1, 2025, the effective date of the election to be taxed as a C corporation, so the earliest effective date for a new election is January 1, 2030.
+- It cannot elect a new classification effective before January 1, 2032.
+  > This counts 60 months from 2027, when the members decided to change. The 60 months run from the effective date of the earlier election.
+- It can never be taxed as a partnership again, because the election is permanent.
+  > A classification election is not permanent. The 60-month rule only delays the next change.
+
+An LLC that changes its classification by election generally cannot change it again for 60 months after the election takes effect. Polar Ventures' election to be taxed as a C corporation took effect on January 1, 2025, so it may not elect another classification effective before January 1, 2030. Until then it files Form 1120 and pays corporate tax.
+
+</MultipleChoice>
+
 ## Why LLCs are popular {/* #why-llcs-are-popular */}
 
 LLCs combine **limited liability**, which a partnership's general partners lack, with **tax flexibility**: the default pass-through treatment of a partnership or sole proprietorship, plus the option to elect corporate or S corporation status later. That combination makes LLCs common for closely held businesses, real estate ventures, and professional practices.
@@ -100,6 +117,23 @@ Kodiak Ventures LLC is a domestic LLC with two equal members, Jamie and Sarah. I
   > This adds half of the bank loan, the rule for an LLC taxed as a partnership. Under S corporation rules, debt of the entity never adds to a shareholder's basis.
 
 Find the classification first. Kodiak Ventures elected S status, so it is analyzed as an S corporation, and each member's basis is stock basis: \$30,000 contributed, less a 50% share of the \$10,000 loss, or \$25,000. The bank loan does not count, because an S corporation shareholder gets debt basis only for loans the shareholder makes to the corporation, not for the entity's own borrowing. Had the LLC kept its default partnership status, Jamie's basis would have been \$30,000 + \$40,000 - \$5,000 = \$65,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Morgan is the sole member of Honey Consulting LLC, a domestic LLC. In 2026, the LLC's net profit is \$90,000 before any payment to Morgan, and Morgan withdraws \$40,000 of cash during the year. What amounts of the LLC's income are self-employment income to Morgan, before the 92.35% adjustment, if the LLC keeps its default classification, and if it instead has a valid S election and pays Morgan \$50,000 of reasonable W-2 wages, respectively?
+
+- \$0; \$0
+  > This treats the owner of a disregarded LLC as an investor because the LLC gives limited liability. A disregarded LLC is analyzed under the sole proprietorship rules, so its net profit is self-employment income.
+- \$40,000; \$0
+  > This counts only the cash Morgan withdraws. A sole proprietor's self-employment income is the business's net profit, whether or not it is withdrawn.
+- [o] \$90,000; \$0
+  > By default the LLC is disregarded, and Morgan pays self-employment tax on its whole \$90,000 net profit. As an S corporation, it pays him wages subject to payroll taxes, and his share of the rest is not self-employment income.
+- \$90,000; \$40,000
+  > This treats the S corporation's income beyond Morgan's wages as self-employment income. A shareholder's share of S corporation income is not self-employment income.
+
+Identify the classification first. With no election, a single-member LLC is a disregarded entity, so Morgan reports the business on Schedule C and all \$90,000 of net profit is self-employment income; the \$40,000 he withdraws does not matter. With a valid S election, Morgan is an employee: his \$50,000 of wages are subject to payroll taxes rather than self-employment tax, and the remaining income passes through to him on a K-1 as income that is not self-employment income.
 
 </MultipleChoice>
 

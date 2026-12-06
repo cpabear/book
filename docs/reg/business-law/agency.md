@@ -60,6 +60,23 @@ A principal is bound by an agent's contract only if the agent acted with authori
 
 > **Example:** Kodiak Inc. has always let its sales manager sign contracts with vendors. It secretly revokes that authority but does not tell the vendors. When the sales manager signs a new contract, Kodiak Inc. is bound, because the vendor reasonably relied on the authority Kodiak Inc. appeared to give.
 
+<MultipleChoice>
+
+Lee works as a clerk in Polar Co.'s warehouse and has no authority to buy anything for Polar. Lee tells Kodiak Inc., a supplier that has never dealt with Polar, that he is Polar's new purchasing manager, and he hands Kodiak a business card with that title that he printed himself. Kodiak believes him, and Lee signs a \$9,000 purchase order for supplies in Polar's name. Polar has never told Kodiak anything about Lee. Which of the following is correct?
+
+- Polar is bound, because Kodiak believed Lee's claims of authority.
+  > A third party's belief creates apparent authority only when it comes from the principal's words or conduct. An agent's own claims, and a card the agent printed, never do.
+- [o] Polar is not bound, because Polar never held Lee out as its agent.
+  > Lee had no actual authority, and apparent authority must rest on something the principal said or did. Polar never held Lee out to Kodiak as its buyer.
+- Polar is bound, because Lee was Polar's employee when he signed the order.
+  > Employment makes an employer liable for an employee's torts within the scope of employment. It does not give every employee authority to make contracts for the employer.
+- Polar is bound, because Polar never told Kodiak that Lee lacked authority.
+  > This misapplies the notice rule for ending an agency. Notice is needed to cut off apparent authority that the principal created; Polar never created any, so it had nothing to withdraw.
+
+Polar is bound only if Lee had actual or apparent authority. He had no express authority, and buying supplies is not reasonably necessary to a warehouse clerk's job, so he had no implied authority either. Apparent authority arises only from the principal's words or conduct toward the third party, and Polar said and did nothing to Kodiak. Lee's own claims and his self-printed card cannot create it. Polar is not bound unless it ratifies the order, and Kodiak's remedy is against Lee, who is personally liable for breaching his implied promise that he had authority.
+
+</MultipleChoice>
+
 ### Ratification {/* #ratification */}
 
 A principal can ratify an unauthorized act, which binds the principal as if the act had been authorized from the start. Ratification requires that:
@@ -211,6 +228,23 @@ A principal is generally **not** liable for an independent contractor's torts. T
 
 > **Example:** Panda Industries hires Cub Demolition, an independent contractor, to knock down an old warehouse. Demolition is **inherently dangerous**, so Panda Industries may be liable for injuries caused by Cub Demolition's negligence despite its independent contractor status.
 
+<MultipleChoice>
+
+Bear Co. hires Cub Courier, a delivery company, to deliver Bear's products to customers in the city. Bear pays Cub \$12 per package and requires every package to arrive within two days. Cub uses its own vans, hires and trains its own drivers, and plans its own routes. While delivering a Bear package, a Cub driver runs a red light and injures a cyclist. Who is liable to the cyclist?
+
+- The driver only
+  > This leaves out Cub. The driver is Cub's employee and was making a delivery, the work Cub hired him to do, so Cub is liable under respondeat superior.
+- Bear and Cub, but not the driver
+  > An employee who commits a tort stays personally liable for it. Vicarious liability adds the employer as a defendant; it does not release the employee.
+- [o] The driver and Cub, but not Bear
+  > The driver is liable for his own negligence, and Cub for its employee's tort. Cub is Bear's independent contractor, and ordinary deliveries are not inherently dangerous work.
+- The driver, Cub, and Bear
+  > This treats Bear as if it employed Cub's driver. Bear set only the result it wanted (packages delivered within two days), not how Cub did the work, so Cub is an independent contractor.
+
+The central test is control over how the work is done. Bear decided what it wanted (its packages delivered within two days) and paid by the package, but Cub supplied its own vans, chose and trained its own drivers, and planned its own routes, so Cub is an independent contractor. A principal is generally not liable for an independent contractor's torts, and none of the exceptions applies: delivering packages is not inherently dangerous, Bear kept no control over how the deliveries were made, and no nondelegable duty is involved. The driver is liable for his own negligence, and Cub, his employer, is liable under respondeat superior because he was making a delivery when the accident happened.
+
+</MultipleChoice>
+
 ---
 
 ## Termination of an Agency {/* #termination-of-an-agency */}
@@ -241,6 +275,23 @@ Either party to an agency has the power to end it at any time: the principal by 
 An agency ends automatically on the **death** or **incapacity** of either party, the **bankruptcy** of the principal, the **destruction** of the subject matter, or a change in law that makes the agency **illegal**.
 
 An **agency coupled with an interest**, in which the agent holds a property interest in the subject matter (for example, a lender authorized to sell the collateral), is the exception. The principal cannot revoke it, and it survives the principal's death or incapacity.
+
+<MultipleChoice>
+
+Morgan, a sole proprietor, borrows \$80,000 from Polar Bank. As part of the loan, she gives the bank a security interest in her equipment, worth about \$95,000, and signs a written authorization for the bank to sell the equipment if she defaults. A year later Morgan sends the bank written notice that its authority to sell is revoked, and she then defaults on the loan. May Polar Bank sell the equipment?
+
+- [o] Yes, because the bank's authority is coupled with an interest.
+  > The bank holds a security interest in the very equipment it is authorized to sell. An agency coupled with an interest cannot be revoked by the principal, so Morgan's notice had no effect.
+- No, because a principal always has the power to revoke an agent's authority.
+  > That is the general rule for an ordinary agency. An agency coupled with an interest is the exception: it exists to protect the agent's own interest, so the principal cannot end it.
+- No, because the bank received actual notice that its authority was revoked.
+  > Notice matters when an agency can be ended by the principal, to cut off apparent authority as to third parties. Here the revocation itself was ineffective, so notice changes nothing.
+- No, because an agent may not act for its own benefit when it sells the principal's property.
+  > The duty of loyalty forbids an ordinary agent from serving itself at the principal's expense. The point of an agency coupled with an interest is that the agent acts to protect its own interest.
+
+An agency coupled with an interest exists when the agent holds a property interest in the subject matter of the agency, such as a lender authorized to sell its collateral. The principal cannot revoke it, and it survives the principal's death or incapacity. Polar Bank's power to sell rests on its security interest in Morgan's equipment, so her revocation did not end it, and the bank may sell the equipment after her default. The loan balance and the equipment's value do not affect the answer.
+
+</MultipleChoice>
 
 ### Notice to Third Parties {/* #notice-to-third-parties */}
 

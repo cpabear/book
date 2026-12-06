@@ -34,6 +34,23 @@ A few terms carry most of the weight:
 
 On the exam, the fair value of an award is **given**. You will not compute a Black-Scholes value, but you should know what the inputs are and which way each one moves the answer.
 
+<MultipleChoice>
+
+On January 1, Year 1, Polar Inc. grants employees 6,000 stock options to buy its common stock at \$20 per share, the market price of a share on that date. The grant-date fair value of each option, estimated with an option pricing model, is \$5. The options cliff-vest after 3 years, and Polar expects all of them to vest. On December 31, Year 1, the share price is \$23. What amount should Polar recognize as compensation cost for the options for Year 1?
+
+- \$0
+  > This measures the options at their intrinsic value on the grant date, which is zero because the exercise price equals the share price. Compensation cost is based on grant-date fair value, which includes the chance that the share price will rise.
+- \$6,000
+  > This remeasures the options at their intrinsic value at year-end, (\$23 - \$20) × 6,000 × 1/3. An award settled in shares is measured once, at its grant-date fair value.
+- [o] \$10,000
+  > The \$30,000 grant-date fair value (6,000 × \$5), recognized evenly over the 3-year requisite service period.
+- \$30,000
+  > This recognizes the whole grant-date fair value at once. The employees earn the options by working until they vest, so the cost is spread over the 3-year requisite service period.
+
+The grant date is the measurement date for an award settled in shares, and the award is measured at fair value, not intrinsic value. Total cost is 6,000 × \$5 = \$30,000, recognized over the 3-year requisite service period, or \$10,000 a year. The \$23 share price at year-end does not matter, because the options are not remeasured.
+
+</MultipleChoice>
+
 ### Vesting Conditions {/* #vesting-conditions */}
 
 How an award vests changes how its cost is measured and recognized.
@@ -60,6 +77,23 @@ On January 1, Year 1, Polar Inc. grants a group of managers 12,000 stock options
   > This includes the 1,000 options of the manager who left in Year 2. Failing a service condition forfeits the award, and the cost recognized for it is reversed.
 
 The share price target is a market condition. Its effect is already reflected in the \$6 grant-date fair value, so missing the target reverses nothing, as long as the employees provide the required service. The requirement to stay employed through Year 3 is a service condition, and the manager who left in Year 2 did not meet it, so the cost for those 1,000 options is reversed when they are forfeited. Total cost is 11,000 × \$6 = \$66,000, recognized over the three years. The options never become exercisable, but the cost remains in paid-in capital.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. grants managers 9,000 stock options that vest on December 31, Year 3, if the managers are still employed and Bear's cumulative revenue for Years 1 through 3 exceeds \$50 million. The grant-date fair value is \$10 per option, and Bear expects no forfeitures. At December 31, Year 1, Bear judges that meeting the revenue target is not probable and recognizes no cost. During Year 2, Bear signs several large contracts, and at December 31, Year 2, it judges the target probable. On that date, each option's fair value is \$8. What amount should Bear recognize as compensation cost for the options for Year 2?
+
+- \$0
+  > This waits until the revenue target is actually met. For a performance condition, cost is recognized once meeting the target becomes probable.
+- \$30,000
+  > This recognizes only Year 2's third of the cost. When the probability assessment changes, the cumulative cost is caught up to the portion of service completed, which includes Year 1.
+- [o] \$60,000
+  > The cumulative cost for 2 of the 3 years of service, 9,000 × \$10 × 2/3, all recognized in Year 2 because nothing was recognized in Year 1.
+- \$90,000
+  > This recognizes the whole cost as soon as the target becomes probable. The cost is still attributed over the 3-year service period, so only two-thirds of it belongs to the first two years.
+
+A revenue target is a performance condition. It is not built into the \$10 grant-date fair value; instead, cost is recognized only while meeting the target is probable, and the cumulative cost is adjusted when that assessment changes. Total cost if the options vest is 9,000 × \$10 = \$90,000. At the end of Year 2, two of the three years of service are complete, so the cumulative cost is \$60,000, and because nothing was recognized in Year 1, all \$60,000 is Year 2 cost. The options are settled in shares, so their \$8 fair value at December 31, Year 2, is not used.
 
 </MultipleChoice>
 
@@ -135,6 +169,30 @@ Cr. Common Stock[e] 4,500
 Cr. Additional Paid-In Capital[e] 175,500
 ```
 
+<MultipleChoice>
+
+On January 1, Year 1, Panda Industries grants an executive 3,000 RSUs when its \$1 par common stock trades at \$50 per share. The RSUs cliff-vest after 4 years, and Panda recognizes \$37,500 of compensation cost each year. On December 31, Year 4, when the share price is \$65, the RSUs vest and Panda issues 3,000 shares to the executive. In the entry to issue the shares, what amount should Panda credit to additional paid-in capital?
+
+- \$0
+  > This credits the whole \$150,000 to common stock. Common stock is credited only for the \$3,000 par value of the shares issued, and the rest goes to additional paid-in capital.
+- [o] \$147,000
+  > The \$150,000 balance in APIC (RSUs), 3,000 × \$50, less the \$3,000 par value credited to common stock.
+- \$150,000
+  > This credits the whole \$150,000 to APIC and leaves out common stock. The \$1 par value of the 3,000 shares issued is credited to common stock.
+- \$192,000
+  > This measures the shares at the \$65 share price on the vesting date, less par. An award settled in shares is measured at the grant date, and the shares are issued for the \$150,000 already in APIC (RSUs).
+
+An RSU's grant-date fair value is generally the share price on the grant date, so total cost is 3,000 × \$50 = \$150,000, recognized at \$37,500 a year and credited to APIC (RSUs). The award is equity-classified, so the \$65 share price at vesting plays no role. When the shares are issued, the \$150,000 moves out of APIC (RSUs): \$3,000 to common stock for par and \$147,000 to APIC.
+
+```journal
+Dec 31, Year 4
+Dr. Additional Paid-In Capital (RSUs)[e] 150,000
+Cr. Common Stock[e] 3,000
+Cr. Additional Paid-In Capital[e] 147,000
+```
+
+</MultipleChoice>
+
 ### Graded Vesting {/* #graded-vesting */}
 
 Suppose instead the RSUs vested one-third each year (**graded vesting**), so each \$60,000 tranche is earned over a different period. For an award with only service conditions, the entity makes a policy election:
@@ -150,6 +208,23 @@ Suppose instead the RSUs vested one-third each year (**graded vesting**), so eac
 | **Total** | **\$60,000** | **\$60,000** | **\$60,000** | **\$180,000** | **\$180,000** |
 
 Both methods recognize \$180,000 in total; graded attribution simply front-loads it. The election is only for awards with service conditions alone: graded-vesting awards with performance or market conditions must use graded attribution.
+
+<MultipleChoice>
+
+On January 1, Year 1, Grizzly Inc. grants employees 8,000 restricted stock units (RSUs) when its share price is \$30. One-fourth of the RSUs vest on December 31 of each of Years 1 through 4 if the employee is still employed. The award has only a service condition, Grizzly expects no forfeitures, and it has elected graded (accelerated) attribution. What amount should Grizzly recognize as compensation cost for the RSUs for Year 2?
+
+- \$60,000
+  > This uses straight-line attribution over the 4-year service period. Under the graded election, each tranche is a separate award expensed over its own vesting period, which front-loads the cost.
+- [o] \$65,000
+  > Tranches 2, 3, and 4 each recognize a year's share of their \$60,000 cost: \$30,000 + \$20,000 + \$15,000. Tranche 1 was fully expensed in Year 1.
+- \$125,000
+  > This is the Year 1 cost under graded attribution, which includes all of tranche 1 and half of tranche 2. By Year 2, tranche 1 has been fully expensed.
+- \$190,000
+  > This is the cumulative cost through Year 2 (\$125,000 + \$65,000). The Year 2 cost is only the amount added in Year 2.
+
+Total cost is 8,000 × \$30 = \$240,000, or \$60,000 for each of the four tranches. Under graded attribution, each tranche is expensed over its own vesting period: tranche 1 over 1 year, tranche 2 over 2 years, tranche 3 over 3 years, and tranche 4 over 4 years. Year 1 cost is \$60,000 + \$30,000 + \$20,000 + \$15,000 = \$125,000, and Year 2 cost is \$30,000 + \$20,000 + \$15,000 = \$65,000. Straight-line attribution would recognize \$60,000 in each year; both methods total \$240,000.
+
+</MultipleChoice>
 
 ---
 
@@ -174,6 +249,23 @@ $$
 $$
 
 A **nonpublic entity** may elect to measure all of its liability-classified awards at intrinsic value instead of fair value, still remeasured each reporting date.
+
+<MultipleChoice>
+
+Kodiak Corp., a nonpublic entity, has elected to measure all of its liability-classified awards at intrinsic value. On January 1, Year 1, it grants employees 4,000 cash-settled stock appreciation rights (SARs) with a base price of \$20, the value of a share on that date. The SARs cliff-vest after 2 years. Each SAR's fair value, estimated with an option pricing model, is \$7 on January 1, Year 1, and \$9 on December 31, Year 1, when an appraisal values a share at \$26. What amount should Kodiak report as the SAR liability in its December 31, Year 1, balance sheet?
+
+- [o] \$12,000
+  > The intrinsic value of \$6 a SAR (\$26 - \$20), times 4,000 SARs, times the half of the service period completed.
+- \$14,000
+  > This uses the \$7 grant-date fair value, as for an equity-classified award. A liability award is remeasured at each reporting date, here at intrinsic value under Kodiak's election.
+- \$18,000
+  > This measures the SARs at their \$9 fair value. Kodiak elected intrinsic value, which a nonpublic entity may use for all of its liability-classified awards.
+- \$24,000
+  > This recognizes the full intrinsic value. Only one of the two years of service is complete, so only half of the cost has been recognized.
+
+Cash-settled SARs are liability-classified, so they are remeasured at each reporting date until they are settled, and a nonpublic entity may elect to remeasure them at intrinsic value instead of fair value. At December 31, Year 1, the intrinsic value is (\$26 - \$20) × 4,000 = \$24,000, and one of the two years of service is complete, so the liability, and Year 1 compensation expense, is \$24,000 × 1/2 = \$12,000.
+
+</MultipleChoice>
 
 ### Example: Polar Inc. Cash-Settled SARs {/* #example-polar-inc-cash-settled-sars */}
 
@@ -283,6 +375,23 @@ A private company has no quoted share price and often no history of its own vola
 | **Expected term** | For simple at-the-money options with a service condition, the entity may estimate the expected term as the midpoint between the vesting date and the end of the contractual term |
 | **Intrinsic value for liabilities** | The entity may measure all liability-classified awards at intrinsic value, remeasured at each reporting date |
 
+<MultipleChoice>
+
+Grizzly Inc., a nonpublic entity, grants employees stock options with an exercise price equal to the current value of its shares. The options have only a service condition: they cliff-vest after 4 years and have a 10-year contractual term. Grizzly has too little exercise history to estimate the expected term, so it elects the practical expedient for nonpublic entities. Because it cannot estimate its own expected volatility, it also uses the historical volatility of an industry sector index. What expected term should Grizzly use in its option pricing model?
+
+- 4 years
+  > This uses the vesting period. Employees cannot exercise before the options vest, and many hold them longer, so the expedient takes the midpoint between vesting and the end of the contractual term.
+- 5 years
+  > This takes half of the 10-year contractual term. The expedient's midpoint lies between the vesting date and the end of the contractual term, not between the grant date and the end.
+- [o] 7 years
+  > The midpoint between the vesting date, 4 years after the grant, and the end of the 10-year contractual term: (4 + 10) / 2.
+- 10 years
+  > This uses the full contractual term. Employees often exercise well before an option expires, so the expected term is shorter than the contractual term.
+
+For a simple at-the-money option with only a service condition, a nonpublic entity may estimate the expected term as the midpoint between the vesting date and the end of the contractual term: (4 + 10) / 2 = 7 years. The industry index volatility is a separate expedient, the calculated value, and does not affect the expected term.
+
+</MultipleChoice>
+
 ---
 
 ## Forfeitures {/* #forfeitures */}
@@ -329,6 +438,23 @@ Under the as-they-occur election, Panda recognizes cost as if every option will 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+On January 1, Year 1, Grizzly Inc. grants employees 15,000 stock options with a grant-date fair value of \$4 each. The options cliff-vest after 3 years. Grizzly has elected to estimate forfeitures. At the grant date it expects 10% of the options to be forfeited, and it recognizes Year 1 cost on that basis. During Year 2, more employees leave than expected, and Grizzly now expects 20% of the options to be forfeited. What amount should Grizzly recognize as compensation expense for the options for Year 2?
+
+- [o] \$14,000
+  > Cumulative cost at the end of Year 2 is 12,000 × \$4 × 2/3 = \$32,000. Less the \$18,000 recognized in Year 1 (13,500 × \$4 × 1/3), Year 2 expense is \$14,000.
+- \$16,000
+  > This applies the new estimate to Year 2's third of the service period only (12,000 × \$4 × 1/3). A change in the forfeiture estimate is a cumulative catch-up, so the cost recognized in Year 1 is also brought in line with it.
+- \$18,000
+  > This keeps the original estimate of 10%. Under the estimate election, the estimate is trued up when expected forfeitures change, so Year 2 reflects the 20% now expected.
+- \$32,000
+  > This is the cumulative cost through Year 2. The Year 2 expense is that amount less the \$18,000 already recognized in Year 1.
+
+When an entity estimates forfeitures, a change in the estimate is recognized through a cumulative catch-up, so cumulative cost always equals the current estimate times the portion of service completed. Year 1 cost was 13,500 options (90% of 15,000) × \$4 × 1/3 = \$18,000. At the end of Year 2, Grizzly expects 12,000 options (80%) to vest, so cumulative cost is 12,000 × \$4 × 2/3 = \$32,000, and Year 2 expense is \$32,000 - \$18,000 = \$14,000.
+
+</MultipleChoice>
+
 ---
 
 ## Modifications {/* #modifications */}
@@ -340,6 +466,23 @@ $$
 $$
 
 For a vested award, the incremental cost is expensed at once. For an unvested award, it is added to the grant-date cost not yet recognized, and the total is spread over the remaining service period. The original grant-date cost is still recognized in full, as long as the award was expected to vest before the modification, so a modification of such an award can add cost but never reduce it. A change that leaves the award's fair value, vesting conditions, and classification all the same needs no modification accounting.
+
+<MultipleChoice>
+
+On January 1, Year 1, Polar Inc. grants employees 5,000 stock options with a grant-date fair value of \$10 each. The options cliff-vest after 4 years, and Polar expects all of them to vest, so it recognizes \$12,500 of cost a year. On January 1, Year 3, Polar shortens the options' contractual term. Each option is worth \$7 immediately before the change and \$5 immediately after, and Polar still expects all of the options to vest. What total compensation cost should Polar recognize for the options over the 4 years?
+
+- \$25,000
+  > This measures the whole award at the \$5 fair value of the modified options, as if the modification replaced the original grant. The original grant-date cost is still recognized in full.
+- \$37,500
+  > This keeps the \$25,000 already recognized and measures the remaining half of the service at the modified fair value (5,000 × \$5 × 2/4). An award that is expected to vest keeps its full grant-date cost.
+- \$40,000
+  > This subtracts the \$10,000 decline in value, 5,000 × (\$7 - \$5), as negative incremental cost. When the modified award is worth less, the incremental cost is zero, not a reduction.
+- [o] \$50,000
+  > The original grant-date cost, 5,000 × \$10. The modification lowered the options' value, so there is no incremental cost to add, and the original cost is not reduced.
+
+A modification is treated as an exchange of the original award for a new one. The incremental cost is the fair value of the modified award less the fair value of the original immediately before the modification: (\$5 - \$7) × 5,000, a decrease of \$10,000. A decrease adds no cost, and because the options were expected to vest before the modification, Polar still recognizes the full \$50,000 grant-date cost, \$12,500 in each of the four years.
+
+</MultipleChoice>
 
 ### Example: Bear Co. Reprices Its Options {/* #example-bear-co-reprices-its-options */}
 
@@ -373,6 +516,23 @@ Grizzly Inc. granted employees 8,000 stock options with a 10-year contractual te
   > The incremental fair value, (\$5 - \$2) × 8,000, is recognized immediately because the options are already vested.
 
 A repricing is a modification, treated as an exchange of the original options for new ones. The incremental cost is the fair value of the modified options less the fair value of the original options immediately before the modification: (\$5 - \$2) × 8,000 = \$24,000. Because the options are vested, no service period remains, and Grizzly expenses the \$24,000 in Year 5. The \$32,000 already recognized stays as it is.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. grants employees 6,000 stock options with a grant-date fair value of \$10 each. The options cliff-vest after 3 years, and Bear recognizes \$20,000 of cost in Year 1. On January 1, Year 2, after its share price has fallen, Bear lowers the exercise price. Each option is worth \$3 immediately before the repricing and \$7 immediately after. Bear expects all of the options to vest. What amount should Bear recognize as compensation expense for the options for Year 2?
+
+- \$20,000
+  > This ignores the repricing. The \$24,000 of extra value it gives the employees is also compensation.
+- [o] \$32,000
+  > The \$40,000 of original cost not yet recognized plus \$24,000 of incremental cost, (\$7 - \$3) × 6,000, spread over the 2 remaining years of service.
+- \$41,000
+  > This treats the whole \$42,000 fair value of the repriced options (\$7 × 6,000) as incremental cost. The incremental cost is the fair value after the repricing less the fair value immediately before it.
+- \$44,000
+  > This expenses the \$24,000 of incremental cost at once, as for vested options. These options are unvested, so the incremental cost is spread over the remaining service period with the original cost not yet recognized.
+
+The repricing is a modification. Its incremental cost is (\$7 - \$3) × 6,000 = \$24,000. Because the options are unvested, the incremental cost is added to the \$40,000 of original grant-date cost not yet recognized (\$60,000 - \$20,000), and the \$64,000 total is recognized over the 2 remaining years: \$32,000 in each of Years 2 and 3. Total cost over the three years is \$84,000, the original \$60,000 plus the \$24,000 of incremental value.
 
 </MultipleChoice>
 

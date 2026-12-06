@@ -169,6 +169,23 @@ Scenario questions often ask which model is being used. Ask **who manages what**
 
 :::
 
+<MultipleChoice>
+
+Kodiak Corp. is building a custom inventory application on a cloud provider's development platform. The provider supplies the servers, storage, operating systems, database software, and development tools. Kodiak's developers write and deploy the application's code and load Kodiak's inventory data into it, and Kodiak's customers will check stock levels through the application from their phones. Under this service model, which of the following is Kodiak's responsibility?
+
+- [o] Managing the application's code and the data it holds
+  > Kodiak is using platform as a service (PaaS), where the customer manages the applications it builds and its data.
+- Patching the operating systems the application runs on
+  > The customer patches the operating system under infrastructure as a service. Under PaaS the provider supplies and maintains it.
+- Maintaining the database software and development tools
+  > Middleware and development tools are part of the platform the provider supplies under PaaS. Kodiak only uses them.
+- Securing the data centers that house the servers
+  > Physical security of the data centers belongs to the provider under every cloud service model.
+
+Ask who manages what. Kodiak builds its own application on a ready-made platform that includes the operating systems, database software, and development tools, so the model is PaaS. The provider runs everything up to and including the platform; Kodiak manages the application it builds and its data. Under IaaS, Kodiak would also manage the operating systems and middleware, and under SaaS, the provider would run the application as well. The customers' phone access is a feature of the service, not a factor in who manages what.
+
+</MultipleChoice>
+
 ### Cloud Deployment Models {/* #cloud-deployment-models */}
 
 The **deployment model** describes who shares the cloud environment:
@@ -231,6 +248,23 @@ Ask who manages what. Grizzly rents only infrastructure (virtual servers, storag
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Panda Industries stores customer files in cloud storage that it rents from a provider as part of an infrastructure as a service arrangement. A Panda administrator changed the storage's sharing setting from private to public while testing a new report, and outsiders downloaded the files before anyone noticed. The provider's data centers, hardware, and virtualization layer were never breached, and its latest SOC 2® report has no exceptions. Under the shared responsibility model, who was responsible for preventing this exposure?
+
+- The provider, because it runs the storage hardware
+  > The provider is responsible for security of the cloud: facilities, hardware, and the virtualization layer. None of those failed. The setting that exposed the files was Panda's.
+- The provider, because data protection passes to it under IaaS
+  > Data classification and protection stay with the customer under every service model, including SaaS. IaaS leaves even more with the customer.
+- Panda and the provider equally, because responsibility is shared
+  > Shared responsibility divides duties between the two parties; it does not make each one half responsible for every duty. This duty sits wholly on Panda's side of the line.
+- [o] Panda, because it configures the services it uses
+  > Security in the cloud, which includes the customer's data, its users' access, and how it configures the services it uses, is the customer's responsibility.
+
+The shared responsibility model splits the work: the provider secures the cloud itself (facilities, hardware, and the virtualization layer), and the customer secures what it puts in the cloud and how it sets it up. A storage setting changed to public is a configuration of a service Panda uses, and protecting the data in it is a duty that always stays with the customer. The provider's clean SOC 2® report speaks to the provider's controls, not to Panda's configuration.
+
+</MultipleChoice>
+
 ### Role and Responsibilities of the Cloud Service Provider {/* #role-and-responsibilities-of-the-cloud-service-provider */}
 
 The CSP's role is to deliver the service it sells, on the terms set out in its contract and service level agreement (SLA). Whatever the model, its responsibilities usually include:
@@ -289,6 +323,23 @@ Polar Inc. is moving its financial reporting systems to a public cloud provider 
   > A SOC report is one source of information for monitoring, not a substitute for it. Management still reviews the reports and service levels and reassesses cloud risks as the business and the provider change.
 
 COSO's *Enterprise Risk Management for Cloud Computing* applies the ERM framework, *Enterprise Risk Management: Integrating with Strategy and Performance*, to the decision to use cloud services and to their ongoing oversight. Its central message is that an entity can outsource the technology but not the accountability. Polar's board and management must still decide whether cloud use fits the strategy and risk appetite, oversee provider and concentration risk, data location, and contract terms, and keep monitoring the provider through its SOC reports and service levels.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. built its order system on its cloud provider's proprietary database and messaging services. The provider has announced a 40% price increase at the next renewal. Bear's IT director estimates that moving to another provider would take 18 months, because the system would have to be rewritten for another provider's services. Bear's data is stored in the provider's U.S. data centers, and the provider's latest SOC 2® report has no exceptions. Which cloud governance question does this situation most directly raise?
+
+- Data location and compliance with laws such as the GDPR
+  > Data location matters when a law restricts where data may be stored or processed. Nothing in the facts suggests the U.S. data centers break any such rule.
+- [o] Provider and concentration risk, including the cost of leaving
+  > Dependence on one provider's proprietary services, a price increase Bear cannot easily escape, and an 18-month exit are the vendor lock-in that provider and concentration risk covers.
+- Unauthorized use of cloud services by business units
+  > Shadow IT arises when business units sign up for cloud services without IT, legal, or finance knowing. Bear's order system is a known, approved use of the cloud.
+- Ongoing monitoring of the provider's SOC reports and service levels
+  > Monitoring asks whether management reviews the provider's controls and performance. The clean SOC 2® report shows the provider's controls are not the problem here.
+
+Cloud governance asks whether the organization can live with its dependence on a provider: what happens if the provider has an outage, raises prices, or fails, and how hard it would be to move elsewhere. Building on proprietary services makes leaving slow and costly, so Bear has little choice but to accept the price increase. Under COSO's guidance, the board and management should weigh that lock-in when they set the cloud strategy and respond to it with exit plans and contract terms, rather than discover it at renewal.
 
 </MultipleChoice>
 

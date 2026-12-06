@@ -98,6 +98,23 @@ The sale falls within the recognition period, which runs from January 1, 2024, t
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co. converted from a C corporation to an S corporation on January 1, 2022, so its recognition period runs through December 31, 2026. On December 1, 2026, it sells land it held at conversion, when the land's FMV was \$400,000 and its basis was \$100,000, to an unrelated buyer for \$400,000. The buyer pays \$100,000 at closing and \$300,000, plus adequate interest, in 2027, and Bear reports the gain under the installment method. Bear's NUBIG and its taxable income each year are more than enough to absorb the gain, and it has no carryforwards from its C corporation years. What is Bear's built-in gains tax for 2027?
+
+- \$0
+  > This assumes gain received after the recognition period escapes the tax. When the sale takes place within the period, installment gain reported in later years is still built-in gain.
+- \$15,750
+  > This treats 25% of each payment (basis ÷ price) as gain. The gross profit percentage is \$300,000 ÷ \$400,000 = 75%, so 75% of each payment is gain.
+- \$42,000
+  > This subtracts the land's whole \$100,000 basis from the 2027 payment. Under the installment method, basis is recovered in proportion to each payment through the gross profit percentage.
+- [o] \$47,250
+  > The 2027 payment brings in 75% × \$300,000 = \$225,000 of gain, all of it built-in gain from a sale within the period, and 21% × \$225,000 = \$47,250.
+
+The land's gain is \$400,000 - \$100,000 = \$300,000, all of it built-in gain at conversion, and the gross profit percentage is 75%. Bear reports 75% × \$100,000 = \$75,000 of gain in 2026 and 75% × \$300,000 = \$225,000 in 2027. Because the sale happened during the recognition period, gain from the payment received after the period ends is still built-in gain, so the 2027 tax is 21% × \$225,000 = \$47,250 (and the 2026 tax was \$15,750). An installment sale spreads the tax over two years but does not avoid it; only waiting until 2027 to sell would have.
+
+</MultipleChoice>
+
 ---
 
 ## Terminating the S Election {/* #terminating-the-s-election */}
@@ -213,6 +230,23 @@ Alex and Dana together own all of Polar's stock after the transfers, so §351 ap
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Dana and Sam form Cub Inc., which elects S corporation status from its first day. Dana contributes land (FMV \$200,000, adjusted basis \$120,000) subject to a \$50,000 mortgage, which Cub assumes, for 50 shares. Sam contributes \$150,000 of cash for the other 50 shares. Dana took out the mortgage six years ago to buy the land. What is Dana's basis in her Cub stock?
+
+- [o] \$70,000
+  > Dana's stock basis is her \$120,000 basis in the land less the \$50,000 mortgage Cub assumes. The liability does not exceed her basis, so she recognizes no gain to add back.
+- \$95,000
+  > This adds back Dana's half of the mortgage, as a partner would add her share of partnership debt. A shareholder gets no basis for an S corporation's debts.
+- \$120,000
+  > This ignores the mortgage. A liability the corporation assumes is treated like cash received and reduces the shareholder's stock basis.
+- \$150,000
+  > This is the land's FMV less the mortgage, Dana's equity in it. In a §351 exchange, stock basis starts from the basis of the property contributed, not its value.
+
+Dana and Sam together own all of Cub's stock after the transfers, so §351 applies. The mortgage had a business purpose and is less than Dana's \$120,000 basis in the land, so she recognizes no gain, and her stock basis is \$120,000 - \$50,000 = \$70,000. Cub takes a carryover basis of \$120,000 in the land. In a partnership, Dana would have added her \$25,000 share of the debt back to her basis, but S corporation debt never adds to stock basis.
+
+</MultipleChoice>
+
 ### Distributing Property {/* #distributing-property */}
 
 A distribution of property is taxed as if the S corporation sold it. Gain on appreciated property is recognized and passes through to the shareholders. A loss on property worth less than its basis is never recognized, and the shareholder takes an FMV basis, so the loss disappears. [S Corporations](../entity-tax-compliance/s-corporations.md#distributions-of-noncash-property) shows how the gain and the distribution adjust stock basis. Two planning points follow. Sell loss property and distribute the cash, so the shareholders get the deduction. And within the recognition period, distributing an asset that had built-in gain at conversion triggers the BIG tax just as selling it would.
@@ -231,6 +265,30 @@ Polar Inc., which has been an S corporation since it was formed, distributes lan
   > This reduces basis by Polar's \$80,000 basis in the property. A property distribution is measured at the property's FMV, here \$110,000.
 
 Polar is treated as selling the land for its \$90,000 FMV, so it recognizes \$60,000 of gain, which passes through to Jordan. The equipment's \$30,000 built-in loss is not recognized. Stock basis is increased for the year's income before it is reduced for distributions: \$100,000 + \$60,000 - \$110,000 = \$50,000. Jordan takes FMV bases of \$90,000 in the land and \$20,000 in the equipment, so the \$30,000 loss is gone for good. Selling the equipment and distributing the cash would have passed a \$30,000 loss through to Jordan.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries converted from a C corporation to an S corporation on January 1, 2024, with NUBIG of \$150,000, and it has recognized no built-in gain or loss since. In 2026, it distributes two parcels of land that it held at conversion to its shareholders:
+
+| Parcel | FMV at conversion | FMV when distributed | Adjusted basis |
+|---|---:|---:|---:|
+| Land A | \$130,000 | \$150,000 | \$60,000 |
+| Land B | 25,000 | 30,000 | 50,000 |
+
+Panda's 2026 taxable income, computed as if it were a C corporation, is \$300,000, and it has no carryforwards from its C corporation years. What is Panda's built-in gains tax for 2026?
+
+- \$0
+  > This treats a distribution as outside the tax because nothing is sold. A distribution of appreciated property is treated as a sale, and within the recognition period it triggers the tax.
+- \$4,200
+  > This taxes only Land A's \$20,000 of appreciation after conversion. That part of the gain is exempt; the \$70,000 of built-in gain at conversion is what is taxed.
+- \$10,500
+  > This nets the \$20,000 loss on Land B against the gain. A loss on distributed property is not recognized, so there is no recognized built-in loss to offset.
+- [o] \$14,700
+  > Distributing Land A recognizes \$90,000 of gain, of which \$70,000 is built-in gain at conversion. Land B's loss is not recognized, so the tax is 21% × \$70,000.
+
+A distribution is taxed as if Panda sold the property for its FMV. Land A produces a \$90,000 gain, and its recognized built-in gain is the lesser of that gain or its \$70,000 built-in gain at conversion (\$130,000 - \$60,000). Land B is worth less than its basis, and a loss on distributed property is never recognized, so it has no recognized built-in loss to offset Land A. The \$70,000 is within both the \$150,000 of NUBIG and the \$300,000 of taxable income, so the tax is 21% × \$70,000 = \$14,700. Selling Land B and distributing the cash would have produced a recognized loss and a lower tax.
 
 </MultipleChoice>
 
@@ -348,6 +406,23 @@ Jordan owns all of Polar Inc., an S corporation, and works in it full time. In 2
   > This takes 20% of Polar's income before it pays Jordan. The salary and the employer's FICA are deductions that reduce QBI.
 
 Polar's ordinary business income is \$200,000 - \$80,000 - \$6,120 = \$113,880, and that is Jordan's QBI. The \$80,000 salary is wage income, not QBI. Below the threshold, the deduction is simply 20% × \$113,880 = \$22,776. Each extra dollar of salary adds FICA and shrinks QBI, which is one more reason not to overpay salary. Above the threshold, though, the W-2 wage limit can make some salary necessary to keep the deduction.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kim owns all of Grizzly Inc., an S corporation that runs a machine shop, which is not a specified service business, and she works in it full time. In 2026, Grizzly earns \$250,000 before paying Kim. It pays her a reasonable \$60,000 salary, its only W-2 wages, plus \$4,590 of employer FICA, and it has no other items. Its qualified property has an unadjusted basis immediately after acquisition (UBIA) of \$800,000. Kim's taxable income is above the range in which the W-2 wage limit phases in, so her deduction cannot exceed the greater of 50% of W-2 wages or 25% of W-2 wages plus 2.5% of UBIA. Twenty percent of her taxable income is more than 20% of her QBI. What is Kim's 2026 QBI deduction?
+
+- \$15,000
+  > This takes 25% of the W-2 wages but leaves out 2.5% of the UBIA, which is part of the same alternative limit.
+- \$30,000
+  > This uses only the 50% of W-2 wages limit. The limit is the greater of the two amounts, and the alternative using UBIA, \$35,000, is higher.
+- [o] \$35,000
+  > The wage limit is the greater of \$30,000 (50% of wages) or \$35,000 (25% of wages plus 2.5% of UBIA), and it caps the \$37,082 tentative deduction.
+- \$37,082
+  > This is 20% of QBI with no wage limit. Above the phase-in range, the deduction cannot exceed the W-2 wage and UBIA limit.
+
+QBI is Grizzly's income after the salary and the employer's FICA: \$250,000 - \$60,000 - \$4,590 = \$185,410, so the tentative deduction is 20% × \$185,410 = \$37,082. Kim's salary is wages, not QBI, but it counts as W-2 wages for the limit, which is the greater of 50% × \$60,000 = \$30,000 or 25% × \$60,000 + 2.5% × \$800,000 = \$15,000 + \$20,000 = \$35,000. The deduction is the lesser of \$37,082 or \$35,000, or \$35,000. A higher salary would raise the wage limit but shrink QBI and add FICA.
 
 </MultipleChoice>
 

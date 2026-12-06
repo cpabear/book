@@ -255,7 +255,7 @@ An asset sold, scrapped, or retired during the year still gets depreciation for 
 | Mid-quarter | Midpoint of the quarter of disposition | 12.5%, 37.5%, 62.5%, or 87.5% for a disposal in the first, second, third, or fourth quarter |
 | Mid-month | Midpoint of the month of disposition | Full months before the month of disposition, plus half a month, divided by 12 |
 
-An asset keeps the convention it was placed in service under. Equipment that went in under the mid-quarter convention uses the mid-quarter rule in the year it is sold, whatever convention that year's additions use. A schedule that still shows a full year's depreciation for an asset sold during the year, as in the exercise below, overstates the deduction and understates the gain.
+An asset keeps the convention it was placed in service under. Equipment that went in under the mid-quarter convention uses the mid-quarter rule in the year it is sold, whatever convention that year's additions use. A schedule that still shows a full year's depreciation for an asset sold during the year, as in the exercise below, overstates the deduction. If the gain on the sale is figured from the schedule's adjusted basis, the gain is overstated by the same amount, because the extra depreciation lowers basis.
 
 > **Example:** Polar Co. sells a 7-year machine in its fourth recovery year. It was placed in service under the half-year convention, and a full fourth year's depreciation would be \$10,000. Polar deducts \$10,000 × 50% = \$5,000. Had the machine been placed in service under the mid-quarter convention and sold in October, Polar would deduct 87.5% of the full fourth year's amount under the mid-quarter table.
 
@@ -320,6 +320,40 @@ Notes from the client file for 2026:
 7. **Roasting line.** Kodiak signed a written binding contract for a new roasting line on December 10, 2024. The contract has no cancellation clause. The line was installed and placed in service in November 2026 at a cost of \$500,000, and Kodiak elected to expense \$300,000 of it under Section 179, about the amount of taxable income it projected for the year.
 8. **Elections and income.** Kodiak did not elect out of bonus depreciation for any class of property in 2026. Its taxable income before depreciation, amortization, and the Section 179 deduction is \$640,000, and it has no net operating loss carryforward, charitable contributions, or dividends received.
 
+<MultipleChoice>
+
+In April 2026, Bear Co., a calendar-year corporation, buys a new crossover SUV with a gross vehicle weight rating of 5,800 pounds for \$48,000. The SUV is driven by Bear's president, who owns 30% of its stock, and the written mileage log shows 15,000 of the year's 20,000 miles for business and the rest for commuting and personal trips. Bear did not elect out of bonus depreciation and makes no Section 179 election. For a passenger automobile placed in service in 2026, the first-year depreciation cap is \$20,300 with bonus depreciation and \$12,300 without it, and the first-year MACRS rate for 5-year property under the half-year convention is 20%. What is Bear's 2026 depreciation deduction for the SUV?
+
+- \$7,200
+  > This applies only regular MACRS, 20% of the \$36,000 business-use basis. Business use is more than 50% and Bear did not elect out, so bonus depreciation applies.
+- [o] \$15,225
+  > Bonus depreciation on the \$36,000 business-use basis is more than the cap, so the cap controls, reduced to the 75% business-use share: \$20,300 × 75%.
+- \$20,300
+  > This applies the full cap without reducing it for personal use. The cap is multiplied by the business-use percentage.
+- \$36,000
+  > This deducts the whole business-use basis with no cap. A vehicle with a gross vehicle weight rating of 6,000 pounds or less is a passenger automobile, so the cap applies.
+
+The log shows 15,000 ÷ 20,000 = 75% business use, and because the president owns more than 5% of Bear, the commuting and personal miles cannot count as business use. Business use is more than 50%, so the SUV qualifies for bonus depreciation on its business-use basis of \$48,000 × 75% = \$36,000. At 5,800 pounds it is a passenger automobile, so the first-year cap of \$20,300, reduced to \$20,300 × 75% = \$15,225, limits the deduction.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In February 2026, Cub Bakery Inc., a calendar-year corporation, signed a letter of intent to buy the wholesale customer list of a retiring competitor and paid a \$25,000 deposit. The purchase closed on September 10, 2026, for a total price of \$270,000, including the deposit. The draft depreciation schedule amortizes the list from February. What is Cub's 2026 amortization deduction for the customer list?
+
+- [o] \$6,000
+  > The list is amortized at \$1,500 a month from September, the month the purchase closed, through December: 4 months.
+- \$9,000
+  > This takes half a year, as if the half-year convention applied. Section 197 intangibles are amortized monthly from the month they are acquired, with no convention.
+- \$16,500
+  > This starts amortization in February, the month of the letter of intent and the deposit, as the draft did. The list is acquired when the purchase closes.
+- \$18,000
+  > This claims a full year of amortization, \$270,000 ÷ 15. Amortization starts in the month the intangible is acquired, so 2026 gets only 4 months.
+
+A customer list is a Section 197 intangible, amortized straight-line over 180 months beginning with the month it is acquired. The \$270,000 cost, which includes the deposit, gives \$270,000 ÷ 180 = \$1,500 a month. Cub acquired the list when the purchase closed on September 10, so it amortizes September through December: \$1,500 × 4 = \$6,000. Only the purchase agreement shows this; the reviewer corrects the start month on the schedule.
+
+</MultipleChoice>
+
 ### Draft Schedule {/* #draft-schedule */}
 
 | No. | Asset | In service | Cost | As prepared | 2026 deduction |
@@ -351,6 +385,40 @@ The roasting line's \$362,864 is the \$300,000 Section 179 deduction, a 20% bonu
 | Form 4562-B, line 3, amortization (in Form 1120, line 26) | \$12,000 |
 | Form 1120, line 28, taxable income before NOL and special deductions | (\$31,677) |
 
+<MultipleChoice>
+
+On November 15, 2024, Panda Industries signed a written binding contract, with no cancellation clause, to buy a new machine for \$400,000. The machine is 7-year property, and Panda placed it in service in June 2026, its only addition for the year. Panda elects to expense \$100,000 of the machine under Section 179, and neither Section 179 limit binds. Panda did not elect out of bonus depreciation. The first-year MACRS rate for 7-year property under the half-year convention is 14.29%. What is Panda's total 2026 deduction for the machine?
+
+- [o] \$194,296
+  > Section 179 takes \$100,000 first, bonus depreciation takes 20% of the remaining \$300,000, or \$60,000, and MACRS applies to the last \$240,000: \$34,296.
+- \$202,870
+  > This applies MACRS to \$300,000 without first subtracting the \$60,000 of bonus depreciation. Bonus depreciation reduces the basis that MACRS depreciates.
+- \$211,438
+  > This takes the 20% bonus on the full \$400,000 before Section 179. Section 179 comes first, and bonus depreciation applies only to the basis left after it.
+- \$400,000
+  > This uses the 100% bonus rate. Property bought under a binding contract signed before January 20, 2025, is acquired on the contract date, so it gets 20% when placed in service in 2026.
+
+Because Panda signed the binding contract before January 20, 2025, the machine was acquired then, and the old phase-down schedule gives it a 20% bonus rate when placed in service in 2026. The provisions apply in order. Section 179 expenses \$100,000, leaving \$300,000. Bonus depreciation is 20% × \$300,000 = \$60,000, leaving \$240,000. MACRS for the first year is \$240,000 × 14.29% = \$34,296. The total is \$100,000 + \$60,000 + \$34,296 = \$194,296, the same order the draft used for Kodiak's roasting line.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, Sun Bear Foods Inc., a calendar-year corporation, places in service new 7-year machinery costing \$100,000 in February and qualified improvement property costing \$150,000 in November, its only additions for the year. It elects out of bonus depreciation for 7-year property but not for 15-year property, and it makes no Section 179 election. First-year MACRS rates for 7-year property are 14.29% under the half-year convention, 25.00% for property placed in service in the first quarter under the mid-quarter convention, and 3.57% for the fourth quarter. What is Sun Bear's 2026 depreciation deduction for the machinery?
+
+- \$3,570
+  > This applies the fourth-quarter rate to the machinery. Under the mid-quarter convention, each asset uses the rate for the quarter it was placed in service, and the machinery went into service in the first quarter.
+- \$14,290
+  > This subtracts the bonus depreciation on the qualified improvement property before the 40% test, which leaves no fourth-quarter basis. The test uses basis before bonus depreciation.
+- [o] \$25,000
+  > The fourth quarter holds \$150,000 of the \$250,000 of basis, 60%, so the mid-quarter convention applies, and machinery placed in service in the first quarter gets 25.00%.
+- \$28,571
+  > This claims a full year of 200% declining balance depreciation, \$100,000 × 2/7, as if no convention applied. Every MACRS asset uses a convention in its first year.
+
+Qualified improvement property is 15-year property, not nonresidential real property, so it counts in the 40% test, at its basis before bonus depreciation. The fourth quarter holds \$150,000 ÷ (\$100,000 + \$150,000) = 60% of the basis, more than 40%, so the mid-quarter convention applies to all personal property placed in service during the year. The machinery, placed in service in the first quarter, gets 25.00%: \$100,000 × 25.00% = \$25,000. The qualified improvement property is fully deducted by bonus depreciation.
+
+</MultipleChoice>
+
 ### Messages Raised by the Software {/* #messages-raised-by-the-software */}
 
 | No. | Message |
@@ -365,6 +433,40 @@ The roasting line's \$362,864 is the \$300,000 Section 179 deduction, a 20% bonu
 | 8 | Form 4562, line 11 (\$640,000) was entered manually. Taxable income before the Section 179 deduction is \$268,323, and Form 1120, line 28 shows a loss. |
 
 Before reading the solution, work each message against the source data, and check the rows that raised no message as well. Decide what each deduction should be.
+
+<MultipleChoice>
+
+Tax software flags an asset on Polar Co.'s draft 2026 depreciation schedule: a forklift that cost \$40,000 is coded as used property, no special depreciation allowance was computed, and no election out is on file for 7-year property. Polar bought the forklift in March 2026 from Grizzly Inc., which owns 90% of Polar's stock and had used it in its own warehouse for three years. Polar had never used the forklift before. How should the reviewer resolve the message?
+
+- Add 100% bonus depreciation, because Polar had never used the forklift
+  > This checks only Polar's own prior use. Used property also fails to qualify when it is bought from a related party, and Grizzly owns 90% of Polar.
+- Add 20% bonus depreciation, the rate for used property placed in service in 2026
+  > Qualifying used property gets the same rate as new property. The 20% rate is for property acquired before January 20, 2025, and this forklift does not qualify at any rate.
+- [o] Leave regular MACRS and note that the seller is a related party
+  > Used property qualifies for bonus depreciation only if it was not bought from a related party. Grizzly's 90% ownership makes it one, so the schedule is right as reported.
+- Elect out of bonus depreciation for 7-year property to clear the message
+  > An election out covers every 7-year asset placed in service during the year, so it would give up the allowance on any other 7-year additions. It is not needed, because the forklift does not qualify anyway.
+
+Used property qualifies for bonus depreciation only if the taxpayer did not use it before and did not acquire it from a related party. Polar meets the first condition but not the second: Grizzly owns 90% of Polar, so the two corporations are related. The forklift gets regular MACRS with no special allowance, which is what the draft shows. The reviewer clears the message with a workpaper note citing the seller's relationship to Polar.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Tax software flags Grizzly Inc.'s draft 2026 depreciation schedule: ending cost on the tax schedule exceeds the book fixed-asset register by \$75,000. The book register shows a delivery truck that cost \$75,000, placed in service in 2024 under the half-year convention, as sold in September 2026, and the sale is reported on Form 4797. The draft schedule still carries the truck and claims a full year of 2026 depreciation for it. How should the reviewer resolve the message?
+
+- Adjust the book register to agree with the tax schedule's ending cost
+  > The book register already reflects the sale, which Form 4797 confirms. The tax schedule is the one that missed the disposition.
+- Leave the truck on the schedule, because the year of sale gets depreciation
+  > The truck does get depreciation in the year of sale, but only half a year, and it must come off the schedule's ending cost.
+- Remove the truck from the schedule and claim no 2026 depreciation for it
+  > This drops the depreciation for the year of sale. Under the half-year convention, an asset disposed of during its recovery period gets half a year of depreciation in that year.
+- [o] Mark the truck as disposed of and allow half of its 2026 depreciation
+  > The \$75,000 difference is the truck's cost. Marking it as disposed brings ending cost into agreement with the book register, and the half-year convention allows half a year of depreciation for the year of sale.
+
+A difference between the tax schedule's ending cost and the book register that equals one asset's cost points to a disposition recorded in one place but not the other. Here the register and Form 4797 both show the September sale, so the tax schedule is wrong. The truck, 5-year property in its third recovery year, gets half of the full year's 2026 depreciation under the half-year convention. The reviewer also confirms that the adjusted basis on Form 4797 reflects the corrected depreciation.
+
+</MultipleChoice>
 
 ### Solution {/* #solution */}
 

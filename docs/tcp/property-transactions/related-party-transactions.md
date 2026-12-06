@@ -99,6 +99,33 @@ The more-than-50% tests count shares a taxpayer owns **directly** and shares the
 
 The stock redemption rules use a different set of attribution rules, §318, covered in [Tax Planning for C Corporations](/tcp/entity-tax-planning/tax-planning-for-c-corporations). Its family group (spouse, children, grandchildren, and parents) leaves out siblings and grandparents, and it adds attribution from owners to entities. Use §267(c) for related party sales and §318 for redemptions.
 
+<MultipleChoice>
+
+Panda Industries has 1,000 shares of stock outstanding, owned as follows:
+
+| Owner | Shares |
+|---|---:|
+| Casey | 200 |
+| Casey's grandfather | 100 |
+| Reese, Casey's partner in Kodiak Partners | 250 |
+| Reese's wife | 150 |
+| Unrelated investors | 300 |
+
+Kodiak Partners owns no Panda stock. Under §267(c), what percentage of Panda's stock is Casey treated as owning?
+
+- 20%
+  > This counts only Casey's own shares. Casey is also treated as owning the shares of his family and, because he owns stock directly, of his partner.
+- 30%
+  > This leaves out Reese's shares. An individual who owns stock other than through family attribution is treated as owning the stock owned by his partners.
+- 45%
+  > This leaves out the grandfather's shares, as the §318 family rules would. Section 267 counts all ancestors as family.
+- [o] 55%
+  > Casey owns 20% directly, 10% through his grandfather, and 25% through his partner, Reese. The shares of Reese's wife reach Reese only by family attribution, so they cannot pass on to Casey.
+
+Casey owns 200 shares directly. Family attribution adds his grandfather's 100 shares, because §267 counts all ancestors. Because Casey owns stock himself, not just through family attribution, the partner rule adds the 250 shares owned by Reese. Reese is treated as owning his wife's 150 shares, but stock attributed under the family rule cannot be attributed again under the family or partner rule. Casey owns 550 shares, or 55%, so he and Panda are related parties.
+
+</MultipleChoice>
+
 ---
 
 ## Direct and Indirect Ownership Calculations {/* #direct-and-indirect-ownership-calculations */}
@@ -235,6 +262,23 @@ When a taxpayer sells or exchanges property **at a loss** to a related party, th
 
 The **buyer** gets a limited benefit. The buyer's basis is what it paid, but if the buyer later sells the property to an **unrelated** party at a gain, the seller's disallowed loss can reduce that gain.
 
+<MultipleChoice>
+
+Polar Inc. owns 80% of the stock of Grizzly Inc., so the two corporations are members of the same controlled group. In 2026, Polar sells Grizzly land with an adjusted basis of \$500,000 for its \$420,000 fair market value. In 2027, Grizzly sells the land to an unrelated buyer for \$450,000. Which of the following describes the treatment of Polar's \$80,000 loss?
+
+- [o] Polar recognizes it in 2027, when Grizzly sells the land
+  > A loss on a sale between members of a controlled group is deferred, not disallowed, and the seller recognizes it when the property leaves the group.
+- Polar recognizes it in 2026, the year of the sale
+  > This treats the sale as allowed because it was at fair market value. Polar and Grizzly are members of the same controlled group, so the loss is deferred.
+- Grizzly uses it to reduce its own gain on the 2027 sale of the land
+  > This applies the rule for a disallowed loss, which the buyer can use to reduce a later gain. Within a controlled group, the loss is deferred rather than disallowed, so it stays with Polar.
+- Neither corporation can ever recognize it
+  > This treats the loss as permanently disallowed. Between members of a controlled group, it is only deferred until the property leaves the group.
+
+Section 267 generally disallows a loss on a sale to a related party, but under §267(f) a loss on a sale between two corporations in the same controlled group is deferred instead. Polar recognizes the \$80,000 loss in 2027, when Grizzly sells the land outside the group. Because the loss stays with Polar, Grizzly recognizes its own \$30,000 gain (\$450,000 - \$420,000) in full.
+
+</MultipleChoice>
+
 ### Three Possible Outcomes on a Later Sale {/* #three-possible-outcomes-on-a-later-sale */}
 
 | Buyer's Later Sale | Tax Treatment |
@@ -244,6 +288,23 @@ The **buyer** gets a limited benefit. The buyer's basis is what it paid, but if 
 | **3. Loss** | Recognize only the buyer's own loss; the disallowed loss provides no benefit |
 
 The rule applies to any property. The wash sale rule (§1091), by contrast, applies only to stock and securities, and under current law it does not reach digital assets, such as bitcoin, that are not securities. Selling cryptocurrency at a loss on an exchange and buying it back is not a wash sale, but selling it at a loss directly to a related party produces a disallowed §267 loss.
+
+<MultipleChoice>
+
+In December 2026, Drew, who is not a dealer in securities or digital assets, sells the following property at a loss. Which of the losses can Drew recognize for 2026?
+
+- [o] The loss on bitcoin sold on an exchange and bought back four days later
+  > The wash sale rule applies only to stock and securities, and bitcoin is neither, so buying it back does not disallow the loss.
+- The loss on Polar stock sold on an exchange and bought back four days later
+  > Buying identical stock back within 30 days makes this a wash sale, so the loss is disallowed and added to the basis of the new shares.
+- The loss on bitcoin sold to his brother at fair market value
+  > This treats digital assets as outside §267 as well as the wash sale rule. Section 267 applies to any property, so a loss on a sale to a brother is disallowed.
+- The loss on Polar stock sold to his brother at fair market value
+  > A brother is a related party under §267, so the loss is disallowed, even though the sale was at fair market value.
+
+Section 267 disallows a loss on a sale to a related party, such as a brother, whatever the property and whatever the price. The wash sale rule disallows a loss on stock or securities when substantially identical ones are bought within 30 days before or after the sale, but under current law it does not reach digital assets, such as bitcoin, that are not securities. Only the loss on the bitcoin sold on the exchange is recognized. The wash sale loss is added to the basis of the new Polar shares, and the losses on the sales to the brother can only reduce his gain if he later sells the property at a gain.
+
+</MultipleChoice>
 
 ### Scenario 1: Gain Exceeds the Disallowed Loss {/* #scenario-1-gain-exceeds-the-disallowed-loss */}
 
@@ -470,6 +531,23 @@ A corporation-to-shareholder loan of more than \$10,000 at below the AFR is reca
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+On January 1, 2027, Riley, who owns 60% of the stock of Grizzly Inc., lends Grizzly \$300,000 as an interest-free demand loan to help it buy equipment. The loan is outstanding all year. The applicable federal rates for 2027 are 4% short-term, 5% mid-term, and 6% long-term; ignore compounding. What amount of interest income does Riley report for 2027, and by what amount does the loan increase her basis in her Grizzly stock, respectively?
+
+- \$0; \$0
+  > This treats §7872 as reaching only loans to shareholders, employees, and family members. A below-market loan from a shareholder to her corporation is recast too.
+- \$0; \$12,000
+  > This records the contribution to capital but not the interest. Grizzly is treated as paying the forgone interest back to Riley, which is interest income to her.
+- \$12,000; \$0
+  > This reports the interest but treats the deemed transfer as a gift or an expense. On a loan from a shareholder to the corporation, it is a contribution to capital, which increases her stock basis.
+- [o] \$12,000; \$12,000
+  > Riley is treated as contributing the \$12,000 of forgone interest to Grizzly's capital, which adds to her stock basis, and Grizzly as paying it back to her as interest.
+
+A demand loan's forgone interest is computed each year at the short-term AFR: \$300,000 × 4% = \$12,000. On a shareholder-to-corporation loan, the shareholder is treated as transferring that amount to the corporation as a contribution to capital, which increases the basis of her stock, and the corporation as paying it back as interest. Riley reports \$12,000 of interest income, and Grizzly deducts \$12,000 of interest expense.
+
+</MultipleChoice>
+
 ### De Minimis Exceptions {/* #de-minimis-exceptions */}
 
 | Exception | Threshold | Condition |
@@ -496,6 +574,23 @@ On January 1, 2027, Pat lends \$90,000 to Pat's daughter, Jamie, as a demand loa
   > This imputes the full \$3,600 of forgone interest. For a gift loan of \$100,000 or less, imputed interest is limited to the borrower's net investment income.
 
 Forgone interest is \$90,000 × (5% - 1%) = \$3,600. Because this gift loan between individuals is more than \$10,000 but not more than \$100,000, the imputed interest is limited to Jamie's net investment income of \$1,800, which is more than \$1,000, so the limit does not reduce it to zero. Pat is treated as giving Jamie \$1,800, which Jamie pays back as interest, so Pat's interest income is \$900 + \$1,800 = \$2,700.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, 2027, Morgan lends his son, Casey, \$9,000 as an interest-free demand loan, and Casey uses the money to buy dividend-paying stock. It is the only loan between them, and it is outstanding all year. The short-term AFR is 5% and the mid-term AFR is 6% for all of 2027; ignore compounding. Casey's net investment income for 2027 is \$1,500, and the loan has no tax avoidance purpose. What amount of interest income does Morgan report for 2027 from the loan?
+
+- \$0
+  > This applies the \$10,000 de minimis exception. It does not cover a gift loan used to buy or carry income-producing assets, such as dividend-paying stock.
+- [o] \$450
+  > The forgone interest at the short-term AFR is \$450, and Casey's \$1,500 of net investment income is more than that, so the cap does not reduce it.
+- \$540
+  > This uses the mid-term AFR. A demand loan uses the short-term AFR.
+- \$1,500
+  > This imputes Casey's net investment income. For a gift loan of \$100,000 or less, net investment income only caps the imputed interest, and the \$450 of forgone interest is below the cap.
+
+The \$10,000 de minimis exception for gift loans between individuals does not apply, because Casey used the loan to buy income-producing assets. The loan is not over \$100,000, so the imputed interest is limited to Casey's net investment income, \$1,500, which is more than \$1,000. The forgone interest is \$9,000 × 5% = \$450, below that limit, so Morgan is treated as giving Casey \$450, which Casey pays back as interest, and Morgan reports \$450 of interest income.
 
 </MultipleChoice>
 
@@ -556,6 +651,23 @@ What amount of gain does Morgan realize on the sale?
   > This uses the stated price. Because the note carries no interest and the price exceeds \$250,000, §1274 recasts part of the price as interest.
 
 The note's term is 3 years, so the short-term AFR applies. Its present value is \$400,000 × 0.888996 = \$355,598, which becomes the selling price, so Morgan realizes a \$205,598 capital gain. The other \$44,402 is original issue discount: interest income to Morgan and an interest deduction for Bear Co. as it accrues over the 3 years. Bear Co.'s basis in the land is \$355,598.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, 2027, Avery sells investment land with an adjusted basis of \$80,000 to Polar Inc., a corporation she owns entirely, for \$200,000. Polar gives her a note with no stated interest, payable in a single \$200,000 payment on December 31, 2029. The short-term AFR is 4%. Which of the following is true of the note?
+
+- [o] Section 483 treats part of the \$200,000 as interest
+  > Because the price is \$250,000 or less, §1274 does not apply, but §483 imputes interest in much the same way on payments due more than one year after the sale.
+- Section 1274 treats part of the \$200,000 as original issue discount
+  > Section 1274 applies only when the selling price is more than \$250,000. Below that line, §483 imputes the interest instead.
+- No interest is imputed, because the price is not over \$250,000
+  > The \$250,000 line divides §483 from §1274; it is not an exemption. Interest is still imputed, because the payment is due more than one year after the sale.
+- Section 7872 treats the forgone interest as a contribution to capital
+  > This applies the below-market loan rules to seller financing. A note given for property is recast under §483 or §1274, not §7872.
+
+A seller-financed sale with too little interest is recast whatever the price. When the price is more than \$250,000, §1274 treats part of it as original issue discount; when it is \$250,000 or less, §483 imputes interest in much the same way on payments due more than one year after the sale. Avery's payment is due 3 years after the sale, so §483 treats part of it as interest, computed at the 4% short-term AFR, and only the rest is the selling price that enters her gain.
 
 </MultipleChoice>
 

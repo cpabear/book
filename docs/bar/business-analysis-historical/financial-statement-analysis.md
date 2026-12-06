@@ -36,6 +36,30 @@ $$
 
 Bear Co.'s revenue grew each year, but the rate of growth slowed from 15% to 10%. The numbers alone cannot say why. An analyst would look for a cause, such as market saturation, pricing pressure, or a deliberate change in strategy.
 
+<MultipleChoice>
+
+Grizzly Inc. reported the following:
+
+| Item | Year 1 | Year 2 | Year 3 |
+|---|---:|---:|---:|
+| Net revenue | \$2,400,000 | \$2,700,000 | \$3,240,000 |
+| Net income | 192,000 | 189,000 | 259,200 |
+
+What was the percentage change in Grizzly's net revenue from Year 2 to Year 3?
+
+- 16.7%
+  > This divides the \$540,000 increase by Year 3 revenue. A percentage change is measured against the earlier period, the base.
+- [o] 20.0%
+  > Revenue rose \$540,000 (\$3,240,000 - \$2,700,000), and \$540,000 ÷ \$2,700,000 = 20.0%.
+- 22.5%
+  > This divides the Year 3 increase by Year 1 revenue. The change from Year 2 to Year 3 is measured against Year 2, the prior period.
+- 35.0%
+  > This is the change over two years, from Year 1 to Year 3 (\$840,000 ÷ \$2,400,000). The question asks about one year, Year 2 to Year 3.
+
+Horizontal analysis measures each change against the prior period: (\$3,240,000 - \$2,700,000) ÷ \$2,700,000 = 20.0%. Revenue grew 12.5% from Year 1 to Year 2 (\$300,000 ÷ \$2,400,000), so growth sped up in Year 3. Net income is not needed for the revenue trend.
+
+</MultipleChoice>
+
 ### Vertical Analysis (Common-Size Statements) {/* #vertical-analysis-common-size-statements */}
 
 Vertical analysis expresses every line item as a **percentage of a base amount** in the same period. On the income statement the base is net revenue. On the balance sheet the base is total assets.
@@ -114,6 +138,37 @@ A current ratio above 1.0 does **not** guarantee that the entity can pay its bil
 
 :::
 
+<MultipleChoice>
+
+At December 31, Year 2, Panda Industries reported the following:
+
+| Item | Amount |
+|---|---:|
+| Cash | \$45,000 |
+| Short-term investments in marketable securities | 30,000 |
+| Accounts receivable, net | 75,000 |
+| Inventory | 120,000 |
+| Prepaid insurance | 10,000 |
+| Accounts payable | 90,000 |
+| Accrued liabilities | 30,000 |
+| Current portion of long-term debt | 30,000 |
+| Long-term debt, less current portion | 170,000 |
+
+What was Panda's quick ratio at December 31, Year 2?
+
+- 0.80
+  > This leaves out the short-term investments. Marketable securities that can be sold quickly are quick assets, along with cash and net receivables.
+- [o] 1.00
+  > Quick assets are cash, short-term investments, and net receivables, \$150,000, and current liabilities are \$150,000, including the current portion of long-term debt.
+- 1.07
+  > This also counts the prepaid insurance. Prepaid items will not turn into cash, so the quick ratio leaves them out, along with inventory.
+- 1.25
+  > This leaves the current portion of long-term debt out of current liabilities. Principal due within the next year is a current liability, so the denominator is \$150,000.
+
+Quick assets are \$45,000 + \$30,000 + \$75,000 = \$150,000. Current liabilities are \$90,000 + \$30,000 + \$30,000 = \$150,000, so the quick ratio is 1.00. The current ratio, which adds inventory and prepaid insurance, is \$280,000 ÷ \$150,000 = 1.87. Much of Panda's comfortable current ratio rests on \$130,000 of inventory and prepaid insurance, which the quick ratio strips out.
+
+</MultipleChoice>
+
 ### Profitability Ratios {/* #profitability-ratios */}
 
 Profitability ratios show how well the company turns revenue, assets, or equity into earnings.
@@ -141,6 +196,23 @@ $$
 $$
 \text{ROE} = \frac{101{,}200}{520{,}000} = 19.5\%
 $$
+
+<MultipleChoice>
+
+Cub Entertainment reported net income of \$180,000 on net revenue of \$1,500,000 for Year 2. Its total assets were \$1,100,000 at the start of Year 2 and \$1,300,000 at the end, and its stockholders' equity was \$700,000 at the start and \$800,000 at the end. What was Cub's return on equity for Year 2?
+
+- 12.0%
+  > This is the net profit margin, net income divided by revenue. Return on equity divides net income by the owners' investment.
+- 15.0%
+  > This is return on assets, net income divided by average total assets of \$1,200,000. Return on equity uses average stockholders' equity.
+- 22.5%
+  > This divides by ending equity of \$800,000. When both balances are given, return on equity uses their average, because net income was earned over the whole year.
+- [o] 24.0%
+  > Average stockholders' equity is (\$700,000 + \$800,000) ÷ 2 = \$750,000, and \$180,000 ÷ \$750,000 = 24.0%.
+
+Return on equity is net income divided by average stockholders' equity: \$180,000 ÷ \$750,000 = 24.0%. Return on assets is \$180,000 ÷ \$1,200,000 = 15.0%. The gap between the two reflects leverage: average assets are 1.6 times average equity, and 15.0% × 1.6 = 24.0%.
+
+</MultipleChoice>
 
 ### Solvency Ratios {/* #solvency-ratios */}
 
@@ -240,6 +312,23 @@ Receivables turnover is net credit sales divided by average net receivables: (\$
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Inc. reported Year 2 net sales of \$2,190,000 and cost of goods sold of \$1,460,000. Its inventory was \$170,000 at January 1, Year 2, and \$230,000 at December 31, Year 2. Using a 365-day year, what were Polar's days in inventory for Year 2?
+
+- 7.3 days
+  > This is the inventory turnover, 7.3 times a year. Days in inventory converts it to days: 365 ÷ 7.3.
+- 33.3 days
+  > This uses net sales in place of cost of goods sold. Inventory is carried at cost, so inventory turnover uses cost of goods sold.
+- [o] 50.0 days
+  > Inventory turnover is \$1,460,000 ÷ \$200,000 of average inventory = 7.3 times, and 365 ÷ 7.3 = 50.0 days.
+- 57.5 days
+  > This divides cost of goods sold by ending inventory of \$230,000 instead of the average. When both balances are given, a turnover ratio uses their average.
+
+Average inventory is (\$170,000 + \$230,000) ÷ 2 = \$200,000. Inventory turnover is cost of goods sold divided by average inventory, \$1,460,000 ÷ \$200,000 = 7.3 times, so Polar holds its inventory for 365 ÷ 7.3 = 50.0 days on average. Whether that is good depends on its industry and its own trend.
+
+</MultipleChoice>
+
 ---
 
 ## DuPont Analysis {/* #dupont-analysis */}
@@ -263,6 +352,32 @@ graph LR
 ```
 
 Revenue and average assets cancel out when the three terms are multiplied, leaving net income over average equity. The equity multiplier is the leverage term: the more of the assets financed with debt, the higher it is. When a question gives the debt-to-equity ratio instead, convert it. Assets equal liabilities plus equity, so the equity multiplier is 1 + debt-to-equity: a company with a debt-to-equity ratio of 0.8 has an equity multiplier of 1.8.
+
+<MultipleChoice>
+
+Bear Co. reported the following:
+
+| Item | Year 1 | Year 2 |
+|---|---:|---:|
+| Net income | \$120,000 | \$132,000 |
+| Revenue | 1,500,000 | 1,650,000 |
+| Average total assets | 1,000,000 | 1,100,000 |
+| Average stockholders' equity | 600,000 | 440,000 |
+
+Bear's return on average equity rose from 20% in Year 1 to 30% in Year 2. Which of the following explains the increase?
+
+- A higher net profit margin
+  > Net income rose, but only in step with revenue: the margin was 8% in both years (\$120,000 ÷ \$1,500,000 and \$132,000 ÷ \$1,650,000).
+- A faster total asset turnover
+  > Revenue grew, but so did average assets, and turnover stayed at 1.5 times in both years.
+- [o] A higher equity multiplier
+  > Average assets rose while average equity fell, so the multiplier went from 1.67 (\$1,000,000 ÷ \$600,000) to 2.50 (\$1,100,000 ÷ \$440,000). More of Bear's assets are financed with debt.
+- A lower debt-to-equity ratio
+  > Equity fell while assets grew, so liabilities rose relative to equity. Debt-to-equity went up, from 0.67 to 1.50.
+
+The three-component DuPont model multiplies net profit margin, asset turnover, and the equity multiplier. For Bear, Year 1 is 8% × 1.5 × 1.67 = 20%, and Year 2 is 8% × 1.5 × 2.50 = 30%. Margin and turnover did not change, so the whole increase came from leverage. A higher ROE that comes from more debt brings more financial risk, which is why an analyst decomposes ROE before calling it an improvement.
+
+</MultipleChoice>
 
 ### Five-Component DuPont Model {/* #five-component-dupont-model */}
 
@@ -430,6 +545,23 @@ Before the purchase, the current ratio is \$400,000 ÷ \$200,000 = 2.0 and the q
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co. issued bonds at a discount and amortizes the discount to interest expense using the effective interest method. Bear prepares its statement of cash flows using the indirect method. How should Bear report the year's discount amortization in its statement of cash flows?
+
+- As a financing outflow, with principal repayments
+  > Amortizing the discount involves no cash. The bond principal is paid at maturity, and only then is there a financing outflow.
+- As an operating outflow, with the interest paid
+  > Interest paid is the cash coupon. The amortization is the part of interest expense that is not paid in cash during the year.
+- As a deduction from net income in operating activities
+  > A deduction is the treatment for amortizing a premium, which makes interest expense smaller than the cash paid. A discount makes interest expense larger.
+- [o] As an addition to net income in operating activities
+  > Amortization increases interest expense, and so lowers net income, without using cash. The indirect method adds it back, as it does depreciation.
+
+Interest expense on bonds issued at a discount equals the cash coupon plus the discount amortization. Net income reflects the full expense, but only the coupon is paid in cash, so the indirect method adds the amortization back to net income in operating activities. The bond proceeds were a financing inflow when the bonds were issued, and the face amount will be a financing outflow when it is repaid.
+
+</MultipleChoice>
+
 ---
 
 ## Data Analytics in Financial Statement Analysis {/* #data-analytics-in-financial-statement-analysis */}
@@ -459,6 +591,23 @@ Analytic tools produce three broad kinds of output:
 | **Statistical models** | Regression analysis, anomaly detection | How a cost or revenue responds to a driver; unusual transactions |
 
 Analytics supports judgment; it does not replace it. A trend chart may show that revenue spikes every December. The analyst still has to decide whether that is normal seasonality, channel stuffing (pushing extra goods to distributors before year-end), or a one-time event. Likewise, a scatter plot showing that sales rise with advertising spending shows a correlation, not proof that one causes the other. The statistics that measure how strong a relationship is (the correlation coefficient and $R^2$) are explained with regression in [Budgeting, Forecasting, and Projection](../business-analysis-prospective/budgeting-forecasting-and-projection.md).
+
+<MultipleChoice>
+
+Polar Inc.'s analyst plots monthly advertising spending against monthly sales for the last 36 months. The scatter plot shows that months with more advertising tended to have higher sales. Which of the following conclusions does the plot support?
+
+- [o] The two tend to move together
+  > A scatter plot shows correlation: how closely two variables move together. That is all this one establishes.
+- Advertising spending causes higher sales
+  > Correlation is not proof of cause. Both could rise in busy seasons, for example, if Polar advertises more when demand is already high.
+- Cutting advertising would reduce sales
+  > This predicts the effect of a change in advertising, which requires a causal link the plot does not establish.
+- Higher sales cause Polar to advertise more
+  > This reverses the direction of cause, but it is still a causal claim. The plot shows only that the two move together, not which drives the other.
+
+Analytics supports judgment; it does not replace it. A scatter plot can show that two variables move together, and a statistic such as the correlation coefficient can measure how closely, but neither shows that one causes the other. Before concluding that advertising drives sales, Polar's analyst would look for other explanations, such as seasonality, and for further evidence.
+
+</MultipleChoice>
 
 ---
 

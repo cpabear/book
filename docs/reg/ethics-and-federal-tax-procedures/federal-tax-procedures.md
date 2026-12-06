@@ -27,6 +27,23 @@ The IRS uses several methods to choose returns for examination:
 
 Information matching catches only income that a payer reports, and OBBBA cut the number of forms. A business files Form 1099-NEC or 1099-MISC only for payments to a payee of at least \$2,000 in 2026 (up from \$600, and indexed for inflation after 2026; \$2,100 in 2027), and a payment platform files Form 1099-K only for a payee with more than \$20,000 of payments and more than 200 transactions. Income below those thresholds is still taxable, so the taxpayer's own records must capture it.
 
+<MultipleChoice>
+
+Ava, a freelance graphic designer, received three payments for her work in 2026. Bear Co. paid her \$1,800 and did not issue a Form 1099-NEC, because the payment was under the \$2,000 reporting threshold. Polar Co. paid her \$6,000 and issued a Form 1099-NEC. Clients paid her \$900 through a payment app, which did not issue a Form 1099-K, because she was under its reporting threshold. What amount of gross income from these payments must Ava report on her 2026 return?
+
+- \$6,000
+  > This reports only the payment shown on a Form 1099-NEC. Information returns help the IRS match income, but they do not decide what is taxable.
+- \$6,900
+  > This leaves out Bear's \$1,800 because no Form 1099-NEC was required. A payment below the reporting threshold is still taxable income.
+- \$7,800
+  > This leaves out the \$900 received through the payment app. Falling under the Form 1099-K threshold only means no form is filed; the income is still taxable.
+- [o] \$8,700
+  > All three payments are income for Ava's services: \$1,800 + \$6,000 + \$900, whether or not a payer filed an information return.
+
+Information matching catches only income that a payer reports, and the reporting thresholds decide only whether a payer files a Form 1099-NEC or a payment platform files a Form 1099-K. They do not change what is taxable. Ava must report all \$1,800 + \$6,000 + \$900 = \$8,700 she earned, and her own records must capture the two payments that no information return shows.
+
+</MultipleChoice>
+
 ### Types of Audits {/* #types-of-audits */}
 
 | Audit Type | Description |
@@ -37,9 +54,43 @@ Information matching catches only income that a payer reports, and OBBBA cut the
 
 > **Example:** Panda Industries, a mid-size manufacturer, reported unusually high cost of goods sold relative to revenue. Its DIF score flagged the return, and a revenue agent was assigned to conduct a **field audit** at Panda's offices.
 
+<MultipleChoice>
+
+Which of the following statements about the types of IRS audits is correct?
+
+- A correspondence audit is conducted at the taxpayer's place of business.
+  > A correspondence audit is conducted entirely by mail. The audit held at the taxpayer's home or business is a field audit.
+- [o] A field audit is conducted at the taxpayer's home or place of business.
+  > In a field audit, a revenue agent examines the books and records where the taxpayer lives or does business. It is the most comprehensive type of audit.
+- An office audit usually covers every item on the taxpayer's return.
+  > An office audit, in which the taxpayer brings records to a local IRS office, is usually limited to a few issues.
+- A correspondence audit is the most comprehensive type of examination.
+  > A correspondence audit asks by mail for documents supporting a specific item, such as charitable contributions. The field audit is the most comprehensive.
+
+The IRS conducts three types of audits. A correspondence audit is handled entirely by mail and asks for support for a specific item. An office audit brings the taxpayer, with records, to a local IRS office and is usually limited to a few issues. A field audit, the most comprehensive type, sends a revenue agent to examine the books and records at the taxpayer's home or place of business.
+
+</MultipleChoice>
+
 ### Math Error Notices {/* #math-error-notices */}
 
 Not every IRS adjustment is an audit. For a **mathematical or clerical error**, the IRS may assess the corrected tax directly and send a math error notice. The taxpayer then has 60 days to ask the IRS to abate the assessment, and if the taxpayer does, the IRS must follow the normal deficiency procedures described below. OBBBA expanded this authority: a missing or incorrect Social Security number on a claim for the new senior, tips, and overtime deductions, the child tax credit, or the education credits is treated as a math error. A 2025 law, P.L. 119-39, also requires each math error notice to explain the error in plain language and state the abatement deadline. It applies to notices sent after November 25, 2026, so it becomes eligible for testing in the third quarter of 2027.
+
+<MultipleChoice>
+
+Priya claims the child tax credit for her son but enters his Social Security number incorrectly on her return. The IRS treats the error as a math error, assesses \$2,200 of additional tax directly, and sends Priya a math error notice. Priya can show that her son qualifies for the credit. How can Priya contest the assessment without first paying the tax?
+
+- Petition the Tax Court within 90 days after the math error notice
+  > A math error notice is not a statutory notice of deficiency, so it does not open the Tax Court. Priya first needs the IRS to switch to the deficiency procedures.
+- Request an Appeals conference within 30 days of the notice
+  > The 30-day window for Appeals comes with a 30-day letter after an examination. A math error is assessed directly, without an examination.
+- Wait for the IRS to send her a statutory notice of deficiency
+  > For a math error, the IRS may assess without a notice of deficiency. Unless Priya asks for abatement, no such notice will come, and the IRS may collect.
+- [o] Ask the IRS to abate the assessment within 60 days of the notice
+  > A timely request for abatement makes the IRS abate the assessment and follow the normal deficiency procedures, which lead to a notice of deficiency and the Tax Court.
+
+For a mathematical or clerical error, the IRS may assess the corrected tax directly and send a math error notice instead of a notice of deficiency. A missing or incorrect Social Security number on a child tax credit claim is treated as a math error. The taxpayer has 60 days to ask the IRS to abate the assessment, and if she does, the IRS must follow the normal deficiency procedures. Priya's route to the Tax Court without paying first therefore starts with a timely abatement request.
+
+</MultipleChoice>
 
 ---
 
@@ -128,6 +179,23 @@ Of the three trial courts, only the U.S. District Court offers a jury trial. Lik
 Appeals from the Tax Court and the district courts go to the **U.S. Court of Appeals** for the taxpayer's circuit. Appeals from the Court of Federal Claims go to the Court of Appeals for the **Federal Circuit**. The **U.S. Supreme Court** hears tax cases only when it grants a **writ of certiorari**, which it does for very few tax cases each term.
 
 > **Example:** Priya, a sole proprietor, receives a notice of deficiency for \$45,000. She disagrees but cannot afford to pay first. Her best option is to petition the **Tax Court** within 90 days.
+
+<MultipleChoice>
+
+Grizzly Inc., whose principal office is in a state within the Ninth Circuit, paid a disputed income tax deficiency, sued for a refund in the U.S. Court of Federal Claims, and lost. To which court may Grizzly appeal the decision?
+
+- [o] The U.S. Court of Appeals for the Federal Circuit
+  > Appeals from the Court of Federal Claims go to the Court of Appeals for the Federal Circuit, wherever the taxpayer is located.
+- The U.S. Court of Appeals for the Ninth Circuit
+  > Appeals go to the taxpayer's regional circuit only from the Tax Court and the district courts. The Court of Federal Claims has its own appellate court.
+- The U.S. Court of Appeals for the D.C. Circuit, where the court sits
+  > The Court of Federal Claims sits in Washington, D.C., but its appeals go to the Federal Circuit, not the D.C. Circuit.
+- The U.S. Supreme Court, which must hear the appeal
+  > The Supreme Court hears tax cases only when it grants a writ of certiorari, which it does for very few cases. It is not the court that hears the first appeal.
+
+Appeals from the Tax Court and the district courts go to the U.S. Court of Appeals for the taxpayer's circuit. Appeals from the Court of Federal Claims go to the Court of Appeals for the Federal Circuit. Grizzly lost in the Court of Federal Claims, so its appeal goes to the Federal Circuit even though it is located in the Ninth Circuit. Review by the Supreme Court would come only later, and only if the Court granted certiorari.
+
+</MultipleChoice>
 
 ---
 
@@ -258,6 +326,23 @@ Section 274(d) requires adequate records or sufficient evidence for travel, gift
 
 A taxpayer can avoid the accuracy-related penalty by showing **reasonable cause** for the underpayment **and** that the taxpayer acted in **good faith**. The defense does **not** save a taxpayer from the fraud penalty in practice, because fraud is the opposite of good faith. The IRS looks at the taxpayer's efforts to find the correct tax, the complexity of the issue, and whether the taxpayer reasonably relied on advice from a competent tax professional.
 
+<MultipleChoice>
+
+Each of the following taxpayers has an underpayment of income tax that the IRS has determined. Which of them is most likely to avoid a penalty by showing reasonable cause and good faith?
+
+- Ava, who relied on advice from a coworker with no tax training
+  > Reliance on advice helps only when it is reasonable, which generally means advice from a competent tax professional. A coworker with no tax training is not one.
+- Ben, who left off income he knew about in the hope it would go unnoticed
+  > Omitting known income in the hope of escaping notice is the opposite of good faith. Ben made no effort to find the correct tax.
+- [o] Cy, who followed a competent CPA's advice after giving the CPA all the facts
+  > Reasonable reliance on advice from a competent tax professional who had all the relevant facts is a leading example of reasonable cause and good faith.
+- Dee, whose underpayment was proved to be fraudulent but who says she meant well
+  > The defense does not work against the fraud penalty in practice, because fraud is the opposite of good faith. Dee's claim that she meant well cannot overcome the proof of fraud.
+
+A taxpayer avoids the accuracy-related penalty by showing reasonable cause for the underpayment and that it acted in good faith. The IRS considers the taxpayer's efforts to find the correct tax, the complexity of the issue, and whether the taxpayer reasonably relied on a competent tax professional. Cy gave a competent CPA all the facts and followed the advice, so Cy has the strongest defense. Reliance on an untrained coworker is not reasonable, knowingly omitting income is not good faith, and a proven fraud rules out good faith.
+
+</MultipleChoice>
+
 ---
 
 ## Taxpayer Penalties {/* #taxpayer-penalties */}
@@ -354,6 +439,23 @@ Once the IRS proves fraud by clear and convincing evidence, the whole underpayme
 | **Excessive refund claim (§6676)** | **20%** of the excessive amount of a refund or credit claim, unless the taxpayer shows reasonable cause. OBBBA extended it to employment tax refund claims such as Employee Retention Credit claims |
 | **Frivolous return (§6702)** | **\$5,000** for a return or submission based on a frivolous position or meant to delay tax administration |
 | **Disallowed credits after reckless or fraudulent claims** | A taxpayer whose earned income credit, child tax credit, or American Opportunity credit is denied for reckless or intentional disregard of the rules may not claim it for **2 years**; for fraud, the ban is **10 years** |
+
+<MultipleChoice>
+
+Polar Co. files an amended income tax return claiming a refund of \$80,000. The IRS allows \$30,000 of the claim and disallows the rest. Polar cannot show reasonable cause for the disallowed part, and the IRS does not assert an accuracy-related or fraud penalty against Polar. What is Polar's penalty under §6676 for an excessive refund claim?
+
+- \$6,000
+  > This takes 20% of the \$30,000 the IRS allowed. The penalty applies to the excessive amount, the part of the claim that was not allowable.
+- [o] \$10,000
+  > The excessive amount is the \$80,000 claimed less the \$30,000 allowed, and the penalty is 20% × \$50,000.
+- \$16,000
+  > This takes 20% of the entire \$80,000 claim. The \$30,000 the IRS allowed was a proper claim and is not penalized.
+- \$37,500
+  > This applies the 75% civil fraud rate to the \$50,000. The §6676 penalty is 20%, and nothing suggests fraud.
+
+Section 6676 imposes a penalty of 20% of the excessive amount of a claim for refund or credit, unless the taxpayer shows reasonable cause. The excessive amount is the part of the claim that exceeds the amount allowable: \$80,000 - \$30,000 = \$50,000. Polar has no reasonable cause, so its penalty is 20% × \$50,000 = \$10,000.
+
+</MultipleChoice>
 
 ---
 

@@ -90,6 +90,23 @@ Under the inclusive method, the subservice organization's relevant services, com
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co. presents Kingfisher Industries, which hosts its payroll servers, by the carve-out method in its SOC 2® Type 2 report. The description lists complementary subservice organization controls (CSOCs) for Kingfisher's physical access and environmental protections, and complementary user entity controls (CUECs) for Bear Co.'s customers. Honeycomb & Hollow LLP's opinion is unmodified. On which complementary controls is the opinion conditioned?
+
+- Only the CUECs that Bear Co.'s user entities perform
+  > Under the carve-out method, the opinion is also conditioned on the CSOCs, because Kingfisher's controls were excluded from the examination but are needed to meet the criteria.
+- [o] Both the CUECs and the CSOCs assumed at Kingfisher
+  > A carve-out opinion states that the controls meet the criteria if user entities apply the CUECs and Kingfisher applies the CSOCs assumed in the design of Bear Co.'s controls.
+- Only the CSOCs assumed at Kingfisher
+  > The carve-out method adds the CSOCs to the conditions; it does not replace the CUECs, on which every opinion with CUECs in the description is conditioned.
+- Neither, since both kinds operate outside Bear Co.
+  > Operating outside Bear Co. is why they are not tested, and also why the opinion is conditioned on them: Bear Co.'s controls meet the criteria only together with them.
+
+Under the carve-out method, Kingfisher's controls are excluded from the examination: the description identifies Kingfisher, describes its services, and lists the CSOCs, the scope section states that Kingfisher's controls were not evaluated, and the opinion is conditioned on the CSOCs operating as assumed, as well as on user entities applying the CUECs. Neither condition modifies the opinion. Bear Co.'s customers must check that they perform the CUECs and obtain separate assurance about Kingfisher, usually from Kingfisher's own SOC report.
+
+</MultipleChoice>
+
 ---
 
 ## Types of Opinions and Report Modifications {/* #types-of-opinions-and-report-modifications */}
@@ -195,6 +212,23 @@ Each entry in the description of tests gives the criterion, the control, the tes
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Inc.'s control: each week, the identity team compares HR's list of terminated employees with the active accounts in Polar's identity system and disables any account that remains. For a sample of 5 weeks, the service auditor obtained both lists as of the date of the team's comparison and carried out the comparison itself, independently of the team's work, to see whether any terminated employee's account had been missed. Which kind of test did the service auditor perform?
+
+- [o] Reperformance of the comparison
+  > The service auditor performed the control itself, independently of the identity team, which is reperformance.
+- Inspection of the team's sign-offs
+  > Inspection examines documents, records, or settings, such as the team's sign-offs on each comparison. The service auditor went further and did the comparison itself.
+- Observation of the comparison
+  > Observation is watching the control being performed, such as sitting with the identity team while it runs the comparison. The service auditor did the work without the team.
+- Inquiry of the identity team
+  > Inquiry is asking personnel how the control works. Nothing here involved asking the team.
+
+The four tests of controls are inquiry (asking), observation (watching the control being performed), inspection (examining documents, records, or settings), and reperformance (performing the control independently). Here the service auditor repeated the identity team's comparison on its own, so the test performed column would read something like "Reperformed the comparison of terminated employees to active accounts for a sample of 5 weeks." Reperformance gives direct evidence that the control achieved its purpose, rather than evidence that someone signed off on it.
+
+</MultipleChoice>
+
 ### Results With and Without Exceptions {/* #results-with-and-without-exceptions */}
 
 | Criterion | Control | Test Performed | Results |
@@ -258,6 +292,23 @@ Honeycomb & Hollow LLP is issuing its report on Bear Co.'s SOC 1® Type 2 examin
   > A SOC 1® Type 2 report is restricted to the service organization's management, user entities during some or all of the period, and their auditors, who use it in assessing the risks of material misstatement.
 
 A SOC 1® report is a restricted-use report. The service auditor's report closes with a paragraph limiting its use to management of the service organization, user entities of the system during some or all of the period (or as of the date, in a Type 1 report), and their auditors, who have enough understanding to consider it, along with information about the user entities' own controls, in assessing the risks of material misstatement in user entities' financial statements. The employers Bear Co. hopes to sign are not user entities yet, so they are not among the specified parties.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc.'s auditor obtains Bear Co.'s SOC 1® Type 2 report on its payroll system, organized in the usual five sections. Before relying on Bear Co.'s controls, the auditor wants the list of complementary user entity controls that Grizzly itself must perform. In which section of the report should the auditor look?
+
+- Section I, Independent Service Auditor's Report
+  > The service auditor's report explains that the description includes CUECs, that they were not evaluated, and that the opinion is conditioned on them, but it does not list them.
+- Section II, Management's Assertion
+  > Management's assertion states its conclusions about the description and the controls. The CUECs themselves are part of the description.
+- [o] Section III, Description of the System
+  > The description lists the services, processing procedures, control objectives and controls, CUECs, and subservice organizations, so users know what is expected of them.
+- Section V, Other Information
+  > Other information is management's additional material that the opinion does not cover, such as responses to exceptions. CUECs belong in the description, which the opinion does cover.
+
+A SOC 1® report is commonly organized as the service auditor's report (Section I), management's assertion (Section II), the description of the system (Section III), the control objectives, controls, and tests (Section IV), and optional other information (Section V). The CUECs are listed in the description, so user entities and their auditors can see which controls the user entities must perform. The service auditor's report refers to them and conditions the opinion on them, and Grizzly's auditor must then consider whether Grizzly performs them.
 
 </MultipleChoice>
 
@@ -367,6 +418,23 @@ Kingfisher Industries receives two reports on the cloud ERP application it uses 
   > COSO's principles are restated within the SOC 2® common criteria, but a SOC 1® report does not evaluate controls against them. It uses the control objectives that management specifies.
 
 The two kinds of examination differ first in their criteria. A SOC 1® engagement, under AT-C section 320, evaluates controls against control objectives that management specifies, which must be reasonable given the services that affect user entities' financial reporting. A SOC 2® engagement evaluates controls against the Trust Services Criteria for security and any other categories in scope, and evaluates the description against the description criteria in DC section 200. That is why Kingfisher's external auditor uses the SOC 1® report and its IT governance team the SOC 2® report.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. engages Honeycomb & Hollow LLP to perform a SOC 2® Type 2 examination of its cloud accounting platform, covering security and availability. Polar also receives a SOC 1® report on the same platform each year. Under which professional standards does Honeycomb & Hollow perform the SOC 2® examination?
+
+- [o] AT-C sections 105 and 205, with the SOC 2® guide
+  > SOC 2® examinations are attestation engagements under the general requirements of AT-C section 105 and the examination requirements of AT-C section 205, applied through the AICPA's SOC 2® guide.
+- AT-C section 320, with AT-C sections 105 and 205
+  > AT-C section 320 governs SOC 1® engagements, which address controls relevant to user entities' financial reporting. It does not apply to a SOC 2® examination.
+- The AU-C sections for audits of financial statements
+  > The AU-C sections govern audits of financial statements. A SOC examination is an attestation engagement on a system and its controls, not an audit.
+- AT-C section 215 for agreed-upon procedures
+  > An agreed-upon procedures engagement reports findings without an opinion. A SOC 2® examination ends in an opinion, so it is performed under the examination standards.
+
+SOC 1® engagements are performed under AT-C section 320, together with the general requirements of AT-C sections 105 and 205, and the SOC 1® guide. SOC 2® examinations, like SOC 3® and SOC for Cybersecurity examinations, are performed under AT-C sections 105 and 205, with an AICPA guide for each. Polar's SOC 1® report on the same platform does not change the standards that govern its SOC 2® examination.
 
 </MultipleChoice>
 

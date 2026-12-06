@@ -34,9 +34,63 @@ Nonspendable fund balance includes amounts that are **not in spendable form**, s
 
 Nonspendable does not mean "never spent." It means not spendable now. When inventory is used or a prepaid item expires, the constraint goes away.
 
+<MultipleChoice>
+
+At December 31, Year 2, Polar County's General Fund reports the following assets, among others:
+
+| Asset | Amount |
+|---|--:|
+| Supplies inventory | \$40,000 |
+| Prepaid insurance | 15,000 |
+| Loan receivable from a local nonprofit, due in Year 6; the collections are not restricted, committed, or assigned | 200,000 |
+| Land acquired for resale; the county board has committed the sale proceeds to affordable housing by ordinance | 120,000 |
+| Property taxes receivable, expected to be collected within 60 days | 60,000 |
+| Unspent cash from a state grant restricted to road maintenance | 80,000 |
+
+What amount should Polar report as nonspendable fund balance in its December 31, Year 2, General Fund balance sheet?
+
+- [o] \$255,000
+  > The inventory (\$40,000), the prepaid insurance (\$15,000), and the long-term loan receivable (\$200,000), whose collections carry no other constraint.
+- \$315,000
+  > This adds the property taxes receivable. Only long-term receivables are nonspendable; taxes collected within 60 days are available to spend now.
+- \$335,000
+  > This adds the unspent grant cash. Cash is in spendable form; the grant's purpose makes it restricted fund balance, not nonspendable.
+- \$375,000
+  > This adds the land held for resale. Because the board has committed the sale proceeds, the land is reported as committed fund balance instead.
+
+Nonspendable fund balance covers amounts not in spendable form (inventory, prepaid items, long-term receivables, and property acquired for resale) and amounts that must be kept intact. A long-term receivable or property held for resale moves to another classification when the proceeds are already restricted, committed, or assigned. Polar's nonspendable fund balance is \$40,000 + \$15,000 + \$200,000 = \$255,000. The land is committed, the grant cash is restricted, and the taxes receivable are spendable resources.
+
+</MultipleChoice>
+
 ### Restricted {/* #restricted */}
 
 Restricted fund balance carries constraints that the government cannot remove on its own. They come from **outside parties** (creditors through debt covenants, grantors, contributors, or the laws of other governments) or from **constitutional provisions or enabling legislation**. Enabling legislation is a law the government itself passes that both authorizes a revenue (such as a tax) and legally requires it to be used for a specific purpose that outsiders can enforce.
+
+<MultipleChoice>
+
+Bear City's council is its highest level of decision-making authority. At December 31, Year 2, the fund balances of the city's governmental funds include the following amounts:
+
+| Item | Amount |
+|---|--:|
+| Unspent hotel tax proceeds; the ordinance that levied the tax legally requires them to be used for tourism promotion, a requirement outsiders can enforce | \$150,000 |
+| Debt service reserve required by the city's bond covenants | 200,000 |
+| Amount the council set aside by ordinance for road repairs | 100,000 |
+| Amount the finance director earmarked for new software | 60,000 |
+
+What amount should Bear City report as restricted fund balance?
+
+- \$150,000
+  > This leaves out the debt service reserve, perhaps because the city agreed to the covenants. Bondholders are creditors, outside parties whose constraints the city cannot remove on its own.
+- \$200,000
+  > This leaves out the hotel tax because the city passed the law itself. Enabling legislation that authorizes a revenue and legally requires its use for a purpose outsiders can enforce creates a restriction.
+- [o] \$350,000
+  > The hotel tax proceeds (\$150,000), constrained by enabling legislation, and the debt service reserve (\$200,000), required by creditors.
+- \$450,000
+  > This adds the road repair amount. A set-aside by the council's own ordinance is committed fund balance, because the council can remove it by the same type of action.
+
+Restricted fund balance carries constraints the government cannot remove on its own: those imposed by outside parties such as creditors and grantors, and those imposed by a constitution or enabling legislation. The hotel tax and the bond reserve qualify, for \$150,000 + \$200,000 = \$350,000. The road repair amount is committed, and the finance director's earmark is assigned.
+
+</MultipleChoice>
 
 ### Committed {/* #committed */}
 
@@ -113,6 +167,23 @@ Unassigned fund balance is the residual classification for the **General Fund**:
 Only the **General Fund** reports a **positive** unassigned fund balance. Another governmental fund can report unassigned fund balance only as a **negative** amount, which arises when its expenditures for a purpose exceed the resources restricted, committed, and assigned to that purpose.
 
 :::
+
+<MultipleChoice>
+
+Polar County's library special revenue fund held resources restricted, committed, and assigned to library operations. During Year 2, its library expenditures exceeded all of those resources, leaving the fund with a deficit fund balance of \$25,000 at December 31, Year 2. The county's General Fund reports unassigned fund balance of \$1,400,000. How should Polar report the \$25,000 deficit in the library fund's balance sheet?
+
+- [o] As negative unassigned fund balance
+  > A governmental fund other than the General Fund reports unassigned fund balance only as a negative amount, which arises when spending for a purpose exceeds the resources restricted, committed, and assigned to it.
+- As negative restricted fund balance
+  > The restricted resources have been used up, so restricted fund balance is zero. Spending beyond them is a deficit with no constraint behind it, reported as unassigned.
+- As negative assigned fund balance
+  > Assigned is the residual classification of a fund other than the General Fund only while the residual is positive. A deficit is reported as negative unassigned fund balance.
+- As a reduction of the General Fund's balance
+  > Each fund reports its own fund balance, so the deficit stays in the library fund. The General Fund's balance would change only if it transferred resources to cover the deficit.
+
+Only the General Fund reports a positive unassigned fund balance. Another governmental fund reports unassigned fund balance only as a negative amount, when its expenditures for a purpose exceed the resources restricted, committed, and assigned to that purpose. The library fund's restricted, committed, and assigned balances are zero, and its \$25,000 deficit is reported as negative unassigned fund balance.
+
+</MultipleChoice>
 
 ---
 
@@ -226,6 +297,33 @@ At year-end, the General Fund has \$75,000 of supplies inventory under the consu
 Dr. Fund Balance (Unassigned)[e] 75,000
 Cr. Fund Balance (Nonspendable)[e] 75,000
 ```
+
+<MultipleChoice>
+
+At January 1, Year 2, Bear City's General Fund balance of \$1,500,000 was entirely unassigned. The council is the city's highest level of decision-making authority. During Year 2:
+
+| Event | Amount |
+|---|--:|
+| Excess of revenues over expenditures for the year | \$400,000 |
+| Council ordinance committing fund balance to a park renovation, adopted in March | 500,000 |
+| Finance director's earmark for technology upgrades, under authority delegated by the council | 200,000 |
+| Council ordinance rescinding the park commitment, adopted in November | 500,000 |
+| Supplies inventory on hand at December 31 (consumption method; none on hand at January 1) | 75,000 |
+
+What amount should Bear report as unassigned fund balance in its December 31, Year 2, General Fund balance sheet?
+
+- \$1,125,000
+  > This leaves the park commitment in place. The council rescinded it by ordinance in November, which moved the \$500,000 back to unassigned.
+- [o] \$1,625,000
+  > Total fund balance of \$1,900,000 less nonspendable inventory of \$75,000 and the \$200,000 assigned for technology. The park commitment was rescinded.
+- \$1,700,000
+  > This leaves the supplies inventory in unassigned. Inventory is not in spendable form, so \$75,000 of fund balance is nonspendable.
+- \$1,825,000
+  > This leaves the finance director's earmark in unassigned. An official the council has authorized can assign fund balance; no ordinance is needed.
+
+Total fund balance is \$1,500,000 + \$400,000 = \$1,900,000; the reclassifications move amounts between classifications without changing that total. At year-end, \$75,000 is nonspendable (the inventory), \$200,000 is assigned (the earmark), and nothing is committed, because the park commitment was rescinded. Unassigned is the residual: \$1,900,000 - \$75,000 - \$200,000 = \$1,625,000.
+
+</MultipleChoice>
 
 ---
 

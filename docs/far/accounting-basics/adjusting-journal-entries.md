@@ -128,3 +128,20 @@ Omitting it overstates Year 1 revenue and net income by \$12,000 and understates
 ## Correcting Entries Are Different {/* #correcting-entries-are-different */}
 
 An adjusting entry updates timing. A **correcting entry** fixes an error, such as a payment posted to the wrong account. Correcting entries may involve cash and may touch two balance sheet accounts or two income statement accounts; adjusting entries do not. Errors discovered after the statements are issued are corrected under the error correction rules covered in the accounting changes chapter.
+
+<MultipleChoice>
+
+Before issuing its Year 1 financial statements, Bear Co.'s accountant prepared the following entries at December 31, Year 1. Each one debits the first account named and credits the second. Which of them is an adjusting entry rather than a correcting entry?
+
+- Cash and accounts receivable, for a customer payment that was never posted
+  > This records a transaction that was missed, so it fixes an error. A correcting entry may involve cash; an adjusting entry never does.
+- [o] Interest receivable and interest income, for interest earned in December
+  > Interest earned but not yet received is accrued revenue. The entry updates timing at period-end, pairs one balance sheet account with one income statement account, and involves no cash.
+- Service revenue and sales revenue, for service fees posted to the sales account
+  > This fixes a posting error between two income statement accounts. An adjusting entry always pairs one income statement account with one balance sheet account.
+- Supplies and utilities expense, for a supplies purchase posted to utilities expense
+  > This entry has the shape of an adjustment (one balance sheet account, one income statement account, and no cash), but its purpose is to fix a misposting. That makes it a correcting entry.
+
+Ask what the entry is for. An adjusting entry updates timing at period-end, so that revenues and expenses fall in the period they belong to; it touches one income statement account and one balance sheet account and never involves cash. A correcting entry fixes an error, such as a missed or misposted transaction, and it may involve cash or two accounts of the same kind. Only the interest accrual is a timing adjustment.
+
+</MultipleChoice>

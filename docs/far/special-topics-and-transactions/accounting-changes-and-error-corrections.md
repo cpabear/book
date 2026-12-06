@@ -60,6 +60,23 @@ Through Year 3, depreciation was (\$250,000 - \$10,000) ÷ 10 = \$24,000 a year,
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. bought equipment for \$250,000, with a 10-year useful life and a \$10,000 salvage value, and depreciated it by the double-declining-balance method. On January 1, Year 3, Bear switched to the straight-line method because the equipment's benefits are now consumed evenly. Its estimates of useful life and salvage value did not change, and the equipment's fair value on that date was \$170,000. What amount should Bear report as depreciation expense for Year 3?
+
+- [o] \$18,750
+  > Book value at January 1, Year 3, is \$160,000 after two years of double-declining-balance depreciation. Less the \$10,000 salvage value, \$150,000 is spread over the 8 remaining years.
+- \$20,000
+  > This spreads the \$160,000 book value over the 8 remaining years but ignores the salvage value. Straight-line depreciation stops at salvage value.
+- \$24,000
+  > This is straight-line depreciation from the date of purchase, as if the change were applied retrospectively. A change in depreciation method is applied prospectively to the remaining book value.
+- \$32,000
+  > This keeps applying the 20% double-declining-balance rate to the \$160,000 book value. From Year 3 on, Bear uses straight-line.
+
+A change in depreciation method is a change in estimate effected by a change in principle, so it is applied prospectively. The double-declining-balance rate is 2 ÷ 10 = 20%. Year 1 depreciation is \$250,000 × 20% = \$50,000 and Year 2 is \$200,000 × 20% = \$40,000, leaving a book value of \$160,000. Year 3 depreciation is (\$160,000 - \$10,000) ÷ 8 = \$18,750. Years 1 and 2 are not restated, and the fair value plays no part in depreciation.
+
+</MultipleChoice>
+
 ---
 
 ## Changes in Accounting Principle {/* #changes-in-accounting-principle */}
@@ -105,6 +122,23 @@ During Year 2, Panda Industries made each of the following changes. Which should
   > A change from LIFO to another method is an ordinary change in accounting principle, applied retrospectively: the periods presented are restated, and the cumulative effect on earlier years adjusts beginning retained earnings.
 
 Changes in accounting principle are applied retrospectively, as if the new principle had always been used, so that all periods presented are comparable. Changes in estimate, including a change in depreciation method, are applied prospectively. A change to LIFO is the one exception among these inventory changes: it starts from the beginning inventory of the year of change. A change away from LIFO has no such problem, because FIFO costs for earlier years can be determined, so it follows the general rule.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 3, Polar Co. changed its inventory method from FIFO to weighted-average. Its Year 3 financial statements present Year 2 and Year 3 for comparison. Inventory under weighted-average would have been \$18,000 lower than under FIFO at December 31, Year 1, and \$25,000 lower at December 31, Year 2. Retained earnings at January 1, Year 2, as previously reported was \$600,000, and the tax rate is 20%. What amount should Polar report as the cumulative effect of the change on retained earnings at the beginning of the earliest period presented?
+
+- \$5,600
+  > This is the after-tax effect on Year 2 income alone (\$7,000 × 80%). That effect is shown by restating the Year 2 statements; the adjustment to opening retained earnings covers the years before Year 2.
+- [o] \$14,400
+  > The earliest period presented is Year 2, and by January 1, Year 2, the change had reduced cumulative income by \$18,000 before tax, or \$14,400 after tax.
+- \$18,000
+  > This is the cumulative effect before tax. The adjustment to opening retained earnings is reported net of tax.
+- \$20,000
+  > This uses the difference at December 31, Year 2, which is the cumulative effect at the beginning of Year 3. Because Year 2 is presented, the adjustment is made at the beginning of Year 2.
+
+A change in principle is applied retrospectively: the Year 2 statements are restated as if weighted-average had always been used, and the beginning retained earnings of the earliest period presented, January 1, Year 2, absorbs the effect on all earlier years. That effect is the \$18,000 inventory difference at December 31, Year 1, net of tax: \$18,000 × (1 - 0.20) = \$14,400. Restated retained earnings at January 1, Year 2, is \$600,000 - \$14,400 = \$585,600. The further \$7,000 difference that arose in Year 2 appears in restated Year 2 cost of goods sold.
 
 </MultipleChoice>
 
@@ -162,6 +196,32 @@ The statement of retained earnings shows the correction as an adjustment to the 
 | Dividends | (\$30,000) |
 | **Ending retained earnings** | **\$558,400** |
 
+<MultipleChoice>
+
+In Year 3, Kodiak Corp. discovers that \$80,000 it paid for land in Year 2 was charged to repairs expense in its Year 2 books and deducted on its Year 2 tax return, which it will amend. Kodiak's retained earnings at January 1, Year 3, as previously reported was \$700,000. For Year 3, Kodiak reports net income of \$150,000 and declares dividends of \$40,000. The tax rate is 25%, and Kodiak presents single-year financial statements. What amount should Kodiak report as restated retained earnings at January 1, Year 3?
+
+- \$640,000
+  > This subtracts the after-tax correction. Charging the land to expense understated Year 2 income, so the correction increases retained earnings.
+- \$700,000
+  > This leaves opening retained earnings as previously reported, as if the correction ran through Year 3 income. An error in prior-period statements is corrected by a prior period adjustment, never through current income.
+- [o] \$760,000
+  > The \$80,000 expense understated Year 2 income by \$60,000 after the \$20,000 of tax Kodiak now owes, so restated opening retained earnings is \$700,000 + \$60,000.
+- \$780,000
+  > This adds the correction before tax. Kodiak deducted the expense on its tax return and now owes \$20,000 more, so the prior period adjustment is net of tax.
+
+Recording the land as repairs expense understated Year 2 pretax income by \$80,000. Because the deduction was also taken on the Year 2 return, Kodiak owes \$80,000 × 25% = \$20,000 when it amends, and the after-tax effect is \$60,000. The prior period adjustment increases January 1, Year 3, retained earnings to \$700,000 + \$60,000 = \$760,000:
+
+```journal
+Jan 1, Year 3
+Dr. Land[a] 80,000
+    Cr. Income taxes payable[l] 20,000
+    Cr. Retained earnings[e] 60,000
+```
+
+Year 3 net income and dividends then carry the restated balance forward, to \$760,000 + \$150,000 - \$40,000 = \$870,000 at December 31, Year 3.
+
+</MultipleChoice>
+
 ### Counterbalancing Errors {/* #counterbalancing-errors */}
 
 Some errors correct themselves over two periods. Suppose Polar Co. understates its Year 1 ending inventory by \$10,000 (ignore income taxes). Year 1 cost of goods sold is overstated, so Year 1 net income is understated. But Year 1's ending inventory is Year 2's beginning inventory, so Year 2 cost of goods sold is understated and Year 2 net income is overstated by the same \$10,000. These are **counterbalancing errors**:
@@ -206,6 +266,23 @@ Dr. Income tax refund receivable[a] 5,000
 ```
 
 The \$12,500 corrects the deferred tax liability that the missing book depreciation overstated, and the \$5,000 is the tax Polar overpaid on the overstated Year 2 income, which it recovers by amending its Year 2 return.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. did not accrue \$8,000 of interest owed on a note at December 31, Year 1. It paid the interest in January, Year 2, and charged the payment to Year 2 interest expense. In March, Year 3, after its Year 2 books were closed, Bear discovered the error. Bear presents comparative financial statements for Year 2 and Year 3, and its Year 3 interest expense to date is \$6,000. Ignore income taxes. What entry, if any, should Bear record in its books in Year 3 to correct the error?
+
+- Debit interest expense and credit interest payable for \$8,000
+  > This records the missed accrual now, as if the interest were still owed. Bear paid it in January, Year 2, and Year 3 interest expense has nothing to do with the error.
+- Debit retained earnings and credit interest expense for \$8,000
+  > This is the entry Bear would have made had it found the error during Year 2, before closing. The Year 2 expense accounts are closed, and the error has already reversed.
+- Debit retained earnings and credit interest payable for \$8,000
+  > This sets up a liability that no longer exists. The interest was paid in January, Year 2, so nothing is owed.
+- [o] Record no entry in the books
+  > The error counterbalanced when the Year 2 books were closed: Year 1 income was overstated and Year 2 income understated by the same \$8,000, so retained earnings is correct.
+
+The missed accrual understated Year 1 interest expense, overstating Year 1 income and retained earnings by \$8,000. Charging the January payment to Year 2 expense overstated Year 2 interest expense by the same amount, so once the Year 2 books were closed, retained earnings at December 31, Year 2, was correct, and no account in the books is wrong. Bear records no entry. Because Year 2 is presented for comparison, its statements are still restated: Year 2 interest expense is \$8,000 lower, and retained earnings at January 1, Year 2, is reduced by \$8,000.
 
 </MultipleChoice>
 

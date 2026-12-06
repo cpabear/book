@@ -98,6 +98,23 @@ The annual §382 limitation is \$5,000,000 × 3.4% = \$170,000. In 2027, the 80%
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Panda Industries, a calendar-year corporation with one class of stock, has a \$2,000,000 NOL carryforward. Its stock is worth \$4,000,000, and the long-term tax-exempt rate is 3.5%. None of the buyers described below owned Panda stock before the purchases shown or is related to any other shareholder. Which of the following results in an ownership change under §382 on May 1, 2026?
+
+- [o] One investor buys 40% of the stock on June 1, 2024, and 15% on May 1, 2026
+  > The investor's ownership rises from 0% to 55% within the 3-year testing period that ends May 1, 2026, an increase of more than 50 percentage points.
+- One investor buys 30% of the stock on March 1, 2021, and 25% on May 1, 2026
+  > The 2021 purchase falls before the 3-year testing period begins. Measured from the 30% the investor already owned when the period began, the increase is only 25 percentage points.
+- One investor buys exactly 50% of the stock on May 1, 2026
+  > An ownership change requires an increase of more than 50 percentage points. An increase of exactly 50 points is not enough.
+- Three unrelated investors each buy 16% of the stock on May 1, 2026
+  > Each investor is a 5% shareholder, so all three count, but together their ownership increases by only 48 percentage points.
+
+An ownership change occurs when the stock owned by one or more 5% shareholders increases by more than 50 percentage points during the 3-year testing period, measured against each shareholder's lowest ownership during that period. For a change tested on May 1, 2026, the period began in May 2023. The investor who bought 40% in June 2024 and 15% in May 2026 went from 0% to 55% within the period, so the change occurs. The 2021 buyer's increase within the period is 25 points, the 50% buyer's is not more than 50, and the three new investors together add 48. The stock value and the tax-exempt rate do not decide whether a change occurs; they set the annual limitation that applies once one has.
+
+</MultipleChoice>
+
 ---
 
 ## Capital Losses {/* #capital-losses */}
@@ -129,6 +146,23 @@ In 2026, Grizzly Inc. has \$500,000 of ordinary taxable income and a \$70,000 ne
   > This carries the whole loss forward. Unlike a post-2017 NOL, a corporate capital loss carries back 3 years before it carries forward.
 
 None of the \$70,000 loss offsets Grizzly's ordinary income. It carries back to the earliest of the three prior years first: \$15,000 absorbs the 2023 gain, nothing is used in 2024, and \$25,000 absorbs the 2025 gain, producing refunds at 21%. The remaining \$30,000 carries forward to 2027 through 2031 as a short-term capital loss.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc., a calendar-year corporation, had no capital gains from 2018 through 2025. It carries two unused net capital losses into 2026: \$25,000 from 2021 and \$30,000 from 2023. In 2026, Grizzly has \$400,000 of ordinary taxable income and a \$20,000 net long-term capital gain before applying the carryovers. What amount of capital loss carries forward to 2027?
+
+- \$0
+  > This lets the carryovers offset ordinary income. A corporation's capital losses offset only capital gains, in the loss year and in every year to which they carry.
+- \$10,000
+  > This applies the 2023 loss first. Carryovers are used in the order the losses arose, so the 2021 loss absorbs the gain, and the unused part of the 2021 loss is what expires.
+- [o] \$30,000
+  > The 2021 loss absorbs the \$20,000 gain, and its other \$5,000 expires because 2026 is the last of its 5 carryforward years. The 2023 loss carries forward in full.
+- \$35,000
+  > This keeps the unused \$5,000 of the 2021 loss alive, as an individual's indefinite carryforward would. A corporate capital loss carries forward only 5 years, and 2026 is the fifth year after 2021.
+
+A corporation's net capital loss carries back 3 years and then forward 5, as a short-term capital loss that can offset any capital gain. Grizzly had no gains before 2026, so both losses are still unused. The 2021 loss can be used from 2022 through 2026, so 2026 is its last year. Applied first, it offsets the \$20,000 gain, and its remaining \$5,000 expires. The \$30,000 loss from 2023, which can be used through 2028, is untouched and carries forward to 2027. The \$400,000 of ordinary income does not absorb any of it.
 
 </MultipleChoice>
 
@@ -300,6 +334,23 @@ In a complete liquidation, Panda recognizes gain and loss as if it sold each ass
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co. has owned all of the stock of Cub Inc. for years, and its basis in the Cub stock is \$700,000. Cub adopts a plan of complete liquidation and distributes all of its assets, with an FMV of \$900,000 and an adjusted basis of \$500,000, to Bear Co. Cub has no liabilities and a \$50,000 NOL carryforward. What gain does Bear Co. recognize on the liquidation, and what is its total basis in the assets it receives, respectively?
+
+- [o] \$0; \$500,000
+  > Under §332, Bear Co. recognizes no gain on its Cub stock, and it takes Cub's \$500,000 carryover basis in the assets.
+- \$0; \$700,000
+  > This carries Bear Co.'s stock basis over to the assets. In a §332 liquidation, the parent takes the subsidiary's basis in the assets, and its basis in the stock disappears.
+- \$0; \$900,000
+  > This gives Bear Co. an FMV basis, the rule for a shareholder in a taxable liquidation under §331. Because §332 makes the liquidation tax-free, the parent takes a carryover basis.
+- \$200,000; \$900,000
+  > This treats the liquidation as taxable to Bear Co. under §331: \$900,000 received minus \$700,000 of stock basis. A parent owning at least 80% of the vote and value recognizes no gain or loss.
+
+Bear Co. owns at least 80% of Cub's voting power and value, so the liquidation is tax-free to both. Bear Co. recognizes no gain or loss on its stock (§332), Cub recognizes none on the distribution to its parent (§337), and Bear Co. takes Cub's \$500,000 basis in the assets along with Cub's tax attributes, including the \$50,000 NOL. Bear Co.'s \$700,000 basis in the Cub stock disappears, so the \$200,000 by which it exceeds the asset basis produces no loss.
+
+</MultipleChoice>
+
 ### Loans Between a Corporation and Its Shareholders {/* #loans-between-a-corporation-and-its-shareholders */}
 
 A loan between a corporation and its shareholder is respected only if it looks like real debt. The two issues on the exam are below-market interest and debt that is really equity.
@@ -324,6 +375,23 @@ Bear Co. lends \$250,000 to Dana, who owns 40% of its stock and is not an employ
   > Bear Co. has \$10,000 of interest income and no deduction for the deemed dividend. Dana has a \$10,000 dividend and cannot deduct the deemed interest, which is personal.
 
 Under §7872, the \$10,000 of forgone interest is treated as transferred from Bear Co. to Dana and then paid back as interest. Because Dana is a shareholder and not an employee, the transfer is a dividend: Bear Co. reports \$10,000 of interest income with no offsetting deduction, and Dana reports a \$10,000 dividend. Her deemed interest payment would be deductible only if it qualified under the normal rules, such as investment interest; spent on living expenses, it is personal interest.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Dana, the sole shareholder of Bear Co., advances \$300,000 to the corporation and calls it a loan. Bear Co. deducts the payments it makes to her as interest, and it has ample E&P. Which of the following facts most supports treating the advance as debt rather than as a contribution to capital?
+
+- Bear Co. repays the advance only when its earnings permit
+  > Repayment that depends on earnings is a feature of equity. A real lender expects to be repaid whether or not the borrower has profits.
+- Dana's advances are fourteen times Bear Co.'s total equity
+  > A debt-to-equity ratio this high means Bear Co. is thinly capitalized, which points toward treating the advance as equity.
+- Dana lets interest and principal go unpaid without protest
+  > A repayment schedule that is not followed suggests Dana is acting as an owner rather than a creditor, which points toward equity.
+- [o] The advance is due on a fixed date and bears a market rate
+  > A fixed maturity date and a reasonable stated interest rate are terms an outside lender would require, so they support treating the advance as debt.
+
+If the IRS treats the advance as equity, Bear Co.'s "interest" payments become nondeductible dividends and its repayments become distributions, taxable to Dana as dividends to the extent of Bear Co.'s E&P. The facts that support real debt are the ones an outside lender would insist on: a written note, a fixed maturity date, a reasonable stated rate, a repayment schedule that is followed, and a debt-to-equity ratio that is not excessive. Repayment only from earnings, thin capitalization, and ignored defaults all point toward equity.
 
 </MultipleChoice>
 
@@ -367,6 +435,32 @@ Bear Co., a U.S. corporation, earns the following items during the year. Which o
   > Dividends are sourced by the paying corporation's country of incorporation. The payer is a U.S. company, so the dividends are U.S.-source.
 
 The source rules look at a different fact for each kind of income: where services are performed, where property is used, where the payer resides, or where the paying corporation is incorporated. Only the royalties have a foreign source, because the patent is used in Canada. Where the customer is, where the bonds are held, and where the dividend payer earns its income do not change the result.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co., a U.S. corporation, has the following gross profit from inventory sales in 2026:
+
+| Sale | Gross profit |
+|---|---:|
+| Goods Bear Co. manufactures at its plant in Mexico, sold to U.S. customers with title passing in the United States | \$300,000 |
+| Goods bought from U.S. suppliers, sold to customers in Japan with title passing in Japan | 200,000 |
+| Goods bought from a Korean supplier, sold to U.S. customers with title passing in the United States | 100,000 |
+| Goods Bear Co. manufactures in Ohio, shipped to customers in Germany with title passing in Germany | 250,000 |
+
+What amount of this gross profit is foreign-source income?
+
+- \$200,000
+  > This sources the goods Bear Co. manufactures by the seller's residence, the rule for other personal property. Inventory the seller produces is sourced where production takes place, so the Mexican goods are foreign-source.
+- \$400,000
+  > This sources purchased inventory by where Bear Co. bought it. Purchased inventory is sourced where title passes to the buyer, so the Japanese sales are foreign-source and the Korean goods are U.S.-source.
+- \$450,000
+  > This sources all of the inventory by where title passes. That rule is for purchased inventory; inventory Bear Co. produces is sourced where it is produced.
+- [o] \$500,000
+  > The goods made in Mexico (\$300,000) are foreign-source because they are produced abroad, and the goods sold with title passing in Japan (\$200,000) are foreign-source purchased inventory.
+
+Two rules apply. Purchased inventory is sourced where title passes, and inventory the seller produces is sourced where production takes place. The goods made in Mexico are foreign-source even though title passes in the United States: \$300,000. The goods bought in the United States and sold with title passing in Japan are foreign-source: \$200,000. The goods bought from Korea are U.S.-source because title passes in the United States, and the goods made in Ohio are U.S.-source even though they are sold in Germany. Foreign-source gross profit is \$300,000 + \$200,000 = \$500,000.
 
 </MultipleChoice>
 
@@ -433,6 +527,23 @@ Section 245A allows a 100% DRD for the foreign-source portion of a dividend that
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+In 2026, Bear Co., a U.S. corporation, has \$800,000 of taxable income from its U.S. operations. It also begins operating in Country Y, where the new operation has a \$200,000 loss for the year and pays no foreign tax. Bear Co. has no other foreign operations. What is Bear Co.'s 2026 U.S. taxable income if the Country Y operation is a branch, and if it is instead a foreign subsidiary that Bear Co. wholly owns, respectively?
+
+- \$600,000; \$600,000
+  > This lets the subsidiary's loss reduce Bear Co.'s income too. A foreign subsidiary is a separate corporation, and its loss stays in the subsidiary.
+- [o] \$600,000; \$800,000
+  > A branch is part of Bear Co., so its loss reduces U.S. taxable income currently. A foreign subsidiary's loss stays in the subsidiary.
+- \$800,000; \$600,000
+  > This reverses the two rules. The branch's loss flows into Bear Co.'s return as it is incurred, and the subsidiary's does not.
+- \$800,000; \$800,000
+  > This keeps the branch's loss off Bear Co.'s return as well. A foreign branch is an unincorporated part of the U.S. corporation, so its results are included as they arise.
+
+A foreign branch is an unincorporated office of Bear Co., so its income and losses go on Bear Co.'s return as they arise: \$800,000 - \$200,000 = \$600,000. A foreign subsidiary is a separate foreign corporation. Its earnings are not taxed to Bear Co. as earned (apart from Subpart F income and NCTI), and its losses stay in the subsidiary, so Bear Co.'s taxable income stays at \$800,000. That is one reason a new foreign operation expected to lose money is often started as a branch.
+
+</MultipleChoice>
+
 ### Controlled Foreign Corporations {/* #controlled-foreign-corporations */}
 
 A **controlled foreign corporation (CFC)** is a foreign corporation in which **U.S. shareholders** together own more than **50%** of the vote or value. A U.S. shareholder is a U.S. person owning at least **10%** of the vote or value. Two regimes make a U.S. shareholder include a CFC's income currently, whether or not the CFC pays a dividend:
@@ -458,6 +569,23 @@ Each of the foreign corporations below has one class of stock. The shareholders 
   > U.S. persons own 54%, but none owns 10%, so none is a U.S. shareholder, and the corporation has no U.S. shareholders to count.
 
 A foreign corporation is a CFC when U.S. shareholders together own more than 50% of its vote or value, and only a U.S. person owning at least 10% is a U.S. shareholder. Count only the 10% owners, then test whether their total exceeds 50%. Bear Co.'s 30% and the citizen's 25% make 55%. In the other three, the qualifying owners hold 50%, 44%, and 0%.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co., a domestic C corporation, owns 60% of the only class of stock of Bear GmbH, a CFC; foreign persons own the rest. In 2026, Bear GmbH earns \$200,000 of interest income that is Subpart F income and \$800,000 of tested income. It pays no foreign income tax and distributes nothing. By what amount do Bear GmbH's earnings increase Bear Co.'s 2026 taxable income?
+
+- \$360,000
+  > This applies the 40% §250 deduction to the Subpart F income too. The deduction is for NCTI; Subpart F income is included in full.
+- [o] \$408,000
+  > Bear Co. includes its 60% share of the Subpart F income, \$120,000, in full, plus its \$480,000 share of tested income less the 40% deduction, \$288,000.
+- \$600,000
+  > This leaves out the §250 deduction. A domestic C corporation deducts 40% of its NCTI inclusion.
+- \$680,000
+  > This includes all of Bear GmbH's income instead of Bear Co.'s 60% share. A U.S. shareholder includes only its pro rata share of the CFC's Subpart F income and tested income.
+
+Bear GmbH is a CFC because Bear Co., a U.S. shareholder, owns more than 50%. Bear Co. includes its share of the CFC's Subpart F income and NCTI currently, even though nothing is distributed. Subpart F income: 60% × \$200,000 = \$120,000, with no deduction. NCTI: 60% × \$800,000 = \$480,000, less the 40% §250 deduction of \$192,000, or \$288,000. Taxable income increases by \$120,000 + \$288,000 = \$408,000, and the U.S. tax on it is 21% × \$408,000 = \$85,680. When Bear GmbH later distributes these earnings, they are previously taxed and are not taxed again.
 
 </MultipleChoice>
 
@@ -492,6 +620,30 @@ Bear Co. has \$2,000,000 of worldwide taxable income and \$420,000 of U.S. tax b
   > This credits all of the foreign tax. The credit in each category cannot exceed the U.S. tax on that category's foreign-source income.
 
 Compute the limitation separately for each category. General: \$420,000 × \$600,000 / \$2,000,000 = \$126,000, less than the \$180,000 paid, so \$126,000 is credited and \$54,000 carries back 1 year and forward 10. Passive: \$420,000 × \$100,000 / \$2,000,000 = \$21,000, more than the \$10,000 paid, so all \$10,000 is credited. The credit is \$136,000. Because the categories are kept apart, the low-taxed passive income cannot shelter the high-taxed general income.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc., a U.S. corporation, has the following results for 2026, all in the general category:
+
+| Item | U.S. source | Foreign source |
+|---|---:|---:|
+| Gross income | \$2,400,000 | \$600,000 |
+| Expenses directly related to that income | 1,400,000 | 200,000 |
+
+Grizzly also has \$400,000 of overhead that relates to all of its income, which it apportions by gross income. Its U.S. tax before credits is 21% of its worldwide taxable income, and it paid \$90,000 of foreign income tax. Grizzly has no foreign tax credit carryovers. What is Grizzly's foreign tax credit for 2026?
+
+- \$42,000
+  > This uses foreign-source gross income in the fraction, \$600,000 / \$3,000,000. The limitation uses foreign-source taxable income, after direct and apportioned expenses.
+- [o] \$67,200
+  > Foreign-source taxable income is \$600,000 - \$200,000 - \$80,000 of overhead = \$320,000, so the limitation is \$210,000 × \$320,000 / \$1,000,000.
+- \$84,000
+  > This subtracts only the directly related expenses from foreign-source income. A share of the overhead, \$80,000, must also be apportioned to foreign sources.
+- \$90,000
+  > This credits all of the foreign tax paid. The credit cannot exceed the U.S. tax on foreign-source income.
+
+Worldwide taxable income is \$3,000,000 - \$1,600,000 - \$400,000 = \$1,000,000, so U.S. tax before credits is \$210,000. Foreign sources produce 20% of gross income (\$600,000 / \$3,000,000), so they take \$80,000 of the overhead, and foreign-source taxable income is \$600,000 - \$200,000 - \$80,000 = \$320,000. The limitation is \$210,000 × \$320,000 / \$1,000,000 = \$67,200. Grizzly credits \$67,200 and carries the other \$22,800 back 1 year or forward 10.
 
 </MultipleChoice>
 

@@ -16,6 +16,23 @@ When a user entity outsources a process that is significant to its financial rep
 
 **Example:** Bear Co. outsources payroll to a payroll processor that maintains employee data, calculates pay and withholdings, issues payments, and files payroll tax returns. Payroll is a significant class of transactions for Bear Co., so its auditor needs to understand the processor's controls. The auditor obtains the processor's SOC 1 report.
 
+<MultipleChoice>
+
+Polar Inc. uses several outside providers. Which provider's controls would Polar's auditor most likely need to understand as part of Polar's system of internal control?
+
+- [o] A cloud company that processes Polar's sales and receivables
+  > The provider processes transactions that end up in Polar's financial statements, so its controls over that processing are part of Polar's system of internal control for the audit.
+- A cleaning company that maintains Polar's offices and warehouses
+  > The cleaning company's work does not touch Polar's financial records. Polar records its invoices like any other vendor's, through its own payables process.
+- An advertising agency that designs Polar's marketing campaigns
+  > The agency provides a service but processes none of Polar's transactions. Its fees are recorded through Polar's own purchasing and payables controls.
+- A staffing agency that supplies temporary workers for Polar's warehouse
+  > The agency bills Polar for the workers, and Polar records the invoices through its own controls. The agency does not process Polar's transactions or keep its records.
+
+When a user entity outsources a process that is significant to its financial reporting, such as processing its sales and receivables, the controls over that process sit partly or entirely at the service organization, and the user auditor must understand them as if they were the entity's own. A provider whose services do not touch the entity's transactions or records is simply a vendor. Because visiting every provider would be impractical, service organizations engage a service auditor once and give the resulting SOC report to their customers and their customers' auditors.
+
+</MultipleChoice>
+
 ---
 
 ## Types of SOC Reports {/* #types-of-soc-reports */}
@@ -35,6 +52,23 @@ A **SOC 2** report addresses broader questions about a system, such as whether i
 **SOC 1** is about financial reporting and is what the user auditor uses. **SOC 2** is about the Trust Services Criteria and goes to knowledgeable specified parties. **SOC 3** covers the same criteria as SOC 2 for general use. If the question involves a financial statement audit, the answer is almost always a SOC 1 report.
 
 :::
+
+<MultipleChoice>
+
+Kodiak Partners' cloud hosting provider engages a service auditor for a SOC 2 report. Its customers care most about whether the system is available when needed and whether their data is kept confidential. Besides availability and confidentiality, which Trust Services category must the report cover?
+
+- None, because the provider chooses which categories to include
+  > The provider chooses the other categories based on what is relevant to its service, but security is not optional.
+- Privacy
+  > Privacy is included only when it is relevant to the service, such as when the provider handles personal information under privacy commitments.
+- Processing integrity
+  > Processing integrity is included only when it is relevant, such as when customers rely on the provider to process transactions completely and accurately.
+- [o] Security
+  > Every SOC 2 report covers security. The other four categories, availability, processing integrity, confidentiality, and privacy, are added when they are relevant to the service.
+
+A SOC 2 report addresses controls relevant to security, availability, processing integrity, confidentiality, or privacy, evaluated against the AICPA Trust Services Criteria. Security is always covered; the service organization adds the other categories that are relevant to its service and its customers. A SOC 2 report goes to specified parties with sufficient knowledge of the system, and it is not designed to address financial reporting assertions, so a user auditor looking for evidence about controls over financial reporting needs a SOC 1 report instead.
+
+</MultipleChoice>
 
 ---
 
@@ -65,6 +99,23 @@ Grizzly Inc., whose year ends December 31, outsources payroll processing to a se
   > A SOC 3 report is a short general-use report on the Trust Services Criteria, with no description of the tests and results.
 
 To rely on controls at a service organization, the user auditor needs evidence that they operated effectively. A SOC 1 Type 2 report provides that evidence for the controls and period it covers, provided the auditor is satisfied with the service auditor's competence and independence and the controls address Grizzly's relevant assertions. The auditor also tests any complementary user entity controls it relies on and obtains evidence about the months the report does not cover.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Ursa Security outsources payroll to a service organization. Ursa's auditor plans a substantive approach to payroll and does not intend to rely on the service organization's controls. The service organization provides only a SOC 1 Type 1 report as of September 30. How can Ursa's auditor use the report?
+
+- To show that the controls operated effectively on September 30
+  > A Type 1 report includes no tests of operating effectiveness, even at its report date. It covers the description and the suitability of the design of the controls.
+- To support an assessment of control risk for payroll below the maximum
+  > Assessing control risk below the maximum requires evidence that controls operated effectively, which a Type 1 report does not provide.
+- [o] To help understand the controls over payroll processing
+  > A Type 1 report covers the fairness of the description and the suitability of the design as of a date. That helps the auditor understand the controls and assess risk, even though it gives no evidence that they worked.
+- To replace substantive procedures on payroll expense at year-end
+  > No SOC report replaces the auditor's substantive procedures, and a Type 1 report provides no evidence about how the controls operated.
+
+A Type 1 report covers whether management's description of the system is fairly presented and the controls are suitably designed as of a specified date; a Type 2 report adds whether the controls operated effectively throughout a period. A Type 1 report helps the user auditor understand the controls at the service organization, which is part of understanding the user entity's system of internal control, but it cannot support reliance. Ursa's auditor, who plans no reliance, can use it for its understanding and risk assessment.
 
 </MultipleChoice>
 
@@ -103,6 +154,23 @@ Grizzly Inc.'s auditor plans to rely on controls at Grizzly's payroll processor 
   > When a relevant control did not operate effectively, the user auditor cannot rely on it as planned and obtains evidence at the user entity instead, through its own controls or more substantive testing.
 
 A Type 2 report supports reliance only on controls that operated effectively. When the service auditor finds deviations in a relevant control, or modifies its opinion on a relevant control objective, the user auditor cannot rely on that control as planned and obtains evidence elsewhere: by testing the user entity's own controls over the outsourced data, such as Grizzly's review of pay rate change reports, or by performing more substantive procedures on payroll. The auditor must still cover October through December as well.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries' auditor plans to use the SOC 1 Type 2 report of Panda's payroll processor as audit evidence. Under AU-C 402, about which of the following must Panda's auditor be satisfied before using the report?
+
+- [o] The service auditor's competence and independence from the processor
+  > The user auditor must be satisfied with the service auditor's professional competence and independence from the service organization, and with the adequacy of the standards under which the report was issued.
+- The service auditor's independence from Panda, the user entity
+  > The service auditor reports on the processor's controls, not on Panda. Independence from the service organization is what matters.
+- The service auditor's agreement to let Panda's auditor review its working papers
+  > The user auditor evaluates the report itself; it does not need access to the service auditor's working papers before using the report.
+- The service auditor's prior experience auditing Panda's own financial statements
+  > The service auditor need not have any relationship with Panda. Its work is on the processor's controls, and the same report goes to all of the processor's customers.
+
+The user auditor works through a sequence when using a SOC 1 report: understand the services, evaluate the service auditor and the report, check relevance and timing, evaluate the tests and results in a Type 2 report, cover any gap period, and consider complementary user entity controls. Evaluating the service auditor means being satisfied with its professional competence and its independence from the service organization, and with the adequacy of the standards under which it issued the report.
 
 </MultipleChoice>
 
@@ -180,6 +248,23 @@ A service organization's report handles a subservice organization in one of two 
 | **User entity management** | Monitors the service organization; designs and operates the CUECs |
 | **User auditor** | Understands the services, evaluates and uses the SOC report, tests CUECs when relying on them, addresses any gap period, and decides on further procedures and the effect on the opinion |
 
+<MultipleChoice>
+
+While reading the SOC 1 Type 2 report of Bear Co.'s payroll processor, Bear's auditor notices that the system description lists the complementary user entity controls but never mentions the data center company that hosts the processor's system. Whose responsibility was it to identify that subservice organization in the description?
+
+- The processor's service auditor
+  > The service auditor examines the description and gives an opinion on it, but it does not prepare it.
+- [o] The processor's management
+  > Service organization management prepares the description of the system and identifies the control objectives, the complementary user entity controls, and any subservice organizations.
+- Bear Co.'s management
+  > User entity management monitors the service organization and performs the complementary user entity controls. It does not write the processor's description.
+- Bear Co.'s auditor
+  > The user auditor evaluates and uses the report. It has no role in preparing the service organization's description.
+
+Each party to a SOC report has its own job. Service organization management prepares the description of the system, identifies the control objectives, the complementary user entity controls, and any subservice organizations, and provides a written assertion about them. The service auditor examines the description and the controls and gives an opinion. User entity management monitors the provider and performs the complementary controls, and the user auditor evaluates and uses the report. Here Bear's auditor would also consider whether the data center's controls are relevant to the audit and, if so, how to obtain evidence about them.
+
+</MultipleChoice>
+
 ---
 
 ## Effect on the Auditor's Report {/* #effect-on-the-auditors-report */}
@@ -210,5 +295,22 @@ Polar Inc., a nonissuer, uses a service organization to process all of its sales
   > An emphasis-of-matter paragraph draws attention to a matter properly presented in the financial statements. It cannot make up for evidence the auditor could not obtain.
 
 If the user auditor cannot obtain sufficient appropriate evidence about services that are significant to the user entity's financial statements, the result is a scope limitation. The opinion depends on how material and pervasive the possible effects are: a qualified opinion when they are material but not pervasive, and a disclaimer of opinion when they are also pervasive. Whatever the opinion, the user auditor does not divide responsibility with a service auditor.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Partners' auditor relied on a SOC 1 Type 2 report from Kodiak's investment custodian, found no problems, and is issuing an unmodified opinion on Kodiak's financial statements. No law or regulation requires a reference to the service auditor. How should the auditor's report treat the service auditor's work?
+
+- Refer to it, to show that part of the evidence came from another CPA
+  > A reference could be misread as dividing responsibility for the opinion or as a qualification, so it is not made in an unmodified opinion.
+- Refer to it and state that responsibility is divided with the service auditor
+  > A user auditor never divides responsibility with a service auditor. Making reference to another auditor belongs to group audits, with a referred-to auditor of a component.
+- [o] Make no reference to it in the auditor's report
+  > The user auditor does not refer to the work of a service auditor in a report containing an unmodified opinion, unless law or regulation requires it.
+- Refer to it in an emphasis-of-matter paragraph
+  > An emphasis-of-matter paragraph draws attention to a matter presented in the financial statements. The service auditor's work is not such a matter.
+
+The user auditor remains fully responsible for the opinion, and the SOC report is evidence like any other. In a report containing an unmodified opinion, the user auditor does not refer to the service auditor's work unless law or regulation requires it, because a reference could be misread as dividing responsibility or as a qualification. If a reference is relevant to explaining a modified opinion, the report states that the reference does not diminish the user auditor's responsibility for the opinion.
 
 </MultipleChoice>

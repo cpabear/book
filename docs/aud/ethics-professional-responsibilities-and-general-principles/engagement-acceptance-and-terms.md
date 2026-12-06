@@ -41,6 +41,23 @@ Before accepting an audit, the auditor establishes two preconditions: an accepta
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Grizzly Industries, a nonissuer, asks Honeycomb & Hollow LLP to audit its Year 2 financial statements, prepared under U.S. GAAP, because its lender requires audited statements. Management will acknowledge all of its responsibilities, but it says the firm will not be allowed to observe the physical inventory count or to confirm receivables. Inventory and receivables make up 70% of total assets, and the firm concludes that the limitation would lead it to disclaim an opinion. No law or regulation requires the audit. What should the firm do?
+
+- Accept, and disclaim an opinion when the audit is complete
+  > A disclaimer gives the lender no opinion at all. When the auditor expects a limitation imposed by management to end in a disclaimer, the auditor should not accept the engagement as an audit.
+- Accept, and describe the limitation in the engagement letter
+  > The engagement letter documents the agreed terms. Writing the limitation into it does not remove the limitation or make the evidence available.
+- Accept, and qualify the opinion for the scope limitation
+  > A qualified opinion fits a scope limitation whose possible effects are material but not pervasive. The firm expects this limitation, covering 70% of total assets, to require a disclaimer, and it knows that before accepting.
+- [o] Decline, because of the expected disclaimer of opinion
+  > If management imposes a scope limitation that the auditor believes will result in a disclaimer of opinion, the auditor should not accept the engagement as an audit unless law or regulation requires it.
+
+Meeting the two preconditions, an acceptable framework and management's acknowledgment of its responsibilities, is not the only test. If management imposes a limitation on the scope of the auditor's work so severe that the auditor expects to disclaim an opinion on the financial statements as a whole, the auditor should decline the engagement as an audit, unless law or regulation requires it. Grizzly's lender wants audited statements, but no law requires them, and the firm already knows it could not obtain sufficient appropriate evidence about 70% of total assets.
+
+</MultipleChoice>
+
 ---
 
 ## Deciding Whether to Accept the Client {/* #deciding-whether-to-accept-the-client */}
@@ -88,6 +105,23 @@ Grizzly Industries, a nonissuer, is changing auditors and asks Honeycomb & Hollo
   > When management refuses to authorize the predecessor to respond, or limits the response, the successor inquires about the reasons and considers the implications in deciding whether to accept the engagement.
 
 The successor initiates communication with the predecessor before accepting the engagement, after asking management to authorize the predecessor to respond fully. The inquiries include information bearing on management's integrity, disagreements with management, communications about fraud and noncompliance, and the reasons for the change. If management refuses permission or limits the response, as Grizzly does here on exactly the subject of a suspected fraud, the successor asks why and weighs the refusal heavily in the acceptance decision.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries, a nonissuer, has asked Honeycomb & Hollow LLP to replace its current auditor for the Year 3 audit. Panda has authorized the predecessor auditor to respond fully to Honeycomb's inquiries, and Honeycomb has confirmed that it has the staff and expertise to perform the audit. Which of the following must Honeycomb do before accepting the engagement?
+
+- Review the predecessor's audit documentation for Year 2
+  > Reviewing the predecessor's workpapers helps with opening balances, but it usually happens after acceptance and is not required.
+- Wait for the predecessor to initiate contact about the change
+  > The successor initiates the communication. Waiting for the predecessor would leave the required inquiries unmade.
+- [o] Ask the predecessor why Panda is changing auditors
+  > The predecessor's understanding of the reasons for the change in auditors is one of the matters the successor must ask about before accepting the engagement.
+- Obtain the predecessor's consent to Panda's change of auditors
+  > The permission that matters is the client's, authorizing the predecessor to respond. The predecessor has no say over whether Panda changes auditors.
+
+Before accepting, the successor initiates communication with the predecessor, after asking the client to authorize the predecessor to respond fully. The required inquiries cover information bearing on management's integrity; disagreements with management; communications to those charged with governance about fraud, noncompliance, and internal control deficiencies; the predecessor's understanding of related parties and significant unusual transactions; and the reasons for the change in auditors. The successor documents the inquiries and the responses. A review of the predecessor's workpapers is optional and comes after acceptance.
 
 </MultipleChoice>
 
@@ -161,6 +195,23 @@ For a recurring nonissuer audit, AU-C 210 does not require a new engagement lett
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP has audited Kodiak Partners, a nonissuer, for six years under its original engagement letter. Kodiak's management has always understood the objective and scope of the audit. Which of the following events during the current year would most likely lead the firm to issue a revised engagement letter?
+
+- The firm assigns a new senior to the engagement
+  > A change in the audit team is the firm's own staffing decision. It does not change the terms of the engagement or management's responsibilities.
+- [o] Kodiak's board replaces its CEO and its CFO
+  > A change in senior management is one of the circumstances that usually make a new or revised letter appropriate, so the new officers understand and acknowledge management's responsibilities.
+- Kodiak's revenue grows 4%, in line with its industry
+  > A significant change in the nature or size of the business can call for a revised letter. Ordinary growth in line with the industry is not one.
+- Kodiak renews its bank loan on the same terms
+  > A renewal on the same terms changes neither the business nor the users' needs, so it gives no reason to revise the terms of the audit.
+
+For a recurring nonissuer audit, AU-C 210 does not require a new engagement letter every year, but the auditor assesses each year whether the terms need revising or the entity needs a reminder. A new or revised letter is usually appropriate after a change in senior management or those charged with governance, a significant change in ownership or in the nature or size of the business, a change in legal or regulatory requirements or in the financial reporting framework, or a sign that management misunderstands the audit. Replacing the CEO and CFO is a change in senior management.
+
+</MultipleChoice>
+
 ---
 
 ## Changes in the Terms of the Engagement {/* #changes-in-the-terms-of-the-engagement */}
@@ -190,6 +241,23 @@ During its audit of the Year 2 financial statements of Grizzly Industries, a non
   > A change in circumstances that affects the need for the service, such as a lender that no longer requires audited statements, is a reasonable justification.
 
 An auditor agrees to change an audit to a lower level of service only with reasonable justification, such as a change in circumstances that affects the entity's need for the service or a misunderstanding about the service originally requested. A request that would let the entity avoid a scope limitation, an unfavorable finding, or a problem with its own information is not justified. If the firm agrees to the change, the review report does not mention the original audit, the procedures performed in it, or any scope limitation.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Midway through its audit of the Year 2 financial statements of Panda Industries, a nonissuer, Honeycomb & Hollow LLP learns that Panda's bank, the only outside user of the statements, will now accept reviewed statements. Panda asks to change the engagement to a review, and the firm agrees that the change is reasonably justified. Before the request, the firm had confirmed receivables and observed the inventory count and found no problems. How should the firm's review report treat the audit work?
+
+- [o] Make no reference to the original audit engagement
+  > When the auditor agrees to a justified change, the report for the new engagement does not mention the original engagement, any procedures performed under it, or any scope limitation that led to the change.
+- Describe the audit procedures performed before the change
+  > Describing audit procedures in a review report could lead users to read more assurance into it than a review provides. The report does not mention procedures performed under the original engagement.
+- State that the audit was not completed at Panda's request
+  > The report does not mention the original engagement at all, including the fact that it was changed. The new terms agreed in writing record the change.
+- Refer to the audit only if a scope limitation caused the change
+  > The rule does not depend on why the engagement changed. Even when a scope limitation led to the change, the report for the new engagement does not mention it.
+
+An auditor may change an audit to a lower level of service when there is reasonable justification, such as a lender that no longer requires audited statements. The firm and Panda agree on the new terms in writing, and the firm performs the review under the SSARSs. The review report does not mention the original engagement, the procedures performed under it, or any scope limitation that led to the change. The confirmations and inventory observation, however clean, are not reported.
 
 </MultipleChoice>
 

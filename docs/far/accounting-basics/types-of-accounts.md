@@ -71,6 +71,23 @@ Liabilities and adjunct accounts have credit balances; contra-liabilities have d
 
 A **contra-equity** account has a debit balance and reduces total equity. **Treasury Stock** (the company's own shares that it has reacquired and not retired) is the corporate example. In a sole proprietorship or partnership, **Owner's Withdrawals** (or Drawings) record cash or other assets an owner takes out for personal use.
 
+<MultipleChoice>
+
+During Year 2, Bear Co. paid \$30,000 to reacquire 1,000 shares of its own common stock. It holds the shares in the treasury and plans to reissue them to employees in Year 3. How should Bear report the \$30,000 in its Year 2 financial statements?
+
+- As a current asset, because Bear will reissue the shares
+  > A company cannot hold a claim on itself: buying back its shares returns capital to its owners. Treasury stock is never an asset, whatever Bear plans to do with the shares.
+- As an expense of Year 2, the year Bear paid the cash
+  > Treasury stock has a debit balance, like an expense, but buying back shares is a transaction with owners. Transactions with owners do not pass through the income statement.
+- As a long-term investment in equity securities
+  > Equity investments are holdings in other entities. Bear's own shares are a claim on Bear itself, so reacquiring them reduces its equity.
+- [o] As a deduction from total stockholders' equity
+  > Treasury stock is a contra-equity account with a normal debit balance. It appears in the equity section as a reduction of total equity.
+
+Treasury stock is the company's own stock, reacquired and not retired. Like owner's withdrawals in a proprietorship, it is a contra-equity account: it has a debit balance and reduces total equity, rather than appearing among the assets or in the income statement.
+
+</MultipleChoice>
+
 ---
 
 ## Income Statement Accounts {/* #income-statement-accounts */}

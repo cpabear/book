@@ -14,6 +14,23 @@ Companies build software for two very different reasons: to run their own operat
 
 ASC 350-40 applies when software is developed or obtained **solely to meet the entity's internal needs** and there is **no substantive plan** to market it externally. Typical examples are an ERP system, an internal accounting platform, and a company intranet. If a plan to sell the software exists, the project falls under ASC 985-20 instead. Software bought from a vendor, and the implementation costs of a cloud computing arrangement, also follow ASC 350-40; FAR covers both in [Intangible Assets](../../far/assets/intangible-assets.md#cloud-computing-arrangements).
 
+<MultipleChoice>
+
+Grizzly Inc. incurred costs on four software projects during Year 2. Which of these projects should Grizzly account for under ASC 350-40 as internal-use software?
+
+- Coding a scheduling product to sell to dental offices
+  > Software developed to be sold, leased, or otherwise marketed follows ASC 985-20, which treats costs as research and development until technological feasibility.
+- Building an internal ERP system it has a substantive plan to market
+  > Software is internal-use only when there is no substantive plan to market it externally. With such a plan, the project falls under ASC 985-20.
+- Developing a working model of an app it will lease to clients
+  > Software to be leased is software to be marketed, so ASC 985-20 applies; the working model is how the project reaches technological feasibility.
+- [o] Implementing a cloud payroll service it subscribes to
+  > The implementation costs of a cloud computing arrangement follow ASC 350-40, like software developed or obtained solely for internal needs.
+
+ASC 350-40 applies to software developed or obtained solely to meet the entity's internal needs, with no substantive plan to market it, and to the implementation costs of cloud computing arrangements. Software developed to be sold, leased, or otherwise marketed follows ASC 985-20, and so does software built for internal use once a substantive plan to market it exists. Only the cloud payroll implementation falls under ASC 350-40.
+
+</MultipleChoice>
+
 ### The Three Stages {/* #the-three-stages */}
 
 An internal-use project moves through three stages, and the stage in which a cost is incurred decides whether it is expensed or capitalized. The logic is simple: until management has chosen a path and committed money to it, the project is still an idea, so its costs are expensed. Once the company is actually building the software, the costs create an asset. Once the software is running, the remaining costs keep it running and are expensed.
@@ -34,6 +51,33 @@ graph LR
 | **3. Post-implementation and operation** | Training, maintenance, minor bug fixes | Expense as incurred |
 
 Capitalization **begins** when two things are true: the preliminary project stage is complete, and management with the relevant authority commits to funding the project and believes it is probable the project will be completed and the software will be used as intended. Capitalization **stops** when the software is substantially complete and ready for its intended use, which means all substantial testing is done.
+
+<MultipleChoice>
+
+Bear Co. is developing a logistics system for its own use and has no plan to market it. On April 1, Year 1, management with the relevant authority committed to funding the project and judged its completion probable. Bear's Year 1 costs were:
+
+| Cost | Amount |
+|---|---:|
+| Evaluating alternative technologies and selecting a vendor, January and February | \$60,000 |
+| Designing the chosen system in March, before management approved funding | 50,000 |
+| Coding, April through August | 400,000 |
+| Testing in September, including parallel processing of the old and new systems | 90,000 |
+| Fixing minor bugs after the system became ready for its intended use on October 1 | 15,000 |
+
+What amount should Bear capitalize as internal-use software?
+
+- [o] \$490,000
+  > The coding and testing between the funding commitment on April 1 and October 1, when the system was ready for its intended use: \$400,000 + \$90,000.
+- \$505,000
+  > This adds the bug fixes made after October 1. Capitalization stops when the software is substantially complete and ready for its intended use; later maintenance is expensed.
+- \$540,000
+  > This adds the March design work. Designing the chosen system is application development work, but capitalization begins only once management has committed to funding the project, on April 1.
+- \$550,000
+  > This adds the cost of evaluating technologies and selecting a vendor. Those are preliminary project stage activities, which are expensed.
+
+Capitalization begins when the preliminary project stage is complete and management with the relevant authority commits to funding a project it considers probable of completion, here April 1. It stops when the software is substantially complete and ready for its intended use, which means all substantial testing is done, here October 1. Testing, including parallel processing, is part of application development. Bear capitalizes \$400,000 + \$90,000 = \$490,000 and expenses the \$60,000 of preliminary costs, the \$50,000 of March design, and the \$15,000 of bug fixes.
+
+</MultipleChoice>
 
 ### Which Costs Are Capitalized {/* #which-costs-are-capitalized */}
 
@@ -80,6 +124,32 @@ During the application development stage, only external direct costs of material
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Inc.'s internal-use inventory system has been in service for two years. In Year 3, management approved and committed to funding a new module that lets the system forecast demand, a function it did not have before. During Year 3, Polar incurred these costs on the system:
+
+| Cost | Amount |
+|---|---:|
+| Outside programmers' fees for coding and testing the forecasting module | \$180,000 |
+| Payroll of employees who coded the module, for time spent on it | 70,000 |
+| Routine maintenance and minor bug fixes on the existing system | 40,000 |
+| General and administrative overhead allocated to the module project | 15,000 |
+
+What amount should Polar capitalize in Year 3?
+
+- \$0
+  > This expenses every cost incurred after the system went into service. An upgrade or enhancement that adds functionality the software did not have before is capitalized under the same rules as the original development.
+- \$180,000
+  > This capitalizes only the outside programmers' fees. Payroll of employees who work directly on the module is also capitalized, to the extent of the time they spend on it.
+- [o] \$250,000
+  > The outside programmers' fees and the direct payroll for the forecasting module, which adds new functionality: \$180,000 + \$70,000.
+- \$290,000
+  > This adds the routine maintenance and bug fixes. Only upgrades and enhancements that add functionality are capitalized; maintenance of the existing system is expensed.
+
+Costs of an upgrade or enhancement are capitalized only if it adds functionality the software did not have before, and then only the qualifying kinds of cost: external direct costs, direct payroll, and interest. The forecasting module qualifies, so Polar capitalizes \$180,000 + \$70,000 = \$250,000. Routine maintenance (\$40,000) and overhead (\$15,000) are expensed.
+
+</MultipleChoice>
+
 ### Example: Bear Co. Builds an ERP System {/* #example-bear-co-builds-an-erp-system */}
 
 Bear Co. incurs the following costs to develop a custom ERP system for its own use.
@@ -106,6 +176,33 @@ Dr. Software (Internal Use)[a] 680,000
 Dr. Software Development Expense[x] 140,000
 Cr. Cash[a] 820,000
 ```
+
+<MultipleChoice>
+
+Kodiak Corp. hired an outside consulting firm to help it build a custom inventory system for its own use. After the firm recommended a software package, management committed to funding the project and judged its completion probable. In Year 1, Kodiak paid the firm for these services:
+
+| Service | Amount |
+|---|---:|
+| Evaluating alternative software packages and recommending one | \$60,000 |
+| Configuring and coding the chosen package | 300,000 |
+| Testing the configured system before it went live | 40,000 |
+| Training Kodiak's warehouse staff | 45,000 |
+| Supporting the system after it went live | 25,000 |
+
+What amount of the fees should Kodiak capitalize as internal-use software?
+
+- \$300,000
+  > This expenses the testing. Testing before the software is ready for its intended use is part of the application development stage, so it is capitalized.
+- [o] \$340,000
+  > The configuration, coding, and testing done during the application development stage: \$300,000 + \$40,000.
+- \$400,000
+  > This adds the evaluation of alternative packages. Evaluating alternatives and selecting a vendor belong to the preliminary project stage, which is expensed even when an outside firm does the work.
+- \$470,000
+  > This capitalizes everything paid to the firm. A fee paid to an outsider is capitalized only if it is incurred during the application development stage and is not for training or maintenance.
+
+The stage in which a cost is incurred decides its treatment, not who is paid. The firm's evaluation of packages is preliminary project work and is expensed. Configuring, coding, and testing the chosen package are application development work, capitalized as external direct costs: \$300,000 + \$40,000 = \$340,000. Training is always expensed, and support after go-live is post-implementation work, also expensed.
+
+</MultipleChoice>
 
 ### Amortization {/* #amortization */}
 
@@ -143,6 +240,23 @@ The system was ready for its intended use and placed in service on July 1, Year 
   > This capitalizes the overhead, training, and data conversion because they were incurred during development (\$580,000, less \$72,500 of amortization). Those costs are expensed whenever they occur.
 
 Only three kinds of cost are capitalized for internal-use software: external direct costs of materials and services, payroll of employees who work directly on the project, and interest. Here that is \$300,000 + \$180,000 = \$480,000. The \$30,000 spent evaluating vendors and technologies comes before capitalization begins, and the \$100,000 of overhead, training, and data conversion is expensed even though it was incurred during development. Half a year of amortization (\$60,000) leaves a carrying amount of \$420,000. The coming change noted at the end of Part 1 removes the project stages, but it keeps this list of costs that qualify, so the answer would be the same.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries capitalized \$720,000 of costs to develop a reporting system for its own use. On April 1, Year 1, all substantial testing was complete and the system was ready for its intended use. Because a move to new offices was delayed, Panda did not place the system in service until October 1, Year 1. Panda amortizes the system on a straight-line basis over 6 years with no residual value. What amount of amortization should Panda report for Year 1?
+
+- \$0
+  > This waits for the first full year of use. Amortization begins when the software is ready for its intended use, April 1, Year 1, so Year 1 has nine months of it.
+- \$30,000
+  > This starts amortization when the system was placed in service on October 1. Amortization begins when the software is ready for its intended use, whether or not it has been placed in service.
+- [o] \$90,000
+  > Annual amortization of \$720,000 ÷ 6 = \$120,000, for the nine months from April 1 to December 31: \$120,000 × 9/12.
+- \$120,000
+  > This takes a full year of amortization. The system became ready for use on April 1, so Year 1 has only nine months.
+
+Internal-use software is amortized from the date it is ready for its intended use, meaning all substantial testing is done, even if it is placed in service later. Annual straight-line amortization is \$720,000 ÷ 6 = \$120,000, and Year 1 includes nine months: \$120,000 × 9/12 = \$90,000.
 
 </MultipleChoice>
 
@@ -225,6 +339,33 @@ graph LR
 ```
 
 In practice, many companies reach technological feasibility only at the working-model stage, very close to release, so little is capitalized. On the exam, your job is to place each cost on the correct side of the two milestones.
+
+<MultipleChoice>
+
+Grizzly Inc. is developing an accounting application to sell to small businesses. It uses a detailed program design, which it completed on May 31, Year 1, with all high-risk development issues resolved. It completed a working model on September 30, Year 1, and the product was available for general release on December 1, Year 1. Grizzly's Year 1 costs were:
+
+| Cost | Amount |
+|---|---:|
+| Planning and product design, January through March | \$90,000 |
+| Preparing the detailed program design, April and May | 60,000 |
+| Coding and testing, June through September | 300,000 |
+| Coding and testing, October and November | 120,000 |
+| Customer support, December | 20,000 |
+
+What amount should Grizzly capitalize as software development costs?
+
+- \$120,000
+  > This treats the working model as the point of technological feasibility. A company that uses a detailed program design reaches technological feasibility when that design is complete, May 31.
+- \$300,000
+  > This stops capitalizing when the working model is complete. Capitalization continues until the product is available for general release, December 1.
+- [o] \$420,000
+  > The coding and testing from June through November, between the completed detailed program design and general release: \$300,000 + \$120,000.
+- \$480,000
+  > This adds the cost of preparing the detailed program design. Costs incurred to establish technological feasibility are research and development expense.
+
+Under ASC 985-20, technological feasibility is established by a completed detailed program design or, if the company does not use one, a working model. Grizzly uses a detailed program design, so feasibility came on May 31. Costs from then until general release on December 1 are capitalized: \$300,000 + \$120,000 = \$420,000. The \$150,000 of planning and design work before May 31 is research and development expense, and customer support after release is expensed.
+
+</MultipleChoice>
 
 ### Which Costs Are Capitalized {/* #which-costs-are-capitalized-1 */}
 
@@ -372,6 +513,23 @@ Year 1 amortization is the greater of the revenue-based amount, \$600,000 × (\$
 ## Presentation {/* #presentation */}
 
 Capitalized internal-use software is reported with intangible assets or with property and equipment, and its amortization follows the function the software supports (for example, selling and administrative expense). Capitalized software to be sold is usually a separate noncurrent asset, and its amortization is charged to cost of sales or a similar expense. Impairment losses are reported in operating income, and costs incurred before technological feasibility are included in R&D expense.
+
+<MultipleChoice>
+
+Bear Co. has capitalized costs for two software products: an expense-reporting system that its administrative staff uses, and a tax preparation product that it sells to customers. In which income statement line should Bear report the amortization of the expense-reporting system and of the tax product, respectively?
+
+- Cost of sales; selling and administrative expense
+  > This reverses the two. Amortization of internal-use software follows the function the software supports, and amortization of software sold to customers is charged to cost of sales.
+- Research and development expense; cost of sales
+  > Amortization of internal-use software is not research and development. It follows the function the software supports, here administration.
+- Selling and administrative expense; research and development expense
+  > Research and development expense includes the costs a seller incurs before technological feasibility. Once costs are capitalized, their amortization is charged to cost of sales or a similar expense.
+- [o] Selling and administrative expense; cost of sales
+  > The expense-reporting system supports administration, so its amortization is an administrative expense; the tax product's amortization is a cost of the product sold.
+
+Amortization of capitalized internal-use software is reported with the function the software supports, so an administrative system's amortization is part of selling and administrative expense. Capitalized software to be sold is usually a separate noncurrent asset, and its amortization is charged to cost of sales or a similar expense. Research and development expense holds only the costs incurred before technological feasibility.
+
+</MultipleChoice>
 
 ## Summary {/* #summary */}
 

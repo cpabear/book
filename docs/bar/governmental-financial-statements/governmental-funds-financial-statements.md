@@ -57,6 +57,23 @@ Governmental funds combine a measurement focus and a basis of accounting found n
 
 Under the **current financial resources** focus, the balance sheet reports only assets that will become cash soon and liabilities that will be paid from those resources. Capital assets are not reported, so purchases are expenditures. Long-term debt is not reported, so borrowing shows up as an other financing source. What is left over is **fund balance**, not net position.
 
+<MultipleChoice>
+
+On July 1, Year 2, Bear City's general fund borrowed \$300,000 from a bank on a three-year note and used the cash to buy police cars with a five-year useful life. The first principal payment of \$100,000 is due July 1, Year 3. What amounts should the general fund report as expenditures and as other financing sources for these transactions in Year 2, respectively?
+
+- \$0; \$0
+  > This capitalizes the cars and records the note as a liability, as the government-wide statements do. A governmental fund reports neither capital assets nor long-term debt.
+- \$30,000; \$300,000
+  > This records half a year of depreciation. A governmental fund does not depreciate capital assets; it reports the purchase price as an expenditure when the cars are bought.
+- \$300,000; \$0
+  > This treats the note as a liability of the general fund. Long-term debt is not reported in a governmental fund, so the borrowing appears as an other financing source.
+- [o] \$300,000; \$300,000
+  > The purchase is a capital outlay expenditure of \$300,000, and the note proceeds are an other financing source of \$300,000.
+
+Under the current financial resources measurement focus, a governmental fund reports neither the cars nor the note. Buying the cars uses current financial resources, so it is an expenditure of \$300,000. Borrowing on the note brings in current financial resources without creating a fund liability, so it is an other financing source of \$300,000. The two offset, leaving fund balance unchanged. The \$100,000 principal payment becomes an expenditure in Year 3, when it is due.
+
+</MultipleChoice>
+
 ### Revenue Recognition {/* #revenue-recognition */}
 
 Under modified accrual, revenues are recognized when they are both **measurable** (the amount can be reasonably estimated) and **available** (collectible within the period or soon enough after it to pay the period's liabilities). For property taxes, "soon enough" means within **60 days** after year-end, and many governments apply a similar period to other revenues.
@@ -86,6 +103,23 @@ Grizzly County levies property taxes of \$10,000,000 for its fiscal year ended D
   > This is the gross levy. Even on the full accrual basis, the \$200,000 expected to be uncollectible is not revenue.
 
 Under modified accrual, revenue must be measurable and available. For property taxes, available means collected during the year or within 60 days after it. Year 2 revenue is \$8,500,000 + \$700,000 = \$9,200,000. The \$600,000 expected later in Year 3 is reported as a receivable offset by a deferred inflow of resources (unavailable revenue), and it becomes revenue in the period it becomes available.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly County's road fund, a special revenue fund, receives a state grant that reimburses the county for qualifying road repair costs, up to \$900,000. The county's fiscal year ends December 31, and it treats grant revenue as available if collected within 60 days after year-end. In Year 2, the county incurred \$600,000 of qualifying costs. The state paid \$450,000 of them during Year 2 and \$100,000 within 60 days after year-end, and it is expected to pay the other \$50,000 five months after year-end. What amount should the road fund report as grant revenue for Year 2?
+
+- \$450,000
+  > This is the cash received during Year 2. Reimbursements collected within the 60-day availability period after year-end are also available.
+- [o] \$550,000
+  > Revenue on an expenditure-driven grant is recognized as qualifying costs are incurred, to the extent it is available: \$450,000 collected during the year plus \$100,000 collected within 60 days.
+- \$600,000
+  > This recognizes all the qualifying costs incurred, as the full accrual basis would. The \$50,000 expected five months after year-end is not available, so it is a deferred inflow of resources.
+- \$900,000
+  > This is the grant's maximum. The county earns a reimbursement grant only as it incurs qualifying costs, and it had incurred \$600,000.
+
+For an expenditure-driven (reimbursement) grant, the county earns the grant as it incurs qualifying costs, here \$600,000. Under modified accrual, the revenue must also be available. The \$450,000 received during Year 2 and the \$100,000 received within the county's 60-day period qualify, so Year 2 revenue is \$550,000. The \$50,000 is reported as a receivable offset by a deferred inflow of resources (unavailable revenue) and becomes revenue when it becomes available.
 
 </MultipleChoice>
 
@@ -130,6 +164,30 @@ What total amount of expenditures should Grizzly County report for these items i
   > This uses pension expense of \$1,100,000. In a governmental fund, the pension expenditure is the amount paid or due to the plan, not the expense measured under GASB 68.
 
 Under modified accrual, long-term obligations become expenditures only as they mature, that is, as amounts become due and payable from current resources. The pension expenditure is the \$800,000 contribution paid or due for the year. Only \$150,000 of the judgment had matured at year-end; the \$350,000 due in Year 4 is a long-term liability reported only government-wide. The bond interest is not due until February 1, Year 3, so it is not a Year 2 expenditure. \$800,000 + \$150,000 = \$950,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear City's fiscal year ends December 31, and its policy is to recognize debt service early whenever GASB allows it. In December, Year 2, the general fund transferred cash to the debt service fund for two payments on general obligation bonds:
+
+| Payment | Amount |
+|---|--:|
+| Principal and interest due January 20, Year 3 | \$1,200,000 |
+| Interest due March 1, Year 3, for the six months beginning September 1, Year 2 | 300,000 |
+
+What amount should the debt service fund report as Year 2 debt service expenditures for these payments?
+
+- \$0
+  > This applies the general rule that debt service is an expenditure when due. Because the resources were in the debt service fund before year-end, Bear City may recognize the January payment in Year 2.
+- [o] \$1,200,000
+  > The January 20 payment is due within a month after year-end, and its resources were provided to the debt service fund in Year 2, so the city may recognize it in Year 2.
+- \$1,400,000
+  > This also accrues four months of interest on the March payment (\$200,000). Governmental funds do not accrue interest on long-term debt as it builds up; the March payment is recognized when due.
+- \$1,500,000
+  > This recognizes the March payment too. The early recognition option applies only to debt service due early in the next year, no more than a month after year-end.
+
+Debt service on general long-term debt is normally an expenditure when it is due. There is one option: when resources for debt service due early in the next year, no more than a month after year-end, have already been provided to the debt service fund, the government may recognize the expenditure and liability in the current year. The \$1,200,000 due January 20 qualifies. The \$300,000 due March 1 is more than a month after year-end, so it is a Year 3 expenditure even though the cash was transferred in December.
 
 </MultipleChoice>
 
@@ -202,6 +260,23 @@ What amount should Bear City report as unassigned fund balance in its general fu
   > This leaves the park amount in unassigned. An ordinance of the highest decision-making authority commits fund balance, and only another ordinance can remove the constraint.
 
 The general fund classifies fund balance from most to least constrained: nonspendable (\$200,000 of inventories), restricted by an external grantor (\$600,000), committed by ordinance (\$900,000), and assigned by a delegated official (\$300,000). The residual, \$5,000,000 - \$2,000,000 = \$3,000,000, is unassigned. Only the general fund reports a positive unassigned balance.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At December 31, Year 2, Bear City's library construction fund, a capital projects fund, reports total fund balance of \$700,000. Of that amount, \$500,000 is unspent bond proceeds that the bond covenants require the city to spend on the library. The other \$200,000 is left from a transfer from the general fund, and neither an outside party nor an ordinance of the city council constrains it. What amounts should the library construction fund report as restricted and assigned fund balance, respectively?
+
+- \$0; \$700,000
+  > This treats the bond proceeds as assigned. Bond covenants are a constraint imposed by creditors, an outside party, so the unspent proceeds are restricted.
+- \$500,000; \$0
+  > This leaves the \$200,000 as unassigned, as the general fund would. Only the general fund reports a positive unassigned balance; in other governmental funds, the remaining positive balance is assigned.
+- [o] \$500,000; \$200,000
+  > The bond proceeds are restricted by the covenants, and the rest of the balance, which is neither restricted nor committed, is assigned to the fund's purpose.
+- \$700,000; \$0
+  > This treats the whole balance as restricted because the fund exists to build the library. Only the bond proceeds carry an external constraint; the transfer from the general fund does not.
+
+GASB 54 classifies fund balance by the source of its constraints. The \$500,000 of unspent bond proceeds is restricted because creditors imposed the constraint. The \$200,000 from the general fund is neither restricted nor committed, and because it sits in a governmental fund other than the general fund, it is assigned rather than unassigned.
 
 </MultipleChoice>
 
@@ -301,6 +376,34 @@ The operating statement for governmental funds follows a fixed order:
 Bond issuance costs, such as underwriting and legal fees, are debt service expenditures, even when the underwriter withholds them from the proceeds. The face amount and any premium are still reported in full as other financing sources.
 
 **Unusual or infrequent items.** GASB 103 replaced the old special and extraordinary items with one category: transactions and events that are unusual in nature **or** infrequent in occurrence. In the governmental fund operating statement, each such item is reported **after** other financing sources and uses, as the last flow before the net change in fund balances. Its inflows and outflows are shown separately, not netted. For example, flood cleanup costs of \$10,000,000 and the \$2,500,000 state grant received to help pay them would appear as two lines. Debt refundings are never unusual or infrequent items in governmental funds, because they are already reported as other financing sources and uses.
+
+<MultipleChoice>
+
+During Year 2, Grizzly County's debt service fund had the following transactions:
+
+| Transaction | Amount |
+|---|--:|
+| Transfer in from the general fund | \$1,500,000 |
+| Principal paid on serial bonds | 1,000,000 |
+| Interest paid on serial bonds | 400,000 |
+| Face amount of refunding bonds issued at par | 3,050,000 |
+| Issuance costs withheld from the refunding bond proceeds by the underwriter | 50,000 |
+| Remaining refunding bond proceeds paid to an escrow agent to defease old bonds | 3,000,000 |
+
+What amount should the debt service fund report as total expenditures for Year 2?
+
+- \$450,000
+  > This leaves out the \$1,000,000 of principal, as the government-wide statements would. In a governmental fund, principal paid on long-term debt is a debt service expenditure.
+- \$1,400,000
+  > This leaves out the issuance costs, as if they simply reduced the bond proceeds. Issuance costs are debt service expenditures, even when the underwriter withholds them.
+- [o] \$1,450,000
+  > Principal (\$1,000,000), interest (\$400,000), and the refunding bond issuance costs (\$50,000).
+- \$4,450,000
+  > This counts the payment to the escrow agent as an expenditure. A payment to a refunding bond escrow agent from refunding bond proceeds is an other financing use.
+
+The debt service fund's expenditures are the principal and interest it paid, \$1,400,000, plus the \$50,000 of issuance costs on the refunding bonds, for \$1,450,000. The other items are not expenditures: the transfer in and the \$3,050,000 face amount of the refunding bonds are other financing sources, and the \$3,000,000 paid to the escrow agent is an other financing use.
+
+</MultipleChoice>
 
 ### Example: Bear City Statement of Revenues, Expenditures, and Changes in Fund Balances {/* #example-bear-city-statement-of-revenues-expenditures-and-changes-in-fund-balances */}
 
@@ -414,6 +517,23 @@ A governmental fund other than the general fund is major when the same element (
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear City's governmental funds are the general fund, a major capital projects fund, and nine nonmajor special revenue funds. Where should Bear City present the separate statements of each nonmajor special revenue fund?
+
+- [o] In combining statements after the RSI
+  > Each nonmajor fund's detail appears in combining statements, which are supplementary information presented after the required supplementary information, not part of the basic financial statements.
+- In separate columns of the fund statements
+  > The governmental fund statements give a column only to each major fund. All nonmajor funds share one aggregated column.
+- In the notes to the basic financial statements
+  > The notes explain the amounts in the statements; they do not present each nonmajor fund's balance sheet and operating statement.
+- In required supplementary information
+  > RSI covers items GASB requires outside the basic statements, such as MD&A and budgetary comparisons. Combining statements are other supplementary information, not RSI.
+
+The governmental fund statements show each major fund in its own column and all nonmajor funds in a single aggregated column, usually labeled "Nonmajor Governmental Funds." The detail for each nonmajor fund is presented in combining statements. They are supplementary information, which follows the RSI in the annual report, and they are not part of the basic financial statements.
+
+</MultipleChoice>
+
 ---
 
 ## Reconciliation to the Government-Wide Statements {/* #reconciliation-to-the-government-wide-statements */}
@@ -447,6 +567,34 @@ Because the two sets of statements measure different things, the governmental fu
 | Internal service fund net position | 1,260,000 |
 | Accrued interest payable | (450,000) |
 | **Net position of governmental activities** | **\$23,550,000** |
+
+<MultipleChoice>
+
+At December 31, Year 2, Grizzly County's governmental funds report total fund balances of \$6,000,000. Other information about its governmental activities:
+
+| Item | Amount |
+|---|--:|
+| Capital assets, net of accumulated depreciation | \$30,000,000 |
+| General obligation bonds payable | 18,000,000 |
+| Compensated absences, including \$100,000 owed to retired employees and reported as a liability in the general fund | 900,000 |
+| Net pension liability | 7,000,000 |
+| Property taxes receivable reported as unavailable revenue (deferred inflows) in the funds | 400,000 |
+| Net position of the internal service fund, which mainly serves governmental departments | 600,000 |
+
+What amount should Grizzly County report as net position of governmental activities?
+
+- \$10,400,000
+  > This subtracts the unavailable revenue instead of adding it. The funds offset the receivable with a deferred inflow, but the full accrual basis recognizes the taxes as revenue, which raises net position by \$400,000.
+- \$10,600,000
+  > This leaves out the internal service fund. Its net position is part of governmental activities because it mainly serves governmental departments.
+- \$11,100,000
+  > This subtracts all \$900,000 of compensated absences. The \$100,000 owed to retired employees is already a liability in the general fund, so only the other \$800,000 is a reconciling item.
+- [o] \$11,200,000
+  > Fund balances, plus capital assets, unavailable revenue, and the internal service fund's net position, less the bonds, the \$800,000 of compensated absences not reported in the funds, and the net pension liability.
+
+The reconciliation starts with fund balances and adds or subtracts what the funds leave out under the current financial resources focus. Capital assets are added and long-term liabilities subtracted, but only the part of the compensated absences that is not already a fund liability, \$800,000. The unavailable revenue is added because the full accrual basis recognizes it, and the internal service fund's net position is added because the fund is part of governmental activities. \$6,000,000 + \$30,000,000 - \$18,000,000 - \$800,000 - \$7,000,000 + \$400,000 + \$600,000 = \$11,200,000.
+
+</MultipleChoice>
 
 ### Net Change in Fund Balances to Change in Net Position {/* #net-change-in-fund-balances-to-change-in-net-position */}
 

@@ -51,6 +51,23 @@ Under AU-C 240 (AICPA) and AS 2401 (PCAOB), the auditor presumes that there are 
 
 The response typically combines several procedures: confirming contract terms (including the absence of side agreements) with customers, testing cutoff, examining credit memos and returns recorded after year-end, and analytical procedures such as revenue by month, gross margin, and days sales outstanding. A spike in revenue in the last week of the year, followed by heavy returns in January, is the pattern to look for.
 
+<MultipleChoice>
+
+Under AU-C 240, the auditor presumes that there are risks of material misstatement due to fraud in revenue recognition. For which of the following entities could the auditor most likely conclude that the presumption is overcome?
+
+- A software company that sells multiyear licenses with bundled support
+  > Bundled licenses and support require judgments about separate obligations and timing, which create room to shift revenue between periods. The presumption stands.
+- A manufacturer that sells to distributors with broad rights of return
+  > Rights of return, including those granted in side agreements, are a common way to inflate revenue. The presumption stands.
+- [o] A company whose only revenue is rent from a single leased building
+  > A single, simple type of revenue, such as rent from one property, leaves little room for manipulation. The auditor may conclude that the presumption is overcome and must document the reasons.
+- A retailer whose sales rose sharply in the last week of the year
+  > A revenue spike at year-end is a warning sign of exactly the fraud the presumption addresses, so it calls for more work, not less.
+
+Under AU-C 240 and AS 2401, the auditor presumes risks of fraud in revenue recognition and identifies which types of revenue, transactions, or assertions give rise to them. The presumption can be overcome only in limited cases, such as an entity with a single, simple type of revenue like rent from one property, and the auditor must document the reasons. Complex arrangements, rights of return, and year-end spikes are reasons to keep the presumption and design responses such as cutoff tests and confirmation of contract terms.
+
+</MultipleChoice>
+
 ---
 
 ## Testing in Both Directions {/* #testing-in-both-directions */}
@@ -91,6 +108,32 @@ Cutoff testing checks that sales near year-end are recorded in the right period.
 
 If Cub Entertainment shipped goods FOB shipping point on January 2 but recorded the sale on December 30, revenue and receivables are overstated at year-end.
 
+<MultipleChoice>
+
+Panda Industries' fiscal year ends December 31, Year 1, and control of its goods passes to customers according to the shipping terms. In testing sales cutoff, the auditor examines four sales that Panda recorded in December:
+
+| Sale | Amount | Terms | Date shipped | Date delivered |
+|---|---:|---|---|---|
+| 1 | \$40,000 | FOB shipping point | Dec. 28 | Jan. 2 |
+| 2 | 25,000 | FOB destination | Dec. 30 | Jan. 4 |
+| 3 | 30,000 | FOB shipping point | Jan. 2 | Jan. 5 |
+| 4 | 10,000 | FOB destination | Dec. 31 | Dec. 31 |
+
+By what amount is Panda's Year 1 revenue overstated?
+
+- \$30,000
+  > This catches only Sale 3, shipped in January. Sale 2 was shipped FOB destination, so control did not pass until delivery on January 4.
+- [o] \$55,000
+  > Sale 2 (\$25,000) passed control on delivery in January, and Sale 3 (\$30,000) was not shipped until January. Both belong in Year 2.
+- \$65,000
+  > This treats every FOB destination sale as Year 2 revenue. Sale 4 was delivered on December 31, so control passed in Year 1.
+- \$95,000
+  > This uses the delivery date for every sale. Under FOB shipping point, control passed when Sale 1 was shipped on December 28, so it is Year 1 revenue.
+
+Control of shipped goods passes at shipment under FOB shipping point and at delivery under FOB destination. Sales 1 and 4 passed control by December 31 and are properly recorded in Year 1. Sale 2 was still in transit to the customer at year-end, and Sale 3 had not shipped, so \$25,000 + \$30,000 = \$55,000 of revenue, and the related receivables, belong to Year 2. The auditor would also review January credit memos and returns for signs of other December sales that should not have been recorded.
+
+</MultipleChoice>
+
 ---
 
 ## Confirming Receivables {/* #confirming-receivables */}
@@ -110,6 +153,23 @@ The two standard setters both expect receivables to be confirmed, but they frame
 An auditor who does not confirm must document how the presumption was overcome.
 
 **Issuers (PCAOB).** AS 2310 requires the auditor to confirm receivables or to obtain the evidence by **directly accessing** information held by a knowledgeable external source. If neither is feasible, the auditor performs other substantive procedures, including tests of details that obtain external evidence indirectly, such as examining subsequent cash receipts. When a significant risk involves receivables and the auditor neither confirmed nor used direct access, the auditor must tell the audit committee.
+
+<MultipleChoice>
+
+Bear Co., a nonissuer, reports material accounts receivable, and the auditor has assessed the risk of material misstatement for receivables as moderate. Under AU-C 330, which of the following would allow the auditor to overcome the presumption that it will confirm Bear's receivables?
+
+- Confirming would take longer and cost more than vouching invoices
+  > Cost and inconvenience are not among the conditions. The presumption is overcome only when the balance is immaterial, confirmation would be ineffective, or the assessed risk is low and other procedures address it.
+- Bear's management has represented that all receivables are valid
+  > A written representation supports other evidence but never replaces procedures the auditor can perform. It does not overcome the presumption.
+- Confirmations of the same customers last year found no exceptions
+  > Last year's clean results may inform the risk assessment, but the assessed risk this year is moderate, not low, so that condition is not met.
+- [o] Bear's customers are agencies known not to answer confirmations
+  > When the customers are known not to respond, confirmation would be ineffective, which is one of the three conditions. The auditor performs other substantive procedures and documents how the presumption was overcome.
+
+AU-C 330 presumes that the auditor will confirm accounts receivable. The auditor may skip confirmation only when the balance is immaterial, when confirmation would be ineffective, or when the assessed risk of material misstatement is low and other planned substantive procedures address it. Bear's balance is material and its risk is moderate, so only the ineffectiveness condition can apply, and customers known not to respond meet it. The auditor documents how the presumption was overcome.
+
+</MultipleChoice>
 
 ### Positive, Negative, and Blank Requests {/* #positive-negative-and-blank-requests */}
 
@@ -154,8 +214,42 @@ The allowance is an accounting estimate, so the approaches in [Auditing Accounti
 - Reviewing large past-due accounts with the credit manager and reading the customers' credit files.
 - Comparing last year's allowance to the write-offs that actually followed.
 
+<MultipleChoice>
+
+At December 31, Year 1, Grizzly Industries owes Kodiak Partners \$80,000, and the balance is 120 days past due. Kodiak's management believes the balance is fully collectible and has included no allowance for it. Which procedure would provide the most persuasive evidence that the balance was collectible at year-end?
+
+- [o] Examining Grizzly's payment of the balance after year-end
+  > Cash collected after year-end is direct evidence that the balance was collectible, which is exactly what the allowance estimate turns on.
+- Sending Grizzly a positive confirmation request for the balance
+  > A confirmation is strong evidence that the receivable exists, but weaker evidence of valuation: Grizzly could agree that it owes \$80,000 and still be unable to pay.
+- Vouching the original sales invoice and shipping document
+  > Vouching to source documents supports the occurrence of the sale. It says nothing about whether Grizzly will pay.
+- Recalculating the aging schedule to confirm the balance's age
+  > The aging test shows that the balance sits in the right age category, an input to the allowance. It does not show whether this customer will pay.
+
+The allowance for credit losses is an accounting estimate, and the most direct evidence about whether a specific balance was collectible is cash received after year-end. If Grizzly has not paid by the time the auditor finishes, the auditor reviews the account with the credit manager, reads Grizzly's credit file, and evaluates management's loss rates against Kodiak's collection history. A confirmation and the source documents support existence and occurrence, not collectibility.
+
+</MultipleChoice>
+
 ---
 
 ## Presentation and Disclosure {/* #presentation-and-disclosure */}
 
 The auditor also checks that the notes and the balance sheet tell users what they need to know: receivables that have been **pledged, factored, or sold** (which also bear on the rights assertion), receivables from related parties, concentrations of credit risk, the entity's revenue recognition policies, and the disaggregation of revenue and contract balances required by ASC 606.
+
+<MultipleChoice>
+
+In December, Year 1, Kodiak Partners sold \$400,000 of its receivables to a factor without recourse and pledged its remaining receivables as collateral for a bank line of credit. The auditor learns of both arrangements from the factoring agreement, the loan agreement, and the bank confirmation. Which assertion about Kodiak's receivables do these findings most directly bear on?
+
+- Existence
+  > The customers still owe these balances, so the amounts are real. The issue is whether Kodiak, rather than the factor, holds them and what claims the bank has on the rest.
+- Completeness
+  > Factoring and pledging do not leave any receivable unrecorded. Completeness asks whether all receivables Kodiak holds are in the records.
+- Accuracy, valuation, and allocation
+  > This assertion concerns the amounts and collectibility of the receivables, tested with the aging schedule and collections after year-end, not who owns them.
+- [o] Rights and obligations
+  > Receivables sold without recourse belong to the factor, and pledged receivables are subject to the bank's claim. Both go to whether Kodiak holds the rights to the receivables it reports.
+
+The auditor checks that receivables that have been pledged, factored, or sold are reported and disclosed properly, which also bears on the rights assertion. Receivables sold to the factor without recourse no longer belong to Kodiak and should not be reported as its assets, and the receivables pledged to the bank remain Kodiak's but must be disclosed as collateral. Agreements, minutes, and bank confirmations are the usual sources of this evidence.
+
+</MultipleChoice>

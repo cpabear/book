@@ -20,6 +20,23 @@ The engagement letter defines what the CPA promised to do. A client may sue if t
 
 > **Example:** Polar Co. engages a CPA firm to file its corporate return by the April 15 due date. The firm misses the deadline, and Polar Co. owes \$25,000 of late-filing penalties. Polar Co. can recover the penalties as damages. It generally cannot recover the tax itself, which it owed anyway.
 
+<MultipleChoice>
+
+Grizzly Inc. engaged a CPA firm, for a \$6,000 fee, to prepare its current-year corporate return and file it by the due date. The firm prepared the return on time but did not file it until two months after the due date. The return correctly showed \$80,000 of tax, and because the return was late, the IRS assessed \$12,000 of penalties. Grizzly sues the firm for breach of contract. What amount of damages can Grizzly most likely recover?
+
+- \$6,000
+  > This refunds the fee. Contract damages put Grizzly where it would have been had the firm performed, and Grizzly would have paid the fee either way. The loss the breach caused is the penalties.
+- [o] \$12,000
+  > Grizzly owes the penalties only because the firm missed the deadline, so they are the damages the breach caused.
+- \$80,000
+  > This is the tax itself. Grizzly owed it whether or not the return was filed on time, so the breach did not cause it.
+- \$92,000
+  > This adds the tax to the penalties. Only the penalties resulted from the breach; the \$80,000 of tax was owed anyway.
+
+To recover for breach of contract, Grizzly must prove the contract, the firm's breach, and resulting damages. The engagement required filing by the due date, and the firm missed it. Damages are the loss the breach caused: the \$12,000 of penalties. The \$80,000 of tax was owed whether or not the firm performed, and Grizzly would have paid the \$6,000 fee in any event, so neither is recoverable.
+
+</MultipleChoice>
+
 ### Negligence {/* #negligence */}
 
 Negligence is the most common claim against tax preparers. The client must prove four elements:
@@ -197,6 +214,23 @@ Federal law has no general accountant-client privilege. Section 7525 protects ta
 ### Working Papers {/* #working-papers */}
 
 **Working papers** the CPA prepares during an engagement belong to the **CPA**, not the client. The CPA must still keep them confidential and may not release them to others without the client's consent, except as the law requires. The client's own **records**, such as ledgers, source documents, and returns already filed, must be returned on request even if fees are unpaid.
+
+<MultipleChoice>
+
+Kodiak Corp. ends its engagement with its CPA and asks for its files, although it still owes the CPA \$6,000 of fees. The CPA holds Kodiak's general ledger and the bank statements and invoices Kodiak supplied, as well as the CPA's own working papers for the engagement, including analyses the CPA prepared from those records. What must the CPA do?
+
+- Return the working papers too, because Kodiak paid for the engagement
+  > Working papers the CPA prepares belong to the CPA, not the client, even though the client paid for the engagement.
+- Keep everything until Kodiak pays the \$6,000 of fees it owes
+  > A client's own records must be returned on request even if fees are unpaid. The CPA must pursue the fees some other way.
+- [o] Return Kodiak's records and keep its own working papers
+  > Kodiak's ledger and source documents are its own records, which must be returned even though fees are unpaid. The working papers belong to the CPA.
+- Return the working papers too, because they hold Kodiak's confidential data
+  > Confidentiality and ownership are different duties. The CPA must keep the working papers confidential, but they still belong to the CPA.
+
+Working papers a CPA prepares during an engagement belong to the CPA, who must keep them confidential and may not release them to others without the client's consent, except as the law requires. The client's own records, such as ledgers, bank statements, and invoices, must be returned on request even if fees are unpaid. The CPA returns Kodiak's general ledger, bank statements, and invoices and keeps the working papers; the unpaid \$6,000 is not a reason to hold Kodiak's records.
+
+</MultipleChoice>
 
 ---
 

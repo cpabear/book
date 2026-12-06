@@ -102,6 +102,23 @@ A corporation's net capital loss is carried back to the third preceding year fir
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Panda Industries, a calendar-year C corporation, has a \$100,000 capital loss carryforward from 2021, which it can use through 2026. It had no capital gains from 2018 through 2025. In 2026, its only property transaction is the sale of land it has used in its business for 10 years, at a \$60,000 gain. In 2023, Panda had a \$25,000 net §1231 loss, its only §1231 loss in the last 5 years, which it deducted against ordinary income. Panda has ample ordinary taxable income every year. What amount of the capital loss carryforward can Panda use in 2026?
+
+- \$25,000
+  > This reverses the lookback. The first \$25,000 of the net §1231 gain is recaptured as ordinary income, so it is the other \$35,000 that is capital gain.
+- [o] \$35,000
+  > The 5-year lookback recaptures \$25,000 of the \$60,000 net §1231 gain as ordinary income, and the remaining \$35,000 is long-term capital gain that the carryforward can offset.
+- \$60,000
+  > This treats the whole net §1231 gain as long-term capital gain, ignoring the 5-year lookback for the 2023 net §1231 loss.
+- \$100,000
+  > This lets the carryforward offset ordinary income. A corporation's capital losses offset only capital gains, however much ordinary income it has.
+
+The \$60,000 gain on the land is Panda's net §1231 gain for 2026. It is recaptured as ordinary income to the extent of the \$25,000 of net §1231 losses deducted in the previous 5 years, so \$25,000 is ordinary income and \$35,000 is long-term capital gain. The carryforward offsets the \$35,000, saving 21% × \$35,000 = \$7,350. The other \$65,000 of the carryforward expires unused after 2026, unless Panda also sells appreciated capital assets before the year ends.
+
+</MultipleChoice>
+
 ---
 
 ## State and Local Tax Planning {/* #state-and-local-tax-planning */}
@@ -152,6 +169,23 @@ Under the three-factor formula, State X's share is (40% + 70% + 50%) ÷ 3 = 53.3
 ### Pass-Through Entity Taxes {/* #pass-through-entity-taxes */}
 
 A C corporation deducts its state income taxes in full. Individual owners of pass-through entities are limited by the **SALT cap** on itemized deductions for state and local taxes. Under OBBBA, the cap is \$40,400 for 2026 and rises 1% a year through 2029, but it is reduced by 30% of modified AGI above \$505,000 for 2026 (a threshold that also rises 1% a year), to no less than \$10,000, and it returns to \$10,000 in 2030. Many states let partnerships and S corporations elect a **pass-through entity tax (PTET)**: the entity pays the state tax and deducts it federally, so the owners' share of the tax never runs into the cap. OBBBA did not restrict these elections, so they remain valuable, especially for owners whose income phases them down to the \$10,000 floor.
+
+<MultipleChoice>
+
+Kim, who files as single, owns all of the stock of Polar Inc., an S corporation. Polar's state allows a PTET election, but Polar has not made one. Kim's 2026 modified AGI is \$605,000. During 2026 she paid \$45,000 of state income tax, all of it on her share of Polar's income, and \$5,000 of real property tax on her home, and she itemizes her deductions. What amount of state and local taxes can Kim deduct for 2026?
+
+- [o] \$10,400
+  > Kim's modified AGI is \$100,000 over the \$505,000 threshold, so the \$40,400 cap falls by \$30,000, to \$10,400, which is above the \$10,000 floor.
+- \$20,000
+  > This subtracts the \$30,000 reduction from the \$50,000 of taxes Kim paid. The phase-down reduces the cap, not the taxes paid.
+- \$40,400
+  > This applies the full 2026 cap and ignores the phase-down, which reduces the cap by 30% of modified AGI above \$505,000.
+- \$50,000
+  > This deducts every dollar, as a C corporation could. Without a PTET election, the state tax on Kim's share of S corporation income is her own itemized deduction, subject to the SALT cap.
+
+Kim's state income tax on her pass-through income and her property tax are both itemized deductions under the SALT cap. For 2026 the cap is \$40,400, reduced by 30% × (\$605,000 - \$505,000) = \$30,000, to \$10,400, which is not below the \$10,000 floor. Kim paid \$50,000, so she deducts \$10,400. Had Polar made a PTET election, it would have paid the state tax on its income and deducted it in full, outside the cap.
+
+</MultipleChoice>
 
 ---
 
@@ -286,6 +320,23 @@ Panda Industries, a calendar-year corporation, has had taxable income of more th
   > This is the cumulative amount due by June 15 (50% of \$560,000). The \$100,000 paid with the first installment counts toward it.
 
 Panda is a large corporation, because its taxable income was \$1,000,000 or more in at least one of the 3 preceding years. It may base its first installment on last year's tax, 25% × \$400,000 = \$100,000, but every later installment must be based on the current year. The second installment is 25% × \$560,000 = \$140,000 plus the \$40,000 shortfall from the first, or \$180,000. The third and fourth installments are \$140,000 each, for \$560,000 in all.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Cub Inc., a calendar-year C corporation, has never had taxable income of \$1 million or more. Its tax was \$100,000 for 2024. For 2025, a full 12-month year, it had a net operating loss and owed no tax. Cub expects its 2026 tax to be \$120,000 and plans to pay equal quarterly installments. What is the smallest quarterly installment of 2026 estimated tax that avoids an underpayment penalty?
+
+- \$0
+  > This uses the prior year's zero tax as the required annual payment. The prior-year option is available only if the prior year's tax was positive.
+- \$25,000
+  > This bases the installments on 2024, two years back. The prior-year option looks only at the immediately preceding year.
+- \$27,000
+  > This uses the individual safe harbor of 90% of the current year's tax. A corporation's current-year option is 100% of the current year's tax.
+- [o] \$30,000
+  > Cub owed no tax for 2025, so it cannot use the prior-year option and must pay 25% of its expected 2026 tax of \$120,000 each quarter.
+
+The required annual payment is the lesser of 100% of the current year's tax or 100% of the prior year's tax, but the prior-year option applies only if the prior year was a full 12-month year with a positive tax. Cub's 2025 tax was zero, so the only option is 100% of the 2026 tax, \$120,000, paid in four installments of \$30,000. Cub's 2024 tax plays no part, and whether Cub is a large corporation does not matter here.
 
 </MultipleChoice>
 
@@ -445,6 +496,23 @@ Grizzly Inc. has 100 shares of common stock outstanding, its only class. Sam own
   > This treats the whole payment as a dividend. A distribution is a dividend only to the extent of E&P; the other \$30,000 is a tax-free return of basis.
 
 With attribution, Sam owns 70 of 100 shares (70%) before the redemption and 40 of 70 (57.1%) after it. That is not less than 50%, nor less than 80% of 70% (56%), so the redemption is not substantially disproportionate; it is not a complete termination; and because he still owns a majority, Sam has no meaningful reduction. The \$150,000 is therefore a §301 distribution: a \$120,000 dividend to the extent of E&P, then a \$30,000 tax-free return of basis. The basis of the redeemed shares that the return of capital does not use moves to Sam's remaining shares.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Alex owns 60 of the 100 outstanding shares of Polar Inc.'s only class of stock, and his brother, Jordan, owns the other 40. Alex's basis in his 60 shares is \$120,000. Polar redeems 30 of Alex's shares for \$180,000, and Alex remains a director of Polar. Polar's current and accumulated E&P total \$500,000. What amount of capital gain does Alex recognize on the redemption?
+
+- \$0
+  > This attributes Jordan's shares to Alex, which would make the redemption a dividend. Section 318 does not attribute stock between siblings.
+- \$60,000
+  > This subtracts Alex's basis in all 60 of his shares. Only the \$60,000 basis of the 30 shares redeemed is recovered; the rest stays with the shares he keeps.
+- [o] \$120,000
+  > Alex owns 42.9% afterward, less than 50% and less than 48%, so the redemption is substantially disproportionate, and his gain is \$180,000 - \$60,000.
+- \$180,000
+  > This treats the whole payment as gain. In an exchange, Alex recovers the basis of the shares redeemed before he has any gain.
+
+Siblings are not related under §318, so Alex owns only his own shares: 60 of 100 (60%) before the redemption and 30 of 70 (42.9%) after it. That is less than 50% of the vote and less than 80% of his former 60% (48%), so the redemption is substantially disproportionate under §302(b)(2), and Alex gets exchange treatment despite Polar's large E&P. His basis in the 30 shares redeemed is \$120,000 × 30/60 = \$60,000, so his capital gain is \$180,000 - \$60,000 = \$120,000. Staying on as a director matters only for waiving family attribution in a complete termination.
 
 </MultipleChoice>
 

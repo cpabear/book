@@ -26,6 +26,23 @@ Each rate applies only to the income that falls within its bracket. The **margin
 >
 > The marginal rate is 12%, and the average rate is \$5,152 ÷ \$45,000 = 11.4%.
 
+<MultipleChoice>
+
+In 2026, Nate, who files single, has AGI of \$96,100 and takes the \$16,100 standard deduction, so his taxable income is \$80,000, all of it ordinary income. For 2026, a single filer's 10% bracket runs to \$12,400 of taxable income, the 12% bracket to \$50,400, and the 22% bracket to \$105,700. What is Nate's regular income tax for 2026?
+
+- [o] \$12,312
+  > Each rate applies only to the income within its bracket: \$1,240 + \$4,560 + \$6,512.
+- \$12,560
+  > This taxes the first \$12,400 at 12% instead of 10%. The 12% rate applies only to taxable income from \$12,400 to \$50,400.
+- \$15,854
+  > This computes the tax on AGI of \$96,100 instead of on taxable income. The rate schedule applies to taxable income, after the standard deduction.
+- \$17,600
+  > This applies the 22% marginal rate to all \$80,000. The marginal rate applies only to the income in the top bracket reached.
+
+The tax is built up bracket by bracket: 10% × \$12,400 = \$1,240; 12% × (\$50,400 - \$12,400) = \$4,560; and 22% × (\$80,000 - \$50,400) = \$6,512, for a total of \$12,312. Nate's marginal rate is 22%, the rate on his next dollar of income, but his average rate is only \$12,312 ÷ \$80,000 = 15.4%.
+
+</MultipleChoice>
+
 ### Net Capital Gain and Qualified Dividends {/* #net-capital-gain-and-qualified-dividends */}
 
 **Net capital gain** (net long-term capital gain minus any net short-term capital loss) and **qualified dividends** are taxed at lower rates. They are stacked on top of ordinary income, so ordinary income fills the lower brackets first.
@@ -170,6 +187,23 @@ The children ages 4 and 10 are qualifying children for the child tax credit (\$2
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+In 2026, Mia files as head of household. Her two children, ages 5 and 8, are her qualifying children for the child tax credit and have SSNs valid for employment. Her only income is \$12,500 of wages, and her tax before credits is \$0. For 2026, the child tax credit is \$2,200 per qualifying child, and the refundable portion is up to \$1,700 per child, limited to 15% of earned income above \$2,500. What amount of the child tax credit is refundable to Mia for 2026?
+
+- [o] \$1,500
+  > The refundable portion is limited to 15% × (\$12,500 - \$2,500) = \$1,500, which is less than the \$3,400 per-child maximum for two children.
+- \$1,875
+  > This applies the 15% to all of Mia's earned income. Only earned income above \$2,500 counts.
+- \$3,400
+  > This allows the \$1,700 per-child maximum for both children without the earned income limit, which caps the refundable portion at \$1,500.
+- \$4,400
+  > This treats the whole credit as refundable. Only the refundable portion, up to \$1,700 per child, can be paid out to a taxpayer who owes no tax.
+
+Mia's tentative credit is 2 × \$2,200 = \$4,400, but she owes no tax, so the nonrefundable part has nothing to offset. The refundable portion is the lesser of the per-child maximum, 2 × \$1,700 = \$3,400, or 15% of earned income above \$2,500: 15% × \$10,000 = \$1,500. She receives \$1,500, and the rest of the credit is lost.
+
+</MultipleChoice>
+
 ### Child and Dependent Care Credit {/* #child-and-dependent-care-credit */}
 
 This nonrefundable credit covers care for a child under 13, or a disabled spouse or dependent, so that the taxpayer (and spouse) can work or look for work. Eligible expenses are capped at **\$3,000** for one qualifying individual or **\$6,000** for two or more, cannot exceed the earned income of the lower-earning spouse, and are reduced by any excluded employer-provided dependent care assistance.
@@ -247,6 +281,23 @@ Rhea fails the AOTC twice over: she has already completed four years of postseco
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+In 2026, Leo and Kim file jointly with modified AGI of \$164,000. Their two children, ages 18 and 20, are their dependents and attend college full time in degree programs, and both are eligible students for the American opportunity credit (AOTC). Each child's tuition is \$4,000, and each also pays \$9,000 for room and board. For 2026, both education credits phase out between MAGI of \$160,000 and \$180,000 on a joint return. What is the largest total education credit the couple may claim for 2026?
+
+- \$1,000
+  > This is the reduction from the phase-out (20% of \$5,000), not the credit that remains.
+- \$1,280
+  > This computes the lifetime learning credit: 20% of the \$8,000 of tuition, reduced by the phase-out. For eligible students the AOTC is larger, and only one credit may be claimed for each student.
+- \$2,000
+  > This treats the AOTC as a credit per return, like the lifetime learning credit. The AOTC is up to \$2,500 for each eligible student.
+- [o] \$4,000
+  > Each child's \$4,000 of tuition gives a \$2,500 AOTC, or \$5,000 in all, and MAGI \$4,000 into the \$20,000 phase-out range cuts it by 20%.
+
+The AOTC is 100% of the first \$2,000 of qualified expenses plus 25% of the next \$2,000, or \$2,500 for each child; room and board are not qualified expenses. For two children the credit is \$5,000. MAGI of \$164,000 is \$4,000 into the \$20,000 phase-out range, so the credit is reduced by 20% to \$4,000, of which 40% (\$1,600) is refundable. The lifetime learning credit would give only \$1,280.
+
+</MultipleChoice>
+
 ### Adoption Credit {/* #adoption-credit */}
 
 The adoption credit covers qualified adoption expenses up to an indexed maximum per child (\$17,670 for 2026, \$18,250 for 2027), and it phases out over an indexed MAGI range. For a child with special needs, the full credit is allowed whatever the actual expenses. Starting in 2025, up to \$5,000 of the credit is **refundable** (indexed after 2025; \$5,120 for 2026 and \$5,280 for 2027). The rest is nonrefundable and carries forward up to 5 years. The refundable part comes first: it is paid out whether or not the taxpayer owes tax, and only the nonrefundable part is applied against the tax and carried forward.
@@ -271,6 +322,23 @@ Because the child has special needs, the couple's credit is the full \$17,670 re
 ### Energy Credits That Have Ended {/* #energy-credits-that-have-ended */}
 
 OBBBA ended the main individual energy credits early. The energy efficient home improvement credit (§25C) is not available for property placed in service after December 31, 2025, and the residential clean energy credit (§25D, for solar panels and similar systems) is not available for expenditures made after that date. An expenditure is "made" when installation is complete, so a 2025 payment for a system installed in 2026 gets no credit. The new and previously owned clean vehicle credits (§§30D and 25E) are not available for vehicles acquired after September 30, 2025, and the credit for alternative fuel vehicle refueling property (§30C), which covered home electric vehicle chargers, is not available for property placed in service after June 30, 2026.
+
+<MultipleChoice>
+
+Assume each of the following items would otherwise meet every requirement of the individual energy credit that covers it. Which of them produces a credit on its owner's 2026 return?
+
+- A heat pump placed in service in the owner's home in March 2026
+  > The energy efficient home improvement credit (§25C) is not available for property placed in service after December 31, 2025.
+- Solar panels paid for in December 2025 and installed in February 2026
+  > An expenditure for the residential clean energy credit (§25D) is made when installation is complete, here in 2026, after the credit ended. Paying in 2025 does not help.
+- A new electric car bought and placed in service in January 2026
+  > The new clean vehicle credit (§30D) is not available for vehicles acquired after September 30, 2025.
+- [o] A home electric vehicle charger placed in service in April 2026
+  > The credit for alternative fuel vehicle refueling property (§30C) covers property placed in service through June 30, 2026, so an April 2026 charger still qualifies.
+
+OBBBA ended the individual energy credits on different dates. The §25C credit stopped for property placed in service after 2025, the §25D credit for expenditures made after 2025 (and an expenditure is made when installation is complete), and the clean vehicle credits for vehicles acquired after September 30, 2025. The §30C credit for refueling property, which covers a home charger, lasted longest: it applies to property placed in service through June 30, 2026.
+
+</MultipleChoice>
 
 ### A Credit That Starts in 2027 {/* #a-credit-that-starts-in-2027 */}
 

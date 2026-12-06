@@ -74,6 +74,23 @@ Because management may not volunteer its related parties, the auditor stays aler
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Inc., an issuer, pays its chief executive officer a salary, an annual bonus based on reported earnings, and perquisites that include personal use of the company aircraft. Polar's proxy statement describes these arrangements. Under PCAOB standards, what must Polar's auditor do with respect to them?
+
+- Determine whether the CEO's total pay is reasonable compared with peer companies
+  > The PCAOB requires the auditor to understand these arrangements, not to judge whether the compensation is reasonable or appropriate.
+- [o] Obtain an understanding of Polar's financial relationships with the CEO
+  > Under AS 2410, the auditor obtains an understanding of the company's financial relationships and transactions with its executive officers, such as employment and bonus arrangements and special perquisites, by reading employment contracts and the proxy statement, for example.
+- Recalculate the personal income tax due on the CEO's perquisites
+  > The CEO's personal tax is not part of the audit of Polar's financial statements. The auditor's concern is the arrangements' effect on the risks of material misstatement.
+- Confirm the bonus amount in writing directly with the CEO
+  > The CEO has a personal interest in the bonus, so a reply from the CEO is not independent evidence. The auditor reads the contracts and the proxy statement instead.
+
+For issuers, PCAOB standards require the auditor to obtain an understanding of the company's financial relationships and transactions with its executive officers, including employment and bonus arrangements, loans, and special perquisites. The point is to identify risks of material misstatement: a bonus based on reported earnings, for example, gives the CEO an incentive to manage earnings. The procedures are not an evaluation of whether the pay is reasonable.
+
+</MultipleChoice>
+
 ---
 
 ## Responding to Related Party Transactions {/* #responding-to-related-party-transactions */}
@@ -110,6 +127,23 @@ Related party transactions often are not negotiated at arm's length, so ASC 850 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+During the audit of Kodiak Corp., a nonissuer, a bank confirmation reports that Kodiak guarantees a loan the bank made to a company owned by Kodiak's president. Management did not identify that company as a related party, and Kodiak's records show purchases from it during the year. What should the auditor do?
+
+- Add the company to the related party list and continue as planned
+  > An undisclosed related party is a serious finding. Adding it to the list skips the follow-up the auditor needs: finding all the transactions, learning why controls missed the party, and reconsidering whether there are others.
+- Withdraw from the engagement because management omitted the company
+  > Withdrawal is premature. The auditor first investigates; if the nondisclosure proves intentional, the auditor then evaluates the implications for fraud and for management's other representations.
+- Qualify the opinion because a related party was not disclosed to the auditor
+  > Nothing yet prevents the auditor from obtaining evidence about the transactions. A modified opinion would follow only from a misstatement or an evidence problem the auditor cannot resolve.
+- [o] Ask management to identify all transactions with the company
+  > When the auditor finds a related party management did not disclose, it asks management to identify every transaction with that party and performs substantive procedures on them.
+
+A related party that management never disclosed calls for prompt follow-up. The auditor shares the information with the engagement team, asks management to identify every transaction with the party, asks why the entity's controls failed to identify it, performs substantive procedures on the transactions, including the guarantee and the purchases, and reconsiders whether other undisclosed related parties may exist. If the nondisclosure appears intentional, the auditor evaluates the implications for fraud and for the reliability of management's other representations.
+
+</MultipleChoice>
+
 ---
 
 ## Representations and Communications {/* #representations-and-communications */}
@@ -117,3 +151,20 @@ Related party transactions often are not negotiated at arm's length, so ASC 850 
 Management's written representations include a statement that management has disclosed to the auditor the identity of all related parties and all related party relationships and transactions of which it is aware, and that those relationships and transactions have been appropriately accounted for and disclosed.
 
 The auditor communicates significant matters about related parties to those charged with governance. For issuers, PCAOB standards require the auditor to communicate its evaluation of the company's identification of, accounting for, and disclosure of related party relationships and transactions, along with other significant matters such as related parties that management did not disclose and significant unusual transactions.
+
+<MultipleChoice>
+
+Bear Co.'s management identified two related parties, and the auditor has tested Bear's transactions with both. Which of the following should management's written representations include about related parties?
+
+- [o] That management disclosed all related parties it is aware of
+  > Management represents that it has disclosed to the auditor the identity of all related parties and all related party relationships and transactions of which it is aware, and that they are appropriately accounted for and disclosed.
+- That all related party transactions were on arm's-length terms
+  > Related party transactions often are not at arm's length, and a claim that they were needs evidence, not just management's word. It is not a standard representation.
+- That the auditor's procedures found every related party of Bear
+  > Representations are management's statements about its own knowledge and the financial statements. Management cannot vouch for the results of the auditor's work.
+- That each related party is able to pay the balance it owes Bear
+  > A related party's ability to pay is evaluated with evidence, such as the party's financial statements, not with a representation from Bear's management.
+
+Because the risk with related parties is that management leaves something out, the written representations include management's statement that it has disclosed the identity of all related parties and all related party relationships and transactions of which it is aware, and that they have been appropriately accounted for and disclosed. The auditor also communicates significant related party matters to those charged with governance; for issuers, that includes its evaluation of the company's identification of, accounting for, and disclosure of related party relationships and transactions.
+
+</MultipleChoice>

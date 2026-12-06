@@ -31,6 +31,23 @@ The two kinds of differences are treated very differently, so the first job in a
 | Fines and penalties | Book expense; never deductible |
 | Life insurance proceeds (company is the beneficiary) | Included in book income; never taxable |
 
+<MultipleChoice>
+
+Kodiak Corp. reported pretax financial income of \$600,000 for Year 1. That amount includes \$50,000 of proceeds from a life insurance policy on an officer who died during the year, and it is after deducting \$8,000 of premiums on life insurance policies on Kodiak's other officers. Kodiak is the beneficiary of all the policies. It has no temporary differences, the enacted tax rate is 21%, and Kodiak made \$100,000 of estimated tax payments during Year 1. What amount should Kodiak report as income tax expense for Year 1?
+
+- \$17,180
+  > This is the tax still owed after the \$100,000 of estimated payments. Income tax expense is the full tax on the year's taxable income, however much of it has been paid.
+- \$115,500
+  > This removes the nontaxable insurance proceeds but leaves the premiums deducted. Premiums on a policy that names the company as beneficiary are never deductible, so they are added back.
+- [o] \$117,180
+  > Taxable income is \$558,000 (\$600,000 - \$50,000 + \$8,000), and with no temporary differences, all of the expense is current: \$558,000 × 21%.
+- \$126,000
+  > This applies the rate to pretax financial income, as if the two items were temporary differences. Permanent differences never reverse, so no deferred tax offsets them.
+
+Both items are permanent differences. The \$50,000 of life insurance proceeds is book income that is never taxed, and the \$8,000 of premiums is a book expense that is never deductible. Taxable income is \$600,000 - \$50,000 + \$8,000 = \$558,000, and income tax expense is \$558,000 × 21% = \$117,180. Because permanent differences create no deferred taxes, they change the effective tax rate: \$117,180 ÷ \$600,000 is about 19.5%, not 21%. The estimated payments reduce the amount payable to \$17,180 but do not change the expense.
+
+</MultipleChoice>
+
 ### Temporary Differences {/* #temporary-differences */}
 
 **Temporary differences** arise when the book basis of an asset or liability differs from its tax basis. They reverse in future periods, and they create **deferred tax assets (DTAs)** or **deferred tax liabilities (DTLs)**. To classify one, ask what it will do when it reverses. If it will **increase** future taxable income (a future taxable amount), it creates a **DTL**. If it will **decrease** future taxable income (a future deductible amount), it creates a **DTA**.
@@ -128,6 +145,23 @@ Dr. Income tax expense[x]       2,730
     Cr. Deferred tax liability[l]       2,730
 ```
 
+<MultipleChoice>
+
+On January 1, Year 1, Grizzly Inc. bought equipment for \$400,000. For its books, it uses the straight-line method over 8 years with no salvage value. Tax depreciation is \$120,000 in Year 1 and \$40,000 in Year 2. The enacted tax rate is 21% for all years, and the equipment's fair value at December 31, Year 2, is \$320,000. What amount should Grizzly report as its deferred tax liability at December 31, Year 2?
+
+- \$2,100
+  > This is the decrease in the liability during Year 2, when book depreciation exceeded tax depreciation by \$10,000. The balance at year-end rests on the whole cumulative difference.
+- [o] \$12,600
+  > The equipment's book basis is \$300,000 and its tax basis \$240,000, a \$60,000 taxable temporary difference, and \$60,000 × 21% = \$12,600.
+- \$14,700
+  > This measures the liability on Year 1's \$70,000 difference alone. In Year 2, tax depreciation was \$10,000 less than book depreciation, so part of that difference reversed.
+- \$16,800
+  > This adds Year 2's \$10,000 to Year 1's difference, as if tax depreciation had again been larger. It was smaller, which reduces the cumulative difference.
+
+Book depreciation is \$400,000 ÷ 8 = \$50,000 a year, so the book basis at December 31, Year 2, is \$400,000 - \$100,000 = \$300,000. The tax basis is \$400,000 - \$120,000 - \$40,000 = \$240,000. The book basis exceeds the tax basis by \$60,000, which will produce taxable amounts as it reverses, so the deferred tax liability is \$60,000 × 21% = \$12,600. It was \$70,000 × 21% = \$14,700 at the end of Year 1, so Grizzly records a \$2,100 deferred tax benefit in Year 2. Fair value plays no part in either basis.
+
+</MultipleChoice>
+
 ### Deferred Tax Asset {/* #deferred-tax-asset */}
 
 Grizzly Inc. records credit loss expense of \$30,000, building its allowance for credit losses to \$30,000. For tax purposes, bad debts are deductible only when specific accounts are written off, and none were written off this year. The \$30,000 will be deductible in the future:
@@ -142,6 +176,23 @@ Dr. Deferred tax asset[a]       6,300
 ```
 
 An accrued warranty liability works the same way: the expense is recorded for books now and deducted for tax when the repairs are paid.
+
+<MultipleChoice>
+
+Grizzly Inc.'s allowance for credit losses was \$30,000 at January 1, Year 2. During Year 2, Grizzly recorded credit loss expense of \$90,000 and wrote off \$50,000 of specific accounts. For tax purposes, bad debts are deductible only when written off. Gross accounts receivable were \$1,200,000 at December 31, Year 2, and the enacted tax rate is 21%. What amount should Grizzly report as the deferred tax asset related to the allowance at December 31, Year 2?
+
+- \$8,400
+  > This is the Year 2 increase in the deferred tax asset (\$40,000 × 21%), which is the deferred tax benefit for the year. The year-end balance also includes the \$6,300 carried in from Year 1.
+- \$10,500
+  > This is the tax effect of the \$50,000 of write-offs. Those accounts have now been deducted, so they no longer create a future deduction.
+- [o] \$14,700
+  > The allowance ends Year 2 at \$70,000 (\$30,000 + \$90,000 - \$50,000), all of it deductible when the accounts are written off, and \$70,000 × 21% = \$14,700.
+- \$18,900
+  > This applies the rate to the year's credit loss expense. The deferred tax asset rests on the year-end allowance, which is net of the accounts written off.
+
+The future deduction is the balance in the allowance: amounts expensed in the books but not yet written off. The allowance ends Year 2 at \$30,000 + \$90,000 - \$50,000 = \$70,000, so the deferred tax asset is \$70,000 × 21% = \$14,700. It began the year at \$30,000 × 21% = \$6,300, so Grizzly records an \$8,400 deferred tax benefit for Year 2. The gross receivables do not enter the calculation.
+
+</MultipleChoice>
 
 ---
 
@@ -191,6 +242,39 @@ Dr. Deferred tax asset[a]       3,150
     Cr. Income tax payable[l]          95,550
     Cr. Deferred tax liability[l]       8,400
 ```
+
+<MultipleChoice>
+
+Polar Co. reported pretax financial income of \$900,000 in its first year of operations, Year 1. It declared dividends of \$100,000 during the year. The enacted tax rate is 21% for all years, and the following differences arose:
+
+| Item | Amount |
+|---|---:|
+| Interest on municipal bonds | \$30,000 |
+| Tax depreciation in excess of book depreciation | 70,000 |
+| Rent collected in advance, taxable when received and not yet earned | 25,000 |
+
+What amount should Polar report as total income tax expense for Year 1?
+
+- \$163,800
+  > This reverses the signs of the deferred taxes, treating the new deferred tax liability as a benefit and the new deferred tax asset as an expense.
+- \$168,000
+  > This records the \$5,250 deferred tax benefit for the unearned rent but leaves out the \$14,700 deferred tax expense for the excess depreciation.
+- \$173,250
+  > This is current tax expense alone. Total tax expense also includes the deferred taxes on the two temporary differences.
+- [o] \$182,700
+  > Current tax of \$173,250 plus deferred tax expense of \$14,700 on the depreciation, less a \$5,250 deferred tax benefit on the rent collected in advance.
+
+Taxable income is \$900,000 - \$30,000 - \$70,000 + \$25,000 = \$825,000, so current tax is \$825,000 × 21% = \$173,250. The excess tax depreciation will be taxed later, a \$14,700 deferred tax liability (\$70,000 × 21%). The rent was taxed before it was earned, so it will be book income that is not taxed again, a \$5,250 deferred tax asset (\$25,000 × 21%). Total expense is \$173,250 + \$14,700 - \$5,250 = \$182,700. Check: only the permanent difference changes total expense, and (\$900,000 - \$30,000) × 21% = \$182,700. Dividends do not affect income tax expense.
+
+```journal
+Dec 31, Year 1
+Dr. Income tax expense[x] 182,700
+Dr. Deferred tax asset[a] 5,250
+    Cr. Income taxes payable[l] 173,250
+    Cr. Deferred tax liability[l] 14,700
+```
+
+</MultipleChoice>
 
 ---
 

@@ -17,6 +17,23 @@ The auditor first performs **risk assessment procedures** to understand the enti
 
 Evidence accumulates throughout the engagement, from planning through the subsequent events review and the representation letter. The auditor also considers evidence from earlier audits and from the firm's acceptance and continuance procedures.
 
+<MultipleChoice>
+
+Planning the Year 2 audit of Bear Co., the auditor performs risk assessment procedures on payroll, a material expense: inquiries of the payroll manager, observation of the payroll process, and analytical procedures comparing payroll with headcount. None shows anything unusual, and the auditor assesses the risk of material misstatement for payroll as low. The audit senior proposes no other procedures on payroll, because the risk assessment procedures already produced evidence. Which of the following best evaluates the senior's proposal?
+
+- Appropriate, since risk assessment procedures produce audit evidence
+  > Risk assessment procedures do produce evidence, but they are not enough on their own to support the opinion.
+- [o] Inappropriate, since further audit procedures are still needed
+  > Risk assessment procedures identify where misstatements could occur. The auditor then performs further audit procedures, tests of controls and substantive procedures, in response to the assessed risks.
+- Appropriate, if management confirms payroll in its representation letter
+  > Written representations complement other evidence but do not replace the further audit procedures the auditor must perform.
+- Appropriate once payroll controls are tested and found effective
+  > Effective controls support the low assessment and reduce substantive testing, but payroll is material, so substantive procedures are still required.
+
+Risk assessment procedures help the auditor understand the entity and identify where material misstatements could occur. They produce audit evidence, but not enough on their own to support the opinion. The auditor then performs further audit procedures designed in response to the assessed risks: tests of controls and substantive procedures. A low assessed risk reduces the extent of those procedures but does not remove them, and a material expense such as payroll still needs substantive procedures whatever the assessed risk.
+
+</MultipleChoice>
+
 ---
 
 ## Sources of Audit Evidence {/* #sources-of-audit-evidence */}
@@ -33,6 +50,23 @@ The 2027 blueprint asks candidates to determine the sources of information to be
 
 Information produced by the entity deserves special attention because so much evidence starts there. Before using an entity-prepared report, the auditor obtains evidence about its **accuracy and completeness** (for example, by testing the report's logic or agreeing its totals to the general ledger) and evaluates whether it is **precise and detailed enough** for the procedure. AS 1105 contains the same requirement for issuer audits and, for fiscal years beginning on or after December 15, 2025, adds procedures for external information that the company receives and keeps in its own systems. The [Reliability of Data and Information](./reliability-of-data-and-information.md) chapter covers these procedures in depth.
 
+<MultipleChoice>
+
+Grizzly Inc.'s ERP system produces an aged receivables listing that the auditor plans to use for two procedures: selecting customer balances to confirm and evaluating the allowance for credit losses. Grizzly's controller prepared the report request, and the listing's total is \$4,800,000. Before using the listing, what must the auditor do?
+
+- [o] Test whether the listing is accurate and complete
+  > Before using information produced by the entity, the auditor obtains evidence about its accuracy and completeness, for example by testing the report's logic or agreeing its total to the general ledger.
+- Accept it, since the ERP system rather than a person produced it
+  > Information is not reliable just because software produced it. A report can omit records or misstate amounts if its logic or the underlying data are wrong.
+- Have the controller sign it as complete and accurate
+  > A signature adds management's word, not evidence. The auditor still has to test the listing.
+- Send confirmation requests to every customer on it
+  > Confirmations give evidence about the balances listed, not about whether the listing leaves customers out, and confirming every balance is not required.
+
+Information produced by the entity is one of the most common sources of evidence. Before using an entity-prepared report, the auditor obtains evidence about its accuracy and completeness, for example by testing the report's logic or agreeing its total to the general ledger, and evaluates whether it is precise and detailed enough for the procedure, here whether the aging categories are fine enough to support the allowance. Only then can the auditor rely on the listing to select confirmations or to evaluate the allowance.
+
+</MultipleChoice>
+
 ### Information Generated Using Technology and AI {/* #information-generated-using-technology-and-ai */}
 
 Information is not reliable just because software produced it. Whether a schedule came from the entity's AI tool or from the audit team's own tool, the auditor asks the same questions:
@@ -45,6 +79,23 @@ Information is not reliable just because software produced it. Whether a schedul
 These questions apply the four reliability attributes discussed below (**completeness**, **accuracy**, **authenticity**, and **susceptibility to management bias**) to the tool and its output. The [Reliability of Data and Information](./reliability-of-data-and-information.md#information-generated-using-technology-and-ai) chapter works through an AI-generated schedule attribute by attribute.
 
 When the audit team uses its own technology, the auditor remains fully responsible for the evidence, so the team must understand the tool, supervise its use, and review its output like any other work. The 2027 blueprint added information "generated using various technologies including artificial intelligence" to the sources of evidence listed in this task; the 2026 version did not mention it.
+
+<MultipleChoice>
+
+The audit team for Polar Inc. uses its firm's AI tool to read all 2,000 of Polar's sales contracts and flag those that give customers a right of return. The tool, built by the firm's technology group, flags 85 contracts. Which of the following describes the audit team's responsibility for the tool's output?
+
+- None for the tool's errors, since the firm's technology group built it
+  > The auditor remains fully responsible for evidence the team's own technology produces, whoever built the tool.
+- Reviewing only the 85 contracts the tool flagged as having return rights
+  > An AI tool can produce plausible but wrong results, such as missing a return right worded in an unusual way, so the unflagged contracts cannot simply be treated as cleared.
+- [o] Understanding the tool, supervising its use, and reviewing its output
+  > When the audit team uses its own technology, the auditor remains fully responsible for the evidence and must understand the tool, supervise its use, and review its output like any other work.
+- Disclosing the AI tool's use in the auditor's report
+  > The auditor's report does not describe the tools used. What matters is that the evidence the tool produces is reliable.
+
+Information is not reliable just because software produced it, and that includes the audit team's own tools. The auditor remains fully responsible for the evidence, so the team must understand the tool, supervise its use, and review its output like any other work. That means asking what data went in, what the tool does with the data, who can change the tool or its settings, and whether it could produce plausible but wrong results. Checking a selection of the unflagged contracts as well as the flagged ones addresses that last risk.
+
+</MultipleChoice>
 
 ---
 
@@ -108,11 +159,45 @@ Evidence is generally more reliable when it comes from an independent source out
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+While auditing Polar Inc.'s lease liabilities, the auditor notices that one page of the lease agreement Polar provided for its main warehouse is in a different font from the rest, and the monthly payment on that page is lower than the amount in Polar's payment records. Polar's controller says the page was retyped from an earlier draft. What should the auditor do?
+
+- Accept the page, since auditors are not required to authenticate documents
+  > The auditor is not required to authenticate documents, but conditions like these, which suggest a document may not be authentic, require the auditor to investigate further.
+- Rely on management's written representation that the lease is genuine
+  > A representation adds management's word, not independent evidence, and it cannot resolve doubts about a document management provided.
+- [o] Investigate further, such as confirming the terms with the lessor
+  > When conditions suggest a document may not be authentic or its terms were modified without disclosure, the auditor investigates further, and confirming the terms with the lessor gives evidence from an independent source.
+- Withdraw from the engagement, since the document may be forged
+  > Withdrawing is premature. The auditor first investigates to find out whether the document was altered and what that means for the audit.
+
+The auditor is not expected to be an expert in authenticating documents and is not required to authenticate them. But if conditions suggest that a document may not be authentic, or that its terms were modified without disclosure, the auditor must investigate further. A page in a different font that conflicts with the payment records is such a condition. Confirming the lease terms directly with the lessor answers the question with evidence from an independent source that reaches the auditor directly.
+
+</MultipleChoice>
+
 ### Evaluating Evidence With Skepticism {/* #evaluating-evidence-with-skepticism */}
 
 The auditor evaluates evidence **whether it corroborates or contradicts** management's assertions. It is easy to stop looking once evidence supports the expected answer; the standards require the auditor to consider contradictory evidence too. When evidence from one source is inconsistent with evidence from another, or the auditor doubts the reliability of information, the auditor determines what additional or modified procedures are needed to resolve the matter and considers the effect on the rest of the audit.
 
 At the end of each area, the auditor concludes whether **sufficient appropriate evidence** has been obtained to meet the objectives of the planned procedures. If it has not, the auditor obtains more. If more cannot be obtained, the result is a scope limitation, which leads to a qualified opinion or a disclaimer.
+
+<MultipleChoice>
+
+During the audit of Panda Industries, management's year-end count sheets support the recorded quantity of one product line. But the auditor's own test counts at the warehouse and the product line's sales records for January suggest that the recorded quantity is overstated. What should the auditor do?
+
+- Rely on the count sheets, since they support management's assertion
+  > The auditor evaluates evidence whether it corroborates or contradicts management's assertions, and cannot stop at the evidence that supports the expected answer.
+- Accept management's explanation that the test counts were wrong
+  > An explanation from management is inquiry, which alone rarely resolves a conflict between sources. The auditor needs further evidence.
+- Issue a qualified opinion because the evidence is inconsistent
+  > A scope limitation arises only if sufficient appropriate evidence cannot be obtained. Here the auditor can still perform more procedures.
+- [o] Determine what further procedures will resolve the conflict
+  > When evidence from one source is inconsistent with evidence from another, the auditor determines what additional or modified procedures are needed to resolve the matter.
+
+The auditor evaluates evidence whether it corroborates or contradicts management's assertions. When evidence from different sources conflicts, the auditor determines what additional or modified procedures are needed to resolve the matter, such as recounting the product line or examining movements between the count date and year-end, and considers the effect on the rest of the audit. Only if sufficient appropriate evidence cannot be obtained does a scope limitation arise, leading to a qualified opinion or a disclaimer.
+
+</MultipleChoice>
 
 ---
 
@@ -152,6 +237,23 @@ The seven types of audit procedures are inspection, observation, external confir
 Inquiry is used throughout the audit, but inquiry alone rarely provides sufficient appropriate evidence; the auditor corroborates the answers with other procedures. Good inquiry is a skill. The auditor asks open questions, listens for answers that are vague, inconsistent, or rehearsed, and asks follow-up questions to understand the person's perspective and motives. Some of the most useful answers come from people **outside the accounting function**, such as sales staff, warehouse supervisors, or in-house lawyers, because they see the transactions before they become accounting entries.
 
 **Example:** In a casual conversation, a Grizzly Inc. sales manager mentions that two large customers "can send back anything they don't sell." The controller has said all sales are final. The auditor follows up by asking which customers have such terms, how often goods come back, and who approved the arrangement, then inspects the customer contracts and post-year-end returns. The answers bear directly on whether revenue was recognized too early.
+
+<MultipleChoice>
+
+During the audit of Kodiak Corp., the CFO tells the auditor that Kodiak's customers have no right to return goods, so no allowance for returns is needed. Return rights would affect how much revenue Kodiak may recognize. Which of the following would best help the auditor evaluate the CFO's answer?
+
+- Ask the CFO to repeat the statement in the representation letter
+  > A written representation repeats management's answer; it does not corroborate it.
+- [o] Ask sales staff about returns and inspect customer contracts
+  > People outside the accounting function, such as sales staff, see the terms of sales before they become entries, and the contracts show the terms themselves. Both corroborate or contradict the CFO.
+- Ask the controller, who reports to the CFO, the same question
+  > A second answer from the CFO's own staff is still inquiry within the accounting function and adds little independent support.
+- Note the answer, since inquiry of the CFO is sufficient evidence
+  > Inquiry alone rarely provides sufficient appropriate evidence. The auditor corroborates the answer with other procedures.
+
+Inquiry is used throughout the audit, but inquiry alone rarely provides sufficient appropriate evidence, so the auditor corroborates the answers with other procedures. Some of the most useful answers come from people outside the accounting function, such as sales staff, who see the terms of transactions before they become accounting entries. Inspecting the customer contracts shows the terms directly. A representation letter or a second answer from the CFO's own staff repeats management's view without testing it.
+
+</MultipleChoice>
 
 ---
 

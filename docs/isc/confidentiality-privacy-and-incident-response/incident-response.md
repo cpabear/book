@@ -142,6 +142,40 @@ An **incident response plan (IRP)** documents how the organization will detect, 
 | **Documentation and evidence** | What to record during the incident and how to preserve evidence |
 | **Post-incident review** | How lessons learned are captured and the plan is updated |
 
+<MultipleChoice>
+
+Grizzly Inc.'s incident response plan defines what counts as an incident, names the members of the response team, rates incidents by severity, and sets out containment and recovery procedures. A reviewer notes that the plan never says how the team will spot or investigate an incident, such as which SIEM alerts it watches or which logs it analyzes. Which component of the plan is missing?
+
+- Purpose and scope
+  > Purpose and scope defines what counts as an incident and which systems the plan covers. Grizzly's plan already does that.
+- Classification and escalation
+  > This component rates incidents and sets when they are escalated, which Grizzly's severity ratings cover. Rating an incident comes after it has been spotted.
+- [o] Methods
+  > The methods component sets out the tools and techniques for detecting and analyzing incidents, such as SIEM alerts and log analysis.
+- Response steps
+  > Response steps are the containment, eradication, and recovery procedures, which the plan already sets out. They begin once an incident has been found.
+
+The blueprint lists roles, responsibilities, methods, steps, and timelines as typical contents of an incident response plan. Grizzly's plan covers scope, roles, classification, and response steps, but without methods the team has no agreed way to detect an incident or analyze its scope, and detection depends on whoever happens to notice something. The plan should name the tools, such as SIEM correlation rules, and the techniques, such as log analysis, that the team relies on.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp.'s senior management approved its incident response plan a year ago, and every member of the response team has read it. Kodiak has had no significant incident since. Before a real incident occurs, which step would best show whether the team can carry out the plan?
+
+- [o] Run a tabletop exercise that walks the team through a scenario
+  > A tabletop exercise has the team talk through a realistic incident step by step. It shows whether people know their roles, whether contacts and tools work, and where the plan has gaps, without waiting for a real incident.
+- Have senior management approve the plan again at its next meeting
+  > Approval gives the plan management's authority, which it already has. It shows nothing about whether the team can carry the plan out.
+- Wait to update the plan until after the next significant incident
+  > The plan should be updated after every significant incident, but waiting for one makes the first real test of the plan the incident itself.
+- Email the plan to every employee and record who opens it
+  > Sending the plan out builds awareness, but opening or reading it is not the same as being able to perform it under pressure.
+
+An incident response plan should be approved by senior management, tested, and updated after every significant incident. Testing is what shows that the plan works. A tabletop exercise walks the team through a scenario, such as ransomware on the accounting servers, to see who does what, whether escalation and notification steps work, and what the plan leaves out. Its lessons then feed an update to the plan, just as the lessons from a real incident would.
+
+</MultipleChoice>
+
 ### Roles and Responsibilities {/* #roles-and-responsibilities */}
 
 | Role | Responsibilities |
@@ -172,6 +206,23 @@ An incident response plan assigns each role in advance. The incident commander h
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co.'s response team is investigating a leak of its customer price lists. The team already includes the incident commander, security analysts, and legal counsel. Logs now show that a current salesperson copied the lists to a personal cloud storage account, and discipline may follow. Under a typical incident response plan, which role should join the team because of this finding?
+
+- Communications, to handle messages to customers and the media
+  > Communications may be needed later if customers must be told, but the finding that an employee is involved does not call for it.
+- Executive management, to decide whether to shut down a system
+  > Executives make major business decisions, such as shutting down a business system. Nothing here calls for that, and the employee matter belongs to another role.
+- Outside forensic specialists, to collect and analyze evidence
+  > Forensic specialists may help gather evidence, but the team's analysts are already doing that. What is new is an insider, which brings in another role.
+- [o] Human resources, to handle the employee matter
+  > Human resources joins when an insider is involved or discipline may follow. It handles the employment side and works with legal counsel on how the employee is interviewed and how evidence is used.
+
+A plan assigns roles in advance so that the right people join at the right time. Human resources joins when an insider is involved or discipline may follow: it holds the employment records and the procedures for interviewing and disciplining an employee, and it works with legal counsel so that the investigation is handled fairly and its evidence holds up. The incident commander, analysts, and counsel stay on the team, and communications joins only if customers or others must be told.
+
+</MultipleChoice>
+
 ### Communication and Escalation {/* #communication-and-escalation */}
 
 The communication protocol sets who is told what, and when. A simple version:
@@ -184,6 +235,23 @@ graph TD
     C -->|"Medium or low"| E["Response team handles it<br/>with routine reporting"]
     D --> F["External notices as required:<br/>regulators, affected people,<br/>customers"]
 ```
+
+<MultipleChoice>
+
+Polar Inc.'s response team lead rates a new incident as high severity: an attacker controls a privileged account, and the team does not yet know whether any customer data was taken. Under a typical communication protocol, which outside party should Polar notify at this stage, before any external notices required by law are decided?
+
+- Affected customers
+  > Notices to affected people go out as the law requires, once the team knows whose data, if anyone's, was taken. That has not yet been established.
+- [o] Polar's cyber insurer
+  > Critical and high incidents are escalated at once to executives, legal counsel, and the cyber insurer, because policies require prompt notice and late notice can jeopardize coverage.
+- The state attorney general
+  > State breach laws often require notice to the attorney general, but only once a notifiable breach is established, a question for legal counsel.
+- Major news outlets
+  > Media notice is required only in particular cases, such as a HIPAA breach affecting more than 500 residents of a state. It comes with the external notices, not at escalation.
+
+A communication protocol separates escalation from external notice. When an incident is rated critical or high, the incident commander activates the team, and executives, legal counsel, and the cyber insurer are told right away. The insurer is on that list because policies require prompt notice, and many require the insured to use the insurer's approved forensic firms and lawyers. Notices to regulators, affected people, and customers follow as required, after the team and counsel establish what was compromised and which laws apply.
+
+</MultipleChoice>
 
 ### Notification Deadlines the Plan Must Track {/* #notification-deadlines-the-plan-must-track */}
 
@@ -273,6 +341,23 @@ How many patients must Polar notify under the HIPAA Breach Notification Rule?
   > This ignores the rule that notice is required only for unsecured information. The laptop's records were encrypted as HHS specifies, and the key was safe.
 
 The HIPAA Breach Notification Rule applies to unsecured protected health information. Encryption that meets HHS guidance secures information only while the key stays safe, so the laptop needs no notices but the backup drive, with its password attached, does. The misdirected email is an impermissible disclosure of unencrypted information, and without a risk assessment showing a low probability of compromise it is a breach. Polar notifies 300 + 1,500 = 1,800 patients. Because the backup drive affects 500 or more people, Polar also notifies HHS at the same time; the email breach goes in the log Polar reports to HHS after the year ends.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co., a controller subject to the GDPR, loses a USB drive holding the names and addresses of 3,000 customers. The data on the drive was encrypted with AES-256, the key is held only in Bear's key management system, and Bear has a complete copy of the data. Bear's security team concludes that the loss is unlikely to result in a risk to the customers. What does the GDPR require Bear to do?
+
+- Notify the supervisory authority within 72 hours and tell the customers without undue delay
+  > This treats the loss as a high-risk breach. Individuals need not be told when the data was unintelligible to anyone not authorized, and the authority need not be told of a breach unlikely to result in a risk.
+- Notify the supervisory authority within 72 hours, but not the customers
+  > The 72-hour notice applies unless the breach is unlikely to result in a risk to individuals. Bear's assessment found exactly that, so no notice to the authority is due.
+- [o] Record the breach in its own records, without notifying anyone
+  > Every personal data breach must be documented, with its facts, effects, and the action taken, so that the supervisory authority can check compliance later. No notice is due for a breach unlikely to result in a risk.
+- Take no action, because encrypted data falls outside the GDPR
+  > Encrypted personal data is still personal data, and losing it is still a breach. Encryption can remove the duties to notify, but not the duty to document the breach.
+
+The GDPR sets three duties after a personal data breach. The controller notifies the supervisory authority within 72 hours unless the breach is unlikely to result in a risk to individuals (Article 33). It tells individuals without undue delay when the risk to them is high, unless, among other exceptions, the data was unintelligible to anyone not authorized to see it, as encrypted data is (Article 34). And it documents every breach, whatever the risk. Strong encryption with the key kept elsewhere, plus a complete copy of the data, supports Bear's conclusion, so Bear owes no notices but must still record the loss and its reasoning.
 
 </MultipleChoice>
 

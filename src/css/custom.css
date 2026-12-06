@@ -11,7 +11,7 @@
    teal, Warning and Caution orange, Danger red. Practice questions use the
    right and wrong colors. Admonition fills are faint, so body text keeps at
    least 13:1 on them in light mode and 11:1 in dark mode; every title and
-   colored text passes 4.5:1 on its own fill. Keep AGENTS.md in step. */
+   colored text passes 4.5:1 on its own fill. Keep DESIGN.md in step. */
 :root {
   --ifm-color-primary: #007a92;
   --ifm-color-primary-dark: #006e83;
@@ -450,11 +450,77 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
   font-size: calc(var(--ifm-h6-font-size) * var(--cpab-text-scale));
 }
 
+/* Navbar: the page background in both modes (Infima gives it the raised
+   surface color, #242526, in dark mode), set off from the page by a subtle
+   1px rule instead of Infima's shadow. The rule is about as faint in both
+   modes: 1.17:1 on white and 1.25:1 on the dark page. With border-box
+   sizing it sits inside the bar, so the bar's height is unchanged. */
+:root {
+  --ifm-navbar-shadow: none;
+  --cpab-navbar-border: #ebedf0;
+}
+
+[data-theme="dark"] {
+  --ifm-navbar-background-color: var(--ifm-background-color);
+  --cpab-navbar-border: #2c2d30;
+}
+
+.navbar {
+  border-bottom: 1px solid var(--cpab-navbar-border);
+}
+
+/* Announcement bar: no rule under it. The lemon fill already sets it apart
+   from the navbar. Its close button is swizzled in
+   src/theme/AnnouncementBar/CloseButton. */
+.theme-announcement-bar {
+  border-bottom: none;
+}
+
 /* Navbar logo: the running bear in the body text color (a separate file for
    dark mode, since an <img> cannot take a CSS color), a little smaller than
-   Infima's 2rem. */
+   Infima's 2rem. The navbar has no title beside it, so it drops Infima's
+   margin for one. */
 .navbar__logo {
   height: 1.5rem;
+  margin-right: 0;
+}
+
+/* Phone navbar: the drawer toggle is a 2rem round icon button like the
+   others, with lucide's menu icon at 20px (src/theme/Icon/Menu) in place of
+   Docusaurus's 30px one. Infima shows it only on phones. */
+.navbar__toggle {
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  color: var(--ifm-navbar-link-color);
+  transition: background-color var(--ifm-transition-fast);
+}
+
+.navbar__toggle:hover {
+  background: var(--ifm-color-emphasis-200);
+}
+
+/* The drawer's close button matches the toggle that opens it: lucide's X at
+   20px (src/theme/Icon/Close) in a 2rem round button in the navbar link
+   color. Docusaurus passes the icon a gray, which the stroke rule replaces. */
+.navbar-sidebar__close {
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  color: var(--ifm-navbar-link-color);
+  transition: background-color var(--ifm-transition-fast);
+}
+
+.navbar-sidebar__close svg {
+  stroke: currentColor;
+}
+
+.navbar-sidebar__close:hover {
+  background: var(--ifm-color-emphasis-200);
 }
 
 /* Sidebar and mobile drawer menu items: a touch lighter than Infima's 500 */
@@ -463,11 +529,13 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
 }
 
 /* Sidebar and breadcrumbs: no backgrounds. The current page is marked by
-   the link color alone. Other links rest in the menu gray and move to the
-   full text color on hover (white in dark mode), a quiet cue that does not
-   look like the current page. The two Infima variables cover every hover
-   background in both: menu links, carets, collapsible categories, and
-   breadcrumb links. The breadcrumbs' library icon and section crumb come from
+   the link color alone. Other sidebar links rest in the menu gray and move
+   to the full text color on hover (white in dark mode), a quiet cue that
+   does not look like the current page. Breadcrumbs are in the body text
+   color: the library icon, the chevrons, and every crumb but the current
+   page. The two Infima variables cover every hover background in both: menu
+   links, carets, collapsible categories, and breadcrumb links. The
+   breadcrumbs' library icon and section crumb come from
    src/theme/DocBreadcrumbs/Items/Home. */
 :root {
   --ifm-menu-color-background-hover: transparent;
@@ -484,9 +552,26 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
 }
 
 /* Infima is in a cascade layer, so this unlayered rule would beat its color
-   for the current crumb; leave that one out. */
+   for the current crumb; leave that one out. The library icon draws in its
+   link's color. */
 .breadcrumbs__item:not(.breadcrumbs__item--active) .breadcrumbs__link {
-  color: var(--ifm-menu-color);
+  color: var(--ifm-font-color-base);
+}
+
+/* Since crumbs already rest in the text color, hover underlines them. */
+.breadcrumbs__item:not(.breadcrumbs__item--active) .breadcrumbs__link:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+/* Infima draws the chevrons as a black image at half opacity (inverted in
+   dark mode). Use the same chevron as a mask over the text color instead. */
+.breadcrumbs__item:not(:last-child)::after {
+  background: var(--ifm-font-color-base);
+  -webkit-mask: var(--ifm-breadcrumb-separator) center / contain no-repeat;
+  mask: var(--ifm-breadcrumb-separator) center / contain no-repeat;
+  filter: none;
+  opacity: 1;
 }
 
 .menu__link:not(.menu__link--active):hover,

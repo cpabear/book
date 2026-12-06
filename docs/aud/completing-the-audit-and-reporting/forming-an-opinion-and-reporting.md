@@ -19,6 +19,23 @@ The SASs are largely converged with the International Standards on Auditing. The
 
 **Example.** An audit of Bear Co., a private company, follows AICPA standards. An audit of Grizzly Industries, whose shares trade on a national exchange, follows PCAOB standards.
 
+<MultipleChoice>
+
+Panda Industries' common stock is held by its founding family and is not traded. To finance a new plant, Panda sold bonds in a public offering registered with the SEC, and it now files annual reports with the SEC. Panda's bank loan agreement also requires audited financial statements. Which auditing standards govern the audit of Panda's financial statements?
+
+- [o] PCAOB standards, because Panda has securities registered with the SEC
+  > Securities registered with the SEC make Panda an issuer, whether those securities are stock or bonds. Audits of issuers follow PCAOB standards.
+- AICPA standards, because Panda's common stock is not publicly traded
+  > Issuer status does not depend on publicly traded stock. Panda's registered bonds make it an issuer.
+- AICPA standards, because a bank loan agreement requires the audit
+  > Who asks for the audit does not decide which standards apply. Panda's status as an issuer does.
+- International Standards on Auditing, with which the SASs are converged
+  > The SASs are largely converged with the International Standards on Auditing, but U.S. audits follow the SASs for nonissuers and the PCAOB standards for issuers.
+
+The client's status decides the standards. An issuer, a company with securities registered with the SEC, is audited under the PCAOB's standards; a nonissuer is audited under the AICPA's SASs. Panda's stock is privately held, but its registered bonds make it an issuer, and the bank's requirement for audited statements does not change that. This is why exam questions state whether the entity is an issuer or a nonissuer.
+
+</MultipleChoice>
+
 ---
 
 ## Purpose and Limits of an Audit {/* #purpose-and-limits-of-an-audit */}
@@ -116,6 +133,23 @@ In forming the opinion, the auditor evaluates the qualitative aspects of the ent
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Near the end of the audit of Cub Entertainment, a nonissuer, the auditor performs analytical procedures on the draft financial statements. Gross margin rose from 31% last year to 39%, although Cub's prices and product mix did not change, and the auditor's earlier substantive tests of inventory and cost of sales found no misstatements. No one on the engagement team can explain the increase. What should the auditor do?
+
+- Conclude that the statements are fairly presented, since the tests found no errors
+  > Clean results from earlier tests do not explain the new finding. An unexplained fluctuation at this stage suggests that the earlier procedures may have missed something.
+- Express a qualified opinion, because the change in gross margin is unexplained
+  > An unexplained fluctuation is a reason to gather more evidence, not a misstatement in itself. The opinion is modified only if the auditor concludes that the statements are materially misstated or it cannot obtain sufficient evidence.
+- [o] Investigate the increase and perform further procedures as needed
+  > Final analytical procedures test whether the statements are consistent with the auditor's understanding of the entity. An unexpected result sends the auditor back to work: inquiry of management, evidence to corroborate the answer, and other procedures as needed.
+- Accept management's written representation that the margin is accurate
+  > Written representations support other evidence but cannot replace it, least of all for a change that the evidence does not explain.
+
+The overall analytical review near the end of the audit asks whether the financial statements are consistent with the auditor's understanding of the entity. A gross margin that rose eight points with no change in prices or product mix is not, and the earlier tests did not explain it. The auditor investigates the difference by inquiring of management, obtaining evidence about the response, and performing other procedures as necessary, and it may need to revise its risk assessment. Only after that work can the auditor decide whether the evidence supports its opinion.
+
+</MultipleChoice>
+
 ---
 
 ## Different Opinions on Different Statements {/* #different-opinions-on-different-statements */}
@@ -138,6 +172,23 @@ Honeycomb & Hollow LLP is engaged to audit the Year 2 financial statements of Pa
   > The limitation does not reach the balance sheet: the auditor observed ending inventory and supported every year-end amount. Different statements can receive different opinions.
 
 The auditor's report covers each statement presented, and the opinions need not match. In a first-year audit, an unverified opening inventory affects the statements of income, retained earnings, and cash flows (through cost of sales and net income) but not the ending balance sheet, because an error in opening inventory reverses through net income by year-end. So the auditor may express an unmodified opinion on the balance sheet and a modified opinion on the other statements: qualified when the possible effects are material but not pervasive, as here, and a disclaimer when they are pervasive. This is not a piecemeal opinion, because no opinion covers the statements as a whole.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Sloth Security, a nonissuer. A flood destroyed most of Sloth's accounting records, and the possible effects of the missing evidence are material and pervasive, so the auditor will disclaim an opinion on the financial statements as a whole. The auditor did obtain sufficient appropriate evidence about cash and accounts payable, and Sloth asks that the same report also express an unmodified opinion on those two accounts. What should the auditor do?
+
+- Include the opinion, since the evidence supports both accounts
+  > Sufficient evidence about two accounts does not make an opinion on them acceptable here. In a report that disclaims on the statements as a whole, an opinion on specific accounts would appear to outweigh the disclaimer.
+- Include the opinion, but in an other-matter paragraph after the disclaimer
+  > Moving the opinion to an other-matter paragraph does not change what it is. The report would still contain an unmodified opinion on specific accounts beside a disclaimer.
+- Replace the disclaimer with a qualified opinion that excepts the other accounts
+  > The possible effects are pervasive, which calls for a disclaimer. A qualified opinion is for possible effects that are material but not pervasive.
+- [o] Decline, because a piecemeal opinion is not permitted with a disclaimer
+  > When the auditor disclaims an opinion on the statements as a whole, the same report may not include an unmodified opinion on specific elements, accounts, or items.
+
+When the auditor expresses an adverse opinion or disclaims an opinion on the financial statements as a whole, the same report may not include an unmodified opinion on a single statement or on specific elements, accounts, or items of the statements. Such a piecemeal opinion would contradict the overall conclusion and appear to outweigh it. This differs from separate opinions on separate statements, such as an unmodified opinion on the balance sheet and a disclaimer on the income statement, where no opinion covers the statements as a whole.
 
 </MultipleChoice>
 
@@ -179,6 +230,23 @@ Kodiak Partners, a nonissuer, owns Cub Entertainment, whose financial statements
   > A referred-to auditor is not named unless it agrees and its report is presented together with the group auditor's report.
 
 A group auditor can either involve another firm in the group audit, directing and reviewing its work as part of the engagement team, or make reference to that firm's separate audit report. Making reference divides responsibility: the group report states that other auditors audited the component and gives the portion of the group they audited, usually as percentages of total assets and revenues. It does not name the other firm without its permission, and it is not a qualification of the opinion. Before making reference, the group auditor confirms that the other firm is independent and competent and that its audit followed standards that permit reference, such as GAAS.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits the group financial statements of Bear Co., a nonissuer, under SAS 149. Group performance materiality is \$400,000. The group auditor will involve the auditors of Bear's subsidiary, Sloth Security, in the group audit, directing and reviewing their work, and sets component performance materiality for Sloth at \$150,000. Why does the group auditor set component performance materiality below group performance materiality?
+
+- Sloth's auditors are outside the engagement team, so their work is less reliable
+  > Under SAS 149, a component auditor that the group auditor involves in the group audit is a member of the engagement team, directed and reviewed like the firm's own staff.
+- The group report must disclose the portion of the group that Sloth represents
+  > The report states the portion audited by others only when the group auditor makes reference to a referred-to auditor. Here it involves Sloth's auditors instead, and the report does not mention them.
+- [o] Misstatements at Sloth and other components could add up to a material amount
+  > This is aggregation risk: misstatements that are small at each of several components can add up to a misstatement that is material to the group financial statements.
+- Sloth's own financial statements must receive a separate unmodified opinion
+  > The component work serves the group audit. Nothing in the group audit calls for a separate opinion on Sloth's own statements.
+
+Under SAS 149, the group auditor addresses aggregation risk, the risk that small misstatements at several components add up to an amount that is material to the group financial statements, by setting component performance materiality lower than group performance materiality. Component auditors that the group auditor involves are members of the engagement team, and the group report does not mention them. Stating the portion of the group audited by others applies only when the group auditor makes reference to a referred-to auditor.
 
 </MultipleChoice>
 

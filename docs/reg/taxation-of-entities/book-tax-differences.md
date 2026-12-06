@@ -154,6 +154,23 @@ Under the deferral method of §451(c), the year-of-receipt inclusion is the amou
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Co., an accrual-method, calendar-year C corporation with audited financial statements, uses the deferral method for advance payments. On November 1, 2026, it receives \$36,000 of rent from a tenant for November 2026 through October 2027. On December 1, 2026, it receives \$12,000 for a one-year support contract that begins that day, which its financial statements recognize ratably. What amount of these receipts must Polar include in taxable income for 2026?
+
+- \$7,000
+  > This applies the deferral method to the rent as well, including only the \$6,000 earned in 2026. Advance rent never qualifies for the deferral; it is taxed when received.
+- \$36,000
+  > This defers the entire support payment to 2027. The deferral method defers only the part the financial statements have not recognized, so the \$1,000 recognized for December is taxed in 2026.
+- [o] \$37,000
+  > The \$36,000 of advance rent is taxed when received, and the support contract adds the \$1,000 its financial statements recognize for December.
+- \$48,000
+  > This applies the full inclusion method to the support contract. Polar uses the deferral method, which lets it include \$11,000 of the support payment in 2027.
+
+Advance rent is taxable when received, whatever the books do, so all \$36,000 is included in 2026, although the books recognize only \$6,000 for November and December. The support contract is an advance payment for services, and under the deferral method Polar includes the amount its financial statements recognize in 2026, \$12,000 × 1/12 = \$1,000, and the remaining \$11,000 in 2027. The 2026 inclusion is \$36,000 + \$1,000 = \$37,000. Both differences are temporary and reverse in 2027.
+
+</MultipleChoice>
+
 ---
 
 ## Schedule M-1 Format {/* #schedule-m-1-format */}
@@ -169,6 +186,31 @@ $$\text{Taxable Income} = \text{Book Income} + \text{Additions} - \text{Subtract
 | **Add** | Income taxable **but not on the books** | Advance payments taxed when received |
 | **Subtract** | Income on the books **not taxable** | Tax-exempt interest, life insurance proceeds |
 | **Subtract** | Deductions on the return **not on the books** | Tax depreciation in excess of book depreciation |
+
+<MultipleChoice>
+
+Panda Industries, a calendar-year C corporation, reports net income per books of \$300,000 for 2027, after deducting \$70,000 of federal income tax expense and \$15,000 of state income tax expense. Its books also include the following:
+
+| Item | Amount |
+|---|---:|
+| Book depreciation on equipment fully deducted with bonus depreciation in 2026 (2027 tax depreciation is \$0) | \$10,000 |
+| Interest on municipal bonds | 8,000 |
+| Rent received in December 2027 for January 2028, recorded as unearned rent | 5,000 |
+
+Panda has no other book-tax differences. What is Panda's 2027 taxable income before the NOL deduction and special deductions?
+
+- \$307,000
+  > This leaves out the \$70,000 of federal income tax expense. Net income per books is after that expense, and federal income tax is not deductible, so it is added back.
+- \$357,000
+  > This subtracts the book depreciation instead of adding it back. With no tax depreciation left, the \$10,000 of book depreciation is an expense on the books not deductible this year, so it is added.
+- \$372,000
+  > This leaves out the advance rent. Rent is taxable when received, so the \$5,000 the books hold as unearned is income taxable but not on the books.
+- [o] \$377,000
+  > Book income of \$300,000, plus federal income tax of \$70,000, book depreciation of \$10,000, and advance rent of \$5,000, minus municipal bond interest of \$8,000.
+
+Start with net income per books and add federal income tax expense (\$70,000), the book depreciation that has no tax counterpart this year because bonus depreciation deducted the whole cost in 2026 (\$10,000), and the rent taxable when received but not yet in book income (\$5,000). Subtract the tax-exempt municipal bond interest (\$8,000): \$300,000 + \$85,000 - \$8,000 = \$377,000. State income tax needs no adjustment, because the books and the return both deduct it.
+
+</MultipleChoice>
 
 ### Walkthrough Example {/* #walkthrough-example */}
 
@@ -263,6 +305,23 @@ Polar Co. files Schedule M-3 with its 2026 Form 1120. Under the allowance method
   > This gets the direction backward. The tax deduction is smaller than the book expense, so the difference reduces the amount in column (d).
 
 Column (a) holds the book expense of \$90,000, and column (d) the tax deduction, which under the direct write-off method is the \$70,000 written off. The \$20,000 difference is temporary, because the rest of the allowance becomes deductible when those accounts are written off, so it goes in column (b) as a negative amount: \$90,000 - \$20,000 + \$0 = \$70,000. A corporation filing Schedule M-1 would add the same \$20,000 back to book income.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. files Schedule M-3 with its 2026 Form 1120. Its income statement reports \$48,000 of expense for business meals with customers, all paid during the year. On the meals line of Schedule M-3, Part III, what amounts should Grizzly report in column (c) and column (d), respectively?
+
+- (\$48,000); \$0
+  > This treats the meals as entertainment, which is wholly nondeductible. Business meals with customers remain 50% deductible.
+- [o] (\$24,000); \$24,000
+  > Half of the meals is deductible, so column (d) is \$24,000, and the nondeductible half is a permanent difference, a negative amount in column (c).
+- \$0; \$24,000
+  > This puts the \$24,000 difference in column (b) as a temporary difference. The nondeductible half of meals never becomes deductible, so it is permanent and belongs in column (c).
+- \$0; \$48,000
+  > This deducts all of the meals. Only 50% of business meals is deductible.
+
+Column (a) holds the \$48,000 of book expense. The tax deduction for business meals is limited to 50%, so column (d) is \$24,000. The \$24,000 that is never deductible is a permanent difference, entered in column (c) as a negative amount because it makes the tax deduction smaller than the book expense: \$48,000 + \$0 - \$24,000 = \$24,000. Column (b) is \$0, because nothing reverses.
 
 </MultipleChoice>
 

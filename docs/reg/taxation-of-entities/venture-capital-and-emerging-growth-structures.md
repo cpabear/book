@@ -16,6 +16,23 @@ Most venture capital funds are organized as a **limited partnership** or as an *
 - A clean split between active managers and passive investors
 - Flexible allocations of profits among the partners
 
+<MultipleChoice>
+
+Kodiak Ventures is being organized to pool money from 40 individual investors, all U.S. citizens, and invest it in startups. Its sponsors want the fund's income taxed only once. They want the managers to run the fund while the investors stay passive and risk no more than they invest, and they want the managers to receive a larger share of profits than their own capital would earn. Which structure best fits these goals?
+
+- A C corporation
+  > A C corporation's income is taxed to the corporation and again to the investors when it is distributed as dividends, so the fund's income would not be taxed only once.
+- A general partnership
+  > Every general partner has a right to manage and is personally liable for the partnership's debts, so the investors would be neither passive nor protected.
+- [o] A limited partnership
+  > The fund's income passes through and is taxed once, the general partner manages while the limited partners stay passive with limited liability, and the partnership agreement can give the managers a larger profit share.
+- An S corporation
+  > An S corporation is taxed once, but it must have one class of stock and allocates its income to shareholders pro rata by shares, so it cannot give the managers a larger share of profits than their stock.
+
+A limited partnership meets all three goals. As a partnership it pays no entity-level income tax, so fund income is taxed once, to the partners. The general partner manages the fund, while the limited partners supply most of the capital, take no part in management, and risk only what they invest. And partnership allocations are flexible, so the agreement can give the managers a share of profits larger than their share of the capital. An S corporation would also avoid the second tax, but its pro rata allocations rule out the managers' larger share.
+
+</MultipleChoice>
+
 ### Roles inside the fund {/* #roles-inside-the-fund */}
 
 - **General partner (GP):** manages the fund and makes the investment decisions.

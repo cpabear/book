@@ -62,6 +62,23 @@ An offer ends in any of these ways:
 - **Lapse** of the time stated in the offer, or of a reasonable time if none is stated
 - **Death or incapacity** of either party, or destruction of the subject matter, before acceptance
 
+<MultipleChoice>
+
+On March 1, Polar Co. sends Kodiak Inc. a signed letter offering to sell it a parcel of land for \$300,000 and promising to keep the offer open until March 31. Kodiak gives nothing in return for that promise. On March 10, Polar phones Kodiak and revokes the offer. On March 15, Kodiak mails Polar a signed acceptance. Which of the following is correct?
+
+- A contract was formed, because Polar promised to keep the offer open until March 31.
+  > A promise to keep an offer open binds the offeror only if the offeree paid for it, creating an option contract. Kodiak gave nothing, so Polar could still revoke.
+- A contract was formed, because Polar's signed letter was a firm offer.
+  > The firm offer rule is a UCC rule for a merchant's signed offer to buy or sell goods. Land is not goods, so the common law applies.
+- [o] No contract was formed, because Polar revoked the offer before Kodiak accepted.
+  > Without an option contract, an offeror may revoke at any time before acceptance. Kodiak received the revocation on March 10, five days before it mailed its acceptance.
+- A contract was formed, because the revocation of a written offer for land was oral.
+  > The Statute of Frauds requires a signed writing for the contract to sell land, not for a revocation. An oral revocation is effective once the offeree receives it.
+
+An offeror may generally revoke an offer at any time before acceptance, even after promising to keep it open, unless the offeree paid for that promise (an option contract) or the UCC's merchant firm offer rule applies. Kodiak paid nothing for Polar's promise, and a sale of land is governed by the common law, not the UCC. Polar's revocation took effect when Kodiak received it by phone on March 10, so the offer was gone when Kodiak mailed its acceptance on March 15, and no contract was formed.
+
+</MultipleChoice>
+
 ### Acceptance {/* #acceptance */}
 
 Under the common law **mirror image rule**, an acceptance must match the offer exactly. A response that changes the terms is a **counteroffer**, which rejects the original offer. (The UCC relaxes this rule for sales of goods.)
@@ -216,6 +233,23 @@ When the parties sign a writing intended as their **final and complete agreement
 
 The rule does not apply to agreements made **after** the writing, so a later modification can always be proved.
 
+<MultipleChoice>
+
+Bear Co. and Cub Construction sign a written contract for Cub to build a garage for \$200,000. The contract states that it is the parties' complete and final agreement. In a later dispute with Cub, Bear offers each of the following as evidence. Which of them does the parol evidence rule bar?
+
+- A written agreement made a month after signing to change the color of the garage doors
+  > The parol evidence rule covers only agreements made before or at the same time as the writing. A later modification can always be proved.
+- Testimony that Cub falsely claimed to be licensed in order to get Bear to sign
+  > Evidence of fraud in forming the contract is admissible. The rule protects a valid final writing, not one obtained by fraud.
+- Evidence of what the parties meant by "standard finish," a term with two trade meanings
+  > Evidence that explains an ambiguous term is admissible. It interprets the writing rather than contradicting or adding to it.
+- [o] An oral promise, made the day before signing, that Cub would also pave the driveway
+  > This is an earlier agreement that adds a term to a writing the parties intended as complete and final, which is exactly what the rule bars.
+
+When the parties sign a writing intended as their final and complete agreement, the parol evidence rule bars evidence of earlier or contemporaneous agreements, oral or written, that contradict or add to it. The promise to pave the driveway came the day before signing and adds a term, so it is barred. Evidence of fraud and evidence explaining an ambiguous term fall within the rule's exceptions, and the change to the doors came after the writing, so the rule does not reach it.
+
+</MultipleChoice>
+
 ---
 
 ## Third-Party Rights {/* #third-party-rights */}
@@ -232,6 +266,23 @@ The rule does not apply to agreements made **after** the writing, so a later mod
 ### Assignment and Delegation {/* #assignment-and-delegation */}
 
 An **assignment** transfers contract **rights** to a third party. Most rights can be assigned, unless the contract prohibits it, the assignment would materially change the other party's duties or risk, or the rights are personal in nature. A **delegation** transfers contract **duties**. Duties requiring personal skill cannot be delegated, and the delegating party stays liable if the delegate fails to perform, unless all parties agree to a **novation** that substitutes the new party and releases the original one.
+
+<MultipleChoice>
+
+Polar Co. hires Cub Painting to paint the interior of its office building for \$20,000. The contract says nothing about assignment or delegation. Cub, which has too much work, delegates the job to Grizzly Painters, an equally qualified firm, and tells Polar, which lets Grizzly's crew do the work without objecting. Grizzly's work is defective, and fixing it will cost \$5,000. Which of the following is correct?
+
+- Cub could not delegate the job, because Polar never consented to the delegation.
+  > Duties can be delegated without the other party's consent unless the contract prohibits it or the work requires personal skill. Routine office painting does neither.
+- Cub is not liable, because Polar let Grizzly do the work without objecting.
+  > Allowing the delegate to perform is not a novation. A novation requires Polar to agree to release Cub and substitute Grizzly, and Polar never did.
+- [o] Cub remains liable to Polar, because Polar never agreed to release Cub.
+  > A party that delegates its duties stays liable if the delegate performs badly. Only a novation, which needs Polar's agreement, would release Cub.
+- Cub is not liable, because it chose a delegate as qualified as Cub itself.
+  > A delegate's qualifications matter to whether a duty can be delegated, not to whether the delegating party is released. Cub stays liable for Grizzly's defective work.
+
+A delegation transfers contract duties to a third party. Painting offices requires no special personal skill, and the contract does not prohibit delegation, so Cub could delegate the job to Grizzly. Delegating, however, does not end Cub's own obligation. The delegating party stays liable if the delegate fails to perform, unless all parties agree to a novation that releases it. Polar only let Grizzly do the work, so Cub is liable to Polar for the \$5,000 cost of fixing it.
+
+</MultipleChoice>
 
 ---
 

@@ -11,8 +11,8 @@
      dark card takes the page background (--ifm-background-color).
    - Font sizes are in em, so the card follows the reader's text size (the
      "Aa" control). The card keeps Dataslope's proportions, scaled so the
-     question text is 16px beside 17px chapter text (the card itself is just
-     under 15px); each size below is the original px value divided by its
+     question text is 15.4px beside 17px chapter text (the card itself is
+     about 14.4px); each size below is the original px value divided by its
      parent's.
    - The card has more space above and below than Dataslope's, so it stands
      apart from the chapter text around it. */
@@ -71,9 +71,9 @@
   overflow: hidden;
   font-family: var(--mc-font-ui);
   color: var(--mc-text);
-  /* The question text (.bodyMd, 15/14 of the card) is 16/17 of the chapter
-     text. */
-  font-size: calc(1em * 16 / 17 * 14 / 15);
+  /* The question text (.bodyMd, 15/14 of the card) is 15.4/17 of the
+     chapter text. */
+  font-size: calc(1em * 15.4 / 17 * 14 / 15);
   line-height: 1.5;
   letter-spacing: normal;
   position: relative;

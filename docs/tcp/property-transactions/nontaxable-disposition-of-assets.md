@@ -372,6 +372,23 @@ Section 1033 lets an owner defer a gain from an involuntary conversion by reinve
 | **Direct conversion** (the owner receives replacement property instead of cash) | No gain recognized (mandatory); the replacement property takes the old property's basis |
 | **Proceeds received** (insurance or a condemnation award) | If the owner elects, gain is recognized only to the extent the proceeds exceed the cost of the replacement property |
 
+<MultipleChoice>
+
+The city condemns a parking garage that Polar Inc. owns and uses in its business (adjusted basis \$300,000). Instead of paying cash, the city transfers to Polar another parking garage, worth \$520,000, which Polar will use the same way. Polar makes no election under §1033. What gain does Polar recognize, and what is its basis in the new garage, respectively?
+
+- \$0; \$80,000
+  > This subtracts the \$220,000 deferred gain from the old garage's basis. The deferred gain reduces the new garage's \$520,000 value, which leaves the old \$300,000 basis.
+- [o] \$0; \$300,000
+  > In a direct conversion, nonrecognition is mandatory, and the new garage takes the old garage's basis.
+- \$0; \$520,000
+  > This gives the new garage a basis equal to its value. In a direct conversion, the \$220,000 deferred gain stays with the property through a carryover basis.
+- \$220,000; \$520,000
+  > This taxes the gain because Polar made no election. The election matters only when proceeds are received; a direct conversion defers the gain automatically.
+
+Polar realizes a \$220,000 gain (\$520,000 - \$300,000), but it received replacement property instead of cash, so the conversion is direct. No gain is recognized, whether or not Polar elects, and the new garage takes the old garage's \$300,000 basis, its \$520,000 value less the \$220,000 deferred gain. The election under §1033 matters only when the owner receives insurance proceeds or a condemnation award and has to decide whether to reinvest them.
+
+</MultipleChoice>
+
 ### Replacement Property Requirements {/* #replacement-property-requirements */}
 
 | Situation | Replacement Standard | Replacement Period |
@@ -400,6 +417,23 @@ On August 14, 2026, the state condemned an office building that Grizzly Inc., a 
   > For condemned real property held for business or investment, the replacement period ends 3 years after the close of the tax year in which gain is first realized, here 2026.
 
 Because the building was condemned real property held for business use, two special rules apply. The replacement period ends 3 years after the close of the first tax year in which any part of the gain is realized, December 31, 2029. And the replacement only has to be like-kind real property, the broader §1031 standard, so a rental warehouse qualifies. Grizzly recognizes gain only to the extent the award exceeds the cost of the replacement property.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+A fire destroys a warehouse that Bear Co., a calendar-year corporation, owned and used to store its inventory. In 2026, Bear receives insurance proceeds that exceed the warehouse's adjusted basis, and it elects §1033. Which of the following purchases qualifies as replacement property?
+
+- An office building bought in 2027 for use as Bear's headquarters
+  > An office building is like kind to a warehouse, but the like-kind standard applies only to condemned business or investment real property. A destroyed building needs a replacement that serves the same function.
+- Machinery bought in 2027 for Bear's factory
+  > Reinvesting in other business property is not enough. The replacement must be similar or related in service or use to the warehouse.
+- [o] A warehouse bought in 2028 to store Bear's inventory
+  > A warehouse used for the same purpose is similar or related in service or use, and 2028 is within the 2-year replacement period.
+- A warehouse bought in 2029 to store Bear's inventory
+  > This uses the 3-year period for condemned business real property. For property destroyed by fire, the period ends 2 years after the close of the tax year in which gain is first realized.
+
+For property destroyed, stolen, or condemned (other than condemned business or investment real property), the replacement must be similar or related in service or use: it must serve the same function as the property it replaces. A warehouse that Bear uses to store inventory qualifies; an office building or machinery does not. Bear first realized the gain in 2026, so the replacement period ends 2 years after the close of that year, on December 31, 2028.
 
 </MultipleChoice>
 
@@ -476,6 +510,23 @@ The deferred gain lives on in the lower basis of the new warehouse.
 
 Recognized gain can **never exceed** realized gain. Here the unreinvested proceeds are larger than the gain, so all of the gain is recognized, and the replacement property's basis is simply its cost.
 
+<MultipleChoice>
+
+A flood destroys a warehouse that Panda Industries used in its business (adjusted basis \$240,000). In 2026, Panda receives \$400,000 of insurance proceeds. In 2027, it buys a replacement warehouse for \$210,000 and uses the rest of the proceeds to pay down a bank loan. Panda elects §1033. What are Panda's recognized gain and its basis in the replacement warehouse, respectively?
+
+- \$0; \$50,000
+  > This defers the whole gain because the \$210,000 reinvested exceeds the \$160,000 gain, the rule for a qualified opportunity fund. Under §1033, gain is recognized to the extent the proceeds are not reinvested.
+- \$160,000; \$50,000
+  > This recognizes the right gain but still subtracts it from the warehouse's cost. Only deferred gain reduces basis, and none is deferred here.
+- [o] \$160,000; \$210,000
+  > The \$190,000 of proceeds not reinvested exceeds the \$160,000 realized gain, so all of the gain is recognized, and the warehouse's basis is its cost.
+- \$190,000; \$210,000
+  > This recognizes all of the proceeds not reinvested. Recognized gain can never exceed the \$160,000 realized gain.
+
+Panda's realized gain is \$400,000 - \$240,000 = \$160,000. It reinvested only \$210,000, leaving \$190,000 of proceeds not reinvested, and the recognized gain is the lesser of the realized gain or the proceeds not reinvested: \$160,000. No gain is deferred, so the replacement warehouse's basis is its \$210,000 cost.
+
+</MultipleChoice>
+
 ### Example 8: Direct Conversion {/* #example-8-direct-conversion */}
 
 > **Example:** The city condemns Bear Co.'s commercial building (adjusted basis \$450,000) and gives Bear Co. a replacement building worth \$600,000 instead of cash. No gain is recognized, and the replacement building's basis is \$450,000, carried over from the old building. Because Bear Co. never received cash, there was nothing to cash out.
@@ -493,6 +544,23 @@ One more deferral provision works differently from the two above. A taxpayer who
 | **Holding for 10 years** | Appreciation on the QOF investment is tax-free | Same |
 
 For example, if Morgan invests a \$100,000 gain in a QOF in 2027 and holds the investment for five years, Morgan reports the deferred gain in 2032, reduced by the 10% basis increase, so \$90,000 is taxed. Under the AICPA's six-month rule, the new deferral rules for gains invested after December 31, 2026 should not be eligible for testing before July 1, 2027.
+
+<MultipleChoice>
+
+In March 2027, Riley sells for \$500,000 shares of Grizzly Inc. stock that she has held for three years. Her basis in the shares is \$300,000. Within 180 days of the sale, she invests \$150,000 in a qualified opportunity fund and elects to defer gain. What amount of gain from the stock sale does Riley recognize in 2027?
+
+- \$0
+  > This defers the whole gain because Riley invested part of it. Only the amount invested in the fund, up to the gain, is deferred.
+- \$35,000
+  > This also subtracts a 10% basis increase on the \$150,000 deferred gain. That increase comes only after the investment is held 5 years, and it reduces the deferred gain taxed later, not the gain taxed now.
+- [o] \$50,000
+  > Riley defers the \$150,000 she invested in the fund, and the other \$50,000 of her \$200,000 gain is recognized in 2027.
+- \$200,000
+  > This applies the §1033 rule, which compares the reinvestment with the whole proceeds. A QOF deferral needs only an amount equal to the gain, and Riley invested \$150,000 of it.
+
+Riley's gain is \$500,000 - \$300,000 = \$200,000. A taxpayer defers a capital gain by investing an amount equal to the gain, not the whole proceeds, in a QOF within 180 days, so Riley defers \$150,000 and recognizes the other \$50,000 as long-term capital gain in 2027. Under the rules for gains invested after 2026, the deferred \$150,000 is taxed at the earlier of a sale of the QOF investment or 5 years after the investment. If Riley holds it 5 years, her basis increases by 10% of the deferred gain, so \$135,000 is taxed in 2032.
+
+</MultipleChoice>
 
 ---
 
@@ -522,6 +590,23 @@ Casey, who is single, had owned and lived in her home as her principal residence
   > This applies §1033 without the §121 exclusion. A destroyed principal residence is treated as sold, so up to \$250,000 of the gain is excluded first.
 
 Casey's realized gain is \$650,000 - \$200,000 = \$450,000. A destroyed principal residence is treated as sold, so §121 excludes \$250,000, leaving \$200,000. For §1033, the amount realized is reduced by the excluded gain: \$650,000 - \$250,000 = \$400,000. Casey reinvested \$380,000, so she recognizes the \$20,000 she did not reinvest and defers \$180,000. Her basis in the new home is \$380,000 - \$180,000 = \$200,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2023, Jordan exchanged a rental condominium for a rental house in a valid §1031 exchange. Jordan rented out the house until 2024, then moved in and has used it as a principal residence since. Jordan, who is single, plans to sell the house at a gain and claim the §121 exclusion. Which of the following is a condition for the exclusion?
+
+- Jordan must reinvest the proceeds in another home within 2 years
+  > This confuses §121 with §1033, which defers gain only when proceeds are reinvested. The §121 exclusion requires no reinvestment.
+- Jordan must first report the gain deferred in the 2023 exchange
+  > The gain deferred in the exchange stays in the house's carryover basis; nothing requires it to be reported first. It is part of the gain on the sale.
+- Jordan must have lived in the house for at least 5 years
+  > This confuses the 5-year rule for exchanged homes with the use test, which requires only 2 years of ownership and use in the 5 years before the sale.
+- [o] The sale must occur more than 5 years after the 2023 exchange
+  > A home acquired in a §1031 exchange qualifies for the exclusion only if it is sold more than 5 years after the exchange.
+
+The §121 exclusion requires that the taxpayer owned and used the home as a principal residence for 2 of the 5 years before the sale. A home acquired in a §1031 exchange must also be held more than 5 years after the exchange, which keeps a taxpayer from deferring gain on a rental in an exchange and then excluding it by moving in. Jordan will meet the use test in 2026, but a sale qualifies only once more than 5 years have passed since the 2023 exchange, sometime in 2028. Until then, the whole gain on a sale is taxable.
 
 </MultipleChoice>
 
@@ -575,6 +660,23 @@ Personal casualty losses are deductible only for losses from federally declared 
 A common trap: §1031 **defers losses**. If a question presents a like-kind exchange of property worth less than its basis, the answer is **no loss recognized**, and the unrecognized loss increases the basis of the new property. A taxpayer who wants the loss should sell the property for cash and buy the replacement separately.
 
 :::
+
+<MultipleChoice>
+
+Bear Co. owns land held for investment with an adjusted basis of \$500,000 and an FMV of \$380,000. Bear wants to acquire another parcel of investment land, worth \$380,000, and to recognize in 2027 the loss on the land it owns. Which of the following approaches lets Bear recognize the loss?
+
+- [o] Sell the land for cash to an unrelated buyer, then buy the other land
+  > A sale for cash, with the new land bought in a separate transaction, is a taxable sale, so the \$120,000 loss is recognized.
+- Exchange the land directly with the owner of the other parcel
+  > This is a like-kind exchange, and §1031 is mandatory when its requirements are met, so the loss is deferred into the new land's basis.
+- Transfer the land to a qualified intermediary, which buys the other land
+  > A deferred exchange through a qualified intermediary is still a §1031 exchange, so the loss is deferred.
+- Sell the land for cash to Bear's sole shareholder, then buy the other land
+  > A loss on a sale to a shareholder who owns more than 50% of the corporation is disallowed under §267, so this sale does not work either.
+
+Section 1031 is not elective. When real property held for investment is exchanged for other such property, directly or through a qualified intermediary, a realized loss is deferred in full and added to the basis of the new property. To recognize its \$120,000 loss, Bear must sell the land in a taxable sale and buy the replacement separately. The buyer must not be a related party: §267 disallows a loss on a sale to a shareholder who owns more than 50% of the seller's stock.
+
+</MultipleChoice>
 
 ### Example 9: Sale Under Threat of Condemnation {/* #example-9-sale-under-threat-of-condemnation */}
 

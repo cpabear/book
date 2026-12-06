@@ -84,6 +84,23 @@ Smaller reporting companies get scaled disclosures. Of the items FAR focuses on,
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Grizzly Inc. is a large accelerated filer that does not qualify as a smaller reporting company. Its fiscal year ends December 31, Year 3. What is the deadline for its Year 3 Form 10-K, and for how many years must the 10-K present audited income statements, respectively?
+
+- 60 days after year-end; two years
+  > The deadline is right, but two years is the rule for balance sheets, and for the income statements of a smaller reporting company. Grizzly presents income statements for three years.
+- [o] 60 days after year-end; three years
+  > A large accelerated filer has 60 days to file its 10-K, and every statement except the balance sheet generally covers three years.
+- 75 days after year-end; three years
+  > 75 days is the 10-K deadline for an accelerated filer. A large accelerated filer, with public float of \$700 million or more, has the shortest deadline, 60 days.
+- 90 days after year-end; three years
+  > 90 days is the 10-K deadline for a non-accelerated filer. A large accelerated filer has 60 days.
+
+A 10-K is due 60 days after year-end for a large accelerated filer, 75 days for an accelerated filer, and 90 days for a non-accelerated filer. Item 8 presents balance sheets for two years and the other statements, including income statements, generally for three; a smaller reporting company presents two years of each. Grizzly's 10-K is due 60 days after December 31, Year 3, and includes income statements for Years 1 through 3.
+
+</MultipleChoice>
+
 ---
 
 ## Form 10-Q (Quarterly Report) {/* #form-10-q-quarterly-report */}
@@ -127,6 +144,23 @@ Large accelerated and accelerated filers file each 10-Q within 40 days after the
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Co. reported pretax income of \$400,000 for the first quarter of Year 2 and \$600,000 for the second quarter. At the end of the first quarter, it estimated its effective income tax rate for Year 2 at 30%. At the end of the second quarter, it revised the estimate to 25%. What amount should Polar report as income tax expense in its Form 10-Q for the second quarter of Year 2?
+
+- [o] \$130,000
+  > Year-to-date tax is \$1,000,000 × 25% = \$250,000. The first quarter already reported \$120,000 (\$400,000 × 30%), so the second quarter reports the other \$130,000.
+- \$150,000
+  > This applies the new 25% rate to the second quarter's income alone. The rate is applied to year-to-date income, so the second quarter also absorbs the effect of the lower rate on the first quarter's income.
+- \$180,000
+  > This applies the first quarter's 30% estimate. Each quarter uses the latest estimate of the annual effective rate, which was 25% at the end of the second quarter.
+- \$250,000
+  > This is the tax on year-to-date income. The first quarter's \$120,000 was already reported, so the second quarter reports only the difference.
+
+Under ASC 270, each quarter applies the estimated annual effective tax rate to year-to-date pretax income and then subtracts the tax already reported in earlier quarters. Year-to-date tax at the end of the second quarter is (\$400,000 + \$600,000) × 25% = \$250,000. Subtracting the \$120,000 reported for the first quarter leaves \$130,000 for the second. The first quarter is not restated; the change in estimate is absorbed in the quarter in which it is made.
+
+</MultipleChoice>
+
 ---
 
 ## Form 8-K (Current Report) {/* #form-8-k-current-report */}
@@ -162,6 +196,23 @@ Item 1.05 of Form 8-K requires a company to disclose a material cybersecurity in
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Kodiak Corp. is an SEC registrant. Which of the following events requires Kodiak to file a Form 8-K?
+
+- Its auditor's review of its third-quarter financial statements
+  > The review is part of the routine quarterly reporting cycle, and its results go in the 10-Q. A Form 8-K reports events between periodic filings.
+- A 5% decline in the market price of its common stock
+  > A change in the market price of the company's stock is not a corporate event reported on Form 8-K. The 8-K covers events such as acquisitions, material agreements, and changes in management or auditors.
+- The hiring of a new regional sales manager
+  > Departures and appointments of directors and principal officers require an 8-K, but a regional sales manager is not a principal officer.
+- [o] The dismissal of its independent auditor
+  > A change in the company's certifying accountant is a triggering event, so Kodiak must file an 8-K, generally within four business days.
+
+Form 8-K reports material events between periodic filings, generally within four business days, and a change in the certifying accountant is one of the listed triggering events. Routine quarterly work belongs in the 10-Q, market price movements are not company events, and only changes in directors and principal officers, not other employees, trigger an 8-K.
+
+</MultipleChoice>
+
 ---
 
 ## Earnings Per Share (EPS) {/* #earnings-per-share-eps */}
@@ -174,6 +225,23 @@ EPS is governed by **ASC 260**, *Earnings Per Share*. Public entities report EPS
 | **Complex** | Has potentially dilutive securities (options, warrants, convertibles, contingent shares) | **Basic EPS** and **Diluted EPS** |
 
 With a complex capital structure, basic and diluted EPS are presented with **equal prominence**. Basic EPS measures performance using the shares actually outstanding. Diluted EPS shows what EPS would have been if every dilutive security had become common stock.
+
+<MultipleChoice>
+
+Panda Industries is a public company. Its capital structure consists of common stock, nonconvertible preferred stock, and stock options whose exercise price is below the average market price of its common stock. In Year 2, Panda reported a gain from discontinued operations. Which per-share amounts must Panda present on the face of its Year 2 income statement?
+
+- [o] Basic and diluted EPS, for continuing operations and net income
+  > The options make Panda's capital structure complex, so it presents basic and diluted EPS with equal prominence, for both income from continuing operations and net income.
+- Basic EPS only, for income from continuing operations and net income
+  > Basic EPS alone is for a simple capital structure. Panda's options are potentially dilutive securities, which make its structure complex.
+- Basic and diluted EPS, for net income only
+  > Public entities report EPS on the face of the income statement for income from continuing operations as well as net income. The per-share amount for discontinued operations may go on the face or in the notes.
+- Diluted EPS only, for income from continuing operations and net income
+  > Diluted EPS does not replace basic EPS. With a complex capital structure, the two are presented with equal prominence.
+
+A public entity reports EPS on the face of the income statement for income from continuing operations and for net income. Nonconvertible preferred stock does not make a capital structure complex, but stock options do, because they are potentially dilutive. So Panda presents both basic and diluted EPS, with equal prominence, on both lines. The per-share amount for the discontinued operation may be shown on the face of the income statement or in the notes.
+
+</MultipleChoice>
 
 ## Basic EPS {/* #basic-eps */}
 
@@ -308,6 +376,23 @@ Polar Co. reported net income of \$1,200,000 for Year 1 and had 400,000 weighted
   > This is basic EPS, which leaves the bonds out. The bonds add \$1.125 per incremental share, less than \$3.00, so they are dilutive and included.
 
 Under the if-converted method, conversion is assumed at the beginning of the period or at the issue date, if later. Polar's bonds were outstanding for six months, so the numerator adds back six months of after-tax interest, \$2,000,000 × 6% × 6/12 × (1 - 0.25) = \$45,000, and the denominator adds 80,000 × 6/12 = 40,000 weighted shares. Diluted EPS is \$1,245,000 ÷ 440,000 = \$2.83, below basic EPS of \$3.00.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp. reported net income of \$800,000 for Year 1 and had 200,000 weighted average common shares outstanding. Throughout Year 1, it also had 20,000 shares of 6%, \$100 par convertible preferred stock outstanding, each convertible into 3 shares of common stock, and it declared and paid the \$120,000 preferred dividend. Kodiak's income tax rate is 25%. What amount should Kodiak report as diluted EPS for Year 1?
+
+- \$2.62
+  > This adds the 60,000 conversion shares but leaves the \$120,000 of preferred dividends subtracted. If the preferred stock had been converted, there would have been no preferred dividends, so they are added back.
+- \$2.96
+  > This adds back the preferred dividends net of tax, as for bond interest. Preferred dividends are not tax-deductible, so the full \$120,000 is added back.
+- [o] \$3.08
+  > With conversion assumed, there are no preferred dividends: \$800,000 ÷ (200,000 + 60,000) = \$3.08.
+- \$3.40
+  > This is basic EPS. The convertible preferred adds \$2.00 per incremental share (\$120,000 ÷ 60,000), less than \$3.40, so it is dilutive and must be included.
+
+Basic EPS is (\$800,000 - \$120,000) ÷ 200,000 = \$3.40. Under the if-converted method, the preferred stock is assumed converted at the beginning of the year, so the \$120,000 dividend is added back with no tax adjustment, and 20,000 × 3 = 60,000 shares are added to the denominator. The incremental effect, \$120,000 ÷ 60,000 = \$2.00 per share, is below \$3.40, so the preferred is dilutive: \$800,000 ÷ 260,000 = \$3.08.
 
 </MultipleChoice>
 

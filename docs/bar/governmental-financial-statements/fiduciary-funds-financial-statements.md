@@ -72,6 +72,23 @@ The county controls the pooled assets, and the school districts' share is held f
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear City receives \$2,000,000 of gifts from residents to establish a scholarship fund. The donors require the city to keep the gifts invested permanently and to spend only the earnings, on scholarships for graduates of local high schools. City staff choose the recipients each year. In which fund should Bear City report the resources?
+
+- Private-purpose trust fund
+  > Older materials gave a scholarship fund as the classic private-purpose trust. Under GASB 84, resources a government receives as donations come from voluntary nonexchange transactions, which the fiduciary activity test excludes.
+- Custodial fund
+  > Custodial funds report fiduciary activities that are not held in a trust. Donated resources are not fiduciary at all, and city staff also decide who receives the earnings.
+- Special revenue fund
+  > A special revenue fund would fit if the donors allowed the gifts themselves to be spent on scholarships. Because only the earnings may be spent, the resources belong in a permanent fund.
+- [o] Permanent fund
+  > The gifts are restricted so that only the earnings may be spent, for a program that benefits the city's residents, which is what a permanent fund reports.
+
+GASB 84 excludes from fiduciary activities the assets a government derives from its own voluntary nonexchange transactions, such as donations; the only exception is a pass-through grant in which the government has no administrative or direct financial involvement. Bear City's scholarship gifts therefore belong in a governmental fund. When the principal must be kept and only the earnings may be spent for the government's programs or its residents, that fund is a permanent fund; had the donors allowed the city to spend the gifts, it would be a special revenue fund.
+
+</MultipleChoice>
+
 ---
 
 ## Measurement Focus and Basis of Accounting {/* #measurement-focus-and-basis-of-accounting */}
@@ -83,6 +100,23 @@ All fiduciary funds use the **economic resources measurement focus** and the **a
 Fiduciary funds are **never** included in the government-wide financial statements. They appear only in the fiduciary fund statements, which are a separate part of the basic financial statements. If a question asks about the government-wide statement of net position or statement of activities, fiduciary balances are excluded.
 
 :::
+
+<MultipleChoice>
+
+Grizzly County reports a pension trust fund for its employees' retirement plan and a custodial fund for the property taxes it collects for school districts. Which basis of accounting do these funds use, and how are their balances reported in the county's government-wide statement of net position, respectively?
+
+- [o] Accrual; excluded
+  > All fiduciary funds use the economic resources measurement focus and the accrual basis, and their resources, which belong to others, are left out of the government-wide statements.
+- Accrual; shown in a separate fiduciary column
+  > The basis is right, but fiduciary balances never appear in the government-wide statements, not even in a column of their own. They are reported only in the fiduciary fund statements.
+- Accrual; reported with business-type activities
+  > Fiduciary funds share the accrual basis with proprietary funds, but they are not business-type activities. Their resources cannot be used for the county's own programs.
+- Modified accrual; excluded
+  > Modified accrual is the basis of governmental funds. Fiduciary funds use the accrual basis, recognizing additions when earned and deductions when incurred.
+
+Fiduciary funds use the economic resources measurement focus and the accrual basis of accounting, the same as proprietary funds and the government-wide statements, and they generally report investments at fair value. Because their resources are held for individuals, organizations, or other governments, they are never included in the government-wide statements. They appear only in the statement of fiduciary net position and the statement of changes in fiduciary net position.
+
+</MultipleChoice>
 
 ---
 
@@ -106,6 +140,23 @@ The statements use their own vocabulary. Inflows are **additions**, not revenues
 | Changes in fiduciary net position | **Deductions** | Benefit payments, refunds of contributions, administrative expenses |
 
 The statement of changes ends with the net increase (decrease) in fiduciary net position, then adds it to beginning net position to reach ending net position. Ending net position must equal net position on the statement of fiduciary net position.
+
+<MultipleChoice>
+
+The Bear City Employees' Retirement System is a legally separate defined benefit pension plan administered through a qualifying trust. It is a fiduciary component unit of Bear City. How should Bear City report the retirement system in its basic financial statements?
+
+- In its own column in the government-wide statements, as a discretely presented unit
+  > Discrete presentation applies to component units that are not fiduciary. A fiduciary component unit is never included in the government-wide statements, because its resources belong to the plan's members.
+- [o] In the fiduciary fund statements, with the city's own fiduciary funds
+  > Fiduciary component units are reported in the statement of fiduciary net position and the statement of changes in fiduciary net position, together with the primary government's own fiduciary funds.
+- In the governmental fund statements, as a blended component unit
+  > Blending treats a component unit's resources as the primary government's own. The plan's resources are held for its members, so they are reported only in the fiduciary statements.
+- In the notes only, because the plan is legally separate from the city
+  > Legal separation does not keep a component unit out of the statements. The plan is part of the reporting entity, so it is reported in the statements, not just disclosed.
+
+Fiduciary funds present two statements, a statement of fiduciary net position and a statement of changes in fiduciary net position, with a column for each fiduciary fund type. A fiduciary component unit, such as a legally separate pension plan, is reported in those statements together with the primary government's own fiduciary funds. Like the city's own fiduciary funds, it is left out of the government-wide statements entirely.
+
+</MultipleChoice>
 
 ---
 
@@ -149,6 +200,33 @@ To prepare the statements, sort the accounts: the asset and liability accounts g
 | Benefits payable | 430,000 |
 | **Total liabilities** | **\$550,000** |
 | **Net position restricted for pensions** | **\$51,100,000** |
+
+<MultipleChoice>
+
+Grizzly County administers its retiree health (OPEB) plan through a qualifying trust and reports it in an OPEB trust fund. At June 30, Year 2, the fund reports:
+
+| Item | Amount |
+|---|---:|
+| Cash | \$450,000 |
+| Investments, at fair value (cost, \$16,000,000) | 18,600,000 |
+| Contributions receivable from the county | 700,000 |
+| Accounts payable | 90,000 |
+| Benefits payable | 310,000 |
+
+What amount should the fund report as net position restricted for OPEB in its June 30, Year 2, statement of fiduciary net position?
+
+- \$16,750,000
+  > This reports the investments at cost. Fiduciary funds generally report investments at fair value, \$18,600,000.
+- \$18,650,000
+  > This leaves out the \$700,000 contribution receivable. Fiduciary funds use the accrual basis, so contributions legally due at year-end are assets.
+- [o] \$19,350,000
+  > Total assets of \$19,750,000 less total liabilities of \$400,000.
+- \$19,750,000
+  > This is total assets. Net position is what remains after the \$400,000 of accounts payable and benefits payable.
+
+Net position is assets less liabilities. Assets are \$450,000 + \$18,600,000 + \$700,000 = \$19,750,000, with investments at fair value and the receivable included under the accrual basis. Liabilities are \$90,000 + \$310,000 = \$400,000. Net position restricted for OPEB is \$19,350,000, and it must equal ending net position on the statement of changes in fiduciary net position.
+
+</MultipleChoice>
 
 ### Statement of Changes in Fiduciary Net Position {/* #statement-of-changes-in-fiduciary-net-position */}
 
@@ -232,6 +310,30 @@ Dr. Administrative Expenses[ded] 300,000
     Cr. Benefits Payable[l] 430,000
     Cr. Accounts Payable[l] 120,000
 ```
+
+<MultipleChoice>
+
+Bear City's pension trust fund pays retirees their June benefits on the third business day of July. At June 30, Year 2, the end of the fund's fiscal year, it owed retirees \$250,000 of June benefits. What entry should the pension trust fund record at June 30, Year 2?
+
+- Debit pension expense and credit net pension liability
+  > These accounts belong to Bear City as the employer, in its government-wide statements. The pension trust fund reports the plan's own additions, deductions, assets, and liabilities.
+- Debit net position and credit benefits payable
+  > The liability is right, but benefits reduce net position through the statement of changes, where they are reported as deductions. Charging net position directly would leave them out of the year's deductions.
+- No entry until the benefits are paid in July
+  > This is the cash basis. Fiduciary funds use the accrual basis, so benefits owed at year-end are deductions of the year in which they are due.
+- [o] Debit benefit payments and credit benefits payable
+  > The fund owes the June benefits at June 30, so under the accrual basis it records a deduction for benefit payments and a liability for benefits payable.
+
+Fiduciary funds use the accrual basis, so deductions are recognized when incurred. The June benefits are a deduction of the year ended June 30, Year 2, and a liability at that date:
+
+```journal
+Dr. Benefit Payments[ded] 250,000
+    Cr. Benefits Payable[l] 250,000
+```
+
+When the fund pays in July, it debits benefits payable and credits cash, with no further deduction. Pension expense and the net pension liability are Bear City's accounts as employer, reported in its government-wide statements, not in the plan.
+
+</MultipleChoice>
 
 ---
 

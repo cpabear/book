@@ -22,6 +22,23 @@ A company raises capital from lenders and from owners. Each source has a differe
 
 Debt is usually the cheapest source, for two reasons. Interest is tax-deductible, and lenders accept a lower return because they are paid before shareholders and have a claim on assets in liquidation. The catch is that each added dollar of debt raises the risk of financial distress, which eventually pushes up the cost of both debt and equity. The **optimal capital structure** is the mix that minimizes the weighted average cost of capital while keeping financial risk acceptable.
 
+<MultipleChoice>
+
+Cub Entertainment can finance a new arena with bonds, preferred stock, or common stock. Which of the following best explains why the bonds would usually be its cheapest source of capital?
+
+- [o] Interest is tax-deductible, and lenders rank ahead of owners
+  > The government in effect pays part of the interest through the deduction, and lenders accept a lower return because they are paid before shareholders and have a claim on assets in liquidation.
+- Bond interest can be skipped in a year when earnings fall short
+  > Interest is a mandatory payment, and missing it is a default. It is preferred and common dividends that the company has no legal obligation to pay.
+- Bondholders accept less because they share in the company's growth
+  > Lenders receive fixed interest, not a share of growth. Common shareholders share in growth and bear the most risk, which is why they require the highest return.
+- Each added dollar of debt lowers the risk of financial distress
+  > It works the other way: each added dollar of debt raises the risk of financial distress, which eventually pushes up the cost of both debt and equity.
+
+Debt is usually the cheapest source of capital for two reasons. Interest is tax-deductible, so its after-tax cost is lower than its stated rate, while preferred and common dividends are paid from after-tax income. And lenders take less risk than owners: they are paid first and have a claim on assets in liquidation, so they accept a lower return. The catch is that debt's fixed payments add financial risk, which is why the cheapest source cannot simply be used without limit.
+
+</MultipleChoice>
+
 ---
 
 ## Cost of Capital {/* #cost-of-capital */}
@@ -116,6 +133,23 @@ The dividend growth model is $k_e = D_1 \div P_0 + g$. For new shares, the compa
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Inc.'s common stock has a beta of 1.4. The risk-free rate is 4%, and the expected return on the market is 9%. Polar's bonds yield 6%, and its income tax rate is 25%. Using the capital asset pricing model, what is Polar's cost of common equity?
+
+- 8.25%
+  > This takes the cost of equity after tax, 11% × (1 - 25%). Dividends are not deductible, so only the cost of debt gets a tax adjustment.
+- 9.00%
+  > This is the expected market return, which is the cost of equity only for a stock with a beta of 1.0. Polar's beta of 1.4 means its stock carries more systematic risk than the market.
+- [o] 11.00%
+  > The market risk premium is 9% - 4% = 5%, so the cost of equity is 4% + 1.4 × 5% = 11%.
+- 16.60%
+  > This multiplies beta by the full 9% market return (12.6%) and then adds the 4% risk-free rate. CAPM multiplies beta by the market risk premium, the market return less the risk-free rate.
+
+CAPM gives the cost of equity as the risk-free rate plus beta times the market risk premium. The question gives the expected market return, so subtract the risk-free rate first: 9% - 4% = 5%. The cost of equity is 4% + 1.4 × 5% = 11%. The 6% bond yield and the 25% tax rate belong in the after-tax cost of debt, 6% × 75% = 4.5%, not in the cost of equity.
+
+</MultipleChoice>
+
 ### Cost of Preferred Stock {/* #cost-of-preferred-stock */}
 
 Preferred stock usually pays a fixed dividend with no maturity, so its cost is the dividend divided by the net proceeds from issuing it:
@@ -125,6 +159,23 @@ k_p = \frac{D_p}{P_p}
 $$
 
 $D_p$ is the annual preferred dividend and $P_p$ is the net issuance price. Preferred dividends are **not** tax-deductible, so there is no tax adjustment. A preferred share that pays \$7 a year and nets the company \$100 costs \$7 ÷ \$100 = 7%.
+
+<MultipleChoice>
+
+Panda Industries plans to issue preferred stock with a \$100 par value and an 8% annual dividend. It expects to sell the shares at \$96 each and to pay flotation costs of \$4 a share. Panda's income tax rate is 25%. What is Panda's cost of the new preferred stock?
+
+- 6.52%
+  > This takes the cost after tax, 8.70% × (1 - 25%). Preferred dividends are not tax-deductible, so there is no tax adjustment.
+- 8.00%
+  > This is the dividend rate on par value. The cost is the dividend divided by what Panda actually receives for each share.
+- 8.33%
+  > This divides by the \$96 selling price but ignores the \$4 of flotation costs. Panda nets only \$92 a share.
+- [o] 8.70%
+  > The dividend is 8% × \$100 = \$8, and Panda nets \$96 - \$4 = \$92 a share, so the cost is \$8 ÷ \$92 = 8.70%.
+
+The cost of preferred stock is the annual dividend divided by the net proceeds of issuing a share. The dividend is fixed by the par value, 8% × \$100 = \$8. The net proceeds are the \$96 price less \$4 of flotation costs, or \$92. The cost is \$8 ÷ \$92 = 8.70%. Because preferred dividends are paid from after-tax income, the 25% tax rate does not enter the calculation.
+
+</MultipleChoice>
 
 ### Weighted Average Cost of Capital (WACC) {/* #weighted-average-cost-of-capital-wacc */}
 
@@ -247,6 +298,23 @@ Lenders and analysts judge the risk in a capital structure with a handful of rat
 
 Capital structure decisions also affect **liquidity**, measured by working capital, the current ratio, and the quick ratio. New long-term debt raises cash and the current ratio at first. If the proceeds are spent on long-term assets, though, the cash is gone while the **current maturities** of the debt start to add to current liabilities. Always look at the repayment schedule of new debt, not just its total.
 
+<MultipleChoice>
+
+Moon Bear Outdoors has current assets of \$900,000 and current liabilities of \$450,000. It borrows \$1,000,000 on a five-year note, repayable in five equal annual principal installments of \$200,000, the first due one year from now, and immediately spends all of the proceeds on new equipment. Ignore interest. What is Moon Bear's current ratio right after these transactions?
+
+- 0.62
+  > This classifies the whole \$1,000,000 note as current. Only the \$200,000 installment due within a year is a current liability; the rest is long-term.
+- [o] 1.38
+  > Current assets are back to \$900,000 once the cash is spent, and current liabilities rise by the \$200,000 current maturity to \$650,000: \$900,000 ÷ \$650,000 = 1.38.
+- 2.00
+  > This is the ratio before the borrowing. It misses the \$200,000 of the note due within a year, which is a current liability as soon as the note is signed.
+- 2.92
+  > This keeps the \$1,000,000 of borrowed cash in current assets. The cash was spent on equipment, a long-term asset, so current assets are back to \$900,000.
+
+Borrowing long-term raises cash, and with it the current ratio, only while the cash is held. Once Moon Bear spends the proceeds on equipment, current assets return to \$900,000. Meanwhile the first \$200,000 installment is due within a year, so it is a current liability, and current liabilities rise to \$650,000. The current ratio falls from 2.00 to \$900,000 ÷ \$650,000 = 1.38, even though the new debt is mostly long-term.
+
+</MultipleChoice>
+
 ---
 
 ## Loan Covenants {/* #loan-covenants */}
@@ -294,6 +362,23 @@ Check each covenant and take the lower limit. Debt-to-equity: equity stays at \$
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+At December 31, Year 1, Kodiak Partners was in violation of the debt-to-equity covenant in its \$3,000,000 long-term loan, which made the loan callable by the lender. Kodiak has made every interest payment on time, and no principal is due until Year 5. Before Kodiak issued its Year 1 financial statements, the lender waived its right to demand repayment for 18 months from December 31, Year 1. How should Kodiak classify the loan in its December 31, Year 1, balance sheet?
+
+- As current, because the covenant was breached at the balance sheet date
+  > A violation at the balance sheet date normally makes callable debt current, but there is an exception: a waiver, obtained before the statements are issued, that lasts more than one year.
+- As current, because any covenant breach is a technical default
+  > A breach is a technical default, but classification turns on whether the lender can demand repayment within a year. The waiver takes that right away for 18 months.
+- As noncurrent, because every payment on the loan has been made on time
+  > Payment history does not decide the classification. Without the waiver, the loan would be current despite the on-time payments, because the lender could call it.
+- [o] As noncurrent, because the lender waived its right for over a year
+  > The lender gave up its right to demand repayment for more than one year from the balance sheet date, before the statements were issued, so the loan is not due within a year.
+
+When a covenant violation at the balance sheet date makes long-term debt callable, GAAP classifies the debt as current, because the lender could demand repayment at once. The exception applies when, before the statements are issued, the lender waives or loses the right to demand repayment for more than one year from the balance sheet date, or a grace period will probably cure the violation. Kodiak's 18-month waiver meets the exception, so the loan stays noncurrent and its working capital and current ratio are not hit by a reclassification.
+
+</MultipleChoice>
+
 ---
 
 ## Financing Strategies {/* #financing-strategies */}
@@ -310,6 +395,23 @@ When a company needs capital, management compares the alternatives against its t
 | EPS | Increases EPS if earnings on the funds exceed the cost of debt | Lowers EPS through more shares | No new shares |
 
 **Convertible securities** sit between the two. Convertible bonds or convertible preferred stock carry a lower coupon than straight debt because investors accept less current income in exchange for the chance to convert into common stock. The company gets cheaper financing now, at the risk of dilution later. They appeal to management that expects the stock price to rise.
+
+<MultipleChoice>
+
+Moon Bear Outdoors can raise \$5,000,000 by issuing either straight 10-year bonds at 7% or convertible 10-year bonds at 4.5%. Each \$1,000 convertible bond could be exchanged for 40 shares of common stock, which now trades at \$20. Moon Bear's income tax rate is 25%. Which of the following best explains the lower coupon on the convertible bonds?
+
+- Interest on convertible bonds is deductible, while interest on straight bonds is not
+  > Interest on both kinds of bonds is deductible, so taxes do not explain the difference in coupons.
+- Convertible bondholders are paid before straight bondholders in a liquidation
+  > The conversion feature does not give the bonds a higher claim on assets. The lower coupon pays for the option to convert, not for priority.
+- [o] Investors give up current income for the chance to share in a stock price rise
+  > The conversion option has value to investors, so they accept a lower coupon than on straight debt in exchange for the chance to convert into common stock.
+- The conversion feature protects existing shareholders against later dilution
+  > Conversion creates new common shares, so convertibles expose existing shareholders to dilution. That is the price the company pays for cheaper financing now.
+
+A convertible bond is a straight bond plus an option to exchange it for common stock. Investors pay for the option by accepting a lower coupon, here 4.5% rather than 7%. Moon Bear gets cheaper financing now, but if the stock rises well above the \$25 conversion price (\$1,000 ÷ 40 shares), the bonds will convert and the new shares will dilute existing shareholders. Convertibles appeal most to management that expects the stock price to rise.
+
+</MultipleChoice>
 
 ### Comparing Debt and Equity: EPS Analysis {/* #comparing-debt-and-equity-eps-analysis */}
 
@@ -359,6 +461,23 @@ Each choice flows through the statements differently. Debt adds a liability and 
 | EPS | Increases if earnings on the funds exceed the after-tax interest | Decreases from dilution unless earnings grow enough |
 | Current Ratio | Rises while proceeds are held as cash; falls as current maturities come due | Rises while proceeds are held as cash |
 
+<MultipleChoice>
+
+Grizzly Industries has stockholders' equity of \$4,000,000, no debt, and net income of \$600,000. It plans to borrow \$2,000,000 at 8% to buy equipment that will add \$240,000 a year to earnings before interest and taxes. Grizzly's income tax rate is 25%. Measuring return on equity against the \$4,000,000 of equity, what will Grizzly's return on equity be after the expansion?
+
+- 11.00%
+  > This divides net income of \$660,000 by total capital of \$6,000,000, debt included. Return on equity measures income against the owners' investment only.
+- [o] 16.50%
+  > Net income rises by (\$240,000 - \$160,000) × 75% = \$60,000, to \$660,000, and \$660,000 ÷ \$4,000,000 = 16.5%.
+- 17.00%
+  > This adds the \$80,000 of added pretax income without taxing it. At a 25% tax rate, net income rises by only \$60,000.
+- 19.50%
+  > This adds the new earnings after tax (\$240,000 × 75% = \$180,000) but leaves out the \$160,000 of interest on the new debt.
+
+The new equipment earns \$240,000 before interest and taxes, and the debt costs \$2,000,000 × 8% = \$160,000 of interest, so pretax income rises \$80,000 and net income \$60,000, to \$660,000. Return on equity rises from 15% to \$660,000 ÷ \$4,000,000 = 16.5%. It rises because the new assets earn 9% after tax (\$180,000 ÷ \$2,000,000), more than the 6% after-tax cost of the debt. The price is more risk: debt-to-equity goes from 0 to 0.5, and net income now swings more with operating income.
+
+</MultipleChoice>
+
 ---
 
 ## Modigliani-Miller and the Trade-Off Theory {/* #modigliani-miller-and-the-trade-off-theory */}
@@ -371,3 +490,20 @@ The Modigliani-Miller (M&M) propositions are the theoretical starting point for 
 | **With taxes** | Corporate taxes exist | Debt adds value through the **interest tax shield**; in theory the optimal structure is all debt |
 
 Real companies do not borrow without limit, and the **trade-off theory** explains why. The tax benefit of debt must be weighed against the rising expected costs of **financial distress**: bankruptcy costs, conflicts between lenders and owners, and lost flexibility. The optimal structure is where the marginal benefit of the tax shield equals the marginal cost of distress. The exam tests this intuition, not M&M calculations.
+
+<MultipleChoice>
+
+Sloth Security's board is debating how much debt the company should carry. Under the trade-off theory, at what point does Sloth reach its optimal capital structure?
+
+- [o] Where the marginal tax benefit of debt equals the marginal cost of distress
+  > The trade-off theory weighs the tax shield of each added dollar of debt against the rising expected costs of financial distress. The optimum is where the two are equal at the margin.
+- Where it is financed entirely with debt, which maximizes the interest tax shield
+  > This is the conclusion of M&M with corporate taxes and no costs of distress. The trade-off theory adds those costs, which is why real companies stop well short of all debt.
+- Where it has no debt and so faces no risk of financial distress at all
+  > Avoiding debt gives up the interest tax shield. Under the trade-off theory, some debt adds value until the costs of distress catch up with the tax benefit.
+- Where the debt-equity mix no longer has any effect on the value of the firm
+  > This is M&M without taxes, in perfect markets with no bankruptcy costs, where capital structure is irrelevant at every mix.
+
+Modigliani and Miller showed that without taxes, capital structure does not affect firm value, and that with corporate taxes, debt adds value through the interest tax shield, so in theory the best structure is all debt. The trade-off theory explains why companies do not borrow without limit: each added dollar of debt raises the expected costs of financial distress, such as bankruptcy costs, conflicts between lenders and owners, and lost flexibility. The optimal structure balances the two at the margin.
+
+</MultipleChoice>

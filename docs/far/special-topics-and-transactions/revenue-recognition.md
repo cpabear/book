@@ -28,6 +28,23 @@ A **contract** is an agreement that creates enforceable rights and obligations. 
 
 If a contract does not meet all five criteria, any consideration received is recorded as a **liability**. It becomes revenue only when the criteria are later met, or when the consideration received is nonrefundable and the entity's obligations have ended: for example, the contract has been terminated, or the entity has transferred everything it promised and collected substantially all of the consideration.
 
+<MultipleChoice>
+
+Panda Industries has agreed to build and deliver custom equipment to a customer. Which of the following, by itself, would keep the agreement from being accounted for as a contract with a customer under ASC 606?
+
+- The customer has not paid anything and will pay only after delivery
+  > Payment after delivery is an ordinary payment term. The criterion is that payment terms can be identified, not that the customer has already paid.
+- The parties approved the agreement orally rather than in writing
+  > A contract may be approved in writing, orally, or by customary business practice. What matters is that both parties have approved it and are committed to perform.
+- Part of the price is a bonus that depends on an early delivery date
+  > A performance bonus is variable consideration, estimated in Step 3 when the transaction price is determined. It does not stop the agreement from being a contract.
+- [o] Collection of substantially all of the price is not probable
+  > Probable collection of substantially all of the consideration is one of the five criteria. Without it, any amounts received are recorded as a liability until the criteria are met or the obligations end.
+
+An agreement is a contract under ASC 606 only when all five criteria are met: approval and commitment by both parties, identifiable rights, identifiable payment terms, commercial substance, and probable collection of substantially all of the consideration. Oral approval, payment after delivery, and a bonus for early delivery are all consistent with those criteria. Doubtful collection is not, so Panda would record any cash it received as a liability rather than revenue.
+
+</MultipleChoice>
+
 ### Contract Combination {/* #contract-combination */}
 
 Two or more contracts entered into at or near the same time with the same customer are **combined** if any of the following applies: they were negotiated as a package with a single commercial objective, the price in one depends on the price or performance of the other, or the goods or services promised in them are a single performance obligation.
@@ -159,6 +176,23 @@ Noncash consideration, such as goods, services, or shares received from the cust
 
 ASU 2025-07, eligible for testing January 1, 2027, addresses payment in equity instruments. When an entity receives shares or share options from a customer as payment, it applies this Topic 606 noncash consideration guidance, and not the derivatives guidance (ASC 815) or the equity securities guidance (ASC 321), until its right to receive or keep the instruments is unconditional. Only then does the entity account for them as an investment under that other guidance. For example, Polar Co. agrees to provide a year of consulting in exchange for 1,000 shares of its customer's stock, worth \$20 per share at contract inception. The transaction price is \$20,000, recognized as Polar performs, and a rise or fall in the share price does not change it. Once Polar's right to the shares is unconditional, it accounts for them as an equity investment under ASC 321.
 
+<MultipleChoice>
+
+On April 1, Year 1, Polar Co. agreed to provide a customer with one year of consulting services in exchange for 2,000 shares of the customer's stock, which Polar will receive when the work is finished. The shares were worth \$15 each at contract inception and \$18 each at December 31, Year 1. Polar's standalone selling price for the services is \$28,000. Polar performs the services evenly over the year. What amount of revenue should Polar recognize for Year 1?
+
+- \$21,000
+  > This measures the contract at Polar's standalone selling price. That is used only when the fair value of the noncash consideration cannot be reasonably estimated, and the shares' value is known.
+- [o] \$22,500
+  > The transaction price is the shares' \$30,000 fair value at contract inception (2,000 × \$15), and Polar has performed 9 of the 12 months.
+- \$27,000
+  > This measures the shares at their December 31 price. Noncash consideration is measured at fair value at contract inception, and later changes in the share price do not change the transaction price.
+- \$30,000
+  > This recognizes the whole transaction price in Year 1. Polar performs over the year, so it recognizes revenue as it performs: 9 of 12 months by December 31.
+
+Noncash consideration is measured at its fair value at contract inception: 2,000 × \$15 = \$30,000. The rise to \$18 comes only from the form of the consideration, a share price, so it does not change the transaction price. Polar satisfies its obligation evenly over the year, and by December 31, Year 1, it has performed for 9 months, so Year 1 revenue is \$30,000 × 9/12 = \$22,500.
+
+</MultipleChoice>
+
 ### Consideration Payable to a Customer {/* #consideration-payable-to-a-customer */}
 
 Payments to a customer, such as slotting fees or cooperative advertising allowances, **reduce the transaction price** unless they are for a **distinct good or service** the entity receives from the customer. Even then, any amount paid above the fair value of that good or service reduces the transaction price, and if the fair value cannot be reasonably estimated, the whole payment does.
@@ -205,6 +239,23 @@ The best evidence of SSP is the **observable price** when the entity sells the g
 | Expected cost plus margin | Forecast costs and add an appropriate margin |
 | Residual approach | Total transaction price minus the observable SSPs of the other goods or services; allowed only if SSP is highly variable or uncertain |
 
+<MultipleChoice>
+
+Bear Co. sells a package of hardware, a software license, and two years of support for \$150,000. Bear regularly sells the hardware separately for \$90,000 and the support separately for \$20,000. It sells the license to different customers for widely varying amounts, so its standalone selling price is highly uncertain; the license's list price is \$70,000. Bear estimates the license's standalone selling price by the residual approach. What amount of the transaction price should Bear allocate to the license?
+
+- [o] \$40,000
+  > The residual approach subtracts the observable standalone selling prices of the hardware and support from the total price: \$150,000 - \$90,000 - \$20,000.
+- \$58,333
+  > This allocates the price in proportion to the hardware and support prices and the license's list price (\$150,000 × \$70,000 ÷ \$180,000). A list price is not an observable standalone selling price, and Bear uses the residual approach.
+- \$60,000
+  > This subtracts only the hardware's price. The support also has an observable standalone selling price, so it is subtracted too.
+- \$70,000
+  > This uses the license's list price. A list price is not evidence of what customers pay, and the license's standalone selling price is highly uncertain.
+
+The residual approach is allowed only when a standalone selling price is highly variable or uncertain, as the license's is. The license's standalone selling price is the total transaction price less the observable standalone selling prices of the other goods and services: \$150,000 - \$90,000 - \$20,000 = \$40,000. The hardware is allocated \$90,000 and the support \$20,000.
+
+</MultipleChoice>
+
 ### Allocating Discounts {/* #allocating-discounts */}
 
 A discount is allocated to **all** performance obligations proportionally, unless the entity has observable evidence that the discount relates entirely to one or more (but not all) of them.
@@ -216,6 +267,23 @@ Grizzly Inc. enters a \$120,000 contract for equipment and installation. The SSP
 | Equipment | \$100,000 | 71.4% | \$85,714 |
 | Installation | \$40,000 | 28.6% | \$34,286 |
 | **Total** | **\$140,000** | **100%** | **\$120,000** |
+
+<MultipleChoice>
+
+Grizzly Inc. sells products A, B, and C to a customer for \$120,000. Their standalone selling prices are \$40,000 for A, \$55,000 for B, and \$45,000 for C, a total of \$140,000. Grizzly regularly sells A on its own for \$40,000 and regularly sells B and C together for \$80,000. Each product is a separate performance obligation. What amount of the transaction price should Grizzly allocate to product B?
+
+- \$35,000
+  > This assigns the whole \$20,000 discount to product B. The evidence ties the discount to B and C together, so it is shared by the two in proportion to their standalone selling prices.
+- [o] \$44,000
+  > The discount belongs to the B and C bundle, so A gets its \$40,000, and B gets \$55,000 ÷ \$100,000 of the \$80,000 left for B and C.
+- \$47,143
+  > This spreads the discount over all three products (\$120,000 × \$55,000 ÷ \$140,000). A discount is allocated proportionally only when there is no observable evidence that it belongs to some of the obligations.
+- \$55,000
+  > This is product B's standalone selling price, which ignores the discount. The \$120,000 transaction price is less than the \$140,000 total of standalone selling prices, so some obligations must get less.
+
+The \$20,000 discount equals the discount Grizzly regularly gives on B and C sold together (\$100,000 - \$80,000), and A is regularly sold alone at its full price. That is observable evidence that the discount relates entirely to B and C, so A is allocated \$40,000 and B and C share \$80,000 in proportion to their standalone selling prices: B gets \$80,000 × \$55,000 ÷ \$100,000 = \$44,000, and C gets \$36,000.
+
+</MultipleChoice>
 
 ### Allocating Variable Consideration {/* #allocating-variable-consideration */}
 
@@ -575,11 +643,45 @@ In a bill-and-hold arrangement, the customer obtains control of goods the seller
 
 In a **consignment**, an entity (the consignor) delivers a product to a dealer (the consignee) to hold until a third-party customer buys it. The consignor keeps control until the ultimate sale, so delivery to the consignee is not a sale. The consignor recognizes revenue when the consignee sells to the end customer (or when a defined holding period expires). Indicators of a consignment are that the consignor controls the product until a specified event, can require its return or transfer it to another dealer, and the consignee has no unconditional obligation to pay for it.
 
+<MultipleChoice>
+
+On November 1, Year 1, Bear Co. shipped 100 units of a product, which cost Bear \$300 each, to Polar Co. on consignment. Polar sells the units to its customers for \$500 each, keeps a 10% commission, and may return any unsold units to Bear. By December 31, Year 1, Polar had sold 60 units to its customers and had remitted \$18,000 to Bear for 40 of them. What amount should Bear report as revenue from the consignment for Year 1?
+
+- \$18,000
+  > This is the cash Polar has remitted. Bear recognizes revenue when Polar sells to the end customer, whether or not Polar has paid Bear yet.
+- \$27,000
+  > This reports revenue net of Polar's commission. Bear sells the units to the end customers, so it reports the full selling price as revenue and the commission as an expense.
+- [o] \$30,000
+  > Bear keeps control until Polar sells to an end customer, and Polar had sold 60 units at \$500 each by year-end.
+- \$50,000
+  > This treats shipment to Polar as a sale. A consignee holds the goods for the consignor, so control has not passed until the end customer buys them.
+
+Delivery to a consignee is not a sale: Bear keeps control of the units, Polar may return them, and Polar has no unconditional obligation to pay for them. Bear recognizes revenue when Polar sells to its customers: 60 × \$500 = \$30,000. Polar's 10% commission, \$3,000, is a selling expense of Bear's, and Bear's cost of goods sold is 60 × \$300 = \$18,000. The 40 unsold units remain in Bear's inventory at \$12,000, and the \$9,000 Polar still owes for the units sold is a receivable.
+
+</MultipleChoice>
+
 ### Warranties {/* #warranties */}
 
 An **assurance-type warranty** (assuring the product works as agreed) is not a separate performance obligation; its expected cost is accrued as a liability at the point of sale. A **service-type warranty** (sold separately, or providing a service beyond assurance) is a separate performance obligation, so part of the transaction price is allocated to it and recognized over the coverage period. A warranty is more likely to be a service-type warranty if it is **not** required by law, its coverage period is **long**, or it promises **specified tasks** beyond fixing defects. The journal entries for both kinds are shown in [Contingencies and Commitments](../liabilities/contingencies-and-commitments.md#warranties).
 
 Polar Co. sells a laptop for \$1,200 with a standard 1-year warranty (assurance-type) and offers an optional 2-year extended warranty for \$150 (service-type). The \$1,200 is recognized at the point of sale, along with an accrual for estimated costs under the standard warranty. The \$150 is recognized ratably over the 2-year extended period.
+
+<MultipleChoice>
+
+On October 1, Year 1, Polar Co. sold 400 laptops for \$1,200 each, the laptops' standalone selling price. Each laptop comes with a standard 1-year warranty that assures it works as specified; Polar expects the standard warranty to cost \$20 per laptop. In addition, 100 of the customers bought a 2-year extended warranty, beginning on the date of sale and covering accidental damage, for \$150 each, its standalone selling price. What amount, if any, should Polar report as a contract liability for these sales at December 31, Year 1?
+
+- \$0
+  > This recognizes the extended warranty revenue at the point of sale. A warranty sold separately is a service-type warranty, a separate performance obligation satisfied over its 2-year coverage period.
+- \$1,875
+  > This is the part of the extended warranty revenue earned by December 31 (3 of 24 months). The contract liability is the part not yet earned.
+- \$8,000
+  > This is the expected cost of the standard warranties, which Polar accrues as a warranty liability when it sells the laptops. That is a cost accrual, not consideration received for a service not yet performed.
+- [o] \$13,125
+  > The \$15,000 received for the extended warranties is earned evenly over 24 months; after 3 months, 21 months' worth remains unearned.
+
+The standard warranty is an assurance-type warranty, so it is not a separate performance obligation: the \$480,000 for the laptops is revenue at the point of sale, and Polar accrues the \$8,000 expected cost as a warranty liability. The extended warranty is sold separately, so it is a service-type warranty and a separate performance obligation. Polar received 100 × \$150 = \$15,000 for it and recognizes that amount over the 24-month coverage period. By December 31, Year 1, it has earned \$15,000 × 3/24 = \$1,875, and the remaining \$13,125 is a contract liability.
+
+</MultipleChoice>
 
 ### Customer Right of Return {/* #customer-right-of-return */}
 
@@ -605,6 +707,35 @@ Dr. Right of return asset[a]    15,000
 
 Total cost is \$500,000 × 60% = \$300,000. The cost of the expected returns is \$25,000 × 60% = \$15,000, which becomes the right of return asset.
 
+<MultipleChoice>
+
+In December, Year 1, Grizzly Inc. sold \$800,000 of merchandise on account. Customers may return the merchandise for a full refund within 60 days, and from experience Grizzly expects 4% to be returned. Its cost is 70% of the selling price, and returned goods can be resold at a profit. No goods had been returned by December 31, Year 1. What amount should Grizzly report as sales revenue from these sales for Year 1?
+
+- [o] \$768,000
+  > Grizzly recognizes the consideration it expects to keep: the \$800,000 billed less the \$32,000 it expects to refund.
+- \$777,600
+  > This reduces revenue only by the \$22,400 cost of the goods expected to be returned. Revenue is reduced by the full \$32,000 expected refund, and the cost of those goods becomes a separate asset.
+- \$790,400
+  > This nets the \$32,000 refund liability against the \$22,400 asset for goods expected back. The two are reported separately, and revenue excludes the whole expected refund.
+- \$800,000
+  > This ignores the expected returns. When customers have a right of return, revenue includes only the consideration the entity expects to be entitled to keep.
+
+Grizzly expects to refund \$800,000 × 4% = \$32,000, so it recognizes \$768,000 of revenue and a \$32,000 refund liability. It also records an asset for its right to recover the goods expected back, at their \$22,400 cost (\$32,000 × 70%), and reduces cost of goods sold by the same amount:
+
+```journal
+Dr. Accounts receivable[a] 800,000
+    Cr. Sales revenue[r] 768,000
+    Cr. Refund liability[l] 32,000
+```
+
+```journal
+Dr. Cost of goods sold[x] 537,600
+Dr. Right of return asset[a] 22,400
+    Cr. Inventory[a] 560,000
+```
+
+</MultipleChoice>
+
 ### Customer Options and Gift Cards {/* #customer-options-and-gift-cards */}
 
 An option to buy more goods or services later, such as loyalty points or a discount voucher, is a separate performance obligation only if it gives the customer a **material right**: a benefit the customer would not get without entering into the contract, such as a discount larger than the one other customers receive. Part of the transaction price is allocated to the material right based on relative SSP, and that part is recognized when the customer uses the option or it expires.
@@ -619,6 +750,28 @@ Cub Entertainment sells \$10,000 of gift cards and expects \$1,000 (10%) never t
 Dr. Contract liability[l]       5,000
     Cr. Revenue[r]                     5,000
 ```
+
+<MultipleChoice>
+
+During Year 1, Cub Entertainment sold \$250,000 of gift cards. Cub expects 10% of the value of the cards never to be redeemed, and no unclaimed property law requires it to remit unredeemed amounts, so it expects to be entitled to the breakage. Customers redeemed \$90,000 of the cards during Year 1. What amount should Cub report as a contract liability for the gift cards at December 31, Year 1?
+
+- \$135,000
+  > This recognizes all \$25,000 of expected breakage in Year 1. Breakage the entity expects to be entitled to is recognized in proportion to the pattern of redemptions, and only 40% of the expected redemptions have occurred.
+- [o] \$150,000
+  > Redemptions of \$90,000 are 40% of the \$225,000 Cub expects to be redeemed, so it also recognizes 40% of the \$25,000 of expected breakage, \$10,000.
+- \$151,000
+  > This measures progress against all \$250,000 of cards sold (36%) rather than the \$225,000 expected to be redeemed (40%), so it recognizes only \$9,000 of breakage.
+- \$160,000
+  > This recognizes no breakage until the cards expire. That approach applies only when the entity does not expect to be entitled to breakage; Cub does.
+
+Cub expects \$250,000 × 90% = \$225,000 of cards to be redeemed and \$25,000 to go unredeemed. Redemptions to date are \$90,000 ÷ \$225,000 = 40% of the expected total, so Cub recognizes \$10,000 of breakage along with the \$90,000 redeemed, for \$100,000 of revenue. The contract liability is \$250,000 - \$100,000 = \$150,000.
+
+```journal
+Dr. Contract liability[l] 100,000
+    Cr. Revenue[r] 100,000
+```
+
+</MultipleChoice>
 
 ---
 

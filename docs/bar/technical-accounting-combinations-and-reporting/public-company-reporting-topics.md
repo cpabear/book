@@ -52,6 +52,23 @@ A company that is not a smaller reporting company includes in its annual filing 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Inc., an SEC registrant, completes a significant acquisition and must file pro forma financial information showing how the acquisition would have affected its historical financial statements. Which article of Regulation S-X sets the requirements for that pro forma information?
+
+- Article 3
+  > Article 3 sets which financial statements are required and for which periods. Pro forma information has an article of its own.
+- Article 8
+  > Article 8 covers the financial statements of smaller reporting companies, which may present two years of each statement instead of three.
+- Article 10
+  > Article 10 covers interim financial statements, such as those in Form 10-Q.
+- [o] Article 11
+  > Article 11 covers pro forma financial information, which is typically required after a significant acquisition.
+
+Regulation S-X governs the form and content of the financial statements filed with the SEC, and its articles divide the subject. Article 3 sets the statements and periods required, Article 8 gives smaller reporting companies their scaled requirements, Article 10 covers interim statements, and Article 11 covers pro forma financial information, which shows how a transaction such as a significant acquisition would have affected the historical statements.
+
+</MultipleChoice>
+
 ---
 
 ## Regulation S-K: Everything Around the Financial Statements {/* #regulation-s-k-everything-around-the-financial-statements */}
@@ -74,6 +91,40 @@ A company that is not a smaller reporting company includes in its annual filing 
 Two recent changes are worth knowing. Item 106, adopted in 2023, added annual cybersecurity disclosures to Form 10-K, together with a new Form 8-K Item 1.05 for material cybersecurity incidents. And the SEC's 2020 amendments **eliminated** Item 301 (selected financial data), so older materials that list a five-year selected data table are out of date.
 
 Some SEC rules you may read about are not in force, and proposals are not tested. The climate disclosure rules adopted in March 2024 (Regulation S-K Subpart 1500 and Regulation S-X Article 14) were stayed during litigation and never took effect; the SEC stopped defending them in 2025 and proposed rescinding them in May 2026. Also in May 2026, the SEC proposed letting companies file semiannual reports on a new Form 10-S instead of quarterly 10-Qs, and simplifying filer status categories. As of late 2026 none of these proposals has been adopted, so learn the current rules.
+
+<MultipleChoice>
+
+Bear Co. is preparing its annual report on Form 10-K. Which of the following parts of the filing is governed by Regulation S-K rather than Regulation S-X?
+
+- The balance sheets at the two most recent year-ends
+  > The financial statements, including which balance sheets are presented, are governed by Regulation S-X.
+- [o] The quantitative disclosures about market risk
+  > Quantitative and qualitative disclosures about market risk are Regulation S-K Item 305 (Form 10-K Item 7A). They contain numbers, but they are disclosures around the financial statements, not part of them.
+- The notes to the consolidated financial statements
+  > The notes are part of the financial statements, so their form and content fall under Regulation S-X.
+- The schedule of valuation and qualifying accounts
+  > Supporting schedules, such as valuation and qualifying accounts, are covered by Regulation S-X Article 12.
+
+Regulation S-X governs the financial statements themselves: their form and content, the notes, the periods presented, and the supporting schedules. Regulation S-K governs everything around them, such as the business description, risk factors, MD&A, and market risk. The market risk disclosures are quantitative, but they describe the company's exposure to changes in rates and prices outside the financial statements.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries, an SEC registrant, determines that a cybersecurity incident it suffered is material. Under the SEC's cybersecurity disclosure rules, how must Panda report the incident?
+
+- [o] On Form 8-K, under Item 1.05
+  > A material cybersecurity incident is reported currently on Form 8-K under Item 1.05, within four business days after Panda determines that the incident is material.
+- In its next Form 10-K, under Item 106
+  > Item 106 requires annual disclosure of the company's processes for managing cybersecurity risk, the board's oversight, and management's role. A material incident cannot wait for the annual report.
+- In the risk factors section of its next Form 10-K
+  > Risk factors (Item 105) describe what makes an investment speculative or risky. An incident that has already occurred and is material is reported currently on Form 8-K.
+- In MD&A in its next quarterly report on Form 10-Q
+  > A periodic report is too late. The SEC's rules require a current report on Form 8-K for a material cybersecurity incident.
+
+The SEC's cybersecurity rules have two parts. Regulation S-K Item 106 requires annual disclosures in Form 10-K about how the company assesses and manages cybersecurity risk, how the board oversees it, and management's role. Form 8-K Item 1.05 requires a current report of a material cybersecurity incident, filed within four business days after the company determines that the incident is material.
+
+</MultipleChoice>
 
 ### MD&A (Item 303) {/* #mda-item-303 */}
 
@@ -99,6 +150,23 @@ Bear Co., a large accelerated filer, is drafting management's discussion and ana
   > MD&A must discuss critical accounting estimates: estimates that involve a significant level of uncertainty and have had or are reasonably likely to have a material effect, with why they are uncertain and how sensitive they are.
 
 MD&A (Item 303) presents the company's financial condition and results through the eyes of management: liquidity and capital resources, results of operations, and critical accounting estimates, with emphasis on known trends, events, and uncertainties. Executive compensation (Item 402) and cybersecurity (Item 106) are separate Regulation S-K items, and the five-year selected financial data table (Item 301) no longer exists.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc., an SEC registrant, has material off-balance-sheet arrangements, including guarantees of its suppliers' bank loans. Under Regulation S-K Item 303 as currently in effect, where in its MD&A should Grizzly discuss these arrangements?
+
+- In a separate off-balance-sheet section
+  > A separate section for off-balance-sheet arrangements was required before the SEC amended Item 303. They are now discussed within liquidity and capital resources.
+- [o] Within liquidity and capital resources
+  > Item 303 calls for off-balance-sheet arrangements to be discussed as part of liquidity and capital resources, along with material cash requirements from known contractual and other obligations.
+- Within critical accounting estimates
+  > Critical accounting estimates are estimates that involve significant uncertainty and are reasonably likely to have a material effect. Arrangements that affect liquidity are discussed elsewhere.
+- In a contractual obligations table
+  > The SEC's amendments to Item 303 eliminated the contractual obligations table. Material cash requirements, including those that arrangements like these guarantees could create, are discussed within liquidity and capital resources.
+
+MD&A covers liquidity and capital resources, results of operations, and critical accounting estimates. Under the current Item 303, off-balance-sheet arrangements do not get a section of their own: they are discussed as part of liquidity and capital resources, where the company explains its material cash requirements and the commitments that could affect its liquidity. Older materials that show a separate off-balance-sheet section or a contractual obligations table are out of date.
 
 </MultipleChoice>
 
@@ -137,6 +205,23 @@ Polar Inc. files its annual report on Form 10-K with the SEC, with its financial
   > XBRL tagging is not covered by the auditor's opinion on the financial statements.
 
 XBRL is an XML-based standard for tagging financial data so software can read it. Inline XBRL embeds the tags in the HTML filing itself, in place of a human-readable document plus a separate XBRL exhibit. Filers tag the financial statements, notes, and cover page with elements from the FASB's U.S. GAAP Financial Reporting Taxonomy, creating extension elements only when no standard element fits. The tags are not covered by the auditor's opinion.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. tags its segment note in Inline XBRL, reporting revenue for each of its three reportable segments. Which component of the U.S. GAAP Financial Reporting Taxonomy lets Polar break the Revenues element down by segment?
+
+- Labels
+  > Labels are the human-readable names of elements. They do not break a value down.
+- References
+  > References link an element to the authoritative literature, such as the ASC paragraph that requires it.
+- Calculation relationships
+  > Calculation relationships show how elements add up, such as current assets summing to total current assets. They do not split one element by segment.
+- [o] Dimensions
+  > Dimensions are axes for breaking data down, such as by segment or geographic area, so the same Revenues element can carry a value for each segment.
+
+A taxonomy is a dictionary of standardized elements, with labels, references, calculation relationships, presentation relationships, and dimensions. Dimensions let a filer report one concept, such as revenue, along an axis such as segment or geographic area, without creating a separate element for each segment. Using the standard element with a dimension also keeps Polar's data comparable with other filers'.
 
 </MultipleChoice>
 
@@ -187,6 +272,23 @@ Before applying the quantitative tests, two or more operating segments **may be 
 
 For example, if Bear Co.'s East Region and West Region both sell commercial insurance to mid-sized businesses through independent agents, under the same regulations and with similar margins, Bear Co. may report them as one "Commercial Insurance" segment.
 
+<MultipleChoice>
+
+Panda Industries, a public entity, has two operating segments, Northern and Southern. Both make the same frozen foods in similar plants, ship them through the same independent distributors, operate under the same food safety regulations, and have similar long-term gross margins. Which additional fact would prevent Panda from aggregating the two segments into one reportable segment?
+
+- [o] Northern sells to grocery chains, and Southern to school districts
+  > Aggregation requires the segments to be similar in each of the five qualitative areas, including the type or class of customer. Grocery chains and school districts are different classes of customer.
+- Southern's revenue is about three times Northern's revenue
+  > Size is not one of the aggregation criteria. Segments with similar economic and qualitative characteristics may be aggregated whatever their relative size.
+- Each of the two segments has its own segment manager
+  > Separate managers are common for separate operating segments, and management structure is not one of the aggregation criteria.
+- Southern meets one of the 10% tests on its own, but Northern does not
+  > Aggregation is considered before the quantitative tests, and segments that meet the criteria may be combined even if one of them would be reportable on its own.
+
+Two or more operating segments may be aggregated if aggregation is consistent with the objective of ASC 280, they have similar economic characteristics, and they are similar in each of five qualitative areas: products and services, production processes, type or class of customer, distribution methods, and regulatory environment. Northern and Southern match on everything except their customers, and a difference in any one area prevents aggregation. Relative size, separate management, and the results of the 10% tests are not criteria.
+
+</MultipleChoice>
+
 ### The Quantitative Tests {/* #the-quantitative-tests */}
 
 An operating segment is a **reportable segment**, and must be reported separately, if it meets **any one** of three 10% tests:
@@ -236,6 +338,23 @@ Bear's consolidated revenue is \$7,000,000. What amount of additional external r
   > This takes 75% of \$7,700,000, a base that wrongly includes \$700,000 of intersegment revenue. Consolidated revenue, \$7,000,000, already excludes intersegment sales.
 
 The reportable segments' external revenue is \$2,600,000 + \$1,500,000 + \$900,000 = \$5,000,000. The 75% test requires 75% × \$7,000,000 = \$5,250,000. Bear falls \$250,000 short, so it must treat more operating segments as reportable, even though they fail every 10% test, until their added external revenue is at least \$250,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co., a public entity, has six operating segments. For Year 2, they earned \$8,000,000 of revenue from external customers and \$1,500,000 from sales to one another. Bear's corporate headquarters, which is not an operating segment, earned \$200,000 of incidental rental revenue from outside tenants, so Bear's consolidated revenue is \$8,200,000. Under the revenue test, a segment is reportable if its revenue is at least what amount?
+
+- \$800,000
+  > This leaves out intersegment sales. The revenue test compares each segment's revenue, including intersegment sales, with the combined revenue of all operating segments, also including intersegment sales.
+- \$820,000
+  > This uses consolidated revenue, which excludes intersegment sales and includes the headquarters' revenue. The base is the combined revenue of the operating segments.
+- [o] \$950,000
+  > The combined revenue of all operating segments, including intersegment sales, is \$9,500,000, and 10% of it is \$950,000.
+- \$970,000
+  > This adds the headquarters' rental revenue to the base. Headquarters is not an operating segment, so its revenue is not part of combined segment revenue.
+
+Under the revenue test, an operating segment is reportable if its revenue, including intersegment sales, is at least 10% of the combined revenue, external and intersegment, of all operating segments: 10% × (\$8,000,000 + \$1,500,000) = \$950,000. Intersegment sales count here but not in the 75% test, which compares the reportable segments' external revenue with consolidated revenue. The headquarters' incidental revenue is in neither segment total; it is a reconciling item between segment revenue and consolidated revenue.
 
 </MultipleChoice>
 
@@ -298,6 +417,33 @@ The profit or loss test compares the absolute amount of each segment's result wi
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Kodiak Corp., a public entity, has five operating segments. All revenue is from external customers. For Year 2:
+
+| Segment | Revenue | Profit (loss) | Assets |
+|---|---:|---:|---:|
+| North | \$6,800,000 | \$900,000 | \$13,600,000 |
+| South | 1,000,000 | 200,000 | 1,900,000 |
+| East | 500,000 | (150,000) | 1,500,000 |
+| West | 400,000 | 110,000 | 1,800,000 |
+| Central | 300,000 | (30,000) | 1,200,000 |
+
+Which of Kodiak's segments are reportable segments?
+
+- North only
+  > This requires a segment to meet all three 10% tests. A segment is reportable if it meets any one of them, so South (revenue and profit) and East (loss) are reportable as well.
+- North and South
+  > This leaves out East because it reported a loss. The profit or loss test uses the absolute amount, and East's \$150,000 loss exceeds the \$121,000 threshold.
+- [o] North, South, and East
+  > North meets all three tests, South meets the revenue and profit tests, and East's \$150,000 loss meets the profit or loss test. West and Central meet none.
+- North, South, East, and West
+  > This sets the profit or loss threshold at 10% of the net result of \$1,030,000, or \$103,000, which West's \$110,000 profit meets. The base is the greater of combined profits (\$1,210,000) or combined losses (\$180,000), so the threshold is \$121,000.
+
+The thresholds are 10% of combined revenue of \$9,000,000, or \$900,000; 10% of the greater of combined profits (\$900,000 + \$200,000 + \$110,000 = \$1,210,000) or combined losses (\$150,000 + \$30,000 = \$180,000), or \$121,000; and 10% of combined assets of \$20,000,000, or \$2,000,000. North meets all three, South meets the revenue and profit tests (its assets fall just short), and East meets only the profit or loss test, which is enough. West's \$110,000 profit and Central's \$30,000 loss are below \$121,000, and neither meets another test. The three reportable segments have \$8,300,000 of the \$9,000,000 of revenue, more than 75%, so no others need to be added.
+
+</MultipleChoice>
+
 ---
 
 ## Required Segment Disclosures {/* #required-segment-disclosures */}
@@ -349,6 +495,23 @@ Significant segment expenses are the categories regularly provided to the CODM a
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Grizzly Inc., a public entity, manages its business as a single operating segment. Its chief executive officer, the chief operating decision maker (CODM), reviews consolidated net income and receives monthly reports that show cost of sales and selling expenses separately. Under the expanded segment disclosure requirements, which of the following is true of Grizzly's segment disclosures?
+
+- It is exempt, because it has only one reportable segment
+  > A public entity with a single reportable segment is not exempt. The expanded requirements state that it must provide all of the segment disclosures.
+- [o] It provides all segment disclosures, including significant expenses
+  > A public entity with one reportable segment must provide all of the segment disclosures, including the significant segment expenses regularly provided to the CODM, here cost of sales and selling expenses.
+- It provides only entity-wide disclosures, such as major customers
+  > Entity-wide disclosures are required, but they are not enough. A single-segment entity also discloses its measure of segment profit or loss, significant expenses, and the other segment disclosures.
+- It discloses significant expenses annually but not in interim periods
+  > The significant expense and other segment item disclosures apply in interim periods as well as annually.
+
+The expanded segment disclosures apply in full to a public entity with only one reportable segment. Grizzly discloses its measure of segment profit or loss (here consolidated net income), the significant expense categories regularly provided to the CODM (cost of sales and selling expenses), other segment items, the CODM's title and position, and how the CODM uses the measure, in both annual and interim periods.
+
+</MultipleChoice>
+
 ### The Full Set of Disclosures {/* #the-full-set-of-disclosures */}
 
 | Category | What is disclosed |
@@ -360,6 +523,35 @@ Significant segment expenses are the categories regularly provided to the CODM a
 | **Entity-wide disclosures** | Revenue by product or service; revenue and long-lived assets by geographic area (domestic and foreign); and **major customers** |
 
 The **major customer** disclosure applies when revenue from a single external customer is **10% or more** of total revenue. The company discloses that fact, the amount of revenue from each such customer, and the segment or segments reporting it, but it does not have to name the customer. A group of entities under common control counts as one customer, and so does each level of government (federal, state, local, or foreign). So if Polar Inc. earns 12% of its revenue from various agencies of the federal government, it must disclose that the federal government is a major customer, the amount, and which segments report the sales.
+
+<MultipleChoice>
+
+Polar Inc., a public entity, reported total revenue of \$50,000,000 for Year 2. Its largest customers were:
+
+| Customer | Revenue |
+|---|---:|
+| Kodiak Corp. | \$3,000,000 |
+| Sloth Security, a subsidiary of Kodiak Corp. | 2,500,000 |
+| U.S. Department of Defense | 2,000,000 |
+| U.S. Department of Energy | 2,000,000 |
+| U.S. Department of Transportation | 2,000,000 |
+| A state government | 4,500,000 |
+| A national retailer | 4,000,000 |
+
+No other customer provided more than \$1,000,000. What total revenue must Polar disclose as revenue from major customers?
+
+- \$0
+  > This treats each company and each federal agency as a separate customer, none of which reaches \$5,000,000. A group of entities under common control is one customer, and so is the federal government.
+- \$6,000,000
+  > This counts the federal government but treats Kodiak and its subsidiary as two customers. Entities under common control are one customer, and together they provide \$5,500,000.
+- [o] \$11,500,000
+  > The federal government (\$6,000,000) and the Kodiak group (\$5,500,000) each provide at least 10% of revenue, or \$5,000,000.
+- \$16,000,000
+  > This combines the state government with the federal agencies. Each level of government is a separate customer, and the state's \$4,500,000 is below 10% of revenue.
+
+A major customer is a single external customer that provides 10% or more of total revenue, here \$5,000,000. Entities under common control count as one customer, so Kodiak and Sloth Security together provide \$5,500,000. Each level of government (federal, state, local, or foreign) counts as one customer, so the three federal agencies together provide \$6,000,000, while the state government (\$4,500,000) and the retailer (\$4,000,000) fall short. Polar discloses the revenue from each major customer and the segments that report it, but it does not have to name the customers.
+
+</MultipleChoice>
 
 ---
 

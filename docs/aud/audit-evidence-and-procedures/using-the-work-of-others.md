@@ -57,6 +57,23 @@ Under AU-C 610, the external auditor may use the internal audit function's work 
 
 Even a strong internal audit function cannot take over the external auditor's judgments. The external auditor makes **all significant judgments** and does more of the work directly when the work involves more judgment, the assessed risk of material misstatement is higher, the function's objectivity is less strongly supported, or its competence is lower. Before using the function's work, the external auditor performs procedures on it, including reperforming some of it, to confirm it is adequate for the audit's purposes. The audit documentation records the evaluation of the function, the work used, and the procedures the external auditor performed on it.
 
+<MultipleChoice>
+
+Bear Co.'s internal audit function meets every condition in AU-C 610 for the external auditor to use its work, and during the year it performed procedures in each of the areas below. In which area should the external auditor do the most of the work directly, relying least on internal audit's work?
+
+- Testing the approval of routine purchase orders under \$5,000
+  > Routine, low-risk work that involves little judgment is where the external auditor can use the most of internal audit's work.
+- Recounting the petty cash funds held at Bear's branch offices
+  > Counting cash is objective and usually low risk, so the external auditor can use more of internal audit's work here.
+- Testing the monthly reconciliation of the payroll bank account
+  > A reconciliation involves little judgment and can be reperformed, so internal audit's work can be used once the external auditor has tested some of it.
+- [o] Evaluating the estimate of the allowance for credit losses
+  > An accounting estimate involves significant judgment and usually a higher assessed risk, so the external auditor does more of that work itself and makes all significant judgments.
+
+Even a strong internal audit function cannot take over the external auditor's judgments. The external auditor makes all significant judgments and does more of the work directly when the work involves more judgment, the assessed risk of material misstatement is higher, the function's objectivity is less strongly supported, or its competence is lower. An estimate such as the allowance for credit losses combines significant judgment with a higher risk, so the external auditor relies least on internal audit there. In the routine areas, it still performs procedures on internal audit's work, including reperforming some of it.
+
+</MultipleChoice>
+
 ### Direct Assistance {/* #direct-assistance */}
 
 When internal auditors provide **direct assistance**, the external auditor directs, supervises, and reviews their work like that of any team member. AU-C 610 adds safeguards:
@@ -130,6 +147,23 @@ IT auditors from the audit firm are **members of the engagement team**. Their wo
 
 **Example:** Sloth Security bills millions of monitoring transactions through an automated system. An IT auditor on the engagement team tests logical access, change management, and the system's automated calculations so the team can decide whether system-generated reports can be relied on as audit evidence.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP assigns one of its own IT auditors to its audit of Sloth Security, a nonissuer, to test the IT general controls and automated calculations in Sloth's billing system. How does the engagement team treat the IT auditor's work?
+
+- It evaluates the IT auditor's competence and objectivity as for management's specialist
+  > Evaluating competence, capabilities, and objectivity in that way applies to a management's specialist, who works for the entity. The IT auditor works for the audit firm.
+- [o] It directs, supervises, and reviews the work as it would any team member's
+  > IT auditors from the audit firm are members of the engagement team, so their work is directed, supervised, and reviewed, and they must meet the firm's independence and quality management requirements.
+- It uses the work only after evaluating it under the rules for internal audit
+  > The rules for using internal audit apply to the entity's internal auditors. The firm's IT auditor is part of the engagement team.
+- It refers to the IT auditor's work in the report to show who tested the systems
+  > The report does not refer to members of the engagement team. The auditor keeps sole responsibility for the opinion.
+
+IT auditors help the engagement team understand and test IT when systems are complex, IT general controls must be evaluated, automated application controls are tested, or data integrity or cybersecurity is a concern. IT auditors from the audit firm are members of the engagement team: their work is directed, supervised, and reviewed like any other team member's, and they must meet the firm's independence and quality management requirements. They are neither management's specialists nor internal auditors, and the report does not mention them.
+
+</MultipleChoice>
+
 ---
 
 ## Group Audits {/* #group-audits */}
@@ -192,6 +226,23 @@ Under AU-C 600 as revised by SAS 149, a component auditor performs work on a com
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Grizzly Inc., a nonissuer, prepares its group financial statements under U.S. GAAP. One subsidiary's financial statements are audited by Birch & Burrow CPAs, a firm that is not on Grizzly's group engagement team. Grizzly's group engagement partner has evaluated Birch & Burrow's competence and independence and is considering making reference to its audit in the report on the group financial statements. In which situation may the partner make reference?
+
+- Birch & Burrow reviewed the subsidiary's statements under SSARS and issued a review report
+  > Making reference requires an audit of the component's financial statements under GAAS or PCAOB standards. A review provides only limited assurance.
+- Birch & Burrow's audit report on the subsidiary is restricted to use by the subsidiary's lender
+  > The referred-to auditor's report must not be restricted, so a report limited to the lender cannot support making reference.
+- [o] Birch & Burrow audited the subsidiary's statements under GAAS and issued an unrestricted report
+  > The conditions are met: an audit of the component's statements under GAAS, an unrestricted report, the same framework as the group, and a satisfactory evaluation of the firm's competence and independence.
+- Birch & Burrow audited the subsidiary's IFRS statements, and no one evaluated the adjustments to U.S. GAAP
+  > The component must use the same framework as the group, or the group auditor must evaluate the adjustments. Neither is true here.
+
+Making reference is a choice, available only when conditions are met. Generally, the referred-to auditor must have audited the component's financial statements under GAAS or PCAOB standards and issued a report that is not restricted, and the component's statements must use the same financial reporting framework as the group, or the group auditor must evaluate the adjustments. The group auditor still evaluates the referred-to auditor's competence and independence. A review report, a restricted report, or an unevaluated difference in framework rules out making reference, and the partner would instead be involved in work on the component.
+
+</MultipleChoice>
+
 ---
 
 ## The Auditor's Responsibility Cannot Be Delegated {/* #the-auditors-responsibility-cannot-be-delegated */}
@@ -210,6 +261,23 @@ Whatever work the auditor uses, the responsibility for the opinion stays with th
 Using a specialist, internal auditor, or component auditor never lets the auditor disclaim responsibility. Referring to a specialist in an **unmodified** opinion is not appropriate. The only report wording that divides responsibility is a reference to another auditor's audit of a component in a group audit.
 
 :::
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits the financial statements of Panda Industries, a nonissuer. In which of the following situations does Honeycomb's report divide responsibility for the opinion between Honeycomb and another party?
+
+- [o] The report makes reference to a referred-to auditor's audit of a subsidiary
+  > Making reference to a referred-to auditor (or, for an issuer, another accounting firm) is the one way a report divides responsibility. The opinion on that part rests on the other auditor's report.
+- A qualified opinion's basis paragraph refers to an auditor's specialist to explain it
+  > A modified report may refer to a specialist when that helps explain the modification, but it must then say that the reference does not reduce the auditor's responsibility.
+- Honeycomb uses a component auditor that is a member of the engagement team
+  > A component auditor works under the group engagement partner's direction, supervision, and review, and the report does not mention it. Honeycomb takes full responsibility.
+- Honeycomb uses Panda's internal auditors to provide direct assistance
+  > Direct assistance is performed under Honeycomb's direction, supervision, and review, and Honeycomb keeps sole responsibility for the opinion.
+
+Whatever work the auditor uses, it keeps sole responsibility for the opinion: it evaluates the work and, where applicable, directs, supervises, and reviews it, and it makes all significant judgments. The one exception is a group audit in which the auditor makes reference to the audit of a referred-to auditor (AICPA) or another accounting firm (PCAOB). A reference to a specialist in a modified report explains the modification and states that it does not reduce the auditor's responsibility, so it does not divide that responsibility.
+
+</MultipleChoice>
 
 ---
 

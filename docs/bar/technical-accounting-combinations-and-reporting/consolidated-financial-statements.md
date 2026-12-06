@@ -30,6 +30,23 @@ graph TD
 
 A few terms recur throughout. The **parent** holds a controlling financial interest in a **subsidiary**. The **noncontrolling interest (NCI)** is the part of a subsidiary's equity not owned by the parent. **Elimination entries** remove intercompany balances and transactions so the consolidated statements show only dealings with outsiders.
 
+<MultipleChoice>
+
+Bear Co. owns 60% of the voting shares of Sun Bear Leasing LLC, which buys trucks and leases them to delivery companies. Sun Bear's equity at risk is too small to finance its activities without additional subordinated financial support, so it is a variable interest entity. Kodiak Corp. owns none of Sun Bear's equity, but under a management agreement that the equity holders cannot cancel, it makes Sun Bear's leasing and financing decisions, and it guarantees all of Sun Bear's debt. How should Bear account for its interest in Sun Bear?
+
+- Consolidate Sun Bear, since Bear owns most of its voting shares
+  > This applies the voting interest model. Because Sun Bear is a variable interest entity, the VIE model applies instead, and a majority of the votes does not decide who consolidates.
+- Consolidate Sun Bear, since Bear absorbs losses through its 60% equity
+  > Exposure to losses is only half of the test. The primary beneficiary must also have the power to direct the activities that most affect Sun Bear's performance, and Kodiak has that power.
+- [o] Do not consolidate Sun Bear, since Kodiak is its primary beneficiary
+  > Kodiak directs the leasing and financing decisions and is exposed to significant losses through its guarantee, so Kodiak, not Bear, consolidates Sun Bear.
+- Consolidate Sun Bear, since Kodiak holds none of its equity
+  > A party with no equity can be the primary beneficiary. Ownership percentages do not decide it; power and economic exposure do.
+
+The VIE analysis comes first: if the other entity is a VIE, the voting interest model does not apply to it. Sun Bear is a VIE, so the question is which party is its primary beneficiary, the one with both the power to direct the activities that most significantly affect its economic performance and exposure to losses or benefits that could be significant. Kodiak has both, through the management agreement and the debt guarantee. Bear does not consolidate Sun Bear, despite its 60% of the votes; it accounts for its interest without consolidation and discloses its involvement with the VIE.
+
+</MultipleChoice>
+
 ---
 
 ## The Voting Interest Model {/* #the-voting-interest-model */}
@@ -60,6 +77,23 @@ Consolidation combines 100% of the subsidiary's revenues and expenses with the p
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co. holds voting shares in four companies. None of them is a variable interest entity, and Bear has no other arrangements with any of them. Which of the following should Bear consolidate under the voting interest model?
+
+- Grizzly Inc., in which Bear owns 50% of the voting shares
+  > Consolidation requires more than 50% of the voting shares, and a 50% stake does not give Bear control of Grizzly through its votes. A 50% investment is usually accounted for by the equity method.
+- [o] Panda Industries, in which Bear owns 55% of the voting shares
+  > Owning more than 50% of the outstanding voting shares gives Bear a controlling financial interest under the voting interest model, so Bear consolidates Panda.
+- Polar Inc., in which Bear owns 45% and has significant influence
+  > Significant influence without control calls for the equity method. Under the voting interest model, consolidation requires more than 50% of the voting shares.
+- Kodiak Corp., in which Bear owns 70% but which is in bankruptcy
+  > Control does not rest with a majority owner when the subsidiary is in legal reorganization or bankruptcy, so even 70% of the votes does not lead to consolidation.
+
+Under the voting interest model, a parent consolidates an entity in which it owns more than 50% of the outstanding voting shares, unless control does not actually rest with it, as when the entity is in bankruptcy. Only Panda meets the test: Grizzly is exactly 50%, Polar is below 50%, and Kodiak is in bankruptcy.
+
+</MultipleChoice>
+
 ---
 
 ## The Variable Interest Entity Model {/* #the-variable-interest-entity-model */}
@@ -76,6 +110,23 @@ An entity is a **VIE** if any of the following is true:
 | **Equity holders lack power** | The equity holders as a group cannot direct the activities that most significantly affect the entity's economic performance |
 | **Equity holders lack economics** | The equity holders as a group do not absorb the entity's expected losses or receive its expected residual returns |
 | **Nonsubstantive voting rights** | Some investors' voting rights are out of proportion to their economic interests, and substantially all of the entity's activities involve or are conducted on behalf of an investor with disproportionately few votes |
+
+<MultipleChoice>
+
+The equity at risk of Kodiak Ventures LLC is sufficient to finance its activities without additional subordinated financial support. Which of the following, by itself, would make Kodiak a variable interest entity?
+
+- [o] Its equity holders as a group cannot direct its main activities
+  > When the equity holders as a group lack the power to direct the activities that most significantly affect the entity's economic performance, the entity is a VIE, whatever the amount of its equity.
+- One investor owns 70% of its voting shares and directs it
+  > This is ordinary control through votes, so the voting interest model applies. An entity whose equity holders can direct its activities through their votes is not a VIE on that account.
+- Its largest equity holder has also made it a subordinated loan
+  > A subordinated loan is a variable interest, but holding variable interests does not make an entity a VIE. With sufficient equity at risk and equity holders who have power and economics, Kodiak is not a VIE.
+- Its equity holders absorb its losses in proportion to their shares
+  > This is how equity normally works. An entity is a VIE when its equity holders as a group do not absorb its expected losses or receive its expected residual returns.
+
+An entity is a VIE if its equity at risk is insufficient, if its equity holders as a group lack the power to direct its most significant activities, if they lack the obligation to absorb its expected losses or the right to receive its expected residual returns, or if voting rights are nonsubstantive. With sufficient equity at risk, only the equity holders' lack of power among these choices makes Kodiak a VIE.
+
+</MultipleChoice>
 
 ### The Primary Beneficiary {/* #the-primary-beneficiary */}
 
@@ -100,6 +151,23 @@ The primary beneficiary consolidates all of the VIE's assets and liabilities, no
 When the primary beneficiary first consolidates a VIE that is a business, it applies the acquisition method described in [Business Combinations](./business-combinations.md). If the VIE is not a business, the primary beneficiary still measures the VIE's identifiable assets and liabilities and the NCI at fair value, but it recognizes **no goodwill**: any difference is a gain or loss.
 
 Private companies may elect not to apply the VIE guidance to a legal entity when both it and the private company are under common control and certain other conditions are met. Not-for-profit entities and employee benefit plans are outside the VIE guidance altogether.
+
+<MultipleChoice>
+
+On January 1, Year 1, Polar Co. pays \$200,000 for 20% of the equity of Den Holdings LLC, a variable interest entity that is not a business, and signs an agreement that makes Polar Den's primary beneficiary. On that date, Den's identifiable assets have a fair value of \$3,000,000 and a carrying amount of \$2,800,000, and its liabilities have a fair value and a carrying amount of \$2,100,000. The fair value of the other investors' 80% interest is \$760,000. What amount of loss, if any, should Polar recognize when it first consolidates Den?
+
+- \$0
+  > This records the \$60,000 as goodwill, as when the VIE is a business. When the VIE is not a business, the primary beneficiary recognizes no goodwill, and the difference is a loss.
+- \$20,000
+  > This measures the noncontrolling interest at 80% of the identifiable net assets (\$720,000). The primary beneficiary measures the noncontrolling interest at fair value, \$760,000.
+- [o] \$60,000
+  > The \$200,000 paid plus the \$760,000 fair value of the noncontrolling interest exceeds the \$900,000 fair value of Den's identifiable net assets by \$60,000.
+- \$260,000
+  > This uses the carrying amount of Den's assets, so identifiable net assets are \$700,000. The VIE's identifiable assets and liabilities are measured at fair value.
+
+When a primary beneficiary first consolidates a VIE that is not a business, it measures the VIE's identifiable assets and liabilities and the noncontrolling interest at fair value but recognizes no goodwill. Identifiable net assets are \$3,000,000 - \$2,100,000 = \$900,000. The consideration paid plus the fair value of the noncontrolling interest is \$200,000 + \$760,000 = \$960,000, so Polar recognizes a \$60,000 loss rather than goodwill.
+
+</MultipleChoice>
 
 ### Example: Bear Co. and Kodiak Receivables {/* #example-bear-co-and-kodiak-receivables */}
 
@@ -176,6 +244,23 @@ Bear Co. owns 80% of Sloth Security. At January 1, Year 2, the noncontrolling in
   > This charges Bear with only 20% of Sloth's loss. Bear's 80% share (\$200,000) reduces its income, and the NCI bears the other 20%.
 
 Consolidated net income is \$400,000 - \$250,000 = \$150,000. The NCI's share is 20% × \$250,000 = a \$50,000 loss, so net income attributable to Bear is \$150,000 + \$50,000 = \$200,000, which equals Bear's \$400,000 less its 80% share of the loss. The NCI's balance falls to \$30,000 - \$50,000, a \$20,000 deficit reported in equity, because losses are attributed to the NCI even when that makes its balance negative.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. owns 80% of Sloth Security. For Year 2, Bear's own operations earn net income of \$500,000 and have no other comprehensive income. Sloth reports net income of \$200,000 and other comprehensive income of \$50,000 from unrealized gains on available-for-sale debt securities. There are no intercompany transactions. What amount should Bear report as comprehensive income attributable to Bear Co. for Year 2?
+
+- \$660,000
+  > This is net income attributable to Bear. Comprehensive income attributable to Bear also includes its 80% share of Sloth's other comprehensive income.
+- [o] \$700,000
+  > Bear's own \$500,000 plus 80% of Sloth's \$250,000 of comprehensive income (\$200,000 of net income and \$50,000 of other comprehensive income).
+- \$710,000
+  > This attributes all of Sloth's other comprehensive income to Bear. Comprehensive income, like net income, is attributed between the parent and the NCI, so the NCI takes 20% of it.
+- \$750,000
+  > This is consolidated comprehensive income. The NCI's 20% share of Sloth's comprehensive income, \$50,000, is attributed to the NCI.
+
+Consolidated comprehensive income is \$500,000 + \$200,000 + \$50,000 = \$750,000. The NCI's share is 20% of Sloth's \$250,000 of comprehensive income, or \$50,000, so comprehensive income attributable to Bear is \$700,000. Of that, \$660,000 is net income attributable to Bear and \$40,000 is its share of Sloth's other comprehensive income.
 
 </MultipleChoice>
 
@@ -268,6 +353,23 @@ Dr. Noncontrolling Interest[e] 500,000
 Cr. Net Assets of Kodiak Corp.[a] 2,000,000
 Cr. Gain on Deconsolidation[g] 450,000
 ```
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. owns 100% of Kodiak SA, a French subsidiary whose functional currency is the euro. On September 30, Year 3, Kodiak's net assets, including goodwill, are carried at \$3,000,000 in Bear's consolidated statements, and Bear's AOCI includes a \$120,000 credit balance of cumulative translation adjustment from translating Kodiak's statements. On that date, Bear sells 80% of Kodiak's shares to an outside investor for \$2,600,000 in cash. It keeps 20%, which gives it significant influence but not control, and the retained 20% has a fair value of \$650,000. What amount of gain should Bear report in its Year 3 net income on the transaction?
+
+- \$130,000
+  > This subtracts the cumulative translation adjustment. A credit balance is an accumulated translation gain, so reclassifying it into net income increases the gain.
+- \$250,000
+  > This leaves the cumulative translation adjustment in AOCI. Amounts in AOCI that relate to the subsidiary are reclassified into the gain or loss when control is lost.
+- \$320,000
+  > This leaves out the \$50,000 gain from remeasuring the retained 20% to fair value (\$650,000 - 20% × \$3,000,000). On a loss of control, the retained investment is remeasured, and that gain is part of the result.
+- [o] \$370,000
+  > The cash and the fair value of the retained 20% (\$3,250,000) exceed Kodiak's \$3,000,000 carrying amount by \$250,000, and reclassifying the \$120,000 credit from AOCI adds to the gain.
+
+Bear goes from 100% to 20%, so it loses control and deconsolidates Kodiak. With no noncontrolling interest, the gain before reclassification is (\$2,600,000 + \$650,000) - \$3,000,000 = \$250,000: \$200,000 on the shares sold and \$50,000 from remeasuring the retained interest. The \$120,000 of cumulative translation adjustment relates to Kodiak, so it is reclassified from AOCI into the gain, which becomes \$370,000. The \$650,000 fair value becomes the starting carrying amount of Bear's equity method investment.
 
 </MultipleChoice>
 

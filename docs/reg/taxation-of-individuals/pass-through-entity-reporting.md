@@ -122,6 +122,23 @@ QBI is the net income from a qualified trade or business, which for a partner is
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Dana owns shares of Salmon Entertainment, an S corporation. Her 2026 Schedule K-1 reports \$4,000 of tax-exempt interest in addition to her share of ordinary business income. How should Dana treat the tax-exempt interest on her return and in her stock basis?
+
+- [o] Report it on Form 1040, line 2a, and increase her stock basis by it
+  > Tax-exempt interest keeps its character: it is reported on line 2a but not taxed, and it increases basis so that it is not taxed later when Dana sells her shares.
+- Report it on Form 1040, line 2a, and leave her stock basis unchanged
+  > This misses the basis increase. Without it, the exempt interest would be taxed later, as extra gain when Dana sells her shares.
+- Report it on Schedule B as taxable interest and increase her stock basis
+  > Tax-exempt interest keeps its character when it passes through, so it is not taxable interest on Schedule B.
+- Leave it off Form 1040 and leave her stock basis unchanged
+  > This ignores the item because it is not taxed. Tax-exempt interest is still reported on line 2a, and it increases basis.
+
+Each K-1 item keeps its character on the owner's return. Tax-exempt interest goes on Form 1040, line 2a, where it is reported but not taxed. It also increases Dana's stock basis, just as her share of taxable income does; otherwise the \$4,000 would come back as extra gain, or a smaller loss, when she sells her shares, and exempt income would end up taxed after all.
+
+</MultipleChoice>
+
 ---
 
 ## Guaranteed Payments {/* #guaranteed-payments */}
@@ -216,6 +233,34 @@ The owner of a single-member LLC (or a sole proprietor) reports the business dir
 
 > **Example:** Maria operates her consulting practice as a single-member LLC. She earns \$150,000 of revenue and has \$30,000 of deductible expenses. She reports \$120,000 of net profit on Schedule C and pays self-employment tax on it through Schedule SE.
 
+<MultipleChoice>
+
+Rita makes and sells furniture through a single-member LLC that has not elected to be taxed as a corporation. For 2026, the LLC's records show the following:
+
+| Item | Amount |
+|---|---:|
+| Gross receipts | \$150,000 |
+| Cost of goods sold | 40,000 |
+| Rent, supplies, and advertising | 30,000 |
+| Cash Rita withdrew for personal use | 50,000 |
+| Rita's estimated federal income tax payments, paid from the LLC's account | 12,000 |
+| Premiums for Rita's own health insurance, paid from the LLC's account | 6,000 |
+
+What amount of net profit should Rita report on Schedule C?
+
+- \$30,000
+  > This deducts Rita's withdrawals. Cash an owner takes out of a disregarded entity is not a business expense and does not affect net profit.
+- \$68,000
+  > This deducts the estimated tax payments. Federal income tax is the owner's personal liability, not a business expense; the payments are credited against her tax.
+- \$74,000
+  > This deducts the health insurance premiums on Schedule C. A self-employed owner's own health insurance is an adjustment to income on Schedule 1, not a business expense.
+- [o] \$80,000
+  > Net profit is gross receipts less cost of goods sold and business expenses: \$150,000 - \$40,000 - \$30,000.
+
+A disregarded LLC files no return of its own, so Rita reports the business on Schedule C as if she ran it directly: \$150,000 of gross receipts, less \$40,000 of cost of goods sold and \$30,000 of business expenses, is \$80,000 of net profit, which flows to Schedule 1 and to Schedule SE. Her withdrawals and her income tax payments are not expenses of the business. Her health insurance premiums may be deductible, but as an adjustment to income on Schedule 1, not on Schedule C, so they do not reduce self-employment income.
+
+</MultipleChoice>
+
 ---
 
 ## Timing: Entity Year vs. Owner Year {/* #timing-entity-year-vs-owner-year */}
@@ -253,6 +298,23 @@ A partner reports guaranteed payments, like the distributive share, in the partn
 Each pass-through item is also classified as **passive** or **nonpassive** on the owner's return under §469. Income or loss from a business is passive if the owner does not **materially participate**, and rental activities are generally passive regardless of participation (with an exception for real estate professionals). Passive losses can offset only passive income. See [Loss Limitations](./loss-limitations.md) for the material participation tests and the full ordering of the basis, at-risk, passive, and excess business loss rules.
 
 > **Example:** Taylor owns 30% of Kodiak Inc., an S corporation, but does not work in the business. Taylor's \$25,000 share of its ordinary loss (assuming enough basis and amount at risk) is a **passive loss** that can offset only Taylor's passive income from other sources.
+
+<MultipleChoice>
+
+Uma owns 30% of the stock of Kodiak Inc., an S corporation, but does not work in its business. Her share of Kodiak's 2026 ordinary loss is \$25,000, and she has enough stock basis and amount at risk to absorb it. Uma is also a limited partner in Grizzly Partners, which allocates her \$8,000 of ordinary income for 2026; she does not participate in its business either. Her other income is \$90,000 of wages and \$4,000 of dividends. What amount of Uma's Kodiak loss is suspended for 2026?
+
+- \$0
+  > This treats the loss as nonpassive because Uma owns 30% of the stock. Ownership is not participation, and without material participation the loss is passive.
+- \$13,000
+  > This lets the loss offset the dividends too. Dividends are investment income, not passive income, so passive losses cannot offset them.
+- [o] \$17,000
+  > The passive loss can offset only Uma's \$8,000 of passive income from Grizzly Partners, so \$17,000 of it is suspended.
+- \$25,000
+  > This overlooks the income from Grizzly. Uma does not participate in that business either, so its income is passive, and the Kodiak loss may offset it.
+
+Uma does not materially participate in Kodiak, so her \$25,000 share of its loss is passive, however much stock she owns. Passive losses offset only passive income. Her share of Grizzly's income is passive for the same reason, but her wages and dividends are not. She deducts \$8,000 of the loss against the Grizzly income and suspends \$17,000, which carries forward until she has more passive income or disposes of her Kodiak stock.
+
+</MultipleChoice>
 
 ---
 

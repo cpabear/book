@@ -117,6 +117,23 @@ Written representations are requested from members of management with appropriat
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits the financial statements of Bear Co., a nonissuer, for the year ended December 31, Year 1. Bear's controller prepared a draft of the management representation letter on February 24, Year 2. The auditor obtained sufficient appropriate audit evidence and dated its report March 3, Year 2, and Bear issued its financial statements on March 20, Year 2. As of what date should the representation letter be dated?
+
+- December 31, Year 1
+  > This is the balance sheet date. The representations must also cover subsequent events through the date of the auditor's report, and a letter dated at year-end says nothing about the two months that follow.
+- February 24, Year 2
+  > This is when the draft was prepared. A letter dated before the report leaves a gap between its date and the report date, and the auditor would need an updated letter to close it.
+- [o] March 3, Year 2
+  > The letter is dated as of the date of the auditor's report, the date through which the auditor is responsible for subsequent events, so management's representations cover the same period.
+- March 20, Year 2
+  > This is the date Bear issued its financial statements. The auditor's responsibility for subsequent events runs to the report date, not the issuance date, and the letter matches the report date.
+
+Under AU-C 580, the representation letter is dated as of the date of the auditor's report, here March 3, Year 2. That is the date through which the auditor is responsible for subsequent events, so management's representations, including the one that all subsequent events requiring adjustment or disclosure have been adjusted or disclosed, need to run to the same date. The balance sheet date and the date of a draft are too early and leave a gap, and the issuance date is later than the period the auditor's report covers.
+
+</MultipleChoice>
+
 ---
 
 ## When Representations Are Doubtful or Refused {/* #when-representations-are-doubtful-or-refused */}
@@ -124,6 +141,23 @@ Written representations are requested from members of management with appropriat
 ### Doubts About Reliability {/* #doubts-about-reliability */}
 
 If the auditor has concerns about the competence, integrity, or ethical values of management, or if a written representation is **inconsistent with other evidence**, the auditor performs procedures to resolve the matter. If it remains unresolved, the auditor reconsiders the assessment of management's integrity and the effect on the reliability of all representations and other evidence, and determines the possible effect on the opinion.
+
+<MultipleChoice>
+
+Kodiak Partners, a nonissuer, gives Honeycomb & Hollow LLP a signed representation letter stating that no customer has a right to return goods beyond Kodiak's standard 30-day policy. While testing sales cutoff, the auditor finds an email from Kodiak's sales director granting a major customer a 180-day right of return on a large December shipment. The shipment is 4% of Kodiak's annual revenue. What should the auditor do first?
+
+- Accept the representation, because management knows its sales terms
+  > A representation that contradicts other evidence is a problem to investigate, not a tiebreaker in management's favor. Written representations never override what other evidence shows.
+- Add an emphasis-of-matter paragraph describing the return rights
+  > An emphasis-of-matter paragraph points readers to a matter that is properly presented and disclosed. It does nothing to resolve whether revenue is misstated or whether the letter can be trusted.
+- Disclaim an opinion, because the representation is now unreliable
+  > This skips the first step. The auditor first tries to resolve the inconsistency; only if it remains unresolved does the auditor reconsider management's integrity and decide the effect on the opinion.
+- [o] Perform procedures to resolve the inconsistency with the email
+  > When a written representation is inconsistent with other evidence, the auditor performs procedures to resolve the matter before deciding what it means for management's integrity and the opinion.
+
+Written representations are necessary but not sufficient evidence, and one that conflicts with other evidence calls for more work. The auditor performs procedures to resolve the inconsistency, such as confirming the return terms with the customer and asking the sales director and CFO about the email. If the matter stays unresolved, the auditor reconsiders the assessment of management's competence and integrity, the reliability of the other representations and evidence, and the possible effect on the opinion. The 4% figure bears on whether revenue is misstated, not on the first step.
+
+</MultipleChoice>
 
 ### Refusal to Provide Representations {/* #refusal-to-provide-representations */}
 
@@ -161,6 +195,23 @@ Under AU-C 580, the representations about management's responsibilities are the 
 ## Other Engagements {/* #other-engagements */}
 
 Written representations are not limited to audits. Accountants obtain them in **reviews** of financial statements under the SSARSs and in **reviews of interim financial information**, and practitioners obtain them from the responsible party in attestation **examinations and reviews**. The content follows the same logic: management takes responsibility for the subject matter and confirms that it has provided all relevant information. Compilations and preparation engagements, which provide no assurance, do not require a representation letter.
+
+<MultipleChoice>
+
+Panda Industries, a nonissuer, engages Honeycomb & Hollow LLP for several services this year. Panda's management is responsible for each subject matter, and Panda plans to give the reports to its bank. For which of the following engagements may Honeycomb & Hollow LLP issue its report without obtaining written representations from Panda's management?
+
+- A review of Panda's annual financial statements under the SSARSs
+  > A review provides limited assurance, and the accountant obtains a representation letter from management just as an auditor does.
+- [o] A compilation of Panda's monthly financial statements
+  > A compilation provides no assurance, so the SSARSs do not require a representation letter, even when the report goes to a bank.
+- An examination of Panda's statement of greenhouse gas emissions
+  > An examination is an attestation engagement that provides reasonable assurance, and the practitioner obtains written representations from the responsible party.
+- A review of Panda's statement of compliance with its loan covenants
+  > An attestation review provides limited assurance, and the practitioner obtains written representations from the responsible party, as in an examination.
+
+Written representations go with assurance. Accountants obtain them in reviews of financial statements under the SSARSs, and practitioners obtain them from the responsible party in attestation examinations and reviews, where management takes responsibility for the subject matter and confirms that it has provided all relevant information. Compilations and preparation engagements provide no assurance and do not require a representation letter. Who will receive the report does not change this.
+
+</MultipleChoice>
 
 ---
 

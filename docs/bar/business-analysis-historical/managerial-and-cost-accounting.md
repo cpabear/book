@@ -50,6 +50,23 @@ Budget each cost by its behavior. Components are variable at \$480,000 ÷ 4,000 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Panda Industries makes one product. At 20,000 units a month, its total manufacturing cost is \$500,000, of which \$200,000 is fixed and the rest is variable. Its relevant range is 15,000 to 30,000 units a month. What will Panda's manufacturing cost per unit be in a month in which it makes 16,000 units?
+
+- \$15.00
+  > This is the variable cost per unit alone (\$300,000 ÷ 20,000). Each unit also carries a share of the \$200,000 of fixed cost, \$12.50 at 16,000 units.
+- \$25.00
+  > This holds cost per unit at its 20,000-unit level, as if every cost were variable. At 16,000 units the same \$200,000 of fixed cost is spread over fewer units, so fixed cost per unit rises.
+- [o] \$27.50
+  > Variable cost is \$15.00 a unit, and fixed cost is \$200,000 ÷ 16,000 = \$12.50 a unit.
+- \$31.25
+  > This divides the whole \$500,000 by 16,000 units, as if every cost were fixed. Variable cost falls to \$240,000 when Panda makes 4,000 fewer units.
+
+Within the relevant range, total fixed cost stays at \$200,000 and variable cost per unit stays at \$15.00 (\$300,000 ÷ 20,000). At 16,000 units, total cost is \$200,000 + (16,000 × \$15.00) = \$440,000, or \$27.50 a unit, up from \$25.00 at 20,000 units. Per-unit cost rises as volume falls because fixed cost per unit rises; variable cost per unit does not change.
+
+</MultipleChoice>
+
 ### Direct and Indirect Costs {/* #direct-and-indirect-costs */}
 
 | Classification | Definition | Example |
@@ -75,6 +92,23 @@ Polar Inc. makes ice cream in two departments, Mixing and Freezing, and each dep
   > The salary belongs entirely to the Mixing Department, but the supervisor oversees every flavor, so it cannot be traced to any one flavor and must be allocated.
 
 Direct and indirect describe a cost's relationship to a cost object, so the same cost can be both. The Mixing supervisor's salary traces entirely to the Mixing Department, which makes it direct to the department, but it supports all the flavors at once, which makes it indirect to each flavor. Cream is direct to both cost objects, factory rent is indirect to both, and the Freezing Department's depreciation belongs to a different department.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Partners is deciding whether to make 5,000 brackets or buy them from a supplier. Making them would require \$8 a unit of direct materials and direct labor and a \$5,000 fixture used only for this order. It would also use a machine that Kodiak bought two years ago for \$60,000. The machine has a carrying amount of \$36,000, no other use, and no resale value, and its depreciation of \$12,000 a year will be recorded either way. Kodiak's cost system would also allocate \$10,000 of existing plant overhead to the brackets, though total plant overhead would not change. What total cost of making the brackets is relevant to the decision?
+
+- [o] \$45,000
+  > Only costs that differ between making and buying are relevant: \$40,000 of materials and labor (5,000 × \$8) and the \$5,000 fixture, which Kodiak would buy only to make the brackets.
+- \$55,000
+  > This adds the \$10,000 of allocated plant overhead. Total plant overhead is the same whether Kodiak makes or buys, so the allocation only moves existing cost around.
+- \$57,000
+  > This adds a year's depreciation on the machine. Depreciation spreads a cost already incurred, and it will be recorded either way.
+- \$81,000
+  > This adds the machine's \$36,000 carrying amount. The machine was paid for two years ago and has no other use or resale value, so its cost is sunk.
+
+A cost is relevant only if it differs between the alternatives. Making the brackets adds \$40,000 of direct materials and direct labor and the \$5,000 fixture, a total of \$45,000, which Kodiak would compare with the supplier's price. The machine's original cost, carrying amount, and depreciation are sunk: they were incurred, or will be recorded, whatever Kodiak decides. The allocated plant overhead does not change in total, so it is not relevant either.
 
 </MultipleChoice>
 
@@ -178,6 +212,23 @@ $$
 \text{Margin of Safety \%} = \frac{\text{Margin of Safety}}{\text{Budgeted (or Actual) Sales}}
 $$
 
+<MultipleChoice>
+
+Grizzly Inc. sells a camp stove for \$50 a unit. Variable manufacturing cost is \$15 a unit, and Grizzly pays its sales staff a commission of 10% of the selling price. Fixed costs are \$420,000 a year, and Grizzly's target operating income for the year is \$60,000. What is Grizzly's breakeven point in sales dollars?
+
+- \$600,000
+  > This leaves out the sales commission, giving a contribution margin of \$35 and a CM ratio of 70%. The commission rises with each sale, so it is a variable cost.
+- [o] \$700,000
+  > The contribution margin is \$50 - \$15 - \$5 commission = \$30, a CM ratio of 60%, so breakeven is \$420,000 ÷ 0.60.
+- \$800,000
+  > This adds the \$60,000 target operating income to fixed costs, which gives the sales needed to earn the target. At breakeven, operating income is zero.
+- \$1,050,000
+  > This divides fixed costs by the variable cost ratio of 40% (\$20 ÷ \$50) instead of the CM ratio of 60%.
+
+The commission is 10% × \$50 = \$5 a unit, so total variable cost is \$15 + \$5 = \$20 and the contribution margin is \$30 a unit. The CM ratio is \$30 ÷ \$50 = 60%, and breakeven sales are \$420,000 ÷ 0.60 = \$700,000. As a check, breakeven in units is \$420,000 ÷ \$30 = 14,000 stoves, and 14,000 × \$50 = \$700,000. The target operating income is not used: breakeven is the point at which operating income is zero.
+
+</MultipleChoice>
+
 ### Worked Example: Polar Inc. {/* #worked-example-polar-inc */}
 
 Polar Inc. sells its product for \$50 per unit. Variable cost is \$30 per unit, and total fixed costs are \$160,000.
@@ -203,6 +254,23 @@ Cub Co. sells its product for \$40 a unit. Variable cost is \$24 a unit, fixed c
   > This compares the new sales of \$648,000 with breakeven at the old price, \$480,000. The price cut lowers the contribution margin to \$12, which raises breakeven to 16,000 units.
 
 At the new price, the contribution margin is \$36 - \$24 = \$12 a unit and the CM ratio is \$12 ÷ \$36 = one third. Breakeven is \$192,000 ÷ \$12 = 16,000 units, or \$576,000. Expected sales are 18,000 × \$36 = \$648,000, so the margin of safety is \$72,000, or about 11% of sales. At the current price it is \$120,000, or 20% of sales: the price cut raises volume but leaves Cub closer to breakeven. As a check, the margin of safety times the CM ratio equals operating income: \$72,000 × one third = \$24,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. sells camping lanterns for \$45 each. Variable cost is \$27 a lantern, and fixed costs are \$216,000 a year. Bear's budget for the year assumes sales of 16,000 lanterns, and its target operating income is \$54,000. How many lanterns must Bear sell to earn its target operating income?
+
+- 6,000
+  > This divides fixed costs plus the target, \$270,000, by the \$45 selling price instead of the \$18 contribution margin per lantern.
+- 10,000
+  > This divides \$270,000 by the \$27 variable cost per lantern instead of the \$18 contribution margin.
+- 12,000
+  > This is the breakeven point, \$216,000 ÷ \$18. It leaves out the \$54,000 target operating income, which each lantern's contribution margin must also cover.
+- [o] 15,000
+  > Each lantern contributes \$45 - \$27 = \$18, and (\$216,000 + \$54,000) ÷ \$18 = 15,000 lanterns.
+
+The contribution margin is \$45 - \$27 = \$18 a lantern. To earn the target, the contribution margin must cover fixed costs and the target operating income: (\$216,000 + \$54,000) ÷ \$18 = 15,000 lanterns. As a check, 15,000 × \$18 = \$270,000 of contribution margin, less \$216,000 of fixed costs, leaves \$54,000. The budgeted 16,000 lanterns are not needed to answer the question.
 
 </MultipleChoice>
 

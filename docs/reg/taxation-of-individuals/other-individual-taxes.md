@@ -84,6 +84,23 @@ The 0.9% additional Medicare tax applies to wages and SE income above \$250,000 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+In 2026, Kira, who files single, earns \$150,000 of wages from Bear Co. She also runs a consulting business on the side, with \$80,000 of net earnings from self-employment after the 92.35% factor, and she receives \$10,000 of dividends. What is Kira's additional Medicare tax for 2026?
+
+- \$0
+  > This compares the wages and the self-employment income with the \$200,000 threshold separately. A taxpayer combines them in applying the threshold.
+- [o] \$270
+  > Wages and self-employment income total \$230,000, which is \$30,000 over the \$200,000 threshold for a single filer, and 0.9% × \$30,000 = \$270.
+- \$720
+  > This applies the 0.9% rate to all \$80,000 of self-employment income. Only the combined earnings above \$200,000 bear the tax.
+- \$1,140
+  > This applies the 3.8% rate of the net investment income tax. The additional Medicare tax on wages and self-employment income is 0.9%.
+
+A self-employed person combines wages and self-employment income in applying the threshold. Kira's \$150,000 of wages use up that much of the \$200,000 single threshold, so only \$50,000 of her self-employment income is below it, and the other \$30,000 bears the 0.9% tax: \$270. Bear Co. withheld none, because her wages are under \$200,000, so she pays the tax with her return on Form 8959. The dividends are investment income, which matters for the net investment income tax but not this one.
+
+</MultipleChoice>
+
 ---
 
 ## Net Investment Income Tax (NIIT) {/* #net-investment-income-tax-niit */}
@@ -169,6 +186,23 @@ Nell is under 18 and has unearned income above \$2,700, so the kiddie tax applie
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+For 2026, each of the following children has \$6,000 of interest and dividends, has at least one living parent, and does not file a joint return. Ages are at the end of the year. Which child is subject to the kiddie tax?
+
+- Ava, age 18, whose earned income is more than half of her own support
+  > An 18-year-old is subject only if her earned income is not more than half of her own support. Ava's is more than half.
+- Ben, age 21, a part-time student with no earned income
+  > A child age 19 through 23 is subject only as a full-time student, and Ben attends part time.
+- Cal, age 24, a full-time student with no earned income
+  > The rule for full-time students covers ages 19 through 23. At 24, Cal is past it.
+- [o] Dee, age 20, a full-time student with no earned income
+  > A full-time student age 19 through 23 whose earned income is not more than half of her own support is subject to the kiddie tax.
+
+The kiddie tax applies to a child with unearned income above the threshold who does not file jointly, has a living parent, and at year-end is under 18; is 18 with earned income not more than half of his or her own support; or is a full-time student age 19 through 23 with earned income not more than half of his or her own support. Only Dee fits, so \$6,000 - \$2,700 = \$3,300 of her unearned income is taxed at her parent's rate.
+
+</MultipleChoice>
+
 ---
 
 ## Estimated Tax and the Underpayment Penalty {/* #estimated-tax-and-the-underpayment-penalty */}
@@ -181,6 +215,23 @@ A taxpayer whose withholding does not cover his or her tax, typically a self-emp
 | 2nd | April 1 to May 31 | June 15 |
 | 3rd | June 1 to August 31 | September 15 |
 | 4th | September 1 to December 31 | January 15 of the next year |
+
+<MultipleChoice>
+
+Pam is a self-employed, calendar-year taxpayer who must make estimated tax payments for 2026. By what date must she pay the installment that covers income earned from September 1 through December 31, 2026?
+
+- December 15, 2026
+  > This is when a calendar-year corporation pays its fourth installment. An individual's fourth installment is due a month later.
+- December 31, 2026
+  > This is the last day of the period the installment covers. Each installment is due after its period ends.
+- [o] January 15, 2027
+  > An individual's fourth installment, for income earned from September 1 through December 31, is due on January 15 of the next year.
+- April 15, 2027
+  > This is the due date of the 2026 return. Paying the last installment with the return is three months late, and the penalty runs from January 15.
+
+An individual's estimated tax installments are due April 15, June 15, and September 15 of the tax year and January 15 of the next year. The periods they cover are not equal quarters: the fourth covers September 1 through December 31, so Pam's payment for that period is due January 15, 2027.
+
+</MultipleChoice>
 
 ### When the Penalty Applies {/* #when-the-penalty-applies */}
 

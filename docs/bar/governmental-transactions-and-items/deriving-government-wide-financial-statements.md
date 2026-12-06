@@ -23,6 +23,23 @@ The two sets of statements answer different questions. Governmental funds report
 | Revenues | Recognized when measurable and available | Recognized when earned (or when eligibility requirements are met) |
 | Compensated absences, pensions, OPEB, claims | Expenditure only for amounts that have matured | Full liability and expense |
 
+<MultipleChoice>
+
+Which of the following Year 2 items reduces the fund balance of Bear City's governmental funds but has no effect on the net position of its governmental activities?
+
+- [o] Principal repaid on general obligation bonds
+  > The funds report the repayment as a debt service expenditure. Government-wide, cash and the bond liability fall by the same amount, so net position does not change.
+- Proceeds of general obligation bonds issued in the year
+  > Bond proceeds are an other financing source, so they increase fund balance rather than reduce it. Government-wide, they add equal amounts of cash and liability.
+- Salaries paid to police officers during the year
+  > Salaries reduce both. They are an expenditure in the funds and an expense in the government-wide statements.
+- Depreciation of the city's fire trucks for the year
+  > This works the other way. Depreciation is an expense that reduces net position, but the funds record no capital assets or depreciation, so fund balance is unaffected.
+
+Governmental funds report flows of current financial resources, while the government-wide statements report all economic resources. Repaying principal uses current financial resources, so the funds report it as an expenditure. Government-wide, it only settles a liability: cash and bonds payable fall together, and net position is unchanged. That is why principal repayments are added back when the net change in fund balances is reconciled to the change in net position.
+
+</MultipleChoice>
+
 ---
 
 ## The Conversion Adjustments {/* #the-conversion-adjustments */}
@@ -114,6 +131,36 @@ Start with total fund balances. Add what the funds leave out that raises net pos
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Kodiak County reports total governmental fund balances of \$6,500,000 at June 30, Year 2. Additional information about its governmental activities at that date:
+
+| Item | Amount |
+|---|--:|
+| Capital assets, net of accumulated depreciation | \$40,000,000 |
+| Bonds payable | 15,000,000 |
+| Unamortized premium on the bonds | 600,000 |
+| Net pension liability | 7,000,000 |
+| Deferred outflows of resources related to pensions | 1,500,000 |
+| Deferred inflows of resources related to pensions | 2,000,000 |
+| Net position of the internal service fund, which serves only governmental departments | 800,000 |
+| Year 2 billings by the internal service fund to governmental departments | 1,200,000 |
+
+What amount should Kodiak report as net position of governmental activities in its June 30, Year 2, government-wide statement of net position?
+
+- \$21,200,000
+  > This subtracts the deferred outflows related to pensions. Like an asset, a deferred outflow raises net position, so it is added to fund balance in the reconciliation.
+- \$23,400,000
+  > This leaves out the internal service fund. Because it mainly serves governmental departments, its net position is added to governmental activities.
+- [o] \$24,200,000
+  > \$6,500,000 + \$40,000,000 + \$1,500,000 + \$800,000 - \$15,000,000 - \$600,000 - \$7,000,000 - \$2,000,000.
+- \$24,800,000
+  > This leaves out the unamortized premium. Government-wide, a premium is added to the debt and amortized, so it is part of the liability at June 30.
+
+Add the items the funds leave out that raise net position: capital assets (\$40,000,000), deferred outflows related to pensions (\$1,500,000), and the internal service fund's net position (\$800,000). Subtract those that lower it: bonds (\$15,000,000), the unamortized premium (\$600,000), the net pension liability (\$7,000,000), and deferred inflows related to pensions (\$2,000,000). The result is \$24,200,000. The internal service fund's billings are eliminated in the statement of activities and do not affect net position.
+
+</MultipleChoice>
+
 ---
 
 ## Reconciling the Change in Fund Balances to the Change in Net Position {/* #reconciling-the-change-in-fund-balances-to-the-change-in-net-position */}
@@ -172,6 +219,23 @@ What amount should Kodiak report as the change in net position of governmental a
   > \$3,200,000 + \$3,000,000 capital outlay - \$1,100,000 depreciation - \$2,500,000 bond proceeds + \$900,000 principal - \$60,000 accrued interest.
 
 Each reconciling item corrects something the funds treated differently from the accrual basis. Capital outlay (\$3,000,000) and principal repayments (\$900,000) reduced fund balance but are not expenses, so they are added back. Depreciation (\$1,100,000) and the increase in accrued interest (\$60,000) are expenses the funds never recorded, and the bond proceeds (\$2,500,000) increased fund balance but are a liability, not revenue, so all three are subtracted. \$3,200,000 + \$3,000,000 + \$900,000 - \$1,100,000 - \$60,000 - \$2,500,000 = \$3,440,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear City's governmental funds report a net change in fund balances of \$1,500,000 for Year 2. During the year, the compensated absences liability of its governmental activities decreased by \$90,000, because employees used, and were paid for, more leave than they earned. Property taxes receivable that the funds report with an offsetting deferred inflow, because they are earned but not yet available, decreased by \$120,000 as older taxes were collected. The General Fund also transferred \$200,000 to the debt service fund. There are no other reconciling items. What amount should Bear report as the change in net position of governmental activities for Year 2?
+
+- [o] \$1,470,000
+  > \$1,500,000 + \$90,000 for the decrease in compensated absences - \$120,000 for revenue the funds recognized this year that was earned in earlier years.
+- \$1,590,000
+  > This leaves out the change in unavailable revenue. The funds recognized \$120,000 of revenue in Year 2 that the government-wide statements recognized when it was earned, in earlier years.
+- \$1,670,000
+  > This adds back the transfer. A transfer between two governmental funds nets to zero in total fund balances and is eliminated government-wide, so it is not a reconciling item.
+- \$1,710,000
+  > This adds the decrease in unavailable revenue. An increase in revenue earned but not available is added, so a decrease is subtracted.
+
+Government-wide, compensated absences expense is the leave earned, while the funds record expenditures only for leave that has matured. Because employees used and were paid for more leave than they earned, fund expenditures exceeded the expense by \$90,000, which is added back. The \$120,000 of older property taxes became available and was recognized as revenue in the funds in Year 2, but the government-wide statements recognized it when it was earned, so it is subtracted. The transfer is inside governmental activities. \$1,500,000 + \$90,000 - \$120,000 = \$1,470,000.
 
 </MultipleChoice>
 
@@ -248,6 +312,23 @@ Cr. Compensated Absences Payable[l] 180,000
 ```
 
 The pension adjustment (\$620,000) and the internal service fund adjustment (\$150,000) are posted the same way, using the changes in the net pension liability, the related deferrals, and the internal service fund's balances.
+
+<MultipleChoice>
+
+Bear City's debt service fund reported Year 2 expenditures of \$1,500,000 for bond principal and \$900,000 for interest that came due during the year. In its conversion worksheet, the city finds that interest accrued but not yet due was \$40,000 higher at the end of Year 2 than at the beginning, and that \$60,000 of the discount on its bonds should be amortized for the year. What amount should Bear report as interest expense on long-term debt in its Year 2 government-wide statement of activities?
+
+- \$880,000
+  > This subtracts the discount amortization, as if it were a premium. Amortizing a discount increases interest expense.
+- \$940,000
+  > This leaves out the discount amortization. Government-wide, the discount is subtracted from the debt and amortized as an adjustment to interest expense.
+- \$960,000
+  > This leaves out the accrued interest. The funds record interest when it is due, but the accrual basis records it as it is incurred, so the \$40,000 increase is added.
+- [o] \$1,000,000
+  > \$900,000 of interest that came due + \$40,000 increase in accrued interest + \$60,000 of discount amortization.
+
+The funds' interest expenditures of \$900,000 are converted to accrual-basis interest expense with two worksheet entries. The first accrues the \$40,000 increase in interest that is owed but not yet due. The second amortizes the discount, which increases interest expense (a premium would reduce it). \$900,000 + \$40,000 + \$60,000 = \$1,000,000. The \$1,500,000 of principal reduces bonds payable and is not an expense.
+
+</MultipleChoice>
 
 ---
 

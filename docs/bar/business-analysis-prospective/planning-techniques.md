@@ -37,6 +37,23 @@ The proposal is an automated molding and assembly line. It costs \$600,000 insta
 
 The automated plant's fixed costs are the current \$360,000 plus the \$90,000 contract and \$120,000 of depreciation. Automation trades variable cost for fixed cost, and almost every result in this chapter follows from that trade.
 
+<MultipleChoice>
+
+Sun Bear Co. makes one product, which sells for \$90 and has a variable cost of \$55 a unit. Its fixed costs are \$400,000 a year. Sun Bear is considering a machine that costs \$500,000, would last five years with no salvage value, and would be depreciated straight-line. The machine would cut variable cost by \$12 a unit and requires a maintenance contract of \$60,000 a year. Sun Bear's income tax rate is 25%. If Sun Bear buys the machine, what will its annual fixed costs and its contribution margin per unit be, respectively?
+
+- \$460,000; \$47
+  > This leaves out depreciation because it is not a cash cost. It is still a fixed cost of running the machine, so breakeven and operating income must cover it.
+- \$560,000; \$23
+  > This subtracts the \$12 saving from the contribution margin. The saving lowers variable cost, which raises the contribution margin from \$35 to \$47.
+- [o] \$560,000; \$47
+  > Fixed costs rise by the \$60,000 contract and \$100,000 of depreciation, and variable cost falls to \$43, so the contribution margin is \$90 - \$43 = \$47.
+- \$900,000; \$47
+  > This charges the machine's whole \$500,000 cost to one year. Its cost is spread over its five-year life as straight-line depreciation of \$100,000 a year.
+
+Fixed costs become \$400,000 + \$60,000 + (\$500,000 ÷ 5) = \$560,000, and variable cost falls from \$55 to \$43, so the contribution margin rises from \$35 to \$47. The machine trades variable cost for fixed cost, as Bear Co.'s automated line does: breakeven rises from about 11,429 units (\$400,000 ÷ \$35) to about 11,915 (\$560,000 ÷ \$47). The tax rate does not affect either amount.
+
+</MultipleChoice>
+
 ---
 
 ## Cost-Benefit Analysis {/* #cost-benefit-analysis */}
@@ -95,6 +112,23 @@ The relevant cash flows are the \$240,000 outlay now and, for four years, after-
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Grizzly Inc. is evaluating a \$400,000 project that would produce after-tax cash flows of \$125,000 at the end of each of the next five years. Its required return is 10%, and the present value of an ordinary annuity of \$1 for five periods at 10% is 3.790787. What is the project's benefit-cost ratio?
+
+- 0.18
+  > This divides the NPV of \$73,848 by the cost. The benefit-cost ratio divides the present value of all the benefits, \$473,848, by the cost.
+- 0.84
+  > This inverts the ratio, dividing the cost by the present value of the benefits. Benefits go on top, so a ratio above 1 means the project pays for itself.
+- [o] 1.18
+  > The benefits are worth \$125,000 × 3.790787 = \$473,848 today, and \$473,848 ÷ \$400,000 = 1.18.
+- 1.56
+  > This divides the undiscounted total of \$625,000 by the cost. The benefits arrive over five years, so they must be discounted before they are compared with a cost paid today.
+
+The benefit-cost ratio, also called the profitability index, is the present value of the benefits divided by the present value of the costs. The cash flows are worth \$125,000 × 3.790787 = \$473,848 today, so the ratio is \$473,848 ÷ \$400,000 = 1.18: each dollar invested returns about \$1.18 in present value. A ratio above 1 says the same thing as the positive NPV of \$73,848.
+
+</MultipleChoice>
+
 ### Intangible and Nonfinancial Factors {/* #intangible-and-nonfinancial-factors */}
 
 Some effects of automation are real but hard to price. On the benefit side, machines make more consistent coolers (perhaps fewer warranty returns) and reduce Bear Co.'s exposure to a tight labor market and to workplace injuries. On the cost side, the line is less flexible if designs change, Bear Co. will depend on one vendor for service, connected equipment brings cybersecurity risk, job cuts affect morale and the company's standing in its community, and installation will disrupt production for a while.
@@ -121,6 +155,23 @@ To reverse a negative NPV, the unpriced benefits need a present value of at leas
 ### Reading the Result {/* #reading-the-result */}
 
 A positive NPV says the project creates value **if the assumptions hold**. It says nothing about how likely they are to hold, and every number in the cash flow table is an estimate. The rest of the chapter asks how far each estimate can move before the answer changes. The same logic reaches beyond capital projects: a new internal control, for example, is worth adding when the expected losses it prevents exceed its cost.
+
+<MultipleChoice>
+
+Polar Inc. is considering a new control over vendor payments that would cost \$45,000 a year to run. Without the control, Polar estimates a 20% chance each year of losing \$400,000 to a fraudulent payment. With the control, the chance falls to 5%. Polar pays its vendors about \$30,000,000 a year. What is the annual net benefit (cost) of the control?
+
+- (\$25,000)
+  > This treats the 5% chance that remains as the reduction in risk (5% × \$400,000 = \$20,000). The control lowers the chance by 15 points, from 20% to 5%.
+- [o] \$15,000
+  > The control lowers expected losses from \$80,000 (20% × \$400,000) to \$20,000 (5% × \$400,000), preventing \$60,000 a year at a cost of \$45,000.
+- \$35,000
+  > This assumes the control removes the whole \$80,000 of expected loss. A 5% chance of the loss remains, so the control prevents \$60,000.
+- \$355,000
+  > This compares the cost with the full \$400,000 loss, as if the loss were certain without the control and impossible with it. Each outcome must be weighted by its probability.
+
+A control is worth adding when the expected losses it prevents exceed its cost. Expected annual losses are 20% × \$400,000 = \$80,000 without the control and 5% × \$400,000 = \$20,000 with it, so the control prevents \$60,000 a year. Against its \$45,000 cost, the net benefit is \$15,000 a year. The \$30,000,000 of vendor payments does not enter the calculation.
+
+</MultipleChoice>
 
 ---
 
@@ -163,6 +214,23 @@ A bundle of four Standard lanterns and one Deluxe has contribution margin of 4 �
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Kodiak Partners sells two backpacks in a constant mix of two Day packs for every three Expedition packs. The Day pack sells for \$30 and has a variable cost of \$18. The Expedition pack sells for \$50 and has a variable cost of \$30. Fixed costs are \$336,000 a year. How many Expedition packs must Kodiak sell to break even?
+
+- 4,000 packs
+  > This is the number of bundles. Each bundle holds three Expedition packs, so breakeven is 12,000 of them.
+- [o] 12,000 packs
+  > A bundle of two Day packs and three Expedition packs earns \$84 of contribution margin, so breakeven is \$336,000 ÷ \$84 = 4,000 bundles, or 12,000 Expedition packs.
+- 12,600 packs
+  > This uses a simple average contribution margin of \$16, giving 21,000 packs in all, 60% of them Expedition. Weighted by the mix, the average is \$84 ÷ 5 = \$16.80 a pack.
+- 20,000 packs
+  > This is the total breakeven volume of both products. Only three of every five packs sold are Expedition packs.
+
+The contribution margins are \$12 for the Day pack and \$20 for the Expedition pack. A bundle of two Day packs and three Expedition packs has contribution margin of 2 × \$12 + 3 × \$20 = \$84, so breakeven is \$336,000 ÷ \$84 = 4,000 bundles: 8,000 Day packs and 12,000 Expedition packs. To check, 8,000 × \$12 + 12,000 × \$20 = \$336,000, exactly the fixed costs.
+
+</MultipleChoice>
+
 ### When the Mix Shifts {/* #when-the-mix-shifts */}
 
 A breakeven point is only as good as the mix behind it. Suppose a recession pushes buyers toward the cheaper model and the mix becomes 70/30. Under the current plant, the weighted-average CM falls to 0.70 × \$40 + 0.30 × \$90 = \$55, so breakeven rises to \$360,000 ÷ \$55 = 6,545 coolers, and operating income at 10,000 coolers falls from \$240,000 to \$190,000. Under automation, the weighted-average CM falls from \$90 to \$85, breakeven rises to 6,706 coolers, and operating income at 10,000 coolers falls from \$330,000 to \$280,000.
@@ -183,6 +251,23 @@ Kodiak Partners sells two camp chairs. The Basic sells for \$80 and has a variab
   > This reverses the weights, applying 75% to the Pro chair's \$70 margin. The 75% share belongs to the Basic chair.
 
 The contribution margins are \$30 for the Basic (\$80 - \$50) and \$70 for the Pro (\$150 - \$80). At the budgeted mix, the weighted-average contribution margin is \$46 and operating income is \$102,000. At the new mix it is \$40, so operating income falls to 12,000 × \$40 - \$450,000 = \$30,000, even though unit sales meet the budget. Breakeven rises too, from about 9,783 chairs to 11,250.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Moon Bear Outdoors sells two tents. The Scout has a budgeted contribution margin of \$40 a tent, and the Summit \$110. In Year 2, Moon Bear sold exactly the 8,000 tents it had budgeted, at its budgeted selling prices, and its variable cost per tent and its fixed costs matched the budget. Even so, its operating income was \$84,000 below budget. Which variance explains the shortfall?
+
+- [o] An unfavorable sales mix variance
+  > With total units, prices, and costs all on budget, only the proportion of the two tents can have changed. Selling more Scouts and fewer Summits lowers the weighted-average contribution margin.
+- An unfavorable sales price variance
+  > Moon Bear sold at its budgeted prices, so the sales price variance is zero.
+- An unfavorable sales quantity variance
+  > The quantity variance measures selling more or fewer units in total at the budgeted mix. Moon Bear sold exactly the 8,000 tents it planned, so it is zero.
+- An unfavorable fixed overhead spending variance
+  > Fixed costs matched the budget, so there is no fixed cost spending variance.
+
+When a company sells as many units as planned, at planned prices and costs, and still misses its profit target, the mix has shifted. The sales volume variance splits into a quantity variance, which is zero here, and a mix variance, which carries the whole \$84,000. A shift of 15 percentage points of the mix toward the Scout, 1,200 tents, would do it: each tent switched from the Summit to the Scout gives up \$70 of contribution margin, and 1,200 × \$70 = \$84,000.
 
 </MultipleChoice>
 
@@ -325,6 +410,23 @@ Cost-volume-profit analysis assumes that revenue and costs are linear within the
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Panda Industries sells one product for \$50 a unit, and its variable cost is \$30 a unit. With one shift, its plant can make up to 10,000 units a year, and fixed costs are \$180,000. Making more requires a second shift, which raises capacity to 20,000 units and adds \$60,000 a year of fixed costs. How many units must Panda sell to earn operating income of \$50,000?
+
+- 9,000 units
+  > This is the breakeven volume with one shift, \$180,000 ÷ \$20. It covers fixed costs but earns no profit.
+- 11,500 units
+  > This uses the fixed costs of one shift. But 11,500 units is more than one shift can make, so the second shift's \$60,000 must be covered too.
+- 12,000 units
+  > This is the breakeven volume with two shifts, \$240,000 ÷ \$20. It leaves out the \$50,000 profit target.
+- [o] 14,500 units
+  > Above 10,000 units, fixed costs step up to \$240,000, so Panda needs (\$240,000 + \$50,000) ÷ \$20 = 14,500 units, within the second shift's capacity.
+
+The contribution margin is \$50 - \$30 = \$20 a unit. With one shift, the target calls for (\$180,000 + \$50,000) ÷ \$20 = 11,500 units, which lies outside that shift's relevant range: one shift can make only 10,000 units and earn at most \$20,000. The second shift adds a step to fixed costs, so recompute with \$240,000: (\$240,000 + \$50,000) ÷ \$20 = 14,500 units. To check, 14,500 × \$20 - \$240,000 = \$50,000.
+
+</MultipleChoice>
+
 ---
 
 ## Sensitivity Analysis {/* #sensitivity-analysis */}
@@ -348,6 +450,23 @@ The simplest sensitivity table moves each assumption 10% in each direction:
 | Discount rate | 10% | \$129,310 | \$92,981 | +16.7%, -16.1% |
 
 Volume and savings per cooler tie for first because the labor benefit is their product: a 10% miss on either cuts the \$300,000 benefit by \$30,000. Each 1,000 coolers is worth \$85,293 of NPV (1,000 × \$30 × 0.75 × 3.79079). The NPV is **highly sensitive** to both: a 10% miss on either wipes out more than three-quarters of it.
+
+<MultipleChoice>
+
+Cub Entertainment is evaluating a \$600,000 system of ticket kiosks with a five-year life and no salvage value. Each ticket sold through the kiosks saves \$6 of cash cost before tax, and Cub expects to sell 30,000 tickets a year that way. Straight-line depreciation of \$120,000 a year saves \$30,000 of tax at Cub's 25% rate. At Cub's 10% required return, with a five-year annuity factor of 3.790787, the base-case NPV is \$25,480. Holding every other assumption at its base value, what is the NPV if ticket volume is 10% below the base case?
+
+- (\$42,754)
+  > This takes the lost savings before tax, 3,000 × \$6 = \$18,000 a year. The savings are taxed, so Cub loses only \$13,500 a year after tax.
+- (\$37,068)
+  > This cuts the whole annual cash flow by 10%, including the \$30,000 depreciation tax shield. The shield depends on the investment, not on volume.
+- [o] (\$25,696)
+  > Selling 3,000 fewer tickets costs 3,000 × \$6 × 75% = \$13,500 a year after tax, worth \$51,176 today, so the NPV falls from \$25,480 to (\$25,696).
+- \$22,932
+  > This lowers the NPV by 10%, as if it moved in proportion to volume. The investment is fixed, so a 10% drop in volume moves the NPV by far more than 10%.
+
+At 27,000 tickets, the annual after-tax cash flow is 27,000 × \$6 × 75% + \$30,000 = \$151,500, and the NPV is \$151,500 × 3.790787 - \$600,000 = (\$25,696). A 10% miss on volume swings the NPV by \$51,176, about twice the base-case NPV, and turns the decision from accept to reject. Volume is an assumption Cub should verify before it commits.
+
+</MultipleChoice>
 
 ### Ranking the Assumptions: A Tornado Table {/* #ranking-the-assumptions-a-tornado-table */}
 
@@ -434,6 +553,23 @@ Volume could fall about 18% from the budgeted 8,000 units before the machine sto
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Sun Bear Co. has been quoted \$300,000 for a machine with a five-year life and no salvage value, which it would depreciate straight-line. The machine would save \$100,000 a year of cash operating costs before tax. Sun Bear's income tax rate is 25%, its required return is 10%, and the present value of an ordinary annuity of \$1 for five periods at 10% is 3.790787. Sun Bear is negotiating the price. What is the highest price, approximately, at which the machine's NPV would still be zero or more?
+
+- \$284,309
+  > This discounts only the \$75,000 of after-tax savings and leaves out the tax saved by depreciation, which is part of the cash flow at any price.
+- \$341,171
+  > This holds the depreciation tax shield at \$15,000 a year, its amount at the quoted price. A higher price raises depreciation and the tax it saves.
+- [o] \$350,799
+  > At a price of P, the annual cash flow is \$75,000 + 25% × P ÷ 5. Its present value equals P when P = \$284,309 ÷ (1 - 0.05 × 3.790787) = \$350,799.
+- \$379,079
+  > This ignores income taxes, discounting the \$100,000 of pre-tax savings. The savings are taxed at 25%, and the depreciation tax shield gives back only part of that tax.
+
+At the quoted price, the annual cash flow is \$75,000 of after-tax savings plus \$15,000 of tax saved by depreciation, and the NPV is \$90,000 × 3.790787 - \$300,000 = \$41,171. To find where the decision flips, let the price be P. Depreciation is P ÷ 5, so the tax shield is 0.05P, and the NPV is zero when (\$75,000 + 0.05P) × 3.790787 = P, or \$284,309 + 0.189539P = P. Then P = \$284,309 ÷ 0.810461 = \$350,799, about 17% above the quote. Because the shield grows with the price, the flip value is higher than the \$341,171 present value of the cash flows at the quoted price.
+
+</MultipleChoice>
+
 ---
 
 ## What-If Scenarios {/* #what-if-scenarios */}
@@ -458,6 +594,23 @@ Bear Co.'s worst case is a recession: fewer coolers, a mix that shifts to 70/30,
 Three readings stand out. The decision does not survive the worst case. Automation widens the range of operating income, to \$52,500 to \$488,000 from \$52,500 to \$330,000, as its higher operating leverage predicts. And the mix shift lowers operating income under either plant but does not change the NPV of automating, because the labor saving is the same on both models. A scenario can include assumptions that matter for the budget but not for the decision, and the analyst should say which are which.
 
 The worst case also shows why accounting profit is the wrong test for an investment. Both plants earn \$52,500, so automating adds nothing to operating income. The \$120,000 a year it adds to cash flow is just the depreciation coming back, which returns the \$600,000 over five years with nothing earned on it, a negative NPV at 10%.
+
+<MultipleChoice>
+
+Kodiak Partners is evaluating a machine that would cut \$12 of direct labor from every unit of both of its products, a backpack and a tent. The backpack has the lower contribution margin. Kodiak's worst-case scenario for a recession makes four changes to the base case: total unit sales fall 20%, the sales mix shifts toward the backpack, softer wages cut the labor saving to \$10 a unit, and Kodiak's required return rises by one percentage point. Which of these changes would lower the scenario's operating income but leave the machine's NPV unchanged?
+
+- The 20% drop in total unit sales
+  > Fewer units mean less total labor saving each year, so the drop lowers the machine's NPV as well as operating income.
+- The fall in the labor saving to \$10 a unit
+  > A smaller saving per unit lowers the machine's annual cash flow, and with it the NPV, as well as operating income.
+- The one-point rise in the required return
+  > A higher discount rate lowers the NPV but has no effect on operating income, the reverse of what the question asks.
+- [o] The shift in mix toward the backpack
+  > The machine saves the same amount on each product, so the mix does not change its total savings or its NPV. The mix lowers operating income because the backpack earns less.
+
+A scenario can include assumptions that matter for the budget but not for the decision. Because the labor saving is the same on both products, the machine's cash flow depends on total units and the saving per unit, not on which products are sold. The shift toward the lower-margin backpack lowers operating income whether or not Kodiak buys the machine, so it does not change the NPV of buying it. The analyst should say which assumptions drive the decision and which only affect the budget.
+
+</MultipleChoice>
 
 ### Probability-Weighted Expected Value {/* #probability-weighted-expected-value */}
 
@@ -494,6 +647,23 @@ The scenario NPVs are -\$148,369 for the worst case, \$41,171 for the base case,
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Sun Bear Co. estimates the NPV of a new product line at -\$120,000 in a worst case (30% probability), \$60,000 in a base case (50%), and \$230,000 in a best case (20%). The expected NPV is \$40,000. Which conclusion is best supported?
+
+- It will create \$40,000 of value, the amount the analysis predicts
+  > An expected value is a probability-weighted average, not an outcome. The product line will produce something like one of the three results, and none of them is \$40,000.
+- It should be rejected, because one of its scenarios has a negative NPV
+  > One bad scenario does not make a project unacceptable. The expected NPV is positive; the downside is a risk for management to weigh, not an automatic reason to reject.
+- [o] It creates value on average but has a 30% chance of a large loss
+  > The expected NPV is positive, but the average hides a 30% chance of losing about \$120,000 in present value, which management must decide whether it can accept.
+- Its base-case NPV of \$60,000 is the best single estimate of its value
+  > The base case ignores the other two scenarios. The expected value weights all three by their probabilities, and here the worst case is more likely than the best.
+
+The expected NPV is 0.30 × (-\$120,000) + 0.50 × \$60,000 + 0.20 × \$230,000 = -\$36,000 + \$30,000 + \$46,000 = \$40,000. On average, the product line creates value. But the average combines very different outcomes, including a 30% chance of a loss of about \$120,000, and whether Sun Bear can accept that is a judgment the numbers inform but do not make. The probabilities are estimates too.
+
+</MultipleChoice>
+
 ### Sensitivity Analysis Versus Scenario Analysis {/* #sensitivity-analysis-versus-scenario-analysis */}
 
 | Feature | Sensitivity analysis | Scenario (what-if) analysis |
@@ -505,11 +675,45 @@ The scenario NPVs are -\$148,369 for the worst case, \$41,171 for the base case,
 
 The two work best together. Sensitivity analysis tells Bear Co. that volume drives the decision, and the scenarios show what volume looks like alongside everything that moves with it in a recession.
 
+<MultipleChoice>
+
+Polar Inc.'s analyst tested a project's NPV by moving each assumption 10% up and down while holding the others at their base values. Polar's CFO points out that in a recession, unit sales, selling prices, and wage rates would all fall at the same time. Which technique addresses the CFO's concern, and what is that technique's main weakness, respectively?
+
+- [o] Scenario analysis; it covers only the few stories chosen
+  > Scenario analysis changes several assumptions together around a coherent story such as a recession. Its weakness is that it covers only the stories the analyst chooses to build.
+- Scenario analysis; it ignores assumptions that move together
+  > Scenario analysis is the right technique, but ignoring assumptions that move together is the weakness of sensitivity analysis, the very problem the CFO raised.
+- Sensitivity analysis; it covers only the few stories chosen
+  > Sensitivity analysis is what the analyst already did. It moves one assumption at a time, so it cannot show the combined effect the CFO describes.
+- A tornado ranking; it ignores assumptions that move together
+  > A tornado ranking is a form of sensitivity analysis. It moves each assumption across its own range, but still one at a time.
+
+Sensitivity analysis changes one assumption at a time and holds the rest at their base values, so it misses assumptions that move together, as sales, prices, and wages do in a recession. Scenario analysis changes several assumptions together, each set built around a coherent story, but it covers only the few stories chosen. The two work best together: sensitivity analysis finds the assumptions that matter, and scenarios show how they move in combination.
+
+</MultipleChoice>
+
 ---
 
 ## Predictive Analytics {/* #predictive-analytics */}
 
 Predictive analytics uses historical data and statistical or machine-learning models to predict an outcome that is not yet known. It follows **descriptive** analytics (what happened) and **diagnostic** analytics (why), and it comes before **prescriptive** analytics (what to do about it). The two models you will meet most often are **regression**, which predicts a number such as next year's unit sales, and **classification**, which predicts a category such as whether a dealer will leave. Simple regression (intercept, slope, correlation, and $R^2$) is introduced in [Budgeting, Forecasting, and Projection](./budgeting-forecasting-and-projection.md#forecasting-techniques). This section reads a full regression output and uses it to test the assumption the sensitivity analysis flagged: Bear Co.'s volume.
+
+<MultipleChoice>
+
+Moon Bear Outdoors wants to predict, for each of its 500 dealers, whether the dealer will stop carrying its products next year, so that its sales team can visit those most at risk. Which tool fits that question best?
+
+- A descriptive report of the dealers that left last year
+  > Descriptive analytics reports what happened. It can show which dealers left, but it does not predict which ones will leave next.
+- A regression model that predicts each dealer's unit purchases
+  > Regression predicts a number, such as unit purchases. The question asks for a category for each dealer: leaves or stays.
+- A prescriptive model that chooses which dealers to visit
+  > Prescriptive analytics comes after prediction: it recommends what to do once the risk is known. Moon Bear first needs the prediction.
+- [o] A classification model that flags dealers likely to leave
+  > Whether a dealer will leave is a category, and predicting a category for each case is what a classification model does.
+
+Analytics runs from descriptive (what happened) to diagnostic (why), predictive (what will happen), and prescriptive (what to do about it). Moon Bear's question is predictive, and its answer for each dealer is a category, leave or stay, so it calls for a classification model. A regression model would fit a question whose answer is a number, such as how many units each dealer will buy.
+
+</MultipleChoice>
 
 ### Reading Regression Output {/* #reading-regression-output */}
 
@@ -576,6 +780,33 @@ Read each coefficient with its p-value. Orders shipped (p = 0.000) and package w
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Grizzly Inc. regressed the monthly maintenance cost of its plants on four possible drivers. Part of the output:
+
+| Variable | Coefficient | Standard Error |
+|---|---:|---:|
+| Intercept | 2,400 | 900 |
+| Machine hours | 4.20 | 0.70 |
+| Batches run | 85.00 | 25.00 |
+| Average batch size (units) | -9.00 | 3.00 |
+| Overtime hours | 6.50 | 4.10 |
+
+Using the usual rule of thumb for statistical significance, which driver should Grizzly consider dropping from the model?
+
+- Machine hours
+  > Its coefficient is the smallest, but a coefficient's size depends on the units the driver is measured in. Its t statistic is 4.20 ÷ 0.70 = 6.0, well above 2.
+- Batches run
+  > It has the largest standard error, but significance depends on the coefficient relative to its standard error: 85.00 ÷ 25.00 = 3.4.
+- Average batch size
+  > Its coefficient is negative, but the test looks at the size of t, not its sign. A t of -3.0 is significant: cost falls as batches get larger.
+- [o] Overtime hours
+  > Its t statistic is 6.50 ÷ 4.10 = 1.6, below the rule-of-thumb 2, so the data give no reliable evidence that overtime drives maintenance cost.
+
+The t statistic is each coefficient divided by its standard error: 6.0 for machine hours, 3.4 for batches run, -3.0 for average batch size, and 1.6 for overtime hours. A t above about 2 in absolute value (or a p-value below 0.05) marks a significant driver, so only overtime hours fails. Grizzly should consider dropping it and check that adjusted R Square holds up or improves without it.
+
+</MultipleChoice>
+
 ### Using the Model to Predict {/* #using-the-model-to-predict */}
 
 The sales team's 2027 plan adds 10 dealers (to 310) and raises advertising by \$24,000 (to \$400,000), with the same reps. A regression with an intercept reproduces the total of the data it was fitted on, so the model's 2027 forecast is the 2026 total plus the predicted effect of the changes:
@@ -604,6 +835,27 @@ Both drivers are statistically significant. The intercept's standard error is 30
   > This is one standard error either side of 386, which covers only about two-thirds of actual results. The rough 95% range is two standard errors either side.
 
 The prediction is 80 + (18 × 12) + (4.5 × 20) = 80 + 216 + 90 = 386 units; advertising is measured in thousands, so \$20,000 enters as 20. Two standard errors of the estimate are 2 × 22 = 44 units, so the rough 95% range is 342 to 430 units. The territory's 12 dealers and \$20,000 of advertising lie inside the range of the data, so the prediction is not an extrapolation.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Sun Bear Co. regressed the Year 1 unit sales of its 25 sales territories on two drivers:
+
+Units = 200 + 20 × Reps + 3 × Advertising (in thousands of dollars)
+
+Both drivers are statistically significant, and R Square is 0.82. In Year 1, the territories had 300 reps and \$2,400,000 of advertising in total and sold 18,200 units. For Year 2, Sun Bear plans to add 10 reps and \$100,000 of advertising, spread across the territories so that each stays within the range of the data, with nothing else changing. What total unit sales does the model forecast for Year 2?
+
+- 13,900 units
+  > This applies the territory equation once to the company totals: 200 + 20 × 310 + 3 × 2,500. That counts the intercept once instead of once for each of the 25 territories.
+- [o] 18,700 units
+  > The model reproduces the Year 1 total, so the forecast is 18,200 + (20 × 10) + (3 × 100) = 18,700 units.
+- 18,900 units
+  > This adds the intercept to the effect of the changes. The intercept is already in each territory's prediction; only the added reps and advertising add units.
+- 23,700 units
+  > This adds the intercept for every territory, 25 × 200 = 5,000 units, on top of the Year 1 total, which already includes it.
+
+A regression with an intercept reproduces the total of the data it was fitted on: 25 × 200 + 20 × 300 + 3 × 2,400 = 18,200 units. The Year 2 forecast is that total plus the predicted effect of the changes: 10 more reps add 200 units, and \$100,000 more advertising, entered as 100, adds 300, for 18,700 units. Summing the equation over the 25 territories with the new totals gives the same answer: 5,000 + 6,200 + 7,500 = 18,700.
 
 </MultipleChoice>
 
@@ -639,6 +891,23 @@ Adding a variable always raises R Square, because the model bends to fit the qui
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Kodiak Partners regressed the unit sales of its 40 territories on their advertising budgets and found a coefficient of 6.0 units per \$1,000 of advertising, with a p-value of 0.001. Budgets ranged from \$20,000 to \$90,000 a territory. Kodiak sets each territory's advertising budget at 3% of that territory's sales in the prior year. A manager proposes adding \$5,000 of advertising in each of 10 territories, all of which would stay within the range of the data, and expects 300 more units. Which response is best supported?
+
+- [o] The coefficient may overstate the effect, because budgets follow past sales
+  > Strong territories get bigger budgets because they are strong, so part of the link between advertising and sales runs from sales to advertising. A controlled test would measure the true effect.
+- The forecast is reliable, because the coefficient is statistically significant
+  > A low p-value shows that advertising and sales move together, not that advertising causes the sales. Here the budgets are set from past sales.
+- The model should add drivers until its R Square is as high as possible
+  > R Square rises with every added variable, even pure noise, so chasing it leads to overfitting. It does not answer whether advertising causes sales.
+- The forecast cannot be used, because the added spending is an extrapolation
+  > Every territory stays within the \$20,000 to \$90,000 range of the data, so the forecast is not an extrapolation. The problem is cause and effect.
+
+Correlation is not causation. Because Kodiak sets advertising from each territory's past sales, territories that sell more get more advertising, and the regression picks up that link along with any effect of advertising on sales. The coefficient therefore probably overstates what an extra \$50,000 will buy. Raising advertising in some comparable territories and not in others would show how much of the 6.0 units per \$1,000 is real.
+
+</MultipleChoice>
+
 ### Classification Models {/* #classification-models */}
 
 A classification model predicts a category. Bear Co.'s sales team uses one to score each dealer's risk of dropping the line, since lost dealers mean lost volume. Tested against what actually happened to its 300 dealers in 2026, the model's results were:
@@ -665,6 +934,23 @@ Moon Bear Outdoors tested a model that flags dealers likely to stop carrying its
   > This is accuracy: the 36 departing dealers flagged plus the 428 staying dealers not flagged, 464 of 500. Accuracy counts every correct prediction, not only the flags.
 
 Of the 60 flagged dealers, 36 left and 24 stayed; of the 440 not flagged, 12 left and 428 stayed. Precision is 36 ÷ 60 = 60%, recall is 36 ÷ 48 = 75%, and accuracy is (36 + 428) ÷ 500 = 92.8%, only a little better than the 90.4% a rule predicting that nobody leaves would score. Precision tells the sales team that 60% of its visits to flagged dealers would go to dealers who really are at risk.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Cub Entertainment is choosing between two models that flag corporate customers likely to default on their accounts. About 5% of customers default. Missing a customer who later defaults costs Cub about \$40,000 on average, while reviewing a flagged customer who would have paid costs about \$300. Which measure should Cub weigh most heavily in choosing a model?
+
+- [o] Recall
+  > Recall is the share of actual defaulters the model catches. Each miss costs far more than a false alarm, so catching defaulters matters most.
+- Accuracy
+  > With only 5% of customers defaulting, a model that flags no one is 95% accurate and catches no defaulters. Accuracy flatters a model when the event is rare.
+- Adjusted R Square
+  > Adjusted R Square judges regression models, which predict a number. Classification models are judged by accuracy, precision, and recall.
+- Precision
+  > Precision is the share of flagged customers who actually default. It matters most when reviewing a flag is costly, but here a false alarm costs only \$300.
+
+Precision and recall trade off against each other: flagging more customers catches more defaulters (higher recall) but adds false alarms (lower precision). Which to favor depends on the costs. A missed defaulter costs Cub about \$40,000, more than a hundred times the \$300 cost of reviewing a customer who would have paid, so Cub should favor the model that catches more of the defaulters and accept the extra reviews.
 
 </MultipleChoice>
 
@@ -697,6 +983,23 @@ Bear Co.'s controller must recommend whether to automate. She has every result a
 **4. Should Bear Co. take the per-cooler service price?** Yes. At 10,000 coolers the two prices cost the same, so the base NPV stays at \$110,773. But pricing per cooler turns a fixed cost into a variable one, which lowers operating leverage where it matters most. At 7,500 coolers, the NPV improves from (\$102,459) to (\$38,490); at the 9,673-cooler forecast, it rises to \$91,249; and the flip point falls from 8,701 to 8,145 coolers.
 
 **5. What should management conclude?** Automate, with the per-cooler service contract, provided the volume check confirms sales comfortably above the flip point. The expected NPV is positive (\$95,136 even with the fixed contract), every assumption other than volume can land at its worst value without reversing the decision, and the intangible factors would have to cost about \$39,000 a year before tax to outweigh the base-case NPV. The recommendation should also state the downside plainly: in a recession, automation would leave Bear Co. worse off than doing nothing, and the board must decide whether it can accept that one-in-four risk.
+
+<MultipleChoice>
+
+Grizzly Inc. sells one product with a contribution margin of \$50 a unit. Its fixed costs of \$500,000 a year include a \$100,000 service contract. The vendor offers to price the contract at \$5 a unit instead, which costs the same as the fixed price at Grizzly's budgeted volume of 20,000 units. If Grizzly accepts the per-unit price, what will its breakeven volume be?
+
+- 8,000 units
+  > This drops the \$100,000 from fixed costs but does not add the \$5 a unit to variable cost, so it keeps the contribution margin at \$50.
+- [o] 8,889 units
+  > Fixed costs fall to \$400,000 and the contribution margin to \$45, so breakeven is \$400,000 ÷ \$45 = 8,889 units.
+- 10,000 units
+  > This is breakeven under the fixed price. The two prices cost the same only at 20,000 units, and the change in cost structure moves breakeven.
+- 11,111 units
+  > This adds the \$5 a unit but leaves the \$100,000 in fixed costs, so it counts the contract twice.
+
+Pricing the contract per unit turns a fixed cost into a variable one. Fixed costs fall to \$400,000 and the contribution margin to \$45, so breakeven falls from 10,000 units to about 8,889. At the budgeted 20,000 units, operating income is \$500,000 either way, but the degree of operating leverage falls from 2.0 (\$1,000,000 ÷ \$500,000) to 1.8 (\$900,000 ÷ \$500,000). Grizzly gives up a little income above 20,000 units for less risk below it.
+
+</MultipleChoice>
 
 ---
 

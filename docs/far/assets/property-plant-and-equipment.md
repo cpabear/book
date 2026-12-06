@@ -22,6 +22,35 @@ PP&E is recorded at the **total cost to acquire the asset and prepare it for its
 | Asset retirement obligations (AROs) | Present value (PV) of legally required future removal or restoration costs (debit the asset, credit a liability) |
 | Interest during construction | Capitalized for qualifying assets (see below) |
 
+<MultipleChoice>
+
+On March 1, Year 2, Polar Co. bought a machine for its factory. The following costs relate to the machine:
+
+| Item | Amount |
+|---|---:|
+| Invoice price | \$200,000 |
+| Cash discount taken for paying within the discount period | 4,000 |
+| Freight to the factory | 6,000 |
+| Installation | 9,000 |
+| Test runs before the machine went into production | 3,000 |
+| Repair of damage when Polar's workers dropped the machine during installation | 5,000 |
+| One-year maintenance contract starting March 1, Year 2 | 2,400 |
+
+What amount should Polar record as the cost of the machine?
+
+- [o] \$214,000
+  > The invoice price net of the cash discount, plus freight, installation, and testing: \$196,000 + \$6,000 + \$9,000 + \$3,000.
+- \$216,400
+  > This adds the maintenance contract. It pays for service over the next year, so it is a prepaid expense recognized over that year, not a cost of getting the machine ready for use.
+- \$218,000
+  > This uses the invoice price without the cash discount. The purchase price is the invoice amount less trade and cash discounts.
+- \$219,000
+  > This adds the repair. Damage caused by careless installation was not necessary to get the machine ready, so the repair is expensed.
+
+The machine is recorded at every cost necessary to acquire it and prepare it for its intended use: (\$200,000 - \$4,000) + \$6,000 + \$9,000 + \$3,000 = \$214,000. The \$5,000 repair of installation damage is expensed, and the \$2,400 maintenance contract is a prepaid expense.
+
+</MultipleChoice>
+
 ### Land and Land Improvements {/* #land-and-land-improvements */}
 
 Land is recorded at all costs to acquire it and prepare it for use: the purchase price, closing costs (title search, legal fees, recording fees), any liens or back taxes the buyer assumes, permanent improvements such as grading and draining, and the cost of demolishing old structures, net of any salvage proceeds.
@@ -119,6 +148,31 @@ Dr. Building[a]                   500,000
 
 The rule comes from Accounting Standards Codification (ASC) 958-605, which covers contributions received by business entities as well as by not-for-profit entities. Grants from governments to business entities will get their own model under ASU 2025-10 (Topic 832), which is not eligible for testing until January 1, 2029.
 
+<MultipleChoice>
+
+On March 1, Year 2, a private foundation gave Grizzly Inc. an office building, with no conditions attached, and Grizzly began using it in its operations. On that date, the building had a carrying amount of \$300,000 on the foundation's books, an assessed value for property taxes of \$420,000, and a fair value of \$500,000. How should Grizzly measure the building when it receives it, and how should it report the donation, respectively?
+
+- Foundation's carrying amount; contribution revenue
+  > This carries over the donor's book value. A donated asset is recorded at its fair value on the date of donation; what the foundation paid for it does not measure what Grizzly received.
+- Fair value; additional paid-in capital
+  > This treats the donation as an investment by owners. The foundation is not an owner of Grizzly, and a business reports a contribution it receives in income, as contribution revenue or a gain.
+- [o] Fair value; contribution revenue
+  > A business that receives a donated asset records it at its fair value on the date of donation and recognizes the same amount as contribution revenue (or a gain).
+- No amount; disclosure in the notes only
+  > This applies historical cost literally because Grizzly paid nothing. The building is a resource Grizzly controls and uses, so it is recognized at fair value.
+
+Under ASC 958-605, which covers contributions received by business entities as well as by not-for-profit entities, Grizzly records the building at its \$500,000 fair value and recognizes \$500,000 of contribution revenue:
+
+```journal
+Mar 1, Year 2
+Dr. Building[a] 500,000
+    Cr. Contribution revenue[r] 500,000
+```
+
+The foundation's \$300,000 carrying amount and the \$420,000 assessed value are not used.
+
+</MultipleChoice>
+
 ### Constructed Assets and Capitalized Interest {/* #constructed-assets-and-capitalized-interest */}
 
 When a company builds an asset for its own use, or builds a discrete project for sale or lease (such as a ship or a real estate development), the interest it incurs during construction is part of the asset's cost. Such an asset is a **qualifying asset**. Interest is not capitalized on inventory that is routinely produced in large quantities, or on assets that are already in use or ready for use.
@@ -166,6 +220,23 @@ On January 1, Year 2, Grizzly Inc. began building a plant for its own use and co
   > This uses total expenditures of \$1,980,000 instead of weighted-average accumulated expenditures. Each expenditure accrues avoidable interest only for the part of the year it was outstanding.
 
 Weighted-average accumulated expenditures are \$600,000 + (\$900,000 × 8/12) + (\$480,000 × 4/12) = \$600,000 + \$600,000 + \$160,000 = \$1,360,000. The weighted-average rate on other debt is (\$140,000 + \$100,000) ÷ \$3,000,000 = 8%. Avoidable interest is (\$500,000 × 9%) + (\$860,000 × 8%) = \$45,000 + \$68,800 = \$113,800, well below actual interest of \$285,000, so all of it is capitalized.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. had general borrowings outstanding throughout Year 2, and it incurred costs during Year 2 on each of the following assets. Which of them is a qualifying asset on which Bear should capitalize interest?
+
+- Tractors that Bear manufactures routinely, in large quantities, for sale
+  > Inventory that is routinely produced in large quantities, or on a repetitive basis, is not a qualifying asset. Interest during its production is expensed.
+- A machine that Bear bought ready for use and placed in service in March
+  > An asset that is ready for its intended use when it is acquired needs no construction period, so there is no avoidable interest to capitalize.
+- A warehouse that Bear finished building in Year 1 and used all of Year 2
+  > Interest is capitalized only while an asset is being built. Once it is in use, interest on borrowings is expensed.
+- [o] A cargo ship that Bear is building as a discrete project, to sell
+  > A discrete project built for sale or lease, such as a ship or a real estate development, is a qualifying asset, just as an asset built for Bear's own use is.
+
+Interest is capitalized on qualifying assets: assets a company builds for its own use and discrete projects it builds for sale or lease, such as ships and real estate developments. It is not capitalized on inventory routinely produced in large quantities or on assets that are already in use or ready for use. Only the cargo ship is under construction as a discrete project during Year 2, so Bear capitalizes avoidable interest on its weighted-average accumulated expenditures.
 
 </MultipleChoice>
 
@@ -249,6 +320,23 @@ $$
 \text{Depreciation} = \frac{\text{Cost} - \text{Salvage value}}{\text{Total estimated units}} \times \text{Units produced}
 $$
 
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. bought equipment for \$130,000. The equipment has an estimated useful life of six years and a salvage value of \$4,000, and Bear uses the sum-of-the-years'-digits method. At December 31, Year 3, the equipment's fair value was \$70,000. What amount should Bear report as depreciation expense for Year 3?
+
+- \$18,000
+  > This uses the year's number, 3, as the numerator, counting the digits up instead of down. The numerator is the remaining life at the start of the year, so Year 3 uses 4/21.
+- [o] \$24,000
+  > The depreciable base of \$126,000 times 4/21, because four years of the six-year life remain at the start of Year 3.
+- \$24,762
+  > This applies the 4/21 fraction to the \$130,000 cost. Sum-of-the-years'-digits depreciation is based on cost less salvage value.
+- \$36,000
+  > This is Year 1 depreciation, 6/21 of the depreciable base. The fraction falls each year as the remaining life shrinks.
+
+The sum of the digits for a six-year life is 21 (6 × 7 ÷ 2), and the depreciable base is \$130,000 - \$4,000 = \$126,000. Depreciation is \$36,000 in Year 1 (6/21), \$30,000 in Year 2 (5/21), and \$24,000 in Year 3 (4/21), so book value at December 31, Year 3, is \$130,000 - \$90,000 = \$40,000. The \$70,000 fair value is not used, because depreciation allocates cost rather than tracking market value.
+
+</MultipleChoice>
+
 ### Comparing the Methods {/* #comparing-the-methods */}
 
 Panda Industries purchases equipment for \$100,000 with a \$10,000 salvage value and a five-year useful life:
@@ -294,6 +382,30 @@ $$
 $$
 
 Under composite depreciation, **no gain or loss** is recognized when an individual asset is retired. The asset's cost is removed, the proceeds are recorded, and the difference goes to accumulated depreciation.
+
+<MultipleChoice>
+
+Kodiak Corp. depreciates its fleet of delivery trucks by the composite method at 18% of cost a year. On January 1, Year 3, it retired a truck that it had bought on January 1, Year 1, for \$40,000, and sold the truck for \$12,000. On its own, the truck had an estimated useful life of four years and a salvage value of \$4,000. What amount, if any, should Kodiak report as a loss on the retirement?
+
+- [o] \$0
+  > Under composite depreciation, no gain or loss is recognized when an individual asset is retired. The difference between the truck's cost and the proceeds goes to accumulated depreciation.
+- \$10,000
+  > This computes the truck's own book value from its four-year life and salvage value (\$40,000 - \$18,000 = \$22,000). The group is depreciated as a whole, so no book value is tracked for one truck.
+- \$13,600
+  > This applies the composite rate to the truck alone for two years, giving a book value of \$25,600. Composite depreciation does not track individual book values, so no loss is measured.
+- \$28,000
+  > This is cost less proceeds, with no allowance for depreciation. Under the composite method, that \$28,000 is debited to accumulated depreciation, not to a loss.
+
+Under composite (group) depreciation, the group shares one accumulated depreciation account, so no gain or loss is recognized when an individual asset is retired. Kodiak removes the truck's cost, records the cash, and debits the difference to accumulated depreciation:
+
+```journal
+Jan 1, Year 3
+Dr. Cash[a] 12,000
+Dr. Accumulated depreciation[ca] 28,000
+    Cr. Trucks[a] 40,000
+```
+
+</MultipleChoice>
 
 ## Depletion of Natural Resources {/* #depletion-of-natural-resources */}
 
@@ -435,6 +547,23 @@ The warehouse was still unsold at December 31, Year 2. What amount should Polar 
   > This is fair value less costs to sell at year-end. A recovery is limited to the cumulative loss previously recognized, so the warehouse cannot go above \$490,000.
 
 On September 30, after nine months of depreciation (\$30,000), the carrying amount was \$900,000 - \$380,000 - \$30,000 = \$490,000. Fair value less costs to sell was \$450,000, so Polar recognized a \$40,000 loss and stopped depreciating. At December 31, fair value less costs to sell was \$500,000, but the gain is limited to the \$40,000 loss previously recognized, so the warehouse is reported at \$490,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On November 15, Year 2, Polar Co.'s board, which has the authority to approve the action, committed to a plan to sell Polar's headquarters building, and a broker began looking for a buyer. Which of the following facts, if true at December 31, Year 2, would prevent Polar from classifying the building as held for sale?
+
+- Polar has listed the building at a price close to its fair value
+  > Marketing the asset at a price that is reasonable compared with its current fair value is one of the criteria, so this supports classification as held for sale.
+- Polar expects to complete the sale within about nine months
+  > The sale must be probable and expected to be completed within one year. Nine months meets that criterion.
+- Polar will need a few weeks after a sale to move its staff out
+  > The time needed to vacate a building after a sale is usual and customary, so the building is still available for immediate sale in its present condition.
+- [o] Polar will not vacate until its new headquarters is built
+  > Polar is imposing a delay of its own, so the building is not available for immediate sale in its present condition. It stays held for use, and Polar keeps depreciating it.
+
+All six criteria must be met for an asset to be classified as held for sale. One is that the asset is available for immediate sale in its present condition, subject only to terms that are usual and customary for such sales. A few weeks to move out after a sale is customary, but keeping the building until a replacement is built is a delay Polar imposes, so the building remains held for use: Polar continues to depreciate it and tests it for impairment under the held-for-use model.
 
 </MultipleChoice>
 

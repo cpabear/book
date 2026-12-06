@@ -28,6 +28,23 @@ The **NIST Cybersecurity Framework (CSF)**, published by the National Institute 
 | **CSF Tiers** | Four levels describing how rigorous an organization's cybersecurity risk governance and management practices are |
 | **CSF Organizational Profiles** | Descriptions of an organization's current or target cybersecurity posture in terms of Core outcomes |
 
+<MultipleChoice>
+
+Grizzly Inc. manages its cybersecurity risk with NIST CSF 2.0, and it uses the CIS Controls to choose specific safeguards. Its audit committee asks the CISO to describe how the CSF itself is put together, and the CISO says the framework has three parts. Which list names the three parts of NIST CSF 2.0?
+
+- Core, Implementation Groups, and Organizational Profiles
+  > Implementation Groups (IG1, IG2, and IG3) belong to the CIS Controls, which Grizzly also uses. The CSF's middle part is its Tiers.
+- [o] Core, Tiers, and Organizational Profiles
+  > The CSF has three parts: the Core of cybersecurity outcomes, the Tiers that describe how rigorous an organization's practices are, and the Organizational Profiles that describe its current or target posture.
+- Functions, Categories, and Subcategories
+  > These are the three levels into which the Core organizes its outcomes. They describe one part of the framework, the Core, not the three parts.
+- Control families, controls, and control enhancements
+  > This is how NIST SP 800-53 organizes its control catalog. The CSF describes outcomes rather than listing controls.
+
+NIST CSF 2.0 has three parts. The CSF Core is a taxonomy of cybersecurity outcomes, organized into Functions, then Categories, then Subcategories. The CSF Tiers are four levels describing how rigorous an organization's cybersecurity risk governance and management practices are. The CSF Organizational Profiles describe an organization's current or target posture in terms of the Core's outcomes. Implementation Groups come from the CIS Controls, and control families and enhancements come from SP 800-53.
+
+</MultipleChoice>
+
 ### The Core: Six Functions {/* #the-core-six-functions */}
 
 | Function | Outcome | Example Categories |
@@ -108,6 +125,23 @@ Kodiak Partners' cybersecurity risk management practices are formally approved a
   > Tier 4 is the board's goal, not the current state. It calls for practices that adapt continuously based on lessons learned and predictive indicators, not an annual update.
 
 The CSF Tiers describe how rigorous an organization's cybersecurity risk governance and management practices are. Formal approval, organization-wide policy, and regular updates mark Tier 3, Repeatable. Tier 4, Adaptive, goes further: the organization continuously improves its practices using lessons learned and predictive indicators. Tiers are not scores to maximize, so the board's goal says nothing about where Kodiak stands today.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries, a regional distributor with a small IT staff and a modest budget, uses NIST CSF 2.0 to manage its cybersecurity risk. Its practices are at Tier 2, Risk Informed: management approves them, but they are not yet set as organization-wide policy. A consultant tells Panda's board that any organization using the CSF that has not reached Tier 4, Adaptive, is failing to meet the framework. Which is the best response to the consultant?
+
+- The consultant is right: the CSF requires every organization to reach Tier 4
+  > The CSF is voluntary, and its Tiers are not a compliance level. Reading Tier 4 as a requirement treats the Tiers as a score to maximize.
+- Tier 4 would mean Panda achieves every outcome in the CSF Core
+  > Which Core outcomes Panda achieves is what its Organizational Profiles describe. Tiers describe how rigorous its risk governance and management practices are.
+- Tiers apply only to critical infrastructure, so Panda need not pick one
+  > CSF 2.0 broadened the framework's audience from critical infrastructure to organizations of every size and sector, so its Tiers apply to Panda too.
+- [o] Panda should pick the Tier that fits its risks and resources
+  > Tiers describe the maturity of an organization's approach, not a score to maximize, and each organization picks the Tier that suits its risks and resources.
+
+The CSF Tiers run from Tier 1, Partial, to Tier 4, Adaptive, and describe how rigorous an organization's cybersecurity risk governance and management practices are. They are not grades. A small distributor may reasonably aim for Tier 3, Repeatable, if formal, regularly updated policies match its risks and budget, while an organization facing greater risks may need the continuous, predictive practices of Tier 4. The Tier says nothing about which Core outcomes Panda achieves; that is the job of its Profiles.
 
 </MultipleChoice>
 
@@ -278,6 +312,23 @@ SP 800-53 distinguishes three ways to implement a control. A common control is p
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Kodiak Partners applies NIST SP 800-53, Revision 5, to its billing system. It is looking for the controls that call for backing up the system's data, arranging an alternate site where the system can run if its data center is unavailable, and testing its plan for restoring operations after a disruption. Kodiak's security team already handles malware alerts under separate incident procedures. In which control family will Kodiak find these controls?
+
+- [o] Contingency Planning (CP)
+  > Contingency planning covers keeping a system running or restoring it after a disruption, including system backups, alternate processing sites, and testing the plan.
+- Incident Response (IR)
+  > Incident response covers handling security incidents, such as the malware alerts. Planning for any disruption, including the loss of a data center, is contingency planning.
+- Media Protection (MP)
+  > Media protection covers access to, marking, storage, transport, and sanitization of media such as drives and tapes. Making backups and arranging an alternate site are contingency planning.
+- System and Information Integrity (SI)
+  > This family covers controls such as fixing flaws, protecting against malicious code, and monitoring systems, which keep systems and data correct. It does not cover recovering from a disruption.
+
+SP 800-53 groups its controls into 20 families, each named for the job its controls do. Backups, an alternate processing site, and testing the plan all serve one purpose, keeping the billing system available or getting it back after a disruption, which is the Contingency Planning family. Incident Response handles security incidents such as malware, Media Protection protects physical and digital media, and System and Information Integrity keeps systems and data correct.
+
+</MultipleChoice>
+
 ---
 
 ## CIS Controls v8.1 {/* #cis-controls-v81 */}
@@ -372,6 +423,23 @@ COBIT separates governance from management. Governance, usually the board's job,
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co.'s board has directed management to replace its aging accounting system. Management's IT team selects a new ERP system, buys it, runs the project to configure and install it, and controls the changes as the system goes live. After go-live, the IT service desk will handle users' problems with the new system. Under COBIT 2019, in which domain do the IT team's activities fall?
+
+- Evaluate, Direct and Monitor (EDM)
+  > EDM is the governance domain. The board's decision to replace the system is governance, but selecting, buying, and installing the new one is management's work.
+- Align, Plan and Organize (APO)
+  > APO is where management plans and organizes I&T in line with the board's direction. The IT team has moved past planning to acquiring and implementing a solution.
+- [o] Build, Acquire and Implement (BAI)
+  > BAI is the management domain for building or acquiring solutions and putting them in place, including running the project and controlling the changes it brings.
+- Deliver, Service and Support (DSS)
+  > DSS covers delivering and operating I&T services, such as the service desk's support after go-live. The question asks about acquiring and implementing the system.
+
+COBIT 2019 sorts its objectives by who does the work and what kind of work it is. The board's governance (evaluate, direct, and monitor) is EDM. Management's work follows a cycle: plan (APO), build (BAI), run (DSS), and monitor (MEA). Selecting, buying, and implementing a new ERP system and managing the changes as it goes live is building, so it falls in BAI. The service desk's support afterward is running, in DSS.
+
+</MultipleChoice>
+
 ### Governance System Principles (Six) {/* #governance-system-principles-six */}
 
 | # | Principle | Meaning |
@@ -397,6 +465,23 @@ Polar Inc. shifts its strategy from cutting costs to growing through acquisition
   > The holistic principle says the governance system is built from components of different types that work together. It does not address change over time.
 
 Two of COBIT's six governance system principles involve design factors, which is what makes them easy to confuse. Tailored to enterprise needs uses design factors, such as strategy, risk profile, and the role of technology, to customize the governance system in the first place. Dynamic governance system means that when a design factor changes, as Polar's strategy and technology have, the enterprise considers the effect on its governance system and adapts it.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. has written thorough policies for its information and technology. Yet its technology projects keep failing: no committee decides among competing project requests, staff lack the skills to apply the policies, and the reports managers would need to track projects do not exist. Grizzly's consultant tells the board that policies alone cannot govern I&T, and that the decision-making bodies, people's skills, information, and technology must be designed to work together with the policies. Which COBIT 2019 governance system principle does the consultant describe?
+
+- End-to-end governance system
+  > This principle is about scope: the governance system covers all of the enterprise's information and technology, not only the IT function. The consultant's point is about combining different kinds of components.
+- [o] Holistic approach
+  > The holistic approach says a governance system is built from components of different types, such as structures, skills, information, and policies, that work together.
+- Tailored to enterprise needs
+  > This principle customizes the governance system using design factors such as strategy and risk profile. The consultant is not saying Grizzly's system fits it poorly, but that it relies on one kind of component.
+- Governance distinct from management
+  > This principle separates the board's governance from management's work, with separate structures for each. The consultant is describing how components work together, not who does which job.
+
+COBIT's governance system principles describe what an enterprise's governance system should be. The holistic approach recognizes that no single component, however well written, can govern I&T alone. Grizzly's policies need decision-making bodies to apply them, people with the skills to carry them out, information to show how projects are doing, and technology to produce that information. Missing any of these, the policies fail, which is what the consultant has diagnosed.
 
 </MultipleChoice>
 
@@ -461,6 +546,23 @@ Polar Inc.'s security policy requires employees to report suspected security inc
   > Organizational structures are decision-making bodies such as the board and its committees. Nothing in the facts points to a missing or failing body.
 
 COBIT's seven components of a governance system work together, and a weakness in one can undo the others. Polar's policies, procedures, and training are sound, but managers who blame people for reporting mistakes create a culture in which incidents go unreported. Culture, ethics, and behavior is the component COBIT singles out as often underestimated, and fixing it takes leadership action, such as thanking people who report incidents, rather than another policy.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Partners' policy requires its IT steering committee to approve every technology project over \$250,000 and every extension of such a project. The committee meets monthly, and its members have the experience to judge technology projects. But the committee receives no reports on project costs, schedules, or risks, so it approves budgets and extensions without knowing how projects are performing. Which COBIT 2019 component of a governance system is weakest at Kodiak?
+
+- Organizational structures
+  > The steering committee is the decision-making body, and it exists and meets monthly. The body is in place; it lacks what it needs to decide well.
+- People, skills, and competencies
+  > The committee's members have the experience to judge projects. Their skills cannot make up for the reports they never receive.
+- Principles, policies, and procedures
+  > Kodiak's policy already requires the committee to approve large projects and extensions. The rule exists; the committee lacks the facts to apply it.
+- [o] Information
+  > COBIT treats the information the enterprise produces and uses, including governance information such as reports, as a component of its own. The committee has none on project performance.
+
+COBIT 2019 builds a governance system from seven components that must work together. Kodiak has the structure (the committee), the people (experienced members), and the policy (approval of large projects), but no information about how projects are doing, so its approvals are uninformed. Information, including the reports and plans that governance bodies rely on, is the component that is missing here, and fixing it means regular reports on cost, schedule, and risk to the committee.
 
 </MultipleChoice>
 

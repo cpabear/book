@@ -20,6 +20,23 @@ This chapter covers the work before and during a SOC examination. It starts with
 | **Service auditor** | The CPA who examines and reports on the service organization's system and controls | The firm Bear Co. engages for its SOC report |
 | **Subservice organization** | A vendor of the service organization whose controls, together with the service organization's, are needed to achieve the objectives | **Kingfisher Industries**, which hosts Bear Co.'s servers |
 
+<MultipleChoice>
+
+Grizzly Inc. outsources its payroll to Bear Co., whose payroll servers are hosted by Kingfisher Industries. Bear Co. engages Honeycomb & Hollow LLP to examine its payroll system and issue a SOC 1® Type 2 report. Grizzly's financial statements are audited by a different CPA firm, which obtains Bear Co.'s SOC 1® report and reads the tests of controls in it to assess control risk over payroll. Which role does the CPA firm that audits Grizzly play in this arrangement?
+
+- Service auditor
+  > The service auditor is the CPA that examines and reports on the service organization's system and controls, here Honeycomb & Hollow. Reading the report does not make a firm the service auditor.
+- Subservice organization
+  > A subservice organization is a vendor of the service organization whose controls are needed to achieve the objectives, such as Kingfisher, which hosts Bear Co.'s servers.
+- [o] User auditor
+  > A user auditor audits a user entity's financial statements and uses the SOC 1® report as audit evidence, which is what Grizzly's CPA firm does.
+- User entity
+  > The user entity is the service organization's customer, here Grizzly itself, not the firm that audits it.
+
+Bear Co. provides payroll services and is the service organization whose system and controls are the subject of the report. Grizzly, its customer, is a user entity. Kingfisher, whose hosting controls are needed together with Bear Co.'s, is a subservice organization. Honeycomb & Hollow, which examines Bear Co.'s controls, is the service auditor. The CPA firm that audits Grizzly's financial statements and uses the SOC 1® report as audit evidence is the user auditor.
+
+</MultipleChoice>
+
 ---
 
 ## Types of SOC Reports {/* #types-of-soc-reports */}
@@ -215,6 +232,23 @@ Two features identify an assertion. The wording identifies the kind of report: a
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co. engages Honeycomb & Hollow LLP for a SOC 2® Type 2 examination. Bear Co.'s management prepares its system description but refuses to provide a written assertion, saying that the service auditor's opinion should be enough for its customers. Nothing in law or regulation prevents Honeycomb & Hollow from withdrawing. What should the service auditor do?
+
+- Issue a qualified opinion because of the scope limitation
+  > A qualified opinion is one possible result when management refuses some written representations. The assertion is a precondition of the engagement, so its absence is not handled by modifying the opinion.
+- Draft the assertion for management and attach it to the report
+  > The assertion is management's own statement about its description and controls. A service auditor who wrote it would be taking on management's responsibility.
+- Rely on management's oral assurances in place of the assertion
+  > The assertion must be written. Oral assurances do not meet the precondition.
+- [o] Withdraw from the engagement where law or regulation permits
+  > Management's written assertion is a precondition of the engagement. When management refuses to provide one, the service auditor withdraws where law or regulation permits.
+
+Service organization management prepares the system description and gives the service auditor a written assertion about it and about its controls, and the service auditor's opinion addresses the same matters as that assertion. The assertion is a precondition of the engagement, not a piece of evidence that can be done without. Bear Co.'s refusal therefore leads the service auditor to withdraw, since nothing prevents it. The service auditor may not write the assertion for management or accept oral assurances instead.
+
+</MultipleChoice>
+
 ---
 
 ## Independence {/* #independence */}
@@ -295,6 +329,23 @@ Honeycomb & Hollow LLP is planning Bear Co.'s SOC 1® Type 2 examination of its 
   > Bear Co.'s financial statements are the subject of its own audit, not of the SOC 1® examination, which reports on the system it uses to serve user entities.
 
 In a SOC engagement, materiality relates to the information being reported on, not to the financial statements of any user entity or of the service organization. The service auditor asks whether a misstatement or omission in the description, or a deficiency or deviation in the controls, would influence the decisions of the report's users. In SOC 1® some quantitative factors apply, such as tolerable rates of deviation and the volume and dollar value of the transactions affected, but qualitative factors carry great weight. The \$90 million of wages shows how much the service matters to one user entity; it is not a base for materiality.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is planning Polar Inc.'s SOC 2® Type 2 examination, which covers security and confidentiality. Polar's platform holds confidential business data for 1,850 customers. In considering materiality for the engagement, which of the following is a quantitative factor?
+
+- The sensitivity of the data the system processes
+  > The sensitivity of the data is a qualitative factor: it bears on how much a deviation would matter to users, but it is not measured in numbers.
+- [o] Tolerable rates of deviation in tests of controls
+  > Tolerable rates of deviation in tests of operating effectiveness are the quantitative factor in a SOC 2® engagement.
+- The volume and dollar value of the transactions affected
+  > The volume and dollar value of transactions are quantitative factors in a SOC 1® engagement, which concerns user entities' financial reporting. In SOC 2®, the quantitative factor is tolerable rates of deviation.
+- Whether a deviation in a control was intentional
+  > Whether a deviation was intentional is a qualitative factor, in both SOC 1® and SOC 2® engagements.
+
+In a SOC engagement, materiality relates to the description and the controls, and because much of the subject matter cannot be measured in dollars, qualitative factors carry great weight. In SOC 2®, those include the nature of the criterion, the sensitivity of the data, the effect on users, whether a deviation was intentional, and whether an omitted item would mislead. The quantitative factor is the tolerable rate of deviation in tests of operating effectiveness. SOC 1® adds the volume and dollar value of the transactions affected, since its subject is controls relevant to financial reporting.
 
 </MultipleChoice>
 
@@ -464,6 +515,23 @@ Service commitments are declarations that management makes to user entities and 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Inc.'s SOC 2® Type 2 examination covers security and availability. Criterion A1.2 asks whether Polar manages its environmental protections, data backup processes, and recovery infrastructure "to meet its objectives." In this engagement, what are Polar's objectives?
+
+- [o] Achieving its service commitments and system requirements
+  > In a SOC 2® engagement, the entity's objectives that the Trust Services Criteria refer to are achieving the service commitments and system requirements, so every criterion is evaluated against them.
+- The control objectives management specifies in its description
+  > Control objectives specified by management are the criteria in a SOC 1® engagement, which addresses controls relevant to user entities' financial reporting.
+- Its objectives for reliable financial reporting
+  > Financial reporting objectives belong to SOC 1® engagements and financial statement audits, not to availability in a SOC 2® engagement.
+- The objectives each user entity sets for its own internal controls
+  > User entities' own objectives are not the measure. The criteria are evaluated against what Polar commits to its users and requires of its own system.
+
+The Trust Services Criteria refer throughout to the "entity's objectives." In a SOC 2® engagement, those objectives are achieving the service commitments (such as Polar's promise of 99.95% uptime) and the system requirements that support them (such as redundant data centers and automatic failover). So the service auditor evaluates whether Polar's backup and recovery controls provide reasonable assurance of achieving those commitments and requirements.
+
+</MultipleChoice>
+
 ---
 
 ## The System Description {/* #the-system-description */}
@@ -505,6 +573,23 @@ Complementary user entity controls are controls that management, in designing th
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Grizzly Inc. uses Bear Co. to process its payroll. Bear Co.'s SOC 1® Type 2 report, which has an unmodified opinion, lists a complementary user entity control: each employer notifies Bear Co. promptly when an employee authorized to use Bear Co.'s client portal leaves. Grizzly's auditor plans to rely on Bear Co.'s controls to reduce control risk over payroll. What should Grizzly's auditor do about this CUEC?
+
+- Rely on the report without further work, since the CUEC is disclosed
+  > Disclosure tells user entities and their auditors what is expected of them. It does not show that Grizzly does it.
+- Ask Bear Co.'s service auditor to test the CUEC at Grizzly
+  > CUECs operate at user entities, outside the scope of the examination, so the service auditor does not test them.
+- Obtain Bear Co.'s written representation that Grizzly performs it
+  > Bear Co. cannot speak for what Grizzly does. The CUEC is Grizzly's responsibility, not Bear Co.'s.
+- [o] Consider whether Grizzly actually performs the CUEC
+  > Bear Co.'s controls achieve the objectives only together with the CUECs, so a user auditor relying on the report must consider whether its client performs them.
+
+CUECs are controls that the service organization's management assumed user entities would perform, and that are needed, along with the service organization's controls, to achieve the objectives. They are listed in the description, not tested by the service auditor, and each user entity is responsible for performing them. The unmodified opinion therefore assumes that employers like Grizzly perform the CUEC. If Grizzly does not tell Bear Co. when portal users leave, the gap is Grizzly's, so its auditor must consider whether Grizzly performs the CUEC before relying on Bear Co.'s controls.
+
+</MultipleChoice>
+
 ---
 
 ## Reporting Mechanisms for Failures, Incidents, Concerns, and Complaints {/* #reporting-mechanisms-for-failures-incidents-concerns-and-complaints */}
@@ -533,6 +618,23 @@ Polar Inc.'s SOC 2® description states that customers report outages and suspec
   > A policy shows how reports should be handled, not that they were. It supports the design of the process rather than its operation.
 
 The communication criteria (CC2.2 and CC2.3) expect the service organization to tell its personnel and external users how to report failures, incidents, concerns, and complaints, and incident response depends on those reports reaching the right people. To understand the mechanisms, the service auditor inspects the documents that tell people how to report (policies, training materials, contracts, the website), inquires of and observes the staff who receive reports, and traces a sample of reports to their resolution. Each procedure answers a different question; only tracing shows what actually happened to the reports.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc.'s subscription agreement tells customers how to report outages and suspected security problems to Polar and commits Polar to notify customers of any incident that affects their data. Polar's employee handbook tells staff to report security concerns to a security mailbox. Which criterion do the subscription agreement's reporting procedures most directly address?
+
+- CC2.2, internal communication
+  > CC2.2 covers communication with the entity's own personnel, such as the handbook's instructions to staff. Customers are external users.
+- [o] CC2.3, external communication
+  > CC2.3 covers communication with external parties, including telling them how to report failures, incidents, concerns, and complaints. Contractual notification procedures do that for customers.
+- CC7.3, evaluation of security events
+  > CC7.3 covers evaluating security events to decide whether they are incidents. The agreement addresses how reports pass between Polar and its customers, which is communication.
+- CC9.2, vendor and partner risk
+  > CC9.2 covers risks from vendors and business partners. Customers are user entities, not vendors.
+
+The common criteria on communication expect the service organization to tell its personnel (CC2.2) and its external users (CC2.3) how to report system failures, incidents, concerns, and complaints. Contractual notification procedures are one such mechanism, and because they run between Polar and its customers, they address external communication. The handbook's instructions to staff address internal communication under CC2.2. The service auditor would inspect the agreement and trace reports received from customers to see that the procedures work.
 
 </MultipleChoice>
 
@@ -614,6 +716,23 @@ Honeycomb & Hollow LLP is performing Polar Inc.'s SOC 2® Type 2 examination for
   > Written representations are dated as of the date of the service auditor's report, so they cover what management knows up to the day the service auditor's work ends, including events after the period.
 
 In every SOC 1® and SOC 2® engagement, the service auditor obtains written representations from management, usually in a letter. Among other things, management reaffirms its assertion, confirms that it has provided all relevant information and access, and states that it has disclosed known deviations, system incidents, and events after the period that could significantly affect its assertion. Because those representations must reach right up to the end of the service auditor's work, the letter is dated as of the date of the service auditor's report, here March 3, Year 2.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. presents Kingfisher Industries, which hosts its payroll servers, by the inclusive method in its SOC 2® Type 2 examination. Honeycomb & Hollow LLP, the service auditor, is independent of both companies. Bear Co. has 640 user entities. From whom should the service auditor obtain written representations?
+
+- Bear Co.'s management only, since Bear Co. engaged the firm
+  > Under the inclusive method, Kingfisher's controls are part of what the service auditor reports on, so representations are not limited to the party that engaged the firm.
+- Bear Co.'s management and each of Bear Co.'s user entities
+  > User entities are not responsible for the description or the controls being examined, so they do not provide representations.
+- Bear Co.'s management and Kingfisher's own service auditor
+  > Kingfisher's service auditor reports on Kingfisher's own examination. Representations come from the management responsible for the description and controls.
+- [o] Bear Co.'s management and Kingfisher's management
+  > Under the inclusive method, the service auditor obtains the same written representations from subservice organization management as from service organization management.
+
+Written representations are required in every SOC 1® and SOC 2® engagement and are dated as of the date of the service auditor's report. Under the inclusive method, the subservice organization's relevant controls are included in the description and tested, and its management provides its own assertion, so the service auditor obtains the same representations from Kingfisher's management as from Bear Co.'s. Under the carve-out method, only Bear Co.'s management would provide them.
 
 </MultipleChoice>
 

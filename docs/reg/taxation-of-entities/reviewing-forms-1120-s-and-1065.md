@@ -146,6 +146,23 @@ Without an election to close the books, each item is allocated per share, per da
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Kodiak Partners, a calendar-year partnership, has 2026 ordinary business income of \$365,000. Its books show that \$150,000 of that income was earned from January 1 through June 30 and \$215,000 after June 30. Ana, a 30% partner, sells her entire interest to Ben effective at the end of the day on June 30, 2026. The partners do not agree to prorate the year's items. What amount of ordinary business income should Ana's 2026 Schedule K-1 report?
+
+- [o] \$45,000
+  > With no agreement to prorate, Kodiak closes its books at the sale, and Ana is allocated 30% of the \$150,000 actually earned through June 30.
+- \$54,300
+  > This prorates the year's income by day: \$1,000 a day × 181 days × 30%. That is the S corporation's default method; a partnership prorates only if its partners agree to.
+- \$64,500
+  > This is Ben's share, 30% of the \$215,000 earned after June 30. Ana shares only in the income earned while she was a partner.
+- \$109,500
+  > This gives Ana a full year's 30% share. Her interest ended on June 30, so the income earned after that date is allocated to Ben.
+
+When a partner's interest changes during the year, a partnership closes its books at the change unless the partners agree to prorate the year's items. Kodiak's partners did not agree, so Ana's K-1 reports 30% × \$150,000 = \$45,000, and Ben's reports 30% × \$215,000 = \$64,500. Had the partners agreed to prorate, Ana would have been allocated \$365,000 ÷ 365 × 181 days × 30% = \$54,300. Either way, the reviewer checks the K-1s against the date of the sale and the method the partners actually chose.
+
+</MultipleChoice>
+
 ### Schedule M-2 and the accumulated adjustments account {/* #schedule-m-2-and-the-accumulated-adjustments-account */}
 
 Schedule M-2 of Form 1120-S rolls forward the S corporation's **accumulated adjustments account (AAA)** and its other equity accounts. AAA starts the year at last year's ending balance. It increases by ordinary business income and separately stated income items, except tax-exempt income, which goes to the other adjustments account instead. It decreases by losses and deductions, including separately stated ones such as §179 expense and charitable contributions, and by nondeductible expenses other than those related to tax-exempt income. Distributions come last, and they can reduce AAA to zero but not below it. (In a year when losses and deductions exceed income, the distributions are taken into account before that net decrease.) A reviewer ties the schedule to Schedule K: the year's income and deductions should match, and the distributions should equal Schedule K, line 16d. The full rules, including why AAA matters for a corporation with earnings and profits from C corporation years, are in [S Corporation](./s-corporation.md#accumulated-adjustments-account-aaa).
@@ -175,6 +192,23 @@ What amount should Panda report as AAA at December 31, 2026, on Schedule M-2?
   > This leaves out the §179 deduction. Separately stated deductions reduce AAA as well as ordinary deductions do.
 
 AAA increases by all income items except tax-exempt income and decreases by all deductions, separately stated or not, and by nondeductible expenses. Before distributions, Panda's AAA is \$50,000 + \$40,000 + \$10,000 - \$4,000 - \$12,000 = \$84,000. The \$70,000 distribution, which does not exceed that amount, reduces it to \$14,000. The \$6,000 of tax-exempt interest goes to the other adjustments account.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. has been an S corporation since it was formed. Its AAA was \$15,000 on January 1, 2026. Its 2026 Schedule K shows an ordinary business loss of \$40,000, interest income of \$5,000, tax-exempt interest of \$2,000, and distributions of \$25,000. What amount should Grizzly report as AAA at December 31, 2026, on Schedule M-2?
+
+- (\$45,000)
+  > This subtracts the whole \$25,000 of distributions, taking AAA below zero: \$15,000 + \$5,000 - \$40,000 - \$25,000. Distributions can reduce AAA to zero but not below it.
+- [o] (\$35,000)
+  > Because losses exceed income this year, the distributions come first and reduce AAA from \$15,000 to zero. The \$35,000 net decrease (\$40,000 - \$5,000) then takes AAA to (\$35,000).
+- (\$20,000)
+  > This applies the loss before the distributions: \$15,000 + \$5,000 - \$40,000, after which the distributions cannot reduce AAA further. In a year with a net decrease, distributions are taken into account first.
+- \$0
+  > This stops AAA at zero. Only distributions are limited that way; losses and deductions can make AAA negative.
+
+In most years, AAA is adjusted for income and deductions before distributions. When losses and deductions exceed income, as here, the distributions are taken into account first. Grizzly's \$25,000 of distributions reduces AAA from \$15,000 to zero and no further; the other \$10,000 reduces the shareholders' stock basis but not AAA. The net decrease of \$40,000 - \$5,000 = \$35,000 then takes AAA to (\$35,000). The \$2,000 of tax-exempt interest goes to the other adjustments account, not AAA.
 
 </MultipleChoice>
 

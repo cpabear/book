@@ -25,6 +25,33 @@ All business income and deductible expenses go on **Schedule C (Profit or Loss F
 
 Gross receipts include sales (less returns and allowances), fees for services, the fair market value of goods or services received in barter, interest on business accounts, and recoveries of amounts deducted in earlier years. All of it is income whether or not a payor issues an information return. For payments made after 2025, the threshold for a business to file Form 1099-NEC or 1099-MISC rose from \$600 to \$2,000 (indexed for inflation after 2026, to \$2,100 for payments made in 2027), and payment platforms file Form 1099-K only when a seller has more than \$20,000 of payments and more than 200 transactions. Fewer forms do not mean less income: a return preparer still reconciles gross receipts to the owner's own records.
 
+<MultipleChoice>
+
+Sarah operates Polar Co., a consulting business, as a sole proprietorship. Her 2026 records show the following receipts:
+
+| Item | Amount |
+|---|---:|
+| Fees reported to her on Forms 1099-NEC | \$60,000 |
+| Fees from small clients that issued no Form 1099 | 30,000 |
+| Office furniture a client gave her in exchange for consulting services, at fair market value | 4,000 |
+| Refund of business insurance premiums she deducted on her 2025 Schedule C, which reduced her 2025 tax | 1,000 |
+| Proceeds of a bank loan to the business | 10,000 |
+
+What total amount must Sarah include in gross income for 2026 from these items?
+
+- \$65,000
+  > This leaves out the fees from clients that issued no Form 1099. Income is taxable whether or not a payor files an information return.
+- \$91,000
+  > This leaves out the furniture received in barter. Goods or services received for services are income at their fair market value.
+- \$94,000
+  > This leaves out the insurance refund. A recovery of an amount deducted in an earlier year, where the deduction reduced tax, is income when it is recovered.
+- [o] \$95,000
+  > All of the fees, the \$4,000 fair market value of the furniture, and the \$1,000 recovery are income. Only the loan proceeds, which Sarah must repay, are excluded.
+
+Sarah's gross income from these items is \$60,000 + \$30,000 of fees, \$4,000 for the furniture received in barter, and the \$1,000 recovery of premiums she deducted in 2025, a total of \$95,000. Fees are income whether or not a client issued a Form 1099, and the higher reporting threshold for 2026 does not change that. The \$10,000 of loan proceeds is not income, because it comes with an obligation to repay.
+
+</MultipleChoice>
+
 ### Deductible business expenses {/* #deductible-business-expenses */}
 
 Expenses that are **ordinary and necessary** for the business are deductible on Schedule C:
@@ -38,6 +65,33 @@ Expenses that are **ordinary and necessary** for the business are deductible on 
 | Business travel away from home | Transportation and lodging fully deductible; meals 50% |
 | Vehicle expenses | Actual costs or the standard mileage rate |
 | Health insurance for the owner | Not on Schedule C; deducted as an adjustment to income instead |
+
+<MultipleChoice>
+
+Jamie operates Bear Co. as a sole proprietorship. In 2026 she pays the following amounts:
+
+| Item | Amount |
+|---|---:|
+| Office supplies | \$3,000 |
+| Airfare and hotel for a trip to an out-of-town trade show | 2,000 |
+| Her meals on the trade show trip | 400 |
+| Expenses of a home office she uses regularly and exclusively for the business | 1,500 |
+| Health insurance premiums for herself | 6,000 |
+
+What amount may Jamie deduct on Schedule C for these items?
+
+- \$5,200
+  > This leaves out the home office. Space in the home used regularly and exclusively for the business qualifies, so its \$1,500 of expenses is deductible.
+- \$6,500
+  > This disallows the travel meals entirely. Meals while traveling away from home on business are 50% deductible, so \$200 of the \$400 counts.
+- [o] \$6,700
+  > Supplies (\$3,000), airfare and hotel (\$2,000), half of the travel meals (\$200), and the home office (\$1,500) are deductible on Schedule C.
+- \$12,700
+  > This adds the owner's health insurance. A self-employed owner deducts her own health insurance as an adjustment to income, not on Schedule C.
+
+Jamie deducts \$3,000 + \$2,000 + (50% × \$400) + \$1,500 = \$6,700 on Schedule C. Her \$6,000 of health insurance premiums is deductible too, but as an adjustment to income on Schedule 1, so it reduces her AGI without reducing Schedule C net profit or her self-employment tax.
+
+</MultipleChoice>
 
 ### Business meals and entertainment {/* #business-meals-and-entertainment */}
 
@@ -250,6 +304,23 @@ A Schedule C loss can offset the owner's other income, subject to the at-risk li
 
 If the activity is not engaged in for profit, it is a **hobby** under §183. Hobby income is fully taxable, but hobby expenses are not deductible at all, so a hobby can produce tax on its income with no offsetting deductions. Whether an activity is a business depends on nine factors, and a profit in 3 of the last 5 years creates a presumption of a profit motive; both are covered in [Loss Limitations](../taxation-of-individuals/loss-limitations.md).
 
+<MultipleChoice>
+
+Derek is a dentist who also plays guitar in a band. The band is not an activity engaged in for profit. In 2026, Derek receives \$9,000 for performances and pays \$12,000 of band expenses for equipment repairs, travel, and rehearsal space. His AGI is \$150,000, and he itemizes deductions. What amount of the band expenses may Derek deduct for 2026?
+
+- [o] \$0
+  > Hobby expenses are not deductible at all, so Derek reports the \$9,000 as income and deducts none of the \$12,000 of expenses.
+- \$6,000
+  > This applies the rule before 2018: expenses up to hobby income as a miscellaneous itemized deduction, less 2% of AGI (\$9,000 - \$3,000). That deduction is no longer allowed.
+- \$9,000
+  > This lets the expenses offset the hobby income. Hobby income is fully taxable, and the expenses cannot be netted against it.
+- \$12,000
+  > This treats the band as a business, whose expenses would be deductible on Schedule C. An activity not engaged in for profit is a hobby under §183.
+
+Because the band is not engaged in for profit, it is a hobby under §183. Derek includes the \$9,000 of performance income in gross income, but none of the \$12,000 of expenses is deductible, either against that income or as an itemized deduction. His AGI and his itemizing do not change the answer.
+
+</MultipleChoice>
+
 ---
 
 ## Basis and sale of the business {/* #basis-and-sale-of-the-business */}
@@ -278,6 +349,32 @@ What amount of Marcus's gain on the sale is ordinary income?
   > The \$15,000 inventory gain is ordinary, and the \$40,000 equipment gain is all §1245 recapture, because Marcus took \$70,000 of depreciation on it.
 
 The sale is treated as a sale of each asset. Inventory produces \$60,000 - \$45,000 = \$15,000 of ordinary income. The equipment's \$40,000 gain is less than the \$70,000 of depreciation taken (\$120,000 - \$50,000), so all of it is recaptured as ordinary income under §1245. Self-created goodwill held for years is a capital asset with no basis, so its \$150,000 gain is long-term capital gain. Ordinary income is \$15,000 + \$40,000 = \$55,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, Nora sells the assets of Polar Supply, the sole proprietorship she has run for eight years, for \$240,000, allocated among the assets as follows:
+
+| Asset | Sale price | Adjusted basis |
+|---|---:|---:|
+| Inventory | \$40,000 | \$30,000 |
+| Equipment (original cost \$60,000) | 70,000 | 35,000 |
+| Land used as the customer parking lot, bought six years ago | 80,000 | 50,000 |
+| Goodwill Nora built up herself | 50,000 | 0 |
+
+What amount of Nora's gain on the sale is §1231 gain?
+
+- \$30,000
+  > This counts only the land and treats the whole equipment gain as depreciation recapture. Recapture is limited to the \$25,000 of depreciation taken; the \$10,000 by which the price exceeds cost is §1231 gain.
+- [o] \$40,000
+  > The equipment's gain above its \$25,000 of recapture (\$10,000) and the \$30,000 gain on the business land are §1231 gain.
+- \$65,000
+  > This treats the whole \$35,000 equipment gain as §1231 gain. Gain on equipment is ordinary income under §1245 up to the depreciation taken.
+- \$90,000
+  > This adds the \$50,000 goodwill gain. Goodwill Nora built up herself is a capital asset, so its gain is long-term capital gain, not §1231 gain.
+
+The sale is treated as a sale of each asset. The inventory's \$10,000 gain is ordinary income. The equipment's \$35,000 gain is ordinary §1245 recapture up to the \$60,000 - \$35,000 = \$25,000 of depreciation taken, and the remaining \$10,000 is §1231 gain. The land is business property held more than a year and was never depreciated, so its \$30,000 gain is all §1231 gain. The self-created goodwill produces \$50,000 of long-term capital gain. Section 1231 gain is \$10,000 + \$30,000 = \$40,000.
 
 </MultipleChoice>
 

@@ -22,6 +22,31 @@ The **law of demand** says that, all else equal, buyers want less of a product a
 | **Surplus** | Quantity supplied exceeds quantity demanded (price is above equilibrium) |
 | **Shortage** | Quantity demanded exceeds quantity supplied (price is below equilibrium) |
 
+<MultipleChoice>
+
+Bear Co. studied the regional market for camping lanterns and estimated these weekly quantities:
+
+| Price | Quantity demanded | Quantity supplied |
+|---:|---:|---:|
+| \$40 | 70,000 | 40,000 |
+| \$50 | 55,000 | 55,000 |
+| \$60 | 40,000 | 70,000 |
+
+If the market price of lanterns is \$60, what will the market have?
+
+- A shortage of 15,000 lanterns
+  > This compares the 40,000 lanterns demanded at \$60 with the 55,000 at equilibrium and calls the drop a shortage. A shortage or surplus compares quantity demanded with quantity supplied at the same price.
+- A shortage of 30,000 lanterns
+  > The size is right, but the label is reversed. Sellers offer more than buyers want, which is a surplus; a shortage occurs when the price is below equilibrium.
+- A surplus of 15,000 lanterns
+  > This compares the 70,000 lanterns supplied at \$60 with the 55,000 at equilibrium. The surplus is the gap between what sellers offer and what buyers want at \$60.
+- [o] A surplus of 30,000 lanterns
+  > At \$60, sellers offer 70,000 lanterns but buyers want only 40,000, so 30,000 go unsold.
+
+The equilibrium price is \$50, where quantity demanded equals quantity supplied at 55,000 lanterns. At \$60, the price is above equilibrium: sellers offer 70,000 lanterns and buyers want 40,000, a surplus of 30,000. The unsold lanterns put downward pressure on the price, back toward \$50. At \$40, below equilibrium, the market would have a shortage of 30,000.
+
+</MultipleChoice>
+
 ### Shifts in Supply and Demand {/* #shifts-in-supply-and-demand */}
 
 A change in a product's own price moves buyers along the demand curve: it changes the **quantity demanded**. A change in anything else shifts the whole curve: it changes **demand**. Demand shifts with buyers' incomes, the prices of substitutes and complements, tastes, expectations, and the number of buyers. Supply shifts with input costs, technology, the number of sellers, and taxes or subsidies.
@@ -34,6 +59,23 @@ A change in a product's own price moves buyers along the demand curve: it change
 | Supply decreases | Rises | Falls |
 
 **Example (Bear Co.):** If the cost of paper rises, Bear Co. and its competitors are willing to supply fewer notebooks at every price. Supply decreases, so the market price of notebooks rises and the quantity sold falls. How much of the cost increase Bear Co. can pass on to customers depends on how sensitive they are to price, which is the subject of elasticity.
+
+<MultipleChoice>
+
+Several new manufacturers begin making the insulated jackets that Polar Inc. sells. Buyers' incomes, tastes, and the prices of related goods do not change. What happens to the equilibrium price and the equilibrium quantity of insulated jackets, respectively?
+
+- Falls; falls
+  > This is the effect of a decrease in demand. Nothing that shifts demand has changed; the number of sellers shifts supply.
+- [o] Falls; rises
+  > More sellers increase supply at every price. With demand unchanged, the equilibrium price falls and the quantity sold rises.
+- Rises; falls
+  > This is the effect of a decrease in supply, such as a rise in input costs. Adding sellers increases supply.
+- Rises; rises
+  > This is the effect of an increase in demand. The new manufacturers change the sellers' side of the market, not the buyers'.
+
+The number of sellers is one of the things that shifts the supply curve, along with input costs, technology, and taxes or subsidies. New manufacturers increase supply: at every price, more jackets are offered. Because demand has not shifted, the market moves down along the demand curve to a lower equilibrium price and a larger equilibrium quantity.
+
+</MultipleChoice>
 
 ### Price Elasticity of Demand {/* #price-elasticity-of-demand */}
 
@@ -170,6 +212,23 @@ To project a future expense, grow today's cost at the expected inflation rate. A
 
 **Deflation** (falling prices) has the opposite effect. It raises the real burden of debt, and it can feed on itself: buyers delay purchases while they expect lower prices, which reduces demand further.
 
+<MultipleChoice>
+
+Cub Entertainment pays \$400,000 for Year 1 of a cleaning contract whose price rises each year with inflation, which Cub expects to run at 4% a year. Cub's fixed-rate bank loan carries interest at 6%. What amount should Cub budget for the cleaning contract in Year 3?
+
+- \$400,000
+  > This keeps the contract at its Year 1 price, a budget in today's dollars. The price rises with inflation, and understating it leads to cost overruns.
+- \$416,000
+  > This applies one year of inflation. Year 3 is two years after Year 1, so the price rises twice.
+- \$432,000
+  > This adds 4% of the Year 1 price twice, which is simple growth. Each year's increase applies to the prior year's higher price, so the price compounds.
+- [o] \$432,640
+  > The price grows 4% a year for two years: \$400,000 × 1.04 × 1.04 = \$432,640.
+
+To project a future expense, grow today's cost at the expected inflation rate for each year until it is paid. The contract costs \$400,000 × 1.04 = \$416,000 in Year 2 and \$416,000 × 1.04 = \$432,640 in Year 3. The 6% loan rate does not enter the projection; with 4% inflation, it shows that the loan's real cost is only about 2%.
+
+</MultipleChoice>
+
 ---
 
 ## Interest Rate Risk {/* #interest-rate-risk */}
@@ -221,6 +280,23 @@ An entity that buys, sells, or operates abroad is exposed to changes in exchange
 | **Translation** | A foreign subsidiary's statements change in dollar terms when they are translated for consolidation | A subsidiary's yen balance sheet is worth fewer dollars after the yen falls |
 | **Economic** | Exchange rates change the entity's competitive position and long-run cash flows | A strong dollar makes U.S. exports more expensive abroad |
 
+<MultipleChoice>
+
+Sloth Security makes all of its alarm systems in the United States, sells them only to U.S. customers, and invoices and pays its suppliers in U.S. dollars. Its main competitor makes similar systems in Japan and sells them in the United States. If the yen weakens sharply against the dollar, which type of exchange rate exposure does Sloth face?
+
+- [o] Economic exposure
+  > A weaker yen lets the Japanese competitor cut its dollar prices and still earn as many yen, which threatens Sloth's competitive position and long-run cash flows.
+- No exposure, because all its transactions are in dollars
+  > Dealing only in dollars removes transaction exposure, but exchange rates can still change Sloth's competitive position and future sales.
+- Transaction exposure
+  > Transaction exposure comes from receivables and payables in a foreign currency. Sloth has none, because it invoices and pays in dollars.
+- Translation exposure
+  > Translation exposure comes from translating a foreign subsidiary's statements into dollars. Sloth has no foreign operations.
+
+Exchange rates affect an entity in three ways. Transaction exposure comes from foreign currency receivables and payables, and translation exposure from consolidating foreign subsidiaries; Sloth has neither. Economic exposure is broader: exchange rates change an entity's competitive position and long-run cash flows. When the yen weakens, Japanese-made systems become cheaper in dollars, so Sloth may have to cut prices or lose sales even though it never handles a yen.
+
+</MultipleChoice>
+
 ### Hedging with Forward Contracts {/* #hedging-with-forward-contracts */}
 
 A **forward contract** fixes an exchange rate today for an exchange on a future date, which removes transaction exposure.
@@ -233,6 +309,23 @@ A **forward contract** fixes an exchange rate today for an exchange on a future 
 The forward protects \$20,000 in this scenario. The trade-off is that if the euro had strengthened, Grizzly would have given up the gain. A hedge buys certainty, not profit.
 
 For translation exposure, the accounting matters as well. When a foreign subsidiary's functional currency is its local currency, its statements are translated into dollars under ASC 830 using the **current rate method**: assets and liabilities at the current (balance sheet) rate, revenues and expenses at the rates when they occurred (a weighted-average rate in practice), and equity at historical rates. The resulting **translation adjustment** goes to other comprehensive income, not net income. The chapter on [Foreign Currency Translation and Remeasurement](../technical-accounting-combinations-and-reporting/foreign-currency-translation.md) covers translation and remeasurement in full.
+
+<MultipleChoice>
+
+Grizzly Industries buys equipment from a German supplier and owes €400,000, due in 60 days. The spot rate today is \$1.10 per euro. To protect itself against a stronger euro, Grizzly enters a 60-day forward contract to buy €400,000 at \$1.12. When the payable is settled, the spot rate is \$1.17. By how much, if any, does the forward contract reduce the dollars Grizzly pays to settle the payable, compared with not hedging?
+
+- \$0
+  > This assumes a hedge cannot change what Grizzly pays. The forward fixes the rate at \$1.12, so when the euro rises to \$1.17, Grizzly pays less than it would have unhedged.
+- \$8,000
+  > This is the gap between the forward rate and the spot rate on the day Grizzly hedged (400,000 × \$0.02). The comparison is with what Grizzly would have paid at settlement without the hedge.
+- [o] \$20,000
+  > Unhedged, Grizzly would pay 400,000 × \$1.17 = \$468,000. With the forward, it pays 400,000 × \$1.12 = \$448,000.
+- \$28,000
+  > This measures the euro's whole rise from \$1.10 to \$1.17. Grizzly locked in \$1.12, not the \$1.10 spot rate on the day it hedged, so it does not escape the whole rise.
+
+The forward contract fixes Grizzly's cost at 400,000 × \$1.12 = \$448,000, however the euro moves. Without it, Grizzly would have bought euros at the \$1.17 spot rate on the settlement date, paying \$468,000, so the hedge saved \$20,000. Had the euro instead fallen below \$1.12, Grizzly would still have paid \$448,000 and given up the saving. A hedge buys certainty, not profit.
+
+</MultipleChoice>
 
 ---
 
@@ -294,6 +387,23 @@ Market forces shape where a company buys its inputs, what it sells, where it sel
 
 **Productivity and cost-cutting initiatives.** When competition or rising costs squeeze margins, companies turn to automation, lean manufacturing to eliminate waste, outsourcing of non-core functions, and economies of scale from higher volume.
 
+<MultipleChoice>
+
+Bear Co. makes notebooks and has bought all of its paper from a single mill. After a fire at the mill stopped deliveries for two months, Bear bought a paper mill of its own to secure its supply. Which response to market forces does the purchase illustrate?
+
+- [o] Backward vertical integration
+  > Bear has bought a supplier of one of its own production inputs. That secures its supply, at the cost of tying up capital in the mill.
+- Related diversification
+  > Related diversification moves into adjacent products that the company sells, such as Sloth Security adding cybersecurity consulting. Bear bought the mill to supply itself, not to sell a new product.
+- Spreading purchases among suppliers
+  > Spreading purchases across several suppliers and regions would also reduce Bear's dependence on one mill, but without owning one. Bear chose to buy the supplier instead.
+- Unrelated diversification
+  > Unrelated diversification enters a different industry to spread risk. Although paper making is a different business, Bear bought the mill as part of its own supply chain, to secure its paper.
+
+Relying on a single supplier left Bear exposed to the fire. A company can reduce that concentration risk in two ways: spread its purchases across suppliers and regions, usually at a higher cost, or acquire a supplier. Buying the business that makes its input is backward vertical integration. It secures supply, but it ties up capital in a business Bear must now run.
+
+</MultipleChoice>
+
 ### Porter's Five Forces {/* #porters-five-forces */}
 
 Michael Porter's framework explains why some industries are more profitable than others. Profitability depends on five forces:
@@ -307,6 +417,23 @@ Michael Porter's framework explains why some industries are more profitable than
 | **Competitive rivalry** | How intense is competition among existing firms? |
 
 Industries with high barriers to entry and weak buyer power, such as pharmaceuticals, tend to earn higher margins than industries with low barriers and intense rivalry, such as general retail.
+
+<MultipleChoice>
+
+Kodiak Partners makes cleaning products that are sold under retailers' own brand names. Three national retail chains buy 85% of its output, and each could move its business to another manufacturer at little cost. Kodiak buys its chemicals from dozens of suppliers. Which of Porter's five forces most limits Kodiak's profitability?
+
+- Bargaining power of suppliers
+  > Kodiak buys from dozens of suppliers, so no supplier can dictate terms. The pressure comes from Kodiak's customers.
+- Threat of new entrants
+  > Nothing in the facts concerns how easily new manufacturers could enter. The retailers' power comes from their size and their low cost of switching between existing makers.
+- Threat of substitutes
+  > Substitutes are different products that meet the same need. The retailers would switch to another maker of the same products, not to a different kind of product.
+- [o] Bargaining power of buyers
+  > A few large customers buy most of Kodiak's output and can switch cheaply, so they can force Kodiak's prices down.
+
+Buyer power is high when a few customers buy a large share of an industry's output and can switch sellers at little cost. Three retailers taking 85% of Kodiak's output, each able to move its business easily, can demand lower prices, and Kodiak has little choice but to accept them. Its many suppliers, by contrast, have little power over it.
+
+</MultipleChoice>
 
 ---
 
@@ -373,6 +500,23 @@ A **divestiture** (selling a business unit) makes sense when the unit no longer 
 Acquisition **synergies are often overestimated**. When comparing opportunities, check whether the price paid exceeds the target's standalone value plus a realistic estimate of synergies. The difference is the premium, and the synergies must earn it back.
 
 :::
+
+<MultipleChoice>
+
+Grizzly Industries has agreed to pay \$90,000,000 for a competitor whose standalone value is \$72,000,000. Grizzly's managers estimate that combining the companies will produce synergies with a present value of \$25,000,000, but Grizzly's analysts judge that only \$15,000,000 of that is realistic. The competitor's annual revenue is \$60,000,000. Using the analysts' estimate, by how much does the value of the competitor to Grizzly exceed (fall short of) the price?
+
+- (\$18,000,000)
+  > This is the premium over standalone value, with no credit for synergies. The synergies are what must earn the premium back, so the realistic \$15,000,000 is added to the standalone value.
+- [o] (\$3,000,000)
+  > The competitor is worth \$72,000,000 + \$15,000,000 = \$87,000,000 to Grizzly, \$3,000,000 less than the \$90,000,000 price.
+- \$7,000,000
+  > This uses the managers' \$25,000,000 estimate of synergies. Synergies are often overestimated, so the comparison uses a realistic estimate.
+- \$15,000,000
+  > This counts the realistic synergies as a pure gain. The price already includes an \$18,000,000 premium over standalone value, which the synergies must first earn back.
+
+Grizzly is paying a premium of \$90,000,000 - \$72,000,000 = \$18,000,000 over the competitor's standalone value. The realistic synergies of \$15,000,000 earn back only part of it, so the deal leaves Grizzly \$3,000,000 worse off. The managers' estimate would make the deal look \$7,000,000 better than the price, which shows how an optimistic synergy estimate can justify overpaying. Revenue does not enter the comparison.
+
+</MultipleChoice>
 
 ---
 

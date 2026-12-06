@@ -197,6 +197,23 @@ DC section 200 says that a description is not presented in accordance with the d
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co.'s draft SOC 2® Type 2 description, covering security and availability, states: "Payroll data is replicated each night to a standby site in Denver, which takes over if the primary data center fails." The service auditor learns that Bear Co. has signed a lease for the Denver site but has not installed any equipment there; replication is planned to begin next year. How should the service auditor view the statement?
+
+- As acceptable, since the lease for the Denver site is signed
+  > A signed lease is not a standby site. The description must present the system actually implemented, and nothing is replicated to Denver.
+- As acceptable if the description gives the planned start date
+  > Plans for the future are not part of the system during the period. Management could describe them in a separate section of other information, but the statement must come out of the description.
+- [o] As implying a component that does not exist
+  > A description that states or implies that IT components exist when they do not is not presented in accordance with the description criteria. Nothing in Denver exists yet.
+- As an operating deviation in the replication control
+  > A deviation is an instance in which an implemented control did not operate as designed. Replication to Denver was never implemented, so the problem is in the description.
+
+A description is presented in accordance with the description criteria when it describes the system actually implemented. It is not if it states or implies that IT components exist when they do not, states or implies that controls are performed when they are not, or contains claims that cannot be objectively evaluated. The Denver site is a plan, not a component, so Bear Co. should remove the statement. The service auditor then evaluates whether the availability criteria are met without a standby site; if management refused to remove it, the opinion on the description would be modified.
+
+</MultipleChoice>
+
 ### DC1 and DC2: Services, Commitments, and Requirements {/* #dc1-and-dc2-services-commitments-and-requirements */}
 
 **DC1** asks for the types of services, clearly enough that a reader knows which services the examination covers. When privacy is in scope, it includes whether the service organization acts as a data processor, a data controller, or both.
@@ -217,6 +234,23 @@ Polar Inc.'s standard subscription agreement, signed by all 1,850 of its custome
   > The breach notification commitment is made to all customers and helps every user understand the service, so it is a principal commitment that DC2 requires.
 
 DC2 asks for the principal service commitments and system requirements: those that help a broad range of users understand the service and the controls. A commitment in the standard agreement that every customer signs, such as notifying customers of breaches within 72 hours, is principal and must be presented. A special promise negotiated by a single customer, such as keeping its data in Canada, is not principal, so DC2 does not require it.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc.'s draft SOC 2® description says: "Polar's service commitments to its customers are set out in each customer's subscription agreement, which is available on request." Every customer signs the same standard agreement, which commits Polar to 99.95% monthly availability and to notify customers of breaches within 72 hours. How should the service auditor evaluate the draft against DC2?
+
+- [o] Not met, since the principal commitments are not stated
+  > DC2 asks for the principal service commitments and system requirements, and they must actually be stated in the description. Referring readers to the contracts does not meet it.
+- Met, since the agreement is available to every customer
+  > Making the agreement available does not put the commitments in the description, and readers of the report may never see the agreement.
+- Met, since the commitments apply to every customer alike
+  > Applying to every customer is what makes these commitments principal, which is why DC2 requires them to be stated. It does not excuse leaving them out.
+- Not met unless every contract's terms are summarized
+  > DC2 asks only for principal commitments. Special promises in individual contracts need not be described.
+
+DC2 asks for the principal service commitments and system requirements, those that help a broad range of users understand the service and the controls, and the commitments must actually be stated: referring readers to the contracts does not meet the criterion. Polar's availability and breach notification commitments appear in the agreement every customer signs, so they are principal, and the description should state them. Promises negotiated by individual customers can stay out.
 
 </MultipleChoice>
 
@@ -246,6 +280,23 @@ Kodiak Corp. provides managed hosting and is having a SOC 2® examination coveri
   > Silence would let customers assume the examination covered the migration. When users might be confused, the description must say the function is outside.
 
 The boundaries of a system are the specific aspects of its infrastructure, software, people, procedures, and data needed to provide the services. DC section 200 gives examples of functions that may lie outside: invoicing user entities, converting new customers' data when a separate system does it, and receiving data in ready-to-process form. When users might be confused about whether such a function is part of the system, the description must say clearly that it is not. Leaving the migration out entirely would let customers believe the report covered it.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc.'s SOC 2® examination covers security and confidentiality. Its draft description sets the system's boundaries as the Polar Ledger application and its production databases. Each night, customer data is also copied to backup storage, and when a contract ends, the data operations team runs a script that deletes the customer's data from the production databases and the backups. How should the service auditor evaluate the boundaries?
+
+- Appropriate, since customers use only the application and production databases
+  > With confidentiality in scope, the boundaries are not limited to where customers work. The backups and the deletion process handle the same confidential data.
+- Appropriate, if the description says clearly that backups are outside
+  > Stating clearly that a function is outside suits functions not needed to provide the services, such as invoicing. Backups and deletion of confidential data are needed to meet the confidentiality commitments.
+- [o] Too narrow, since they must cover the data's whole life cycle
+  > When confidentiality or privacy is in scope, the boundaries cover the information's whole life cycle, including its backups and its disposal.
+- Too narrow, since every system Polar operates must be inside
+  > Not every system belongs inside. Billing, marketing, and Polar's own HR records can lie outside; the test is whether a component is needed to provide the services and meet the commitments.
+
+The boundaries of a system are the specific aspects of its infrastructure, software, people, procedures, and data needed to provide the services. When confidentiality or privacy is in scope, they cover the information's whole life cycle, so the backup storage and the deletion script belong inside along with the application and production databases. Leaving them out would let the report appear to cover the confidentiality commitments while omitting where the data is kept and how it is destroyed.
 
 </MultipleChoice>
 
@@ -349,6 +400,23 @@ Bear Co.'s payroll servers are hosted by Kingfisher Industries, whose physical a
   > Subservice organization management provides an assertion only under the inclusive method, and an assertion is not part of the description in either case.
 
 Under the carve-out method, the description identifies the subservice organization and gives the nature of the services it provides, each applicable trust services criterion intended to be met by its controls, and the types of controls that Bear Co. assumed, in designing its system, Kingfisher would implement: the complementary subservice organization controls (CSOCs). It does not describe Kingfisher's detailed processing or controls, which are not tested. Under either method, the description also covers Bear Co.'s own monitoring of the subservice organization, such as its annual review of Kingfisher's SOC 2® report.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. presents Kingfisher Industries, which hosts its payroll servers, by the inclusive method in its SOC 2® Type 2 examination. Bear Co.'s draft description gives the nature of Kingfisher's services, Kingfisher's relevant controls, the relevant aspects of its infrastructure, software, people, procedures, and data, and the portions of the system attributable to Kingfisher, separately identified. What else does DC7 require the description to cover?
+
+- The CSOCs Bear Co. assumes Kingfisher performs
+  > CSOCs are listed under the carve-out method, in place of the subservice organization's controls. Under the inclusive method, Kingfisher's controls themselves are described.
+- [o] Bear Co.'s own monitoring of Kingfisher
+  > Under either method, the description covers the service organization's own monitoring of the subservice organization, such as reviewing its reports and following up on problems.
+- The service auditor's tests of Kingfisher's controls
+  > The tests and results are the service auditor's, presented in their own section of the report. The description is management's account of the system.
+- Kingfisher management's written assertion
+  > Under the inclusive method, Kingfisher's management provides its own assertion, but an assertion is not part of the description.
+
+DC7 applies when a subservice organization's controls are necessary, with the service organization's, to meet the commitments and requirements. Under the inclusive method, the description presents the subservice organization's services, relevant controls, and components, and the portions of the system attributable to it, separately identified; under the carve-out method, it gives the services, the criteria its controls are meant to meet, and the CSOCs. Under either method, it also covers the service organization's own monitoring of the subservice organization, which Bear Co.'s draft leaves out.
 
 </MultipleChoice>
 
@@ -668,6 +736,40 @@ Materiality for the description is mostly qualitative: is there a substantial li
 
 **Overall: puffery.** "Industry-leading, bank-grade security" cannot be measured against any criterion and should be removed.
 
+<MultipleChoice>
+
+Polar Inc.'s SOC 2® description covers security. For 420 of its 1,850 customers, users sign in through the customer's own identity provider, and Polar Ledger then skips its own password and multi-factor authentication settings. Polar's draft lists one complementary user entity control (CUEC): customers remove access for their own employees who leave. Which CUEC does the sign-in arrangement require Polar to add?
+
+- Customers remove access for their own employees who leave
+  > This CUEC is already listed. It covers departed users, not how the remaining users prove who they are.
+- [o] Customers enforce MFA at their own identity provider
+  > For these customers, the customer's identity provider authenticates users in place of Polar Ledger, so Polar's access controls assume the customer enforces strong authentication, including multi-factor authentication, there.
+- Customers limit API keys to integrations they authorize
+  > Polar does need a CUEC over API keys, but it addresses other systems that read and post to ledgers, not users signing in.
+- Polar requires MFA for every customer's users at sign-in
+  > A control Polar performs would be described under DC5, not as a CUEC. And for these customers, Polar skips its own settings, so the statement would not describe the system.
+
+DC6 asks for the controls that management, in designing the system, assumed user entities would perform and that are necessary with the service organization's controls to meet the commitments. When a customer's own identity provider authenticates its users, Polar's commitment to restrict access to authorized users depends on that customer enforcing strong authentication, including multi-factor authentication. Because 22.7% of customers sign in this way, the CUEC is necessary and must be added, along with a second CUEC for API keys.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc.'s SOC 2® description presents its principal service commitments, including 99.95% monthly availability, exactly as they appear in its subscription agreement and published service level agreement. During the period, a nine-hour outage brought March availability down to 98.79%. How does the missed commitment affect the evaluation of the description against DC2?
+
+- [o] It does not; DC2 asks only that the commitments be presented
+  > DC2 asks for the principal commitments and requirements the service organization made. Whether they were achieved is a matter for DC4, which requires the outage to be disclosed, and for the evaluation of the controls.
+- DC2 is not met, since the commitment was not achieved in March
+  > DC2 is about presenting the commitments, not achieving them. Missing one does not make its presentation wrong.
+- DC2 is not met, since the stated 99.95% could mislead users
+  > The figure is what Polar promised, and users need it to judge the service. What keeps them from being misled about March is the disclosure of the outage under DC4.
+- DC2 is not met unless March's availability is disclosed under it
+  > The outage is disclosed as a system incident under DC4, with its nature, timing, extent, and disposition. DC2 needs no addition.
+
+DC2 asks only that the principal service commitments and system requirements be presented, and Polar's agree with its contracts and published service level agreement, so DC2 is met. The missed commitment matters elsewhere: the outage is a system incident that DC4 requires the description to disclose, and the control failure behind it bears on whether the related criteria were met. Keeping these questions apart avoids treating a control failure as a description problem, or the reverse.
+
+</MultipleChoice>
+
 ### Conclusions and Report Effect {/* #conclusions-and-report-effect */}
 
 Polar's management accepts every change but one. It adds Sun Bear with its CSOCs, corrects the monitoring description, adds the two CUECs, discloses the March incident, describes the CAB and the July 1 change, deletes the firewall review and the advertising claim, and replaces excerpt 10. It refuses to bring the support console and help desk portal inside the boundaries, saying support "is not part of the product."
@@ -699,6 +801,23 @@ Polar Inc.'s SOC 2® Type 2 examination covers security and availability. During
   > DC2 asks for the commitments Polar actually made. Rewriting them to fit what happened would misstate them; the incident disclosure shows that the commitment was missed.
 
 Disclosure and evaluation are separate. DC4 requires the description to disclose the incident, and once it does, the description is right on that point. But the failure behind the outage, a failover configuration not updated when the database changed, still bears on whether the controls were suitably designed and operated effectively. The service auditor evaluates whether criteria such as A1.2 and CC8.1 were met; if they were not, the opinions on design or operating effectiveness are modified even though the opinion on the description is not.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc.'s SOC 2® Type 2 examination covers security and availability. Polar's servers are in data centers operated by Kingfisher Industries, presented by the carve-out method, and the description lists a CSOC for Kingfisher's physical access controls. The draft also states that criterion CC6.4 (restricting physical access) is not relevant because Polar operates no data centers of its own. If Polar's management refuses to treat CC6.4 as relevant, what is the likely effect on the service auditor's report?
+
+- No effect, since Kingfisher's own report covers physical access
+  > Kingfisher's report gives users separate assurance about Kingfisher's controls, but CC6.4 still applies to Polar's system, met through the CSOC. Declaring it not relevant omits an applicable criterion.
+- A qualified opinion on the description only
+  > A qualified opinion on the description answers a material misstatement confined to one part of it. The omission of an applicable criterion leads to a more severe result.
+- An adverse opinion on the description only
+  > An adverse opinion on the description answers a material and pervasive misstatement. The omission of an applicable criterion leads instead to a disclaimer or withdrawal.
+- [o] A disclaimer of opinion, or withdrawal from the engagement
+  > When an applicable Trust Services criterion is omitted, the service auditor disclaims an opinion or withdraws from the engagement.
+
+Outsourcing an activity does not make its criterion irrelevant: Polar's description itself relies on Kingfisher for physical access, so CC6.4 is met through Kingfisher's CSOC and should be described that way. Most uncorrected description misstatements lead to a qualified or adverse opinion on the description, depending on pervasiveness. Omitting an applicable criterion is treated more severely: the service auditor disclaims an opinion or withdraws. That is far worse for Polar than the qualified opinion that resulted from leaving its support tools outside the boundaries.
 
 </MultipleChoice>
 
@@ -737,6 +856,23 @@ A SOC 1® examination addresses controls at a service organization that are like
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Panda Industries is having a SOC 1® Type 2 examination of its payroll system. Its draft description covers payroll processing for its 900 clients, with five control objectives. Panda also calculates, deposits, and files payroll taxes for 720 of those clients, but the description does not mention the tax service, and no control objective covers it. Management says taxes are "a separate service line." What should the service auditor conclude?
+
+- [o] The objectives are incomplete; a tax objective must be added
+  > The tax service produces payroll tax liabilities and expense in most clients' financial statements, so leaving it out makes the description incomplete and the control objectives not reasonable in the circumstances.
+- The omission is acceptable, since taxes are a separate service line
+  > How management organizes its service lines does not decide the scope. A SOC 1® description covers the services likely to be relevant to user entities' internal control over financial reporting, and payroll taxes are.
+- The tax service belongs in a separate SOC 2® examination
+  > Payroll taxes affect user entities' financial statements, the subject of a SOC 1® report. A SOC 2® report addresses the Trust Services categories, not controls over financial reporting.
+- The omission is acceptable if the clients' auditors are told of it
+  > Telling user auditors privately does not fix the report. The description itself must cover the service, or the opinion on fair presentation is modified.
+
+A SOC 1® description must cover the services likely to be relevant to user entities' internal control over financial reporting, and management's control objectives must be reasonable in the circumstances. Calculating, depositing, and filing payroll taxes for 80% of clients creates liabilities and expense those clients record, so the description must describe the service and add an objective, such as "Controls provide reasonable assurance that payroll taxes are calculated, deposited, and filed accurately and on time," with related controls for the service auditor to evaluate and test. If Panda refused, the opinion on fair presentation would be modified.
+
+</MultipleChoice>
+
 ---
 
 ## Summary {/* #summary */}
@@ -764,6 +900,40 @@ A SOC 1® examination addresses controls at a service organization that are like
 - **The description covers the whole period.** A year-end description hides a mid-year change; DC9 asks for the date and the before and after.
 - **Disclosure does not cure.** A disclosed incident can still come with a modified opinion on the controls, and an unmodified opinion on the description says nothing about whether controls work.
 - **"Outside the boundaries" needs a reason.** A component that reaches customer data or receives incident reports is almost never outside.
+
+<MultipleChoice>
+
+Polar Inc.'s SOC 2® examination covers security and availability, and Polar is listing its vendors for the description. Its largest vendor contract, \$2 million a year, is with an advertising agency that runs its marketing campaigns. One of its smallest, \$40,000 a year, is with a firm that runs and secures the nightly backups of customer data. Which vendor is most likely a subservice organization that DC7 requires the description to present?
+
+- The advertising agency that runs Polar's campaigns
+  > Contract size does not matter. Marketing is not part of the system that provides the service, and no commitment depends on the agency's controls.
+- The law firm that drafts Polar's customer contracts
+  > Drafting contracts supports Polar's business but is not part of the system, and the law firm's controls are not needed to meet the commitments.
+- [o] The firm that runs and secures the nightly backups
+  > Backups are part of the system, and the firm's controls over them are needed, with Polar's, to meet the availability commitments and protect customer data. A small contract does not change that.
+- The company that hosts Polar's marketing website
+  > The marketing website can lie outside the boundaries, so the company hosting it is not needed to provide the service or meet the commitments.
+
+A vendor is a subservice organization when it performs services that are part of the system and its controls are necessary, together with the service organization's, to meet the commitments and requirements, not because its contract is large. The backup firm meets both conditions, so DC7 requires the description to present it by the inclusive or carve-out method and to cover Polar's monitoring of it. The advertising agency, the law firm, and the website host, whatever they cost, do nothing the system's commitments depend on.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries' SOC 2® description covers security and availability. Customers report outages and suspected security problems through a help desk portal, which routes each report to Panda's incident response team. The portal is software Panda licenses from another company. Management proposes to place the portal outside the system's boundaries, because Panda did not write it and it "is not part of the product." How should the portal be treated?
+
+- Outside, since the portal is software licensed from another company
+  > Who wrote the software does not decide the boundaries. Licensed software that is needed to provide the service or meet the commitments is a component of the system.
+- Outside, since it is not part of the product customers buy
+  > The boundaries cover what is needed to provide the services and meet the commitments, not just the product customers see. Incident response depends on the portal.
+- Outside, as long as the description says so clearly
+  > Saying clearly that a function is outside suits functions that really are outside, such as invoicing. A component needed to meet the commitments cannot be moved outside by saying so.
+- [o] Inside, since incident reports from customers arrive through it
+  > The portal is how customers report outages and security problems, which the communication and incident response criteria depend on, so it is needed to meet the commitments.
+
+A component that receives incident reports or reaches customer data is almost never outside the boundaries. The help desk portal is the channel through which customers tell Panda about failures and security problems, which criterion CC2.3 and the incident response criteria depend on, so it belongs inside whoever wrote it. If management insisted on placing it outside, the service auditor would evaluate the misstatement under DC3 and, if it were material, modify the opinion on the description.
+
+</MultipleChoice>
 
 ---
 

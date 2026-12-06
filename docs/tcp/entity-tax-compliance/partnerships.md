@@ -123,6 +123,23 @@ The recourse loan is allocated entirely to Jamie, who bears its risk of loss. Th
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Sarah, a limited partner, has a 40% share of the profits and losses of Grizzly Partners LP; Jamie, the general partner, has the other 60%. During 2026, Sarah lends Grizzly \$60,000 at 7% interest. Grizzly also borrows \$50,000 from a bank on a recourse loan, for which Jamie alone bears the economic risk of loss, and \$100,000 on a nonrecourse note. By what amount do these liabilities increase Sarah's outside basis?
+
+- \$40,000
+  > This leaves out Sarah's own loan. A loan from a partner is a partnership liability, and it increases the lending partner's outside basis.
+- \$64,000
+  > This shares Sarah's loan by the profit ratios. She alone bears the risk of loss on her loan, so all \$60,000 of it is allocated to her.
+- [o] \$100,000
+  > Sarah is allocated all \$60,000 of her own loan, a recourse liability to her, and 40% of the \$100,000 nonrecourse note.
+- \$120,000
+  > This also gives Sarah 40% of the recourse bank loan. A recourse liability goes to the partner who bears its economic risk of loss, here Jamie.
+
+When a partner lends money to the partnership, the partner bears the risk of loss on the loan, so it is a recourse liability allocated entirely to that partner: all \$60,000 goes to Sarah. The bank's recourse loan goes to Jamie, who bears its risk of loss. The nonrecourse note is shared by profit ratios, 40% × \$100,000 = \$40,000 to Sarah. Her outside basis increases by \$60,000 + \$40,000 = \$100,000. The 7% interest Grizzly pays her is income to her and does not change her basis.
+
+</MultipleChoice>
+
 ### Reviewing a Basis Schedule {/* #reviewing-a-basis-schedule */}
 
 The blueprint asks you to review a partner's basis schedule against the K-1 and other source documents. Check the share of liabilities against item K1 and the deemed distributions in box 19, code D; contributions against the partner's records of adjusted basis and liabilities assumed; and the order, with distributions before losses and basis never below zero. [Review Exercise: Basis Schedules](./reviewing-basis-schedules.md) works through a general partner's schedule with errors planted in it.
@@ -206,6 +223,23 @@ Without a §754 election, a §743(b) adjustment is still required when the partn
 | **§704(c) method** | Chooses how to allocate built-in gain or loss on contributed property: the traditional method, traditional with curative allocations, or the remedial method (see [Tax Planning for Partnerships](../entity-tax-planning/tax-planning-for-partnerships.md)) |
 | **Electing out of the centralized audit regime** | A partnership with 100 or fewer partners, all of them eligible types (individuals, C and S corporations, estates), can elect each year on a timely return to be audited partner by partner |
 
+<MultipleChoice>
+
+Four partnerships want to elect out of the centralized partnership audit regime for 2026, so that any audit adjustments are made partner by partner. Each has gross receipts of more than \$5 million, and each will make the election on its timely filed 2026 return. Their partners are described below. Which partnership is eligible to elect out?
+
+- [o] Kodiak Partners, with 40 individuals and 2 C corporations
+  > Kodiak has 42 partners, no more than 100, and individuals and C corporations are both eligible types of partner.
+- Bear Partners, with 120 individual partners
+  > Individuals are eligible partners, but a partnership can elect out only if it has 100 or fewer partners.
+- Grizzly Partners, with 30 individuals and a trust
+  > A trust is not an eligible partner. One ineligible partner keeps the partnership in the centralized regime, however few partners it has.
+- Polar Partners, with 20 individuals and another partnership
+  > A partnership is not an eligible partner, so a partnership with another partnership among its partners cannot elect out.
+
+A partnership may elect out of the centralized audit regime, one year at a time on a timely filed return, if it has 100 or fewer partners and every partner is an eligible type: an individual, a C corporation, an S corporation, or an estate. Kodiak's 42 partners are all individuals and C corporations, so it qualifies. Bear has too many partners, and Grizzly and Polar each have a partner of an ineligible type, a trust and a partnership. The size of a partnership's gross receipts does not matter.
+
+</MultipleChoice>
+
 ---
 
 ## Transactions Between a Partner and the Partnership {/* #transactions-between-a-partner-and-the-partnership */}
@@ -241,6 +275,23 @@ Dana is a 40% partner in Kodiak Partners. The partnership agreement pays her a g
   > Dana reports the \$50,000 guaranteed payment and her 40% share of Kodiak's \$15,000 ordinary loss, a net of \$44,000.
 
 Kodiak deducts the \$50,000 guaranteed payment, which turns its \$35,000 of income into a \$15,000 ordinary loss. Dana's 40% share of the loss is \$6,000, and the guaranteed payment is ordinary income to her (and self-employment income), so her net ordinary income from Kodiak is \$50,000 - \$6,000 = \$44,000. The \$10,000 cash distribution is not income: it reduces her outside basis.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On July 1, 2026, Pat receives a fully vested 20% interest in the capital and profits of Kodiak Partners for services she performed in opening its new store. She contributes no cash or property. Just before she joins, Kodiak's assets have a total adjusted basis of \$200,000 and a total FMV of \$500,000, and Kodiak has no liabilities. Kodiak expects to earn \$150,000 of ordinary income for 2026. What amount of ordinary income must Pat report because she received the interest?
+
+- \$0
+  > This treats the interest as a profits interest, or the exchange as a tax-free §721 contribution. Services are not property, and a capital interest received for them is taxed when it is received.
+- \$40,000
+  > This values Pat's interest at 20% of Kodiak's adjusted basis. The income is the interest's FMV, measured by the value of the assets.
+- \$60,000
+  > This taxes Pat only on 20% of the assets' \$300,000 of appreciation. A capital interest gives her a share of all of the capital, basis included.
+- [o] \$100,000
+  > Pat received a share of existing capital for services, so she has ordinary income equal to its FMV, 20% × \$500,000.
+
+A capital interest gives Pat a share of the capital Kodiak already has: if Kodiak liquidated right after she joined, she would receive 20% of its \$500,000 of assets. Received for services, it is compensation, so Pat reports ordinary income of 20% × \$500,000 = \$100,000, and her outside basis starts at that amount. A profits interest, a share only of future profits and appreciation, is generally not taxed when it is received. Kodiak's expected income is allocated to the partners as it is earned and does not change the value Pat received on July 1.
 
 </MultipleChoice>
 
@@ -303,6 +354,23 @@ The decrease in Sarah's share of Grizzly's liabilities is treated as a distribut
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Sarah's outside basis in Grizzly Partners LP is \$60,000, and her share of its profits is 25%. In a distribution that does not end her interest, Grizzly distributes to her land held for investment with an inside basis of \$30,000 and an FMV of \$50,000. Grizzly has no liabilities, and it distributes no cash. What are Sarah's basis in the land and her outside basis after the distribution, respectively?
+
+- \$30,000; \$10,000
+  > This gives the land Grizzly's basis but reduces Sarah's outside basis by the land's FMV. Outside basis falls by the basis she takes in the land.
+- [o] \$30,000; \$30,000
+  > The land takes the lesser of Grizzly's \$30,000 basis or Sarah's \$60,000 outside basis, and her outside basis falls by that \$30,000.
+- \$50,000; \$10,000
+  > This gives the land its FMV, the basis a shareholder takes in property a corporation distributes. A partner takes the partnership's basis, limited to outside basis.
+- \$60,000; \$0
+  > This assigns all of Sarah's outside basis to the land, which happens only in a liquidating distribution. In a nonliquidating distribution she keeps the basis the land does not take.
+
+With no cash in the distribution, Sarah recognizes no gain. Her basis in the land is the lesser of Grizzly's \$30,000 inside basis or her \$60,000 outside basis, so it is \$30,000, and her outside basis falls by that amount to \$60,000 - \$30,000 = \$30,000. The land's \$20,000 of appreciation stays in its basis, to be taxed when Sarah sells it, and Grizzly recognizes no gain on the distribution.
+
+</MultipleChoice>
+
 ### Liquidating Distributions {/* #liquidating-distributions */}
 
 A liquidating distribution ends the partner's entire interest, so the partner's whole outside basis must go somewhere.
@@ -332,9 +400,43 @@ In a liquidating distribution, Alex's whole outside basis must be assigned. Cash
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Alex has been a partner in Kodiak Partners for six years, and his outside basis is \$80,000. Kodiak has no liabilities. In complete liquidation of Alex's interest, Kodiak distributes to him \$20,000 of cash and inventory with an inside basis of \$35,000 and an FMV of \$45,000. What loss does Alex recognize, and what is his basis in the inventory, respectively?
+
+- \$0; \$60,000
+  > This assigns all of the basis left after the cash to the inventory, as it would be assigned to other property. Inventory never takes more than the partnership's basis in it, so the excess is a loss.
+- \$15,000; \$45,000
+  > This gives the inventory its FMV. A partner's basis in distributed inventory is limited to the partnership's \$35,000 basis.
+- [o] \$25,000; \$35,000
+  > Alex received only cash and inventory, so the \$25,000 of outside basis that neither of them absorbs is recognized as a capital loss.
+- \$45,000; \$35,000
+  > This skips the cash. The \$20,000 of cash reduces outside basis first, before any basis is assigned to the inventory.
+
+The cash reduces Alex's \$80,000 outside basis to \$60,000. The inventory takes Kodiak's \$35,000 basis and can take no more. Because Alex received nothing but cash and inventory, the \$25,000 of basis left over has no other property to go to and is recognized as a loss: \$80,000 - \$20,000 - \$35,000 = \$25,000. The loss is treated as a loss on the sale of his partnership interest, so it is a capital loss. Had Kodiak also distributed land, the \$25,000 would have become part of the land's basis, and Alex would have recognized no loss.
+
+</MultipleChoice>
+
 ### Disguised Sales (§707(a)(2)(B)) {/* #disguised-sales-707a2b */}
 
 A partner might try to sell property to the partnership tax-free by "contributing" it and then taking cash out. If a contribution and a related distribution occur within **2 years**, they are **presumed** to be a sale unless the facts clearly show otherwise; after 2 years, the presumption reverses. A worked example is in [Tax Planning for Partnerships](../entity-tax-planning/tax-planning-for-partnerships.md).
+
+<MultipleChoice>
+
+On March 1, 2025, Jordan contributes land (adjusted basis \$60,000, FMV \$150,000) to Kodiak Partners for a 30% interest. On November 1, 2026, Kodiak makes a special distribution of \$90,000 of cash to Jordan, which the other partners do not share. Nothing in the facts shows that the contribution and the distribution are unrelated. How are the two transfers treated?
+
+- As a contribution and a distribution, because the distribution came more than a year later
+  > The presumption is not limited to one year. A contribution and a distribution within 2 years of each other are presumed to be a sale.
+- [o] As a sale of part of the land to Kodiak, because the transfers are presumed to be a sale
+  > The distribution came 20 months after the contribution, within 2 years, and nothing in the facts rebuts the presumption.
+- As a contribution and a distribution, because §721 makes every contribution tax-free
+  > Section 721 covers a true contribution. A contribution followed by a related distribution can be a disguised sale under §707(a)(2)(B).
+- As a sale of part of the land, but only if the IRS proves that the transfers are related
+  > This reverses the presumption. Only transfers more than 2 years apart are presumed not to be a sale unless the facts clearly show one.
+
+Under §707(a)(2)(B), a contribution of property and a related distribution to the contributing partner can be a disguised sale. Transfers within 2 years of each other are presumed to be a sale unless the facts clearly show otherwise; after 2 years, they are presumed not to be a sale. Jordan received the cash 20 months after contributing the land, and nothing rebuts the presumption, so he is treated as selling part of the land to Kodiak for \$90,000 and contributing the rest. He recognizes gain on the part sold, instead of receiving the cash tax-free as a reduction of his outside basis. His 30% share of Kodiak does not change the result.
+
+</MultipleChoice>
 
 ---
 

@@ -101,6 +101,23 @@ Jamie, born in 1951, has an applicable age of 73, which she reached in 2024, so 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Morgan's account in Polar Co.'s 401(k) plan has a balance of \$90,000, of which \$20,000 is employer matching contributions that are not yet vested. Morgan also has a \$60,000 traditional IRA. Polar's plan permits loans, and Morgan has never borrowed from it. What is the most Morgan can borrow from the plan?
+
+- [o] \$35,000
+  > The limit is the lesser of \$50,000 or half the vested balance, and half of Morgan's \$70,000 vested balance is \$35,000.
+- \$45,000
+  > This takes half of the whole \$90,000 balance. The limit uses the vested balance, which leaves out the \$20,000 of unvested matching contributions.
+- \$50,000
+  > This applies the \$50,000 cap alone. The limit is the lesser of \$50,000 or half the vested balance.
+- \$65,000
+  > This adds the IRA to the vested 401(k) balance before halving. IRAs cannot make loans, and the plan's limit looks only at the vested plan balance.
+
+A 401(k) plan may lend a participant up to the lesser of \$50,000 or half of the vested balance. Morgan's vested balance is \$90,000 - \$20,000 = \$70,000, and half of it, \$35,000, is less than \$50,000. The IRA does not count: an IRA cannot lend to its owner, and its balance does not raise the plan's limit.
+
+</MultipleChoice>
+
 ### Annuities {/* #annuities */}
 
 An **annuity** is a contract, usually with an insurance company, that exchanges a lump sum or a series of premiums for a stream of payments. A nonqualified annuity, bought with after-tax money outside a retirement plan, has no contribution limit and grows tax-deferred.
@@ -134,6 +151,23 @@ Casey's exclusion ratio is the investment in the contract divided by the expecte
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Several years ago, Taylor paid \$60,000 for a nonqualified deferred annuity, bought outside any retirement plan. The contract is now worth \$100,000 and has not been annuitized. In 2026, Taylor, age 50, withdraws \$30,000 from it. What amount of the withdrawal is included in Taylor's gross income, and what amount of 10% additional tax is due, respectively?
+
+- \$0; \$0
+  > This returns Taylor's investment first, the rule for a life insurance policy that is not a MEC. A withdrawal from an annuity before annuitization comes out of earnings first.
+- \$12,000; \$1,200
+  > This splits the withdrawal pro rata, 40% earnings, as for a 529 distribution. Annuity withdrawals before annuitization come out of earnings first.
+- \$30,000; \$0
+  > This taxes the withdrawal but waives the additional tax. Taylor is under 59½, so the taxable part also bears the 10% additional tax.
+- [o] \$30,000; \$3,000
+  > The contract holds \$40,000 of earnings, which come out first, so all \$30,000 is ordinary income and bears the 10% additional tax.
+
+Before annuitization, withdrawals from a nonqualified annuity come out of earnings first. Taylor's contract holds \$100,000 - \$60,000 = \$40,000 of earnings, more than the \$30,000 withdrawn, so all of the withdrawal is ordinary income. Because Taylor is under 59½, the 10% additional tax applies to the taxable part: \$3,000. The other \$10,000 of earnings and the \$60,000 investment stay in the contract, still tax-deferred.
+
+</MultipleChoice>
+
 ### Employer Plans: Defined Contribution versus Defined Benefit {/* #employer-plans-defined-contribution-versus-defined-benefit */}
 
 | Feature | Defined Contribution (e.g., 401(k)) | Defined Benefit (Pension) |
@@ -143,6 +177,23 @@ Casey's exclusion ratio is the investment in the contract divided by the expecte
 | **Portability** | Generally portable (rollover to an IRA) | Generally **not** portable |
 | **Employer cost** | Predictable (the match or contribution percentage) | Variable and potentially large |
 | **Vesting** | Employer contributions may vest over time | Benefits vest under the plan's terms |
+
+<MultipleChoice>
+
+Panda Industries is deciding whether to offer its employees a 401(k) plan with a 5% matching contribution or a traditional pension plan that pays a benefit based on years of service and final pay. Which of the following is a feature of the 401(k) plan rather than the pension plan?
+
+- [o] Panda's annual cost is predictable
+  > Panda's cost is the 5% match on what employees defer, which it can budget. A pension's cost depends on investment returns and can be large and variable.
+- Panda bears the investment risk
+  > In a 401(k), employees bear the investment risk, because their benefit is whatever their accounts are worth. The employer bears it in a pension, which promises a set benefit.
+- Each benefit is set by a formula of service and pay
+  > That describes the pension. A 401(k) benefit depends on contributions and investment performance.
+- Employees generally cannot take their benefits when they leave
+  > Pension benefits are generally not portable. A 401(k) balance can generally be rolled over to an IRA when an employee leaves.
+
+In a defined contribution plan such as a 401(k), the employer promises a contribution, not a benefit. Its cost is the match or contribution percentage, so it is predictable, while employees bear the investment risk and can take their vested balances with them. In a defined benefit plan, the employer promises a benefit set by a formula of service and pay, so it bears the investment risk, its cost is variable and potentially large, and the benefits are generally not portable.
+
+</MultipleChoice>
 
 ### Preparing a Retirement Plan Comparison Schedule {/* #preparing-a-retirement-plan-comparison-schedule */}
 
@@ -196,6 +247,23 @@ The blueprint asks you to understand the risks of common investments and to comp
 | **Inflation (purchasing power) risk** | Returns do not keep pace with inflation |
 | **Liquidity risk** | The investment cannot be sold quickly at a fair price |
 | **Reinvestment risk** | Cash flows must be reinvested at lower rates |
+
+<MultipleChoice>
+
+Jordan holds U.S. Treasury notes that mature next year and plans to buy new notes with the proceeds. Jordan will hold the current notes to maturity, so their market value does not matter to Jordan. Jordan's concern is that market interest rates will fall before the notes mature, so the new notes will pay less interest. Which risk is Jordan concerned about?
+
+- Credit risk
+  > Credit risk is the chance that the issuer will not pay interest or principal. Treasury securities carry minimal credit risk, and Jordan's concern is the rate on the new notes.
+- Interest rate risk
+  > Interest rate risk is the fall in a bond's value when rates rise. Jordan's concern runs the other way: lower rates on money that must be invested again.
+- Liquidity risk
+  > Liquidity risk is the chance that an investment cannot be sold quickly at a fair price. Jordan plans to hold the notes to maturity, not sell them.
+- [o] Reinvestment risk
+  > Reinvestment risk is the chance that cash flows, such as maturing principal, must be reinvested at lower rates.
+
+When a bond matures or pays interest, the cash has to be invested again, and if rates have fallen in the meantime, the new investment earns less. That is reinvestment risk. Interest rate risk works in the other direction, lowering the value of fixed-income investments when rates rise, which matters to an investor who may sell before maturity. Credit risk and liquidity risk concern the issuer's ability to pay and the ease of selling, neither of which troubles a holder of Treasury notes who plans to hold them to maturity.
+
+</MultipleChoice>
 
 ### Comparing Investments {/* #comparing-investments */}
 
@@ -300,6 +368,23 @@ Each distribution carries the account's mix of contributions and earnings: \$20,
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+In 2026, Harper withdraws \$26,000 from a 529 plan she owns for her son and uses all of it to pay his tuition at a private high school. Before the withdrawal, the account is worth \$100,000, made up of \$60,000 of contributions and \$40,000 of earnings. Her son receives no scholarships. What amount of the withdrawal is included in Harper's gross income for 2026?
+
+- \$0
+  > This treats all K-12 tuition as a qualified expense. A 529 plan can pay only \$20,000 a year of K-12 expenses tax-free.
+- [o] \$2,400
+  > The \$6,000 above the \$20,000 K-12 limit is a nonqualified distribution, and 40% of it is earnings.
+- \$6,000
+  > This taxes the whole excess over the limit. Only its earnings portion is taxable; the contributions come back tax-free.
+- \$6,400
+  > This uses the old \$10,000 limit for K-12 expenses. Starting in 2026, the limit is \$20,000.
+
+Starting in 2026, a 529 plan can pay up to \$20,000 a year of K-12 expenses tax-free, up from \$10,000. Harper withdrew \$6,000 more than that, and every distribution carries the account's mix of contributions and earnings: \$40,000 ÷ \$100,000 = 40% earnings. So \$2,400 of the excess is ordinary income, which also bears the \$240 additional tax, and the other \$3,600 is a tax-free return of contributions.
+
+</MultipleChoice>
+
 ### Trump Accounts {/* #trump-accounts */}
 
 OBBBA created a new savings account for children, the **Trump account** (§530A). It is a traditional IRA set up for a child under 18 and opened by an election on Form 4547. Contributions could begin on July 4, 2026.
@@ -371,6 +456,23 @@ Interest on qualified student loans is deductible above the line, up to \$2,500 
 
 Employers can pay up to \$5,250 a year of an employee's student loan principal or interest tax-free through an educational assistance program (§127). OBBBA made this permanent, with the \$5,250 indexed after 2026 (\$5,400 for 2027). Loans discharged because of the student's death or total and permanent disability are permanently excluded from income. The broader exclusion for other student loan discharges in 2021 through 2025 has expired, so most other forgiven student debt is taxable unless another exclusion applies, such as insolvency or public service loan forgiveness.
 
+<MultipleChoice>
+
+In 2026, Bear Co. pays \$6,000 of Jordan's student loan principal under its qualified educational assistance program and provides Jordan no other educational assistance. Jordan, who is single and is not anyone's dependent, also pays \$1,800 of interest on the loan. What amount of Bear's payment must Jordan include in gross income for 2026?
+
+- \$0
+  > This excludes the whole payment. The exclusion for educational assistance, student loan payments included, is capped at \$5,250 for 2026.
+- \$600
+  > This uses the \$5,400 limit, which applies starting in 2027. The limit for 2026 is \$5,250.
+- [o] \$750
+  > Up to \$5,250 of the payment is excluded for 2026, so the other \$750 is taxable wages.
+- \$6,000
+  > This treats the exclusion for student loan payments as having expired after 2025. OBBBA made it permanent.
+
+An employer's educational assistance program can pay up to \$5,250 a year of an employee's student loan principal or interest tax-free under §127. OBBBA made the exclusion permanent and indexes the limit after 2026, to \$5,400 for 2027. Bear's \$6,000 payment exceeds the 2026 limit by \$750, which Jordan reports as wages. The \$1,800 of interest Jordan paid personally is a separate matter: it is deductible above the line, up to \$2,500, subject to the MAGI phase-out.
+
+</MultipleChoice>
+
 ### Grants and Scholarships {/* #grants-and-scholarships */}
 
 A **qualified scholarship** or grant is tax-free to a degree candidate to the extent it pays tuition, required fees, books, supplies, and equipment. Amounts for room, board, and travel are taxable, and so are payments for teaching or research services the student must perform. A tax-free scholarship also reduces the expenses that count toward the education credits and tax-free 529 distributions.
@@ -436,6 +538,32 @@ For a life insurance policy that is not a modified endowment contract, a cash wi
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Drew dies in 2027, and four policies on Drew's life pay their face amounts:
+
+| Policy | Face amount |
+|---|---:|
+| Owned by Drew, naming Drew's spouse as beneficiary | \$500,000 |
+| Transferred by Drew to an irrevocable life insurance trust two years before death | 300,000 |
+| Transferred by Drew to an irrevocable life insurance trust five years before death | 400,000 |
+| Owned from the start by Drew's daughter, who paid every premium | 200,000 |
+
+Drew kept no incidents of ownership in a policy after transferring it, and none of the policies names Drew's estate as beneficiary. What amount of these proceeds is included in Drew's gross estate?
+
+- \$500,000
+  > This leaves out the policy transferred two years before death. A transfer to a trust keeps the proceeds out of the estate only if the insured survives it by three years.
+- [o] \$800,000
+  > Drew owned the \$500,000 policy at death, and the \$300,000 policy was transferred within three years of death, so both are included.
+- \$1,000,000
+  > This adds the daughter's policy because it insured Drew's life. Proceeds are included only if the insured held incidents of ownership or the estate is the beneficiary.
+- \$1,200,000
+  > This adds the policy transferred five years before death. Drew survived that transfer by more than three years, so the trust keeps those proceeds out of the estate.
+
+Life insurance proceeds are included in the insured's gross estate if the insured held any incidents of ownership or the estate is the beneficiary, and a transfer to an irrevocable life insurance trust removes a policy only if the insured survives the transfer by three years. Drew owned the \$500,000 policy, and the \$300,000 policy was transferred two years before death, so \$800,000 is included. The trust's \$400,000 policy and the daughter's \$200,000 policy are not. Estate inclusion is separate from income tax: every beneficiary receives the proceeds free of income tax under §101(a).
+
+</MultipleChoice>
+
 ### Long-Term Care Insurance {/* #long-term-care-insurance */}
 
 | Feature | Detail |
@@ -443,6 +571,23 @@ For a life insurance policy that is not a modified endowment contract, a cash wi
 | **Purpose** | Covers nursing home, assisted living, and home health care costs that health insurance and Medicare do not |
 | **Premiums** | Qualified long-term care premiums count as medical expenses, up to age-based limits (indexed), subject to the 7.5% of AGI floor; self-employed individuals can deduct them above the line |
 | **Benefits** | Generally tax-free up to a per diem limit (indexed) or the actual cost of care |
+
+<MultipleChoice>
+
+Lee, age 66, is retired, itemizes deductions, and has AGI of \$60,000 for 2026. During the year, Lee pays \$5,500 of premiums on a qualified long-term care insurance contract and \$2,000 of other unreimbursed medical expenses. Assume the age-based limit on deductible long-term care premiums for Lee's age is \$4,800. What amount can Lee deduct as medical expenses for 2026?
+
+- [o] \$2,300
+  > The premiums count up to the \$4,800 limit, so medical expenses are \$6,800, and the deduction is the excess over 7.5% of AGI, or \$4,500.
+- \$3,000
+  > This counts all \$5,500 of the premiums. Long-term care premiums are medical expenses only up to the age-based limit.
+- \$4,800
+  > This deducts the premiums above the line, as a self-employed individual could. Lee is retired, so the premiums are itemized medical expenses subject to the 7.5% floor.
+- \$6,800
+  > This leaves out the 7.5% of AGI floor. Medical expenses are deductible only to the extent they exceed \$4,500.
+
+Premiums on a qualified long-term care contract are medical expenses only up to the age-based limit, here \$4,800 of Lee's \$5,500. Adding the \$2,000 of other medical expenses gives \$6,800, and the itemized deduction is the excess over 7.5% of the \$60,000 AGI: \$6,800 - \$4,500 = \$2,300. Benefits Lee later receives under the contract are generally tax-free up to the per diem limit or the actual cost of care.
+
+</MultipleChoice>
 
 ### Umbrella Liability Policies {/* #umbrella-liability-policies */}
 
@@ -488,6 +633,23 @@ Kai and Kai's brother bought land for \$200,000 as joint tenants with right of s
   > For joint tenants who are not spouses, the estate includes the property's value in proportion to the decedent's contribution. Kai paid the whole price, so all \$800,000 is included.
 
 Joint tenancy with right of survivorship passes Kai's interest to the brother automatically, without probate, but the land is still part of Kai's gross estate. Because the joint tenants are not spouses, the amount included depends on who paid for the property. Kai furnished the whole \$200,000, so the full \$800,000 value at death is included, and the brother takes an \$800,000 basis in the land.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Robin and her husband, Quinn, live in a state that is not a community property state. Years ago they bought land as an investment for \$400,000, each paying half, and took title as joint tenants with right of survivorship. Quinn dies in 2026, when the land is worth \$1,000,000, and it passes to Robin without probate. What is Robin's basis in the land after Quinn's death?
+
+- \$400,000
+  > This keeps the original cost for the whole property. The half included in Quinn's gross estate takes a basis equal to its value at his death.
+- \$500,000
+  > This counts only the half Robin inherited. Robin keeps her own half too, with its \$200,000 cost basis.
+- [o] \$700,000
+  > Quinn's half is included in his estate and steps up to \$500,000, and Robin's half keeps its \$200,000 cost basis.
+- \$1,000,000
+  > This steps up both halves, the rule for community property. For spouses holding as joint tenants, only the half included in the estate gets a new basis.
+
+For spouses who hold property as joint tenants with right of survivorship, half of its value is included in the first spouse's gross estate, whoever paid for it. That half, worth \$500,000, takes a basis equal to its value at death. Robin's own half keeps its original basis, half of the \$400,000 cost, so her basis is \$200,000 + \$500,000 = \$700,000. Had the couple lived in a community property state and held the land as community property, both halves would have stepped up, for a basis of \$1,000,000.
 
 </MultipleChoice>
 

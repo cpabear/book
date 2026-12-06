@@ -56,6 +56,23 @@ Starting in 2026, OBBBA adds a second layer. Unreimbursed educator expenses abov
 
 A later law, P.L. 119-111 (September 2026), extends the above-the-line deduction to early childhood educators for 2026 and later years. Under the AICPA's six-month rule, that change should become eligible for testing on April 1, 2027.
 
+<MultipleChoice>
+
+Gwen teaches high school chemistry. Her husband, Tom, coaches the same school's football team but teaches no classes. Each works more than 900 hours during the 2026 school year. Gwen spends \$800 of her own money on classroom supplies, and Tom spends \$300 on coaching equipment; neither is reimbursed. They file jointly and itemize their deductions. For 2026, the educator expense cap is \$350 per eligible educator. What amounts may they deduct as an adjustment to income and as an itemized deduction, respectively?
+
+- \$0; \$1,100
+  > This puts all of the expenses on Schedule A because the couple itemizes. The first \$350 of Gwen's expenses is an adjustment whether or not they itemize; only the excess is itemized.
+- \$350; \$0
+  > This applies the rule before 2026, when expenses above the cap were simply lost. Starting in 2026, the excess is an itemized deduction.
+- \$350; \$450
+  > This leaves out Tom's expenses. A coach does not qualify for the adjustment, but the itemized layer covers interscholastic sports coaches.
+- [o] \$350; \$750
+  > Gwen deducts \$350 as an adjustment and her other \$450 as an itemized deduction. Tom's \$300 is all itemized, because coaches qualify only for the itemized layer.
+
+Gwen is an eligible educator, so she deducts \$350 as an adjustment to income, and starting in 2026 the remaining \$800 - \$350 = \$450 is an itemized deduction with no cap and no 2%-of-AGI floor. Tom is a coach who does not teach, so he gets no adjustment, but the itemized layer covers interscholastic sports coaches, and all \$300 of his expenses is itemized. The couple deducts \$350 as an adjustment and \$450 + \$300 = \$750 as an itemized deduction.
+
+</MultipleChoice>
+
 ---
 
 ## Student Loan Interest {/* #student-loan-interest */}
@@ -110,11 +127,45 @@ Jamie's total HSA limit is the \$8,750 family limit plus the \$1,000 catch-up fo
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Owen, age 50, has self-only coverage under a high-deductible health plan. In 2026 he withdraws \$3,000 from his HSA. He uses \$1,800 to pay a dentist for a filling and \$1,200 toward a family vacation. His HSA balance before the withdrawal was \$12,000. What amount must Owen include in gross income because of the withdrawal, and what is his additional tax, respectively?
+
+- \$0; \$0
+  > This treats an HSA withdrawal as a tax-free return of contributions, like a withdrawal of Roth IRA contributions. Only amounts used for qualified medical expenses come out tax free.
+- \$1,200; \$0
+  > This includes the vacation money in income but leaves out the additional tax. The 20% additional tax is waived only at age 65 or older, on disability, or at death.
+- \$1,200; \$120
+  > This uses the 10% additional tax on early IRA distributions. A nonmedical HSA distribution before age 65 carries a 20% additional tax.
+- [o] \$1,200; \$240
+  > The \$1,800 for the dentist is a qualified medical expense and is tax free. The \$1,200 for the vacation is income, and because Owen is under 65 it carries a 20% additional tax.
+
+HSA distributions used for qualified medical expenses are tax free, so the \$1,800 paid to the dentist is excluded. The \$1,200 used for the vacation is included in gross income, and because Owen is under 65, it also carries an additional tax of 20% × \$1,200 = \$240. His account balance does not change the result.
+
+</MultipleChoice>
+
 ---
 
 ## Moving Expenses {/* #moving-expenses */}
 
 OBBBA permanently repealed the moving expense deduction, along with the exclusion for employer reimbursements of moving costs, for almost everyone. Two groups keep it: active-duty members of the Armed Forces who move under military orders for a permanent change of station, and, beginning in 2026, certain intelligence-community employees and new appointees who must relocate. For those taxpayers, the deductible costs are the reasonable costs of moving household goods and of traveling to the new home, including lodging but not meals.
+
+<MultipleChoice>
+
+In 2026, Erin, an active-duty member of the Army, moves from Texas to Virginia under military orders for a permanent change of station. The Army does not reimburse any of her costs. She pays \$4,000 to movers for her household goods, \$900 for lodging on the drive to Virginia, and \$300 for meals on the drive. Before the move, she paid \$1,200 for a trip to Virginia to look for a house. What amount may Ana deduct as moving expenses?
+
+- \$0
+  > This applies the repeal of the moving expense deduction to Erin. Active-duty members of the Armed Forces who move under orders for a permanent change of station keep the deduction.
+- \$4,000
+  > This deducts only the cost of moving her household goods. Travel to the new home, including lodging on the way, is also deductible.
+- [o] \$4,900
+  > The \$4,000 to move her household goods and the \$900 for lodging while traveling to the new home are deductible. Meals and the house-hunting trip are not.
+- \$5,200
+  > This includes the meals on the drive. Travel costs to the new home include lodging but not meals.
+
+Erin is one of the few taxpayers who keep the moving expense deduction: an active-duty member of the Armed Forces moving under orders for a permanent change of station. She deducts the reasonable costs of moving household goods (\$4,000) and of traveling to the new home, including lodging (\$900), for a total of \$4,900. Meals are not deductible, and neither is the cost of a house-hunting trip, which is not part of moving her goods or traveling to the new home.
+
+</MultipleChoice>
 
 ---
 
@@ -153,6 +204,23 @@ Under a divorce decree entered in 2017, Sam pays his former spouse \$3,000 a mon
   > This deducts every payment. Although the decree does not label any part as child support, an amount that ends on a child-related event is treated as child support.
 
 Under a divorce or separation instrument executed before 2019, alimony is deductible by the payor and taxable to the payee. Child support is never deductible, and the amount by which payments will drop when a child reaches a certain age is treated as child support even if the decree does not call it that. Of Sam's \$3,000 monthly payment, \$1,000 is child support and \$2,000 is alimony: \$2,000 × 12 = \$24,000 is deductible, and his former spouse includes the same \$24,000 in income.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Each of the following payments is made in cash under a written divorce decree. The decree does not designate the payment as child support or as anything other than alimony, and the obligation ends at the recipient's death. Which payment is deductible as alimony by the payor in 2026?
+
+- A payment under a decree executed in 2020
+  > Alimony under an instrument executed after 2018 is neither deductible by the payor nor taxable to the payee.
+- A payment under a 2016 decree, made while the former spouses share a home
+  > A payment made while the former spouses live in the same household is not alimony, even under a decree executed before 2019.
+- A payment under a 2016 decree that was modified in 2022 to adopt the new rules
+  > A modification that expressly adopts the new rules moves the payments to the treatment for post-2018 instruments, so they are not deductible.
+- [o] A payment under a 2016 decree that was modified in 2022 to raise it
+  > A pre-2019 decree keeps the old treatment after a later modification unless the modification expressly adopts the new rules, and this one only changes the amount.
+
+Whether alimony is deductible depends on when the instrument was executed. A decree executed before 2019 keeps the old treatment, deductible by the payor and taxable to the payee, even after a later modification, unless the modification expressly adopts the new rules. The payment must also meet the other requirements, including that the former spouses not live in the same household. Only the payment under the 2016 decree that was modified just to raise the amount meets every test.
 
 </MultipleChoice>
 
@@ -222,6 +290,23 @@ A self-employed individual may deduct health insurance premiums for herself, her
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Felix is a self-employed designer with \$80,000 of net profit from his sole proprietorship in 2026 and no employees. His self-employment tax is \$11,304, and he deducts half of it, \$5,652. He also has \$3,000 of interest income from a savings account. What is the maximum deductible contribution Felix may make to a SEP-IRA for 2026?
+
+- [o] \$14,870
+  > For a self-employed owner, the SEP limit works out to 20% of net earnings after the deduction for half of SE tax: 20% × (\$80,000 - \$5,652) = \$14,870.
+- \$16,000
+  > This takes 20% of net profit without first subtracting the \$5,652 deduction for half of SE tax.
+- \$18,587
+  > This applies the 25% rate to net earnings after the SE tax deduction. For a self-employed owner, the contribution reduces its own base, so the effective rate is 20%.
+- \$20,000
+  > This takes 25% of net profit, the rate that applies to an employee's compensation. A self-employed owner uses 20% of net earnings after the deduction for half of SE tax.
+
+A SEP allows contributions of up to 25% of compensation, but a self-employed owner's compensation is net earnings reduced by the deduction for half of SE tax and by the contribution itself, which works out to 20% of net earnings after the SE tax deduction. Felix's limit is 20% × (\$80,000 - \$5,652) = 20% × \$74,348 = \$14,870. The interest income is not earned income from the business, so it does not raise the limit.
+
+</MultipleChoice>
+
 ---
 
 ## Standard Deduction {/* #standard-deduction */}
@@ -246,6 +331,23 @@ Mia, age 17, is claimed as a dependent on her parents' 2026 return. During 2026 
   > This gives Mia the full basic standard deduction. Because she can be claimed as a dependent, her standard deduction is limited.
 
 A taxpayer who can be claimed as someone else's dependent gets a standard deduction equal to the greater of \$1,350 or earned income plus \$450 (for 2026), but no more than the regular basic standard deduction. Mia's wages give \$5,000 + \$450 = \$5,450. Her interest is unearned income and does not raise the limit, so her taxable income is \$6,500 - \$5,450 = \$1,050.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Ken and Lia file a joint return for 2026 and take the standard deduction. At the end of 2026, Ken is 67, and Lia is 66 and legally blind. Neither can be claimed as anyone's dependent. For 2026, the basic standard deduction for a joint return is \$32,200, and the additional standard deduction is \$1,650 per condition for a married taxpayer (\$2,050 if unmarried). What is their standard deduction for 2026?
+
+- \$32,200
+  > This leaves out the additional standard deduction, as if the senior deduction for 2025 through 2028 replaced it. The senior deduction is a separate deduction allowed on top of it.
+- \$33,850
+  > This allows one additional amount for the whole return. The additional standard deduction is allowed for each spouse and for each condition.
+- \$35,500
+  > This gives each spouse one additional amount for age and leaves out Lia's blindness. A spouse who is both 65 or older and blind adds two amounts.
+- [o] \$37,150
+  > Ken adds one \$1,650 amount for age, and Lia adds two, for age and blindness: \$32,200 + (3 × \$1,650) = \$37,150.
+
+The additional standard deduction is allowed per condition per person. Ken is 65 or older (one condition), and Lia is both 65 or older and blind (two conditions), so the couple adds three amounts at the married rate: 3 × \$1,650 = \$4,950. Their standard deduction is \$32,200 + \$4,950 = \$37,150. The senior deduction, if their MAGI allows it, is a separate deduction from AGI and is not part of the standard deduction.
 
 </MultipleChoice>
 
@@ -308,6 +410,34 @@ Individuals may deduct certain taxes paid during the year, subject to a cap on t
 | Estate, inheritance, and gift taxes | No |
 | Fines and penalties | No |
 
+<MultipleChoice>
+
+Ivy, who files single, has MAGI of \$90,000 in 2026 and itemizes her deductions. During the year she pays the following taxes:
+
+| Tax | Amount |
+|---|---:|
+| State income tax withheld from her wages | \$6,000 |
+| State general sales tax on her purchases | 2,500 |
+| Real property tax on her home | 5,000 |
+| Part of her car registration fee based on the car's value | 400 |
+| Social Security and Medicare taxes withheld from her wages | 7,650 |
+| State inheritance tax on property she inherited from an aunt | 1,000 |
+
+What amount may Ivy deduct for taxes on Schedule A for 2026?
+
+- [o] \$11,400
+  > Ivy deducts the larger of her income or sales taxes (\$6,000), the real property tax (\$5,000), and the value-based car fee (\$400). The total is well under the SALT cap.
+- \$12,400
+  > This adds the inheritance tax. Estate, inheritance, and gift taxes are not deductible.
+- \$13,900
+  > This deducts both the state income tax and the general sales tax. A taxpayer deducts one or the other, not both.
+- \$19,050
+  > This adds the Social Security and Medicare taxes withheld. Federal taxes, including payroll taxes, are not deductible.
+
+Ivy deducts state income tax or general sales tax, not both, so she takes the larger \$6,000 of income tax. Real property tax on her home (\$5,000) and the part of her car registration fee based on value, a personal property tax (\$400), are deductible too, for a total of \$11,400. That is well under the \$40,400 SALT cap for 2026, and her MAGI is far below the phase-down threshold. Federal payroll taxes and the inheritance tax are not deductible.
+
+</MultipleChoice>
+
 ### The SALT Cap {/* #the-salt-cap */}
 
 The combined deduction for state and local income (or sales), real property, and personal property taxes is capped. OBBBA raised the cap from \$10,000 to **\$40,000 for 2025** and **\$40,400 for 2026**. It grows 1% a year through 2029 and drops back to \$10,000 in 2030. An MFS filer gets half. These amounts are written into the statute rather than indexed, so they are fair game on the exam.
@@ -338,6 +468,23 @@ In 2026, Lena, who files single, has MAGI of \$545,000 and itemizes her deductio
   > This deducts the income and property taxes in full. The SALT cap limits the combined deduction for state and local income or sales taxes and property taxes.
 
 A taxpayer deducts state income tax or general sales tax, not both, so Lena takes the larger income tax: \$32,000 + \$14,000 = \$46,000 of deductible taxes before the cap. The cap is reduced by 30% × (\$545,000 - \$505,000) = \$12,000, from \$40,400 to \$28,400, which is above the \$10,000 floor. Her deduction is the lesser of \$46,000 or \$28,400.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Paula, who files single, has MAGI of \$200,000 in 2026 and itemizes her deductions. She pays \$28,000 of state income tax, \$15,000 of real property tax on her home, and \$6,000 of real property tax on a house she rents to tenants. For 2026, the SALT cap is \$40,400, and it begins to phase down at MAGI of \$505,000. What total amount of these taxes may Paula deduct on Schedules A and E combined?
+
+- \$16,000
+  > This applies the \$10,000 cap that applied before 2025 to the personal taxes. OBBBA raised the cap to \$40,400 for 2026.
+- \$40,400
+  > This puts the rental property tax under the SALT cap. Taxes paid in a rental activity are deducted on Schedule E with no cap.
+- [o] \$46,400
+  > The income tax and home property tax (\$43,000) are capped at \$40,400 on Schedule A, and the \$6,000 rental property tax is deducted in full on Schedule E.
+- \$49,000
+  > This deducts every tax in full. The state income tax and home property tax are personal itemized deductions, so the \$40,400 cap limits them.
+
+The SALT cap applies only to taxes claimed as personal itemized deductions. Paula's state income tax and home property tax total \$43,000, and her MAGI is below the \$505,000 phase-down threshold, so Schedule A allows \$40,400. The \$6,000 of property tax on the rental house is an expense of the rental activity, deducted on Schedule E with no cap. Her total deduction is \$40,400 + \$6,000 = \$46,400.
 
 </MultipleChoice>
 
@@ -383,6 +530,23 @@ In 2026, Vera has AGI of \$120,000 and itemizes her deductions. She gives \$8,00
   > This values the stock at its \$20,000 fair market value. Stock held one year or less is ordinary income property, deductible at the lesser of basis or fair market value.
 
 Cash to a public charity is deductible in full, up to 60% of AGI. Stock held one year or less is ordinary income property, deductible at the lesser of its basis (\$14,000) or fair market value (\$20,000), up to 50% of AGI. Neither limit binds at \$120,000 of AGI. The \$22,000 total is then reduced by the 0.5% floor, \$120,000 × 0.5% = \$600, for a deduction of \$21,400. Had Vera held the stock for more than a year, it would have counted at its \$20,000 fair market value.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Hal and Ines file a joint return for 2026 and take the standard deduction. During the year they give \$1,500 of cash to their church, \$800 of cash to a donor-advised fund, and used clothing worth \$300 to a thrift store run by a public charity. They have written acknowledgments for every gift. What amount may they deduct for these gifts?
+
+- \$1,000
+  > This applies the \$1,000 limit for other filers. On a joint return, the limit for cash gifts by non-itemizers is \$2,000.
+- [o] \$1,500
+  > Only the cash to the church qualifies. It is under the \$2,000 joint limit, so all \$1,500 is deductible.
+- \$1,800
+  > This adds the clothing. The deduction for non-itemizers covers only cash gifts, not gifts of property.
+- \$2,000
+  > This adds the gift to the donor-advised fund, which brings the total to \$2,300, capped at \$2,000. Gifts to donor-advised funds do not qualify.
+
+Starting in 2026, a taxpayer who takes the standard deduction may deduct up to \$1,000 (\$2,000 on a joint return) of cash gifts to public charities. Gifts to donor-advised funds and supporting organizations do not qualify, and neither do gifts of property, such as the clothing. Only the \$1,500 given to the church counts, and it is under the \$2,000 limit.
 
 </MultipleChoice>
 
@@ -608,6 +772,23 @@ Grant's taxable income is below the threshold, so the SSTB and W-2 wage limits d
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+In 2026, Paige, who files single, has taxable income of \$400,000 before the QBI deduction, with no capital gains. That is above the \$276,750 top of the single phase-in range. She owns Kodiak Engineering, a sole proprietorship that provides engineering services. The business has \$300,000 of qualified business income, paid \$80,000 of W-2 wages, and has \$400,000 of UBIA of qualified property. What is Paige's QBI deduction for 2026?
+
+- \$0
+  > This treats engineering as a specified service trade or business. Engineering and architecture are not SSTBs, so the deduction is limited by wages and property, not eliminated.
+- \$30,000
+  > This uses the smaller of the two wage and property amounts, 25% of wages plus 2.5% of UBIA. The limit is the greater of the two.
+- [o] \$40,000
+  > The limit is the greater of 50% × \$80,000 = \$40,000 or 25% × \$80,000 + 2.5% × \$400,000 = \$30,000. It caps the \$60,000 tentative deduction at \$40,000.
+- \$60,000
+  > This is 20% of QBI without the W-2 wage and property limit. Above the phase-in range, that limit applies in full.
+
+Twenty percent of QBI is \$60,000. Because Paige's taxable income is above the phase-in range, the W-2 wage and property limit applies in full: the greater of 50% × \$80,000 = \$40,000 or (25% × \$80,000) + (2.5% × \$400,000) = \$20,000 + \$10,000 = \$30,000, so \$40,000. Engineering is not an SSTB, so the business still qualifies. The deduction is \$40,000, well under 20% of taxable income (\$80,000).
+
+</MultipleChoice>
+
 ### Senior Deduction (2025-2028) {/* #senior-deduction-2025-2028 */}
 
 For 2025 through 2028, each taxpayer who is 65 or older by year-end may deduct an extra **\$6,000**, on top of the additional standard deduction for age. On a joint return, each qualifying spouse gets one. Each \$6,000 is reduced by 6% of MAGI over \$75,000 (\$150,000 MFJ), so it disappears at MAGI of \$175,000 for a single filer and \$250,000 on a joint return. The qualifying person's SSN must be on the return, and married taxpayers must file jointly. The deduction does not change how Social Security benefits are taxed.
@@ -661,6 +842,23 @@ In 2026, Leo, who files single, works as an hourly warehouse employee covered by
   > This is the annual cap for a single filer, not the deduction. Leo's qualified overtime is well below the cap.
 
 Qualified overtime compensation is the FLSA-required premium above the regular rate: the "half" in time and a half. Leo's overtime pay of 300 × \$36 = \$10,800 is \$7,200 of regular pay and \$3,600 of premium. The deduction is capped at \$12,500 for a single filer and phases down by \$100 for each \$1,000 of MAGI over \$150,000, and neither limit affects Leo. The bonus is ordinary wages, and the \$3,600 is still subject to Social Security and Medicare taxes.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, Kai, who files single, works as a bartender at a hotel. He receives \$17,000 of voluntary tips from customers, all reported on his Form W-2, plus \$3,000 from the mandatory 18% service charge the hotel adds to banquet bills and pays to its staff. His MAGI is \$165,000. What is Kai's deduction for qualified tips for 2026?
+
+- \$14,000
+  > This reduces the deduction by \$200 for each \$1,000 of MAGI over \$150,000, the rate used for car loan interest. The tips deduction falls by \$100 for each \$1,000.
+- [o] \$15,500
+  > Only the \$17,000 of voluntary tips qualifies. MAGI is \$15,000 over \$150,000, which reduces the deduction by 15 × \$100 = \$1,500.
+- \$17,000
+  > This skips the phase-down. The deduction is reduced by \$100 for each \$1,000 of MAGI over \$150,000 for a single filer.
+- \$18,500
+  > This counts the \$3,000 of service charges as tips. A mandatory service charge is not a tip, so it is ordinary wages.
+
+Qualified tips are voluntary, so only the \$17,000 counts; the mandatory service charges are wages. The deduction, up to \$25,000, is reduced by \$100 for each \$1,000 of MAGI over \$150,000: (\$165,000 - \$150,000) ÷ \$1,000 × \$100 = \$1,500. Kai deducts \$17,000 - \$1,500 = \$15,500. All \$20,000 remains gross income and subject to Social Security and Medicare taxes.
 
 </MultipleChoice>
 

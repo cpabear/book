@@ -22,6 +22,23 @@ Audited financial statements rarely travel alone. A government's statements come
 - **budgetary comparison schedules** for the general fund and each major special revenue fund with a legally adopted annual budget (since GASB 103, always presented as RSI rather than as a basic statement); and
 - **pension and OPEB schedules**, such as the schedule of changes in the net pension liability and the schedule of contributions.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits the basic financial statements of Bear City, a city government that legally adopts an annual budget for its general fund. Bear City spent \$2,000,000 of federal grants during the year and has a single audit. Which of the following items in Bear City's annual financial report is required supplementary information?
+
+- The notes to Bear City's basic financial statements
+  > The notes are an integral part of the basic financial statements, so the auditor audits them. RSI accompanies the statements but is not part of them.
+- The government-wide statement of net position at year-end
+  > The statement of net position is one of the basic financial statements, which the auditor audits and gives an opinion on.
+- The schedule of expenditures of federal awards for its single audit
+  > The schedule of expenditures of federal awards is supplementary information that the GASB does not require. In a single audit, the auditor reports on it in relation to the financial statements as a whole.
+- [o] The budgetary comparison schedule for the general fund
+  > Since GASB 103, the budgetary comparison schedule for the general fund and each major special revenue fund with a legally adopted annual budget is always presented as RSI.
+
+Required supplementary information is information that a designated standard setter, here the GASB, requires to accompany the basic financial statements without making it part of them. For a government, it includes management's discussion and analysis, budgetary comparison schedules for the general fund and major special revenue funds with legally adopted annual budgets, and pension and OPEB schedules. The notes and the statement of net position are part of the basic financial statements, and the schedule of expenditures of federal awards is supplementary information that the auditor reports on in relation to the statements.
+
+</MultipleChoice>
+
 ### Limited Procedures {/* #limited-procedures */}
 
 The auditor does not audit RSI. Instead, the auditor applies **limited procedures**:
@@ -85,6 +102,23 @@ Required supplementary information is required by the GASB but is not part of th
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Grizzly Inc., an issuer, under PCAOB standards. Grizzly presents the supplementary information that the FASB requires to accompany its financial statements. The auditor applies the limited procedures, finds that the information is complete and follows the FASB's guidelines, and has no unresolved doubts about it. The auditor expresses an unmodified opinion on the financial statements. How should the auditor's report deal with the required supplementary information?
+
+- [o] It need not refer to the information or to the limited procedures
+  > Under AS 2705, the report on an issuer refers to required supplementary information only when there is an exception, and there is none here.
+- It includes an other-matter paragraph saying limited procedures were applied
+  > That paragraph is always required in a nonissuer's report under AU-C 730. For issuers, AS 2705 calls for a reference only when there is an exception.
+- It gives an opinion on whether the information is fairly stated in relation to the statements
+  > An "in relation to" opinion is for supplementary information the auditor is engaged to report on. Required supplementary information gets limited procedures and no assurance.
+- It covers the information within the opinion on the financial statements
+  > Required supplementary information is not part of the financial statements, and the auditor does not audit it, so the opinion does not extend to it.
+
+Required supplementary information is not audited; the auditor applies limited procedures and gives no assurance on it. The two frameworks differ in how the report mentions it. A nonissuer's report always includes an other-matter paragraph on RSI, expanded for any exception. Under AS 2705, an issuer's report refers to RSI only when the information is omitted, departs materially from the guidelines, could not be subjected to the limited procedures, or leaves the auditor with unresolved doubts. None applies to Grizzly, so the report need not mention it.
+
+</MultipleChoice>
+
 ---
 
 ## Supplementary Information in Relation to the Financial Statements as a Whole {/* #supplementary-information-in-relation-to-the-financial-statements-as-a-whole */}
@@ -92,6 +126,23 @@ Required supplementary information is required by the GASB but is not part of th
 Other supplementary information is presented with the financial statements but is not required by the framework. Common examples are **consolidating schedules**, **detailed schedules of expenses**, and, in a single audit, the **schedule of expenditures of federal awards**. If the auditor is engaged to report on it, AU-C 725 applies, and the auditor reports on whether the information is **fairly stated, in all material respects, in relation to the financial statements as a whole**.
 
 The auditor can give that opinion only if certain conditions are met. The supplementary information must be derived from, and relate directly to, the same records used to prepare the financial statements, and cover the same period. The auditor must have audited the financial statements and must not have issued an adverse opinion or a disclaimer on them. And the information must accompany the audited financial statements, or the audited statements must be readily available.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits the financial statements of Panda Industries, a nonissuer, for the year ended December 31, Year 1. Panda asks the firm to also report on a schedule of sales by product line, derived from Panda's general ledger, in relation to the financial statements as a whole. Which of the following facts would prevent the auditor from giving that opinion?
+
+- The auditor expressed a qualified opinion on the financial statements
+  > Of the possible opinions on the financial statements, only an adverse opinion or a disclaimer rules out an "in relation to" opinion. A qualification is carried into the opinion on the schedule if the matter affects it.
+- GAAP does not require Panda to present the schedule
+  > Not being required by the framework is what makes the schedule supplementary information rather than RSI. It is no barrier to reporting on it.
+- [o] The schedule covers the year ended June 30, Year 1, not the calendar year
+  > Supplementary information must cover the same period as the audited financial statements. A schedule for a different fiscal year cannot be fairly stated in relation to them.
+- The schedule will be issued separately, with the audited statements readily available
+  > The schedule must accompany the audited statements, or the audited statements must be readily available. Panda meets the second condition.
+
+Under AU-C 725, the auditor can report on supplementary information in relation to the financial statements as a whole only if the information is derived from, and relates directly to, the records used to prepare the statements and covers the same period; the auditor audited the statements and did not issue an adverse opinion or a disclaimer on them; and the information accompanies the statements or the statements are readily available. A schedule for the year ended June 30 does not cover the period of the December 31 statements, so the auditor cannot give the opinion.
+
+</MultipleChoice>
 
 ### Procedures {/* #procedures */}
 
@@ -106,6 +157,23 @@ The auditor uses the same materiality as in the audit of the financial statement
 - obtain written representations from management.
 
 The auditor does not need to perform procedures as extensive as would be required to give an opinion on the information standing alone.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is engaged to report on the detailed schedule of operating expenses of Kodiak Partners, a nonissuer, in relation to Kodiak's financial statements as a whole. Materiality for the financial statements as a whole is \$150,000, and the largest line on the schedule is \$90,000. Which of the following describes the work the auditor performs on the schedule?
+
+- Apply only inquiry, comparison, and written representations
+  > These are the limited procedures for required supplementary information. Reporting in relation to the statements also calls for reconciling the schedule to the records and evaluating it.
+- [o] Reconcile it to the records, using the same materiality as the audit
+  > The auditor uses the materiality for the financial statements as a whole and compares and reconciles the schedule to the underlying records or the statements, along with its other procedures.
+- Audit each line as if the schedule stood alone, at a lower materiality
+  > The auditor need not perform procedures as extensive as an opinion on the schedule standing alone would require, and it uses the audit's materiality, not a lower one.
+- Read it and consider whether it is inconsistent with the statements
+  > Reading and considering is the auditor's duty for other information in the annual report, which the auditor is not engaged to report on.
+
+For supplementary information reported on in relation to the financial statements as a whole, the auditor uses the same materiality as in the audit of the statements, here \$150,000, and performs procedures in addition to the audit: inquiring about the information's purpose and criteria, checking its form and content, understanding how it was prepared, comparing and reconciling it to the records or the statements, inquiring about significant assumptions, evaluating its appropriateness and completeness, and obtaining written representations. The size of the largest line does not change that materiality.
+
+</MultipleChoice>
 
 ### Reporting {/* #reporting */}
 
@@ -137,6 +205,23 @@ Honeycomb & Hollow LLP audits the consolidated financial statements of Panda Ind
   > Under AU-C 725, an adverse opinion on the statements precludes an opinion on the schedule, so the report states that it is inappropriate to express, and the auditor does not express, an opinion on it.
 
 An "in relation to" opinion uses the audit of the financial statements as its base, so it can be no better than the opinion on them. When that opinion is adverse or a disclaimer, AU-C 725 precludes an opinion on the supplementary information. The auditor may withdraw from the engagement to report on it, where law or regulation permits; otherwise the report states that, because of the significance of the matter, it is inappropriate to, and the auditor does not, express an opinion on the supplementary information. AS 2701 differs: it calls for an adverse opinion or a disclaimer on the supplemental information.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP expresses an unmodified opinion on the consolidated financial statements of Bear Co., a nonissuer, and reports on Bear's consolidating schedule in an other-matter paragraph of the same report. Materiality for the consolidated statements is \$250,000. The schedule shows \$400,000 of revenue in the wrong subsidiary's column, which does not change the consolidated totals, and Bear's management refuses to revise it. How should the auditor report?
+
+- Qualify the opinion on the consolidated financial statements
+  > The consolidated statements are fairly presented, because the error is only in how the schedule splits revenue between subsidiaries. A misstated schedule does not change the opinion on the statements.
+- [o] Modify the opinion on the schedule and describe the misstatement
+  > When the supplementary information is materially misstated and management will not revise it, the auditor modifies the "in relation to" opinion and describes the misstatement.
+- Report no exception, because the consolidated totals are correct
+  > The schedule itself is misstated by \$400,000, more than the \$250,000 materiality the auditor uses for it, so it is not fairly stated in relation to the statements as a whole.
+- Withhold the report on the statements until the schedule is revised
+  > Withholding applies only to a planned separate report on the supplementary information. Here the opinion on the schedule is in the report on the statements, which the auditor still issues.
+
+The "in relation to" opinion uses the materiality for the financial statements as a whole, \$250,000, and \$400,000 of revenue in the wrong column exceeds it. Because management will not revise the schedule, the auditor modifies the opinion on it and describes the misstatement in the other-matter paragraph. If the firm had planned a separate report on the schedule, it would withhold that report instead. The opinion on the consolidated statements is unaffected, because the consolidated totals are correct.
 
 </MultipleChoice>
 

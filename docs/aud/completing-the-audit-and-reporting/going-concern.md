@@ -14,6 +14,23 @@ Under U.S. GAAP (ASC 205-40), **management** must evaluate whether conditions an
 
 The **auditor** evaluates whether substantial doubt exists and whether the disclosures are adequate. For nonissuers, the auditor considers going concern during risk assessment (including whether management has made a preliminary evaluation), evaluates management's evaluation, and stays alert to new conditions throughout the audit. For issuers, AS 2415 bases the evaluation on the procedures performed for other audit objectives; the auditor does not need to design procedures solely to look for going concern problems. In both cases the auditor is not predicting the future. The auditor is judging whether the evidence available up to the report date points to probable trouble within the look-ahead period.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Grizzly Industries, an issuer, under PCAOB standards. Grizzly has been profitable for ten years and has no debt maturing in the next two years. Which of the following statements about the going concern evaluation in this audit is correct?
+
+- [o] The auditor's evaluation rests on procedures performed for other objectives
+  > AS 2415 bases the auditor's evaluation on the procedures performed for other audit objectives. The auditor need not design procedures solely to look for going concern problems.
+- The auditor must design procedures solely to search for going concern problems
+  > AS 2415 does not require such procedures for issuers. The evaluation draws on evidence from procedures performed for other audit objectives.
+- Grizzly's management need not evaluate going concern, since the auditor does
+  > ASC 205-40 requires management itself to evaluate whether substantial doubt exists. The auditor evaluates whether substantial doubt exists and whether the disclosures are adequate; it does not replace management's evaluation.
+- Substantial doubt exists if it is reasonably possible Grizzly cannot pay its debts
+  > The threshold is probable, not reasonably possible: substantial doubt exists when it is probable that the entity will be unable to meet its obligations as they become due within the look-ahead period.
+
+Under ASC 205-40, management evaluates whether conditions and events, considered in the aggregate, raise substantial doubt, which exists when it is probable that the entity will be unable to meet its obligations as they become due within the look-ahead period. The auditor then evaluates whether substantial doubt exists and whether the disclosures are adequate. For an issuer, AS 2415 bases that evaluation on procedures performed for other audit objectives and does not require procedures designed solely to find going concern problems. For a nonissuer, AU-C 570 has the auditor consider going concern during risk assessment, evaluate management's evaluation, and stay alert throughout the audit.
+
+</MultipleChoice>
+
 ---
 
 ## The Look-Ahead Period {/* #the-look-ahead-period */}
@@ -47,6 +64,23 @@ The two auditing standards look ahead from different starting points. For a noni
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear City prepares its financial statements under GASB standards for the fiscal year ended June 30, Year 1. The auditor's report is dated November 30, Year 1, and the financial statements are issued on December 15, Year 1. In evaluating whether there is substantial doubt about Bear City's ability to continue as a going concern, through what date does the look-ahead period generally extend?
+
+- December 15, Year 1
+  > This is the date the statements are issued, which ends the period for evaluating subsequent events. The going concern evaluation looks ahead well beyond it.
+- [o] June 30, Year 2
+  > GASB standards look ahead twelve months beyond the financial statement date, June 30, Year 1, and also take into account information already known about conditions shortly after that period.
+- November 30, Year 2
+  > This counts one year from the report date. No standard measures the look-ahead period from the date of the auditor's report.
+- December 15, Year 2
+  > This is one year after the statements are issued, the period ASC 205-40 sets for nongovernmental entities under U.S. GAAP. A government follows the GASB's period.
+
+AU-C 570 uses the look-ahead period that the applicable financial reporting framework sets. For a nongovernmental entity under U.S. GAAP, that is one year after the date the financial statements are issued or available to be issued; for an issuer's auditor under AS 2415, it is a reasonable period not exceeding one year beyond the balance sheet date. GASB standards use twelve months beyond the financial statement date, plus information currently known about conditions shortly after that period, so Bear City's evaluation looks ahead to June 30, Year 2.
+
+</MultipleChoice>
+
 ---
 
 ## Procedures That Surface Going Concern Problems {/* #procedures-that-surface-going-concern-problems */}
@@ -61,6 +95,23 @@ Going concern problems usually show up through work the auditor is already doing
 - **Confirmation** of arrangements with related or third parties to provide or maintain financial support
 
 **Example.** While auditing Polar Inc., the engagement team notes three consecutive years of net losses, negative working capital, and a technical default on a bank loan. Together these conditions trigger a full going concern evaluation.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is auditing Panda Industries, a nonissuer. Which of the following procedures would most likely bring to light conditions that raise substantial doubt about Panda's ability to continue as a going concern?
+
+- Observing the year-end physical count of inventory
+  > Observing the count gives evidence about the existence and condition of inventory. It is not aimed at whether Panda can meet its obligations.
+- Testing controls over the approval of cash disbursements
+  > Tests of controls address whether disbursements are properly authorized, not whether Panda faces financial difficulty.
+- Vouching recorded equipment additions to vendor invoices
+  > Vouching additions tests the existence and cost of equipment. It says little about Panda's ability to pay its debts.
+- [o] Reviewing debt agreements for covenant violations
+  > Debt agreements reveal defaults, covenant violations, and maturities within the coming year, which are among the most common signs of going concern problems.
+
+Going concern problems usually surface through procedures the auditor performs for other purposes: analytical procedures that reveal recurring losses or weak liquidity, the review of subsequent events, the review of debt agreements for defaults, covenant violations, and coming maturities, reading minutes, inquiries of the entity's lawyers, and confirmation of financial support arrangements. Reviewing debt agreements goes straight to whether Panda can meet its obligations as they come due. The other three procedures address specific assertions about inventory, disbursements, and equipment.
+
+</MultipleChoice>
 
 ---
 
@@ -199,5 +250,22 @@ Honeycomb & Hollow LLP's report on Bear Co.'s Year 1 financial statements includ
   > The standards call for dropping the section, not repeating it with an update. Repeating it would draw attention to a doubt that no longer exists.
 
 A going concern section draws attention to a doubt that exists at the report date. In comparative statements the auditor updates its report on the prior year, so if the substantial doubt reported last year has been removed in the current period, the Year 1 going concern section is not repeated in the Year 2 report. The opinion on Year 1 does not change, because a going concern section never modified it, so no other-matter paragraph is needed either.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Partners, a nonissuer, has defaulted on its main credit facility and has no committed source of refinancing. After evaluating management's plans, the auditor concludes that substantial doubt about Kodiak's ability to continue as a going concern remains. Management refuses to disclose the substantial doubt, and its notes describe the default only as "a technical matter under discussion with the lender." Liquidation is not imminent, and the auditor judges the effect of the inadequate disclosure to be material but not pervasive. What opinion should the auditor express?
+
+- An unmodified opinion with a going concern section
+  > A going concern section accompanies an unmodified opinion only when the disclosure is adequate. Here it is not.
+- An adverse opinion, because the going concern basis is inappropriate
+  > The going concern basis is still appropriate, since liquidation is not imminent. The problem is the disclosure, and its effect is material but not pervasive.
+- [o] A qualified opinion, because the disclosure is inadequate
+  > Inadequate disclosure of substantial doubt is a departure from GAAP. Because its effect is material but not pervasive, the opinion is qualified.
+- A disclaimer of opinion, because the outcome is uncertain
+  > A disclaimer responds to an inability to obtain sufficient appropriate evidence. The auditor has the evidence it needs; the problem is the inadequate disclosure.
+
+When substantial doubt remains, the opinion depends on the disclosure. If the disclosure is adequate, the opinion is unmodified and the report adds a going concern section (nonissuer) or an explanatory paragraph (issuer). If it is inadequate, as here, the statements depart from GAAP, and the auditor expresses a qualified or adverse opinion depending on pervasiveness; an effect that is material but not pervasive calls for a qualified opinion. An adverse opinion for an inappropriate basis applies only when the going concern basis itself should not have been used, and a disclaimer answers a scope limitation.
 
 </MultipleChoice>

@@ -55,6 +55,32 @@ The auditor communicates all accumulated misstatements to the appropriate level 
 
 The auditor also watches the running total. If the accumulated misstatements approach materiality, the risk that undetected misstatements would push the total over materiality may be too high, and the auditor performs more procedures or asks management to examine the affected area.
 
+<MultipleChoice>
+
+Materiality for the audit of Polar Inc., a nonissuer, is \$250,000, and the auditor sets the clearly trivial threshold at \$12,000. During the audit, the auditor identifies the following misstatements:
+
+| Misstatement | Amount | Status |
+|---|---:|---|
+| Vendor invoice recorded twice | \$9,000 | Not corrected |
+| Interest accrued on a note payable omitted | 30,000 | Corrected by management |
+| Inventory pricing errors | 55,000 | Not corrected |
+| Depreciation computed with an incorrect formula | 70,000 | Not corrected |
+
+What total amount of misstatements should the auditor accumulate?
+
+- \$0
+  > This treats materiality as the cutoff, so that no misstatement below \$250,000 is accumulated. The cutoff is clearly trivial, a much lower bar.
+- \$125,000
+  > This leaves out the accrued interest because management corrected it. The auditor accumulates corrected and uncorrected misstatements alike and keeps a record of both groups.
+- [o] \$155,000
+  > Every misstatement above the \$12,000 clearly trivial threshold is accumulated: \$30,000 + \$55,000 + \$70,000. Only the \$9,000 duplicate invoice is clearly trivial.
+- \$164,000
+  > This includes the \$9,000 duplicate invoice, which falls below the clearly trivial threshold and so is not accumulated.
+
+The auditor accumulates every misstatement identified during the audit except those that are clearly trivial, whether or not management later corrects it. The \$9,000 duplicate invoice falls below the \$12,000 threshold; the other three total \$30,000 + \$55,000 + \$70,000 = \$155,000. Corrected misstatements stay on the record because a pattern of them can reveal a control deficiency. Of the total, only the \$125,000 that remains uncorrected is then evaluated for its effect on the financial statements.
+
+</MultipleChoice>
+
 ---
 
 ## Evaluating Uncorrected Misstatements {/* #evaluating-uncorrected-misstatements */}
@@ -68,6 +94,23 @@ Materiality was set at the planning stage, often using estimated or interim resu
 The auditor considers whether the uncorrected misstatements are material **individually or in the aggregate**, considering their size and nature in relation to particular accounts, classes of transactions, and disclosures, and to the financial statements as a whole. The aggregate includes the effect of uncorrected misstatements from **prior periods** that carry into the current year.
 
 Two rules of thumb help. First, a misstatement that is material on its own is unlikely to be offset by other misstatements. Second, misstatements affect different totals. A misclassification between two income statement line items changes those lines but not net income, so it is evaluated against the lines it affects rather than added to misstatements that change income.
+
+<MultipleChoice>
+
+Materiality for the audit of Bear Co., a nonissuer, is \$500,000 of pretax income. Bear's uncorrected misstatements are a \$620,000 overstatement of service revenue recognized before the services were performed, and a \$580,000 overstatement of operating expenses from an accrual recorded twice. The two together overstate pretax income by \$40,000. Which conclusion is most appropriate?
+
+- Immaterial, because the net overstatement of pretax income is only \$40,000
+  > This nets the two errors. A misstatement that is material on its own is unlikely to be offset by other misstatements, and revenue alone is overstated by more than materiality.
+- Immaterial, because overstated expenses make the statements conservative
+  > Overstated expenses are a misstatement too, not a cushion. Each error misstates its own line, and both lines are materially wrong.
+- [o] Material, because the revenue overstatement is material on its own
+  > Revenue is overstated by \$620,000, more than materiality. That misstatement is material by itself, even though an unrelated expense error offsets most of its effect on pretax income.
+- Material, so the auditor must disclaim an opinion on the financial statements
+  > A disclaimer answers a lack of evidence. Material misstatements that management will not correct lead to a qualified or adverse opinion.
+
+The auditor evaluates uncorrected misstatements individually and in the aggregate, in relation to particular accounts and disclosures as well as the financial statements as a whole. A misstatement that is material on its own is unlikely to be offset by others. Bear's revenue is overstated by \$620,000 against materiality of \$500,000, so the statements are materially misstated even though the duplicate expense accrual brings the net effect on pretax income down to \$40,000. If management will not correct the misstatements, the auditor modifies the opinion.
+
+</MultipleChoice>
 
 ### Example: Summary of Uncorrected Misstatements {/* #example-summary-of-uncorrected-misstatements */}
 
@@ -151,6 +194,23 @@ A misstatement below materiality can still be material because of its nature or 
 
 If uncorrected misstatements are material, individually or in the aggregate, and management will not correct them, the financial statements are materially misstated and the auditor modifies the opinion. For example, Kodiak Partners has \$180,000 of uncorrected misstatements against materiality of \$200,000, and they include an overstatement of revenue that lets Kodiak meet a loan covenant. The auditor concludes they are material in the aggregate. Because their effect is confined to a few accounts, the auditor issues a **qualified opinion**; if the effect were pervasive, the opinion would be adverse.
 
+<MultipleChoice>
+
+Materiality for the audit of Panda Industries, a nonissuer, is \$300,000 of pretax income. Management declines to correct misstatements totaling \$1,400,000 that the auditor has identified. They are not confined to a few accounts: they overstate revenue, receivables, inventory, and property, understate accrued liabilities, and turn what would be a net loss into reported net income. The auditor has obtained sufficient appropriate evidence. What opinion should the auditor express?
+
+- [o] An adverse opinion
+  > The misstatements are material and pervasive: they are not confined to specific accounts, and they change the reported result from a loss to income. That calls for an adverse opinion.
+- A disclaimer of opinion
+  > A disclaimer answers an inability to obtain sufficient appropriate evidence. The auditor has the evidence; the problem is that the statements are misstated.
+- A qualified opinion
+  > A qualified opinion fits misstatements that are material but whose effect is confined to a few accounts. These reach most of the statements.
+- An unmodified opinion with an emphasis-of-matter paragraph
+  > An emphasis-of-matter paragraph points to a matter that is properly presented or disclosed. It cannot stand in for a modified opinion when the statements are materially misstated.
+
+If uncorrected misstatements are material, individually or in the aggregate, and management will not correct them, the auditor modifies the opinion. The form depends on pervasiveness. Misstatements whose effect is confined to a few accounts lead to a qualified opinion; misstatements that reach most of the statements, as Panda's do, are pervasive and lead to an adverse opinion. A disclaimer is for a lack of evidence, which is not the problem here.
+
+</MultipleChoice>
+
 ---
 
 ## Internal Control Deficiencies {/* #internal-control-deficiencies */}
@@ -162,6 +222,23 @@ If uncorrected misstatements are material, individually or in the aggregate, and
 | **Deficiency** | The design or operation of a control does not allow management or employees, in the normal course of their work, to prevent, or detect and correct, misstatements on a timely basis. A deficiency in **design** exists when a needed control is missing or would not work even if operated as designed; a deficiency in **operation** exists when a well-designed control does not operate as designed or is performed by someone without the authority or competence to do it. |
 | **Significant deficiency** | A deficiency, or combination of deficiencies, that is less severe than a material weakness yet important enough to merit the attention of those charged with governance |
 | **Material weakness** | A deficiency, or combination of deficiencies, such that there is a **reasonable possibility** that a **material** misstatement of the financial statements will not be prevented, or detected and corrected, on a timely basis |
+
+<MultipleChoice>
+
+The auditor of Kodiak Partners, a nonissuer, identifies two control deficiencies. First, Kodiak has no procedure for approving credit memos before they are issued to customers. Second, Kodiak's policy requires a purchasing manager to approve purchase orders over \$10,000, but while the manager was on leave, a clerk with no authority to approve purchases signed them. How should the auditor classify the first and second deficiencies, respectively?
+
+- Design; design
+  > The purchase order control is well designed: the policy calls for a manager's approval. The problem is who performed it, which is a matter of operation.
+- [o] Design; operation
+  > A needed control that is missing is a deficiency in design. A well-designed control performed by someone without the authority to perform it is a deficiency in operation.
+- Operation; design
+  > This reverses the two. There is no credit memo control to operate, so the first is a design deficiency, and the purchase order policy is sound, so the second is an operating deficiency.
+- Operation; operation
+  > The credit memo control does not exist, so it cannot fail in operation. A needed control that is missing is a deficiency in design.
+
+A deficiency exists when the design or operation of a control does not allow management or employees, in the normal course of their work, to prevent, or detect and correct, misstatements on a timely basis. A deficiency in design exists when a needed control is missing or would not work even if operated as designed, as with Kodiak's credit memos. A deficiency in operation exists when a well-designed control does not operate as designed or is performed by someone without the authority or competence to do it, as with the clerk's approvals. How severe each deficiency is remains a separate judgment.
+
+</MultipleChoice>
 
 ### Evaluating Severity {/* #evaluating-severity */}
 
@@ -196,6 +273,23 @@ Control deficiencies change the nature, timing, and extent of the remaining work
 
 **Example.** Bear Co.'s auditor finds that no one reviews the journal entries the controller posts. Because this weakness increases the risk of management override, the auditor tests a larger number of journal entries, selects them from throughout the year rather than only at year-end, and focuses on nonstandard entries posted by the controller.
 
+<MultipleChoice>
+
+In planning the audit of Bear Co., a nonissuer, the auditor assessed control risk for the cutoff of sales as low and planned to test cutoff with a small sample at an interim date. Tests of controls then show that Bear's shipping cutoff controls did not operate effectively during the year. Inventory and receivables are both material. Which response is most appropriate?
+
+- [o] Assess control risk higher and expand year-end cutoff testing
+  > When a control the auditor planned to rely on does not work, control risk for the related assertions rises, and the auditor responds with more persuasive substantive evidence: larger samples, testing at year-end rather than at an interim date, and more reliable evidence.
+- Keep the planned assessment, since the controls were tested as planned
+  > The tests showed that the controls failed. Keeping the low assessment would leave the remaining substantive work too thin for the higher risk.
+- Move the substantive cutoff tests earlier to leave more time for review
+  > Testing earlier moves the work away from the year-end cutoff it needs to cover. Higher risk calls for testing at or near year-end.
+- Modify the opinion on the financial statements because of the deficiency
+  > A control deficiency is not a misstatement. The auditor responds with more substantive work, and the opinion depends on whether the statements are fairly presented.
+
+Control deficiencies change the nature, timing, and extent of the remaining work. When tests show that a control the auditor planned to rely on did not operate effectively, the auditor assesses control risk higher for the related assertions and responds with more persuasive substantive evidence: larger samples, more testing at year-end rather than at an interim date, and more reliable types of evidence. The deficiency does not itself modify the opinion on the financial statements; the auditor also evaluates its severity and communicates it as required.
+
+</MultipleChoice>
+
 ---
 
 ## Communicating Deficiencies {/* #communicating-deficiencies */}
@@ -218,6 +312,23 @@ Honeycomb & Hollow LLP audits the December 31, Year 1, financial statements of P
   > The written communication is due no later than 60 days after the report release date of March 15, Year 2: 16 days to the end of March, 30 in April, and 14 in May.
 
 Under AU-C 265, the auditor communicates significant deficiencies and material weaknesses in writing to those charged with governance, and generally to management as well. The communication is best made by the report release date but must be made no later than 60 days after it. The report release date is the date the auditor grants the entity permission to use the report, here March 15, Year 2, so the deadline is May 14, Year 2. The auditor of an issuer has a stricter deadline: before the auditor's report is issued.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP has completed its audit of Grizzly Industries, a nonissuer, and identified several control deficiencies, none of them a significant deficiency or a material weakness. Grizzly's lender asks the auditor for a letter stating that the audit identified no significant deficiencies in internal control. What should the auditor do?
+
+- Issue the letter, with an alert restricting its use to the lender
+  > Restricting use does not solve the problem. AU-C 265 does not allow the written statement at all, whoever receives it.
+- Issue the letter, since no material weaknesses were identified either
+  > A communication that no material weaknesses were identified is permitted in some cases, such as when a regulator asks for one. A statement that no significant deficiencies were identified is not.
+- [o] Decline, because the statement could be read as assurance on controls
+  > AU-C 265 does not allow a written communication stating that no significant deficiencies were identified, because readers could mistake it for assurance on internal control.
+- Issue the letter as a report expressing limited assurance on controls
+  > An audit of financial statements provides no assurance on internal control, limited or otherwise, so it gives no basis for such a report.
+
+Under AU-C 265, the auditor communicates significant deficiencies and material weaknesses in writing. It may not, however, issue a written communication stating that no significant deficiencies were identified during the audit. An audit of financial statements is not designed to find every significant deficiency, and readers could take the statement as assurance on internal control. A communication stating that no material weaknesses were identified is permitted, for example when a regulator asks for one, but that is not what the lender requested.
 
 </MultipleChoice>
 

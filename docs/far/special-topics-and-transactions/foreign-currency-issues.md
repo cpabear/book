@@ -55,6 +55,32 @@ Dr. Accounts receivable[a]    130,000
 
 The sale is recorded once, at \$130,000. Later rate changes affect the receivable, never the revenue.
 
+<MultipleChoice>
+
+On October 15, Year 1, Polar Co., whose functional currency is the U.S. dollar, sold goods to a customer in Mexico for 2,000,000 pesos, payable in pesos on January 15, Year 2. Exchange rates were:
+
+| Rate | Dollars per peso |
+|---|---:|
+| Spot rate, October 15, Year 1 | \$0.050 |
+| Forward rate on October 15, Year 1, for delivery on January 15, Year 2 | 0.051 |
+| Spot rate, December 31, Year 1 | 0.055 |
+| Spot rate, January 15, Year 2 | 0.052 |
+
+What amount should Polar report as sales revenue from this sale in its Year 1 income statement?
+
+- [o] \$100,000
+  > The sale is recorded at the spot rate on the transaction date, 2,000,000 × \$0.050, and later rate changes never change it.
+- \$102,000
+  > This uses the forward rate. A foreign currency sale is recorded at the spot rate on the transaction date; the forward rate matters only for a forward contract, which Polar does not have.
+- \$104,000
+  > This uses the rate on the date Polar collects. Revenue is measured when the sale is made; the change from then to settlement is a transaction gain or loss.
+- \$110,000
+  > This uses the year-end spot rate. At December 31, Polar adjusts the receivable, not the revenue, and the \$10,000 increase is a transaction gain.
+
+Polar records the sale and the receivable at the spot rate on October 15: 2,000,000 × \$0.050 = \$100,000. At December 31, the receivable is remeasured to 2,000,000 × \$0.055 = \$110,000, and the \$10,000 increase is a foreign currency transaction gain in Year 1 net income, separate from revenue. Sales revenue stays at \$100,000.
+
+</MultipleChoice>
+
 ### Balance Sheet Date {/* #balance-sheet-date */}
 
 On December 31, the spot rate is \$1.35/£. The pound has **strengthened**, so the receivable is worth more dollars:
@@ -68,6 +94,32 @@ Dec 31
 Dr. Accounts receivable[a]      5,000
     Cr. Foreign currency gain[g]        5,000
 ```
+
+<MultipleChoice>
+
+On November 20, Year 1, Kodiak Corp., whose functional currency is the U.S. dollar, sold equipment parts to a customer in Switzerland for 400,000 Swiss francs, to be collected in francs on February 15, Year 2. Kodiak issues its Year 1 financial statements on March 10, Year 2. Exchange rates were:
+
+| Rate | Dollars per franc |
+|---|---:|
+| Spot rate, November 20, Year 1 | \$1.10 |
+| Spot rate, December 31, Year 1 | 1.15 |
+| Forward rate on December 31, Year 1, for delivery on February 15, Year 2 | 1.16 |
+| Spot rate, February 15, Year 2 | 1.12 |
+
+What amount should Kodiak report as the accounts receivable from this sale in its December 31, Year 1, balance sheet?
+
+- \$440,000
+  > This leaves the receivable at the rate on the date of the sale. A receivable denominated in a foreign currency is a monetary item, remeasured at each balance sheet date.
+- \$448,000
+  > This uses the rate on the date Kodiak collected, which was known before the statements were issued. The receivable is measured at the spot rate on the balance sheet date, and later changes belong to Year 2.
+- [o] \$460,000
+  > The receivable is remeasured to the December 31 spot rate: 400,000 × \$1.15, a \$20,000 transaction gain for Year 1.
+- \$464,000
+  > This uses the forward rate. Monetary items are remeasured at the current spot rate, not at a rate for future delivery.
+
+Kodiak recorded the sale and receivable at 400,000 × \$1.10 = \$440,000. At December 31, Year 1, it remeasures the receivable at the spot rate, 400,000 × \$1.15 = \$460,000, and reports a \$20,000 foreign currency transaction gain in Year 1. The franc's later fall to \$1.12 is a \$12,000 loss in Year 2, when it occurred, even though Kodiak knew of it before issuing its statements.
+
+</MultipleChoice>
 
 ### Settlement Date {/* #settlement-date */}
 
@@ -141,6 +193,31 @@ Dr. Accounts payable[l] 72,000
 ```
 
 The inventory stays at its original \$70,000 cost throughout.
+
+<MultipleChoice>
+
+On December 10, Year 1, Panda Industries, whose functional currency is the U.S. dollar, bought inventory from a supplier in the United Kingdom for £300,000, payable in pounds on February 10, Year 2. The spot rate was \$1.25 per pound on December 10 and \$1.29 per pound on December 31, Year 1. At year-end, Panda still held all of the inventory, and its net realizable value was well above cost. What amounts should Panda report for the inventory and for the accounts payable, respectively, in its December 31, Year 1, balance sheet?
+
+- \$375,000; \$375,000
+  > The inventory is right, but the payable is a monetary item denominated in pounds, so it is remeasured to the year-end spot rate.
+- [o] \$375,000; \$387,000
+  > The inventory stays at its historical cost of £300,000 × \$1.25, and the payable is remeasured to £300,000 × \$1.29.
+- \$387,000; \$375,000
+  > This remeasures the wrong item. The inventory is nonmonetary and stays at its historical dollar cost; the payable is the item exposed to the exchange rate.
+- \$387,000; \$387,000
+  > The payable is right, but the inventory is a nonmonetary item. It stays at the dollar cost recorded on the date of purchase.
+
+Panda recorded the inventory and the payable at £300,000 × \$1.25 = \$375,000. At December 31, only the payable is remeasured: the pound has strengthened, so Panda needs £300,000 × \$1.29 = \$387,000 to settle it, and it recognizes a \$12,000 loss:
+
+```journal
+Dec 31, Year 1
+Dr. Foreign currency loss[lo] 12,000
+    Cr. Accounts payable[l] 12,000
+```
+
+The inventory stays at \$375,000, its historical cost, which is below its net realizable value.
+
+</MultipleChoice>
 
 ---
 

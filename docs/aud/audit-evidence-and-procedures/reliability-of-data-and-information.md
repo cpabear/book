@@ -72,6 +72,23 @@ External information that reaches the auditor through the company sits between i
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+The auditor of Grizzly Inc. is gathering evidence for the year-end audit. Which of the following would ordinarily need the most testing before the auditor relies on it?
+
+- [o] A schedule of accrued liabilities that Grizzly's staff prepared from its ERP system
+  > Management controls the system and prepares the schedule, so the auditor tests it, for example by reconciling it to the ledger, agreeing items to source documents, and relying on tested IT general controls.
+- A bank confirmation that the auditor sent and received directly
+  > The bank is independent of Grizzly, and the response came straight to the auditor, so it needs much less testing.
+- A credit report on a major customer that the auditor obtained from a credit agency
+  > A credit agency is independent of Grizzly, and the auditor obtained the report directly, so it needs much less testing than information Grizzly produces.
+- Closing prices for Grizzly's equity securities that the auditor obtained from the exchange
+  > The prices come from an independent source and reached the auditor directly, without passing through Grizzly.
+
+The source of data strongly affects how much testing it needs. Information from management's own systems, such as general ledger extracts and management-prepared schedules, has low independence from management and is reliable only to the extent it is supported by effective controls and testing: reconciling to control totals, agreeing items to source documents, and testing IT general controls. Information produced by parties independent of the entity and obtained directly by the auditor is generally more reliable and needs much less testing.
+
+</MultipleChoice>
+
 ---
 
 ## Procedures to Validate Reliability {/* #procedures-to-validate-reliability */}
@@ -115,6 +132,23 @@ When data come from a query or report, the auditor validates the criteria that p
 Reconciling an extract to **control totals** in the source system shows that the extraction did not drop or add records. The auditor compares the extract's **dollar total** to the general ledger or trial balance and its **record count** to the source system's count, and investigates any difference, however small.
 
 **Example:** The auditor extracts Polar Inc.'s 14,800 payroll transactions for the year. Gross pay in the extract totals \$28.4 million, which agrees to payroll expense in the general ledger, and the record count agrees to the payroll system's report. That is evidence the extract is complete and accurate in total, though not yet at the level of individual records.
+
+<MultipleChoice>
+
+To search for duplicate payments, the auditor extracts Kodiak Corp.'s cash disbursements for the year from its accounting system. The extract's dollar total of \$41,250,000 agrees with total disbursements in the general ledger. The extract contains 18,996 records, but the accounting system reports 19,000 disbursement records for the year. Performance materiality is \$300,000. What should the auditor do?
+
+- Rely on the extract, because its dollar total agrees with the general ledger
+  > Agreement in total does not show that every record was extracted. Missing records can net to zero or be offset by others, which is why the record count is compared too.
+- Rely on the extract, because four records are too few to matter
+  > A record count difference is investigated however small it is. Four missing disbursements could be the very duplicates or unusual payments the test is meant to find.
+- Rely on the extract after obtaining management's representation that it is complete
+  > A representation does not explain the difference. The auditor needs to find out why the counts do not agree.
+- [o] Investigate the difference in record counts before relying on the extract
+  > A record count that does not agree with the source system means the extraction dropped or added records, and the auditor investigates any difference, however small.
+
+Reconciling an extract to control totals in the source system shows whether the extraction dropped or added records. The auditor compares the extract's dollar total with the general ledger and its record count with the source system's count, and investigates any difference, however small. Here the totals agree but four records are missing, which could happen if the missing records net to zero, such as a payment and its reversal. Until the auditor knows why, it cannot conclude that the extract is complete, and the size of performance materiality does not change that.
+
+</MultipleChoice>
 
 ### Testing Completeness in More Detail {/* #testing-completeness-in-more-detail */}
 
@@ -180,6 +214,23 @@ The reliability of system-generated data depends on the IT general controls over
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co.'s point-of-sale system sends each day's sales to the general ledger in a nightly batch interface. The auditor learns that the interface sometimes stops partway through a batch, and that no one reviews the batch logs or compares the records sent with the records received. Access to both systems is limited to authorized staff. In which area of IT general controls is this a deficiency?
+
+- Access controls
+  > Access controls limit who can create, change, or delete data. Access here is limited to authorized staff, and the problem is not who can reach the data.
+- [o] IT operations
+  > IT operations controls make sure batch jobs, interfaces, and backups run completely and correctly. An interface that can fail partway through with no one checking leaves the ledger incomplete.
+- Program change management
+  > Change management keeps program changes from corrupting data or altering processing logic. Nothing suggests the interface program was changed.
+- Program development
+  > Program development controls make sure new applications are tested before they go live. The interface is in routine use, and the failure is in how its runs are monitored.
+
+The reliability of electronic data depends on the IT general controls over the systems that produce it. Access controls limit who can change data, program change management protects processing logic, program development covers new applications, and IT operations make sure scheduled jobs and interfaces run completely and correctly. An interface that can fail without anyone noticing is an IT operations deficiency that threatens the completeness of sales in the ledger, so the auditor tests the sales data more extensively or obtains it from another source.
+
+</MultipleChoice>
+
 ---
 
 ## Information Generated Using Technology and AI {/* #information-generated-using-technology-and-ai */}
@@ -204,6 +255,23 @@ Typical procedures for technology-generated information are:
 4. **Assess controls**: evaluate ITGCs and application controls over the tool, including access, change management, and monitoring
 5. **Compare outputs**: agree the output to independent expectations or other sources
 6. **Involve specialists**: for complex models, consider an IT audit specialist or data scientist
+
+<MultipleChoice>
+
+Panda Industries estimates its reserve for obsolete inventory with a machine learning tool licensed from a software vendor. The vendor will not disclose how the model works, and the auditor cannot recalculate or reperform the tool's output. The auditor has tested the item-level sales and inventory data fed into the tool and found them complete and accurate. How should the auditor regard the tool's estimate?
+
+- As reliable, because the data fed into the tool were tested and found reliable
+  > Reliable inputs are necessary but not enough. If the auditor cannot understand or test what the tool does with them, the output is still less reliable.
+- As reliable, because the tool was developed by an outside software vendor
+  > The vendor wrote the software, but the estimate is Panda's, produced by Panda's use of the tool. It is management-produced information, not evidence from an independent source.
+- [o] As less reliable, and seek other evidence, such as an independent expectation
+  > When the auditor cannot understand or test the logic of a "black box," its output is less reliable. The auditor compares the estimate with an independent expectation or obtains evidence another way.
+- As unusable, and disclaim an opinion, because the inventory cannot be audited
+  > Opacity limits reliance on the tool, not the audit. The auditor can still develop its own expectation or test the reserve directly, so a scope limitation does not follow.
+
+Information produced with technology is only as reliable as its inputs, its logic, and the controls over it. If the auditor cannot understand or test the model's logic, the output is less reliable, however good the inputs. The typical procedures are to understand the technology, validate the inputs, test the processing, assess the controls, and compare the output with independent expectations, involving specialists for complex models. Because the processing cannot be tested here, the auditor relies on other evidence, such as its own expectation of obsolete inventory built from the tested sales and inventory data.
+
+</MultipleChoice>
 
 ### Applying the Four Attributes to an AI-Generated Schedule {/* #applying-the-four-attributes-to-an-ai-generated-schedule */}
 
@@ -238,6 +306,23 @@ Each attribute calls for its own procedure. For an AI-generated schedule, the au
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+The audit team for Polar Inc. uses an AI tool that its own firm has approved to read Polar's 240 lease contracts and list each lease's term and monthly payment. The team will use the list to recalculate Polar's lease liability. Which statement about the tool's output is correct?
+
+- It needs no testing, because the firm approved the tool before the audit began
+  > Approval at the firm level shows the tool is acceptable to use, not that its output on Polar's contracts is right. The team still checks the output before relying on it.
+- It is evidence independent of Polar, because the tool belongs to the audit firm
+  > The tool is the firm's, but the data come from Polar's contracts, and the output is only as reliable as those data and the tool's processing of them.
+- It removes the need to understand how the tool works, because it reads every contract
+  > Reading every contract does not make every reading correct. The team must understand how the tool works and check what it produced.
+- [o] It is checked against the signed contracts before the team relies on it
+  > Evidence produced by the firm's own software is only as reliable as the data it used and the team's understanding of how it works, so the team checks the output against source documents.
+
+The same reliability thinking applies to the audit team's own tools. Evidence produced by the firm's software, including AI tools the firm has approved, is only as reliable as the data it used and the team's understanding of how it works. So the team checks the extracted terms against the signed contracts before using them, just as it would review a staff member's work.
+
+</MultipleChoice>
+
 ---
 
 ## Relationship to Audit Data Analytics {/* #relationship-to-audit-data-analytics */}
@@ -249,6 +334,23 @@ Validating data is a **prerequisite** to any audit data analytic. If the auditor
 On the exam, when an answer choice validates the data **before** the analysis is run (reconciling the extract to the ledger, checking the query criteria), it is usually the better choice.
 
 :::
+
+<MultipleChoice>
+
+The auditor runs an analytic on Cub Entertainment's merchandise sales by store and month. It shows that 14 of Cub's 60 stores had no sales in March, although all 60 were open, while the other 46 stores show unusually high March sales. The extract's total for the year agrees with merchandise revenue in the general ledger. What should the auditor consider first?
+
+- [o] Whether a data problem, such as miscoded store numbers, explains the result
+  > Odd results from an analytic can come from the data rather than the business. Sales missing at some stores and too high at others, with the total intact, point to how sales were coded to stores.
+- Whether managers at the 14 stores are concealing cash sales from Cub
+  > Concealment would not make other stores' sales unusually high. The auditor rules out a data problem before treating the pattern as a sign of fraud.
+- Whether March merchandise revenue is understated by the missing stores' sales
+  > Total revenue agrees with the ledger, and the other stores show extra March sales, so the pattern does not by itself suggest that revenue is understated.
+- Whether to propose an adjustment for the 14 stores' estimated March sales
+  > Proposing an adjustment before understanding the cause would treat a possible data problem as a misstatement.
+
+Validating data is a prerequisite to any audit data analytic, and when an analysis produces odd results, the auditor considers whether a data problem, rather than a misstatement, is the cause. Open stores with no March sales, alongside unusually high March sales elsewhere and a total that agrees with the ledger, suggest sales coded to the wrong stores or a flaw in the extraction. The auditor resolves that first and evaluates only results that survive the data check as possible misstatements.
+
+</MultipleChoice>
 
 ---
 

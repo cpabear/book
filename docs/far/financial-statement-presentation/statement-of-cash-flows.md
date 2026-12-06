@@ -163,6 +163,32 @@ Investing outflows of \$180,000 (\$150,000 + \$30,000) less investing inflows of
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bruin Community Foundation, a nongovernmental, not-for-profit entity, received the following cash contributions during Year 2:
+
+| Contribution | Amount |
+|---|---:|
+| Gifts with no donor restrictions | \$400,000 |
+| Gift the donor restricted to building a new community center | 250,000 |
+| Gift the donor requires to be held as a permanent endowment | 500,000 |
+| Gift the donor restricted to the current year's literacy program | 60,000 |
+
+What amount should Bruin report as financing inflows from these contributions in its Year 2 statement of cash flows?
+
+- \$500,000
+  > This counts only the endowment gift. A gift restricted to acquiring a long-lived asset, such as the community center, is also restricted for a long-term purpose and is a financing inflow.
+- [o] \$750,000
+  > The building gift (\$250,000) and the endowment gift (\$500,000) are restricted by their donors for long-term purposes, so both are financing inflows.
+- \$810,000
+  > This adds the literacy program gift. Its restriction is for a current operating purpose, not a long-term one, so the cash is an operating inflow.
+- \$1,210,000
+  > This treats every contribution as financing. Gifts without donor restrictions, like gifts for current programs, are operating inflows.
+
+Not-for-profit entities use the same three sections as businesses, with one notable difference: cash contributions that donors restrict for long-term purposes, such as acquiring a building or adding to an endowment, are financing inflows. Bruin reports \$250,000 + \$500,000 = \$750,000 in financing. The \$400,000 of unrestricted gifts and the \$60,000 for the current year's program are operating inflows.
+
+</MultipleChoice>
+
 ---
 
 ## The Indirect Method {/* #the-indirect-method */}
@@ -305,6 +331,32 @@ Cash paid to suppliers = cost of goods sold + increase in inventory - increase i
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Kodiak Corp. reported the following for Year 2:
+
+| Item | Amount |
+|---|---:|
+| Sales revenue | \$800,000 |
+| Increase in accounts receivable | 30,000 |
+| Decrease in unearned revenue | 12,000 |
+| Increase in inventory | 20,000 |
+
+What amount should Kodiak report as cash received from customers for Year 2 under the direct method?
+
+- [o] \$758,000
+  > Sales of \$800,000, less the \$30,000 increase in receivables (sales not yet collected) and the \$12,000 decrease in unearned revenue (revenue earned from cash collected in an earlier year).
+- \$770,000
+  > This leaves out the change in unearned revenue. Part of Year 2 revenue was earned from advances collected in earlier years, so less cash came in than the revenue shows.
+- \$782,000
+  > This adds the \$12,000 decrease in unearned revenue. A decrease means some revenue was earned from cash collected earlier, so it is subtracted.
+- \$818,000
+  > This adds the \$30,000 increase in receivables. Sales that customers have not yet paid for brought in no cash, so the increase is subtracted.
+
+Cash received from customers = revenue - increase in accounts receivable + increase in unearned revenue. Unearned revenue decreased, so its change enters as a negative number: \$800,000 - \$30,000 + (-\$12,000) = \$758,000. The increase in inventory belongs in cash paid to suppliers, not here.
+
+</MultipleChoice>
+
 ---
 
 ## A Complete Statement {/* #a-complete-statement */}
@@ -341,6 +393,23 @@ Cash paid to suppliers = cost of goods sold + increase in inventory - increase i
 | **Cash and cash equivalents, end of year** | **\$180,000** |
 
 Notice that the \$5,000 loss on the equipment is added back in operating activities while the \$15,000 of proceeds appears in investing. Cash flows are generally reported **gross**: the purchase and the sale of equipment are separate lines, not netted.
+
+<MultipleChoice>
+
+During Year 2, Kodiak Corp. bought new delivery trucks for \$90,000 in cash. It also sold old trucks with a carrying amount of \$22,000 for \$16,000 in cash and reported the \$6,000 loss on the sale in net income. Kodiak uses the indirect method. For the sale of the old trucks, what amounts should Kodiak report as an adjustment to net income in operating activities and as an investing inflow, respectively?
+
+- (\$6,000); \$16,000
+  > This deducts the loss as if it were a gain. The loss reduced net income without using any cash, so it is added back.
+- \$0; \$16,000
+  > This leaves the loss in net income. The full \$16,000 of proceeds is reported in investing, so without the add-back, operating cash flows would be understated by \$6,000.
+- [o] \$6,000; \$16,000
+  > The \$6,000 loss is added back in operating activities, and the \$16,000 of cash received is the investing inflow.
+- \$6,000; \$22,000
+  > This reports the trucks' carrying amount as the inflow. The investing inflow is the cash actually received for them.
+
+Under the indirect method, the \$6,000 loss is added back to net income because it reduced income without using cash, and the \$16,000 of proceeds is an investing inflow. Cash flows are reported gross, so Kodiak's investing section shows the \$90,000 purchase of trucks and the \$16,000 of proceeds on separate lines, not a net outflow of \$74,000.
+
+</MultipleChoice>
 
 ---
 
@@ -380,6 +449,33 @@ Grizzly Inc. uses the indirect method. For Year 2, it reported interest expense 
   > This includes the \$5,000 of capitalized interest. The disclosure is net of amounts capitalized; cash paid for capitalized interest is part of the warehouse's cost, an investing outflow.
 
 Cash paid for interest, net of amounts capitalized, is \$50,000 - \$4,000 - (\$9,000 - \$6,000) = \$43,000. Under the indirect method, interest paid is buried in net income, so it is disclosed separately, along with income taxes paid. Start from interest expense, take out noncash amortization, and adjust for the change in interest payable.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. had the following transactions during Year 2:
+
+| Transaction | Amount |
+|---|---:|
+| Bonds payable converted into common stock, at carrying amount | \$300,000 |
+| Equipment acquired under a finance lease | 80,000 |
+| Building bought for \$100,000 in cash and a \$400,000 mortgage note to the seller | 500,000 |
+| 10% stock dividend distributed, at fair value | 50,000 |
+| Land bought for cash | 70,000 |
+
+What total amount should Grizzly disclose as significant noncash investing and financing activities for Year 2?
+
+- \$380,000
+  > This leaves out the building's \$400,000 mortgage note. The part of a purchase that the seller finances moves no cash and is disclosed; only the \$100,000 paid is an investing outflow.
+- \$480,000
+  > This leaves out the bond conversion. Converting debt into stock is a significant noncash financing activity, disclosed even though no cash changed hands.
+- \$700,000
+  > This leaves out the finance lease. Acquiring equipment by taking on a lease liability is a noncash investing and financing activity.
+- [o] \$780,000
+  > The bond conversion (\$300,000), the equipment acquired under the finance lease (\$80,000), and the part of the building financed by the mortgage note (\$400,000).
+
+Significant noncash investing and financing activities are left out of the statement itself and disclosed in a supplemental schedule or in the notes: \$300,000 + \$80,000 + \$400,000 = \$780,000. The \$100,000 paid for the building and the \$70,000 paid for the land are investing outflows in the statement. The stock dividend only moves amounts within equity, so it is not reported at all.
 
 </MultipleChoice>
 

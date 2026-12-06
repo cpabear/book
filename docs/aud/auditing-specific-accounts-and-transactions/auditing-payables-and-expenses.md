@@ -41,6 +41,23 @@ The risk here is a second payment of a valid invoice. The control that addresses
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co.'s production department requisitioned 1,200 units of a part, and purchasing issued a purchase order for 1,000 units at \$8.00 each. The receiving report shows that 950 units arrived in good condition. The vendor's invoice bills 1,000 units at \$8.20 each, and purchasing confirms that \$8.00 is the agreed price. If the accounts payable clerk performs the three-way match properly, what amount should be approved for payment?
+
+- [o] \$7,600
+  > The 950 units actually received, at the \$8.00 price the purchase order authorized: 950 × \$8.00 = \$7,600.
+- \$7,790
+  > This pays for the units received but at the invoice price of \$8.20. The invoice price disagrees with the purchase order, and purchasing confirmed that \$8.00 is the agreed price.
+- \$8,000
+  > This pays for the 1,000 units ordered. Only 950 units arrived, so the receiving report limits the payment.
+- \$8,200
+  > This pays the invoice as billed, skipping the match. The invoice overstates both the quantity received and the agreed price.
+
+The three-way match compares the purchase order (what was authorized, at what price), the receiving report (what actually arrived), and the vendor invoice (what the vendor is billing). All three must agree on items, quantities, and prices, and any difference is resolved before payment. Bear should pay for the 950 units received at the agreed \$8.00, or \$7,600. The 1,200-unit requisition is the internal request that led to the order; it does not change what Bear owes.
+
+</MultipleChoice>
+
 ---
 
 ## The Search for Unrecorded Liabilities {/* #the-search-for-unrecorded-liabilities */}
@@ -130,6 +147,23 @@ For payables, the main risk is understatement, so confirmations address complete
 
 Purchases cutoff works exactly as described in [Auditing Inventory and Cost of Sales](./auditing-inventory-and-cost-of-sales.md): goods received before year-end should be recorded as purchases and payables, and goods received after year-end should not.
 
+<MultipleChoice>
+
+While reviewing Grizzly Inc.'s repairs and maintenance expense for Year 1, the auditor finds a \$90,000 charge for a new roof on Grizzly's warehouse that extends the building's useful life by ten years. The charge agrees with the contractor's invoice, which Grizzly recorded in November, when the work was completed, and paid in December. Which assertion does this review of the expense account primarily address?
+
+- Occurrence
+  > Occurrence asks whether a recorded transaction really happened. The roof was installed and billed, so the charge is real; the question is which account it belongs in.
+- Completeness
+  > Completeness asks whether all transactions were recorded. The roof was recorded, and reviewing recorded expenses cannot find an omitted one.
+- [o] Classification
+  > Reviewing expense accounts for items that belong elsewhere, such as capital expenditures charged to repairs, tests whether transactions are recorded in the proper accounts.
+- Accuracy, valuation, and allocation
+  > This assertion concerns whether amounts are recorded correctly, tested by recalculating accruals and vouching amounts. The \$90,000 agrees with the invoice; the problem is the account, not the amount.
+
+The auditor reviews expense accounts for items that belong elsewhere, a test of classification. A cost that extends an asset's useful life should be capitalized, so the \$90,000 roof belongs in property, plant, and equipment rather than in repairs and maintenance. The charge is real, agrees with the invoice, and was recorded in the period the work was done, so occurrence, accuracy, and cutoff are not the issue.
+
+</MultipleChoice>
+
 ### Testing Expenses {/* #testing-expenses */}
 
 Most expense accounts are tested with a mix of **analytical procedures** and **tests of details**. The auditor compares each expense by month and against the prior year and the budget, and investigates fluctuations that the auditor's understanding of the business does not explain. Expenses that can be predicted, such as rent under a lease or depreciation, are often tested by recalculation. The auditor also examines large or unusual entries, vouching them to invoices and approvals, and tests **prepaid expenses** and **accrued liabilities** together with the expense accounts they affect.
@@ -141,3 +175,20 @@ Data analytics makes some expenditure tests far more powerful. The auditor can s
 For accounts payable, the primary concern is **completeness** (understatement); for accounts receivable, it is **existence** (overstatement). Vouching recorded payables tests existence and will never find an unrecorded liability. To test completeness, the auditor must start outside the payables records.
 
 :::
+
+<MultipleChoice>
+
+The auditor of Panda Industries is concerned that an employee in accounts payable has set up a fictitious vendor and is paying it for services Panda never received. The auditor has electronic access to Panda's master files and to all of its disbursement records for the year. Which data analytic test would most likely detect this scheme?
+
+- Scanning disbursements for matching vendor, amount, and invoice number
+  > This test finds duplicate payments of the same invoice. A fictitious vendor's invoices are each new, so they would not repeat.
+- Comparing each month's expenses with the prior year and the budget
+  > A monthly comparison can flag an unexplained fluctuation, but steady payments to a fictitious vendor can blend in with normal spending, and the test does not point to a vendor.
+- Recalculating rent expense from the terms of Panda's leases
+  > Recalculation suits predictable expenses such as rent. It does not test payments to other vendors.
+- [o] Matching vendor addresses and bank accounts to employee records
+  > An employee who creates a fictitious vendor often uses his or her own address or bank account, so comparing the vendor master file with the employee master file can flag the vendor.
+
+Data analytics lets the auditor test every disbursement and every vendor rather than a sample. To find fictitious vendors, the auditor compares the vendor master file with the employee master file, looking for vendors that share an address or bank account with an employee. Scanning for the same vendor, amount, and invoice number finds duplicate payments, a different problem, and analytical comparisons and recalculations are not aimed at a particular vendor.
+
+</MultipleChoice>

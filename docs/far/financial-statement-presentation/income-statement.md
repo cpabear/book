@@ -27,6 +27,33 @@ Dr. Accumulated depreciation[ca]  30,000
 
 It also helps to see expenses as **expired costs**. A cost that still has future benefit, such as prepaid insurance, inventory, or equipment, is an asset on the balance sheet. When the benefit is used up, the cost expires and moves to the income statement as an expense: insurance expense, cost of goods sold, or depreciation.
 
+<MultipleChoice>
+
+Polar Co., a manufacturer, had the following items in Year 2:
+
+| Item | Amount |
+|---|---:|
+| Sales revenue | \$800,000 |
+| Interest revenue | 10,000 |
+| Proceeds from selling a delivery truck with a carrying amount of \$15,000 | 22,000 |
+| Cash received from customers in advance for goods to be shipped in Year 3 | 20,000 |
+| Proceeds from issuing common stock | 100,000 |
+
+What total amount of revenues and gains should Polar report in its Year 2 income statement?
+
+- [o] \$817,000
+  > Sales revenue and interest revenue, plus the \$7,000 gain on the truck, reported net.
+- \$832,000
+  > This reports the full \$22,000 proceeds from the truck. A sale of equipment is peripheral to Polar's operations, so only the \$7,000 gain is reported.
+- \$837,000
+  > This includes the customer advances. Polar has not yet delivered the goods, so the cash is unearned revenue, a liability, until it ships them.
+- \$917,000
+  > This includes the stock issuance. Issuing stock is an investment by owners, which increases equity but is neither a revenue nor a gain.
+
+Revenues and gains are \$800,000 + \$10,000 + (\$22,000 - \$15,000) = \$817,000. Revenues are reported gross, but gains and losses are reported net, so the truck sale shows only the excess of the proceeds over its carrying amount.
+
+</MultipleChoice>
+
 ---
 
 ## Single-Step and Multiple-Step Formats {/* #single-step-and-multiple-step-formats */}
@@ -119,6 +146,48 @@ What amount should Kodiak report as operating income in its Year 2 multiple-step
 | **Income before income taxes** | **170,000** |
 | Income tax expense | (42,500) |
 | **Net income** | **\$127,500** |
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc., a manufacturer, reports the following for Year 2:
+
+| Item | Amount |
+|---|---:|
+| Net sales | \$1,500,000 |
+| Cost of goods sold | 900,000 |
+| Selling, general, and administrative expenses | 350,000 |
+| Impairment loss on a machine held for use | 40,000 |
+| Gain on sale of a warehouse | 25,000 |
+| Interest expense | 30,000 |
+| Dividend revenue | 8,000 |
+
+What amount should Grizzly report as operating income in its Year 2 multiple-step income statement?
+
+- \$210,000
+  > This moves the gain on the warehouse below operating income. A gain or loss on the sale of property, plant, and equipment is included in operating income when the statement presents that subtotal.
+- \$213,000
+  > This is income before income taxes, which also includes the interest expense and the dividend revenue. Both are reported below operating income.
+- [o] \$235,000
+  > Net sales less cost of goods sold, selling, general, and administrative expenses, and the impairment loss, plus the gain on the warehouse.
+- \$250,000
+  > This reports both the impairment loss and the gain below operating income. Impairment losses on assets held for use and gains and losses on sales of property, plant, and equipment are operating items.
+
+| Grizzly Inc. | Year 2 |
+|---|---:|
+| Net sales | \$1,500,000 |
+| Cost of goods sold | (900,000) |
+| **Gross profit** | **600,000** |
+| Selling, general, and administrative expenses | (350,000) |
+| Impairment loss on machine | (40,000) |
+| Gain on sale of warehouse | 25,000 |
+| **Operating income** | **235,000** |
+| Interest expense | (30,000) |
+| Dividend revenue | 8,000 |
+| **Income before income taxes** | **\$213,000** |
+
+ASC 360 requires gains and losses on the sale of property, plant, and equipment, and impairment losses on assets held for use, to be included in operating income whenever that subtotal is presented. Interest and dividends are nonoperating.
 
 </MultipleChoice>
 
@@ -230,6 +299,31 @@ The division's net assets are written down from \$1,500,000 to fair value less c
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Grizzly Inc. issues quarterly financial statements. On September 30, Year 2, its outdoor gear division met the held-for-sale criteria and qualified as a discontinued operation. The division's net assets had a carrying amount of \$900,000 and a fair value less costs to sell of \$780,000, so Grizzly recognized a \$120,000 impairment loss in the third quarter. The division was still unsold at December 31, Year 2, when its fair value less costs to sell was \$940,000. Apart from the remeasurement, the carrying amount of the division's net assets did not change during the fourth quarter. What amount of gain should Grizzly recognize in discontinued operations in the fourth quarter of Year 2?
+
+- \$0
+  > This applies the rule for assets held for use, whose impairment losses may not be reversed. For assets held for sale, increases in fair value less costs to sell are recognized as gains, up to the losses previously recognized.
+- \$40,000
+  > This recognizes only the part of the increase above the \$900,000 carrying amount before the impairment. That is the part the limit excludes; the gain is the recovery of the earlier \$120,000 loss.
+- [o] \$120,000
+  > The \$160,000 increase in fair value less costs to sell is limited to the \$120,000 of impairment losses previously recognized.
+- \$160,000
+  > This recognizes the whole increase. The gain cannot exceed the cumulative losses previously recognized, so the division cannot be written up above its \$900,000 carrying amount before the impairment.
+
+Fair value less costs to sell rose from \$780,000 to \$940,000, an increase of \$160,000, but the gain is limited to the \$120,000 impairment loss recognized in the third quarter:
+
+```journal
+Dec 31, Year 2
+Dr. Net assets of discontinued component[a]          120,000
+    Cr. Gain on recovery (discontinued operations)[g]    120,000
+```
+
+The division's net assets return to \$900,000, the lower of their carrying amount before the impairment and their fair value less costs to sell.
+
+</MultipleChoice>
+
 ---
 
 ## Expense Disaggregation Disclosures (ASU 2024-03) {/* #expense-disaggregation-disclosures-asu-2024-03 */}
@@ -337,6 +431,39 @@ Dr. Foreign currency transaction loss[lo] 6,000
 ```
 
 When the customer pays on February 1, Year 2, Panda receives \$146,000 for a receivable carried at \$142,000 and reports a \$4,000 gain in Year 2. The sales revenue stays at \$148,000; exchange rate changes after the sale are transaction gains and losses, not revenue.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On December 1, Year 2, Grizzly Inc., whose functional currency is the U.S. dollar, bought inventory from a British supplier for 40,000 pounds, payable on February 1, Year 3. The exchange rates were:
+
+| Date | U.S. dollars per pound |
+|---|---:|
+| December 1, Year 2 | \$1.25 |
+| December 31, Year 2 | 1.30 |
+| February 1, Year 3 | 1.28 |
+
+The inventory was still on hand at December 31, Year 2, and its net realizable value exceeded its cost. What amounts should Grizzly report for this inventory and the related accounts payable in its December 31, Year 2, balance sheet, respectively?
+
+- \$50,000; \$50,000
+  > This leaves the payable at the rate on the purchase date. A payable denominated in a foreign currency is a monetary item, remeasured at the spot rate at each balance sheet date.
+- [o] \$50,000; \$52,000
+  > The inventory stays at its historical cost (40,000 pounds × \$1.25), and the payable is remeasured at the year-end rate (40,000 pounds × \$1.30).
+- \$52,000; \$50,000
+  > This treats the inventory as the monetary item and the payable as the nonmonetary one. It is the other way around: the inventory stays at the historical rate and the payable is remeasured.
+- \$52,000; \$52,000
+  > This remeasures the inventory too. Inventory is a nonmonetary item, so it stays at the rate on the purchase date; the exchange rate change is a transaction loss on the payable.
+
+Grizzly records the purchase at \$50,000. At December 31, Year 2, the pound has strengthened, so the payable costs more dollars:
+
+```journal
+Dec 31, Year 2
+Dr. Foreign currency transaction loss[lo]   2,000
+    Cr. Accounts payable[l]                 2,000
+```
+
+The \$2,000 loss is in Year 2 net income, and the inventory stays at \$50,000. When Grizzly pays \$51,200 (40,000 pounds × \$1.28) on February 1, Year 3, it reports an \$800 gain.
 
 </MultipleChoice>
 

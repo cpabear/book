@@ -24,6 +24,23 @@ A contribution of appreciated property is tax-free under §721, and the partners
 > | Appreciation after contribution (\$50,000, split 50/50) | \$25,000 | \$25,000 |
 > | **Total gain** | **\$225,000** | **\$25,000** |
 
+<MultipleChoice>
+
+Riley contributes land (FMV \$240,000, adjusted basis \$90,000) to Bruin Partners for a one-third interest, and Dana and Sam each contribute \$240,000 of cash for one-third interests. The partnership agreement shares all items equally, and Bruin uses the traditional method under §704(c). Three years later, Bruin sells the land to an unrelated buyer for \$300,000. What amount of the gain on the sale is allocated to Riley?
+
+- \$20,000
+  > This gives Riley only his one-third share of the appreciation after the contribution. The \$150,000 of built-in gain at contribution is allocated to him alone.
+- \$70,000
+  > This splits the whole \$210,000 tax gain equally. Section 704(c) allocates the built-in gain to the contributing partner first.
+- \$150,000
+  > This is only the built-in gain at contribution. Riley also shares in the \$60,000 of appreciation after the contribution, and one-third of it is his.
+- [o] \$170,000
+  > Riley is allocated the \$150,000 built-in gain plus his one-third share of the \$60,000 of appreciation after the contribution.
+
+Bruin's tax gain is \$300,000 - \$90,000 = \$210,000. Under §704(c), the \$150,000 built-in gain at contribution (\$240,000 - \$90,000) goes to Riley. The other \$60,000 arose while the partnership held the land and is shared equally, \$20,000 to each partner. Riley is allocated \$150,000 + \$20,000 = \$170,000, and Dana and Sam \$20,000 each. Because the tax gain exceeds the built-in gain, the ceiling rule does not come into play.
+
+</MultipleChoice>
+
 ### Section 704(c) Methods {/* #section-704c-methods */}
 
 The built-in gain also affects depreciation. A partnership keeps two sets of numbers for contributed property: **book** amounts based on FMV at contribution, and **tax** amounts based on the carryover basis. The goal is to give the noncontributing partners tax depreciation equal to their share of book depreciation. When there is not enough tax depreciation to do that, the partnership's choice of method decides what happens.
@@ -159,6 +176,23 @@ A guaranteed payment is fixed without regard to partnership income, so Pat repor
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Riley is a limited partner in Sun Bear Partners, a limited partnership, and takes no part in managing it. In 2026, Sun Bear pays him a \$30,000 guaranteed payment for a consulting project he completes for the partnership, and his distributive share of Sun Bear's ordinary income, after the deduction for that payment, is \$50,000. Sun Bear also distributes \$20,000 of cash to him. What amount of net earnings from self-employment does Riley have from Sun Bear for 2026, before the 92.35% adjustment?
+
+- \$0
+  > This treats a limited partner as never having self-employment income. A limited partner's guaranteed payments for services are still subject to self-employment tax.
+- [o] \$30,000
+  > A limited partner's self-employment income is limited to guaranteed payments for services, so only the \$30,000 payment counts.
+- \$50,000
+  > This reverses the rule, counting the distributive share and leaving out the guaranteed payment. For a limited partner, the payment for services is included and the distributive share is not.
+- \$80,000
+  > This treats Riley as a general partner, who pays self-employment tax on the distributive share as well as on guaranteed payments for services.
+
+Self-employment income from a partnership depends on the kind of partner. A general partner includes both guaranteed payments for services and the distributive share of ordinary income. A limited partner's self-employment income is limited to guaranteed payments for services, so Riley's is \$30,000. His \$50,000 distributive share is still taxable income, just not self-employment income, and the \$20,000 cash distribution reduces his outside basis without affecting either amount.
+
+</MultipleChoice>
+
 ### Nonliquidating Distributions {/* #nonliquidating-distributions */}
 
 | Distribution | Tax result | Planning point |
@@ -188,6 +222,23 @@ Alex's outside basis in Grizzly Partners is \$40,000. In a nonliquidating distri
   > This is the land's FMV, the basis a shareholder takes in property distributed by a corporation. A partner takes a carryover basis, limited by outside basis.
 
 The \$15,000 of cash is less than Alex's \$40,000 outside basis, so he recognizes no gain, and his basis drops to \$25,000. The land then takes the lesser of Grizzly's \$45,000 inside basis or Alex's \$25,000 remaining outside basis, and his outside basis falls to zero. The lower basis defers gain rather than forgiving it: if Alex later sells the land for \$55,000, he recognizes \$30,000 of gain.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2023, Alex contributed land (FMV \$120,000, adjusted basis \$70,000) to Kodiak Partners for a one-third interest. In 2026, when the land is worth \$150,000, Kodiak distributes it to Sam, another partner, in a nonliquidating distribution. Sam's outside basis is \$200,000, and Alex receives nothing in 2026. What amount of gain does Alex recognize in 2026 because of the distribution?
+
+- \$0
+  > This assumes a partner who receives nothing has nothing to report. Distributing contributed property to another partner within 7 years triggers the contributor's precontribution gain.
+- \$30,000
+  > This is the appreciation after the contribution, which is not taxed now. The rule reaches only the built-in gain that existed when Alex contributed the land.
+- [o] \$50,000
+  > The land went to another partner within 7 years of its contribution, so Alex recognizes the \$50,000 of built-in gain that existed when he contributed it.
+- \$80,000
+  > This taxes all of the land's appreciation, before and after the contribution. Alex recognizes only the \$50,000 of precontribution gain.
+
+Under §704(c)(1)(B), when a partnership distributes contributed property to another partner within 7 years of the contribution, the contributing partner recognizes his remaining precontribution gain, here \$120,000 - \$70,000 = \$50,000, even though he receives nothing. The \$30,000 of later appreciation is not taxed now. Alex's outside basis and Kodiak's basis in the land each increase by \$50,000, so the land's inside basis becomes \$120,000, and Sam takes that basis because his outside basis is larger.
 
 </MultipleChoice>
 
@@ -370,6 +421,23 @@ Sam contributes land (FMV \$500,000, adjusted basis \$200,000) to Grizzly Partne
   > This treats the whole parcel as sold. Only the part paid for by the distribution is sold; Sam contributed the other 70%.
 
 A contribution and a related distribution within 2 years are presumed to be a disguised sale under §707(a)(2)(B). When the cash is less than the property's value, the partner sells only part of it: \$150,000 ÷ \$500,000 = 30%. Sam's amount realized is \$150,000 and his basis in the part sold is 30% × \$200,000 = \$60,000, so he recognizes \$90,000 of gain. The other 70% of the land is a tax-free contribution with a carryover basis of \$140,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Dana contributes land (FMV \$400,000, adjusted basis \$160,000) to Bruin Partners. Three years later, Bruin distributes \$120,000 of cash to Dana. The distribution is not a guaranteed payment, and no facts rebut the presumption that applies to its timing. Dana's outside basis just before the distribution is \$160,000, and the land is now worth \$450,000. What amount of gain does Dana recognize on the distribution?
+
+- [o] \$0
+  > A distribution more than 2 years after a contribution is presumed not to be part of a sale, and the \$120,000 of cash is less than Dana's \$160,000 outside basis.
+- \$72,000
+  > This applies the disguised sale rules: a sale of 30% of the land for \$120,000, less 30% of its basis. The presumption of a sale covers only distributions within 2 years.
+- \$120,000
+  > This treats all of the cash as gain, as if Dana had no basis to recover. A cash distribution is tax-free up to the partner's outside basis.
+- \$240,000
+  > This is the whole built-in gain at contribution, as if Dana had sold all of the land. Even a disguised sale would cover only the part paid for by the cash.
+
+A contribution and a distribution more than 2 years apart are presumed not to be a disguised sale, and nothing here rebuts that. The \$120,000 is therefore an ordinary nonliquidating cash distribution: it is less than Dana's \$160,000 outside basis, so she recognizes no gain, and her outside basis falls to \$40,000. Had the cash come within 2 years, she would have been treated as selling 30% of the land (\$120,000 ÷ \$400,000) and would have recognized \$120,000 - \$48,000 = \$72,000 of gain.
 
 </MultipleChoice>
 

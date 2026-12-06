@@ -103,6 +103,23 @@ The key contrast is when structure is imposed. A warehouse, and the marts built 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Inc.'s finance team runs its monthly reports against the company's data warehouse, which holds integrated data from the ERP system, the CRM system, and external market feeds. The reports use only general ledger, budget, and cost center data, and they run slowly against the whole warehouse. Which storage option best meets the finance team's need?
+
+- [o] A finance data mart loaded from the warehouse
+  > A data mart is a subset of the warehouse focused on one function. It holds only the data finance needs, so its reports run faster and are simpler to write.
+- A data lake that holds the finance data in raw form
+  > A lake keeps raw data in its native format and applies structure only when the data is read. It suits exploration, not faster, consistent reporting.
+- A second warehouse loaded directly from the ERP system
+  > A separate warehouse would repeat the ETL work and could disagree with the company's main warehouse. A mart drawn from the warehouse keeps one source.
+- A monthly spreadsheet export of the finance data
+  > A manual export is slow and uncontrolled, and it creates a copy outside the warehouse's controls. It is not a governed store for reporting.
+
+Organizations choose storage by what they need to do with the data. A warehouse holds structured, integrated data from many sources for enterprise-wide reporting; a lake holds raw data for exploration and machine learning; and a data mart is a subset of the warehouse focused on one function or department, such as finance, sales, or HR. A finance mart gives the team only the data it uses, so its reports run faster, and because it is loaded from the warehouse, its figures agree with the rest of the company's reporting.
+
+</MultipleChoice>
+
 ---
 
 ## Database Schemas {/* #database-schemas */}
@@ -220,6 +237,23 @@ The data life cycle runs from creation through storage and active use to archiva
 
 A **relational database** stores data in **tables** of records (rows) and fields (columns), linked through **primary and foreign keys**. The blueprint asks you to examine a database's structure to see whether it applies data integrity rules (entity, referential, and domain integrity, enforced by constraints), uses a data dictionary that agrees with the schema and the data, and normalizes its data so that each fact is stored in one place. The [Relational Databases](./relational-databases.md) chapter teaches all three on a sample Bear Co. database, then works through the examination of a purchasing database with six planted problems.
 
+<MultipleChoice>
+
+An auditor examining Bear Co.'s sales database finds two different invoices, for different customers and amounts, both numbered 5003 in the Invoices table, where InvoiceID is meant to identify each invoice. Which of the following does this finding show the database is not applying?
+
+- [o] Entity integrity
+  > Entity integrity requires every record to have a primary key value that is unique and never NULL. Two invoices sharing 5003 show that the key is not enforced.
+- Referential integrity
+  > Referential integrity requires each foreign key, such as an invoice's CustomerID, to match an existing parent record. Nothing suggests either invoice points to a missing customer; the problem is the invoices' own number.
+- Domain integrity
+  > Domain integrity keeps each value within its field's type, format, and allowed range. 5003 is a valid invoice number; the problem is that it appears twice.
+- Normalization to third normal form
+  > Normalization stores each fact in one place by putting fields in the right tables. A duplicated key is a failure of the key itself, whatever the table's design.
+
+The blueprint asks whether a database applies three integrity rules, enforced by constraints. Entity integrity: every table has a primary key whose values are unique and never NULL. Referential integrity: every foreign key value matches a record in the parent table. Domain integrity: every value fits its field's type, format, and allowed values. Two invoices numbered 5003 break entity integrity, so a payment applied to invoice 5003 could clear the wrong one. Once one invoice is renumbered, declaring InvoiceID the primary key keeps it from happening again.
+
+</MultipleChoice>
+
 ---
 
 ## Structured Query Language (SQL) {/* #structured-query-language-sql */}
@@ -227,6 +261,40 @@ A **relational database** stores data in **tables** of records (rows) and fields
 **Structured Query Language (SQL)** is the standard language for working with relational databases, and the usual way data is extracted from them. A query names the columns to return (`SELECT`), the tables to read (`FROM`, with `JOIN` to combine tables), the rows to keep (`WHERE`), how to group and total them (`GROUP BY` and `HAVING`, with aggregate functions such as `SUM` and `COUNT`), and how to sort the result (`ORDER BY`). String functions such as `UPPER` and `TRIM` clean text so values can be compared.
 
 The blueprint asks you to examine a standard query and decide whether the data it retrieves is **relevant and complete**. That task has enough traps (inner joins that silently drop unmatched rows, `WHERE` conditions that skip missing values, date ranges that lose the last day of the period) that it has its own chapter, [SQL Queries](./sql-queries.md), which works through a sample database with the results of every query.
+
+<MultipleChoice>
+
+An auditor wants a list of the vendors that Kodiak Corp. paid more than \$100,000 in total during Year 2. Kodiak's Payments table has one row per payment, with VendorID, PaymentDate, and Amount. The auditor's query keeps the Year 2 payments, groups them by VendorID, and totals Amount for each vendor. In which clause should the condition that a vendor's total exceed \$100,000 appear?
+
+- `WHERE`
+  > `WHERE` filters individual rows before they are grouped, so it can test only single payments. `WHERE Amount > 100000` would keep payments over \$100,000, not vendors whose payments total that much.
+- `GROUP BY`
+  > `GROUP BY` forms the groups, one per vendor. It names the field to group on and filters nothing.
+- [o] `HAVING`
+  > `HAVING` filters groups after they are totaled, so `HAVING SUM(Amount) > 100000` keeps only the vendors whose payments total more than \$100,000.
+- `ORDER BY`
+  > `ORDER BY` sorts the result. Sorting by total would put the largest vendors first but would still list every vendor.
+
+A query names the columns to return (`SELECT`), the tables to read (`FROM`), the rows to keep (`WHERE`), how to group and total them (`GROUP BY` and `HAVING`), and how to sort the result (`ORDER BY`). Here `WHERE` keeps the Year 2 payments, `GROUP BY VendorID` forms one group per vendor, and `HAVING SUM(Amount) > 100000` keeps the groups whose total exceeds \$100,000. The rule of thumb: `WHERE` filters rows, and `HAVING` filters totals.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co.'s Customers table has a Region field, which is NULL for 40 customers whose region was never recorded. To list every customer outside the East region, an analyst writes `SELECT * FROM Customers WHERE Region <> 'East'`. What happens to the 40 customers with no region?
+
+- The query fails, because Region contains NULL values
+  > NULLs in a field do not cause an error. The query runs and leaves those rows out without warning, which is why the trap is easy to miss.
+- They are left out, because NULL is treated as 'East'
+  > The rows are left out, but not because NULL equals anything. NULL is not 'East' and is not known to differ from it.
+- They are listed, because NULL differs from 'East'
+  > This treats NULL as an ordinary value. A comparison with NULL is neither true nor false but unknown, and `WHERE` keeps only rows whose condition is true.
+- [o] They are left out, as the comparison is unknown
+  > Comparing NULL with 'East' gives unknown, not true, so `WHERE` discards the 40 rows. Adding `OR Region IS NULL` would bring them back.
+
+NULL marks a missing or unknown value. Any comparison with NULL, including `<>`, is neither true nor false but unknown, and `WHERE` keeps only the rows whose condition is true, so the 40 customers drop out of a list meant to cover everyone outside the East. The result looks complete and is not. This is one of the traps the blueprint's relevance and completeness task targets: whenever a filtered field can be empty, ask what the query does with the empty rows, and test for them with `IS NULL`.
+
+</MultipleChoice>
 
 ---
 
@@ -285,6 +353,23 @@ Integrating data means resolving differences in format, duplicates, quality, tim
 ## Business Process Models {/* #business-process-models */}
 
 A **business process model** is a diagram of the steps, decisions, documents, data, and people in a process. The blueprint names three notations: flowcharts, which show the sequence of steps and decisions; data flow diagrams (DFDs), which show how data moves among sources, processes, and data stores; and diagrams in Business Process Model and Notation (BPMN), which show the work of each role in its own lane. It asks you to investigate a model for improvements, such as redundant or re-keyed steps, missing controls, bottlenecks, and duties that should be separated. The [Business Process Models](./business-process-models.md) chapter explains each notation, gives a checklist for reading a model, and works a purchase-to-pay case from the documented process through a walkthrough to an improved design.
+
+<MultipleChoice>
+
+Panda Industries' flowchart of purchasing shows requisitions from all 12 departments flowing to one purchasing manager, who approves each one before a buyer may issue a purchase order. Requisitions now wait an average of six days for approval, and urgent orders are often placed by phone outside the system. Which improvement best addresses the problem the model shows?
+
+- Add a controller's approval of every requisition as well
+  > A second approval adds a second queue. The model shows too much waiting at one step, not too little control.
+- [o] Approve small, in-budget requisitions by rule in the system
+  > Many flows converging on one person is a bottleneck. Routing work by rules, with small requisitions within budget approved by the system, shortens the queue and leaves the manager the larger ones.
+- Let the buyers approve the requisitions they will order
+  > Buyer approval would end the wait, but it would combine authorizing a purchase with placing it, a segregation of duties conflict.
+- Have the buyers log each requisition in a tracking spreadsheet
+  > A spreadsheet log repeats data already in the system and adds work. It tracks the queue without shortening it.
+
+Investigating a model means asking of each step whether it adds value, whether it is controlled, and whether it could be done faster, cheaper, or with less risk. Twelve departments' requisitions converging on one approver is a bottleneck, and the phone orders show its cost: work escapes the system and its controls. The typical improvements are to add capacity, automate, or route work by rules. Approving small requisitions within budget by rule, perhaps with a delegate for the manager, relieves the bottleneck while keeping the manager's approval where it matters.
+
+</MultipleChoice>
 
 ---
 

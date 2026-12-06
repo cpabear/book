@@ -18,6 +18,23 @@ Before planning in earnest, the auditor performs three preliminary activities at
 
 These steps make sure there are no issues, such as a threat to independence or doubts about management's integrity, that would make the auditor unwilling to proceed. The [Engagement Acceptance and Terms](../ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms.md) chapter covers them in detail.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is beginning its fourth annual audit of Grizzly Inc., a nonissuer. Grizzly's year-end and its senior management are the same as last year. Which of the following is one of the preliminary engagement activities the firm performs at the start of this engagement?
+
+- Setting materiality for the financial statements as a whole
+  > Materiality is one of the significant factors considered in establishing the overall audit strategy, which comes after the preliminary activities.
+- [o] Evaluating whether the firm remains independent of Grizzly
+  > Evaluating compliance with ethical requirements, including independence, is one of the three preliminary engagement activities, performed at the start of every engagement, new or recurring.
+- Selecting the customer balances to confirm at year-end
+  > Choosing the items for a substantive procedure is part of the audit plan, which sets out the nature, timing, and extent of further audit procedures.
+- Obtaining written representations from Grizzly's management
+  > Written representations come at the end of the audit, dated as of the date of the auditor's report, not at the start of the engagement.
+
+At the start of each engagement, including a recurring one, the auditor performs three preliminary activities: procedures on the continuance of the client relationship and the engagement, an evaluation of compliance with ethical requirements, including independence, and establishing an understanding of the terms of the engagement. These make sure nothing, such as a threat to independence or doubts about management's integrity, would make the auditor unwilling to proceed. Only then does the auditor set the overall audit strategy, which includes materiality, and the audit plan, which includes the selection of items to test.
+
+</MultipleChoice>
+
 ---
 
 ## Overall Audit Strategy and Audit Plan {/* #overall-audit-strategy-and-audit-plan */}
@@ -68,6 +85,23 @@ The overall audit strategy sets the scope, timing, and direction of the audit: w
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+The overall audit strategy and audit plan for Panda Industries were documented in September, with Panda's three domestic plants in scope. During interim fieldwork in November, the auditor learns that Panda bought a manufacturing company in another country in October. How should the auditor respond?
+
+- Leave both unchanged and audit the new subsidiary next year
+  > The subsidiary's results since October and its year-end balances are part of this year's consolidated statements. Ignoring them would leave part of the statements unaudited.
+- Revise the audit plan only, since the strategy is fixed once set
+  > The strategy is not fixed. A new foreign subsidiary changes the scope (the components to be covered) and may change the resources needed, such as a component auditor, both strategy matters.
+- Revise the strategy only, since the detailed plan follows from it
+  > A new component also needs specific procedures on its balances, and those belong in the audit plan. Both documents are updated.
+- [o] Revise the strategy and the plan as needed for the acquisition
+  > Planning is iterative. The strategy is revised for the new scope and resources, and the plan for the procedures the new subsidiary needs.
+
+Planning does not end when fieldwork begins. The auditor revises the overall audit strategy and the audit plan whenever new information changes its view of the engagement or its risks. Here the acquisition adds a component in another country, which changes the scope of the audit and may call for a component auditor or more experienced staff (strategy), and it adds balances that need risk assessment and further audit procedures of their own (plan). The auditor documents both changes.
+
+</MultipleChoice>
+
 ---
 
 ## Planning Materials: Starting From Last Year {/* #planning-materials-starting-from-last-year */}
@@ -97,6 +131,23 @@ Before fieldwork begins, the auditor of Polar Inc., a nonissuer, meets with Pola
   > Naming the accounts to be confirmed in advance could let someone alter those accounts or intercept the requests. Detailed procedures stay out of the overview.
 
 The auditor communicates an overview of the planned scope and timing of the audit to those charged with governance, including the significant risks identified. The overview stays general: communicating the nature and timing of detailed procedures could make them predictable and reduce their effectiveness, a particular concern when some of those charged with governance are also part of management.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In planning the Year 2 audit of Bear Co., the senior prepares a client assistance request list. Which of the following items belongs on that list?
+
+- [o] Year-end bank reconciliations, with an owner and due date
+  > The client assistance request list sets out the schedules, reconciliations, and documents the client will prepare for the auditor, with an owner and a due date for each.
+- The hours budgeted for each audit area and staff level
+  > Planned hours by area and staff level make up the time budget, the auditor's own tool for managing the engagement, not a request to the client.
+- The planned materiality for the financial statements as a whole
+  > Materiality is the auditor's judgment, set in the overall audit strategy. It is not something the client prepares.
+- The auditor's assessment of the fraud risks in revenue
+  > Risk assessments are the auditor's own work, not schedules for the client to prepare. Sharing the details of the auditor's response could also make its procedures predictable.
+
+Two documents keep the audit plan practical. The client assistance request list, often called a PBC ("prepared by client") list, names the schedules, reconciliations, and documents the client will provide, with an owner and a due date for each, so the work is ready when the auditor needs it. The time budget sets the hours for each area and staff level, built from last year's actual hours and adjusted for changes. Materiality and risk assessments are the auditor's own judgments, recorded in the strategy and plan, not items the client prepares.
 
 </MultipleChoice>
 
@@ -149,6 +200,23 @@ Under AU-C 220, as revised by SAS 146, the engagement partner takes overall resp
 
 **Example:** Cub Entertainment is a small private company with simple operations, so its audit plan is lean: a small team and a short timeline. Grizzly Inc. is a multinational manufacturer with foreign subsidiaries, complex supply chains, and significant estimates. Its planning is far more extensive, including component auditors and specialists.
 
+<MultipleChoice>
+
+Panda Industries, a nonissuer, engaged Honeycomb & Hollow LLP to audit its financial statements for the year ended December 31, Year 2. Another firm audited Panda's Year 1 statements. Panda operates from a single location, has no subsidiaries, and is not in a regulated industry. Which planning consideration arises mainly because this is Honeycomb's first audit of Panda?
+
+- Coordinating the work of component auditors
+  > Component auditors matter when a group has multiple components. Panda has no subsidiaries and a single location.
+- Assigning specialists in industry regulation
+  > Specialized regulatory requirements come with highly regulated industries, such as banking and health care, and Panda is not in one.
+- Testing controls to support a reliance strategy
+  > Whether to rely on controls depends on the auditor's evaluation of internal control, not on whether the engagement is new.
+- [o] Performing procedures on the opening balances
+  > First-year audits need more planning, including procedures on opening balances, because the auditor has no audit of its own from the prior year to build on.
+
+Recurring engagements build on prior knowledge. In a first-year audit, the auditor lacks that knowledge and must obtain evidence that the opening balances, which another firm audited, do not contain misstatements that materially affect the current year's statements, and that accounting policies have been applied consistently. That calls for more planning. Panda's single location, lack of subsidiaries, and unregulated industry rule out the other planning factors.
+
+</MultipleChoice>
+
 ---
 
 ## Audit Documentation Basics {/* #audit-documentation-basics */}
@@ -185,6 +253,23 @@ Honeycomb & Hollow LLP audits the financial statements of Bear Co., a nonissuer,
   > This is the end of the 5-year minimum retention period for nonissuer documentation. Assembly must be completed much sooner, within 60 days of the report release date.
 
 For a nonissuer, AU-C 230 sets the documentation completion date no later than 60 days after the report release date, March 15 + 60 days = May 14, Year 2. After that date, nothing may be deleted or discarded before the end of the retention period, at least 5 years from the report release date. For an issuer, the PCAOB's AS 1000 requires assembly within 14 days of the report release date and retention for 7 years.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Kodiak Corp., a recurring client, and is organizing its documentation for the Year 2 audit. Which of the following would Honeycomb most likely keep in the permanent file rather than the current file?
+
+- [o] Kodiak's long-term debt agreement and its covenants
+  > A debt agreement that runs for years has continuing significance, so it is kept in the permanent file and consulted each year, for example to test covenant compliance.
+- The lead schedule for year-end accounts receivable
+  > A lead schedule summarizes this year's balance and the audit work on it, so it belongs in the current file.
+- Management's signed representation letter for Year 2
+  > The representation letter covers the year being audited, so it belongs in the current file with the rest of this year's evidence.
+- Customer confirmation replies received for Year 2
+  > Confirmations are evidence about this year's balances and belong in the current file.
+
+The current file holds the documentation for this year's audit, such as the trial balance, lead schedules, audit programs, confirmations, adjusting entries, and the representation letter. The permanent file holds information of continuing significance carried from year to year, such as articles of incorporation, bylaws, organizational charts, long-term contracts and debt agreements, and prior internal control documentation.
 
 </MultipleChoice>
 
@@ -238,6 +323,23 @@ The auditor of Grizzly Inc. selects a sample of entries recorded in the sales jo
   > Rights and obligations is an assertion about account balances, such as whether Grizzly owns its receivables. It does not address whether recorded sales took place.
 
 The direction of the test decides the assertion. Vouching starts from an entry in the records and looks for the evidence behind it, so it addresses whether recorded transactions occurred and pertain to the entity. Tracing starts from source documents and follows them into the records, so it addresses completeness. A sales journal entry with no shipping document behind it would suggest a fictitious sale, an occurrence problem.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+During Year 2, Polar Inc. sold a group of its customer accounts to a finance company without recourse. At December 31, Year 2, the auditor reads the sale agreements and compares the accounts sold with Polar's year-end receivables listing to see whether any of them are still included. Which assertion does this procedure primarily address?
+
+- Completeness
+  > Completeness asks whether every receivable Polar is owed has been recorded. This procedure looks for items that should not be on the listing, the opposite concern.
+- Existence
+  > A sold account still exists, because the customer still owes the money. The question is to whom: once sold, it is the finance company's asset, not Polar's.
+- [o] Rights and obligations
+  > Comparing the accounts sold with the listing tests whether Polar holds the rights to the receivables it reports. Accounts sold without recourse belong to the buyer.
+- Accuracy, valuation, and allocation
+  > Valuation concerns whether receivables are stated at the amount expected to be collected, after the allowance for credit losses. Ownership is a separate question.
+
+The rights and obligations assertion is that the entity holds the rights to its recorded assets and that its recorded liabilities are its obligations. Receivables that were sold raise exactly this question: the customer still owes the amount, but the right to collect it belongs to the buyer. Reading the sale agreements and comparing them with the year-end listing tests whether Polar reports only receivables it owns.
 
 </MultipleChoice>
 

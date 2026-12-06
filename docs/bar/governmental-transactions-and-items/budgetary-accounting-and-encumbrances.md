@@ -52,6 +52,23 @@ An overexpenditure is spending above an appropriation at the legal level of budg
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear City's water utility, an enterprise fund, finds that its costs for treatment chemicals and power rise and fall with the volume of water it treats. Which type of budget is best suited to controlling these costs?
+
+- A fixed budget recorded in the ledger with appropriations
+  > Fixed budgets with recorded appropriations suit governmental funds, where the appropriation is a legal dollar ceiling. A fixed ceiling does not adjust when demand drives costs up or down.
+- A capital budget for the life of the treatment plant
+  > A capital budget authorizes long-term projects such as buildings and plants. It does not control the day-to-day operating costs of treating water.
+- A line-item budget with a dollar ceiling for each object
+  > A line-item budget organizes spending by type, but a fixed ceiling for chemicals would be too low in a busy year and too high in a slow one.
+- [o] A flexible budget tied to the volume of water treated
+  > A flexible budget adjusts the allowed costs to the level of activity, which suits proprietary funds, where demand drives costs.
+
+Governmental funds use fixed budgets: the appropriation is a legal ceiling, recorded in the ledger. Proprietary funds such as a water utility are controlled by the revenues they earn rather than by appropriations, and they generally do not record their budgets. Because their costs move with demand, a flexible budget, which adjusts allowed costs to the volume of activity, is the better tool for controlling them.
+
+</MultipleChoice>
+
 ---
 
 ## Budgetary Accounts and the Budget Entry {/* #budgetary-accounts-and-the-budget-entry */}
@@ -74,6 +91,23 @@ $$
 
 A positive result is a planned surplus and is credited. A negative result is a planned deficit and is debited.
 
+<MultipleChoice>
+
+Grizzly County records its general fund budget, which includes an expected transfer in from a special revenue fund and an authorized transfer out to the debt service fund. Which of the following budgetary accounts normally has a debit balance?
+
+- [o] Estimated Other Financing Sources
+  > Expected inflows, Estimated Revenues and Estimated Other Financing Sources, are recorded as debits in the budget entry, so they normally have debit balances.
+- Estimated Other Financing Uses
+  > Authorized outflows, Appropriations and Estimated Other Financing Uses, are recorded as credits, so this account normally has a credit balance.
+- Appropriations
+  > Appropriations are the legal ceiling on expenditures. They are credited when the budget is recorded and normally have a credit balance.
+- Budgetary Fund Balance Reserved for Encumbrances
+  > This account is credited when a purchase order is issued, as the offset to Encumbrances, so it normally has a credit balance.
+
+The budget entry records expected inflows as debits and authorized outflows as credits, with Budgetary Fund Balance as the balancing figure. Estimated Revenues and Estimated Other Financing Sources therefore normally have debit balances, and Appropriations and Estimated Other Financing Uses have credit balances. Budgetary Fund Balance Reserved for Encumbrances, credited when purchase orders are issued, also has a credit balance.
+
+</MultipleChoice>
+
 ### Example: Original Budget With a Surplus {/* #example-original-budget-with-a-surplus */}
 
 Bear City adopts a General Fund budget with estimated revenues of \$5,000,000 and appropriations of \$4,800,000. The planned surplus of \$200,000 is credited to Budgetary Fund Balance.
@@ -85,6 +119,23 @@ Cr. Budgetary Fund Balance[bud] 200,000
 ```
 
 None of these accounts records a real transaction. Estimated Revenues is a plan, not cash collected, and Appropriations is authority to spend, not spending. Actual revenues and expenditures are recorded separately as they occur.
+
+<MultipleChoice>
+
+Bear City's general fund had fund balance of \$1,000,000 at January 1, Year 2. The city recorded a Year 2 budget with estimated revenues of \$5,000,000 and appropriations of \$4,800,000. During Year 2, actual revenues were \$5,100,000 and actual expenditures were \$4,750,000. There were no other financing sources or uses and no encumbrances. What amount should Bear City report as fund balance in its December 31, Year 2, general fund balance sheet?
+
+- \$1,200,000
+  > This adds the budgeted surplus of \$200,000 instead of the actual results. Fund balance changes only with actual revenues and expenditures.
+- \$1,300,000
+  > This subtracts appropriations instead of actual expenditures. Appropriations are authority to spend, not spending.
+- [o] \$1,350,000
+  > Beginning fund balance of \$1,000,000 plus actual revenues of \$5,100,000 less actual expenditures of \$4,750,000.
+- \$1,550,000
+  > This adds the budgeted surplus as well as the actual results. The credit to Budgetary Fund Balance in the budget entry is a plan, not an increase in the fund's resources.
+
+The budget entry records plans, not transactions: Estimated Revenues, Appropriations, and Budgetary Fund Balance are budgetary accounts that are reversed at year-end and never reach the fund balance reported in the statements. Fund balance changes only with actual revenues and expenditures: \$1,000,000 + \$5,100,000 - \$4,750,000 = \$1,350,000.
+
+</MultipleChoice>
 
 ### Example: Original Budget With a Deficit and Transfers {/* #example-original-budget-with-a-deficit-and-transfers */}
 
@@ -277,6 +328,23 @@ Cr. Estimated Revenues[bud] 5,150,000
 
 Actual revenues and expenditures are closed separately to fund balance, as in any fund.
 
+<MultipleChoice>
+
+Grizzly County's general fund budget for Year 2 had estimated revenues of \$7,800,000 and original appropriations of \$7,200,000. Midyear, the board raised appropriations by \$300,000. Actual expenditures for Year 2 were \$7,350,000, and \$60,000 of purchase orders were open at year-end. In the entry to close the budgetary accounts at year-end, what amount should the county debit to Appropriations?
+
+- \$7,200,000
+  > This reverses only the original budget. The closing entry reverses the original budget and every amendment, so it uses final appropriations.
+- \$7,350,000
+  > This is actual expenditures, which are closed separately to fund balance. The budgetary closing entry reverses the budget amounts.
+- \$7,410,000
+  > This closes only the appropriations used by expenditures and open purchase orders. The closing entry reverses the whole final appropriation, used or not.
+- [o] \$7,500,000
+  > Final appropriations: the original \$7,200,000 plus the \$300,000 amendment.
+
+At year-end the budgetary accounts are closed by reversing the original budget and all amendments. Final appropriations are \$7,200,000 + \$300,000 = \$7,500,000, so the entry debits Appropriations \$7,500,000 and Budgetary Fund Balance \$300,000 (the planned surplus) and credits Estimated Revenues \$7,800,000. Actual expenditures are closed separately to fund balance, and the open purchase orders are handled through the encumbrance accounts.
+
+</MultipleChoice>
+
 ### Outstanding Encumbrances {/* #outstanding-encumbrances */}
 
 Some purchase orders are still open at year-end. What happens to them depends on whether the government's appropriations **lapse** at year-end.
@@ -315,6 +383,23 @@ What amount should Bear City report as assigned fund balance for these encumbran
   > This includes all three. An encumbered amount is reported within the classification that already applies to its resources: restricted for the grant, committed for the park, and assigned only for the office equipment.
 
 GASB 54 has no separate category for encumbrances. An encumbered amount is reported within the classification that already applies to the resources that will pay it: the \$40,000 payable from the restricted grant stays restricted, and the \$30,000 payable from resources the council committed by ordinance stays committed. Encumbered amounts whose resources are not already restricted or committed may not be reported as unassigned, so the \$60,000 office equipment order is reported as assigned. Significant encumbrances are also disclosed in the notes.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear City's general fund budget treats encumbrances outstanding at year-end as expenditures. For Year 2, the general fund's GAAP-basis expenditures were \$6,300,000, and purchase orders of \$200,000 were outstanding at December 31, Year 2. No encumbrances were outstanding at the beginning of the year. What amounts should Bear City report as actual expenditures in its budgetary comparison schedule and in its statement of revenues, expenditures, and changes in fund balances, respectively?
+
+- \$6,300,000; \$6,300,000
+  > This ignores the budgetary basis. Because Bear City's budget treats outstanding encumbrances as expenditures, the budgetary comparison schedule includes them so that actual amounts are measured the same way as the budget.
+- \$6,300,000; \$6,500,000
+  > This reverses the two bases. The outstanding orders count as expenditures only on the budgetary basis; in the GAAP statement they are never expenditures.
+- [o] \$6,500,000; \$6,300,000
+  > The budgetary comparison schedule adds the \$200,000 of outstanding encumbrances to GAAP expenditures, while the GAAP-basis statement reports only the \$6,300,000.
+- \$6,500,000; \$6,500,000
+  > This treats the outstanding encumbrances as GAAP expenditures. An open purchase order is not an expenditure or a liability in the GAAP statements.
+
+An outstanding encumbrance is never an expenditure in the GAAP-basis statement of revenues, expenditures, and changes in fund balances, so that statement reports \$6,300,000. The budgetary comparison schedule reports actual amounts on the budgetary basis, and Bear City's budget counts open orders as expenditures, so the schedule shows \$6,300,000 + \$200,000 = \$6,500,000. The \$200,000 difference is one of the items in the reconciliation of budgetary amounts to GAAP.
 
 </MultipleChoice>
 
@@ -389,6 +474,23 @@ Cr. Budgetary Fund Balance (Reserve for Encumbrances)[bud] 45,000
 Dr. Fund Balance (Assigned)[e] 45,000
 Cr. Fund Balance (Unassigned)[e] 45,000
 ```
+
+<MultipleChoice>
+
+At December 31, Year 2, Grizzly County's general fund has an open purchase order for computer equipment estimated at \$52,000. Appropriations lapse at year-end, and the county intends to honor the order, so it re-establishes the encumbrance against its Year 3 appropriations. The equipment arrives in February, Year 3, with an invoice of \$53,500. What amounts should the county report as GAAP-basis expenditures for the equipment for Year 2 and Year 3, respectively?
+
+- \$0; \$52,000
+  > This records the Year 3 expenditure at the estimate. The encumbrance is reversed at its estimated amount, but the expenditure is recorded at the actual invoice.
+- [o] \$0; \$53,500
+  > An open purchase order is never a GAAP expenditure, so Year 2 has none. The expenditure is recorded in Year 3, when the equipment arrives, at the invoice amount.
+- \$52,000; \$1,500
+  > This treats the open order as a Year 2 expenditure and records only the price difference in Year 3. In the GAAP statements, an encumbrance is never an expenditure.
+- \$52,000; \$53,500
+  > This counts the equipment twice: once as a Year 2 expenditure while the order was open, and again when it arrived. Only the Year 3 receipt is an expenditure.
+
+Because appropriations lapse, the county closes the encumbrance at the end of Year 2 and reports the \$52,000 within fund balance (assigned, for ordinary general fund resources), not as an expenditure. In Year 3 it re-establishes the encumbrance against the new appropriations. When the equipment arrives, it reverses the encumbrance at the \$52,000 estimate and records the expenditure at the \$53,500 invoice amount, all in Year 3.
+
+</MultipleChoice>
 
 ---
 

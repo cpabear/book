@@ -23,6 +23,23 @@ Budgetary comparisons serve several purposes at once:
 
 The first objective drives the design. To show compliance with the budget, the actual amounts must be measured the same way the budget was, so the actual column is reported on the **budgetary basis**, which may differ from GAAP.
 
+<MultipleChoice>
+
+Bear City's legally adopted budget charges encumbrances against appropriations when purchase orders are issued, and it is prepared on a near-cash basis. Its GAAP fund statements use the modified accrual basis and do not treat encumbrances as expenditures. Why does Bear City's budgetary comparison schedule report actual amounts on the budgetary basis rather than the GAAP basis?
+
+- To agree with the amounts in the government-wide statements
+  > The government-wide statements use the accrual basis, which differs from both the budgetary basis and the modified accrual basis of the fund statements.
+- To make results comparable with those of other governments
+  > Budgetary bases vary from one government to another. Comparability across governments is a goal of GAAP reporting, not of the budgetary basis.
+- [o] To show whether spending stayed within appropriations
+  > Legal compliance drives the design. Actual amounts must be measured the same way as the budget, or the comparison cannot show whether the city stayed within its appropriations.
+- To use the basis that the auditor's opinion covers
+  > The schedule is required supplementary information, which the auditor's opinion on the basic financial statements does not cover. The auditor applies limited procedures to it.
+
+A budgetary comparison serves legal compliance, accountability, transparency, and performance evaluation, and the first objective drives its design. Appropriations are set on the budgetary basis, so the actual column must be too: comparing GAAP-basis spending with a budgetary-basis appropriation would mix two measures. When the two bases differ, a separate reconciliation ties the budgetary amounts to the GAAP amounts in the fund statements.
+
+</MultipleChoice>
+
 ---
 
 ## Which Funds Require a Comparison {/* #which-funds-require-a-comparison */}
@@ -153,6 +170,32 @@ The original-to-final column shows how the budget changed during the year: \$5,3
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Grizzly County's original general fund budget estimated sales taxes of \$2,300,000. During the year, the county commission raised that estimate to \$2,500,000; no other revenue estimate changed. The final budget and actual revenues on the budgetary basis were:
+
+| Revenue | Final budget | Actual |
+|---|---:|---:|
+| Property taxes | \$6,000,000 | \$6,180,000 |
+| Sales taxes | 2,500,000 | 2,440,000 |
+| Licenses and permits | 400,000 | 430,000 |
+| Total | \$8,900,000 | \$9,050,000 |
+
+What should Grizzly County report as the final-to-actual variance for total revenues in its budgetary comparison schedule?
+
+- [o] \$150,000 favorable
+  > Actual revenues of \$9,050,000 exceed the final budget of \$8,900,000 by \$150,000. For revenues, collecting more than the budget is favorable.
+- \$150,000 unfavorable
+  > This applies the expenditure convention to revenues. Spending more than the budget is unfavorable, but collecting more is favorable.
+- \$210,000 favorable
+  > This adds only the favorable lines, \$180,000 and \$30,000. The \$60,000 shortfall in sales taxes reduces the total variance.
+- \$350,000 favorable
+  > This compares actual revenues with the original budget of \$8,700,000. The final-to-actual column compares them with the final budget, which includes the \$200,000 amendment.
+
+The final-to-actual variance is actual less final budget, line by line: property taxes \$180,000 favorable, sales taxes \$60,000 unfavorable, and licenses and permits \$30,000 favorable, a net \$150,000 favorable. A revenue variance is favorable when actual revenue exceeds the budget. The \$200,000 increase in the sales tax estimate belongs in the original-to-final column, and the \$60,000 sales tax shortfall against the revised estimate is the kind of variance the notes to RSI explain if it is significant.
+
+</MultipleChoice>
+
 ---
 
 ## Budgetary Basis and GAAP Basis {/* #budgetary-basis-and-gaap-basis */}
@@ -168,6 +211,23 @@ Many governments budget on a basis that differs from GAAP. The most common diffe
 | **Perspective** | May cover only legally budgeted activities or a different fund structure | Covers all activity of the fund |
 
 When the two bases differ, the budgetary schedule must be accompanied by a **reconciliation** of the budgetary amounts to the GAAP amounts in the governmental fund statements. The reconciliation can be a separate schedule or part of the notes to RSI.
+
+<MultipleChoice>
+
+Bear City's budget treats a \$600,000 transfer from the general fund to its debt service fund as a general fund expenditure, and the general fund's budgetary comparison schedule reports it that way. How should Bear City report the transfer in the general fund's GAAP-basis statement of revenues, expenditures, and changes in fund balances?
+
+- As a debt service expenditure
+  > This follows the budget's treatment. The general fund is not paying debt service itself; it is moving resources to another fund of the same government, which GAAP reports as a transfer.
+- As a reduction of revenues
+  > A transfer out is not a refund or an offset to revenue. Revenues are reported in full, and the transfer appears below the excess of revenues over expenditures.
+- As a special item
+  > Special items are significant transactions within management's control that are unusual in nature or infrequent. A routine transfer to service debt is neither.
+- [o] As an other financing use
+  > Under GAAP, transfers between governmental funds are reported as other financing sources (uses), after the excess of revenues over expenditures.
+
+Budgets may place transfers with revenues or expenditures, but GAAP reports them in governmental fund statements as other financing sources (uses): a transfer out by the general fund and a transfer in by the debt service fund. The budgetary comparison schedule keeps the budget's classification, so that actual amounts can be compared with the amounts the budget authorized.
+
+</MultipleChoice>
 
 ### Example Reconciliation {/* #example-reconciliation */}
 

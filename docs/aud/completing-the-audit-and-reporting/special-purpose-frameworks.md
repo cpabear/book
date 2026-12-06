@@ -22,6 +22,23 @@ A **special-purpose framework** is a financial reporting framework other than GA
 
 The cash, tax, regulatory, and other bases were long called **other comprehensive bases of accounting (OCBOA)**, a term you may still see in older materials. AU-C 800 uses "special-purpose framework" for all five.
 
+<MultipleChoice>
+
+Kodiak Partners, a nonissuer, has agreed to sell its business to Polar Inc. The purchase agreement requires Kodiak to prepare a closing statement of net assets that values inventory at standard costs fixed in the agreement and leaves out goodwill and deferred taxes, and Honeycomb & Hollow LLP will audit the statement. No regulator oversees Kodiak's industry. Under AU-C 800, which special-purpose framework does the closing statement follow?
+
+- Regulatory basis
+  > A regulatory basis is one that a regulatory agency requires entities under its jurisdiction to use. Polar is a buyer, not a regulator.
+- [o] Contractual basis
+  > A contractual basis is one the entity uses to comply with an agreement with a third party other than a regulator, and parties to a purchase agreement are typical users.
+- Other basis
+  > The other basis is a definite set of logical, reasonable criteria applied to all material items, such as a price-level-adjusted basis. Rules written into an agreement with a third party make the basis contractual.
+- Modified cash basis
+  > A modified cash basis starts from cash received and paid and adds only modest accrual items. Valuing inventory and net assets under the agreement's rules is not built on cash transactions.
+
+AU-C 800 recognizes five special-purpose frameworks: the cash basis (including a modified cash basis), the tax basis, a regulatory basis, a contractual basis, and the other basis. A statement prepared under the financial reporting provisions of an agreement with a third party other than a regulator, such as a loan or purchase agreement, follows a contractual basis. Kodiak's closing statement follows the provisions of its purchase agreement with Polar, so it is on a contractual basis.
+
+</MultipleChoice>
+
 ### Cash Basis {/* #cash-basis */}
 
 Under the pure cash basis, there are no receivables, payables, accruals, or deferrals; the statements show cash received and cash paid. Under a modified cash basis, the entity adds a few accrual-basis items that have substantial support in practice, such as capitalizing and depreciating property and recording long-term debt.
@@ -82,6 +99,23 @@ A **regulatory basis** follows rules a regulator sets. State insurance regulator
 
 A **contractual basis** follows the financial reporting provisions of an agreement, such as a loan agreement that tells the borrower to compute certain amounts in a specific way. Because the provisions are written for the parties to the contract, the statements are meaningful mainly to them.
 
+<MultipleChoice>
+
+Grizzly Mutual Insurance, a nonissuer, files its financial statements with its state insurance department under the statutory accounting principles the department requires. On October 1, Year 1, Grizzly paid agents \$500,000 of commissions to write new one-year policies. Under GAAP, Grizzly would defer these acquisition costs and amortize them over the policy term. What amount, if any, should Grizzly report as an asset for these commissions in its statutory-basis financial statements at December 31, Year 1?
+
+- [o] \$0
+  > Statutory accounting principles expense policy acquisition costs immediately, so no asset remains at year-end.
+- \$125,000
+  > This is the three months of amortization GAAP would recognize as expense in Year 1 (\$500,000 × 3/12). It is not an asset under either basis.
+- \$375,000
+  > This is the unamortized balance GAAP would report (\$500,000 × 9/12). It applies GAAP's deferral instead of the regulatory basis Grizzly follows.
+- \$500,000
+  > This capitalizes the full amount and records no expense at all. Statutory accounting expenses the commissions when incurred.
+
+A regulatory basis follows the rules the regulator sets, and statutory accounting principles differ from GAAP in areas such as the immediate expensing of policy acquisition costs. Grizzly therefore expenses all \$500,000 of commissions in Year 1 and reports no asset for them. Under GAAP, it would instead defer the costs and amortize them over the one-year policy term, leaving \$500,000 - \$125,000 = \$375,000 deferred at December 31, Year 1.
+
+</MultipleChoice>
+
 ---
 
 ## Acceptance and Performing the Audit {/* #acceptance-and-performing-the-audit */}
@@ -110,6 +144,23 @@ Sloth Bear Advisors, a nonissuer, prepares its financial statements on the cash 
   > The description of the framework and how it differs from GAAP is required. Removing it would make the statements less adequate, not more.
 
 In an audit under AU-C 800, the auditor evaluates whether the special-purpose financial statements are suitably titled, whether they adequately describe the framework and how it differs from GAAP (without quantifying the differences), and whether they include informative disclosures for items similar to GAAP items. Titles such as "balance sheet" and "income statement" imply GAAP, so the auditor would ask Sloth Bear Advisors to retitle them, for example "Statement of Assets and Liabilities Arising From Cash Transactions" and "Statement of Revenues Collected and Expenses Paid."
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries, a nonissuer, prepares its financial statements on a modified cash basis that records its \$2,000,000 bank term loan as a liability. Note 1 describes the basis and how it differs from GAAP. The loan carries 7% interest, is repayable in equal installments over five years, and includes financial covenants. In evaluating the statements, what should Honeycomb & Hollow LLP expect them to include for the loan?
+
+- No disclosure about the loan beyond the description in Note 1
+  > The statements are not GAAP, but for items that are the same as or similar to GAAP items, they still need informative disclosures similar to those GAAP would require.
+- Accrual of unpaid interest on the loan, as GAAP would require
+  > The informative-disclosure requirement is about disclosure, not measurement. A modified cash basis does not have to adopt GAAP's accruals.
+- A note quantifying how the loan would be measured under GAAP
+  > The statements describe how the basis differs from GAAP, but the effects of the differences do not need to be quantified.
+- [o] Disclosure of its terms and maturities, similar to GAAP
+  > Long-term debt is an item similar to one in GAAP statements, so the statements include informative disclosures about it similar to those GAAP would require, such as its terms and maturities.
+
+In forming an opinion on special-purpose financial statements, the auditor evaluates whether they are suitably titled, whether they describe the framework and how it differs from GAAP (without quantifying the differences), and whether, for items that are the same as or similar to items in GAAP statements, they include informative disclosures similar to those GAAP would require. Panda's term loan is such an item, so the auditor expects disclosure of its terms, maturities, and covenants, without any change to how the modified cash basis measures it.
 
 </MultipleChoice>
 
@@ -142,6 +193,23 @@ Polar Inc.'s loan agreement with First National Bank requires annual financial s
   > A GAAP opinion is added only when regulatory-basis statements are intended for general use. Contractual-basis statements do not get one.
 
 Reports on tax-basis and contractual-basis statements both express the opinion in terms of the framework and include an emphasis-of-matter paragraph that refers to the note describing the framework and states that it is not GAAP. Reports on regulatory-basis and contractual-basis statements add two things: a description of the purpose for which the statements are prepared (or a reference to a note that gives it) and, unless regulatory-basis statements are intended for general use, an alert restricting the report's use. With the alert set aside, the description of purpose is the difference.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Ursa Security, a nonissuer, is not required by any regulator or agreement to use a particular framework. Its owners and its bank would accept GAAP financial statements, but management chooses to prepare the statements on the income tax basis. Honeycomb & Hollow LLP audits them and finds them fairly presented on that basis. Which of the following should the description of management's responsibilities in the auditor's report include?
+
+- Quantifying the effects of each difference between the tax basis and GAAP
+  > The statements describe how the tax basis differs from GAAP, but neither management nor the auditor has to quantify the effects of the differences.
+- Preparing and fairly presenting the statements under GAAP
+  > Management is responsible for preparing and fairly presenting the statements in accordance with the framework it applied, the income tax basis, not GAAP.
+- [o] Determining that the tax basis is acceptable in the circumstances
+  > When management has a choice of frameworks, the description of its responsibilities includes determining that the framework it chose is acceptable in the circumstances.
+- Restricting distribution of the statements to its owners and its bank
+  > A restricted-use alert is the auditor's, and only for contractual and some regulatory bases. Tax-basis statements need no restriction, and it is not a responsibility the report assigns to management.
+
+Ursa could have used GAAP, so management had a choice of frameworks. In that case AU-C 800 requires the report's description of management's responsibilities to include determining that the applicable framework, here the income tax basis, is acceptable in the circumstances, alongside its responsibility for preparing and fairly presenting the statements in accordance with that basis. The differences from GAAP are described in a note but not quantified.
 
 </MultipleChoice>
 

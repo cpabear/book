@@ -26,6 +26,23 @@ People are the target of most social engineering attacks, so a **security awaren
 | **Phishing simulations** | Fake phishing emails that test whether people recognize and report them |
 | **Metrics** | Completion rates, simulation click rates, reporting rates, and trends over time |
 
+<MultipleChoice>
+
+Panda Industries' security awareness program has every new hire complete an online course in the first week. Accounts payable staff, who can change vendor bank details, also take a module on payment fraud. Panda records who completed each course and their quiz scores, and each quarter it sends all staff a simulated phishing email and reports the click rate to management. Employees who joined three years ago have had no security training since their first week. Which element of an effective program is Panda missing?
+
+- Participation tracking of who completed which training
+  > Panda records each person's completions and quiz scores, so participation is tracked.
+- [o] Regular refresher training after onboarding
+  > Training at onboarding should be followed by refreshers at least annually, and more often for high-risk roles. Employees hired three years ago have had none since their first week.
+- Role-specific content for higher-risk roles
+  > Accounts payable staff, the role that can change vendor bank details, get an extra module on payment fraud.
+- Phishing simulations with metrics reported to management
+  > Panda runs a simulation every quarter and reports the click rate, so it has both.
+
+An effective program trains people at onboarding and then regularly, at least annually and more often for high-risk roles, because threats change and people forget. Panda has the other elements: role-specific content for accounts payable, records of completions and scores, and quarterly simulations with a metric reported to management. What it lacks is frequency. Once the first-week course is done, nothing brings employees back, so long-serving staff never see current tactics. Panda should add an annual refresher for everyone.
+
+</MultipleChoice>
+
 ### Procedures to Understand and Evaluate the Program {/* #procedures-to-understand-and-evaluate-the-program */}
 
 To understand how the entity communicates security knowledge, and whether the program works, the CPA can:
@@ -79,6 +96,23 @@ All of Grizzly Inc.'s employees take the same annual online security course, and
   > Nothing suggests the clerks clicked on simulations, and the fraud did not rely on a link or attachment. It asked them to change payment details, which needs a different defense.
 
 A training program can look healthy on its overall metrics and still miss the risks of particular roles. Finance staff who can change vendor bank details or send payments face business email compromise and fake invoice schemes that a general course covers only briefly. Effective programs add role-specific training for higher-risk roles, here including the procedure of calling the vendor back at a number already on file before changing payment details.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In Kodiak Corp.'s SOC 2® Type 2 examination, the service auditor evaluates Kodiak's security awareness program. Kodiak's policy requires every employee to complete security training each year, and the auditor finds that 9 of 60 sampled employees did not complete the Year 2 training. The auditor also finds that Kodiak runs no phishing simulations and has no other way to test whether employees can recognize phishing. How should the auditor classify the incomplete training and the lack of any test of employees, respectively?
+
+- Design deficiency; design deficiency
+  > The annual training requirement is suitably designed. Employees who skipped it failed to follow the rule; the rule itself is not the problem.
+- Design deficiency; operating deviation
+  > This reverses the two. A requirement that some employees skipped is a failure in operation, and a program with no means of testing employees has a gap in its design.
+- Operating deviation; operating deviation
+  > No simulation control exists that could have failed to operate. When a needed element is missing altogether, the problem is design.
+- [o] Operating deviation; design deficiency
+  > The training requirement is suitable but was not followed for 9 employees, an operating deviation. Having no way to test whether employees recognize phishing is a weakness in the program's design.
+
+Ask of each finding whether the program would work if everyone did what it requires. Kodiak's annual training requirement would, so the 9 employees who missed it (15% of the sample) are operating deviations from a suitable design. No amount of faithful training, though, tells Kodiak whether employees can actually spot a phishing email, so a program without simulations or another test cannot measure behavior. That missing element is a design weakness the auditor evaluates along with the deviations.
 
 </MultipleChoice>
 
@@ -150,6 +184,23 @@ A finding's recommendation should address its cause. Here the condition (unappro
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+A CPA's security assessment report for Grizzly Inc. includes a finding, rated medium, that the laptops Grizzly's sales staff carry are not encrypted, and recommends encrypting them. Management responds that it will not encrypt the laptops this year because the sales team will switch to company tablets next year, and the CIO formally accepts the risk in writing. How should the finding be handled?
+
+- [o] Record management's response and treat the risk as accepted
+  > Management decides what to do. Its response is recorded beside the finding, and once management formally accepts the risk, the finding no longer needs to be tracked as an open item.
+- Remove it from the report, since management will not act on it
+  > The finding stays in the report. Management's decision is recorded beside it, not in place of it.
+- Keep it open until the laptops have been encrypted
+  > Open items are tracked until they are fixed or the risk is formally accepted. The CIO's written acceptance resolves the finding without the fix.
+- Lower its rating to low to match management's decision not to act
+  > The rating reflects the finding's impact and likelihood. Deciding not to act does not make the risk any smaller.
+
+A recommendation is the CPA's advice, and management decides what to do with it. Management's response to each finding (the action it will take, who owns it, and a target date, or a decision to accept the risk) is usually recorded beside the finding, and open items are tracked until they are fixed or the risk is formally accepted. Grizzly's CIO accepted the risk in writing, so the finding stays in the report with that response and is no longer tracked as open. Its medium rating still describes the risk.
+
+</MultipleChoice>
+
 ---
 
 ## Walkthroughs of IT Security Procedures {/* #walkthroughs-of-it-security-procedures */}
@@ -200,6 +251,23 @@ A walkthrough confirms the auditor's understanding of a procedure, shows that th
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co.'s change management policy, last updated four years ago, requires a change advisory board to approve every production change at its weekly meeting. In a walkthrough, a CPA traces a recent change and finds that a second engineer approved it in the code repository instead. The engineers explain that the board was replaced by peer approval in the repository two years ago, and the CIO shows the CPA her written approval of the new process at the time. What does the difference between practice and policy most likely indicate, and what should the CPA recommend, respectively?
+
+- Staff are not following the procedure; require board approval again
+  > Skipping a procedure that is still required would point to enforcement. Here management approved the new process, so the engineers are following the current one.
+- [o] The policy is out of date; update it to the approved process
+  > The CIO approved the switch to peer approval two years ago, but no one updated the written policy. The practice is authorized; the document is stale.
+- Training is inadequate; retrain the engineers on the written policy
+  > Retraining would teach the engineers a process that management has replaced. Inadequate training fits people who do not know a requirement that still applies.
+- The difference is immaterial; document nothing about it
+  > A walkthrough documents every difference between practice and policy. An out-of-date policy misleads anyone who relies on it, so the difference is worth reporting.
+
+A difference between practice and policy has three usual explanations: people are not following the procedure, the policy is out of date, or training is inadequate. Each leads to a different recommendation, so the CPA asks why the difference exists. Here management authorized the new process in writing and the engineers follow it, so the written policy is what is wrong. The CPA documents the difference and recommends updating the policy to describe approval in the repository, and can then evaluate whether that process is adequate in its own right.
+
+</MultipleChoice>
+
 ### Walking Through IT Risk Management {/* #walking-through-it-risk-management */}
 
 An IT risk management policy usually requires four things: a risk assessment on a set schedule (often annually) and also whenever a significant change occurs, such as a new system, a major new vendor, or an acquisition; a rating of each risk for likelihood and impact; an owner and a response for each risk (mitigate, transfer, avoid, or accept), with acceptance of the most serious risks approved at a stated level of management; and a risk register kept current and reported to management or the board.
@@ -220,6 +288,23 @@ Bear Co.'s IT risk management policy requires an annual risk assessment, a separ
   > The CIO approved every accepted high risk, as the policy requires.
 
 A walkthrough compares what the entity actually does with what its documented policy requires. Here the annual cycle ran on time and acceptances followed the approval rule, but the trigger for a separate assessment, a new system that processes customer data, was missed. The CPA documents the difference and asks why it happened: the project team may not have known the requirement, the policy may be out of date, or no step in the launch process may call for the assessment. Each cause leads to a different recommendation.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc.'s IT risk management policy requires an annual risk assessment and a separate assessment whenever Polar adds a major vendor or acquires a business. A CPA plans a walkthrough to learn whether the process actually responds to significant changes. Polar completed its annual assessment in March and acquired Kodiak Corp. in August. Which procedure best serves that purpose?
+
+- Inspect the March annual assessment for the CIO's sign-off
+  > The annual assessment shows that the scheduled cycle ran. It was finished before the acquisition, so it says nothing about how the process responds to change.
+- Ask the CIO how the policy's triggers for reassessment work
+  > Inquiry describes how the process is supposed to work but does not show that it operated for an actual change.
+- [o] Trace the acquisition through assessment to the register
+  > A walkthrough of risk management starts from an event that should have set the process in motion. Tracing the acquisition shows whether it was assessed, rated, given owners and responses, approved, and recorded in the risk register.
+- Read the policy to confirm it names acquisitions as a trigger
+  > The policy shows what should happen. A walkthrough compares that with what actually happened for a specific instance.
+
+To walk through IT risk management, the CPA picks a recent significant change and traces it: was it assessed, rated for likelihood and impact, given an owner and a response, approved at the right level, and recorded in the register? An annual assessment completed on schedule can still miss the point if a major change since then never reached the register. The Kodiak acquisition is exactly the kind of event the policy says should start a new assessment, so it is the instance to trace.
 
 </MultipleChoice>
 

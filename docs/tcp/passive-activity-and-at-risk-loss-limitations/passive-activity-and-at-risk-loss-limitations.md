@@ -107,6 +107,40 @@ A **passive activity** is a trade or business in which the taxpayer does not mat
 
 A few arrangements that look like rentals are not "rental activities" under the regulations, most often property whose average customer use is 7 days or less, such as a vacation home rented by the night. For those, the ordinary material participation tests decide whether the activity is passive.
 
+<MultipleChoice>
+
+In 2026, Avery is a limited partner in Kodiak Partners and in Panda Industries LP and does not materially participate in either. Kodiak allocates Avery a \$30,000 ordinary loss, which clears the basis and at-risk limits, and Panda allocates Avery \$6,000 of ordinary income. Avery also has \$10,000 of dividends, \$12,000 of interest on a savings account, and \$95,000 of wages, and no other passive activities. What amount of the Kodiak loss can Avery deduct for 2026?
+
+- \$0
+  > This suspends the whole loss. A passive loss can offset passive income, and the Panda income is passive because Avery does not materially participate in that business.
+- [o] \$6,000
+  > The loss can offset only passive income, and the \$6,000 from Panda is Avery's only passive income. Dividends, interest, and wages are not passive.
+- \$28,000
+  > This lets the loss offset the dividends and interest as well. Portfolio income is never passive, even though Avery does nothing to earn it.
+- \$30,000
+  > This deducts the whole loss against wages and portfolio income. A loss from a business in which Avery does not materially participate is passive, and it offsets only passive income.
+
+Both partnership interests are passive activities, because Avery does not materially participate in either business. Netting them leaves a \$24,000 net passive loss (\$30,000 - \$6,000), which is suspended, assigned to Kodiak, and carried forward. Avery deducts \$6,000 of the Kodiak loss, against the Panda income. The \$22,000 of dividends and interest is portfolio income and the \$95,000 of wages is active income, so neither can absorb a passive loss.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Robin owns two properties and uses neither personally. She rents a house to a tenant under a one-year lease; she approves tenants, sets the rent, and approves repairs, and a property manager handles daily operations. She also rents a beach cottage to vacationers by the night, with an average guest stay of four days. A management company runs the cottage, and its staff spend far more hours on it than Robin, who spends 80 hours. For 2026, the house produces a \$10,000 loss and the cottage a \$30,000 loss. Robin's MAGI is \$95,000, and she has no passive income. What amount of the two losses can Robin deduct against nonpassive income for 2026?
+
+- \$0
+  > This denies the allowance on the house as well. Approving tenants, setting the rent, and approving repairs are active participation, even when a property manager runs the property day to day.
+- [o] \$10,000
+  > The house loss is covered by the \$25,000 allowance for active participation. The cottage is not a rental activity, so the allowance does not reach it, and Robin does not materially participate in it.
+- \$25,000
+  > This treats the cottage as rental real estate, so the allowance covers \$25,000 of the two losses. A property whose average customer use is 7 days or less is not a rental activity, and the allowance applies only to rental real estate activities.
+- \$40,000
+  > This treats the cottage loss as nonpassive because the cottage is not a rental activity. That only sends it to the material participation tests, and Robin meets none of them.
+
+The house is a rental real estate activity in which Robin actively participates, so its \$10,000 loss is deductible under the \$25,000 allowance, which her \$95,000 of MAGI does not reduce. The cottage's average guest stay is 7 days or less, so it is not a rental activity at all. That takes it outside the allowance and sends it to the material participation tests, and Robin meets none: her 80 hours are not more than 100, and the management company's staff participate more than she does. The cottage loss is passive, and with no passive income, all \$30,000 is suspended.
+
+</MultipleChoice>
+
 ### Material Participation Tests {/* #material-participation-tests */}
 
 **Material participation** means involvement in the operations on a regular, continuous, and substantial basis. A taxpayer materially participates if they meet **any one** of seven tests:
@@ -137,6 +171,23 @@ Each of the following individuals owns an interest in a trade or business that i
   > Test 5 looks back 10 years. The owner materially participated in seven of the years 2016 through 2025, more than the five the test requires, even with no hours in 2026.
 
 A taxpayer materially participates by meeting any one of the seven tests. The retired owner meets test 5, material participation in any 5 of the 10 preceding years, so the business stays nonpassive for several years after retirement. The limited partner is held to tests 1, 5, and 6 and meets none. The investor's 90 hours fall short of the 100-hour tests, and investor-type work does not count anyway. The owner with exactly 100 hours fails test 3, which requires more than 100 hours, and test 2, because the employee did as much work. For the other three, income or loss from the business is passive.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Lane is a general partner in Honeycomb & Hollow, a partnership that provides accounting services. Lane worked in the firm full time in 2018, 2019, and 2020, the only years Lane worked there, and retired at the end of 2020. Lane has done no work for the firm since but remains a partner and shares in its profits. Which of the following describes Lane's share of the firm's income for 2026?
+
+- Passive, because Lane worked no hours in the firm in 2026
+  > Two of the tests look back to earlier years. A taxpayer can materially participate in a year without working in it.
+- Passive, because Lane participated in fewer than 5 of the past 10 years
+  > This applies only test 5, which Lane fails with 3 years. Because the firm performs personal services, test 6 also applies, and it needs only 3 prior years.
+- Nonpassive, because Lane is a general partner, not a limited partner
+  > Being a general partner does not establish material participation by itself. It only frees Lane from the rule that holds a limited partner to tests 1, 5, and 6.
+- [o] Nonpassive, because Lane materially participated in 3 prior years
+  > Accounting is a personal service activity, and under test 6 a taxpayer who materially participated in any 3 prior years materially participates in every later year.
+
+A taxpayer materially participates by meeting any one of the seven tests, and two of them look back. Test 5 requires material participation in any 5 of the 10 preceding years, and Lane has only 3. Test 6 applies to a personal service activity, such as an accounting practice, and requires material participation in any 3 prior years, whether or not consecutive. Lane meets it, so Lane's share of the firm's 2026 income is nonpassive even though Lane did no work that year, and passive losses from Lane's other activities cannot offset it.
 
 </MultipleChoice>
 
@@ -273,6 +324,23 @@ Kai and Lee file jointly for 2026. Kai's sole proprietorship, in which Kai mater
   > This adds Lee's \$60,000 passive loss. The excess business loss limit applies after the passive activity rules, and that loss is still suspended.
 
 The excess business loss limit is the last hurdle, so it counts only business losses that cleared the basis, at-risk, and passive activity limits. Kai's \$750,000 loss qualifies, Lee's suspended \$60,000 does not, and the couple has no business income: wages and interest do not count. The excess over the \$512,000 threshold, \$238,000, becomes part of their NOL carryforward to 2027, and \$512,000 of the loss offsets their wages and interest in 2026.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Drew and Jesse file jointly for 2026. Drew's sole proprietorship, in which Drew materially participates, has an \$800,000 loss that clears the basis, at-risk, and passive activity limits. Jesse materially participates in Polar Inc., an S corporation, which allocates Jesse \$120,000 of ordinary business income. Jesse also earns \$600,000 of wages from an unrelated employer, and the couple has \$40,000 of qualified dividends. The excess business loss threshold for 2026 is \$512,000 for joint filers and \$256,000 for other filers. What is the couple's excess business loss for 2026?
+
+- \$128,000
+  > This treats the \$40,000 of dividends as business income. Dividends are portfolio income, not income from a trade or business.
+- [o] \$168,000
+  > Drew's \$800,000 loss exceeds Jesse's \$120,000 of S corporation income plus the \$512,000 joint threshold by \$168,000.
+- \$288,000
+  > This leaves out Jesse's S corporation income. On a joint return, both spouses' business income and losses are combined.
+- \$424,000
+  > This uses the \$256,000 threshold for other filers. A married couple filing jointly uses the \$512,000 threshold.
+
+The limit compares the couple's combined business deductions with their combined business income plus the threshold. Drew's \$800,000 loss exceeds Jesse's \$120,000 of S corporation income by \$680,000, and \$680,000 - \$512,000 = \$168,000 is the excess business loss, carried to 2027 as part of the couple's NOL. The other \$632,000 of the loss is allowed in 2026: \$120,000 offsets the S corporation income and \$512,000 offsets the wages and dividends, which are not business income and so do not reduce the excess.
 
 </MultipleChoice>
 

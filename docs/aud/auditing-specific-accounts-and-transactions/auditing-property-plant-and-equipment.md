@@ -18,6 +18,34 @@ $$
 
 The auditor agrees the beginning balances to the prior year's audited figures, agrees the ending balances to the general ledger, and then tests the two moving parts. Accumulated depreciation gets the same treatment, with depreciation expense as the addition and the accumulated depreciation on disposed assets as the reduction.
 
+<MultipleChoice>
+
+The auditor of Kodiak Partners has agreed the beginning balance of Kodiak's equipment rollforward to the prior year's audited figures and has vouched the year's additions. The rollforward schedule for Year 1 includes the following:
+
+| Item | Amount |
+|---|---:|
+| Equipment, at cost, January 1, Year 1 | \$3,000,000 |
+| Additions | 500,000 |
+| Depreciation expense for Year 1 | 400,000 |
+| Equipment sold during Year 1: cost | 250,000 |
+| Equipment sold during Year 1: accumulated depreciation | 180,000 |
+| Equipment sold during Year 1: sale proceeds | 90,000 |
+
+What ending balance should the auditor expect in the equipment account, at cost, at December 31, Year 1?
+
+- [o] \$3,250,000
+  > Beginning cost of \$3,000,000, plus \$500,000 of additions, less the \$250,000 cost of the equipment sold.
+- \$3,320,000
+  > This removes the accumulated depreciation on the equipment sold (\$180,000) instead of its cost. That amount comes out of the accumulated depreciation rollforward; the equipment account loses the full \$250,000 cost.
+- \$3,410,000
+  > This removes the sale proceeds (\$90,000). The proceeds measure the gain or loss on the sale; the asset account is reduced by the cost of what was sold.
+- \$3,500,000
+  > This ignores the sale. Equipment that has been sold must come off the books at its cost.
+
+The rollforward is beginning balance plus additions minus disposals equals ending balance, all at cost for the asset account: \$3,000,000 + \$500,000 - \$250,000 = \$3,250,000. Accumulated depreciation has its own rollforward, with depreciation expense as the addition and the \$180,000 on the equipment sold as the reduction. The proceeds of \$90,000, compared with the \$70,000 carrying amount, give a \$20,000 gain, which the auditor recalculates separately.
+
+</MultipleChoice>
+
 ---
 
 ## Vouching Additions {/* #vouching-additions */}
@@ -33,6 +61,23 @@ The auditor also checks that each addition was properly capitalized under the en
 **Example.** Sloth Security bought surveillance equipment for \$450,000. The auditor agrees the cost to the vendor invoice and the payment, confirms that the purchase was approved in the capital budget, inspects the equipment at the main facility, and confirms it was recorded as security equipment with a seven-year life consistent with similar assets.
 
 Physical inspection works in two directions, just as test counts do for inventory. Selecting items from the asset register and finding them on the premises tests **existence**. Selecting assets on the premises and finding them in the register tests **completeness**.
+
+<MultipleChoice>
+
+Polar Inc. bought a machine with a list price of \$425,000 for a negotiated price of \$400,000. Polar also paid \$12,000 of freight to deliver the machine, \$18,000 to install and test it, and \$9,000 for a three-year maintenance contract that began when the machine went into service. In vouching this addition, what amount should the auditor expect Polar to have capitalized as the machine's cost?
+
+- \$400,000
+  > This is the purchase price alone. Freight, installation, and testing are costs needed to get the machine ready for use, so they are part of its cost.
+- [o] \$430,000
+  > The \$400,000 price paid, plus \$12,000 of freight and \$18,000 of installation and testing: all costs needed to get the machine ready for use.
+- \$439,000
+  > This also capitalizes the maintenance contract. The contract pays for service over the next three years, so it is a prepaid expense, not a cost of getting the machine ready for use.
+- \$455,000
+  > This starts from the \$425,000 list price. Cost is the price Polar actually paid after the negotiated discount.
+
+When vouching a significant addition, the auditor agrees the cost to vendor invoices, contracts, and payment records, and checks that it includes the costs needed to get the asset ready for its intended use, such as freight and installation, and nothing else: \$400,000 + \$12,000 + \$18,000 = \$430,000. The maintenance contract is expensed over the three years it covers. The auditor also checks the authorization, inspects the machine, and reviews its asset class, useful life, and depreciation method.
+
+</MultipleChoice>
 
 ---
 
@@ -144,3 +189,20 @@ Scanning repairs and maintenance expense finds capital expenditures that never r
 The auditor considers whether **impairment indicators** exist, such as idle plants, a significant drop in an asset's market value, or operating losses tied to a group of assets. If they do, the auditor evaluates management's impairment test as an accounting estimate. **Cutoff** for PP&E follows the same idea as for inventory: assets received and disposals completed before year-end belong in the current year.
 
 Finally, the auditor reviews the notes for the depreciation methods and useful lives used, the balances of each major asset class and accumulated depreciation, assets **pledged as collateral**, impairment losses, and significant commitments to buy assets. Kodiak Partners, for example, has pledged \$3.2 million of buildings under its mortgage. The auditor agrees the pledge to the loan agreement and the bank confirmation and checks that the note discloses it.
+
+<MultipleChoice>
+
+During the audit of Panda Industries' Year 1 financial statements, the auditor notes the following facts about Panda's property, plant, and equipment. Which of them is an impairment indicator that would lead the auditor to evaluate management's impairment test?
+
+- Fully depreciated equipment that is still in regular use
+  > Fully depreciated equipment has no carrying amount left to impair. Its continued use may suggest that useful lives were too short, a depreciation question rather than an impairment one.
+- A rise in the market value of land held for a future plant
+  > Impairment indicators point to a decline in value. A higher market value gives no reason to doubt that the land's carrying amount can be recovered.
+- [o] A production line idle since March because demand collapsed
+  > An idle asset group, and the drop in demand behind it, suggests that the assets may not recover their carrying amount. The auditor evaluates management's impairment test as an accounting estimate.
+- A new warehouse built during the year within its approved budget
+  > A new asset completed within budget shows no sign of a decline in value. The auditor vouches the addition, but nothing calls for an impairment test.
+
+The auditor considers whether impairment indicators exist, such as idle plants, a significant drop in an asset's market value, or operating losses tied to a group of assets. When they do, the auditor evaluates management's impairment test as an accounting estimate, including its forecasts and other significant assumptions. Of the four facts, only the idle production line suggests the assets' carrying amount may not be recoverable.
+
+</MultipleChoice>

@@ -22,6 +22,23 @@ An experienced auditor here means someone who understands audit processes, the s
 
 Beyond supporting the opinion, documentation helps the team plan and supervise the work, lets reviewers and engagement quality reviewers evaluate it, provides a record for next year's audit, and supports external inspections and peer reviews.
 
+<MultipleChoice>
+
+The engagement partner on the audit of Panda Industries, a nonissuer, reviews the workpapers for Panda's warranty reserve. The senior who did the work explains that the file is brief because everyone on the team knows what was done and can explain it if asked. Under AU-C 230, the documentation must be sufficient to enable whom to understand the procedures performed, the evidence obtained, and the significant judgments made?
+
+- [o] An experienced auditor with no prior connection to the audit
+  > The test is whether an experienced auditor, having no previous connection with the engagement, could understand the nature, timing, and extent of the procedures, their results and the evidence obtained, and the significant findings, conclusions, and judgments.
+- The engagement partner, aided by the team's oral explanations
+  > Oral explanations cannot on their own support work that is not documented; they can only clarify what the file already shows. The test looks to an auditor outside the engagement.
+- A reasonable user with knowledge of business, economics, and accounting
+  > A reasonable user with knowledge of business, economic activities, and accounting is the reference point for materiality, not for documentation.
+- Panda's audit committee, which oversees the audit
+  > The audit committee receives the auditor's required communications. The audit file is the auditor's record, and the standard for it looks to an experienced auditor.
+
+AU-C 230 requires documentation that would enable an experienced auditor, having no previous connection with the engagement, to understand the nature, timing, and extent of the procedures performed; their results and the evidence obtained; and the significant findings or issues, the conclusions reached, and the significant professional judgments made. An experienced auditor understands audit processes, the standards, the entity's business environment, and the relevant accounting and auditing issues. The senior's view that the team can explain the work if asked does not meet the standard.
+
+</MultipleChoice>
+
 ---
 
 ## What Documentation Must Show {/* #what-documentation-must-show */}
@@ -37,11 +54,45 @@ The auditor also documents discussions of significant findings or issues with ma
 
 **Example:** For Bear Co.'s accounts receivable, the team confirms 40 customer balances. The file shows how the sample was selected, lists each customer and balance, includes the confirmations sent and received, describes the alternative procedures for nonresponses, and concludes on whether receivables are materially misstated. The staff accountant who did the work and the senior who reviewed it each sign off with the date.
 
+<MultipleChoice>
+
+To test sales cutoff for Bear Co., a nonissuer, a staff accountant selects 25 sales haphazardly from those recorded in the last five days of Year 1 and the first five days of Year 2 and compares each with its shipping document. Which of the following entries in the workpaper best meets AU-C 230's requirement to record the identifying characteristics of the specific items tested?
+
+- A statement that 25 sales near year-end were tested with no exceptions
+  > A count and a conclusion do not let another auditor find the items. The file must identify the specific sales tested.
+- [o] The invoice number, date, and amount of each of the 25 sales tested
+  > Invoice numbers and dates identify each sale, so another auditor could find the same items and see what was tested.
+- The total of the 25 sales and its percentage of sales for the period
+  > An aggregate amount describes the sample's size, not which sales were in it. Another auditor could not locate the items from a total.
+- The initials of the staff accountant who tested them and the date
+  > The file must show who performed the work and when, but that is a separate requirement. It does not identify the items tested.
+
+AU-C 230 requires the auditor to record the identifying characteristics of the specific items tested, so that another auditor could find the same items, along with who performed the work and when, who reviewed it and when, and the conclusions reached. For a haphazard sample of sales, the invoice numbers and dates identify each item. A statement that 25 sales were tested, or their total, would not let anyone find them.
+
+</MultipleChoice>
+
 ### Significant Matters and Judgments {/* #significant-matters-and-judgments */}
 
 The most important part of the file is the record of the hard calls. Significant findings and issues include matters involving significant risks, results indicating that the financial statements could be materially misstated or that the risk assessment needs revision, circumstances that caused significant difficulty in applying procedures, and findings that could lead to a modified report. For each, the auditor documents the basis for the conclusion, the alternatives considered, and any consultation with others.
 
 **Example:** Honey Entertainment's goodwill impairment test uses a revenue growth rate well above industry forecasts. The workpapers document the team's evaluation of the rate, the alternative scenarios it ran, its discussion with the engagement partner and a valuation specialist, and its conclusion that an additional \$2.3 million impairment was needed.
+
+<MultipleChoice>
+
+Ursa Security, a nonissuer, measures its allowance for credit losses using a loss rate well below its recent experience, a matter the auditor has identified as a significant risk. The team runs alternative loss-rate scenarios, consults the firm's credit risk specialists, and concludes that Ursa must increase the allowance by \$900,000, which Ursa records. In addition to the basis for that conclusion, what must the file document for this matter?
+
+- Only the team's conclusion and the final allowance balance
+  > A significant finding or issue calls for more than the outcome. The auditor documents the basis for the conclusion, the alternatives considered, and any consultation with others.
+- Every draft of the allowance memo prepared during the audit
+  > Superseded drafts are not part of the required record and may be discarded when the file is assembled. The file documents the final judgment and how it was reached.
+- Management's written agreement with the team's conclusion
+  > Documentation records the auditor's own judgment and its support. Management's agreement is not a documentation requirement for a significant matter.
+- [o] The alternatives the team considered and its consultations
+  > For each significant finding or issue, the auditor documents the basis for the conclusion, the alternatives considered, and any consultation with others.
+
+Significant findings and issues include matters involving significant risks, results indicating that the financial statements could be materially misstated, circumstances that caused significant difficulty in applying procedures, and findings that could lead to a modified report. Ursa's allowance involves a significant risk and led to an audit adjustment. For such a matter, the file documents the basis for the conclusion, the alternatives considered (here, the alternative loss-rate scenarios), and any consultation with others (the credit risk specialists).
+
+</MultipleChoice>
 
 ---
 
@@ -82,6 +133,23 @@ Honeycomb & Hollow LLP completed its audit of Honey Entertainment, a nonissuer, 
   > AU-C 230 allows 60 days after the report release date: 22 days remain in March after March 9, then 30 in April and 8 in May.
 
 The documentation completion date for an audit of a nonissuer is no later than 60 days after the report release date, which is the date the auditor grants the entity permission to use the report. Here that is March 9, not the report date (March 2) or the date Honey Entertainment sent the statements to its lenders (March 20). Sixty days after March 9, Year 2, is May 8, Year 2. For an issuer audit, the PCAOB would allow only 14 days.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP dated its report on the Year 1 financial statements of Polar Inc., an issuer, March 3, Year 2. It gave Polar permission to use the report on March 10, Year 2, and completed the assembly of the final audit file on March 20, Year 2. Until what date, at a minimum, must the firm retain the audit documentation?
+
+- March 10, Year 7
+  > This applies the five-year minimum that AU-C 230 sets for nonissuer audits. Polar is an issuer, so AS 1215's seven years applies.
+- March 3, Year 9
+  > This counts seven years from the report date. The retention period runs from the report release date, March 10.
+- [o] March 10, Year 9
+  > AS 1215 requires retention for seven years from the report release date, the date the firm gave Polar permission to use the report: March 10, Year 2, plus seven years.
+- March 20, Year 9
+  > This counts from the date the firm finished assembling the file. The retention period runs from the report release date.
+
+For an issuer audit, AS 1215 requires the firm to retain audit documentation for at least seven years from the report release date, which is the date the auditor grants the client permission to use the report. Polar's report release date is March 10, Year 2, so the documentation must be kept until at least March 10, Year 9. The file itself had to be complete within 14 days of release, by March 24, Year 2, a deadline the firm met. A nonissuer's file would be kept for at least five years.
 
 </MultipleChoice>
 
@@ -139,6 +207,23 @@ Honeycomb & Hollow LLP audits Polar Inc., an issuer, and Panda Industries, a non
   > Both standards require the auditor to document information that is inconsistent with its final conclusion on a significant matter and how the inconsistency was addressed.
 
 AU-C 230 and AS 1215 share the experienced auditor test and most of the content requirements: the identifying characteristics of the items tested, who performed and reviewed the work and when, and how information inconsistent with a final conclusion on a significant matter was addressed. The PCAOB adds an engagement completion document that identifies all significant findings or issues, a 14-day documentation completion date and 7-year retention, a presumption that undocumented work was not performed, and requirements for documenting the work of other auditors.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+During a PCAOB inspection of Honeycomb & Hollow LLP's audit of Grizzly Industries, an issuer, the inspector finds no documentation that the team tested the operating effectiveness of controls over payroll, as the audit plan called for. The senior assigned to the work says she remembers performing the tests and finding no exceptions. Under AS 1215, which of the following is accurate?
+
+- [o] The firm must prove the tests were done with persuasive other evidence
+  > If the documentation does not show that a procedure was performed, AS 1215 requires the auditor to demonstrate with persuasive other evidence that it was.
+- The senior's oral explanation is enough to show the tests were done
+  > Oral explanation alone is not persuasive other evidence. It can clarify what the file shows but cannot replace documentation.
+- The firm may add a memo dated as of the report date describing the tests
+  > An addition to the file must show when it was actually made, who made and reviewed it, and why. Backdating it would misrepresent the record.
+- The firm may not offer any evidence once the file is complete
+  > The presumption that undocumented work was not done can be overcome, but only with persuasive other evidence.
+
+AS 1215 presumes that work the documentation does not show was not performed. To overcome the presumption, the auditor must demonstrate with persuasive other evidence that the procedures were performed, the evidence was obtained, and appropriate conclusions were reached. The senior's recollection is an oral explanation, which on its own is not persuasive other evidence, and any memo added now must carry its actual date and the reason it was added.
 
 </MultipleChoice>
 

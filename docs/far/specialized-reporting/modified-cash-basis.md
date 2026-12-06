@@ -60,6 +60,23 @@ The **modified cash basis** fixes the worst of those distortions. It starts with
 
 Entities do not all choose the same modifications. The framework is more flexible than GAAP, but each entity must apply its choices consistently and describe them in the notes.
 
+<MultipleChoice>
+
+Grizzly Inc. prepares its financial statements on the modified cash basis. Which of the following modifications to the cash basis has substantial support?
+
+- Capitalizing office salaries and amortizing them
+  > GAAP expenses office salaries as employees earn them, so capitalizing them is not a GAAP treatment and lacks substantial support.
+- Recognizing revenue when a customer places an order
+  > GAAP does not recognize revenue when an order is placed, before the company has performed. A modification with no basis in GAAP lacks substantial support.
+- [o] Recording inventory as an asset until it is sold
+  > Carrying inventory as an asset and expensing it as cost of goods sold applies the GAAP treatment, so it has substantial support.
+- Revaluing equipment to its appraised value each year
+  > GAAP carries equipment at cost less accumulated depreciation, not at appraised value. A modification that departs from the GAAP treatment lacks substantial support.
+
+The modified cash basis starts from the cash basis and adds selected accrual treatments. Each modification must have substantial support, which generally means it applies the GAAP treatment to the item, as capitalizing and depreciating long-lived assets, recording borrowings as liabilities, and recording inventory do. A modification that GAAP would not allow, such as capitalizing ordinary operating costs, recognizing revenue before it is earned, or writing assets up to appraised values, does not qualify.
+
+</MultipleChoice>
+
 ### Example: Preparing Modified Cash Basis Statements {/* #example-preparing-modified-cash-basis-statements */}
 
 Kodiak Partners, a consulting firm, prepares modified cash basis statements. It began the year with \$20,000 of cash and \$20,000 of partners' capital. During the year:
@@ -180,6 +197,31 @@ Accrual revenue = cash collected + ending receivables - beginning receivables + 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Panda Industries keeps its books on the cash basis. In Year 2 it paid \$420,000 for operating expenses. Its balances were:
+
+| Account | January 1, Year 2 | December 31, Year 2 |
+|---|---:|---:|
+| Accounts receivable | \$30,000 | \$45,000 |
+| Accrued operating expenses | 26,000 | 18,000 |
+| Prepaid operating expenses | 9,000 | 15,000 |
+
+What amount should Panda report as operating expenses for Year 2 on the accrual basis?
+
+- [o] \$406,000
+  > Cash paid of \$420,000, less the \$8,000 decrease in accrued expenses and the \$6,000 increase in prepaid expenses.
+- \$418,000
+  > This adds the \$6,000 increase in prepaid expenses. Cash paid in advance builds up an asset, not an expense, so the increase is subtracted.
+- \$420,000
+  > This is the cash paid, the cash-basis figure. Accrual expense adjusts it for the changes in accrued expenses and prepaid expenses.
+- \$422,000
+  > This adds the \$8,000 decrease in accrued expenses. When accrued expenses fall, part of the cash paid settled expenses of the prior year, so the decrease is subtracted.
+
+Accrual expense = cash paid + ending accrued liabilities - beginning accrued liabilities + beginning prepaids - ending prepaids = \$420,000 + \$18,000 - \$26,000 + \$9,000 - \$15,000 = \$406,000. Part of the cash Panda paid settled expenses it had accrued in Year 1, and part paid in advance for Year 3, so its Year 2 expense is less than the cash paid. The receivables affect revenue, not expenses.
+
+</MultipleChoice>
+
 ### Cost of Goods Sold from Cash Payments {/* #cost-of-goods-sold-from-cash-payments */}
 
 A merchandiser that keeps cash-basis records knows what it paid its suppliers, not the cost of what it sold. Converting to accrual cost of goods sold takes two steps. First find purchases, the cash paid to suppliers adjusted for the change in accounts payable to them. Then run purchases through inventory:
@@ -268,5 +310,22 @@ What amount should Polar report as the excess of revenues over expenses before i
   > This reverses both adjustments. Tax depreciation is higher than GAAP depreciation, which lowers income, and the tax method deducts warranty costs only when paid, which raises it.
 
 Income tax basis statements use the methods of the tax return, so depreciation is \$75,000 instead of \$60,000, and warranty cost is the \$15,000 paid instead of the \$25,000 accrued: \$400,000 - \$15,000 + \$10,000 = \$395,000. Items that never appear on the return, such as tax-exempt interest and nondeductible fines, are still reported, often on separate lines or in the notes, so the statements show every transaction. There are no deferred taxes, because there are no book-tax differences to defer.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc., a C corporation, files its federal income tax return on the accrual method and prepares its financial statements on the income tax basis. Its Year 2 return shows income tax of \$63,000, and Grizzly made estimated tax payments of \$55,000 during Year 2. Under GAAP, Grizzly would also report \$9,000 of deferred tax expense, because its tax depreciation exceeds its book depreciation. What amount should Grizzly report as income tax expense in its Year 2 statement of revenues and expenses (income tax basis)?
+
+- \$0
+  > This drops income taxes altogether. The income tax basis has no deferred taxes, but a corporation still owes tax on the income its return reports, and it reports that tax as an expense.
+- \$55,000
+  > This is the tax Grizzly paid during the year. Grizzly uses the accrual method, so it reports the tax on its Year 2 return whether or not it has been paid.
+- [o] \$63,000
+  > This is the tax on the Year 2 return. Income tax basis statements use the same methods as the return, so there are no book-tax differences and no deferred taxes.
+- \$72,000
+  > This adds the GAAP deferred tax expense. Deferred taxes come from differences between book and tax methods, and income tax basis statements use the tax methods, so there are none.
+
+Income tax basis statements follow the methods of the tax return. Because their amounts match the return, there are no temporary differences to defer, and no deferred tax asset, liability, or expense. Grizzly files on the accrual method, so its income tax expense is the tax on its Year 2 return, \$63,000, of which \$8,000 is still payable at year-end after the \$55,000 of estimated payments.
 
 </MultipleChoice>

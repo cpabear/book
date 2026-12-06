@@ -43,6 +43,23 @@ SAS 145 calls the transaction-level controls inside a business process informati
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co.'s ERP rejects any sales order without a valid customer number, and a clerk compares each day's shipping documents with the invoices the ERP created. Under AU-C 315, as revised by SAS 145, both are information-processing controls, which directly address risks to the integrity of information. What does the integrity of information mean in that definition?
+
+- Its confidentiality, integrity, and availability
+  > These are the objectives of information security (the CIA triad). They describe whether systems and data are protected, not the qualities of financial data that information-processing controls address.
+- [o] Its completeness, accuracy, and validity
+  > SAS 145 defines information-processing controls as controls that directly address risks to the integrity of information, meaning its completeness, accuracy, and validity. The edit check protects validity, and the comparison of shipping documents with invoices protects completeness.
+- Its existence, rights and obligations, and valuation
+  > These are assertions about account balances. Information-processing controls help address assertion-level risks, but the definition describes the integrity of the information itself.
+- Its relevance, faithful representation, and comparability
+  > These are qualitative characteristics of useful financial information in the FASB's conceptual framework, not the auditing standards' description of information integrity.
+
+AU-C 315, as revised by SAS 145, calls transaction-level controls information-processing controls: controls in IT applications or manual processes that directly address risks to the integrity of information, meaning its completeness, accuracy, and validity. An edit check that rejects orders with no valid customer number protects validity, and comparing shipping documents with invoices protects completeness. Entity-level controls support these controls but do not act on the data of individual transactions.
+
+</MultipleChoice>
+
 ---
 
 ## Identifying Significant Processes and Data Flows {/* #identifying-significant-processes-and-data-flows */}
@@ -78,6 +95,23 @@ The auditor starts from the significant classes of transactions and asks which p
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Ursa Security runs many business processes, including order to cash, purchase to pay, payroll, an employee training program, and the scheduling of building maintenance. Its auditor is deciding which processes to understand and document as part of risk assessment. Which approach should the auditor take?
+
+- Document every process Ursa runs, so that no possible source of misstatement is missed
+  > The auditor does not document every process. A process that creates no significant transactions or data, such as the training program, adds work without addressing a risk of material misstatement.
+- Document only the processes whose controls the auditor plans to test for reliance
+  > The understanding is part of risk assessment and is required whether or not the auditor plans to rely on controls. A process behind a significant account must be understood even in a fully substantive audit.
+- Document the processes that Ursa's internal auditors reviewed during the year
+  > Internal audit's plan reflects its own priorities. The auditor's scope comes from its own identification of significant accounts and relevant assertions.
+- [o] Start from the significant accounts and disclosures and their relevant assertions
+  > For each significant class of transactions, account balance, and disclosure, the auditor asks which process creates the transactions and which IT applications capture, store, and process the data. Those are the processes to understand and document.
+
+The auditor does not document every process the entity runs. The work starts from the significant classes of transactions, account balances, and disclosures and their relevant assertions, and for each one the auditor identifies the process that creates the transactions and the systems that handle the data. At Ursa, that points to order to cash, purchase to pay, payroll, and the financial close, which matters in every audit, but not to the training program or the maintenance schedule.
+
+</MultipleChoice>
+
 ### Direct and Indirect Data Flows {/* #direct-and-indirect-data-flows */}
 
 The blueprint asks for the data flows that **directly or indirectly** affect the financial statements. A direct flow carries data that becomes an amount, such as an invoice posting to revenue. An indirect flow supplies data that other steps rely on: the price master file that sets every invoice price, the credit limits that drive the credit check, the aging used to estimate the allowance, or the sales-by-product report behind the revenue disaggregation note. Indirect flows are easy to miss because no journal entry comes from them, yet a wrong credit limit or a stale price file can misstate thousands of transactions. The auditor also maps the **hand-offs**, where data moves between people or systems (a nightly interface, a file upload, a spreadsheet re-keyed into the ledger), because that is where transactions get lost, duplicated, or changed.
@@ -99,6 +133,23 @@ A direct data flow carries data that becomes an amount in the financial statemen
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Kodiak Corp.'s warehouse management system records each shipment. Each evening, a billing clerk exports the day's shipments to a spreadsheet, adds freight charges, and keys the totals into the billing system, which creates the invoices and posts them to the general ledger automatically. The automatic posting has run without error for years. At which point in this flow are shipments most likely to be lost, duplicated, or changed?
+
+- The warehouse system's recording of each shipment
+  > This confuses where data originates with where it is most at risk. No data moves between people or systems when the warehouse system records a shipment.
+- [o] The clerk's keying of spreadsheet totals into billing
+  > Hand-offs, where data moves between people or systems, are where transactions get lost, duplicated, or changed. A spreadsheet re-keyed by hand is the riskiest kind, with nothing automatic to show that every shipment arrived intact.
+- The billing system's automatic posting to the ledger
+  > An automated posting inside one system works the same way every time, and its record is clean. It is less likely to fail than a manual transfer between systems.
+- The ledger's summary of sales for the financial statements
+  > Summarizing ledger balances changes no underlying data and involves no transfer between people or systems.
+
+The auditor maps the data flows that directly or indirectly affect the statements, including the hand-offs, where data moves between people or systems through an interface, a file upload, or a spreadsheet re-keyed into another system. Those are the points where transactions get lost, duplicated, or changed. At Kodiak, the evening export and re-keying is a manual hand-off, so the auditor looks there for a control, such as a comparison of shipment counts and totals in the warehouse system with the invoices created.
+
+</MultipleChoice>
+
 ### The Financial Close and Journal Entry Process {/* #the-financial-close-and-journal-entry-process */}
 
 One process is significant in every audit: **financial close and reporting**, which covers how transaction totals reach the general ledger, how journal entries are initiated, authorized, recorded, and processed, and how the statements and disclosures are prepared. Under AU-C 315, controls over journal entries are always among the controls the auditor must identify and evaluate, because management override usually works through entries made outside the normal flow (see [Limitations of Controls and Management Override](./limitations-of-controls-and-management-override.md#1-test-the-appropriateness-of-journal-entries-and-other-adjustments)). In an integrated audit, AS 2201 requires the auditor to evaluate the period-end financial reporting process, including its inputs and outputs, the IT involved, who participates, and the types of adjusting and consolidating entries.
@@ -117,6 +168,23 @@ The auditor of Ursa Security, a nonissuer, plans a substantive approach for ever
   > Evaluating the design and implementation of identified controls is required on every audit, whether or not the auditor plans to rely on them, because it informs the risk assessment.
 
 Under AU-C 315, the auditor identifies the controls that address risks of material misstatement at the assertion level: controls over significant risks, controls over journal entries (including nonstandard entries for nonrecurring or unusual transactions), controls whose operating effectiveness the auditor plans to test, and others it judges appropriate. It then evaluates their design and determines whether they are implemented. Controls over journal entries are on the list in every audit, even a fully substantive one, because management override usually works through them.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. is an issuer, and its auditor is performing an integrated audit. Polar's controller prepares the consolidated financial statements from the general ledger in a set of spreadsheets and records several topside consolidating entries each quarter. Under AS 2201, what must the auditor evaluate about Polar's period-end financial reporting process?
+
+- The controls over the standard entries that post automatically from the subledgers
+  > Routine postings from the subledgers belong to the transaction processes. The period-end evaluation reaches the topside and consolidating entries, which are made outside the normal flow and are where override is most likely.
+- The controls over the disclosures, since the amounts are tested through other processes
+  > Disclosures are one output of the period-end process, but AS 2201 also requires evaluating its inputs, the entries made at period-end, and how the statements are prepared.
+- The controls that internal audit has already tested and found effective this year
+  > The auditor may use the work of others in some tests, but the standard, not internal audit's plan, sets what the auditor must evaluate.
+- [o] Its inputs, outputs, IT, participants, and adjusting and consolidating entries
+  > AS 2201 requires the auditor to evaluate the period-end financial reporting process, including its inputs and outputs, the extent of IT involvement, who from management participates, and the types of adjusting and consolidating entries.
+
+Financial close and reporting is significant in every audit because every account passes through it. In an integrated audit, AS 2201 requires the auditor to evaluate the period-end financial reporting process: its inputs, procedures, and outputs; the extent of IT involvement; who participates from management; the locations involved; the types of adjusting and consolidating entries; and the oversight by management, the board, and the audit committee. Polar's spreadsheets and topside entries are exactly the kind of period-end activity that evaluation covers.
 
 </MultipleChoice>
 
@@ -168,6 +236,23 @@ A flowchart makes gaps visible: a document that goes nowhere, a decision with no
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Grizzly Inc.'s auditor is drawing a flowchart of the payroll process with the standard symbols. In the process, a payroll clerk enters approved time sheets, the system looks up each employee's pay rate in the employee master file, and the payroll manager decides whether to release the payroll run. Which symbol should represent the employee master file?
+
+- [o] A cylinder
+  > A cylinder represents a file or database, such as a master file that the system reads.
+- A diamond
+  > A diamond represents a decision, such as the payroll manager's choice to release the run.
+- A parallelogram
+  > A parallelogram represents a document or other input or output, such as the time sheets.
+- A rectangle
+  > A rectangle represents a processing step, such as the clerk's entry of the time sheets.
+
+Flowcharts use a few standard symbols: a rounded box for the start or end, a rectangle for a processing step, a diamond for a decision, a parallelogram for a document or other input or output, and a cylinder for a file or database. The employee master file is a stored file that the system reads, so it is a cylinder. Drawing each element with the right symbol lets a reader see at a glance where data is stored, where decisions are made, and where a branch is missing.
+
+</MultipleChoice>
+
 ---
 
 ## Performing a Walkthrough {/* #performing-a-walkthrough */}
@@ -203,6 +288,23 @@ In an integrated audit, AS 2201 paragraph .34 requires the auditor to understand
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Panda Industries is a nonissuer. Its auditor has identified the controls in Panda's revenue process that address risks of material misstatement at the assertion level, and plans a fully substantive approach with no reliance on any of them. Which of the following is correct about the auditor's work on those controls under AU-C 315?
+
+- A walkthrough of each significant process is required in every audit
+  > AU-C 315 does not require a walkthrough. A walkthrough is the usual way to go beyond inquiry, but other procedures, such as inspecting evidence that a control was performed, can serve.
+- No work is required on them, because the auditor plans no reliance
+  > Evaluating design and determining implementation of identified controls is required in every audit, because it informs the risk assessment, whether or not the auditor plans to rely on the controls.
+- Inquiry of the people who perform them is enough to show implementation
+  > Inquiry alone never establishes that a control is implemented. The auditor must corroborate it with observation, inspection, or reperformance.
+- [o] Procedures beyond inquiry are needed; a walkthrough usually suffices
+  > For each identified control, the auditor evaluates design and determines implementation by performing procedures in addition to inquiry. A walkthrough that goes beyond inquiry ordinarily is sufficient for both.
+
+Under AU-C 315, the auditor identifies the controls that address risks of material misstatement at the assertion level, then evaluates whether each is designed effectively and determines whether it has been implemented by performing procedures in addition to inquiry. This is required in every audit, even a fully substantive one, because it shapes the risk assessment. A walkthrough is not required, but a walkthrough that goes beyond inquiry ordinarily is sufficient for both design and implementation.
+
+</MultipleChoice>
+
 ### Steps and Probing Questions {/* #steps-and-probing-questions */}
 
 1. **Select a typical transaction** from the current year, such as one sale from the sales journal.
@@ -231,6 +333,23 @@ A walkthrough corroborates inquiry at each control point by inspecting evidence 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Inc.'s auditor is planning a walkthrough of Polar's sales process. Which approach follows the steps of a walkthrough?
+
+- Select a sale from the revenue account and trace it back to the customer's order
+  > This runs the path backward from the ledger. A walkthrough starts at origination, with the source document, and follows the transaction forward through each step.
+- Select a sale from the prior year, whose collection and reporting are complete
+  > The walkthrough uses a typical transaction from the current year, so that it shows the process and controls as they operate now.
+- [o] Select a current-year sale and follow it forward from the customer's order
+  > A walkthrough selects a typical current-year transaction, starts with the source document, and follows it step by step through each system and hand-off to the ledger and the statements.
+- Review Polar's flowchart with the sales manager instead of tracing an actual sale
+  > A flowchart is the auditor's map, not evidence. The walkthrough follows a real transaction using the same documents and IT that Polar's personnel use, and the results are compared with the flowchart.
+
+A walkthrough follows a transaction from origination through the entity's processes and information systems until it is reflected in the financial records. The auditor selects a typical transaction from the current year, starts with the source document (the customer's order), follows it with the people who do the work through each system and hand-off to the general ledger and the statements, corroborates each control point, and then updates the flowchart and documentation for what it found.
+
+</MultipleChoice>
+
 ### What a Walkthrough Can and Cannot Show {/* #what-a-walkthrough-can-and-cannot-show */}
 
 A walkthrough can confirm the auditor's understanding of the flow, show what could go wrong and where, and support conclusions that controls are effectively designed and implemented. It cannot, on its own, show that a control operated effectively throughout the period: seeing a manual review performed on October 8 says nothing about March. The two sets of standards draw that line a little differently.
@@ -255,6 +374,23 @@ In a walkthrough, an auditor observes a supervisor perform one month's review of
   > Under AICPA standards, seeing a manual control performed once says nothing about the other months. The auditor would test a sample of months.
 
 A walkthrough confirms the auditor's understanding and supports conclusions on design and implementation, but seeing a manual control performed once says little about the rest of the period. Under AU-C 315, design and implementation procedures can double as a test of operating effectiveness only for an automated control, when they meet the requirements of a test of controls and general IT controls provide for its consistent operation. AS 2201 allows that a walkthrough might provide sufficient evidence of operating effectiveness for a lower-risk control, depending on the procedures performed and their results.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In a walkthrough at Kodiak Corp., a nonissuer, the auditor inspects the ERP's configuration and watches the system reject a sales order entered below the approved price. The auditor wants these procedures to serve also as the test of the control's operating effectiveness for the year, and they meet the requirements of a test of controls. Under AU-C 315, what else must be true?
+
+- [o] General IT controls provide for its consistent operation
+  > Under AU-C 315, design and implementation procedures on an automated control can serve as a test of operating effectiveness only if general IT controls, such as those over program changes and access, keep it operating the same way all period.
+- The control addresses a risk that the auditor has assessed as lower
+  > This borrows the PCAOB's view, under which a walkthrough might be enough for a lower-risk control. AICPA standards tie the exception to automated controls backed by effective general IT controls.
+- The walkthrough was performed during the last month of the year
+  > Timing near year-end does not show that the control worked the same way earlier in the year. Consistent operation comes from effective general IT controls.
+- Internal audit has also tested the control during the same year
+  > Internal audit's work can add to the auditor's evidence, but it is not the condition that lets a walkthrough stand as the test of an automated control.
+
+A walkthrough confirms the auditor's understanding and supports conclusions on design and implementation, but it ordinarily does not show that a control operated throughout the period. AU-C 315 makes one exception: for an automated control, design and implementation procedures can also serve as a test of operating effectiveness if they meet the requirements of a test of controls and general IT controls provide for the control's consistent operation. Without effective controls over program changes and access, no one could be sure the price check worked the same way all year.
 
 </MultipleChoice>
 
@@ -288,6 +424,23 @@ At Grizzly Inc.'s warehouse, dock workers sometimes accept deliveries when the r
   > The amounts of the recorded payables are not in question. The weakness affects whether some liabilities are recorded at all.
 
 A what-could-go-wrong analysis ties a step in the process to an assertion. Receipts that never reach the receiving system make the received-not-invoiced report, and the accrual built from it, incomplete, so accounts payable and inventory are understated. The same weakness makes the report unreliable as audit evidence: a search for unrecorded liabilities based on it would miss exactly these items, so the auditor would rely instead on payments after year-end and vendor statements.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At Grizzly Inc., accounts payable clerks choose the general ledger account for each vendor invoice when they enter it, and no one reviews the coding. The auditor finds that a \$90,000 invoice for legal services received, billed, and recorded in November was coded to advertising expense. Which assertion is most directly at risk from this weakness?
+
+- [o] Classification
+  > A purchase coded to the wrong account is the posting risk tied to classification: whether transactions are recorded in the proper accounts.
+- Cutoff
+  > The services were received, billed, and recorded in November. Cutoff is at risk when a purchase is recorded in the wrong period.
+- Occurrence
+  > The services were received and the invoice is valid. Occurrence is at risk when recorded purchases did not happen, such as an invoice for services never received.
+- Rights and obligations
+  > Grizzly does owe the law firm, so the liability is its obligation. Only the expense account the invoice was charged to is wrong.
+
+A what-could-go-wrong analysis links each step to an assertion. At posting, a purchase can be coded to the wrong account (classification) or the wrong period (cutoff). Here the amount, the period, and the purchase itself are all right; only the account is wrong, so classification is at risk. A sound design would add a control, such as default account coding by vendor or a review of the coding on invoices over a set amount.
 
 </MultipleChoice>
 
@@ -328,6 +481,23 @@ Many manual controls are IT-dependent: the person performing them works from a s
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Which of the following controls in Grizzly Inc.'s purchasing process is a detective control?
+
+- The ERP rejects an invoice number already entered for the same vendor
+  > The duplicate check stops the invoice before it is recorded, so it is a preventive verification.
+- The budget holder approves each requisition before a purchase order is issued
+  > Approval before the purchase order is issued stops an unauthorized purchase before it happens, a preventive authorization.
+- ERP roles let only the vendor master team add new vendors to the system
+  > Restricting who can add vendors keeps fictitious vendors from being set up, a preventive logical access control.
+- [o] Accounting reconciles vendor statements to the payables subledger monthly
+  > A reconciliation compares recorded balances with an independent source after the fact, so it finds errors already recorded, in time to correct them. That makes it detective.
+
+Preventive controls stop an error before it is recorded; detective controls find it afterward, in time to correct it. Authorizations, verifications such as edit checks and matches, physical and logical access restrictions, and segregation of duties usually work before the fact. Reconciliations work after the fact: the monthly comparison of vendor statements with the subledger would reveal an unrecorded invoice or a payment posted to the wrong vendor. A sound process has both kinds.
+
+</MultipleChoice>
+
 ---
 
 ## The Risk and Control Matrix {/* #the-risk-and-control-matrix */}
@@ -350,6 +520,23 @@ While completing the risk and control matrix for Kodiak Corp.'s payroll process,
   > Controls over other risks do not address the completeness of the accrual. With no control over it, control risk for that assertion is at the maximum.
 
 A risk and control matrix links each what-could-go-wrong and its assertion to the control that addresses it. Every relevant assertion should have at least one control mapped to it, or a note that none exists, and a missing necessary control is a deficiency in design. The auditor evaluates its severity, keeps control risk for the assertion at the maximum, and designs substantive procedures, such as recalculating the accrual from the first payroll after month-end.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp.'s policy manual says the controller approves every manual journal entry before it posts. In the walkthrough, the auditor learns that the ERP routes only entries over \$50,000 to the controller; smaller entries post without anyone's review. How should the auditor describe this control in the risk and control matrix?
+
+- [o] As it actually operates, for entries over \$50,000, and evaluate the gap
+  > Each control should be described as it actually operates, not as the policy manual says. The entries of \$50,000 or less that no one reviews are a gap to evaluate as a possible deficiency.
+- As the policy manual states it, with the walkthrough findings in a separate memo
+  > Describing the control as written would overstate its reach in the matrix, the document that the conclusions and tests are recorded against. Finding the difference between policy and practice is what the walkthrough is for.
+- As covering all entries, since every large entry is approved by the controller
+  > Smaller entries can add up to a material amount, and override often uses entries kept under a review threshold. The matrix must show what the control does not reach.
+- Leave it out of the matrix until Kodiak brings practice in line with its policy
+  > A control that exists, even with a narrower reach than documented, belongs in the matrix with an accurate description. Leaving it out would hide both the control and the gap.
+
+A risk and control matrix links each what-could-go-wrong and its assertion to the control that addresses it, described well enough to evaluate and test: who performs it, how often, whether it is automated or manual and preventive or detective, and what evidence it leaves. Each control should be described as it actually operates. Kodiak's approval covers only entries over \$50,000, so the matrix should say so, and the auditor evaluates whether the unreviewed entries leave a risk unaddressed.
 
 </MultipleChoice>
 
@@ -382,6 +569,23 @@ In September, the auditor of Panda Industries, a nonissuer, observes the control
   > Design and implementation support the risk assessment and the design of further procedures. Without tests of operating effectiveness, control risk stays at the maximum.
 
 Design and implementation answer whether a control could prevent or detect a material misstatement and whether it is in use. They support the risk assessment and the design of further procedures, but not reliance: control risk stays at the maximum until the auditor tests operating effectiveness across the period of reliance. For a manual control such as a monthly review, that means testing a sample of months.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Cub Entertainment sells tickets online. Millions of low-value sales each year are initiated, recorded, and processed entirely by its IT systems, with no paper documents. Cub's auditor concludes that substantive procedures alone cannot provide sufficient appropriate evidence about the occurrence and completeness of these sales. What should the auditor do?
+
+- Evaluate the design and implementation of the controls, with control risk at the maximum
+  > Design and implementation support the risk assessment, but not reliance. When substantive procedures alone are not enough, the auditor needs evidence that the controls operated effectively.
+- Increase the sample sizes for tests of details until the evidence is sufficient
+  > The problem is not the size of the sample but the nature of the evidence: with no paper trail, larger samples of system records still depend on the system having processed them correctly.
+- Modify the opinion, because the evidence cannot be obtained through substantive procedures
+  > The auditor can still obtain sufficient appropriate evidence by testing the controls. A scope limitation arises only if no procedures can provide it.
+- [o] Test the operating effectiveness of the controls over the processing of sales
+  > When substantive procedures alone cannot provide sufficient appropriate evidence, the auditor must test the operating effectiveness of the relevant controls, whether or not it would prefer a substantive approach.
+
+Testing operating effectiveness is required when the auditor plans to rely on controls, when substantive procedures alone cannot provide sufficient appropriate evidence, and in an integrated audit. High-volume sales processed electronically with no paper trail are the usual example of the second case: the evidence of occurrence and completeness exists only in the system, so the auditor tests the controls over that processing, including the general IT controls behind them, throughout the period.
 
 </MultipleChoice>
 
@@ -420,6 +624,23 @@ A control is effectively designed only if, operated as prescribed, it can preven
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Sloth Security's ERP pays a vendor invoice without further review if the invoice price is within 15% of the purchase order price. Invoices outside that range go to a buyer who is independent of accounts payable, and she investigates and resolves each one within two days. Sloth buys about \$40 million of goods a year, and materiality is \$300,000. On which design question is the match most clearly deficient?
+
+- Coverage
+  > The match applies to every vendor invoice, so it reaches all purchases. Its weakness is what it lets through, not what it skips.
+- Follow-up
+  > Exceptions go to an independent buyer who investigates and resolves each one promptly, so follow-up is sound.
+- [o] Precision
+  > A 15% tolerance could let overbilling of up to \$6 million a year (15% of \$40 million) through without review, many times materiality. A control must be precise enough to catch a misstatement that matters.
+- Timing
+  > The match runs before each invoice is paid, and exceptions are cleared within two days, early enough for errors to be corrected.
+
+A control is effectively designed if, operated as prescribed, it can prevent, or detect and correct, a material misstatement. One of the design questions is precision: would the control catch a misstatement that matters? Sloth's match covers every invoice, runs before payment, and has sound follow-up, but its 15% tolerance could let price differences of up to 15% of \$40 million, or \$6 million, pass without review, against materiality of \$300,000. A much tighter tolerance would make the match far more precise.
+
+</MultipleChoice>
+
 ### Has It Been Placed in Operation? {/* #has-it-been-placed-in-operation */}
 
 A control is implemented, or placed in operation, if it exists and the entity is using it. The auditor corroborates inquiry with at least one other procedure applied to a current transaction: inspecting the evidence of performance, observing the control, or reperforming it. Watch for the gap between paper and practice. A policy manual or job description shows that a control was designed, not that anyone performs it. Even signatures can mislead, because a reviewer who initials a reconciliation without reading it leaves the same mark as one who reads every line; probing questions about how the work is done expose the difference.
@@ -438,6 +659,23 @@ Polar Inc., a nonissuer, requires its controller to approve every manual journal
   > The manual shows how the control was designed, not that anyone performs it. Judging the threshold is part of evaluating design, not implementation.
 
 AU-C 315 requires the auditor to determine whether each identified control has been implemented by performing procedures in addition to inquiry. One current transaction is usually enough: inspecting evidence that the control was performed, observing it, or reperforming it, as in a walkthrough. That shows the control is in place; it does not show that it operated effectively all year, which takes a test of controls across the period.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At Panda Industries, a dock supervisor compares each outgoing load with its bill of lading before the truck is allowed to leave. The comparison leaves no signature or other record. Which procedure would best allow Panda's auditor to determine that the control has been implemented?
+
+- Asking the dock supervisor to describe how she compares each load
+  > This is inquiry alone, which never establishes that a control is implemented.
+- [o] Observing the supervisor compare a current load with its bill of lading
+  > When a control leaves no documentary evidence, the auditor corroborates inquiry by observing the control performed on a current transaction. That shows the control exists and is being used.
+- Inspecting a sample of bills of lading for the supervisor's initials
+  > The comparison leaves no initials or other record, so there is nothing to inspect, and unmarked bills of lading would show nothing either way.
+- Reading the job description that assigns the comparison to the supervisor
+  > A job description shows that the control was designed, not that anyone performs it.
+
+A control is implemented, or placed in operation, if it exists and the entity is using it. The auditor corroborates inquiry with at least one other procedure applied to a current transaction: inspecting evidence of performance, observing the control, or reperforming it. A control that leaves no record cannot be inspected, so observation is the natural procedure. One observation shows implementation, not that the comparison happened for every load all year; that would take a test of operating effectiveness.
 
 </MultipleChoice>
 
@@ -461,6 +699,23 @@ A senior's workpaper on one of Polar Inc.'s controls reads in full: "Bank reconc
   > Access to the accounts may matter when evaluating segregation of duties, but a list of names is not what the conclusion lacks.
 
 AU-C 315 requires the auditor to document its evaluation of design and its determination of implementation for each identified control, and AU-C 230 requires enough detail for an experienced auditor to understand the procedures, the evidence, and the conclusions. A good conclusion names the control and the risk and assertion it addresses, states the procedures performed and the documents examined (for example, the September reconciliation and the controller's dated signature), and gives the result and its effect on the audit plan.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Ursa Security is a nonissuer. Its auditor identified 14 controls that address risks of material misstatement at the assertion level: 4 address significant risks, 3 are controls over journal entries, 5 are controls whose operating effectiveness the auditor plans to test, and the other 2 the auditor identified on its own judgment. For how many of these controls must the auditor document its evaluation of design and its determination of implementation?
+
+- 5
+  > This limits the documentation to the controls the auditor will rely on. Design and implementation are evaluated, and documented, for every identified control, relied on or not.
+- 7
+  > This counts only the controls over significant risks and journal entries, which AU-C 315 requires the auditor to identify in every audit. Once a control is identified for any reason, its evaluation is documented.
+- 12
+  > This leaves out the controls identified on the auditor's judgment. They are identified controls too, so the same requirement applies.
+- [o] 14
+  > AU-C 315 requires the auditor to document its evaluation of design and its determination of implementation for each identified control.
+
+AU-C 315 requires the auditor to identify controls over significant risks, controls over journal entries, controls whose operating effectiveness it plans to test, and others it judges appropriate, and then to evaluate the design of each and determine whether it has been implemented. The documentation requirement follows the same list: the evaluation and the determination are documented for each identified control, here all 14, in enough detail for an experienced auditor to understand the procedures performed and the conclusions reached.
 
 </MultipleChoice>
 
@@ -490,6 +745,23 @@ During walkthroughs at Sloth Security, the auditor makes the following findings.
   > The check is properly designed but did not operate for a week. That is a deficiency in operation, and the auditor would look at the invoices processed that week.
 
 A deficiency in design exists when a necessary control is missing or an existing control would not meet its objective even if it operated exactly as designed. A deficiency in operation exists when a properly designed control does not operate as designed, or when the person performing it lacks the authority or competence to do it effectively. Giving a reconciliation to someone with incompatible duties fails the design test, so the clerk's reconciliation is a design deficiency whatever the quality of the work.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In an integrated audit of Polar Inc., an issuer with a December 31 year-end, the auditor finds that a material weakness in controls over revenue existed from January through July. On August 1, management put a properly designed replacement control in place, and the auditor's tests show that it operated effectively from then through December 31, long enough to support a conclusion. What opinion on internal control over financial reporting should the auditor most likely express?
+
+- An adverse opinion, because the weakness existed for seven months of the year
+  > The opinion on internal control speaks as of year-end. A weakness corrected and tested before December 31 does not exist at the date the opinion covers.
+- A qualified opinion, limited to the months in which the weakness existed
+  > AS 2201 does not provide for a qualified opinion because of a material weakness, and this weakness no longer exists at year-end anyway.
+- [o] An unmodified opinion, because the opinion is as of December 31
+  > The opinion on internal control over financial reporting is as of the end of the year. A replacement control that operated long enough to be tested supports it, although the financial statement audit must still deal with January through July.
+- A disclaimer of opinion, because the controls in effect early in the year cannot be tested
+  > The auditor does not need to test controls that were replaced before year-end to give an opinion as of December 31, so there is no scope limitation.
+
+In an integrated audit, a material weakness that exists at year-end leads to an adverse opinion on internal control over financial reporting. Because that opinion is as of December 31, a control that management fixes before year-end can support an unmodified opinion if it operates long enough to be tested. The financial statement audit is a different matter: control risk for revenue stays at the maximum for January through July, and the auditor designs substantive procedures that cover those months.
 
 </MultipleChoice>
 
@@ -528,6 +800,40 @@ flowchart TD
     K --> L(Financial statements<br/>and disclosures)
 ```
 
+<MultipleChoice>
+
+Under Ursa Security's sales terms, title and control of goods pass to the customer when the goods leave Ursa's warehouse (FOB shipping point). Ursa's ERP creates each invoice from a confirmed shipment record, dates it with the ship date, and posts invoices to the ledger nightly. Which assertion about revenue does dating each invoice with the ship date most directly address?
+
+- Classification
+  > Classification concerns whether a sale is recorded in the proper account. The invoice date decides the period, not the account.
+- Completeness
+  > Completeness is addressed by controls that make sure every shipment is invoiced, such as a review of a report of shipments with no matching invoice.
+- [o] Cutoff
+  > Under FOB shipping point terms, control passes at shipment, so a sale belongs in the period in which the goods ship. Dating the invoice with the ship date records it in that period.
+- Occurrence
+  > Occurrence is addressed by creating invoices only from confirmed shipments, so that every recorded sale happened. The date determines when it is recorded.
+
+Each feature of an automated invoicing control maps to an assertion. Invoicing only confirmed shipments addresses occurrence, billing shipped quantities at sales order prices addresses accuracy, and dating each invoice with the ship date addresses cutoff. Under FOB shipping point terms the sale belongs in the period the goods leave the warehouse, so a shipment on December 31 must be recorded as a December sale, whenever the invoice reaches the ledger.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At Grizzly Inc., customer service clerks enter sales orders. So that customers get answers in one call, the clerks also update customers' credit limits in the ERP when the credit manager emails an instruction, and no one compares the changes with her instructions. Which incompatible functions does the clerks' role combine?
+
+- Custody of assets and recordkeeping
+  > The clerks handle neither cash nor goods. Custody combined with recordkeeping is the classic theft risk, but it is not what this role combines.
+- [o] Authorization and recordkeeping
+  > A credit limit is authorization data: it decides which orders may be accepted. Clerks who can set limits and also enter orders can, in effect, authorize their own transactions.
+- Authorization and custody of assets
+  > The clerks do not handle the goods or the cash collected, so custody is not part of their role.
+- None, since both duties are recordkeeping
+  > Updating a credit limit looks like data entry, but the limit is what authorizes sales on credit. With no comparison to the credit manager's instructions, the clerks effectively hold that authority.
+
+Segregation of duties separates authorization, recordkeeping, and custody of assets. Master data such as credit limits, prices, and vendor bank accounts carries authorization: whoever can change it decides which transactions the system accepts. Grizzly's clerks could raise a limit to push through an order the credit manager would refuse, so the role breaks the separation of authorization and recordkeeping. Restricting limit changes to the credit department, or having someone independent compare the change log with approved instructions, would fix the design.
+
+</MultipleChoice>
+
 ### Walkthrough Notes: Sales Order SO-48213 {/* #walkthrough-notes-sales-order-so-48213 */}
 
 On November 12, 2026, a senior on the engagement team walked one October sale through the process with the people who perform each step: an order from **Sun Bear Sporting**, a customer since 2019 in the "Established" credit class.
@@ -555,6 +861,40 @@ Cr. Sales Revenue[r] 34,360
 6. **Cash.** Inspected the lockbox file: Sun Bear paid \$34,360 on November 6, and the ERP matched it to INV-301562 automatically.
 7. **Close and reporting.** Inspected the October receivables reconciliation: no difference; prepared November 4, signed by the controller November 7. Inspected the three October manual entries to revenue; each shows the controller's approval before posting. Traced the revenue account to net sales in the financial statement mapping, and the invoice to the sales-by-product-line report behind the disaggregation note; the report's October total agreed to the general ledger.
 
+<MultipleChoice>
+
+Polar Inc.'s ERP is designed to invoice each shipment at the quantity shipped and the price on the sales order. In a walkthrough, the auditor traces a sales order for 150 jackets at \$90 and 80 helmets at \$45. The warehouse shipped all 150 jackets and 60 helmets; the other 20 helmets are backordered. The customer's purchase order listed helmets at \$40, an outdated price that Polar's sales order corrected. If the control works as designed, what amount should the invoice for this shipment show?
+
+- \$13,500
+  > This bills only the jackets, as if a partly shipped line waited for the backorder. The control bills each shipment at the quantity actually shipped, including the 60 helmets.
+- \$15,900
+  > This prices the helmets at \$40 from the customer's purchase order. The control uses the sales order price, \$45.
+- [o] \$16,200
+  > The invoice bills the quantities shipped at the sales order prices: 150 × \$90 = \$13,500 plus 60 × \$45 = \$2,700.
+- \$17,100
+  > This bills all 80 helmets ordered. The 20 on backorder have not shipped, so billing them now would record a sale that has not occurred.
+
+Reperforming an invoice in a walkthrough shows whether an automated billing control works as designed. Polar's control should bill the quantities that left the warehouse at the prices on the sales order: 150 × \$90 = \$13,500 for the jackets and 60 × \$45 = \$2,700 for the helmets, or \$16,200. The 20 backordered helmets are billed on a separate invoice when they ship. Billing shipped quantities addresses occurrence and accuracy, and billing at sales order prices addresses accuracy.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp.'s ERP requires the sales manager's approval for any credit memo over \$1,000; smaller credit memos post as soon as a clerk enters them. From January through September, clerks issued 900 credit memos totaling \$1,000,000. Of these, 810, totaling \$450,000, were \$1,000 or less. Every credit memo over \$1,000 shows the sales manager's approval. Materiality is \$300,000. What should the auditor conclude about the approval control?
+
+- [o] It is not effectively designed, since unapproved credits exceed materiality
+  > Credits that need no approval have already reached \$450,000, one and a half times materiality, in nine months. Even operating exactly as configured, the control leaves a material amount of credits unauthorized.
+- It is effectively designed, because each unapproved credit memo is immaterial
+  > Small items add up. Whether a control is precise enough is judged against what it could let through in total, not one credit memo at a time.
+- It is effectively designed but has not operated as designed during the year
+  > The ERP enforces the threshold exactly as configured, and every credit memo over \$1,000 was approved. The weakness is the design, not a failure to operate.
+- It has not been implemented, because most credit memos were never approved
+  > The approval step exists and is used for every credit memo over \$1,000, so it is implemented. Implementing a deficient design does not cure it.
+
+A control is effectively designed only if, operated as prescribed, it can prevent or detect a material misstatement. Kodiak's threshold leaves 810 of 900 credit memos (90%) and \$450,000 of \$1,000,000 (45%) approved by no one, and \$450,000 is 1.5 times materiality of \$300,000. That is a design deficiency affecting the occurrence and accuracy of credit memos, and so of net revenue, with an opportunity for fraud through a stream of small credits. Control risk stays at the maximum, and the auditor analyzes credit memos by clerk, customer, and amount, looking for clusters just under \$1,000.
+
+</MultipleChoice>
+
 ### Risk and Control Matrix {/* #risk-and-control-matrix */}
 
 | Ref | What could go wrong | Assertions | Control as documented |
@@ -578,6 +918,40 @@ Cr. Sales Revenue[r] 34,360
 | C7 | Manual, ERP workflow | Preventive | Each entry | Approval record |
 
 Before reading on, decide for each control whether it is effectively designed and whether it is placed in operation.
+
+<MultipleChoice>
+
+Honey Entertainment's ERP prices each sales order from a price master file, and customer service clerks cannot change the price on an order. Only the pricing manager can update the price master. Which evidence would the auditor most likely examine to evaluate the design and implementation of this control?
+
+- The pricing manager's signature on each month's sales invoice register
+  > The control is automated and leaves no signature. A signed register would be evidence of a different, manual control.
+- [o] The ERP's pricing setup and the roles allowed to change prices
+  > An automated control's evidence is in the system: the configuration that prices orders from the master file and the user roles that limit who can change prices, together with a test entry in the walkthrough.
+- Written statements from the clerks that they do not change prices
+  > Written statements are a form of inquiry. They do not show that the system actually prevents price changes.
+- The controller's monthly review of gross margin by product line
+  > A margin review is a separate, less precise detective control. It is not evidence about how the ERP sets prices.
+
+The evidence an auditor examines depends on the kind of control. A manual control often leaves a signature, initials, or a log; an automated control's evidence is in the system, in its configuration and its user roles, and can be confirmed in a walkthrough by trying a transaction the control should stop, such as a price change on a new order. Because an automated control is only as reliable as the general IT controls that protect its settings, the auditor also considers who can change the price master and the configuration.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Each month at Panda Industries, a staff accountant reconciles the accounts receivable subledger to the general ledger control account, and the controller reviews and signs the reconciliation. Which error would this control most likely detect?
+
+- A shipment that the interface never sent to the ERP for invoicing
+  > A shipment that was never invoiced is in neither the subledger nor the ledger, so the two still agree.
+- An invoice billed to a customer at an outdated price
+  > The wrong price flows into both the subledger and the ledger, so the reconciliation shows no difference.
+- [o] A batch of invoices posted to the subledger but not to the ledger
+  > A reconciliation finds differences between two records of the same balance. Invoices that reached the subledger but not the ledger create exactly such a difference.
+- A sale approved for a customer that had exceeded its credit limit
+  > The sale is recorded in both records at the same amount. Whether the customer can pay is a valuation question that credit controls address.
+
+A subledger-to-ledger reconciliation compares two records of the same balance, so it detects errors that make them disagree, such as a batch posted to one and not the other or a manual entry to the control account with no subledger detail. It cannot detect errors that reach both records the same way, such as a wrong price, or transactions that reach neither, such as an unbilled shipment. That is why a sound order-to-cash process pairs it with controls over pricing, credit, and the completeness of billing.
+
+</MultipleChoice>
 
 ### Solution {/* #solution */}
 
@@ -617,6 +991,23 @@ Cub Entertainment's warehouse system sends each day's shipments to the ERP in a 
   > Comparing every shipment in the warehouse system with the ERP's invoices finds shipments lost in the interface, which addresses the completeness of revenue and receivables.
 
 A completeness risk needs a control that starts from the population that should have been recorded. A report of shipments with no matching invoice compares the warehouse system, where every shipment is recorded, with the ERP's invoices, so a failed interface shows up as unmatched shipments. Controls that work only on recorded data, such as a subledger-to-ledger reconciliation, cannot detect transactions that never reached the ledger, as the Bear Co. case shows with its unbilled shipments.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At Kodiak Corp., customer service clerks can change customers' billing addresses in the ERP and can issue credit memos of up to \$2,000 without approval, and no one reviews the change log. The auditor plans to confirm accounts receivable at year-end. Which procedure is most important in carrying out the confirmations?
+
+- [o] Verifying addresses independently of the customer master file
+  > Clerks who can change billing addresses could redirect a confirmation to a cooperating party, so the auditor checks addresses against independent sources, such as the customer's website or other public records.
+- Sending the confirmations to the addresses in Kodiak's customer master file
+  > The master file is exactly what the clerks can change without review, so its addresses cannot be trusted for this purpose.
+- Using negative confirmations, which customers return only when they disagree
+  > Negative confirmations give less persuasive evidence and suit only low-risk balances. A clerk-altered address would also mean the customer never sees the request.
+- Having Kodiak's clerks mail the confirmations and collect the customers' replies
+  > The auditor must keep control of confirmation requests and replies. Letting the clerks handle them would give the people who could conceal a misstatement the chance to intercept them.
+
+When clerks can both change customer records and issue credits, a clerk could give a cooperating customer a stream of small credits and change its billing address so that its statements never show them. The same weakness makes the customer master file unreliable as a source of confirmation addresses. The auditor responds by verifying addresses independently of the master file and keeping control of the requests and replies, alongside an analysis of credit memos by clerk, customer, and amount.
 
 </MultipleChoice>
 

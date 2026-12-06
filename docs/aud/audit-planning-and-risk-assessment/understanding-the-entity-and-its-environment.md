@@ -20,6 +20,23 @@ The understanding of the entity is the auditor's frame of reference for the whol
 
 **Example:** Grizzly Inc. sells products in many countries. An auditor who did not know that Grizzly has large foreign currency transactions would never assess the risk of errors in remeasuring and translating them, which could be a material area.
 
+<MultipleChoice>
+
+Kodiak Corp. raised its prices by 6% on January 1, Year 2, and its sales reports show that it sold about the same number of units in Year 2 as in Year 1. Its payroll costs rose 3%. The auditor uses this knowledge to predict that Year 2 revenue should be about 6% higher than Year 1 revenue and then compares the prediction with recorded revenue. Which use of the understanding of the entity does this illustrate?
+
+- Designing responses to the assessed risks
+  > Responses are the further audit procedures chosen after risks are assessed. Here the auditor is forming a prediction to compare with a recorded amount.
+- Evaluating management's accounting estimates
+  > Revenue from units sold at known prices is not an accounting estimate. The auditor is predicting a recorded amount from business facts.
+- [o] Developing expectations for analytical procedures
+  > Knowing the price increase and the steady volume lets the auditor form an expectation of revenue, the starting point of an analytical procedure.
+- Recognizing conditions that suggest going concern doubts
+  > Nothing in the facts suggests financial difficulty. A price increase with steady volume points to higher revenue, not to doubt about the entity's survival.
+
+The understanding of the entity is the auditor's frame of reference. It is used to identify and assess risks, design responses, develop expectations for analytical procedures, evaluate estimates and judgments, and recognize conditions that suggest fraud or going concern problems. Here the auditor turns two business facts, a 6% price increase and flat volume, into an expectation that revenue should rise about 6%. A large gap between that expectation and recorded revenue would point to a possible misstatement. The 3% rise in payroll does not bear on the revenue expectation.
+
+</MultipleChoice>
+
 ---
 
 ## External Factors {/* #external-factors */}
@@ -38,6 +55,23 @@ The auditor considers the factors outside the entity that could affect its opera
 Questions often ask which external factor is most relevant to a specific risk. A sharp fall in commodity prices, for example, points first to **impairment** risk for an oil and gas producer.
 
 :::
+
+<MultipleChoice>
+
+In obtaining an understanding of Polar Inc., an oil and gas producer, the auditor gathers information on several matters. Which of the following is an external factor?
+
+- [o] Proposed environmental rules for Polar's industry
+  > Regulation, including pending rule changes and environmental laws, is a factor outside the entity that can affect its operations and its cleanup liabilities.
+- Polar's plan to finance an acquisition with new debt
+  > Investment and financing plans are internal factors that define the nature of the entity.
+- The composition of Polar's board and audit committee
+  > Ownership and governance structure, including the board and audit committee, is an internal factor.
+- Polar's use of an AI model to estimate its reserves
+  > The entity's own adoption and use of technology, including AI, is an internal factor, even though technological change in the wider world is an external one.
+
+External factors are conditions outside the entity that affect its operations or the inherent risk of misstatement: industry conditions, regulation, economic conditions, and others such as technological change, supply chain disruption, and environmental events. Internal factors define the entity itself: its operations, ownership and governance, investments and financing, accounting policies, objectives and strategies, and its own use of technology, including AI. Proposed environmental rules come from regulators, outside Polar.
+
+</MultipleChoice>
 
 ### Economic Concepts the Exam Tests {/* #economic-concepts-the-exam-tests */}
 
@@ -113,6 +147,23 @@ Next the auditor looks at the entity itself. The blueprint groups the internal f
 
 **Example:** Kodiak Partners is a private equity fund organized as a limited partnership. The auditor's understanding includes its investment strategy, the valuation methods used for portfolio companies (which involve significant estimation), the management fee and carried interest arrangements, and the division of authority between the general partner and the limited partners.
 
+<MultipleChoice>
+
+Grizzly Inc.'s strategy for Year 2 is to grow sales by 40% by offering 120-day payment terms to new customers with limited credit histories. Grizzly's suppliers have not changed, and its inventory turns over every 30 days. Which risk of material misstatement does this strategy most directly raise?
+
+- Accounts payable overstated for new suppliers
+  > Grizzly's suppliers have not changed. The strategy concerns customers and the payment terms Grizzly offers them.
+- Obsolete inventory carried above its realizable value
+  > Inventory that turns over every 30 days is unlikely to be obsolete, and the strategy concerns sales terms, not inventory.
+- [o] An allowance for credit losses that is too low
+  > Long payment terms for customers with limited credit histories raise the chance that receivables will not be collected, so the allowance may be understated.
+- Receivables due in 120 days classified as noncurrent
+  > Receivables due in 120 days are current assets, and nothing in the strategy points to misclassification. The risk lies in whether they will be collected.
+
+An entity's objectives and strategies bring business risks, and some of them become risks of material misstatement. Growing sales by extending long credit terms to customers with limited credit histories makes collection less certain, which bears on the valuation of receivables through the allowance for credit losses. The facts about suppliers and inventory turnover rule out the other risks.
+
+</MultipleChoice>
+
 ### Corporate Governance Under the Sarbanes-Oxley Act {/* #corporate-governance-under-the-sarbanes-oxley-act */}
 
 For issuers, part of the understanding is the entity's responsibilities under the corporate governance provisions of the **Sarbanes-Oxley Act of 2002** (SOX). The key provisions are:
@@ -145,6 +196,23 @@ The Sarbanes-Oxley Act divides governance responsibilities among several parties
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co. is an issuer. Its audit committee has three independent directors, none of whom qualifies as an audit committee financial expert. Under the Sarbanes-Oxley Act of 2002, what must Bear do?
+
+- Appoint a financial expert to the committee before its next filing
+  > The Act does not require a financial expert on the committee. It requires disclosure of whether there is one.
+- [o] Disclose that it has no financial expert, and explain why not
+  > Section 407 requires the company to disclose whether its audit committee includes at least one financial expert, and if not, why not.
+- Have its auditor attest to the committee members' qualifications
+  > The auditor's attestation under Section 404(b) covers internal control over financial reporting, not the qualifications of audit committee members.
+- Have the CEO and CFO certify the committee's membership
+  > Section 302 certifications cover the annual and quarterly reports and the officers' responsibility for controls, not the committee's membership.
+
+Section 407 is a disclosure requirement: the company discloses whether its audit committee includes at least one financial expert, and if not, why not. Section 406 works the same way for a code of ethics for senior financial officers. Section 301 requires the audit committee to consist of independent directors, which Bear's does. Section 302 covers the officers' certifications, and Section 404 covers reporting on internal control.
+
+</MultipleChoice>
+
 ---
 
 ## Accounting Policies and the Financial Reporting Framework {/* #accounting-policies-and-the-financial-reporting-framework */}
@@ -157,6 +225,23 @@ The auditor understands the **applicable financial reporting framework** (U.S. G
 | **Consistency** | Have they been applied consistently from period to period? |
 | **Disclosure** | Are they adequately disclosed? |
 | **Estimates** | Are significant estimates based on supportable assumptions? |
+
+<MultipleChoice>
+
+For the past five years, Bear Co. has capitalized all routine maintenance on its delivery trucks as part of the trucks' cost, and its notes describe the policy clearly. Maintenance costs were about the same each year. Which of the auditor's considerations about accounting policies does this practice most directly call into question?
+
+- Whether the policy is disclosed adequately
+  > The notes describe the policy clearly, so disclosure is not the problem.
+- Whether it is applied consistently between periods
+  > Bear has followed the same policy for five years, so it has been applied consistently. Consistency does not make an unsuitable policy acceptable.
+- Whether significant estimates rest on supportable assumptions
+  > Maintenance costs are amounts actually incurred, not estimates, so no assumptions are involved.
+- [o] Whether the policy is appropriate under the framework
+  > Routine maintenance keeps an asset in working order without extending its life or capacity, so U.S. GAAP requires it to be expensed. A policy that capitalizes it is not appropriate.
+
+The auditor considers whether the entity's accounting policies are appropriate for its transactions and consistent with the applicable financial reporting framework, whether they are applied consistently from period to period, whether they are adequately disclosed, and whether significant estimates rest on supportable assumptions. Under U.S. GAAP, routine maintenance is expensed as incurred; capitalizing it overstates the carrying amount of the trucks. A policy that is clearly disclosed and applied the same way every year is still inappropriate if the framework does not permit it.
+
+</MultipleChoice>
 
 ---
 
@@ -195,6 +280,23 @@ Under AU-C 315, as revised by SAS 145, the auditor identifies the controls that 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+In obtaining an understanding of Panda Industries' system of internal control, the auditor identifies the following controls. Which of them is an entity-level control?
+
+- A three-way match performed before vendor invoices are paid
+  > Matching purchase orders, receiving reports, and invoices is a process-level control within purchasing and cash disbursements.
+- A credit check on each new customer before its first order
+  > A credit check is a process-level control within the sales process, aimed at specific transactions.
+- [o] Audit committee oversight of the financial reporting process
+  > Audit committee oversight operates across the whole organization rather than within one process, so it is an entity-level control.
+- A system edit that rejects sales over a customer's credit limit
+  > An automated edit in the sales application is a process-level control, even though its reliability depends on IT general controls.
+
+Entity-level controls operate across the whole organization: the tone at the top and code of conduct, audit committee oversight, the risk assessment process, controls over management override, the period-end financial reporting process, and monitoring by internal audit. Most work indirectly, by making process-level controls more reliable, so a weakness in them tends to affect many assertions at once. The three-way match, the credit check, and the credit limit edit each address transactions within a single process.
+
+</MultipleChoice>
+
 ---
 
 ## Business Processes and Walkthroughs {/* #business-processes-and-walkthroughs */}
@@ -227,6 +329,23 @@ The understanding comes from many sources: inquiries of management, accounting s
 The auditor documents the key elements of the understanding, the sources used, the identified and assessed risks at the financial statement and assertion levels, the significant risks, and the controls evaluated. That documentation becomes the basis for the audit strategy and plan.
 
 **Example:** For Panda Industries, a music distributor, the auditor documents a highly competitive and fast-changing industry, complex royalty accounting for digital rights, a change in revenue recognition policy this year, and a small accounting department with limited segregation of duties. These findings lead the auditor to treat revenue recognition and royalty liabilities as significant risks.
+
+<MultipleChoice>
+
+In gaining an understanding of Polar Inc., the auditor wants to learn which major transactions Polar's board of directors approved during the year, such as a planned acquisition and a new credit facility. Which source is most likely to provide that information?
+
+- [o] Minutes of the board's meetings during the year
+  > Board minutes record the matters the board discussed and approved, including major transactions such as acquisitions and financing.
+- Credit reports on Polar's largest customers
+  > Credit reports describe the creditworthiness of customers. They say nothing about what Polar's board approved.
+- AICPA audit and accounting guides for the industry
+  > Industry guides describe accounting and auditing practices in an industry, not the decisions of a particular entity's board.
+- The prior-year audit documentation for Polar
+  > Last year's documentation records what the auditor learned last year. It cannot show what the board approved this year.
+
+The understanding comes from many sources: inquiries of management and others, prior-year audit documentation, board minutes, budgets and strategic plans, industry publications and AICPA guides, regulatory filings, credit reports and economic data, and observation. Each answers a different question. Board minutes are the primary record of what the board discussed and approved, so they are the place to look for major transactions it authorized during the year.
+
+</MultipleChoice>
 
 ---
 

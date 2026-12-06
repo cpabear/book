@@ -20,6 +20,32 @@ Three features of the definition drive almost every exam question.
 
 **It is market-based, not entity-specific.** Fair value uses the assumptions that **market participants** would use in pricing the asset or liability, including assumptions about risk. Market participants are buyers and sellers in the principal (or most advantageous) market who are independent of the entity, knowledgeable, and able and willing to transact. What the entity itself intends to do with the asset does not matter.
 
+<MultipleChoice>
+
+At December 31, Year 1, Panda Industries holds 500 units of a raw material that it needs to measure at fair value. The following prices per unit apply on that date:
+
+| Price | Per unit |
+|---|---:|
+| Price Panda would receive in an orderly sale in its principal market | \$58 |
+| Price Panda would pay to buy the same units in that market | 62 |
+| Price Panda would receive in a forced liquidation sale | 45 |
+| Value to Panda of using the units in its own products | 66 |
+
+What is the fair value of the 500 units?
+
+- \$22,500
+  > This uses the forced liquidation price. Fair value assumes an orderly transaction with normal exposure to the market, not a forced sale.
+- [o] \$29,000
+  > Fair value is the exit price in an orderly transaction in the principal market: 500 units × \$58.
+- \$31,000
+  > This uses the price Panda would pay to buy the units, an entry price. Fair value is the price that would be received to sell the asset.
+- \$33,000
+  > This uses the value of the units to Panda itself. Fair value is market-based and uses market participants' assumptions, not the entity's own plans.
+
+Each of the three features of the definition rules out one price. Fair value is an exit price, so the \$62 purchase price is out. It assumes an orderly transaction, so the \$45 liquidation price is out. It is market-based rather than entity-specific, so the \$66 value to Panda is out. What remains is the price Panda would receive in an orderly sale in its principal market: 500 × \$58 = \$29,000.
+
+</MultipleChoice>
+
 ---
 
 ## Principal Market vs. Most Advantageous Market {/* #principal-market-vs-most-advantageous-market */}
@@ -153,6 +179,23 @@ $$
 
 Grizzly Inc. owns a specialized machine. A new equivalent machine costs \$200,000, and the existing machine has 40% of its useful life remaining, so fair value is approximately \$200,000 × 40% = \$80,000.
 
+<MultipleChoice>
+
+Grizzly Inc. measures a specialized machine at fair value using the cost approach. Grizzly bought the machine six years ago for \$250,000, and its carrying amount is now \$140,000. A new machine with the same service capacity would cost \$300,000 today. Market participants would deduct \$90,000 for the existing machine's physical deterioration, \$20,000 for functional obsolescence, and \$10,000 for economic obsolescence. What is the fair value of the machine?
+
+- \$130,000
+  > This starts from the \$250,000 Grizzly paid six years ago. The cost approach starts from what it would cost today to replace the machine's service capacity.
+- \$140,000
+  > This is the machine's carrying amount, which reflects historical cost and Grizzly's own depreciation. Fair value is a current, market-based measure.
+- [o] \$180,000
+  > The \$300,000 current replacement cost, less \$90,000 of physical deterioration and \$30,000 of functional and economic obsolescence.
+- \$210,000
+  > This deducts only physical deterioration. Under the cost approach, replacement cost is also reduced for functional and economic obsolescence.
+
+The cost approach measures what a market participant would pay today for an asset of comparable utility, adjusted for obsolescence: \$300,000 - \$90,000 - \$20,000 - \$10,000 = \$180,000. Neither the original cost nor the carrying amount enters the measurement.
+
+</MultipleChoice>
+
 ### Income Approach {/* #income-approach */}
 
 The income approach converts **future amounts** (cash flows or earnings) to a **single present value**. Techniques include discounted cash flow (DCF) models, option pricing models such as Black-Scholes and binomial models, and the multi-period excess earnings method used for intangible assets.
@@ -162,6 +205,30 @@ Panda Industries values a patent using DCF. Expected annual cash flows are \$50,
 $$
 \text{Fair Value} = \$50{,}000 \times \frac{1 - (1.08)^{-5}}{0.08} = \$50{,}000 \times 3.99271 = \$199{,}636
 $$
+
+<MultipleChoice>
+
+Panda Industries measures the fair value of a license using the income approach. The license is expected to generate cash flows of \$40,000 at the end of each of the next 4 years. Market participants would discount those cash flows at 10%, and Panda's own incremental borrowing rate is 8%. Present value factors for 4 periods are:
+
+| Factor | 8% | 10% |
+|---|---:|---:|
+| Present value of an ordinary annuity of \$1 | 3.312127 | 3.169865 |
+| Present value of an annuity due of \$1 | 3.577097 | 3.486852 |
+
+What is the fair value of the license?
+
+- [o] \$126,795
+  > The four end-of-year cash flows discounted at the 10% rate market participants would use: \$40,000 × 3.169865.
+- \$132,485
+  > This discounts at Panda's own 8% borrowing rate. Fair value uses market participants' assumptions, including the rate they would require for the risk of these cash flows.
+- \$139,474
+  > This uses the annuity due factor, as if each cash flow arrived at the start of a year. The cash flows come at the end of each year, so the ordinary annuity factor applies.
+- \$160,000
+  > This adds up the cash flows without discounting them. The income approach converts future amounts to a single present value.
+
+The income approach discounts the expected cash flows to a single present value at a rate that reflects market participants' assumptions about risk. The cash flows arrive at the end of each year, so the ordinary annuity factor applies: \$40,000 × 3.169865 = \$126,795. Panda's own borrowing rate is entity-specific and plays no part.
+
+</MultipleChoice>
 
 ---
 
@@ -213,6 +280,23 @@ The approach comes from the technique: converting future amounts to a single pre
 ## Disclosures {/* #disclosures */}
 
 Fair value disclosures tell users how much judgment sits behind the numbers. For each class of assets and liabilities measured at fair value, an entity discloses the fair value and its level in the hierarchy. For Level 2 and Level 3 measurements, it describes the valuation techniques and inputs used, and any change in technique. Level 3 measurements get the most disclosure: entities give quantitative information about the significant unobservable inputs, and for recurring Level 3 measurements, public entities also provide a reconciliation of beginning to ending balances (purchases, sales, gains and losses, and transfers into or out of Level 3). For a nonrecurring measurement, such as an impaired asset written down to fair value, the entity also discloses the reason for the measurement.
+
+<MultipleChoice>
+
+Kodiak Corp., a public business entity, holds the following assets at fair value. For which of them must Kodiak disclose a reconciliation of the beginning and ending balances, showing purchases, sales, gains and losses, and transfers?
+
+- Listed shares remeasured each period at their quoted market price
+  > A quoted price for identical shares in an active market is a Level 1 measurement. The reconciliation is required only for recurring Level 3 measurements.
+- Corporate bonds remeasured each period by matrix pricing from similar bonds
+  > Matrix pricing uses observable prices of similar securities, so this is a Level 2 measurement. Kodiak describes the technique and inputs but gives no reconciliation.
+- A building written down once to fair value using internal cash flow forecasts
+  > This is a Level 3 measurement, but a nonrecurring one. Kodiak discloses the reason for the measurement; the reconciliation applies only to recurring measurements.
+- [o] Private company shares remeasured each period using internal forecasts
+  > This measurement recurs each period and rests on unobservable inputs, so it is a recurring Level 3 measurement, the one kind that requires the reconciliation.
+
+Disclosure grows with judgment. Every class measured at fair value is disclosed with its level, Level 2 and Level 3 measurements add a description of techniques and inputs, and Level 3 measurements add quantitative information about the significant unobservable inputs. For recurring Level 3 measurements, public entities also reconcile the beginning and ending balances. Only the private company shares are both recurring and Level 3.
+
+</MultipleChoice>
 
 ---
 

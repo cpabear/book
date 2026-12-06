@@ -46,6 +46,23 @@ $$\text{Adjusted Basis} = \text{Cost} + \text{Capital Improvements} - \text{Depr
 
 > **Example:** Bear Co. buys a delivery truck for \$48,000 and pays \$2,000 of sales tax and delivery charges. Its cost basis is \$50,000. Bear Co. elects out of bonus depreciation and depreciates the truck as 5-year MACRS property. After two years it has claimed \$26,000 of depreciation (20% + 32% of \$50,000), so its adjusted basis is \$50,000 - \$26,000 = **\$24,000**.
 
+<MultipleChoice>
+
+In January 2025, Bear Co. bought a machine for \$60,000, paying \$4,000 of sales tax and \$6,000 for delivery and installation. It elected to expense \$20,000 of the cost under Section 179 and elected out of bonus depreciation. It claimed MACRS depreciation of \$7,145 for 2025 and \$12,245 for 2026. During 2026, Bear also paid \$3,000 for routine maintenance on the machine. What is Bear's adjusted basis in the machine at December 31, 2026?
+
+- [o] \$30,610
+  > Cost is \$60,000 + \$4,000 + \$6,000 = \$70,000. Subtracting the \$20,000 Section 179 deduction and \$19,390 of MACRS depreciation leaves \$30,610.
+- \$33,610
+  > This adds the \$3,000 of routine maintenance to basis. Maintenance that keeps property in its ordinary operating condition is deducted, not capitalized.
+- \$42,855
+  > This subtracts only the 2025 depreciation, which gives the adjusted basis at the start of 2026. The \$12,245 claimed for 2026 also reduces basis.
+- \$50,610
+  > This leaves out the Section 179 deduction. Expensing part of the cost under Section 179 is a recovery of that cost, so it reduces basis just as depreciation does.
+
+Cost basis includes the purchase price plus sales tax, delivery, and installation: \$70,000. Adjusted basis is cost plus capital improvements minus depreciation and other recoveries, including Section 179 expensing: \$70,000 - \$20,000 - \$7,145 - \$12,245 = \$30,610. The \$3,000 of routine maintenance is deducted as a repair and does not change basis.
+
+</MultipleChoice>
+
 ### Holding Period {/* #holding-period */}
 
 For purchased property, the holding period starts the **day after** the acquisition date and includes the day of sale. If Jamie buys stock on March 1, her holding period begins on March 2. The holding period decides whether a later gain or loss is short-term or long-term, as explained in [Gains and Losses](./gains-and-losses.md#holding-period).
@@ -190,6 +207,23 @@ The basis of property acquired from a decedent is generally its **FMV at the dat
 - **Step-up:** if the decedent bought property for \$10,000 and it was worth \$50,000 at death, the heir's basis is \$50,000. The \$40,000 of appreciation is never taxed as income.
 - **Step-down:** if the property was worth only \$8,000 at death, the heir's basis is \$8,000. The \$2,000 decline is never deductible by anyone.
 
+<MultipleChoice>
+
+Jordan's mother bought land as an investment for \$400,000. When she died in 2026, the land was worth \$250,000, and the executor did not elect the alternative valuation date. Jordan inherited the land and sold it two months later to an unrelated buyer for \$250,000. How is the \$150,000 decline in the land's value treated for income tax purposes?
+
+- [o] No one may deduct it, because Jordan's basis is the \$250,000 value at death.
+  > Inherited property takes a basis equal to its value at death, so the basis steps down to \$250,000, and a sale at that price produces no loss.
+- Jordan deducts it as a long-term capital loss in the year he sells the land.
+  > This uses his mother's \$400,000 cost as Jordan's basis, the carryover rule for gifts. An heir's basis is the value at the date of death.
+- Jordan may deduct it only if the executor elects the alternative valuation date.
+  > The alternative valuation date can lower the estate's value, its estate tax, and the heir's basis, but it never turns a decline in value into an income tax deduction.
+- His mother's final return deducts it as a capital loss in the year of her death.
+  > Death is not a sale or exchange, so the decline is not a realized loss on the decedent's final return. It disappears when the basis steps down.
+
+Property acquired from a decedent takes a basis equal to its fair market value at the date of death. The rule works in both directions: appreciation escapes income tax through the step-up, and a decline in value disappears through the step-down. Jordan's basis is \$250,000, so his sale at that price produces no gain or loss, and the \$150,000 decline is never deductible by his mother, her estate, or Jordan. Had his mother sold the land before she died, she would have had a capital loss.
+
+</MultipleChoice>
+
 ### Alternative Valuation Date {/* #alternative-valuation-date */}
 
 The executor may elect the **alternative valuation date** for the estate, but only if the election reduces **both** the value of the gross estate **and** the estate tax. The election applies to all of the estate's property. Each asset is then valued at the earlier of **6 months after death** or the date it is distributed or sold.
@@ -232,6 +266,23 @@ The FMV rule does not apply to **income in respect of a decedent (IRD)**: amount
 Do not mix up the gift and inheritance rules. A **gift** carries over the donor's basis, subject to the dual basis rule for built-in losses. An **inheritance** gets a new basis equal to FMV at death. Exam questions often test the two side by side.
 
 :::
+
+<MultipleChoice>
+
+When Lee died in 2026, his traditional IRA held \$300,000, all from deductible contributions and earnings, so his basis in the IRA was zero. His daughter, the beneficiary, also inherited his home, worth \$450,000 at his death. Lee's estate was large enough to owe estate tax, and the estate tax attributable to the IRA was \$120,000. In 2027, the daughter withdrew the entire IRA balance, which by then was \$310,000. What amount of the withdrawal must the daughter include in gross income for 2027?
+
+- \$0
+  > This treats the withdrawal as an excluded inheritance. An IRA balance is income in respect of a decedent: income Lee earned but never paid tax on, which his daughter reports as she receives it.
+- \$10,000
+  > This gives the daughter a basis equal to the IRA's \$300,000 value at death. The fair market value rule does not apply to income in respect of a decedent; she takes Lee's zero basis.
+- \$190,000
+  > This subtracts the \$120,000 of estate tax attributable to the IRA. That estate tax is a separate deduction for the daughter; it does not reduce the amount she includes in gross income.
+- [o] \$310,000
+  > The daughter takes Lee's zero basis in the IRA, so the whole \$310,000 she withdraws is income, ordinary income as it would have been to Lee.
+
+A traditional IRA is income in respect of a decedent, so the rule giving inherited property a basis equal to its value at death does not apply. The daughter takes Lee's basis, zero, and includes the full \$310,000 in gross income when she withdraws it, with the same ordinary character it would have had for Lee. Because the IRA also bore estate tax, she may deduct the \$120,000 of estate tax attributable to it, but that deduction does not reduce the amount included in gross income. The home, by contrast, takes a basis equal to its \$450,000 value at death.
+
+</MultipleChoice>
 
 ---
 
@@ -357,3 +408,20 @@ Start-up costs total \$53,600, which is \$3,600 over \$50,000, so the immediate 
 Fees a business pays to obtain a loan, such as points, commitment fees, and legal fees for the loan documents, are capitalized and **amortized over the term of the loan**. If the loan is paid off early, any unamortized balance is deducted then.
 
 > **Example:** Kodiak Partners pays \$6,000 of fees to obtain a 5-year business loan on July 1. It amortizes \$100 a month (\$6,000 ÷ 60 months), deducting \$600 in the first year.
+
+<MultipleChoice>
+
+On October 1, 2026, Grizzly Partners, a calendar-year partnership, pays \$9,000 of points and loan fees to obtain a 3-year loan for its business, and it amortizes them as required. On June 30, 2027, Grizzly pays off the loan early with cash from a new partner's contribution. What amount of the loan costs may Grizzly deduct for 2027?
+
+- \$1,500
+  > This amortizes the fees for January through June, \$250 a month, but stops there. When a loan is paid off early, the unamortized balance is deducted in that year.
+- \$3,000
+  > This takes a full year of amortization, \$9,000 ÷ 3, as if the loan were still outstanding. The payoff ends the amortization and lets Grizzly deduct the balance.
+- \$6,750
+  > This deducts the balance left at June 30 but leaves out the \$1,500 of amortization for January through June 2027.
+- [o] \$8,250
+  > Grizzly deducted \$750 for October through December 2026. In 2027 it deducts the rest: \$1,500 of amortization for January through June plus the \$6,750 unamortized balance at payoff.
+
+Loan costs are amortized over the term of the loan: \$9,000 ÷ 36 months = \$250 a month. Grizzly deducted 3 months, \$750, in 2026. In 2027 it amortizes 6 more months, \$1,500, and when it pays the loan off on June 30, it deducts the unamortized balance of \$9,000 - \$750 - \$1,500 = \$6,750. The 2027 total is \$8,250, all of the fees not deducted in 2026.
+
+</MultipleChoice>

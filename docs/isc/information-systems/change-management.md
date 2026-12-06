@@ -84,6 +84,23 @@ The population a test starts from decides what it can find. Tickets list the cha
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+A new release of Panda Industries' billing application introduced an error in its discount calculation. Panda's developers need to see exactly which lines of source code changed between the last two releases and to restore the earlier version of that code. Which tool supports this most directly?
+
+- [o] A version control system
+  > Version control keeps every version of the source code, so developers can compare two versions line by line and reverse a change.
+- A change tracking and ticketing system
+  > A ticketing system records each change request, its approvals, and its status. It shows that the discount change was requested and approved, not which lines of code changed.
+- A test library
+  > A test library stores test cases, scripts, and results. It helps confirm that a fix works, but it holds no history of the code.
+- A build automation tool
+  > Build automation compiles, packages, and deploys code. It deploys whichever version it is given; keeping and comparing versions is the job of version control.
+
+Each change management tool has its own job. Ticketing systems track requests and approvals, version control keeps every version of the source code, test libraries store the tests used for regression and acceptance testing, build automation compiles and deploys, and monitoring tools watch the system after a change. Comparing two releases and reversing a change is what version control is for, and the release's rollback procedure sets out how the restored version goes back into production.
+
+</MultipleChoice>
+
 ---
 
 ## Environments {/* #environments */}
@@ -129,6 +146,23 @@ A controlled process separates writing a change from approving it and from movin
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Inc.'s developers want realistic data for testing changes to its payroll system. The database administrator copies the full production payroll database, including employees' Social Security numbers and bank account numbers, into the staging environment, where testers and several developers have access. Which control should Polar apply?
+
+- Restrict the staging copy to the testers and remove developers' access
+  > Fewer people would see the data, but the testers would still have Social Security and bank account numbers that testing does not need.
+- Refresh the staging copy every night so that it matches production
+  > A nightly refresh keeps the copy current but exposes even more real data. It does nothing to protect the sensitive fields.
+- Log every query that is run against the staging copy
+  > Logging records who looked at the data after the fact. It does not keep the numbers out of an environment that does not need them.
+- [o] Mask or anonymize the sensitive fields before the data is copied
+  > Production data should not be copied into a test environment unless it has been masked or anonymized. Masked records keep testing realistic while the real numbers stay in production.
+
+Keeping development, staging, and production separate is a control in its own right, and it extends to data. A staging environment is built for testing, and more people can reach it than can reach production, so production data should not be copied into it unless it has been masked or anonymized. Polar can still test with realistic data: masked records keep the format and volume of the real ones, with fictitious values in place of the Social Security and bank account numbers.
+
+</MultipleChoice>
+
 ---
 
 ## Types of Testing {/* #types-of-testing */}
@@ -158,6 +192,23 @@ Polar Inc. changes the sales tax calculation in its billing system. Before the c
   > Integration testing checks that components work correctly when combined. The purpose here is to confirm that existing features still work after a change.
 
 Testing moves from unit to integration to system to acceptance testing as its scope widens. Regression testing is different in kind: it can be run at any of those levels, and it reruns tests the system has already passed to confirm that a change did not break existing features. Rerunning the full billing test set after a tax change is regression testing. Test libraries keep these test cases so they can be rerun after every change.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co.'s developers have rewritten the sales tax module of its billing system and tested the module on its own. Next, the quality assurance team checks whether the module passes each invoice's tax amount correctly to the accounts receivable and general ledger modules. Which type of testing is the quality assurance team performing?
+
+- Unit testing
+  > Unit testing checks one component on its own, which the developers have already done. The team is now checking how components work together.
+- [o] Integration testing
+  > Integration testing confirms that components work correctly when combined, such as a tax amount passing from one module to the next.
+- System testing
+  > System testing checks the entire system against its specifications. This test focuses on the connections between three modules.
+- User acceptance testing
+  > Acceptance testing confirms that the system meets users' business requirements, usually as the last step before deployment. This test checks how modules pass data to each other.
+
+Testing widens in scope as a change moves toward production: unit testing checks one component, integration testing checks components working together, system testing checks the entire system against its specifications, and acceptance testing confirms that the system meets users' needs. A tax amount handed from the billing module to receivables and the ledger is a question of integration, because each module can work correctly alone and still pass the wrong figure to the next.
 
 </MultipleChoice>
 
@@ -250,6 +301,23 @@ Bear Co.'s emergency change policy lets an on-call manager approve an urgent pro
   > Normal changes follow a different process. Testing them says nothing about whether emergency changes received their after-the-fact testing and approval.
 
 Testing design asks whether the policy, if followed, would control emergency changes; testing operation asks whether it was followed. For operation, the auditor obtains the complete list of emergency changes for the period, selects a sample, and inspects the testing, approval, and review performed after each one, and compares the emergency account's activity log with the change tickets to find emergency work with no ticket at all. Inspecting the policy tests only design, inquiry alone is not enough evidence, and a sample of normal changes comes from the wrong population.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc.'s emergency change policy defines what counts as an emergency, names the managers who may approve one by phone, and requires documented testing and formal approval of each emergency change by the next business day. So that urgent fixes are never delayed, every developer keeps permanent update access to the production system. Which change would best correct the policy's design?
+
+- Require written approval from two managers before any emergency fix
+  > An emergency cannot wait for written sign-offs, which is why approval by phone, documented the next business day, is acceptable. The weakness is the developers' standing access.
+- Require approval after the fact on the same day, not the next
+  > A shorter deadline tightens the follow-up, but every developer could still change production at any time, emergency or not.
+- [o] Use a temporary, logged emergency account for production access
+  > A sound policy grants the access an emergency fix needs through a temporary, logged account rather than standing developer access, so the access exists only during an emergency and every use is recorded.
+- Review a sample of the year's emergency changes at year-end
+  > Reviewing a sample tests whether the policy was followed. It does not change a design that leaves every developer able to change production.
+
+A sound emergency change policy defines what qualifies as an emergency, says who may authorize one, grants access through a temporary, logged emergency account (a firefighter or break-glass account), and requires documentation, testing, and formal approval after the fact. Grizzly's policy has every element but one. Permanent developer access to production is a segregation of duties weakness that lets any developer change production with no emergency at all, and replacing it with an emergency account closes that back door.
 
 </MultipleChoice>
 

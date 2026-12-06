@@ -69,6 +69,33 @@ Bear Co.'s current assets section looks like this:
 
 Cash that is restricted for a long-term purpose is **not** a current asset. A **sinking fund** set aside to retire bonds in five years is a noncurrent investment, even though it holds cash.
 
+<MultipleChoice>
+
+At December 31, Year 2, Bear Co. held the following:
+
+| Item | Amount |
+|---|---:|
+| Checking account balance | \$60,000 |
+| Money market fund | 25,000 |
+| Three-month Treasury bill bought on December 1, Year 2 | 40,000 |
+| Six-month Treasury bill bought on September 1, Year 2, maturing February 28, Year 3 | 30,000 |
+| Cash in a sinking fund to retire bonds due in Year 7 | 50,000 |
+
+What amount should Bear report as cash and cash equivalents in its December 31, Year 2, balance sheet?
+
+- \$85,000
+  > This leaves out the three-month Treasury bill. A Treasury bill with an original maturity of three months or less is a cash equivalent.
+- \$100,000
+  > This leaves out the money market fund. Money market funds are cash equivalents.
+- [o] \$125,000
+  > The checking account, the money market fund, and the Treasury bill bought with three months to maturity.
+- \$155,000
+  > This adds the six-month Treasury bill because it matures within three months of year-end. A cash equivalent must have an original maturity of three months or less when the holder buys it, and this bill had six months, so it is a short-term investment.
+
+Cash and cash equivalents are \$60,000 + \$25,000 + \$40,000 = \$125,000. The six-month Treasury bill is a short-term investment, a current asset reported separately, and the sinking fund is restricted for a long-term purpose, so it is a noncurrent investment.
+
+</MultipleChoice>
+
 ### Noncurrent Assets {/* #noncurrent-assets */}
 
 **Investments and funds** include equity method investments, held-to-maturity debt securities, AFS debt securities not expected to be sold within one year, sinking funds, and the cash surrender value of life insurance. Whether an AFS debt security is current depends on when management expects to turn it into cash, by selling it or collecting it at maturity, not on its original term. A 10-year bond that management plans to sell next quarter is current.
@@ -116,6 +143,23 @@ Current assets are those expected to be converted to cash, sold, or consumed wit
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co., a public business entity, owns each of the following assets at December 31, Year 2. Which of them should Bear report net of accumulated amortization in its balance sheet?
+
+- [o] A patent with eight years of remaining legal life
+  > A patent is a finite-lived intangible asset, so it is amortized and reported net of accumulated amortization.
+- A trademark Bear expects to keep renewing indefinitely
+  > A trademark the company expects to renew indefinitely is an indefinite-lived intangible. It is not amortized but is tested for impairment at least annually.
+- Goodwill from Bear's acquisition of Polar Co.
+  > A public business entity does not amortize goodwill. It reports goodwill separately and tests it for impairment.
+- Land on which Bear's headquarters building stands
+  > Land is property, plant, and equipment with an unlimited useful life, so it is neither depreciated nor amortized.
+
+Finite-lived intangible assets, such as patents, copyrights, and customer lists, are amortized and reported net of accumulated amortization. Indefinite-lived intangibles, such as a trademark the company expects to keep renewing, are not amortized, and neither is the goodwill of a public business entity; private companies and not-for-profit entities may elect to amortize goodwill over 10 years or less. Land is not depreciated.
+
+</MultipleChoice>
+
 ---
 
 ## Liabilities {/* #liabilities */}
@@ -157,6 +201,34 @@ At December 31, Year 2, Polar Co. owed \$2,000,000 on a note payable due in Year
   > This reverses the test. The longer waiver is the one that removes the lender's right to demand repayment within the next year.
 
 Debt that is callable at the balance sheet date because of a covenant violation is a current liability, unless the lender has waived (or lost) its right to demand repayment for more than one year from the balance sheet date, or a grace period makes a cure probable. A waiver obtained after year-end but before the statements are issued counts. Polar's waiver to April 1, Year 4, keeps the note noncurrent; a waiver to October 1, Year 3, would not.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At December 31, Year 2, Grizzly Inc.'s records include the following liabilities:
+
+| Liability | Amount |
+|---|---:|
+| Accounts payable | \$90,000 |
+| Accrued interest payable | 12,000 |
+| Gift cards sold but not yet redeemed, all expected to be redeemed in Year 3 | 18,000 |
+| Cash dividends declared on December 20, Year 2, payable January 15, Year 3 | 30,000 |
+| Note payable in five equal annual installments, the first due June 30, Year 3 | 500,000 |
+| Bonds payable due in Year 8 | 300,000 |
+
+What amount should Grizzly report as total current liabilities in its December 31, Year 2, balance sheet?
+
+- \$150,000
+  > This leaves the whole note in noncurrent liabilities. The \$100,000 installment due on June 30, Year 3, is the current portion of long-term debt.
+- \$232,000
+  > This leaves out the gift cards. Cash received for gift cards is unearned revenue, a liability until the cards are redeemed.
+- [o] \$250,000
+  > Accounts payable, accrued interest, the gift card liability, the dividends payable, and the \$100,000 installment due within one year.
+- \$650,000
+  > This classifies the whole note as current. Only the installment due within one year of the balance sheet date is current; the other \$400,000 remains noncurrent.
+
+Current liabilities are \$90,000 + \$12,000 + \$18,000 + \$30,000 + \$100,000 = \$250,000. The declared cash dividend is a current liability because the declaration created the obligation. The bonds and the last four installments of the note (\$400,000) are noncurrent.
 
 </MultipleChoice>
 

@@ -36,6 +36,23 @@ Risk appetite and tolerance work at different levels. The board sets the **risk 
 
 **Example (Bear Co.):** Bear Co.'s board adopts this risk appetite statement: "We accept moderate financial risk to pursue organic revenue growth of 8% to 12% a year." The CFO sets a tolerance for currency exposure: "Receivables denominated in foreign currencies shall not exceed 15% of total receivables."
 
+<MultipleChoice>
+
+Kodiak Partners' board has adopted this statement: "We accept moderate risk in pursuit of steady revenue growth." Kodiak's CFO then sets a limit for the treasury department: "Variable-rate borrowing shall not exceed 30% of total debt." Kodiak estimates that it could absorb a loss of up to \$40,000,000 before it would have to abandon its strategy. Under the COSO Enterprise Risk Management framework, the CFO's limit is an example of which of the following?
+
+- [o] Tolerance
+  > The limit is a specific, measurable range for one objective, set by management to put the board's broad appetite into practice. That is a tolerance.
+- Risk appetite
+  > The risk appetite is the board's broad statement about the types and amount of risk the entity as a whole will accept. The CFO's limit translates that statement into a measure for one area.
+- Risk capacity
+  > Risk capacity is the most risk the entity is able to absorb in pursuing its strategy, here a \$40,000,000 loss. The CFO's limit is a chosen limit well inside that capacity.
+- Inherent risk
+  > Inherent risk is the risk before management takes any action to change its likelihood or impact. It describes an exposure, not a limit that management sets.
+
+The framework sets limits at two levels. The board sets the risk appetite, a broad statement about the entity as a whole: here, moderate risk in pursuit of revenue growth. Management translates the appetite into tolerances, specific and measurable limits on variation around individual objectives, such as the 30% cap on variable-rate debt. Risk capacity, the \$40,000,000 loss Kodiak could absorb, is the outer boundary that both must stay within.
+
+</MultipleChoice>
+
 ---
 
 ## The COSO ERM Framework (2017) {/* #the-coso-erm-framework-2017 */}
@@ -43,6 +60,23 @@ Risk appetite and tolerance work at different levels. The board sets the **risk 
 The Committee of Sponsoring Organizations of the Treadway Commission (COSO) published *Enterprise Risk Management: Integrating with Strategy and Performance* in 2017. Its central message is in the title. Risk is managed as part of setting and carrying out strategy, not as a separate compliance exercise. The framework's purpose is to help an organization create, preserve, and realize value by considering risk when it chooses a strategy and when it measures performance. COSO accordingly defines ERM as "the culture, capabilities, and practices, integrated with strategy-setting and its performance, that organizations rely on to manage risk in creating, preserving, and realizing value." ERM is not a department or a checklist; it is how the whole organization makes decisions. (COSO's separate *Internal Control* framework addresses the narrower subject of internal control over operations, reporting, and compliance.)
 
 COSO lists the benefits an organization can expect: a wider range of opportunities, risks identified and managed entity-wide, more positive outcomes with fewer negative surprises, less variability in performance, better deployment of resources, and greater resilience (the ability to anticipate and respond to change).
+
+<MultipleChoice>
+
+Polar Inc.'s board asks its new chief risk officer to describe enterprise risk management (ERM) as COSO's framework *Enterprise Risk Management: Integrating with Strategy and Performance* defines it. Which of the following descriptions should the chief risk officer give?
+
+- A compliance function that checks business plans after they are adopted
+  > COSO says ERM is not a department or a checklist. Risk is considered when the strategy is chosen and as it is carried out, not reviewed afterward.
+- [o] Practices integrated with strategy and performance to create value
+  > COSO defines ERM as the culture, capabilities, and practices, integrated with strategy-setting and its performance, that organizations rely on to manage risk in creating, preserving, and realizing value.
+- A system of internal control over operations, reporting, and compliance
+  > This is the subject of COSO's separate *Internal Control* framework, which addresses a narrower subject than ERM.
+- A process for removing the risks that threaten the entity's objectives
+  > The aim is to keep risk within limits the entity has chosen, not to remove it, which would mean doing nothing. COSO's definition of risk also includes positive effects.
+
+The framework's central message is in its title: risk is managed as part of setting and carrying out strategy, not as a separate compliance exercise. ERM is how the whole organization makes decisions, and its purpose is to help the entity create, preserve, and realize value. COSO's *Internal Control* framework covers the narrower subject of internal control, and no framework aims to eliminate risk, since every strategy carries some.
+
+</MultipleChoice>
 
 ### Five Components and Twenty Principles {/* #five-components-and-twenty-principles */}
 
@@ -56,6 +90,23 @@ The framework has five interrelated components, supported by 20 principles. You 
 | **Review and Revision** | Whether the approach is still working | 15-17: assessing substantial change, reviewing risk and performance, pursuing improvement in ERM |
 | **Information, Communication, and Reporting** | Whether the right people get the right risk information | 18-20: leveraging information and technology, communicating risk information, reporting on risk, culture, and performance |
 
+<MultipleChoice>
+
+Panda Industries' board forms a risk committee to oversee enterprise risk management, and management adopts a code of conduct that states the company's core values and the behavior it expects from employees. Under the COSO ERM framework, to which component do these actions belong?
+
+- [o] Governance and Culture
+  > Board risk oversight, the desired culture, and commitment to core values are principles 1, 3, and 4, all part of Governance and Culture.
+- Strategy and Objective-Setting
+  > This component analyzes the business context, defines risk appetite, and formulates business objectives. Board oversight and core values set the tone for all of that from Governance and Culture.
+- Performance
+  > This component identifies, assesses, prioritizes, and responds to specific risks. Forming an oversight committee and stating values do not assess any risk.
+- Information, Communication, and Reporting
+  > A code of conduct must be communicated, but stating core values is a Governance and Culture principle. This component covers information systems, communicating risk information, and reporting on risk.
+
+The framework's five components are supported by 20 principles. Governance and Culture (principles 1-5) covers board risk oversight, operating structures, the desired culture, commitment to core values, and attracting, developing, and retaining capable individuals. Panda's risk committee is board oversight, and its code of conduct states its core values and desired behavior, so both belong to this component.
+
+</MultipleChoice>
+
 ### Identifying and Assessing Risks {/* #identifying-and-assessing-risks */}
 
 Within the Performance component, management first identifies the events that could affect its objectives, using techniques such as brainstorming, scenario analysis, process flow analysis, and industry benchmarking. It then assesses each risk's severity on two dimensions: **likelihood** (how probable the event is) and **impact** (how much it would matter). A **heat map** plots the two to show where attention is needed most:
@@ -67,6 +118,23 @@ Within the Performance component, management first identifies the events that co
 | **Low Likelihood** | Low | Low | Monitor |
 
 The framework also asks for a **portfolio view**: looking at risks together, because several moderate risks that move together can add up to more than the entity's appetite.
+
+<MultipleChoice>
+
+Grizzly Industries' risk team rates the likelihood and the impact of each risk as low, medium, or high and plots them on a heat map to set priorities. Which of the following risks should the team rate as the most severe?
+
+- A strike at a supplier, rated high likelihood and low impact
+  > A likely event that would matter little is worth monitoring, but likelihood is only one of the two dimensions. Its low impact keeps its severity low.
+- A flood at the main plant, rated low likelihood and high impact
+  > A high impact alone does not make a risk the most severe. Its low likelihood puts it in the same band as the supplier strike.
+- [o] A product recall, rated medium likelihood and high impact
+  > This risk is at least medium on both dimensions and high on one, which places it in the significant band of the heat map, above the other three.
+- A departure of key staff, rated medium likelihood and medium impact
+  > This risk is in the middle on both dimensions. The product recall is just as likely and would matter more, so it is more severe.
+
+COSO assesses a risk's severity on two dimensions, likelihood and impact, and a heat map combines them. A risk that is high on one dimension and low on the other, like the strike and the flood, falls in the monitor band, as does a risk that is medium on both. Medium likelihood with high impact is significant, so the product recall needs attention first. Only a risk that is high on both dimensions would rank as critical.
+
+</MultipleChoice>
 
 ### Risk Responses {/* #risk-responses */}
 
@@ -150,6 +218,23 @@ Market risk is the risk of loss from changes in market prices, such as commodity
 
 **Example (Grizzly Industries):** Grizzly Industries uses 50,000 barrels of crude oil a quarter. To protect against rising prices, it buys futures contracts at \$75 a barrel. If the spot price rises to \$85, the hedge saves \$10 a barrel, or \$500,000. If the price falls to \$70, Grizzly effectively pays \$5 a barrel more than the market price. Either way, it has locked in a cost of \$75.
 
+<MultipleChoice>
+
+Panda Industries expects to buy 100,000 barrels of crude oil next quarter. To protect against rising prices, it buys futures contracts for 60,000 barrels at \$70 a barrel, on a day when the spot price is \$68. When Panda buys the oil, the spot price is \$80, and Panda settles the futures contracts at that price. What is Panda's net cost for the 100,000 barrels, after the gain or loss on the futures?
+
+- \$7,000,000
+  > This treats all 100,000 barrels as hedged at \$70. Only 60,000 barrels are covered, so the other 40,000 cost the \$80 spot price.
+- [o] \$7,400,000
+  > Panda pays \$8,000,000 at the spot price and gains \$600,000 on the futures (60,000 barrels × \$10), the same as paying \$70 for 60,000 barrels and \$80 for the rest.
+- \$8,000,000
+  > This is the cost at the spot price, without the \$600,000 gain on the futures that offsets the higher price.
+- \$8,600,000
+  > This treats the futures as a loss when prices rise. Panda agreed to buy at \$70, so a rise to \$80 makes the contracts worth \$10 a barrel to it.
+
+Panda buys all 100,000 barrels at the \$80 spot price, \$8,000,000. Its futures contracts let it buy 60,000 barrels at \$70 when the market is at \$80, a gain of \$10 × 60,000 = \$600,000, so its net cost is \$7,400,000. Put another way, the hedged 60,000 barrels cost \$70 each (\$4,200,000) and the unhedged 40,000 cost \$80 each (\$3,200,000). The \$68 spot price on the day Panda bought the futures does not enter the calculation: the hedge locks in the futures price, not the spot price at that time.
+
+</MultipleChoice>
+
 ### Interest Rate Risk {/* #interest-rate-risk */}
 
 Interest rate risk is the risk that rate changes will raise borrowing costs (on variable-rate debt) or change the fair value of fixed-rate instruments.
@@ -223,6 +308,23 @@ Grizzly Industries expects to receive €2,000,000 from a European customer in 9
   > This is the result of the forward contract at \$1.09. Grizzly chose the option, so the forward rate does not apply.
 
 An option to sell gives Grizzly the right, but not the obligation, to sell at \$1.08. With the spot rate at \$1.02, it exercises: €2,000,000 × \$1.08 = \$2,160,000, less the \$40,000 premium, nets \$2,120,000. In this outcome the forward contract would have done \$60,000 better. Had the euro risen above \$1.11, the option would have done better, because Grizzly could let it lapse, sell at the market rate, and keep the gain.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Partners sells about €10,000,000 of products a year to European customers, who pay in euros, and it buys all of its materials and services in U.S. dollars. Kodiak wants to reduce its exposure to a fall in the euro. Which of the following actions would create a natural hedge?
+
+- [o] Buying materials from European suppliers, payable in euros
+  > Euro costs offset part of the euro revenue: when the euro falls, both shrink in dollars. Matching revenues and expenses in the same currency is a natural hedge.
+- Entering into forward contracts with its bank to sell euros
+  > A forward contract locks in an exchange rate, but it is a derivative with a counterparty, not a hedge built from Kodiak's own operations.
+- Buying options that give it the right to sell euros at a set rate
+  > A currency option protects against a fall while keeping the upside, for a premium. It is a derivative, not a natural hedge.
+- Requiring its European customers to pay in U.S. dollars
+  > This moves the currency risk to the customers, who may buy less as a result, rather than offsetting euro inflows with euro outflows.
+
+A natural hedge matches revenues and expenses, or assets and liabilities, in the same foreign currency so that their changes in value offset. Buying materials in euros gives Kodiak euro outflows to set against its euro inflows. Forward contracts and options also reduce the exposure, but they use derivatives. Invoicing in dollars does not hedge the risk; it shifts it to the customers.
 
 </MultipleChoice>
 
@@ -317,5 +419,22 @@ Polar Inc. has total assets of \$8,000,000, total liabilities of \$3,000,000, eq
   > This divides the original \$600,000 of net income by the smaller equity. The cash used for the repurchase was earning interest, so net income falls too.
 
 Apply the transaction to every affected account. The repurchase removes \$1,000,000 of cash and \$1,000,000 of equity, leaving equity of \$4,000,000. It also removes the interest that cash earned: \$40,000 before tax, or \$30,000 after tax, so net income falls to \$570,000. ROE rises from 12.00% (\$600,000 ÷ \$5,000,000) to 14.25%, because the cash earned only 3% after tax, far less than the 12% return on equity. ROA rises too, from 7.5% to about 8.1% (\$570,000 ÷ \$7,000,000), because the idle cash earned less than the other assets. The cost is liquidity: Polar's current ratio falls, and it has less cash to absorb a bad quarter.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Industries has current assets of \$2,400,000, current liabilities of \$1,200,000, total liabilities of \$3,000,000, and equity of \$4,000,000. It proposes to issue \$1,000,000 of five-year notes at 7%, with no principal due within the next year, and to use \$600,000 of the proceeds to pay accounts payable, keeping the rest as cash. Its income tax rate is 25%. What would Grizzly's current ratio be immediately after the transaction?
+
+- 1.75
+  > This classifies the new notes as current liabilities. No principal is due within a year, so the notes are long-term debt.
+- 2.83
+  > This adds the \$1,000,000 of proceeds to current assets but leaves out the payment to suppliers, which lowers both cash and accounts payable by \$600,000.
+- 3.00
+  > This records the payment of accounts payable but not the \$1,000,000 of cash the notes bring in.
+- [o] 4.67
+  > Current assets become \$2,800,000 (\$2,400,000 + \$1,000,000 - \$600,000) and current liabilities \$600,000 (\$1,200,000 - \$600,000): \$2,800,000 ÷ \$600,000 = 4.67.
+
+Apply the transaction to every affected account. The notes add \$1,000,000 of cash and \$1,000,000 of long-term debt, and paying suppliers removes \$600,000 of cash and \$600,000 of accounts payable. Current assets are then \$2,800,000 and current liabilities \$600,000, so the current ratio rises from 2.00 to 4.67, and working capital rises by the \$1,000,000 borrowed long term, to \$2,200,000. The added liquidity has a price: total liabilities rise to \$3,400,000, so debt-to-equity rises from 0.75 to 0.85, and the \$70,000 of annual interest, \$52,500 after tax, lowers net income.
 
 </MultipleChoice>

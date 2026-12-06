@@ -90,6 +90,23 @@ The purchase-to-pay cycle spans two AIS business processes. Purchasing ends when
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+At Panda Industries, the warehouse releases raw materials to the factory floor only against a material requisition that cites an open work order, and the hours of factory workers are charged to the same work order. A separate buying department issues purchase orders to vendors when stock runs low. In which AIS business process does the release of materials to the factory floor take place?
+
+- Purchasing
+  > Purchasing covers buying from vendors: purchase requisitions, purchase orders, and receiving. A material requisition asks the warehouse for goods Panda already owns, not a vendor.
+- [o] Production
+  > Production covers work orders, material issues, labor tracking, and cost allocation, and its documents include work orders and material requisitions. Issuing materials against a work order is a production activity.
+- Sales
+  > Sales covers order entry, credit approval, shipping, and billing to customers. The materials leave the warehouse for Panda's own factory, not for a customer.
+- Human resources and payroll
+  > Payroll covers timesheets and paying employees. The labor hours charged to the work order are a cost-tracking fact, and the question asks about the release of materials.
+
+Each AIS business process has its own activities and documents. A material requisition is an internal request that moves materials from the warehouse into work in process against a work order, so it belongs to production, along with labor tracking and cost allocation. Buying from vendors, with its purchase requisitions and purchase orders, is purchasing, and shipping to customers is sales. The buying department in the facts is part of purchasing, but it plays no part in releasing materials to the factory.
+
+</MultipleChoice>
+
 ---
 
 ## Systems That Interact with ERP and AIS {/* #systems-that-interact-with-erp-and-ais */}
@@ -97,6 +114,23 @@ The purchase-to-pay cycle spans two AIS business processes. Purchasing ends when
 An ERP system rarely works alone. It receives orders from e-commerce sites, sends payment files to banks, exchanges documents with customers and suppliers, sends data to payroll providers and data warehouses, and in some industries reads from or writes to a blockchain. The blueprint asks you to **recognize** these other systems, and it names two: electronic data interchange and blockchain.
 
 Every one of these connections is an **interface**, and interfaces are control points. Data must arrive complete, accurate, and authorized, and it must not be duplicated or lost on the way. Typical interface controls include record counts and control totals compared on both sides, edit checks on incoming data, error queues that someone reviews, and reconciliations between the two systems.
+
+<MultipleChoice>
+
+Bear Co.'s e-commerce site sends each web order to its ERP system through an interface. Orders that fail the ERP system's edit checks, such as an order with an unknown product code or a missing shipping address, are held in an error queue for a clerk to correct and resubmit. The interface encrypts each order in transit. The clerk who worked the queue left, and for three weeks nobody reviewed it, while 140 orders built up there. What is the most likely effect?
+
+- Invalid orders post to revenue and receivables uncorrected
+  > The edit checks keep a rejected order out of the ERP system. It sits in the queue and posts nothing until someone corrects and resubmits it.
+- Orders already filled are processed a second time
+  > Duplicate processing comes from an order sent or entered twice. An unreviewed queue holds orders back rather than repeating them.
+- [o] Customer orders go unfilled and unbilled
+  > Many orders in the queue are real orders with fixable errors. Until someone corrects and resubmits them, they never reach the ERP system, so they are not shipped, invoiced, or recorded.
+- Order details are altered on the way to the ERP system
+  > Alteration in transit is a different interface risk, addressed here by encryption. The queued orders arrived intact but failed the edit checks.
+
+An interface must deliver data complete, accurate, and authorized, without losing or duplicating it. Edit checks protect accuracy and validity by stopping bad records at the interface, but the records they stop are not discarded: they wait in an error queue. The queue is a control only if someone reviews it. Left alone, it becomes a place where transactions disappear, so completeness fails: Bear's customers do not get their goods, and Bear does not record the sales or receivables.
+
+</MultipleChoice>
 
 ### Electronic Data Interchange (EDI) {/* #electronic-data-interchange-edi */}
 
@@ -120,6 +154,23 @@ Bear Co. receives customer purchase orders by EDI through a value-added network,
   > The agreement assigns responsibilities, which supports the other controls, but it does not detect any particular lost transmission.
 
 EDI removes the rekeying and the paper trail, so the controls must be built into the exchange itself. Completeness of transmission is shown by comparing what was sent with what was received: record counts or control totals agreed between the partners, and acknowledgments confirming that each transmission arrived. Encryption addresses confidentiality and tampering in transit, validity and edit checks address the orders that do arrive, and the trading partner agreement assigns responsibilities. Only the count comparison would reveal an order that never arrived.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. sends purchase orders to Bear Co. by EDI through a value-added network, and each order becomes a sales order in Bear's ERP system. Bear checks each incoming order against its customer master file and approved price list. An outsider who has gained access to the network begins sending Bear orders formatted as if they came from Polar, using Polar's customer number and products on the approved price list. Which control would best prevent Bear from accepting these orders?
+
+- [o] Authenticating each trading partner that sends documents
+  > Authentication confirms that a document really comes from the partner it claims to come from, so orders from the outsider are rejected before they become sales orders.
+- Checking each order against the customer master file and price list
+  > Bear already performs this validity check, and the fictitious orders pass it because they carry Polar's real customer number and approved products and prices.
+- Encrypting each transmission between Bear and its trading partners
+  > Encryption keeps documents confidential and protects them from tampering in transit. It does not establish who sent a document.
+- Logging every document Bear sends and receives
+  > A log records the fictitious orders along with the real ones. It helps later investigation but does not stop Bear from accepting them.
+
+EDI lets orders flow into the ERP system with little human review, so the risk of unauthorized or fictitious transactions must be met by controls built into the exchange. A validity check confirms that the details on a document are acceptable, but an impostor can copy valid details. Only authentication of the sending partner addresses who sent the document. Encryption protects documents in transit, and logs and acknowledgments help detect problems afterward, but none of them keeps an impostor's orders out.
 
 </MultipleChoice>
 
@@ -281,6 +332,23 @@ In a walkthrough of Bear Co.'s purchasing process, the auditor compares each ste
   > A deviation is a documented control that was not performed. Here the receiving control was performed, just in a different form than the narrative describes.
 
 A walkthrough compares the observed process with the documentation, and each difference is sorted by what it means. When the process has changed but still achieves the same control, the documentation is out of date and should be revised. A deviation means a control was not performed, a design gap means a needed control does not exist, and an inefficient step is work that adds no control. The auditor would also note that the walkthrough shows the electronic control is implemented, not that it operated all year.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In a walkthrough of Kodiak Corp.'s sales process, the auditor traces an order from a new customer from order entry through shipping and billing. Each step, document, and person matches Kodiak's flowchart. Neither the flowchart nor the process includes any check of a new customer's credit before goods ship, and the order traced was shipped on open account to a customer with no credit history. How should the auditor classify this finding?
+
+- Out-of-date documentation
+  > Documentation is out of date when the process has changed but the flowchart has not. Here the flowchart and the process agree step for step.
+- An inefficient step
+  > An inefficient step is work that adds no control. The finding is not an extra step but a step that does not exist.
+- A deviation from a documented control
+  > A deviation is a documented control that was not performed. No credit check is documented, so none was skipped.
+- [o] A control missing from the design
+  > Neither the documentation nor the process addresses the risk of shipping to customers who cannot pay, so the design lacks a needed control.
+
+A walkthrough sorts each finding by what it means. When the process and its documentation agree but neither includes a control the risks call for, the gap is in the design: performing the documented steps perfectly would still let goods ship to customers who cannot pay. A deviation needs a documented control that was skipped, out-of-date documentation needs a process that has moved away from its flowchart, and an inefficient step is work that adds nothing. Kodiak should add a credit check for new customers before shipment.
 
 </MultipleChoice>
 

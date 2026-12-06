@@ -106,6 +106,23 @@ Dr. Property taxes receivable[a] 8,000,000
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear City pays the principal and interest on its general obligation bonds from its General Fund, and its fiscal year ends December 31. On January 1, Year 1, \$4,000,000 of the bonds were outstanding. They bear interest at 6%, payable each April 1 and October 1, and \$200,000 of principal is due each October 1. The city paid every amount due in Year 1 on time. What amount should Bear City report in its General Fund as expenditures for the bonds for Year 1?
+
+- \$237,000
+  > This is the interest expense the government-wide statements report on the accrual basis, nine months on \$4,000,000 and three months on \$3,800,000. The General Fund uses modified accrual, which reports interest when due and repayments of principal as expenditures.
+- \$240,000
+  > This leaves out the \$200,000 of principal. The bonds are not a liability of the General Fund, so repaying their principal is an expenditure of the fund.
+- [o] \$440,000
+  > The two interest payments of \$120,000 each (\$4,000,000 × 6% × 6/12) and the \$200,000 of principal, all due and paid in Year 1.
+- \$497,000
+  > This also accrues \$57,000 of interest for October through December (\$3,800,000 × 6% × 3/12). Interest on general long-term debt is generally recognized when due, and that interest is not due until April 1, Year 2.
+
+Under modified accrual, principal and interest on general long-term debt are generally recognized as expenditures when they are due. In Year 1, interest of \$120,000 was due on April 1 and again on October 1, and \$200,000 of principal was due on October 1: \$120,000 + \$120,000 + \$200,000 = \$440,000. The interest that accrued after October 1 is not due until April 1, Year 2, so the General Fund does not report it for Year 1; the government-wide statements, on the accrual basis, do.
+
+</MultipleChoice>
+
 ---
 
 ## Accrual Accounting in Proprietary and Fiduciary Funds {/* #accrual-accounting-in-proprietary-and-fiduciary-funds */}
@@ -190,6 +207,23 @@ Governmental funds account for the government's general activities, which are fi
 | **Capital Projects Fund** | Resources restricted, committed, or assigned to capital outlays, such as acquiring or constructing capital facilities and other capital assets (other than those of proprietary or trust funds) |
 | **Permanent Fund** | Resources legally restricted so that only earnings, not principal, may be used to support the government's own programs (for example, a cemetery perpetual-care endowment) |
 
+<MultipleChoice>
+
+The state awards Bear City a \$2,000,000 grant that may be spent only to build a new branch library for the city. In which fund should Bear City report the grant?
+
+- [o] Capital projects fund
+  > Resources restricted to acquiring or constructing a capital facility, such as a library branch, are reported in a capital projects fund.
+- General fund
+  > The general fund reports resources that are not required to be reported in another fund. This grant is restricted to a capital project.
+- Private-purpose trust fund
+  > A private-purpose trust fund holds resources in trust for individuals, private organizations, or other governments. The library will be the city's own facility, so the grant belongs in a governmental fund.
+- Special revenue fund
+  > A special revenue fund reports revenue restricted to purposes other than debt service or capital projects. Building a library is a capital project.
+
+Each governmental fund type is defined by what its resources may be used for. Resources restricted, committed, or assigned to acquiring or constructing capital facilities belong in a capital projects fund. A special revenue fund holds specific revenue sources restricted to other purposes, such as running the library once it is built, and a restriction imposed by the grantor does not turn the grant into a trust for others.
+
+</MultipleChoice>
+
 ### Proprietary Funds (SE) {/* #proprietary-funds-se */}
 
 Proprietary funds account for business-type activities financed mainly by user charges.
@@ -230,6 +264,23 @@ Fiduciary funds account for resources the government holds **in a trust or custo
 | **Pension Trust Fund** | Resources held in trust for employee pension plans |
 | **Other Employee Benefit Trust Fund** | Resources held in trust for other postemployment benefit (OPEB) plans and similar plans |
 
+<MultipleChoice>
+
+Grizzly County administers a pension plan for its employees. The plan's assets are held in a qualifying trust, and the county reports them in a pension trust fund. Where should Grizzly County report the net position of the pension trust fund in its basic financial statements?
+
+- In governmental activities in the government-wide statements
+  > Fiduciary funds are excluded from the government-wide statements. The plan's assets are held in trust for the employees and cannot be used to support the county's programs.
+- [o] In the fiduciary fund statements only
+  > Fiduciary funds hold resources for others, so they appear only in the fiduciary fund statements and are left out of the government-wide statements.
+- In business-type activities in the government-wide statements
+  > Business-type activities are mainly the county's enterprise funds, which charge the public for services. A pension trust fund is a fiduciary fund, excluded from the government-wide statements.
+- In the governmental fund statements, beside the General Fund
+  > Governmental funds account for the county's own general activities, financed mainly by taxes and grants. A pension trust fund is a fiduciary fund, reported with the other fiduciary funds.
+
+Because fiduciary resources belong to others, here the employees in the pension plan, a government reports its fiduciary funds only in the fiduciary fund statements. The government-wide statements, which show the governmental and business-type activities of the government itself, exclude them.
+
+</MultipleChoice>
+
 ---
 
 ## Choosing the Right Fund {/* #choosing-the-right-fund */}
@@ -265,6 +316,23 @@ A resident gives Bear City \$1,500,000 of investments. The gift agreement requir
   > The principal must be kept intact, and only the earnings may be spent, on a program of the city itself. That is what a permanent fund reports.
 
 Two questions sort out the fund: may the principal be spent, and who benefits? When only the earnings may be spent, the resources go in a permanent fund if they support the government's own programs, such as its library, or in a private-purpose trust fund if they benefit outsiders, such as scholarships for individual students.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly County collects property taxes for the Grizzly School District, a separate government, along with its own taxes. It holds the school district's share until it remits it each month, and no trust agreement covers the money. In which fund should Grizzly County report the taxes it collects for the school district?
+
+- General fund
+  > The general fund reports the county's own resources that are not required to be reported elsewhere. These taxes belong to the school district; the county only holds them.
+- Private-purpose trust fund
+  > A private-purpose trust fund can benefit another government, but only under a trust arrangement. Resources held for others outside a qualifying trust go in a custodial fund.
+- Special revenue fund
+  > A special revenue fund reports the government's own revenue restricted to a purpose. The school district's taxes are not Grizzly County's revenue at all.
+- [o] Custodial fund
+  > The county holds the taxes for another government, outside a qualifying trust, until it passes them on. That is what a custodial fund reports.
+
+A government that holds resources for others reports them in a fiduciary fund. When the resources are not held in a qualifying trust, as with taxes a county collects for a school district and remits each month, the fund is a custodial fund. The taxes are not the county's revenue, so they do not belong in any of its governmental funds.
 
 </MultipleChoice>
 

@@ -66,6 +66,23 @@ The functional currency is the currency of the primary economic environment in w
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Canada Ltd., a subsidiary of Bear Co., operates in Canada and keeps its books in Canadian dollars. Bear Co. presents its consolidated financial statements in U.S. dollars. Which of the following describes Polar Canada's functional currency?
+
+- [o] The currency in which it mainly generates and spends cash
+  > The functional currency is the currency of the primary economic environment in which the subsidiary operates: the currency in which it mainly generates and spends cash.
+- The currency in which it keeps its books
+  > That is the local currency. The local and functional currencies are usually the same, but not always: a subsidiary can keep its books in one currency while its business runs in another.
+- The currency in which Bear Co. presents its consolidated statements
+  > That is the reporting currency. It is the subsidiary's functional currency only when the indicators point to the parent's currency, and the statements are remeasured into it in a highly inflationary economy.
+- The currency in which most of its borrowings are denominated
+  > Financing is only one of the indicators. No single indicator decides the functional currency; management weighs cash flows, sales prices, the sales market, expenses, financing, and intercompany transactions together.
+
+Up to three currencies are involved. The local currency is the one the subsidiary keeps its books in, the functional currency is the currency of the primary economic environment in which it operates, and the reporting currency is the one the parent presents its consolidated statements in. Polar Canada's functional currency is the currency in which it mainly generates and spends cash, judged from the indicators. That is often, but not necessarily, the Canadian dollar it keeps its books in.
+
+</MultipleChoice>
+
 ---
 
 ## Translation: The Current Rate Method {/* #translation-the-current-rate-method */}
@@ -107,6 +124,31 @@ What amount should appear as retained earnings in Polar's translated balance she
   > This translates the dividends at the year-end rate. Dividends are translated at the rate on the declaration date, \$1.28.
 
 Under the current rate method, retained earnings are not translated at any single rate. They roll forward in dollars from the prior year's translated balance: \$520,000 + \$195,000 - \$51,200 = \$663,800. Assets and liabilities are translated at the year-end rate of \$1.25, and the difference that results is the translation adjustment in OCI, not a change in retained earnings. The January 1 rate affects the year's translation adjustment but not retained earnings.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Sun Bear GmbH, a German subsidiary of Bear Co., uses the euro as its functional currency. For Year 2, Sun Bear reported revenues of €2,000,000, cost of goods sold of €1,200,000, other operating expenses of €200,000, and depreciation of €300,000 on equipment it bought when the euro was worth \$1.40. Revenues and expenses were recognized evenly during the year. Exchange rates for Year 2, in U.S. dollars per euro, were:
+
+| Rate | Dollars per euro |
+|---|---:|
+| January 1, Year 2 | \$1.10 |
+| Weighted average, Year 2 | 1.15 |
+| December 31, Year 2 | 1.20 |
+
+What amount should appear as net income in Sun Bear's Year 2 income statement translated into dollars?
+
+- \$270,000
+  > This translates depreciation at the equipment's \$1.40 historical rate, as the temporal method would. Under the current rate method, depreciation is translated at the average rate like any other expense.
+- \$330,000
+  > This translates net income at the January 1 rate. Revenues and expenses are translated at the rates when they were recognized, in practice the weighted-average rate for the year.
+- [o] \$345,000
+  > Net income of €300,000 (€2,000,000 - €1,200,000 - €200,000 - €300,000), with every revenue and expense, including depreciation, at the \$1.15 average rate.
+- \$360,000
+  > This translates net income at the year-end rate. The year-end rate is for assets and liabilities; revenues and expenses use the weighted-average rate.
+
+Under the current rate method, revenues and expenses are translated at the rates when they were recognized, and a weighted-average rate stands in for those rates when they occur evenly. That includes cost of goods sold and depreciation: only remeasurement under the temporal method ties them to the historical rates of the related assets. Net income is €300,000 × \$1.15 = \$345,000. The equipment itself is translated at the \$1.20 year-end rate in the balance sheet, and its \$1.40 historical rate is not used.
 
 </MultipleChoice>
 
@@ -178,6 +220,23 @@ Under the current rate method, net assets are translated at the year-end rate, i
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co. owns 100% of Kodiak SA, whose functional currency is the euro. At December 31, Year 3, Kodiak reports total assets of €1,500,000 and total liabilities of €700,000. Its equity consists of common stock of €300,000, issued when the euro was worth \$1.30, and retained earnings of €500,000, which have been carried forward in Kodiak's translated statements at \$620,000. The euro was worth \$1.10 at December 31, Year 3, and averaged \$1.12 during Year 3. What amount should appear as the cumulative translation adjustment in Kodiak's translated balance sheet at December 31, Year 3?
+
+- \$60,000 debit
+  > This translates retained earnings at the year-end rate (€500,000 × \$1.10 = \$550,000). Retained earnings are carried forward in dollars, at \$620,000, not retranslated.
+- \$70,000 debit
+  > This translates common stock at the year-end rate (€300,000 × \$1.10 = \$330,000). Common stock stays at the \$1.30 historical rate when it was issued.
+- \$114,000 debit
+  > This translates net assets at the average rate (€800,000 × \$1.12 = \$896,000). Assets and liabilities are translated at the year-end rate; the average rate is for revenues and expenses.
+- [o] \$130,000 debit
+  > Net assets of €800,000 × \$1.10 = \$880,000, less common stock of \$390,000 and retained earnings of \$620,000, leaves a \$130,000 debit.
+
+The cumulative translation adjustment is the plug that makes the translated balance sheet balance. Net assets are translated at the year-end rate: (€1,500,000 - €700,000) × \$1.10 = \$880,000. Common stock stays at its historical rate, €300,000 × \$1.30 = \$390,000, and retained earnings are carried forward at \$620,000, for a total of \$1,010,000. Equity must equal net assets, so AOCI is \$880,000 - \$1,010,000 = a \$130,000 debit, an accumulated translation loss from the euro's fall since the stock was issued and the earnings were made.
+
+</MultipleChoice>
+
 ---
 
 ## Presenting the Translation Adjustment {/* #presenting-the-translation-adjustment */}
@@ -224,6 +283,23 @@ Only translation adjustments go to OCI; remeasurement gains and losses and trans
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co. presents a separate income statement. For Year 2, it has a \$45,000 translation loss on its U.K. subsidiary, whose functional currency is the British pound. Which of the following is an acceptable way for Bear to present the translation loss?
+
+- Within other expenses, as a deduction in arriving at net income
+  > Reporting the loss in net income is the treatment for remeasurement and transaction gains and losses. A translation adjustment bypasses net income and is reported in other comprehensive income.
+- [o] In OCI, in a separate statement right after the income statement
+  > When a company presents a separate income statement, its other comprehensive income, including the translation adjustment, appears in a statement of comprehensive income that immediately follows it.
+- Only in the statement of changes in stockholders' equity
+  > The translation adjustment must appear in a statement of comprehensive income, either a single continuous statement or a separate one after the income statement, never only in the statement of changes in equity.
+- Directly in retained earnings, as an adjustment to the opening balance
+  > Translation adjustments are not error corrections or accounting changes. They are reported in other comprehensive income each period and accumulate in AOCI, not in retained earnings.
+
+The year's translation adjustment is a component of other comprehensive income, and the cumulative amount sits in AOCI within equity. OCI appears either in a single continuous statement of comprehensive income or in a separate statement immediately after the income statement. Because Bear presents a separate income statement, the loss goes in the statement of comprehensive income that follows it, net of tax or before tax with the tax effect on its own line. It stays out of net income until Bear sells or liquidates the subsidiary.
+
+</MultipleChoice>
+
 ### When the Subsidiary Is Not Wholly Owned {/* #when-the-subsidiary-is-not-wholly-owned */}
 
 When a noncontrolling interest (NCI) owns part of a foreign subsidiary, it bears its share of the exchange rate effect, so its share of the translation adjustment is attributed to it, just like its share of net income (ASC 830-30-45-17). The consolidated statement of comprehensive income shows, on its face, net income and comprehensive income each split between the parent and the NCI.
@@ -258,6 +334,23 @@ Bear Co. owns 80% of Cub Outfitters Ltd., a U.K. subsidiary whose functional cur
   > Consolidated net income of \$1,150,000 (\$900,000 + \$250,000) plus the full \$40,000 translation gain in OCI.
 
 Consolidated statements combine 100% of the subsidiary, so consolidated net income is \$900,000 + \$250,000 = \$1,150,000, and consolidated OCI includes the whole \$40,000 translation gain, for comprehensive income of \$1,190,000. The attribution lines then split it: the NCI gets 20% × (\$250,000 + \$40,000) = \$58,000, and Bear Co. gets \$1,190,000 - \$58,000 = \$1,132,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. acquired 70% of Bruin AG, a Swiss subsidiary whose functional currency is the Swiss franc. The translation adjustments on Bruin's net assets since then total a \$90,000 credit: a \$40,000 gain in Year 1 and a \$50,000 gain in Year 2. Bruin's translated net income for Year 2 was \$200,000. Bear has no other items of other comprehensive income, and there are no tax effects. What amount should Bear report as accumulated other comprehensive income in its December 31, Year 2, consolidated balance sheet?
+
+- \$28,000
+  > This is Bear's 70% of the \$40,000 balance at the start of Year 2. Bear's share of the Year 2 translation gain is added to AOCI by year-end.
+- \$35,000
+  > This is Bear's 70% of the Year 2 translation gain, the other comprehensive income attributable to Bear for the year. The balance sheet reports the amount accumulated since the acquisition.
+- [o] \$63,000
+  > Bear's 70% of the \$90,000 cumulative translation adjustment. The NCI's 30%, \$27,000, is part of the noncontrolling interest balance.
+- \$90,000
+  > This puts the whole cumulative translation adjustment in Bear's AOCI. The NCI's share of the translation adjustment is attributed to it and carried in the noncontrolling interest balance, not in the parent's AOCI.
+
+The NCI bears its share of the exchange rate effect, so its share of each year's translation adjustment is attributed to it, just like its share of net income. Consolidated OCI for Year 2 shows the full \$50,000, split between Bear (\$35,000) and the NCI (\$15,000) in the attribution lines. On the balance sheet, the AOCI line in Bear's equity holds only Bear's 70% of the cumulative amount, 70% × \$90,000 = \$63,000, and the NCI's \$27,000 is part of the noncontrolling interest. Bruin's net income does not affect AOCI.
 
 </MultipleChoice>
 
@@ -400,6 +493,23 @@ Under the temporal method, cost of goods sold follows the historical rates of th
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Panda Industries, a subsidiary of Bear Co., keeps its books in Mexican pesos, but its functional currency is the U.S. dollar. Which of the following items in Panda's December 31, Year 2, balance sheet should be remeasured into dollars at the exchange rate on that date?
+
+- Prepaid insurance covering Year 3
+  > A prepaid expense is nonmonetary: it will be used up as coverage, not collected as a fixed number of pesos. It keeps the historical rate when the premium was paid.
+- Inventory carried at cost
+  > Inventory carried at cost is nonmonetary, so it keeps the historical rates when it was bought.
+- Revenue collected in advance from customers
+  > Deferred revenue is nonmonetary: Panda will settle it by delivering goods or services, not by paying a fixed number of pesos. It keeps the historical rate when the cash was received.
+- [o] A note payable due in pesos in Year 5
+  > A note payable is a monetary item, an amount to be paid in a fixed number of pesos, so it is remeasured at the current rate.
+
+Under the temporal method, monetary items (cash and amounts to be received or paid in a fixed number of currency units) are remeasured at the current rate, so their dollar amounts move with the exchange rate. Nonmonetary items, such as inventory at cost, prepaid expenses, fixed assets, and deferred revenue, keep their historical rates, which gives the dollar amounts Panda would have recorded had it kept its books in dollars. Of the four items, only the note payable is monetary.
+
+</MultipleChoice>
+
 ### Example: Bear Co. Remeasures Panda Industries {/* #example-bear-co-remeasures-panda-industries */}
 
 Bear Co. owns 100% of Panda Industries, a subsidiary in Mexico that keeps its books in pesos (MXN). Panda sells mainly to U.S. customers and is financed in dollars by Bear Co., so its functional currency is the U.S. dollar.
@@ -519,6 +629,23 @@ The statements of a foreign entity in a highly inflationary economy are remeasur
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co. owns a foreign subsidiary whose functional currency, judged from the economic indicators, is its local currency. Annual inflation in the subsidiary's country was 25% in Year 1, 30% in Year 2, and 30% in Year 3. How should Bear convert the subsidiary's Year 4 financial statements into U.S. dollars?
+
+- Translate them, with the translation adjustment in OCI
+  > This follows the indicators, which is right only if the economy is not highly inflationary. Adding the three annual rates gives 85%, but inflation compounds: 1.25 × 1.30 × 1.30 - 1 = 111%.
+- [o] Remeasure them, with the remeasurement gain or loss in net income
+  > Cumulative inflation over the three years is 1.25 × 1.30 × 1.30 - 1 = 111%, so the economy is highly inflationary, and the statements are remeasured as if the dollar were the functional currency.
+- Remeasure them, with the remeasurement gain or loss in OCI
+  > Remeasurement is the right method, but its gain or loss goes to net income. Only translation adjustments go to OCI.
+- Restate them for general inflation, then translate at the current rate
+  > Restating for inflation before translating is the IFRS approach to hyperinflation. U.S. GAAP does not restate; it remeasures the statements into the reporting currency.
+
+A highly inflationary economy is one with cumulative inflation of approximately 100% or more over a three-year period, and the test compounds the annual rates: 1.25 × 1.30 × 1.30 = 2.1125, or cumulative inflation of 111%. The simple sum, 85%, understates it. In a highly inflationary economy, ASC 830 overrides the indicators: the subsidiary's statements are remeasured with the temporal method as if the reporting currency were its functional currency, and the remeasurement gain or loss goes to net income.
+
+</MultipleChoice>
+
 ---
 
 ## Two Steps: Local to Functional to Reporting Currency {/* #two-steps-local-to-functional-to-reporting-currency */}
@@ -531,6 +658,23 @@ Occasionally a subsidiary keeps its books in a local currency that is neither it
 | 2. Functional currency to reporting currency | Translate (current rate) | OCI |
 
 Always remeasure first, then translate: the first step produces the statements the subsidiary would have kept in its functional currency, and the second translates them like any others.
+
+<MultipleChoice>
+
+Kodiak Asia Pte. Ltd., a Singapore subsidiary of Bear Co., keeps its books in Singapore dollars, but its business is tied to the Japanese market, so its functional currency is the yen. Bear reports in U.S. dollars. How should Bear convert Kodiak Asia's financial statements for consolidation?
+
+- Translate them into yen, then remeasure them into U.S. dollars
+  > This reverses the order. The first step must produce the statements Kodiak Asia would have kept in its functional currency, which takes remeasurement; only then are they translated into the reporting currency.
+- [o] Remeasure them into yen, then translate them into U.S. dollars
+  > Remeasurement from the local currency into the functional currency comes first, with its gain or loss in net income; translation from the functional currency into dollars follows, with its adjustment in OCI.
+- Remeasure them directly into U.S. dollars
+  > This treats the U.S. dollar as the functional currency. Kodiak Asia's functional currency is the yen, so the yen statements are translated into dollars, not remeasured.
+- Translate them directly into U.S. dollars
+  > This treats the Singapore dollar as the functional currency. Books kept in a currency other than the functional currency must first be remeasured into the functional currency.
+
+When a subsidiary keeps its books in a local currency that is neither its functional currency nor the reporting currency, both methods apply, in order. First, the Singapore-dollar books are remeasured into yen under the temporal method, as if Kodiak Asia had kept them in yen, and the remeasurement gain or loss goes to net income. Then the yen statements are translated into U.S. dollars under the current rate method, and the translation adjustment goes to OCI.
+
+</MultipleChoice>
 
 ### Example: Cub Entertainment {/* #example-cub-entertainment */}
 
@@ -593,6 +737,31 @@ What amounts should Bear report from Cub in its Year 2 consolidated net income a
   > Remeasuring the cash into yen gives a gain of HK\$500,000 × (¥18 - ¥16) = ¥1,000,000, or \$7,500 at the average rate, in net income. Translating the yen statements gives an \$8,500 loss in OCI.
 
 Remeasure first, then translate. In yen, the cash was ¥8,000,000 on January 1 (HK\$500,000 × ¥16) and ¥9,000,000 on December 31 (× ¥18), so the remeasurement gain is ¥1,000,000, reported in net income and translated at the average rate: \$7,500. Translation then compares the yen net assets in dollars: ¥9,000,000 × \$0.0070 = \$63,000 at year-end, against ¥8,000,000 × \$0.0080 = \$64,000 at the start. The \$1,000 decrease equals the \$7,500 of net income plus an \$8,500 translation loss in OCI (\$8,000 on the opening net assets and \$500 on the year's income).
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Trading Ltd., a Hong Kong subsidiary of Bear Co., keeps its books in Hong Kong dollars (HK\$), but its functional currency is the Japanese yen. Bear reports in U.S. dollars. On January 1, Year 1, Grizzly Trading bought equipment for HK\$800,000 and began depreciating it straight-line over 10 years with no salvage value. Exchange rates were:
+
+| Date | Yen per HK\$ | U.S. dollars per yen |
+|---|---:|---:|
+| January 1, Year 1 | ¥16.0 | \$0.0080 |
+| Weighted average, Year 1 | 17.0 | 0.0075 |
+| December 31, Year 1 | 18.0 | 0.0070 |
+
+What amount should Bear report for Grizzly Trading's equipment, net, in its December 31, Year 1, consolidated balance sheet?
+
+- [o] \$80,640
+  > The HK\$720,000 net carrying amount is remeasured into yen at the historical rate (¥11,520,000), then translated into dollars at the year-end rate of \$0.0070.
+- \$86,400
+  > This translates the yen amount at the average rate. In the translation step, every asset, including equipment, is translated at the year-end rate.
+- \$90,720
+  > This remeasures the equipment into yen at the current rate of ¥18.0, as if it were monetary. In the remeasurement step, equipment keeps the ¥16.0 rate from when it was bought.
+- \$92,160
+  > This keeps the historical rate in the translation step as well. Once the books are in yen, the yen statements are translated with the current rate method, so equipment takes the year-end rate.
+
+Remeasure first, then translate. In the remeasurement into yen, equipment is nonmonetary and keeps its historical rate: HK\$800,000 less HK\$80,000 of Year 1 depreciation is HK\$720,000, and HK\$720,000 × ¥16.0 = ¥11,520,000. In the translation into dollars, all assets are translated at the current rate: ¥11,520,000 × \$0.0070 = \$80,640. The same equipment takes a historical rate in the first step and the current rate in the second.
 
 </MultipleChoice>
 
