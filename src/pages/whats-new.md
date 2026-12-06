@@ -11,7 +11,7 @@ This page lists the changes worth knowing about, newest first. Small corrections
 
 ## December 2026
 
-- **1,800 practice questions.** Every section now has 300 practice questions in the style of the CPA exam, each at the end of the section it tests. Most give a short scenario and ask for an amount, a procedure, or a decision, as the exam does, and each wrong choice comes from a mistake candidates actually make. Pick an answer to see why each choice is right or wrong and to read the full solution, then try again.
+- **3,000 practice questions.** The book now has 3,000 practice questions in the style of the CPA exam, split across the exam sections by length: 488 in FAR, 626 in AUD, 447 in REG, 621 in BAR, and 409 each in ISC and TCP. Each sits at the end of the section it tests. Most give a short scenario and ask for an amount, a procedure, or a decision, as the exam does, and each wrong choice comes from a mistake candidates actually make. Pick an answer to see why each choice is right or wrong and to read the full solution, then try again.
 - **Fuller chapters.** Where a question needed an idea the chapter did not yet teach, the chapter gained a paragraph, a worked example, or a short new subsection first. A few of them:
   - FAR: a proof of cash, settlements after the statements are issued, cost of goods sold from cash payments, restarting the equity method after suspended losses, and refinancing short-term debt.
   - AUD: interim reviews by a nonissuer's own auditor, measuring a judgmental misstatement against the auditor's range, cash kiting, and choosing which vendors to confirm.
@@ -21,8 +21,8 @@ This page lists the changes worth knowing about, newest first. Small corrections
   - TCP: which capital loss to harvest at year-end, contributed loss property under section 362(e)(2), how the DSUE amount is fixed, and the order of S corporation distributions.
 - **Corrections.**
   - FAR: gains on selling equipment now sit in operating income, and an intangible whose life becomes finite is tested for impairment before amortization starts.
-  - AUD: the AICPA's gift rule now says gifts must be clearly insignificant; reports on regulatory-basis statements meant for general use now leave out the Basis of Accounting paragraph; and the chapters match AU-C 265 on deficiencies in operation and AU-C 610 on direct assistance.
-  - REG: hobby cost of goods sold now reduces gross income, a gift's holding period no longer tacks on when its fair value sets the loss, the seller's resale remedy subtracts expenses saved, and a junior secured party shares in sale proceeds only after a signed demand.
+  - AUD: the AICPA's gift rule now says gifts must be clearly insignificant; reports on regulatory-basis statements meant for general use now leave out the Basis of Accounting paragraph; the chapters match AU-C 265 on deficiencies in operation and AU-C 610 on direct assistance; and only public business entities need a full reconciliation of Level 3 fair value measurements.
+  - REG: hobby cost of goods sold now reduces gross income, a gift's holding period no longer tacks on when its fair value sets the loss, the seller's resale remedy subtracts expenses saved, a junior secured party shares in sale proceeds only after a signed demand, and a full year's depreciation on an asset sold during the year overstates the gain rather than understating it.
   - BAR: donor-funded scholarship funds are no longer called private-purpose trusts under GASB 84, and the auditor reads a government's letter of transmittal as other information.
   - ISC: the flowcharts draw the manual operation symbol wide side up.
   - TCP: the section 751 table covers all inventory on the sale of a partnership interest, the 2/37 limit on itemized deductions starts when taxable income plus itemized deductions passes the 37% bracket, and a former spouse named on an IRA may lose it at divorce under state law.
