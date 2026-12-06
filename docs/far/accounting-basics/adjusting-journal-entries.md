@@ -30,6 +30,47 @@ Dr. Wages expense[x]            12,000
     Cr. Wages payable[l]            12,000
 ```
 
+#### Interest on a Note {/* #interest-on-a-note */}
+
+Interest is the most common accrual, because it builds up with the passage of time whether or not a payment is due. A borrower accrues interest expense and interest payable for the time that has passed since interest was last paid; the lender records the mirror image, interest receivable and interest income. The amount is the principal times the annual rate times the fraction of a year that has passed:
+
+$$
+\text{Accrued interest} = \text{Principal} \times \text{Annual rate} \times \frac{\text{Months outstanding}}{12}
+$$
+
+On November 1, Panda Industries borrows \$60,000 from its bank on a six-month, 9% note, with principal and interest due April 30. By December 31 the note has been outstanding for two months, so Panda has incurred \$900 of interest (\$60,000 × 9% × 2/12), even though it pays nothing until April:
+
+```journal
+Dec 31
+Dr. Interest expense[x]            900
+    Cr. Interest payable[l]            900
+```
+
+The rate on a note is an annual rate even when the note runs for less than a year, so always multiply by the fraction of the year. Count the months from the date the note was signed, or from the last interest payment, to the balance sheet date. The interest for the months after year-end belongs to the next period, even though it will be paid in the same check.
+
+<MultipleChoice>
+
+On September 1, Year 1, Grizzly Inc. borrowed \$120,000 from its bank on a two-year, 8% note. Interest is payable each August 31, beginning August 31, Year 2, and the principal is due at maturity. At December 31, Year 1, the bank's prime rate was 7%. Grizzly has recorded no interest on the note. What amount should Grizzly report as interest payable in its December 31, Year 1, balance sheet?
+
+- \$2,400
+  > This counts three months, October through December. The note was signed on September 1, so September is the first month of interest, and four months have passed by December 31.
+- [o] \$3,200
+  > \$120,000 × 8% × 4/12. Interest has built up for September through December, and none of it has been paid.
+- \$6,400
+  > This is the interest for the eight months from January 1 to August 31, Year 2. That interest has not been incurred yet; it belongs to Year 2.
+- \$9,600
+  > This is a full year's interest, the amount Grizzly will pay on August 31, Year 2. Only the four months that have passed by December 31 are a Year 1 liability.
+
+Interest accrues with time. From September 1 to December 31, the note has been outstanding four months, so Grizzly has incurred \$120,000 × 8% × 4/12 = \$3,200 of interest, which it will pay with the rest of the year's interest on August 31, Year 2. The prime rate does not matter: interest is computed at the note's stated rate.
+
+```journal
+Dec 31, Year 1
+Dr. Interest expense[x] 3,200
+    Cr. Interest payable[l] 3,200
+```
+
+</MultipleChoice>
+
 ### Deferred Revenue {/* #deferred-revenue */}
 
 Cash has already been received, but the revenue has not yet been earned. The receipt creates a liability, and the adjustment moves the earned portion to revenue. On October 1, Cub Entertainment collects \$36,000 for a 12-month subscription:
@@ -65,6 +106,43 @@ Dec 31
 Dr. Insurance expense[x]        12,000
     Cr. Prepaid insurance[a]        12,000
 ```
+
+#### Depreciation {/* #depreciation */}
+
+Depreciation is a deferral on a larger scale. When a company buys equipment, it pays first and records an asset, and each period an adjustment moves the part of the cost used up to expense, just as with prepaid insurance. Two things differ. The amount is an estimate, based on the asset's cost, salvage value, and useful life, rather than a fraction of a contract term. And the credit goes to **accumulated depreciation**, a contra-asset, rather than to the equipment account, so the balance sheet keeps showing the original cost beside the total depreciation to date. Cost less accumulated depreciation is the asset's **carrying amount**.
+
+On April 1, Bear Co. buys a delivery van for \$50,000. It expects to use the van for five years and then sell it for \$5,000, and it uses the straight-line method. Annual depreciation is \$9,000 (\$45,000 ÷ 5), and by December 31 the van has been in service for nine months, so the adjustment is \$6,750 (\$9,000 × 9/12):
+
+```journal
+Dec 31
+Dr. Depreciation expense[x]      6,750
+    Cr. Accumulated depreciation[ca] 6,750
+```
+
+The van's carrying amount at December 31 is \$43,250 (\$50,000 - \$6,750). Like the other adjustments, the entry pairs one income statement account with one balance sheet account and involves no cash.
+
+<MultipleChoice>
+
+On October 1, Year 1, Polar Co. bought equipment for \$84,000. Polar expects to use it for eight years and then sell it for \$12,000, and it uses the straight-line method. At December 31, Year 1, the equipment's fair value is \$80,000. What amount should Polar report as the equipment's carrying amount in its December 31, Year 1, balance sheet?
+
+- \$75,000
+  > This subtracts a full year of depreciation. Polar has used the equipment for three months, October through December, so Year 1 bears only \$2,250.
+- \$80,000
+  > This is the equipment's fair value. Equipment is reported at cost less accumulated depreciation, not at fair value.
+- \$81,375
+  > This ignores the \$12,000 salvage value. Straight-line depreciation spreads cost less salvage value, \$72,000, over the eight years.
+- [o] \$81,750
+  > Annual depreciation is \$9,000 (\$72,000 ÷ 8), so three months is \$2,250, and the carrying amount is \$84,000 - \$2,250.
+
+Polar paid for the equipment up front, and each period's adjustment moves the cost used up to expense, with the credit to accumulated depreciation. Annual depreciation is (\$84,000 - \$12,000) ÷ 8 = \$9,000; for October through December it is \$9,000 × 3/12 = \$2,250. The carrying amount is \$84,000 less \$2,250 of accumulated depreciation, or \$81,750.
+
+```journal
+Dec 31, Year 1
+Dr. Depreciation expense[x] 2,250
+    Cr. Accumulated depreciation[ca] 2,250
+```
+
+</MultipleChoice>
 
 ### Summary of Effects {/* #summary-of-effects */}
 
@@ -125,6 +203,37 @@ Omitting it overstates Year 1 revenue and net income by \$12,000 and understates
 
 </MultipleChoice>
 
+### Counterbalancing Errors {/* #counterbalancing-errors */}
+
+A missed accrual or deferral does not stay wrong forever. It is a **counterbalancing error**: the misstatement of one year's income reverses in the next, because the cash or the earned revenue eventually lands in the following year's accounts.
+
+Suppose Panda Industries forgets to accrue the \$12,000 of wages its employees earned in the last week of Year 1. Year 1 wages expense is \$12,000 too low, so Year 1 net income and retained earnings are \$12,000 too high, and wages payable are \$12,000 too low. In January, Panda pays the wages and, with no payable to reduce, debits the whole \$12,000 to wages expense. Now Year 2 net income is \$12,000 too low. Over the two years the errors cancel, so retained earnings at the end of Year 2 are right, and so is the balance sheet at that date, provided Panda accrues correctly at the end of Year 2.
+
+| | Year 1 | Year 2 |
+|---|---|---|
+| Net income | Overstated \$12,000 | Understated \$12,000 |
+| Retained earnings, end of year | Overstated \$12,000 | Correct |
+| Wages payable, end of year | Understated \$12,000 | Correct |
+
+A missed deferral works the same way. If Bear Co. never moves the expired \$12,000 out of prepaid insurance at the end of Year 1, that cost reaches expense when the policy runs out in Year 2, overstating Year 1 income and understating Year 2 income by the same amount. Not every error counterbalances, though. A missed depreciation entry leaves accumulated depreciation understated and retained earnings overstated until it is corrected or the asset is retired, because nothing in the next year's routine entries brings it back.
+
+<MultipleChoice>
+
+Grizzly Inc. failed to accrue \$9,000 of interest owed on a bank loan at December 31, Year 1. It paid the interest on January 15, Year 2, debiting interest expense, and it accrued all interest correctly at December 31, Year 2. The error was never discovered. Ignore income taxes. What is the effect of the error on Grizzly's Year 2 net income and on its retained earnings at December 31, Year 2, respectively?
+
+- No effect; overstated
+  > This treats the error as Year 1's alone. Year 1 income and retained earnings were overstated by \$9,000, but the January payment charged that interest to Year 2, which reverses the error.
+- Overstated; overstated
+  > This is the effect at the end of Year 1, not Year 2. In Year 2 the error runs the other way, because Year 2 expense includes \$9,000 of Year 1 interest.
+- [o] Understated; no effect
+  > Year 2 interest expense includes the \$9,000 that belonged to Year 1, so Year 2 net income is \$9,000 too low. That offsets Year 1's \$9,000 overstatement, so retained earnings at the end of Year 2 are right.
+- Understated; understated
+  > This sees Year 2's understatement but forgets that Year 1 income, and so Year 2's beginning retained earnings, was overstated by the same \$9,000. The two cancel.
+
+The missed accrual is a counterbalancing error. In Year 1, interest expense is understated, so net income and retained earnings are overstated by \$9,000 and interest payable is understated. In Year 2, the payment is debited entirely to interest expense, so Year 2 expense is overstated and net income understated by \$9,000. By December 31, Year 2, the two cancel in retained earnings, and because Grizzly accrued correctly at the end of Year 2, its balance sheet at that date is right.
+
+</MultipleChoice>
+
 ## Correcting Entries Are Different {/* #correcting-entries-are-different */}
 
 An adjusting entry updates timing. A **correcting entry** fixes an error, such as a payment posted to the wrong account. Correcting entries may involve cash and may touch two balance sheet accounts or two income statement accounts; adjusting entries do not. Errors discovered after the statements are issued are corrected under the error correction rules covered in the accounting changes chapter.
@@ -143,5 +252,95 @@ Before issuing its Year 1 financial statements, Bear Co.'s accountant prepared t
   > This entry has the shape of an adjustment (one balance sheet account, one income statement account, and no cash), but its purpose is to fix a misposting. That makes it a correcting entry.
 
 Ask what the entry is for. An adjusting entry updates timing at period-end, so that revenues and expenses fall in the period they belong to; it touches one income statement account and one balance sheet account and never involves cash. A correcting entry fixes an error, such as a missed or misposted transaction, and it may involve cash or two accounts of the same kind. Only the interest accrual is a timing adjustment.
+
+</MultipleChoice>
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Kodiak Partners collected \$410,000 from clients during Year 2 and paid \$140,000 of salaries. Its fees receivable, for work performed but not yet collected, were \$22,000 at January 1, Year 2, and \$30,000 at December 31, Year 2. Its unearned fees, for work clients paid for in advance, were \$15,000 at January 1 and \$9,000 at December 31. What amount should Kodiak report as fee revenue for Year 2?
+
+- \$412,000
+  > This subtracts the \$6,000 decrease in unearned fees. A decrease means Kodiak earned \$6,000 more of the fees clients paid in advance than it collected in new advances, so it adds to revenue.
+- \$418,000
+  > This adjusts for the receivables but ignores the unearned fees. Advances collected in earlier years and earned in Year 2 are Year 2 revenue, and new advances still unearned at year-end are not.
+- [o] \$424,000
+  > \$410,000 collected + \$8,000 increase in fees receivable + \$6,000 decrease in unearned fees.
+- \$433,000
+  > This counts the whole \$15,000 of beginning unearned fees as earned but forgets that \$9,000 of the year's collections are still unearned at December 31.
+
+Revenue is the cash collected, adjusted for the two accounts that separate earning from collecting. Fees receivable rose \$8,000, so Kodiak earned \$8,000 more than it collected for work already done (an accrual). Unearned fees fell \$6,000, so Kodiak earned \$6,000 more from advances than it received in new ones (a deferral). \$410,000 + \$8,000 + \$6,000 = \$424,000. The salaries are an expense and do not affect revenue.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries debits all purchases of office supplies to supplies on hand and adjusts the account at year-end. The account had a balance of \$3,200 at January 1, Year 2. During Year 2, Panda received and recorded \$18,500 of supplies, of which \$1,500 was still unpaid at December 31. On December 28, it also ordered \$2,000 of supplies that had not arrived by year-end and were not recorded. A count at December 31, Year 2, found \$2,700 of supplies on hand. What amount should Panda report as supplies expense for Year 2?
+
+- \$17,500
+  > This counts only the supplies Panda has paid for. The \$1,500 still owed is a payable, but those supplies were received and were available for use like the rest.
+- [o] \$19,000
+  > \$3,200 on hand at January 1 + \$18,500 received - \$2,700 on hand at December 31.
+- \$21,000
+  > This adds the \$2,000 of supplies on order. Panda had not received them, so they were not available for use in Year 2.
+- \$21,700
+  > This is the unadjusted balance of the account, all the supplies available for use. The \$2,700 counted at year-end is still an asset.
+
+Supplies are a deferred expense: Panda recorded the purchases as an asset, and the year-end adjustment moves the supplies used to expense. Before adjustment the account shows \$21,700 (\$3,200 + \$18,500); the count shows that \$2,700 remains, so \$19,000 was used. Whether Panda has paid for the supplies does not change what it used.
+
+```journal
+Dec 31, Year 2
+Dr. Supplies expense[x] 19,000
+    Cr. Supplies on hand[a] 19,000
+```
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On April 1, Year 1, Grizzly Inc. paid \$36,000 for 12 months of warehouse rent, beginning that day, and debited the payment to rent expense. The lease can be renewed for another 12 months at \$39,000. Which adjusting entry should Grizzly record at December 31, Year 1?
+
+- [o] Debit prepaid rent \$9,000; credit rent expense \$9,000
+  > Three months of the rent, January through March of Year 2, are still unused at December 31 (\$36,000 × 3/12). Because Grizzly charged the whole payment to expense, the adjustment moves that part back to an asset.
+- Debit prepaid rent \$27,000; credit rent expense \$27,000
+  > This moves the used rent, nine months, back to the balance sheet. The used part is a Year 1 expense and should stay in rent expense; only the unused three months are an asset.
+- Debit rent expense \$9,000; credit prepaid rent \$9,000
+  > This has the right amount but runs the wrong way. Rent expense is overstated before the adjustment, so the entry must credit it.
+- Debit rent expense \$27,000; credit prepaid rent \$27,000
+  > This is the adjustment Grizzly would make had it debited the payment to prepaid rent. It charged expense instead, so the adjustment runs the other way.
+
+Ask how the cash was first recorded. Grizzly debited \$36,000 to rent expense, but by December 31 only nine months, \$27,000, have been used. The adjustment moves the unused \$9,000 to prepaid rent, leaving rent expense at \$27,000 and prepaid rent at \$9,000, the same balances Grizzly would have reached had it debited prepaid rent first. The renewal terms do not affect Year 1.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On July 1, Year 1, Bear Co. paid \$20,000 for a machine, placed it in service that day, and debited the payment to repairs expense. Bear depreciates machinery by the straight-line method over five years with a \$4,000 salvage value, starting in the month an asset is placed in service. Bear found the error on December 31, Year 1, while preparing its adjusting entries, before the books were closed. Ignore income taxes. By what amount will the correcting entry and the related depreciation adjustment together increase Bear's Year 1 pretax income?
+
+- \$16,800
+  > This takes a full year of depreciation, \$3,200. The machine was placed in service on July 1, so Year 1 bears six months.
+- \$18,000
+  > This ignores the \$4,000 salvage value. Straight-line depreciation spreads cost less salvage value, \$16,000, over the five years.
+- [o] \$18,400
+  > Moving the machine out of repairs expense adds \$20,000 to pretax income, and six months of depreciation, \$16,000 ÷ 5 × 6/12 = \$1,600, takes back \$1,600.
+- \$20,000
+  > This makes the correcting entry but not the adjustment. Once the machine is recorded as an asset, the part of its cost used up in Year 1 must be depreciated.
+
+Two entries are needed. The correcting entry fixes the error by moving the \$20,000 from repairs expense to machinery. The adjusting entry then records depreciation for July through December: (\$20,000 - \$4,000) ÷ 5 × 6/12 = \$1,600. Pretax income rises by \$20,000 - \$1,600 = \$18,400.
+
+```journal
+Dec 31, Year 1
+Dr. Machinery[a] 20,000
+    Cr. Repairs expense[x] 20,000
+```
+
+```journal
+Dec 31, Year 1
+Dr. Depreciation expense[x] 1,600
+    Cr. Accumulated depreciation[ca] 1,600
+```
 
 </MultipleChoice>
