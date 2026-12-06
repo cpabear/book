@@ -85,6 +85,31 @@ Alex is relieved of the \$150,000 mortgage but takes on a \$75,000 share of it a
 
 </MultipleChoice>
 
+#### The Partner's Holding Period {/* #the-partners-holding-period */}
+
+A partner who later sells the interest needs its holding period, and that depends on what the partner contributed (§1223(1)). The part of the interest received for capital assets or §1231 property includes the time the partner held that property, because the interest takes its basis from the property. The part received for cash, or for inventory and other ordinary income property, starts a new holding period the day after the contribution.
+
+When a partner contributes both kinds at once, the interest has a **divided holding period**. Each part takes the holding period of what was given for it, and the parts are measured by value: the FMV of the part received for each item over the FMV of the whole interest right after the contribution. If the partner sells the whole interest, any capital gain or loss is split between long-term and short-term in the same proportions. The part of the gain that §751 makes ordinary is figured first and does not depend on the holding period.
+
+> **Example:** On February 1, 2026, Jordan contributes \$30,000 of cash and land he has held as an investment for four years (FMV \$90,000) to Kodiak Partners for an interest worth \$120,000. Three-quarters of his interest (\$90,000 / \$120,000) includes the land's four-year holding period, and one-quarter is new. If Jordan sold the whole interest in August 2026 for a \$20,000 capital gain, \$15,000 would be long-term and \$5,000 short-term.
+
+<MultipleChoice>
+
+On April 1, 2026, Blake contributes \$20,000 of cash and a lot he has held as an investment since 2019 (adjusted basis \$30,000, FMV \$60,000) to Kodiak Partners for an interest worth \$80,000. Kodiak has no liabilities and no unrealized receivables or inventory. Blake's outside basis does not change before November 1, 2026, when he sells his whole interest to an unrelated buyer for \$90,000. What amount of Blake's gain is long-term capital gain?
+
+- \$0
+  > This treats the whole interest as held for only seven months. The part received for the lot includes Blake's holding period in the lot, which began in 2019.
+- \$24,000
+  > This splits the gain by the bases contributed, \$30,000 of \$50,000. The holding period is divided by value: the lot was \$60,000 of the \$80,000 interest.
+- [o] \$30,000
+  > Three-quarters of the interest (\$60,000 / \$80,000) includes the lot's holding period, so three-quarters of the \$40,000 gain is long-term.
+- \$40,000
+  > This lets the lot's holding period cover the whole interest. The quarter received for cash has a holding period that began on April 2, 2026.
+
+Blake's outside basis is the \$20,000 of cash plus his \$30,000 basis in the lot, \$50,000, so his gain is \$90,000 - \$50,000 = \$40,000, all capital because Kodiak has no hot assets. He received \$60,000 / \$80,000 = 3/4 of the interest for the lot, a capital asset held since 2019, and that part includes the lot's holding period. The other 1/4, received for cash, was held for only seven months. The gain is split the same way: \$30,000 long-term and \$10,000 short-term.
+
+</MultipleChoice>
+
 ### Partnership Liabilities and Partner Loans {/* #partnership-liabilities-and-partner-loans */}
 
 A partner's outside basis includes a share of the partnership's debts. This is the main reason partners can often deduct more loss than S corporation shareholders. How a debt is shared depends on who bears the risk of repaying it:
@@ -240,6 +265,29 @@ A partnership may elect out of the centralized audit regime, one year at a time 
 
 </MultipleChoice>
 
+#### Organization and Syndication Costs {/* #organization-and-syndication-costs */}
+
+A new partnership spends money to come into existence and, often, to raise its capital, and §709 treats the two kinds of cost differently. **Organization costs** are the costs of creating the partnership: legal fees for drafting the partnership agreement, accounting fees for setting up its books, and state filing fees. The partnership may deduct up to \$5,000 of them in the year it begins business, reduced dollar for dollar by the amount by which the total exceeds \$50,000, and amortize the rest evenly over 180 months, starting with the month it begins business. It is treated as making this election unless it chooses on a timely return to capitalize the costs instead. **Syndication costs** are the costs of selling interests in the partnership, such as brokers' commissions, registration fees, and the cost of printing an offering memorandum. They are neither deducted nor amortized.
+
+> **Example:** Kodiak Partners begins business on July 1, 2026, after paying \$53,000 of organization costs and \$20,000 of commissions to a broker who sold interests in it. Its immediate deduction is \$5,000 - (\$53,000 - \$50,000) = \$2,000. The other \$51,000 is amortized over 180 months, \$51,000 × 6 / 180 = \$1,700 for July through December. Kodiak deducts \$3,700 for 2026 and never deducts the \$20,000 of commissions.
+
+<MultipleChoice>
+
+Grizzly Partners LP, a calendar-year partnership, begins business on October 1, 2026. Before then, it paid \$30,000 of legal fees for drafting its partnership agreement, \$7,000 of accounting fees for setting up its books, \$4,000 of state filing fees, and \$25,000 of commissions to a broker who sold its limited partnership interests. Grizzly does not elect to capitalize its organization costs. What is Grizzly's total deduction for these costs for 2026?
+
+- \$1,100
+  > This treats the commissions as organization costs, which pushes the total to \$66,000 and eliminates the \$5,000 deduction. Commissions for selling interests are syndication costs, never deducted or amortized.
+- \$5,000
+  > This takes the immediate deduction but leaves out the amortization of the other \$36,000, which starts in October, the month Grizzly begins business.
+- [o] \$5,600
+  > The \$41,000 of organization costs is under \$50,000, so Grizzly deducts \$5,000 now and amortizes \$36,000 over 180 months, \$600 for October through December.
+- \$7,400
+  > This amortizes the \$36,000 for a full year. Amortization starts with the month Grizzly begins business, so 2026 has only 3 months of it.
+
+Grizzly's organization costs are the legal, accounting, and filing fees, \$41,000. The broker's commissions are syndication costs, which are never deducted or amortized. Because the organization costs do not exceed \$50,000, the full \$5,000 is deductible in 2026, and the remaining \$36,000 is amortized over 180 months starting in October: \$36,000 × 3 / 180 = \$600. The 2026 deduction is \$5,600.
+
+</MultipleChoice>
+
 ---
 
 ## Transactions Between a Partner and the Partnership {/* #transactions-between-a-partner-and-the-partnership */}
@@ -292,6 +340,29 @@ On July 1, 2026, Pat receives a fully vested 20% interest in the capital and pro
   > Pat received a share of existing capital for services, so she has ordinary income equal to its FMV, 20% × \$500,000.
 
 A capital interest gives Pat a share of the capital Kodiak already has: if Kodiak liquidated right after she joined, she would receive 20% of its \$500,000 of assets. Received for services, it is compensation, so Pat reports ordinary income of 20% × \$500,000 = \$100,000, and her outside basis starts at that amount. A profits interest, a share only of future profits and appreciation, is generally not taxed when it is received. Kodiak's expected income is allocated to the partners as it is earned and does not change the value Pat received on July 1.
+
+</MultipleChoice>
+
+#### Minimum Guaranteed Amounts {/* #minimum-guaranteed-amounts */}
+
+Some agreements promise a partner a share of income but not less than a fixed amount. Only the part of the minimum that the partner's share fails to cover is a guaranteed payment. If the partner's share of income, figured before any guaranteed payment, meets the minimum, the whole amount is a distributive share and there is no guaranteed payment. If it falls short, the shortfall is a guaranteed payment. The partnership deducts it, so the other partners bear it, and the partner still reports the share itself as a distributive share.
+
+> **Example:** Dana's agreement gives her 30% of Kodiak Partners' income, figured before any guaranteed payment, but not less than \$40,000. If Kodiak earns \$200,000, her share is \$60,000, all of it distributive share, and there is no guaranteed payment. If Kodiak earns \$100,000, her share is \$30,000, and the other \$10,000 she is promised is a guaranteed payment. Kodiak deducts the \$10,000, leaving \$90,000 of ordinary income: \$30,000 to Dana and \$60,000 to the other partners. Dana reports \$40,000 in all, and the other partners bear the whole cost of her minimum.
+
+<MultipleChoice>
+
+Jamie, the general partner of Grizzly Partners LP, is entitled under the partnership agreement to 25% of Grizzly's income, figured before any guaranteed payment, but not less than \$50,000. Sarah, the limited partner, is entitled to the rest. For 2026, Grizzly's ordinary income before any payment to Jamie is \$160,000, and it pays Jamie \$50,000 of cash during the year. What is Sarah's distributive share of Grizzly's 2026 ordinary income?
+
+- \$82,500
+  > This treats Jamie's whole \$50,000 minimum as a guaranteed payment and gives Sarah 75% of the \$110,000 left. Only the \$10,000 by which Jamie's 25% share falls short of the minimum is a guaranteed payment.
+- [o] \$110,000
+  > Jamie's 25% share is \$40,000, so \$10,000 is a guaranteed payment. Of the \$150,000 left after it, Jamie's share is \$40,000 and Sarah's is the rest.
+- \$112,500
+  > This gives Sarah 75% of the \$150,000 left after the guaranteed payment. Jamie's 25% is figured before the payment, so Sarah bears the whole \$10,000 deduction.
+- \$120,000
+  > This ignores the guaranteed payment and gives Sarah 75% of \$160,000. Jamie's share falls short of his minimum, and Grizzly deducts the shortfall.
+
+Jamie's 25% share of the \$160,000 is \$40,000, which falls \$10,000 short of his \$50,000 minimum, so \$10,000 is a guaranteed payment. Grizzly deducts it, leaving \$150,000 of ordinary income, of which Jamie's distributive share is \$40,000 and Sarah's the remaining \$110,000. The \$50,000 of cash paid to Jamie does not change the allocation.
 
 </MultipleChoice>
 
@@ -371,6 +442,34 @@ With no cash in the distribution, Sarah recognizes no gain. Her basis in the lan
 
 </MultipleChoice>
 
+#### The Partnership's Basis After a Distribution (§734(b)) {/* #the-partnerships-basis-after-a-distribution-734b */}
+
+A distribution can open a gap between inside and outside basis. When a partner recognizes gain because cash exceeds outside basis, or takes property at less than the partnership's basis in it, the partnership's remaining assets keep their old bases, and the same amount could be taxed again later. With a §754 election in effect, §734(b) closes the gap by **increasing** the basis of the partnership's remaining property by:
+
+1. the gain the distributee partner recognizes, and
+2. the excess of the partnership's basis in the distributed property over the partner's basis in it.
+
+The opposite amounts, which arise only in a liquidating distribution, **decrease** the basis of the remaining property: a loss the partner recognizes and the excess of the partner's basis in distributed property over the partnership's. The adjustment belongs to the partnership, so unlike a §743(b) adjustment it benefits every remaining partner. Under §755, an adjustment for recognized gain or loss goes to capital gain property, and one for a basis difference goes to remaining property of the same kind as the property distributed. Without an election, no adjustment is made unless the decreases would exceed \$250,000, a substantial basis reduction.
+
+> **Example:** In the example above, Sarah took Grizzly's equipment at a \$30,000 basis, although Grizzly's basis in it was \$40,000. With a §754 election in effect, Grizzly increases the basis of its remaining property by \$10,000.
+
+<MultipleChoice>
+
+Sam's outside basis in Kodiak Partners is \$30,000, and his share of its profits is 30%. Kodiak has a §754 election in effect and no liabilities. In a distribution that does not end Sam's interest, Kodiak distributes to him \$35,000 of cash and land with an inside basis of \$20,000 and an FMV of \$25,000. By what amount does Kodiak increase the basis of its remaining property under §734(b)?
+
+- \$0
+  > This makes no adjustment, the result when a partnership has no §754 election and no substantial basis reduction. Kodiak's election is in effect.
+- \$5,000
+  > This counts only Sam's recognized gain. The \$20,000 of the land's basis that Sam could not take also increases the basis of Kodiak's remaining property.
+- \$20,000
+  > This counts only the land's lost basis. The \$5,000 of gain Sam recognizes on the excess cash is added too.
+- [o] \$25,000
+  > Kodiak adds Sam's \$5,000 gain and the \$20,000 by which its basis in the land exceeds the \$0 basis Sam takes in it.
+
+The \$35,000 of cash exceeds Sam's \$30,000 outside basis, so he recognizes \$5,000 of gain, his outside basis falls to zero, and he takes the land at a \$0 basis. Under §734(b), Kodiak increases the basis of its remaining property by Sam's \$5,000 gain plus the \$20,000 by which its basis in the land exceeded Sam's: \$25,000. The land's FMV does not enter the computation.
+
+</MultipleChoice>
+
 ### Liquidating Distributions {/* #liquidating-distributions */}
 
 A liquidating distribution ends the partner's entire interest, so the partner's whole outside basis must go somewhere.
@@ -414,6 +513,76 @@ Alex has been a partner in Kodiak Partners for six years, and his outside basis 
   > This skips the cash. The \$20,000 of cash reduces outside basis first, before any basis is assigned to the inventory.
 
 The cash reduces Alex's \$80,000 outside basis to \$60,000. The inventory takes Kodiak's \$35,000 basis and can take no more. Because Alex received nothing but cash and inventory, the \$25,000 of basis left over has no other property to go to and is recognized as a loss: \$80,000 - \$20,000 - \$35,000 = \$25,000. The loss is treated as a loss on the sale of his partnership interest, so it is a capital loss. Had Kodiak also distributed land, the \$25,000 would have become part of the land's basis, and Alex would have recognized no loss.
+
+</MultipleChoice>
+
+#### Allocating Basis Among Several Properties {/* #allocating-basis-among-several-properties */}
+
+When a partner receives several properties other than cash, unrealized receivables, and inventory, the basis left for them may differ from the partnership's total basis in them. Section 732(c) spreads the difference. Each property first takes the partnership's basis in it, and then:
+
+| Basis available is | First | Then |
+|---|---|---|
+| **Less** than the partnership's total basis (a decrease) | Reduce properties with unrealized depreciation (basis above FMV), in proportion to it, but not below FMV | Spread any rest of the decrease in proportion to the bases as just reduced |
+| **More** than the partnership's total basis (an increase, only in a liquidation) | Increase properties with unrealized appreciation (FMV above basis), in proportion to it, but not above FMV | Spread any rest of the increase in proportion to the properties' FMVs |
+
+A decrease can happen in either kind of distribution, whenever the outside basis left after cash and inventory is too small. An increase happens only in a liquidating distribution, where the partner's whole basis must be used.
+
+> **Example:** In liquidation of his interest, Alex receives two parcels of land: Parcel A (Kodiak's basis \$50,000, FMV \$40,000) and Parcel B (basis \$40,000, FMV \$70,000). His outside basis is \$70,000, \$20,000 less than Kodiak's \$90,000 total. The first \$10,000 of the decrease goes to Parcel A, the only parcel with unrealized depreciation, bringing it to \$40,000. The other \$10,000 is split by the reduced bases, \$40,000 each, so each parcel ends at **\$35,000**.
+
+<MultipleChoice>
+
+Sarah's outside basis in Grizzly Partners LP is \$60,000, and Grizzly has no liabilities. In a distribution that does not end her interest, Grizzly distributes to her two parcels of land held for investment and no cash: Parcel 1, with an inside basis of \$60,000 and an FMV of \$40,000, and Parcel 2, with an inside basis of \$40,000 and an FMV of \$60,000. What is Sarah's basis in Parcel 2?
+
+- \$24,000
+  > This splits Sarah's \$60,000 basis in proportion to Grizzly's bases, 40% to Parcel 2. The decrease goes first to Parcel 1's unrealized depreciation.
+- [o] \$30,000
+  > The first \$20,000 of the \$40,000 decrease brings Parcel 1 down to its FMV, and the other \$20,000 is split equally between the two \$40,000 bases.
+- \$36,000
+  > This splits Sarah's \$60,000 basis in proportion to the parcels' FMVs. FMV is used only to spread an increase, in a liquidation, after unrealized appreciation.
+- \$40,000
+  > This carries over Grizzly's basis. The two parcels together cannot take more than Sarah's \$60,000 outside basis, so their bases must be reduced.
+
+The parcels take Grizzly's bases first, \$100,000 in all, but Sarah has only \$60,000 of outside basis, so they must be reduced by \$40,000. The first \$20,000 goes to Parcel 1, the only parcel with unrealized depreciation (\$60,000 - \$40,000), leaving it at \$40,000. The remaining \$20,000 is spread by the parcels' bases as reduced, \$40,000 each, so each parcel ends at \$30,000, and Sarah's outside basis falls to zero.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Alex's outside basis in Kodiak Partners is \$75,000, and Kodiak has no liabilities. In complete liquidation of his interest, Kodiak distributes to him \$15,000 of cash and two parcels of land held for investment: Parcel X, with an inside basis of \$10,000 and an FMV of \$30,000, and Parcel Y, with an inside basis of \$30,000 and an FMV of \$50,000. What is Alex's basis in Parcel Y?
+
+- \$30,000
+  > This gives Parcel Y Kodiak's basis and leaves \$20,000 of Alex's basis unassigned. In a liquidation that includes property other than cash, receivables, and inventory, the parcels take all of his remaining basis.
+- \$37,500
+  > This splits the \$60,000 left after the cash in proportion to the parcels' FMVs. The increase goes first to unrealized appreciation, and FMV is used only for any rest.
+- [o] \$40,000
+  > Each parcel has \$20,000 of unrealized appreciation, so the \$20,000 increase is split equally, \$10,000 to each, bringing Parcel Y to \$40,000.
+- \$45,000
+  > This splits the \$60,000 left after the cash in proportion to Kodiak's bases, 3 to 1. An increase goes to unrealized appreciation, not by basis.
+
+The cash reduces Alex's outside basis to \$60,000, which must all go to the two parcels in a liquidation. They start with Kodiak's bases, \$40,000 in all, so they need a \$20,000 increase. The increase goes first to the parcels with unrealized appreciation, in proportion to it: Parcel X and Parcel Y each have \$20,000, so each gets \$10,000. Parcel X ends at \$20,000 and Parcel Y at \$40,000, and Alex recognizes no gain or loss.
+
+</MultipleChoice>
+
+#### Character of Distributed Property (§735) {/* #character-of-distributed-property-735 */}
+
+A distribution does not turn ordinary income into capital gain. Under §735, a partner who sells distributed **unrealized receivables** always has ordinary income or loss, and a partner who sells distributed **inventory** within **5 years** of the distribution has ordinary income or loss, even if the partner holds it as an investment. After 5 years, the inventory's character depends on how the partner holds it. For other distributed property, the partner's holding period includes the partnership's, so property the partnership held long-term is long-term in the partner's hands from the day it is received.
+
+> **Example:** In a liquidating distribution, Alex receives inventory with a basis of \$40,000. Two years later he sells it to another investor for \$55,000. The \$15,000 gain is ordinary income because the sale came within 5 years of the distribution, although Alex is not a dealer.
+
+<MultipleChoice>
+
+In 2026, Kodiak Partners makes a distribution to Jordan that does not end his interest. It distributes inventory (Kodiak's basis \$12,000, FMV \$20,000) and land that Kodiak had held as an investment for six years (Kodiak's basis \$40,000, FMV \$70,000). Jordan's outside basis before the distribution is \$100,000, and Kodiak has no liabilities. In 2028, Jordan, who is not a dealer and holds both as investments, sells the inventory for \$22,000 and the land for \$75,000. What amount of ordinary income does Jordan report on the two sales?
+
+- \$0
+  > This uses Jordan's investment purpose for both. Inventory sold within 5 years of the distribution produces ordinary income however the partner holds it.
+- \$2,000
+  > This gives the inventory its \$20,000 FMV as its basis. In a nonliquidating distribution, Jordan takes Kodiak's \$12,000 basis.
+- \$8,000
+  > This treats only the gain built in at the distribution as ordinary. All of the gain on inventory sold within 5 years is ordinary, including the later \$2,000.
+- [o] \$10,000
+  > Jordan's whole \$10,000 gain on the inventory is ordinary because he sold it within 5 years. The land gain is long-term capital gain.
+
+Jordan's outside basis is large enough, so he takes Kodiak's bases: \$12,000 for the inventory and \$40,000 for the land. Because he sells the inventory within 5 years of the distribution, his \$22,000 - \$12,000 = \$10,000 gain is ordinary income, even though he holds it as an investment. His \$35,000 gain on the land is long-term capital gain, because his holding period includes Kodiak's six years.
 
 </MultipleChoice>
 
@@ -464,6 +633,29 @@ On June 30, 2026, Sam sells his 25% interest in Kodiak Partners to Pat for \$80,
   > This uses Sam's January 1 basis. The income allocated to him for the part of the year before the sale increases his basis first.
 
 With no agreement to prorate, the interim closing method applies. Sam is allocated 25% × \$60,000 = \$15,000 of ordinary income for January through June, and that income raises his outside basis from \$50,000 to \$65,000. His capital gain on the sale is \$80,000 - \$65,000 = \$15,000; with no hot assets, none of it is ordinary under §751. Pat is allocated 25% × \$40,000 = \$10,000 for the rest of the year.
+
+</MultipleChoice>
+
+#### A New Partner's Share of the Year {/* #a-new-partners-share-of-the-year */}
+
+The same allocation rules apply when the partnership admits a new partner during the year, whether the newcomer buys in by contributing cash or property or receives an interest for services. Under §706(d), each partner's share of the year's items must take into account the partner's varying interest during the year, using an interim closing of the books or, if the partners agree, proration by day. A new partner therefore shares only in income and loss after joining. An agreement that gives a newcomer a full year's share of a loss incurred mostly before the partner joined is a **retroactive allocation**, and it is not respected for tax purposes, even though the partners agree to it.
+
+> **Example:** Pat joins Kodiak Partners on October 1, 2026, by contributing cash for a 20% interest. Kodiak uses an interim closing and loses \$200,000 for 2026, \$150,000 of it through September 30. Pat's share of the loss is 20% × \$50,000 = **\$10,000**, not 20% × \$200,000 = \$40,000, whatever the partnership agreement says.
+
+<MultipleChoice>
+
+Grizzly Partners LP uses a calendar year and allocates its items among partners whose interests change by an interim closing of its books. On July 1, 2026, Blake joins Grizzly by contributing \$100,000 of cash for a 25% interest. Grizzly's 2026 ordinary loss is \$240,000: \$180,000 from January 1 through June 30 and \$60,000 from July 1 through December 31. The amended partnership agreement allocates Blake 25% of the loss for the whole year. What is Blake's share of Grizzly's 2026 ordinary loss?
+
+- [o] \$15,000
+  > With an interim closing, Blake shares only in the \$60,000 lost after he joined, and his 25% share of it is \$15,000.
+- \$30,000
+  > This splits the year's loss evenly between the two halves of the year, as a proration roughly would. Grizzly uses an interim closing, so Blake shares only the actual loss after July 1.
+- \$45,000
+  > This gives Blake 25% of the loss from before he joined. A new partner shares only in the results after joining.
+- \$60,000
+  > This follows the agreement's allocation of 25% of the whole year's loss. Under §706(d), a new partner cannot be allocated a loss incurred before joining.
+
+Under §706(d), Blake's share must reflect his varying interest during the year. With an interim closing, Grizzly's results are split at July 1: Blake had no interest in the \$180,000 lost before he joined, and his 25% share of the \$60,000 lost afterward is \$15,000. The agreement's allocation of 25% of the full year's loss would be a retroactive allocation, which is not respected for tax purposes.
 
 </MultipleChoice>
 
@@ -529,6 +721,31 @@ Pat's outside basis is the \$80,000 he paid, and his share of Grizzly's inside b
 
 </MultipleChoice>
 
+### When a Partnership Terminates {/* #when-a-partnership-terminates */}
+
+A sale of an interest closes the partnership's year only for the partner whose whole interest ends. The same is true when a partner dies: the year closes for that partner on the date of death, the partner's share of income through that date goes on the partner's final return, and the share after it goes to the estate or other successor. For everyone else, the partnership's year runs on.
+
+The partnership itself terminates only when **no part of its business continues** to be carried on by any of its partners in a partnership (§708(b)(1)). That happens when it winds up its business, or when a single owner is left, because one person cannot be a partnership. Before 2018, a sale of 50% or more of the interests within 12 months also caused a "technical termination," which closed the year and restarted elections and depreciation. The Tax Cuts and Jobs Act repealed that rule for partnership tax years beginning after 2017, so a partnership that changes hands keeps its tax year, its §754 and other elections, and its depreciation schedules.
+
+> **Example:** On May 1, 2026, Sam and Dana sell their 30% and 40% interests in Kodiak Partners to Pat. Kodiak's year closes for Sam and Dana on that date, and their shares of income through then increase their outside bases before their gains are figured. Kodiak itself continues: its calendar year, its elections, and its depreciation go on unchanged, and Pat holds a 70% interest. If Pat later bought out every other partner, Kodiak would terminate, because only one owner would remain.
+
+<MultipleChoice>
+
+Kodiak Partners, a calendar-year partnership with four partners, has a §754 election in effect. On March 1, 2026, Alex sells his 35% interest and Blake sells his 25% interest to Pat, who was not a partner. The other two partners keep their interests, and Kodiak's business continues. Which of the following is true?
+
+- Kodiak terminates, and a new partnership starts a new tax year
+  > This is the technical termination rule, under which a sale of 50% or more of the interests within 12 months ended a partnership. It was repealed for partnership tax years beginning after 2017.
+- Kodiak continues, but its tax year closes for all partners on March 1
+  > The year closes only for the partners whose whole interests ended, Alex and Blake. The other partners' year runs to December 31.
+- Kodiak continues, but Pat needs a new §754 election to adjust basis
+  > An election stays in effect until the IRS consents to revoke it, and Kodiak has not terminated, so the existing election gives Pat his §743(b) adjustment.
+- [o] Kodiak continues, and its §754 election stays in effect
+  > Kodiak terminates only if no part of its business continues in a partnership. Its tax year and elections carry on, and Pat gets a §743(b) adjustment under the existing election.
+
+Selling 60% of the interests within 12 months once caused a technical termination, but that rule no longer applies. Kodiak terminates only if no part of its business continues to be carried on by any of its partners in a partnership, and here the business continues with three partners. Its tax year closes only for Alex and Blake, whose whole interests ended. Kodiak's §754 election stays in effect, so Pat's purchase gives him a §743(b) adjustment.
+
+</MultipleChoice>
+
 ---
 
 ## Summary {/* #summary */}
@@ -548,3 +765,168 @@ Pat's outside basis is the \$80,000 he paid, and his share of Grizzly's inside b
 | Disguised sales | Contribution and distribution within 2 years presumed to be a sale |
 | Sale of an interest | Interim closing (default) or proration; §751 ordinary income for hot assets; liabilities are part of amount realized |
 | §743(b) adjustment | Buyer's outside basis minus share of inside basis, allocated by built-in gain (§755) |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Sarah is a limited partner with a 40% share of the profits and losses of Grizzly Partners LP; Jamie, the general partner, has the other 60%. Sarah's outside basis on January 1, 2026, is \$50,000. During 2026, Grizzly borrows \$60,000 from a bank on a recourse loan, for which Jamie alone bears the economic risk of loss, and repays a \$50,000 nonrecourse note in full. It distributes \$5,000 of cash to Sarah, and her share of its 2026 ordinary loss is \$60,000. What amount of the loss can Sarah deduct for 2026, before the at-risk and passive activity limits?
+
+- [o] \$25,000
+  > Sarah's basis falls by her \$20,000 share of the repaid note and the \$5,000 of cash, to \$25,000, and the recourse loan adds nothing for her.
+- \$30,000
+  > This leaves out the \$5,000 cash distribution, which reduces basis before the loss is deducted.
+- \$45,000
+  > This leaves out the repayment of the nonrecourse note. Sarah's 40% share of it, \$20,000, is a decrease in her share of liabilities, treated as a cash distribution.
+- \$49,000
+  > This gives Sarah 40% of the recourse loan. A recourse liability goes to the partner who bears the economic risk of loss, here Jamie alone.
+
+The new recourse loan is allocated entirely to Jamie, so it does not change Sarah's basis. The repaid nonrecourse note had been shared by profit ratios, so repaying it reduces Sarah's share of liabilities by 40% × \$50,000 = \$20,000, a deemed cash distribution. Distributions come before losses: \$50,000 - \$5,000 - \$20,000 = \$25,000. Sarah deducts \$25,000 of the loss, and the other \$35,000 is suspended until she has basis again.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Partners' partners and their tax years are shown below. Each partner's share of profits equals its share of capital.
+
+| Partner | Share of profits and capital | Tax year ends |
+|---|---:|---|
+| Polar Inc. | 40% | June 30 |
+| Panda Industries | 25% | September 30 |
+| 35 individuals, 1% each | 35% | December 31 |
+
+Kodiak has no business purpose for a different year and makes no §444 election. Which tax year must Kodiak use?
+
+- [o] A year ending June 30
+  > Neither of the first two tests applies, and June 30 produces the least aggregate deferral, 2.85, against 4.65 for each of the other two years.
+- A year ending September 30
+  > This is Panda's year. Under least aggregate deferral it produces 4.65 of deferral (Polar 40% × 9 months plus the individuals 35% × 3 months), more than June 30.
+- A year ending December 31
+  > Most partners by number use the calendar year, but the tests look at interests. December 31 produces 4.65 of deferral (Polar 40% × 6 months plus Panda 25% × 9 months).
+- Any year it chooses, because no test applies
+  > When the first two tests fail, least aggregate deferral always produces a required year. A different year needs a business purpose or a §444 election.
+
+The tests apply in order. Majority interest: no group of partners with the same tax year owns more than 50% (June 30, 40%; September 30, 25%; December 31, 35%). Principal partners: the 5% partners, Polar and Panda, use different years, so this test fails too. Least aggregate deferral: for each partner's year end, weight each partner's months of deferral by its share and add them up. June 30: Panda 25% × 3 + individuals 35% × 6 = 2.85. September 30: Polar 40% × 9 + individuals 35% × 3 = 4.65. December 31: Polar 40% × 6 + Panda 25% × 9 = 4.65. June 30 produces the least, so Kodiak must use it.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Dana, a calendar-year individual, is a partner in Kodiak Partners, which uses a tax year ending September 30. The partnership agreement gives her a guaranteed payment of \$4,000 a month for Kodiak's tax year ending September 30, 2026, and \$6,000 a month starting October 1, 2026. Kodiak pays each month's amount in that month. What total amount of guaranteed payments must Dana include in her 2026 income?
+
+- \$36,000
+  > This counts only the nine months of Kodiak's year that fall in 2026. The payments for Kodiak's whole year are included in the partner's year in which Kodiak's year ends.
+- [o] \$48,000
+  > Dana includes the payments for Kodiak's whole tax year ending September 30, 2026, 12 × \$4,000, because that year ends within her 2026.
+- \$54,000
+  > This counts the payments Dana received in calendar 2026. A guaranteed payment is included in the partner's year in which the partnership's year ends, not when it is paid.
+- \$66,000
+  > This adds the \$18,000 paid for October through December 2026. Those payments belong to Kodiak's year ending September 30, 2027, so Dana includes them in 2027.
+
+A guaranteed payment is included in the partner's income for the partner's tax year in which the partnership's tax year ends. Kodiak's year ending September 30, 2026, ends within Dana's 2026, so she includes all 12 payments for that year, including those paid in October through December 2025: 12 × \$4,000 = \$48,000. The \$18,000 paid for October through December 2026 belongs to Kodiak's next year and goes in her 2027 income.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Dana is a 40% partner in Kodiak Partners. Her outside basis at the start of 2026 is \$50,000. For 2026, Kodiak pays her a \$30,000 guaranteed payment in cash, and its ordinary income after deducting that payment is \$20,000. Kodiak also distributes \$10,000 of cash to Dana, and its liabilities do not change. What is Dana's outside basis at the end of 2026?
+
+- [o] \$48,000
+  > \$50,000 plus her 40% share of the \$20,000 of income, less the \$10,000 distribution. The guaranteed payment does not change her basis.
+- \$58,000
+  > This leaves out the \$10,000 distribution, which reduces outside basis.
+- \$60,000
+  > This figures Dana's share on Kodiak's income before the guaranteed payment, 40% × \$50,000. Kodiak deducts the payment, so her distributive share is 40% of the \$20,000 left.
+- \$78,000
+  > This adds the guaranteed payment to her basis. It is income to Dana as if paid by an outsider, and she receives it in cash, so it neither increases nor decreases her basis.
+
+A guaranteed payment is treated like a payment to someone who is not a partner: Dana reports the \$30,000 as ordinary income, Kodiak deducts it, and neither the income nor the cash changes her outside basis. Her basis rises by her distributive share, 40% × \$20,000 = \$8,000, and falls by the \$10,000 distribution: \$50,000 + \$8,000 - \$10,000 = \$48,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Sarah's outside basis in Grizzly Partners LP is \$60,000, and Grizzly has no liabilities. In a distribution that does not end her interest, Grizzly distributes to her \$15,000 of cash, inventory with an inside basis of \$30,000 and an FMV of \$35,000, and land held for investment with an inside basis of \$30,000 and an FMV of \$50,000. What are Sarah's bases in the inventory and the land, respectively?
+
+- \$15,000; \$30,000
+  > This assigns basis to the land before the inventory. Basis left after cash goes first to inventory, up to the partnership's basis, and only the rest to other property.
+- \$22,500; \$22,500
+  > This splits the \$45,000 left after the cash in proportion to Grizzly's bases. The inventory takes its full \$30,000 basis first.
+- [o] \$30,000; \$15,000
+  > After the cash, \$45,000 of basis remains. The inventory takes Grizzly's \$30,000 basis, and the land gets the remaining \$15,000.
+- \$30,000; \$30,000
+  > This carries over Grizzly's basis in both. In a nonliquidating distribution, the properties together cannot take more than the outside basis left after cash.
+
+The cash reduces Sarah's outside basis to \$45,000, and she recognizes no gain. That is less than Grizzly's \$60,000 total basis in the two properties, so the inventory takes Grizzly's \$30,000 basis first, and the land gets the remaining \$15,000. Her outside basis falls to zero. If she sells the inventory within 5 years, her gain will be ordinary income.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Alex's outside basis in Kodiak Partners is \$100,000, which includes his \$30,000 share of Kodiak's liabilities. In complete liquidation of his interest, Kodiak distributes to him \$20,000 of cash and land held for investment with an inside basis of \$40,000 and an FMV of \$75,000, and Alex is relieved of his share of the liabilities, which stay with Kodiak. Kodiak has no unrealized receivables or inventory. What is Alex's basis in the land?
+
+- [o] \$50,000
+  > The \$30,000 of liabilities he is relieved of and the \$20,000 of cash reduce his basis to \$50,000, all of which goes to the land.
+- \$70,000
+  > This leaves out the \$20,000 of cash. Cash reduces outside basis first, before any basis is assigned to the land.
+- \$75,000
+  > This is the land's FMV. In a liquidation, a partner takes the outside basis left after cash, not the FMV.
+- \$80,000
+  > This leaves out the relief from Alex's \$30,000 share of the liabilities, which is treated as a cash distribution.
+
+Being relieved of his \$30,000 share of Kodiak's liabilities is a deemed cash distribution, so Alex receives \$50,000 of cash in all against his \$100,000 basis and recognizes no gain. The remaining \$50,000 of basis is assigned to the land, more than Kodiak's \$40,000 basis in it, because in a liquidation the partner's whole basis must go somewhere. He recognizes no loss, because he received property other than cash, unrealized receivables, and inventory.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Sam's outside basis in Kodiak Partners on January 1, 2026, is \$70,000, which includes his \$20,000 share of Kodiak's liabilities. On April 30, 2026, he sells his 25% interest to Pat for \$110,000 of cash, and his share of the liabilities passes to Pat. Kodiak's 2026 ordinary income is \$365,000, of which \$150,000 is earned from January 1 through April 30, and the partners agree to allocate the year's income by the proration method. Sam received no distributions in 2026, and Kodiak has no unrealized receivables or inventory. What gain does Sam recognize on the sale?
+
+- \$10,000
+  > This leaves the \$20,000 of liabilities out of the amount realized. Relief from Sam's share of Kodiak's liabilities is part of what he receives.
+- \$22,500
+  > This allocates Sam 25% of the income actually earned through April 30, the interim closing method. The partners agreed to prorate the year's income by day.
+- [o] \$30,000
+  > Proration gives Sam 25% × \$120,000 for his 120 days, raising his basis to \$100,000, and he realizes \$110,000 of cash plus \$20,000 of liability relief.
+- \$60,000
+  > This uses Sam's January 1 basis. His share of the income for the part of the year before the sale increases his basis first.
+
+Under proration, Kodiak's \$365,000 is spread at \$1,000 a day, and Sam held his interest for the 120 days from January 1 through April 30, so his share is 25% × \$120,000 = \$30,000. That raises his outside basis to \$100,000. His amount realized is the \$110,000 of cash plus the \$20,000 of liabilities he is relieved of, \$130,000, so his gain is \$30,000, all capital because Kodiak has no hot assets.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Partners has no liabilities. Its assets are equipment, which cost \$250,000 and has an adjusted basis of \$100,000 and an FMV of \$180,000, and land held for investment with a basis of \$200,000 and an FMV of \$220,000. Sam owns a 20% interest with an outside basis of \$60,000 and sells it to Pat for \$80,000 of cash. What amounts of ordinary income and capital gain does Sam report, respectively?
+
+- \$0; \$20,000
+  > This treats the equipment as a §1231 asset with no hot-asset element. Depreciation recapture on partnership property is an unrealized receivable under §751, so Sam's share of it is ordinary.
+- [o] \$16,000; \$4,000
+  > Sam's 20% share of the equipment's \$80,000 of recapture is ordinary income, and the rest of his \$20,000 gain is capital gain.
+- \$16,000; \$20,000
+  > This adds the ordinary income on top of the \$20,000 gain. The §751 amount is part of Sam's total gain, so the capital gain is what remains, \$4,000.
+- \$30,000; (\$10,000)
+  > This uses all \$150,000 of depreciation taken as the recapture. Recapture is limited to the gain the equipment would produce on a sale at FMV, \$80,000.
+
+Sam's gain is \$80,000 - \$60,000 = \$20,000. Under §751, unrealized receivables include depreciation recapture. If Kodiak sold the equipment for its \$180,000 FMV, its \$80,000 gain would all be §1245 recapture, because it is less than the \$150,000 of depreciation taken. Sam's 20% share, \$16,000, is ordinary income, and the remaining \$4,000 is capital gain. The land is not a hot asset.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Partners has a §754 election in effect. Its assets have a total inside basis of \$400,000 and a total FMV of \$480,000, and it has \$120,000 of liabilities, which the partners share by their profit ratios. Pat buys a 25% interest from an existing partner for \$90,000 of cash and takes over the seller's \$30,000 share of the liabilities. What is Pat's §743(b) basis adjustment?
+
+- (\$10,000)
+  > This leaves Pat's \$30,000 share of the liabilities out of his outside basis. His outside basis is \$120,000, the cash plus the liabilities he takes on.
+- [o] \$20,000
+  > Pat's outside basis of \$90,000 + \$30,000 = \$120,000, less his 25% share of the \$400,000 inside basis.
+- \$50,000
+  > This compares Pat's outside basis, which includes his share of the liabilities, with a share of inside basis net of the liabilities, 25% × \$280,000. Both must include the liabilities.
+- \$80,000
+  > This is the partnership's whole built-in gain. Pat's adjustment reflects only his 25% share of it.
+
+Pat's outside basis is the \$90,000 he paid plus the \$30,000 share of Kodiak's liabilities he takes on, \$120,000. His share of Kodiak's inside basis is 25% × \$400,000 = \$100,000. The §743(b) adjustment is the difference, \$20,000, which equals his 25% share of the \$80,000 by which the assets' FMV exceeds their basis. Under §755 it is allocated among the assets, and it benefits Pat alone.
+
+</MultipleChoice>
