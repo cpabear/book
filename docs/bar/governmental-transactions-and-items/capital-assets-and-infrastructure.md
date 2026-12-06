@@ -1,3 +1,7 @@
+---
+uid: bar-capital-assets-and-infrastructure
+---
+
 # Capital Assets and Infrastructure Assets
 
 A city's largest resources are usually things it cannot easily sell: roads, bridges, water mains, fire stations, and the land under them. These are its **capital assets**, and **infrastructure** (long-lived assets that are stationary and can be preserved far longer than most assets, such as roads and sewer systems) is often the biggest share. How a government reports them depends on which statements you are looking at. The government-wide and proprietary fund statements capitalize and depreciate them, while the governmental funds treat their purchase as spending.
@@ -6,7 +10,7 @@ The BAR blueprint asks you to identify the capital assets reported in the govern
 
 ---
 
-## What Counts as a Capital Asset
+## What Counts as a Capital Asset {/* #what-counts-as-a-capital-asset */}
 
 Capital assets are tangible and intangible assets used in operations with initial useful lives extending beyond one reporting period. Each government sets a **capitalization threshold** (for example, \$5,000 per item) below which purchases are simply expensed.
 
@@ -25,7 +29,7 @@ Capital assets are tangible and intangible assets used in operations with initia
 
 ---
 
-## Where Capital Assets Are Reported
+## Where Capital Assets Are Reported {/* #where-capital-assets-are-reported */}
 
 | Reporting level | Capital assets reported? | Depreciation reported? |
 |---|---|---|
@@ -38,7 +42,7 @@ When a governmental fund (the General Fund or a capital projects fund) buys a ca
 
 ---
 
-## Initial Measurement
+## Initial Measurement {/* #initial-measurement */}
 
 Capital assets are recorded at **historical cost**, including the charges needed to place the asset into its intended location and condition, such as freight, site preparation, and professional fees. Donated capital assets, and assets received in a service concession arrangement, are recorded at **acquisition value**: the price that would be paid to acquire an asset with equivalent service potential on the acquisition date (an entry price, not fair value).
 
@@ -48,7 +52,7 @@ Under **GASB 89**, interest incurred during construction is **not** capitalized.
 
 :::
 
-### Example: Purchase of Equipment
+### Example: Purchase of Equipment {/* #example-purchase-of-equipment */}
 
 Bear City buys a fire truck for \$650,000 cash, paid from the General Fund. In the General Fund, the purchase is an expenditure:
 
@@ -64,7 +68,7 @@ Dr. Machinery and Equipment[a] 650,000
 Cr. Cash[a] 650,000
 ```
 
-### Example: Donated Land
+### Example: Donated Land {/* #example-donated-land */}
 
 A developer donates land for a city park. The land's acquisition value is \$1,200,000. In the government-wide statements, the donation is program revenue (capital grants and contributions) of the culture and recreation function:
 
@@ -75,9 +79,36 @@ Cr. Capital Grants and Contributions[r] 1,200,000
 
 No entry is made in the governmental funds, because no financial resources were received.
 
+<MultipleChoice>
+
+During Year 2, Grizzly County built a garage for its public works department and placed it in service on November 1, Year 2. The county paid the following:
+
+| Cost | Amount |
+|---|--:|
+| Payments to the construction contractor | \$3,600,000 |
+| Architect and engineering fees | 180,000 |
+| Building permits | 20,000 |
+| Interest on money borrowed to finance construction, incurred before November 1 | 150,000 |
+| Insurance on the garage for the 12 months beginning November 1, Year 2 | 12,000 |
+
+What amount should Grizzly report as the cost of the garage in its government-wide statements?
+
+- \$3,600,000
+  > This counts only the contractor's payments. Historical cost includes all the charges needed to place the asset in service, including architect and engineering fees and permits.
+- [o] \$3,800,000
+  > The contract (\$3,600,000), the architect and engineering fees (\$180,000), and the permits (\$20,000). Under GASB 89, interest incurred during construction is an expense, not part of the cost.
+- \$3,812,000
+  > This adds the insurance, which covers the period after the garage was placed in service. It is a prepaid item that becomes an expense, not part of the asset's cost.
+- \$3,950,000
+  > This capitalizes the construction-period interest, as FASB requires for businesses. GASB 89 requires governments to expense interest incurred during construction.
+
+A government records a capital asset at historical cost, which includes the charges needed to place it in its intended location and condition: \$3,600,000 + \$180,000 + \$20,000 = \$3,800,000. Under GASB 89, interest incurred before the end of construction is not capitalized; it is reported as an expense in the government-wide statements. Insurance for the period after the garage entered service is an operating cost.
+
+</MultipleChoice>
+
 ---
 
-## Depreciation
+## Depreciation {/* #depreciation */}
 
 Capital assets with finite useful lives are depreciated, and intangible assets (including lease assets) are amortized, in the government-wide and proprietary fund statements. Any systematic and rational method may be used; straight-line is the most common.
 
@@ -100,7 +131,7 @@ In the statement of activities, depreciation is charged to the **function** that
 
 ---
 
-## Construction in Progress
+## Construction in Progress {/* #construction-in-progress */}
 
 Costs of a project that is not finished accumulate in **construction in progress (CIP)**, which is not depreciated. When the project is placed in service, CIP is reclassified to the proper asset class and depreciation begins.
 
@@ -126,7 +157,7 @@ Cr. Construction in Progress[a] 6,000,000
 
 ---
 
-## Leases (GASB 87)
+## Leases (GASB 87) {/* #leases-gasb-87 */}
 
 A government that leases an asset as lessee recognizes a **lease liability** and an intangible right-to-use **lease asset** at the start of the lease. GASB uses the term "lease asset" rather than FASB's "right-of-use asset," and it has a single lessee model: there is no operating and finance lease split. Short-term leases (a maximum possible term of 12 months or less) are exempt.
 
@@ -152,9 +183,26 @@ If the lease is paid from a governmental fund, the fund records the lease at com
 
 **Public-private and public-public partnerships** (GASB 94), such as a contract that lets a private company run a city's parking garage and keep the fees, work differently. The government that hands over the right to operate the facility generally keeps reporting it as a capital asset. A government on the operator side reports an intangible right-to-use asset, which is amortized and, like lease assets, disclosed separately in the capital asset note.
 
+<MultipleChoice>
+
+On January 1, Year 2, Bear City began a four-year lease of road maintenance equipment that has a useful life of eight years. The lease has no purchase option. At commencement, Bear City paid the first annual installment of \$80,000, paid \$6,000 of initial direct costs needed to place the equipment into service, and received a \$10,000 lease incentive from the lessor. The present value of the remaining lease payments is \$300,000. What amount of amortization expense should Bear City report for the lease asset in its Year 2 government-wide statements?
+
+- \$47,000
+  > This amortizes the lease asset over the equipment's eight-year useful life. A lease asset is amortized over the shorter of the lease term or the useful life, here four years.
+- \$75,000
+  > This amortizes only the \$300,000 lease liability. The lease asset also includes the payment made at commencement and the initial direct costs, less the incentive received.
+- [o] \$94,000
+  > The lease asset is \$300,000 + \$80,000 + \$6,000 - \$10,000 = \$376,000, amortized over the four-year lease term.
+- \$99,000
+  > This adds the \$10,000 lease incentive to the lease asset. Incentives received from the lessor at or before commencement reduce the lease asset.
+
+Under GASB 87, the lease asset equals the initial lease liability (\$300,000), plus payments made at or before commencement (\$80,000) and initial direct costs needed to place the asset into service (\$6,000), less lease incentives received (\$10,000), or \$376,000. With no purchase option, it is amortized over the shorter of the lease term (four years) or the useful life (eight years): \$376,000 ÷ 4 = \$94,000.
+
+</MultipleChoice>
+
 ---
 
-## Calculating Net Capital Assets
+## Calculating Net Capital Assets {/* #calculating-net-capital-assets */}
 
 Net capital assets are historical cost less accumulated depreciation and amortization:
 
@@ -181,9 +229,36 @@ When computing net capital assets, include every class: land and CIP (which have
 
 :::
 
+<MultipleChoice>
+
+Polar County reports the following capital assets for its governmental activities at June 30, Year 2:
+
+| Capital asset class | Cost | Accumulated depreciation or amortization |
+|---|--:|--:|
+| Land | \$3,000,000 | \$0 |
+| Buildings | 20,000,000 | 6,000,000 |
+| Infrastructure | 40,000,000 | 12,000,000 |
+| Construction in progress | 2,500,000 | 0 |
+| Lease asset (equipment) | 1,500,000 | 500,000 |
+
+During the year, Polar also spent \$700,000 on routine repairs and maintenance of its buildings. What amount should Polar report as capital assets, net, in its June 30, Year 2, government-wide statement of net position?
+
+- \$46,000,000
+  > This leaves out construction in progress. An unfinished project is a capital asset; it is just not depreciated until it is placed in service.
+- \$47,500,000
+  > This leaves out the lease asset. A lessee's right-to-use lease asset is a capital asset, reported net of its accumulated amortization.
+- [o] \$48,500,000
+  > Land \$3,000,000 + buildings \$14,000,000 + infrastructure \$28,000,000 + construction in progress \$2,500,000 + lease asset \$1,000,000.
+- \$49,000,000
+  > This reports the lease asset at its full cost. Lease assets are amortized, so the \$500,000 of accumulated amortization is subtracted.
+
+Net capital assets are historical cost less accumulated depreciation and amortization, across every class: land and construction in progress (which are not depreciated), buildings, infrastructure, and lease assets. Cost of \$67,000,000 less \$18,500,000 of accumulated depreciation and amortization is \$48,500,000. The \$700,000 of routine repairs and maintenance is an expense, not a capital asset.
+
+</MultipleChoice>
+
 ---
 
-## Infrastructure and the Modified Approach
+## Infrastructure and the Modified Approach {/* #infrastructure-and-the-modified-approach */}
 
 GASB 34 offers an alternative to depreciation for **eligible infrastructure assets** that are part of a network or subsystem. Under the **modified approach**, the government does not depreciate the network. It expenses the costs of preserving it instead, on the theory that a road kept in the same condition year after year has not been "used up."
 
@@ -200,9 +275,34 @@ To use the modified approach, the government must:
 
 If the requirements stop being met, the government begins depreciating the network **prospectively**, as a change in accounting estimate. The condition assessments and the estimated versus actual preservation costs are presented as RSI (see [Required Supplementary Information](../governmental-financial-statements/required-supplementary-information.md)).
 
+<MultipleChoice>
+
+Grizzly County uses the modified approach for its road network and has documented that the roads are preserved at the condition level it established. During Year 2, the county spent:
+
+| Cost | Amount |
+|---|--:|
+| Resurfacing roads to maintain their condition | \$1,800,000 |
+| Pothole and crack repairs | 300,000 |
+| Adding a lane to a highway to increase its capacity | 2,500,000 |
+
+Straight-line depreciation on the road network would have been \$1,200,000. What amount should Grizzly report as expense for the road network in its Year 2 government-wide statement of activities?
+
+- \$1,200,000
+  > This is the depreciation the county would record without the modified approach. Under the modified approach, no depreciation is recorded; preservation costs are expensed instead.
+- [o] \$2,100,000
+  > Resurfacing (\$1,800,000) and repairs (\$300,000) preserve the roads, so they are expensed. The new lane adds capacity and is capitalized.
+- \$3,300,000
+  > This records depreciation on top of the preservation costs. The modified approach replaces depreciation; a government using it does not depreciate the network.
+- \$4,600,000
+  > This also expenses the new lane. Additions and improvements that increase capacity or efficiency are capitalized, even under the modified approach.
+
+Under the modified approach, an eligible infrastructure network is not depreciated. Costs to preserve it, such as resurfacing and repairs, are expensed as incurred, and costs of additions and improvements that increase its capacity or efficiency are capitalized. Grizzly's expense is \$1,800,000 + \$300,000 = \$2,100,000, and the \$2,500,000 lane is added to infrastructure.
+
+</MultipleChoice>
+
 ---
 
-## Impairment
+## Impairment {/* #impairment */}
 
 GASB 42 requires a government to evaluate capital assets for **impairment** when events or changes in circumstances suggest that an asset's **service utility** has declined significantly and unexpectedly. Indicators include physical damage, changes in laws or environmental factors, technological obsolescence, a change in the manner or expected duration of use, and construction stoppage. An impairment loss is recognized only if the decline is large and outside the normal life cycle of the asset.
 
@@ -226,15 +326,32 @@ Cr. Accumulated Depreciation (Infrastructure)[ca] 1,600,000
 
 Any insurance recovery is netted against the loss if it is recognized in the same year; otherwise it is reported as revenue when it is realized or realizable.
 
+<MultipleChoice>
+
+In Year 2, a fire damaged Polar County's community center. The decline in the building's service utility is significant and unexpected. Before the fire, the building had a carrying amount of \$6,000,000. Restoring it would cost \$1,500,000 today, and replacing it would cost \$10,000,000. Polar received a \$400,000 insurance recovery for the damage in Year 2. What amount should Polar report as the impairment loss, net of the insurance recovery, in its Year 2 government-wide statements?
+
+- [o] \$500,000
+  > The impairment loss is 15% of the \$6,000,000 carrying amount, or \$900,000, less the \$400,000 insurance recovery received in the same year.
+- \$900,000
+  > This is the impairment loss before the insurance recovery. A recovery realized in the same year as the loss is netted against it.
+- \$1,100,000
+  > This uses the \$1,500,000 restoration cost, less the recovery, as the loss. The restoration cost approach converts restoration cost to historical-cost terms by its ratio to current replacement cost.
+- \$1,500,000
+  > This treats the current restoration cost as the loss and ignores the insurance recovery. The loss is measured in historical-cost terms and netted with a same-year recovery.
+
+Physical damage is measured with the restoration cost approach. Restoration cost is 15% of replacement cost (\$1,500,000 ÷ \$10,000,000), so the impairment loss is 15% of the \$6,000,000 carrying amount, or \$900,000. Because the \$400,000 insurance recovery was received in the same year, it is netted against the loss, leaving \$500,000.
+
+</MultipleChoice>
+
 ---
 
-## Note Disclosures
+## Note Disclosures {/* #note-disclosures */}
 
 The capital asset note presents a rollforward (beginning balance, increases, decreases, ending balance) by major class, for governmental and business-type activities separately, with depreciation expense charged to each function. Under **GASB 104** (testable since July 1, 2025), the note must show lease assets (GASB 87), the intangible right-to-use assets an operator recognizes in a partnership (GASB 94), subscription assets (GASB 96), and other intangible assets separately from owned assets. It must also disclose **capital assets held for sale**: those the government has decided to pursue the sale of, when the sale is probable within one year of the statement date. For them, the note gives historical cost and accumulated depreciation by major class and the carrying amount of any debt they secure. The details are in [Notes to Financial Statements](../governmental-financial-statements/notes-to-financial-statements.md).
 
 ---
 
-## Summary of Journal Entries (Government-Wide)
+## Summary of Journal Entries (Government-Wide) {/* #summary-of-journal-entries-government-wide */}
 
 | Transaction | Debit | Credit |
 |---|---|---|

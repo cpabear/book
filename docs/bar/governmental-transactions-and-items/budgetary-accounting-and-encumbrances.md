@@ -1,3 +1,7 @@
+---
+uid: bar-budgetary-accounting-and-encumbrances
+---
+
 # Budgetary Accounting and Encumbrances
 
 In a business, a budget is a management plan. In a government, the budget is law. When a city council adopts the General Fund budget, its **appropriations** become the legal limit on what each department may spend, and spending beyond that limit can be illegal. Governments therefore build the budget into the accounting records themselves, a practice called **budgetary integration**, and they track purchase orders as **encumbrances** so that no department commits more than it has been given.
@@ -6,7 +10,7 @@ The BAR blueprint asks you to recall the types of budgets governments use and to
 
 ---
 
-## Types of Budgets
+## Types of Budgets {/* #types-of-budgets */}
 
 Governments use several kinds of budgets, and they can be described along a few dimensions.
 
@@ -21,9 +25,36 @@ The budget that is formally recorded in the ledger is the **legally adopted annu
 
 The level at which spending cannot exceed appropriations without legislative approval is the **legal level of budgetary control**. It might be the fund, the department, or even the object of expenditure within a department. Spending above an appropriation at that level is an **overexpenditure**.
 
+<MultipleChoice>
+
+Bear City's legal level of budgetary control for its general fund is the department. During Year 2, the city council amended the police supplies appropriation from \$450,000 to \$500,000. Final appropriations and actual expenditures for Year 2 are:
+
+| Department and object | Final appropriation | Actual expenditures |
+|---|--:|--:|
+| Police: salaries | \$3,000,000 | \$3,150,000 |
+| Police: supplies | 500,000 | 380,000 |
+| Police: equipment | 200,000 | 190,000 |
+| Fire: salaries | 2,500,000 | 2,440,000 |
+| Fire: supplies | 300,000 | 330,000 |
+
+What amount, if any, of overexpenditure did Bear City incur in Year 2?
+
+- \$0
+  > This compares total general fund spending (\$6,490,000) with total appropriations (\$6,500,000). The limit applies at the legal level of control, the department, so the fire department's savings cannot cover the police department's overrun.
+- [o] \$20,000
+  > The police department spent \$3,720,000 against final appropriations of \$3,700,000. The fire department spent \$2,770,000 against \$2,800,000, within its limit.
+- \$70,000
+  > This uses the original police appropriations of \$3,650,000. Spending is measured against the final budget, which includes the council's \$50,000 amendment.
+- \$180,000
+  > This tests each object of expenditure separately (\$150,000 over for police salaries and \$30,000 over for fire supplies). With control at the department level, an overrun on one line can be offset by savings on another line of the same department.
+
+An overexpenditure is spending above an appropriation at the legal level of budgetary control. Bear City controls spending by department, so each department's total actual expenditures are compared with its total final appropriations. Police spent \$3,150,000 + \$380,000 + \$190,000 = \$3,720,000 against \$3,700,000, an overexpenditure of \$20,000. Fire spent \$2,770,000 against \$2,800,000, within its budget. The line-item overruns inside each department are not violations at this level of control.
+
+</MultipleChoice>
+
 ---
 
-## Budgetary Accounts and the Budget Entry
+## Budgetary Accounts and the Budget Entry {/* #budgetary-accounts-and-the-budget-entry */}
 
 Budgetary accounts are recorded alongside the actual accounts but with different names, so that planned and actual amounts never mix.
 
@@ -43,7 +74,7 @@ $$
 
 A positive result is a planned surplus and is credited. A negative result is a planned deficit and is debited.
 
-### Example: Original Budget With a Surplus
+### Example: Original Budget With a Surplus {/* #example-original-budget-with-a-surplus */}
 
 Bear City adopts a General Fund budget with estimated revenues of \$5,000,000 and appropriations of \$4,800,000. The planned surplus of \$200,000 is credited to Budgetary Fund Balance.
 
@@ -55,7 +86,7 @@ Cr. Budgetary Fund Balance[bud] 200,000
 
 None of these accounts records a real transaction. Estimated Revenues is a plan, not cash collected, and Appropriations is authority to spend, not spending. Actual revenues and expenditures are recorded separately as they occur.
 
-### Example: Original Budget With a Deficit and Transfers
+### Example: Original Budget With a Deficit and Transfers {/* #example-original-budget-with-a-deficit-and-transfers */}
 
 Polar Township adopts a budget with estimated revenues of \$3,200,000, an expected transfer in from another fund of \$150,000, appropriations of \$3,500,000, and an authorized transfer out of \$100,000. Inflows of \$3,350,000 fall short of outflows of \$3,600,000 by \$250,000, so Budgetary Fund Balance is debited.
 
@@ -67,9 +98,43 @@ Cr. Appropriations[bud] 3,500,000
 Cr. Estimated Other Financing Uses[bud] 100,000
 ```
 
+<MultipleChoice>
+
+Grizzly County's board adopts the following general fund budget for Year 2:
+
+| Budget item | Amount |
+|---|--:|
+| Estimated revenues | \$6,400,000 |
+| Estimated transfer in from a special revenue fund | 300,000 |
+| Appropriations | 6,250,000 |
+| Estimated transfer out to the debt service fund | 500,000 |
+
+In the entry to record the budget, should Grizzly debit or credit Budgetary Fund Balance, and by what amount, respectively?
+
+- [o] Debit; \$50,000
+  > Planned inflows of \$6,700,000 fall \$50,000 short of planned outflows of \$6,750,000, and a planned deficit is a debit to Budgetary Fund Balance.
+- Debit; \$350,000
+  > This leaves out the estimated transfer in. Estimated other financing sources are debited in the budget entry along with estimated revenues.
+- Credit; \$150,000
+  > This compares only estimated revenues with appropriations. The budget entry also records the estimated transfers in and out.
+- Credit; \$450,000
+  > This leaves out the estimated transfer out. Estimated other financing uses are credited in the budget entry along with appropriations.
+
+Budgetary Fund Balance is the balancing figure: (\$6,400,000 + \$300,000) - (\$6,250,000 + \$500,000) = -\$50,000. A negative result is a planned deficit, so Budgetary Fund Balance is debited:
+
+```journal
+Dr. Estimated Revenues[bud] 6,400,000
+Dr. Estimated Other Financing Sources[bud] 300,000
+Dr. Budgetary Fund Balance[bud] 50,000
+Cr. Appropriations[bud] 6,250,000
+Cr. Estimated Other Financing Uses[bud] 500,000
+```
+
+</MultipleChoice>
+
 ---
 
-## Budget Amendments and the Final Budget
+## Budget Amendments and the Final Budget {/* #budget-amendments-and-the-final-budget */}
 
 During the year the legislative body may amend the budget. Each amendment is recorded as its own entry for the **net change** only.
 
@@ -89,9 +154,32 @@ If a question asks for the entry to "record the final budget," check whether it 
 
 :::
 
+<MultipleChoice>
+
+Polar Township's original general fund budget had estimated revenues of \$8,000,000 and appropriations of \$7,700,000. Midyear, the township board lowered estimated revenues by \$100,000 and raised appropriations by \$250,000. What entry should Polar Township record for the amendment?
+
+- Debit Budgetary Fund Balance \$250,000; credit Appropriations \$250,000
+  > This records only the higher appropriations. The lower revenue estimate must also be recorded, and it reduces the planned surplus further.
+- Debit Estimated Revenues \$100,000 and Budgetary Fund Balance \$150,000; credit Appropriations \$250,000
+  > This records the revenue decrease as an increase. Lowering Estimated Revenues, a debit-balance account, requires a credit.
+- Debit Estimated Revenues \$7,900,000 and Budgetary Fund Balance \$50,000; credit Appropriations \$7,950,000
+  > This records the whole final budget. The original budget is already in the ledger, so the amendment entry records only the changes.
+- [o] Debit Budgetary Fund Balance \$350,000; credit Estimated Revenues \$100,000 and Appropriations \$250,000
+  > The revenue decrease and the appropriation increase are both credits, and together they cut the planned surplus by \$350,000, a debit to Budgetary Fund Balance.
+
+Each amendment is recorded as an entry for the net change only. Estimated Revenues normally has a debit balance, so a \$100,000 decrease is a credit; Appropriations normally has a credit balance, so a \$250,000 increase is also a credit. The planned surplus falls by \$350,000, from \$300,000 to a planned deficit of \$50,000, so Budgetary Fund Balance is debited \$350,000:
+
+```journal
+Dr. Budgetary Fund Balance[bud] 350,000
+Cr. Estimated Revenues[bud] 100,000
+Cr. Appropriations[bud] 250,000
+```
+
+</MultipleChoice>
+
 ---
 
-## Encumbrances
+## Encumbrances {/* #encumbrances */}
 
 An **encumbrance** is a commitment, such as a purchase order or a signed contract, for goods or services not yet received. Recording it sets aside part of the appropriation so the same money cannot be committed twice. The available appropriation at any moment is:
 
@@ -111,7 +199,7 @@ The life of an encumbrance has three steps:
 
 Textbooks name the credit account differently: Budgetary Fund Balance Reserved for Encumbrances, Encumbrances Outstanding, or Reserve for Encumbrances. Whatever the name, it is a budgetary account. It is not one of the five fund balance classifications of GASB 54.
 
-### Example: Goods Received at the Estimated Cost
+### Example: Goods Received at the Estimated Cost {/* #example-goods-received-at-the-estimated-cost */}
 
 Bear City issues a purchase order for \$75,000 of supplies.
 
@@ -132,7 +220,7 @@ Dr. Expenditures[xp] 75,000
 Cr. Vouchers Payable[l] 75,000
 ```
 
-### Example: Goods Received at a Different Cost
+### Example: Goods Received at a Different Cost {/* #example-goods-received-at-a-different-cost */}
 
 Bear City ordered office furniture estimated at \$40,000. The invoice is \$42,500. The encumbrance is reversed at the **estimated** amount, because that is the amount it was recorded at. The expenditure is recorded at the **actual** amount.
 
@@ -148,11 +236,36 @@ Cr. Vouchers Payable[l] 42,500
 
 No other entry is needed for the \$2,500 difference. It simply uses \$2,500 more of the available appropriation than was set aside.
 
+<MultipleChoice>
+
+Bear City's legal level of budgetary control is the department. For Year 2, the public works department's original appropriation was \$2,400,000, and the council later amended it to \$2,500,000. During the year, the department:
+
+| Activity | Amount |
+|---|--:|
+| Issued purchase orders, at estimated cost | \$900,000 |
+| Received goods on purchase orders estimated at \$700,000; the invoices totaled | 690,000 |
+| Incurred salaries and other costs that were not encumbered | 1,300,000 |
+
+The remaining purchase orders were still open at year-end. What amount of the public works department's appropriation remained available at the end of Year 2?
+
+- \$210,000
+  > This starts from the original appropriation of \$2,400,000. The available appropriation is measured against the final budget, which includes the \$100,000 amendment.
+- \$300,000
+  > This subtracts the \$700,000 estimate for the goods received. Once the goods arrive, the encumbrance is reversed and the expenditure is recorded at the actual invoice amount, \$690,000.
+- [o] \$310,000
+  > \$2,500,000 - expenditures of \$1,990,000 (\$690,000 + \$1,300,000) - outstanding encumbrances of \$200,000 (\$900,000 - \$700,000).
+- \$510,000
+  > This ignores the \$200,000 of purchase orders still open. Outstanding encumbrances reduce the available appropriation even though they are not expenditures.
+
+Available appropriation = appropriations - expenditures - outstanding encumbrances. The final appropriation is \$2,500,000. Expenditures are the actual invoices of \$690,000 plus \$1,300,000 of costs that were not encumbered, or \$1,990,000. Outstanding encumbrances are the orders not yet filled, at their estimated cost: \$900,000 - \$700,000 = \$200,000. So \$2,500,000 - \$1,990,000 - \$200,000 = \$310,000 remains available.
+
+</MultipleChoice>
+
 ---
 
-## Year-End
+## Year-End {/* #year-end */}
 
-### Closing the Budgetary Accounts
+### Closing the Budgetary Accounts {/* #closing-the-budgetary-accounts */}
 
 At year-end the budgetary accounts are closed by reversing the original budget and all amendments. For Bear City after its amendment:
 
@@ -164,7 +277,7 @@ Cr. Estimated Revenues[bud] 5,150,000
 
 Actual revenues and expenditures are closed separately to fund balance, as in any fund.
 
-### Outstanding Encumbrances
+### Outstanding Encumbrances {/* #outstanding-encumbrances */}
 
 Some purchase orders are still open at year-end. What happens to them depends on whether the government's appropriations **lapse** at year-end.
 
@@ -180,9 +293,34 @@ Outstanding encumbrances do not appear as expenditures in the GAAP-basis stateme
 
 :::
 
+<MultipleChoice>
+
+At December 31, Year 2, Bear City's general fund has the following purchase orders and contracts open. Appropriations lapse at year-end, and the city intends to honor all of them in Year 3.
+
+| Open commitment | Amount |
+|---|--:|
+| Office equipment ordered by the purchasing department, payable from general fund resources with no other constraint | \$60,000 |
+| Park renovation contract, payable from resources the city council committed to the project by ordinance | 30,000 |
+| Police radios, payable from an unspent state grant restricted to public safety | 40,000 |
+
+What amount should Bear City report as assigned fund balance for these encumbrances in its December 31, Year 2, general fund balance sheet?
+
+- \$0
+  > Encumbrances are budgetary, but GASB 54 does not let encumbered amounts stay in unassigned fund balance. Ordinary resources set aside for an open purchase order are reported as assigned.
+- [o] \$60,000
+  > Only the office equipment order is payable from resources that are not already restricted or committed, so only it is reported as assigned.
+- \$90,000
+  > This includes the park contract. Those resources were committed by ordinance, so the encumbered amount stays within committed fund balance.
+- \$130,000
+  > This includes all three. An encumbered amount is reported within the classification that already applies to its resources: restricted for the grant, committed for the park, and assigned only for the office equipment.
+
+GASB 54 has no separate category for encumbrances. An encumbered amount is reported within the classification that already applies to the resources that will pay it: the \$40,000 payable from the restricted grant stays restricted, and the \$30,000 payable from resources the council committed by ordinance stays committed. Encumbered amounts whose resources are not already restricted or committed may not be reported as unassigned, so the \$60,000 office equipment order is reported as assigned. Significant encumbrances are also disclosed in the notes.
+
+</MultipleChoice>
+
 ---
 
-## Complete Worked Example
+## Complete Worked Example {/* #complete-worked-example */}
 
 **Grizzly County General Fund, fiscal year 20X5.** Appropriations lapse at year-end, and the county intends to honor open purchase orders.
 
@@ -254,7 +392,7 @@ Cr. Fund Balance (Unassigned)[e] 45,000
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Event | Debit | Credit |
 |---|---|---|

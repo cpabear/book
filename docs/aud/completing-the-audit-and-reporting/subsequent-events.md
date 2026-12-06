@@ -1,3 +1,7 @@
+---
+uid: aud-subsequent-events
+---
+
 # Subsequent Events
 
 The balance sheet captures one moment, but the auditor's report is usually dated weeks or months later, and business does not stop in between. A customer goes bankrupt, a lawsuit settles, a warehouse burns down. Some of these events tell us more about conditions that already existed at year-end; others are new. The first kind changes the numbers, the second kind may need to be disclosed, and the auditor has to look for both. This chapter explains the two types of subsequent events, the procedures the auditor performs to find them, how the report date limits the auditor's responsibility, what happens when the auditor learns of a fact after the report date, when to dual date the report, and how a registration statement extends the search.
@@ -6,7 +10,7 @@ For nonissuers, the standard is **AU-C 560**, *Subsequent Events and Subsequentl
 
 ---
 
-## Two Types of Subsequent Events
+## Two Types of Subsequent Events {/* #two-types-of-subsequent-events */}
 
 **Subsequent events** are events that occur between the date of the financial statements and the date of the auditor's report. The accounting rules (FASB ASC 855) sort them by one question: **did the condition exist at the balance sheet date?**
 
@@ -38,9 +42,26 @@ The same kind of event can fall on either side of the line. A customer's bankrup
 
 The entity evaluates subsequent events through the date its financial statements are issued (for SEC filers) or available to be issued (for other entities, which must also disclose that date). The auditor's responsibility to search for them runs through the date of the auditor's report.
 
+<MultipleChoice>
+
+Kodiak Partners, a nonissuer, is preparing its financial statements for the year ended December 31, Year 1, and Honeycomb & Hollow LLP expects to date its report March 5, Year 2. Each of the following occurs in February, Year 2, and is material. Which of them requires Kodiak to adjust its Year 1 financial statements?
+
+- A customer that was current at year-end goes bankrupt after a February fire destroys its only plant
+  > The customer's problems began with the February fire, after the balance sheet date. The bankruptcy is a nonrecognized event that Kodiak discloses but does not record.
+- Kodiak's investments in equity securities lose 20% of their market value in February
+  > A decline in market value after year-end reflects conditions that arose after the balance sheet date. It may need disclosure, but the year-end measurement stands.
+- [o] Kodiak's controller finds that a December, Year 1, sale was recorded twice
+  > The error existed in the year-end balances, so its discovery is evidence about conditions at the balance sheet date and calls for adjusting the Year 1 statements.
+- A customer sues Kodiak over an injury from a product it bought in January, Year 2
+  > The injury, and so the claim, arose after year-end. A lawsuit about an event after the balance sheet date is a nonrecognized subsequent event.
+
+The test for every subsequent event is whether the condition existed at the balance sheet date. A sale recorded twice in December is an error in the year-end balances, so its discovery is a recognized subsequent event and the statements are adjusted. The customer's fire, the market decline, and the January injury all arose after December 31, Year 1, so they are nonrecognized events: Kodiak discloses them if they are material but does not adjust for them. A customer's bankruptcy is usually recognized only when its financial weakness already existed at year-end.
+
+</MultipleChoice>
+
 ---
 
-## Procedures to Identify Subsequent Events
+## Procedures to Identify Subsequent Events {/* #procedures-to-identify-subsequent-events */}
 
 The auditor performs procedures designed to identify subsequent events that require adjustment or disclosure, covering the period from the date of the financial statements through the date of the auditor's report, or as close to it as practicable. Under AU-C 560, these procedures include:
 
@@ -63,15 +84,34 @@ Inquiries of management typically cover whether there have been:
 
 **Example:** While performing subsequent events procedures for Kodiak Partners, the auditor reads the January and February board minutes. They show that the board approved the acquisition of a competitor on January 15, 20X5. The acquisition is a nonrecognized subsequent event, so the auditor confirms that it is disclosed in the December 31, 20X4 financial statements.
 
+Not every procedure the auditor performs after year-end is a subsequent events procedure. Confirming year-end balances and testing sales and purchases cutoff also use replies and documents dated after the balance sheet date, but they test the year-end balances themselves. Subsequent events procedures look for new information about the period after the balance sheet date.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is completing its audit of Polar Inc.'s financial statements for the year ended December 31, Year 1, and expects to date its report March 8, Year 2. Which of the following procedures would the auditor most likely perform to identify subsequent events?
+
+- [o] Ask management about unusual accounting adjustments made since year-end
+  > Inquiring of management about unusual adjustments made or contemplated after the balance sheet date is one of the standard inquiries designed to find subsequent events.
+- Confirm the December 31, Year 1, balances of a sample of customer accounts
+  > Confirmation tests whether the receivables existed at year-end. It is a substantive test of a year-end balance, not a search for events after the balance sheet date.
+- Vouch late December sales to shipping documents to test sales cutoff
+  > A cutoff test checks that sales were recorded in the right period. It looks at transactions around year-end, not at new events after it.
+- Compare Year 1 gross margin with the prior year's to find unusual changes
+  > This is an analytical procedure on the year's results. It can point to misstatements in Year 1 but is not designed to find events after year-end.
+
+Subsequent events procedures cover the period from the balance sheet date to the report date. They include understanding management's procedures for identifying subsequent events, inquiring of management and those charged with governance (about new commitments, borrowings, asset sales, unusual accounting adjustments, and the like), reading minutes of meetings held after year-end, and reading the latest interim financial statements. Confirmations, cutoff tests, and analytical procedures on the year's results test the year-end balances instead.
+
+</MultipleChoice>
+
 ---
 
-## The Report Date Ends the Search
+## The Report Date Ends the Search {/* #the-report-date-ends-the-search */}
 
 The auditor's report is dated **no earlier than** the date on which the auditor has obtained sufficient appropriate evidence to support the opinion, including evidence that the complete financial statements (with notes) have been prepared and that management has taken responsibility for them. That date matters because it marks the end of the auditor's responsibility to search for subsequent events. After the report date, the auditor has **no obligation to perform any audit procedures** on the financial statements. The auditor responds only to facts that come to the auditor's attention.
 
 Those facts, known as **subsequently discovered facts**, are facts that become known to the auditor after the report date and that, had they been known at that date, might have caused the auditor to revise the report. How the auditor responds depends on whether the report has been released.
 
-### Before the Report Is Released
+### Before the Report Is Released {/* #before-the-report-is-released */}
 
 If such a fact comes to light after the report date but **before the report release date** (the date the auditor gives the entity permission to use the report), the auditor:
 
@@ -81,7 +121,24 @@ If such a fact comes to light after the report date but **before the report rele
 
 If management revises the financial statements, the auditor performs the necessary procedures on the revision and either dates the report as of a later date or dual dates it (both are explained below). If management does not make a revision the auditor believes is necessary, the auditor modifies the opinion before releasing the report.
 
-### After the Report Is Released
+<MultipleChoice>
+
+Honeycomb & Hollow LLP dates its report on the Year 1 financial statements of Grizzly Industries, a nonissuer, March 5, Year 2, and plans to release it March 12. On March 9, the auditor learns that a customer whose large balance was past due at December 31, Year 1, filed for bankruptcy on March 3 because of financial problems that had been building for more than a year. The uncollectible amount is material but not pervasive, and Grizzly's management refuses to increase its allowance for credit losses. What should the auditor do?
+
+- Release the report as dated, because the auditor learned of the fact after the report date
+  > The report date ends the search for new information, but a fact that comes to light before release, and that would have changed the report, must be dealt with before the report goes out.
+- Dual date the report for the bankruptcy and release it with an unmodified opinion
+  > Dual dating applies when management revises the statements for the new matter. Here management refuses, so the statements remain misstated.
+- Release the report and then notify known users that they should not rely on it
+  > Acting to prevent reliance is the response when management refuses to act after the report has been released. Before release, the auditor can still fix the report itself.
+- [o] Modify the opinion before releasing the report
+  > The customer's weakness existed at year-end, so the allowance is understated. If management will not revise the statements before release, the auditor modifies the opinion and then releases the report.
+
+A fact that becomes known after the report date but before the report release date is handled before the report goes out. The auditor discusses it with management, decides whether the statements need revision, and, if management revises them, audits the revision and redates or dual dates the report. If management refuses a revision the auditor believes is necessary, the auditor modifies the opinion, here a qualified opinion because the misstatement is material but not pervasive. Notifying users to prevent reliance is reserved for refusals after the report has been released.
+
+</MultipleChoice>
+
+### After the Report Is Released {/* #after-the-report-is-released */}
 
 If the auditor learns of such a fact **after the report has been released**, the steps begin the same way: discuss the matter with management and those charged with governance, determine whether the financial statements need revision, and if so ask how management intends to address it.
 
@@ -97,9 +154,26 @@ Do not confuse this situation with ordinary subsequent events. After the report 
 
 :::
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP dated its report on Panda Industries' Year 1 financial statements March 6, Year 2, and released it March 12. Panda is a nonissuer. In June, Year 2, the auditor learns that a \$900,000 receivable included in Panda's year-end balance sheet was fictitious. The fact existed at the report date, and the report would have been different had the auditor known of it. The auditor discusses the matter with management and the board of directors, but management refuses to revise the financial statements or to inform the bank and others who received them. What should the auditor do next?
+
+- Take no further action, because its responsibility ended on the date of its report
+  > The report date ends the auditor's duty to search for new information, not its duty to act. A fact that existed at the report date and has come to the auditor's attention must be dealt with.
+- Extend its subsequent events procedures from the report date to the current date
+  > After the report date, the auditor has no obligation to perform procedures on the financial statements. The problem is already known; what remains is how to respond to management's refusal.
+- Reissue its report with a qualified opinion and send it to known users
+  > Modifying the opinion is the response when management refuses to revise before the report is released. After release, the auditor responds to a refusal by acting to prevent reliance on the report it already issued.
+- [o] Tell management and the board that it will act to prevent reliance on its report
+  > When management will neither revise the statements nor inform users, the auditor notifies management and those charged with governance that it will seek to prevent future reliance on its report.
+
+For a fact discovered after the report is released, the auditor first discusses it with management and those charged with governance and determines whether the financial statements need revision. If management revises them, the auditor audits the revision and issues a new report that refers to the revision. If management will neither revise the statements nor inform the people relying on them, the auditor notifies management and those charged with governance (here, Panda's board) that it will seek to prevent future reliance on its report. If they still do not act, the auditor takes appropriate action, which may include notifying regulators and known users, usually after consulting legal counsel.
+
+</MultipleChoice>
+
 ---
 
-## Dual Dating
+## Dual Dating {/* #dual-dating */}
 
 Suppose a subsequent event comes to the auditor's attention after the report date but before the report is released, and management revises the financial statements to reflect it. The auditor has two choices for dating the report (AU-C 560; for issuers, AS 3110, *Dating of the Independent Auditor's Report*).
 
@@ -120,9 +194,26 @@ Dual dating is usually preferred because it limits the auditor's added work and 
 
 :::
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP completed its audit of Bear Co.'s Year 1 financial statements and dated its report March 5, Year 2. On March 16, a flood destroyed one of Bear's warehouses. The auditor learned of the flood on March 19, before releasing the report, and Bear added Note 14 to disclose it. The auditor dated the report "March 5, Year 2, except for Note 14, as to which the date is March 19, Year 2," and released it on March 24. After March 5, for which subsequent events is the auditor responsible?
+
+- None, because the original report date ends the auditor's responsibility
+  > The later date in a dual-dated report extends the auditor's responsibility for the matter it covers. The auditor performed procedures on Note 14 through March 19 and is responsible for that disclosure.
+- [o] Only the flood described in Note 14, through March 19
+  > Dual dating limits the added responsibility to the revised matter and the later date attached to it. For every other event, the auditor's responsibility still ends on March 5.
+- All subsequent events through March 19
+  > That is the effect of redating the whole report March 19. A single later date would require extending all subsequent events procedures to that date.
+- All subsequent events through the date the report is released
+  > The release date, March 24, does not extend the auditor's responsibility. Responsibility runs to the report date or dates, not to the date the report is delivered.
+
+When the auditor learns of an event after the report date but before release and management revises the statements, the report can be dated in two ways. Dual dating keeps the original date for the report as a whole and gives the later date only to the note about the new matter, so the auditor's responsibility after March 5 covers only the flood, through March 19. Redating the entire report March 19 would extend responsibility for all subsequent events through that date. The flood is a nonrecognized subsequent event, so Bear discloses it rather than adjusting its Year 1 statements.
+
+</MultipleChoice>
+
 ---
 
-## Registration Statements Under the Securities Act of 1933
+## Registration Statements Under the Securities Act of 1933 {/* #registration-statements-under-the-securities-act-of-1933 */}
 
 There is one important exception to the rule that the search ends on the report date. When audited financial statements are included in a **registration statement** filed under the Securities Act of 1933, such as a Form S-1 for an initial public offering, the registration statement speaks as of its **effective date**, which can be weeks or months after the report date. The auditor can be liable for misleading statements as of that date unless it made a "reasonable investigation," so the auditor **extends its subsequent events procedures to the effective date**, or as close to it as is reasonable and practicable. This work is sometimes called an S-1 review.
 
@@ -135,9 +226,26 @@ A **predecessor auditor** whose report on earlier years appears in the filing ha
 
 **Example:** Panda Industries' auditor dates its report on the December 31, 20X4 statements March 5, 20X5. Panda then files a registration statement for a stock offering, which becomes effective on May 20, 20X5. The auditor's subsequent events procedures now run to May 20: it reads the entire prospectus, reads the latest minutes and interim statements, and obtains written representations from Panda's CEO and CFO near the effective date. If these procedures reveal an event that requires adjustment or disclosure, the auditor responds as described earlier in this chapter.
 
+<MultipleChoice>
+
+Panda Industries, an issuer, files a registration statement under the Securities Act that includes its financial statements for Year 1 and Year 2. Honeycomb & Hollow LLP audited Year 2. Panda's predecessor auditor audited Year 1, and its report on the Year 1 statements is also included in the filing. Before the registration statement becomes effective, what should the predecessor auditor do?
+
+- Take no further action, because its responsibility ended at its report date
+  > A Securities Act registration statement speaks as of its effective date, so a predecessor whose report is included has a duty to perform limited procedures before the filing becomes effective.
+- [o] Read pertinent parts of the filing and obtain a letter from Honeycomb & Hollow
+  > The predecessor reads the pertinent portions of the prospectus and registration statement and obtains a representation letter from the successor about whether its audit revealed anything that might materially affect the Year 1 statements.
+- Perform the full set of subsequent events procedures through the effective date
+  > Extending the full subsequent events procedures to the effective date is the duty of the auditor of the most recent statements, Honeycomb & Hollow, not the predecessor.
+- Obtain written representations from Panda's officers as of the effective date
+  > Representations from the officers near the effective date are part of the current auditor's procedures. The predecessor's representation letter comes from the successor auditor.
+
+When audited statements appear in a Securities Act registration statement, the auditor of the latest statements extends its subsequent events procedures to the effective date: it reads the entire prospectus, performs the usual subsequent events procedures, and obtains written representations from officers. A predecessor auditor whose report on earlier years is included has a narrower duty. It reads the pertinent portions of the prospectus and registration statement and obtains a letter of representations from the successor auditor stating whether the successor's audit revealed any matters that might have a material effect on the statements the predecessor reported on.
+
+</MultipleChoice>
+
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key point |
 |---|---|

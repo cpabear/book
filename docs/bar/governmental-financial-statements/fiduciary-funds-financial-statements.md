@@ -1,12 +1,16 @@
+---
+uid: bar-fiduciary-funds-financial-statements
+---
+
 # Fiduciary Funds Financial Statements
 
-Governments sometimes hold money that is not theirs to spend. A pension plan holds assets for retired employees. A county collects property taxes on behalf of school districts. A city manages a scholarship trust for local students. **Fiduciary funds** report these resources, which the government holds as a **trustee** or **custodian** for individuals, private organizations, or other governments.
+Governments sometimes hold money that is not theirs to spend. A pension plan holds assets for retired employees. A county collects property taxes on behalf of school districts. A state holds unclaimed property in trust until its owners come forward. **Fiduciary funds** report these resources, which the government holds as a **trustee** or **custodian** for individuals, private organizations, or other governments.
 
 Because these resources cannot be used for the government's own programs, they are left out of the government-wide financial statements entirely and reported in their own two statements. This chapter covers how to tell whether an activity is fiduciary, the four types of fiduciary funds, the two required statements, and how to prepare them from a trial balance.
 
 ---
 
-## Identifying a Fiduciary Activity
+## Identifying a Fiduciary Activity {/* #identifying-a-fiduciary-activity */}
 
 GASB Statement No. 84, *Fiduciary Activities*, sets the test for when an activity is fiduciary. It turns on two questions: does the government **control** the assets, and are the assets really held for **someone else**?
 
@@ -17,9 +21,26 @@ GASB Statement No. 84, *Fiduciary Activities*, sets the test for when an activit
 
 If the government uses the assets for its own programs, or is deeply involved in deciding how they are used, the activity is not fiduciary. It belongs in a governmental or proprietary fund instead.
 
+<MultipleChoice>
+
+Bear City deposits \$5,000,000 in a separate bank account to pay future retiree health benefits for its own employees. The account is not held in a trust: the city council can redirect the money to other uses by resolution, and the money is not protected from the city's creditors. How should Bear City report the account?
+
+- [o] In the city's own governmental funds
+  > Without a qualifying trust, resources a government sets aside for its own employees' benefits remain the government's own assets. They are not fiduciary.
+- In an OPEB (employee benefit) trust fund
+  > A trust fund is used only when the plan is administered through a qualifying trust: irrevocable contributions, assets dedicated to benefits, and protection from creditors. This account meets none of these.
+- In a custodial fund for retiree benefits
+  > A custodial fund reports assets held for someone else outside a trust. The city can spend this money on anything, so it is still the city's own.
+- In a private-purpose trust fund
+  > Private-purpose trust funds report trust arrangements that benefit individuals, organizations, or other governments. This money is neither in a trust nor held for others.
+
+Under GASB Statement No. 84, pension and other postemployment benefit (OPEB) resources are fiduciary only when the plan is administered through a qualifying trust: contributions are irrevocable, the assets are dedicated to paying benefits, and they are legally protected from creditors. Bear City's account meets none of these conditions. The council can redirect the money, so the \$5,000,000 stays in the city's own funds and in its government-wide statements.
+
+</MultipleChoice>
+
 ---
 
-## Types of Fiduciary Funds
+## Types of Fiduciary Funds {/* #types-of-fiduciary-funds */}
 
 Fiduciary activities are reported in four fund types, which FAR's [Governmental Accounting](../../far/specialized-reporting/governmental-accounting.md) chapter also introduces. The first three are trust funds, used when the assets are held in a qualifying trust. Custodial funds take everything else.
 
@@ -27,14 +48,33 @@ Fiduciary activities are reported in four fund types, which FAR's [Governmental 
 |---|---|---|
 | **Pension (and other employee benefit) trust funds** | Resources held in trust for pension and OPEB plans | Defined benefit pension plans, retiree health plans |
 | **Investment trust funds** | The external portion of an investment pool the government operates, held in trust | A county treasurer's pool that invests cash for school districts |
-| **Private-purpose trust funds** | Other trust arrangements benefiting individuals, private organizations, or other governments | Scholarship trusts, escheat property held for owners |
+| **Private-purpose trust funds** | Other trust arrangements benefiting individuals, private organizations, or other governments | Escheat property held in trust for its owners |
 | **Custodial funds** | Fiduciary activities not reported in one of the trust funds | Taxes collected for other governments; special assessment collections for debt the government is not obligated to repay |
+
+Older materials often give a scholarship fund as the classic private-purpose trust. Under GASB 84, though, resources a government receives as donations come from voluntary nonexchange transactions, which the fiduciary activity test excludes. A scholarship fund built from gifts is therefore usually reported in a governmental fund instead: a special revenue fund, or a permanent fund when only the earnings may be spent.
 
 Custodial funds replaced the old **agency funds** when GASB 84 took effect (fiscal years beginning after December 15, 2019). The change in name came with a change in reporting. Agency funds reported only assets and offsetting liabilities, with no net position and no operating statement. Custodial funds report net position and a statement of changes in fiduciary net position, like the trust funds.
 
+<MultipleChoice>
+
+Grizzly County's treasurer invests cash for the county and for several independent school districts in a single investment pool. The pool is administered through a trust agreement that dedicates each participant's share to that participant and protects it from the county's creditors. In which fund should Grizzly County report the school districts' share of the pool?
+
+- Custodial fund
+  > A custodial fund reports fiduciary activities that are not held in a qualifying trust. This pool's external portion is held in a trust, so it goes in a trust fund.
+- [o] Investment trust fund
+  > The external portion of an investment pool that the government operates, held in a qualifying trust, is reported in an investment trust fund.
+- Private-purpose trust fund
+  > Private-purpose trust funds report other trust arrangements that benefit individuals, organizations, or other governments. The external portion of an investment pool has its own fund type.
+- General fund
+  > The county's own share of the pool stays in its own funds, such as the general fund, but the school districts' share belongs to them and is reported in a fiduciary fund.
+
+The county controls the pooled assets, and the school districts' share is held for them, so the external portion is a fiduciary activity. Because it is the external portion of an investment pool held in a qualifying trust, it is reported in an investment trust fund; without such a trust, it would go in a custodial fund. The county's own share is not fiduciary and stays in its governmental or proprietary funds.
+
+</MultipleChoice>
+
 ---
 
-## Measurement Focus and Basis of Accounting
+## Measurement Focus and Basis of Accounting {/* #measurement-focus-and-basis-of-accounting */}
 
 All fiduciary funds use the **economic resources measurement focus** and the **accrual basis of accounting**, the same as proprietary funds and the government-wide statements. Additions are recognized when earned and deductions when incurred, and investments are generally reported at fair value.
 
@@ -46,7 +86,7 @@ Fiduciary funds are **never** included in the government-wide financial statemen
 
 ---
 
-## Required Financial Statements
+## Required Financial Statements {/* #required-financial-statements */}
 
 Fiduciary funds present exactly **two** statements, with a column for each fiduciary fund type. Any **fiduciary component units**, such as a legally separate pension plan that is a component unit of the government, are reported in these statements together with the primary government's own fiduciary funds (see [Financial Reporting Entity](financial-reporting-entity.md)).
 
@@ -69,7 +109,7 @@ The statement of changes ends with the net increase (decrease) in fiduciary net 
 
 ---
 
-## Example: Pension Trust Fund
+## Example: Pension Trust Fund {/* #example-pension-trust-fund */}
 
 **Bear City Employees' Pension Trust Fund, Trial Balance, June 30, 20X7**
 
@@ -92,7 +132,7 @@ The statement of changes ends with the net increase (decrease) in fiduciary net 
 
 To prepare the statements, sort the accounts: the asset and liability accounts go to the statement of fiduciary net position, and the addition and deduction accounts go to the statement of changes.
 
-### Statement of Fiduciary Net Position
+### Statement of Fiduciary Net Position {/* #statement-of-fiduciary-net-position */}
 
 **Bear City Employees' Pension Trust Fund, Statement of Fiduciary Net Position, June 30, 20X7**
 
@@ -110,7 +150,7 @@ To prepare the statements, sort the accounts: the asset and liability accounts g
 | **Total liabilities** | **\$550,000** |
 | **Net position restricted for pensions** | **\$51,100,000** |
 
-### Statement of Changes in Fiduciary Net Position
+### Statement of Changes in Fiduciary Net Position {/* #statement-of-changes-in-fiduciary-net-position */}
 
 **Bear City Employees' Pension Trust Fund, Statement of Changes in Fiduciary Net Position, Year Ended June 30, 20X7**
 
@@ -132,7 +172,37 @@ To prepare the statements, sort the accounts: the asset and liability accounts g
 
 The two statements tie: \$44,900,000 + \$6,200,000 = \$51,100,000, which equals total assets of \$51,650,000 less total liabilities of \$550,000. Checking that tie is the fastest way to catch an error on an exam simulation.
 
-### Summary Journal Entries
+<MultipleChoice>
+
+Grizzly County's employees' pension trust fund reports the following for its fiscal year ended June 30, Year 2:
+
+| Item | Amount |
+|---|---:|
+| Employer contributions (\$600,000 of it legally due but not yet received at June 30) | \$5,000,000 |
+| Member contributions | 2,400,000 |
+| Interest and dividends | 1,800,000 |
+| Net increase in the fair value of investments | 2,700,000 |
+| Benefit payments | 4,100,000 |
+| Refunds of contributions to terminated members | 300,000 |
+| Administrative expenses | 250,000 |
+| Grizzly County's net pension liability, as employer, at June 30 | 12,000,000 |
+
+What amount should the pension trust fund report as the net increase in fiduciary net position for the year?
+
+- \$4,550,000
+  > This leaves out the \$2,700,000 increase in fair value. Investments are reported at fair value, and the change is part of net investment income, an addition.
+- \$6,650,000
+  > This leaves out the \$600,000 of employer contributions still receivable. Fiduciary funds use the accrual basis, so contributions legally due by year-end are additions even before they are received.
+- [o] \$7,250,000
+  > Additions of \$11,900,000 (contributions of \$7,400,000 and net investment income of \$4,500,000) less deductions of \$4,650,000 (benefits, refunds, and administrative expenses).
+- \$7,500,000
+  > This leaves out the \$250,000 of administrative expenses. Administrative costs paid from the plan are deductions, like benefits and refunds.
+
+Additions are \$5,000,000 + \$2,400,000 + \$1,800,000 + \$2,700,000 = \$11,900,000, and deductions are \$4,100,000 + \$300,000 + \$250,000 = \$4,650,000, so fiduciary net position increases by \$7,250,000. The county's \$12,000,000 net pension liability is its obligation as employer, reported in its own government-wide statements, not in the pension trust fund.
+
+</MultipleChoice>
+
+### Summary Journal Entries {/* #summary-journal-entries */}
 
 The year's activity can be summarized in three entries. Contributions were received in cash except for \$800,000 still due from the employer:
 
@@ -165,7 +235,7 @@ Dr. Administrative Expenses[ded] 300,000
 
 ---
 
-## Custodial Fund Example
+## Custodial Fund Example {/* #custodial-fund-example */}
 
 **Bear County** collects property taxes for three school districts. During the year it collects \$12,000,000 and distributes \$11,500,000 to the districts.
 
@@ -183,9 +253,26 @@ At year-end the fund holds \$500,000. How it is reported depends on whether the 
 
 Custodial funds that normally hold resources for three months or less may report their additions and deductions in total, as one line each, rather than in detail.
 
+<MultipleChoice>
+
+Grizzly County collects property taxes for two independent school districts and reports the activity in a custodial fund that held nothing at the start of the year. During the year it collected \$9,000,000 and remitted \$8,200,000. Of the \$800,000 it held at year-end, the districts had already requested \$500,000, which was due to them. The other \$300,000 will be released when each district files a disbursement request, which neither has done. What amount, if any, should the custodial fund report as net position restricted for other governments at year-end?
+
+- \$0
+  > This treats the custodial fund like the old agency fund, which reported only assets and offsetting liabilities. Under GASB 84, a liability arises only when an event compels the county to pay.
+- [o] \$300,000
+  > The \$300,000 will not be paid until the districts file requests, so nothing yet compels the county to pay it, and it is net position. The \$500,000 already requested is a liability.
+- \$500,000
+  > This reverses the two amounts. The districts' request for the \$500,000 is the event that makes it a liability; the \$300,000 still waits on their requests.
+- \$800,000
+  > This reports everything held as net position. The districts have demanded \$500,000, so the county must report it as a liability, due to other governments.
+
+Under GASB 84, a fiduciary fund recognizes a liability to its beneficiaries when an event has occurred that compels the government to disburse the resources: a demand for payment, or the absence of any further action, approval, or condition the beneficiary must meet. The districts' request makes the \$500,000 a liability. The \$300,000 still depends on the districts filing requests, so it is net position restricted for other governments. The statement of changes in fiduciary net position reports additions of \$9,000,000 and deductions of \$8,700,000, the amounts paid plus the amount now due.
+
+</MultipleChoice>
+
 ---
 
-## What Fiduciary Funds Do Not Include
+## What Fiduciary Funds Do Not Include {/* #what-fiduciary-funds-do-not-include */}
 
 | Item | Correct Fund or Reporting |
 |---|---|
@@ -195,9 +282,36 @@ Custodial funds that normally hold resources for three months or less may report
 | Pass-through grants in which the government has administrative or direct financial involvement | Governmental fund, usually a special revenue fund |
 | Resources held in trust for the government's own programs | Special revenue fund, or a permanent fund if only the earnings may be spent |
 
+<MultipleChoice>
+
+Grizzly County's accountant has listed these resources as candidates for the county's fiduciary fund statements at year-end:
+
+| Item | Net resources |
+|---|---:|
+| Pension plan for county employees, administered by the county through a qualifying trust | \$40,000,000 |
+| School districts' share of the county's investment pool, held in a qualifying trust | 12,000,000 |
+| The county's own share of the same investment pool | 8,000,000 |
+| A federal grant the county passes to nonprofits that it selects and monitors | 2,000,000 |
+| An endowment whose earnings, by the donor's terms, maintain county parks | 3,000,000 |
+
+What total fiduciary net position should Grizzly County report?
+
+- [o] \$52,000,000
+  > Only the pension plan (\$40,000,000) and the school districts' share of the pool (\$12,000,000) are held for others in qualifying trusts.
+- \$54,000,000
+  > This adds the pass-through grant. Because the county selects and monitors the recipients, it has administrative involvement, so the grant belongs in a governmental fund.
+- \$55,000,000
+  > This adds the park endowment. Its earnings support the county's own program, so it is a permanent fund, not a fiduciary fund.
+- \$60,000,000
+  > This adds the county's own share of the investment pool. Only the external participants' share is fiduciary; the county's share stays in its own funds.
+
+Fiduciary funds report resources a government holds for others. The pension plan belongs in a pension trust fund and the school districts' share of the pool in an investment trust fund, for a total of \$52,000,000. The county's own share of the pool stays in the funds that own it. A pass-through grant is fiduciary only when the government has no administrative or direct financial involvement, so this one goes in a governmental fund, usually a special revenue fund. Resources held for the government's own programs, where only the earnings may be spent, belong in a permanent fund.
+
+</MultipleChoice>
+
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Characteristic | Pension Trust | Investment Trust | Private-Purpose Trust | Custodial |
 |---|---|---|---|---|

@@ -1,3 +1,7 @@
+---
+uid: isc-business-process-models
+---
+
 # Business Process Models
 
 Every accounting process exists in two versions: the one in the documentation and the one people actually run. The flowchart says the accounts payable clerk matches every invoice to a purchase order and a receiving report; the clerk, short on time, matches only the large ones. A **business process model** is a picture of how a process is supposed to work: its steps, decisions, documents, data, and the people or systems that perform each step. Process owners read models to find waste, internal auditors and IT auditors to find missing controls, and external auditors to confirm their understanding of the processes that feed the financial statements.
@@ -12,17 +16,34 @@ This chapter follows one running case, the purchase-to-pay process at **Polar In
 
 ---
 
-## The Running Case
+## The Running Case {/* #the-running-case */}
 
 **Polar Inc.** runs its accounting in an ERP system. **Purchasing** sets up vendors in the vendor master file and issues purchase orders (POs), and **Receiving** records a receipt against the PO when goods arrive. **Accounts payable (AP)** records each vendor invoice and performs the **three-way match**, comparing the invoice with the PO and the receipt so that Polar pays only for goods it ordered and received, at the agreed price. AP handles about 1,500 invoices a month (18,000 a year), worth about \$7.8 million a month, and clerk time costs \$40 an hour. The next section draws one small piece of this process three ways: recording a vendor invoice and matching it before payment.
 
+<MultipleChoice>
+
+Polar Inc.'s ERP system receives a vendor invoice for 500 cartons at \$4.00 each, which agrees with the purchase order's quantity and price. Receiving recorded 450 cartons against the purchase order. Polar's policy sends any difference over 2% back to the buyer. Under the three-way match, what should happen to the invoice?
+
+- Pay it in full, because it agrees with the purchase order
+  > Agreement with the purchase order is only a two-way match. The three-way match also compares the invoice with what Receiving recorded.
+- Pay it in full, because the difference is within the 2% tolerance
+  > The 50-carton difference is 10% of the invoiced quantity (\$200 of a \$2,000 invoice), far over the 2% tolerance.
+- Pay for 450 cartons and close the rest of the purchase order
+  > Deciding how to settle the difference is the buyer's job once the exception is raised. The match itself only stops the invoice.
+- [o] Hold it as an exception and send it back to the buyer
+  > The invoice bills 50 more cartons than Receiving recorded, a 10% difference, so the match fails and the invoice goes to the buyer to resolve before payment.
+
+The three-way match compares the invoice with the purchase order (what Polar ordered, at what price) and with the receiving record (what actually arrived), so that Polar pays only for goods it ordered and received, at the agreed price. Here the price and the ordered quantity agree, but the invoice bills 500 cartons against 450 received: 50 cartons, or \$200, 10% of the \$2,000 invoice. The invoice fails the match and goes to the buyer, who may find a short shipment, a receipt not yet recorded, or a billing error.
+
+</MultipleChoice>
+
 ---
 
-## Three Ways to Draw a Process
+## Three Ways to Draw a Process {/* #three-ways-to-draw-a-process */}
 
 Each notation answers a different question, compared in a table at the end of this section. Mermaid, which draws this book's diagrams, has no BPMN and lacks a few flowchart symbols, so each key below says where a diagram approximates the standard.
 
-### Flowcharts
+### Flowcharts {/* #flowcharts */}
 
 A **flowchart** shows a process as steps connected by arrows, with the documents, records, and decisions along the way. A **document flowchart** follows documents as they move among departments, usually drawn with one column per department. A **system flowchart** shows inputs, computer processing, files, and outputs. Most flowcharts in audit files mix the two, as this one does.
 
@@ -47,7 +68,7 @@ flowchart TB
     C --> E{"Match?"}
     E -->|Yes| F[("Open<br/>payables")]
     E -->|No| G@{ shape: doc, label: "Exception<br/>report" }
-    G --> H[/"Buyer<br/>resolves"\]
+    G --> H[\"Buyer<br/>resolves"/]
     H --> C
     F --> I(("A"))
     classDef plain fill:transparent
@@ -56,7 +77,41 @@ flowchart TB
 
 The clerk keys each invoice (manual input), and the ERP system compares it with the PO and receipt data in its database (a process). Matched invoices go to the open payables file; mismatches print on an exception report, which the buyer resolves by hand before the invoice is matched again. Connector A continues on the cash disbursements flowchart. Every manual step is a chance for error and delay, and every arrow pointing back up the page is rework.
 
-### Data Flow Diagrams
+<MultipleChoice>
+
+A document flowchart of Panda Industries' payroll process shows the approved time cards flowing into an inverted triangle marked with the letter D. What does this symbol show?
+
+- [o] The time cards are filed away by date
+  > An inverted triangle is an offline file, where paper documents are kept, and the letter gives the filing order: A for alphabetical, N for numerical, and D for by date.
+- The time cards are destroyed after processing
+  > Flowcharts have no symbol for destruction marked D. The letter in an offline file shows how the documents are ordered.
+- The time cards go to a decision point
+  > A decision is drawn as a diamond that holds a question, not as an inverted triangle.
+- The time cards are keyed into a database
+  > Keying data is a manual input, drawn as a shape with a sloped top, and a database is drawn as a cylinder.
+
+Each flowchart symbol has one meaning: a document has a wavy bottom, a manual input a sloped top, a computer process is a rectangle, a manual operation a trapezoid, a decision a diamond, a database a cylinder, and an offline file an inverted triangle marked A, N, or D for alphabetical, numerical, or date order. Panda's approved time cards are filed on paper in date order. For an auditor, the symbol says where the evidence is kept and how it is arranged, which is where a test of time card approval would select its sample.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp.'s receiving clerk counts each delivery by hand and then types the quantities into the receiving screen of the ERP system, which updates the purchase order. In a flowchart of the receiving process, which symbol should represent the clerk's typing of the quantities?
+
+- A rectangle, for a process performed by the computer
+  > A rectangle is a step the computer performs, such as the ERP updating the purchase order. Typing is done by a person.
+- A trapezoid, for an operation performed by hand
+  > A trapezoid is a manual operation with no data entry, such as counting the delivery. Keying the count into the system is a different step.
+- A shape with a wavy bottom, for a document
+  > The document symbol shows a document, such as a packing slip. The clerk is entering data, not producing a document.
+- [o] A shape with a sloped top, for manual input
+  > Manual input is data keyed in by a person, which is exactly what the clerk does at the receiving screen.
+
+Each flowchart symbol has one meaning. The clerk's count is a manual operation (a trapezoid), typing the count into the ERP is a manual input (a shape with a sloped top), and the ERP's update of the purchase order is a computer process (a rectangle). The distinction matters to a reviewer: every manual input is a point where data can be keyed wrong, so it is the natural place to look for an input control, or for a way to capture the data electronically, such as scanning bar codes.
+
+</MultipleChoice>
+
+### Data Flow Diagrams {/* #data-flow-diagrams */}
 
 A **data flow diagram (DFD)** shows how data moves, not the order in which things happen. It has only four elements:
 
@@ -90,7 +145,41 @@ flowchart LR
 
 Every data flow starts or ends at a process, so data never moves directly between two entities, two data stores, or an entity and a data store. A process with inputs but no output is a **black hole**, and one with outputs but no inputs is a **miracle**; either is an error in the diagram or a sign of a pointless step. Because a DFD shows no sequence or decisions, it cannot show whether the match comes before payment or whether anyone approves anything. Use a flowchart or BPMN diagram for control questions, and a DFD to see what data each process uses and where it is kept.
 
-### BPMN Diagrams
+<MultipleChoice>
+
+Grizzly Inc.'s context diagram for payroll shows one process, numbered 0, receiving time data from employees and sending paychecks to employees and a quarterly tax return to the IRS. Its level 0 diagram opens that process into four processes and two data stores, but no data flow to the IRS appears anywhere on it. Which rule does the level 0 diagram break?
+
+- Every process must produce at least one data flow as output
+  > A process with inputs and no output is a black hole. The facts show a flow missing from the diagram as a whole, not a particular process without output.
+- Every process must receive at least one data flow as input
+  > A process with outputs and no inputs is a miracle. Nothing in the facts describes a process without inputs.
+- [o] Lower levels must match the context diagram's flows
+  > Balancing requires the level 0 diagram to keep the context diagram's inputs from and outputs to external entities. The tax return to the IRS has disappeared.
+- Every data flow must start or end at a numbered process
+  > This rule stops data moving directly between entities and data stores. The problem here is a flow that is missing, not one drawn between the wrong elements.
+
+A context diagram shows the whole process as one process and marks the system boundary: what comes in from external entities and what goes out to them. Each lower level opens a process into smaller processes and data stores, but it must keep the same flows across that boundary, a rule called balancing. Grizzly's level 0 diagram has lost the tax return to the IRS, so either the diagram is incomplete or the process that prepares the return is missing. The reviewer should find out which before relying on the diagram.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+A draft level 0 data flow diagram of Polar Inc.'s accounts payable process shows an arrow labeled "Invoice" running from the external entity Vendor straight into the data store D2 Open payables, with no process between them. What should the reviewer conclude?
+
+- The diagram is correct, because a vendor may send data to a data store
+  > Data never moves directly between an entity and a data store. Something must receive the invoice and write it to the store, and in a DFD that is a process.
+- The level 0 diagram no longer balances with its context diagram
+  > Balancing compares the flows that cross the boundary. The invoice still comes from the vendor, so the boundary flows can still match.
+- [o] A process that records the invoice is missing between the two
+  > Every data flow starts or ends at a process. The diagram needs a process, such as "1 Record invoice," that receives the invoice and writes it to D2.
+- D2 is a black hole, because data flows in but none flows out
+  > A black hole is a process with inputs and no output, not a data store. The problem here is the missing process.
+
+In a DFD, every data flow starts or ends at a process, so data never moves directly between two entities, two data stores, or an entity and a data store. An arrow from the vendor into D2 skips the work that turns an invoice into payables data, such as checking the vendor and keying or capturing the invoice. The reviewer should add the missing process, which is also where the input controls over invoices belong.
+
+</MultipleChoice>
+
+### BPMN Diagrams {/* #bpmn-diagrams */}
 
 **Business Process Model and Notation (BPMN)** is a standard maintained by the Object Management Group and also published as an ISO standard. Many process-mapping and workflow tools use it.
 
@@ -133,7 +222,41 @@ flowchart LR
 
 The vendor is its own pool, so its invoice arrives by a message flow that triggers the start event, and sequence flows carry the work between lanes to the end event. Lanes are what make BPMN useful to an auditor: each activity sits in the lane of the role that performs it, so who does what, and whether one role does too much, is visible at a glance. Because Mermaid has no BPMN, this diagram is an approximation: the pool and lanes are boxes Mermaid arranges as it likes rather than parallel bands, the message flow is dotted without its starting circle, and the gateway's question sits inside the diamond instead of beside an X.
 
-### Which Notation Answers Which Question
+<MultipleChoice>
+
+Bear Co. is drawing its order-to-cash process in BPMN. Bear Co. is one pool, with lanes for sales, the warehouse, and billing, and each customer is drawn as a separate pool. How should the diagram show a customer's purchase order arriving at Bear's sales lane?
+
+- As a sequence flow, a solid arrow into the sales lane
+  > Sequence flows show the order of activities within one pool. The customer is a separate participant, so its communication with Bear is not a sequence flow.
+- As a gateway, a diamond marked X where the order enters
+  > A gateway marks a point where the flow splits or merges, such as a decision. It does not show communication between participants.
+- As a data flow, an arrow labeled with the document's name
+  > Data flows belong to data flow diagrams. BPMN shows communication between participants in a different way.
+- [o] As a message flow, a dashed arrow between the pools
+  > Communication between pools is a message flow, drawn as a dashed arrow that starts from a small circle. It can trigger the start event in Bear's sales lane.
+
+In BPMN, a pool is a participant and a lane is a role within it. Within a pool, sequence flows (solid arrows) carry the work from activity to activity; between pools, message flows (dashed arrows starting from a small circle) show communication. The customer's purchase order crosses from the customer's pool to Bear's, so it is a message flow, and it triggers the start event in the sales lane. Because message flows mark everything that crosses the boundary between Bear and outsiders, they show an auditor where data enters the process and needs input controls.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Cub Supply Inc.'s BPMN diagram of cash receipts has three lanes. The mailroom lane holds "Open mail." The accounts receivable clerk's lane holds "List checks received," "Post payments to customer accounts," and "Prepare and take the bank deposit." The controller's lane holds "Reconcile the bank account." Which change best addresses the risk the diagram reveals?
+
+- [o] Move listing and depositing the checks out of the clerk's lane
+  > The clerk now has custody of the checks and also records the payments, so the clerk could keep a check and hide it by posting later receipts to that customer's account. Giving custody to someone independent of the records separates the duties.
+- Have the controller reconcile the bank account weekly, not monthly
+  > A more frequent reconciliation finds bank errors sooner, but the bank would still agree with the deposits the clerk chose to make. The conflict in the clerk's lane remains.
+- Add a gateway that sends payments over \$10,000 to the controller
+  > Routing large payments for review does nothing about smaller ones, and the clerk would still handle both the checks and the records.
+- Merge the mailroom lane into the clerk's lane so one role owns receipts
+  > Merging the lanes concentrates even more duties in one role, which makes the conflict worse.
+
+In BPMN, each activity sits in the lane of the role that performs it, so one lane holding custody of an asset and the records for it shows a segregation of duties conflict at a glance. Cub's clerk lists and deposits the checks (custody) and posts them to customer accounts (recording), the setup for lapping, where one customer's payment is stolen and covered with the next customer's. The fix is to have the mailroom, or a cashier independent of accounts receivable, list the checks and make the deposit, to have the clerk post from that list, and to have someone independent compare the list, the deposit, and the postings.
+
+</MultipleChoice>
+
+### Which Notation Answers Which Question {/* #which-notation-answers-which-question */}
 
 | Question | Best notation |
 |---|---|
@@ -143,9 +266,45 @@ The vendor is its own pool, so its invoice arrives by a message flow that trigge
 | What data does each process read and write, and where is it kept? | DFD |
 | What crosses the boundary between the company and outsiders? | DFD context diagram, or BPMN message flows |
 
+A review often uses more than one model, each for the question it answers best. A DFD at level 0 or below shows every data store each process reads and writes, which makes it the starting point for planning tests of who can reach the data; the context diagram above it, with the whole process as one process, is too coarse to show any stores. A document flowchart traces each copy of a form from the department that prepares it to every department that receives it, down to the file where it ends. A flowchart or BPMN diagram then shows where the approvals and checks fall in the sequence, and a narrative fills in what no diagram shows, such as how an exception is resolved.
+
+<MultipleChoice>
+
+Polar Inc.'s IT auditor is planning tests of who can read and change payroll data. She first needs a model that shows each payroll process, the data stores it reads from and writes to, and the external entities that send or receive data. Which model should she start from?
+
+- A context diagram of payroll
+  > A context diagram shows payroll as a single process with the entities around it. It marks the boundary but shows no data stores.
+- [o] A level 0 data flow diagram of payroll
+  > A level 0 DFD opens payroll into its main processes and shows each data store they read and write, along with the external entities.
+- A document flowchart of payroll
+  > A document flowchart follows documents between departments. It does not map each process to the data stores it uses.
+- A BPMN diagram with a lane for each payroll role
+  > BPMN lanes show who performs each activity and in what order. That helps with segregation of duties, but the auditor's first need is the data each process uses.
+
+A data flow diagram shows what data each process reads and writes and where that data is kept, which is what the auditor needs to decide which data stores, and which programs and users that reach them, to test. The context diagram is the top level of the same notation, but it shows payroll as one process with no stores. Flowcharts and BPMN diagrams show sequence and roles, which the auditor will need later to see where the controls fall.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co.'s auditor wants to see what happens to each copy of the three-part receiving report: who prepares it, which departments receive a copy, and where each copy is filed and in what order. Which model shows this best?
+
+- A system flowchart of the receiving system
+  > A system flowchart shows inputs, computer processing, files, and outputs. It follows data through the computer, not copies of a form between departments.
+- A level 0 data flow diagram of purchasing
+  > A DFD shows data moving between processes and data stores, with no departments and no filing. It cannot show where each copy goes.
+- A BPMN diagram with message flows between pools
+  > Message flows show communication between participants, such as Bear and a vendor. The receiving report moves among departments inside Bear.
+- [o] A document flowchart in department columns
+  > A document flowchart follows documents among departments, usually one column each, and its offline file symbols, marked A, N, or D, show where and in what order each copy is filed.
+
+A document flowchart is built for this job. It traces each document, and each copy of a multipart form, from the department that prepares it to every department that receives it, ending in an offline file marked for alphabetical, numerical, or date order. The auditor sees at once which department holds each copy as evidence, and whether any copy goes to a department that never uses it, a candidate for elimination.
+
+</MultipleChoice>
+
 ---
 
-## Reading a Model for Improvements
+## Reading a Model for Improvements {/* #reading-a-model-for-improvements */}
 
 To investigate a model, ask of each step whether it adds value, whether it is controlled, and whether it could be done faster, cheaper, or with less risk. The middle column of this checklist says how each problem shows on the page, because on the exam the diagram may be all you have.
 
@@ -164,13 +323,47 @@ To investigate a model, ask of each step whether it adds value, whether it is co
 
 The checklist already raises two questions about the diagrams above. The flowchart's loop from the buyer back to the match is rework: if 225 of the 1,500 invoices a month (15%) fail the first match, someone should ask why (out-of-date PO prices? partial shipments?) instead of simply staffing the exception queue. And the DFD shows that recording an invoice reads the vendor master file, so whoever can change that file can change whom Polar pays. No diagram shows who that is. The walkthrough must find out, judged against [segregation of duties](../../aud/internal-control/coso-framework.md#segregation-of-duties): authorization, recording, and custody kept apart.
 
+<MultipleChoice>
+
+Kodiak Corp.'s flowchart of its billing process shows the warehouse system recording each shipment and printing a packing slip. A billing clerk then keys the customer, items, and quantities from the packing slip into the ERP system to create the invoice, and a supervisor reviews a sample of the invoices each week for keying errors. Which change addresses the root cause of the keying errors?
+
+- Have the supervisor review every invoice instead of a sample
+  > A full review would catch more errors, but it adds cost and leaves the cause in place: data that already exists electronically is still keyed by hand.
+- [o] Send shipment data from the warehouse system to the ERP electronically
+  > The flowchart shows manual input of data that already exists in the warehouse system. Capturing it once and passing it to the ERP removes the keying, and with it the keying errors.
+- Add a second billing clerk so that invoices are keyed faster
+  > More staff relieves a bottleneck, but a second clerk would make the same kind of keying errors.
+- Stop printing packing slips and have the clerk key from the warehouse screen
+  > Changing the source the clerk reads from does not change how invoice data reaches the ERP. The data would still be keyed by hand.
+
+On a flowchart, manual re-keying shows as a manual input of data that already exists electronically, and the typical improvement is to capture the data once. An interface from the warehouse system to the ERP, with record counts reconciled between the two systems, removes the keying cost and the errors it causes, and lets the supervisor's review move to the interface's exceptions. Reviewing more invoices, adding staff, or changing the document the clerk reads from treats the symptom and leaves the root cause in place.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc.'s flowchart of its weekly vendor payment run shows every approved invoice flowing to one treasury analyst, who builds the payment file and uploads it to the bank portal, where the treasurer approves the batch. No other person or path appears. When the analyst was out sick for a week, vendors were paid late and Grizzly lost early-payment discounts. Which improvement does the model point to?
+
+- Add an approval of each invoice before it reaches the analyst
+  > The invoices are already approved, and the treasurer approves the batch. The problem is not a missing control but a path that depends on one person.
+- [o] Train a backup and document how to build and upload the file
+  > One person on the only path is a single point of failure. A trained backup and a documented procedure keep payments moving when the analyst is away.
+- Route the invoices to the analyst by amount, largest first
+  > Routing work by rules relieves a bottleneck, where too much work reaches one step. Here the work stops entirely when the one person is absent.
+- Eliminate the payment file and pay every vendor by check
+  > Eliminating a step makes sense only when it adds nothing. Payments are essential, and checks would still need someone to prepare them.
+
+Reading a model means asking of each step whether it adds value, whether it is controlled, and whether it could be done with less risk. One person on the only path, with no backup anywhere on the diagram, is a single point of failure, and the late payments and lost discounts show its cost. The usual improvements are to cross-train a backup and document the procedure, while keeping the treasurer's approval so that whoever builds the file still cannot approve the batch.
+
+</MultipleChoice>
+
 ---
 
-## Reconciling the Observed Process to the Documented Process
+## Reconciling the Observed Process to the Documented Process {/* #reconciling-the-observed-process-to-the-documented-process */}
 
 Documentation drifts: people leave, systems change, volume grows, and shortcuts become habits. The reconciliation task compares the process as it really runs (its steps, information, documents, tools, and technology) with the documented process, whether that is a flowchart, a business process diagram (often in BPMN), or a **narrative** that describes the steps, controls, and people in words.
 
-### The Walkthrough
+### The Walkthrough {/* #the-walkthrough */}
 
 The tool is a **walkthrough**, following a transaction through the process from start to finish. The reviewer:
 
@@ -183,7 +376,41 @@ Inquiry alone is not enough, because people describe a process the way it is sup
 
 Record each difference as a row of a **reconciliation table**: the documented step (with a reference), the observed step and the evidence seen, the difference, its cause (ask; do not guess), the risk it creates, its classification, and a recommendation with an owner. When the table gets too wide, keep cause, risk, and recommendation in notes numbered to match the rows, as the case below does.
 
-### Deciding What Each Difference Means
+<MultipleChoice>
+
+During a walkthrough of Panda Industries' sales process, the billing supervisor explains that the ERP system blocks any order that would take a customer over its credit limit until the credit manager approves it in the system. Which step would best confirm that the process works as she describes?
+
+- [o] Trace an actual over-limit order through the ERP and inspect its approval
+  > Tracing a real over-limit order shows whether the system blocked it and whether the credit manager's approval was recorded before release, which is evidence of what actually happens.
+- Ask the credit manager to describe the approval process in the same detail
+  > A second description corroborates the first, but both are still inquiry, and people describe a process the way it is supposed to work.
+- Read the narrative to see whether it describes the block in the same way
+  > The narrative is the documentation being reconciled. Agreement between the supervisor and the narrative says nothing about what the system does.
+- Obtain a signed statement from the supervisor that the block works
+  > A signed statement is written inquiry. It adds formality, not evidence of how the system behaves.
+
+Inquiry alone is not enough in a walkthrough, because people describe a process the way it is supposed to work. The reviewer selects a real transaction, here an order that took a customer over its limit, and traces it through the system, inspecting the block, the approval, and who released the order. That shows the control has been implemented. Whether it operated all year needs more testing, such as testing the system's configuration and the IT general controls that keep it from changing.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc.'s internal auditors plan a walkthrough of accounts payable. Invoices under \$10,000 are paid after the ERP's automatic match; invoices of \$10,000 or more also need the AP manager's approval in the ERP; and invoices for services, which have no purchase order, are approved by the requesting department's head by email. Which selection best suits the walkthrough?
+
+- The single largest invoice paid during the year
+  > One invoice follows only one path. The largest invoice shows nothing about invoices under \$10,000 or about service invoices approved by email.
+- [o] One invoice from each of the three paths, traced to payment
+  > A walkthrough traces a real transaction for each significant variation of the process, so each path, with its own controls, is seen at least once.
+- A random sample of 25 invoices from the year, tested for approval
+  > Testing a sample over the period is a test of operating effectiveness, which comes after the walkthrough. A random sample may also miss the service invoices entirely.
+- Every invoice of \$10,000 or more paid during the last month
+  > This covers only one path, and it tests many items of that path rather than showing how each path works.
+
+A walkthrough selects a real transaction, or one for each significant variation, and traces it from initiation through processing, recording, and reporting. Polar's invoices take three paths, each with different controls: a match only, a match plus the manager's approval in the ERP, and an emailed approval with no match at all. One invoice from each shows how every path works and whether its controls are in place. The service invoices deserve particular attention, because nothing in the system records their approval.
+
+</MultipleChoice>
+
+### Deciding What Each Difference Means {/* #deciding-what-each-difference-means */}
 
 Not every difference is a problem, and problems differ in kind. Two questions sort them. Does the difference affect a control, a step that prevents or detects an error or fraud? If it does, would the control as documented address the risk if people performed it?
 
@@ -198,13 +425,64 @@ A control gap is a deficiency in **design** and a deviation a failure in **opera
 
 **Example:** Polar Inc.'s internal auditors walk through purchasing and find three differences. The flowchart requires a purchasing manager's approval for POs over \$20,000, but a buyer issued a \$24,000 PO on her own authority while the manager was on leave: a **deviation**. Neither the flowchart nor the buyers look for a large purchase split into several POs under \$20,000: a **control gap**, which a monthly report of same-day POs to one vendor would close. And the flowchart shows paper requisitions, but since 2025 requisitions have been approved in ERP workflow, a stronger control: a **documentation update**.
 
-### What a Walkthrough Does Not Show
+<MultipleChoice>
+
+Panda Industries' payroll narrative states that only the human resources department can add employees to the employee master file. During a walkthrough, the IT auditor inspects the system's access listing and finds that the payroll clerk's role can also add employees. The clerk says she has never used that ability, and the year's change log confirms that HR added every new employee. How should the auditor classify this difference?
+
+- [o] A control gap, because the restriction was never set up in the system
+  > The narrative describes a restriction the system does not enforce, so there is nothing to perform and nothing to stop the clerk from adding a fictitious employee. That is a design problem, whether or not she has used the access.
+- A deviation, because the clerk's role does not match the documented policy
+  > A deviation is a well-designed control that was not performed. Here the control itself does not exist in the system, which is a design problem.
+- A documentation update, because no unauthorized employee was ever added
+  > A documentation update fits a process that changed for an acceptable reason with the risk still covered. The risk of a fictitious employee is not covered.
+- No difference, because the clerk has not used the access to add employees
+  > The difference lies between the documented control and the system as it is set up. Unused access is still a risk, because nothing stops it from being used.
+
+Two questions sort a difference: does it affect a control, and would the control as documented address the risk if people performed it? Here the documented control, restricting additions to HR, was never put in place, so there is nothing to perform: a control gap, a deficiency in design. Because the payroll clerk can also enter hours and run payroll, she could add and pay a ghost employee. The clean change log shows that the gap has not been used, which matters for what to test, but it does not close the gap. The auditor would recommend removing the right from the payroll role and having someone independent review the employee master change log.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co.'s payroll narrative says the payroll supervisor reviews the payroll register before each payroll is released. In a walkthrough, the auditor watches her review it as described. The register she reviews shows only total hours and total pay for each department, not amounts for each employee, so an added employee or a changed pay rate would not stand out. How should the auditor classify this finding?
+
+- A deviation, because the review does not work as the narrative intends
+  > A deviation is a well-designed control that is not performed, or not performed as designed. The supervisor performs the review exactly as designed.
+- [o] A control gap, because the review would fail even when performed
+  > As designed, the review cannot detect an added employee or a changed rate. A control that would fail even when performed perfectly is a deficiency in design.
+- A documentation update, because the register's format has changed
+  > Nothing suggests the format changed, and a documentation update applies only when the risk is still covered. Here it is not.
+- An inefficiency, because the review takes time and adds no control
+  > An inefficiency is a step with no control purpose. This review is meant to be a control but is designed badly, which calls for a redesign rather than removal.
+
+Two questions sort a finding: does it affect a control, and would the control as documented address the risk if people performed it? The supervisor's review is a control and is performed, but a register of department totals cannot reveal a ghost employee or a raised rate, so the control would fail even when performed perfectly: a control gap. The fix is a redesign, such as a report each period of changes to employee master data and pay rates, reviewed by someone independent of payroll.
+
+</MultipleChoice>
+
+### What a Walkthrough Does Not Show {/* #what-a-walkthrough-does-not-show */}
 
 A walkthrough shows how a process works and whether a control has been implemented. It does not show that the control operated throughout a period: one invoice matched correctly in November says nothing about the other 17,999 that year. That takes testing a sample over the period, or testing an automated control along with the IT general controls that keep it from changing. A walkthrough that finds a deviation, though, already shows the control failed at least once; the next question is how often.
 
+<MultipleChoice>
+
+In a walkthrough of Grizzly Inc.'s purchasing process, the auditor traces one \$32,000 purchase order and finds that the buyer issued it without the purchasing manager's approval, which the narrative requires for orders over \$25,000. The buyer says the manager was traveling that week. What should the auditor conclude from the walkthrough?
+
+- The control operated all year apart from this one order
+  > One order says nothing about the rest of the year. A walkthrough cannot show how a control operated throughout a period, in either direction.
+- The control was never put in place at all, so this is a control gap
+  > Nothing suggests the approval step is missing from the process; the buyer skipped it because the manager was away. Skipping a well-designed control is a deviation, not a gap.
+- [o] The control failed at least once, and its frequency needs testing
+  > A walkthrough that finds a deviation already shows the control failed once. The next question is how often, which takes testing a sample of large orders over the period.
+- The deviation is isolated, because the buyer gave a reason for it
+  > A reason explains a deviation; it does not make it isolated. The manager may travel often, and other buyers may skip the approval too.
+
+A walkthrough shows how a process works and whether a control has been implemented; it does not show that a control operated throughout a period. Finding a deviation changes the question: the control failed at least once, so the auditor needs to know how often, by selecting orders over \$25,000 from the whole period and checking each for the manager's approval. The cause matters too. If the manager's travel regularly stalls approvals, a delegate with approval authority in the system would fix it.
+
+</MultipleChoice>
+
 ---
 
-## Choosing Improvements
+## Choosing Improvements {/* #choosing-improvements */}
 
 Once the problems are known, the Application task asks what to change. Consider the options roughly in this order:
 
@@ -222,7 +500,41 @@ Once the problems are known, the Application task asks what to change. Consider 
 | Outsource | Due diligence and service levels; a SOC 1® Type 2 report; the [complementary user entity controls](../soc-engagements/planning-and-performing-soc-engagements.md#complementary-user-entity-controls-cuecs) it assumes |
 | Change systems | Project governance, testing, controls over data conversion, review after go-live |
 
-### Comparing Costs and Benefits
+<MultipleChoice>
+
+Bear Co. plans to outsource payroll processing to a service organization, which will calculate pay, file payroll tax returns, and send direct deposits. Bear's management, and its external auditor, want to rely on the provider's controls over payroll throughout the year. Which report should Bear obtain from the provider?
+
+- A SOC 1® Type 1 report on the design of the provider's controls as of a date
+  > A Type 1 report covers only the design and implementation of controls as of a date. Relying on controls throughout the year requires evidence that they operated effectively over a period.
+- [o] A SOC 1® Type 2 report on the provider's controls over a period
+  > A SOC 1® report covers controls relevant to user entities' financial reporting, and a Type 2 report adds tests of their operating effectiveness over a period, which reliance on the payroll controls needs.
+- A SOC 2® Type 2 report on the provider's security and availability controls
+  > SOC 2® reports address the Trust Services categories, such as security and availability, not controls relevant to financial reporting. Payroll expense and liabilities call for a SOC 1® report.
+- A SOC 3® report on the provider's controls, for general distribution
+  > A SOC 3® report is a general-use summary of a SOC 2® examination. It covers the Trust Services categories, not financial reporting, and gives no detailed tests of controls.
+
+Outsourcing moves the process but not the responsibility for it. For a process that feeds the financial statements, such as payroll, Bear needs a SOC 1® report, which covers controls relevant to financial reporting, and a Type 2 report, which adds tests of operating effectiveness over a period rather than design as of a date. Bear must also perform the complementary user entity controls the report assumes, such as approving the pay changes it sends to the provider and reviewing each payroll register, and it should monitor the provider's service levels.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp. is considering robotic process automation (RPA) for four tasks. For which task is RPA best suited?
+
+- Deciding which disputed customer charges deserve a credit
+  > Judging disputes calls for case-by-case judgment. A bot follows fixed rules and cannot weigh the facts of each dispute.
+- Matching invoices to purchase orders, which the ERP's own match can do
+  > When the system of record can do the work itself, configuring it is better than adding a bot to maintain. The control then lives in the ERP, with its audit trail.
+- Keying data from a vendor portal whose screens change every month
+  > A bot reads screens the way a person does, so it breaks when the screens change. Monthly changes would mean constant rework.
+- [o] Copying daily rates from a carrier's site that offers no interface
+  > The task is repetitive, rule-based, and stable, and it moves data between systems that cannot be connected directly, which is the work RPA suits.
+
+RPA bots perform repetitive, rule-based tasks through screens and files the way a person would, and they suit stable, high-volume work between systems that cannot be connected directly. They are poor choices for work that needs judgment, for screens that change often, and for work the system of record can do itself, where configuring the ERP keeps the control in the system with its audit trail. Even a well-chosen bot needs controls of its own: its own least-privilege account, change management over its rules, and monitoring of its output and exceptions.
+
+</MultipleChoice>
+
+### Comparing Costs and Benefits {/* #comparing-costs-and-benefits */}
 
 Suppose Polar Inc. wants to cut the cost of entering and matching its 18,000 invoices a year. Done by hand as documented, entry takes 5 minutes an invoice and the match 6 more: 3,300 hours a year, or \$132,000 at \$40 an hour. Three options are on the table:
 
@@ -239,13 +551,67 @@ Suppose Polar Inc. wants to cut the cost of entering and matching its 18,000 inv
 
 Annual cost is clerk hours at \$40 plus the option's fees; the 3-year net benefit is three years of savings less the one-time cost. All three pay back within six months (A in 4.9, B in 5.3, C in 3.6), so payback does not decide. Option B saves the most, and it alone captures each invoice once and keeps the match, the approval, and their evidence in the ERP system. Option A leaves the keying and adds a bot to maintain that does what the ERP can do itself. Option C saves less and makes Polar depend on a provider whose controls it must still monitor. Exam questions rarely turn on arithmetic alone: the best answer usually removes the root cause and keeps the control in the system of record, with the new controls the change requires.
 
+<MultipleChoice>
+
+Grizzly Inc.'s accounts payable clerks key and match 12,000 vendor invoices a year, worth about \$9,600,000, at 8 minutes an invoice and \$45 an hour. Grizzly is considering its ERP system's invoice-capture module. With it, clerks would check the captured data at 1 minute an invoice and resolve the 15% of invoices that fail the automatic match at 6 minutes each. The module costs \$30,000 to set up and \$12,000 a year. What is the module's 3-year net benefit?
+
+- [o] \$98,700
+  > Today the work takes 1,600 hours, or \$72,000 a year. With the module it takes 380 hours (\$17,100) plus the \$12,000 fee, or \$29,100. Three years of \$42,900 savings, less the \$30,000 setup cost, is \$98,700.
+- \$123,000
+  > This leaves out the 1,800 invoices that fail the match and the 180 hours a year spent resolving them, which overstates each year's saving by \$8,100.
+- \$128,700
+  > This is three years of savings without subtracting the \$30,000 setup cost.
+- \$134,700
+  > This leaves out the module's \$12,000 annual fee, so each year's saving is \$54,900 instead of \$42,900.
+
+| Item | Hours a year | Annual cost |
+|---|---:|---:|
+| Today: 12,000 invoices × 8 minutes | 1,600 | \$72,000 |
+| Check captured data: 12,000 × 1 minute | 200 | 9,000 |
+| Resolve exceptions: 1,800 × 6 minutes | 180 | 8,100 |
+| Module fee | | 12,000 |
+| With the module | 380 | \$29,100 |
+
+The annual saving is \$72,000 - \$29,100 = \$42,900, so the 3-year net benefit is 3 × \$42,900 - \$30,000 = \$98,700, and the setup cost pays back in about 8.4 months. The invoice value does not enter the calculation. Beyond the numbers, the module captures each invoice once and keeps the match in the system of record, but it needs controls of its own: change management over its tolerance and matching rules, and someone who works the exception queue.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries spends \$120,000 a year to process vendor invoices by hand. It is comparing two improvements:
+
+| Option | One-time cost | Annual cost after the change |
+|---|---:|---:|
+| RPA bot | \$10,000 | \$80,000 |
+| ERP invoice-capture module | 60,000 | 50,000 |
+
+Which option has the shorter payback period, and which has the higher 3-year net benefit, respectively?
+
+- ERP invoice-capture module; ERP invoice-capture module
+  > The module saves more each year (\$70,000 against \$40,000), but its \$60,000 cost takes about 10.3 months to recover, against 3 months for the bot. A larger saving does not mean a faster payback.
+- ERP invoice-capture module; RPA bot
+  > This reverses both comparisons. The bot pays back faster (3 months against about 10.3), and the module's 3-year net benefit is higher (\$150,000 against \$110,000).
+- [o] RPA bot; ERP invoice-capture module
+  > The bot recovers its \$10,000 from \$40,000 of annual savings in 3 months, against about 10.3 months for the module. Over three years, though, the module nets \$150,000 against the bot's \$110,000.
+- RPA bot; RPA bot
+  > The bot's low cost gives it the faster payback, but its smaller annual saving leaves it behind over three years: \$110,000 against the module's \$150,000.
+
+| Option | Annual saving | Payback | 3-year net benefit |
+|---|---:|---:|---:|
+| RPA bot | \$40,000 | 3.0 months | \$110,000 |
+| ERP invoice-capture module | 70,000 | 10.3 months | 150,000 |
+
+Each annual saving is \$120,000 less the option's annual cost. Payback is the one-time cost divided by the annual saving (\$10,000 ÷ \$40,000 × 12 = 3.0 months; \$60,000 ÷ \$70,000 × 12 = 10.3 months), and the 3-year net benefit is three years of savings less the one-time cost. Payback measures only how fast the one-time cost comes back and ignores everything after that, so the two measures can disagree. When both options pay back within a year, the net benefit and the qualitative questions, such as whether the change removes the root cause and keeps the control in the system of record, decide; here both favor the module.
+
+</MultipleChoice>
+
 ---
 
-## Case: Polar Inc. Purchase to Pay
+## Case: Polar Inc. Purchase to Pay {/* #case-polar-inc-purchase-to-pay */}
 
 In November 2026, Polar Inc.'s internal audit team, joined by an IT auditor, walks through accounts payable to reconcile the process to its documentation and recommend improvements. Try the reconciliation yourself before reading the solution.
 
-### The Documented Process
+### The Documented Process {/* #the-documented-process */}
 
 Polar Inc.'s narrative, last revised in February 2025, reads:
 
@@ -272,7 +638,7 @@ flowchart TB
     end
     subgraph MGT["AP manager and controller"]
         M1["Manager<br/>approves<br/>in ERP"]
-        M2[/"Controller<br/>signs check"\]
+        M2[\"Controller<br/>signs check"/]
         M2 --> M3@{ shape: doc, label: "Check to<br/>vendor" }
     end
     VM --> A2
@@ -287,7 +653,24 @@ flowchart TB
     style MGT fill:transparent
 ```
 
-### The Walkthrough Notes
+<MultipleChoice>
+
+Under the documented process in Polar Inc.'s narrative, which step is designed to prevent an AP clerk from redirecting a vendor's payments to her own bank account?
+
+- [o] Step 1, under which only the vendor master team changes vendor details
+  > Bank accounts are kept in the vendor master file. Step 1 leaves changes to the vendor master team, which verifies them by calling the vendor back, and gives AP staff view-only access.
+- Step 4, under which the clerk matches every invoice to the PO and receipt
+  > The match compares quantities and prices. It does not look at where the payment will go, so a changed bank account passes it.
+- Step 5, under which the AP manager approves invoices over \$10,000
+  > The manager approves the invoice, not the vendor's bank details, and invoices of \$10,000 or less need no approval at all.
+- Step 7, under which the AP subledger is reconciled to the general ledger
+  > Payments sent to a redirected account are still recorded in both ledgers, so the reconciliation would agree.
+
+The risk of redirected payments sits in the vendor master file, where bank accounts are kept, so the control must sit there too: changes made only by the vendor master team, verified by a callback to a number already on file, with AP limited to view-only access. That keeps the duty of changing whom Polar pays apart from recording and releasing invoices. The walkthrough notes test whether this design was actually put in place.
+
+</MultipleChoice>
+
+### The Walkthrough Notes {/* #the-walkthrough-notes */}
 
 The team traced a \$14,600 invoice from Ursa Packaging LLC and a \$1,250 invoice from Kodiak Freight on November 17-19, 2026:
 
@@ -298,7 +681,24 @@ The team traced a \$14,600 invoice from Ursa Packaging LLC and a \$1,250 invoice
 5. Asked to observe check signing, the controller said Polar stopped writing checks in March 2026 and pays every vendor by ACH. Each Thursday a treasury analyst exports the ERP's payment file to a shared folder and uploads it to the bank portal, where the treasurer approves the batch (the bank requires a second user). The team observed the November 19 run. No one compares the portal's batch total with the ERP payment proposal.
 6. The October reconciliation of the AP subledger to the general ledger was prepared, reviewed, and agreed.
 
-### Solution: The Reconciliation
+<MultipleChoice>
+
+Compare step 6 of Polar Inc.'s narrative with walkthrough note 5. How should the team classify the change from checks signed by the controller to ACH payments that the treasurer approves in the bank portal?
+
+- A deviation, because the controller no longer signs checks
+  > A deviation is a control that should have been performed and was not. The checks no longer exist, so there is nothing for the controller to sign.
+- A control gap, because payments are no longer approved by anyone
+  > Payments are still approved: the treasurer approves each batch in the bank portal, and the bank requires a second user.
+- [o] A documentation update, because a new process replaced the old one
+  > The process changed for an acceptable reason, and a new approval covers the payment risk, so the documentation must be updated and the new control assessed and tested.
+- An inefficiency, because uploading the file adds a step to the process
+  > An inefficiency is a step with no control purpose. The upload and the treasurer's approval are how payments are now made and approved.
+
+A documented control can disappear for a good reason. Here the process it controlled is gone, because Polar stopped writing checks. Dual approval in the bank portal replaces the controller's signature, so the payment risk is still covered and the difference is a documentation update: step 6 and the flowchart must be rewritten for ACH. That does not end the work. The new control has never been assessed, and the notes show weaknesses in it, such as the shared folder where the payment file sits and the lack of any comparison between the bank batch and the ERP's payment proposal.
+
+</MultipleChoice>
+
+### Solution: The Reconciliation {/* #solution-the-reconciliation */}
 
 | # | Documented | Observed | Classification |
 |---:|---|---|---|
@@ -321,7 +721,7 @@ The team traced a \$14,600 invoice from Ursa Packaging LLC and a \$1,250 invoice
 
 Difference 6 is a reminder to record what agrees as well as what does not.
 
-### The Improved Process
+### The Improved Process {/* #the-improved-process */}
 
 ```mermaid
 flowchart TB
@@ -363,9 +763,26 @@ Compare it with the documented flowchart. The manual input symbol is gone, becau
 
 The numbers support the change. The clerks now spend 230 hours a month on this work (75 on the log, 125 on ERP entry, 30 on matching), less than the documented 275 only because 120 hours of matching are skipped. The improved process takes 47.5 hours and matches every invoice. With the module's \$18,000 a year, it costs \$40,800 a year against \$110,400 today, a saving of \$69,600 that repays the \$40,000 setup in about 7 months. [Enterprise and Accounting Information Systems](../information-systems/enterprise-and-accounting-information-systems.md#improving-the-performance-of-an-ais) covers the same kinds of change from the AIS side.
 
+<MultipleChoice>
+
+Polar Inc.'s improved process moves the three-way match from the AP clerk to the ERP system, which matches every invoice automatically within a 2% tolerance and sends the rest to an exception queue. Which new control does this change require?
+
+- [o] Change management over the match's tolerance and rules
+  > Once the match is automated, whoever can change its tolerance or rules can change which invoices pass. Changes need approval, testing, and a record, under the ERP's IT general controls.
+- A callback to the vendor before any bank account change
+  > The callback belongs to the vendor master control in step 1, which Polar needs whether or not the match is automated.
+- The AP manager's approval of invoices over \$10,000
+  > Approval of large invoices was required before the change and stays in place. Automating the match does not create this need.
+- A monthly reconciliation of the AP subledger to the ledger
+  > The reconciliation was performed before the change and still is. It does not address the new risk that the automated match is altered.
+
+Every improvement needs controls of its own. Configuring the ERP to match invoices moves the control from a person to the system, where it runs the same way every time, but only as long as its configuration stays as approved. So Polar needs change management over the tolerance and matching rules, roles that restrict who can change them, tests of the automated match, and someone who works the exception queue. The other three controls were needed before the change and are still needed after it.
+
+</MultipleChoice>
+
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Point |
 |---|---|
@@ -382,7 +799,7 @@ The numbers support the change. The clerks now spend 230 hours a month on this w
 
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 1. **Bear Co.**'s level 0 payroll DFD shows "2 Calculate pay" reading from "D1 Employee master" and "D2 Approved timesheets" and writing to "D3 Payroll register." Can it show whether supervisors approve timesheets before pay is calculated?
 

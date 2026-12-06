@@ -1,7 +1,8 @@
 ---
+uid: tcp
 id: index
 slug: /tcp
-title: TCP
+title: Tax Compliance and Planning (TCP)
 ---
 
 # Tax Compliance and Planning (TCP)
@@ -20,7 +21,7 @@ Discipline sections can be taken only during testing windows, normally the first
 
 ---
 
-## What the 2027 Blueprint Covers
+## What the 2027 Blueprint Covers {/* #what-the-2027-blueprint-covers */}
 
 The TCP material in this book follows the **2027 CPA Exam Blueprints**, which take effect on January 1, 2027. The AICPA made no revisions to TCP for 2027, so the structure, representative tasks, and weights are the same as in the 2026 blueprint. TCP is organized into four content areas:
 
@@ -50,7 +51,7 @@ For a section-by-section summary of what changed in the other sections, see the 
 
 ---
 
-## Which Tax Law Is Tested
+## Which Tax Law Is Tested {/* #which-tax-law-is-tested */}
 
 The **One Big Beautiful Bill Act** (OBBBA, P.L. 119-21), signed July 4, 2025, made most of the individual provisions of the 2017 Tax Cuts and Jobs Act (TCJA) permanent and added several new ones. The rates, the larger standard deduction, the \$750,000 mortgage debt limit, and the qualified business income deduction no longer expire after 2025. This book teaches that current law.
 
@@ -66,9 +67,9 @@ The blueprint adds three assumptions that shape how questions are written:
 
 ---
 
-## What This Section Covers
+## What This Section Covers {/* #what-this-section-covers */}
 
-### Area I: Individuals and Personal Financial Planning (30-40%)
+### Area I: Individuals and Personal Financial Planning (30-40%) {/* #area-i-individuals-and-personal-financial-planning-30-40 */}
 
 This is the largest area. It covers nonroutine individual compliance and the planning advice a CPA gives while reviewing a return.
 
@@ -78,15 +79,15 @@ This is the largest area. It covers nonroutine individual compliance and the pla
 - **[Gift Taxation](/tcp/gift-taxation)**: the annual exclusion, the marital deduction, the unified credit, and choosing which property to give.
 - **[Personal Financial Planning](/tcp/personal-financial-planning)**: retirement plans, investment risk and after-tax returns, education funding, insurance, and how ownership and beneficiary designations affect an estate.
 
-### Area II: Entity Tax Compliance (30-40%)
+### Area II: Entity Tax Compliance (30-40%) {/* #area-ii-entity-tax-compliance-30-40 */}
 
 Area II covers transactions between entities and their owners: contributions and distributions of noncash property, basis, and loans. It also covers C corporation NOLs, consolidated returns, and international sourcing; partnership elections and ownership changes; trust accounting income and distributable net income; and tax-exempt status and unrelated business income. Start with [C Corporations](/tcp/entity-tax-compliance/c-corporations). [Consolidated Returns](/tcp/entity-tax-compliance/consolidated-returns) covers who may file a consolidated Form 1120, how to compute consolidated taxable income and eliminate intercompany transactions, and consolidated NOLs, with a parent and two subsidiaries worked through 2026 and 2027. [Review Exercise: Basis Schedules](/tcp/entity-tax-compliance/reviewing-basis-schedules) applies the basis rules to S corporation and partner basis schedules and a loss run through all four limits, each with a draft containing planted errors.
 
-### Area III: Entity Tax Planning (10-20%)
+### Area III: Entity Tax Planning (10-20%) {/* #area-iii-entity-tax-planning-10-20 */}
 
 Area III asks you to compare results across entity types: forming or liquidating a business, choosing an entity, and projecting the tax effect of a proposed transaction for both the entity and its owners. Start with [Formation and Liquidation](/tcp/entity-tax-planning/formation-and-liquidation).
 
-### Area IV: Property Transactions (10-20%)
+### Area IV: Property Transactions (10-20%) {/* #area-iv-property-transactions-10-20 */}
 
 Area IV covers what happens when property leaves the taxpayer's hands.
 
@@ -99,7 +100,7 @@ These topics also appear in REG, but TCP tests them in longer, multistep scenari
 
 ---
 
-## Key References
+## Key References {/* #key-references */}
 
 The blueprint lists the sources that questions are drawn from:
 
@@ -114,7 +115,7 @@ The blueprint lists the sources that questions are drawn from:
 
 ---
 
-## How to Study TCP
+## How to Study TCP {/* #how-to-study-tcp */}
 
 TCP blends compliance mechanics with planning judgment, and roughly 90% of the exam is at the Application and Analysis levels. A sensible order:
 
@@ -126,6 +127,6 @@ TCP blends compliance mechanics with planning judgment, and roughly 90% of the e
 
 ---
 
-## Where to Start
+## Where to Start {/* #where-to-start */}
 
 Choose a topic from the sidebar, or begin with **[Individual Compliance and Tax Planning](/tcp/individual-compliance-and-tax-planning)**.

@@ -1,0 +1,42 @@
+/* The color mode toggle and the GitHub icon button: round 2rem buttons that
+   match the "Aa" text size button (src/components/TextSize). */
+.group {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.button {
+  -webkit-tap-highlight-color: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  color: var(--ifm-navbar-link-color);
+  transition: background-color var(--ifm-transition-fast);
+}
+
+.button:hover {
+  color: var(--ifm-navbar-link-color);
+  background: var(--ifm-color-emphasis-200);
+}
+
+.button:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+.button:disabled {
+  cursor: not-allowed;
+}
+
+.icon {
+  display: none;
+}
+
+[data-theme="light"] .lightIcon,
+[data-theme="dark"] .darkIcon {
+  display: initial;
+}

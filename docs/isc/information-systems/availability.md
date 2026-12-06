@@ -1,3 +1,7 @@
+---
+uid: isc-availability
+---
+
 # Availability
 
 A system that is accurate and secure but down during month-end close is not much use. **Availability** is the ability of an information system to be up and usable when it is needed. For a company that bills customers, pays suppliers, and closes its books through its systems, even a few hours of downtime can mean lost revenue, missed deadlines, and broken promises to customers.
@@ -6,7 +10,7 @@ This chapter covers how organizations plan for disruptions (business resiliency,
 
 ---
 
-## Business Resiliency, Continuity, and Disaster Recovery
+## Business Resiliency, Continuity, and Disaster Recovery {/* #business-resiliency-continuity-and-disaster-recovery */}
 
 **Business resiliency** is an organization's ability to anticipate, absorb, respond to, and recover from disruptions, whether the cause is a cyberattack, a storm, an equipment failure, or a pandemic. It is the broad goal. Two plans put it into practice:
 
@@ -19,7 +23,24 @@ The DRP is usually a component of the BCP: the continuity plan says which busine
 
 When evaluating either plan, ask whether it covers all critical functions and systems, assigns specific people to specific recovery tasks, includes a communication protocol for employees, customers, and regulators, and is updated when systems or personnel change. Above all, ask whether it has been **tested**. Tests range from a tabletop exercise (walking through a scenario in a meeting) to a simulation, to a parallel test (bringing up the recovery site while production keeps running), to a full interruption test (actually switching over). A plan that has never been tested gives false comfort, and exam scenarios often feature a well-written plan that fails the first time it is used.
 
-### Alternate Processing Sites
+<MultipleChoice>
+
+Bear Co. plans to test the disaster recovery plan for its order processing system this quarter. Management wants evidence that the recovery site can actually run the system with current data, but customer orders must keep flowing through the production system throughout the test. Which type of test best meets both goals?
+
+- A tabletop exercise
+  > A tabletop exercise walks through a scenario in a meeting. No system is brought up, so it gives no evidence that the recovery site can run the system.
+- A simulation
+  > A simulation rehearses the response to a staged scenario, but it stops short of processing current data at the recovery site.
+- [o] A parallel test
+  > A parallel test brings up the system at the recovery site with current data and runs it alongside production, so it shows that the site works without interrupting orders.
+- A full interruption test
+  > A full interruption test actually switches processing to the recovery site. It is the most realistic test, but it stops production processing, which management has ruled out.
+
+Disaster recovery tests trade realism against disruption. A tabletop exercise and a simulation check that people know the plan; a parallel test shows that the technology works, because the recovery site actually processes current data while production carries on; and a full interruption test shows that the organization can run on the recovery site alone, at the risk of an outage if the switch fails. Bear's goals, real evidence with no interruption, point to the parallel test.
+
+</MultipleChoice>
+
+### Alternate Processing Sites {/* #alternate-processing-sites */}
 
 A DRP also says **where** processing will resume if the primary site is lost. The choice of recovery site is a trade-off between cost and recovery speed:
 
@@ -32,9 +53,26 @@ A DRP also says **where** processing will resume if the primary site is lost. Th
 
 The site must match the recovery objectives set in the business impact analysis, covered below: a system that must be back within 4 hours cannot rely on a cold site.
 
+<MultipleChoice>
+
+Kodiak Corp.'s business impact analysis sets a recovery time objective of 4 hours for its billing system, which runs on virtual servers that can be copied to another location. Management wants the lowest-cost recovery arrangement that still meets the objective. Which arrangement best fits?
+
+- A hot site leased for Kodiak's exclusive use
+  > A hot site would meet the 4-hour objective, but a fully equipped facility with current systems and data is the most expensive option, so it is not the lowest-cost one.
+- A warm site with servers and connections in place
+  > At a warm site, systems and data must be loaded and brought up to date, which takes hours to days. It cannot be counted on to meet a 4-hour objective.
+- A cold site with space, power, and cooling
+  > Equipment must be delivered and installed at a cold site, which takes days to weeks, far longer than 4 hours.
+- [o] Cloud-based recovery started on demand
+  > Replicated virtual servers can be started at a cloud provider in minutes to hours, and until then Kodiak pays mainly for storage. It meets the objective at the lowest cost.
+
+The recovery site must meet the recovery time objective first, and the cheapest option that does is the best fit. Only a hot site and cloud-based recovery can bring a system back within hours. Of the two, a hot site carries the full cost of a second facility all the time, while cloud-based recovery, sometimes sold as disaster recovery as a service, costs mainly storage until a disaster starts the servers. Kodiak should still test it, because a recovery that has never been started cannot be counted on to finish in 4 hours.
+
+</MultipleChoice>
+
 ---
 
-## Mirroring and Replication
+## Mirroring and Replication {/* #mirroring-and-replication */}
 
 **Mirroring** and **replication** keep extra copies of data or systems so that operations can continue, or resume quickly, if the primary fails.
 
@@ -50,9 +88,26 @@ The objectives are to minimize downtime through quick failover, to protect again
 
 Mirroring and replication are not substitutes for backups. They copy everything, including mistakes: if a user deletes a table or ransomware encrypts files, the damage is copied to the mirror too. Only a backup taken before the event lets the organization go back in time.
 
+<MultipleChoice>
+
+Grizzly Inc. mirrors its accounting database to a second data center in real time and takes a full backup every night at 11 p.m. At 3 p.m. on Tuesday, an administrator's script mistakenly deletes the accounts payable invoice table. What is the best way for Grizzly to recover the deleted data?
+
+- Fail over to the mirror in the second data center
+  > Every write goes to both copies at once, so the deletion reached the mirror at the same moment. The mirror has no table either.
+- [o] Restore Monday's backup and redo Tuesday's work
+  > Only a copy made before the error still holds the table. Restoring Monday night's backup brings it back, and the invoices entered on Tuesday before 3 p.m. must be re-entered or recovered from the database's transaction log.
+- Activate the warm site named in the recovery plan
+  > A recovery site replaces lost facilities and equipment. Nothing is wrong with Grizzly's equipment, and the data at a warm site would come from the same backups.
+- Copy the invoice table back from the mirror
+  > The mirror is an exact, real-time copy, so it lost the table when the primary did. There is nothing to copy.
+
+Mirroring and replication protect against the loss of a disk, a server, or a whole site, because a current copy is ready to take over. They do not protect against a bad change: a deletion, a corrupting program, or ransomware is copied to the mirror as faithfully as a good transaction. Only a backup taken before the event lets the organization go back in time, which is why mirroring supplements backups and never replaces them. The day's work lost between the last backup and the error is also why the backup frequency must meet the recovery point objective.
+
+</MultipleChoice>
+
 ---
 
-## Business Impact Analysis (BIA)
+## Business Impact Analysis (BIA) {/* #business-impact-analysis-bia */}
 
 A **business impact analysis (BIA)** identifies an organization's critical business functions and estimates what a disruption to each would cost. The BIA drives the rest of availability planning: what to protect, how fast it must come back, and how much to spend.
 
@@ -80,9 +135,52 @@ Recovery objectives drive the backup and recovery design. With an RPO of 1 hour,
 
 :::
 
+<MultipleChoice>
+
+Polar Inc.'s business impact analysis sets a recovery time objective (RTO) of 8 hours and a maximum tolerable downtime of 72 hours for its order processing system. Its disaster recovery plan relies on a leased facility that has servers and network connections in place, but Polar's staff must install its applications there and restore its latest backups, which takes about two days. What type of recovery site is this, and does it meet the RTO, respectively?
+
+- Hot site; yes
+  > A hot site is ready to take over with current systems and data. This facility has hardware but needs about two days of loading and restoring, so it is not a hot site.
+- Cold site; no
+  > A cold site has only space, power, and cooling, and equipment must be delivered and installed. This facility already has servers and network connections.
+- Warm site; yes
+  > The site type is right, but about two days of recovery is far longer than the 8-hour RTO. Finishing within the 72-hour maximum tolerable downtime does not meet the RTO.
+- [o] Warm site; no
+  > Hardware and connections are in place, but systems and data must be loaded, which makes it a warm site. About two days of recovery cannot meet an 8-hour RTO.
+
+A hot site has current systems and data and takes over in minutes to hours; a warm site has hardware and connections, but systems and data must be loaded, which takes hours to days; a cold site has only space, power, and cooling, and takes days to weeks. Polar's facility is a warm site. The RTO set in the business impact analysis is the longest acceptable time to restore the function, and the recovery design must meet it, not merely the maximum tolerable downtime. Recovery in about two days misses the 8-hour RTO, a design deficiency in the plan. Polar needs a hot site or cloud-based recovery that can bring the system back within hours.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc.'s business impact analysis lists these recovery objectives:
+
+| System | Recovery time objective | Recovery point objective | Maximum tolerable downtime |
+|---|---|---|---|
+| Payroll | 24 hours | 4 hours | 72 hours |
+| Accounts payable | 8 hours | 15 minutes | 48 hours |
+| General ledger | 48 hours | 1 hour | 24 hours |
+| Fixed assets | 72 hours | 168 hours | 240 hours |
+
+Which system's objectives must be revised?
+
+- [o] General ledger
+  > Its recovery time objective of 48 hours is longer than its maximum tolerable downtime of 24 hours, so a recovery that meets the objective could still finish after the damage has become severe.
+- Payroll
+  > A 24-hour recovery time objective fits well within 72 hours of maximum tolerable downtime, and a 4-hour recovery point objective is consistent with both.
+- Fixed assets
+  > The recovery point objective is longer than the recovery time objective, but the two measure different things, data loss and downtime, so neither limits the other. A week of data loss may be acceptable for a system that changes rarely.
+- Accounts payable
+  > A short recovery point objective with a longer recovery time objective is consistent: it calls for near-continuous replication, while restoring the system may take 8 hours, well within the 48-hour limit.
+
+The business impact analysis sets objectives for each function, and they must fit together. The maximum tolerable downtime is the outer limit, so the recovery time objective can be no longer and is usually shorter, to leave a margin. The recovery point objective is a separate measure, the data the function can afford to lose, and it sets how often data must be backed up or replicated rather than how fast the system must come back. Only the general ledger breaks the rule: its recovery time objective must come down below 24 hours, or its maximum tolerable downtime must be reconsidered.
+
+</MultipleChoice>
+
 ---
 
-## Measures of System Availability
+## Measures of System Availability {/* #measures-of-system-availability */}
 
 Availability is usually measured against a **service level agreement (SLA)** between the organization and its IT provider, internal or external. Two measures named in the blueprint are the building blocks:
 
@@ -97,11 +195,30 @@ $$
 
 **Example:** **Bear Co.**'s SLA with its cloud provider promises 99.9% availability, around the clock. A 30-day month has 720 hours, so the provider may be down for no more than 720 × 0.1% = 0.72 hours, about 43 minutes. If the system is down for 2 hours during month-end close, the provider has missed its commitment: actual availability is (720 - 2) ÷ 720 = 99.72%.
 
+Only time inside the agreed service time counts. If an SLA covers business hours only, an outage at 2 a.m. or maintenance scheduled for a Sunday is not downtime under it, and the denominator is the business hours, not every hour of the month.
+
 Two related measures describe reliability. **Mean time between failures (MTBF)** is the average time a system runs between failures (higher is better). **Mean time to repair (MTTR)** is the average time to restore it after a failure (lower is better).
+
+<MultipleChoice>
+
+Grizzly Inc.'s service level agreement with its payroll software provider sets the agreed service time as 8 a.m. to 6 p.m., Monday through Friday. During a four-week period with 20 business days, the system was unavailable for a total of 5 hours, in two outages, during those hours. It was also unavailable for 15 hours on a Sunday for scheduled maintenance. What was the system's availability for the period?
+
+- 90.00%
+  > This counts the 15 hours of Sunday maintenance as downtime: (200 - 20) ÷ 200. Sunday is outside the agreed service time, so those hours are not downtime under the SLA.
+- 97.02%
+  > This measures against every hour of the four weeks (672 hours) and counts all 20 hours of outage. The SLA promises availability only during business hours, so the agreed service time is 200 hours.
+- [o] 97.50%
+  > Agreed service time is 10 hours × 20 days = 200 hours, and downtime within it is 5 hours, so availability is (200 - 5) ÷ 200 = 97.50%.
+- 99.26%
+  > This divides by all 672 hours of the four weeks: (672 - 5) ÷ 672. The agreed service time is only the 200 business hours, so the denominator is too large.
+
+Availability is (agreed service time - downtime) ÷ agreed service time. The SLA sets the agreed service time at 10 hours a day for 20 business days, or 200 hours. Downtime is the time the system is unavailable during the agreed service time, so the 5 hours of weekday outages count and the Sunday maintenance does not: (200 - 5) ÷ 200 = 97.50%. The two outages averaging 2.5 hours each describe the mean time to repair, a reliability measure, not the availability percentage.
+
+</MultipleChoice>
 
 ---
 
-## Data Backup Types
+## Data Backup Types {/* #data-backup-types */}
 
 A **backup** is a copy of data kept so it can be restored after loss or corruption. The type of backup determines how long the backup takes, how much storage it uses, and how long a restore takes.
 
@@ -122,7 +239,24 @@ The difference is easiest to see over a week. Suppose **Polar Inc.** takes a ful
 
 If the system fails on Thursday morning, the incremental approach requires restoring Sunday's full backup and then Monday's, Tuesday's, and Wednesday's incrementals, in order. The differential approach requires only Sunday's full backup and Wednesday's differential.
 
-### Recovery Considerations
+<MultipleChoice>
+
+Bear Co. takes a full backup of its general ledger database every Saturday night and an incremental backup every other night. The database is corrupted on Wednesday afternoon. Which backups must Bear restore to recover the data as of Tuesday night?
+
+- [o] Saturday's full backup and all three incrementals, in order
+  > Each incremental holds only the changes since the previous backup of any type, so Bear needs the full backup and then the Sunday, Monday, and Tuesday incrementals, applied in order.
+- Saturday's full backup and only Tuesday's incremental
+  > The full backup plus only the latest partial backup works for differential backups, which hold every change since the last full backup. Tuesday's incremental holds only Tuesday's changes.
+- The Sunday, Monday, and Tuesday incrementals, without Saturday's full backup
+  > Incrementals hold only changes. Without the full backup underneath them, all the data that did not change during the week would be missing.
+- Saturday's full backup alone
+  > Restoring only the full backup loses every change made from Sunday through Tuesday, which the incrementals hold.
+
+An incremental backup copies only what changed since the last backup of any type, so it is the fastest to take and uses the least storage, but the restore is the slowest: the last full backup, then every incremental since, in order. Bear restores Saturday's full backup and then the Sunday, Monday, and Tuesday incrementals. Under a differential scheme it would need only Saturday's full backup and Tuesday's differential. Either way, the work entered on Wednesday before the corruption is lost unless Bear also backs up during the day, which is why the backup frequency must meet the recovery point objective.
+
+</MultipleChoice>
+
+### Recovery Considerations {/* #recovery-considerations */}
 
 Choosing a backup type is only part of the design. When evaluating a backup strategy, ask:
 
@@ -134,9 +268,26 @@ Choosing a backup type is only part of the design. When evaluating a backup stra
 
 **Example:** **Illini Security** states an RPO of 1 hour for its billing system but backs it up once a day. The backup strategy is not designed to meet the objective, so this is a design deficiency, however reliably the daily backup runs.
 
+<MultipleChoice>
+
+Panda Industries' business impact analysis sets a recovery point objective of 4 hours and a recovery time objective of 12 hours for its billing system. IT takes a full backup every night at midnight, encrypts it, and copies it to cloud storage in another region. A test restore last quarter took 6 hours. Which change is needed for the backup strategy to meet the objectives?
+
+- [o] Back up the changes at least every 4 hours
+  > A nightly backup can leave up to 24 hours of billing data unprotected, six times the 4-hour objective. Incremental backups or replication at least every 4 hours close the gap.
+- Switch the nightly backup from full to differential
+  > A differential backup changes what each backup copies, not how often backups run. Backups once a night would still miss the 4-hour objective.
+- Keep a second copy of each backup in the main office
+  > The encrypted copy in another region already survives a site-level disaster. A second local copy does not change how much data could be lost.
+- Test restores monthly rather than once a quarter
+  > Regular testing matters, but the last test restored the system in 6 hours, within the 12-hour objective. More frequent tests do not shorten the gap between backups.
+
+Evaluate a backup strategy against each recovery objective in turn. The recovery point objective is the most data the business can afford to lose, measured in time, so backups must run at least that often: nightly backups miss a 4-hour objective, however well they are protected. The rest of Panda's strategy is sound: the backups are encrypted, kept off site in another region, and tested, and the tested restore time of 6 hours meets the 12-hour recovery time objective.
+
+</MultipleChoice>
+
 ---
 
-## Availability Controls in a SOC 2® Engagement
+## Availability Controls in a SOC 2® Engagement {/* #availability-controls-in-a-soc-2-engagement */}
 
 When a SOC 2® engagement includes the availability category, the service auditor evaluates the service organization's controls over its **availability service commitments and system requirements**: in the Trust Services Criteria's words, whether information and systems are available for operation and use to meet the entity's objectives. Three criteria apply in addition to the common criteria:
 
@@ -148,9 +299,26 @@ When a SOC 2® engagement includes the availability category, the service audito
 
 Most of the controls in this chapter map to A1.2 (backups, replication, and recovery sites) and A1.3 (recovery testing); A1.1 adds the monitoring of capacity. As in every SOC 2® category, a DRP that ignores the failure of the primary cloud provider, or backups kept in the same location as production, is a **design deficiency**, while a required quarterly recovery test that was not performed is an **operating deviation**. [Evaluating SOC 2® Controls](../soc-engagements/evaluating-soc-2-controls.md) explains the distinction and how a finding reaches the report, and its [availability case](../soc-engagements/evaluating-soc-2-controls.md#case-2-availability) works through a skipped restore test.
 
+<MultipleChoice>
+
+A service auditor is performing a SOC 2® Type 2 examination of Kodiak Corp.'s hosting service that includes the availability category. Kodiak's system description commits to restoring customer data with no more than 24 hours of loss. Which finding is a deviation in the operation of a control rather than a deficiency in its design?
+
+- Backups are scheduled weekly, so up to seven days of data could be lost.
+  > A weekly schedule cannot meet a 24-hour commitment even when every backup runs on time, so the control is not suitably designed.
+- Backups are written to storage in the same data center as production.
+  > Backup and recovery infrastructure (A1.2) must survive the loss of the production site. A control that keeps the only backups there would fail in a site-level disaster even when it operates exactly as designed.
+- No control monitors processing capacity against expected demand.
+  > A missing control is a design deficiency. Criterion A1.1 calls for processing capacity to be monitored and managed.
+- [o] Nightly backups failed on 3 of 40 days sampled and were not rerun.
+  > The nightly backup is suitably designed for a 24-hour commitment, but on 3 days it did not run as designed and the failures were not followed up. That is a deviation in operation.
+
+In a SOC 2® engagement, a design deficiency means a control is missing or would not meet the criteria even if it operated exactly as described, as with weekly backups for a 24-hour commitment, backups kept on site, or no capacity monitoring. An operating deviation means a suitably designed control did not operate as designed during the period, as with backups that failed and were not rerun. Only a Type 2 report tests how controls operated over a period, so only a Type 2 engagement can find the deviation.
+
+</MultipleChoice>
+
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Takeaway |
 |---|---|
@@ -163,7 +331,7 @@ Most of the controls in this chapter map to A1.2 (backups, replication, and reco
 
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 1. **Bear Co.** takes a full backup every Sunday and differential backups Monday through Saturday. The system crashes on Friday morning. Which backups are needed to restore it?
 

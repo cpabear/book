@@ -1,3 +1,7 @@
+---
+uid: reg-loss-limitations
+---
+
 # Loss Limitations
 
 The tax law generally lets taxpayers deduct losses, but it does not let them shelter other income with losses they have not truly borne, with losses from activities they do not run, or with losses from activities that are not really businesses. Several separate regimes enforce that idea: the capital loss limit (§1211), the basis, at-risk, passive activity, and excess business loss rules for business losses (§§704(d), 1366(d), 465, 469, and 461(l)), the hobby loss rules (§183), the wash sale rule (§1091), and the bar on losses from personal-use property.
@@ -6,9 +10,9 @@ This chapter takes them in that order. The four-step ordering for losses from pa
 
 ---
 
-## Capital Loss Limitations
+## Capital Loss Limitations {/* #capital-loss-limitations */}
 
-### Netting Capital Gains and Losses
+### Netting Capital Gains and Losses {/* #netting-capital-gains-and-losses */}
 
 Capital gains and losses are first netted within each holding-period group, then across groups:
 
@@ -18,15 +22,36 @@ Capital gains and losses are first netted within each holding-period group, then
 
 > **Example:** Pat has a short-term gain of \$8,000, a short-term loss of \$3,000, a long-term gain of \$2,000, and a long-term loss of \$10,000. Net short-term is a \$5,000 gain, and net long-term is an \$8,000 loss. Offsetting them leaves a **\$3,000 net capital loss** (long-term in character).
 
-### Annual Deduction Limit and Carryforward
+### Annual Deduction Limit and Carryforward {/* #annual-deduction-limit-and-carryforward */}
 
 An individual may deduct up to **\$3,000** of net capital loss against ordinary income each year (**\$1,500** for MFS). The limit is fixed by statute. Any excess carries forward **indefinitely** and keeps its short-term or long-term character; individuals cannot carry capital losses back. In a later year, the carryforward simply joins that year's netting.
 
+When both groups end in a loss, the annual deduction comes out of the **net short-term loss first** (§1212(b)), so the short-term part of the carryforward shrinks before the long-term part does. The carryforward therefore has a short-term part only if the net short-term loss is larger than the year's deduction.
+
+> **Example:** Jo, who files single, has a net short-term capital loss of \$2,000 and a net long-term capital loss of \$6,000. She deducts \$3,000: the whole \$2,000 short-term loss and \$1,000 of the long-term loss. Her \$5,000 carryforward is all long-term.
+
 See [Gains and Losses](../property-transactions/gains-and-losses.md) for the rate groups within long-term gains and the order in which a net short-term loss offsets them.
+
+<MultipleChoice>
+
+Dana is married and files separately for 2026. She has \$70,000 of wages, a \$1,000 short-term capital gain, a \$3,000 short-term capital loss, and a \$6,000 long-term capital loss. She has no capital loss carryovers from earlier years. What is Dana's capital loss carryover to 2027?
+
+- \$5,000, all long-term
+  > This deducts \$3,000, the limit for other filers. A married taxpayer filing separately may deduct only \$1,500 of net capital loss a year.
+- [o] \$6,500, of which \$500 is short-term
+  > Dana deducts \$1,500 of her \$8,000 net capital loss, taken first from the \$2,000 net short-term loss, so \$500 short-term and \$6,000 long-term carry forward.
+- \$6,500, of which \$2,000 is short-term
+  > This takes the \$1,500 deduction from the long-term loss. The deduction absorbs the net short-term loss first.
+- \$8,000, of which \$2,000 is short-term
+  > This carries forward the whole net capital loss. Dana first deducts \$1,500 of it against her wages in 2026.
+
+Netting within each group gives a \$2,000 net short-term loss (\$1,000 - \$3,000) and a \$6,000 net long-term loss, an \$8,000 net capital loss. As a married taxpayer filing separately, Dana deducts only \$1,500 against ordinary income. The deduction reduces the short-term loss first, leaving \$500 of short-term carryforward, and the \$6,000 long-term loss carries forward untouched: \$6,500 in all, carried indefinitely with its character.
+
+</MultipleChoice>
 
 ---
 
-## Pass-Through Losses: The Four Hurdles
+## Pass-Through Losses: The Four Hurdles {/* #pass-through-losses-the-four-hurdles */}
 
 A loss allocated from a partnership or S corporation must clear **four hurdles, in order**, before it can reduce the owner's other income. A loss stopped at one hurdle never reaches the next one in that year; it is suspended and tested again in a later year.
 
@@ -43,7 +68,7 @@ flowchart TD
     E -->|Allowed| F["Deductible on<br/>Form 1040"]
 ```
 
-### Hurdle 1: Basis
+### Hurdle 1: Basis {/* #hurdle-1-basis */}
 
 An owner cannot deduct losses greater than his or her **tax basis** in the entity, and basis cannot go below zero.
 
@@ -56,7 +81,7 @@ The difference in the second column is a favorite exam point. A partner's share 
 
 > **Example:** Lee invested \$50,000 in an S corporation and has received no distributions. The corporation allocates a \$70,000 loss to Lee, who has made no loans to it. Lee may deduct only **\$50,000**. The other \$20,000 is suspended and carries forward indefinitely until Lee has new basis.
 
-### Hurdle 2: At Risk (§465)
+### Hurdle 2: At Risk (§465) {/* #hurdle-2-at-risk-465 */}
 
 A loss that passes the basis test is next limited to the amount the taxpayer has **at risk** in the activity. The at-risk amount generally includes:
 
@@ -69,11 +94,28 @@ Other **nonrecourse** debt does not count. That is the usual gap between basis a
 
 > **Example:** Nora contributes \$20,000 cash to Grizzly Partners, which buys equipment with a nonrecourse loan; Nora's share of the loan is \$30,000. Her basis is \$50,000, but she has only \$20,000 at risk. If the partnership allocates her a \$35,000 loss, all of it clears the basis hurdle, but the at-risk rule allows only **\$20,000**. The other \$15,000 is suspended until her amount at risk increases.
 
-### Hurdle 3: Passive Activity Losses (§469)
+<MultipleChoice>
+
+At the start of 2026, Rory contributes \$30,000 of cash to Polar Partners for a 25% interest. Rory's share of the partnership's liabilities is \$20,000 of recourse debt, for which Rory is personally liable, and \$40,000 of nonrecourse debt that is not qualified nonrecourse financing. For 2026, Polar allocates Rory an ordinary loss of \$100,000. Rory materially participates in the business, and the excess business loss limit does not apply. What amount of the loss may Rory deduct for 2026?
+
+- \$30,000
+  > This counts only the cash contributed. Rory is also at risk for the \$20,000 of recourse debt for which Rory is personally liable.
+- [o] \$50,000
+  > Rory's \$90,000 basis allows the first \$90,000 of the loss, but only \$50,000 (the cash plus the recourse debt) is at risk, so \$50,000 is deductible.
+- \$90,000
+  > This stops at the basis limit. A partner's share of ordinary nonrecourse debt adds to basis but not to the amount at risk.
+- \$100,000
+  > This deducts the whole loss. The loss is limited first to Rory's basis (\$90,000) and then to the amount at risk (\$50,000).
+
+Rory's basis is the \$30,000 contribution plus the share of all partnership liabilities, \$20,000 + \$40,000, or \$90,000, so \$90,000 of the loss clears the basis hurdle and \$10,000 is suspended. The amount at risk counts cash and debt for which Rory is personally liable, but not ordinary nonrecourse debt: \$30,000 + \$20,000 = \$50,000. Rory deducts \$50,000, and the other \$40,000 that cleared the basis hurdle is suspended under the at-risk rules until the amount at risk increases. Because Rory materially participates, the passive activity rules do not limit the loss.
+
+</MultipleChoice>
+
+### Hurdle 3: Passive Activity Losses (§469) {/* #hurdle-3-passive-activity-losses-469 */}
 
 A **passive activity** is a trade or business in which the taxpayer does not **materially participate**, plus (generally) any rental activity. Losses from passive activities can offset only **passive income**. Unused passive losses are suspended and carried forward.
 
-#### Material Participation
+#### Material Participation {/* #material-participation */}
 
 A taxpayer materially participates in an activity by meeting **any one** of seven tests:
 
@@ -89,25 +131,102 @@ A taxpayer materially participates in an activity by meeting **any one** of seve
 
 The 500-hour test is the one most often tested. A question that says the taxpayer "worked full time" in the business or "devoted 600 hours" to it is telling you the taxpayer materially participates. A limited partner can generally meet only tests 1, 5, and 6.
 
-#### The \$25,000 Rental Real Estate Allowance
+The tests apply to a trade or business. A **rental activity** is passive however many hours the owner puts in, unless the owner is a **real estate professional**: someone who spends more than half of his or her working hours, and more than 750 hours, in real property businesses in which he or she materially participates. Someone with a full-time job outside real estate cannot qualify.
+
+<MultipleChoice>
+
+For which of the following individuals is the activity described a nonpassive activity for 2026?
+
+- [o] Cora, who works 150 hours in a catering business where no other person works over 120 hours
+  > Cora works more than 100 hours, and no other individual works more than she does, so she materially participates under the third test.
+- Ann, who spends 90 hours reviewing reports from a store run by a full-time manager
+  > Ann works fewer than 100 hours, and the manager participates far more than she does, so she meets none of the material participation tests.
+- Ben, a limited partner who works 300 hours in the partnership's business for the first time
+  > A limited partner can generally meet only the 500-hour test or one of the tests based on prior years, and Ben meets neither.
+- Dov, an engineer with a full-time job who works 600 hours managing his apartment building
+  > A rental activity is passive regardless of hours unless the owner is a real estate professional, which Dov's full-time engineering job rules out.
+
+Material participation turns a business activity into a nonpassive one, and any one of the seven tests is enough. Cora meets the third: more than 100 hours and not less than any other individual. Ann fails every test, Ben is a limited partner who meets none of the three tests open to him, and Dov's 600 hours do not matter because his activity is a rental. Dov may still deduct up to \$25,000 of rental losses if he actively participates and his modified AGI is low enough, but the activity remains passive.
+
+</MultipleChoice>
+
+#### The \$25,000 Rental Real Estate Allowance {/* #the-25000-rental-real-estate-allowance */}
 
 An individual who owns at least 10% of a rental real estate activity and **actively participates** in it (a lower bar than material participation, met by approving tenants and setting rents) may deduct up to **\$25,000** of rental losses against nonpassive income each year. The allowance shrinks by 50% of modified AGI over \$100,000 and is gone at \$150,000. These amounts are fixed by statute. An MFS filer who lived with his or her spouse at any time during the year gets no allowance.
 
 > **Example:** Sam actively participates in a rental property that produces a \$30,000 loss, and Sam's modified AGI is \$120,000. The allowance is reduced by 50% × (\$120,000 - \$100,000) = \$10,000, leaving \$15,000. Sam deducts **\$15,000** and suspends the other \$15,000.
 
-#### Disposing of a Passive Activity
+<MultipleChoice>
+
+In 2026, Carla owns a rental house outright and actively participates in managing it: she approves tenants, sets the rent, and arranges repairs. The house produces a \$28,000 net loss. Carla files single, her modified AGI is \$112,000, and she has no passive income. What amount of the rental loss may Carla deduct in 2026?
+
+- \$0
+  > Rental losses are passive, but an owner who actively participates may deduct up to \$25,000 of them against nonpassive income, an allowance that Carla's MAGI reduces to \$19,000.
+- \$9,000
+  > This is the part of the loss that is suspended (\$28,000 - \$19,000), not the part Carla may deduct.
+- [o] \$19,000
+  > The \$25,000 allowance is reduced by 50% × (\$112,000 - \$100,000) = \$6,000, to \$19,000, and the \$28,000 loss exceeds it.
+- \$25,000
+  > This is the full allowance without the phase-out. The allowance is reduced by 50% of modified AGI over \$100,000.
+
+Rental activities are passive, so Carla's loss could normally offset only passive income, and she has none. Because she owns at least 10% of the property and actively participates, she qualifies for the \$25,000 allowance, which shrinks by half of her MAGI over \$100,000: \$25,000 - 50% × \$12,000 = \$19,000. She deducts \$19,000 and suspends the other \$9,000, which carries forward until she has passive income or sells the house.
+
+</MultipleChoice>
+
+#### Disposing of a Passive Activity {/* #disposing-of-a-passive-activity */}
 
 When a taxpayer sells his or her **entire interest** in a passive activity to an unrelated party in a fully taxable transaction, all suspended losses from that activity are released and become deductible that year.
 
-### Hurdle 4: Excess Business Loss (§461(l))
+Other dispositions do not free the losses that way:
+
+- A sale to a **related party**, such as a sibling, parent, or child, leaves the losses suspended until the related buyer sells the interest to an unrelated party.
+- A **gift** adds the suspended losses to the basis of the interest in the donee's hands, and no one ever deducts them as losses.
+- At **death**, the suspended losses are deductible on the decedent's final return only to the extent they exceed the step-up in the interest's basis.
+- A sale of **part** of an interest does not release the losses, although they can offset any passive gain on that sale.
+
+<MultipleChoice>
+
+Nora owns a limited partnership interest in Kodiak Partners, which is a passive activity for her, and she has \$40,000 of suspended losses from it. She has no other passive activities. Which of the following 2026 transactions allows Nora to deduct all \$40,000 of the suspended losses in 2026?
+
+- Nora gives her entire interest to her daughter
+  > A gift does not release suspended losses. They are added to the daughter's basis in the interest instead.
+- Nora sells her entire interest to her brother for its fair market value
+  > A brother is a related party. The losses stay suspended until he sells the interest to an unrelated party.
+- Nora sells half of her interest to an unrelated buyer for cash
+  > The losses are released only on a disposition of the entire interest. Selling half leaves the losses suspended, except to offset any passive gain on the sale.
+- [o] Nora sells her entire interest to an unrelated buyer for cash
+  > A fully taxable sale of the entire interest to an unrelated party frees all suspended losses from the activity in the year of the sale.
+
+The suspended losses are released when the taxpayer disposes of the entire interest in a fully taxable transaction with an unrelated party, because only then is the economic result of the activity final. A sale to a related party defers the losses until the related buyer sells to an outsider, a gift adds them to the donee's basis, and a partial sale leaves them suspended. Nora's sale of her entire interest to an unrelated buyer lets her deduct the \$40,000 against her other income in 2026.
+
+</MultipleChoice>
+
+### Hurdle 4: Excess Business Loss (§461(l)) {/* #hurdle-4-excess-business-loss-461l */}
 
 After the first three hurdles, a noncorporate taxpayer's **net business losses** for the year (business deductions minus business income and gains, combined across all businesses; wages do not count as business income) are deductible only up to an indexed threshold. The excess is disallowed for the year and carries forward as part of the taxpayer's **net operating loss**. The One Big Beautiful Bill Act (OBBBA, P.L. 119-21) made this limit permanent (it was already scheduled to run through 2028) and reset the threshold to a lower base starting in 2026. For 2026, the threshold is \$256,000 (\$512,000 MFJ); for 2027, it is \$264,000 (\$528,000 MFJ).
 
 > **Example:** In 2026, Morgan and Casey file jointly. After the basis, at-risk, and passive limits, Morgan has an \$800,000 net loss from a partnership in which Morgan materially participates, and the couple has no other business income. The excess business loss is \$800,000 - \$512,000 = **\$288,000**. They deduct \$512,000 in 2026, and the \$288,000 becomes an NOL carryforward.
 
+<MultipleChoice>
+
+In 2026, Gwen, who files single, has a \$400,000 net loss from a sole proprietorship and \$60,000 of ordinary income from a partnership, both businesses in which she materially participates. She also has \$300,000 of wages and \$10,000 of interest income. The losses clear the basis, at-risk, and passive activity limits. For 2026, the excess business loss threshold is \$256,000 for a single filer. What is Gwen's excess business loss for 2026?
+
+- \$0
+  > This counts the wages as business income. Wages from employment are not taken into account, so they cannot absorb the business loss.
+- [o] \$84,000
+  > Gwen's net business loss is \$400,000 - \$60,000 = \$340,000, which exceeds the \$256,000 threshold by \$84,000.
+- \$144,000
+  > This ignores the partnership income. The limit applies to the net loss from all of Gwen's businesses combined.
+- \$340,000
+  > This disallows the whole net business loss. Only the part above the \$256,000 threshold is disallowed.
+
+The excess business loss limit combines the income and deductions of all of a noncorporate taxpayer's trades or businesses: \$400,000 of loss less \$60,000 of income is a \$340,000 net business loss. Wages and interest do not count as business income. The excess over the \$256,000 threshold, \$84,000, is disallowed for 2026 and becomes part of Gwen's NOL carryforward, and the other \$256,000 offsets her wages and interest.
+
+</MultipleChoice>
+
 ---
 
-## Hobby Losses (§183)
+## Hobby Losses (§183) {/* #hobby-losses-183 */}
 
 If an activity is **not engaged in for profit**, its losses cannot offset other income. Whether there is a profit motive depends on all the facts. The regulations list nine factors, none of them decisive:
 
@@ -123,13 +242,30 @@ If an activity is **not engaged in for profit**, its losses cannot offset other 
 
 An activity that shows a profit in **3 of the last 5 years** (2 of 7 for horse breeding, training, showing, or racing) is presumed to be engaged in for profit. The presumption can be rebutted, and a taxpayer who misses it can still prove a profit motive.
 
-Once an activity is a hobby, its gross income is fully taxable as other income on Schedule 1, and its expenses are **not deductible at all**. Before 2018, hobby expenses were miscellaneous itemized deductions subject to the 2% floor; that category was suspended for 2018 through 2025, and OBBBA eliminated it permanently.
+Once an activity is a hobby, its gross income is fully taxable as other income on Schedule 1, and its expenses are **not deductible at all**. For a hobby that sells goods, gross income is sales minus the cost of the goods sold, because that cost reduces gross receipts rather than being deducted; every other expense is lost. Before 2018, hobby expenses were miscellaneous itemized deductions subject to the 2% floor; that category was suspended for 2018 through 2025, and OBBBA eliminated it permanently.
 
 > **Example:** Alex breeds show dogs as a hobby, selling puppies for \$8,000 and spending \$15,000 on the activity. Alex reports the \$8,000 as income and deducts **none** of the expenses, so the hobby adds \$8,000 to taxable income even though it lost money.
 
+<MultipleChoice>
+
+In 2026, Rowan makes pottery and sells it at craft fairs, an activity not engaged in for profit. Rowan's sales are \$9,000. The clay, glazes, and kiln firing for the pieces sold cost \$3,000, and Rowan spends another \$7,000 on booth fees and travel to the fairs. What amount from the activity should Rowan include in gross income for 2026?
+
+- \$0
+  > This deducts all of the expenses, which would leave a \$1,000 loss. Other than the cost of goods sold, hobby expenses are not deductible at all.
+- \$2,000
+  > This subtracts the booth fees and travel instead of the cost of goods sold. Only the cost of the goods sold reduces hobby gross income.
+- [o] \$6,000
+  > For a hobby that sells goods, gross income is sales less the cost of the goods sold: \$9,000 - \$3,000. The booth fees and travel are not deductible.
+- \$9,000
+  > This ignores the cost of goods sold. That cost reduces gross receipts in computing gross income, even for a hobby.
+
+Income from an activity not engaged in for profit is included in gross income on Schedule 1, but the activity's expenses are not deductible. Cost of goods sold is different: it is not a deduction but a reduction of gross receipts in figuring gross income. Rowan's gross income from the activity is \$9,000 - \$3,000 = \$6,000, and the \$7,000 of booth fees and travel produces no deduction, even though the activity lost money overall.
+
+</MultipleChoice>
+
 ---
 
-## Wash Sales (§1091)
+## Wash Sales (§1091) {/* #wash-sales-1091 */}
 
 A **wash sale** occurs when a taxpayer sells stock or securities at a loss and acquires **substantially identical** stock or securities within **30 days before or after** the sale, a 61-day window that includes the sale date.
 
@@ -142,11 +278,30 @@ A **wash sale** occurs when a taxpayer sells stock or securities at a loss and a
 
 > **Example:** On November 10, Jordan sells 100 shares of Panda Industries stock at a \$4,000 loss. On November 28, Jordan buys 100 shares of Panda Industries for \$6,000. The \$4,000 loss is disallowed, and Jordan's basis in the new shares is \$6,000 + \$4,000 = **\$10,000**.
 
+The window counts calendar days and ignores the end of the tax year. A loss sale in late December followed by a purchase in early January is a wash sale, so the loss is disallowed on the return for the year of the sale.
+
 The statute covers "stock or securities." Under current law, no statute or guidance extends it to digital assets such as bitcoin that are not securities, so a taxpayer may sell such an asset at a loss and buy it back right away and still deduct the loss.
+
+<MultipleChoice>
+
+On December 20, 2026, Casey sells 100 shares of Grizzly Inc. stock for \$8,000. Casey bought the shares in 2024 for \$11,000. On January 10, 2027, Casey buys 100 shares of Grizzly Inc. stock for \$8,500. What is Casey's basis in the shares bought on January 10, 2027?
+
+- \$8,000
+  > This is the amount Casey received for the shares sold, not the cost of the new shares. Replacement shares start from their own \$8,500 cost, plus the disallowed loss.
+- \$8,500
+  > This is the cost of the new shares alone. The purchase falls within 30 days after the sale, so the \$3,000 loss is disallowed and added to their basis, even though the purchase is in the next tax year.
+- \$11,000
+  > This carries over the basis of the shares sold. Under the wash sale rule, the replacement shares take their own cost plus the disallowed loss.
+- [o] \$11,500
+  > The \$3,000 loss on the December sale is disallowed because Casey bought identical stock 21 days later, and it is added to the \$8,500 cost of the new shares.
+
+Casey's \$3,000 loss (\$11,000 of basis less \$8,000 of proceeds) is a wash sale, because Casey bought substantially identical stock within 30 days after the sale. The window ignores the year-end, so the 2026 loss is disallowed even though the purchase is in 2027. The disallowed loss is added to the cost of the replacement shares, \$8,500 + \$3,000 = \$11,500, and their holding period includes the time Casey held the shares sold, so they are already long-term.
+
+</MultipleChoice>
 
 ---
 
-## Personal-Use Property
+## Personal-Use Property {/* #personal-use-property */}
 
 A loss on the sale of **personal-use property**, such as a personal residence, car, or boat, is **never deductible**. A gain on the same property is taxable. (A casualty loss on personal-use property is the narrow exception, covered in [Adjustments and Deductions](./adjustments-and-deductions.md).)
 
@@ -160,7 +315,7 @@ A loss on the sale of **personal-use property**, such as a personal residence, c
 
 ---
 
-## Net Operating Losses for Individuals
+## Net Operating Losses for Individuals {/* #net-operating-losses-for-individuals */}
 
 An individual has a **net operating loss (NOL)** when business deductions exceed income; nonbusiness deductions such as the standard deduction do not create an NOL. For losses arising in tax years beginning after 2017:
 
@@ -175,7 +330,7 @@ An individual has a **net operating loss (NOL)** when business deductions exceed
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Loss Limitation | IRC Section | Key Rule |
 |---|---|---|

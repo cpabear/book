@@ -1,10 +1,14 @@
+---
+uid: aud-audit-sampling-concepts
+---
+
 # Audit Sampling Concepts
 
 No auditor examines every invoice, paycheck, and receivable. Instead, the auditor tests part of a population and uses the results to reach a conclusion about the whole. That shortcut is what makes an audit affordable, but it carries a cost: the part tested may not look like the whole. This chapter explains what counts as audit sampling, how the auditor matches the sampling method to the procedure, how to choose the population to sample, and the risks that come with drawing conclusions from a sample. The next two chapters apply these ideas to tests of controls and to tests of details.
 
 ---
 
-## What Counts as Audit Sampling
+## What Counts as Audit Sampling {/* #what-counts-as-audit-sampling */}
 
 **Audit sampling** is applying an audit procedure to less than 100% of the items in a population so that the items selected are expected to be representative, and then using the results to reach a conclusion about the entire population. The key word is *representative*: the auditor projects what the sample shows onto the items that were never looked at.
 
@@ -14,7 +18,7 @@ Technology has made this distinction more practical. With audit data analytics, 
 
 ---
 
-## Matching the Method to the Procedure
+## Matching the Method to the Procedure {/* #matching-the-method-to-the-procedure */}
 
 The 2027 blueprint frames the choice in two pairs: the sampling method (attributes or variables) must fit the objective of the procedure (a test of controls or a test of details).
 
@@ -27,7 +31,7 @@ Attribute sampling counts how often something happens. Each purchase order eithe
 
 ---
 
-## Choosing the Population
+## Choosing the Population {/* #choosing-the-population */}
 
 A sample can only tell the auditor about the population it was drawn from, so the population has to fit the objective of the procedure. Two questions settle the choice.
 
@@ -37,9 +41,26 @@ A sample can only tell the auditor about the population it was drawn from, so th
 
 The auditor also defines the **sampling unit**, the individual item selected (a customer balance, an invoice, one day's reconciliation, or, in probability-proportional-to-size sampling, a single dollar), and decides what counts as a deviation or a misstatement before testing begins.
 
+<MultipleChoice>
+
+The auditor of Polar Inc. plans a sample to test whether Polar's accounts payable at December 31, Year 1, are complete. From which population should the auditor select the sample?
+
+- Balances on the year-end accounts payable listing
+  > Sampling recorded balances tests whether they exist and are accurate. A liability Polar failed to record is not on the listing, so it can never be selected.
+- Vendor invoices recorded in the December purchases journal
+  > These invoices were already recorded. Vouching them supports the occurrence of recorded purchases but cannot reveal one that was left out.
+- [o] Cash disbursements made in January and February, Year 2
+  > Payments made after year-end include payments of liabilities that existed at December 31. Tracing them back to the year-end records can reveal a liability that was never recorded.
+- Cash disbursements made in December, Year 1
+  > December payments settled liabilities before year-end, so they were no longer payables at December 31. They come from the wrong period to reveal an unrecorded year-end liability.
+
+To test completeness, the auditor samples from a population that would contain the omitted items and traces them into the records. Unrecorded payables at year-end usually show up when they are paid, so cash disbursements after year-end (along with receiving reports and unmatched vendor invoices) are the natural population. Sampling the recorded payables points in the other direction and tests existence. Before sampling, the auditor also obtains evidence that the population listing is complete.
+
+</MultipleChoice>
+
 ---
 
-## Statistical and Nonstatistical Sampling
+## Statistical and Nonstatistical Sampling {/* #statistical-and-nonstatistical-sampling */}
 
 Either attribute or variables sampling can be statistical or nonstatistical. Both are acceptable under AICPA and PCAOB standards, and both can provide sufficient appropriate evidence when properly applied.
 
@@ -51,7 +72,7 @@ Either attribute or variables sampling can be statistical or nonstatistical. Bot
 
 The difference lies in how sampling risk is handled, not in the quality of the evidence. A nonstatistical sample should usually be about as large as a well-designed statistical sample for the same objective. Professional judgment runs through both approaches: the auditor still defines the population, sets the acceptable risk and tolerable error, and decides what the results mean.
 
-### Selection Methods
+### Selection Methods {/* #selection-methods */}
 
 | Method | How it works | Use |
 |---|---|---|
@@ -63,13 +84,30 @@ The difference lies in how sampling risk is handled, not in the quality of the e
 
 ---
 
-## Sampling Risk and Nonsampling Risk
+## Sampling Risk and Nonsampling Risk {/* #sampling-risk-and-nonsampling-risk */}
 
 **Sampling risk** is the risk that the auditor's conclusion from a sample differs from the conclusion the auditor would reach if the entire population were tested. It exists only because the auditor looked at a sample. Larger samples reduce it, and testing 100% of the items eliminates it.
 
 **Nonsampling risk** is the risk of a wrong conclusion for any other reason: choosing a procedure that cannot detect the problem (vouching recorded payables will never find an unrecorded one), misreading the evidence, or failing to recognize a deviation. A larger sample does nothing for nonsampling risk. Adequate planning, supervision, and the firm's quality management reduce it.
 
-### The Four Sampling Risks
+<MultipleChoice>
+
+The auditor of Kodiak Partners tests a sample of 60 cash disbursements for evidence that each was approved before payment. Which of the following is an example of nonsampling risk?
+
+- [o] A staff auditor overlooks a missing approval on a sampled disbursement
+  > Failing to recognize a deviation in an item that was examined has nothing to do with which items were selected. A larger sample would not prevent it, so it is nonsampling risk.
+- The sample's deviation rate is lower than the deviation rate in the population
+  > A sample that happens to look better than the population is the definition of sampling risk: the conclusion would differ if every disbursement were tested.
+- The sample suggests the control fails, though it operates effectively
+  > This is the risk of assessing control risk too high, one of the four sampling risks. It arises because only part of the population was examined.
+- A different random sample of 60 would have produced a different conclusion
+  > Variation in results from one sample to another is sampling risk. It shrinks as the sample grows and disappears when every item is tested.
+
+Sampling risk is the risk that a conclusion based on a sample differs from the conclusion the auditor would reach by testing the entire population, and a larger sample reduces it. Nonsampling risk is the risk of a wrong conclusion for any other reason, such as choosing an inappropriate procedure, misreading evidence, or failing to recognize a deviation. Planning, supervision, and quality management reduce nonsampling risk; sample size does not.
+
+</MultipleChoice>
+
+### The Four Sampling Risks {/* #the-four-sampling-risks */}
 
 Sampling risk can push the auditor in either direction, and the consequences are not equal.
 
@@ -86,7 +124,24 @@ The risks that threaten the opinion are the ones that make things look **better*
 
 :::
 
-### Confidence Level
+<MultipleChoice>
+
+The auditor of Kodiak Partners tests a sample of purchase orders for the required approval and concludes that the control is operating effectively. In fact, the deviation rate in the population is well above the auditor's tolerable rate. Which sampling risk did the auditor encounter, and does it threaten the audit's effectiveness or its efficiency, respectively?
+
+- Risk of overreliance; efficiency
+  > The risk is named correctly, but relying on a control that does not work can lead to too little substantive testing and an inappropriate opinion. That threatens effectiveness, not just efficiency.
+- Risk of underreliance; efficiency
+  > Underreliance is the opposite case: the sample suggests the control fails when it works. It costs extra work but does not threaten the opinion.
+- Risk of incorrect acceptance; effectiveness
+  > Incorrect acceptance is the matching risk in a test of details, where the auditor accepts a materially misstated balance. This was a test of controls.
+- [o] Risk of overreliance; effectiveness
+  > The sample made the control look better than it is, so control risk was assessed too low, and relying on the control can leave material misstatements undetected.
+
+In a test of controls, the risk of assessing control risk too low (overreliance) threatens effectiveness, and the risk of assessing it too high (underreliance) threatens efficiency. In a test of details, the matching risks are incorrect acceptance (effectiveness) and incorrect rejection (efficiency). The risks that make things look better than they are threaten the opinion, so sample size planning focuses on them.
+
+</MultipleChoice>
+
+### Confidence Level {/* #confidence-level */}
 
 The **confidence level** (also called the reliability level) is the complement of the effectiveness risk the auditor is willing to accept: the risk of assessing control risk too low in a test of controls, or the risk of incorrect acceptance in a test of details.
 
@@ -98,6 +153,6 @@ If the auditor will accept only a 5% risk of incorrect acceptance when testing B
 
 ---
 
-## How the Next Two Chapters Fit
+## How the Next Two Chapters Fit {/* #how-the-next-two-chapters-fit */}
 
 The chapter on tests of controls covers attribute sampling in detail: defining a deviation, setting the tolerable deviation rate, sizing the sample, and comparing the upper deviation rate to the tolerable rate. The chapter on substantive tests covers variables sampling: probability-proportional-to-size sampling, the classical methods (mean-per-unit, ratio, and difference estimation), stratification, and how to project the misstatements found in a sample onto the whole population.

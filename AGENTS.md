@@ -70,6 +70,7 @@ CPA Bear Book is an open-source, Docusaurus-based textbook for CPA exam candidat
 ```
 book/
 ├── content/                  # Raw source material (outlines, Q&A CSV, topic checklists)
+│   └── research/             # Research notes for agents, such as how CPA exam questions are written
 ├── docs/                     # All site documentation (MDX files)
 │   ├── far/                  # Financial Accounting and Reporting pages
 │   ├── aud/                  # Auditing and Attestation pages
@@ -80,29 +81,43 @@ book/
 ├── src/
 │   ├── components/
 │   │   ├── AuditReport/      # Sample reports and letters styled as signed documents on letterhead
+│   │   ├── GitHubLink/       # GitHub icon button in the navbar
 │   │   ├── JournalEntry/     # Journal entries from `journal` fences, with account type labels
+│   │   ├── MultipleChoice/   # In-chapter practice questions (Dataslope's multiple-choice card)
 │   │   └── TextSize/         # "Aa" reader text size control in the navbar
 │   ├── clientModules/
-│   │   └── tableLayout.ts    # Centers wide chapter tables and indents narrow ones
+│   │   ├── tableLayout.ts    # Centers wide chapter tables and indents narrow ones
+│   │   └── sidebarScroll.ts  # Scrolls the sidebar to the current page's link
 │   ├── css/
 │   │   └── custom.css        # Global custom CSS, including the home and blueprint page tokens
 │   ├── pages/
 │   │   ├── index.tsx         # Home page
 │   │   ├── about.tsx         # About page
+│   │   ├── whats-new.md      # What's new: notable changes by month (/whats-new)
 │   │   └── blueprint/2027/   # CPA Exam Blueprints 2027 guide (/blueprint/2027)
 │   └── theme/
 │       ├── CodeBlock/        # Swizzled CodeBlock to intercept `journal` language fences
 │       ├── Admonition/Icon/  # Lucide icons for admonitions (Note, Tip, Info, Warning, Danger)
 │       ├── Mermaid/          # Swizzled Mermaid: serial rendering and click-to-enlarge viewer
-│       ├── DocBreadcrumbs/   # Book icon home crumb plus the exam section crumb (FAR, AUD, ...)
+│       ├── MDXComponents.tsx # Makes <MultipleChoice> available on every page without an import
+│       ├── DocBreadcrumbs/   # Library icon home crumb plus the exam section crumb (FAR, AUD, ...)
+│       ├── Navbar/ColorModeToggle/ # Two-state light/dark toggle, followed by the GitHub button
 │       ├── NavbarItem/       # Registers custom navbar item types (custom-textSize)
 │       ├── PaginatorNavLink/ # Previous and Next links with lucide chevrons
-│       └── SearchBar/        # Pagefind search
+│       └── SearchBar/        # Pagefind search, a borderless button in the navbar
 ├── i18n/en/code.json         # Overrides for theme labels (sentence-case admonition titles)
-├── static/                   # Static assets (images, favicon, `_redirects`)
+├── plugins/
+│   ├── book-refs.ts          # Checks page uids and heading IDs; writes refs.json and /ref/ redirects
+│   ├── book-version.ts       # The book version: the date of the commit being built
+│   └── remark-multiple-choice.ts # Splits and checks <MultipleChoice> questions at build time
+├── scripts/
+│   ├── fetch-git-history.mjs # Fetches full git history before a build, for page update dates
+│   └── check-questions.mjs   # Lints practice questions and heading IDs (npm run check-questions)
+├── static/                   # Static assets (images, favicons, `_redirects`, `_headers`)
 │   └── img/illustrations/    # Home and blueprint page illustrations (WebP, transparent)
 ├── docusaurus.config.ts      # Site configuration (title, navbar, footer, plugins)
 ├── sidebars.ts               # Sidebar structure for all six exam sections
+├── retired-refs.json         # Retired page and heading IDs, each mapped to its replacement
 ├── tsconfig.json             # TypeScript configuration
 ├── wrangler.jsonc            # Cloudflare Workers config (production domain, previews)
 └── package.json
@@ -116,8 +131,9 @@ All commands are run from the repository root.
 |---------|---------|
 | `npm ci` | Install dependencies (use this, not `npm install`) |
 | `npm run start` | Start local dev server at `http://localhost:3030` |
-| `npm run build` | Production build (runs broken-link check) |
+| `npm run build` | Production build (runs the broken-link, broken-anchor, and stable reference checks) |
 | `npm run typecheck` | Run TypeScript type checking |
+| `npm run check-questions` | Lint practice questions and heading IDs (pass files or folders to check only those) |
 | `npm run clear` | Clear Docusaurus cache |
 | `npm run serve` | Serve the production build locally |
 
@@ -132,7 +148,25 @@ All commands are run from the repository root.
 All content lives under `docs/`. Each section has its own subdirectory mirroring the sidebar defined in `sidebars.ts`. When adding a new page:
 
 1. Create the MDX file in the correct `docs/<section>/` subdirectory.
-2. Add the doc ID (file path without extension, relative to `docs/`) to `sidebars.ts` in the appropriate category.
+2. Give it a `uid` in its front matter and run `npm run write-heading-ids` (see [Stable References](#stable-references)).
+3. Add the doc ID (file path without extension, relative to `docs/`) to `sidebars.ts` in the appropriate category.
+
+### Stable References
+
+Every chapter and every heading has a fixed ID, so a test bank question (or any other link) can point to a page or a section and keep working when the page moves to another part, its file is renamed, or its wording changes. A reference is `uid` for a page or `uid#heading-id` for a section, such as `far-inventory#lower-of-cost-and-net-realizable-value`.
+
+- **Page uid.** Each chapter's front matter has a `uid`. A new page takes its exam section and file name (`aud-going-concern`); a section's index page is the section alone (`far`). A uid is lowercase words joined by hyphens and unique across the book. Once published it never changes, even if the file, title, part, or exam section does, and it is never reused. Nothing reads meaning from it: `far-inventory` stays `far-inventory` even if the chapter moves to BAR.
+- **Heading IDs.** Every heading from `##` down ends with its ID, written as an MDX comment because the `future.v4` flag turns off the older `{#id}` syntax:
+
+  ```md
+  ### Lower of Cost and Net Realizable Value {/* #lower-of-cost-and-net-realizable-value */}
+  ```
+
+  The ID is the heading's anchor, so it is unique within its page. After adding headings, run `npm run write-heading-ids`: it gives each new heading an ID from its text and leaves existing IDs alone. When you reword a heading, keep its ID. Never run the command with `--overwrite`, and never edit or remove an existing ID by hand.
+- **Removing, merging, or splitting.** When a page or section goes away, add its ID to `retired-refs.json`, mapped to the page or section that replaces it, such as `{ "far-inventory#lower-of-cost-or-market": "far-inventory#subsequent-measurement" }`. When you split a section, the original ID stays with the part that keeps most of its content, and the new part gets a new ID.
+- **Build checks.** `plugins/book-refs.ts` fails the build when a chapter has no uid or repeats one, a heading has no ID or repeats one on its page, or `retired-refs.json` retires an ID that still exists or points to one that does not. The dev server prints the same problems as warnings. `onBrokenAnchors: "throw"` also fails the build on a link to a missing heading.
+- **`refs.json`.** Every build writes `/refs.json` with each page's exam section, part, title, current URL, last update date, and a hash of its text; each section's title, level, parent heading, and hash; the book version; and the retired IDs. A section's hash covers its heading, its text and subsections, and any MDX partial it renders, so the test bank can flag questions whose sections changed since they were last checked. `static/_headers` lets other sites fetch the file.
+- **Permanent links.** The build also adds a `/ref/<uid>` redirect for every page to `_redirects`, so `https://book.cpabear.com/ref/far-inventory#lower-of-cost-and-net-realizable-value` always reaches the page's current URL.
 
 ### Journal Entry Code Blocks
 
@@ -212,6 +246,50 @@ The same file exports `SampleLetter` for sample letters, used on `sample-audit-l
 
 Base report and letter wording on the current illustrations in the AU-C, AR-C, and AT-C sections and the PCAOB standards, adapted to the book's companies, and escape dollar signs as in the rest of the book.
 
+### Practice Questions
+
+Chapters can end a section with a practice question for the reader to answer on the spot. The `MultipleChoice` component in `src/components/MultipleChoice` is a copy of the multiple-choice card from Dataslope (github.com/dataslope/dataslope, `app/_components/multipleChoice`), which shares its author with this book. `src/theme/MDXComponents.tsx` registers it for every page, so a chapter uses it without an import. Write the question as the tag's children:
+
+````md
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. ... What amount should Bear report as ... in its December 31, Year 1, balance sheet?
+
+- \$10,000
+  > What this choice gets wrong: the mistake that leads to it.
+- [o] \$12,000
+  > Why this is the answer, in a sentence or two.
+- \$14,000
+  > What this choice gets wrong.
+- \$16,000
+  > What this choice gets wrong.
+
+The overall explanation: the full solution, worked from the facts in the question.
+
+</MultipleChoice>
+````
+
+- **Parts.** Everything before the list of choices is the question (the stem), and it may hold several paragraphs and a table. The list is the choices. Everything after the list is the overall explanation. Leave a blank line after the opening tag and before the closing tag.
+- **The answer.** Mark exactly one choice with `[o]` right after its dash.
+- **An explanation for every choice and for the question.** Every choice gets its own explanation: a `>` line indented two spaces under the choice's `-` line (without the indent, the list ends there). Every question also gets an overall explanation after the choices. This is a firm rule: readers see every explanation after they answer, so each wrong choice must say what mistake leads to it, and the answer must say why it is right.
+- **No cheering.** Because every reader sees every explanation, none may open with "Correct", "Right", "Exactly", "Yes", or similar. State the reason instead.
+- **Build checks.** `plugins/remark-multiple-choice.ts` splits the question into its parts at build time and fails the build when a question has no stem, fewer than two choices, no choice or more than one marked `[o]`, a choice without an explanation, an explanation that opens with one of those words, or no overall explanation.
+- **Lint.** `npm run check-questions` (or `npm run check-questions -- docs/far/assets` for one folder) compiles each chapter with the same plugins, so it catches what the build would, without a full build. It also flags the conventions below that a machine can check: placement, four choices, amounts in ascending order, the answer as the longest text choice, calendar years outside REG and TCP, unescaped dollar signs, untagged journal lines, "choice A", missing heading IDs, and banned characters. It prints each chapter's question count and how the answers are spread over the four positions. Run it before committing questions; it should report no problems.
+- **Formatting.** Every part goes through the book's own Markdown pipeline, so escape dollar signs (`\$`), and use tables, math, links, and `journal` fences as in the rest of the chapter, with a type code on every journal line.
+- **Search.** Questions are marked `data-pagefind-ignore`, so a search lands on the text that teaches the idea rather than on a question about it.
+
+Questions should read like the ones on the CPA exam. `content/research/cpa-exam-mcq-format.md` describes how the AICPA writes them, with sources; read it before writing questions. In short:
+
+- **Four choices, one best answer.** No "all of the above", "none of the above", Roman-numeral items (I only, II only, both, neither), or choices that combine other choices. The AICPA's released questions use none of these.
+- **A short scenario and a direct question.** Use the book's company names (one or two per question, matching the chapter) and relative years (Year 1, Year 2) rather than calendar years, set off with commas: "its December 31, Year 2, balance sheet". End with a direct question in one of the exam's usual forms: "What amount should Bear report as ... in its December 31, Year 2, balance sheet?", "Which of the following ...?", or "What amount, if any, ...?" with \$0 as a choice. For a two-part answer, name both parts, end with "respectively", and write each choice as a pair separated by a semicolon ("Understated; no effect").
+- **Name the kind of entity.** FAR assumes a for-profit business under U.S. GAAP. Say "nongovernmental, not-for-profit" for an NFP and "city", "county", or "state" for a government, as the blueprint does.
+- **Give what a candidate is given.** Questions are closed-book and use a basic calculator, so state tax rates, fair values, and present value factors (to six decimals, often with the factor for the wrong timing beside the right one). Include one to three plausible facts the rule does not use (a normal profit margin in a lower of cost and NRV question, say), never a trick. A prepared candidate should finish in about 2 minutes.
+- **Mostly Application.** Most questions apply a rule to numbers; some test Remembering and Understanding with text choices. Keep any Analysis-style question (the effect of an error on two years, say) to a single inference.
+- **Positive stems.** Prefer them. If a question must ask which choice is not true, write the word in lowercase and bold (**not**, **except**).
+- **Choices.** List amounts in ascending order, with \$0 first when it is a choice. Keep text choices parallel in grammar and similar in length, and do not let the answer be the longest. Vary the answer's position from question to question. The card shows no letters, so explanations refer to a choice by its amount or wording, never "choice A".
+- **Distractors from real mistakes.** Each wrong choice should be what a candidate gets by making one specific, common mistake: the wrong period, gross instead of net of tax, a missed step, the wrong base or factor, an item from another category, or a rule from a neighboring topic. Its explanation names that mistake.
+- **Placement and number.** Put a question at the end of the section it tests, before the next heading, and test what that section teaches. Prefer one per section; a long section may end with two in a row that test different points, never three. Never put one directly under a heading, in the middle of a section, or inside a list, admonition, table, or component (the lint checks placement). Each exam section has about 300 questions, spread over its chapters roughly in proportion to their length, so most chapters have five to fifteen. Before adding one, read the chapter's existing questions and test something they do not; where a chapter has no room, teach a new point in a short subsection rather than piling up questions. Topics the blueprint moved to BAR (goodwill impairment, business combinations, derivatives, lessor accounting, and so on) are background in FAR chapters; a question there should test the FAR task or be left out.
+
 ### Writing Style
 
 The site should read like a readable book, not a rulebook or a dry textbook. Write for a smart candidate studying alone.
@@ -233,27 +311,59 @@ Because a bare `$` starts math, always escape dollar amounts in prose and tables
 
 ### Diagrams
 
-Use standard Mermaid syntax in ` ```mermaid ` fences. A diagram that is drawn smaller than its natural size (on phones, or when it is wider than the column) gets an expand button and opens full screen on click; a diagram shown at full size has neither. Every diagram should still be legible inline. Diagrams are centered, with labels in the body serif (set in both `docusaurus.config.ts`, so Mermaid sizes nodes with it, and `custom.css`) and transparent nodes with 1px borders in the text color. To highlight an outcome, color a node with `style X fill:#d9ead3,stroke:#333` (light fills only); such nodes keep their fill and get dark label text in both color modes. The docs column is about 860px wide on desktop, so prefer left-to-right (`LR`) layouts for trees with many siblings, split large diagrams, and break long labels with `<br/>`.
+Use standard Mermaid syntax in ` ```mermaid ` fences. A diagram that is drawn smaller than its natural size (on phones, or when it is wider than the column) gets an expand button and opens full screen on click; a diagram shown at full size has neither. Every diagram should still be legible inline. Diagrams are centered, with labels in the body serif (set in both `docusaurus.config.ts`, so Mermaid sizes nodes with it, and `custom.css`) and transparent nodes with 1px borders in the text color. To mark a node, color it with one of the palette's diagram fills, such as `style X fill:#b4efbf,stroke:#333`: `#b4efbf` for a good outcome, `#ffd2cc` for a bad one, `#fef925` for the step to notice, and `#c2e2ff` for a neutral category. Such nodes keep their fill and get dark label text in both color modes. The docs column is about 860px wide on desktop, so prefer left-to-right (`LR`) layouts for trees with many siblings, split large diagrams, and break long labels with `<br/>`.
 
 ## Design Rules
 
 These rules apply to every page and component, including the home page, the blueprint guide, and theme overrides.
 
+- **Color palette.** The book uses one palette, Glacier, defined once as variables at the top of `src/css/custom.css`. Use those variables rather than new colors, and when a value changes, change it there and in the places listed below.
+
+  | Role | Light | Dark | Where |
+  |---|---|---|---|
+  | Page background | `#ffffff` | `#1b1b1d` | Infima defaults |
+  | Body text, logo, and favicon | `#1c1e21` | `#e3e3e3` | Infima defaults, logo SVGs, favicons |
+  | Links (ice cyan) | `#007a92` | `#00cff7` | `--ifm-color-primary` and its scale |
+  | Highlight (lemon), with dark text | `#fef925` | `#f1eb00` | `--cpab-highlight` |
+  | Note (azure): title, fill, bar | `#0075ba`, `#f0f8ff`, `#009ff9` | `#2ea9ff`, `#092032`, `#1da6ff` | `--cpab-note*` |
+  | Tip (green) | `#00823a`, `#e9fdec`, `#00b754` | `#28bc5e`, `#0c2412`, `#0fbd59` | `--cpab-tip*` |
+  | Info (teal) | `#007f74`, `#e7fcf9`, `#00b0a2` | `#00beaf`, `#002421`, `#00b7a8` | `--cpab-info*` |
+  | Warning and Caution (orange) | `#ab5b00`, `#fff5ed`, `#e07a00` | `#fd8a00`, `#2e1806`, `#e97f00` | `--cpab-warning*` |
+  | Danger (red) | `#df071a`, `#fff4f2`, `#f75e54` | `#ff786d`, `#301512`, `#ff655a` | `--cpab-danger*` |
+  | Right answer: text, fill, solid | `#007f38`, `#ddfbe2`, `#00843b` | `#30c162`, `#0b2a14` | `--cpab-right*`, `MultipleChoice` |
+  | Wrong answer: text, fill, solid | `#db0017`, `#ffedeb`, `#e3121e` | `#ff7f73`, `#391714` | `--cpab-wrong*`, `MultipleChoice` |
+  | Diagram fills: good, bad, highlight, info | `#b4efbf`, `#ffd2cc`, `#fef925`, `#c2e2ff` | same | Mermaid `style` lines |
+  | Exam sections: FAR, AUD, REG, BAR, ISC, TCP | `#007533`, `#0068a5`, `#cb0015`, `#a127c0`, `#007268`, `#9a5200` | `#28bc5e`, `#2ea9ff`, `#ff786d`, `#d67ff0`, `#00beaf`, `#fd8a00` | `--sec-*` in `custom.css` |
+
+  The rules behind it: text and titles pass 4.5:1 on their background (links 7:1 in dark mode); body text keeps at least 13:1 on admonition fills in light mode and 11:1 in dark mode; highlights stay bright in dark mode and always carry dark text (`#1c1e21`), never light; the solid right and wrong colors pass 4.5:1 with white text. Links in chapter text are underlined (a 50% tint of the link color, full color on hover), so they never depend on color alone. Notes are always blue or aqua, links are never green or red, and warnings are orange. The home and blueprint pages use the same palette through their `--land-*` tokens (a near-black hero, lemon for the headline accent and main buttons, the link color for kickers), with one exception kept on purpose: the blueprint band is blueprint blue. Each exam section has its own color (`--sec-*`), one of the palette's accent hues: green, azure, red, purple (Glacier's own purple, which no admonition uses), teal, and orange. In dark mode these are the admonition title colors; in light mode they are a little deeper, so a section label keeps 4.5:1 on the page background and on its own 10% tint. Solid section blocks carry white text in light mode and the dark surface color in dark mode.
 - **No all-caps labels.** Do not set kickers, badges, tags, eyebrows, subtitles, or headings in all capitals, whether with `text-transform: uppercase`, `font-variant: small-caps`, or typed capitals, unless it is strictly necessary. Use normal casing (sentence case for labels) with the same letter spacing as the surrounding headings or paragraphs, not the wide tracking that usually comes with capitals. Capitals that belong to the text itself, such as acronyms (FAR, PCAOB) and verbatim quotes, are fine.
-- Docusaurus and Infima uppercase admonition headings by default. `src/css/custom.css` turns that off, and `i18n/en/code.json` capitalizes the default admonition labels (`Note`, `Tip`, `Warning`) that appear when an admonition has no custom title. Keep both in place. `custom.css` also sets admonition headings to 1em with an icon 1.1em tall and 0.55em of space below, and 1.75em of space above and below each admonition. Admonition icons are lucide outline icons in the admonition's text color, from `src/theme/Admonition/Icon` (Note: notebook-pen, Tip: lightbulb, Info: info, Warning and Caution: triangle-alert, Danger: octagon-alert).
-- **Typefaces.** Chapter body text (`.markdown`: paragraphs, lists, tables, admonition text) uses Source Serif 4 through `--cpab-font-body`. Headings and interface text (navbar, sidebar, table of contents, breadcrumbs, buttons, tabs) use Inter. Components inside chapters that act as controls or ledgers, such as `JournalEntry` and the `AuditReport` toolbar, set `font-family: var(--ifm-font-family-base)` to stay in Inter. The home and blueprint pages use Inter, except the chapter excerpt on the home page. Both fonts load from Google Fonts in `docusaurus.config.ts`.
+- Docusaurus and Infima uppercase admonition headings by default. `src/css/custom.css` turns that off, and `i18n/en/code.json` capitalizes the default admonition labels (`Note`, `Tip`, `Warning`) that appear when an admonition has no custom title. Keep both in place. `custom.css` also sets admonition headings to 1em with an icon 1.1em tall and 0.55em of space below, and 1.75em of space above and below each admonition. Each admonition has a faint fill in its hue, a 5px bar in the full hue on the left, its title and icon in a deeper shade, body text in the normal text color, and no shadow (see the color palette above). Admonition icons are lucide outline icons in the title color, from `src/theme/Admonition/Icon` (Note: notebook-pen, Tip: lightbulb, Info: info, Warning and Caution: triangle-alert, Danger: octagon-alert).
+- **Typefaces.** Chapter body text (`.markdown`: paragraphs, lists, tables, admonition text) uses Source Serif 4 through `--cpab-font-body`. Headings and interface text (navbar, sidebar, table of contents, buttons, tabs) use Inter. Breadcrumbs are the exception: Source Serif 4 at 14px, fixed rather than following the reader's text size. Components inside chapters that act as controls or ledgers, such as `JournalEntry` and the `AuditReport` toolbar, set `font-family: var(--ifm-font-family-base)` to stay in Inter. The home and blueprint pages use Inter, except the chapter excerpt on the home page. Both fonts load from Google Fonts in `docusaurus.config.ts`.
 - **Font weight.** Do not use weights above 600 unless it is strictly necessary. Headings, `<strong>`, `<b>`, and table headers are 600 in both fonts; `custom.css` sets `--ifm-font-weight-bold` to 600, which Infima also uses for heading weight. Sidebar and mobile drawer menu items (`.menu__link`) use 450. The desktop sidebar is 14px with 0.35rem vertical item padding; the mobile drawer keeps Infima's 16px and wider spacing for tapping.
-- **Sidebar and breadcrumbs.** No backgrounds, on hover or for the current page: the current page is marked by the link color only. Other sidebar items and ancestor breadcrumbs rest in the menu gray and move to the full text color on hover (white in dark mode), a quiet cue that does not look like the current page. On desktop the sidebar has no rule along its right edge, and its scrollbar is a thin rounded thumb in a quiet gray on a clear track, with no arrow buttons, that widens and darkens while hovered or dragged. Infima's `thin-scrollbar` sets `scrollbar-width: thin`, which makes Chromium ignore `::-webkit-scrollbar` styles (and draw arrow buttons on Windows), so `custom.css` resets it where those styles are supported and uses the standard properties in Firefox. The desktop sidebar's list ends with 4rem of padding, so its last item can scroll up off the bottom edge. Sidebar category chevrons are lucide's chevron-down, drawn as a CSS mask at the menu text size (`--cpab-chevron` in `custom.css`). Breadcrumbs start with a lucide book icon (the home link) and the page's exam section (FAR, AUD, REG, BAR, ISC, TCP), both from `src/theme/DocBreadcrumbs/Items/Home`.
+- **Sidebar and breadcrumbs.** No backgrounds, on hover or for the current page: the current page is marked by the link color only. Other sidebar items and ancestor breadcrumbs rest in the menu gray and move to the full text color on hover (white in dark mode), a quiet cue that does not look like the current page. On desktop the sidebar has no rule along its right edge, and its scrollbar is a thin rounded thumb in a quiet gray on a clear track, with no arrow buttons, that widens and darkens while hovered or dragged. Infima's `thin-scrollbar` sets `scrollbar-width: thin`, which makes Chromium ignore `::-webkit-scrollbar` styles (and draw arrow buttons on Windows), so `custom.css` resets it where those styles are supported and uses the standard properties in Firefox. The desktop sidebar's list ends with 4rem of padding, so its last item can scroll up off the bottom edge. The docs sidebars show the whole table of contents: `sidebarCollapsible: false` in `docusaurus.config.ts` keeps every category (a part of the book, such as Assets) open, with no chevrons. A part's label is a quiet heading, not a link: Inter at 600 in the text color, which it keeps on hover and when it holds the current page, with 1rem of space above and its chapters flush beneath it rather than indented. Keep parts one level deep. After each page change, `src/clientModules/sidebarScroll.ts` scrolls the desktop sidebar just enough to show the current page's link, a third of the way down, so readers of long sidebars such as AUD can see where they are; a link already in view does not move. The chevron styles (lucide's chevron-down drawn as a CSS mask, `--cpab-chevron` in `custom.css`) stay in place in case collapsible categories return. Each sidebar's first item is the section's index page, titled with the section's full name and its abbreviation in parentheses, such as "Financial Accounting and Reporting (FAR)". Breadcrumbs are set in Source Serif 4 at 14px, with about 13px between each crumb and its chevron (`--ifm-breadcrumb-padding-horizontal` and `--ifm-breadcrumb-spacing` on `.theme-doc-breadcrumbs`). They start with lucide's library-big icon (the home link) and the page's exam section (FAR, AUD, REG, BAR, ISC, TCP), both from `src/theme/DocBreadcrumbs/Items/Home`, which takes the section from that first sidebar item and shows only the abbreviation in parentheses.
 - **Chapter tables.** No fills or stripes. Rules are 1px in the text color between rows and columns, including under the header, with no rule on the outer left and right edges (outer cells keep their padding). Tables take their natural width and are centered; tables no wider than half the text column sit at the list indent instead (`src/clientModules/tableLayout.ts` marks them with `data-narrow`). Header cells are Inter and sit on the header rule; body cells align to the top. Body cells use equal-width digits, so right-align amount columns in Markdown (`|---:|`) to line amounts up. That marker right-aligns the column's header too, so the label sits over its numbers; other headers are left-aligned. Set in `custom.css`.
 - **Journal entries.** No fill, with the same 1px rules in the text color as chapter tables, except that the empty header corner over the date and account columns is open: the top rule runs only over Debit and Credit, and Debit keeps the line on its left. Every journal shares a preferred width (`--journal-width`, 38em, which fits 86% of the book's journals) and grows past it only when an account name or amount would otherwise wrap, up to the full text column; journals are centered. On screens up to 768px, amount columns shrink toward their numbers and cells tighten so account names keep whole words. Account names with a type have a faint dotted underline; the type label sits just above the name, in Inter on the surface color with a 1px rule in the text color, and appears on hover (mouse), focus (keyboard), or tap (touch). It is hidden otherwise, so it stays out of copied text, and Pagefind skips it. Set in `src/components/JournalEntry/styles.module.css`.
-- **Previous and Next links.** The links at the bottom of each page have no box, padding, or hover background. The "Previous" and "Next" labels are Inter at 15px and weight 450 in a quiet gray (Infima's gray-700 in light mode, gray-600 in dark), with lucide chevrons before "Previous" and after "Next" (`src/theme/PaginatorNavLink`) in place of Infima's `«` and `»`. Page names are Source Serif 4 at the body text size (`--cpab-text-base`: 16px, or 17px below 996px) and weight 500 in the link color, underlined on hover. They are navigation, so they do not follow the reader's text size. Set in `custom.css`.
+- **Practice questions.** The `MultipleChoice` card keeps Dataslope's design; keep it in step with Dataslope's component rather than restyling it to match chapter tables or admonitions. Only its green, red, and blue come from the book's palette. The card is white (the page background in dark mode) with a 1px gray border and 8px corners. It is raised by a hard-offset shadow, not a box shadow: a layer of 45-degree hatching inside its own 1px border, 6px below and to the right of the card. The header has a "Question" badge in the link color with lucide's scroll-text icon and a quiet gray "Select one" with mouse-pointer-click. Choices have a quiet radio dot; once the reader picks one, the picked and correct choices turn red or green with x and check marks, every choice's explanation appears, a full-width green or red banner gives the verdict, and the overall explanation and a "Try again" button (rotate-ccw) follow. It uses Dataslope's `--ds-*` palette, defined in the stylesheet, with the greens and reds set to the book's right and wrong colors (so white text on the verdict banner passes 4.5:1) and the blue set to the link color, and Inter throughout, with sizes in em so it follows the reader's text size. Its question text is 16px beside 17px chapter text (16/17 of the chapter size), and its other text keeps Dataslope's proportions to it. It has 2.5em of space above and 3em (plus the 6px shadow) below, so it stands apart from the text around it. Set in `src/components/MultipleChoice/styles.module.css`.
+- **Page dates and version.** "Last updated on ..." under each chapter is Inter at 14px and weight 450, upright, in the same quiet gray as the "Previous" and "Next" labels, with the date not bolded. The footer's version note links take the footer text color with an underline, because the link color is too dark on the dark footer. Set in `custom.css`.
+- **Previous and Next links.** The links at the bottom of each page have no box, padding, or hover background. The "Previous" and "Next" labels are Inter at 15px and weight 450 in a quiet gray (Infima's gray-700 in light mode, gray-600 in dark), with lucide chevrons before "Previous" and after "Next" (`src/theme/PaginatorNavLink`) in place of Infima's `«` and `»`. Page names are Source Serif 4 at the body text size (`--cpab-text-base`, 17px) and weight 500 in the link color, underlined on hover. They are navigation, so they do not follow the reader's text size. Set in `custom.css`.
+- **Logo.** The navbar logo is the running bear in the body text color: `static/img/cpabear-logo-040.svg` (`#1c1e21`) in light mode and `cpabear-logo-040-dark.svg` (`#e3e3e3`) in dark mode, through `srcDark` in `docusaurus.config.ts`, because an `<img>` cannot take a CSS color. Keep both fills in step with the body text colors. It is 1.5rem tall, a little smaller than Infima's 2rem. Set in `custom.css`. The favicon is the same bear: `static/img/favicon.svg` in `#1c1e21` that switches to `#e3e3e3` when the system is in dark mode, `favicon.ico` (16, 32, and 48px, in `#1c1e21`) for browsers without SVG favicons, and `apple-touch-icon.png` (the bear on white, 180px). `headTags` in `docusaurus.config.ts` links all three; the ICO link carries `sizes="32x32"` so Chrome prefers the SVG, which is why Docusaurus's `favicon` option is unset. Regenerate all three when the logo changes.
+- **Navbar buttons.** On the right of the desktop navbar sit the "Aa" text size button, the light/dark toggle, the GitHub icon button, and search, 0.25rem apart. The first three are 2rem round icon buttons in the navbar link color that take a soft gray (`--ifm-color-emphasis-200`) on hover. The light/dark toggle (`src/theme/Navbar/ColorModeToggle`) has two states: every click flips between light and dark, with no system mode, and the page follows the system setting only until the reader picks one. Search (`src/theme/SearchBar`) has no border or fill at rest: an icon and a "Search" label in the navbar link color with a quiet ⌘K hint, taking the same soft gray pill on hover. On phones the bar shows only "Aa" and search (a round icon button); the toggle and GitHub sit in the drawer's header.
 - **Section breaks.** A `---` in a chapter renders as three small centered dots in the text color, with 3.5rem of space above and below. Set in `custom.css`.
 - **Letter spacing.** Body text uses `-0.01em` (`--ifm-letter-spacing-base`) and chapter headings `-0.02em` (`--ifm-letter-spacing-headings`), both in `custom.css`. Display headings on the home and blueprint pages set their own, slightly tighter values for their larger sizes.
-- **Reader text size.** The "Aa" button in the navbar (`src/components/TextSize`) opens a slider with seven stops from 90% to 150% (default 100%). It stores the chosen scale in `localStorage` and sets `--cpab-text-scale` inline on `<html>`, and a `headTags` script in `docusaurus.config.ts` applies it before the page paints (and maps the earlier Small, Large, and Extra large presets to 90%, 110%, and 130%), so keep the key, the range, and the legacy mapping in sync between the two. `custom.css` sizes chapter text (`.markdown`) as `--cpab-text-base` (16px, or 17px below 996px) times `--cpab-text-scale`, and scales content headings the same way. Only chapter content scales; the navbar, sidebar, and table of contents do not. **Components that render inside chapters must size their text in `em`, not `rem`**, so they follow the reader's choice (`JournalEntry` and `AuditReport` do).
+- **Reader text size.** The "Aa" button in the navbar (`src/components/TextSize`) opens a slider with seven stops from 90% to 150% (default 100%). It stores the chosen scale in `localStorage` and sets `--cpab-text-scale` inline on `<html>`, and a `headTags` script in `docusaurus.config.ts` applies it before the page paints (and maps the earlier Small, Large, and Extra large presets to 90%, 110%, and 130%), so keep the key, the range, and the legacy mapping in sync between the two. `custom.css` sizes chapter text (`.markdown`) as `--cpab-text-base` (17px on every screen) times `--cpab-text-scale`, and scales content headings the same way. Only chapter content scales; the navbar, sidebar, and table of contents do not. **Components that render inside chapters must size their text in `em`, not `rem`**, so they follow the reader's choice (`JournalEntry` and `AuditReport` do).
 
 ## Sidebar Configuration
 
-Sidebars are defined in `sidebars.ts` and exported as `farSidebar`, `audSidebar`, `regSidebar`, `barSidebar`, `iscSidebar`, and `tcpSidebar`. Each sidebar entry references a doc by its ID (the file path relative to `docs/`, without the `.md` extension).
+Sidebars are defined in `sidebars.ts` and exported as `farSidebar`, `audSidebar`, `regSidebar`, `barSidebar`, `iscSidebar`, and `tcpSidebar`. Each sidebar entry references a doc by its ID (the file path relative to `docs/`, without the `.md` extension). Each sidebar starts with the section's index page (titled "Financial Accounting and Reporting (FAR)" and so on, in its front matter), followed by one category per part of the book; every category is always open (see the sidebar design rule above).
+
+## Versioning
+
+The book has one version, and it is a date: the date of the commit being built (`plugins/book-version.ts`). On `main` that is the latest merge, because GitHub stamps the merge, squash, or rebase commit with the time it lands, so every production deploy carries a new version with nothing to bump by hand. Workers Builds passes the commit as `WORKERS_CI_COMMIT_SHA`; local builds use `HEAD`. Dates are in UTC.
+
+- **Footer.** Every page's footer reads "Updated December 5, 2026 (e03d9e5)": the date links to What's new and the short SHA to the commit on GitHub. The same version (date, label, and full SHA) is in `customFields.bookVersion` and in `refs.json`.
+- **Page dates.** Each chapter shows "Last updated on ..." above the Previous and Next links, from the last commit that touched its file (`showLastUpdateTime`). This needs full git history, so `npm run build` first runs `scripts/fetch-git-history.mjs`, which fetches the rest of a shallow clone. If that fails, the build still succeeds, but the dates are left off rather than shown wrong. A commit that touches every chapter, such as a bulk find-and-replace, moves every page's date, so keep sweeping mechanical changes rare. The dev server shows placeholder dates.
+- **What's new.** `src/pages/whats-new.md` lists the changes readers should know about, grouped by month, newest first: new chapters, rewritten sections, corrected rules, and new features. Add an entry in the same pull request as the change. Skip typo and wording fixes.
+- **Announcement bar.** For a change every reader should see, update the announcement bar in `docusaurus.config.ts` and give it a new `id`. Docusaurus remembers who closed the bar by its `id`, so a new one shows it again to those readers.
 
 ## Deployment
 
@@ -264,10 +374,11 @@ The site is hosted on Cloudflare Workers as static assets and deployed by Worker
 
 The build and deploy commands live in the Cloudflare dashboard (Worker **Settings** > **Builds**), and the Worker settings live in `wrangler.jsonc`. Keep the Worker `name` in `wrangler.jsonc` in sync with the dashboard, or builds fail. Pull requests also run the `test-deploy.yml` GitHub Actions build check. To reproduce Cloudflare's routing locally (trailing-slash redirects, 404 handling), run `npm run build && npx wrangler dev`.
 
-When a page moves, add a 301 rule to `static/_redirects` (Cloudflare's `_redirects` format) so old links keep working. For example, `/blueprint/2026` redirects to `/blueprint/2027`.
+When a page moves, add a 301 rule to `static/_redirects` (Cloudflare's `_redirects` format) so old links keep working. For example, `/blueprint/2026` redirects to `/blueprint/2027`. The build appends the `/ref/<uid>` redirects to the copy in `build/` (see [Stable References](#stable-references)), so do not add those by hand.
 
 ## TypeScript
 
 - The `tsconfig.json` extends `@docusaurus/tsconfig` and unsets its `baseUrl`, which TypeScript 7 no longer supports.
 - Run `npm run typecheck` to check types without building.
+- The local plugins in `plugins/` are TypeScript too; `docusaurus.config.ts` imports them directly. `scripts/fetch-git-history.mjs` is plain JavaScript because `npm run build` runs it with `node` before Docusaurus starts.
 - All source files in `src/` should be TypeScript (`.ts` / `.tsx`). Never commit compiled `.js` copies next to them (they are gitignored): webpack resolves `.js` before `.tsx`, so a stale copy silently replaces the real component, and duplicate pages cause "Duplicate routes found" warnings.

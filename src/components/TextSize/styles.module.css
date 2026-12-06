@@ -1,11 +1,12 @@
 /* A round button in the navbar (beside the color mode toggle on desktop and
-   beside search on phones) that opens a small panel */
+   beside search on phones) that opens a small panel. On desktop it sits
+   0.25rem from the toggle, the same gap as between the toggle and GitHub. */
 .wrapper {
   position: relative;
   display: flex;
   flex: none;
   align-items: center;
-  padding: 0 var(--ifm-navbar-item-padding-horizontal);
+  padding: 0 0.25rem 0 var(--ifm-navbar-item-padding-horizontal);
 }
 
 @media (max-width: 996px) {

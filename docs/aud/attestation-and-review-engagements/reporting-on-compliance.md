@@ -1,10 +1,14 @@
+---
+uid: aud-reporting-on-compliance
+---
+
 # Reporting on Compliance
 
 Lenders, regulators, and grantors often care less about whether the financial statements are fairly stated than about whether the entity followed the rules they set: the covenants in a loan agreement, the terms of a grant, or a regulator's reporting requirements. A CPA can report on compliance in three different settings, and the standard, the work, and the wording of the report all change with the setting. This chapter starts with that map, then works through each setting: a compliance report issued as a by-product of a financial statement audit, a compliance attestation engagement, and a compliance audit of government programs.
 
 ---
 
-## Three Settings for Compliance Reporting
+## Three Settings for Compliance Reporting {/* #three-settings-for-compliance-reporting */}
 
 | Setting | Standard | What the CPA Reports | Typical Example |
 |---|---|---|---|
@@ -14,9 +18,26 @@ Lenders, regulators, and grantors often care less about whether the financial st
 
 The key distinction is whether compliance is **incidental** or **principal**. In an AU-C 806 report, compliance is incidental: the auditor relies on the evidence already gathered in the financial statement audit and plans no separate compliance procedures. In AT-C 315 and AU-C 935 engagements, compliance is a principal objective, and the CPA plans and performs procedures aimed directly at it.
 
+<MultipleChoice>
+
+Kodiak Corp., a nonissuer that receives no government awards, is regulated by a state insurance department. The department requires Kodiak to engage a CPA to express an opinion on whether Kodiak complied with the department's claims-handling rules during Year 2. Kodiak's financial statements are audited by another firm. Under which standard should the CPA perform the engagement?
+
+- [o] AT-C 315, as an examination of Kodiak's compliance
+  > Compliance is the principal objective and the department wants an opinion, so the CPA examines compliance with specified requirements under AT-C 315.
+- AU-C 806, as a report in connection with a financial statement audit
+  > AU-C 806 gives negative assurance on accounting-related terms as a by-product of the auditor's own financial statement audit. This CPA is not Kodiak's auditor, and claims handling is not an accounting matter.
+- AU-C 935, as a compliance audit of government programs
+  > AU-C 935 applies to compliance audits under a governmental audit requirement, such as a single audit, performed with GAAS and GAGAS. Kodiak administers no government programs.
+- AT-C 210, as a review of compliance with the rules
+  > The SSAEs do not permit a review of compliance, and a review would give limited assurance, not the opinion the department requires.
+
+The setting decides the standard. AU-C 806 applies when a financial statement auditor gives negative assurance on accounting-related covenants or regulatory terms, with compliance incidental to the audit. AU-C 935 applies to compliance audits required by a governmental audit requirement, such as the Uniform Guidance, together with GAAS and GAGAS. When compliance with specified requirements is the principal objective outside those settings, AT-C 315 applies: the practitioner may examine compliance and express an opinion, or perform agreed-upon procedures, but may not review it.
+
+</MultipleChoice>
+
 ---
 
-## Reports in Connection With an Audit (AU-C 806)
+## Reports in Connection With an Audit (AU-C 806) {/* #reports-in-connection-with-an-audit-au-c-806 */}
 
 A lender often wants the auditor's comfort that the borrower complied with covenants that are measured from the financial statements, such as a minimum net worth or a maximum debt-to-equity ratio. AU-C 806 allows the auditor to give **negative assurance** on those matters, either in a separate report or in an other-matter paragraph of the auditor's report.
 
@@ -29,25 +50,42 @@ The report states that nothing came to the auditor's attention that caused the a
 
 **Example:** Bear Co.'s loan agreement requires a minimum net worth of \$5 million. The audited financial statements show net worth of \$6.2 million. After issuing an unmodified opinion, the auditor issues a separate report stating that nothing came to its attention indicating that Bear Co. failed to comply with the net worth covenant. The report's use is restricted to Bear Co. and its lender.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP has issued an unmodified opinion on the Year 2 financial statements of Polar Inc., a nonissuer. Polar's bank asks the auditor for a report, under AU-C 806, on Polar's compliance with the covenants in its loan agreement. On which of the following covenants may the auditor give negative assurance?
+
+- Maintain casualty insurance on all inventory and equipment
+  > Insurance coverage is not an accounting matter subjected to audit procedures, so the auditor cannot comment on it in an AU-C 806 report.
+- Keep the chief executive officer in office for the loan term
+  > Keeping a particular officer is a nonaccounting covenant. AU-C 806 negative assurance covers only accounting matters tested in the audit.
+- Hold valid environmental permits for each of its plants
+  > Permits are outside the accounting records. Reporting on them would take an engagement aimed at compliance, such as an AT-C 315 examination.
+- [o] Keep its ratio of total debt to equity at 2.0 or less
+  > The ratio is computed from audited balance sheet amounts, so the covenant relates to accounting matters subjected to audit procedures.
+
+AU-C 806 lets an auditor that has expressed an unmodified or qualified opinion give negative assurance on compliance with contractual or regulatory terms that relate to accounting matters subjected to audit procedures. The report states that nothing came to the auditor's attention that caused it to believe the entity failed to comply, notes that the audit was not directed primarily toward obtaining knowledge of compliance, and restricts its use to Polar, its bank, and those charged with governance. A debt-to-equity ratio is measured from the audited statements; insurance, management continuity, and permits are not accounting matters.
+
+</MultipleChoice>
+
 ---
 
-## Compliance Attestation (AT-C 315)
+## Compliance Attestation (AT-C 315) {/* #compliance-attestation-at-c-315 */}
 
 When compliance is the principal objective, the engagement falls under **AT-C 315**. The practitioner may **examine** compliance with specified requirements, or perform **agreed-upon procedures** on compliance or on internal control over compliance. A review is not permitted. A practitioner can also be engaged to examine the effectiveness of internal control over compliance, but that engagement follows the general examination standard, AT-C 205, rather than AT-C 315.
 
 Before accepting a compliance engagement, the practitioner needs the responsible party to accept responsibility for the entity's compliance and for its internal control over compliance, and to evaluate whether the entity complied.
 
-### Examination of Compliance
+### Examination of Compliance {/* #examination-of-compliance */}
 
 In an examination, the practitioner obtains **reasonable assurance** about whether the entity complied, in all material respects, with the specified requirements and expresses an **opinion**. The practitioner requests a **written assertion** from the responsible party. The assertion acknowledges management's responsibility for compliance and states whether the entity complied, either as of a point in time or for a period. If the responsible party refuses to provide it, the practitioner ordinarily withdraws from the engagement.
 
 **Example:** Sloth Security holds a government contract that requires specific data handling and security protocols. Management asserts in writing: "Sloth Security complied, in all material respects, with the data security requirements of Contract No. 1234 during the year ended December 31, 20X4." The contracting agency requires an examination, so the CPA tests compliance and issues an opinion.
 
-### Agreed-Upon Procedures on Compliance
+### Agreed-Upon Procedures on Compliance {/* #agreed-upon-procedures-on-compliance */}
 
 In an AUP engagement, the practitioner performs only the procedures the engaging party has agreed to and reports the findings, with no opinion or conclusion. A grantor might, for example, ask the CPA to compare each reimbursement request to supporting invoices and report any differences.
 
-### Modified Opinions on Compliance
+### Modified Opinions on Compliance {/* #modified-opinions-on-compliance */}
 
 Compliance opinions follow the same logic as audit opinions:
 
@@ -64,7 +102,7 @@ When material noncompliance exists, the practitioner reports directly on complia
 
 ---
 
-## Compliance Audits of Government Programs (AU-C 935)
+## Compliance Audits of Government Programs (AU-C 935) {/* #compliance-audits-of-government-programs-au-c-935 */}
 
 When a governmental audit requirement, such as the Uniform Guidance, calls for an audit of compliance in addition to the financial statement audit, the auditor follows **AU-C 935**, together with GAGAS and the governmental requirement itself. The single audit is the main example. It is required for non-federal entities that expend **\$1,000,000 or more** of federal awards in a fiscal year beginning on or after October 1, 2024 (the threshold was \$750,000 for earlier years).
 
@@ -79,9 +117,26 @@ Do not confuse this with the GAGAS report on compliance that accompanies every Y
 
 **Example:** Grizzly Foundation, a nonprofit, spends \$3 million of federal awards and has a single audit with two major programs. For a workforce training grant, the auditor issues an unmodified compliance opinion. For a research grant, Grizzly did not meet the cost-sharing (matching) requirement, producing \$180,000 of questioned costs that are material to that program. The auditor issues a **qualified opinion** on compliance for the research grant only. Each major program is evaluated on its own.
 
+<MultipleChoice>
+
+Bruin Community Foundation, a nongovernmental, not-for-profit entity, has a single audit for Year 2 with two major programs: a housing program that expended \$4,000,000 and a food assistance program that expended \$600,000. The auditor finds \$45,000 of costs charged to the food assistance program that its grant does not allow. The auditor judges this noncompliance material, but not pervasive, to the food assistance program, and immaterial to total federal awards expended and to the financial statements. How should the auditor report on compliance for the major programs?
+
+- Unmodified opinions on both, since \$45,000 is immaterial to total federal awards
+  > Materiality in a compliance audit is judged for each major program separately, not against total federal awards or the financial statements.
+- [o] A qualified opinion on the food program and an unmodified opinion on housing
+  > The noncompliance is material to the food assistance program but not pervasive, so that program's opinion is qualified. The housing program is evaluated on its own and gets an unmodified opinion.
+- A qualified opinion covering both programs, since one opinion covers all programs
+  > A compliance audit produces a separate opinion for each major program. Noncompliance in one program does not modify the opinion on another.
+- An adverse opinion on the food program and an unmodified opinion on housing
+  > An adverse opinion is for noncompliance that is material and pervasive. The auditor judged this noncompliance material but not pervasive.
+
+Under AU-C 935, the auditor sets materiality for each major program and expresses a separate opinion on compliance for each one. The \$45,000 of unallowable costs is judged against the \$600,000 food assistance program, where it is material but not pervasive, so the opinion on that program is qualified. The housing program has no reportable noncompliance and receives an unmodified opinion. The noncompliance and the questioned costs are also reported as a finding in the schedule of findings and questioned costs.
+
+</MultipleChoice>
+
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Point |
 |---|---|

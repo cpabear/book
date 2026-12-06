@@ -1,3 +1,7 @@
+---
+uid: bar-investment-alternatives
+---
+
 # Investment Alternatives and Financial Valuation Decision Models
 
 Should the company buy the new machine, replace the old system, make the part or buy it, lease the equipment or own it? Each question is a choice between investment alternatives, and each is answered the same basic way: estimate the cash flows of each choice, adjust for the time value of money, and compare. This process of evaluating long-term investments is called **capital budgeting**.
@@ -6,11 +10,11 @@ The BAR section tests whether you can calculate present values and net present v
 
 ---
 
-## Time Value of Money Review
+## Time Value of Money Review {/* #time-value-of-money-review */}
 
 A dollar today is worth more than a dollar next year, because today's dollar can be invested to earn a return. Every capital budgeting technique except simple payback and the accounting rate of return builds on that idea.
 
-### Present Value and Future Value
+### Present Value and Future Value {/* #present-value-and-future-value */}
 
 $$
 FV = PV \times (1 + r)^n
@@ -26,7 +30,7 @@ $$
 PV = \frac{10{,}000}{(1.10)^5} = \frac{10{,}000}{1.6105} = \$6{,}209
 $$
 
-### Annuities
+### Annuities {/* #annuities */}
 
 An **ordinary annuity** is a series of equal payments at the **end** of each period. Its present value is:
 
@@ -44,7 +48,7 @@ An **annuity due** has payments at the **beginning** of each period, so each pay
 
 ---
 
-## Net Present Value (NPV)
+## Net Present Value (NPV) {/* #net-present-value-npv */}
 
 NPV measures how much value a project creates. Discount every expected cash flow at the required rate of return, then subtract the initial investment.
 
@@ -68,7 +72,7 @@ NPV uses **incremental after-tax cash flows**, not accounting income. Depreciati
 
 :::
 
-### Estimating the Cash Flows
+### Estimating the Cash Flows {/* #estimating-the-cash-flows */}
 
 Exam questions often give revenues, costs, and depreciation instead of cash flows, so you have to build the cash flows yourself. They fall into three groups. The **initial outlay** is the purchase price, installation, and any added working capital, less the after-tax proceeds from selling an asset being replaced. The **annual operating cash flows** are the incremental cash revenues less cash expenses, after tax, plus the tax saved by depreciation. The **terminal cash flows** at the end are the after-tax salvage value and the recovery of working capital.
 
@@ -78,9 +82,33 @@ $$
 
 **Example (Panda Industries):** A \$100,000 machine with a five-year life and no salvage value would add \$60,000 a year of revenue and \$20,000 of cash operating costs. Straight-line depreciation is \$20,000 a year, and the tax rate is 25%. The annual after-tax cash flow is (\$60,000 - \$20,000) × 0.75 + \$20,000 × 0.25 = \$30,000 + \$5,000 = **\$35,000**. Adding depreciation back to net income gives the same answer: net income is (\$60,000 - \$20,000 - \$20,000) × 0.75 = \$15,000, and \$15,000 + \$20,000 = \$35,000.
 
+<MultipleChoice>
+
+Kodiak Partners is considering a \$200,000 machine with a four-year life and no salvage value, depreciated straight-line. The machine would add \$150,000 a year of cash revenue and \$70,000 a year of cash operating costs. It also requires \$20,000 of added inventory at the start, which Kodiak will recover at the end of Year 4. Kodiak's income tax rate is 25%, and its required return is 10%. Present value factors at 10% for four periods are:
+
+| Factor | Value |
+|---|---:|
+| Present value of \$1 | 0.683013 |
+| Present value of an ordinary annuity of \$1 | 3.169865 |
+
+What is the net present value of the machine?
+
+- \$9,815
+  > This counts the \$20,000 of inventory as an outlay at the start but leaves out its recovery at the end of Year 4, which is worth \$20,000 × 0.683013 = \$13,660 today.
+- [o] \$23,475
+  > The annual cash flow is \$80,000 × 75% + \$50,000 × 25% = \$72,500, with a present value of \$229,815. Adding \$13,660 for the recovered inventory and subtracting the \$220,000 invested at the start leaves \$23,475.
+- \$29,815
+  > This leaves out the working capital, or recovers it at the end without discounting it. Tying up \$20,000 for four years has a cost, because the recovery is worth only \$13,660 today.
+- \$47,249
+  > This ignores income taxes. The \$80,000 a year of added pretax cash flow is taxed at 25%, and the depreciation tax shield offsets only part of that tax.
+
+The initial outlay is the \$200,000 machine plus \$20,000 of working capital, \$220,000 in all. The annual after-tax cash flow is (\$150,000 - \$70,000) × (1 - 25%) + \$50,000 × 25% = \$60,000 + \$12,500 = \$72,500. NPV = \$72,500 × 3.169865 + \$20,000 × 0.683013 - \$220,000 = \$229,815 + \$13,660 - \$220,000 = \$23,475. Working capital is neither depreciated nor taxed: it goes out at the start and comes back at the end, so its cost is the time value of the money tied up.
+
+</MultipleChoice>
+
 ---
 
-## Internal Rate of Return (IRR)
+## Internal Rate of Return (IRR) {/* #internal-rate-of-return-irr */}
 
 The IRR is the discount rate that makes a project's NPV exactly zero. It is the project's expected rate of return.
 
@@ -103,7 +131,7 @@ When NPV and IRR rank mutually exclusive projects differently, **follow NPV**. I
 
 ---
 
-## Payback Period
+## Payback Period {/* #payback-period */}
 
 The payback period is the time it takes to recover the initial investment from the project's cash flows. When cash flows are uneven, count the full years before recovery and then add the fraction of the next year needed:
 
@@ -126,9 +154,44 @@ $$
 
 Payback is simple and highlights how quickly cash comes back, which matters to a cash-constrained company and serves as a rough risk screen. Its weaknesses are just as clear: it ignores everything after the payback date, and the simple version ignores the time value of money. The **discounted payback period** fixes the second problem by using the present values of the cash flows, but it still ignores cash flows after payback.
 
+At a 10% discount rate, the present values of Kodiak's four cash flows are \$10,909, \$11,570, \$12,021, and \$6,830. After three years they total \$34,500, so the discounted payback period is 3 + (\$40,000 - \$34,500) ÷ \$6,830 = **3.81 years**, nearly a year longer than simple payback. A project that never pays back in present value terms has a negative NPV.
+
+<MultipleChoice>
+
+Panda Industries is considering a \$60,000 project with a required return of 10%. Its cash flows arrive at the end of each year:
+
+| Year | Cash flow | Present value of \$1 at 10% |
+|---|---:|---:|
+| 1 | \$30,000 | 0.909091 |
+| 2 | 20,000 | 0.826446 |
+| 3 | 20,000 | 0.751315 |
+| 4 | 15,000 | 0.683013 |
+
+What is the project's discounted payback period?
+
+- 2.50 years
+  > This is the simple payback period: \$50,000 comes back in two years, and \$10,000 of Year 3's \$20,000 is needed. Discounted payback uses present values, which recover the cost more slowly.
+- 3.08 years
+  > This finds the right year but measures the fraction with Year 4's undiscounted \$15,000. The \$1,172 still to recover is a present value, so divide it by Year 4's present value, \$10,245.
+- [o] 3.11 years
+  > The present values reach \$58,828 by the end of Year 3, leaving \$1,172 to recover from Year 4's present value of \$10,245: 3 + 0.11 = 3.11 years.
+- 3.47 years
+  > This divides the \$60,000 by the average present value per year (\$69,073 ÷ 4). That shortcut works only for even cash flows, and these are uneven.
+
+| Year | Present value | Cumulative |
+|---|---:|---:|
+| 1 | \$27,273 | \$27,273 |
+| 2 | 16,529 | 43,802 |
+| 3 | 15,026 | 58,828 |
+| 4 | 10,245 | 69,073 |
+
+Discounted payback = 3 + (\$60,000 - \$58,828) ÷ \$10,245 = 3.11 years. A project that pays back in present value terms within its life has a positive NPV, here \$9,073, but like simple payback, the measure ignores whatever comes after the cost is recovered.
+
+</MultipleChoice>
+
 ---
 
-## Accounting Rate of Return (ARR)
+## Accounting Rate of Return (ARR) {/* #accounting-rate-of-return-arr */}
 
 ARR uses accounting income instead of cash flows. It divides average annual net income by the average investment:
 
@@ -146,9 +209,26 @@ $$
 
 ARR is easy to compute from the accounting records, but it ignores the time value of money and is based on income rather than cash. It should not be the only basis for a decision.
 
+<MultipleChoice>
+
+Grizzly Industries is considering equipment that costs \$90,000, has a four-year life, and has a \$10,000 salvage value. Grizzly uses straight-line depreciation. The equipment would increase annual net cash inflows by \$32,000. Ignore income taxes. Based on the average investment, what is the equipment's accounting rate of return?
+
+- [o] 24.00%
+  > Annual net income is the \$32,000 cash inflow less \$20,000 of depreciation, or \$12,000. The average investment is (\$90,000 + \$10,000) ÷ 2 = \$50,000, and \$12,000 ÷ \$50,000 = 24%.
+- 26.67%
+  > This leaves the salvage value out of the average investment, using \$90,000 ÷ 2 = \$45,000. The equipment is never carried below \$10,000, so the average investment is \$50,000.
+- 30.00%
+  > This subtracts the salvage value in finding the average investment, (\$90,000 - \$10,000) ÷ 2 = \$40,000. The average of the starting and ending carrying amounts adds the two.
+- 64.00%
+  > This divides the \$32,000 cash inflow by the average investment. ARR uses accounting income, so the \$20,000 of annual depreciation must be subtracted first.
+
+Depreciation is (\$90,000 - \$10,000) ÷ 4 = \$20,000 a year, so average annual net income is \$32,000 - \$20,000 = \$12,000. The carrying amount falls from \$90,000 to \$10,000, an average of \$50,000. ARR = \$12,000 ÷ \$50,000 = 24%. Unlike NPV and IRR, ARR uses income rather than cash flows and ignores when the returns arrive.
+
+</MultipleChoice>
+
 ---
 
-## Profitability Index (PI)
+## Profitability Index (PI) {/* #profitability-index-pi */}
 
 The profitability index is the present value of future cash flows per dollar invested. It is most useful under **capital rationing**, when a company has more positive-NPV projects than it can fund and must rank them.
 
@@ -166,9 +246,37 @@ $$
 
 Each dollar invested returns about \$1.14 in present value.
 
+Under capital rationing, rank the projects by PI and fund them in that order until the budget runs out. When projects cannot be split, the ranking is only a starting point. If the next project in line does not fit, skip it and look for a smaller one that does, and check whether another combination that fits the budget has a higher total NPV. The goal is the largest total NPV the budget can buy, not the highest ratio.
+
+<MultipleChoice>
+
+Polar Inc. has \$500,000 to invest this year and four independent projects, none of which can be done in part:
+
+| Project | Initial investment | Present value of future cash flows |
+|---|---:|---:|
+| Alder | \$200,000 | \$260,000 |
+| Birch | 300,000 | 375,000 |
+| Cedar | 100,000 | 140,000 |
+| Dogwood | 200,000 | 240,000 |
+
+If Polar chooses the projects that create the most value within its budget, what total net present value will it obtain?
+
+- \$100,000
+  > This takes Cedar and Alder, the two highest profitability indexes, then stops because Birch does not fit. Dogwood fits in the \$200,000 that is left and adds \$40,000.
+- \$135,000
+  > This ranks the projects by NPV and takes Birch and Alder, which use the whole budget. Cedar and Dogwood together cost the same as Birch and add \$5,000 more NPV.
+- [o] \$140,000
+  > Alder, Cedar, and Dogwood use exactly \$500,000 and have NPVs of \$60,000, \$40,000, and \$40,000.
+- \$215,000
+  > This adds the NPVs of all four projects, which would cost \$800,000. Under capital rationing, Polar can fund only \$500,000 of them.
+
+The profitability indexes are Cedar 1.40, Alder 1.30, Birch 1.25, and Dogwood 1.20. Taking projects in that order, Cedar and Alder use \$300,000, Birch (\$300,000) no longer fits, and Dogwood (\$200,000) uses the rest. Their total NPV is \$40,000 + \$60,000 + \$40,000 = \$140,000, more than any other combination that fits, including Alder and Birch (\$135,000). When projects cannot be split, the PI ranking is a starting point; the test is the largest total NPV the budget can buy.
+
+</MultipleChoice>
+
 ---
 
-## Economic Value Added (EVA)
+## Economic Value Added (EVA) {/* #economic-value-added-eva */}
 
 EVA asks whether a business, division, or project earns more than the cost of the capital it uses. It is a form of **residual income**: profit left after charging for capital.
 
@@ -176,7 +284,7 @@ $$
 EVA = NOPAT - (WACC \times \text{Invested Capital})
 $$
 
-NOPAT is net operating profit after taxes, WACC is the weighted average cost of capital, and invested capital is the total capital employed.
+NOPAT is net operating profit after taxes, usually operating income (EBIT) × (1 - tax rate). It is measured before interest, because the capital charge already covers the return lenders require as well as shareholders. WACC is the weighted average cost of capital, and invested capital is the total capital employed: the debt and equity that finance the business.
 
 **Example (Polar Inc.):** Polar Inc. has NOPAT of \$500,000, invested capital of \$3,000,000, and a WACC of 12%.
 
@@ -186,9 +294,26 @@ $$
 
 A positive EVA means Polar earns more than its investors require. A negative EVA means the company is destroying value, even if its accounting profit is positive. EVA is used mainly to evaluate the performance of existing operations, while NPV is used to choose new projects.
 
+<MultipleChoice>
+
+Bear Co.'s Northern division reports operating income (EBIT) of \$1,200,000 and interest expense of \$200,000. The division has total assets of \$7,000,000 and invested capital (debt plus equity) of \$6,000,000. Bear's income tax rate is 25%, its weighted average cost of capital is 11%, and its cost of equity is 12.5%. What is the division's economic value added?
+
+- \$90,000
+  > This starts from net income, (\$1,200,000 - \$200,000) × 75% = \$750,000, which has already been charged for interest. The capital charge at the WACC covers the lenders too, so EVA starts from NOPAT, before interest.
+- \$130,000
+  > This charges the 11% WACC on total assets of \$7,000,000. The capital charge applies to the invested capital supplied by lenders and shareholders, \$6,000,000.
+- \$150,000
+  > This charges the 12.5% cost of equity on all of the invested capital. The capital includes debt as well as equity, so the charge uses the weighted average cost of capital.
+- [o] \$240,000
+  > NOPAT is \$1,200,000 × (1 - 25%) = \$900,000, and the capital charge is 11% × \$6,000,000 = \$660,000, so EVA is \$900,000 - \$660,000.
+
+EVA = NOPAT - (WACC × invested capital) = \$900,000 - \$660,000 = \$240,000. NOPAT is operating income after tax but before interest, because the charge for capital at the WACC already covers the return that both lenders and shareholders require. Subtracting interest as well would charge the lenders' return twice. The division earns \$240,000 more than its capital costs, so it is creating value.
+
+</MultipleChoice>
+
 ---
 
-## Comparison of Capital Budgeting Methods
+## Comparison of Capital Budgeting Methods {/* #comparison-of-capital-budgeting-methods */}
 
 | Method | Considers Time Value? | Uses Cash Flows? | Measures Value Created? | Best Use |
 |---|---|---|---|---|
@@ -208,7 +333,7 @@ When a question asks which method is most appropriate, remember the pattern: **N
 
 ---
 
-## Relevant Costs: Make, Buy, or Replace
+## Relevant Costs: Make, Buy, or Replace {/* #relevant-costs-make-buy-or-replace */}
 
 Make-or-buy and system replacement decisions use the same principle: only **differential (incremental)** costs and revenues matter. Sunk costs, and fixed costs that will be incurred whichever option is chosen, are irrelevant.
 
@@ -225,13 +350,41 @@ Make-or-buy and system replacement decisions use the same principle: only **diff
 
 An outside supplier offers the component for \$27.00 per unit. The \$7.00 of unavoidable fixed overhead stays whichever option Cub chooses, so it is excluded. The relevant cost to make is \$8 + \$12 + \$5 + \$3 = **\$28.00**, which exceeds the \$27.00 price. On the numbers alone, Cub should buy.
 
+An **opportunity cost** belongs in the comparison too. Suppose that buying would free factory space Cub could rent out for \$20,000 a year, and Cub uses 10,000 components a year. Making the component then also gives up \$2.00 of rent per unit, so the relevant cost to make rises to \$30.00. That is also the **highest price** Cub could pay a supplier without lowering its operating income: at \$30.00, buying and making leave Cub equally well off.
+
 The numbers are not the whole decision. Management should also ask whether the supplier can meet quality standards and deliver reliably, whether the freed capacity can be used for other profitable work (an opportunity cost that would strengthen the case for buying), whether outsourcing would expose proprietary processes, and how the change affects the workforce.
 
 A **system replacement** decision compares the incremental cash flows of the new system (its cost, operating savings, and any sale proceeds from the old system, all after tax) with those of keeping the old one. The book value of the old system is a sunk cost and does not matter, except for the tax effect of selling it.
 
+<MultipleChoice>
+
+Polar Inc. makes 20,000 units a year of a part used in its products, at these costs per unit:
+
+| Cost | Per unit |
+|---|---:|
+| Direct materials | \$6 |
+| Direct labor | 9 |
+| Variable overhead | 4 |
+| Fixed overhead | 8 |
+
+Of the fixed overhead, \$2 per unit is the salary of a supervisor who would be let go if Polar stopped making the part; the rest is allocated plant cost that would continue. A supplier has offered the part at \$22 per unit. If Polar buys, it can rent out the freed space for \$50,000 a year. What is the highest price per unit Polar could pay the supplier without lowering its operating income?
+
+- \$19.00
+  > This counts only the variable costs of making the part. The \$2 supervisor's salary is also avoidable, and buying frees space worth \$50,000 a year.
+- \$21.00
+  > This counts every avoidable cost of making the part but leaves out the \$50,000 of rent Polar gives up by making it, or \$2.50 per unit.
+- [o] \$23.50
+  > Buying avoids \$21 per unit of cost (\$6 + \$9 + \$4 + \$2) and earns \$2.50 per unit of rent (\$50,000 ÷ 20,000), so Polar is equally well off buying at \$23.50.
+- \$27.00
+  > This is the full cost to make, including \$6 per unit of allocated fixed overhead that continues whether Polar makes or buys the part.
+
+Making the part costs Polar \$420,000 a year that it could avoid (20,000 × \$21) plus the \$50,000 of rent it gives up, \$470,000 in all, or \$23.50 per unit. At any price below \$23.50, buying raises operating income. At the supplier's \$22 price, buying saves \$1.50 per unit, or \$30,000 a year, before qualitative factors such as quality and reliability of supply.
+
+</MultipleChoice>
+
 ---
 
-## Lease or Buy Decisions
+## Lease or Buy Decisions {/* #lease-or-buy-decisions */}
 
 A lease-or-buy analysis compares the cost of leasing an asset with the cost of buying it, often with borrowed money.
 
@@ -254,7 +407,7 @@ Leasing costs about \$3,100 less in present value terms, so Sloth Security shoul
 
 ---
 
-## Black-Scholes Option Pricing Model
+## Black-Scholes Option Pricing Model {/* #black-scholes-option-pricing-model */}
 
 The Black-Scholes model estimates the value of a European-style call option (one that can be exercised only at expiration). The exam does not ask you to solve the formula. It asks how a **change in one input** changes the option's value, with all other inputs held constant.
 
@@ -269,9 +422,26 @@ The Black-Scholes model estimates the value of a European-style call option (one
 
 Volatility raises the value of both calls and puts. The risk-free rate moves them in opposite directions: a higher rate raises call values and lowers put values. The basic model assumes that stock prices follow a lognormal distribution, that the option can be exercised only at expiration, that volatility and the risk-free rate are constant, and that markets are frictionless. The same inputs drive the fair value of employee stock options, covered in [Stock Compensation](../technical-accounting-assets-and-revenue/stock-compensation.md).
 
+<MultipleChoice>
+
+Grizzly Industries is estimating the value of a European call option on its common stock with the Black-Scholes model. Holding all other inputs constant, which of the following changes would decrease the option's value?
+
+- [o] Higher expected dividends on the stock
+  > Dividends lower the stock price when they are paid, and the holder of a call does not receive them, so higher expected dividends lower the call's value.
+- Higher volatility of the stock's price
+  > Volatility raises the value of a call. Bigger price swings raise the chance of a large payoff, while the holder's loss is limited to the premium paid.
+- A higher risk-free interest rate
+  > A higher rate lowers the present value of the exercise price the holder will pay, which raises the value of a call. It lowers the value of a put.
+- A longer time until the option expires
+  > More time gives the stock price more chance to rise above the exercise price, which raises the value of a call.
+
+In the Black-Scholes model, a call option is worth more when the stock price, the time to expiration, the risk-free rate, or the volatility is higher, and less when the exercise price or the expected dividends are higher. Dividends work against the holder of a call because they move value out of the stock, through a lower share price, to the shareholders who receive them.
+
+</MultipleChoice>
+
 ---
 
-## Worked Example: Grizzly Industries
+## Worked Example: Grizzly Industries {/* #worked-example-grizzly-industries */}
 
 Grizzly Industries is choosing between two mutually exclusive projects. Each costs \$200,000, and the required rate of return is 12%.
 

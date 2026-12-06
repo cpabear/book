@@ -1,10 +1,14 @@
+---
+uid: aud-compliance-with-laws-and-regulations
+---
+
 # Compliance with Laws and Regulations
 
 Every entity operates under laws: tax codes, pension rules, environmental and workplace safety regulations, anti-bribery laws, licensing requirements. Some of these laws determine amounts in the financial statements directly. Others govern how the business operates and affect the statements only when they are broken, through fines, penalties, or lawsuits. The auditor is not a lawyer and cannot be expected to spot every violation, so the standards set a different level of responsibility for each kind of law. This chapter explains the two categories, the procedures the auditor performs, what happens when noncompliance is found or suspected (including the AICPA Code's NOCLAR requirements), the auditor's communication and reporting duties, and the effect on the auditor's report. The AICPA standard is AU-C 250; the PCAOB standard is AS 2405, *Illegal Acts by Clients*.
 
 ---
 
-## Two Categories of Laws and Regulations
+## Two Categories of Laws and Regulations {/* #two-categories-of-laws-and-regulations */}
 
 | Category | What It Covers | Examples | Auditor's Responsibility |
 |---|---|---|---|
@@ -17,9 +21,26 @@ A practical test: if a law tells you **how much** to record or **what** to discl
 
 PCAOB AS 2405 draws the same distinction between illegal acts with a direct and material effect and those with an indirect effect. In 2023 the PCAOB proposed replacing AS 2405 with a new standard on noncompliance, but it has not adopted one, so AS 2405 remains the standard for issuer audits.
 
+<MultipleChoice>
+
+Kodiak Corp., a nonissuer, manufactures industrial equipment. It is subject to each of the laws below, and a violation of any of them could bring fines larger than the auditor's materiality. For which law is the auditor responsible for obtaining sufficient appropriate evidence about compliance, as for any other material misstatement?
+
+- Workplace safety rules for its factories
+  > Workplace safety rules govern how Kodiak operates and affect the statements only through fines or lawsuits if they are broken. They are other laws, which call only for specified procedures and alertness.
+- [o] Federal income tax law
+  > Tax law determines amounts in the statements directly: income tax expense, the tax liability, and deferred taxes. Compliance with direct-effect laws is tested like any other assertion.
+- Data privacy rules for its customer records
+  > Privacy rules do not determine any amount or disclosure. A breach could lead to penalties, but these are other laws, with a narrower responsibility.
+- Anti-bribery provisions of the FCPA
+  > Anti-corruption laws are other laws. Bribery could lead to material fines, but the law does not determine how much Kodiak records, so the auditor performs the specified procedures rather than testing compliance directly.
+
+AU-C 250 sets two levels of responsibility. For laws generally recognized to have a direct effect on the determination of material amounts and disclosures, such as tax and pension laws, the auditor obtains sufficient appropriate evidence about compliance. For other laws, whose violation could still bring material fines, the auditor performs specified procedures (inquiry of management and those charged with governance and inspection of regulatory correspondence) and stays alert. The size of a possible fine does not change the category.
+
+</MultipleChoice>
+
 ---
 
-## Procedures the Auditor Performs
+## Procedures the Auditor Performs {/* #procedures-the-auditor-performs */}
 
 As part of understanding the entity, the auditor obtains a general understanding of the legal and regulatory framework that applies to the entity and its industry, and of how the entity complies with it.
 
@@ -38,9 +59,26 @@ For **other laws**, the specified procedures are to **inquire** of management an
 
 **Example:** Asked about compliance, Sloth Security's management discloses that a state attorney general has sent a notice alleging that the company violated data breach notification rules. The auditor must now evaluate whether the matter could lead to a material liability or a required disclosure.
 
+<MultipleChoice>
+
+Panda Industries, a nonissuer, operates chemical plants that are subject to environmental regulations. The regulations do not determine any amounts in Panda's financial statements, but violations could lead to large fines. Besides inquiring of management and those charged with governance about compliance, which of the following procedures does AU-C 250 require the auditor to perform to help identify noncompliance with these regulations?
+
+- Confirm with each regulator that no violations have occurred
+  > No such confirmation is required. For laws without a direct effect, the auditor's responsibility is limited to specified procedures and staying alert during the audit.
+- Obtain a legal opinion on Panda's compliance with each regulation
+  > The auditor is not required to obtain a legal opinion on compliance. Whether an act is noncompliance is ultimately a legal determination, outside the auditor's expertise.
+- Test compliance in the same way as for income tax laws
+  > Income tax laws have a direct effect on amounts in the statements, so compliance with them is tested like any other assertion. Environmental rules are other laws, which carry a narrower responsibility.
+- [o] Inspect correspondence with the relevant regulatory authorities
+  > For other laws and regulations, AU-C 250 requires inquiry of management and those charged with governance and inspection of any correspondence with the relevant licensing or regulatory authorities.
+
+Environmental regulations are other laws and regulations: they do not determine amounts in the statements, but noncompliance could bring material fines. For these laws, AU-C 250 requires two specified procedures, inquiring of management and those charged with governance about compliance and inspecting correspondence with the relevant licensing or regulatory authorities, and the auditor stays alert for noncompliance throughout the audit. It does not require procedures designed to detect all noncompliance.
+
+</MultipleChoice>
+
 ---
 
-## When Noncompliance Is Identified or Suspected
+## When Noncompliance Is Identified or Suspected {/* #when-noncompliance-is-identified-or-suspected */}
 
 When the auditor becomes aware of possible noncompliance, the auditor:
 
@@ -52,7 +90,7 @@ When the auditor becomes aware of possible noncompliance, the auditor:
 
 If management or those charged with governance appear to be **involved** in the noncompliance, the auditor must question the integrity of management and the reliability of every representation it has made, and consider whether to withdraw from the engagement.
 
-### The AICPA Code's NOCLAR Requirements
+### The AICPA Code's NOCLAR Requirements {/* #the-aicpa-codes-noclar-requirements */}
 
 Since June 30, 2023, the AICPA Code of Professional Conduct has included interpretations on **Responding to Noncompliance With Laws and Regulations (NOCLAR)**, under the Integrity and Objectivity Rule, for members in public practice and members in business. A member who encounters NOCLAR during an audit must obtain an understanding of the matter, discuss it with the appropriate level of management and, where appropriate, those charged with governance, and then consider whether further action is needed. Further action can include withdrawing from the engagement.
 
@@ -60,13 +98,30 @@ NOCLAR also affects new engagements. Under **SAS 147**, before accepting an enga
 
 ---
 
-## Communicating and Reporting Noncompliance
+## Communicating and Reporting Noncompliance {/* #communicating-and-reporting-noncompliance */}
 
-### Inside the Entity
+### Inside the Entity {/* #inside-the-entity */}
 
 The auditor communicates to **those charged with governance** all matters involving identified or suspected noncompliance that come to the auditor's attention, other than matters that are clearly inconsequential. Noncompliance that the auditor believes is **intentional and material** is communicated as soon as practicable. If the auditor suspects that management or those charged with governance are involved, the auditor goes to the **next higher level of authority**, such as the audit committee; if there is none, the auditor considers obtaining legal advice.
 
-### Outside the Entity
+<MultipleChoice>
+
+During the audit of Bear Co., a nonissuer with an independent audit committee, the auditor finds evidence that Bear's CFO intentionally arranged payments to a purchasing agent at a government customer to win contracts. The payments and the possible penalties are material. Which action is most appropriate for the auditor?
+
+- Ask the CFO to look into the payments and report back to the auditor
+  > The CFO appears to be involved, so the CFO cannot be relied on to investigate or report the matter. Suspected involvement by management sends the matter to a higher level of authority.
+- Report the payments directly to the government agency that was harmed
+  > The auditor's duty of confidentiality ordinarily prevents reporting to outside parties. Exceptions come from law, regulation, or the type of engagement, none of which is described here.
+- [o] Communicate the matter to the audit committee as soon as practicable
+  > Noncompliance the auditor believes is intentional and material is communicated to those charged with governance as soon as practicable, and suspected involvement of management means going to the next higher level, such as the audit committee.
+- Include the matter in the written communications issued after the audit
+  > Matters involving intentional and material noncompliance are not held for routine end-of-audit communications. They are communicated as soon as practicable.
+
+AU-C 250 requires the auditor to communicate identified or suspected noncompliance to those charged with governance unless it is clearly inconsequential, and to do so as soon as practicable when the noncompliance appears intentional and material. When management may be involved, the auditor goes to the next higher level of authority, such as the audit committee, and considers obtaining legal advice if there is none. The auditor also reconsiders management's integrity and the reliability of its representations.
+
+</MultipleChoice>
+
+### Outside the Entity {/* #outside-the-entity */}
 
 The auditor's duty of confidentiality ordinarily prevents reporting noncompliance to outside parties. Exceptions arise from law, regulation, or the type of engagement:
 
@@ -77,7 +132,7 @@ The auditor's duty of confidentiality ordinarily prevents reporting noncomplianc
 | **GAGAS and single audits** | Government auditing requirements may require reporting to the funding agency or other outside parties |
 | **Issuer audits (Section 10A)** | A specific escalation process under the Securities Exchange Act, described below |
 
-### Section 10A for Issuer Audits
+### Section 10A for Issuer Audits {/* #section-10a-for-issuer-audits */}
 
 Section 10A of the Securities Exchange Act of 1934 sets out a sequence for illegal acts found in an audit of an issuer:
 
@@ -88,9 +143,26 @@ Section 10A of the Securities Exchange Act of 1934 sets out a sequence for illeg
 
 **Example:** In the audit of Grizzly Inc., an SEC registrant, the auditor finds that management paid bribes to foreign officials in violation of the FCPA. The auditor informs management and the audit committee. The amounts are material, and the board takes no remedial action. The auditor reports its conclusions to the board, which then has one business day to notify the SEC. When the auditor receives no copy of a notice, the auditor sends its report to the SEC the next business day.
 
+<MultipleChoice>
+
+In the audit of Panda Industries, an issuer, the auditor concludes that a material illegal act has occurred, that senior management and the board have not taken timely and appropriate remedial action, and that the failure is expected to lead to a modified auditor's report. On Monday, the auditor reports these conclusions directly to Panda's board of directors. By the end of Tuesday, the auditor has not received a copy of any notice from the board to the SEC. Under Section 10A of the Securities Exchange Act, what must the auditor do?
+
+- [o] Furnish a copy of its report to the SEC within one business day
+  > The board had one business day after receiving the report to notify the SEC and send the auditor a copy. When no copy arrives, the auditor must furnish its report to the SEC itself no later than one business day later.
+- Notify the PCAOB of the illegal act within one business day
+  > Section 10A runs the escalation to the SEC, not the PCAOB. The PCAOB oversees the auditor, but it is not the body the auditor reports the client's illegal act to.
+- Report its conclusions to the audit committee again and wait for a response
+  > The auditor has already gone beyond the audit committee to the full board. Once the board fails to notify the SEC on time, the next step is the auditor's own report to the SEC.
+- Resign from the engagement, with no further duty to notify the SEC
+  > The auditor may resign, but resigning does not end its duty. A resigning auditor must still furnish its report to the SEC within one business day.
+
+Section 10A sets a sequence for illegal acts found in an audit of an issuer. The auditor informs management and the audit committee. If the act is material, remedial action is not taken, and that failure is expected to lead to a modified report or the auditor's resignation, the auditor reports directly to the board. The board must notify the SEC within one business day and give the auditor a copy. If the auditor receives no copy, it must furnish its report to the SEC within one business day after that failure, whether or not it also resigns.
+
+</MultipleChoice>
+
 ---
 
-## Effect on the Auditor's Report
+## Effect on the Auditor's Report {/* #effect-on-the-auditors-report */}
 
 | Situation | Effect on the Opinion |
 |---|---|
@@ -101,13 +173,13 @@ Section 10A of the Securities Exchange Act of 1934 sets out a sequence for illeg
 
 ---
 
-## Related Procedures
+## Related Procedures {/* #related-procedures */}
 
 Two other parts of the audit often surface noncompliance. The **letter of audit inquiry to the client's lawyers**, which the auditor sends and the lawyer answers directly to the auditor, corroborates management's information about litigation, claims, and assessments; it is covered in [Litigation, Claims, and Assessments](../auditing-specific-accounts-and-transactions/litigation-claims-and-assessments.md). And noncompliance can threaten an entity's survival. When Cub Entertainment's state liquor commission moves to revoke the license that its concert venues depend on, the auditor must evaluate whether there is substantial doubt about Cub's ability to continue as a going concern, as described in the [Going Concern](../completing-the-audit-and-reporting/going-concern.md) chapter.
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Takeaway |
 |---|---|

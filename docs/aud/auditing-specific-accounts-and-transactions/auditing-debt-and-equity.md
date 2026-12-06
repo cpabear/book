@@ -1,22 +1,43 @@
+---
+uid: aud-auditing-debt-and-equity
+---
+
 # Auditing Debt and Equity
 
 Debt and equity transactions are usually few in number but large in amount, and almost all of them are governed by documents: loan agreements, bond indentures, the articles of incorporation, and board resolutions. That makes this part of the audit document-heavy and well suited to confirmation and recalculation. The bigger risks are an unrecorded borrowing, a covenant violation that changes how debt must be classified, and an equity transaction that was never authorized. This chapter covers debt, then equity, and ends with the payroll cycle, which is audited with similar tools.
 
 ---
 
-## Debt
+## Debt {/* #debt */}
 
-### Confirmation and Documents
+### Confirmation and Documents {/* #confirmation-and-documents */}
 
 The auditor confirms debt directly with lenders, bond trustees, and other creditors, asking for the principal outstanding, interest rate, maturity dates, collateral, and any unused lines of credit. Requests go to every lender the client did business with during the year, including those with no recorded balance, because a confirmation from a lender the client "forgot" is one of the few ways to find an **unrecorded borrowing**. The bank confirmation used for cash also reports direct loans.
 
 The auditor reads the loan agreements and bond indentures and traces their key terms to the financial statements: the interest rate, the maturity schedule, the collateral, and the **restrictive covenants**. The board minutes should show authorization for new borrowings, refinancings, and early repayments.
 
-### Recalculation and Cutoff
+<MultipleChoice>
+
+During Year 1, Bear Co. had accounts at four banks and recorded loans from two of them. The auditor wants evidence that Bear has no unrecorded bank loans at December 31, Year 1. Which of the following procedures would most likely provide it?
+
+- Agreeing the schedule of notes payable to the general ledger
+  > The schedule and the ledger both contain only recorded loans, so agreeing them cannot reveal a loan that was never recorded.
+- Vouching recorded loan proceeds to the related bank deposit records
+  > Vouching starts with recorded loans and tests their existence. An unrecorded loan has no entry to vouch.
+- Recalculating discount amortization on the recorded bonds payable
+  > This tests the measurement of debt already on the books, not whether other debt exists.
+- [o] Confirming loans with every bank Bear used during the year
+  > The bank confirmation asks each bank to report the direct loans it has made to Bear, so confirming with all four banks, including the two with no recorded loan, can reveal a borrowing Bear left off its books.
+
+An unrecorded loan is a completeness problem, so the evidence has to come from outside Bear's debt records. The auditor sends confirmations to every bank and lender the client did business with during the year, including those with no recorded balance, and reads the board minutes for authorized borrowings. The other three procedures start from recorded debt and test its existence or measurement.
+
+</MultipleChoice>
+
+### Recalculation and Cutoff {/* #recalculation-and-cutoff */}
 
 Interest expense and the related accrual are tested by recalculation. Bear Co. has a \$2,000,000 term loan at 6%, with interest paid monthly in arrears. The auditor recalculates annual interest expense of \$2,000,000 × 6% = \$120,000 and a year-end accrual of one month's interest, \$120,000 ÷ 12 = \$10,000. For bonds issued at a premium or discount, the auditor recalculates the amortization under the effective interest method and confirms the carrying amount at year-end. Cutoff testing makes sure borrowings and repayments near year-end, and interest through the balance sheet date, are recorded in the right period.
 
-### Covenants and Classification
+### Covenants and Classification {/* #covenants-and-classification */}
 
 A covenant violation can change the balance sheet. When a borrower violates a covenant and the lender can demand repayment, long-term debt generally must be reclassified as **current** unless the lender has waived its right to demand repayment for more than a year from the balance sheet date, or the agreement allows a grace period and it is probable the violation will be cured within it. A violation can also signal liquidity problems that bear on the going concern evaluation (see [Going Concern](../completing-the-audit-and-reporting/going-concern.md)). The auditor recalculates each covenant ratio from the audited figures rather than relying on management's computation.
 
@@ -24,15 +45,32 @@ A covenant violation can change the balance sheet. When a borrower violates a co
 
 ---
 
-## Equity
+## Equity {/* #equity */}
 
-### Authorization and Documents
+### Authorization and Documents {/* #authorization-and-documents */}
 
 Equity transactions require approval by the board or the shareholders, so **board minutes** are a primary source of evidence. They should show the authorization of stock issuances and repurchases, the declaration of dividends, and stock splits. The **articles of incorporation** show the classes of stock, the number of shares authorized, par or stated value, and the rights of each class.
 
 The auditor vouches stock issuances and treasury stock purchases to the board authorization and the cash receipt or payment. If the company uses an independent **transfer agent and registrar**, the auditor confirms the shares authorized, issued, and outstanding (and dividends paid) directly with the agent. That confirmation is strong evidence from an independent party, and it largely replaces detailed testing of the company's own stock records.
 
-### Retained Earnings and Restrictions
+<MultipleChoice>
+
+Kodiak Corp. uses an independent registrar and transfer agent to maintain its shareholder records. During the year, Kodiak issued common stock for cash and repurchased some of its shares as treasury stock. Which procedure would provide the most persuasive evidence of the number of shares issued and outstanding at December 31, Year 1?
+
+- [o] Confirming the shares issued and outstanding with the transfer agent
+  > The transfer agent keeps the shareholder records independently of Kodiak and replies directly to the auditor, so its confirmation is strong external evidence of the shares issued and outstanding.
+- Inspecting Kodiak's stock certificate book for issued and canceled certificates
+  > A stock certificate book is the evidence to inspect when a company keeps its own stock records. Kodiak's records are kept by the transfer agent, and internal records are less persuasive than an independent confirmation.
+- Reading the board minutes for authorizations of the issuance and repurchase
+  > The minutes show that the transactions were authorized, not how many shares were actually issued and outstanding at year-end.
+- Tracing the cash received for the new shares to the bank statement
+  > Tracing the proceeds supports the amount recorded for the issuance. It does not establish the total number of shares outstanding, which also reflects the repurchase.
+
+When a company uses an independent registrar and transfer agent, the auditor confirms the shares authorized, issued, and outstanding (and dividends paid) directly with the agent. Evidence from a knowledgeable independent party, received directly by the auditor, is more persuasive than the company's own records. The auditor still vouches the year's issuances and repurchases to board authorizations and to the cash received or paid.
+
+</MultipleChoice>
+
+### Retained Earnings and Restrictions {/* #retained-earnings-and-restrictions */}
 
 The auditor analyzes the change in retained earnings: net income or loss, dividends declared, prior period adjustments, and any other direct entries (such as the cumulative effect of adopting a new accounting standard). Any entry other than net income and dividends deserves a close look, because it bypasses the income statement. The auditor also looks for restrictions on retained earnings, such as a loan covenant that limits dividends, and makes sure they are disclosed.
 
@@ -48,7 +86,7 @@ The auditor also reads Cub's loan agreement, which prohibits dividends if retain
 
 ---
 
-## The Payroll Cycle
+## The Payroll Cycle {/* #the-payroll-cycle */}
 
 Payroll is a recurring, high-volume cash disbursement, so it depends on segregation of duties more than on transaction-by-transaction review.
 
@@ -69,3 +107,20 @@ The auditor's procedures follow from that risk:
 - **Observe a payroll distribution** on a surprise basis where employees are still paid by check, requiring each to show identification. With direct deposit now the norm, the data analytics above do much of this work.
 
 **Example.** The auditor of Polar Inc. selects 25 employees from the December payroll register, traces each to an HR hire authorization and approved pay rate, and recalculates gross pay, withholdings, and net pay. A data analytic run over the full year's payroll file finds two employees paid into the same bank account; one turns out to be a former employee whose termination was never processed. The auditor communicates the matter to an appropriate level of management and evaluates its implications as possible fraud.
+
+<MultipleChoice>
+
+Polar Inc. pays all of its employees by direct deposit. The auditor is concerned that the payroll clerk, who can add employees to the payroll system, has added fictitious employees and is collecting their pay. Which procedure would most likely detect this?
+
+- Recalculating gross pay, withholdings, and net pay for a sample of employees
+  > Recalculation tests whether pay was computed correctly. A fictitious employee's pay can be computed perfectly, so this does not test whether the employee exists.
+- Tracing a sample of employees in the HR files to the payroll register
+  > Starting from HR records tests whether authorized employees are paid, a completeness test. A fictitious employee has no HR file, so this direction cannot find one.
+- [o] Tracing a sample of employees on the payroll register to the HR files
+  > Starting from people who were paid and looking for an HR hire authorization and approved pay rate tests whether each payee is a real, authorized employee. A ghost employee has no HR record.
+- Observing a surprise distribution of paychecks to employees
+  > Observing a distribution can expose employees who do not exist, but only where employees are paid by check. Polar pays everyone by direct deposit, so there is nothing to distribute.
+
+A ghost employee appears on the payroll register but not in the human resources records, because HR never authorized the hire. The auditor therefore starts from the payroll register and traces employees to HR authorizations and approved pay rates, a test of existence and occurrence. Data analytics over the full payroll file, such as searching for employees who share a bank account or have no withholdings, can complement this test.
+
+</MultipleChoice>

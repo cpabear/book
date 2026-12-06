@@ -1,3 +1,7 @@
+---
+uid: bar-costing-methods
+---
+
 # Costing Methods
 
 A company that makes things has to answer a deceptively simple question: what did each unit cost? The answer sets the value of inventory on the balance sheet and cost of goods sold on the income statement, and it is the starting point for pricing, bidding, and deciding which products to keep. No single method answers it for every business. A furniture shop that builds each order to a customer's design tracks costs job by job. An ice cream plant that runs the same product through the same tanks all month averages its costs over everything it made. Either one can refine how it spreads overhead, and either can choose whether fixed factory costs belong in inventory at all.
@@ -8,7 +12,7 @@ The chapter starts with the product costs that every method assigns and the acco
 
 ---
 
-## Product Costs and the Flow of Costs
+## Product Costs and the Flow of Costs {/* #product-costs-and-the-flow-of-costs */}
 
 A manufacturer's costs fall into two groups. **Product costs** are the costs of making the goods: direct materials, direct labor, and **manufacturing overhead**, which is every other factory cost (indirect materials such as glue and screws, supervisors' wages, factory rent, utilities, and depreciation of equipment). Product costs are inventoried, so they become an expense only when the goods are sold, as cost of goods sold. **Period costs**, such as selling and administrative expenses, are expensed in the period they are incurred. Two groupings recur in questions: **prime cost** is direct materials plus direct labor, and **conversion cost** is direct labor plus manufacturing overhead, the cost of converting materials into a product.
 
@@ -27,15 +31,47 @@ flowchart TB
 
 The cost of the goods finished during a period is the **cost of goods manufactured**: beginning work in process, plus the direct materials, direct labor, and overhead added during the period, minus ending work in process. The methods in this chapter differ in how they get costs into Work in Process (by job or by department), how they spread overhead, and whether fixed overhead enters the inventory accounts at all.
 
+<MultipleChoice>
+
+Panda Industries reported the following for Year 2. All of the materials it used in production were direct materials.
+
+| Item | Amount |
+|---|---:|
+| Raw materials, January 1 | \$30,000 |
+| Purchases of raw materials | 250,000 |
+| Raw materials, December 31 | 40,000 |
+| Direct labor | 180,000 |
+| Manufacturing overhead applied | 150,000 |
+| Work in process, January 1 | 45,000 |
+| Work in process, December 31 | 60,000 |
+| Finished goods, January 1 | 70,000 |
+| Finished goods, December 31 | 50,000 |
+| Selling and administrative expenses | 95,000 |
+
+What was Panda's cost of goods manufactured for Year 2?
+
+- [o] \$555,000
+  > Direct materials used are \$30,000 + \$250,000 - \$40,000 = \$240,000. With direct labor and overhead, \$570,000 of cost was added, and the \$15,000 increase in work in process leaves \$555,000 for the goods finished.
+- \$565,000
+  > This uses the \$250,000 of materials purchased instead of the \$240,000 used. The \$10,000 increase in raw materials was bought but not yet put into production.
+- \$570,000
+  > This is the manufacturing cost added during the year. Cost of goods manufactured also adjusts for work in process, which grew by \$15,000 because some of that cost is in unfinished goods.
+- \$575,000
+  > This is cost of goods sold: cost of goods manufactured plus the \$20,000 decrease in finished goods. Cost of goods manufactured stops before the finished goods adjustment.
+
+Direct materials used are beginning raw materials plus purchases minus ending raw materials: \$30,000 + \$250,000 - \$40,000 = \$240,000. Manufacturing cost added is \$240,000 + \$180,000 + \$150,000 = \$570,000. Cost of goods manufactured is beginning work in process plus cost added minus ending work in process: \$45,000 + \$570,000 - \$60,000 = \$555,000. Cost of goods sold would be \$555,000 + \$70,000 - \$50,000 = \$575,000. Selling and administrative expenses are period costs and never enter the inventory accounts.
+
+</MultipleChoice>
+
 ---
 
-## Job Order Costing
+## Job Order Costing {/* #job-order-costing */}
 
 Job order costing tracks costs to **individual jobs, batches, or contracts**. It fits work where each job is distinct and the customer pays for that job, such as custom furniture, construction projects, and print runs. Service firms use it too: for an audit or consulting engagement, the job is the engagement and its main cost is professional time.
 
 Direct materials and direct labor are traced to each job from materials requisitions and time records. Manufacturing overhead cannot be traced, so it is **applied** to jobs at a rate. This combination of actual direct costs and applied overhead is called **normal costing**. A standard costing system goes one step further and charges standard amounts for all three, as [Variance Analysis](./variance-analysis.md#standard-costs) explains.
 
-### The Predetermined Overhead Rate
+### The Predetermined Overhead Rate {/* #the-predetermined-overhead-rate */}
 
 Overhead is applied with a **predetermined overhead rate (POHR)**, set at the start of the year from estimates:
 
@@ -53,7 +89,9 @@ $$
 
 Every job is charged \$15 of overhead for each direct labor hour it actually uses.
 
-### The Job Cost Sheet
+Some companies use direct labor **cost** as the base, which makes the rate a percentage. Had Bear Co. estimated its direct labor cost at \$800,000 (40,000 hours at \$20), the rate would be \$600,000 ÷ \$800,000 = 75% of direct labor cost, and a job with \$2,400 of direct labor would be charged \$1,800 of overhead. Whatever the base, the rate is applied to the job's actual use of that same base: hours for an hourly rate, labor dollars for a percentage of labor cost.
+
+### The Job Cost Sheet {/* #the-job-cost-sheet */}
 
 Each job has a **job cost sheet**, the subsidiary record that collects its costs. The cost sheets of unfinished jobs support the Work in Process balance, and those of finished but unsold jobs support Finished Goods.
 
@@ -70,7 +108,24 @@ In March, Bear Co. built 20 conference tables for a hotel chain as Job 301. Bear
 
 The \$550 per table is the basis for the job's gross margin and for bidding on similar work. Notice that the \$1,800 of overhead is an estimate, \$15 for every hour worked, and not the overhead the job actually caused.
 
-### Journal Entries for the Flow of Costs
+<MultipleChoice>
+
+Sun Bear Co. builds custom display cases and applies manufacturing overhead on machine hours. At the start of Year 2, it estimated overhead of \$720,000, 48,000 machine hours, and 30,000 direct labor hours. Job 52, an order for 30 display cases, used \$3,000 of direct materials and 150 direct labor hours at \$18 an hour, and it ran 90 machine hours. Actual overhead for Year 2 turned out to be \$750,000. What is the cost of one display case in Job 52?
+
+- \$190
+  > This leaves out overhead. A job's cost includes the overhead applied to it as well as its direct materials and direct labor.
+- [o] \$235
+  > The rate is \$720,000 ÷ 48,000 = \$15 per machine hour, so the job's 90 machine hours carry \$1,350 of overhead. With \$3,000 of materials and \$2,700 of labor, the job costs \$7,050, or \$235 a case.
+- \$265
+  > This multiplies the machine hour rate by the job's 150 direct labor hours. A rate is applied to the base it was built on, and Job 52 ran 90 machine hours.
+- \$310
+  > This builds the rate on direct labor hours (\$720,000 ÷ 30,000 = \$24) and applies \$3,600 of overhead. Sun Bear's allocation base is machine hours.
+
+The predetermined rate is estimated overhead divided by the estimated base: \$720,000 ÷ 48,000 machine hours = \$15. Job 52 is charged 90 × \$15 = \$1,350 of overhead, so its cost is \$3,000 + \$2,700 (150 hours × \$18) + \$1,350 = \$7,050, or \$7,050 ÷ 30 = \$235 a case. The \$750,000 of actual overhead does not change the job cost sheet. Under normal costing, jobs carry applied overhead, and the difference from actual overhead is handled at year-end as over- or underapplied overhead.
+
+</MultipleChoice>
+
+### Journal Entries for the Flow of Costs {/* #journal-entries-for-the-flow-of-costs */}
 
 Bear Co.'s 2026 transactions, summarized for the year, show how costs flow through the accounts. Raw Materials began the year at \$25,000. To keep the example simple, there were no jobs in process and no finished jobs on hand at the start of the year.
 
@@ -138,7 +193,32 @@ The job cost sheets show where the year's \$1,815,000 of manufacturing costs end
 
 The cost of goods manufactured is the \$1,815,000 of costs added, minus the \$200,000 still in process at year-end, or \$1,615,000. Cost of goods sold is that amount minus the \$300,000 of finished jobs not yet delivered, or \$1,315,000.
 
-### Overapplied and Underapplied Overhead
+<MultipleChoice>
+
+Cub Co. builds custom boats and applies manufacturing overhead at 150% of direct labor cost. At December 31, Year 2, its job cost sheets show the following:
+
+| Job | Status | Direct materials | Direct labor |
+|---|---|---:|---:|
+| 16 | Finished, awaiting delivery | \$9,000 | \$4,800 |
+| 17 | In process | 8,000 | 4,000 |
+| 18 | In process | 5,000 | 2,000 |
+
+What amount should Cub report as work in process in its December 31, Year 2, balance sheet?
+
+- [o] \$28,000
+  > Jobs 17 and 18 hold \$13,000 of direct materials and \$6,000 of direct labor, and overhead at 150% of the \$6,000 of labor adds \$9,000.
+- \$38,500
+  > This applies the 150% rate to the \$13,000 of direct materials. The rate was set as a percentage of direct labor cost, so it is applied to direct labor cost.
+- \$47,500
+  > This applies the 150% rate to prime cost, the \$19,000 of materials and labor together. The base is direct labor cost alone, \$6,000.
+- \$49,000
+  > This also counts Job 16, which carries \$21,000 of cost. A finished job that has not been delivered is reported in finished goods, not work in process.
+
+Work in process is supported by the cost sheets of the jobs still unfinished, Jobs 17 and 18. Each carries its direct materials, its direct labor, and overhead at 150% of its direct labor cost: Job 17 is \$8,000 + \$4,000 + \$6,000 = \$18,000, and Job 18 is \$5,000 + \$2,000 + \$3,000 = \$10,000, a total of \$28,000. Job 16's cost of \$21,000 (\$9,000 + \$4,800 + \$7,200) sits in finished goods until the boat is delivered, when it moves to cost of goods sold.
+
+</MultipleChoice>
+
+### Overapplied and Underapplied Overhead {/* #overapplied-and-underapplied-overhead */}
 
 Because the rate was an estimate, the overhead applied rarely equals the overhead incurred. Bear Co.'s Manufacturing Overhead account ends the year with these entries:
 
@@ -180,15 +260,75 @@ Closing **underapplied** overhead to cost of goods sold **increases** cost of go
 
 :::
 
+<MultipleChoice>
+
+Kodiak Corp. builds custom trailers and applies manufacturing overhead to jobs using machine hours. At the start of Year 2, it estimated overhead of \$504,000 and 36,000 machine hours. During Year 2, its jobs used 34,000 machine hours, and actual overhead was \$487,000. Before any adjustment for overhead, cost of goods sold was \$1,250,000. Kodiak closes over- or underapplied overhead to cost of goods sold. What amount should Kodiak report as cost of goods sold for Year 2?
+
+- \$1,233,000
+  > This compares actual overhead with the \$504,000 estimate and treats the \$17,000 difference as overapplied. Over- or underapplied overhead compares actual overhead with the overhead applied to jobs, \$476,000.
+- \$1,239,000
+  > This finds the \$11,000 difference but treats it as overapplied. Actual overhead exceeded applied overhead, so the balance is underapplied and adds to cost of goods sold.
+- \$1,250,000
+  > This leaves the overhead balance open. Jobs were charged \$11,000 less overhead than Kodiak incurred, and closing that debit balance adds it to cost of goods sold.
+- [o] \$1,261,000
+  > Applied overhead is 34,000 hours × \$14 = \$476,000, so \$11,000 is underapplied, and closing it raises cost of goods sold from \$1,250,000.
+
+The predetermined rate is \$504,000 ÷ 36,000 = \$14 per machine hour, so jobs absorbed 34,000 × \$14 = \$476,000 of overhead. Actual overhead of \$487,000 exceeds that by \$11,000, a debit (underapplied) balance in Manufacturing Overhead, which is closed to cost of goods sold:
+
+```journal
+Dec 31, Year 2
+Dr. Cost of Goods Sold[x] 11,000
+Cr. Manufacturing Overhead[clr] 11,000
+```
+
+Cost of goods sold becomes \$1,261,000. Closing underapplied overhead increases cost of goods sold and lowers income; closing overapplied overhead does the opposite.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries applies overhead to jobs at a predetermined rate. For Year 2, it applied \$600,000 of overhead and incurred \$570,000. Before any adjustment for the overhead balance, its year-end accounts showed:
+
+| Account | Ending balance | Applied overhead in the balance |
+|---|---:|---:|
+| Work in process | \$240,000 | \$120,000 |
+| Finished goods | 160,000 | 60,000 |
+| Cost of goods sold | 1,600,000 | 420,000 |
+
+Panda considers the overhead balance material and prorates it on the basis of the applied overhead in each account. What amount should Panda report as cost of goods sold for Year 2?
+
+- \$1,570,000
+  > This closes the whole \$30,000 to cost of goods sold, the treatment for an immaterial balance. A material balance is shared with the two inventory accounts, which hold 30% of the applied overhead.
+- \$1,576,000
+  > This prorates on total ending balances, which puts 80% (\$1,600,000 ÷ \$2,000,000) of the adjustment in cost of goods sold. Panda prorates on applied overhead, of which cost of goods sold holds 70%.
+- [o] \$1,579,000
+  > Overhead was overapplied by \$30,000, and cost of goods sold holds 70% of the applied overhead (\$420,000 ÷ \$600,000), so it falls by \$21,000.
+- \$1,621,000
+  > This finds the right share but adds it. Applied overhead exceeded actual overhead, so jobs were overcosted, and the adjustment reduces cost of goods sold.
+
+Applied overhead of \$600,000 exceeds actual overhead of \$570,000, so overhead is overapplied by \$30,000, a credit balance in Manufacturing Overhead. Prorated on applied overhead, the balance goes 20% to work in process (\$6,000), 10% to finished goods (\$3,000), and 70% to cost of goods sold (\$21,000), and closing it reduces all three:
+
+```journal
+Dec 31, Year 2
+Dr. Manufacturing Overhead[clr] 30,000
+Cr. Work in Process[a] 6,000
+Cr. Finished Goods[a] 3,000
+Cr. Cost of Goods Sold[x] 21,000
+```
+
+Cost of goods sold becomes \$1,600,000 - \$21,000 = \$1,579,000.
+
+</MultipleChoice>
+
 ---
 
-## Process Costing
+## Process Costing {/* #process-costing */}
 
 Process costing accumulates costs by **department or process** instead of by job. It fits continuous mass production of identical units, such as chemicals, beverages, paint, and food, where no one could say which gallon belongs to which customer. Each department has its own Work in Process account. Its costs for the period are spread over the units it worked on to get a cost per unit, and the cost of the units it finishes moves with them to the next department as **transferred-in cost**, or to Finished Goods from the last department.
 
 The difficulty is that at the end of a period some units are only partly finished. Process costing handles them with **equivalent units of production (EUP)**: the number of whole units that the work done would have completed. Four hundred units that are 25% converted represent 100 equivalent units of conversion. Because materials and conversion are often added at different points, equivalent units are counted separately for each. A common pattern, used below, is that materials are added at the start of the process, so every unit in process has all of its materials, while conversion costs are added evenly, so a unit that is 25% complete has a quarter of its conversion cost.
 
-### The Production Cost Report
+### The Production Cost Report {/* #the-production-cost-report */}
 
 A department summarizes each period in a **production cost report**, built in five steps:
 
@@ -205,7 +345,7 @@ The two methods differ only in how they treat **beginning work in process**:
 | **Weighted average** | Its costs and the work already done on it are blended with the current period's | A blend of last period's and this period's costs |
 | **FIFO** | Its costs are kept separate; only the work to finish it counts this period | This period's costs only |
 
-### Worked Example: Polar Inc. Mixing Department
+### Worked Example: Polar Inc. Mixing Department {/* #worked-example-polar-inc-mixing-department */}
 
 **Polar Inc.** makes ice cream in two departments, Mixing and Freezing. The Mixing Department adds all materials (cream, sugar, and flavorings) at the start of the process, and conversion costs evenly. Its units are gallons. For June it reports:
 
@@ -224,7 +364,7 @@ The two methods differ only in how they treat **beginning work in process**:
 
 **Step 1, physical flow.** The department had 21,000 gallons to account for (3,000 on hand plus 18,000 started). It transferred out 17,000, made up of the 3,000 beginning gallons it finished and 14,000 gallons it both started and completed in June, and it holds 4,000 in ending WIP. That is 21,000 gallons accounted for.
 
-#### Weighted Average
+#### Weighted Average {/* #weighted-average */}
 
 Weighted average counts all the work embodied in the units completed and in ending WIP, whenever that work was done:
 
@@ -252,7 +392,24 @@ The total cost per equivalent unit is \$14.80, and costs are assigned at that ra
 | **Ending WIP** | **\$29,500** |
 | **Costs accounted for** | **\$281,100** |
 
-#### FIFO
+<MultipleChoice>
+
+Grizzly Industries' Molding Department adds materials when units are 60% converted and adds conversion costs evenly. It uses the weighted average method. On May 1, Year 2, it had 2,000 units in process that were 70% converted, carrying \$9,000 of materials cost and \$8,400 of conversion cost. It started 18,000 units in May and added \$66,000 of materials cost and \$127,600 of conversion cost. On May 31, it had 5,000 units in process that were 40% converted. What cost should the department assign to its May 31 work in process?
+
+- [o] \$16,000
+  > The ending units are 40% converted, short of the 60% point where materials go in, so they hold no materials. They hold 5,000 × 40% = 2,000 equivalent units of conversion at \$8.00 (\$136,000 ÷ 17,000).
+- \$34,750
+  > This treats materials as added at the start and counts 5,000 equivalent units of materials in ending work in process at \$3.75 (\$75,000 ÷ 20,000). Units that have not reached the 60% point have received no materials.
+- \$52,750
+  > This spreads all \$211,000 of cost over 20,000 physical units (\$10.55 each) and ignores equivalent units. Partly finished units carry only the work done on them.
+- \$65,000
+  > This costs the 5,000 ending units at the full \$13.00 a unit, as if they were finished. They have no materials yet and only 40% of their conversion.
+
+The department completed 2,000 + 18,000 - 5,000 = 15,000 units. Under the weighted average method, equivalent units of materials are the 15,000 completed plus none in ending work in process, and equivalent units of conversion are 15,000 + (5,000 × 40%) = 17,000. Costs per equivalent unit are (\$9,000 + \$66,000) ÷ 15,000 = \$5.00 for materials and (\$8,400 + \$127,600) ÷ 17,000 = \$8.00 for conversion. Ending work in process is 2,000 × \$8.00 = \$16,000, and the 15,000 units transferred out carry 15,000 × \$13.00 = \$195,000, which accounts for all \$211,000. Before counting equivalent units, check where each input is added: units short of that point have none of it.
+
+</MultipleChoice>
+
+#### FIFO {/* #fifo */}
 
 FIFO counts only the work done in June. The beginning gallons already had their materials and needed the remaining 60% of their conversion. The 14,000 gallons started and completed got all of both, and ending WIP got all of its materials and a quarter of its conversion:
 
@@ -295,7 +452,24 @@ Cr. Work in Process (Mixing)[a] 251,100
 
 In the Freezing Department, the \$251,100 is **transferred-in cost**, treated like a material added at the start of that department's process.
 
-### Why the Two Methods Differ
+<MultipleChoice>
+
+Moon Bear Outdoors' Molding Department adds all materials at the start of the process and conversion costs evenly, and it uses the FIFO method. On June 1, Year 2, it had 4,000 units in process that were 30% converted, carrying \$27,200 of costs from May. It started 16,000 units in June, and on June 30 it had 2,000 units in process that were 50% converted. June's costs per equivalent unit were \$5.00 for materials and \$7.50 for conversion. What cost should the department transfer out for the units it completed in June?
+
+- \$202,200
+  > This leaves out the June cost of finishing the beginning units: 4,000 × 70% = 2,800 equivalent units of conversion at \$7.50, or \$21,000.
+- \$211,200
+  > This charges the beginning units for 30% of their conversion, the part done in May. The work done on them in June is the remaining 70%.
+- [o] \$223,200
+  > The beginning units carry their \$27,200 from May plus \$21,000 to finish them (2,800 × \$7.50), and the 14,000 units started and completed cost 14,000 × \$12.50 = \$175,000.
+- \$225,000
+  > This costs all 18,000 completed units at June's \$12.50. Under FIFO, the beginning units keep their May costs and are charged only for the work done on them in June.
+
+The department completed 4,000 + 16,000 - 2,000 = 18,000 units: the 4,000 beginning units and 14,000 started and completed. Under FIFO, the beginning units are costed separately: \$27,200 from May plus 4,000 × 70% × \$7.50 = \$21,000 to finish them, or \$48,200. They need no June materials, because materials go in at the start. The units started and completed cost 14,000 × (\$5.00 + \$7.50) = \$175,000, so the cost transferred out is \$48,200 + \$175,000 = \$223,200. Ending work in process holds (2,000 × \$5.00) + (1,000 × \$7.50) = \$17,500.
+
+</MultipleChoice>
+
+### Why the Two Methods Differ {/* #why-the-two-methods-differ */}
 
 The difference starts with equivalent units. Weighted average counts 3,000 more equivalent units of materials and 1,200 more of conversion than FIFO. That is exactly the work done on beginning WIP in May: 3,000 gallons with all their materials, and 40% of their conversion (3,000 × 40% = 1,200). Weighted average treats that work as if it had been done in June; FIFO leaves it in May.
 
@@ -309,9 +483,26 @@ FIFO equivalent units equal weighted average equivalent units minus the work alr
 
 :::
 
+<MultipleChoice>
+
+Cub Co.'s Mixing Department makes paint. It adds all materials at the start of the process and conversion costs evenly. On July 1, Year 2, it had 5,000 gallons in process that were 60% complete as to conversion. It started 30,000 gallons in July, and on July 31 it had 8,000 gallons in process that were 25% complete as to conversion. Conversion costs added in July were \$520,000. Under the FIFO method, what are the department's equivalent units of conversion for July?
+
+- 24,000
+  > This counts the 22,000 gallons started and completed and the 2,000 equivalent units in ending work in process, but leaves out the work done in July to finish the beginning gallons.
+- [o] 26,000
+  > July's work is 2,000 equivalent units to finish the beginning gallons (5,000 × 40%), 22,000 gallons started and completed, and 2,000 in ending work in process (8,000 × 25%).
+- 27,000
+  > This counts the 60% of conversion done in June on the beginning gallons. FIFO counts the work done this period, which is the remaining 40%.
+- 29,000
+  > This is the weighted average count: 27,000 gallons completed plus 2,000 in ending work in process. It treats June's work on the beginning gallons as if it were done in July.
+
+The department completed 5,000 + 30,000 - 8,000 = 27,000 gallons: the 5,000 beginning gallons and 22,000 started and completed. FIFO equivalent units measure only July's work: (5,000 × 40%) + 22,000 + (8,000 × 25%) = 2,000 + 22,000 + 2,000 = 26,000. As a check, the weighted average count of 29,000 less the 3,000 equivalent units already in beginning work in process (5,000 × 60%) also gives 26,000. July's conversion cost per equivalent unit is \$520,000 ÷ 26,000 = \$20.
+
+</MultipleChoice>
+
 ---
 
-## Activity-Based Costing (ABC)
+## Activity-Based Costing (ABC) {/* #activity-based-costing-abc */}
 
 Traditional costing often spreads overhead using one broad base, such as labor hours. ABC refines this. It assigns overhead to **activities** (cost pools) and then to products using **cost drivers** that reflect how much of each activity a product actually consumes.
 
@@ -325,7 +516,24 @@ Traditional costing often spreads overhead using one broad base, such as labor h
 
 ABC also sorts activities by the level at which they consume resources. **Unit-level** activities happen for every unit (machine power, a final inspection of each unit). **Batch-level** activities happen once per batch, whatever its size (setups, purchase orders, moving materials). **Product-sustaining** activities support a product line whatever its volume (engineering design, keeping a parts list up to date), and **facility-level** activities support the plant as a whole (plant management, building depreciation). A rate based on volume treats every cost as if it were unit-level, which is why it misallocates batch-level and product-level costs. Facility-level costs have no good driver, and many ABC systems leave them unallocated rather than spread them arbitrarily.
 
-### Worked Example: Grizzly Industries
+<MultipleChoice>
+
+Grizzly Industries makes several products in batches of different sizes. It is designing an activity-based costing system and wants one cost pool for activities whose cost depends on the number of batches run, whatever the number of units in each batch. Which of the following activities belongs in that pool?
+
+- Running the machines that shape each unit
+  > This is a unit-level activity. Every unit needs machine time, so its cost rises with the number of units made, not the number of runs.
+- [o] Setting up the machines before each run
+  > A setup happens once per run, whether the run makes 50 units or 5,000, so its cost follows the number of batches. That makes it a batch-level activity.
+- Maintaining the design of each product line
+  > This is a product-sustaining activity. It supports a product line whatever its volume or the number of runs made.
+- Insuring and heating the factory building
+  > This is a facility-level activity. It supports the plant as a whole and has no driver that ties it to batches or products.
+
+ABC sorts activities by the level at which they consume resources: unit-level (each unit), batch-level (each batch), product-sustaining (each product line), and facility-level (the plant). Setups are the standard batch-level example, and they are where a volume-based rate goes most wrong: a small batch needs as many setups as a large one, so a rate per labor or machine hour undercharges products made in small batches.
+
+</MultipleChoice>
+
+### Worked Example: Grizzly Industries {/* #worked-example-grizzly-industries */}
 
 **Grizzly Industries** makes two products and has two activity pools:
 
@@ -362,15 +570,57 @@ Per unit, the difference is larger still. Suppose Grizzly sells 30,000 units of 
 
 A company that prices at cost plus a markup would, under the traditional system, overprice Product A and lose volume to competitors, while underpricing Product B and perhaps selling it at a loss without knowing. Expect questions that compare ABC with a traditional allocation and ask you to explain the difference.
 
-### When ABC Is Worth It
+<MultipleChoice>
+
+Polar Inc. makes vanilla ice cream in long runs and a dozen seasonal flavors in small batches. Vanilla uses 85% of the plant's direct labor hours. The seasonal flavors use the other 15% but cause 60% of its machine setups and quality inspections. Polar now applies all overhead at a single plantwide rate per direct labor hour. If it adopts activity-based costing with separate pools for setups and inspections, what will most likely happen to the reported overhead cost per gallon of vanilla and of the seasonal flavors, respectively?
+
+- Increase; decrease
+  > This reverses the shift. The labor hour rate charges vanilla with 85% of the setup and inspection costs although it causes only 40% of them, so ABC moves cost away from vanilla.
+- No change; increase
+  > ABC does not change total overhead, only how it is assigned. The cost it adds to the seasonal flavors has to come off another product, and here that is vanilla.
+- Decrease; no change
+  > Cost that ABC takes off vanilla has to land on another product. The seasonal flavors cause most of the setups and inspections, so they receive it.
+- [o] Decrease; increase
+  > ABC charges setups and inspections to the flavors that cause them. The seasonal flavors' cost per gallon rises, and vanilla stops carrying part of their batch costs.
+
+A rate per labor hour charges each product with overhead in proportion to its labor hours, so vanilla bears 85% of the setup and inspection costs even though the seasonal flavors cause 60% of them. Activity-based costing assigns those costs by the number of setups and inspections, which moves them to the small-batch seasonal flavors. Total overhead is unchanged, so vanilla's reported cost per gallon falls by the same total that the seasonal flavors' rises. This is the usual pattern: ABC shifts overhead from high-volume, simple products to low-volume, complex ones.
+
+</MultipleChoice>
+
+### When ABC Is Worth It {/* #when-abc-is-worth-it */}
 
 ABC costs more to design and run than a single plantwide rate: someone has to define the activities, track the drivers, and update the rates. It earns that cost when overhead is a large share of total cost, when products differ in batch sizes, complexity, or the support they need (so they consume activities in proportions that differ from their volumes), and when the company makes pricing, product mix, or outsourcing decisions based on product cost. A telling symptom is a company that keeps losing its high-volume products to competitors while winning the specialty work no one else wants: its traditional costs overstate the first and understate the second. When a company makes one product, or several products that use every activity in proportion to volume, ABC and traditional allocation give about the same answer and ABC is not worth the effort.
 
 ABC is not limited to factories. Service firms use it to cost engagements and customers, and the same logic applies to selling and administrative costs: a customer who places many small rush orders consumes more order processing than one who places a few large ones. Use the results with care, though. An activity rate is still an average, and allocated facility-level and product-sustaining costs may not disappear if a product is dropped. For a keep-or-drop decision, the relevant costs are the ones that would actually change, as [Relevant Costs: Make, Buy, or Replace](../business-analysis-prospective/investment-alternatives.md#relevant-costs-make-buy-or-replace) explains.
 
+<MultipleChoice>
+
+Moon Bear Outdoors makes a Standard and a Deluxe camp stove. It applies overhead at a single plantwide rate per machine hour and is testing activity-based costing with these cost pools:
+
+| Activity pool | Cost | Cost driver | Total driver volume | Used by Deluxe |
+|---|---:|---|---:|---:|
+| Machine setups | \$240,000 | Setups | 400 | 60 |
+| Material handling | 90,000 | Material moves | 1,500 | 150 |
+| Machining | 360,000 | Machine hours | 18,000 | 1,200 |
+
+This year Moon Bear made 19,000 Standard stoves and 1,000 Deluxe stoves. Each Deluxe stove uses \$40 of direct materials and \$25 of direct labor. What is the cost of one Deluxe stove under activity-based costing?
+
+- \$69.00
+  > This is the overhead per stove under ABC (\$69,000 ÷ 1,000). The product cost also includes the \$65 of direct materials and direct labor.
+- \$99.50
+  > This spreads the \$690,000 of overhead evenly over all 20,000 stoves (\$34.50 each). Allocating by units ignores how many setups and moves each product needs.
+- \$111.00
+  > This uses the plantwide rate: \$690,000 ÷ 18,000 machine hours is about \$38.33 per hour, or \$46,000 for Deluxe's 1,200 hours and \$46 per stove. That is the current system, not ABC.
+- [o] \$134.00
+  > Deluxe uses 60 setups × \$600, 150 moves × \$60, and 1,200 machine hours × \$20, a total of \$69,000, or \$69 per stove, plus \$65 of direct materials and labor.
+
+The activity rates are \$240,000 ÷ 400 = \$600 per setup, \$90,000 ÷ 1,500 = \$60 per move, and \$360,000 ÷ 18,000 = \$20 per machine hour. Deluxe uses \$36,000 + \$9,000 + \$24,000 = \$69,000 of overhead, or \$69 per stove, so its cost is \$40 + \$25 + \$69 = \$134. The plantwide rate assigns it only \$46 of overhead per stove. Deluxe is a low-volume product that needs 15% of the setups and 10% of the moves but only about 7% of the machine hours, so a rate based on machine hours undercosts it.
+
+</MultipleChoice>
+
 ---
 
-## Absorption Costing and Variable Costing
+## Absorption Costing and Variable Costing {/* #absorption-costing-and-variable-costing */}
 
 Absorption and variable costing differ in one respect: the treatment of **fixed manufacturing overhead (FMOH)**.
 
@@ -388,7 +638,7 @@ $$
 
 When production exceeds sales, inventory grows, fixed costs are deferred, and absorption income is **higher**. When sales exceed production, previously deferred fixed costs flow into cost of goods sold and absorption income is **lower**. When production equals sales, the two incomes are **the same**.
 
-### Worked Example: Kodiak Partners, Two Years
+### Worked Example: Kodiak Partners, Two Years {/* #worked-example-kodiak-partners-two-years */}
 
 **Kodiak Partners** makes one product, which sells for \$100. Variable manufacturing cost is \$40 per unit, and fixed manufacturing overhead is \$200,000 a year. Variable selling and administrative cost is \$5 per unit sold, and fixed selling and administrative cost is \$150,000 a year. Kodiak produces 10,000 units each year, so fixed overhead is \$20 per unit and the absorption cost of a unit is \$60. It has no inventory at the start of Year 1, and it sells 8,000 units in Year 1 and 12,000 in Year 2, so inventory builds by 2,000 units in Year 1 and runs back down to zero in Year 2.
 
@@ -427,7 +677,31 @@ In Year 1, absorption costing put \$40,000 of the year's fixed overhead into the
 
 If the fixed overhead per unit differs between years, because production volume or the fixed overhead budget changed, compute the amount deferred in ending inventory at the current year's rate and the amount released from beginning inventory at the prior year's rate. The shortcut formula above assumes the two rates are equal.
 
-### Why the Choice Matters to Managers
+<MultipleChoice>
+
+Kodiak Partners uses actual costing, so its fixed manufacturing overhead per unit is the year's fixed overhead divided by the units produced that year. Fixed manufacturing overhead was \$200,000 in each year, and variable costs per unit did not change. Kodiak had no inventory at the start of Year 1 and uses the FIFO method.
+
+| Units | Year 1 | Year 2 |
+|---|---:|---:|
+| Produced | 10,000 | 12,500 |
+| Sold | 8,000 | 13,000 |
+
+Kodiak's Year 2 operating income under variable costing was \$300,000. What was its Year 2 operating income under absorption costing?
+
+- [o] \$284,000
+  > The 1,500 units in ending inventory defer 1,500 × \$16 = \$24,000 of Year 2 fixed overhead, and the 2,000 units from Year 1 release 2,000 × \$20 = \$40,000, so absorption income is \$16,000 lower.
+- \$290,000
+  > This applies the shortcut at Year 1's rate (500 fewer units × \$20). The units left at the end of Year 2 were made in Year 2 and carry \$16 of fixed overhead each, not \$20.
+- \$292,000
+  > This applies the shortcut at Year 2's rate (500 fewer units × \$16). The 2,000 units sold from beginning inventory carry Year 1's \$20 each, so the shortcut understates the overhead released.
+- \$316,000
+  > This adds the \$16,000 difference instead of subtracting it. Inventory fell, and the fixed overhead released from beginning inventory exceeds the amount deferred in ending inventory, so absorption income is lower.
+
+Fixed overhead per unit is \$200,000 ÷ 10,000 = \$20 in Year 1 and \$200,000 ÷ 12,500 = \$16 in Year 2. Inventory was 2,000 units at the end of Year 1 and 2,000 + 12,500 - 13,000 = 1,500 units at the end of Year 2. Under FIFO, the 2,000 Year 1 units were sold in Year 2, bringing \$40,000 of Year 1 fixed overhead into cost of goods sold, while the 1,500 Year 2 units left at year-end defer \$24,000. Absorption income is \$300,000 + \$24,000 - \$40,000 = \$284,000. When the rate per unit changes, price the two layers separately rather than using the shortcut.
+
+</MultipleChoice>
+
+### Why the Choice Matters to Managers {/* #why-the-choice-matters-to-managers */}
 
 Absorption income rises when production rises, even if sales do not. A manager rewarded on absorption income can raise reported profit by producing more than customers buy, leaving the fixed costs in a warehouse full of inventory. Variable costing income moves only with sales, which is why managers use it, with its contribution margin format, for internal reporting, [cost-volume-profit analysis](./managerial-and-cost-accounting.md#cost-volume-profit-cvp-analysis), and performance evaluation, while the external financial statements use absorption costing.
 
@@ -437,9 +711,35 @@ Absorption income rises when production rises, even if sales do not. A manager r
 | Production less than sales | Decreases | Variable costing |
 | Production equals sales | No change | Same under both |
 
+<MultipleChoice>
+
+Sun Bear Co. began operations in Year 1. It produced 25,000 units and sold 20,000 units at \$60 each. Its costs for the year were:
+
+| Cost | Amount |
+|---|---:|
+| Variable manufacturing cost per unit | \$24 |
+| Fixed manufacturing overhead | 300,000 |
+| Variable selling and administrative cost per unit sold | 3 |
+| Fixed selling and administrative cost | 150,000 |
+
+What amount should Sun Bear report as operating income for Year 1 under absorption costing?
+
+- \$150,000
+  > This subtracts the \$60,000 of fixed overhead in ending inventory from variable costing income instead of adding it. When production exceeds sales, absorption costing defers fixed overhead in inventory, so its income is higher.
+- \$210,000
+  > This is operating income under variable costing, which expenses all \$300,000 of fixed overhead. Absorption costing carries \$60,000 of it in the 5,000 unsold units.
+- [o] \$270,000
+  > Fixed overhead is \$12 per unit (\$300,000 ÷ 25,000), so each unit costs \$36. Sales of \$1,200,000 less cost of goods sold of \$720,000 and selling and administrative costs of \$210,000 leave \$270,000.
+- \$300,000
+  > This also treats the \$150,000 of fixed selling and administrative cost as a product cost (\$6 per unit) and defers \$30,000 of it in ending inventory. Selling and administrative costs are period costs under both methods.
+
+Under absorption costing, fixed manufacturing overhead is a product cost: \$300,000 ÷ 25,000 units = \$12 per unit, for a unit cost of \$24 + \$12 = \$36. Cost of goods sold is 20,000 × \$36 = \$720,000, so gross profit is \$480,000. Selling and administrative costs are period costs under both methods: (20,000 × \$3) + \$150,000 = \$210,000, which leaves operating income of \$270,000. Variable costing income is \$210,000, and the \$60,000 difference is the fixed overhead in the 5,000 units of ending inventory (5,000 × \$12).
+
+</MultipleChoice>
+
 ---
 
-## Comparing the Methods
+## Comparing the Methods {/* #comparing-the-methods */}
 
 The methods answer different questions, so a company does not pick just one of them. It makes three separate choices. The first is **how to accumulate costs**: by job (job order costing) or by department (process costing), or a hybrid such as operation costing for batches of similar products. The second is **how to assign overhead**: one plantwide rate, departmental rates, or activity-based rates. The third is **what to inventory**: all manufacturing costs (absorption costing, required for external reporting) or only the variable ones (variable costing, for internal use). An ice cream maker such as Polar Inc. might use process costing with activity-based overhead rates, report under absorption costing, and evaluate its plant managers on variable costing.
 
@@ -453,7 +753,7 @@ The methods answer different questions, so a company does not pick just one of t
 
 ---
 
-## Summary of Key Formulas
+## Summary of Key Formulas {/* #summary-of-key-formulas */}
 
 | Formula | Equation |
 |---|---|
@@ -470,7 +770,7 @@ The methods answer different questions, so a company does not pick just one of t
 
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 1. **Sun Bear Co.** applies overhead on machine hours. For the year it estimated \$900,000 of overhead and 60,000 machine hours. It actually used 58,000 machine hours and incurred \$880,000 of overhead. What is the predetermined overhead rate, how much overhead was applied, and was overhead over- or underapplied?
 

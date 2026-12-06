@@ -1,10 +1,14 @@
+---
+uid: aud-review-of-interim-financial-information
+---
+
 # Review of Interim Financial Information
 
 Public companies report every quarter, and many private companies give quarterly statements to lenders or owners. Auditing each quarter would be slow and expensive, so the auditor of the annual statements is often engaged to **review** the interim financial information instead. A review provides **limited assurance**: the auditor does not give an opinion, but reports whether anything came to light suggesting the information needs material changes. This chapter covers the standards and when they apply, the procedures, the communications and report, modifications to the report, the link to the annual audit, and the differences between the AICPA and PCAOB standards.
 
 ---
 
-## The Standards and When They Apply
+## The Standards and When They Apply {/* #the-standards-and-when-they-apply */}
 
 | Standard | Applies to |
 |---|---|
@@ -15,9 +19,26 @@ AU-C 930 applies only when the reviewer is also the annual auditor. Specifically
 
 For issuers, the SEC requires the interim financial statements in each Form 10-Q to be reviewed by an independent accountant under AS 4105 before they are filed.
 
+<MultipleChoice>
+
+Kodiak Partners, a nonissuer, has its annual financial statements audited by another CPA firm. Kodiak's lender asks for a review of Kodiak's June 30, Year 2, interim financial statements, and Kodiak engages Honeycomb & Hollow LLP, which has never audited Kodiak, to perform it. Which standards should Honeycomb & Hollow follow?
+
+- AU-C 930, because Kodiak's annual statements are audited
+  > Audited annual statements are only one condition. AU-C 930 also requires the reviewer to be the entity's auditor, engaged for the current year or the auditor of the latest annual statements, and Honeycomb & Hollow is neither.
+- [o] The SSARSs, because Honeycomb & Hollow is not Kodiak's auditor
+  > A CPA who is not the entity's auditor reviews interim financial statements under the SSARSs, which do not assume the knowledge of the entity and its internal control that an auditor brings to an AU-C 930 review.
+- PCAOB AS 4105, because a lender will rely on the review report
+  > AS 4105 applies to reviews of an issuer's interim financial information. Kodiak is a nonissuer, and a lender's reliance does not change which standards apply.
+- The attestation standards for review engagements in AT-C 210
+  > The attestation standards exclude reviews of historical financial statements, which the SSARSs cover.
+
+AU-C 930 is built on the auditor's knowledge of the entity. It applies only when the entity's latest annual statements were audited, the reviewer has been engaged to audit the current year's statements (or audited the latest ones and no other auditor's appointment has taken effect), and the interim information uses the same framework as the annual statements. Honeycomb & Hollow has never audited Kodiak, so AU-C 930 does not apply, and the review is performed under the SSARSs. Issuers' quarterly reviews follow AS 4105 instead.
+
+</MultipleChoice>
+
 ---
 
-## What a Review Is
+## What a Review Is {/* #what-a-review-is */}
 
 A review is substantially narrower than an audit.
 
@@ -32,7 +53,7 @@ The point of the review is to give the auditor a basis for reporting whether the
 
 ---
 
-## Procedures
+## Procedures {/* #procedures */}
 
 The review rests on an **understanding of the entity and its environment, including its internal control** over both annual and interim financial reporting. The auditor uses that understanding, largely carried over from the annual audit and updated for changes, to identify the kinds of misstatements that could occur and to choose the procedures. This is a key difference from a review of financial statements under the SSARSs, where the accountant is not required to understand internal control.
 
@@ -47,9 +68,26 @@ The core procedures are:
 
 **Example:** While reviewing Bear Co.'s third-quarter information, the auditor notices that the gross margin fell from 42% in the third quarter of last year to 28%. That is far outside what the auditor expected, so the auditor asks management why. Management explains that Bear Co. wrote down a product line it discontinued in August. The auditor reads the board minutes approving the discontinuance and agrees the write-down to the accounting records, and the explanation holds up.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Polar Inc., a nonissuer, and is engaged to review Polar's interim financial information for the quarter ended September 30, Year 2, under AU-C 930. Which of the following procedures would the auditor **least likely** perform in the review?
+
+- [o] Confirming receivable balances directly with customers
+  > Confirmation obtains evidence from outside the entity, which is an audit procedure. A review consists mainly of analytical procedures and inquiries and generally does not obtain external evidence.
+- Comparing the quarter's results with the same quarter of the prior year
+  > Analytical procedures comparing the interim information with the corresponding prior interim period, budgets, and expected relationships are core review procedures.
+- Inquiring of management about significant subsequent events
+  > Inquiries of the members of management responsible for financial and accounting matters, including about subsequent events, are core review procedures.
+- Reading the minutes of the quarter's board of directors meetings
+  > Reading the minutes of shareholder, board, and committee meetings, and asking about meetings without minutes yet, is a standard review procedure.
+
+A review of interim financial information rests on the auditor's understanding of the entity and its internal control and consists mainly of analytical procedures and inquiries, supported by reading minutes, agreeing the information to the accounting records, and obtaining written representations. It provides limited assurance and is not designed to gather the external evidence an audit relies on, such as confirmations, observation, or inspection of outside documents. If the review procedures suggest a material misstatement, the auditor performs additional procedures, but confirmation is not part of the normal review.
+
+</MultipleChoice>
+
 ---
 
-## Communications
+## Communications {/* #communications */}
 
 If the auditor believes that a material modification should be made to the interim information, the auditor tells the appropriate level of management. If management does not respond appropriately within a reasonable time, the auditor informs those charged with governance. If they also do not respond appropriately, the auditor considers whether to modify the report or withdraw from the review engagement, and whether to resign as auditor of the annual statements.
 
@@ -57,7 +95,7 @@ The auditor also communicates to those charged with governance any fraud or nonc
 
 ---
 
-## The Review Report
+## The Review Report {/* #the-review-report */}
 
 The review report includes:
 
@@ -72,19 +110,53 @@ The auditor must be **independent** to issue a review report, under the AICPA Co
 
 ---
 
-## Modifications to the Report
+## Modifications to the Report {/* #modifications-to-the-report */}
 
-### Departures From the Framework
+### Departures From the Framework {/* #departures-from-the-framework */}
 
 If the interim information is materially affected by a **departure from the applicable framework**, including inadequate disclosure, and management will not correct it, the auditor modifies the report. The report describes the departure and its effects (if practicable) in a separate paragraph, and the conclusion begins "Based on our review, with the exception of the matter described in the following paragraph, we are not aware of any material modifications..." If the problems are so significant that modifying the report would not be enough, the auditor considers withdrawing from the review.
 
 **Example:** Grizzly Industries does not record a \$5 million inventory write-down in its second-quarter information, and the amount is material to the quarter. The auditor modifies the review report: a paragraph describes the missing write-down and its effect on inventory and net income, and the conclusion excepts that matter.
 
-### An Incomplete Review
+<MultipleChoice>
+
+In reviewing the interim financial information of Panda Industries, a nonissuer, for the quarter ended March 31, Year 2, under AU-C 930, the auditor learns of a lawsuit filed against Panda in February. Panda's lawyers judge an unfavorable outcome reasonably possible, with a possible loss that is material to the quarter, but management refuses to disclose the lawsuit in the interim information. The review is otherwise complete. What should the auditor do?
+
+- Issue no review report, because the review is incomplete
+  > Withholding the report is the response to a review that cannot be completed. This review is complete; the problem is a departure from the framework, which calls for a modified report.
+- Issue an unmodified report with an emphasis-of-matter paragraph
+  > An emphasis-of-matter paragraph points to a matter that is adequately disclosed. Here the lawsuit is not disclosed at all.
+- [o] Modify the report and except the omitted disclosure
+  > Inadequate disclosure is a departure from the applicable framework. The auditor describes it in a separate paragraph, and the conclusion begins "with the exception of the matter described in the following paragraph."
+- Express a qualified opinion on the interim financial information
+  > A review expresses a conclusion, not an opinion, so a review report never contains a qualified opinion. The modification is an exception in the conclusion.
+
+A material departure from the applicable framework, including inadequate disclosure, leads to a modified review report when management will not correct it. A reasonably possible loss that is material must be disclosed, so leaving the lawsuit out is a departure. The report describes the omitted information in a separate paragraph, and the conclusion states that, with the exception of that matter, the auditor is not aware of any material modifications that should be made. If the problems were so significant that a modified report would not be enough, the auditor would consider withdrawing from the review.
+
+</MultipleChoice>
+
+### An Incomplete Review {/* #an-incomplete-review */}
 
 A review is not modified for a scope limitation the way an audit opinion is. If the auditor cannot complete the review, for example because management will not answer key inquiries or provide written representations, the review is incomplete and the auditor **does not issue a review report**. The auditor communicates the reasons to management and those charged with governance.
 
-### Going Concern and Other Emphasis Paragraphs
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits the annual financial statements of Grizzly Industries, a nonissuer, and is engaged to review Grizzly's interim financial information for the quarter ended June 30, Year 2, under AU-C 930. The analytical procedures and inquiries have not identified any material modifications that should be made. Grizzly's CFO, however, refuses to sign the written representations the auditor requested. What should the auditor do?
+
+- Express a qualified conclusion that describes the scope limitation
+  > A review report is modified for a departure from the applicable framework, not for a scope limitation. Management's refusal makes the review incomplete.
+- [o] Issue no review report, because the review cannot be completed
+  > Written representations are a required part of the review. Without them the review is incomplete, and an incomplete review is not an adequate basis for any review report.
+- Issue an unmodified review report, because no modifications were identified
+  > Clean results from analytical procedures and inquiries are not enough. The representations are required, and a review without them is incomplete.
+- Replace the representations with confirmations and other audit procedures
+  > Audit procedures cannot stand in for management's written representations, which are required in their own right, and they would not make the review complete.
+
+Under AU-C 930, a review consists mainly of analytical procedures and inquiries, supported by written representations from management. When the auditor cannot perform the procedures it considers necessary, or management will not provide the representations, the review is incomplete. The auditor issues no review report, communicates the reasons to management and those charged with governance, and considers what the refusal means for the annual audit, including management's other representations. A review report has no qualified conclusion or disclaimer for a scope limitation.
+
+</MultipleChoice>
+
+### Going Concern and Other Emphasis Paragraphs {/* #going-concern-and-other-emphasis-paragraphs */}
 
 If there is substantial doubt about the entity's ability to continue as a going concern (for example, because the prior year's audit report included a going concern paragraph and the conditions continue), the auditor considers whether the interim information adequately discloses it. If the disclosure is adequate, the auditor may add an **emphasis-of-matter paragraph** to the review report, but is not required to. If it is not adequate, that is a departure from the framework and the report is modified. The auditor may also add emphasis-of-matter or other-matter paragraphs for other matters, such as a significant subsequent event.
 
@@ -92,7 +164,7 @@ If there is substantial doubt about the entity's ability to continue as a going 
 
 ---
 
-## Relationship to the Annual Audit
+## Relationship to the Annual Audit {/* #relationship-to-the-annual-audit */}
 
 The review and the annual audit feed each other. The auditor's knowledge from the audit shapes the review procedures, and what the auditor learns in each quarterly review, such as misstatements found, control deficiencies, unusual transactions, or worsening going concern conditions, goes into the risk assessment for the year-end audit. The review is not a partial audit, though. Quarterly reviews do not reduce the evidence the auditor needs at year-end except to the extent the auditor uses what was learned to plan the audit.
 
@@ -100,7 +172,7 @@ The review and the annual audit feed each other. The auditor's knowledge from th
 
 ---
 
-## Interim Reviews for Issuers
+## Interim Reviews for Issuers {/* #interim-reviews-for-issuers */}
 
 For issuers, the review supports the quarterly report on **Form 10-Q**. The interim statements in a 10-Q are condensed and labeled **unaudited**, and they must be reviewed before filing. The review report itself does not have to be filed, unless the company states in the filing that the statements were reviewed by its independent accountant, in which case the report must be included.
 
@@ -113,9 +185,26 @@ For issuers, the review supports the quarterly report on **Form 10-Q**. The inte
 | **Communications** | Management and those charged with governance | Management and the audit committee |
 | **Engagement quality review** | When the firm's policies require one | Always required |
 
+<MultipleChoice>
+
+Grizzly Industries, an issuer, files its quarterly report on Form 10-Q. Its auditor has reviewed the interim financial statements under PCAOB AS 4105 and issued a review report with no exceptions. When must Grizzly include the review report in its Form 10-Q?
+
+- In every 10-Q, because the interim statements must be reviewed
+  > The SEC requires the review before filing, but it does not require the report to be filed in every case. The two requirements are separate.
+- Never, because the interim statements in a 10-Q are labeled unaudited
+  > The unaudited label does not keep the report out of the filing. If Grizzly tells readers that its auditor reviewed the statements, the report must be filed.
+- Only when the review report contains an exception to the conclusion
+  > Whether the report must be filed depends on what the filing says about the review, not on whether the conclusion has an exception.
+- [o] When the 10-Q states that the auditor reviewed the statements
+  > If the company states in the filing that its independent accountant reviewed the interim statements, the accountant's review report must be included.
+
+The SEC requires an issuer's interim statements in each Form 10-Q to be reviewed by its independent accountant before filing, but the review report itself is filed only when the company states in the filing that the statements were reviewed. The interim statements are condensed and labeled unaudited either way. Because a review report filed with the SEC tells readers that an accountant has looked at the statements, the rule makes sure readers who are told of the review can see what the accountant actually concluded.
+
+</MultipleChoice>
+
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Concept | Key point |
 |---|---|

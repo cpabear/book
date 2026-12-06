@@ -1,3 +1,7 @@
+---
+uid: isc-evaluating-soc-2-controls
+---
+
 # Evaluating SOC 2® Controls
 
 A SOC 2® report is only as good as the service auditor's judgment about each control in it. For every control the service auditor asks two questions: would the control, working as described, meet the Trust Services criterion it addresses, and did it actually work that way all period? A wrong answer misleads every customer who reads the report. Calling a missing control a "deviation" understates the problem, and treating one late ticket as a failed control overstates it.
@@ -15,7 +19,7 @@ This chapter sets out the framework once: design versus operation, investigating
 
 ---
 
-## The Engagement: Polar Inc.
+## The Engagement: Polar Inc. {/* #the-engagement-polar-inc */}
 
 **Polar Inc.** sells Polar Ledger, a cloud accounting platform that 1,850 small and midsize businesses use to keep their books, import bank activity, run payroll, and produce financial reports, so it holds confidential business data and personal information about its customers' employees. Its SOC 2® Type 2 report from **Honeycomb & Hollow LLP** for calendar year 2025 covered all five categories. The platform runs in two data centers operated by **Kingfisher Industries**, which Polar Inc. presents under the carve-out method. ([The System Description](./the-system-description.md#case-polar-incs-draft-soc-2-description) follows Polar Inc.'s next examination, for 2026, which covers only security and availability.)
 
@@ -32,25 +36,76 @@ What each criterion covers is explained with its category: [processing integrity
 
 ---
 
-## Design and Operation
+## Design and Operation {/* #design-and-operation */}
 
 Every control gets the same two questions, in order. The first is about the control as designed and built; the second is about what actually happened during the period.
 
-### Suitability of Design
+### Suitability of Design {/* #suitability-of-design */}
 
 Design asks: if the control were performed perfectly, by the right person or system, every time, would that be enough? Precisely, a control is suitably designed if, operating as described, it would provide **reasonable assurance that the service commitments and system requirements are achieved based on the applicable Trust Services Criteria**, assuming that the complementary user entity and subservice organization controls (CUECs and CSOCs) in the description are performed. The service auditor identifies the risks to each commitment, links them to the controls meant to address them, and asks whether those controls would prevent the failure, or detect and correct it, in time. The evidence is inquiry, inspection of policies and settings, and a walkthrough confirming that the control is in place.
 
 A **design deficiency** exists when a control needed to meet a criterion is missing, or when an existing control would not provide that assurance even if it operated exactly as described. If Polar Inc.'s only control over removing access were a monthly review of user lists, no amount of care could remove a departed employee's access within 24 hours: a design deficiency for CC6.2.
 
-### Operating Effectiveness
+<MultipleChoice>
+
+Polar Inc. commits to its customers that critical security patches will be applied within 7 days after a vendor releases them. Its control: on the second Tuesday of each month, the infrastructure team installs every patch released since the prior cycle, and the infrastructure manager signs off. In Polar's SOC 2® Type 2 examination, the service auditor finds that every monthly cycle ran on schedule and was signed off. How should the service auditor classify this matter?
+
+- [o] A design deficiency in the patching control
+  > A monthly cycle can leave a critical patch uninstalled for up to a month, so even performed perfectly it could not meet a 7-day commitment. The control is too infrequent for the requirement.
+- An operating deviation in the patching control
+  > Every cycle ran on schedule with sign-off, so the control operated as designed. The problem is what it was designed to do.
+- Neither, since every cycle ran on schedule with sign-off
+  > Performing a control faithfully does not make it suitable. The question is whether the control, working as described, would meet the commitment, and a monthly cycle would not.
+- A failure of a complementary user entity control
+  > Patching Polar's own servers is Polar's responsibility, not something its customers do, so no CUEC is involved.
+
+Ask first whether the control, operating exactly as described, would provide reasonable assurance of meeting the commitment. A patch released the day after a monthly cycle would wait about four weeks to be installed, far beyond 7 days, so the control is not suitably designed. That is a design deficiency even though testing found no deviations. Unless another control closes the gap in time, it affects both the opinion on design and, in this Type 2 report, the opinion on operating effectiveness for the related criterion.
+
+</MultipleChoice>
+
+### Operating Effectiveness {/* #operating-effectiveness */}
 
 Operation asks whether the control actually worked as described, for every instance, throughout the period. The service auditor tests how the control was applied, how consistently, and by whom or by what means, always combining inquiry with inspection, observation, or reperformance. An **operating deviation** (the standards simply say "deviation") is an instance in which a suitably designed control did not operate as designed: it was skipped, performed late or by someone without the required authority, or, for an automated control, turned off or changed. A control with no evidence that it was performed counts as a deviation. If Polar Inc.'s identity system, which disables accounts automatically within 24 hours of a termination, missed 3 accounts during the year, the design is fine and the 3 misses are deviations.
 
-### Type 1 and Type 2 Engagements
+<MultipleChoice>
+
+Polar Inc.'s control requires the security manager to review a weekly report of firewall rule changes and sign it to show the review was done. Testing 5 of the period's 52 weeks, the service auditor finds that the report for one week has no signature and no other record of review. The security manager says she reviewed it but forgot to sign, and the service auditor confirms that no unauthorized rule changes were made that week. How should the service auditor classify that week?
+
+- As neither, since the security manager confirmed the review
+  > Inquiry alone is not evidence that a control operated. Without a signature or other record, the service auditor cannot confirm the review happened.
+- [o] As an operating deviation, for lack of evidence of review
+  > A control with no evidence that it was performed counts as a deviation. The design, a signed weekly review, is suitable; this instance cannot be shown to have operated.
+- As a design deficiency, since a signature is easy to forget
+  > A review documented by a signature would meet the criterion if done every week. One missing signature is a failure to operate, not a flaw in the design.
+- As neither, since no unauthorized changes were made that week
+  > Whether harm occurred is not the test. The question is whether the control operated, and nothing shows that it did.
+
+An operating deviation is an instance in which a suitably designed control did not operate as designed, and a control with no evidence that it was performed counts as one. The security manager's statement that she did the review is inquiry, which the service auditor must corroborate with inspection, observation, or reperformance, and here there is nothing to inspect. The service auditor then investigates the cause and evaluates the deviation with the rest of the sample.
+
+</MultipleChoice>
+
+### Type 1 and Type 2 Engagements {/* #type-1-and-type-2-engagements */}
 
 A **Type 1** report covers design and implementation **as of a date**. It has no tests of operation and so no operating deviations, but a design deficiency goes straight to the design opinion. A **Type 2** report covers a **period** and adds operating effectiveness. There, a design deficiency affects both parts of the opinion for its criterion, because a control that could not meet the criterion even when performed perfectly cannot have operated effectively to meet it.
 
-### Telling Them Apart
+<MultipleChoice>
+
+Panda Industries engages Honeycomb & Hollow LLP for its first SOC 2® examination, a Type 1 report as of June 30, Year 2. One control in Panda's description: the identity system disables a departing employee's accounts within 24 hours after HR records the termination. Which procedure for this control fits the engagement?
+
+- Testing a sample of 25 terminations from January through June
+  > Testing a sample across a period gathers evidence of operating effectiveness, which a Type 1 report does not cover.
+- Inquiring of the identity manager how the control works
+  > Inquiry is a start, but on its own it cannot show that the control is designed as described and actually in place.
+- Testing every termination recorded during the year to date
+  > Testing every termination since January is a test of operation over a period, even broader than a sample. A Type 1 engagement does not call for it.
+- [o] Inspecting the setup and tracing one recent termination
+  > A Type 1 report covers design and implementation as of a date. Inspecting the system's configuration and walking one termination through it shows how the control is designed and that it is in place.
+
+A Type 1 report covers whether the description is fairly presented and whether the controls were suitably designed and implemented as of a date. The evidence for design and implementation is inquiry combined with inspection of policies and settings and a walkthrough. A Type 2 report adds operating effectiveness over a period, which is where samples of instances drawn from across the period come in.
+
+</MultipleChoice>
+
+### Telling Them Apart {/* #telling-them-apart */}
 
 :::tip[Exam Tip]
 
@@ -65,35 +120,154 @@ Ask: "If this control worked perfectly every time, would it meet the criterion?"
 | The control is too slow or too infrequent for the commitment | Design deficiency |
 | The control's rule is too weak, such as a password policy allowing 4-character passwords | Design deficiency |
 | The control was skipped, late, or undocumented for some items, or was switched off for a time | Operating deviation |
-| The item was handled as the control provides, such as data kept under an approved legal hold | Neither |
+| The item was handled as the control provides, such as data kept under an approved legal hold, or an emergency change approved through the control's emergency procedure | Neither |
 
 The cause of a finding can move it from one row to another. When several deviations share a cause built into the process, such as contractor terminations that never reach the HR system and so never trigger access removal, the real problem is design: the control would miss every contractor even if it worked perfectly. That is why every deviation is investigated before it is classified.
 
+<MultipleChoice>
+
+Polar Inc.'s description states that the change manager approves each production change before deployment, except that an emergency change may be approved by the on-call engineering lead and must then be ratified by the change manager within 2 business days. Of 25 changes the service auditor sampled, 23 had the change manager's prior approval. The other 2 were emergency changes approved by the on-call lead and ratified by the change manager the next business day. How should the service auditor classify the 2 emergency changes?
+
+- As a design deficiency, since emergency changes skip prior approval
+  > The change management criterion (CC8.1) expects a process for changes needed in emergencies, and approval by the on-call lead with prompt ratification is such a process. The control is designed to handle emergencies this way.
+- As operating deviations, since the change manager approved them late
+  > For an emergency change, the change manager's role is to ratify it within 2 business days, which happened. Judging these changes by the normal path ignores the control as described.
+- [o] As neither, since both were handled as the control provides
+  > Both changes followed the control's emergency path exactly: approval by the on-call lead and ratification within the 2 business days allowed.
+- As operating deviations only if either change caused an incident
+  > Whether a deviation exists depends on whether the control operated as designed, not on whether harm followed. These two changes followed the control.
+
+Compare each item with the control as described, including any exceptions the control itself provides for. Polar's control has two paths, and both emergency changes followed the second: approval by the on-call lead and ratification by the change manager within 2 business days. They are not exceptions to report. The service auditor should still corroborate the emergency status and inspect the ratifications rather than rely on management's explanation, and it should watch for heavy use of the emergency path, which could signal a design or operating problem.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co.'s control: when HR records a termination in the HR system, the identity system disables the person's accounts within 24 hours (CC6.2). The service auditor selects 25 of the 230 people whose work for Bear ended during the period, drawn from both HR records and the procurement department's list of contractors. Three accounts were disabled 20 to 40 days late, all belonging to contractors. Contractors are engaged through procurement and are never entered in the HR system, so their departures never reach the identity system. How should the service auditor classify the matter?
+
+- As three operating deviations with an isolated cause
+  > The cause is not a one-time slip. Every contractor's departure misses the trigger, so extending the sample would only find more of the same.
+- As three operating deviations with a systematic cause
+  > The cause is systematic, but it is built into the process: the control would miss every contractor even if it worked perfectly. That makes it a design problem, not a failure to operate.
+- As neither, since contractors are not Bear's employees
+  > CC6.2 requires access to be removed when it is no longer authorized, whoever holds it. Contractors with system access are part of the population the control must cover.
+- [o] As a design deficiency in the access removal control
+  > The control is set off only by the HR system, which never contains contractors. It covers only part of the population, so even working perfectly it could not remove contractors' access on time.
+
+The cause of a finding can move it from one classification to another. Three late removals look like deviations, but investigation shows a cause built into the process: contractors never enter the HR system, so the control would miss them every time. A control that covers only part of the population is a design deficiency. The service auditor would identify all contractor departures in the period to measure the effect and evaluate whether CC6.2 was met, considering any other controls that address the risk in time.
+
+</MultipleChoice>
+
 ---
 
-## Investigating Deviations
+## Investigating Deviations {/* #investigating-deviations */}
 
 AT-C section 320 sets out the steps, and the SOC 2® guide applies the same approach. The service auditor investigates the **nature and cause** of every deviation and then decides whether the deviations are within the expected rate and acceptable (the control **operated effectively**), whether **more testing** of the control or of other controls is needed, or whether the control **did not operate effectively**. A deviation caused by fraud by service organization personnel also sends the service auditor back to reassess the risks that the description is misstated and that controls were not suitably designed or did not operate effectively. Four questions guide the investigation.
 
-### Nature and Cause
+### Nature and Cause {/* #nature-and-cause */}
 
 What exactly went wrong, and why? A review done two days late differs from one never done. The cause might be human error, an absence with no backup assigned, a system change, or deliberate circumvention. Management's explanation is itself evidence to corroborate: if a manager says a file was kept on purpose, the service auditor inspects the document that authorized it.
 
-### Isolated or Systematic
+<MultipleChoice>
+
+Testing Bear Co.'s control that requires a manager's approval before any account is created in its payroll system (CC6.2), the service auditor finds an administrator account that a system administrator created for himself. The approval ticket attached to the account was created after the account and backdated so that the account would appear approved. Besides evaluating the deviation itself, what should the service auditor do?
+
+- [o] Reassess the risks of a misstated description and failed controls
+  > A deviation caused by an intentional act of service organization personnel calls for reassessing the risks that the description is misstated and that controls were not suitably designed or did not operate effectively.
+- Accept management's conclusion that the backdating was a one-time lapse
+  > Management's explanation is evidence to corroborate, not a conclusion to accept. Deliberate concealment makes unverified explanations even less reliable.
+- Extend the sample by 15 accounts and evaluate all 40 together
+  > Extending the sample suits a deviation with an isolated, innocent cause. An intentional act raises wider questions about the description and other controls.
+- Withdraw from the engagement, since fraud has been discovered
+  > Fraud by personnel does not by itself require withdrawal. The service auditor first reassesses the risks and considers the effect on the engagement.
+
+The service auditor investigates the nature and cause of every deviation. When the cause is an intentional act by service organization personnel, such as backdating an approval to hide unauthorized access, the service auditor reassesses the risks that the description is not fairly presented and that controls were not suitably designed or did not operate effectively. Someone willing to falsify one record may have circumvented other controls too, so the evidence planned for the rest of the engagement may need to change.
+
+</MultipleChoice>
+
+### Isolated or Systematic {/* #isolated-or-systematic */}
 
 An **isolated** deviation has a one-time cause, such as a ticket closed by mistake; extending the sample and finding nothing more helps confirm it. A **systematic** deviation has a cause that affects every item it touches, such as a broken interface. More sampling adds little, so the service auditor identifies every affected item instead. Deviations that cluster in one month, location, or employee point to a systematic cause.
 
-### Other Controls That Address the Criterion
+<MultipleChoice>
+
+Bear Co.'s control requires a manager's approval before a user account is created in its payroll system (CC6.2). The service auditor tests 25 of the 240 accounts created during the period and finds 3 created without approval. All 3 were created by the same administrator during the two weeks he covered the help desk, when, he explains, he did not know approval was required. What should the service auditor do next?
+
+- Select 15 more accounts at random and evaluate all 40 together
+  > Extending a random sample suits a deviation with a one-time cause. This cause touched every account the administrator created in those two weeks, so more random items add little.
+- [o] Examine every account created during those two weeks of coverage
+  > A cause that affects every item it touches is systematic within its window. Examining all accounts created in the two weeks shows the full extent of the failure.
+- Obtain management's written statement that no other accounts lack approval
+  > A representation is no substitute for evidence the service auditor can obtain directly by examining the affected accounts.
+- Conclude the control was effective, since he no longer covers the help desk
+  > Fixing the cause going forward does not change what happened during the period, and 3 deviations in 25 are far more than a sample of that size can support.
+
+Every deviation is investigated for its nature and cause before the service auditor reaches a conclusion. An isolated deviation has a one-time cause, and extending the sample can help confirm it. A systematic deviation has a cause that affects every item it touches, here every account the covering administrator created without knowing the rule. The efficient and persuasive response is to identify the whole affected population, all accounts created during the two weeks, and examine each one. The service auditor then reports the deviations with the number of items tested and evaluates whether CC6.2 was met, considering any other controls that address the risk in time.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc.'s help desk must confirm a caller's identity with a one-time code sent to the employee's registered phone before resetting a password, and record the confirmation in the ticket (CC6.1). Resets happen many times a day. In a sample of 25 tickets, the service auditor finds one with no confirmation recorded. Inquiry, corroborated by the building's evacuation log, shows that a fire drill interrupted the technician partway through the call, and his other tickets in the sample are complete. Before testing, the service auditor set a tolerable deviation rate of 10%. What should the service auditor do next?
+
+- Conclude the control operated effectively, since 1 in 25 is only 4%
+  > The sample rate is not the test. One deviation in 25 leaves open a population rate as high as about 14.7% at 90% confidence, above the 10% tolerable rate.
+- Conclude the control did not operate effectively
+  > The conclusion is premature. A single deviation with an isolated cause can be evaluated further by extending the sample.
+- [o] Test 15 more tickets and evaluate all 40 together
+  > For one deviation with an isolated cause, the service auditor may extend the sample to 40. If no more deviations turn up, 1 in 40 supports the control.
+- Examine every ticket the technician handled during the period
+  > Examining a whole group of items suits a systematic cause tied to that technician. The cause here was a one-time interruption, not the technician's practice.
+
+Samples are planned on the expectation of no deviations, so one deviation in 25 is more than the sample can support on its own: the population rate could be as high as about 14.7% at 90% confidence. Because the cause is isolated, the service auditor can test 15 more items. If none deviates, 1 in 40 limits the population rate to about 9.4%, within the 10% tolerable rate, and the control is supported. Either way, the deviation is reported in the results with the number of items tested.
+
+</MultipleChoice>
+
+### Other Controls That Address the Criterion {/* #other-controls-that-address-the-criterion */}
 
 A **redundant** control independently addresses the same risk; a **compensating** control makes up for a weakness in another. Either counts only if it is in the description, was tested and operated effectively, and addresses the risk **in time to meet the commitment**. A quarterly access review does not make up for a failure to remove access within 24 hours.
 
-### Is the Criterion Still Met?
+<MultipleChoice>
+
+Bear Co. commits to disabling a departing employee's access within 24 hours of termination (CC6.2). The service auditor finds that 4 of 25 sampled departures were disabled 3 to 6 days late, more than its methodology tolerates. Management points out that signing in to any Bear system also requires a hardware token, which HR collects from every departing employee on the last day, and HR's checkout records show every token was collected on time. The token collection does not appear in Bear's description of its system. Which of the following keeps the service auditor from relying on the token collection to conclude that CC6.2 was met?
+
+- [o] It is not included in Bear's description of its system
+  > A redundant or compensating control counts only if it is in the description, was tested and operated effectively, and addresses the risk in time. The token collection is missing from the description, so the opinion cannot rest on it.
+- It is performed by HR rather than by the identity team
+  > Who performs a control does not matter, as long as it is in the description, tested, and timely. Many access controls rely on HR's part of the process.
+- It is a physical control rather than a logical one
+  > CC6 covers both logical and physical access, and a physical control can address a logical access risk. Taking back the token removes a credential needed to sign in.
+- It occurs on the employee's last day, not within 24 hours
+  > Collecting the token on the last day is sooner than the 24-hour commitment requires, so the timing is not the problem.
+
+Another control can carry a criterion only if it is in the description, was tested and operated effectively, and addresses the same risk in time to meet the commitment. The token collection might meet the last two conditions, but the service auditor's opinion covers the controls stated in the description, so a control left out of it cannot support the conclusion. If the collection was in place throughout the period, management could add it to the description, and the service auditor would then test it. The 4 late removals are reported in the results either way.
+
+</MultipleChoice>
+
+### Is the Criterion Still Met? {/* #is-the-criterion-still-met */}
 
 The conclusion that drives the opinion is reached for the criterion as a whole, considering every control that addresses it. The service auditor weighs the deviation rate against the tolerable rate along with qualitative factors: whether privileged access or sensitive data was involved, how long the failure lasted, whether it was intentional, and whether a commitment actually failed. Whether harm occurred is not the test.
 
+<MultipleChoice>
+
+Bear Co.'s security team is supposed to review a report of failed sign-in attempts each day (CC7.2). The service auditor tested 40 days and found 3 with no evidence of review, more deviations than its methodology tolerates. Which additional finding would most likely support a conclusion that CC7.2 was still met?
+
+- No security breach occurred on any of the 3 days missed
+  > Whether harm occurred is not the test. The criterion asks whether controls provided reasonable assurance, and on those days nothing was watching.
+- A quarterly review of user access rights found no inappropriate accounts
+  > An access review addresses who has access, not attacks in progress, and once a quarter is far too late to catch failed sign-in attempts as they happen.
+- Management has since named a backup reviewer for absences
+  > A fix made after the deviations does not change what happened during the period. It belongs in management's response, not in the evaluation of the criterion.
+- [o] A described SIEM alert on failed sign-ins tested effective all year
+  > A redundant control counts when it is in the description, was tested and operated effectively, and addresses the same risk in time. An automated alert on repeated failed sign-ins does all of that.
+
+A control that did not operate effectively does not decide the opinion by itself. The conclusion is reached for the criterion as a whole, considering every control that addresses it. Another control can carry the criterion only if it is in the description, was tested and operated effectively, and addresses the same risk in time to meet the commitment. An automated SIEM alert on repeated failed sign-ins meets all three conditions. The 3 deviations in the daily review are still reported in the results, with the 40 days tested.
+
+</MultipleChoice>
+
 ---
 
-## Tolerable Deviations and Sample Sizes
+## Tolerable Deviations and Sample Sizes {/* #tolerable-deviations-and-sample-sizes */}
 
 The **tolerable rate of deviation** is the highest rate at which a control can fail and still be considered effective. The service auditor sets it, and the rate it expects (usually none), before testing; with how often the control operates, those choices set the sample size. A lower tolerable rate, a higher expected rate, or a more frequent control means a larger sample. Firms set sizes in their own methodologies. Honeycomb & Hollow's is typical:
 
@@ -105,17 +279,57 @@ The **tolerable rate of deviation** is the highest rate at which a control can f
 | Weekly | 5 |
 | Daily, or many times a day | 25 |
 
-Samples are planned on the expectation of no deviations. If a sample of 25 finds one deviation with an isolated cause, the service auditor may test 15 more items and evaluate all 40 together; the control is supported only if nothing else turns up. Samples of 1 or 2 cannot absorb a deviation, so one missed instance of an annual, quarterly, or monthly control means the control did not operate effectively. An automated control usually needs one instance tested, provided the general IT controls over changes to it operated effectively all period.
+Samples are planned on the expectation of no deviations. If a sample of 25 finds one deviation with an isolated cause, the service auditor may test 15 more items and evaluate all 40 together; the control is supported only if nothing else turns up. Samples of 1 or 2 cannot absorb a deviation, so one missed instance of an annual, quarterly, or monthly control means the control did not operate effectively. An automated control usually needs one instance tested, provided the general IT controls over changes to it operated effectively all period. Clean results from last year's examination do not shrink this year's sample: evidence from prior engagements does not reduce the testing of operating effectiveness, even when combined with evidence from the current period.
 
 In plain terms, these sizes are built around tolerating about 1 failure in 10. If a control really failed 10% of the time, a random sample of 25 would come back clean only about 7% of the time. At 90% confidence, a clean sample of 25 shows that the population deviation rate is no more than 8.8%, and 1 deviation in 40 shows no more than 9.4%. Two deviations in 40 leave open a rate as high as 12.8%, more than the samples are built to tolerate. [Sampling for Tests of Controls](../../aud/audit-sampling/sampling-for-tests-of-controls.md#tolerable-deviation-rate) in AUD explains tolerable rates and the [upper deviation rate](../../aud/audit-sampling/sampling-for-tests-of-controls.md#step-2-determine-the-upper-deviation-rate). The exam tests the logic, not any firm's table.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is planning its test of Polar Inc.'s daily review of security alerts in a SOC 2® Type 2 examination. Which of the following would allow the service auditor to select a smaller sample?
+
+- Expecting some deviations rather than none
+  > The more deviations the service auditor expects, the more items it must test to show that the rate stays below the tolerable rate. A higher expected rate calls for a larger sample.
+- [o] Accepting a higher tolerable rate of deviation
+  > A higher tolerable rate means the control can fail more often and still be considered effective, so fewer items are needed to support that conclusion.
+- Clean results for this control in last year's examination
+  > Evidence from prior engagements does not reduce the testing of operating effectiveness in the current period, even when combined with current evidence.
+- Learning the review runs several times a day, not once
+  > A control that operates more often has a larger population, which calls for at least as many items, not fewer.
+
+Three planning choices drive the sample size for a test of controls: the tolerable rate of deviation, the expected rate of deviation, and how often the control operates. A higher tolerable rate reduces the sample; a higher expected rate increases it, and a more frequent control calls for at least as many items. The service auditor sets the tolerable and expected rates before testing, usually expecting no deviations. Prior years' results do not enter the calculation, because each Type 2 examination must obtain its own evidence that controls operated throughout the current period.
+
+</MultipleChoice>
+
+### Testing Automated Controls {/* #testing-automated-controls */}
+
+An automated control, such as a setting that rejects short passwords or a job that disables accounts when HR records a termination, does the same thing every time until someone changes it. So instead of drawing a sample, the service auditor tests it once for each condition it is meant to handle (a password one character too short is rejected; a recorded termination leads to a disabled account), often called a test of one. That single test speaks for the whole period only if the general IT controls around the automated control operated effectively all period: changes to its settings or code were authorized, tested, and approved (CC8.1), and only authorized people could make them (the logical access criteria in CC6).
+
+When those general controls did not operate effectively, a test of one shows only that the control worked on the day it was tested. The service auditor then needs direct evidence about the rest of the period, such as the system's record of changes to the setting, or tests of the control at points spread across the period. Deviations in the general controls are reported under those controls and their criteria, not as deviations in the automated control.
+
+<MultipleChoice>
+
+Polar Inc.'s identity platform is configured to reject any password shorter than 14 characters (CC6.1). The service auditor inspects the setting and observes the platform reject a 13-character password. Separately, its tests of change management (CC8.1) find that administrators can change identity platform settings without approval, and 3 of 25 sampled changes to the platform had none. What should the service auditor do about the password control?
+
+- Conclude that it operated effectively, based on the single test
+  > One test shows only that the setting worked on the day tested. Because changes to the platform were not reliably controlled, it cannot speak for the rest of the period.
+- Report three deviations in the password control
+  > The three unapproved changes are deviations in the change management control and are reported there. Nothing yet shows that the password setting itself failed.
+- [o] Check whether the setting changed during the period
+  > With the change controls not operating effectively, the single test no longer covers the period. Direct evidence is needed, such as the platform's log of changes to the setting or tests at points across the period.
+- Classify the password control as a design deficiency
+  > A setting that rejects short passwords is suitably designed for the criterion. The open question is whether it stayed in place all period, which is a matter of operation.
+
+An automated control can usually be tested once, because it does the same thing every time until someone changes it. That reasoning holds only if the general IT controls over changes to it operated effectively all period. When they did not, the service auditor obtains direct evidence that the control stayed as designed throughout the period, or tests it at several points. The change management deviations are reported under the change management control and evaluated against CC8.1.
+
+</MultipleChoice>
+
 ---
 
-## From Test Result to Report
+## From Test Result to Report {/* #from-test-result-to-report */}
 
 A Type 2 SOC 2® report usually presents the service auditor's tests of controls and results in its fourth section, next to the criteria and controls. [Reporting on SOC Engagements](./reporting-on-soc-engagements.md#preparing-test-results-for-a-soc-2-report) shows the layout.
 
-### Writing the Test Result
+### Writing the Test Result {/* #writing-the-test-result */}
 
 Each entry gives the criterion, the control as stated in the description, the test performed, and the results. The test description says what the service auditor did (inquiry, inspection, observation, or reperformance) and whether it covered all items or a selection, with the number tested. With no deviations, the result reads "No exceptions noted." With deviations, the result must state (AT-C 320 sets this out, and the SOC 2® guide applies it):
 
@@ -125,11 +339,45 @@ Each entry gives the criterion, the control as stated in the description, the te
 
 It also helps users to give the **cause**, where the service auditor has identified it. Write facts, in the service auditor's voice. "Minor exception noted" minimizes the deviation and gives no count, "isolated and not significant" puts a conclusion where only facts belong, and "management has since corrected the issue" is management's claim, which does not change what happened during the period. Case 2 shows a result written properly.
 
-### Management's Response
+<MultipleChoice>
+
+Polar Inc.'s control requires a second engineer to approve each production change before deployment (CC8.1). The service auditor inspected approvals for 25 of the 1,140 changes made during the period and found 2 deployed without a second engineer's approval. It concluded that CC8.1 was still met because another tested control addressed the risk. Which results entry should appear in the report?
+
+- [o] "Exception noted. For 2 of the 25 changes sampled, no approval was recorded before deployment."
+  > This gives the number of items tested and the number and nature of the deviations, in factual terms. It is reported even though CC8.1 was met.
+- "No exceptions noted. The 2 unapproved changes did not affect the achievement of CC8.1."
+  > Every deviation is reported, even when the criterion is still met. The opinion, not the results, reflects the conclusion that CC8.1 was met.
+- "Minor exception noted. The 2 unapproved changes were isolated and not significant."
+  > "Minor" plays down the deviations, "isolated and not significant" states conclusions rather than facts, and the entry omits the number of items tested.
+- "Exception noted. Management has since configured the pipeline to require approval for every change."
+  > A fix is management's statement about events after the deviations. It belongs in management's response in the other information section, not in the service auditor's results.
+
+When a test finds deviations, the results state the extent of testing, including the number of items tested, and the number and nature of the deviations, even if the service auditor concludes that the criterion was met. The entry is factual and in the service auditor's voice; adding the cause, where the service auditor has identified it, helps users. Conclusions about significance belong in the opinion, and management's fixes belong in its own response.
+
+</MultipleChoice>
+
+### Management's Response {/* #managements-response */}
 
 Management's explanations and fixes are its own statements, so they do not go in the results. If included in the report, they go in a separate section of other information provided by the service organization, usually the fifth. The service auditor reads it for material inconsistencies with the description and results, and asks management to correct any, but does not cover it in the opinion.
 
-### When the Opinion Is Modified
+<MultipleChoice>
+
+Polar Inc.'s SOC 2® Type 2 report will include a section of other information containing management's responses to exceptions. The service auditor's results report that the quarterly restore test was not performed in 2 of the 4 quarters. Management's draft response reads: "Restore tests were performed every quarter, as our policy requires." What should the service auditor do?
+
+- Revise its results so that they agree with management's response
+  > The results report what the service auditor found. Management's statement, which the evidence contradicts, is no reason to change them.
+- [o] Ask management to correct the inconsistency
+  > The service auditor reads the other information for material inconsistencies with the description and results. A response that contradicts a reported exception is one, and management should correct it.
+- Extend its opinion to cover management's response
+  > The opinion does not cover other information. Extending it would put the service auditor's assurance on management's own statements.
+- Nothing, since the opinion does not cover other information
+  > The opinion does not cover the section, but the service auditor still reads it and acts on material inconsistencies so that the report does not mislead users.
+
+Management's responses are its own statements, so they go in a separate section of other information, not in the service auditor's results, and the opinion does not cover them. The service auditor still reads that section for material inconsistencies with the description and the results. A response saying every test was performed, when the results report two quarters without one, is a material inconsistency, and the service auditor asks management to correct it.
+
+</MultipleChoice>
+
+### When the Opinion Is Modified {/* #when-the-opinion-is-modified */}
 
 Many unmodified Type 2 reports list exceptions. The opinion is modified only when, considering all the controls that address it, a **criterion is not met**:
 
@@ -139,9 +387,43 @@ Many unmodified Type 2 reports list exceptions. The opinion is modified only whe
 
 A paragraph before the opinion explains the modification, and the opinion reads "except for" that matter. Separately, if a deficiency or deviation caused a **system incident**, a significant failure to achieve a commitment or requirement, description criterion DC4 requires the description to disclose it; if it does not, the opinion on the description is modified too. [Reporting on SOC Engagements](./reporting-on-soc-engagements.md#types-of-opinions-and-report-modifications) covers opinion types and wording.
 
+<MultipleChoice>
+
+Bear Co. commits to encrypting all client data in transit. In Bear Co.'s SOC 2® Type 2 examination, the service auditor finds that its file transfer service, configured exactly as the description states, accepts unencrypted connections from clients that request them. No other control addresses the risk, so criterion CC6.7 is not met. The problem is confined to that criterion. Which opinions should the service auditor modify?
+
+- The opinion on suitability of design only
+  > That would be the effect in a Type 1 report, which has no opinion on operating effectiveness. In a Type 2 report, a control that could not meet the criterion even when performed perfectly cannot have operated effectively to meet it.
+- The opinion on operating effectiveness only
+  > Operating deviations in a suitably designed control affect only the opinion on operating effectiveness. Here the service works exactly as configured; the design is the problem.
+- [o] The opinions on suitability of design and operating effectiveness
+  > A design deficiency that leaves a criterion unmet modifies the opinion on design and, in a Type 2 report, the opinion on operating effectiveness too, each qualified for CC6.7.
+- The opinions on the description, design, and operating effectiveness
+  > The description states the configuration accurately, so it is presented in accordance with the description criteria. Only the controls fall short.
+
+A design deficiency means the control would not meet the criterion even if it operated exactly as described. In a Type 2 report it therefore modifies both the opinion on suitability of design and the opinion on operating effectiveness for the affected criterion. Because the problem is confined to CC6.7, both are qualified rather than adverse, with a paragraph before the opinion explaining the matter. The opinion on the description is unaffected, because the description presents the system as it actually is.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co.'s VPN is configured, as its description states, to require multi-factor authentication, and an alert reporting any change to that setting is reviewed daily (CC6.1). In Bear Co.'s SOC 2® Type 2 examination, the service auditor finds that an upgrade switched multi-factor authentication off for five weeks and that the alerts went unreviewed during that time. Sign-in logs show no unauthorized access during the five weeks. No other control addresses the risk, so CC6.1 is not met, and the problem is confined to that criterion. Which opinion should the service auditor modify?
+
+- [o] The opinion on operating effectiveness only
+  > The VPN setting and the daily alert review would meet CC6.1 if they operated as designed. They did not for five weeks, so only the opinion on operating effectiveness is qualified.
+- The opinion on suitability of design only
+  > The design is suitable: required multi-factor authentication plus a daily review of changes to the setting. The failure was in operation.
+- The opinions on suitability of design and operating effectiveness
+  > Both opinions are modified when the design is deficient. Here the controls were suitably designed and failed to operate, which affects only operating effectiveness.
+- No opinion, since no unauthorized access occurred
+  > Whether harm occurred is not the test. For five weeks, no control provided reasonable assurance, so CC6.1 was not met.
+
+Operating deviations that leave a criterion unmet modify only the opinion on operating effectiveness; a design deficiency modifies the opinion on design and, in a Type 2 report, the opinion on operating effectiveness too. Because the problem is confined to CC6.1, the opinion is qualified rather than adverse, with a paragraph before the opinion explaining the matter. The results also report the deviations in both controls.
+
+</MultipleChoice>
+
 ---
 
-## Case 1: Processing Integrity
+## Case 1: Processing Integrity {/* #case-1-processing-integrity */}
 
 The bank feed import control addresses PI1.2, which covers the completeness and accuracy of system inputs.
 
@@ -159,9 +441,26 @@ The bank feed import control addresses PI1.2, which covers the completeness and 
 
 **Report effect.** The import control's result reads "No exceptions noted," since the control did what it was designed to do. The two missing-file incidents are system incidents that DC4 requires the description to disclose, and the new alert is a change the description must also cover. The opinion is qualified, with a paragraph explaining that Polar Inc. had no control to detect bank files that were not received, so controls were not suitably designed to provide reasonable assurance that its commitments were achieved based on PI1.2. In this Type 2 report the "except for" reaches operating effectiveness too. The problem is confined to one criterion, so the opinion is not adverse.
 
+<MultipleChoice>
+
+Bear Co.'s SOC 2® Type 2 examination covers security and processing integrity. Bear's payroll import checks each file's record count and dollar total but has nothing to detect a file received twice. During the period, a duplicate file caused 300 employees of Bear's clients to be paid twice. No other control addresses duplicate files, so PI1.2 is not met, and the problem is confined to that criterion. Bear's description does not mention the duplicate payments. How should the service auditor's opinions on the description and on operating effectiveness be affected, respectively?
+
+- Unmodified; unmodified
+  > Testing found no deviations, but clean results cannot reveal a control that does not exist. And the description leaves out a system incident it must disclose.
+- Unmodified; qualified
+  > Operating effectiveness is qualified because of the design deficiency, but the description is also misstated: DC4 requires it to disclose the duplicate payments.
+- Qualified; unmodified
+  > The description is qualified for the missing incident, but in a Type 2 report a design deficiency also reaches operating effectiveness, because a control that could not meet the criterion cannot have operated effectively to meet it.
+- [o] Qualified; qualified
+  > The description omits a system incident that DC4 requires it to disclose, and the missing duplicate check is a design deficiency, which in a Type 2 report qualifies operating effectiveness as well as design.
+
+The missing duplicate check is a design deficiency: no control, however well performed, would have caught the second file. In a Type 2 report it modifies the opinions on design and on operating effectiveness for PI1.2. The duplicate payments are a system incident, a significant failure to achieve a commitment caused by a control that was not suitably designed, so description criterion DC4 requires the description to disclose its nature, timing, extent, and disposition. Because the description omits it, the opinion on the description is qualified too.
+
+</MultipleChoice>
+
 ---
 
-## Case 2: Availability
+## Case 2: Availability {/* #case-2-availability */}
 
 Two of Polar Inc.'s controls address A1.3, which requires the entity to test its recovery plan procedures: a quarterly restore test and an annual disaster recovery exercise.
 
@@ -188,9 +487,26 @@ Two of Polar Inc.'s controls address A1.3, which requires the entity to test its
 
 The result gives the number tested (all 4 quarters), the number and nature of the deviation, when it happened, and its cause as learned through inquiry. It does not call the exception minor, say that the annual exercise made up for it, or say the process has been fixed; the conclusion that A1.3 was met appears only in the opinion. Management's response goes in the other information section: "The April to June 2025 restore test was replaced by the May 17, 2025, disaster recovery exercise, which restored all production databases. Quarterly tests are now scheduled as recurring tickets." Honeycomb & Hollow finds it consistent with the results.
 
+<MultipleChoice>
+
+Bear Co.'s backup administrator reviews a report of failed backup jobs each month and reruns any job that failed (A1.2). Following its methodology, the service auditor selects 2 of the 12 months and finds no evidence that the report was reviewed in one of them. Inquiry indicates that the review was overlooked during a busy month-end close. Backup logs show that every job that month succeeded. What should the service auditor conclude about the monthly review?
+
+- It operated effectively, since every backup that month succeeded
+  > Whether harm occurred is not the test. The review did not happen, and if a job had failed that month, no one would have rerun it.
+- It operated effectively if 2 more months show no deviations
+  > Extending the sample suits a sample of 25 with one isolated deviation. A sample of 2 cannot absorb a deviation, so testing more months cannot rescue the control.
+- [o] It did not operate effectively during the period
+  > For a monthly control, one missed instance in the sample means the control did not operate effectively throughout the period.
+- It was not suitably designed, since one month was missed
+  > A monthly review of failed backups is a sound design. Missing one month is a failure to operate, not a flaw in the design.
+
+Samples for controls that operate monthly, quarterly, or annually are small, so they cannot absorb a deviation: one missed review means the control did not operate effectively. The deviation is reported in the results with the number of months tested. Whether A1.2 was still met depends, as in Case 2, on whether another described control that was tested and operated effectively addressed the same risk in time.
+
+</MultipleChoice>
+
 ---
 
-## Case 3: Security
+## Case 3: Security {/* #case-3-security */}
 
 The requirement that departing users lose access within 24 hours is tested against CC6.2, which requires credentials to be removed when access is no longer authorized.
 
@@ -216,9 +532,26 @@ The opinion on operating effectiveness is qualified for CC6.2; the design opinio
 
 > **Basis for Qualified Opinion.** Polar Inc. states in its description that user access is disabled within 24 hours of termination. However, as noted in section IV, access for the 18 users whose employment ended from February 10 through February 26, 2025, including 3 users with privileged access, was not disabled until 2 to 18 days after termination. As a result, controls were not operating effectively throughout the period to provide reasonable assurance that Polar Inc.'s service commitments and system requirements were achieved based on the applicable trust services criterion CC6.2.
 
+<MultipleChoice>
+
+In Bear Co.'s SOC 2® Type 2 examination, the service auditor finds that Bear's security information and event management (SIEM) system sent no alerts for 16 days (CC7.2). Inquiry shows that an engineer edited the SIEM's alert rules in production without the testing and approval that Bear's change procedures require, and the edit accidentally disabled every alert. Besides CC7.2, which criterion's controls does this cause most directly call into question?
+
+- CC6.2, user access
+  > CC6.2 covers registering, authorizing, and removing users. The engineer was an authorized user; the failure was in how the change was made.
+- [o] CC8.1, change management
+  > The edit reached production without the required testing and approval, so the cause points to the change management controls under CC8.1.
+- CC9.1, business disruption
+  > CC9.1 covers mitigating the risk of business disruption, such as through insurance and continuity planning. The cause here was an uncontrolled change, not a gap in that planning.
+- CC9.2, vendor management
+  > CC9.2 covers vendors and business partners. Bear's own engineer made the change, so no vendor was involved.
+
+Investigating a deviation's cause can reveal problems under other criteria. In Case 3, a failed HR system upgrade raised questions for change management (CC8.1) and monitoring (CC7.2). Here a monitoring failure was caused by a change that skipped testing and approval, so the service auditor considers whether the change management controls operated effectively, and whether other unapproved changes reached production.
+
+</MultipleChoice>
+
 ---
 
-## Case 4: Confidentiality and Privacy
+## Case 4: Confidentiality and Privacy {/* #case-4-confidentiality-and-privacy */}
 
 Polar Inc.'s commitment to delete customer data after a contract ends is tested against two criteria at once: C1.2 (disposing of confidential information) and P4.3 (securely disposing of personal information).
 
@@ -242,9 +575,26 @@ To learn whether the third item was isolated, Honeycomb & Hollow tested 15 more 
 
 The legal holds are not exceptions, and the test description already says hold notices were inspected. If Polar Inc. deleted the data after the service auditor raised it, that belongs in management's response.
 
+<MultipleChoice>
+
+Bear Co.'s control deletes a client's data within 90 days after the client's contract ends, unless the general counsel has placed the data on legal hold (C1.2). In a sample of 25 ended contracts, the service auditor finds data still present for 2 clients. The data operations manager says both clients' data is on legal hold because of pending lawsuits. Before treating the 2 items as handled by the control, what should the service auditor do?
+
+- [o] Inspect the hold notices, who approved them, and when
+  > Management's explanation is evidence to corroborate. Hold notices approved by the general counsel and dated before the deletion due dates show that the control's exception was applied as designed.
+- Obtain the data operations manager's written representation
+  > A written representation is still management's word. It supports other evidence but cannot replace inspection of the holds themselves.
+- Report both items as exceptions, with the manager's explanation
+  > If the holds are valid, the control worked as designed and there is nothing to report. The service auditor must find out before deciding.
+- Test 15 more contracts and evaluate all 40 together
+  > Extending the sample does not tell the service auditor whether these two items are valid holds. Their status must be settled first.
+
+The control provides for legal holds, so an item kept under a valid hold is handled as the control provides: neither a design deficiency nor an operating deviation. But inquiry alone cannot clear an exception. The service auditor inspects the hold notices, confirms that the general counsel approved them before the deletion due dates, and checks that they are recorded in the legal hold register. Only then are the 2 items treated as the control working; without that evidence, they are deviations.
+
+</MultipleChoice>
+
 ---
 
-## Summary Decision Table
+## Summary Decision Table {/* #summary-decision-table */}
 
 | What the Evidence Shows | Classification | Criterion Met? | Report Effect |
 |---|---|---|---|
@@ -257,7 +607,7 @@ The legal holds are not exceptions, and the test description already says hold n
 
 ---
 
-## Common Traps
+## Common Traps {/* #common-traps */}
 
 - **"No exceptions noted" does not mean the criterion is met.** Testing the controls that exist cannot reveal one that does not, as Case 1 shows.
 - **Fixing a problem does not erase it.** A deviation during the period stays in the results even if fixed before the report date, and a design gap closed in October still leaves the months before it. Remediation belongs in management's response.
@@ -267,9 +617,26 @@ The legal holds are not exceptions, and the test description already says hold n
 - **Know whose control failed.** A skipped CUEC, or a failed control at a carved-out subservice organization, is not a deviation in the service organization's controls. The service auditor tests the service organization's own monitoring of the subservice organization instead.
 - **A described control that was never put in place is not a deviation.** The description does not present the system as implemented, and the criterion may be left without a suitably designed control.
 
+<MultipleChoice>
+
+Polar Inc. presents Kingfisher Industries, which operates its data centers, using the carve-out method. Polar's description includes a control under which its security team reviews Kingfisher's SOC 2® report each year and follows up on any exceptions. Kingfisher's latest report discloses that for three months, badge access to a server room was not removed for departed Kingfisher staff. How should Polar's service auditor treat Kingfisher's exception?
+
+- As a deviation in Polar's physical access controls
+  > The badge control is Kingfisher's, not Polar's. Under the carve-out method, it is a complementary subservice organization control that Polar's examination does not test.
+- As a design deficiency in Polar's physical access controls
+  > Nothing shows that any of Polar's own controls is missing or too weak. The exception arose in a control the description assumes Kingfisher performs.
+- [o] As a matter for testing Polar's monitoring of Kingfisher
+  > The service auditor tests Polar's own monitoring control: whether Polar's team noticed the exception, evaluated its effect on Polar's commitments, and followed up with Kingfisher.
+- As outside the examination, needing no further procedures
+  > Kingfisher's controls are outside the examination, but Polar's monitoring of Kingfisher is inside it, and the exception is evidence for testing that control.
+
+Know whose control failed. Under the carve-out method, the subservice organization's controls are excluded from the examination, and the opinion is conditioned on the complementary subservice organization controls (CSOCs) operating as assumed. A failure at Kingfisher is therefore not a deviation in Polar's controls. What the examination does cover is Polar's own monitoring of Kingfisher, so the service auditor tests whether Polar's annual review caught the exception and responded to it appropriately.
+
+</MultipleChoice>
+
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 1. In Polar Inc.'s Type 2 examination, classify each finding as a design deficiency, an operating deviation, or neither. (a) Polar Inc. requires backups to be encrypted (CC6.1), but encryption was turned off for 6 weeks during a backup tool upgrade. (b) The vulnerability scanning procedure (CC7.1) covers Polar Inc.'s servers but not the container images the platform runs on. (c) A customer never removed its departed bookkeeper's access to the platform; the description lists removing customers' own users as a CUEC.
 

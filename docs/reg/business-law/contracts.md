@@ -1,6 +1,10 @@
+---
+uid: reg-contracts
+---
+
 # Contracts
 
-## Introduction
+## Introduction {/* #introduction */}
 
 A **contract** is a promise, or set of promises, that the law will enforce. Contracts are the backbone of business law, and on the exam they come up in two forms: a scenario that asks whether a valid contract was ever formed, and a scenario that asks whether a party performed, was excused, or owes a remedy. This chapter follows the life of a contract in that order: formation, defenses, the Statute of Frauds and the parol evidence rule, third-party rights, performance and discharge, and remedies for breach.
 
@@ -8,7 +12,7 @@ Two bodies of law govern contracts. **Common law** (judge-made law) governs cont
 
 ---
 
-## Types of Contracts
+## Types of Contracts {/* #types-of-contracts */}
 
 | Type | Description |
 |---|---|
@@ -22,13 +26,30 @@ Courts also describe contracts by their legal effect. A **valid** contract is fu
 
 Finally, contracts are described by how far performance has gone. An **executory** contract still has performance owed by at least one party. An **executed** contract has been fully performed by both parties.
 
+<MultipleChoice>
+
+Grizzly Inc. makes each of the following agreements. Which of them is voidable?
+
+- An oral agreement to buy a parcel of land for \$90,000
+  > This contract is valid but unenforceable: a contract for land falls within the Statute of Frauds, so it cannot be enforced without a signed writing.
+- An agreement with a competitor to fix the prices both will charge
+  > An agreement to fix prices is illegal, so it is void. It has no legal effect, and neither party can enforce it or choose to ratify it.
+- [o] An agreement to sell a used delivery van to a 17-year-old
+  > A minor may disaffirm most contracts, so the contract is voidable at the minor's option. Grizzly, an adult party, is bound unless the minor cancels.
+- A written agreement for services that both parties have fully performed
+  > A contract both parties have fully performed is executed. Nothing about it lets either party cancel it.
+
+The labels describe a contract's legal effect. A void agreement, such as one to fix prices, has no legal effect at all. A voidable contract is valid, but one party may choose to cancel it, as a minor may. An unenforceable contract is valid but cannot be enforced in court, as with an oral contract for land. An executed contract has been fully performed. Only the sale to the 17-year-old is voidable.
+
+</MultipleChoice>
+
 ---
 
-## Formation
+## Formation {/* #formation */}
 
 A valid contract requires **mutual assent** (an offer and an acceptance), **consideration**, **capacity**, and **legality**.
 
-### Offer
+### Offer {/* #offer */}
 
 An offer must be made with **intent to be bound** (judged objectively), must be **definite** in its terms, and must be **communicated** to the offeree. Advertisements, price lists, and catalogs are generally invitations to negotiate, not offers.
 
@@ -41,7 +62,7 @@ An offer ends in any of these ways:
 - **Lapse** of the time stated in the offer, or of a reasonable time if none is stated
 - **Death or incapacity** of either party, or destruction of the subject matter, before acceptance
 
-### Acceptance
+### Acceptance {/* #acceptance */}
 
 Under the common law **mirror image rule**, an acceptance must match the offer exactly. A response that changes the terms is a **counteroffer**, which rejects the original offer. (The UCC relaxes this rule for sales of goods.)
 
@@ -49,7 +70,24 @@ Under the **mailbox rule**, an acceptance sent by an authorized means is effecti
 
 > **Example:** On May 1, Grizzly Inc. mails an acceptance of Panda Industries' offer. On May 2, before the letter arrives, Panda phones to revoke the offer. A contract was formed on May 1, because the acceptance took effect when it was mailed and the revocation came too late.
 
-### Consideration
+<MultipleChoice>
+
+On June 1, Polar Co. mailed Kodiak Inc. an offer to provide consulting services for \$50,000. On June 5, Polar mailed a letter revoking the offer. On June 6, Kodiak, which had not yet received the revocation, mailed an acceptance. The revocation reached Kodiak on June 7, and the acceptance reached Polar on June 9. Which of the following is correct?
+
+- No contract was formed, because Polar revoked the offer on June 5.
+  > Mailing a revocation does not end the offer. A revocation is effective only when the offeree receives it, which was June 7, after Kodiak had accepted.
+- [o] A contract was formed on June 6, when Kodiak mailed its acceptance.
+  > Under the mailbox rule, an acceptance sent by an authorized means is effective when dispatched. On June 6 the offer was still open, because the revocation had not yet arrived.
+- No contract was formed, because the revocation arrived before the acceptance.
+  > This compares the two arrival dates. The acceptance took effect when it was mailed on June 6, so the revocation's arrival on June 7 came too late.
+- A contract was formed on June 9, when Polar received the acceptance.
+  > A contract was formed, but earlier. Acceptances are the one communication effective on dispatch rather than on receipt.
+
+This is a contract for services, so the common law applies. An acceptance sent by an authorized means is effective when it is dispatched; offers, revocations, rejections, and counteroffers are effective only when received. Polar's offer came by mail, so mail was an authorized means of acceptance. When Kodiak mailed its acceptance on June 6, the revocation had not yet reached it, so a contract was formed on June 6.
+
+</MultipleChoice>
+
+### Consideration {/* #consideration */}
 
 **Consideration** is something of legal value bargained for in exchange: a legal detriment to the promisee or a legal benefit to the promisor. Courts do not ask whether the exchange was fair, only whether there was one. Two things are **not** consideration:
 
@@ -58,13 +96,47 @@ Under the **mailbox rule**, an acceptance sent by an authorized means is effecti
 
 A promise can be enforced without consideration under **promissory estoppel**, when the promisor should expect the promisee to rely on it, the promisee does rely on it to their detriment, and injustice can be avoided only by enforcing it.
 
-### Capacity and Legality
+<MultipleChoice>
 
-**Minors** may disaffirm (cancel) most contracts until shortly after they reach the age of majority; the contract is voidable at the minor's option. Minors remain liable for the reasonable value of **necessaries**, such as food and shelter. People who are **mentally incompetent** or **intoxicated** when they contract may also be able to avoid the contract. A contract whose purpose is **illegal** is void.
+Polar Co. hires Cub Construction to build a warehouse for \$500,000 under a signed contract. Halfway through the job, with no unforeseen difficulties, Cub tells Polar it will walk off the job unless Polar agrees to pay \$40,000 more. Needing the warehouse on time, Polar signs a written agreement to pay \$540,000. Cub finishes the warehouse, and Polar pays \$500,000. What amount of the \$40,000 increase, if any, can Cub recover from Polar?
+
+- [o] \$0, because Cub was already obligated to finish the warehouse
+  > Finishing the warehouse was a preexisting duty, so Cub gave nothing new for Polar's promise of \$40,000 more. The modification lacks consideration.
+- \$40,000, because Polar agreed to the increase in a signed writing
+  > A writing proves that a promise was made, but it does not supply consideration. Without new consideration, the promise is unenforceable however it was recorded.
+- \$40,000, because a good-faith modification needs no new consideration
+  > This is the UCC rule for contracts for the sale of goods. A construction contract is for services, so the common law preexisting duty rule applies.
+- \$40,000, because Cub relied on Polar's promise by finishing the job
+  > Promissory estoppel requires reliance to the promisee's detriment. Doing what Cub was already bound to do is not a detriment.
+
+A contract to build a warehouse is a contract for services, so the common law governs. Under the preexisting duty rule, a promise to do what one is already obligated to do is not consideration, so a modification that raises one party's price without any new duty for the other is unenforceable. Nothing unforeseen changed Cub's job, and Cub took on no new obligation, so Polar's promise to pay \$40,000 more is not binding, even though it was in writing. Cub recovers nothing beyond the \$500,000 it was paid.
+
+</MultipleChoice>
+
+### Capacity and Legality {/* #capacity-and-legality */}
+
+**Minors** may disaffirm (cancel) most contracts until shortly after they reach the age of majority; the contract is voidable at the minor's option. Minors remain liable for the reasonable value of **necessaries**, such as food and shelter, that they actually receive. That value may be less than the contract price, and a minor who disaffirms owes nothing for necessaries not yet furnished. People who are **mentally incompetent** or **intoxicated** when they contract may also be able to avoid the contract. A contract whose purpose is **illegal** is void.
+
+<MultipleChoice>
+
+Sam, age 17, lives on his own with no support from his parents. He signs a 12-month lease with Polar Co. for an apartment at \$1,200 a month; similar apartments rent for \$1,000 a month. After living there for 3 months without paying any rent, Sam disaffirms the lease and moves out. What amount, if any, can Polar recover from Sam?
+
+- \$0
+  > A minor may disaffirm the lease, but shelter for a minor living on his own is a necessary, and a minor remains liable for the reasonable value of necessaries he received.
+- [o] \$3,000
+  > Sam is liable for the reasonable value of the shelter he actually received: 3 months × \$1,000.
+- \$3,600
+  > This uses the \$1,200 contract rent. Once Sam disaffirms, he owes the reasonable value of the necessaries, not the contract price.
+- \$14,400
+  > This enforces the full 12-month lease. A minor who disaffirms is not liable for necessaries not yet furnished, such as the 9 months after he moved out.
+
+Sam, as a minor, may disaffirm the lease, so Polar cannot enforce it. But a minor living on his own needs shelter, and a minor is liable in quasi-contract for the reasonable value of necessaries actually furnished. Sam lived in the apartment for 3 months, and the reasonable rental value was \$1,000 a month, so Polar recovers \$3,000. The \$1,200 contract rent and the remaining 9 months of the lease are not recoverable.
+
+</MultipleChoice>
 
 ---
 
-## Defenses Based on Defective Assent
+## Defenses Based on Defective Assent {/* #defenses-based-on-defective-assent */}
 
 Even when an offer was accepted, a party may be able to avoid the contract if the agreement was not genuine.
 
@@ -78,9 +150,26 @@ Even when an offer was accepted, a party may be able to avoid the contract if th
 | **Duress** | Agreement obtained by an improper threat | Voidable (void if physical force is used) |
 | **Undue influence** | Unfair persuasion by someone in a position of trust or dominance | Voidable |
 
+<MultipleChoice>
+
+Bear Co. asks four roofing contractors for bids to replace its warehouse roof. Three bids come in at \$410,000, \$425,000, and \$440,000. Cub Roofing, which transposed two digits when adding up its costs, bids \$141,000. Bear immediately accepts Cub's bid in writing. Before starting work, Cub discovers its error and tells Bear it will not do the job at that price. Which of the following is correct?
+
+- Cub is bound, because a mistake by only one party never excuses it.
+  > A unilateral mistake usually does not excuse performance, but there is an exception when the other party knew or should have known of the mistake.
+- Cub is bound, but the price is raised to the lowest of the other bids.
+  > Courts do not rewrite a mistaken bid to match a competitor's price. The question is whether Cub may avoid the contract, and it may.
+- Cub may avoid it, because both parties were mistaken about the price.
+  > Only Cub was mistaken. Bear knew exactly what Cub had bid, so this is a unilateral mistake, not a mutual one.
+- [o] Cub may avoid it, because Bear should have known of the error.
+  > A bid about a third of the size of three others signals an obvious error. A party that knows or should know of the other side's mistake cannot hold it to the mistaken terms.
+
+A unilateral mistake, made by only one party, generally does not let that party avoid a contract. The exception applies when the other party knew or should have known of the mistake. Cub's \$141,000 bid was roughly a third of the other three, all between \$410,000 and \$440,000, so Bear should have realized it was an error, and its quick acceptance tried to take advantage of it. Cub may avoid the contract.
+
+</MultipleChoice>
+
 ---
 
-## The Statute of Frauds
+## The Statute of Frauds {/* #the-statute-of-frauds */}
 
 Most contracts may be oral. The **Statute of Frauds** lists the exceptions: contracts that are unenforceable unless evidenced by a **writing signed by the party against whom enforcement is sought**. A common mnemonic is **MY LEGS**:
 
@@ -97,9 +186,26 @@ The one-year rule applies only if performance within one year is **impossible** 
 
 > **Example:** Grizzly Partners hires an employee "for life." The contract need not be in writing, because the employee could die within a year, which would complete performance.
 
+<MultipleChoice>
+
+Panda Industries makes four oral agreements. Which of them is unenforceable under the Statute of Frauds?
+
+- An agreement to have its offices painted for \$40,000 within 6 months
+  > A contract for services that can be performed within a year needs no writing, whatever the price. The \$500 rule applies only to sales of goods.
+- An agreement to sell 9 used office chairs to an employee for \$450
+  > This is a sale of goods, but for less than \$500, so the UCC's writing requirement does not apply.
+- An agreement to employ a consultant until a project ends, expected in 2 years
+  > The project could possibly end within a year, even though it is expected to take two, so the one-year rule does not apply.
+- [o] An agreement to employ a plant manager for 18 months, starting next week
+  > By its own terms this agreement cannot be fully performed within one year of the day it was made, so it falls within the one-year rule and needs a signed writing.
+
+The one-year category of the Statute of Frauds covers only contracts that cannot possibly be performed within one year from the date they are made. An 18-month employment term starting next week ends more than a year after the agreement, so it must be evidenced by a writing signed by the party against whom enforcement is sought. A project of uncertain length could end sooner, services such as painting are not goods, and a \$450 sale of goods is below the UCC's \$500 threshold, so the other three agreements are enforceable without a writing.
+
+</MultipleChoice>
+
 ---
 
-## The Parol Evidence Rule
+## The Parol Evidence Rule {/* #the-parol-evidence-rule */}
 
 When the parties sign a writing intended as their **final and complete agreement** (an integrated contract), the **parol evidence rule** bars evidence of earlier or contemporaneous agreements, oral or written, that contradict or add to it. Evidence is still admissible to show:
 
@@ -112,9 +218,9 @@ The rule does not apply to agreements made **after** the writing, so a later mod
 
 ---
 
-## Third-Party Rights
+## Third-Party Rights {/* #third-party-rights */}
 
-### Third-Party Beneficiaries
+### Third-Party Beneficiaries {/* #third-party-beneficiaries */}
 
 | Type | Description | Can Enforce the Contract? |
 |---|---|---|
@@ -123,15 +229,15 @@ The rule does not apply to agreements made **after** the writing, so a later mod
 
 > **Example:** Panda Industries hires a builder to construct a warehouse, and the contract requires the builder to pay Cub Supply, a materials vendor, directly. Cub Supply is an **intended beneficiary** and can sue the builder if it is not paid.
 
-### Assignment and Delegation
+### Assignment and Delegation {/* #assignment-and-delegation */}
 
 An **assignment** transfers contract **rights** to a third party. Most rights can be assigned, unless the contract prohibits it, the assignment would materially change the other party's duties or risk, or the rights are personal in nature. A **delegation** transfers contract **duties**. Duties requiring personal skill cannot be delegated, and the delegating party stays liable if the delegate fails to perform, unless all parties agree to a **novation** that substitutes the new party and releases the original one.
 
 ---
 
-## Performance and Discharge
+## Performance and Discharge {/* #performance-and-discharge */}
 
-### Conditions and the Standard of Performance
+### Conditions and the Standard of Performance {/* #conditions-and-the-standard-of-performance */}
 
 Many duties depend on **conditions**. A **condition precedent** must occur before a duty arises (for example, a buyer's duty to close only if financing is approved). A **condition subsequent** ends an existing duty if it occurs. **Concurrent conditions** require both parties to perform at the same time, as when a buyer pays and a seller delivers at closing.
 
@@ -139,7 +245,24 @@ Under common law, a party who has **substantially performed** in good faith has 
 
 An **anticipatory repudiation**, a clear statement before performance is due that a party will not perform, lets the other party treat the contract as breached and sue immediately.
 
-### Ways a Contract Is Discharged
+<MultipleChoice>
+
+Bear Co. hires Cub Construction to build an office building for \$400,000 and makes \$300,000 of progress payments during construction. Cub finishes on time, but through an honest oversight it installs a slightly lower grade of carpet than the contract specifies. Replacing the carpet would cost \$12,000. Cub's own cost to build the building was \$350,000. Bear refuses to pay anything more. What amount can Cub recover from Bear?
+
+- \$0
+  > This treats the carpet as a material breach that excuses Bear from paying. A minor deviation made in good faith is substantial performance, so Cub can recover the price less Bear's damages.
+- [o] \$88,000
+  > Cub substantially performed, so it recovers the unpaid price less the cost of the defect: \$400,000 - \$300,000 - \$12,000.
+- \$100,000
+  > This is the unpaid contract price, but it ignores Bear's \$12,000 of damages for the wrong carpet, which reduce Cub's recovery.
+- \$388,000
+  > This deducts the \$12,000 from the full \$400,000 price but forgets that Bear has already paid \$300,000.
+
+Under common law, a party that has substantially performed in good faith has met its obligation and may recover the contract price, minus damages for minor defects. The wrong carpet is a small, good-faith deviation in a completed building, so Cub substantially performed. It recovers the \$100,000 still unpaid, less the \$12,000 cost of replacing the carpet, or \$88,000. Cub's \$350,000 cost does not affect the amount; it only shows Cub's profit on the job.
+
+</MultipleChoice>
+
+### Ways a Contract Is Discharged {/* #ways-a-contract-is-discharged */}
 
 | Method | Description |
 |---|---|
@@ -152,9 +275,28 @@ An **anticipatory repudiation**, a clear statement before performance is due tha
 
 > **Example:** Salmon Entertainment rents a rooftop terrace overlooking a stadium for one evening to host a party during a championship parade. The parade is canceled. The owner can still provide the terrace, but the only reason Salmon rented it is gone. The contract may be discharged by **frustration of purpose**.
 
+The agreement in an accord and satisfaction does not discharge the original obligation by itself. The **accord** (the promise to accept a substitute performance) only suspends the original obligation, and the **satisfaction** (carrying out that performance) discharges it. If the debtor fails to perform the accord, the creditor may sue on either the original obligation or the accord. A **novation** or other substituted contract is different: the new agreement itself replaces the old obligation at once.
+
+<MultipleChoice>
+
+Polar Co. owes Kodiak Inc. \$10,000 for consulting services, and the debt is due and undisputed. The two agree that Kodiak will accept Polar's used delivery van, worth \$8,000, in full satisfaction of the debt, with delivery by May 1. Polar never delivers the van. Which of the following is correct?
+
+- [o] Kodiak may sue on either the original \$10,000 debt or the agreement for the van.
+  > The agreement was an accord, which only suspended the debt. When Polar failed to deliver the van, Kodiak could enforce either the original debt or the accord.
+- Kodiak may enforce only the agreement for the van, which replaced the original debt.
+  > This treats the agreement as a substituted contract or novation. An agreement to accept a substitute performance discharges the debt only when that performance is carried out.
+- Kodiak may recover nothing, because the debt ended when the parties made their agreement.
+  > Making the agreement was only the accord. The debt would end on satisfaction, the delivery of the van, which never happened.
+- Kodiak may recover only \$8,000, because it agreed to accept that value for the debt.
+  > Kodiak agreed to accept the van, not \$8,000 in cash, and only if Polar delivered it. After Polar's breach, Kodiak may sue for the full original debt.
+
+An accord and satisfaction discharges a contract only when both parts are complete. The accord, Kodiak's agreement to take the van instead of \$10,000, suspended Polar's original obligation. The satisfaction, delivering the van by May 1, never occurred. Because Polar breached the accord, Kodiak may choose to sue on the original \$10,000 debt or to enforce the accord.
+
+</MultipleChoice>
+
 ---
 
-## Remedies for Breach
+## Remedies for Breach {/* #remedies-for-breach */}
 
 | Remedy | Description |
 |---|---|
@@ -174,9 +316,26 @@ In remedy questions, check two limits before computing damages: was the loss **f
 
 :::
 
+<MultipleChoice>
+
+Panda Industries hires Cub Roofing to replace the roof of its warehouse for \$60,000. Before starting, Cub repudiates the contract. Panda promptly gets bids of \$68,000 and \$75,000 from equally qualified roofers and, for no particular reason, hires the \$75,000 roofer. Because the roof was finished later than Cub had promised, a tenant's move-in was delayed and Panda lost \$10,000 of rent. When the contract was made, Cub did not know, and had no reason to know, about the tenant. What amount of damages can Panda recover from Cub?
+
+- [o] \$8,000
+  > Panda recovers the extra cost of the cheapest reasonable substitute, \$68,000 - \$60,000. The rest of its loss was either avoidable or unforeseeable.
+- \$15,000
+  > This uses the \$75,000 Panda actually paid. The duty to mitigate means Panda cannot recover the extra \$7,000 it could have avoided by taking the equally good \$68,000 bid.
+- \$18,000
+  > This adds the \$10,000 of lost rent to the \$8,000. Consequential damages are recoverable only if they were reasonably foreseeable when the contract was made, and Cub had no reason to know about the tenant.
+- \$25,000
+  > This ignores both limits: it uses the \$75,000 price Panda chose to pay and adds the unforeseeable lost rent.
+
+Compensatory damages put Panda where it would have been if Cub had performed, which is the extra cost of getting the same roof: \$68,000 - \$60,000 = \$8,000. Panda had a duty to mitigate, so the additional \$7,000 it paid by choosing the higher bid without a reason is not recoverable. The \$10,000 of lost rent is a consequential loss that Cub could not have foreseen when the contract was made, so it is not recoverable either.
+
+</MultipleChoice>
+
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Rule |
 |---|---|

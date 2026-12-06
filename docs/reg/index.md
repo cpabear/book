@@ -1,7 +1,8 @@
 ---
+uid: reg
 id: index
 slug: /reg
-title: REG
+title: Regulation (REG)
 ---
 
 # Regulation (REG)
@@ -20,7 +21,7 @@ Core sections can be scheduled year-round. In 2027 the exam moves to a new deliv
 
 ---
 
-## What the 2027 Blueprint Covers
+## What the 2027 Blueprint Covers {/* #what-the-2027-blueprint-covers */}
 
 The REG material in this book follows the **2027 CPA Exam Blueprints**, which take effect on January 1, 2027. The blueprint organizes REG into five content areas:
 
@@ -47,7 +48,7 @@ You can use this book as is. The REG blueprint structure, content areas, and wei
 
 :::
 
-### Assumptions the Exam States
+### Assumptions the Exam States {/* #assumptions-the-exam-states */}
 
 The REG blueprint lists a few assumptions that shape how this book teaches tax:
 
@@ -61,9 +62,9 @@ The same rule decides which year's inflation-indexed amounts you will see. A REG
 
 ---
 
-## How This Section Is Organized
+## How This Section Is Organized {/* #how-this-section-is-organized */}
 
-### Ethics, Professional Responsibilities, and Federal Tax Procedures
+### Ethics, Professional Responsibilities, and Federal Tax Procedures {/* #ethics-professional-responsibilities-and-federal-tax-procedures */}
 
 These chapters cover the rules of the game: who may practice before the IRS and what **Treasury Department Circular 230** requires of them, who counts as a tax return preparer and which penalties apply, how state boards of accountancy license and discipline CPAs, how audits, appeals, and tax litigation work, when a return position must be disclosed, which penalties taxpayers face, and how much weight each source of tax authority carries. The last chapter covers a preparer's common law liability and the limited privilege for tax advice.
 
@@ -73,7 +74,7 @@ Learn the return-position standards as a ladder (reasonable basis, substantial a
 
 :::
 
-### Business Law
+### Business Law {/* #business-law */}
 
 Business law questions test whether you can spot the legal issue in a short fact pattern and apply a basic rule. You do not need to be a lawyer.
 
@@ -88,7 +89,7 @@ Business law questions test whether you can spot the legal issue in a short fact
 
 The **Uniform Commercial Code (UCC) Article 2** governs the sale of goods and relaxes several common law contract rules. For example, an acceptance that adds terms can still form a contract. Knowing where the UCC departs from common law is one of the most reliable ways to pick up points in Area II.
 
-### Federal Taxation of Property Transactions
+### Federal Taxation of Property Transactions {/* #federal-taxation-of-property-transactions */}
 
 These chapters cover **basis** (purchased, gifted, inherited, and converted property, stock acquired in a wash sale, and intangibles such as start-up costs), the **character** of gains and losses, including digital assets, and **cost recovery** under MACRS, Section 179, bonus depreciation, and Section 197 amortization. [Review Exercise: Depreciation Schedule](./property-transactions/reviewing-a-depreciation-schedule.md) applies the cost recovery rules to a draft 2026 schedule, working through the software's messages on conventions, bonus depreciation, Section 179, listed property, and amortization. Dispositions of business property (Sections 1231, 1245, and 1250), like-kind exchanges, and installment sales are tested in TCP rather than REG.
 
@@ -98,7 +99,7 @@ When a donor gives property whose fair market value (FMV) is *below* the donor's
 
 :::
 
-### Federal Taxation of Individuals
+### Federal Taxation of Individuals {/* #federal-taxation-of-individuals */}
 
 Individual taxation follows Form 1040 from gross income to the final tax:
 
@@ -107,7 +108,7 @@ Individual taxation follows Form 1040 from gross income to the final tax:
 - **Loss limitations, filing status, tax, and credits:** capital loss limits, basis limits for pass-through losses, filing status and dependents, refundable and nonrefundable credits, the net investment income tax, and estimated tax safe harbors
 - **[Review Exercise: Form 1040](./taxation-of-individuals/reviewing-form-1040.md):** two prepared 2026 returns with the software's diagnostic and validation messages, worked through to corrected gross income, AGI, taxable income, and losses, the review tasks the blueprint tests at the Analysis level
 
-### Federal Taxation of Entities
+### Federal Taxation of Entities {/* #federal-taxation-of-entities */}
 
 Entity taxation asks how each business form is taxed and how income reaches its owners. You will reconcile book income to taxable income on Schedule M-1 or M-3, compute a C corporation's taxable income (including the dividends-received deduction, NOL and capital loss limits, the business interest limit, and state apportionment), determine an S corporation's or partnership's ordinary income and separately stated items, track an owner's basis, and recall how LLCs are classified and which organizations are tax-exempt.
 
@@ -115,7 +116,7 @@ The choice of entity drives the total tax burden. When Kodiak Inc., a C corporat
 
 ---
 
-## Key Legal and Regulatory Frameworks
+## Key Legal and Regulatory Frameworks {/* #key-legal-and-regulatory-frameworks */}
 
 The REG blueprint lists the sources it draws on. These are the ones you will meet most often:
 
@@ -134,7 +135,7 @@ The REG blueprint lists the sources it draws on. These are the ones you will mee
 
 ---
 
-## Study Guide
+## Study Guide {/* #study-guide */}
 
 REG rewards a structured plan because its two halves, law and tax, use different reasoning skills.
 

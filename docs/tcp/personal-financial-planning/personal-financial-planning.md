@@ -1,16 +1,20 @@
+---
+uid: tcp-personal-financial-planning
+---
+
 # Personal Financial Planning
 
-## Introduction
+## Introduction {/* #introduction */}
 
 Personal financial planning is where TCP looks past the current year's return. A CPA reviewing a client's Form 1040 sees the retirement contributions, the investment income, the tuition payments, and the insurance premiums, and is often the first adviser to notice that a different choice would leave the client better off. The blueprint tests that role. You need to know the advantages and disadvantages of retirement plans, investments, education funding tools, and insurance, and to understand how ownership and beneficiary designations decide who receives an asset at death. You also need to prepare comparison schedules and compute after-tax returns. This chapter takes those topics in that order.
 
 ---
 
-## Retirement Plans
+## Retirement Plans {/* #retirement-plans */}
 
 Every retirement account answers the same three questions: are contributions made with pretax or after-tax dollars, how are earnings taxed while they stay in the account, and how are withdrawals taxed. Most of the planning follows from the answers.
 
-### Traditional IRA
+### Traditional IRA {/* #traditional-ira */}
 
 | Feature | Detail |
 |---|---|
@@ -21,7 +25,26 @@ Every retirement account answers the same three questions: are contributions mad
 | **Required minimum distributions (RMDs)** | Must begin by April 1 of the year after the owner reaches the applicable age (73, rising to 75 for people born in 1960 or later) |
 | **Early withdrawal** | 10% additional tax before age 59½, with exceptions such as disability, qualified higher education expenses, and up to \$10,000 for a first home |
 
-### Roth IRA
+An exception to the additional tax covers only the amount that meets it. The education exception, for example, applies up to the qualified higher education expenses the owner pays that year for the owner, a spouse, a child, or a grandchild; the rest of an early withdrawal still bears the 10%. None of the exceptions changes the income tax: a distribution of deductible contributions and earnings is ordinary income whatever it pays for.
+
+<MultipleChoice>
+
+In 2026, Pat, age 52, withdraws \$40,000 from a traditional IRA funded only with deductible contributions. During 2026, Pat uses \$15,000 of the money to pay qualified higher education expenses for Pat's daughter at Polar University and spends the rest on a car. What amount of the withdrawal is included in Pat's 2026 gross income, and what amount of 10% additional tax is due, respectively?
+
+- \$25,000; \$2,500
+  > This leaves the education money out of income. The exception waives only the additional tax; with no basis in the IRA, the whole \$40,000 is ordinary income.
+- \$40,000; \$0
+  > This waives the additional tax on the whole withdrawal. The exception covers only the \$15,000 of qualified expenses, not the \$25,000 spent on a car.
+- [o] \$40,000; \$2,500
+  > All \$40,000 is ordinary income, and the 10% additional tax applies to the \$25,000 not used for qualified education expenses.
+- \$40,000; \$4,000
+  > This ignores the education exception. The \$15,000 used for the daughter's qualified expenses is exempt from the additional tax.
+
+Pat has no basis in the IRA, so the full \$40,000 is ordinary income. Because Pat is under 59½, the 10% additional tax applies unless an exception covers the withdrawal. The education exception covers the \$15,000 Pat spends on the daughter's qualified expenses in the same year, so the additional tax is 10% × \$25,000 = \$2,500.
+
+</MultipleChoice>
+
+### Roth IRA {/* #roth-ira */}
 
 | Feature | Detail |
 |---|---|
@@ -31,7 +54,26 @@ Every retirement account answers the same three questions: are contributions mad
 | **Ordering of withdrawals** | Contributions come out first (always tax-free and penalty-free), then conversions, then earnings |
 | **RMDs** | None during the owner's lifetime |
 
-### 401(k) Plans
+A nonqualified withdrawal is taxed under those ordering rules, not pro rata. Until the owner has withdrawn every dollar of contributions and conversions, nothing is included in income; after that, earnings are ordinary income and, before 59½ and without an exception, also bear the 10% additional tax.
+
+<MultipleChoice>
+
+Kim, age 45, opened her first Roth IRA in 2018 and has contributed \$30,000 to it in all, with no conversions or rollovers. In 2026, when the account is worth \$40,000, Kim withdraws \$36,000 to buy a car. What amount of the withdrawal is included in Kim's gross income, and what amount of 10% additional tax is due, respectively?
+
+- \$0; \$0
+  > This treats the withdrawal as qualified because the account is more than five years old. A qualified distribution also requires age 59½, disability, death, or a first-home purchase.
+- \$6,000; \$0
+  > This taxes the earnings but waives the additional tax because the five-year period has passed. Before 59½, the taxable part of a nonqualified withdrawal also bears the 10% tax.
+- [o] \$6,000; \$600
+  > The first \$30,000 is a tax-free return of contributions; the other \$6,000 is earnings, taxable and subject to the 10% additional tax.
+- \$9,000; \$900
+  > This treats one-quarter of the withdrawal as earnings, the account's overall mix. Roth withdrawals come out contributions first, not pro rata.
+
+Kim is 45, so the withdrawal is not qualified even though her first Roth IRA was opened more than five years ago. Under the ordering rules, the \$30,000 of contributions comes out first, tax-free and penalty-free. The remaining \$6,000 comes from earnings: it is ordinary income, and the 10% additional tax adds \$600.
+
+</MultipleChoice>
+
+### 401(k) Plans {/* #401k-plans */}
 
 | Feature | Detail |
 |---|---|
@@ -39,10 +81,27 @@ Every retirement account answers the same three questions: are contributions mad
 | **Employer contributions** | Matching and profit-sharing contributions, often subject to a vesting schedule |
 | **Traditional 401(k)** | Pretax deferrals; distributions are ordinary income |
 | **Roth 401(k)** | After-tax deferrals; qualified distributions are tax-free; since 2024, no RMDs during the owner's lifetime, the same as a Roth IRA |
-| **RMDs (traditional)** | Begin at the applicable age; an employee who is not a 5% owner can generally wait until retiring from that employer |
+| **RMDs (traditional)** | Begin at the applicable age; an employee who is not a 5% owner can generally wait until retiring from that employer, but only for that employer's plan (IRAs and former employers' plans get no such delay) |
 | **Loans** | A plan may allow loans up to the lesser of \$50,000 or half the vested balance; IRAs cannot make loans |
 
-### Annuities
+<MultipleChoice>
+
+Jamie was born in 1951. She left Bear Co. in 2015 and now works full time for Polar Co., where she owns 2% of the stock. At the end of 2025, she has a balance in each of the following accounts. From which account must Jamie take a required minimum distribution for 2026?
+
+- A traditional 401(k) account in Polar Co.'s plan
+  > Jamie still works for Polar Co. and is not a 5% owner, so she can wait until the year she retires from Polar to begin RMDs from its plan.
+- A Roth 401(k) account in Polar Co.'s plan
+  > Since 2024, Roth accounts in employer plans have no RMDs during the owner's lifetime, the same as Roth IRAs.
+- A Roth IRA funded with annual contributions
+  > A Roth IRA has no RMDs during the owner's lifetime.
+- [o] A traditional 401(k) account in Bear Co.'s plan
+  > Jamie reached her applicable age, 73, in 2024. The still-working delay covers only the plan of the employer she works for, not a former employer's plan.
+
+Jamie, born in 1951, has an applicable age of 73, which she reached in 2024, so RMDs from her traditional accounts began then. Two exceptions apply to her other accounts. Roth IRAs and, since 2024, Roth accounts in employer plans have no lifetime RMDs. And an employee who is not a 5% owner can delay RMDs from the current employer's plan until retiring. That delay does not reach the Bear Co. plan, so Jamie must take a 2026 RMD from it, based on its balance at the end of 2025.
+
+</MultipleChoice>
+
+### Annuities {/* #annuities */}
 
 An **annuity** is a contract, usually with an insurance company, that exchanges a lump sum or a series of premiums for a stream of payments. A nonqualified annuity, bought with after-tax money outside a retirement plan, has no contribution limit and grows tax-deferred.
 
@@ -58,7 +117,24 @@ An **annuity** is a contract, usually with an insurance company, that exchanges 
 
 Buying an annuity inside an IRA or 401(k) rarely makes sense. The account already defers tax, so the annuity adds cost without adding a tax benefit.
 
-### Employer Plans: Defined Contribution versus Defined Benefit
+<MultipleChoice>
+
+In January of the current year, Casey, age 70, pays \$120,000 for a nonqualified annuity that pays \$1,000 a month for life, starting that month. Casey's expected return under the IRS tables is \$200,000. What amount of the 12 payments Casey receives this year is taxable?
+
+- \$0
+  > This treats the payments as a tax-free return of the investment until Casey recovers \$120,000. Annuity payments are split into tax-free and taxable parts from the first payment.
+- [o] \$4,800
+  > The exclusion ratio is \$120,000 ÷ \$200,000 = 60%, so \$600 of each payment is tax-free and \$400 is taxable: \$400 × 12.
+- \$7,200
+  > This is the tax-free part. The exclusion ratio gives the share of each payment that is excluded, not the share that is taxed.
+- \$12,000
+  > This taxes every payment in full. Casey bought the annuity with after-tax money, so part of each payment is a return of that investment.
+
+Casey's exclusion ratio is the investment in the contract divided by the expected return, \$120,000 ÷ \$200,000 = 60%. Of the \$12,000 received this year, \$7,200 is a tax-free return of investment and \$4,800 is ordinary income. Once Casey has recovered the full \$120,000, every later payment is fully taxable.
+
+</MultipleChoice>
+
+### Employer Plans: Defined Contribution versus Defined Benefit {/* #employer-plans-defined-contribution-versus-defined-benefit */}
 
 | Feature | Defined Contribution (e.g., 401(k)) | Defined Benefit (Pension) |
 |---|---|---|
@@ -68,7 +144,7 @@ Buying an annuity inside an IRA or 401(k) rarely makes sense. The account alread
 | **Employer cost** | Predictable (the match or contribution percentage) | Variable and potentially large |
 | **Vesting** | Employer contributions may vest over time | Benefits vest under the plan's terms |
 
-### Preparing a Retirement Plan Comparison Schedule
+### Preparing a Retirement Plan Comparison Schedule {/* #preparing-a-retirement-plan-comparison-schedule */}
 
 The blueprint asks you to prepare a schedule that helps a client choose among plans. The core of most schedules is an after-tax comparison of pretax and Roth contributions. The rule is simple: if the tax rate at withdrawal will be lower than the rate today, the pretax account wins; if it will be higher, the Roth wins; if the rates are the same, the two come out equal.
 
@@ -87,13 +163,30 @@ The blueprint asks you to prepare a schedule that helps a client choose among pl
 
 A complete schedule adds the other rows a client cares about: each plan's contribution limit, the employer match and vesting schedule, RMD rules, access to money before retirement (loans and early withdrawal exceptions), and investment choices and fees. Non-tax factors often tip the decision. A Roth account has no lifetime RMDs, gives tax diversification when future rates are uncertain, and shelters more money when the client already contributes the maximum, because the limit applies to after-tax dollars.
 
+<MultipleChoice>
+
+Riley, a Panda Industries employee, can put \$10,000 of salary into either a traditional 401(k) or a Roth 401(k). Riley's marginal rate is 22% now and is expected to be 32% in retirement. Assume the investments in either account grow to 2.5 times their original amount before withdrawal. What after-tax amount would the traditional 401(k) provide at withdrawal?
+
+- \$13,260
+  > This taxes the contribution now and the withdrawal later. A traditional 401(k) deferral comes out of pretax salary, so the full \$10,000 is invested.
+- [o] \$17,000
+  > The full \$10,000 grows to \$25,000, and the withdrawal is taxed at 32%: \$25,000 × 68% = \$17,000.
+- \$19,500
+  > This taxes the withdrawal at today's 22% rate. A traditional withdrawal is taxed at the rate when it is made, expected to be 32%. (\$19,500 is what the Roth 401(k) provides.)
+- \$25,000
+  > This leaves out the tax at withdrawal. Traditional 401(k) distributions are ordinary income.
+
+The traditional 401(k) invests the full \$10,000, which grows to \$25,000; after 32% tax at withdrawal, Riley keeps \$17,000. The Roth 401(k) invests \$7,800 after 22% tax, which grows to \$19,500 and comes out tax-free. Because Riley's rate is expected to rise, the Roth leaves \$2,500 more after tax: a pretax account wins only when the rate at withdrawal is lower than the rate today.
+
+</MultipleChoice>
+
 ---
 
-## Investment Options and Risk
+## Investment Options and Risk {/* #investment-options-and-risk */}
 
 The blueprint asks you to understand the risks of common investments and to compute their return net of tax.
 
-### Types of Investment Risk
+### Types of Investment Risk {/* #types-of-investment-risk */}
 
 | Risk | Description |
 |---|---|
@@ -104,7 +197,7 @@ The blueprint asks you to understand the risks of common investments and to comp
 | **Liquidity risk** | The investment cannot be sold quickly at a fair price |
 | **Reinvestment risk** | Cash flows must be reinvested at lower rates |
 
-### Comparing Investments
+### Comparing Investments {/* #comparing-investments */}
 
 | Investment | Main Risks | Tax Treatment of Returns |
 |---|---|---|
@@ -115,7 +208,26 @@ The blueprint asks you to understand the risks of common investments and to comp
 
 For equities, the timing of the tax matters as much as the rate. Appreciation is not taxed until the stock is sold, and appreciation still held at death escapes income tax entirely because the heirs' basis steps up to fair market value.
 
-### Return on Investment Net of Tax
+State tax can change the ranking of bonds. Federal law bars states from taxing interest on U.S. Treasury securities, and most states tax interest on other states' municipal bonds while exempting their own. So a Treasury is taxed at the federal rate alone, an out-of-state municipal bond at the state rate alone, an in-state municipal bond at neither, and a corporate bond at both.
+
+<MultipleChoice>
+
+Kai is in the 24% federal bracket and is not subject to the net investment income tax. Kai's state taxes interest income at 6%, including interest on other states' municipal bonds but not on its own. Kai is comparing four bonds with similar maturities. Ignore any federal deduction for state income tax. Which bond gives Kai the highest after-tax yield?
+
+- [o] A U.S. Treasury note yielding 5.0%
+  > Treasury interest is taxed federally but not by the state: 5.0% × (1 - 0.24) = 3.80%, the highest of the four.
+- A corporate bond yielding 5.3%
+  > Corporate interest bears both taxes: 5.3% × (1 - 0.30) = 3.71%. It comes out ahead only if the state tax is ignored or is wrongly applied to the Treasury note.
+- A municipal bond of Kai's state yielding 3.6%
+  > This bond is tax-free at both levels, so it yields 3.60% after tax, but that is less than the Treasury note's 3.80%.
+- A municipal bond of another state yielding 3.9%
+  > Kai's state taxes this interest: 3.9% × (1 - 0.06) = 3.67%. It would yield 3.90% only if it were exempt from state tax too.
+
+After-tax yields: the Treasury note 5.0% × 0.76 = 3.80%; the corporate bond 5.3% × 0.70 = 3.71%; the out-of-state municipal bond 3.9% × 0.94 = 3.67%; and the in-state municipal bond 3.60%. The Treasury note wins because its higher yield bears only the federal tax. Treating Treasury interest as taxable by the state (3.50%) would wrongly favor the corporate bond, and treating all municipal interest as tax-free would wrongly favor the out-of-state bond.
+
+</MultipleChoice>
+
+### Return on Investment Net of Tax {/* #return-on-investment-net-of-tax */}
 
 The after-tax return on a taxable investment is:
 
@@ -135,13 +247,30 @@ $$\text{Tax-Equivalent Yield} = \frac{\text{Tax-Exempt Yield}}{1 - \text{Margina
 
 High-income investors may also owe the 3.8% net investment income tax on taxable interest, dividends, and gains (MAGI above \$200,000, or \$250,000 for joint filers). It does not apply to tax-exempt interest, so it widens the municipal bond's advantage. If Jordan owes it, the corporate bond's after-tax return falls to 5% × (1 - 0.408) = 2.96%.
 
+<MultipleChoice>
+
+Morgan, the CFO of Kodiak Corp., is in the 35% bracket and owes the 3.8% net investment income tax on investment income. Morgan is comparing a municipal bond yielding 4% with a corporate bond yielding 6%. Ignore state income taxes. What is the municipal bond's tax-equivalent yield for Morgan?
+
+- 5.55%
+  > This multiplies the 4% yield by 1.388. The tax-equivalent yield divides the tax-exempt yield by 1 minus the combined rate.
+- 6.15%
+  > This uses only the 35% income tax rate. Taxable interest would also bear the 3.8% NIIT, so the combined rate is 38.8%.
+- [o] 6.54%
+  > 4% ÷ (1 - 0.388) = 6.54%. A taxable bond would have to yield that much to match the municipal bond after tax.
+- 10.31%
+  > This divides by the 38.8% tax rate instead of by 1 minus the rate.
+
+Taxable interest would cost Morgan 35% income tax plus 3.8% NIIT, a combined 38.8%; municipal bond interest bears neither. The tax-equivalent yield is 4% ÷ (1 - 0.388) = 6.54%. The corporate bond's 6% is lower, so the municipal bond gives the higher after-tax return: 4%, against 6% × (1 - 0.388) = 3.67% for the corporate bond.
+
+</MultipleChoice>
+
 ---
 
-## Education Funding
+## Education Funding {/* #education-funding */}
 
 The blueprint covers four ways to pay for postsecondary education: qualified tuition programs, student loans, grants, and scholarships. OBBBA also created a new account for children that families will compare with a 529 plan.
 
-### Qualified Tuition Programs (529 Plans)
+### Qualified Tuition Programs (529 Plans) {/* #qualified-tuition-programs-529-plans */}
 
 | Feature | Detail |
 |---|---|
@@ -152,7 +281,26 @@ The blueprint covers four ways to pay for postsecondary education: qualified tui
 | **Nonqualified distributions** | The earnings portion is ordinary income plus a 10% additional tax. The additional tax is waived to the extent of tax-free scholarships, and on the beneficiary's death or disability. |
 | **Flexibility** | Change the beneficiary to another family member; roll over to an ABLE account for a beneficiary with a disability (made permanent by OBBBA); or roll limited amounts into the beneficiary's Roth IRA once the account is 15 years old (up to \$35,000 over the beneficiary's lifetime, within the annual Roth limit) |
 
-### Trump Accounts
+Every distribution is part contributions and part earnings, in the same proportion as the whole account. If an account worth \$30,000 holds \$10,000 of earnings, one-third of any distribution is earnings. When a distribution is not used for qualified expenses, only that earnings portion is taxable, and only it can bear the 10% additional tax; the contributions come back tax-free because they were made with after-tax dollars.
+
+<MultipleChoice>
+
+Avery is the beneficiary of a 529 plan worth \$60,000, made up of \$40,000 of contributions and \$20,000 of earnings. In 2027, Avery receives a \$12,000 tax-free scholarship that covers all of Avery's tuition, and the account owner, Avery's parent, withdraws \$12,000 from the plan and does not use it for qualified expenses. What amount of the withdrawal is included in the parent's gross income, and what amount of additional tax is due, respectively?
+
+- \$0; \$0
+  > This treats a withdrawal up to the scholarship amount as fully tax-free. The scholarship exception waives only the 10% additional tax; the earnings are still taxed.
+- [o] \$4,000; \$0
+  > One-third of the account is earnings, so \$4,000 of the \$12,000 is income. The 10% additional tax is waived because the withdrawal does not exceed the tax-free scholarship.
+- \$4,000; \$400
+  > This taxes the earnings correctly but also charges the 10% additional tax. The additional tax is waived to the extent of tax-free scholarships.
+- \$12,000; \$0
+  > This taxes the whole withdrawal. The \$8,000 that comes from contributions is a tax-free return of after-tax money.
+
+Each distribution carries the account's mix of contributions and earnings: \$20,000 ÷ \$60,000 = one-third earnings, so \$4,000 of the \$12,000 withdrawal is earnings and \$8,000 is a return of contributions. Because the money is not used for qualified expenses, the \$4,000 is ordinary income to the parent. The 10% additional tax would normally apply to that \$4,000, but it is waived up to the amount of Avery's tax-free scholarship, so none is due.
+
+</MultipleChoice>
+
+### Trump Accounts {/* #trump-accounts */}
 
 OBBBA created a new savings account for children, the **Trump account** (§530A). It is a traditional IRA set up for a child under 18 and opened by an election on Form 4547. Contributions could begin on July 4, 2026.
 
@@ -167,7 +315,24 @@ OBBBA created a new savings account for children, the **Trump account** (§530A)
 
 For paying for college, a 529 plan is usually the better tool, because qualified 529 withdrawals are entirely tax-free while Trump account withdrawals are taxable except for basis. A Trump account works more like an early start on retirement savings, with tax deferred for decades.
 
-### Coordinating 529 Plans with Education Credits
+<MultipleChoice>
+
+Robin's daughter, a U.S. citizen born in 2025, has a Trump account. In 2027, the account receives the \$1,000 pilot contribution from the Treasury, a \$2,500 contribution from Robin's employer, Bear Co., under its §128 program, and a \$1,000 contribution from Robin. What is the most that Robin's parents can still contribute to the account for 2027?
+
+- [o] \$1,500
+  > The \$5,000 limit covers the employer's \$2,500 and Robin's \$1,000 but not the Treasury's pilot contribution, leaving \$1,500.
+- \$3,000
+  > This counts the Treasury's \$1,000 pilot contribution against the limit and leaves out the employer's \$2,500, the reverse of the rule.
+- \$4,000
+  > This leaves out the employer's \$2,500. Employer contributions under §128 count toward the \$5,000 annual limit.
+- \$5,000
+  > This treats the \$5,000 limit as applying to each contributor. It is a single limit for the account each year.
+
+A Trump account can receive \$5,000 of contributions a year (indexed only after 2027) from all sources combined, except rollovers, qualified general contributions from governments and charities, and the Treasury's pilot contribution. The employer's \$2,500 and Robin's \$1,000 count, so the grandparents can add \$5,000 - \$3,500 = \$1,500. The employer's \$2,500 is excluded from Robin's income, and the grandparents' and Robin's contributions are basis in the account.
+
+</MultipleChoice>
+
+### Coordinating 529 Plans with Education Credits {/* #coordinating-529-plans-with-education-credits */}
 
 The same expenses cannot support both a tax-free 529 distribution and an education credit. A common plan is to pay \$4,000 of tuition from other funds, which earns the full \$2,500 American opportunity tax credit, and pay the remaining costs from the 529.
 
@@ -181,13 +346,32 @@ The same expenses cannot support both a tax-free 529 distribution and an educati
 
 A missing SSN or EIN is treated as a math error, so the IRS can deny the credit without an audit.
 
-### Student Loans
+Put precisely, the expenses that support a tax-free 529 distribution are the student's qualified expenses (including room and board for a student enrolled at least half-time) less tax-free scholarships and less the expenses used to figure an education credit. Room and board never counts for the AOTC, so it is usually the first thing to pay from the 529.
+
+<MultipleChoice>
+
+In 2026, Morgan's son is a first-year student enrolled full time at Polar University. His tuition and required fees are \$12,000, and his room and board, within the university's cost-of-attendance allowance, is \$6,000. He receives a \$5,000 tax-free scholarship that must be used for tuition. Morgan's MAGI is well below the AOTC phase-out, and Morgan plans to claim the full \$2,500 American opportunity tax credit for her son and pay the rest of the costs from his 529 plan. What is the largest 529 distribution for 2026 that can be entirely tax-free?
+
+- [o] \$9,000
+  > Qualified expenses of \$18,000, less the \$5,000 scholarship and the \$4,000 of tuition used for the AOTC, leave \$9,000.
+- \$13,000
+  > This does not set aside the \$4,000 of tuition that supports the AOTC. The same expenses cannot support both the credit and a tax-free 529 distribution.
+- \$14,000
+  > This does not subtract the \$5,000 tax-free scholarship, which reduces the expenses available for a tax-free 529 distribution.
+- \$18,000
+  > This counts all of the costs. The scholarship and the expenses used for the credit must both come out.
+
+The 529 plan can pay tuition, fees, and room and board for a student enrolled at least half-time: \$18,000 here. The \$5,000 scholarship covers part of the tuition, and the full AOTC needs \$4,000 of tuition paid with other money, so neither can also support a tax-free 529 distribution. That leaves \$18,000 - \$5,000 - \$4,000 = \$9,000: the last \$3,000 of tuition and the \$6,000 of room and board.
+
+</MultipleChoice>
+
+### Student Loans {/* #student-loans */}
 
 Interest on qualified student loans is deductible above the line, up to \$2,500 a year, and phased out at higher MAGI (indexed). The deduction is not available to married taxpayers filing separately or to someone claimed as a dependent.
 
 Employers can pay up to \$5,250 a year of an employee's student loan principal or interest tax-free through an educational assistance program (§127). OBBBA made this permanent, with the \$5,250 indexed after 2026 (\$5,400 for 2027). Loans discharged because of the student's death or total and permanent disability are permanently excluded from income. The broader exclusion for other student loan discharges in 2021 through 2025 has expired, so most other forgiven student debt is taxable unless another exclusion applies, such as insolvency or public service loan forgiveness.
 
-### Grants and Scholarships
+### Grants and Scholarships {/* #grants-and-scholarships */}
 
 A **qualified scholarship** or grant is tax-free to a degree candidate to the extent it pays tuition, required fees, books, supplies, and equipment. Amounts for room, board, and travel are taxable, and so are payments for teaching or research services the student must perform. A tax-free scholarship also reduces the expenses that count toward the education credits and tax-free 529 distributions.
 
@@ -197,13 +381,30 @@ For families who can start saving early, a 529 plan usually beats borrowing late
 
 :::
 
+<MultipleChoice>
+
+Dana, a degree candidate at Polar University, receives a \$20,000 scholarship for 2026: \$12,000 for tuition and required fees, \$1,000 for required books, and \$7,000 for room and board. The university also pays Dana a \$5,000 stipend for teaching assistant work that it requires of every student in her program. What amount must Dana include in gross income for 2026?
+
+- \$5,000
+  > This taxes only the stipend. Scholarship money for room and board is also taxable, because room and board is not a qualified expense for the exclusion.
+- \$7,000
+  > This taxes only the room and board. Payment for teaching or research the student must perform is taxable compensation, even when it is called part of a scholarship.
+- [o] \$12,000
+  > The \$7,000 for room and board and the \$5,000 paid for required services are taxable; the tuition, fees, and required books are excluded.
+- \$13,000
+  > This also taxes the \$1,000 for books. Books, supplies, and equipment required for the courses are qualified expenses.
+
+A qualified scholarship is excluded from a degree candidate's income only to the extent it pays tuition, required fees, and required books, supplies, and equipment: \$13,000 here. The \$7,000 for room and board is taxable, and so is the \$5,000 stipend, because it pays for services the university requires. Dana includes \$12,000 in gross income.
+
+</MultipleChoice>
+
 ---
 
-## Insurance for Risk Mitigation
+## Insurance for Risk Mitigation {/* #insurance-for-risk-mitigation */}
 
 Insurance planning questions focus on what each type of policy is for and how it is taxed. You will not need actuarial calculations.
 
-### Life Insurance
+### Life Insurance {/* #life-insurance */}
 
 | Feature | Detail |
 |---|---|
@@ -214,9 +415,28 @@ Insurance planning questions focus on what each type of policy is for and how it
 | **Cash value** | Withdrawals are tax-free up to the owner's basis (premiums paid); policy loans are not taxable unless the policy lapses with a loan outstanding |
 | **Estate tax** | Proceeds are included in the insured's gross estate if the insured held any incidents of ownership (such as the right to change the beneficiary or borrow against the policy) or the estate is the beneficiary |
 
+Cash value withdrawals are the reverse of an annuity's: basis comes out first, and only the excess over the premiums paid is ordinary income. A policy paid up too quickly to meet the Code's seven-pay test is a **modified endowment contract (MEC)**, and its withdrawals and loans come out earnings first, like an annuity's, with a 10% additional tax before 59½. A MEC's death benefit is still tax-free.
+
 Who owns the policy matters. Transferring a policy to an irrevocable life insurance trust keeps the proceeds out of the insured's estate, provided the insured survives the transfer by three years. Business owners also need to watch their buy-sell agreements. In *Connelly v. United States* (2024), the Supreme Court held that when a corporation owns life insurance to fund the redemption of a deceased shareholder's stock, the proceeds increase the corporation's value for estate tax, and the obligation to redeem the shares does not offset them. A cross-purchase agreement, in which the owners insure each other, keeps the proceeds out of the corporation's value.
 
-### Long-Term Care Insurance
+<MultipleChoice>
+
+Twenty years ago, Lee bought a whole life policy on Lee's own life. The policy is not a modified endowment contract. Lee has paid \$45,000 of premiums and received no dividends, and the policy's cash value is now \$80,000. Lee withdraws \$50,000 of the cash value; the withdrawal is not a policy loan. What amount of the withdrawal is a tax-free return of Lee's investment?
+
+- \$0
+  > This taxes the whole withdrawal. Withdrawals from a policy that is not a MEC are tax-free up to the owner's basis, the premiums paid.
+- \$15,000
+  > This takes the \$35,000 of earnings out first, the rule for annuities and MECs. A policy that is not a MEC returns basis first.
+- \$28,125
+  > This splits the withdrawal pro rata, using basis of \$45,000 / \$80,000 of cash value, as for a 529 distribution. Life insurance withdrawals are not prorated.
+- [o] \$45,000
+  > Basis comes out first, so the first \$45,000 is tax-free and the remaining \$5,000 is ordinary income.
+
+For a life insurance policy that is not a modified endowment contract, a cash withdrawal is a return of the owner's investment until the premiums paid are recovered. Lee's \$50,000 withdrawal returns all \$45,000 of basis tax-free, and the other \$5,000 is ordinary income. Had the policy been a MEC, the first \$35,000 (the cash value above basis) would have been taxable, along with a 10% additional tax if Lee were under 59½.
+
+</MultipleChoice>
+
+### Long-Term Care Insurance {/* #long-term-care-insurance */}
 
 | Feature | Detail |
 |---|---|
@@ -224,7 +444,7 @@ Who owns the policy matters. Transferring a policy to an irrevocable life insura
 | **Premiums** | Qualified long-term care premiums count as medical expenses, up to age-based limits (indexed), subject to the 7.5% of AGI floor; self-employed individuals can deduct them above the line |
 | **Benefits** | Generally tax-free up to a per diem limit (indexed) or the actual cost of care |
 
-### Umbrella Liability Policies
+### Umbrella Liability Policies {/* #umbrella-liability-policies */}
 
 | Feature | Detail |
 |---|---|
@@ -234,11 +454,11 @@ Who owns the policy matters. Transferring a policy to an irrevocable life insura
 
 ---
 
-## Legal Ownership of Assets and Beneficiary Designations
+## Legal Ownership of Assets and Beneficiary Designations {/* #legal-ownership-of-assets-and-beneficiary-designations */}
 
 How an asset is titled decides three things at death: who receives it, whether it goes through probate, and how much of it is included in the gross estate (and therefore gets a new basis). For 2026, the basic exclusion amount is \$15,000,000 per person, fixed by OBBBA for 2026 and indexed after that (\$15,480,000 for 2027), and portability lets a surviving spouse use the deceased spouse's unused exclusion. With exclusions that large, most clients owe no estate tax, so ownership planning usually turns on income tax basis, probate, and making sure assets reach the intended people. The estate and gift tax system itself is covered in [Gift Taxation](/tcp/gift-taxation).
 
-### Forms of Ownership
+### Forms of Ownership {/* #forms-of-ownership */}
 
 | Ownership Type | Key Features | Included in the Decedent's Gross Estate |
 |---|---|---|
@@ -254,9 +474,26 @@ Inherited property generally takes a basis equal to its FMV at the date of death
 
 :::
 
-### Beneficiary Designations
+<MultipleChoice>
 
-Beneficiary designations on retirement accounts, life insurance, and payable-on-death or transfer-on-death accounts **override** the will. If a client's will leaves everything to the children but the IRA beneficiary form still names a former spouse, the former spouse receives the IRA.
+Kai and Kai's brother bought land for \$200,000 as joint tenants with right of survivorship. Kai paid the entire price. When Kai dies, the land is worth \$800,000, and it passes to the brother without probate. What amount is included in Kai's gross estate?
+
+- \$0
+  > Survivorship property avoids probate, but it is still included in the gross estate. Probate and estate inclusion are separate questions.
+- \$200,000
+  > This includes the price Kai paid. The gross estate includes property at its fair market value at death.
+- \$400,000
+  > This applies the rule for spouses, who include half no matter who paid. For other joint tenants, inclusion follows each owner's contribution to the price.
+- [o] \$800,000
+  > For joint tenants who are not spouses, the estate includes the property's value in proportion to the decedent's contribution. Kai paid the whole price, so all \$800,000 is included.
+
+Joint tenancy with right of survivorship passes Kai's interest to the brother automatically, without probate, but the land is still part of Kai's gross estate. Because the joint tenants are not spouses, the amount included depends on who paid for the property. Kai furnished the whole \$200,000, so the full \$800,000 value at death is included, and the brother takes an \$800,000 basis in the land.
+
+</MultipleChoice>
+
+### Beneficiary Designations {/* #beneficiary-designations */}
+
+Beneficiary designations on retirement accounts, life insurance, and payable-on-death or transfer-on-death accounts **override** the will. If a client's will leaves everything to the children but the 401(k) beneficiary form still names a former spouse, the former spouse receives the account. (Federal law governs employer plans, so the form controls. For IRAs and life insurance, many states revoke a former spouse's designation automatically at divorce, but no client should rely on that instead of updating the form.)
 
 | Asset | Passes Under |
 |---|---|
@@ -274,9 +511,36 @@ A common planning mistake is failing to update beneficiary designations after ma
 
 :::
 
+<MultipleChoice>
+
+Pat, a widow, dies in 2027. Her will leaves all of her property to her two children in equal shares. At her death, Pat owns the following:
+
+| Asset | Value |
+|---|---:|
+| Residence, titled in Pat's name alone | \$600,000 |
+| Brokerage account with a TOD designation to her niece | 250,000 |
+| Traditional IRA naming Pat's estate as beneficiary | 300,000 |
+| Life insurance policy on Pat's life naming her son as beneficiary | 400,000 |
+| Bank account payable on death to her daughter | 50,000 |
+
+What is the total value of the property that passes under Pat's will?
+
+- \$600,000
+  > This leaves out the IRA. A beneficiary designation decides who receives the account, and Pat named her estate, so the IRA passes under the will.
+- [o] \$900,000
+  > The residence and the IRA payable to Pat's estate pass under the will; the TOD, POD, and insurance designations name other people.
+- \$1,200,000
+  > This lets the will override the TOD and POD designations. Accounts with those designations pass to the named person outside the will.
+- \$1,600,000
+  > This adds every asset, including the life insurance. Proceeds payable to a named beneficiary pass under the policy, not the will.
+
+Property passes under the will only if nothing else directs it. The residence, in Pat's name alone, has no survivorship or designation, so it passes under the will. The IRA passes by its beneficiary designation, but the designated beneficiary is Pat's estate, so it goes through probate and is distributed under the will. The brokerage account, bank account, and insurance go to the niece, daughter, and son. The total under the will is \$600,000 + \$300,000 = \$900,000. Naming the estate as an IRA beneficiary is usually a mistake: it puts the IRA through probate, and an estate is not a designated beneficiary, so it often must empty the account faster than the children could have.
+
+</MultipleChoice>
+
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Concept |
 |---|---|

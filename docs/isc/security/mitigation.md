@@ -1,3 +1,7 @@
+---
+uid: isc-mitigation
+---
+
 # Security Mitigation
 
 The previous chapter described who attacks and how. This one describes the defenses. No single control stops every attack, so organizations combine people, processes, and technology in layers, each designed to **prevent, detect, or correct** a security event. A CPA evaluating a security program needs to know what each control does, which threat it answers, and whether it fits the situation.
@@ -6,9 +10,9 @@ The chapter starts with protecting networks and remote access, then vulnerabilit
 
 ---
 
-## Protecting Networks and Remote Access
+## Protecting Networks and Remote Access {/* #protecting-networks-and-remote-access */}
 
-### Segmentation and Isolation
+### Segmentation and Isolation {/* #segmentation-and-isolation */}
 
 **Network segmentation** divides a network into smaller zones, each with its own access rules. If an attacker gets into one zone, segmentation keeps them from moving freely to the others (lateral movement).
 
@@ -21,11 +25,45 @@ The chapter starts with protecting networks and remote access, then vulnerabilit
 
 **Example:** **Kingfisher Industries** separates its finance systems from the network on its manufacturing floor. When malware infects a machine on the factory network, segmentation keeps it from spreading to the systems that hold financial data.
 
-### Virtual Private Networks (VPNs)
+<MultipleChoice>
+
+Bear Co. is launching a customer ordering website. The web server must accept connections from anyone on the internet, and it reads from a database server that holds customer and order data. Bear wants to limit the damage if an attacker takes control of the web server. Where should Bear place the web server and the database server, respectively?
+
+- Internal network; internal network
+  > With the web server on the internal network, internet traffic has to be let into the internal network, and an attacker who takes over the web server is already inside, next to the database.
+- DMZ; DMZ
+  > The DMZ is for services the public must reach. The database server needs to talk only to the web server, so putting it in the DMZ exposes customer data to the same risks as the web server.
+- [o] DMZ; internal network
+  > A public-facing web server belongs in the DMZ, a perimeter network between the internet and the internal network. The database stays inside, so an attacker who takes over the web server still has to get past another firewall to reach the data.
+- Air-gapped network; internal network
+  > An air gap is complete physical isolation from other networks. An air-gapped web server could not accept connections from the internet at all.
+
+A DMZ (demilitarized zone) is a separate network segment for services the public must reach, such as web and email servers. Firewalls let internet traffic reach only the DMZ and let the web server reach the internal database only through the connection it needs. If the web server is compromised, segmentation keeps the attacker from moving freely to the systems that hold the data, which is why the database server stays on the internal network.
+
+</MultipleChoice>
+
+### Virtual Private Networks (VPNs) {/* #virtual-private-networks-vpns */}
 
 A **virtual private network (VPN)** creates an encrypted tunnel across a public network, usually the internet. A **remote access VPN** connects an individual user, such as an employee working from home, to the organization's network. A **site-to-site VPN** connects two whole networks, such as headquarters and a branch office. VPN security depends on strong encryption protocols (such as IPsec or TLS), multi-factor authentication for every VPN login, prompt removal of departed users, and attention to **split tunneling**, a setting that lets a connected device reach the internet directly instead of through the corporate network, bypassing corporate defenses.
 
-### Wireless Network Security
+<MultipleChoice>
+
+Kingfisher Industries' employees who work from home connect to its network through a remote access VPN that uses TLS and requires multi-factor authentication. To save bandwidth, IT configures the VPN so that only traffic bound for corporate systems goes through the encrypted tunnel, while employees' other web browsing goes straight to the internet from their home connections. Which risk does this configuration create?
+
+- Corporate data crosses the internet without encryption
+  > Traffic bound for corporate systems still goes through the encrypted tunnel. Only the employees' other browsing leaves the tunnel.
+- [o] Web browsing bypasses the corporate network's defenses
+  > This is split tunneling. Browsing that goes straight to the internet skips the corporate web filtering and monitoring, so a laptop infected while browsing can then carry the malware through the tunnel into the network.
+- Former employees keep their VPN access after they leave
+  > Removing departed users is a separate VPN control. The routing setting does not affect who can log in.
+- A stolen password alone is enough to log in to the VPN
+  > The VPN requires multi-factor authentication, so a password alone is not enough. The routing setting does not change that.
+
+The setting described is split tunneling: a connected device reaches the internet directly instead of through the corporate network. It saves bandwidth, but the traffic that leaves the tunnel never passes through the organization's web filters, intrusion prevention, or monitoring, even though the same device is connected to the corporate network at the same time. Organizations that allow it usually compensate with endpoint protections that travel with the device; otherwise, they send all traffic through the tunnel.
+
+</MultipleChoice>
+
+### Wireless Network Security {/* #wireless-network-security */}
 
 Wireless signals pass through walls, so wireless networks need extra protection:
 
@@ -34,7 +72,24 @@ Wireless signals pass through walls, so wireless networks need extra protection:
 - **Separate guest networks**, which keep visitors off the corporate network.
 - **Hidden network names (SSIDs)** and **MAC address filtering**, which add a little obscurity but are easily defeated (device addresses can be spoofed), so they should never be the main control.
 
-### Endpoint Security
+<MultipleChoice>
+
+Polar Inc.'s office Wi-Fi uses WPA2 with one shared password that has not changed in three years. To tighten security, the network administrator hides the network name (SSID) and turns on MAC address filtering so that only registered devices can connect. A consultant says these steps add little. Which change would most improve the security of Polar's wireless network?
+
+- [o] Using WPA3 with 802.1X authentication of each user
+  > WPA3 is the current, stronger encryption standard, and 802.1X makes each user or device authenticate to a central server, so access no longer depends on one shared password and can be removed person by person.
+- Hiding the name of the guest network as well
+  > A hidden network name is easy to discover, because devices that connect still send it. It adds obscurity, not protection.
+- Registering the MAC address of every visitor's laptop and phone
+  > MAC address filtering is easily defeated, because an attacker can copy a registered device's address. More registrations add administration, not security.
+- Moving the access points away from the building's outside walls
+  > This reduces how far the signal reaches outside, but anyone within range who knows the shared password can still connect.
+
+Hidden network names and MAC address filtering add a little obscurity but are easily defeated, so they should never be the main wireless control. Polar's real weaknesses are an older encryption standard and a single password known to everyone who has worked there in three years. Moving to WPA3 and requiring 802.1X authentication fixes both: traffic is better protected, and each person's access can be granted and revoked individually. A separate guest network then keeps visitors off the corporate network.
+
+</MultipleChoice>
+
+### Endpoint Security {/* #endpoint-security */}
 
 **Endpoint security** protects the individual devices (laptops, desktops, phones, and servers) that connect to the network:
 
@@ -46,13 +101,13 @@ Wireless signals pass through walls, so wireless networks need extra protection:
 | **Device encryption** | Protects stored data if the device is lost or stolen |
 | **Mobile device management (MDM)** | Enforces security settings on mobile devices and allows remote wipe |
 
-### System Hardening
+### System Hardening {/* #system-hardening */}
 
 **System hardening** shrinks a system's attack surface by removing everything it does not need: disabling unused services and ports, removing default accounts and changing default passwords, uninstalling unneeded software, restricting administrator rights, turning on logging, and applying a secure configuration baseline such as the CIS Benchmarks.
 
 **Example:** **Polar Inc.** builds every new server from a hardened image that disables non-essential services, removes default accounts, and applies current patches before the server is connected to the production network.
 
-### Intrusion Detection and Prevention
+### Intrusion Detection and Prevention {/* #intrusion-detection-and-prevention */}
 
 | Feature | Intrusion Detection System (IDS) | Intrusion Prevention System (IPS) |
 |---|---|---|
@@ -69,9 +124,26 @@ An IDS **detects and alerts**, so it is a detective control. An IPS **detects an
 
 :::
 
+<MultipleChoice>
+
+Kingfisher Industries is choosing between an intrusion detection system (IDS) and an intrusion prevention system (IPS). It wants a device that sits directly in the path of traffic entering its network and automatically drops traffic matching known attack signatures before the traffic reaches its servers. Kingfisher accepts that the device will sometimes block legitimate traffic. Which device should Kingfisher install, and how is that device primarily classified, respectively?
+
+- IDS; detective control
+  > An IDS is detective, but it watches a copy of the traffic and only raises alerts. It cannot drop traffic before it reaches the servers.
+- IDS; preventive control
+  > An IDS detects and alerts; it does not block anything. It neither meets Kingfisher's requirement nor counts as a preventive control.
+- IPS; detective control
+  > An IPS does detect attacks, but because it blocks them before they reach the servers, its primary classification is preventive.
+- [o] IPS; preventive control
+  > An IPS sits inline and automatically blocks traffic that matches attack signatures, stopping the attack before it succeeds, which makes it a preventive control.
+
+An IDS is passive: it watches a copy of the traffic and alerts people to investigate, so it is a detective control. An IPS is inline: it detects suspicious traffic and blocks it automatically, so it is a preventive control. The price of automatic blocking is the risk of false positives that stop legitimate traffic, which Kingfisher has accepted.
+
+</MultipleChoice>
+
 ---
 
-## Vulnerability Management
+## Vulnerability Management {/* #vulnerability-management */}
 
 **Vulnerability management** is the ongoing process of finding, ranking, and fixing security weaknesses in systems and software. Its purpose is to shrink the window in which an attacker can exploit a known weakness. It runs as a cycle:
 
@@ -100,9 +172,26 @@ Two public resources help organizations prioritize. **CVE (Common Vulnerabilitie
 
 Most vulnerabilities are fixed by applying a vendor's patch, so vulnerability management depends on a sound patch management process, described in the [Change Management](../information-systems/change-management.md) chapter. A breach through a vulnerability whose patch had been available for weeks is a classic exam scenario. A good policy sets deadlines by severity, such as applying critical patches within days.
 
+<MultipleChoice>
+
+Bear Co.'s IT team scans every server in its asset inventory each week, patches critical findings within 7 days, and runs a follow-up scan to confirm each fix. An attacker breached Bear through a critical vulnerability in a file-sharing server that the marketing department set up on its own two years ago and never reported to IT. The server is not in the asset inventory. Which step of Bear's vulnerability management cycle failed?
+
+- [o] Discovering the assets that need protecting
+  > The server was never in the inventory, so it was never scanned, prioritized, or patched. Vulnerability management cannot protect an asset the organization does not know about.
+- Scanning the assets for known vulnerabilities
+  > Bear scanned every inventoried server each week. The scans missed this server because it was never identified as an asset, which is an earlier step.
+- Prioritizing each finding by severity and importance
+  > No scan ever reported a finding on this server, so there was nothing to prioritize.
+- Verifying that each fix worked
+  > Verification follows remediation. This vulnerability was never found or fixed, so there was nothing to verify.
+
+Vulnerability management runs as a cycle: discover assets, scan them, assess and prioritize the findings, remediate, and verify. Each step depends on the one before it, and discovery comes first because you cannot scan what you do not know about. Systems set up without IT's knowledge defeat an otherwise sound process; discovery tools that look for unknown devices on the network help close the gap.
+
+</MultipleChoice>
+
 ---
 
-## Layered Security and Defense in Depth
+## Layered Security and Defense in Depth {/* #layered-security-and-defense-in-depth */}
 
 **Defense in depth** uses several layers of different controls so that if one layer fails, others still protect the asset. No single control is trusted to do the job alone. Controls in the layers come in three broad types:
 
@@ -128,9 +217,26 @@ graph TD
 
 Defense in depth does not mean repeating the same control. Two firewalls from the same vendor with the same rules add little; a firewall plus encryption plus monitoring adds a great deal, because each fails in a different way.
 
+<MultipleChoice>
+
+Panda Industries protects the database that holds its customers' payment data with a perimeter firewall. If the firewall were misconfigured or bypassed, nothing else would stand between an attacker and the data. The security manager has budget for one more measure and wants the one that best applies defense in depth. Which measure should she choose?
+
+- A second firewall from the same vendor, with the same rules
+  > Two firewalls with the same rules fail in the same way. An attack that gets through one gets through the other, so the second adds little.
+- [o] Encryption of the customer data in the database
+  > Encryption protects the data itself and fails in a different way from a firewall, so an attacker who gets past the perimeter still faces data that is unreadable without the keys.
+- Stricter rules on the existing perimeter firewall
+  > Tightening the firewall improves a layer that already exists. If that layer is bypassed, the data is still unprotected.
+- A standby firewall that takes over if the first one fails
+  > A standby firewall keeps the perimeter running if the first one breaks down. It adds availability to the same layer, not a new layer of protection.
+
+Defense in depth uses several layers of different controls, so that the failure of one does not expose the asset. Repeating or strengthening the same control adds less than adding a control that fails in a different way. Encrypting the data adds a layer at the center of the model, around the data itself, behind the perimeter.
+
+</MultipleChoice>
+
 ---
 
-## Least Privilege, Zero Trust, Allowlisting, and Need to Know
+## Least Privilege, Zero Trust, Allowlisting, and Need to Know {/* #least-privilege-zero-trust-allowlisting-and-need-to-know */}
 
 These principles govern who gets access to what:
 
@@ -145,7 +251,24 @@ Least privilege and need to know are close cousins. Least privilege limits the *
 
 Allowlisting is the opposite of a **denylist** (blacklist), which blocks known-bad items and lets everything else through. A denylist cannot stop malware it has never seen; an allowlist can, because anything not on the approved list is blocked by default.
 
-### Zero Trust
+<MultipleChoice>
+
+Polar Inc.'s antivirus software blocks programs that match its list of known malware, but a new strain of ransomware that no vendor had yet identified recently ran on several of its workstations. Polar wants to make sure that no program can run on a workstation unless IT has approved it in advance. Which approach meets this goal?
+
+- [o] Allowlisting
+  > An allowlist permits only explicitly approved programs. Anything not on the list, including malware no one has seen before, is blocked by default.
+- Denylisting
+  > A denylist blocks known-bad programs and lets everything else run. That is how Polar's antivirus already works, and it is why the new strain got through.
+- Least privilege
+  > Least privilege limits the level of access users and systems receive. It does not decide which programs are allowed to run.
+- Need to know
+  > Need to know limits which information a person can see. It does not control which programs run on a workstation.
+
+The difference between the two list approaches is the default. A denylist allows everything not known to be bad, so it cannot stop malware it has never seen. An allowlist denies everything not explicitly approved, so new malware is blocked simply because it is not on the list. Application allowlisting is the control that meets Polar's goal.
+
+</MultipleChoice>
+
+### Zero Trust {/* #zero-trust */}
 
 Traditional security drew a hard perimeter and trusted everyone inside it, sometimes called the "castle and moat" approach. Once an attacker crossed the moat, they could move freely. **Zero trust** drops the idea of a trusted inside. It rests on three ideas:
 
@@ -155,9 +278,26 @@ Traditional security drew a hard perimeter and trusted everyone inside it, somet
 
 Zero trust is an approach to architecture, not a product you can buy. If a scenario describes verifying every access request regardless of whether the user is inside or outside the corporate network, the principle is zero trust.
 
+<MultipleChoice>
+
+Grizzly Inc. is redesigning its network on zero trust principles. Its employees work both in its offices and from home, and its IT staff administer the servers. Which of the following practices would the new design include?
+
+- Strong VPN encryption, so that remote users can be trusted like users in the office
+  > Zero trust trusts no network location, inside or out. Making remote users as trusted as office users keeps the old idea of a trusted inside.
+- A hardened perimeter firewall, with fewer checks on traffic already inside the network
+  > That is the "castle and moat" approach zero trust replaces. Once an attacker crossed the perimeter, traffic inside would face little scrutiny.
+- Permanent administrator rights for IT staff, so that they can respond quickly
+  > Zero trust grants the minimum access for the minimum time. Standing administrator rights give an attacker who steals an IT account everything at once.
+- [o] Verification of the user's identity and device health on each request
+  > Verifying explicitly means authenticating and authorizing every request using all available signals, such as identity, device health, and location, whether the user is in the office or at home.
+
+Zero trust rests on three ideas: verify explicitly, use least privilege, and assume breach. No user, device, or network location is trusted by default, so each request is checked on its own merits. The other three practices each trust something zero trust does not: a network location, the perimeter, or an account that keeps broad rights it needs only occasionally.
+
+</MultipleChoice>
+
 ---
 
-## Technology Acceptable Use Policies
+## Technology Acceptable Use Policies {/* #technology-acceptable-use-policies */}
 
 A **technology acceptable use policy (AUP)** sets the rules for how employees and other users may use the organization's technology: computers, networks, email, internet access, and mobile devices. It sets clear expectations, reduces security and legal risk, supports compliance, and gives the organization a basis for discipline when the rules are broken.
 
@@ -170,7 +310,7 @@ A **technology acceptable use policy (AUP)** sets the rules for how employees an
 | **Monitoring** | Notice that the organization may monitor use of its systems |
 | **Consequences** | Discipline for violations |
 
-### BYOD and Mobile Devices
+### BYOD and Mobile Devices {/* #byod-and-mobile-devices */}
 
 The blueprint asks specifically about mobile technology and **bring your own device (BYOD)** policies, which govern personal devices used for work. The organization controls these devices less, so the policy has to compensate:
 
@@ -184,9 +324,28 @@ The blueprint asks specifically about mobile technology and **bring your own dev
 
 **Example:** **Illini Entertainment** lets employees read email on personal phones only if they enroll in its MDM system, use at least a six-digit passcode, and keep encryption on. Company data is wiped remotely if the phone is reported lost or the employee leaves.
 
+Containerization also makes a **selective wipe** possible: when a phone is lost or its owner leaves, the organization erases the work container and leaves the owner's photos, messages, and apps alone. That answers the main privacy objection employees raise to enrolling a personal device.
+
+<MultipleChoice>
+
+Bear Co. lets employees read work email and files on their personal phones. Many employees refuse to enroll their phones in Bear's mobile device management system, because they fear Bear could read their personal messages or erase their family photos when they leave. Bear wants to be able to erase its data from any phone that is lost or whose owner leaves the company. Which policy response best meets both concerns?
+
+- Requiring a six-digit passcode and encryption on every phone
+  > A passcode and encryption protect data on a lost phone, but they give Bear no way to erase its data when an employee leaves.
+- Erasing the entire phone whenever it is lost or its owner leaves
+  > A full wipe protects Bear's data but destroys the employee's personal photos and messages, the very concern that keeps employees from enrolling.
+- [o] Keeping work data in a managed container that Bear can wipe alone
+  > Containerization separates work data from personal data, so Bear can erase the work container from a lost phone or a departing employee's phone without touching personal content.
+- Requiring a minimum operating system version before granting access
+  > A minimum operating system version addresses outdated, insecure devices. It does not let Bear erase its data or reassure employees about their privacy.
+
+BYOD policies must protect the organization's data on devices it does not own while respecting the owner's privacy. Containerization keeps work email, files, and approved apps in a separate, managed space. The organization controls only that space: it can require a passcode for it, encrypt it, and wipe it remotely, while the employee's personal data stays out of reach. The policy should also say plainly what the organization can and cannot see or erase.
+
+</MultipleChoice>
+
 ---
 
-## COSO Frameworks for Cyber Risk
+## COSO Frameworks for Cyber Risk {/* #coso-frameworks-for-cyber-risk */}
 
 The blueprint asks how the COSO frameworks can be used to assess cyber risks and controls. The References limit any COSO task to the two COSO guides they list. The one written for this task is *Managing Cyber Risk in a Digital Age* (2019), which applies the five components of COSO's 2017 enterprise risk management (ERM) framework to cyber risk; the other, *Enterprise Risk Management for Cloud Computing*, is covered in the [IT Infrastructure](../information-systems/it-infrastructure.md) chapter. The point is that cyber risk is a business risk, managed with the same discipline as any other, and not just an IT problem.
 
@@ -200,9 +359,26 @@ The blueprint asks how the COSO frameworks can be used to assess cyber risks and
 
 You will also meet COSO's *Internal Control - Integrated Framework* (2013) on this exam, by way of the Trust Services Criteria: their common criteria restate its 17 principles, grouped under its five components (control environment, risk assessment, control activities, information and communication, and monitoring activities). Those components apply to cybersecurity controls just as they apply to financial reporting controls, and one of the principles specifically calls for general controls over technology. Using COSO lets management and auditors evaluate cyber risk with a structure they already know.
 
+<MultipleChoice>
+
+Bear Co. uses COSO's *Managing Cyber Risk in a Digital Age* to assess its cyber risk. While setting its strategy for expanding into online sales, Bear's board decides how much cyber risk the company is willing to accept in pursuing that strategy. Under the enterprise risk management components that the guide applies, which component does this decision fall under?
+
+- Governance and culture
+  > Governance and culture covers the board's oversight of cyber risk and a culture in which security is everyone's job. The board is the one acting here, but defining risk appetite while setting strategy belongs to another component.
+- [o] Strategy and objective-setting
+  > This component covers considering cyber risk when setting strategy and defining how much risk the organization will accept, its risk appetite.
+- Performance
+  > Performance covers identifying, assessing, and prioritizing individual cyber risks and choosing responses, work that happens within the risk appetite already set.
+- Information, communication, and reporting
+  > This component covers getting cyber risk information to the right people, including reporting to the board. It does not set the appetite.
+
+The guide applies the five components of COSO's enterprise risk management framework to cyber risk. Defining risk appetite, the amount of risk the organization will accept in pursuit of its strategy, belongs to strategy and objective-setting. The component depends on what the activity is, not on who carries it out, so a board decision can fall outside governance and culture.
+
+</MultipleChoice>
+
 ---
 
-## Preventive, Detective, and Corrective Controls
+## Preventive, Detective, and Corrective Controls {/* #preventive-detective-and-corrective-controls */}
 
 Controls are also classified by **when** they act relative to a security event:
 
@@ -231,9 +407,26 @@ A single control can play more than one role. Anti-malware software **prevents**
 
 **Example:** **Bear Co.** suffers a ransomware attack. Its preventive controls (email filtering and the firewall) fail to stop the phishing email. Its detective controls (EDR and a security information and event management, or SIEM, system) spot the mass encryption within minutes, and its corrective controls (isolating the affected machines and restoring from backups) limit the data loss to less than an hour of transactions.
 
+<MultipleChoice>
+
+Bear Co.'s anti-malware software has just flagged ransomware files on three workstations. Before investigating how the malware got in, the security team wants to stop the files from running and spreading to other machines. Which control should the team use, and how is it classified, respectively?
+
+- Hardening the workstations; preventive
+  > Hardening shrinks the attack surface before an attack. The malware is already on the workstations, so a preventive control is too late to contain it.
+- Analyzing the workstations' logs in the SIEM; detective
+  > Log analysis can show how the malware arrived and where else it went, which helps the investigation, but it does not stop the files from running or spreading.
+- Quarantining the infected files; detective
+  > The anti-malware software's detection has already happened. Quarantining is the response that limits the damage, so it is corrective, not detective.
+- [o] Quarantining the infected files; corrective
+  > Quarantining isolates the malicious files so they cannot run or spread. It acts after the malware has arrived, to limit the damage, which makes it corrective.
+
+Preventive controls act before an event (hardening, firewalls, IPS), detective controls find an event during or after it (IDS, log analysis), and corrective controls limit the damage and restore operations afterward (quarantining, patches, restoring from backups). Anti-malware software plays all three roles, but the action asked for here, isolating files already found, is corrective.
+
+</MultipleChoice>
+
 ---
 
-## Identification and Authentication
+## Identification and Authentication {/* #identification-and-authentication */}
 
 **Identification** is claiming an identity, such as entering a username. **Authentication** is proving the claim. Together they come before any decision about what the user may do.
 
@@ -261,9 +454,26 @@ Biometric systems are judged by their error rates. The **false acceptance rate (
 
 **Example:** **Illini Security** requires a password (something you know) and a fingerprint (something you are) to reach its financial reporting system. A stolen password alone is no longer enough.
 
+<MultipleChoice>
+
+Kingfisher Industries wants to require multi-factor authentication for access to its treasury system. Which of the following combinations of credentials qualifies?
+
+- [o] A smart card and a PIN
+  > A smart card is something you have and a PIN is something you know, so the combination uses two different categories of factor.
+- A password and a PIN
+  > A password and a PIN are both something you know. Two credentials from the same category are still one factor.
+- A fingerprint scan and a facial scan
+  > Both are biometrics, something you are. Two traits from the same category do not make the login multi-factor.
+- A password and the answer to a security question
+  > Both are something you know, so an attacker who learns them both, as through phishing, gets in.
+
+Multi-factor authentication requires factors from at least two different categories: something you know (knowledge), something you have (possession), and something you are (inherence). Adding a second credential from the same category makes logging in more tedious without adding a factor. Only the smart card and PIN combine two categories.
+
+</MultipleChoice>
+
 ---
 
-## Authorization Models
+## Authorization Models {/* #authorization-models */}
 
 Once a user is authenticated, **authorization** decides what that user may access and do. The blueprint names three models:
 
@@ -296,9 +506,43 @@ DAC is the most flexible but the least controlled, because each owner can grant 
 
 Choosing a model is only the start. **Identity and access management (IAM)** keeps access right over time: access is **provisioned** only on an approved request, **reviewed** periodically by managers or system owners to confirm it is still needed, changed when people move jobs, and **removed** promptly when they leave. Administrator and other **privileged accounts** get tighter treatment: separate accounts used only for administrative work, MFA, logging of what they do, and access granted only for the time it is needed. These lifecycle steps are the access controls a service auditor most often tests, as the [Security Testing](./security-testing.md) chapter shows.
 
+<MultipleChoice>
+
+A defense contractor stores design documents in a system that gives each document a classification label (Confidential, Secret, or Top Secret) and each user a clearance. The system grants access only when a user's clearance is at least as high as the document's label, and neither users nor the owners of documents can change labels or give anyone else access. Which authorization model does the system use?
+
+- Discretionary access control
+  > Under discretionary access control, the owner of each resource decides who may use it. Here owners cannot grant access to anyone.
+- [o] Mandatory access control
+  > Mandatory access control enforces a central policy by comparing users' clearances with the classification labels on data, as this system does.
+- Role-based access control
+  > Role-based access control attaches permissions to job roles. Here access depends on clearances and labels, not on a person's role.
+- Single sign-on
+  > Single sign-on is an authentication technique that lets one login reach many applications. It decides how users prove who they are, not what they may access.
+
+Authorization decides what an authenticated user may access. Under mandatory access control, the system compares security labels on users (clearances) with labels on data (classifications) and enforces the result; no user or owner can override it. That strictness suits military and government settings, while most businesses use role-based access control and small, flexible environments use discretionary access control.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. uses role-based access control in its payroll system, and payroll clerks can change employees' bank details. The clerks work from 8 a.m. to 6 p.m. on weekdays, but the system can be reached at any hour from the corporate network, including over the VPN. Polar is concerned that an attacker who steals a clerk's password could change bank details overnight or on a weekend, when no one is watching. Which control best addresses this concern?
+
+- An access control list on the payroll system's data files
+  > An access control list states who may access a resource. The clerks are supposed to have access, so an attacker using a clerk's password passes the list.
+- A badge reader on the door of the payroll office
+  > A physical barrier keeps people out of the room, but the system can be reached over the VPN, so an attacker would not need to enter the office.
+- Discretionary access control, with the payroll manager granting access
+  > Switching to a model in which an owner grants access does not stop an attacker who holds a password the owner has already approved, and it gives up the central control of the role-based model.
+- [o] Account restrictions allowing sign-ins only in working hours
+  > Account restrictions limit when and how an account can be used. Blocking clerk sign-ins outside working hours means a stolen password cannot be used overnight or on weekends.
+
+The role-based model decides what a clerk may do; the controls that implement it decide how, when, and where. Account restrictions, such as allowed sign-in hours, session limits, and lockout after failed attempts, narrow the window in which a stolen credential works. An access control list cannot tell a clerk from an attacker using the clerk's password, and a physical barrier does not stop remote access.
+
+</MultipleChoice>
+
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Takeaway |
 |---|---|
@@ -314,7 +558,7 @@ Choosing a model is only the start. **Identity and access management (IAM)** kee
 
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 1. **Kingfisher Industries**' security team proposes that every user, in the office or remote, must authenticate and be authorized for each resource they use, with no trust based on network location. Which principle is this, and how does it differ from the traditional approach?
 

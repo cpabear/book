@@ -1,7 +1,8 @@
 ---
+uid: aud
 id: index
 slug: /aud
-title: AUD
+title: Auditing and Attestation (AUD)
 ---
 
 # Auditing and Attestation (AUD)
@@ -20,7 +21,7 @@ Core sections can be scheduled year-round, apart from the July 2027 pause descri
 
 ---
 
-## The Exam at a Glance
+## The Exam at a Glance {/* #the-exam-at-a-glance */}
 
 The AICPA blueprint divides AUD's content into four areas:
 
@@ -33,7 +34,7 @@ The AICPA blueprint divides AUD's content into four areas:
 
 The blueprint also sets how much of the exam tests each skill level: Remembering and Understanding 30-40%, Application 30-40%, Analysis 15-25%, and Evaluation 5-15%. In practice, that means you need to know the rules, but most of your points come from applying them to a fact pattern. Questions tell you whether the entity is an issuer or a nonissuer and which kind of engagement is involved ("an audit of an issuer," "a review engagement," "a compilation engagement"), so read those words first.
 
-### What the 2027 Blueprint Changes
+### What the 2027 Blueprint Changes {/* #what-the-2027-blueprint-changes */}
 
 This book is written for the **2027 CPA Exam Blueprints**, which take effect January 1, 2027. For AUD, the AICPA says the revisions are not intended to change the nature or scope of the section in any significant way. Four representative tasks in Area III were reworded:
 
@@ -56,7 +57,7 @@ For a section-by-section summary, see the [2027 blueprint guide](/blueprint/2027
 
 ---
 
-## How This Section Is Organized
+## How This Section Is Organized {/* #how-this-section-is-organized */}
 
 The pages follow the order of an actual engagement, which is also the order of the blueprint.
 
@@ -72,7 +73,7 @@ The pages follow the order of an actual engagement, which is also the order of t
 
 ---
 
-## Standards You Will Use
+## Standards You Will Use {/* #standards-you-will-use */}
 
 | Abbreviation | Full name | Applies to |
 |---|---|---|
@@ -91,7 +92,7 @@ The single most useful habit on AUD is to ask which entity type the question des
 
 ---
 
-## How to Study This Section
+## How to Study This Section {/* #how-to-study-this-section */}
 
 Start with ethics. Independence and the threats-and-safeguards approach show up in planning, evidence, and reporting questions, so the rest of the section makes more sense once they are familiar. Then work through the pages in order, because each stage of the audit builds on the one before it.
 

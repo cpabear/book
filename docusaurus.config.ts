@@ -3,13 +3,24 @@ import type { Config } from "@docusaurus/types";
 import type * as Preset from "@docusaurus/preset-classic";
 import remarkMath from "remark-math";
 import rehypeKatex from "rehype-katex";
+import bookRefs from "./plugins/book-refs";
+import remarkMultipleChoice from "./plugins/remark-multiple-choice";
+import { getBookVersion, hasFullGitHistory } from "./plugins/book-version";
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
+
+// The book's version is the date of the commit being built, which on main is
+// the latest merge (see plugins/book-version.ts). It appears in the footer and
+// in refs.json.
+const bookVersion = getBookVersion();
+const repository = "https://github.com/cpabear/book";
+const versionNote = bookVersion.commit
+  ? `Updated <a href="/whats-new">${bookVersion.label}</a> (<a href="${repository}/commit/${bookVersion.commit}">${bookVersion.commit.slice(0, 7)}</a>).`
+  : `Updated <a href="/whats-new">${bookVersion.label}</a>.`;
 
 const config: Config = {
   title: "CPA Bear",
   tagline: "Make the CPA exam bear-able",
-  favicon: "img/favicon.ico",
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
@@ -27,9 +38,15 @@ const config: Config = {
   // Production URL. The site is deployed to Cloudflare Workers (see wrangler.jsonc).
   url: "https://book.cpabear.com",
   baseUrl: "/",
+  customFields: {
+    bookVersion,
+  },
   trailingSlash: false, // Don't add a trailing slash to the end of URLs
 
   onBrokenLinks: "throw",
+  // Links to a heading that does not exist fail the build too. Headings have
+  // fixed IDs (see "Stable References" in AGENTS.md).
+  onBrokenAnchors: "throw",
 
   // Even if you don't use internationalization, you can use this field to set
   // useful metadata like html lang. For example, if your site is Chinese, you
@@ -46,10 +63,19 @@ const config: Config = {
         docs: {
           routeBasePath: "/", // Serve the docs at the site's root,
           sidebarPath: "./sidebars.ts",
+          // Show the whole table of contents: every part stays open, and its
+          // label is a heading rather than a toggle (styled in custom.css).
+          sidebarCollapsible: false,
+          // "Last updated on ..." under each chapter, from git history. Left
+          // off when the clone is shallow, where the dates would be wrong (see
+          // scripts/fetch-git-history.mjs).
+          showLastUpdateTime: hasFullGitHistory(),
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           // editUrl: "https://github.com/cpabear/book/",
-          remarkPlugins: [remarkMath],
+          // remarkMultipleChoice turns <MultipleChoice> questions into the parts
+          // their component reads, and checks them
+          remarkPlugins: [remarkMath, remarkMultipleChoice],
           rehypePlugins: [rehypeKatex],
         },
         blog: false,
@@ -73,10 +99,34 @@ const config: Config = {
     },
   ],
 
-  // Apply the reader's saved text size before the page paints, so chapter text
-  // does not jump after hydration. Keep the key and values in sync with
-  // src/components/TextSize.
   headTags: [
+    // Favicons: the running bear from the navbar logo, in the body text color.
+    // Browsers that take SVG favicons use favicon.svg, which turns light gray
+    // when the system is in dark mode; others use favicon.ico. The ICO link
+    // carries sizes="32x32" so Chrome prefers the SVG. (Docusaurus's own
+    // `favicon` option is unset, because it adds an ICO link without sizes.)
+    {
+      tagName: "link",
+      attributes: { rel: "icon", href: "/img/favicon.ico", sizes: "32x32" },
+    },
+    {
+      tagName: "link",
+      attributes: {
+        rel: "icon",
+        href: "/img/favicon.svg",
+        type: "image/svg+xml",
+      },
+    },
+    {
+      tagName: "link",
+      attributes: {
+        rel: "apple-touch-icon",
+        href: "/img/apple-touch-icon.png",
+      },
+    },
+    // Apply the reader's saved text size before the page paints, so chapter
+    // text does not jump after hydration. Keep the key and values in sync with
+    // src/components/TextSize.
     {
       tagName: "script",
       attributes: {},
@@ -90,8 +140,16 @@ const config: Config = {
     },
   ],
 
-  // Centers wide chapter tables and indents narrow ones (see the module)
-  clientModules: ["./src/clientModules/tableLayout.ts"],
+  // Centers wide chapter tables and indents narrow ones, and scrolls the
+  // sidebar to the current page (see each module)
+  clientModules: [
+    "./src/clientModules/tableLayout.ts",
+    "./src/clientModules/sidebarScroll.ts",
+  ],
+
+  // Checks page uids and heading IDs, and writes refs.json and the /ref/
+  // redirects for the test bank
+  plugins: [bookRefs],
 
   themes: ["@docusaurus/theme-mermaid"],
   markdown: {
@@ -108,8 +166,8 @@ const config: Config = {
       id: "blueprint-2027",
       content:
         'Updated for the 2027 CPA Exam Blueprints. Testing before January 1, 2027? <a href="/blueprint/2027#testing-in-2026">This book still applies.</a>',
-      backgroundColor: "#f7fee7",
-      textColor: "#1a2e05",
+      backgroundColor: "#fef925",
+      textColor: "#1c1e21",
       isCloseable: true,
     },
     mermaid: {
@@ -127,7 +185,8 @@ const config: Config = {
       title: "CPA Bear",
       logo: {
         alt: "CPA Bear Logo",
-        src: "img/cpabear-logo-01.svg",
+        src: "img/cpabear-logo-040.svg",
+        srcDark: "img/cpabear-logo-040-dark.svg",
       },
       items: [
         {
@@ -166,12 +225,9 @@ const config: Config = {
           position: "left",
           label: "TCP",
         },
-        {
-          href: "https://github.com/cpabear/book",
-          label: "GitHub",
-          position: "right",
-        },
-        // Reader text size control (src/components/TextSize)
+        // Reader text size control (src/components/TextSize). The color mode
+        // toggle and the GitHub icon button follow it, from
+        // src/theme/Navbar/ColorModeToggle.
         {
           type: "custom-textSize",
           position: "right",
@@ -188,6 +244,10 @@ const config: Config = {
             {
               label: "About",
               to: "/about",
+            },
+            {
+              label: "What's new",
+              to: "/whats-new",
             },
           ],
         },
@@ -222,7 +282,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} CPA Bear.`,
+      copyright: `Copyright © ${new Date().getFullYear()} CPA Bear. ${versionNote}`,
     },
     prism: {
       theme: prismThemes.github,

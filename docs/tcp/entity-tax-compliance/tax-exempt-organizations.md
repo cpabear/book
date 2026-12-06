@@ -1,12 +1,16 @@
+---
+uid: tcp-tax-exempt-organizations
+---
+
 # Tax-Exempt Organizations
 
 Charities, schools, churches, and other organizations described in **IRC §501(c)(3)** pay no federal income tax on income from their exempt activities, and donors can deduct gifts to them. In return, the Code demands that they be organized and run for exempt purposes and not for the benefit of insiders. The TCP blueprint asks you to recall what it takes to qualify, what can cost an organization its exemption, and which kinds of income are taxed anyway as **unrelated business income**. This chapter follows that sequence and adds the excise taxes that can apply to an exempt organization or its insiders without costing it its exemption.
 
 ---
 
-## Qualifying Under §501(c)(3)
+## Qualifying Under §501(c)(3) {/* #qualifying-under-501c3 */}
 
-### Organizational and Operational Tests
+### Organizational and Operational Tests {/* #organizational-and-operational-tests */}
 
 An organization must pass two tests. The first looks at its governing documents; the second looks at what it actually does.
 
@@ -15,11 +19,28 @@ An organization must pass two tests. The first looks at its governing documents;
 | **Organizational test** | The articles of incorporation, trust instrument, or articles of association must **limit the organization's purposes** to exempt purposes, must not empower it to engage (other than insubstantially) in activities that do not further those purposes, and must dedicate its assets to exempt purposes if it dissolves |
 | **Operational test** | The organization must be **operated exclusively** for exempt purposes, which in practice means its primary activities further those purposes and no more than an insubstantial part of its activities does not |
 
-### Exempt Purposes
+<MultipleChoice>
+
+Bruin Literacy Fund is drafting the articles of incorporation it will file with its Form 1023 to be recognized under §501(c)(3). Which of the following provisions would cause it to fail the organizational test?
+
+- [o] On dissolution, its remaining assets go to its members
+  > The organizational test requires the articles to dedicate the assets to exempt purposes on dissolution. Paying them out to members fails the test.
+- Its purposes are limited to educational and charitable purposes
+  > Limiting the organization's purposes to exempt purposes is exactly what the organizational test requires.
+- It may invest surplus funds in marketable stocks and bonds
+  > Investing funds until they are spent is incidental to the exempt purposes and does not empower the organization to carry on nonexempt activities.
+- It may lobby for literacy laws as an insubstantial activity
+  > Lobbying that is not substantial is allowed, and articles that permit it only to that extent still pass the organizational test.
+
+The organizational test looks only at the governing documents. They must limit the organization's purposes to exempt purposes, must not empower it to engage, other than insubstantially, in activities that do not further those purposes, and must dedicate its assets to exempt purposes when it dissolves, for example by requiring a distribution to another §501(c)(3) organization or to a government for a public purpose. A clause that returns the assets to members fails the test however the organization actually operates.
+
+</MultipleChoice>
+
+### Exempt Purposes {/* #exempt-purposes */}
 
 Section 501(c)(3) lists the qualifying purposes: **religious, charitable, scientific, testing for public safety, literary, educational, fostering national or international amateur sports competition, and preventing cruelty to children or animals.** "Charitable" is broad. It includes relieving the poor, advancing education or religion, and lessening the burdens of government.
 
-### Applying for Recognition
+### Applying for Recognition {/* #applying-for-recognition */}
 
 | Item | Rule |
 |---|---|
@@ -33,9 +54,9 @@ Every §501(c)(3) organization is presumed to be a **private foundation** unless
 
 ---
 
-## Keeping Exempt Status
+## Keeping Exempt Status {/* #keeping-exempt-status */}
 
-### What Can Cost an Organization Its Exemption
+### What Can Cost an Organization Its Exemption {/* #what-can-cost-an-organization-its-exemption */}
 
 | Problem | Rule |
 |---|---|
@@ -52,7 +73,24 @@ The political campaign prohibition is the one rule with no substantiality thresh
 
 :::
 
-### Annual Filing Requirements
+<MultipleChoice>
+
+Panda Charitable Foundation is a §501(c)(3) public charity that has not elected the §501(h) expenditure limits. Which of the following activities can cost Panda its exemption even if Panda does it only once?
+
+- Lobbying for a state literacy bill with 2% of its budget
+  > Lobbying on legislation is allowed as long as it is not a substantial part of the organization's activities, and 2% of its budget is not substantial.
+- Selling advertising in its monthly magazine
+  > Advertising income is unrelated business income, taxed at the corporate rate. It threatens the exemption only if unrelated business becomes a primary activity.
+- Paying its director what similar charities pay
+  > Reasonable pay for services is not private inurement. Only pay above what comparable organizations pay is an excess benefit.
+- [o] Publishing a statement that endorses a candidate
+  > Intervening in a political campaign for or against a candidate is absolutely prohibited, with no substantiality threshold, so a single endorsement can cost the exemption.
+
+A §501(c)(3) organization may lobby on legislation, earn some unrelated business income, and pay reasonable compensation without losing its exemption. Participating or intervening in a campaign for or against a candidate for public office is different: the prohibition is absolute, so a single published endorsement is enough for the IRS to revoke the exemption.
+
+</MultipleChoice>
+
+### Annual Filing Requirements {/* #annual-filing-requirements */}
 
 | Form | Who files |
 |---|---|
@@ -64,13 +102,30 @@ The political campaign prohibition is the one rule with no substantiality thresh
 
 Churches are not required to file the annual information return. An organization whose exemption is automatically revoked must apply again to be recognized.
 
+<MultipleChoice>
+
+Bruin Literacy Fund is a §501(c)(3) public charity. For 2026 its gross receipts are \$180,000, including \$800 from advertising in its newsletter that is unrelated business income, and its total assets at year-end are \$620,000. Which annual information return must Bruin file for 2026, and must it also file Form 990-T, respectively?
+
+- Form 990-EZ; no
+  > Bruin's receipts are under \$200,000, but Form 990-EZ also requires total assets under \$500,000, and Bruin's are \$620,000.
+- Form 990-EZ; yes
+  > This misses both thresholds: Bruin's assets rule out Form 990-EZ, and its gross unrelated business income is under the \$1,000 that requires Form 990-T.
+- [o] Form 990; no
+  > Total assets of \$500,000 or more require Form 990, and Form 990-T is required only with \$1,000 or more of gross unrelated business income.
+- Form 990; yes
+  > Form 990 is right, but Form 990-T is required only when gross unrelated business income is \$1,000 or more, and Bruin's is \$800.
+
+A public charity can file Form 990-EZ only if its gross receipts are under \$200,000 and its total assets are under \$500,000. Bruin's assets exceed the limit, so it files Form 990 even though its receipts are small. Its \$800 of advertising income is unrelated business income, but it is below the \$1,000 of gross unrelated business income that requires Form 990-T, and with the \$1,000 specific deduction it would produce no tax anyway.
+
+</MultipleChoice>
+
 ---
 
-## Excise Taxes That Apply Without Revoking Exemption
+## Excise Taxes That Apply Without Revoking Exemption {/* #excise-taxes-that-apply-without-revoking-exemption */}
 
 Revoking an exemption punishes the whole organization and the people it serves. For several abuses, the Code instead imposes excise taxes, either on the insiders who benefit or on the organization itself.
 
-### Excess Benefit Transactions (§4958)
+### Excess Benefit Transactions (§4958) {/* #excess-benefit-transactions-4958 */}
 
 **Intermediate sanctions** apply when a public charity (or a §501(c)(4) social welfare organization) gives an economic benefit to a **disqualified person**, such as an officer, director, or other insider with substantial influence, that exceeds the value the organization receives in return.
 
@@ -82,7 +137,24 @@ Revoking an exemption punishes the whole organization and the people it serves. 
 
 > **Example:** The executive director of an educational §501(c)(3) organization is paid \$500,000 when comparable positions pay \$300,000. The \$200,000 excess benefit triggers a 25% tax of **\$50,000** on the executive director. If the director does not correct it by repaying the excess, an additional 200% tax of **\$400,000** applies.
 
-### Other Excise Taxes
+<MultipleChoice>
+
+Grizzly Foundation, a §501(c)(3) public charity, pays its executive director, a disqualified person, \$560,000 for the year. Comparable organizations pay \$260,000 for the same position. The board chair, an organization manager, approved the pay knowing that it was an excess benefit transaction. What is the total of the initial excise taxes imposed under §4958 on the executive director and the board chair?
+
+- [o] \$95,000
+  > The \$300,000 excess benefit draws a 25% tax of \$75,000 on the director and a 10% tax on the board chair, capped at \$20,000.
+- \$105,000
+  > This taxes the board chair at the full 10% of \$300,000, or \$30,000. The tax on organization managers is capped at \$20,000 per transaction.
+- \$160,000
+  > This applies the rates to the director's whole \$560,000 of pay. The taxes apply only to the excess benefit, the \$300,000 above what comparable organizations pay.
+- \$695,000
+  > This adds the 200% additional tax of \$600,000. That tax applies only if the excess benefit is not corrected within the taxable period, and it is not an initial tax.
+
+The excess benefit is the \$300,000 by which the pay exceeds the value of the services (\$560,000 - \$260,000). The executive director owes an initial tax of 25% × \$300,000 = \$75,000, and the board chair owes 10% × \$300,000 = \$30,000, limited to \$20,000, for a total of \$95,000. Grizzly itself pays no tax and keeps its exemption; intermediate sanctions fall on the insiders.
+
+</MultipleChoice>
+
+### Other Excise Taxes {/* #other-excise-taxes */}
 
 The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) changed two excise taxes for tax years beginning after December 31, 2025. Both changes have been eligible for TCP testing since July 1, 2026.
 
@@ -95,11 +167,28 @@ The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) changed
 
 Private foundations face their own set of excise taxes, including a tax on net investment income and taxes on self-dealing between the foundation and its insiders.
 
+<MultipleChoice>
+
+Polar University is a private university described in §501(c)(3). In 2026 it has 2,800 tuition-paying students, 2,600 of them in the United States, and its endowment works out to \$2,400,000 per student. Its net investment income for 2026 is \$30,000,000. What amount, if any, of excise tax under §4968 does Polar owe for 2026?
+
+- [o] \$0
+  > The tax applies only to private colleges and universities with at least 3,000 tuition-paying students. Polar has 2,800, so it owes no §4968 tax however large its endowment.
+- \$420,000
+  > This applies the single 1.4% rate of the law before 2026, which reached schools with as few as 500 tuition-paying students. OBBBA raised that threshold to 3,000.
+- \$1,200,000
+  > This uses the 4% rate for endowments of \$750,000 to \$2,000,000 per student. Polar's endowment per student is above that range, and in any case it has too few students to be taxed.
+- \$2,400,000
+  > This applies the 8% rate for endowments above \$2,000,000 per student but skips the size test. The tax reaches only schools with at least 3,000 tuition-paying students.
+
+For tax years beginning after 2025, §4968 applies only to private colleges and universities with at least 3,000 tuition-paying students, more than half of them in the United States, and an endowment of at least \$500,000 per student. Polar meets the endowment test, and 8% would apply to its \$30,000,000 of net investment income if it had 3,000 or more tuition-paying students. With 2,800, it owes nothing.
+
+</MultipleChoice>
+
 ---
 
-## Unrelated Business Income
+## Unrelated Business Income {/* #unrelated-business-income */}
 
-### What Makes Income Unrelated
+### What Makes Income Unrelated {/* #what-makes-income-unrelated */}
 
 An exempt organization pays tax on its **unrelated business taxable income (UBTI)** at the regular corporate rate of 21% (or trust rates, if it is organized as a trust). The purpose is fairness: an exempt organization should not have a tax advantage over a taxable business when it competes in a commercial activity. Income is unrelated business income only if all three elements are present:
 
@@ -111,7 +200,7 @@ An exempt organization pays tax on its **unrelated business taxable income (UBTI
 
 > **Example:** The Bear Museum, an educational §501(c)(3) organization, runs a gift shop. Sales of art books and reproductions of works in its collection further its educational purpose and are not unrelated business income. Regular sales of souvenir apparel and novelty items with no educational connection are unrelated business income.
 
-### Types of Unrelated Business Income
+### Types of Unrelated Business Income {/* #types-of-unrelated-business-income */}
 
 The blueprint asks you to recall the kinds of income that are taxed. The most common are:
 
@@ -122,7 +211,26 @@ The blueprint asks you to recall the kinds of income that are taxed. The most co
 - **All income from S corporation stock** the organization owns, including gain on its sale.
 - An exempt partner's **share of a partnership's unrelated business income**.
 
-### Income Excluded From UBTI
+A lease that covers both real and personal property, such as a furnished building, is split by the share of the rent attributable to the personal property (§512(b)(3)). If that share is 10% or less, it is incidental, and all of the rent is excluded as rent from real property. If it is more than 10% but not more than 50%, the rent attributable to the personal property is unrelated business income and the rest stays excluded. If it is more than 50%, or if the rent depends on the tenant's income or profits, all of the rent is unrelated business income.
+
+<MultipleChoice>
+
+Grizzly Foundation, a §501(c)(3) organization with no debt, leases a building it owns, together with the office furniture and equipment in it, to an unrelated company for \$200,000 a year. Of the rent, \$40,000 is attributable to the furniture and equipment. The rent is a fixed amount, and Grizzly provides no services to the tenant. What amount of the rent is gross unrelated business income?
+
+- \$0
+  > This treats the furniture and equipment rent as incidental. Rent from personal property is incidental only if it is 10% or less of the total, and here it is 20%.
+- \$20,000
+  > This taxes only the personal property rent above 10% of the total. Once the share exceeds 10%, all of the rent attributable to personal property is unrelated business income.
+- [o] \$40,000
+  > The personal property share is 20%, between 10% and 50%, so the \$40,000 attributable to it is unrelated business income and the building rent stays excluded.
+- \$200,000
+  > This taxes all of the rent, which happens only when the personal property share exceeds 50% or the rent depends on the tenant's income or profits.
+
+Rent from real property is excluded from UBTI, and rent from personal property leased with it is excluded too if it is incidental, 10% or less of the total. Here \$40,000 / \$200,000 = 20%, so the personal property rent is unrelated business income, and the \$160,000 attributable to the building is still excluded. In computing UBTI, Grizzly deducts the expenses directly connected with the furniture and equipment, such as their depreciation, and the \$1,000 specific deduction.
+
+</MultipleChoice>
+
+### Income Excluded From UBTI {/* #income-excluded-from-ubti */}
 
 Even when the three-part test is met, most passive investment income is excluded, because it does not involve competing with taxable businesses:
 
@@ -136,7 +244,24 @@ Even when the three-part test is met, most passive investment income is excluded
 
 Certain activities are also excluded entirely: a business in which **substantially all the work is done by volunteers**; a business run primarily for the **convenience** of members, students, patients, or employees (such as a university cafeteria); the sale of **donated merchandise** (such as a thrift shop); **qualified sponsorship payments**, which acknowledge a sponsor without advertising its products; and **bingo** games that are legal where they are played.
 
-### Computing UBTI
+<MultipleChoice>
+
+The Bear Museum, an educational §501(c)(3) organization with no debt, raises money in each of the following ways, and none of the activities is substantially related to its educational purpose. Which one produces unrelated business income?
+
+- [o] A weekly car wash run by paid staff to fund scholarships
+  > The car wash is a trade or business, regularly carried on, and not related to education. Using its profits for scholarships does not make it related.
+- A weekly car wash staffed entirely by unpaid volunteers
+  > A business in which substantially all of the work is done by volunteers is excluded from unrelated business income.
+- A car wash held by paid staff on one weekend each year
+  > An activity held for one weekend a year is not regularly carried on, so its income is not unrelated business income.
+- Rent from leasing its parking lot to a car wash operator
+  > Rent from real property is excluded when the property is not debt-financed and the rent does not depend on the tenant's income or profits.
+
+Income is unrelated business income only if it comes from a trade or business that is regularly carried on and not substantially related to the exempt purpose, and no exclusion applies. The weekly car wash with paid staff meets every element, and the use of its profits does not matter. The volunteer car wash is excluded, the annual one is not regularly carried on, and the parking lot rent is excluded rent from real property.
+
+</MultipleChoice>
+
+### Computing UBTI {/* #computing-ubti */}
 
 | Line | Amount |
 |---|---|
@@ -147,19 +272,75 @@ Certain activities are also excluded entirely: a business in which **substantial
 
 > **Example:** Grizzly Foundation, a §501(c)(3) organization, runs a public parking garage that is not related to its exempt purpose. The garage has \$150,000 of revenue and \$90,000 of directly connected expenses. UBTI is \$150,000 - \$90,000 - \$1,000 = **\$59,000**, and the tax is 21% × \$59,000 = **\$12,390**.
 
-### Debt-Financed Property
+### Debt-Financed Property {/* #debt-financed-property */}
 
 When an exempt organization buys income-producing property with borrowed money, part of the income (and part of any gain on sale) becomes UBTI, even if it would otherwise be excluded as rent or a capital gain. The taxable share is the **debt-financed percentage**: average acquisition indebtedness for the year divided by the property's average adjusted basis. The same percentage of the property's deductions is allowed.
 
 > **Example:** Panda Charitable Foundation buys an office building for \$1,000,000, financing \$600,000 with a mortgage, and rents it out for \$100,000 a year. For the first year, the debt-financed percentage is about \$600,000 / \$1,000,000 = 60%, so about 60% × \$100,000 = **\$60,000** of the rent is gross UBTI, even though real property rent is normally excluded. Sixty percent of the building's depreciation and interest expense is deductible against it.
 
-### Each Business Computed Separately
+<MultipleChoice>
 
-Since 2018, an organization with more than one unrelated business must compute UBTI **separately for each one** (§512(a)(6)). A loss from one business cannot offset income from another, and a net operating loss from a business can be carried forward only against that same business.
+Panda Charitable Foundation, a §501(c)(3) organization, owns an office building that it bought partly with a mortgage and rents to unrelated tenants. The building is not used for any exempt purpose, and Panda has no other unrelated business. For 2026:
+
+| Item | Amount |
+|---|---:|
+| Rent received | \$240,000 |
+| Depreciation | 50,000 |
+| Mortgage interest | 46,000 |
+| Average acquisition indebtedness | 800,000 |
+| Average adjusted basis of the building | 1,600,000 |
+| Original cost of the building | 2,000,000 |
+
+What is Panda's unrelated business taxable income for 2026?
+
+- \$0
+  > This applies the exclusion for rent from real property. Income from debt-financed property is taxed in proportion to the debt, even when it would otherwise be excluded rent.
+- \$23,000
+  > This deducts all of the depreciation and interest against half of the rent. Deductions are allowed in the same 50% proportion as the income.
+- \$56,600
+  > This divides the debt by the building's \$2,000,000 cost, giving 40%. The debt-financed percentage uses the average adjusted basis for the year, \$1,600,000.
+- [o] \$71,000
+  > The debt-financed percentage is 50%, so half of the \$144,000 of net rent, \$72,000, is taxed, less the \$1,000 specific deduction.
+
+The debt-financed percentage is average acquisition indebtedness divided by average adjusted basis: \$800,000 / \$1,600,000 = 50%. Half of the rent (\$120,000) is gross UBTI, and half of the depreciation and interest (\$48,000) is deductible against it, leaving \$72,000. After the \$1,000 specific deduction, UBTI is \$71,000, taxed at 21% (\$14,910).
+
+</MultipleChoice>
+
+### Each Business Computed Separately {/* #each-business-computed-separately */}
+
+Since 2018, an organization with more than one unrelated business must compute UBTI **separately for each one** (§512(a)(6)). A loss from one business cannot offset income from another, and a net operating loss from a business can be carried forward only against that same business. UBTI is the total of the separately computed amounts, with a business that has a loss counting as zero, and the \$1,000 specific deduction is taken once, against that total.
+
+> **Example:** Suppose Grizzly Foundation's parking garage from the example above has \$60,000 of income before the specific deduction, and the advertising in its newsletter has a \$15,000 loss. Grizzly's UBTI is \$60,000 - \$1,000 = **\$59,000**, not \$44,000. The \$15,000 loss carries forward and can offset only future advertising income.
+
+<MultipleChoice>
+
+The Bear Museum, an educational §501(c)(3) organization, reports the following for the year:
+
+| Activity | Gross income | Directly connected expenses |
+|---|---:|---:|
+| Parking garage open to the public | \$90,000 | \$60,000 |
+| Advertising in its monthly magazine | 25,000 | 33,000 |
+| Dividends on publicly traded stock bought without debt | 14,000 | 0 |
+| Thrift shop selling donated goods | 40,000 | 22,000 |
+
+Neither the garage nor the magazine advertising is related to the museum's exempt purpose. What is the museum's unrelated business taxable income for the year?
+
+- \$21,000
+  > This nets the \$8,000 advertising loss against the garage's income. Each unrelated business is computed separately, so the loss carries forward against future advertising income only.
+- [o] \$29,000
+  > The garage's \$30,000 of net income less the \$1,000 specific deduction is \$29,000. The advertising loss counts as zero, and the dividends and thrift shop are excluded.
+- \$43,000
+  > This adds the \$14,000 of dividends. Dividends are passive investment income, excluded from UBTI unless they are debt-financed or come from a controlled entity.
+- \$47,000
+  > This adds the thrift shop's \$18,000 of net income. Selling donated merchandise is excluded from unrelated business income.
+
+Only the garage and the advertising are unrelated businesses, and each is computed on its own: the garage earns \$30,000, and the advertising loses \$8,000, which cannot reduce the garage's income. The dividends are excluded passive income, and the thrift shop is excluded because it sells donated goods. UBTI is \$30,000 - \$1,000 specific deduction = \$29,000, and the \$8,000 advertising loss carries forward against that business.
+
+</MultipleChoice>
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key rule |
 |---|---|

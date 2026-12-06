@@ -1,3 +1,7 @@
+---
+uid: far-current-liabilities-and-contingencies
+---
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -5,9 +9,9 @@ import TabItem from '@theme/TabItem';
 
 At the end of every period a business owes someone something: suppliers, employees, tax authorities, lenders. This chapter is about recognizing and measuring those obligations. FAR tests it with classifications, calculations, and journal entries: you will classify obligations as current or non-current, record payables under the gross and net methods, reconcile the payables subledger to the general ledger, and accrue interest, wages, bonuses, taxes, payroll, vacation pay, and self-insured claims. The chapter ends with two larger accruals, exit or disposal costs and asset retirement obligations. The harder cases, where it is not yet clear whether an obligation exists at all, such as a lawsuit, a guarantee, or a warranty, are covered in [Contingencies and Commitments](./contingencies-and-commitments.md).
 
-## Payables and Accrued Liabilities
+## Payables and Accrued Liabilities {/* #payables-and-accrued-liabilities */}
 
-### Liabilities Defined
+### Liabilities Defined {/* #liabilities-defined */}
 
 A **liability** is a present obligation of an entity to transfer an economic benefit. This is the definition in Financial Accounting Standards Board (FASB) Concepts Statement No. 8, Chapter 4, issued in 2021. It has two parts:
 
@@ -18,15 +22,45 @@ Older materials use the Concepts Statement No. 6 definition, "probable future sa
 
 ---
 
-### Current vs. Non-Current Classification
+### Current vs. Non-Current Classification {/* #current-vs-non-current-classification */}
 
 A liability is **current** if the entity expects to settle it within **one year** of the balance sheet date or within the **operating cycle**, whichever is longer. Accounts payable, accrued wages, and the current portion of long-term debt are current. Bonds payable, long-term notes, and lease obligations are non-current, except for the portion due within the next year.
 
 Two classification rules come up often. The first lets a short-term obligation be classified as non-current when it will be **refinanced**. The company must intend to refinance on a long-term basis and show the **ability** to do so before the statements are issued (or available to be issued), either by actually refinancing or by entering into a qualifying financing agreement. The second rule works in the other direction: a debt covenant violation that makes long-term debt callable moves the debt into current liabilities. That rule and its exceptions are covered with debt covenants in [Long-Term Liabilities and Bonds](./long-term-liabilities-and-bonds.md).
 
+Two details of the refinancing rule are tested often. First, the amount excluded from current liabilities cannot exceed the amount actually refinanced: the proceeds of the new long-term debt or equity, or the amount available under the financing agreement. Any excess stays current. Second, the refinancing must replace the short-term obligation. If the company pays the obligation with current assets and only afterward borrows long-term to rebuild its cash, the obligation stays current, because it was settled with current assets.
+
+Polar Co. owes a \$500,000 note due February 15, Year 3, and issues its Year 2 statements on March 10, Year 3. On February 1, Year 3, it issues \$400,000 of five-year notes to refinance the note and pays the remaining \$100,000 from its own cash. At December 31, Year 2, Polar reports \$400,000 of the note as noncurrent and \$100,000 as current. Had Polar instead paid the whole note from cash on February 15 and issued the five-year notes on February 20, all \$500,000 would be current.
+
+<MultipleChoice>
+
+Bear Co.'s liabilities at December 31, Year 2, included the following:
+
+| Liability | Amount |
+|---|---:|
+| Accounts payable | \$120,000 |
+| Note payable to a bank, due March 1, Year 3 | 300,000 |
+| Commercial paper, due February 15, Year 3 | 100,000 |
+| Term loan, payable in four annual installments of \$50,000 beginning June 30, Year 3 | 200,000 |
+
+On January 20, Year 3, Bear issued \$250,000 of 10-year bonds to refinance the bank note, and it used the proceeds, with other cash, to repay the note at maturity. Bear repaid the commercial paper from its operating cash on February 15, Year 3, and on February 20, Year 3, it borrowed \$100,000 under a five-year loan to replenish its cash. Bear issued its Year 2 financial statements on February 28, Year 3. What amount should Bear report as total current liabilities in its December 31, Year 2, balance sheet?
+
+- \$220,000
+  > This also excludes the commercial paper. Bear repaid it with current assets before obtaining the five-year loan, so it was not refinanced on a long-term basis and stays current.
+- \$270,000
+  > This excludes the entire \$300,000 bank note. Only the \$250,000 refinanced with the bonds is excluded; the other \$50,000 is paid with current assets.
+- [o] \$320,000
+  > Accounts payable (\$120,000), the \$50,000 of the bank note not refinanced, the commercial paper (\$100,000), and the \$50,000 term loan installment due in Year 3.
+- \$570,000
+  > This makes no exclusion for the refinancing. Issuing long-term bonds after year-end but before the statements are issued demonstrates the ability to refinance, so the \$250,000 refinanced is noncurrent.
+
+Current liabilities are \$120,000 + \$50,000 + \$100,000 + \$50,000 = \$320,000. The bank note is split: \$250,000 noncurrent (refinanced by the bonds) and \$50,000 current. The commercial paper is current because current assets paid it before any long-term borrowing, and only the next year's \$50,000 installment of the term loan is current.
+
+</MultipleChoice>
+
 ---
 
-### Trade Accounts Payable
+### Trade Accounts Payable {/* #trade-accounts-payable */}
 
 Trade accounts payable arise from buying goods or services on credit. When a vendor offers cash discount terms such as 2/10, n/30 (2% off if paid within 10 days; otherwise the full amount is due in 30 days), the buyer can record the payable using the **gross method** or the **net method**.
 
@@ -95,9 +129,26 @@ The net method is considered theoretically better because it records the purchas
 
 Some buyers pay their suppliers through a **supplier finance program** (sometimes called reverse factoring): a bank pays the supplier early, and the buyer pays the bank on the original due date. ASC 405-50 does not change how the buyer recognizes or presents the obligation. It requires disclosure of the program's key terms, the amount outstanding at period-end and where it appears on the balance sheet, and an annual rollforward of that amount.
 
+<MultipleChoice>
+
+During Year 1, Bear Co. bought merchandise with a total invoice price of \$300,000 on terms 2/10, n/30. It paid invoices totaling \$200,000 within the discount period and the other \$100,000 after the discount period had ended. Bear uses the net method. What amounts should Bear record as the cost of the merchandise and as purchase discounts lost, respectively?
+
+- [o] \$294,000; \$2,000
+  > The net method records all purchases at 98% of invoice price. The \$2,000 discount missed on the \$100,000 of late payments is a separate financing expense.
+- \$294,000; \$4,000
+  > This computes discounts lost on the \$200,000 of invoices paid on time. Those discounts were taken; only the \$100,000 paid late lost its discount.
+- \$296,000; \$0
+  > This is the gross method's result: invoice price less the \$4,000 of discounts taken. Under the net method, the missed discount is not part of inventory cost.
+- \$300,000; \$0
+  > This ignores the discount terms and records the merchandise at invoice price. Under the net method, the purchase is recorded at its cash price.
+
+Under the net method, purchases and payables are recorded net of the discount, \$300,000 × 98% = \$294,000, whatever Bear later pays. Paying \$100,000 of invoices late costs an extra \$2,000, which is debited to purchase discounts lost, a financing cost, rather than to inventory. The net method shows the missed discounts as what they are, a cost of paying late; the gross method buries them in the cost of the goods.
+
+</MultipleChoice>
+
 ---
 
-### Reconciling Payables to the General Ledger
+### Reconciling Payables to the General Ledger {/* #reconciling-payables-to-the-general-ledger */}
 
 The accounts payable subledger lists what the company owes each vendor, and its total should equal the accounts payable control account in the general ledger. When the two differ, trace each difference to its source and correct the record that is wrong. Common causes are invoices or vendor credit memos posted to one record but not the other, invoices posted twice, and payments recorded in the wrong period.
 
@@ -112,13 +163,39 @@ Dr. Accounts payable[l] 8,000
 
 Had the subledger been wrong instead, Grizzly would correct the subledger and leave the ledger alone.
 
-Agreement between the two records does not prove that payables are complete, because an invoice that has not arrived is in neither one. At year-end, look for **unrecorded liabilities**: goods received before year-end (shown on receiving reports) with no recorded invoice, and services received but not yet billed. Both are accrued. Accrued liability accounts are checked the same way, against supporting schedules such as a list of unused vacation by employee.
+Agreement between the two records does not prove that payables are complete, because an invoice that has not arrived is in neither one. At year-end, look for **unrecorded liabilities**: goods received before year-end (shown on receiving reports) with no recorded invoice, and services received but not yet billed. Both are accrued. Accrued liability accounts are checked the same way, against supporting schedules such as a list of unused vacation by employee. Two more year-end items work in opposite directions. A check written and recorded before year-end but held and not mailed until after it has not paid anyone, so it is added back to both cash and accounts payable. A purchase order for goods not yet shipped or received is only a commitment, so it is not a liability.
 
 [Exercise 5 in Reconciliations and Rollforwards](../accounting-basics/reconciliations-and-rollforwards.md#exercise-5-grizzly-inc-payables-and-accrued-liabilities) works a vendor statement reconciliation and a subledger-to-ledger reconciliation for Grizzly Inc., including an unrecorded liability found in the search and a goods-received-not-invoiced accrual.
 
+<MultipleChoice>
+
+At December 31, Year 1, Grizzly Inc.'s accounts payable control account shows \$530,000, and its accounts payable subledger totals \$545,000. The controller finds the following:
+
+| Item | Amount |
+|---|---:|
+| Vendor invoice posted to the subledger but not to the control account | \$15,000 |
+| Goods received on December 29, Year 1, whose invoice had not arrived; recorded in neither record | 22,000 |
+| Checks to vendors written and recorded on December 30, Year 1, but held and mailed on January 8, Year 2 | 9,000 |
+| Purchase order issued December 20, Year 1, for goods to be shipped in January, Year 2 | 18,000 |
+
+What amount should Grizzly report as accounts payable in its December 31, Year 1, balance sheet?
+
+- \$545,000
+  > This takes the subledger as correct. The subledger has the \$15,000 invoice, but it still lacks the unbilled goods and the held checks.
+- \$554,000
+  > This leaves out the \$22,000 of goods received before year-end. Grizzly owes for goods it has received, whether or not the invoice has arrived.
+- \$567,000
+  > This leaves the held checks as payments. Checks not mailed until January paid no one in Year 1, so the \$9,000 is added back to payables (and to cash).
+- [o] \$576,000
+  > The control account of \$530,000, plus the \$15,000 invoice it missed, the \$22,000 of unbilled goods received, and the \$9,000 of held checks.
+
+Starting from either record gives the same answer once each is corrected: \$530,000 + \$15,000 + \$22,000 + \$9,000 = \$576,000, or \$545,000 + \$22,000 + \$9,000 = \$576,000. The purchase order is a commitment for goods not yet received, so it is not a liability.
+
+</MultipleChoice>
+
 ---
 
-### Notes Payable and Accrued Interest
+### Notes Payable and Accrued Interest {/* #notes-payable-and-accrued-interest */}
 
 A **trade note payable** is a formal written promise to pay a specified amount on a definite date. Unlike accounts payable, notes usually carry an explicit **stated interest rate** and a defined maturity. Interest accrues with time, so at each reporting date the borrower accrues interest from the last payment date through the balance sheet date, even if the note pays interest only at maturity:
 
@@ -156,9 +233,45 @@ Dr. Interest expense[x] 1,800
     Cr. Cash[a] 83,600
 ```
 
+Some notes state no interest at all. The lender instead advances less than the face amount, and the difference, the **discount**, is the interest. The borrower records the note at its face amount with a contra-liability, discount on notes payable, and amortizes the discount to interest expense over the term, so the carrying amount grows to the face amount by maturity. On July 1, Kodiak Partners signs a \$60,000, one-year note that states no interest. The bank discounts it at 10% and advances \$54,000:
+
+```journal
+July 1
+Dr. Cash[a] 54,000
+Dr. Discount on notes payable[cl] 6,000
+    Cr. Notes payable[l] 60,000
+```
+
+At December 31, half the term has passed, so Kodiak amortizes half the discount. (Straight-line amortization is acceptable when, as for a short note like this, the result is close to the interest method.)
+
+```journal
+Dec 31
+Dr. Interest expense[x] 3,000
+    Cr. Discount on notes payable[cl] 3,000
+```
+
+Kodiak reports the note at \$57,000: the \$60,000 face amount less the \$3,000 of unamortized discount. The loan costs more than 10%, because Kodiak pays \$6,000 for the use of only \$54,000, an effective rate of about 11.1%.
+
+<MultipleChoice>
+
+On October 1, Year 1, Grizzly Inc. borrowed from its bank by signing a \$100,000, six-month note that states no interest. The bank discounted the note at 12% and gave Grizzly \$94,000. Grizzly amortizes the discount on a straight-line basis. What amount should Grizzly report as the carrying amount of the note in its December 31, Year 1, balance sheet?
+
+- \$94,000
+  > This is the cash Grizzly received, with no amortization. Three months of the \$6,000 discount, \$3,000, became interest expense by December 31.
+- [o] \$97,000
+  > The \$94,000 received plus \$3,000 of amortized discount (\$6,000 × 3/6), or the \$100,000 face amount less the \$3,000 of discount still unamortized.
+- \$100,000
+  > This is the face amount, ignoring the discount. Half of the \$6,000 discount is still unamortized and is deducted from the note.
+- \$103,000
+  > This treats the note as if it bore 12% interest on its face amount, adding three months of interest to \$100,000. The interest here is the discount, already inside the face amount.
+
+The note is recorded at \$100,000 with a \$6,000 discount, so its carrying amount starts at \$94,000. By December 31, three of the six months have passed, and Grizzly has amortized \$3,000 of the discount to interest expense. The carrying amount is \$100,000 - \$3,000 = \$97,000, and it will reach \$100,000 at maturity on April 1, Year 2, when Grizzly repays the face amount.
+
+</MultipleChoice>
+
 ---
 
-### Current Portion of Long-Term Debt
+### Current Portion of Long-Term Debt {/* #current-portion-of-long-term-debt */}
 
 The part of a long-term obligation that is due within the next 12 months is classified as a **current liability**. Grizzly Inc. has a \$300,000 term loan requiring annual principal payments of \$60,000. At year-end, it reports:
 
@@ -169,13 +282,30 @@ The part of a long-term obligation that is due within the next 12 months is clas
 
 ---
 
-### Dividends Payable
+### Dividends Payable {/* #dividends-payable */}
 
 A cash dividend becomes a liability on the **declaration date**, when the board's vote obligates the company to pay. If Bear Co. declares a \$2 per share dividend on 50,000 shares on December 15, payable January 10, it reports \$100,000 of dividends payable at December 31. Two things that look similar are not liabilities: a declared **stock dividend**, which is settled in the company's own shares and stays in equity, and **dividends in arrears** on cumulative preferred stock, which are disclosed but not recorded until declared. The [Stockholders' Equity](../equity/stockholders-equity.md) chapter shows the entries.
 
+<MultipleChoice>
+
+Which of the following should Bear Co. report as a liability in its December 31, Year 2, balance sheet?
+
+- A 10% stock dividend declared on December 15, Year 2, distributable on January 10, Year 3
+  > A stock dividend is settled with Bear's own shares, not with assets, so the declaration creates no liability. Until distribution, the shares are shown in equity as stock dividend distributable.
+- [o] A cash dividend declared on December 15, Year 2, payable on January 10, Year 3
+  > The board's declaration creates a present obligation to pay cash to stockholders, so Bear reports dividends payable as a current liability at December 31.
+- Dividends in arrears on cumulative preferred stock that the board has not declared
+  > Dividends in arrears are not a liability until the board declares them, because nothing obligates Bear to pay them before then. They are disclosed in the notes.
+- Expected losses from future storms at warehouses that Bear has chosen to self-insure
+  > Choosing to bear a risk creates no present obligation. Until a storm actually occurs, no past event has created a liability, however likely future losses are.
+
+A liability is a present obligation to transfer an economic benefit, created by a past event. Declaring a cash dividend is that event. A stock dividend transfers no assets, dividends in arrears await a declaration, and future storm losses await the storm.
+
+</MultipleChoice>
+
 ---
 
-### Accrued Liabilities
+### Accrued Liabilities {/* #accrued-liabilities */}
 
 Accrued liabilities are expenses that have been **incurred** but not yet **paid**. Wages, bonuses, utilities, and rent are common examples. The work is always the same: find the portion of the cost that belongs to the period just ended.
 
@@ -202,13 +332,32 @@ Dr. Wages expense[x] 42,000
 
 **Bonuses** are accrued in the year employees earn them. Polar Co. pays its managers a bonus of 5% of income before the bonus and income taxes. Income before both items is \$800,000, so Polar accrues a \$40,000 bonus at year-end (debit bonus expense, credit bonus payable). Read the bonus formula carefully. If the bonus were 5% of income **after** deducting the bonus, it would solve the equation B = 0.05 × (\$800,000 - B), which gives a bonus of \$38,095.
 
+Some plans also deduct income taxes. Because the bonus is deductible, the tax depends on the bonus, so two equations are solved together: B = rate × (Income - B - T) and T = tax rate × (Income - B). Substituting the second into the first leaves one equation in B.
+
+<MultipleChoice>
+
+Polar Co. pays its president a bonus equal to 10% of net income after deducting both the bonus and income taxes. Polar's income before the bonus and income taxes is \$473,000. The bonus is deductible for income tax purposes, and the income tax rate is 25%. What amount should Polar accrue as the president's bonus for the year?
+
+- \$32,250
+  > This computes tax on the full \$473,000, as if the bonus were not deductible. Because it is deductible, tax is 25% of income after the bonus.
+- [o] \$33,000
+  > Solving B = 10% × 75% × (\$473,000 - B) gives B = \$33,000. Check: tax is 25% of \$440,000, or \$110,000, and 10% of the \$330,000 left is \$33,000.
+- \$43,000
+  > This deducts the bonus but not income taxes, solving B = 10% × (\$473,000 - B). The formula deducts taxes too.
+- \$47,300
+  > This takes 10% of income before both the bonus and taxes. The formula bases the bonus on income after deducting both.
+
+With T = 25% × (\$473,000 - B), net income after the bonus and taxes is 75% × (\$473,000 - B). The bonus is 10% of that: B = 0.075 × (\$473,000 - B), so 1.075B = \$35,475 and B = \$33,000. Always check the answer against the formula: income after the bonus is \$440,000, tax is \$110,000, net income is \$330,000, and 10% of it is \$33,000.
+
+</MultipleChoice>
+
 ---
 
-### Taxes Payable
+### Taxes Payable {/* #taxes-payable */}
 
 Each category of tax is a current liability until it is remitted.
 
-#### Property Taxes
+#### Property Taxes {/* #property-taxes */}
 
 Property taxes are accrued **ratably over the fiscal year** to which they relate. Panda Industries receives a \$24,000 property tax assessment for the calendar year, so it accrues \$2,000 per month:
 
@@ -218,7 +367,26 @@ Dr. Property tax expense[x] 2,000
     Cr. Property taxes payable[l] 2,000
 ```
 
-#### Sales Taxes
+The fiscal year that counts is the **taxing authority's**: the tax is expensed month by month over the period for which it is levied, whenever the bill is paid. A payment made before those months pass is a prepaid asset, and months that pass before payment are accrued. When a company's own fiscal year differs from the tax year, its expense for the year combines parts of two tax bills.
+
+<MultipleChoice>
+
+Panda Industries' fiscal year ends June 30. Grizzly County levies property taxes for each calendar year and bills them in a single installment due March 1 of that year. Panda's property taxes were \$30,000 for calendar Year 1 and \$36,000 for calendar Year 2, and Panda paid each bill on its due date. What amount should Panda report as property tax expense for its fiscal year ended June 30, Year 2?
+
+- \$18,000
+  > This counts only January through June, Year 2. Panda's fiscal year also includes July through December, Year 1, which carry half of the Year 1 taxes.
+- \$30,000
+  > This is the Year 1 tax bill. Property taxes are expensed over the months the levy covers, and Panda's fiscal year covers six months of each calendar year.
+- [o] \$33,000
+  > Half of the Year 1 taxes for July through December (\$15,000) plus half of the Year 2 taxes for January through June (\$18,000).
+- \$36,000
+  > This is the cash paid during the fiscal year, on March 1, Year 2. Half of that payment covers July through December, Year 2, so \$18,000 is prepaid at June 30.
+
+Property taxes are recognized ratably over the taxing authority's fiscal year, here the calendar year. Panda's fiscal year runs from July 1, Year 1, to June 30, Year 2, so it bears 6/12 of the Year 1 taxes (\$15,000) and 6/12 of the Year 2 taxes (\$18,000), \$33,000 in all. At June 30, Year 2, Panda reports prepaid property taxes of \$18,000 for the rest of calendar Year 2.
+
+</MultipleChoice>
+
+#### Sales Taxes {/* #sales-taxes */}
 
 Sales taxes collected from customers are held **in trust** for the government. They are never revenue to the seller; they are a liability from the moment of collection. Cub Entertainment collects \$5,300 from a customer on a \$5,000 sale with 6% sales tax:
 
@@ -228,7 +396,7 @@ Dr. Cash[a] 5,300
     Cr. Sales taxes payable[l] 300
 ```
 
-#### Income Taxes
+#### Income Taxes {/* #income-taxes */}
 
 Current income taxes payable are based on taxable income, which is pretax financial income adjusted for permanent and temporary differences. The [Accounting for Income Taxes](../special-topics-and-transactions/accounting-for-income-taxes.md) chapter covers the computation. If current tax for the year is \$75,000, the entry is:
 
@@ -240,7 +408,7 @@ Dr. Income tax expense[x] 75,000
 
 ---
 
-### Payroll Taxes and Deductions
+### Payroll Taxes and Deductions {/* #payroll-taxes-and-deductions */}
 
 Payroll creates two kinds of liabilities, and the exam expects you to keep them apart. **Employee withholdings** are part of the employee's gross pay; the employer collects them and remits them, acting as an agent. **Employer payroll taxes** are an additional cost to the employer. FICA is the Federal Insurance Contributions Act tax (Social Security and Medicare). FUTA and SUTA are the federal and state unemployment taxes.
 
@@ -280,9 +448,28 @@ Dr. Payroll tax expense[x] 20,500
 
 Notice that the withholdings create liabilities but no extra expense. They are part of the \$200,000 of wages already expensed. Only the employer's own taxes (its matching share of FICA, plus FUTA and SUTA) create payroll tax expense.
 
+Most payroll taxes stop for the year once an employee's wages pass a **wage base**. FUTA applies only to the first \$7,000 of each employee's annual wages, and each state sets its own SUTA base, so by late in the year most employers owe little or no unemployment tax. Social Security has a much higher base that is adjusted each year, and Medicare has none.
+
+<MultipleChoice>
+
+Kodiak Corp.'s gross payroll for December, Year 1, was \$200,000. Kodiak withheld \$28,000 of federal income tax and employee FICA at 7.65%, and it owes matching employer FICA at 7.65%. Every employee had already earned more than the FUTA and SUTA wage bases for Year 1, but no employee had reached the Social Security wage base. The FUTA rate is 0.6%, and the SUTA rate is 2.0%. Kodiak paid the net wages on December 31 and will remit all taxes and withholdings in January, Year 2. What total amount should Kodiak report as payroll-related liabilities for December in its December 31, Year 1, balance sheet?
+
+- \$30,600
+  > This counts only the employee and employer FICA. The \$28,000 of income tax withheld is also owed to the government until Kodiak remits it.
+- \$43,300
+  > This leaves out the employee FICA withheld. Kodiak collected \$15,300 from employees and owes it to the government along with its own matching \$15,300.
+- [o] \$58,600
+  > Federal income tax withheld (\$28,000), employee FICA withheld (\$15,300), and employer FICA (\$15,300).
+- \$63,800
+  > This adds FUTA and SUTA at 2.6% of the payroll. Every employee had passed those wage bases, so no unemployment tax is owed on December wages.
+
+Withholdings are liabilities even though they are not Kodiak's expense: Kodiak holds them for the government. The employer's own taxes are both an expense and a liability. With no unemployment tax owed, the liabilities are \$28,000 + \$15,300 + \$15,300 = \$58,600, of which only the employer's \$15,300 of FICA is payroll tax expense.
+
+</MultipleChoice>
+
 ---
 
-### Compensated Absences (Vacation and Sick Pay)
+### Compensated Absences (Vacation and Sick Pay) {/* #compensated-absences-vacation-and-sick-pay */}
 
 Employees who have earned paid time off have, in effect, been paid partly in future days off. Under Accounting Standards Codification (ASC) 710-10, the employer accrues a liability for **compensated absences** when all four conditions are met:
 
@@ -305,9 +492,26 @@ Dr. Vacation expense[x] 120,000
     Cr. Vacation liability[l] 120,000
 ```
 
+<MultipleChoice>
+
+Grizzly Inc. began operations on January 1, Year 2. Each of its 40 employees earns 12 vacation days and 6 sick days a year. Unused vacation days vest. Unused sick days accumulate but do not vest, and Grizzly's policy is not to accrue sick pay that does not vest. During Year 2, employees took 300 vacation days and 150 sick days. Each employee is paid \$250 a day. What amount should Grizzly report as a liability for compensated absences in its December 31, Year 2, balance sheet?
+
+- [o] \$45,000
+  > Employees earned 480 vacation days (40 × 12) and took 300, so 180 vested days remain: 180 × \$250.
+- \$67,500
+  > This also accrues the 90 unused sick days (240 earned less 150 taken). Sick pay that accumulates but does not vest need not be accrued, and Grizzly's policy is not to accrue it.
+- \$75,000
+  > This values the 300 vacation days employees took. Those days were paid with Year 2 wages; the liability is for days earned but not yet taken.
+- \$120,000
+  > This accrues all 480 vacation days earned in Year 2 without subtracting the 300 days already taken and paid.
+
+Vacation pay meets all four conditions for accrual: it relates to services already rendered, the rights vest, payment is probable, and the amount can be estimated. The liability covers the 180 unused vacation days, 180 × \$250 = \$45,000. The 90 unused sick days accumulate but do not vest, so accruing them is permitted but not required, and Grizzly has chosen not to.
+
+</MultipleChoice>
+
 ---
 
-### Self-Insurance
+### Self-Insurance {/* #self-insurance */}
 
 A company that **self-insures** has chosen to bear its own risk instead of buying insurance. Choosing to bear a risk is not an obligation. Before a loss event occurs, no past event has created a present obligation, so the company cannot accrue for future fires, accidents, or storms, however likely they seem.
 
@@ -327,9 +531,26 @@ Self-insurance creates **no** liability for losses that have not happened yet. A
 
 :::
 
+<MultipleChoice>
+
+Sloth Security self-insures its workers' compensation. At December 31, Year 1, employees have filed \$60,000 of claims for Year 1 injuries that Sloth has not yet paid. Based on its experience, Sloth estimates that another \$25,000 of claims will be filed for injuries that occurred in Year 1, and that injuries in Year 2 will cost about \$90,000. Commercial insurance for Year 1 would have cost \$70,000. What amount should Sloth report as a self-insurance liability in its December 31, Year 1, balance sheet?
+
+- \$60,000
+  > This includes only the claims already filed. Claims for Year 1 injuries that have not yet been reported (IBNR) are also accrued when they are probable and can be estimated.
+- \$70,000
+  > This accrues the premium Sloth chose not to pay. A self-insurer's liability is based on its own loss events, not on the cost of insurance it did not buy.
+- [o] \$85,000
+  > The \$60,000 of filed claims plus the \$25,000 estimate of claims incurred but not reported, all for injuries that occurred before year-end.
+- \$175,000
+  > This adds the \$90,000 expected for Year 2 injuries. Those injuries have not happened, so no past event has created an obligation.
+
+A self-insurer accrues claims for loss events that occurred before the balance sheet date, whether reported or not, when the loss is probable and reasonably estimable: \$60,000 + \$25,000 = \$85,000. Expected future losses are not liabilities, however predictable, and the cost of insurance Sloth did not buy is irrelevant.
+
+</MultipleChoice>
+
 ---
 
-### Exit or Disposal Activities (ASC 420)
+### Exit or Disposal Activities (ASC 420) {/* #exit-or-disposal-activities-asc-420 */}
 
 When a company closes a plant or exits a business line, it is tempting to book all the expected costs on the day management approves the plan. ASC 420 does not allow that. A plan is only an intention, so the company recognizes a liability for each cost, at fair value, when the cost is **incurred**:
 
@@ -361,9 +582,26 @@ $$
 
 Leases are handled differently. Under ASC 842, a lessee already reports a liability for an operating lease. When it stops using leased property, it tests the right-of-use asset for impairment instead of recording a separate ASC 420 liability.
 
+<MultipleChoice>
+
+On November 1, Year 1, Bear Co. communicated to employees a plan to close a plant on April 30, Year 2. Employees who stay until the plant closes will receive one-time termination benefits totaling \$600,000; the minimum retention period is 60 days. On December 20, Year 1, Bear gave written notice terminating a supply contract for the plant, agreeing to pay a \$40,000 cancellation penalty on January 15, Year 2. Bear expects to spend \$50,000 in May, Year 2, to relocate the plant's equipment. The effect of discounting is immaterial. What amount should Bear report as a liability for these exit costs at December 31, Year 1?
+
+- \$200,000
+  > This leaves out the cancellation penalty. A contract termination cost is recognized when the entity terminates the contract under its terms, which Bear did in December.
+- [o] \$240,000
+  > Two of the six months of required service have passed, so \$200,000 of the termination benefits is accrued, plus the \$40,000 penalty for the contract Bear has terminated.
+- \$290,000
+  > This adds the \$50,000 of relocation costs. Other exit costs are recognized when incurred, and the relocation will not happen until May, Year 2.
+- \$640,000
+  > This accrues all \$600,000 of termination benefits when the plan is communicated. Employees must work beyond the 60-day minimum retention period, so the cost is spread over their service.
+
+Because employees must stay six months, longer than the minimum retention period, Bear measures the termination benefits at the communication date and recognizes them ratably from November 1 to April 30: \$600,000 × 2/6 = \$200,000 by December 31. The contract was terminated in December, so the \$40,000 penalty is a liability now, while relocation costs wait until they are incurred. The total is \$240,000.
+
+</MultipleChoice>
+
 ---
 
-### Asset Retirement Obligations (ASC 410-20)
+### Asset Retirement Obligations (ASC 410-20) {/* #asset-retirement-obligations-asc-410-20 */}
 
 An **asset retirement obligation (ARO)** is a legal obligation to dismantle, remove, or remediate a long-lived asset when it is retired. An offshore platform that must be removed and a landfill that must be capped are typical examples. The obligation is recognized at **fair value** when it is incurred, usually when the asset is placed in service. The same amount is added to the carrying amount of the related asset as the **asset retirement cost (ARC)**, so the cost of retirement is spread over the asset's life through depreciation.
 
@@ -415,8 +653,33 @@ By the end of the asset's life, accretion has grown the liability to the full \$
 
 Two more rules are worth remembering. Accretion is classified as an **operating expense**, not interest expense, so it is never capitalized as interest. And when the estimate of the future cost changes, the liability and the asset retirement cost are adjusted together: an increase is discounted at the **current** credit-adjusted risk-free rate, and a decrease at the **original** rate used when the obligation was first recognized.
 
+<MultipleChoice>
+
+On January 1, Year 1, Kodiak Corp. placed in service a facility that cost \$4,000,000. Kodiak is legally required to dismantle the facility at the end of its 10-year useful life and estimates that dismantling will then cost \$800,000. Kodiak's credit-adjusted risk-free rate is 8%, and the present value of \$1 at 8% for 10 periods is 0.463193. Kodiak uses straight-line depreciation with no salvage value. What total amount should Kodiak report for Year 1 as accretion expense and depreciation of the asset retirement cost?
+
+- \$29,644
+  > This is accretion alone (\$370,554 × 8%). The asset retirement cost added to the facility is also depreciated, \$37,055 a year.
+- \$37,055
+  > This is depreciation of the asset retirement cost alone (\$370,554 ÷ 10). The liability also grows each year through accretion expense.
+- [o] \$66,699
+  > The obligation and the asset retirement cost start at \$370,554 (\$800,000 × 0.463193). Year 1 accretion is \$29,644 (8% of the liability), and depreciation of the cost is \$37,055 (\$370,554 ÷ 10).
+- \$80,000
+  > This spreads the undiscounted \$800,000 evenly over 10 years. The obligation is recognized at present value, and the cost reaches expense through depreciation of the asset retirement cost and accretion of the liability.
+
+Kodiak records the obligation at its present value and adds the same amount to the facility:
+
+```journal
+Jan 1, Year 1
+Dr. Facility (asset retirement cost)[a]   370,554
+    Cr. Asset retirement obligation[l]        370,554
+```
+
+In Year 1, accretion is \$370,554 × 8% = \$29,644 and depreciation of the asset retirement cost is \$370,554 ÷ 10 = \$37,055, a total of \$66,699. The \$400,000 of depreciation on the facility's own \$4,000,000 cost is separate. Over the 10 years, accretion (\$429,446) and depreciation of the asset retirement cost (\$370,554) add up to the \$800,000 dismantling cost.
+
+</MultipleChoice>
+
 ---
 
-## Contingencies and Commitments
+## Contingencies and Commitments {/* #contingencies-and-commitments */}
 
 Some obligations are uncertain. A lawsuit may or may not be lost, a guaranteed loan may or may not go unpaid, and products already sold will need some repairs under warranty. These **contingencies** are accrued only when a loss is probable and can be reasonably estimated, and otherwise are disclosed or ignored depending on how likely the loss is, while **commitments** such as noncancelable purchase contracts are generally disclosed but not recorded. The rules, warranties and premium offers, and a review exercise based on year-end supporting documents are in [Contingencies and Commitments](./contingencies-and-commitments.md).

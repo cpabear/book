@@ -1,10 +1,14 @@
+---
+uid: bar-public-company-reporting-topics
+---
+
 # Public Company Reporting Topics
 
 A company whose securities trade publicly reports not only under GAAP but also under the rules of the Securities and Exchange Commission (SEC). Those rules decide what goes into an annual report, how the financial statements are formatted, how the data are tagged for computers to read, and how a company breaks its results into segments. The 2027 BAR blueprint (Area II, Group J) asks you to recall the requirements of **Regulation S-X** and **Regulation S-K**, the purpose and key characteristics of **XBRL**, the criteria for identifying **reportable segments**, and the required **segment disclosures**. All four are "recall" tasks, so this chapter focuses on the rules and the reasoning behind them, with one worked example of the segment tests.
 
 ---
 
-## Regulation S-X: The Financial Statements
+## Regulation S-X: The Financial Statements {/* #regulation-s-x-the-financial-statements */}
 
 **Regulation S-X** sets the **form and content of the financial statements** a company files with the SEC, including those in registration statements and in the annual report on Form 10-K. One way to remember the split between the two regulations: S-X governs the numbers (the financial statements, their notes, and the periods presented), and S-K governs the words around them.
 
@@ -31,9 +35,26 @@ A smaller reporting company, under Article 8, may present two years of each of t
 
 Several related SEC topics are tested in FAR rather than here: the purpose and contents of Forms 10-K, 10-Q, and 8-K, filer categories and deadlines, interim reporting under ASC 270 (including ASU 2025-11, eligible for testing January 1, 2028), and earnings per share. See the FAR [Public Company Reporting (SEC, EPS)](../../far/specialized-reporting/public-company-reporting.md) chapter.
 
+<MultipleChoice>
+
+Bear Co., a large accelerated filer that is not a smaller reporting company, files its annual report on Form 10-K for the fiscal year ended December 31, Year 3. Under Regulation S-X, which of the following financial statements must the filing include?
+
+- [o] Balance sheets at two year-ends; income statements for three years
+  > Regulation S-X requires balance sheets as of the end of the two most recent fiscal years and statements of income, comprehensive income, cash flows, and changes in equity for each of the three most recent fiscal years.
+- Balance sheets at three year-ends; income statements for three years
+  > This gives the balance sheets the same three-year span as the other statements. Regulation S-X requires balance sheets for only the two most recent year-ends.
+- Balance sheets at two year-ends; income statements for two years
+  > Two years of each statement is the relief Article 8 gives a smaller reporting company. Bear is not one, so it presents three years of income statements.
+- Balance sheets at three year-ends; income statements for five years
+  > Five years echoes the selected financial data table that Regulation S-K Item 301 once required. The SEC eliminated that item, and it never set the periods of the financial statements.
+
+A company that is not a smaller reporting company includes in its annual filing balance sheets as of the end of Years 2 and 3 and statements of income, comprehensive income, cash flows, and changes in stockholders' equity for Years 1, 2, and 3. Its status as a large accelerated filer affects its filing deadline, not the periods presented.
+
+</MultipleChoice>
+
 ---
 
-## Regulation S-K: Everything Around the Financial Statements
+## Regulation S-K: Everything Around the Financial Statements {/* #regulation-s-k-everything-around-the-financial-statements */}
 
 **Regulation S-K** sets the requirements for the **nonfinancial-statement** parts of SEC filings: the business description, risk factors, management's discussion and analysis, executive compensation, governance, and similar items. These disclosures give context to the numbers.
 
@@ -54,7 +75,7 @@ Two recent changes are worth knowing. Item 106, adopted in 2023, added annual cy
 
 Some SEC rules you may read about are not in force, and proposals are not tested. The climate disclosure rules adopted in March 2024 (Regulation S-K Subpart 1500 and Regulation S-X Article 14) were stayed during litigation and never took effect; the SEC stopped defending them in 2025 and proposed rescinding them in May 2026. Also in May 2026, the SEC proposed letting companies file semiannual reports on a new Form 10-S instead of quarterly 10-Qs, and simplifying filer status categories. As of late 2026 none of these proposals has been adopted, so learn the current rules.
 
-### MD&A (Item 303)
+### MD&A (Item 303) {/* #mda-item-303 */}
 
 **MD&A** is management's explanation of the financial statements, written so that investors can see the company "through the eyes of management." Its objective is to give the information needed to understand the company's financial condition, changes in it, and results of operations, with emphasis on known trends, events, and uncertainties that are reasonably likely to affect the future. MD&A covers:
 
@@ -64,9 +85,26 @@ Some SEC rules you may read about are not in force, and proposals are not tested
 
 Do not confuse SEC MD&A with the MD&A that GASB requires state and local governments to present as required supplementary information. The two serve similar purposes but come from different frameworks.
 
+<MultipleChoice>
+
+Bear Co., a large accelerated filer, is drafting management's discussion and analysis (MD&A) for its annual report on Form 10-K. Which of the following does Regulation S-K Item 303 require Bear to include in MD&A?
+
+- A five-year table of selected financial data
+  > Selected financial data was Item 301, which the SEC has eliminated. It was never part of MD&A.
+- The compensation of its named executive officers
+  > Executive compensation is Item 402, a separate disclosure usually presented in the proxy statement and incorporated into Form 10-K, not part of MD&A.
+- The board's oversight of cybersecurity risk
+  > Cybersecurity risk management and the board's oversight of it are Item 106, reported in a separate item of Form 10-K, not in MD&A.
+- [o] Its critical accounting estimates
+  > MD&A must discuss critical accounting estimates: estimates that involve a significant level of uncertainty and have had or are reasonably likely to have a material effect, with why they are uncertain and how sensitive they are.
+
+MD&A (Item 303) presents the company's financial condition and results through the eyes of management: liquidity and capital resources, results of operations, and critical accounting estimates, with emphasis on known trends, events, and uncertainties. Executive compensation (Item 402) and cybersecurity (Item 106) are separate Regulation S-K items, and the five-year selected financial data table (Item 301) no longer exists.
+
+</MultipleChoice>
+
 ---
 
-## XBRL
+## XBRL {/* #xbrl */}
 
 **XBRL (eXtensible Business Reporting Language)** is an open, XML-based standard for tagging business and financial data so software can read it. The SEC requires public companies to tag the financial statements, notes, and cover page of their filings, which makes data easier to find, compare across companies, and analyze, and reduces the rekeying of numbers by hand.
 
@@ -85,13 +123,30 @@ Tags come from a **taxonomy**, a dictionary of standardized elements. For financ
 
 When no standard element fits a concept, a company may create an **extension element**, but it should use standard elements whenever possible so its data stay comparable with other filers'. XBRL tagging is not covered by the auditor's opinion on the financial statements.
 
+<MultipleChoice>
+
+Polar Inc. files its annual report on Form 10-K with the SEC, with its financial data tagged in Inline XBRL. Which of the following statements about Polar's XBRL tagging is correct?
+
+- [o] The tags are embedded in the same HTML document that people read.
+  > Inline XBRL places the tags directly in the HTML filing, so a single document can be read by people in a browser and by software.
+- Polar tags its financial statements but not its notes or cover page.
+  > The SEC requires tagging of the notes and the cover page as well as the financial statements themselves.
+- The tags come from a U.S. GAAP taxonomy that the SEC maintains.
+  > The U.S. GAAP Financial Reporting Taxonomy is maintained by the FASB. The SEC requires filers to use it but does not maintain it.
+- The auditor's opinion on the financial statements covers the tags.
+  > XBRL tagging is not covered by the auditor's opinion on the financial statements.
+
+XBRL is an XML-based standard for tagging financial data so software can read it. Inline XBRL embeds the tags in the HTML filing itself, in place of a human-readable document plus a separate XBRL exhibit. Filers tag the financial statements, notes, and cover page with elements from the FASB's U.S. GAAP Financial Reporting Taxonomy, creating extension elements only when no standard element fits. The tags are not covered by the auditor's opinion.
+
+</MultipleChoice>
+
 ---
 
-## Segment Reporting (ASC 280)
+## Segment Reporting (ASC 280) {/* #segment-reporting-asc-280 */}
 
 Investors in a diversified company want to know how each of its businesses is doing. **ASC 280** requires public entities to report information about their **operating segments**, in annual and interim statements, so readers can see the company the way its management sees it.
 
-### The Management Approach
+### The Management Approach {/* #the-management-approach */}
 
 ASC 280 uses the **management approach**: segments follow the way the **chief operating decision maker (CODM)**, the person or group that allocates resources and assesses performance (often the CEO or an executive committee), organizes the business internally.
 
@@ -101,9 +156,26 @@ An **operating segment** is a component of a public entity that has all three of
 2. Its operating results are **regularly reviewed by the CODM** to make decisions about resources and assess performance.
 3. **Discrete financial information** is available for it.
 
-A corporate headquarters or a functional department that earns no revenue, or earns only incidental revenue, is not an operating segment.
+A corporate headquarters or a functional department that earns no revenue, or earns only incidental revenue, is not an operating segment. The first characteristic asks whether a component **may** earn revenue, not whether it already does, so a start-up operation can be an operating segment before it earns any. A component that sells mainly or only to other segments of the same company can be one too.
 
-### Aggregation
+<MultipleChoice>
+
+Bear Co., a public entity, is identifying its operating segments. Its chief executive officer is its chief operating decision maker (CODM). Which of the following is an operating segment?
+
+- Its headquarters, which earns only incidental rental revenue
+  > A corporate headquarters that earns no revenue, or only incidental revenue, is not an operating segment.
+- A product line whose results the CODM does not regularly review
+  > An operating segment's results must be regularly reviewed by the CODM to allocate resources and assess performance. Discrete information alone is not enough.
+- A sales region for which no discrete financial information is prepared
+  > Without discrete financial information, the CODM cannot review the region's results on their own, so it is not an operating segment.
+- [o] A start-up division with no revenue yet, reviewed monthly by the CODM
+  > A start-up can be an operating segment before it earns revenue, because it engages in activities from which it may earn revenue, and the CODM regularly reviews its discrete results.
+
+An operating segment engages in business activities from which it may earn revenues and incur expenses, has operating results that the CODM regularly reviews, and has discrete financial information. The start-up division meets all three, because it may earn revenue in the future. The headquarters fails the first characteristic, the product line the second, and the sales region the third.
+
+</MultipleChoice>
+
+### Aggregation {/* #aggregation */}
 
 Before applying the quantitative tests, two or more operating segments **may be aggregated** into one if aggregation is consistent with the objective of ASC 280, the segments have **similar economic characteristics** (such as similar long-term gross margins), and they are similar in **each** of the following:
 
@@ -115,7 +187,7 @@ Before applying the quantitative tests, two or more operating segments **may be 
 
 For example, if Bear Co.'s East Region and West Region both sell commercial insurance to mid-sized businesses through independent agents, under the same regulations and with similar margins, Bear Co. may report them as one "Commercial Insurance" segment.
 
-### The Quantitative Tests
+### The Quantitative Tests {/* #the-quantitative-tests */}
 
 An operating segment is a **reportable segment**, and must be reported separately, if it meets **any one** of three 10% tests:
 
@@ -141,7 +213,33 @@ flowchart TD
     G -- No --> I["Add segments until<br/>75% is reached"]
 ```
 
-### Example: Bear Co.'s Five Segments
+<MultipleChoice>
+
+Bear Co., a public entity, has seven operating segments. Three of them meet at least one of the 10% tests; the other four meet none. Revenue for Year 1 was:
+
+| Segment | External revenue | Intersegment revenue |
+|---|---:|---:|
+| Retail | \$2,600,000 | \$400,000 |
+| Wholesale | 1,500,000 | 300,000 |
+| Online | 900,000 | 0 |
+| Four other segments | 2,000,000 | 0 |
+
+Bear's consolidated revenue is \$7,000,000. What amount of additional external revenue, if any, must Bear bring into its reportable segments, by treating more operating segments as reportable, to meet the 75% test?
+
+- \$0
+  > This counts intersegment revenue: \$5,700,000 of total revenue is more than 75% of \$7,000,000. Intersegment sales count in the 10% revenue test but not in the 75% test.
+- \$75,000
+  > This includes intersegment revenue on both sides: 75% of \$7,700,000 is \$5,775,000, compared with \$5,700,000. The test compares external revenue only with consolidated revenue, which excludes intersegment sales.
+- [o] \$250,000
+  > The three reportable segments have \$5,000,000 of external revenue, and 75% of consolidated revenue is \$5,250,000, so \$250,000 more is needed.
+- \$775,000
+  > This takes 75% of \$7,700,000, a base that wrongly includes \$700,000 of intersegment revenue. Consolidated revenue, \$7,000,000, already excludes intersegment sales.
+
+The reportable segments' external revenue is \$2,600,000 + \$1,500,000 + \$900,000 = \$5,000,000. The 75% test requires 75% × \$7,000,000 = \$5,250,000. Bear falls \$250,000 short, so it must treat more operating segments as reportable, even though they fail every 10% test, until their added external revenue is at least \$250,000.
+
+</MultipleChoice>
+
+### Example: Bear Co.'s Five Segments {/* #example-bear-cos-five-segments */}
 
 Bear Co. has five operating segments. All revenue is from external customers.
 
@@ -172,11 +270,39 @@ Segments A through D are reportable, and E goes in "all other." The 75% check is
 
 The most common mistake on this test is to compare each segment with 10% of **net** profit. The comparison base is the larger of total profits or total losses, each taken separately.
 
+<MultipleChoice>
+
+Polar Inc. has six operating segments. Their profit or loss for Year 2, as reported to the chief operating decision maker, is:
+
+| Segment | Profit (loss) |
+|---|---:|
+| Software | \$400,000 |
+| Hardware | 200,000 |
+| Services | (500,000) |
+| Cloud | 80,000 |
+| Training | (60,000) |
+| Licensing | 20,000 |
+
+Under the profit or loss test, a segment is reportable if the absolute amount of its profit or loss is at least what amount?
+
+- \$14,000
+  > This is 10% of the net combined result of \$140,000. The test never uses the net amount; it uses the greater of total profits or total losses, each taken separately.
+- \$56,000
+  > This is 10% of the combined losses of \$560,000. The base is the greater of combined profits and combined losses, and the profits, \$700,000, are greater.
+- [o] \$70,000
+  > The profitable segments earned \$700,000 in total, and the loss segments lost \$560,000. The greater is \$700,000, and 10% of it is \$70,000.
+- \$126,000
+  > This is 10% of the sum of all six absolute amounts, \$1,260,000. The test uses the greater of total profits or total losses, not their sum.
+
+The profit or loss test compares the absolute amount of each segment's result with 10% of the greater, in absolute amount, of the combined profit of all segments that reported a profit or the combined loss of all segments that reported a loss. Combined profits are \$400,000 + \$200,000 + \$80,000 + \$20,000 = \$700,000, and combined losses are \$500,000 + \$60,000 = \$560,000, so the threshold is \$70,000. Software, Hardware, Services, and Cloud meet it. Training and Licensing do not, though either could still be reportable under the revenue or assets test.
+
+</MultipleChoice>
+
 ---
 
-## Required Segment Disclosures
+## Required Segment Disclosures {/* #required-segment-disclosures */}
 
-### Updated Requirements (ASU 2023-07)
+### Updated Requirements (ASU 2023-07) {/* #updated-requirements-asu-2023-07 */}
 
 ASU 2023-07, eligible for testing since July 1, 2024, expanded segment disclosures, mainly so that investors can see each segment's major expenses. The 10% tests, the 75% test, and the aggregation criteria did not change. The main additions:
 
@@ -197,7 +323,33 @@ For example, Polar Inc.'s CODM, its chief executive officer, receives monthly re
 | Less: other segment items (rent, travel, and other operating costs) | (50,000) |
 | **Segment operating income** | **\$300,000** |
 
-### The Full Set of Disclosures
+<MultipleChoice>
+
+Polar Inc., a public entity, reports segment operating income as its measure of segment profit. Its chief operating decision maker (CODM) receives monthly reports for the Cloud segment that show cost of revenue and employee compensation separately. Cloud's other operating costs, mainly rent and travel, are included in segment operating income but are not reported to the CODM separately. A \$150,000 allocation of corporate overhead is not included in segment operating income. For Year 2, Cloud reported:
+
+| Cloud segment | Amount |
+|---|---:|
+| Revenue | \$3,000,000 |
+| Cost of revenue | 1,200,000 |
+| Employee compensation | 700,000 |
+| Segment operating income | 800,000 |
+
+Under the expanded segment disclosure requirements, what amount should Polar disclose as other segment items for Cloud?
+
+- \$0
+  > This assumes costs not regularly provided to the CODM drop out of the disclosure. Other segment items exist to bridge from revenue less the significant expenses to segment profit, so they include those costs.
+- [o] \$300,000
+  > Revenue of \$3,000,000 less the significant expenses of \$1,900,000 is \$1,100,000, and segment operating income is \$800,000, so other segment items are \$300,000.
+- \$450,000
+  > This adds the \$150,000 corporate overhead allocation. That allocation is not included in segment operating income, so it is not part of the bridge to that measure.
+- \$1,100,000
+  > This is revenue less the significant expenses. Other segment items are the difference between that amount and segment profit or loss.
+
+Significant segment expenses are the categories regularly provided to the CODM and included in segment profit or loss: cost of revenue (\$1,200,000) and employee compensation (\$700,000). Other segment items are the difference between revenue less those expenses and segment operating income: \$3,000,000 - \$1,900,000 - \$800,000 = \$300,000, which is the rent, travel, and other operating costs, described qualitatively in the note. The corporate overhead allocation falls outside the segment measure, so it appears in the reconciliation to consolidated income, not in other segment items.
+
+</MultipleChoice>
+
+### The Full Set of Disclosures {/* #the-full-set-of-disclosures */}
 
 | Category | What is disclosed |
 | --- | --- |
@@ -211,7 +363,7 @@ The **major customer** disclosure applies when revenue from a single external cu
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key point |
 | --- | --- |

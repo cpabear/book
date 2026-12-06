@@ -1,3 +1,7 @@
+---
+uid: aud-soc-reports
+---
+
 # SOC Reports
 
 Many entities hand important processes to outside providers: payroll to a payroll processor, investment custody to a bank, the entire accounting system to a cloud software company. When those providers process transactions that end up in the financial statements, their controls become part of the entity's system of internal control, and the auditor cannot ignore them just because they sit in someone else's building. The usual way the auditor learns about them is a **SOC report**, a report by the provider's own CPA on its controls. This chapter explains the types of SOC reports, the difference between Type 1 and Type 2 reports, how the auditor uses a report, complementary user entity controls, subservice organizations, and the effect on the auditor's report.
@@ -6,7 +10,7 @@ Some vocabulary first. The entity being audited is the **user entity**, and its 
 
 ---
 
-## Why SOC Reports Matter
+## Why SOC Reports Matter {/* #why-soc-reports-matter */}
 
 When a user entity outsources a process that is significant to its financial reporting, the controls over that process may sit partly or entirely at the service organization. The user auditor must understand them, and may need evidence that they worked, just as if they were the user entity's own controls. Visiting every service organization would be impractical for both sides, so service organizations engage a service auditor once and provide the resulting report to all their customers and their auditors.
 
@@ -14,7 +18,7 @@ When a user entity outsources a process that is significant to its financial rep
 
 ---
 
-## Types of SOC Reports
+## Types of SOC Reports {/* #types-of-soc-reports */}
 
 | Report | Standard | Subject matter | Intended users |
 |---|---|---|---|
@@ -34,7 +38,7 @@ A **SOC 2** report addresses broader questions about a system, such as whether i
 
 ---
 
-## Type 1 and Type 2 Reports
+## Type 1 and Type 2 Reports {/* #type-1-and-type-2-reports */}
 
 SOC 1 and SOC 2 reports come in two types.
 
@@ -47,9 +51,26 @@ SOC 1 and SOC 2 reports come in two types.
 
 A **Type 1** report alone cannot support reliance on controls, because it says nothing about whether they operated. To rely on controls at the service organization, the user auditor needs a **Type 2** report covering an appropriate period, or must perform other tests of those controls.
 
+<MultipleChoice>
+
+Grizzly Inc., whose year ends December 31, outsources payroll processing to a service organization. Payroll is a significant class of transactions, and Grizzly's auditor plans to assess control risk for payroll below the maximum by relying on controls at the service organization. Which report would best support that assessment?
+
+- A SOC 1 Type 1 report on the controls as of September 30
+  > A Type 1 report covers the description and the suitability of the design at a point in time. With no tests of operating effectiveness, it cannot support reliance.
+- [o] A SOC 1 Type 2 report for January 1 through September 30
+  > A SOC 1 report addresses controls relevant to user entities' financial reporting, and a Type 2 report includes the service auditor's tests of operating effectiveness over a period. The auditor still covers October through December, for example with a bridge letter and procedures at Grizzly.
+- A SOC 2 Type 2 report on security and availability for the year
+  > A SOC 2 report addresses the Trust Services Criteria, not financial reporting assertions, so it cannot substitute for a SOC 1 report even though it includes tests.
+- A SOC 3 report on security posted on the provider's website
+  > A SOC 3 report is a short general-use report on the Trust Services Criteria, with no description of the tests and results.
+
+To rely on controls at a service organization, the user auditor needs evidence that they operated effectively. A SOC 1 Type 2 report provides that evidence for the controls and period it covers, provided the auditor is satisfied with the service auditor's competence and independence and the controls address Grizzly's relevant assertions. The auditor also tests any complementary user entity controls it relies on and obtains evidence about the months the report does not cover.
+
+</MultipleChoice>
+
 ---
 
-## Using a SOC 1 Report
+## Using a SOC 1 Report {/* #using-a-soc-1-report */}
 
 The user auditor's work with a SOC 1 report follows a logical sequence.
 
@@ -64,13 +85,30 @@ The user auditor also asks user entity management whether the service organizati
 
 If no suitable report is available, the user auditor can obtain evidence in other ways: by performing procedures at the service organization, by having another auditor perform them, or by performing more substantive procedures on the records the user entity keeps.
 
-**Example:** Polar Inc. uses a cloud-hosted accounting platform. The service organization provides a SOC 1 Type 2 report covering January 1 through September 30, 20X4, with no deviations in the controls relevant to Polar Inc. Because Polar Inc.'s year ends December 31, the auditor obtains a bridge letter from the service organization stating that there were no significant changes to its controls in the fourth quarter, tests Polar Inc.'s own reconciliations of the platform's output for those months, and then relies on the report for the controls it covers.
+**Example:** Polar Inc. uses a cloud-hosted accounting platform. The service organization provides a SOC 1 Type 2 report covering January 1 through September 30, Year 1, with no deviations in the controls relevant to Polar Inc. Because Polar Inc.'s year ends December 31, the auditor obtains a bridge letter from the service organization stating that there were no significant changes to its controls in the fourth quarter, tests Polar Inc.'s own reconciliations of the platform's output for those months, and then relies on the report for the controls it covers.
 
 The SOC report is evidence, not a substitute for judgment. The user auditor decides how much it supports and remains fully responsible for the conclusion.
 
+<MultipleChoice>
+
+Grizzly Inc.'s auditor plans to rely on controls at Grizzly's payroll processor over changes to employees' pay rates. The processor's SOC 1 Type 2 report covers January 1 through September 30. The service auditor found deviations in the pay rate change control and qualified its opinion on that control objective. What should Grizzly's auditor most likely do?
+
+- Rely on the control as planned, since the deviations are described in the report
+  > Describing the deviations does not make the control effective. The service auditor's qualified opinion means the control objective was not achieved.
+- Qualify the opinion on Grizzly's financial statements because of a scope limitation
+  > The auditor can still obtain evidence at Grizzly, so there is no scope limitation. A deviation at the service organization changes the audit plan, not the opinion.
+- Refer to the service auditor's qualified opinion in the auditor's report
+  > A deviation at the service organization is not a reason to modify the opinion, and the user auditor does not refer to the service auditor's work in an unmodified opinion.
+- [o] Perform more work at Grizzly, such as testing its own controls over pay rates
+  > When a relevant control did not operate effectively, the user auditor cannot rely on it as planned and obtains evidence at the user entity instead, through its own controls or more substantive testing.
+
+A Type 2 report supports reliance only on controls that operated effectively. When the service auditor finds deviations in a relevant control, or modifies its opinion on a relevant control objective, the user auditor cannot rely on that control as planned and obtains evidence elsewhere: by testing the user entity's own controls over the outsourced data, such as Grizzly's review of pay rate change reports, or by performing more substantive procedures on payroll. The auditor must still cover October through December as well.
+
+</MultipleChoice>
+
 ---
 
-## Complementary User Entity Controls
+## Complementary User Entity Controls {/* #complementary-user-entity-controls */}
 
 Service organizations design their systems assuming that each customer will perform certain controls of its own. The system description lists these **complementary user entity controls (CUECs)**. The service organization's controls achieve their objectives only if the user entity's complementary controls are in place and working.
 
@@ -82,9 +120,26 @@ Service organizations design their systems assuming that each customer will perf
 
 If Kodiak Partners does not perform these controls, the control objectives in the report may not be achieved for Kodiak Partners, whatever the custodian does. The auditor cannot rely on those controls without more testing.
 
+<MultipleChoice>
+
+Kodiak Partners' investment custodian provides a SOC 1 Type 2 report covering Kodiak's full year, with no deviations. The report lists a complementary user entity control: each customer reconciles its investment records to the custodian's statements monthly. Kodiak's auditor, who had planned to rely on the custodian's controls, learns that Kodiak stopped performing the reconciliations in March, when its investment accountant left. What is the most likely effect?
+
+- None, because the service auditor found no deviations in the custodian's controls
+  > The service auditor tests the custodian's controls, not Kodiak's. The control objectives assume Kodiak's reconciliations, so a clean report is not enough when they are missing.
+- [o] The auditor cannot rely on the related controls as planned without more work
+  > The custodian's controls achieve their objectives only if Kodiak's complementary controls operate. Without the reconciliations, the auditor obtains more evidence, for example by confirming holdings with the custodian at year-end.
+- The auditor should obtain a Type 1 report covering the period after March
+  > A Type 1 report covers design at a point in time and provides no evidence of operation. The gap is at Kodiak, not at the custodian.
+- The service auditor must modify its opinion to reflect Kodiak's missing control
+  > The service auditor reports on the custodian's controls for all its customers. One customer's failure to perform its own controls does not change that report.
+
+A service organization designs its controls assuming its customers perform complementary user entity controls, and the system description lists them. The control objectives in a SOC 1 report may not be achieved for a user entity that does not perform them, however well the service organization's controls work. The user auditor determines whether the user entity has the controls and tests them if it plans to rely on the related controls at the service organization. When they are missing, it does more substantive work instead.
+
+</MultipleChoice>
+
 ---
 
-## Subservice Organizations
+## Subservice Organizations {/* #subservice-organizations */}
 
 A service organization may itself outsource part of its work to a **subservice organization**, as when a payroll processor uses a separate company to host its data center. The service organization's report handles the subservice organization in one of two ways.
 
@@ -97,9 +152,26 @@ Under the carve-out method, the description also identifies **complementary subs
 
 **Example:** Honey Entertainment uses a benefits administrator that relies on a subservice organization to process health claims. The administrator's SOC 1 report uses the carve-out method. If the claims processing is significant to Honey Entertainment's financial statements, its auditor obtains the subservice organization's SOC 1 report or performs other procedures to address those controls.
 
+<MultipleChoice>
+
+Kodiak Partners uses a payroll processor whose SOC 1 Type 2 report covers its payroll calculation controls. The processor runs its system in a data center operated by another company, and its report uses the carve-out method for the data center. The data center's controls over access to the payroll system are relevant to Kodiak's audit. How should Kodiak's auditor obtain evidence about those controls?
+
+- From the processor's report, because its service auditor tested the data center's controls
+  > That describes the inclusive method. Under the carve-out method, the data center's controls are excluded from the description and from the service auditor's tests.
+- From testing the complementary user entity controls described in the processor's report
+  > Complementary user entity controls are controls Kodiak itself must perform. They complement the processor's controls but say nothing about the data center's.
+- [o] From another source, such as the data center's own SOC 1 report or other procedures
+  > The carve-out method leaves the subservice organization's controls outside the report, so the user auditor looks elsewhere for evidence about them when they are relevant.
+- From an inquiry of the processor's management about the data center's controls
+  > Inquiry of the processor's management alone does not show that controls at another company were designed and operated effectively.
+
+A service organization's report handles a subservice organization in one of two ways. The inclusive method brings the subservice organization's relevant controls into the description and the tests; the carve-out method leaves them out and lists the complementary subservice organization controls the service organization assumes. Under the carve-out method, the user auditor obtains evidence about relevant subservice controls from another source, such as the subservice organization's own SOC 1 report or procedures performed there.
+
+</MultipleChoice>
+
 ---
 
-## Who Is Responsible for What
+## Who Is Responsible for What {/* #who-is-responsible-for-what */}
 
 | Party | Responsibilities |
 |---|---|
@@ -110,7 +182,7 @@ Under the carve-out method, the description also identifies **complementary subs
 
 ---
 
-## Effect on the Auditor's Report
+## Effect on the Auditor's Report {/* #effect-on-the-auditors-report */}
 
 If the user auditor cannot obtain sufficient appropriate evidence about services that are significant to the user entity's financial statements (for example, there is no SOC report and the service organization will not allow other procedures), the result is a **scope limitation**. Depending on how material and pervasive the possible effects are, the user auditor issues a **qualified opinion** or a **disclaimer of opinion**.
 
@@ -123,3 +195,20 @@ The user auditor should **not refer** to the work of the service auditor in a re
 A user auditor never divides responsibility with a **service auditor**. Do not confuse this with a group audit, where the group auditor may decide to **make reference** to a **referred-to auditor**, another firm that audited a component and whose report the group auditor uses without supervising its work.
 
 :::
+
+<MultipleChoice>
+
+Polar Inc., a nonissuer, uses a service organization to process all of its sales, receivables, and cash receipts. The service organization has no SOC 1 report and will not let Polar's auditor perform procedures there, and Polar keeps no records of its own that would let the auditor test these accounts substantively. The auditor concludes that the possible effects are material and pervasive. Which opinion should the auditor express?
+
+- [o] A disclaimer of opinion
+  > When the auditor cannot obtain sufficient appropriate evidence and the possible effects are both material and pervasive, the auditor disclaims an opinion.
+- A qualified opinion
+  > A qualified opinion fits a scope limitation whose possible effects are material but not pervasive. Here they are pervasive.
+- An adverse opinion
+  > An adverse opinion is for misstatements that are material and pervasive. The auditor has not found misstatements; it cannot obtain evidence.
+- An unmodified opinion with an emphasis-of-matter paragraph
+  > An emphasis-of-matter paragraph draws attention to a matter properly presented in the financial statements. It cannot make up for evidence the auditor could not obtain.
+
+If the user auditor cannot obtain sufficient appropriate evidence about services that are significant to the user entity's financial statements, the result is a scope limitation. The opinion depends on how material and pervasive the possible effects are: a qualified opinion when they are material but not pervasive, and a disclaimer of opinion when they are also pervasive. Whatever the opinion, the user auditor does not divide responsibility with a service auditor.
+
+</MultipleChoice>

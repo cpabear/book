@@ -1,3 +1,7 @@
+---
+uid: aud-written-representations
+---
+
 # Written Representations
 
 Near the end of the audit, the auditor asks management to put in writing what it has said throughout the engagement: that it is responsible for the financial statements, that it has given the auditor everything relevant, that it knows of no fraud beyond what it has disclosed, and more. This **management representation letter** does not prove much on its own, but it puts management formally on record, and a refusal to sign it is one of the clearest warning signs an auditor can get. This chapter covers the purpose of written representations, who provides them, which ones are required, their date, and what happens when representations are doubtful or refused.
@@ -6,7 +10,7 @@ For nonissuers, the standard is **AU-C 580**; for issuers, **AS 2805**.
 
 ---
 
-## What Written Representations Are For
+## What Written Representations Are For {/* #what-written-representations-are-for */}
 
 Written representations do two things. They **confirm management's responsibilities** for the financial statements, and they **support other audit evidence** about specific matters, especially matters within management's knowledge that are hard to verify any other way, such as management's intentions.
 
@@ -14,15 +18,32 @@ They are **necessary but not sufficient** evidence. They never replace procedure
 
 **Example:** In auditing Bear Co.'s revenue, the auditor tests contracts, shipments, and cash receipts. The auditor also asks Bear Co.'s CEO and CFO to represent in writing that there are no side agreements with customers that change the terms of the recorded sales. The representation supports, but does not replace, the revenue testing.
 
+<MultipleChoice>
+
+During the audit of Kodiak Partners, a nonissuer, Honeycomb & Hollow LLP considers which of Kodiak's assertions it will support with written representations from management. For which of the following would a written representation most likely be an important part of the audit evidence?
+
+- The existence of cash held at Kodiak's bank at year-end
+  > Cash at a bank is best supported by confirming it with the bank and reconciling it. A representation would add little to that external evidence.
+- The quantity of inventory on hand at the year-end count
+  > Inventory quantities are supported by observing the count and test counting. Management's statement about them is weak evidence by comparison.
+- [o] Management's intent to hold a debt security until it matures
+  > Intent exists only in management's mind, so a written representation, together with evidence of past actions consistent with it, is an important part of the support for classifying the security as held to maturity.
+- The fair value of an equity security traded on a stock exchange
+  > A listed security's fair value can be checked against quoted market prices, which are independent evidence. A representation is not needed for it.
+
+Written representations are necessary but never sufficient evidence, and they do not replace procedures the auditor can perform. Their value is greatest for matters known only to management, especially intent. Classifying a debt security as held to maturity depends on management's intent and ability to hold it, so the auditor considers whether management's past actions are consistent with that intent and obtains a written representation about it. Existence of cash, inventory quantities, and quoted fair values are supported by confirmation, observation, and market prices.
+
+</MultipleChoice>
+
 ---
 
-## Who Provides the Representations
+## Who Provides the Representations {/* #who-provides-the-representations */}
 
 The auditor requests written representations from **members of management with appropriate responsibilities for the financial statements and knowledge of the matters concerned**, normally the **chief executive officer and chief financial officer** or people in equivalent roles. When appropriate, the auditor may also request representations from those charged with governance. The letter is addressed to the auditor. A representation letter comes from the entity's management; the separate letter from the entity's legal counsel about litigation is a different piece of evidence.
 
 ---
 
-## Representations the Auditor Must Request
+## Representations the Auditor Must Request {/* #representations-the-auditor-must-request */}
 
 Some representations are required on every audit. They fall into a few groups.
 
@@ -54,23 +75,57 @@ The auditor requests additional representations when they are needed to support 
 
 **Example:** During the audit of Kodiak Partners, the auditor learns that a significant customer filed for bankruptcy in January, after the December 31 year-end. After evaluating the customer's condition at year-end and the adjustment to the allowance, the auditor obtains the standard representation on subsequent events and confirms that the letter does not contradict what the auditor found.
 
+<MultipleChoice>
+
+The management representation letter of Bear Co., a nonissuer, states that representations are limited to matters that are material, and it includes a paragraph, agreed with Honeycomb & Hollow LLP, that defines material for this purpose and sets a \$20,000 floor below which matters are not treated as exceptions. Which of the following representations should apply regardless of amount?
+
+- [o] Management knows of no fraud involving management or employees with key control roles
+  > Any fraud by management or by employees with significant roles in internal control matters to the audit whatever its size, so materiality does not limit this representation.
+- All known actual or possible litigation and claims have been accounted for and disclosed
+  > Litigation and claims are reflected in amounts and disclosures in the financial statements, so this representation may be limited to material matters.
+- All subsequent events requiring adjustment or disclosure have been adjusted or disclosed
+  > Subsequent events matter to the extent they affect the financial statements, so the agreed materiality limit may apply to this representation.
+- Recorded receivables represent valid claims against customers at the balance sheet date
+  > This representation is about an amount in the financial statements, so the agreed materiality limit may apply to it.
+
+Many representations may be limited to matters that are material, individually or collectively, once management and the auditor agree on what material means for this purpose. The limit does not apply to representations that are not tied to amounts, such as management's acknowledgment of its responsibilities, or to representations about fraud involving management or employees with significant roles in internal control, because such fraud affects the auditor's view of management's integrity and the whole audit, whatever its size.
+
+</MultipleChoice>
+
 ---
 
-## Date and Periods Covered
+## Date and Periods Covered {/* #date-and-periods-covered */}
 
 The representation letter is dated **as of the date of the auditor's report**, not the balance sheet date. That is the date through which the auditor is responsible for subsequent events, so management's representations need to cover the same period. A letter dated earlier leaves a gap, and the auditor would need an updated letter.
 
 The representations cover **all the financial statements and periods referred to in the auditor's report**. If the report covers two years, the letter covers both years, even if current management was not in place for the earlier one. When the auditor dual dates the report for a later event, the auditor may need an additional representation about that event as of the later date.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP's report on Kodiak Partners, a nonissuer, covers comparative financial statements for Year 1 and Year 2. Kodiak's chief executive officer and chief financial officer both joined in March, Year 2, replacing executives who left the company, and the new officers say they cannot speak for Year 1. From whom, and for which periods, should the auditor request written representations?
+
+- The new CEO and CFO, for Year 2 only
+  > The representations must cover every period referred to in the auditor's report. Limiting them to Year 2 leaves Year 1 unsupported.
+- [o] The new CEO and CFO, for Year 1 and Year 2
+  > Current management provides the representations for all the financial statements and periods referred to in the report, even for a period before it was in place.
+- The former executives for Year 1, and the new ones for Year 2
+  > The representations come from current management, which is responsible for the financial statements being reported on, not from executives who have left.
+- The board of directors, for Year 1 and Year 2, in place of management
+  > The auditor may also ask those charged with governance for representations, but they do not replace the representations of management with responsibility for the financial statements.
+
+Written representations are requested from members of management with appropriate responsibility for the financial statements and knowledge of the matters, normally the CEO and CFO, and they cover all the financial statements and periods referred to in the auditor's report. A change in management does not shorten that period: the new CEO and CFO make the representations for Year 1 as well as Year 2, after making whatever inquiries they need to do so, and the letter is dated as of the date of the auditor's report.
+
+</MultipleChoice>
+
 ---
 
-## When Representations Are Doubtful or Refused
+## When Representations Are Doubtful or Refused {/* #when-representations-are-doubtful-or-refused */}
 
-### Doubts About Reliability
+### Doubts About Reliability {/* #doubts-about-reliability */}
 
 If the auditor has concerns about the competence, integrity, or ethical values of management, or if a written representation is **inconsistent with other evidence**, the auditor performs procedures to resolve the matter. If it remains unresolved, the auditor reconsiders the assessment of management's integrity and the effect on the reliability of all representations and other evidence, and determines the possible effect on the opinion.
 
-### Refusal to Provide Representations
+### Refusal to Provide Representations {/* #refusal-to-provide-representations */}
 
 If management does not provide one or more requested representations, the auditor discusses the matter with management, reevaluates management's integrity and the effect on the reliability of other representations and evidence, and determines the effect on the opinion.
 
@@ -84,15 +139,32 @@ A refusal to provide the representations about management's responsibilities lea
 
 :::
 
+<MultipleChoice>
+
+Near the end of the audit of Kodiak Partners, a nonissuer, the auditor asks Kodiak's chief executive officer and chief financial officer to sign the management representation letter. They sign every representation except the one stating that they have provided the auditor with all relevant information and the access agreed in the terms of the engagement. The auditor's procedures found no material misstatements. What should the auditor do?
+
+- Express an unmodified opinion and add an emphasis-of-matter paragraph
+  > An emphasis-of-matter paragraph points readers to a matter that is properly presented in the financial statements. It cannot make up for a missing representation.
+- Express an unmodified opinion, because other evidence supports the amounts
+  > Written representations are not sufficient evidence on their own, but the ones about management's responsibilities are required on every audit. Other evidence cannot replace them.
+- Express a qualified opinion because of a limitation on the scope of the audit
+  > A qualified opinion may fit when management refuses some other representation. This one is about management's responsibilities, the foundation of the audit, so its refusal calls for a stronger response.
+- [o] Disclaim an opinion or withdraw from the engagement
+  > Refusing a representation about management's responsibilities, such as having provided all relevant information and access, requires the auditor to disclaim an opinion or withdraw.
+
+Under AU-C 580, the representations about management's responsibilities are the premise on which the audit is conducted: among them, that management has fulfilled its responsibility for preparing and fairly presenting the financial statements, that it has provided all relevant information and access as agreed, and that all transactions have been recorded. If management refuses any of them, or the auditor concludes they are unreliable, the auditor disclaims an opinion or withdraws. Clean results from other procedures do not change that, because the auditor cannot know what information was withheld. Refusal of other representations calls for judgment about the effect, which may be a qualified opinion or a disclaimer.
+
+</MultipleChoice>
+
 ---
 
-## Other Engagements
+## Other Engagements {/* #other-engagements */}
 
 Written representations are not limited to audits. Accountants obtain them in **reviews** of financial statements under the SSARSs and in **reviews of interim financial information**, and practitioners obtain them from the responsible party in attestation **examinations and reviews**. The content follows the same logic: management takes responsibility for the subject matter and confirms that it has provided all relevant information. Compilations and preparation engagements, which provide no assurance, do not require a representation letter.
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key point |
 |---|---|

@@ -1,10 +1,14 @@
+---
+uid: aud-audit-data-analytics
+---
+
 # Audit Data Analytics
 
 For most of auditing's history, the auditor looked at a sample because looking at everything was impossible. **Audit data analytics (ADAs)** change that: with the right data and software, the auditor can analyze every transaction in a population, find the handful that look wrong, and focus the work there. This chapter covers what ADAs are and the process for performing them, the data skills the blueprint tests (how relational databases are structured, measurement scales, requesting and transforming data), the four categories of analytics, how ADAs are used at each stage of the audit, and how to read and act on the results. The reliability of the underlying data is covered in [Reliability of Data and Information](./reliability-of-data-and-information.md).
 
 ---
 
-## What Audit Data Analytics Are
+## What Audit Data Analytics Are {/* #what-audit-data-analytics-are */}
 
 Audit data analytics are techniques for discovering and analyzing **patterns, anomalies, and other useful information** in the data underlying an audit, often across **entire populations**, through analysis, modeling, and visualization. They can be used in risk assessment, tests of controls, substantive procedures, and the overall conclusion.
 
@@ -14,7 +18,7 @@ The main benefits are broader coverage (100% of transactions instead of a sample
 
 ---
 
-## The ADA Process
+## The ADA Process {/* #the-ada-process */}
 
 The AICPA's guidance describes five steps:
 
@@ -30,9 +34,9 @@ The planning step is where many analytics go wrong. An analysis without a clear 
 
 ---
 
-## Working With Data
+## Working With Data {/* #working-with-data */}
 
-### Relational Databases
+### Relational Databases {/* #relational-databases */}
 
 Most accounting data lives in **relational databases**, which organize data into related tables.
 
@@ -48,7 +52,24 @@ Most accounting data lives in **relational databases**, which organize data into
 
 The ISC chapter [Relational Databases](../../isc/data-management/relational-databases.md) covers keys, integrity rules, and normalization in more depth, with an example of examining a database's structure.
 
-### Measurement Scales
+<MultipleChoice>
+
+Bear Co.'s invoices table and shipments table are linked by order number, a foreign key in the invoices table. The shipments table holds every shipment from the start of Year 2 through February, Year 3. The auditor writes a query that lists each invoice recorded as Year 2 revenue whose order number has no matching record in the shipments table. Which assertion about Year 2 revenue does this query most directly test?
+
+- Completeness
+  > Completeness is tested in the other direction: listing shipments with no matching invoice, which points to sales that were never billed or recorded.
+- Cutoff
+  > Cutoff concerns sales recorded in the wrong period. It would be tested by comparing the invoice dates of matched records with their shipment dates, such as December invoices shipped in January.
+- [o] Occurrence
+  > An invoice with no shipment at all, even two months after year-end, may record a sale that never happened. Starting from recorded invoices and looking for support tests occurrence.
+- Classification
+  > Classification asks whether transactions were recorded in the proper accounts. Matching invoices to shipments says nothing about the accounts used.
+
+A query that joins two tables and lists the records in one table with no match in the other works like a test of direction. Starting from recorded invoices and looking for the shipments that support them is the database version of vouching, so it tests occurrence. Starting from shipments and looking for invoices is tracing, which tests completeness, as in the Grizzly Inc. example above. Because the shipments table runs two months past year-end, an unmatched Year 2 invoice is not merely a late shipment; it has no shipment at all.
+
+</MultipleChoice>
+
+### Measurement Scales {/* #measurement-scales */}
 
 The type of data determines which analyses make sense:
 
@@ -61,11 +82,45 @@ The type of data determines which analyses make sense:
 
 Data are also **discrete** or **continuous**. Discrete data take countable values, such as the number of invoices or employees. Continuous data can take any value in a range, such as weight or elapsed time. Averaging a nominal field such as vendor ID produces a number with no meaning, so matching the analysis to the scale matters.
 
-### Requesting Data
+<MultipleChoice>
+
+The auditor of Polar Inc. imports Polar's customer master file into an analytics tool. Which of the following fields is measured on an ordinal scale?
+
+- Customer account number assigned by the ERP system
+  > An account number is a label. Its digits identify the customer but have no order or size that means anything, so it is nominal.
+- [o] Credit risk tier (low, medium, high)
+  > The tiers have a meaningful order, but the gaps between them are not equal or measurable, which is what defines an ordinal scale.
+- Date the customer's account was opened
+  > Dates are ordered with equal gaps, so the days between two dates are meaningful, but there is no true zero. That makes them interval data.
+- Balance owed in dollars at year-end
+  > Dollar amounts have equal gaps and a true zero, so ratios such as one balance being twice another are meaningful. That is a ratio scale.
+
+Nominal data are labels (account numbers), ordinal data are ordered categories (risk tiers, credit ratings), interval data have equal gaps but no true zero (calendar dates), and ratio data have a true zero (dollar amounts, quantities). The scale limits the analysis: the auditor can rank customers by risk tier or find the median tier, but averaging the tiers or the account numbers produces a meaningless number.
+
+</MultipleChoice>
+
+### Requesting Data {/* #requesting-data */}
 
 A good **data extraction request** is specific. It identifies the source system and tables, the fields (attributes) needed and their data types, the period covered, the file format, and the control totals (record counts and dollar totals) that should accompany the file so the auditor can check that the extraction is complete. A data dictionary describing each field helps the auditor interpret the data correctly.
 
-### Transforming Data
+<MultipleChoice>
+
+The auditor of Polar Inc. sends Polar's IT department a request for the year's sales transactions from its ERP system. The request names the source tables and fields, covers January 1 through December 31, Year 2, asks for a delimited text file, and includes a data dictionary template for Polar to fill in. Which additional item in the request would best let the auditor confirm that the file received contains every transaction?
+
+- The data type and maximum length of each field in the file
+  > Data types help the auditor load and interpret the data correctly, but they say nothing about whether records are missing.
+- The name of the Polar employee who runs the extraction
+  > Knowing who ran the extraction may matter for authenticity, but it does not show whether the file includes every transaction.
+- A list of the Polar users who can post sales transactions
+  > A list of users with posting access relates to controls over the ERP system, not to whether this extraction captured the full population.
+- [o] Record counts and dollar totals from the ERP system
+  > Control totals let the auditor compare the number of records and the dollar total in the file with what the system holds, revealing records dropped or added in the extraction.
+
+A specific data request identifies the source system and tables, the fields and their data types, the period, the file format, and the control totals that should accompany the file. The control totals (record counts and dollar totals) are what let the auditor check that the extraction is complete. After transforming the data, the auditor confirms that the prepared file still reconciles to those totals, because cleaning can silently drop records. Agreement with the source system shows that the file is complete relative to the system, though not that the system itself captured every sale.
+
+</MultipleChoice>
+
+### Transforming Data {/* #transforming-data */}
 
 Raw data rarely arrive ready to analyze. Auditors often describe preparation as **ETL: extract, transform, load**.
 
@@ -77,13 +132,13 @@ Raw data rarely arrive ready to analyze. Auditors often describe preparation as 
 
 Every transformation should be documented, and the auditor should confirm that the prepared data still reconcile to the source totals. Cleaning that silently drops records is a common way for an analysis to go wrong.
 
-### Structured and Unstructured Data
+### Structured and Unstructured Data {/* #structured-and-unstructured-data */}
 
 Most ADAs use **structured data**, which fits predefined rows and fields: general ledger detail, payroll registers, inventory files. **Unstructured data**, such as emails, contracts, and scanned documents, has no predefined format and must be processed before it can be analyzed, which raises extra questions about completeness and extraction accuracy. AI tools that read contracts or summarize documents are one way auditors now work with unstructured data; their output still has to be checked against the source documents (see the AI-generated lease schedule example in [Reliability of Data and Information](./reliability-of-data-and-information.md#applying-the-four-attributes-to-an-ai-generated-schedule)).
 
 ---
 
-## Four Categories of Analytics
+## Four Categories of Analytics {/* #four-categories-of-analytics */}
 
 | Category | Question It Answers | Audit Example |
 |---|---|---|
@@ -94,33 +149,50 @@ Most ADAs use **structured data**, which fits predefined rows and fields: genera
 
 Most audit analytics in use today are descriptive or diagnostic. Be ready to classify a described procedure into the right category.
 
+<MultipleChoice>
+
+Grizzly Inc.'s gross margin fell from 38% to 32% this year. To find out why, the audit team breaks the decline down by product line, region, and month, and finds that it came almost entirely from one region, where a large customer began receiving volume rebates. Which category of data analytics did the team use?
+
+- [o] Diagnostic
+  > Drilling into the decline by product line, region, and month to find its cause answers "Why did it happen?", the question diagnostic analytics address.
+- Descriptive
+  > Descriptive analytics summarize what happened, such as reporting the drop from 38% to 32%. The team went further and found the cause.
+- Predictive
+  > Predictive analytics estimate what is likely to happen, such as forecasting next year's margin. The team analyzed a change that had already occurred.
+- Prescriptive
+  > Prescriptive analytics recommend what to do, such as where to concentrate testing. The team's work identified a cause, not a course of action.
+
+Descriptive analytics answer what happened, diagnostic analytics why it happened, predictive analytics what is likely to happen, and prescriptive analytics what to do about it. Here the team started from a known change and drilled into the data to explain it. The finding then shapes the audit: the team would test how the rebates were recorded and whether the liability for rebates owed at year-end is complete.
+
+</MultipleChoice>
+
 ---
 
-## Using ADAs Throughout the Audit
+## Using ADAs Throughout the Audit {/* #using-adas-throughout-the-audit */}
 
-### Risk Assessment
+### Risk Assessment {/* #risk-assessment */}
 
 ADAs help identify where misstatements are most likely: unusual growth by product line or customer, journal entries posted at odd hours, by unusual users, or in round amounts, and digit patterns that depart from what **Benford's Law** predicts.
 
 **Example:** Planning the audit of Grizzly Inc., the team runs a Benford's Law analysis on all vendor payments over \$1,000. Payments beginning with the digit 8 occur far more often than expected. Investigation finds a procurement clerk who set up a fictitious vendor and billed between \$8,000 and \$8,999 each time, staying just under the \$10,000 level that requires a manager's approval.
 
-### Tests of Controls
+### Tests of Controls {/* #tests-of-controls */}
 
 ADAs can test a control across the whole population instead of a sample: checking every purchase for a three-way match, confirming that every disbursement over the approval limit at Sloth Security carries the required authorization, or analyzing user access logs for conflicts in segregation of duties.
 
-### Tests of Details
+### Tests of Details {/* #tests-of-details */}
 
 ADAs can provide direct evidence about assertions: matching the full revenue population to shipping records (occurrence and cutoff), comparing the inventory master file to the general ledger, or recalculating depreciation for every asset Bear Co. owns. When an analysis covers the whole population and the data are reliable, the auditor may not need a separate sample for that assertion. Under PCAOB amendments effective for fiscal years beginning on or after December 15, 2025, the auditor must investigate the items such an analysis flags, consider whether the items not flagged could still be materially misstated, and, if one analysis serves several purposes, achieve the objective of each (see [Substantive Procedures](./substantive-procedures.md)).
 
-### Analytical Procedures and the Overall Conclusion
+### Analytical Procedures and the Overall Conclusion {/* #analytical-procedures-and-the-overall-conclusion */}
 
 ADAs sharpen analytical procedures: a regression of Polar Inc.'s monthly revenue on headcount, contract volume, and season gives a much more precise expectation than a simple trend. At the end of the audit, visualizing key ratios by quarter helps the auditor judge whether the statements as a whole fit what was learned during the audit.
 
 ---
 
-## Reading and Acting on the Results
+## Reading and Acting on the Results {/* #reading-and-acting-on-the-results */}
 
-### Visualizations
+### Visualizations {/* #visualizations */}
 
 | Visualization | Best Used For | Audit Example |
 |---|---|---|
@@ -132,7 +204,24 @@ ADAs sharpen analytical procedures: a regression of Polar Inc.'s monthly revenue
 
 A scatter plot is the natural choice for spotting outliers, and a line chart for trends over time.
 
-### Interpretation Techniques
+<MultipleChoice>
+
+The auditor of Grizzly Inc. wants to find customer invoices that took unusually long to collect for their size, because slow payment of an otherwise ordinary invoice may point to a dispute or a fictitious sale. The data include each invoice's amount, customer, invoice date, and number of days until payment. Which visualization best suits this objective?
+
+- [o] A scatter plot of amount against days to pay
+  > Plotting each invoice by its amount and its days to payment shows the relationship between the two, so invoices that fall far from the pattern stand out.
+- A line chart of total collections by month
+  > A line chart shows trends over time, such as seasonal collections, but it hides individual invoices and their size.
+- A bar chart of total receivables by customer
+  > A bar chart compares categories, such as customers, but totals hide the relationship between an invoice's size and how long it took to collect.
+- A histogram of days to payment for every invoice
+  > A histogram shows how one variable is distributed. It can show that some invoices were slow, but not whether an invoice was slow for its size.
+
+Match the chart to the question. Bar charts compare categories, line charts show trends over time, histograms show the distribution of one variable, heat maps show concentrations of activity, and scatter plots show the relationship between two variables and the outliers from it. Here the objective is an outlier from a relationship (collection time for a given invoice size), so a scatter plot of amount against days to pay is the right tool. The auditor then investigates the outliers, for example by reading correspondence with those customers.
+
+</MultipleChoice>
+
+### Interpretation Techniques {/* #interpretation-techniques */}
 
 **Regression analysis** models the relationship between the amount being audited and one or more drivers, then compares the model's prediction with the recorded amount.
 
@@ -140,7 +229,7 @@ A scatter plot is the natural choice for spotting outliers, and a line chart for
 
 **Variance analysis** compares recorded amounts with budgets, prior periods, or benchmarks, such as identifying Kodiak Partners' departments that overspent budget by more than 10% and corroborating management's explanations. **Trend analysis** looks for unusual changes over time, such as a buildup of Bear Co.'s inventory over three years or a falling allowance-to-receivables ratio.
 
-### Evaluating Exceptions
+### Evaluating Exceptions {/* #evaluating-exceptions */}
 
 When an ADA flags items, the auditor:
 
@@ -158,7 +247,7 @@ An ADA that finds **no exceptions** does not prove the assertion is free of miss
 
 ---
 
-## Putting It Together: Auditing Revenue at Grizzly Inc.
+## Putting It Together: Auditing Revenue at Grizzly Inc. {/* #putting-it-together-auditing-revenue-at-grizzly-inc */}
 
 Grizzly Inc., a midsize manufacturer, reports revenue of \$48 million.
 
@@ -170,7 +259,7 @@ Grizzly Inc., a midsize manufacturer, reports revenue of \$48 million.
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Point |
 |---|---|

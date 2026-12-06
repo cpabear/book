@@ -1,10 +1,14 @@
+---
+uid: aud-coso-framework
+---
+
 # COSO Framework
 
 When auditors, regulators, and managers talk about internal control in the United States, they almost always mean the framework published by the **Committee of Sponsoring Organizations of the Treadway Commission (COSO)**. Its *Internal Control: Integrated Framework* (updated in 2013) gives everyone a shared vocabulary: what internal control is, what it is for, and how to tell whether it works. It is the framework management uses to assess internal control over financial reporting, the one the auditor uses to evaluate it, and the only internal control framework in the AUD References. This chapter defines internal control, then walks through the framework's structure and its five components and seventeen principles, and ends with why the auditor needs to understand internal control on every audit.
 
 ---
 
-## What Internal Control Is
+## What Internal Control Is {/* #what-internal-control-is */}
 
 COSO defines **internal control** as a process, effected by an entity's board of directors, management, and other personnel, designed to provide **reasonable assurance** regarding the achievement of objectives relating to operations, reporting, and compliance. Each part of that definition does work. Internal control is a *process*, not a policy manual. It is carried out by *people* at every level. And it provides *reasonable*, not absolute, assurance.
 
@@ -20,13 +24,13 @@ The framework groups objectives into three categories:
 
 A financial statement auditor cares mainly about the reporting objective, specifically internal control over financial reporting. Some operations and compliance controls matter too, when they affect the financial statements. A control that restricts access to the warehouse is an operations control that also protects the existence of inventory.
 
-### Why Assurance Is Only Reasonable
+### Why Assurance Is Only Reasonable {/* #why-assurance-is-only-reasonable */}
 
 No system of internal control can provide absolute assurance. People make mistakes and use poor judgment, two or more people can collude to get around a control, management can override controls, and an entity will not spend more on a control than the risk it addresses is worth. These **inherent limitations**, and the risk of management override in particular, are the subject of the next chapter, [Limitations of Controls and Management Override](/aud/internal-control/limitations-of-controls-and-management-override).
 
 ---
 
-## How the Framework Is Built
+## How the Framework Is Built {/* #how-the-framework-is-built */}
 
 The framework has three layers. There are **five components** of internal control. Each component is supported by **principles**, seventeen in total, that describe what the component requires. Each principle comes with **points of focus**, which are characteristics that help management judge whether the principle is present and functioning; they are guidance, not a checklist.
 
@@ -36,9 +40,26 @@ The five components, in the order COSO presents them, are the control environmen
 
 COSO often draws the framework as a cube. One face shows the three objective categories, another the five components, and the third the entity's organizational structure (entity, division, operating unit, function). The picture makes a simple point: every component applies to every objective at every level of the organization.
 
+<MultipleChoice>
+
+In assessing internal control over financial reporting under the COSO framework, Grizzly Industries' management concludes that all five components and all relevant principles are present and functioning and that the components operate together. Management also finds that two of the points of focus listed under one principle do not fit Grizzly's business, and it has no practices that match them. Which of the following is correct?
+
+- Grizzly cannot conclude that internal control is effective until every point of focus is present
+  > Points of focus are not requirements. Effectiveness depends on the components and principles, not on a checklist of points of focus.
+- The missing points of focus are a major deficiency in the related component
+  > A major deficiency is one that severely reduces the likelihood that the entity can achieve its objectives. A point of focus that does not fit the business is not a deficiency at all.
+- The related principle is present but cannot be considered functioning
+  > Whether a principle is present and functioning is judged on the principle as a whole. Points of focus help with that judgment but are not individually required.
+- [o] Grizzly may still conclude that internal control is effective
+  > Points of focus are guidance that helps management judge whether a principle is present and functioning. Management may decide that some do not suit its entity.
+
+The COSO framework has three layers: 5 components, 17 principles, and points of focus. Effective internal control requires each component and each relevant principle to be present and functioning, and the components to operate together. Points of focus are characteristics that help management make that judgment; they are not a checklist, and management may conclude that some do not apply to its entity.
+
+</MultipleChoice>
+
 ---
 
-## Control Environment
+## Control Environment {/* #control-environment */}
 
 The **control environment** is the set of standards, processes, and structures that provide the basis for carrying out internal control across the organization. It is often called the **tone at the top**, and it is the foundation for every other component. A strong set of control activities will not last long under leaders who ignore them.
 
@@ -52,9 +73,26 @@ The **control environment** is the set of standards, processes, and structures t
 
 **Example:** At Bear Co., the CEO talks about ethics at every quarterly all-staff meeting and disciplines employees who violate the code of conduct. The audit committee consists entirely of independent directors who meet privately with the auditor. Job descriptions define who can approve what, the company pays for accounting staff to keep their skills current, and performance reviews include control responsibilities. Each of these is evidence of a strong control environment.
 
+<MultipleChoice>
+
+Which of the following at Bear Co. is part of the control environment component of internal control?
+
+- Accounting reconciles each bank account to the general ledger every month
+  > A reconciliation is a control activity: an action taken to carry out management's directives to mitigate a risk.
+- Management analyzes how a planned system conversion could affect its controls
+  > Identifying and assessing changes that could affect internal control is Principle 9, in the risk assessment component.
+- [o] The board appoints an audit committee of directors independent of management
+  > The board's independence from management and its oversight of internal control is Principle 2, one of the five control environment principles.
+- Internal audit tests key financial controls each year and reports to the audit committee
+  > A periodic evaluation of whether controls are present and functioning is a separate evaluation, part of the monitoring activities component.
+
+The control environment is the foundation of internal control, often called the tone at the top. Its five principles cover integrity and ethical values, the board's independence and oversight, structures and authorities, competence, and accountability. An audit committee of independent directors that oversees financial reporting and internal control is evidence of Principle 2.
+
+</MultipleChoice>
+
 ---
 
-## Risk Assessment
+## Risk Assessment {/* #risk-assessment */}
 
 **Risk assessment** is the entity's process for identifying and analyzing risks to achieving its objectives, as a basis for deciding how to manage them. Because conditions change, the process must be ongoing.
 
@@ -67,9 +105,26 @@ The **control environment** is the set of standards, processes, and structures t
 
 **Example:** Polar Inc. is replacing its billing system. Management identifies the risk that invoices could be lost or duplicated during the conversion (Principle 7), considers whether employees with new system access could create fictitious credit memos (Principle 8), and evaluates how the change affects existing reconciliation controls (Principle 9).
 
+<MultipleChoice>
+
+Panda Records plans to start selling music subscriptions through a new mobile app next year. Before the launch, management meets to analyze how the app's billing could cause revenue to be misstated and whether the company's existing revenue controls will still work once the app is live. Which component of internal control does this activity represent?
+
+- [o] Risk assessment
+  > Identifying and analyzing risks to reliable reporting, including how a significant change could affect internal control (Principle 9), is risk assessment.
+- Control activities
+  > Control activities are the policies and procedures that respond to risks. The meeting identifies and analyzes the risks; any controls Panda Records later designs for the app would be control activities.
+- Monitoring activities
+  > Monitoring evaluates whether existing components are present and functioning, through ongoing or separate evaluations. Here management is looking ahead to a change that has not happened yet.
+- Information and communication
+  > Information and communication covers the systems that capture and report transactions and the way responsibilities and information are shared. Analyzing the risks that a new channel brings is risk assessment.
+
+Risk assessment is the entity's process for identifying and analyzing risks to achieving its objectives, as a basis for deciding how to manage them. Its four principles cover specifying objectives, identifying and analyzing risks, considering the potential for fraud, and identifying and assessing changes that could significantly affect internal control. A new sales channel is such a change, and management's analysis of it before launch is a risk assessment activity.
+
+</MultipleChoice>
+
 ---
 
-## Control Activities
+## Control Activities {/* #control-activities */}
 
 **Control activities** are the actions, established through policies and procedures, that help ensure management's directives to mitigate risks are carried out. They are what most people picture when they hear the words "internal control."
 
@@ -93,7 +148,7 @@ Control activities can be **preventive** (stopping an error before it is recorde
 
 **Physical** controls protect tangible assets and locations: locks, badge readers, cameras, safes. **Logical access** controls protect systems and data: user authentication, role-based permissions, encryption. Both matter, but because most financial data now lives in systems, weak logical access can undo strong physical security. A locked office does not help if anyone can log into the accounting system from home. The [Information Technology Controls](/aud/internal-control/information-technology-controls) chapter covers IT controls in detail.
 
-### Segregation of Duties
+### Segregation of Duties {/* #segregation-of-duties */}
 
 **Segregation of duties** keeps any one person from being able to both commit and conceal an error or fraud. Three functions should be separated: **authorization** of transactions, **recordkeeping**, and **custody** of the related assets (sometimes remembered as **ARC**).
 
@@ -101,9 +156,26 @@ Control activities can be **preventive** (stopping an error before it is recorde
 
 When an entity is too small to separate these duties fully, it relies on **compensating controls**, such as an owner who reviews every bank statement and approves every disbursement.
 
+<MultipleChoice>
+
+Which of the following combinations of duties for one employee of Grizzly Industries would give the greatest opportunity to steal cash and conceal the theft?
+
+- Approving customer credit limits and approving sales returns
+  > Both duties are authorizations. Without access to the cash or to the accounting records, the employee cannot take cash and hide it.
+- Recording sales in the sales journal and posting them to the general ledger
+  > Both duties are recordkeeping. Combining them can let errors go unnoticed, but the employee never handles cash.
+- [o] Receiving customer checks and posting payments to customer accounts
+  > This combines custody of cash with recordkeeping. The employee could keep a payment and hide the theft by crediting the customer with a later customer's payment (lapping) or by writing off the account.
+- Opening the mail and depositing customer checks at the bank
+  > Both duties involve custody of the checks. Because someone else posts the payments, a stolen check would leave the customer's account unpaid, and the customer would complain.
+
+Segregation of duties separates authorization, recordkeeping, and custody of assets so that no one person can both commit and conceal an error or fraud. An employee who handles cash and also keeps the customer accounts can steal a payment and then alter the records to hide it. Each of the other combinations pairs two duties of the same kind, so stealing and concealing would require collusion with someone else.
+
+</MultipleChoice>
+
 ---
 
-## Information and Communication
+## Information and Communication {/* #information-and-communication */}
 
 **Information** is needed for people to carry out their internal control responsibilities, and **communication** is how it reaches them. This component covers the systems that capture and process transactions as well as the channels that share expectations and problems, inside and outside the entity.
 
@@ -117,7 +189,7 @@ When an entity is too small to separate these duties fully, it relies on **compe
 
 ---
 
-## Monitoring Activities
+## Monitoring Activities {/* #monitoring-activities */}
 
 **Monitoring activities** determine whether each of the five components, and the principles within them, is present and functioning. Monitoring can be **ongoing**, built into normal operations, or **separate**, performed periodically by people outside the process.
 
@@ -128,9 +200,26 @@ When an entity is too small to separate these duties fully, it relies on **compe
 
 **Example:** At Panda Records, the controller reviews exception reports from the payroll system every pay period, an ongoing evaluation. Once a year, the internal audit department tests key financial controls and reports its findings to the audit committee, a separate evaluation. When internal audit finds that terminated employees kept system access for weeks, it reports the deficiency to the CFO and the audit committee, who assign someone to fix it.
 
+<MultipleChoice>
+
+Each year, Panda Records' internal audit department, which performs none of the controls it reviews, tests selected controls over payroll and reports its findings to the audit committee. How does the COSO framework classify this activity?
+
+- [o] A separate evaluation within monitoring activities
+  > Monitoring includes separate evaluations, performed periodically by people outside the process, such as internal audit's annual testing, to determine whether controls are present and functioning.
+- An ongoing evaluation within monitoring activities
+  > Ongoing evaluations are built into normal operations and run continuously, such as a manager's routine review of exception reports. An annual test by internal audit is periodic.
+- A supervisory control within control activities
+  > A supervisory control is part of the process, such as a supervisor reviewing staff work as it is done. Internal audit evaluates whether the payroll controls work.
+- An internal communication within information and communication
+  > Reporting findings is part of the activity, but its purpose is to evaluate whether controls are present and functioning, which is monitoring.
+
+Monitoring activities determine whether each component of internal control, and the principles within it, is present and functioning. COSO distinguishes ongoing evaluations, built into business processes and performed as the work is done, from separate evaluations performed periodically by people outside the process, such as internal audit. Communicating the deficiencies found to those responsible for corrective action, including senior management and the board, is Principle 17.
+
+</MultipleChoice>
+
 ---
 
-## Why the Auditor Obtains an Understanding of Internal Control
+## Why the Auditor Obtains an Understanding of Internal Control {/* #why-the-auditor-obtains-an-understanding-of-internal-control */}
 
 On every audit, under both AU-C 315 and PCAOB AS 2110, the auditor must obtain an understanding of the entity's system of internal control. The auditor does not do this to grade the client's controls. The purpose is to identify and assess the **risks of material misstatement** and to design further audit procedures that respond to them. Knowing where controls are strong or weak tells the auditor where misstatements are most likely and what kind of evidence will be needed.
 
@@ -149,7 +238,7 @@ For issuers subject to SOX Section 404(b) (accelerated and large accelerated fil
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key takeaway |
 |---|---|

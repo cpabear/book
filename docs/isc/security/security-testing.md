@@ -1,3 +1,7 @@
+---
+uid: isc-security-testing
+---
+
 # Security Testing
 
 A security policy on paper proves little. The question for a CPA is whether the controls it describes are suitably designed and actually work. **Security testing**, in the blueprint's sense, is the work a CPA does to answer that question: understanding how an entity builds security awareness, walking through its security procedures, documenting what testing finds, and detecting deficiencies against the Trust Services Criteria in a SOC 2® engagement.
@@ -6,11 +10,11 @@ This chapter takes those tasks in turn: evaluating a security awareness training
 
 ---
 
-## Security Awareness Training Programs
+## Security Awareness Training Programs {/* #security-awareness-training-programs */}
 
 People are the target of most social engineering attacks, so a **security awareness training program** is one of the main ways an entity reduces human risk. It teaches personnel about threats, explains the entity's policies, and models the behavior expected of them. In SOC 2® terms, it is part of how the entity communicates information to support internal control.
 
-### What an Effective Program Includes
+### What an Effective Program Includes {/* #what-an-effective-program-includes */}
 
 | Element | Description |
 |---|---|
@@ -22,7 +26,7 @@ People are the target of most social engineering attacks, so a **security awaren
 | **Phishing simulations** | Fake phishing emails that test whether people recognize and report them |
 | **Metrics** | Completion rates, simulation click rates, reporting rates, and trends over time |
 
-### Procedures to Understand and Evaluate the Program
+### Procedures to Understand and Evaluate the Program {/* #procedures-to-understand-and-evaluate-the-program */}
 
 To understand how the entity communicates security knowledge, and whether the program works, the CPA can:
 
@@ -32,7 +36,24 @@ To understand how the entity communicates security knowledge, and whether the pr
 4. **Interview personnel** to gauge what they actually know.
 5. **Observe behavior**, such as locked screens, badge use, and clean desks, to see whether practice matches training.
 
-### Common Deficiencies
+<MultipleChoice>
+
+Illini Entertainment requires every employee to complete security awareness training each year and runs a phishing simulation every quarter. Management asks a CPA whether the program is actually changing how employees respond to phishing emails. Which procedure would provide the most relevant evidence?
+
+- Inspecting the training materials for coverage of current phishing tactics
+  > The materials show whether the content is relevant and current, which matters, but not whether employees act differently after taking the training.
+- Inspecting completion records for the most recent annual training cycle
+  > Completion records show participation. Employees can finish every module and still click on a phishing link.
+- [o] Analyzing the trend in simulation click rates and reporting rates
+  > The simulations measure what employees actually do with a phishing email. Click rates that fall and reporting rates that rise over successive quarters are direct evidence that behavior is changing.
+- Reading the security awareness policy and the annual training schedule
+  > The policy and schedule show how the program is designed to work. They say nothing about how employees behave.
+
+Each procedure answers a different question. Inspecting materials tests content, completion records test participation, and the policy shows design. Only the simulation results measure behavior, and the trend matters more than any single result: a program that works shows fewer clicks and more reports over time. A flat or rising click rate would point to stale content, missing role-specific training, or no follow-up with repeat clickers.
+
+</MultipleChoice>
+
+### Common Deficiencies {/* #common-deficiencies */}
 
 | Deficiency | Why It Matters |
 |---|---|
@@ -44,9 +65,26 @@ To understand how the entity communicates security knowledge, and whether the pr
 
 **Example:** **Bear Co.** holds annual security training but runs no phishing simulations. During a SOC 2® examination, the service auditor finds that 15% of employees did not complete the most recent training cycle. The incomplete training is an operating deviation from Bear Co.'s own training requirement. The absence of any way to test whether employees can spot phishing is a weakness in the program's design that the auditor would evaluate as well.
 
+<MultipleChoice>
+
+All of Grizzly Inc.'s employees take the same annual online security course, and this year every employee finished it. Grizzly's quarterly phishing simulations, sent to all staff, show the click rate falling from 18% to 4% during the year. In the same year, two accounts payable clerks paid fake invoices after receiving emails that appeared to come from a long-time supplier announcing new bank details. Which deficiency in the training program do these facts most likely point to?
+
+- [o] No role-specific content for staff who make payments
+  > The general course and simulations are working for staff overall, but the loss came from payment fraud aimed at finance staff, a role-specific risk that one-size-fits-all content leaves unaddressed.
+- Not all personnel complete the required training
+  > Every employee finished the course this year, so incomplete training does not explain the loss.
+- Phishing simulation results are not tracked over time
+  > Grizzly can report its click rate for each quarter, so results are tracked, and the trend is improving.
+- Repeat clickers in simulations get no follow-up
+  > Nothing suggests the clerks clicked on simulations, and the fraud did not rely on a link or attachment. It asked them to change payment details, which needs a different defense.
+
+A training program can look healthy on its overall metrics and still miss the risks of particular roles. Finance staff who can change vendor bank details or send payments face business email compromise and fake invoice schemes that a general course covers only briefly. Effective programs add role-specific training for higher-risk roles, here including the procedure of calling the vendor back at a number already on file before changing payment details.
+
+</MultipleChoice>
+
 ---
 
-## Security Assessment Reports
+## Security Assessment Reports {/* #security-assessment-reports */}
 
 A **security assessment report** documents the issues, findings, and recommendations that come out of testing security controls. The blueprint asks you to provide input into one, so know its structure and how to write up a finding.
 
@@ -72,9 +110,49 @@ Organizations rate severity with their own scales. A typical scheme rates a find
 
 **Example:** Testing at **Polar Inc.** finds that its intrusion detection system has not received new threat signatures in six months. The write-up reads: *Condition:* IDS signatures are six months out of date. *Criteria:* Policy requires monthly signature updates. *Cause:* The administrator responsible left the company and the task was never reassigned. *Effect:* The IDS may miss attacks that use recently discovered techniques. *Rating:* High. *Recommendation:* Assign the task to a role rather than a person, and automate signature updates with alerts on failure.
 
+<MultipleChoice>
+
+A CPA testing Bear Co.'s access controls drafts a finding for a security assessment report. The finding states that 4 of 25 sampled employees who left Bear during the year kept access to its customer database for more than 30 days, that Bear's policy requires access to be removed within one business day, and that HR does not notify IT when employees leave. The next sentence reads: "Former employees could read or export customer data after they leave, increasing the risk of data theft." Which element of the finding does this sentence state?
+
+- Cause
+  > The cause explains why the problem happened. In this finding, that is HR's failure to notify IT when employees leave.
+- Condition
+  > The condition is what the CPA found: 4 of 25 former employees kept access for more than 30 days.
+- Criteria
+  > The criteria are what should have happened: policy requires access to be removed within one business day.
+- [o] Effect
+  > The sentence describes the risk that results from the condition, what could go wrong because access stayed open, so it states the effect.
+
+A finding in a security assessment report answers five questions: what was found (condition), what should have happened (criteria), why it happened (cause), what the risk is (effect), and what should be done (recommendation). The quoted sentence states the risk, so it is the effect. The finding would go on to a recommendation, such as an automated workflow that sends each departure from HR to IT, and a risk rating.
+
+</MultipleChoice>
+
+### Writing Recommendations {/* #writing-recommendations */}
+
+A recommendation should fix the **cause** of a finding, not just its condition. Correcting the instances found, such as removing four former employees' access, clears the condition for now, but if the cause is left in place, the same finding turns up at the next test. A useful recommendation names a specific action, suggests who should own it, fits the risk rating, and, where possible, replaces a step that depends on someone remembering with one the system enforces or monitors. In the Polar Inc. example above, "update the signatures" fixes the condition; "assign the task to a role and automate updates with alerts on failure" fixes the cause.
+
+Management decides what to do. Its response to each finding (the action it will take, who owns it, and a target date) is usually recorded beside the finding, and open items are tracked until they are fixed or the risk is formally accepted.
+
+<MultipleChoice>
+
+A CPA testing Panda Industries' network controls finds that 6 of 25 sampled firewall rule changes were made without the security manager's approval that policy requires. Every network engineer can change firewall rules directly, and the ticketing system where approvals are recorded is not connected to the firewall, so approval is a step the engineers must remember to seek. Which recommendation best addresses the cause of the finding?
+
+- Have the security manager review and approve the six changes after the fact
+  > Reviewing the six changes deals with the condition, the changes already made. Engineers could still skip approval on the next change.
+- Send the network engineers a reminder of the approval requirement
+  > A reminder still leaves approval to memory, which is the cause. It may help for a while, but nothing would stop the next unapproved change.
+- [o] Allow rule changes only through a workflow that requires prior approval
+  > The cause is that engineers can change rules with no check that approval was obtained. A workflow that will not apply a change until it is approved removes that cause.
+- Raise the finding's risk rating from high to critical
+  > The risk rating tells management how urgent the finding is. Changing it does nothing about why changes go unapproved.
+
+A finding's recommendation should address its cause. Here the condition (unapproved changes) arises because the firewall lets engineers change rules freely and approval depends on memory. Approving the six changes after the fact clears the condition only for now, and a reminder or a higher rating leaves the cause in place. Restricting changes to an approval workflow, ideally with the engineers' direct access removed, turns a step people must remember into one the system enforces.
+
+</MultipleChoice>
+
 ---
 
-## Walkthroughs of IT Security Procedures
+## Walkthroughs of IT Security Procedures {/* #walkthroughs-of-it-security-procedures */}
 
 A **walkthrough** follows a procedure from start to finish to see how the entity actually performs it, then compares what was observed with what the documented policy requires. The steps are:
 
@@ -105,9 +183,49 @@ A walkthrough shows how a procedure works and whether a control has been impleme
 
 :::
 
+<MultipleChoice>
+
+In a SOC 2® Type 2 examination covering January 1 through December 31, Year 1, the service auditor walks through Kingfisher Industries' procedure for removing the system access of employees who leave. For one employee who left in March, the auditor traces HR's notice to the IT ticket and confirms that access was removed the same day, as the policy requires. What additional evidence does the auditor need to conclude that the control operated effectively throughout Year 1?
+
+- [o] Tests of a sample of departures from across the year
+  > Operating effectiveness over a period requires evidence about instances spread across the period. A sample of departures from January through December supplies it.
+- A second walkthrough of the same March departure
+  > Tracing the same instance again adds nothing about how the control worked in the other eleven months.
+- A written representation from management that the control operated
+  > Management's representations support other evidence but cannot replace it. They do not show that the control actually operated.
+- Inquiry of the IT staff who remove access for employees who leave
+  > Inquiry alone is not enough to conclude on operating effectiveness. It has to be combined with procedures such as inspection of evidence across the period.
+
+A walkthrough confirms the auditor's understanding of a procedure, shows that the control has been implemented, and can reveal design problems. But it covers one instance. To conclude that a control operated effectively throughout a Type 2 period, the auditor tests a sample of instances drawn from across the whole period and evaluates any deviations it finds.
+
+</MultipleChoice>
+
+### Walking Through IT Risk Management {/* #walking-through-it-risk-management */}
+
+An IT risk management policy usually requires four things: a risk assessment on a set schedule (often annually) and also whenever a significant change occurs, such as a new system, a major new vendor, or an acquisition; a rating of each risk for likelihood and impact; an owner and a response for each risk (mitigate, transfer, avoid, or accept), with acceptance of the most serious risks approved at a stated level of management; and a risk register kept current and reported to management or the board.
+
+A walkthrough of this process starts from something that should have set it in motion. The CPA picks a recent significant change and traces it: was it assessed, rated, given an owner and a response, approved at the right level, and recorded in the register? An annual assessment completed on schedule can still miss the point if a major system that went live since then never reached the register. The same approach works for the other areas the blueprint names: trace one new hire from offer to first system access for human resources, and one person's training record against the policy's deadline for training and education.
+
+<MultipleChoice>
+
+Bear Co.'s IT risk management policy requires an annual risk assessment, a separate assessment before any new system that processes customer data goes live, and the CIO's approval to accept any risk rated high. In a walkthrough of the process, a CPA makes the following observations. Which observation should the CPA document as a difference between practice and policy?
+
+- The annual risk assessment was completed in January, as scheduled
+  > The policy requires an annual assessment, and it was done on schedule.
+- [o] A new customer portal went live in June without a separate risk assessment
+  > The portal processes customer data, so the policy required an assessment before it went live. None was done, so practice differs from policy.
+- A risk rated medium was accepted by its system owner without the CIO's approval
+  > The policy requires the CIO's approval only for risks rated high. Acceptance of a medium risk by the system owner is consistent with it.
+- Each of the three high risks accepted during the year has the CIO's approval
+  > The CIO approved every accepted high risk, as the policy requires.
+
+A walkthrough compares what the entity actually does with what its documented policy requires. Here the annual cycle ran on time and acceptances followed the approval rule, but the trigger for a separate assessment, a new system that processes customer data, was missed. The CPA documents the difference and asks why it happened: the project team may not have known the requirement, the policy may be out of date, or no step in the launch process may call for the assessment. Each cause leads to a different recommendation.
+
+</MultipleChoice>
+
 ---
 
-## Using Vulnerability Scans and Penetration Tests
+## Using Vulnerability Scans and Penetration Tests {/* #using-vulnerability-scans-and-penetration-tests */}
 
 The entity's own technical testing is evidence too. As the [Mitigation](./mitigation.md) chapter explains, a **vulnerability scan** is an automated, frequent check for known weaknesses, and a **penetration test** is a periodic attempt by skilled testers to exploit weaknesses the way a real attacker would. Penetration tests are described by how much the testers know at the start:
 
@@ -121,9 +239,43 @@ The Trust Services Criteria point to both kinds of testing. A point of focus for
 
 **Example:** **Polar Inc.**'s policy requires monthly vulnerability scans and remediation of critical findings within 15 days. The service auditor inspects the scan reports and finds that two monthly scans were skipped during a tool migration and that one critical finding stayed open for 60 days with no documented risk acceptance. Both are operating deviations: the policy is suitably designed, but it did not operate as described.
 
+<MultipleChoice>
+
+Polar Inc.'s policy requires an annual penetration test of the systems within the scope of its SOC 2® examination, with high-risk findings fixed within 30 days. The service auditor inspects the latest test report. Which of the following facts about the test should most concern the auditor?
+
+- [o] It was performed by the network engineers who administer the systems tested
+  > Penetration testers should be independent of the people who run the systems. Engineers testing their own work have a conflict of interest and the same blind spots that let weaknesses in, so the test is weak evidence.
+- It was performed by an outside firm that received a network diagram in advance
+  > Giving testers some information is a gray-box test, a legitimate approach that simulates an attacker with a foothold. It does not undermine the test.
+- It found two high-risk weaknesses, both fixed within the 30 days the policy allows
+  > Finding weaknesses is the point of a penetration test. Fixing them within the policy's deadline shows the remediation process working.
+- It was performed in November, eleven months after the prior year's test
+  > Eleven months after the prior test is within the annual frequency the policy requires.
+
+When a CPA uses an entity's penetration test as evidence, the CPA asks four questions: did the test cover the in-scope systems, was it performed as often as policy requires, were the testers qualified and independent of the people who run the systems, and were the findings tracked and fixed, or formally accepted, on time? Only the use of the systems' own engineers fails one of those questions.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries hires an outside firm to learn whether an employee with ordinary access could reach payroll data the employee is not authorized to see. Panda gives the testers a standard user account and a network diagram, but not the source code or system designs, and asks them to try to exploit any weaknesses they find. Which type of test is this?
+
+- Black-box penetration test
+  > In a black-box test, the testers start with nothing beyond public information, simulating an outsider. These testers received an account and a diagram.
+- [o] Gray-box penetration test
+  > Testers who receive some information, such as a user account or a network diagram, run a gray-box test, which simulates an insider with limited access or an attacker with a foothold.
+- Vulnerability scan
+  > A vulnerability scan is an automated check that lists known weaknesses without trying to exploit them. These testers are trying to exploit weaknesses as an attacker would.
+- White-box penetration test
+  > A white-box test gives testers full information, including source code and system designs. Panda withheld both.
+
+Penetration tests are classified by what the testers know at the start. Black-box testers know only what is public, gray-box testers get some information, and white-box testers get everything, including designs and source code. Because Panda wants to know what an employee with ordinary access could do, giving the testers a standard account is the point: the gray-box test simulates exactly that insider.
+
+</MultipleChoice>
+
 ---
 
-## Evaluating Security Controls in a SOC 2® Engagement
+## Evaluating Security Controls in a SOC 2® Engagement {/* #evaluating-security-controls-in-a-soc-2-engagement */}
 
 In a SOC 2® engagement, the service auditor evaluates whether the service organization's controls achieve its **service commitments and system requirements** related to security, using the **Trust Services Criteria**. The criteria for security are the **common criteria**, numbered CC1 through CC9, which apply in every SOC 2® engagement whatever other categories are included.
 
@@ -141,25 +293,59 @@ In a SOC 2® engagement, the service auditor evaluates whether the service organ
 
 CC1 through CC5 restate COSO's 17 internal control principles. CC6 through CC9 are **supplemental criteria** that add security-specific detail; the [Planning and Performing SOC Engagements](../soc-engagements/planning-and-performing-soc-engagements.md) chapter explains this structure.
 
-### Design Deficiencies and Operating Deviations
+<MultipleChoice>
+
+Polar Inc.'s SOC 2® examination addresses only the security category. The service auditor learns that when Polar retires laptops and server drives that held customer data, it puts them in the office's ordinary trash without wiping or destroying them. Under which series of the common criteria should the service auditor evaluate this finding?
+
+- CC2, communication and information
+  > CC2 covers the quality of information and how it is communicated inside and outside the entity. Discarding readable drives is not a communication failure.
+- CC5, control activities and policies
+  > CC5 restates COSO's principles on selecting control activities and setting policies in general. The disposal of data is addressed specifically in the supplemental access criteria.
+- [o] CC6, logical and physical access
+  > CC6 covers access security, including the disposal of data: protections over physical assets may end only after the data on them can no longer be read or recovered.
+- CC7, system operations and incident response
+  > CC7 covers detecting vulnerabilities and anomalies and responding to security incidents. Discarding unwiped drives is a failure to protect data at disposal, not a failure to detect.
+
+The common criteria apply in every SOC 2® engagement. CC1 through CC5 restate COSO's 17 principles, and CC6 through CC9 add security-specific detail. CC6 covers logical and physical access, including granting and removing access, physical access, and the disposal of data (CC6.5). Throwing away drives that can still be read leaves customer data open to anyone who searches the trash.
+
+</MultipleChoice>
+
+### Design Deficiencies and Operating Deviations {/* #design-deficiencies-and-operating-deviations */}
 
 Each finding against these criteria is either a **design deficiency**, where a needed control is missing or would not meet the criterion even if performed perfectly (a password policy that allows 4-character passwords, or no test environment, so changes reach production untested under CC8.1), or an **operating deviation**, where a suitably designed control was not performed as designed during the period (a quarterly access review skipped during staff turnover, or a monitoring tool left offline for three weeks under CC7.2). [Evaluating SOC 2® Controls](../soc-engagements/evaluating-soc-2-controls.md) explains how to tell them apart, how a deviation is investigated, and how the result reaches the report, and its [security case](../soc-engagements/evaluating-soc-2-controls.md#case-3-security) follows late removals of access under CC6.2 from the sample to a qualified opinion.
 
+<MultipleChoice>
+
+In Bear Co.'s SOC 2® Type 2 examination covering security, the service auditor reports four findings. Which one is an operating deviation rather than a design deficiency?
+
+- Vulnerability scans cover Bear's servers but not its network devices
+  > The scanning procedure leaves part of the population out. Performed perfectly, it would still never scan the network devices, so the design is deficient.
+- No control reviews a user's access when the user changes jobs
+  > A needed control is missing altogether, so there is nothing to deviate from. A missing control is a design deficiency.
+- Bear's password policy, configured as described, allows 4-character passwords
+  > The rule itself is too weak. Enforced perfectly, a 4-character minimum would still not protect accounts, so this is a design deficiency.
+- [o] The log monitoring tool was switched off for three weeks during an upgrade
+  > Log monitoring is a suitably designed control that simply did not operate for three weeks. A control turned off for part of the period is an operating deviation.
+
+Ask whether the control would meet the criterion if it worked perfectly every time. A procedure that covers only part of the population, a missing control, and a rule too weak to do its job all fail that test: they are design deficiencies. A suitably designed control that was skipped, performed late, or switched off for a time is an operating deviation, and the service auditor investigates its cause and evaluates whether the criterion was still met.
+
+</MultipleChoice>
+
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Takeaway |
 |---|---|
 | Security awareness training | Evaluate content, frequency, role-specific coverage, tracking, simulations, and metrics |
-| Security assessment reports | Write each finding as condition, criteria, cause, effect, and recommendation, with a risk rating |
-| Walkthroughs | Compare observed practice with documented policy; a walkthrough alone does not prove operating effectiveness |
+| Security assessment reports | Write each finding as condition, criteria, cause, effect, and recommendation, with a risk rating; recommend a fix for the cause, not just the condition |
+| Walkthroughs | Compare observed practice with documented policy, tracing a recent instance such as a significant change through IT risk management; a walkthrough alone does not prove operating effectiveness |
 | Scans and penetration tests | Inspect the entity's reports for scope, frequency, tester qualifications and independence, and timely remediation of findings |
 | SOC 2® security | Common criteria CC1-CC9; classify each finding as a design deficiency or an operating deviation (see [Evaluating SOC 2® Controls](../soc-engagements/evaluating-soc-2-controls.md)) |
 
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 1. **Kingfisher Industries** runs quarterly phishing simulations. For a year, the click rate has stayed at 22%, even though employees who click must complete extra training. Management asks the CPA to evaluate the program. What should the CPA look into, and what might the CPA recommend?
 

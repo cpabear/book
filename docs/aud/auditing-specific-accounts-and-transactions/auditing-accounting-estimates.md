@@ -1,10 +1,14 @@
+---
+uid: aud-auditing-accounting-estimates
+---
+
 # Auditing Accounting Estimates
 
 Many amounts in a set of financial statements cannot be measured precisely. Management has to estimate them: the allowance for credit losses, warranty reserves, depreciation, inventory obsolescence, and the fair value of hard-to-price investments. Because an estimate rests on judgment and forecasts, it is a natural place for honest error and for management bias, and the exam expects you to recognize which estimates are risky and how the auditor tests them. This chapter follows the AICPA standard (AU-C 540, as revised by SAS 143) and notes where the PCAOB standard for issuers (AS 2501) takes the same approach. It covers why estimates carry risk, the three ways the auditor responds, how to handle contradictory evidence and specialists, and the signs of management bias.
 
 ---
 
-## Why Estimates Carry Risk
+## Why Estimates Carry Risk {/* #why-estimates-carry-risk */}
 
 AU-C 540 directs the auditor to look at three **inherent risk factors** when assessing an estimate:
 
@@ -25,7 +29,7 @@ Before responding, the auditor learns how management makes each estimate: the me
 
 ---
 
-## Three Ways to Respond
+## Three Ways to Respond {/* #three-ways-to-respond */}
 
 The auditor's further procedures for an estimate use one or more of three approaches. For a high-risk estimate, the auditor often combines them to obtain more persuasive evidence. PCAOB AS 2501 lists the same three for issuers, in its own words: testing the company's process, developing an independent expectation, and evaluating evidence from events or transactions after the measurement date.
 
@@ -33,19 +37,53 @@ The auditor's further procedures for an estimate use one or more of three approa
 
 **2. Test how management made the estimate.** The auditor evaluates whether the **method** is appropriate for the framework and applied consistently, whether the **significant assumptions** are reasonable and supported, and whether the **data** are relevant, complete, and accurate. In practice this means recalculating the estimate, reperforming management's model with the same inputs, and tracing the data back to source records.
 
-**3. Develop an auditor's point estimate or range.** The auditor builds an independent estimate and compares it to management's amount. A range must include only amounts that the evidence supports and that the auditor has evaluated as reasonable; a range so wide that it would accept almost any answer is not useful.
+**3. Develop an auditor's point estimate or range.** The auditor builds an independent estimate and compares it to management's amount. A range must include only amounts that the evidence supports and that the auditor has evaluated as reasonable; a range so wide that it would accept almost any answer is not useful. The auditor does not have to build a new model. It can use a different method from management's, or use management's model with assumptions or data that the auditor develops independently, such as a discount rate drawn from market data on comparable companies. Either way, the result is the auditor's own amount, which is then compared with management's.
 
-### Example: Bear Co.'s Warranty Reserve
+<MultipleChoice>
+
+Grizzly Industries measures a Level 3 investment in a private company at fair value, using a discounted cash flow model with a 12% discount rate. The auditor's valuation specialist takes management's model and cash flow projections, replaces the discount rate with a 14% rate she develops from market data on comparable companies, and computes her own value for the investment. The auditor then compares that value with management's amount. Which approach to auditing the estimate does this procedure represent?
+
+- Obtaining evidence from events occurring up to the date of the auditor's report
+  > This approach uses actual events after year-end, such as a sale of the investment, as evidence about the year-end amount. The specialist's work uses no later events.
+- Testing how management made the accounting estimate
+  > Testing management's process evaluates management's own method, assumptions, and data. Here the specialist substitutes her own assumption and produces a separate amount to compare.
+- [o] Developing an auditor's point estimate to evaluate management's
+  > An auditor's point estimate may use management's model with assumptions the auditor develops independently. The result is the auditor's own amount, compared with management's.
+- Performing a retrospective review of the prior year's estimate
+  > A retrospective review compares last year's estimate with how it turned out, to assess management's process and look for bias. It does not produce a current-year amount.
+
+Under AU-C 540, as revised by SAS 143, the auditor responds to the risks in an estimate by obtaining evidence from events up to the report date, testing how management made the estimate, developing an auditor's point estimate or range, or a combination. The auditor's point estimate can come from a different model or from management's model run with the auditor's own assumptions or data. Because the specialist substituted an independently developed discount rate and computed a separate value, the procedure develops a point estimate. The auditor remains responsible for the conclusion when a specialist does the work.
+
+</MultipleChoice>
+
+### Example: Bear Co.'s Warranty Reserve {/* #example-bear-cos-warranty-reserve */}
 
 Bear Co. records a warranty reserve of \$500,000. The auditor tests how management made it by tracing the claim rate (2% of units sold) to three years of claim records and recalculating the reserve. Using the same history and industry data, the auditor develops a range of \$480,000 to \$530,000. The auditor also reviews claims paid in January and February, which run at the expected pace. Management's \$500,000 falls inside the auditor's range and is supported by subsequent events, so the auditor concludes the estimate is reasonable.
 
-### When Management's Amount Falls Outside the Range
+### When Management's Amount Falls Outside the Range {/* #when-managements-amount-falls-outside-the-range */}
 
 If management's estimate lies outside the auditor's range, the misstatement is at least the difference between management's amount and the **nearest end** of the range. Suppose Grizzly Industries records an allowance for credit losses of \$400,000 and the auditor's supported range is \$450,000 to \$520,000. The allowance is understated by at least \$50,000 (\$450,000 minus \$400,000), and that amount goes on the summary of misstatements as a judgmental misstatement.
 
+<MultipleChoice>
+
+Panda Industries records a warranty reserve of \$620,000 at December 31, Year 1. Warranty claims paid during Year 1 were \$450,000. Using Panda's claim history and industry data, the auditor develops a range of reasonable amounts for the reserve from \$520,000 to \$580,000 and has no basis for treating any amount in the range as more likely than another. What amount, if any, should the auditor treat as a misstatement of the warranty reserve?
+
+- \$0
+  > This treats an overstated reserve as acceptable because it is conservative. An estimate outside the auditor's range is misstated whichever way it errs, and an overstated reserve can be released later to boost income.
+- [o] \$40,000
+  > Management's \$620,000 exceeds the top of the range, \$580,000, by \$40,000. That is the minimum misstatement the evidence supports.
+- \$70,000
+  > This measures from the midpoint of the range, \$550,000. Every amount in the range is reasonable, so the misstatement runs only to the nearest end.
+- \$100,000
+  > This measures from the far end of the range, \$520,000. Any amount from \$520,000 to \$580,000 is reasonable, so the auditor cannot claim an overstatement larger than the distance to \$580,000.
+
+When management's estimate falls outside the auditor's range, the misstatement is at least the difference between management's amount and the nearest end of the range: \$620,000 - \$580,000 = \$40,000. The auditor records it on the summary of misstatements as a judgmental misstatement, here an overstatement of the reserve and of warranty expense. Claims paid during the year do not enter the comparison. A reserve set above the range is also a possible indicator of management bias, which the auditor considers together with the entity's other estimates.
+
+</MultipleChoice>
+
 ---
 
-## Contradictory Evidence and Specialists
+## Contradictory Evidence and Specialists {/* #contradictory-evidence-and-specialists */}
 
 The auditor evaluates all the evidence, not just the evidence that supports management. If Polar Inc.'s impairment model assumes 10% annual sales growth, but the board minutes discuss losing the company's largest customer, the minutes contradict a significant assumption. The auditor must resolve that conflict before accepting the estimate, often by asking management to revise the model and then testing the revision.
 
@@ -53,7 +91,7 @@ Complex estimates often involve specialists. When **management** uses a speciali
 
 ---
 
-## Indicators of Management Bias
+## Indicators of Management Bias {/* #indicators-of-management-bias */}
 
 **Management bias** is a lack of neutrality in preparing information. It can exist in an estimate that still falls within a reasonable range, so the auditor looks for patterns across estimates and across years rather than judging each number alone. Common indicators include:
 
@@ -70,9 +108,26 @@ Each estimate can look reasonable on its own while the pattern tells a different
 
 :::
 
+<MultipleChoice>
+
+The auditor of Panda Industries is evaluating Panda's significant accounting estimates for Year 2. Which of the following is most likely an indicator of possible management bias?
+
+- [o] A change in a key assumption, with no change in circumstances, that raises income
+  > Changing an assumption when nothing has changed, in a direction that helps reported results, is a classic sign that the estimate is being shaded rather than measured neutrally.
+- An estimate close to the midpoint of the auditor's range of reasonable amounts
+  > An amount near the middle of a range the auditor has evaluated as reasonable is consistent with a neutral estimate. It does not lean toward either end.
+- A Year 1 estimate that differed from the outcome because of an unforeseeable flood
+  > The retrospective review looks for patterns of bias, not for the effects of events management could not have known about when it made the estimate.
+- Management's use of an actuary to measure its pension benefit obligation
+  > Using a management's specialist for a complex estimate is common and appropriate. The auditor evaluates the specialist's work, but using one is not a sign of bias.
+
+Management bias is a lack of neutrality in preparing information. Indicators include changing a method or assumption when circumstances have not changed, choosing assumptions that consistently favor management's goals, assumptions that are inconsistent with each other or with market data, and estimates that smooth earnings or help meet a target. A difference between a prior estimate and its outcome is not bias when it results from information that was not available at the time. Indicators of bias do not by themselves make an estimate misstated, but they affect the auditor's risk assessment and the evaluation of the statements as a whole.
+
+</MultipleChoice>
+
 ---
 
-## Concluding on Estimates
+## Concluding on Estimates {/* #concluding-on-estimates */}
 
 At the end, the auditor decides whether each significant estimate and its related disclosures are **reasonable** in the context of the framework or are **misstated**. Disclosures matter as much as the amount: when estimation uncertainty is high, the framework often requires disclosure of the assumptions used and how sensitive the amount is to them. For estimates with lower risk and complexity, less evidence is needed to reach this conclusion, but the auditor still needs enough to support it. The auditor also obtains **written representations** from management that the methods, significant assumptions, and data used in making the estimates are appropriate.
 

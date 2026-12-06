@@ -1,3 +1,7 @@
+---
+uid: aud-sample-audit-letters
+---
+
 import { SampleLetter, ReportHeading, Changed, Signature, Signatures, FillIn, ReplyForm } from "@site/src/components/AuditReport";
 
 # Sample Audit Letters
@@ -16,7 +20,7 @@ The samples are for a nonissuer audited under GAAS. Each section notes the main 
 
 ---
 
-## Engagement Letter
+## Engagement Letter {/* #engagement-letter */}
 
 In September 20X2, before planning begins, Honeycomb & Hollow sends Bear Co. the letter that sets out the terms of the 20X2 audit. Bear Co.'s CEO signs and returns a copy. Under AU-C 210, the auditor must agree on these terms with management or those charged with governance before performing the audit, and must document them in an engagement letter or another suitable form of written agreement.
 
@@ -108,9 +112,26 @@ AS 1301 requires the auditor of an issuer to establish an understanding of the t
 
 :::
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is drafting its engagement letter for next year's audit of Bear Co., a nonissuer, starting from the letter above. A staff member suggests adding one of the sentences below. Which sentence would be inappropriate to include?
+
+- "Our fee will be billed monthly as work progresses, plus expenses."
+  > Fees and billing are optional terms that commonly appear under Other Matters, as in the sample.
+- [o] "Our audit will detect any material misstatement caused by fraud."
+  > An audit provides reasonable, not absolute, assurance, and the risk of missing a misstatement caused by fraud is higher than for error. The letter must describe that inherent limitation, not promise detection.
+- "We will use a valuation specialist to help us audit the goodwill impairment test."
+  > The planned use of specialists is an optional term the letter may describe.
+- "We will communicate significant deficiencies to you in writing."
+  > The sample already says this. AU-C 265 requires written communication of significant deficiencies and material weaknesses, so the sentence is accurate.
+
+The engagement letter must describe the objective and scope of the audit, the responsibilities of the auditor and of management, the inherent limitations of an audit, the applicable framework, and the expected report. Because of those inherent limitations, an unavoidable risk exists that some material misstatements will not be detected even in a properly planned and performed audit, so a promise to detect all material fraud would misstate what the audit provides. Fees, the use of specialists, and the communication of control deficiencies are appropriate additions.
+
+</MultipleChoice>
+
 ---
 
-## Confirmation Request
+## Confirmation Request {/* #confirmation-request */}
 
 In January 20X3, the auditor selects customer balances from Bear Co.'s December 31, 20X2 accounts receivable listing and sends confirmation requests. Sun Bear Sporting Goods, a retailer, owes Bear Co. \$48,250. The request goes out on Bear Co.'s letterhead, signed by Bear Co., because the customer's agreement is with Bear Co., but the auditor mails it, and the reply comes back to the auditor in an envelope addressed to the auditor's office.
 
@@ -185,9 +206,43 @@ The auditor must keep **control** of confirmations from the moment they are prep
 
 :::
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP selects customer balances for confirmation from Bear Co.'s December 31, Year 1, accounts receivable listing. Bear's chief financial officer prepares and signs positive confirmation requests on Bear's letterhead, as in the sample above. Which of the following is necessary for the replies to be reliable audit evidence?
+
+- The request is reprinted on the auditor's letterhead and signed by the auditor
+  > The request properly comes from Bear, on its letterhead, because the customer's relationship is with Bear. Who signs the request matters less than who controls it.
+- The request asks the customer to reply only if it disagrees with the balance
+  > That would turn it into a negative request, which provides weaker evidence, because silence may mean only that the customer ignored the request.
+- [o] The customer sends its reply directly to the auditor
+  > The auditor must control the process, and a reply that passes through Bear's hands could be altered or withheld. Replies go straight to the auditor.
+- Bear Co. mails the request after the auditor selects the account
+  > The auditor, not the client, sends the requests. A request that the client mails could be changed or never sent.
+
+Confirmation evidence is reliable only if the auditor keeps control of the requests from the time they are prepared until the replies come back. The client may prepare and sign them, as Bear does, because the customer's relationship is with the client. But the auditor selects the items, sends the requests by mail or email, and receives the replies directly. A positive request, which asks for a reply in every case, is also stronger evidence than a negative one, which asks for a reply only when the customer disagrees.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is planning its audit of the receivables of Bear Co., a nonissuer, and considers sending negative confirmation requests like the second sample as its only substantive procedure for the existence of the receivables. Which of the following facts would prevent that approach?
+
+- The receivables consist of about 3,000 small balances of similar size
+  > A large number of small, homogeneous balances is one of the conditions that allow negative requests to be the sole substantive procedure.
+- The auditor assessed the risk as low and found the related controls effective
+  > A low assessed risk of material misstatement, supported by evidence that the relevant controls operate effectively, is one of the required conditions.
+- The auditor knows of no reason customers would disregard the requests
+  > The absence of any sign that recipients will ignore the requests is one of the required conditions.
+- [o] The auditor expects about 10% of customers to report differences
+  > Negative requests alone are allowed only when the auditor expects a very low exception rate. A 10% expected exception rate rules them out.
+
+Under AU-C 505, negative confirmation requests may be the sole substantive procedure for an assertion only when all four conditions hold: the risk of material misstatement is assessed as low and the auditor has evidence that the relevant controls operate effectively, the population is a large number of small, homogeneous balances, a very low exception rate is expected, and the auditor is not aware of circumstances suggesting that recipients will disregard the requests. An expected exception rate of 10% fails the third condition. For an issuer, AS 2310 would not allow negative requests alone in any case.
+
+</MultipleChoice>
+
 ---
 
-## Audit Inquiry Letter to Legal Counsel
+## Audit Inquiry Letter to Legal Counsel {/* #audit-inquiry-letter-to-legal-counsel */}
 
 In February 20X3, Bear Co.'s management prepares a description of the lawsuits and claims that its outside lawyers are handling and sends it to the firm of **Thicket & Den LLP** with a request to respond to the auditor. The letter is the auditor's primary means of corroborating management's information about litigation, claims, and assessments. Bear Co. has one pending lawsuit, over a camping stove that allegedly caught fire, and one possible claim that no one has asserted yet.
 
@@ -238,9 +293,43 @@ Four things about this letter are tested again and again.
 
 **A refusal is a scope limitation.** If the lawyer refuses to respond and alternative procedures cannot provide the evidence, the auditor modifies the opinion: a qualified opinion or a disclaimer. If **management** refuses to send the letter or to let the auditor talk to the lawyer, the limitation is imposed by management, and AU-C 501 points to a disclaimer or, when practicable, withdrawal. A lawyer who limits the response to matters to which the lawyer has devoted **substantive attention**, or to amounts above an agreed materiality threshold, is not limiting the scope; those limits are normal. The [Litigation, Claims, and Assessments](../auditing-specific-accounts-and-transactions/litigation-claims-and-assessments.md) chapter covers how the auditor evaluates the reply.
 
+<MultipleChoice>
+
+Bear Co.'s letter of audit inquiry to Thicket & Den LLP lists one pending lawsuit and one unasserted claim that management considers probable of assertion. With respect to unasserted claims, what does the letter ask the lawyer to do?
+
+- [o] Confirm that it will advise Bear when an unasserted claim may need disclosure
+  > The letter states management's understanding that the lawyer will advise and consult with Bear when the lawyer concludes that an unasserted claim may call for disclosure, and asks the lawyer to confirm that understanding to the auditor.
+- List every unasserted claim it knows of, with its evaluation of each one
+  > Asking a lawyer to list unasserted claims would compromise the lawyer's duty of confidentiality and could invite claims no one has made, so the letter does not ask for one.
+- Estimate the possible loss on each unasserted claim it considers remote
+  > The letter covers only the unasserted claims management lists: those probable of assertion with at least a reasonable possibility of an unfavorable outcome. Remote matters are not part of the request.
+- Ignore unasserted claims, since only claims already asserted can require disclosure
+  > Under ASC 450, an unasserted claim that is probable of assertion and reasonably possible to end unfavorably may require disclosure, so the letter addresses them.
+
+The letter handles asserted and unasserted matters differently. For pending or threatened litigation, it gives management's evaluation and asks the lawyer to comment and to say whether the list is complete. For unasserted claims, management lists those it considers probable of assertion and reasonably possible to end unfavorably, and the lawyer comments only where the lawyer's views differ. Instead of asking the lawyer to identify other unasserted claims, the letter asks the lawyer to confirm management's understanding that the lawyer will advise the client when one may require disclosure. That confirmation is what gives the auditor comfort.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Thicket & Den LLP replies to Bear Co.'s audit inquiry letter. Its response is effective February 24, and Honeycomb & Hollow LLP expects to date its report on Bear, a nonissuer, March 6. The lawyer agrees with management's description of the *Ridgeway* lawsuit and confirms the understanding about unasserted claims, but states that its response is limited to matters to which it has devoted substantive attention and to matters above the \$250,000 threshold in Bear's letter. How should the auditor treat these limitations?
+
+- [o] As normal limits that do not restrict the audit's scope
+  > A lawyer may limit the response to matters given substantive attention and to amounts above an agreed materiality threshold. These limits are not a limitation on the scope of the audit.
+- As a scope limitation that calls for a qualified opinion
+  > A qualified opinion follows when the lawyer refuses to respond and other procedures cannot supply the evidence. These limits are standard and expected.
+- As a scope limitation that calls for a disclaimer of opinion
+  > A disclaimer, or withdrawal, is the usual result when management refuses to send the letter or to let the auditor talk to the lawyer. Nothing of the kind happened here.
+- As a reason to send the inquiry to another law firm instead
+  > The letter goes to the lawyers who actually handle Bear's matters. A reply with normal limits gives the auditor no reason to look elsewhere.
+
+The audit inquiry letter is the auditor's main means of corroborating management's information about litigation, claims, and assessments. A lawyer may appropriately limit the response to matters to which the lawyer has devoted substantive attention on the client's behalf, and to matters that are material under a threshold the client states in the letter. Such limits are not a scope limitation. A scope limitation arises when the lawyer refuses to respond (leading to a qualified opinion or a disclaimer if other procedures cannot fill the gap) or when management refuses to send the letter (which points to a disclaimer or withdrawal).
+
+</MultipleChoice>
+
 ---
 
-## Management Representation Letter
+## Management Representation Letter {/* #management-representation-letter */}
 
 On March 6, 20X3, the date of the auditor's report, Bear Co.'s CEO and CFO sign the representation letter. The auditor drafted it, but the letter is management's: it is printed on Bear Co.'s letterhead and addressed to the auditor.
 
@@ -301,9 +390,26 @@ AS 2805 requires similar representations, with the letter also dated as of the d
 
 :::
 
+<MultipleChoice>
+
+Bear Co.'s fiscal year ends December 31, Year 1. Its lawyer's response to the audit inquiry letter is effective February 20, Year 2. Honeycomb & Hollow LLP obtains sufficient appropriate evidence and dates its report March 6, Year 2, and releases the report to Bear's board on March 15, Year 2. As of what date should management's written representations be made?
+
+- December 31, Year 1
+  > The balance sheet date is the date of the financial statements, but the auditor's responsibility for subsequent events runs past it. Representations as of December 31 would leave the following months uncovered.
+- February 20, Year 2
+  > The lawyer's response is dated close to the report date, but it covers only litigation. Management's representations must run through the report date itself.
+- [o] March 6, Year 2
+  > Written representations are made as of the date of the auditor's report, the date through which the auditor is responsible for subsequent events.
+- March 15, Year 2
+  > The release date is when the auditor lets Bear use the report. The auditor's responsibility does not extend to it, so the representations need not either.
+
+AU-C 580 and AS 2805 both require the written representations to be made as of the date of the auditor's report. That date ends the auditor's search for subsequent events, so management's representations, including the one that all subsequent events requiring adjustment or disclosure have been reflected, must cover the same period. A letter dated earlier leaves a gap that the auditor closes by obtaining an updated letter. If the report were later dual dated for a new event, the auditor might also obtain a representation about that event as of the later date.
+
+</MultipleChoice>
+
 ---
 
-## Communication of Internal Control Deficiencies
+## Communication of Internal Control Deficiencies {/* #communication-of-internal-control-deficiencies */}
 
 During the audit, Honeycomb & Hollow found two problems in Bear Co.'s internal control. Monthly reconciliations of the inventory and accounts receivable subledgers to the general ledger were not prepared or reviewed for most of the year, and the auditor's procedures found material misstatements in both accounts that Bear Co.'s controls had not caught. The auditor evaluates that as a **material weakness**. Separately, three employees in the purchasing department could both add new vendors to the master file and approve payments to them. Compensating controls make a material misstatement unlikely, but the auditor considers the deficiency important enough to merit the board's attention, so it is a **significant deficiency**. AU-C 265 requires both to be communicated in writing.
 
@@ -357,9 +463,26 @@ The auditor **may not** issue a written report stating that **no significant def
 
 For issuers, AS 1305 requires the same communication of significant deficiencies and material weaknesses to management and the audit committee **before the auditor's report is issued**, and in an integrated audit AS 2201 sets the same timing. See [Misstatements and Internal Control Deficiencies](./misstatements-and-internal-control-deficiencies.md) for how the auditor evaluates the severity of a deficiency.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP identifies no material weaknesses and no significant deficiencies in its audit of Polar Inc., a nonissuer. After the report is released, Polar's management asks the auditor for a written communication about internal control that it can give to its board. Which of the following may the auditor issue?
+
+- A letter stating that no significant deficiencies were identified
+  > AU-C 265 prohibits a written communication stating that no significant deficiencies were identified, because the audit was not designed to find them all and readers could take it as assurance.
+- [o] A letter stating that no material weaknesses were identified
+  > A no-material-weakness letter is permitted, provided it explains the limited purpose of the auditor's consideration of internal control and that material weaknesses may exist that were not identified.
+- A letter stating that Polar's internal control is operating effectively
+  > A financial statement audit does not support an opinion on the effectiveness of internal control. That requires a separate examination of internal control.
+- A letter stating that no deficiencies in internal control were identified
+  > If the auditor may not state that no significant deficiencies were identified, it certainly may not state that no deficiencies of any kind exist.
+
+An auditor considers internal control only as a basis for designing audit procedures, so any written communication must not imply assurance on internal control. AU-C 265 bars a statement that no significant deficiencies were identified. It allows a communication stating that no material weaknesses were identified during the audit (Exhibit B), as long as it describes the limited purpose of the auditor's consideration of internal control and restricts its use. A statement that controls are effective would require an examination of internal control.
+
+</MultipleChoice>
+
 ---
 
-## Comparing the Letters
+## Comparing the Letters {/* #comparing-the-letters */}
 
 | Letter | From | To | Dated | Signed by | Standard |
 |---|---|---|---|---|---|
@@ -374,3 +497,20 @@ For issuers, AS 1305 requires the same communication of significant deficiencies
 Dates are the easiest points in these questions. The representation letter is dated as of the **auditor's report date**, not the balance sheet date and not the date the report is released. The lawyer's response should be dated **close to** the report date. The internal control letter has a 60-day window measured from the **report release date** for nonissuers. If a question gives you a letter with the wrong date, that is usually the error you are meant to find.
 
 :::
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP's audit of Bear Co., a nonissuer, covers the year ended December 31, Year 1. The firm dates its report March 6, Year 2, and releases it to Bear on March 13, Year 2. The audit identified a significant deficiency. Which of the following letter dates is appropriate?
+
+- A representation letter dated March 13, Year 2
+  > The representation letter is dated as of the report date, March 6, not the release date. The auditor's responsibility for subsequent events ends on the report date.
+- An engagement letter dated March 1, Year 2
+  > The terms of the engagement must be agreed before the audit is performed, not days before the report. The sample letter is dated in September, before planning begins.
+- An internal control letter dated May 20, Year 2
+  > The written communication of a significant deficiency is due no later than 60 days after the report release date, May 12, Year 2. May 20 is too late.
+- [o] A lawyer's reply effective February 20, Year 2
+  > The lawyer's response should be effective close to the report date, and an effective date about two weeks before March 6 is what the sample legal letter asks for.
+
+Each letter has its own date rule. The engagement letter comes before the audit begins. The lawyer's response should be effective as close to the report date as practicable, about two weeks before it here, or the auditor obtains an update. The representation letter is dated as of the report date. The internal control letter for a nonissuer is best sent by the report release date and is due no later than 60 days after it, so any date after May 12, Year 2, is too late.
+
+</MultipleChoice>

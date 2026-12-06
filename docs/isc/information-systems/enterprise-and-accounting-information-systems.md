@@ -1,3 +1,7 @@
+---
+uid: isc-enterprise-and-accounting-information-systems
+---
+
 # Enterprise and Accounting Information Systems
 
 A sale at a modern company does not get typed into a journal. Someone enters an order, and the system takes it from there: it checks credit, reserves inventory, triggers shipping, creates an invoice, and posts revenue, receivables, and cost of goods sold to the general ledger. The systems that do this work are **enterprise resource planning (ERP) systems** and **accounting information systems (AIS)**. Because so much of the accounting happens inside them, a CPA has to understand how they are built, what other systems feed them, and which controls keep their processing complete and accurate.
@@ -6,7 +10,7 @@ This chapter describes ERP systems and the business processes an AIS supports, t
 
 ---
 
-## Enterprise Resource Planning (ERP) Systems
+## Enterprise Resource Planning (ERP) Systems {/* #enterprise-resource-planning-erp-systems */}
 
 An **ERP system** is an integrated software platform that runs an organization's core business processes from one shared database. Instead of separate programs for finance, purchasing, sales, and human resources, each with its own copy of the data, the ERP system's modules all read from and write to the same records.
 
@@ -34,9 +38,26 @@ graph LR
 
 Integration cuts both ways, though. If the sales module lets a clerk override prices without approval, the wrong price flows automatically into revenue, receivables, and margin reports. When you evaluate an ERP system, follow a control weakness downstream to every module it feeds.
 
+<MultipleChoice>
+
+Bear Co. used to run separate sales, inventory, and general ledger programs, and each night a clerk rekeyed the day's sales totals from the sales program into the general ledger. Bear has replaced them with an ERP system whose modules share one database and post entries as transactions are entered. A sales clerk now overrides a product's price without approval and enters a sales order at 40% below the approved list price. What is the most likely effect of the error under the ERP system?
+
+- A general ledger clerk will catch it while rekeying the day's sales
+  > The ERP system removed the rekeying step. No one reenters the sale, so no one sees it a second time.
+- It will stay in the sales module until a month-end posting run
+  > The ERP modules share one database and post entries as transactions are entered, so the sale does not wait for a batch run.
+- [o] It will flow at once into receivables, revenue, and margin reports
+  > One entry updates every module it touches, so the wrong price moves straight into the invoice, the receivable, revenue, and margin reporting.
+- It will affect only the sales module's own copy of the price list
+  > ERP modules do not keep their own copies of the data. They all read from and write to the same records.
+
+Integration is the strength of an ERP system: one entry updates every module it touches, removes rekeying errors, and keeps the ledger current. It is also the risk. A weak input control in one module, such as a price override with no approval, sends the error automatically to every module the transaction feeds. That is why a control weakness in an ERP system is followed downstream, and why controls at the point of entry matter so much.
+
+</MultipleChoice>
+
 ---
 
-## Accounting Information Systems (AIS)
+## Accounting Information Systems (AIS) {/* #accounting-information-systems-ais */}
 
 An **accounting information system (AIS)** is the part of an organization's information system that collects, records, stores, and processes financial data to produce information for decision makers. An AIS may be a set of modules within an ERP system or a standalone application. The blueprint lists the key business processes an AIS supports:
 
@@ -52,15 +73,32 @@ An **accounting information system (AIS)** is the part of an organization's info
 | **Fixed assets** | Acquisition, depreciation, impairment, disposal | Asset register, depreciation schedules |
 | **General ledger and reporting** | Journal entries, trial balance, financial statements | Journal entries, trial balance, financial statements |
 
+<MultipleChoice>
+
+At Kodiak Corp., a buyer issues a purchase order after a department's requisition is approved, and the receiving dock prepares a receiving report when the goods arrive. When the vendor's invoice comes in, an accounts payable clerk compares it with the purchase order and the receiving report, and the system schedules payment only for invoices that agree. In which AIS business process does the clerk's comparison take place?
+
+- Purchasing
+  > Purchasing covers requisitioning, selecting vendors, issuing purchase orders, and receiving. It produces the purchase order and the receiving report, but the match against the invoice comes later.
+- Cash collections
+  > Cash collections covers receiving customers' payments and applying them to receivables. Kodiak is paying a vendor, not collecting from a customer.
+- [o] Disbursements
+  > Disbursements covers matching vendor invoices with purchase orders and receiving reports, and authorizing and making payments. The comparison decides whether Kodiak pays.
+- General ledger and reporting
+  > The general ledger process records journal entries and prepares the trial balance and financial statements. The invoice match happens before any payment is recorded.
+
+The purchase-to-pay cycle spans two AIS business processes. Purchasing ends when the goods are received, with the requisition, the purchase order, and the receiving report as its records. Disbursements begins with the vendor's invoice: the three-way match of invoice, purchase order, and receiving report, then the authorization and payment. The facts about the buyer and the receiving dock describe purchasing, but the comparison the question asks about is the first control in disbursements.
+
+</MultipleChoice>
+
 ---
 
-## Systems That Interact with ERP and AIS
+## Systems That Interact with ERP and AIS {/* #systems-that-interact-with-erp-and-ais */}
 
 An ERP system rarely works alone. It receives orders from e-commerce sites, sends payment files to banks, exchanges documents with customers and suppliers, sends data to payroll providers and data warehouses, and in some industries reads from or writes to a blockchain. The blueprint asks you to **recognize** these other systems, and it names two: electronic data interchange and blockchain.
 
 Every one of these connections is an **interface**, and interfaces are control points. Data must arrive complete, accurate, and authorized, and it must not be duplicated or lost on the way. Typical interface controls include record counts and control totals compared on both sides, edit checks on incoming data, error queues that someone reviews, and reconciliations between the two systems.
 
-### Electronic Data Interchange (EDI)
+### Electronic Data Interchange (EDI) {/* #electronic-data-interchange-edi */}
 
 **Electronic data interchange (EDI)** is the computer-to-computer exchange of business documents, such as purchase orders, invoices, shipping notices, and payment remittances, between trading partners in a standard format. Because the format is standard, the receiving system can process the document without anyone re-entering it. Partners connect directly over the internet or through a third-party network provider called a **value-added network (VAN)**, which receives, stores, and forwards each partner's documents.
 
@@ -68,7 +106,24 @@ EDI speeds up the order-to-cash (selling and collecting) and purchase-to-pay (bu
 
 **Example:** **Polar Inc.** sends purchase orders to **Bear Co.** by EDI, and each order automatically becomes a sales order in Bear Co.'s ERP system. Bear Co.'s system checks every incoming order against its customer master file and approved price list, sends Polar Inc. an acknowledgment, and compares the day's count of orders received with the count Polar Inc. reports sending.
 
-### Blockchain
+<MultipleChoice>
+
+Bear Co. receives customer purchase orders by EDI through a value-added network, and each order becomes a sales order in its ERP system without being rekeyed. Bear's controller is concerned that an order could be lost between a customer's system and the ERP system without anyone noticing. Which control would best detect a lost order?
+
+- Encrypting each transmission between Bear and its trading partners
+  > Encryption protects an order's confidentiality in transit. It does nothing to reveal an order that never arrives.
+- [o] Comparing the daily count of orders received with the count customers sent
+  > A lost order makes the count Bear received fall short of the count the customer sent, so comparing the two detects it. Acknowledgments of each transmission serve the same purpose.
+- Checking each incoming order against the customer master file and approved price list
+  > This validity check catches orders from unknown customers or at unapproved prices. It works only on orders that arrive, so it cannot detect one that was lost.
+- Signing a trading partner agreement that sets out each party's duties
+  > The agreement assigns responsibilities, which supports the other controls, but it does not detect any particular lost transmission.
+
+EDI removes the rekeying and the paper trail, so the controls must be built into the exchange itself. Completeness of transmission is shown by comparing what was sent with what was received: record counts or control totals agreed between the partners, and acknowledgments confirming that each transmission arrived. Encryption addresses confidentiality and tampering in transit, validity and edit checks address the orders that do arrive, and the trading partner agreement assigns responsibilities. Only the count comparison would reveal an order that never arrived.
+
+</MultipleChoice>
+
+### Blockchain {/* #blockchain */}
 
 A **blockchain** is a ledger that is shared across a network of participants (called nodes) instead of being held by one party. New transactions are grouped into blocks. Each block carries a cryptographic hash (a digital fingerprint) of the block before it, so changing an old record would break the chain and be obvious to everyone. The participants follow a **consensus mechanism**, a set of rules for agreeing which new blocks are valid. Public blockchains let anyone participate; private or permissioned blockchains limit participation to approved members. Many blockchains also run **smart contracts**, programs that execute automatically when specified conditions are met, such as releasing a payment when a shipment is recorded.
 
@@ -80,9 +135,26 @@ The 2026 Blueprint also asked candidates to explain how the COSO internal contro
 
 :::
 
+<MultipleChoice>
+
+Polar Inc. and its suppliers record each shipment of raw materials on a permissioned blockchain that only approved members can join. Each night, Polar's ERP system imports the day's shipment records through an interface and updates inventory. Polar's controller says that because every block carries a hash of the block before it, the imported data needs no further controls. Which is the best reply to the controller?
+
+- Permissioned blockchains need interface controls, but public blockchains do not
+  > Whether a blockchain is public or permissioned changes who may take part, not whether the data crossing an interface is complete and accurate. Both need interface controls.
+- The blockchain replaces Polar's inventory records, so reconciliation is unnecessary
+  > The blockchain does not replace Polar's own books. Polar still records inventory in its ledger and should reconcile it with the blockchain.
+- Consensus among the nodes confirms that each recorded shipment actually occurred
+  > The consensus mechanism checks that a new block follows the network's rules. It cannot confirm that a shipment entered by a member really happened as recorded.
+- [o] Hashing reveals later tampering, not whether a record was accurate when entered
+  > The hash links make a change to an old block obvious, but a shipment recorded wrongly in the first place stays wrong, and the import can still drop or duplicate records.
+
+A blockchain is good at showing that its records have not been altered since they were added. It does not make those records accurate, and it does nothing for the interface that carries them into the ERP system. Polar still needs the usual interface controls (record counts or control totals compared on both sides, edit checks, and an error queue someone reviews), a reconciliation of the imported data with its ledger, and control over the private keys that authorize its own transactions.
+
+</MultipleChoice>
+
 ---
 
-## Controls Over Processing Integrity
+## Controls Over Processing Integrity {/* #controls-over-processing-integrity */}
 
 **Processing integrity** means that system processing is complete, valid, accurate, timely, and authorized to meet the entity's objectives. It is one of the five Trust Services categories, so it can be the subject of a SOC 2® engagement as well as an everyday control concern.
 
@@ -107,7 +179,41 @@ Input validation deserves special attention because errors are cheapest to stop 
 
 A **hash total** is the sum of a field that has no meaning as a total, such as vendor or employee numbers. Nobody uses the figure itself; it exists only so that a record added, dropped, or altered between two points changes the total and shows up.
 
-### Processing Integrity in a SOC 2® Engagement
+<MultipleChoice>
+
+Panda Industries' production department sends a batch of 60 job time tickets to the payroll office with a control slip showing the sum of the 60 employee numbers on the tickets. After the tickets are keyed, the payroll system adds up the employee numbers entered and compares the result with the control slip. Which control is this?
+
+- Check digit
+  > A check digit is computed by formula from the other digits of a single identification number, and it catches that number being mistyped at entry. It is not a total of a batch.
+- Record count
+  > A record count compares the number of documents, 60 here. The slip shows the sum of the employee numbers, and a count alone would miss a ticket keyed under the wrong employee number.
+- Dollar total
+  > A dollar (financial) total adds a field that has meaning as a total, such as hours or gross pay. Employee numbers mean nothing when added together.
+- [o] Hash total
+  > A hash total sums a field that has no meaning as a total, such as employee numbers, so that a ticket added, dropped, or keyed under a different employee number changes the total.
+
+Batch totals compare a control figure prepared before entry with the same figure computed after entry. A record count compares the number of items, a dollar total compares a meaningful amount such as hours or pay, and a hash total compares the sum of a field, such as employee numbers, that no one uses as a total. The control slip here holds the sum of the employee numbers, so the control is a hash total. It would catch a ticket charged to the wrong employee, which neither a record count nor a total of hours would reveal.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. received a vendor's invoice by mail and, a week later, the same invoice as an emailed PDF. Two different clerks entered the copies, each with the same vendor number, invoice number, and amount, and the accounts payable system paid the invoice twice. The vendor number is in the vendor master file, the amount is within the limit set for that vendor, and every required field was filled in. Which input control would have prevented the second payment?
+
+- Validity check
+  > A validity check compares an entry with a list of valid values, such as the vendor master file. The vendor number was valid both times.
+- [o] Duplicate check
+  > A duplicate check rejects a transaction already entered, such as a second invoice with the same vendor and invoice number, which is exactly what was paid twice.
+- Range check
+  > A range or limit check confirms that a value falls within set bounds. The amount was within the vendor's limit both times.
+- Completeness check
+  > A completeness check confirms that required fields are filled in. Both entries were complete.
+
+Each input validation control catches a different kind of error. The second entry here was valid, within range, and complete, so validity, range, and completeness checks all pass it. What made it wrong is that it repeated a transaction already recorded, and only a duplicate check, which compares a new invoice's vendor and invoice number with those already entered, would stop it.
+
+</MultipleChoice>
+
+### Processing Integrity in a SOC 2® Engagement {/* #processing-integrity-in-a-soc-2-engagement */}
 
 In a SOC 2® engagement that includes processing integrity, the service auditor evaluates the service organization's controls against five additional criteria, on top of the common criteria that apply to every SOC 2® engagement:
 
@@ -121,15 +227,66 @@ In a SOC 2® engagement that includes processing integrity, the service auditor 
 
 The input, processing, and output controls above are the controls a service auditor maps to these criteria. Each finding is either a **design deficiency** (a needed control is missing, or would not meet the criterion even if performed perfectly, such as a data feed with no reconciliation at all) or an **operating deviation** (a suitably designed control that was not performed as designed, such as an unreconciled batch released without review). [Evaluating SOC 2® Controls](../soc-engagements/evaluating-soc-2-controls.md) explains how to tell the two apart and how a finding reaches the report, and its [processing integrity case](../soc-engagements/evaluating-soc-2-controls.md#case-1-processing-integrity) follows a bank feed import check that could not detect files that never arrived.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is performing a SOC 2® Type 2 engagement on Kingfisher Industries' claims processing system, with processing integrity in scope. Which of the following findings is a design deficiency rather than an operating deviation?
+
+- [o] Claims received through the client portal are posted with no comparison of counts received and posted
+  > No control addresses the risk that a claim received is never posted, so processing could be incomplete even if every existing control were performed perfectly. A missing control is a design deficiency.
+- A supervisor released 3 of 40 sampled batches without reviewing their batch totals against the control report
+  > The batch total review is a suitably designed control that was not performed for 3 batches. A designed control that is skipped is an operating deviation.
+- An input edit check on claim amounts was switched off for two days during an upgrade, against company policy
+  > The edit check is suitably designed, and policy required it to stay on. Switching it off for two days is a failure to operate as designed, an operating deviation.
+- A reviewer signed off on a weekly exception report without investigating 4 of the items listed on the report
+  > The exception review is a suitably designed control. Signing off without following up the listed items means it was not performed as designed, an operating deviation.
+
+Each SOC 2® finding is either a design deficiency, where a needed control is missing or would not meet the criterion even if performed perfectly, or an operating deviation, where a suitably designed control was not performed as designed. Three of the findings describe controls that exist and are suitable but were skipped, switched off, or done carelessly. Only the portal finding describes a risk that no control addresses: nothing would show that every claim received was posted, which the processing integrity criteria over complete inputs and processing (PI1.2 and PI1.3) require. The service auditor treats it as a design deficiency whether or not any claim was actually lost.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kingfisher Industries runs a payroll processing service for client companies. It gives every client a document setting out the file layout and field definitions that client payroll files must follow, the deadlines for each pay period, and the specifications of the payroll registers it returns. Kingfisher updates the document whenever the service changes. In a SOC 2® engagement with processing integrity in scope, which criterion does this control most directly address?
+
+- [o] PI1.1, which covers defining and communicating processing specifications
+  > PI1.1 asks the entity to define and communicate what it processes: data definitions and product and service specifications. Kingfisher's document does exactly that.
+- PI1.2, which covers controls over the completeness and accuracy of inputs
+  > The document tells clients how inputs must look, but PI1.2 is met by controls that check the inputs received, such as edit checks and batch totals.
+- PI1.4, which covers delivering output completely, accurately, and on time
+  > The document describes the registers Kingfisher returns, but PI1.4 is met by controls over the output itself, such as reconciling it to input before delivery.
+- PI1.5, which covers storing inputs and outputs completely and accurately
+  > PI1.5 concerns how inputs, items in processing, and outputs are stored. Publishing specifications to clients is not a storage control.
+
+The processing integrity criteria follow the flow of data. PI1.1 comes first: the entity defines what it processes and communicates the data definitions and service specifications to the people who rely on them. PI1.2 through PI1.4 then cover controls over inputs, processing, and outputs, and PI1.5 covers storage. A document that tells clients how to format their files and what reports they will get is a PI1.1 control, even though it mentions inputs and outputs, because it defines the specifications rather than checking data against them.
+
+</MultipleChoice>
+
 ---
 
-## Reconciling Actual Processes to Documented Procedures
+## Reconciling Actual Processes to Documented Procedures {/* #reconciling-actual-processes-to-documented-procedures */}
 
 Organizations document their processes as **flowcharts**, **business process diagrams** (often in the standard Business Process Model and Notation, BPMN), and **narratives** that describe the steps, controls, and people in words, and the blueprint asks you to reconcile what actually happens in a key process to what that documentation says. The tool is a **walkthrough**: trace a transaction from initiation through processing, recording, and reporting, and compare each observed step, document, person, and tool with the documentation. Each difference is then sorted as out-of-date documentation, an inefficient step, a control missing from the design, or a documented control that was not performed (a deviation), and a walkthrough shows only that a control is implemented, not that it operated throughout a period. The [Business Process Models](../data-management/business-process-models.md#reconciling-the-observed-process-to-the-documented-process) chapter explains the method and works a full purchase-to-pay case.
 
+<MultipleChoice>
+
+In a walkthrough of Bear Co.'s purchasing process, the auditor compares each step with Bear's narrative. The narrative says the receiving clerk signs a paper receiving report for every delivery. The auditor observes that the clerk instead scans each packing slip into the ERP system, which records the quantity received, the clerk's user ID, and the time, and will not release payment until the receipt is recorded. The electronic record serves the same purpose as the signed report. How should the auditor classify this difference?
+
+- [o] Out-of-date documentation
+  > The control still operates, in electronic form, and does what the signed report did. The narrative simply has not caught up with the process and should be updated.
+- An inefficient step
+  > An inefficient step adds work without adding control. The electronic receipt replaced a manual step and still controls payment.
+- A control missing from the design
+  > Nothing is missing: the electronic receipt records who received the goods and blocks payment until it is entered, so the design still has the control.
+- A deviation from a documented control
+  > A deviation is a documented control that was not performed. Here the receiving control was performed, just in a different form than the narrative describes.
+
+A walkthrough compares the observed process with the documentation, and each difference is sorted by what it means. When the process has changed but still achieves the same control, the documentation is out of date and should be revised. A deviation means a control was not performed, a design gap means a needed control does not exist, and an inefficient step is work that adds no control. The auditor would also note that the walkthrough shows the electronic control is implemented, not that it operated all year.
+
+</MultipleChoice>
+
 ---
 
-## Improving the Performance of an AIS
+## Improving the Performance of an AIS {/* #improving-the-performance-of-an-ais */}
 
 The blueprint also asks you to determine changes that would improve how an AIS performs. Three are named.
 
@@ -143,9 +300,43 @@ The blueprint also asks you to determine changes that would improve how an AIS p
 
 Often the cheapest improvement is none of these: removing a step that adds nothing, or turning on features the ERP system already has, such as automatic matching and workflow approval. The [Polar Inc. case](../data-management/business-process-models.md#case-polar-inc-purchase-to-pay) in Business Process Models compares RPA, ERP configuration, and outsourcing for an accounts payable process, with their costs and the controls each needs.
 
+<MultipleChoice>
+
+Bear Co. is considering robotic process automation (RPA) for several accounting tasks. Which task is the best candidate for a software bot?
+
+- Estimating the allowance for credit losses on overdue customer accounts
+  > The estimate requires judgment about each customer's ability to pay. A bot follows fixed rules and cannot make that judgment.
+- Negotiating payment terms with new suppliers by email
+  > Negotiation is judgmental and differs from supplier to supplier, so there are no fixed rules for a bot to follow.
+- [o] Matching 3,000 monthly vendor invoices to purchase orders and receipts
+  > This is high-volume, repetitive work that follows fixed rules and draws on stable data, which suits RPA. The bot can route the invoices that do not match to a clerk.
+- Pulling data from a legacy billing system scheduled for replacement next month
+  > A bot reads screens and files the way a person does, so it breaks when the system it reads from changes. Building one for a system about to be replaced wastes the effort.
+
+RPA suits tasks that are repetitive, high in volume, rule-based, and drawn from stable systems, such as matching invoices to purchase orders and receiving reports. It does not suit judgment (estimates and negotiations) or systems that are about to change. Even for a good candidate, Bear would need the bot's own controls: approval and testing of its matching rules under change management, a bot account with only the access the task requires, and someone who monitors its output and works its exceptions every day.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. outsources payroll processing to Kingfisher Industries to cut costs. Kingfisher's SOC 1® Type 2 report says that its controls achieve their objectives only if user entities review the change reports Kingfisher sends them each pay period, which list every change to pay rates and bank accounts. Polar's payroll manager has never reviewed the reports, reasoning that outsourcing moved responsibility for payroll controls to Kingfisher. Which statement is correct?
+
+- Polar has no gap, because the Type 2 report shows Kingfisher's controls operated
+  > The report's conclusions assume that user entities perform the controls it lists. Kingfisher's controls operating does not cover a review that only Polar can do.
+- Polar has no gap, because outsourcing transferred responsibility for payroll
+  > Outsourcing moves the work, not the responsibility. Polar remains responsible for its payroll and its financial reporting.
+- Polar has a gap, but Kingfisher must close it by reviewing the reports itself
+  > The review is assigned to user entities because only Polar knows which pay rate and bank account changes it authorized. Kingfisher cannot do it for Polar.
+- [o] Polar has a gap, because it must perform the user controls the report assumes
+  > The report lists the review as a complementary user entity control. Until Polar performs it, unauthorized changes to its payroll could go unnoticed.
+
+Outsourcing can lower cost and bring in specialized skills, but the entity keeps responsibility for the outsourced process. It relies on the provider's SOC report to understand the provider's controls, and the report's conclusions hold only if the user entity performs the complementary user entity controls it lists. Polar should start reviewing the change reports each pay period, and its auditor would treat the missing review as a deficiency in Polar's own controls.
+
+</MultipleChoice>
+
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Takeaway |
 |---|---|
@@ -159,7 +350,7 @@ Often the cheapest improvement is none of these: removing a step that adds nothi
 
 ---
 
-## Practice Questions
+## Practice Questions {/* #practice-questions */}
 
 1. **Bear Co.**'s ERP system accepted a sales order for a product that had been discontinued and removed from the product master file. What input control is missing?
 

@@ -1,3 +1,7 @@
+---
+uid: bar-proprietary-funds-financial-statements
+---
+
 # Proprietary Funds Financial Statements
 
 Some government activities run like businesses. A water utility bills customers for what they use, a parking garage charges by the hour, and a central motor pool bills other departments for vehicles. Governments account for these activities in **proprietary funds**, which use the same **economic resources measurement focus** and **accrual basis** as a commercial enterprise. Proprietary fund statements therefore report capital assets, depreciation, and long-term debt directly, with no conversion needed. (FAR's [Governmental Accounting](../../far/specialized-reporting/governmental-accounting.md) chapter introduces the fund types and measurement focuses that this chapter builds on.)
@@ -6,7 +10,7 @@ The BAR blueprint expects you to recall the basic concepts of proprietary funds 
 
 ---
 
-## Enterprise Funds and Internal Service Funds
+## Enterprise Funds and Internal Service Funds {/* #enterprise-funds-and-internal-service-funds */}
 
 The two proprietary fund types differ in who the customer is.
 
@@ -33,9 +37,26 @@ An **internal service fund** is never required. Management chooses to use one wh
 
 Enterprise funds are subject to the **major fund** test. A fund is major if its assets plus deferred outflows, liabilities plus deferred inflows, revenues, or expenses are at least 10 percent of the enterprise fund total for that element **and** at least 5 percent of the combined governmental and enterprise fund total for the same element. A government may also present any fund it considers particularly important as major. Internal service funds are never major funds.
 
+<MultipleChoice>
+
+Bear City is deciding how to account for four activities. Which of the following must Bear City report in an enterprise fund?
+
+- [o] A parking garage financed by bonds payable solely from its parking fees
+  > Debt secured solely by a pledge of the net revenues from the activity's own fees is one of the three conditions that make an enterprise fund mandatory.
+- A motor pool that bills city departments for the vehicles they use
+  > A motor pool that serves the government's own departments on a cost-reimbursement basis fits an internal service fund, which is never required.
+- A golf course whose fees are set to cover only half of its costs
+  > A golf course charges external users, so it may use an enterprise fund, but fees set to recover only half its costs do not meet the pricing-policy condition, and nothing else here calls for one.
+- A pool financed by general obligation bonds, with fees covering only operating costs
+  > General obligation bonds are backed by the city's full faith and credit, not solely by the pool's fees, and fees that recover only operating costs do not meet the pricing condition, which includes capital costs.
+
+An enterprise fund may be used for any activity that charges fees to external users, and it must be used when (1) the activity's debt is secured solely by its net revenues from fees and charges, (2) laws or regulations require its costs, including capital costs, to be recovered through fees, or (3) its pricing policies set fees to recover its costs, including capital costs. Only the parking garage meets one of these conditions. The motor pool, which serves the city's own departments, would be accounted for in an internal service fund if the city chose to use one.
+
+</MultipleChoice>
+
 ---
 
-## Measurement Focus and the Three Statements
+## Measurement Focus and the Three Statements {/* #measurement-focus-and-the-three-statements */}
 
 Because proprietary funds use the economic resources focus and accrual basis, they record **expenses**, not expenditures. A proprietary fund records depreciation, capitalizes the equipment it buys, and reports the bonds it issues as liabilities. If you see "expenditures" on a proprietary fund statement, something is wrong.
 
@@ -49,7 +70,7 @@ The rest of this chapter prepares all three for the **Bear City Water Utility Fu
 
 ---
 
-## Statement of Net Position
+## Statement of Net Position {/* #statement-of-net-position */}
 
 The statement of net position must use a **classified** format, separating current from noncurrent assets and liabilities. (The government-wide statement of net position may instead list them in order of liquidity, but proprietary funds do not have that choice.) Net position is the residual:
 
@@ -91,13 +112,40 @@ It is split into the same three components used government-wide: **net investmen
 
 Net investment in capital assets is the \$18,600,000 of net capital assets less the \$8,000,000 of revenue bonds (\$500,000 current plus \$7,500,000 noncurrent) that financed them.
 
+<MultipleChoice>
+
+At December 31, Year 2, Grizzly County's airport fund, an enterprise fund, reports the following liabilities:
+
+| Liability | Amount |
+|---|--:|
+| Accounts payable | \$520,000 |
+| Accrued salaries | 80,000 |
+| Interest accrued on revenue bonds, payable February 1, Year 3 | 150,000 |
+| Revenue bonds payable, including \$600,000 due June 30, Year 3 | 9,000,000 |
+| Net pension liability | 1,400,000 |
+
+What amount should the airport fund report as total current liabilities in its statement of net position?
+
+- \$750,000
+  > This leaves out the \$600,000 of revenue bonds due within one year. A classified statement reports the current portion of long-term debt as a current liability.
+- \$1,200,000
+  > This leaves out the accrued interest, as a governmental fund would. A proprietary fund uses the accrual basis, so interest owed at year-end is a liability, and it is payable within a year.
+- [o] \$1,350,000
+  > Accounts payable \$520,000 + accrued salaries \$80,000 + accrued interest \$150,000 + the current portion of the revenue bonds \$600,000.
+- \$2,750,000
+  > This adds the net pension liability. It is a long-term liability with no portion due within one year, so it is noncurrent.
+
+A proprietary fund's statement of net position must be classified, separating current from noncurrent assets and liabilities. Current liabilities are those due within one year: accounts payable, accrued salaries, accrued interest, and the \$600,000 of revenue bonds due June 30, Year 3. \$520,000 + \$80,000 + \$150,000 + \$600,000 = \$1,350,000. The other \$8,400,000 of revenue bonds and the \$1,400,000 net pension liability are noncurrent.
+
+</MultipleChoice>
+
 ---
 
-## Statement of Revenues, Expenses, and Changes in Fund Net Position
+## Statement of Revenues, Expenses, and Changes in Fund Net Position {/* #statement-of-revenues-expenses-and-changes-in-fund-net-position */}
 
 This statement separates the fund's day-to-day business from everything else. Before GASB 103, each government wrote its own policy for what counted as "operating," so similar utilities classified items differently. GASB 103 replaced those policies with a definition.
 
-### Operating and Nonoperating Items Under GASB 103
+### Operating and Nonoperating Items Under GASB 103 {/* #operating-and-nonoperating-items-under-gasb-103 */}
 
 GASB 103 defines **nonoperating** revenues and expenses as a closed list of five categories:
 
@@ -113,7 +161,35 @@ There is one exception. An item that would normally be nonoperating is operating
 
 **Subsidies** get special attention. A subsidy is (a) resources received from another party or fund that does not get goods or services in return, and that keep the fund's fees lower than they would otherwise be; (b) resources the fund provides to another party or fund that does not provide goods or services in return, and that the fund recovers through its pricing; or (c) **all other transfers**. Subsidies for operations are reported as **noncapital subsidies**, followed by a new required subtotal: **operating income (loss) and noncapital subsidies**. Capital contributions (such as capital grants and developer contributions) and transfers restricted for capital assets are reported with the other nonoperating revenues and expenses.
 
-### The Required Format
+<MultipleChoice>
+
+Bear City's housing loan fund, an enterprise fund, makes low-interest home loans to first-time buyers. For Year 2, it reports:
+
+| Item | Amount |
+|---|--:|
+| Interest earned on home loans | \$900,000 |
+| Loan servicing fees | 100,000 |
+| Investment income on idle cash invested in Treasury securities | 60,000 |
+| Salaries and administrative expenses | 400,000 |
+| Depreciation of office equipment | 50,000 |
+| Gain on the sale of a vehicle | 20,000 |
+
+Under GASB 103, what amount should the fund report as operating income (loss) for Year 2?
+
+- (\$350,000)
+  > This treats the loan interest as nonoperating investment income. Lending is the fund's principal ongoing operation, so interest on its loans is operating revenue.
+- [o] \$550,000
+  > Loan interest \$900,000 + servicing fees \$100,000 - salaries and administration \$400,000 - depreciation \$50,000.
+- \$570,000
+  > This includes the gain on the vehicle. Resources from the disposal of capital assets are one of GASB 103's nonoperating categories.
+- \$610,000
+  > This includes the investment income on idle cash. Investing idle cash is not the fund's lending business, so that income stays nonoperating.
+
+GASB 103 lists the nonoperating categories (subsidies, contributions to endowments, financing items, disposals of capital assets and inventory, and investment income and expenses), and everything else is operating. An item in a nonoperating category is operating when it comes from the fund's principal ongoing operations. Interest on home loans is the housing loan fund's business, so it is operating revenue, while interest on idle cash in Treasury securities is ordinary investment income and stays nonoperating, as does the gain on the vehicle. Operating income is \$900,000 + \$100,000 - \$400,000 - \$50,000 = \$550,000.
+
+</MultipleChoice>
+
+### The Required Format {/* #the-required-format */}
 
 GASB 103 prescribes this order:
 
@@ -138,7 +214,7 @@ Older materials show "income before contributions, transfers, and special and ex
 
 :::
 
-### Example
+### Example {/* #example */}
 
 During 20X5 the water utility transferred \$150,000 to the General Fund (a payment in lieu of taxes) and received \$600,000 of capital grants for a new main.
 
@@ -174,9 +250,38 @@ During 20X5 the water utility transferred \$150,000 to the General Fund (a payme
 
 Two classifications are worth a second look. **Interest expense** on the revenue bonds is nonoperating because it is a financing expense, even though the bonds paid for the utility's core plant. **Connection fees** that only recover the cost of hooking up a new customer are operating revenue; fees that also help pay for system capacity (often called system development or capital recovery fees) are capital contributions.
 
+<MultipleChoice>
+
+Bear City's airport fund, an enterprise fund, reports the following for Year 2:
+
+| Item | Amount |
+|---|---:|
+| Charges for services | \$6,000,000 |
+| Operating expenses, including \$1,200,000 of depreciation | 5,300,000 |
+| State grant received to keep landing fees lower than they would otherwise be | 400,000 |
+| Transfer in from the General Fund, not restricted for capital | 300,000 |
+| Investment income | 90,000 |
+| Interest expense on revenue bonds | 450,000 |
+| Federal capital grant for a new runway | 1,000,000 |
+
+Under GASB 103, what amount should the airport fund report as operating income (loss) and noncapital subsidies for Year 2?
+
+- \$700,000
+  > This is operating income only (\$6,000,000 - \$5,300,000). The required subtotal adds the noncapital subsidies reported right below operating income.
+- \$1,040,000
+  > This also includes the investment income and interest expense. Investment and financing items are other nonoperating revenues and expenses, reported after this subtotal.
+- \$1,100,000
+  > This adds the state grant but not the transfer in. Under GASB 103, all transfers not restricted for capital are noncapital subsidies, so the transfer belongs in this subtotal too.
+- [o] \$1,400,000
+  > Operating income of \$700,000 plus noncapital subsidies of \$700,000: the state grant (\$400,000) and the transfer in (\$300,000).
+
+Operating income is charges for services less operating expenses, including depreciation: \$6,000,000 - \$5,300,000 = \$700,000. The state grant is a subsidy because the airport gives nothing in return and the grant keeps its fees lower, and the transfer in is a subsidy because GASB 103 treats all other transfers as subsidies. Neither is for capital, so the subtotal is \$700,000 + \$400,000 + \$300,000 = \$1,400,000. Investment income, interest expense, and the capital grant follow as other nonoperating revenues and expenses, for an increase in fund net position of \$2,040,000.
+
+</MultipleChoice>
+
 ---
 
-## Statement of Cash Flows
+## Statement of Cash Flows {/* #statement-of-cash-flows */}
 
 Proprietary funds are the only funds that present a statement of cash flows. It differs from a FASB statement of cash flows in two ways: the **direct method** is required, and cash flows are sorted into **four** categories instead of three.
 
@@ -197,7 +302,7 @@ The four categories move several items to different places than FASB uses. Most 
 | Purchase of capital assets | Capital and related financing | Investing |
 | Operating grants received | Noncapital financing | Generally operating |
 
-### Example
+### Example {/* #example-1 */}
 
 **Bear City Water Utility Fund: Statement of Cash Flows, Year Ended December 31, 20X5**
 
@@ -227,7 +332,38 @@ The four categories move several items to different places than FASB uses. Most 
 
 The ending cash ties to the statement of net position. Significant noncash investing, capital, and financing activities, such as capital assets contributed by developers or acquired through a lease, are disclosed in a separate schedule rather than in the body of the statement.
 
-### Reconciliation of Operating Income to Operating Cash Flows
+<MultipleChoice>
+
+Grizzly County's transit fund, an enterprise fund, had the following cash flows in Year 2:
+
+| Cash flow | Amount |
+|---|---:|
+| Proceeds from revenue bonds issued to buy buses | \$3,000,000 |
+| Purchase of buses | (4,200,000) |
+| Federal capital grant received for the buses | 1,500,000 |
+| Principal paid on the revenue bonds | (800,000) |
+| Interest paid on the revenue bonds | (350,000) |
+| Proceeds from the sale of old buses | 50,000 |
+| State operating grant received | 600,000 |
+| Transfer in from the General Fund for operations | 400,000 |
+| Interest received on investments | 120,000 |
+
+What amount should the transit fund report as net cash used by capital and related financing activities?
+
+- \$450,000
+  > This leaves out the \$350,000 of interest paid on the revenue bonds, as FASB's operating classification would. In a proprietary fund, interest on capital-related debt is a capital and related financing cash flow.
+- [o] \$800,000
+  > Bond proceeds (\$3,000,000), the capital grant (\$1,500,000), and the sale proceeds (\$50,000), less the bus purchases (\$4,200,000), principal (\$800,000), and interest (\$350,000).
+- \$850,000
+  > This leaves out the \$50,000 from selling old buses, as if it were an investing inflow under FASB. In a proprietary fund, selling capital assets is a capital and related financing activity.
+- \$2,300,000
+  > This leaves out the \$1,500,000 capital grant. Grants for capital purposes are capital and related financing inflows; only operating grants go to noncapital financing.
+
+GASB's four-category statement puts the cash flows tied to capital assets in capital and related financing activities: debt issued for them, their purchase and sale, capital grants, and the principal and interest paid on the related debt. \$3,000,000 + \$1,500,000 + \$50,000 - \$4,200,000 - \$800,000 - \$350,000 = -\$800,000, so net cash used is \$800,000. The operating grant and the transfer in for operations (\$1,000,000 in total) are noncapital financing inflows, and the interest received (\$120,000) is an investing inflow.
+
+</MultipleChoice>
+
+### Reconciliation of Operating Income to Operating Cash Flows {/* #reconciliation-of-operating-income-to-operating-cash-flows */}
 
 Even though the body uses the direct method, GASB also requires a reconciliation of **operating income** to net cash from operating activities. In effect you prepare both methods: direct in the statement, indirect in the schedule. Note that the reconciliation starts from operating income, not from the change in net position.
 
@@ -244,9 +380,39 @@ Even though the body uses the direct method, GASB also requires a reconciliation
 
 The direct-method lines come from the same changes. Customers paid \$8,540,000 of revenue less the \$220,000 increase in receivables, or \$8,320,000. Employees were paid \$2,800,000 of personnel cost less the \$40,000 increase in accrued salaries, or \$2,760,000. Suppliers were paid the \$2,960,000 of purchased water, utilities, supplies, and repairs, less the \$30,000 drawn from inventory and the \$40,000 increase in payables, or \$2,890,000.
 
+<MultipleChoice>
+
+Grizzly County's parking fund, an enterprise fund, reports the following for Year 2:
+
+| Item | Amount |
+|---|--:|
+| Operating income | \$500,000 |
+| Depreciation expense | 300,000 |
+| Increase in accounts receivable | 40,000 |
+| Decrease in accounts payable to suppliers | 25,000 |
+| Increase in accrued salaries | 10,000 |
+| Interest expense on revenue bonds issued to build the garage, all paid in cash | 140,000 |
+| Investment income, all received in cash | 30,000 |
+| Increase in fund net position | 390,000 |
+
+What amount should the parking fund report as net cash provided by operating activities?
+
+- \$605,000
+  > This subtracts the \$140,000 of interest paid, as FASB would in operating activities. Interest paid on capital-related debt is a capital and related financing cash flow in a proprietary fund.
+- \$635,000
+  > This starts from the \$390,000 increase in fund net position. The reconciliation starts from operating income, which leaves out the interest and investment income that belong in other categories.
+- [o] \$745,000
+  > Operating income \$500,000 + depreciation \$300,000 - increase in receivables \$40,000 - decrease in payables \$25,000 + increase in accrued salaries \$10,000.
+- \$795,000
+  > This adds the decrease in accounts payable. Paying down payables uses cash, so a decrease is subtracted.
+
+A proprietary fund reconciles operating income, not the change in net position, to net cash from operating activities. Add back depreciation, a noncash expense, then adjust for changes in operating assets and liabilities: the increase in receivables and the decrease in payables used cash, and the increase in accrued salaries saved cash. \$500,000 + \$300,000 - \$40,000 - \$25,000 + \$10,000 = \$745,000. The interest paid is a capital and related financing outflow, and the investment income is an investing inflow.
+
+</MultipleChoice>
+
 ---
 
-## Journal Entries
+## Journal Entries {/* #journal-entries */}
 
 Proprietary fund entries look like business entries. A few typical ones for Bear City:
 
@@ -280,9 +446,26 @@ Dr. Due from General Fund[a] 45,000
 Cr. Charges for Services[r] 45,000
 ```
 
+<MultipleChoice>
+
+On January 1, Year 2, Bear City's water utility fund bought a pump for \$500,000 cash. The pump has a 10-year useful life and no salvage value and is depreciated on the straight-line method. During Year 2, the fund also paid \$200,000 of principal and \$80,000 of interest on its revenue bonds; no interest was accrued at the beginning or end of the year. What total amount of expenses should the water utility fund report for these items in Year 2?
+
+- [o] \$130,000
+  > Depreciation of \$50,000 (\$500,000 ÷ 10) plus interest expense of \$80,000.
+- \$280,000
+  > This treats the bond principal as an expense. In a proprietary fund, the bonds are a liability, and paying principal reduces it.
+- \$580,000
+  > This expenses the pump's full cost. A proprietary fund capitalizes the pump and depreciates it over its useful life.
+- \$780,000
+  > This treats every payment as an outflow of the year, as a governmental fund would in recording expenditures. A proprietary fund records expenses on the accrual basis.
+
+Proprietary funds use the economic resources measurement focus and the accrual basis, so they record expenses, not expenditures. The pump is capitalized and depreciated: \$500,000 ÷ 10 = \$50,000 for Year 2. The principal payment reduces revenue bonds payable. Only the interest is an expense, so total expenses are \$50,000 + \$80,000 = \$130,000. A governmental fund would instead have reported \$780,000 of expenditures.
+
+</MultipleChoice>
+
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Proprietary funds | Governmental funds |
 |---|---|---|
@@ -295,7 +478,7 @@ Cr. Charges for Services[r] 45,000
 
 ---
 
-## Practice Checkpoint
+## Practice Checkpoint {/* #practice-checkpoint */}
 
 1. What three criteria make an enterprise fund mandatory?
 2. Under GASB 103, what are the five categories of nonoperating revenues and expenses?

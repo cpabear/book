@@ -1,0 +1,43 @@
+---
+title: What's new
+description: Changes to the CPA Bear book, newest first.
+---
+
+# What's new
+
+CPA Bear is updated often. Chapters are corrected and expanded, and new ones are added as the exam changes. The date at the bottom of every page is the date of the book's latest update, and each chapter shows when it last changed, just above the links to the previous and next chapters.
+
+This page lists the changes worth knowing about, newest first. Small corrections and wording fixes are not listed.
+
+## December 2026
+
+- **1,800 practice questions.** Every section now has 300 practice questions in the style of the CPA exam, each at the end of the section it tests. Most give a short scenario and ask for an amount, a procedure, or a decision, as the exam does, and each wrong choice comes from a mistake candidates actually make. Pick an answer to see why each choice is right or wrong and to read the full solution, then try again.
+- **Fuller chapters.** Where a question needed an idea the chapter did not yet teach, the chapter gained a paragraph, a worked example, or a short new subsection first. A few of them:
+  - FAR: a proof of cash, settlements after the statements are issued, cost of goods sold from cash payments, restarting the equity method after suspended losses, and refinancing short-term debt.
+  - AUD: interim reviews by a nonissuer's own auditor, measuring a judgmental misstatement against the auditor's range, cash kiting, and choosing which vendors to confirm.
+  - REG: fixing depreciation errors from earlier years, a form-by-form review of Form 1040, counting full-time equivalents for the employer mandate, and accord and satisfaction.
+  - BAR: external financing needed, a worked currency option, asset acquisitions, converting leases from modified accrual to accrual, and budget stabilization amounts under GASB 54.
+  - ISC: lookup tables, when encrypted data needs no breach notice, testing automated controls in a SOC 2 examination, and writing recommendations that fix the cause.
+  - TCP: which capital loss to harvest at year-end, contributed loss property under section 362(e)(2), how the DSUE amount is fixed, and the order of S corporation distributions.
+- **Corrections.**
+  - FAR: gains on selling equipment now sit in operating income, and an intangible whose life becomes finite is tested for impairment before amortization starts.
+  - AUD: the AICPA's gift rule now says gifts must be clearly insignificant; reports on regulatory-basis statements meant for general use now leave out the Basis of Accounting paragraph; and the chapters match AU-C 265 on deficiencies in operation and AU-C 610 on direct assistance.
+  - REG: hobby cost of goods sold now reduces gross income, a gift's holding period no longer tacks on when its fair value sets the loss, the seller's resale remedy subtracts expenses saved, and a junior secured party shares in sale proceeds only after a signed demand.
+  - BAR: donor-funded scholarship funds are no longer called private-purpose trusts under GASB 84, and the auditor reads a government's letter of transmittal as other information.
+  - ISC: the flowcharts draw the manual operation symbol wide side up.
+  - TCP: the section 751 table covers all inventory on the sale of a partnership interest, the 2/37 limit on itemized deductions starts when taxable income plus itemized deductions passes the 37% bracket, and a former spouse named on an IRA may lose it at divorce under state law.
+- **Every chapter in the sidebar.** The sidebar lists every chapter in the section, grouped by part, so any chapter is one click away. It opens scrolled to the chapter you are reading, and its first item spells out the section's name, such as Financial Accounting and Reporting (FAR).
+- **Update dates.** The footer shows when the book was last updated, and each chapter shows when it last changed.
+- **New colors.** The book has one calmer color palette. Links are a cool cyan and underlined in chapter text, search matches and changed wording in sample reports are highlighted in bright yellow, and the bear logo is the color of the text. Each kind of note has its own color on a faint background: blue for notes, green for tips, teal for info, orange for warnings and cautions, and red for dangers. Practice questions and diagrams use the same greens and reds, each exam section's label on the home page and the blueprint guide takes one of the same colors, and the running bear is now the icon in your browser tab.
+- **Account types in journal entries.** Hover over, focus, or tap an account name in a journal entry to see how it is classified: asset, contra-asset, revenue, expense, gain, loss, OCI, or one of the governmental and fiduciary fund types.
+- **All six sections proofread for 2027.** Every chapter was checked against the 2027 blueprints and current standards, the tax chapters use 2027 amounts, and 21 chapters are new, from reconciliations and rollforwards in FAR to SQL queries in ISC and consolidated returns in TCP.
+- **Sample reports and letters.** AUD has complete sample audit reports for each type of opinion, sample compilation, review, examination, and agreed-upon procedures reports, and sample letters, from the engagement letter to the management representation letter.
+- **Exam structure.** Each section's introduction describes its exam: how long it is, how the testlets are laid out, and how the score is weighted.
+- **Easier reading.** Chapter text is set in a serif typeface and is a little larger on computer screens, tables and journal entries are cleaner, and the Aa button in the navbar sets the text size.
+- **One-click dark mode.** The sun or moon in the navbar switches between light and dark mode in one click. The book follows your system setting until you choose. The GitHub link is now an icon beside it.
+
+## October 2026
+
+- **Updated for the 2027 CPA Exam Blueprints.** The book follows the blueprints that take effect January 1, 2027. The [blueprint guide](/blueprint/2027) shows what each section tests.
+- **New home page.** The home page lists the six sections with their chapter counts and shows how a chapter is organized.
+- **Diagrams.** Diagrams display correctly in dark mode, and a wide diagram can be opened full screen.

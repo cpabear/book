@@ -1,10 +1,14 @@
+---
+uid: aud-quality-management
+---
+
 # Quality Management
 
 Good audits do not happen by accident. They depend on a firm that hires and trains the right people, accepts only engagements it can handle, supervises the work, and checks afterward whether it got things right. The standards call this **quality management**, and they address it at two levels: the firm's system as a whole and each individual engagement. Recent years brought the biggest change in this area in decades. AICPA firms moved from a checklist-style system of quality control to a risk-based system of quality management on December 15, 2025, and the PCAOB's new standard for issuer audit firms, **QC 1000**, takes effect December 15, 2026. This chapter covers the AICPA firm-level standard (SQMS 1), engagement quality reviews, quality management on each engagement (AU-C 220), the PCAOB's QC 1000, and monitoring and remediation.
 
 ---
 
-## The Firm's System of Quality Management
+## The Firm's System of Quality Management {/* #the-firms-system-of-quality-management */}
 
 **SQMS No. 1**, *A Firm's System of Quality Management*, applies to every firm that performs engagements under the SASs, SSARSs, or SSAEs. Firms had to design and implement their systems by **December 15, 2025**. The system's objective is to provide the firm with **reasonable assurance** that:
 
@@ -13,7 +17,7 @@ Good audits do not happen by accident. They depend on a firm that hires and trai
 
 Reasonable assurance is high but not absolute; no system can guarantee that every engagement is flawless.
 
-### Eight Components
+### Eight Components {/* #eight-components */}
 
 The system has eight components. Two are **processes** that run through everything else: the firm's risk assessment process and its monitoring and remediation process. The other six cover the areas in which the firm sets quality objectives.
 
@@ -28,7 +32,24 @@ The system has eight components. Two are **processes** that run through everythi
 | **Information and communication** | Getting quality-related information to the people who need it, inside and outside the firm |
 | **The monitoring and remediation process** | Checking whether the system works and fixing what does not |
 
-### A Risk-Based Approach
+<MultipleChoice>
+
+Honeycomb & Hollow LLP adopts an AI tool for analyzing journal entries. Before engagement teams may use it, the firm's methodology group tests whether it flags the entries it is designed to flag, and the firm limits teams to the approved version. Under SQMS 1, these policies relate most directly to which component of the firm's system of quality management?
+
+- [o] Resources
+  > The resources component covers human, technological, and intellectual resources. Testing and approving a technology tool before teams use it addresses the firm's technological resources.
+- Engagement performance
+  > Engagement performance covers direction, supervision, and review on engagements, consultation, and differences of opinion. Deciding which tools all engagements may use is a resources matter.
+- Information and communication
+  > This component covers getting quality-related information to the people who need it. The policy is about whether the tool is fit to use.
+- Monitoring and remediation
+  > Monitoring checks whether the system as a whole works, mainly through inspections of completed engagements. Testing a tool before it is deployed is a response within the resources component.
+
+SQMS 1 has eight components. The resources component includes technological resources, such as audit software and analytics or AI tools, and the firm sets quality objectives for obtaining, developing, and using them appropriately. Testing a tool and limiting teams to approved versions are responses to the quality risk that a tool produces unreliable results.
+
+</MultipleChoice>
+
+### A Risk-Based Approach {/* #a-risk-based-approach */}
 
 The old quality control standards told firms which policies to have. SQMS 1 instead asks each firm to manage the risks it actually faces. Through its risk assessment process, the firm establishes **quality objectives** for each component, identifies and assesses **quality risks** (risks with a reasonable possibility of occurring that could, alone or together, adversely affect achieving an objective), and designs and implements **responses** to those risks. A small firm that only performs compilations will end up with a much simpler system than a large firm that audits banks.
 
@@ -40,19 +61,53 @@ Responsibility is assigned to people. The firm's managing partner (or equivalent
 
 ---
 
-## Engagement Quality Reviews
+## Engagement Quality Reviews {/* #engagement-quality-reviews */}
 
 An **engagement quality review** is an objective evaluation of the significant judgments made by the engagement team and the conclusions reached, performed by an **engagement quality reviewer** who is not part of the team and completed before the report is dated. The AICPA standard is **SQMS No. 2**; the PCAOB standard is **AS 1220**.
 
-### Which Engagements Need One
+### Which Engagements Need One {/* #which-engagements-need-one */}
 
 Under SQMS 1, a firm's policies must require an engagement quality review when law or regulation requires one, and for any other engagement for which the firm decides a review is an appropriate response to its quality risks. Common triggers include significant public interest (for example, an entity with many outside lenders or investors), unusual circumstances or new industries, significant going concern doubt, and complex estimates. Under AS 1220, every **audit of an issuer**, and every review of an issuer's interim financial information, requires an engagement quality review.
 
-### Who Can Serve
+<MultipleChoice>
+
+Which of the following engagements requires an engagement quality review even if the firm's own policies do not call for one?
+
+- An audit of a nonissuer with significant going concern doubt
+  > Going concern doubt is a common trigger in firms' policies, but for a nonissuer, SQMS 1 requires a review only when law or regulation or the firm's own policies call for one.
+- An audit of a nonissuer that has many outside lenders
+  > Significant public interest is a factor a firm may build into its policies, but no standard requires a review of a nonissuer audit because the entity has many lenders.
+- A compilation of a nonissuer's financial statements
+  > A compilation provides no assurance, and nothing requires an engagement quality review of one unless the firm's policies or a law do.
+- [o] A review of an issuer's interim financial information
+  > PCAOB AS 1220 requires an engagement quality review for every audit of an issuer and every review of an issuer's interim financial information.
+
+For nonissuer engagements, SQMS 1 leaves the choice largely to the firm: its policies must require an engagement quality review when law or regulation requires one and for any other engagement for which the firm judges a review an appropriate response to its quality risks. Going concern doubt and significant public interest are common triggers in those policies, but they are the firm's to set. For issuers, PCAOB AS 1220 requires a review of every audit and every interim review, whatever the firm's policies.
+
+</MultipleChoice>
+
+### Who Can Serve {/* #who-can-serve */}
 
 The reviewer must have the competence, capability, time, and authority to perform the review, and must comply with ethical requirements, including objectivity and independence. Because objectivity is hard to maintain when reviewing your own past decisions, both standards impose a cooling-off period: a person who served as engagement partner cannot become the engagement quality reviewer on that engagement for **two years**.
 
-### What the Reviewer Does
+<MultipleChoice>
+
+Honeycomb & Hollow LLP's policies require an engagement quality review of each annual audit of Bear Co., a nonissuer. The partner who served as engagement partner on Bear's audits of Years 1 through 3 moves to other work, and a different partner leads the audits from Year 4 on. For which year's audit, at the earliest, may the former engagement partner serve as Bear's engagement quality reviewer?
+
+- Year 4
+  > This ignores the cooling-off period. A former engagement partner cannot move straight into the reviewer's role on the same engagement.
+- Year 5
+  > This applies a one-year wait, like the SEC's employment cooling-off period for people who join an issuer client. The reviewer's cooling-off period is two years.
+- [o] Year 6
+  > SQMS 2 requires a two-year cooling-off period. The partner sits out the Year 4 and Year 5 audits and may review the Year 6 audit.
+- Year 9
+  > This applies the five-year time-out that the SEC's rotation rules impose on the lead engagement partner of an issuer. For the reviewer of a nonissuer audit, the cooling-off period is two years.
+
+An engagement quality reviewer must be objective, and objectivity is hard to keep when reviewing one's own past decisions. Both SQMS 2 and AS 1220 therefore impose a two-year cooling-off period before a former engagement partner can become the engagement quality reviewer on that engagement. A partner whose last audit as engagement partner was Year 3 is eligible from the Year 6 audit.
+
+</MultipleChoice>
+
+### What the Reviewer Does {/* #what-the-reviewer-does */}
 
 The review is an evaluation, not a second audit. The reviewer discusses significant matters and judgments with the engagement partner and team, reviews selected workpapers related to those judgments, considers whether difficult or contentious matters were properly consulted on, evaluates the basis for the team's conclusions on independence, and reads the financial statements and the proposed report. The reviewer is not expected to reperform audit procedures.
 
@@ -71,7 +126,7 @@ The SEC's partner rotation rules use the older name **concurring partner** for t
 
 ---
 
-## Quality Management on the Engagement
+## Quality Management on the Engagement {/* #quality-management-on-the-engagement */}
 
 The firm's system creates the environment; the engagement partner applies it to a specific engagement. **SAS 146** rewrote AU-C 220, *Quality Management for an Engagement Conducted in Accordance With GAAS*, for engagements for periods beginning on or after December 15, 2025.
 
@@ -90,9 +145,26 @@ SAS 146 also redefined the **engagement team**: all partners and staff performin
 
 For issuer audits, the PCAOB's **AS 1000** describes the engagement partner's responsibilities, and AS 1201 covers supervision of the engagement team.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is the group auditor of Grizzly Inc., a nonissuer, and performs the audit under AU-C 220 as revised by SAS 146 and the group audit standard, SAS 149. Which of the following individuals is a member of the engagement team?
+
+- An external valuation specialist the firm engages to help evaluate goodwill
+  > SAS 146 excludes the auditor's external specialists from the engagement team, even though the auditor uses their work.
+- [o] A component auditor from another firm who audits a subsidiary for the group
+  > The engagement team includes anyone who performs audit procedures on the engagement, wherever they work. Under SAS 149, component auditors are members of the engagement team.
+- A Grizzly internal auditor who provides direct assistance under supervision
+  > Internal auditors providing direct assistance perform procedures under the auditor's direction, but SAS 146 expressly excludes them from the engagement team.
+- The partner who performs the engagement quality review of the audit
+  > The engagement quality reviewer evaluates the team's significant judgments and is, by design, not a member of the engagement team.
+
+SAS 146 defines the engagement team as all partners and staff performing the engagement and any other individuals who perform audit procedures on it, wherever they are located, excluding the auditor's external specialists and internal auditors who provide direct assistance. Under SAS 149, component auditors are therefore part of the group engagement team, and the group engagement partner directs, supervises, and reviews their work. The engagement quality reviewer is outside the team.
+
+</MultipleChoice>
+
 ---
 
-## The PCAOB's QC 1000
+## The PCAOB's QC 1000 {/* #the-pcaobs-qc-1000 */}
 
 For firms registered with the PCAOB, **QC 1000**, *A Firm's System of Quality Control*, replaces the PCAOB's interim quality control standards. The PCAOB adopted it in May 2024 and the SEC approved it in September 2024. Its effective date was postponed from December 15, 2025 to **December 15, 2026**.
 
@@ -108,7 +180,7 @@ The AICPA Board of Examiners has announced that the provisions of QC 1000 not af
 
 ---
 
-## Monitoring and Remediation
+## Monitoring and Remediation {/* #monitoring-and-remediation */}
 
 A system of quality management is only as good as the firm's ability to tell whether it works. Under SQMS 1, the firm designs **monitoring activities**, which combine ongoing monitoring built into the firm's work (such as reviewing how policies are applied) with periodic activities, most importantly **inspections of completed engagements**, selected so that each engagement partner is inspected on a cycle.
 
@@ -123,9 +195,26 @@ Information from outside the firm feeds the same process. AICPA members' firms t
 
 **Example:** During its annual internal inspection, the firm that audits Ursa Security finds that three engagement files, including Ursa Security's, did not document the assessed risks of material misstatement at the assertion level. The firm evaluates the finding as a deficiency, because the same gap appeared on several engagements. The root-cause analysis shows that staff were not trained on the new risk assessment templates. The firm requires training, updates its templates, and checks the next round of inspected files to confirm the fix worked.
 
+<MultipleChoice>
+
+A CPA firm that is not registered with the PCAOB performs audits of nonissuers under the SASs. Its annual inspection of completed engagements finds that several audit files did not document the auditor's evaluation of management's going concern assessment. The firm concludes that the findings indicate a deficiency in its system of quality management. Under SQMS 1, which of the following must the firm do?
+
+- [o] Investigate the root cause of the deficiency
+  > SQMS 1 requires the firm to investigate the root cause of each identified deficiency and to design and implement remedial actions that address it.
+- Conclude that its system does not provide reasonable assurance
+  > A deficiency does not by itself mean the system has failed. The firm assesses the deficiency's severity and pervasiveness, and the annual evaluation of the system weighs them.
+- Report the deficiency to the PCAOB on Form QC
+  > Form QC is the annual report that the PCAOB's QC 1000 requires of registered firms. A firm that is not registered with the PCAOB follows SQMS 1, which has no such filing.
+- Reissue its audit reports on the engagements with the deficient files
+  > SQMS 1 does not call for reissuing reports. If a firm finds that a necessary procedure was omitted, it assesses whether the omission affects its ability to support the opinion that was issued.
+
+When monitoring identifies findings, SQMS 1 has the firm evaluate whether they indicate a deficiency, assess the deficiency's severity and pervasiveness, investigate its root cause, and design and implement remedial actions, then check that the actions worked. Root-cause analysis matters because the right fix depends on why the problem arose: a lack of training, a poor template, and time pressure each call for a different response.
+
+</MultipleChoice>
+
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key takeaway |
 |---|---|

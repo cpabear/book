@@ -1,10 +1,14 @@
+---
+uid: aud-materiality
+---
+
 # Materiality
 
 Materiality is the auditor's measure of what matters. An audit is designed to find misstatements that could change a user's decisions, not every error in the books, so the auditor needs a way to say how large a misstatement must be before it counts. That judgment shapes nearly everything else: which accounts get attention, how many items are tested, and whether the opinion must be modified. This chapter defines materiality, shows how the auditor sets it for the financial statements as a whole and for particular items, explains performance materiality and tolerable misstatement, and covers revising materiality as the audit proceeds. The AICPA standard is AU-C 320; the PCAOB standard is AS 2105.
 
 ---
 
-## What Materiality Means
+## What Materiality Means {/* #what-materiality-means */}
 
 Misstatements, including omissions, are **material** if there is a **substantial likelihood** that, individually or in the aggregate, they would **influence the judgment** made by a reasonable user based on the financial statements. PCAOB standards express the same idea in the language of the U.S. securities laws: a fact is material if there is a substantial likelihood that a reasonable investor would view it as significantly altering the total mix of information available.
 
@@ -15,7 +19,7 @@ A few features of the concept matter for the exam:
 - Materiality is set in the context of the **financial statements as a whole**.
 - Setting materiality is a matter of **professional judgment**, not a formula.
 
-### Qualitative Materiality
+### Qualitative Materiality {/* #qualitative-materiality */}
 
 A small misstatement can be material because of what it does. Examples include a misstatement that:
 
@@ -27,9 +31,26 @@ A small misstatement can be material because of what it does. Examples include a
 
 **Example:** Bear Co. reports income before taxes of \$30,000 on revenue of \$50 million, and the auditor's overall materiality is \$250,000. An uncorrected \$50,000 overstatement of revenue is far below that amount. But correcting it would turn the reported profit into a \$20,000 pretax loss, so the misstatement is **qualitatively material**.
 
+<MultipleChoice>
+
+Cub Entertainment's loan agreement requires it to maintain a current ratio of at least 1.50. Its draft balance sheet reports current assets of \$3,000,000 and current liabilities of \$2,000,000. The auditor set overall materiality at \$120,000 and has found four uncorrected misstatements, which it evaluates one at a time. Which misstatement is most likely material?
+
+- A \$12,000 overstatement of equipment
+  > Equipment is a noncurrent asset, so correcting this leaves the current ratio at 1.50, and \$12,000 is far below materiality.
+- [o] A \$20,000 overstatement of inventory
+  > Correcting it reduces current assets to \$2,980,000 and the current ratio to 1.49, below the covenant's 1.50. A misstatement that makes the entity appear to comply with a covenant is qualitatively material.
+- A \$100,000 misclassification of selling expense as administrative expense
+  > This moves an amount between two operating expense lines. It does not change total expenses, net income, or the current ratio, and it is below materiality.
+- A \$110,000 overstatement of depreciation expense
+  > This is the largest misstatement, but it is below materiality, it understates income rather than overstating it, and it does not touch current assets or current liabilities.
+
+A misstatement well below overall materiality can still be material because of what it does. Cub's reported current ratio is \$3,000,000 ÷ \$2,000,000 = 1.50, exactly the covenant minimum. Only the inventory overstatement affects current assets; once it is corrected, the ratio is \$2,980,000 ÷ \$2,000,000 = 1.49, a covenant violation. Because the misstatement hides a violation, it is material even though it is only one-sixth of overall materiality.
+
+</MultipleChoice>
+
 ---
 
-## Materiality for the Financial Statements as a Whole
+## Materiality for the Financial Statements as a Whole {/* #materiality-for-the-financial-statements-as-a-whole */}
 
 The auditor sets overall materiality during **planning**, usually by applying a percentage to a **benchmark** that reflects what users care about most. Audit firms publish guidelines such as these, but the standards do not prescribe any percentages:
 
@@ -45,7 +66,33 @@ The auditor chooses the benchmark and percentage with the **primary users** in m
 
 **Example:** Polar Foundation, a not-for-profit with total expenses of \$10 million, uses total expenses as its benchmark. Applying 1% gives overall materiality of \$100,000.
 
-### Materiality for Particular Items
+<MultipleChoice>
+
+Bruin Community Foundation is a nongovernmental, not-for-profit entity. Its donors and grantors focus mainly on how much it spends on its programs, and its change in net assets swings widely from year to year with investment returns. For the current year it reports the following:
+
+| Item | Amount |
+|---|---:|
+| Total revenue, gains, and other support | \$9,500,000 |
+| Total expenses | 8,000,000 |
+| Change in net assets | 1,500,000 |
+| Total assets | 20,000,000 |
+
+The auditor applies 1% to the benchmark that best reflects what the primary users focus on. What amount should the auditor use as overall materiality?
+
+- \$15,000
+  > This applies 1% to the change in net assets, the not-for-profit counterpart of income. It is volatile here and is not what Bruin's donors and grantors focus on.
+- [o] \$80,000
+  > Total expenses reflect what users of a not-for-profit's statements care about most, how much it spends on its programs, so 1% × \$8,000,000 = \$80,000.
+- \$95,000
+  > This applies 1% to total revenue, gains, and other support, a benchmark more suited to a business with volatile or near-zero earnings than to a foundation whose users focus on spending.
+- \$200,000
+  > This applies 1% to total assets, a benchmark for asset-based entities such as banks and investment funds, where users focus on the assets held.
+
+The auditor chooses the benchmark and percentage with the primary users in mind. For a not-for-profit whose donors and grantors focus on program spending, total expenses is the usual benchmark, and a volatile change in net assets is a poor one. Overall materiality is 1% × \$8,000,000 = \$80,000. The standards prescribe no benchmark or percentage; firm guidelines and professional judgment do.
+
+</MultipleChoice>
+
+### Materiality for Particular Items {/* #materiality-for-particular-items */}
 
 Sometimes users care about certain amounts or disclosures at a level **below** overall materiality, such as related party transactions, executive compensation, or a key disclosure in a regulated industry. The auditor then sets a lower **materiality level for those particular classes of transactions, account balances, or disclosures**, and a performance materiality for each that is lower still. PCAOB AS 2105 has the same requirement for issuers: the auditor sets a separate, lower materiality level for any account or disclosure where smaller misstatements would influence a reasonable investor.
 
@@ -53,7 +100,7 @@ Sometimes users care about certain amounts or disclosures at a level **below** o
 
 ---
 
-## Performance Materiality
+## Performance Materiality {/* #performance-materiality */}
 
 If every procedure were designed only to catch misstatements as large as overall materiality, several smaller misstatements, each just under that amount, could slip through and add up to a material total. **Performance materiality** prevents this. It is the amount (or amounts) set **below** overall materiality to reduce to an appropriately low level the probability that **uncorrected and undetected misstatements, in total,** exceed materiality.
 
@@ -67,9 +114,26 @@ Performance materiality is a matter of judgment, often set at roughly 50% to 75%
 
 Performance materiality is used to **plan and perform** procedures. Overall materiality is used at the end to **evaluate** whether the uncorrected misstatements, taken together, are material.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP sets overall materiality for each of four nonissuer clients and then sets performance materiality somewhere between 50% and 75% of that amount. For which client would Honeycomb most likely set performance materiality at the low end of that range?
+
+- Bear Co., whose prior audits found few misstatements and whose controls are effective
+  > Few misstatements in the past and effective controls mean little undetected misstatement is expected, which supports performance materiality at the high end of the range.
+- Polar Inc., whose overall materiality is based on revenue rather than pretax income
+  > The benchmark sets overall materiality. It does not tell the auditor how much undetected misstatement to expect, which is what the gap between the two amounts is for.
+- Grizzly Inc., for which Honeycomb plans to use statistical rather than nonstatistical sampling
+  > Statistical sampling measures sampling risk in a particular test. It does not change how much room the auditor needs for undetected misstatements across the whole audit.
+- [o] Panda Industries, a new client whose prior audits found many misstatements
+  > A first-year audit, with a limited understanding of the entity, and a history of many misstatements both raise the chance of undetected misstatements, so the auditor leaves a larger cushion.
+
+Performance materiality is set below overall materiality to reduce to an appropriately low level the probability that uncorrected and undetected misstatements, in total, exceed materiality. The more misstatement the auditor expects, the lower it sets performance materiality. It is set lower when prior audits found many misstatements, when more misstatements are expected, and when the auditor's understanding of the entity is limited, as in a first-year audit.
+
+</MultipleChoice>
+
 ---
 
-## Tolerable Misstatement
+## Tolerable Misstatement {/* #tolerable-misstatement */}
 
 **Tolerable misstatement** is the application of performance materiality to a particular **sampling procedure**: the amount of misstatement in a population that the auditor can accept and still conclude that the population is fairly stated. It may equal performance materiality or be set lower.
 
@@ -88,7 +152,7 @@ At the other end of the scale, the auditor also sets an amount below which misst
 
 ---
 
-## Revising Materiality During the Audit
+## Revising Materiality During the Audit {/* #revising-materiality-during-the-audit */}
 
 Materiality is set early, often from estimated or interim figures, so it may need to change. The auditor revises materiality whenever information comes to light that would have led to a **different amount** had it been known at the start. Common reasons are:
 
@@ -106,9 +170,26 @@ If a question asks when the auditor should revise materiality, the answer is whe
 
 :::
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP planned its audit of Grizzly Inc. using overall materiality of 5% of estimated pretax income of \$6,000,000 and performance materiality of 60% of overall materiality. Grizzly's revenue is \$75,000,000. Near the end of fieldwork, a large inventory write-down reduces actual pretax income to \$4,000,000. The auditor concludes that materiality should be based on actual pretax income, using the same percentages. What amount should the auditor now use as performance materiality?
+
+- [o] \$120,000
+  > Revised overall materiality is 5% × \$4,000,000 = \$200,000, and performance materiality is 60% of that.
+- \$180,000
+  > This is the original performance materiality (60% of \$300,000). When overall materiality is lowered, performance materiality is lowered with it.
+- \$200,000
+  > This is the revised overall materiality. Performance materiality is set below it, at 60%.
+- \$300,000
+  > This is the original overall materiality (5% of \$6,000,000), neither revised for actual results nor reduced to performance materiality.
+
+The auditor revises materiality when information comes to light that would have led to a different amount at the start, such as actual results well below the planning estimate. Revised overall materiality is 5% × \$4,000,000 = \$200,000, and performance materiality is 60% × \$200,000 = \$120,000. The lower amounts call for more extensive procedures. Revenue is not the benchmark the auditor chose, so it is not used.
+
+</MultipleChoice>
+
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Concept | Key Point |
 |---|---|

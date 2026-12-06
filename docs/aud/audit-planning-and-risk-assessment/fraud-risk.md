@@ -1,10 +1,14 @@
+---
+uid: aud-fraud-risk
+---
+
 # Fraud Risk
 
 Fraud is what separates a misstatement that someone intended from one that happened by mistake, and that difference changes how the auditor must work. Management and those charged with governance are primarily responsible for preventing and detecting fraud. The auditor's responsibility is to plan and perform the audit to obtain **reasonable assurance** that the financial statements are free of material misstatement, **whether caused by fraud or error**. This chapter defines the two kinds of fraud that matter to an audit, explains the fraud triangle, walks through the auditor's required steps, lists common fraud risk factors, and covers the two fraud risks presumed in every audit: revenue recognition and management override of controls. The AICPA standard is AU-C 240; the PCAOB standard is AS 2401.
 
 ---
 
-## What Fraud Is
+## What Fraud Is {/* #what-fraud-is */}
 
 **Fraud** is an intentional act by one or more individuals among management, those charged with governance, employees, or third parties, involving the use of deception that results in a misstatement in the financial statements being audited. **Intent** is what distinguishes fraud from **error**. The auditor does not make legal determinations of whether fraud occurred; the auditor's concern is fraud that causes a material misstatement.
 
@@ -12,9 +16,9 @@ Fraud is harder to detect than error because it is concealed, sometimes through 
 
 ---
 
-## Two Types of Fraud
+## Two Types of Fraud {/* #two-types-of-fraud */}
 
-### Fraudulent Financial Reporting
+### Fraudulent Financial Reporting {/* #fraudulent-financial-reporting */}
 
 **Fraudulent financial reporting** is an intentional misstatement or omission designed to deceive users of the financial statements. It is usually committed by **management** and may involve:
 
@@ -24,7 +28,7 @@ Fraud is harder to detect than error because it is concealed, sometimes through 
 
 **Example:** Polar Inc.'s CFO tells the accounting staff to record fictitious sales in the last week of the year so that earnings meet analysts' expectations.
 
-### Misappropriation of Assets
+### Misappropriation of Assets {/* #misappropriation-of-assets */}
 
 **Misappropriation of assets** is theft or misuse of the entity's assets. It can be committed by **employees at any level** and is often accompanied by false records to hide the loss. Examples include embezzling cash receipts, stealing inventory, paying fictitious vendors, and using company assets for personal purposes.
 
@@ -34,7 +38,7 @@ Fraudulent financial reporting usually involves management and misstates the sta
 
 ---
 
-## The Fraud Triangle
+## The Fraud Triangle {/* #the-fraud-triangle */}
 
 The **fraud triangle** describes three conditions that are generally present when fraud occurs. AU-C 240 organizes fraud risk factors around them.
 
@@ -48,19 +52,36 @@ The **fraud triangle** describes three conditions that are generally present whe
 
 Internal controls act mainly on **opportunity**. Strong controls reduce it, but they cannot remove pressure or rationalization, and management can override controls. That is why management override is treated as a fraud risk in every audit.
 
+<MultipleChoice>
+
+In planning the audit of Grizzly Inc., the auditor considers four fraud risk factors. Which of them indicates an opportunity to commit fraudulent financial reporting?
+
+- Senior management's bonuses depend on meeting an aggressive earnings target
+  > A bonus tied to earnings gives management a reason to misstate results. It is an incentive or pressure, not an opportunity.
+- [o] One executive dominates management without effective board oversight
+  > Domination of management by one person without effective oversight lets that person override controls and direct others, which is an opportunity to commit fraud.
+- Management frequently disputes the auditor's accounting positions
+  > Frequent disputes with the auditor reveal management's attitude toward financial reporting. It is an attitude or rationalization factor.
+- Many companies in Grizzly's industry are failing as demand declines
+  > A declining industry threatens the entity's financial stability and creates pressure to misstate results. It does not make a fraud easier to commit or conceal.
+
+The fraud triangle has three conditions. Incentives and pressures give a reason to commit fraud (bonus targets, a declining industry). Opportunities are circumstances that allow it (weak controls, ineffective oversight, management dominated by one person). Attitudes and rationalizations let people justify it (disregard for controls, frequent disputes with the auditor). Internal control acts mainly on opportunity, and ineffective oversight of a dominant executive removes one of its most important checks.
+
+</MultipleChoice>
+
 ---
 
-## The Auditor's Required Steps
+## The Auditor's Required Steps {/* #the-auditors-required-steps */}
 
-### 1. Maintain Professional Skepticism
+### 1. Maintain Professional Skepticism {/* #1-maintain-professional-skepticism */}
 
 The auditor approaches the audit with a questioning mind, recognizing that a material misstatement due to fraud could exist **regardless of past experience** with the honesty and integrity of management. Records and documents are generally accepted as genuine, but if conditions suggest a document is not authentic or has been altered, the auditor investigates further.
 
-### 2. Discuss Fraud Risks as a Team
+### 2. Discuss Fraud Risks as a Team {/* #2-discuss-fraud-risks-as-a-team */}
 
 The engagement partner and key members of the engagement team hold a **discussion** (often called brainstorming) about how and where the entity's financial statements could be materially misstated due to fraud, including how management could commit and conceal fraudulent financial reporting and how assets could be misappropriated. The discussion sets aside any belief that management is honest.
 
-### 3. Gather Information to Identify Fraud Risks
+### 3. Gather Information to Identify Fraud Risks {/* #3-gather-information-to-identify-fraud-risks */}
 
 As part of risk assessment, the auditor:
 
@@ -69,28 +90,62 @@ As part of risk assessment, the auditor:
 - Evaluates **unusual or unexpected relationships** found in analytical procedures, especially those involving revenue
 - Considers **fraud risk factors** and other information obtained during the audit
 
-### 4. Identify and Assess Fraud Risks
+### 4. Identify and Assess Fraud Risks {/* #4-identify-and-assess-fraud-risks */}
 
 The auditor identifies the risks of material misstatement due to fraud at the financial statement level and the assertion level. Assessed fraud risks are treated as **significant risks**, so the auditor must evaluate the design and implementation of the entity's related controls.
 
-### 5. Respond to the Assessed Risks
+### 5. Respond to the Assessed Risks {/* #5-respond-to-the-assessed-risks */}
 
 Responses work at two levels:
 
 - **Overall responses**: assigning more experienced staff and closer supervision, evaluating whether management's choice of accounting policies (especially for subjective measurements and complex transactions) suggests fraudulent reporting, and building **unpredictability** into the audit (testing accounts or locations not normally tested, changing the timing, using different sampling methods)
 - **Assertion-level responses**: changing the nature, timing, and extent of procedures, for example confirming contract terms with customers in addition to balances, or counting inventory at year-end at locations chosen without notice
 
-### 6. Evaluate the Evidence
+<MultipleChoice>
+
+Panda Industries has twelve warehouses. In prior audits, the auditor observed inventory counts at the same four largest warehouses each year, always with several weeks' notice. In response to an assessed risk of fraud, the auditor wants to build an element of unpredictability into this year's audit. Which of the following responses would best achieve that?
+
+- Assigning staff with more inventory experience to the four large warehouses
+  > More experienced staff is an appropriate overall response to fraud risk, but sending them to the same sites with the same notice changes nothing that management could anticipate.
+- Doubling the number of test counts made at each of the four large warehouses
+  > More test counts increase the extent of a familiar procedure at familiar locations. Management would still know exactly where the auditor will be and when.
+- Scheduling the observations at the four large warehouses on the usual dates
+  > Repeating last year's locations and timing is the opposite of unpredictability. Anyone planning to conceal a shortage would know where to move inventory.
+- [o] Observing counts, without advance notice, at warehouses not visited before
+  > Testing locations not normally tested, without telling management in advance, is a textbook way to make the audit harder to anticipate and to defeat concealment.
+
+AU-C 240 requires the auditor to incorporate an element of unpredictability in selecting the nature, timing, and extent of procedures, because people who commit fraud often know what auditors usually do. Examples include testing accounts or locations not normally tested, changing the timing of procedures, using different sampling methods, and performing procedures without advance notice. Assigning more experienced staff and increasing test counts are useful responses, but neither makes the audit less predictable.
+
+</MultipleChoice>
+
+### 6. Evaluate the Evidence {/* #6-evaluate-the-evidence */}
 
 The auditor considers whether analytical procedures performed near the end of the audit indicate a previously unrecognized fraud risk. When a misstatement is found, the auditor considers whether it may be **intentional**. If it may be, the auditor evaluates the implications, especially for management's integrity and the reliability of its representations, because a fraud is unlikely to be an isolated event. If a fraud or suspected fraud raises doubts about whether the auditor can continue the audit (for example, because management will not take appropriate action), the auditor considers its legal and professional responsibilities, including whether to withdraw from the engagement.
 
-### 7. Communicate
+### 7. Communicate {/* #7-communicate */}
 
 If the auditor has identified fraud, or has information indicating that fraud may exist, the auditor brings it to the attention of the **appropriate level of management** on a timely basis. Fraud involving management, employees with significant roles in internal control, or anyone else when the fraud causes a material misstatement is communicated to **those charged with governance**. Reporting outside the entity is ordinarily prevented by confidentiality, unless a legal or regulatory requirement, a subpoena, a successor auditor's inquiries, or government audit requirements call for it.
 
+<MultipleChoice>
+
+During the audit of Polar Inc., a nonissuer, the auditor discovers that a warehouse clerk stole inventory costing \$3,000 and altered the perpetual records to hide it. The clerk has no significant role in Polar's internal control, and overall materiality is \$400,000. Which of the following is the auditor required to do?
+
+- [o] Communicate the theft on a timely basis to an appropriate level of management
+  > Any identified fraud, whatever its size, is brought to the attention of an appropriate level of management on a timely basis, so that those primarily responsible for preventing and detecting fraud can act.
+- Communicate the theft to those charged with governance, as for every fraud found
+  > Communication to those charged with governance is required for fraud involving management, employees with significant roles in internal control, or anyone else when the fraud causes a material misstatement. A clerk's immaterial theft meets none of these.
+- Report the theft to law enforcement, because the clerk committed a crime
+  > The auditor's duty of confidentiality ordinarily prevents reporting to outside parties, and deciding whether a crime occurred is a legal determination, not the auditor's.
+- Take no further action, because the theft is clearly immaterial to the statements
+  > Immaterial fraud still has to be communicated to management. It also says something about the controls over inventory, which the auditor considers in its evaluation.
+
+Under AU-C 240, when the auditor identifies fraud or has information indicating that fraud may exist, it communicates the matter on a timely basis to an appropriate level of management, usually at least one level above the people involved. Fraud involving management, employees with significant roles in internal control, or others when the fraud causes a material misstatement must also go to those charged with governance. The auditor may agree with those charged with governance to report smaller matters as well, but the standard does not require it here.
+
+</MultipleChoice>
+
 ---
 
-## Fraud Risk Factors
+## Fraud Risk Factors {/* #fraud-risk-factors */}
 
 **Fraud risk factors** are events or conditions that indicate an incentive or pressure to commit fraud, provide an opportunity to commit it, or suggest an attitude or rationalization that justifies it. A risk factor does not mean fraud has occurred, but the auditor must consider each one.
 
@@ -108,7 +163,7 @@ If the auditor has identified fraud, or has information indicating that fraud ma
 
 ---
 
-## Revenue Recognition: A Presumed Fraud Risk
+## Revenue Recognition: A Presumed Fraud Risk {/* #revenue-recognition-a-presumed-fraud-risk */}
 
 The auditor must **presume** that there are risks of fraud in revenue recognition and evaluate which types of revenue, revenue transactions, or assertions give rise to them. Revenue earns this presumption because it is usually the largest line item, it often involves judgments about timing and measurement, management is under pressure to meet revenue targets, and it is easy to manipulate through:
 
@@ -123,9 +178,26 @@ The presumption is **rebuttable**, but only when the auditor concludes it does n
 
 **Example:** Cub Entertainment earns revenue from film licensing, theatrical distribution, and merchandise, each with different recognition patterns. The auditor identifies fraud risks in the timing of licensing revenue and in year-end merchandise cutoff. The responses include reading license agreements to check when control passes, testing merchandise sales on either side of year-end, and comparing revenue by stream with industry trends.
 
+<MultipleChoice>
+
+Bear Co. earns all of its revenue from one type of transaction: monthly rent under simple, fixed-price leases of storage units, with no variable payments. After considering the facts, the auditor concludes that the presumed risk of fraud in revenue recognition does not apply to Bear. What must the auditor do?
+
+- Treat revenue as a significant risk anyway, because the presumption cannot be rebutted
+  > The revenue recognition presumption is rebuttable. It is the risk of management override that can never be set aside.
+- Also conclude that management override is not a fraud risk for the engagement
+  > Management override is a fraud risk in every audit and cannot be rebutted, whatever the auditor concludes about revenue.
+- [o] Document the reasons for concluding that the presumption does not apply
+  > When the auditor concludes that the presumed fraud risk in revenue recognition does not apply, the audit documentation must include the reasons for that conclusion.
+- Obtain the approval of those charged with governance for the conclusion
+  > The conclusion is the auditor's professional judgment. No approval from those charged with governance is required.
+
+AU-C 240 requires the auditor to presume a risk of fraud in revenue recognition and to evaluate which types of revenue, revenue transactions, or assertions give rise to it. The presumption can be overcome, as it may be for a single stream of simple rental revenue, but the auditor must document the reasons. The risk of management override is different: it is present in every audit, and the procedures that respond to it are always required.
+
+</MultipleChoice>
+
 ---
 
-## Management Override: A Fraud Risk in Every Audit
+## Management Override: A Fraud Risk in Every Audit {/* #management-override-a-fraud-risk-in-every-audit */}
 
 Management can override controls that otherwise appear effective. Because that risk exists in **every** entity, it is a significant risk that **cannot be rebutted**. Whatever the auditor's assessment of other risks, the auditor must:
 
@@ -141,15 +213,32 @@ Revenue recognition is a **rebuttable** presumption; management override is **no
 
 :::
 
+<MultipleChoice>
+
+In responding to the risk of management override at Grizzly Inc., the auditor reviews the journal entries recorded during the year to select entries for testing. Which of the following entries would the auditor most likely select?
+
+- The monthly depreciation entries generated automatically by the fixed asset system
+  > Automated, recurring entries produced by a system follow a set routine. They lack the characteristics of entries used to override controls, such as manual timing, unusual accounts, and missing support.
+- The biweekly payroll entries interfaced from the payroll system, net of withholdings
+  > Interfaced routine entries are processed by the system in the normal course of business. Payroll fraud is a misappropriation risk addressed elsewhere, not a sign of an override entry.
+- [o] A \$750,000 post-closing entry by the CFO to a seldom-used account, unexplained
+  > The entry has several fraud characteristics: it was made after closing, it is in round numbers, it uses a seldom-used account, it was made by someone who does not normally make entries, and it has no explanation.
+- The monthly utility accrual prepared by a staff accountant and reversed the next month
+  > A recurring accrual prepared by the person who normally makes it, and reversed on schedule, is a routine entry with little sign of manipulation.
+
+AU-C 240 requires the auditor to test the appropriateness of journal entries and other adjustments in every audit, focusing on the end of the period. Entries with fraud characteristics include entries to unrelated, unusual, or seldom-used accounts; entries made by people who do not normally make entries; entries recorded at the end of the period or after closing with little or no explanation; and entries in round numbers. Routine, system-generated entries carry the lowest risk of being used to override controls.
+
+</MultipleChoice>
+
 ---
 
-## Looking Ahead: SAS 151
+## Looking Ahead: SAS 151 {/* #looking-ahead-sas-151 */}
 
 The AICPA's Auditing Standards Board has approved **SAS 151**, *The Auditor's Responsibilities Relating to Fraud in an Audit of Financial Statements*, which will supersede AU-C 240. It adds a stronger fraud focus to risk assessment, requires the auditor to understand the entity's whistleblower or fraud-reporting program, and expands the responses and communications required when fraud is identified or suspected, while keeping the revenue recognition presumption. It is effective for periods ending on or after December 15, 2028, so it is not expected to be tested before 2029; the exam continues to test AU-C 240 as described in this chapter.
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Takeaway |
 |---|---|

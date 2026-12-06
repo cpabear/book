@@ -1,3 +1,7 @@
+---
+uid: bar-economic-and-market-influences
+---
+
 # Economic and Market Influences on Business
 
 No business operates in isolation. Demand for its products rises and falls, inflation changes what its inputs cost and what its debts are worth, and interest rates and exchange rates move the value of its investments and foreign sales. The BAR section expects you to **quantify** these effects (elasticity, real prices, rate and currency sensitivity, opportunity cost) and to **interpret** how market forces shape strategy, up to decisions to acquire or sell a business.
@@ -6,7 +10,7 @@ This chapter starts with supply, demand, and elasticity, then covers inflation, 
 
 ---
 
-## Supply and Demand
+## Supply and Demand {/* #supply-and-demand */}
 
 The **law of demand** says that, all else equal, buyers want less of a product as its price rises. The **law of supply** says that, all else equal, producers offer more as the price rises. The **equilibrium price** is where the two meet: the quantity supplied equals the quantity demanded.
 
@@ -18,7 +22,7 @@ The **law of demand** says that, all else equal, buyers want less of a product a
 | **Surplus** | Quantity supplied exceeds quantity demanded (price is above equilibrium) |
 | **Shortage** | Quantity demanded exceeds quantity supplied (price is below equilibrium) |
 
-### Shifts in Supply and Demand
+### Shifts in Supply and Demand {/* #shifts-in-supply-and-demand */}
 
 A change in a product's own price moves buyers along the demand curve: it changes the **quantity demanded**. A change in anything else shifts the whole curve: it changes **demand**. Demand shifts with buyers' incomes, the prices of substitutes and complements, tastes, expectations, and the number of buyers. Supply shifts with input costs, technology, the number of sellers, and taxes or subsidies.
 
@@ -31,7 +35,7 @@ A change in a product's own price moves buyers along the demand curve: it change
 
 **Example (Bear Co.):** If the cost of paper rises, Bear Co. and its competitors are willing to supply fewer notebooks at every price. Supply decreases, so the market price of notebooks rises and the quantity sold falls. How much of the cost increase Bear Co. can pass on to customers depends on how sensitive they are to price, which is the subject of elasticity.
 
-### Price Elasticity of Demand
+### Price Elasticity of Demand {/* #price-elasticity-of-demand */}
 
 Knowing that demand falls when price rises is not enough to set a price. A company needs to know **how much** it falls. Price elasticity of demand (PED) measures that sensitivity:
 
@@ -57,7 +61,24 @@ The absolute value, 1.5, is greater than 1, so demand is **elastic**. Total reve
 
 Some questions use the **midpoint (arc) method**, which divides each change by the average of the starting and ending values, so the answer is the same whether the price rises or falls. For Bear Co., the quantity change is -3,000 ÷ 8,500 = -35.3% and the price change is \$4 ÷ \$22 = 18.2%, so PED is about -1.94. Demand is still elastic. Use whichever method the question specifies.
 
-### Cross-Price and Income Elasticity
+<MultipleChoice>
+
+Polar Inc. raises the price of its insulated jackets from \$45 to \$55. Monthly unit sales fall from 11,250 to 8,750 jackets, and nothing else that affects demand changes. Polar's variable cost is \$20 a jacket. Using the midpoint (arc) method, what is the absolute value of the price elasticity of demand for the jackets?
+
+- 0.80
+  > This divides the percentage change in price by the percentage change in quantity (20% ÷ 25%). Elasticity puts the change in quantity on top.
+- 1.00
+  > This measures each change from the starting values: -2,500 ÷ 11,250 = -22.2% and \$10 ÷ \$45 = 22.2%. The midpoint method divides each change by the average of the two values.
+- [o] 1.25
+  > The quantity change is -2,500 ÷ 10,000 = -25%, and the price change is \$10 ÷ \$50 = 20%, so elasticity is -25% ÷ 20% = -1.25, or 1.25 in absolute value.
+- 1.57
+  > This measures each change from the ending values: -2,500 ÷ 8,750 = -28.6% and \$10 ÷ \$55 = 18.2%. The midpoint method uses the averages of the starting and ending values.
+
+The average quantity is (11,250 + 8,750) ÷ 2 = 10,000 jackets, and the average price is (\$45 + \$55) ÷ 2 = \$50. Quantity falls 25% while price rises 20%, so PED is -1.25. Because its absolute value exceeds 1, demand is elastic, and the price increase lowers total revenue from \$506,250 (11,250 × \$45) to \$481,250 (8,750 × \$55). Revenue is not profit, though. The \$20 variable cost does not affect elasticity, but it shows that contribution margin rises, from \$281,250 (11,250 × \$25) to \$306,250 (8,750 × \$35), so the price increase may still be worth making.
+
+</MultipleChoice>
+
+### Cross-Price and Income Elasticity {/* #cross-price-and-income-elasticity */}
 
 Two related measures look at other influences on demand. **Cross-price elasticity** measures how demand for one good responds to a change in the price of another:
 
@@ -69,9 +90,26 @@ A **positive** value means the goods are **substitutes** (for example, competing
 
 **Income elasticity** measures how demand responds to changes in buyers' income. A positive value marks a **normal good**, which people buy more of as they earn more. A negative value marks an **inferior good**, which people buy less of as their income rises.
 
+<MultipleChoice>
+
+Bear Co. sells camping stoves for \$60 each. Another company makes the fuel canisters the stoves burn. When the canister maker raised its price from \$8 to \$10, Bear's monthly stove sales fell from 5,000 to 4,500 units. Bear's own price and its customers' incomes did not change. Measuring each percentage change from the starting values, what is the cross-price elasticity of demand for Bear's stoves with respect to the price of canisters, and what does it show about the two products, respectively?
+
+- -2.50; complements
+  > This divides the 25% change in the canister price by the 10% change in stove sales. Cross-price elasticity puts the change in quantity of the good being studied, the stoves, on top.
+- -0.40; substitutes
+  > The value is right, but a negative cross-price elasticity marks complements. Substitutes have a positive value, because a higher price for one sends buyers to the other.
+- [o] -0.40; complements
+  > Stove sales fell 10% (-500 ÷ 5,000) when the canister price rose 25% (\$2 ÷ \$8), so the elasticity is -10% ÷ 25% = -0.40. A negative value marks goods that are used together.
+- 0.40; substitutes
+  > This drops the sign. Stove sales fell when the canister price rose, so the elasticity is negative, which marks complements, not substitutes.
+
+Cross-price elasticity is the percentage change in the quantity demanded of one good divided by the percentage change in the price of another: -10% ÷ 25% = -0.40. The negative sign means the goods are complements. Buyers use the canisters with the stoves, so a higher canister price makes a stove more expensive to own and lowers demand for it. The \$60 stove price does not enter the calculation; it would matter for the stoves' own price elasticity, which measures the response to a change in the stove's own price.
+
+</MultipleChoice>
+
 ---
 
-## Inflation
+## Inflation {/* #inflation */}
 
 **Inflation** is a sustained rise in the general price level. It is usually measured with one of three indices:
 
@@ -81,7 +119,7 @@ A **positive** value means the goods are **substitutes** (for example, competing
 | **Producer Price Index (PPI)** | Price changes at the producer (wholesale) level |
 | **GDP Deflator** | The broadest measure; covers all goods and services produced in the economy |
 
-### Real and Nominal Values
+### Real and Nominal Values {/* #real-and-nominal-values */}
 
 A **nominal** amount is stated in current dollars. A **real** amount removes the effect of inflation so it reflects purchasing power. To find a product's real price, divide the nominal price by the price index (with the base year at 1.00). A product that cost \$100 in the base year and \$110 today, when the price index stands at 1.10, has the same real price as before.
 
@@ -99,7 +137,24 @@ $$
 
 **Example (Bear Co.):** Bear Co. holds a bond yielding 7% nominal, and inflation is 3%. The approximate real rate is 7% - 3% = 4%. The exact real rate is (1.07 ÷ 1.03) - 1 = 3.88%.
 
-### Effects on Investments, Debt, and Future Expenses
+<MultipleChoice>
+
+Kodiak Partners wants a real return of 6% on a one-year investment. A price index that stands at 125.0 today is expected to reach 130.0 in one year. Kodiak can borrow at 7%. Using the exact Fisher relationship, what nominal rate of return must the investment earn?
+
+- 1.92%
+  > This divides 1.06 by 1.04, which removes inflation from a nominal rate. Here the real rate is known and the nominal rate is needed, so the two factors are multiplied.
+- 10.00%
+  > This adds the 6% real rate and 4% inflation, the approximate version of the Fisher equation. The exact version also includes the cross term, 6% × 4% = 0.24%.
+- 10.08%
+  > This measures inflation from the ending index (5.0 ÷ 130.0 = 3.85%). A percentage change is measured from the starting value, so inflation is 5.0 ÷ 125.0 = 4%.
+- [o] 10.24%
+  > Inflation is 5.0 ÷ 125.0 = 4%, and the nominal rate is (1.06 × 1.04) - 1 = 10.24%.
+
+Expected inflation is the change in the index divided by its starting level: (130.0 - 125.0) ÷ 125.0 = 4%. The exact Fisher relationship is (1 + nominal rate) = (1 + real rate) × (1 + inflation rate), so the nominal rate is 1.06 × 1.04 - 1 = 10.24%. The approximation, 6% + 4% = 10%, understates it a little. Kodiak's 7% borrowing rate does not enter the calculation.
+
+</MultipleChoice>
+
+### Effects on Investments, Debt, and Future Expenses {/* #effects-on-investments-debt-and-future-expenses */}
 
 | Area | Effect of Inflation |
 |---|---|
@@ -117,7 +172,7 @@ To project a future expense, grow today's cost at the expected inflation rate. A
 
 ---
 
-## Interest Rate Risk
+## Interest Rate Risk {/* #interest-rate-risk */}
 
 Interest rates touch almost every financial decision. When rates rise, borrowing costs more, the present value of future cash flows falls, and bond prices fall. When rates fall, the reverse happens.
 
@@ -137,9 +192,26 @@ $$
 
 The portfolio would lose about \$60,000 of value. The longer the duration, the greater the interest rate risk. An entity can reduce that risk by shifting to shorter-maturity bonds or by hedging with derivatives such as interest rate swaps.
 
+<MultipleChoice>
+
+Kodiak Partners holds a bond portfolio with a market value of \$4,000,000, a Macaulay duration of 6.3 years, and a yield to maturity of 5%. The portfolio pays \$180,000 of interest a year. If market interest rates fall by 0.5 percentage point, what is the approximate value of the portfolio immediately after the change?
+
+- \$3,880,000
+  > This moves the value the wrong way. Bond prices move inversely to interest rates, so a fall in rates raises the portfolio's value.
+- \$4,020,000
+  > This raises the value by the 0.5% change in rates alone. Duration is the multiplier that turns a change in rates into a change in price.
+- [o] \$4,120,000
+  > Modified duration is 6.3 ÷ 1.05 = 6.0, so the value rises by about 6.0 × 0.005 × \$4,000,000 = \$120,000.
+- \$4,126,000
+  > This uses the Macaulay duration of 6.3 directly. The price change formula uses modified duration, which is the Macaulay duration divided by one plus the yield.
+
+Modified duration is 6.3 ÷ (1 + 0.05) = 6.0. The approximate price change is -6.0 × (-0.005) × \$4,000,000 = +\$120,000, so the portfolio is worth about \$4,120,000. The \$180,000 of annual interest does not affect the calculation. Duration gives an estimate: the longer the duration, the larger the change in value for a given change in rates.
+
+</MultipleChoice>
+
 ---
 
-## Currency Exchange Risk
+## Currency Exchange Risk {/* #currency-exchange-risk */}
 
 An entity that buys, sells, or operates abroad is exposed to changes in exchange rates in three ways:
 
@@ -149,7 +221,7 @@ An entity that buys, sells, or operates abroad is exposed to changes in exchange
 | **Translation** | A foreign subsidiary's statements change in dollar terms when they are translated for consolidation | A subsidiary's yen balance sheet is worth fewer dollars after the yen falls |
 | **Economic** | Exchange rates change the entity's competitive position and long-run cash flows | A strong dollar makes U.S. exports more expensive abroad |
 
-### Hedging with Forward Contracts
+### Hedging with Forward Contracts {/* #hedging-with-forward-contracts */}
 
 A **forward contract** fixes an exchange rate today for an exchange on a future date, which removes transaction exposure.
 
@@ -164,7 +236,7 @@ For translation exposure, the accounting matters as well. When a foreign subsidi
 
 ---
 
-## Opportunity Cost
+## Opportunity Cost {/* #opportunity-cost */}
 
 **Opportunity cost** is the benefit given up by choosing one alternative over the next best one. It never appears in the accounting records, but every decision has one, and ignoring it leads to poor choices.
 
@@ -183,9 +255,34 @@ If Cub chooses Project A, its opportunity cost is the \$90,000 it could have ear
 
 The same idea runs through many exam questions: keeping an asset versus selling it (the forgone sale proceeds), making a component versus buying it (the other uses of the factory space), and accepting a special order when the plant is at capacity (the contribution margin from the regular sales displaced). In each case, compare the chosen option with the **best** alternative, not the worst.
 
+<MultipleChoice>
+
+Grizzly Industries owns a vacant warehouse with a book value of \$400,000. It has three possible uses for the space and can choose only one:
+
+| Use | Annual effect |
+|---|---|
+| Rent it to another company | \$60,000 of rent |
+| Store its own inventory there | \$45,000 of outside storage fees saved |
+| Make a new product line there | \$90,000 of contribution margin, less \$20,000 of added fixed costs |
+
+Taking opportunity cost into account, what is the annual net advantage (disadvantage) of using the space for the new product line?
+
+- (\$35,000)
+  > This charges the product line for both other uses, \$105,000 in all. Grizzly can choose only one use, so the opportunity cost is the best single alternative, the \$60,000 of rent.
+- [o] \$10,000
+  > The product line nets \$70,000 (\$90,000 - \$20,000), and its opportunity cost is the \$60,000 of rent from the best use given up: \$70,000 - \$60,000 = \$10,000.
+- \$25,000
+  > This compares the product line with storing inventory, which saves only \$45,000. Opportunity cost is the benefit of the best alternative given up, which is renting.
+- \$70,000
+  > This is the product line's own net benefit, with no charge for the space. Using the space for the product line gives up \$60,000 a year of rent.
+
+Opportunity cost is the benefit of the best alternative not chosen. The product line adds \$90,000 - \$20,000 = \$70,000 a year, and renting, the best of the other uses, would bring in \$60,000. So the product line leaves Grizzly \$10,000 a year better off than its best alternative. The \$400,000 book value is a sunk cost and does not affect the choice.
+
+</MultipleChoice>
+
 ---
 
-## Market Influences on Business Strategy
+## Market Influences on Business Strategy {/* #market-influences-on-business-strategy */}
 
 Market forces shape where a company buys its inputs, what it sells, where it sells, and how lean it must run. The blueprint names four kinds of response.
 
@@ -197,7 +294,7 @@ Market forces shape where a company buys its inputs, what it sells, where it sel
 
 **Productivity and cost-cutting initiatives.** When competition or rising costs squeeze margins, companies turn to automation, lean manufacturing to eliminate waste, outsourcing of non-core functions, and economies of scale from higher volume.
 
-### Porter's Five Forces
+### Porter's Five Forces {/* #porters-five-forces */}
 
 Michael Porter's framework explains why some industries are more profitable than others. Profitability depends on five forces:
 
@@ -213,11 +310,11 @@ Industries with high barriers to entry and weak buyer power, such as pharmaceuti
 
 ---
 
-## Acquisitions and Divestitures
+## Acquisitions and Divestitures {/* #acquisitions-and-divestitures */}
 
 Companies acquire other businesses to capture **synergies** (cost savings or added revenue from combining operations), gain **market share** and distribution channels, **diversify** away from a single product or market, or obtain **capabilities** such as technology, talent, or intellectual property.
 
-### Valuing an Acquisition Target
+### Valuing an Acquisition Target {/* #valuing-an-acquisition-target */}
 
 Two valuation approaches are common. **Comparable multiples** value the target by applying the ratios at which similar companies trade:
 
@@ -243,7 +340,24 @@ $$
 \text{Equity Value} = \$32{,}000{,}000 - \$5{,}000{,}000 + \$1{,}000{,}000 = \$28{,}000{,}000
 $$
 
-### Divestitures
+<MultipleChoice>
+
+Grizzly Industries is considering buying all of the shares of a competitor. The competitor has annual revenue of \$20,000,000, EBITDA of \$2,500,000, debt of \$4,000,000, and cash of \$500,000. Comparable companies trade at 7 times EBITDA. Using the comparable multiple, what is the value of the competitor's equity?
+
+- [o] \$14,000,000
+  > Enterprise value is \$2,500,000 × 7 = \$17,500,000. Subtracting the \$4,000,000 of debt and adding the \$500,000 of cash leaves \$14,000,000 for the shareholders.
+- \$17,500,000
+  > This is enterprise value, the value of the whole business to all capital providers. To reach the value of the equity, subtract the lenders' claim and add the cash.
+- \$18,000,000
+  > This adds the cash but does not subtract the debt. The lenders' \$4,000,000 claim comes ahead of the shareholders', so it reduces the value of the equity.
+- \$22,000,000
+  > This adds the debt, as when moving from equity value to enterprise value. Moving from enterprise value to equity value runs the other way: subtract debt and add cash.
+
+An EBITDA multiple values the business before any financing, so it gives enterprise value: \$2,500,000 × 7 = \$17,500,000. Equity value is enterprise value minus debt plus cash: \$17,500,000 - \$4,000,000 + \$500,000 = \$14,000,000. The revenue figure is not used, because the multiple is applied to EBITDA. Grizzly would then compare the \$14,000,000 (plus a realistic estimate of synergies) with the price the sellers ask for their shares.
+
+</MultipleChoice>
+
+### Divestitures {/* #divestitures */}
 
 A **divestiture** (selling a business unit) makes sense when the unit no longer fits the strategy, is underperforming and absorbing resources, must be separated for regulatory reasons, or is worth more to the company as cash that can be redeployed at a higher return.
 
@@ -262,7 +376,7 @@ Acquisition **synergies are often overestimated**. When comparing opportunities,
 
 ---
 
-## Quantifying Economic and Market Risks
+## Quantifying Economic and Market Risks {/* #quantifying-economic-and-market-risks */}
 
 The measures in this chapter can be collected by type of risk:
 

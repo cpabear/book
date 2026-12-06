@@ -1,3 +1,7 @@
+---
+uid: bar-managerial-and-cost-accounting
+---
+
 # Managerial and Cost Accounting
 
 Financial accounting reports to outsiders under GAAP. Managerial and cost accounting serves the people inside the business: it measures what products, services, and activities cost so that managers can plan, set prices, and control operations. Almost every tool it offers starts from one question: how does a cost behave when activity changes?
@@ -8,11 +12,11 @@ The chapter begins with how costs are classified, then shows how to split a mixe
 
 ---
 
-## Cost Classifications
+## Cost Classifications {/* #cost-classifications */}
 
 Before choosing a costing method, you need to know how each cost behaves when activity changes.
 
-### Fixed, Variable, and Mixed Costs
+### Fixed, Variable, and Mixed Costs {/* #fixed-variable-and-mixed-costs */}
 
 | Cost Behavior | Definition | Example |
 |---|---|---|
@@ -29,7 +33,24 @@ On a per-unit basis the behavior flips. Fixed cost per unit **falls** as volume 
 
 :::
 
-### Direct and Indirect Costs
+<MultipleChoice>
+
+At its normal volume of 4,000 kayaks a month, Bear Co.'s monthly assembly costs are \$480,000 for components (variable), \$60,000 for the factory lease (fixed), \$24,000 for supervisors, and \$13,000 for utilities. Bear needs one supervisor, paid \$6,000 a month, for each 1,000 kayaks of monthly volume or part of 1,000. Utilities are a mixed cost: \$5,000 a month plus \$2 per kayak. What total assembly cost should Bear budget for a month in which it makes 4,500 kayaks?
+
+- \$638,000
+  > This holds supervisors at \$24,000 as if they were a fixed cost. Supervision is step-fixed, and 4,500 kayaks cross the 4,000 threshold, so Bear needs a fifth supervisor.
+- \$641,000
+  > This raises supervision in proportion to volume (\$24,000 × 4,500 ÷ 4,000 = \$27,000), as if it were variable. A step cost jumps by a whole supervisor's \$6,000.
+- [o] \$644,000
+  > Components are \$120 × 4,500 = \$540,000, the lease \$60,000, supervisors 5 × \$6,000 = \$30,000, and utilities \$5,000 + \$9,000 = \$14,000.
+- \$649,125
+  > This multiplies the \$577,000 total by 4,500 ÷ 4,000, which treats every cost as variable. Only the components and the variable part of utilities rise in proportion to volume.
+
+Budget each cost by its behavior. Components are variable at \$480,000 ÷ 4,000 = \$120 a kayak, or \$540,000. The lease stays at \$60,000. Supervision steps up to five supervisors, because 4,500 kayaks is more than 4,000, so it is \$30,000. Utilities are \$5,000 + (\$2 × 4,500) = \$14,000. The total is \$644,000. Cost per kayak falls from \$144.25 at 4,000 kayaks to about \$143.11 at 4,500, because the fixed costs are spread over more units.
+
+</MultipleChoice>
+
+### Direct and Indirect Costs {/* #direct-and-indirect-costs */}
 
 | Classification | Definition | Example |
 |---|---|---|
@@ -40,9 +61,26 @@ Whether a cost is direct or indirect depends on the **cost object** (the product
 
 For decisions, one more classification matters: a cost is **relevant** only if it differs between the alternatives being considered. Sunk costs, already incurred, never are. The [Investment Alternatives](../business-analysis-prospective/investment-alternatives.md) chapter applies this idea to make-or-buy and replacement decisions.
 
+<MultipleChoice>
+
+Polar Inc. makes ice cream in two departments, Mixing and Freezing, and each department works on every flavor Polar sells. Polar costs both its departments and its flavors. Which of the following is a direct cost of the Mixing Department but an indirect cost of each flavor?
+
+- Cream added to each batch of a flavor
+  > Cream can be traced to the batches of each flavor, so it is a direct cost of the flavor as well as of the department.
+- Rent on the factory that both departments share
+  > Rent is shared by both departments, so it is indirect even to the Mixing Department and has to be allocated.
+- Depreciation of the Freezing Department's equipment
+  > This is a direct cost of the Freezing Department, not of Mixing. It is also indirect to each flavor.
+- [o] Salary of the Mixing Department supervisor
+  > The salary belongs entirely to the Mixing Department, but the supervisor oversees every flavor, so it cannot be traced to any one flavor and must be allocated.
+
+Direct and indirect describe a cost's relationship to a cost object, so the same cost can be both. The Mixing supervisor's salary traces entirely to the Mixing Department, which makes it direct to the department, but it supports all the flavors at once, which makes it indirect to each flavor. Cream is direct to both cost objects, factory rent is indirect to both, and the Freezing Department's depreciation belongs to a different department.
+
+</MultipleChoice>
+
 ---
 
-## Separating Mixed Costs: The High-Low Method
+## Separating Mixed Costs: The High-Low Method {/* #separating-mixed-costs-the-high-low-method */}
 
 To budget a mixed cost, you need its fixed and variable parts. The high-low method estimates them from two observations: the periods with the highest and lowest **activity** (not the highest and lowest cost).
 
@@ -56,7 +94,7 @@ $$
 \text{Fixed Cost} = \text{Total Cost} - (\text{Variable Rate} \times \text{Activity Level})
 $$
 
-### Worked Example: Bear Co. Utilities
+### Worked Example: Bear Co. Utilities {/* #worked-example-bear-co-utilities */}
 
 Bear Co. recorded these utility costs over six months:
 
@@ -83,9 +121,36 @@ The cost formula is **Total Utility Cost = \$900 + \$0.60 per machine-hour**. Us
 
 The method is quick, but it uses only two data points, so one unusual month can distort the estimate. Regression analysis uses every observation and is more accurate (see the [worked regression example](../business-analysis-prospective/budgeting-forecasting-and-projection.md#forecasting-techniques)). The exam tests both, with high-low appearing most often in calculations.
 
+<MultipleChoice>
+
+Cub Co. recorded the following maintenance costs for the first five months of Year 2:
+
+| Month | Machine hours | Maintenance cost |
+|---|---:|---:|
+| January | 6,000 | \$25,200 |
+| February | 4,000 | 20,000 |
+| March | 8,000 | 33,500 |
+| April | 9,000 | 32,500 |
+| May | 4,500 | 19,500 |
+
+Using the high-low method, what amount should Cub budget for maintenance cost in a month with 7,000 machine hours?
+
+- \$17,500
+  > This is only the variable part, 7,000 hours × \$2.50. The high-low method also gives a fixed cost of \$10,000 a month, which belongs in the budget.
+- \$25,278
+  > This treats maintenance as entirely variable, at April's average of about \$3.61 per hour (\$32,500 ÷ 9,000). A mixed cost has a fixed part, so its average cost per hour changes with volume.
+- [o] \$27,500
+  > The variable rate is (\$32,500 - \$20,000) ÷ (9,000 - 4,000) = \$2.50 per hour, and fixed cost is \$32,500 - \$22,500 = \$10,000. The budget is \$10,000 + (\$2.50 × 7,000).
+- \$29,500
+  > This uses March and May, the months with the highest and lowest cost, which gives \$4.00 per hour and \$1,500 of fixed cost. The high-low method uses the months with the highest and lowest activity.
+
+The high and low points are chosen by activity: April (9,000 hours, \$32,500) and February (4,000 hours, \$20,000). The variable rate is \$12,500 ÷ 5,000 = \$2.50 per machine hour, and fixed cost is \$32,500 - (\$2.50 × 9,000) = \$10,000, which the low point confirms: \$20,000 - (\$2.50 × 4,000) = \$10,000. A month with 7,000 hours should cost \$10,000 + \$17,500 = \$27,500. March has the highest cost, perhaps because of a repair, but not the highest activity, which is why the method picks its points by hours rather than by cost.
+
+</MultipleChoice>
+
 ---
 
-## Cost-Volume-Profit (CVP) Analysis
+## Cost-Volume-Profit (CVP) Analysis {/* #cost-volume-profit-cvp-analysis */}
 
 CVP analysis asks how operating income changes when volume, price, or costs change. It rests on the **contribution margin (CM)**: what remains of each sales dollar after variable costs, available first to cover fixed costs and then to provide profit.
 
@@ -113,7 +178,7 @@ $$
 \text{Margin of Safety \%} = \frac{\text{Margin of Safety}}{\text{Budgeted (or Actual) Sales}}
 $$
 
-### Worked Example: Polar Inc.
+### Worked Example: Polar Inc. {/* #worked-example-polar-inc */}
 
 Polar Inc. sells its product for \$50 per unit. Variable cost is \$30 per unit, and total fixed costs are \$160,000.
 
@@ -124,21 +189,38 @@ Polar Inc. sells its product for \$50 per unit. Variable cost is \$30 per unit, 
 
 These results hold only under CVP's assumptions: costs are linear and can be split cleanly into fixed and variable, the selling price does not change with volume, and for a company with several products, the sales mix stays constant. When a question changes one of those facts, the breakeven point changes too. [Planning Techniques](../business-analysis-prospective/planning-techniques.md#breakeven-analysis-beyond-the-basics) takes CVP further, to breakeven for several products with a sales mix, after-tax profit targets, and operating leverage.
 
+<MultipleChoice>
+
+Cub Co. sells its product for \$40 a unit. Variable cost is \$24 a unit, fixed costs are \$192,000 a year, and Cub expects to sell 15,000 units. Cub is considering cutting the price to \$36, which it expects would raise sales to 18,000 units, with no change in costs. What would Cub's margin of safety in sales dollars be at the new price?
+
+- \$24,000
+  > This is operating income at the new price: 18,000 × \$12 - \$192,000. The margin of safety measures how far sales could fall before reaching breakeven, not the profit earned.
+- [o] \$72,000
+  > At \$36 the contribution margin is \$12 a unit, so breakeven is \$192,000 ÷ \$12 = 16,000 units, or \$576,000 of sales. Expected sales of \$648,000 exceed that by \$72,000.
+- \$120,000
+  > This is the margin of safety at the current \$40 price: \$600,000 of sales less breakeven sales of \$480,000 (12,000 units). The question asks about the new price.
+- \$168,000
+  > This compares the new sales of \$648,000 with breakeven at the old price, \$480,000. The price cut lowers the contribution margin to \$12, which raises breakeven to 16,000 units.
+
+At the new price, the contribution margin is \$36 - \$24 = \$12 a unit and the CM ratio is \$12 ÷ \$36 = one third. Breakeven is \$192,000 ÷ \$12 = 16,000 units, or \$576,000. Expected sales are 18,000 × \$36 = \$648,000, so the margin of safety is \$72,000, or about 11% of sales. At the current price it is \$120,000, or 20% of sales: the price cut raises volume but leaves Cub closer to breakeven. As a check, the margin of safety times the CM ratio equals operating income: \$72,000 × one third = \$24,000.
+
+</MultipleChoice>
+
 ---
 
-## Costing Methods
+## Costing Methods {/* #costing-methods */}
 
 Knowing how costs behave is the first step. The next is attaching costs to the units a company makes. Job order costing does that for distinct jobs and process costing for continuous production, activity-based costing assigns overhead more accurately, and absorption and variable costing decide whether fixed manufacturing overhead becomes part of inventory. The [Costing Methods](./costing-methods.md) chapter covers each with worked cases, including the journal entries for a job shop, a full production cost report under the weighted average and FIFO methods, and income statements under absorption and variable costing.
 
 ---
 
-## Variance Analysis
+## Variance Analysis {/* #variance-analysis */}
 
 Budgets and standard costs become control tools when actual results are compared with them. A flexible budget restates the budget for the volume actually achieved, standard cost variances split the difference into price and quantity effects for materials, labor, and overhead, and sales variances explain revenue and margin in terms of price, volume, and mix. The [Variance Analysis](./variance-analysis.md) chapter covers all three and shows how to choose the variance that answers a manager's question. Comparing whole financial statements with a budget or a prior period is covered in [Financial Statement Analysis](./financial-statement-analysis.md#comparing-actual-results-to-budget).
 
 ---
 
-## Summary of Key Formulas
+## Summary of Key Formulas {/* #summary-of-key-formulas */}
 
 | Formula | Equation |
 |---|---|

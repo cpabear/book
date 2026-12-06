@@ -1,3 +1,7 @@
+---
+uid: aud-engagement-acceptance-and-terms
+---
+
 # Engagement Acceptance and Terms
 
 The most effective way for an audit firm to avoid a bad audit is to avoid a bad client. Before any planning begins, the auditor decides whether to accept (or continue) the engagement and then agrees with the client, in writing, on exactly what the engagement involves. This step protects the firm, but it also protects users: an auditor who accepts an engagement without the right conditions in place may end up unable to form an opinion at all. This chapter covers the preconditions for an audit, the other factors in the acceptance decision (including communication with a predecessor auditor), the engagement letter, recurring engagements, and requests to change the engagement after it has started.
@@ -6,7 +10,7 @@ For nonissuers, the governing standard is AU-C 210. For issuers, AS 2101 treats 
 
 ---
 
-## Preconditions for an Audit
+## Preconditions for an Audit {/* #preconditions-for-an-audit */}
 
 Before accepting an audit, the auditor must establish that two **preconditions** are present.
 
@@ -20,9 +24,26 @@ Second, **management must acknowledge and understand its responsibilities**:
 
 Management also agrees to provide written representations at the end of the audit confirming these responsibilities. If a precondition is missing, the auditor should not accept the engagement unless law or regulation requires it. Likewise, if management imposes a limitation on the scope of the work so severe that the auditor expects to disclaim an opinion, the auditor should decline.
 
+<MultipleChoice>
+
+The owner-manager of Kodiak Partners, a nonissuer, asks Honeycomb & Hollow LLP to audit Kodiak's Year 1 financial statements, prepared under U.S. GAAP, which its bank has asked to see. He will sign an engagement letter but refuses to acknowledge responsibility for internal control, saying that controls are "what we pay the auditors for." No law or regulation requires Kodiak to be audited. What should the firm do?
+
+- Accept, and plan a fully substantive approach that does not rely on controls
+  > A substantive approach changes how the auditor tests the accounts, but it does not supply a missing precondition. Management's acknowledgment of its responsibilities is the premise of the audit.
+- Accept, and describe the refusal in an emphasis-of-matter paragraph
+  > An emphasis-of-matter paragraph draws attention to a matter properly presented in the financial statements. It cannot make up for a precondition that is missing before the audit starts.
+- [o] Decline the engagement, because a precondition for an audit is missing
+  > Management must acknowledge and understand its responsibility for internal control. Without that acknowledgment, the auditor should not accept the engagement unless law or regulation requires it.
+- Accept, and plan to qualify the opinion because of a scope limitation
+  > A qualified opinion responds to problems found during an audit. Here the auditor knows before accepting that a precondition is absent, so the right response is to decline.
+
+Before accepting an audit, the auditor establishes two preconditions: an acceptable financial reporting framework, and management's acknowledgment and understanding of its responsibilities for the financial statements, for internal control relevant to their preparation, and for giving the auditor access to information and people. U.S. GAAP is acceptable, but the owner-manager refuses one of the required acknowledgments. Because no law or regulation requires the audit, the firm should decline. The bank's interest in the statements does not change that.
+
+</MultipleChoice>
+
 ---
 
-## Deciding Whether to Accept the Client
+## Deciding Whether to Accept the Client {/* #deciding-whether-to-accept-the-client */}
 
 Meeting the preconditions is necessary but not enough. The firm also considers:
 
@@ -30,7 +51,7 @@ Meeting the preconditions is necessary but not enough. The firm also considers:
 - **Competence and resources.** Whether the firm has the people, expertise, and time to do the work properly.
 - **Independence and ethics.** Whether the firm can meet all applicable independence requirements.
 
-### Communicating With the Predecessor Auditor
+### Communicating With the Predecessor Auditor {/* #communicating-with-the-predecessor-auditor */}
 
 When an entity changes auditors, the **successor auditor** must communicate with the **predecessor auditor** before accepting the engagement. The successor first asks management to authorize the predecessor to respond fully, then asks the predecessor about matters that will help in the acceptance decision:
 
@@ -53,9 +74,26 @@ The **successor** initiates the communication, and the **client** must give perm
 
 :::
 
+<MultipleChoice>
+
+Grizzly Industries, a nonissuer, is changing auditors and asks Honeycomb & Hollow LLP to audit its Year 2 financial statements. When Honeycomb asks Grizzly's management to authorize the predecessor auditor to respond fully to its inquiries, management agrees only on the condition that the predecessor not discuss its communications to the board about a suspected fraud. What should Honeycomb do?
+
+- Contact the predecessor anyway, since inquiry before acceptance is required
+  > The predecessor may not discuss confidential client information without Grizzly's consent, so going around management does not get the answers. The limitation itself is the warning sign.
+- Accept, and review the predecessor's workpapers after acceptance instead
+  > Reviewing workpapers after acceptance helps with opening balances but does not replace the inquiries the successor must make, and evaluate, before deciding whether to accept.
+- Accept, because the inquiry about fraud is required only for issuer audits
+  > AU-C 210, as amended by SAS 147, requires nonissuer auditors to ask the predecessor about communications on fraud and noncompliance.
+- [o] Ask why and weigh the limitation heavily in deciding whether to accept
+  > When management refuses to authorize the predecessor to respond, or limits the response, the successor inquires about the reasons and considers the implications in deciding whether to accept the engagement.
+
+The successor initiates communication with the predecessor before accepting the engagement, after asking management to authorize the predecessor to respond fully. The inquiries include information bearing on management's integrity, disagreements with management, communications about fraud and noncompliance, and the reasons for the change. If management refuses permission or limits the response, as Grizzly does here on exactly the subject of a suspected fraud, the successor asks why and weighs the refusal heavily in the acceptance decision.
+
+</MultipleChoice>
+
 ---
 
-## The Engagement Letter
+## The Engagement Letter {/* #the-engagement-letter */}
 
 The auditor and management (or those charged with governance, as appropriate) must agree on the terms of the engagement, and the agreed terms must be documented in an **engagement letter** or other suitable written agreement. The letter prevents misunderstandings about what the auditor will and will not do.
 
@@ -74,9 +112,26 @@ Letters commonly include other terms as well, such as fees and billing, the timi
 
 **Example:** Bear Co.'s engagement letter states that the firm will audit the financial statements in accordance with GAAS to express an opinion, that management is responsible for the financial statements and internal control under U.S. GAAP, and that an audit has inherent limitations. It also describes the expected report, sets out the fee schedule and fieldwork dates, and is signed by the engagement partner and Bear Co.'s CFO.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP's draft engagement letter for the audit of Polar Inc., a nonissuer, states the objective and scope of the audit, the auditor's responsibilities under GAAS, management's responsibilities, that the financial statements are prepared under U.S. GAAP, and the expected form and content of the auditor's report, with a statement that the report may differ from that expected. It also sets out the fee schedule and fieldwork dates. Which of the following must the firm add before sending the letter?
+
+- [o] A statement that an audit has inherent limitations
+  > AU-C 210 requires the letter to state that, because of the inherent limitations of an audit and of internal control, some material misstatements may not be detected. The draft omits it.
+- The planned materiality amount for the financial statements as a whole
+  > Materiality amounts are not a required element of the engagement letter, and auditors generally do not share them, to keep their procedures from becoming predictable.
+- The names and roles of the members of the engagement team
+  > The letter may describe staffing as an additional term, but AU-C 210 does not require it.
+- An estimate of the hours each staff level will spend on the audit
+  > Fee and staffing details are optional terms. The draft's fee schedule is already more than AU-C 210 requires.
+
+AU-C 210 requires the engagement letter to include the objective and scope of the audit, the auditor's responsibilities, management's responsibilities, a statement about the inherent limitations of an audit, the applicable financial reporting framework, and the expected form and content of the reports, with a statement that a report may differ from what is expected. Polar's draft has everything except the inherent limitations statement. Fees, fieldwork dates, staffing, and similar terms are commonly included but optional.
+
+</MultipleChoice>
+
 ---
 
-## Recurring Engagements
+## Recurring Engagements {/* #recurring-engagements */}
 
 For a continuing client, the auditor does not have to issue a new engagement letter every year. Each year, however, the auditor must assess whether circumstances require revising the terms and whether the entity needs to be reminded of the existing terms. A new or revised letter is usually appropriate when there is:
 
@@ -89,9 +144,26 @@ For a continuing client, the auditor does not have to issue a new engagement let
 
 Issuer audits work differently. Under AS 1301, the auditor establishes the terms of the engagement with the **audit committee**, records them in an engagement letter, and provides the letter to the audit committee **every year**.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP has audited Bear Co., an issuer, and Grizzly Industries, a nonissuer, for several years. During the current year, neither company changed its management, those charged with governance, ownership, business, or financial reporting framework, and both understand the terms of their audits. Must the firm provide an engagement letter for the current-year audit of Bear and of Grizzly, respectively?
+
+- Yes; yes
+  > This applies the issuer rule to Grizzly. For a nonissuer, AU-C 210 does not require a new letter each year when nothing calls for revising or restating the terms.
+- [o] Yes; no
+  > AS 1301 requires the auditor to provide the engagement letter to Bear's audit committee annually. For Grizzly, the auditor assesses each year whether the terms need revising or the client needs a reminder, and nothing here calls for a new letter.
+- No; yes
+  > This reverses the rules. The annual letter is the PCAOB requirement for issuers, while a nonissuer's recurring audit may continue under the existing terms.
+- No; no
+  > This applies the nonissuer rule to Bear. Under AS 1301, an issuer's auditor provides the engagement letter to the audit committee every year, even when nothing has changed.
+
+For a recurring nonissuer audit, AU-C 210 does not require a new engagement letter every year. The auditor assesses whether circumstances, such as a change in management, ownership, the business, or the reporting framework, or signs that management misunderstands the audit, require revising the terms or reminding the entity of them. For an issuer, AS 1301 requires the auditor to establish the terms with the audit committee, record them in an engagement letter, and provide that letter to the audit committee annually.
+
+</MultipleChoice>
+
 ---
 
-## Changes in the Terms of the Engagement
+## Changes in the Terms of the Engagement {/* #changes-in-the-terms-of-the-engagement */}
 
 Sometimes, after an audit has begun, management asks to change it, most often to a lower level of service such as a review or a compilation. The auditor should agree only if there is **reasonable justification** for the change. Legitimate reasons include:
 
@@ -104,9 +176,26 @@ If the auditor agrees to a justified change, the auditor and management agree on
 
 **Example:** Partway through the audit of Polar Inc., the auditor finds significant problems with revenue recognition. Soon afterward, the CFO asks to convert the audit into a compilation. Because the request appears designed to keep the auditor from investigating further, there is no reasonable justification. The auditor refuses the change, discusses the matter with those charged with governance, and considers withdrawing from the engagement.
 
+<MultipleChoice>
+
+During its audit of the Year 2 financial statements of Grizzly Industries, a nonissuer, Honeycomb & Hollow LLP receives a request from Grizzly's management to change the engagement to a review. Which of the following circumstances would most likely give the firm a reasonable justification for agreeing to the change?
+
+- Management will not allow the firm to confirm receivables with Grizzly's largest customers
+  > This is a scope limitation imposed by management. Changing to a review would hide it, so it is not a reasonable justification.
+- The firm has proposed adjustments that would turn reported net income into a net loss
+  > A request that follows an unfavorable finding looks like an attempt to avoid its consequences, which is not a reasonable justification.
+- The firm has found that Grizzly's inventory records are incomplete and unreliable
+  > A change requested because the entity's information is incomplete or otherwise unsatisfactory would let Grizzly avoid a modified audit opinion. It is not a reasonable justification.
+- [o] Grizzly's bank, which required the audit, has agreed to accept reviewed statements
+  > A change in circumstances that affects the need for the service, such as a lender that no longer requires audited statements, is a reasonable justification.
+
+An auditor agrees to change an audit to a lower level of service only with reasonable justification, such as a change in circumstances that affects the entity's need for the service or a misunderstanding about the service originally requested. A request that would let the entity avoid a scope limitation, an unfavorable finding, or a problem with its own information is not justified. If the firm agrees to the change, the review report does not mention the original audit, the procedures performed in it, or any scope limitation.
+
+</MultipleChoice>
+
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key takeaway |
 |---|---|

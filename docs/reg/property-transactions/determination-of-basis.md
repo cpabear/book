@@ -1,12 +1,16 @@
+---
+uid: reg-determination-of-basis
+---
+
 # Determination of Basis
 
 **Basis** is the taxpayer's investment in an asset for tax purposes. It is the starting point for depreciation while the taxpayer owns the asset and for gain or loss when the taxpayer sells it, so an error in basis carries through every later computation. How basis is determined depends on how the taxpayer acquired the property. This chapter starts with property bought for cash, then covers property received as a gift or inheritance, stock acquired in a wash sale, property converted from personal to business use, and intangible assets such as start-up costs. Along the way it explains the related rule for when a cost must be capitalized into basis rather than deducted.
 
 ---
 
-## Purchased Property
+## Purchased Property {/* #purchased-property */}
 
-### Cost Basis
+### Cost Basis {/* #cost-basis */}
 
 When a taxpayer buys property, basis is its **cost**: the purchase price plus the amounts paid to acquire the asset and get it ready for use. Cost includes:
 
@@ -17,7 +21,24 @@ When a taxpayer buys property, basis is its **cost**: the purchase price plus th
 
 When a taxpayer buys land and a building together, the cost must be **allocated** between them in proportion to their fair market values, because the building can be depreciated and the land cannot.
 
-### Adjusted Basis
+<MultipleChoice>
+
+Bear Co. buys an office building and its land. It pays the seller \$500,000 in cash and assumes the seller's \$300,000 mortgage on the property. Bear also pays \$20,000 of legal fees, recording fees, and transfer taxes connected with the purchase. At the purchase date, an appraisal values the land at \$200,000 and the building at \$800,000. The seller's adjusted basis in the property was \$350,000. What is Bear's basis in the building?
+
+- \$400,000
+  > This allocates only the cash: \$500,000 × 80%. Debt the buyer assumes and the costs of acquiring the property are also part of its cost.
+- \$416,000
+  > This allocates \$520,000 × 80%, including the \$20,000 of acquisition costs but leaving out the \$300,000 mortgage Bear assumed, which is part of the purchase price.
+- \$640,000
+  > This allocates \$800,000 × 80%, leaving out the \$20,000 of legal fees, recording fees, and transfer taxes, which are added to the cost of the property and allocated with it.
+- [o] \$656,000
+  > Total cost is \$500,000 + \$300,000 + \$20,000 = \$820,000, and the building's share by fair value is \$800,000 ÷ \$1,000,000 = 80%.
+
+Bear's cost includes the cash paid, the debt assumed, and the costs connected with the purchase: \$500,000 + \$300,000 + \$20,000 = \$820,000. That cost is allocated between land and building in proportion to their fair market values. The building is 80% of the \$1,000,000 appraised total, so its basis is \$820,000 × 80% = \$656,000, and the land's is \$164,000. The seller's basis does not affect the buyer's cost.
+
+</MultipleChoice>
+
+### Adjusted Basis {/* #adjusted-basis */}
 
 Over time, basis changes. Capital improvements increase it, and depreciation, amortization, casualty losses, and Section 179 expensing decrease it:
 
@@ -25,11 +46,11 @@ $$\text{Adjusted Basis} = \text{Cost} + \text{Capital Improvements} - \text{Depr
 
 > **Example:** Bear Co. buys a delivery truck for \$48,000 and pays \$2,000 of sales tax and delivery charges. Its cost basis is \$50,000. Bear Co. elects out of bonus depreciation and depreciates the truck as 5-year MACRS property. After two years it has claimed \$26,000 of depreciation (20% + 32% of \$50,000), so its adjusted basis is \$50,000 - \$26,000 = **\$24,000**.
 
-### Holding Period
+### Holding Period {/* #holding-period */}
 
 For purchased property, the holding period starts the **day after** the acquisition date and includes the day of sale. If Jamie buys stock on March 1, her holding period begins on March 2. The holding period decides whether a later gain or loss is short-term or long-term, as explained in [Gains and Losses](./gains-and-losses.md#holding-period).
 
-### Digital Assets
+### Digital Assets {/* #digital-assets */}
 
 The same cost rule applies to **digital assets** such as cryptocurrency, stablecoins, and NFTs. Basis is generally the amount paid in U.S. dollars, plus fees and commissions. A digital asset received as **income**, such as payment for services or a staking reward, takes a basis equal to the fair market value that was included in income.
 
@@ -37,9 +58,26 @@ When a taxpayer holds units of the same asset bought at different prices, basis 
 
 > **Example:** Priya buys 2 units of a cryptocurrency in her exchange account for \$30,000, paying a \$150 fee. Her basis is \$30,150, or \$15,075 per unit. If she later receives a third unit as a staking reward when it is worth \$16,000, she includes \$16,000 in income and takes a \$16,000 basis in that unit.
 
+<MultipleChoice>
+
+Priya holds a cryptocurrency in two accounts at different exchanges. In Account A, she holds 1 unit she bought in 2023 for \$12,000. In Account B, she bought 1 unit in February 2026 for \$20,000 plus a \$100 fee, and 1 unit in June 2026 for \$26,000 with no fee. In November 2026, she sells 1 unit from Account B for \$28,000, paying no fee, and does not specifically identify which unit she sold. What is Priya's gain on the sale?
+
+- \$2,000
+  > This treats the June unit, the most recent purchase, as sold: \$28,000 - \$26,000. Without specific identification, the unit held longest in the account is treated as sold first.
+- [o] \$7,900
+  > The February unit is the first in Account B, and its basis includes the fee: \$28,000 - (\$20,000 + \$100) = \$7,900.
+- \$8,000
+  > This leaves the \$100 fee out of basis: \$28,000 - \$20,000. Fees and commissions paid to acquire a digital asset are part of its cost.
+- \$16,000
+  > This treats the 2023 unit in Account A as sold first: \$28,000 - \$12,000. Since January 1, 2025, basis is tracked account by account, so only the units in Account B count.
+
+Since January 1, 2025, a taxpayer tracks digital asset basis wallet by wallet or account by account. Without specific identification, the units held longest in the account the sale came from are treated as sold first. The unit sold from Account B is therefore the one bought in February 2026, with a basis of \$20,000 + \$100 = \$20,100, and Priya's gain is \$28,000 - \$20,100 = \$7,900, a short-term gain because she held the unit for less than a year. The unit in Account A keeps its \$12,000 basis for a later sale from that account.
+
+</MultipleChoice>
+
 ---
 
-## Capitalize or Expense?
+## Capitalize or Expense? {/* #capitalize-or-expense */}
 
 A cost that creates or improves an asset is **capitalized**: added to basis and recovered through depreciation or amortization. A cost that only keeps property in its ordinary operating condition is **expensed**: deducted in the current year.
 
@@ -56,13 +94,32 @@ Two simplifying rules let taxpayers deduct small items:
 
 > **Example:** Polar Co. has audited financial statements and buys 20 laptops at \$2,400 each. Each laptop costs less than \$5,000, so Polar Co. may elect to deduct the full \$48,000 under the de minimis safe harbor instead of depreciating the laptops.
 
+The limit is a ceiling, not an allowance. An item that costs more than the limit does not qualify at all: the taxpayer cannot deduct the first \$2,500 (or \$5,000) of it and capitalize the rest.
+
+<MultipleChoice>
+
+Panda Industries does not have an applicable financial statement. It elects the de minimis safe harbor for the current year and has accounting procedures under which it expenses such items on its books. During the year, it buys 10 printers at \$2,300 each and 4 laptops at \$3,200 each, each priced separately on the invoices. All of the items will last more than 12 months. What amount must Panda capitalize?
+
+- \$0
+  > This applies the \$5,000 limit, which is available only to a taxpayer with an applicable financial statement. Without one, Panda's limit is \$2,500.
+- \$2,800
+  > This capitalizes only the \$700 by which each laptop exceeds \$2,500. An item over the limit does not qualify for the safe harbor at all.
+- [o] \$12,800
+  > The printers, at \$2,300 each, fall under the \$2,500 limit and are deducted. The laptops, at \$3,200 each, exceed it, so all 4 × \$3,200 is capitalized.
+- \$35,800
+  > This capitalizes everything, as if the safe harbor required an applicable financial statement. A taxpayer without one may still use it, with a \$2,500 limit.
+
+A taxpayer without an applicable financial statement may elect the de minimis safe harbor for items costing up to \$2,500 per item or invoice, if it also expenses them on its books. The printers qualify, so Panda deducts 10 × \$2,300 = \$23,000. Each laptop costs more than \$2,500, so none of a laptop's cost qualifies, and Panda capitalizes 4 × \$3,200 = \$12,800 and depreciates it. With an applicable financial statement, the \$5,000 limit would have covered both.
+
+</MultipleChoice>
+
 ---
 
-## Gifted Property
+## Gifted Property {/* #gifted-property */}
 
 Property received as a gift generally keeps the donor's basis, but a special rule prevents a donor from passing a built-in **loss** to the donee.
 
-### When FMV Is at Least the Donor's Basis
+### When FMV Is at Least the Donor's Basis {/* #when-fmv-is-at-least-the-donors-basis */}
 
 If the property's **fair market value (FMV)** at the date of the gift equals or exceeds the donor's adjusted basis, the donee simply takes the **donor's adjusted basis** (a **carryover basis**). The donor's holding period **tacks on** to the donee's. If the donor paid gift tax, the donee's basis is increased by the part of the gift tax attributable to the property's appreciation while the donor held it:
 
@@ -70,7 +127,24 @@ $$\text{Basis Increase} = \text{Gift Tax Paid} \times \frac{\text{FMV} - \text{D
 
 The taxable gift is the FMV minus the annual exclusion. For example, a donor gives land with a basis of \$40,000 and an FMV of \$100,000. Assume the taxable gift is \$80,000 and the donor pays \$16,000 of gift tax. The increase is \$16,000 × \$60,000 ÷ \$80,000 = \$12,000, so the donee's basis is \$40,000 + \$12,000 = **\$52,000**.
 
-### When FMV Is Below the Donor's Basis: The Dual Basis Rule
+<MultipleChoice>
+
+In 2026, Taylor received land as a gift from her father. His adjusted basis in the land was \$60,000, and its fair market value at the date of the gift was \$160,000. After the \$19,000 annual exclusion, the taxable gift was \$141,000, and her father, who had used his entire basic exclusion amount on earlier gifts, paid \$56,400 of gift tax. In 2027, Taylor sells the land to an unrelated buyer for \$150,000. What is Taylor's recognized gain or loss on the sale?
+
+- (\$10,000)
+  > This uses the \$160,000 value at the gift date as basis (\$150,000 - \$160,000), as for inherited property. A gift worth more than the donor's basis keeps the donor's basis, adjusted for gift tax.
+- \$33,600
+  > This adds all \$56,400 of gift tax to basis, for \$116,400. Only the part of the tax attributable to the appreciation is added: \$56,400 × \$100,000 ÷ \$141,000 = \$40,000.
+- [o] \$50,000
+  > Taylor's basis is the father's \$60,000 plus \$40,000 of gift tax attributable to the appreciation, or \$100,000, and \$150,000 - \$100,000 = \$50,000.
+- \$90,000
+  > This uses the father's \$60,000 basis without the gift tax adjustment: \$150,000 - \$60,000. When the donor pays gift tax, the part attributable to the appreciation increases the donee's basis.
+
+The land was worth more than the father's basis at the date of the gift, so Taylor takes his \$60,000 basis, increased by the gift tax attributable to the appreciation. The appreciation was \$160,000 - \$60,000 = \$100,000, and the taxable gift was \$141,000, so the increase is \$56,400 × \$100,000 ÷ \$141,000 = \$40,000. Her basis is \$100,000, and her gain is \$150,000 - \$100,000 = \$50,000. Because she uses the donor's basis, his holding period tacks on to hers.
+
+</MultipleChoice>
+
+### When FMV Is Below the Donor's Basis: The Dual Basis Rule {/* #when-fmv-is-below-the-donors-basis-the-dual-basis-rule */}
 
 If the FMV at the date of the gift is **less than** the donor's adjusted basis, the donee's basis depends on the price at which the donee later sells:
 
@@ -88,28 +162,62 @@ If the FMV at the date of the gift is **less than** the donor's adjusted basis, 
 
 The holding period follows the basis used. When the donor's basis is used, the donor's holding period tacks on. When the FMV at the gift date is used to compute a loss, the holding period starts on the date of the gift.
 
+<MultipleChoice>
+
+Marcus received shares of Polar Co. stock as a gift from his father. His father's adjusted basis in the shares was \$25,000, and their fair market value on the date of the gift was \$18,000. No gift tax was paid. Two years later, Marcus sold the shares to an unrelated buyer for \$14,000. What amount of loss does Marcus recognize on the sale?
+
+- \$0
+  > The no-gain, no-loss result applies only when the price falls between the fair market value at the gift date and the donor's basis. Marcus sold for less than both.
+- [o] \$4,000
+  > Because the shares were worth less than the donor's basis at the gift date and Marcus sold at a loss, his basis is the \$18,000 fair market value: \$14,000 - \$18,000.
+- \$7,000
+  > This is the decline in value while his father held the shares (\$25,000 - \$18,000). The dual basis rule keeps that loss from passing to the donee at all.
+- \$11,000
+  > This uses the donor's \$25,000 basis. For a loss on gifted property worth less than the donor's basis at the gift date, the basis is that lower fair market value.
+
+When gifted property is worth less than the donor's basis at the date of the gift, the donee's basis depends on the sale price. A sale below the fair market value at the gift date uses that value as basis, so Marcus recognizes a loss of \$18,000 - \$14,000 = \$4,000. Because the loss is computed with the gift-date value, his holding period starts on the date of the gift; he held the shares two years, so the loss is long-term.
+
+</MultipleChoice>
+
 ---
 
-## Inherited Property
+## Inherited Property {/* #inherited-property */}
 
-### Basis Is FMV at Death
+### Basis Is FMV at Death {/* #basis-is-fmv-at-death */}
 
 The basis of property acquired from a decedent is generally its **FMV at the date of death**. This differs sharply from the carryover rule for gifts.
 
 - **Step-up:** if the decedent bought property for \$10,000 and it was worth \$50,000 at death, the heir's basis is \$50,000. The \$40,000 of appreciation is never taxed as income.
 - **Step-down:** if the property was worth only \$8,000 at death, the heir's basis is \$8,000. The \$2,000 decline is never deductible by anyone.
 
-### Alternative Valuation Date
+### Alternative Valuation Date {/* #alternative-valuation-date */}
 
 The executor may elect the **alternative valuation date** for the estate, but only if the election reduces **both** the value of the gross estate **and** the estate tax. The election applies to all of the estate's property. Each asset is then valued at the earlier of **6 months after death** or the date it is distributed or sold.
 
 > **Example:** An asset is worth \$100,000 at the date of death and \$90,000 six months later, and it is still in the estate. If the executor validly elects the alternative valuation date, the heir's basis is **\$90,000**.
 
-### Holding Period
+<MultipleChoice>
+
+When Jamie's aunt died, she owned stock she had bought for \$40,000. The stock was worth \$100,000 at her death. The executor distributed the stock to Jamie 4 months after the date of death, when it was worth \$92,000. Six months after the date of death, it was worth \$85,000. The executor validly elected the alternative valuation date for the estate. What is Jamie's basis in the stock?
+
+- \$40,000
+  > This is the aunt's cost, the carryover basis that applies to gifts. Property acquired from a decedent takes a basis equal to its value for estate tax purposes.
+- \$85,000
+  > This is the value 6 months after death. That date applies only to property the estate still holds then; this stock was distributed earlier.
+- [o] \$92,000
+  > With the alternative valuation date elected, property distributed within 6 months after death is valued on the date of distribution.
+- \$100,000
+  > This is the value at the date of death, which would be Jamie's basis without the election. The executor elected the alternative valuation date.
+
+Inherited property generally takes a basis equal to its fair market value at the date of death. When the executor elects the alternative valuation date, every asset in the estate is valued instead at the earlier of 6 months after death or the date it is distributed or sold. Jamie received the stock 4 months after death, when it was worth \$92,000, so that is her basis. The aunt's \$40,000 cost does not matter, and Jamie's holding period is long-term.
+
+</MultipleChoice>
+
+### Holding Period {/* #holding-period-1 */}
 
 Property acquired from a decedent is **always long-term**, however briefly the decedent or the heir held it.
 
-### Income in Respect of a Decedent
+### Income in Respect of a Decedent {/* #income-in-respect-of-a-decedent */}
 
 The FMV rule does not apply to **income in respect of a decedent (IRD)**: amounts the decedent earned or was entitled to but had not yet included in income, such as traditional IRA and 401(k) balances, unpaid wages, and installment sale receivables. The heir takes the decedent's basis (often zero for pre-tax retirement accounts) and reports the income as it is received, with the same character it would have had for the decedent. If the IRD also bore estate tax, the heir may deduct the estate tax attributable to it.
 
@@ -127,7 +235,7 @@ Do not mix up the gift and inheritance rules. A **gift** carries over the donor'
 
 ---
 
-## Stock Acquired in a Wash Sale
+## Stock Acquired in a Wash Sale {/* #stock-acquired-in-a-wash-sale */}
 
 A **wash sale** occurs when a taxpayer sells stock or securities at a loss and buys substantially identical stock or securities within 30 days before or after the sale. The loss is disallowed, but it is not lost: it is **added to the basis** of the replacement shares, and the holding period of the old shares **tacks on** to the new ones. The disallowance rule itself is covered in [Gains and Losses](./gains-and-losses.md#wash-sales).
 
@@ -135,9 +243,28 @@ $$\text{Basis of Replacement Shares} = \text{Cost of Replacement Shares} + \text
 
 > **Example:** Sarah sells 100 shares of Grizzly Inc. for \$4,000. Her basis was \$7,000, so she has a \$3,000 loss. Fifteen days later she buys 100 shares of Grizzly Inc. for \$4,500. The loss is disallowed, and her basis in the new shares is \$4,500 + \$3,000 = **\$7,500**.
 
+If the taxpayer buys back **fewer** shares than were sold, only the loss on the number of shares bought back is disallowed and added to their basis; the loss on the rest is recognized. The 61-day window also runs across year-end, so a sale in December and a purchase in January can be a wash sale.
+
+<MultipleChoice>
+
+On December 20, 2026, Sarah sells 100 shares of Polar Co. stock for \$4,000. She had bought them in 2024 for \$7,000. On January 8, 2027, she buys 60 shares of Polar Co. stock for \$2,700. She makes no other trades in Polar stock. What are Sarah's recognized loss for 2026 and her basis in the 60 new shares, respectively?
+
+- \$0; \$5,700
+  > This disallows the entire \$3,000 loss. Sarah replaced only 60 of the 100 shares, so only the loss on 60 shares is disallowed.
+- [o] \$1,200; \$4,500
+  > The loss is \$30 a share. The \$1,800 loss on the 60 shares replaced is disallowed and added to their \$2,700 cost; the \$1,200 loss on the other 40 shares is recognized.
+- \$1,800; \$3,900
+  > This reverses the two parts: it recognizes the loss on the 60 shares replaced and adds the loss on the 40 shares not replaced to basis.
+- \$3,000; \$2,700
+  > This treats the purchase as outside the wash sale rule because it falls in the next year. The rule looks at the 30 days after the sale, even across year-end.
+
+Sarah's loss is \$7,000 - \$4,000 = \$3,000, or \$30 a share. Buying substantially identical stock within 30 days after the sale makes it a wash sale, even though the purchase falls in 2027. Because she bought back only 60 shares, the loss on 60 shares, \$1,800, is disallowed and added to the basis of the new shares, \$2,700 + \$1,800 = \$4,500. The loss on the other 40 shares, \$1,200, is recognized in 2026. Her holding period for the new shares includes the time she held the old ones.
+
+</MultipleChoice>
+
 ---
 
-## Property Converted from Personal to Business Use
+## Property Converted from Personal to Business Use {/* #property-converted-from-personal-to-business-use */}
 
 When a taxpayer converts personal-use property, such as a home, to business or rental use, the basis rules keep the taxpayer from deducting a decline in value that occurred during personal use. Only the building is depreciable; any land must be separated out.
 
@@ -159,15 +286,32 @@ If the sale price falls between the two figures, there is no gain or loss.
 > - If he instead sells for \$200,000, his loss basis is \$250,000 - \$30,000 = \$220,000, and his loss is \$200,000 - \$220,000 = **(\$20,000)**.
 > - A sale for any price between \$220,000 and \$270,000 produces no gain or loss.
 
+<MultipleChoice>
+
+In 2019, Jamie bought a home for \$360,000, of which \$60,000 was for the land. She lived in it until October 1, 2026, when she converted it to a rental. At that date, the home's fair market value was \$310,000, of which \$90,000 was for the land. She made no improvements. Computing depreciation directly rather than from the IRS tables, what is Jamie's 2026 depreciation deduction for the rental?
+
+- [o] \$1,667
+  > The building's basis for depreciation is the lesser of \$300,000 or \$220,000. Then \$220,000 ÷ 27.5 = \$8,000 a year, and 2.5 months gives \$8,000 × 2.5/12 = \$1,667.
+- \$2,000
+  > This takes all of October: \$8,000 × 3/12. Residential rental property uses the mid-month convention, so October counts as half a month.
+- \$2,273
+  > This depreciates the building's \$300,000 adjusted basis: \$300,000 ÷ 27.5 × 2.5/12. On conversion, the basis for depreciation is the lower fair market value of \$220,000.
+- \$2,348
+  > This depreciates the home's full \$310,000 value: \$310,000 ÷ 27.5 × 2.5/12. Land is never depreciable, so only the building's \$220,000 counts.
+
+When personal-use property is converted to rental use, the basis for depreciation is the lesser of its adjusted basis or its fair market value at conversion, for the building alone. The building's adjusted basis is \$360,000 - \$60,000 = \$300,000, and its value is \$310,000 - \$90,000 = \$220,000, so Jamie depreciates \$220,000 over 27.5 years: \$8,000 a year. Under the mid-month convention, a rental placed in service in October gets half of October plus November and December, 2.5 months, or \$1,667.
+
+</MultipleChoice>
+
 ---
 
-## Intangible Assets
+## Intangible Assets {/* #intangible-assets */}
 
-### Purchased Intangibles
+### Purchased Intangibles {/* #purchased-intangibles */}
 
 A purchased intangible, such as a patent, trademark, customer list, or goodwill, has a basis equal to its **cost**. When intangibles are acquired as part of a business, the purchase price is allocated among the assets acquired, and the amount allocated to each intangible becomes its basis. Most intangibles acquired with a business are **Section 197 intangibles**, amortized over **15 years**, as described in [Cost Recovery](./cost-recovery-depreciation-and-amortization.md#amortization-of-intangibles).
 
-### Organizational and Start-Up Costs
+### Organizational and Start-Up Costs {/* #organizational-and-start-up-costs */}
 
 A new business incurs two kinds of costs before it starts operating. **Organizational costs** are the costs of creating the legal entity. **Start-up costs** are the costs of investigating or getting ready to operate the business before it opens.
 
@@ -191,7 +335,24 @@ Costs of issuing or selling stock or partnership interests, such as underwriting
 >
 > The two categories are never combined: each gets its own \$5,000 deduction and its own \$50,000 phase-out.
 
-### Loan Costs
+<MultipleChoice>
+
+Cub Bakery LLC, a calendar-year taxpayer, began business on September 1, 2026. Before opening, it incurred \$53,600 of start-up costs, such as market research and employee training, and \$3,000 of legal fees to organize the LLC. What is Cub Bakery's total deduction for start-up costs for 2026?
+
+- \$1,400
+  > This is only the reduced first-year deduction. The remaining \$52,200 is amortized starting in September, adding 4 months of amortization in 2026.
+- [o] \$2,560
+  > The \$5,000 deduction is reduced by the \$3,600 of costs above \$50,000, to \$1,400. The remaining \$52,200 amortizes at \$290 a month for 4 months, or \$1,160.
+- \$4,880
+  > This takes 12 months of amortization. Amortization begins with the month the business begins, so 2026 has only 4 months.
+- \$6,080
+  > This takes the full \$5,000 deduction. Start-up costs over \$50,000 reduce the \$5,000 dollar for dollar.
+
+Start-up costs total \$53,600, which is \$3,600 over \$50,000, so the immediate deduction falls from \$5,000 to \$1,400. The other \$53,600 - \$1,400 = \$52,200 is amortized over 180 months, or \$290 a month, starting with September: 4 × \$290 = \$1,160. The 2026 deduction is \$1,400 + \$1,160 = \$2,560. The \$3,000 of legal fees are organizational costs, a separate category with its own \$5,000 deduction, so they do not affect this computation.
+
+</MultipleChoice>
+
+### Loan Costs {/* #loan-costs */}
 
 Fees a business pays to obtain a loan, such as points, commitment fees, and legal fees for the loan documents, are capitalized and **amortized over the term of the loan**. If the loan is paid off early, any unamortized balance is deducted then.
 

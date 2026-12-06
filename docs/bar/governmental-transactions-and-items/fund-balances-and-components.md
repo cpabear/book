@@ -1,3 +1,7 @@
+---
+uid: bar-fund-balances-and-components
+---
+
 # Fund Balances and Components
 
 A governmental fund's balance sheet ends with **fund balance**: the difference between its assets plus deferred outflows and its liabilities plus deferred inflows. A single number is not very useful to a reader, though. A General Fund balance of \$4 million might be free to spend on anything, or it might be tied up in inventory, promised to a grantor, or set aside by the council for a new fire station. **GASB 54** answers that question by splitting fund balance into five classifications, based on how strictly the government is bound to spend the resources for particular purposes.
@@ -6,7 +10,7 @@ The BAR blueprint asks you to calculate each of the five classifications (nonspe
 
 ---
 
-## The Five Classifications
+## The Five Classifications {/* #the-five-classifications */}
 
 The classifications run from the most constrained to the least constrained.
 
@@ -22,23 +26,49 @@ The first classification is about form; the other four, together called **spenda
 
 ---
 
-## The Classifications in Detail
+## The Classifications in Detail {/* #the-classifications-in-detail */}
 
-### Nonspendable
+### Nonspendable {/* #nonspendable */}
 
 Nonspendable fund balance includes amounts that are **not in spendable form**, such as inventory and prepaid items, and amounts that are **legally or contractually required to be maintained intact**, such as the principal of a permanent fund. Long-term receivables and property acquired for resale are also nonspendable, unless the proceeds when collected or sold are already restricted, committed, or assigned. In that case, they go in that classification instead.
 
 Nonspendable does not mean "never spent." It means not spendable now. When inventory is used or a prepaid item expires, the constraint goes away.
 
-### Restricted
+### Restricted {/* #restricted */}
 
 Restricted fund balance carries constraints that the government cannot remove on its own. They come from **outside parties** (creditors through debt covenants, grantors, contributors, or the laws of other governments) or from **constitutional provisions or enabling legislation**. Enabling legislation is a law the government itself passes that both authorizes a revenue (such as a tax) and legally requires it to be used for a specific purpose that outsiders can enforce.
 
-### Committed
+### Committed {/* #committed */}
 
 Committed fund balance is constrained by **formal action** (an ordinance or resolution) of the government's highest level of decision-making authority, typically the city council or county board. Only the same body, through the same type of action, can remove or change the commitment. The action must be taken **before year-end**, although the exact amount may be determined after year-end.
 
-### Assigned
+<MultipleChoice>
+
+Bear City's council is its highest level of decision-making authority. At December 31, Year 2, the general fund's balance includes the following amounts:
+
+| Item | Amount |
+|---|--:|
+| Set aside by an ordinance adopted November 15, Year 2, for a new fire station | \$300,000 |
+| Set aside by an ordinance adopted December 10, Year 2, that commits the general fund's Year 2 excess of revenues over expenditures to park improvements; the amount was determined when the books were closed in February, Year 3 | 120,000 |
+| Earmarked by the finance director, under authority delegated by the council, for software upgrades | 80,000 |
+| Set aside by an ordinance adopted January 20, Year 3, for a library roof | 200,000 |
+
+What amount should Bear City report as committed fund balance in its December 31, Year 2, general fund balance sheet?
+
+- \$300,000
+  > This leaves out the park amount because its size was not known until February. The formal action must come before year-end, but the amount may be determined afterward, so the \$120,000 is committed.
+- [o] \$420,000
+  > The fire station (\$300,000) and the park improvements (\$120,000), both committed by ordinances the council adopted before year-end.
+- \$500,000
+  > This adds the finance director's \$80,000 earmark. An official's earmark expresses intent, so it is assigned; only formal action of the council creates a commitment.
+- \$620,000
+  > This adds the library roof. The council adopted that ordinance after year-end, so at December 31, Year 2, the \$200,000 is not yet committed.
+
+Committed fund balance is constrained by formal action of the highest level of decision-making authority, taken before year-end. The amount may be determined later, as long as the action itself comes first. Both the November and the December ordinances qualify: \$300,000 + \$120,000 = \$420,000. The finance director's earmark is assigned fund balance, and the library roof amount is still unassigned at December 31, Year 2, because the council acted after year-end.
+
+</MultipleChoice>
+
+### Assigned {/* #assigned */}
 
 Assigned fund balance reflects the government's **intent** to use resources for a specific purpose, where the intent falls short of a restriction or commitment. The intent can be expressed by the governing body itself or by a body or official it has delegated authority to, such as a finance committee or the finance director. No formal ordinance is needed. Two common sources of assigned fund balance:
 
@@ -47,7 +77,34 @@ Assigned fund balance reflects the government's **intent** to use resources for 
 
 In governmental funds other than the General Fund, assigned also serves as the residual: whatever is not nonspendable, restricted, or committed is assigned to the purpose of that fund.
 
-### Unassigned
+<MultipleChoice>
+
+Panda Township's general fund reports total fund balance of \$3,000,000 at June 30, Year 2. The township board is its highest level of decision-making authority. The fund balance relates to the following items, among others:
+
+| Item | Amount |
+|---|--:|
+| Supplies inventory | \$60,000 |
+| Outstanding purchase orders for general operating supplies | 90,000 |
+| Amount the finance director, under authority delegated by the board, set aside for software upgrades | 150,000 |
+| Existing fund balance used in the Year 3 budget, adopted in June, Year 2, to cover the projected excess of expenditures over revenues | 250,000 |
+| Amount set aside by ordinance of the board for a new fire station | 400,000 |
+
+What amount should Panda report as assigned fund balance in its June 30, Year 2, general fund balance sheet?
+
+- \$240,000
+  > This leaves out the \$250,000 of fund balance appropriated in the Year 3 budget. Using existing fund balance to cover a projected deficit in next year's budget is an assignment, up to the amount of the projected deficit.
+- \$400,000
+  > This leaves out the \$90,000 of outstanding encumbrances. GASB 54 has no separate encumbrance classification, and encumbrances of ordinary general fund resources are usually reported as assigned.
+- [o] \$490,000
+  > The encumbrances (\$90,000), the finance director's earmark (\$150,000), and the fund balance appropriated in the Year 3 budget (\$250,000).
+- \$890,000
+  > This adds the \$400,000 the board set aside by ordinance. Formal action by the highest level of decision-making authority makes that amount committed, not assigned.
+
+Assigned fund balance reflects an intent to use resources for a specific purpose, expressed by the governing body or by an official it has authorized, that falls short of a restriction or commitment. The encumbrances, the finance director's earmark, and the fund balance used to balance next year's budget all qualify: \$90,000 + \$150,000 + \$250,000 = \$490,000. The inventory is nonspendable, and the fire station amount is committed because the board acted by ordinance.
+
+</MultipleChoice>
+
+### Unassigned {/* #unassigned */}
 
 Unassigned fund balance is the residual classification for the **General Fund**: everything not placed in another classification.
 
@@ -59,7 +116,7 @@ Only the **General Fund** reports a **positive** unassigned fund balance. Anothe
 
 ---
 
-## Spending Order
+## Spending Order {/* #spending-order */}
 
 When an expenditure qualifies for more than one classification, which resources are used first? The answer comes in two steps.
 
@@ -68,9 +125,34 @@ When an expenditure qualifies for more than one classification, which resources 
 
 A government may adopt a different policy, for example spending unassigned before assigned. If an exam question states a policy, follow it; if it does not, assume restricted first and then the GASB 54 default. Either way, the policy is disclosed in the notes.
 
+<MultipleChoice>
+
+At January 1, Year 2, Bear City's general fund holds the following amounts for park improvements, along with \$900,000 of unassigned fund balance:
+
+| Source | Amount |
+|---|--:|
+| Unspent state grant, restricted to park improvements | \$40,000 |
+| Committed to park improvements by council ordinance | 120,000 |
+| Assigned to park improvements by the finance director | 50,000 |
+
+The city's policy is to spend restricted amounts first when restricted and unrestricted resources are both available. It has no policy on the order in which unrestricted amounts are spent. During Year 2, the general fund spends \$190,000 on park improvements and has no other activity for that purpose. What amounts should Bear City report as assigned and committed fund balance for park improvements, respectively, at December 31, Year 2?
+
+- \$0; \$0
+  > This spends the committed and assigned amounts before the grant, which leaves part of the grant unspent. The city's policy is to use restricted resources first.
+- \$0; \$20,000
+  > This spends assigned amounts before committed ones. With no policy of its own, the city follows the GASB 54 default: committed first, then assigned, then unassigned.
+- [o] \$20,000; \$0
+  > The grant (\$40,000) goes first under the city's policy, then all \$120,000 of committed fund balance, then \$30,000 of the assigned amount, leaving \$20,000 assigned.
+- \$50,000; \$120,000
+  > This spends unassigned fund balance before the committed and assigned amounts. The GASB 54 default spends the more constrained unrestricted amounts first.
+
+The city's policy puts restricted resources first, so the \$40,000 grant is spent first. Because the city has no policy for unrestricted amounts, the GASB 54 default applies to them: committed, then assigned, then unassigned. The remaining \$150,000 uses all \$120,000 of committed fund balance and \$30,000 of the assigned amount. At year-end, \$20,000 remains assigned to park improvements, nothing remains committed, and unassigned fund balance is still \$900,000.
+
+</MultipleChoice>
+
 ---
 
-## Fund Balance by Fund Type
+## Fund Balance by Fund Type {/* #fund-balance-by-fund-type */}
 
 | Fund type | Classifications typically used |
 |---|---|
@@ -82,7 +164,7 @@ A government may adopt a different policy, for example spending unassigned befor
 
 ---
 
-## Stabilization Arrangements
+## Stabilization Arrangements {/* #stabilization-arrangements */}
 
 Many governments keep a "rainy day" amount for emergencies or revenue shortfalls. GASB 54 classifies it by the source of the constraint, but it sets a high bar for anything other than unassigned.
 
@@ -92,11 +174,28 @@ Many governments keep a "rainy day" amount for emergencies or revenue shortfalls
 | Set by formal action of the highest decision-making authority, with specific circumstances for its use that are not expected to occur routinely | **Committed** |
 | Does not meet the criteria for restricted or committed | **Unassigned** (in the General Fund) |
 
-The last row is the one candidates miss. A stabilization amount that is only informally earmarked, or whose conditions for use are routine, is **not** assigned. It stays in unassigned fund balance.
+The last row is the one candidates miss. A stabilization amount that is only informally earmarked, or whose conditions for use are routine, is **not** assigned. It stays in unassigned fund balance. GASB 54 gives an example of a routine condition: an arrangement that lets the government use the money to offset an anticipated revenue shortfall does not qualify as committed, even if the governing body created it by ordinance, because budget shortfalls can be expected to occur routinely. By contrast, a specific condition that is not expected to recur routinely, such as a declared emergency, can support a commitment.
+
+<MultipleChoice>
+
+Bear City's council, its highest level of decision-making authority, adopted an ordinance that sets aside \$1,000,000 of general fund balance as a budget stabilization amount. The ordinance allows the council to use the money in any year in which budgeted revenues fall short of budgeted expenditures. No outside party, constitutional provision, or enabling legislation requires the set-aside. How should Bear City classify the \$1,000,000 in its general fund balance sheet?
+
+- Restricted
+  > Restricted fund balance requires a constraint imposed by outside parties or by a constitution or enabling legislation. The council's own ordinance does not qualify.
+- Committed
+  > Formal action alone is not enough for a stabilization amount. It is committed only if it may be used in specific circumstances that are not expected to occur routinely, and budget shortfalls occur routinely.
+- Assigned
+  > GASB 54 does not allow a stabilization amount that fails the committed criteria to be reported as assigned. In the general fund it is unassigned.
+- [o] Unassigned
+  > A stabilization amount that meets neither the restricted nor the committed criteria is reported as unassigned in the general fund. Money usable whenever the budget does not balance is not set aside for a non-routine circumstance.
+
+GASB 54 classifies stabilization amounts by the source of the constraint, but it sets a high bar for committed: formal action of the highest level of decision-making authority, and specific circumstances for using the money that are not expected to occur routinely. A gap between budgeted revenues and budgeted expenditures can arise in any year, so the ordinance does not create a commitment, despite being formal action. With no outside or legal restriction, the \$1,000,000 remains part of unassigned fund balance in the general fund.
+
+</MultipleChoice>
 
 ---
 
-## Journal Entries for Reclassifications
+## Journal Entries for Reclassifications {/* #journal-entries-for-reclassifications */}
 
 Reclassifying fund balance moves amounts between classifications. It never involves revenues or expenditures, and it never changes total fund balance.
 
@@ -130,7 +229,7 @@ Cr. Fund Balance (Nonspendable)[e] 75,000
 
 ---
 
-## Comprehensive Example
+## Comprehensive Example {/* #comprehensive-example */}
 
 **Panda Township General Fund, June 30, 20X5.** Total fund balance is \$4,200,000. The township has the following items:
 
@@ -161,7 +260,7 @@ A good method for any fund balance question: start with the total, pull out the 
 
 ---
 
-## Fund Balance vs. Net Position
+## Fund Balance vs. Net Position {/* #fund-balance-vs-net-position */}
 
 Fund balance (governmental funds) and net position (government-wide) are different measures.
 
@@ -172,3 +271,34 @@ Fund balance (governmental funds) and net position (government-wide) are differe
 | **Components** | Nonspendable, restricted, committed, assigned, unassigned | Net investment in capital assets, restricted, unrestricted |
 
 Committed and assigned fund balance have no counterpart in net position. Constraints imposed by the government's own governing body are not restrictions, so in the government-wide statements those amounts are part of **unrestricted** net position. See [Net Position and Components](net-position-and-components.md). The required reconciliation from total governmental fund balances to governmental activities net position is covered in [Deriving Government-Wide Financial Statements](deriving-government-wide-financial-statements.md).
+
+Nonspendable fund balance splits between the two. Inventory and prepaid items are nonspendable only because of their form; no outside party restricts them, so they are part of unrestricted net position. The principal of a permanent fund must be kept intact under the terms of a donor or a law, so it is restricted net position, reported as **nonexpendable**.
+
+<MultipleChoice>
+
+At December 31, Year 2, Bear City's governmental funds report the following fund balances:
+
+| Fund and classification | Amount |
+|---|--:|
+| General fund: nonspendable (supplies inventory) | \$50,000 |
+| General fund: restricted (unspent federal grant) | 200,000 |
+| General fund: committed by council ordinance | 300,000 |
+| General fund: assigned by the finance director | 100,000 |
+| General fund: unassigned | 600,000 |
+| Permanent fund: nonspendable (principal that must be kept intact) | 500,000 |
+| Permanent fund: restricted (earnings available for cemetery care) | 30,000 |
+
+Ignore capital assets, long-term liabilities, and other reconciling items. What amount of these resources should Bear City report as unrestricted net position of governmental activities in its December 31, Year 2, government-wide statement of net position?
+
+- \$600,000
+  > This counts only unassigned fund balance. The committed and assigned amounts and the supplies inventory carry no external restriction either, so they are unrestricted net position too.
+- \$750,000
+  > This treats the committed amount as restricted because the council acted by ordinance. A constraint the government imposes on itself, and can remove, is not a restriction of net position.
+- \$1,000,000
+  > This treats all nonspendable fund balance as restricted, including the inventory. Inventory is nonspendable only because of its form; only the permanent fund principal is restricted.
+- [o] \$1,050,000
+  > The inventory (\$50,000), committed (\$300,000), assigned (\$100,000), and unassigned (\$600,000) amounts carry no external restriction.
+
+Of the \$1,780,000 of total fund balance, restricted net position is the grant (\$200,000), the permanent fund principal (\$500,000, nonexpendable), and the permanent fund's earnings (\$30,000), or \$730,000. Everything else is unrestricted: \$1,780,000 - \$730,000 = \$1,050,000. Committed and assigned fund balance have no counterpart in net position, and nonspendable fund balance is restricted only when an outside party or a law requires the resources to be kept intact.
+
+</MultipleChoice>

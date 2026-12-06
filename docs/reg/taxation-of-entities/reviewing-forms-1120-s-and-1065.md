@@ -1,10 +1,14 @@
+---
+uid: reg-reviewing-forms-1120-s-and-1065
+---
+
 # Review Exercise: Forms 1120-S and 1065
 
 The REG blueprint does not stop at computing ordinary business income. For both the S corporation and the partnership, it asks you to **review** a prepared return against its source data, decide whether each item is correctly classified as ordinary business income, separately stated, or nondeductible, and **resolve the discrepancies flagged by automated diagnostic and validation checks**. That is the work a reviewer does at a firm, and a task-based simulation can hand you a draft return, a trial balance, and a list of software messages and ask what is wrong.
 
 This chapter starts with how to work a diagnostic message and a one-page classification reference. Then come two exercises: an S corporation on Form 1120-S and a partnership on Form 1065, each for tax year 2026, each with source data, a draft return, the messages the software raised, and a worked solution. A short checklist and exam tips close the chapter. The rules themselves are taught in [S Corporation](./s-corporation.md), [General Partnership](./general-partnership.md), [Book-Tax Differences](./book-tax-differences.md), and [Pass-Through Entity Reporting](../taxation-of-individuals/pass-through-entity-reporting.md); this chapter applies them.
 
-## How to work a diagnostic message
+## How to work a diagnostic message {/* #how-to-work-a-diagnostic-message */}
 
 Tax software runs two kinds of checks after a return is prepared. **Validation checks** test whether the return agrees with itself: Schedule M-1 reconciles book income to the return's income total (Schedule K, line 18 on Form 1120-S, or the Analysis of Net Income (Loss) on Form 1065), the Schedule L balance sheet balances, the Schedules K-1 add up to Schedule K, and the owners' percentages total 100%. Software often treats a failed validation check as an error that must be cleared before the return can be filed electronically. **Diagnostics** are review notes that flag a likely misclassification, usually because an account description or input code looks out of place, such as a charitable contribution among other deductions. Both kinds of message tell you where to look. Neither tells you the answer.
 
@@ -17,7 +21,41 @@ Work every message the same way:
 
 The one thing a reviewer never does is make the message go away without fixing its cause: overriding a computed amount, plugging Schedule M-1 with an unexplained "other" item, or suppressing the message. A message that disappears because the return was forced to agree is still a wrong return.
 
-## Classification reference
+<MultipleChoice>
+
+A reviewer runs the checks on a draft 2026 Form 1120-S. One message reports that Schedule M-1, line 8, which the preparer built from the book-tax workpaper, is \$7,000 higher than Schedule K, line 18. Which response is most appropriate?
+
+- Add a \$7,000 "other" reconciling item to Schedule M-1
+  > A plug makes the schedules agree without explaining the difference, so whatever caused it stays in the return.
+- Override Schedule K, line 18, so that it equals Schedule M-1
+  > Overriding a computed amount hides the problem rather than fixing it. Line 18 is computed from the return's inputs, and one of those inputs is probably wrong.
+- [o] Trace the \$7,000 to the source data and correct its cause
+  > The size of the difference points to the error. Find the item that produced it, classify it correctly, fix the input, and rerun the checks.
+- Suppress the message, since Schedule M-1 is only a reconciliation
+  > The reconciliation is only a check, but the difference it found signals an error in the return itself, such as a nondeductible item deducted on page 1, which misstates what the shareholders report.
+
+A reconciliation message tells the reviewer where to look, not what the answer is. The reviewer reads the message, traces the \$7,000 to the trial balance or source documents, classifies the item, corrects the input, and reruns the checks. A difference of this kind often means a nondeductible item, such as a penalty, was deducted on page 1. Plugging, overriding, or suppressing makes the message go away but leaves a wrong return.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+A reviewer sorts the messages raised on a draft 2026 Form 1065 into validation checks and diagnostics. Which of the following messages is a diagnostic rather than a validation check?
+
+- Schedule L total assets do not equal total liabilities and capital
+  > A balance sheet that does not balance means the return disagrees with itself, which is what a validation check tests.
+- The Schedules K-1, box 1, do not add up to Schedule K, line 1
+  > Comparing the K-1s with Schedule K tests whether the return agrees with itself, so this is a validation check.
+- The partners' ending profit percentages total 110%
+  > Percentages that do not total 100% are an internal inconsistency, which a validation check catches.
+- [o] Other deductions include an account described as partner draws
+  > This message flags a likely misclassification from an account description. The return may still agree with itself, so this is a diagnostic.
+
+Validation checks test whether the return agrees with itself: Schedule M-1 against the income total, Schedule L against itself, the K-1s against Schedule K, and the owners' percentages against 100%. Software often requires them to be cleared before the return can be filed electronically. Diagnostics read the inputs and flag items that look out of place, such as an account named partner draws among the deductions. A return can pass every validation check and still deduct the draws, which is why the diagnostics, and the reviewer's own reading of the source data, matter.
+
+</MultipleChoice>
+
+## Classification reference {/* #classification-reference */}
 
 Ordinary business income is the net of items that every owner treats the same way. Anything that can affect owners differently is separately stated on Schedule K, and nondeductible expenses are reported so the owners can reduce basis. The line numbers below follow the current forms; the IRS renumbers lines from time to time, so on the exam, use the form excerpt you are given.
 
@@ -37,13 +75,196 @@ Ordinary business income is the net of items that every owner treats the same wa
 
 Three rules need particular care in 2026. Business meals with clients remain **50%** deductible, entertainment is not deductible, and meals an employer provides on its premises for its own convenience are **not deductible at all** starting in 2026 (§274(o)), even though employees still exclude them from income. An S corporation or partnership takes **no charitable deduction** of its own, so the 10% cap and the new 1% floor that limit a [C corporation's](./c-corporation.md#charitable-contributions) deduction do not apply to it; each owner applies his or her own individual limits, including the 0.5%-of-AGI floor for itemizers described in [Adjustments and Deductions](../taxation-of-individuals/adjustments-and-deductions.md). And **§179** expense is separately stated because its dollar limit (\$2,560,000 for 2026, phased out above \$4,090,000) and business income limit apply again at the owner level, while **bonus depreciation** has no owner-level limit and stays in ordinary business income. See [Cost Recovery, Depreciation, and Amortization](../property-transactions/cost-recovery-depreciation-and-amortization.md) for both.
 
+Payments that benefit the owners need the same care. Health insurance premiums a partnership pays for a partner are **guaranteed payments**: deducted on page 1, line 10, and reported to that partner on Schedule K, line 4a. An S corporation that pays premiums for a more-than-2% shareholder includes them in the shareholder's W-2 wages. Either way the premiums stay in ordinary business income; what a reviewer checks is that they are reported as the owner's compensation rather than buried in other deductions.
+
+<MultipleChoice>
+
+Kodiak Partners, a general partnership, is preparing its 2026 Form 1065. Which of the following items belongs in ordinary business income on page 1 rather than being separately stated on Schedule K?
+
+- Gain on sale of land used in the business for five years
+  > Land used in a business and held more than one year is §1231 property. The gain goes on Form 4797 and Schedule K, where each partner nets it with his or her own §1231 items.
+- Interest earned on the partnership's business savings account
+  > Interest is portfolio income, separately stated on Schedule K, even when it is earned on the business's own cash.
+- Section 179 expense on equipment placed in service this year
+  > Section 179 expense is separately stated because its dollar limit and business income limit apply again at the partner level.
+- [o] Bonus depreciation on equipment placed in service this year
+  > Bonus depreciation is a depreciation method applied at the partnership level with no partner-level limit, so it is deducted on page 1 with regular depreciation.
+
+An item is separately stated when it can affect partners differently: §1231 gains and losses, portfolio income such as interest, and §179 expense, which partners limit on their own returns. Bonus depreciation has no partner-level limit, so it stays in ordinary business income, which is why a diagnostic flagging it can be cleared with a note rather than a change.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Partners' draft 2026 Form 1065 deducts each of the following in full among other deductions on page 1:
+
+| Expense | Amount |
+|---|---:|
+| Meals with clients | \$12,000 |
+| Meals served to employees in its on-premises cafeteria for the partnership's convenience | 5,000 |
+| Season tickets to basketball games used to entertain clients | 3,000 |
+
+What amounts should Polar deduct on page 1 and report as nondeductible expenses on Schedule K, line 18c, respectively?
+
+- [o] \$6,000; \$14,000
+  > Half of the client meals (\$6,000) is deductible. The other half, all of the on-premises meals, and all of the entertainment (\$6,000 + \$5,000 + \$3,000) are nondeductible.
+- \$7,500; \$12,500
+  > This deducts half of the entertainment. Entertainment has been wholly nondeductible since 2018, even when clients attend.
+- \$8,500; \$11,500
+  > This deducts half of the on-premises meals, the rule before 2026. Starting in 2026, meals an employer provides on its premises for its own convenience are not deductible at all.
+- \$10,000; \$10,000
+  > This applies the 50% limit to all three. Only the client meals are 50% deductible in 2026; the entertainment and the on-premises meals are fully nondeductible.
+
+In 2026, business meals with clients remain 50% deductible, entertainment is not deductible, and meals an employer provides on its premises for its own convenience are not deductible either (§274(o)). Polar deducts \$6,000 on page 1 and reports \$6,000 + \$5,000 + \$3,000 = \$14,000 on Schedule K, line 18c, where it reduces the partners' bases. Moving the \$14,000 increases ordinary business income by the same amount and, unlike moving a separately stated item, also changes the total that Schedule M-1 reconciles to.
+
+</MultipleChoice>
+
+## Other review points {/* #other-review-points */}
+
+A few checks come up on almost every pass-through return, whatever the industry: whether each owner's share was allocated for the right part of the year, whether the equity schedules roll forward, whether the return needed its balance sheet schedules at all, and whether it was filed on time.
+
+### Allocations when ownership changes {/* #allocations-when-ownership-changes */}
+
+An S corporation allocates every item **per share, per day**: each item for the year is spread evenly over the days of the year, and each day's amount over the shares outstanding that day. A shareholder who sells stock is treated as owning it on the day of the sale, and the buyer from the next day. If a shareholder's entire interest ends during the year, the corporation may instead elect, with the consent of the affected shareholders (the seller and the buyer), to close its books on the day of the sale and allocate to each period the income actually earned in it. A partnership whose partners' interests change during the year closes its books at the change unless the partners agree to prorate the year's items instead.
+
+The software allocates by the percentages entered, so the reviewer checks them against the stock ledger or the partnership agreement and the date of every transfer. A K-1 that gives a buyer a full year's share of income earned before the purchase is a common error.
+
+<MultipleChoice>
+
+Grizzly Inc., a calendar-year S corporation, has 1,000 shares outstanding throughout 2026. Dana owned 400 shares until she sold all of them to Lee on April 30, 2026, so for 2026 Dana is treated as holding them for 120 days and Lee for 245 days of the 365-day year. Grizzly's 2026 ordinary business income is \$365,000, of which \$100,000 was earned through April 30. Grizzly did not elect to close its books. What amount of ordinary business income should Dana's 2026 Schedule K-1 report?
+
+- \$40,000
+  > This allocates the \$100,000 actually earned through April 30, which is the result of electing to close the books. Grizzly made no election, so income is allocated per share, per day.
+- [o] \$48,000
+  > Income is \$365,000 ÷ 365 = \$1,000 a day, or \$1 per share per day. Dana's 400 shares for 120 days give \$1 × 400 × 120.
+- \$98,000
+  > This is Lee's share, for the 245 days after the sale. Dana is allocated income only for the days she held the shares, including the day of the sale.
+- \$146,000
+  > This is a full year's 40% share, which would go to someone who held 400 shares all year. Neither Dana nor Lee did.
+
+Without an election to close the books, each item is allocated per share, per day. Grizzly's \$365,000 is \$1,000 a day, or \$1 per share per day across 1,000 shares. Dana held 400 shares for 120 days, including the day of the sale, so her K-1 reports \$48,000, and Lee's reports \$1 × 400 × 245 = \$98,000. Had Dana, Lee, and Grizzly elected to close the books on April 30, Dana would have been allocated 40% of the \$100,000 earned through that day.
+
+</MultipleChoice>
+
+### Schedule M-2 and the accumulated adjustments account {/* #schedule-m-2-and-the-accumulated-adjustments-account */}
+
+Schedule M-2 of Form 1120-S rolls forward the S corporation's **accumulated adjustments account (AAA)** and its other equity accounts. AAA starts the year at last year's ending balance. It increases by ordinary business income and separately stated income items, except tax-exempt income, which goes to the other adjustments account instead. It decreases by losses and deductions, including separately stated ones such as §179 expense and charitable contributions, and by nondeductible expenses other than those related to tax-exempt income. Distributions come last, and they can reduce AAA to zero but not below it. (In a year when losses and deductions exceed income, the distributions are taken into account before that net decrease.) A reviewer ties the schedule to Schedule K: the year's income and deductions should match, and the distributions should equal Schedule K, line 16d. The full rules, including why AAA matters for a corporation with earnings and profits from C corporation years, are in [S Corporation](./s-corporation.md#accumulated-adjustments-account-aaa).
+
+<MultipleChoice>
+
+Panda Industries has been an S corporation since it was formed. Its AAA was \$50,000 on January 1, 2026. Its 2026 Schedule K shows the following:
+
+| Item | Amount |
+|---|---:|
+| Ordinary business income | \$40,000 |
+| Net long-term capital gain | 10,000 |
+| Tax-exempt interest | 6,000 |
+| Nondeductible penalties | 4,000 |
+| Section 179 deduction | 12,000 |
+| Distributions | 70,000 |
+
+What amount should Panda report as AAA at December 31, 2026, on Schedule M-2?
+
+- [o] \$14,000
+  > \$50,000 + \$40,000 + \$10,000 - \$4,000 - \$12,000 = \$84,000 before distributions, less the \$70,000 distributed.
+- \$18,000
+  > This leaves out the nondeductible penalties. Nondeductible expenses reduce AAA, just as deductions do.
+- \$20,000
+  > This adds the tax-exempt interest. Tax-exempt income increases stock basis and the other adjustments account, not AAA.
+- \$26,000
+  > This leaves out the §179 deduction. Separately stated deductions reduce AAA as well as ordinary deductions do.
+
+AAA increases by all income items except tax-exempt income and decreases by all deductions, separately stated or not, and by nondeductible expenses. Before distributions, Panda's AAA is \$50,000 + \$40,000 + \$10,000 - \$4,000 - \$12,000 = \$84,000. The \$70,000 distribution, which does not exceed that amount, reduces it to \$14,000. The \$6,000 of tax-exempt interest goes to the other adjustments account.
+
+</MultipleChoice>
+
+### Partners' capital accounts {/* #partners-capital-accounts */}
+
+Each partner's Schedule K-1, item L, reports the partner's capital account on the **tax basis**: beginning capital, plus cash and the adjusted basis of property contributed (less any liabilities the partnership assumed with it), plus the partner's share of the year's income, including tax-exempt income, minus the partner's share of losses and deductions, including nondeductible expenses, minus cash distributed and the partnership's basis in any property distributed. Fair market values do not enter it.
+
+Tax capital is not outside basis. Outside basis also includes the partner's share of partnership liabilities, so for most partners the two differ by about that share. That is also why a partner's tax capital account can be negative while outside basis, which never goes below zero, is positive: deductions financed with partnership debt reduce capital, but the debt keeps adding to basis.
+
+<MultipleChoice>
+
+Jordan's tax capital account in Kodiak Partners was \$50,000 on January 1, 2026. During 2026, Jordan contributed equipment with an adjusted basis of \$20,000 and a fair market value of \$32,000, not subject to any liability. His Schedule K-1 shows a \$30,000 share of ordinary business income, \$2,000 of tax-exempt interest, \$1,000 of nondeductible expenses, and \$25,000 of cash distributions, and his share of partnership liabilities rose from \$40,000 to \$55,000. What ending capital account should Jordan's K-1 report in item L?
+
+- \$74,000
+  > This leaves out the tax-exempt interest. Tax capital includes every income item, taxable or not, just as outside basis does.
+- [o] \$76,000
+  > \$50,000 + \$20,000 basis of the equipment + \$30,000 + \$2,000 - \$1,000 - \$25,000.
+- \$88,000
+  > This records the equipment at its \$32,000 fair market value, as a book capital account would. The tax basis method uses the equipment's \$20,000 adjusted basis.
+- \$91,000
+  > This adds the \$15,000 increase in Jordan's share of liabilities. Liabilities are part of outside basis but not of the tax capital account.
+
+The tax capital account starts at \$50,000, increases by the \$20,000 adjusted basis of the equipment and by Jordan's \$32,000 share of income (\$30,000 taxable and \$2,000 tax-exempt), and decreases by his \$1,000 of nondeductible expenses and the \$25,000 distributed: \$76,000. The increase in his liability share raises his outside basis but leaves tax capital alone. The difference between the two, Jordan's share of liabilities, is what a reviewer expects to see.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On December 31, 2026, Sarah's Schedule K-1 from Grizzly Partners reports a tax capital account of negative \$30,000, and her own records show an outside basis of \$45,000. She has not bought or inherited any part of her interest. Which of the following most likely explains the difference?
+
+- Her share of tax-exempt income, which only basis includes
+  > Tax-exempt income increases both outside basis and the tax capital account, so it does not explain a difference between them.
+- Distributions to her, which reduce only her capital account
+  > Distributions reduce outside basis as well as the capital account, so they do not explain a difference between them.
+- Property she contributed, which capital records at fair value
+  > The tax capital account records contributed property at its adjusted basis, the same amount that enters outside basis.
+- [o] Her share of partnership debt, which only basis includes
+  > Outside basis includes Sarah's share of partnership liabilities, and the tax capital account does not. A \$75,000 share would explain the whole difference.
+
+Outside basis and the tax capital account move together for contributions, income, deductions, and distributions. The main item in one but not the other is the partner's share of partnership liabilities, which adds to outside basis only. Sarah's figures differ by \$45,000 - (-\$30,000) = \$75,000, consistent with a \$75,000 share of the partnership's debt. A negative capital account is not an error; it usually means deductions or distributions were financed with partnership borrowing.
+
+</MultipleChoice>
+
+### Small returns, due dates, and late filing {/* #small-returns-due-dates-and-late-filing */}
+
+Form 1120-S and Form 1065 are due on the 15th day of the 3rd month after the tax year ends, March 15 for a calendar year, and Form 7004 extends the due date by six months. Some returns can skip the balance sheet schedules. An S corporation whose total receipts for the year and total assets at year end are both under \$250,000 need not complete Schedules L and M-1. A partnership may skip Schedules L, M-1, and M-2, and item L of the K-1s, only if it meets all four conditions in Schedule B: total receipts under \$250,000, total assets at year end under \$1 million, Schedules K-1 filed and furnished to the partners on time, and no requirement to file Schedule M-3.
+
+A partnership or S corporation that files late, or files a return missing required information, owes a penalty for each month or part of a month the failure continues, up to 12 months, multiplied by the number of persons who were partners or shareholders at any time during the year. The base amount, \$195 per person per month in the statute, is indexed for inflation. The penalty applies even though the entity owes no income tax, and only reasonable cause excuses it.
+
+<MultipleChoice>
+
+Bear Co., an S corporation, and Polar Partners, a partnership, each have 2026 total receipts of \$220,000 and total assets of \$600,000 at year end. Polar will file its return and furnish its K-1s on time, and neither entity is required to file Schedule M-3. Must Bear and Polar complete Schedule L on their 2026 returns, respectively?
+
+- Not required; not required
+  > This applies the partnership's \$1 million asset test to Bear. An S corporation may skip Schedule L only if its total assets, as well as its receipts, are under \$250,000.
+- Not required; required
+  > This reverses the two tests. The S corporation test uses \$250,000 for assets, and the partnership test uses \$1 million.
+- [o] Required; not required
+  > Bear's \$600,000 of assets is \$250,000 or more, so it completes Schedule L. Polar meets all four partnership conditions, including assets under \$1 million.
+- Required; required
+  > This applies the \$250,000 asset test to Polar. A partnership's asset limit is \$1 million, so with timely K-1s and no Schedule M-3, Polar may skip Schedule L.
+
+The two forms use different tests. An S corporation skips Schedules L and M-1 only when both total receipts and year-end total assets are under \$250,000; Bear's assets are \$600,000, so it must complete them. A partnership skips Schedules L, M-1, and M-2 when its receipts are under \$250,000, its year-end assets are under \$1 million, its K-1s are timely, and it does not file Schedule M-3. Polar meets all four, so Schedule L is optional for it.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Partners, a calendar-year partnership, had four partners on January 1, 2026, and admitted a fifth partner on July 1, 2026. It requested no extension and filed its complete 2026 Form 1065 on May 20, 2027, with no reasonable cause for the delay. Assume the late filing penalty is \$250 for each partner for each month or part of a month. What is Grizzly's penalty, if any?
+
+- \$0
+  > The partnership owes no income tax, but the late filing penalty does not depend on tax due. It is a fixed amount for each partner for each month.
+- \$2,500
+  > This counts only full months late. The penalty applies to each month or part of a month, so the five days after May 15 count as a third month.
+- \$3,000
+  > This counts only the four partners at the start of the year. The penalty counts everyone who was a partner at any time during the year, which is five.
+- [o] \$3,750
+  > The return was due March 15, 2027, and was late for two full months and part of a third. Five partners × 3 months × \$250 = \$3,750.
+
+A Form 1065 for a calendar year is due March 15. Filed on May 20 with no extension, Grizzly's return was late from March 16 to May 20: two full months and part of a third, which counts as a month. Everyone who was a partner at any time during 2026 counts, so the penalty is 5 × 3 × \$250 = \$3,750. A six-month extension on Form 7004, filed by March 15, would have avoided it.
+
+</MultipleChoice>
+
 ---
 
-## Exercise 1: Cub Supply Inc. (Form 1120-S)
+## Exercise 1: Cub Supply Inc. (Form 1120-S) {/* #exercise-1-cub-supply-inc-form-1120-s */}
 
 Cub Supply Inc. is a calendar-year wholesale distributor of camping gear. It has been an S corporation since it was formed, so it has no accumulated earnings and profits. It owns its warehouse. Dana owns 60% of the stock and serves as president; Taylor owns 40% and serves as vice president of sales. Both work in the business full time.
 
-### Source data
+### Source data {/* #source-data */}
 
 | Income statement for 2026 (books) | Amount |
 |---|---:|
@@ -76,7 +297,7 @@ Notes from the client file:
 7. Cash distributions were \$100,000: \$60,000 to Dana and \$40,000 to Taylor.
 8. The postclosing balance sheet shows total assets of \$1,200,000, liabilities of \$300,000, capital stock of \$20,000, and retained earnings of \$880,000 (beginning retained earnings were \$747,000).
 
-### Draft return
+### Draft return {/* #draft-return */}
 
 | Draft Form 1120-S, page 1 | Amount |
 |---|---:|
@@ -104,7 +325,7 @@ Notes from the client file:
 | Schedule M-1, line 8 (prepared from the book-tax workpaper) | \$190,000 |
 | Schedule L, line 24, retained earnings at year end | \$747,000 |
 
-### Messages raised by the software
+### Messages raised by the software {/* #messages-raised-by-the-software */}
 
 | No. | Message |
 |---|---|
@@ -118,7 +339,7 @@ Notes from the client file:
 
 Before reading the solution, work each message: find its cause in the source data, decide where the item belongs, and compute the corrected ordinary business income and Schedule K.
 
-### Solution
+### Solution {/* #solution */}
 
 **Message 1: capital gain in ordinary income.** Note 1 shows publicly traded stock held three years as an investment, a capital asset, so the \$18,000 is a long-term capital gain. It comes off line 5 and goes to Schedule D (Form 1120-S) and Schedule K, line 8a, where each shareholder nets it with his or her own capital gains and losses and taxes it at preferential rates. Ordinary business income **decreases \$18,000**.
 
@@ -170,13 +391,56 @@ Line 18 is now \$220,000 + \$4,000 + \$18,000 - \$40,000 - \$12,000 = **\$190,00
 
 The accumulated adjustments account rises by \$78,000 under both the draft and the corrected return (\$178,000 of income less deductions and nondeductible expenses, minus \$100,000 of distributions), because nondeductible expenses reduce AAA just as deductions do. The corrections change the character of what each shareholder reports, not the total.
 
+<MultipleChoice>
+
+A reviewer is checking the draft 2026 Form 1120-S of Honey Security, an S corporation that has always been an S corporation. The draft shows ordinary business income of \$300,000. The reviewer finds four errors:
+
+| Item in the draft | Amount |
+|---|---:|
+| Cash charitable contributions deducted as other deductions | \$20,000 |
+| Long-term capital gain on investment stock included in other income | 15,000 |
+| Meals with customers deducted in full | 8,000 |
+| Cash distributions to shareholders deducted as salaries and wages | 50,000 |
+
+Every other item in the draft is correct. What is Honey Security's corrected ordinary business income?
+
+- \$309,000
+  > This leaves the \$50,000 of distributions deducted. A distribution is not compensation and is never deductible; it goes on Schedule K, line 16d.
+- \$339,000
+  > This leaves the \$20,000 of contributions on page 1. An S corporation takes no charitable deduction; contributions are separately stated so each shareholder applies his or her own limits.
+- \$355,000
+  > This leaves the customer meals deducted in full. Only half, \$4,000, is deductible; the other \$4,000 is a nondeductible expense on Schedule K, line 16c.
+- [o] \$359,000
+  > \$300,000 + \$20,000 contributions + \$4,000 nondeductible meals + \$50,000 distributions - \$15,000 capital gain.
+
+Each correction moves an item off page 1: add back the \$20,000 of contributions (separately stated), the nondeductible half of the meals (\$4,000), and the \$50,000 of distributions (not deductible), and remove the \$15,000 capital gain (separately stated). Corrected ordinary business income is \$300,000 + \$20,000 + \$4,000 + \$50,000 - \$15,000 = \$359,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Software flags the draft 2026 Form 1120-S of Bear Co., an S corporation: distributions are reported on Schedule K, line 16d, but compensation of officers on line 7 is zero. Bear's two shareholders are its only officers and work in the business full time. The payroll records show no wages paid to either of them in 2026; instead they took \$180,000 of cash distributions. What should the reviewer do?
+
+- [o] Raise the reasonable compensation issue with the client
+  > The return reports what happened, but the IRS can recharacterize distributions as wages subject to employment taxes. The client needs to know, and to run payroll for the owners in the future.
+- Reclassify part of the distributions as wages on line 7
+  > Wages are compensation paid through payroll, with withholding and Forms W-2. Wages that were never paid cannot be created by moving amounts on the return.
+- Report the distributions as guaranteed payments to owners
+  > Guaranteed payments are a partnership concept. An S corporation pays its shareholder-employees through wages, and Bear paid none.
+- Clear the message, because distributions are never deductible
+  > The distributions are reported correctly, but the message points to a real risk: shareholders who work full time with no wages invite the IRS to treat distributions as compensation.
+
+An S corporation must pay reasonable compensation to shareholders who perform substantial services before it makes distributions to them. Here the reporting is correct as far as it goes, since no wages were paid, and distributions belong on Schedule K, line 16d. But the absence of wages is a real exposure, because the IRS can recharacterize part of the distributions as wages and assess employment taxes and penalties. The reviewer cannot fix that on the income tax return; the right response is to raise it with the client and document the discussion.
+
+</MultipleChoice>
+
 ---
 
-## Exercise 2: Grizzly Partners (Form 1065)
+## Exercise 2: Grizzly Partners (Form 1065) {/* #exercise-2-grizzly-partners-form-1065 */}
 
 Grizzly Partners is a calendar-year general partnership that designs and installs landscapes. Its three partners, Jamie, Sarah, and Jordan, are individuals who work in the business.
 
-### Source data
+### Source data {/* #source-data-1 */}
 
 | Income statement for 2026 (books) | Amount |
 |---|---:|
@@ -203,7 +467,7 @@ Notes from the client file:
 4. Tax depreciation is \$40,000. No §179 election was made.
 5. The partners drew cash during the year, recorded in their drawing accounts: Jamie \$50,000, Sarah \$30,000, and Jordan \$20,000.
 
-### Draft return
+### Draft return {/* #draft-return-1 */}
 
 | Draft Form 1065, page 1 | Amount |
 |---|---:|
@@ -234,7 +498,7 @@ Notes from the client file:
 | Schedules K-1, item J, ending profit shares: Jamie, Sarah, Jordan | 50%, 30%, 30% |
 | Schedules K-1, box 1: Jamie \$98,500; Sarah \$59,100; Jordan \$59,100 | \$216,700 |
 
-### Messages raised by the software
+### Messages raised by the software {/* #messages-raised-by-the-software-1 */}
 
 | No. | Message |
 |---|---|
@@ -248,7 +512,7 @@ Notes from the client file:
 
 As before, work each message yourself before reading on.
 
-### Solution
+### Solution {/* #solution-1 */}
 
 **Message 1: guaranteed payment missing from Schedule K.** A guaranteed payment appears in three places by design. It is **deducted on page 1**, line 10, in computing ordinary business income; it is **reported on Schedule K**, line 4a (services), and on Jamie's K-1 as ordinary income; and because it pays for services, it is part of Jamie's **self-employment earnings** on line 14a. That is not double counting: at the partnership level the deduction and the income offset, and what remains is Jamie's \$60,000 of income on top of her share of ordinary business income. The draft took the deduction but never reported the income, so \$60,000 of compensation would have disappeared from every return. Enter \$60,000 on Schedule K, lines 4a and 4c, and allocate it entirely to Jamie, not by profit shares. Ordinary business income does not change.
 
@@ -287,9 +551,58 @@ The K-1s now follow the agreement: the guaranteed payment to Jamie alone, everyt
 
 Self-employment earnings for a general partner are his or her share of ordinary business income plus guaranteed payments for services, so Jamie's are \$133,500 + \$60,000 = **\$193,500**. The interest and the §1231 gain are left out. The Analysis of Net Income (Loss) is now \$267,000 + \$60,000 + \$2,000 + \$30,000 = **\$359,000**, which agrees with Schedule M-1. For the QBI deduction, remember that Jamie's guaranteed payment is not qualified business income.
 
+<MultipleChoice>
+
+After review, Kodiak Partners, a general partnership, reports 2026 ordinary business income of \$200,000, after deducting a \$40,000 guaranteed payment to Jordan for services. It also reports \$8,000 of interest income, a \$12,000 net §1231 gain, and \$10,000 of tax-exempt interest. Jordan, a general partner, has a 25% share of every item other than the guaranteed payment. What amount should Jordan's Schedule K-1 report as net earnings from self-employment?
+
+- \$50,000
+  > This is Jordan's 25% share of ordinary business income alone. A guaranteed payment for services is also self-employment income.
+- \$60,000
+  > This allocates the guaranteed payment by profit shares, 25% × (\$200,000 + \$40,000). The guaranteed payment belongs entirely to Jordan, the partner who earned it.
+- [o] \$90,000
+  > Jordan's 25% share of ordinary business income, \$50,000, plus his \$40,000 guaranteed payment for services.
+- \$95,000
+  > This adds Jordan's shares of the interest (\$2,000) and the §1231 gain (\$3,000). Interest and §1231 gains are not self-employment income.
+
+A general partner's net earnings from self-employment are his share of ordinary business income plus guaranteed payments for services: 25% × \$200,000 + \$40,000 = \$90,000. The guaranteed payment is reported in full to Jordan, not split by profit shares. Interest, §1231 gains, and tax-exempt interest are left out.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+After review, Kodiak Partners' corrected 2026 Schedule K reports the following:
+
+| Item | Amount |
+|---|---:|
+| Ordinary business income | \$180,000 |
+| Guaranteed payments | 40,000 |
+| Interest income | 3,000 |
+| Ordinary dividends | 2,000 |
+| Net long-term capital gain | 10,000 |
+| Section 179 deduction | 15,000 |
+| Charitable contributions | 6,000 |
+| Tax-exempt interest | 4,000 |
+| Nondeductible expenses | 2,000 |
+| Distributions | 50,000 |
+
+What amount should Kodiak report on line 1 of the Analysis of Net Income (Loss), the total that Schedule M-1 must reconcile to?
+
+- \$174,000
+  > This leaves out the guaranteed payments. They are deducted in computing ordinary business income, so the analysis adds them back as income to the partners who received them.
+- \$212,000
+  > This subtracts the nondeductible expenses. They reduce the partners' bases but are not part of the net income total, which covers only income and deduction items.
+- [o] \$214,000
+  > \$180,000 + \$40,000 + \$3,000 + \$2,000 + \$10,000 - \$15,000 - \$6,000. Tax-exempt interest, nondeductible expenses, and distributions are left out.
+- \$218,000
+  > This adds the tax-exempt interest, which is excluded from income. Schedule M-1 subtracts it from book income, so the total it reconciles to leaves it out.
+
+The Analysis of Net Income (Loss) adds the income items on Schedule K, including guaranteed payments, and subtracts the deduction items, such as §179 expense and charitable contributions: \$180,000 + \$40,000 + \$3,000 + \$2,000 + \$10,000 - \$15,000 - \$6,000 = \$214,000. Tax-exempt interest, nondeductible expenses, and distributions are reported on Schedule K but are not part of the total. Because separately stated items are inside the total, moving one between page 1 and Schedule K never changes it. Only an error that wrongly brings in or leaves out tax-exempt income, a nondeductible expense, a distribution, or an omitted item does.
+
+</MultipleChoice>
+
 ---
 
-## Review checklist
+## Review checklist {/* #review-checklist */}
 
 - **Tie out the totals.** Book income on the trial balance should reach Schedule K, line 18 (Form 1120-S) or the Analysis of Net Income (Loss) (Form 1065) through Schedule M-1, and Schedule L should agree with the postclosing balance sheet.
 - **Read the "other" statements.** Misclassified items hide in other income and other deductions. Read each account name against the source documents.
@@ -304,3 +617,48 @@ Self-employment earnings for a general partner are his or her share of ordinary 
 For each flagged item, ask two questions: which line is it on, and which line should it be on? Then work out the effect. Moving an item between page 1 and Schedule K changes ordinary business income but not the total that Schedule M-1 reconciles to; turning a deduction into a nondeductible expense changes both. Use the size of any reconciliation difference as evidence, and break it into the errors that explain it. Finally, expect at least one message that is correct as reported, such as bonus depreciation in ordinary income or a guaranteed payment on both page 1 and Schedule K. The right response is an explanation, not a change.
 
 :::
+
+<MultipleChoice>
+
+Bear Co. is an S corporation. Its Schedule M-1, prepared from a book-tax workpaper that the reviewer has verified, shows \$6,000 more than Schedule K, line 18, of the draft Form 1120-S. Which of the following errors in the draft return explains the difference?
+
+- [o] A \$6,000 IRS penalty for late payroll deposits deducted on page 1
+  > A deducted penalty lowers ordinary business income and line 18, while the workpaper adds it back as nondeductible. Moving it to Schedule K, line 16c, raises line 18 by \$6,000.
+- A \$6,000 charitable contribution deducted on page 1
+  > Line 18 subtracts charitable contributions whether they sit on page 1 or on Schedule K, so moving them changes ordinary business income but not line 18.
+- A \$6,000 long-term capital gain reported as other income on page 1
+  > Line 18 includes both ordinary business income and capital gains, so the misclassification leaves line 18 unchanged.
+- \$6,000 of officer wages reported on line 8 instead of line 7
+  > Both lines are deductions on page 1, so the mistake changes neither ordinary business income nor line 18.
+
+Schedule K, line 18, adds up the income and deduction items on Schedule K, so moving an item between page 1 and Schedule K changes ordinary business income but not line 18. Only an error that turns a nondeductible expense into a deduction, or the reverse, changes line 18. A penalty is never deductible (§162(f)); deducting it lowers line 18 by \$6,000, while Schedule M-1 correctly adds it back.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Partners' draft 2026 Form 1065 reports \$90,000 of other deductions on page 1, line 21, made up of the following:
+
+| Account | Amount |
+|---|---:|
+| Supplies | \$40,000 |
+| Utilities | 20,000 |
+| Health insurance premiums paid for the partners | 12,000 |
+| Charitable contributions | 8,000 |
+| Contribution to a candidate's political campaign | 3,000 |
+| Interest on a business loan | 7,000 |
+
+After the reviewer corrects the classification of these accounts, by how much does Grizzly's ordinary business income increase?
+
+- \$3,000
+  > This removes only the political contribution. A partnership takes no charitable deduction either; contributions are separately stated so each partner applies his or her own limits.
+- \$8,000
+  > This removes only the charitable contributions. A political contribution is never deductible and goes on Schedule K, line 18c, as a nondeductible expense.
+- [o] \$11,000
+  > The \$8,000 of charitable contributions moves to Schedule K, and the \$3,000 political contribution becomes a nondeductible expense. The insurance and the interest remain deductible on page 1.
+- \$23,000
+  > This also removes the partners' health insurance. Premiums paid for a partner are a guaranteed payment, deductible on line 10 and reported to the partner, so they stay in ordinary business income.
+
+Read each account in other deductions against the rules. The charitable contributions are separately stated (\$8,000), and the political contribution is nondeductible (\$3,000), so ordinary business income rises by \$11,000. The partners' health insurance moves from line 21 to line 10 as guaranteed payments and onto the partners' K-1s, and the interest on the business loan moves to the interest line, but both remain deductions in computing ordinary business income.
+
+</MultipleChoice>

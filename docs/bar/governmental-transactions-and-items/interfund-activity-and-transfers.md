@@ -1,3 +1,7 @@
+---
+uid: bar-interfund-activity-and-transfers
+---
+
 # Interfund Activity and Transfers
 
 A government with dozens of funds moves resources among them constantly. The General Fund lends cash to a utility, the motor pool bills the police department, and the council sends money to the debt service fund to pay bondholders. Each fund records its side of these **interfund activities** as if it were dealing with an outsider. When the funds are combined into the government-wide statements, though, many of these internal flows would double-count if left in place.
@@ -6,7 +10,7 @@ The BAR blueprint asks you to prepare the journal entries for interfund activity
 
 ---
 
-## Four Kinds of Interfund Activity
+## Four Kinds of Interfund Activity {/* #four-kinds-of-interfund-activity */}
 
 GASB 34 sorts interfund activity into two groups. **Reciprocal** activity is the internal equivalent of an exchange: loans and sales of services. **Nonreciprocal** activity is the internal equivalent of a nonexchange: transfers and reimbursements.
 
@@ -19,11 +23,37 @@ GASB 34 sorts interfund activity into two groups. **Reciprocal** activity is the
 
 Two classifications trip candidates up. A loan that will not be repaid within a reasonable time is not really a loan: the part not expected to be repaid is reported as a **transfer**. And a **reimbursement** is about correcting which fund bears a cost that one fund paid on another's behalf, while a **transfer** is a deliberate shift of resources, usually authorized in the budget, such as the General Fund's annual subsidy to a transit system or its payment to the debt service fund.
 
+<MultipleChoice>
+
+During Year 2, Bear City's water utility, an enterprise fund, had the following inflows:
+
+| Item | Amount |
+|---|--:|
+| Water sold to residents and businesses | \$3,000,000 |
+| Water billed to the general fund for city buildings, at standard rates | 70,000 |
+| Annual operating subsidy from the general fund | 250,000 |
+| Repayment from the general fund for a repair at city hall, a general fund building, that the utility had paid for | 15,000 |
+
+What amount should the water utility fund report as charges for services in its Year 2 statement of revenues, expenses, and changes in fund net position?
+
+- \$3,000,000
+  > This leaves out the water billed to the general fund. An interfund service at external prices is revenue to the seller, just as a sale to an outside customer is.
+- [o] \$3,070,000
+  > Water sold to outside customers (\$3,000,000) plus water sold to the general fund at standard rates (\$70,000).
+- \$3,085,000
+  > This adds the repayment for the city hall repair. A reimbursement is not revenue: the utility reduces the expense it recorded for a cost that belonged to the general fund.
+- \$3,320,000
+  > This adds the operating subsidy. A flow from the general fund with nothing given in return and no repayment required is a transfer, reported outside operating revenues.
+
+The water billed to the general fund is an interfund service provided and used, so the utility reports it as revenue at the same rates other customers pay: \$3,000,000 + \$70,000 = \$3,070,000. The subsidy is an interfund transfer, and the repayment is an interfund reimbursement that reduces the utility's repair expense.
+
+</MultipleChoice>
+
 ---
 
-## Fund-Level Journal Entries
+## Fund-Level Journal Entries {/* #fund-level-journal-entries */}
 
-### Interfund Loans
+### Interfund Loans {/* #interfund-loans */}
 
 The General Fund lends \$200,000 to the Water Utility Fund, to be repaid next year.
 
@@ -43,7 +73,32 @@ Cr. Due to General Fund[l] 200,000
 
 When the loan is repaid, both entries reverse. A long-term interfund loan is called an **advance** (advance to or from other funds). In the lending governmental fund, the advance is a long-term receivable, so an equal amount of fund balance is nonspendable unless the repayments are already restricted, committed, or assigned.
 
-### Interfund Services Provided and Used
+<MultipleChoice>
+
+At December 31, Year 2, Bear City's general fund reports the following receivables from other funds:
+
+| Receivable | Amount |
+|---|--:|
+| Due from the water utility fund, for a loan repayable in March, Year 3 | \$150,000 |
+| Advance to the transit fund, repayable in Year 6 | 400,000 |
+| Advance to the parking fund, repayable in Year 5; a council ordinance commits the repayments to a parks program | 200,000 |
+
+What amount of nonspendable fund balance should the general fund report for these receivables?
+
+- [o] \$400,000
+  > The advance to the transit fund is a long-term receivable whose repayments are not otherwise constrained, so an equal amount of fund balance is nonspendable.
+- \$550,000
+  > This adds the short-term loan to the water utility. It will be collected in March, so it is spendable; only long-term interfund receivables give rise to nonspendable fund balance.
+- \$600,000
+  > This adds the parking fund advance. When the repayments of a long-term receivable are already committed, the amount is reported as committed fund balance instead of nonspendable.
+- \$750,000
+  > This treats every interfund receivable as nonspendable. Short-term amounts due from other funds are spendable, and an advance whose repayments are committed is classified as committed.
+
+An interfund advance is a long-term receivable, so the lending governmental fund reports an equal amount of fund balance as nonspendable, unless the repayments are already restricted, committed, or assigned. The transit fund advance qualifies, so \$400,000 is nonspendable. The parking fund advance adds \$200,000 to committed fund balance, and the short-term loan to the water utility is spendable.
+
+</MultipleChoice>
+
+### Interfund Services Provided and Used {/* #interfund-services-provided-and-used */}
 
 The Water Utility Fund bills the General Fund \$50,000 for water used in city buildings, at the same rates other customers pay.
 
@@ -61,7 +116,7 @@ Dr. Expenditures[xp] 50,000
 Cr. Due to Water Utility Fund[l] 50,000
 ```
 
-### Interfund Transfers
+### Interfund Transfers {/* #interfund-transfers */}
 
 The General Fund transfers \$500,000 to a capital projects fund to help pay for a new station.
 
@@ -81,7 +136,7 @@ Cr. Transfer In from General Fund[ofs] 500,000
 
 In governmental funds, transfers in are **other financing sources** and transfers out are **other financing uses**, reported after revenues and expenditures. In a proprietary fund, under **GASB 103**, transfers are **noncapital subsidies** (or, if restricted for capital assets, other nonoperating revenues), as explained in [Proprietary Funds Financial Statements](../governmental-financial-statements/proprietary-funds-financial-statements.md).
 
-### Interfund Reimbursements
+### Interfund Reimbursements {/* #interfund-reimbursements */}
 
 The General Fund paid \$30,000 for supplies that belong to a special revenue fund. The special revenue fund now repays it.
 
@@ -101,9 +156,36 @@ Cr. Cash[a] 30,000
 
 No transfer accounts are used. After the reimbursement, the expenditure appears only in the fund that should bear it.
 
+<MultipleChoice>
+
+During Year 2, Bear City's general fund had the following transactions with other funds:
+
+| Transaction | Amount |
+|---|--:|
+| Annual operating subsidy paid to the transit enterprise fund | \$400,000 |
+| Cash sent to the debt service fund for this year's principal and interest | 650,000 |
+| Loan to the transit fund, of which the council has determined \$200,000 will not be repaid | 300,000 |
+| Payment to the water utility fund for water used by city departments, at standard rates | 80,000 |
+| Repayment received from a special revenue fund for supplies the general fund bought on its behalf | 30,000 |
+
+What amount should the general fund report as transfers out in its Year 2 statement of revenues, expenditures, and changes in fund balances?
+
+- \$600,000
+  > This treats the cash sent to the debt service fund as a debt service expenditure. The debt service fund pays the bondholders and records the expenditure; the general fund's payment to it, with no repayment required, is a transfer.
+- \$850,000
+  > This treats the transit subsidy as an expenditure. A subsidy sent to another fund, with nothing received in return and no repayment required, is a transfer.
+- \$1,050,000
+  > This reports the whole \$300,000 as a loan. The \$200,000 that will not be repaid is not really a loan, so it is reported as a transfer.
+- [o] \$1,250,000
+  > The transit subsidy (\$400,000), the transfer to the debt service fund (\$650,000), and the part of the loan that will not be repaid (\$200,000).
+
+Transfers are flows of assets between funds with no equivalent flow in return and no requirement for repayment: \$400,000 + \$650,000 + \$200,000 = \$1,250,000 of transfers out, reported as other financing uses. The other \$100,000 of the loan remains a receivable from the transit fund. The water bill is an interfund service at external prices, so it is an expenditure of the general fund, and the special revenue fund's repayment is a reimbursement that reduces the general fund's expenditures.
+
+</MultipleChoice>
+
 ---
 
-## Where It Appears in the Fund Statements
+## Where It Appears in the Fund Statements {/* #where-it-appears-in-the-fund-statements */}
 
 On the **governmental funds balance sheet**, "due from other funds" and "due to other funds" are current assets and liabilities, and "advances to (from) other funds" are long-term.
 
@@ -123,7 +205,7 @@ On the **governmental funds statement of revenues, expenditures, and changes in 
 
 ---
 
-## Eliminations in the Government-Wide Statements
+## Eliminations in the Government-Wide Statements {/* #eliminations-in-the-government-wide-statements */}
 
 The government-wide statements have two columns for the primary government: **governmental activities** and **business-type activities**. The question for each interfund item is whether both sides land in the same column.
 
@@ -144,9 +226,35 @@ Ask two questions. First: is it an interfund service at external prices between 
 
 :::
 
+<MultipleChoice>
+
+At December 31, Year 2, Bear City's fund balance sheets show the following interfund amounts. The water utility is an enterprise fund, and the internal service fund serves mainly governmental departments.
+
+| Fund | Interfund receivable | Amount |
+|---|---|--:|
+| General fund | Due from the water utility fund, for a short-term loan | \$150,000 |
+| Water utility fund | Due from the general fund, for water billed at standard rates | 60,000 |
+| General fund | Due from a special revenue fund | 40,000 |
+| Internal service fund | Due from the general fund | 25,000 |
+
+What amount should Bear City report as internal balances for governmental activities in its December 31, Year 2, government-wide statement of net position?
+
+- [o] \$90,000
+  > Governmental activities are owed \$150,000 by the water utility and owe it \$60,000, a net internal receivable of \$90,000. The other two balances are both inside governmental activities and are eliminated.
+- \$130,000
+  > This adds the \$40,000 due from the special revenue fund. Both funds are governmental, so the receivable and the payable cancel within the governmental activities column.
+- \$150,000
+  > This counts only the loan. The \$60,000 the general fund owes for water is also a balance between governmental and business-type activities, so it is netted into internal balances.
+- \$210,000
+  > This adds the \$60,000 the general fund owes instead of subtracting it. A payable to business-type activities reduces governmental activities' net internal balance.
+
+Interfund receivables and payables between funds in the same column are eliminated, and those between governmental and business-type activities become internal balances, which offset in the total column. The general fund's \$150,000 receivable from the water utility and its \$60,000 payable to it net to an internal balance of \$90,000 for governmental activities (and a negative \$90,000 for business-type activities). The special revenue fund and the internal service fund are both part of governmental activities, so their balances with the general fund are eliminated.
+
+</MultipleChoice>
+
 ---
 
-## Comprehensive Example: Bear City
+## Comprehensive Example: Bear City {/* #comprehensive-example-bear-city */}
 
 Bear City has these interfund transactions during the year. The water utility and the transit system are enterprise funds (business-type activities). The General Fund, debt service fund, and special revenue fund are governmental.
 
@@ -158,7 +266,7 @@ Bear City has these interfund transactions during the year. The water utility an
 | 4 | General Fund transfers cash to the Debt Service Fund | \$400,000 |
 | 5 | Special Revenue Fund reimburses the General Fund for supplies | \$20,000 |
 
-### Step 1: Fund Entries
+### Step 1: Fund Entries {/* #step-1-fund-entries */}
 
 **Transaction 1, loan.** General Fund, then Water Utility Fund:
 
@@ -220,7 +328,7 @@ Dr. Expenditures[xp] 20,000
 Cr. Cash[a] 20,000
 ```
 
-### Step 2: Government-Wide Treatment
+### Step 2: Government-Wide Treatment {/* #step-2-government-wide-treatment */}
 
 | # | Columns involved | Treatment |
 |---|------------------------|----------------------|
@@ -237,7 +345,7 @@ Dr. Transfer In from General Fund[ofs] 400,000
 Cr. Transfer Out to Debt Service Fund[ofu] 400,000
 ```
 
-### Step 3: The Result
+### Step 3: The Result {/* #step-3-the-result */}
 
 The due to and due from amounts from transactions 1 and 2 become internal balances. Governmental activities have a net internal receivable of \$25,000 (\$100,000 lent less \$75,000 owed for water), and business-type activities have the matching \$25,000 payable.
 
@@ -249,9 +357,36 @@ The due to and due from amounts from transactions 1 and 2 become internal balanc
 
 Both internal balances and transfers net to zero in the total column, so neither changes the net position of the primary government as a whole. They only move resources between the two columns.
 
+<MultipleChoice>
+
+During Year 2, Bear City recorded the following interfund transfers. The water utility and the transit system are enterprise funds, and the motor pool is an internal service fund that serves mainly governmental departments.
+
+| Transfer | Amount |
+|---|--:|
+| General fund to the debt service fund | \$500,000 |
+| General fund to the transit fund, an operating subsidy | 250,000 |
+| General fund to a capital projects fund | 300,000 |
+| General fund to the motor pool fund, to buy vehicles | 80,000 |
+| Water utility fund to the general fund | 100,000 |
+
+What amount should Bear City report on the transfers line for governmental activities in its Year 2 government-wide statement of activities?
+
+- (\$1,030,000)
+  > This nets every transfer the general fund made and received. Transfers between funds in the same column, here the debt service, capital projects, and motor pool funds, are eliminated.
+- (\$230,000)
+  > This treats the transfer to the motor pool as a transfer to business-type activities. An internal service fund that serves mainly governmental departments is part of governmental activities, so that transfer is eliminated.
+- [o] (\$150,000)
+  > The \$250,000 subsidy to the transit fund less the \$100,000 received from the water utility, the only transfers between governmental and business-type activities.
+- \$0
+  > This eliminates every transfer. Only transfers within a column are eliminated; those between governmental and business-type activities stay on the transfers line and offset in the total column.
+
+Only transfers that cross between governmental and business-type activities appear on the transfers line. The general fund's subsidy to the transit fund (\$250,000 out) and the water utility's transfer to the general fund (\$100,000 in) both cross, for net transfers of (\$150,000) for governmental activities and \$150,000 for business-type activities. The debt service, capital projects, and motor pool funds are all part of governmental activities, so the general fund's transfers to them are eliminated.
+
+</MultipleChoice>
+
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Kind | Fund reporting | Government-wide |
 |-------|----------|----------|

@@ -1,3 +1,7 @@
+---
+uid: reg-filing-status
+---
+
 # Filing Status and Dependency
 
 Filing status is the first decision on an individual return, and it shapes almost everything after it: the rate brackets, the standard deduction, which credits are available, and where phase-outs begin. There are five statuses. Two of them, head of household and qualifying surviving spouse, depend on whether a qualifying person lives in the taxpayer's home, so the dependency tests and the filing status rules have to be learned together.
@@ -6,7 +10,7 @@ This chapter starts with how marital status is determined, walks through the fiv
 
 ---
 
-## Determining Marital Status: The December 31 Rule
+## Determining Marital Status: The December 31 Rule {/* #determining-marital-status-the-december-31-rule */}
 
 Marital status is determined on the **last day of the tax year** (December 31 for a calendar-year taxpayer).
 
@@ -20,21 +24,55 @@ Marital status is determined on the **last day of the tax year** (December 31 fo
 
 An **interlocutory decree** (a divorce that is not yet final) does not make the taxpayer unmarried. The divorce must be final by December 31.
 
+<MultipleChoice>
+
+Which of the following taxpayers is treated as unmarried for all of 2026 in determining filing status?
+
+- [o] A taxpayer whose divorce became final on December 31
+  > Marital status is determined on the last day of the year. A divorce that is final by December 31 makes the taxpayer unmarried for the entire year.
+- A taxpayer whose spouse died on November 2, 2026
+  > A taxpayer whose spouse dies during the year is treated as married for that year and may file a joint return with the deceased spouse.
+- A taxpayer living apart under an interlocutory divorce decree
+  > An interlocutory decree is not a final divorce. The taxpayer remains married until the decree becomes final.
+- A taxpayer who has lived apart from a spouse since January
+  > Living apart without a final divorce or a decree of separate maintenance does not end a marriage for tax purposes, however long it lasts.
+
+Filing status depends on marital status on December 31. A divorce or decree of separate maintenance that is final by that date makes the taxpayer unmarried for the whole year, even if it became final on the last day. A spouse's death during the year, an interlocutory decree, and an informal separation all leave the taxpayer married for the year, although a separated taxpayer may still be "considered unmarried" for head of household.
+
+</MultipleChoice>
+
 ---
 
-## The Five Filing Statuses
+## The Five Filing Statuses {/* #the-five-filing-statuses */}
 
 From most to least favorable, the statuses rank this way: married filing jointly (MFJ) and qualifying surviving spouse (QSS) share the widest brackets and the largest standard deduction; head of household (HOH) comes next; then single; then married filing separately (MFS), whose brackets and standard deduction are half of MFJ's. The dollar amounts are indexed each year and are not tested, but the ranking is.
 
-### 1. Married Filing Jointly (MFJ)
+### 1. Married Filing Jointly (MFJ) {/* #1-married-filing-jointly-mfj */}
 
-Spouses filing jointly report all of their income and deductions on one return. To file jointly, the taxpayers must be married on December 31 (or one spouse must have died during the year), both must agree and sign, and neither may be a nonresident alien at any time during the year unless the couple elects to treat that spouse as a resident.
+Spouses filing jointly report all of their income and deductions on one return. To file jointly, the taxpayers must be married on December 31 (or one spouse must have died during the year), both must agree and sign, and neither may be a nonresident alien at any time during the year unless the couple elects to treat that spouse as a resident. Without that election, a U.S. citizen or resident married to a nonresident alien files as married filing separately, or as head of household if he or she has a qualifying person, because a nonresident alien spouse is disregarded for head of household purposes.
 
 Both spouses are **jointly and severally liable** for the tax on a joint return, which means the IRS can collect the entire tax from either one. A spouse who did not know about an understatement may qualify for innocent spouse relief under §6015.
 
 > **Example:** Jordan marries Alex on December 30, 2026. Although they were married for only two days, they may file a joint return for all of 2026.
 
-### 2. Qualifying Surviving Spouse (QSS)
+<MultipleChoice>
+
+Hiro is a U.S. citizen. On December 31, 2026, he is married to Yuki, a nonresident alien with no U.S. income, and they do not elect to treat Yuki as a U.S. resident. Hiro pays all the costs of their home, and no one else lives with them. What is Hiro's filing status for 2026?
+
+- Single, because Yuki is a nonresident alien
+  > Hiro is married on December 31, so he cannot file as single. A spouse's nonresident status does not make the taxpayer unmarried.
+- Head of household, because Hiro pays all the costs of the home
+  > A U.S. citizen married to a nonresident alien may file as head of household, but only with a qualifying person in the home. Hiro has none.
+- Married filing jointly, because they are married on December 31
+  > A joint return is not allowed if either spouse was a nonresident alien at any time during the year, unless the couple elects to treat that spouse as a resident.
+- [o] Married filing separately, because they made no election
+  > Hiro is married on December 31, cannot file jointly without the election, and has no qualifying person for head of household.
+
+A couple may file jointly only if neither spouse was a nonresident alien at any time during the year, unless they elect to treat the nonresident spouse as a U.S. resident for the whole year, which puts that spouse's worldwide income on the joint return. Without the election, Hiro is still married on December 31 and has no qualifying person, so he files as married filing separately.
+
+</MultipleChoice>
+
+### 2. Qualifying Surviving Spouse (QSS) {/* #2-qualifying-surviving-spouse-qss */}
 
 QSS lets a surviving spouse keep the MFJ brackets and standard deduction for the **two years after** the year of the spouse's death. In the year of death itself, the survivor files MFJ. The requirements are:
 
@@ -46,7 +84,24 @@ QSS lets a surviving spouse keep the MFJ brackets and standard deduction for the
 
 > **Example:** Maria's spouse died in March 2025. Maria files a joint return for 2025. For 2026 and 2027, she files as a qualifying surviving spouse if she keeps a home for her dependent son and does not remarry. In 2028 she becomes HOH or single.
 
-### 3. Head of Household (HOH)
+<MultipleChoice>
+
+Ellen's husband died in 2024, and they filed a joint return for that year. Ellen has not remarried. Her son, who is 12 and is her dependent, has lived with her all year in the home she owns, and she pays all the costs of keeping it up. What is Ellen's filing status for 2027?
+
+- [o] Head of household
+  > Qualifying surviving spouse status covered only 2025 and 2026, the two years after the death. In 2027 Ellen is unmarried, pays all the costs of her home, and her dependent son lives there, so she files as head of household.
+- Married filing jointly
+  > A joint return with a deceased spouse is allowed only for the year of death, 2024. Ellen has been unmarried since then.
+- Qualifying surviving spouse
+  > Qualifying surviving spouse status is available only for the two years after the year of death, 2025 and 2026. It has expired by 2027.
+- Single
+  > Single is for an unmarried taxpayer who does not qualify for a better status. Ellen keeps up a home for her dependent son, which qualifies her as head of household.
+
+The status follows a timeline. In the year of the spouse's death (2024), the survivor may file jointly. For the next two years (2025 and 2026), a survivor who has not remarried and keeps up a home for a dependent child files as a qualifying surviving spouse. After that, the survivor files as head of household if he or she still has a qualifying person, as Ellen does, or as single if not.
+
+</MultipleChoice>
+
+### 3. Head of Household (HOH) {/* #3-head-of-household-hoh */}
 
 HOH gives wider brackets and a larger standard deduction than single. The taxpayer must meet three requirements:
 
@@ -75,11 +130,28 @@ A qualifying person must be **related** to the taxpayer. A boyfriend or girlfrie
 
 > **Example:** Robin is married but has lived apart from Casey since March 1. Robin keeps up the family home for their daughter all year and pays all of its costs. Because Casey was gone for the last six months of the year, Robin is considered unmarried and files as HOH.
 
-### 4. Single
+<MultipleChoice>
+
+Pat is unmarried and paid more than half the cost of keeping up her own home for all of 2026. Which of the following persons qualifies Pat to file as head of household?
+
+- A friend who lived with Pat all year and is her dependent
+  > A friend can be a dependent as a member of the household, but a qualifying person for head of household must be related to the taxpayer.
+- Her brother, 30, who lived with her all year and earned \$40,000
+  > The brother is too old to be a qualifying child, and his gross income is far above the limit for a qualifying relative, so he is not her dependent and not a qualifying person.
+- Her daughter, 22, who lived with her and files a joint return
+  > A married child who files a joint return (other than one filed only to claim a refund) cannot be claimed as a dependent, so she is not a qualifying person.
+- [o] Her dependent mother, who lives in a nursing home Pat pays for
+  > A dependent parent does not have to live with the taxpayer. It is enough that Pat pays more than half the cost of her mother's home, and a nursing home counts.
+
+Head of household requires a qualifying person who is related to the taxpayer. A qualifying person usually must live in the taxpayer's home for more than half the year, but a dependent parent is the exception: it is enough that the taxpayer pays more than half the cost of keeping up the parent's main home, including a nursing home or home for the elderly. The friend fails the relationship requirement, the brother is not a dependent because of his income, and the married daughter cannot be a dependent because she files a joint return.
+
+</MultipleChoice>
+
+### 4. Single {/* #4-single */}
 
 Single is the status for an unmarried taxpayer who does not qualify as HOH or QSS.
 
-### 5. Married Filing Separately (MFS)
+### 5. Married Filing Separately (MFS) {/* #5-married-filing-separately-mfs */}
 
 Either spouse may choose MFS. It has the narrowest brackets, and it gives up a long list of benefits:
 
@@ -91,9 +163,26 @@ Either spouse may choose MFS. It has the narrowest brackets, and it gives up a l
 
 MFS can still make sense when one spouse has large medical expenses (the 7.5%-of-AGI floor is easier to pass on a lower separate AGI) or when a spouse wants to avoid joint liability for the other's tax.
 
+<MultipleChoice>
+
+Ann and Ben are married and file separate returns for 2026. Ann's AGI is \$40,000; she pays \$9,000 of unreimbursed medical expenses for her own care and has \$14,000 of other itemized deductions, so she itemizes. Ben's AGI is \$100,000, and his itemized deductions total \$6,000. The 2026 standard deduction for a married person filing separately is \$16,100. What are Ann's deductible medical expenses and Ben's standard deduction, respectively?
+
+- \$0; \$0
+  > This measures Ann's floor on the couple's combined AGI: 7.5% × \$140,000 = \$10,500, more than her \$9,000 of expenses. On a separate return, the 7.5% floor uses Ann's own \$40,000 of AGI.
+- \$5,000; \$0
+  > This applies a floor of 10% of AGI: \$9,000 - \$4,000. The floor for medical expenses is 7.5% of AGI.
+- [o] \$6,000; \$0
+  > Ann's floor is 7.5% × \$40,000 = \$3,000, so she deducts \$6,000. Because Ann itemizes, Ben must itemize too, so he gets no standard deduction.
+- \$6,000; \$16,100
+  > This gives Ben the MFS standard deduction. When one spouse filing separately itemizes, the other cannot take the standard deduction.
+
+Filing separately can help a spouse with large medical expenses, because the 7.5% floor is measured on that spouse's own AGI: Ann deducts \$9,000 - \$3,000 = \$6,000, while the \$10,500 floor on their combined AGI would have left nothing. The cost is that when one spouse filing separately itemizes, the other must itemize as well. Ben's standard deduction is \$0, so he deducts only his \$6,000 of itemized deductions instead of \$16,100.
+
+</MultipleChoice>
+
 ---
 
-## Filing Status Selection Flowchart
+## Filing Status Selection Flowchart {/* #filing-status-selection-flowchart */}
 
 This chart follows the order in which the statuses are tested. "Married" includes a taxpayer whose spouse died during the year.
 
@@ -113,13 +202,13 @@ flowchart TD
 
 ---
 
-## Dependents
+## Dependents {/* #dependents */}
 
 The personal exemption deduction is permanently zero under the One Big Beautiful Bill Act (OBBBA, P.L. 119-21), so claiming a dependent no longer produces a deduction by itself. Dependency still matters because it unlocks HOH and QSS status and several credits: the child tax credit, the \$500 credit for other dependents, the child and dependent care credit, and (through the qualifying child rules) the earned income credit.
 
 A person can be a dependent in one of two ways: as a **qualifying child** or as a **qualifying relative**. A few rules apply to both. The dependent generally cannot file a joint return (except one filed only to claim a refund), must be a U.S. citizen, national, or resident (or a resident of Canada or Mexico), and a taxpayer who is someone else's dependent cannot claim dependents of his or her own.
 
-### Qualifying Child: The CARES Test
+### Qualifying Child: The CARES Test {/* #qualifying-child-the-cares-test */}
 
 | Test | Requirement |
 |---|---|
@@ -133,7 +222,24 @@ When two taxpayers could claim the same child, **tiebreaker rules** decide: a pa
 
 For divorced or separated parents, the **custodial parent** (the one the child lived with for more nights) may release the dependency claim to the noncustodial parent on Form 8332. The noncustodial parent then claims the child tax credit, but the custodial parent **keeps** HOH status, the earned income credit, and the child and dependent care credit.
 
-### Qualifying Relative
+<MultipleChoice>
+
+Ken, age 45, is unmarried. For 2026 he provides more than half of the support of each of the following relatives, and none of them provides more than half of his or her own support. Unless stated otherwise, each one's main home is Ken's home. Which of them is Ken's qualifying child?
+
+- [o] His daughter, 23, a full-time student living in a college dorm
+  > A full-time student under 24 meets the age test, and time away at school is a temporary absence that counts as living in Ken's home.
+- His son, 20, who works full time and lived with Ken all year
+  > A child who is 19 or older at year-end meets the age test only as a full-time student under 24 or if permanently and totally disabled.
+- His niece, 16, who lived with Ken for four months of the year
+  > A niece is a close relative and meets the age test, but she must live with Ken for more than half the year.
+- His brother, 25, a full-time student who lived with Ken all year
+  > A sibling can be a qualifying child, but a full-time student qualifies under the age test only if under 24 at year-end.
+
+A qualifying child must pass the close relative, age, residency, and support tests; there is no gross income test. The daughter is a close relative, under 24 and a full-time student, and her time at college is a temporary absence, so she counts as living with Ken. The son fails the age test (20 and not a student), the niece fails the residency test, and the brother is too old for the student rule. The brother could still be Ken's qualifying relative if his gross income is under the limit.
+
+</MultipleChoice>
+
+### Qualifying Relative {/* #qualifying-relative */}
 
 | Test | Requirement |
 |---|---|
@@ -144,9 +250,26 @@ For divorced or separated parents, the **custodial parent** (the one the child l
 
 When no single person provides more than half of a relative's support, a **multiple support agreement** (Form 2120) lets one member of the group claim the relative. The claimant must provide more than 10% of the support, and the group together must provide more than half.
 
+<MultipleChoice>
+
+Four siblings provide all the support of their widowed mother, who lives alone and has no gross income. For 2026 their shares of her support are: Ann 45%, Ben 30%, Carl 18%, and Dee 7%. The mother meets every other test to be a qualifying relative. Which of the following statements about claiming her as a dependent is correct?
+
+- Only Ann may claim her, because she gave the most support.
+  > Giving the most support is not enough; the support test requires more than half. When no one gives more than half, a multiple support agreement can designate any member of the group who gave more than 10%.
+- No one may claim her, because no one gave over half her support.
+  > When no single person gives more than half, a multiple support agreement lets one member of the group claim her, as long as the group together gave more than half.
+- Any of the four may claim her, because together they gave all of it.
+  > Dee gave only 7%. A person must give more than 10% of the support to claim a dependent under a multiple support agreement.
+- [o] Ann, Ben, or Carl may claim her under a multiple support agreement.
+  > The siblings together gave more than half, and Ann, Ben, and Carl each gave more than 10%. The group picks one of them, and the other members who gave over 10% sign statements that they will not claim her.
+
+No sibling gave more than half of the mother's support, so none passes the support test alone. A multiple support agreement (Form 2120) lets one member of a group that together gives more than half claim the dependent, if that member gave more than 10%. Ann, Ben, and Carl qualify; Dee, at 7%, does not. The one who claims her files Form 2120, and each other member who gave more than 10% signs a statement agreeing not to claim her for the year.
+
+</MultipleChoice>
+
 ---
 
-## How Filing Status Affects the Rest of the Return
+## How Filing Status Affects the Rest of the Return {/* #how-filing-status-affects-the-rest-of-the-return */}
 
 | Provision | How Filing Status Matters |
 |---|---|
@@ -159,9 +282,26 @@ When no single person provides more than half of a relative's support, a **multi
 | Net investment income tax threshold | \$250,000 MFJ and QSS; \$200,000 single and HOH; \$125,000 MFS |
 | Capital loss deduction | \$3,000 (\$1,500 MFS) |
 
+<MultipleChoice>
+
+Dana files as head of household for 2026. Her MAGI is \$260,000, which includes \$25,000 of net investment income. What is Dana's net investment income tax for 2026?
+
+- \$0
+  > This compares net investment income, rather than MAGI, with the threshold. The tax applies because Dana's MAGI exceeds the threshold.
+- \$380
+  > This uses the \$250,000 threshold for joint filers and qualifying surviving spouses: 3.8% × \$10,000. A head of household uses the \$200,000 threshold, like a single filer.
+- [o] \$950
+  > MAGI exceeds the \$200,000 head of household threshold by \$60,000. The tax is 3.8% of the lesser of that excess or the \$25,000 of net investment income: \$950.
+- \$2,280
+  > This applies 3.8% to the \$60,000 of MAGI above the threshold. The base is the lesser of that excess or net investment income.
+
+The net investment income tax is 3.8% of the lesser of net investment income or MAGI above a threshold set by filing status: \$250,000 for joint filers and qualifying surviving spouses, \$125,000 for married filing separately, and \$200,000 for everyone else, including heads of household. Dana's MAGI is \$60,000 over \$200,000, and her net investment income is \$25,000, so the tax is 3.8% × \$25,000 = \$950.
+
+</MultipleChoice>
+
 ---
 
-## Common Exam Scenarios and Traps
+## Common Exam Scenarios and Traps {/* #common-exam-scenarios-and-traps */}
 
 > **Scenario 1:** Pat is unmarried and supports her 70-year-old mother, who lives in her own apartment. Pat pays all of her mother's rent and living expenses. **Filing status: HOH**, because a dependent parent does not have to live with the taxpayer.
 
@@ -171,9 +311,26 @@ When no single person provides more than half of a relative's support, a **multi
 
 > **Scenario 4:** Lee is unmarried with no children. Lee's brother (age 30, earning \$50,000) lives with Lee all year. **Filing status: single**. The brother is too old to be a qualifying child, and his gross income is far above the qualifying relative limit.
 
+<MultipleChoice>
+
+Robin is married to Casey. Casey moved out of the family home on May 10, 2026, and has not returned; they have no divorce or separation decree. Their son, age 10, lived with Robin all year, and Robin paid all the costs of the home. Robin signed Form 8332 releasing the 2026 dependency claim for their son to Casey, who claims the child tax credit. Robin files a separate return. What is Robin's filing status for 2026?
+
+- Married filing separately, because Robin released the dependency claim
+  > The considered-unmarried test is met by a child Robin could claim but for the release, so signing Form 8332 does not cost Robin head of household status.
+- Married filing separately, because they have no separation decree
+  > No decree is needed. A married taxpayer is considered unmarried for head of household if the spouse was out of the home for the last six months of the year and the other tests are met.
+- Single, because Robin and Casey lived apart for most of the year
+  > Robin is still married on December 31. Living apart does not make a taxpayer single, although it can make the taxpayer considered unmarried.
+- [o] Head of household, because Casey moved out before July 1
+  > Casey was gone for the last six months of the year, Robin paid all the home's costs, and the son lived there all year, so Robin is considered unmarried and qualifies.
+
+A married taxpayer is considered unmarried for head of household if the taxpayer files separately, pays more than half the cost of the home, the spouse did not live there at any time during the last six months of the year, and the home was the main home for more than half the year of the taxpayer's child, whom the taxpayer can claim or could claim but for releasing the claim to the other parent. Robin meets every test. The custodial parent keeps head of household status after a release, even though the other parent claims the child tax credit.
+
+</MultipleChoice>
+
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Filing Status | Marital Requirement | Qualifying Person Requirement | Key Advantage |
 |---|---|---|---|

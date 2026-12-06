@@ -1,3 +1,7 @@
+---
+uid: bar-expenditures-and-expenses
+---
+
 # Expenditures and Expenses
 
 Governments report two different measures of what they spend. Governmental funds report **expenditures**: decreases in current financial resources, recognized on the modified accrual basis. The government-wide statements and proprietary funds report **expenses**: the cost of economic resources used up, recognized on the accrual basis. Buying a \$500,000 fire truck with a 10-year life and no salvage value is a \$500,000 expenditure this year but only \$50,000 of expense per year over its life.
@@ -6,7 +10,7 @@ The BAR blueprint asks you to calculate both, with journal entries: expenditures
 
 ---
 
-## The Two Measures Side by Side
+## The Two Measures Side by Side {/* #the-two-measures-side-by-side */}
 
 | | Expenditures | Expenses |
 |---|---|---|
@@ -21,7 +25,7 @@ If a question says "General Fund" or "governmental fund," think expenditures. If
 
 ---
 
-## Expenditures Under Modified Accrual
+## Expenditures Under Modified Accrual {/* #expenditures-under-modified-accrual */}
 
 The general rule is that an expenditure is recognized when the related **fund liability is incurred**: when the goods are received or the services are performed. Most expenditures (salaries, utilities, supplies under the purchase method) follow this rule, just as they would under accrual.
 
@@ -36,7 +40,7 @@ The unmatured portion of each of these is a general long-term liability, reporte
 
 Governmental fund expenditures are classified by **character** and by **function**. Character tells the reader what kind of spending it was: **current** (salaries, supplies, services), **intergovernmental** (payments to other governments), **capital outlay** (acquiring capital assets), and **debt service** (principal and interest). Function tells the reader what it was for: general government, public safety, public works, health and welfare, culture and recreation, and so on.
 
-### Supplies and Prepaid Items: Purchase vs. Consumption Method
+### Supplies and Prepaid Items: Purchase vs. Consumption Method {/* #supplies-and-prepaid-items-purchase-vs-consumption-method */}
 
 A government may account for supplies inventory and prepaid items under either of two methods.
 
@@ -77,7 +81,7 @@ Cr. Inventory of Supplies[a] 52,000
 
 The balance sheet looks the same under both methods. The difference is **when** the expenditure appears: \$60,000 this year under the purchase method, \$52,000 under the consumption method. The government-wide statements always use consumption, so the expense is \$52,000.
 
-### Debt Service
+### Debt Service {/* #debt-service */}
 
 Principal and interest on general long-term debt are expenditures, usually of the **debt service fund**, when they are **due**. Interest is not accrued between payment dates.
 
@@ -91,17 +95,46 @@ Cr. Cash[a] 575,000
 
 There is one optional exception. If the government has already provided resources to the debt service fund for principal and interest that fall due **early in the next year** (no more than one month after year-end), it may accrue the expenditure and the liability at year-end.
 
-### Compensated Absences
+### Compensated Absences {/* #compensated-absences */}
 
 Under **GASB 101** (testable since January 1, 2024), a governmental fund recognizes compensated absences expenditures for the amount that would normally be **liquidated with expendable available financial resources**. In practice, that is leave that has matured: for example, accumulated vacation owed to employees who resigned or retired before year-end but have not yet been paid, plus leave that has been used but not yet paid. The rest of the compensated absences liability is reported only in the government-wide statements. The recognition rules for that full liability are covered in [General and Proprietary Long-Term Liabilities](general-and-proprietary-long-term-liabilities.md).
 
-### Pensions, OPEB, and Claims
+### Pensions, OPEB, and Claims {/* #pensions-opeb-and-claims */}
 
 The same pattern applies to other long-term obligations. A governmental fund's pension or OPEB expenditure equals the amounts paid plus the change in amounts that have matured and remain unpaid (for example, contributions due to the plan at year-end). Claims and judgments are expenditures to the extent the settlement is due and payable at year-end.
 
+<MultipleChoice>
+
+Bear City's general fund uses the consumption method for supplies. For Year 2:
+
+| Item | Amount |
+|---|--:|
+| Salaries earned and paid | \$1,840,000 |
+| Supplies purchased | 120,000 |
+| Supplies on hand, January 1 | 10,000 |
+| Supplies on hand, December 31 | 25,000 |
+| Increase in the compensated absences liability, including \$12,000 owed to employees who retired in December and had not been paid at year-end | 70,000 |
+| Police vehicles purchased | 300,000 |
+| Depreciation on capital assets used by general fund departments | 90,000 |
+
+What amount should Bear City report as expenditures in its general fund for Year 2?
+
+- \$2,047,000
+  > This substitutes depreciation for the police vehicles. A governmental fund reports the full \$300,000 cost as a capital outlay expenditure and never records depreciation.
+- [o] \$2,257,000
+  > Salaries \$1,840,000 + supplies used \$105,000 + matured compensated absences \$12,000 + capital outlay \$300,000.
+- \$2,272,000
+  > This uses the purchase method, charging all \$120,000 of supplies bought. Under the consumption method, the expenditure is the \$105,000 used, because \$15,000 went into inventory.
+- \$2,315,000
+  > This charges the whole \$70,000 increase in compensated absences. A governmental fund recognizes only the matured portion, the \$12,000 owed to employees who have retired.
+
+Under modified accrual, an expenditure is recognized when the fund liability is incurred, except that long-term obligations such as compensated absences are expenditures only as they mature. Supplies used are \$120,000 + \$10,000 - \$25,000 = \$105,000, and total expenditures are \$1,840,000 + \$105,000 + \$12,000 + \$300,000 = \$2,257,000. Depreciation is an expense in the government-wide statements, not a fund expenditure.
+
+</MultipleChoice>
+
 ---
 
-## Expenses Under Accrual
+## Expenses Under Accrual {/* #expenses-under-accrual */}
 
 Under the accrual basis, an expense is recognized when the resources are used up, whenever the cash is paid. The contrast with modified accrual is sharpest for these items:
 
@@ -134,9 +167,37 @@ Dr. Operating Expenses (Wages)[x] 150,000
 Cr. Accrued Wages Payable[l] 150,000
 ```
 
+<MultipleChoice>
+
+Bear City's general fund uses the purchase method for supplies. For Year 2:
+
+| Item | Amount |
+|---|--:|
+| Supplies purchased | \$80,000 |
+| Supplies used | 65,000 |
+| Vacation leave earned by employees, all of it expected to be used | 120,000 |
+| Vacation leave used and paid during the year | 90,000 |
+| Required pension contribution, paid in full | 800,000 |
+| Pension expense measured under GASB 68 | 1,050,000 |
+
+What total amounts should Bear City report for these items as general fund expenditures and as governmental activities expenses, respectively?
+
+- \$955,000; \$1,235,000
+  > The expenditure amount charges only the \$65,000 of supplies used, as the consumption method would. Under the purchase method, the whole \$80,000 bought is an expenditure.
+- \$970,000; \$985,000
+  > The expense amount uses the \$800,000 contribution as the pension cost. Government-wide, pension expense is measured under GASB 68, here \$1,050,000.
+- \$970,000; \$1,205,000
+  > The expense amount uses only the \$90,000 of leave paid. Under accrual, the expense is the full \$120,000 of leave employees earned during the year.
+- [o] \$970,000; \$1,235,000
+  > Expenditures: supplies bought \$80,000 + leave paid \$90,000 + contribution \$800,000. Expenses: supplies used \$65,000 + leave earned \$120,000 + pension expense \$1,050,000.
+
+The general fund recognizes expenditures on the modified accrual basis: supplies when bought (purchase method), leave only as it matures and is paid, and pension cost equal to the contribution paid or due for the year. That is \$80,000 + \$90,000 + \$800,000 = \$970,000. The government-wide statements use accrual: supplies as used, leave as earned, and pension expense as measured under GASB 68, or \$65,000 + \$120,000 + \$1,050,000 = \$1,235,000.
+
+</MultipleChoice>
+
 ---
 
-## Converting Fund Expenditures to Government-Wide Expenses
+## Converting Fund Expenditures to Government-Wide Expenses {/* #converting-fund-expenditures-to-government-wide-expenses */}
 
 When the government-wide statements are prepared, governmental fund expenditures are converted to expenses. The full set of conversion adjustments is covered in [Deriving Government-Wide Financial Statements](deriving-government-wide-financial-statements.md); here is the expenditure side for one fund.
 
@@ -169,11 +230,40 @@ Additional information:
 | Add the increase in compensated absences | 60,000 |
 | **Government-wide expenses** | **\$2,640,000** |
 
-The supplies adjustment works because the purchase method expensed everything bought (\$300,000), while accrual expenses only what was used. Purchases of \$300,000 less the \$15,000 that went into inventory is \$285,000 used.
+The supplies adjustment works because the purchase method expensed everything bought (\$300,000), while accrual expenses only what was used. Purchases of \$300,000 less the \$15,000 that went into inventory is \$285,000 used. If inventory had decreased instead, the city would have used more than it bought, and the decrease would be added.
+
+A lease paid from a governmental fund needs two more adjustments. At commencement the fund records a capital outlay expenditure and an equal other financing source for the initial lease liability, and each later payment is a debt service expenditure for principal and interest. Government-wide, the capital outlay becomes a lease asset that is amortized, and the principal payments reduce the lease liability, so only the amortization and the interest are expenses.
+
+<MultipleChoice>
+
+Bear City's general fund reports the following expenditures for Year 2:
+
+| Item | Expenditure |
+|---|--:|
+| Salaries | \$2,500,000 |
+| Supplies (purchase method) | 300,000 |
+| Capital outlay: five-year lease of office equipment, recorded at commencement on January 1 | 240,000 |
+| Debt service: lease principal | 40,000 |
+| Debt service: lease interest | 12,000 |
+
+Supplies on hand decreased from \$45,000 to \$30,000 during the year. The lease asset is amortized straight-line over the five-year lease term, and each annual lease payment is due and paid on December 31. What amount should Bear City report as expenses for these items in its Year 2 government-wide statement of activities?
+
+- \$2,845,000
+  > This subtracts the \$15,000 decrease in supplies. A decrease means the city used more than it bought (\$300,000 + \$15,000 = \$315,000), so the adjustment is added.
+- [o] \$2,875,000
+  > Salaries \$2,500,000 + supplies used \$315,000 + lease amortization \$48,000 + lease interest \$12,000.
+- \$2,915,000
+  > This leaves the \$40,000 of lease principal in expenses. Government-wide, principal payments reduce the lease liability; only the interest is an expense.
+- \$3,067,000
+  > This keeps the \$240,000 capital outlay as an expense and records no amortization. Government-wide, the lease is a capital asset, amortized at \$240,000 ÷ 5 = \$48,000 a year.
+
+Start from the fund's expenditures of \$3,092,000. Remove the \$240,000 capital outlay and the \$40,000 of principal, which are an asset and a reduction of the liability government-wide. Add amortization of \$48,000 (\$240,000 ÷ 5) and the \$15,000 decrease in supplies inventory, because the city used \$315,000 of supplies while buying \$300,000. \$3,092,000 - \$240,000 - \$40,000 + \$48,000 + \$15,000 = \$2,875,000. The interest is an expense on both bases because it was due and paid at year-end.
+
+</MultipleChoice>
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Transaction | Governmental fund (modified accrual) | Government-wide (accrual) |
 |---|---|---|

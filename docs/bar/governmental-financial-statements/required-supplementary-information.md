@@ -1,3 +1,7 @@
+---
+uid: bar-required-supplementary-information
+---
+
 # Required Supplementary Information
 
 Some information is too important to leave out of a government's annual report but does not belong in the financial statements themselves. A ten-year history of the pension liability, a comparison of actual spending with the legal budget, and the measured condition of the road network all fall into this group. GASB calls it **required supplementary information (RSI)**. It is required, so leaving it out is a departure from GAAP, but it is not part of the basic financial statements, and the auditor applies only limited procedures to it.
@@ -6,7 +10,7 @@ The BAR blueprint asks you to recall the objectives and components of RSI other 
 
 ---
 
-## Where RSI Fits
+## Where RSI Fits {/* #where-rsi-fits */}
 
 The financial section of the ACFR is arranged in a fixed order:
 
@@ -21,9 +25,26 @@ MD&A is the only RSI that comes before the basic financial statements. Everythin
 
 The auditor's role explains why the distinction matters. The basic financial statements receive an audit opinion. For RSI, the auditor only inquires of management about how it was prepared, compares it with the statements and with what was learned in the audit, and reports in a separate RSI section of the auditor's report. No opinion is expressed on RSI. If RSI is omitted or departs from GASB requirements, the auditor says so in that section, but the opinion on the basic financial statements is **not** modified.
 
+<MultipleChoice>
+
+Grizzly County's annual report omits the 10-year schedule of changes in the net pension liability that GASB requires. Honeycomb & Hollow LLP has concluded that the county's basic financial statements are otherwise presented fairly in all material respects. How does the omission affect the auditor's report?
+
+- [o] An unmodified opinion, with the omission described in the RSI section
+  > Omitted RSI is reported in the separate RSI section of the auditor's report, which states that the omission does not affect the opinion on the basic financial statements.
+- A qualified opinion, because GASB requires the omitted schedule
+  > GASB requires RSI, but RSI is not part of the basic financial statements, so omitting it does not modify the opinion on them.
+- An unmodified opinion, with no mention of the omitted schedule
+  > Although RSI is not audited, the auditor's report has a separate RSI section, and that section must say that required information was omitted.
+- An adverse opinion, because the report omits information that GAAP requires
+  > An adverse opinion responds to pervasive misstatements in the basic financial statements. Omitted RSI does not affect the opinion on them at all.
+
+RSI is required by GASB, but it sits outside the basic financial statements, and the auditor applies only limited procedures to it and expresses no opinion on it. When RSI is omitted, the opinion on the basic financial statements stays unmodified, and the RSI section of the auditor's report states that management has omitted information that GAAP requires and that the omission does not affect the opinion.
+
+</MultipleChoice>
+
 ---
 
-## Budgetary Comparison Schedules
+## Budgetary Comparison Schedules {/* #budgetary-comparison-schedules */}
 
 A government's budget is a legal document, so readers want to know whether the government lived within it. Budgetary comparison schedules answer that question. They are required for the **General Fund** and for each **major special revenue fund that has a legally adopted annual budget**.
 
@@ -53,9 +74,26 @@ Older study materials say the variance column is "encouraged but not required" a
 
 The budget entries behind these schedules are covered in [Budgetary Accounting and Encumbrances](../governmental-transactions-and-items/budgetary-accounting-and-encumbrances.md), and the reporting itself in more depth in [Budgetary Comparison Reporting](budgetary-comparison-reporting.md).
 
+<MultipleChoice>
+
+Grizzly County is preparing the budgetary comparison for its general fund for the current year. The county budgets on a basis that differs from GAAP: it charges outstanding encumbrances against appropriations. Under GASB 103, how should Grizzly present the comparison?
+
+- As a basic statement or RSI, at the county's option, with a variance column encouraged
+  > This describes the superseded GASB 34 rules. GASB 103 removed both the option to present the comparison as a basic financial statement and the optional variance column.
+- As RSI, with a final-to-actual variance column and variances explained in MD&A
+  > GASB 103 requires an original-to-final variance column as well, and significant variances are explained in the notes to RSI, not in MD&A.
+- As a basic statement, with actual amounts restated to GAAP so no reconciliation is needed
+  > The comparison is no longer a basic statement, and the actual column uses the budgetary basis so it can be compared with the budget. A reconciliation to GAAP is required when the bases differ.
+- [o] As RSI, with both variance columns and a reconciliation of budgetary amounts to GAAP
+  > The comparison is RSI only, it shows original-to-final and final-to-actual variances, and because Grizzly's budgetary basis differs from GAAP, it is reconciled to the GAAP amounts in the fund statements.
+
+Under GASB 103, a budgetary comparison is presented only as RSI. It shows the original budget, the final budget, and actual amounts on the budgetary basis, with two required variance columns: original to final, and final to actual. Significant variances in both columns are explained in the notes to RSI. When the budgetary basis differs from GAAP, as Grizzly's does because of its encumbrances, the schedule is accompanied by a reconciliation to the GAAP amounts in the governmental fund statements, either on the schedule or in the notes to RSI.
+
+</MultipleChoice>
+
 ---
 
-## Pension Schedules (GASB 67 and 68)
+## Pension Schedules (GASB 67 and 68) {/* #pension-schedules-gasb-67-and-68 */}
 
 The net pension liability in the statement of net position is a single number at a single date. The pension RSI shows how it got there and where it is heading, using **10-year schedules**. A single or agent employer presents:
 
@@ -66,7 +104,7 @@ An employer in a **cost-sharing** plan reports its **proportionate share** of th
 
 Ten years of data are not required on day one. A government builds the schedules **prospectively**: it presents as many years as are available from when it first applied the standard until ten years have accumulated, and it does not restate earlier years for later changes in benefit terms or assumptions. Instead, the notes to RSI describe factors that significantly affect the trends, such as benefit changes or new assumptions.
 
-### Example: Schedule of Changes in Net Pension Liability (Three Years Accumulated)
+### Example: Schedule of Changes in Net Pension Liability (Three Years Accumulated) {/* #example-schedule-of-changes-in-net-pension-liability-three-years-accumulated */}
 
 | | Year 3 | Year 2 | Year 1 |
 |---|--:|--:|--:|
@@ -96,9 +134,41 @@ Ten years of data are not required on day one. A government builds the schedules
 
 Benefit payments appear twice because they reduce both the liability and the plan's assets. The Year 2 assumption change added \$800,000 to the liability, which is largely why the funded ratio fell that year even though plan assets grew.
 
+<MultipleChoice>
+
+Bear City is a single employer. Its pension plan reports the following for Year 4:
+
+| Item | Amount |
+|---|--:|
+| Total pension liability, beginning of year | \$50,000,000 |
+| Service cost | 2,500,000 |
+| Interest on the total pension liability | 3,700,000 |
+| Benefit payments | 3,000,000 |
+| Plan fiduciary net position, beginning of year | 36,000,000 |
+| Employer contributions | 2,100,000 |
+| Employee contributions | 900,000 |
+| Net investment income | 2,600,000 |
+| Administrative expense | 100,000 |
+| Covered payroll | 16,000,000 |
+
+What amount should Bear City report as the net pension liability at the end of Year 4 in its schedule of changes in the net pension liability and related ratios?
+
+- \$11,700,000
+  > This subtracts benefit payments from the total pension liability but not from plan fiduciary net position. The plan pays benefits out of its assets, so the payments reduce both.
+- \$14,000,000
+  > This is the net pension liability at the beginning of Year 4 (\$50,000,000 - \$36,000,000). The schedule rolls it forward for the year's changes to the ending balance.
+- [o] \$14,700,000
+  > The total pension liability of \$53,200,000 less plan fiduciary net position of \$38,500,000.
+- \$17,700,000
+  > This subtracts benefit payments from plan fiduciary net position but not from the total pension liability. Paying benefits settles part of the liability as well as using plan assets.
+
+The total pension liability rises by service cost and interest and falls by benefit payments: \$50,000,000 + \$2,500,000 + \$3,700,000 - \$3,000,000 = \$53,200,000. Plan fiduciary net position rises by contributions and investment income and falls by benefit payments and administrative expense: \$36,000,000 + \$2,100,000 + \$900,000 + \$2,600,000 - \$3,000,000 - \$100,000 = \$38,500,000. The net pension liability is \$53,200,000 - \$38,500,000 = \$14,700,000. Covered payroll is used only in the related ratio: the net pension liability is about 91.9% of covered payroll.
+
+</MultipleChoice>
+
 ---
 
-## OPEB Schedules (GASB 74 and 75)
+## OPEB Schedules (GASB 74 and 75) {/* #opeb-schedules-gasb-74-and-75 */}
 
 Other postemployment benefits (OPEB), mainly retiree health care, follow the same framework as pensions, with one important fork: **is the plan administered through a trust?** A qualifying trust is one in which contributions are irrevocable, the assets are dedicated to paying benefits under the plan's terms, and the assets are legally protected from the creditors of the employer, the plan administrator, and the plan members. The 2027 BAR blueprint covers both cases.
 
@@ -113,9 +183,26 @@ Many governments pay retiree health benefits from the General Fund as the bills 
 
 Note disclosures, not RSI, carry the sensitivity analysis: the OPEB liability recalculated with a discount rate 1 percentage point higher and lower, and with a health care cost trend rate 1 percentage point higher and lower.
 
+<MultipleChoice>
+
+Grizzly County pays its retirees' health insurance premiums from the general fund as they come due. It has also set aside \$2,000,000 in the general fund toward future retiree health costs, but the county board may spend that money for any purpose. No trust has been established for the plan. Which of the following should Grizzly present as required supplementary information for this OPEB plan?
+
+- A schedule of changes in the net OPEB liability, net of the reserve
+  > The \$2,000,000 is not held in a qualifying trust (the board can spend it on anything), so it is not plan assets and does not reduce the liability. There is no net OPEB liability to report.
+- A schedule comparing employer contributions with a required contribution
+  > A contribution schedule is presented only for a plan administered through a trust, when an actuarially determined, statutory, or contractual contribution exists. Grizzly makes no contributions to a trust.
+- [o] A schedule of changes in the total OPEB liability and related ratios
+  > For a plan not administered through a qualifying trust, the 10-year RSI schedule shows the changes in the total OPEB liability, and a note states that no assets are accumulated in a qualifying trust.
+- A schedule of the liability at discount rates 1 percentage point higher and lower
+  > The sensitivity of the OPEB liability to the discount rate (and to the health care cost trend rate) is a note disclosure, not RSI.
+
+Grizzly has a pay-as-you-go plan: there is no trust whose assets are irrevocable, dedicated to providing benefits, and protected from creditors, and money a government sets aside on its own does not count as plan assets. So the county reports a total OPEB liability, and its RSI is a 10-year schedule of changes in the total OPEB liability and related ratios, built up prospectively, with a note that no assets are accumulated in a trust that meets GASB 75's criteria. No contribution schedule is presented, and the sensitivity analysis goes in the notes.
+
+</MultipleChoice>
+
 ---
 
-## Modified Approach Schedules for Infrastructure
+## Modified Approach Schedules for Infrastructure {/* #modified-approach-schedules-for-infrastructure */}
 
 A government that elects the **modified approach** for an infrastructure network (roads or bridges, for example) does not depreciate those assets. In exchange, it must show readers that it is actually keeping them in the condition it promised. That evidence is RSI, and it is required **only** when the modified approach is used.
 
@@ -132,9 +219,26 @@ The numbers to remember are **three** and **five**: the three most recent condit
 
 :::
 
+<MultipleChoice>
+
+Bear City elected the modified approach for its street network in Year 1 and has completed condition assessments in Year 1, Year 3, and Year 5. Which of the following should Bear City present as RSI for the street network in its Year 6 annual report?
+
+- The Year 5 assessment, and estimated and actual preservation costs for Year 6
+  > The schedules show trends, not a single year: the three most recent complete condition assessments and five years of estimated and actual preservation costs.
+- The Year 3 and Year 5 assessments, and depreciation that would have been recorded
+  > The modified approach replaces depreciation, so no depreciation amount is presented. The RSI shows the three most recent assessments and five years of preservation costs.
+- The Year 1, 3, and 5 assessments, and estimated and actual costs for Years 4 to 6
+  > The assessments are right, but the cost comparison covers each of the past five reporting periods, Years 2 through 6, not three.
+- [o] The Year 1, 3, and 5 assessments, and estimated and actual costs for Years 2 to 6
+  > The RSI shows the three most recent complete condition assessments, with their dates, and estimated versus actual preservation costs for each of the past five reporting periods.
+
+A government that uses the modified approach presents two schedules as RSI for each network or subsystem: the results of the three most recent complete condition assessments, with their dates (here Years 1, 3, and 5), and the estimated amount needed to preserve the network at the established condition level compared with the amount actually expensed, for each of the past five reporting periods (Years 2 through 6). No depreciation is recorded under the modified approach, so none is presented.
+
+</MultipleChoice>
+
 ---
 
-## Key Takeaways for the Exam
+## Key Takeaways for the Exam {/* #key-takeaways-for-the-exam */}
 
 | Concept | Remember |
 |---------|----------|

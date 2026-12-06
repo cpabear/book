@@ -1,10 +1,14 @@
+---
+uid: aud-understanding-the-entity-and-its-environment
+---
+
 # Understanding the Entity and Its Environment
 
 An auditor cannot judge what might be wrong in the financial statements without first knowing how the business makes money, what pressures it faces, and how its numbers are produced. AU-C 315 (as revised by SAS 145) and PCAOB AS 2110 require that understanding in every audit as the basis for identifying and assessing the risks of material misstatement. This chapter works from the outside in. It starts with the external factors that affect the entity, including the basic economic concepts the blueprint tests, then turns to internal factors such as ownership, governance under the Sarbanes-Oxley Act, strategy, and the use of technology. It closes with accounting policies, internal control and the IT environment, business processes, and the sources the auditor draws on.
 
 ---
 
-## Why the Understanding Matters
+## Why the Understanding Matters {/* #why-the-understanding-matters */}
 
 The understanding of the entity is the auditor's frame of reference for the whole audit. It is used to:
 
@@ -18,7 +22,7 @@ The understanding of the entity is the auditor's frame of reference for the whol
 
 ---
 
-## External Factors
+## External Factors {/* #external-factors */}
 
 The auditor considers the factors outside the entity that could affect its operations or the inherent risk of misstatement. The blueprint lists economic, environmental, financial reporting framework, government policy, industry, regulatory, supply chain, and technology factors. In practice these include:
 
@@ -35,7 +39,7 @@ Questions often ask which external factor is most relevant to a specific risk. A
 
 :::
 
-### Economic Concepts the Exam Tests
+### Economic Concepts the Exam Tests {/* #economic-concepts-the-exam-tests */}
 
 The blueprint expects candidates to understand a few basic economic ideas and to connect them to audit risk.
 
@@ -61,9 +65,43 @@ Demand is **elastic** when the absolute value is greater than 1 (buyers respond 
 | **Bond yields** | The return investors require on bonds | Rising yields lower the value of bond investments and raise discount rates used in impairment tests and fair value models |
 | **Unemployment rate** | The share of the labor force without jobs; a lagging indicator | Higher unemployment hurts collections for lenders and consumer businesses |
 
+<MultipleChoice>
+
+Bear Co. sells 100,000 units a year of its only product at \$50 per unit, and its variable cost is \$30 per unit. Management's going concern forecast assumes that Bear will raise the price to \$55 next year with no change in units sold. The auditor obtains an industry study that estimates the price elasticity of demand for the product at 2.0. Using that elasticity, what revenue should the auditor expect for next year?
+
+- \$4,000,000
+  > This applies the 20% drop in units to the old price (80,000 × \$50). The forecast is at the new price of \$55.
+- [o] \$4,400,000
+  > A 10% price increase with an elasticity of 2.0 reduces units sold by 20%, to 80,000, and 80,000 × \$55 = \$4,400,000.
+- \$5,225,000
+  > This divides the price change by the elasticity (10% ÷ 2.0 = 5% fewer units, or 95,000 × \$55). Elasticity is the percentage change in quantity divided by the percentage change in price, so the quantity change is the price change times the elasticity.
+- \$5,500,000
+  > This is management's forecast, which assumes no loss of volume. With an elasticity above 1, demand is elastic, and a price increase cuts units sold by a larger percentage.
+
+Price elasticity of demand equals the percentage change in quantity demanded divided by the percentage change in price. The price rises from \$50 to \$55, or 10%, so with an elasticity of 2.0 the quantity demanded falls 20%, from 100,000 to 80,000 units. Expected revenue is 80,000 × \$55 = \$4,400,000, 12% below this year's \$5,000,000 rather than 10% above it. The forecast's assumption is not plausible for a product with elastic demand, and the auditor should challenge it. The variable cost is not needed to compute revenue.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. sells lumber and other building products. Its going concern forecast assumes that demand will recover next year as the economy comes out of a recession. To evaluate that assumption, the auditor wants an economic indicator that tends to change before the economy as a whole does. Which indicator best meets that need?
+
+- [o] Building permits issued
+  > Building permits are a leading indicator: they rise or fall before construction and the wider economy do, and they bear directly on demand for Polar's products.
+- Gross domestic product
+  > GDP is a coincident indicator. It measures the economy's output as it happens, so it confirms a recovery rather than signaling one in advance.
+- The unemployment rate
+  > Unemployment is a lagging indicator. Employers tend to hire only after a recovery is under way, so the rate falls after the economy has already turned.
+- The consumer price index
+  > The CPI measures prices paid by consumers and tends to lag the business cycle. It says little about whether construction demand is about to recover.
+
+Economic indicators are grouped by when they move relative to the economy. Leading indicators, such as building permits, new orders, stock prices, and the gap between long-term and short-term interest rates, change first. Coincident indicators, such as GDP, industrial production, and payroll employment, move with it. Lagging indicators, such as the unemployment rate and consumer price inflation, change afterward. An auditor testing a forecast of recovery looks to leading indicators, preferably ones tied to the entity's own market.
+
+</MultipleChoice>
+
 ---
 
-## Internal Factors
+## Internal Factors {/* #internal-factors */}
 
 Next the auditor looks at the entity itself. The blueprint groups the internal factors that define the nature of an entity as its operations, ownership and governance structure, investment and financing plans, selection of accounting policies, objectives and strategies, and adoption and use of technologies, including artificial intelligence.
 
@@ -75,7 +113,7 @@ Next the auditor looks at the entity itself. The blueprint groups the internal f
 
 **Example:** Kodiak Partners is a private equity fund organized as a limited partnership. The auditor's understanding includes its investment strategy, the valuation methods used for portfolio companies (which involve significant estimation), the management fee and carried interest arrangements, and the division of authority between the general partner and the limited partners.
 
-### Corporate Governance Under the Sarbanes-Oxley Act
+### Corporate Governance Under the Sarbanes-Oxley Act {/* #corporate-governance-under-the-sarbanes-oxley-act */}
 
 For issuers, part of the understanding is the entity's responsibilities under the corporate governance provisions of the **Sarbanes-Oxley Act of 2002** (SOX). The key provisions are:
 
@@ -90,9 +128,26 @@ For issuers, part of the understanding is the entity's responsibilities under th
 
 The provisions that govern auditors themselves, such as the prohibited nonaudit services, are covered in [SEC, PCAOB, and Other Independence Rules](../ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules.md).
 
+<MultipleChoice>
+
+Grizzly Inc. is an issuer. Its auditor is gaining an understanding of how the company meets its governance responsibilities under the Sarbanes-Oxley Act of 2002. Under the Act, which of the following is a responsibility of Grizzly's audit committee?
+
+- Certifying that each quarterly report fairly presents the company's financial position
+  > Section 302 places the certification of annual and quarterly reports on the CEO and CFO, not the audit committee.
+- Reporting annually on the effectiveness of internal control over financial reporting
+  > Section 404(a) requires management to assess and report on internal control over financial reporting. The audit committee oversees the process but does not issue the report.
+- Attesting to the effectiveness of internal control over financial reporting
+  > Under Section 404(b), the external auditor attests to internal control for larger public companies. That is the auditor's report, not the audit committee's.
+- [o] Appointing, compensating, and overseeing the work of the external auditor
+  > Section 301 makes the audit committee, made up of independent directors, directly responsible for appointing, compensating, and overseeing the auditor, and for procedures to handle complaints.
+
+The Sarbanes-Oxley Act divides governance responsibilities among several parties. The audit committee, made up of independent directors, appoints, compensates, and oversees the external auditor and sets up procedures for complaints, including confidential reports from employees (Section 301). The CEO and CFO certify each annual and quarterly report (Section 302). Management reports on internal control over financial reporting (Section 404(a)), and for larger public companies the auditor attests to it (Section 404(b)).
+
+</MultipleChoice>
+
 ---
 
-## Accounting Policies and the Financial Reporting Framework
+## Accounting Policies and the Financial Reporting Framework {/* #accounting-policies-and-the-financial-reporting-framework */}
 
 The auditor understands the **applicable financial reporting framework** (U.S. GAAP, IFRS, or a special-purpose framework) and how the entity selects and applies its accounting policies: revenue recognition, inventory costing, depreciation, significant estimates and their assumptions, changes in policies, and new standards adopted.
 
@@ -105,7 +160,7 @@ The auditor understands the **applicable financial reporting framework** (U.S. G
 
 ---
 
-## Internal Control and the IT Environment
+## Internal Control and the IT Environment {/* #internal-control-and-the-it-environment */}
 
 The auditor obtains an understanding of the entity's **system of internal control**, organized around the five COSO components (covered in detail in the [COSO Framework](../internal-control/coso-framework.md) chapter). SAS 145 distinguishes what the auditor does for each:
 
@@ -123,15 +178,49 @@ Understanding internal control is required in **every** audit. **Testing** contr
 
 :::
 
+<MultipleChoice>
+
+The auditor of Grizzly Inc., a nonissuer, plans a fully substantive approach and will not rely on any controls. Which of the following must the auditor still do for the controls it identifies as addressing risks at the assertion level, such as controls over journal entries?
+
+- Test their operating effectiveness throughout the period
+  > Testing operating effectiveness is required only when the auditor plans to rely on controls or when substantive procedures alone cannot provide sufficient appropriate evidence.
+- Test them only if they address a significant risk
+  > Controls over a significant risk must be tested in the current period only if the auditor plans to rely on them. A significant risk calls for evaluating the related controls' design and implementation, not for testing them.
+- Document them without evaluating them, because no reliance is planned
+  > The understanding of internal control is required on every audit, and for identified controls it includes evaluating their design and implementation whether or not the auditor relies on them.
+- [o] Evaluate their design and determine whether they are implemented
+  > For each identified control, AU-C 315 requires the auditor to evaluate its design and determine whether it has been implemented, on every audit.
+
+Under AU-C 315, as revised by SAS 145, the auditor identifies the controls that address risks of material misstatement at the assertion level, including controls over significant risks and over journal entries, and for each one evaluates its design and determines whether it has been implemented. That requires more than inquiry: observation, inspection, or a walkthrough. Testing operating effectiveness is a separate step, required only when the auditor plans to rely on the controls or when substantive procedures alone cannot provide sufficient appropriate evidence.
+
+</MultipleChoice>
+
 ---
 
-## Business Processes and Walkthroughs
+## Business Processes and Walkthroughs {/* #business-processes-and-walkthroughs */}
 
 The auditor learns how each significant class of transactions is **initiated**, **authorized**, **recorded**, **processed**, **corrected**, and **reported**, and documents that flow with **flowcharts**, **process diagrams**, or **narratives**. A **walkthrough** follows a single transaction, such as one Bear Co. sale, from the customer's purchase order to the general ledger and the financial statements, using the entity's own documents and systems, to confirm the understanding and to evaluate the design and implementation of the controls along the way. [Business Processes and Walkthroughs](../internal-control/business-processes-and-walkthroughs.md) covers identifying significant processes and data flows, performing and documenting a walkthrough, and concluding whether transaction-level controls are effectively designed and placed in operation.
 
+<MultipleChoice>
+
+As part of obtaining an understanding of Bear Co.'s sales process, the auditor follows one credit sale from the customer's purchase order through shipping, billing, and posting to the general ledger, using Bear's own documents and systems and asking employees about the controls they perform at each step. What does this walkthrough primarily provide evidence about?
+
+- Whether the sales controls operated effectively throughout the year
+  > A single transaction shows how a control worked once. Evidence that a control operated effectively throughout the period requires tests of controls over a sample of transactions or periods.
+- [o] Whether the controls are suitably designed and implemented
+  > A walkthrough confirms the auditor's understanding of how transactions flow and lets it evaluate the design of the controls along the way and determine that they have been placed in operation.
+- Whether the sales recorded during the year actually occurred
+  > Occurrence of recorded sales is tested with substantive procedures, such as vouching a sample of recorded sales to shipping documents. One transaction says little about the whole class.
+- Whether the year-end receivables are stated at the right amount
+  > Valuation of receivables is addressed with substantive procedures, such as reviewing the aging and subsequent collections, not by following one sale through the process.
+
+A walkthrough follows a transaction from initiation to the financial statements, using the entity's documents and systems, to confirm the auditor's understanding of the process and to evaluate the design and implementation of the controls along the way. Evaluating design and implementation is required on every audit; testing operating effectiveness is a separate step that needs evidence across the period.
+
+</MultipleChoice>
+
 ---
 
-## Sources of Information and Documentation
+## Sources of Information and Documentation {/* #sources-of-information-and-documentation */}
 
 The understanding comes from many sources: inquiries of management, accounting staff, internal audit, and legal counsel; prior-year audit documentation; board minutes, budgets, and strategic plans; industry publications and AICPA audit guides; regulatory filings; credit reports and economic data; and observation of operations. The engagement team's discussion of how the statements could be misstated (described in [Risk Assessment Procedures](./risk-assessment-procedures.md)) pulls these together.
 
@@ -141,7 +230,7 @@ The auditor documents the key elements of the understanding, the sources used, t
 
 ---
 
-## Summary
+## Summary {/* #summary */}
 
 | Topic | Key Point |
 |---|---|

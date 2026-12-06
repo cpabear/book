@@ -1,3 +1,7 @@
+---
+uid: bar-non-financial-and-non-gaap-measures
+---
+
 # Non-Financial and Non-GAAP Measures of Performance
 
 GAAP statements give a standardized view of an entity's results, but they do not capture everything that matters. Depreciation choices change reported income without changing cash. A one-time restructuring charge can make one year look worse than the next. And many of a company's real strengths, such as its brand, its people, and the quality of its processes, never appear on the balance sheet at all.
@@ -16,7 +20,7 @@ graph LR
 
 ---
 
-## Non-GAAP Financial Measures
+## Non-GAAP Financial Measures {/* #non-gaap-financial-measures */}
 
 A non-GAAP measure starts from a GAAP amount and adds or removes items to highlight what management considers recurring performance or cash-generating ability. These are the measures you are most likely to see:
 
@@ -29,7 +33,7 @@ A non-GAAP measure starts from a GAAP amount and adds or removes items to highli
 | Adjusted Net Income | Net income | Remove non-recurring items, net of tax |
 | Same-Store Sales | Revenue | Count only locations open in both periods |
 
-### EBITDA
+### EBITDA {/* #ebitda */}
 
 EBITDA (earnings before interest, taxes, depreciation, and amortization) removes the effects of financing decisions (interest), tax jurisdictions (taxes), and noncash cost allocations (depreciation and amortization). The result is a rough measure of operating earning power that is easier to compare across companies with different capital structures.
 
@@ -54,7 +58,7 @@ EBITDA is **not** a GAAP measure and is **not** a substitute for operating cash 
 
 :::
 
-### Adjusted EBITDA
+### Adjusted EBITDA {/* #adjusted-ebitda */}
 
 Management often goes a step further and presents "Adjusted EBITDA," which also removes items it considers unrepresentative of ongoing operations, such as restructuring charges, stock-based compensation, or acquisition costs.
 
@@ -71,7 +75,37 @@ The catch is that management chooses what to exclude. An analyst should read the
 
 The definition matters for judging risk as well as performance. Lenders often write covenants in terms of **debt-to-EBITDA** (leverage) and **EBITDA-to-interest** (coverage). If Bear Co. has \$1,170,000 of debt, its leverage is \$1,170,000 ÷ \$390,000 = 3.0x on EBITDA but only about 2.5x (\$1,170,000 ÷ \$465,000) on Adjusted EBITDA, and its interest coverage is \$390,000 ÷ \$30,000 = 13.0x. Before deciding how close a company is to a covenant limit, check which definition the loan agreement uses.
 
-### Free Cash Flow (FCF)
+<MultipleChoice>
+
+Grizzly Industries' loan agreement limits its ratio of total debt to EBITDA to 3.25. The agreement defines EBITDA as net income plus interest, income taxes, depreciation, and amortization, with no other adjustments. For Year 2, Grizzly reported the following (net income is after all of the expenses listed):
+
+| Item | Amount |
+|---|---:|
+| Net income | \$500,000 |
+| Interest expense | 80,000 |
+| Income tax expense | 160,000 |
+| Depreciation | 120,000 |
+| Amortization | 40,000 |
+| Restructuring charges | 60,000 |
+| Stock-based compensation | 40,000 |
+| Total debt, December 31, Year 2 | 2,700,000 |
+
+What is Grizzly's ratio of total debt to EBITDA under the loan agreement?
+
+- 2.70x
+  > This divides by Adjusted EBITDA of \$1,000,000, which also adds back the restructuring charges and stock-based compensation. The loan agreement allows no adjustments beyond interest, taxes, depreciation, and amortization.
+- [o] 3.00x
+  > EBITDA is \$500,000 + \$80,000 + \$160,000 + \$120,000 + \$40,000 = \$900,000, and \$2,700,000 ÷ \$900,000 = 3.00x, inside the 3.25 limit.
+- 3.65x
+  > This divides by EBIT of \$740,000. It adds back interest and taxes but not depreciation and amortization, the "DA" in EBITDA.
+- 5.40x
+  > This divides debt by net income of \$500,000. EBITDA adds interest, taxes, depreciation, and amortization back to net income.
+
+EBITDA starts from net income and adds back interest, income taxes, depreciation, and amortization, which gives \$900,000. Debt of \$2,700,000 is 3.00 times that, so Grizzly meets the covenant with a little room. Management might also present Adjusted EBITDA of \$1,000,000, which excludes the restructuring charges and stock-based compensation, but a covenant is measured on the loan agreement's definition. On the adjusted figure the ratio would look like 2.70x and overstate how much room Grizzly has.
+
+</MultipleChoice>
+
+### Free Cash Flow (FCF) {/* #free-cash-flow-fcf */}
 
 Free cash flow is the cash left for debt and equity holders after the entity has paid for the capital spending needed to maintain or expand its asset base.
 
@@ -89,7 +123,7 @@ $$
 
 FCF is a common input to discounted cash flow valuation and to judging whether a dividend can be sustained.
 
-### Core Earnings and Adjusted Net Income
+### Core Earnings and Adjusted Net Income {/* #core-earnings-and-adjusted-net-income */}
 
 Both measures try to show sustainable earning power. **Core earnings** remove gains and losses that are not expected to recur, such as gains on asset sales, impairment charges, and litigation settlements. **Adjusted net income** removes similar items on an **after-tax** basis, so the result is still a bottom-line figure.
 
@@ -102,7 +136,24 @@ Both measures try to show sustainable earning power. **Core earnings** remove ga
 | Add: Restructuring charge (after tax) | \$20,000 |
 | **Adjusted Net Income** | **\$155,000** |
 
-### Same-Store Sales (Comparable-Store Sales)
+<MultipleChoice>
+
+Panda Industries reported net income of \$600,000 for Year 2, after income tax at 25%. Its pretax income included an \$80,000 gain on the sale of a warehouse, a \$120,000 impairment charge on a plant it closed, and \$50,000 of stock-based compensation expense, which Panda incurs every year. Panda defines adjusted net income as net income excluding nonrecurring gains and losses, net of tax. What adjusted net income should Panda report for Year 2?
+
+- \$570,000
+  > This adds back the gain and subtracts the impairment charge, the reverse of the adjustments. A nonrecurring gain is removed from income, and a nonrecurring loss is added back.
+- [o] \$630,000
+  > The after-tax gain of \$60,000 (\$80,000 × 75%) comes out and the after-tax impairment of \$90,000 (\$120,000 × 75%) goes back in: \$600,000 - \$60,000 + \$90,000.
+- \$640,000
+  > This makes the adjustments at their pretax amounts. Net income is after tax, so each adjustment is made net of the 25% tax effect.
+- \$667,500
+  > This also adds back \$37,500 of stock-based compensation net of tax. Panda incurs that expense every year, so it is not a nonrecurring item under its own definition.
+
+Adjusted net income starts from net income and removes the nonrecurring items at their after-tax amounts. The gain on the warehouse raised net income by \$80,000 × (1 - 25%) = \$60,000, so it is subtracted, and the impairment lowered net income by \$120,000 × 75% = \$90,000, so it is added back: \$600,000 - \$60,000 + \$90,000 = \$630,000. Stock-based compensation recurs every year and is a real cost of paying employees, so it stays in.
+
+</MultipleChoice>
+
+### Same-Store Sales (Comparable-Store Sales) {/* #same-store-sales-comparable-store-sales */}
 
 Retailers and restaurant chains grow in two ways: by selling more at existing locations and by opening new ones. Same-store sales measure only the first. The calculation includes only locations open during **both** the current and prior periods, which isolates organic growth.
 
@@ -112,9 +163,37 @@ $$
 
 For example, Polar Inc.'s total sales rose from \$10.0 million to \$12.0 million, a 20% increase. But \$1.5 million came from stores opened this year. The stores open in both years sold \$10.5 million, up from \$10.0 million, so same-store sales grew only 5%. Most of the growth came from expansion, not from selling more at existing stores.
 
+Each company defines which stores are comparable, and the definition matters as much as the arithmetic. A common definition counts a store only once it has been open for all of both periods, and drops a store from both periods once it closes, so that the two periods compare exactly the same set of stores. A store that opened during the prior year, or closed during the current one, would otherwise inflate or depress the growth rate.
+
 Strictly, same-store sales is not a non-GAAP financial measure under the SEC's definition when the underlying sales are measured under GAAP. That definition leaves out measures calculated only from GAAP amounts and operating data, such as same-store sales and sales per square foot, so the SEC treats them as operating metrics or key performance indicators. Analysts use them alongside the non-GAAP measures above.
 
-### SEC Rules on Non-GAAP Measures
+<MultipleChoice>
+
+Polar Inc. counts a store in same-store sales only if it was open for all of both years being compared. Its sales, in millions of dollars, were:
+
+| Stores | Year 1 | Year 2 |
+|---|---:|---:|
+| 40 stores open throughout both years | \$20.0 | \$21.0 |
+| Store opened March 1, Year 2 | 0.0 | 1.2 |
+| Store closed June 30, Year 2 | 1.0 | 0.4 |
+| **Total** | **21.0** | **22.6** |
+
+What was Polar's same-store sales growth for Year 2?
+
+- 1.9%
+  > This keeps the closed store in both years. It was open for only half of Year 2, so its falling sales reflect the closing, not demand at comparable stores.
+- 4.8%
+  > This divides the \$1.0 million increase by Year 2 sales of \$21.0 million. Growth is measured against the prior period, \$20.0 million.
+- [o] 5.0%
+  > Only the 40 stores open throughout both years count: (\$21.0 million - \$20.0 million) ÷ \$20.0 million = 5.0%.
+- 7.6%
+  > This is total sales growth, (\$22.6 million - \$21.0 million) ÷ \$21.0 million. It mixes in the new store and the closed one, which same-store sales are designed to leave out.
+
+Same-store sales compare the same set of stores in both periods. Under Polar's definition, the store opened in March of Year 2 and the store closed in June of Year 2 are both excluded, leaving the 40 stores open throughout: \$20.0 million in Year 1 and \$21.0 million in Year 2, growth of 5.0%. Total sales grew 7.6%, so part of the headline growth came from the new store rather than from selling more at existing ones.
+
+</MultipleChoice>
+
+### SEC Rules on Non-GAAP Measures {/* #sec-rules-on-non-gaap-measures */}
 
 The SEC does not prohibit non-GAAP measures. It requires transparency, so that investors can see the adjustments and judge them. **Regulation G** applies whenever a public company discloses a non-GAAP measure publicly. **Item 10(e) of Regulation S-K** adds requirements for measures that appear in SEC filings.
 
@@ -130,13 +209,30 @@ The SEC does not prohibit non-GAAP measures. It requires transparency, so that i
 
 Earnings releases furnished to the SEC on Form 8-K (Item 2.02) are not filed, but they must still meet the reconciliation, prominence, and purpose requirements. The staff positions in the last two rows come from the SEC staff's Compliance and Disclosure Interpretations (C&DIs) on non-GAAP measures, last revised in December 2022. For the exam, Item 10(e) of Regulation S-K is the rule to know, because Regulation S-K is one of the SEC references listed in the BAR blueprint.
 
+<MultipleChoice>
+
+Grizzly Industries, a public company, plans to present non-GAAP measures in the MD&A section of its annual report on Form 10-K. For each measure, it will present the most directly comparable GAAP measure, a reconciliation to it, and a statement of why the measure is useful to investors. Which of the following presentations is permitted?
+
+- [o] Adjusted EBITDA, presented after net income
+  > A measure with a different title from EBITDA may carry other adjustments, and placing it after net income gives the GAAP measure greater prominence. With the reconciliation and statement of purpose, it meets Item 10(e).
+- Free cash flow per share, presented after operating cash flow
+  > Free cash flow is a liquidity measure, and liquidity measures may not be presented per share, whatever their placement or reconciliation.
+- A measure titled EBITDA that also excludes restructuring charges
+  > A measure called EBITDA must be calculated exactly as the acronym says. One with further adjustments needs a different title, such as Adjusted EBITDA.
+- Adjusted net income, presented in the notes to the financial statements
+  > Non-GAAP measures may not appear on the face of the financial statements or in the notes. They belong in MD&A, earnings releases, and similar disclosures outside the statements.
+
+Item 10(e) of Regulation S-K does not ban non-GAAP measures in filings; it sets conditions. Each measure needs the comparable GAAP measure with equal or greater prominence, a reconciliation, and a statement of purpose, and some presentations are prohibited outright: non-GAAP measures in the financial statements or notes, liquidity measures per share, and measures called EBIT or EBITDA that are calculated any other way. Adjusted EBITDA, clearly titled and shown after net income, fits within those rules.
+
+</MultipleChoice>
+
 ---
 
-## Non-Financial Measures of Performance
+## Non-Financial Measures of Performance {/* #non-financial-measures-of-performance */}
 
 Non-financial measures track the customers, employees, and operations that produce financial results. Many are **leading indicators**: a falling retention rate or rising employee turnover usually shows up first in these measures and only later in lower revenue and higher hiring costs.
 
-### Common Non-Financial Measures
+### Common Non-Financial Measures {/* #common-non-financial-measures */}
 
 | Category | Measure | Formula or Description |
 |---|---|---|
@@ -147,7 +243,7 @@ Non-financial measures track the customers, employees, and operations that produ
 | **Service** | Ticket Response Time | Average time from a customer inquiry to the first response |
 | **Quality** | Defect Rate | $\text{Defective Units} \div \text{Total Units Produced} \times 100$ |
 
-### Worked Example: Grizzly Industries
+### Worked Example: Grizzly Industries {/* #worked-example-grizzly-industries */}
 
 Grizzly Industries tracks the following metrics for the first quarter:
 
@@ -182,9 +278,26 @@ $$
 
 Note that 9% turnover in one quarter would be roughly 36% for a full year, which would be high for most industries.
 
+<MultipleChoice>
+
+Sloth Security had 4,000 subscribers at the start of Year 2. During the year it signed 900 new subscribers, and it ended the year with 4,300. Its net promoter score rose from 32 to 41 over the same period. What was Sloth Security's customer retention rate for Year 2?
+
+- 15.0%
+  > This is the share of starting subscribers lost (600 ÷ 4,000), the churn rate. The retention rate is its complement.
+- 79.1%
+  > This divides the 3,400 retained subscribers by the 4,300 at year-end. Retention measures how many of the customers at the start of the period stayed, so the base is the 4,000 starting subscribers.
+- [o] 85.0%
+  > Of the 4,300 subscribers at year-end, 900 were new, so 3,400 of the 4,000 starting subscribers stayed: 3,400 ÷ 4,000 = 85%.
+- 107.5%
+  > This divides ending subscribers by starting subscribers. That measures growth in the subscriber base, and it counts the 900 new subscribers as if they had been retained.
+
+The retention rate is (ending customers - new customers) ÷ starting customers = (4,300 - 900) ÷ 4,000 = 85%. Put the other way, Sloth lost 600 subscribers (4,000 + 900 - 4,300), a churn rate of 15%. New subscribers are left out because they were not there at the start to be retained. The net promoter score is a separate customer measure and does not enter the calculation.
+
+</MultipleChoice>
+
 ---
 
-## The Balanced Scorecard
+## The Balanced Scorecard {/* #the-balanced-scorecard */}
 
 The **balanced scorecard**, developed by Robert Kaplan and David Norton, translates strategy into objectives and measures from **four perspectives**. Its purpose is balance: it keeps management from watching financial results while ignoring the customer, process, and people drivers that produce them.
 
@@ -195,7 +308,7 @@ The **balanced scorecard**, developed by Robert Kaplan and David Norton, transla
 | **Internal Process** | What must we excel at? | Reduce defects; shorten cycle times | Defect rate, order fulfillment time, process cost |
 | **Learning and Growth** | Can we keep improving and creating value? | Develop talent; foster innovation | Training hours per employee, turnover rate, patents filed |
 
-### Balanced Scorecard Example: Cub Entertainment
+### Balanced Scorecard Example: Cub Entertainment {/* #balanced-scorecard-example-cub-entertainment */}
 
 Cub Entertainment set the following targets for the year:
 
@@ -216,7 +329,7 @@ When a question presents a balanced scorecard, look for **conflicting signals** 
 
 :::
 
-### Linking the Perspectives
+### Linking the Perspectives {/* #linking-the-perspectives */}
 
 The scorecard is most useful when the measures are linked in a cause-and-effect chain, running from learning and growth, through internal processes and customers, to financial results. For a security monitoring company such as Sloth Security, the chain might look like this:
 
@@ -238,9 +351,26 @@ Tracing the chain shows management which operational levers matter most and wher
 | Compare with peers | Benchmarked EBITDA margins, turnover rates, NPS |
 | Evaluate dividend sustainability | FCF relative to dividend payments |
 
+<MultipleChoice>
+
+Polar Inc.'s strategy is to win more grocery chain customers by filling their orders faster and more completely than its competitors. It is building a balanced scorecard around that strategy. Which of the following measures belongs in the internal process perspective?
+
+- Percentage of orders delivered on time
+  > On-time delivery is the result the grocery chains see, so it belongs in the customer perspective. The internal process measure tracks the operation that produces it.
+- Revenue from grocery chain customers
+  > Revenue is a financial outcome of the strategy, so it belongs in the financial perspective, at the end of the cause-and-effect chain.
+- Training hours per warehouse employee
+  > Training builds the capabilities of employees, so it belongs in the learning and growth perspective, at the start of the chain.
+- [o] Order fulfillment cycle time
+  > Cycle time measures how well Polar runs the process of filling orders, the internal process the strategy says it must excel at.
+
+The four perspectives form a chain. Training (learning and growth) should shorten order fulfillment (internal process), which should improve on-time delivery and win customers (customer), which should raise revenue (financial). Cycle time is the measure of the process itself. On-time delivery is close to it, but it measures the outcome from the customer's side, which is why the balanced scorecard places it in the customer perspective.
+
+</MultipleChoice>
+
 ---
 
-## Benchmarking
+## Benchmarking {/* #benchmarking */}
 
 Benchmarking compares an entity's measures with a reference point: its own results elsewhere in the business, its competitors, or the best performers at a particular task.
 
@@ -274,7 +404,7 @@ Bear Co. trails the industry on all four measures (pp means percentage points). 
 
 ---
 
-## Limitations of Non-GAAP Measures
+## Limitations of Non-GAAP Measures {/* #limitations-of-non-gaap-measures */}
 
 Non-GAAP measures are useful, but they carry risks that analysts and exam candidates must keep in mind.
 

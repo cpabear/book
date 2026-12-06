@@ -28,10 +28,11 @@ Most changes reload automatically while the dev server is running. Search is bui
 | `npm run build` | Build the production site into `build/` and generate the Pagefind search index |
 | `npm run serve` | Serve the production build locally |
 | `npm run typecheck` | Run TypeScript type checking |
+| `npm run check-questions` | Lint the practice questions and heading IDs |
 | `npm run clear` | Clear the Docusaurus cache |
 | `npx wrangler dev` | Serve `build/` locally with Cloudflare's routing, including redirects and 404 handling (run after a build) |
 
-Before opening a pull request, run `npm run build && npm run typecheck`. The build fails on broken internal links.
+Before opening a pull request, run `npm run build && npm run typecheck`. The build fails on broken internal links and anchors, and on missing or repeated page and heading IDs.
 
 ## Project Layout
 
@@ -39,11 +40,13 @@ Before opening a pull request, run `npm run build && npm run typecheck`. The bui
 |---|---|
 | `docs/<section>/` | Chapter content in Markdown (MDX), one folder per exam section |
 | `sidebars.ts` | Sidebar structure for each section |
-| `src/components/` | Custom components, including the `JournalEntry` table |
-| `src/pages/` | The home page, the about page, and the 2027 blueprint guide (`/blueprint/2027`) |
-| `src/theme/` | Swizzled theme components: `CodeBlock` (journal entries), `Mermaid` (diagram rendering and click-to-enlarge), and `SearchBar` (Pagefind) |
-| `static/` | Images, the favicon, and `_redirects` for pages that have moved |
-| `content/` | Planning material, such as the AICPA blueprint and a topic checklist |
+| `src/components/` | Custom components, including the `JournalEntry` table and the `MultipleChoice` practice question |
+| `src/pages/` | The home page, the about page, What's new (`/whats-new`), and the 2027 blueprint guide (`/blueprint/2027`) |
+| `src/theme/` | Swizzled theme components: `CodeBlock` (journal entries), `Mermaid` (diagram rendering and click-to-enlarge), `SearchBar` (Pagefind), and `MDXComponents` (makes `<MultipleChoice>` available on every page) |
+| `plugins/` | Local Docusaurus plugins: stable reference checks and `refs.json` (`book-refs.ts`), the book version (`book-version.ts`), and practice question checks (`remark-multiple-choice.ts`) |
+| `static/` | Images, the favicon, `_redirects` for pages that have moved, and `_headers` |
+| `retired-refs.json` | Page and heading IDs that were removed, each mapped to its replacement |
+| `content/` | Planning material, such as the AICPA blueprint and a topic checklist, and research notes in `content/research/` |
 | `docusaurus.config.ts` | Site configuration |
 | `wrangler.jsonc` | Cloudflare Workers configuration for production and preview deployments |
 | `AGENTS.md` | Conventions for contributors and AI agents, including the AI agent policy |
@@ -52,7 +55,11 @@ Before opening a pull request, run `npm run build && npm run typecheck`. The bui
 
 The book should read like a book, not a rulebook. Open each chapter by saying what the topic is and why it matters, explain an idea before stating the rule, and follow with a short worked example. Cover what the blueprint tests and leave out the rest.
 
-To add a page, create the Markdown file in the right `docs/<section>/` folder and add its ID to `sidebars.ts`.
+To add a page, create the Markdown file in the right `docs/<section>/` folder, give it a `uid` in its front matter, run `npm run write-heading-ids`, and add its ID to `sidebars.ts`.
+
+A section can end with a practice question in a `<MultipleChoice>` card, written in the style of the CPA exam; each exam section has about 300, and `npm run check-questions` lints them. Every choice needs its own explanation, and every question needs an overall explanation; the build fails without them. See "Practice Questions" in [AGENTS.md](AGENTS.md).
+
+Every chapter and heading has a fixed ID (`far-inventory`, `far-inventory#lower-of-cost-and-net-realizable-value`) that links from the test bank rely on, so never change or reuse one. Each build checks the IDs and publishes them, with the current URL and a hash of each section's text, in `/refs.json`. See "Stable References" in [AGENTS.md](AGENTS.md).
 
 [AGENTS.md](AGENTS.md) has the full conventions, including:
 
@@ -69,6 +76,7 @@ AI coding agents should read [AGENTS.md](AGENTS.md) before making changes; most 
 
 - **Mermaid is pinned to version 11** through `overrides` in `package.json`. Mermaid 12 left many diagrams blank after a switch between light and dark mode. Before removing the pin, check that every diagram still renders in both modes.
 - **Moved pages** need a 301 rule in `static/_redirects` so old links keep working. For example, `/blueprint/2026` redirects to `/blueprint/2027`.
+- **The version is a date.** The footer shows the date of the commit the site was built from, which on `main` is the latest merge, and each chapter shows when it last changed. Notable changes go on the What's new page (`src/pages/whats-new.md`). See "Versioning" in [AGENTS.md](AGENTS.md).
 
 ## Deployment
 

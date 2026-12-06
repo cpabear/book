@@ -1,14 +1,18 @@
+---
+uid: aud-comparative-statements-and-consistency
+---
+
 # Comparative Statements and Consistency
 
 Most financial statements show two or more years side by side, and readers compare them. That comparison is only meaningful if the years were prepared on the same basis, so the auditor must evaluate, and sometimes report on, anything that breaks comparability. This chapter covers the consistency evaluation under AU-C 708 (and PCAOB AS 2820 for issuers), the reporting that follows a change in accounting principle or a restatement, how the auditor reports on prior periods in comparative statements, and what changes when the prior period was audited by someone else or was not audited at all.
 
 ---
 
-## What Affects Consistency
+## What Affects Consistency {/* #what-affects-consistency */}
 
 The 2027 blueprint names three factors that can affect the comparability or consistency of financial statements: a **change in accounting principle**, the **correction of a material misstatement** in previously issued statements, and a **material change in classification**. The first two are consistency matters that the auditor's report must address. The third usually is not.
 
-### Change in Accounting Principle
+### Change in Accounting Principle {/* #change-in-accounting-principle */}
 
 A change in accounting principle is a change from one generally accepted principle to another, including a change in the method of applying a principle. Changes come in two kinds:
 
@@ -19,17 +23,17 @@ Under ASC 250, most changes in principle are applied **retrospectively**: the pr
 
 A change in **accounting estimate**, such as revising an asset's useful life, is not a consistency matter. The one exception is a change in estimate effected by a change in principle, such as a change in depreciation method. ASC 250 accounts for it prospectively, like an estimate, but for the auditor's consistency evaluation it is treated as a **change in accounting principle**.
 
-### Correction of a Material Misstatement
+### Correction of a Material Misstatement {/* #correction-of-a-material-misstatement */}
 
 When management restates previously issued statements to correct a material misstatement, comparability is affected in the same way, and the auditor's report must address it.
 
-### Material Change in Classification
+### Material Change in Classification {/* #material-change-in-classification */}
 
 A reclassification, such as moving a line item from operating expenses to cost of sales in both years, generally is not a consistency matter, because both periods are presented on the same basis after the change. The auditor evaluates whether the reclassification and its disclosure are appropriate. If the "reclassification" is really the correction of a misstatement or a change in principle, it is treated as such.
 
 ---
 
-## Reporting a Consistency Matter
+## Reporting a Consistency Matter {/* #reporting-a-consistency-matter */}
 
 If a change in accounting principle or the correction of a material misstatement has a material effect on the financial statements, the auditor's report on a nonissuer includes an **emphasis-of-matter paragraph** (AU-C 706, applied through AU-C 708). The paragraph appears in its own section, describes the change or the correction, refers to the note that explains it, and states that the auditor's opinion is not modified. For issuers, AS 2820 requires an **explanatory paragraph** with the same purpose.
 
@@ -41,11 +45,28 @@ How long the paragraph stays depends on how the change was applied. For a change
 
 The opinion itself is modified only if something is wrong with the change: the new principle is not generally accepted, the method of accounting for the change is inappropriate, management cannot justify a voluntary change as preferable, or the disclosure is inadequate. If the effect is material, those problems lead to a qualified or adverse opinion.
 
+<MultipleChoice>
+
+Kodiak Partners, a nonissuer, presents comparative financial statements for Year 1 and Year 2. Each of the following matters arose in Year 2, has a material effect, and is properly accounted for and disclosed. Which matter requires Kodiak's auditor to include an emphasis-of-matter paragraph in its report on the Year 2 statements?
+
+- [o] A change from units-of-production to straight-line depreciation
+  > A change in depreciation method is a change in estimate effected by a change in principle. ASC 250 applies it prospectively, but the auditor's consistency evaluation treats it as a change in accounting principle, which calls for the paragraph.
+- A change in the estimated useful lives of delivery trucks from 5 to 8 years
+  > A change in accounting estimate is accounted for prospectively and is not a consistency matter, so the report needs no paragraph about it.
+- A reclassification of freight costs to cost of sales in both years presented
+  > A reclassification applied to both years leaves them comparable, so it generally is not a consistency matter. The auditor evaluates only whether it is appropriate and disclosed.
+- A Year 2 inventory error that the auditor found and Kodiak corrected before issuance
+  > Correcting a current-year misstatement before the statements are issued is an ordinary audit adjustment. Only the correction of a material misstatement in previously issued statements is a consistency matter.
+
+Under AU-C 708, two kinds of matters affect consistency and require an emphasis-of-matter paragraph when material: a change in accounting principle and the correction of a material misstatement in previously issued financial statements. A change in depreciation method counts as a change in principle for this purpose even though it is accounted for prospectively, and because it is not applied retrospectively, the paragraph appears in later reports too until every period presented uses straight-line depreciation. Changes in estimates, reclassifications applied to all periods, and corrections of current-year errors before issuance do not affect consistency.
+
+</MultipleChoice>
+
 ---
 
-## Reporting on Prior Periods
+## Reporting on Prior Periods {/* #reporting-on-prior-periods */}
 
-### The Continuing Auditor Updates the Prior-Period Opinion
+### The Continuing Auditor Updates the Prior-Period Opinion {/* #the-continuing-auditor-updates-the-prior-period-opinion */}
 
 When the same auditor audited both years presented, the current report expresses an opinion on both. The auditor **updates** the opinion on the prior period, taking into account what was learned in the current audit.
 
@@ -59,7 +80,24 @@ When the same auditor audited both years presented, the current report expresses
 
 If the auditor learns that previously issued statements are materially misstated and management will not correct them, the auditor takes steps to prevent future reliance on the earlier report, as described in [Subsequent Events](./subsequent-events.md).
 
-### A Predecessor Audited the Prior Period
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audited the Year 1 financial statements of Grizzly Industries, a nonissuer, and expressed a qualified opinion because it could not obtain sufficient appropriate evidence about the carrying amount of an equity method investment. During the Year 2 audit, the investee's audited Year 1 financial statements become available and support Grizzly's Year 1 carrying amount, so no restatement is needed. Grizzly presents comparative statements for Year 1 and Year 2, and the auditor's updated opinion on Year 1 is unmodified. What should the Year 2 report include about the change?
+
+- No mention of the earlier opinion, since the updated opinion is unmodified
+  > When the updated opinion on a prior period differs from the one originally issued, the auditor must explain the change, so readers of the earlier report know the qualification no longer applies.
+- [o] An other-matter paragraph on the earlier qualified opinion and the change
+  > The paragraph gives the date of the earlier report, the type of opinion expressed, the substantive reasons for it, and states that the updated opinion differs from it.
+- An emphasis-of-matter paragraph about the Year 1 investment balance
+  > An emphasis-of-matter paragraph points to a matter disclosed in the financial statements. A change in the auditor's opinion is a matter about the audit and the report, not about Grizzly's notes.
+- The qualified opinion on Year 1, repeated as it was originally issued
+  > A continuing auditor updates its opinion on the prior period in light of what it learned in the current audit. Repeating an opinion it no longer holds would mislead readers.
+
+A continuing auditor reports on both years and updates the opinion on the prior period. Here the evidence that was missing a year ago is now available, so the opinion on Year 1 becomes unmodified. Because that differs from the opinion originally issued, AU-C 700 requires an other-matter paragraph that discloses the date of the previous report, the type of opinion previously expressed, the substantive reasons for it, and that the updated opinion differs. No emphasis-of-matter paragraph is needed, because nothing in the statements was restated or changed.
+
+</MultipleChoice>
+
+### A Predecessor Audited the Prior Period {/* #a-predecessor-audited-the-prior-period */}
 
 When the prior year was audited by a different firm, the predecessor's report may or may not be presented again.
 
@@ -73,13 +111,47 @@ If the prior-period statements have since been restated, the other-matter paragr
 
 The communication between successor and predecessor **before** the engagement is accepted is a separate matter, covered in [Engagement Acceptance and Terms](../ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms.md).
 
-### The Prior Period Was Not Audited
+<MultipleChoice>
+
+Kodiak Partners, a nonissuer, changed auditors for Year 2. Its Year 1 financial statements were audited by another firm, which expressed an unmodified opinion. Kodiak presents comparative statements and asks the predecessor to reissue its report on Year 1 so that it can appear with the successor's report on Year 2. Before reissuing its report, what should the predecessor do?
+
+- Perform its own audit procedures on Kodiak's Year 2 transactions
+  > The predecessor is not engaged to audit Year 2. It reads the Year 2 statements, but it does not audit the later period.
+- Review the successor's Year 2 audit documentation in detail
+  > The predecessor relies on the successor's representation letter, which states whether the successor's audit revealed anything that might materially affect the Year 1 statements. It does not review the successor's working papers.
+- Redate its report to the date of the successor's report
+  > A reissued report keeps its original date. The predecessor dual-dates it only if a later event requires revising the report or the Year 1 statements.
+- [o] Obtain representation letters from management and the successor
+  > Before reissuing, the predecessor reads the current statements, compares the Year 1 statements it reported on with those now presented, and obtains representation letters from Kodiak's management and from the successor auditor.
+
+A predecessor whose report is reissued is still responsible for it, so it checks whether anything since its original report date affects the Year 1 statements. It reads the current-period statements, compares the prior-period statements it reported on with the ones now presented, and obtains representation letters from the former client's management and from the successor. The successor's letter states whether its audit revealed anything that might materially affect the prior-period statements. The predecessor does not audit the later period or review the successor's working papers, and its report keeps its original date unless a revision requires dual dating.
+
+</MultipleChoice>
+
+### The Prior Period Was Not Audited {/* #the-prior-period-was-not-audited */}
 
 If the prior-period statements were reviewed or compiled rather than audited, the current audit report includes an **other-matter paragraph** that states the level of service performed in the prior period, the date of that report, any material modifications noted in it, and (for a review) that a review is substantially less in scope than an audit and does not result in an opinion, or (for a compilation) that the accountant did not provide any assurance. The auditor's opinion covers only the current period.
 
+<MultipleChoice>
+
+Panda Industries, a nonissuer, presents comparative financial statements for Year 1 and Year 2. Honeycomb & Hollow LLP reviewed the Year 1 statements under the SSARSs and issued a review report with no modifications. It has now audited the Year 2 statements, and the review report on Year 1 is not reissued. Which of the following should the other-matter paragraph in the Year 2 audit report state about Year 1?
+
+- [o] That a review is substantially less in scope than an audit
+  > For a prior period that was reviewed, the paragraph states the level of service and the date of the review report, and that a review is substantially less in scope than an audit and does not provide a basis for an opinion.
+- That the accountant did not provide any assurance on Year 1
+  > That is the wording for a prior period that was compiled. A review provides limited assurance, so the paragraph instead describes the review as substantially less in scope than an audit.
+- That the auditor's opinion covers both Year 1 and Year 2
+  > Only Year 2 was audited, so the opinion covers only Year 2. The other-matter paragraph describes the service performed on Year 1 instead.
+- That a review provides reasonable assurance on Year 1
+  > A review provides limited assurance, not reasonable assurance. Reasonable assurance comes only from an audit.
+
+When the prior period was reviewed or compiled rather than audited, the current report includes an other-matter paragraph stating the level of service performed in the prior period, the date of that report, and any material modifications noted in it. For a review, it adds that a review is substantially less in scope than an audit and does not provide a basis for an opinion on the financial statements as a whole. For a compilation, it says instead that the accountant did not provide any assurance. Either way, the auditor's opinion covers only the period audited.
+
+</MultipleChoice>
+
 ---
 
-## Initial Audits and Opening Balances
+## Initial Audits and Opening Balances {/* #initial-audits-and-opening-balances */}
 
 In the first year a firm audits an entity, the auditor must obtain sufficient appropriate evidence that the **opening balances** do not contain misstatements that materially affect the current period, and that accounting policies have been applied consistently (or that changes were properly accounted for and disclosed). Reviewing the predecessor's working papers is often the most efficient source of that evidence, supplemented by procedures in the current year, such as testing the collection of opening receivables.
 
@@ -89,8 +161,25 @@ In the first year a firm audits an entity, the auditor must obtain sufficient ap
 | The auditor cannot obtain sufficient evidence about opening balances | Qualified opinion or disclaimer on the results of operations and cash flows; the ending balance sheet may still receive an unmodified opinion |
 | Opening balances contain a misstatement that materially affects the current period and is not properly corrected | Qualified or adverse opinion, depending on pervasiveness |
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is auditing Polar Inc., a nonissuer, for the first time, for Year 2. Another firm audited Polar's Year 1 statements, expressed an unmodified opinion, and, with Polar's consent, will give the successor access to its audit documentation. The successor needs evidence that the January 1, Year 2, balances contain no misstatements that materially affect Year 2. Which of the following would most efficiently provide that evidence?
+
+- The predecessor's audit report on the Year 1 financial statements
+  > The report states the predecessor's conclusion but gives no evidence about the balances themselves, and the successor may not base its own opinion in part on the predecessor's report.
+- Management's written representation about the opening balances
+  > Written representations support other evidence but cannot by themselves provide sufficient appropriate evidence about opening balances.
+- [o] The predecessor's audit documentation for the Year 1 audit
+  > Reviewing the predecessor's documentation shows what evidence it obtained about the Year 1 closing balances, at far less cost than repeating the work. The successor supplements it with current-year procedures.
+- A reaudit of every Year 1 balance sheet account
+  > A reaudit would provide evidence, but at much greater cost than reviewing the work already done. The successor adds specific procedures on opening balances only where the predecessor's work and current-year procedures are not enough.
+
+In an initial audit, the auditor needs evidence that opening balances are free of misstatements that materially affect the current period and that accounting policies were applied consistently. When a predecessor audited the prior year, reviewing its audit documentation is usually the most efficient source of that evidence. The successor adds procedures in the current year, such as testing the collection of opening receivables or the use of opening inventory, and does not rely on the predecessor's report or on management's representations alone.
+
+</MultipleChoice>
+
 ---
 
-## Comparative Statements and Comparative Information
+## Comparative Statements and Comparative Information {/* #comparative-statements-and-comparative-information */}
 
 U.S. practice usually presents **comparative financial statements**, in which the prior-period statements are complete and the auditor's opinion covers each period presented. Issuers generally present three years of income statements and cash flows and two balance sheets, although smaller reporting companies may present two years. Sometimes, however, prior-period amounts are presented only as **comparative information** within the current statements. In that case the auditor's opinion addresses only the current period, and the auditor evaluates whether the prior-period amounts are appropriately presented and agree with the statements they came from.
