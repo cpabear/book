@@ -152,6 +152,30 @@ The lease liability is the present value of the lease payments: the fixed paymen
 
 The lessee uses the rate **implicit in the lease** if it is readily determinable. Otherwise, it uses its **incremental borrowing rate**. A lessee that is not a public business entity may elect, by class of underlying asset, to use a risk-free rate instead.
 
+<MultipleChoice>
+
+On January 1, Year 1, Kodiak Partners, which is not a public business entity, leases equipment for five years, paying \$40,000 at the end of each year. The lessor's implicit rate of 6% is not known to Kodiak. Kodiak's incremental borrowing rate is 8%, the risk-free rate is 4%, and Kodiak has not elected to use a risk-free rate. Present value factors for five periods are:
+
+| Factor | 4% | 6% | 8% |
+|---|---:|---:|---:|
+| Present value of an ordinary annuity of \$1 | 4.451822 | 4.212364 | 3.992710 |
+| Present value of an annuity due of \$1 | 4.629895 | 4.465106 | 4.312127 |
+
+What amount should Kodiak record as its lease liability at January 1, Year 1?
+
+- [o] \$159,708
+  > The implicit rate is not readily determinable to Kodiak, and it has not elected the risk-free rate, so it discounts at its 8% incremental borrowing rate: \$40,000 × 3.992710.
+- \$168,495
+  > This uses the lessor's 6% implicit rate. A lessee uses the implicit rate only when it is readily determinable, and Kodiak does not know it.
+- \$172,485
+  > This uses the annuity due factor, as if each payment were made at the start of a year. The payments come at the end of each year, so the ordinary annuity factor applies.
+- \$178,073
+  > This uses the 4% risk-free rate. A lessee that is not a public business entity may use it only if it elects to, by class of asset, and Kodiak has not.
+
+The lessee discounts the lease payments at the rate implicit in the lease when that rate is readily determinable, and otherwise at its incremental borrowing rate. A lessee that is not a public business entity may elect a risk-free rate instead, but Kodiak has not. The liability is \$40,000 × 3.992710 = \$159,708 (\$159,708.40 before rounding).
+
+</MultipleChoice>
+
 ### The ROU Asset {/* #the-rou-asset */}
 
 The **ROU asset** starts at the amount of the lease liability, adjusted for three items: add lease payments made at or before commencement and **initial direct costs** (incremental costs of obtaining the lease, such as commissions), and subtract **lease incentives** received.
@@ -291,6 +315,23 @@ Dr. Amortization expense[x]    19,503
 
 Total Year 1 expense is \$23,404 (\$3,901 + \$19,503), more than the \$22,000 cash payment. That is the front-loading effect.
 
+<MultipleChoice>
+
+On January 1, Year 1, Grizzly Inc. leases a specialized machine that has no alternative use to the lessor, so the lease is a finance lease. Grizzly pays \$40,000 at the end of each of the five years of the lease. Title does not transfer, there is no purchase option, and the machine's useful life is 8 years. The rate implicit in the lease, 7%, is known to Grizzly, and the present value of an ordinary annuity of \$1 at 7% for five periods is 4.100197. What amount should Grizzly report as total expense on the lease for Year 1?
+
+- \$31,982
+  > This amortizes the right-of-use asset over the machine's 8-year useful life. Without a transfer of title or a reasonably certain purchase option, Grizzly will not keep the machine, so it amortizes over the 5-year lease term.
+- \$32,802
+  > This is the amortization of the right-of-use asset alone. A finance lease also produces interest expense on the lease liability.
+- \$40,000
+  > This is the straight-line expense of an operating lease, equal to the annual payment. A finance lease reports interest and amortization separately, and their total is higher in the early years.
+- [o] \$44,283
+  > Interest of \$11,481 (\$164,008 × 7%) plus amortization of \$32,802 (\$164,008 ÷ 5) on the right-of-use asset.
+
+The lease liability and the right-of-use asset start at \$40,000 × 4.100197 = \$164,008. Year 1 interest is \$164,008 × 7% = \$11,481. The right-of-use asset is amortized straight-line over the shorter of the lease term and the useful life, here the 5-year term: \$164,008 ÷ 5 = \$32,802. Total Year 1 expense is \$11,481 + \$32,802 = \$44,283, more than the \$40,000 payment, because a finance lease front-loads expense.
+
+</MultipleChoice>
+
 ### Amortization Schedule {/* #amortization-schedule */}
 
 | Year | Beg. Liability | Interest (5%) | Payment  | Principal | End Liability |
@@ -337,6 +378,23 @@ The reasonably certain purchase option makes this a finance lease and puts the \
 | Cash flow statement     | Operating section                  | Principal in financing; interest in operating |
 | Total expense over life | Equals total lease payments        | Equals total lease payments                   |
 
+<MultipleChoice>
+
+Polar Co. signs a five-year lease of equipment that calls for equal payments at the end of each year. Compared with classifying the lease as a finance lease, what effect would classifying it as an operating lease have on Polar's total lease expense for Year 1 and on its Year 1 cash outflows from operating activities, respectively?
+
+- Higher; higher
+  > This gets the expense backward. A finance lease front-loads expense, because interest is highest when the liability is largest, so the operating lease's straight-line expense is lower in Year 1.
+- Lower; no effect
+  > The expense is right, but the classification also changes the cash flow statement. An operating lease puts the whole payment in operating activities; a finance lease puts only the interest there.
+- [o] Lower; higher
+  > The operating lease's straight-line expense is below the finance lease's interest plus amortization in Year 1, and the whole payment, not just the interest, is an operating outflow.
+- No effect; higher
+  > Total expense over the life of the lease is the same either way, but not each year's. In Year 1, the finance lease's interest and amortization exceed the operating lease's straight-line expense.
+
+Both classifications put the same right-of-use asset and lease liability on the balance sheet. An operating lease reports a single straight-line expense, here equal to the annual payment, and classifies the whole payment as an operating cash outflow. A finance lease reports interest plus amortization, which is higher than the payment in the early years, and classifies only the interest as operating, with the principal in financing activities. Compared with a finance lease, the operating lease gives lower Year 1 expense and higher Year 1 operating cash outflows.
+
+</MultipleChoice>
+
 ---
 
 ## Short-Term Lease Exception {/* #short-term-lease-exception */}
@@ -372,6 +430,23 @@ A short-term lease has a lease term of 12 months or less at commencement, counti
 ## Leasehold Improvements and Common Control Leases {/* #leasehold-improvements-and-common-control-leases */}
 
 Improvements a lessee makes to leased property, such as interior build-outs, are normally amortized over the **shorter** of their useful life and the remaining lease term. ASU 2023-01 created an exception for leases between entities under **common control** (for example, two companies owned by the same parent). In those leases, the lessee amortizes the improvements over their useful life to the common control group, regardless of the lease term, for as long as it controls the use of the leased asset. If the lessee later stops controlling the asset, the remaining improvements are accounted for as a transfer between entities under common control, through equity. The same ASU lets private companies (and not-for-profit entities that are not conduit bond obligors) use the written terms of a common control arrangement to decide whether a lease exists and how to classify it.
+
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. leased a store from an unrelated landlord for eight years, with an option to renew for five more years that Bear is not reasonably certain to exercise. On January 1, Year 3, Bear spent \$180,000 on improvements to the store, which have a useful life of 15 years and no residual value. Bear uses the straight-line method. What amount should Bear report as the carrying amount of the leasehold improvements at December 31, Year 3?
+
+- [o] \$150,000
+  > The improvements are amortized over the 6 years left in the lease term, shorter than their 15-year life: \$180,000 - \$30,000.
+- \$157,500
+  > This amortizes over the lease's full 8-year term. On January 1, Year 3, only 6 years of the term remain.
+- \$163,636
+  > This adds the 5-year renewal period to the remaining term (11 years). The renewal is not reasonably certain, so it is not part of the lease term.
+- \$168,000
+  > This amortizes over the 15-year useful life. That applies to a lease between entities under common control; this landlord is unrelated, so the shorter of the useful life and the remaining lease term applies.
+
+Leasehold improvements are amortized over the shorter of their useful life and the remaining lease term. The lease term is the 8-year noncancelable period, because the renewal is not reasonably certain, and 6 years of it remain when Bear makes the improvements. Annual amortization is \$180,000 ÷ 6 = \$30,000, so the carrying amount at December 31, Year 3, is \$150,000.
+
+</MultipleChoice>
 
 ---
 

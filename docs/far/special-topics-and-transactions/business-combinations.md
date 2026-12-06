@@ -19,6 +19,30 @@ In most FAR questions the acquirer is obvious: it is the company that pays for a
 
 The guiding idea is that the acquirer has bought the acquiree's assets and liabilities at current prices. Identifiable assets acquired and liabilities assumed are therefore measured at **fair value (FV)** on the acquisition date, with limited exceptions such as deferred taxes and employee benefits, which follow their own standards. The acquiree's old book values do not carry over.
 
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. acquired 100% of the voting stock of Polar Co. for \$900,000 in cash. On that date, the two companies' land had the following values:
+
+| | Carrying amount | Fair value |
+|---|---:|---:|
+| Bear Co. | \$400,000 | \$600,000 |
+| Polar Co. | 200,000 | 350,000 |
+
+Polar bought its land 10 years earlier. What amount should Bear report as land in its consolidated balance sheet immediately after the acquisition?
+
+- \$600,000
+  > This adds the two carrying amounts. The acquirer has bought Polar's land at its current price, so Polar's land enters the consolidated balance sheet at its \$350,000 fair value.
+- [o] \$750,000
+  > Bear's own land stays at its \$400,000 carrying amount, and Polar's land is measured at its \$350,000 acquisition-date fair value.
+- \$800,000
+  > This reverses the roles of the two companies, measuring Bear's land at fair value and Polar's at its carrying amount. Only the acquiree's assets are remeasured.
+- \$950,000
+  > This measures both companies' land at fair value. The acquisition method remeasures the assets acquired, not the acquirer's own assets, which stay at their carrying amounts.
+
+The acquisition method treats Bear as having bought Polar's identifiable assets and assumed its liabilities at their acquisition-date fair values, so Polar's \$200,000 book value does not carry over. Bear has bought nothing of its own, so its land stays at \$400,000. Consolidated land is \$400,000 + \$350,000 = \$750,000. When Polar bought its land does not matter.
+
+</MultipleChoice>
+
 ---
 
 ## Goodwill and Bargain Purchases {/* #goodwill-and-bargain-purchases */}
@@ -58,6 +82,23 @@ Goodwill is (\$560,000 + \$240,000) - \$650,000 = \$150,000. It is recorded in t
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+On January 1, Year 1, Grizzly Inc. acquired 80% of the voting stock of Sloth Security for \$340,000 in cash. The fair value of the noncontrolling interest was \$85,000. Grizzly first measured Sloth's identifiable net assets at a fair value of \$540,000. Because the price looked like a bargain, Grizzly reassessed its measurements and found a \$40,000 warranty obligation for past sales that Sloth had assumed but not recorded. The carrying amount of Sloth's net assets was \$380,000. What amount should Grizzly recognize as a gain on bargain purchase?
+
+- [o] \$75,000
+  > After the reassessment, the identifiable net assets are worth \$500,000, which exceeds the \$425,000 of consideration and noncontrolling interest by \$75,000.
+- \$115,000
+  > This uses the fair value before the reassessment. The warranty obligation is a liability assumed in the combination, so it reduces the identifiable net assets to \$500,000.
+- \$120,000
+  > This is the excess of the net assets' fair value over Sloth's carrying amount. That excess is the step-up to fair value; the gain compares fair value with the consideration plus the noncontrolling interest.
+- \$160,000
+  > This compares Grizzly's \$340,000 price with 100% of Sloth's identifiable net assets and leaves out the \$85,000 noncontrolling interest.
+
+A bargain purchase arises when the fair value of the identifiable net assets exceeds the consideration transferred plus the fair value of the noncontrolling interest. Before recognizing a gain, the acquirer reassesses whether it has identified all assets acquired and liabilities assumed, and here it found an unrecorded \$40,000 obligation. Identifiable net assets are \$540,000 - \$40,000 = \$500,000, and the gain is \$500,000 - (\$340,000 + \$85,000) = \$75,000, recognized in earnings on the acquisition date. Sloth's carrying amount plays no part.
+
+</MultipleChoice>
+
 ---
 
 ## Example: Acquisition with a Noncontrolling Interest {/* #example-acquisition-with-a-noncontrolling-interest */}
@@ -79,6 +120,23 @@ $$
 $$
 
 The assets must also be stepped up from book value to fair value: \$850,000 - \$700,000 = \$150,000. Assume \$50,000 of that step-up is a customer relationship intangible that Polar never recorded (internally developed intangibles are not on the acquiree's books), and \$100,000 relates to Polar's equipment.
+
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. acquired 80% of the voting stock of Polar Co. for \$720,000 in cash. The fair value of the 20% noncontrolling interest was \$180,000. On that date, Bear's own equipment had a carrying amount of \$900,000, and Polar's equipment had a carrying amount of \$300,000 and a fair value of \$380,000. What amount should Bear report as equipment in its consolidated balance sheet immediately after the acquisition?
+
+- \$1,200,000
+  > This adds the two carrying amounts. Polar's equipment is measured at its acquisition-date fair value, not at Polar's book value.
+- \$1,204,000
+  > This includes only Bear's 80% share of Polar's equipment at fair value. Consolidation brings in all of a subsidiary's assets, and the noncontrolling interest's share is shown in equity.
+- \$1,264,000
+  > This steps Polar's equipment up for only Bear's 80% share of the \$80,000 excess over book value. Under U.S. GAAP, the subsidiary's assets are stepped up to 100% of fair value.
+- [o] \$1,280,000
+  > Bear's equipment at its \$900,000 carrying amount plus all of Polar's equipment at its \$380,000 fair value, even though Bear owns only 80% of Polar.
+
+Because Bear controls Polar, the consolidated balance sheet includes all of Polar's assets, not 80% of them, and the acquisition method measures them at their full fair value. Polar's equipment is stepped up by \$80,000 to \$380,000, and consolidated equipment is \$900,000 + \$380,000 = \$1,280,000. The noncontrolling interest's 20% claim appears in equity at its \$180,000 fair value, which together with Bear's \$720,000 measures 100% of Polar.
+
+</MultipleChoice>
 
 ### The Elimination Entry {/* #the-elimination-entry */}
 
