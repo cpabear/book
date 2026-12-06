@@ -27,6 +27,34 @@ $$
 
 Deferred outflows of resources (a consumption of resources that applies to a future period) increase net position. Deferred inflows of resources (an acquisition of resources that applies to a future period) decrease it. Neither is an asset or a liability.
 
+<MultipleChoice>
+
+Polar County reports the following for its governmental activities at December 31, Year 2:
+
+| Item | Amount |
+|---|--:|
+| Total assets | \$90,000,000 |
+| Deferred outflows of resources related to pensions | 4,000,000 |
+| Total liabilities | 60,000,000 |
+| Deferred inflows of resources: property taxes levied for Year 3 | 2,000,000 |
+| Deferred inflows of resources related to pensions | 1,500,000 |
+| Total fund balances of the governmental funds | 15,000,000 |
+
+What amount should Polar report as total net position of governmental activities in its December 31, Year 2, statement of net position?
+
+- \$22,500,000
+  > This subtracts the deferred outflows. A deferred outflow is a consumption of resources that applies to a future period, and it increases net position.
+- \$26,500,000
+  > This leaves out the deferred outflows because they are not assets. They are not, but they still increase net position.
+- [o] \$30,500,000
+  > \$90,000,000 + \$4,000,000 - \$60,000,000 - \$2,000,000 - \$1,500,000.
+- \$34,000,000
+  > This leaves out the deferred inflows because they are not liabilities. They are not, but they still decrease net position.
+
+Net position equals assets plus deferred outflows of resources less liabilities and deferred inflows of resources: \$90,000,000 + \$4,000,000 - \$60,000,000 - (\$2,000,000 + \$1,500,000) = \$30,500,000. The governmental funds' \$15,000,000 of fund balances is measured on a different basis and does not enter the calculation.
+
+</MultipleChoice>
+
 ---
 
 ## Net Investment in Capital Assets {/* #net-investment-in-capital-assets */}
@@ -196,6 +224,23 @@ Net position is restricted when external parties (grantors, creditors, or other 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear City's governmental activities include a cemetery permanent fund. Under the donor's gift, the city must keep the \$2,000,000 principal intact and spend the earnings on cemetery maintenance; \$150,000 of earnings is unspent at December 31, Year 2. The city council has also designated \$500,000 of general resources as an endowment for the library, a designation it can reverse by resolution. What amounts should Bear report as expendable and as nonexpendable restricted net position, respectively, at December 31, Year 2?
+
+- \$0; \$2,000,000
+  > This leaves out the unspent earnings. The donor restricted them to cemetery maintenance, so they are restricted net position, expendable for that purpose.
+- \$0; \$2,150,000
+  > This treats the unspent earnings as nonexpendable because they sit in a permanent fund. Only the principal that must be kept intact is nonexpendable; the earnings can be spent on maintenance.
+- [o] \$150,000; \$2,000,000
+  > The principal the donor requires to be kept intact is nonexpendable, and the earnings restricted to maintenance are expendable.
+- \$650,000; \$2,000,000
+  > This adds the council's library endowment. A designation the governing body can reverse is not a restriction, so that amount is unrestricted net position.
+
+When a permanent fund is involved, restricted net position is split in two. The \$2,000,000 principal, which the donor requires the city to keep intact, is nonexpendable. The \$150,000 of unspent earnings, which the donor restricted to cemetery maintenance, is expendable. The library endowment is a board designation, and board designations are never shown as restricted, so the \$500,000 is unrestricted net position.
+
+</MultipleChoice>
+
 ---
 
 ## Unrestricted Net Position {/* #unrestricted-net-position */}
@@ -289,6 +334,23 @@ Cr. Cash[a] 1,200,000
 ```
 
 The \$1,200,000 moves from restricted net position to net investment in capital assets. Total net position does not change.
+
+<MultipleChoice>
+
+In Year 2, Polar County received a \$1,500,000 state grant restricted to bridge repairs, with all eligibility requirements met. By December 31, Year 2, it had spent \$900,000 of the grant on bridge improvements that it capitalized as infrastructure, and the rest of the cash was unspent. No liabilities are payable from the grant, and no depreciation has yet been recorded on the improvements. As a result of these transactions, what amounts should Polar report in restricted net position and in net investment in capital assets, respectively, at December 31, Year 2?
+
+- \$0; \$900,000
+  > This treats the unspent grant as unrestricted because the revenue has been recognized. The grantor's restriction keeps the \$600,000 still on hand in restricted net position.
+- [o] \$600,000; \$900,000
+  > The unspent \$600,000 is still restricted, and the \$900,000 spent on capitalized improvements, with no related debt, is net investment in capital assets.
+- \$1,500,000; \$0
+  > This leaves the bridge improvements in restricted net position. Once restricted resources are spent on capital assets, the amount moves to net investment in capital assets.
+- \$1,500,000; \$900,000
+  > This counts the \$900,000 twice. Total net position rose only by the \$1,500,000 grant, so the amount spent leaves restricted net position as it enters net investment in capital assets.
+
+Receiving the grant raises restricted net position by \$1,500,000. Spending \$900,000 of it on capitalized bridge improvements moves that amount into net investment in capital assets, since no debt is related to the improvements, and leaves \$600,000 restricted. The two components together equal the \$1,500,000 increase in total net position.
+
+</MultipleChoice>
 
 ### Depreciation {/* #depreciation */}
 

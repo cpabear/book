@@ -40,6 +40,34 @@ The unmatured portion of each of these is a general long-term liability, reporte
 
 Governmental fund expenditures are classified by **character** and by **function**. Character tells the reader what kind of spending it was: **current** (salaries, supplies, services), **intergovernmental** (payments to other governments), **capital outlay** (acquiring capital assets), and **debt service** (principal and interest). Function tells the reader what it was for: general government, public safety, public works, health and welfare, culture and recreation, and so on.
 
+<MultipleChoice>
+
+Bear City's General Fund reports the following expenditures for Year 2:
+
+| Item | Amount |
+|---|--:|
+| Salaries of police officers | \$900,000 |
+| Supplies for the parks department | 60,000 |
+| Purchase of a street sweeper | 250,000 |
+| Principal paid on a general obligation note | 100,000 |
+| Interest paid on the note | 20,000 |
+| Grant to Grizzly County to support the county library | 80,000 |
+
+What amount should Bear City report as current expenditures in its classification of General Fund expenditures by character?
+
+- [o] \$960,000
+  > Salaries of \$900,000 and supplies of \$60,000. The street sweeper is capital outlay, the note payments are debt service, and the grant is intergovernmental.
+- \$980,000
+  > This counts the \$20,000 of interest as current. Interest on long-term debt is debt service, along with the principal.
+- \$1,040,000
+  > This counts the grant to Grizzly County as current. Payments to other governments are a separate character, intergovernmental.
+- \$1,210,000
+  > This counts the street sweeper as current. Spending to acquire capital assets is capital outlay.
+
+Character tells the reader what kind of spending it was: current (salaries, supplies, services), intergovernmental (payments to other governments), capital outlay (acquiring capital assets), and debt service (principal and interest). Current expenditures are the police salaries and the parks supplies, \$900,000 + \$60,000 = \$960,000. The \$250,000 sweeper is capital outlay, the \$120,000 of note payments is debt service, and the \$80,000 grant is intergovernmental. Function, the other classification, would place the salaries in public safety and the supplies in culture and recreation.
+
+</MultipleChoice>
+
 ### Supplies and Prepaid Items: Purchase vs. Consumption Method {/* #supplies-and-prepaid-items-purchase-vs-consumption-method */}
 
 A government may account for supplies inventory and prepaid items under either of two methods.
@@ -81,6 +109,23 @@ Cr. Inventory of Supplies[a] 52,000
 
 The balance sheet looks the same under both methods. The difference is **when** the expenditure appears: \$60,000 this year under the purchase method, \$52,000 under the consumption method. The government-wide statements always use consumption, so the expense is \$52,000.
 
+<MultipleChoice>
+
+Polar County's General Fund uses the purchase method for supplies and reports its significant supplies inventory in its balance sheet. Supplies on hand were \$12,000 on January 1, Year 2. During Year 2, the fund bought \$90,000 of supplies, and \$20,000 was on hand at December 31, Year 2. What amounts should Polar report as supplies expenditures for Year 2 and as nonspendable fund balance for supplies at December 31, Year 2, respectively?
+
+- \$82,000; \$20,000
+  > The expenditure amount is the \$82,000 of supplies used, as the consumption method would report. Under the purchase method, the expenditure is everything bought.
+- \$90,000; \$0
+  > This leaves the inventory off the balance sheet. Under the purchase method, significant inventory is reported as an asset, offset by nonspendable fund balance.
+- \$90,000; \$8,000
+  > This reports only the year's \$8,000 increase in inventory. Nonspendable fund balance equals the full \$20,000 of inventory on hand at year-end.
+- [o] \$90,000; \$20,000
+  > The purchase method charges all \$90,000 bought to expenditures, and the \$20,000 on hand is reported as an asset with an equal amount of nonspendable fund balance.
+
+Under the purchase method, supplies are expenditures when bought, so Year 2 expenditures are \$90,000 however much was used. At year-end, the inventory on hand is reported as an asset with an equal nonspendable fund balance of \$20,000; the \$8,000 increase (\$20,000 - \$12,000) is recorded in inventory and fund balance, not in expenditures. The consumption method would report \$82,000 of expenditures (\$12,000 + \$90,000 - \$20,000) with the same balance sheet.
+
+</MultipleChoice>
+
 ### Debt Service {/* #debt-service */}
 
 Principal and interest on general long-term debt are expenditures, usually of the **debt service fund**, when they are **due**. Interest is not accrued between payment dates.
@@ -95,9 +140,43 @@ Cr. Cash[a] 575,000
 
 There is one optional exception. If the government has already provided resources to the debt service fund for principal and interest that fall due **early in the next year** (no more than one month after year-end), it may accrue the expenditure and the liability at year-end.
 
+<MultipleChoice>
+
+On July 1, Year 2, Bear City issued \$4,000,000 of 6% general obligation bonds at par and deposited the proceeds in a capital projects fund. Interest is payable each January 1 and July 1, beginning January 1, Year 3, and the first \$400,000 principal installment is due July 1, Year 3. At December 31, Year 2, the city had not transferred any resources to its debt service fund for the January 1 payment. What amount should Bear report as debt service expenditures in its debt service fund for Year 2?
+
+- [o] \$0
+  > No principal or interest came due in Year 2, and no resources had been provided for the January 1 payment, so the fund records no expenditure.
+- \$120,000
+  > This accrues six months of interest (\$4,000,000 × 6% × 6/12), as the government-wide statements do. A governmental fund records interest when it is due, not as it accrues.
+- \$240,000
+  > This charges a full year of interest. Only six months of interest had accrued by December 31, and none of it was due during Year 2.
+- \$400,000
+  > This treats the installment due in Year 3 like the current portion of a business's debt. Principal is an expenditure when it comes due, on July 1, Year 3.
+
+Under modified accrual, principal and interest on general long-term debt are expenditures when they are due, and interest is not accrued between payment dates. The first interest payment is due January 1, Year 3, and the first principal installment July 1, Year 3. The optional exception, which lets a government accrue debt service due no more than one month after year-end, applies only if it has already provided the resources to the debt service fund, and Bear had not. The fund reports no Year 2 expenditures, while the government-wide statements accrue \$120,000 of interest expense.
+
+</MultipleChoice>
+
 ### Compensated Absences {/* #compensated-absences */}
 
 Under **GASB 101** (testable since January 1, 2024), a governmental fund recognizes compensated absences expenditures for the amount that would normally be **liquidated with expendable available financial resources**. In practice, that is leave that has matured: for example, accumulated vacation owed to employees who resigned or retired before year-end but have not yet been paid, plus leave that has been used but not yet paid. The rest of the compensated absences liability is reported only in the government-wide statements. The recognition rules for that full liability are covered in [General and Proprietary Long-Term Liabilities](general-and-proprietary-long-term-liabilities.md).
+
+<MultipleChoice>
+
+At December 31, Year 2, Polar County's compensated absences liability for its General Fund employees, measured under GASB 101, is \$900,000. It includes \$30,000 of accumulated vacation owed to employees who retired in December and have not been paid, and \$18,000 of leave that employees used in late December, which will be paid with the first January payroll. The rest is leave expected to be used in future years. During Year 2, employees used and were paid for \$400,000 of leave. What amount should Polar report as the compensated absences liability in its General Fund balance sheet at December 31, Year 2?
+
+- \$0
+  > This reports the whole liability only in the government-wide statements. The fund reports the matured portion, which will be paid with expendable available financial resources.
+- \$30,000
+  > This counts only the vacation owed to retirees. Leave that has been used but not yet paid has also matured.
+- [o] \$48,000
+  > The \$30,000 owed to retirees plus the \$18,000 of leave used but not yet paid.
+- \$900,000
+  > This reports the full liability in the fund. Leave expected to be used in future years is a general long-term liability, reported only in the government-wide statements.
+
+Under GASB 101, a governmental fund recognizes compensated absences for the amount normally liquidated with expendable available financial resources, which in practice is leave that has matured. That is the vacation owed to employees who have left but have not been paid (\$30,000) plus leave used but not yet paid (\$18,000), or \$48,000. The other \$852,000 is reported only in the government-wide statements. The \$400,000 paid during the year was a Year 2 expenditure but is no longer owed.
+
+</MultipleChoice>
 
 ### Pensions, OPEB, and Claims {/* #pensions-opeb-and-claims */}
 
@@ -129,6 +208,23 @@ What amount should Bear City report as expenditures in its general fund for Year
   > This charges the whole \$70,000 increase in compensated absences. A governmental fund recognizes only the matured portion, the \$12,000 owed to employees who have retired.
 
 Under modified accrual, an expenditure is recognized when the fund liability is incurred, except that long-term obligations such as compensated absences are expenditures only as they mature. Supplies used are \$120,000 + \$10,000 - \$25,000 = \$105,000, and total expenditures are \$1,840,000 + \$105,000 + \$12,000 + \$300,000 = \$2,257,000. Depreciation is an expense in the government-wide statements, not a fund expenditure.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+During Year 2, Bear City's General Fund paid \$700,000 of pension contributions, including \$50,000 that was due to the plan at December 31, Year 1. At December 31, Year 2, \$80,000 of required contributions was due to the plan and unpaid. In December, Year 2, the city also settled a lawsuit for \$300,000, payable \$100,000 on December 31, Year 2, which it paid, and \$200,000 on March 1, Year 3. Pension expense measured under GASB 68 is \$950,000. What total amount should Bear report as General Fund expenditures for the pension contributions and the settlement for Year 2?
+
+- \$730,000
+  > This leaves out the \$100,000 installment. The part of a settlement that is due and payable at year-end is a fund expenditure; only the \$200,000 due in Year 3 is a long-term liability.
+- \$800,000
+  > This uses only the contributions paid. The expenditure also reflects the \$30,000 increase in contributions due and unpaid (\$80,000 at the end of Year 2 less \$50,000 at the end of Year 1).
+- [o] \$830,000
+  > Pension expenditure of \$700,000 + \$80,000 - \$50,000 = \$730,000, plus the \$100,000 of the settlement that was due in Year 2.
+- \$1,030,000
+  > This charges the whole \$300,000 settlement. The \$200,000 due in March, Year 3, was not due and payable at year-end, so it is reported only in the government-wide statements.
+
+A governmental fund's pension expenditure is the amount paid plus the change in matured, unpaid amounts: \$700,000 + (\$80,000 - \$50,000) = \$730,000. A settlement is an expenditure to the extent it is due and payable at year-end, here the \$100,000 installment due December 31. Total expenditures are \$730,000 + \$100,000 = \$830,000. The \$950,000 of pension expense under GASB 68 is the government-wide measure.
 
 </MultipleChoice>
 

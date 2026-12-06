@@ -24,6 +24,34 @@ A governmental fund uses the current financial resources measurement focus, so i
 
 What decides the category is which activity will repay the debt, not how it is secured. If a city issues general obligation bonds to expand its water utility and expects to repay them from water charges, the bonds are a liability of the water enterprise fund (and of business-type activities), even though the city's full faith and credit backs them.
 
+<MultipleChoice>
+
+Bear City reports the following long-term liabilities at December 31, Year 2:
+
+| Liability | Amount |
+|---|--:|
+| General obligation bonds issued to build a police station | \$5,000,000 |
+| General obligation bonds issued to expand the water utility, an enterprise fund, to be repaid from water charges | 2,000,000 |
+| Revenue bonds of the water utility | 3,000,000 |
+| Compensated absences of police and fire employees, none of which has matured | 600,000 |
+| Net pension liability: share attributable to governmental activities | 1,800,000 |
+| Net pension liability: share attributable to the water utility | 400,000 |
+
+What amount should Bear report as long-term liabilities of governmental activities in its December 31, Year 2, government-wide statement of net position?
+
+- \$5,000,000
+  > This counts only the bonds. General long-term liabilities also include compensated absences and the governmental activities' share of the net pension liability.
+- [o] \$7,400,000
+  > The police station bonds (\$5,000,000), the compensated absences (\$600,000), and the governmental activities' share of the net pension liability (\$1,800,000).
+- \$7,800,000
+  > This adds the water utility's share of the net pension liability. That share is a proprietary liability, reported in the enterprise fund and in business-type activities.
+- \$9,400,000
+  > This adds the general obligation bonds for the water utility because the city's full faith and credit backs them. The activity that will repay a debt decides its category, and water charges will repay these bonds.
+
+General long-term liabilities belong to governmental activities: the police station bonds, the compensated absences of police and fire employees, and the governmental activities' share of the net pension liability, for \$5,000,000 + \$600,000 + \$1,800,000 = \$7,400,000. The water utility's revenue bonds, the general obligation bonds it will repay from water charges, and its \$400,000 share of the net pension liability are proprietary long-term liabilities, reported in the enterprise fund and in business-type activities.
+
+</MultipleChoice>
+
 ---
 
 ## Types of Long-Term Liabilities {/* #types-of-long-term-liabilities */}
@@ -120,6 +148,23 @@ Cr. Discount on Bonds Payable[cl] 5,000
 Cr. Cash[a] 150,000
 ```
 
+<MultipleChoice>
+
+On January 1, Year 2, Bear City issued \$8,000,000 of 5%, 10-year general obligation bonds at 101, with interest payable each June 30 and December 31. The city paid \$90,000 of underwriting and legal fees to issue the bonds. It amortizes the premium by the straight-line method, which does not differ materially from the effective interest method. What amount should Bear report as interest expense on the bonds in its Year 2 government-wide statement of activities?
+
+- [o] \$392,000
+  > Interest paid of \$400,000 (\$8,000,000 × 5%) less \$8,000 of premium amortization (\$80,000 ÷ 10). The issuance costs are a separate expense of Year 2.
+- \$400,000
+  > This is the interest paid, with no premium amortization. Government-wide, the premium is amortized as a reduction of interest expense.
+- \$401,000
+  > This amortizes the issuance costs into interest expense over the 10-year term (\$9,000 a year), as FASB requires of businesses. Under GASB, issuance costs other than prepaid insurance are expensed when incurred.
+- \$408,000
+  > This adds the premium amortization to interest expense, as for a discount. A premium reduces interest expense over the life of the bonds.
+
+The bonds pay \$8,000,000 × 5% = \$400,000 of interest a year. The \$80,000 premium (\$8,000,000 × 1%) is amortized at \$8,000 a year, which reduces interest expense to \$392,000. The \$90,000 of underwriting and legal fees is expensed in Year 2 when incurred; it is neither deferred nor amortized into interest expense.
+
+</MultipleChoice>
+
 ---
 
 ## Bonds: Governmental Fund Entries {/* #bonds-governmental-fund-entries */}
@@ -156,6 +201,23 @@ Bear City's fiscal year ends December 31. On April 1, Year 1, it issues \$4,000,
   > This accrues interest in the debt service fund. Interest on general long-term debt is a fund expenditure when it is due, so the interest accrued since October 1 is not recorded there.
 
 The discount is \$4,000,000 × 3% = \$120,000, amortized at \$1,000 a month over the 120-month term. Government-wide, interest for April through December is \$4,000,000 × 6% × 9/12 = \$180,000, plus \$9,000 of discount amortization, for interest expense of \$189,000; the \$60,000 accrued since October 1 is interest payable. The debt service fund records only the interest that came due during the year: \$4,000,000 × 6% × 6/12 = \$120,000 on October 1.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On March 1, Year 2, Bear City issued \$6,000,000 of general obligation bonds at 98 to build a fire station. The underwriter withheld \$50,000 of issuance costs, and the city's capital projects fund received \$5,830,000. What amounts should the capital projects fund report as other financing sources and as expenditures for the issue, respectively?
+
+- \$5,830,000; \$0
+  > This records the net cash received as the other financing source. The fund reports the face amount, with the discount as an other financing use and the issuance costs as an expenditure.
+- \$5,880,000; \$50,000
+  > This nets the \$120,000 discount against the face amount. In a governmental fund, the discount is reported separately, as an other financing use.
+- \$6,000,000; \$0
+  > This leaves out the issuance costs. Issuance costs are expenditures of the fund even when the underwriter withholds them from the proceeds.
+- [o] \$6,000,000; \$50,000
+  > The face amount is an other financing source, the \$120,000 discount is an other financing use, and the \$50,000 of issuance costs is an expenditure.
+
+A governmental fund records no bond liability. It reports the face amount of the bonds, \$6,000,000, as an other financing source, the \$120,000 discount (\$6,000,000 × 2%) as an other financing use, and the \$50,000 of issuance costs as an expenditure. Together they account for the \$5,830,000 of cash received: \$6,000,000 - \$120,000 - \$50,000.
 
 </MultipleChoice>
 
@@ -203,6 +265,23 @@ Jul 1, Year 2
 Dr. Bonds Payable[l] 1,000,000
 Cr. Cash[a] 1,000,000
 ```
+
+<MultipleChoice>
+
+On July 1, Year 1, Bear City issued \$6,000,000 of 5%, 10-year general obligation serial bonds at 102. Interest is paid each January 1 and July 1, and principal is repaid in installments of \$600,000 each July 1, beginning July 1, Year 2. The \$120,000 premium is amortized straight-line over the 20 interest periods. The city's fiscal year ends December 31. What amount should Bear report as interest expense on the bonds in its Year 2 government-wide statement of activities?
+
+- [o] \$273,000
+  > January to June: \$150,000 - \$6,000 = \$144,000. July to December, on the \$5,400,000 still outstanding: \$135,000 - \$6,000 = \$129,000.
+- \$285,000
+  > This leaves out the premium amortization. Each period's \$6,000 of amortization reduces interest expense.
+- \$288,000
+  > This figures interest on the full \$6,000,000 for the whole year. After the July 1 installment, only \$5,400,000 is outstanding.
+- \$300,000
+  > This is the interest that came due during Year 2 (January 1 and July 1, both on \$6,000,000), which is what the debt service fund records. Government-wide, interest expense is accrued for the periods in Year 2, net of amortization.
+
+The premium is amortized at \$120,000 ÷ 20 = \$6,000 per period. For January through June, interest is \$6,000,000 × 5% × ½ = \$150,000, less \$6,000, or \$144,000. After the \$600,000 installment on July 1, interest for July through December is \$5,400,000 × 5% × ½ = \$135,000, less \$6,000, or \$129,000. Interest expense for Year 2 is \$144,000 + \$129,000 = \$273,000.
+
+</MultipleChoice>
 
 ### Governmental Fund Entries {/* #governmental-fund-entries */}
 
@@ -324,6 +403,23 @@ The **total pension liability (TPL)** is the actuarial present value of projecte
 
 In the **governmental funds**, only the portion that has matured (for example, contributions due to the plan but unpaid at year-end) is a fund liability. Pension expenditures equal the amounts paid plus the change in matured, unpaid amounts.
 
+<MultipleChoice>
+
+Polar County participates in a cost-sharing multiple-employer defined benefit pension plan administered through a qualifying trust. At the measurement date, the plan's collective total pension liability is \$1,500,000,000 and its fiduciary net position is \$1,100,000,000. Polar's proportion of the plan, based on its share of contributions, is 2.5%. Polar contributed \$3,000,000 to the plan during the measurement period. What amount should Polar report as its net pension liability in its government-wide statement of net position?
+
+- \$7,000,000
+  > This subtracts Polar's contributions from its share. Contributions made during the measurement period are already part of the plan's fiduciary net position, so subtracting them again counts them twice.
+- [o] \$10,000,000
+  > 2.5% of the collective net pension liability of \$400,000,000 (\$1,500,000,000 - \$1,100,000,000).
+- \$37,500,000
+  > This is Polar's share of the total pension liability alone. The net pension liability subtracts the plan's fiduciary net position.
+- \$400,000,000
+  > This is the plan's entire collective net pension liability. An employer in a cost-sharing plan reports only its proportionate share.
+
+A cost-sharing employer reports its proportionate share of the plan's collective net pension liability. The collective liability is the total pension liability less the plan's fiduciary net position: \$1,500,000,000 - \$1,100,000,000 = \$400,000,000. Polar's 2.5% share is \$10,000,000. Its contributions during the measurement period are already reflected in the plan's fiduciary net position.
+
+</MultipleChoice>
+
 ### Measurement {/* #measurement */}
 
 | Element | Requirement |
@@ -332,6 +428,23 @@ In the **governmental funds**, only the portion that has matured (for example, c
 | Projected benefit payments | Include projected salary increases, additional service, and automatic cost-of-living adjustments |
 | Discount rate | A single rate that uses the **long-term expected rate of return** on plan investments for as long as plan assets are projected to cover benefit payments, and a **20-year, tax-exempt municipal bond rate** (AA/Aa or higher) for later periods |
 | Timing | Measured as of a date no earlier than the end of the employer's prior fiscal year; actuarial valuations at least every two years |
+
+<MultipleChoice>
+
+Kodiak County's single-employer pension plan is administered through a qualifying trust. The plan's assets are projected to be enough to pay benefits to current members through Year 40, after which they are projected to run out. The plan's long-term expected rate of return is 7%, the 20-year, tax-exempt AA municipal bond rate is 4%, and the county can borrow at 4.5%. Which discount rate should Kodiak use to measure its total pension liability?
+
+- [o] A blend of 7% through Year 40 and 4% after that
+  > The single discount rate uses the expected rate of return for as long as plan assets are projected to cover benefit payments, and the municipal bond rate for later periods.
+- The 7% expected rate of return for all periods
+  > The expected return applies only while plan assets are projected to cover benefits. Payments after the assets run out are discounted at the municipal bond rate.
+- The 4% municipal bond rate for all periods
+  > This is the rule for a plan with no qualifying trust. With plan assets projected to cover 40 years of payments, the expected return applies to those years.
+- The county's 4.5% borrowing rate for all periods
+  > The employer's own borrowing rate plays no part in GASB 68. The rate blends the plan's expected return and the 20-year municipal bond rate.
+
+GASB 68 requires a single discount rate that reflects the long-term expected rate of return on plan investments for as long as the plan's fiduciary net position is projected to be enough to pay benefits, and a 20-year, tax-exempt municipal bond rate (AA/Aa or higher) for the periods after that. Kodiak's plan assets cover payments through Year 40, so the rate blends 7% for those years with 4% for later ones.
+
+</MultipleChoice>
 
 ### Pension Expense {/* #pension-expense */}
 
@@ -434,6 +547,23 @@ Polar County's fiscal year ends June 30. Its retiree health plan is administered
   > This reports the total OPEB liability, as for a plan not administered through a trust. This trust meets all three criteria, so the plan's fiduciary net position is subtracted.
 
 For a plan administered through a qualifying trust, the employer reports a net OPEB liability: the total OPEB liability less the plan's fiduciary net position, both as of the measurement date. \$12,000,000 - \$4,500,000 = \$7,500,000. The \$300,000 contributed after the measurement date is a deferred outflow of resources, and the general fund reserve is an ordinary asset of the county.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear City pays retiree health benefits through a trust whose assets are dedicated to the plan's benefits and protected from the city's creditors, but the city may withdraw its contributions from the trust at any time. At the measurement date, the trust holds \$2,000,000. Measured with the 20-year municipal bond rate, the total OPEB liability is \$9,000,000; measured with a blended rate that uses the trust's expected rate of return, it would be \$7,500,000. What amount should Bear report as its OPEB liability in its government-wide statement of net position?
+
+- \$5,500,000
+  > This treats the plan as administered through a qualifying trust. Because the city can withdraw its contributions, they are not irrevocable, and the trust fails the first criterion.
+- \$7,000,000
+  > This subtracts the trust's assets. Assets held in a trust that fails any of the three criteria are not plan assets, so they do not reduce the liability.
+- \$7,500,000
+  > This uses the blended discount rate. A plan not administered through a qualifying trust discounts all payments at the 20-year municipal bond rate.
+- [o] \$9,000,000
+  > With no qualifying trust, Bear reports the total OPEB liability, measured with the municipal bond rate, and the trust's assets do not reduce it.
+
+A trust qualifies only if contributions are irrevocable, its assets are dedicated to paying OPEB, and its assets are legally protected from creditors. Bear can withdraw its contributions, so the plan is accounted for as one not administered through a trust. The city reports the total OPEB liability, discounted at the 20-year, tax-exempt municipal bond rate for all periods: \$9,000,000. The \$2,000,000 in the trust is an asset of the city, not a reduction of the liability.
 
 </MultipleChoice>
 
@@ -540,6 +670,23 @@ Under GASB 101, unused leave is a liability when it is attributable to services 
 
 Unused leave is generally measured at each employee's **pay rate as of the statement date**. Leave that has been used but not paid is measured at the amount to be paid. Both include **salary-related payments** that are directly and incrementally tied to paying the leave, such as the employer's share of Social Security and Medicare taxes.
 
+<MultipleChoice>
+
+At December 31, Year 2, Grizzly County employees have unused vacation and sick leave, both of which carry forward. Based on its history, the county expects 15,000 hours of vacation and 5,000 hours of sick leave to be used as time off (sick leave is not paid at termination). Employees also used 500 hours of vacation in the last week of December, which will be paid at \$32 per hour with the first January payroll. Most of the unused leave was earned when the average pay rate was \$30 per hour. The rate at December 31, Year 2, is \$32, and a raise to \$33.60 takes effect January 1, Year 3. Ignore salary-related payments. What amount should Grizzly report as its compensated absences liability in its December 31, Year 2, government-wide statement of net position?
+
+- \$496,000
+  > This leaves out the sick leave, as the old GASB 16 rules did for sick leave not paid at termination. Under GASB 101, sick leave expected to be used as time off is a liability too.
+- \$616,000
+  > This measures the 20,000 unused hours at the \$30 rate at which most of the leave was earned. Unused leave is measured at the pay rate as of the statement date.
+- \$640,000
+  > This leaves out the 500 hours used in December. Leave that has been used but not yet paid is a liability, measured at the amount to be paid.
+- [o] \$656,000
+  > (15,000 + 5,000) hours × \$32 for unused leave, plus 500 hours × \$32 for leave used but not yet paid.
+
+Unused leave that is expected to be used is measured at the pay rate as of the statement date, \$32, not the rate when it was earned or next year's rate: 20,000 hours × \$32 = \$640,000. Leave used but not yet paid is measured at the amount to be paid: 500 hours × \$32 = \$16,000. The liability is \$640,000 + \$16,000 = \$656,000.
+
+</MultipleChoice>
+
 ### Reporting {/* #reporting */}
 
 | Level | What is recognized |
@@ -548,6 +695,23 @@ Unused leave is generally measured at each employee's **pay rate as of the state
 | **Governmental funds** | Only the amount normally paid with expendable available financial resources: leave that has matured, such as payouts owed to employees who left before year-end |
 
 In the notes, GASB 101 lets the government disclose just the **net change** in the liability, labeled as such, instead of gross increases and decreases.
+
+<MultipleChoice>
+
+At December 31, Year 2, Bear City's compensated absences liability, measured under GASB 101, is \$900,000 for employees paid from the General Fund and \$200,000 for employees of its water utility, an enterprise fund. Of these amounts, \$40,000 and \$15,000, respectively, are owed to employees who left before year-end and have not yet been paid. What total amount of compensated absences liabilities should Bear report in the General Fund balance sheet and the water utility's statement of net position combined?
+
+- \$55,000
+  > This reports only matured amounts in both funds. That limit applies to governmental funds; an enterprise fund reports its full liability.
+- \$200,000
+  > This reports nothing in the General Fund. A governmental fund reports the matured portion, here the \$40,000 owed to employees who have left.
+- [o] \$240,000
+  > The General Fund's matured \$40,000 plus the enterprise fund's full \$200,000.
+- \$1,100,000
+  > This reports the full liability in the General Fund. A governmental fund reports only the amount normally paid with expendable available financial resources, the matured \$40,000.
+
+Governmental funds report only the compensated absences normally paid with expendable available financial resources: leave that has matured, such as payouts owed to employees who left before year-end. Proprietary funds, like the government-wide statements, report the full liability. The General Fund reports \$40,000 and the water utility \$200,000, for \$240,000. The government-wide statements report the full \$1,100,000.
+
+</MultipleChoice>
 
 ### Example {/* #example */}
 

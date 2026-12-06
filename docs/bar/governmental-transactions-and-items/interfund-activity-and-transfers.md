@@ -116,6 +116,31 @@ Dr. Expenditures[xp] 50,000
 Cr. Due to Water Utility Fund[l] 50,000
 ```
 
+<MultipleChoice>
+
+During Year 2, Bear City's General Fund had the following transactions with other funds:
+
+| Transaction | Amount |
+|---|--:|
+| Vehicle charges billed by the motor pool, an internal service fund, for police cars, at rates set to recover the motor pool's costs | \$120,000 |
+| Water billed by the water utility fund for city buildings, at standard rates | 50,000 |
+| Payment to the motor pool to buy new vehicles, with no repayment required | 200,000 |
+
+The motor pool also billed the water utility \$30,000 for its trucks. What amount should the General Fund report as expenditures for these items in Year 2?
+
+- \$50,000
+  > This leaves out the motor pool's charges. Billings by an internal service fund are interfund services, which the fund that buys them reports as expenditures.
+- [o] \$170,000
+  > The motor pool's vehicle charges (\$120,000) and the water bill (\$50,000), both interfund services provided and used.
+- \$200,000
+  > This adds the motor pool's billing to the water utility. That service was bought by the utility, which reports it as its own expense.
+- \$370,000
+  > This adds the payment for new vehicles. A flow with nothing received in return and no repayment required is a transfer out, an other financing use, not an expenditure.
+
+Interfund services provided and used, including an internal service fund's billings to the departments it serves, are reported as revenue by the seller and as an expenditure by a governmental fund that buys them (or an expense, if the buyer is a proprietary fund). The General Fund's expenditures for these items are \$120,000 + \$50,000 = \$170,000. The \$200,000 is a transfer out, and the \$30,000 is the water utility's expense.
+
+</MultipleChoice>
+
 ### Interfund Transfers {/* #interfund-transfers */}
 
 The General Fund transfers \$500,000 to a capital projects fund to help pay for a new station.
@@ -135,6 +160,23 @@ Cr. Transfer In from General Fund[ofs] 500,000
 ```
 
 In governmental funds, transfers in are **other financing sources** and transfers out are **other financing uses**, reported after revenues and expenditures. In a proprietary fund, under **GASB 103**, transfers are **noncapital subsidies** (or, if restricted for capital assets, other nonoperating revenues), as explained in [Proprietary Funds Financial Statements](../governmental-financial-statements/proprietary-funds-financial-statements.md).
+
+<MultipleChoice>
+
+During Year 2, Bear City's transit system, an enterprise fund, collected \$2,000,000 of fares from riders and \$40,000 from the General Fund for employee bus passes at standard fares. It also received two transfers from the General Fund: a \$300,000 operating subsidy and \$500,000 restricted to buying new buses. Under GASB 103, what amounts should the transit fund report as noncapital subsidies and as other nonoperating revenues, respectively, in its Year 2 statement of revenues, expenses, and changes in fund net position?
+
+- \$0; \$0
+  > This puts both transfers on a separate transfers line after the nonoperating items, the superseded GASB 34 format. Under GASB 103, transfers are subsidies or other nonoperating items.
+- \$0; \$800,000
+  > This reports both transfers with the other nonoperating revenues. Only a transfer restricted for capital assets goes there; the operating subsidy is a noncapital subsidy.
+- [o] \$300,000; \$500,000
+  > The operating subsidy is a noncapital subsidy, and the transfer restricted for buses is reported with the other nonoperating revenues.
+- \$800,000; \$0
+  > This reports the transfer for buses as a noncapital subsidy. A transfer restricted for capital assets is reported with the other nonoperating revenues.
+
+In a proprietary fund under GASB 103, transfers in are noncapital subsidies, unless they are restricted for capital assets, in which case they are reported with the other nonoperating revenues. The \$300,000 operating subsidy is a noncapital subsidy, and the \$500,000 for buses is an other nonoperating revenue. The \$40,000 for bus passes is an interfund service at standard fares, so it is operating revenue, like the riders' fares.
+
+</MultipleChoice>
 
 ### Interfund Reimbursements {/* #interfund-reimbursements */}
 
@@ -203,6 +245,33 @@ On the **governmental funds statement of revenues, expenditures, and changes in 
 = Net change in fund balances                 X,XXX
 ```
 
+<MultipleChoice>
+
+Bear City's General Fund reports the following for Year 2:
+
+| Item | Amount |
+|---|--:|
+| Revenues | \$10,000,000 |
+| Expenditures | 9,200,000 |
+| Transfer out to the debt service fund | 450,000 |
+| Transfer in from the water utility fund | 150,000 |
+| Loan to the transit fund, repayable in Year 3 | 100,000 |
+
+What amount should the General Fund report as the excess of revenues over expenditures in its Year 2 statement of revenues, expenditures, and changes in fund balances?
+
+- \$350,000
+  > This treats the transfer out as an expenditure. Transfers are other financing uses, reported after the excess of revenues over expenditures.
+- \$500,000
+  > This is the net change in fund balances, which also includes both transfers. The transfers come after the excess of revenues over expenditures, in the other financing sources and uses section.
+- \$700,000
+  > This treats the loan as an expenditure. A loan to another fund is a receivable, due from the transit fund, and does not affect the operating statement.
+- [o] \$800,000
+  > Revenues of \$10,000,000 less expenditures of \$9,200,000. Transfers are reported below this line, and the loan is a receivable.
+
+The excess (deficiency) of revenues over expenditures compares revenues with expenditures only: \$10,000,000 - \$9,200,000 = \$800,000. Transfers in and out follow in the other financing sources (uses) section, giving a net change in fund balances of \$800,000 - \$450,000 + \$150,000 = \$500,000. The loan to the transit fund is reported as a due from other funds on the balance sheet.
+
+</MultipleChoice>
+
 ---
 
 ## Eliminations in the Government-Wide Statements {/* #eliminations-in-the-government-wide-statements */}
@@ -249,6 +318,23 @@ What amount should Bear City report as internal balances for governmental activi
   > This adds the \$60,000 the general fund owes instead of subtracting it. A payable to business-type activities reduces governmental activities' net internal balance.
 
 Interfund receivables and payables between funds in the same column are eliminated, and those between governmental and business-type activities become internal balances, which offset in the total column. The general fund's \$150,000 receivable from the water utility and its \$60,000 payable to it net to an internal balance of \$90,000 for governmental activities (and a negative \$90,000 for business-type activities). The special revenue fund and the internal service fund are both part of governmental activities, so their balances with the general fund are eliminated.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear City's water utility is an enterprise fund, and its motor pool is an internal service fund that serves mainly governmental departments. Which of the following interfund activities is reported as both a revenue and an expense in the city's government-wide statement of activities?
+
+- [o] The water utility's bill to the police department for water
+  > This is an interfund service between functions in different columns. Public safety really incurs the water cost, and the utility really earns the charges, so neither side is eliminated.
+- The motor pool's bill to the police department for vehicle use
+  > Internal service fund billings to governmental departments are eliminated, and any profit or loss is allocated back to the functions billed, so the motor pool's costs are not counted twice.
+- The General Fund's transfer to the debt service fund for bond payments
+  > Both funds are governmental, so the transfer in and the transfer out are eliminated within the governmental activities column.
+- The General Fund's operating subsidy to the water utility
+  > A transfer between governmental and business-type activities is reported on the transfers line, not as revenue and expense, and it offsets in the total column.
+
+Interfund services provided and used between functions are not eliminated, because they reflect real costs of the buying function at real prices: the police department reports a water expense, and the utility reports charges for services. Internal service fund billings are the exception and are eliminated. Transfers within governmental activities are eliminated, and transfers between governmental and business-type activities go on the transfers line.
 
 </MultipleChoice>
 
