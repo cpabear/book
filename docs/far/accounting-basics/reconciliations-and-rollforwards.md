@@ -423,7 +423,7 @@ Dr. Accounts payable[l] 540
     Cr. Cash[a] 2,375
 ```
 
-The ledger now shows \$50,000, the adjusted cash balance. The debit to receivables must post to Panda's account in the subledger too, or next month's receivables reconciliation will be off by \$1,850. Had the staff entry been booked instead, cash would have been understated by \$1,900, the stale check and the bank error, and December's reconciliation would not have balanced when the bank reversed the \$700.
+The ledger now shows \$50,000, the adjusted cash balance. The debit to receivables must post to Panda's account in the subledger too, or next month's receivables reconciliation will be off by \$1,850. Had the staff entry been booked instead, cash would have been understated by \$1,900, the cleared check still on the outstanding list and the bank error, and December's reconciliation would not have balanced when the bank reversed the \$700.
 
 <MultipleChoice>
 
