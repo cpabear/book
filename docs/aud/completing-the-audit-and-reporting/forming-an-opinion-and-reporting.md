@@ -36,6 +36,48 @@ The client's status decides the standards. An issuer, a company with securities 
 
 </MultipleChoice>
 
+### Reporting Under More Than One Set of Standards {/* #reporting-under-more-than-one-set-of-standards */}
+
+Two situations blur the line between the two sets of standards. The first is a company that is not an issuer but is still audited under PCAOB standards. Brokers and dealers registered with the SEC are the main example. The Dodd-Frank Act gave the PCAOB oversight of their audits, and SEC rules require those audits to follow PCAOB standards, even when the broker-dealer's shares are privately held and it has no securities registered with the SEC.
+
+The second is an audit performed under two sets of standards at once. A nonissuer with foreign lenders or owners may ask for an audit that also follows the International Standards on Auditing (ISAs). The auditor's report may say that the audit was conducted in accordance with both GAAS and another set of auditing standards only if the auditor complied with **both sets in their entirety**. The SASs and the ISAs are converged but not identical, so meeting every GAAS requirement does not by itself meet every ISA requirement. If the audit fell short of any ISA requirement, the report refers to GAAS alone.
+
+**Example.** Kodiak Partners, a nonissuer, borrows from a lender in Germany that asks for an audit under both GAAS and the ISAs. Honeycomb & Hollow LLP plans the audit to meet every requirement of both sets, so its report can say that the audit was conducted in accordance with both. Sun Bear Securities, a broker-dealer registered with the SEC whose shares are owned by its founders, is not an issuer, but its audit follows PCAOB standards.
+
+<MultipleChoice>
+
+Polar Inc. is a broker and dealer registered with the SEC. Its shares are owned by its three founders, and it has no securities registered with the SEC. Polar's bank also requires audited financial statements, and Polar's net capital comfortably exceeds the regulatory minimum. Which auditing standards govern the audit of the annual financial statements that Polar files with the SEC?
+
+- AICPA standards, because Polar has no securities registered with the SEC
+  > Registered securities make a company an issuer, but issuer status is not the only route to PCAOB standards. SEC rules require audits of registered brokers and dealers to follow PCAOB standards even when they are not issuers.
+- Government Auditing Standards, because a federal agency regulates Polar
+  > Government Auditing Standards apply when a law, regulation, or agreement calls for them, typically in audits of governments and of entities that receive government awards. Regulation by the SEC does not bring them in.
+- PCAOB standards, but only if Polar chooses them in its engagement letter
+  > A nonissuer may ask for an audit under PCAOB standards, but for a registered broker-dealer the choice is not Polar's to make. SEC rules require PCAOB standards.
+- [o] PCAOB standards, because SEC rules require them for broker-dealer audits
+  > The Dodd-Frank Act gave the PCAOB oversight of the audits of brokers and dealers registered with the SEC, and SEC rules require those audits to follow PCAOB standards.
+
+Audits of issuers follow PCAOB standards, but issuers are not the only companies whose audits do. Brokers and dealers registered with the SEC are audited under PCAOB standards because SEC rules require it, whether or not their shares are publicly held. Polar has no registered securities, so it is not an issuer, but as a registered broker-dealer its audit still follows PCAOB standards. The bank's requirement for audited statements and Polar's net capital do not change which standards apply.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Cub Entertainment, a nonissuer, borrows from a European bank, which asks that the auditor's report say the audit was conducted in accordance with both GAAS and the International Standards on Auditing. Honeycomb & Hollow LLP complied with every GAAS requirement, but it did not perform one procedure that the ISAs require and GAAS does not. The audit found no material misstatements, and Cub's statements follow U.S. GAAP. May the report say that the audit was conducted in accordance with both sets of standards?
+
+- Yes, because the SASs are largely converged with the ISAs
+  > Converged is not identical. Some ISA requirements have no GAAS counterpart, and complying with GAAS does not show that they were met.
+- Yes, if the report identifies the ISA procedure that was not performed
+  > Disclosing a shortfall does not cure it. A report may claim compliance with another set of standards only if the audit complied with that set in its entirety.
+- [o] No, because the audit did not comply with the ISAs in their entirety
+  > A report may refer to both GAAS and another set of standards only when the auditor complied with both sets in their entirety. Skipping one ISA requirement rules that out.
+- No, because a nonissuer's report may refer only to GAAS
+  > A nonissuer's report may also refer to another set of standards, such as the ISAs, when the auditor has complied with both sets in their entirety.
+
+The auditor may say that an audit was conducted in accordance with GAAS and another set of auditing standards only if it complied with both sets in their entirety. The SASs and the ISAs are largely converged, but meeting every GAAS requirement does not meet every ISA requirement, and the firm skipped one. As things stand, the report may refer to GAAS alone. Cub's use of U.S. GAAP and the absence of misstatements do not affect the answer.
+
+</MultipleChoice>
+
 ---
 
 ## Purpose and Limits of an Audit {/* #purpose-and-limits-of-an-audit */}
@@ -192,6 +234,48 @@ When the auditor expresses an adverse opinion or disclaims an opinion on the fin
 
 </MultipleChoice>
 
+### Reporting on a Single Statement or Element {/* #reporting-on-a-single-statement-or-element */}
+
+Sometimes the engagement itself covers less than a complete set of financial statements. A buyer may want only an audited balance sheet, or a licensor only an audited schedule of the royalties it is owed. AU-C 805 governs audits of a **single financial statement** or of a **specific element, account, or item** of a financial statement. Such an engagement is not a scope limitation. If the auditor's access to the records is not limited and it performs every procedure it considers necessary, reporting on the balance sheet alone is simply a narrower reporting objective, and the opinion on that statement can be unmodified. Materiality is set for the statement or element being reported on, which is usually lower than materiality for the complete set, so an audit of one account often calls for more work on that account than the audit of the complete set did.
+
+The harder case is an element of statements that received an adverse opinion or a disclaimer. The piecemeal rule above bars an unmodified opinion on any part of the statements in the same report. In a **separate** report, the auditor may still express an unmodified opinion on a specific element, but only if no law or regulation prohibits it, the report is not published together with the report containing the adverse opinion or disclaimer, and the element is not a major portion of the complete set. A single financial statement is always treated as a major portion, so an unmodified opinion on, say, the balance sheet is not allowed even in a separate report.
+
+**Example.** Honeycomb & Hollow LLP disclaims an opinion on the complete financial statements of Bear Co., a nonissuer. Bear's licensor asks for an audited schedule of the royalties Bear owes it, a small item in Bear's statements. The firm may audit the schedule and express an unmodified opinion on it in a separate report that is not published with the disclaimer. It may not issue a separate unmodified opinion on Bear's income statement.
+
+<MultipleChoice>
+
+Kodiak Partners, a nonissuer, is negotiating a sale of the company, and the buyer asks for an audited balance sheet. Kodiak engages Honeycomb & Hollow LLP to audit only its balance sheet at June 30, Year 2. Kodiak gives the auditor full access to its records and personnel, the auditor performs every procedure it considers necessary, and the audit finds no material misstatements. The balance sheet includes the related notes, and the buyer has offered \$8 million for the company. What opinion should the auditor express?
+
+- [o] An unmodified opinion on the balance sheet
+  > The engagement covers the balance sheet alone, the auditor's access was not limited, and the evidence supports the statement. A narrower reporting objective is not a scope limitation, so the opinion on the balance sheet is unmodified.
+- A qualified opinion, because the other statements were not audited
+  > Not auditing statements that the engagement does not cover is not a scope limitation. A scope limitation arises when the auditor cannot obtain the evidence it needs for what it reports on.
+- An adverse opinion, because the other statements are not presented
+  > A single financial statement with its notes can be presented fairly in accordance with GAAP. Leaving out statements that the engagement does not cover is not a departure from the framework.
+- A disclaimer of opinion, because a complete set was not audited
+  > A disclaimer is for a pervasive inability to obtain evidence. Nothing limited the auditor's access to evidence about the balance sheet it was engaged to audit.
+
+An auditor may be engaged to audit a single financial statement, such as a balance sheet. Such an engagement has a limited reporting objective, not a scope limitation, as long as the auditor's access to the records is not limited and it performs all the procedures it considers necessary. Kodiak gave full access, the procedures were complete, and the audit found no material misstatements, so the auditor expresses an unmodified opinion on the balance sheet. The buyer's offer does not affect the opinion.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP expressed an adverse opinion on the Year 2 financial statements of Sloth Security, a nonissuer, because Sloth's accounting for its investments, which make up 60% of total assets, departs materially and pervasively from GAAP. Sloth's lender now asks for audited information about Sloth's accounts receivable at December 31, Year 2, which make up 7% of total assets. The firm performs a separate audit of the receivables, using materiality set for them, and finds no misstatements. Its report would go only to the lender and would not be published together with the report containing the adverse opinion, and no law or regulation prohibits it. Which of the following may the auditor issue?
+
+- An unmodified opinion on the balance sheet, in a separate report
+  > A single financial statement is treated as a major portion of the complete set. After an adverse opinion on the complete set, an unmodified opinion on the balance sheet is not allowed, even in a separate report.
+- [o] An unmodified opinion on the receivables, in a separate report
+  > The receivables are a specific element that is not a major portion of the statements, no law or regulation prohibits the opinion, and the report will not be published with the adverse opinion. All three conditions are met.
+- An unmodified opinion on the receivables, in the existing report
+  > An opinion on a specific element in the report that contains the adverse opinion would be a piecemeal opinion, which would contradict the overall conclusion and appear to outweigh it.
+- No opinion on the receivables, in any report, after an adverse opinion
+  > An adverse opinion on the complete set does not rule out every later opinion on its parts. A separate report on a specific element is allowed when the conditions are met.
+
+After an adverse opinion or a disclaimer on the complete set, the same report may not include an unmodified opinion on any part of the statements. In a separate report, the auditor may express an unmodified opinion on a specific element only if no law or regulation prohibits it, the report is not published together with the report containing the adverse opinion, and the element is not a major portion of the complete set. Sloth's receivables, at 7% of total assets, are not a major portion, and the other two conditions are met. A single financial statement, such as the balance sheet, is always treated as a major portion, so it cannot receive an unmodified opinion even in a separate report.
+
+</MultipleChoice>
+
 ---
 
 ## Group Audits and Other Auditors {/* #group-audits-and-other-auditors */}
@@ -254,8 +338,122 @@ Under SAS 149, the group auditor addresses aggregation risk, the risk that small
 
 For issuer audits, PCAOB AS 1201 governs how the **lead auditor** plans and supervises the work of other auditors whose work it uses without making reference. AS 1206, effective for fiscal years ending on or after December 15, 2024, governs **dividing responsibility** with a referred-to auditor: the lead auditor's report states the division of responsibility and the magnitude of the portion audited by the referred-to auditor.
 
+#### Serving as Lead Auditor {/* #serving-as-lead-auditor */}
+
+Before relying on other firms, the engagement partner on an issuer audit has to decide whether the partner's own firm is doing enough of the work to be the lead auditor at all. A firm that signs the report takes responsibility for the opinion, and it cannot do that credibly if other firms audit nearly everything that matters. Under AS 2101, the PCAOB's planning standard, the engagement partner determines whether the participation of the partner's firm is sufficient for it to carry out the responsibilities of a lead auditor and to report as such on the company's financial statements. In making that determination, the partner weighs the importance of the portion of the financial statements the firm audits, including the risks of material misstatement in that portion, against the portions that other auditors audit. If the firm's share falls short, it must take on more of the work itself before it can serve as lead auditor. When other firms perform significant parts of the audit, the auditor also tells the audit committee the basis for concluding that it can serve as lead auditor.
+
+**Example.** Panda Industries, an issuer, has a small U.S. headquarters and three large foreign subsidiaries that hold 85% of its assets and carry its significant risks. If Honeycomb & Hollow LLP planned to audit only the headquarters and the consolidation, leaving the subsidiaries to three other firms, the engagement partner would have to question whether the firm's participation is sufficient. Performing the audit procedures at the largest subsidiary itself could give the firm a share that supports serving as lead auditor.
+
+<MultipleChoice>
+
+Grizzly Industries, an issuer, has operations in five countries. Honeycomb & Hollow LLP will audit Grizzly's U.S. headquarters and the consolidation, and four other accounting firms will perform audit procedures at the foreign subsidiaries, which hold 70% of Grizzly's assets. Honeycomb has audited Grizzly for six years. In deciding whether Honeycomb's participation is sufficient for it to serve as lead auditor, what should the engagement partner take into account?
+
+- The number of years Honeycomb has served as Grizzly's auditor
+  > Tenure appears in an issuer's audit report, but it says nothing about how much of the current audit Honeycomb performs or how important that work is.
+- [o] The risks and importance of the portion it audits, compared with the others
+  > The engagement partner weighs the importance of the portion of the financial statements that Honeycomb audits, including its risks of material misstatement, against the portions that the other firms audit.
+- Whether each other firm is registered with the PCAOB and independent of Grizzly
+  > The other firms' registration and independence matter when Honeycomb plans to use their work, but they do not show whether Honeycomb's own share of the audit is enough to make it the lead auditor.
+- Whether Grizzly's audit committee has approved the firm to serve as lead auditor
+  > The audit committee appoints the auditor, but its approval does not show that the firm performs enough of the work to take responsibility for the opinion. The engagement partner must make that determination.
+
+Under AS 2101, when other auditors take part in an issuer audit, the engagement partner determines whether the participation of the partner's firm is sufficient for it to carry out the responsibilities of a lead auditor and to report as such. The partner weighs the importance of the portion of the financial statements the firm audits, including its risks of material misstatement, against the portions the other firms audit. With 70% of the assets audited by others, the partner must consider whether the headquarters and consolidation work is important enough; if not, Honeycomb would need to take on more of the work itself. Tenure, the other firms' registration, and the audit committee's approval do not answer that question.
+
+</MultipleChoice>
+
 ---
 
 ## Related Reporting Topics {/* #related-reporting-topics */}
 
 Several reporting situations have their own chapters. Comparative financial statements, changes in auditors, and reports by predecessor auditors are covered in [Comparative Statements and Consistency](./comparative-statements-and-consistency.md). Emphasis-of-matter and other-matter paragraphs are covered in [Emphasis of Matter and Other Matter Paragraphs](./emphasis-of-matter-and-other-matter-paragraphs.md). Reports on cash, tax, regulatory, and contractual basis financial statements are covered in [Special-Purpose Frameworks](./special-purpose-frameworks.md).
+
+---
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Bear Co., a nonissuer, has borrowed \$2 million from Polar Bank. Bear's Year 2 financial statements carry Honeycomb & Hollow LLP's unmodified opinion, and Bear's net income rose 12% from Year 1. A loan officer at Polar Bank says the opinion shows that the loan is safe. What does the unmodified opinion provide to the bank?
+
+- Absolute assurance that the statements are fairly presented
+  > An audit provides reasonable assurance, a high but not absolute level, because of its inherent limitations: judgment in financial reporting, testing on a sample basis, and fraud that may be concealed.
+- Assurance that Bear's management has run the business efficiently
+  > The opinion addresses the fair presentation of the financial statements. It does not evaluate how well management runs the business.
+- Assurance that Bear will be able to repay its loan from Polar Bank when due
+  > An audit opinion does not promise that the entity will survive or meet its obligations. It addresses only whether the statements are fairly presented.
+- [o] Reasonable assurance that the statements are fairly presented
+  > The purpose of an audit is to increase users' confidence in the statements by expressing an opinion, based on reasonable assurance, on whether they are presented fairly in all material respects.
+
+An audit increases the confidence that users can place in the financial statements by expressing an opinion on whether they are presented fairly, in all material respects. Because of the inherent limitations of an audit, the opinion rests on reasonable assurance, not absolute assurance. It addresses fair presentation only: it does not promise that Bear will survive or repay its debts, and it does not say that management runs the business well. The bank still has to judge Bear's ability to repay for itself. The size of the loan and the rise in net income do not change what the opinion covers.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In the audit of Panda Industries' accounts receivable, the auditor planned to test the existence of 40 customer balances by examining copies of customer statements printed by Panda's staff. Instead, the auditor sends confirmation requests for the same 40 balances and receives the replies directly from the customers. Panda's receivables total \$3 million, spread over 900 customers. How does the change affect the audit evidence about existence?
+
+- [o] Its appropriateness improves, because outside evidence is more reliable
+  > Appropriateness is the quality of evidence: its relevance and its reliability. Evidence the auditor obtains directly from independent outside parties is more reliable than documents produced by the client.
+- Its sufficiency increases, because confirmations provide more evidence
+  > Sufficiency is the quantity of evidence. The auditor tests the same 40 balances, so the quantity is unchanged; what changes is the quality.
+- Its relevance improves, because confirmations test a different assertion
+  > Both procedures address the existence of the same 40 balances, so relevance to that assertion does not change. The change is in the source of the evidence, which affects its reliability.
+- It has no effect, because the auditor tests the same number of balances
+  > Evidence is judged on its quality as well as its quantity. The source of the evidence changed, and with it the evidence's reliability.
+
+Every audit requires sufficient appropriate evidence: enough of it (sufficiency) and of good enough quality (appropriateness, meaning relevance and reliability). Replacing client-printed copies with confirmations received directly from customers tests the same 40 balances for the same assertion, so the quantity of evidence and its relevance to existence are unchanged. Its reliability rises, because evidence obtained directly by the auditor from independent outside sources is more reliable than evidence produced by the client. So the change improves the appropriateness of the evidence. The total of the receivables and the number of customers do not affect the answer.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is auditing the Year 2 financial statements of Kodiak Partners, a nonissuer, for the first time. The auditor could not obtain sufficient appropriate evidence about inventory at December 31, Year 1, and the possible effects on Year 2 cost of sales are material but not pervasive. The auditor also found that Kodiak overstated its December 31, Year 2, accounts receivable and its Year 2 revenue by \$140,000, and management declined to correct the error. Overall materiality is \$100,000, and the misstatement is material but not pervasive. Even taken together, the effects on the income statement are not pervasive. Kodiak's Year 2 revenue was \$9 million. What opinions should the auditor express on the balance sheet and on the income statement, respectively?
+
+- Unmodified; qualified
+  > This would be right if the only problem were the opening inventory, which affects the income statement but not the year-end balance sheet. The uncorrected overstatement of receivables misstates the balance sheet too.
+- [o] Qualified; qualified
+  > The \$140,000 overstatement of receivables materially misstates the balance sheet, and the income statement is affected both by the overstated revenue and by the unverified opening inventory. Each effect is material but not pervasive.
+- Qualified; disclaimer
+  > A disclaimer calls for possible effects of a scope limitation that are pervasive. The facts say the effects on the income statement are not pervasive, even taken together.
+- Adverse; qualified
+  > An adverse opinion is for misstatements that are material and pervasive. Management's refusal to correct a misstatement that is material but not pervasive leads to a qualified opinion.
+
+In forming the opinion, the auditor evaluates whether uncorrected misstatements are material, and the report covers each statement, with opinions that need not match. The \$140,000 overstatement exceeds the \$100,000 materiality and is not pervasive, so it calls for a qualified opinion on each statement it misstates: the balance sheet, through receivables, and the income statement, through revenue. The unverified opening inventory affects Year 2 cost of sales but not the year-end balance sheet, and its possible effects are material but not pervasive, which is a second reason to qualify the opinion on the income statement. So both opinions are qualified. Kodiak's revenue total is not needed.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits the group financial statements of Cub Entertainment, a nonissuer, under AU-C 600 as revised by SAS 149. Cub has 12 subsidiaries. The two largest hold 40% and 18% of group assets, and the other ten are much smaller. How does the group auditor decide where audit work on the components is needed?
+
+- By auditing the complete financial statements of every subsidiary
+  > The standard does not call for a full audit of every component. The group auditor decides where work is needed to respond to the assessed risks for the group statements.
+- By treating each subsidiary above 15% of group assets as significant
+  > Classifying components as significant by size, for example above 15% of a chosen benchmark, was the approach of the previous AU-C 600. SAS 149 drops the concept of a significant component.
+- [o] By assessing the group statements' risks of material misstatement
+  > SAS 149 takes a risk-based approach: the group auditor identifies and assesses the risks of material misstatement of the group financial statements and plans work to respond to them, wherever in the group they arise.
+- By letting each component auditor decide what work its component needs
+  > The group engagement partner is responsible for the group audit and directs, supervises, and reviews the component auditors' work. Component auditors do not set the scope of the group audit.
+
+SAS 149 replaced the earlier approach, which classified components as significant by size or risk, with a risk-based approach. The group auditor identifies and assesses the risks of material misstatement of the group financial statements and decides where audit work is needed to respond to them, setting component performance materiality below group performance materiality to address aggregation risk. The sizes of Cub's two largest subsidiaries matter only as they bear on those risks. The group engagement partner, not the component auditors, is responsible for the scope of the group audit.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co., a nonissuer, owns 80% of Panda Industries, whose bonds are registered with the SEC. Another CPA firm audits Panda's financial statements and issues an unrestricted report on them. Honeycomb & Hollow LLP, which audits Bear's consolidated financial statements, has evaluated the other firm's independence and competence, and Panda uses the same financial reporting framework as Bear. Panda represents 30% of consolidated total assets. Which of the following is correct?
+
+- [o] Panda's audit follows PCAOB standards, and Honeycomb may make reference to it
+  > Panda's registered bonds make it an issuer, so its audit follows PCAOB standards. An audit under PCAOB standards is one a group auditor may make reference to when the other conditions are met, as they are here.
+- Panda's audit follows AICPA standards, because its parent is a nonissuer
+  > Panda's own status decides the standards for its audit. Its registered bonds make it an issuer, whatever the status of the company that owns it.
+- Panda's audit follows PCAOB standards, so Honeycomb may not make reference to it
+  > Making reference does not require an audit under GAAS. An audit performed under PCAOB standards also permits reference.
+- Panda's audit follows PCAOB standards, so Bear's audit must follow them as well
+  > Bear has no securities registered with the SEC, so it is a nonissuer and its group audit follows GAAS. A subsidiary's status does not change its parent's.
+
+The client's status decides the standards. Panda's bonds registered with the SEC make it an issuer, so its audit follows PCAOB standards, while Bear, a nonissuer, is audited under GAAS. In the group audit of Bear, Honeycomb may make reference to the other firm's audit of Panda if the conditions are met: the audit followed standards that permit reference, such as GAAS or PCAOB standards; the report is not restricted; the framework is the same as the group's; and the other firm is independent and competent. All are met, so Honeycomb may make reference, stating in its report the portion of the group that Panda represents, here 30% of consolidated total assets.
+
+</MultipleChoice>
