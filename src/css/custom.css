@@ -502,6 +502,27 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
   background: var(--ifm-color-emphasis-200);
 }
 
+/* The drawer's close button matches the toggle that opens it: lucide's X at
+   20px (src/theme/Icon/Close) in a 2rem round button in the navbar link
+   color. Docusaurus passes the icon a gray, which the stroke rule replaces. */
+.navbar-sidebar__close {
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  color: var(--ifm-navbar-link-color);
+  transition: background-color var(--ifm-transition-fast);
+}
+
+.navbar-sidebar__close svg {
+  stroke: currentColor;
+}
+
+.navbar-sidebar__close:hover {
+  background: var(--ifm-color-emphasis-200);
+}
+
 /* Sidebar and mobile drawer menu items: a touch lighter than Infima's 500 */
 .menu__link {
   font-weight: 450;
