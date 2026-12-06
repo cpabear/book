@@ -130,6 +130,30 @@ Dr. Investments[a] 60,000
     Cr. Investment return[g] 60,000
 ```
 
+<MultipleChoice>
+
+In Year 1, Bruin Community Foundation, a nongovernmental, not-for-profit entity, bought debt and equity securities with resources that no donor had restricted. It intends to hold the debt securities to maturity. At December 31, Year 1:
+
+| Investment | Cost | Fair value |
+|---|---:|---:|
+| Debt securities | \$300,000 | \$290,000 |
+| Equity securities | 200,000 | 218,000 |
+
+These investments earned \$14,000 of interest and dividends in Year 1. Bruin also holds a donor's permanent endowment, which appreciated \$25,000 in Year 1; none of that return has been appropriated for spending. What amount should Bruin report as investment return without donor restrictions for Year 1?
+
+- \$14,000
+  > This reports only the interest and dividends, as if the securities were carried at cost. An NFP measures these investments at fair value and reports the unrealized gain and loss in investment return.
+- [o] \$22,000
+  > Interest and dividends of \$14,000, plus the \$18,000 unrealized gain on the equity securities, less the \$10,000 unrealized loss on the debt securities.
+- \$32,000
+  > This leaves out the \$10,000 loss on the debt securities, as a business could for debt securities held to maturity or available for sale. An NFP measures all its debt securities at fair value and has no other comprehensive income.
+- \$47,000
+  > This adds the \$25,000 of endowment appreciation. Return on a donor-restricted endowment stays in net assets with donor restrictions until it is appropriated for spending.
+
+An NFP reports debt securities, and equity securities with readily determinable fair values, at fair value, whatever it intends to do with them. It has no other comprehensive income, so unrealized gains and losses go to investment return in the statement of activities. Return on investments no donor restricted is without donor restrictions: \$14,000 + \$18,000 - \$10,000 = \$22,000. The endowment's \$25,000 of appreciation is investment return with donor restrictions.
+
+</MultipleChoice>
+
 ### 3. Contributed Land {/* #3-contributed-land */}
 
 A contributed nonfinancial asset is recognized at its fair value on the date of the gift (ASC 958-605). Unless the donor says how long a long-lived asset must be used, the gift is without donor restrictions. The statement of activities reports it on its own line, apart from contributions of cash and other financial assets.
@@ -258,6 +282,23 @@ The gift is a contribution with donor restrictions that must be held in perpetui
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+On December 28, Year 1, a donor gave Bruin Community Foundation, a nongovernmental, not-for-profit entity, \$200,000 in cash to establish a permanent endowment. At December 31, Year 1, the cash was still in Bruin's checking account awaiting investment, along with \$350,000 of cash available for Bruin's operations. How should Bruin present the \$200,000 in its December 31, Year 1, statement of financial position?
+
+- Within cash and cash equivalents, with a note describing the endowment
+  > Cash that a donor has limited to a long-term purpose may not be reported with cash available for current use. Combining them would overstate the cash Bruin can spend.
+- As investments, because the donor requires the cash to be invested
+  > The cash has not been invested yet, so it is still cash. Bruin reports it as cash restricted for the endowment until it buys investments with it.
+- As a liability to the donor until the cash has been invested
+  > An unconditional gift is a contribution, not a liability. The donor's restriction puts it in net assets with donor restrictions and limits how the cash is presented, but Bruin owes the donor nothing.
+- [o] As an asset kept apart from cash available for current use
+  > Cash that a donor has limited to a long-term purpose is reported apart from cash available for current use, for example as cash restricted for endowment.
+
+A perpetual endowment gift is a contribution with donor restrictions when it is received. Because the donor has limited the cash to a long-term purpose, Bruin may not include it in cash available for current use: it reports \$350,000 of cash and cash equivalents and, on a separate line, \$200,000 of cash restricted for endowment, as Grizzly did. Once the cash is invested, the investments are reported at fair value and stay with the endowment.
+
+</MultipleChoice>
+
 ### 7. Release for the X-Ray Unit {/* #7-release-for-the-x-ray-unit */}
 
 A purpose restriction on a gift for buying a long-lived asset expires when the asset is placed in service, unless the donor says how long it must be used (ASC 958-205-45). Grizzly placed the unit in service in September, so the \$50,000 restriction has been met. The release is limited to the restricted gift: the other \$8,000 of cost came from unrestricted resources, and there is no restriction on it to release.
@@ -295,6 +336,33 @@ Dr. Net assets with donor restrictions[e] 150,000
 
 After the nine entries, the trial balance still balances, now at \$5,029,000 on each side.
 
+<MultipleChoice>
+
+Bruin Community Foundation, a nongovernmental, not-for-profit entity, had no net assets with donor restrictions at January 1, Year 1. During Year 1:
+
+| Item | Amount |
+|---|---:|
+| Cash gift restricted by the donor to the literacy program | \$75,000 |
+| Literacy program expenses paid from that gift | 25,000 |
+| Unconditional pledge with no stipulation about its use, payable in Year 2, expected to be collected in full | 30,000 |
+| Promise to give if Bruin raises \$100,000 of matching gifts in Year 2 (the donor is released if it does not) | 50,000 |
+| Unrestricted cash the board designated as a quasi-endowment | 120,000 |
+
+What amount should Bruin report as net assets with donor restrictions at December 31, Year 1?
+
+- [o] \$80,000
+  > The \$50,000 of the literacy gift not yet spent, plus the \$30,000 pledge, which is time-restricted because its cash arrives in Year 2.
+- \$105,000
+  > This leaves the \$25,000 spent on the literacy program in the restricted class. Spending a gift for its purpose releases that amount to net assets without donor restrictions.
+- \$130,000
+  > This counts the matching promise. A promise with a barrier and a right of release is conditional, so nothing is recognized until Bruin raises the matching gifts.
+- \$200,000
+  > This counts the board's quasi-endowment. Only a donor can impose a restriction; a board designation stays in net assets without donor restrictions.
+
+Net assets with donor restrictions hold what donors, not the board, have restricted: \$75,000 - \$25,000 = \$50,000 left of the literacy gift, plus the \$30,000 pledge, which carries an implied time restriction because it is payable in Year 2, \$80,000 in all. The matching promise is conditional and is not recognized. The quasi-endowment stays in net assets without donor restrictions, where Bruin may show it as board-designated.
+
+</MultipleChoice>
+
 ---
 
 ## Effect on Net Assets {/* #effect-on-net-assets */}
@@ -330,6 +398,32 @@ A bookkeeper for Bruin Community Foundation, a nongovernmental, not-for-profit e
   > The advance is a refundable advance, a liability, until Bruin overcomes the barrier. Moving it from revenue to a liability lowers total net assets.
 
 Total net assets equal total assets minus total liabilities, so only a correction that changes an asset or a liability can change them. Moving the conditional advance from contribution revenue to a refundable advance adds a liability and reduces net assets without donor restrictions. The other three corrections only reclassify resources between the two classes of net assets, so their effect on the total is zero, as in the total column of Grizzly's table above.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Before correcting its errors, Bruin Community Foundation, a nongovernmental, not-for-profit entity, computed net assets without donor restrictions of \$800,000 at December 31, Year 1. A review found four errors:
+
+| Error | Amount |
+|---|---:|
+| A gift the donor requires to be held as a permanent endowment was credited to contributions without donor restrictions | \$90,000 |
+| A donor-restricted gift was spent on the program the donor specified, but no release of the restriction was recorded | 30,000 |
+| Investments that no donor restricted are carried at cost; the unrealized gain to fair value was not recorded | 20,000 |
+| A board-designated reserve for equipment was recorded by debiting net assets without donor restrictions and crediting net assets with donor restrictions | 50,000 |
+
+What amount should Bruin report as net assets without donor restrictions at December 31, Year 1, after correcting the errors?
+
+- \$760,000
+  > This leaves the board's reserve in net assets with donor restrictions. A board designation stays without donor restrictions, so the \$50,000 moves back.
+- \$780,000
+  > This leaves out the \$30,000 release. Spending a restricted gift on its purpose moves that amount to net assets without donor restrictions, where the program expense is reported.
+- \$790,000
+  > This leaves the investments at cost. An NFP reports them at fair value, and the \$20,000 unrealized gain is investment return without donor restrictions.
+- [o] \$810,000
+  > \$800,000, less \$90,000 for the endowment gift, plus \$30,000 for the release, \$20,000 for the gain, and \$50,000 for the board designation.
+
+Work through each correction's effect on the class. Moving the endowment gift to the restricted class removes \$90,000, and the release, the unrealized gain, and the reversal of the board designation add \$30,000, \$20,000, and \$50,000: \$800,000 - \$90,000 + \$30,000 + \$20,000 + \$50,000 = \$810,000. Only the gain changes total net assets, because it is the only correction that changes an asset or a liability.
 
 </MultipleChoice>
 
@@ -377,6 +471,23 @@ The notes describe the donor restrictions behind the \$518,704:
 | New bear enclosure (Panda Industries pledge, also time-restricted) | 258,704 |
 | Perpetual endowment for animal care | 200,000 |
 | **Total** | **\$518,704** |
+
+<MultipleChoice>
+
+On December 31, Year 1, Panda Industries made an unconditional promise to give Bruin Community Foundation, a nongovernmental, not-for-profit entity, \$150,000 for its literacy program, payable \$50,000 on each December 31 of Years 2, 3, and 4. Bruin expects to collect the full amount and discounts pledges at 5%. The present value factors at 5% are 0.9524, 0.9070, and 0.8638 for one, two, and three years. Bruin classifies its assets as current and noncurrent. What amount should Bruin report as the current portion of pledges receivable in its December 31, Year 1, statement of financial position?
+
+- [o] \$47,620
+  > The current portion is the present value of the installment due within a year: \$50,000 × 0.9524 = \$47,620.
+- \$50,000
+  > This is the undiscounted installment. A pledge collected over several years is measured at present value, including the part due within a year.
+- \$88,540
+  > This is the noncurrent portion, the present value of the installments due in Years 3 and 4 (\$45,350 + \$43,190). Only the Year 2 installment will be collected within a year.
+- \$136,160
+  > This is the present value of the whole pledge. The installments due in Years 3 and 4 will not be collected within a year, so they are noncurrent.
+
+The pledge is measured at the present value of the cash Bruin expects to collect: \$50,000 × (0.9524 + 0.9070 + 0.8638) = \$136,160. In a classified statement, the present value of the installment due within the next year, \$47,620, is a current asset, and the other \$88,540 is noncurrent. The whole \$136,160 is in net assets with donor restrictions, both for the literacy program and because the cash arrives in later years.
+
+</MultipleChoice>
 
 ---
 

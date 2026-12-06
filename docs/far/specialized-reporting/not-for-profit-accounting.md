@@ -96,6 +96,32 @@ This reclassification appears in the statement of activities as **net assets rel
 
 If a contribution is received and its restriction is satisfied in the **same reporting period**, the NFP may elect to report it directly as without donor restrictions. The election is an accounting policy that must be applied consistently and disclosed.
 
+<MultipleChoice>
+
+Bruin Community Foundation, a nongovernmental, not-for-profit entity, has adopted and disclosed a policy of reporting donor-restricted contributions whose restrictions are met in the year they are received as contributions without donor restrictions. In Year 2:
+
+| Item | Amount |
+|---|---:|
+| Gift received in Year 2 for the Year 2 summer reading camp, all spent on the camp in Year 2 | \$60,000 |
+| Time-restricted pledge made in Year 1, collected when due in Year 2 | 25,000 |
+| Spent in Year 2 from a \$40,000 gift received in Year 1 for the tutoring program | 30,000 |
+| Gift received in Year 2 for a new building; construction has not begun | 50,000 |
+
+What amount should Bruin report as net assets released from restrictions in Year 2?
+
+- [o] \$55,000
+  > The pledge's time restriction expired in Year 2 (\$25,000), and \$30,000 of the tutoring gift was spent for its purpose. Under its policy, Bruin reports the camp gift as without donor restrictions from the start.
+- \$65,000
+  > This releases the whole \$40,000 tutoring gift. A purpose restriction is released only as the money is spent for the purpose, so \$10,000 stays restricted.
+- \$105,000
+  > This also releases the building gift. Construction has not begun, so the donor's purpose has not been met and the gift stays restricted.
+- \$115,000
+  > This also runs the camp gift through net assets with donor restrictions. Bruin's policy reports a gift whose restriction is met in the year it is received as without donor restrictions, so there is nothing to release.
+
+Net assets are released from restrictions when the donor's purpose is met or a time restriction expires: \$25,000 for the pledge that came due and \$30,000 spent on tutoring, \$55,000 in all. The building gift stays restricted until Bruin uses it for the building. The camp gift was received and spent in the same year, and Bruin's disclosed policy reports such gifts directly as without donor restrictions, so it never enters the restricted column.
+
+</MultipleChoice>
+
 ### Program Services vs. Supporting Services {/* #program-services-vs-supporting-services */}
 
 Expenses are reported by **function**:
@@ -105,6 +131,34 @@ Expenses are reported by **function**:
 | **Program services** | Direct mission activities, such as education, patient care, and research |
 | **Supporting services: management and general** | Accounting, human resources, the executive office |
 | **Supporting services: fundraising** | Donor solicitation, special events, grant writing |
+
+<MultipleChoice>
+
+Grizzly Wildlife Fund, a nongovernmental, not-for-profit entity, rescues and cares for injured bears and teaches the public about them. Its Year 1 expenses included:
+
+| Expense | Amount |
+|---|---:|
+| Salaries of animal care staff | \$420,000 |
+| Depreciation of the animal hospital | 60,000 |
+| Bear safety brochures mailed to hikers, with no request for donations | 20,000 |
+| Salaries of the executive office | 110,000 |
+| Annual audit | 30,000 |
+| Salary of a grant writer | 45,000 |
+
+What amount should Grizzly report as program services expense for Year 1?
+
+- \$440,000
+  > This leaves out the depreciation of the animal hospital, as if depreciation were an administrative cost. Depreciation is a natural classification; by function, it belongs to the activity that uses the asset, here animal care.
+- \$480,000
+  > This leaves out the bear safety brochures. Teaching the public is part of Grizzly's mission, and the brochures ask for nothing, so they are a program cost, not fundraising.
+- [o] \$500,000
+  > Animal care salaries (\$420,000), depreciation of the animal hospital (\$60,000), and the educational brochures (\$20,000) all carry out the mission directly.
+- \$545,000
+  > This adds the grant writer's salary. Grant writing raises money for the programs but is not itself a mission activity: it is fundraising, a supporting service.
+
+Expenses are classified by function: program services carry out the mission, and supporting services are management and general and fundraising. Grizzly's program services are \$420,000 + \$60,000 + \$20,000 = \$500,000. The executive office and the audit (\$140,000) are management and general, and the grant writer (\$45,000) is fundraising. Salaries and depreciation are natural classes, assigned to whichever function they serve.
+
+</MultipleChoice>
 
 ### Joint Cost Allocation {/* #joint-cost-allocation */}
 
@@ -148,6 +202,23 @@ Contributions that donors restrict for the **acquisition of long-lived assets** 
 :::
 
 Polar University receives a \$500,000 unrestricted donation, and the board votes to set it aside for a new library wing. The \$500,000 is an operating cash inflow, because the restriction is internal, not donor-imposed. Likewise, under ASU 2023-08, crypto assets received as a contribution and converted into cash nearly immediately produce an operating cash inflow, unless the donor restricted them for a long-term purpose (then the cash is a financing inflow).
+
+<MultipleChoice>
+
+Polar University, a nongovernmental, not-for-profit entity, received the following cash in Year 1. Which receipt should Polar report as a financing inflow in its statement of cash flows?
+
+- Dividends earned on investments that no donor has restricted
+  > Investment income without donor restrictions is an operating cash inflow, like the interest and dividends a business receives.
+- Proceeds from selling investments held in the endowment
+  > Sales of investments are investing activities, whether or not the investments are held in an endowment.
+- A cash gift restricted to next year's tutoring program
+  > A gift restricted to current operations, such as a program, is an operating inflow. Only a donor restriction to a long-term purpose moves a gift to financing.
+- [o] Dividends a donor requires Polar to add to an endowment
+  > Investment income that a donor restricts to increasing an endowment is restricted to a long-term purpose, so it is a financing inflow, like the endowment gift itself.
+
+NFPs classify cash flows as businesses do, with one addition: contributions, and investment income, that donors restrict to long-term purposes (acquiring long-lived assets or establishing or adding to an endowment) are financing inflows. Dividends that must be added to an endowment are restricted to a long-term purpose. Unrestricted investment income and gifts for current programs are operating inflows, and proceeds from selling investments are investing inflows.
+
+</MultipleChoice>
 
 ### Indirect Method {/* #indirect-method */}
 
@@ -263,6 +334,31 @@ Dr. Pledges receivable[a] 100,000
 
 Pledges due in more than one year are recorded at the **present value** of the estimated future cash flows. The discount is later accreted as additional **contribution revenue**, not interest income.
 
+<MultipleChoice>
+
+In Year 1, Bruin Community Foundation, a nongovernmental, not-for-profit entity, received the following:
+
+| Item | Amount |
+|---|---:|
+| Unconditional pledge made November 15, Year 1, with no stipulation about its use, payable March 1, Year 2; Bruin expects 5% to be uncollectible | \$80,000 |
+| Promise to give if Bruin raises \$100,000 of matching gifts by June 30, Year 2 (the donor is released if it does not) | 50,000 |
+| Cash gift with no donor restrictions | 30,000 |
+
+What amount should Bruin report as contribution revenue with donor restrictions for Year 1?
+
+- \$0
+  > This treats the pledge as without donor restrictions because the donor named no purpose. A pledge payable in a later period carries an implied time restriction, so it is revenue with donor restrictions.
+- [o] \$76,000
+  > The pledge is recognized when made, net of the 5% Bruin expects not to collect (\$80,000 × 95%), and its cash is due in Year 2, so it is with donor restrictions.
+- \$80,000
+  > This records the pledge at its face amount. An unconditional pledge is recognized net of the amount Bruin does not expect to collect, here \$4,000.
+- \$126,000
+  > This also counts the matching promise. A promise with a barrier and a right of release is conditional and is not recognized until Bruin raises the matching gifts.
+
+An unconditional promise to give is recognized as a receivable and revenue when it is made, net of estimated uncollectible amounts: \$80,000 - \$4,000 = \$76,000. Because its cash is due in a later period, the pledge carries an implied time restriction and is reported with donor restrictions, even though the donor named no purpose. The matching promise is conditional and is not recognized, and the \$30,000 cash gift is revenue without donor restrictions.
+
+</MultipleChoice>
+
 ### Conditional Promises {/* #conditional-promises */}
 
 A conditional promise is **not** recognized as revenue or a receivable until the condition is met. Kodiak Partners pledges \$200,000 to Bear Valley Hospital on the condition that the hospital raises \$500,000 in matching funds by December 31. Until the hospital reaches the \$500,000 threshold, it records nothing. Once the condition is met:
@@ -356,6 +452,23 @@ Contributed materials are recognized at fair value: the supplies are \$15,000 of
 ### Timing of Restricted Contributions {/* #timing-of-restricted-contributions */}
 
 A restriction affects **classification**, not **timing**. Contributions with donor restrictions are recognized as revenue with donor restrictions in the period they are received or unconditionally pledged. They are not deferred until the restriction is met. When the restriction is later satisfied, the release moves the amount to without donor restrictions.
+
+<MultipleChoice>
+
+In December, Year 1, a donor gave Polar University, a nongovernmental, not-for-profit entity, \$300,000 in cash to fund scholarships for students who enroll in Year 2. The gift has no conditions. How should Polar report the gift in its Year 1 financial statements?
+
+- As a liability, deferred until the scholarships are awarded
+  > A restriction on how or when money may be used does not delay recognition. Only a conditional gift received in advance, with a barrier and a right of return, is a liability.
+- As a contribution without donor restrictions
+  > The donor limited the gift to scholarships for Year 2 students, so it belongs in net assets with donor restrictions until Polar awards them.
+- [o] As a contribution with donor restrictions
+  > The gift is unconditional, so it is revenue in Year 1, when it is received. The donor's restriction puts it in net assets with donor restrictions.
+- In the notes only, until the scholarships are awarded
+  > Disclosure without recognition is for conditional promises not yet met. This gift has no conditions and has been received in cash, so Polar recognizes it.
+
+A restriction affects classification, not timing. Polar recognizes the \$300,000 as contribution revenue with donor restrictions when it receives the gift in Year 1. When it awards the scholarships in Year 2, it reports the expense in the without donor restrictions column and releases \$300,000 from restriction to cover it.
+
+</MultipleChoice>
 
 ---
 
@@ -454,6 +567,23 @@ Kodiak Corp. gives \$150,000 in cash to Bruin Community Foundation, a nongovernm
   > The foundation holds the cash, so it must record it, along with its obligation to pass it on. Recording nothing would leave an asset and a liability off its statement of financial position.
 
 A recipient that receives assets for a specified beneficiary reports a contribution only if the donor granted it variance power or the two entities are financially interrelated. Otherwise it is an agent: Bruin debits cash and credits a liability to Polar University for \$150,000, and the liability is settled when the foundation pays the university. Polar University, as the specified beneficiary, recognizes its right to the assets and contribution revenue.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bruin Community Foundation, a nongovernmental, not-for-profit entity, exists to raise money for Polar University, also a nongovernmental, not-for-profit entity. The university appoints the foundation's board and has an ongoing economic interest in the foundation's net assets. Kodiak Corp. gives the foundation \$150,000 in cash for the university's scholarships, without giving the foundation the power to redirect it. How should Polar University report the gift before the foundation transfers the cash?
+
+- As a receivable from the foundation and contribution revenue
+  > A beneficiary reports a receivable and contribution revenue when it is not financially interrelated with the recipient. Polar and the foundation are interrelated, so Polar reports its interest in the foundation's net assets instead.
+- Not at all until the foundation transfers the cash to it
+  > A beneficiary recognizes nothing only when the donor explicitly gave the recipient variance power. Kodiak did not, so Polar recognizes its right to the gift now.
+- As a conditional promise to give, disclosed in the notes
+  > The gift has no barrier and no right of return or release. It is an unconditional gift that the foundation holds for Polar, so Polar recognizes its right to it.
+- [o] As a change in its interest in the foundation's net assets
+  > Polar can influence the foundation's decisions and has an ongoing economic interest in its net assets, so the two are financially interrelated. Polar reports its interest in the foundation's net assets, which the gift increases.
+
+Because the university appoints the foundation's board and has an ongoing economic interest in its net assets, the two are financially interrelated. The foundation therefore records the \$150,000 as its own contribution revenue, and the university, as the specified beneficiary, reports an interest in the foundation's net assets and adjusts it for its share of the change in them, here an increase of \$150,000. Without the interrelationship, the foundation would record a liability, and the university a receivable and contribution revenue.
 
 </MultipleChoice>
 
@@ -563,6 +693,32 @@ What amount should Bear Valley report as net patient service revenue for Year 1?
   > This leaves the charity care charges in revenue. Charity care is never recognized as revenue, because the hospital never expected to collect for it.
 
 Under ASC 606, patient service revenue is the amount the hospital expects to be entitled to: gross charges less contractual adjustments and implicit price concessions. Charity care is excluded from revenue entirely and disclosed at cost. A decline in a patient's ability to pay after the service is a credit loss, reported as bad debt expense. \$8,000,000 - \$400,000 - \$1,500,000 - \$200,000 = \$5,900,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar University, a nongovernmental, not-for-profit entity, reports the following for Year 1:
+
+| Item | Amount |
+|---|---:|
+| Tuition billed at standard rates | \$12,000,000 |
+| Merit and need-based scholarships, requiring no service from students | 1,800,000 |
+| Stipends paid to graduate students for working as teaching assistants | 500,000 |
+| Contributions received and restricted by donors to scholarships | 700,000 |
+
+What amount should Polar report as net tuition revenue for Year 1?
+
+- \$9,700,000
+  > This also subtracts the teaching assistants' stipends. Students who perform services are paid for those services, so the stipends are compensation expense, not a reduction of tuition.
+- [o] \$10,200,000
+  > Gross tuition of \$12,000,000, less the \$1,800,000 scholarship allowance for scholarships that require no service.
+- \$11,500,000
+  > This subtracts the stipends instead of the scholarships. Scholarships that require no service reduce tuition revenue, and the stipends are an expense.
+- \$12,000,000
+  > This reports tuition gross, as if the scholarships were an expense. Scholarships that require no service are a scholarship allowance, a reduction of gross tuition.
+
+Tuition revenue is reported net of scholarships that require no service from the student, shown as a scholarship allowance: \$12,000,000 - \$1,800,000 = \$10,200,000. The teaching assistants' \$500,000 of stipends is compensation expense, because the students perform services for it. The donors' gifts for scholarships are contribution revenue with donor restrictions, released as Polar awards the scholarships; they do not change net tuition.
 
 </MultipleChoice>
 

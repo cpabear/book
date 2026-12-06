@@ -121,6 +121,33 @@ $$
 
 Grizzly Inc. generates \$0.90 of operating cash for every \$1.00 of current liabilities. The ratio is a useful complement to the current ratio because it relies on cash actually generated, not on current assets that may include slow-moving inventory.
 
+<MultipleChoice>
+
+Sloth Security reported the following for Year 2:
+
+| Item | Amount |
+|---|---:|
+| Net income | \$180,000 |
+| Net cash provided by operating activities | 240,000 |
+| Current assets, December 31, Year 2 | 420,000 |
+| Current liabilities, January 1, Year 2 | 260,000 |
+| Current liabilities, December 31, Year 2 | 300,000 |
+
+What was Sloth's operating cash flow ratio for Year 2?
+
+- 0.60
+  > This uses net income. The ratio asks whether the cash that operations actually generated covers current liabilities, so it uses cash flow from operations.
+- [o] 0.80
+  > Cash flow from operations of \$240,000 divided by ending current liabilities of \$300,000 is 0.80.
+- 0.86
+  > This uses average current liabilities of \$280,000. The operating cash flow ratio is an exception to the average-balance rule: it uses ending current liabilities, the obligations that exist now.
+- 1.40
+  > This divides current assets by current liabilities, which is the current ratio. The operating cash flow ratio replaces current assets with the cash that operations generated.
+
+The operating cash flow ratio is cash flow from operations divided by ending current liabilities: \$240,000 ÷ \$300,000 = 0.80. Although it compares a flow for the year with a balance, it uses the ending balance because it asks whether operations can cover the obligations outstanding now. Sloth generated \$0.80 of operating cash for every \$1.00 of current liabilities, less coverage than its current ratio of 1.40 suggests.
+
+</MultipleChoice>
+
 ---
 
 ## Activity (Efficiency) Ratios {/* #activity-efficiency-ratios */}
@@ -297,6 +324,30 @@ $$
 
 Fixed asset turnover is especially useful for capital-intensive industries such as manufacturing and utilities. A low ratio may indicate over-investment in plant assets or underused capacity.
 
+<MultipleChoice>
+
+Panda Industries reported net sales of \$3,900,000 for Year 2, and its average total assets for the year were \$2,600,000. Its property, plant, and equipment were:
+
+| Item | January 1, Year 2 | December 31, Year 2 |
+|---|---:|---:|
+| Property, plant, and equipment, at cost | \$2,000,000 | \$2,400,000 |
+| Accumulated depreciation | 800,000 | 1,000,000 |
+
+What was Panda's fixed asset turnover for Year 2?
+
+- 1.77 times
+  > This uses average PP\&E at cost, \$2,200,000. The ratio uses net fixed assets, after accumulated depreciation.
+- 2.79 times
+  > This uses ending net PP\&E of \$1,400,000. Sales are earned over the whole year, so they are compared with the average net fixed assets used during it.
+- [o] 3.00 times
+  > Net PP\&E averages (\$1,200,000 + \$1,400,000) ÷ 2 = \$1,300,000, and \$3,900,000 ÷ \$1,300,000 = 3.00 times.
+- 3.25 times
+  > This uses beginning net PP\&E of \$1,200,000. The assets added during the year also helped produce sales, so the ratio uses the average of the beginning and ending balances.
+
+Fixed asset turnover is net sales divided by average net fixed assets. Net PP\&E was \$2,000,000 - \$800,000 = \$1,200,000 at the start of the year and \$2,400,000 - \$1,000,000 = \$1,400,000 at the end, an average of \$1,300,000, so turnover is \$3,900,000 ÷ \$1,300,000 = 3.00 times. Average total assets belong in total asset turnover (\$3,900,000 ÷ \$2,600,000 = 1.50 times), not in this ratio.
+
+</MultipleChoice>
+
 ---
 
 ## Solvency (Leverage) Ratios {/* #solvency-leverage-ratios */}
@@ -318,6 +369,23 @@ A lower ratio means less risk. A ratio of 0.6 means creditors fund 60% of the as
 $$
 \frac{\$600{,}000}{\$1{,}000{,}000} = 0.60
 $$
+
+<MultipleChoice>
+
+At December 31, Year 2, Cub Entertainment reported current liabilities of \$180,000, long-term notes payable of \$420,000, and total stockholders' equity of \$900,000. What was Cub's debt-to-assets ratio at December 31, Year 2?
+
+- 0.28
+  > This counts only the long-term notes. Total liabilities include current liabilities too, so the numerator is \$600,000.
+- [o] 0.40
+  > Total liabilities are \$180,000 + \$420,000 = \$600,000, and total assets are \$600,000 + \$900,000 = \$1,500,000, so the ratio is 0.40.
+- 0.60
+  > This divides equity by total assets, the share of the assets that owners finance. The debt-to-assets ratio measures the share that creditors finance.
+- 0.67
+  > This divides total liabilities by equity, which is the debt-to-equity ratio. The debt-to-assets ratio divides total liabilities by total assets.
+
+Total assets equal total liabilities plus equity: \$600,000 + \$900,000 = \$1,500,000. The debt-to-assets ratio is \$600,000 ÷ \$1,500,000 = 0.40, so creditors finance 40% of Cub's assets and owners the other 60%. The debt-to-equity ratio, \$600,000 ÷ \$900,000 = 0.67, describes the same leverage from another angle.
+
+</MultipleChoice>
 
 ### Debt-to-Equity Ratio {/* #debt-to-equity-ratio */}
 
@@ -431,6 +499,33 @@ $$
 $$
 \frac{\$1{,}200{,}000 - \$720{,}000}{\$1{,}200{,}000} = \frac{\$480{,}000}{\$1{,}200{,}000} = 40\%
 $$
+
+<MultipleChoice>
+
+Kodiak Partners reported the following for Year 2:
+
+| Item | Amount |
+|---|---:|
+| Gross sales | \$2,100,000 |
+| Sales returns and allowances | 70,000 |
+| Sales discounts | 30,000 |
+| Cost of goods sold | 1,300,000 |
+| Operating expenses | 460,000 |
+
+What was Kodiak's gross profit margin for Year 2?
+
+- [o] 35.0%
+  > Net sales are \$2,100,000 - \$70,000 - \$30,000 = \$2,000,000, gross profit is \$2,000,000 - \$1,300,000 = \$700,000, and \$700,000 ÷ \$2,000,000 = 35.0%.
+- 38.1%
+  > This uses gross sales of \$2,100,000. Returns, allowances, and discounts reduce the revenue Kodiak keeps, so the margin is measured on net sales.
+- 53.8%
+  > This divides gross profit by cost of goods sold, which is the markup on cost. The gross profit margin divides gross profit by net sales.
+- 65.0%
+  > This divides cost of goods sold by net sales, the cost ratio. The gross profit margin is what remains of each sales dollar after that cost.
+
+Gross profit margin is (net sales - cost of goods sold) ÷ net sales. Net sales are gross sales less returns, allowances, and discounts, or \$2,000,000. Gross profit is \$2,000,000 - \$1,300,000 = \$700,000, a margin of 35.0%. Operating expenses come after gross profit, so they affect the net profit margin, not this one.
+
+</MultipleChoice>
 
 ### Net Profit Margin {/* #net-profit-margin */}
 
@@ -547,6 +642,32 @@ Because assets equal liabilities plus equity, assets are 2.5 times equity when l
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Co. reported the following:
+
+| Item | Year 1 | Year 2 |
+|---|---:|---:|
+| Net sales | \$1,000,000 | \$1,200,000 |
+| Net income | 60,000 | 72,000 |
+| Average total assets | 800,000 | 960,000 |
+| Average total equity | 400,000 | 400,000 |
+
+Polar's return on equity rose from 15.0% in Year 1 to 18.0% in Year 2. Which of the following explains the increase?
+
+- [o] A higher equity multiplier
+  > Average assets per dollar of average equity rose from 2.00 (\$800,000 ÷ \$400,000) to 2.40 (\$960,000 ÷ \$400,000). Polar financed its growth with liabilities, not new equity.
+- A higher net profit margin
+  > Net income grew, but so did sales: the margin was 6.0% in both years (\$60,000 ÷ \$1,000,000 and \$72,000 ÷ \$1,200,000).
+- A higher return on assets
+  > Return on assets is net profit margin times total asset turnover, and it was 7.5% in both years. The increase came from leverage, which return on assets leaves out.
+- A higher total asset turnover
+  > Sales rose by 20%, but average total assets rose by 20% too, so turnover was 1.25 times in both years.
+
+DuPont analysis splits ROE into margin, turnover, and leverage. Polar's net profit margin was 6.0% and its total asset turnover 1.25 times in both years, so its return on assets stayed at 7.5%. Only the equity multiplier changed, from 2.00 to 2.40: Year 1 ROE is 6.0% × 1.25 × 2.00 = 15.0%, and Year 2 ROE is 6.0% × 1.25 × 2.40 = 18.0%. The higher return to shareholders came from financing more assets with debt, which also adds to Polar's risk.
+
+</MultipleChoice>
+
 ---
 
 ## Performance Metrics {/* #performance-metrics */}
@@ -564,6 +685,34 @@ $$
 Equivalently, EBITDA = EBIT + depreciation and amortization.
 
 **Example (Sloth Security):** EBIT \$250,000; depreciation and amortization \$40,000. EBITDA = \$250,000 + \$40,000 = **\$290,000**.
+
+<MultipleChoice>
+
+Grizzly Inc. reported the following for Year 2:
+
+| Item | Amount |
+|---|---:|
+| Net income | \$300,000 |
+| Income tax expense | 90,000 |
+| Interest expense | 50,000 |
+| Depreciation expense | 70,000 |
+| Amortization of intangible assets | 30,000 |
+| Dividends paid | 40,000 |
+
+What was Grizzly's EBITDA for Year 2?
+
+- \$440,000
+  > This is EBIT: net income plus interest and taxes. EBITDA also adds back depreciation and amortization.
+- \$450,000
+  > This adds back interest, depreciation, and amortization but not income tax expense. EBITDA is earnings before taxes as well.
+- \$510,000
+  > This adds back depreciation but not the amortization of intangible assets. EBITDA adds back both noncash charges.
+- [o] \$540,000
+  > Net income of \$300,000, plus interest (\$50,000), taxes (\$90,000), depreciation (\$70,000), and amortization (\$30,000).
+
+EBITDA = net income + interest + taxes + depreciation + amortization = \$300,000 + \$50,000 + \$90,000 + \$70,000 + \$30,000 = \$540,000, which is also EBIT of \$440,000 plus \$100,000 of depreciation and amortization. Dividends are distributions of earnings, not expenses, so they do not enter the calculation.
+
+</MultipleChoice>
 
 ### Price-to-Earnings (P/E) Ratio {/* #price-to-earnings-pe-ratio */}
 
@@ -785,3 +934,20 @@ Budgeted operating income is \$800,000 - \$480,000 - \$200,000 = \$120,000, and 
 ### Reading Variances with Care {/* #reading-variances-with-care */}
 
 "Favorable" describes the effect on income, not whether the result is good. Panda's favorable COGS variance may simply reflect lower sales volume rather than better cost control, and advertising spending well below plan is a favorable cost variance that could signal underinvestment. Variances are also only as good as the budget behind them: an unrealistic budget produces misleading variances, a single period does not reveal trends, and netting favorable against unfavorable variances can hide problems. A variance tells you where to look; it does not explain why results differed from plan.
+
+<MultipleChoice>
+
+Bear Co. budgeted \$100,000 of advertising expense for Year 2 and spent \$60,000. Its sales revenue for Year 2 was 15% below budget. Which of the following statements about the advertising variance is most appropriate?
+
+- Favorable, and evidence of better cost control
+  > The label is right, but "favorable" describes only the effect on income. Spending far less than planned may reflect cuts that cost sales rather than efficiency, and sales did fall short.
+- Unfavorable, because spending fell short of the plan
+  > Spending less than budgeted on a cost makes income higher than planned, so the variance is favorable, whatever the reason for it.
+- [o] Favorable, but possibly a sign of underinvestment
+  > Actual cost was \$40,000 below budget, which raises income, so the variance is favorable. With sales also below budget, the cut may have cost Bear sales, so the variance shows where to look rather than proving good management.
+- Unfavorable, because sales fell short of the budget
+  > The sales shortfall is a separate, unfavorable revenue variance. The advertising variance compares actual with budgeted advertising cost, and spending less is favorable.
+
+A cost variance is favorable when actual cost is below budget, because it makes income higher than planned: \$100,000 - \$60,000 = \$40,000 favorable. But "favorable" describes the effect on income, not whether the result is good. Advertising well below plan, in a year when sales fell 15% short of budget, may signal underinvestment rather than better cost control. A variance tells you where to look; it does not explain why results differed from plan.
+
+</MultipleChoice>

@@ -44,6 +44,23 @@ Under ASC 855, an SEC filer evaluates subsequent events through the date its fin
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Co. is an SEC filer with a December 31 year-end. Its board approved its Year 1 financial statements on February 20, Year 2, and Polar filed them with the SEC in its Form 10-K on March 1, Year 2. The statements include a \$90,000 accrued liability for a lawsuit over a customer's injury in November, Year 1. On February 25, Year 2, Polar settled the lawsuit for \$140,000. What amount should Polar report as its liability for the lawsuit in its December 31, Year 1, balance sheet?
+
+- \$0
+  > This treats the settlement as a nonrecognized event because it came after year-end. The injury happened in Year 1, so the obligation existed at the balance sheet date, and the settlement is evidence of its amount.
+- \$50,000
+  > This is the adjustment Polar records, not the liability it reports. Polar increases its \$90,000 accrual by \$50,000, so the balance sheet shows the full settlement amount.
+- \$90,000
+  > This ends the evaluation period on February 20, when the board approved the statements, which is how an entity that is not an SEC filer would find its available-to-be-issued date. An SEC filer evaluates events through the date its statements are issued, March 1.
+- [o] \$140,000
+  > Polar is an SEC filer, so it evaluates events through March 1, Year 2, when it filed its statements. The February 25 settlement falls in that window and confirms a Year 1 obligation of \$140,000.
+
+An SEC filer evaluates subsequent events through the date its financial statements are issued, here the March 1, Year 2, filing date. The February 25 settlement falls inside that window, and because the injury happened in Year 1, it is a recognized subsequent event: Polar increases its accrual by \$140,000 - \$90,000 = \$50,000 and reports a \$140,000 liability. Board approval matters for an entity that is not an SEC filer, whose evaluation period ends when its statements are available to be issued.
+
+</MultipleChoice>
+
 ---
 
 ## Type I: Recognized Subsequent Events {/* #type-i-recognized-subsequent-events */}
@@ -179,6 +196,23 @@ A subsequent event is recognized when it gives more evidence about a condition t
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Panda Industries had 200,000 shares of common stock outstanding throughout Year 1 and no other equity securities. It reported net income of \$660,000 for Year 1 and paid \$66,000 of cash dividends on its common stock during the year. On January 20, Year 2, Panda distributed a 10% stock dividend, and on February 15, Year 2, it sold 30,000 new shares for cash. Panda issued its Year 1 financial statements on March 1, Year 2. What amount should Panda report as basic earnings per share for Year 1?
+
+- \$2.64
+  > This also counts the 30,000 shares sold in February. Selling shares after year-end is a new financing transaction that brings in resources, so it is disclosed but does not change the Year 1 share count.
+- \$2.70
+  > This subtracts the common dividends from net income. Only preferred dividends reduce the income available to common shareholders; dividends on common stock are a distribution of that income.
+- [o] \$3.00
+  > The stock dividend is applied retroactively, so Year 1 EPS uses 220,000 shares: \$660,000 ÷ 220,000 = \$3.00.
+- \$3.30
+  > This uses the 200,000 shares outstanding during Year 1. A stock dividend distributed before the statements are issued is treated as if it had happened at the start of the year, so EPS uses the new share count.
+
+The stock dividend and the share sale are both nonrecognized subsequent events, disclosed rather than recorded in Year 1. The stock dividend is the exception that still changes a number: it changes the share count without bringing in resources, so Year 1 EPS is computed on 200,000 × 1.10 = 220,000 shares. The February sale brought in cash, so it does not restate Year 1. Basic EPS is \$660,000 ÷ 220,000 = \$3.00.
+
+</MultipleChoice>
+
 ---
 
 ## Reissued and Revised Financial Statements {/* #reissued-and-revised-financial-statements */}
@@ -186,3 +220,20 @@ A subsequent event is recognized when it gives more evidence about a condition t
 Financial statements are sometimes **reissued** after they were first issued, for example when they are included in a later filing or presented again as comparative statements. In reissued statements, the entity does **not** recognize events that occurred between the original issuance date (or available-to-be-issued date) and the reissuance date, unless GAAP or regulatory requirements call for the adjustment.
 
 **Revised** financial statements, such as statements corrected for an error or restated for the retrospective application of a new standard, are a form of reissued statements. An entity that is not an SEC filer discloses in the revised statements both the date through which subsequent events were evaluated in the original statements and the date through which they were evaluated in the revised statements.
+
+<MultipleChoice>
+
+Grizzly Inc. issued its Year 1 financial statements on March 5, Year 2. They included a \$60,000 accrued liability for a lawsuit over an accident in Year 1, which was Grizzly's best estimate at that time. On June 10, Year 2, Grizzly settled the lawsuit for \$80,000. In September, Year 2, Grizzly reissued its Year 1 financial statements in a registration statement, and no GAAP or regulatory requirement calls for adjusting them. In which period should Grizzly recognize the additional \$20,000 loss?
+
+- [o] Year 2, the period in which the lawsuit settled
+  > The settlement came after the Year 1 statements were first issued, so the reissued statements do not recognize it. The extra \$20,000 is a change in estimate, recognized in Year 2.
+- Year 1, by increasing the accrual in the reissued statements
+  > This applies the rule for recognized subsequent events to an event after the original issuance date. Reissued statements do not recognize events between the original issuance and the reissuance unless GAAP or a regulator requires it.
+- Year 1, as a correction of an error in the reissued statements
+  > The \$60,000 accrual was Grizzly's best estimate when the statements were issued, so it was not an error. A later settlement for a different amount is new information.
+- Year 2, as an adjustment to opening retained earnings
+  > Adjusting opening retained earnings is how a company corrects an error in prior-period statements. A change in an estimate goes through income in the period of the change.
+
+In reissued financial statements, an entity does not recognize events that occurred between the original issuance date and the reissuance date unless GAAP or regulatory requirements call for the adjustment. The June settlement therefore does not change the Year 1 statements, even when they are reissued in September. Because the original accrual was a reasonable estimate based on the information then available, the extra \$20,000 is a change in estimate, recognized as a loss in Year 2, the period of the settlement. Grizzly would disclose the settlement in the reissued statements if leaving it out would make them misleading.
+
+</MultipleChoice>
