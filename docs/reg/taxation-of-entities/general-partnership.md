@@ -53,6 +53,23 @@ A partner's **outside basis** (tax basis in the partnership interest) starts wit
 
 > **Example:** Jordan contributes equipment with an adjusted basis of \$60,000 and a fair market value of \$90,000 to Grizzly Partners for a one-third interest. The equipment is subject to a \$30,000 loan that the partnership assumes, and the partnership has no other debt. Jordan's basis starts at the \$60,000 basis of the equipment, falls by the \$30,000 of debt he is relieved of, and rises by his one-third share of the partnership's new \$30,000 liability, \$10,000: \$60,000 - \$30,000 + \$10,000 = **\$40,000**. The net decrease in his debt, \$20,000, is a deemed cash distribution. Because it does not exceed his basis, he recognizes no gain; if it did, the excess would be gain.
 
+<MultipleChoice>
+
+Morgan contributes a building to Polar Partners, a general partnership, for a 25% interest in capital and profits. The building has an adjusted basis of \$20,000 and a fair market value of \$100,000, and it is subject to a \$60,000 mortgage that the partnership assumes. Polar Partners has no other liabilities, and Morgan's share of its liabilities is 25%. What are Morgan's basis in his partnership interest and the gain he recognizes on the contribution, respectively?
+
+- [o] \$0; \$25,000
+  > The net deemed distribution of \$60,000 - \$15,000 = \$45,000 exceeds Morgan's \$20,000 basis in the building by \$25,000, which is gain, and his basis falls to zero.
+- \$0; \$40,000
+  > This compares the whole \$60,000 mortgage with the \$20,000 basis. Morgan's 25% share of the partnership's new liability, \$15,000, offsets the debt relief, so only the net \$45,000 is a deemed distribution.
+- \$20,000; \$0
+  > This ignores the mortgage. When the partnership assumes it, the net decrease in Morgan's share of liabilities is treated as a cash distribution, which reduces his basis.
+- \$55,000; \$0
+  > This starts from the building's \$100,000 fair market value. Under §721, Morgan's basis starts with the building's \$20,000 adjusted basis.
+
+Morgan's basis starts at the building's \$20,000 adjusted basis. He is relieved of the \$60,000 mortgage and takes on a 25% share of it, \$15,000, so the net decrease in his liabilities, \$45,000, is a deemed cash distribution. A cash distribution reduces basis but not below zero, and the \$45,000 - \$20,000 = \$25,000 excess is recognized as gain. Morgan's basis in his interest is \$0, and the partnership's inside basis in the building is \$20,000.
+
+</MultipleChoice>
+
 ### Inside basis {/* #inside-basis */}
 
 The partnership's **inside basis** in contributed property is the partner's **carryover basis**, and the partner's holding period carries over as well.
@@ -89,6 +106,23 @@ The partnership files **Form 1065** to report its income, deductions, gains, los
 Form 1065 is due by the **15th day of the 3rd month** after the end of the partnership's tax year (March 15 for a calendar-year partnership), one month earlier than an individual return, so partners have their K-1s in time. A six-month extension is available.
 
 :::
+
+<MultipleChoice>
+
+Cub Partners, a general partnership, has a fiscal tax year that ends on October 31. It files no extension for its tax year ending October 31, 2026. By what date must Cub file its Form 1065 for that year?
+
+- [o] January 15, 2027
+  > The return is due on the 15th day of the 3rd month after the tax year ends, and the 3rd month after October is January.
+- February 15, 2027
+  > This counts to the 15th day of the 4th month, the due date for a C corporation's Form 1120. A partnership's return is due one month earlier.
+- March 15, 2027
+  > This is the due date for a calendar-year partnership. Cub's tax year ends October 31, so the deadline is counted from that date.
+- April 15, 2027
+  > This is the due date for an individual's calendar-year return. A partnership counts 3 months from the end of its own tax year.
+
+Form 1065 is due by the 15th day of the 3rd month after the end of the partnership's tax year. Counting from October 31, 2026, the months are November, December, and January, so the return is due January 15, 2027. A six-month extension would move the deadline to July 15, 2027.
+
+</MultipleChoice>
 
 ### Ordinary business income vs. separately stated items {/* #ordinary-business-income-vs-separately-stated-items */}
 
@@ -195,6 +229,23 @@ A partnership may **deduct up to \$5,000** of organizational expenditures in the
 | **Syndication** | Commissions and fees for selling partnership interests | **Never deductible or amortizable** (capitalized) |
 
 > **Example:** Grizzly Partners incurs \$3,500 of organizational costs and \$52,000 of start-up costs. It deducts all \$3,500 of organizational costs. For start-up costs, the \$5,000 deduction is reduced by \$2,000 (\$52,000 - \$50,000), so it deducts \$3,000 and amortizes the remaining \$49,000 over 180 months.
+
+<MultipleChoice>
+
+Panda Partners, a calendar-year general partnership, began business on July 1, 2026. Before then it paid \$5,000 of legal fees to draft its partnership agreement and \$3,000 of accounting fees to set up its books. It also paid \$48,000 of commissions and fees to sell partnership interests to investors. It had no start-up costs. What is Panda's 2026 deduction for these costs?
+
+- \$267
+  > This amortizes all \$8,000 of organizational costs over 180 months without the first-year deduction. The first \$5,000 is deducted in the year business begins.
+- \$1,867
+  > This treats the \$48,000 of syndication costs as organizational costs, so the \$56,000 total wipes out the first-year deduction and is all amortized (\$56,000 ÷ 180 × 6). Syndication costs are capitalized and never deducted.
+- \$5,000
+  > This takes the first-year deduction but no amortization. The remaining \$3,000 is amortized from July, when Panda began business.
+- [o] \$5,100
+  > Organizational costs are \$8,000: \$5,000 is deducted, and the remaining \$3,000 is amortized for 6 months: \$3,000 ÷ 180 × 6 = \$100.
+
+The legal fees for the partnership agreement and the accounting fees for setting up the books are organizational costs, \$8,000 in total. That is under \$50,000, so Panda deducts the full \$5,000 in 2026 and amortizes the remaining \$3,000 over 180 months starting in July: \$3,000 ÷ 180 × 6 = \$100. The total deduction is \$5,100. The \$48,000 of commissions and fees for selling interests are syndication costs, which are capitalized and never deductible or amortizable.
+
+</MultipleChoice>
 
 ---
 
@@ -323,6 +374,23 @@ Jamie's basis is increased by the \$8,000 increase in her share of liabilities a
 A general partner's distributive share of ordinary business income is **self-employment income**, and so is any guaranteed payment for services. A **limited partner's** distributive share is generally not self-employment income, although guaranteed payments for services still are.
 
 In the Grizzly Partners example, Jamie's self-employment income is her \$100,000 share of ordinary business income plus her \$60,000 guaranteed payment, or \$160,000, and Sarah's is her \$100,000 share. Their shares of the capital gain are not self-employment income.
+
+<MultipleChoice>
+
+Sun Bear Partners is a limited partnership. Lee, its general partner, has a 60% share of every item and receives a \$30,000 guaranteed payment for managing the business. Dana, a limited partner, has a 40% share of every item and receives a \$10,000 guaranteed payment for keeping the books. For 2026, Sun Bear has \$100,000 of ordinary business income after deducting the guaranteed payments and a \$20,000 long-term capital gain. What are Lee's and Dana's 2026 self-employment income from Sun Bear, respectively?
+
+- \$30,000; \$10,000
+  > This counts only the guaranteed payments. A general partner's distributive share of ordinary business income is also self-employment income.
+- \$60,000; \$0
+  > This leaves out both guaranteed payments. A guaranteed payment for services is self-employment income to the partner who receives it.
+- \$90,000; \$0
+  > This excludes Dana's guaranteed payment because she is a limited partner. A limited partner's distributive share is excluded, but a guaranteed payment for services is still self-employment income.
+- [o] \$90,000; \$10,000
+  > Lee has his \$60,000 share of ordinary business income plus his \$30,000 guaranteed payment, and Dana has only her \$10,000 guaranteed payment for services.
+
+A general partner's self-employment income is his distributive share of ordinary business income plus guaranteed payments for services: Lee's is 60% × \$100,000 + \$30,000 = \$90,000. A limited partner's distributive share is generally not self-employment income, but a guaranteed payment for services is, so Dana's is \$10,000. Neither partner's share of the capital gain is self-employment income.
+
+</MultipleChoice>
 
 ---
 

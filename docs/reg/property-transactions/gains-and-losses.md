@@ -73,6 +73,32 @@ A **capital asset** is defined by exclusion: every asset a taxpayer holds is a c
 
 Business property used for more than a year (§1231 property) is not a capital asset, but a net §1231 gain for the year is taxed as a long-term capital gain, while a net §1231 loss is fully deductible as an ordinary loss.
 
+<MultipleChoice>
+
+Ray owns and runs a furniture store as a sole proprietor. During the current year he sold the following assets, each held for more than one year, at the gains shown:
+
+| Asset | Gain |
+|---|---:|
+| Polar Inc. stock held as an investment | \$6,000 |
+| A painting that hung in his home | \$3,000 |
+| A delivery truck used in the store's business | \$4,000 |
+| Sofas from the store's inventory | \$15,000 |
+
+What is the total gain from the sale of capital assets?
+
+- [o] \$9,000
+  > Only the stock and the painting are capital assets. The truck is §1231 property used in the business, and the sofas are inventory.
+- \$13,000
+  > This adds the delivery truck's gain. Depreciable property used in a trade or business is excluded from capital assets; the truck is §1231 property.
+- \$24,000
+  > This adds the inventory's gain because the sofas were held for more than a year. Property held for sale to customers is never a capital asset, however long it is held.
+- \$28,000
+  > This treats every asset held for more than a year as a capital asset. The holding period sets whether a capital gain is long-term or short-term, not whether the asset is capital.
+
+Every asset is a capital asset unless §1221 excludes it. The Polar stock is an investment and the painting is personal-use property, so both are capital assets: \$6,000 + \$3,000 = \$9,000. The delivery truck is depreciable property used in a trade or business (§1231 property), and the sofas are inventory held for sale to customers, so neither is a capital asset. The painting's gain is a collectibles gain taxed at up to 28%, but it is still a capital gain.
+
+</MultipleChoice>
+
 ---
 
 ## Holding Period {/* #holding-period */}
@@ -163,6 +189,23 @@ Short-term capital gains are taxed at **ordinary income rates**. Long-term capit
 Higher-income taxpayers may also owe the **3.8% net investment income tax** on capital gains and other investment income.
 
 Gain on **qualified small business stock** held by an individual may be partly or fully excluded under §1202. For stock acquired after July 4, 2025, the exclusion is 50% after 3 years, 75% after 4 years, and 100% after 5 years, and the taxable part of a partial exclusion is taxed at up to 28%. Stock acquired after September 27, 2010 and before July 5, 2025 qualifies only if held more than 5 years, and then its gain is fully excluded. Either way, the exclusion is capped per issuing corporation.
+
+<MultipleChoice>
+
+In August 2025, Pat paid \$100,000 for stock issued directly to her by a qualified small business corporation. In October 2029, she sells all of the stock for \$500,000. Her gain is well under the per-issuer cap, and her other taxable income for 2029 is \$180,000. What amount of Pat's gain is excluded from gross income under §1202?
+
+- \$0
+  > This applies the rule for stock acquired before July 5, 2025, which requires a holding period of more than 5 years. Pat's stock was acquired after July 4, 2025, so the tiered exclusion applies.
+- \$200,000
+  > This uses the 50% exclusion for stock held at least 3 years. Pat held the stock for more than 4 years, which earns the 75% tier.
+- [o] \$300,000
+  > Pat held the stock for more than 4 but less than 5 years, so 75% of her \$400,000 gain is excluded.
+- \$400,000
+  > This excludes the whole gain. A full exclusion requires holding the stock for at least 5 years, and Pat held it for about 4 years and 2 months.
+
+Pat's gain is \$500,000 - \$100,000 = \$400,000. For qualified small business stock acquired after July 4, 2025, the exclusion is 50% after 3 years, 75% after 4 years, and 100% after 5 years. Pat held the stock from August 2025 to October 2029, more than 4 years but less than 5, so she excludes 75% × \$400,000 = \$300,000. The remaining \$100,000 is a long-term capital gain taxed at a maximum rate of 28%. Her other income does not affect the exclusion.
+
+</MultipleChoice>
 
 ### Netting Gains and Losses {/* #netting-gains-and-losses */}
 
@@ -284,6 +327,23 @@ Taylor's realized gain is \$500,000 - \$300,000 = \$200,000. She owned and used 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Dana, who is single, rented a house and lived in it as her principal residence for 10 months. She then bought the house from her landlord for \$300,000 and lived in it for 14 more months. Wanting a larger home, she sold it for \$500,000 and paid \$20,000 of real estate commissions. She has never excluded gain on the sale of another home. What amount of gain must Dana recognize on the sale?
+
+- \$0
+  > This counts the 10 months as a tenant toward the ownership test. Dana used the house for 24 months but owned it for only 14, so she fails the 2-year ownership test.
+- \$34,167
+  > This allows a partial exclusion of \$250,000 × 14/24. A partial exclusion requires a sale because of a change in place of employment, health, or unforeseen circumstances, and wanting a larger home is none of these.
+- [o] \$180,000
+  > Dana fails the ownership test and has no qualifying reason for a partial exclusion, so her whole gain of \$480,000 - \$300,000 is recognized.
+- \$200,000
+  > This ignores the \$20,000 of commissions. Selling expenses reduce the amount realized, and so the gain.
+
+The amount realized is \$500,000 - \$20,000 = \$480,000, and the realized gain is \$480,000 - \$300,000 = \$180,000. Dana meets the use test, because her 24 months as a resident count whether she rented or owned, but she owned the house for only 14 months, so she fails the 2-year ownership test. Moving to a larger home is not a change in place of employment, health, or unforeseen circumstances, so no partial exclusion is available. She recognizes the full \$180,000 as a long-term capital gain.
+
+</MultipleChoice>
+
 ---
 
 ## Disallowed Losses {/* #disallowed-losses */}
@@ -299,6 +359,34 @@ A **wash sale** occurs when a taxpayer sells stock or securities at a loss and b
 > - The \$3,000 loss is **disallowed**.
 > - Her basis in the new shares is \$4,500 + \$3,000 = **\$7,500**.
 > - Her holding period for the new shares includes the time she held the old ones.
+
+<MultipleChoice>
+
+Morgan had the following stock transactions in the current year. Morgan bought the Polar shares he sold on November 10 several years ago.
+
+| Date | Transaction |
+|---|---|
+| October 25 | Bought 100 shares of Polar Inc. stock |
+| November 10 | Sold 100 shares of Polar Inc. stock at a \$3,000 loss |
+| November 15 | Sold 50 shares of Grizzly Inc. stock at a \$2,000 gain |
+| November 30 | Bought 50 shares of Grizzly Inc. stock |
+| December 1 | Sold 200 shares of Panda Industries stock at a \$1,500 loss |
+| December 12 | Bought call options to buy 200 shares of Panda Industries stock |
+
+What is Morgan's net recognized gain or loss from the three sales?
+
+- (\$1,000)
+  > This allows the Polar loss because Morgan bought the replacement shares before the sale. The 61-day window runs 30 days before and 30 days after the sale, so the October 25 purchase makes it a wash sale.
+- \$0
+  > This defers the Grizzly gain as well as the losses. The wash sale rule applies only to losses, so a gain is recognized even if identical shares are bought back.
+- \$500
+  > This allows the Panda loss because Morgan bought options rather than shares. Options to buy substantially identical stock count as replacement securities.
+- [o] \$2,000
+  > Both losses are disallowed as wash sales, and only the Grizzly gain is recognized.
+
+The Polar loss is disallowed because Morgan bought identical shares 16 days before the sale, inside the 30-day window. The Panda loss is disallowed because he bought options to acquire the same stock 11 days after the sale. The Grizzly sale produced a gain, and the wash sale rule does not apply to gains. Morgan recognizes the \$2,000 gain, and each disallowed loss is added to the basis of the replacement shares or options.
+
+</MultipleChoice>
 
 ### Related Party Losses (§267) {/* #related-party-losses-267 */}
 
@@ -331,6 +419,23 @@ During the current year, Marcus sells shares of four different stocks at a loss,
   > Buying substantially identical shares within 30 days makes this a wash sale. The loss is disallowed and added to the basis of the new shares.
 
 Section 267 disallows losses on sales between related parties: family members (spouse, siblings, ancestors, and lineal descendants) and an individual and a corporation more than 50% owned by that individual, among others. In-laws are not on the list, so the sale to Marcus's brother-in-law produces a deductible loss. The wash sale rule separately disallows the loss on shares bought back within 30 days, deferring it through the basis of the new shares.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Marcus sells shares of Kodiak Corp. stock to his son Jordan for \$30,000, their fair market value. Marcus's adjusted basis in the shares was \$45,000. Two years later, Jordan sells the shares to an unrelated buyer for \$38,000. What amount of Marcus's loss is lost permanently?
+
+- \$0
+  > This treats the disallowed loss like a wash sale loss, carried in full to the buyer's basis. Under §267 the buyer takes a cost basis and may use the loss only to reduce a later gain.
+- [o] \$7,000
+  > Jordan's \$8,000 gain absorbs \$8,000 of the \$15,000 disallowed loss, and the other \$7,000 is never deducted by anyone.
+- \$8,000
+  > This is the part of the disallowed loss that Jordan uses to offset his gain. The part that is lost is what remains after that offset.
+- \$15,000
+  > This assumes the disallowed loss is lost entirely. When the related buyer later sells at a gain, the seller's disallowed loss reduces that gain.
+
+Marcus realizes a \$15,000 loss (\$30,000 - \$45,000), which §267 disallows because Jordan is his son. Jordan's basis is his \$30,000 cost, so his sale for \$38,000 produces an \$8,000 realized gain. He may offset that gain with \$8,000 of Marcus's disallowed loss and reports no gain. The other \$15,000 - \$8,000 = \$7,000 of the loss is lost permanently.
 
 </MultipleChoice>
 

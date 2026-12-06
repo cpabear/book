@@ -33,6 +33,23 @@ Land is never depreciable.
 
 > **Example:** Polar Co. buys office furniture for \$70,000 and a warehouse for \$500,000. The furniture is 7-year property, and the warehouse is 39-year property.
 
+<MultipleChoice>
+
+Panda Industries buys a strip shopping center that it will lease to retail tenants. The price is allocated \$400,000 to the land, \$1,500,000 to the store building, and \$200,000 to the paved parking lot, curbs, and sidewalks. Panda also buys \$30,000 of new furniture for its leasing office. What recovery periods apply to the store building and to the parking lot, curbs, and sidewalks, respectively?
+
+- 27.5 years; 15 years
+  > This treats the building as residential rental property because Panda rents it out. Stores leased to businesses are nonresidential real property; 27.5 years is for buildings rented as homes.
+- 39 years; 39 years
+  > This treats the parking lot, curbs, and sidewalks as part of the building. Land improvements are a separate class with a 15-year recovery period.
+- 39 years; not depreciable
+  > This treats the paving as part of the land. Land is never depreciable, but improvements to it, such as parking lots and sidewalks, are 15-year property.
+- [o] 39 years; 15 years
+  > A store building is nonresidential real property, 39-year property, and parking lots, curbs, and sidewalks are land improvements, 15-year property.
+
+MACRS assigns each asset a recovery period by its class. A building leased to businesses, such as a store, is nonresidential real property with a 39-year recovery period; only residential rental property uses 27.5 years. Land improvements such as parking lots, curbs, sidewalks, and fences are 15-year property. The \$400,000 allocated to the land is never depreciable, and the office furniture is 7-year property.
+
+</MultipleChoice>
+
 ### Methods {/* #methods */}
 
 | Property | Method |
@@ -42,6 +59,23 @@ Land is never depreciable.
 | 27.5- and 39-year real property | **Straight-line** |
 
 On the exam, you will usually be given a MACRS percentage table. The first-year rate for 5-year property under the half-year convention, for example, is 20%: the 200% declining balance rate of 2 ÷ 5 = 40%, for half a year.
+
+<MultipleChoice>
+
+In July 2026, Kodiak Corp. places in service new fences and sidewalks around its plant at a cost of \$200,000, its only depreciable property for the year. It also buys the adjoining land for \$90,000. Kodiak elects out of bonus depreciation for 15-year property and makes no Section 179 election. Computing depreciation directly rather than from the IRS percentage tables, what is Kodiak's 2026 depreciation deduction for the fences and sidewalks?
+
+- \$6,667
+  > This uses straight-line, \$200,000 ÷ 15 × 1/2. Straight-line is for 27.5- and 39-year real property; 15-year property uses 150% declining balance.
+- [o] \$10,000
+  > The 150% declining balance rate is 1.5 ÷ 15 = 10%, and the half-year convention allows half of that in the first year: \$200,000 × 10% × 1/2.
+- \$13,333
+  > This uses the 200% declining balance rate (2 ÷ 15) that applies to 3-, 5-, 7-, and 10-year property. Fifteen-year property uses 150% declining balance.
+- \$20,000
+  > This takes a full year at the 150% rate. The half-year convention treats the property as placed in service at the midpoint of the year, so 2026 gets half a year.
+
+Fences and sidewalks are land improvements, 15-year property, which MACRS depreciates using the 150% declining balance method. The annual rate is 150% ÷ 15 = 10%, and under the half-year convention the first year gets half of it: \$200,000 × 10% × 1/2 = \$10,000, which matches the IRS table's first-year rate of 5% for 15-year property. The adjoining land is never depreciable.
+
+</MultipleChoice>
 
 ### The Alternative Depreciation System {/* #the-alternative-depreciation-system */}
 
@@ -54,6 +88,23 @@ On the exam, you will usually be given a MACRS percentage table. The first-year 
 | Qualified improvement property | 20 years |
 | Residential rental property | 30 years |
 | Nonresidential real property | 40 years |
+
+<MultipleChoice>
+
+In May 2026, Bear Co., a calendar-year C corporation, buys new office furniture for \$100,000, its only depreciable property for the year. On its tax return, it claims 100% bonus depreciation on the furniture. Bear must also compute its earnings and profits (E&P) for 2026. Assume the half-year convention applies. What depreciation on the furniture should Bear use in computing its 2026 E&P?
+
+- [o] \$5,000
+  > E&P uses ADS: straight-line over 10 years for office furniture, with half a year in 2026: \$100,000 ÷ 10 × 1/2.
+- \$7,143
+  > This uses straight-line over the regular 7-year recovery period. ADS uses its own, longer recovery periods; for office furniture it is 10 years.
+- \$10,000
+  > This takes a full year of ADS depreciation. Under the half-year convention, the furniture gets half a year in 2026.
+- \$100,000
+  > This is the bonus depreciation claimed on the return. E&P is computed with ADS straight-line depreciation, not the faster recovery used for taxable income.
+
+ADS uses the straight-line method over longer recovery periods, and it is the system used to compute earnings and profits. Office furniture has a 10-year ADS recovery period, so a full year's E&P depreciation is \$100,000 ÷ 10 = \$10,000, and the half-year convention allows \$5,000 for 2026. The other \$95,000 of the furniture's cost is recovered in E&P over the following years.
+
+</MultipleChoice>
 
 ---
 
@@ -204,6 +255,32 @@ Eligible property includes:
 - Certain improvements to nonresidential buildings: roofs, HVAC systems, fire protection and alarm systems, and security systems
 
 Because Section 179 covers these building improvements, which bonus depreciation does not (except for QIP), it remains useful even with 100% bonus depreciation.
+
+<MultipleChoice>
+
+In 2026, Polar Co. places in service the following, all new and bought for use in its business:
+
+| Asset | Cost |
+|---|---:|
+| Office furniture | \$80,000 |
+| HVAC system for its existing office building | 90,000 |
+| Paved parking lot for customers | 50,000 |
+| New warehouse building | 1,500,000 |
+
+Polar's taxable income from its business is well above \$1,000,000. What is the largest amount Polar may expense under Section 179 for 2026?
+
+- \$80,000
+  > This expenses only the furniture. Section 179 also covers certain improvements to nonresidential buildings, including HVAC systems, even though they are part of the building.
+- \$130,000
+  > This applies the bonus depreciation rules: it includes the parking lot and leaves out the HVAC system. Section 179 is the reverse: it covers the HVAC system but not a land improvement such as a parking lot.
+- [o] \$170,000
+  > The furniture is tangible personal property used in the business, and an HVAC system is one of the building improvements Section 179 allows.
+- \$220,000
+  > This includes the parking lot. A parking lot is a land improvement, real property rather than tangible personal property, and it is not one of the building improvements Section 179 lists.
+
+Section 179 property includes tangible personal property used more than 50% in an active business, off-the-shelf software, qualified improvement property, and roofs, HVAC, fire protection and alarm, and security systems for nonresidential buildings. The furniture (\$80,000) and the HVAC system (\$90,000) qualify, for \$170,000, well within the dollar limit and Polar's business income. The warehouse is 39-year real property, and the parking lot is a land improvement; neither is on the list, although the parking lot can take bonus depreciation instead.
+
+</MultipleChoice>
 
 ### The Limits {/* #the-limits */}
 

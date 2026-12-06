@@ -91,6 +91,23 @@ For tax purposes, a corporation deducts a bad debt only when a specific receivab
 
 > **Example:** Polar Co. has \$200,000 of accounts receivable at year end and records a \$12,000 allowance for doubtful accounts on its books. For tax, it may deduct only the \$3,500 receivable from Den Corp. that it determined was uncollectible during the year.
 
+<MultipleChoice>
+
+Polar Co., an accrual-method, calendar-year C corporation, uses the allowance method for its books and records \$19,000 of bad debt expense for 2026. During the year it wrote off the entire \$10,000 account of Honey Foods Inc., which went bankrupt. It also determined that \$3,000 of Cub Co.'s \$8,000 account was uncollectible and charged that part off, and it expects to collect the rest. What amount may Polar deduct as bad debts on its 2026 tax return?
+
+- \$10,000
+  > This deducts only the wholly worthless account. A business debt that is partially worthless is deductible to the extent it is charged off during the year.
+- [o] \$13,000
+  > Polar deducts the \$10,000 account it wrote off as wholly worthless and the \$3,000 it charged off as partially worthless.
+- \$18,000
+  > This deducts all of Cub's \$8,000 account. A partially worthless debt is deductible only to the extent it is charged off, and Polar expects to collect \$5,000.
+- \$19,000
+  > This deducts the book expense, which includes an estimate of future write-offs. The allowance method is not allowed for tax.
+
+For tax, bad debts are deducted under the direct write-off method, when a specific receivable becomes wholly or partially worthless. The Honey Foods account is wholly worthless, so all \$10,000 is deductible, and the \$3,000 of Cub's account that Polar charged off is deductible as a partially worthless debt: \$10,000 + \$3,000 = \$13,000. The other \$6,000 of book expense is the increase in the allowance, an estimate that is not deductible. Polar adds it back on Schedule M-1, and the difference reverses when specific accounts are written off.
+
+</MultipleChoice>
+
 ### Business interest expense limitation {/* #business-interest-expense-limitation */}
 
 Under **Section 163(j)**, a corporation's deduction for business interest expense is limited to:
@@ -322,6 +339,23 @@ The limits interact, so apply them in order: compute taxable income before the c
 >
 > Bear Co. carries forward \$14,000 of contributions: the \$10,000 above the cap, plus the \$4,000 below the floor, which carries forward because the cap was exceeded this year.
 
+<MultipleChoice>
+
+In 2026, Kodiak Inc., a calendar-year C corporation, has gross profit of \$400,000 and operating expenses of \$420,000. It receives \$200,000 of dividends from a domestic corporation in which it owns 10% of the stock, gives \$12,000 to public charities, and pays \$50,000 of dividends to its own shareholders. It has no NOL carryforward and no capital gains or losses. What is Kodiak's 2026 taxable income?
+
+- \$69,800
+  > This deducts the full 50% DRD of \$100,000. The DRD is limited to 50% of taxable income before the DRD, and a full DRD would not create an NOL, so the limit applies.
+- \$79,800
+  > This tests the DRD limit against taxable income before the charitable deduction (50% × \$180,000). The limit uses taxable income after the charitable deduction.
+- \$84,000
+  > This deducts all \$12,000 of contributions. Starting in 2026, a corporation deducts contributions only to the extent they exceed 1% of its taxable income before the charitable deduction and the DRD.
+- [o] \$84,900
+  > The charitable deduction is \$12,000 - \$1,800 = \$10,200, leaving \$169,800 before the DRD, and the DRD is limited to 50% of that, \$84,900.
+
+The dividends Kodiak pays are not deductible. Taxable income before the charitable deduction and the DRD is \$400,000 - \$420,000 + \$200,000 = \$180,000. The charitable floor is 1% × \$180,000 = \$1,800 and the cap is 10% × \$180,000 = \$18,000, so Kodiak deducts \$12,000 - \$1,800 = \$10,200, leaving \$169,800. The tentative DRD is 50% × \$200,000 = \$100,000, but it is limited to 50% × \$169,800 = \$84,900, because a full DRD would leave positive taxable income rather than an NOL. Taxable income is \$169,800 - \$84,900 = \$84,900.
+
+</MultipleChoice>
+
 ### Book-to-tax differences {/* #book-to-tax-differences */}
 
 Because GAAP and the tax law differ, a corporation reconciles book income to taxable income on Schedule M-1 or M-3. Permanent and temporary differences, the reconciliation formats, and trial balance review are covered in [Book-Tax Differences](./book-tax-differences.md).
@@ -401,6 +435,23 @@ A large corporation may base its first installment on the prior year's tax, here
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co., a calendar-year C corporation, has never had taxable income of \$1 million or more. Its 2025 tax, for a full 12-month year, was \$60,000, and its 2026 tax will be \$100,000. Bear uses neither the annualized income method nor the seasonal method. What is the minimum amount of each 2026 required installment that avoids an underpayment penalty?
+
+- [o] \$15,000
+  > Bear is not a large corporation, so each installment may be 25% of the lesser of the current year's tax and the prior year's tax: 25% × \$60,000.
+- \$16,500
+  > This uses 110% of the prior year's tax, the safe harbor for individuals with higher incomes. A corporation uses 100% of the prior year's tax.
+- \$22,500
+  > This uses 90% of the current year's tax, the safe harbor for individuals. A corporation must pay 100% of the current year's tax, or of the prior year's if less.
+- \$25,000
+  > This bases each installment on the current year's tax. A corporation that is not a large corporation may use the prior year's tax when it is lower.
+
+Each installment must be at least 25% of the lesser of 100% of the current year's tax (\$100,000) and 100% of the prior year's tax (\$60,000), because 2025 was a full 12-month year with a positive tax. Bear has never had taxable income of \$1 million or more, so it is not a large corporation and may use the prior-year amount for all four installments: 25% × \$60,000 = \$15,000. It pays the remaining \$40,000 of its 2026 tax by the return's due date, April 15, 2027, without penalty.
+
+</MultipleChoice>
+
 ---
 
 ## Other corporate topics {/* #other-corporate-topics */}
@@ -415,9 +466,43 @@ A nonliquidating distribution to shareholders is taxed in three tiers:
 
 Dividends are not deductible by the corporation, which is the source of double taxation. A corporation that distributes appreciated property also recognizes gain as if it had sold the property. Property distributions, E&P computations, liquidations, and reorganizations are tested in TCP: distributions and E&P in [C Corporations](../../tcp/entity-tax-compliance/c-corporations.md#nonliquidating-distributions), and liquidations and reorganizations in [Formation and Liquidation](../../tcp/entity-tax-planning/formation-and-liquidation.md).
 
+<MultipleChoice>
+
+On December 31, 2026, Grizzly Inc., a calendar-year C corporation, distributes \$90,000 of cash to Morgan, its sole shareholder, who has held the stock for six years. Grizzly's current earnings and profits for 2026 are \$25,000, and its accumulated earnings and profits at the beginning of 2026 were \$15,000. Morgan's basis in the stock is \$30,000. What amounts of the distribution are a dividend and a capital gain to Morgan, respectively?
+
+- \$25,000; \$35,000
+  > This treats only current E&P as a dividend. A distribution is a dividend to the extent of both current and accumulated E&P, here \$40,000.
+- \$40,000; \$0
+  > This treats all \$50,000 beyond E&P as a tax-free return of capital. A return of capital is tax-free only up to the shareholder's \$30,000 stock basis.
+- [o] \$40,000; \$20,000
+  > The distribution is a dividend to the extent of the \$40,000 of E&P, a return of capital up to the \$30,000 basis, and a capital gain for the last \$20,000.
+- \$40,000; \$50,000
+  > This skips the return of capital. The part of a distribution beyond E&P first reduces the shareholder's stock basis and is a gain only after basis reaches zero.
+
+A nonliquidating distribution is taxed in three tiers. It is a dividend to the extent of current and accumulated E&P: \$25,000 + \$15,000 = \$40,000. The next \$30,000 is a tax-free return of capital that reduces Morgan's basis to zero. The last \$90,000 - \$40,000 - \$30,000 = \$20,000 is a long-term capital gain. Grizzly deducts none of the distribution.
+
+</MultipleChoice>
+
 ### Formation {/* #formation */}
 
 When one or more persons transfer property to a corporation for its stock and together **control** it (own at least 80%) immediately afterward, no gain or loss is generally recognized under **Section 351**. The shareholders take a basis in their stock equal to the basis of the property transferred, adjusted for any boot, and the corporation takes a carryover basis in the property.
+
+<MultipleChoice>
+
+Dana and Lee form Sun Bear Inc. Dana transfers land with a basis of \$40,000 and a fair market value of \$100,000 for 50 shares of stock, and Lee transfers equipment with a basis of \$90,000 and a fair market value of \$100,000 for the other 50 shares. Neither receives any other property, and Sun Bear assumes no liabilities. What are Dana's basis in her Sun Bear stock and Sun Bear's basis in the land, respectively?
+
+- [o] \$40,000; \$40,000
+  > Under Section 351, Dana takes a basis in her stock equal to her \$40,000 basis in the land, and Sun Bear takes a carryover basis of \$40,000 in the land.
+- \$40,000; \$100,000
+  > This gives the corporation a fair market value basis in the land. In a Section 351 exchange, the corporation takes the transferor's basis, so the deferred gain stays in the land.
+- \$100,000; \$40,000
+  > This gives Dana a fair market value basis in her stock. Because she recognizes no gain, her stock basis is the basis of the land she transferred.
+- \$100,000; \$100,000
+  > This treats the exchange as taxable, so that Dana recognizes \$60,000 of gain. Dana and Lee together own 100% of Sun Bear immediately afterward, so Section 351 defers the gain.
+
+Dana and Lee transfer property for stock and together control Sun Bear (at least 80%) immediately afterward, so neither recognizes gain or loss under Section 351. With no boot, each shareholder's stock basis equals the basis of the property transferred: \$40,000 for Dana and \$90,000 for Lee. Sun Bear takes a carryover basis in each asset: \$40,000 in the land and \$90,000 in the equipment. Dana's \$60,000 of deferred gain is preserved twice, in her stock and in the corporation's land.
+
+</MultipleChoice>
 
 ### Penalty taxes {/* #penalty-taxes */}
 

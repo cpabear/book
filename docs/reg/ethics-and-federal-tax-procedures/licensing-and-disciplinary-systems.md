@@ -26,6 +26,23 @@ The boards work together through the **National Association of State Boards of A
 
 The key contrast is with the **AICPA**. The AICPA is a voluntary professional association, and its Code of Professional Conduct binds only its members. A state board's authority comes from statute and reaches every licensee in the state, whether or not that person belongs to the AICPA.
 
+<MultipleChoice>
+
+Kai is a CPA licensed in State X who has never joined the AICPA. The State X board of accountancy adopts a rule requiring every licensee to complete 4 hours of ethics CPE in each reporting period. State X's accountancy law is based on the Uniform Accountancy Act. Kai argues that the new rule does not apply to him. Which of the following is correct?
+
+- [o] The rule binds him, because the board's rules have the force of law.
+  > A board of accountancy is a government agency created by the state's accountancy law, so its rules have the force of law for every licensee in the state.
+- The rule binds him only if NASBA adopts it into the Uniform Accountancy Act.
+  > NASBA is an association of the boards, and the UAA is a model law each state adopts in its own way. A board's rule needs no approval from NASBA.
+- The rule does not bind him, because he is not a member of the AICPA.
+  > AICPA membership matters only for the AICPA's own Code. The board's authority comes from statute and reaches every licensee, member or not.
+- The rule does not bind him, because board rules are only guidance.
+  > Board rules are not guidance. The board is a government agency, and its rules carry the force of law.
+
+Each state board of accountancy is a government agency created by its jurisdiction's accountancy law. It sets the education, examination, experience, and CPE requirements, and its rules have the force of law. Its authority comes from statute and reaches every CPA it licenses, unlike the AICPA's Code of Professional Conduct, which binds only the AICPA's voluntary members. Kai must meet the ethics requirement to keep his license active.
+
+</MultipleChoice>
+
 ### Licensing Requirements {/* #licensing-requirements */}
 
 Every jurisdiction builds its license on the "three Es": education, examination, and experience. In recent years, many states have added a second route to the license alongside the traditional one.
@@ -71,6 +88,23 @@ To keep a license active, a CPA must complete **CPE**. Requirements vary by boar
 - Courses from qualified sponsors, such as sponsors registered with NASBA
 
 A CPA who does not meet the CPE requirement can face nonrenewal or suspension of the license.
+
+<MultipleChoice>
+
+Casey is a CPA licensed in State X. She prepares tax returns and performs no attest work. Her board requires 80 hours of CPE every two years, including an ethics component and, for CPAs who perform attest work, a minimum number of hours in accounting and auditing. At the end of the period, Casey has completed 80 hours of tax courses from sponsors registered with NASBA and no ethics course. Which of the following is correct?
+
+- She has met it, because the ethics hours apply only to CPAs doing attest work.
+  > The accounting and auditing minimum is the part that applies to CPAs who perform attest work. The ethics component applies to every licensee.
+- [o] She has not met it, and her board may suspend or not renew her license.
+  > Casey's hours meet the total but not the ethics component, and a CPA who does not meet the CPE requirement can face nonrenewal or suspension by the board.
+- She has not met it, and the AICPA may revoke her license until she does.
+  > The AICPA cannot revoke a license; only the board that issued it can. CPE for keeping a license is a board requirement.
+- She has met it, because only the total number of hours counts.
+  > The total is not enough. A typical rule also requires an ethics component in each reporting period.
+
+To keep a license active, a CPA must complete the CPE the board requires: typically about 40 hours a year, an ethics component, and a minimum number of accounting and auditing hours for CPAs who perform attest work. Casey's 80 hours of tax courses meet the total, and she needs no accounting and auditing hours because she performs no attest work, but she skipped the ethics component. Her board, not the AICPA, enforces the requirement, through nonrenewal or suspension of her license.
+
+</MultipleChoice>
 
 ---
 
